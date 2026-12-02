@@ -1,0 +1,11 @@
+#!/bin/sh
+# Erzeugt alle Stichwortnotizen neu, in der richtigen Reihenfolge, und prüft sie.
+# Aufruf im Ordner Werkzeuge: sh alle_notizen.sh
+set -e
+cd "$(dirname "$0")"
+for s in personen.py personen_notizen.py geschichte_notizen.py bauwerke_notizen.py teilorte_notizen.py \
+         organisationen_notizen.py strassen_notizen.py natur_notizen.py einzelorte_notizen.py \
+         ereignisse_notizen.py feste_notizen.py orte_notizen.py hub_notiz.py; do
+  echo "== $s"; python3 "$s" | tail -2
+done
+echo "== pruefen_personen.py"; python3 pruefen_personen.py | tail -8

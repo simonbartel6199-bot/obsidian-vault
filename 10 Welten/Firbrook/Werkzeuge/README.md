@@ -21,6 +21,8 @@ Skripte, mit denen Stichwortnotizen aus den Bänden erzeugt und nachgepflegt wer
 | `hub_notiz.py` | schreibt die Übersicht `../Firbrook.md` (Steckbrief aus dem Stadtbuch, Orte, Epochen, Organisationen, Zahlen, Bände, Pläne) und die Übersichten `*.base` | `python3 hub_notiz.py` |
 | `pruefen_personen.py` | prüft alle Personennotizen: Abschnitte der Fundstellen vorhanden, Stichworte wörtlich im Band, Alter im Band, Links auf vorhandene Notizen | `python3 pruefen_personen.py` |
 
+**Am einfachsten:** `sh alle_notizen.sh` erzeugt alle Notizen in der richtigen Reihenfolge neu und prüft sie (`pruefen_personen.py` prüft inzwischen auch alle Links und Abschnitte aller Stichwortnotizen).
+
 Reihenfolge nach einer Änderung an einem Band: `personen.py`, `personen_notizen.py`, `geschichte_notizen.py`, `bauwerke_notizen.py`, `teilorte_notizen.py`, `organisationen_notizen.py`, `strassen_notizen.py`, `natur_notizen.py`, `einzelorte_notizen.py`, `ereignisse_notizen.py`, `feste_notizen.py`, `orte_notizen.py`, `hub_notiz.py`, `pruefen_personen.py`.
 
 Notizen mit dem Tag `handgepflegt` überschreibt das Skript nicht.

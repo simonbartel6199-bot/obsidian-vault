@@ -11,7 +11,19 @@ notes={}
 for d in DIRS:
     for f in os.listdir(d):
         if f.endswith('.md'): notes[f[:-3]]=(d,open(os.path.join(d,f),encoding='utf-8').read())
+import glob
+alle_notizen={os.path.basename(f)[:-3]:f for f in glob.glob(os.path.join(R,'Stichworte','**','*.md'),recursive=True)}
+alle_notizen['Firbrook']=os.path.join(R,'Firbrook.md')
 F=collections.defaultdict(list)
+# Alle Stichwortnotizen: Links auf Notizen oder Bände, Abschnitte vorhanden
+for n,f in alle_notizen.items():
+    t_=open(f,encoding='utf-8').read()
+    for l in re.findall(r'\[\[([^\]|]+)(?:\|[^\]]*)?\]\]',t_):
+        z,_,h=l.partition('#')
+        if z.startswith('10 Welten/') or z.endswith('.base'): continue
+        if z in txt:
+            if h and norm(h) not in heads[z]: F['Alle Notizen: Abschnitt fehlt'].append((n,z,h))
+        elif z not in alle_notizen: F['Alle Notizen: Link ohne Ziel'].append(z)
 for n,(d,t) in notes.items():
     if 'handgepflegt' in t[:400]: continue
     q=re.findall(r'\[\[([^#\]]+)#([^\]]+)\]\]',t.split('## Fundstellen')[1])
@@ -27,7 +39,7 @@ for n,(d,t) in notes.items():
         for a in re.findall(r'\d+',m.group(1) if m else ''):
             if not any(re.search(r'\b'+a+r'\b',txt[b]) and re.search(re.escape(n.split()[-1]),txt[b]) for b in qs): F['Alter nicht im Band'].append((n,a))
     for l in re.findall(r'\[\[([^\]|#]+)\]\]',t.split('## Verbunden mit')[1].split('## Fundstellen')[0]):
-        if l not in notes: F['Link ohne Notiz'].append(l)
+        if l not in notes and l not in alle_notizen: F['Link ohne Notiz'].append(l)
 # Vollständige Namen: gleicher Vor- und Nachname bei verschiedenen Personen
 import json
 P=json.load(open(os.path.join(HIER,'personen.json'),encoding='utf-8'))
@@ -42,5 +54,5 @@ for n in by:
 print('Notizen:',len(notes))
 for k,v in F.items():
     print(f'{k}: {len(v)}')
-    if k=='Link ohne Notiz': print('  ',collections.Counter(v).most_common())
+    if k in ('Link ohne Notiz','Alle Notizen: Link ohne Ziel'): print('  ',collections.Counter(v).most_common())
     else: [print('  ',x) for x in v[:20]]
