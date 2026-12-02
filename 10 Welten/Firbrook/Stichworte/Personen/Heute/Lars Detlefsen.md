@@ -2,7 +2,7 @@
 typ: person
 welt: "[[Firbrook]]"
 aliases: []
-alter: [40, 47]
+alter: 47
 viertel: ["[[Neelville]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
 quelle: ["Ortsband_Neelville", "Personenband_Feuerwehr"]
@@ -12,11 +12,11 @@ tags: [firbrook, stichwort, person, entwurf]
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
-> [!warning] Verschiedenes Alter *(offen)*
-> In den Bänden stehen unter diesem Namen verschiedene Alter (47 Jahre im Ortsband_Neelville, 40 Jahre im Personenband_Feuerwehr). Offen ist, ob es eine Person mit einem Fehler im Alter ist oder zwei Personen mit demselben Namen.
+> [!note] Alter berichtigt *(offen)*
+> Es gilt 47 Jahre (Ortsband_Neelville). Personenband_Feuerwehr nennt 40 und wird dort berichtigt.
 
 ## Kurz
-40/47 Jahre · Gerätewart · seit 2013, AL·EX 015, Hauptfeuerwehrmann, Truppführer, Motorkettensäge, Stufe 1 · Neelville, Freiwillige Feuerwehr der Stadt
+47 Jahre · Gerätewart · seit 2013, AL·EX 015, Hauptfeuerwehrmann, Truppführer, Motorkettensäge, Stufe 1 · Neelville, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - groß, kräftig, Vollbart, Halbglatze; Metzger in Kirchacker, nur zwischen Ladenschluss und Feierabend greifbar

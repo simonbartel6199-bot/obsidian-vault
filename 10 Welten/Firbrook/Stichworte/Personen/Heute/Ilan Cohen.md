@@ -12,8 +12,8 @@ tags: [firbrook, stichwort, person, entwurf]
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
-> [!warning] Verschiedenes Alter *(offen)*
-> In den Bänden stehen unter diesem Namen verschiedene Alter (44 Jahre im Organisationsband_Feuerwehr, 44 Jahre im Personenband_Feuerwehr, 23 Jahre im Vereinsbuch_Fussball). Offen ist, ob es eine Person mit einem Fehler im Alter ist oder zwei Personen mit demselben Namen.
+> [!warning] Zwei Personen, ein Name *(offen)*
+> Unter diesem Namen stehen zwei verschiedene Personen (44 Jahre im Organisationsband_Feuerwehr, 44 Jahre im Personenband_Feuerwehr, 23 Jahre im Vereinsbuch_Fussball). Zwei Personen dürfen nicht denselben Namen tragen; eine wird im Band umbenannt, danach bekommt jede ihre eigene Notiz.
 
 ## Kurz
 23/44 Jahre · Hauptlöschmeister · Gerätewart. Seit 1994 dabei, 32 Jahre, Stufe 1, AL·EX 015 · Hauptlöschmeister, Truppführer, Maschinist, Motorkettensäge, Drehleiter · hängende Spitze · Kirchacker, Freiwillige Feuerwehr der Stadt, Firbrook Athletic 1900

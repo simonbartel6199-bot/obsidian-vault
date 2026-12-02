@@ -50,10 +50,13 @@ def satz(t):
     t=t.strip()
     parts=re.split(r'(?<=[.!?“])\s+(?=[A-ZÄÖÜ„])',t) if ' · ' not in t else t.split(' · ')
     return [x.strip().rstrip('.') for x in parts if x.strip()]
-ZWEI_PERSONEN={'Fiete Ahlers'}  # von Simon bestätigt: zwei Personen
+ZWEI_PERSONEN={'Fiete Ahlers','Ilan Cohen','Femi Okafor','Ama Mensah'}  # von Simon bestätigt: je zwei Personen, eine wird umbenannt
+GILT_ALTER={'Lars Detlefsen':(47,'Ortsband_Neelville')}  # von Simon bestätigt: eine Person, Alter aus der Dorfwehr
 os.makedirs(OUT,exist_ok=True); n=0
 for name,ps in by.items():
     alters=sorted({p['alter'] for p in ps})
+    if name in GILT_ALTER:
+        falsch=[p for p in ps if p['alter']!=GILT_ALTER[name][0]]; alters=[GILT_ALTER[name][0]]
     viertel=[]; orgs=[]
     for p in ps:
         if p['band'] in ORTBAND and len(p['kopf'])>1: viertel.append(clean(p['kopf'][1]))
@@ -73,6 +76,8 @@ for name,ps in by.items():
         'tags: [firbrook, stichwort, person, entwurf]','---']
     rolle='; '.join(dict.fromkeys(p['rolle'].rstrip('.').strip() for p in ps if p['rolle'].strip()))
     body=[f'# {name}','','*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*','']
+    if name in GILT_ALTER:
+        body+=['> [!note] Alter berichtigt *(offen)*',f"> Es gilt {GILT_ALTER[name][0]} Jahre ({GILT_ALTER[name][1]}). "+'; '.join(f"{p['band']} nennt {p['alter']}" for p in falsch)+' und wird dort berichtigt.','']
     if len(alters)>1:
         liste=', '.join(f"{p['alter']} Jahre im {p['band']}" for p in ps)
         if name in ZWEI_PERSONEN:

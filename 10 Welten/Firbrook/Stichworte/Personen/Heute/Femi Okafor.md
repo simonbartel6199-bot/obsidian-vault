@@ -12,8 +12,8 @@ tags: [firbrook, stichwort, person, entwurf]
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
-> [!warning] Verschiedenes Alter *(offen)*
-> In den Bänden stehen unter diesem Namen verschiedene Alter (20 Jahre im Personenband_Feuerwehr, 24 Jahre im Vereinsbuch_Fussball). Offen ist, ob es eine Person mit einem Fehler im Alter ist oder zwei Personen mit demselben Namen.
+> [!warning] Zwei Personen, ein Name *(offen)*
+> Unter diesem Namen stehen zwei verschiedene Personen (20 Jahre im Personenband_Feuerwehr, 24 Jahre im Vereinsbuch_Fussball). Zwei Personen dürfen nicht denselben Namen tragen; eine wird im Band umbenannt, danach bekommt jede ihre eigene Notiz.
 
 ## Kurz
 20/24 Jahre · seit 2024, AL·EX 019, Feuerwehrmann-Anwärter, in der Grundausbildung, Truppmann 1 im Frühjahr · Linksverteidiger · Freiwillige Feuerwehr der Stadt, Firbrook Athletic 1900

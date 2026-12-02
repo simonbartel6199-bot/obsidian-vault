@@ -28,6 +28,17 @@ for n,(d,t) in notes.items():
             if not any(re.search(r'\b'+a+r'\b',txt[b]) and re.search(re.escape(n.split()[-1]),txt[b]) for b in qs): F['Alter nicht im Band'].append((n,a))
     for l in re.findall(r'\[\[([^\]|#]+)\]\]',t.split('## Verbunden mit')[1].split('## Fundstellen')[0]):
         if l not in notes: F['Link ohne Notiz'].append(l)
+# Vollständige Namen: gleicher Vor- und Nachname bei verschiedenen Personen
+import json
+P=json.load(open(os.path.join(HIER,'personen.json'),encoding='utf-8'))
+by=collections.defaultdict(set)
+for p in P: by[p['name']].add(p['alter'])
+GEPRUEFT={'Lars Detlefsen'}  # eine Person, Alter wird im Band berichtigt
+for n,a in by.items():
+    if len(a)>1 and n not in GEPRUEFT: F['Voller Name doppelt (verschiedenes Alter)'].append((n,sorted(a)))
+hist=set(os.listdir(DIRS[1]))
+for n in by:
+    if n+'.md' in hist: F['Voller Name heute und in der Geschichte'].append(n)
 print('Notizen:',len(notes))
 for k,v in F.items():
     print(f'{k}: {len(v)}')
