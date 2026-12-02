@@ -1,0 +1,36 @@
+---
+typ: gipfel
+welt: "[[Firbrook]]"
+aliases: ["Ceann an Fhlùir Bhàin"]
+liegt_in: ["[[Gebirge]]"]
+quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+tags: [firbrook, stichwort, gipfel, entwurf]
+---
+# Edelweißkopf
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Gipfel, mit der Bergstation der Seilbahn · Nordosten, ca. 2.767 m
+
+## Stichworte
+- gälisch: Ceann an Fhlùir Bhàin
+- Art: Gipfel, mit der Bergstation der Seilbahn
+- Lage: Nordosten, ca. 2.767 m
+
+## Verbunden mit
+- [[Gebirge]]
+
+## Fundstellen
+- [[Ortsnamenregister]]
+  - [[Ortsnamenregister#2 · Gebirge und Gipfel]]
+  - [[Ortsnamenregister#4 · Gewässer]]
+  - [[Ortsnamenregister#6 · Hütten]]
+- [[Natur-und-Klimaband]]
+  - [[Natur-und-Klimaband#4.1 Zonen und Höhen]]
+- [[Bauwerksbuch_Burg]]
+  - [[Bauwerksbuch_Burg#3.18 · Jugendherberge]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-49 · Berggasthäuser · E]]
+- [[Viertelband_Nord]]
+  - [[Viertelband_Nord#Von wo man alles überblickt]]

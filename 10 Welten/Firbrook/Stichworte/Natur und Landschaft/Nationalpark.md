@@ -1,0 +1,54 @@
+---
+typ: schutzgebiet
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Tal]]", "[[Vorland]]", "[[Gebirge]]"]
+quelle: ["Natur-und-Klimaband"]
+tags: [firbrook, stichwort, schutzgebiet, entwurf]
+---
+# Nationalpark
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Der Nationalpark umfasst ca. 407 km², das ganze Gebirge außerhalb der Gemeindegebiete dazu den See und die Engstelle.
+
+## Stichworte
+- Kernzone: ca. 315 km²
+- Pflegezone: ca. 65 km²
+- Erholungszone: ca. 27 km²
+
+## Verbunden mit
+- [[Tal]] · [[Vorland]] · [[Gebirge]]
+
+## Fundstellen
+- [[Natur-und-Klimaband]]
+  - [[Natur-und-Klimaband#2.3 Gebirge]]
+  - [[Natur-und-Klimaband#2.5 Schutzgebiete]]
+  - [[Natur-und-Klimaband#3 · Was quer liegt]]
+  - [[Natur-und-Klimaband#4.6 Schutzgebiete]]
+- [[Buch_der_Menschen_Doerfer]]
+  - [[Buch_der_Menschen_Doerfer#Hang]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]
+  - [[Gebaeudefuehrer#ST-49 · Berggasthäuser · E]]
+  - [[Gebaeudefuehrer#ST-50 · Karseehütte · E]]
+  - [[Gebaeudefuehrer#ST-51 · Teehäuser · E]]
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Zeitleiste]]
+  - [[Geschichtsbuch#Der Nationalpark (1984)]]
+- [[Ortsband_Candlewick]]
+  - [[Ortsband_Candlewick#1 · Überblick]]
+  - [[Ortsband_Candlewick#3 · Struktur]]
+  - [[Ortsband_Candlewick#7 · Menschen]]
+- [[Stadtband]]
+  - [[Stadtband#Steckbrief]]
+  - [[Stadtband#Umland]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Steckbrief]]
+  - [[Stadtbuch#1938 bis heute · Berge, Sport und Winter]]
+  - [[Stadtbuch#Ränder]]
+  - [[Stadtbuch#Nationalpark]]
+  - [[Stadtbuch#Die Fraktionen]]
+- [[Vorbildband]]
+  - [[Vorbildband#1 · Die Stadt als Ganzes]]

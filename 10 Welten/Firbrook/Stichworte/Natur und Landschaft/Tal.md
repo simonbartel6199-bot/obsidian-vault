@@ -1,0 +1,34 @@
+---
+typ: zone
+welt: "[[Firbrook]]"
+aliases: ["Talboden", "Kessel"]
+liegt_in: ["[[Firbrook]]"]
+quelle: ["Natur-und-Klimaband"]
+tags: [firbrook, stichwort, zone, entwurf]
+---
+# Tal
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Der Talboden des Kessels, im Kartenblatt etwa zwischen x 5,5 und 18,7 km und y 4,2 und 19,2 km, ca. 120 km² mit dem Kranichsee und der Engstelle.
+
+## Stichworte
+- Wiesen, Weiden und Brachen: Wenn Ende April der Schnee geht, färben Frühlings-Krokusse die Wiesen lila; danach blühen Trollblume, Löwenzahn, Margerite, Wiesen-Glockenblume, Wiesensalbei, Hahnenfuß und Rotklee, an trockenen Rändern Indianerpinsel und Lupinen, auf Brachen das …
+- Felder: Kurze Saison: Sommergetreide, Kartoffeln und Futter, dazwischen Raine mit Holunder und Wildrosen.
+- Talwald, Auen und Gehölze: An Fluss und Kanal steht Auwald aus Grauerle, Weiden, Balsam- und Zitterpappel; die Gehölze im Talboden sind gemischt aus Weiß-Fichte, Douglasie, Drehkiefer, Felsengebirgs-Ahorn und Bergahorn, am Talrand leuchtet im Herbst der Zucker-Ahorn.
+- Fluss, Kanal und Bäche: Klares, kaltes Wasser über Kies.
+- See und Weiher: Am Ufer Schilf, Seggen, Sumpfdotterblume, Fieberklee und Wollgras, in den Buchten die Gelbe Teichrose.
+- Stadt, Dorf und Rennstrecke: Gärten, Parks, Kleingärten und Streuobstwiesen machen die Stadt grün.
+- Jahreslauf: Im Frühling blühen die Krokusse am Schneerand, Kröten und Molche wandern zu den Weihern, die Kraniche ziehen nach Norden, und die Hirsche steigen den weichenden Schnee hinauf.
+- Was geschützt und zurückgekehrt ist: Biber und Fischotter sind zurück an Fluss und Weihern; welche Flächen geschützt sind, steht unter den Schutzgebieten.
+- Angrenzend: Am Talrand geht der Talwald ohne Bruch in den Bergwald des Gebirges über; im Süden führt die Engstelle ins Vorland.
+
+## Verbunden mit
+- Teilzone: [[Vorland]]
+- Landschaft: [[Firwater]] · [[Mühlkanal]] · [[Kranichsee]] · [[Whiterush]] · [[Froschweiher]] · [[Seerosenweiher]] · [[Biberweiher]] · [[Fallbrook]] · [[Steinbach]] · [[Teapot Brook]] · [[Fir Brook]] · [[Glacierbrook]]
+- Schutz: [[Nationalpark]] · [[Naturschutzgebiete]] · [[Landschaftsschutzgebiet]] · [[Natura 2000]] · [[Biosphärenreservat]]
+
+## Fundstellen
+- [[Natur-und-Klimaband]]
+  - [[Natur-und-Klimaband#2.1 Tal]]

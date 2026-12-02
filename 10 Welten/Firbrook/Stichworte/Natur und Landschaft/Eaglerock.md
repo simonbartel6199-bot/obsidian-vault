@@ -1,0 +1,32 @@
+---
+typ: gipfel
+welt: "[[Firbrook]]"
+aliases: ["Creag na h-Iolaire"]
+liegt_in: ["[[Gebirge]]"]
+quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+tags: [firbrook, stichwort, gipfel, entwurf]
+---
+# Eaglerock
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Gipfel · Westen, ca. 2.715 m
+
+## Stichworte
+- gälisch: Creag na h-Iolaire
+- Bedeutung: Adlerfels
+- Art: Gipfel
+- Lage: Westen, ca. 2.715 m
+
+## Verbunden mit
+- [[Gebirge]]
+
+## Fundstellen
+- [[Ortsnamenregister]]
+  - [[Ortsnamenregister#2 · Gebirge und Gipfel]]
+  - [[Ortsnamenregister#6 · Hütten]]
+- [[Natur-und-Klimaband]]
+  - [[Natur-und-Klimaband#4.1 Zonen und Höhen]]
+- [[Bauwerksbuch_Burg]]
+  - [[Bauwerksbuch_Burg#3.18 · Jugendherberge]]
