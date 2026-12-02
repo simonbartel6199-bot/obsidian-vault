@@ -1,0 +1,34 @@
+---
+typ: ereignis
+welt: "[[Firbrook]]"
+aliases: []
+zeit: "1591–1597"
+quelle: ["Geschichtsbuch"]
+tags: [firbrook, stichwort, ereignis, entwurf]
+---
+# Die Hexenprozesse (1591–1597)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Die Hexenprozesse: Nach Missernten und Viehsterben werden Frauen aus dem Vorland und dem Kessel angeklagt; elf werden hingerichtet, bis der Abt des Klosters und der Rat die Prozesse beenden
+
+## Stichworte
+- Nach drei Missernten und einem Viehsterben suchen die Menschen einen Schuldigen.
+- Richter Mathieu, aus einer normannischen Familie des Vorlands, findet ihn in den Frauen, die Kräuter kennen, Kinder holen und Vieh besprechen.
+- Fast alle sind Keltinnen aus dem Kessel und dem Vorland.
+- Sechs Jahre lang wird angeklagt, gefoltert und verbrannt.
+- Elf Frauen sterben auf dem Scheiterhaufen vor der Mauer.
+- Die Zwölfte ist Morven, eine Hebamme aus dem Kessel, die halb Vorland und Kessel auf die Welt geholt hat, Kelten wie Normannen.
+
+## Verbunden mit
+- Epoche: [[Die frühe Neuzeit (Epoche)]]
+- Personen: [[Abt Ignace]] · [[Mathieu]] · [[Morven]]
+
+## Fundstellen
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Zeitleiste]]
+  - [[Geschichtsbuch#Die Hexenprozesse (1591–1597)]]
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#1566 und 1591–1597 · Pest und Hexenprozesse]]
+  - [[Viertelband_Nordwest#Die Straßen]]

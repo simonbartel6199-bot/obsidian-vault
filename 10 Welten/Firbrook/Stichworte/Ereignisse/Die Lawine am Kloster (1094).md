@@ -1,0 +1,31 @@
+---
+typ: ereignis
+welt: "[[Firbrook]]"
+aliases: []
+zeit: "1094"
+quelle: ["Geschichtsbuch"]
+tags: [firbrook, stichwort, ereignis, entwurf]
+---
+# Die Lawine am Kloster (1094)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Eine Lawine zerstört Teile des Klosters am Hang
+
+## Stichworte
+- Das Kloster am Hang ist unter den Normannen gewachsen, denn die neuen Fürsten sind Christen und stiften Land.
+- In der Christnacht 1094 sind die Brüder zur Mette in der kleinen Kirche versammelt, als sich über ihnen nach tagelangem Schneefall eine Lawine löst.
+- Sie reißt die Kirche und die Hälfte der Gebäude mit.
+- Die Überlebenden graben bis zum Morgen mit bloßen Händen.
+- Abt Ilbert gehört zu den Überlebenden.
+- Er erklärt, Gott habe gesprochen: Der Hang sei ein Ort für Einsiedler, nicht für ein Kloster.
+
+## Verbunden mit
+- Epoche: [[Die Normannen (Epoche)]]
+- Personen: [[Abt Ilbert]]
+
+## Fundstellen
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Zeitleiste]]
+  - [[Geschichtsbuch#Die Lawine am Kloster]]

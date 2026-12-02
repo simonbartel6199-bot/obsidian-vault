@@ -1,0 +1,35 @@
+---
+typ: ereignis
+welt: "[[Firbrook]]"
+aliases: []
+zeit: "1816"
+quelle: ["Geschichtsbuch"]
+tags: [firbrook, stichwort, ereignis, entwurf]
+---
+# Das Jahr ohne Sommer (1816)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Das Jahr ohne Sommer: Nach dem Ausbruch des Tambora im Jahr zuvor fällt im Juli Schnee im Tal, das Korn verfault auf den Feldern, das Vieh bleibt im Stall; Hunger bis ins nächste Frühjahr
+
+## Stichworte
+- Im Frühjahr 1815 bricht weit jenseits des Meeres der Tambora aus, ein Berg, von dem im Tal niemand je gehört hat.
+- Ein Jahr später spürt das Tal ihn.
+- Der Sommer 1816 kommt nicht.
+- Im Juli fällt Schnee bis in die Stadt, das Korn verfault grün auf den Feldern, das Heu wird nicht trocken, und das Vieh bleibt den ganzen Sommer im Stall.
+- Im Herbst ist klar, dass der Winter Hunger bringen wird.
+
+## Verbunden mit
+- Epoche: [[Hunger, Aufstand und Aufbruch (Epoche)]]
+
+## Fundstellen
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Zeitleiste]]
+  - [[Geschichtsbuch#Das Jahr ohne Sommer (1816)]]
+- [[Ortsband_Candlewick]]
+  - [[Ortsband_Candlewick#1817 — Die Familien gehen]]
+- [[Ortsband_Glenhaven]]
+  - [[Ortsband_Glenhaven#1817 bis 1819 — Die Auswanderung]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#1816 bis 1819 · Hunger und Auswanderung]]

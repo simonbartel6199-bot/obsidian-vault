@@ -1,0 +1,44 @@
+---
+typ: ereignis
+welt: "[[Firbrook]]"
+aliases: []
+zeit: "1290"
+quelle: ["Geschichtsbuch"]
+tags: [firbrook, stichwort, ereignis, entwurf]
+---
+# Der Landfrieden (1290)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Der Landfrieden: Der Fürst lässt Kelten und Normannen einen Frieden beschwören; wer eine Fehde beginnt, verliert sein Lehen; dazu stiftet er ein Turnier, das jedes Jahr in den ersten Wintertagen unter der Burg stattfindet
+
+## Stichworte
+- Im Jahr 1290 hat das Tal genug.
+- Fürst Nertomaros, ein Enkel des Eporedorix, ruft die Ritter des Vorlands, des Kessels und die Burgmannen auf die Burg und lässt sie einen Landfrieden beschwören, Kelten und Normannen auf dieselbe Reliquie.
+- Wer eine Fehde beginnt, verliert sein Lehen.
+- Um den Rittern ein Ventil zu geben, stiftet der Fürst ein Turnier, das von nun an jedes Jahr in den ersten Wintertagen unter der Burg ausgetragen wird, bevor der Schnee die Pässe schließt.
+- Dort dürfen sich die Ritter des Vorlands und des Kessels, Normannen und Kelten, einmal im Jahr nach Regeln verprügeln.
+- Der Landfrieden hält, mit Unterbrechungen, und das Turnier wird zum größten Fest des Tals.
+
+## Verbunden mit
+- Epoche: [[Die Ritterfehden (Epoche)]]
+- Personen: [[Eporedorix]] · [[Fürst Nertomaros]] · [[Néel]]
+
+## Fundstellen
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Zeitleiste]]
+  - [[Geschichtsbuch#Der Landfrieden (1290)]]
+- [[Bauwerksbuch_Burg]]
+  - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-34 · Burg · G]]
+- [[Ortsband_Neelville]]
+  - [[Ortsband_Neelville#Um 1150 — Das Lehen des Néel]]
+- [[Ortsnamenregister]]
+  - [[Ortsnamenregister#7 · Historische Orte]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#1049 · Die Normannen]]
+  - [[Stadtbuch#Was die Stadt über ihre Geschichte weiß]]
+- [[Viertelband_Ost]]
+  - [[Viertelband_Ost#Die Straßen]]

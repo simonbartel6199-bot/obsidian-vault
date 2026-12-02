@@ -1,0 +1,44 @@
+---
+typ: ereignis
+welt: "[[Firbrook]]"
+aliases: []
+zeit: "1994"
+quelle: ["Geschichtsbuch"]
+tags: [firbrook, stichwort, ereignis, entwurf]
+---
+# Das Unglück an der Seilbahn (1994)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Unglück an der Seilbahn: Eine Gondel stürzt ab, sechs Tote
+
+## Stichworte
+- Im Winter 1994 reißt an der Seilbahn bei Sturm ein Tragseil aus seiner Verankerung.
+- Sechs Menschen sterben, unter ihnen der Gondelbegleiter Colm Ó Maolagáin, der seit dreißig Jahren mit der Bahn fuhr.
+- Die Seilbahn steht zwei Jahre still und wird danach nach den neuesten Regeln erneuert.
+
+## Verbunden mit
+- Epoche: [[Die Gegenwart (Epoche)]]
+- Personen: [[Colm Ó Maolagáin]]
+
+## Fundstellen
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Zeitleiste]]
+  - [[Geschichtsbuch#Das Unglück an der Seilbahn (1994)]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]
+- [[Organisationsband_Rettungsdienst]]
+  - [[Organisationsband_Rettungsdienst#2 · Geschichte]]
+- [[Personenband_Feuerwehr]]
+  - [[Personenband_Feuerwehr#Gerätewarte]]
+- [[Terminregister]]
+  - [[Terminregister#Winter]]
+- [[Themenband_Nahverkehr]]
+  - [[Themenband_Nahverkehr#6 · Die Seilbahn]]
+- [[Vereinsbuch_Fussball]]
+  - [[Vereinsbuch_Fussball#Weitere Stationen]]
+  - [[Vereinsbuch_Fussball#Lieder und Rituale]]
+  - [[Vereinsbuch_Fussball#Zeitleiste]]
+- [[Vorbildband]]
+  - [[Vorbildband#4 · Bauwerke]]
