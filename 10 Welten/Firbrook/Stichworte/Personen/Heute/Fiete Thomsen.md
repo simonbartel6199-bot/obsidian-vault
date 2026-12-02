@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 34
+viertel: []
+organisation: ["[[Firbrook HK]]"]
+quelle: ["Vereinsbuch_Handball"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Fiete Thomsen
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+34 Jahre · Co-Trainer, Angriff · Firbrook HK
+
+## Stichworte
+- aus der Fischerwiek, spielte selbst für die Männer
+- Spezialist für das Spiel mit sieben Feldspielern gegen sechs
+
+## Verbunden mit
+- [[Firbrook HK]]
+
+## Fundstellen
+- [[Vereinsbuch_Handball#Trainerstab]]

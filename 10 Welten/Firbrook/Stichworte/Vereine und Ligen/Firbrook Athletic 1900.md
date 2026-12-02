@@ -28,6 +28,7 @@ Fußballverein der Stadt in der National Football League (NFL).
 - [[Kirchacker]] · [[Ruairidh MacLachlan]] · [[Mhairi McKinnon]] · [[Kilbrannan Rovers]]
 
 ## Personen (70)
+- [[Femi Adebayo]] (24) · Linksverteidiger
 - [[Tunde Adeyemi]] (36) · Co-Trainer, Offensive
 - [[Kwame Asante]] (26) · rechtes Mittelfeld
 - [[Bryony Ashby]] (27) · linkes Mittelfeld
@@ -36,7 +37,6 @@ Fußballverein der Stadt in der National Football League (NFL).
 - [[Rhiannon Bevan]] (30) · Linksverteidigerin
 - [[Orla Brennan]] (23) · Innenverteidigerin
 - [[Robyn Cameron]] (26) · Linksaußen
-- [[Ilan Cohen]] (23) · hängende Spitze
 - [[Soren Dahl]] (33) · zentrales Mittelfeld
 - [[Lowri Daly]] (20) · zentrales Mittelfeld
 - [[Cian Doyle]] (27) · Rechtsverteidiger
@@ -73,13 +73,13 @@ Fußballverein der Stadt in der National Football League (NFL).
 - [[Théo Marchand]] (23) · Spielmacher
 - [[Mhairi McKinnon]] (31) · Präsidentin, hauptamtlich
 - [[Evie McLaren]] (19) · Innenverteidigerin
-- [[Ama Mensah]] (27) · Mittelstürmerin
+- [[Ilan Mizrahi]] (23) · hängende Spitze
 - [[Corinne Moreau]] (46) · Cheftrainerin
 - [[Jabari Mwangi]] (27) · Rechtsverteidiger
 - [[Duc Nguyen]] (34) · Athletiktrainer
 - [[Fiadh Nolan]] (18) · Mittelstürmerin
 - [[Jarek Nowak]] (34) · Pole
-- [[Femi Okafor]] (24) · Linksverteidiger
+- [[Ama Owusu]] (27) · Mittelstürmerin
 - [[Milan Petrović]] (28) · defensives Mittelfeld, Abräumer
 - [[Osian Pryce]] (21) · zentrales Mittelfeld
 - [[Struan Rankin]] (29) · Innenverteidiger

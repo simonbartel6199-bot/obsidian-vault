@@ -21,7 +21,7 @@ Fluss, *die* Firwater, 28 m · aus dem Kranichsee durch die Außengebiete im Wes
 - Im Herbst steigt morgens Nebel vom Kranichsee und von der Firwater auf.
 - Wer aus der Engstelle herauskommt, sieht zuerst das weite, sanft fallende Weideland mit Hecken und Feldgehölzen, die Firwater in ihrem Auwald und Neelville mit seinen Höfen.
 - Unter allen Tal- und Auenböden liegt Kies und Schotter der Gletscher und der Firwater, darunter der Kalk der unteren Bank.
-- Benannt ist bisher der Wiekenahorn, ein alter Bergahorn mit Bank am Ende des Bootswegs an der Firwater im Außengebiet West (Viertelband Fischerwiek, Kapitel 4); die übrigen Bäume sind .
+- Benannt sind der Wiekenahorn, ein alter Bergahorn mit Bank am Ende des Bootswegs an der Firwater im Außengebiet West (Viertelband Fischerwiek, Kapitel 4), und die Hoflinde der Burg, eine Sommerlinde von ca. 600 Jahren, die älteste Pflanze der Burg, die unteren Äste auf vier Sandsteinsäulen (Bauwerksbuch Burg); die übrigen Bäume sind .
 - Die Öffnung ist ein Tal von ca. 4,3 km Länge, dessen Talsohle ca. 1,1–1,3 km breit ist, an der engsten Stelle ca. 1,1 km; darin Firwater, Bahn und Bundesstraße.
 - Firwater: ca. 28 m breit, mäandert natürlich; kommt aus dem Kranichsee, fließt durch die unbebauten Außengebiete im Westen und Süden des Stadtgebiets und verlässt den Kessel durch die Öffnung im Süden.
 - Ein Seitenarm zweigt oberhalb der Stadt von der Firwater ab, fließt als gefasster Kanal vor allem durch den inneren Teil der Stadt und mündet unterhalb wieder in die Firwater.

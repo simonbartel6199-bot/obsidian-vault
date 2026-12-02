@@ -25,6 +25,8 @@ Auf dem Markt der Stadt ist es Brauch, im Herbst den besten Käse des Tals zu k�
 - [[Die Käsefehde (1219)]] · [[Neelville]] · [[Solène Guérin]] · [[Marit Ek]]
 
 ## Fundstellen
+- [[Terminregister]]
+  - [[Terminregister#Herbst]]
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#Die Käsefehde (1219)]]

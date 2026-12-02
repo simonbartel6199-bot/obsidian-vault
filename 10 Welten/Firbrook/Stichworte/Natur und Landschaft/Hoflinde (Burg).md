@@ -31,3 +31,5 @@ Eine Sommerlinde, die älteste Pflanze der Burg, ca. 600 Jahre alt.
   - [[Bauwerksbuch_Burg#4.5 · Die Burg im Advent]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-34 · Burg · G]]
+- [[Natur-und-Klimaband]]
+  - [[Natur-und-Klimaband#2.5 Schutzgebiete]]

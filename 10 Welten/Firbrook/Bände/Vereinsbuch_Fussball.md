@@ -294,7 +294,7 @@ Es gelten die Regeln der NFL (Ligenband). **Die Nummer 12 ist gesperrt:** Sie ge
 | 5 | **Diogo Ferreira** | Innenverteidiger | 26 | Portugiese | spielt den ersten Pass so sauber wie ein Mittelfeldspieler |
 | 15 | **Rasmus Eriksson** | Innenverteidiger | 22 | Schwede | groß, jung, lernt jeden Tag von Rankin und Petrović |
 | 22 | **Cian Doyle** | Rechtsverteidiger | 27 | Ire | Allrounder, spielt jede Position in der Viererkette |
-| 23 | **Femi Okafor** | Linksverteidiger | 24 | Nigerianer | kam über den Draft; offensiv stark, nach hinten noch wild |
+| 23 | **Femi Adebayo** | Linksverteidiger | 24 | Nigerianer | kam über den Draft; offensiv stark, nach hinten noch wild |
 | 33 | **Brodie Galbraith** (N) | Innenverteidiger | 19 | aus Firbrook, Gartenfeld | stand mit zehn als Balljunge am Rasen; erstes Profijahr |
 
 **Mittelfeld**
@@ -318,7 +318,7 @@ Es gelten die Regeln der NFL (Ligenband). **Die Nummer 12 ist gesperrt:** Sie ge
 | 9 | **Dominik Jurić** | Mittelstürmer | 27 | Kroate | Torjäger, stark im Strafraum; Nachfolger von Tunde Adeyemi |
 | 11 | **Rory Sinclair** | Linksaußen | 30 | aus Firbrook, Altstadt | der Liebling der Älteren auf der Tribüne; Großvater spielte 1966 im Pokalfinale |
 | 19 | **Lucas Dupuis** | Mittelstürmer | 26 | Frankokanadier | Joker von der Bank, trifft oft in den letzten Minuten |
-| 21 | **Ilan Cohen** | hängende Spitze | 23 | Israeli | wendig, stark im Kombinationsspiel mit Marchand |
+| 21 | **Ilan Mizrahi** | hängende Spitze | 23 | Israeli | wendig, stark im Kombinationsspiel mit Marchand |
 | 27 | **Fionn Kearney** (N) | Mittelstürmer | 18 | aus Firbrook, Fischerwiek | jüngster Spieler im Kader; gilt als das größte Talent seit Jahren |
 
 ## Kapitel 9 · Nachwuchs und Draft
@@ -344,7 +344,7 @@ Nach dem Vorbild des SuperDraft und der Homegrown-Regel der Major League Soccer.
 - **Reihenfolge:** umgekehrt zur Tabelle. Zuerst wählen die Vereine ohne Playoffs, der Schwächste zuerst, danach die Playoff-Teilnehmer nach ihrem Abschneiden; der Meister wählt zuletzt.
 - **Runden:** drei Runden, jeder Verein wählt in jeder Runde einen Spieler. Wahlrechte dürfen getauscht werden.
 - **Eigengewächse:** Wer mindestens zwei Jahre im eigenen Nachwuchszentrum gespielt hat, darf vom Verein ohne Draft unter Vertrag genommen werden (Homegrown-Regel). Die anderen Vereine können ihn nicht ziehen.
-- **Beispiel aus dem Kader:** Femi Okafor kam über den Draft; die vier Spieler aus dem eigenen Nachwuchszentrum über die Homegrown-Regel.
+- **Beispiel aus dem Kader:** Femi Adebayo kam über den Draft; die vier Spieler aus dem eigenen Nachwuchszentrum über die Homegrown-Regel.
 
 ## Kapitel 10 · Fans und Derby
 
@@ -563,7 +563,7 @@ Weniger international als bei den Männern: die meisten aus dem Tal und den Nach
 | Nr. | Name | Position | Alter | Herkunft | Aufhänger |
 |---|---|---|---|---|---|
 | 7 | **Saoirse Keane** | Rechtsaußen | 25 | Irin | Tänzerin in einer irischen Tanzgruppe, Dribblings wie ein Reel |
-| 9 | **Ama Mensah** | Mittelstürmerin | 27 | Ghanaerin | Torschützenkönigin der WFC 2019 und 2024 |
+| 9 | **Ama Owusu** | Mittelstürmerin | 27 | Ghanaerin | Torschützenkönigin der WFC 2019 und 2024 |
 | 11 | **Robyn Cameron** | Linksaußen | 26 | aus Firbrook, Gartenfeld | Liebling der Fanabteilung, Flanken mit links |
 | 19 | **Ylva Berg** | Mittelstürmerin | 29 | Schwedin | Jokerin, trifft am liebsten gegen Kilbrannan |
 | 21 | **Georgina Thornton** | hängende Spitze | 31 | Engländerin | Polizistin im Schichtdienst; die Älteste im Sturm |
@@ -584,7 +584,7 @@ Weniger international als bei den Männern: die meisten aus dem Tal und den Nach
 | **Vizemeisterschaft WFC** | **6-mal** |
 | **Regionale Amateurligen** | **4** Titel vor 2012 |
 | **Rekordspielerin** | Mairi Sutherland, über **300** Pflichtspiele seit 2012 |
-| **Rekordtorschützin** | Ama Mensah, Torschützenkönigin 2019 und 2024 |
+| **Rekordtorschützin** | Ama Owusu, Torschützenkönigin 2019 und 2024 |
 | **Zuschauerrekord** | **19.300** im Stadion, 2024 |
 | **Jüngste Spielerin** | Fiadh Nolan, Debüt mit 16 |
 

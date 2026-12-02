@@ -345,7 +345,7 @@ Der Firbrook HK ist kleiner als Firbrook Athletic und schlanker gebaut: Die Prof
 | Name | Alter | Amt | Werdegang | Aufhänger |
 |---|---|---|---|---|
 | **Torben Kjær** | 49 | Cheftrainer | Däne, früher Kreisläufer in Dänemark, seit 2021 in Firbrook | setzt auf schnelles Umschalten mit der zweiten Welle; seine Mannschaft erzielt die meisten Tore aus Gegenstößen der Liga |
-| **Fiete Ahlers** | 34 | Co-Trainer, Angriff | aus der Fischerwiek, spielte selbst für die Männer | Spezialist für das Spiel mit sieben Feldspielern gegen sechs |
+| **Fiete Thomsen** | 34 | Co-Trainer, Angriff | aus der Fischerwiek, spielte selbst für die Männer | Spezialist für das Spiel mit sieben Feldspielern gegen sechs |
 | **Erwan Le Floch** | 45 | Torwarttrainer | Franzose, früher Torhüter in Frankreich | arbeitet mit Videoanalyse jedes einzelnen Wurfes der Gegner |
 | **Okke Feddersen** | 31 | Physiotherapeut | aus der Wiek | betreut zugleich die zweite Mannschaft und die A-Jugend |
 

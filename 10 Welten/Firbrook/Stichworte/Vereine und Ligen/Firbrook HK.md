@@ -27,7 +27,6 @@ Handballverein aus der Fischerwiek; die Frauen sind ein Spitzenteam der obersten
 - [[Fischerwiek]] · [[Astrid Momsen]] · [[Bente Kjeldsen]] · [[IK Skarvik]]
 
 ## Personen (50)
-- [[Fiete Ahlers]] (34) · Co-Trainer, Angriff
 - [[Sindre Bakken]] (29) · Rückraum links
 - [[Sanne Bakker]] (25) · Niederländerin
 - [[Keno Behrens]] (20) · Linksaußen
@@ -73,6 +72,7 @@ Handballverein aus der Fischerwiek; die Frauen sind ein Spitzenteam der obersten
 - [[Ingrid Solberg]] (31) · Norwegerin
 - [[Femke Sönnichsen]] (24) · aus der Fischerwiek
 - [[Mikkel Sørensen]] (25) · Tor
+- [[Fiete Thomsen]] (34) · Co-Trainer, Angriff
 - [[Jasper Visser]] (24) · Rückraum rechts
 - [[Felix Wagner]] (28) · Tor
 - [[Charlotte Weber]] (24) · Deutsche
