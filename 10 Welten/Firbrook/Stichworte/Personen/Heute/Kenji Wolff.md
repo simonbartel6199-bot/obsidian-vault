@@ -4,7 +4,7 @@ welt: "[[Firbrook]]"
 aliases: []
 alter: 39
 viertel: ["[[Klosterbrunn]]"]
-organisation: ["[[Rettungsdienst der Stadt]]", "[[Freiwillige Feuerwehr der Stadt]]"]
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]", "[[Rettungsdienst der Stadt]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr", "Organisationsband_Rettungsdienst", "Personenband_Feuerwehr", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-39 Jahre · Rettungssanitäter und stellvertretender Wachleiter Nordwest · Brandmeister · RettSan · Rettungssanitäter. Auch Freiwillige Feuerwehr · stellvertretender Wachleiter Nordwest. Seit 2003 dabei, 23 Jahre, AL·EX 015 · Brandmeister, Gruppenführer, Einsatznachsorge, Motorkettensäge · An der Ategnatastraße · Klosterbrunn, Rettungsdienst der Stadt, Freiwillige Feuerwehr der Stadt
+39 Jahre · Rettungssanitäter und stellvertretender Wachleiter Nordwest · Brandmeister · RettSan · Rettungssanitäter. Auch Freiwillige Feuerwehr · stellvertretender Wachleiter Nordwest. Seit 2003 dabei, 23 Jahre, AL·EX 015 · Brandmeister, Gruppenführer, Einsatznachsorge, Motorkettensäge · An der Ategnatastraße · Klosterbrunn, Freiwillige Feuerwehr der Stadt, Rettungsdienst der Stadt
 
 ## Stichworte
 - wohnt in einem Cottage zwei Straßen von der Wache und ist nachts schneller am Tor als jeder andere; im Alltag hinterlässt er auch zu Hause Zettel, was noch fehlt (Personenband Feuerwehr, Organisationsband Rettungsdienst)
@@ -33,7 +33,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sorgt dafür, dass nach jedem Einsatz beide Fahrzeuge wieder vollgetankt und bestückt sind, und hinterlässt, was noch fehlt, auf Zetteln mit Magneten aus seiner Sammlung an der Hallentür
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Rettungsdienst der Stadt]] · [[Freiwillige Feuerwehr der Stadt]] · [[Martin S. Horn]]
+- [[Klosterbrunn]] · [[Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt]] · [[Martin S. Horn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

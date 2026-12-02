@@ -8,8 +8,9 @@ Skripte, mit denen Stichwortnotizen aus den Bänden erzeugt und nachgepflegt wer
 | `personen_notizen.py` | schreibt aus `personen.json` je Person eine Notiz nach `../Stichworte/Personen/Heute/`; Verbindungen aus den Abschnitten „Leise Verbindungen“, Viertel aus Abschnitt und „wohnt in …“ | `python3 personen_notizen.py` |
 
 | `geschichte_notizen.py` | schreibt für jede Person aus `geschichte_namen.txt` eine Notiz nach `../Stichworte/Personen/Geschichte/` (mit `heute` markierte nach `Heute`); sammelt dafür alle Sätze der Bände, in denen der Name steht | `python3 geschichte_notizen.py` |
+| `organisationen_notizen.py` | schreibt die Notizen der Organisationen nach `../Stichworte/Organisationen/`; Kurz, Stichworte und Verbindungen stehen je Organisation im Skript (Liste `ORGS`), die Stichworte werden wörtlich gegen den Hauptband geprüft; die Personen kommen aus `personen.json` | `python3 organisationen_notizen.py` |
 | `pruefen_personen.py` | prüft alle Personennotizen: Abschnitte der Fundstellen vorhanden, Stichworte wörtlich im Band, Alter im Band, Links auf vorhandene Notizen | `python3 pruefen_personen.py` |
 
-Reihenfolge nach einer Änderung an einem Band: `personen.py`, `personen_notizen.py`, `geschichte_notizen.py`, `pruefen_personen.py`.
+Reihenfolge nach einer Änderung an einem Band: `personen.py`, `personen_notizen.py`, `geschichte_notizen.py`, `organisationen_notizen.py`, `pruefen_personen.py`.
 
 Notizen mit dem Tag `handgepflegt` überschreibt das Skript nicht.

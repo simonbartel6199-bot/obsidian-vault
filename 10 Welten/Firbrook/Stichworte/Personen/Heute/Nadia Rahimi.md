@@ -4,7 +4,7 @@ welt: "[[Firbrook]]"
 aliases: []
 alter: 28
 viertel: []
-organisation: ["[[Rettungsdienst der Stadt]]", "[[Freiwillige Feuerwehr der Stadt]]"]
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]", "[[Rettungsdienst der Stadt]]"]
 quelle: ["Organisationsband_Feuerwehr", "Organisationsband_Rettungsdienst", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-28 Jahre · Hauptfeuerwehrfrau · NotSan · Notfallsanitäterin. Auch Freiwillige Feuerwehr · seit 2020, 6 Jahre, AL·EX 015, Hauptfeuerwehrfrau, Truppführerin, Sanitätsdienst, Einsatznachsorge, Motorkettensäge · Rettungsdienst der Stadt, Freiwillige Feuerwehr der Stadt
+28 Jahre · Hauptfeuerwehrfrau · NotSan · Notfallsanitäterin. Auch Freiwillige Feuerwehr · seit 2020, 6 Jahre, AL·EX 015, Hauptfeuerwehrfrau, Truppführerin, Sanitätsdienst, Einsatznachsorge, Motorkettensäge · Freiwillige Feuerwehr der Stadt, Rettungsdienst der Stadt
 
 ## Stichworte
 - Truppführerin
@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - mittelgroß, ovales Gesicht, dunkle Haare unter einem Kopftuch, das sie unter der Flammschutzhaube trägt; Notfallsanitäterin auf der Rettungswache, Kollegin von Ngaio Parata
 
 ## Verbunden mit
-- [[Rettungsdienst der Stadt]] · [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]

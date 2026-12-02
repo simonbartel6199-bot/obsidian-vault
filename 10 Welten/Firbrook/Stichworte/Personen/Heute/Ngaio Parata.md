@@ -4,7 +4,7 @@ welt: "[[Firbrook]]"
 aliases: []
 alter: 22
 viertel: []
-organisation: ["[[Rettungsdienst der Stadt]]", "[[Freiwillige Feuerwehr der Stadt]]"]
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]", "[[Rettungsdienst der Stadt]]"]
 quelle: ["Organisationsband_Feuerwehr", "Organisationsband_Rettungsdienst", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-22 Jahre · Hauptfeuerwehrfrau · NotSan in Ausbildung · Notfallsanitäterin in Ausbildung. Auch Freiwillige Feuerwehr · . Seit 2022 dabei, 4 Jahre, mit 18 parallel zur Ausbildung, Stufe 1, AL·EX 019 · Hauptfeuerwehrfrau, Truppführerin, Sanitätsdienst, Motorkettensäge · Rettungsdienst der Stadt, Freiwillige Feuerwehr der Stadt
+22 Jahre · Hauptfeuerwehrfrau · NotSan in Ausbildung · Notfallsanitäterin in Ausbildung. Auch Freiwillige Feuerwehr · . Seit 2022 dabei, 4 Jahre, mit 18 parallel zur Ausbildung, Stufe 1, AL·EX 019 · Hauptfeuerwehrfrau, Truppführerin, Sanitätsdienst, Motorkettensäge · Freiwillige Feuerwehr der Stadt, Rettungsdienst der Stadt
 
 ## Stichworte
 - Truppführerin
@@ -31,7 +31,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will bei jedem Verletzten zuerst ran und muss gebremst werden
 
 ## Verbunden mit
-- [[Rettungsdienst der Stadt]] · [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]
