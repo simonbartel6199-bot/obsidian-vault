@@ -15,7 +15,7 @@ import json, os, re, sys, glob
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 WELT = os.path.dirname(HIER)
-BAND = os.path.join(WELT, 'claude')
+BAND = os.path.join(WELT, 'Bände')
 STICH = os.path.join(WELT, 'Stichworte')
 ZIEL = os.path.join(STICH, 'Stadtteile und Orte')
 

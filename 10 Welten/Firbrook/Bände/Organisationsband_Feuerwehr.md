@@ -2,7 +2,7 @@
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-*Regeln: `Leitfaden Organisationsband.md` · Gebäude: `claude/Dienstgebaeudebuch_Feuerwache.md` (Hauptwache), Gebäudeführer ST-42 und ST-53 · Fahrzeugtechnik: Fuhrparkdokument (offen) · Handwerk: Projektfassung des Fachleitfadens Feuerwehr (offen)*
+*Regeln: `Leitfaden Organisationsband.md` · Gebäude: `Bände/Dienstgebaeudebuch_Feuerwache.md` (Hauptwache), Gebäudeführer ST-42 und ST-53 · Fahrzeugtechnik: Fuhrparkdokument (offen) · Handwerk: Projektfassung des Fachleitfadens Feuerwehr (offen)*
 
 ---
 
@@ -190,7 +190,7 @@ Zwischen 5 und 6 die Durchfahrt unter dem Uhrenturm, ohne Stellplatz. Drehleiter
 
 **Außerdem:** Notstromanhänger im Rollcontainerlager des Südflügels; KdoW Ranger Tremor auf dem Parkplatz Nord, erster Stellplatz an der Zufahrt; bei widrigem Wetter die Motorspritze aus Nordwest, ebenfalls im Rollcontainerlager neben dem Notstromanhänger. Die KdoW Ranger Wildtrak und Explorer EV stehen bei B- und C-Dienst.
 
-**Gebäudebuch und Pläne:** `claude/Dienstgebaeudebuch_Feuerwache.md` mit Abschnitt „Grundrisse“ · Gebäudeführer ST-42 · Lageplan in `Plaene/Stadtplan_Skript.py`, Abschnitt Ost (`FW_TEILE`), gezeichnet in `Plaene/Stadtplan.svg`. **Zieht mit:** Stellplatzbelegung im Dienstgebäudebuch; bei Widerspruch gilt der Plan.
+**Gebäudebuch und Pläne:** `Bände/Dienstgebaeudebuch_Feuerwache.md` mit Abschnitt „Grundrisse“ · Gebäudeführer ST-42 · Lageplan in `Plaene/Stadtplan_Skript.py`, Abschnitt Ost (`FW_TEILE`), gezeichnet in `Plaene/Stadtplan.svg`. **Zieht mit:** Stellplatzbelegung im Dienstgebäudebuch; bei Widerspruch gilt der Plan.
 
 ### Wache Nordwest
 
@@ -293,7 +293,7 @@ Zwischen 5 und 6 die Durchfahrt unter dem Uhrenturm, ohne Stellplatz. Drehleiter
 
 Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der Wehr), die Jugendfeuerwehr mit **25** Jugendlichen und die Ehrenabteilung mit rund **30** Mitgliedern. Stufe 1 an der Hauptwache: **30** Aktive; Wache Nordwest ohne Stufen. Ausbildungsstand: **92** Truppführer oder höher (78 %), **32** Maschinisten (27 %), **90** mit Motorkettensäge (76 %); Sprechfunk und Atemschutz haben alle. Führungsdienste und Vertretungen: Kapitel 3.
 
-**Profile, Aussehen, Wohnort und Eigenheiten** aller benannten Personen stehen im Personenband (`claude/Personenband_Feuerwehr.md`). Hier steht die Aufstellung des harten und erweiterten Kerns; der **lose Kern** steht nur im Personenband (Kapitel 4 und 5). **Harter, erweiterter und loser Kern sind keine Einstufung der Wehr.** Die Einteilung beschreibt nur, wie eng jemand eingebunden ist und wie oft er da ist; offiziell kennt die Wehr nur Aktive, Jugendfeuerwehr und Ehrenabteilung. **Die Verfügbarkeit wird negativ geführt:** Vermerkt ist nur, wer tagsüber eingeschränkt verfügbar ist.
+**Profile, Aussehen, Wohnort und Eigenheiten** aller benannten Personen stehen im Personenband (`Bände/Personenband_Feuerwehr.md`). Hier steht die Aufstellung des harten und erweiterten Kerns; der **lose Kern** steht nur im Personenband (Kapitel 4 und 5). **Harter, erweiterter und loser Kern sind keine Einstufung der Wehr.** Die Einteilung beschreibt nur, wie eng jemand eingebunden ist und wie oft er da ist; offiziell kennt die Wehr nur Aktive, Jugendfeuerwehr und Ehrenabteilung. **Die Verfügbarkeit wird negativ geführt:** Vermerkt ist nur, wer tagsüber eingeschränkt verfügbar ist.
 
 ### Hauptwache · harter Kern
 

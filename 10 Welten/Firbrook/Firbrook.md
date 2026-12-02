@@ -5,7 +5,7 @@ tags: [welt, firbrook]
 ---
 # Firbrook
 
-*Übersicht der Welt. Maßgeblich sind die Bände im Ordner `claude/`; die Stichwortnotizen führen nur zu ihnen hin.*
+*Übersicht der Welt. Maßgeblich sind die Bände im Ordner `Bände/`; die Stichwortnotizen führen nur zu ihnen hin.*
 
 ## Steckbrief
 - **Name:** Firbrook, gälisch *Allt a' Ghiuthais*

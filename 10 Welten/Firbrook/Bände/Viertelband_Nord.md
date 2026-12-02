@@ -538,7 +538,7 @@ Schon in den ersten Wintertagen kommt die Stadt zum **Winterturnier** auf die Wi
 
 ## 13 · Menschen
 
-Die Menschen der Unterstadt stehen im **Buch der Menschen Firbrooks**, Abschnitt Unterstadt (`claude/Buch_der_Menschen_Firbrook.md`), mit Absatz, Aufhänger und den leisen Verbindungen. Hier bleibt die Übersicht.
+Die Menschen der Unterstadt stehen im **Buch der Menschen Firbrooks**, Abschnitt Unterstadt (`Bände/Buch_der_Menschen_Firbrook.md`), mit Absatz, Aufhänger und den leisen Verbindungen. Hier bleibt die Übersicht.
 
 | Wo | Person, Rolle |
 |---|---|

@@ -537,7 +537,7 @@ Dann ist Klosterbrunn das stillste Viertel der Stadt: In den bleiverglasten Fens
 
 ## 13 · Menschen
 
-Die Menschen von Klosterbrunn stehen im **Buch der Menschen Firbrooks**, Abschnitt Klosterbrunn (`claude/Buch_der_Menschen_Firbrook.md`), mit Absatz, Aufhänger und den leisen Verbindungen. Hier bleibt die Übersicht.
+Die Menschen von Klosterbrunn stehen im **Buch der Menschen Firbrooks**, Abschnitt Klosterbrunn (`Bände/Buch_der_Menschen_Firbrook.md`), mit Absatz, Aufhänger und den leisen Verbindungen. Hier bleibt die Übersicht.
 
 | Wo | Person, Rolle |
 |---|---|

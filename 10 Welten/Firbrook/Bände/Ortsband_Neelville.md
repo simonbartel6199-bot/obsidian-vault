@@ -254,7 +254,7 @@ Das Café und Restaurant am Anger, das Rathaus, die Kirche, die Kita und die Tan
 
 ## 7 · Menschen
 
-Die Menschen von Neelville stehen im **Buch der Menschen der Dörfer**, Abschnitt Neelville (`claude/Buch_der_Menschen_Doerfer.md`), mit Absatz, Aufhänger und den leisen Verbindungen. Hier bleibt die Übersicht.
+Die Menschen von Neelville stehen im **Buch der Menschen der Dörfer**, Abschnitt Neelville (`Bände/Buch_der_Menschen_Doerfer.md`), mit Absatz, Aufhänger und den leisen Verbindungen. Hier bleibt die Übersicht.
 
 | Wo | Person, Rolle |
 |---|---|

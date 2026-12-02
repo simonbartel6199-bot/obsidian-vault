@@ -1,6 +1,6 @@
 # Werkzeuge
 
-Skripte, mit denen Stichwortnotizen aus den Bänden erzeugt und nachgepflegt werden. Die Bände in `../claude/` bleiben maßgeblich; die Skripte lesen nur.
+Skripte, mit denen Stichwortnotizen aus den Bänden erzeugt und nachgepflegt werden. Die Bände in `../Bände/` bleiben maßgeblich; die Skripte lesen nur.
 
 | Skript | Was es tut | Aufruf im Ordner `Werkzeuge` |
 |---|---|---|

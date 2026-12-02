@@ -480,7 +480,7 @@ Dann trifft sich die ganze Stadt in der Neustadt: auf dem Weihnachtsmarkt am Hau
 
 ## 13 · Menschen
 
-Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt Neustadt (`claude/Buch_der_Menschen_Firbrook.md`), mit Absatz, Aufhänger und den leisen Verbindungen. Hier bleibt die Übersicht.
+Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt Neustadt (`Bände/Buch_der_Menschen_Firbrook.md`), mit Absatz, Aufhänger und den leisen Verbindungen. Hier bleibt die Übersicht.
 
 | Wo | Person, Rolle |
 |---|---|

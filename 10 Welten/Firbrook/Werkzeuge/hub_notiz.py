@@ -9,7 +9,7 @@ import os, re, glob
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 WELT = os.path.dirname(HIER)
-BAND = os.path.join(WELT, 'claude')
+BAND = os.path.join(WELT, 'Bände')
 STICH = os.path.join(WELT, 'Stichworte')
 PFAD = '10 Welten/Firbrook'
 
@@ -53,7 +53,7 @@ def main():
                      key=lambda f: int(re.search(r'^kapitel: (\d+)', open(f, encoding='utf-8').read(), re.M).group(1)))
     z = ['---', 'typ: welt', "aliases: [\"Allt a' Ghiuthais\", Weihnachtsstadt, Weihnachtstadt]", 'tags: [welt, firbrook]', '---',
          '# Firbrook', '',
-         '*Übersicht der Welt. Maßgeblich sind die Bände im Ordner `claude/`; die Stichwortnotizen führen nur zu ihnen hin.*', '',
+         '*Übersicht der Welt. Maßgeblich sind die Bände im Ordner `Bände/`; die Stichwortnotizen führen nur zu ihnen hin.*', '',
          '## Steckbrief']
     for k in ('Name', 'Einwohner', 'Lage', 'Höhe über dem Meer', 'Gründung', 'Gliederung', 'Durchschnittsalter'):
         if k in feld: z.append(f'- **{k}:** {feld[k]}')

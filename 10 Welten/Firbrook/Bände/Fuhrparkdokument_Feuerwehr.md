@@ -2,9 +2,9 @@
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-*Regeln: `claude/Leitfaden Fuhrparkdokument.md` · Organisation: `claude/Organisationsband_Feuerwehr.md` · Gebäude: `claude/Dienstgebaeudebuch_Feuerwache.md`, Gebäudeführer ST-42, ST-53, DK-04, DV-04, BS-05 · Folierung: Organisationsband, Kapitel 12 und Anhang „Grafikquellen“*
+*Regeln: `claude/Leitfaden Fuhrparkdokument.md` · Organisation: `Bände/Organisationsband_Feuerwehr.md` · Gebäude: `Bände/Dienstgebaeudebuch_Feuerwache.md`, Gebäudeführer ST-42, ST-53, DK-04, DV-04, BS-05 · Folierung: Organisationsband, Kapitel 12 und Anhang „Grafikquellen“*
 
-**Zieht mit:** `claude/Organisationsband_Feuerwehr.md`, Kapitel 4, 5 und 12 · `claude/Dienstgebaeudebuch_Feuerwache.md` (Stellplätze) · `claude/Zahlenregister.md` (Bestand).
+**Zieht mit:** `Bände/Organisationsband_Feuerwehr.md`, Kapitel 4, 5 und 12 · `Bände/Dienstgebaeudebuch_Feuerwache.md` (Stellplätze) · `Bände/Zahlenregister.md` (Bestand).
 
 ---
 

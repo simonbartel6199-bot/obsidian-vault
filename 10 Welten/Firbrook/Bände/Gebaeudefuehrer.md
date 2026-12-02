@@ -1654,7 +1654,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 
 ### ST-30 · Kloster · **G**
 
-*Bauwerksbuch: `claude/Bauwerksbuch_Kloster.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt Nordwest (`KLOSTER_TEILE`), 1 Einheit = 1 m; Detailpläne als Tabellen im Bauwerksbuch*
+*Bauwerksbuch: `Bände/Bauwerksbuch_Kloster.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt Nordwest (`KLOSTER_TEILE`), 1 Einheit = 1 m; Detailpläne als Tabellen im Bauwerksbuch*
 
 **Adresse:** Islastraße 1 *(Entwurf)*
 
@@ -3334,7 +3334,7 @@ Die kleine Halle hat ein Becken von **12,5 × 8 m** mit wärmerem Wasser, ein fl
 
 ### ST-42 · Feuerwache · **G**
 
-*Dienstgebäudebuch: `claude/Dienstgebaeudebuch_Feuerwache.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt Ost, 1 Einheit = 1 m; Detailpläne (offen)*
+*Dienstgebäudebuch: `Bände/Dienstgebaeudebuch_Feuerwache.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt Ost, 1 Einheit = 1 m; Detailpläne (offen)*
 
 **Adresse:** Aubry-Ring 337 *(Entwurf)*
 

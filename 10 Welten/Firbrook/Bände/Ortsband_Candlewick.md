@@ -231,7 +231,7 @@ Ein kleiner Teil pendelt mit dem Passbus und der Straßenbahn über Glenhaven in
 
 ## 7 · Menschen
 
-Die Menschen von Candlewick stehen im **Buch der Menschen der Dörfer**, Abschnitt Candlewick (`claude/Buch_der_Menschen_Doerfer.md`), mit Absatz, Aufhänger und den leisen Verbindungen. Hier bleibt die Übersicht.
+Die Menschen von Candlewick stehen im **Buch der Menschen der Dörfer**, Abschnitt Candlewick (`Bände/Buch_der_Menschen_Doerfer.md`), mit Absatz, Aufhänger und den leisen Verbindungen. Hier bleibt die Übersicht.
 
 | Wo | Person, Rolle |
 |---|---|

@@ -18,7 +18,7 @@ Gebirge · rahmt den Kessel
 - Bedeutung: Silbergipfel
 - Art: Gebirge
 - Lage: rahmt den Kessel
-- Gemessen ist der höchste Rasterpunkt im Umkreis von 700 m um jeden der zehn Gipfel der Silverpeaks; Namen nach dem Ortsnamenregister (`claude/Ortsnamenregister.md`):
+- Gemessen ist der höchste Rasterpunkt im Umkreis von 700 m um jeden der zehn Gipfel der Silverpeaks; Namen nach dem Ortsnamenregister (`Bände/Ortsnamenregister.md`):
 - Hochgebirge, die Silverpeaks: rahmt die Stadt und reicht bis an den Stadtrand, Gipfel 2.500 bis 3.000 m.
 
 ## Verbunden mit

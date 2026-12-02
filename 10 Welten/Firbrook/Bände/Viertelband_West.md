@@ -458,7 +458,7 @@ Dann leuchtet die Wiek in ihren Farben: An den Glasveranden hängen Sterne aus S
 
 ## 13 · Menschen
 
-Die Menschen der Fischerwiek stehen im **Buch der Menschen Firbrooks**, Abschnitt Fischerwiek (`claude/Buch_der_Menschen_Firbrook.md`), mit Absatz, Aufhänger und den leisen Verbindungen. Hier bleibt die Übersicht.
+Die Menschen der Fischerwiek stehen im **Buch der Menschen Firbrooks**, Abschnitt Fischerwiek (`Bände/Buch_der_Menschen_Firbrook.md`), mit Absatz, Aufhänger und den leisen Verbindungen. Hier bleibt die Übersicht.
 
 | Wo | Person, Rolle |
 |---|---|

@@ -434,7 +434,7 @@ Davon Randstücke: keine; alle drei Zonen sind zusammenhängend.
 
 **Höchster und tiefster Punkt.** Der höchste Punkt liegt mit ca. 2.986 m auf dem Gipfel im Norden (x 15,55 km, y 1,70 km), der tiefste mit ca. 809 m am Südrand des Blatts im Südwesten des Vorlands (x 5,10 km, y 24,00 km). Der tiefste Punkt des Tals ist die Engstelle mit ca. 923 m. Der tiefste Punkt der Zone Gebirge, ca. 818 m, liegt am Südrand des Blatts östlich des Vorlands: Dort reicht der Hangfuß der Südgrate bis an den Blattrand.
 
-**Gipfel.** Gemessen ist der höchste Rasterpunkt im Umkreis von 700 m um jeden der zehn Gipfel der Silverpeaks; Namen nach dem Ortsnamenregister (`claude/Ortsnamenregister.md`):
+**Gipfel.** Gemessen ist der höchste Rasterpunkt im Umkreis von 700 m um jeden der zehn Gipfel der Silverpeaks; Namen nach dem Ortsnamenregister (`Bände/Ortsnamenregister.md`):
 
 | Gipfel (Lage im Blatt) | Name | Höhe | x / y |
 |---|---|---|---|

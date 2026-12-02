@@ -502,7 +502,7 @@ Dann ist Gartenfeld das Tor zur Weihnachtsstadt: Mit jedem Zug kommen die Gäste
 
 ## 13 · Menschen
 
-Die Menschen Gartenfelds stehen im **Buch der Menschen Firbrooks**, Abschnitt Gartenfeld (`claude/Buch_der_Menschen_Firbrook.md`), mit Absatz, Aufhänger und den leisen Verbindungen. Hier bleibt die Übersicht.
+Die Menschen Gartenfelds stehen im **Buch der Menschen Firbrooks**, Abschnitt Gartenfeld (`Bände/Buch_der_Menschen_Firbrook.md`), mit Absatz, Aufhänger und den leisen Verbindungen. Hier bleibt die Übersicht.
 
 | Wo | Person, Rolle |
 |---|---|

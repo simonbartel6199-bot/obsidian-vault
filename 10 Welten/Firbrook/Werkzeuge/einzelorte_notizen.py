@@ -15,7 +15,7 @@ import json, os, re, sys
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 WELT = os.path.dirname(HIER)
-BAND = os.path.join(WELT, 'claude')
+BAND = os.path.join(WELT, 'Bände')
 STICH = os.path.join(WELT, 'Stichworte')
 sys.path.insert(0, HIER)
 import natur_notizen as NN

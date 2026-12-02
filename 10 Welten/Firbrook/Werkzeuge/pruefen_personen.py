@@ -2,7 +2,7 @@
 Aufruf im Ordner Werkzeuge: python3 pruefen_personen.py"""
 import os,re,collections
 HIER=os.path.dirname(os.path.abspath(__file__)); R=os.path.join(HIER,'..')
-B=os.path.join(R,'claude'); DIRS=[os.path.join(R,'Stichworte','Personen',d) for d in ('Heute','Geschichte')]
+B=os.path.join(R,'Bände'); DIRS=[os.path.join(R,'Stichworte','Personen',d) for d in ('Heute','Geschichte')]
 txt={f[:-3]:open(os.path.join(B,f),encoding='utf-8').read() for f in os.listdir(B) if f.endswith('.md')}
 def norm(s): return re.sub(r'\s+',' ',s.replace('**','').replace('*',''))
 ntxt={k:norm(v) for k,v in txt.items()}

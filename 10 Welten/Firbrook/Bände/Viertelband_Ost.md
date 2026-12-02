@@ -529,7 +529,7 @@ An **Allerseelen** stellen die Leute von Kirchacker Lichter an die Pestgräber v
 
 ## 13 · Menschen
 
-Die Menschen von Kirchacker stehen im **Buch der Menschen Firbrooks**, Abschnitt Kirchacker (`claude/Buch_der_Menschen_Firbrook.md`), mit Absatz, Aufhänger und den leisen Verbindungen. Hier bleibt die Übersicht.
+Die Menschen von Kirchacker stehen im **Buch der Menschen Firbrooks**, Abschnitt Kirchacker (`Bände/Buch_der_Menschen_Firbrook.md`), mit Absatz, Aufhänger und den leisen Verbindungen. Hier bleibt die Übersicht.
 
 | Wo | Person, Rolle |
 |---|---|

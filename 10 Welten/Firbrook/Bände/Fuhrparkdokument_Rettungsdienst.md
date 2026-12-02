@@ -2,9 +2,9 @@
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-*Organisation: `claude/Organisationsband_Rettungsdienst.md` · Gebäude: `claude/Gebaeudefuehrer.md`, ST-55 Rettungswache, DV-04 Feuerwehrhaus Neelville · Folierung: Organisationsband, Kapitel 12*
+*Organisation: `Bände/Organisationsband_Rettungsdienst.md` · Gebäude: `Bände/Gebaeudefuehrer.md`, ST-55 Rettungswache, DV-04 Feuerwehrhaus Neelville · Folierung: Organisationsband, Kapitel 12*
 
-**Zieht mit:** `claude/Organisationsband_Rettungsdienst.md`, Kapitel 4, 5 und 12 · `claude/Zahlenregister.md` (Bestand).
+**Zieht mit:** `Bände/Organisationsband_Rettungsdienst.md`, Kapitel 4, 5 und 12 · `Bände/Zahlenregister.md` (Bestand).
 
 ---
 

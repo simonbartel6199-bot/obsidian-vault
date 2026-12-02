@@ -2,9 +2,9 @@
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-*Nachbarorganisation: `claude/Organisationsband_Feuerwehr.md` · Fahrzeugtechnik: Fuhrparkdokument Rettungsdienst *(offen)* · Gebäude: `claude/Gebaeudefuehrer.md`, ST-55 Rettungswache und ST-31 Krankenhaus · Namen: `claude/Namensregister_neutral.md` · Zahlen: `claude/Zahlenregister.md`*
+*Nachbarorganisation: `Bände/Organisationsband_Feuerwehr.md` · Fahrzeugtechnik: Fuhrparkdokument Rettungsdienst *(offen)* · Gebäude: `Bände/Gebaeudefuehrer.md`, ST-55 Rettungswache und ST-31 Krankenhaus · Namen: `Bände/Namensregister_neutral.md` · Zahlen: `Bände/Zahlenregister.md`*
 
-**Zieht mit:** `claude/Organisationsband_Feuerwehr.md`, Kapitel 3 (LNA, OrgL), 9 (S MANV), 10 (SEG-V) und 13 · `claude/Zahlenregister.md` · `claude/Namensregister_neutral.md`.
+**Zieht mit:** `Bände/Organisationsband_Feuerwehr.md`, Kapitel 3 (LNA, OrgL), 9 (S MANV), 10 (SEG-V) und 13 · `Bände/Zahlenregister.md` · `Bände/Namensregister_neutral.md`.
 
 ---
 
@@ -99,7 +99,7 @@
 
 ### Rettungswache am Krankenhaus
 
-**Lage.** Östlich des Krankenhauses am Mühlkanal, neben dem Pflegeheim, mit Zufahrt von Osten; die Notaufnahme liegt an der Nordostecke des Krankenhauses gleich gegenüber. Die **Hubschrauberlandestelle** des Krankenhauses liegt auf der Liegewiese im Park am Mühlkanal, gleich westlich der Wache (Gebäudeführer ST-31). **Hier stationiert:** alle RTW, NEF, das MIC, die KTW bis auf den Reserve-KTW und der KTW 4×4. **Gebäude:** `claude/Gebaeudefuehrer.md`, ST-55 Rettungswache.
+**Lage.** Östlich des Krankenhauses am Mühlkanal, neben dem Pflegeheim, mit Zufahrt von Osten; die Notaufnahme liegt an der Nordostecke des Krankenhauses gleich gegenüber. Die **Hubschrauberlandestelle** des Krankenhauses liegt auf der Liegewiese im Park am Mühlkanal, gleich westlich der Wache (Gebäudeführer ST-31). **Hier stationiert:** alle RTW, NEF, das MIC, die KTW bis auf den Reserve-KTW und der KTW 4×4. **Gebäude:** `Bände/Gebaeudefuehrer.md`, ST-55 Rettungswache.
 
 ### NKTW in den Dörfern
 

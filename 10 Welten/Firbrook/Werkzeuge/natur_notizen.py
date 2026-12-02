@@ -13,7 +13,7 @@ import json, os, re, sys
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 WELT = os.path.dirname(HIER)
-BAND = os.path.join(WELT, 'claude')
+BAND = os.path.join(WELT, 'Bände')
 ZIEL = os.path.join(WELT, 'Stichworte', 'Natur und Landschaft')
 sys.path.insert(0, HIER)
 import bauwerke_notizen as BW

@@ -5,7 +5,7 @@ import json, re, os, sys, collections
 HIER=os.path.dirname(os.path.abspath(__file__))
 P=json.load(open(os.path.join(HIER,'personen.json'),encoding='utf-8'))
 OUT=sys.argv[1] if len(sys.argv)>1 else os.path.join(HIER,'..','Stichworte','Personen','Heute')
-BAND=sys.argv[2] if len(sys.argv)>2 else os.path.join(HIER,'..','claude')
+BAND=sys.argv[2] if len(sys.argv)>2 else os.path.join(HIER,'..','Bände')
 sys.path.insert(0,HIER)
 from orgregeln import orgs_von
 BANDORT={'Ortsband_Glenhaven':'Glenhaven','Ortsband_Neelville':'Neelville','Ortsband_Candlewick':'Candlewick','Viertelband_Altstadt':'Neustadt','Viertelband_Gartenfeld':'Gartenfeld','Viertelband_Nord':'Unterstadt','Viertelband_Nordwest':'Klosterbrunn','Viertelband_Ost':'Kirchacker','Viertelband_West':'Fischerwiek'}

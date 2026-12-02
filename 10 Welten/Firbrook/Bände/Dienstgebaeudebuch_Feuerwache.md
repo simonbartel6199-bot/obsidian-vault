@@ -2,9 +2,9 @@
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-*Regeln: `Leitfaden Dienstgebaeudebuch.md` · Gebäudeführer ST-42 · `claude/Organisationsband_Feuerwehr.md`*
+*Regeln: `Leitfaden Dienstgebaeudebuch.md` · Gebäudeführer ST-42 · `Bände/Organisationsband_Feuerwehr.md`*
 
-**Zieht mit:** `claude/Organisationsband_Feuerwehr.md`, Kapitel 4 (Stellplatzbelegung) · Gebäudeführer ST-42 · `Plaene/Stadtplan_Skript.py`, Abschnitt Ost (`FW_TEILE`).
+**Zieht mit:** `Bände/Organisationsband_Feuerwehr.md`, Kapitel 4 (Stellplatzbelegung) · Gebäudeführer ST-42 · `Plaene/Stadtplan_Skript.py`, Abschnitt Ost (`FW_TEILE`).
 
 ---
 

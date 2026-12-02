@@ -4,7 +4,7 @@
 
 **Zweck:** die ausführliche Geschichte der Stadt, des Tals und der Dörfer, von der Entstehung des Gebirges bis heute. Das Stadtbuch fasst sie kurz zusammen und verweist hierher.
 
-**Er regelt nicht:** Gestein, Boden und Natur im Einzelnen (`claude/Natur-und-Klimaband.md`), die Baugeschichte einzelner Bauwerke über ihre Daten hinaus (Bauwerksbücher, Gebäudeführer) und die Geschichte der Organisationen (Organisationsbände). Diese übernehmen die Jahreszahlen von hier.
+**Er regelt nicht:** Gestein, Boden und Natur im Einzelnen (`Bände/Natur-und-Klimaband.md`), die Baugeschichte einzelner Bauwerke über ihre Daten hinaus (Bauwerksbücher, Gebäudeführer) und die Geschichte der Organisationen (Organisationsbände). Diese übernehmen die Jahreszahlen von hier.
 
 ---
 

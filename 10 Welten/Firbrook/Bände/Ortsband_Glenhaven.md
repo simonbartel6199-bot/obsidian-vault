@@ -247,7 +247,7 @@ Der Tante-Emma-Laden (GF DK-06), das Café, die Kita, die Kirche und das Rathaus
 
 ## 7 · Menschen
 
-Die Menschen von Glenhaven stehen im **Buch der Menschen der Dörfer**, Abschnitt Glenhaven (`claude/Buch_der_Menschen_Doerfer.md`), mit Absatz, Aufhänger und den leisen Verbindungen. Hier bleibt die Übersicht.
+Die Menschen von Glenhaven stehen im **Buch der Menschen der Dörfer**, Abschnitt Glenhaven (`Bände/Buch_der_Menschen_Doerfer.md`), mit Absatz, Aufhänger und den leisen Verbindungen. Hier bleibt die Übersicht.
 
 | Wo | Person, Rolle |
 |---|---|

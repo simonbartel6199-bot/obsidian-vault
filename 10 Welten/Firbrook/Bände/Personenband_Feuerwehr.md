@@ -2,7 +2,7 @@
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-*Regeln: `Leitfaden Personenband.md` · `Leitfaden Organisationsband.md`, Kapitel 6 (Auslagerung ab 40 benannten Personen) · `Leitfaden Dokumenttypen.md`, 1.2 Personenzeile · `Leitfaden Worldbuilding.md`, 8 · Namen: `claude/Namensregister_neutral.md` · Struktur, Führungsdienste und Aufstellung: `claude/Organisationsband_Feuerwehr.md`, Kapitel 3 und 6*
+*Regeln: `Leitfaden Personenband.md` · `Leitfaden Organisationsband.md`, Kapitel 6 (Auslagerung ab 40 benannten Personen) · `Leitfaden Dokumenttypen.md`, 1.2 Personenzeile · `Leitfaden Worldbuilding.md`, 8 · Namen: `Bände/Namensregister_neutral.md` · Struktur, Führungsdienste und Aufstellung: `Bände/Organisationsband_Feuerwehr.md`, Kapitel 3 und 6*
 
 ---
 

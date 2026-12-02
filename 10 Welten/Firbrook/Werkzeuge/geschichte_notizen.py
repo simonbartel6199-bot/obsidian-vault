@@ -3,7 +3,7 @@ Sucht jeden Namen in allen Bänden, sammelt die Sätze, in denen er vorkommt, mi
 Aufruf im Ordner Werkzeuge: python3 geschichte_notizen.py"""
 import os, re, json, collections
 HIER=os.path.dirname(os.path.abspath(__file__))
-BAND=os.path.join(HIER,'..','claude'); ST=os.path.join(HIER,'..','Stichworte','Personen')
+BAND=os.path.join(HIER,'..','Bände'); ST=os.path.join(HIER,'..','Stichworte','Personen')
 MODERN={'Buch_der_Menschen_Firbrook','Buch_der_Menschen_Doerfer','Personenband_Feuerwehr','Namensregister_neutral'}
 TITEL=r'^(?:Fürst(?:in)?|Abt|Bischof|Bruder|Schwester|Mutter|Pfarrer(?:in)?|Meister|Baumeister|Dombaumeister|Glockengießer|Orgelbauer|Steinmetz|Bildhauer|Bürgermeister(?:in)?|Ritter) '
 def clean(h):

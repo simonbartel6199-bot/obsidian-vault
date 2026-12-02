@@ -2,7 +2,7 @@
 Aufruf im Ordner Werkzeuge: python3 personen.py [Ordner der Bände]"""
 import re, json, sys, os, collections
 HIER=os.path.dirname(os.path.abspath(__file__))
-D=sys.argv[1] if len(sys.argv)>1 else os.path.join(HIER,'..','claude')
+D=sys.argv[1] if len(sys.argv)>1 else os.path.join(HIER,'..','Bände')
 pros2=re.compile(r"^\s*- \*\*([A-ZÄÖÜÁÉÍÓÚ][\w'’.-]+(?: [\w'’.-]+){1,4}) \((\d{1,3})\)\*\*,\s*(.*?)\s+—\s+(.*)$")
 pros=re.compile(r"^\s*(?:> |- )?\*\*([A-ZÄÖÜÁÉÍÓÚ][\w'’.-]+(?: [\w'’.-]+){1,4}) \((\d{1,3})\)(.*?)\*\*\s*[—.]?\s*(.*)$")
 out=[]
