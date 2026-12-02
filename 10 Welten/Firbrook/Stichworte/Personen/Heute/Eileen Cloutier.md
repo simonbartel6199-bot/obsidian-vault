@@ -5,7 +5,7 @@ aliases: []
 alter: 66
 viertel: ["[[Glenhaven]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Eileen Cloutier
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-66 Jahre · Küsterin der Blockkirche · Glenhaven
+66 Jahre · Küsterin der Blockkirche · Hauptstraße · Glenhaven
 
 ## Stichworte
 - schließt morgens um sieben auf, staubt die Bleiglasfenster ab und hält den Kirchhof unter den Kiefern in Ordnung
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hauptstraße]]
+- [[Ortsband_Glenhaven#7 · Menschen]]

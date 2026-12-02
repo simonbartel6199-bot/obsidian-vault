@@ -5,7 +5,7 @@ aliases: []
 alter: 33
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Solène Guérin
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-33 Jahre · Käserin · Unterstadt
+33 Jahre · Käserin · Gehöfte · Unterstadt
 
 ## Stichworte
 - arbeitet bei Lorenz Wiegand in der Käserei, wendet die Laibe im Keller und hat den Bergkäse mit Kräutern von der Streuobstwiese erfunden, der beim Käsepreis auf dem Herbstmarkt schon zweimal gewonnen hat
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]
+- [[Viertelband_Nord#13 · Menschen]]

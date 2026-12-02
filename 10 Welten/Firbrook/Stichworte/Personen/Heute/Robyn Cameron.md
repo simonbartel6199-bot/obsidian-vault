@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 26
+viertel: []
+organisation: ["[[Firbrook Athletic 1900]]"]
+quelle: ["Vereinsbuch_Fussball"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Robyn Cameron
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+26 Jahre · Linksaußen · Firbrook Athletic 1900
+
+## Stichworte
+- aus Firbrook, Gartenfeld
+- Liebling der Fanabteilung, Flanken mit links
+
+## Verbunden mit
+- [[Firbrook Athletic 1900]]
+
+## Fundstellen
+- [[Vereinsbuch_Fussball#Kader der Saison]]

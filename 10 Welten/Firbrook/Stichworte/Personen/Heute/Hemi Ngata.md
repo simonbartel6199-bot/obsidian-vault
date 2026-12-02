@@ -13,9 +13,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-43 Jahre · stellvertretende Wachleitung. Notfallsanitäter · Fischerwiek, Rettungsdienst der Stadt
+43 Jahre · stellvertretende Wachleitung · stellvertretende Wachleitung. Notfallsanitäter · Fischerwiek, Rettungsdienst der Stadt
 
 ## Stichworte
+- NotSan
+- Rettungswache
 - Mittelgroß und schlank, Glatze, kurz gestutzter grauer Bart
 - War Elektriker und hat mit dreißig auf Notfallsanitäter umgeschult
 - Verheiratet, zwei Kinder, wohnt in der Fischerwiek
@@ -25,4 +27,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Fischerwiek]] · [[Rettungsdienst der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Rettungsdienst#Aufstellung]]
 - [[Organisationsband_Rettungsdienst#Profile]]

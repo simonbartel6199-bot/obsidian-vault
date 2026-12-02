@@ -5,7 +5,7 @@ aliases: []
 alter: 19
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Emil Hinrichs
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-19 Jahre · Bäckerlehrling · Neustadt
+19 Jahre · Bäckerlehrling · Untertorstraße und Salzstraße · Neustadt
 
 ## Stichworte
 - ihr Sohn, steht dreimal die Woche ab vier mit in der Backstube und schläft dafür in jeder Straßenbahn
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
+- [[Viertelband_Altstadt#13 · Menschen]]

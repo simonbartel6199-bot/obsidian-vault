@@ -5,7 +5,7 @@ aliases: []
 alter: 54
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Bertrand Desjardins
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-54 Jahre · Kneipe Zum Kran · Gartenfeld
+54 Jahre · Kneipe Zum Kran · Im Kanalviertel · Gartenfeld
 
 ## Stichworte
 - zapft unter dem alten Lastenbalken von 1662 und behauptet, der Balken habe früher Fässer gehoben und hebe heute die Stimmung
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Kanalviertel]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

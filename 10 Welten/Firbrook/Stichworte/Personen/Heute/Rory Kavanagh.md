@@ -5,7 +5,7 @@ aliases: []
 alter: 40
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Rory Kavanagh
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-40 Jahre · Hallensprecher · Unterstadt
+40 Jahre · Hallensprecher · Arena und Arenapark · Unterstadt
 
 ## Stichworte
 - sagt bei Eishockey und Handball die Tore an, mit einer Stimme, die man bis zur Burg hört, und hat für jeden Spieler der Heimmannschaft einen eigenen Ruf
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Arena und Arenapark]]
+- [[Viertelband_Nord#13 · Menschen]]

@@ -5,7 +5,7 @@ aliases: []
 alter: 51
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Gerold Steiner
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-51 Jahre · Getränkehandel Steiner · Unterstadt
+51 Jahre · Getränkehandel Steiner · Steinhäuser · Unterstadt
 
 ## Stichworte
 - fährt aus seiner Scheune am Ambigatosring Kisten mit Sprudel, Bier der Klosterbrauerei und Limonade zu den Gehöften, ins Wirtshaus und an Spieltagen in die Arena
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
+- [[Viertelband_Nord#13 · Menschen]]

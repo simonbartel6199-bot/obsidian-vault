@@ -5,7 +5,7 @@ aliases: []
 alter: 30
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Andréanne Pelletier
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-30 Jahre · Erzieherin in der Kita · Kirchacker
+30 Jahre · Erzieherin in der Kita · Fachwerkviertel · Kirchacker
 
 ## Stichworte
 - leitet die Gruppe der Großen und geht mit ihnen jeden Freitag auf die Festwiese, bei jedem Wetter
@@ -23,3 +23,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]
+- [[Viertelband_Ost#13 · Menschen]]

@@ -5,7 +5,7 @@ aliases: []
 alter: 5
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Lotta Wiegand
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-5 Jahre · Kitakind · Unterstadt
+5 Jahre · Kitakind · Gehöfte · Unterstadt
 
 ## Stichworte
 - Tochter von Lorenz Wiegand; hat jedem Kalb auf dem Hof einen Namen gegeben und hält die Namen besser auseinander als ihr Vater
@@ -23,3 +23,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]
+- [[Viertelband_Nord#13 · Menschen]]

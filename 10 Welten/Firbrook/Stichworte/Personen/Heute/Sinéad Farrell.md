@@ -5,7 +5,7 @@ aliases: []
 alter: 43
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Sinéad Farrell
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-43 Jahre · Blumenladen am Kirchhof · Kirchacker
+43 Jahre · Blumenladen am Kirchhof · Eannaplatz und Feldkirche · Kirchacker
 
 ## Stichworte
 - bindet Kränze und Gestecke und verkauft an Allerseelen die Lichter für die Pestgräber
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]
+- [[Viertelband_Ost#13 · Menschen]]

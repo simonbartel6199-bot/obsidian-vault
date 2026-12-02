@@ -13,9 +13,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre · stellvertretende Ärztliche Leitung. Unfallchirurg, Notfallmedizin · Unterstadt, Rettungsdienst der Stadt
+44 Jahre · stellvertretende Ärztliche Leitung · stellvertretende Ärztliche Leitung. Unfallchirurg, Notfallmedizin · Unterstadt, Rettungsdienst der Stadt
 
 ## Stichworte
+- Notfallmedizin
+- Stadt
 - Mittelgroß, rundes Gesicht, hellbraunes, schütteres Haar, Brille
 - Notarzt auf NEF und MIC und Leitender Notarzt im Dienstplan
 - Verheiratet, drei Kinder, wohnt in der Unterstadt am Burghügel
@@ -25,4 +27,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Unterstadt]] · [[Rettungsdienst der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Rettungsdienst#Aufstellung]]
 - [[Organisationsband_Rettungsdienst#Profile]]

@@ -5,7 +5,7 @@ aliases: []
 alter: 42
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Jekaterina Mazur
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-42 Jahre · Blumenladen im Grand Hôtel · Gartenfeld
+42 Jahre · Blumenladen im Grand Hôtel · Am Bahnhof · Gartenfeld
 
 ## Stichworte
 - bindet im Erdgeschoss an der De-la-Haye-Straße Sträuße für Ankommende, Abreisende und alle, die am Bahnsteig jemanden abholen
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Bahnhof]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

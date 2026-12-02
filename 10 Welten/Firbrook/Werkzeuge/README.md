@@ -4,7 +4,12 @@ Skripte, mit denen Stichwortnotizen aus den Bänden erzeugt und nachgepflegt wer
 
 | Skript | Was es tut | Aufruf im Ordner `Werkzeuge` |
 |---|---|---|
-| `personen.py` | liest alle Personenzeilen mit Name und Alter aus den Bänden (Fließtext `**Name (Alter), Rolle** — …`, Listen `- **Name (Alter)**, … — …` und Tabellen mit den Spalten `Name \| Alter`) und schreibt `personen.json`; meldet Namen, die in mehreren Bänden stehen, und Namen mit verschiedenem Alter | `python3 personen.py` |
+| `personen.py` | liest alle Personenzeilen mit Name und Alter aus den Bänden (Fließtext `**Name (Alter), Rolle** — …`, Paare `**Vorname (Alter) und Vorname Nachname (Alter), …**`, Listen `- **Name (Alter)**, … — …`, Tabellen mit den Spalten `Name` und `Alter` und Tabellenzellen wie `Wehrführer Name (Alter)`) und schreibt `personen.json`; meldet Namen, die in mehreren Bänden stehen, und Namen mit verschiedenem Alter | `python3 personen.py` |
 | `personen_notizen.py` | schreibt aus `personen.json` je Person eine Notiz nach `../Stichworte/Personen/Heute/`; Verbindungen aus den Abschnitten „Leise Verbindungen“, Viertel aus Abschnitt und „wohnt in …“ | `python3 personen_notizen.py` |
+
+| `geschichte_notizen.py` | schreibt für jede Person aus `geschichte_namen.txt` eine Notiz nach `../Stichworte/Personen/Geschichte/` (mit `heute` markierte nach `Heute`); sammelt dafür alle Sätze der Bände, in denen der Name steht | `python3 geschichte_notizen.py` |
+| `pruefen_personen.py` | prüft alle Personennotizen: Abschnitte der Fundstellen vorhanden, Stichworte wörtlich im Band, Alter im Band, Links auf vorhandene Notizen | `python3 pruefen_personen.py` |
+
+Reihenfolge nach einer Änderung an einem Band: `personen.py`, `personen_notizen.py`, `geschichte_notizen.py`, `pruefen_personen.py`.
 
 Notizen mit dem Tag `handgepflegt` überschreibt das Skript nicht.

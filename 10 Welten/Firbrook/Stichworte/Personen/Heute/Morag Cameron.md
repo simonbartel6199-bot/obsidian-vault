@@ -5,7 +5,7 @@ aliases: []
 alter: 72
 viertel: ["[[Candlewick]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Morag Cameron
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-72 Jahre · Witwe · Candlewick
+72 Jahre · Witwe · Hang · Candlewick
 
 ## Stichworte
 - wohnt im ältesten Bergmannshaus an der Terrassenstraße und hält den Schlüssel zur Kirche
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hang]]
+- [[Ortsband_Candlewick#7 · Menschen]]

@@ -5,7 +5,7 @@ aliases: []
 alter: 46
 viertel: ["[[Candlewick]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Nerys Bevan
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-46 Jahre · Mineralienladen · Candlewick
+46 Jahre · Mineralienladen · Main Street · Candlewick
 
 ## Stichworte
 - verkauft Steine aus der alten Halde, Bergkristall aus dem Gebirge und Silberschmuck, der nicht von hier stammt, was sie jedem ehrlich sagt
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]
+- [[Ortsband_Candlewick#7 · Menschen]]

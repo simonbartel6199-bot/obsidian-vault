@@ -5,7 +5,7 @@ aliases: []
 alter: 39
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Rettungsdienst der Stadt]]", "[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Rettungsdienst", "Personenband_Feuerwehr"]
+quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr", "Organisationsband_Rettungsdienst", "Personenband_Feuerwehr", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Kenji Wolff
@@ -13,10 +13,17 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-39 Jahre · Rettungssanitäter und stellvertretender Wachleiter Nordwest · Rettungssanitäter. Auch Freiwillige Feuerwehr · stellvertretender Wachleiter Nordwest. Seit 2003 dabei, 23 Jahre, AL·EX 015 · Brandmeister, Gruppenführer, Einsatznachsorge, Motorkettensäge · Klosterbrunn, Rettungsdienst der Stadt, Freiwillige Feuerwehr der Stadt
+39 Jahre · Rettungssanitäter und stellvertretender Wachleiter Nordwest · Brandmeister · RettSan · Rettungssanitäter. Auch Freiwillige Feuerwehr · stellvertretender Wachleiter Nordwest. Seit 2003 dabei, 23 Jahre, AL·EX 015 · Brandmeister, Gruppenführer, Einsatznachsorge, Motorkettensäge · An der Ategnatastraße · Klosterbrunn, Rettungsdienst der Stadt, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - wohnt in einem Cottage zwei Straßen von der Wache und ist nachts schneller am Tor als jeder andere; im Alltag hinterlässt er auch zu Hause Zettel, was noch fehlt (Personenband Feuerwehr, Organisationsband Rettungsdienst)
+- stellvertretender Wachleiter Nordwest
+- Gruppenführer
+- Einsatznachsorge, Motorkettensäge
+- Rettungssanitäter, Wechselschicht
+- Einsatznachsorge
+- Rettungswache
+- Freiwillige Feuerwehr
 - Mittelgroß, Vollbart, Mittelscheitel
 - Fährt Wechselschicht; in der Feuerwehr stellvertretender Wachleiter Nordwest
 - Ledig, wohnt in Klosterbrunn
@@ -30,5 +37,8 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
+- [[Organisationsband_Feuerwehr#Wache Nordwest · harter Kern]]
+- [[Organisationsband_Rettungsdienst#Aufstellung]]
 - [[Organisationsband_Rettungsdienst#Profile]]
 - [[Personenband_Feuerwehr#Wachleitung Nordwest]]
+- [[Viertelband_Nordwest#13 · Menschen]]

@@ -5,7 +5,7 @@ aliases: []
 alter: 55
 viertel: ["[[Glenhaven]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Franz Ohse
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-55 Jahre · Rancher · Glenhaven
+55 Jahre · Rancher · Höfe · Glenhaven
 
 ## Stichworte
 - hält Milchkühe und macht in der Scheune Käse, den er auf dem Wochenmarkt in der Stadt verkauft
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]
+- [[Ortsband_Glenhaven#7 · Menschen]]

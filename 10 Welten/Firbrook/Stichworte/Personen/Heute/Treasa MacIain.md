@@ -5,7 +5,7 @@ aliases: []
 alter: 81
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Treasa MacIain
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-81 Jahre · Bewohnerin · Unterstadt
+81 Jahre · Bewohnerin · Alte Unterstadt · Unterstadt
 
 ## Stichworte
 - wohnt in der Bláthnaidgasse im Haus, in dem ihre Familie seit dem Wiederaufbau von 1667 lebt, und weiß von jedem Stein der Gasse, wer ihn gesetzt hat
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]
+- [[Viertelband_Nord#13 · Menschen]]

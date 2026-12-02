@@ -1,0 +1,31 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit:
+quelle: ["Gebaeudefuehrer", "Viertelband_Ost"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Arvid Bjarnason
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+1920er–1970er · Die Holzhäuser: Hinter dem Aubry-Ring baut Zimmermeister Arvid Bjarnason, aus einer Familie vom Hang über dem Vorland, Holzhäuser nach Art seiner nordischen Vorfahren; die anderen bauen ihm nach.
+
+## Stichworte
+- 1920er–1970er · Die Holzhäuser: Hinter dem Aubry-Ring baut Zimmermeister Arvid Bjarnason, aus einer Familie vom Hang über dem Vorland, Holzhäuser nach Art seiner nordischen Vorfahren; die anderen bauen ihm nach.
+- Zur selben Zeit baut Zimmermeister Arvid Bjarnason, aus einer Familie vom Hang über dem Vorland, hinter dem Aubry-Ring Holzhäuser nach Art seiner nordischen Vorfahren, bunt gestrichen; die anderen bauen ihm nach, bis in die 1970er-Jahre.
+- Arvid Bjarnason, dem Zimmermeister der Holzhäuser
+- Die Zimmerleute von Arvid Bjarnason in den 1920ern
+- In den 1920ern kamen Arvid Bjarnason und die Familien vom Hang über dem Vorland mit ihren Holzhäusern, später die Feuerwehrleute, die nahe der Hauptwache wohnen wollten, und die Leute aus Pflegeheim und Versorgungszentrum.
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Gebaeudefuehrer#ST-40 · Wohngebiet Kirchacker außen · E]]
+- [[Viertelband_Ost#1920er-Jahre · Das Hufeisen und die Holzhäuser]]
+- [[Viertelband_Ost#Die Straßen]]
+- [[Viertelband_Ost#Was vom früheren Gewerbe bleibt]]
+- [[Viertelband_Ost#11 · Wer hier wohnt]]

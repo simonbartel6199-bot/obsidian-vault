@@ -5,7 +5,7 @@ aliases: []
 alter: 27
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Tim Buktu
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-27 Jahre · Reiseschriftsteller · Neustadt
+27 Jahre · Reiseschriftsteller · Am Speicherufer · Neustadt
 
 ## Stichworte
 - wohnt im Dachgeschoss eines Speichers und schreibt Bücher über ferne Länder, war aber seit drei Jahren nicht mehr aus dem Tal heraus
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]
+- [[Viertelband_Altstadt#13 · Menschen]]

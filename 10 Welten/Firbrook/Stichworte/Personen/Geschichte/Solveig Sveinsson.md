@@ -22,7 +22,7 @@ Edith Hinrichsen (79), Bewohnerin — wohnt im Haus, das Solveig Sveinsson 1931 
 - Ab 1895 kamen mit Bahn und Kraftwerk die Arbeiterfamilien, für die Solveig Sveinsson die Bunte Reihe baute, kleine Häuser mit Garten statt Mietskasernen; nach 1912 kamen die Lehrer der neuen Schulen dazu.
 
 ## Verbunden mit
-- 
+- [[Edda Sveinsson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

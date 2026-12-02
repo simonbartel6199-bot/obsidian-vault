@@ -5,7 +5,7 @@ aliases: []
 alter: 60
 viertel: ["[[Glenhaven]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Iain Doucet
@@ -13,14 +13,17 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-60 Jahre · Lodge mit den ochsenblutroten Läden · Glenhaven
+60 Jahre · Lodge mit den ochsenblutroten Läden · Drei Gasthäuser mit Frühstückspension · Hauptstraße · Glenhaven
 
 ## Stichworte
 - führt das zweite Gasthaus in dritter Generation und sammelt in der Gaststube Fotos aller Sieger, die je bei ihm geschlafen haben
 - Erzählt von jedem Rennen, als hätte er selbst am Steuer gesessen
+- Hauptstraße (GF DK-07)
 
 ## Verbunden mit
 - [[Glenhaven]] · [[Bryony Mercer]] · [[Fiona Landry]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hauptstraße]]
+- [[Ortsband_Glenhaven#Was das Dorf selbst hat]]
+- [[Ortsband_Glenhaven#7 · Menschen]]

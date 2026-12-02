@@ -5,7 +5,7 @@ aliases: []
 alter: 19
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Rasmus Bell
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-19 Jahre · Auszubildender bei Blanchard · Fischerwiek
+19 Jahre · Auszubildender bei Blanchard · Am Stadtrand · Fischerwiek
 
 ## Stichworte
 - fährt die Kränze mit dem Lastenrad durch die Bunte Reihe und will später eine eigene Baumschule im Tal
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Stadtrand]]
+- [[Viertelband_West#13 · Menschen]]

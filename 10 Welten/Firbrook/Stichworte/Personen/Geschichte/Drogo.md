@@ -1,7 +1,7 @@
 ---
 typ: person
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["Drogo le Noir"]
 zeit: "1261–1261 (Jahreszahlen in den Fundstellen)"
 quelle: ["Geschichtsbuch", "Ortsnamenregister"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

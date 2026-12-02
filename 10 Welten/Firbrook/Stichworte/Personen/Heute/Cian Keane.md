@@ -5,7 +5,7 @@ aliases: []
 alter: 41
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Cian Keane
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-41 Jahre · Kneipe Zum Säumer · Neustadt
+41 Jahre · Kneipe Zum Säumer · In den Gassen · Neustadt
 
 ## Stichworte
 - am Litumaraplatz, klein und dunkel, Holztäfelung
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]
+- [[Viertelband_Altstadt#13 · Menschen]]

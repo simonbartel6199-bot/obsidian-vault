@@ -5,7 +5,7 @@ aliases: []
 alter: 42
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Benoît Gosselin
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-42 Jahre · Pendler · Gartenfeld
+42 Jahre · Pendler · Im Wohngebiet am Rand · Gartenfeld
 
 ## Stichworte
 - wohnt mit seiner Frau und drei Kindern in einem frei stehenden Haus an der Gärtnergasse und fährt jeden Morgen mit dem RE aus dem Tal hinaus
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

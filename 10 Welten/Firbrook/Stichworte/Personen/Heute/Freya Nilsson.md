@@ -5,7 +5,7 @@ aliases: []
 alter: 28
 viertel: ["[[Kirchacker]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Personenband_Feuerwehr"]
+quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Freya Nilsson
@@ -13,9 +13,12 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-28 Jahre · Gruppenführerin. Seit 2010 dabei, 16 Jahre, Stufe 1, AL·EX 019 · Brandmeisterin, Motorkettensäge · Kirchacker, Freiwillige Feuerwehr der Stadt
+28 Jahre · Brandmeisterin · Gruppenführerin. Seit 2010 dabei, 16 Jahre, Stufe 1, AL·EX 019 · Brandmeisterin, Motorkettensäge · Kirchacker, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
+- Gruppenführerin
+- Motorkettensäge
+- ja
 - Klein und kräftig, rundes Gesicht mit Sommersprossen auf der Nase, lange hellbraune Haare zum Dutt, aus dem immer ein Bleistift ragt
 - Gärtnerin im Bauhof — unter Ivy Cormier, die sie dadurch öfter sieht, als beiden lieb ist
 - Ledig, wohnt in Kirchacker
@@ -25,4 +28,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]
 - [[Personenband_Feuerwehr#Gruppenführerinnen und Gruppenführer]]

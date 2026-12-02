@@ -5,7 +5,7 @@ aliases: []
 alter: 45
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ayla Strachan
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-45 Jahre · Kiosk Strachan · Fischerwiek
+45 Jahre · Kiosk Strachan · Sveinssonstraße · Fischerwiek
 
 ## Stichworte
 - steht an der Haltestelle Schulzentrum und kennt jeden Schüler beim Vornamen
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]
+- [[Viertelband_West#13 · Menschen]]

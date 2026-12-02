@@ -5,7 +5,7 @@ aliases: []
 alter: 24
 viertel: ["[[Kirchacker]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Personenband_Feuerwehr"]
+quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Yusuf Aydın
@@ -13,9 +13,12 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-24 Jahre · . Seit 2020 dabei, 6 Jahre, mit 18 über seinen Ausbilder, Stufe 1, AL·EX 015 · Hauptfeuerwehrmann, Truppführer, Maschinist, Drohnenpilot, Motorkettensäge · Kirchacker, Freiwillige Feuerwehr der Stadt
+24 Jahre · Hauptfeuerwehrmann · . Seit 2020 dabei, 6 Jahre, mit 18 über seinen Ausbilder, Stufe 1, AL·EX 015 · Hauptfeuerwehrmann, Truppführer, Maschinist, Drohnenpilot, Motorkettensäge · Kirchacker, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
+- Truppführer
+- Maschinist, Drohnenpilot, Motorkettensäge
+- ja
 - Mittelgroß und schlank, schmales Gesicht mit dunklen Brauen, schwarzes Haar kurz und zur Seite gekämmt, gepflegter kurzer Bart
 - Industriemechaniker im Umspannwerk, Kollege von Svea Johansson-Berg, ledig, wohnt in Kirchacker
 - Fotografiert jedes Fahrzeug der Wehr und hat einen Kalender daraus gemacht
@@ -24,4 +27,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]
 - [[Personenband_Feuerwehr#Weitere im harten Kern]]

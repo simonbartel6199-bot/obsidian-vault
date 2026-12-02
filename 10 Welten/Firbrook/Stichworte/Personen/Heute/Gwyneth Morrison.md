@@ -5,7 +5,7 @@ aliases: []
 alter: 66
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Gwyneth Morrison
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-66 Jahre · Strickerin · Unterstadt
+66 Jahre · Strickerin · Steinhäuser · Unterstadt
 
 ## Stichworte
 - strickt aus der Wolle von Morag Hamiltons Schafen Pullover, Mützen und Socken und verkauft sie im Dorfladen und im Advent auf dem Weihnachtsmarkt
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
+- [[Viertelband_Nord#13 · Menschen]]

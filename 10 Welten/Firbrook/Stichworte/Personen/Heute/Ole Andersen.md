@@ -5,7 +5,7 @@ aliases: []
 alter: 60
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ole Andersen
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-60 Jahre · Bäckerei Andersen · Fischerwiek
+60 Jahre · Bäckerei Andersen · Sveinssonstraße · Fischerwiek
 
 ## Stichworte
 - backt gleich hinter dem Westtor in dritter Generation und steht ab vier in der Backstube
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]
+- [[Viertelband_West#13 · Menschen]]

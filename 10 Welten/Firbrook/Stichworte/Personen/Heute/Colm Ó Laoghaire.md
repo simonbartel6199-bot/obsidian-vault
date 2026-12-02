@@ -5,7 +5,7 @@ aliases: []
 alter: 57
 viertel: ["[[Glenhaven]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Colm Ó Laoghaire
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-57 Jahre · Rancher · Glenhaven
+57 Jahre · Rancher · Höfe · Glenhaven
 
 ## Stichworte
 - führt die Ranch seiner Mutter mit Rindern auf den Ostalmen und treibt sie im September beim Almabtrieb als Erster durchs Dorf
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]
+- [[Ortsband_Glenhaven#7 · Menschen]]

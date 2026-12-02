@@ -5,7 +5,7 @@ aliases: []
 alter: 33
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Theresa Blanchard
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-33 Jahre · Gärtnerei Blanchard · Fischerwiek
+33 Jahre · Gärtnerei Blanchard · Am Stadtrand · Fischerwiek
 
 ## Stichworte
 - führt die Gärtnerei in vierter Generation und zieht die Blumen für die Gärten der Wiek und die Kränze für den Advent
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Stadtrand]]
+- [[Viertelband_West#13 · Menschen]]

@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 29
+viertel: []
+organisation: ["[[Firbrook Athletic 1900]]"]
+quelle: ["Vereinsbuch_Fussball"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Struan Rankin
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+29 Jahre · Innenverteidiger · Firbrook Athletic 1900
+
+## Stichworte
+- aus Firbrook, Kirchacker
+- kopfballstark, Sohn eines Fahrdienstleiters; der Mann aus dem Tal neben dem Kapitän
+
+## Verbunden mit
+- [[Firbrook Athletic 1900]]
+
+## Fundstellen
+- [[Vereinsbuch_Fussball#Kader der Saison]]

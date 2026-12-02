@@ -5,7 +5,7 @@ aliases: []
 alter: 55
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Chris Tus
@@ -13,14 +13,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-55 Jahre · Küster der Kirche · Unterstadt
+55 Jahre · Küster der Kirche · Alte Unterstadt · Unterstadt
 
 ## Stichworte
 - schließt um sechs die Kirche auf, stellt die Kerzen auf und läutet; den Witz über seinen Namen hört er seit fünfzig Jahren, und er antwortet immer gleich: „Nur der Küster.“
 - Zieht in der längsten Nacht als Erster am Glockenseil, wenn oben das Sonnenfeuer brennt
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Fergal Daly]] · [[Nerys Bowen]] · [[Pfarrer Ciarán Lebrun]]
+- [[Unterstadt]] · [[Ciarán Lebrun]] · [[Fergal Daly]] · [[Nerys Bowen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]
+- [[Viertelband_Nord#13 · Menschen]]

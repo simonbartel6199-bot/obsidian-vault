@@ -5,7 +5,7 @@ aliases: []
 alter: 71
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ivar Dahl
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-71 Jahre · Laternenwärter am Burgweg · Unterstadt
+71 Jahre · Laternenwärter am Burgweg · Burg und Burgweg · Unterstadt
 
 ## Stichworte
 - geht jeden Abend den Burgweg hinauf und sieht nach den Laternen auf den Steinpfosten, auch seit sie von selbst angehen
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
+- [[Viertelband_Nord#13 · Menschen]]

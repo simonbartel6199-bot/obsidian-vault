@@ -5,7 +5,7 @@ aliases: []
 alter: 47
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Falko Burkhardt
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-47 Jahre · Bäckerei mit Café · Kirchacker
+47 Jahre · Bäckerei mit Café · Eannaplatz und Feldkirche · Kirchacker
 
 ## Stichworte
 - backt Roggenbrot und im Advent Stollen, den die halbe Stadt vorbestellt
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]
+- [[Viertelband_Ost#13 · Menschen]]

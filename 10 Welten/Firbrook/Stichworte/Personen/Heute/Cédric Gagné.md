@@ -5,7 +5,7 @@ aliases: []
 alter: 45
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Cédric Gagné
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-45 Jahre · Metzgerei · Kirchacker
+45 Jahre · Metzgerei · Eannaplatz und Feldkirche · Kirchacker
 
 ## Stichworte
 - verkauft Fleisch und Wurst von den Höfen am Rand und an Spieltagen die Bratwürste für die Stände vor dem Stadion
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]
+- [[Viertelband_Ost#13 · Menschen]]

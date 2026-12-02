@@ -5,7 +5,7 @@ aliases: []
 alter: 49
 viertel: ["[[Candlewick]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Dale Hogan
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Briefträger · Candlewick
+49 Jahre · Briefträger · Main Street · Candlewick
 
 ## Stichworte
 - trägt die Post vom General Store zu Fuß den Hang hinauf, jeden Tag, auch wenn der Schnee hüfthoch liegt
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]
+- [[Ortsband_Candlewick#7 · Menschen]]

@@ -5,7 +5,7 @@ aliases: []
 alter: 35
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Saoirse Duffy
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-35 Jahre · Grundschullehrerin · Gartenfeld
+35 Jahre · Grundschullehrerin · Im Wohngebiet am Rand · Gartenfeld
 
 ## Stichworte
 - unterrichtet die dritte Klasse an der Grundschule im Wohngebiet und erzählt ihren Kindern jedes Jahr die Geschichte vom Gärtnerweiler
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

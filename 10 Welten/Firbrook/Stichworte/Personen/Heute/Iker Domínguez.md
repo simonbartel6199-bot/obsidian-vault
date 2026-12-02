@@ -5,7 +5,7 @@ aliases: []
 alter: 19
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Personenband_Feuerwehr"]
+quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Iker Domínguez
@@ -13,9 +13,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-19 Jahre · . Seit 2019 dabei, 7 Jahre, Stufe 1, AL·EX 019 · Feuerwehrmann-Anwärter, Truppmann 1 — in der Jugendfeuerwehr seit 2019, aktiv seit 2025 · Freiwillige Feuerwehr der Stadt
+19 Jahre · Feuerwehrmann-Anwärter · . Seit 2019 dabei, 7 Jahre, Stufe 1, AL·EX 019 · Feuerwehrmann-Anwärter, Truppmann 1 — in der Jugendfeuerwehr seit 2019, aktiv seit 2025 · Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
+- Truppmann 1
+- ja
 - Groß und schlaksig, schmales Gesicht mit ersten Bartstoppeln, dunkle Haare kurz an den Seiten und oben wild, immer hungrig
 - Auszubildender Zimmerer im Betrieb, in dem Henrik Jacobsen arbeitet; wohnt bei den Eltern in Kirchacker
 - Jüngster im harten Kern, kam mit zwölf in die Jugendfeuerwehr, fährt mit dem Rad zur Wache und ist trotzdem oft vor den Autos da
@@ -24,4 +26,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]
 - [[Personenband_Feuerwehr#Weitere im harten Kern]]

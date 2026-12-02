@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 26
+viertel: []
+organisation: ["[[Firbrook HK]]"]
+quelle: ["Vereinsbuch_Handball"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Hanne Martens
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+26 Jahre · aus Neelville · Firbrook HK
+
+## Stichworte
+- beweglich, fängt jeden Ball
+
+## Verbunden mit
+- [[Firbrook HK]]
+
+## Fundstellen
+- [[Vereinsbuch_Handball#Kapitel 8 · Die Frauen: Kader]]

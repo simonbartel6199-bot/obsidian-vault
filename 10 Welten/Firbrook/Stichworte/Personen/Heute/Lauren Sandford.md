@@ -5,7 +5,7 @@ aliases: []
 alter: 44
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Lauren Sandford
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre · Physiotherapeutin · Neustadt
+44 Jahre · Physiotherapeutin · Diviciacosstraße und Pilgerstraße · Neustadt
 
 ## Stichworte
 - Praxis im Hinterhaus an der Diviciacosstraße, behandelt die Knie der Bergsteiger im Sommer und die Rücken der Schneeschipper im Winter
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]
+- [[Viertelband_Altstadt#13 · Menschen]]

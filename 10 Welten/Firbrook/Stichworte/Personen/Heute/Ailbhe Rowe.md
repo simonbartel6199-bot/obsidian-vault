@@ -5,7 +5,7 @@ aliases: []
 alter: 8
 viertel: ["[[Glenhaven]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ailbhe Rowe
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-8 Jahre · Schülerin · Glenhaven
+8 Jahre · Schülerin · Hintergassen · Glenhaven
 
 ## Stichworte
 - Tochter von Brett Rowe; sammelt im Herbst Zapfen an den Steinwällen und behauptet, einer davon sei vom Raben
@@ -23,3 +23,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hintergassen]]
+- [[Ortsband_Glenhaven#7 · Menschen]]

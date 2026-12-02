@@ -5,7 +5,7 @@ aliases: []
 alter: 37
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Pippa Worthington
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-37 Jahre · Pilotin des Rettungshubschraubers · Klosterbrunn
+37 Jahre · Pilotin des Rettungshubschraubers · Kurviertel · Klosterbrunn
 
 ## Stichworte
 - fliegt seit acht Jahren Einsätze in den Bergen, an der Rennstrecke und auf den Pässen und landet am liebsten auf der Liegewiese am Krankenhaus, „weil man dort winkt“
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kurviertel]]
+- [[Viertelband_Nordwest#13 · Menschen]]

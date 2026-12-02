@@ -5,7 +5,7 @@ aliases: []
 alter: 44
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Hayley Brooks
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre · Tierpflegerin im Tierheim · Fischerwiek
+44 Jahre · Tierpflegerin im Tierheim · Am Stadtrand · Fischerwiek
 
 ## Stichworte
 - kennt jedes Tier mit Namen und jeden, der eines abgeholt hat
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Stadtrand]]
+- [[Viertelband_West#13 · Menschen]]

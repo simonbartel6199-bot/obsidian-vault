@@ -5,7 +5,7 @@ aliases: []
 alter: 35
 viertel: ["[[Gartenfeld]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Personenband_Feuerwehr"]
+quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Wiebke Hansen-Feddersen
@@ -13,9 +13,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-35 Jahre · . Seit 2016 dabei, 10 Jahre, mit 25 nach einem Waldbrand in ihrem Revier, AL·EX 019 · Löschmeisterin, Truppführerin, Motorkettensäge, Fachberaterin Forst und Wald · Gartenfeld, Freiwillige Feuerwehr der Stadt
+35 Jahre · Löschmeisterin · . Seit 2016 dabei, 10 Jahre, mit 25 nach einem Waldbrand in ihrem Revier, AL·EX 019 · Löschmeisterin, Truppführerin, Motorkettensäge, Fachberaterin Forst und Wald · Gartenfeld, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
+- Truppführerin
+- Motorkettensäge
 - Mittelgroß und drahtig, wettergebräuntes Gesicht mit Lachfalten, dunkelblonde Haare zum langen Zopf, eine wetterfeste Jacke zu jeder Jahreszeit
 - Försterin im Stadtwald, verheiratet, zwei Kinder, wohnt in Gartenfeld
 - Kennt jeden Waldweg und jeden Löschteich im Tal
@@ -24,4 +26,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Gartenfeld]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]
 - [[Personenband_Feuerwehr#Weitere im harten Kern]]

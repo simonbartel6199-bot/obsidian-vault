@@ -9,6 +9,7 @@ BAND=sys.argv[2] if len(sys.argv)>2 else os.path.join(HIER,'..','claude')
 ORG={'Personenband_Feuerwehr':'Freiwillige Feuerwehr der Stadt','Organisationsband_Rettungsdienst':'Rettungsdienst der Stadt',
  'Organisationsband_Stadtverwaltung':'Stadtverwaltung Firbrook','Vereinsbuch_Fussball':'Firbrook Athletic 1900',
  'Vereinsbuch_Handball':'Firbrook HK','Themenband_Nahverkehr':'Firbrooker Verkehrsbetriebe'}
+BANDORT={'Ortsband_Glenhaven':'Glenhaven','Ortsband_Neelville':'Neelville','Ortsband_Candlewick':'Candlewick','Viertelband_Altstadt':'Neustadt','Viertelband_Gartenfeld':'Gartenfeld','Viertelband_Nord':'Unterstadt','Viertelband_Nordwest':'Klosterbrunn','Viertelband_Ost':'Kirchacker','Viertelband_West':'Fischerwiek'}
 ORTBAND={'Buch_der_Menschen_Firbrook','Buch_der_Menschen_Doerfer'}
 def clean(h): 
     h=re.sub(r'\s*\*\((?:Entwurf|offen)\)\*','',h); return h.replace('**','').replace('*','').strip()
@@ -49,6 +50,7 @@ def satz(t):
     t=t.strip()
     parts=re.split(r'(?<=[.!?“])\s+(?=[A-ZÄÖÜ„])',t) if ' · ' not in t else t.split(' · ')
     return [x.strip().rstrip('.') for x in parts if x.strip()]
+ZWEI_PERSONEN={'Fiete Ahlers'}  # von Simon bestätigt: zwei Personen
 os.makedirs(OUT,exist_ok=True); n=0
 for name,ps in by.items():
     alters=sorted({p['alter'] for p in ps})
@@ -56,11 +58,13 @@ for name,ps in by.items():
     for p in ps:
         if p['band'] in ORTBAND and len(p['kopf'])>1: viertel.append(clean(p['kopf'][1]))
         if p['band'] in ORG: orgs.append(ORG[p['band']])
+        if p['band'] in BANDORT: viertel.append(BANDORT[p['band']])
     for p in ps:
         w=wohnt(p['text'])
         if w: viertel.append(w)
     viertel=list(dict.fromkeys(viertel)); orgs=list(dict.fromkeys(orgs))
     alias=[name.replace('Dr. ','')] if name.startswith('Dr. ') else []
+    alias+=list(dict.fromkeys(p['titel']+' '+name for p in ps if p.get('titel')))
     fm=['---','typ: person','welt: "[[Firbrook]]"',f'aliases: {json.dumps(alias,ensure_ascii=False)}',
         f'alter: {alters[0] if len(alters)==1 else json.dumps(alters)}',
         'viertel: '+json.dumps(['[['+v+']]' for v in viertel],ensure_ascii=False),
@@ -70,7 +74,11 @@ for name,ps in by.items():
     rolle='; '.join(dict.fromkeys(p['rolle'].rstrip('.').strip() for p in ps if p['rolle'].strip()))
     body=[f'# {name}','','*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*','']
     if len(alters)>1:
-        body+=['> [!warning] Zwei Personen, ein Name *(offen)*','> Unter diesem Namen stehen zwei verschiedene Personen ('+', '.join(f"{p['alter']} Jahre im {p['band']}" for p in ps)+'). Zwei Personen dürfen nicht denselben Namen tragen; eine wird im Band umbenannt, danach bekommt jede ihre eigene Notiz.','']
+        liste=', '.join(f"{p['alter']} Jahre im {p['band']}" for p in ps)
+        if name in ZWEI_PERSONEN:
+            body+=['> [!warning] Zwei Personen, ein Name *(offen)*','> Unter diesem Namen stehen zwei verschiedene Personen ('+liste+'). Zwei Personen dürfen nicht denselben Namen tragen; eine wird im Band umbenannt, danach bekommt jede ihre eigene Notiz.','']
+        else:
+            body+=['> [!warning] Verschiedenes Alter *(offen)*','> In den Bänden stehen unter diesem Namen verschiedene Alter ('+liste+'). Offen ist, ob es eine Person mit einem Fehler im Alter ist oder zwei Personen mit demselben Namen.','']
     ort=', '.join(viertel+orgs)
     body+=['## Kurz',' · '.join([f"{'/'.join(map(str,alters))} Jahre"]+[r for r in rolle.split('; ')]+([ort] if ort else [])),'','## Stichworte']
     for p in ps:

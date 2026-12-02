@@ -5,7 +5,7 @@ aliases: []
 alter: 24
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Personenband_Feuerwehr"]
+quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Bjarne Iversen
@@ -13,13 +13,17 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-24 Jahre · seit 2020, 6 Jahre, AL·EX 019, Hauptfeuerwehrmann, Truppführer, Maschinist, Motorkettensäge, Wechsellader · Freiwillige Feuerwehr der Stadt
+24 Jahre · Hauptfeuerwehrmann · seit 2020, 6 Jahre, AL·EX 019, Hauptfeuerwehrmann, Truppführer, Maschinist, Motorkettensäge, Wechsellader · Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
+- Truppführer
+- Maschinist, Motorkettensäge, Wechsellader
+- Landwirt, im Sommer auf dem Hof gebunden
 - groß, breit, hellblonder Bürstenschnitt; Landwirt auf dem Getreidehof, kommt im Winter öfter als im Sommer
 
 ## Verbunden mit
 - [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]
 - [[Personenband_Feuerwehr#3 · Hauptwache · Erweiterter Kern]]

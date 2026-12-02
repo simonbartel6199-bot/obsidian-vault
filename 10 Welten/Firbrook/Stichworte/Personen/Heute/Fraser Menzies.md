@@ -5,7 +5,7 @@ aliases: []
 alter: 41
 viertel: ["[[Candlewick]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Fraser Menzies
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-41 Jahre · Elektriker · Candlewick
+41 Jahre · Elektriker · Hang · Candlewick
 
 ## Stichworte
 - hält die Leitungen im Dorf, die Lichter am Förderturm und die Pumpe im Stollen in Gang
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hang]]
+- [[Ortsband_Candlewick#7 · Menschen]]

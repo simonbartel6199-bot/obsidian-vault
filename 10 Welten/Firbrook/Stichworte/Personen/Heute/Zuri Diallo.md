@@ -5,7 +5,7 @@ aliases: []
 alter: 24
 viertel: ["[[Kirchacker]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Personenband_Feuerwehr"]
+quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Zuri Diallo
@@ -13,9 +13,12 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-24 Jahre · . Seit 2014 dabei, 12 Jahre, Stufe 1, AL·EX 019 · Löschmeisterin, Truppführerin, Jugendfeuerwehrwartin, Motorkettensäge · Kirchacker, Freiwillige Feuerwehr der Stadt
+24 Jahre · Löschmeisterin · . Seit 2014 dabei, 12 Jahre, Stufe 1, AL·EX 019 · Löschmeisterin, Truppführerin, Jugendfeuerwehrwartin, Motorkettensäge · Kirchacker, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
+- Truppführerin
+- Jugendfeuerwehrwartin, Motorkettensäge
+- ja
 - Mittelgroß und schlank, rundes Gesicht mit Grübchen, lange Braids, die sie im Einsatz zu einem Knoten dreht; große Kopfhörer um den Hals
 - Erzieherin in einer Kita in Kirchacker, ledig, wohnt in Kirchacker
 - Kommt aus der Jugendfeuerwehr und betreut sie jetzt selbst mit
@@ -24,4 +27,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]
 - [[Personenband_Feuerwehr#Weitere im harten Kern]]

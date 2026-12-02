@@ -5,7 +5,7 @@ aliases: []
 alter: 8
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Mila Kowalski
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-8 Jahre · Schülerin · Gartenfeld
+8 Jahre · Schülerin · Im Wohngebiet am Rand · Gartenfeld
 
 ## Stichworte
 - geht in die Klasse von Saoirse Duffy und wohnt in einem der Gärtnerhöfe
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

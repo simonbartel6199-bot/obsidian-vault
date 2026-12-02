@@ -5,7 +5,7 @@ aliases: []
 alter: 64
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Craig Cunningham
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-64 Jahre · Hausmeister des Schulzentrums · Fischerwiek
+64 Jahre · Hausmeister des Schulzentrums · Schulzentrum · Fischerwiek
 
 ## Stichworte
 - hat die Schlüssel zu vier Bauten und dem Uhrenturm und zieht jeden Montag das Uhrwerk auf
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]
+- [[Viertelband_West#13 · Menschen]]

@@ -5,7 +5,7 @@ aliases: []
 alter: 48
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Leanne McArthur
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-48 Jahre · Pflegerin im Krankenhaus über dem Kanal · Fischerwiek
+48 Jahre · Pflegerin im Krankenhaus über dem Kanal · Bunte Reihe · Fischerwiek
 
 ## Stichworte
 - fährt zu jedem Nachtdienst mit dem Rad über die Brücke am Aubry-Ring und kommt morgens heim, wenn die Schüler kommen
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
+- [[Viertelband_West#13 · Menschen]]

@@ -5,7 +5,7 @@ aliases: []
 alter: 12
 viertel: ["[[Candlewick]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Fia Rees
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-12 Jahre · Schülerin · Candlewick
+12 Jahre · Schülerin · Hang · Candlewick
 
 ## Stichworte
 - ist aus der Dorfschule herausgewachsen und fährt seit dem Sommer mit Lachlan Weir hinunter
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hang]]
+- [[Ortsband_Candlewick#7 · Menschen]]

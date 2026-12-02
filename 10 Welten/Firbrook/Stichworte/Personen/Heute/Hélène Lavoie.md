@@ -5,7 +5,7 @@ aliases: []
 alter: 43
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Hélène Lavoie
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-43 Jahre · Spedition Lavoie · Gartenfeld
+43 Jahre · Spedition Lavoie · Gewerbe an der Bahn und Güterbahnhof · Gartenfeld
 
 ## Stichworte
 - führt die Spedition, die die Waggons vom Güterbahnhof auf Lastwagen und Alke-Transporter für die engen Gassen umlädt
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

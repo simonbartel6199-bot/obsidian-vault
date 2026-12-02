@@ -5,7 +5,7 @@ aliases: []
 alter: 54
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Bronwyn Davies
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-54 Jahre · Buchhandlung Davies · Neustadt
+54 Jahre · Buchhandlung Davies · Am Hauptplatz · Neustadt
 
 ## Stichworte
 - führt den Laden in einem Bürgerhaus am Westbogen in vierter Generation, seit 1871 im selben Haus
@@ -25,3 +25,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]
+- [[Viertelband_Altstadt#13 · Menschen]]

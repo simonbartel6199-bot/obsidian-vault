@@ -5,7 +5,7 @@ aliases: []
 alter: 47
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Imke Hinrichs
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-47 Jahre · Bäckerei Hinrichs · Neustadt
+47 Jahre · Bäckerei Hinrichs · Untertorstraße und Salzstraße · Neustadt
 
 ## Stichworte
 - backt gleich innen am Untertor mit Mehl vom Boudreau-Hof
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
+- [[Viertelband_Altstadt#13 · Menschen]]

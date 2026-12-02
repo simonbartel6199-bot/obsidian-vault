@@ -5,7 +5,7 @@ aliases: []
 alter: 36
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Finola MacLean
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-36 Jahre · Gärtnerei MacLean · Gartenfeld
+36 Jahre · Gärtnerei MacLean · Im Wohngebiet am Rand · Gartenfeld
 
 ## Stichworte
 - führt die Gärtnerei als vierte Generation, mit Beeten, Gewächshäusern und Hofladen im Block nördlich des Bahnhofs
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

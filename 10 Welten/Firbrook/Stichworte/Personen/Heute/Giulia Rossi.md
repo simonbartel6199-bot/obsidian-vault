@@ -5,7 +5,7 @@ aliases: []
 alter: 48
 viertel: ["[[Kirchacker]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Personenband_Feuerwehr"]
+quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Giulia Rossi
@@ -13,9 +13,12 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-48 Jahre · . Seit 1990 dabei, 36 Jahre, Stufe 1, AL·EX 015 · Hauptlöschmeisterin, Truppführerin, Maschinistin, Sanitätsdienst · Kirchacker, Freiwillige Feuerwehr der Stadt
+48 Jahre · Hauptlöschmeisterin · . Seit 1990 dabei, 36 Jahre, Stufe 1, AL·EX 015 · Hauptlöschmeisterin, Truppführerin, Maschinistin, Sanitätsdienst · Kirchacker, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
+- Truppführerin
+- Maschinistin, Sanitätsdienst
+- ja
 - Mittelgroß und aufrecht, ovales Gesicht mit Lachfalten um die Augen, dunkle Haare zum Bob, die ersten grauen Fäden lässt sie stehen
 - Buchhalterin bei einem Handwerksbetrieb in Kirchacker, verheiratet, ein Kind, wohnt in Kirchacker; ihre Schwiegermutter Annunziata ist in der Ehrenabteilung
 - Erfahrenste im harten Kern außerhalb der Führung; führt die Kasse der Wehr und die des Fördervereins in zwei verschiedenen Ordnern, die niemand verwechseln darf
@@ -24,4 +27,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]
 - [[Personenband_Feuerwehr#Weitere im harten Kern]]

@@ -3,7 +3,7 @@ typ: person
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "1763–1923 (Jahreszahlen in den Fundstellen)"
-quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Ortsband_Candlewick", "Viertelband_Nord", "Viertelband_Nordwest"]
+quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nord", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Isla
@@ -24,7 +24,7 @@ Isla, die Tochter eines Tuchhändlers, hat bei einem Mönch heimlich lesen geler
 - *Was das bedeutet:* Die Hochschule ist im Stil des Klosters gebaut, aber jünger; das Standbild in der Torhalle erinnert an Isla.
 - 1763 · Die Klosterschule: Abt Adrien gründet sie; Isla unterrichtet dort und öffnet sie den Mädchen.
 - Die Hochschule trägt den Namen der Isla, die 1763 an der Klosterschule unterrichtete und sie den Mädchen öffnete.
-- … weitere 13 Stellen in den Fundstellen
+- … weitere 12 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Seren Ó Riain]] · [[Roderick Lamont]] · [[René Gaillard]] · [[Martha Dunne]] · [[Gregor Urquhart]] · [[Colin Sweeney]] · [[Bridget Maxwell]] · [[Abt Aodh]] · [[Agnes McQueen]] · [[Abt Adrien]]
@@ -37,7 +37,6 @@ Isla, die Tochter eines Tuchhändlers, hat bei einem Mönch heimlich lesen geler
 - [[Geschichtsbuch#Die Klosterschule (1763)]]
 - [[Geschichtsbuch#Der Bürgeraufstand (1848)]]
 - [[Geschichtsbuch#Die Hochschule (1923)]]
-- [[Ortsband_Candlewick#7 · Menschen]]
 - [[Viertelband_Nord#1848 · Vor dem Burgtor]]
 - [[Viertelband_Nordwest#1763 · Die Klosterschule]]
 - [[Viertelband_Nordwest#Die Straßen]]

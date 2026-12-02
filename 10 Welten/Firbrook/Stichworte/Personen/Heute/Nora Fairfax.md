@@ -5,7 +5,7 @@ aliases: []
 alter: 9
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Nora Fairfax
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-9 Jahre · Schülerin an der Grundschule Unterstadt · Unterstadt
+9 Jahre · Schülerin an der Grundschule Unterstadt · An der Ategnatastraße · Unterstadt
 
 ## Stichworte
 - Tochter von Gemma und Owain Fairfax; geht jeden Morgen die Nualastraße entlang zur Schule und winkt dabei Werner G
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
+- [[Viertelband_Nord#13 · Menschen]]

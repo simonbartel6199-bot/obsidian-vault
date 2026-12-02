@@ -5,7 +5,7 @@ aliases: []
 alter: 46
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Timothy Blackwood
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-46 Jahre · Organist an der Kathedrale · Neustadt
+46 Jahre · Organist an der Kathedrale · Diviciacosstraße und Pilgerstraße · Neustadt
 
 ## Stichworte
 - wohnt in einem Fachwerkhaus an der Pilgerstraße mit Blick auf das Querhaus
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]
+- [[Viertelband_Altstadt#13 · Menschen]]

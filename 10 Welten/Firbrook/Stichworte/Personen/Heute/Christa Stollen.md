@@ -5,7 +5,7 @@ aliases: []
 alter: 57
 viertel: ["[[Candlewick]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Christa Stollen
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-57 Jahre · Bäckerin · Candlewick
+57 Jahre · Bäckerin · Main Street · Candlewick
 
 ## Stichworte
 - backt in der Backstube hinter dem General Store Brot für das Dorf und Kuchen für das Café
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]
+- [[Ortsband_Candlewick#7 · Menschen]]

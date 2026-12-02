@@ -5,7 +5,7 @@ aliases: []
 alter: 55
 viertel: ["[[Candlewick]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Rainer Zufall
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-55 Jahre · Ranger im Nationalpark · Candlewick
+55 Jahre · Ranger im Nationalpark · Hang · Candlewick
 
 ## Stichworte
 - betreut den Bergwald um den Miner's Lake und die Wanderwege zum Pilgrims Pass
@@ -25,3 +25,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hang]]
+- [[Ortsband_Candlewick#7 · Menschen]]

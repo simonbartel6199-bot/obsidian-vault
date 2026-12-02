@@ -5,7 +5,7 @@ aliases: []
 alter: 47
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Gesa Thomsen
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-47 Jahre · Marktleiterin des Wiekmarkts · Fischerwiek
+47 Jahre · Marktleiterin des Wiekmarkts · Am Stadtrand · Fischerwiek
 
 ## Stichworte
 - hält die Regale voller Waren aus dem Tal und kennt jeden Hof, von dem sie kaufen
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Stadtrand]]
+- [[Viertelband_West#13 · Menschen]]

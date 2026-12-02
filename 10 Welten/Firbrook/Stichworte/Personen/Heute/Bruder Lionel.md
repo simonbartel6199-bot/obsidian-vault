@@ -5,7 +5,7 @@ aliases: []
 alter: 53
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Bruder Lionel
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-53 Jahre · Gästepater · Klosterbrunn
+53 Jahre · Gästepater · Kloster und Hochschule · Klosterbrunn
 
 ## Stichworte
 - empfängt an der Klosterpforte jeden Gast, wie es die Regel verlangt, als käme Christus selbst, und vergisst trotzdem nie, nach dem Gepäck zu fragen
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]
+- [[Viertelband_Nordwest#13 · Menschen]]

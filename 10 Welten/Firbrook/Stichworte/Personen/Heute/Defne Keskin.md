@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 19
+viertel: []
+organisation: ["[[Rettungsdienst der Stadt]]"]
+quelle: ["Organisationsband_Rettungsdienst"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Defne Keskin
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+19 Jahre · Helferin · Rettungsdienst der Stadt
+
+## Stichworte
+- Schnelleinsatzgruppen, ehrenamtlich
+
+## Verbunden mit
+- [[Rettungsdienst der Stadt]]
+
+## Fundstellen
+- [[Organisationsband_Rettungsdienst#Aufstellung]]

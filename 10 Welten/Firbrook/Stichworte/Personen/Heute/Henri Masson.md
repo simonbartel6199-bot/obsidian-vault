@@ -5,7 +5,7 @@ aliases: []
 alter: 16
 viertel: ["[[Neelville]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Henri Masson
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-16 Jahre · Schüler · Neelville
+16 Jahre · Schüler · Höfe · Neelville
 
 ## Stichworte
 - Sohn von Florent Masson; fährt mit der RB zum Gymnasium und am Nachmittag den Traktor
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]
+- [[Ortsband_Neelville#7 · Menschen]]

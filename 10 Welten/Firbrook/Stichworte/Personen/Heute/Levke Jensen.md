@@ -5,7 +5,7 @@ aliases: []
 alter: 29
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Levke Jensen
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-29 Jahre · Kellnerin im Hotel am Markt · Neustadt
+29 Jahre · Kellnerin im Hotel am Markt · Am Hauptplatz · Neustadt
 
 ## Stichworte
 - kam als Saisonkraft für einen Winter und ist nach dem ersten Lawinenwinter für immer geblieben
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]
+- [[Viertelband_Altstadt#13 · Menschen]]

@@ -5,7 +5,7 @@ aliases: []
 alter: 33
 viertel: ["[[Neelville]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Matthieu Leroux
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-33 Jahre · Ingenieur bei den Stadtwerken · Neelville
+33 Jahre · Ingenieur bei den Stadtwerken · Gassen · Neelville
 
 ## Stichworte
 - fährt jeden Morgen mit der RB in die Stadt und kümmert sich um das Stromnetz bis hinaus ins Vorland
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Gassen]]
+- [[Ortsband_Neelville#7 · Menschen]]

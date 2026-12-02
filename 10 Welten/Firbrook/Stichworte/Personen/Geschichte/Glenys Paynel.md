@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - Mitten in einem Block der Gassen baut die Ingenieurin Glenys Paynel den Wasserturm. 1866 legt der Rat außen den Altstadtring an und davor den Wallgarten; die Kaufmannswitwe Rhoslyn MacIain rettet die Mauer vor dem Abriss, stattdessen werden zwei Durchbrüche geschlagen.
 
 ## Verbunden mit
-- 
+- [[Rhoslyn MacIain]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-11 · Wasserturm · B]]

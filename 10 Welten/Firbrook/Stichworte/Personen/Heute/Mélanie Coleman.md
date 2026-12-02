@@ -5,7 +5,7 @@ aliases: []
 alter: 29
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Mélanie Coleman
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-29 Jahre · Postfiliale im Wiekmarkt · Fischerwiek
+29 Jahre · Postfiliale im Wiekmarkt · Am Stadtrand · Fischerwiek
 
 ## Stichworte
 - wiegt Pakete hinter dem Schalter neben der Kasse und schreibt Ansichtskarten für ältere Kunden, die nicht mehr gut sehen
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Stadtrand]]
+- [[Viertelband_West#13 · Menschen]]

@@ -5,7 +5,7 @@ aliases: []
 alter: 48
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Bruder Dominic
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-48 Jahre · Braumeister · Klosterbrunn
+48 Jahre · Braumeister · Kloster und Hochschule · Klosterbrunn
 
 ## Stichworte
 - braut im Brauhaus an der Südmauer Quellbock und Fionnáns Halbgefrorenes und führt samstags die Gäste durch den Sudraum
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]
+- [[Viertelband_Nordwest#13 · Menschen]]

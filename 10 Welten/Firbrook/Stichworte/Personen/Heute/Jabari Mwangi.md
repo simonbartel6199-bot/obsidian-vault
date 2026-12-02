@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 27
+viertel: []
+organisation: ["[[Firbrook Athletic 1900]]"]
+quelle: ["Vereinsbuch_Fussball"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Jabari Mwangi
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+27 Jahre · Rechtsverteidiger · Firbrook Athletic 1900
+
+## Stichworte
+- Kenianer
+- der schnellste Mann im Kader; läuft die ganze Seite rauf und runter
+
+## Verbunden mit
+- [[Firbrook Athletic 1900]]
+
+## Fundstellen
+- [[Vereinsbuch_Fussball#Kader der Saison]]

@@ -5,7 +5,7 @@ aliases: []
 alter: 35
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Solène Mercier
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-35 Jahre · Apothekerin an der Herluinstraße · Gartenfeld
+35 Jahre · Apothekerin an der Herluinstraße · Herluinstraße und Bahnhofsviertel · Gartenfeld
 
 ## Stichworte
 - kennt die Hälfte des Viertels mit Vornamen und alle Kinder mit Hustensaftsorte
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

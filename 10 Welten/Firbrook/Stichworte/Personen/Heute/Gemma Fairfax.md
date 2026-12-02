@@ -5,7 +5,7 @@ aliases: []
 alter: 42
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Gemma Fairfax
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-42 Jahre · Ärztin in der Notaufnahme · Unterstadt
+42 Jahre · Ärztin in der Notaufnahme · An der Ategnatastraße · Unterstadt
 
 ## Stichworte
 - fährt jeden Tag über die Ategnatastraße nach Klosterbrunn und kennt die Arena vor allem von den Abenden, an denen sie danach Dienst hat
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
+- [[Viertelband_Nord#13 · Menschen]]

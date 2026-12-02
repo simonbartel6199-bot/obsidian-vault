@@ -5,7 +5,7 @@ aliases: []
 alter: 27
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Personenband_Feuerwehr"]
+quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Simon Bartel
@@ -13,13 +13,18 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-27 Jahre · Gruppenführer · Brandmeister, Truppführer, Maschinist · Freiwillige Feuerwehr der Stadt
+27 Jahre · Brandmeister · Gruppenführer · Brandmeister, Truppführer, Maschinist · Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
+- Gruppenführer
+- Truppführer
+- Maschinist
+- *(offen)*
 - Aussehen, Beruf, Wohnort, seit wann dabei, Stufe, Helm und Eigenheit *(offen)*
 
 ## Verbunden mit
 - [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]
 - [[Personenband_Feuerwehr#Gruppenführerinnen und Gruppenführer]]

@@ -5,7 +5,7 @@ aliases: []
 alter: 79
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Edith Hinrichsen
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-79 Jahre · Bewohnerin · Fischerwiek
+79 Jahre · Bewohnerin · Bunte Reihe · Fischerwiek
 
 ## Stichworte
 - wohnt im Haus, das Solveig Sveinsson 1931 für ihre Eltern baute, und hat als Kind Edda Sveinsson beim Zeichnen der Pläne zugesehen
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
+- [[Viertelband_West#13 · Menschen]]

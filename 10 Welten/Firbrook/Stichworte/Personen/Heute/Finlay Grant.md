@@ -5,7 +5,7 @@ aliases: []
 alter: 40
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Finlay Grant
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-40 Jahre · Metzgerei Grant · Neustadt
+40 Jahre · Metzgerei Grant · Untertorstraße und Salzstraße · Neustadt
 
 ## Stichworte
 - dritte Generation, verkauft Weidefleisch vom Munro-Hof und räuchert die Wurst in der Kammer im Hof
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
+- [[Viertelband_Altstadt#13 · Menschen]]

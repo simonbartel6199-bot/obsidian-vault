@@ -5,7 +5,7 @@ aliases: []
 alter: 44
 viertel: ["[[Candlewick]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Sinéad Kearney
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre · Pflegerin im Krankenhaus · Candlewick
+44 Jahre · Pflegerin im Krankenhaus · Hang · Candlewick
 
 ## Stichworte
 - fährt mit dem ersten Passbus zur Frühschicht hinunter und mit dem letzten zurück
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hang]]
+- [[Ortsband_Candlewick#7 · Menschen]]

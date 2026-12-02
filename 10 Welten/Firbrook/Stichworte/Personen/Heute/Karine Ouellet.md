@@ -5,7 +5,7 @@ aliases: []
 alter: 47
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Karine Ouellet
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-47 Jahre · Schäferin · Kirchacker
+47 Jahre · Schäferin · Holzhäuser und Höfe · Kirchacker
 
 ## Stichworte
 - zieht mit der Herde über die Weiden am Rand und hilft bei den Höfen beim Scheren
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]
+- [[Viertelband_Ost#13 · Menschen]]

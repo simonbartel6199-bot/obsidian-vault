@@ -5,7 +5,7 @@ aliases: []
 alter: 55
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Petersson Findus
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-55 Jahre · Ehrenamtlicher im Tierheim · Fischerwiek
+55 Jahre · Ehrenamtlicher im Tierheim · Am Stadtrand · Fischerwiek
 
 ## Stichworte
 - geht jeden Morgen mit den Hunden den Ulfsring entlang und hat einen roten Kater, der ihm überallhin folgt
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Stadtrand]]
+- [[Viertelband_West#13 · Menschen]]

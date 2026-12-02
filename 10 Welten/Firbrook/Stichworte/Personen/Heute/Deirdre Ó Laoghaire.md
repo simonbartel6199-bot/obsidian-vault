@@ -5,7 +5,7 @@ aliases: []
 alter: 82
 viertel: ["[[Glenhaven]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Deirdre Ó Laoghaire
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-82 Jahre · Altbäuerin · Glenhaven
+82 Jahre · Altbäuerin · Höfe · Glenhaven
 
 ## Stichworte
 - stellte sich 1969 mit ihren Kühen auf die Zufahrt zur Baustelle und unterschrieb 1971 den Vergleich als Letzte (Geschichtsbuch 15)
@@ -25,3 +25,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]
+- [[Ortsband_Glenhaven#7 · Menschen]]

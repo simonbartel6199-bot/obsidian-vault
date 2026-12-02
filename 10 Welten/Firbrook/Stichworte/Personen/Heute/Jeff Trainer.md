@@ -5,7 +5,7 @@ aliases: []
 alter: 51
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Jeff Trainer
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-51 Jahre · Jugendtrainer · Kirchacker
+51 Jahre · Jugendtrainer · Stadion und Festwiese · Kirchacker
 
 ## Stichworte
 - trainiert ehrenamtlich die D-Jugend des Vereins auf dem Nebenplatz und ist unter der Woche Hausmeister der Grundschule Kirchacker; den Witz über seinen Namen hat er aufgegeben zu erklären
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]
+- [[Viertelband_Ost#13 · Menschen]]

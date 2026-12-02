@@ -5,7 +5,7 @@ aliases: []
 alter: 67
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Sylvie Gagnon
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-67 Jahre · Führerin im Museum im Roten Turm · Neustadt
+67 Jahre · Führerin im Museum im Roten Turm · Untertorstraße und Salzstraße · Neustadt
 
 ## Stichworte
 - ehrenamtlich, pensionierte Lehrerin
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
+- [[Viertelband_Altstadt#13 · Menschen]]

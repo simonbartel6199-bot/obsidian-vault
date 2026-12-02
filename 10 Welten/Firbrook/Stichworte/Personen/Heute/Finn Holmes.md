@@ -5,7 +5,7 @@ aliases: []
 alter: 24
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Finn Holmes
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-24 Jahre · Vereinsstand vor der Plattform West · Unterstadt
+24 Jahre · Vereinsstand vor der Plattform West · Arena und Arenapark · Unterstadt
 
 ## Stichworte
 - verkauft draußen vor dem Haupteingang Trikots, Schals und Karten für Eishockey und Handball, bei Schnee unter einem Schirm, und weiß vor allen anderen, wann ein Spiel ausverkauft ist
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Arena und Arenapark]]
+- [[Viertelband_Nord#13 · Menschen]]

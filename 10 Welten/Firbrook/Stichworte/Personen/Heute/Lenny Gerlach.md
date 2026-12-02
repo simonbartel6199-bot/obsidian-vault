@@ -5,7 +5,7 @@ aliases: []
 alter: 31
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Lenny Gerlach
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-31 Jahre · Elektriker bei den Stadtwerken · Fischerwiek
+31 Jahre · Elektriker bei den Stadtwerken · Bunte Reihe · Fischerwiek
 
 ## Stichworte
 - hängt im Advent mit der Hebebühne die Lichterketten in die Mehlbeeren an der Sveinssonstraße und zu Mittsommer die Lampions an die Maibäume
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
+- [[Viertelband_West#13 · Menschen]]

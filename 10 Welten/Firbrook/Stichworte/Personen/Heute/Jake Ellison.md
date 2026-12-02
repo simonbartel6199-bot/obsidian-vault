@@ -5,7 +5,7 @@ aliases: []
 alter: 28
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Jake Ellison
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-28 Jahre · Fanladen · Kirchacker
+28 Jahre · Fanladen · Stadion und Festwiese · Kirchacker
 
 ## Stichworte
 - verkauft Trikots, Schals und Karten und organisiert die Auswärtsfahrten
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]
+- [[Viertelband_Ost#13 · Menschen]]

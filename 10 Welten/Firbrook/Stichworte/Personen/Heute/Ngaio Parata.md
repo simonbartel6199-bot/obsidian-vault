@@ -5,7 +5,7 @@ aliases: []
 alter: 22
 viertel: []
 organisation: ["[[Rettungsdienst der Stadt]]", "[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Organisationsband_Rettungsdienst", "Personenband_Feuerwehr"]
+quelle: ["Organisationsband_Feuerwehr", "Organisationsband_Rettungsdienst", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ngaio Parata
@@ -13,9 +13,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-22 Jahre · Notfallsanitäterin in Ausbildung. Auch Freiwillige Feuerwehr · . Seit 2022 dabei, 4 Jahre, mit 18 parallel zur Ausbildung, Stufe 1, AL·EX 019 · Hauptfeuerwehrfrau, Truppführerin, Sanitätsdienst, Motorkettensäge · Rettungsdienst der Stadt, Freiwillige Feuerwehr der Stadt
+22 Jahre · Hauptfeuerwehrfrau · NotSan in Ausbildung · Notfallsanitäterin in Ausbildung. Auch Freiwillige Feuerwehr · . Seit 2022 dabei, 4 Jahre, mit 18 parallel zur Ausbildung, Stufe 1, AL·EX 019 · Hauptfeuerwehrfrau, Truppführerin, Sanitätsdienst, Motorkettensäge · Rettungsdienst der Stadt, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
+- Truppführerin
+- Sanitätsdienst, Motorkettensäge
+- ja
+- Ausbildung auf der Rettungswache, Schichtdienst
+- Rettungswache
+- Freiwillige Feuerwehr
 - Klein und sehnig, Nasenpiercing, dunkle Haare an den Seiten rasiert
 - Im letzten Ausbildungsjahr, angeleitet von Catrin Lockwood
 - Wohnt in einer WG in Kirchacker
@@ -28,5 +34,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Rettungsdienst der Stadt]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]
+- [[Organisationsband_Rettungsdienst#Aufstellung]]
 - [[Organisationsband_Rettungsdienst#Profile]]
 - [[Personenband_Feuerwehr#Weitere im harten Kern]]

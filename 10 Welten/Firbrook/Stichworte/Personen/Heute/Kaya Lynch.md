@@ -5,7 +5,7 @@ aliases: []
 alter: 23
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Kaya Lynch
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-23 Jahre · Lagerarbeiterin · Gartenfeld
+23 Jahre · Lagerarbeiterin · Gewerbe an der Bahn und Güterbahnhof · Gartenfeld
 
 ## Stichworte
 - arbeitet im Lagerhaus am Anschlussgleis und fährt den Gabelstapler schneller als alle Kollegen
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

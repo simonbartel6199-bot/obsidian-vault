@@ -6,6 +6,9 @@ D=sys.argv[1] if len(sys.argv)>1 else os.path.join(HIER,'..','claude')
 pros2=re.compile(r"^\s*- \*\*([A-ZÄÖÜÁÉÍÓÚ][\w'’.-]+(?: [\w'’.-]+){1,4}) \((\d{1,3})\)\*\*,\s*(.*?)\s+—\s+(.*)$")
 pros=re.compile(r"^\s*(?:> |- )?\*\*([A-ZÄÖÜÁÉÍÓÚ][\w'’.-]+(?: [\w'’.-]+){1,4}) \((\d{1,3})\)(.*?)\*\*\s*[—.]?\s*(.*)$")
 out=[]
+ROLLEN=r'(?:Ortsbürgermeister(?:in)?|Pfarrer(?:in)?|Pastor(?:in)?|Lehrer(?:in)?|Wehrführer(?:in)?|Stellvertreter(?:in)?|Gerätewart(?:in)?|Vorsitzende[r]?)'
+ZELLE=re.compile(r"(?:^|, )("+ROLLEN+r" )?([A-ZÄÖÜÁÉÍÓÚ][\w'’-]+(?: (?:Ó |Ní |Mac|de |la )?[A-ZÄÖÜÁÉÍÓÚ][\w'’-]+){1,2}) \((\d{1,3})\)")
+PAAR=re.compile(r"^\*\*([A-ZÄÖÜ][\w'’-]+) \((\d{1,3})\) und ([A-ZÄÖÜ][\w'’-]+) ([A-ZÄÖÜ][\w'’-]+) \((\d{1,3})\),\s*(.*?)\*\*\s*—\s*(.*)$")
 for fn in sorted(os.listdir(D)):
     if not fn.endswith('.md'): continue
     band=fn[:-3]; heads={}; cur=[None]*7; header=None
@@ -17,19 +20,43 @@ for fn in sorted(os.listdir(D)):
         sect=[h for h in cur if h]
         if l.startswith('|'):
             cells=[c.strip() for c in l.strip('|').split('|')]
-            if cells[:2]==['Name','Alter']: header=cells; continue
+            if 'Name' in cells and 'Alter' in cells: header=cells; continue
             if set(l)<=set('|-: '): continue
-            if header and len(cells)>=3:
-                mm=re.match(r'^\*\*(.+?)\*\*$',cells[0])
-                if mm and re.match(r'^\d{1,3}$',cells[1]):
-                    out.append(dict(name=mm.group(1),alter=int(cells[1]),rolle=cells[2],text=' · '.join(cells[3:]),band=band,abschnitt=sect[-1] if sect else '',kopf=sect,zeile=i+1,art='tabelle'))
+            if header and len(cells)==len(header):
+                ni=header.index('Name'); ai=header.index('Alter')
+                mm=re.match(r'^\*{0,2}([A-ZÄÖÜÁÉÍÓÚ][^*|()]+?)\*{0,2}(?:\s*\([^)]*\))?$',cells[ni])
+                if mm and re.match(r'^\d{1,3}$',cells[ai]):
+                    rest=[c for j,c in enumerate(cells) if j not in (ni,ai) and header[j] not in ('Nr.','Nr') and c]
+                    out.append(dict(name=mm.group(1).strip(),alter=int(cells[ai]),rolle=rest[0] if rest else '',text=' · '.join(rest[1:]),band=band,abschnitt=sect[-1] if sect else '',kopf=sect,zeile=i+1,art='tabelle'))
+                    continue
+            # Zellen der Form "Rolle Name Nachname (Alter)"
+            for c in cells:
+                for mz in ZELLE.finditer(c.replace('**','')):
+                    rolle,name,alter=mz.groups()
+                    zeile=[x.replace('**','') for x in cells if x!=c]
+                    out.append(dict(name=name,alter=int(alter),rolle=(rolle or '').strip() or (zeile[0] if zeile else ''),text=' · '.join(zeile[1:]) if not rolle else '',band=band,abschnitt=sect[-1] if sect else '',kopf=sect,zeile=i+1,art='zelle'))
             continue
         else: header=None
+        mp=PAAR.match(l)
+        if mp:
+            v1,a1,v2,nn,a2,rolle,text=mp.groups()
+            for v,a in ((v1,a1),(v2,a2)):
+                out.append(dict(name=v+' '+nn,alter=int(a),rolle=rolle,text=text,band=band,abschnitt=sect[-1] if sect else '',kopf=sect,zeile=i+1,art='paar'))
+            continue
         m=pros.match(l) or pros2.match(l)
         if m:
             name,alter,rest,text=m.groups()
             rest=rest.lstrip(', ').strip()
+            if not rest and text.startswith(','):
+                teil=text.lstrip(', ').split(' — ',1)
+                rest,text=(teil[0],teil[1]) if len(teil)==2 else ('',teil[0])
             out.append(dict(name=name,alter=int(alter),rolle=rest,text=text.strip(),band=band,abschnitt=sect[-1] if sect else '',kopf=sect,zeile=i+1,art='prosa'))
+TITEL=re.compile(r'^(?:Bürgermeister(?:in)?|Beigeordnete[r]?|Ortsbürgermeister(?:in)?|Pfarrer(?:in)?|Pastor(?:in)?) ')
+KEINE={'Obergaden Langhaus'}
+for p in out:
+    t=TITEL.match(p['name'])
+    if t: p['titel']=t.group(0).strip(); p['name']=p['name'][t.end():]
+out=[p for p in out if p['name'] not in KEINE]
 json.dump(out,open(os.path.join(HIER,'personen.json'),'w'),ensure_ascii=False,indent=1)
 c=collections.Counter(p['band'] for p in out); print(len(out)); print(c)
 by=collections.defaultdict(list)

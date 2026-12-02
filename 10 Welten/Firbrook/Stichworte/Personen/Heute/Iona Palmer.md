@@ -5,7 +5,7 @@ aliases: []
 alter: 29
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Iona Palmer
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-29 Jahre · Turmcafé · Unterstadt
+29 Jahre · Turmcafé · Burg und Burgweg · Unterstadt
 
 ## Stichworte
 - backt Kuchen und Scones in Wohnturm 6 und hat die Fensterplätze mit Blick über das Tal; im Winter die erste Adresse nach der Führung
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
+- [[Viertelband_Nord#13 · Menschen]]

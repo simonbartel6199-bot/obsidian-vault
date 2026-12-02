@@ -5,7 +5,7 @@ aliases: []
 alter: 78
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Knud Ingwersen
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-78 Jahre · Stammtisch im Gasthaus Zum Netz · Fischerwiek
+78 Jahre · Stammtisch im Gasthaus Zum Netz · Altwiek · Fischerwiek
 
 ## Stichworte
 - fischt als Einziger noch an der Firwater, mit Reuse und Lizenz der Stadt, und bringt Tjark Eriksson im Herbst die Saiblinge
@@ -25,3 +25,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Altwiek]]
+- [[Viertelband_West#13 · Menschen]]

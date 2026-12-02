@@ -5,7 +5,7 @@ aliases: []
 alter: 28
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Milan Larsen
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-28 Jahre · Bewohner über der Metzgerei · Fischerwiek
+28 Jahre · Bewohner über der Metzgerei · Sveinssonstraße · Fischerwiek
 
 ## Stichworte
 - ist aus dem Elternhaus in der Bunten Reihe in den zweiten Stock an der Sveinssonstraße gezogen, „wo was los ist“, und arbeitet von dort aus für eine Firma außerhalb des Tals
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]
+- [[Viertelband_West#13 · Menschen]]

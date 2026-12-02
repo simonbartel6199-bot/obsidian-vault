@@ -5,7 +5,7 @@ aliases: []
 alter: 45
 viertel: ["[[Neelville]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Nadège Roussel
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-45 Jahre · Führerin an der Burgruine · Neelville
+45 Jahre · Führerin an der Burgruine · Anger · Neelville
 
 ## Stichworte
 - führt im Sommer die Gäste vom Dampfzug zu *Caisteal Nèill* hinauf und erzählt dabei die Geschichte des Hauses Néel, mit allen Niederlagen
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Anger]]
+- [[Ortsband_Neelville#7 · Menschen]]

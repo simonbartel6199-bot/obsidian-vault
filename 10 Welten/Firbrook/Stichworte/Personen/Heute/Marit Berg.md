@@ -5,7 +5,7 @@ aliases: []
 alter: 34
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Marit Berg
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-34 Jahre · Laden für Zeitungen und Bücher in der Kuppelhalle · Gartenfeld
+34 Jahre · Laden für Zeitungen und Bücher in der Kuppelhalle · Am Bahnhof · Gartenfeld
 
 ## Stichworte
 - schließt um fünf Uhr auf, eine Stunde vor dem ersten Zug, „weil die Zeitungen sonst ohne mich anfangen“
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Bahnhof]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

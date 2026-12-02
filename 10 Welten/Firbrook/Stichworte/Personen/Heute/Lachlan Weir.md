@@ -5,7 +5,7 @@ aliases: []
 alter: 17
 viertel: ["[[Candlewick]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Lachlan Weir
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-17 Jahre · Schüler am MacCorquodale-Gymnasium · Candlewick
+17 Jahre · Schüler am MacCorquodale-Gymnasium · Hang · Candlewick
 
 ## Stichworte
 - fährt jeden Morgen mit dem Passbus hinunter und kommt als Letzter wieder hinauf
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hang]]
+- [[Ortsband_Candlewick#7 · Menschen]]

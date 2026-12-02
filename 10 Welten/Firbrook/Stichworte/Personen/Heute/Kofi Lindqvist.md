@@ -26,6 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Gartenfeld]] · [[Stadtverwaltung Firbrook]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Stadtverwaltung#Führung]]
 - [[Organisationsband_Stadtverwaltung#6 · Personal]]
 - [[Personenband_Feuerwehr#A-Dienst (nicht Mitglied der Wehr)]]
 - [[Stadtbuch#7 · Menschen]]

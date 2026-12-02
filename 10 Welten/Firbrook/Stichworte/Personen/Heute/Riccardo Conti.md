@@ -5,7 +5,7 @@ aliases: []
 alter: 38
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Riccardo Conti
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-38 Jahre · Mechaniker bei den Verkehrsbetrieben · Kirchacker
+38 Jahre · Mechaniker bei den Verkehrsbetrieben · Holzhäuser und Höfe · Kirchacker
 
 ## Stichworte
 - arbeitet im Betriebshof an der Isabeaustraße an den Straßenbahnen und hat sich hinter seinem blauen Holzhaus eine eigene kleine Werkstatt gebaut
@@ -23,3 +23,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]
+- [[Viertelband_Ost#13 · Menschen]]

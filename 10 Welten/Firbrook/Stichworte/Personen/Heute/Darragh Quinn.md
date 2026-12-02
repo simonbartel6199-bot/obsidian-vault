@@ -5,7 +5,7 @@ aliases: []
 alter: 34
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Personenband_Feuerwehr"]
+quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Darragh Quinn
@@ -13,13 +13,16 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-34 Jahre · seit 2016, 10 Jahre, AL·EX 019, Hauptfeuerwehrmann, Truppführer, Motorkettensäge · Freiwillige Feuerwehr der Stadt
+34 Jahre · Hauptfeuerwehrmann · seit 2016, 10 Jahre, AL·EX 019, Hauptfeuerwehrmann, Truppführer, Motorkettensäge · Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
+- Truppführer
+- Motorkettensäge
 - groß, hager, rote Bartstoppeln, schütteres Haar; Brauer in der Altstadt, bringt zum Jahresabschluss ein Fass, das er „Löschwasser“ nennt
 
 ## Verbunden mit
 - [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]
 - [[Personenband_Feuerwehr#3 · Hauptwache · Erweiterter Kern]]

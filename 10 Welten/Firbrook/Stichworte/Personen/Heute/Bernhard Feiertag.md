@@ -13,9 +13,10 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-61 Jahre · Leitung der Schnelleinsatzgruppen. Ehrenamtlich · Kirchacker, Rettungsdienst der Stadt
+61 Jahre · Leitung der Schnelleinsatzgruppen · Leitung der Schnelleinsatzgruppen. Ehrenamtlich · Kirchacker, Rettungsdienst der Stadt
 
 ## Stichworte
+- Schnelleinsatzgruppen, ehrenamtlich
 - Groß und schmal, volles weißes Haar
 - Sachbearbeiter im Bürgerbüro; gehörte zu den ersten Ehrenamtlichen, als die Malteser ins Tal kamen
 - Verheiratet, drei erwachsene Kinder, wohnt in Kirchacker
@@ -25,4 +26,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Kirchacker]] · [[Rettungsdienst der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Rettungsdienst#Aufstellung]]
 - [[Organisationsband_Rettungsdienst#Profile]]

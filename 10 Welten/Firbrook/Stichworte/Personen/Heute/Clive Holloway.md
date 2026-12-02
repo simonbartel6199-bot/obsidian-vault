@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-60 Jahre · Erster Beigeordneter, Dezernat II · Erster Beigeordneter · Stadtverwaltung Firbrook
+60 Jahre · Erster Beigeordneter, Dezernat II, allgemeiner Vertreter · Erster Beigeordneter, Dezernat II · Erster Beigeordneter · Stadtverwaltung Firbrook
 
 ## Stichworte
 - hat drei Bürgermeister kommen und gehen sehen und kennt jede Akte; gilt als der eigentliche Herr der Verwaltung
@@ -22,5 +22,6 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Stadtverwaltung Firbrook]]
 
 ## Fundstellen
+- [[Organisationsband_Stadtverwaltung#Führung]]
 - [[Organisationsband_Stadtverwaltung#6 · Personal]]
 - [[Stadtbuch#7 · Menschen]]

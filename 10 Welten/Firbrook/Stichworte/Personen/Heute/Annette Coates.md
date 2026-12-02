@@ -5,7 +5,7 @@ aliases: []
 alter: 61
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Annette Coates
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-61 Jahre · Weberin im Nebenhaus · Fischerwiek
+61 Jahre · Weberin im Nebenhaus · Bunte Reihe · Fischerwiek
 
 ## Stichworte
 - webt Läufer und Decken in den Farben der Bunten Reihe und hat für jedes Haus ihrer Straße schon einen gemacht
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
+- [[Viertelband_West#13 · Menschen]]

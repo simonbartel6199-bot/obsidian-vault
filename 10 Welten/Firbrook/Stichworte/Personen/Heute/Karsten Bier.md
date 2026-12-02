@@ -5,7 +5,7 @@ aliases: []
 alter: 52
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Karsten Bier
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Zapfer im Gasthaus an der Salzbrücke · Neustadt
+52 Jahre · Zapfer im Gasthaus an der Salzbrücke · Untertorstraße und Salzstraße · Neustadt
 
 ## Stichworte
 - steht seit zwanzig Jahren bei Doyle hinter dem Tresen und hat sich jeden Witz über seinen Namen angehört, die meisten zweimal
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
+- [[Viertelband_Altstadt#13 · Menschen]]

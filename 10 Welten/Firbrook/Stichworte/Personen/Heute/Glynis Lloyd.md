@@ -5,7 +5,7 @@ aliases: []
 alter: 67
 viertel: ["[[Candlewick]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Glynis Lloyd
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-67 Jahre · Organistin · Candlewick
+67 Jahre · Organistin · Hang · Candlewick
 
 ## Stichworte
 - spielt die kleine Orgel der Holzkirche und im Advent im Stollen auf einem Harmonium, das die Männer vom Grubenverein jedes Jahr hinauftragen
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hang]]
+- [[Ortsband_Candlewick#7 · Menschen]]

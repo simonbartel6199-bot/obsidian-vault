@@ -5,7 +5,7 @@ aliases: []
 alter: 25
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Alfie Eastwood
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-25 Jahre · Hausmeister der Stadtverwaltung · Klosterbrunn
+25 Jahre · Hausmeister der Stadtverwaltung · An der Ategnatastraße · Klosterbrunn
 
 ## Stichworte
 - schließt um halb sieben die Tür unter der Kuppel auf und steigt jeden Montag hinauf zur Laterne, um die Wetterfahne zu ölen, wie es ihm sein Vorgänger beigebracht hat
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
+- [[Viertelband_Nordwest#13 · Menschen]]

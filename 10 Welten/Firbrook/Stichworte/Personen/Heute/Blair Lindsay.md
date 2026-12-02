@@ -5,7 +5,7 @@ aliases: []
 alter: 31
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Blair Lindsay
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-31 Jahre · Malerin · Neustadt
+31 Jahre · Malerin · Am Speicherufer · Neustadt
 
 ## Stichworte
 - Atelier im obersten Geschoss eines Speichers, malt die Dächer der Neustadt vom Kranbalken aus
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]
+- [[Viertelband_Altstadt#13 · Menschen]]

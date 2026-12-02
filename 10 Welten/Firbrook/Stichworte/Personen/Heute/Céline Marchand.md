@@ -5,7 +5,7 @@ aliases: []
 alter: 46
 viertel: ["[[Unterstadt]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Personenband_Feuerwehr"]
+quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Céline Marchand
@@ -13,9 +13,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-46 Jahre · Zugführerin. Seit 2010 dabei, 16 Jahre, Quereinstieg mit 30, AL·EX 015 · Oberbrandmeisterin, Zugführerin, Motorkettensäge, Fachberaterin Bau und Statik · Unterstadt, Freiwillige Feuerwehr der Stadt
+46 Jahre · Oberbrandmeisterin · Zugführerin. Seit 2010 dabei, 16 Jahre, Quereinstieg mit 30, AL·EX 015 · Oberbrandmeisterin, Zugführerin, Motorkettensäge, Fachberaterin Bau und Statik · Unterstadt, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
+- Zugführerin
+- Motorkettensäge
 - Mittelgroß, kurze dunkle Haare, immer dieselbe grüne Fleecejacke
 - Statikerin im Bauamt, getrennt lebend, zwei Kinder, wohnt in der Unterstadt
 - Kam erst mit dreißig und war nach sechs Jahren Gruppenführerin
@@ -25,4 +27,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Unterstadt]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]
 - [[Personenband_Feuerwehr#Zugführerinnen und Zugführer · C-Dienst im Wochenwechsel]]

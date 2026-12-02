@@ -5,7 +5,7 @@ aliases: []
 alter: 31
 viertel: ["[[Glenhaven]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Shay Cullen
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-31 Jahre · Koch in der Lodge von Iain Doucet · Glenhaven
+31 Jahre · Koch in der Lodge von Iain Doucet · Hintergassen · Glenhaven
 
 ## Stichworte
 - kocht an Rennwochenenden für hundert und unter der Woche für zehn
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hintergassen]]
+- [[Ortsband_Glenhaven#7 · Menschen]]

@@ -5,7 +5,7 @@ aliases: []
 alter: 4
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Elsie Midgley
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-4 Jahre · Kitakind · Klosterbrunn
+4 Jahre · Kitakind · Cottages · Klosterbrunn
 
 ## Stichworte
 - die Tochter von Kit und Tegan Midgley, geht in die Gruppe von Vicky Oldroyd und sammelt im Stadtwald jeden Stein, der glitzert
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]
+- [[Viertelband_Nordwest#13 · Menschen]]

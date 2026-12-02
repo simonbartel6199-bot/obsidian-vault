@@ -5,7 +5,7 @@ aliases: []
 alter: 37
 viertel: ["[[Neustadt]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Buch_der_Menschen_Firbrook", "Personenband_Feuerwehr"]
+quelle: ["Buch_der_Menschen_Firbrook", "Personenband_Feuerwehr", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Soren Kjeldsen
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-37 Jahre · Hotel am Markt · seit 2016, AL·EX 019, Hauptfeuerwehrmann, Truppführer, Motorkettensäge · Neustadt, Freiwillige Feuerwehr der Stadt
+37 Jahre · Hotel am Markt · seit 2016, AL·EX 019, Hauptfeuerwehrmann, Truppführer, Motorkettensäge · Am Hauptplatz · Neustadt, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - führt das Hotel in Ealasaids Haus; in der Hochsaison ist er verschollen, sonst bei der Feuerwehr (Personenband Feuerwehr)
@@ -26,3 +26,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]
 - [[Personenband_Feuerwehr#4 · Hauptwache · Loser Kern]]
+- [[Viertelband_Altstadt#13 · Menschen]]

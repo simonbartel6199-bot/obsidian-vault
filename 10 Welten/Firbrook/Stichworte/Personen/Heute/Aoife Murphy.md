@@ -5,7 +5,7 @@ aliases: []
 alter: 34
 viertel: ["[[Kirchacker]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Personenband_Feuerwehr"]
+quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Aoife Murphy
@@ -13,9 +13,12 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-34 Jahre · Gruppenführerin. Seit 2004 dabei, 22 Jahre, Stufe 1, AL·EX 019 · Brandmeisterin, Motorkettensäge · Kirchacker, Freiwillige Feuerwehr der Stadt
+34 Jahre · Brandmeisterin · Gruppenführerin. Seit 2004 dabei, 22 Jahre, Stufe 1, AL·EX 019 · Brandmeisterin, Motorkettensäge · Kirchacker, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
+- Gruppenführerin
+- Motorkettensäge
+- ja
 - Mittelgroß und drahtig, schmales Gesicht mit hellen Augenbrauen, kurzes rötliches Haar, das im Nacken immer etwas absteht; eine Laufuhr, die sie nie abnimmt
 - Zahnmedizinische Fachangestellte in einer Praxis in Kirchacker, verheiratet, zwei Kinder, wohnt in Kirchacker
 - Zählt bei jeder Übung halblaut die Sekunden mit, auch wenn niemand gefragt hat
@@ -24,4 +27,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]
 - [[Personenband_Feuerwehr#Gruppenführerinnen und Gruppenführer]]

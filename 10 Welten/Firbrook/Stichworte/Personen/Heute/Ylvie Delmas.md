@@ -5,7 +5,7 @@ aliases: []
 alter: 12
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ylvie Delmas
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-12 Jahre · Schülerin an der MacCorquodale-Realschule · Fischerwiek
+12 Jahre · Schülerin an der MacCorquodale-Realschule · Bunte Reihe · Fischerwiek
 
 ## Stichworte
 - klettert jeden Nachmittag auf dem Fischerboot ihres Vaters, obwohl sie dafür eigentlich zu groß ist
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
+- [[Viertelband_West#13 · Menschen]]

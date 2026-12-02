@@ -5,7 +5,7 @@ aliases: []
 alter: 49
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Claire Grube
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Lohnunternehmerin · Unterstadt
+49 Jahre · Lohnunternehmerin · Gehöfte · Unterstadt
 
 ## Stichworte
 - fährt mit Traktor, Güllefass und Heuwender für alle Gehöfte der Unterstadt, repariert nebenbei deren Melkmaschinen und räumt im Winter die Feldwege
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]
+- [[Viertelband_Nord#13 · Menschen]]

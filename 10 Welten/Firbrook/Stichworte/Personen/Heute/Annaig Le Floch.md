@@ -5,7 +5,7 @@ aliases: []
 alter: 51
 viertel: ["[[Neelville]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Annaig Le Floch
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-51 Jahre · Imkerin · Neelville
+51 Jahre · Imkerin · Gassen · Neelville
 
 ## Stichworte
 - hält Bienen an den Rändern der Weiden und verkauft den Honig in beiden Hofläden
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Gassen]]
+- [[Ortsband_Neelville#7 · Menschen]]

@@ -5,7 +5,7 @@ aliases: []
 alter: 45
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Amber Prescott
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-45 Jahre · Direktorin des Kurhotels · Klosterbrunn
+45 Jahre · Direktorin des Kurhotels · Kurviertel · Klosterbrunn
 
 ## Stichworte
 - führt das Haus mit den Kuppelhauben gegenüber dem Nordtor des Parks, kennt die Stammgäste seit Jahrzehnten und gibt den Adventsball, zu dem die halbe Stadt kommt
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kurviertel]]
+- [[Viertelband_Nordwest#13 · Menschen]]

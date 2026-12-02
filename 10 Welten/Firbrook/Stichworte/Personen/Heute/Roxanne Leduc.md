@@ -5,7 +5,7 @@ aliases: []
 alter: 44
 viertel: ["[[Glenhaven]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Roxanne Leduc
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre · Pferdezüchterin · Glenhaven
+44 Jahre · Pferdezüchterin · Höfe · Glenhaven
 
 ## Stichworte
 - züchtet auf der fünften Ranch Kaltblüter für die Arbeit im Wald und für den Pferdeomnibus in Klosterbrunn
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]
+- [[Ortsband_Glenhaven#7 · Menschen]]

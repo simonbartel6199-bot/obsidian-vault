@@ -5,7 +5,7 @@ aliases: []
 alter: 58
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Alistair Cameron
@@ -13,14 +13,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Wirtshaus am Eannaplatz · Kirchacker
+58 Jahre · Wirtshaus am Eannaplatz · Eannaplatz und Feldkirche · Kirchacker
 
 ## Stichworte
 - zapft das Bier der Klosterbrauerei, kocht Zicklein und Lamm von den Weiden des Viertels und vermietet die Zimmer über der Gaststube
 - Dienstags nach dem Übungsabend stellt er den Feuerwehrleuten den großen Tisch frei
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Pfarrerin Tabea Reinhardt]] · [[Éamonn Kearney]]
+- [[Kirchacker]] · [[Tabea Reinhardt]] · [[Éamonn Kearney]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]
+- [[Viertelband_Ost#13 · Menschen]]

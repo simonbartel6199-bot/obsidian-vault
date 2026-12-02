@@ -5,7 +5,7 @@ aliases: []
 alter: 39
 viertel: ["[[Kirchacker]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Personenband_Feuerwehr"]
+quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Miriam Katz
@@ -13,9 +13,13 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-39 Jahre · . Seit 2015 dabei, 11 Jahre, mit 28, nachdem die Wehr ihren Bus aus dem Schnee gezogen hatte, Stufe 1, AL·EX 019 · Löschmeisterin, Truppführerin, Maschinistin, Motorkettensäge, Wechsellader · Kirchacker, Freiwillige Feuerwehr der Stadt
+39 Jahre · Löschmeisterin · . Seit 2015 dabei, 11 Jahre, mit 28, nachdem die Wehr ihren Bus aus dem Schnee gezogen hatte, Stufe 1, AL·EX 019 · Löschmeisterin, Truppführerin, Maschinistin, Motorkettensäge, Wechsellader · Kirchacker, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
+- Truppführerin
+- Maschinistin, Motorkettensäge, Wechsellader
+- ja
+- Busfahrerin, Schichtdienst
 - Klein und zäh, schmales Gesicht mit dunklen Augen und markanter Nase, dichtes dunkles Haar zum Pferdeschwanz
 - Busfahrerin im selben Depot wie Mateo Gallagher, mit dem sie sich die Mittagspausen und die Einsatzgeschichten teilt; geschieden, eine Tochter, wohnt in Kirchacker
 
@@ -23,4 +27,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]
 - [[Personenband_Feuerwehr#Weitere im harten Kern]]

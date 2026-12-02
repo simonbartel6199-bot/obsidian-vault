@@ -5,7 +5,7 @@ aliases: []
 alter: 7
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Kian Volkmann
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-7 Jahre · Schüler an der Grundschule Unterstadt · Unterstadt
+7 Jahre · Schüler an der Grundschule Unterstadt · Steinhäuser · Unterstadt
 
 ## Stichworte
 - Sohn von Benno Volkmann; sitzt nachmittags in der Werkstatt seines Vaters und stanzt Löcher in Lederreste
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
+- [[Viertelband_Nord#13 · Menschen]]

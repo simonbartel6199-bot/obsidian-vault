@@ -5,7 +5,7 @@ aliases: []
 alter: 63
 viertel: ["[[Glenhaven]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Trevor Noseworthy
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-63 Jahre · Straßenbahnfahrer im Ruhestand · Glenhaven
+63 Jahre · Straßenbahnfahrer im Ruhestand · Hintergassen · Glenhaven
 
 ## Stichworte
 - fuhr dreißig Jahre die Linie 2 bis an den Dorfplatz und kennt noch jeden Fahrgast
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hintergassen]]
+- [[Ortsband_Glenhaven#7 · Menschen]]

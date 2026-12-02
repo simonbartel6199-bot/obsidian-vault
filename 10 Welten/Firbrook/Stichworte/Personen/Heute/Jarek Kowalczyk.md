@@ -5,7 +5,7 @@ aliases: []
 alter: 25
 viertel: ["[[Kirchacker]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Personenband_Feuerwehr"]
+quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Jarek Kowalczyk
@@ -13,9 +13,12 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-25 Jahre · . Seit 2020 dabei, 6 Jahre, mit 19, weil im Bauhof alle dabei sind, Stufe 1, AL·EX 019 · Hauptfeuerwehrmann, Truppführer, Motorkettensäge · Kirchacker, Freiwillige Feuerwehr der Stadt
+25 Jahre · Hauptfeuerwehrmann · . Seit 2020 dabei, 6 Jahre, mit 19, weil im Bauhof alle dabei sind, Stufe 1, AL·EX 019 · Hauptfeuerwehrmann, Truppführer, Motorkettensäge · Kirchacker, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
+- Truppführer
+- Motorkettensäge
+- ja
 - Groß und breit, eckiges Gesicht mit blauen Augen, dunkelblondes Haar kurz geschoren und ein Vollbart, der breiter ist als sein Hals
 - Lagerist im Bauhof, ledig, wohnt in Kirchacker; sein Cousin Daniel Kowalczyk-Schmitt ist im erweiterten Kern
 - Hebt allein, wofür andere zu zweit sind, und wird deshalb bei jeder Tragehilfe zuerst gerufen
@@ -24,4 +27,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]
 - [[Personenband_Feuerwehr#Weitere im harten Kern]]

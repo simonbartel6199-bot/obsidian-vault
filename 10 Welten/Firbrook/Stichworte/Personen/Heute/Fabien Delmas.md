@@ -5,7 +5,7 @@ aliases: []
 alter: 45
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Fabien Delmas
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-45 Jahre · Schreiner im Nebenhaus · Fischerwiek
+45 Jahre · Schreiner im Nebenhaus · Bunte Reihe · Fischerwiek
 
 ## Stichworte
 - baut Glasveranden, Zierbretter und Fensterläden nach den alten Mustern von Solveig Sveinsson, die er sich bei Edith Hinrichsen abgezeichnet hat
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
+- [[Viertelband_West#13 · Menschen]]

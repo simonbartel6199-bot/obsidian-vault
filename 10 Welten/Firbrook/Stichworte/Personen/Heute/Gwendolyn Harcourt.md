@@ -13,9 +13,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Leitung Rettungsdienst. Seit 2000 im Tal · Notfallsanitäterin · Leitung Rettungsdienst · Klosterbrunn, Rettungsdienst der Stadt
+52 Jahre · Leitung Rettungsdienst · Leitung Rettungsdienst. Seit 2000 im Tal · Notfallsanitäterin · Klosterbrunn, Rettungsdienst der Stadt
 
 ## Stichworte
+- NotSan
+- Leitung
 - Mittelgroß und kräftig, kurzes braunes Haar mit wenig Grau, Sommersprossen
 - Kam mit den Maltesern als Rettungsassistentin und hat die Ergänzungsprüfung zur Notfallsanitäterin neben dem Dienst gemacht
 - Verheiratet, zwei erwachsene Söhne, wohnt in Klosterbrunn am Mühlkanal
@@ -25,5 +27,6 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Klosterbrunn]] · [[Rettungsdienst der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Rettungsdienst#Aufstellung]]
 - [[Organisationsband_Rettungsdienst#Profile]]
 - [[Stadtbuch#7 · Menschen]]

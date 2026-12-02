@@ -5,7 +5,7 @@ aliases: []
 alter: 37
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ebba Sander
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-37 Jahre · Schulsozialarbeiterin · Fischerwiek
+37 Jahre · Schulsozialarbeiterin · Schulzentrum · Fischerwiek
 
 ## Stichworte
 - hat ihr Zimmer im Erdgeschoss der Realschule mit Tür zum Innenhof, damit niemand durch den Flur muss, um zu ihr zu kommen
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]
+- [[Viertelband_West#13 · Menschen]]

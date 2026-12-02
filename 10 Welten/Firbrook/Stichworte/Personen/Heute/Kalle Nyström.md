@@ -5,7 +5,7 @@ aliases: []
 alter: 19
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Kalle Nyström
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-19 Jahre · Lehrling in der Bäckerei · Unterstadt
+19 Jahre · Lehrling in der Bäckerei · Alte Unterstadt · Unterstadt
 
 ## Stichworte
 - steht um vier in der Backstube bei Christophe Lacroix und schläft nachmittags, wenn alle anderen arbeiten
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]
+- [[Viertelband_Nord#13 · Menschen]]

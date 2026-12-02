@@ -5,7 +5,7 @@ aliases: []
 alter: 28
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Caitlin Hayes
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-28 Jahre · Lehrerin an der Grundschule Fischerwiek · Fischerwiek
+28 Jahre · Lehrerin an der Grundschule Fischerwiek · Schulzentrum · Fischerwiek
 
 ## Stichworte
 - hat die erste Klasse und führt im Dezember mit Nele Vasseur das Luciafest; sie stellt die Lichterkronen, Vasseur die Gewänder
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]
+- [[Viertelband_West#13 · Menschen]]

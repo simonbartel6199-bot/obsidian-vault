@@ -5,7 +5,7 @@ aliases: []
 alter: 17
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Théo Lambert
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-17 Jahre · Schüler · Gartenfeld
+17 Jahre · Schüler · Im Kanalviertel · Gartenfeld
 
 ## Stichworte
 - angelt nach der Schule am Idriskai und hat noch nie etwas gefangen
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Kanalviertel]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

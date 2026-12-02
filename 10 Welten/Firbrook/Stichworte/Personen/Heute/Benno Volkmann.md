@@ -5,7 +5,7 @@ aliases: []
 alter: 38
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Benno Volkmann
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-38 Jahre · Sattler · Unterstadt
+38 Jahre · Sattler · Steinhäuser · Unterstadt
 
 ## Stichworte
 - hat seine Werkstatt in der Scheune hinter dem Haus und flickt Sättel, Zaumzeug, Taschen und die Lederriemen der Glocken im Zinnenturm
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
+- [[Viertelband_Nord#13 · Menschen]]

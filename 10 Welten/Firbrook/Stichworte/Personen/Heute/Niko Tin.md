@@ -5,7 +5,7 @@ aliases: []
 alter: 35
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Niko Tin
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-35 Jahre · Zeitungs- und Tabakladen im Grand Hôtel · Gartenfeld
+35 Jahre · Zeitungs- und Tabakladen im Grand Hôtel · Am Bahnhof · Gartenfeld
 
 ## Stichworte
 - verkauft Pfeifentabak, Postkarten und Fahrkarten für die Straßenbahn und raucht selbst nicht, „wegen des Namens“
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Bahnhof]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

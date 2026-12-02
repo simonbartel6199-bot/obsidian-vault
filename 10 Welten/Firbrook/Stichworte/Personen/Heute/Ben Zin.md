@@ -5,7 +5,7 @@ aliases: []
 alter: 47
 viertel: ["[[Neelville]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ben Zin
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-47 Jahre · Tankstelle an der Bundesstraße · Neelville
+47 Jahre · Tankstelle an der Bundesstraße · Höfe · Neelville
 
 ## Stichworte
 - führt die Tankstelle mit Ladesäulen und kleinem Laden östlich des Dorfs; bei ihm gibt es Brot, Zeitung und alles, was die Höfe nicht haben
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]
+- [[Ortsband_Neelville#7 · Menschen]]

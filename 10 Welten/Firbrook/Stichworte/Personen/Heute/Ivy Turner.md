@@ -5,7 +5,7 @@ aliases: []
 alter: 10
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ivy Turner
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-10 Jahre · Schülerin · Gartenfeld
+10 Jahre · Schülerin · Herluinstraße und Bahnhofsviertel · Gartenfeld
 
 ## Stichworte
 - wohnt über der Eisdiele Costa und probiert jede neue Sorte als Erste, gegen eine ehrliche Meinung
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

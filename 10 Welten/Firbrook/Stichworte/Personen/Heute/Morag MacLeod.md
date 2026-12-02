@@ -5,7 +5,7 @@ aliases: []
 alter: 45
 viertel: ["[[Gartenfeld]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Personenband_Feuerwehr"]
+quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Morag MacLeod
@@ -13,9 +13,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-45 Jahre · . Seit 2008 dabei, 18 Jahre, mit 27, nach einer Hausgeburt, bei der die Wehr die Treppe tragen half, AL·EX 015 · Löschmeisterin, Truppführerin, Sanitätsdienst, Einsatznachsorge, Motorkettensäge · Gartenfeld, Freiwillige Feuerwehr der Stadt
+45 Jahre · Löschmeisterin · . Seit 2008 dabei, 18 Jahre, mit 27, nach einer Hausgeburt, bei der die Wehr die Treppe tragen half, AL·EX 015 · Löschmeisterin, Truppführerin, Sanitätsdienst, Einsatznachsorge, Motorkettensäge · Gartenfeld, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
+- Truppführerin
+- Sanitätsdienst, Einsatznachsorge, Motorkettensäge
 - Mittelgroß und kräftig, offenes Gesicht mit hellen Augen, kurze dunkelblonde Haare mit ersten grauen Strähnen
 - Freiberufliche Hebamme, verheiratet, drei Kinder, der Sohn Ewan in der Jugendfeuerwehr, wohnt in Gartenfeld
 - Hat einen Teil der Jugendfeuerwehr mit auf die Welt geholt und erwähnt das gern
@@ -24,4 +26,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Gartenfeld]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]
 - [[Personenband_Feuerwehr#Weitere im harten Kern]]

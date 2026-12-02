@@ -5,7 +5,7 @@ aliases: []
 alter: 51
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Neil Radcliffe
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-51 Jahre · Friedhofsgärtnerei Radcliffe · Klosterbrunn
+51 Jahre · Friedhofsgärtnerei Radcliffe · An der Ategnatastraße · Klosterbrunn
 
 ## Stichworte
 - pflegt die Gräber, zieht Grabpflanzen in zwei Gewächshäusern an der Haworthstraße und legt im Advent auf jedes Grab, das er pflegt, ein Tannengesteck
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
+- [[Viertelband_Nordwest#13 · Menschen]]

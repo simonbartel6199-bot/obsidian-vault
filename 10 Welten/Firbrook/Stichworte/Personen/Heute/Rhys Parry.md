@@ -5,7 +5,7 @@ aliases: []
 alter: 31
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Rhys Parry
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-31 Jahre · Portier des Grand Hôtel · Gartenfeld
+31 Jahre · Portier des Grand Hôtel · Am Bahnhof · Gartenfeld
 
 ## Stichworte
 - steht unter der Marquise, trägt Koffer, ruft Taxis und weiß, welcher Gast welchen Zug nimmt
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Bahnhof]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

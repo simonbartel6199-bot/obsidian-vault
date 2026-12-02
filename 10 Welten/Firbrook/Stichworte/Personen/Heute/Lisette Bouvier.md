@@ -5,7 +5,7 @@ aliases: []
 alter: 58
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Lisette Bouvier
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Schaustellerin · Kirchacker
+58 Jahre · Schaustellerin · Stadion und Festwiese · Kirchacker
 
 ## Stichworte
 - kommt mit ihrer Familie zu den Volksfesten, zum Zirkus und zum Adventsmarkt auf die Festwiese und hat dort ihren festen Platz neben dem Monument
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]
+- [[Viertelband_Ost#13 · Menschen]]

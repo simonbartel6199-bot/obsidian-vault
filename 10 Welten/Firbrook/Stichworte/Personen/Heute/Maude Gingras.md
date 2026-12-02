@@ -5,7 +5,7 @@ aliases: []
 alter: 35
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Maude Gingras
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-35 Jahre · Kochschule · Unterstadt
+35 Jahre · Kochschule · Burg und Burgweg · Unterstadt
 
 ## Stichworte
 - kocht mit Gästen am offenen Herd der alten Burgküche in Wohnturm 4, nach Rezepten aus dem Archiv der Burg
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
+- [[Viertelband_Nord#13 · Menschen]]

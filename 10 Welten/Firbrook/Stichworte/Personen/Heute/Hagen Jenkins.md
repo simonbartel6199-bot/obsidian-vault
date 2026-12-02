@@ -5,7 +5,7 @@ aliases: []
 alter: 29
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Hagen Jenkins
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-29 Jahre · Radwerkstatt Jenkins · Gartenfeld
+29 Jahre · Radwerkstatt Jenkins · Gewerbe an der Bahn und Güterbahnhof · Gartenfeld
 
 ## Stichworte
 - repariert Räder und baut Lastenräder für die Läden der ganzen Stadt in einem der Lagerhäuser
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

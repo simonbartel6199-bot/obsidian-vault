@@ -5,7 +5,7 @@ aliases: []
 alter: 76
 viertel: ["[[Gartenfeld]]"]
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Nahverkehr"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Nahverkehr", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Wilf Greenwood
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-76 Jahre · Lokführer im Ehrenamt · Gartenfeld, Firbrooker Verkehrsbetriebe
+76 Jahre · Lokführer im Ehrenamt · Am Bahnhof · Gartenfeld, Firbrooker Verkehrsbetriebe
 
 ## Stichworte
 - sitzt an Fahrtagen auf der Bank neben der Drehscheibe und sieht zu, wie Ciara die Lok dreht (Themenband Nahverkehr)
@@ -26,3 +26,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Bahnhof]]
 - [[Themenband_Nahverkehr#5 · Die Bahn]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

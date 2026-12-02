@@ -5,7 +5,7 @@ aliases: []
 alter: 57
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Roman Tisch
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-57 Jahre · Maler im Netzschuppen · Fischerwiek
+57 Jahre · Maler im Netzschuppen · Altwiek · Fischerwiek
 
 ## Stichworte
 - malt die Altwiek bei jedem Licht, immer dieselben Häuser, nie zweimal gleich
@@ -25,3 +25,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Altwiek]]
+- [[Viertelband_West#13 · Menschen]]

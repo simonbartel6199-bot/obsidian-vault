@@ -5,7 +5,7 @@ aliases: []
 alter: 29
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Kayleigh O'Brien
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-29 Jahre · Medizinische Fachangestellte · Kirchacker
+29 Jahre · Medizinische Fachangestellte · Versorgungszentrum und Pflegeheim · Kirchacker
 
 ## Stichworte
 - sitzt am Empfang der Praxis von Dr
@@ -25,3 +25,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]
+- [[Viertelband_Ost#13 · Menschen]]

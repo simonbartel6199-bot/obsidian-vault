@@ -5,7 +5,7 @@ aliases: []
 alter: 48
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Nadine Lemieux
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-48 Jahre · Markt Lemieux · Gartenfeld
+48 Jahre · Markt Lemieux · Herluinstraße und Bahnhofsviertel · Gartenfeld
 
 ## Stichworte
 - führt den Laden im Eckhaus an der Herluinstraße in zweiter Generation, mit Käse und Wurst aus dem Tal an der Theke
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

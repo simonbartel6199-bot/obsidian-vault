@@ -5,7 +5,7 @@ aliases: []
 alter: 52
 viertel: ["[[Neelville]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Gregor Janisch
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Organist und Chorleiter · Neelville
+52 Jahre · Organist und Chorleiter · Anger · Neelville
 
 ## Stichworte
 - spielt die Orgel der Kirche am Anger und leitet den Kirchenchor, der jedes Jahr mehr alte Choräle singt und weniger neue
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Anger]]
+- [[Ortsband_Neelville#7 · Menschen]]

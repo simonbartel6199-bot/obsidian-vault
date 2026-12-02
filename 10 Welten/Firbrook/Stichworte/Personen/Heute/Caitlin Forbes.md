@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 27
+viertel: []
+organisation: ["[[Firbrook Athletic 1900]]"]
+quelle: ["Vereinsbuch_Fussball"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Caitlin Forbes
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+27 Jahre · Rechtsverteidigerin · Firbrook Athletic 1900
+
+## Stichworte
+- aus Firbrook, Kirchacker
+- Pflegefachfrau im Krankenhaus, kommt oft direkt aus dem Frühdienst zum Training
+
+## Verbunden mit
+- [[Firbrook Athletic 1900]]
+
+## Fundstellen
+- [[Vereinsbuch_Fussball#Kader der Saison]]

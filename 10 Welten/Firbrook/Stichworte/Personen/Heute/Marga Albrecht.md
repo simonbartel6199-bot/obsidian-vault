@@ -5,7 +5,7 @@ aliases: []
 alter: 78
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Marga Albrecht
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-78 Jahre · Witwe · Kirchacker
+78 Jahre · Witwe · Fachwerkviertel · Kirchacker
 
 ## Stichworte
 - wohnt in einem der ersten Fachwerkhäuser von 1886 und pflegt den Rosengarten, den ihre Schwiegermutter angelegt hat
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]
+- [[Viertelband_Ost#13 · Menschen]]

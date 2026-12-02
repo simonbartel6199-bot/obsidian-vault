@@ -5,7 +5,7 @@ aliases: []
 alter: 34
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Cerys Owen
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-34 Jahre · Café am Steg · Neustadt
+34 Jahre · Café am Steg · Am Speicherufer · Neustadt
 
 ## Stichworte
 - in einem Speicherhaus mit Blick auf den gedeckten Steg
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]
+- [[Viertelband_Altstadt#13 · Menschen]]

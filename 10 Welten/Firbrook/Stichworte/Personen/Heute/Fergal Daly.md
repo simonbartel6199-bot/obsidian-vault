@@ -5,7 +5,7 @@ aliases: []
 alter: 48
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Fergal Daly
@@ -13,14 +13,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-48 Jahre · Wirtshaus am Dónalsplatz · Unterstadt
+48 Jahre · Wirtshaus am Dónalsplatz · Alte Unterstadt · Unterstadt
 
 ## Stichworte
 - zapft das Bier der Klosterbrauerei und im Winter den Quellbock, kocht Lammeintopf aus dem Fleisch von Morag Hamilton und hat an der Wand die Namen aller Wirte seit 1790
 - Seiner ist der jüngste, und er hat Platz für zehn weitere gelassen
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Chris Tus]] · [[Nerys Bowen]] · [[Pfarrer Ciarán Lebrun]]
+- [[Unterstadt]] · [[Chris Tus]] · [[Ciarán Lebrun]] · [[Nerys Bowen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]
+- [[Viertelband_Nord#13 · Menschen]]

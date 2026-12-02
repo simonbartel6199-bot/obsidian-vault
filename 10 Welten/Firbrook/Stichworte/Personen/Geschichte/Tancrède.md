@@ -1,7 +1,7 @@
 ---
 typ: person
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["Tancrède le Roux"]
 zeit: "1060–1470 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

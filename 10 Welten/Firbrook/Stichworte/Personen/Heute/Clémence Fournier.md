@@ -5,7 +5,7 @@ aliases: []
 alter: 28
 viertel: ["[[Neustadt]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Personenband_Feuerwehr"]
+quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Clémence Fournier
@@ -13,9 +13,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-28 Jahre · . Seit 2022 dabei, 4 Jahre, mit 24 — kam zum Fotografieren und blieb, AL·EX 019 · Oberfeuerwehrfrau, Truppmann 2, Drohnenpilotin · Neustadt, Freiwillige Feuerwehr der Stadt
+28 Jahre · Oberfeuerwehrfrau · . Seit 2022 dabei, 4 Jahre, mit 24 — kam zum Fotografieren und blieb, AL·EX 019 · Oberfeuerwehrfrau, Truppmann 2, Drohnenpilotin · Neustadt, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
+- Truppmann 2
+- Drohnenpilotin
 - Groß und schlaksig, langes Gesicht mit Sommersprossen, rotes Haar lang und meist offen, eine Kamera um den Hals
 - Fotografin mit Atelier in der Altstadt, ledig, wohnt in der Altstadt
 - Dokumentiert Übungen für die Chronik — und steht dabei ständig im Weg
@@ -24,4 +26,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Neustadt]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]
 - [[Personenband_Feuerwehr#Weitere im harten Kern]]

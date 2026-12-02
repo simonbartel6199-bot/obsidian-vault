@@ -5,7 +5,7 @@ aliases: []
 alter: 34
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Till Sutcliffe
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-34 Jahre · Ruderbootverleih · Neustadt
+34 Jahre · Ruderbootverleih · Am Speicherufer · Neustadt
 
 ## Stichworte
 - vermietet im Sommer Ruderboote an den Ringen am Speicherufer und repariert sie im Winter in einem Speicher
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]
+- [[Viertelband_Altstadt#13 · Menschen]]

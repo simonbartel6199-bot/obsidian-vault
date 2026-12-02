@@ -5,7 +5,7 @@ aliases: []
 alter: 20
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Lina Thiel
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-20 Jahre · Auszubildende in der Pflege · Kirchacker
+20 Jahre · Auszubildende in der Pflege · Versorgungszentrum und Pflegeheim · Kirchacker
 
 ## Stichworte
 - lernt im Pflegeheim und in der Berufsschule
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]
+- [[Viertelband_Ost#13 · Menschen]]

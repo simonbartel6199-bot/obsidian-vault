@@ -5,7 +5,7 @@ aliases: []
 alter: 74
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Norman Gardner
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-74 Jahre · Kiosk am Untertor · Neustadt
+74 Jahre · Kiosk am Untertor · Untertorstraße und Salzstraße · Neustadt
 
 ## Stichworte
 - Zeitungen, Tabak und Fahrkarten, seit 1979 im selben Häuschen am Tor
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
+- [[Viertelband_Altstadt#13 · Menschen]]

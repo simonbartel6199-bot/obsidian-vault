@@ -5,7 +5,7 @@ aliases: []
 alter: 31
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Darragh Seidel
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-31 Jahre · Pfleger im Krankenhaus · Unterstadt
+31 Jahre · Pfleger im Krankenhaus · Steinhäuser · Unterstadt
 
 ## Stichworte
 - fährt jeden Morgen mit der Linie 3 nach Klosterbrunn zum Frühdienst und wohnt in der ausgebauten Scheune hinter dem Haus seiner Großmutter
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
+- [[Viertelband_Nord#13 · Menschen]]

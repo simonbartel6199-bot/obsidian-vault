@@ -5,7 +5,7 @@ aliases: []
 alter: 57
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Torin Ashby
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-57 Jahre · Burggärtner · Unterstadt
+57 Jahre · Burggärtner · Burg und Burgweg · Unterstadt
 
 ## Stichworte
 - pflegt den Burggarten und den Hangwald, bindet im Advent die Kränze für Tore und Türen und hängt am ersten Advent die Strohsterne an den größten Bergahorn
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
+- [[Viertelband_Nord#13 · Menschen]]

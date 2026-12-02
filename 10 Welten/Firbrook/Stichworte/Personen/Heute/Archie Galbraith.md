@@ -5,7 +5,7 @@ aliases: []
 alter: 82
 viertel: ["[[Candlewick]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Archie Galbraith
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-82 Jahre · Helfer von damals · Candlewick
+82 Jahre · Helfer von damals · Bergwerk · Candlewick
 
 ## Stichworte
 - hat mit Ruth MacEachern den Stollen freigeräumt, als er schon über vierzig war und nichts von Bergbau verstand
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Bergwerk]]
+- [[Ortsband_Candlewick#7 · Menschen]]

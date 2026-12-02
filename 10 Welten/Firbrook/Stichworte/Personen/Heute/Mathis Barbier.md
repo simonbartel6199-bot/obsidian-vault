@@ -5,7 +5,7 @@ aliases: []
 alter: 20
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Mathis Barbier
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-20 Jahre · Koch in Ausbildung in der Burgschenke · Unterstadt
+20 Jahre · Koch in Ausbildung in der Burgschenke · Burg und Burgweg · Unterstadt
 
 ## Stichworte
 - lernt bei Sandrine Collet und trägt beim Sonnenfeuer den Würzwein in großen Kannen über den Hof
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
+- [[Viertelband_Nord#13 · Menschen]]

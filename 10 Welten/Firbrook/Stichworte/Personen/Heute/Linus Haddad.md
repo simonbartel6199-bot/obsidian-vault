@@ -5,7 +5,7 @@ aliases: []
 alter: 34
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Personenband_Feuerwehr"]
+quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Linus Haddad
@@ -13,9 +13,12 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-34 Jahre · Zugführer. Seit 2008 dabei, 18 Jahre, Stufe 1, AL·EX 015 · Oberbrandmeister, Zugführer, Maschinist, Motorkettensäge, Drehleiter · Freiwillige Feuerwehr der Stadt
+34 Jahre · Oberbrandmeister · Zugführer. Seit 2008 dabei, 18 Jahre, Stufe 1, AL·EX 015 · Oberbrandmeister, Zugführer, Maschinist, Motorkettensäge, Drehleiter · Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
+- Zugführer
+- Maschinist, Motorkettensäge, Drehleiter
+- ja
 - Schmal, Sommersprossen, Brille, sieht zehn Jahre jünger aus und wird bei Einsätzen regelmäßig gefragt, ob er schon in der Jugendfeuerwehr sei
 - Kfz-Mechatroniker in einer Werkstatt in Kirchacker, verheiratet, ein Kind unterwegs; seine Schwester Yara ist im erweiterten Kern
 - Kennt jedes Fahrzeug der Wehr von unten
@@ -24,4 +27,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]
 - [[Personenband_Feuerwehr#Zugführerinnen und Zugführer · C-Dienst im Wochenwechsel]]

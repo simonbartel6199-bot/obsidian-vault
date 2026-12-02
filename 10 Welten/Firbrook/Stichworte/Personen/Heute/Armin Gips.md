@@ -5,7 +5,7 @@ aliases: []
 alter: 53
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Armin Gips
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-53 Jahre · Unfallchirurg · Kirchacker
+53 Jahre · Unfallchirurg · Versorgungszentrum und Pflegeheim · Kirchacker
 
 ## Stichworte
 - richtet im Versorgungszentrum, was beim Schlittenfahren und auf dem Eis bricht, und hört den Witz über seinen Namen jeden Winter mehrmals
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]
+- [[Viertelband_Ost#13 · Menschen]]

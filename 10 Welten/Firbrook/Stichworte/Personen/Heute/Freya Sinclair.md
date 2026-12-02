@@ -5,7 +5,7 @@ aliases: []
 alter: 30
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Freya Sinclair
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-30 Jahre · Museumspädagogin · Unterstadt
+30 Jahre · Museumspädagogin · Burg und Burgweg · Unterstadt
 
 ## Stichworte
 - macht Kinderführungen und Plätzchenbacken im Advent und hat das Museum mit vierzehn Stationen so umgebaut, dass Kinder an jeder etwas anfassen dürfen
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
+- [[Viertelband_Nord#13 · Menschen]]

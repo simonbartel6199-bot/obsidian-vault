@@ -5,7 +5,7 @@ aliases: []
 alter: 40
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Tamsin Polglase
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-40 Jahre · Mechanikerin in der Wartungshalle · Gartenfeld
+40 Jahre · Mechanikerin in der Wartungshalle · Gewerbe an der Bahn und Güterbahnhof · Gartenfeld
 
 ## Stichworte
 - wartet die Elektroloks und die Güterwagen und hilft an Fahrtagen der Dampfmannschaft am Lokschuppen
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

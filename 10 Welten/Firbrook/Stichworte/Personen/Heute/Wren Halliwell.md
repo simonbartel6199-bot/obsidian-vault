@@ -5,7 +5,7 @@ aliases: []
 alter: 21
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Wren Halliwell
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-21 Jahre · Studentin der Kirchenmusik · Klosterbrunn
+21 Jahre · Studentin der Kirchenmusik · Kloster und Hochschule · Klosterbrunn
 
 ## Stichworte
 - übt nachts an der Orgel im Musiksaal und sonntags auf dem Lettner, wenn der Organist sie lässt
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]
+- [[Viertelband_Nordwest#13 · Menschen]]

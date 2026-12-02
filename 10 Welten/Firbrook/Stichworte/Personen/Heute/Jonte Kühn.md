@@ -5,7 +5,7 @@ aliases: []
 alter: 18
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Jonte Kühn
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-18 Jahre · Lehrling in der Bäckerei · Kirchacker
+18 Jahre · Lehrling in der Bäckerei · Eannaplatz und Feldkirche · Kirchacker
 
 ## Stichworte
 - steht um vier in der Backstube bei Falko Burkhardt und rollt im Advent die Stollen
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]
+- [[Viertelband_Ost#13 · Menschen]]

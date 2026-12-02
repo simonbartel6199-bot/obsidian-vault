@@ -13,9 +13,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-38 Jahre · stellvertretende Leitung Rettungsdienst. Notfallsanitäter · Kirchacker, Rettungsdienst der Stadt
+38 Jahre · stellvertretende Leitung Rettungsdienst · stellvertretende Leitung Rettungsdienst. Notfallsanitäter · Kirchacker, Rettungsdienst der Stadt
 
 ## Stichworte
+- NotSan
+- Leitung
 - Schmal, glatt rasiert, hellblondes Haar, Brille mit dunklem Rand
 - Zuständig für Dienstplan, Fahrzeuge und Beschaffung
 - Verheiratet mit einer Pflegekraft im Krankenhaus, eine kleine Tochter, wohnt in Kirchacker
@@ -25,4 +27,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Kirchacker]] · [[Rettungsdienst der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Rettungsdienst#Aufstellung]]
 - [[Organisationsband_Rettungsdienst#Profile]]

@@ -5,7 +5,7 @@ aliases: []
 alter: 8
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Fia Lacroix
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-8 Jahre · Schülerin an der Grundschule Unterstadt · Unterstadt
+8 Jahre · Schülerin an der Grundschule Unterstadt · Alte Unterstadt · Unterstadt
 
 ## Stichworte
 - Tochter von Christophe Lacroix; zeigt jedem Besuch zuerst Ultans Keller und dann den Brunnen auf dem Dónalsplatz, in den man nichts werfen darf, außer im Advent
@@ -23,3 +23,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]
+- [[Viertelband_Nord#13 · Menschen]]

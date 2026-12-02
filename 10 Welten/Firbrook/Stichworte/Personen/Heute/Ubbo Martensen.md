@@ -5,7 +5,7 @@ aliases: []
 alter: 48
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ubbo Martensen
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-48 Jahre · Bootsbau Martensen · Fischerwiek
+48 Jahre · Bootsbau Martensen · Altwiek · Fischerwiek
 
 ## Stichworte
 - baut im Sommer Kanus für den Kranichsee und im Winter Schlitten
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Altwiek]]
+- [[Viertelband_West#13 · Menschen]]

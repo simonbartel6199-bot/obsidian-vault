@@ -5,7 +5,7 @@ aliases: []
 alter: 29
 viertel: ["[[Candlewick]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Owain Hughes
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-29 Jahre · Koch im Hotel · Candlewick
+29 Jahre · Koch im Hotel · Main Street · Candlewick
 
 ## Stichworte
 - kocht Forelle aus dem Miner's Lake und an Mettenschicht-Abenden für zweihundert
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]
+- [[Ortsband_Candlewick#7 · Menschen]]

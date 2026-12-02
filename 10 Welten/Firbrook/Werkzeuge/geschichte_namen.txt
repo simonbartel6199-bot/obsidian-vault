@@ -1,5 +1,5 @@
 # Historische Personen (von Hand aus Geschichtsbuch, Bauwerksbüchern und Gebäudeführer gesammelt)
-# Eine Zeile je Person: Notizname | weitere Schreibweisen (mit ; getrennt)
+# Eine Zeile je Person: Notizname | weitere Schreibweisen (mit ; getrennt) | heute (nur für lebende Personen ohne Altersangabe)
 Fürstin Rhiannon | Rhiannon
 Herluin
 Edmond Aubry | Aubry
@@ -13,7 +13,7 @@ Toutorix
 Toutissa
 Dombaumeister Tomos | Tomos
 Tasgetios
-Tancrède
+Tancrède | Tancrède le Roux
 Smertula
 Shona MacPhail
 Abt Serlo | Serlo
@@ -93,7 +93,7 @@ Eporedorix
 Fürst Emrys | Emrys
 Fürstin Elen | Elen
 Fürst Dumnorix | Dumnorix
-Drogo
+Drogo | Drogo le Noir
 Diviciacos
 Fürst Dewi | Dewi
 Deirdre Ó Laoghaire
@@ -178,3 +178,32 @@ Bruder Jonte
 Uxela
 Cattavo
 Évrard
+
+# Nachgetragen bei der Prüfung am 02.12.2026: nebenbei Erwähnte, die an mindestens zwei Stellen vorkommen (Weg B)
+Achille Bouvier
+Agatha MacCorquodale
+Alasdair Napier
+Arvid Bjarnason
+Astrid Momsen
+Clermont Mostyn
+Clyde McNab
+Deirdre O'Sullivan
+Donald Crawford
+Edda Sveinsson
+Eilidh MacFie
+Eirlys MacGillivray
+Gordon MacQuarrie
+Gwen Rowntree
+Hattie Fenwick
+Henrik Strand
+Horace Dunbar
+Kenny Ó Floinn
+Minnie Ó Donnchadha
+Normand Thibodeau
+Octave Lemaire
+Rhoslyn MacIain
+Ronna MacIlwraith
+Struan Kincaid
+Winifred FitzHamon
+Torin Ashby | | heute
+Mairead Pryce | | heute

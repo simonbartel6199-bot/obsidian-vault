@@ -20,7 +20,7 @@ Der Architekt Hippolyte de la Haye baut den Kopfbahnhof mit Kuppelhalle, Gleisha
 - Hippolyte de la Haye, dem Baumeister des Bahnhofs
 
 ## Verbunden mit
-- 
+- [[Octave Lemaire]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-23 · Bahnhof mit Bahnhofsplatz · A]]

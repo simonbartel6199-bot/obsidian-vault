@@ -5,7 +5,7 @@ aliases: []
 alter: 49
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Bjorn Seifert
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Platzwart am Wertstoffhof · Fischerwiek
+49 Jahre · Platzwart am Wertstoffhof · Am Stadtrand · Fischerwiek
 
 ## Stichworte
 - steht samstags im Regen an der Einfahrt und schickt jeden zum richtigen Container, bevor er fragt
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Stadtrand]]
+- [[Viertelband_West#13 · Menschen]]

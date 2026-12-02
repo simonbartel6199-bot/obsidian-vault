@@ -5,7 +5,7 @@ aliases: []
 alter: 47
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Clodagh Brunel
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-47 Jahre · Lehrerin an der Grundschule Unterstadt · Unterstadt
+47 Jahre · Lehrerin an der Grundschule Unterstadt · Steinhäuser · Unterstadt
 
 ## Stichworte
 - unterrichtet die dritte und vierte Klasse und macht jedes Jahr mit ihnen den Weg der Sieben vom Dónalsplatz zum Burgweg
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
+- [[Viertelband_Nord#13 · Menschen]]

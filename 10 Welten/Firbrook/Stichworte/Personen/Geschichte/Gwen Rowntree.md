@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit: "1975–2000 (Jahreszahlen in den Fundstellen)"
+quelle: ["Viertelband_Nordwest"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Gwen Rowntree
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+1975 eröffnet am Westrand die Luftrettungsstation; die Notärztin Gwen Rowntree vom Krankenhaus fliegt den ersten Einsatz, zu einem Bergbauernhof unter dem Salzpass. 1986 öffnet das Kloster sein Besucherzentrum, und seit um 2000 betreiben die Malteser die Rettungswache.
+
+## Stichworte
+- 1975 eröffnet am Westrand die Luftrettungsstation; die Notärztin Gwen Rowntree vom Krankenhaus fliegt den ersten Einsatz, zu einem Bergbauernhof unter dem Salzpass. 1986 öffnet das Kloster sein Besucherzentrum, und seit um 2000 betreiben die Malteser die Rettungswache.
+- Gwen Rowntree, die 1975 den ersten Einsatz der Luftrettung flog
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Viertelband_Nordwest#Seit 1975 · Retter und Besucher]]
+- [[Viertelband_Nordwest#Die Straßen]]

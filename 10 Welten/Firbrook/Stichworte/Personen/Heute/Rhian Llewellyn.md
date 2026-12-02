@@ -5,7 +5,7 @@ aliases: []
 alter: 52
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Rhian Llewellyn
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Dorfladen · Kirchacker
+52 Jahre · Dorfladen · Eannaplatz und Feldkirche · Kirchacker
 
 ## Stichworte
 - führt den Laden mit dem breiten Sortiment, Post, Zeitung und Lotto, und bestellt, was fehlt, bis zum nächsten Tag
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]
+- [[Viertelband_Ost#13 · Menschen]]

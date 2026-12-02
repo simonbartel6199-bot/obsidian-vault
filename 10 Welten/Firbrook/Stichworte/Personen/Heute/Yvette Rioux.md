@@ -5,7 +5,7 @@ aliases: []
 alter: 74
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Yvette Rioux
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-74 Jahre · Bewohnerin · Gartenfeld
+74 Jahre · Bewohnerin · Im Kanalviertel · Gartenfeld
 
 ## Stichworte
 - wohnt seit 1979 im ersten Stock eines Grachtenhauses und hat die meisten Blumen am Fenster im ganzen Kanalviertel
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Kanalviertel]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

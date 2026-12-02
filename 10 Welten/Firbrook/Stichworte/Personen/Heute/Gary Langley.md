@@ -5,7 +5,7 @@ aliases: []
 alter: 54
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Gary Langley
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-54 Jahre · Gärtner im Kurpark · Klosterbrunn
+54 Jahre · Gärtner im Kurpark · Kurviertel · Klosterbrunn
 
 ## Stichworte
 - pflanzt jedes Frühjahr die acht Beete im Parterre neu, jedes Jahr in anderen Farben, und schneidet die Linden der Mittelallee
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kurviertel]]
+- [[Viertelband_Nordwest#13 · Menschen]]

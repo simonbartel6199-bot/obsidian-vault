@@ -5,7 +5,7 @@ aliases: []
 alter: 38
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Priya Kennedy
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-38 Jahre · Hausärztin · Gartenfeld
+38 Jahre · Hausärztin · Herluinstraße und Bahnhofsviertel · Gartenfeld
 
 ## Stichworte
 - Praxis im Erdgeschoss eines Hauses an der Thibodeaustraße, zu Fuß zum Bahnhof und zu den Schulen
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

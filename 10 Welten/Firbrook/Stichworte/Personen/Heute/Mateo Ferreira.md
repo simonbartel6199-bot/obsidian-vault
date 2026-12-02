@@ -5,7 +5,7 @@ aliases: []
 alter: 29
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Mateo Ferreira
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-29 Jahre · Taxifahrer am Bahnhofsplatz · Gartenfeld
+29 Jahre · Taxifahrer am Bahnhofsplatz · Am Bahnhof · Gartenfeld
 
 ## Stichworte
 - wartet mit seinem Elektrotaxi in der Reihe vor dem Grand Hôtel und kennt jede Adresse im Tal, auch die, die noch keine Hausnummer haben
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Bahnhof]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

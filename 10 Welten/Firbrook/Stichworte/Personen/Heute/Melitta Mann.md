@@ -5,7 +5,7 @@ aliases: []
 alter: 58
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Melitta Mann
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Café am Platz · Neustadt
+58 Jahre · Café am Platz · Am Hauptplatz · Neustadt
 
 ## Stichworte
 - röstet den Kaffee selbst im Gewölbekeller und hat zu ihrem Namen nur einen Satz: „Ich war zuerst da.“
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]
+- [[Viertelband_Altstadt#13 · Menschen]]

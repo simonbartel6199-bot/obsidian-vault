@@ -5,7 +5,7 @@ aliases: []
 alter: 15
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Harris Oldroyd
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-15 Jahre · Schüler am MacCorquodale-Gymnasium · Klosterbrunn
+15 Jahre · Schüler am MacCorquodale-Gymnasium · Cottages · Klosterbrunn
 
 ## Stichworte
 - der Sohn von Darren und Vicky Oldroyd, fährt mit der Linie 3 über den Kanal zur Schule und trainiert nachmittags im Leichtathletikstadion für den Kurpark-Lauf
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]
+- [[Viertelband_Nordwest#13 · Menschen]]

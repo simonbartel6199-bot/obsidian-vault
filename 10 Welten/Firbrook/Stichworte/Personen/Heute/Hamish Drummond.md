@@ -5,7 +5,7 @@ aliases: []
 alter: 73
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Hamish Drummond
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-73 Jahre · Bewohner · Gartenfeld
+73 Jahre · Bewohner · Herluinstraße und Bahnhofsviertel · Gartenfeld
 
 ## Stichworte
 - fuhr vierzig Jahre Straßenbahn auf der Linie 1 und wohnt im dritten Stock über der Allee
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

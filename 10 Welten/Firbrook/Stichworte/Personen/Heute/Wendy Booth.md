@@ -5,7 +5,7 @@ aliases: []
 alter: 66
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Wendy Booth
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-66 Jahre · Pförtnerin der Hochschule · Klosterbrunn
+66 Jahre · Pförtnerin der Hochschule · Kloster und Hochschule · Klosterbrunn
 
 ## Stichworte
 - sitzt seit dreißig Jahren in der Loge an der Torhalle, kennt jeden Studierenden seit 1996 beim Vornamen und poliert die Ecke am Buch der Isla nie, „weil sie die Prüfungen sonst nicht bestehen“
@@ -23,3 +23,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]
+- [[Viertelband_Nordwest#13 · Menschen]]

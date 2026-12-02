@@ -5,7 +5,7 @@ aliases: []
 alter: 17
 viertel: ["[[Glenhaven]]", "[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer", "Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Doerfer", "Buch_der_Menschen_Firbrook", "Ortsband_Glenhaven", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Rurik Olsen
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-17 Jahre · Schüler am MacCorquodale-Gymnasium · Schüler am Gymnasium · Glenhaven, Fischerwiek
+17 Jahre · Schüler am MacCorquodale-Gymnasium · Schüler am Gymnasium · Hintergassen · Schulzentrum · Glenhaven, Fischerwiek
 
 ## Stichworte
 - fährt jeden Morgen mit der Linie 2 in die Fischerwiek und spielt Gitarre in der Band im Jugendzentrum (Buch der Menschen Firbrook, Fischerwiek)
@@ -27,3 +27,5 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hintergassen]]
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]
+- [[Ortsband_Glenhaven#7 · Menschen]]
+- [[Viertelband_West#13 · Menschen]]

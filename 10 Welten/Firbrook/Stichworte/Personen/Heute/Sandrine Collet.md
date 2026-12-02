@@ -5,7 +5,7 @@ aliases: []
 alter: 44
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Sandrine Collet
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre · Burgschenke · Unterstadt
+44 Jahre · Burgschenke · Burg und Burgweg · Unterstadt
 
 ## Stichworte
 - führt die Schenke in der Vorburg mit rund 120 Plätzen, Hirschgeweihen und Kamin, kocht für die Hochzeiten aus dem Trauzimmer und schenkt in der längsten Nacht beim Sonnenfeuer Würzwein aus
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
+- [[Viertelband_Nord#13 · Menschen]]

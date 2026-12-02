@@ -5,7 +5,7 @@ aliases: []
 alter: 8
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Tilda Bramwell
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-8 Jahre · Schülerin an der Grundschule Klosterbrunn · Klosterbrunn
+8 Jahre · Schülerin an der Grundschule Klosterbrunn · Krankenhaus und Mönchsufer · Klosterbrunn
 
 ## Stichworte
 - die Tochter von Megan Bramwell, geht in die Klasse von Bethany Crowther und darf im Advent beim Singen auf den Stationen die Kerze tragen
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]
+- [[Viertelband_Nordwest#13 · Menschen]]

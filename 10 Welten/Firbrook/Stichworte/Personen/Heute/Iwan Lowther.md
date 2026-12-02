@@ -1,7 +1,7 @@
 ---
 typ: person
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["Beigeordneter Iwan Lowther"]
 alter: 49
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
@@ -13,14 +13,21 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Beigeordneter, Dezernat IV · Beigeordneter, Bauen und Umwelt · Stadtverwaltung Firbrook
+49 Jahre · IV · Bauen und Umwelt · Beigeordneter, Dezernat IV · Beigeordneter, Bauen und Umwelt · Stadtverwaltung Firbrook
 
 ## Stichworte
+- 61 Stadtplanung
+- 63 Bauordnung und Denkmalschutz
+- 65 Hochbau und Liegenschaften
+- 66 Tiefbau
+- 67 Grünflächen und Friedhöfe
 - Bauingenieur, der lieber auf der Baustelle steht als im Ausschuss; streitet seit Jahren mit dem Denkmalschutz über Fenster
 
 ## Verbunden mit
 - [[Stadtverwaltung Firbrook]]
 
 ## Fundstellen
+- [[Organisationsband_Stadtverwaltung#Gliederung]]
+- [[Organisationsband_Stadtverwaltung#Führung]]
 - [[Organisationsband_Stadtverwaltung#6 · Personal]]
 - [[Stadtbuch#7 · Menschen]]

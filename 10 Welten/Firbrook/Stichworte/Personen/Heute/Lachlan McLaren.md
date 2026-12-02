@@ -5,7 +5,7 @@ aliases: []
 alter: 27
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Lachlan McLaren
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-27 Jahre · Gärtner · Gartenfeld
+27 Jahre · Gärtner · Im Wohngebiet am Rand · Gartenfeld
 
 ## Stichworte
 - arbeitet bei Finola MacLean in den Gewächshäusern und baut nebenbei Kürbisse für den Wettbewerb im Herbst
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

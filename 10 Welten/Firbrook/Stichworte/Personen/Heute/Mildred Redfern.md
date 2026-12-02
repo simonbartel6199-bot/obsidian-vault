@@ -5,7 +5,7 @@ aliases: []
 alter: 77
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Mildred Redfern
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-77 Jahre · Bewohnerin · Klosterbrunn
+77 Jahre · Bewohnerin · Cottages · Klosterbrunn
 
 ## Stichworte
 - wohnt seit fünfzig Jahren im selben Cottage mit Glyzinie über der Tür und vermietet das Dachzimmer an Studierende, „damit oben jemand lacht“
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]
+- [[Viertelband_Nordwest#13 · Menschen]]

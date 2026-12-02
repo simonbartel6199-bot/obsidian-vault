@@ -5,7 +5,7 @@ aliases: []
 alter: 60
 viertel: ["[[Neelville]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Mireille Vidal
@@ -13,14 +13,17 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-60 Jahre · Café und Restaurant am Anger · Neelville
+60 Jahre · Café und Restaurant am Anger · Café und Restaurant mit Gastgarten · Anger · Neelville
 
 ## Stichworte
 - führt das Gasthaus, das die Wirtin Sigríð 1761 eröffnete, mit Gastgarten unter den Kastanien
 - Backt sonntags Käsekuchen mit dem Käse vom Hof Ek und hat noch keinem Gast aus Glenhaven verraten, woher er stammt
+- Anger (GF DV-05)
 
 ## Verbunden mit
 - [[Neelville]] · [[Émile Fournier]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Anger]]
+- [[Ortsband_Neelville#Was das Dorf selbst hat]]
+- [[Ortsband_Neelville#7 · Menschen]]

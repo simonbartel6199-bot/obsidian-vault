@@ -5,7 +5,7 @@ aliases: []
 alter: 49
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Natalie Winter
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Apothekerin · Neustadt
+49 Jahre · Apothekerin · Diviciacosstraße und Pilgerstraße · Neustadt
 
 ## Stichworte
 - führt die Apotheke im Erdgeschoss unter Bradshaws Praxis
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]
+- [[Viertelband_Altstadt#13 · Menschen]]

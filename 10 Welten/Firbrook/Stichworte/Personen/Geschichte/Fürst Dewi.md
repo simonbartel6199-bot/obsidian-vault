@@ -20,7 +20,7 @@ Im Frühjahr 1848 sitzt auf der Burg Fürst Dewi aus dem Haus des Eporedorix.
 - Im Herbst 1848 dankt Dewi ab.
 
 ## Verbunden mit
-- [[Eporedorix]]
+- [[Eporedorix]] · [[Gordon MacQuarrie]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#3.21 · Bäume und Gärten]]

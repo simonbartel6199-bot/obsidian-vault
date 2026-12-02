@@ -5,7 +5,7 @@ aliases: []
 alter: 72
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Gottfried Faber
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-72 Jahre · Glasmaler · Neustadt
+72 Jahre · Glasmaler · In den Gassen · Neustadt
 
 ## Stichworte
 - sein Vater, bläst nicht mehr, bemalt aber jeden Vormittag die Kugeln seines Sohnes am Fenster zur Gasse
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]
+- [[Viertelband_Altstadt#13 · Menschen]]

@@ -5,7 +5,7 @@ aliases: []
 alter: 29
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Jarno Nommensen
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-29 Jahre · Lehrer für Geschichte am MacCorquodale-Gymnasium · Fischerwiek
+29 Jahre · Lehrer für Geschichte am MacCorquodale-Gymnasium · Altwiek · Fischerwiek
 
 ## Stichworte
 - ist in der Altwiek aufgewachsen, zum Studium gegangen und mit Frau und Tochter ins Haus der Großeltern zurückgekommen
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Altwiek]]
+- [[Viertelband_West#13 · Menschen]]

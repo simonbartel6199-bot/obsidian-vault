@@ -13,9 +13,10 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-33 Jahre · Rettungssanitäter · Gartenfeld, Rettungsdienst der Stadt
+33 Jahre · RettSan · Rettungssanitäter · Gartenfeld, Rettungsdienst der Stadt
 
 ## Stichworte
+- Rettungswache
 - Mittelgroß, rotbraunes Haar, Sommersprossen
 - Kam über einen Freiwilligendienst bei den Maltesern zum Rettungsdienst
 - Ledig, wohnt in Gartenfeld
@@ -25,4 +26,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Gartenfeld]] · [[Rettungsdienst der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Rettungsdienst#Aufstellung]]
 - [[Organisationsband_Rettungsdienst#Profile]]

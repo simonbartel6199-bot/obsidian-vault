@@ -5,7 +5,7 @@ aliases: []
 alter: 33
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Kaan Yılmaz
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-33 Jahre · Frischemarkt Yılmaz · Gartenfeld
+33 Jahre · Frischemarkt Yılmaz · Herluinstraße und Bahnhofsviertel · Gartenfeld
 
 ## Stichworte
 - liefert mit dem Lastenrad Obst, Gemüse und Fladenbrot bis ins Kanalviertel
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

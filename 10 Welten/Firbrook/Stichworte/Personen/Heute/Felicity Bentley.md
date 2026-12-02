@@ -5,7 +5,7 @@ aliases: []
 alter: 28
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Felicity Bentley
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-28 Jahre · Friedhofsverwalterin · Klosterbrunn
+28 Jahre · Friedhofsverwalterin · An der Ategnatastraße · Klosterbrunn
 
 ## Stichworte
 - führt die Bücher über jedes Grab des Hauptfriedhofs seit 1872 und überträgt sie Seite für Seite in den Rechner, damit man findet, wo welche Familie liegt
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
+- [[Viertelband_Nordwest#13 · Menschen]]

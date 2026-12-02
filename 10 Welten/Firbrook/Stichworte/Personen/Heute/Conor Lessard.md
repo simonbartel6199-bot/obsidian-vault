@@ -2,24 +2,23 @@
 typ: person
 welt: "[[Firbrook]]"
 aliases: []
-zeit:
+alter: 47
+viertel: ["[[Glenhaven]]"]
+organisation: []
 quelle: ["Ortsband_Glenhaven"]
-tags: [firbrook, stichwort, person, geschichte, entwurf]
+tags: [firbrook, stichwort, person, entwurf]
 ---
 # Conor Lessard
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Pfarrer Conor Lessard (47)
+47 Jahre · Pfarrer · Glenhaven
 
 ## Stichworte
-- Pfarrer Conor Lessard (47)
-- Pfarrer Conor Lessard, 47, seit zwölf Jahren in der Blockkirche.
 
 ## Verbunden mit
-- 
+- [[Glenhaven]]
 
 ## Fundstellen
 - [[Ortsband_Glenhaven#Was das Dorf selbst hat]]
-- [[Ortsband_Glenhaven#Wer die Einrichtungen führt]]

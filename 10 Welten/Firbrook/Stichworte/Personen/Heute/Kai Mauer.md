@@ -5,7 +5,7 @@ aliases: []
 alter: 44
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Kai Mauer
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre · Trockenmauerbauer · Klosterbrunn
+44 Jahre · Trockenmauerbauer · Cottages · Klosterbrunn
 
 ## Stichworte
 - setzt und flickt die Trockenmauern vor den Cottages, Stein auf Stein ohne Mörtel, wie vor zweihundert Jahren; den Witz über seinen Namen hat er sich nicht ausgesucht, aber er passt so gut, dass er ihn auf seinen Lieferwagen geschrieben hat
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]
+- [[Viertelband_Nordwest#13 · Menschen]]

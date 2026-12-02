@@ -5,7 +5,7 @@ aliases: []
 alter: 34
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Harriet Moorhouse
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-34 Jahre · Café am Park · Klosterbrunn
+34 Jahre · Café am Park · Krankenhaus und Mönchsufer · Klosterbrunn
 
 ## Stichworte
 - backt Scones und Kuchen ab fünf Uhr, damit um sieben, wenn der Nachtdienst endet, alles da ist
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]
+- [[Viertelband_Nordwest#13 · Menschen]]

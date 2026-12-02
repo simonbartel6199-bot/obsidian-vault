@@ -5,7 +5,7 @@ aliases: []
 alter: 47
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Vicky Oldroyd
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-47 Jahre · Erzieherin in der Kita im Norden · Klosterbrunn
+47 Jahre · Erzieherin in der Kita im Norden · Cottages · Klosterbrunn
 
 ## Stichworte
 - seine Frau, geht jeden Freitag mit ihrer Gruppe in den kleinen Stadtwald um die Grundschule und baut dort mit den Kindern Hütten aus Ästen
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]
+- [[Viertelband_Nordwest#13 · Menschen]]

@@ -5,7 +5,7 @@ aliases: []
 alter: 33
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Philippa Stewart
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-33 Jahre · Tourist-Information · Neustadt
+33 Jahre · Tourist-Information · Am Hauptplatz · Neustadt
 
 ## Stichworte
 - sitzt hinter der Laube im Haus der Säumer und beantwortet am Tag hundertmal, wo der Weihnachtsmarkt ist, meistens mit Blick aus dem Fenster auf den Weihnachtsmarkt
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]
+- [[Viertelband_Altstadt#13 · Menschen]]

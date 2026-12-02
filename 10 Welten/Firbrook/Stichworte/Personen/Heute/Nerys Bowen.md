@@ -5,7 +5,7 @@ aliases: []
 alter: 50
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Nerys Bowen
@@ -13,14 +13,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-50 Jahre · Organistin · Unterstadt
+50 Jahre · Organistin · Alte Unterstadt · Unterstadt
 
 ## Stichworte
 - spielt die alte Orgel der Kirche, die bei Kälte einen Ton tiefer klingt, und übt dienstags abends bei offener Tür, sodass der Dónalsplatz zuhört
 - Leitet den Kirchenchor, in dem halb die Unterstadt singt
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Chris Tus]] · [[Fergal Daly]] · [[Pfarrer Ciarán Lebrun]]
+- [[Unterstadt]] · [[Chris Tus]] · [[Ciarán Lebrun]] · [[Fergal Daly]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]
+- [[Viertelband_Nord#13 · Menschen]]

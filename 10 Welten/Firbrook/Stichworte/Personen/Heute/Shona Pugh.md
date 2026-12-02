@@ -5,7 +5,7 @@ aliases: []
 alter: 61
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Shona Pugh
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-61 Jahre · Taxifahrerin · Unterstadt
+61 Jahre · Taxifahrerin · An der Ategnatastraße · Unterstadt
 
 ## Stichworte
 - fährt seit dreißig Jahren Taxi und steht an Spieltagen als Erste vor dem Nordtor der Arena
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
+- [[Viertelband_Nord#13 · Menschen]]

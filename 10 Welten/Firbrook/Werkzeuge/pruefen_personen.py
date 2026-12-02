@@ -1,0 +1,35 @@
+"""Prüft alle Personennotizen gegen die Bände: Fundstellen-Abschnitte vorhanden, Stichworte wörtlich im Band, Alter im Band, Personen-Links auf vorhandene Notizen.
+Aufruf im Ordner Werkzeuge: python3 pruefen_personen.py"""
+import os,re,collections
+HIER=os.path.dirname(os.path.abspath(__file__)); R=os.path.join(HIER,'..')
+B=os.path.join(R,'claude'); DIRS=[os.path.join(R,'Stichworte','Personen',d) for d in ('Heute','Geschichte')]
+txt={f[:-3]:open(os.path.join(B,f),encoding='utf-8').read() for f in os.listdir(B) if f.endswith('.md')}
+def norm(s): return re.sub(r'\s+',' ',s.replace('**','').replace('*',''))
+ntxt={k:norm(v) for k,v in txt.items()}
+heads={k:{norm(re.sub(r'\s*\*\((?:Entwurf|offen)\)\*','',m)).strip() for m in re.findall(r'^#{1,6} (.*)$',v,re.M)} for k,v in txt.items()}
+notes={}
+for d in DIRS:
+    for f in os.listdir(d):
+        if f.endswith('.md'): notes[f[:-3]]=(d,open(os.path.join(d,f),encoding='utf-8').read())
+F=collections.defaultdict(list)
+for n,(d,t) in notes.items():
+    if 'handgepflegt' in t[:400]: continue
+    q=re.findall(r'\[\[([^#\]]+)#([^\]]+)\]\]',t.split('## Fundstellen')[1])
+    for b,h in q:
+        if b not in txt: F['Band fehlt'].append((n,b))
+        elif norm(h) not in heads[b]: F['Abschnitt fehlt'].append((n,b,h))
+    qs={b for b,_ in q}
+    for l in t.split('## Stichworte')[1].split('## Verbunden')[0].split('\n'):
+        if l.startswith('- ') and not l.startswith('- … weitere'):
+            if not any(norm(l[2:]) in ntxt.get(b,'') for b in qs): F['Stichwort nicht wörtlich'].append((n,l[2:80]))
+    if d.endswith('Heute'):
+        m=re.search(r'^alter: (.*)$',t,re.M)
+        for a in re.findall(r'\d+',m.group(1) if m else ''):
+            if not any(re.search(r'\b'+a+r'\b',txt[b]) and re.search(re.escape(n.split()[-1]),txt[b]) for b in qs): F['Alter nicht im Band'].append((n,a))
+    for l in re.findall(r'\[\[([^\]|#]+)\]\]',t.split('## Verbunden mit')[1].split('## Fundstellen')[0]):
+        if l not in notes: F['Link ohne Notiz'].append(l)
+print('Notizen:',len(notes))
+for k,v in F.items():
+    print(f'{k}: {len(v)}')
+    if k=='Link ohne Notiz': print('  ',collections.Counter(v).most_common())
+    else: [print('  ',x) for x in v[:20]]

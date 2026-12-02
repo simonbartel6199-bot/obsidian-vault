@@ -5,7 +5,7 @@ aliases: []
 alter: 59
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Dennis Fowler
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-59 Jahre · Sportlehrer am Gymnasium · Fischerwiek
+59 Jahre · Sportlehrer am Gymnasium · Schulzentrum · Fischerwiek
 
 ## Stichworte
 - steht seit dreißig Jahren in der Dreifeldhalle und auf der 400-m-Bahn und kennt die Bestzeit jedes Jahrgangs
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]
+- [[Viertelband_West#13 · Menschen]]

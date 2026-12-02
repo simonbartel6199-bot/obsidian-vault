@@ -5,7 +5,7 @@ aliases: []
 alter: 55
 viertel: ["[[Neelville]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Dirk Tator
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-55 Jahre · Dirigent der Blaskapelle · Neelville
+55 Jahre · Dirigent der Blaskapelle · Gassen · Neelville
 
 ## Stichworte
 - Schreiner im Hauptberuf, leitet die Blaskapelle des Dorfs, die bei jedem Fest auf dem Anger spielt, und duldet bei der Probe keinen Ton zu spät
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Gassen]]
+- [[Ortsband_Neelville#7 · Menschen]]

@@ -5,7 +5,7 @@ aliases: []
 alter: 38
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Personenband_Feuerwehr"]
+quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Marisol Ferreira-Costa
@@ -13,9 +13,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-38 Jahre · Gruppenführerin. Seit 2008 dabei, 18 Jahre, mit 20 über ihren damaligen Freund, AL·EX 019 · Brandmeisterin, Maschinistin, Motorkettensäge · Klosterbrunn, Freiwillige Feuerwehr der Stadt
+38 Jahre · Brandmeisterin · Gruppenführerin. Seit 2008 dabei, 18 Jahre, mit 20 über ihren damaligen Freund, AL·EX 019 · Brandmeisterin, Maschinistin, Motorkettensäge · Klosterbrunn, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
+- Gruppenführerin
+- Maschinistin, Motorkettensäge
 - Mittelgroß und kräftig, rundes Gesicht mit Grübchen, dunkle Haare kurz geschnitten mit einer grauen Strähne über der Stirn
 - Meisterin in der Friedhofsgärtnerei am Hauptfriedhof; verheiratet, zwei Kinder, wohnt in Klosterbrunn
 - Der Freund ist längst weg, die Wehr ist geblieben — sie erzählt das bei jeder Einweisung als Warnung
@@ -24,4 +26,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Klosterbrunn]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Wache Nordwest · harter Kern]]
 - [[Personenband_Feuerwehr#Harter Kern]]

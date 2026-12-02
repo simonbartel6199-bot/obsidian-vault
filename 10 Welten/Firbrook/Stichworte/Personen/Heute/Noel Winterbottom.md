@@ -5,7 +5,7 @@ aliases: []
 alter: 30
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Noel Winterbottom
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-30 Jahre · Portier im Kurhotel · Klosterbrunn
+30 Jahre · Portier im Kurhotel · Kurviertel · Klosterbrunn
 
 ## Stichworte
 - steht unter der Marquise, trägt Koffer und weiß, welcher Gast mit dem Pferdeomnibus kommt und welcher mit dem Taxi
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kurviertel]]
+- [[Viertelband_Nordwest#13 · Menschen]]

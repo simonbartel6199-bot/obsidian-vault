@@ -13,9 +13,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-36 Jahre · Notfallsanitäterin, Praxisanleitung · Rettungsdienst der Stadt
+36 Jahre · NotSan · Notfallsanitäterin, Praxisanleitung · Rettungsdienst der Stadt
 
 ## Stichworte
+- Praxisanleitung
+- Rettungswache
 - Groß, kurze blonde Haare, im Dienst eine Sportbrille
 - Begleitet die Auszubildenden auf der Wache, darunter Ngaio Parata
 - Lebt mit ihrem Partner in Klosterbrunn, ein Sohn im Kindergarten; arbeitet seit der Elternzeit in Teilzeit
@@ -25,4 +27,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Rettungsdienst der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Rettungsdienst#Aufstellung]]
 - [[Organisationsband_Rettungsdienst#Profile]]

@@ -5,7 +5,7 @@ aliases: []
 alter: 22
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Bruder Jonte
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-22 Jahre · Novize · Klosterbrunn
+22 Jahre · Novize · Kloster und Hochschule · Klosterbrunn
 
 ## Stichworte
 - kam vor einem Jahr aus Glenhaven ins Kloster und darf im Januar zum ersten Mal mit Bruder Dominic das Eis von den Fässern schöpfen
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]
+- [[Viertelband_Nordwest#13 · Menschen]]

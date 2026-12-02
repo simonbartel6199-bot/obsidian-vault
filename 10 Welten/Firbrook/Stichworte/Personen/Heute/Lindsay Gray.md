@@ -5,7 +5,7 @@ aliases: []
 alter: 62
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Lindsay Gray
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-62 Jahre · Küsterin der Gärtnerkirche · Gartenfeld
+62 Jahre · Küsterin der Gärtnerkirche · Im Wohngebiet am Rand · Gartenfeld
 
 ## Stichworte
 - schließt die Kirche morgens auf und läutet mittags die Glocke
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

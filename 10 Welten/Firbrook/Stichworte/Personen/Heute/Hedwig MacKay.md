@@ -5,7 +5,7 @@ aliases: []
 alter: 89
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Hedwig MacKay
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-89 Jahre · Bewohnerin des Pflegeheims · Kirchacker
+89 Jahre · Bewohnerin des Pflegeheims · Versorgungszentrum und Pflegeheim · Kirchacker
 
 ## Stichworte
 - ist im Fachwerkviertel geboren und wollte nicht weg, als sie nicht mehr allein wohnen konnte
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]
+- [[Viertelband_Ost#13 · Menschen]]

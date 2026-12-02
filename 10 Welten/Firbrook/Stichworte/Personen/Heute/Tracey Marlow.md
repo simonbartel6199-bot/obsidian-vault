@@ -5,7 +5,7 @@ aliases: []
 alter: 50
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Tracey Marlow
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-50 Jahre · Bademeisterin im Badehaus · Klosterbrunn
+50 Jahre · Bademeisterin im Badehaus · Kurviertel · Klosterbrunn
 
 ## Stichworte
 - führt die Gäste durch die Wannen und Becken unter der Flachkuppel und erklärt jedem, warum das Wasser aus dem Berg so warm ist
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kurviertel]]
+- [[Viertelband_Nordwest#13 · Menschen]]

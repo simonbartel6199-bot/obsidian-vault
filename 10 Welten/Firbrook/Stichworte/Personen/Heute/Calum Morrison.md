@@ -5,7 +5,7 @@ aliases: []
 alter: 41
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Calum Morrison
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-41 Jahre · Steinöl-Manufaktur Morrison · Neustadt
+41 Jahre · Steinöl-Manufaktur Morrison · In den Gassen · Neustadt
 
 ## Stichworte
 - in der Ölsiedergasse, Laden vorne, Siederei im Hof; der Einzige, der das Steinöl des Tals noch gewinnt
@@ -25,3 +25,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]
+- [[Viertelband_Altstadt#13 · Menschen]]

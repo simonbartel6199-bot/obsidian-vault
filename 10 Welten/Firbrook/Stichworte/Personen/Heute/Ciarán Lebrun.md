@@ -1,19 +1,19 @@
 ---
 typ: person
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["Pfarrer Ciarán Lebrun"]
 alter: 45
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
-# Pfarrer Ciarán Lebrun
+# Ciarán Lebrun
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-45 Jahre · Pfarrer der Kirche der Unterstadt · Unterstadt
+45 Jahre · Pfarrer der Kirche der Unterstadt · Alte Unterstadt · Unterstadt
 
 ## Stichworte
 - kam vor zehn Jahren aus der Kathedrale herüber und hat gelernt, dass man in der Unterstadt erst nach der Messe im Wirtshaus erfährt, wie die Predigt war
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]
+- [[Viertelband_Nord#13 · Menschen]]

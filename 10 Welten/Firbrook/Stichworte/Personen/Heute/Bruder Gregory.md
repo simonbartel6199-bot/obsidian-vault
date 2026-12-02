@@ -5,7 +5,7 @@ aliases: []
 alter: 62
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Bruder Gregory
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-62 Jahre · Klosterladen · Klosterbrunn
+62 Jahre · Klosterladen · Kloster und Hochschule · Klosterbrunn
 
 ## Stichworte
 - steht seit dreißig Jahren hinter dem Ladentisch im Besucherzentrum und weiß zu jedem Tee, gegen was er hilft, und zu jedem Buch, wer es schon gekauft hat
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]
+- [[Viertelband_Nordwest#13 · Menschen]]

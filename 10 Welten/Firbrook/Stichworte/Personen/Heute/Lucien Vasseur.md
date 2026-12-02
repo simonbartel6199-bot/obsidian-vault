@@ -5,7 +5,7 @@ aliases: []
 alter: 30
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Lucien Vasseur
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-30 Jahre · Hausmeister der Arena · Unterstadt
+30 Jahre · Hausmeister der Arena · An der Ategnatastraße · Unterstadt
 
 ## Stichworte
 - wohnt mit seiner Frau in einer Mietwohnung an der Ategnatastraße und ist an Spieltagen der Erste in der Arena und der Letzte, der geht
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
+- [[Viertelband_Nord#13 · Menschen]]

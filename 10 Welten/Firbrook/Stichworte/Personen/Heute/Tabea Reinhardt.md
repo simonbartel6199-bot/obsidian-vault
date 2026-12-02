@@ -1,19 +1,19 @@
 ---
 typ: person
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["Pfarrerin Tabea Reinhardt"]
 alter: 37
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
-# Pfarrerin Tabea Reinhardt
+# Tabea Reinhardt
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-37 Jahre · Pfarrerin der Feldkirche · Kirchacker
+37 Jahre · Pfarrerin der Feldkirche · Eannaplatz und Feldkirche · Kirchacker
 
 ## Stichworte
 - kam vor sechs Jahren ins Tal und predigt in der kleinsten Kirche der Stadt
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]
+- [[Viertelband_Ost#13 · Menschen]]

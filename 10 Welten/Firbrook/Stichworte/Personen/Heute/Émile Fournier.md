@@ -5,7 +5,7 @@ aliases: []
 alter: 20
 viertel: ["[[Neelville]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Émile Fournier
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-20 Jahre · Kellner im Café · Neelville
+20 Jahre · Kellner im Café · Anger · Neelville
 
 ## Stichworte
 - studiert in der Stadt und bedient an den Wochenenden, wenn der Dampfzug kommt
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Anger]]
+- [[Ortsband_Neelville#7 · Menschen]]

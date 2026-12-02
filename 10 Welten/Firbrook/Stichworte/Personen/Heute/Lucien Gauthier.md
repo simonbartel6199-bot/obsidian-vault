@@ -5,7 +5,7 @@ aliases: []
 alter: 29
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Personenband_Feuerwehr"]
+quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Lucien Gauthier
@@ -13,13 +13,17 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-29 Jahre · seit 2019, 7 Jahre, Stufe 1, AL·EX 019, Hauptfeuerwehrmann, Truppführer, Maschinist, Motorkettensäge, Drehleiter · Freiwillige Feuerwehr der Stadt
+29 Jahre · Hauptfeuerwehrmann · seit 2019, 7 Jahre, Stufe 1, AL·EX 019, Hauptfeuerwehrmann, Truppführer, Maschinist, Motorkettensäge, Drehleiter · Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
+- Truppführer
+- Maschinist, Motorkettensäge, Drehleiter
+- ja
 - mittelgroß, breite Schultern, braune Haare zum Zopf; Straßenbahnmechaniker im Betriebshof, Kollege von Rangi Tamihana
 
 ## Verbunden mit
 - [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]
 - [[Personenband_Feuerwehr#3 · Hauptwache · Erweiterter Kern]]

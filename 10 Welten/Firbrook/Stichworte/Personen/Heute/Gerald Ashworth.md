@@ -5,7 +5,7 @@ aliases: []
 alter: 62
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Gerald Ashworth
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-62 Jahre · Küster der Kathedrale · Neustadt
+62 Jahre · Küster der Kathedrale · Am Hauptplatz · Neustadt
 
 ## Stichworte
 - schließt morgens um sechs die Dreiturmfront auf und abends um acht wieder zu
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]
+- [[Viertelband_Altstadt#13 · Menschen]]

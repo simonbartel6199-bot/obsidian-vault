@@ -5,7 +5,7 @@ aliases: []
 alter: 9
 viertel: ["[[Neelville]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Idun Paulsen
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-9 Jahre · Schülerin · Neelville
+9 Jahre · Schülerin · Anger · Neelville
 
 ## Stichworte
 - fährt mit der RB zur Grundschule in die Stadt und winkt jedem Dampfzug, der am Haltepunkt einfährt
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Anger]]
+- [[Ortsband_Neelville#7 · Menschen]]

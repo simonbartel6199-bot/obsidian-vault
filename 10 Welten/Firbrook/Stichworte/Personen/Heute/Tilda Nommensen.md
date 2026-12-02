@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 28
+viertel: []
+organisation: ["[[Firbrook HK]]"]
+quelle: ["Vereinsbuch_Handball"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Tilda Nommensen
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+28 Jahre · aus der Fischerwiek · Firbrook HK
+
+## Stichworte
+- Taktgeberin mit hohem Tempo; liest die Abwehr in einer Sekunde und spielt den Pass, bevor die Lücke aufgeht; verlangt viel von sich und den anderen und sagt klar, was sie will; fordert in engen Spielen den Ball und übernimmt selbst
+
+## Verbunden mit
+- [[Firbrook HK]]
+
+## Fundstellen
+- [[Vereinsbuch_Handball#Kapitel 8 · Die Frauen: Kader]]

@@ -5,7 +5,7 @@ aliases: []
 alter: 35
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Anna Mnese
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-35 Jahre · Ärztin in der Notaufnahme · Klosterbrunn
+35 Jahre · Ärztin in der Notaufnahme · Krankenhaus und Mönchsufer · Klosterbrunn
 
 ## Stichworte
 - hat sich den Witz über ihren Namen in jeder Übergabe angehört und fragt inzwischen selbst als Erstes: „Was ist passiert?“
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]
+- [[Viertelband_Nordwest#13 · Menschen]]

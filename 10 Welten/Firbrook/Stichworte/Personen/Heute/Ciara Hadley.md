@@ -5,7 +5,7 @@ aliases: []
 alter: 29
 viertel: ["[[Gartenfeld]]"]
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Nahverkehr"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Nahverkehr", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ciara Hadley
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-29 Jahre · Lokführerin und Leiterin der Dampfmannschaft · Lokführerin · Gartenfeld, Firbrooker Verkehrsbetriebe
+29 Jahre · Lokführerin und Leiterin der Dampfmannschaft · Lokführerin · Am Bahnhof · Gartenfeld, Firbrooker Verkehrsbetriebe
 
 ## Stichworte
 - an den Fahrtagen vor Sonnenaufgang am Lokschuppen, um die 24 001 anzuheizen (Themenband Nahverkehr)
@@ -26,3 +26,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Bahnhof]]
 - [[Themenband_Nahverkehr#5 · Die Bahn]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

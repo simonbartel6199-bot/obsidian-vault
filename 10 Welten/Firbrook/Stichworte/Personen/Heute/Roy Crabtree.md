@@ -5,7 +5,7 @@ aliases: []
 alter: 66
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Roy Crabtree
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-66 Jahre · Kutscher des Pferdeomnibus · Klosterbrunn
+66 Jahre · Kutscher des Pferdeomnibus · Kurviertel · Klosterbrunn
 
 ## Stichworte
 - fährt mit seinen zwei Kaltblütern vom Nordtor zum Kurpark und kennt jeden Gast, der öfter als zweimal mitfährt
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kurviertel]]
+- [[Viertelband_Nordwest#13 · Menschen]]

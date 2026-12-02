@@ -5,7 +5,7 @@ aliases: []
 alter: 72
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Gunnar Boysen
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-72 Jahre · Metzgerei Boysen · Fischerwiek
+72 Jahre · Metzgerei Boysen · Sveinssonstraße · Fischerwiek
 
 ## Stichworte
 - steht noch jeden Samstag hinter der Theke, unter der Woche sein Sohn
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]
+- [[Viertelband_West#13 · Menschen]]

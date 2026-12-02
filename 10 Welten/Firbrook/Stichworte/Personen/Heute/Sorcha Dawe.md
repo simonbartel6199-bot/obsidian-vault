@@ -5,7 +5,7 @@ aliases: []
 alter: 22
 viertel: ["[[Glenhaven]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Sorcha Dawe
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-22 Jahre · Kellnerin im Café · Glenhaven
+22 Jahre · Kellnerin im Café · Hauptstraße · Glenhaven
 
 ## Stichworte
 - studiert in der Stadt und bedient an den Wochenenden bei Arsenault
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hauptstraße]]
+- [[Ortsband_Glenhaven#7 · Menschen]]

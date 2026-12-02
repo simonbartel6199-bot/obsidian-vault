@@ -5,7 +5,7 @@ aliases: []
 alter: 60
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ralph Cartwright
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-60 Jahre · Uhrmacher · Neustadt
+60 Jahre · Uhrmacher · Am Hauptplatz · Neustadt
 
 ## Stichworte
 - Werkstatt in einer Gasse gleich hinter dem Rathaus; zieht jeden Montag das Uhrwerk im Uhrenturm auf, wie sein Vater es tat
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]
+- [[Viertelband_Altstadt#13 · Menschen]]

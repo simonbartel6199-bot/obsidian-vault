@@ -5,7 +5,7 @@ aliases: []
 alter: 42
 viertel: ["[[Neelville]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Bente Martens
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-42 Jahre · Pflegerin im Krankenhaus · Neelville
+42 Jahre · Pflegerin im Krankenhaus · Gassen · Neelville
 
 ## Stichworte
 - pendelt mit der RB zur Frühschicht und kommt am frühen Nachmittag zurück
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Gassen]]
+- [[Ortsband_Neelville#7 · Menschen]]

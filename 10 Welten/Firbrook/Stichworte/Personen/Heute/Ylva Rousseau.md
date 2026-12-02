@@ -2,24 +2,23 @@
 typ: person
 welt: "[[Firbrook]]"
 aliases: []
-zeit:
+alter: 41
+viertel: ["[[Neelville]]"]
+organisation: []
 quelle: ["Ortsband_Neelville"]
-tags: [firbrook, stichwort, person, geschichte, entwurf]
+tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ylva Rousseau
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Pfarrerin Ylva Rousseau (41)
+41 Jahre · Pfarrerin · Neelville
 
 ## Stichworte
-- Pfarrerin Ylva Rousseau (41)
-- Pfarrerin Ylva Rousseau, 41, seit acht Jahren an der Kirche am Anger.
 
 ## Verbunden mit
-- 
+- [[Neelville]]
 
 ## Fundstellen
 - [[Ortsband_Neelville#Was das Dorf selbst hat]]
-- [[Ortsband_Neelville#Wer die Einrichtungen führt]]

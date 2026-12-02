@@ -1,0 +1,29 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit: "1891–1911 (Jahreszahlen in den Fundstellen)"
+quelle: ["Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Viertelband_Nord"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Ronna MacIlwraith
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Gavin Hartley (46), Schwimmmeister im Hallenbad — hat in dem Bad von 1911 schwimmen gelernt, in dem er heute aufpasst, und bringt jeder Grundschulklasse der Unterstadt bei, was Ronna MacIlwraith wollte: dass niemand im Tal untergeht.
+
+## Stichworte
+- Gavin Hartley (46), Schwimmmeister im Hallenbad — hat in dem Bad von 1911 schwimmen gelernt, in dem er heute aufpasst, und bringt jeder Grundschulklasse der Unterstadt bei, was Ronna MacIlwraith wollte: dass niemand im Tal untergeht.
+- 1909–1911 · Das Volksbad: Stadträtin Ronna MacIlwraith setzt durch, dass auch die Leute ohne Badezimmer warm baden und schwimmen lernen können; das Bad bekommt Wannen, Brausen und eine Schwimmhalle unter der Kuppel.
+- 1891 bekommt die Stadtwache unter Kommandant Clermont Mostyn ihr Amtshaus an der Ategnatastraße; 1909–1911 setzt Stadträtin Ronna MacIlwraith das Volksbad am Rand der Unterstadt durch, damit auch die Leute ohne Badezimmer warm baden und schwimmen lernen.
+- Ronna MacIlwraith, die 1909 das Volksbad durchsetzte
+
+## Verbunden mit
+- [[Clermont Mostyn]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
+- [[Gebaeudefuehrer#ST-36 · Hallenbad · B]]
+- [[Viertelband_Nord#1891–1911 · Wache und Bad]]
+- [[Viertelband_Nord#Die Straßen]]

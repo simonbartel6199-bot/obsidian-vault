@@ -5,7 +5,7 @@ aliases: []
 alter: 34
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Callum Baird
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-34 Jahre · Tischler · Gartenfeld
+34 Jahre · Tischler · Im Kanalviertel · Gartenfeld
 
 ## Stichworte
 - Werkstatt im Souterrain eines Grachtenhauses, darüber wohnt er mit seiner Frau und zwei Kindern
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Kanalviertel]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

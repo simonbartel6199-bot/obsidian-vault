@@ -5,7 +5,7 @@ aliases: []
 alter: 43
 viertel: ["[[Glenhaven]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Brett Rowe
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-43 Jahre · Elektriker bei den Stadtwerken · Glenhaven
+43 Jahre · Elektriker bei den Stadtwerken · Hintergassen · Glenhaven
 
 ## Stichworte
 - pendelt mit der Linie 2 zum Betriebshof an der Isabeaustraße und hängt im Advent die Lichterketten an die Veranden der Hauptstraße
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hintergassen]]
+- [[Ortsband_Glenhaven#7 · Menschen]]

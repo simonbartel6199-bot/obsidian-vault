@@ -5,7 +5,7 @@ aliases: []
 alter: 30
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Kate Holden
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-30 Jahre · Töpferin · Neustadt
+30 Jahre · Töpferin · Am Speicherufer · Neustadt
 
 ## Stichworte
 - Werkstatt mit Brennofen im Erdgeschoss eines Speichers, macht Tassen für Owens Café und Krippenställe für die Morgensterns
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]
+- [[Viertelband_Altstadt#13 · Menschen]]

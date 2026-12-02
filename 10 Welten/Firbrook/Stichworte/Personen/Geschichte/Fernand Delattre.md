@@ -20,7 +20,7 @@ Er holt den Baumeister Fernand Delattre aus dem Nordwesten ins Tal, und gegenüb
 - Für die vielen Gäste baut die Stadt Trinkhalle und Wandelhalle, das Brunnenhaus an der Quelle und das Kurhaus; Gärtnermeister Struan Kincaid gestaltet den Kurpark neu. 1903–1906 folgen gegenüber dem Nordtor des Parks das Kurhotel und an der Ategnatastraße die Stadtverwaltung, für die Bürgermeister Edmond Aubry den Baumeister Fernand Delattre holt.
 
 ## Verbunden mit
-- [[Edmond Aubry]]
+- [[Edmond Aubry]] · [[Struan Kincaid]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-62 · Stadtverwaltung · A]]

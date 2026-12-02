@@ -5,7 +5,7 @@ aliases: []
 alter: 48
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Kieran Falk
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-48 Jahre · Bergsportladen beim Roten Turm · Neustadt
+48 Jahre · Bergsportladen beim Roten Turm · Untertorstraße und Salzstraße · Neustadt
 
 ## Stichworte
 - verkauft Seile, Steigeisen und Wanderkarten und weiß, welcher Weg am Salzpass gerade gesperrt ist
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
+- [[Viertelband_Altstadt#13 · Menschen]]

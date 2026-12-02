@@ -5,7 +5,7 @@ aliases: []
 alter: 28
 viertel: []
 organisation: ["[[Rettungsdienst der Stadt]]", "[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Organisationsband_Rettungsdienst", "Personenband_Feuerwehr"]
+quelle: ["Organisationsband_Feuerwehr", "Organisationsband_Rettungsdienst", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Nadia Rahimi
@@ -13,9 +13,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-28 Jahre · Notfallsanitäterin. Auch Freiwillige Feuerwehr · seit 2020, 6 Jahre, AL·EX 015, Hauptfeuerwehrfrau, Truppführerin, Sanitätsdienst, Einsatznachsorge, Motorkettensäge · Rettungsdienst der Stadt, Freiwillige Feuerwehr der Stadt
+28 Jahre · Hauptfeuerwehrfrau · NotSan · Notfallsanitäterin. Auch Freiwillige Feuerwehr · seit 2020, 6 Jahre, AL·EX 015, Hauptfeuerwehrfrau, Truppführerin, Sanitätsdienst, Einsatznachsorge, Motorkettensäge · Rettungsdienst der Stadt, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
+- Truppführerin
+- Sanitätsdienst, Einsatznachsorge, Motorkettensäge
+- Notfallsanitäterin, Schichtdienst
+- Einsatznachsorge
+- Rettungswache
+- Freiwillige Feuerwehr
 - Mittelgroß, ovales Gesicht, dunkle Haare unter einem Kopftuch
 - Hat ihre Ausbildung an der Wache gemacht; in der Feuerwehr Truppführerin
 - Ansprechpartnerin für Einsatznachsorge in beiden Organisationen
@@ -25,5 +31,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Rettungsdienst der Stadt]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]
+- [[Organisationsband_Rettungsdienst#Aufstellung]]
 - [[Organisationsband_Rettungsdienst#Profile]]
 - [[Personenband_Feuerwehr#3 · Hauptwache · Erweiterter Kern]]

@@ -5,7 +5,7 @@ aliases: []
 alter: 40
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Owain Fairfax
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-40 Jahre · Sachbearbeiter in der Stadtverwaltung · Unterstadt
+40 Jahre · Sachbearbeiter in der Stadtverwaltung · An der Ategnatastraße · Unterstadt
 
 ## Stichworte
 - Mann von Gemma Fairfax; geht morgens über die Straße zur Arbeit, gegenüber in die Kuppel, und holt mittags Nora von der Schule ab
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
+- [[Viertelband_Nord#13 · Menschen]]

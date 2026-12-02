@@ -5,7 +5,7 @@ aliases: []
 alter: 25
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Julie Voss
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-25 Jahre · Bibliothekarin · Neustadt
+25 Jahre · Bibliothekarin · In den Gassen · Neustadt
 
 ## Stichworte
 - hat vor zwei Jahren die Ausleihe der Bibliothek am kleinen Platz übernommen und den Lesekreis gleich mit, dessen Mitglieder im Schnitt dreimal so alt sind wie sie
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]
+- [[Viertelband_Altstadt#13 · Menschen]]

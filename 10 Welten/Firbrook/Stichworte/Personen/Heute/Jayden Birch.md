@@ -5,7 +5,7 @@ aliases: []
 alter: 24
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Jayden Birch
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-24 Jahre · Platzwart im Leichtathletikstadion · Klosterbrunn
+24 Jahre · Platzwart im Leichtathletikstadion · An der Ategnatastraße · Klosterbrunn
 
 ## Stichworte
 - hat den Platz von seinem Großvater übernommen und zieht jeden Morgen die Linien auf der Bahn nach; das Rekordbuch des Großvaters führt er weiter, mit Wetter
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
+- [[Viertelband_Nordwest#13 · Menschen]]

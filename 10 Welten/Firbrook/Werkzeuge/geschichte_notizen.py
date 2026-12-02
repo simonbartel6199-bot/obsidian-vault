@@ -8,18 +8,19 @@ MODERN={'Buch_der_Menschen_Firbrook','Buch_der_Menschen_Doerfer','Personenband_F
 TITEL=r'^(?:Fürst(?:in)?|Abt|Bischof|Bruder|Schwester|Mutter|Pfarrer(?:in)?|Meister|Baumeister|Dombaumeister|Glockengießer|Orgelbauer|Steinmetz|Bildhauer|Bürgermeister(?:in)?|Ritter) '
 def clean(h):
     h=re.sub(r'\s*\*\((?:Entwurf|offen)\)\*','',h); return h.replace('**','').replace('*','').strip()
-personen=[]
+personen=[]; HEUTE=set()
 for l in open(os.path.join(HIER,'geschichte_namen.txt'),encoding='utf-8'):
     l=l.strip()
     if not l or l.startswith('#'): continue
     teile=[t.strip() for t in l.split('|')]; name=teile[0]
-    alias=[a.strip() for a in teile[1].split(';')] if len(teile)>1 else []
+    alias=[a.strip() for a in teile[1].split(';') if a.strip()] if len(teile)>1 else []
+    if len(teile)>2 and teile[2]=='heute': HEUTE.add(name)
     kern=re.sub(TITEL,'',name)
     such=list(dict.fromkeys([name,kern]+alias))
     personen.append((name,alias,such))
 LEBEND0={p['name'] for p in json.load(open(os.path.join(HIER,'personen.json'),encoding='utf-8'))}
 LEBEND=LEBEND0|{re.sub(TITEL,'',n) for n in LEBEND0}
-volle={n for n,_,_ in personen}|{s for _,_,ss in personen for s in ss if ' ' in s}
+volle={n for n,_,_ in personen}|{s for _,_,ss in personen for s in ss if ' ' in s}|LEBEND0
 # Sätze aller Bände mit Abschnitt
 saetze=[]
 for fn in sorted(os.listdir(BAND)):
@@ -51,7 +52,7 @@ for name,alias,such in personen:
     if not treffer: print('KEIN TREFFER',name); continue
     jahre=[int(j) for _,_,t in treffer for j in re.findall(r'\b(1\d{3}|20[0-2]\d)\b',t)]
     kern=re.sub(TITEL,'',name)
-    ordner='Heute' if any(re.search(re.escape(kern)+r' \(\d{1,3}\)',t) for _,_,t in treffer) else 'Geschichte'
+    ordner='Heute' if name in HEUTE or any(re.search(re.escape(kern)+r' \(\d{1,3}\)',t) for _,_,t in treffer) else 'Geschichte'
     ziel=os.path.join(ST,ordner,name+'.md')
     if os.path.exists(ziel) and 'handgepflegt' in open(ziel,encoding='utf-8').read(400): continue
     if ordner=='Heute' and os.path.exists(ziel): print('SCHON DA',name); continue

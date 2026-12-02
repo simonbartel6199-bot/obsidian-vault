@@ -5,7 +5,7 @@ aliases: []
 alter: 19
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Reuben Barker
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-19 Jahre · Lehrling in der Friedhofsgärtnerei · Klosterbrunn
+19 Jahre · Lehrling in der Friedhofsgärtnerei · An der Ategnatastraße · Klosterbrunn
 
 ## Stichworte
 - lernt bei Neil Radcliffe, gießt im Sommer die Gräber und im Winter nichts, und fährt die Gestecke im Advent mit dem Lastenrad über den Friedhof
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
+- [[Viertelband_Nordwest#13 · Menschen]]

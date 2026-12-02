@@ -5,7 +5,7 @@ aliases: []
 alter: 73
 viertel: ["[[Glenhaven]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Gordon Lyons
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-73 Jahre · Altbauer · Glenhaven
+73 Jahre · Altbauer · Höfe · Glenhaven
 
 ## Stichworte
 - hat die Ranch an seinen Sohn Struan übergeben und repariert seitdem Zäune, auch die der Nachbarn
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]
+- [[Ortsband_Glenhaven#7 · Menschen]]

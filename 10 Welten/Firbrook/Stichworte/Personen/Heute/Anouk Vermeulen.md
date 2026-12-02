@@ -22,4 +22,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Stadtverwaltung Firbrook]]
 
 ## Fundstellen
+- [[Organisationsband_Stadtverwaltung#Führung]]
 - [[Organisationsband_Stadtverwaltung#6 · Personal]]

@@ -5,7 +5,7 @@ aliases: []
 alter: 47
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Yannick Morin
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-47 Jahre · Koch der Mensa · Fischerwiek
+47 Jahre · Koch der Mensa · Schulzentrum · Fischerwiek
 
 ## Stichworte
 - kocht jeden Tag für rund 1.500 Schüler mit Kartoffeln vom Kartoffelhof und Mehl vom Getreidehof
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]
+- [[Viertelband_West#13 · Menschen]]

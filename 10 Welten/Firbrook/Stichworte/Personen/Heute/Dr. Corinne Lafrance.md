@@ -13,9 +13,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Ärztliche Leitung Rettungsdienst. Anästhesistin, Notfallmedizin · Ärztliche Leitung Rettungsdienst · Rettungsdienst der Stadt
+49 Jahre · Ärztliche Leitung Rettungsdienst · Ärztliche Leitung Rettungsdienst. Anästhesistin, Notfallmedizin · Rettungsdienst der Stadt
 
 ## Stichworte
+- Notfallmedizin
+- Stadt
 - Groß, sehr kurzes graues Haar, Lachfalten
 - Fährt weiter einzelne Dienste auf dem MIC
 - Lebt mit ihrer Partnerin in der Altstadt
@@ -25,5 +27,6 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Rettungsdienst der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Rettungsdienst#Aufstellung]]
 - [[Organisationsband_Rettungsdienst#Profile]]
 - [[Stadtbuch#7 · Menschen]]

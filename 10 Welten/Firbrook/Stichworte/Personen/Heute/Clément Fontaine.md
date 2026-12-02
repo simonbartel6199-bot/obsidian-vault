@@ -5,7 +5,7 @@ aliases: []
 alter: 37
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Clément Fontaine
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-37 Jahre · Bäckerei Fontaine · Gartenfeld
+37 Jahre · Bäckerei Fontaine · Im Wohngebiet am Rand · Gartenfeld
 
 ## Stichworte
 - backt am Proinsiasplatz gegenüber der Gärtnerkirche, und sonntags nach dem Gottesdienst steht die längste Schlange des Viertels vor seiner Tür
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

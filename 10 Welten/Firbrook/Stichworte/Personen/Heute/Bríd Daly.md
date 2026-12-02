@@ -5,7 +5,7 @@ aliases: []
 alter: 76
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Bríd Daly
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-76 Jahre · Musikerin · Gartenfeld
+76 Jahre · Musikerin · Im Kanalviertel · Gartenfeld
 
 ## Stichworte
 - spielt an warmen Abenden Fiddle auf der Ringbrücke, seit fünfzig Jahren an derselben Stelle
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Kanalviertel]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

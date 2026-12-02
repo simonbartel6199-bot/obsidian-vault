@@ -5,7 +5,7 @@ aliases: []
 alter: 64
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Éamonn Kearney
@@ -13,14 +13,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-64 Jahre · Küster der Feldkirche · Kirchacker
+64 Jahre · Küster der Feldkirche · Eannaplatz und Feldkirche · Kirchacker
 
 ## Stichworte
 - schließt morgens die Feldkirche auf, läutet die kleine Glocke im Rautenturm und hält den Kirchhof in Ordnung
 - Zeigt jedem, der fragt, in der Sakristei die Laterne des Laternenanzünders und lässt niemanden sie anfassen
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Alistair Cameron]] · [[Pfarrerin Tabea Reinhardt]]
+- [[Kirchacker]] · [[Alistair Cameron]] · [[Tabea Reinhardt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]
+- [[Viertelband_Ost#13 · Menschen]]

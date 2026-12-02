@@ -5,7 +5,7 @@ aliases: []
 alter: 36
 viertel: ["[[Kirchacker]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Personenband_Feuerwehr"]
+quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Svea Johansson-Berg
@@ -13,9 +13,13 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-36 Jahre · Gerätewartin. Seit 2010 dabei, 16 Jahre, mit 20, weil im Betrieb jemand fürs Gerät gesucht wurde, Stufe 1, AL·EX 019 · Oberlöschmeisterin, Truppführerin, Maschinistin, Motorkettensäge, Bootsführerin · Kirchacker, Freiwillige Feuerwehr der Stadt
+36 Jahre · Oberlöschmeisterin · Gerätewartin. Seit 2010 dabei, 16 Jahre, mit 20, weil im Betrieb jemand fürs Gerät gesucht wurde, Stufe 1, AL·EX 019 · Oberlöschmeisterin, Truppführerin, Maschinistin, Motorkettensäge, Bootsführerin · Kirchacker, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
+- Gerätewartin
+- Truppführerin
+- Maschinistin, Motorkettensäge, Bootsführerin
+- ja
 - Groß und kräftig, breites Gesicht mit kräftigen Brauen, kurze schwarz gefärbte Haare mit hellem Ansatz
 - Industriemechanikerin in Teilzeit im Umspannwerk, verheiratet, ein Kind, wohnt in Kirchacker
 - Klebt die Prüfplaketten so gerade, dass Cohen sie nachmisst
@@ -24,4 +28,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]
 - [[Personenband_Feuerwehr#Gerätewarte]]

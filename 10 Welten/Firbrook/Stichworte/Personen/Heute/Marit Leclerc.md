@@ -5,7 +5,7 @@ aliases: []
 alter: 37
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Marit Leclerc
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-37 Jahre · Restaurant in der Arena · Unterstadt
+37 Jahre · Restaurant in der Arena · Arena und Arenapark · Unterstadt
 
 ## Stichworte
 - führt das Restaurant mit Blick auf die Eisfläche hinter Glas, kocht mit Käse von Lorenz Wiegand und Lamm von Morag Hamilton und hat an Spieltagen die Tische zwei Monate im Voraus vergeben
@@ -23,3 +23,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Arena und Arenapark]]
+- [[Viertelband_Nord#13 · Menschen]]

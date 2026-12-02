@@ -5,7 +5,7 @@ aliases: []
 alter: 34
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Jule Ehlers
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-34 Jahre · Kleingärtnerin · Fischerwiek
+34 Jahre · Kleingärtnerin · Am Stadtrand · Fischerwiek
 
 ## Stichworte
 - hat die Parzelle mit der schwedischroten Laube von ihrem Vater übernommen, der sie 1971 pachtete, und zieht dort die frühesten Erbsen der Wiek
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Stadtrand]]
+- [[Viertelband_West#13 · Menschen]]

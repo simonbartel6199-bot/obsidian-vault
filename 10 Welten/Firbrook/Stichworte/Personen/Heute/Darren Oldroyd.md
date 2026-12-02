@@ -5,7 +5,7 @@ aliases: []
 alter: 49
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Darren Oldroyd
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Sachbearbeiter in der Stadtverwaltung · Klosterbrunn
+49 Jahre · Sachbearbeiter in der Stadtverwaltung · Cottages · Klosterbrunn
 
 ## Stichworte
 - geht jeden Morgen zu Fuß zur Ategnatastraße und kommt abends über den Friedhof zurück, „weil es dort am ruhigsten ist“
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]
+- [[Viertelband_Nordwest#13 · Menschen]]

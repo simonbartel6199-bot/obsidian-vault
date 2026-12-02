@@ -5,7 +5,7 @@ aliases: []
 alter: 45
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Personenband_Feuerwehr"]
+quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Mehmet Ali Demir
@@ -13,13 +13,16 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-45 Jahre · seit 2014, 12 Jahre, AL·EX 015, Löschmeister, Truppführer, Maschinist, Motorkettensäge · Freiwillige Feuerwehr der Stadt
+45 Jahre · Löschmeister · seit 2014, 12 Jahre, AL·EX 015, Löschmeister, Truppführer, Maschinist, Motorkettensäge · Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
+- Truppführer
+- Maschinist, Motorkettensäge
 - mittelgroß, Bauchansatz, grau melierter Bart, kurzes Haar; Taxiunternehmer, kennt jeden Schleichweg
 
 ## Verbunden mit
 - [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]
 - [[Personenband_Feuerwehr#3 · Hauptwache · Erweiterter Kern]]

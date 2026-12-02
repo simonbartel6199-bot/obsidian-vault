@@ -5,7 +5,7 @@ aliases: []
 alter: 45
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Personenband_Feuerwehr", "Stadtbuch"]
+quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Stadtbuch"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Rhys Okafor
@@ -13,9 +13,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-45 Jahre · stellvertretender Wehrleiter. Seit 1996 dabei, 30 Jahre, Stufe 1, AL·EX 019 · Hauptbrandmeister, Verbandsführer, Motorkettensäge · stellvertretender Wehrleiter · Freiwillige Feuerwehr der Stadt
+45 Jahre · Hauptbrandmeister · stellvertretender Wehrleiter. Seit 1996 dabei, 30 Jahre, Stufe 1, AL·EX 019 · Hauptbrandmeister, Verbandsführer, Motorkettensäge · stellvertretender Wehrleiter · Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
+- stellvertretender Wehrleiter
+- Verbandsführer
+- Motorkettensäge
+- ja
+- Wechselschicht in der Netzleitstelle
 - Groß, schmal, Halbglatze, die er im Winter unter Mützen versteckt, im Alltag Laufschuhe zu allem
 - Schichtleiter in der Netzleitstelle der Stadtwerke; wenn er Nachtschicht hat, ist er für die Wache der Nächste
 - Lebt mit seinem Mann in Kirchacker; sein Neffe Femi Okafor ist Anwärter im losen Kern
@@ -25,5 +30,6 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]
 - [[Personenband_Feuerwehr#Wehrleitung]]
 - [[Stadtbuch#7 · Menschen]]

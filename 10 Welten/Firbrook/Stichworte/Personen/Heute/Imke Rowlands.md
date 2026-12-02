@@ -5,7 +5,7 @@ aliases: []
 alter: 42
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Imke Rowlands
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-42 Jahre · Erzieherin in der Kita im Osten · Unterstadt
+42 Jahre · Erzieherin in der Kita im Osten · Steinhäuser · Unterstadt
 
 ## Stichworte
 - geht mit den Kindern jeden Freitag zu den Schafen und im Herbst zur Obsternte auf die Streuobstwiese
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
+- [[Viertelband_Nord#13 · Menschen]]

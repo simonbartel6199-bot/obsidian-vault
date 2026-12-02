@@ -5,7 +5,7 @@ aliases: []
 alter: 62
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Margarete Hartwig
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-62 Jahre · Dorfladen am Dónalsplatz · Unterstadt
+62 Jahre · Dorfladen am Dónalsplatz · Alte Unterstadt · Unterstadt
 
 ## Stichworte
 - führt den Laden seit zwanzig Jahren, verkauft Butter, Briefmarken und Zeitung und weiß vor dem Pfarrer, wer heiratet
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]
+- [[Viertelband_Nord#13 · Menschen]]

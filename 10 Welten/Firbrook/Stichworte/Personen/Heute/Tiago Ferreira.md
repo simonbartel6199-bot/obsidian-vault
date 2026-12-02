@@ -5,7 +5,7 @@ aliases: []
 alter: 33
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Tiago Ferreira
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-33 Jahre · Imbissstand Käse und Lamm · Unterstadt
+33 Jahre · Imbissstand Käse und Lamm · Arena und Arenapark · Unterstadt
 
 ## Stichworte
 - verkauft an seinem Stand im Umlauf etwas, das es sonst in keiner Arena gibt: geschmolzenen Bergkäse von Lorenz Wiegand auf Brot von Christophe Lacroix und Lammspieße von Morag Hamilton mit Kräutern von der Streuobstwiese
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Arena und Arenapark]]
+- [[Viertelband_Nord#13 · Menschen]]

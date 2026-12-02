@@ -5,7 +5,7 @@ aliases: []
 alter: 38
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Róisín Doyle
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-38 Jahre · Gasthaus an der Salzbrücke · Neustadt
+38 Jahre · Gasthaus an der Salzbrücke · Untertorstraße und Salzstraße · Neustadt
 
 ## Stichworte
 - hat das älteste Wirtshaus der Neustadt mit Mitte zwanzig von ihrer Tante übernommen
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
+- [[Viertelband_Altstadt#13 · Menschen]]

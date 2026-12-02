@@ -5,7 +5,7 @@ aliases: []
 alter: 31
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Lukas Wiśniewski
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-31 Jahre · Pflegefachmann im Pflegeheim · Kirchacker
+31 Jahre · Pflegefachmann im Pflegeheim · Versorgungszentrum und Pflegeheim · Kirchacker
 
 ## Stichworte
 - arbeitet in der Frühschicht und fährt mit dem Rad zur Arbeit, auch im Schnee
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]
+- [[Viertelband_Ost#13 · Menschen]]

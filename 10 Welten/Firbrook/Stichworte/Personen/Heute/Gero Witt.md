@@ -5,7 +5,7 @@ aliases: []
 alter: 41
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Gero Witt
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-41 Jahre · Schreiner · Kirchacker
+41 Jahre · Schreiner · Fachwerkviertel · Kirchacker
 
 ## Stichworte
 - hat seine Werkstatt im Erdgeschoss eines Fachwerkhauses und macht Fenster, Türen und Klappläden nach den alten Mustern
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]
+- [[Viertelband_Ost#13 · Menschen]]

@@ -5,7 +5,7 @@ aliases: []
 alter: 19
 viertel: ["[[Neelville]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Keno Johannsen
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-19 Jahre · Lehrling in der Zimmerei von Leif Ohrt · Neelville
+19 Jahre · Lehrling in der Zimmerei von Leif Ohrt · Gassen · Neelville
 
 ## Stichworte
 - lernt, die Blockbohlen an den Ecken zu verkämmen, und baut nebenbei Sitzbänke für den Anger
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Gassen]]
+- [[Ortsband_Neelville#7 · Menschen]]

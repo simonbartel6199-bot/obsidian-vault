@@ -5,7 +5,7 @@ aliases: []
 alter: 68
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ruprecht Gebhardt
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-68 Jahre · Rentner · Kirchacker
+68 Jahre · Rentner · Fachwerkviertel · Kirchacker
 
 ## Stichworte
 - Urenkel des Baumeisters Konrad Gebhardt; hat die alten Pläne seines Urgroßvaters im Dachboden gefunden und zeigt sie jedem, der Zeit hat
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]
+- [[Viertelband_Ost#13 · Menschen]]

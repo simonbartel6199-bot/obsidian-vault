@@ -5,7 +5,7 @@ aliases: []
 alter: 34
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Georgina Denton
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-34 Jahre · Archivarin der Stadt · Klosterbrunn
+34 Jahre · Archivarin der Stadt · An der Ategnatastraße · Klosterbrunn
 
 ## Stichworte
 - sitzt unter dem Dach der Stadtverwaltung bei den Akten, die um 1900 auf dem Dachboden des Rathauses lagen, und sucht für jeden, der fragt, das Haus seiner Urgroßeltern heraus
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
+- [[Viertelband_Nordwest#13 · Menschen]]
