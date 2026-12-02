@@ -11,6 +11,9 @@ tags: [firbrook, stichwort, organisation, entwurf]
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
+> [!warning] Name *(offen)*
+> Der Name dieser Notiz ist vorläufig; der eigentliche Name wird noch festgelegt.
+
 ## Kurz
 Bistum des Tals mit der Kathedrale St. Nikolaus als Bischofskirche; sein Name ist offen.
 

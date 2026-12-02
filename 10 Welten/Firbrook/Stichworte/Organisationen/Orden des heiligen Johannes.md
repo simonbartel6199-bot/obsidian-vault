@@ -11,6 +11,9 @@ tags: [firbrook, stichwort, organisation, entwurf]
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
+> [!warning] Name *(offen)*
+> Der Name dieser Notiz ist vorläufig; der eigentliche Name wird noch festgelegt.
+
 ## Kurz
 Ritterorden, der um 1170 Hospiz und Kommende im Tal gründete und 1811 das Tal verließ.
 

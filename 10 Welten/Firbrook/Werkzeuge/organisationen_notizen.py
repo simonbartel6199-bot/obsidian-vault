@@ -152,7 +152,7 @@ ORGS = [
    ('Bauwerksbuch_Kloster', 'Abt Étienne lässt sie Stück für Stück durch die heutige ersetzen, in englischer Spätgotik'),
    ('Organisationsband_Stadtverwaltung', 'der Friedhof auf dem Klostergelände gehört allein dem Kloster')],
   suche=r'Abtei|Konvent|\bAbt\b', verbunden=['Klosterbrunn', 'Isla-Hochschule', 'Orden des heiligen Johannes', 'Abt Ciarán', 'Abt Ilbert', 'Abt Étienne']),
- dict(name='Orden des heiligen Johannes', art='Ritterorden', ordner='Organisationen',
+ dict(name='Orden des heiligen Johannes', name_offen=True, art='Ritterorden', ordner='Organisationen',
   aliases=['Ordensritter', 'Kommende', 'Ordensbrüder'], baende=['Geschichtsbuch'], zeit='um 1170–1811',
   kurz='Ritterorden, der um 1170 Hospiz und Kommende im Tal gründete und 1811 das Tal verließ.',
   stichworte=[('Geschichtsbuch', 'ein Ritter des Ordens des heiligen Johannes, der Pilger und Kranke pflegt und schützt'),
@@ -163,7 +163,7 @@ ORGS = [
    ('Geschichtsbuch', 'Im Jahr 1811 hebt er die Kommende des Ordens auf'),
    ('Geschichtsbuch', 'Nach über sechshundert Jahren verlassen die letzten Ordensritter das Tal')],
   suche=r'Ordensritter|Ordensbr|Kommende|Komtur', verbunden=['Bruder Baudri', 'Herluin', 'Florent', 'Abtei St. Johannes']),
- dict(name='Bistum', art='Kirche', ordner='Organisationen',
+ dict(name='Bistum', name_offen=True, art='Kirche', ordner='Organisationen',
   aliases=['Domkapitel', 'Bischof'], baende=['Bauwerksbuch_Kathedrale', 'Geschichtsbuch'], zeit='seit um 1240',
   kurz='Bistum des Tals mit der Kathedrale St. Nikolaus als Bischofskirche; sein Name ist offen.',
   stichworte=[('Geschichtsbuch', 'Um 1240 kommt er als Bischof zurück'),
@@ -282,6 +282,7 @@ def main():
               'tags: [firbrook, stichwort, organisation, entwurf]', '---']
         body = ['# ' + o['name'], '',
                 '*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*', '',
+                *(['> [!warning] Name *(offen)*', '> Der Name dieser Notiz ist vorläufig; der eigentliche Name wird noch festgelegt.', ''] if o.get('name_offen') else []),
                 '## Kurz', o['kurz'], '', '## Stichworte'] + ['- ' + s for s in stw]
         body += ['', '## Verbunden mit', '- ' + ' · '.join('[[' + v + ']]' for v in o['verbunden'])]
         if pers:
