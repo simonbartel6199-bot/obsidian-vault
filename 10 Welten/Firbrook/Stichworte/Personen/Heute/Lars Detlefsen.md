@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 > [!note] Alter berichtigt *(offen)*
-> Es gilt 47 Jahre (Ortsband_Neelville). Personenband_Feuerwehr nennt 40 und wird dort berichtigt.
+> Es gilt 47 Jahre (Ortsband_Neelville).  und wird dort berichtigt.
 
 ## Kurz
 47 Jahre · Gerätewart · seit 2013, AL·EX 015, Hauptfeuerwehrmann, Truppführer, Motorkettensäge, Stufe 1 · Neelville, Freiwillige Feuerwehr Neelville, Freiwillige Feuerwehr der Stadt
