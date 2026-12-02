@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 38
+viertel: ["[[Kirchacker]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Riccardo Conti
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+38 Jahre · Mechaniker bei den Verkehrsbetrieben · Kirchacker
+
+## Stichworte
+- arbeitet im Betriebshof an der Isabeaustraße an den Straßenbahnen und hat sich hinter seinem blauen Holzhaus eine eigene kleine Werkstatt gebaut
+
+## Verbunden mit
+- [[Kirchacker]] · [[Nils Feddersen]] · [[Sergej Fährlich]] · [[Tanja Arndt]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

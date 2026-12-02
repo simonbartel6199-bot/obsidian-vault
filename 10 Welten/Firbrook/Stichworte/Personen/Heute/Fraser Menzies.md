@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 41
+viertel: ["[[Candlewick]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Fraser Menzies
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+41 Jahre · Elektriker · Candlewick
+
+## Stichworte
+- hält die Leitungen im Dorf, die Lichter am Förderturm und die Pumpe im Stollen in Gang
+- Hängt im Advent den Schwibbogen über das Mundloch und prüft ihn dreimal
+
+## Verbunden mit
+- [[Candlewick]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Hang]]

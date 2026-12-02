@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 46
+viertel: ["[[Glenhaven]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Mylène Paradis
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+46 Jahre · Rancherin · Glenhaven
+
+## Stichworte
+- hält Rinder und Pferde auf der Ranch am Biberweiher und führt im Herbst die Almabtriebe der kleineren Höfe zusammen
+- Mutter von Rowan Paradis
+
+## Verbunden mit
+- [[Glenhaven]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Höfe]]

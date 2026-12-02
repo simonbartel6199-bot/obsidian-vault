@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 52
+viertel: []
+organisation: ["[[Stadtverwaltung Firbrook]]"]
+quelle: ["Organisationsband_Stadtverwaltung"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Ross Buchanan
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+52 Jahre · 32 Ordnungsamt · Stadtverwaltung Firbrook
+
+## Stichworte
+- früher Polizist, verteilt lieber Ermahnungen als Knöllchen; hat das Verbot der E-Scooter durchgesetzt
+
+## Verbunden mit
+- [[Stadtverwaltung Firbrook]]
+
+## Fundstellen
+- [[Organisationsband_Stadtverwaltung#6 · Personal]]

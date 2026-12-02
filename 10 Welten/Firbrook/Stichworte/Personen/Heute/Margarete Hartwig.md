@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 62
+viertel: ["[[Unterstadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Margarete Hartwig
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+62 Jahre · Dorfladen am Dónalsplatz · Unterstadt
+
+## Stichworte
+- führt den Laden seit zwanzig Jahren, verkauft Butter, Briefmarken und Zeitung und weiß vor dem Pfarrer, wer heiratet
+- Legt Gérard Fontaine jeden Morgen die Zeitung beiseite, damit er sie zuerst liest
+
+## Verbunden mit
+- [[Unterstadt]] · [[Gérard Fontaine]] · [[Treasa MacIain]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]

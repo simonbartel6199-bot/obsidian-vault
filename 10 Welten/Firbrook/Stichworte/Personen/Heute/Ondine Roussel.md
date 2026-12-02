@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 47
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Ondine Roussel
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+47 Jahre · seit 2006, AL·EX 019, Hauptfeuerwehrfrau, Truppführerin, Motorkettensäge, Fachberaterin Tiere · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- schlank, schmales Gesicht, kurze silberne Haare; Tierärztin mit Praxis im Viertel, kommt, wenn das Wartezimmer leer ist
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#Loser Kern]]

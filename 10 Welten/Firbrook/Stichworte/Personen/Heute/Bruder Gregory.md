@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 62
+viertel: ["[[Klosterbrunn]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Bruder Gregory
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+62 Jahre · Klosterladen · Klosterbrunn
+
+## Stichworte
+- steht seit dreißig Jahren hinter dem Ladentisch im Besucherzentrum und weiß zu jedem Tee, gegen was er hilft, und zu jedem Buch, wer es schon gekauft hat
+- Verkauft am Morgen nach der Christnacht den ersten Quellbock und schreibt die Namen der Ersten in der Schlange in ein Heft
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Bruder Dominic]] · [[Bruder Jonte]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]

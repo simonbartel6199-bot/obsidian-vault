@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 77
+viertel: ["[[Candlewick]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Angus Drummond
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+77 Jahre · Bewohner an der Main Street · Candlewick
+
+## Stichworte
+- sitzt unter dem Vordach vor seinem Haus auf der Bank und zählt die Gäste, die aus dem Passbus steigen
+- Hat es aufgeschrieben, Jahr für Jahr, und behauptet, er wisse besser als das Hotel, wie gut ein Advent war
+
+## Verbunden mit
+- [[Candlewick]] · [[Megan Sutherland]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Main Street]]

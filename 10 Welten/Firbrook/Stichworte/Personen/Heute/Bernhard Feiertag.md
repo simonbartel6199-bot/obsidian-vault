@@ -1,0 +1,28 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 61
+viertel: []
+organisation: ["[[Rettungsdienst der Stadt]]"]
+quelle: ["Organisationsband_Rettungsdienst"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Bernhard Feiertag
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+61 Jahre · Leitung der Schnelleinsatzgruppen. Ehrenamtlich · Rettungsdienst der Stadt
+
+## Stichworte
+- Groß und schmal, volles weißes Haar
+- Sachbearbeiter im Bürgerbüro; gehörte zu den ersten Ehrenamtlichen, als die Malteser ins Tal kamen
+- Verheiratet, drei erwachsene Kinder, wohnt in Kirchacker
+- Plant den Sanitätsdienst auf dem Weihnachtsmarkt jedes Jahr selbst
+
+## Verbunden mit
+- [[Rettungsdienst der Stadt]]
+
+## Fundstellen
+- [[Organisationsband_Rettungsdienst#Profile]]

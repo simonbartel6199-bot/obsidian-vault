@@ -1,0 +1,27 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 31
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Tomás Herrera
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+31 Jahre · Gruppenführer. Seit 2013 dabei, 13 Jahre, mit 18 zur Lehre bei der Bahn in die Stadt gekommen und gleich eingetreten, AL·EX 015 · Brandmeister, Maschinist, Motorkettensäge, Bootsführer, Fachberater Bahn · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- Groß und kräftig, breites Gesicht mit dunklen Augen und einer kleinen Narbe am Kinn, Glatze aus Überzeugung, dazu ein sorgfältig gestutzter schwarzer Bart
+- Lokführer auf der Nebenbahn, Wechselschicht; verheiratet, ein Kind, wohnt in Gartenfeld
+- Kann jeden Knoten blind und mit links und bringt ihn den Neuen am liebsten im Dunkeln bei
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#Gruppenführerinnen und Gruppenführer]]

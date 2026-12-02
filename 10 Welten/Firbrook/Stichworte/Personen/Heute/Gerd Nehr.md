@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 66
+viertel: ["[[Neustadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Gerd Nehr
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+66 Jahre · Hobbygärtner · Neustadt
+
+## Stichworte
+- pensionierter Gärtner der Stadt, pflegt ungefragt die öffentlichen Gärten in den Blöcken, als wären sie seine
+- Hat zu jedem Obstbaum eine Meinung und zu jedem Kind, das Äpfel klaut, eine noch bessere
+
+## Verbunden mit
+- [[Neustadt]] · [[Cian Keane]] · [[Käthe MacDonald]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#In den Gassen]]

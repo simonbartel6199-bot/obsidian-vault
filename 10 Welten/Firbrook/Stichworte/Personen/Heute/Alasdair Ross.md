@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 50
+viertel: ["[[Candlewick]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Alasdair Ross
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+50 Jahre · Holzfäller · Candlewick
+
+## Stichworte
+- arbeitet für den Nationalpark im Bergwald und räumt im Winter mit dem Traktor die Terrassenstraße
+- Spielt in der Saloon-Bar am Freitag Fiddle, die Lieder, die seine Familie aus Übersee mitgebracht hat
+
+## Verbunden mit
+- [[Candlewick]] · [[Rainer Zufall]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Hang]]

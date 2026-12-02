@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 49
+viertel: ["[[Fischerwiek]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Bjorn Seifert
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+49 Jahre · Platzwart am Wertstoffhof · Fischerwiek
+
+## Stichworte
+- steht samstags im Regen an der Einfahrt und schickt jeden zum richtigen Container, bevor er fragt
+- Hat aus Weggeworfenem eine Bank gebaut, auf der jetzt die Wartenden sitzen
+
+## Verbunden mit
+- [[Fischerwiek]] · [[Jule Ehlers]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Am Stadtrand]]

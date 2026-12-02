@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 63
+viertel: ["[[Candlewick]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Emrys Pugh
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+63 Jahre · Schnitzer · Candlewick
+
+## Stichworte
+- schnitzt in seiner Werkstatt an der Main Street Grubenlampen, Bergleute und Sterne aus Zirbe, die im Advent bis in die Stadt verkauft werden
+- Schnitzt jedes Jahr einen zwölften Bergmann für die Fensterbank des Museums und sagt, elf sei keine gute Zahl
+
+## Verbunden mit
+- [[Candlewick]] · [[Isla Penry]] · [[Nerys Bevan]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Main Street]]

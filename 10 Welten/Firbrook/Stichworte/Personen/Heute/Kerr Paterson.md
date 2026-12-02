@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 34
+viertel: ["[[Kirchacker]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Kerr Paterson
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+34 Jahre · Bauer · Kirchacker
+
+## Stichworte
+- Sohn von Stuart Paterson; übernimmt nach und nach den Hof und will die Pferde behalten, auch wenn der Vater rechnet
+
+## Verbunden mit
+- [[Kirchacker]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

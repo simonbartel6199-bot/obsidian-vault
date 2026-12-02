@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 51
+viertel: ["[[Neelville]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Annaig Le Floch
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+51 Jahre · Imkerin · Neelville
+
+## Stichworte
+- hält Bienen an den Rändern der Weiden und verkauft den Honig in beiden Hofläden
+- Stellt im Sommer Bienenstöcke unter die Mauern von *Caisteal Nèill*, weil dort am meisten blüht
+
+## Verbunden mit
+- [[Neelville]] · [[Bente Martens]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Gassen]]

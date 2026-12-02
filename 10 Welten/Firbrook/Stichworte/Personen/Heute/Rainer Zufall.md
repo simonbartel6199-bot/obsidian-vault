@@ -1,0 +1,27 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 55
+viertel: ["[[Candlewick]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Rainer Zufall
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+55 Jahre · Ranger im Nationalpark · Candlewick
+
+## Stichworte
+- betreut den Bergwald um den Miner's Lake und die Wanderwege zum Pilgrims Pass
+- Wohnt im obersten Haus am Hang, von dessen Veranda er den ganzen See sieht
+- Findet jeden verirrten Wanderer am Pilgrims Pass, meist bevor ihn jemand vermisst; er besteht darauf, das sei reiner Zufall, und keiner weiß, ob er es ernst meint
+
+## Verbunden mit
+- [[Candlewick]] · [[Alasdair Ross]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Hang]]

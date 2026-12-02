@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 47
+viertel: ["[[Fischerwiek]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Yannick Morin
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+47 Jahre · Koch der Mensa · Fischerwiek
+
+## Stichworte
+- kocht jeden Tag für rund 1.500 Schüler mit Kartoffeln vom Kartoffelhof und Mehl vom Getreidehof
+- Freitags gibt es Fischstäbchen aus Saiblingen der Räucherei Eriksson, und das ist der einzige Tag ohne Reste
+
+## Verbunden mit
+- [[Fischerwiek]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Schulzentrum]]

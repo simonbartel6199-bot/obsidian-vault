@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 42
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Piotr Nowak
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+42 Jahre · seit 2010, 16 Jahre, AL·EX 019, Oberlöschmeister, Truppführer, Maschinist, Drehleiter, Motorkettensäge · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- groß, kantiges Kinn, graublonder Bürstenschnitt; Gerüstbauer, hat keine Angst vor Höhe und sagt das oft
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#3 · Hauptwache · Erweiterter Kern]]

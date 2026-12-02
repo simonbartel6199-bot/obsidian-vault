@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 16
+viertel: ["[[Neustadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Finn Marsden
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+16 Jahre · Schüler · Neustadt
+
+## Stichworte
+- wohnt mit seinen Eltern über dem Café von Melitta Mann, fährt jeden Morgen mit Linie 2 zum Schulzentrum und sitzt nachmittags mit seinen Freunden auf dem Rand von Grahams Brunnen, bis Hagedorn sie wegschickt
+- Am nächsten Tag sitzen sie wieder da
+
+## Verbunden mit
+- [[Neustadt]] · [[Melitta Mann]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

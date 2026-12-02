@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 23
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Maisie Campbell
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+23 Jahre · seit 2021, 5 Jahre, Stufe 1, AL·EX 019, Hauptfeuerwehrfrau, Truppführerin, Motorkettensäge · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- klein, rundes Gesicht, braune Locken; Konditorin in Kirchacker, Kuchen für die verlorenen Wetten der Wehrleiterin kommen oft von ihr
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#3 · Hauptwache · Erweiterter Kern]]

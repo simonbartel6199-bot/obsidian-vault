@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 28
+viertel: ["[[Unterstadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Finlay Hamilton
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+28 Jahre · Schafscherer · Unterstadt
+
+## Stichworte
+- Sohn von Morag Hamilton; schert im Frühjahr die Schafe aller Gehöfte der Unterstadt und darüber hinaus bis Neelville und lernt nebenbei bei Seumas Urquhart, wie man eine Herde durch die Stadt treibt
+
+## Verbunden mit
+- [[Unterstadt]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

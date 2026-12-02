@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 49
+viertel: ["[[Neustadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Natalie Winter
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+49 Jahre · Apothekerin · Neustadt
+
+## Stichworte
+- führt die Apotheke im Erdgeschoss unter Bradshaws Praxis
+- Mischt Salben mit Steinöl nach einem alten Rezept aus dem Tal und verkauft im Winter mehr davon als Hustensaft
+
+## Verbunden mit
+- [[Neustadt]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]

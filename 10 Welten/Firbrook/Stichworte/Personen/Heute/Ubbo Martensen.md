@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 48
+viertel: ["[[Fischerwiek]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Ubbo Martensen
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+48 Jahre · Bootsbau Martensen · Fischerwiek
+
+## Stichworte
+- baut im Sommer Kanus für den Kranichsee und im Winter Schlitten
+- Holt jedes Jahr ein altes Boot aus einem Netzschuppen der Altwiek und richtet es umsonst her, „solange noch einer da ist, der damit fahren will“
+
+## Verbunden mit
+- [[Fischerwiek]] · [[Jarno Nommensen]] · [[Ronja Tierney]] · [[Smilla Ohlsen]] · [[Tessa Nissen]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Altwiek]]

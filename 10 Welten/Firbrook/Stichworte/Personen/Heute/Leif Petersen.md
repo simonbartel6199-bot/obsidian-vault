@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 61
+viertel: []
+organisation: ["[[Stadtverwaltung Firbrook]]"]
+quelle: ["Organisationsband_Stadtverwaltung"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Leif Petersen
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+61 Jahre · 66 Tiefbau · Stadtverwaltung Firbrook
+
+## Stichworte
+- kennt jede Brücke und jeden Durchlass im Tal; zählt die Jahre bis zur Rente und die Schlaglöcher bis dahin
+
+## Verbunden mit
+- [[Stadtverwaltung Firbrook]]
+
+## Fundstellen
+- [[Organisationsband_Stadtverwaltung#6 · Personal]]

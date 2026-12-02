@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 60
+viertel: ["[[Neustadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Ralph Cartwright
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+60 Jahre · Uhrmacher · Neustadt
+
+## Stichworte
+- Werkstatt in einer Gasse gleich hinter dem Rathaus; zieht jeden Montag das Uhrwerk im Uhrenturm auf, wie sein Vater es tat
+- Wenn die Glocke von 1612 eine Minute zu spät schlägt, rufen die Leute ihn an, nicht das Rathaus, und er ist meistens schon unterwegs
+
+## Verbunden mit
+- [[Neustadt]] · [[Udo Hagedorn]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 34
+viertel: ["[[Klosterbrunn]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Flynn Stanley
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+34 Jahre · Notfallsanitäter auf dem Hubschrauber · Klosterbrunn
+
+## Stichworte
+- fliegt als HEMS-TC neben Pippa Worthington und bedient die Winde
+- Läuft jedes Jahr beim Kurpark-Lauf mit und gewinnt in seiner Altersklasse
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Al Arm]] · [[Gary Langley]] · [[Pippa Worthington]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Kurviertel]]

@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 36
+viertel: []
+organisation: ["[[Firbrook Athletic 1900]]"]
+quelle: ["Vereinsbuch_Fussball"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Tunde Adeyemi
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+36 Jahre · Co-Trainer, Offensive · Firbrook Athletic 1900
+
+## Stichworte
+- Nigerianer, spielte von 2008 bis 2014 als Stürmer für Athletic
+- Rekordtorschütze der ersten NFL-Jahre; blieb nach dem Karriereende im Tal
+
+## Verbunden mit
+- [[Firbrook Athletic 1900]]
+
+## Fundstellen
+- [[Vereinsbuch_Fussball#Kapitel 7 · Trainerstab]]

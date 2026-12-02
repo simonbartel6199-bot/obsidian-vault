@@ -1,0 +1,27 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 35
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Gwilym Pritchard
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+35 Jahre · . Seit 2009 dabei, 17 Jahre, mit 18 nach der Lehre, AL·EX 015 · Löschmeister, Truppführer, Absturzsicherung, Motorkettensäge · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- Mittelgroß und untersetzt, breites Gesicht mit Stoppelbart, Halbglatze mit kurz geschorenem Rest, sehr breite Hände
+- Dachdecker in Gartenfeld, verheiratet, ein Kind, wohnt in Gartenfeld
+- Steht an jeder Einsatzstelle zuerst da, wo man das Dach sieht
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#Weitere im harten Kern]]

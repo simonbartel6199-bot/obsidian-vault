@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 35
+viertel: ["[[Neustadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Matteo Sartorius
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+35 Jahre · Schnitzerei Sartorius · Neustadt
+
+## Stichworte
+- schnitzt im Fachwerk der Pilgerstraße Krippenfiguren, Sterne und Engel; man sieht ihm durchs Fenster zu
+- Im Advent schnitzt er auf Bestellung Namen in Sterne und hat jedes Jahr mindestens einen Gast, der „Weihnachtsmann“ bestellt
+
+## Verbunden mit
+- [[Neustadt]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]

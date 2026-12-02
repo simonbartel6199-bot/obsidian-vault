@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 30
+viertel: ["[[Unterstadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Freya Sinclair
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+30 Jahre · Museumspädagogin · Unterstadt
+
+## Stichworte
+- macht Kinderführungen und Plätzchenbacken im Advent und hat das Museum mit vierzehn Stationen so umgebaut, dass Kinder an jeder etwas anfassen dürfen
+- Schickt jede Schulklasse am Ende zu Iona Palmer zum Kakao
+
+## Verbunden mit
+- [[Unterstadt]] · [[Bela Gerung]] · [[Conor MacQuarrie]] · [[Iona Palmer]] · [[Torin Ashby]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

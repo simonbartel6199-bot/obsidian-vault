@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 15
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Ewan MacLeod
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+15 Jahre · Sohn von Morag MacLeod · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- kräftig, breites Grinsen, Locken; erzählt, seine Mutter habe die halbe Gruppe auf die Welt geholt, und hat recht
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#6 · Jugendfeuerwehr]]

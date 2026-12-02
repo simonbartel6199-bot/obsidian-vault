@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 62
+viertel: []
+organisation: ["[[Stadtverwaltung Firbrook]]"]
+quelle: ["Organisationsband_Stadtverwaltung"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Per Lund
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+62 Jahre · 14 Rechnungsprüfung · Stadtverwaltung Firbrook
+
+## Stichworte
+- gefürchtet für seine Prüfberichte, beliebt für seinen Glühwein im Advent
+
+## Verbunden mit
+- [[Stadtverwaltung Firbrook]]
+
+## Fundstellen
+- [[Organisationsband_Stadtverwaltung#6 · Personal]]

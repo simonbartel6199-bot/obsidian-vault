@@ -1,0 +1,27 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 29
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Fergus MacGregor
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+29 Jahre · Gruppenführer. Seit 2014 dabei, 12 Jahre, mit 17 nach einem Praktikum, AL·EX 015 · Brandmeister, Motorkettensäge · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- Groß und schlaksig, längliches Gesicht mit Sommersprossen, rotblonde Haare, die er sich alle zwei Wochen selbst schneidet, und sieht man es
+- Gärtner in der Friedhofsgärtnerei, in der Marisol Ferreira-Costa Meisterin ist, ledig, wohnt im Viertel
+- Hat die Motorspritze von 1926 einmal ohne Erlaubnis zur Hochzeit seiner Schwester gefahren und spricht nicht gern darüber
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#Harter Kern]]

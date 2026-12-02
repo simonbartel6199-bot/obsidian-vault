@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 33
+viertel: []
+organisation: ["[[Firbrook HK]]"]
+quelle: ["Vereinsbuch_Handball"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Levke Detlefsen
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+33 Jahre · Physiotherapeutin · Firbrook HK
+
+## Stichworte
+- aus der Wiek, Physiotherapie im Krankenhaus über dem Kanal, seit 2019 beim Verein
+- massiert in der Halbzeit, als ginge es um ihr Leben
+
+## Verbunden mit
+- [[Firbrook HK]]
+
+## Fundstellen
+- [[Vereinsbuch_Handball#Kapitel 7 · Die Frauen: Trainerstab]]

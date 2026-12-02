@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 68
+viertel: ["[[Neustadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Gilbert Bouchard
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+68 Jahre · Bewohner · Neustadt
+
+## Stichworte
+- wohnt im Erdgeschoss eines Speicherhauses, an dessen Wand die Hochwassermarke von 1927 eingeschlagen ist
+- Misst bei jedem Hochwasser selbst nach und schreibt den Stand mit Kreide darunter; bisher lag er immer darunter, und er ist ein bisschen enttäuscht
+
+## Verbunden mit
+- [[Neustadt]] · [[Cerys Owen]] · [[Till Sutcliffe]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Am Speicherufer]]

@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 10
+viertel: ["[[Glenhaven]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Cillian Hiscock
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+10 Jahre · Schüler · Glenhaven
+
+## Stichworte
+- fährt jeden Morgen mit der Linie 2 zur Grundschule in die Stadt und steigt immer in den ersten Wagen, „damit ich zuerst da bin“
+- Will Streckenposten werden und übt das Fahnenschwenken mit einem Geschirrtuch
+
+## Verbunden mit
+- [[Glenhaven]] · [[Síle Parsons]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Hauptstraße]]

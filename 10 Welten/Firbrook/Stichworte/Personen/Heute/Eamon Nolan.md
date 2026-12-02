@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 60
+viertel: ["[[Gartenfeld]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Eamon Nolan
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+60 Jahre · Hotel Lindenhof · Gartenfeld
+
+## Stichworte
+- führt das Hotel an der Herluinstraße, dessen vordere Zimmer in die Linden sehen
+- Zählt jeden Herbst, wie viele Blätter vor seiner Tür liegen, und schickt die Zahl an die Stadtgärtnerei, die ihn nie darum gebeten hat
+
+## Verbunden mit
+- [[Gartenfeld]] · [[Frank Reich]] · [[Solène Mercier]] · [[Tobias Seidel]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]

@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 36
+viertel: ["[[Klosterbrunn]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Hannah Sutherland
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+36 Jahre · Apotheke am Park · Klosterbrunn
+
+## Stichworte
+- hat die Nachtdienste von halb Klosterbrunn im Kopf und mischt noch Salben mit Steinöl nach einem Rezept aus der Neustadt
+- Gibt nachts durch die Klappe nicht nur Tabletten heraus, sondern auch, wenn nötig, eine Tasse Tee
+
+## Verbunden mit
+- [[Klosterbrunn]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

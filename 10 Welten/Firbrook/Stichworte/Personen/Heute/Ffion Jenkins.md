@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 25
+viertel: ["[[Candlewick]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Ffion Jenkins
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+25 Jahre · Studentin · Candlewick
+
+## Stichworte
+- studiert an der Isla-Hochschule und fährt jeden Tag mit Passbus und Straßenbahn hinunter
+- Schreibt ihre Abschlussarbeit über die Sprache der Rückkehrer und fragt dafür jeden Alten im Dorf aus
+
+## Verbunden mit
+- [[Candlewick]] · [[Morag Cameron]] · [[Wilf Coates]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Hang]]

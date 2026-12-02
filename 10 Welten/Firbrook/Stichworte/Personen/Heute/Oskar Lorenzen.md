@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 22
+viertel: ["[[Gartenfeld]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Oskar Lorenzen
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+22 Jahre · Student · Gartenfeld
+
+## Stichworte
+- wohnt im Dachgeschoss über Russos Atelier und studiert außerhalb des Tals, drei Tage die Woche mit dem RE
+- Steht für Russo Modell, wenn der doch einmal etwas anderes malt als die Brücke
+
+## Verbunden mit
+- [[Gartenfeld]] · [[Dario Russo]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Im Kanalviertel]]

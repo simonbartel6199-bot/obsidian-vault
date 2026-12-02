@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 47
+viertel: ["[[Unterstadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Christophe Lacroix
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+47 Jahre · Bäckerei im Speicher · Unterstadt
+
+## Stichworte
+- backt im Holzofen an der Stelle, an der Gráinne 1689 Brot für ihre Gasse buk, und hält ihren Brauch: Wer einmal in der Woche Holz bringt, bekommt am Samstag ein Brot umsonst
+- Seine Familie kam mit den Normannen ins Tal und backt seit drei Generationen in der Unterstadt
+
+## Verbunden mit
+- [[Unterstadt]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]

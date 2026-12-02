@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 81
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Patrick Gallagher
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+81 Jahre · Vater von Mateo Gallagher, Hauptlöschmeister a. D · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- klein, gebeugt, weißer Haarkranz; fuhr noch Fahrzeuge mit Doppelkupplung und erklärt das jedem, der stillhält
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#7 · Ehrenabteilung]]

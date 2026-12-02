@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 63
+viertel: ["[[Neelville]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Amaury Fitz-Néel
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+63 Jahre · Bewohner des größten Hauses am Anger · Neelville
+
+## Stichworte
+- Nachfahre des Hauses Néel und Isabeau Fitz-Néels; bezahlt das Burgfest in *Caisteal Nèill* jedes Jahr zu einem guten Teil selbst und reitet bei den Ritterspielen den ersten Umzug
+- Grüßt die Stadt bei Festen auf der Burg mit einem Nicken, wie es sich für einen Vorländer gehört
+
+## Verbunden mit
+- [[Neelville]] · [[Arvid Holm]] · [[Nadège Roussel]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Anger]]

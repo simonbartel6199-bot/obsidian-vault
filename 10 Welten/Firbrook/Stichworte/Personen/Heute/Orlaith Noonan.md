@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 38
+viertel: []
+organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
+quelle: ["Themenband_Nahverkehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Orlaith Noonan
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+38 Jahre · Betriebsleiterin Seilbahn · Firbrooker Verkehrsbetriebe
+
+## Stichworte
+- fährt jeden Morgen die erste Kabine selbst, wie einst Friedrich Lindemann
+
+## Verbunden mit
+- [[Firbrooker Verkehrsbetriebe]]
+
+## Fundstellen
+- [[Themenband_Nahverkehr#2 · Die Verkehrsbetriebe]]

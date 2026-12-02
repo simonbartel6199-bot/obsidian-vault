@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 23
+viertel: []
+organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
+quelle: ["Themenband_Nahverkehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Lowena Tregear
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+23 Jahre · Heizerin in Ausbildung · Firbrooker Verkehrsbetriebe
+
+## Stichworte
+- hat sich nach ihrer ersten Fahrt im Weihnachtszug beworben
+
+## Verbunden mit
+- [[Firbrooker Verkehrsbetriebe]]
+
+## Fundstellen
+- [[Themenband_Nahverkehr#5 · Die Bahn]]

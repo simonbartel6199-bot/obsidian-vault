@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 46
+viertel: ["[[Candlewick]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Nerys Bevan
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+46 Jahre · Mineralienladen · Candlewick
+
+## Stichworte
+- verkauft Steine aus der alten Halde, Bergkristall aus dem Gebirge und Silberschmuck, der nicht von hier stammt, was sie jedem ehrlich sagt
+- Geht im Sommer mit Kindern auf die Halde und lässt sie selbst suchen
+
+## Verbunden mit
+- [[Candlewick]] · [[Emrys Pugh]] · [[Isla Penry]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Main Street]]

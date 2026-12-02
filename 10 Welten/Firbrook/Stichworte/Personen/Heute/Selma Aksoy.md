@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 34
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Selma Aksoy
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+34 Jahre · seit 2017, AL·EX 015, Hauptfeuerwehrfrau, Truppführerin, Motorkettensäge · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- kräftig, rundes Gesicht, dunkle Locken; Erzieherin mit drei Kindern, kommt, wenn die Oma kann
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#Loser Kern]]

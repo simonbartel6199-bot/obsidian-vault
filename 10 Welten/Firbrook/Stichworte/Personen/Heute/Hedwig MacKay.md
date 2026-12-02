@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 89
+viertel: ["[[Kirchacker]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Hedwig MacKay
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+89 Jahre · Bewohnerin des Pflegeheims · Kirchacker
+
+## Stichworte
+- ist im Fachwerkviertel geboren und wollte nicht weg, als sie nicht mehr allein wohnen konnte
+- Sitzt nachmittags auf der Bank am Eannaplatz und zählt die Fahrzeuge, wenn die Hauptwache ausrückt
+
+## Verbunden mit
+- [[Kirchacker]] · [[Lina Thiel]] · [[Lukas Wiśniewski]] · [[Pascale Robichaud]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]

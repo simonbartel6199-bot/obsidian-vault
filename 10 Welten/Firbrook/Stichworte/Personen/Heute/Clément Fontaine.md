@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 37
+viertel: ["[[Gartenfeld]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Clément Fontaine
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+37 Jahre · Bäckerei Fontaine · Gartenfeld
+
+## Stichworte
+- backt am Proinsiasplatz gegenüber der Gärtnerkirche, und sonntags nach dem Gottesdienst steht die längste Schlange des Viertels vor seiner Tür
+- Hat ein Brot nach der Kirche benannt und backt es nur an Sonntagen
+
+## Verbunden mit
+- [[Gartenfeld]] · [[Lindsay Gray]] · [[Mila Kowalski]] · [[Thilo Beck]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

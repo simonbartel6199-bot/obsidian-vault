@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 71
+viertel: ["[[Unterstadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Ivar Dahl
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+71 Jahre · Laternenwärter am Burgweg · Unterstadt
+
+## Stichworte
+- geht jeden Abend den Burgweg hinauf und sieht nach den Laternen auf den Steinpfosten, auch seit sie von selbst angehen
+- Sein Großvater zündete sie noch an; er putzt die Gläser und wechselt die Lampen, die Leif Ketelsen schmiedet
+
+## Verbunden mit
+- [[Unterstadt]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

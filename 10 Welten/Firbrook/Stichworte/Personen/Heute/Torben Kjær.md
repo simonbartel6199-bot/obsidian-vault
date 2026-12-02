@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 49
+viertel: []
+organisation: ["[[Firbrook HK]]"]
+quelle: ["Vereinsbuch_Handball"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Torben Kjær
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+49 Jahre · Cheftrainer · Firbrook HK
+
+## Stichworte
+- Däne, früher Kreisläufer in Dänemark, seit 2021 in Firbrook
+- setzt auf schnelles Umschalten mit der zweiten Welle; seine Mannschaft erzielt die meisten Tore aus Gegenstößen der Liga
+
+## Verbunden mit
+- [[Firbrook HK]]
+
+## Fundstellen
+- [[Vereinsbuch_Handball#Trainerstab]]

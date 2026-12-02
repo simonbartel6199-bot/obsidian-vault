@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 21
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Fionn Byrne
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+21 Jahre · seit 2023, 3 Jahre, Stufe 1, AL·EX 015, Feuerwehrmann, Truppmann 2, Motorkettensäge · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- groß, schlaksig, rotblonde Locken; Auszubildender bei den Stadtwerken, isst in jeder Pause zwei Brote
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#3 · Hauptwache · Erweiterter Kern]]

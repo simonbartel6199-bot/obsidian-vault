@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 35
+viertel: ["[[Gartenfeld]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Solène Mercier
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+35 Jahre · Apothekerin an der Herluinstraße · Gartenfeld
+
+## Stichworte
+- kennt die Hälfte des Viertels mit Vornamen und alle Kinder mit Hustensaftsorte
+- Verteilt im Advent Lakritz an die Pendler, die morgens an ihrer Tür vorbei zum RE laufen
+
+## Verbunden mit
+- [[Gartenfeld]] · [[Eamon Nolan]] · [[Frank Reich]] · [[Nadine Lemieux]] · [[Priya Kennedy]] · [[Tobias Seidel]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]

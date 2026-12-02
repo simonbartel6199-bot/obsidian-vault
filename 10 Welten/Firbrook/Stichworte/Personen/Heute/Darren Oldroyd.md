@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 49
+viertel: ["[[Klosterbrunn]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Darren Oldroyd
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+49 Jahre · Sachbearbeiter in der Stadtverwaltung · Klosterbrunn
+
+## Stichworte
+- geht jeden Morgen zu Fuß zur Ategnatastraße und kommt abends über den Friedhof zurück, „weil es dort am ruhigsten ist“
+- Hat im Garten einen Teich angelegt, in dem mehr Frösche sitzen als bei allen Nachbarn zusammen
+
+## Verbunden mit
+- [[Klosterbrunn]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Cottages]]

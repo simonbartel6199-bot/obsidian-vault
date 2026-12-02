@@ -1,0 +1,27 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 54
+viertel: ["[[Neustadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Bronwyn Davies
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+54 Jahre · Buchhandlung Davies · Neustadt
+
+## Stichworte
+- führt den Laden in einem Bürgerhaus am Westbogen in vierter Generation, seit 1871 im selben Haus
+- Sammelt hinter der Kasse alte Ansichtskarten der Stadt und verkauft keine davon, auch nicht für viel Geld
+- Weiß, wer im Tal was liest, und sagt es niemandem, außer man fragt freundlich
+
+## Verbunden mit
+- [[Neustadt]] · [[Melitta Mann]] · [[Philippa Stewart]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

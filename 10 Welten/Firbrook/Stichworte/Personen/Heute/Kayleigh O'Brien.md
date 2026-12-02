@@ -1,0 +1,27 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 29
+viertel: ["[[Kirchacker]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Kayleigh O'Brien
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+29 Jahre · Medizinische Fachangestellte · Kirchacker
+
+## Stichworte
+- sitzt am Empfang der Praxis von Dr
+- Côté und kennt jede Stimme am Telefon
+- Spielt sonntags Handball und kommt montags mit blauen Flecken
+
+## Verbunden mit
+- [[Kirchacker]] · [[Dr. Valérie Côté]] · [[Isabelle Bertrand]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]

@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 67
+viertel: ["[[Neustadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Sylvie Gagnon
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+67 Jahre · Führerin im Museum im Roten Turm · Neustadt
+
+## Stichworte
+- ehrenamtlich, pensionierte Lehrerin
+- Führt die kleinen Gruppen die einzige Wendeltreppe hinauf und hält oben an jedem Fenster an, „wegen der Aussicht“, damit die Älteren Luft holen können, ohne dass es auffällt
+
+## Verbunden mit
+- [[Neustadt]] · [[Kieran Falk]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]

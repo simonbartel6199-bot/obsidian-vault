@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 72
+viertel: ["[[Candlewick]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Morag Cameron
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+72 Jahre · Witwe · Candlewick
+
+## Stichworte
+- wohnt im ältesten Bergmannshaus an der Terrassenstraße und hält den Schlüssel zur Kirche
+- Putzt vor der Mettenschicht die Tafel mit den elf Namen neben dem Altar mit einem eigenen Tuch, das sonst nie benutzt wird
+
+## Verbunden mit
+- [[Candlewick]] · [[Ffion Jenkins]] · [[Glynis Lloyd]] · [[Wilf Coates]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Hang]]

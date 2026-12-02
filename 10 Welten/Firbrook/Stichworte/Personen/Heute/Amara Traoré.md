@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 24
+viertel: ["[[Gartenfeld]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Amara Traoré
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+24 Jahre · Erzieherin · Gartenfeld
+
+## Stichworte
+- arbeitet in einer der sieben Kitas des Viertels und geht mit ihrer Gruppe jeden Freitag zur Gärtnerei MacLean, um Tomaten zu gießen
+- Die Kinder nennen sie „die mit den Liedern“, weil sie für jeden Weg ein Lied hat
+
+## Verbunden mit
+- [[Gartenfeld]] · [[Finola MacLean]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

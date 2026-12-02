@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 40
+viertel: ["[[Neustadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Finlay Grant
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+40 Jahre · Metzgerei Grant · Neustadt
+
+## Stichworte
+- dritte Generation, verkauft Weidefleisch vom Munro-Hof und räuchert die Wurst in der Kammer im Hof
+- Mittwochnachmittags zu, weil er dann auf den Hof fährt und mit den Rindern redet, sagt er
+
+## Verbunden mit
+- [[Neustadt]] · [[Karsten Bier]] · [[Róisín Doyle]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]

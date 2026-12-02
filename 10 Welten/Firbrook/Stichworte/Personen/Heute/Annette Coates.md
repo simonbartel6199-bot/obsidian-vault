@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 61
+viertel: ["[[Fischerwiek]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Annette Coates
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+61 Jahre · Weberin im Nebenhaus · Fischerwiek
+
+## Stichworte
+- webt Läufer und Decken in den Farben der Bunten Reihe und hat für jedes Haus ihrer Straße schon einen gemacht
+- Zeigt den Kindern der Kita einmal im Jahr den Webstuhl, und jedes Kind darf einen Faden einlegen
+
+## Verbunden mit
+- [[Fischerwiek]] · [[Nele Vasseur]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: ["Marcus Ehrhardt"]
+alter: 44
+viertel: ["[[Kirchacker]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Dr. Marcus Ehrhardt
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+44 Jahre · Kinderarzt · Kirchacker
+
+## Stichworte
+- hat ein Wartezimmer voller Holzspielzeug, das die Zimmerleute aus den Ställen gebaut haben
+- Im Winter kommen die Kinder mit Schnupfen, im Sommer mit Knien von der Festwiese
+
+## Verbunden mit
+- [[Kirchacker]] · [[Armin Gips]] · [[Dr. Meera Nair]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]

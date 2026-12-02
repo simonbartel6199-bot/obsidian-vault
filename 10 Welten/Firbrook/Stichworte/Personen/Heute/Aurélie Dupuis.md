@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 44
+viertel: ["[[Neelville]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Aurélie Dupuis
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+44 Jahre · Lüftlmalerin · Neelville
+
+## Stichworte
+- erneuert die Wandmalereien an den Häusern, Heilige, Sonnenuhren und Erntebilder, und malt jedes Jahr ein Haus neu, immer nach den alten Vorlagen
+- Hat das Wandbild am Feuerwehrhaus aufgefrischt und dafür von der Wehr ein Fass Bier bekommen
+
+## Verbunden mit
+- [[Neelville]] · [[Eirik Hansen]] · [[Keno Johannsen]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Gassen]]

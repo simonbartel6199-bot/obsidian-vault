@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 50
+viertel: ["[[Kirchacker]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Isabelle Bertrand
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+50 Jahre · Apotheke im Versorgungszentrum · Kirchacker
+
+## Stichworte
+- versorgt die Praxen, das Pflegeheim und die halbe Stadt
+- Kennt die Rezepte ihrer Stammkunden besser als die Ärzte und ruft an, wenn etwas nicht zusammenpasst
+
+## Verbunden mit
+- [[Kirchacker]] · [[Dr. Valérie Côté]] · [[Kayleigh O'Brien]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]

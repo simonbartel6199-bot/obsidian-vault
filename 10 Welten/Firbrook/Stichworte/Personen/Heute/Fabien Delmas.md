@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 45
+viertel: ["[[Fischerwiek]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Fabien Delmas
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+45 Jahre · Schreiner im Nebenhaus · Fischerwiek
+
+## Stichworte
+- baut Glasveranden, Zierbretter und Fensterläden nach den alten Mustern von Solveig Sveinsson, die er sich bei Edith Hinrichsen abgezeichnet hat
+- Hat für den Spielplatz an seiner Straße das hölzerne Fischerboot gebaut
+
+## Verbunden mit
+- [[Fischerwiek]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

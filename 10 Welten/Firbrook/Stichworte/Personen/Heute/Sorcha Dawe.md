@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 22
+viertel: ["[[Glenhaven]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Sorcha Dawe
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+22 Jahre · Kellnerin im Café · Glenhaven
+
+## Stichworte
+- studiert in der Stadt und bedient an den Wochenenden bei Arsenault
+- Trägt an Rennwochenenden sechs Teller auf einmal und behauptet, das habe sie beim Almabtrieb gelernt
+
+## Verbunden mit
+- [[Glenhaven]] · [[Gilles Arsenault]] · [[Maeve Ó Donnchadha]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Hauptstraße]]

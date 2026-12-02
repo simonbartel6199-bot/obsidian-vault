@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 73
+viertel: ["[[Gartenfeld]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Hamish Drummond
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+73 Jahre · Bewohner · Gartenfeld
+
+## Stichworte
+- fuhr vierzig Jahre Straßenbahn auf der Linie 1 und wohnt im dritten Stock über der Allee
+- Sitzt morgens am Fenster und hält die Uhr, wann die Bahn vorbeikommt; ist sie eine Minute zu spät, sagt er es am Abend dem Fahrer
+
+## Verbunden mit
+- [[Gartenfeld]] · [[Cristina Costa]] · [[Ivy Turner]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]

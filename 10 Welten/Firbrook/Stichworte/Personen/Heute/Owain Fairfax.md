@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 40
+viertel: ["[[Unterstadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Owain Fairfax
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+40 Jahre · Sachbearbeiter in der Stadtverwaltung · Unterstadt
+
+## Stichworte
+- Mann von Gemma Fairfax; geht morgens über die Straße zur Arbeit, gegenüber in die Kuppel, und holt mittags Nora von der Schule ab
+- Singt im Kirchenchor bei Nerys Bowen
+
+## Verbunden mit
+- [[Unterstadt]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

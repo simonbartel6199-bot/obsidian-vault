@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 31
+viertel: ["[[Kirchacker]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Lukas Wiśniewski
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+31 Jahre · Pflegefachmann im Pflegeheim · Kirchacker
+
+## Stichworte
+- arbeitet in der Frühschicht und fährt mit dem Rad zur Arbeit, auch im Schnee
+- Bringt Hedwig MacKay jeden Nachmittag zur Bank am Eannaplatz
+
+## Verbunden mit
+- [[Kirchacker]] · [[Hedwig MacKay]] · [[Lina Thiel]] · [[Pascale Robichaud]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]

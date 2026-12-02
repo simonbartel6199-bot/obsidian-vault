@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 42
+viertel: ["[[Gartenfeld]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Thilo Beck
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+42 Jahre · Hausmeister der Grundschule · Gartenfeld
+
+## Stichworte
+- repariert, was die Kinder kaputt machen, und baut, was sie sich wünschen
+- Hat auf dem Schulhof ein Vogelhaus in Form des Bahnhofs gebaut, mit Kuppel; die Spatzen streiten sich jeden Winter darum
+
+## Verbunden mit
+- [[Gartenfeld]] · [[Clément Fontaine]] · [[Lindsay Gray]] · [[Mila Kowalski]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

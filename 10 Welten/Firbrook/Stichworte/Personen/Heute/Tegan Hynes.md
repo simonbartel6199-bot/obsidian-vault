@@ -1,0 +1,27 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 39
+viertel: ["[[Candlewick]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Tegan Hynes
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+39 Jahre · General Store mit Post und Café · Candlewick
+
+## Stichworte
+- führt den Laden am Platz, in dem es alles gibt, was man oben braucht, und vieles, was man nicht braucht
+- Nimmt Bestellungen für Glenhaven und die Stadt an und schickt sie mit dem Passbus hinunter
+- Kennt von jedem im Dorf die Schuhgröße, weil sie im Winter die Stiefel bestellt
+
+## Verbunden mit
+- [[Candlewick]] · [[Christa Stollen]] · [[Dale Hogan]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Main Street]]

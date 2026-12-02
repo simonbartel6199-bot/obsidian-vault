@@ -1,0 +1,27 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 82
+viertel: ["[[Glenhaven]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Deirdre Ó Laoghaire
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+82 Jahre · Altbäuerin · Glenhaven
+
+## Stichworte
+- stellte sich 1969 mit ihren Kühen auf die Zufahrt zur Baustelle und unterschrieb 1971 den Vergleich als Letzte (Geschichtsbuch 15)
+- Sitzt heute auf der Veranda ihrer Ranch und sieht an Renntagen den Rauch über der Strecke, ohne etwas dazu zu sagen
+- Mutter von Colm, Großmutter von Áine Ó Laoghaire
+
+## Verbunden mit
+- [[Glenhaven]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Höfe]]

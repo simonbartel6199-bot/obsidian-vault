@@ -1,0 +1,27 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 50
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Kaja Nyström
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+50 Jahre · Wachleiterin Nordwest. Seit 1992 dabei, 34 Jahre, AL·EX 019 · Oberbrandmeisterin, Zugführerin, Motorkettensäge · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- Groß, kräftig, graue Strähne im dunklen Haar, Wanderschuhe das ganze Jahr
+- Physiotherapeutin im Krankenhaus in Klosterbrunn, verheiratet, zwei erwachsene Kinder, wohnt im Viertel; ihr Schwiegervater Bertil ist in der Ehrenabteilung
+- Poliert die Motorspritze von 1926 an jedem ersten Sonntag im Monat, mit Thermoskanne und Publikum
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#Wachleitung Nordwest]]

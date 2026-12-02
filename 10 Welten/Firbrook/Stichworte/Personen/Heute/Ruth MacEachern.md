@@ -1,0 +1,27 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 68
+viertel: ["[[Candlewick]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Ruth MacEachern
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+68 Jahre · Vorsitzende des Grubenvereins · Candlewick
+
+## Stichworte
+- war Lehrerin an der Dorfschule und hat in den späten 1980er-Jahren das Bergwerk wieder geöffnet (Geschichtsbuch 16)
+- Führt den Verein, der das Schaubergwerk betreibt, und hat den Korb mit der Erde im Museum selbst in die Vitrine gestellt
+- Geht jedes Jahr im Lichterzug vorn, aber hinter der Klasse von Eilidh Gunn
+
+## Verbunden mit
+- [[Candlewick]] · [[Archie Galbraith]] · [[Ewan Kincaid]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Bergwerk]]

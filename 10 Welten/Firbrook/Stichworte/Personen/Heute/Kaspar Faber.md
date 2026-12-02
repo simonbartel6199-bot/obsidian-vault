@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 39
+viertel: ["[[Neustadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Kaspar Faber
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+39 Jahre · Glasbläserei Faber · Neustadt
+
+## Stichworte
+- in der Isobelgasse, bläst Christbaumkugeln vor dem Ofen, wie sein Vater und sein Großvater
+- Nachmittags zu, wenn er bläst; dann hängt ein Zettel an der Tür, auf den er eine kleine Kugel malt, jeden Tag eine andere
+
+## Verbunden mit
+- [[Neustadt]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#In den Gassen]]

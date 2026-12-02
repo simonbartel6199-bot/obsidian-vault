@@ -1,0 +1,28 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 43
+viertel: []
+organisation: ["[[Rettungsdienst der Stadt]]"]
+quelle: ["Organisationsband_Rettungsdienst"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Hemi Ngata
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+43 Jahre · stellvertretende Wachleitung. Notfallsanitäter · Rettungsdienst der Stadt
+
+## Stichworte
+- Mittelgroß und schlank, Glatze, kurz gestutzter grauer Bart
+- War Elektriker und hat mit dreißig auf Notfallsanitäter umgeschult
+- Verheiratet, zwei Kinder, wohnt in der Fischerwiek
+- Betreut die Medizingeräte der Wache und hat die Prüffristen jedes Geräts im Kopf
+
+## Verbunden mit
+- [[Rettungsdienst der Stadt]]
+
+## Fundstellen
+- [[Organisationsband_Rettungsdienst#Profile]]

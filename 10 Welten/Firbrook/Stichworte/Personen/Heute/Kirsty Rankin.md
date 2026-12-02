@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 34
+viertel: ["[[Candlewick]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Kirsty Rankin
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+34 Jahre · Barkeeperin im Saloon · Candlewick
+
+## Stichworte
+- steht hinter der langen Theke aus Eiche und schenkt das Passbier aus Glenhaven aus
+- Lässt im Saloon kein Lied über Bergleute spielen, das sie nicht vorher gehört hat
+
+## Verbunden mit
+- [[Candlewick]] · [[Megan Sutherland]] · [[Owain Hughes]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Main Street]]

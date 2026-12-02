@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 26
+viertel: ["[[Unterstadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Jannis Lund
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+26 Jahre · Student an der Isla-Hochschule · Unterstadt
+
+## Stichworte
+- studiert Lehramt und wohnt in einer Wohnung im Dachgeschoss eines Zweifamilienhauses; jobbt an Spieltagen am Vereinsstand bei Finn Holmes
+- Will später an die Grundschule Unterstadt, zu Clodagh Brunel
+
+## Verbunden mit
+- [[Unterstadt]] · [[Lucien Vasseur]] · [[Shona Pugh]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

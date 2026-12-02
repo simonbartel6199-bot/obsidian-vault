@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 17
+viertel: ["[[Gartenfeld]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Théo Lambert
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+17 Jahre · Schüler · Gartenfeld
+
+## Stichworte
+- angelt nach der Schule am Idriskai und hat noch nie etwas gefangen
+- Sagt, darum gehe es nicht; Desjardins sagt, er habe ihn einmal mit einem Fisch gesehen, aber es sei ein Brötchen gewesen
+
+## Verbunden mit
+- [[Gartenfeld]] · [[Bertrand Desjardins]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Im Kanalviertel]]

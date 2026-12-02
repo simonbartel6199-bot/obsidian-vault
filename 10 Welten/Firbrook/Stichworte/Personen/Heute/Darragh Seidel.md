@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 31
+viertel: ["[[Unterstadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Darragh Seidel
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+31 Jahre · Pfleger im Krankenhaus · Unterstadt
+
+## Stichworte
+- fährt jeden Morgen mit der Linie 3 nach Klosterbrunn zum Frühdienst und wohnt in der ausgebauten Scheune hinter dem Haus seiner Großmutter
+- Sitzt abends mit ihr auf der Bank und hört die Glocke der Kirche
+
+## Verbunden mit
+- [[Unterstadt]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]

@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 41
+viertel: []
+organisation: ["[[Firbrook HK]]"]
+quelle: ["Vereinsbuch_Handball"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Ana Lima
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+41 Jahre · Torwarttrainerin · Firbrook HK
+
+## Stichworte
+- Brasilianerin, früher Torhüterin in Brasilien und Spanien
+- trainiert ihre Torhüterinnen mit Tennisbällen aus der Ballmaschine, bis sie sie im Schlaf fangen
+
+## Verbunden mit
+- [[Firbrook HK]]
+
+## Fundstellen
+- [[Vereinsbuch_Handball#Kapitel 7 · Die Frauen: Trainerstab]]

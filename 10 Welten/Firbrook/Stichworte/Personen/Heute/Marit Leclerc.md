@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 37
+viertel: ["[[Unterstadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Marit Leclerc
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+37 Jahre · Restaurant in der Arena · Unterstadt
+
+## Stichworte
+- führt das Restaurant mit Blick auf die Eisfläche hinter Glas, kocht mit Käse von Lorenz Wiegand und Lamm von Morag Hamilton und hat an Spieltagen die Tische zwei Monate im Voraus vergeben
+
+## Verbunden mit
+- [[Unterstadt]] · [[Bjorn Eriksson]] · [[Rory Kavanagh]] · [[Tiago Ferreira]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Arena und Arenapark]]

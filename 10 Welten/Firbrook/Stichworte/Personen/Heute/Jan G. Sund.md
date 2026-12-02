@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 40
+viertel: ["[[Fischerwiek]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Jan G. Sund
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+40 Jahre · Lauftrainer · Fischerwiek
+
+## Stichworte
+- läuft jeden Morgen um sechs den Bootsweg hinaus bis zum Wiekenahorn und zurück und nimmt jeden mit, der vor seiner Tür steht
+- Leitet donnerstags den Lauftreff auf dem Sportplatz und hat zu seinem Namen nur einen Satz: „Ich hab’ ihn mir nicht ausgesucht, aber ich halte mich dran.“
+
+## Verbunden mit
+- [[Fischerwiek]] · [[Tammo Behrens]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

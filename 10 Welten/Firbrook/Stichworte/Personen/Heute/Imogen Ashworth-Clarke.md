@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 37
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Imogen Ashworth-Clarke
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+37 Jahre · seit 2016, 10 Jahre, AL·EX 019, Hauptfeuerwehrfrau, Truppführerin · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- groß, ovales Gesicht, aschblonder Pony; Grundschullehrerin in der Fischerwiek, korrigiert am Funk niemanden, aber im Kopf alle; leitet die Kinderfeuerwehr
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#3 · Hauptwache · Erweiterter Kern]]

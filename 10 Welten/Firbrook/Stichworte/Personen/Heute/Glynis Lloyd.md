@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 67
+viertel: ["[[Candlewick]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Glynis Lloyd
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+67 Jahre · Organistin · Candlewick
+
+## Stichworte
+- spielt die kleine Orgel der Holzkirche und im Advent im Stollen auf einem Harmonium, das die Männer vom Grubenverein jedes Jahr hinauftragen
+- Übt bei offenem Fenster, und am Hang singt mit, wer will
+
+## Verbunden mit
+- [[Candlewick]] · [[Morag Cameron]] · [[Wilf Coates]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Hang]]

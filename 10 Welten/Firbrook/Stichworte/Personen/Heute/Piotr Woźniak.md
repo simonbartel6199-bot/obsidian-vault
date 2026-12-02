@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 42
+viertel: ["[[Gartenfeld]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Piotr Woźniak
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+42 Jahre · Kranführer am Portalkran · Gartenfeld
+
+## Stichworte
+- hebt Container und Paletten vom Güterzug, aus zwanzig Metern Höhe mit Blick über das ganze Viertel
+- Sieht von oben, wer im Lichthof des Grand Hôtel Kaffee trinkt, und winkt manchmal mit dem Haken
+
+## Verbunden mit
+- [[Gartenfeld]] · [[Duncan Ross]] · [[Hélène Lavoie]] · [[Kaya Lynch]] · [[Ruairi Brady]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]

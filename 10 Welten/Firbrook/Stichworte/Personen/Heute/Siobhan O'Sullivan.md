@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 16
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Siobhan O'Sullivan
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+16 Jahre · Tochter von Ruairi O'Sullivan · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- groß, sommersprossig, rote Haare zum Pferdeschwanz; stimmt jedes Jahr gegen den Schnauzer ihres Vaters
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#6 · Jugendfeuerwehr]]

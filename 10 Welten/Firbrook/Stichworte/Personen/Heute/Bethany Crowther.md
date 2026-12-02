@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 46
+viertel: ["[[Klosterbrunn]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Bethany Crowther
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+46 Jahre · Lehrerin an der Grundschule Klosterbrunn · Klosterbrunn
+
+## Stichworte
+- wohnt im Cottage ihres Urgroßvaters Wilfred, das 1927 bis zum Fensterbrett im Wasser stand, und zeigt jeder dritten Klasse die Marke an ihrer Hauswand
+- Hat dieselbe Marke an jedes Nachbarhaus nachgezogen, als die Farbe verblasste
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Saga Rushworth]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

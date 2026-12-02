@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 11
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Fiete Brodersen
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+11 Jahre · Sohn von Jannis Brodersen aus Nordwest · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- klein, Lücke zwischen den Schneidezähnen, kurze blonde Haare; der Jüngste, fährt mit dem Vater jeden Übungsabend von Klosterbrunn herüber
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#6 · Jugendfeuerwehr]]

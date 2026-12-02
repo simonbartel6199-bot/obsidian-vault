@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 42
+viertel: ["[[Gartenfeld]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Duncan Ross
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+42 Jahre · Wagenmeister am Güterbahnhof · Gartenfeld
+
+## Stichworte
+- prüft jeden Güterwagen, der ins Tal kommt, auf Bremsen, Kupplungen und Ladung
+- Hat eine Taschenlampe, die älter ist als er, und behauptet, sie finde Fehler von allein
+
+## Verbunden mit
+- [[Gartenfeld]] · [[Hélène Lavoie]] · [[Kaya Lynch]] · [[Piotr Woźniak]] · [[Ruairi Brady]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]

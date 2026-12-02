@@ -1,0 +1,28 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 46
+viertel: []
+organisation: ["[[Rettungsdienst der Stadt]]"]
+quelle: ["Organisationsband_Rettungsdienst"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Mairead Rankin
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+46 Jahre · Wachleitung. Notfallsanitäterin · Rettungsdienst der Stadt
+
+## Stichworte
+- Klein, schulterlanges dunkelbraunes Haar, trägt links ein Hörgerät
+- Hat nach zehn Jahren in der Pflege in den Rettungsdienst gewechselt
+- Geschieden, eine Tochter im Studium, wohnt in Gartenfeld im Bahnhofsviertel
+- Fährt trotz Leitung zwei Schichten im Monat auf dem RTW
+
+## Verbunden mit
+- [[Rettungsdienst der Stadt]]
+
+## Fundstellen
+- [[Organisationsband_Rettungsdienst#Profile]]

@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 57
+viertel: ["[[Unterstadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Torin Ashby
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+57 Jahre · Burggärtner · Unterstadt
+
+## Stichworte
+- pflegt den Burggarten und den Hangwald, bindet im Advent die Kränze für Tore und Türen und hängt am ersten Advent die Strohsterne an den größten Bergahorn
+- Weiß, welcher Baum am Hang wackelt, bevor der Sturm es tut
+
+## Verbunden mit
+- [[Unterstadt]] · [[Bela Gerung]] · [[Conor MacQuarrie]] · [[Freya Sinclair]] · [[Iona Palmer]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

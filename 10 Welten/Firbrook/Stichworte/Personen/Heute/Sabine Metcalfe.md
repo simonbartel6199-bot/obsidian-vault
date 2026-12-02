@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 49
+viertel: ["[[Klosterbrunn]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Sabine Metcalfe
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+49 Jahre · Restauratorin in der Handschriftenwerkstatt · Klosterbrunn
+
+## Stichworte
+- arbeitet im Westflügel der Hochschule an den Büchern, die Bruder Ithel 1094 aus der Lawine trug, mit Pinsel, Lupe und Engelsgeduld
+- Spricht mit den Seiten, wenn sie glaubt, dass keiner zuhört
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Wendy Booth]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]

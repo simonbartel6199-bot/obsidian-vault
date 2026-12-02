@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 77
+viertel: ["[[Unterstadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Seumas Urquhart
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+77 Jahre · Schäfer · Unterstadt
+
+## Stichworte
+- hält die älteste Herde der Unterstadt und ist ein Nachfahre von Gregor Urquhart, dem Säumer, der 1848 vor dem Burgtor starb
+- Treibt die Schafe im Herbst durch die Wohnstraßen auf die Winterweide und hält dabei den Verkehr auf, so lange er will
+
+## Verbunden mit
+- [[Unterstadt]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

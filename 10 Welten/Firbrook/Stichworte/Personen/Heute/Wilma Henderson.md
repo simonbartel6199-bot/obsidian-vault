@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 76
+viertel: ["[[Fischerwiek]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Wilma Henderson
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+76 Jahre · Bewohnerin über der Buchhandlung · Fischerwiek
+
+## Stichworte
+- war dreißig Jahre Lehrerin an der Grundschule und wohnt nun über Ilona Hammonds Laden
+- Korrigiert noch immer die Rechtschreibung auf den Tafeln der Läden, mit Kreide und ohne zu fragen
+
+## Verbunden mit
+- [[Fischerwiek]] · [[Ayla Strachan]] · [[Ilona Hammond]] · [[Laurent Barbier]] · [[Ole Andersen]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]

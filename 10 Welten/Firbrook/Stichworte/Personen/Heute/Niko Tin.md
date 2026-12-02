@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 35
+viertel: ["[[Gartenfeld]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Niko Tin
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+35 Jahre · Zeitungs- und Tabakladen im Grand Hôtel · Gartenfeld
+
+## Stichworte
+- verkauft Pfeifentabak, Postkarten und Fahrkarten für die Straßenbahn und raucht selbst nicht, „wegen des Namens“
+- Hat sich mit Marit Berg die Zeitungen aufgeteilt: Sie verkauft die aus dem Land, er die aus der Welt
+
+## Verbunden mit
+- [[Gartenfeld]] · [[Marit Berg]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Am Bahnhof]]

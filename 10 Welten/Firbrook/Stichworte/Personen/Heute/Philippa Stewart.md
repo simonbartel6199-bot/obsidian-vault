@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 33
+viertel: ["[[Neustadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Philippa Stewart
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+33 Jahre · Tourist-Information · Neustadt
+
+## Stichworte
+- sitzt hinter der Laube im Haus der Säumer und beantwortet am Tag hundertmal, wo der Weihnachtsmarkt ist, meistens mit Blick aus dem Fenster auf den Weihnachtsmarkt
+- Erzählt bei den Kinderführungen die Geschichte vom Säumer in der Giebelnische jedes Mal ein bisschen anders
+
+## Verbunden mit
+- [[Neustadt]] · [[Bronwyn Davies]] · [[Melitta Mann]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

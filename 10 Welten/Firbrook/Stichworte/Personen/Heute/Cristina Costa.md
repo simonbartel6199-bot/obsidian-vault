@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 44
+viertel: ["[[Gartenfeld]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Cristina Costa
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+44 Jahre · Eisdiele Costa · Gartenfeld
+
+## Stichworte
+- macht das Eis selbst und erfindet jeden Sommer eine neue Sorte, die nach einem Ort im Tal heißt
+- „Kuppelhalle“ ist Pistazie mit Gold, „Ringbrücke“ hat bisher niemand verstanden
+
+## Verbunden mit
+- [[Gartenfeld]] · [[Hamish Drummond]] · [[Ivy Turner]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]

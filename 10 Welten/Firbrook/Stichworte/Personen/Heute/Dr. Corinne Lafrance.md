@@ -1,0 +1,30 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: ["Corinne Lafrance"]
+alter: 49
+viertel: []
+organisation: ["[[Rettungsdienst der Stadt]]"]
+quelle: ["Organisationsband_Rettungsdienst", "Stadtbuch"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Dr. Corinne Lafrance
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+49 Jahre · Ärztliche Leitung Rettungsdienst. Anästhesistin, Notfallmedizin · Ärztliche Leitung Rettungsdienst · Rettungsdienst der Stadt
+
+## Stichworte
+- Groß, sehr kurzes graues Haar, Lachfalten
+- Fährt weiter einzelne Dienste auf dem MIC
+- Lebt mit ihrer Partnerin in der Altstadt
+- Verbringt einmal im Monat einen ganzen Tag auf der Wache statt im Büro und geht mit den Teams die Einsätze der letzten Wochen durch
+- Organisationsband Rettungsdienst
+
+## Verbunden mit
+- [[Rettungsdienst der Stadt]]
+
+## Fundstellen
+- [[Organisationsband_Rettungsdienst#Profile]]
+- [[Stadtbuch#7 · Menschen]]

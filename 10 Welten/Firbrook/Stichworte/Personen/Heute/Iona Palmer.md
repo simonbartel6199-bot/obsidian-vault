@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 29
+viertel: ["[[Unterstadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Iona Palmer
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+29 Jahre · Turmcafé · Unterstadt
+
+## Stichworte
+- backt Kuchen und Scones in Wohnturm 6 und hat die Fensterplätze mit Blick über das Tal; im Winter die erste Adresse nach der Führung
+- Läuft jeden Morgen den Burgweg hinauf, auch bei Schnee
+
+## Verbunden mit
+- [[Unterstadt]] · [[Bela Gerung]] · [[Conor MacQuarrie]] · [[Freya Sinclair]] · [[Torin Ashby]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

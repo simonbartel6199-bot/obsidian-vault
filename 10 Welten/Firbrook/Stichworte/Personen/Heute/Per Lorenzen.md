@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 66
+viertel: []
+organisation: ["[[Firbrook HK]]"]
+quelle: ["Vereinsbuch_Handball"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Per Lorenzen
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+66 Jahre · stellvertretender Vorsitzender, Finanzen · Firbrook HK
+
+## Stichworte
+- Steuerberater im Ruhestand, aus der Bunten Reihe
+- führt seit dreißig Jahren die Kasse und sortiert die Belege in alten Netzschachteln
+
+## Verbunden mit
+- [[Firbrook HK]]
+
+## Fundstellen
+- [[Vereinsbuch_Handball#Vorstand des e. V., ehrenamtlich]]

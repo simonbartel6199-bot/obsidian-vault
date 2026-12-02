@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 45
+viertel: ["[[Kirchacker]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Cédric Gagné
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+45 Jahre · Metzgerei · Kirchacker
+
+## Stichworte
+- verkauft Fleisch und Wurst von den Höfen am Rand und an Spieltagen die Bratwürste für die Stände vor dem Stadion
+- Kauft seine Lämmer bei Stuart Paterson und seine Zicklein bei Delyth Robertson
+
+## Verbunden mit
+- [[Kirchacker]] · [[Falko Burkhardt]] · [[Jonte Kühn]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]

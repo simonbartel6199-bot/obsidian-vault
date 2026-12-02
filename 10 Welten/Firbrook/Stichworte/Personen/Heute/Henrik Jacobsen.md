@@ -1,0 +1,27 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 27
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Henrik Jacobsen
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+27 Jahre · Gruppenführer. Seit 2011 dabei, 15 Jahre, Stufe 1, AL·EX 015 · Brandmeister, Maschinist, Motorkettensäge, Drehleiter · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- Mittelgroß und sehnig, offenes Gesicht mit hellen Augen, blonde Locken und ein kurzer, etwas rötlicher Bart
+- Zimmerer bei einem Betrieb in Kirchacker, lebt mit seiner Partnerin in Kirchacker
+- Pfeift bei der Arbeit, auch unter Atemschutz, wo es nur er selbst hört
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#Gruppenführerinnen und Gruppenführer]]

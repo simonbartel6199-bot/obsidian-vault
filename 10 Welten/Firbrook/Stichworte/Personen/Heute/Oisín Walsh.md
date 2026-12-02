@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 27
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Oisín Walsh
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+27 Jahre · seit 2020, 6 Jahre, AL·EX 015, Oberfeuerwehrmann, Truppmann 2, Motorkettensäge · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- mittelgroß, sommersprossig, dunkelbraune Locken; Koch neben Seán Kavanagh im Gasthaus, darf in der Wachküche schälen, sonst nichts
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#3 · Hauptwache · Erweiterter Kern]]

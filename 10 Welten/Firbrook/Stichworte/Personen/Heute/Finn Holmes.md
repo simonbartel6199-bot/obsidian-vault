@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 24
+viertel: ["[[Unterstadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Finn Holmes
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+24 Jahre · Vereinsstand vor der Plattform West · Unterstadt
+
+## Stichworte
+- verkauft draußen vor dem Haupteingang Trikots, Schals und Karten für Eishockey und Handball, bei Schnee unter einem Schirm, und weiß vor allen anderen, wann ein Spiel ausverkauft ist
+- Lässt Jannis Lund an Spieltagen mitverkaufen
+
+## Verbunden mit
+- [[Unterstadt]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Arena und Arenapark]]

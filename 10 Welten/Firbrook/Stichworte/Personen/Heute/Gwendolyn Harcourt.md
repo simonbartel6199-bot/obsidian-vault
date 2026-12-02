@@ -1,0 +1,30 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 52
+viertel: []
+organisation: ["[[Rettungsdienst der Stadt]]"]
+quelle: ["Organisationsband_Rettungsdienst", "Stadtbuch"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Gwendolyn Harcourt
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+52 Jahre · Leitung Rettungsdienst. Seit 2000 im Tal · Notfallsanitäterin · Leitung Rettungsdienst · Rettungsdienst der Stadt
+
+## Stichworte
+- Mittelgroß und kräftig, kurzes braunes Haar mit wenig Grau, Sommersprossen
+- Kam mit den Maltesern als Rettungsassistentin und hat die Ergänzungsprüfung zur Notfallsanitäterin neben dem Dienst gemacht
+- Verheiratet, zwei erwachsene Söhne, wohnt in Klosterbrunn am Mühlkanal
+- Führt die Dienstwünsche aller Kräfte zusätzlich in einem karierten Heft, weil sie dem Dienstplanprogramm nicht ganz traut
+- Organisationsband Rettungsdienst
+
+## Verbunden mit
+- [[Rettungsdienst der Stadt]]
+
+## Fundstellen
+- [[Organisationsband_Rettungsdienst#Profile]]
+- [[Stadtbuch#7 · Menschen]]

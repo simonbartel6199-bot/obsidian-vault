@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 28
+viertel: ["[[Neelville]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Clémence Brion
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+28 Jahre · Lehrerin am MacCorquodale-Gymnasium · Neelville
+
+## Stichworte
+- fährt jeden Morgen mit der RB in die Stadt und hat die Hälfte der Jugendlichen aus Neelville in ihrer Klasse
+- Spielt Trompete in der Blaskapelle von Dirk Tator
+
+## Verbunden mit
+- [[Neelville]] · [[Dirk Tator]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Gassen]]

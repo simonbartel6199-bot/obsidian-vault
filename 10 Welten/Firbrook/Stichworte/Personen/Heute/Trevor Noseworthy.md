@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 63
+viertel: ["[[Glenhaven]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Trevor Noseworthy
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+63 Jahre · Straßenbahnfahrer im Ruhestand · Glenhaven
+
+## Stichworte
+- fuhr dreißig Jahre die Linie 2 bis an den Dorfplatz und kennt noch jeden Fahrgast
+- Steht morgens um sieben an seinem Gartenzaun und winkt der ersten Bahn, und die Fahrer klingeln zurück
+
+## Verbunden mit
+- [[Glenhaven]] · [[Gabrielle Pittman]] · [[Rurik Olsen]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Hintergassen]]

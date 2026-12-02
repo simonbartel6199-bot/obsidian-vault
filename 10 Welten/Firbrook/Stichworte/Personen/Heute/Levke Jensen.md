@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 29
+viertel: ["[[Neustadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Levke Jensen
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+29 Jahre · Kellnerin im Hotel am Markt · Neustadt
+
+## Stichworte
+- kam als Saisonkraft für einen Winter und ist nach dem ersten Lawinenwinter für immer geblieben
+- Trägt vier Teller auf einem Arm und erklärt den Gästen nebenbei, warum es in der Neustadt kein Parkhaus gibt
+
+## Verbunden mit
+- [[Neustadt]] · [[Soren Kjeldsen]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

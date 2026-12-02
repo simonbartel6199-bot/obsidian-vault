@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 41
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Gonçalo Rocha
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+41 Jahre · seit 2015, 11 Jahre, AL·EX 015, Löschmeister, Truppführer, Maschinist, Motorkettensäge · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- untersetzt, breites Gesicht, schwarzer Schnauzer, kurzes graues Haar; Fliesenleger, kniet freiwillig, wenn niemand sonst will
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#3 · Hauptwache · Erweiterter Kern]]

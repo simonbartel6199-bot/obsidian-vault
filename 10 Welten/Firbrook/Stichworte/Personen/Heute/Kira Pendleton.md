@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 29
+viertel: ["[[Klosterbrunn]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Kira Pendleton
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+29 Jahre · Blumen Pendleton · Klosterbrunn
+
+## Stichworte
+- bindet die Sträuße für die Besucher und die Kränze für den Friedhof und legt jedem Strauß für die Wochenstation ein Zweiglein aus dem Klostergarten bei
+- Im Advent bindet sie für jede Station einen Adventskranz, umsonst
+
+## Verbunden mit
+- [[Klosterbrunn]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

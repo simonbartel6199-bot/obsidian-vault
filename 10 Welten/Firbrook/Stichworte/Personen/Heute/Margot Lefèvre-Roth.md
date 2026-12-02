@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 55
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Margot Lefèvre-Roth
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+55 Jahre · seit 2001, AL·EX 019, Löschmeisterin, Truppführerin, Motorkettensäge · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- klein, drahtig, weißes Kurzhaar; Bürgermeisterin a
+- D. eines Nachbarorts, kam aus Überzeugung zurück ins Ehrenamt
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#4 · Hauptwache · Loser Kern]]

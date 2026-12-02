@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 23
+viertel: ["[[Gartenfeld]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Kaya Lynch
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+23 Jahre · Lagerarbeiterin · Gartenfeld
+
+## Stichworte
+- arbeitet im Lagerhaus am Anschlussgleis und fährt den Gabelstapler schneller als alle Kollegen
+- Trainiert abends auf dem leeren Ladestreifen für einen Wettbewerb, den es noch nicht gibt
+
+## Verbunden mit
+- [[Gartenfeld]] · [[Duncan Ross]] · [[Hélène Lavoie]] · [[Piotr Woźniak]] · [[Ruairi Brady]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]

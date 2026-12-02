@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 36
+viertel: ["[[Gartenfeld]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Finola MacLean
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+36 Jahre · Gärtnerei MacLean · Gartenfeld
+
+## Stichworte
+- führt die Gärtnerei als vierte Generation, mit Beeten, Gewächshäusern und Hofladen im Block nördlich des Bahnhofs
+- Redet mit den Pflanzen nur auf Gälisch, „weil sie das von der Urgroßmutter so gewohnt sind“
+
+## Verbunden mit
+- [[Gartenfeld]] · [[Amara Traoré]] · [[Lachlan McLaren]] · [[Peter Silie]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

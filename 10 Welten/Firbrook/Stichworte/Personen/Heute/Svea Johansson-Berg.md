@@ -1,0 +1,27 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 36
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Svea Johansson-Berg
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+36 Jahre · Gerätewartin. Seit 2010 dabei, 16 Jahre, mit 20, weil im Betrieb jemand fürs Gerät gesucht wurde, Stufe 1, AL·EX 019 · Oberlöschmeisterin, Truppführerin, Maschinistin, Motorkettensäge, Bootsführerin · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- Groß und kräftig, breites Gesicht mit kräftigen Brauen, kurze schwarz gefärbte Haare mit hellem Ansatz
+- Industriemechanikerin in Teilzeit im Umspannwerk, verheiratet, ein Kind, wohnt in Kirchacker
+- Klebt die Prüfplaketten so gerade, dass Cohen sie nachmisst
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#Gerätewarte]]

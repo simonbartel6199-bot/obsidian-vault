@@ -1,0 +1,27 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 41
+viertel: ["[[Neustadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Calum Morrison
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+41 Jahre · Steinöl-Manufaktur Morrison · Neustadt
+
+## Stichworte
+- in der Ölsiedergasse, Laden vorne, Siederei im Hof; der Einzige, der das Steinöl des Tals noch gewinnt
+- Wird zu jeder Führung, jeder Schulklasse und jedem Fest gefragt und sagt jedes Mal zu
+- Vormittags riecht die ganze Gasse nach seinem Ofen, und wer dort wohnt, riecht es nicht mehr
+
+## Verbunden mit
+- [[Neustadt]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#In den Gassen]]

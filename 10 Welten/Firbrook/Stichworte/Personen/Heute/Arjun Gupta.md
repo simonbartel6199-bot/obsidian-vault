@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 35
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Arjun Gupta
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+35 Jahre · seit 2017, 9 Jahre, AL·EX 015, Löschmeister, Truppführer, Gefahrstoffe, Fachberater Chemie und Gefahrstoffe · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- schlank, schmales Gesicht, kurzer schwarzer Bart, Seitenscheitel; Apotheker in der Unterstadt, klärt nach jedem Gefahrguteinsatz, was wirklich giftig war
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#3 · Hauptwache · Erweiterter Kern]]

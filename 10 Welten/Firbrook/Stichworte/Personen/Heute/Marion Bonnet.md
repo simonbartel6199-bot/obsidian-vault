@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 27
+viertel: ["[[Kirchacker]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Marion Bonnet
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+27 Jahre · Grafikerin · Kirchacker
+
+## Stichworte
+- arbeitet von zu Hause aus für eine Agentur draußen und zeichnet in ihrer freien Zeit die Fachwerkhäuser des Viertels, eins nach dem anderen
+
+## Verbunden mit
+- [[Kirchacker]] · [[Andréanne Pelletier]] · [[Ilka Vaughan]] · [[Marga Albrecht]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]

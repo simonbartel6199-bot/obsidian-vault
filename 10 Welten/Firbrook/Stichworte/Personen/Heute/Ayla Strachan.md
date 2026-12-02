@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 45
+viertel: ["[[Fischerwiek]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Ayla Strachan
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+45 Jahre · Kiosk Strachan · Fischerwiek
+
+## Stichworte
+- steht an der Haltestelle Schulzentrum und kennt jeden Schüler beim Vornamen
+- Schreibt nichts an, „außer im Notfall“, und der Notfall ist an jedem Freitag vor den Ferien
+
+## Verbunden mit
+- [[Fischerwiek]] · [[Ilona Hammond]] · [[Laurent Barbier]] · [[Ole Andersen]] · [[Wilma Henderson]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]

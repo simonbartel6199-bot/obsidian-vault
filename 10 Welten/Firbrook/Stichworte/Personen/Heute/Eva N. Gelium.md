@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 38
+viertel: ["[[Klosterbrunn]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Eva N. Gelium
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+38 Jahre · Dozentin für Neues Testament an der Isla-Hochschule · Klosterbrunn
+
+## Stichworte
+- hat den Witz über ihren Namen schon in der ersten Vorlesung jedes Semesters selbst gemacht und erklärt dann, dass er ihr den Beruf nicht ausgesucht habe, nur leichter gemacht
+- Ihre Sprechstunde hält sie im Klostercafé
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Ilmar Kirkby]] · [[Rosemary Lennox]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]

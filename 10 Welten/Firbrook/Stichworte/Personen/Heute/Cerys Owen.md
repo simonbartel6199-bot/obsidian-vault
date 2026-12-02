@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 34
+viertel: ["[[Neustadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Cerys Owen
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+34 Jahre · Café am Steg · Neustadt
+
+## Stichworte
+- in einem Speicherhaus mit Blick auf den gedeckten Steg
+- Backt die Kuchen selbst und stellt im Sommer Tische auf die Kalksteinplatten am Wasser; sonntags ist kein Platz frei, und die Enten wissen das auch
+
+## Verbunden mit
+- [[Neustadt]] · [[Doris Sherwood]] · [[Gilbert Bouchard]] · [[Kate Holden]] · [[Nora Hesse]] · [[Till Sutcliffe]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Am Speicherufer]]

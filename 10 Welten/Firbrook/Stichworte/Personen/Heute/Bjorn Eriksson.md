@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 51
+viertel: ["[[Unterstadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Bjorn Eriksson
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+51 Jahre · Eismeister der Arena · Unterstadt
+
+## Stichworte
+- macht das Eis für Eishockey und Schlittschuhlaufen, fährt die Eismaschine in den Pausen und weiß an jedem Tag, wie warm es draußen ist, ohne hinauszusehen
+- Die Zuschauer klatschen, wenn er nach dem zweiten Drittel vom Eis fährt
+
+## Verbunden mit
+- [[Unterstadt]] · [[Marit Leclerc]] · [[Rory Kavanagh]] · [[Tiago Ferreira]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Arena und Arenapark]]

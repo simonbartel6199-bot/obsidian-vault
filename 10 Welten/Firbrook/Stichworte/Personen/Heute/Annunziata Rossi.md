@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 74
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Annunziata Rossi
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+74 Jahre · Schwiegermutter von Giulia Rossi, Löschmeisterin a. D · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- zierlich, schwarze Strickjacke, silbernes Haar zum Dutt; führte vor Giulia die Kasse und prüft sie bis heute nach
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#7 · Ehrenabteilung]]

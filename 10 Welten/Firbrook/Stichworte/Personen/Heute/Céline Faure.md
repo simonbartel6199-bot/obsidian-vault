@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 47
+viertel: ["[[Neelville]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Céline Faure
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+47 Jahre · Gemeindesekretärin im Rathaus · Neelville
+
+## Stichworte
+- führt die Akten der Ortsgemeinde und die Sprechstunde der Stadt, und weiß, welcher Hof welches Stück Wiese seit wann hat
+- Gießt im Sommer die Geranien an allen Fenstern des Rathauses selbst
+
+## Verbunden mit
+- [[Neelville]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Anger]]

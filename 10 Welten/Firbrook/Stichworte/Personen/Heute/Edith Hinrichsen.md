@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 79
+viertel: ["[[Fischerwiek]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Edith Hinrichsen
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+79 Jahre · Bewohnerin · Fischerwiek
+
+## Stichworte
+- wohnt im Haus, das Solveig Sveinsson 1931 für ihre Eltern baute, und hat als Kind Edda Sveinsson beim Zeichnen der Pläne zugesehen
+- Lässt ihr Haus alle zehn Jahre neu streichen, immer im selben Pfefferminzgrün, und bringt die Farbprobe selbst zum Maler
+
+## Verbunden mit
+- [[Fischerwiek]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

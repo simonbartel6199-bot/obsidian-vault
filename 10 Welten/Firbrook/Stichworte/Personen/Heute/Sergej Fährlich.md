@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 39
+viertel: ["[[Kirchacker]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Sergej Fährlich
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+39 Jahre · Zimmermann · Kirchacker
+
+## Stichworte
+- pflegt die Holzhäuser des Viertels, deckt Grasdächer und fällt Bäume in den Wäldchen
+- Den Witz über seinen Namen nimmt er gelassen, aber vor seiner Kettensäge halten alle Abstand
+
+## Verbunden mit
+- [[Kirchacker]] · [[Nils Feddersen]] · [[Riccardo Conti]] · [[Tanja Arndt]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

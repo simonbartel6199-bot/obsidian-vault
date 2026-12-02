@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 44
+viertel: ["[[Candlewick]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Sinéad Kearney
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+44 Jahre · Pflegerin im Krankenhaus · Candlewick
+
+## Stichworte
+- fährt mit dem ersten Passbus zur Frühschicht hinunter und mit dem letzten zurück
+- Wird im Winter manchmal im Krankenhaus eingeschneit und schläft dann im Bereitschaftszimmer
+
+## Verbunden mit
+- [[Candlewick]] · [[Fia Rees]] · [[Lachlan Weir]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Hang]]

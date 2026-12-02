@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 55
+viertel: ["[[Fischerwiek]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Petersson Findus
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+55 Jahre · Ehrenamtlicher im Tierheim · Fischerwiek
+
+## Stichworte
+- geht jeden Morgen mit den Hunden den Ulfsring entlang und hat einen roten Kater, der ihm überallhin folgt
+- Hat den Witz über seinen Namen nie erklärt bekommen und versteht nicht, warum die Kinder lachen
+
+## Verbunden mit
+- [[Fischerwiek]] · [[Hayley Brooks]] · [[Liva Tadsen]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Am Stadtrand]]

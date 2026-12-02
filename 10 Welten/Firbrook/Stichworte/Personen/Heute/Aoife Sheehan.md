@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 39
+viertel: ["[[Unterstadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Aoife Sheehan
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+39 Jahre · Tierärztin für Großvieh · Unterstadt
+
+## Stichworte
+- fährt mit einem alten Geländewagen von Hof zu Hof, zieht Kälber und impft Schafe, und in jedem Stall gibt es für sie einen Kaffee
+- Hat Orla Brunel versprochen, sie in den Ferien mitzunehmen
+
+## Verbunden mit
+- [[Unterstadt]] · [[Claire Grube]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

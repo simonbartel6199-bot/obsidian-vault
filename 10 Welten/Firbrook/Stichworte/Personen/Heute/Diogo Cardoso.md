@@ -1,0 +1,28 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 33
+viertel: []
+organisation: ["[[Rettungsdienst der Stadt]]"]
+quelle: ["Organisationsband_Rettungsdienst"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Diogo Cardoso
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+33 Jahre · Rettungssanitäter · Rettungsdienst der Stadt
+
+## Stichworte
+- Mittelgroß, rotbraunes Haar, Sommersprossen
+- Kam über einen Freiwilligendienst bei den Maltesern zum Rettungsdienst
+- Ledig, wohnt in Gartenfeld
+- Will im kommenden Jahr die Ausbildung zum Notfallsanitäter beginnen
+
+## Verbunden mit
+- [[Rettungsdienst der Stadt]]
+
+## Fundstellen
+- [[Organisationsband_Rettungsdienst#Profile]]

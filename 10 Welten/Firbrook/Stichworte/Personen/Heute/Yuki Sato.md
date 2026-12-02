@@ -1,0 +1,27 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 26
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Yuki Sato
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+26 Jahre · . Seit 2019 dabei, 7 Jahre, mit 19 nach dem Umzug für die Ausbildung, AL·EX 019 · Hauptfeuerwehrfrau, Truppführerin, Motorkettensäge · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- Mittelgroß und sportlich, ovales Gesicht mit runder Brille, schwarzes Haar zum kurzen Bob
+- Physiotherapeutin mit eigener Praxis im Viertel, lebt mit ihrer Partnerin im Viertel
+- Macht vor jeder Übung ein Aufwärmprogramm, an dem inzwischen sogar die Wachleitung teilnimmt
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#Harter Kern]]

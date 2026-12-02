@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 19
+viertel: ["[[Kirchacker]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Lucas Simard
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+19 Jahre · Ordner · Kirchacker
+
+## Stichworte
+- steht an Spieltagen am Tor zur Festwiese und will später zur Polizei
+- Spielt selbst in der zweiten Mannschaft
+
+## Verbunden mit
+- [[Kirchacker]] · [[Alan Crawford]] · [[Dale Gallant]] · [[Jake Ellison]] · [[Maja Thomson]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]

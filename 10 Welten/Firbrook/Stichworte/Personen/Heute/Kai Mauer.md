@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 44
+viertel: ["[[Klosterbrunn]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Kai Mauer
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+44 Jahre · Trockenmauerbauer · Klosterbrunn
+
+## Stichworte
+- setzt und flickt die Trockenmauern vor den Cottages, Stein auf Stein ohne Mörtel, wie vor zweihundert Jahren; den Witz über seinen Namen hat er sich nicht ausgesucht, aber er passt so gut, dass er ihn auf seinen Lieferwagen geschrieben hat
+- Arbeitet oft mit Toby Haworth zusammen
+
+## Verbunden mit
+- [[Klosterbrunn]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Cottages]]

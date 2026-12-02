@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 50
+viertel: ["[[Unterstadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Nerys Bowen
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+50 Jahre · Organistin · Unterstadt
+
+## Stichworte
+- spielt die alte Orgel der Kirche, die bei Kälte einen Ton tiefer klingt, und übt dienstags abends bei offener Tür, sodass der Dónalsplatz zuhört
+- Leitet den Kirchenchor, in dem halb die Unterstadt singt
+
+## Verbunden mit
+- [[Unterstadt]] · [[Chris Tus]] · [[Fergal Daly]] · [[Pfarrer Ciarán Lebrun]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]

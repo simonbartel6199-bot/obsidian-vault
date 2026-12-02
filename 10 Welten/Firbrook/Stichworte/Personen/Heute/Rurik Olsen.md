@@ -1,0 +1,29 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 17
+viertel: ["[[Glenhaven]]", "[[Fischerwiek]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer", "Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Rurik Olsen
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+17 Jahre · Schüler am MacCorquodale-Gymnasium · Schüler am Gymnasium · Glenhaven, Fischerwiek
+
+## Stichworte
+- fährt jeden Morgen mit der Linie 2 in die Fischerwiek und spielt Gitarre in der Band im Jugendzentrum (Buch der Menschen Firbrook, Fischerwiek)
+- Übt abends im Schuppen hinter dem Haus, und die halbe Hintergasse hört mit
+- kommt jeden Morgen mit der Linie 2 aus Glenhaven und spielt Gitarre in der Band, die im Proberaum des Jugendzentrums übt
+- Hat noch nie einen Auftritt gehabt, aber schon drei Bandnamen
+
+## Verbunden mit
+- [[Glenhaven]] · [[Fischerwiek]] · [[Ebba Sander]] · [[Fenna Mitchell]] · [[Findlay Gibson]] · [[Gabrielle Pittman]] · [[Trevor Noseworthy]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Hintergassen]]
+- [[Buch_der_Menschen_Firbrook#Schulzentrum]]

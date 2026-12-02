@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 48
+viertel: ["[[Fischerwiek]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Leanne McArthur
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+48 Jahre · Pflegerin im Krankenhaus über dem Kanal · Fischerwiek
+
+## Stichworte
+- fährt zu jedem Nachtdienst mit dem Rad über die Brücke am Aubry-Ring und kommt morgens heim, wenn die Schüler kommen
+- Schläft am Vormittag in der Glasveranda, weil es dort am stillsten ist, und die ganze Straße weiß das
+
+## Verbunden mit
+- [[Fischerwiek]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 63
+viertel: ["[[Klosterbrunn]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Terence Pickering
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+63 Jahre · Kapellmeister des Kurorchesters · Klosterbrunn
+
+## Stichworte
+- dirigiert jeden Sommersonntag im Musikpavillon und im Advent beim Ball im Kurhotel
+- Spielt seit vierzig Jahren dieselben Walzer und behauptet, sie würden jedes Jahr schneller
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Gary Langley]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Kurviertel]]

@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 78
+viertel: ["[[Neelville]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Arvid Holm
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+78 Jahre · Bewohner am Anger · Neelville
+
+## Stichworte
+- sitzt an jedem warmen Tag auf der Bank unter den Linden und erzählt, wie das Vorland 1253 Schwarz trug, als wäre er dabei gewesen
+- Seine Familie stammt von den Nordmännern an den Hängen, und er sagt es jedem, der einen nordischen Namen hat
+
+## Verbunden mit
+- [[Neelville]] · [[Amaury Fitz-Néel]] · [[Nadège Roussel]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Anger]]

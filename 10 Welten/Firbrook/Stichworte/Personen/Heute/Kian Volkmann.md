@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 7
+viertel: ["[[Unterstadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Kian Volkmann
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+7 Jahre · Schüler an der Grundschule Unterstadt · Unterstadt
+
+## Stichworte
+- Sohn von Benno Volkmann; sitzt nachmittags in der Werkstatt seines Vaters und stanzt Löcher in Lederreste
+- Fährt im Winter am liebsten auf den Wiesen am Burghügel Schlitten
+
+## Verbunden mit
+- [[Unterstadt]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]

@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 19
+viertel: ["[[Fischerwiek]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Rasmus Bell
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+19 Jahre · Auszubildender bei Blanchard · Fischerwiek
+
+## Stichworte
+- fährt die Kränze mit dem Lastenrad durch die Bunte Reihe und will später eine eigene Baumschule im Tal
+- Hat in den Gewächshäusern eine Ecke mit Bergahornen aus Samen vom Wiekenahorn
+
+## Verbunden mit
+- [[Fischerwiek]] · [[Jule Ehlers]] · [[Theresa Blanchard]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Am Stadtrand]]

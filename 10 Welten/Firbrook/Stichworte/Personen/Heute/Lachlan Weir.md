@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 17
+viertel: ["[[Candlewick]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Lachlan Weir
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+17 Jahre · Schüler am MacCorquodale-Gymnasium · Candlewick
+
+## Stichworte
+- fährt jeden Morgen mit dem Passbus hinunter und kommt als Letzter wieder hinauf
+- Hilft im Sommer im Schaubergwerk und kann die Führung schon auswendig
+
+## Verbunden mit
+- [[Candlewick]] · [[Fia Rees]] · [[Sinéad Kearney]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Hang]]

@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 54
+viertel: ["[[Unterstadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Werner G. Fahr
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+54 Jahre · Bezirksbeamter der Polizeiinspektion · Unterstadt
+
+## Stichworte
+- ist der Polizist, den die Unterstadt kennt: geht zu Fuß durch die Gassen, sitzt mittwochs im Wirtshaus und regelt an Spieltagen den Verkehr an der MacIlwraithstraße
+- Den Witz über seinen Namen hat er auf eine Tasse drucken lassen
+
+## Verbunden mit
+- [[Unterstadt]] · [[Ailsa Kowalczyk]] · [[Stéphane Morel]] · [[Uta Brandt]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

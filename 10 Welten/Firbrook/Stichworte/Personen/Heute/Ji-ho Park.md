@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 30
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Ji-ho Park
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+30 Jahre · seit 2021, 5 Jahre, AL·EX 015, Oberfeuerwehrmann, Truppmann 2 · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- schlank, rundes Gesicht, schwarze Haare mit Mittelscheitel; Zahnarzt, kam mit 25 und blieb wegen der Kameradschaft
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#3 · Hauptwache · Erweiterter Kern]]

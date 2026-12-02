@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 77
+viertel: ["[[Klosterbrunn]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Mildred Redfern
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+77 Jahre · Bewohnerin · Klosterbrunn
+
+## Stichworte
+- wohnt seit fünfzig Jahren im selben Cottage mit Glyzinie über der Tür und vermietet das Dachzimmer an Studierende, „damit oben jemand lacht“
+- Kennt jede Rosensorte der Straße und schneidet im März die Hecken der Nachbarn mit, ob sie wollen oder nicht
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Calla Hepworth]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Cottages]]

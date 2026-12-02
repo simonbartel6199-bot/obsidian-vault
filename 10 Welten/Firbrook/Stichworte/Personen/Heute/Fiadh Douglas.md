@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 11
+viertel: ["[[Kirchacker]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Fiadh Douglas
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+11 Jahre · Schülerin · Kirchacker
+
+## Stichworte
+- Tochter von Eryn Douglas; hilft nach der Schule bei Delyth Robertson mit den Ziegen und hat jeder einen Namen gegeben
+
+## Verbunden mit
+- [[Kirchacker]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

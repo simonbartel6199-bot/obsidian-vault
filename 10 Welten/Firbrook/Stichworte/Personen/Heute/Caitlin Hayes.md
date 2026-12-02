@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 28
+viertel: ["[[Fischerwiek]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Caitlin Hayes
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+28 Jahre · Lehrerin an der Grundschule Fischerwiek · Fischerwiek
+
+## Stichworte
+- hat die erste Klasse und führt im Dezember mit Nele Vasseur das Luciafest; sie stellt die Lichterkronen, Vasseur die Gewänder
+- Fährt jeden Morgen mit der Linie 2 aus der Neustadt und kommt immer mit einer Zimtschnecke von Andersen an
+
+## Verbunden mit
+- [[Fischerwiek]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Schulzentrum]]

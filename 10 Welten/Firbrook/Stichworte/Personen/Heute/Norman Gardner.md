@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 74
+viertel: ["[[Neustadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Norman Gardner
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+74 Jahre · Kiosk am Untertor · Neustadt
+
+## Stichworte
+- Zeitungen, Tabak und Fahrkarten, seit 1979 im selben Häuschen am Tor
+- Ist der Erste, der morgens aufmacht, auch sonntags, und weiß, welche Straßenbahn Verspätung hat, bevor die Anzeige es weiß
+
+## Verbunden mit
+- [[Neustadt]] · [[Brenda Lister]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]

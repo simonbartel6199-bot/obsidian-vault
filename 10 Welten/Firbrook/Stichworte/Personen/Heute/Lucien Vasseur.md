@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 30
+viertel: ["[[Unterstadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Lucien Vasseur
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+30 Jahre · Hausmeister der Arena · Unterstadt
+
+## Stichworte
+- wohnt mit seiner Frau in einer Mietwohnung an der Ategnatastraße und ist an Spieltagen der Erste in der Arena und der Letzte, der geht
+- Kennt jeden Gang unter der Schüssel und hat mit Bjorn Eriksson den kürzesten Weg zur Eismaschine gefunden
+
+## Verbunden mit
+- [[Unterstadt]] · [[Jannis Lund]] · [[Shona Pugh]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

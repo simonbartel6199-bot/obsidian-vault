@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 31
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Malik Khalil-Becker
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+31 Jahre · seit 2021, 5 Jahre, AL·EX 019, Oberfeuerwehrmann, Truppmann 2, Motorkettensäge · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- kräftig, breites Gesicht, kurze schwarze Locken; Physiklehrer am Schulzentrum, erklärt Rauchgasdurchzündungen mit Kaffeetassen
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#3 · Hauptwache · Erweiterter Kern]]

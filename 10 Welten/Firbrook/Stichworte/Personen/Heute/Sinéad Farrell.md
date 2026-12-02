@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 43
+viertel: ["[[Kirchacker]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Sinéad Farrell
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+43 Jahre · Blumenladen am Kirchhof · Kirchacker
+
+## Stichworte
+- bindet Kränze und Gestecke und verkauft an Allerseelen die Lichter für die Pestgräber
+- Stellt jedes Jahr das erste Licht selbst an das Grab des Feldpfarrers Eanna
+
+## Verbunden mit
+- [[Kirchacker]] · [[Laurie Atkinson]] · [[Nick Olaus]] · [[Rhian Llewellyn]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]

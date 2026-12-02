@@ -1,0 +1,27 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 45
+viertel: ["[[Unterstadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Conor MacQuarrie
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+45 Jahre · Kastellan der Burg · Unterstadt
+
+## Stichworte
+- trägt die Schlüssel zu allen sechs Wohntürmen und kennt jeden Riss im Mauerwerk
+- Urenkel des Kastellans Gordon MacQuarrie, der 1927 das Museum einrichtete; wohnt mit seiner Frau Aisling, Lehrerin an der Grundschule Unterstadt, und den Kindern Orla und Senan in Wohnturm 3 (Bauwerksbuch Burg 3.12)
+- Lässt die Zugbrücke jeden Morgen einmal hoch und wieder herunter, „damit sie nicht vergisst, wie es geht“
+
+## Verbunden mit
+- [[Unterstadt]] · [[Bela Gerung]] · [[Freya Sinclair]] · [[Iona Palmer]] · [[Torin Ashby]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

@@ -1,0 +1,27 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 37
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Noa Petrović
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+37 Jahre · Zugführerin. Seit 2005 dabei, 21 Jahre, AL·EX 019 · Oberbrandmeisterin, Zugführerin, Motorkettensäge · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- Groß, breite Schultern vom Rudern, kurze dunkle Haare
+- Verwaltungsangestellte im Schulzentrum in der Fischerwiek, ledig, wohnt in der Fischerwiek
+- Leitet die Grundausbildung und hat für jede Lehrgangsgruppe eine eigene Playlist, die beim Schlauchrollen läuft
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#Zugführerinnen und Zugführer · C-Dienst im Wochenwechsel]]

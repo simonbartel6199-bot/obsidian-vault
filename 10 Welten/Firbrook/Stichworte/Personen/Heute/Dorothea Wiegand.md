@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 62
+viertel: ["[[Unterstadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Dorothea Wiegand
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+62 Jahre · Bäuerin · Unterstadt
+
+## Stichworte
+- Mutter von Lorenz Wiegand; hat den Hof an ihn übergeben und macht seitdem, was sie will: Marmelade aus der Streuobstwiese, den Garten und sonntags Kuchen für die ganze Familie
+- Kam um 1985 aus dem Osten der Stadt und heiratete ein
+
+## Verbunden mit
+- [[Unterstadt]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

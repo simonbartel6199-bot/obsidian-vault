@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 33
+viertel: ["[[Neelville]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Matthieu Leroux
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+33 Jahre · Ingenieur bei den Stadtwerken · Neelville
+
+## Stichworte
+- fährt jeden Morgen mit der RB in die Stadt und kümmert sich um das Stromnetz bis hinaus ins Vorland
+- Hat die Ladesäulen an der Tankstelle von Ben Zin geplant
+
+## Verbunden mit
+- [[Neelville]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Gassen]]

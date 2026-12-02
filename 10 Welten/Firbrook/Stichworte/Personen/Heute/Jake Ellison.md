@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 28
+viertel: ["[[Kirchacker]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Jake Ellison
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+28 Jahre · Fanladen · Kirchacker
+
+## Stichworte
+- verkauft Trikots, Schals und Karten und organisiert die Auswärtsfahrten
+- Hat an Spieltagen die meisten Freunde in der Stadt
+
+## Verbunden mit
+- [[Kirchacker]] · [[Alan Crawford]] · [[Dale Gallant]] · [[Lucas Simard]] · [[Maja Thomson]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]

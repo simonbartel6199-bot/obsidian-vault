@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 61
+viertel: ["[[Neustadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Brenda Lister
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+61 Jahre · Postamt · Neustadt
+
+## Stichworte
+- steht seit dreißig Jahren am Schalter an der Salzstraße
+- Kennt jede Adresse in den Gassen und auch die, die es nicht gibt; Pakete für Leute, die nicht da sind, legt sie bei Gardner ab, was offiziell niemand weiß
+
+## Verbunden mit
+- [[Neustadt]] · [[Norman Gardner]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]

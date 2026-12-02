@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 45
+viertel: ["[[Neelville]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Nadège Roussel
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+45 Jahre · Führerin an der Burgruine · Neelville
+
+## Stichworte
+- führt im Sommer die Gäste vom Dampfzug zu *Caisteal Nèill* hinauf und erzählt dabei die Geschichte des Hauses Néel, mit allen Niederlagen
+- Hat das Burgfest vor zehn Jahren mit Amaury Fitz-Néel wieder ins Leben gerufen
+
+## Verbunden mit
+- [[Neelville]] · [[Amaury Fitz-Néel]] · [[Arvid Holm]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Anger]]

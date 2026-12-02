@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 41
+viertel: ["[[Kirchacker]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Nils Feddersen
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+41 Jahre · Fahrradwerkstatt am Bjarnasonweg · Kirchacker
+
+## Stichworte
+- repariert Räder und baut im Winter Spikes auf; die Werkstatt ist ein rotes Holzhaus mit offenem Tor
+- Seine Familie kam vom Hang über dem Vorland
+
+## Verbunden mit
+- [[Kirchacker]] · [[Riccardo Conti]] · [[Sergej Fährlich]] · [[Tanja Arndt]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

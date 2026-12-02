@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 85
+viertel: ["[[Neustadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Käthe MacDonald
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+85 Jahre · Bewohnerin · Neustadt
+
+## Stichworte
+- sitzt an jedem warmen Nachmittag auf der Bank unter den Linden am Litumaraplatz
+- Kennt jede Geschichte über jedes Haus der Gasse und erzählt sie jedem, der sich dazusetzt, die guten zweimal; in der längsten Nacht schaut sie vom Platz das Sonnenfeuer an, seit achtzig Jahren
+
+## Verbunden mit
+- [[Neustadt]] · [[Cian Keane]] · [[Gerd Nehr]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#In den Gassen]]

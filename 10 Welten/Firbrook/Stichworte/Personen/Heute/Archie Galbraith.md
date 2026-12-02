@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 82
+viertel: ["[[Candlewick]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Archie Galbraith
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+82 Jahre · Helfer von damals · Candlewick
+
+## Stichworte
+- hat mit Ruth MacEachern den Stollen freigeräumt, als er schon über vierzig war und nichts von Bergbau verstand
+- Kennt den Stollen heute besser als jeder, der je Silber darin geschlagen hat, und erzählt bei Führungen, wo er sich damals den Kopf gestoßen hat
+
+## Verbunden mit
+- [[Candlewick]] · [[Ewan Kincaid]] · [[Ruth MacEachern]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Bergwerk]]

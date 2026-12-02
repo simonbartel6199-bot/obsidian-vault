@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 32
+viertel: ["[[Klosterbrunn]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Saga Rushworth
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+32 Jahre · Hebamme · Klosterbrunn
+
+## Stichworte
+- hat in fünf Jahren rund fünfhundert Kinder des Tals auf die Welt geholt und schreibt jedem einen Zettel mit Datum, Uhrzeit und Wetter
+- Wohnt zur Miete über der Apotheke und hört nachts das Telefon schon im Schlaf
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Bethany Crowther]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

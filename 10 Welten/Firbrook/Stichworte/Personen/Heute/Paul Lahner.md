@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 42
+viertel: ["[[Glenhaven]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Paul Lahner
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+42 Jahre · Hausbrauerei hinter der Lodge von Iain Doucet · Glenhaven
+
+## Stichworte
+- braut in der alten Scheune hinter dem Gasthaus ein dunkles Passbier und im Advent einen Bock mit Tannenspitzen, ausgeschenkt in allen drei Lodges und im Café
+- An Rennwochenenden ist das Fass am Samstagabend leer, und er sagt, so sei es geplant
+
+## Verbunden mit
+- [[Glenhaven]] · [[Gilles Arsenault]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Hauptstraße]]

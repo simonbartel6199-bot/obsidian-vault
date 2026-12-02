@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 53
+viertel: []
+organisation: ["[[Stadtverwaltung Firbrook]]"]
+quelle: ["Organisationsband_Stadtverwaltung"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Hélène Dupuis
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+53 Jahre · 40 Schule, Kultur und Sport · Stadtverwaltung Firbrook
+
+## Stichworte
+- kämpft um jede Turnhalle und jede Bühne; sitzt in mehr Vereinen, als sie zählen kann
+
+## Verbunden mit
+- [[Stadtverwaltung Firbrook]]
+
+## Fundstellen
+- [[Organisationsband_Stadtverwaltung#6 · Personal]]

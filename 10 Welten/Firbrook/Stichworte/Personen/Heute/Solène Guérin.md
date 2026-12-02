@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 33
+viertel: ["[[Unterstadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Solène Guérin
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+33 Jahre · Käserin · Unterstadt
+
+## Stichworte
+- arbeitet bei Lorenz Wiegand in der Käserei, wendet die Laibe im Keller und hat den Bergkäse mit Kräutern von der Streuobstwiese erfunden, der beim Käsepreis auf dem Herbstmarkt schon zweimal gewonnen hat
+- Wohnt in einem Zimmer über dem Hofladen
+
+## Verbunden mit
+- [[Unterstadt]] · [[Fiete Ahlers]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

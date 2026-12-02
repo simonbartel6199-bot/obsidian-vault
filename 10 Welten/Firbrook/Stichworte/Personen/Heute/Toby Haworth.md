@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 33
+viertel: ["[[Klosterbrunn]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Toby Haworth
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+33 Jahre · Steinmetz Haworth · Klosterbrunn
+
+## Stichworte
+- Ururenkel von Cuthbert Haworth, der 1872 die Friedhofskapelle baute; haut Grabsteine aus dem Kalkstein des Tals und bessert an den Cottages Fenstergewände und Knäufe aus
+- Arbeitet oft mit Kai Mauer und hat dessen Firmenschild in Stein gehauen
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Felicity Bentley]] · [[Georgina Denton]] · [[Neil Radcliffe]] · [[Reuben Barker]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

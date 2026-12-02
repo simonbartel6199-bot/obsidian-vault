@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 39
+viertel: ["[[Gartenfeld]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Marga Rine
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+39 Jahre · Feinkost am Kai · Gartenfeld
+
+## Stichworte
+- verkauft Butter vom MacPherson-Hof, Öle, Käse und Eingelegtes in einem Laden im Souterrain
+- Hat auf das Schild über der Tür groß „Nur echte Butter“ geschrieben und erklärt jedem, der lacht, dass das eine Haltung sei
+
+## Verbunden mit
+- [[Gartenfeld]] · [[Ainsley Rees]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Im Kanalviertel]]

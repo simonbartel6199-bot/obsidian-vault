@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 21
+viertel: ["[[Klosterbrunn]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Wren Halliwell
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+21 Jahre · Studentin der Kirchenmusik · Klosterbrunn
+
+## Stichworte
+- übt nachts an der Orgel im Musiksaal und sonntags auf dem Lettner, wenn der Organist sie lässt
+- Spielt am Ende der Komplet manchmal einen Takt aus einem Weihnachtslied, und die Mönche tun so, als hätten sie es nicht gehört
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Bruder Lionel]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]

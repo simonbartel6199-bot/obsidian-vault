@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 8
+viertel: ["[[Gartenfeld]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Mila Kowalski
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+8 Jahre · Schülerin · Gartenfeld
+
+## Stichworte
+- geht in die Klasse von Saoirse Duffy und wohnt in einem der Gärtnerhöfe
+- Holt jeden Sonntag das Brot bei Fontaine und darf dafür das letzte Stück vom Kuchen essen, wenn noch eins da ist
+
+## Verbunden mit
+- [[Gartenfeld]] · [[Clément Fontaine]] · [[Lindsay Gray]] · [[Thilo Beck]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

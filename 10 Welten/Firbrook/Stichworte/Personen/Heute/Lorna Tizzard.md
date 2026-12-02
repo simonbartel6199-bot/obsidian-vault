@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 61
+viertel: ["[[Glenhaven]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Lorna Tizzard
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+61 Jahre · Quilterin · Glenhaven
+
+## Stichworte
+- näht Decken aus den Farben der Holzcottages, Waldgrün, Ochsenblut, Senfgelb und Taubenblau, und verkauft sie im Laden von Ó Donnchadha
+- Für jedes neugeborene Kind im Dorf näht sie eine, umsonst
+
+## Verbunden mit
+- [[Glenhaven]] · [[Christian Steifen]] · [[Glenys MacFie]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Hintergassen]]

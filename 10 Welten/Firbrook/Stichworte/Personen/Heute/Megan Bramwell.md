@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 39
+viertel: ["[[Klosterbrunn]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Megan Bramwell
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+39 Jahre · Stationsleiterin im Bettenhaus · Klosterbrunn
+
+## Stichworte
+- führt die Station, die den Namen der Nuala trägt, und kennt die Geschichte von der Pest so gut, dass sie sie den neuen Schülerinnen jedes Jahr erzählt
+- Wohnt mit ihrer Tochter in einem Cottage gleich hinter dem Krankenhaus
+
+## Verbunden mit
+- [[Klosterbrunn]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

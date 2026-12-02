@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 25
+viertel: ["[[Klosterbrunn]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Alfie Eastwood
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+25 Jahre · Hausmeister der Stadtverwaltung · Klosterbrunn
+
+## Stichworte
+- schließt um halb sieben die Tür unter der Kuppel auf und steigt jeden Montag hinauf zur Laterne, um die Wetterfahne zu ölen, wie es ihm sein Vorgänger beigebracht hat
+- Kennt nach drei Jahren jeden Schlüssel im Haus und die Hälfte der Geschichten dazu
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Georgina Denton]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

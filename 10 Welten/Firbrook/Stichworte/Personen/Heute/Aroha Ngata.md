@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 35
+viertel: []
+organisation: ["[[Firbrook HK]]"]
+quelle: ["Vereinsbuch_Handball"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Aroha Ngata
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+35 Jahre · Athletiktrainerin · Firbrook HK
+
+## Stichworte
+- aus Neuseeland, Sportwissenschaftlerin, früher Siebener-Rugby
+- hat ein festes Programm gegen Knieverletzungen mit Sprung-, Lande- und Kraftübungen vor jedem Training eingeführt; seitdem kein Kreuzbandriss mehr
+
+## Verbunden mit
+- [[Firbrook HK]]
+
+## Fundstellen
+- [[Vereinsbuch_Handball#Kapitel 7 · Die Frauen: Trainerstab]]

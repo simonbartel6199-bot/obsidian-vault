@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 44
+viertel: ["[[Unterstadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Sandrine Collet
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+44 Jahre · Burgschenke · Unterstadt
+
+## Stichworte
+- führt die Schenke in der Vorburg mit rund 120 Plätzen, Hirschgeweihen und Kamin, kocht für die Hochzeiten aus dem Trauzimmer und schenkt in der längsten Nacht beim Sonnenfeuer Würzwein aus
+- Kauft Käse bei Lorenz Wiegand und Lamm bei Morag Hamilton
+
+## Verbunden mit
+- [[Unterstadt]] · [[Mathis Barbier]] · [[Maude Gingras]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

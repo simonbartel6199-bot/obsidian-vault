@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 22
+viertel: ["[[Klosterbrunn]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Calla Hepworth
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+22 Jahre · Studentin der Handschriftenkunde · Klosterbrunn
+
+## Stichworte
+- wohnt im Dachzimmer bei Mildred Redfern und hilft Sabine Metcalfe in der Werkstatt der Hochschule
+- Schreibt die Einkaufszettel ihrer Vermieterin in einer Schrift aus dem dreizehnten Jahrhundert, bis Mildred sie lesen lernt
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Mildred Redfern]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Cottages]]

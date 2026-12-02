@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 20
+viertel: ["[[Kirchacker]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Lina Thiel
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+20 Jahre · Auszubildende in der Pflege · Kirchacker
+
+## Stichworte
+- lernt im Pflegeheim und in der Berufsschule
+- Liest den Bewohnern abends die Zeitung vor, die Rhian Llewellyn hinüberschickt
+
+## Verbunden mit
+- [[Kirchacker]] · [[Hedwig MacKay]] · [[Lukas Wiśniewski]] · [[Pascale Robichaud]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]

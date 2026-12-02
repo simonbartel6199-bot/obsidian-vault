@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 62
+viertel: ["[[Fischerwiek]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Sandra Kraft
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+62 Jahre · Kassiererin im Wiekmarkt · Fischerwiek
+
+## Stichworte
+- sitzt seit 1985 an derselben Kasse und kennt die halbe Stadt am Einkaufswagen
+- Weiß, wer Besuch bekommt, weil der Kaffee teurer wird, und sagt es keinem
+
+## Verbunden mit
+- [[Fischerwiek]] · [[Gesa Thomsen]] · [[Mélanie Coleman]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Am Stadtrand]]

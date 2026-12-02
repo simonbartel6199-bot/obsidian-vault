@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 23
+viertel: ["[[Klosterbrunn]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Ilmar Kirkby
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+23 Jahre · Student der Theologie · Klosterbrunn
+
+## Stichworte
+- wohnt im Wohnheim über dem Hof und arbeitet mittags in der Klosterstube bei Rosemary Lennox, um das Zimmer zu bezahlen
+- Weiß noch nicht, ob er Priester werden will, und fragt das jeden Abend in der Kollegskapelle
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Eva N. Gelium]] · [[Rosemary Lennox]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]

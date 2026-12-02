@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 36
+viertel: ["[[Neustadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Lorenz Brandt
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+36 Jahre · Friseur Brandt · Neustadt
+
+## Stichworte
+- im selben Haus an der Diviciacosstraße seit 1903, er in der vierten Generation
+- Samstags früh am vollsten, montags zu; wer wissen will, was in der Stadt geredet wird, setzt sich zu ihm, und wer will, dass es geredet wird, auch
+
+## Verbunden mit
+- [[Neustadt]] · [[Eugen Allard]] · [[Kurt C. Hose]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]

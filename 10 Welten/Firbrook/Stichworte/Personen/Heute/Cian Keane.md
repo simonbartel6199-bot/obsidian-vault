@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 41
+viertel: ["[[Neustadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Cian Keane
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+41 Jahre · Kneipe Zum Säumer · Neustadt
+
+## Stichworte
+- am Litumaraplatz, klein und dunkel, Holztäfelung
+- Hört mehr, als er erzählt, und schließt erst, wenn der Letzte gegangen ist; die Stammgäste aus den Gassen sitzen schon um sechs auf denselben Plätzen
+
+## Verbunden mit
+- [[Neustadt]] · [[Gerd Nehr]] · [[Käthe MacDonald]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#In den Gassen]]

@@ -1,0 +1,28 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 46
+viertel: []
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+quelle: ["Personenband_Feuerwehr"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Céline Marchand
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+46 Jahre · Zugführerin. Seit 2010 dabei, 16 Jahre, Quereinstieg mit 30, AL·EX 015 · Oberbrandmeisterin, Zugführerin, Motorkettensäge, Fachberaterin Bau und Statik · Freiwillige Feuerwehr der Stadt
+
+## Stichworte
+- Mittelgroß, kurze dunkle Haare, immer dieselbe grüne Fleecejacke
+- Statikerin im Bauamt, getrennt lebend, zwei Kinder, wohnt in der Unterstadt
+- Kam erst mit dreißig und war nach sechs Jahren Gruppenführerin
+- Klopft bei jeder Wand, an der sie vorbeigeht, einmal mit dem Knöchel dagegen
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Personenband_Feuerwehr#Zugführerinnen und Zugführer · C-Dienst im Wochenwechsel]]

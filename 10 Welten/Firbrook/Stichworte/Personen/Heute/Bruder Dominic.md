@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 48
+viertel: ["[[Klosterbrunn]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Bruder Dominic
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+48 Jahre · Braumeister · Klosterbrunn
+
+## Stichworte
+- braut im Brauhaus an der Südmauer Quellbock und Fionnáns Halbgefrorenes und führt samstags die Gäste durch den Sudraum
+- Kam als junger Brauer aus dem Westen ins Tal, um das Bier zu lernen, und blieb, um Mönch zu werden
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Bruder Gregory]] · [[Bruder Jonte]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]
