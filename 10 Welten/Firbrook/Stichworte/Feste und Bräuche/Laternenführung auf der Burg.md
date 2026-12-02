@@ -1,0 +1,37 @@
+---
+typ: veranstaltung
+welt: "[[Firbrook]]"
+aliases: []
+wann: "im Advent abends"
+quelle: ["Terminregister"]
+tags: [firbrook, stichwort, veranstaltung, entwurf]
+---
+# Laternenführung auf der Burg
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Laternenführung mit Fackeln, Ende mit Glühwein
+
+## Stichworte
+- Rahmen: im Advent abends
+- Ort: Burg
+- Ausrichter: Stiftung der Burgherren
+- Abends führt eine Laternenführung mit Fackeln durch Zwinger und Kernburg und endet mit Glühwein auf der Terrasse der Schenke.
+- Laternenführung: abends mit Fackeln durch Zwinger und Kernburg, Ende mit Glühwein auf der Terrasse der Schenke.
+- Im Advent leuchtet die Unterstadt dann von oben: Die Burg ist bis in die Nacht offen, mit Laternenführungen und Fackeln, und die Laternen am Burgweg brennen jeden Abend.
+
+## Verbunden mit
+- [[Burg (Unterstadt)]] · [[Bela Gerung]]
+
+## Fundstellen
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]
+- [[Bauwerksbuch_Burg]]
+  - [[Bauwerksbuch_Burg#3.22 · Der Besucherweg]]
+  - [[Bauwerksbuch_Burg#4.2 · Träger, Öffnungszeiten und Eintritt]]
+  - [[Bauwerksbuch_Burg#4.5 · Die Burg im Advent]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
+- [[Viertelband_Nord]]
+  - [[Viertelband_Nord#Im Advent]]

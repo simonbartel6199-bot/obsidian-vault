@@ -1,0 +1,36 @@
+---
+typ: vereinsbrauch
+welt: "[[Firbrook]]"
+aliases: ["Lantern Express"]
+wann: "zweimal je Saison, ein Heim- und ein Auswärtsspiel"
+quelle: ["Terminregister"]
+tags: [firbrook, stichwort, vereinsbrauch, entwurf]
+---
+# Derby der Pässe
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Derby der Pässe gegen die Kilbrannan Rovers; zum Auswärtsspiel der Sonderzug „Lantern Express“
+
+## Stichworte
+- Rahmen: zweimal je Saison, ein Heim- und ein Auswärtsspiel
+- Ort: Stadion; Kilbrannan
+- Ausrichter: Firbrook Athletic 1900, Fanabteilung
+- Derby-Rivale von Firbrook: Kilbrannan Rovers (Nachbar in den Bergen, Rot gegen Grün), „Derby der Pässe“
+- Name: „Derby der Pässe“, nach den Bergpässen zwischen den beiden Städten; in Kilbrannan sagt man nur „das Spiel“.
+- Rituale: Zum Auswärtsspiel fährt die Ostkurve mit einem Sonderzug über die Bergstrecke, den „Lantern Express“.
+- Auch die Frauen der Kilbrannan Rovers spielen in der WFC; das Derby der Pässe gibt es so auch bei den Frauen, die Heimspiele im Stadion.
+
+## Verbunden mit
+- [[Firbrook Athletic 1900]] · [[Kilbrannan Rovers]]
+
+## Fundstellen
+- [[Terminregister]]
+  - [[Terminregister#An Spieltagen und Veranstaltungstagen]]
+- [[Ligenband]]
+  - [[Ligenband#Kapitel 1 · National Football League (NFL) – Fußball]]
+- [[Vereinsbuch_Fussball]]
+  - [[Vereinsbuch_Fussball#Das Derby gegen Kilbrannan]]
+  - [[Vereinsbuch_Fussball#Rekorde]]
+  - [[Vereinsbuch_Fussball#Derby]]

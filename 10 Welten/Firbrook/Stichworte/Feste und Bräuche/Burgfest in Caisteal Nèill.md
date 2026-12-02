@@ -1,0 +1,30 @@
+---
+typ: fest
+welt: "[[Firbrook]]"
+aliases: ["Burgfest"]
+quelle: ["Terminregister"]
+tags: [firbrook, stichwort, fest, entwurf]
+---
+# Burgfest in Caisteal Nèill
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Burgfest mit Markt und Ritterspielen *(Termin offen)*
+
+## Stichworte
+- Ort: Burghof der Ruine *Caisteal Nèill*, Neelville
+- Ausrichter: Nadège Roussel und Amaury Fitz-Néel
+- Zum Burgfest mit Markt und Ritterspielen im Burghof, das Nadège Roussel und Amaury Fitz-Néel vor zehn Jahren wieder ins Leben gerufen haben, kommt das ganze Tal.
+
+## Verbunden mit
+- [[Caisteal Nèill (Neelville)]] · [[Neelville]] · [[Amaury Fitz-Néel]] · [[Nadège Roussel]] · [[Idun Paulsen]] · [[Torin Lambert]]
+
+## Fundstellen
+- [[Terminregister]]
+  - [[Terminregister#3 · Ohne Rahmen]]
+- [[Buch_der_Menschen_Doerfer]]
+  - [[Buch_der_Menschen_Doerfer#Anger]]
+  - [[Buch_der_Menschen_Doerfer#Höfe]]
+- [[Ortsband_Neelville]]
+  - [[Ortsband_Neelville#Die Gäste]]

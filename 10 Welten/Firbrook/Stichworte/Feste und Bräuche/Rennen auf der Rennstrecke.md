@@ -1,0 +1,42 @@
+---
+typ: veranstaltung
+welt: "[[Firbrook]]"
+aliases: []
+wann: "Winter; Sommer *(je Lauf offen)*; Sommer "
+quelle: ["Terminregister"]
+tags: [firbrook, stichwort, veranstaltung, entwurf]
+---
+# Rennen auf der Rennstrecke
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Eis- und Schneerennen
+
+## Stichworte
+- Eis- und Schneerennen · Rahmen: Winter
+- Eis- und Schneerennen · Ort: Rennstrecke, Eisbahn und Runde
+- Eis- und Schneerennen · Ausrichter: Betreiber
+- Rennen: lokale Formelserie, IMSA, WEC, GTWC, Tourenwagen, Cuprennen, historische Rennen · Rahmen: Sommer *(je Lauf offen)*
+- Rennen: lokale Formelserie, IMSA, WEC, GTWC, Tourenwagen, Cuprennen, historische Rennen · Ort: Rennstrecke
+- Rennen: lokale Formelserie, IMSA, WEC, GTWC, Tourenwagen, Cuprennen, historische Rennen · Ausrichter: Serien und Betreiber
+- Trackdays · Rahmen: Sommer
+- Trackdays · Ort: Rennstrecke
+- Trackdays · Ausrichter: Betreiber, Clubs
+- Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, Feuerlöscher und eine Heizung für die Schneerennen.
+
+## Verbunden mit
+- [[Rennstrecke mit ihren Bauten (Tal)]]
+
+## Fundstellen
+- [[Terminregister]]
+  - [[Terminregister#Winter]]
+  - [[Terminregister#Sommer]]
+- [[Bauwerksbuch_Rennstrecke]]
+  - [[Bauwerksbuch_Rennstrecke#Kopf]]
+  - [[Bauwerksbuch_Rennstrecke#Die Strecke · Sicherheit, Posten, Brücken und Tunnel]]
+  - [[Bauwerksbuch_Rennstrecke#Die Tribünen und der Besucherweg]]
+  - [[Bauwerksbuch_Rennstrecke#Im Winter]]
+  - [[Bauwerksbuch_Rennstrecke#Nutzung heute]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-44 · Rennstrecke mit ihren Bauten · G]]

@@ -1,0 +1,35 @@
+---
+typ: fest
+welt: "[[Firbrook]]"
+aliases: ["24. Juni"]
+wann: "24. Juni"
+quelle: ["Terminregister"]
+tags: [firbrook, stichwort, fest, entwurf]
+---
+# Johannistag
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Johannistag, Fest des Patrons, volles Geläut
+
+## Stichworte
+- Rahmen: 24. Juni
+- Ort: Kloster
+- Ausrichter: Abtei St. Johannes
+- Gebraut wird mit dem Wasser der heiligen Quelle: der Quellbock, ein dunkles, starkes Bockbier, gebraut am Johannistag und zur Christnacht angestochen, und Fionnáns Halbgefrorenes, ein Eisbock, der im Winter in den Fässern im Hof vor dem Brauhaus anfriert, bis die Brüder das Eis abschöpfen.
+- Die Johannifeier ist das Fest der Malteser zum Tag Johannes des Täufers, ihres Schutzpatrons: Gottesdienst, Segnung neuer Fahrzeuge, Ehrungen, danach Grillen an der Wache.
+
+## Verbunden mit
+- [[Abtei St. Johannes]]
+
+## Fundstellen
+- [[Terminregister]]
+  - [[Terminregister#Sommer]]
+- [[Bauwerksbuch_Kloster]]
+  - [[Bauwerksbuch_Kloster#Ausstattung]]
+  - [[Bauwerksbuch_Kloster#10 · Gärten und Kanaltor]]
+- [[Organisationsband_Rettungsdienst]]
+  - [[Organisationsband_Rettungsdienst#Wiederkehrende Termine]]
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#7 · Infrastruktur und Versorgung]]

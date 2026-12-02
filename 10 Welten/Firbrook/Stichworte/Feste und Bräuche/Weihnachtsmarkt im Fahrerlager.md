@@ -1,0 +1,34 @@
+---
+typ: veranstaltung
+welt: "[[Firbrook]]"
+aliases: []
+wann: "im Advent täglich"
+quelle: ["Terminregister"]
+tags: [firbrook, stichwort, veranstaltung, entwurf]
+---
+# Weihnachtsmarkt im Fahrerlager
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Weihnachtsmarkt im Fahrerlager, Abnahmehalle als Markthalle
+
+## Stichworte
+- Rahmen: im Advent täglich
+- Ort: Rennstrecke
+- Ausrichter: Betreiber
+- Lichterketten an den Lisenen und am Kragdach, der Zielturm trägt einen Stern aus Lichtern am Mast; auf dem Siegerbalkon steht ein Weihnachtsbaum (Weihnachtsmarkt im Fahrerlager).
+- Eis- und Schneerennen, der Weihnachtsmarkt im Fahrerlager.
+- Ende Juli ist das Musikfestival, im Advent der Weihnachtsmarkt im Fahrerlager.
+
+## Verbunden mit
+- [[Rennstrecke mit ihren Bauten (Tal)]]
+
+## Fundstellen
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]
+- [[Bauwerksbuch_Rennstrecke]]
+  - [[Bauwerksbuch_Rennstrecke#Start und Ziel mit der Boxenanlage · Rundgang]]
+  - [[Bauwerksbuch_Rennstrecke#Nutzung heute]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-44 · Rennstrecke mit ihren Bauten · G]]

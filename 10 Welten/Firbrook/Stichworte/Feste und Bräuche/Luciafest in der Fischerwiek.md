@@ -1,0 +1,35 @@
+---
+typ: fest
+welt: "[[Firbrook]]"
+aliases: ["Luciafest"]
+wann: "13. Dezember"
+quelle: ["Terminregister"]
+tags: [firbrook, stichwort, fest, entwurf]
+---
+# Luciafest in der Fischerwiek
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Luciafest in der Fischerwiek: Kinder der Grundschule Fischerwiek mit Lichterkronen durch die Bunte Reihe zur alten Kirche, danach Safranbrötchen im Gasthaus Zum Netz
+
+## Stichworte
+- Rahmen: 13. Dezember
+- Ort: Fischerwiek, Bunte Reihe, Steinarplatz
+- Ausrichter: Grundschule Fischerwiek mit der Freien evangelischen Gemeinde
+- Dezember das Luciafest gefeiert wird.
+- Dezember ziehen die Kinder der Grundschule Fischerwiek mit Lichterkronen durch die Bunte Reihe zur weißen Kirche, zum Luciafest; danach gibt es im Gasthaus Zum Netz Safranbrötchen.
+
+## Verbunden mit
+- [[Fischerwiek]] · [[Bunte Reihe (Fischerwiek)]] · [[Steinarplatz]] · [[Nele Vasseur]] · [[Caitlin Hayes]]
+
+## Fundstellen
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
+  - [[Buch_der_Menschen_Firbrook#Schulzentrum]]
+- [[Vereinsbuch_Handball]]
+  - [[Vereinsbuch_Handball#Trikots]]
+- [[Viertelband_West]]
+  - [[Viertelband_West#Im Advent]]

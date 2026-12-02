@@ -1,0 +1,40 @@
+---
+typ: brauch
+welt: "[[Firbrook]]"
+aliases: []
+quelle: ["Geschichtsbuch"]
+tags: [firbrook, stichwort, brauch, entwurf]
+---
+# Käsepreis
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Auf dem Markt der Stadt ist es Brauch, im Herbst den besten Käse des Tals zu küren.
+
+## Stichworte
+- Auf dem Markt der Stadt ist es Brauch, im Herbst den besten Käse des Tals zu küren.
+- Den Käsepreis gibt es auf dem Markt bis heute, aber die Jury kommt seitdem aus der Stadt.
+- Beim Turnier im Winter, beim Käsepreis im Herbst und auf der Festwiese um das Monument der Totenmatten wird der alte Streit noch jedes Jahr ausgetragen, mit Lachen und nach Regeln.
+- Beim Käsepreis auf dem Herbstmarkt richtet seit der Käsefehde von 1219 eine Jury aus der Stadt, damit keine der beiden Seiten über die andere urteilt, und jeder weiß warum.
+- Am Stand der Jury aus der Stadt wird der Käsepreis vergeben, und die Leute aus Neelville und die aus dem Kessel stehen nebeneinander und spotten.
+- Vorland und Kessel: Spott über den Käse der anderen, seit 1219; beim Käsepreis richtet deshalb eine Jury aus der Stadt.
+- Hier lebt die alte Rivalität von Vorland und Kessel weiter, als Spott über den Käse der anderen; beim Käsepreis auf dem Herbstmarkt richtet seit der Käsefehde eine Jury aus der Stadt, damit keine der beiden Seiten über die andere urteilt.
+
+## Verbunden mit
+- [[Die Käsefehde (1219)]] · [[Neelville]] · [[Solène Guérin]] · [[Marit Ek]]
+
+## Fundstellen
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Zeitleiste]]
+  - [[Geschichtsbuch#Die Käsefehde (1219)]]
+  - [[Geschichtsbuch#Heute]]
+- [[Buch_der_Menschen_Doerfer]]
+  - [[Buch_der_Menschen_Doerfer#Höfe]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Was die Stadt über ihre Geschichte weiß]]
+  - [[Stadtbuch#Ein Herbsttag · der Bauer vom Kartoffelhof]]
+  - [[Stadtbuch#Wer mit wem nicht redet]]
+  - [[Stadtbuch#Zu Neelville: freundlich, mit altem Spott]]

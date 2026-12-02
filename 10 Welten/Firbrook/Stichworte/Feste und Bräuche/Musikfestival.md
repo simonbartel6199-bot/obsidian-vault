@@ -1,0 +1,28 @@
+---
+typ: veranstaltung
+welt: "[[Firbrook]]"
+aliases: []
+wann: "einmal im Jahr, Ende Juli, Freitag bis Sonntag"
+quelle: ["Terminregister"]
+tags: [firbrook, stichwort, veranstaltung, entwurf]
+---
+# Musikfestival
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Musikfestival
+
+## Stichworte
+- Rahmen: einmal im Jahr, Ende Juli, Freitag bis Sonntag
+- Ort: Rennstrecke, Besucherplatz und Innenfeld
+- Ende Juli ist das Musikfestival, im Advent der Weihnachtsmarkt im Fahrerlager.
+
+## Fundstellen
+- [[Terminregister]]
+  - [[Terminregister#Sommer]]
+- [[Bauwerksbuch_Rennstrecke]]
+  - [[Bauwerksbuch_Rennstrecke#Kopf]]
+  - [[Bauwerksbuch_Rennstrecke#Nutzung heute]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-44 · Rennstrecke mit ihren Bauten · G]]

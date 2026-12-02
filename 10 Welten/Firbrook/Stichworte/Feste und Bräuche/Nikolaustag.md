@@ -1,0 +1,45 @@
+---
+typ: fest
+welt: "[[Firbrook]]"
+aliases: ["6. Dezember"]
+wann: "Nikolaustag"
+quelle: ["Terminregister"]
+tags: [firbrook, stichwort, fest, entwurf]
+---
+# Nikolaustag
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Nikolaustag: Fest des Patrons, Gottesdienst, ganzes Hauptgeläut, Glockenspiel „Lasst uns froh und munter sein“
+
+## Stichworte
+- Rahmen: Nikolaustag
+- Ort: Kathedrale
+- Ausrichter: Kathedrale
+- Am Nikolaustag 1336 weiht ihn Bischof Cormac.
+- Die Nikolausglocke läutet nur an hohen Festen, am Nikolaustag und in der Heiligen Nacht.
+- Am Nikolaustag „Lasst uns froh und munter sein“.
+- Am Sonntag findet ein festliches Hochamt mit Chor und Orgel statt, dazu Gottesdienste an den hohen Festen, am Nikolaustag und in der Heiligen Nacht.
+- Am Nikolaustag läutet die Nikolausglocke, der Patron wird mit einem Fest gefeiert.
+- Die Nikolausglocke läutet nur an hohen Festen, am Nikolaustag und in der Heiligen Nacht; dann läuten alle 16 (Bauwerksbuch).
+- Im Advent fährt der Zug mit Tannengrün an den Wagen, Sternen in den Fenstern und Glühwein im Gepäckwagen; am Nikolaustag fährt der Nikolaus mit.
+
+## Verbunden mit
+- [[Kathedrale St. Nikolaus (Neustadt)]]
+
+## Fundstellen
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Zeitleiste]]
+  - [[Geschichtsbuch#Die Weihe des Chors (1336)]]
+- [[Bauwerksbuch_Kathedrale]]
+  - [[Bauwerksbuch_Kathedrale#Dächer und Türme]]
+  - [[Bauwerksbuch_Kathedrale#Nutzung heute]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
+- [[Ortsband_Neelville]]
+  - [[Ortsband_Neelville#Verkehr]]
+- [[Themenband_Nahverkehr]]
+  - [[Themenband_Nahverkehr#5 · Die Bahn]]

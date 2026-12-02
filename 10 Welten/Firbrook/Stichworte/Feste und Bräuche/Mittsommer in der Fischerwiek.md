@@ -1,0 +1,34 @@
+---
+typ: fest
+welt: "[[Firbrook]]"
+aliases: ["Mittsommer"]
+wann: "Mittsommer, um den 21. Juni *(Tag offen)*"
+quelle: ["Terminregister"]
+tags: [firbrook, stichwort, fest, entwurf]
+---
+# Mittsommer in der Fischerwiek
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Mittsommer in der Fischerwiek: Maibäume nach nordischer Art auf den drei Grünplätzen geschmückt, Feier um die Bäume
+
+## Stichworte
+- Rahmen: Mittsommer, um den 21. Juni *(Tag offen)*
+- Ort: Fischerwiek, Grünplätze
+- Ausrichter: Bewohner der Wiek
+- Im Sommer feiert die Wiek Mittsommer auf den Grünplätzen um die geschmückten Maibäume; in den Gärten wird geerntet, die Kinder baden an der Firwater beim Wiekenahorn.
+- Es ist die einzige Gaststätte der Wiek, und gerade deshalb geht hier jeder hin: der Stammtisch der alten Fischerfamilien, die Lehrer nach der Konferenz, die Mittsommerfeier, wenn es regnet.
+
+## Verbunden mit
+- [[Fischerwiek]] · [[Lenny Gerlach]]
+
+## Fundstellen
+- [[Terminregister]]
+  - [[Terminregister#Sommer]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
+- [[Viertelband_West]]
+  - [[Viertelband_West#5 · Grün und Freiflächen]]
+  - [[Viertelband_West#In der Altwiek]]
+  - [[Viertelband_West#Die Treffpunkte]]

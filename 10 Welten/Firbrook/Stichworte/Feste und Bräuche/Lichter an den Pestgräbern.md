@@ -1,0 +1,47 @@
+---
+typ: brauch
+welt: "[[Firbrook]]"
+aliases: []
+wann: "Allerseelen, 2. November, abends"
+quelle: ["Terminregister"]
+tags: [firbrook, stichwort, brauch, entwurf]
+---
+# Lichter an den Pestgräbern
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Lichter an den Pestgräbern von 1566
+
+## Stichworte
+- Rahmen: Allerseelen, 2. November, abends
+- Ort: Kirchacker, Kirchhof der Feldkirche
+- Ausrichter: Leute von Kirchacker
+- An Allerseelen gehen Familien aus der Unterstadt an die Pestgräber an der Feldkirche.
+- Mitten im Fachwerk die kleine weiße Saalkirche von um 1160 mit farbig gefassten Lisenen, der Westturm 8 × 8 m unter dem Rautenhelm bis rund 34 m; davor der Eannaplatz, dahinter der Kirchhof mit den Pestgräbern von 1566.
+- An Allerseelen brennen auf dem Kirchhof die Lichter an den Pestgräbern.
+- Blumenladen an der Mauer des Kirchhofs; Sinéad Farrell, 43, bindet Kränze und Gestecke, an Allerseelen verkauft sie die Lichter für die Pestgräber.
+- An Allerseelen stellen die Leute von Kirchacker Lichter an die Pestgräber von 1566, und von da an brennen im Viertel die Kerzen.
+- Die Unterstadt schickt die Polizei und ihre Gäste zum Stadion, Kirchacker die Feuerwehr, die die Osthälfte der Unterstadt anfährt, und an Allerseelen kommen Familien aus der Unterstadt an die Pestgräber.
+
+## Verbunden mit
+- [[Die zweite Pest (1566)]] · [[Kirchacker]] · [[Sinéad Farrell]] · [[Ilka Vaughan]]
+
+## Fundstellen
+- [[Terminregister]]
+  - [[Terminregister#Herbst]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]
+  - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]
+- [[Viertelband_Nord]]
+  - [[Viertelband_Nord#Nach Kirchacker: über die Senovirastraße]]
+- [[Viertelband_Ost]]
+  - [[Viertelband_Ost#1566 · Die Pestgräber an der Feldkirche]]
+  - [[Viertelband_Ost#Die Feldkirche]]
+  - [[Viertelband_Ost#Die Zeichen der Geschichte]]
+  - [[Viertelband_Ost#5 · Grün und Freiflächen]]
+  - [[Viertelband_Ost#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Ost#8 · Gefahrenabwehr]]
+  - [[Viertelband_Ost#Am Kirchhof]]
+  - [[Viertelband_Ost#Im Advent]]
+  - [[Viertelband_Ost#Zur Unterstadt: die Felder der Alten]]

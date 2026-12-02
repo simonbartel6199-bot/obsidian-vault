@@ -1,0 +1,31 @@
+---
+typ: veranstaltung
+welt: "[[Firbrook]]"
+aliases: []
+wann: "Advent *(Tag offen)*"
+quelle: ["Terminregister"]
+tags: [firbrook, stichwort, veranstaltung, entwurf]
+---
+# Adventsball im Kurhotel
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Adventsball im Kurhotel
+
+## Stichworte
+- Rahmen: Advent *(Tag offen)*
+- Ort: Kurhotel, großer Saal
+- Ausrichter: Kurhotel
+- Der Pferdeomnibus fährt geschlossen mit Decken und Laternen zum Kurpark, wo der Teich zur Eisbahn wird; im Kurhotel ist der Adventsball.
+
+## Verbunden mit
+- [[Kurhotel (Klosterbrunn)]] · [[Amber Prescott]]
+
+## Fundstellen
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Kurviertel]]
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#Im Advent]]

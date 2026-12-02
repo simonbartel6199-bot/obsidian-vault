@@ -1,0 +1,68 @@
+---
+typ: fest
+welt: "[[Firbrook]]"
+aliases: ["Christnacht", "Christmette"]
+wann: "Heilige Nacht; Christnacht; ab dem Morgen danach im Klosterladen; Christnacht, vor der Mette; Heilige Nacht, Mitternacht"
+quelle: ["Terminregister"]
+tags: [firbrook, stichwort, fest, entwurf]
+---
+# Heilige Nacht
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Heilige Nacht: Gottesdienst, alle 16 Glocken zehn Minuten um Mitternacht, danach Glockenspiel, Übertragung auf den Platz
+
+## Stichworte
+- Heilige Nacht: Gottesdienst, alle 16 Glocken zehn Minuten um Mitternacht, danach Glockenspiel, Übertragung auf den Platz · Rahmen: Heilige Nacht
+- Heilige Nacht: Gottesdienst, alle 16 Glocken zehn Minuten um Mitternacht, danach Glockenspiel, Übertragung auf den Platz · Ort: Kathedrale, Hauptplatz
+- Heilige Nacht: Gottesdienst, alle 16 Glocken zehn Minuten um Mitternacht, danach Glockenspiel, Übertragung auf den Platz · Ausrichter: Kathedrale
+- Quellbock angestochen · Rahmen: Christnacht; ab dem Morgen danach im Klosterladen
+- Quellbock angestochen · Ort: Kloster
+- Quellbock angestochen · Ausrichter: Abtei St. Johannes
+- Lawinenglocke mit 14 Schlägen für die Brüder von 1094 · Rahmen: Christnacht, vor der Mette
+- Lawinenglocke mit 14 Schlägen für die Brüder von 1094 · Ort: Kloster, Vierungsturm
+- Lawinenglocke mit 14 Schlägen für die Brüder von 1094 · Ausrichter: Abtei St. Johannes
+- Christmette, danach die Torglocken · Rahmen: Heilige Nacht, Mitternacht
+- Christmette, danach die Torglocken · Ort: Kloster
+- Christmette, danach die Torglocken · Ausrichter: Abtei St. Johannes
+
+## Verbunden mit
+- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Die Lawine am Kloster (1094)]] · [[Abtei St. Johannes]] · [[Hauptplatz]] · [[Bruder Gregory]]
+
+## Fundstellen
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Zeitleiste]]
+  - [[Geschichtsbuch#Die Lawine am Kloster]]
+  - [[Geschichtsbuch#Der Brand in der Christnacht (1517)]]
+  - [[Geschichtsbuch#Die Kathedrale wird barock (1715–1748)]]
+- [[Bauwerksbuch_Kathedrale]]
+  - [[Bauwerksbuch_Kathedrale#Dächer und Türme]]
+  - [[Bauwerksbuch_Kathedrale#Besucherweg]]
+  - [[Bauwerksbuch_Kathedrale#Nutzung heute]]
+  - [[Bauwerksbuch_Kathedrale#Der Bau in Etappen]]
+- [[Bauwerksbuch_Kloster]]
+  - [[Bauwerksbuch_Kloster#Ausstattung]]
+  - [[Bauwerksbuch_Kloster#10 · Gärten und Kanaltor]]
+  - [[Bauwerksbuch_Kloster#Nutzung heute]]
+  - [[Bauwerksbuch_Kloster#Der Bau in Etappen]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
+  - [[Gebaeudefuehrer#ST-30 · Kloster · G]]
+- [[Themenband_Nahverkehr]]
+  - [[Themenband_Nahverkehr#9 · Was quer liegt]]
+- [[Viertelband_Nord]]
+  - [[Viertelband_Nord#Im Advent]]
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#Weihnachten 1094 · Die Lawine]]
+  - [[Viertelband_Nordwest#Der Vierungsturm des Klosters · das Bauwerk von Klosterbrunn]]
+  - [[Viertelband_Nordwest#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Nordwest#Am Kloster]]
+  - [[Viertelband_Nordwest#Die Treffpunkte]]
+  - [[Viertelband_Nordwest#Im Advent]]
+- [[Viertelband_Ost]]
+  - [[Viertelband_Ost#Im Advent]]

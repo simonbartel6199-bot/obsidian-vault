@@ -1,0 +1,75 @@
+---
+typ: fest
+welt: "[[Firbrook]]"
+aliases: ["Weihnachtsmarkt"]
+wann: "Advent; während des Weihnachtsmarkts zu den Öffnungszeiten"
+quelle: ["Terminregister"]
+tags: [firbrook, stichwort, fest, entwurf]
+---
+# Weihnachtsmarkt der Stadt
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Weihnachtsmarkt der Stadt
+
+## Stichworte
+- Weihnachtsmarkt der Stadt · Rahmen: Advent
+- Weihnachtsmarkt der Stadt · Ort: Hauptplatz, Zunftgasse, Isobelgasse, Litumaraplatz
+- Weihnachtsmarkt der Stadt · Ausrichter: Stadt, Amt 80 Wirtschaft und Tourismus
+- Sanitätsdienst auf dem Weihnachtsmarkt · Rahmen: während des Weihnachtsmarkts zu den Öffnungszeiten
+- Sanitätsdienst auf dem Weihnachtsmarkt · Ort: Unfallhilfsstelle am Markt
+- Sanitätsdienst auf dem Weihnachtsmarkt · Ausrichter: Malteser
+- Am ersten Adventssonntag 1900 legt er auf dem Markt den Hebel um, und über dem Weihnachtsmarkt gehen die ersten elektrischen Lampen des Tals an.
+- Seitdem beginnt der Weihnachtsmarkt mit dem Einschalten der Lichter.
+- In den 1970er-Jahren baut die Stadt im Norden eine Mehrzweckhalle mit Eisfläche, für den Eishockeyverein, für Bälle, Konzerte und den Weihnachtsmarkt bei schlechtem Wetter.
+- Im Advent: die Markthalle des Weihnachtsmarkts.
+
+## Verbunden mit
+- [[Hauptplatz]] · [[Isobelgasse]] · [[Litumaraplatz]] · [[Zunftgasse]] · [[Philippa Stewart]] · [[Gwyneth Morrison]]
+
+## Fundstellen
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Zeitleiste]]
+  - [[Geschichtsbuch#Das Licht (1899–1900)]]
+  - [[Geschichtsbuch#Halle, Stadion und Arena (1970er bis 2020er)]]
+- [[Bauwerksbuch_Rennstrecke]]
+  - [[Bauwerksbuch_Rennstrecke#Kopf]]
+  - [[Bauwerksbuch_Rennstrecke#Das Fahrerlager]]
+  - [[Bauwerksbuch_Rennstrecke#Im Winter]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]
+  - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
+- [[Organisationsband_Feuerwehr]]
+  - [[Organisationsband_Feuerwehr#Wiederkehrende Termine]]
+- [[Organisationsband_Rettungsdienst]]
+  - [[Organisationsband_Rettungsdienst#Profile]]
+  - [[Organisationsband_Rettungsdienst#Sonderfälle]]
+  - [[Organisationsband_Rettungsdienst#Wiederkehrende Termine]]
+  - [[Organisationsband_Rettungsdienst#13 · Verhältnis zu anderen Organisationen]]
+- [[Organisationsband_Stadtverwaltung]]
+  - [[Organisationsband_Stadtverwaltung#5 · Ausstattung]]
+  - [[Organisationsband_Stadtverwaltung#6 · Personal]]
+  - [[Organisationsband_Stadtverwaltung#9 · Abläufe]]
+  - [[Organisationsband_Stadtverwaltung#10 · Belastung und Nachsorge]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#1862 bis 1910 · Kurort, Bahn und Gründerzeit]]
+  - [[Stadtbuch#Im Jahreslauf]]
+  - [[Stadtbuch#Wer mit wem nicht redet]]
+  - [[Stadtbuch#Die Fraktionen]]
+- [[Themenband_Nahverkehr]]
+  - [[Themenband_Nahverkehr#9 · Was quer liegt]]
+  - [[Themenband_Nahverkehr#Linie 1 an einem Adventsabend]]
+- [[Viertelband_Altstadt]]
+  - [[Viertelband_Altstadt#1900 · Licht und Straßenbahn]]
+  - [[Viertelband_Altstadt#8 · Gefahrenabwehr]]
+  - [[Viertelband_Altstadt#Im Advent]]
+  - [[Viertelband_Altstadt#Zur Fischerwiek: Schule und Einkauf]]
+- [[Viertelband_Gartenfeld]]
+  - [[Viertelband_Gartenfeld#Im Advent]]
+- [[Viertelband_Ost]]
+  - [[Viertelband_Ost#Im Advent]]
+- [[Viertelband_West]]
+  - [[Viertelband_West#Zur Neustadt: durch das Westtor]]

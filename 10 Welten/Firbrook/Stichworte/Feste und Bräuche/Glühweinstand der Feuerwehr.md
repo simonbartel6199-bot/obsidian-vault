@@ -1,0 +1,38 @@
+---
+typ: brauch
+welt: "[[Firbrook]]"
+aliases: []
+wann: "an den vier Adventswochenenden ab 15:00"
+quelle: ["Terminregister"]
+tags: [firbrook, stichwort, brauch, entwurf]
+---
+# Glühweinstand der Feuerwehr
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Glühweinstand der Feuerwehr
+
+## Stichworte
+- Rahmen: an den vier Adventswochenenden ab 15:00
+- Ort: Weihnachtsmarkt
+- Ausrichter: Feuerwehr
+- Am Südwestgiebel zum Vorburghof, ca. 6 × 5,6 m unter den zwei Kastanien: Kalksteinpflaster, Tische und Bänke aus Eiche für ca. 40 Gäste, Laternen an den Stämmen; im Advent ein Glühweinstand.
+- Im Mai weiße Kerzen, im Herbst sammeln die Kinder Kastanien auf dem Pflaster; im Advent hängen Laternen an den Stämmen und darunter steht der Glühweinstand.
+- Am Wochenende steht die Feuerwehr mit ihrem Glühweinstand am Markt, und man hört ihr Lachen über den ganzen Platz.
+
+## Verbunden mit
+- [[Freiwillige Feuerwehr der Stadt]]
+
+## Fundstellen
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]
+- [[Bauwerksbuch_Burg]]
+  - [[Bauwerksbuch_Burg#3.5 · Burgschenke]]
+  - [[Bauwerksbuch_Burg#3.21 · Bäume und Gärten]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
+- [[Organisationsband_Feuerwehr]]
+  - [[Organisationsband_Feuerwehr#Wiederkehrende Termine]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Ein Tag im Advent · die Verkäuferin vom Markt]]

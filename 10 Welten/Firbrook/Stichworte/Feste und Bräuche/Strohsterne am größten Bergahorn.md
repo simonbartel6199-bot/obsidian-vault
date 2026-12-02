@@ -1,0 +1,34 @@
+---
+typ: brauch
+welt: "[[Firbrook]]"
+aliases: []
+wann: "erster Advent"
+quelle: ["Terminregister"]
+tags: [firbrook, stichwort, brauch, entwurf]
+---
+# Strohsterne am größten Bergahorn
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Strohsterne am größten Bergahorn
+
+## Stichworte
+- Rahmen: erster Advent
+- Ort: Burg, Kapellengarten
+- Ausrichter: Burg
+- Am ersten Advent schmückt die Burg den größten Bergahorn im Kapellengarten mit Strohsternen.
+- Sterne: Strohsterne in vielen Größen, vielzackige Papiersterne in Weiß und Rot, die von innen leuchten, und Sterne aus vergoldetem Draht.
+
+## Verbunden mit
+- [[Burg (Unterstadt)]] · [[Torin Ashby]]
+
+## Fundstellen
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]
+- [[Bauwerksbuch_Burg]]
+  - [[Bauwerksbuch_Burg#3.21 · Bäume und Gärten]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]

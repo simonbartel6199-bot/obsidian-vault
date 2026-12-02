@@ -1,0 +1,45 @@
+---
+typ: brauch
+welt: "[[Firbrook]]"
+aliases: []
+wann: "September"
+quelle: ["Terminregister"]
+tags: [firbrook, stichwort, brauch, entwurf]
+---
+# Almabtrieb
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Almabtrieb
+
+## Stichworte
+- Rahmen: September
+- Ort: Ostalmen direkt nach Glenhaven; Nord- und Westalmen über Passstraße Nord, Ategnatastraße, Aubry-Ring und Herluinstraße nach Neelville, der Aubry-Ring an diesem Tag gesperrt
+- Ausrichter: Bauern
+- Die Hauptstraße ist asphaltiert, weil Straßenbahn, Passbus und Almabtrieb über sie fahren; die Gehwege davor sind aus Steinplatten, vor dem Laden aus Holzbohlen.
+- Fünf Ranches am Ortsrand halten Vieh auf den Weiden und Almen (GF DK-01); im Sommer gehen die Ostalmen direkt von Glenhaven aus, im September kommt das Vieh beim Almabtrieb zurück.
+- Die beiden Dörfer liegen an entgegengesetzten Enden des Tals und haben wenig miteinander zu tun, außer beim Almabtrieb und auf dem Wochenmarkt, wo Ek und Ohse so weit auseinander stehen wie möglich.
+- Mittags zieht der Almabtrieb über den Aubry-Ring, die Herden der Nord- und Westalmen auf dem Weg nach Neelville: die Kühe mit Kränzen und Glocken, die Hirten mit Stöcken, ein Lärm, der von den Häusern widerhallt.
+
+## Verbunden mit
+- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Glenhaven]] · [[Ategnatastraße]] · [[Aubry-Ring]] · [[Herluinstraße]] · [[Neelville]] · [[Sorcha Dawe]] · [[Colm Ó Laoghaire]] · [[Mylène Paradis]] · [[Rowan Paradis]]
+
+## Fundstellen
+- [[Terminregister]]
+  - [[Terminregister#Herbst]]
+- [[Bauwerksbuch_Kathedrale]]
+  - [[Bauwerksbuch_Kathedrale#Die übrigen Fassaden]]
+- [[Buch_der_Menschen_Doerfer]]
+  - [[Buch_der_Menschen_Doerfer#Hauptstraße]]
+  - [[Buch_der_Menschen_Doerfer#Höfe]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
+- [[Ortsband_Glenhaven]]
+  - [[Ortsband_Glenhaven#3 · Struktur]]
+  - [[Ortsband_Glenhaven#Die Ranches]]
+- [[Ortsband_Neelville]]
+  - [[Ortsband_Neelville#1 · Überblick]]
+  - [[Ortsband_Neelville#8 · Beziehungen]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Ein Herbsttag · der Bauer vom Kartoffelhof]]

@@ -1,0 +1,32 @@
+---
+typ: vereinsbrauch
+welt: "[[Firbrook]]"
+aliases: []
+wann: "erstes Heimspiel im Winter"
+quelle: ["Terminregister"]
+tags: [firbrook, stichwort, vereinsbrauch, entwurf]
+---
+# Schweigeminute für die Toten von 1994
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Schweigeminute für die Toten des Seilbahnunglücks von 1994
+
+## Stichworte
+- Rahmen: erstes Heimspiel im Winter
+- Ort: Stadion
+- Ausrichter: Firbrook Athletic 1900
+- 1994 · Die Seilbahn: Unter den Toten des Seilbahnunglücks ist ein früherer Spieler; seitdem eine Schweigeminute am ersten Heimspiel im Winter.
+- Schweigeminute: beim ersten Heimspiel im Winter, für die Toten des Seilbahnunglücks von 1994 (siehe Kapitel 2).
+
+## Verbunden mit
+- [[Das Unglück an der Seilbahn (1994)]] · [[Firbrook Athletic 1900]]
+
+## Fundstellen
+- [[Terminregister]]
+  - [[Terminregister#Winter]]
+- [[Vereinsbuch_Fussball]]
+  - [[Vereinsbuch_Fussball#Weitere Stationen]]
+  - [[Vereinsbuch_Fussball#Lieder und Rituale]]
+  - [[Vereinsbuch_Fussball#Zeitleiste]]

@@ -1,0 +1,62 @@
+---
+typ: brauch
+welt: "[[Firbrook]]"
+aliases: ["Laternenzug zum Sonnenfeuer"]
+wann: "längste Nacht, 21. Dezember, abends"
+quelle: ["Terminregister"]
+tags: [firbrook, stichwort, brauch, entwurf]
+---
+# Sonnenfeuer
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hinauf, beim Entzünden läuten die Glocken der Kirche
+
+## Stichworte
+- Rahmen: längste Nacht, 21. Dezember, abends
+- Ort: Unterstadt, Burgweg und Burg
+- Ausrichter: Leute der Unterstadt, Stiftung der Burgherren, Kirche
+- Seitdem brennt in der längsten Nacht des Jahres ein Feuer auf dem Burghügel, das Sonnenfeuer.
+- In der Wintersonnenwende 858, während auf dem Burghügel das Sonnenfeuer brennt, empfängt Litaviccos den Raben.
+- 540 · Der Kornspeicher: Fürstin Litumara lässt neben der Halle den Kornspeicher mit den drei Schlüsseln bauen; im Winter davor brennt auf der Kuppe das erste Sonnenfeuer.
+- Was das bedeutet: Das Sonnenfeuer brennt bis heute in der längsten Nacht auf der Burg.
+- Der Litumaraplatz, einer der kleinen Plätze im Nordosten, zum Burghügel hin, nach Fürstin Litumara, die 539 das erste Sonnenfeuer entzünden ließ; von hier sieht man das Feuer in der längsten Nacht.
+- Vindoros befestigt den Fluchtplatz auf dem Burghügel und nimmt am Fuß den Zoll; 539 lässt Fürstin Litumara dort das Sonnenfeuer entzünden, 540 den Kornspeicher mit drei Schlüsseln bauen. 1049 nehmen die Normannen den Fürstensitz.
+- Was das bedeutet: Das Sonnenfeuer brennt bis heute in jeder längsten Nacht auf der Burg, und die Unterstadt steht darunter und sieht zu.
+
+## Verbunden mit
+- [[Das Sonnenfeuer (539)]] · [[Der Frieden der längsten Nacht (858)]] · [[Burg (Unterstadt)]] · [[Burgweg]] · [[Unterstadt]] · [[Käthe MacDonald]] · [[Chris Tus]] · [[Sandrine Collet]] · [[Mathis Barbier]]
+
+## Fundstellen
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Zeitleiste]]
+  - [[Geschichtsbuch#Die dunklen Jahre]]
+  - [[Geschichtsbuch#Der Frieden der längsten Nacht]]
+- [[Bauwerksbuch_Burg]]
+  - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#In den Gassen]]
+  - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]
+  - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-34 · Burg · G]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Entfernungen]]
+  - [[Stadtbuch#Um 100 v. Chr. bis 1049 · Fürsten, Zoll und Nordmänner]]
+- [[Viertelband_Altstadt]]
+  - [[Viertelband_Altstadt#Die Straßen]]
+- [[Viertelband_Nord]]
+  - [[Viertelband_Nord#Um 100 v. Chr. bis 1049 · Unter dem Fürstensitz]]
+  - [[Viertelband_Nord#Die Burg · das Bauwerk der Unterstadt]]
+  - [[Viertelband_Nord#5 · Grün und Freiflächen]]
+  - [[Viertelband_Nord#6 · Verkehr im Viertel]]
+  - [[Viertelband_Nord#8 · Gefahrenabwehr]]
+  - [[Viertelband_Nord#Auf der Burg]]
+  - [[Viertelband_Nord#Im Advent]]
+  - [[Viertelband_Nord#14 · Verhältnis zu den Nachbarvierteln]]
+  - [[Viertelband_Nord#Nach Klosterbrunn: über die Ategnatastraße]]
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#Zur Unterstadt: über die Ategnatastraße]]
