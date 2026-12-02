@@ -1,0 +1,23 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit: "1906–1906 (Jahreszahlen in den Fundstellen)"
+quelle: ["Gebaeudefuehrer"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Mavis Talbot
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+1906 · Der Backsteinsteg: Die Architektin Mavis Talbot, Großmutter der späteren Kurdirektorin Gillian Talbot, baut den letzten Steg, passend zu den Grachtenhäusern.
+
+## Stichworte
+- 1906 · Der Backsteinsteg: Die Architektin Mavis Talbot, Großmutter der späteren Kurdirektorin Gillian Talbot, baut den letzten Steg, passend zu den Grachtenhäusern.
+
+## Verbunden mit
+- [[Gillian Talbot]]
+
+## Fundstellen
+- [[Gebaeudefuehrer#ST-13 · Stege über den Mühlkanal · B]]

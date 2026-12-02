@@ -1,0 +1,24 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit:
+quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Cattavo
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Cattavo, der erste Steinmetz der Hütte, ein Mann aus der Unterstadt, haut ihre Würfelkapitelle und setzt sein Zeichen in jede Säule.
+
+## Stichworte
+- Cattavo, der erste Steinmetz der Hütte, ein Mann aus der Unterstadt, haut ihre Würfelkapitelle und setzt sein Zeichen in jede Säule.
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Bauwerksbuch_Kathedrale#Der Bau in Etappen]]
+- [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]

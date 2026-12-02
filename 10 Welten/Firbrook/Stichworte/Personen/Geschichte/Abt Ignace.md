@@ -1,0 +1,30 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: ["Ignace"]
+zeit: "1597–1597 (Jahreszahlen in den Fundstellen)"
+quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nordwest"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Abt Ignace
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Als sie im Winter 1597 in den Kerker kommt, zieht Abt Ignace mit seinen Mönchen und den Ordensbrüdern der Kommende vor das Gericht.
+
+## Stichworte
+- 1597: Abt Ignace rettet die Hebamme Morven vor dem Hexengericht; gedrängt hat ihn Bruder Colmán der Jüngere, der Krankenbruder im Spital.
+- Als sie im Winter 1597 in den Kerker kommt, zieht Abt Ignace mit seinen Mönchen und den Ordensbrüdern der Kommende vor das Gericht.
+- Dreißig Jahre später, im Winter 1597, liegt die Hebamme Morven als Zwölfte im Kerker; Abt Ignace zieht mit seinen Mönchen und den Ordensbrüdern vor das Gericht, erklärt die Geständnisse für erfoltert, und Morven kommt frei.
+- Abt Ignace, der 1597 die Hexenprozesse beendete
+
+## Verbunden mit
+- [[Morven]] · [[Bruder Colmán]] · [[Bruder Colmán der Jüngere]]
+
+## Fundstellen
+- [[Bauwerksbuch_Kloster#Der Bau in Etappen]]
+- [[Gebaeudefuehrer#ST-30 · Kloster · G]]
+- [[Geschichtsbuch#Die Hexenprozesse (1591–1597)]]
+- [[Viertelband_Nordwest#1566 und 1591–1597 · Pest und Hexenprozesse]]
+- [[Viertelband_Nordwest#Die Straßen]]

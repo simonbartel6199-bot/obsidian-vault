@@ -1,0 +1,23 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit:
+quelle: ["Gebaeudefuehrer"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Ailsa Ramsden
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Der Rat bringt die Vereine an einen Tisch, die Architektin Ailsa Ramsden plant die Schüssel im Boden; in den Vitrinen hinter der Holzwand steht die Geschichte beider Vereine.
+
+## Stichworte
+- Der Rat bringt die Vereine an einen Tisch, die Architektin Ailsa Ramsden plant die Schüssel im Boden; in den Vitrinen hinter der Holzwand steht die Geschichte beider Vereine.
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Gebaeudefuehrer#ST-35 · Arena · A]]

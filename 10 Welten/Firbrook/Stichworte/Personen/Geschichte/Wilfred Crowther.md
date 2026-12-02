@@ -1,0 +1,27 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit: "1927–1927 (Jahreszahlen in den Fundstellen)"
+quelle: ["Viertelband_Nordwest"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Wilfred Crowther
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Was das bedeutet: Der Steinmetz Wilfred Crowther, dessen Cottage am Uferweg bis zum Fensterbrett im Wasser stand, schlägt die Marke von 1927 in die Mauern seiner Nachbarn, an jedem Haus eine; sie sind bis heute zu sehen, und seitdem hat der Uferweg zum Kanal hin eine niedrige Mauer.
+
+## Stichworte
+- Was das bedeutet: Der Steinmetz Wilfred Crowther, dessen Cottage am Uferweg bis zum Fensterbrett im Wasser stand, schlägt die Marke von 1927 in die Mauern seiner Nachbarn, an jedem Haus eine; sie sind bis heute zu sehen, und seitdem hat der Uferweg zum Kanal hin eine niedrige Mauer.
+- dem Steinmetz Wilfred Crowther, der 1927 die Hochwassermarken schlug; zum Mönchsufer
+- An den Cottages am Kanal die eingehauenen Striche und Jahreszahlen von Wilfred Crowther, an jedem Haus einer; Kinder messen sich daran, ob sie schon „höher als das Wasser“ sind.
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Viertelband_Nordwest#1927 · Das Hochwasser]]
+- [[Viertelband_Nordwest#Die Straßen]]
+- [[Viertelband_Nordwest#Die Marken von 1927 am Mönchsufer]]

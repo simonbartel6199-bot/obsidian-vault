@@ -1,0 +1,33 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit: "1597–1597 (Jahreszahlen in den Fundstellen)"
+quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Ortsband_Glenhaven", "Viertelband_Nordwest"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Morven
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Die Zwölfte ist Morven, eine Hebamme aus dem Kessel, die halb Vorland und Kessel auf die Welt geholt hat, Kelten wie Normannen.
+
+## Stichworte
+- 1597: Abt Ignace rettet die Hebamme Morven vor dem Hexengericht; gedrängt hat ihn Bruder Colmán der Jüngere, der Krankenbruder im Spital.
+- Die Zwölfte ist Morven, eine Hebamme aus dem Kessel, die halb Vorland und Kessel auf die Welt geholt hat, Kelten wie Normannen.
+- Morven kommt frei.
+- Morven, der Hebamme aus dem Kessel, 1597 vor dem Scheiterhaufen gerettet
+- Dreißig Jahre später, im Winter 1597, liegt die Hebamme Morven als Zwölfte im Kerker; Abt Ignace zieht mit seinen Mönchen und den Ordensbrüdern vor das Gericht, erklärt die Geständnisse für erfoltert, und Morven kommt frei.
+- der Hebamme Morven, die 1597 freikam
+
+## Verbunden mit
+- [[Abt Ignace]] · [[Bruder Colmán]] · [[Bruder Colmán der Jüngere]]
+
+## Fundstellen
+- [[Bauwerksbuch_Kloster#Der Bau in Etappen]]
+- [[Gebaeudefuehrer#ST-30 · Kloster · G]]
+- [[Geschichtsbuch#Die Hexenprozesse (1591–1597)]]
+- [[Ortsband_Glenhaven#3 · Struktur]]
+- [[Viertelband_Nordwest#1566 und 1591–1597 · Pest und Hexenprozesse]]
+- [[Viertelband_Nordwest#Die Straßen]]

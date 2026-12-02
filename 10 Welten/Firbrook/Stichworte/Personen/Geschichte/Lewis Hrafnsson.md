@@ -1,0 +1,23 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit:
+quelle: ["Geschichtsbuch"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Lewis Hrafnsson
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Der Brennmeister Lewis Hrafnsson löscht das Feuer unter dem letzten Kessel selbst.
+
+## Stichworte
+- Der Brennmeister Lewis Hrafnsson löscht das Feuer unter dem letzten Kessel selbst.
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Geschichtsbuch#Das Ende des Steinöls (1931)]]

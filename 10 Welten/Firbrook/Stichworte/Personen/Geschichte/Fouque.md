@@ -1,0 +1,31 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit: "1253–1253 (Jahreszahlen in den Fundstellen)"
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Gartenfeld"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Fouque
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Fouque aus dem Haus des Néel beruft sich auf das Blut der Eroberer.
+
+## Stichworte
+- Fouque zieht mit den Rittern des Vorlands von Süden heran;
+- Fouque fällt unter seinem Banner, Osbern wird vom Pferd geholt;
+- Fouque aus dem Haus des Néel beruft sich auf das Blut der Eroberer.
+- Fouque kommt mit den Rittern des Vorlands von Süden, Osbern mit den Burgmannen und den Bürgern, die zur Burg halten, aus der Stadt, Eporedorix mit den Kesselrittern und den Hirten von den Hängen.
+- Fouque und Osbern greifen einander zuerst an, denn jeder hält den anderen für den gefährlicheren.
+- Fouque fällt unter seinem Banner.
+- Im Spätherbst 1253 zieht das Heer des Fouque von Süden über sie heran; weiter draußen, auf den Totenmatten, wird die Schlacht geschlagen.
+
+## Verbunden mit
+- [[Osbern]] · [[Néel]] · [[Eporedorix]]
+
+## Fundstellen
+- [[Gebaeudefuehrer#ST-56 · Monument der Totenmatten · A]]
+- [[Geschichtsbuch#Die Totenmatten (1253)]]
+- [[Viertelband_Gartenfeld#1253 · Die Felder vor der Stadt]]

@@ -1,0 +1,24 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: ["Rotrou"]
+zeit:
+quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Meister Rotrou
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Baumeister ist Meister Rotrou, der den Bergfried aus Buckelquadern und den Hocheingang mit den Löwen baut.
+
+## Stichworte
+- Baumeister ist Meister Rotrou, der den Bergfried aus Buckelquadern und den Hocheingang mit den Löwen baut.
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]
+- [[Gebaeudefuehrer#ST-34 · Burg · G]]

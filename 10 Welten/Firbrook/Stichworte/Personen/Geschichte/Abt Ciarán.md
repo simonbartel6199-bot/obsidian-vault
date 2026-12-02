@@ -1,0 +1,30 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit:
+quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Abt Ciarán
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Über ihr steht ein Erker über zwei Geschosse mit dem Wappen des Abtes Ciarán: geviert, im ersten und vierten Feld das Wappen der Abtei, im zweiten und dritten auf Grün eine goldene Laterne, weil er Klosterstube und Hospiz weiterführt; darunter sein Wahlspruch LUX IN VALLE, „Licht im Tal“.
+
+## Stichworte
+- Über ihr steht ein Erker über zwei Geschosse mit dem Wappen des Abtes Ciarán: geviert, im ersten und vierten Feld das Wappen der Abtei, im zweiten und dritten auf Grün eine goldene Laterne, weil er Klosterstube und Hospiz weiterführt; darunter sein Wahlspruch LUX IN VALLE, „Licht im Tal“.
+- Der Konvent. Rund 60 Mönche leben hier nach der Regel des heiligen Benedikt, geleitet vom Abt; heute ist es Abt Ciarán.
+- Heute: Abt ist Ciarán.
+- Eingang: zur Gartenseite eine rote Tudortür mit gestuftem Gewände und Tudorrosen; darüber ein kantiger Erker über zwei Geschosse auf gestufter Konsole, mit Maßwerkbrüstung und dem Wappen des Abtes Ciarán: geviert aus dem Wappen der Abtei und einer goldenen Laterne auf Grün, darunter LUX IN VALLE.
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Bauwerksbuch_Kloster#8 · Abtshaus]]
+- [[Bauwerksbuch_Kloster#Nutzung heute]]
+- [[Bauwerksbuch_Kloster#Der Bau in Etappen]]
+- [[Gebaeudefuehrer#ST-30 · Kloster · G]]
+- [[Gebaeudefuehrer#Abtshaus]]

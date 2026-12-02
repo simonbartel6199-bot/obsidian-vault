@@ -1,0 +1,29 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit: "1253–1388 (Jahreszahlen in den Fundstellen)"
+quelle: ["Geschichtsbuch", "Ortsband_Neelville"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Turold
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Turold aus dem Haus des Néel hat nicht vergessen, dass seine Familie einmal nach der Burg greifen wollte.
+
+## Stichworte
+- Turold aus dem Haus des Néel hat nicht vergessen, dass seine Familie einmal nach der Burg greifen wollte.
+- Der soll den Pass besetzen, Turold soll ihm das Vorland öffnen, und gemeinsam wollen sie das Haus des Eporedorix stürzen.
+- Turold wird auf der Burg enthauptet.
+- Auf den Totenmatten zwischen Stadt und Vorland unterliegt das Haus des Néel 1253 dem Kesselritter Eporedorix; die Ordensritter verhindern, dass das Vorland geplündert wird. 1388 verbündet sich Turold aus dem Haus des Néel mit dem Fürsten jenseits des Salzpasses, wird verraten und enthauptet; das Haus verliert die Hälfte seiner Lehen.
+- Turold, verraten 1388
+
+## Verbunden mit
+- [[Néel]] · [[Eporedorix]]
+
+## Fundstellen
+- [[Geschichtsbuch#Der Verrat am Salzpass (1388)]]
+- [[Ortsband_Neelville#1253 und 1388 — Niederlage und Verrat]]
+- [[Ortsband_Neelville#3 · Struktur]]

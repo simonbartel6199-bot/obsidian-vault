@@ -1,0 +1,35 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: ["Moritasgos"]
+zeit: "1053–1053 (Jahreszahlen in den Fundstellen)"
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Ortsnamenregister"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Fürst Moritasgos
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirten werden erschlagen, Hütten verbrannt; Fürst Moritasgos setzt sich allein zwischen die Herden und teilt die Almen mit Grenzsteinen
+
+## Stichworte
+- Chr. · Die Almen: Die Hirten treiben im Sommer das Vieh hinauf; seit Moritasgos teilen Grenzsteine die Almen zwischen Vorland und Kessel.
+- Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirten werden erschlagen, Hütten verbrannt; Fürst Moritasgos setzt sich allein zwischen die Herden und teilt die Almen mit Grenzsteinen
+- Fürst Moritasgos herrscht über ein Haus, dem nur eine Halle geblieben ist.
+- Esunertos und neununddreißig seiner Männer werden an den Grenzsteinen auf der Alm gehängt, die einst Moritasgos gesetzt hatte.
+- Grenzsteine des Moritasgos
+- Alm an den Grenzsteinen des Moritasgos, Richtstätte der Aufständischen von 1053
+- Unterstand an der Ringstraße; an den Grenzsteinen des Moritasgos
+
+## Verbunden mit
+- [[Esunertos]]
+
+## Fundstellen
+- [[Gebaeudefuehrer#ST-48 · Almhütten · E]]
+- [[Geschichtsbuch#Zeitleiste]]
+- [[Geschichtsbuch#Der verschüttete Pass]]
+- [[Geschichtsbuch#Der Aufstand]]
+- [[Geschichtsbuch#Anhang · Benannte Orte]]
+- [[Ortsnamenregister#6 · Hütten]]
+- [[Ortsnamenregister#7 · Historische Orte]]

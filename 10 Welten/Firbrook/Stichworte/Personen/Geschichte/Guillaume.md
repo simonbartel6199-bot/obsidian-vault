@@ -1,0 +1,23 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit: "1316–1316 (Jahreszahlen in den Fundstellen)"
+quelle: ["Geschichtsbuch"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Guillaume
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Komtur Guillaume von der Kommende reitet zwischen den Linien hin und her, bis beide Seiten im Frühjahr 1316 einen Frieden schließen: Der Zoll geht zur Hälfte an die Stadt.
+
+## Stichworte
+- Komtur Guillaume von der Kommende reitet zwischen den Linien hin und her, bis beide Seiten im Frühjahr 1316 einen Frieden schließen: Der Zoll geht zur Hälfte an die Stadt.
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Geschichtsbuch#Der Säumerkrieg (1312–1316)]]

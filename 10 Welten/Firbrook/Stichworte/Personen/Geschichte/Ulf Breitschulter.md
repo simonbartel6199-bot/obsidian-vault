@@ -1,0 +1,35 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit: "1170–1170 (Jahreszahlen in den Fundstellen)"
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Ortsband_Neelville", "Viertelband_West"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Ulf Breitschulter
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Um 900 kommt Ulf Breitschulter, einst einer von Hrafns Männern, ein letztes Mal über den Pass, mit Frau, Kindern und dreißig Leuten.
+
+## Stichworte
+- um 1170 · Die Kirche der Fischer: An der Firwater westlich der späteren Mauer leben Fischer aus den Familien der Nordmänner, die um 900 mit Ulf Breitschulter gekommen sind.
+- um 900 · Die Nordmänner: Ulf Breitschulter siedelt am Hang darüber, die Familien wachsen zusammen.
+- Um 900 kommt Ulf Breitschulter, einst einer von Hrafns Männern, ein letztes Mal über den Pass, mit Frau, Kindern und dreißig Leuten.
+- Gunnhild, die Enkelin des Ulf Breitschulter, findet ihn und nimmt ihn auf.
+- Ulf Breitschulter, einst einer von Hrafns Männern, siedelt mit dreißig Leuten an den steilen Hängen über dem Vorland, die keiner wollte.
+- Aus den Familien der Nordmänner, die um 900 mit Ulf Breitschulter ins Tal kamen, ziehen einige an die Firwater westlich der Stadt.
+- Ulf Breitschulter, mit dessen Leuten um 900 die Fischer ins Tal kamen
+
+## Verbunden mit
+- [[Gunnhild]]
+
+## Fundstellen
+- [[Gebaeudefuehrer#ST-28 · Kirche · C]]
+- [[Gebaeudefuehrer#DV-01 · Das Bauerndorf mit seinen Bauernhöfen und Hofläden · E]]
+- [[Geschichtsbuch#Die Nordmänner bleiben]]
+- [[Geschichtsbuch#Der Mönch]]
+- [[Ortsband_Neelville#Um 900 — Die Nordmänner bleiben]]
+- [[Viertelband_West#Um 900 · Die Fischer an der Firwater]]
+- [[Viertelband_West#Die Straßen]]

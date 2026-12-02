@@ -1,0 +1,24 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: ["Onfroi"]
+zeit: "1150–1150 (Jahreszahlen in den Fundstellen)"
+quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Fürst Onfroi
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+um 1150 · Die Steinburg: Fürst Onfroi, ein Urenkel des Tancrède, baut Bergfried, Ringmauer, Torbau, Palas und Kapelle.
+
+## Stichworte
+- um 1150 · Die Steinburg: Fürst Onfroi, ein Urenkel des Tancrède, baut Bergfried, Ringmauer, Torbau, Palas und Kapelle.
+
+## Verbunden mit
+- [[Tancrède]]
+
+## Fundstellen
+- [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]
+- [[Gebaeudefuehrer#ST-34 · Burg · G]]

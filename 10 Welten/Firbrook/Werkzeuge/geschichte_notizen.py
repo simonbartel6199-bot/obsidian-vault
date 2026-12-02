@@ -1,0 +1,80 @@
+"""Schreibt Stichwortnotizen für die Personen in geschichte_namen.txt.
+Sucht jeden Namen in allen Bänden, sammelt die Sätze, in denen er vorkommt, mit Abschnitt.
+Aufruf im Ordner Werkzeuge: python3 geschichte_notizen.py"""
+import os, re, json, collections
+HIER=os.path.dirname(os.path.abspath(__file__))
+BAND=os.path.join(HIER,'..','claude'); ST=os.path.join(HIER,'..','Stichworte','Personen')
+MODERN={'Buch_der_Menschen_Firbrook','Buch_der_Menschen_Doerfer','Personenband_Feuerwehr','Namensregister_neutral'}
+TITEL=r'^(?:Fürst(?:in)?|Abt|Bischof|Bruder|Schwester|Mutter|Pfarrer(?:in)?|Meister|Baumeister|Dombaumeister|Glockengießer|Orgelbauer|Steinmetz|Bildhauer|Bürgermeister(?:in)?|Ritter) '
+def clean(h):
+    h=re.sub(r'\s*\*\((?:Entwurf|offen)\)\*','',h); return h.replace('**','').replace('*','').strip()
+personen=[]
+for l in open(os.path.join(HIER,'geschichte_namen.txt'),encoding='utf-8'):
+    l=l.strip()
+    if not l or l.startswith('#'): continue
+    teile=[t.strip() for t in l.split('|')]; name=teile[0]
+    alias=[a.strip() for a in teile[1].split(';')] if len(teile)>1 else []
+    kern=re.sub(TITEL,'',name)
+    such=list(dict.fromkeys([name,kern]+alias))
+    personen.append((name,alias,such))
+LEBEND0={p['name'] for p in json.load(open(os.path.join(HIER,'personen.json'),encoding='utf-8'))}
+LEBEND=LEBEND0|{re.sub(TITEL,'',n) for n in LEBEND0}
+volle={n for n,_,_ in personen}|{s for _,_,ss in personen for s in ss if ' ' in s}
+# Sätze aller Bände mit Abschnitt
+saetze=[]
+for fn in sorted(os.listdir(BAND)):
+    if not fn.endswith('.md'): continue
+    b=fn[:-3]; kopf=[None]*7
+    for l in open(os.path.join(BAND,fn),encoding='utf-8'):
+        l=l.rstrip('\n'); m=re.match(r'^(#{1,6}) (.*)',l)
+        if m:
+            lv=len(m.group(1)); kopf[lv]=m.group(2); kopf[lv+1:]=[None]*(6-lv); continue
+        if not l.strip() or set(l)<=set('|-: '): continue
+        ab=[k for k in kopf if k]; ab=clean(ab[-1]) if ab else ''
+        teile=[c.strip() for c in l.strip('|').split('|')] if l.startswith('|') else re.split(r'(?<=[.!?])\s+(?=[A-ZÄÖÜ„*])',l.lstrip('-> ').strip())
+        for t in teile:
+            t=t.strip()
+            if len(t)>12: saetze.append((b,ab,t.replace('**','')))
+n=0
+for name,alias,such in personen:
+    if name in LEBEND or re.sub(TITEL,'',name) in LEBEND: continue
+    treffer=[]
+    for b,ab,t in saetze:
+        for s in such:
+            if ' ' not in s and b in MODERN: continue
+            for m in re.finditer(r'(?<![\w-])'+re.escape(s)+r'(?![\w-])',t):
+                rest=t[m.end():m.end()+40]; nach=re.match(r' ([A-ZÄÖÜÓ][\w’\'-]+(?: [A-ZÄÖÜ][\w’\'-]+)?)',rest)
+                if ' ' not in s and nach and any((s+' '+nach.group(1)).startswith(v) for v in volle if v!=name and not v.endswith(s)): continue
+                treffer.append((b,ab,t)); break
+            else: continue
+            break
+    if not treffer: print('KEIN TREFFER',name); continue
+    jahre=[int(j) for _,_,t in treffer for j in re.findall(r'\b(1\d{3}|20[0-2]\d)\b',t)]
+    kern=re.sub(TITEL,'',name)
+    ordner='Heute' if any(re.search(re.escape(kern)+r' \(\d{1,3}\)',t) for _,_,t in treffer) else 'Geschichte'
+    ziel=os.path.join(ST,ordner,name+'.md')
+    if os.path.exists(ziel) and 'handgepflegt' in open(ziel,encoding='utf-8').read(400): continue
+    if ordner=='Heute' and os.path.exists(ziel): print('SCHON DA',name); continue
+    st=[]; fund=[]
+    for b,ab,t in treffer:
+        if t not in st: st.append(t)
+        f=f'[[{b}#{ab}]]' if ab else f'[[{b}]]'
+        if f not in fund: fund.append(f)
+    gb=[t for b,_,t in treffer if b=='Geschichtsbuch']
+    kurz=(gb or st)[0]
+    zeit=f'{min(jahre)}–{max(jahre)}' if jahre else ''
+    fm=['---','typ: person','welt: "[[Firbrook]]"',f'aliases: {json.dumps([a for a in alias if a!=name],ensure_ascii=False)}',
+        f'zeit: "{zeit} (Jahreszahlen in den Fundstellen)"' if zeit else 'zeit:',
+        'quelle: '+json.dumps(list(dict.fromkeys(b for b,_,_ in treffer)),ensure_ascii=False),
+        'tags: [firbrook, stichwort, person, geschichte, entwurf]','---']
+    body=[f'# {name}','','*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*','',
+          '## Kurz',kurz,'','## Stichworte']+['- '+s for s in st[:10]]
+    if len(st)>10: body.append(f'- … weitere {len(st)-10} Stellen in den Fundstellen')
+    andere=[]
+    for n2,_,ss2 in personen:
+        if n2==name or n2 in LEBEND: continue
+        if any(re.search(r'(?<![\w-])'+re.escape(x)+r'(?![\w-])',t) for x in ss2 for t in st): andere.append(n2)
+    body+=['','## Verbunden mit','- '+' · '.join(f'[[{a}]]' for a in andere),'','## Fundstellen']+['- '+f for f in fund]
+    os.makedirs(os.path.dirname(ziel),exist_ok=True)
+    open(ziel,'w',encoding='utf-8').write('\n'.join(fm+body)+'\n'); n+=1
+print(n,'Notizen')

@@ -1,0 +1,180 @@
+# Historische Personen (von Hand aus Geschichtsbuch, Bauwerksbüchern und Gebäudeführer gesammelt)
+# Eine Zeile je Person: Notizname | weitere Schreibweisen (mit ; getrennt)
+Fürstin Rhiannon | Rhiannon
+Herluin
+Edmond Aubry | Aubry
+Abt Étienne | Étienne
+Waleran
+Fürst Viridomaros | Viridomaros
+Vepotalos
+Ulf Breitschulter
+Turold
+Toutorix
+Toutissa
+Dombaumeister Tomos | Tomos
+Tasgetios
+Tancrède
+Smertula
+Shona MacPhail
+Abt Serlo | Serlo
+Seren Ó Riain
+Senovira
+Segovesos
+Ruth MacEachern
+Ruairidh MacLachlan
+Rory MacAskill
+Roderick Lamont
+Fürst Rhydian | Rhydian
+Fürst Rhodri | Rhodri
+René Gaillard
+Osian Lovel
+Osbern
+Néel | Ritter Néel
+Nuala
+Niall
+Fürst Nertomaros | Nertomaros
+Murray MacCrimmon
+Morven
+Fürst Moritasgos | Moritasgos
+Fürst Merfyn | Merfyn
+Maud Rennie
+Mathieu
+Martha Dunne
+Malcolm
+Mairi
+Mahaut
+Ludwig Hartmann
+Lucterios
+Baumeister Lorcan | Lorcan
+Fürstin Litumara | Litumara
+Litaviccos
+Lewis Hrafnsson
+Leopold Malet
+Lachlan MacAulay
+Konrad Gebhardt
+Ketil
+Keith Ulfsson
+Josce
+Isobel
+Isla
+Isabeau Fitz-Néel | Isabeau
+Abt Ilbert | Ilbert
+Abt Ignace | Ignace
+Iestyn MacEachern
+Fürst Idris | Idris
+Iantumara
+Huw
+Hugues Fitz-Néel
+Hrafn Ketilsson
+Bürgermeister Hector | Hector
+Hamon
+Hamish
+Gunnhild
+Guillaume
+Gregor Urquhart
+Graham | Bürgermeister Graham
+Gobannitios
+Gillian Talbot
+Fürst Gethin | Gethin
+Geoffroi
+Gavin MacKinlay
+Gautier
+Friedrich Lindemann
+Fraser MacIver
+Fouque
+Florent
+Fionnán
+Ffion MacRory
+Fernand Delattre
+Fürst Eudes | Eudes
+Euan MacNicol
+Esunertos
+Eporedorix
+Fürst Emrys | Emrys
+Fürstin Elen | Elen
+Fürst Dumnorix | Dumnorix
+Drogo
+Diviciacos
+Fürst Dewi | Dewi
+Deirdre Ó Laoghaire
+Abt Declan | Declan
+Dagodubnos
+Céleste
+Bischof Cormac | Cormac
+Commios
+Colm Ó Maolagáin
+Colin Sweeney
+Cathal MacEachern
+Cassicos
+Bischof Camulogenos | Camulogenos
+Bruder Colmán | Colmán
+Bruder Colmán der Jüngere | Colmán der Jüngere
+Bruder Brendan
+Bruder Baudri | Baudri
+Bronwen Ó Ceallaigh
+Bridget Maxwell
+Schwester Branwen | Branwen
+Blandovika
+Benoît Crespin
+Baptiste Picot
+Archibald Pantulf
+Abt Aodh | Aodh
+Angus
+Ambroise
+Alun
+Bischof Aled | Aled
+Albert Peverel
+Alastair MacGlashan
+Agnes McQueen
+Aelis
+Abt Adrien | Adrien
+Glockengießer Madoc | Madoc
+Bruder Dominic
+Pfarrer Dónal | Dónal
+Orgelbauer Ivor | Ivor
+Orgelbauer Blaise | Blaise
+Bruder Ithel
+Bruder Hanno
+Bruder Gregory
+Pfarrer Proinsias | Proinsias
+Malvina Ó Dubhghaill
+Wilfred Crowther
+Cuthbert Haworth
+Steinmetz Cináed | Cináed
+Ylva Rousseau
+Conor Lessard
+Meister Rotrou | Rotrou
+Meister Richer | Richer
+Meister Peredur | Peredur
+Meister Barthélemy | Barthélemy
+Fürst Onfroi | Onfroi
+Catriona Basset
+Dombaumeister Maredudd | Maredudd
+Bruder Ludger
+Bruder Fergan
+Solveig Sveinsson
+Reginald Pemberton
+Baumeister Glyn | Glyn
+Prosper Mauduit
+Schwester Yara
+Tabea Reinhardt
+Pfarrer Séamus | Séamus
+Ciarán Lebrun
+Mutter Hortense
+Meister Gwilyn | Gwilyn
+Gwladys Penry
+Glenys Paynel
+Cyril Marmion
+Bildhauer Gwrhyd | Gwrhyd
+Baumeister Baudouin | Baudouin
+Mavis Talbot
+Lorna Ogilvy
+Ailsa Ramsden
+Iain Ashby
+Hippolyte de la Haye
+Abt Ciarán
+Bruder Lionel
+Bruder Jonte
+Uxela
+Cattavo
+Évrard

@@ -5,7 +5,7 @@ aliases: [Rhiannon]
 liegt_in: "[[Burg]]"
 zeit: "um 1403–1470 (1420 siebzehn, 1470 siebenundsechzig Jahre alt), Fürstin 1420–1470"
 quelle: Geschichtsbuch
-tags: [firbrook, stichwort, entwurf]
+tags: [firbrook, stichwort, person, geschichte, entwurf, handgepflegt]
 ---
 # Fürstin Rhiannon
 

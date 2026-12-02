@@ -1,0 +1,29 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit: "1848–1848 (Jahreszahlen in den Fundstellen)"
+quelle: ["Buch_der_Menschen_Firbrook", "Geschichtsbuch", "Viertelband_Nord"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Gregor Urquhart
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Sieben Menschen sterben vor dem Tor: der Schmied Roderick Lamont, die Weberin Bridget Maxwell, der Säumer Gregor Urquhart, die Wäscherin Agnes McQueen, die Lehrerin Martha Dunne von der Mädchenschule der Isla, der Gerber René Gaillard und der sechzehnjährige Lehrling Colin Sweeney; am Burgweg erinnert ein Gedenkstein an sie.
+
+## Stichworte
+- Seumas Urquhart (77), Schäfer — hält die älteste Herde der Unterstadt und ist ein Nachfahre von Gregor Urquhart, dem Säumer, der 1848 vor dem Burgtor starb.
+- Sieben Menschen sterben vor dem Tor: der Schmied Roderick Lamont, die Weberin Bridget Maxwell, der Säumer Gregor Urquhart, die Wäscherin Agnes McQueen, die Lehrerin Martha Dunne von der Mädchenschule der Isla, der Gerber René Gaillard und der sechzehnjährige Lehrling Colin Sweeney; am Burgweg erinnert ein Gedenkstein an sie.
+- Sieben sterben: der Schmied Roderick Lamont, die Weberin Bridget Maxwell, der Säumer Gregor Urquhart, die Wäscherin Agnes McQueen, die Lehrerin Martha Dunne von der Mädchenschule der Isla, der Gerber René Gaillard und der sechzehnjährige Lehrling Colin Sweeney.
+- dem Säumer Gregor Urquhart (einer der Sieben von 1848)
+
+## Verbunden mit
+- [[Roderick Lamont]] · [[René Gaillard]] · [[Martha Dunne]] · [[Isla]] · [[Colin Sweeney]] · [[Bridget Maxwell]] · [[Agnes McQueen]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]
+- [[Geschichtsbuch#Der Bürgeraufstand (1848)]]
+- [[Viertelband_Nord#1848 · Vor dem Burgtor]]
+- [[Viertelband_Nord#Die Straßen]]

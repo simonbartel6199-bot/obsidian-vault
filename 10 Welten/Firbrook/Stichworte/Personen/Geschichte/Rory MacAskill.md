@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit: "1952–1953 (Jahreszahlen in den Fundstellen)"
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Rory MacAskill
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Der Bergführer Rory MacAskill zieht mit Freiwilligen, Sonden und Schaufeln von Hang zu Hang und holt in diesem Winter dreiundzwanzig Menschen lebend aus dem Schnee.
+
+## Stichworte
+- 1952–1953 · Nach dem Lawinenwinter: Rory MacAskill und die neue Bergwacht bauen zwei Schutzhütten aus Stein mit Winterraum, damit niemand mehr im Sturm draußen bleiben muss: die Sturmkappenhütte im Westen und die Morgenfeuerhütte im Osten.
+- Der Bergführer Rory MacAskill zieht mit Freiwilligen, Sonden und Schaufeln von Hang zu Hang und holt in diesem Winter dreiundzwanzig Menschen lebend aus dem Schnee.
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Gebaeudefuehrer#ST-52 · Schutzhütten · E]]
+- [[Geschichtsbuch#Der Lawinenwinter (1951)]]

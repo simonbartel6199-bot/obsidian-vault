@@ -1,0 +1,29 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit: "1180–1180 (Jahreszahlen in den Fundstellen)"
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nord"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Smertula
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Um 1180 stellt Smertula, die Witwe eines Säumers, an der Straße zwischen der Unterstadt und dem Turm des Fürsten einen festen Stand auf, an dem sie Salz, Wolle und Käse tauscht.
+
+## Stichworte
+- um 1180 · Der Markt: Smertula hält den ersten Markt zwischen der Unterstadt und dem alten Turm; daraus wird der Platz.
+- Um 1180 stellt Smertula, die Witwe eines Säumers, an der Straße zwischen der Unterstadt und dem Turm des Fürsten einen festen Stand auf, an dem sie Salz, Wolle und Käse tauscht.
+- Am Weg zwischen Unterstadt und Rotem Turm stellt Smertula, die Witwe eines Säumers, ihren Stand auf; daraus wird der Markt, um den die Normannen ihre Stadt bauen.
+- Smertula, die um 1180 den ersten Stand am Markt aufstellte
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Gebaeudefuehrer#ST-09 · Hauptplatz mit barockem Brunnen · B]]
+- [[Geschichtsbuch#Der Markt unter der Burg]]
+- [[Viertelband_Nord#Um 1180 · Die Unterstadt und die neue Stadt]]
+- [[Viertelband_Nord#Die Straßen]]

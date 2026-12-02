@@ -1,0 +1,23 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit:
+quelle: ["Geschichtsbuch"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Alastair MacGlashan
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Alastair MacGlashan, der Leiter der Bergwacht, versorgt es mit seinen Leuten zu Fuß und mit dem Hubschrauber mit Brot, Medikamenten und Heizöl.
+
+## Stichworte
+- Alastair MacGlashan, der Leiter der Bergwacht, versorgt es mit seinen Leuten zu Fuß und mit dem Hubschrauber mit Brot, Medikamenten und Heizöl.
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Geschichtsbuch#Der Lawinenwinter (1999)]]

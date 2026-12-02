@@ -1,0 +1,25 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: ["Baudouin"]
+zeit: "1596–1601 (Jahreszahlen in den Fundstellen)"
+quelle: ["Gebaeudefuehrer"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Baumeister Baudouin
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Baumeister ist Baudouin, ein Meister aus dem Nordwesten, der die bunten Giebel und Voluten seiner Heimat mitbringt und mit dem Stil des Tals verschmilzt.
+
+## Stichworte
+- Baumeister ist Baudouin, ein Meister aus dem Nordwesten, der die bunten Giebel und Voluten seiner Heimat mitbringt und mit dem Stil des Tals verschmilzt.
+- 1596–1601 · Die Ratswaage: Während das Rathaus entsteht, baut Baumeister Baudouin daneben die Waage der Stadt; hier wird jede Ware vom Markt gewogen und verzollt.
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Gebaeudefuehrer#ST-08 · Rathaus · A]]
+- [[Gebaeudefuehrer#ST-14 · Bürgerbüro · B]]

@@ -1,0 +1,31 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit: "1871–1938 (Jahreszahlen in den Fundstellen)"
+quelle: ["Geschichtsbuch", "Vereinsbuch_Fussball", "Viertelband_Ost"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Ruairidh MacLachlan
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Um 1900 gründet der Bahnarbeiter Ruairidh MacLachlan mit Kollegen aus dem Bahnbetriebswerk, Turnern und ein paar Kurgästen, die das Spiel aus ihren Heimatstädten kennen, einen Fußballverein.
+
+## Stichworte
+- Um 1900 gründet der Bahnarbeiter Ruairidh MacLachlan mit Kollegen aus dem Bahnbetriebswerk, Turnern und ein paar Kurgästen, die das Spiel aus ihren Heimatstädten kennen, einen Fußballverein.
+- 1900 von Ruairidh MacLachlan
+- Ruairidh MacLachlan (1871–1938), Rangierer, später Lokführer im Bahnbetriebswerk, Sohn eines Hirten aus dem Vorland, Vorturner im Turnverein.
+- Gründung am ersten Adventssonntag im Hinterzimmer des Crooked Lantern durch Ruairidh MacLachlan
+- Ruairidh MacLachlan, der um 1900 den Fußballverein gründete
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Geschichtsbuch#Der Verein (um 1900)]]
+- [[Vereinsbuch_Fussball#Kapitel 1 · Steckbrief]]
+- [[Vereinsbuch_Fussball#Gründer und Anlass]]
+- [[Vereinsbuch_Fussball#Zeitleiste]]
+- [[Viertelband_Ost#Die Straßen]]

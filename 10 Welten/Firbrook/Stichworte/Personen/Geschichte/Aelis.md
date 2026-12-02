@@ -1,0 +1,24 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit:
+quelle: ["Geschichtsbuch"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Aelis
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Aelis, die Tochter des Waleran aus dem Haus des Néel, wird mit Segovesos verheiratet, einem Ritter aus dem Kessel.
+
+## Stichworte
+- Aelis, die Tochter des Waleran aus dem Haus des Néel, wird mit Segovesos verheiratet, einem Ritter aus dem Kessel.
+- Aelis und Segovesos leben vierzig Jahre zusammen, und sie sollen bis zuletzt nie Käse gegessen haben.
+
+## Verbunden mit
+- [[Waleran]] · [[Segovesos]] · [[Néel]]
+
+## Fundstellen
+- [[Geschichtsbuch#Die Hochzeit (1236)]]

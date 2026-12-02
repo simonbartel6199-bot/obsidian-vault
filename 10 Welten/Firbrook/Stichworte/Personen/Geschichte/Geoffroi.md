@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit: "1188–1200 (Jahreszahlen in den Fundstellen)"
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Geoffroi
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Im Jahr 1188 beschließt der Burgmann Geoffroi, dass auch Ritter künftig Brückenzoll zahlen, und zwar für jedes Pferd.
+
+## Stichworte
+- um 1200 · Das Steinhaus: Der Burgmann Geoffroi baut sich ein Haus aus Stein, eines der ersten der Stadt.
+- Im Jahr 1188 beschließt der Burgmann Geoffroi, dass auch Ritter künftig Brückenzoll zahlen, und zwar für jedes Pferd.
+- Geoffroi lässt sie an beiden Enden sperren.
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Gebaeudefuehrer#ST-17 · Bibliothek · A]]
+- [[Geschichtsbuch#Der Brückenkrieg (1188)]]

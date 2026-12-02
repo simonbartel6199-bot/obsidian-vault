@@ -1,0 +1,51 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: ["Ritter Néel"]
+zeit: "1150–1906 (Jahreszahlen in den Fundstellen)"
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Ortsband_Neelville", "Ortsnamenregister"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Néel
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Der erste und bekannteste von ihnen ist Néel, der ein Lehen im Vorland erhält und dort einen festen Hof baut.
+
+## Stichworte
+- 1903–1906 · Das Grandhotel: Hugues Fitz-Néel, Erbe des alten Hauses Néel, baut am Kurpark das größte der Kurhotels.
+- Der erste und bekannteste von ihnen ist Néel, der ein Lehen im Vorland erhält und dort einen festen Hof baut.
+- Drei Parteien stehen sich gegenüber: das Haus des Néel im Vorland, die Ritter mit Lehen im Kessel, die von keltischen Familien abstammen, und die Burgmannen, die in der Stadt unter der Burg sitzen und dem Fürsten dienen.
+- Das Haus des Néel und die Burgmannen stammen von den Normannen ab, die es vor hundert Jahren erobert haben.
+- Hamon, der Sohn des Néel, besitzt den größten Stier im Tal, ein schwarzes Tier, das man bis zum Kessel brüllen hört.
+- Josce aus dem Haus des Néel antwortet, im Kessel könne man Käse und Ziegen ohnehin nicht unterscheiden.
+- Aelis, die Tochter des Waleran aus dem Haus des Néel, wird mit Segovesos verheiratet, einem Ritter aus dem Kessel.
+- Zum ersten Mal ziehen Ritter aus allen drei Lagern gemeinsam aus: Kesselritter, Ritter aus dem Haus des Néel, Burgmannen der Stadt und die Ordensbrüder unter ihrem Komtur Herluin.
+- Fouque aus dem Haus des Néel beruft sich auf das Blut der Eroberer.
+- Sie wollen die Höfe des Hauses Néel plündern, für die Käsefehde, für die Galgenalm und für zweihundert Jahre unter den Eroberern.
+- … weitere 16 Stellen in den Fundstellen
+
+## Verbunden mit
+- [[Herluin]] · [[Waleran]] · [[Turold]] · [[Segovesos]] · [[Josce]] · [[Hugues Fitz-Néel]] · [[Hamon]] · [[Fouque]] · [[Eporedorix]] · [[Aelis]]
+
+## Fundstellen
+- [[Gebaeudefuehrer#ST-60 · Kurhotel · A]]
+- [[Geschichtsbuch#Burg, Lehen und Ritter]]
+- [[Geschichtsbuch#8 · Die Ritterfehden]]
+- [[Geschichtsbuch#Der Stier (1174)]]
+- [[Geschichtsbuch#Die Käsefehde (1219)]]
+- [[Geschichtsbuch#Die Hochzeit (1236)]]
+- [[Geschichtsbuch#Das Kreuz (1245–1250)]]
+- [[Geschichtsbuch#Die Totenmatten (1253)]]
+- [[Geschichtsbuch#Der Landfrieden (1290)]]
+- [[Geschichtsbuch#Das Monument (1353)]]
+- [[Geschichtsbuch#Der Verrat am Salzpass (1388)]]
+- [[Geschichtsbuch#Die Bergrennen (ab 1905)]]
+- [[Ortsband_Neelville#1 · Überblick]]
+- [[Ortsband_Neelville#Um 1150 — Das Lehen des Néel]]
+- [[Ortsband_Neelville#1253 und 1388 — Niederlage und Verrat]]
+- [[Ortsband_Neelville#3 · Struktur]]
+- [[Ortsnamenregister#Ortsnamenregister]]
+- [[Ortsnamenregister#1 · Siedlungen]]
+- [[Ortsnamenregister#7 · Historische Orte]]

@@ -1,0 +1,27 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit: "1817–1817 (Jahreszahlen in den Fundstellen)"
+quelle: ["Geschichtsbuch", "Ortsband_Glenhaven", "Viertelband_Ost"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Fraser MacIver
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Der Bauer Fraser MacIver aus dem Kessel bekränzt seinen ersten Erntewagen mit Ähren, Bändern und Tannengrün und fährt ihn durch die ganze Stadt bis vor die Kathedrale.
+
+## Stichworte
+- Der Bauer Fraser MacIver aus dem Kessel bekränzt seinen ersten Erntewagen mit Ähren, Bändern und Tannengrün und fährt ihn durch die ganze Stadt bis vor die Kathedrale.
+- Fraser MacIver, der 1817 den ersten Erntewagen bekränzte
+- Fraser MacIver aus dem Kessel, der 1817 den ersten Erntewagen bekränzte
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Geschichtsbuch#Die Klosterstube und der Erntewagen (1817)]]
+- [[Ortsband_Glenhaven#3 · Struktur]]
+- [[Viertelband_Ost#Die Straßen]]

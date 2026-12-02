@@ -1,0 +1,33 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: ["Aubry"]
+zeit: "1903–1908 (Jahreszahlen in den Fundstellen)"
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Viertelband_Nordwest"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Edmond Aubry
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Bürgermeister Edmond Aubry will kein weiteres Hinterhaus, sondern ein Haus, das zeigt, dass die Stadt vor ihrer Mauer angekommen ist.
+
+## Stichworte
+- 1908 · Der Aubry-Ring: Auf Betreiben von Bürgermeister Edmond Aubry legt die Stadt den Aubry-Ring an, der die Stadtteile vor der Mauer verbindet und seinen Namen trägt; der Ingenieur Archibald Pantulf baut die Brücke passend zu den Grachten.
+- Bürgermeister Edmond Aubry holt dafür den Baumeister Fernand Delattre aus dem Nordwesten ins Tal.
+- Bürgermeister Edmond Aubry will kein weiteres Hinterhaus, sondern ein Haus, das zeigt, dass die Stadt vor ihrer Mauer angekommen ist.
+- Bürgermeister Edmond Aubry setzt im Rat einen zweiten Ring durch, auf halbem Weg zwischen Mauer und Feldern, der alle Stadtteile miteinander verbindet.
+- 1903–1906 · Die Stadtverwaltung. Bürgermeister Edmond Aubry lässt von Baumeister Fernand Delattre gegenüber dem Amtshaus der Stadtwache die Stadtverwaltung bauen, das erste Prachthaus vor der Mauer.
+- Für die vielen Gäste baut die Stadt Trinkhalle und Wandelhalle, das Brunnenhaus an der Quelle und das Kurhaus; Gärtnermeister Struan Kincaid gestaltet den Kurpark neu. 1903–1906 folgen gegenüber dem Nordtor des Parks das Kurhotel und an der Ategnatastraße die Stadtverwaltung, für die Bürgermeister Edmond Aubry den Baumeister Fernand Delattre holt.
+
+## Verbunden mit
+- [[Fernand Delattre]] · [[Archibald Pantulf]]
+
+## Fundstellen
+- [[Gebaeudefuehrer#ST-25 · Brücke des Aubry-Rings über den Mühlkanal · C]]
+- [[Gebaeudefuehrer#ST-62 · Stadtverwaltung · A]]
+- [[Geschichtsbuch#Das erste Prachthaus vor der Mauer (1903–1906)]]
+- [[Geschichtsbuch#Der Aubry-Ring vor der Mauer (1908)]]
+- [[Organisationsband_Stadtverwaltung#2 · Geschichte]]
+- [[Viertelband_Nordwest#1892–1906 · Die Kur]]

@@ -1,0 +1,27 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit: "1051–1053 (Jahreszahlen in den Fundstellen)"
+quelle: ["Geschichtsbuch", "Ortsband_Glenhaven"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Esunertos
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Angeführt wird er von Esunertos aus dem Kessel.
+
+## Stichworte
+- Angeführt wird er von Esunertos aus dem Kessel.
+- Im Frühjahr 1053 verrät ein Hirte das Versteck des Esunertos in einer Höhle oberhalb des Kessels.
+- Esunertos und neununddreißig seiner Männer werden an den Grenzsteinen auf der Alm gehängt, die einst Moritasgos gesetzt hatte.
+- Esunertos aus dem Kessel, Anführer des Aufstands 1051 bis 1053
+
+## Verbunden mit
+- [[Fürst Moritasgos]]
+
+## Fundstellen
+- [[Geschichtsbuch#Der Aufstand]]
+- [[Ortsband_Glenhaven#3 · Struktur]]

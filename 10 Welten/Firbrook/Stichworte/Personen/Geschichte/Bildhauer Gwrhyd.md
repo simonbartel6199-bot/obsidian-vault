@@ -1,0 +1,23 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: ["Gwrhyd"]
+zeit: "1428–1465 (Jahreszahlen in den Fundstellen)"
+quelle: ["Gebaeudefuehrer"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Bildhauer Gwrhyd
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+um 1465 · Das Standbild: Rat und Bürger stiften es gegen Ende ihrer Regentschaft; der Bildhauer Gwrhyd arbeitet nach dem Bildnis von 1428.
+
+## Stichworte
+- um 1465 · Das Standbild: Rat und Bürger stiften es gegen Ende ihrer Regentschaft; der Bildhauer Gwrhyd arbeitet nach dem Bildnis von 1428.
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Gebaeudefuehrer#ST-57 · Rhiannonplatz mit dem Standbild der Fürstin · A]]

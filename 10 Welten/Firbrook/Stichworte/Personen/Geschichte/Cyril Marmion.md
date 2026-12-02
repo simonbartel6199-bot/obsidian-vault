@@ -1,0 +1,23 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit:
+quelle: ["Gebaeudefuehrer"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Cyril Marmion
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Ingenieur Cyril Marmion baut sie neu, passend zu den Häusern der Diviciacosstraße, in Backstein und Haustein.
+
+## Stichworte
+- Ingenieur Cyril Marmion baut sie neu, passend zu den Häusern der Diviciacosstraße, in Backstein und Haustein.
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Gebaeudefuehrer#ST-12 · Kanalbrücken der Hauptstraßen · B]]

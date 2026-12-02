@@ -1,0 +1,31 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit: "1899–1900 (Jahreszahlen in den Fundstellen)"
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Vereinsbuch_Fussball", "Viertelband_Nord"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Euan MacNicol
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Der Ingenieur Euan MacNicol, ein Sohn der Unterstadt, der in der Fremde studiert hat, verlegt die Leitungen bis in die Altstadt.
+
+## Stichworte
+- 1900 · Die Pumpe: Euan MacNicol schließt den Turm an das neue Kraftwerk an.
+- 1899 · Das Kraftwerk: Der Ingenieur Euan MacNicol baut das Kraftwerk in rotem Backstein mit hohem Schornstein; am ersten Adventssonntag 1900 legt er auf dem Markt den Hebel um.
+- Der Ingenieur Euan MacNicol, ein Sohn der Unterstadt, der in der Fremde studiert hat, verlegt die Leitungen bis in die Altstadt.
+- Gründung am ersten Adventssonntag 1900 im Hinterzimmer des Pubs The Crooked Lantern am Bahnhof, am Abend, an dem Euan MacNicol die ersten elektrischen Lichter einschaltet: „Das Tal bekam an einem Abend Licht und einen Verein.“
+- Euan MacNicol, dem Sohn der Unterstadt, der 1900 das Licht brachte
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Gebaeudefuehrer#ST-11 · Wasserturm · B]]
+- [[Gebaeudefuehrer#ST-45 · Heizkraftwerk · B]]
+- [[Geschichtsbuch#Das Licht (1899–1900)]]
+- [[Vereinsbuch_Fussball#Gründer und Anlass]]
+- [[Viertelband_Nord#Die Straßen]]

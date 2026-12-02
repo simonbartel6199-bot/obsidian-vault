@@ -1,0 +1,30 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: ["Declan"]
+zeit: "1817–1817 (Jahreszahlen in den Fundstellen)"
+quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nordwest"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Abt Declan
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Noch im selben Frühjahr öffnet Abt Declan die Klosterstube: Jeden Mittag gibt es Suppe und Brot, für jeden, der kommt, ohne Frage nach Name und Herkunft.
+
+## Stichworte
+- 1817 · Die Klosterstube: Abt Declan gibt jeden Mittag Suppe und Brot aus, für jeden, der kommt.
+- Noch im selben Frühjahr öffnet Abt Declan die Klosterstube: Jeden Mittag gibt es Suppe und Brot, für jeden, der kommt, ohne Frage nach Name und Herkunft.
+- Im Hungerfrühjahr 1817 öffnet Abt Declan die Klosterstube und gibt jeden Mittag Suppe und Brot an alle, ohne Frage nach Name und Herkunft; am ersten Tag kommen dreihundert.
+- Abt Declan, der 1817 die Klosterstube öffnete
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Bauwerksbuch_Kloster#Der Bau in Etappen]]
+- [[Gebaeudefuehrer#ST-30 · Kloster · G]]
+- [[Geschichtsbuch#Die Klosterstube und der Erntewagen (1817)]]
+- [[Viertelband_Nordwest#1811–1817 · Krankenpflege und Klosterstube]]
+- [[Viertelband_Nordwest#Die Straßen]]

@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit:
+quelle: ["Geschichtsbuch", "Ortsnamenregister"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Gunnhild
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Gunnhild, die Enkelin des Ulf Breitschulter, findet ihn und nimmt ihn auf.
+
+## Stichworte
+- Gunnhild, die Enkelin des Ulf Breitschulter, findet ihn und nimmt ihn auf.
+- Gunnhild lässt sich als Erste von ihm taufen, und mit ihr ihr ganzer Hof.
+- Berggasthaus (Kategorie III); hier fand Gunnhild um 960 den halb erfrorenen Fionnán
+
+## Verbunden mit
+- [[Ulf Breitschulter]] · [[Fionnán]]
+
+## Fundstellen
+- [[Geschichtsbuch#Der Mönch]]
+- [[Ortsnamenregister#6 · Hütten]]

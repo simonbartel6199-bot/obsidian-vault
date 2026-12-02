@@ -1,0 +1,31 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit: "1918–1920 (Jahreszahlen in den Fundstellen)"
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nordwest"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Shona MacPhail
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Oberschwester Shona MacPhail hält das Krankenhaus zwei Winter lang am Laufen, als die Hälfte der Schwestern selbst krank im Bett liegt.
+
+## Stichworte
+- 1918–1920 · Die Grippe: Oberschwester Shona MacPhail hält das Haus zwei Winter lang am Laufen.
+- Oberschwester Shona MacPhail hält das Krankenhaus zwei Winter lang am Laufen, als die Hälfte der Schwestern selbst krank im Bett liegt.
+- In den Grippewintern 1918–1920 hält Oberschwester Shona MacPhail das Haus am Laufen.
+- Die Firwater tritt über die Ufer, der Mühlkanal steigt über den Uferweg in die Gärten der Cottages; Oberschwester Shona MacPhail, die schon die Grippewinter durchgestanden hat, lässt die Kranken aus den unteren Geschossen der Pavillons nach oben tragen und keinen einzigen verlegen.
+- Oberschwester Shona MacPhail, die das Krankenhaus durch die Grippewinter und das Hochwasser brachte
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Gebaeudefuehrer#ST-31 · Krankenhaus · A]]
+- [[Geschichtsbuch#Die Grippe (1918–1920)]]
+- [[Viertelband_Nordwest#1902–1930 · Das Krankenhaus]]
+- [[Viertelband_Nordwest#1927 · Das Hochwasser]]
+- [[Viertelband_Nordwest#Die Straßen]]

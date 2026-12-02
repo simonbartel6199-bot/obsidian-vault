@@ -1,0 +1,30 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+zeit: "1938–1996 (Jahreszahlen in den Fundstellen)"
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Nahverkehr"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Friedrich Lindemann
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Im Jahr 1938 baut der Ingenieur Friedrich Lindemann eine Seilbahn auf den breitesten Gipfel über der Stadt, mit möglichst wenigen Stützen, damit der Berg so bleibt, wie er ist.
+
+## Stichworte
+- 1938 · Die Bahn: Der Ingenieur Friedrich Lindemann baut sie mit möglichst wenigen Stützen und fährt die erste Gondel selbst.
+- Im Jahr 1938 baut der Ingenieur Friedrich Lindemann eine Seilbahn auf den breitesten Gipfel über der Stadt, mit möglichst wenigen Stützen, damit der Berg so bleibt, wie er ist.
+- Orlaith Noonan (38), Betriebsleiterin Seilbahn — fährt jeden Morgen die erste Kabine selbst, wie einst Friedrich Lindemann.
+- Die Bahn. Pendelbahn in zwei Abschnitten mit Tal-, Mittel- und Bergstation, erbaut 1938 von Friedrich Lindemann, nach dem Unglück von 1994 bis 1996 erneuert; Stationen, Stützen und Kabinen stehen im Gebäudeführer (ST-46).
+- Friedrich Lindemann, der die Bahn baute und die erste Gondel selbst fuhr
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Gebaeudefuehrer#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]
+- [[Geschichtsbuch#Die Seilbahn (1938)]]
+- [[Themenband_Nahverkehr#2 · Die Verkehrsbetriebe]]
+- [[Themenband_Nahverkehr#6 · Die Seilbahn]]
