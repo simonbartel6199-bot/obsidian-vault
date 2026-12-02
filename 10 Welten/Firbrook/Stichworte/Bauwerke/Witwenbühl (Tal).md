@@ -1,13 +1,14 @@
 ---
 typ: bauwerk
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["Witwenbühl"]
+liegt_in: "[[Tal]]"
 koordinaten: "x 17.300 m · y 9.000 m"
 kapitel_geschichte: "3"
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, benannter-ort, entwurf]
 ---
-# Witwenbühl
+# Witwenbühl (Tal)
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
@@ -17,6 +18,9 @@ Grabhügel der Gründerin
 ## Stichworte
 - Ihr Grab ist der älteste Ort der Stadt, der Hügel heißt bis heute Witwenbühl.
 - Sie nennen sich Ategnatoi, die Kinder der Ategnata, nach der Gründerin im Witwenbühl.
+
+## Verbunden mit
+- [[Tal]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

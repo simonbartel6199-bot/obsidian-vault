@@ -4,7 +4,7 @@
 Teilgebiete (Gliederung der Viertelbände) -> Stichworte/Stadtteile und Orte/
 Benannte Orte (Geschichtsbuch, Anhang; Caisteal Nèill) -> Stichworte/Bauwerke/
 Entscheidungen Simon 02.12.2026: Teilgebiete bekommen eigene Notizen; benannte
-Orte gehören zu den Bauwerke. Teilgebiete, die schon als Ensemble im
+Orte gehören zu den Bauwerken; ihr Ort (Tal, Gebirge) nach der Karte (Stadtplan_Skript.py: Talboden-Maske floor). Teilgebiete, die schon als Ensemble im
 Gebäudeführer stehen (Bahnhofsviertel, Kanalviertel, Wohngebiet am Rand,
 Wohngebiet Unterstadt, Fachwerkviertel = ST-39, Holzhäuser = ST-40), bekommen
 keine zweite Notiz; die Viertelnotiz verlinkt das Ensemble.
@@ -38,15 +38,15 @@ ENSEMBLE = {'Gartenfeld': ['Bahnhofsviertel (Gartenfeld)', 'Kanalviertel (Garten
             'Fischerwiek': ['Wohngebiet Fischerwiek'], 'Klosterbrunn': ['Wohngebiet Klosterbrunn']}
 
 BENANNT = [
-    ('Witwenbühl', r'Witwenbühl', None, 'Geschichtsbuch', []),
-    ('Andekamsbrücke', r'Andekamsbrücke', None, 'Geschichtsbuch', []),
-    ('Grenzsteine des Moritasgos', r'Grenzsteine', None, 'Geschichtsbuch', []),
-    ('Galgenalm', r'Galgenalm', None, 'Geschichtsbuch', []),
-    ('Mauerreste des ersten Klosters', r'Mauerreste des ersten Klosters|ersten Klosters', None, 'Geschichtsbuch', ['erstes Kloster']),
-    ('Ruine des Schwarzen Turms', r'Schwarze[nm]? Turm', None, 'Geschichtsbuch', ['Schwarzer Turm']),
+    ('Witwenbühl (Tal)', r'Witwenbühl', 'Tal', 'Geschichtsbuch', ['Witwenbühl']),
+    ('Andekamsbrücke (Gebirge)', r'Andekamsbrücke', 'Gebirge', 'Geschichtsbuch', ['Andekamsbrücke']),
+    ('Grenzsteine des Moritasgos (Gebirge)', r'Grenzsteine', 'Gebirge', 'Geschichtsbuch', ['Grenzsteine des Moritasgos']),
+    ('Galgenalm (Gebirge)', r'Galgenalm', 'Gebirge', 'Geschichtsbuch', ['Galgenalm']),
+    ('Mauerreste des ersten Klosters (Tal)', r'Mauerreste des ersten Klosters|ersten Klosters', 'Tal', 'Geschichtsbuch', ['Mauerreste des ersten Klosters', 'erstes Kloster']),
+    ('Ruine des Schwarzen Turms (Gebirge)', r'Schwarze[nm]? Turm', 'Gebirge', 'Geschichtsbuch', ['Ruine des Schwarzen Turms', 'Schwarzer Turm']),
     ('Untertor (Neustadt)', r'Untertor', 'Neustadt', 'Geschichtsbuch', ['Untertor', 'Nordtor']),
-    ('Totenmatten', r'Totenmatten', None, 'Geschichtsbuch', []),
-    ('Ollersgrund', r'Ollersgrund|Stille[n]? Halde', None, 'Geschichtsbuch', ['Stille Halde']),
+    ('Totenmatten (Tal)', r'Totenmatten', 'Tal', 'Geschichtsbuch', ['Totenmatten']),
+    ('Ollersgrund (Gebirge)', r'Ollersgrund|Stille[n]? Halde', 'Gebirge', 'Geschichtsbuch', ['Ollersgrund', 'Stille Halde']),
     ('Caisteal Nèill (Neelville)', r'Caisteal Nèill', 'Neelville', 'Ortsband_Neelville', ['Caisteal Nèill', 'Burgruine Neelville']),
 ]
 

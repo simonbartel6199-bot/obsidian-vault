@@ -1,13 +1,14 @@
 ---
 typ: bauwerk
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["Totenmatten"]
+liegt_in: "[[Tal]]"
 koordinaten: "x 12.000 m · y 15.000 m"
 kapitel_geschichte: "8"
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, benannter-ort, entwurf]
 ---
-# Totenmatten
+# Totenmatten (Tal)
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
@@ -21,6 +22,9 @@ Felder zwischen Stadt und Vorland, Schlachtfeld von 1253
 - Seit der Schlacht auf den Totenmatten regiert das Haus des Eporedorix das Tal.
 - Hundert Jahre nach der Schlacht auf den Totenmatten ist das Tal ausgezehrt.
 - Beim Turnier im Winter, beim Käsepreis im Herbst und auf der Festwiese um das Monument der Totenmatten wird der alte Streit noch jedes Jahr ausgetragen, mit Lachen und nach Regeln.
+
+## Verbunden mit
+- [[Tal]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

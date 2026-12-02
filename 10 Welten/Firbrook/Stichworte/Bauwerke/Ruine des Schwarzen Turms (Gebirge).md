@@ -1,13 +1,14 @@
 ---
 typ: bauwerk
 welt: "[[Firbrook]]"
-aliases: ["Schwarzer Turm"]
+aliases: ["Ruine des Schwarzen Turms", "Schwarzer Turm"]
+liegt_in: "[[Gebirge]]"
 koordinaten: "x 3.000 m · y 7.900 m"
 kapitel_geschichte: "8"
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, benannter-ort, entwurf]
 ---
-# Ruine des Schwarzen Turms
+# Ruine des Schwarzen Turms (Gebirge)
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
@@ -19,6 +20,9 @@ Turm des Raubritters Drogo le Noir am Salzpass, 1261 geschleift
 - Er hat sich am Salzpass einen Turm aus Bruchstein gebaut, den man bald nur den Schwarzen Turm nennt.
 - Beim ersten Sturm auf den Schwarzen Turm fallen neun Ordensritter.
 - Ruine des Schwarzen Turms
+
+## Verbunden mit
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

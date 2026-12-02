@@ -1,13 +1,14 @@
 ---
 typ: bauwerk
 welt: "[[Firbrook]]"
-aliases: ["erstes Kloster"]
+aliases: ["Mauerreste des ersten Klosters", "erstes Kloster"]
+liegt_in: "[[Tal]]"
 koordinaten: "x 8.600 m · y 4.600 m"
 kapitel_geschichte: "7"
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, benannter-ort, entwurf]
 ---
-# Mauerreste des ersten Klosters
+# Mauerreste des ersten Klosters (Tal)
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
@@ -16,6 +17,9 @@ Reste des Klosters am Hang, nach der Lawine von 1094 aufgegeben
 
 ## Stichworte
 - Mauerreste des ersten Klosters
+
+## Verbunden mit
+- [[Tal]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

@@ -1,13 +1,14 @@
 ---
 typ: bauwerk
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["Galgenalm"]
+liegt_in: "[[Gebirge]]"
 koordinaten: "x 18.500 m · y 15.600 m"
 kapitel_geschichte: "7"
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, benannter-ort, entwurf]
 ---
-# Galgenalm
+# Galgenalm (Gebirge)
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
@@ -18,6 +19,9 @@ Alm an den Grenzsteinen des Moritasgos, Richtstätte der Aufständischen von 105
 - Aufstand der Talleute gegen die Eroberer; drei Jahre Kleinkrieg aus den Wäldern, Höfe brennen, rund 300 Tote; der Aufstand wird niedergeschlagen, ihr Anführer und neununddreißig seiner Männer werden auf der Alm an den alten Grenzsteinen gehängt, der späteren Galgenalm
 - Die Kesselleute nennen die Stelle bis heute die Galgenalm.
 - Sie wollen die Höfe des Hauses Néel plündern, für die Käsefehde, für die Galgenalm und für zweihundert Jahre unter den Eroberern.
+
+## Verbunden mit
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

@@ -1,13 +1,14 @@
 ---
 typ: bauwerk
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["Grenzsteine des Moritasgos"]
+liegt_in: "[[Gebirge]]"
 koordinaten: "x 18.000 m · y 16.000 m"
 kapitel_geschichte: "5"
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, benannter-ort, entwurf]
 ---
-# Grenzsteine des Moritasgos
+# Grenzsteine des Moritasgos (Gebirge)
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
@@ -23,6 +24,9 @@ Grenzsteine auf den Almen zwischen Vorland und Kessel, zum Teil erhalten
 - Grenzsteine des Moritasgos
 - Grenzsteine auf den Almen zwischen Vorland und Kessel, zum Teil erhalten
 - Alm an den Grenzsteinen des Moritasgos, Richtstätte der Aufständischen von 1053
+
+## Verbunden mit
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

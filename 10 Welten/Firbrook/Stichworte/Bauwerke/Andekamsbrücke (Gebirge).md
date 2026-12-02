@@ -1,13 +1,14 @@
 ---
 typ: bauwerk
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["Andekamsbrücke"]
+liegt_in: "[[Gebirge]]"
 koordinaten: "x 20.300 m · y 10.300 m"
 kapitel_geschichte: "4"
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, benannter-ort, entwurf]
 ---
-# Andekamsbrücke
+# Andekamsbrücke (Gebirge)
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
@@ -23,6 +24,9 @@ Brücke über die Schlucht, heute die Passstraße
 - Dumnorix lässt ihn und vier seiner Männer an der Andekamsbrücke erschlagen und ihre Ware einziehen.
 - Tancrède lässt ihre Köpfe auf der Andekamsbrücke ausstellen, damit jeder Säumer sieht, wem das Tal nun gehört.
 - Die Burgmannen der Stadt halten die Andekamsbrücke.
+
+## Verbunden mit
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]
