@@ -2,7 +2,7 @@
 
 **Zweck:** der Vorrat aller Vor- und Nachnamen der Welt, mit der Angabe, wie oft jeder bereits vergeben ist. Das Register **führt allein**: Erst wird eingetragen, dann verwendet. Regeln: `Leitfaden Namensregister.md`.
 
-**Die sieben Grundsätze:**
+**Die acht Grundsätze:**
 
 | # | Grundsatz | Regel |
 |---|---|---|
@@ -13,6 +13,7 @@
 | 5 | **Obergrenze** | höchstens fünf Vergaben je Name; ein Name mit Zähler **(5)** ist gesperrt. Ausgenommen sind Familien und Verwandtschaften, die ausdrücklich als solche festgehalten sind |
 | 6 | **Kein Bezug** | Träger desselben Namens stehen in keiner Verbindung zueinander, solange nichts anderes festgehalten ist; Verwandtschaft wird ausdrücklich vermerkt; nur Familien und Verwandtschaften dürfen einen Namen über die Obergrenze von fünf hinaus tragen |
 | 7 | **Ein Name je Zusammenhang** | ein Name möglichst nur einmal in seinem Zusammenhang: in der Geschichte einmal je Epoche, in der Gegenwart nur bei Personen, die nichts miteinander zu tun haben |
+| 8 | **Voller Name eindeutig** | Vor- und Nachname zusammen werden in der ganzen Welt nur einmal vergeben, für Gegenwart und Geschichte gemeinsam; Vor- und Nachnamen einzeln zählen weiter nach den Grundsätzen 4 bis 7. Geprüft wird mit den Personennotizen (`Stichworte/Personen`) oder `Werkzeuge/pruefen_personen.py`. Ausnahme: ein Name, den eine Familie über Generationen weitergibt — bei beiden Personen festgehalten, mit Unterscheidung („der Ältere“ oder die Lebensjahre), im Ausnahmenregister |
 
 **Lesart des Zählers:** Hinter jedem vergebenen Namen steht fett in Klammern, wie oft er vergeben ist — Hana **(1)**. Namen ohne Zahl sind frei. Der Zähler wird im selben Zug erhöht, in dem die Person angelegt wird.
 
@@ -460,7 +461,7 @@ Agricola, Faber **(2)**, Fabricius, Mercator, Sartorius **(1)**, Textor, Molitor
 
 ## 7 · Historische Namen *(Entwurf)*
 
-**Für Personen der Geschichte**, nicht für Lebende. Die Namen folgen den belegten Namen und Namensbildungen ihrer Zeit und Sprache; die sieben Grundsätze gelten auch hier, die Jahrgangsgruppen nicht. Statt Nachnamen tragen die frühen Epochen Vatersnamen oder Beinamen. Gegliedert nach Epoche, darin nach Geschlecht.
+**Für Personen der Geschichte**, nicht für Lebende. Die Namen folgen den belegten Namen und Namensbildungen ihrer Zeit und Sprache; die acht Grundsätze gelten auch hier, die Jahrgangsgruppen nicht. Statt Nachnamen tragen die frühen Epochen Vatersnamen oder Beinamen. Gegliedert nach Epoche, darin nach Geschlecht.
 
 ### Kelten (Eisenzeit bis Spätmittelalter)
 
