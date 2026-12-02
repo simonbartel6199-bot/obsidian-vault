@@ -1,0 +1,13 @@
+filters:
+  and:
+    - file.hasTag("figur")
+    - file.inFolder("10 Welten/Star Wars")
+views:
+  - type: table
+    name: Figuren
+    order:
+      - file.name
+      - aliases
+      - fraktion
+      - heimat
+      - status

@@ -3,21 +3,24 @@ tags: [start]
 ---
 # Start
 
-Willkommen in deinem Vault.
+## Welten
+- [[Welten]] (Übersicht aller Welten)
+- [[Star Wars]] (Originalgeschichte)
 
 ## Struktur
-- [[00 Inbox/Inbox|00 Inbox]] für schnelle Notizen, die du später einsortierst
-- **10 Uni** für das Studium Pflegepädagogik: Module, Seminare, Hausarbeiten
-- **20 Unterricht** für deine Arbeit als Dozent: Stundenplanung, Material, Kurse
-- **30 Projekte** für kreative und private Projekte, z. B. Worldbuilding, Datenarchive, Band
-- **40 Wissen** für dauerhafte Notizen zu einzelnen Themen
-- **50 Tagebuch** für Tagesnotizen
-- **90 Vorlagen** für Vorlagen
-- **99 Anhänge** für Bilder, PDFs und andere Dateien
+- **00 Inbox** für schnelle Notizen und Ideen → [[Inbox]]
+- **10 Welten** für Worldbuilding, ein Ordner pro Welt
+- **20 Uni** für das Studium
+- **30 Unterricht** für deine Arbeit als Dozent
+- **40 Projekte** für sonstige Projekte
+- **50 Wissen** für dauerhafte Notizen zu einzelnen Themen
+- **60 Tagebuch** für Tagesnotizen
+- **90 Vorlagen** für Vorlagen, darunter `Worldbuilding/` für Welt, Figur, Ort, Fraktion, Objekt, Lore, Ereignis, Plotstrang, Kapitel und Szene
+- **99 Anhänge** für Bilder und PDFs, pro Welt sortiert
 
-## Vorlagen
-- [[90 Vorlagen/Notiz]]
-- [[90 Vorlagen/Tagesnotiz]]
-- [[90 Vorlagen/Projekt]]
-- [[90 Vorlagen/Seminar]]
-- [[90 Vorlagen/Unterrichtsstunde]]
+## So verlinkst du fürs Storytelling
+- **Jede Figur, jeder Ort, jedes Ereignis bekommt eine eigene Notiz.** Links mit `[[Name]]` ergeben die Backlinks und den Graphen.
+- **Properties oben in der Notiz** (`fraktion`, `heimat`, `ort`, `beteiligte`, `figuren`) enthalten ebenfalls Links. So lassen sie sich filtern und in Übersichten (`.base`) anzeigen.
+- **Aliases** für Geburtsnamen, Spitznamen und Titel, z. B. Seyna Arath → [[Darth Vaelith]]. Dann findet die Suche und das Verlinken beide Namen.
+- **Geheimnisse** kommen in einen zugeklappten Spoiler-Callout, damit du beim Schreiben weißt, wer was (noch nicht) weiß.
+- **Offene Fragen** stehen am Ende jeder Notiz. Mit der Suche nach `Offene Fragen` findest du alle Lücken.
