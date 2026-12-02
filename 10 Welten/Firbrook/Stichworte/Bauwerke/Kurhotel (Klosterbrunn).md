@@ -1,0 +1,52 @@
+---
+typ: bauwerk
+welt: "[[Firbrook]]"
+aliases: ["ST-60", "Kurhotel"]
+liegt_in: "[[Klosterbrunn]]"
+nummer: ST-60
+stufe: A
+zeit: "1903–1906"
+adresse: "Fionnánring 66"
+quelle: ["Gebaeudefuehrer"]
+tags: [firbrook, stichwort, bauwerk, entwurf]
+---
+# Kurhotel (Klosterbrunn)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Baujahre 1903–1906 · Grandhotel der Belle Époque, heller Kalkstein über Granit, Mansarddach aus Schiefer, Kuppelhauben aus Kupfer, Gold und Majolika · Klosterbrunn, an der Kurstraße gegenüber dem Nordtor des Kurparks
+
+## Stichworte
+- 1903–1906 · Das Grandhotel: Hugues Fitz-Néel, Erbe des alten Hauses Néel, baut am Kurpark das größte der Kurhotels.
+- 1930er · Die Rennstrecke: Das Hotel gibt Geld für die Strecke seiner Tochter Isabeau, und die Rennfahrer wohnen hier.
+- Heute: ganzjährig geöffnet, noch im Besitz der Familie; es führt Bérénice Fitz-Néel.
+- Lage und Grundriss: Ein Grundstück von 120 × 60 m.
+- Wand: Heller Kalkstein über einem Sockel aus grauem Granit.
+- Die Front zum Park (Süden): 23 Achsen von 4,2 m.
+- Erdgeschoss: hohe Bogenfenster zur Terrasse, die Schlusssteine als Masken; darüber Markisen in Rot und Weiß.
+- 1. Obergeschoss: Fenster mit gerader Verdachung, darüber eine Kartusche mit goldenem Mittelfeld.
+- 2. Obergeschoss: Fenster mit Segmentgiebel.
+- 3. Obergeschoss: Fenster mit Girlande.
+- Balkone: in den drei Obergeschossen an jeder Achse, auf Konsolen, mit Gittern aus Schmiedeeisen mit vergoldeten Ranken und Blumenkästen mit roten, gelben, weißen und violetten Blumen.
+- Attikageschoss: über jedem zweiten Pilaster eine Figur.
+- Mittelrisalit: sechs Säulen in Kolossalordnung, dazwischen drei Balkone auf Konsolen; im Gebälk in goldenen Buchstaben KURHOTEL; darüber das Wappen der Fitz-Néel.
+- Erker: beiderseits des Risalits je ein Erker über zwei Geschosse mit Kupferhaube.
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Hugues Fitz-Néel]] · [[Isabeau Fitz-Néel]] · [[Néel]]
+
+## Fundstellen
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-60 · Kurhotel · A]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Sicherheit und Gesundheit]]
+  - [[Stadtbuch#Gäste: Kur, Winter und Weihnachten]]
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#1892–1906 · Die Kur]]
+  - [[Viertelband_Nordwest#3 · Straßen und Bebauung]]
+  - [[Viertelband_Nordwest#Die Bebauung]]
+  - [[Viertelband_Nordwest#Das Kurhaus und die Kuppeln am Kurpark]]
+  - [[Viertelband_Nordwest#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Nordwest#Adressen]]
+  - [[Viertelband_Nordwest#Wer hier arbeitet]]

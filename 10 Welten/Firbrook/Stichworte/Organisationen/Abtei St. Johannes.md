@@ -24,7 +24,7 @@ Benediktinerabtei in Klosterbrunn mit rund 60 Mönchen; Bau und Gelände stehen 
 - der Friedhof auf dem Klostergelände gehört allein dem Kloster
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Isla-Hochschule]] · [[Orden des heiligen Johannes]] · [[Abt Ciarán]] · [[Abt Ilbert]] · [[Abt Étienne]]
+- [[Kloster (Klosterbrunn)]] · [[Klosterbrunn]] · [[Isla-Hochschule]] · [[Orden des heiligen Johannes]] · [[Abt Ciarán]] · [[Abt Ilbert]] · [[Abt Étienne]]
 
 ## Personen (5)
 - [[Bruder Dominic]] (48) · Braumeister

@@ -1,0 +1,46 @@
+---
+typ: bauwerk
+welt: "[[Firbrook]]"
+aliases: ["ST-32", "Friedhofskapelle"]
+liegt_in: "[[Klosterbrunn]]"
+nummer: ST-32
+stufe: C
+zeit: "1872"
+adresse: "Haworthstraße 2"
+quelle: ["Gebaeudefuehrer"]
+tags: [firbrook, stichwort, bauwerk, entwurf]
+---
+# Friedhofskapelle (Klosterbrunn)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Baujahre 1872 · neugotische Doppelkapelle aus honigfarbenem Kalkstein, passend zu den Steincottages von Klosterbrunn · Klosterbrunn, im Hauptfriedhof
+
+## Stichworte
+- 1872 · Der Hauptfriedhof: Die Kirchhöfe in der Stadt sind voll.
+- Heute: Hier nehmen die Feuerwehrleute Abschied, die Motorspritze fährt durch die Durchfahrt voraus.
+- Form: symmetrischer Bau, 30 × 18 m: zwei gleiche Kapellen von je 11 × 16 m, giebelständig nach vorn, verbunden durch einen Turm von 8 × 8 m mit offener Durchfahrt; an der Vorderseite jeder Kapelle ein kleiner Vorbau mit Giebel als Eingang, 4 × 2 m.
+- Durchfahrt: spitzbogig, 4 m breit und ca. 4,5 m hoch, groß genug für einen Leichenwagen; von ihr führen überdachte Gänge zu beiden Kapellen.
+- Höhen: Kapellen Traufhöhe 6 m, Dach 55°, Firsthöhe ca. 14 m; Turmschaft in drei Geschossen 18 m, darüber ein achteckiger Spitzhelm aus Stein von 14 m, zusammen ca. 32 m.
+- Wand: honigfarbener Kalkbruchstein in Lagen, Ecken, Strebepfeiler, Gesimse und Maßwerk aus glattem Werkstein; die Giebel mit Steinabdeckung, Kragsteinen und einem Steinkreuz auf der Spitze.
+- Fenster: an jeder Kapellenseite drei zweibahnige Spitzbogenfenster mit Maßwerk, in den Giebeln je ein großes dreibahniges Fenster; im Turm über der Durchfahrt eine Uhr, darüber Schallöffnungen.
+- Dach: Kalksteinplatten, nach oben kleiner, wie bei den Cottages ringsum; am Fuß des Helms vier Fialen.
+- Umfeld: vor dem Bau ein Vorplatz mit Kalksteinplatten, gerahmt von Eiben; die Wege des Friedhofs laufen auf die Durchfahrt zu.
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Cuthbert Haworth]]
+
+## Fundstellen
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-32 · Friedhofskapelle · C]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Glaube]]
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#1872 · Der Hauptfriedhof]]
+  - [[Viertelband_Nordwest#3 · Straßen und Bebauung]]
+  - [[Viertelband_Nordwest#Die Bebauung]]
+  - [[Viertelband_Nordwest#Die Friedhofskapelle]]
+  - [[Viertelband_Nordwest#5 · Grün und Freiflächen]]
+  - [[Viertelband_Nordwest#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Nordwest#Adressen]]

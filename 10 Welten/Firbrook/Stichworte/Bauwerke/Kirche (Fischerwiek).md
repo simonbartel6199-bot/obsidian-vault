@@ -1,0 +1,44 @@
+---
+typ: bauwerk
+welt: "[[Firbrook]]"
+aliases: ["ST-28"]
+liegt_in: "[[Fischerwiek]]"
+nummer: ST-28
+stufe: C
+zeit: "um 1170"
+adresse: "Steinarplatz 1"
+quelle: ["Gebaeudefuehrer"]
+tags: [firbrook, stichwort, bauwerk, entwurf]
+---
+# Kirche (Fischerwiek)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Baujahre um 1170 · weiß gekalkte Landkirche mit Treppengiebeln, passend zu den südschwedischen Häusern der Fischerwiek · Fischerwiek, im Wohngebiet
+
+## Stichworte
+- um 1170 · Die Kirche der Fischer: An der Firwater westlich der späteren Mauer leben Fischer aus den Familien der Nordmänner, die um 900 mit Ulf Breitschulter gekommen sind.
+- Heute: Kirche der Freien evangelischen Gemeinde, einer jungen Gemeinde mit vielen Familien, die die Landkirche seit den 1990er-Jahren nutzt; eine der ältesten Kirchen außerhalb der Mauer.
+- Form: geostete Saalkirche, zusammen ca. 43 m lang auf einem Grundstück von 60 × 40 m: Westturm 9 × 9 m, Langhaus 22 × 13 m, eingezogener Chor 8 × 10 m und halbrunde Apsis (ca. 3,5 m tief); an der Südseite eine Vorhalle 6 × 5 m als Eingang.
+- Höhen: Langhaus Traufhöhe 8 m, Dach 45°, Firsthöhe ca. 14,5 m; Chor Traufhöhe 7 m, Firsthöhe ca. 12 m.
+- Wand: Mauerwerk aus Backstein, außen rau verputzt und weiß gekalkt, die Gliederungen glatt verputzt; unter der Traufe ein Rundbogenfries mit Zahnschnitt.
+- Giebel: Turm, Langhaus und Vorhalle mit Treppengiebeln, die Stufen mit rotem Ziegel abgedeckt; in den Giebelfeldern schmale, rundbogige Blendnischen in glattem Putz.
+- Fenster und Türen: rundbogige Fenster, klein und tief in der Mauer, mit Bleiverglasung; im Turm Schallöffnungen mit Holzläden; das Portal in der Vorhalle rundbogig, die Tür aus Eiche, ochsenblutrot gestrichen.
+- Dach: Langhaus, Chor und Turm mit roten Tonziegeln, die Apsis mit halbem Kegeldach; auf dem Turmfirst ein vergoldetes Kreuz und eine Wetterfahne.
+- Kirchhof: ringsum eine niedrige, weiß gekalkte Mauer mit Ziegelabdeckung und zwei Pforten, innen eine Reihe Linden.
+
+## Verbunden mit
+- [[Fischerwiek]] · [[Ulf Breitschulter]]
+
+## Fundstellen
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-28 · Kirche · C]]
+- [[Viertelband_West]]
+  - [[Viertelband_West#Um 1170 · Die Kirche der Fischer]]
+  - [[Viertelband_West#3 · Straßen und Bebauung]]
+  - [[Viertelband_West#Die Bebauung]]
+  - [[Viertelband_West#Die weiße Kirche am Steinarplatz]]
+  - [[Viertelband_West#5 · Grün und Freiflächen]]
+  - [[Viertelband_West#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_West#Adressen]]

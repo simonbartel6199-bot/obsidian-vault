@@ -1,0 +1,56 @@
+---
+typ: bauwerk
+welt: "[[Firbrook]]"
+aliases: ["ST-07", "Kathedrale St. Nikolaus"]
+liegt_in: "[[Neustadt]]"
+nummer: ST-07
+stufe: G (eigenes Buch)
+zeit: "1248–1486, Kuppel 1618–1626, barocke Ausstattung 1715–1748"
+adresse: "Hauptplatz 11"
+quelle: ["Gebaeudefuehrer", "Bauwerksbuch_Kathedrale"]
+tags: [firbrook, stichwort, bauwerk, entwurf]
+---
+# Kathedrale St. Nikolaus (Neustadt)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Baujahre 1248–1486, Kuppel 1618–1626, barocke Ausstattung 1715–1748 · außen Hochgotik mit drei Westtürmen und einer Kuppel über der Vierung, in der Gotik und Barock verschmelzen, innen Barock; heller Kalkstein, Zier aus warmgelbem Sandstein, Sockel aus Granit, Dächer aus bunt glasierten Ziegeln, Kuppel aus Kupfer · Neustadt, gerade Ostseite des Hauptplatzes, Westbau zum Platz, Chor nach Osten
+
+## Stichworte
+- 9. Mai 1248 · Grundstein: Am Tag der Übertragung des heiligen Nikolaus legen Bischof Camulogenos und Iantumara den Grundstein; Baumeister Vepotalos plant den Bau und beginnt mit der Krypta, bewusst schlicht, weshalb sie romanisch wirkt.
+- 1274: Der Stadtbrand verschont die Baustelle.
+- um 1290 · Die ersten Fenster: Uxela, Tochter eines Glasers, malt die ersten Chorfenster und führt danach vierzig Jahre lang die Glaswerkstatt der Hütte.
+- 1336 · Der Chor: Bischof Cormac weiht Chor, Umgang und Kapellenkranz; über dem Grab der Iantumara in der Krypta brennen hundert Kerzen.
+- um 1340–1360 · Die Portale: Meister Peredur haut das Hauptportal mit seinen 120 Figuren.
+- 1420–1462 · Langhaus und Querhaus: Dombaumeister Maredudd vollendet sie mit dem Geld der Fürstin Rhiannon; 1470 kommt ihr Grabmal ins Langhaus.
+- 1486 · Die Türme: Dombaumeister Tomos vollendet die drei Westtürme, den Mittelturm im senkrechten Stil.
+- 1517 · Der Brand: In der Christnacht brennt der Dachstuhl über dem Langhaus; Glöckner Huw läutet Sturm, bis alle draußen sind.
+- 1520 · Das neue Geläut: Glockengießer Madoc gießt im Hof hinter dem Chor aus dem geschmolzenen Erz das neue Geläut, darunter die Nikolausglocke.
+- 1601 · Das Beben: Die Pfeiler der Vierung reißen.
+- 1618–1626 · Die Kuppel: Baumeister Lorcan ersetzt die gerissene Vierung durch Kuppel, Tambour und Strebetürme und gibt der Westwand ihre geschwungene Schauwand.
+- 1715–1748 · Barock: Bischof Aled lässt Mittelschiff, Querhaus, Vierung und Chor barock ausstatten; Meister der Stuckateure und Vergolder ist Évrard aus dem Westen, die Fresken malt Céleste.
+- 1742 · Die Orgel: Orgelbauer Ivor baut die Hauptorgel, die heute noch spielt.
+- 1887 · Der Mädchenchor: Eirlys MacGillivray, Lehrerin an der Klosterschule, gründet den Mädchenchor des Doms, den ersten im Tal.
+
+## Verbunden mit
+- [[Neustadt]] · [[Bistum]] · [[Baumeister Lorcan]] · [[Bischof Aled]] · [[Bischof Camulogenos]] · [[Bischof Cormac]] · [[Catriona Basset]] · [[Cattavo]] · [[Céleste]] · [[Dombaumeister Maredudd]] · [[Dombaumeister Tomos]] · [[Eirlys MacGillivray]] · [[Fürstin Rhiannon]] · [[Glockengießer Madoc]] · [[Iantumara]] · [[Meister Gwilyn]] · [[Meister Peredur]] · [[Orgelbauer Ivor]] · [[Uxela]] · [[Vepotalos]] · [[Évrard]]
+
+## Fundstellen
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
+- [[Bauwerksbuch_Kathedrale]]
+  - [[Bauwerksbuch_Kathedrale#Kopf]]
+  - [[Bauwerksbuch_Kathedrale#Grundriss mit Koordinaten]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#3a · Das Zentrum]]
+  - [[Stadtbuch#Glaube]]
+- [[Terminregister]]
+  - [[Terminregister#Täglich]]
+  - [[Terminregister#Advent und Weihnachten]]
+  - [[Terminregister#Herbst]]
+- [[Viertelband_Altstadt]]
+  - [[Viertelband_Altstadt#Die Bebauung]]
+  - [[Viertelband_Altstadt#Die Kathedrale St. Nikolaus · das Bauwerk der Neustadt]]
+  - [[Viertelband_Altstadt#Adressen]]
+  - [[Viertelband_Altstadt#Wer hier arbeitet]]

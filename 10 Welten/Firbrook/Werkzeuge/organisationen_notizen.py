@@ -172,7 +172,7 @@ ORGS = [
    ('Bauwerksbuch_Kathedrale', 'Domkapitel, Dompropst, Domorganist, Domkapellmeister, Küster, Dombauhütte mit Steinmetzen'),
    ('Bauwerksbuch_Kathedrale', 'Bischöfe tragen keinen Familiennamen'),
    ('Bauwerksbuch_Kathedrale', 'Camulogenos, der erste Bischof, legt mit Iantumara den Grundstein')],
-  suche=r'Bistum|Domkapitel|Bischof', verbunden=['Kathedrale St. Nikolaus', 'Bischof Camulogenos', 'Abtei St. Johannes']),
+  suche=r'Bistum|Domkapitel|Bischof', verbunden=['Kathedrale St. Nikolaus (Neustadt)', 'Bischof Camulogenos', 'Abtei St. Johannes']),
  dict(name='Isla-Hochschule', art='Hochschule', ordner='Organisationen', nummer='ST-30',
   aliases=['Hochschule', 'Isla-Hochschule für Theologie'], baende=['Bauwerksbuch_Kloster', 'Viertelband_Nordwest'], zeit='gegründet 1923',
   kurz='Hochschule für Theologie der Abtei St. Johannes in Klosterbrunn.',
@@ -252,6 +252,9 @@ def treffer(muster, nur=None):
 
 def main():
     P = json.load(open(os.path.join(HIER, 'personen.json'), encoding='utf-8'))
+    global GEB
+    bj = os.path.join(HIER, 'bauwerke.json')
+    GEB = json.load(open(bj, encoding='utf-8')) if os.path.exists(bj) else {}
     fehler = 0
     for o in ORGS:
         ordner = 'Vereine und Ligen' if o['name'] in VEREINE else 'Organisationen'
@@ -284,7 +287,10 @@ def main():
                 '*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*', '',
                 *(['> [!warning] Name *(offen)*', '> Der Name dieser Notiz ist vorläufig; der eigentliche Name wird noch festgelegt.', ''] if o.get('name_offen') else []),
                 '## Kurz', o['kurz'], '', '## Stichworte'] + ['- ' + s for s in stw]
-        body += ['', '## Verbunden mit', '- ' + ' · '.join('[[' + v + ']]' for v in o['verbunden'])]
+        verb = list(o['verbunden'])
+        if o.get('nummer') and GEB.get(o['nummer']) and GEB[o['nummer']] not in verb:
+            verb.insert(0, GEB[o['nummer']])
+        body += ['', '## Verbunden mit', '- ' + ' · '.join('[[' + v + ']]' for v in verb)]
         if pers:
             body += ['', f'## Personen ({len(pers)})']
             for n in sorted(pers, key=lambda n: n.split()[-1] + ' ' + n):

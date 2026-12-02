@@ -1,0 +1,61 @@
+---
+typ: bauwerk
+welt: "[[Firbrook]]"
+aliases: ["ST-41", "Stadion"]
+liegt_in: "[[Kirchacker]]"
+nummer: ST-41
+stufe: A
+zeit: "1920er, Ausbau 2000er"
+adresse: "Maletstraße 2"
+quelle: ["Gebaeudefuehrer"]
+tags: [firbrook, stichwort, bauwerk, entwurf]
+---
+# Stadion (Kirchacker)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Baujahre 1920er, Ausbau 2000er · Bau in Form eines Rechtecks mit gerundeten Ecken mit neoklassizistischer Fassade aus hohen Rundbogenarkaden in hellem Kalkstein über Stahlbeton; eine steile Schüssel bis zu einem schmalen Umgang am oberen Rand, dahinter im Süden der Pressebau, im Norden die Logen unter der Fassadenkante, denen der Umgang als Terrasse dient; rundes Atrium in rotem Sandstein, neogotisch, mit einer Pforte aus zwei Pfeilern als Haupteingang; vier freistehende Tragmasten; über den Rängen ein schwebendes, durchsichtiges und beleuchtbares Hängedach aus ETFE an den Spitzen der Masten · Kirchacker, am Ostrand der bebauten Stadt, Längsachse von West nach Ost, Haupteingang nach Westen zur Festwiese
+
+## Stichworte
+- 1920er · das Hufeisen: Der Verein baut mit seinen Mitgliedern die Ränge als Hufeisen, zur Ostseite offen, mit den Arkaden aus Kalkstein, dem Atrium und der Pforte.
+- 2000er · der Ausbau: Nach dem Nachrücken in die National Football League wird das Hufeisen in der Ostkurve zur Schüssel geschlossen, mit der Stehtribüne und der Glasfront; dazu kommen Pressebau, Logen Nord, die vier Tragmasten und das Dach.
+- Gelände: ca. 370 × 300 m, mit Einfriedung und innerem Umlauf; Vorplätze im Westen 50 m als Hauptvorplatz an der Festwiese, sonst 30 m.
+- Form: Der Stadionbau hat die Form eines Rechtecks mit gerundeten Ecken, ca. 240 × 190 m, mit Atrium und Pforte ca. 264 m lang.
+- Ränge: Vom Spielfeld steigt ringsum eine einzige steile Schüssel ohne Unterbrechung bis zum oberen Rand an; die erste Reihe liegt ca. 10 m hinter dem Rand der Rasenfläche.
+- Atrium und Pforte: Außen um die Westkurve legt sich das Atrium als gebogener Bau, der der Form des Stadions folgt; in seiner Mitte steht die Pforte als Haupteingang in der Einfriedung.
+- Pressebau: Auf der Südseite steht hinter dem Umgang ein langer Bau mit Logen und der Presse, der in Grundriss und Front der Form des Stadions folgt; der Umgang davor ist die Terrasse seiner Logen.
+- Logen Nord: Gegenüber dem Pressebau liegen auf der Nordseite über ca. 120 m, der Hälfte der Seite, die Logen in einem Geschoss mit Glasfront auf Höhe des Umgangs, direkt unter der Oberkante der Fassade.
+- Kurven: In der West- und in der Ostkurve bleiben die Videowände, wo sie sind, in die oberen Reihen eingelassen; dort ist der Umgang auf ihrer Breite unterbrochen, man geht hinter ihnen durch die Hallen herum.
+- Ostseite: Die Schüssel in der Ostkurve ist bis zum Umgang eine Stehtribüne.
+- Dach: Über den Rängen schwebt ein Ring in der Form des Stadions aus durchsichtigen ETFE-Kissen, der an Seilen von den Spitzen der vier Tragmasten hängt und das Stadion sonst nirgends berührt.
+- Fassade: Ringsum läuft heller Kalkstein über dem Stahlbeton, in einer Reihe hoher Rundbogenarkaden über die ganze Höhe, die der Form des Stadions folgt.
+- Bögen: 60 Rundbögen von ca. 9,5 m Weite auf Pfeilern von ca. 2,6 m mit vorgelegten Doppelpilastern, im Abstand von ca. 12,1 m.
+- Beleuchtete Pfeiler: Zwischen den Bögen sind die Pfeiler beleuchtet.
+
+## Verbunden mit
+- [[Kirchacker]] · [[Firbrook Athletic 1900]]
+
+## Fundstellen
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-41 · Stadion · A]]
+- [[Ausnahmenregister]]
+  - [[Ausnahmenregister#3 · Gestaltung]]
+- [[Stadtband]]
+  - [[Stadtband#Kirchacker]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Sport und Freizeit]]
+- [[Terminregister]]
+  - [[Terminregister#An Spieltagen und Veranstaltungstagen]]
+  - [[Terminregister#Advent und Weihnachten]]
+- [[Vereinsbuch_Fussball]]
+  - [[Vereinsbuch_Fussball#Kapitel 1 · Steckbrief]]
+  - [[Vereinsbuch_Fussball#Stadion]]
+  - [[Vereinsbuch_Fussball#Steckbrief]]
+- [[Viertelband_Ost]]
+  - [[Viertelband_Ost#1920er-Jahre · Das Hufeisen und die Holzhäuser]]
+  - [[Viertelband_Ost#Die Bebauung]]
+  - [[Viertelband_Ost#Die Tragmasten des Stadions]]
+  - [[Viertelband_Ost#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Ost#Adressen]]
+  - [[Viertelband_Ost#Wer hier arbeitet]]

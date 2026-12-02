@@ -24,7 +24,7 @@ Die Altstadt im Mauerring, amtlich Neustadt, gälisch *Am Baile Ùr*. Im Alltag 
 
 ## Verbunden mit
 - angrenzend: [[Unterstadt]] · [[Klosterbrunn]] · [[Fischerwiek]] · [[Gartenfeld]] · [[Kirchacker]]
-- [[Kathedrale St. Nikolaus]] · [[Rhiannonplatz]] · [[Hauptplatz]]
+- [[Kathedrale St. Nikolaus (Neustadt)|Kathedrale St. Nikolaus]] · [[Rhiannonplatz]] · [[Hauptplatz]]
 
 ## Fundstellen
 - [[Viertelband_Altstadt]]

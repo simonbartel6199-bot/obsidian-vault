@@ -2,7 +2,7 @@
 typ: person
 welt: "[[Firbrook]]"
 aliases: [Rhiannon]
-liegt_in: "[[Burg]]"
+liegt_in: "[[Burg (Unterstadt)|Burg]]"
 zeit: "um 1403–1470 (1420 siebzehn, 1470 siebenundsechzig Jahre alt), Fürstin 1420–1470"
 quelle: Geschichtsbuch
 tags: [firbrook, stichwort, person, geschichte, entwurf, handgepflegt]
@@ -23,7 +23,7 @@ Herrscht 1420–1470 aus eigenem Recht über das Tal, die erste große Frau der 
 - Bildnis von 1428 auf der Burg erhalten; Standbild um 1465 auf dem Rhiannonplatz
 
 ## Verbunden mit
-- [[Burg]] · [[Kathedrale St. Nikolaus]] · [[Rhiannonplatz]] · [[Neustadt]]
+- [[Burg (Unterstadt)|Burg]] · [[Kathedrale St. Nikolaus (Neustadt)|Kathedrale St. Nikolaus]] · [[Rhiannonplatz]] · [[Neustadt]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Fürstin Rhiannon (1420–1470)]]
