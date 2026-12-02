@@ -17,7 +17,6 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - antwortet auf jede Mail selbst, oft noch nach Mitternacht
-- Organisationsband Stadtverwaltung
 
 ## Verbunden mit
 - [[Stadtverwaltung Firbrook]]

@@ -20,7 +20,6 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schichtleiter in der Netzleitstelle der Stadtwerke; wenn er Nachtschicht hat, ist er für die Wache der Nächste
 - Lebt mit seinem Mann in Kirchacker; sein Neffe Femi Okafor ist Anwärter im losen Kern
 - Kommentiert am Funk beiläufig das Wetter und liegt damit erstaunlich oft richtig
-- Personenband Feuerwehr
 
 ## Verbunden mit
 - [[Freiwillige Feuerwehr der Stadt]]

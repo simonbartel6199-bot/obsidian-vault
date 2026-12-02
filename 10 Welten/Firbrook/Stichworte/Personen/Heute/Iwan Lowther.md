@@ -17,7 +17,6 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - Bauingenieur, der lieber auf der Baustelle steht als im Ausschuss; streitet seit Jahren mit dem Denkmalschutz über Fenster
-- Organisationsband Stadtverwaltung
 
 ## Verbunden mit
 - [[Stadtverwaltung Firbrook]]

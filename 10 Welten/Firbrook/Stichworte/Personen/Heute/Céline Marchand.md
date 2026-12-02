@@ -3,7 +3,7 @@ typ: person
 welt: "[[Firbrook]]"
 aliases: []
 alter: 46
-viertel: []
+viertel: ["[[Unterstadt]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-46 Jahre · Zugführerin. Seit 2010 dabei, 16 Jahre, Quereinstieg mit 30, AL·EX 015 · Oberbrandmeisterin, Zugführerin, Motorkettensäge, Fachberaterin Bau und Statik · Freiwillige Feuerwehr der Stadt
+46 Jahre · Zugführerin. Seit 2010 dabei, 16 Jahre, Quereinstieg mit 30, AL·EX 015 · Oberbrandmeisterin, Zugführerin, Motorkettensäge, Fachberaterin Bau und Statik · Unterstadt, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - Mittelgroß, kurze dunkle Haare, immer dieselbe grüne Fleecejacke
@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Klopft bei jeder Wand, an der sie vorbeigeht, einmal mit dem Knöchel dagegen
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Unterstadt]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#Zugführerinnen und Zugführer · C-Dienst im Wochenwechsel]]

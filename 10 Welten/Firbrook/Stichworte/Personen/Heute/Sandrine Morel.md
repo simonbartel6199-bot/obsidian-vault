@@ -17,7 +17,6 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - kam aus der Sozialarbeit und hat nie aufgehört, Hausbesuche zu machen; verteidigt im Rat jeden Euro für Kinder
-- Organisationsband Stadtverwaltung
 
 ## Verbunden mit
 - [[Stadtverwaltung Firbrook]]

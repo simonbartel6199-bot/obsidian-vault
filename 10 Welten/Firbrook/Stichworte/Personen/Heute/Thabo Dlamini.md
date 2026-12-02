@@ -3,7 +3,7 @@ typ: person
 welt: "[[Firbrook]]"
 aliases: []
 alter: 29
-viertel: []
+viertel: ["[[Unterstadt]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-29 Jahre · . Seit 2018 dabei, 8 Jahre, mit 21 über den Sportverein, AL·EX 015 · Hauptfeuerwehrmann, Truppführer, Motorkettensäge · Freiwillige Feuerwehr der Stadt
+29 Jahre · . Seit 2018 dabei, 8 Jahre, mit 21 über den Sportverein, AL·EX 015 · Hauptfeuerwehrmann, Truppführer, Motorkettensäge · Unterstadt, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - Groß und athletisch, schmales Gesicht mit hohen Wangenknochen, kurz geschorene schwarze Haare, gepflegter Kinnbart
@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Dehnt sich vor jeder Übung und überredet andere, mitzumachen
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Unterstadt]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#Weitere im harten Kern]]

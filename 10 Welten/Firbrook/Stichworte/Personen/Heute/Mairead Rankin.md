@@ -3,7 +3,7 @@ typ: person
 welt: "[[Firbrook]]"
 aliases: []
 alter: 46
-viertel: []
+viertel: ["[[Gartenfeld]]"]
 organisation: ["[[Rettungsdienst der Stadt]]"]
 quelle: ["Organisationsband_Rettungsdienst"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-46 Jahre · Wachleitung. Notfallsanitäterin · Rettungsdienst der Stadt
+46 Jahre · Wachleitung. Notfallsanitäterin · Gartenfeld, Rettungsdienst der Stadt
 
 ## Stichworte
 - Klein, schulterlanges dunkelbraunes Haar, trägt links ein Hörgerät
@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fährt trotz Leitung zwei Schichten im Monat auf dem RTW
 
 ## Verbunden mit
-- [[Rettungsdienst der Stadt]]
+- [[Gartenfeld]] · [[Rettungsdienst der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Rettungsdienst#Profile]]

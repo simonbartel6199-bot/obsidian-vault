@@ -12,8 +12,8 @@ tags: [firbrook, stichwort, person, entwurf]
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
-> [!warning] Unklar *(offen)*
-> Unter diesem Namen stehen in den Bänden zwei Einträge mit verschiedenem Alter (18 im Buch_der_Menschen_Firbrook, 34 im Vereinsbuch_Handball). Ob das zwei Personen sind, ist offen.
+> [!warning] Zwei Personen, ein Name *(offen)*
+> Unter diesem Namen stehen zwei verschiedene Personen (18 Jahre im Buch_der_Menschen_Firbrook, 34 Jahre im Vereinsbuch_Handball). Zwei Personen dürfen nicht denselben Namen tragen; eine wird im Band umbenannt, danach bekommt jede ihre eigene Notiz.
 
 ## Kurz
 18/34 Jahre · Auszubildender in der Landwirtschaft · Co-Trainer, Angriff · Unterstadt, Firbrook HK

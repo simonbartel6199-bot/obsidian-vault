@@ -3,7 +3,7 @@ typ: person
 welt: "[[Firbrook]]"
 aliases: []
 alter: 25
-viertel: []
+viertel: ["[[Kirchacker]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-25 Jahre · . Seit 2020 dabei, 6 Jahre, mit 19, weil im Bauhof alle dabei sind, Stufe 1, AL·EX 019 · Hauptfeuerwehrmann, Truppführer, Motorkettensäge · Freiwillige Feuerwehr der Stadt
+25 Jahre · . Seit 2020 dabei, 6 Jahre, mit 19, weil im Bauhof alle dabei sind, Stufe 1, AL·EX 019 · Hauptfeuerwehrmann, Truppführer, Motorkettensäge · Kirchacker, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - Groß und breit, eckiges Gesicht mit blauen Augen, dunkelblondes Haar kurz geschoren und ein Vollbart, der breiter ist als sein Hals
@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hebt allein, wofür andere zu zweit sind, und wird deshalb bei jeder Tragehilfe zuerst gerufen
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#Weitere im harten Kern]]

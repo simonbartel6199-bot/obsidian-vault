@@ -3,7 +3,7 @@ typ: person
 welt: "[[Firbrook]]"
 aliases: []
 alter: 24
-viertel: []
+viertel: ["[[Kirchacker]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-24 Jahre · . Seit 2014 dabei, 12 Jahre, Stufe 1, AL·EX 019 · Löschmeisterin, Truppführerin, Jugendfeuerwehrwartin, Motorkettensäge · Freiwillige Feuerwehr der Stadt
+24 Jahre · . Seit 2014 dabei, 12 Jahre, Stufe 1, AL·EX 019 · Löschmeisterin, Truppführerin, Jugendfeuerwehrwartin, Motorkettensäge · Kirchacker, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - Mittelgroß und schlank, rundes Gesicht mit Grübchen, lange Braids, die sie im Einsatz zu einem Knoten dreht; große Kopfhörer um den Hals
@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kommt aus der Jugendfeuerwehr und betreut sie jetzt selbst mit
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#Weitere im harten Kern]]

@@ -3,7 +3,7 @@ typ: person
 welt: "[[Firbrook]]"
 aliases: []
 alter: 36
-viertel: []
+viertel: ["[[Kirchacker]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-36 Jahre · Gerätewartin. Seit 2010 dabei, 16 Jahre, mit 20, weil im Betrieb jemand fürs Gerät gesucht wurde, Stufe 1, AL·EX 019 · Oberlöschmeisterin, Truppführerin, Maschinistin, Motorkettensäge, Bootsführerin · Freiwillige Feuerwehr der Stadt
+36 Jahre · Gerätewartin. Seit 2010 dabei, 16 Jahre, mit 20, weil im Betrieb jemand fürs Gerät gesucht wurde, Stufe 1, AL·EX 019 · Oberlöschmeisterin, Truppführerin, Maschinistin, Motorkettensäge, Bootsführerin · Kirchacker, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - Groß und kräftig, breites Gesicht mit kräftigen Brauen, kurze schwarz gefärbte Haare mit hellem Ansatz
@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Klebt die Prüfplaketten so gerade, dass Cohen sie nachmisst
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#Gerätewarte]]

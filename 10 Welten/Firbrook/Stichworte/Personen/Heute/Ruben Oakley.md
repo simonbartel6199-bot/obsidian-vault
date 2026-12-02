@@ -3,7 +3,7 @@ typ: person
 welt: "[[Firbrook]]"
 aliases: []
 alter: 38
-viertel: []
+viertel: ["[[Kirchacker]]"]
 organisation: ["[[Rettungsdienst der Stadt]]"]
 quelle: ["Organisationsband_Rettungsdienst"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-38 Jahre · stellvertretende Leitung Rettungsdienst. Notfallsanitäter · Rettungsdienst der Stadt
+38 Jahre · stellvertretende Leitung Rettungsdienst. Notfallsanitäter · Kirchacker, Rettungsdienst der Stadt
 
 ## Stichworte
 - Schmal, glatt rasiert, hellblondes Haar, Brille mit dunklem Rand
@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bleibt ein Dienst offen, fährt er ihn selbst, meistens auf dem KTW
 
 ## Verbunden mit
-- [[Rettungsdienst der Stadt]]
+- [[Kirchacker]] · [[Rettungsdienst der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Rettungsdienst#Profile]]

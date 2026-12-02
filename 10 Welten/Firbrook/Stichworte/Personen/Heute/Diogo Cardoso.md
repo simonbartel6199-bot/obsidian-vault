@@ -3,7 +3,7 @@ typ: person
 welt: "[[Firbrook]]"
 aliases: []
 alter: 33
-viertel: []
+viertel: ["[[Gartenfeld]]"]
 organisation: ["[[Rettungsdienst der Stadt]]"]
 quelle: ["Organisationsband_Rettungsdienst"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-33 Jahre · Rettungssanitäter · Rettungsdienst der Stadt
+33 Jahre · Rettungssanitäter · Gartenfeld, Rettungsdienst der Stadt
 
 ## Stichworte
 - Mittelgroß, rotbraunes Haar, Sommersprossen
@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will im kommenden Jahr die Ausbildung zum Notfallsanitäter beginnen
 
 ## Verbunden mit
-- [[Rettungsdienst der Stadt]]
+- [[Gartenfeld]] · [[Rettungsdienst der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Rettungsdienst#Profile]]

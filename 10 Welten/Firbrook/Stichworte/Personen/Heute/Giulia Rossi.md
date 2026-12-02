@@ -3,7 +3,7 @@ typ: person
 welt: "[[Firbrook]]"
 aliases: []
 alter: 48
-viertel: []
+viertel: ["[[Kirchacker]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-48 Jahre · . Seit 1990 dabei, 36 Jahre, Stufe 1, AL·EX 015 · Hauptlöschmeisterin, Truppführerin, Maschinistin, Sanitätsdienst · Freiwillige Feuerwehr der Stadt
+48 Jahre · . Seit 1990 dabei, 36 Jahre, Stufe 1, AL·EX 015 · Hauptlöschmeisterin, Truppführerin, Maschinistin, Sanitätsdienst · Kirchacker, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - Mittelgroß und aufrecht, ovales Gesicht mit Lachfalten um die Augen, dunkle Haare zum Bob, die ersten grauen Fäden lässt sie stehen
@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Erfahrenste im harten Kern außerhalb der Führung; führt die Kasse der Wehr und die des Fördervereins in zwei verschiedenen Ordnern, die niemand verwechseln darf
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#Weitere im harten Kern]]

@@ -3,7 +3,7 @@ typ: person
 welt: "[[Firbrook]]"
 aliases: []
 alter: 61
-viertel: []
+viertel: ["[[Kirchacker]]"]
 organisation: ["[[Rettungsdienst der Stadt]]"]
 quelle: ["Organisationsband_Rettungsdienst"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-61 Jahre · Leitung der Schnelleinsatzgruppen. Ehrenamtlich · Rettungsdienst der Stadt
+61 Jahre · Leitung der Schnelleinsatzgruppen. Ehrenamtlich · Kirchacker, Rettungsdienst der Stadt
 
 ## Stichworte
 - Groß und schmal, volles weißes Haar
@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Plant den Sanitätsdienst auf dem Weihnachtsmarkt jedes Jahr selbst
 
 ## Verbunden mit
-- [[Rettungsdienst der Stadt]]
+- [[Kirchacker]] · [[Rettungsdienst der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Rettungsdienst#Profile]]

@@ -20,7 +20,6 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fährt weiter einzelne Dienste auf dem MIC
 - Lebt mit ihrer Partnerin in der Altstadt
 - Verbringt einmal im Monat einen ganzen Tag auf der Wache statt im Büro und geht mit den Teams die Einsätze der letzten Wochen durch
-- Organisationsband Rettungsdienst
 
 ## Verbunden mit
 - [[Rettungsdienst der Stadt]]

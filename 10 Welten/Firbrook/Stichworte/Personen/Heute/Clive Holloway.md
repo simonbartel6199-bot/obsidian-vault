@@ -17,7 +17,6 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - hat drei Bürgermeister kommen und gehen sehen und kennt jede Akte; gilt als der eigentliche Herr der Verwaltung
-- Organisationsband Stadtverwaltung
 
 ## Verbunden mit
 - [[Stadtverwaltung Firbrook]]

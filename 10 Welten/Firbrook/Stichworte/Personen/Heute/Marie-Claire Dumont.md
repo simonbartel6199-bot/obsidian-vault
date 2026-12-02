@@ -3,7 +3,7 @@ typ: person
 welt: "[[Firbrook]]"
 aliases: []
 alter: 31
-viertel: []
+viertel: ["[[Neustadt]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-31 Jahre · . Seit 2019 dabei, 7 Jahre, mit 24 über eine Kollegin im Bürgerbüro, AL·EX 019 · Hauptfeuerwehrfrau, Truppführerin · Freiwillige Feuerwehr der Stadt
+31 Jahre · . Seit 2019 dabei, 7 Jahre, mit 24 über eine Kollegin im Bürgerbüro, AL·EX 019 · Hauptfeuerwehrfrau, Truppführerin · Neustadt, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - Mittelgroß und schlank, schmales Gesicht mit spitzem Kinn, lockiges braunes Haar bis zu den Schultern, Ohrringe, die sie vor jedem Einsatz in die Jackentasche steckt und danach sucht
@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt jedes Formular der Stadt und füllt die der Wehr mit aus
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Neustadt]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#Weitere im harten Kern]]

@@ -3,7 +3,7 @@ typ: person
 welt: "[[Firbrook]]"
 aliases: []
 alter: 43
-viertel: []
+viertel: ["[[Fischerwiek]]"]
 organisation: ["[[Rettungsdienst der Stadt]]"]
 quelle: ["Organisationsband_Rettungsdienst"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-43 Jahre · stellvertretende Wachleitung. Notfallsanitäter · Rettungsdienst der Stadt
+43 Jahre · stellvertretende Wachleitung. Notfallsanitäter · Fischerwiek, Rettungsdienst der Stadt
 
 ## Stichworte
 - Mittelgroß und schlank, Glatze, kurz gestutzter grauer Bart
@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Betreut die Medizingeräte der Wache und hat die Prüffristen jedes Geräts im Kopf
 
 ## Verbunden mit
-- [[Rettungsdienst der Stadt]]
+- [[Fischerwiek]] · [[Rettungsdienst der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Rettungsdienst#Profile]]

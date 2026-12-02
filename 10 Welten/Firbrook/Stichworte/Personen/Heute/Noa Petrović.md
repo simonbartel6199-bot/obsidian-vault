@@ -3,7 +3,7 @@ typ: person
 welt: "[[Firbrook]]"
 aliases: []
 alter: 37
-viertel: []
+viertel: ["[[Fischerwiek]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-37 Jahre · Zugführerin. Seit 2005 dabei, 21 Jahre, AL·EX 019 · Oberbrandmeisterin, Zugführerin, Motorkettensäge · Freiwillige Feuerwehr der Stadt
+37 Jahre · Zugführerin. Seit 2005 dabei, 21 Jahre, AL·EX 019 · Oberbrandmeisterin, Zugführerin, Motorkettensäge · Fischerwiek, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - Groß, breite Schultern vom Rudern, kurze dunkle Haare
@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Leitet die Grundausbildung und hat für jede Lehrgangsgruppe eine eigene Playlist, die beim Schlauchrollen läuft
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Fischerwiek]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#Zugführerinnen und Zugführer · C-Dienst im Wochenwechsel]]

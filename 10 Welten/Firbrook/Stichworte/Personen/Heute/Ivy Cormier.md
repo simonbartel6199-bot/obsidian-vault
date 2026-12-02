@@ -3,7 +3,7 @@ typ: person
 welt: "[[Firbrook]]"
 aliases: []
 alter: 49
-viertel: []
+viertel: ["[[Kirchacker]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
 quelle: ["Personenband_Feuerwehr", "Stadtbuch"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Wehrleiterin, B-Dienst. Seit 1993 dabei, 33 Jahre, Stufe 1, AL·EX 015 · Hauptbrandmeisterin, Verbandsführerin, Motorkettensäge · Wehrleiterin der Feuerwehr · Freiwillige Feuerwehr der Stadt
+49 Jahre · Wehrleiterin, B-Dienst. Seit 1993 dabei, 33 Jahre, Stufe 1, AL·EX 015 · Hauptbrandmeisterin, Verbandsführerin, Motorkettensäge · Wehrleiterin der Feuerwehr · Kirchacker, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - Mittelgroß, dunkelblondes Haar meist zum Zopf, Lesebrille, die sie ständig sucht und meist auf dem Kopf findet
@@ -21,10 +21,9 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kam mit sechzehn über die Jugendfeuerwehr
 - Verheiratet, ihr Sohn Elias ist in der Jugendfeuerwehr, wohnt in Kirchacker
 - Wettet bei jeder Gelegenheit um einen Kuchen und verliert fast immer — die Küche der Wache lebt davon
-- Personenband Feuerwehr
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#Wehrleitung]]

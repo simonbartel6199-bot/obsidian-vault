@@ -3,7 +3,7 @@ typ: person
 welt: "[[Firbrook]]"
 aliases: []
 alter: 34
-viertel: []
+viertel: ["[[Gartenfeld]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-34 Jahre · . Seit 2017 dabei, 9 Jahre, mit 25 über eine Fahrschülerin, AL·EX 019 · Löschmeisterin, Truppführerin, Maschinistin, Motorkettensäge, Bootsführerin · Freiwillige Feuerwehr der Stadt
+34 Jahre · . Seit 2017 dabei, 9 Jahre, mit 25 über eine Fahrschülerin, AL·EX 019 · Löschmeisterin, Truppführerin, Maschinistin, Motorkettensäge, Bootsführerin · Gartenfeld, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - Mittelgroß und kräftig, freundliches rundes Gesicht, kurze blonde Haare mit Seitenscheitel, im Winter immer ein Halstuch
@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kommentiert jede Fahrt der Maschinisten vom Beifahrersitz aus, ungefragt
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Gartenfeld]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#Weitere im harten Kern]]

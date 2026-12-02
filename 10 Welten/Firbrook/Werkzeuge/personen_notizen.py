@@ -1,0 +1,91 @@
+"""Schreibt aus personen.json je Person eine Stichwortnotiz.
+Aufruf im Ordner Werkzeuge: python3 personen_notizen.py [Zielordner] [Ordner der Bände]
+Handgepflegte Ergänzungen in bestehenden Notizen werden überschrieben, sofern die Notiz nicht HANDGEPFLEGT im Tag trägt."""
+import json, re, os, sys, collections
+HIER=os.path.dirname(os.path.abspath(__file__))
+P=json.load(open(os.path.join(HIER,'personen.json'),encoding='utf-8'))
+OUT=sys.argv[1] if len(sys.argv)>1 else os.path.join(HIER,'..','Stichworte','Personen','Heute')
+BAND=sys.argv[2] if len(sys.argv)>2 else os.path.join(HIER,'..','claude')
+ORG={'Personenband_Feuerwehr':'Freiwillige Feuerwehr der Stadt','Organisationsband_Rettungsdienst':'Rettungsdienst der Stadt',
+ 'Organisationsband_Stadtverwaltung':'Stadtverwaltung Firbrook','Vereinsbuch_Fussball':'Firbrook Athletic 1900',
+ 'Vereinsbuch_Handball':'Firbrook HK','Themenband_Nahverkehr':'Firbrooker Verkehrsbetriebe'}
+ORTBAND={'Buch_der_Menschen_Firbrook','Buch_der_Menschen_Doerfer'}
+def clean(h): 
+    h=re.sub(r'\s*\*\((?:Entwurf|offen)\)\*','',h); return h.replace('**','').replace('*','').strip()
+# Leise Verbindungen je Abschnitt
+lines={}
+def band_lines(b):
+    if b not in lines: lines[b]=open(os.path.join(BAND,b+'.md'),encoding='utf-8').read().split('\n')
+    return lines[b]
+sec=collections.defaultdict(list)
+for p in P: sec[(p['band'],tuple(p['kopf'][:3]))].append(p)
+verb=collections.defaultdict(set)
+for (b,k),ps in sec.items():
+    L=band_lines(b); start=min(p['zeile'] for p in ps)
+    txt=''
+    for i in range(start,len(L)):
+        if L[i].startswith('#### Leise Verbindungen'):
+            j=i+1
+            while j<len(L) and not L[j].startswith('#'): txt+=L[j]+' '; j+=1
+            break
+        if re.match(r'^#{1,3} ',L[i]): break
+    if not txt: continue
+    sur={}
+    for p in ps:
+        s=p['name'].split()[-1]; sur.setdefault(s,[]).append(p['name'])
+    for satz in re.split(r'(?<=[.!?])\s+',txt):
+        hits=[n for s,ns in sur.items() if re.search(r'\b'+re.escape(s)+r'\b',satz) and len(ns)==1 for n in ns]
+        for a in hits:
+            for c in hits:
+                if a!=c: verb[a].add(c)
+by=collections.OrderedDict()
+for p in P: by.setdefault(p['name'],[]).append(p)
+VERWEIS=re.compile(r'^(?:(?:Personenband|Organisationsband|Vereinsbuch|Themenband|Stadtbuch|Buch der Menschen)[^,;]*(?:,\s*)?)+$')
+VIERTEL=['Neustadt','Altstadt','Gartenfeld','Fischerwiek','Klosterbrunn','Unterstadt','Kirchacker','Glenhaven','Neelville','Candlewick']
+def wohnt(t):
+    m=re.search(r'wohnt (?:in|im|am|auf) (?:der |dem )?('+'|'.join(VIERTEL)+r')',t)
+    return ('Neustadt' if m and m.group(1)=='Altstadt' else m.group(1)) if m else None
+def satz(t):
+    t=t.strip()
+    parts=re.split(r'(?<=[.!?“])\s+(?=[A-ZÄÖÜ„])',t) if ' · ' not in t else t.split(' · ')
+    return [x.strip().rstrip('.') for x in parts if x.strip()]
+os.makedirs(OUT,exist_ok=True); n=0
+for name,ps in by.items():
+    alters=sorted({p['alter'] for p in ps})
+    viertel=[]; orgs=[]
+    for p in ps:
+        if p['band'] in ORTBAND and len(p['kopf'])>1: viertel.append(clean(p['kopf'][1]))
+        if p['band'] in ORG: orgs.append(ORG[p['band']])
+    for p in ps:
+        w=wohnt(p['text'])
+        if w: viertel.append(w)
+    viertel=list(dict.fromkeys(viertel)); orgs=list(dict.fromkeys(orgs))
+    alias=[name.replace('Dr. ','')] if name.startswith('Dr. ') else []
+    fm=['---','typ: person','welt: "[[Firbrook]]"',f'aliases: {json.dumps(alias,ensure_ascii=False)}',
+        f'alter: {alters[0] if len(alters)==1 else json.dumps(alters)}',
+        'viertel: '+json.dumps(['[['+v+']]' for v in viertel],ensure_ascii=False),
+        'organisation: '+json.dumps(['[['+o+']]' for o in orgs],ensure_ascii=False),
+        'quelle: '+json.dumps(list(dict.fromkeys(p['band'] for p in ps)),ensure_ascii=False),
+        'tags: [firbrook, stichwort, person, entwurf]','---']
+    rolle='; '.join(dict.fromkeys(p['rolle'].rstrip('.').strip() for p in ps if p['rolle'].strip()))
+    body=[f'# {name}','','*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*','']
+    if len(alters)>1:
+        body+=['> [!warning] Zwei Personen, ein Name *(offen)*','> Unter diesem Namen stehen zwei verschiedene Personen ('+', '.join(f"{p['alter']} Jahre im {p['band']}" for p in ps)+'). Zwei Personen dürfen nicht denselben Namen tragen; eine wird im Band umbenannt, danach bekommt jede ihre eigene Notiz.','']
+    ort=', '.join(viertel+orgs)
+    body+=['## Kurz',' · '.join([f"{'/'.join(map(str,alters))} Jahre"]+[r for r in rolle.split('; ')]+([ort] if ort else [])),'','## Stichworte']
+    for p in ps:
+        for s in satz(p['text']):
+            if VERWEIS.match(s): continue
+            body.append('- '+s)
+        if len(ps)>1 and p is not ps[-1]: pass
+    body+=['','## Verbunden mit']
+    links=[f'[[{v}]]' for v in viertel]+[f'[[{o}]]' for o in orgs]+[f'[[{x}]]' for x in sorted(verb.get(name,()))]
+    body.append('- '+' · '.join(links) if links else '- ')
+    body+=['','## Fundstellen']
+    for p in ps:
+        body.append(f"- [[{p['band']}#{clean(p['abschnitt'])}]]" if p['abschnitt'] else f"- [[{p['band']}]]")
+    fn=name.replace('/','-')+'.md'
+    ziel=os.path.join(OUT,fn)
+    if os.path.exists(ziel) and 'handgepflegt' in open(ziel,encoding='utf-8').read(400): continue
+    open(os.path.join(OUT,fn),'w',encoding='utf-8').write('\n'.join(fm+body)+'\n'); n+=1
+print(n,'Notizen')

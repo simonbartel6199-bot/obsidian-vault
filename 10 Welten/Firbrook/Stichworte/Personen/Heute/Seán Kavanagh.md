@@ -3,7 +3,7 @@ typ: person
 welt: "[[Firbrook]]"
 aliases: []
 alter: 30
-viertel: []
+viertel: ["[[Neustadt]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-30 Jahre · . Seit 2020 dabei, 6 Jahre, Quereinstieg mit 24 nach dem Umzug in die Stadt, AL·EX 015 · Hauptfeuerwehrmann, Truppführer, Motorkettensäge · Freiwillige Feuerwehr der Stadt
+30 Jahre · . Seit 2020 dabei, 6 Jahre, Quereinstieg mit 24 nach dem Umzug in die Stadt, AL·EX 015 · Hauptfeuerwehrmann, Truppführer, Motorkettensäge · Neustadt, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - Mittelgroß, Bauchansatz, rundes Gesicht mit roten Wangen, kurze dunkelblonde Haare und ein Tattoo eines Löffels am Unterarm
@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kocht nach langen Einsätzen für alle und duldet in der Küche der Wache niemanden außer sich
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Neustadt]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#Weitere im harten Kern]]

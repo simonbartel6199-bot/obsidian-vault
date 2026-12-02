@@ -3,7 +3,7 @@ typ: person
 welt: "[[Firbrook]]"
 aliases: []
 alter: 55
-viertel: []
+viertel: ["[[Kirchacker]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-55 Jahre · Zugführer. Seit 1987 dabei, 39 Jahre, Stufe 1, AL·EX 019 · Oberbrandmeister, Zugführer, Maschinist, Motorkettensäge, Wechsellader · Freiwillige Feuerwehr der Stadt
+55 Jahre · Zugführer. Seit 1987 dabei, 39 Jahre, Stufe 1, AL·EX 019 · Oberbrandmeister, Zugführer, Maschinist, Motorkettensäge, Wechsellader · Kirchacker, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - Kräftig, Bauchansatz, kurze graue Haare, Lesebrille an einem Band
@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Dienstältester der Führung; erzählt jede Einsatzgeschichte so oft, dass die Jüngeren sie mitsprechen
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#Zugführerinnen und Zugführer · C-Dienst im Wochenwechsel]]
