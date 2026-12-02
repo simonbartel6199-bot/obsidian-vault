@@ -1,0 +1,78 @@
+---
+typ: bauwerk
+welt: "[[Firbrook]]"
+aliases: ["Untertor", "Nordtor"]
+liegt_in: "[[Neustadt]]"
+koordinaten: "x 12.050 m · y 10.320 m"
+kapitel_geschichte: "9"
+quelle: ["Geschichtsbuch"]
+tags: [firbrook, stichwort, benannter-ort, entwurf]
+---
+# Untertor (Neustadt)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+das Nordtor der Stadtmauer, Tor zur Unterstadt
+
+## Stichworte
+- Gobannitios hat ein Tor zur Unterstadt durchgesetzt, das Untertor.
+
+## Verbunden mit
+- [[Neustadt]]
+
+## Fundstellen
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Die Mauer]]
+  - [[Geschichtsbuch#Anhang · Benannte Orte]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
+  - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-03 · Salz- und Untertorstraße · E]]
+  - [[Gebaeudefuehrer#ST-09 · Hauptplatz mit barockem Brunnen · B]]
+  - [[Gebaeudefuehrer#ST-10 · Stadtmauer mit vier Stadttoren · B]]
+  - [[Gebaeudefuehrer#ST-14 · Bürgerbüro · B]]
+  - [[Gebaeudefuehrer#ST-57 · Rhiannonplatz mit dem Standbild der Fürstin · A]]
+  - [[Gebaeudefuehrer#ST-33 · Wohngebiet Unterstadt · E]]
+  - [[Gebaeudefuehrer#Abschluss Teil 4]]
+- [[Organisationsband_Stadtverwaltung]]
+  - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
+  - [[Organisationsband_Stadtverwaltung#2 · Geschichte]]
+  - [[Organisationsband_Stadtverwaltung#4 · Standorte]]
+  - [[Organisationsband_Stadtverwaltung#Bürgerbüro (ST-14)]]
+- [[Ortsnamenregister]]
+  - [[Ortsnamenregister#7 · Historische Orte]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Wie man hinkommt]]
+  - [[Stadtbuch#Verwaltung und Ordnung]]
+- [[Themenband_Nahverkehr]]
+  - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
+  - [[Themenband_Nahverkehr#Linie 1 an einem Adventsabend]]
+- [[Viertelband_Altstadt]]
+  - [[Viertelband_Altstadt#1 · Überblick]]
+  - [[Viertelband_Altstadt#1210–1260 · Die Mauer]]
+  - [[Viertelband_Altstadt#1274 · Der Stadtbrand]]
+  - [[Viertelband_Altstadt#1900 · Licht und Straßenbahn]]
+  - [[Viertelband_Altstadt#Die Bebauung]]
+  - [[Viertelband_Altstadt#Die Straßen]]
+  - [[Viertelband_Altstadt#Das Untertor]]
+  - [[Viertelband_Altstadt#Von wo man alles überblickt]]
+  - [[Viertelband_Altstadt#6 · Verkehr im Viertel]]
+  - [[Viertelband_Altstadt#Untertorstraße]]
+  - … und 4 weitere Abschnitte
+- [[Viertelband_Nord]]
+  - [[Viertelband_Nord#1 · Überblick]]
+  - [[Viertelband_Nord#1210–1274 · Draußen vor der Mauer]]
+  - [[Viertelband_Nord#Die Bebauung]]
+  - [[Viertelband_Nord#Das Gelände]]
+  - [[Viertelband_Nord#Die Straßen]]
+  - [[Viertelband_Nord#Die Polizeiinspektion am Untertor]]
+  - [[Viertelband_Nord#Die Zeichen der Geschichte]]
+  - [[Viertelband_Nord#6 · Verkehr im Viertel]]
+  - [[Viertelband_Nord#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Nord#Zur Neustadt: die alte Rechnung am Untertor]]
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#1 · Überblick]]
+  - [[Viertelband_Nordwest#Die Bebauung]]
+  - [[Viertelband_Nordwest#7 · Infrastruktur und Versorgung]]

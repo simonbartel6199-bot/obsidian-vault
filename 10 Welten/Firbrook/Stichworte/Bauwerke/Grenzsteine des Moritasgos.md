@@ -1,0 +1,45 @@
+---
+typ: bauwerk
+welt: "[[Firbrook]]"
+aliases: []
+koordinaten: "x 18.000 m · y 16.000 m"
+kapitel_geschichte: "5"
+quelle: ["Geschichtsbuch"]
+tags: [firbrook, stichwort, benannter-ort, entwurf]
+---
+# Grenzsteine des Moritasgos
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Grenzsteine auf den Almen zwischen Vorland und Kessel, zum Teil erhalten
+
+## Stichworte
+- Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirten werden erschlagen, Hütten verbrannt; Fürst Moritasgos setzt sich allein zwischen die Herden und teilt die Almen mit Grenzsteinen
+- Aufstand der Talleute gegen die Eroberer; drei Jahre Kleinkrieg aus den Wäldern, Höfe brennen, rund 300 Tote; der Aufstand wird niedergeschlagen, ihr Anführer und neununddreißig seiner Männer werden auf der Alm an den alten Grenzsteinen gehängt, der späteren Galgenalm
+- Dann teilt er die Almen mit Grenzsteinen, die Vorländer und Kesselleute gemeinsam setzen.
+- Im Sommer 857 schickt er heimlich einen Boten über den Pass zum Raben und verrät ihm, wann der Fürst mit seinen Männern zur Alm zieht, um die Grenzsteine gegen das Vorland abzureiten.
+- Esunertos und neununddreißig seiner Männer werden an den Grenzsteinen auf der Alm gehängt, die einst Moritasgos gesetzt hatte.
+- Grenzsteine des Moritasgos
+- Grenzsteine auf den Almen zwischen Vorland und Kessel, zum Teil erhalten
+- Alm an den Grenzsteinen des Moritasgos, Richtstätte der Aufständischen von 1053
+
+## Fundstellen
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Zeitleiste]]
+  - [[Geschichtsbuch#Der verschüttete Pass]]
+  - [[Geschichtsbuch#Der Verrat]]
+  - [[Geschichtsbuch#Der Aufstand]]
+  - [[Geschichtsbuch#Anhang · Benannte Orte]]
+- [[Bauwerksbuch_Burg]]
+  - [[Bauwerksbuch_Burg#3.1 · Burggarten, Halsgraben und Torhaus]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-48 · Almhütten · E]]
+- [[Ortsnamenregister]]
+  - [[Ortsnamenregister#6 · Hütten]]
+  - [[Ortsnamenregister#7 · Historische Orte]]
+- [[Stadtband]]
+  - [[Stadtband#Steckbrief]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Steckbrief]]
+  - [[Stadtbuch#Die vier Außengebiete]]

@@ -1,0 +1,38 @@
+---
+typ: bauwerk
+welt: "[[Firbrook]]"
+aliases: ["Stille Halde"]
+koordinaten: "x 19.800 m · y 11.800 m"
+kapitel_geschichte: "12"
+quelle: ["Geschichtsbuch"]
+tags: [firbrook, stichwort, benannter-ort, entwurf]
+---
+# Ollersgrund
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+verschütteter Weiler am Osthang, Bergsturz von 1741
+
+## Stichworte
+- Bergsturz am Osthang; der Weiler Ollersgrund wird verschüttet, die Stelle heißt seitdem die Stille Halde
+- Am Osthang liegt seit alter Zeit der Weiler Ollersgrund, ein paar Höfe mit Ziegen und Kartoffeln, deren Name auf Ollovicos zurückgeht, den Mann der Gründerin.
+- Die Leute nennen die Stelle die Stille Halde, und wer dort vorbeigeht, spricht leiser.
+- Ollersgrund / Stille Halde
+
+## Fundstellen
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Zeitleiste]]
+  - [[Geschichtsbuch#Die Stille Halde (1741)]]
+  - [[Geschichtsbuch#Anhang · Benannte Orte]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-51 · Teehäuser · E]]
+- [[Natur-und-Klimaband]]
+  - [[Natur-und-Klimaband#3 · Was quer liegt]]
+- [[Ortsnamenregister]]
+  - [[Ortsnamenregister#6 · Hütten]]
+  - [[Ortsnamenregister#7 · Historische Orte]]
+- [[Viertelband_Ost]]
+  - [[Viertelband_Ost#1741 · Die Leute von Ollersgrund]]
+  - [[Viertelband_Ost#Die Straßen]]
+  - [[Viertelband_Ost#Die Zeichen der Geschichte]]

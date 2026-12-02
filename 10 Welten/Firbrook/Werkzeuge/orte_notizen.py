@@ -9,7 +9,7 @@ Personen: alle Personennotizen, deren Feld `viertel` auf den Ort zeigt.
 Fundstellen: alle Kapitel des eigenen Bands, dazu Abschnitte anderer Bände,
 deren Überschrift den Ort nennt.
 Notizen mit dem Tag `handgepflegt` werden nicht überschrieben.
-Aufruf: python3 orte_notizen.py   (nach bauwerke_notizen.py)
+Aufruf: python3 orte_notizen.py   (nach bauwerke_notizen.py und teilorte_notizen.py)
 """
 import json, os, re, sys, glob
 
@@ -101,6 +101,9 @@ def main():
         grenz = [o for o in NAMEN if o != name and re.search(r'\*\*' + o + r'\*\*', felder.get('Angrenzende Viertel', ''))]
         verb = []
         if grenz: verb.append('angrenzend: ' + ' · '.join(f'[[{o}]]' for o in grenz))
+        tg = json.load(open(os.path.join(HIER, 'teilgebiete.json'), encoding='utf-8')) if os.path.exists(os.path.join(HIER, 'teilgebiete.json')) else {}
+        teile = tg.get('teilgebiete', {}).get(name, []) + tg.get('ensembles', {}).get(name, [])
+        if teile: verb.append('Teilgebiete: ' + ' · '.join(f'[[{x}]]' for x in teile))
         if orgs.get(name): verb.append('Organisationen: ' + ' · '.join(f'[[{o}]]' for o in sorted(orgs[name])))
         if bauwerke.get(name): verb.append('Bauwerke: ' + ' · '.join(f'[[{b}]]' for b in sorted(bauwerke[name])))
         zeit = clean(felder.get('Bauzeit', felder.get('Gründung', '')))

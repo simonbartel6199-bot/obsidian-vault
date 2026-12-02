@@ -1,0 +1,42 @@
+---
+typ: teilgebiet
+welt: "[[Firbrook]]"
+aliases: ["alte Unterstadt"]
+liegt_in: "[[Unterstadt]]"
+quelle: ["Viertelband_Nord"]
+tags: [firbrook, stichwort, teilgebiet, entwurf]
+---
+# Alte Unterstadt
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Am Fuß des Burghügels die alte Unterstadt mit Kirche und den Gassen von 1667, der historische Ort, aus dem das Viertel gewachsen ist und den die Karte als „Alte Unterstadt“ markiert (Geschichtsbuch, Benannte Orte).
+
+## Stichworte
+- Mitten in der alten Unterstadt der Westturm der Kirche, 7 × 7 m, aus grauem Kalkstein, Zinnenkranz auf 26 m, mit den Eckfialen und Wasserspeiern bis ca. 29 m, die Uhr an der Westseite.
+- In der alten Unterstadt um Kirche, Speicherplatz und die Gassen von 1667: die ältesten Familien, manche seit Jahrhunderten im selben Haus, Handwerker und Ältere; hier kennt jeder jeden.
+- Median rund 42 Jahre, etwas über dem der Stadt mit rund 41 (Gesellschaftsstruktur Kap. 1): Die alten Familien halten ihre Kinder im Viertel, die Jungen übernehmen das Haus der Großeltern oder bauen vereinzelt die Scheune der Eltern aus; es gibt viele Kinder, aber auch viele Ältere in der alten Unterstadt.
+
+## Verbunden mit
+- [[Unterstadt]]
+
+## Fundstellen
+- [[Viertelband_Nord]]
+  - [[Viertelband_Nord#1 · Überblick]]
+  - [[Viertelband_Nord#Der Zinnenturm der Kirche]]
+  - [[Viertelband_Nord#Die Zeichen der Geschichte]]
+  - [[Viertelband_Nord#11 · Wer hier wohnt]]
+  - [[Viertelband_Nord#13 · Menschen]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Anhang · Benannte Orte]]
+- [[Ortsnamenregister]]
+  - [[Ortsnamenregister#1 · Siedlungen]]
+  - [[Ortsnamenregister#7 · Historische Orte]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Die alten Familien]]
+- [[Viertelband_Altstadt]]
+  - [[Viertelband_Altstadt#Die Straßen]]
+  - [[Viertelband_Altstadt#Das Untertor]]

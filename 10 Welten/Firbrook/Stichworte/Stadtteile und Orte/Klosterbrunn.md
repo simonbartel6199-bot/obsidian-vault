@@ -27,6 +27,7 @@ Wer im Tal krank wird, geboren wird oder zur Kur kommt, kommt nach Klosterbrunn;
 
 ## Verbunden mit
 - angrenzend: [[Neustadt]] · [[Fischerwiek]] · [[Unterstadt]]
+- Teilgebiete: [[Cottages am Kanal (Klosterbrunn)]] · [[Cottages (Klosterbrunn)]] · [[Kurviertel (Klosterbrunn)]] · [[Wohngebiet Klosterbrunn]]
 - Organisationen: [[Abtei St. Johannes]] · [[Freiwillige Feuerwehr der Stadt]] · [[Isla-Hochschule]] · [[Rettungsdienst der Stadt]]
 - Bauwerke: [[Friedhofskapelle (Klosterbrunn)]] · [[Kloster (Klosterbrunn)]] · [[Krankenhaus (Klosterbrunn)]] · [[Kuranlage (Klosterbrunn)]] · [[Kurhotel (Klosterbrunn)]] · [[Kurpark (Klosterbrunn)]] · [[Rettungswache (Klosterbrunn)]] · [[Stadtverwaltung (Klosterbrunn)]] · [[Wache Nordwest (Klosterbrunn)]] · [[Wohngebiet Klosterbrunn]]
 

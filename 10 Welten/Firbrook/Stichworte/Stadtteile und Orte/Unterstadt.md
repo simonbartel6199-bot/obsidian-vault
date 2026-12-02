@@ -27,6 +27,7 @@ Hier lag der Ort, bevor es die Stadt gab, und die Familien sind geblieben; wer h
 
 ## Verbunden mit
 - angrenzend: [[Neustadt]] · [[Klosterbrunn]] · [[Kirchacker]]
+- Teilgebiete: [[Alte Unterstadt]] · [[Hofblöcke (Unterstadt)]] · [[Arenapark (Unterstadt)]] · [[Wohngebiet Unterstadt]]
 - Organisationen: [[Polizeiinspektion]]
 - Bauwerke: [[Arena (Unterstadt)]] · [[Burg (Unterstadt)]] · [[Hallenbad (Unterstadt)]] · [[Kirche mit Kirchhof (Unterstadt)]] · [[Polizeiinspektion (Unterstadt)]] · [[Trainingszentrum Firbrook Athletic (Unterstadt)]] · [[Wohngebiet Unterstadt]]
 

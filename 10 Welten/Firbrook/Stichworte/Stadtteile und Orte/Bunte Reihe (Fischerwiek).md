@@ -1,0 +1,49 @@
+---
+typ: teilgebiet
+welt: "[[Firbrook]]"
+aliases: ["Bunte Reihe"]
+liegt_in: "[[Fischerwiek]]"
+quelle: ["Viertelband_West"]
+tags: [firbrook, stichwort, teilgebiet, entwurf]
+---
+# Bunte Reihe (Fischerwiek)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Ringsum die Bunte Reihe, das Wohnviertel von 1895–1960.
+
+## Stichworte
+- ca. 2,33 km²: Altwiek und Bunte Reihe 2,04 km², Häuser an der Sveinssonstraße 0,21 km², Schulzentrum 7,4 ha, Supermarkt 0,7 ha
+- Was das bedeutet: Die Bunte Reihe, das größte Teilgebiet der Wiek; kein Haus gleicht seinem Nachbarn, und doch sieht jedes aus wie aus einer Familie.
+- Die Freie evangelische Gemeinde übernimmt die alte Kirche, eine junge Gemeinde mit vielen Familien aus der Bunten Reihe.
+- Rund 2.185 Häuser auf 2,33 km²: rund 1.830 Straßen- und Fischerhäuser in der Bunten Reihe, rund 137 alte Fischerhäuser in der Altwiek und rund 218 Zwei- und Dreifamilienhäuser an der Sveinssonstraße; zu fast jedem Haus gehört ein Nebenhaus im Garten, zusammen rund 1.720.
+- kräftigere Farben als in der Bunten Reihe, größere Zwerchhäuser, an den Ecken kleine Türme oder Erker; im Erdgeschoss Läden mit Holzschaufenstern
+- Zur Neustadt hin setzen die Häuser an der Sveinssonstraße die bunten Erdgeschosse der Salzstraße fort; an der Grenze zur Altwiek werden die Häuser der Bunten Reihe kleiner und die Farben dunkler; nach Klosterbrunn über den Kanal folgen die Cottages aus honigfarbenem Kalkstein, nach Gartenfeld die ersten Fachwerkhäuser.
+- Solveig Sveinsson, die die Bunte Reihe baute
+
+## Verbunden mit
+- [[Fischerwiek]]
+
+## Fundstellen
+- [[Viertelband_West]]
+  - [[Viertelband_West#1 · Überblick]]
+  - [[Viertelband_West#1895–1960 · Die Bunte Reihe]]
+  - [[Viertelband_West#Seit den 1990er-Jahren · Die junge Gemeinde]]
+  - [[Viertelband_West#Die Bebauung]]
+  - [[Viertelband_West#Die Straßen]]
+  - [[Viertelband_West#Belag]]
+  - [[Viertelband_West#Beleuchtung]]
+  - [[Viertelband_West#Der Uhrenturm des Schulzentrums · das Bauwerk der Fischerwiek]]
+  - [[Viertelband_West#5 · Grün und Freiflächen]]
+  - [[Viertelband_West#6 · Verkehr im Viertel]]
+  - … und 9 weitere Abschnitte
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Fischerwiek]]
+  - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
+  - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]
+  - [[Buch_der_Menschen_Firbrook#Am Stadtrand]]
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]
+- [[Vereinsbuch_Handball]]
+  - [[Vereinsbuch_Handball#Vorstand des e. V., ehrenamtlich]]

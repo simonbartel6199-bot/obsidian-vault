@@ -26,7 +26,7 @@ Neelville liegt auf der besten Weide des Tals, gerodet von einer Familie, die de
 
 ## Verbunden mit
 - Organisationen: [[Freiwillige Feuerwehr Neelville]] · [[Rettungsdienst der Stadt]] · [[Stadtverwaltung Firbrook]]
-- Bauwerke: [[Café und Restaurant (Neelville)]] · [[Das Bauerndorf mit seinen Bauernhöfen und Hofläden (Neelville)]] · [[Feuerwehrhaus (Neelville)]] · [[Kirche mit Kirchhof (Neelville)]] · [[Rathaus (Neelville)]]
+- Bauwerke: [[Café und Restaurant (Neelville)]] · [[Caisteal Nèill (Neelville)]] · [[Das Bauerndorf mit seinen Bauernhöfen und Hofläden (Neelville)]] · [[Feuerwehrhaus (Neelville)]] · [[Kirche mit Kirchhof (Neelville)]] · [[Rathaus (Neelville)]]
 
 ## Personen (36)
 [[Clémence Brion]] · [[Henrik Brodersen]] · [[Ivar Brun]] · [[Lars Detlefsen]] · [[Aurélie Dupuis]] · [[Gunnar Ek]] · [[Marit Ek]] · [[Ole Ek]] · [[Céline Faure]] · [[Amaury Fitz-Néel]] · [[Annaig Le Floch]] · [[Émile Fournier]] · [[Jonna Garnier]] · [[Eirik Hansen]] · [[Arvid Holm]] · [[Solveig Iversen]] · [[Gregor Janisch]] · [[Keno Johannsen]] · [[Torin Lambert]] · [[Marthe Lefebvre]] · [[Matthieu Leroux]] · [[Laure Marchand]] · [[Bente Martens]] · [[Florent Masson]] · [[Henri Masson]] · [[Leif Ohrt]] · [[Idun Paulsen]] · [[Agathe Perrin]] · [[Estelle Roche]] · [[Ylva Rousseau]] · [[Nadège Roussel]] · [[Dirk Tator]] · [[Mireille Vidal]] · [[Freya Wiese]] · [[Tjorben Wiese]] · [[Ben Zin]]

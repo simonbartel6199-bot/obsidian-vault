@@ -1,0 +1,28 @@
+---
+typ: teilgebiet
+welt: "[[Firbrook]]"
+aliases: ["Kurviertel"]
+liegt_in: "[[Klosterbrunn]]"
+quelle: ["Viertelband_Nordwest"]
+tags: [firbrook, stichwort, teilgebiet, entwurf]
+---
+# Kurviertel (Klosterbrunn)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Vor dem Westrand das Kurviertel mit Kurpark, Kuranlage und Kurhotel.
+
+## Stichworte
+
+## Verbunden mit
+- [[Klosterbrunn]]
+
+## Fundstellen
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#1 · Überblick]]
+  - [[Viertelband_Nordwest#13 · Menschen]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Kurviertel]]
+- [[Ortsnamenregister]]
+  - [[Ortsnamenregister#1 · Siedlungen]]

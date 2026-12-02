@@ -27,6 +27,7 @@ Wer mit dem Zug ins Tal kommt, betritt die Stadt in Gartenfeld, und wer hier woh
 
 ## Verbunden mit
 - angrenzend: [[Neustadt]] · [[Fischerwiek]] · [[Kirchacker]]
+- Teilgebiete: [[Gewerbe an der Bahn (Gartenfeld)]] · [[Bahnhofsviertel (Gartenfeld)]] · [[Kanalviertel (Gartenfeld)]] · [[Wohngebiet am Rand (Gartenfeld)]]
 - Bauwerke: [[Bahnhof mit Bahnhofsplatz (Gartenfeld)]] · [[Bahnhofsviertel (Gartenfeld)]] · [[Brücke des Aubry-Rings über den Mühlkanal (Gartenfeld)]] · [[Grand Hôtel de la Gare (Gartenfeld)]] · [[Kanalviertel (Gartenfeld)]] · [[Kirche (Gartenfeld)]] · [[Lokschuppen mit Drehscheibe am Bahnhof (Gartenfeld)]] · [[Wohngebiet am Rand (Gartenfeld)]]
 
 ## Personen (58)

@@ -1,0 +1,37 @@
+---
+typ: teilgebiet
+welt: "[[Firbrook]]"
+aliases: ["Hofblöcke"]
+liegt_in: "[[Unterstadt]]"
+quelle: ["Viertelband_Nord"]
+tags: [firbrook, stichwort, teilgebiet, entwurf]
+---
+# Hofblöcke (Unterstadt)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Am Rand die Hofblöcke mit Weiden, Schafweiden und Streuobst.
+
+## Stichworte
+- Rund 2.070 freistehende Steinhäuser mit rund 1.690 Scheunen auf 4,0 km², dazu 44 Ein- und Zweifamilienhäuser an der Ategnatastraße; dazwischen Wiesen, Wäldchen, Weiden, Schafweiden und Streuobst, in den Hofblöcken nur wenige Gehöfte weit auseinander.
+- hinter den Häusern der Hofblöcke
+- hinter den Häusern der Hofblöcke, Apfel, Birne, Zwetschge
+
+## Verbunden mit
+- [[Unterstadt]]
+
+## Fundstellen
+- [[Viertelband_Nord]]
+  - [[Viertelband_Nord#1 · Überblick]]
+  - [[Viertelband_Nord#Die Bebauung]]
+  - [[Viertelband_Nord#5 · Grün und Freiflächen]]
+  - [[Viertelband_Nord#Wer hier arbeitet]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-33 · Wohngebiet Unterstadt · E]]
+  - [[Gebaeudefuehrer#ST-40 · Wohngebiet Kirchacker außen · E]]
+- [[Viertelband_Ost]]
+  - [[Viertelband_Ost#Die Bebauung]]
+  - [[Viertelband_Ost#Wer hier arbeitet]]

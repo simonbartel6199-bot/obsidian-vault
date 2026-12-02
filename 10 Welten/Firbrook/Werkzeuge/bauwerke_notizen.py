@@ -39,6 +39,7 @@ ORGANISATION = {
     'DK-04': ['Freiwillige Feuerwehr Glenhaven'], 'DV-04': ['Freiwillige Feuerwehr Neelville'],
     'BS-05': ['Freiwillige Feuerwehr Candlewick'], 'ST-52': ['Bergwacht'],
 }
+ZUSATZ_ALIAS = {'ST-56': ['Monument der Schlacht']}  # benannter Ort im Geschichtsbuch, Anhang
 STUFE = {'A': 'A', 'B': 'B', 'C': 'C', 'E': 'E (Ensemble)', 'G': 'G (eigenes Buch)'}
 
 
@@ -162,6 +163,7 @@ def main():
         if os.path.exists(pfad) and 'handgepflegt' in open(pfad, encoding='utf-8').read().split('---')[1]:
             print('übersprungen (handgepflegt):', name); continue
         alias = [e['nr']] + ([e['name']] if e['name'] != name and sum(x['name'] == e['name'] for x in E) == 1 else [])
+        alias += ZUSATZ_ALIAS.get(e['nr'], [])
         fm = ['---', 'typ: bauwerk', 'welt: "[[Firbrook]]"', 'aliases: ' + json.dumps(alias, ensure_ascii=False),
               f'liegt_in: "[[{ort}]]"', 'nummer: ' + e['nr'], 'stufe: ' + STUFE[e['stufe']],
               *(['zeit: "' + zeit + '"'] if zeit else []), *(['adresse: "' + adr + '"'] if adr else []),

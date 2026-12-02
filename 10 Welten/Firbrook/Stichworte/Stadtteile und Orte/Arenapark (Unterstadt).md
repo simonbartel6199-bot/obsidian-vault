@@ -1,0 +1,57 @@
+---
+typ: teilgebiet
+welt: "[[Firbrook]]"
+aliases: ["Arenapark"]
+liegt_in: "[[Unterstadt]]"
+quelle: ["Viertelband_Nord"]
+tags: [firbrook, stichwort, teilgebiet, entwurf]
+---
+# Arenapark (Unterstadt)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Im Osten der Arenapark mit Arena, Hallenbad und Freibad.
+
+## Stichworte
+- ca. 4,0 km², der größte Stadtteil nach Fläche: Steinhäuser rund 3,6 km², Häuser an der Ategnatastraße rund 0,07 km², Arenapark rund 22 ha, Parkplatz 2 ha, Polizeiinspektion, Grundschule; dazu die Stadtseite des Burghügels
+- Was das bedeutet: Der Arenapark (ST-35) bringt an Spieltagen die ganze Stadt in die Unterstadt.
+- vom Untertor nach Norden an Polizeiinspektion und Stadtverwaltung vorbei, um den Arenapark herum hinaus zur Seilbahn, mit der Linie 1
+- die Straße um Arenapark, Hallenbad und Freibad, mit dem Parkplatz
+- Im Osten des Viertels über dem Arenapark das freistehende Dach der Arena, ca. 165 × 125 m, auf zwölf Stützen, bis ca. 26 m hoch; an Spieltagen leuchten die LED-Fassaden an den Längsseiten über die Bäume des Parks, und man sieht von weitem, ob gespielt wird.
+- Am Arenapark die achteckige Kuppel aus grün patiniertem Kupfer auf ihrem Tambour mit acht Rundfenstern, mit der Laterne bis ca. 30 m, auf der Spitze eine vergoldete Wetterfahne in Form eines Fisches; über dem Portal die Uhr im Sandsteinrahmen.
+- Zwischen den grauen Steinhäusern liegen Weiden mit Schafen, Wiesen, Streuobst und kleine Wälder; im Osten der Arenapark, am Rand der Burghügel mit seinem Hangwald.
+- Den Burgweg hinauf zur Burg, in den Arenapark, an die Weiden zu den Schafen, sonntags hinaus an den Froschweiher.
+
+## Verbunden mit
+- [[Unterstadt]]
+
+## Fundstellen
+- [[Viertelband_Nord]]
+  - [[Viertelband_Nord#1 · Überblick]]
+  - [[Viertelband_Nord#1970er bis 2025 · Halle und Arena]]
+  - [[Viertelband_Nord#Die Straßen]]
+  - [[Viertelband_Nord#Das Dach der Arena]]
+  - [[Viertelband_Nord#Die Kuppel des Hallenbads]]
+  - [[Viertelband_Nord#5 · Grün und Freiflächen]]
+  - [[Viertelband_Nord#6 · Verkehr im Viertel]]
+  - [[Viertelband_Nord#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Nord#Wer hier arbeitet]]
+  - [[Viertelband_Nord#13 · Menschen]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Arena und Arenapark]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-33 · Wohngebiet Unterstadt · E]]
+  - [[Gebaeudefuehrer#ST-35 · Arena · A]]
+  - [[Gebaeudefuehrer#ST-36 · Hallenbad · B]]
+- [[Ortsnamenregister]]
+  - [[Ortsnamenregister#1 · Siedlungen]]
+- [[Stadtband]]
+  - [[Stadtband#Aubry-Ring]]
+  - [[Stadtband#Klosterbrunn]]
+  - [[Stadtband#Unterstadt — Bebauung]]
+  - [[Stadtband#Unterstadt]]
+  - [[Stadtband#Busnetz]]
+  - [[Stadtband#Einrichtungen in den Stadtteilen]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Sport und Freizeit]]

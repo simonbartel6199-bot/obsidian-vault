@@ -1,0 +1,74 @@
+---
+typ: teilgebiet
+welt: "[[Firbrook]]"
+aliases: ["Festwiese"]
+liegt_in: "[[Kirchacker]]"
+quelle: ["Viertelband_Ost"]
+tags: [firbrook, stichwort, teilgebiet, entwurf]
+---
+# Festwiese (Kirchacker)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Am Ostrand Stadion und Festwiese mit dem Monument der Totenmatten.
+
+## Stichworte
+- ca. 3,2 km², davon Wohngebiet ca. 3,1 km²: innen das Fachwerk, außen die Holzhäuser; dazu Stadion und Festwiese am Ostrand mit rund 11 ha
+- im Westen der Altstadtring vor dem Osttor; im Nordwesten die Senovirastraße zur Unterstadt; im Süden die Isabeaustraße zu Gartenfeld; im Osten der Stadtrand mit Stadion und Festwiese, dahinter das Außengebiet mit Betriebshöfen, Umspannwerk und der Landstraße nach Glenhaven
+- Feldkirche um 1160; Monument auf der Festwiese 1353; zweite Feuerwache um 1885, Hauptwache 1904; Fachwerkhäuser innerhalb des Aubry-Rings um 1885–1910; Holzhäuser außerhalb 1920er–1970er; Stadion in den 1920er-Jahren, ausgebaut in den 2000ern
+- Linie 2 auf der Senovirastraße an der Grenze zur Unterstadt, hinaus zu Stadion und Festwiese und weiter nach Glenhaven; Linie 3 auf dem Aubry-Ring, rund 1,4 km durch das Viertel; Linie E auf der Isabeaustraße, rund 1,1 km am Viertel, zu Veranstaltungen an die Rennstrecke; an Spieltagen der Shuttle Stadion
+- Was das bedeutet: Die Festwiese mit dem Monument (ST-56) ist seit 1353 der Festplatz des Tals; Volksfeste, Märkte und Zirkus finden bis heute hier statt.
+- Der Fußballverein baut mit dem Geld seiner Anteilseigner am Ostrand ein Stadion in Hufeisenform; Baumeister Leopold Malet gibt ihm die Arkaden aus hellem Kalkstein und das Atrium aus rotem Sandstein, zur Festwiese hin.
+- Die Hauptwache (ST-42) am Aubry-Ring, Beaux-Arts mit Backstein-Neugotik und Uhrenturm; das Stadion (ST-41) am Ostrand mit Kalksteinarkaden, Atrium aus rotem Sandstein, Glasfront und Tragmasten; das Monument (ST-56) auf der Festwiese, ein offener gotischer Turm mit Reiter; die Feldkirche (ST-43), romanisch und weiß verputzt.
+
+## Verbunden mit
+- [[Kirchacker]]
+
+## Fundstellen
+- [[Viertelband_Ost]]
+  - [[Viertelband_Ost#1 · Überblick]]
+  - [[Viertelband_Ost#1253 und 1353 · Die Wiese des Reiters]]
+  - [[Viertelband_Ost#1920er-Jahre · Das Hufeisen und die Holzhäuser]]
+  - [[Viertelband_Ost#Die Bebauung]]
+  - [[Viertelband_Ost#Die Straßen]]
+  - [[Viertelband_Ost#Beleuchtung]]
+  - [[Viertelband_Ost#Das Monument auf der Festwiese]]
+  - [[Viertelband_Ost#Die Zeichen der Geschichte]]
+  - [[Viertelband_Ost#Von wo man alles überblickt]]
+  - [[Viertelband_Ost#5 · Grün und Freiflächen]]
+  - … und 8 weitere Abschnitte
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Kirchacker]]
+  - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]
+  - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]
+  - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-41 · Stadion · A]]
+  - [[Gebaeudefuehrer#ST-56 · Monument der Totenmatten · A]]
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Die Totenmatten (1253)]]
+  - [[Geschichtsbuch#Heute]]
+  - [[Geschichtsbuch#Anhang · Benannte Orte]]
+- [[Organisationsband_Stadtverwaltung]]
+  - [[Organisationsband_Stadtverwaltung#9 · Abläufe]]
+- [[Ortsnamenregister]]
+  - [[Ortsnamenregister#1 · Siedlungen]]
+  - [[Ortsnamenregister#7 · Historische Orte]]
+- [[Stadtband]]
+  - [[Stadtband#Kirchacker — Bebauung]]
+  - [[Stadtband#Kirchacker]]
+  - [[Stadtband#Straßenbahn]]
+  - [[Stadtband#Einrichtungen in den Stadtteilen]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#1049 · Die Normannen]]
+  - [[Stadtbuch#Sport und Freizeit]]
+- [[Terminregister]]
+  - [[Terminregister#An Spieltagen und Veranstaltungstagen]]
+  - [[Terminregister#Advent und Weihnachten]]
+  - [[Terminregister#3 · Ohne Rahmen]]
+- [[Themenband_Nahverkehr]]
+  - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
+  - [[Themenband_Nahverkehr#Linie 2 an einem Sommermorgen]]
+- [[Vereinsbuch_Fussball]]
+  - [[Vereinsbuch_Fussball#Gründer und Anlass]]

@@ -1,0 +1,49 @@
+---
+typ: teilgebiet
+welt: "[[Firbrook]]"
+aliases: ["Altwiek"]
+liegt_in: "[[Fischerwiek]]"
+quelle: ["Viertelband_West"]
+tags: [firbrook, stichwort, teilgebiet, entwurf]
+---
+# Altwiek (Fischerwiek)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Um die alte Kirche die Altwiek mit den Fischerhäusern ab um 1600.
+
+## Stichworte
+- ca. 2,33 km²: Altwiek und Bunte Reihe 2,04 km², Häuser an der Sveinssonstraße 0,21 km², Schulzentrum 7,4 ha, Supermarkt 0,7 ha
+- Was das bedeutet: Die weiße Kirche (ST-28) ist eine der ältesten außerhalb der Mauer und die Mitte der Altwiek; ihr Turm mit den zwei Treppengiebeln steht bis heute über den Dächern.
+- Was das bedeutet: Die Altwiek mit ihren Fischerhäusern, schmaler und niedriger als alles um sie herum; von hier kommt die Farbe, die später der ganze Stadtteil trägt.
+- Der Aubry-Ring wird durch die Wiek gelegt; er führt rund 70 m an der alten Kirche vorbei, zwischen der Altwiek und der Neustadt.
+- In der Altwiek holen die alten Fischerfamilien noch einmal die Boote aus den Netzschuppen.
+- Was das bedeutet: In einigen Netzschuppen der Altwiek liegt bis heute ein Boot, gepflegt und nie wieder gebraucht.
+- Rund 2.185 Häuser auf 2,33 km²: rund 1.830 Straßen- und Fischerhäuser in der Bunten Reihe, rund 137 alte Fischerhäuser in der Altwiek und rund 218 Zwei- und Dreifamilienhäuser an der Sveinssonstraße; zu fast jedem Haus gehört ein Nebenhaus im Garten, zusammen rund 1.720.
+
+## Verbunden mit
+- [[Fischerwiek]]
+
+## Fundstellen
+- [[Viertelband_West]]
+  - [[Viertelband_West#1 · Überblick]]
+  - [[Viertelband_West#Um 1170 · Die Kirche der Fischer]]
+  - [[Viertelband_West#Um 1600 · Die Fischerhäuser]]
+  - [[Viertelband_West#1908 · Aubry-Ring und Schulpalast]]
+  - [[Viertelband_West#1927 · Das Hochwasser]]
+  - [[Viertelband_West#Die Bebauung]]
+  - [[Viertelband_West#Die Straßen]]
+  - [[Viertelband_West#Belag]]
+  - [[Viertelband_West#Beleuchtung]]
+  - [[Viertelband_West#Die weiße Kirche am Steinarplatz]]
+  - … und 13 weitere Abschnitte
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Altwiek]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-26 · Wohngebiet Fischerwiek · E]]
+- [[Ortsnamenregister]]
+  - [[Ortsnamenregister#1 · Siedlungen]]
+- [[Vereinsbuch_Handball]]
+  - [[Vereinsbuch_Handball#Kapitel 2 · Geschichte]]
+  - [[Vereinsbuch_Handball#Kapitel 4 · Arena und Trainingshalle]]
