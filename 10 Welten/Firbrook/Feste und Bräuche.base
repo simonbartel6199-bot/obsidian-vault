@@ -1,0 +1,10 @@
+filters:
+  and:
+    - file.inFolder("10 Welten/Firbrook/Stichworte/Feste und Bräuche")
+views:
+  - type: table
+    name: Feste und Bräuche
+    order:
+      - file.name
+      - wann
+      - aliases

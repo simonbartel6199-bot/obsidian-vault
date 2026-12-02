@@ -1,0 +1,79 @@
+---
+typ: welt
+aliases: ["Allt a' Ghiuthais", Weihnachtsstadt, Weihnachtstadt]
+tags: [welt, firbrook]
+---
+# Firbrook
+
+*Übersicht der Welt. Maßgeblich sind die Bände im Ordner `claude/`; die Stichwortnotizen führen nur zu ihnen hin.*
+
+## Steckbrief
+- **Name:** Firbrook, gälisch *Allt a' Ghiuthais*
+- **Einwohner:** rund 38.200; das ganze Tal mit den drei Ortsgemeinden und den Einzelhöfen rund 39.360
+- **Lage:** im Talboden eines hoch gelegenen Talkessels, rundum vom Hochgebirge der Silverpeaks gefasst, das sich nur im Süden mit einer schmalen Engstelle zum Vorland öffnet; die Firwater fließt durch die Außengebiete, der Mühlkanal durch die Stadt
+- **Höhe über dem Meer:** Altstadt ca. 1.010 m, Talboden 980 bis 1.040 m; Gipfel ringsum 2.500 bis 3.000 m
+- **Gründung:** um 550 v. Chr. erstes Dorf am Fuß des Burghügels; 1203 Stadtrecht mit Rat und Siegel (Kapitel 2)
+- **Gliederung:** Altstadt und fünf Stadtteile rings um sie: Unterstadt, Kirchacker, Gartenfeld, Fischerwiek, Klosterbrunn; dazu vier Außengebiete nach Himmelsrichtungen (Kapitel 3, Viertelbände)
+- **Durchschnittsalter:** rund 41 Jahre
+
+*Aus dem [[Stadtbuch#Steckbrief]].*
+
+## Orte
+- **Viertel:** [[Neustadt]] · [[Unterstadt]] · [[Kirchacker]] · [[Gartenfeld]] · [[Fischerwiek]] · [[Klosterbrunn]]
+- **Dörfer:** [[Glenhaven]] · [[Neelville]] · [[Candlewick]]
+- **Landschaft:** [[Tal]] · [[Vorland]] · [[Gebirge]] · [[Silverpeaks]] · [[Firwater]] · [[Mühlkanal]] · [[Kranichsee]]
+- **Wahrzeichen:** [[Kathedrale St. Nikolaus (Neustadt)]] · [[Burg (Unterstadt)]] · [[Kloster (Klosterbrunn)]] · [[Hauptplatz]] · [[Stadion (Kirchacker)]] · [[Arena (Unterstadt)]]
+
+## Geschichte in Epochen
+1. [[Wie Gebirge und Tal entstanden (Epoche)]]
+2. [[Die Menschen vor der Siedlung (Epoche)]]
+3. [[Die Gründung (Epoche)]]
+4. [[Die Quelle, der Weg und der Zoll (Epoche)]]
+5. [[Brüder, Blüte und die dunklen Jahre (Epoche)]]
+6. [[Zoll, Blut und Nordmänner (Epoche)]]
+7. [[Die Normannen (Epoche)]]
+8. [[Die Ritterfehden (Epoche)]]
+9. [[Vom Markt zur Stadt (Epoche)]]
+10. [[Das späte Mittelalter (Epoche)]]
+11. [[Die frühe Neuzeit (Epoche)]]
+12. [[Das 18. Jahrhundert (Epoche)]]
+13. [[Hunger, Aufstand und Aufbruch (Epoche)]]
+14. [[Licht, Bahn und Berge (Epoche)]]
+15. [[Die Gegenwart (Epoche)]]
+
+## Organisationen und Vereine
+- **Organisationen:** [[Abtei St. Johannes]] · [[Agatha-MacCorquodale-Schulen]] · [[Bergwacht]] · [[Bistum]] · [[Firbrooker Verkehrsbetriebe]] · [[Freiwillige Feuerwehr Candlewick]] · [[Freiwillige Feuerwehr Glenhaven]] · [[Freiwillige Feuerwehr Neelville]] · [[Freiwillige Feuerwehr der Stadt]] · [[Isla-Hochschule]] · [[Orden des heiligen Johannes]] · [[Polizeiinspektion]] · [[Rettungsdienst der Stadt]] · [[Stadtverwaltung Firbrook]] · [[Stadtwerke]]
+- **Vereine und Ligen:** [[Firbrook Athletic 1900]] · [[Firbrook HK]]
+
+## Stichwortnotizen
+| Ordner | Notizen | Übersicht |
+|---|---|---|
+| `Stichworte/Bauwerke` | 114 | [[Bauwerke.base]] |
+| `Stichworte/Ereignisse` | 80 | [[Ereignisse.base]] |
+| `Stichworte/Feste und Bräuche` | 51 | [[Feste und Bräuche.base]] |
+| `Stichworte/Natur und Landschaft` | 40 |  |
+| `Stichworte/Organisationen` | 15 |  |
+| `Stichworte/Personen` | 915 | [[Personen.base]] |
+| `Stichworte/Stadtteile und Orte` | 23 |  |
+| `Stichworte/Straßen und Plätze` | 135 | [[Straßen und Plätze.base]] |
+| `Stichworte/Vereine und Ligen` | 2 |  |
+
+## Bände
+- **Rahmen und Stadt:** [[Rahmenfestlegung]] · [[Stadtbuch]] · [[Stadtband]] · [[Gesellschaftsstruktur]] · [[Vorbildband]]
+- **Viertel und Dörfer:** [[Viertelband_Altstadt]] · [[Viertelband_Nord]] · [[Viertelband_Ost]] · [[Viertelband_Gartenfeld]] · [[Viertelband_West]] · [[Viertelband_Nordwest]] · [[Ortsband_Glenhaven]] · [[Ortsband_Neelville]] · [[Ortsband_Candlewick]]
+- **Menschen:** [[Buch_der_Menschen_Firbrook]] · [[Buch_der_Menschen_Doerfer]] · [[Personenband_Feuerwehr]]
+- **Bauwerke:** [[Gebaeudefuehrer]] · [[Bauwerksbuch_Kathedrale]] · [[Bauwerksbuch_Burg]] · [[Bauwerksbuch_Kloster]] · [[Bauwerksbuch_Rennstrecke]] · [[Dienstgebaeudebuch_Feuerwache]]
+- **Organisationen und Themen:** [[Organisationsband_Stadtverwaltung]] · [[Organisationsband_Feuerwehr]] · [[Organisationsband_Rettungsdienst]] · [[Fuhrparkdokument_Feuerwehr]] · [[Fuhrparkdokument_Rettungsdienst]] · [[Themenband_Nahverkehr]]
+- **Vereine:** [[Vereinsbuch_Fussball]] · [[Vereinsbuch_Handball]] · [[Ligenband]]
+- **Geschichte und Natur:** [[Geschichtsbuch]] · [[Natur-und-Klimaband]]
+- **Register:** [[Namensregister_neutral]] · [[Ortsnamenregister]] · [[Zahlenregister]] · [[Terminregister]] · [[Ausnahmenregister]]
+
+## Pläne
+- [[10 Welten/Firbrook/Plaene/Gesteinskarte.svg|Gesteinskarte]]
+- [[10 Welten/Firbrook/Plaene/Lawinenkarte.svg|Lawinenkarte]]
+- [[10 Welten/Firbrook/Plaene/Schutzgebietskarte.svg|Schutzgebietskarte]]
+- [[10 Welten/Firbrook/Plaene/Stadtplan.svg|Stadtplan]]
+- Burg und Rennstrecke: `Plaene/Burg/`, `Plaene/Rennstrecke/`
+
+## Werkzeuge
+- [[10 Welten/Firbrook/Werkzeuge/README|Werkzeuge und Reihenfolge der Skripte]]

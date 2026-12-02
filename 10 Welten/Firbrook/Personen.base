@@ -1,0 +1,12 @@
+filters:
+  and:
+    - file.inFolder("10 Welten/Firbrook/Stichworte/Personen")
+views:
+  - type: table
+    name: Personen
+    order:
+      - file.name
+      - aliases
+      - alter
+      - viertel
+      - organisation

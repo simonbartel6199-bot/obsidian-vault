@@ -1,0 +1,10 @@
+filters:
+  and:
+    - file.inFolder("10 Welten/Firbrook/Stichworte/Straßen und Plätze")
+views:
+  - type: table
+    name: Straßen und Plätze
+    order:
+      - file.name
+      - liegt_in
+      - aliases

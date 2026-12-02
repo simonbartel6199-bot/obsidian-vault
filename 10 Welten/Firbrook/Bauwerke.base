@@ -1,0 +1,13 @@
+filters:
+  and:
+    - file.inFolder("10 Welten/Firbrook/Stichworte/Bauwerke")
+views:
+  - type: table
+    name: Bauwerke
+    order:
+      - file.name
+      - nummer
+      - stufe
+      - liegt_in
+      - zeit
+      - adresse

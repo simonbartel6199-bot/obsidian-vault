@@ -1,0 +1,10 @@
+filters:
+  and:
+    - file.inFolder("10 Welten/Firbrook/Stichworte/Ereignisse")
+views:
+  - type: table
+    name: Ereignisse
+    order:
+      - file.name
+      - zeit
+      - aliases
