@@ -1,0 +1,64 @@
+---
+typ: viertel
+welt: "[[Firbrook]]"
+aliases: ["Tobar nam Manach", "Nordwest"]
+liegt_in: "[[Firbrook]]"
+zeit: "Kloster am Kanal 1096–1130, Neubau 1480–1530"
+quelle: ["Viertelband_Nordwest"]
+tags: [firbrook, stichwort, viertel, entwurf]
+---
+# Klosterbrunn
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+**Wo die Stadt heilt: an der Quelle, im Kloster und im Krankenhaus.**
+
+Wer im Tal krank wird, geboren wird oder zur Kur kommt, kommt nach Klosterbrunn; wer hier wohnt, wohnt in einem Haus aus honigfarbenem Stein mit Garten bis an den Kanal oder an die Wiese.
+
+## Stichworte
+- Einwohner: rund 3.600
+- Fläche: ca. 2,6 km², fast ganz Cottages; dazu Krankenhaus 5 ha, Kloster 4,6 ha, Hauptfriedhof 5,5 ha, Leichtathletikstadion 4,5 ha; der Kurpark mit 4,5 ha liegt vor dem Westrand
+- Angrenzende Viertel: Neustadt im Südosten, Unterstadt im Osten jenseits der Ategnatastraße, Fischerwiek im Süden jenseits des Kanals, im Westen und Norden das Außengebiet mit Kurpark, Luftrettung und dem Hang zur Quelle
+- Name: amtlich Klosterbrunn, gälisch *Tobar nam Manach*, „Brunnen der Mönche“
+- Namensherkunft: Um 990 gründeten die Mönche ihr Kloster am Hang bei der heiligen Quelle; aus ihr kam das Wasser für Kloster, Bad und Kur, und um das Kloster am Kanal ist der Stadtteil gewachsen
+- Bauzeit: Kloster am Kanal 1096–1130, Neubau 1480–1530
+- Gliederung: am Kanal das Kloster mit der Isla-Hochschule; daneben das Krankenhaus im Park mit der Rettungswache; am Uferweg die Cottages am Kanal mit der Schauseite zum Wasser; dahinter die Cottages bis an den Stadtrand mit Wiesen und Wäldchen; vor dem Westrand das Kurviertel mit Kurpark, Kuranlage …
+
+## Verbunden mit
+- angrenzend: [[Neustadt]] · [[Fischerwiek]] · [[Unterstadt]]
+- Organisationen: [[Abtei St. Johannes]] · [[Freiwillige Feuerwehr der Stadt]] · [[Isla-Hochschule]] · [[Rettungsdienst der Stadt]]
+- Bauwerke: [[Friedhofskapelle (Klosterbrunn)]] · [[Kloster (Klosterbrunn)]] · [[Krankenhaus (Klosterbrunn)]] · [[Kuranlage (Klosterbrunn)]] · [[Kurhotel (Klosterbrunn)]] · [[Kurpark (Klosterbrunn)]] · [[Rettungswache (Klosterbrunn)]] · [[Stadtverwaltung (Klosterbrunn)]] · [[Wache Nordwest (Klosterbrunn)]] · [[Wohngebiet Klosterbrunn]]
+
+## Personen (53)
+[[Al Arm]] · [[Reuben Barker]] · [[Felicity Bentley]] · [[Jayden Birch]] · [[Wendy Booth]] · [[Megan Bramwell]] · [[Tilda Bramwell]] · [[Roy Crabtree]] · [[Bethany Crowther]] · [[Robyn Dawes]] · [[Georgina Denton]] · [[Bruder Dominic]] · [[Alfie Eastwood]] · [[Julian Farley]] · [[Marisol Ferreira-Costa]] · [[Eva N. Gelium]] · [[Bruder Gregory]] · [[Wren Halliwell]] · [[Gwendolyn Harcourt]] · [[Toby Haworth]] · [[Glenn Heathcote]] · [[Calla Hepworth]] · [[Martin S. Horn]] · [[Bruder Jonte]] · [[Ilmar Kirkby]] · [[Gary Langley]] · [[Rosemary Lennox]] · [[Bruder Lionel]] · [[Tracey Marlow]] · [[Kai Mauer]] · [[Sabine Metcalfe]] · [[Elsie Midgley]] · [[Kit Midgley]] · [[Tegan Midgley]] · [[Anna Mnese]] · [[Harriet Moorhouse]] · [[Darren Oldroyd]] · [[Harris Oldroyd]] · [[Vicky Oldroyd]] · [[Kira Pendleton]] · [[Terence Pickering]] · [[Amber Prescott]] · [[Neil Radcliffe]] · [[Mildred Redfern]] · [[Saga Rushworth]] · [[Kiana Saleh]] · [[Flynn Stanley]] · [[Hannah Sutherland]] · [[Janet Townsend]] · [[Noel Winterbottom]] · [[Kenji Wolff]] · [[Cecil Wolstenholme]] · [[Pippa Worthington]]
+
+## Fundstellen
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#1 · Überblick]]
+  - [[Viertelband_Nordwest#2 · Entstehung und Baugeschichte]]
+  - [[Viertelband_Nordwest#3 · Straßen und Bebauung]]
+  - [[Viertelband_Nordwest#4 · Wahrzeichen und Orientierungspunkte]]
+  - [[Viertelband_Nordwest#5 · Grün und Freiflächen]]
+  - [[Viertelband_Nordwest#6 · Verkehr im Viertel]]
+  - [[Viertelband_Nordwest#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Nordwest#8 · Gefahrenabwehr]]
+  - [[Viertelband_Nordwest#9 · Was es hier gibt]]
+  - [[Viertelband_Nordwest#10 · Arbeiten im Viertel]]
+  - [[Viertelband_Nordwest#11 · Wer hier wohnt]]
+  - [[Viertelband_Nordwest#12 · Wo man sich trifft]]
+  - [[Viertelband_Nordwest#13 · Menschen]]
+  - [[Viertelband_Nordwest#14 · Verhältnis zu den Nachbarvierteln]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Klosterbrunn]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#Klosterbrunn]]
+  - [[Gebaeudefuehrer#ST-29 · Wohngebiet Klosterbrunn · E]]
+- [[Stadtband]]
+  - [[Stadtband#Klosterbrunn]]
+- [[Viertelband_Altstadt]]
+  - [[Viertelband_Altstadt#Zu Klosterbrunn: Krankenhaus und Kloster]]
+- [[Viertelband_Nord]]
+  - [[Viertelband_Nord#Nach Klosterbrunn: über die Ategnatastraße]]
+- [[Viertelband_West]]
+  - [[Viertelband_West#Nach Klosterbrunn: über den Kanal]]

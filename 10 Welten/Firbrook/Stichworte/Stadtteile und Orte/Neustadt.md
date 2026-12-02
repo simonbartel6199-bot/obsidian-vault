@@ -1,10 +1,10 @@
 ---
 typ: viertel
 welt: "[[Firbrook]]"
-aliases: [Altstadt, Am Baile Ùr]
+aliases: ["Am Baile Ùr", "die Altstadt"]
 liegt_in: "[[Firbrook]]"
-zeit: "Markt um 1180, Mauer 1210–1260"
-quelle: Viertelband Altstadt
+zeit: "Mauer 1210–1260"
+quelle: ["Viertelband_Altstadt"]
 tags: [firbrook, stichwort, viertel, entwurf]
 ---
 # Neustadt
@@ -12,21 +12,56 @@ tags: [firbrook, stichwort, viertel, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Die Altstadt im Mauerring, amtlich Neustadt, gälisch *Am Baile Ùr*. Im Alltag sagt jeder „die Altstadt“.
+**Die Stadt, wie sie seit dem Brand von 1274 steht: in der Mauer, in Gassen, um den Hauptplatz.**
+
+Hier ist die Stadt am dichtesten, am ältesten und am vollsten.
 
 ## Stichworte
-- rund 7.000 Einwohner; ca. 0,83 km² im Mauerring, mit dem Streifen bis zum Altstadtring ca. 1,31 km²
-- Stadtmauer rund 3,29 km mit vier Toren
-- Name: um 1180 entstand am Markt eine neue Händlerstadt neben der alten keltischen Unterstadt
-- Hauptplatz im Norden, vier Hauptstraßen von den Toren zum Platz, Gassennetz mit 14 kleinen Plätzen, am Mühlkanal das Speicherufer
-- Häuser fast alle nach dem Stadtbrand von 1274 bis ins 17. Jahrhundert
-- Straßenbahn Linie 1 und 2, sie kreuzen sich am Hauptplatz
+- Einwohner: rund 7.000
+- Fläche: ca. 0,83 km² im Mauerring; mit dem Streifen vor der Mauer bis zum Altstadtring ca. 1,31 km²
+- Angrenzende Viertel: Unterstadt vor dem Untertor, Klosterbrunn am Mühlkanal flussaufwärts, Fischerwiek vor dem Westtor, Gartenfeld vor dem Südtor, Kirchacker vor dem Osttor
+- Name: amtlich Neustadt, gälisch *Am Baile Ùr*; im Alltag sagt jeder „die Altstadt“
+- Namensherkunft: Um 1180 entstand am Markt eine neue Händlerstadt neben der alten keltischen Unterstadt am Burghügel, *Am Baile Ìochdrach*
+- Bauzeit: Mauer 1210–1260; die Häuser fast alle nach dem Stadtbrand von 1274 bis ins 17. Jahrhundert; einzelne Straßen später neu, die Diviciacosstraße 1886–1902
+- Gliederung: der Hauptplatz im Norden, vier Hauptstraßen von den Toren zum Platz, dazwischen das Netz der Gassen mit 14 kleinen Plätzen, am Mühlkanal das Speicherufer
 
 ## Verbunden mit
-- angrenzend: [[Unterstadt]] · [[Klosterbrunn]] · [[Fischerwiek]] · [[Gartenfeld]] · [[Kirchacker]]
-- [[Kathedrale St. Nikolaus (Neustadt)|Kathedrale St. Nikolaus]] · [[Rhiannonplatz]] · [[Hauptplatz]]
+- angrenzend: [[Gartenfeld]] · [[Fischerwiek]] · [[Klosterbrunn]] · [[Unterstadt]] · [[Kirchacker]]
+- Organisationen: [[Stadtverwaltung Firbrook]]
+- Bauwerke: [[Bibliothek (Neustadt)]] · [[Bürgerbüro (Neustadt)]] · [[Die Fachwerkgassen (Neustadt)]] · [[Die Häuser am Hauptplatz (Neustadt)]] · [[Die Häuser am Wasser (Neustadt)]] · [[Diviciacosstraße (Neustadt)]] · [[Kanalbrücken der Hauptstraßen (Neustadt)]] · [[Kathedrale St. Nikolaus (Neustadt)]] · [[Musikschule (Neustadt)]] · [[Pilgerstraße (Neustadt)]] · [[Post (Neustadt)]] · [[Rathaus (Neustadt)]] · [[Roter Turm (Neustadt)]] · [[Salz- und Untertorstraße (Neustadt)]] · [[Stadtmauer mit vier Stadttoren (Neustadt)]] · [[Stege über den Mühlkanal (Neustadt)]] · [[Tourist-Information (Neustadt)]] · [[Volkshochschule (Neustadt)]] · [[Wasserturm (Neustadt)]]
+
+## Personen (59)
+[[Eugen Allard]] · [[Gerald Ashworth]] · [[Amélie Aubert]] · [[Antoine Avril]] · [[Karsten Bier]] · [[Timothy Blackwood]] · [[Gilbert Bouchard]] · [[Johanne Boudreau]] · [[Dr. Claire Bradshaw]] · [[Lorenz Brandt]] · [[Ylva Brennan]] · [[Tim Buktu]] · [[Ralph Cartwright]] · [[Silvia Claes]] · [[Bronwyn Davies]] · [[Mechthild Dixon]] · [[Róisín Doyle]] · [[Marie-Claire Dumont]] · [[Gottfried Faber]] · [[Kaspar Faber]] · [[Kieran Falk]] · [[Clémence Fournier]] · [[Sylvie Gagnon]] · [[Norman Gardner]] · [[Finlay Grant]] · [[Dylan Griffiths]] · [[Udo Hagedorn]] · [[Nora Hesse]] · [[Emil Hinrichs]] · [[Imke Hinrichs]] · [[Kate Holden]] · [[Kurt C. Hose]] · [[Levke Jensen]] · [[Seán Kavanagh]] · [[Cian Keane]] · [[Soren Kjeldsen]] · [[Antke Lindberg]] · [[Blair Lindsay]] · [[Brenda Lister]] · [[Käthe MacDonald]] · [[Alison MacPherson]] · [[Melitta Mann]] · [[Finn Marsden]] · [[Kwame Mensah]] · [[Sienna Moretti]] · [[Markus Morgenstern]] · [[Stéphanie Morgenstern]] · [[Calum Morrison]] · [[Allan Munro]] · [[Gerd Nehr]] · [[Cerys Owen]] · [[Adelheid Pelletier]] · [[Lauren Sandford]] · [[Matteo Sartorius]] · [[Doris Sherwood]] · [[Philippa Stewart]] · [[Till Sutcliffe]] · [[Julie Voss]] · [[Natalie Winter]]
 
 ## Fundstellen
 - [[Viertelband_Altstadt]]
-- [[Stadtband#Neustadt (Altstadt)]]
-- [[Gebaeudefuehrer]], ST-01 bis ST-19, ST-54, ST-57
+  - [[Viertelband_Altstadt#1 · Überblick]]
+  - [[Viertelband_Altstadt#2 · Entstehung und Baugeschichte]]
+  - [[Viertelband_Altstadt#3 · Straßen und Bebauung]]
+  - [[Viertelband_Altstadt#4 · Wahrzeichen und Orientierungspunkte]]
+  - [[Viertelband_Altstadt#5 · Grün und Freiflächen]]
+  - [[Viertelband_Altstadt#6 · Verkehr im Viertel]]
+  - [[Viertelband_Altstadt#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Altstadt#8 · Gefahrenabwehr]]
+  - [[Viertelband_Altstadt#9 · Was es hier gibt]]
+  - [[Viertelband_Altstadt#10 · Arbeiten im Viertel]]
+  - [[Viertelband_Altstadt#11 · Wer hier wohnt]]
+  - [[Viertelband_Altstadt#12 · Wo man sich trifft]]
+  - [[Viertelband_Altstadt#13 · Menschen]]
+  - [[Viertelband_Altstadt#14 · Verhältnis zu den Nachbarvierteln]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Neustadt]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#Neustadt (Altstadt)]]
+- [[Stadtband]]
+  - [[Stadtband#Neustadt (Altstadt)]]
+- [[Viertelband_Gartenfeld]]
+  - [[Viertelband_Gartenfeld#Zur Neustadt: der kleine, ältere Nachbar]]
+- [[Viertelband_Nord]]
+  - [[Viertelband_Nord#Zur Neustadt: die alte Rechnung am Untertor]]
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#Zur Neustadt: Kloster und Krankenhaus vor dem Nordtor]]
+- [[Viertelband_Ost]]
+  - [[Viertelband_Ost#Zur Neustadt: durch das Osttor]]
+- [[Viertelband_West]]
+  - [[Viertelband_West#Zur Neustadt: durch das Westtor]]

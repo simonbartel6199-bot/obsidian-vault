@@ -1,0 +1,62 @@
+---
+typ: viertel
+welt: "[[Firbrook]]"
+aliases: ["Achadh nan Gàrradh", "Süd"]
+liegt_in: "[[Firbrook]]"
+zeit: "Gärtnerhöfe um die Kirche ab um 1450, Kirche 1452–1470"
+quelle: ["Viertelband_Gartenfeld"]
+tags: [firbrook, stichwort, viertel, entwurf]
+---
+# Gartenfeld
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+**Wo die Stadt ankommt: am Kanal, am Bahnhof und in den Gärten.**
+
+Wer mit dem Zug ins Tal kommt, betritt die Stadt in Gartenfeld, und wer hier wohnt, wohnt in den Gärten, die den Markt einmal versorgt haben.
+
+## Stichworte
+- Einwohner: rund 15.500, der größte Stadtteil
+- Fläche: ca. 2,72 km²: Wohngebiet am Rand 1,61 km², Bahnhofsviertel 0,51 km², Kanalviertel 0,42 km², Bahngelände 0,13 km², Gewerbe an der Bahn 0,08 km²
+- Angrenzende Viertel: Neustadt im Norden, Fischerwiek im Westen, Kirchacker im Osten, im Süden das Außengebiet Süd mit Kläranlage und dem Weg zur Engstelle
+- Name: amtlich Gartenfeld, gälisch *Achadh nan Gàrradh*, „Feld der Gärten“; so sagt man auch im Alltag, „Süd“ sagt nur die Verwaltung
+- Namensherkunft: Um 1450 lag vor der Stadt ein Weiler von Gärtnern, die den Markt mit Gemüse versorgten; um ihre Kirche ist der Stadtteil gewachsen, und nach ihren Höfen ist sein größter Teil gebaut
+- Bauzeit: Gärtnerhöfe um die Kirche ab um 1450, Kirche 1452–1470
+- Gliederung: am Mühlkanal das Kanalviertel mit den Grachten, an der Herluinstraße das Bahnhofsviertel bis zum Bahnhofsplatz, östlich des Bahnhofs das Gewerbe an der Bahn, außen das Wohngebiet am Rand um die alte Kirche der Gärtner
+
+## Verbunden mit
+- angrenzend: [[Neustadt]] · [[Fischerwiek]] · [[Kirchacker]]
+- Bauwerke: [[Bahnhof mit Bahnhofsplatz (Gartenfeld)]] · [[Bahnhofsviertel (Gartenfeld)]] · [[Brücke des Aubry-Rings über den Mühlkanal (Gartenfeld)]] · [[Grand Hôtel de la Gare (Gartenfeld)]] · [[Kanalviertel (Gartenfeld)]] · [[Kirche (Gartenfeld)]] · [[Lokschuppen mit Drehscheibe am Bahnhof (Gartenfeld)]] · [[Wohngebiet am Rand (Gartenfeld)]]
+
+## Personen (58)
+[[Callum Baird]] · [[Thilo Beck]] · [[Marit Berg]] · [[Ruairi Brady]] · [[Diogo Cardoso]] · [[Odile Charbonneau]] · [[Cristina Costa]] · [[Svea Dahl]] · [[Bríd Daly]] · [[Bertrand Desjardins]] · [[Hamish Drummond]] · [[Saoirse Duffy]] · [[Cameron Ferguson]] · [[Mateo Ferreira]] · [[Clément Fontaine]] · [[Benoît Gosselin]] · [[Lindsay Gray]] · [[Wilf Greenwood]] · [[Solveig Haas]] · [[Ciara Hadley]] · [[Wiebke Hansen-Feddersen]] · [[Tomás Herrera]] · [[Anna-Lena Hoffmann-Busch]] · [[Hagen Jenkins]] · [[Noah Kamp]] · [[Priya Kennedy]] · [[Mila Kowalski]] · [[Théo Lambert]] · [[Hélène Lavoie]] · [[Nadine Lemieux]] · [[Kofi Lindqvist]] · [[Oskar Lorenzen]] · [[Kaya Lynch]] · [[Finola MacLean]] · [[Morag MacLeod]] · [[Jekaterina Mazur]] · [[Lachlan McLaren]] · [[Solène Mercier]] · [[Scott Moreau]] · [[Eamon Nolan]] · [[Rhys Parry]] · [[Tamsin Polglase]] · [[Gwilym Pritchard]] · [[Mairead Rankin]] · [[Ainsley Rees]] · [[Frank Reich]] · [[Marga Rine]] · [[Yvette Rioux]] · [[Duncan Ross]] · [[Dario Russo]] · [[Axel Schweiß]] · [[Tobias Seidel]] · [[Peter Silie]] · [[Niko Tin]] · [[Amara Traoré]] · [[Ivy Turner]] · [[Piotr Woźniak]] · [[Kaan Yılmaz]]
+
+## Fundstellen
+- [[Viertelband_Gartenfeld]]
+  - [[Viertelband_Gartenfeld#1 · Überblick]]
+  - [[Viertelband_Gartenfeld#2 · Entstehung und Baugeschichte]]
+  - [[Viertelband_Gartenfeld#3 · Straßen und Bebauung]]
+  - [[Viertelband_Gartenfeld#4 · Wahrzeichen und Orientierungspunkte]]
+  - [[Viertelband_Gartenfeld#5 · Grün und Freiflächen]]
+  - [[Viertelband_Gartenfeld#6 · Verkehr im Viertel]]
+  - [[Viertelband_Gartenfeld#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Gartenfeld#8 · Gefahrenabwehr]]
+  - [[Viertelband_Gartenfeld#9 · Was es hier gibt]]
+  - [[Viertelband_Gartenfeld#10 · Arbeiten im Viertel]]
+  - [[Viertelband_Gartenfeld#11 · Wer hier wohnt]]
+  - [[Viertelband_Gartenfeld#12 · Wo man sich trifft]]
+  - [[Viertelband_Gartenfeld#13 · Menschen]]
+  - [[Viertelband_Gartenfeld#14 · Verhältnis zu den Nachbarvierteln]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Gartenfeld]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#Gartenfeld]]
+- [[Stadtband]]
+  - [[Stadtband#Gartenfeld]]
+- [[Viertelband_Altstadt]]
+  - [[Viertelband_Altstadt#Zu Gartenfeld: der große Nachbar]]
+- [[Viertelband_Ost]]
+  - [[Viertelband_Ost#Nach Gartenfeld: über die Isabeaustraße]]
+- [[Viertelband_West]]
+  - [[Viertelband_West#Zu Gartenfeld: der große Nachbar im Süden]]

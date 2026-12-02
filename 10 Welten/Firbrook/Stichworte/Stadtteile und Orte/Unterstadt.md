@@ -1,0 +1,71 @@
+---
+typ: viertel
+welt: "[[Firbrook]]"
+aliases: ["Am Baile Ìochdrach", "Am Baile", "Nord"]
+liegt_in: "[[Firbrook]]"
+zeit: "der alte keltische Ort am Fuß des Burghügels seit um 550 v. Chr."
+quelle: ["Viertelband_Nord"]
+tags: [firbrook, stichwort, viertel, entwurf]
+---
+# Unterstadt
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+**Wo die Burg wohnt und die Stadt am längsten zuhause ist.**
+
+Hier lag der Ort, bevor es die Stadt gab, und die Familien sind geblieben; wer hier wohnt, wohnt in grauem Stein mit Scheune und Garten, oft mit Schafen hinter dem Zaun, und sieht beim Aufwachen die Burg.
+
+## Stichworte
+- Einwohner: rund 4.300
+- Fläche: ca. 4,0 km², der größte Stadtteil nach Fläche: Steinhäuser rund 3,6 km², Häuser an der Ategnatastraße rund 0,07 km², Arenapark rund 22 ha, Parkplatz 2 ha, Polizeiinspektion, Grundschule; dazu die Stadtseite des Burghügels
+- Angrenzende Viertel: Neustadt im Süden, Klosterbrunn im Westen jenseits der Ategnatastraße, Kirchacker im Südosten, im Norden das Außengebiet mit Seilbahn, Weihern und den Höfen
+- Name: amtlich Unterstadt, gälisch *Am Baile Ìochdrach*, „die untere Stadt“; bei den Kelten selbst einst nur *Am Baile*, „die Stadt“
+- Namensherkunft: Die Normannen nannten den alten keltischen Ort unter ihrer Burg verächtlich die Unterstadt; die Leute dort tragen den Namen seit dem 12. Jahrhundert mit Stolz. 1210 blieb sie vor der Mauer, nur das Untertor führt zu ihr
+- Bauzeit: der alte keltische Ort am Fuß des Burghügels seit um 550 v. Chr.
+- Gliederung: am Fuß des Burghügels die alte Unterstadt mit Kirche und den Gassen von 1667, der historische Ort, aus dem das Viertel gewachsen ist und den die Karte als „Alte Unterstadt“ markiert (Geschichtsbuch, Benannte Orte); am Hang der Burgweg hinauf zur Burg; ringsum das Wohngebiet der grauen …
+
+## Verbunden mit
+- angrenzend: [[Neustadt]] · [[Klosterbrunn]] · [[Kirchacker]]
+- Organisationen: [[Polizeiinspektion]]
+- Bauwerke: [[Arena (Unterstadt)]] · [[Burg (Unterstadt)]] · [[Hallenbad (Unterstadt)]] · [[Kirche mit Kirchhof (Unterstadt)]] · [[Polizeiinspektion (Unterstadt)]] · [[Trainingszentrum Firbrook Athletic (Unterstadt)]] · [[Wohngebiet Unterstadt]]
+
+## Personen (59)
+[[Fiete Ahlers]] · [[Dr. Tobias Ahmadi]] · [[Torin Ashby]] · [[Mathis Barbier]] · [[Nerys Bowen]] · [[Uta Brandt]] · [[Clodagh Brunel]] · [[Orla Brunel]] · [[Sandrine Collet]] · [[Ivar Dahl]] · [[Fergal Daly]] · [[Thabo Dlamini]] · [[Elen von Eporedor]] · [[Bjorn Eriksson]] · [[Werner G. Fahr]] · [[Gemma Fairfax]] · [[Nora Fairfax]] · [[Owain Fairfax]] · [[Tiago Ferreira]] · [[Gérard Fontaine]] · [[Bela Gerung]] · [[Maude Gingras]] · [[Claire Grube]] · [[Solène Guérin]] · [[Finlay Hamilton]] · [[Morag Hamilton]] · [[Gavin Hartley]] · [[Margarete Hartwig]] · [[Finn Holmes]] · [[Rory Kavanagh]] · [[Leif Ketelsen]] · [[Ailsa Kowalczyk]] · [[Christophe Lacroix]] · [[Fia Lacroix]] · [[Ciarán Lebrun]] · [[Marit Leclerc]] · [[Jannis Lund]] · [[Treasa MacIain]] · [[Conor MacQuarrie]] · [[Céline Marchand]] · [[Stéphane Morel]] · [[Gwyneth Morrison]] · [[Kalle Nyström]] · [[Ruairi O'Sullivan]] · [[Iona Palmer]] · [[Shona Pugh]] · [[Imke Rowlands]] · [[Darragh Seidel]] · [[Aoife Sheehan]] · [[Freya Sinclair]] · [[Gerold Steiner]] · [[Chris Tus]] · [[Seumas Urquhart]] · [[Lucien Vasseur]] · [[Benno Volkmann]] · [[Kian Volkmann]] · [[Dorothea Wiegand]] · [[Lorenz Wiegand]] · [[Lotta Wiegand]]
+
+## Fundstellen
+- [[Viertelband_Nord]]
+  - [[Viertelband_Nord#1 · Überblick]]
+  - [[Viertelband_Nord#2 · Entstehung und Baugeschichte]]
+  - [[Viertelband_Nord#3 · Straßen und Bebauung]]
+  - [[Viertelband_Nord#4 · Wahrzeichen und Orientierungspunkte]]
+  - [[Viertelband_Nord#5 · Grün und Freiflächen]]
+  - [[Viertelband_Nord#6 · Verkehr im Viertel]]
+  - [[Viertelband_Nord#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Nord#8 · Gefahrenabwehr]]
+  - [[Viertelband_Nord#9 · Was es hier gibt]]
+  - [[Viertelband_Nord#10 · Arbeiten im Viertel]]
+  - [[Viertelband_Nord#11 · Wer hier wohnt]]
+  - [[Viertelband_Nord#12 · Wo man sich trifft]]
+  - [[Viertelband_Nord#13 · Menschen]]
+  - [[Viertelband_Nord#14 · Verhältnis zu den Nachbarvierteln]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Unterstadt]]
+  - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#Unterstadt]]
+  - [[Gebaeudefuehrer#ST-33 · Wohngebiet Unterstadt · E]]
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Der Brand in der Unterstadt (1667)]]
+- [[Stadtband]]
+  - [[Stadtband#Unterstadt — Bebauung]]
+  - [[Stadtband#Unterstadt]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Ein Wintertag · der Junge aus der Unterstadt]]
+- [[Viertelband_Altstadt]]
+  - [[Viertelband_Altstadt#Zur Unterstadt: am ältesten verbunden]]
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#Zur Unterstadt: über die Ategnatastraße]]
+- [[Viertelband_Ost]]
+  - [[Viertelband_Ost#Bis um 1160 · Die Felder der Unterstadt]]
+  - [[Viertelband_Ost#Zur Unterstadt: die Felder der Alten]]

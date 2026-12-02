@@ -1,0 +1,64 @@
+---
+typ: viertel
+welt: "[[Firbrook]]"
+aliases: ["Bàgh nan Iasgairean", "die Wiek", "West"]
+liegt_in: "[[Firbrook]]"
+zeit: "Kirche der Fischer um 1170"
+quelle: ["Viertelband_West"]
+tags: [firbrook, stichwort, viertel, entwurf]
+---
+# Fischerwiek
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+**Wo die Stadt bunt wird: in den Häusern der Fischer und auf dem Schulweg.**
+
+Wer in Firbrook zur Schule geht, geht in der Fischerwiek zur Schule, und wer hier wohnt, wohnt in einem Haus, das anders gestrichen ist als das des Nachbarn.
+
+## Stichworte
+- Einwohner: rund 5.000
+- Fläche: ca. 2,33 km²: Altwiek und Bunte Reihe 2,04 km², Häuser an der Sveinssonstraße 0,21 km², Schulzentrum 7,4 ha, Supermarkt 0,7 ha
+- Angrenzende Viertel: Neustadt im Osten, Klosterbrunn im Norden jenseits des Kanals, Gartenfeld im Süden, im Westen das Außengebiet West mit Firwater, Wertstoffhof, Tierheim und Luftrettung
+- Name: amtlich Fischerwiek, gälisch *Bàgh nan Iasgairean*, „Bucht der Fischer“; im Alltag sagt man „die Wiek“, „West“ sagt nur die Verwaltung
+- Namensherkunft: An der Firwater westlich der späteren Mauer lebten seit um 900 Fischer aus den Familien der Nordmänner; *wiek* ist ihr altes Wort für die Bucht am Fluss, an der sie ihre Boote liegen hatten.
+- Bauzeit: Kirche der Fischer um 1170
+- Gliederung: an der Sveinssonstraße, der Hauptstraße vom Westtor bis zum Stadtrand, ein Streifen Zwei- und Dreifamilienhäuser mit Läden; gleich hinter dem Tor das Schulzentrum; um die alte Kirche die Altwiek mit den Fischerhäusern ab um 1600; ringsum die Bunte Reihe, das Wohnviertel von 1895–1960; am …
+
+## Verbunden mit
+- angrenzend: [[Neustadt]] · [[Gartenfeld]] · [[Klosterbrunn]]
+- Organisationen: [[Agatha-MacCorquodale-Schulen]] · [[Firbrook HK]]
+- Bauwerke: [[Kirche (Fischerwiek)]] · [[Schulzentrum der Agatha-MacCorquodale-Schulen (Fischerwiek)]] · [[Wohngebiet Fischerwiek]]
+
+## Personen (53)
+[[Ole Andersen]] · [[Dr. Kelly Bancroft]] · [[Laurent Barbier]] · [[Tammo Behrens]] · [[Rasmus Bell]] · [[Theresa Blanchard]] · [[Gunnar Boysen]] · [[Hayley Brooks]] · [[Annette Coates]] · [[Mélanie Coleman]] · [[Craig Cunningham]] · [[Fabien Delmas]] · [[Ylvie Delmas]] · [[Jule Ehlers]] · [[Tjark Eriksson]] · [[Petersson Findus]] · [[Leah Forbes]] · [[Dennis Fowler]] · [[Callum Fraser]] · [[Lenny Gerlach]] · [[Findlay Gibson]] · [[Ilona Hammond]] · [[Caitlin Hayes]] · [[Wilma Henderson]] · [[Edith Hinrichsen]] · [[Knud Ingwersen]] · [[Jonna Karlsson]] · [[Sandra Kraft]] · [[Milan Larsen]] · [[Anna Lüse]] · [[Ubbo Martensen]] · [[Leanne McArthur]] · [[Fenna Mitchell]] · [[Eirik Momsen]] · [[Yannick Morin]] · [[Hemi Ngata]] · [[Tessa Nissen]] · [[Jarno Nommensen]] · [[Smilla Ohlsen]] · [[Rurik Olsen]] · [[Noa Petrović]] · [[Matt B. Rötchen]] · [[Ebba Sander]] · [[Bjorn Seifert]] · [[Ayla Strachan]] · [[Jan G. Sund]] · [[Liva Tadsen]] · [[Gesa Thomsen]] · [[Ronja Tierney]] · [[Roman Tisch]] · [[Nele Vasseur]] · [[Margaret Wainwright]] · [[Kalle Weir]]
+
+## Fundstellen
+- [[Viertelband_West]]
+  - [[Viertelband_West#1 · Überblick]]
+  - [[Viertelband_West#2 · Entstehung und Baugeschichte]]
+  - [[Viertelband_West#3 · Straßen und Bebauung]]
+  - [[Viertelband_West#4 · Wahrzeichen und Orientierungspunkte]]
+  - [[Viertelband_West#5 · Grün und Freiflächen]]
+  - [[Viertelband_West#6 · Verkehr im Viertel]]
+  - [[Viertelband_West#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_West#8 · Gefahrenabwehr]]
+  - [[Viertelband_West#9 · Was es hier gibt]]
+  - [[Viertelband_West#10 · Arbeiten im Viertel]]
+  - [[Viertelband_West#11 · Wer hier wohnt]]
+  - [[Viertelband_West#12 · Wo man sich trifft]]
+  - [[Viertelband_West#13 · Menschen]]
+  - [[Viertelband_West#14 · Verhältnis zu den Nachbarvierteln]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Fischerwiek]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#Fischerwiek]]
+  - [[Gebaeudefuehrer#ST-26 · Wohngebiet Fischerwiek · E]]
+- [[Stadtband]]
+  - [[Stadtband#Fischerwiek]]
+- [[Viertelband_Altstadt]]
+  - [[Viertelband_Altstadt#Zur Fischerwiek: Schule und Einkauf]]
+- [[Viertelband_Gartenfeld]]
+  - [[Viertelband_Gartenfeld#Zur Fischerwiek: die Schule]]
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#Zur Fischerwiek: über den Kanal]]

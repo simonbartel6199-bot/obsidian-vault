@@ -1,0 +1,66 @@
+---
+typ: viertel
+welt: "[[Firbrook]]"
+aliases: ["Achadh na Cille", "Ost"]
+liegt_in: "[[Firbrook]]"
+zeit: "Feldkirche um 1160"
+quelle: ["Viertelband_Ost"]
+tags: [firbrook, stichwort, viertel, entwurf]
+---
+# Kirchacker
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+**Wo der Acker zur Stadt wurde.**
+
+Die Felder der Unterstadt um die kleine Feldkirche sind geblieben, als Wiesen, Weiden und Gärten zwischen dem Fachwerk; mitten darin rücken die Fahrzeuge der Hauptwache aus, und am Rand spielt die Stadt.
+
+## Stichworte
+- Einwohner: rund 2.800
+- Fläche: ca. 3,2 km², davon Wohngebiet ca. 3,1 km²: innen das Fachwerk, außen die Holzhäuser; dazu Stadion und Festwiese am Ostrand mit rund 11 ha
+- Angrenzende Viertel: Neustadt im Westen, Unterstadt im Nordwesten jenseits der Senovirastraße, Gartenfeld im Süden jenseits der Isabeaustraße, im Osten das Außengebiet
+- Name: amtlich Kirchacker, gälisch *Achadh na Cille*, „Acker der Kirche“
+- Namensherkunft: Um 1160 bauten die Bauern der Unterstadt draußen bei ihren Äckern eine kleine Feldkirche; über 700 Jahre stand sie allein zwischen den Feldern, bis Konrad Gebhardt um 1885 die Straßen um sie legte und der Stadtteil um sie wuchs
+- Bauzeit: Feldkirche um 1160
+- Gliederung: innerhalb des Aubry-Rings das Fachwerkviertel in Rot und Weiß mit der Feldkirche und der Hauptwache am Aubry-Ring; außerhalb die Holzhäuser in Rot, Weiß, Gelb und Blau zwischen Ziegen- und Schafweiden; am Ostrand Stadion und Festwiese mit dem Monument der Totenmatten
+
+## Verbunden mit
+- angrenzend: [[Neustadt]] · [[Gartenfeld]] · [[Unterstadt]]
+- Organisationen: [[Firbrook Athletic 1900]] · [[Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke]]
+- Bauwerke: [[Feuerwache (Kirchacker)]] · [[Kirche mit Kirchhof (Kirchacker)]] · [[Monument der Totenmatten (Kirchacker)]] · [[Stadion (Kirchacker)]] · [[Wohngebiet Kirchacker außen]] · [[Wohngebiet Kirchacker innen]]
+
+## Personen (70)
+[[Marga Albrecht]] · [[Tanja Arndt]] · [[Laurie Atkinson]] · [[Yusuf Aydın]] · [[Isabelle Bertrand]] · [[Federica Bianchi]] · [[Maëlle Le Bihan]] · [[Marion Bonnet]] · [[Lisette Bouvier]] · [[Falko Burkhardt]] · [[Alistair Cameron]] · [[Stacey Carlisle]] · [[Ilan Cohen]] · [[Riccardo Conti]] · [[Ivy Cormier]] · [[Alan Crawford]] · [[Dr. Valérie Côté]] · [[Valérie Côté]] · [[Zuri Diallo]] · [[Eryn Douglas]] · [[Fiadh Douglas]] · [[Claude Eckel]] · [[Dr. Marcus Ehrhardt]] · [[Marcus Ehrhardt]] · [[Jake Ellison]] · [[Sinéad Farrell]] · [[Nils Feddersen]] · [[Bernhard Feiertag]] · [[Sergej Fährlich]] · [[Cédric Gagné]] · [[Mateo Gallagher]] · [[Dale Gallant]] · [[Ruprecht Gebhardt]] · [[Armin Gips]] · [[Svea Johansson-Berg]] · [[Miriam Katz]] · [[Éamonn Kearney]] · [[Jarek Kowalczyk]] · [[Jonte Kühn]] · [[Stefano Lang]] · [[Rhian Llewellyn]] · [[Hedwig MacKay]] · [[Ella Mackenzie]] · [[Steven Mackenzie]] · [[Odhrán Moran]] · [[Aoife Murphy]] · [[Dr. Meera Nair]] · [[Meera Nair]] · [[Lucía Navarro]] · [[Freya Nilsson]] · [[Kayleigh O'Brien]] · [[Ruben Oakley]] · [[Nick Olaus]] · [[Karine Ouellet]] · [[Kerr Paterson]] · [[Stuart Paterson]] · [[Andréanne Pelletier]] · [[Tabea Reinhardt]] · [[Delyth Robertson]] · [[Pascale Robichaud]] · [[Giulia Rossi]] · [[Lucas Simard]] · [[Rangi Tamihana]] · [[Hana Tanaka]] · [[Lina Thiel]] · [[Maja Thomson]] · [[Jeff Trainer]] · [[Ilka Vaughan]] · [[Gero Witt]] · [[Lukas Wiśniewski]]
+
+## Fundstellen
+- [[Viertelband_Ost]]
+  - [[Viertelband_Ost#1 · Überblick]]
+  - [[Viertelband_Ost#2 · Entstehung und Baugeschichte]]
+  - [[Viertelband_Ost#3 · Straßen und Bebauung]]
+  - [[Viertelband_Ost#4 · Wahrzeichen und Orientierungspunkte]]
+  - [[Viertelband_Ost#5 · Grün und Freiflächen]]
+  - [[Viertelband_Ost#6 · Verkehr im Viertel]]
+  - [[Viertelband_Ost#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Ost#8 · Gefahrenabwehr]]
+  - [[Viertelband_Ost#9 · Was es hier gibt]]
+  - [[Viertelband_Ost#10 · Arbeiten im Viertel]]
+  - [[Viertelband_Ost#11 · Wer hier wohnt]]
+  - [[Viertelband_Ost#12 · Wo man sich trifft]]
+  - [[Viertelband_Ost#13 · Menschen]]
+  - [[Viertelband_Ost#14 · Verhältnis zu den Nachbarvierteln]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Kirchacker]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#Kirchacker]]
+  - [[Gebaeudefuehrer#ST-39 · Wohngebiet Kirchacker innen · E]]
+  - [[Gebaeudefuehrer#ST-40 · Wohngebiet Kirchacker außen · E]]
+- [[Stadtband]]
+  - [[Stadtband#Kirchacker — Bebauung]]
+  - [[Stadtband#Kirchacker]]
+- [[Viertelband_Altstadt]]
+  - [[Viertelband_Altstadt#Zu Kirchacker: die Feuerwehr vor dem Tor]]
+- [[Viertelband_Gartenfeld]]
+  - [[Viertelband_Gartenfeld#Zu Kirchacker: die Feuerwehr und die Rennstrecke]]
+- [[Viertelband_Nord]]
+  - [[Viertelband_Nord#Nach Kirchacker: über die Senovirastraße]]

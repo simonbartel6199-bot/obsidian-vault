@@ -1,0 +1,51 @@
+---
+typ: dorf
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: "[[Firbrook]]"
+zeit: "um 280 als Caladh a' Ghlinne durch die Hirtin Senovira mit drei Familien"
+quelle: ["Ortsband_Glenhaven"]
+tags: [firbrook, stichwort, dorf, entwurf]
+---
+# Glenhaven
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+**Das letzte Dorf vor dem Pilgrims Pass.**
+
+Wer über den Pass will oder von ihm herunterkommt, kommt durch Glenhaven.
+
+## Stichworte
+- Einwohner: rund 480
+- Fläche: Gemarkung rund 6,6 km², davon rund 0,24 km² bebaut, dazu ein Teil der Rennstrecke
+- Lage: im Osten des Kessels am Fuß der Passstraße über den Pilgrims Pass, am Biberweiher und am Teapot Brook
+- Gründung: um 280 als *Caladh a' Ghlinne* durch die Hirtin Senovira mit drei Familien; der heutige Name ist seit etwa Mitte des 19. Jahrhunderts in Gebrauch
+- Gliederung: die Hauptstraße als Kern, die Hintergassen dahinter und die Höfe am Ortsrand
+- Anlageform: Straßendorf entlang der Hauptstraße
+
+## Verbunden mit
+- Organisationen: [[Bergwacht]] · [[Freiwillige Feuerwehr Glenhaven]] · [[Rettungsdienst der Stadt]] · [[Stadtverwaltung Firbrook]]
+- Bauwerke: [[Café und Restaurant (Glenhaven)]] · [[Das Bergdorf mit seinen Bauernhöfen (Glenhaven)]] · [[Feuerwehrhaus (Glenhaven)]] · [[Gasthäuser mit Frühstückspension (Glenhaven)]] · [[Kirche mit Kirchhof (Glenhaven)]] · [[Rathaus (Glenhaven)]] · [[Tante-Emma-Laden (Glenhaven)]]
+
+## Personen (36)
+[[Gilles Arsenault]] · [[Holly Brennan]] · [[Eileen Cloutier]] · [[Wade Coombs]] · [[Shay Cullen]] · [[Sorcha Dawe]] · [[Maeve Ó Donnchadha]] · [[Iain Doucet]] · [[Kyle Giguère]] · [[Cillian Hiscock]] · [[Paul Lahner]] · [[Fiona Landry]] · [[Colm Ó Laoghaire]] · [[Deirdre Ó Laoghaire]] · [[Áine Ó Laoghaire]] · [[Aisling Lapointe]] · [[Roxanne Leduc]] · [[Conor Lessard]] · [[Gordon Lyons]] · [[Struan Lyons]] · [[Glenys MacFie]] · [[Bryony Mercer]] · [[Trevor Noseworthy]] · [[Franz Ohse]] · [[Rurik Olsen]] · [[Mylène Paradis]] · [[Rowan Paradis]] · [[Síle Parsons]] · [[Kendra Penney]] · [[Gabrielle Pittman]] · [[Duncan Rideout]] · [[Ailbhe Rowe]] · [[Brett Rowe]] · [[Niamh Snook]] · [[Christian Steifen]] · [[Lorna Tizzard]]
+
+## Fundstellen
+- [[Ortsband_Glenhaven]]
+  - [[Ortsband_Glenhaven#1 · Überblick]]
+  - [[Ortsband_Glenhaven#2 · Geschichte]]
+  - [[Ortsband_Glenhaven#3 · Struktur]]
+  - [[Ortsband_Glenhaven#4 · Infrastruktur und Versorgung]]
+  - [[Ortsband_Glenhaven#5 · Gefahrenabwehr]]
+  - [[Ortsband_Glenhaven#6 · Wovon man lebt]]
+  - [[Ortsband_Glenhaven#7 · Menschen]]
+  - [[Ortsband_Glenhaven#8 · Beziehungen zur Stadt und zu den Nachbarn]]
+- [[Buch_der_Menschen_Doerfer]]
+  - [[Buch_der_Menschen_Doerfer#Glenhaven]]
+- [[Fuhrparkdokument_Feuerwehr]]
+  - [[Fuhrparkdokument_Feuerwehr#7 · Dorfwehr Glenhaven]]
+- [[Fuhrparkdokument_Rettungsdienst]]
+  - [[Fuhrparkdokument_Rettungsdienst#NKTW · System Strobel Typ B · 3 Fahrzeuge · 2/84-1 · 3/84-1 · 4/84-1 · 2023 · Glenhaven, Neelville, Candlewick]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Zu Glenhaven: am engsten]]

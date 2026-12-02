@@ -1,0 +1,53 @@
+---
+typ: dorf
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: "[[Firbrook]]"
+zeit: "um 50 v. Chr. durch Matugena, die Witwe des verbannten Cintugnatos, mit zwei Familien"
+quelle: ["Ortsband_Neelville"]
+tags: [firbrook, stichwort, dorf, entwurf]
+---
+# Neelville
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+**Das Bauerndorf, das sich nie gebeugt hat.**
+
+Neelville liegt auf der besten Weide des Tals, gerodet von einer Familie, die dem Fürsten keinen Zoll zahlen wollte.
+
+## Stichworte
+- Einwohner: rund 560
+- Fläche: Gemarkung rund 5,3 km², davon rund 0,23 km² bebaut
+- Lage: im Vorland vor der Engstelle, an der Bundesstraße und an der Bahnschleife
+- Gründung: um 50 v. Chr. durch Matugena, die Witwe des verbannten Cintugnatos, mit zwei Familien
+- Gliederung: der Anger mit der Ringstraße als Kern, die Gassen nach außen und die Höfe am Rand, mit Burgruine, Haltepunkt und Tankstelle
+- Anlageform: Haufendorf um einen Anger
+
+## Verbunden mit
+- Organisationen: [[Freiwillige Feuerwehr Neelville]] · [[Rettungsdienst der Stadt]] · [[Stadtverwaltung Firbrook]]
+- Bauwerke: [[Café und Restaurant (Neelville)]] · [[Das Bauerndorf mit seinen Bauernhöfen und Hofläden (Neelville)]] · [[Feuerwehrhaus (Neelville)]] · [[Kirche mit Kirchhof (Neelville)]] · [[Rathaus (Neelville)]]
+
+## Personen (36)
+[[Clémence Brion]] · [[Henrik Brodersen]] · [[Ivar Brun]] · [[Lars Detlefsen]] · [[Aurélie Dupuis]] · [[Gunnar Ek]] · [[Marit Ek]] · [[Ole Ek]] · [[Céline Faure]] · [[Amaury Fitz-Néel]] · [[Annaig Le Floch]] · [[Émile Fournier]] · [[Jonna Garnier]] · [[Eirik Hansen]] · [[Arvid Holm]] · [[Solveig Iversen]] · [[Gregor Janisch]] · [[Keno Johannsen]] · [[Torin Lambert]] · [[Marthe Lefebvre]] · [[Matthieu Leroux]] · [[Laure Marchand]] · [[Bente Martens]] · [[Florent Masson]] · [[Henri Masson]] · [[Leif Ohrt]] · [[Idun Paulsen]] · [[Agathe Perrin]] · [[Estelle Roche]] · [[Ylva Rousseau]] · [[Nadège Roussel]] · [[Dirk Tator]] · [[Mireille Vidal]] · [[Freya Wiese]] · [[Tjorben Wiese]] · [[Ben Zin]]
+
+## Fundstellen
+- [[Ortsband_Neelville]]
+  - [[Ortsband_Neelville#1 · Überblick]]
+  - [[Ortsband_Neelville#2 · Geschichte]]
+  - [[Ortsband_Neelville#3 · Struktur]]
+  - [[Ortsband_Neelville#4 · Infrastruktur und Versorgung]]
+  - [[Ortsband_Neelville#5 · Gefahrenabwehr]]
+  - [[Ortsband_Neelville#6 · Wovon man lebt]]
+  - [[Ortsband_Neelville#7 · Menschen]]
+  - [[Ortsband_Neelville#8 · Beziehungen]]
+- [[Buch_der_Menschen_Doerfer]]
+  - [[Buch_der_Menschen_Doerfer#Neelville]]
+- [[Fuhrparkdokument_Feuerwehr]]
+  - [[Fuhrparkdokument_Feuerwehr#8 · Dorfwehr Neelville]]
+- [[Fuhrparkdokument_Rettungsdienst]]
+  - [[Fuhrparkdokument_Rettungsdienst#NKTW · System Strobel Typ B · 3 Fahrzeuge · 2/84-1 · 3/84-1 · 4/84-1 · 2023 · Glenhaven, Neelville, Candlewick]]
+- [[Ortsband_Glenhaven]]
+  - [[Ortsband_Glenhaven#Zu Neelville: Spott und Hilfe]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Zu Neelville: freundlich, mit altem Spott]]
