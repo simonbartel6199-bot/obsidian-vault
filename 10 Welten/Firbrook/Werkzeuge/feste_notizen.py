@@ -37,7 +37,7 @@ F = [
  ('Luciafest in der Fischerwiek', 'fest', [r'Luciafest'], r'Luciafest', ['Luciafest'], ['Fischerwiek', 'Bunte Reihe (Fischerwiek)']),
  ('Winterturnier der Ritter', 'brauch', [r'Winterturnier'], r'Winterturnier', ['Winterturnier'], ['Der Landfrieden (1290)', 'Burg (Unterstadt)']),
  ('Käsepreis', 'brauch', [], r'Käsepreis|besten Käse des Tals', [], ['Die Käsefehde (1219)', 'Neelville']),
- ('Erntewagenfest', 'fest', [], r'Erntewagen', ['Erntewagen'], ['Der Brotaufstand (1817)', 'MacIverstraße']),
+ ('Erntewagenfest', 'fest', [], r'Erntewagen', ['Erntewagen'], ['Der Brotaufstand (1817)', 'Fraser MacIver', 'MacIverstraße']),
  ('Grundsteintag der Kathedrale', 'brauch', [r'Grundsteintag der Kathedrale', r'Viehtrieb über den Domplatz'], r'Grundsteintag|Viehtrieb', ['Grundsteintag', 'Viehtrieb über den Domplatz'], ['Kathedrale St. Nikolaus (Neustadt)']),
  ('Almauftrieb', 'brauch', [r'Almauftrieb'], r'Almauftrieb', [], ['Almhütten (Gebirge)', 'Gebirge']),
  ('Almabtrieb', 'brauch', [r'Almabtrieb'], r'Almabtrieb', [], ['Almhütten (Gebirge)', 'Gebirge', 'Glenhaven']),
