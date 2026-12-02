@@ -31,7 +31,7 @@ BAUWERKSBUCH = {'ST-07': 'Bauwerksbuch_Kathedrale', 'ST-30': 'Bauwerksbuch_Klost
                 'ST-44': 'Bauwerksbuch_Rennstrecke', 'ST-42': 'Dienstgebaeudebuch_Feuerwache'}
 ORGANISATION = {
     'ST-08': ['Stadtverwaltung Firbrook'], 'ST-14': ['Stadtverwaltung Firbrook'], 'ST-62': ['Stadtverwaltung Firbrook'],
-    'ST-07': ['Bistum'], 'ST-30': ['Abtei St. Johannes', 'Isla-Hochschule'], 'ST-27': ['Agatha-MacCorquodale-Schulen'],
+    'ST-07': ["Bistum Allt a' Ghiuthais"], 'ST-30': ['Abtei St. Johannes', 'Isla-Hochschule'], 'ST-27': ['Agatha-MacCorquodale-Schulen'],
     'ST-37': ['Polizeiinspektion'], 'ST-42': ['Freiwillige Feuerwehr der Stadt'], 'ST-53': ['Freiwillige Feuerwehr der Stadt'],
     'ST-55': ['Rettungsdienst der Stadt'], 'ST-41': ['Firbrook Athletic 1900'], 'ST-64': ['Firbrook Athletic 1900'],
     'ST-35': ['Firbrook HK'], 'ST-23': ['Firbrooker Verkehrsbetriebe'], 'ST-46': ['Firbrooker Verkehrsbetriebe'],

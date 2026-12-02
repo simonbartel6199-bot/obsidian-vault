@@ -49,7 +49,7 @@
 | **Stil** | außen Hochgotik mit drei Westtürmen und einer Kuppel über der Vierung, in der Gotik und Barock verschmelzen; innen Barock, die Seitenschiffe, Chorseitenschiffe und der Umgang hochgotisch (Ausnahme vom barocken Innenraum — bewusst so), die Krypta romanisch in der Wirkung |
 | **Material** | heller Kalkstein der eigenen Berge, Zier aus warmgelbem Sandstein, Sockel aus Granit, Dächer aus bunt glasierten Ziegeln, Kuppel aus Kupfer; innen Marmor, Stuckmarmor, Stuck, Gold |
 | **Standort** | Altstadt, gerade Ostseite des Hauptplatzes (ST-09), eigener Block mit dem Garten an der Kathedrale |
-| **Träger** | Bistum *(Name offen)*, vertreten durch das Domkapitel |
+| **Träger** | Bistum Allt a' Ghiuthais, vertreten durch das Domkapitel |
 | **Nutzung** | Bischofskirche, Gottesdienst, Kirchenmusik, Besichtigung, Turm |
 | **Überbaute Fläche** | **ca. 11.600 m²** |
 | **Höchster Punkt** | Mittelturm, Eckfialen **142 m** |
@@ -504,7 +504,7 @@ Zusammen **110** Register und **ca. 8.000** Pfeifen, dazu der Zimbelstern. Die C
 
 ## Nutzung heute
 
-**Gottesdienst.** Die Kathedrale ist Bischofskirche des Bistums *(Name offen)*. Am Sonntag findet ein festliches Hochamt mit Chor und Orgel statt, dazu Gottesdienste an den hohen Festen, am Nikolaustag und in der Heiligen Nacht. Die Krypta dient der stillen Andacht.
+**Gottesdienst.** Die Kathedrale ist Bischofskirche des Bistums Allt a' Ghiuthais. Am Sonntag findet ein festliches Hochamt mit Chor und Orgel statt, dazu Gottesdienste an den hohen Festen, am Nikolaustag und in der Heiligen Nacht. Die Krypta dient der stillen Andacht.
 
 **Kirchenmusik.** Domchor, Mädchen- und Knabenchor; Orgelkonzerte das ganze Jahr, im Sommer eine Orgelreihe, im Advent Konzerte an jedem Wochenende. Das Glockenspiel spielt zur vollen Stunde, im Advent jeden Abend.
 

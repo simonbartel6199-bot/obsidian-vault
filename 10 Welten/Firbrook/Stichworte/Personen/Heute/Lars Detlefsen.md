@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 47 Jahre · Gerätewart · seit 2013, AL·EX 015, Hauptfeuerwehrmann, Truppführer, Motorkettensäge, Stufe 1 · Neelville, Freiwillige Feuerwehr Neelville, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
-- groß, kräftig, Vollbart, Halbglatze; Metzger in Kirchacker, nur zwischen Ladenschluss und Feierabend greifbar
+- groß, kräftig, Vollbart, Halbglatze; Landmaschinenmechaniker in Neelville und Gerätewart der Dorfwehr Neelville
 
 ## Verbunden mit
 - [[Neelville]] · [[Freiwillige Feuerwehr Neelville]] · [[Freiwillige Feuerwehr der Stadt]]

@@ -29,7 +29,7 @@
 
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle |
 |---|---|---|---|---|
-| Hochamt mit Chor und Orgel, Hauptgeläut ohne Nikolausglocke | sonntags; währenddessen keine Führungen | Kathedrale | Bistum *(Name offen)* | BWB Kathedrale |
+| Hochamt mit Chor und Orgel, Hauptgeläut ohne Nikolausglocke | sonntags; währenddessen keine Führungen | Kathedrale | Bistum Allt a' Ghiuthais | BWB Kathedrale |
 | Ruhetag des Burgmuseums | montags, außer im Advent | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
 | Jugendfeuerwehr | montags 17:30–19:30, außer in den Schulferien | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 8, 11 |
 | Übungsabend Hauptwache | dienstags ab 19:30 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 11 |

@@ -1,21 +1,18 @@
 ---
 typ: organisation
 welt: "[[Firbrook]]"
-aliases: ["Domkapitel", "Bischof"]
+aliases: ["Bistum", "Domkapitel", "Bischof"]
 art: Kirche
 zeit: "seit um 1240"
 quelle: ["Bauwerksbuch_Kathedrale", "Geschichtsbuch"]
 tags: [firbrook, stichwort, organisation, entwurf]
 ---
-# Bistum
+# Bistum Allt a' Ghiuthais
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
-> [!warning] Name *(offen)*
-> Der Name dieser Notiz ist vorläufig; der eigentliche Name wird noch festgelegt.
-
 ## Kurz
-Bistum des Tals mit der Kathedrale St. Nikolaus als Bischofskirche; sein Name ist offen.
+Bistum des Tals mit der Kathedrale St. Nikolaus als Bischofskirche.
 
 ## Stichworte
 - Um 1240 kommt er als Bischof zurück

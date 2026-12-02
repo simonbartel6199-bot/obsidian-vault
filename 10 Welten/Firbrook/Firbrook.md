@@ -42,7 +42,7 @@ tags: [welt, firbrook]
 15. [[Die Gegenwart (Epoche)]]
 
 ## Organisationen und Vereine
-- **Organisationen:** [[Abtei St. Johannes]] · [[Agatha-MacCorquodale-Schulen]] · [[Bergwacht]] · [[Bistum]] · [[Firbrooker Verkehrsbetriebe]] · [[Freiwillige Feuerwehr Candlewick]] · [[Freiwillige Feuerwehr Glenhaven]] · [[Freiwillige Feuerwehr Neelville]] · [[Freiwillige Feuerwehr der Stadt]] · [[Isla-Hochschule]] · [[Orden des heiligen Johannes]] · [[Polizeiinspektion]] · [[Rettungsdienst der Stadt]] · [[Stadtverwaltung Firbrook]] · [[Stadtwerke]]
+- **Organisationen:** [[Abtei St. Johannes]] · [[Agatha-MacCorquodale-Schulen]] · [[Bergwacht]] · [[Bistum Allt a' Ghiuthais]] · [[Firbrooker Verkehrsbetriebe]] · [[Freiwillige Feuerwehr Candlewick]] · [[Freiwillige Feuerwehr Glenhaven]] · [[Freiwillige Feuerwehr Neelville]] · [[Freiwillige Feuerwehr der Stadt]] · [[Isla-Hochschule]] · [[Orden des heiligen Johannes]] · [[Polizeiinspektion]] · [[Rettungsdienst der Stadt]] · [[Stadtverwaltung Firbrook]] · [[Stadtwerke]]
 - **Vereine und Ligen:** [[Firbrook Athletic 1900]] · [[Firbrook HK]]
 
 ## Stichwortnotizen
