@@ -1,0 +1,25 @@
+---
+typ: bauwerk
+welt: "[[Firbrook]]"
+aliases: ["Nordalm"]
+liegt_in: ["[[Gebirge]]"]
+quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+tags: [firbrook, stichwort, bauwerk, entwurf]
+---
+# Nordalm (Gebirge)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Almhütte mit Stall · Norden, ca. 2.026 m
+
+## Stichworte
+- Art: Almhütte mit Stall
+- Lage und Höhe: Norden, ca. 2.026 m
+
+## Verbunden mit
+- [[Gebirge]] · [[Almhütten (Gebirge)]]
+
+## Fundstellen
+- [[Ortsnamenregister]]
+  - [[Ortsnamenregister#6 · Hütten]]

@@ -1,0 +1,25 @@
+---
+typ: bauwerk
+welt: "[[Firbrook]]"
+aliases: ["Eaglerock-Alm"]
+liegt_in: ["[[Gebirge]]"]
+quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+tags: [firbrook, stichwort, bauwerk, entwurf]
+---
+# Eaglerock-Alm (Gebirge)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Almhütte mit Stall · Westen, unter dem Eaglerock, ca. 2.197 m
+
+## Stichworte
+- Art: Almhütte mit Stall
+- Lage und Höhe: Westen, unter dem Eaglerock, ca. 2.197 m
+
+## Verbunden mit
+- [[Gebirge]] · [[Almhütten (Gebirge)]] · [[Eaglerock]]
+
+## Fundstellen
+- [[Ortsnamenregister]]
+  - [[Ortsnamenregister#6 · Hütten]]

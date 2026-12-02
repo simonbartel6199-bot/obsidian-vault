@@ -1,0 +1,25 @@
+---
+typ: bauwerk
+welt: "[[Firbrook]]"
+aliases: ["Edelweißalm"]
+liegt_in: ["[[Gebirge]]"]
+quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+tags: [firbrook, stichwort, bauwerk, entwurf]
+---
+# Edelweißalm (Gebirge)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Almhütte mit Stall · Nordnordost, unter dem Edelweißkopf, ca. 2.027 m
+
+## Stichworte
+- Art: Almhütte mit Stall
+- Lage und Höhe: Nordnordost, unter dem Edelweißkopf, ca. 2.027 m
+
+## Verbunden mit
+- [[Gebirge]] · [[Almhütten (Gebirge)]] · [[Edelweißkopf]]
+
+## Fundstellen
+- [[Ortsnamenregister]]
+  - [[Ortsnamenregister#6 · Hütten]]

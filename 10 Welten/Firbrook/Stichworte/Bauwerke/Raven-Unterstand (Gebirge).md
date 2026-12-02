@@ -1,0 +1,25 @@
+---
+typ: bauwerk
+welt: "[[Firbrook]]"
+aliases: ["Raven-Unterstand"]
+liegt_in: ["[[Gebirge]]"]
+quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+tags: [firbrook, stichwort, bauwerk, entwurf]
+---
+# Raven-Unterstand (Gebirge)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Unterstand an der Ringstraße · Nordwesten, unter dem Ravenpeak, ca. 1.953 m
+
+## Stichworte
+- Art: Unterstand an der Ringstraße
+- Lage und Höhe: Nordwesten, unter dem Ravenpeak, ca. 1.953 m
+
+## Verbunden mit
+- [[Gebirge]] · [[Ravenpeak]]
+
+## Fundstellen
+- [[Ortsnamenregister]]
+  - [[Ortsnamenregister#6 · Hütten]]

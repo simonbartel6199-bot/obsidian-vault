@@ -1,0 +1,25 @@
+---
+typ: bauwerk
+welt: "[[Firbrook]]"
+aliases: ["Ollersalm"]
+liegt_in: ["[[Gebirge]]"]
+quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+tags: [firbrook, stichwort, bauwerk, entwurf]
+---
+# Ollersalm (Gebirge)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Almhütte mit Stall; über Ollersgrund · Osten, ca. 1.960 m
+
+## Stichworte
+- Art: Almhütte mit Stall; über Ollersgrund
+- Lage und Höhe: Osten, ca. 1.960 m
+
+## Verbunden mit
+- [[Gebirge]] · [[Almhütten (Gebirge)]] · [[Ollersgrund (Gebirge)]]
+
+## Fundstellen
+- [[Ortsnamenregister]]
+  - [[Ortsnamenregister#6 · Hütten]]

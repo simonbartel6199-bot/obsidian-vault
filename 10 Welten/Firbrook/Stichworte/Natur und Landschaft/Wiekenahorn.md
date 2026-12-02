@@ -1,0 +1,42 @@
+---
+typ: naturdenkmal
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Fischerwiek]]", "[[Tal]]"]
+quelle: ["Viertelband_West", "Natur-und-Klimaband"]
+tags: [firbrook, stichwort, naturdenkmal, entwurf]
+---
+# Wiekenahorn
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Ein alter Bergahorn mit Bank am Ende des Bootswegs an der Firwater im Außengebiet West.
+
+## Stichworte
+- Wo der Bootsweg an der Firwater endet, an der Stelle, an der die Bucht gewesen sein soll, steht ein alter, breiter Bergahorn mit einer Bank darunter; im Herbst leuchtet er golden und rot über den Feldern.
+- Die Leute der Wiek nennen ihn den Wiekenahorn und gehen sonntags zu ihm hinaus.
+- Hinter dem Ulfsring beginnen die Felder des Außengebiets West; der Bootsweg führt durch sie zum Wiekenahorn an der Firwater (Sammelliste Nr. 53).
+- Auf die Grünplätze und Wiesen, in die Kleingärten, sonntags den Bootsweg hinaus zum Wiekenahorn und an den Fluss, und im Osten über den Altstadtring in den Wallgarten.
+- Im Sommer feiert die Wiek Mittsommer auf den Grünplätzen um die geschmückten Maibäume; in den Gärten wird geerntet, die Kinder baden an der Firwater beim Wiekenahorn.
+- Sonntags radelt man den Bootsweg hinaus zum Wiekenahorn.
+
+## Verbunden mit
+- [[Fischerwiek]] · [[Bootsweg]] · [[Firwater]] · [[Naturdenkmale]]
+
+## Fundstellen
+- [[Viertelband_West]]
+  - [[Viertelband_West#Der Wiekenahorn am Ende des Bootswegs]]
+  - [[Viertelband_West#5 · Grün und Freiflächen]]
+  - [[Viertelband_West#6 · Verkehr im Viertel]]
+  - [[Viertelband_West#Die Treffpunkte]]
+  - [[Viertelband_West#Nach Westen: das Außengebiet und die Firwater]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Altwiek]]
+  - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
+  - [[Buch_der_Menschen_Firbrook#Schulzentrum]]
+  - [[Buch_der_Menschen_Firbrook#Am Stadtrand]]
+- [[Natur-und-Klimaband]]
+  - [[Natur-und-Klimaband#2.5 Schutzgebiete]]
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#5 · Grün und Freiflächen]]

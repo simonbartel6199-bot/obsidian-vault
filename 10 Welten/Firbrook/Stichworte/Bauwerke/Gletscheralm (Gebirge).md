@@ -1,0 +1,25 @@
+---
+typ: bauwerk
+welt: "[[Firbrook]]"
+aliases: ["Gletscheralm"]
+liegt_in: ["[[Gebirge]]"]
+quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+tags: [firbrook, stichwort, bauwerk, entwurf]
+---
+# Gletscheralm (Gebirge)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Almhütte mit Stall · Südwesten, unter dem Glacierhorn, ca. 2.003 m
+
+## Stichworte
+- Art: Almhütte mit Stall
+- Lage und Höhe: Südwesten, unter dem Glacierhorn, ca. 2.003 m
+
+## Verbunden mit
+- [[Gebirge]] · [[Almhütten (Gebirge)]] · [[Glacierhorn]]
+
+## Fundstellen
+- [[Ortsnamenregister]]
+  - [[Ortsnamenregister#6 · Hütten]]

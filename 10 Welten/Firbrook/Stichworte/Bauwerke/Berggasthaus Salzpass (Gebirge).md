@@ -1,0 +1,29 @@
+---
+typ: bauwerk
+welt: "[[Firbrook]]"
+aliases: ["Berggasthaus Salzpass"]
+liegt_in: ["[[Gebirge]]"]
+quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+tags: [firbrook, stichwort, bauwerk, entwurf]
+---
+# Berggasthaus Salzpass (Gebirge)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Berggasthaus (Kategorie III) · Passhöhe des Salzpasses, ca. 2.167 m
+
+## Stichworte
+- Art: Berggasthaus (Kategorie III)
+- Lage und Höhe: Passhöhe des Salzpasses, ca. 2.167 m
+- Der Architekt Iain Ashby baut alle drei Häuser aus Rundholz auf Feldstein: das Berggasthaus Salzpass, das Pilgerhaus und zuletzt, zur Eröffnung der Seilbahn, das Berggasthaus Edelweißkopf.
+- Berggasthaus Salzpass und Pilgerhaus: an der Straße ein Vorplatz mit Mauer aus Feldstein; neben dem Haus ein kleiner Stall für Pferde und Maultiere im selben Stil.
+
+## Verbunden mit
+- [[Gebirge]] · [[Berggasthäuser (Gebirge)]] · [[Salzpass]]
+
+## Fundstellen
+- [[Ortsnamenregister]]
+  - [[Ortsnamenregister#6 · Hütten]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-49 · Berggasthäuser · E]]

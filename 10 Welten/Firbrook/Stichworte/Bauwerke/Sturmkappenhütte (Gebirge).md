@@ -1,0 +1,28 @@
+---
+typ: bauwerk
+welt: "[[Firbrook]]"
+aliases: ["Sturmkappenhütte"]
+liegt_in: ["[[Gebirge]]"]
+quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+tags: [firbrook, stichwort, bauwerk, entwurf]
+---
+# Sturmkappenhütte (Gebirge)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Schutzhütte (Kategorie I) · Südwesten am Blattrand, unter der Sturmkappe, ca. 2.312 m
+
+## Stichworte
+- Art: Schutzhütte (Kategorie I)
+- Lage und Höhe: Südwesten am Blattrand, unter der Sturmkappe, ca. 2.312 m
+- 1952–1953 · Nach dem Lawinenwinter: Rory MacAskill und die neue Bergwacht bauen zwei Schutzhütten aus Stein mit Winterraum, damit niemand mehr im Sturm draußen bleiben muss: die Sturmkappenhütte im Westen und die Morgenfeuerhütte im Osten.
+
+## Verbunden mit
+- [[Gebirge]] · [[Schutzhütten (Gebirge)]] · [[Sturmkappe]]
+
+## Fundstellen
+- [[Ortsnamenregister]]
+  - [[Ortsnamenregister#6 · Hütten]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-52 · Schutzhütten · E]]
