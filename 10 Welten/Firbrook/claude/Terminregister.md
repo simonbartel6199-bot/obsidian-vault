@@ -1,0 +1,254 @@
+# Terminregister *(Entwurf)*
+
+**Zweck:** sammelt alle Feste, Veranstaltungen, Saisons und wiederkehrenden Elemente, die in den Kanondokumenten stehen, damit der spätere Terminkalender der Stadt daraus gefüllt werden kann und nichts doppelt angelegt wird. Das Register läuft mit: Jedes neue Fest und jede neue Veranstaltung, die in einem Dokument entsteht, wird hier im selben Schritt eingetragen.
+
+**Aufnahmekriterium:** alles, was zu einer bestimmten Zeit stattfindet oder wiederkehrt und in einem Kanondokument steht. Nichts wird hier neu erfunden.
+
+**Felder je Eintrag:** Termin · Rahmen (ungefähr, wenn es schon einen gibt) · Ort · Ausrichter · Fundstelle. **Daten werden noch nicht gesetzt**; Terminart (formelbasiert, fest, beweglich, lose) und Formel folgen mit dem Terminkalender.
+
+**Kennzeichnung:** *(offen)* = noch kein Rahmen oder kein Ausrichter. **Abkürzungen der Fundstellen:** GF = Gebäudeführer · BWB = Bauwerksbuch · SB = Stadtband · NK = Natur-und-Klimaband · GK = Gestaltungskatalog · SL = Sammelliste · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst.
+
+**Beschreibungen stehen nicht hier**, sondern in der Fundstelle (Leitfaden Register und Chroniken, Abschnitt 2 und 5).
+
+---
+
+## 1 · Laufende Termine
+
+### Täglich
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle |
+|---|---|---|---|---|
+| Glockenspiel: Nikolausruf, mittags ein Lied nach dem Kirchenjahr | zur vollen Stunde; 12 Uhr | Kathedrale, Mittelturm | Kathedrale | GF ST-07, BWB Kathedrale |
+| Angelus mit den Gebetsglocken | werktags 7, 12 und 18 Uhr | Kathedrale, Westturm Nord | Kathedrale | BWB Kathedrale |
+| Große Burgführung | stündlich zu den Öffnungszeiten, letzte 2,5 Stunden vor Schluss | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
+| Kurze Burgführung mit Aufzug | zweimal am Tag | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
+| Führung Boxen, Rennleitung, Zielturm | Dienstag bis Sonntag, zweimal am Tag, an Tagen ohne Veranstaltung | Rennstrecke | Betreiber *(offen)* | BWB Rennstrecke |
+| Clubhaus mit Restaurant | täglich | Rennstrecke | Automobilclub *(Name offen)* | BWB Rennstrecke |
+
+### Wöchentlich
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle |
+|---|---|---|---|---|
+| Hochamt mit Chor und Orgel, Hauptgeläut ohne Nikolausglocke | sonntags; währenddessen keine Führungen | Kathedrale | Bistum *(Name offen)* | BWB Kathedrale |
+| Ruhetag des Burgmuseums | montags, außer im Advent | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
+| Jugendfeuerwehr | montags 17:30–19:30, außer in den Schulferien | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 8, 11 |
+| Übungsabend Hauptwache | dienstags ab 19:30 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 11 |
+| Übungsabend Wache Nordwest | donnerstags ab 19:30 | Wache Nordwest | Feuerwehr | OB Fw 11 |
+| Übungsabend Dorfwehr Glenhaven | jeden zweiten Mittwoch ab 19:30 | Feuerwehrhaus Glenhaven | Dorfwehr Glenhaven | Ortsband Glenhaven 5 |
+| Übungsabend Dorfwehr Neelville | jeden zweiten Montag ab 19:30 | Feuerwehrhaus Neelville | Dorfwehr Neelville | Ortsband Neelville 5 |
+| Übungsabend Dorfwehr Candlewick | jeden zweiten Donnerstag ab 19:30 | Feuerwehrhaus Candlewick | Dorfwehr Candlewick | Ortsband Candlewick 5 |
+| Probe Blaskapelle Neelville | *(offen)* | Probenraum *(offen)* | Blaskapelle (Dirk Tator) | Buch der Menschen der Dörfer |
+| Rollende Praxis | montags und donnerstags Glenhaven, dienstags und freitags Neelville, mittwochs Candlewick, nachmittags | Dörfer | Dr. Valérie Côté, Hausärztin im Versorgungszentrum Kirchacker | Ortsband Glenhaven 4, Buch der Menschen (Kirchacker) |
+| Führung durchs Brauhaus des Klosters | samstags | Kloster, Brauhaus | Abtei St. Johannes | Viertelband Klosterbrunn 9 |
+| Fiddle im Saloon | freitags abends | Candlewick, Hotel mit Saloon-Bar | Alasdair Ross | Buch der Menschen der Dörfer (Candlewick) |
+| Malteser Jugend | jeden zweiten Freitag nachmittags, außer in den Schulferien | Standort des Katastrophenschutzes | Malteser | OB RD 8, 11 |
+
+### Monatlich und vierteljährlich
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle |
+|---|---|---|---|---|
+| Kinderfeuerwehr | 1. und 3. Freitag im Monat, 15:30–17:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 8, 11 |
+| Treffen der Ehrenabteilung der Feuerwehr | 1. Montag im Monat, 15:00 | Hauptwache, Küche | Feuerwehr | OB Fw 11 |
+| Motorspritze von 1926 polieren | 1. Sonntag im Monat, vormittags | Wache Nordwest | Feuerwehr | OB Fw 11 |
+| Gemeinsame Übung beider Feuerwachen | 2. Mittwoch im Monat ab 19:30 | wechselnd | Feuerwehr | OB Fw 11 |
+| Turmführung auf den Vierungsturm des Klosters | einmal im Monat *(Tag offen)* | Kloster, Vierungsturm | Abtei St. Johannes | Viertelband Klosterbrunn 4 |
+| Sprechstunde der Stadt in Candlewick | einmal im Monat *(Tag offen)* | Candlewick, Rathaus im Obergeschoss des General Store | Stadt | Ortsband Candlewick 4 |
+| Berufsfeuerwehrtag der Jugendfeuerwehr | 2. Samstag im Februar, Mai, September und November, 24 Stunden ab 10:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 8, 11 |
+| Dienstabend der Schnelleinsatzgruppen | 1. und 3. Mittwoch im Monat ab 19:30 | Standort des Katastrophenschutzes | Malteser | OB RD 11 |
+
+### Ganzjährig, Rhythmus offen
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle |
+|---|---|---|---|---|
+| Orgelkonzerte | das ganze Jahr *(Rhythmus offen)* | Kathedrale | Kathedrale | BWB Kathedrale |
+| Führungen im Schaubergwerk: Stollen, Zechenhaus, Museum | das ganze Jahr *(Zeiten offen)* | Candlewick, altes Bergwerk | Grubenverein | Ortsband Candlewick 4, GF BS-02 |
+| Führungen Kathedrale: Rundgang, Portalfiguren, Orgel und Glocken, Turm | *(offen)* | Kathedrale | Kathedrale | BWB Kathedrale |
+| Führung Schatzkammer der Kathedrale | nur als Führung *(offen)* | Kathedrale | Kathedrale | BWB Kathedrale |
+| Gottesdienste, kirchliche Trauungen, Taufen | *(offen)* | Burgkapelle | *(offen)* | BWB Burg 3.16, 4.3 |
+| Standesamtliche Trauungen | *(offen)* | Burg, Trauzimmer im Bergfried | Stiftung der Burgherren | BWB Burg 3.9, 4.3 |
+| Hochzeiten und Feste | *(offen)* | Burg, Festsaal und Saal der Burgschenke | Stiftung der Burgherren | BWB Burg 3.17, 3.22 |
+| Kochkurse | *(offen)* | Burg, Wohnturm 4 | Stiftung der Burgherren | BWB Burg 3.13 |
+| Lesesaal | *(Zeiten offen)* | Burg, Wohnturm 5 | Stiftung der Burgherren | BWB Burg 3.14 |
+| Clubabende, Bälle, Siegerfeiern, Hochzeiten | *(offen)* | Rennstrecke, Saal des Clubhauses | Automobilclub | BWB Rennstrecke |
+| Feste im Ballsaal | *(offen)* | Rennstrecke, Hotel | Hotel *(Name offen)* | BWB Rennstrecke |
+| Feiern auf der Terrasse der Boxen | zu mieten, an Tagen ohne Rennen | Rennstrecke | Betreiber *(offen)* | BWB Rennstrecke |
+
+### An Spieltagen und Veranstaltungstagen
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle |
+|---|---|---|---|---|
+| Fußball, National Football League | Saison *(offen)* | Stadion | Firbrook Athletic 1900 | GF ST-41, SB, Vereinsbuch Fußball |
+| Derby der Pässe gegen die Kilbrannan Rovers; zum Auswärtsspiel der Sonderzug „Lantern Express“ | zweimal je Saison, ein Heim- und ein Auswärtsspiel | Stadion; Kilbrannan | Firbrook Athletic 1900, Fanabteilung | Vereinsbuch Fußball 10 |
+| American Football | gelegentlich *(offen)* | Stadion | *(offen)* | SB, SL |
+| Eishockey als Stadionspiel | gelegentlich, mit Eisbühne auf dem Rasen *(offen)* | Stadion | Eishockeyverein *(offen)* | GF ST-41, SB |
+| Eishockey | Saison *(offen)* | Arena | Eishockeyverein *(Name offen)* | GF Arena, SL |
+| Handball | Saison *(offen)* | Arena | Firbrook HK | GF Arena, SL, Vereinsbuch Handball |
+| Heimspiele im Nordlicht-Trikot | erstes Heimspiel der Saison, Heimspiel im Nordduell gegen IK Skarvik, letztes Heimspiel der Saison (dazu das Nordlicht-Spiel zur längsten Nacht) | Arena | Firbrook HK | Vereinsbuch Handball 3 |
+| Konzerte, Theater, Messen | *(offen)* | Arena | *(offen)* | GF Arena, SL |
+| Shuttlebusse zu Arena und Stadion | an Spieltagen | Busbahnhof – Arena / Stadion | Verkehrsbetriebe | SB, Übergabedokument |
+| Festwiese als Sammelfläche, Licht in Vereinsfarben | an Spieltagen | Stadion, Festwiese | Stadion | SB, GF ST-41, GK |
+
+---
+
+## 2 · Der Jahreslauf
+
+*Nach Jahreszeiten, innerhalb der Jahreszeit nach Monaten, soweit ein Rahmen besteht.*
+
+### Advent und Weihnachten
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle |
+|---|---|---|---|---|
+| Zeit des Weihnachtsschmucks in der Stadt | Advent | ganze Stadt | Stadt | GK |
+| Weihnachtsmarkt der Stadt | Advent | Hauptplatz, Zunftgasse, Isobelgasse, Litumaraplatz | Stadt, Amt 80 Wirtschaft und Tourismus | Stadtbuch 3a, Viertelband Neustadt 8 |
+| Großer Weihnachtsbaum der Stadt im Brunnen | Advent *(Aufstellen und Abbau offen)* | Hauptplatz, vor der Kathedrale | Stadt | GF ST-07, ST-09 |
+| Advent an der Kathedrale: Girlanden, Sterne in den Tambourfenstern | Advent | Kathedrale | Kathedrale | GF ST-07, BWB Kathedrale |
+| Glockenspiel mit Weihnachtsliedern, zum Schluss das Lied der Säumer | im Advent jeden Abend um 18 Uhr, etwa 15 Minuten | Kathedrale | Kathedrale | GF ST-07, BWB Kathedrale |
+| Adventskranz unter der Kuppel | Advent | Kathedrale, Vierung | Kathedrale | GF ST-07 |
+| Zweiter Weihnachtsbaum der Stadt | Advent | Kathedrale, Chorhaupt | Kathedrale | GF ST-07 |
+| Krippe, Szenen Verkündigung und Herbergssuche | Advent | Kathedrale, nördliches Querhaus | Kathedrale | GF ST-07 |
+| Adventskonzerte | im Advent an jedem Wochenende | Kathedrale | Kathedrale | BWB Kathedrale |
+| Führungen zu Baum und Krippe | Advent | Kathedrale | Kathedrale | BWB Kathedrale |
+| Nikolaustag: Fest des Patrons, Gottesdienst, ganzes Hauptgeläut, Glockenspiel „Lasst uns froh und munter sein“ | Nikolaustag | Kathedrale | Kathedrale | GF ST-07, BWB Kathedrale |
+| Heilige Nacht: Gottesdienst, alle 16 Glocken zehn Minuten um Mitternacht, danach Glockenspiel, Übertragung auf den Platz | Heilige Nacht | Kathedrale, Hauptplatz | Kathedrale | GF ST-07, BWB Kathedrale |
+| Krippe, Geburt mit den Hirten | ab Heiligabend | Kathedrale | Kathedrale | GF ST-07 |
+| Krippe, nächste Szene | ab Dreikönig | Kathedrale | Kathedrale | GF ST-07 |
+| Burg: verlängerte Öffnung, kein Ruhetag | Advent | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
+| Laternenführung mit Fackeln, Ende mit Glühwein | im Advent abends | Burg | Stiftung der Burgherren | BWB Burg 3.22, 4.5 |
+| Schlittenzug (ohne Schnee Kutsche) | an den Adventssonntagen nachmittags | Burg, Burgweg | Stiftung der Burgherren | BWB Burg 4.4 |
+| Sonderausstellung, jährlich wechselnd | Advent, abwechselnd im Festsaal und in der Führerstube | Burg | Stiftung der Burgherren | BWB Burg 4.1, 4.5 |
+| Plätzchenbacken für Familien und Kinder | Advent | Burg, Wohnturm 4 und 6 | Stiftung der Burgherren | BWB Burg 3.13, 3.15 |
+| Kranzbinden für Tore und Türen | zum Advent | Burg | Burggärtner | BWB Burg 3.21, 4.5 |
+| Strohsterne am größten Bergahorn | erster Advent | Burg, Kapellengarten | Burg | BWB Burg 3.21 |
+| Glühweinstand unter den Kastanien | Advent | Burg, Vorburghof | Burgschenke | BWB Burg 3.5 |
+| Kapellenglocken am Abend | Advent | Burg | Burg | BWB Burg 3.16 |
+| Flügelaltar geöffnet | ab Heiligabend, im Advent geschlossen | Burgkapelle | Burg | BWB Burg 3.16 |
+| Burgmuseum geschlossen | Heiligabend und erster Weihnachtstag | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
+| Adventsmarkt mit Erzeugnissen aus dem Tal: Lebensmittel und Handwerk | Advent *(Tage offen)* | Festwiese, Kirchacker | *(offen)* | Viertelband Kirchacker 12 |
+| Adventszirkus | Advent *(Tage offen)* | Festwiese, Kirchacker | *(offen)* | Viertelband Kirchacker 12 |
+| Adventsball im Kurhotel | Advent *(Tag offen)* | Kurhotel, großer Saal | Kurhotel | Viertelband Klosterbrunn 9 |
+| Quellbock angestochen | Christnacht; ab dem Morgen danach im Klosterladen | Kloster | Abtei St. Johannes | Viertelband Klosterbrunn 7, 9 |
+| Weihnachtsmarkt im Fahrerlager, Abnahmehalle als Markthalle | im Advent täglich | Rennstrecke | Betreiber *(offen)* | BWB Rennstrecke |
+| Weihnachtsbäume und Advent-Licht | Advent | Arena, Stadion, Rennstrecke (Siegerbalkon, Besucherplatz, Clubhaus, Hotel) | jeweilige Häuser | GF Arena, ST-41, BWB Rennstrecke |
+| Sternfahrt der Seilbahn: Kabinen mit Kerzenlicht und Stern, abends bis 21 Uhr | Advent, freitags und samstags | Seilbahn, Berggasthaus | Verkehrsbetriebe | Themenband Nahverkehr |
+| Weihnachtszug mit der Dampflok 24 001 nach Neelville | an allen Adventswochenenden, zwei Fahrten am Tag | Bahnhof – Neelville | Verkehrsbetriebe | Themenband Nahverkehr |
+| Nikolauszug mit dem Nikolaus an Bord | Nikolaustag | Bahnhof – Neelville | Verkehrsbetriebe | Themenband Nahverkehr |
+| Geschmückte Straßenbahnen: alle GT8 mit Lichterketten und Girlanden | ganzer Advent | Linien 1 und 2 | Verkehrsbetriebe | Themenband Nahverkehr |
+| Weihnachtsbahn: ein ET12 mit Glühwein und Musik einmal um den Aubry-Ring | Adventssonntage | Linie 3 | Verkehrsbetriebe | Themenband Nahverkehr |
+| Weihnachtsbäume, Girlanden, Kränze | Advent | Rathaus, Bibliothek, Bahnhof, Krankenhaus, Glenhaven | jeweilige Häuser | GF, GK |
+| Glühweinstand der Feuerwehr | an den vier Adventswochenenden ab 15:00 | Weihnachtsmarkt | Feuerwehr | OB Fw 11 |
+| Silvesterbereitschaft der Feuerwehr | 31. Dezember 18:00 bis 1. Januar 06:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 11 |
+| Neujahrsgeläut, ganzes Hauptgeläut | Neujahr, Mitternacht | Kathedrale | Kathedrale | BWB Kathedrale |
+| Lawinenglocke mit 14 Schlägen für die Brüder von 1094 | Christnacht, vor der Mette | Kloster, Vierungsturm | Abtei St. Johannes | BWB Kloster |
+| Christmette, danach die Torglocken | Heilige Nacht, Mitternacht | Kloster | Abtei St. Johannes | BWB Kloster |
+| Sanitätsdienst auf dem Weihnachtsmarkt | während des Weihnachtsmarkts zu den Öffnungszeiten | Unfallhilfsstelle am Markt | Malteser | OB RD 9, 11 |
+| Luciafest in der Fischerwiek: Kinder der Grundschule Fischerwiek mit Lichterkronen durch die Bunte Reihe zur alten Kirche, danach Safranbrötchen im Gasthaus Zum Netz | 13. Dezember | Fischerwiek, Bunte Reihe, Steinarplatz | Grundschule Fischerwiek mit der Freien evangelischen Gemeinde *(offen)* | Viertelband Fischerwiek 12 |
+| Adventssingen der Grundschule Klosterbrunn auf den Stationen | Advent *(Tag offen)* | Krankenhaus | Grundschule Klosterbrunn | Viertelband Klosterbrunn 12 |
+| Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hinauf, beim Entzünden läuten die Glocken der Kirche | längste Nacht, 21. Dezember, abends | Unterstadt, Burgweg und Burg | Leute der Unterstadt, Stiftung der Burgherren, Kirche | Viertelband Unterstadt 12 |
+| Weihnachtsbaum am Dónalsplatz aus dem Wäldchen der Bauern | Advent *(Tag offen)* | Unterstadt, Dónalsplatz | Bauern und Nachbarn der Unterstadt | Viertelband Unterstadt 12 |
+| Winterturnier der Ritter, seit 1290 | in den ersten Wintertagen *(Tag offen)* | Unterstadt, Wiesen am Burghügel | *(Ausrichter offen)* | Geschichtsbuch 8, Viertelband Unterstadt 12 |
+| Mettenschicht im Stollen: Andacht an der Stelle des Wassereinbruchs von 1897, elf Grubenlampen, die Namen werden gelesen | dritter Adventssonntag, der Tag des Unglücks von 1897 | Candlewick, Stollen des alten Bergwerks | Grubenverein, Kirche Candlewick | Geschichtsbuch 14, Ortsband Candlewick 2 |
+| Lichterzug mit Grubenlampen über den Bergwerksweg zum Mundloch | am Abend der Mettenschicht | Candlewick, Main Street – Mundloch | Grubenverein, Dorfschule | GF BS-01, Ortsband Candlewick 2 |
+| Laterne auf dem Steg des Hotels | erster Advent bis Dreikönig | Candlewick, Hotel | Hotel | Buch der Menschen der Dörfer (Candlewick) |
+| Nikolausaktion der Malteser | 6. Dezember nachmittags | Krankenhaus und Pflegeheime | Malteser | OB RD 11 |
+| Weihnachtsessen auf der Rettungswache | 24. Dezember, Tag- und Nachtdienst | Rettungswache | Malteser | OB RD 11 |
+| Weihnachtsspiel: Heimspiel im Christmas Jersey, Kurve aus Kerzenlicht | letztes Heimspiel vor Weihnachten | Stadion | Firbrook Athletic 1900 | Vereinsbuch Fußball 3, 10 |
+| Lucia-Spiel: Heimspiel im Lucia-Trikot | das Heimspiel, das dem 13. Dezember am nächsten liegt; geht dem Nordlicht-Spiel vor, wenn beide auf dasselbe Spiel fallen | Arena | Firbrook HK | Vereinsbuch Handball 3 |
+| Nordlicht-Spiel: Heimspiel im Nordlicht-Trikot zur längsten Nacht | das Heimspiel, das dem 21. Dezember am nächsten liegt | Arena | Firbrook HK | Vereinsbuch Handball 3 |
+
+### Winter
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle |
+|---|---|---|---|---|
+| Skibus | Wintersaison | Busbahnhof – Talstation Seilbahn | Verkehrsbetriebe | SB |
+| Ringstraße gesperrt | Winter | Gebirge | *(offen)* | SB |
+| Eis- und Schneerennen | Winter | Rennstrecke, Eisbahn und Runde | Betreiber *(offen)* | BWB Rennstrecke |
+| Eislaufen für alle | Dezember bis Februar täglich | Rennstrecke, Eisbahn | Betreiber *(offen)* | BWB Rennstrecke |
+| Eislaufen auf dem Kurparkteich | Winter, wenn das Eis trägt | Kurpark | Kurverwaltung *(offen)* | Viertelband Klosterbrunn 5 |
+| Museum Burg, Winterzeit | November bis März | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
+| Whiteout Game: ein Heimspiel, bei dem Mannschaft und ganzes Stadion in Weiß kommen; die Mannschaft spielt im Whiteout-Trikot | erstes Heimspiel im Januar | Stadion | Firbrook Athletic 1900, Fanabteilung | Vereinsbuch Fußball 3, 10 |
+| Schweigeminute für die Toten des Seilbahnunglücks von 1994 | erstes Heimspiel im Winter | Stadion | Firbrook Athletic 1900 | Vereinsbuch Fußball 2, 10 |
+
+### Frühling
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle |
+|---|---|---|---|---|
+| Museum Burg, Sommerzeit | April bis Oktober | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
+| Gedenken an die Sieben von 1848: Blumen am Gedenkstein am Burgweg | im April *(Tag offen)* | Unterstadt, Burgweg | Leute der Unterstadt | Viertelband Unterstadt 2 |
+| Grundsteintag der Kathedrale, die Iantumaraglocke läutet allein | 9. Mai, 12 Uhr | Kathedrale | Kathedrale | BWB Kathedrale |
+| Viehtrieb über den Domplatz, eine Herde zieht wie am Grundsteintag 1248 zum Maiensäß | 9. Mai | Domplatz | Hirten des Tals, Kathedrale | BWB Kathedrale, Monatsbilder |
+| St.-Patrick's-Spiel: Heimspiel im St.-Patrick's-Trikot | das Heimspiel, das dem 17. März am nächsten liegt | Stadion | Firbrook Athletic 1900 | Vereinsbuch Fußball 3 |
+| Obstblüte | Mitte Mai im Tal, auf der Burg eine Woche später | Dörfer, Burg | — | NK, BWB Burg 3.21 |
+
+### Sommer
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle |
+|---|---|---|---|---|
+| Dampfzug nach Neelville | im Sommer sonntags, zwei Fahrten am Tag | Bahnhof – Neelville | Verkehrsbetriebe | Themenband Nahverkehr |
+| Wanderbus | Juni bis Oktober | Busbahnhof – Ringstraße | Verkehrsbetriebe | SB |
+| Almauftrieb | Mitte Juni, wenn die Almen schneefrei sind | Almen | Bauern *(offen)* | NK |
+| Lindenblüte im Burghof | Juni | Burg | — | BWB Burg 3.21 |
+| Almsommer, Käsen in den Almhütten | Sommer | Almen | Bauern *(offen)* | NK, GF ST-48 |
+| Orgelreihe | Sommer | Kathedrale | Kathedrale | BWB Kathedrale |
+| Rennen: lokale Formelserie, IMSA, WEC, GTWC, Tourenwagen, Cuprennen, historische Rennen | Sommer *(je Lauf offen)* | Rennstrecke | Serien und Betreiber *(offen)* | BWB Rennstrecke |
+| Trackdays | Sommer *(offen)* | Rennstrecke | Betreiber, Clubs | BWB Rennstrecke |
+| Musikfestival | einmal im Jahr, Ende Juli, Freitag bis Sonntag | Rennstrecke, Besucherplatz und Innenfeld | *(offen)* | BWB Rennstrecke |
+| Feuerwehrfest | 2. Wochenende im Juli, Samstag und Sonntag ab 11:00 | Marktplatz | Feuerwehr | OB Fw 11 |
+| Zeltlager der Jugendfeuerwehr | eine Woche in den Sommerferien | *(Ort offen)* | Jugendfeuerwehren der Stadt und der Nachbarorte | OB Fw 8, 11 |
+| Mittsommer in der Fischerwiek: Maibäume nach nordischer Art auf den drei Grünplätzen geschmückt, Feier um die Bäume | Mittsommer, um den 21. Juni *(Tag offen)* | Fischerwiek, Grünplätze | Bewohner der Wiek *(offen)* | Viertelband Fischerwiek 5 |
+| Pferdeomnibus Nordtor – Kloster – Kurpark | Mai bis September, stündlich; im Advent geschlossen mit Decken und Laternen | Klosterbrunn | Roy Crabtree | Viertelband Klosterbrunn 6, 9 |
+| Kurkonzert im Musikpavillon | im Sommer jeden Sonntag | Kurpark | Kurverwaltung *(offen)* | GF ST-58, Viertelband Klosterbrunn 5 |
+| Kurpark-Lauf durch den Kurpark und über den Bannasteig zur Quelle | einmal im Jahr im Sommer *(Tag offen)* | Kurpark, Bannasteig | *(offen)* | Viertelband Klosterbrunn 5, Buch der Menschen |
+| Johannistag, Fest des Patrons, volles Geläut | 24. Juni | Kloster | Abtei St. Johannes | BWB Kloster |
+| Johannifeier der Malteser mit Fahrzeugsegnung und Ehrungen | um den 24. Juni, Sonntag nach dem Gottesdienst | Kirche und Rettungswache | Malteser | OB RD 11 |
+
+### Herbst
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle |
+|---|---|---|---|---|
+| Almabtrieb | September | Ostalmen direkt nach Glenhaven; Nord- und Westalmen über Passstraße Nord, Ategnatastraße, Aubry-Ring und Herluinstraße nach Neelville, der Aubry-Ring an diesem Tag gesperrt | Bauern *(offen)* | GF ST-07 (Monatsbild), Stadtbuch 3d |
+| Obsternte mit Gästen und Schulklassen | Oktober | Burg, Streuobstwiese | Burggärtner, Jugendherberge | BWB Burg 3.21 |
+| Obelisk des Brunnens abgehoben und eingelagert | Herbst *(Rückkehr offen)* | Hauptplatz | Stadt | GF ST-09 |
+| Jahreshauptübung der Feuerwehr | 3. Samstag im September, 14:00 | wechselndes Objekt | Feuerwehr | OB Fw 11 |
+| Tag der offenen Tür der Feuerwehr | 1. Sonntag im Oktober, 10:00–17:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 11 |
+| Martinsfeuer und Martinsumzug | 11. November ab 17:00 | jährlich wechselnd Stadtplatz und Burg | *(offen)*; abgesichert von der Feuerwehr | OB Fw 11 |
+| Lichter an den Pestgräbern von 1566 | Allerseelen, 2. November, abends | Kirchacker, Kirchhof der Feldkirche | Leute von Kirchacker | Viertelband Kirchacker 2 |
+| Jahreshauptversammlung der Feuerwehr | 4. Freitag im November, 19:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 11 |
+| Mitgliederversammlung Firbrook Athletic 1900 e. V., danach Hauptversammlung der AG | Herbst *(Tag offen)* | *(Ort offen)* | Firbrook Athletic 1900 | Vereinsbuch Fußball 5 |
+| NFL-Draft | nach dem Finale der Playoffs | *(Ort offen)* | National Football League | Ligenband 1 |
+
+---
+
+## 3 · Ohne Rahmen
+
+| Termin | Ort | Ausrichter | Fundstelle |
+|---|---|---|---|
+| Volksfeste | Festwiese | *(offen)* | SL |
+| Märkte | Festwiese | *(offen)* | SL |
+| Zirkus | Festwiese | *(offen)* | SL |
+| Gemeinsame Übung Vegetationsbrand der Stadt- und Dorfwehren, jährlich | *(offen)* | Feuerwehr und Dorfwehren | OB Fw 2 |
+| Gottesdienste an den hohen Festen (Ostern, Pfingsten, Weihnachten) mit dem ganzen Hauptgeläut | Kathedrale | Kathedrale | BWB Kathedrale |
+| Burgfest mit Markt und Ritterspielen *(Termin offen)* | Burghof der Ruine *Caisteal Nèill*, Neelville | Nadège Roussel und Amaury Fitz-Néel | Ortsband Neelville 6, Buch der Menschen der Dörfer |
+| Auftritte der Blaskapelle Neelville | bei jedem Fest auf dem Anger | Anger, Neelville | Blaskapelle (Dirk Tator) | Ortsband Neelville 6 |
+
+---
+
+## 4 · Wiederkehrendes in der Natur
+
+*Nur als Rahmen für Szenen und Feste; Beschreibung im Natur-und-Klimaband.*
+
+| Element | Rahmen | Fundstelle |
+|---|---|---|
+| Schneedecke im Tal, weiße Weihnachten als Regel | Mitte November bis Anfang April | SB, NK |
+| Schneeschmelze, Hochwasser | Mai und Juni | NK |
+| Lärchen grün | Mitte Mai | NK |
+| Lärchen golden, Herbstfärbung | September und Oktober | NK |
+| Hirschbrunft am Talrand | Ende September | NK |
+| Rast der Gänse und Kraniche | Frühjahr und Herbst | NK |
+
+---
+
+## 5 · Zur Klärung *(offen)*
+
+- **Weihnachtsbaum auf dem Hauptplatz und Obelisk:** folgt später.
+- **Weihnachtsmärkte:** weitere Märkte folgen.
+- **Wochenmarkt auf dem Hauptplatz:** zweimal die Woche rund um Grahams Brunnen (GF ST-09); Tage und Zeiten fehlen.
