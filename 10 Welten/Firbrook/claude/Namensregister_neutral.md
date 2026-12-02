@@ -1,0 +1,528 @@
+# Namensregister · neutral
+
+**Zweck:** der Vorrat aller Vor- und Nachnamen der Welt, mit der Angabe, wie oft jeder bereits vergeben ist. Das Register **führt allein**: Erst wird eingetragen, dann verwendet. Regeln: `Leitfaden Namensregister.md`.
+
+**Die sieben Grundsätze:**
+
+| # | Grundsatz | Regel |
+|---|---|---|
+| 1 | **Mischung** | etwa ein Drittel regionale, zwei Drittel überregionale Namen |
+| 2 | **Jahrgang** | der Vorname passt zum Geburtsjahr |
+| 3 | **Kombination** | regionaler Vorname mit allgemeinem Nachnamen und umgekehrt ist der Normalfall |
+| 4 | **Ähnlichkeit** | auch klanglich zu nahe Namen werden gemieden — besonders innerhalb einer Organisation, Gruppe oder eines Teilgebiets |
+| 5 | **Obergrenze** | höchstens fünf Vergaben je Name; ein Name mit Zähler **(5)** ist gesperrt. Ausgenommen sind Familien und Verwandtschaften, die ausdrücklich als solche festgehalten sind |
+| 6 | **Kein Bezug** | Träger desselben Namens stehen in keiner Verbindung zueinander, solange nichts anderes festgehalten ist; Verwandtschaft wird ausdrücklich vermerkt; nur Familien und Verwandtschaften dürfen einen Namen über die Obergrenze von fünf hinaus tragen |
+| 7 | **Ein Name je Zusammenhang** | ein Name möglichst nur einmal in seinem Zusammenhang: in der Geschichte einmal je Epoche, in der Gegenwart nur bei Personen, die nichts miteinander zu tun haben |
+
+**Lesart des Zählers:** Hinter jedem vergebenen Namen steht fett in Klammern, wie oft er vergeben ist — Hana **(1)**. Namen ohne Zahl sind frei. Der Zähler wird im selben Zug erhöht, in dem die Person angelegt wird.
+
+**Jahrgangsgruppen** nach Geburtsjahr, Alter im Jahr der Welt 2026 in Klammern: **vor 1955** (über 71) · **1955–1970** (56–71) · **1970–1985** (41–56) · **1985–2000** (26–41) · **nach 2000** (unter 26) · **zeitlos** (in allen Jahrgängen üblich). Innerhalb jeder Herkunft stehen die Vornamen nach Jahrgangsgruppe. Ein Name darf in mehreren Herkunfts- oder Jahrgangsgruppen stehen; der Zähler steht bei seinem ersten Vorkommen.
+
+---
+
+## 1 · Vornamen weiblich
+
+### Altdeutsch
+*vor 1955:* Brunhilde, Roswitha, Ottilie, Marga **(1)**, Clothilde, Augusta, Edda **(1)**, Friederike, Hedda, Henriette **(1)**, Käthe **(1)**, Wilhelmine, Adelheid **(1)**, Almut, Annegret, Brunhild, Dietlind, Edeltraud, Elfriede, Ermgard, Friederun, Friedlind, Gerlind, Gislind, Gundula, Hedwig **(1)**, Hermine, Hilda, Kunigunde, Mechthild **(1)**, Minna, Roslind, Siglinde, Swanhild, Theodelinde, Wilma **(1)**
+*1955–1970:* Uta **(1)**, Ruth **(1)**, Martha **(1)**, Margarete **(1)**, Dorothea **(1)**, Elisabeth
+*1985–2000:* Franziska, Johanna **(1)**, Katharina, Karolina, Theresa **(1)**, Wibke, Viktoria
+*nach 2000:* Emma **(1)**, Frieda, Mathilda, Paula, Luise, Charlotte **(1)**, Helene, Karla, Lotte, Alma, Josephine, Josefine, Amalia, Antonia, Elisa, Elsa, Franka, Emilie, Magdalena, Lioba, Odelia, Irmelin, Eilika, Zerlina
+*zeitlos:* Agnes **(1)**, Anna, Maria
+
+### Englisch und amerikanisch
+*nach 2000:* Amelia, Ava, Evelyn, Harper, Isabella, Olivia, Sophia, Emilia, Esme, Isla **(2)**, Enola, Enna, Malea
+*zeitlos:* Ivy **(2)**
+
+### Britisch (englisch)
+*vor 1955:* Ethel, Hattie **(1)**, Lilian, Marjorie, Maud **(1)**, Mildred **(1)**, Olive, Primrose, Prudence, Rosamund, Winnie, Agatha **(1)**, Dorothy, Joan, Mavis **(1)**, Millicent, Nettie, Peggy **(1)**, Phyllis, Sybil, Thomasina, Freda, Beryl, Edna, Doris **(1)**, Gladys, Irene, Joyce
+*1955–1970:* Shirley, Sheila **(1)**, Brenda **(1)**, Gillian **(1)**, Janet **(1)**, Julie **(1)**, Karen **(1)**, Linda, Lynne, Maureen, Pamela, Sandra **(1)**, Rosemary **(1)**, Wendy **(1)**
+*1970–1985:* Tracey **(1)**, Hayley **(1)**, Stacey **(1)**, Kelly **(1)**, Leanne **(1)**, Natalie **(1)**, Samantha, Vicky **(1)**, Gemma **(2)**, Amber **(1)**, Bethany **(1)**, Lauren **(1)**, Leah **(1)**
+*1985–2000:* Harriet **(1)**, Kate **(1)**, Philippa **(1)**, Pippa **(1)**, Bryony **(3)**, Felicity **(1)**, Georgina **(2)**, Lucinda, Tabitha, Verity, Hope, Joy
+*nach 2000:* Beatrix, Cecily, Honor, Nancy, Audrey, Eleanor, Emmeline, Hermione, Hester, Edie, Ottoline, Araminta, Octavia, Clemency, Jessamine, Lettice, Willa, Bella, Lexi, Lacey, Theodora, Julie
+
+### Kanadisch (frankokanadisch, akadisch, anglokanadisch)
+*vor 1955:* Pierrette, Rollande, Réjeanne, Ghislaine **(1)**
+*1955–1970:* Francine, Jocelyne, Johanne **(1)**, Lisette **(1)**, Carole, Lyne, Josée
+*1970–1985:* Karine **(1)**, Mylène **(1)**, Valérie **(1)**, Vanessa, Marianne **(1)**, Roxanne **(1)**
+*1985–2000:* Maude **(1)**, Mégane, Alexanne, Andréanne **(1)**, Laurie **(1)**, Gabrielle **(2)**, Émy, Léanne, Annabelle, Frédérique, Mélodie, Kassandra, Brianna **(1)**, Kaitlyn, Shania, Taryn, Jordyn, Kylie
+*nach 2000:* Maélie, Livia, Romane, Lexie, Béatrice, Noélie, Malie, Maïka, Ève, Élianne, Laurianne, Évangéline, Brooklyn, Hailey, Paisley, Kaylee **(1)**
+
+### Schottisch
+*vor 1955:* Senga **(1)**, Seonag **(1)**, Donalda, Donella, Malvina **(1)**, Minnie **(1)**, Rodina **(1)**, Ronna **(1)**, Skena, Ealasaid **(1)**, Bedelia
+*1955–1970:* Alison **(1)**, Allison, Lorna **(2)**, Shona **(2)**, Kirsty **(2)**, Kirstie **(1)**, Lindsay **(1)**, Lindsey, Catriona **(1)**, Bridget **(1)**
+*1970–1985:* Davina **(1)**, Mairead **(2)**, Seonaid **(1)**, Morven **(1)**, Karis
+*1985–2000:* Ailsa **(3)**, Ainsley **(1)**, Ainslie, Blair **(1)**, Caitlin **(2)**, Eilidh **(3)**, Iona **(3)**, Isobel **(1)**, Mhairi **(2)**, Mairi **(3)**, Mirren **(1)**, Fergie, Finola **(1)**, Eryn **(1)**, Kelsi, Jessica, Hannah **(1)**, Holly **(1)**, Sophie **(2)**, Nina **(1)**, Robyn **(2)**, Lucy, Chloe
+*nach 2000:* Maisie **(1)**, Caitriona, Caoimhe, Darcey **(1)**, Sorcha **(2)**, Cailin, Fia **(2)**, Raelyn, Pixie, Grace, Emily, Millie, Lily, Ella **(2)**, Evie **(1)**, Hallie, Maya, Elsie **(1)**, Orla **(3)**, Aria, Daisy, Willow, Lottie, Ruby, Gracie, Poppy, Sienna **(1)**, Georgia, Mila **(2)**, Arabella, Layla, Remi, Phoebe, Ellie **(1)**, Lyla, Alice, Florence, Zara, Molly, Mabel, Sadie, Skye, Callie, Violet, Maeva, Summer, Fiadh **(2)**, Penelope, Eva, Rose, Nova, Myla, Niamh **(1)**, Cora, Quinn, Romy, Clara, Lilly, Rosa **(1)**, Nora **(2)**, Eloise, Heidi, Matilda, Mollie, Flora, Annie, Hazel, Darcy, Billie, Lilah
+*zeitlos:* Bonnie, Glenna, Deenah, Ivera, Muira, Mór, Muirne **(1)**, Murron, Rowan **(1)**, Morag **(3)**, Rosie **(1)**, Margot **(1)**, Imogen **(1)**
+
+### Walisisch
+*vor 1955:* Blodwen **(1)**, Gwladys **(1)**, Glenys **(2)**, Winifred **(1)**, Winnifred, Olwen **(1)**, Olwyn, Nesta **(1)**, Gwenfrewi
+*1955–1970:* Glenda, Glynis **(1)**, Gwyneth **(2)**, Carol, Margaret **(1)**, Mary, Patricia, Susan, Helen, Elizabeth
+*1970–1985:* Bronwen **(1)**, Bronwyn **(1)**, Rhian **(2)**, Sian, Nerys **(3)**, Meriel, Claire **(1)**, Lisa, Sarah, Jennifer, Jenny, Kathleen
+*1985–2000:* Bethan **(1)**, Carys **(1)**, Cerys **(1)**, Ffion **(2)**, Megan **(3)**, Rhiannon **(2)**, Tegan **(2)**, Elin **(1)**, Catrin **(1)**, Delyth **(1)**
+*nach 2000:* Seren **(2)**, Mali, Alis, Soffi, Lowri **(2)**, Nia, Tilly, Maddison, Brooke, Delilah, Aderyn, Niya, Meggie, Meggy
+*zeitlos:* Gwendolyn **(1)**, Mari, Gwendolin, Angharad **(1)**, Arianwen, Brynn, Cady, Cari, Cariad, Caryl, Ceridwen, Ceris, Dee, Eirlys **(1)**, Endellion, Enfys, Euron, Eurona, Ewynn, Glaw, Glesni, Glinda, Gwen **(1)**, Gwendolen, Gwendoline, Gwenhwyfar, Gwenna, Gwion, Gwyn, Gwyneira, Jenni, Kyndra, Larna, Llio, Luned, Meggan, Melyn, Morgana, Rhena, Rhoslyn **(1)**, Rhosyn, Saeth, Senara, Sgarlad, Siana, Talaith, Tarian, Tigris, Tirion, Venora, Ywen, Owena, Awen, Awena, Alicyn, Aliza, Anali, Anamae, Ariann, Arlais, Arwyn, Beli, Blodeuwedd, Breven, Bricelyn, Brinley, Elen **(2)**, Elain, Enid
+
+### Französisch
+*vor 1955:* Georgette, Germaine, Ginette, Gisèle, Huguette, Lucienne, Marcelle, Marthe **(1)**, Micheline, Odette, Paulette, Suzanne, Yvette **(1)**, Yvonne, Colette, Josette, Simone, Madeleine, Marguerite, Thérèse
+*1955–1970:* Brigitte, Chantal, Claudine, Danielle, Françoise, Jacqueline, Janine, Jeannette, Josiane, Martine, Maryse, Michèle, Mireille **(1)**, Monique, Nicole, Odile **(1)**, Sylvie **(1)**, Annette **(1)**, Catherine, Geneviève, Christiane
+*1970–1985:* Corinne **(2)**, Isabelle **(1)**, Nathalie **(1)**, Pascale **(1)**, Sandrine **(2)**, Séverine, Stéphanie **(1)**, Véronique, Virginie, Murielle, Nadège **(1)**, Nadine **(1)**, Sabine **(1)**, Laurence, Céline **(2)**, Aurélie **(2)**, Cécile, Estelle **(1)**, Hélène **(2)**, Joëlle
+*1985–2000:* Amélie **(1)**, Anaïs, Charlène, Élodie, Elodie **(1)**, Gaëlle, Laetitia, Ludivine, Marine, Marion **(1)**, Mélanie **(1)**, Ophélie, Pauline, Perrine, Solène **(2)**, Tiphaine, Clémence **(3)**, Noémie, Coralie, Fanny, Laure **(1)**, Aurelie, Morgane
+*nach 2000:* Amandine **(1)**, Adèle, Agathe **(1)**, Albane, Apolline, Capucine, Chloé, Éléonore, Éloïse, Héloïse, Inès, Jade, Léa, Léonie, Louise **(1)**, Louna, Lucie, Maëva, Manon, Margaux, Ninon, Océane, Rosalie, Salomé, Victoire, Zélie, Juliette, Clémentine, Mathilde, Constance, Diane, Axelle, Ariane, Oriane, Lise
+*zeitlos:* Adeline, Angélique, Antoinette, Armelle, Aude, Aurore, Bénédicte, Bérénice **(1)**, Blanche, Brune, Cassandre, Céleste **(1)**, Clarisse, Clotilde, Daphné, Edwige, Élise, Emmanuelle, Eugénie, Faustine, Fleur, Hortense **(1)**, Irène, Jeanne, Joséphine, Lucille, Marceline **(1)**, Pénélope, Rachel, Raphaëlle, Roseline, Ségolène, Sidonie, Solange, Soleil, Valentine, Victorine, Violette, Yolande, Ondine **(1)**, Delphine **(1)**, Émilie **(1)**, Maëlle **(1)**
+
+### Nordisch und friesisch
+*vor 1955:* Astrid **(1)**
+*1955–1970:* Solveig **(3)**
+*1970–1985:* Mette **(1)**, Imke **(3)**, Gesa **(1)**, Antke **(1)**, Svantje **(1)**
+*1985–2000:* Signe **(1)**, Maren **(1)**, Ingrid **(1)**, Sanne **(1)**, Annika **(1)**, Hanne **(1)**, Marit **(4)**, Jonna **(2)**, Levke **(2)**, Svea **(3)**, Freya **(3)**
+*nach 2000:* Femke **(1)**, Ylvie **(1)**, Idun **(1)**, Skadi, Liva **(1)**, Jorun, Tilda **(2)**, Tilla, Madita, Mathea
+*zeitlos:* Bente **(3)**, Ylva **(3)**
+
+### Keltisch und irisch
+*vor 1955:* Nuala **(1)**, Bríd **(1)**, Síle **(1)**, Treasa **(2)**, Bláthnaid **(1)**
+*1955–1970:* Deirdre **(2)**, Eileen **(1)**, Fionnuala, Gráinne **(1)**
+*1970–1985:* Aisling **(2)**, Sinéad **(2)**, Clodagh **(1)**, Fiona **(2)**, Maeve **(2)**
+*1985–2000:* Aoife **(2)**, Orlaith **(1)**, Róisín **(1)**, Ciara **(1)**, Kayleigh **(1)**, Kendra **(1)**, Kyra, Lynn
+*nach 2000:* Ailbhe **(1)**, Áine **(1)**, Éabha, Méabh, Muireann, Ríona, Sadhbh, Aoibhinn, Aoibheann, Caoilfhionn, Laoise, Finnja, Enya, Arwen, Alenja, Belana, Briana
+*zeitlos:* Anwen, Branwen **(1)**, Eira, Nimue, Epona, Sirona, Ysolde, Lirien, Fay, Aleen, Arnemetia, Azilis, Boudicca, Daireann, Eleyne, Grunja, Habren, Hafren, Jowna, Maledisant, Moja, Muirgheal, Rigani, Rigantona, Venia, Vika, Ceitidth, Isolde, Clíodhna, Dearbhla, Éadaoin, Étaín, Neasa, Ciannait, Damhnait, Fionnghuala, Tuathla, Siobhan **(1)**, Saoirse **(3)**, Ida **(1)**, Merle **(1)**
+
+### Antik und mythologisch
+*nach 2000:* Calliope, Selene, Thalassa, Lyra, Elara, Cleo, Aurelia, Aurora, Theia, Talia
+*zeitlos:* Andromeda, Clio, Dione, Ariadne, Xenia, Philomena, Thea **(2)**
+
+### Lateinisch und römisch
+*vor 1955:* Cäcilia, Cäcilie, Cordula, Renate
+*1955–1970:* Barbara, Cornelia, Felicitas, Melanie, Vera, Claudia, Diana
+*1970–1985:* Julia, Valerie, Pia, Klara
+*1985–2000:* Lara, Leonie, Victoria, Maja **(1)**, Celia
+*nach 2000:* Amelie, Lina **(1)**, Juno, Luna, Rea, Reah, Callista, Amata, Letitia, Fabia
+*zeitlos:* Venus, Cordelia, Fausta, Lucretia, Tullia, Achillea, Bellona, Priscilla, Marcella, Mevia, Merula, Minerva
+
+### Biblisch und hebräisch
+*vor 1955:* Rahel, Zippora, Hagar, Orpa, Batseba
+*1955–1970:* Ester, Judith, Susanna, Debora
+*1970–1985:* Rebekka **(1)**, Esther, Tamar, Dina, Ilana, Galit, Osnat, Sigal
+*1985–2000:* Tabea **(1)**, Lydia, Salome, Hadassa, Naomi, Joanna, Keren, Shira, Liat
+*nach 2000:* Liora, Ziva, Shiloh, Abigail, Adina, Jael, Yael, Kezia, Jemima, Eliana, Hadar, Maayan, Shaked, Yuval, Noga, Aviva
+*zeitlos:* Elisheva, Hosanna, Mara, Michal, Priska, Tirza, Chava, Tova, Rina, Ayelet, Orli, Dalia, Avital, Batya, Chana, Rivka, Sarai, Hila, Shoshana, Zehava, Hagit, Efrat, Meital, Moran, Nitzan, Tzipora, Yarden, Yehudit, Bracha, Dvora, Malka, Margalit, Naama, Neta, Ofra, Rinat, Ruchama, Shulamit, Tali, Tehila, Tsila, Yaffa, Yonit, Zohar, Atara, Bat-El, Hodaya, Lior, Racheli, Reut, Shani, Sivan, Yasmin, Zivit, Phöbe, Persis, Damaris, Eunike, Lois, Tryphena, Klaudia, Drusilla, Bernike, Sapphira, Rhoda, Miriam **(1)**
+
+### Südeuropäisch und lateinamerikanisch
+*vor 1955:* Annunziata **(1)**, Concetta, Amparo, Consuelo, Dolores, Encarna, Remedios, Soledad, Esperanza, Rosario, Mercedes
+*1955–1970:* Carmen, Teresa, Loredana, Ornella, Rossella, Tiziana, Donatella, Fiorella, Paola, Raffaella, Nieves, Montserrat, Begoña, Milagros
+*1970–1985:* Silvia **(1)**, Simona, Stefania, Sabrina, Antonella, Mariella, Nicoletta, Monica, Cristina **(1)**, Annalisa **(1)**, Yolanda, Ines **(1)**, Beatriz, Patrícia
+*1985–2000:* Chiara **(1)**, Federica **(1)**, Ilaria **(2)**, Valentina **(1)**, Martina, Francesca, Elena, Alessandra, Nerea, Leire, Itziar, Ainhoa, Nuria, Lorena, Mariana **(1)**, Gabriela, Fernanda, Natalia
+*nach 2000:* Alba, Allegra, Beatrice, Ginevra, Giorgia, Sofia, Vittoria, Noemi, Gaia, Ludovica, Matilde, Viola, Aitana, Candela, Olaya, Triana, Abril, Delfina, Agustina, Julieta, Valeria, Camila, Renata, Luciana, Ximena, Itzel
+*zeitlos:* Lucia, Noelia, Luz, Angela, Benedetta, Bianca, Camilla, Carlotta, Caterina, Cecilia, Gabriella, Margherita, Rebecca, Rosalia, Gianna, Lucrezia, Alejandra, Almudena, Blanca, Catalina, Estrella, Lola, Macarena, Maite, Araceli, Alicia, Carolina, Leonor, Mafalda, Rita, Teodora **(1)**, Guadalupe, Xóchitl, Florencia, Belén, Constanza, Josefina, Lourdes, Marcela, Micaela, Trinidad, Yamila, Zaira, Grazia, Luisa, Isabel, Pilar **(1)**, Marisol **(1)**, Paloma **(1)**, Lucía **(1)**, Giulia **(1)**
+
+### Türkisch, arabisch, persisch
+*1970–1985:* Ayla **(2)**, Soraya
+*1985–2000:* Meryem, Rania, Nadia **(1)**, Amira **(1)**
+*nach 2000:* Defne **(1)**, Ebrar, Eylül, Hiranur, Miray, Aaliyah, Anisa, Safiya, Nayla, Amara **(1)**
+*zeitlos:* Hayet, Kadidja, Kadira, Zohra, Asel **(1)**, Kiana **(1)**, Imani **(1)**
+
+### Slawisch und osteuropäisch
+*vor 1955:* Ljudmila
+*1970–1985:* Inna, Jekaterina **(1)**
+*nach 2000:* Anastasija
+
+### Weltnamen (hawaiianisch, afrikanisch, asiatisch, portugiesisch und brasilianisch, bretonisch, kornisch, Māori)
+*vor 1955:* Graça, Lurdes, Conceição, Fátima, Madalena
+*1955–1970:* Keiko, Lakshmi, Márcia, Mere
+*1970–1985:* Yumi, Mai, Hoa, Linh, Juliana, Adriana, Raquel, Gwenola, Soazig, Rozenn **(1)**, Katell, Annaig **(1)**
+*1985–2000:* Hana **(1)**, Mei **(1)**, Abena, Ayana **(1)**, Ngozi, Meera **(1)**, Priya **(1)**, Anika, Joana, Larissa, Thaís, Aline, Nolwenn, Maïwenn, Leilani **(1)**
+*nach 2000:* Moana, Kalea, Lani, Nara, Yuna, Tiana, Kailani, Noelani, Mahina, Aanya, Diya, Riya, Minji, Seoyeon, Yui **(1)**, Rin, Haruka, Hikari, Emi, Aiko, Giovanna, Lívia, Heloísa, Enora, Azenor, Tifenn, Bleuenn, Klervi, Lowena **(1)**, Kensa, Talwyn, Aroha **(1)**, Anahera, Huia
+*zeitlos:* Aolani, Lonoa, Hoku, Kaela, Suki, Sierra, Malia, Iolana, Amani, Thandiwe, Naledi, Zola, Makena, Aminata, Eshe, Sanaa, Zawadi, Lan, Ling, Jing, Hua, Francisca, Margarida, Gwenaëlle, Demelza, Jenna, Kerensa, Morwenna, Wenna, Ataahua, Hine, Marama, Mihi, Sakura **(1)**, Ama **(2)**, Zuri **(1)**, Ngaio **(1)**
+
+### Kurz und modern
+*1970–1985:* Tina, Ina, Petra, Mona, Ilka **(1)**, Tanja **(1)**
+*1985–2000:* Lea, Mia **(1)**, Liv **(1)**, Kira **(1)**, Nele **(1)**, Jule **(1)**, Tessa **(1)**, Ronja **(1)**, Lena **(2)**
+*nach 2000:* Andrina, Cara, Laurena, Leandra, Suri, Lia, Zoe, Ema, Bea, Yva, Juna, Lumi, Tara, Mira, Elina, Serena, Ally, Ana **(1)**, Ani, Aya, Bela, Bri, Cia, Dea, Ela, Ena, Evi, Ilvi, Isa, Ivi, Kea, Kia, Leni, Lilo, Liz, Lua, Mea, Mel, Mina, Momo, Nea, Nell, Nike, Rae, Ria, Rue, Sia, Sol, Tia, Uma, Vea, Yla, Zia, Elli, Emmi, Jella, Lenja, Liya, Lotta **(1)**, Neela, Zelda, Alea, Elva, Fee, Hela, Lale, Lene, Lulu, Mavi, Nika, Ola, Pina, Rike, Sana, Sari, Tilli, Vela, Ari, Aura, Eja, Gia, Tamy, Vivi
+*zeitlos:* Wiebke **(1)**, Selma **(1)**, Greta **(1)**, Noa **(1)**
+
+### Selten und ungewöhnlich
+*vor 1955:* Ilse, Anneliese, Annemarie, Rosemarie, Edith **(1)**, Christa, Elvira, Gloria
+*1955–1970:* Ilona **(1)**
+*1970–1985:* Anouk **(1)**, Kim
+*1985–2000:* Ebba **(1)**, Saga **(1)**, Kyla, Amy
+*nach 2000:* Briar, Calista, Dahlia, Elowen, Fiora, Junia, Kaia, Oriana, Sable, Wisteria, Xanthe, Zinnia, Blythe, Cressida, Daphne, Fable, Jolie, Lorelei, Maelis, Ophelia, Rosalind, Seraphina, Wren **(1)**, Xia, Yseult, Eleonora, Alessia, Arianna, Adelina, Marla, Emmy, Lisann, Lova, Smilla **(1)**, Kenna, Eireann, Bryanna, Malu, Nalani, Alani, Anela, Luana, Neyla, Zoé, Kaya **(1)**, Elea, Cloe, Nala, Lana, Liberty, Stella, Haven, Magnolia, Alva, Aveline, Calla **(1)**, Fenna **(1)**, Frida, Hedi, Iris, Lykke, Maira, Milaine, Nahla, Neele **(1)**, Nola, Oona, Saffia, Sina, Talvi, Valea, Veda, Vida, Wenja, Zora
+*zeitlos:* Galadriel, Phaedra, Quinlan, Ursuline, Vespera, Hespera, Kirrily, Nerina, Perdita, Quintessa, Una, Vesper, Brent, Brietta, Tamsin **(2)**, Yara **(1)**, Kaja **(1)**
+
+### Historisch und mittelalterlich
+*vor 1955:* Irmgard, Margarethe
+*zeitlos:* Gisla, Aleid, Senuala, Ceinwyr, Morwen, Wenhaer
+
+---
+
+## 2 · Vornamen männlich
+
+### Altdeutsch
+*vor 1955:* Adalbert, Gottfried **(1)**, Wenzel, Eberhard, Sigismund, Engelbert, Berengar, Gunther, Albrecht, Albert **(1)**, August, Eugen **(1)**, Ademar, Arnulf, Balduin, Berthold, Brunold, Eckhard, Eginhard, Erhard, Ewald, Friedhelm, Gebhard, Gotthard, Gundolf, Heinrich **(1)**, Isenbert, Liudger, Liutbert, Lothar, Meinhard, Notker, Odilo, Ortwin, Reginhard, Reinhold, Sieghard, Sigmund, Theoderich, Volkmar, Walther, Wendel, Wilfried, Wolfhard, Wolfram
+*1955–1970:* Bernhard **(1)**, Udo **(1)**, Ruprecht **(1)**, Konrad **(1)**, Leopold **(1)**, Richard, Franz, Georg, Ludwig **(1)**
+*1970–1985:* Thilo **(1)**, Wigand, Falko **(1)**, Gero **(1)**, Clemens
+*1985–2000:* Benno **(1)**, Bruno, Justus, Kaspar **(1)**, Korbinian **(1)**, Konstantin, Lorenz **(2)**, Leonhard, Julius, Raban
+*nach 2000:* Emil **(1)**, Oskar **(1)**, Otto, Paul, Theodor, Karl, Anton, Henri **(1)**, Frederick, Gabriel, Johann, Maximilian, Friedrich **(1)**, Balthasar, Anselm, Hadrian, Tassilo, Theobald
+*zeitlos:* Johannes, Gustav **(1)**, Hugo **(2)**
+
+### Englisch und amerikanisch
+*1985–2000:* Ben, Nick
+*nach 2000:* James, William, Liam, Ethan, Theo
+*zeitlos:* Linus **(1)**
+
+### Britisch (englisch)
+*vor 1955:* Cecil **(1)**, Cuthbert **(1)**, Ernest, Godfrey **(1)**, Harold, Herbert, Horace **(1)**, Montague, Neville **(1)**, Norman **(1)**, Reginald **(1)**, Wilfred **(1)**, Algernon, Archibald **(1)**, Clarence, Cyril **(1)**, Sidney, Stanley, Walter, Ernie, Wilf **(2)**
+*1955–1970:* Clive **(1)**, Derek **(1)**, Geoffrey, Kenneth **(1)**, Nigel, Gerald **(1)**, Dennis **(1)**, Terence **(1)**, Vernon, Brian, Ralph **(1)**, Leonard, Gregory **(1)**
+*1970–1985:* Darren **(1)**, Gary **(1)**, Kevin, Lee, Mark, Neil **(1)**, Philip, Steven **(1)**, Jeremy, Timothy **(1)**, Spencer, Dominic **(1)**, Giles, Rupert
+*1985–2000:* Jake **(1)**, Josh, Bradley, Billy, Jonty, Kit **(1)**, Toby **(1)**, Crispin, Nathaniel
+*nach 2000:* Jayden **(1)**, Alfred, Barnaby, Bertie, Edmund **(1)**, Edgar, Edwin, Hugh, Humphrey, Jolyon, Lancelot, Monty, Ambrose, Benedict, Percy, Rufus, Sebastian, Roderick **(1)**, Barney, Ronnie, Joe
+*zeitlos:* Simon **(1)**
+
+### Kanadisch (frankokanadisch, akadisch, anglokanadisch)
+*vor 1955:* Rosaire, Laurier, Donat, Réal, Clermont **(1)**, Gordie
+*1955–1970:* Gaétan **(1)**, Réjean, Ghislain, Normand **(1)**, Yvon, Roch, Conrad, Garth **(1)**, Wayne, Dale **(2)**, Darryl
+*1970–1985:* Stéphane **(2)**, Mario, Marc, Dany, Rodrigue, Ludovic, Shane, Trent, Travis, Corey, Dustin, Brett **(1)**, Wade **(1)**, Garnet **(1)**
+*1985–2000:* Jérémy, Justin, Maxence, Kurtis, Clayton, Tyson
+*nach 2000:* Zacharie, Charles, Émeric, Mathys, Brayden, Hayden, Rhett **(1)**, Colton, Landon, Easton, Bryce, Jackson, Gage
+
+### Schottisch
+*vor 1955:* Hamish **(2)**, Angus **(2)**, Archie **(2)**, Donald **(2)**, Ronald **(2)**, Malcolm **(1)**, Douglas **(1)**, Gordon **(2)**, Kenny **(1)**, Seumas **(3)**, Wallace **(1)**, Rutherford
+*1955–1970:* Alan **(1)**, Allan **(1)**, Allen, Iain **(2)**, Ian, Alastair **(1)**, Alistair **(1)**, Alister, Alasdair **(3)**, Graham **(1)**, Keith **(1)**, Russell, Russel, Roy **(1)**, Stuart **(1)**, Clyde **(1)**, Bruce, Boyd, Craig **(1)**
+*1970–1985:* Euan **(1)**, Gavin **(2)**, Grant **(1)**, Scott **(1)**, Scotty, Ross **(1)**, Fraser **(2)**, Duncan **(3)**, Murray **(1)**, Cameron **(1)**, Campbell, Glenn **(1)**
+*1985–2000:* Callum **(3)**, Calum **(1)**, Lewis **(1)**, Jamie, Ruairi **(2)**, Ruairidh **(1)**, Ruaridh **(2)**, Rory **(3)**, Lachlan **(3)**, Fergus **(3)**, Kerr **(1)**, Innes **(1)**, Struan **(3)**, Finlay **(2)**, Findlay **(1)**, Kyle **(1)**
+*nach 2000:* Brody **(1)**, Brodie **(1)**, Alfie **(1)**, Arlo **(1)**, Harris **(1)**, Jude, Freddie, Oliver, Jack, Finn **(2)**, Oscar, Alexander, Max, Sonny, Harrison, Tommy, Lucas **(2)**, Albie, Harry, Roman, Louie, Reuben **(1)**, Theodore, Kai, Mason, Blake, Myles, Hudson, Caleb, George, Hunter, Ollie, Isaac, Ronan **(1)**, Cole, Grayson, Luke, Cody, Lochlan, Nico, Joey, Reggie, Cooper, Carter, Louis, Riley, Elliot, Oakley, Teddy, Austin, Jax, Vinnie, Frankie, Robbie, Cillian **(1)**, Ellis, Luca, Muhammad, Mackenzie, Logan, Lennox **(1)**, Carson, Kennedy, Keir, Keiran, Tevin, Zack
+*zeitlos:* Aodh **(1)**, Aodhán, Aonghus **(1)**, Arran, Artair, Bhreac, Blaan, Cailean, Cináed **(1)**, Coinneach, Don, Dubhghlas, Eoghan, Eoin **(1)**, Fearghas, Fionnlagh, Gregor **(1)**, Irving, Islay, Lochlann, Maxwell, Padraig **(1)**, Reed, Reid, Seaghdh, Tadhg, Argyle, Davie, Ivor **(1)**, Thomas, Daniel **(1)**, Jacob, Joseph, Samuel, Michael, Joshua, Matthew, Robert, Henry, David, Aaron, Leon, Ewan **(2)**
+
+### Walisisch
+*vor 1955:* Emlyn **(1)**, Idris **(1)**, Glyn **(1)**, Glynn, Dewi **(1)**, Merfyn **(1)**, Mervin
+*1955–1970:* Gareth **(1)**, Huw **(1)**, Alun **(1)**, Alwyn **(1)**, Trevor **(1)**, Barry, Selwyn, Martyn, Andrew, John, Stephen
+*1970–1985:* Rhodri **(1)**, Iwan **(2)**, Aled **(1)**, Arwel **(1)**, Carwyn **(1)**, Dean, Lloyd
+*1985–2000:* Gwilym **(1)**, Gwilyn **(1)**, Iestyn **(1)**, Ieuan **(1)**, Ioan **(1)**, Owain **(3)**, Rhydian **(1)**, Tomos **(1)**, Dylan **(1)**, Evan, Tyler, Gethin **(2)**
+*nach 2000:* Cai, Harri, Iago, Osian **(2)**, Tomi, Llwyd, Wyn, Gwil, Ianto, Luc
+*zeitlos:* Adeon, Teagan, Afon, Arawn, Brac, Brychan **(1)**, Cadel **(1)**, Cadoc **(1)**, Cynwrig **(1)**, Dalvin, Deri, Derwen **(1)**, Elisud **(1)**, Emrys **(2)**, Ened, Enian, Eurin, Gildas, Gwalchgwyn, Hrys, Janto, Kimball, Kynan, Llewellyn, Madoc **(1)**, Maredudd **(1)**, Marmaduke, Maxen, Nye, Padrig, Reece, Sadwyn, Sath, Sion, Slevin, Tarrant, Treva, Trevyn, Uther, Vaughan, Yale, Yvain, Ywain, Caeriw, Cynbel, Kendal, Kendall, Aedan, Aedd, Aeron, Amaethon, Aneira, Aneurin, Anwell, Anwyll, Arjan, Artie, Awin, Beavan, Bedwyr, Bevan, Blegywryd, Bobi, Brice, Brinthan, Gawain, Taliesin **(1)**, Iolyn **(1)**, Madox, Cederic, Floyd, Tudor, Rhys **(2)**
+
+### Französisch
+*vor 1955:* Achille **(1)**, Alphonse, Anatole **(1)**, Armand, Edmond **(1)**, Fernand **(1)**, Firmin **(1)**, Gaston **(1)**, Honoré **(1)**, Isidore **(1)**, Lazare **(1)**, Marcellin **(1)**, Maurice, Octave **(1)**, Prosper **(1)**, Raoul, Raymond, Roger, René **(1)**, Gustave, Hippolyte **(1)**, Léon, Léopold, Napoléon
+*1955–1970:* Alain, André, Bernard, Claude, Didier, Gérard **(2)**, Gilbert **(1)**, Jacques, Jean, Jean-Claude, Michel, Philippe, Pierre, Roland, Serge, Thierry, Patrice, Pascal, Denis, Hervé, Yves
+*1970–1985:* Arnaud, Benoît **(2)**, Bertrand **(1)**, Cédric **(1)**, Christophe **(1)**, Damien, Éric, Fabien **(1)**, Frédéric, Guillaume **(1)**, Julien **(1)**, Laurent **(2)**, Lionel **(1)**, Loïc, Mickaël, Nicolas **(1)**, Olivier, Sébastien, Sylvain, Xavier, Jérôme, Joël
+*1985–2000:* Bastien **(1)**, Adrien **(1)**, Alexandre **(1)**, Alexis, Antoine **(1)**, Aurélien, Baptiste **(1)**, Clément **(1)**, Florent **(2)**, Kévin, Mathieu **(1)**, Matthieu **(1)**, Maxime, Quentin, Romain, Thibault **(1)**, Vincent, Jérémie, Lucien **(2)**, Gaëtan
+*nach 2000:* Gabin, Kylian, Mathéo, Mathis **(2)**, Mathias, Théo **(2)**, Élian, Émile **(1)**, Émilien, Raphaël, Timothée, Ulysse, Valère, Victorien, Basile, Cyprien, Augustin, Joséphin, Noël
+*zeitlos:* Amaury **(2)**, Ambroise **(1)**, Barthélemy **(1)**, Baudouin **(1)**, Blaise **(1)**, Élie, Etienne **(1)**, Eugène, Évrard **(1)**, Félix, François, Gautier **(1)**, Georges, Gérald, Gervais **(1)**, Grégoire, Hector **(1)**, Ignace **(1)**, Josselin **(1)**, Léandre, Martial, Maximilien, Renaud, Rémi, Rodolphe, Théodore, Théophile, Marcel **(1)**, Gilles **(2)**, Patrick **(1)**
+
+### Nordisch und friesisch
+*vor 1955:* Bertil **(1)**, Gunnar **(2)**, Arvid **(2)**, Alvar, Knud **(1)**
+*1955–1970:* Ulf **(1)**, Per **(2)**, Leif **(3)**, Erik, Ole **(2)**
+*1970–1985:* Torben **(1)**, Bjorn **(2)**, Eirik **(2)**, Ubbo **(1)**
+*1985–2000:* Mikkel **(1)**, Sindre **(1)**, Lasse **(1)**, Kjell **(2)**, Soren **(2)**, Hagen **(1)**, Till **(2)**, Tjark **(1)**, Tammo **(1)**, Jannis **(2)**
+*nach 2000:* Enno **(1)**, Fiete **(3)**, Hennes, Jonte **(3)**, Kalle **(2)**, Keno **(2)**, Lovis, Mauritz, Ilmar **(1)**, Rurik **(1)**
+*zeitlos:* Henrik **(3)**, Lars **(3)**, Ivar **(3)**
+
+### Keltisch und irisch
+*vor 1955:* Peadar **(1)**, Séamus **(1)**, Muiris **(1)**, Proinsias **(1)**, Turlough **(1)**, Laoghaire **(1)**
+*1955–1970:* Dónal **(1)**, Colm **(2)**, Cathal **(1)**, Éamonn **(1)**, Eamon **(1)**
+*1970–1985:* Ciarán **(2)**, Kieran **(1)**, Niall **(1)**, Brendan **(1)**, Breandán **(1)**, Conor **(2)**, Declan **(1)**, Fergal **(1)**, Fearghal **(1)**
+*1985–2000:* Cian **(2)**, Darragh **(2)**, Diarmuid, Oisín **(1)**, Cormac **(1)**, Tiernan, Shay **(1)**
+*nach 2000:* Caelan, Lorcan **(1)**, Odhrán **(1)**, Senan **(1)**, Daithí, Dáire, Fiachra, Rian, Riain, Setanta, Naoise, Fynn, Kian **(1)**
+*zeitlos:* Owyn, Bran, Mael, Torin **(3)**, Taran, Devin, Alpin **(1)**, Bedran **(1)**, Ceallach **(1)**, Domhnall **(1)**, Drystan **(1)**, Gráda, Haerviu, Maeron **(1)**, Merlin, Morcant **(1)**, Myrddin, Peredur **(1)**, Stean, Aidan, Airell, Arthur, Cedric, Colin **(1)**, Connor, Debile, Gael, Glen, Gwydion, Keylam, Owen, Pirmin, Ragnar, Ulik, Ultan **(1)**, Caoimhín, Donncha **(1)**, Enda, Fiach, Tomás **(1)**, Conall, Conán, Eanna **(1)**, Fionnán **(1)**, Flann, Lughaidh, Mánus, Aengus, Ardal, Barra, Bréanainn, Coilín, Colmán **(2)**, Dara, Seán **(1)**, Fionn **(2)**
+
+### Antik und mythologisch
+*nach 2000:* Cassian, Lucian, Silas, Timon, Elian
+*zeitlos:* Tristan, Severin, Nathan
+
+### Lateinisch und römisch
+*vor 1955:* Augustus, Antonius, Justinus, Valentinus
+*1955–1970:* Peter, Martin, Viktor, Victor
+*1970–1985:* Florian, Markus **(1)**, Marcus **(1)**, Marius
+*1985–2000:* Lukas **(1)**, Moritz **(1)**, Adrian, Julian **(1)**, Valentin, Felix **(2)**, Laurin, Florin
+*nach 2000:* Milo, Miles, Dante, Lucius, Titus, Cassius, Maximus, Amadeus, Ascan, Valerian, Vitus
+*zeitlos:* Nero, Remus, Silvester, Vito, Anatolius, Valerio, Caius, Claudius, Livius, Tiberius, Cäsar, Cato, Hermes, Gaius, Aulus, Sextus, Decimus, Quintus, Crispus, Rufio, Albinius, Paternus, Felicius, Veranius, Severian, Dominik **(2)**
+
+### Biblisch und hebräisch
+*vor 1955:* Abraham, Isaak, Jesaja, Hesekiel, Mose, Josua, Sebulon, Zacharias, Obadja
+*1955–1970:* Joachim, Matthias, Thaddäus
+*1970–1985:* Tobias **(3)**, Simeon, Benjamin, Jonathan
+*1985–2000:* Jonas **(1)**, Noah **(1)**, Levi, Ruben **(1)**, Nathanael
+*nach 2000:* Josias, Noam, Zion, Amir, Micah, Matheo, Isaiah, Salem, Boaz, Aziel, Elijah, Ezra, Malachi, Enoch, Jesse, Amiel
+*zeitlos:* Sachar, Ananias, Omri, Zimri, Adam, Abel, Absalom, Amos, Elisha, Esra, Ezechiel, Habakuk, Immanuel, Ismael, Jeremia, Joel, Joschua, Josef, Juda, Lazarus, Manasse, Melchior, Philemon, Saul, Seth, Uriel, Avi, Avner, Doron, Eitan, Itai, Nadav, Ori, Oren, Yair, Yoav, Yonatan, Ziv, Amitai, Chaim, Mendel, Schlomo, Yitzhak, Moshe, Menachem, Shimon, Asaf, Baruch, Dov, Efraim, Elad, Eliezer, Gilad, Guy, Hillel, Matan, Meir, Nachum, Natan, Nir, Ofer, Raz, Reuven, Shaul, Tomer, Uri, Yaakov, Yehuda, Yigal, Yosef, Zeev, Barnabas, Bartholomäus, Kornelius, Philippus, Silvanus, Stephanus, Timotheus, Zachäus, Gamaliel, Nikodemus, Hosea, Micha, Nehemia, Sacharja, Zefanja, Jakobus, Rafael **(1)**, Elias **(1)**, Ilan **(2)**, Yusuf **(1)**
+
+### Südeuropäisch und lateinamerikanisch
+*vor 1955:* Salvatore, Gennaro, Umberto, Ettore, Ottavio, Amedeo, Ramón, Enrique, Ernesto, Jesús, Giuseppe
+*1955–1970:* Antonio, Carlo, Franco, Giorgio, Luigi, Massimo, Paolo, Renato, Sandro, Guido, Mauro, Fausto, Carlos, Fernando, José, Juan, Manuel, Miguel, Francisco, Pedro, Jaime
+*1970–1985:* Marco **(1)**, Fabio, Stefano **(1)**, Davide, Andrea, Roberto, Alberto, Dario **(1)**, Enrico, Gianluca, Massimiliano, Raúl, Sergio, Javier, Jorge, Gonzalo **(1)**, Ignacio, Rodrigo, Óscar
+*1985–2000:* Alessandro, Lorenzo, Matteo **(1)**, Riccardo **(1)**, Michele, Simone, Federico, Daniele, Emanuele, Alejandro, Alvaro, Pablo, Diego, Unai, Aitor, Borja, Xabier, Andrés
+*nach 2000:* Edoardo, Leonardo, Mattia, Tommaso, Nino, Enzo, Leo, Elio, Gabriele, Giacomo, Jacopo, Niccolò, Samuele, Lapo, Thiago **(1)**, Matías **(1)**, Joaquín **(1)**, Benicio, Bautista, Lautaro, Valentino, Agustín, Santiago, Facundo, Emiliano
+*zeitlos:* Angelo, Cristiano, Filippo, Giovanni, Pietro, Raffaele, Ugo, Vittorio, Cesare, Corrado, Domenico, Ángel, Esteban, Guillermo, Héctor, Marcos, Nicolás, Salvador, Bernardo, Maximiliano, Cristóbal, Ezequiel, Fabricio, Leandro, Octavio, Ramiro, Gianmarco, Giancarlo, Gianpaolo, Gianpiero, Pierluigi, Pierpaolo, Piergiorgio, Gianmaria, Battista, Gonçalo **(1)**, Mateo **(2)**, Iker **(1)**
+
+### Türkisch, arabisch, persisch
+*1985–2000:* Ömer, Kaan **(1)**, Yasin **(1)**, Malik **(1)**, Ömer Asaf **(1)**
+*nach 2000:* Eymen, Miraç, Kabir, Nael, Shayan, Yasha, Yassin, Arian, Amar, Neven, Ali Asaf
+*zeitlos:* Mehmet Ali **(1)**, Tarik **(1)**, Yiğit **(1)**
+
+### Slawisch und osteuropäisch
+*vor 1955:* Wladimir
+*1970–1985:* Igor, Dimitrij, Michail, Piotr **(3)**
+*1985–2000:* Alexej
+*nach 2000:* Artjom, Jegor
+*zeitlos:* Jarek **(2)**, Nikolai **(1)**
+
+### Weltnamen (hawaiianisch, afrikanisch, asiatisch, portugiesisch und brasilianisch, bretonisch, kornisch, Māori)
+*vor 1955:* Hiroshi, Takeshi, Paulo
+*1955–1970:* Sipho, Rui, Nuno, Yann
+*1970–1985:* Rahul, Vikram, Minh **(1)**, Themba, Kojo, Erwan **(1)**, Yannick **(1)**, Gwenaël, Hemi **(1)**, Wiremu **(1)**
+*1985–2000:* Bao **(1)**, Duc **(1)**, Jiho, Ji-ho **(1)**, Takumi **(1)**, Jun, Wei, Tunde **(1)**, Emeka **(1)**, Chinedu, Diogo **(2)**, Gustavo, Corentin, Tanguy, Mateus
+*nach 2000:* Haruto **(2)**, Kaito, Ren, Riku, Minjun, Seojun, Aarav, Dev, Davi, Heitor, Guilherme, Vinícius, Caio, Martim, Afonso, Simão, Malo, Ewen, Gurvan, Nikau, Manaia, Kahu, Tane
+*zeitlos:* Baraka, Taro, Yuma, Kawika, Keoni, Kekoa, Makoa, Tendai, Jabari **(1)**, Juma, Jelani, Mamadou, Moussa, Kamau, Hao, Ming, Lei, João, Vasco, Henrique, Brieuc, Goulven, Tudual, Riwal, Jago, Kitto, Pasco, Piran, Jory, Petrok, Kenver, Mawgan, Tristram, Tama, Mikaere, Hoani, Rawiri, Tipene, Hohepa, Tamati, Kofi **(1)**, Kwame **(2)**, Ravi **(1)**, Kenji **(1)**, Rohan **(1)**, Arjun **(1)**, Thabo **(1)**, Tiago **(2)**, Rangi **(1)**, Femi **(2)**, Duarte **(1)**
+
+### Kurz und modern
+*1955–1970:* Uli, Jan, Ron
+*1970–1985:* Nils **(1)**, Jens
+*1985–2000:* Malte **(2)**, Matti **(1)**, Milan **(2)**, Noel **(1)**, Lenny **(1)**, Jarno **(1)**, Cedrik
+*nach 2000:* Cal, Dan, Fin, Gil, Hal, Ilo, Jay, Lex, Luk, Mo, Nat, Ned, Ove, Pit, Rex, Ted, Tade, Vic, Wim, Zac, Jonne, Brix, Carl, Dion, Emo, Ferris, Gio, Ilian, Daan **(1)**, Kaj, Len, Lias, Lino, Matz, Okke **(1)**, Raik, Rasmus **(2)**, Taavi, Tjorben **(1)**, Valo, Vin, Wolf, Yuri
+*zeitlos:* Jasper **(2)**, Bjarne **(1)**
+
+### Selten und ungewöhnlich
+*vor 1955:* Willi, Wilhelm, Fridolin, Ferdinand, Ulrich, Winston, Melvin, Milton
+*1970–1985:* Timo, Tom, Sam, Aron, Kilian, Frederik, Jakob **(1)**, Mats **(1)**
+*1985–2000:* Flynn **(1)**, Maxim, Jaden, Luis, Edvin, Ivo
+*nach 2000:* Alaric, Caspian, Dashiell, Fintan, Gideon, Orson, Percival, Rafferty, Sullivan, Viggo **(1)**, Asher, Bodhi, Cyrus, Finnegan, Galen, Hendrix, Lysander, Phineas, Thaddeus, Jonah, Elia, Mio, Moe, Romeo, Emilio, Marley, Orion, Bear, Aaro, Alban, Cosmo, Hauke **(1)**, Jaro, Leano, Lev, Luan, Miro, Nemo, Nevio, Oke, Peer, Rune, Tamo, Tino, Yaro, Yunes, Zayn, Zeno, Lio, Kalani, Akoni, Kaleo
+*zeitlos:* Balthazar, Hawthorne, Icarus, Jareth, Mordecai, Quillon, Thorne, Ulysses, Xerxes, Zephyr, Daxton, Indigo, Jovian, Kairos, Noble, Oberon, Quade, Valor, Winslow, Yarrow, Zebedee, Eduardo, Pino, Francesco, Jarik, Cailan, Lono, Makani, Ano, Dusk, Hawk
+
+### Historisch und mittelalterlich
+*zeitlos:* Adalbrecht, Ludger **(1)**, Ebrin, Hildulf, Hanno **(1)**, Everhard, Joris, Matthis, Philipp, Maelwyn, Gwrhyd **(1)**, Fergan **(1)**, Ruadhar, Ithel **(1)**, Ollumar, Seghenar, Talvan, Cattavo **(1)**, Dunvagor, Durnovax, Enniorig, Cormavic, Cunagus, Taranvic
+
+---
+
+## 3 · Vornamen unisex
+
+*Englisch und amerikanisch:* Maddox
+*Britisch (englisch):* Ashley, Leslie, Bobbie, Hollis, Marlowe, Ellery, Jody, Kerry, Hilary
+*Kanadisch:* Laurence, Jordan, Taylor, Dakota, Peyton, Reese, Emerson, Harley, Jessie
+*Schottisch:* Charlie, Acair, Alai, Baigh, Baxter, Greer, Lyel
+*Walisisch:* Evaine, Delvin, Leoline, Morgan, Seren, Wynne
+*Französisch:* Alix, Camille, Dominique, Claude, Maxime, Sacha, Andréa, Noé, Remy
+*Nordisch und friesisch:* Hero, Ean, Tomke
+*Keltisch und irisch:* Erin, Grá, Ailbe, Casey, Keegan, Morrigan
+*Biblisch und hebräisch:* Jaron, Kiran, Ariel, Tal, Shai, Gal, Amit, Shiran
+*Südeuropäisch und lateinamerikanisch:* Simone, Andrea, Cruz, Reyes
+*Türkisch, arabisch, persisch:* Nuri, Samu
+*Slawisch und osteuropäisch:* Juri
+*Weltnamen:* Koa, Keanu, Taye, Akira, Yuki **(1)**, Sora, Hikaru, Anh, Kiri, Tui
+*Kurz und modern:* Rica, Lima, Jil, Ada, Dia, Juria, Jola, Raja, Tana, Eli, Jona, Largo, Lobo, Niko, Sky, Sami, Toni, Mika, Alex, Jano, Bo, Rio, Eden, Lian, Sage, Neo, Jo, Kay, Sascha, Andy, Ely, Joa, Kiki, Pat, Sunny, Yu
+*Selten und ungewöhnlich:* Avery, Cypress, Dove, Echo, Finch, Gale, Jules, Lark, Pax, Rain, Urban, Xen, Yule, Zenith, Vale, Kim, Robin, Lou
+
+---
+
+## 4 · Nachnamen
+
+### Altdeutsch
+Hagedorn **(1)**, Ehrhardt **(1)**, Lindemann **(1)**, Wiegand **(3)**, Gebhardt **(3)**, Reinhardt **(1)**, Hildebrandt, Burkhardt **(1)**, Gerhardt, Leonhardt, Siegmund, Hartwig **(1)**, Wolfram, Eckert, Dietrich, Albrecht **(1)**, Seifert **(1)**, Rüdiger, Gottschalk, Adelmann, Bernhardt, Engelbrecht, Friedrich, Gerlach **(1)**, Giesbrecht, Gunther, Hartmann **(1)**, Hinz **(1)**, Kunz, Lambrecht **(1)**, Lienhard, Meinhardt, Notz, Ortwein, Reinhold, Rupprecht **(1)**, Siegfried, Volkmann **(2)**, Walther, Wendel, Wernher, Wilhelmi, Wolfhardt
+
+### Deutsch, kurz
+Roth, Lang **(1)**, Kern **(1)**, Frey, Haas **(1)**, Voss **(1)**, Graf, Brandt **(3)**, Kraft **(1)**, Funk, Lenz, Arndt **(1)**, Ernst, Busch, Stein, Vogt, Witt **(1)**, Kühn **(1)**, Pohl, Jahn, Thiel **(1)**, Beck **(1)**, Mohr, Rau, Sander **(1)**, Ebert, Wolff **(1)**, Seidel **(2)**, Raab, Ries, Lutz, Kurz, Merz, Bach, Böhm, Dorn, Eck, Falk **(1)**, Geis, Hein, Hesse **(1)**, Kamp **(1)**, Klee, Lux, Marx, Nolte, Popp, Rabe, Rehm, Sieg, Wahl, Zahn, Bartel **(1)**, Weber **(1)**, Krause **(1)**, Wagner **(1)**, Krüger **(1)**, Schulte **(1)**, Hoffmann **(1)**
+
+### Deutsch, selten
+Morgenstern **(2)**, Abendroth, Morgenroth **(1)**, Sonntag, Feiertag **(1)**, Ostertag, Pfingst, Winter **(1)**, Frühling, Herbst, Nachtigall, Sperling, Fink, Kranich, Habicht, Wunderlich, Fröhlich, Freudenberg, Lilienthal, Blumenthal, Silbermann, Goldschmidt, Edelmann, Himmel, Sternberg, Mondschein, Regenbogen, Wolkenhauer, Donner, Blitz, Hagel, Seefried, Waldvogel, Lichtenberg, Rosenstock, Rabenstein, Eichhorn, Dachs, Biber, Wachtel, Lerche, Specht, Zeisig, Taube, Storch
+
+### Englisch und amerikanisch
+Smith, Johnson, Brown, Miller, Davis, Taylor, Moore, Jackson, Martin, White, Harris, Thompson, Clark, Hall, Allen, King, Wright **(1)**, Green, Baker, Adams, Nelson, Carter, Mitchell **(1)**, Turner **(1)**, Parker, Collins, Morris, Rogers, Reed, Cook, Bell **(1)**, Bailey, Cooper, Richardson, Cox, Howard, Ward, Peterson, Gray **(1)**, Watson, Brooks **(1)**, Bennett **(1)**, Wood, Barnes, Coleman **(1)**, Perry, Long, Patterson, Butler, Simmons, Foster, Bryant, Russell, Griffin, Myers, Ford, Sullivan, Cole, West, Jordan, Fisher, Ellis, Harrison, Gibson **(1)**, Marshall, Wells, Hunt, Holmes **(1)**, Palmer **(1)**, Lane, Fletcher, Knight, Spencer, Hudson, Chapman, Dawson, Ellison **(1)**, Fowler **(1)**, Hawkins, Lawrence, Mason, Newman, Porter, Sharp, Webb, Wheeler
+
+### Britisch (englisch)
+Ashworth **(1)**, Barlow **(1)**, Blackwood **(1)**, Bradshaw **(1)**, Cartwright **(1)**, Clarke, Crowther **(2)**, Dixon **(1)**, Fairweather **(1)**, Fenwick **(1)**, Gardner **(1)**, Hargreaves **(2)**, Hartley **(2)**, Holloway **(1)**, Lister **(1)**, Lockwood **(2)**, Marsden **(1)**, Nightingale, Oakley **(1)**, Pickering **(1)**, Ramsden **(1)**, Rowntree **(1)**, Shackleton, Sutcliffe **(1)**, Thornton **(2)**, Whitaker **(1)**, Wilkinson, Woodward, Yardley, Ashby **(3)**, Atkinson **(1)**, Bancroft **(1)**, Barker **(1)**, Bentley **(1)**, Birch **(1)**, Booth **(1)**, Bramwell **(2)**, Brierley, Carlisle **(1)**, Chadwick, Coates **(2)**, Crabtree **(1)**, Dalton **(1)**, Dawes **(1)**, Denton **(1)**, Eastwood **(1)**, Emerson, Farley **(1)**, Fairfax **(4)**, Garside **(1)**, Goodwin, Greenwood **(1)**, Hadley **(1)**, Halliwell **(1)**, Hammond **(1)**, Haworth **(2)**, Heathcote **(1)**, Hepworth **(1)**, Holden **(1)**, Horsfall, Kirkby **(1)**, Langley **(1)**, Lowther **(2)**, Marlow **(1)**, Metcalfe **(1)**, Midgley **(3)**, Moorhouse **(1)**, Oldroyd **(3)**, Pendleton **(1)**, Pemberton **(1)**, Prescott **(1)**, Radcliffe **(1)**, Redfern **(1)**, Rushworth **(1)**, Sandford **(1)**, Sherwood **(1)**, Stanley **(1)**, Thwaite **(1)**, Townsend **(1)**, Wainwright **(1)**, Walmsley, Whitfield, Winterbottom **(1)**, Wolstenholme **(1)**, Worthington **(1)**, Harcourt **(1)**
+
+### Kanadisch (frankokanadisch, akadisch, neufundländisch)
+Tremblay **(1)**, Gagnon **(1)**, Côté **(1)**, Bouchard **(1)**, Bélanger, Pelletier **(2)**, Gagné **(1)**, Fortin, Boucher, Cloutier **(1)**, Lavoie **(1)**, Ouellet **(1)**, Lévesque, Bergeron **(1)**, Leblanc, Paquette, Simard **(1)**, Beaulieu **(1)**, Dubé, Lapointe **(2)**, Poulin, Gosselin **(1)**, Lemieux **(1)**, Champagne, Desjardins **(1)**, Charbonneau **(1)**, Vachon **(1)**, Turcotte, Larouche, Gingras **(1)**, Rioux **(1)**, Thériault **(2)**, Hébert, Arsenault **(2)**, Cormier **(2)**, Landry **(1)**, Robichaud **(1)**, Doucet **(1)**, Babineau, Comeau, Savoie, Gallant **(1)**, Boudreau **(1)**, Thibodeau **(1)**, Thibault, Paradis **(2)**, Langlois, Gravel, Dion, Giroux, Leduc **(1)**, Trudel, Goulet, Giguère **(1)**, Archambault, Parent, Houde, Desmarais, Lafrance **(1)**, Laberge, Bourque, Tétreault, Patenaude, Laflamme, Beauchamp, Lachance, Bérubé, Proulx, Gendron **(2)**, Lessard **(1)**, Deschênes, Plante, Pittman **(1)**, Hiscock **(1)**, Penney **(1)**, Pardy **(1)**, Snook **(1)**, Squires **(1)**, Parsons **(1)**, Dawe **(1)**, Hynes **(2)**, Noseworthy **(1)**, Rideout **(1)**, Tizzard **(1)**, Coombs **(1)**, Mercer **(1)**
+
+### Schottisch
+MacDonald **(1)**, Stewart **(1)**, Robertson **(1)**, Fraser **(1)**, MacLeod **(3)**, Murray, Mackenzie **(2)**, Grant **(1)**, Ross **(2)**, Cameron **(3)**, Henderson **(1)**, Morrison **(2)**, Reid **(1)**, Thomson **(1)**, Paterson **(2)**, Duncan, Ferguson **(1)**, Crawford **(2)**, Sinclair **(3)**, Buchanan **(1)**, Munro **(2)**, Douglas **(2)**, Gordon, Hamilton **(2)**, Kerr **(1)**, Lindsay **(1)**, MacKay **(1)**, MacLean **(1)**, MacGregor **(1)**, MacIntyre, MacPherson **(1)**, Drummond **(3)**, Gunn **(3)**, Graham, Kincaid **(2)**, Lamont **(1)**, Lennox, Maxwell **(1)**, Ogilvy **(1)**, Rennie **(2)**, Sutherland **(3)**, Wallace, Urquhart **(2)**, Baird **(2)**, Boyd, Cunningham **(1)**, Dunbar **(2)**, Forbes **(2)**, Galbraith **(3)**, Hay, Innes **(1)**, Johnstone, Keith, Leslie, Logan, Campbell **(1)**, Anderson, Scott, McAllister, McArthur **(1)**, McBride, McCulloch, McDougall, McEwan, McFarlane, McGill, McInnes, McKinnon **(2)**, McLaren **(2)**, McMillan, McNab **(1)**, McNeil, McQueen **(1)**, Menzies **(2)**, Moffat **(2)**, Napier **(2)**, Rankin **(3)**, Shaw **(1)**, Skene, Strachan **(2)**, Tait, Weir **(2)**, Wilson, Young
+
+### Walisisch
+Jones, Williams, Davies **(1)**, Evans, Thomas, Roberts, Lewis, Hughes **(3)**, Morgan **(1)**, Griffiths **(1)**, Owen **(1)**, Jenkins **(2)**, Lloyd **(1)**, Price **(1)**, Powell, Rees **(2)**, Pritchard **(1)**, Bowen **(2)**, Howell, Llewellyn **(1)**, Parry **(1)**, Pugh **(3)**, Vaughan **(1)**, Watkins, Probert, Prosser **(2)**, Gwynne **(2)**, Meredith, Rhys, Bevan **(3)**, Cadwalader, Gethin, Maddox, Edwards, Phillips, Harries, Jarvis, Gittins, Gough, Gwilliam, Hopkins, Humphreys, James, John, Lougher, Mostyn **(1)**, Nicholas, Penry **(2)**, Powys, Preece, Prydderch, Pryce **(2)**, Rowlands **(2)**, Tudor, Upjohn, Walters, Wynn
+
+### Französisch
+Allard **(1)**, André, Arnaud, Aubert **(1)**, Aubry **(1)**, Avril **(1)**, Barbier **(2)**, Baron, Barre, Benoît, Berger, Bernard, Bertrand **(1)**, Besson, Blanc, Blanchard **(1)**, Bonnel, Bonnet **(1)**, Borell, Bouquet, Bourgeois, Bouvier **(2)**, Boyer, Breton, Brion **(1)**, Brun **(1)**, Brunel, Brunet, Caron, Carpentier, Carré, Charles, Charpentier, Chauvin, Chevalier, Clément, Colin, Collet **(1)**, Collignon, Cordier, Cornet, Cousin, David, Delmas **(2)**, Denis, Deschamps, Dufour **(1)**, Dumas, Dumont **(1)**, Dupont, Dupuis **(3)**, Dupuy, Durand, Duval, Fabre, Faure **(3)**, Fleury, Fontaine **(2)**, Fournier **(2)**, François, Gaillard **(1)**, Garnier **(3)**, Gauthier **(1)**, Gautier, Gérard, Girard, Giraud, Guérin **(1)**, Guillaume, Guillot, Guyot, Henry, Hubert, Huet, Jacquet, Joly, Julien, Lacroix **(2)**, Lainé, Lambert **(2)**, Laroche **(1)**, Laurent, Lebrun **(1)**, Leclerc **(2)**, Legrand, Lemaire **(1)**, Lemoine **(1)**, Leroux **(1)**, Leroy, Louis, Lucas, Maillard, Marchal, Marchand **(3)**, Marechal, Marty, Masson **(2)**, Mathieu, Ménard, Mercier **(2)**, Meunier, Michel, Moreau **(2)**, Morel **(2)**, Morin **(1)**, Moulin, Nicolas, Noël, Olivier, Perrin **(1)**, Perrot, Petit, Philippe, Picard, Pierre, Poirier, Pons, Prévost, Rémy, Renard, Renaud, Renault, Rey, Richard, Rivière, Robert, Robin, Roche **(2)**, Roger, Rolland, Rousseau **(2)**, Roussel **(3)**, Roux, Roy, Royer, Texier, Vallée, Vidal **(2)**, Vincent
+
+### Flämisch und nordfranzösisch
+Claes **(1)**, De Backer, De Bruyne, De Smet, Declercq, Delattre **(1)**, Desmet, Dubois **(2)**, Goossens, Hermans, Jacobs, Janssens, Lecomte, Lefebvre **(1)**, Lemmens, Maes, Martens **(2)**, Mertens, Michiels, Peeters, Van Damme, Van de Velde, Vandenberghe, Vasseur **(2)**, Verbeke, Verhaegen, Vermeulen **(1)**, Willems, Wouters **(1)**, Bakker **(1)**, Visser **(1)**
+
+### Nordisch und friesisch
+Jensen **(2)**, Hansen **(1)**, Petersen **(2)**, Andersen **(1)**, Nielsen, Christiansen, Thomsen **(1)**, Ketelsen **(2)**, Janssen, Hinrichs **(3)**, Behrens **(2)**, Lorenzen **(2)**, Carstens **(3)**, Ohlsen **(1)**, Paulsen **(2)**, Lund **(3)**, Lindqvist **(1)**, Berg **(3)**, Holm **(3)**, Dahl **(3)**, Strand **(2)**, Nyström **(3)**, Larsen **(1)**, Olsen **(1)**, Johansson, Karlsson **(1)**, Nilsson **(1)**, Eriksson **(3)**, Lindberg **(1)**, Sandberg **(2)**, Ahlers **(3)**, Brodersen **(3)**, Detlefsen **(3)**, Ehlers **(1)**, Feddersen **(2)**, Ingwersen **(2)**, Jacobsen **(1)**, Martensen **(1)**, Nissen **(2)**, Ohrt **(2)**, Rickmers **(2)**, Sönnichsen **(2)**, Tadsen **(1)**, Wiese **(3)**, Boysen **(2)**, Hinrichsen **(1)**, Iversen **(3)**, Momsen **(2)**, Nommensen **(2)**, Kristiansen **(1)**, Kjeldsen **(2)**, Hjorth **(1)**, Kjær **(1)**, Sørensen **(1)**, Bakken **(1)**, Lindholm **(1)**, Holst **(1)**, Solberg **(1)**, Lindgren **(1)**, Ek **(4)**, Laine **(1)**
+
+### Irisch
+Murphy **(1)**, Kelly **(1)**, O'Brien **(1)**, Byrne **(1)**, Ryan, O'Sullivan **(3)**, Walsh **(1)**, McCarthy, Doyle **(2)**, Gallagher **(3)**, Kennedy **(1)**, Lynch **(1)**, Quinn **(1)**, Brennan **(3)**, Fitzgerald, Donnelly, Flanagan, Kavanagh **(3)**, Keane **(2)**, Nolan **(2)**, Duffy **(1)**, Farrell **(1)**, O'Connor, Moran **(1)**, Reilly, Brady **(1)**, Daly **(3)**, Kearney **(3)**, Maguire, Callaghan, Carroll, Connolly, Cullen **(1)**, Dunne **(1)**, Egan, Fitzpatrick, Hayes **(1)**, Hogan **(2)**, Kenny **(1)**, Lyons **(2)**, Madden, McGrath, McNamara, Mulligan, Noonan **(1)**, O'Donnell, O'Neill, O'Reilly, Power, Regan, Sheehan **(1)**, Sweeney **(2)**, Tierney **(2)**, Whelan
+
+### Griechisch
+Papadopoulos, Georgiou, Nikolaidis, Dimitriou, Konstantinou, Alexiou, Karagiannis, Vlachos, Christodoulou, Papageorgiou, Antoniou, Stavrou, Makris, Pappas, Oikonomou, Angelopoulos, Athanasiou, Chatzis, Galanis, Ioannou, Kanellopoulos, Kostopoulos, Lambrou, Michailidis, Nikolaou, Panagiotou, Petridis, Stathopoulos, Theodorou, Vasileiou **(1)**, Xenakis, Zervas
+
+### Jüdisch und biblisch
+Cohen **(2)**, Levi, Levy, Rosenberg, Goldberg, Friedman, Katz **(1)**, Weiss, Rosenthal, Blum, Kaplan, Mandel, Adler, Feldmann, Hirsch, Löwenstein, Abramowitz, Ascher, Bloch, Cohn, Ephraim, Frank, Gold, Grünbaum, Jacobsohn, Kahn, Landau, Lewin, Mendel, Oppenheim, Salomon, Schapiro, Seligmann, Stern **(1)**, Wertheim, Zuckermann, Benjamin, Abraham, Israel, Samuel, Jakobi, Matthies, Johannsen **(1)**, Simon, Thomä
+
+### Spanisch und italienisch
+García, Fernández, Martínez, López, Rodríguez, González, Sánchez, Pérez, Gómez, Díaz, Ruiz, Hernández, Jiménez, Moreno, Álvarez, Romero **(1)**, Navarro **(1)**, Torres, Domínguez **(1)**, Vázquez, Ramos, Gil, Serrano, Blanco, Molina, Morales **(1)**, Ortega **(1)**, Delgado, Castro, Ortiz, Rubio, Marín, Sanz, Núñez, Iglesias, Medina, Garrido, Cortés, Castillo, Santos, Lozano, Guerrero, Cano, Prieto, Méndez, Cruz, Herrera **(2)**, Peña **(1)**, Flores, Vargas, Costa **(1)**, Bianchi **(1)**, Conti **(1)**, De Luca, Mancini **(1)**, Giordano, Rizzo, Lombardi, Moretti **(1)**, Barbieri, Santoro, Mariani, Rinaldi **(1)**, Ferrara, Galli, Martini, Leone, Longo, Gentile, Martinelli, Vitale, Serra, Coppola, De Santis, D'Angelo, Marchetti, Parisi, Villa, Ferraro **(1)**, Fabbri, Marini, Grasso, Valentini, Messina, Gatti, Pellegrini, Palumbo, Farina, Monti, Cattaneo, Morelli, Amato, Silvestri, Mazza, Testa, Carbone, Benedetti **(1)**, Barone, Caputo, Montanari, Palmieri, Bernardi, Fiore **(1)**, Bellini, Basile, Donati, Sartori, Neri, Ruggiero, Sorrentino, Orlando, Rossi **(2)**, Ferrari, Esposito, Romano, Colombo, Ricci **(1)**, Greco, Russo **(1)**
+
+### Türkisch, arabisch, persisch
+Yılmaz **(1)**, Kaya **(1)**, Demir **(1)**, Şahin, Çelik, Yıldız **(1)**, Yıldırım, Öztürk, Aydın **(1)**, Özdemir, Arslan, Doğan **(1)**, Kılıç **(1)**, Aslan, Çetin, Kara, Koç, Kurt, Özkan, Şimşek, Polat, Korkmaz **(1)**, Karaca, Tekin, Ünal, Güneş, Bulut, Akın, Uçar, Aktaş, Taş, Keskin **(1)**, Avcı, Turan, Güler, Acar, Aksoy **(1)**, Haddad **(2)**, Khalil, Hussein, Ibrahim, Saleh **(1)**, Mansour, Al-Ali, Al-Khatib, Hamoud, Darwish, Nasser **(1)**, Hassan, Abbas, Youssef, Mahmoud, Khoury, Saad, Rahman **(1)**, Aziz, Farouk, Sabbagh, Najjar, Jaber, Karam, Ahmadi **(1)**, Mohammadi, Hosseini, Rahimi **(1)**, Karimi, Rezaei, Moradi, Jafari, Sadeghi, Ebrahimi, Rostami, Tehrani, Shirazi, Esfahani, Farahani, Kazemi, Azizi, Bahrami, Ghorbani, Nazari
+
+### Slawisch und osteuropäisch
+Nowak **(2)**, Kowalski **(1)**, Wiśniewski **(1)**, Wójcik **(1)**, Kowalczyk **(2)**, Kamiński, Lewandowski, Zieliński, Szymański, Woźniak **(1)**, Dąbrowski, Kozłowski, Jankowski, Mazur **(1)**, Kwiatkowski, Krawczyk, Piotrowski, Grabowski, Pawłowski, Michalski, Iwanow, Smirnow, Kusnezow, Popow, Wassiljew, Petrow, Sokolow, Michailow, Nowikow, Fjodorow, Morosow, Wolkow, Alexejew, Lebedew, Semjonow, Jegorow, Pawlow, Koslow, Stepanow, Nikolajew, Orlow **(1)**, Andrejew, Makarow, Novák, Svoboda, Novotný, Dvořák, Černý, Procházka, Kučera, Veselý, Horák, Němec, Horvat **(1)**, Kovačević, Babić, Marić, Jurić **(1)**, Petrović **(2)**, Jovanović, Nikolić, Marković, Đorđević, Stojanović, Ilić, Pavlović, Kovalenko, Bondarenko, Tkachenko, Shevchenko, Kravchenko, Melnyk, Boyko, Oliynyk, Lysenko
+
+### Weltnamen (hawaiianisch, afrikanisch, asiatisch, portugiesisch und brasilianisch, bretonisch, kornisch, Māori)
+Kealoha, Akana, Kahale **(1)**, Kamaka, Okafor **(3)**, Okonkwo, Adeyemi **(2)**, Mensah **(3)**, Asante **(1)**, Boateng, Diallo **(1)**, Traoré **(1)**, Ndiaye, Diop, Mwangi **(2)**, Otieno, Dlamini **(1)**, Nkosi, Tanaka **(2)**, Suzuki **(1)**, Sato **(2)**, Takahashi, Watanabe **(1)**, Yamamoto, Nakamura **(1)**, Kobayashi, Wang, Li, Zhang **(1)**, Liu, Chen, Yang, Huang, Zhao, Kim, Lee, Park **(1)**, Choi, Sharma **(1)**, Patel, Gupta **(1)**, Singh, Kumar, Nair **(2)**, Nguyen **(1)**, Tran **(1)**, Le, Pham **(1)**, Silva, Ferreira **(2)**, Pereira, Oliveira **(1)**, Rodrigues, Martins, Sousa, Fernandes, Gonçalves, Gomes **(1)**, Lopes, Marques, Alves, Almeida, Ribeiro **(1)**, Pinto **(1)**, Carvalho, Teixeira, Moreira, Correia, Mendes, Nunes, Soares, Vieira, Monteiro **(1)**, Cardoso **(1)**, Rocha **(2)**, Barbosa, Araújo, Lima **(1)**, Tavares **(1)**, Le Goff, Le Gall **(1)**, Le Bihan **(1)**, Le Floch **(2)**, Le Guen, Le Bris, Le Corre, Le Meur, Le Roux, Quéméner, Riou, Kerbrat, Guivarc'h, Kerjean, Pascoe, Penrose **(1)**, Trelawny, Tremayne, Nancarrow, Polglase **(1)**, Rowe **(2)**, Trevithick, Pengelly, Trewin, Tregear **(1)**, Bolitho, Ngata **(2)**, Parata **(1)**, Tamihana **(1)**, Rewi, Paki **(1)**, Wihongi, Mahuta, Tipene, Te Kani
+
+### Lateinisch
+Agricola, Faber **(2)**, Fabricius, Mercator, Sartorius **(1)**, Textor, Molitor, Pistorius, Praetorius, Avenarius, Piscator, Venator, Sutor, Vietor, Cellarius, Crusius, Curtius, Pastorius, Camerarius, Scultetus, Major, Corvinus, Cornelius, Antonius, Paulus, Jacobi, Petri, Pauli, Andreae, Henrici, Bartholomäi, Lucius, Mauritius, Neander, Gregorius, Laurentius, Nicolai, Severin, Valentin
+
+---
+
+## 5 · Doppelvornamen
+
+### Weiblich
+
+**Deutsch, eher jung:** Anna-Lena **(1)**, Anne-Kathrin, Ann-Kathrin, Anna-Katharina, Anna-Sophie, Anna-Lisa, Hanna-Lena, Lea-Sophie, Laura-Sophie, Lisa-Marie, Marie-Christin, Marie-Sophie, Sarah-Lena, Lena-Marie, Mia-Sophie, Emma-Luise, Ida-Marie, Lotta-Marie, Greta-Marie, Ella-Marie, Annalena, Anna Luise, Annekatrin, Anna Lena, Lisa Marie, Anne-Sophie, Marie Sophie, Anna Sophie
+
+**Deutsch, eher älter:** Anna-Maria, Eva-Maria, Marie-Luise, Rose-Marie, Anna Maria, Eva Maria, Marie Luise, Anna Katharina, Maria Theresia, Marieluise, Annelies, Annemarie, Annegret, Hannelore, Heidemarie, Rosemarie, Maria Anna, Maria Elisabeth, Anna Margaretha, Eva Katharina, Johanna Christina, Anne-Marie, Marie-Therese, Annemie, Annelore, Marie-Christine, Maria Luise
+
+**Französisch:** Marie-Louise, Marie-Thérèse, Marie-Claire **(1)**, Marie-France, Anne-Laure, Marie-Pierre, Marie-Hélène, Marie-Laure, Anne-Claire, Marie-Charlotte, Marie-Lou
+
+**Englisch und amerikanisch:** Mary-Jane, Mary-Ann, Mary-Kate, Lily-Rose, Ella-Rose, Lily-Mae, Rosie-Mae, Anna-Belle, Lucy-Ann, Sarah-Jane, Emily-Rose, Isla-Rose
+
+**Nordisch:** Anna-Karin, Ann-Marie, Eva-Lena, Karin-Elisabeth, Lise-Lotte, Maj-Britt, Ann-Christin, Inger-Marie, Britt-Marie, Anne-Grete, Kari-Anne, Liv-Marit
+
+**Italienisch, spanisch, portugiesisch:** Maria Luisa, Maria Teresa, Maria Cristina, Maria Chiara, Anna Lisa, Maria Giovanna, Maria Pia, Rosa Maria, María José, María Luisa, María Teresa, María Elena, María Fernanda, María Paula, María Camila, Ana María, Ana Belén, Ana Sofía, Ana Lucía, Luz María, Rosa María, María Jesús, María Isabel, Ana Rita, Ana Luísa, Ana Clara, Ana Beatriz, Maria Eduarda, Maria Clara, Maria Luíza, Maria Fernanda, Maria Rosa, Maria Grazia, Maria Giuseppina, Anna Rita
+
+**Türkisch:** Ayşe Nur, Elif Su, Zeynep Nur, Fatma Zehra, Hatice Nur
+
+**Polnisch:** Maria Magdalena, Anna Katarzyna, Joanna Maria
+
+**Arabisch:** Fatima Zahra, Nour Al-Huda, Aya Nour
+
+**Rumänisch:** Ana Maria, Maria Elena, Ioana Maria, Andreea Maria
+
+**Kroatisch:** Ana Marija, Marija Ana, Ivana Marija
+
+**Britisch:** Ruby-Mae, Poppy-Mae, Daisy-Mae, Ellie-Mae, Lacey-Mae, Millie-Rose, Evie-Rose, Amelia-Rose, Ivy-Rose, Freya-Rose
+
+**Kanadisch (Québec):** Marie-Ève, Marie-Pier, Marie-Soleil, Marie-Josée, Marie-Andrée, Marie-Claude, Marie-Michèle, Marie-Noëlle, Marie-Jeanne, Marie-Ange, Marie-Kim, Marie-Philippe, Sarah-Maude, Laurie-Anne, Ann-Julie
+
+### Männlich
+
+**Deutsch, eher älter:** Hans-Peter, Hans-Jürgen, Hans-Dieter, Hans-Joachim, Hans-Georg, Hans-Werner, Hans-Christian, Karl-Heinz, Klaus-Dieter, Klaus-Peter, Wolf-Dieter, Rolf-Dieter, Heinz-Werner, Franz-Josef, Karl-Josef, Jens-Uwe, Peter-Michael, Karl-Friedrich, Friedrich Wilhelm, Johann Peter, Johann Georg, Karl Ludwig, Franz Xaver, Karlheinz, Hanspeter, Hansjörg, Johann Jakob, Johann Michael, Karl Friedrich, Karl August, Georg Friedrich, Karl-August, Karl-Ernst, Karl-Otto, Hans Georg, Karl Heinz, Franz Josef, Friedrich Karl, Hansgeorg, Hans Peter, Hans Jürgen, Klaus Dieter, Hansjürgen, Hans-Martin, Klaus Peter, Karl-Philipp, Hans Christian
+
+**Deutsch, eher jung:** Jan-Hendrik, Jan-Philipp, Jan-Erik, Jan-Niklas, Jan-Luca, Jan-Ole, Tim-Oliver, Tom-Luca, Max-Luca, Marc-André, Marc-Oliver, Jan Hendrik, Jan Philipp, Marc Oliver, Tim-Luca, Jan Luca, Jan Niklas, Tim Luca
+
+**Französisch:** Jean-Baptiste, Jean-Jacques, Pierre-Louis, Jean-Paul, Jean-Pierre, Jean-Claude, Jean-Marie, Pierre-Yves, Jean-Luc, Jean-Marc, Jean-Michel, Marc-Antoine, Jean-François, Jean-Christophe, Jean-Philippe, Pierre-Antoine, Jean-Sébastien, Jean-Loup
+
+**Englisch und amerikanisch:** John-Paul, Billy-Joe, Jamie-Lee, Tommy-Lee, Bobby-Joe, Lee-Roy, Ricky-Lee, Jay-Jay
+
+**Nordisch:** Lars-Erik, Per-Olof, Karl-Johan, Nils-Olof, Sven-Erik, Bengt-Göran, Per-Arne, Jens-Peter, Ole-Christian, Lars-Ove
+
+**Italienisch, spanisch, portugiesisch:** Gian Piero, Pier Paolo, Pier Giorgio, Gian Maria, Carlo Alberto, Luca Maria, José Luis, Juan Carlos, Juan Pablo, Miguel Ángel, José Antonio, Juan Manuel, Luis Miguel, José Manuel, Juan José, Francisco Javier, José María, Juan Antonio, Luis Fernando, Carlos Alberto, Jorge Luis, João Pedro, João Paulo, João Miguel, José Carlos, Luiz Henrique, Pedro Henrique, Carlos Eduardo, Paulo Roberto, Gian Luca, Gian Marco, Gian Carlo, Pier Luigi, Giovanni Battista, Gian Paolo
+
+**Türkisch:** Ahmet Can, Ali Rıza, Mustafa Kemal, Emre Can, Ali Can
+
+**Polnisch:** Jan Paweł, Marek Jan, Piotr Jan, Paweł Jan
+
+**Arabisch:** Mohammad Ali, Abdul Rahman, Abdel-Karim
+
+**Rumänisch:** Ion Daniel, Mihai Andrei, Andrei Mihai, Marius Ion
+
+**Kroatisch:** Ivan Josip, Josip Ivan, Ante Josip
+
+**Britisch:** Alfie-James, Freddie-James, Harley-James, Charlie-Ray, Billy-Ray, Teddy-Ray, Archie-Lee, Ronnie-Lee
+
+**Kanadisch (Québec):** Jean-Guy, Jean-Nicolas, Jean-Simon, Jean-Félix, Jean-Benoît, Jean-Daniel, Jean-Denis, Jean-Yves, Jean-Gabriel, Pier-Luc, Pier-Olivier, Pierre-Luc, Pierre-Olivier, Louis-Philippe, Louis-Charles, Louis-Félix, Charles-Antoine, Charles-Étienne, Félix-Antoine, Marc-Olivier
+
+---
+
+## 6 · Doppelnachnamen und Namenszusätze
+
+**Spanisch und portugiesisch:** García López, Fernández Ruiz, Martínez Sánchez, López Pérez, Rodríguez Gómez, González Díaz, Sánchez Moreno, Pérez Jiménez, Gómez Álvarez, Díaz Romero, Ruiz Navarro, Hernández Torres, Jiménez Domínguez, Moreno Vázquez, Álvarez Ramos, Romero Gil, Navarro Serrano, Torres Blanco, Domínguez Molina, Vázquez Morales, Ramos Ortega, Gil Delgado, Serrano Castro, Blanco Ortiz, Molina Rubio, Morales Marín, Ortega Sanz, Delgado Núñez, Castro Iglesias, Ortiz Medina, Herrera Flores, Vargas Peña, Cruz Méndez, Flores Herrera, Castillo Vargas, Silva Santos, Ferreira Costa, Ferreira-Costa **(1)**, Pereira Oliveira, Oliveira Almeida, Costa Carvalho, Almeida Gomes, Carvalho Lopes, Gomes Marques, Lopes Ribeiro, Marques Rodrigues, Ribeiro Sousa, Rodrigues Teixeira, Sousa Monteiro, Teixeira Moreira, Monteiro Cardoso, Moreira Pinto, Cardoso Silva, Pinto Ferreira **(1)**
+
+**Deutsch, mit Bindestrich:** Müller-Seibert, Becker-Orth, Schmitt-Kaiser, Jung-Horn, Wagner-Laux, Hoffmann-Sauer, Schäfer-Nick, Koch-Auler, Fischer-Karbach, Roth-Simonis, Schumacher-Lauer, Keller-Wilbert, Bauer-Castor, Frank-Leyendecker, Ackermann-Thielmann, Seufert-Nauheimer, Meyer-Schulz, Richter-Krause, Fuchs-Lehmann, Köhler-Winkler, Peters-Sommer, Vogel-Engel, Hahn-Lorenz, Huber-Gruber, Scholz-Möller, König-Walter, Schneider-Weber, Klein-Hartmann, Schulze-Neumann, Krüger-Wolf, Braun-Zimmermann, Lange-Schmitz, Weiß-Krämer, Berger-Lindner, Brandt-Engel, Hoffmann-Busch **(1)**, Kaiser-Weidner, Schwarz-Bender, Lenz-Albrecht, Baumann-Ernst, Hartwig-Sommer **(1)**, Paulsen-Wiese **(1)**
+
+**Deutsch, ohne Bindestrich:** Koch Schwarz, Fischer Wilbert, Wagner Schlarb, Roth Nick, Jung Bockius, Keller Stumm, Schäfer Orth, Bauer Laux, Meyer Lehmann, Richter Sommer, Hahn Engel, Scholz Krüger, König Herrmann, Becker Hahn, Weber Lang, Schmidt Vogt
+
+**Französisch und deutsch:** Cornet-Müller, Brion-Schneider, Allard-Becker, Bouquet-Koch, Collignon-Wagner, Dumont-Roth, Arnaud-Jung, Brunel-Keller, Baron-Frank, Borell-Bauer, André-Hoffmann, Chevalier-Brandt **(1)**, Lefèvre-Roth **(1)**, Cornet Roth, Baron Fuchs, Allard Krause, Brunel **(2)** Vogel, Dumont Peters
+
+**Gemischter Herkunft und deutsch:** Yılmaz-Becker, Kaya-Schneider, Demir-Wagner, Şahin-Koch, Çelik-Jung, Kowalski-Weber, Nowak-Fischer, Wójcik-Schäfer, Rossi-Keller, Russo-Hoffmann, Ferrari-Roth, Popescu-Bauer, Al-Ali-Schmitt, Haddad-Müller, Khalil-Becker **(1)**, Novak-Frank, Kowalczyk-Schmitt **(1)**, Okonkwo-Lang **(1)**, Yılmaz Keller, Nowak Koch, Rossi Schäfer, Popa Wagner, Kaya Huber, Demir Jung, Haddad Bauer
+
+**Gemischter Herkunft untereinander:** Yıldırım-Kowalski, Aslan-Rossi, Popa-Demir, Kaya-Nowak, Haddad-Yılmaz
+
+**Norddeutsch und skandinavisch:** Hansen-Feddersen **(1)**, Petersen-Jensen, Andersen-Nielsen, Christiansen-Thomsen, Larsen-Olsen, Johansson-Berg **(1)**, Lindqvist-Holm, Ketelsen-Lorenzen
+
+**Britisch, mit Bindestrich:** Ashworth-Clarke **(1)**, Fairfax-Lowther, Pemberton-Hale, Fenwick-Holt, Whitaker-Jones, Harcourt-Bell, Langley-Moore, Thornton-Price, Lockwood-Hughes, Radcliffe-Webb, Hargreaves-Wood, Cartwright-Ellis, Turner-Baines **(1)**
+
+**Kanadisch, mit Bindestrich:** Tremblay-Gagnon, Côté-Bouchard, Lavoie-Fortin, Pelletier-Roy, Bélanger-Lévesque, Gagné-Ouellet, Simard-Boucher, Lapointe-Dubé, Cloutier-Poulin, Bergeron-Gosselin, Gauthier-Morin, Leblanc-Cormier, Landry-Robichaud
+
+**Mit Namenszusatz:** von der Heide, von der Au, vom Stein, zur Mühlen, zum Felde, zur Linden, van den Berg, van der Meer, van der Laan, ten Brink, ter Haar, de Groot **(1)**
+
+**Mit Namenszusatz, kanadisch:** St-Pierre, St-Onge, St-Laurent, St-Amand, St-Germain, St-Hilaire, Ste-Marie, de Grandpré
+
+---
+
+## 7 · Historische Namen *(Entwurf)*
+
+**Für Personen der Geschichte**, nicht für Lebende. Die Namen folgen den belegten Namen und Namensbildungen ihrer Zeit und Sprache; die sieben Grundsätze gelten auch hier, die Jahrgangsgruppen nicht. Statt Nachnamen tragen die frühen Epochen Vatersnamen oder Beinamen. Gegliedert nach Epoche, darin nach Geschlecht.
+
+### Kelten (Eisenzeit bis Spätmittelalter)
+
+**Bildung:** zusammengesetzte Namen aus belegten gallischen Gliedern, etwa *-rix* (König), *-maros* (groß), *dumno-* (Welt), *vindo-* (weiß, hell), *cintu-* (erst), *-gnatos / -gnata* (geboren), *sego-* (Sieg), *epo-* (Pferd), *ande-* (sehr), *-genos / -genia* (Spross). Männliche Namen enden auf *-os* oder *-rix*, weibliche auf *-a*.
+
+*weiblich:* Ategnata **(1)**, Banna **(1)**, Blandovika **(1)**, Cintugnata, Dagovassa, Catugnata, Eponina, Litumara **(1)**, Matugena **(1)**, Onomaris, Dumnogenia, Segomara **(1)**, Senovira **(1)**, Segolitana, Toutissa **(1)**, Vindogenia, Vindovera, Andegnata, Biraca, Cammia **(1)**, Divixta, Ebureta, Iantumara **(1)**, Mallisa **(1)**, Nertomara, Ollagena, Rigana **(1)**, Smertula **(1)**, Suadugena, Uxela **(1)**
+*männlich:* Andecamulos **(1)**, Ateporix **(1)**, Bellovesos **(1)**, Camulogenos **(1)**, Cassicos **(1)**, Cintugnatos **(1)**, Commios **(1)**, Diviciacos **(1)**, Dubnotalos **(1)**, Gobannitios **(1)**, Dumnorix **(1)**, Eporedorix **(1)**, Esunertos **(1)**, Litaviccos **(1)**, Lucterios **(1)**, Moritasgos **(1)**, Segovesos **(1)**, Senoviros **(1)**, Tasgetios **(1)**, Togirix **(1)**, Vepotalos **(1)**, Vindoros **(1)**, Viridomaros **(1)**, Ambigatos **(1)**, Atepomaros **(1)**, Cingetorix **(1)**, Dagodubnos **(1)**, Iantumaros **(1)**, Nertomaros **(1)**, Ollovicos **(1)**, Toutorix **(1)**
+
+### Nordmänner (Frühmittelalter)
+
+**Bildung:** altnordische Namen; dazu der Vatersname (*Hrafn Ketilsson*, *Sigríð Ulfsdóttir*) oder ein Beiname (*der Rabe*, *der Harte*, *Breitschulter*).
+
+*weiblich:* Ása, Áslaug, Álfhild, Bergljót, Dagný, Gunnhild **(1)**, Guðrún, Gyða, Hallgerð, Helga, Herdís, Hildr, Ingigerð, Ingunn, Ragnhild, Sigríð **(1)**, Signý, Solveig, Steinunn, Svanhild, Þóra, Þórdís, Þorgerð, Þorunn, Úlfhild, Vigdís, Yrsa, Ástríð, Hervör, Ragna
+*männlich:* Ármóð, Arnbjörn, Ásgeir, Björn, Eirík, Eyvind **(1)**, Gizur, Grím, Hákon, Hálfdan, Hallvarð, Harald, Hrafn **(1)**, Ívar, Ketil **(1)**, Kolbein, Ragnvald, Sigurð, Snorri, Steinar **(1)**, Svein, Þorbjörn, Þorgrím, Þorstein, Ulf, Vémund, Ölvir, Önund, Orm, Bárð
+
+### Normannen (Hochmittelalter)
+
+**Bildung:** altfranzösische und normannische Rufnamen des 11. und 12. Jahrhunderts, viele fränkischen oder nordischen Ursprungs; dazu der Herkunftsname (*Néel de …*), der Vatersname (*fitz Osbern*, Sohn des Osbern) oder ein Beiname (*le Roux*, *Sans-Pitié*).
+
+*weiblich:* Aelis **(1)**, Adelize, Albrède, Ameline, Amice, Aubrée, Avice, Basilie, Ermengarde, Ermentrude, Gerberge, Gundrade, Gunnor, Havise, Herleve, Hodierne, Isabeau **(1)**, Juliote, Lesceline, Mahaut **(1)**, Melisende, Muriel, Odeline, Papie, Pétronille, Richeut, Rohais, Sibille, Sprota, Ysabel
+*männlich:* Anquetil **(1)**, Ansfroi, Baudri **(1)**, Bérenger **(1)**, Drogo **(1)**, Enguerrand, Eudes **(1)**, Fouque **(1)**, Geoffroi **(1)**, Giffard, Guérin **(1)**, Hamon **(1)**, Herluin **(1)**, Hugues **(1)**, Ilbert **(1)**, Josce **(1)**, Mauger, Néel **(1)**, Onfroi **(1)**, Osbern **(1)**, Osmond **(1)**, Ranulf **(1)**, Richer **(1)**, Rotrou **(1)**, Rou, Serlo **(1)**, Tancrède **(1)**, Turold **(1)**, Turstin **(1)**, Waleran **(1)**
+
+### Schotten, Iren, Briten und Frankokanadier
+
+**Die Namen dieser Herkunftsgruppen in den Abschnitten 1 bis 4 passen geschichtlich zu Kelten, Nordmännern und Normannen** und dürfen auch für Personen der Geschichte vergeben werden; ihr Zähler zählt dann mit.
+
+### Alte Familiennamen *(Entwurf)*
+
+**Für Personen der Geschichte ab etwa 1300** und für alte Familien bis heute. Familiennamen verfestigen sich im Tal zuerst bei Adel, Burgmannen und Bürgern der Stadt (ab etwa 1300), dann in Unterstadt und Vorland (bis etwa 1550), zuletzt im Kessel und auf abgelegenen Höfen (um 1600–1700), wo sich Vatersnamen am längsten halten. Im Geschichtsbuch tragen Personen erst ab Kapitel 13 (1816) ihren Familiennamen.
+
+*irisch:* Ó Briain **(1)**, Ó Néill **(1)**, Ó Conchobhair **(1)**, Mac Cárthaigh, Ó Ceallaigh **(1)**, Ó Dubhghaill **(1)**, Mac Mathúna, Ó Floinn **(1)**, Ó Muirchertaigh, Ó Ruairc **(1)**, Mac Giolla Phádraig, Ó Súilleabháin **(1)**, Ó Donnchadha **(2)**, Mac Diarmada, Ó Laoghaire **(3)**, Ó hEadhra, Mac Aodha, Ó Cearbhaill, Ó Maolagáin **(1)**, Ó Riain **(1)**
+*schottisch:* MacGillivray **(1)**, MacAulay **(1)**, MacKinlay **(1)**, MacLachlan **(1)**, MacNicol **(1)**, MacRory **(1)**, MacIain **(2)**, MacEachern **(3)**, MacIver **(1)**, MacQuarrie **(4)**, MacFie **(2)**, MacGillebride **(1)**, MacCorquodale **(1)**, MacIlwraith **(1)**, MacPhail **(1)**, MacOmish **(1)**, MacConnachie **(1)**, MacGlashan **(1)**, MacAskill **(1)**, MacCrimmon **(1)**
+*normannisch:* FitzOsbern, FitzHamon **(1)**, Fitz-Néel **(4)**, le Roux, le Breton **(1)**, Malet **(1)**, Giffard **(1)**, Basset **(1)**, Crespin **(1)**, de la Haye **(1)**, Mauduit **(1)**, Paynel **(1)**, Peverel **(1)**, Talbot **(2)**, Tirel **(1)**, Picot **(1)**, Lovel **(1)**, Corbet **(1)**, Marmion **(1)**, Pantulf **(1)**
+*adelig, vom Fürstenhaus abgeleitet:* von Eporedor **(5)**
+*nordisch:* Ketilsson, Hrafnsson **(1)**, Ulfsson **(1)**, Ormsson, Grímsson, Steinsson, Bjarnason **(1)**, Hákonsson, Eiríksson, Sveinsson **(1)**, Kolbeinsson, Þorsteinsson, Ásgeirsson, Önundarson, Ragnvaldsson
+
+### Spätere Epochen (ab etwa 1300)
+
+Ab etwa 1300 verschmelzen keltische und normannische Namen im Tal. Die Namen kommen dann aus den Abschnitten 1 bis 4 (schottisch, irisch, walisisch, britisch, französisch, frankokanadisch), in ihren älteren Formen; ihr Zähler zählt mit. Alte keltische und normannische Namen aus diesem Abschnitt tragen danach nur noch die alten Familien, etwa das Fürstenhaus des Eporedorix oder das Haus des Néel, um ihre Herkunft zu zeigen. Ab etwa 1850 kommen vereinzelt auch deutsche Namen hinzu; der Kern bleibt aber immer bei den Nachfahren der Völker des Tals (gilt für neue Einträge, nicht rückwirkend).
+
+---
+
+## 8 · Scherznamen
+
+Paul Lahner **(1)**, Gerold Steiner **(1)**, Gerd Nehr **(1)**, Jan G. Sund **(1)**, Ben Zin **(1)**, Petersson Findus **(1)**, Marga Rine **(1)**, Martin S. Horn **(1)**, Kurt C. Hose **(1)**, Melitta Mann **(1)**, Gregor Janisch **(1)**, Hugo Slawien, Matt B. Rötchen **(1)**, Franz Ohse **(1)**, Frank Reich **(1)**, Niko Tin **(1)**, Werner G. Fahr **(1)**, Axel Schweiß **(1)**, Claire Grube **(1)**, Nick Olaus **(1)**, Eva N. Gelium **(1)**, Claude Eckel **(1)**, Anna Mnese **(1)**, Günther Goloke, Anna Lüse **(1)**, Peter Silie **(1)**, Karsten Bier **(1)**, Roman Tisch **(1)**, Dirk Tator **(1)**, Sergej Fährlich **(1)**, Tim Buktu **(1)**, Armin Gips **(1)**, Al Arm **(1)**, Bela Gerung **(1)**, Chris Tus **(1)**, Jeff Trainer **(1)**, Mike Rhosoft, Kai Mauer **(1)**, Justus Richter, Peter Schulz, Bob Herrmann, Ali Gator, Christian Steifen **(1)**, Rico K. Bumm, Christa Stollen **(1)**, Rainer Zufall **(1)**
+
+**Zurückgehalten:** Justus Richter, Peter Schulz und Bob Herrmann gehören zusammen und werden nur gemeinsam vergeben, wenn sich im Menschenteil eine passende Rolle findet.
+
+**Römisch:** Marcus Nixwiewegus, Gaius Querulus, Decimus Dormitus, Quintus Tardus
+
+---
+
+## 9 · Zahlen
+
+| | Register | davon vergeben |
+|---|---|---|
+| Vornamen weiblich | 1410 | 322 |
+| Vornamen männlich | 1432 | 391 |
+| Vornamen unisex | 130 | 1 |
+| Nachnamen (einfach) | 1337 | 496 |
+| Doppelvornamen und Doppelnachnamen | 567 | 16 |
+| Historische Namen *(Entwurf)* | 181 | 79 |
+| Alte Familiennamen *(Entwurf)* | 76 | 55 |
+
+**Vergeben insgesamt:** 725 lebende Personen (Burg: Gehilfin des Burggärtners und Pferdepfleger 2; Freiwillige Feuerwehr der Stadt mit Jugendfeuerwehr, Kinderfeuerwehr und Ehrenabteilung 130; Rettungsdienst mit Schnelleinsatzgruppen 39, ohne die drei, die auch in der Feuerwehr sind; Verkehrsbetriebe 12; Stadtverwaltung 18, ohne Kofi Lindqvist, der schon in der Feuerwehr steht; Inhaber in der Neustadt 11 und weitere Bewohner im Buch der Menschen, Neustadt, 41, davon 5 mit Scherznamen; Inhaber in Gartenfeld 11 und weitere Bewohner im Buch der Menschen, Gartenfeld, 37, davon 5 mit Scherznamen; Inhaber in der Fischerwiek 11 und weitere Bewohner im Buch der Menschen, Fischerwiek, 39, davon 5 mit Scherznamen; Inhaber in Klosterbrunn 10 und weitere Bewohner im Buch der Menschen, Klosterbrunn, 39, davon 5 mit Scherznamen; Inhaber in der Unterstadt 10 und weitere Bewohner im Buch der Menschen, Unterstadt, 45, davon 5 mit Scherznamen; Inhaber in Kirchacker 10 und weitere Bewohner im Buch der Menschen, Kirchacker, 40, davon 5 mit Scherznamen; Funktionsträger in Glenhaven 6 und Bewohner im Buch der Menschen der Dörfer, Glenhaven, 28 neu, davon 3 mit Scherznamen; Funktionsträger in Neelville 6 und Bewohner im Buch der Menschen der Dörfer, Neelville, 30, davon 3 mit Scherznamen; Funktionsträger in Candlewick 8 und Bewohner im Buch der Menschen der Dörfer, Candlewick, 20 neu, davon 2 mit Scherznamen; Präsidium, Vorstand der AG und Ehrenrat von Firbrook Athletic 9; Trainerstab von Firbrook Athletic 7; Kader von Firbrook Athletic 25; frühere Cheftrainer von Firbrook Athletic 2; Trainerstab der Frauen 4; Kader der Frauen 25; frühere Trainerin der Frauen 1; Vorstand und Geschäftsführung des Firbrook HK 4; Trainerstab der Frauen des Firbrook HK 6; Kader der Frauen des Firbrook HK 18; Trainerstab und Kader der Männer des Firbrook HK 22; Stand 02.12.2026). Dazu vier Familien auf den Einzelhöfen (MacPherson, Munro, Boudreau, Lindberg), aus jeder eine Person auf dem Wochenmarkt benannt. Gesperrte Namen (Zähler 5): keine.
