@@ -1,0 +1,48 @@
+# Ausnahmenregister
+
+**Zweck:** sammelt jede bewusste Ausnahme von einer Regel oder vom Realismus, damit spätere Durchgänge nicht erneut darüber stolpern. Der Grund ist hier der Inhalt.
+
+**Aufnahmekriterium:** eine Anweisung des Auftraggebers, die eine Regel aus Regelbuch, Leitfaden oder Kanon bricht, oder ein gewollter Bruch des Realismus.
+
+**Je Eintrag:** Element · Dokument · verletzte Regel · Grund · Datum der Entscheidung.
+
+**Zusätzlich** steht im betroffenen Kanondokument direkt beim Element ein Halbsatz: welche Regel, bewusst so (`Leitfaden Regelwerke.md`, Abschnitt 2a). Eintragsregeln: `Leitfaden Register und Chroniken.md`, Abschnitt 2.
+
+---
+
+## 1 · Namen
+
+| Element | Dokument | verletzte Regel | Grund | Datum |
+|---|---|---|---|---|
+| Echte Namen von Pflanzensorten und Tierrassen, auch mit realen Orten im Namen (z. B. Galloway, Hochlandrind) | alle Kanondokumente, zuerst `Stadtband.md` (Einzelhöfe) | Kanon ohne reale Orte | Sorten und Rassen sind fachlich nur unter ihrem echten Namen eindeutig | 23.11.2026 |
+
+## 2 · Pläne
+
+| Element | Dokument | verletzte Regel | Grund | Datum |
+|---|---|---|---|---|
+| Stadtkarte als Vektorgrafik 1 : 1 (1 Einheit = 1 m), Blatt 24 × 24 km | `Stadtband.md`, Kopf · `Plaene/Stadtplan_Skript.py` | `Leitfaden Plaene.md`, Abschnitt 2: Orts- oder Stadtplan 1 : 2.000 bis 1 : 5.000 | eine Karte mit allen Wegen, Gebäuden und Landschaften als Grundlage für alle Zahlen | 15.11.2026 |
+
+## 3 · Gestaltung
+
+| Element | Dokument | verletzte Regel | Grund | Datum |
+|---|---|---|---|---|
+| Rote Lichtbögen am Stadion an Spieltagen | `Gestaltungskatalog.md`, Lichtfarbe · `Gebaeudefuehrer.md`, ST-41 | einheitliche Lichtfarbe der Stadt | Vereinsfarben an Spieltagen | 18.11.2026 |
+| Seitenschiffe der Kathedrale innen hochgotisch | `Bauwerksbuch_Kathedrale.md` | barocker Innenraum der Kathedrale | Entscheidung des Auftraggebers | 20.11.2026 |
+
+## 4 · Bauwerke
+
+| Element | Dokument | verletzte Regel | Grund | Datum |
+|---|---|---|---|---|
+| Personenaufzug, Rampe und barrierefreies WC in Wohnturm 6 der Burg | `Bauwerksbuch_Burg.md`, 3.15 | historischer Bestand ohne moderne Einbauten | Zugang zu Weihnachtsausstellung und Turmcafé | 19.11.2026 |
+| Aufzug am Festsaal der Burg | `Bauwerksbuch_Burg.md`, 3.17 | wie oben | Zugang zum Festsaal | 19.11.2026 |
+| Regel des heiligen Benedikt und Benediktiner im Kloster | `Bauwerksbuch_Kloster.md`, `Gebaeudefuehrer.md` ST-30 | außer Nikolaus, Jesus und Maria keine Heiligen | die Ordensregel gehört zum Kloster | 27.11.2026 |
+| „Nutzung heute“ länger als 60 Zeilen bei Anlagen aus vielen Gebäuden | `Bauwerksbuch_Burg.md`, `Bauwerksbuch_Kathedrale.md` | Umfang 25 bis 60 Zeilen (`Leitfaden Bauwerksbuch.md`, Abschnitt 7) | der Leitfaden sah keine Anlage aus mehreren Gebäuden vor | 27.11.2026 |
+| Geschichte mit prägenden Personen und „Heute“ in jedem Eintrag | `Gebaeudefuehrer.md`, alle Einträge | Geschichte über die Baudaten hinaus, Bewohner und Nutzung gehören nicht in den Gebäudeführer (`Leitfaden Gebaeudefuehrer.md`, Abschnitte 5 und 7) | jedes Bauwerk soll mit seinen Menschen und seiner heutigen Rolle an einer Stelle lesbar sein | 27.11.2026 |
+
+## 5 · Organisationen
+
+| Element | Dokument | verletzte Regel | Grund | Datum |
+|---|---|---|---|---|
+| A-Dienst der Feuerwehr ohne Vertretung auf dem Papier | `Organisationsband_Feuerwehr.md`, Kapitel 3, Führungsdienste | Vertretung für jede Führungsrolle (`Leitfaden Organisationsband.md`, Kapitel 3) | es gibt nur einen Brandoberinspektor; fehlt er, ist der B-Dienst der übergeordnete Einsatzleiter, bei schweren Lagen kommt er wenn möglich aus dem Urlaub | 24.11.2026 |
+| Schnelleinsatzgruppen mit eigener Standortkennung 9 | `Organisationsband_Rettungsdienst.md`, Kapitel 12 | Landesschema der Funkrufnamen | eigener Standort des Katastrophen- und Zivilschutzes | 24.11.2026 |
+| Geschichte des Rettungsdienstes kürzer als 25 Zeilen | `Organisationsband_Rettungsdienst.md`, Kapitel 2 | Umfang 25 bis 60 Zeilen (`Leitfaden Organisationsband.md`, Abschnitt 5) | der Rettungsdienst steht im Kanon erst seit der Rückkehr der Malteser mit Namen | 27.11.2026 |
