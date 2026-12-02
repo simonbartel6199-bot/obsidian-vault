@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kathedrale St. Nikolaus ST-07 · 3D-Modell außen</title>
+<style>body{font-family:sans-serif;margin:16px;color:#222;background:#fafaf7}#v{width:100%;height:520px;border-radius:12px;background:#dfe6ea;touch-action:none}</style></head><body>
+<!-- Kathedrale ST-07, 3D-Grundform, Fassung 12 vom 2026-11-20: Westbau als Schauwand bis 56 m mit Hauptrose 25 m und kleinen Rosen 12 m, dahinter drei Türme (94 / 142 / 94 m), Langhaus 13 Joche, Vierung 33 m mit Kuppel bis 106 m, Querhaus mit Giebeln und Rosen, Chor mit halbrunden Kapellen -->
+<div id="v"></div>
+<p><button id="b1">Vom Platz</button> <button id="b2">Von Südwesten</button> <button id="b3">Von Osten</button> <button id="b4">Von oben</button></p>
+<p id="m" style="font-size:13px"></p>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+const el=document.getElementById('v');const W=el.clientWidth,H=520;
+const R=new THREE.WebGLRenderer({antialias:true});R.setSize(W,H);R.setPixelRatio(Math.min(2,devicePixelRatio));el.appendChild(R.domElement);
+const S=new THREE.Scene();S.background=new THREE.Color(0xdfe6ea);
+const C=new THREE.PerspectiveCamera(40,W/H,1,3000);const oc=new THREE.OrbitControls(C,R.domElement);
+S.add(new THREE.HemisphereLight(0xffffff,0x8a8070,0.75));const dl=new THREE.DirectionalLight(0xffffff,0.7);dl.position.set(-120,200,90);S.add(dl);
+const M=c=>new THREE.MeshLambertMaterial({color:c,side:THREE.DoubleSide});
+const st=M(0xdccfb4),dk=M(0xb8a98c),rf=M(0x5d7d78),gl=M(0x34497a),gr=M(0x9fb38a),pl=M(0xcfc6b8),cu=M(0x6f9a90),au=M(0xc9a54a);
+function add(g,m,x,y,z){const o=new THREE.Mesh(g,m);o.position.set(x,y,z);S.add(o);return o}
+function box(w,h,d,x,y,z,m){return add(new THREE.BoxGeometry(w,h,d),m||st,x,y+h/2,z)}
+function gable(len,w,h,x,y,z,rot,m){const s=new THREE.Shape();s.moveTo(-w/2,0);s.lineTo(w/2,0);s.lineTo(0,h);s.closePath();const g=new THREE.ExtrudeGeometry(s,{depth:len,bevelEnabled:false});g.translate(0,0,-len/2);const o=add(g,m||rf,x,y,z);o.rotation.y=rot||0;return o}
+function cone(r,h,x,y,z,m,n){return add(new THREE.ConeGeometry(r,h,n||8),m||rf,x,y+h/2,z)}
+function rose(r,x,y,z,ry){const g=add(new THREE.CircleGeometry(r,40),gl,x,y,z);g.rotation.y=ry;const t=add(new THREE.TorusGeometry(r,r*0.07,6,40),dk,x,y,z);t.rotation.y=ry}
+function fly(x1,z1,x2,z2,y){const dx=x2-x1,dz=z2-z1,L=Math.hypot(dx,dz);const b=add(new THREE.BoxGeometry(L+1,1.1,1.1),dk,(x1+x2)/2,y,(z1+z2)/2);b.rotation.y=-Math.atan2(dz,dx)}
+const g=add(new THREE.PlaneGeometry(480,280),gr,-20,-0.05,0);g.rotation.x=-Math.PI/2;
+const nh=42,a1=nh*0.62,a2=nh*0.42,a3=nh*0.28,vx0=-15,vx1=18,vc=(vx0+vx1)/2,nl=13*5.4,hx1=vx0-nl,nm=(hx1+vx0)/2,cx1=18,ex=48,qb=49.5,wx1=hx1,wx0=hx1-24,wx=(wx0+wx1)/2;
+const p=add(new THREE.PlaneGeometry(60,130),pl,wx0-9-30,0,0);p.rotation.x=-Math.PI/2;
+box(nl,nh+2,18,nm,0,0);gable(nl,19,nh*0.42,nm,nh+2,0,Math.PI/2);
+[-1,1].forEach(s=>{box(nl,a1,7.5,nm,0,s*12.75);box(nl,a2,7.5,nm,0,s*20.25);box(nl,a3,7.5,nm,0,s*27.75);
+gable(nl,8,3,nm,a1,s*12.75,Math.PI/2,dk);gable(nl,8,2.5,nm,a2,s*20.25,Math.PI/2,dk);gable(nl,8,2.2,nm,a3,s*27.75,Math.PI/2,dk);
+for(let x=hx1+2;x<=vx0-1;x+=5.4){box(2.4,a3+12,2.4,x,0,s*32.4);cone(1.5,8,x,a3+12,s*32.4,dk,4);box(1.8,a2+6,1.8,x,0,s*24.1,dk);cone(1.1,6,x,a2+6,s*24.1,dk,4);fly(x,s*32.4,x,s*24.1,a2+2);fly(x,s*24.1,x,s*9.5,nh-5);fly(x,s*24.1,x,s*9.5,nh-14)}
+for(let x=hx1+4.7;x<vx0;x+=5.4){box(3,nh*0.4,0.3,x,a1+1.5,s*9.05,gl);box(3,a3*0.7,0.3,x,a3*0.12,s*31.55,gl)}});
+box(33,nh+6,33,vc,0,0);box(24,nh+2,2*qb,vc,0,0);gable(2*qb,25,nh*0.42,vc,nh+2,0,0);
+[-1,1].forEach(s=>{for(let z=19;z<qb;z+=5.5)for(let x of[vc-12.2,vc+12.2]){box(3,nh*0.45,0.3,x+(x<vc?0.2:-0.2),a1,s*z,gl);box(2.2,nh+6,2.2,x+(x<vc?-1.2:1.2),0,s*(z+2.7),dk)}
+const ry=s>0?0:Math.PI;rose(9,vc,30,s*(qb+0.06),ry);for(let m of[-6,0,6])box(m?4:6,m?9:13,0.4,vc+m,0,s*(qb+0.05),gl);
+for(let i of[-1,1]){box(3,nh+16,3,vc+i*12.5,0,s*(qb-1.5),dk);cone(1.8,10,vc+i*12.5,nh+16,s*(qb-1.5),dk,8)}});
+[[-1,-1],[-1,1],[1,-1],[1,1]].forEach(([i,j])=>{const o=box(7,nh+18,7,vc+i*16,0,j*16,dk);o.rotation.y=Math.PI/4;cone(3,12,vc+i*16,nh+18,j*16,dk,8)});
+const dr=17,hh=nh+8,drh=22;add(new THREE.CylinderGeometry(dr+1.5,dr+1.5,drh,40),st,vc,hh+drh/2,0);
+for(let i=0;i<24;i++){const a=i*Math.PI/12;add(new THREE.CylinderGeometry(0.7,0.7,drh,8),dk,vc+Math.cos(a)*(dr+2.1),hh+drh/2,Math.sin(a)*(dr+2.1));const w=add(new THREE.BoxGeometry(0.3,drh*0.6,2.4),gl,vc+Math.cos(a+0.13)*(dr+1.55),hh+drh/2,Math.sin(a+0.13)*(dr+1.55));w.rotation.y=-(a+0.13)}
+add(new THREE.CylinderGeometry(dr+2.6,dr+2.6,1.6,40),dk,vc,hh+drh+0.8,0);
+const kh=106,lth=11,dh=kh-lth-(hh+drh+1.6);const d=add(new THREE.SphereGeometry(dr+1,40,20,0,Math.PI*2,0,Math.PI/2),cu,vc,hh+drh+1.6,0);d.scale.y=dh/(dr+1);
+for(let i=0;i<24;i++){const rb=add(new THREE.TorusGeometry(dr+1.15,0.35,4,28,Math.PI/2),au,vc,hh+drh+1.6,0);rb.rotation.order='YXZ';rb.rotation.y=-i*Math.PI/12;rb.scale.y=dh/(dr+1)}
+const lt=hh+drh+1.6+dh;add(new THREE.CylinderGeometry(3,3.2,6,12),st,vc,lt+3,0);cone(3.4,4,vc,lt+6,0,cu,12);add(new THREE.SphereGeometry(0.9,10,8),au,vc,kh-0.9,0);
+box(ex-cx1,nh+2,18,(cx1+ex)/2,0,0);gable(ex-cx1,19,nh*0.42,(cx1+ex)/2,nh+2,0,Math.PI/2);
+[-1,1].forEach(s=>{box(ex-cx1,a1,15,(cx1+ex)/2,0,s*16.5);for(let x=cx1+5;x<=ex;x+=5.5){box(2.2,a1+6,2.2,x,0,s*24.5);cone(1.4,7,x,a1+6,s*24.5,dk,4);fly(x,s*24.5,x,s*9.5,nh-4)}});
+add(new THREE.CylinderGeometry(9,9,nh+2,18,1,false,0,Math.PI),st,ex,(nh+2)/2,0);add(new THREE.ConeGeometry(9.5,nh*0.42,18,1,false,0,Math.PI),rf,ex,nh+2+nh*0.21,0);
+add(new THREE.CylinderGeometry(16,16,a1,20,1,false,0,Math.PI),st,ex,a1/2,0);
+for(let i=0;i<5;i++){const a=Math.PI*(i+0.5)/5-Math.PI/2;const X=ex+Math.cos(a)*16,Z=Math.sin(a)*16;add(new THREE.CylinderGeometry(4.2,4.2,a2,12,1,false,-a,Math.PI),st,X,a2/2,Z);add(new THREE.ConeGeometry(4.6,4,12,1,false,-a,Math.PI),rf,X,a2+2,Z)}
+for(let i=0;i<=6;i++){const a=Math.PI*i/6-Math.PI/2;const X=ex+Math.cos(a)*24,Z=Math.sin(a)*24;box(2.2,a1+6,2.2,X,0,Z);cone(1.4,7,X,a1+6,Z,dk,4);fly(X,Z,ex+Math.cos(a)*9.5,Math.sin(a)*9.5,nh-4)}
+box(24,56,67,wx,0,0);box(25,1.6,68,wx,48.5,0,dk);for(let z=-32;z<=32;z+=1.1)box(0.6,3,0.6,wx0-0.3,50,z,dk);box(25,1.4,68,wx,54.6,0,dk);
+function tower(z,w,h,mid){box(20,h-(mid?15:6),w,wx,0,z);
+for(let i of[-1,1])for(let j of[-1,1])box(2.4,h*0.7,2.4,wx+i*9.6,0,z+j*(w/2-0.4),dk);
+const lv=mid?[58,(h-15+58)/2]:[58];lv.forEach(y=>box(21,1.4,w+1,wx,y,z,dk));
+const so=mid?28:20;for(let y of lv){for(let q of(mid?[-5,0,5]:[-3.5,3.5]))box(0.3,so,mid?2.6:3.4,wx-10.06,y+2,z+q,gl)}
+if(mid){for(let i of[-1,1])for(let j of[-1,1]){add(new THREE.CylinderGeometry(1.7,2.1,h-15,8),dk,wx+i*10,(h-15)/2,z+j*10);cone(1.8,15,wx+i*10,h-15,z+j*10,dk,8)}box(21,2.4,w+1,wx,h-17.4,z,dk)}
+else{box(21,1.2,w+1,wx,h-6,z,dk);box(3,4,3,wx+8,h-6,z+(z>0?-7:7));cone(2,3,wx+8,h-2,z+(z>0?-7:7),rf,8)}}
+tower(0,20,142,true);tower(-23.5,18,94,false);tower(23.5,18,94,false);
+rose(12.5,wx0-0.1,36.5,0,-Math.PI/2);for(let z of[-23.5,23.5])rose(6,wx0-0.1,17,z,-Math.PI/2);
+for(let z of[-23.5,0,23.5])box(0.4,z?11:16,z?5:7.5,wx0-0.15,0,z,gl);
+document.getElementById('m').textContent='Westbau 24 m · Langhaus 13 Joche = 70,2 m · Vierung 33 m · Chor 30 m · Chorhaupt mit Kapellen ca. 23,6 m · zusammen ca. '+Math.round(ex+25-wx0)+' m';
+const views={b1:[[-360,40,0],[-40,60,0]],b2:[[-280,150,240],[-30,50,0]],b3:[[260,120,-120],[-20,50,0]],b4:[[-30,440,1],[-30,0,0]]};
+function go(k){const[v,t]=views[k];C.position.set(...v);oc.target.set(...t);oc.update()}
+Object.keys(views).forEach(k=>document.getElementById(k).onclick=()=>go(k));go('b2');
+(function a(){requestAnimationFrame(a);R.render(S,C)})();
+</script></body></html>
