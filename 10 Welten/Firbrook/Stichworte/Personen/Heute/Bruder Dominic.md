@@ -4,7 +4,7 @@ welt: "[[Firbrook]]"
 aliases: []
 alter: 48
 viertel: ["[[Klosterbrunn]]"]
-organisation: []
+organisation: ["[[Abtei St. Johannes]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -13,14 +13,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-48 Jahre · Braumeister · Kloster und Hochschule · Klosterbrunn
+48 Jahre · Braumeister · Kloster und Hochschule · Klosterbrunn, Abtei St. Johannes
 
 ## Stichworte
 - braut im Brauhaus an der Südmauer Quellbock und Fionnáns Halbgefrorenes und führt samstags die Gäste durch den Sudraum
 - Kam als junger Brauer aus dem Westen ins Tal, um das Bier zu lernen, und blieb, um Mönch zu werden
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Bruder Gregory]] · [[Bruder Jonte]]
+- [[Klosterbrunn]] · [[Abtei St. Johannes]] · [[Bruder Gregory]] · [[Bruder Jonte]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]

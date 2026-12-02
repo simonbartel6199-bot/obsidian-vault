@@ -1,0 +1,123 @@
+---
+typ: organisation
+welt: "[[Firbrook]]"
+aliases: ["die MacCorquodale", "Schulzentrum", "MacCorquodale-Gymnasium", "MacCorquodale-Realschule", "Grundschule Fischerwiek"]
+art: Schule
+nummer: ST-27
+zeit: "Schulpalast 1912, Grundschule 1928"
+quelle: ["Viertelband_West", "Gebaeudefuehrer"]
+tags: [firbrook, stichwort, organisation, entwurf]
+---
+# Agatha-MacCorquodale-Schulen
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundschule.
+
+## Stichworte
+- MacCorquodale-Gymnasium und MacCorquodale-Realschule für die ganze Stadt und die Dörfer und die Grundschule Fischerwiek
+- Direktorin Agatha MacCorquodale setzt im Rat ein Gymnasium und eine Realschule für Jungen und Mädchen durch
+- 1912 ist der Schulpalast aus Backstein fertig, 1928 kommt die Grundschule dazu, 1974 die Dreifeldhalle
+- Rund 2.850 Schülerinnen und Schüler und rund 200 Lehrkräfte in vier Bauten an einem Ort
+- Sveinssonstraße 7
+
+## Verbunden mit
+- [[Fischerwiek]] · [[Agatha MacCorquodale]] · [[Stadtverwaltung Firbrook]]
+
+## Personen (13)
+- [[Clémence Brion]] (28) · Lehrerin am MacCorquodale-Gymnasium
+- [[Orla Brunel]] (14) · Schülerin am MacCorquodale-Gymnasium
+- [[Ylvie Delmas]] (12) · Schülerin an der MacCorquodale-Realschule
+- [[Leah Forbes]] (52) · Sekretärin des Gymnasiums
+- [[Dennis Fowler]] (59) · Sportlehrer am Gymnasium
+- [[Caitlin Hayes]] (28) · Lehrerin an der Grundschule Fischerwiek
+- [[Anna Lüse]] (41) · Lehrerin für Mathematik am Gymnasium
+- [[Fenna Mitchell]] (15) · Schülersprecherin der Realschule
+- [[Jarno Nommensen]] (29) · Lehrer für Geschichte am MacCorquodale-Gymnasium
+- [[Smilla Ohlsen]] (17) · Schülerin am MacCorquodale-Gymnasium
+- [[Harris Oldroyd]] (15) · Schüler am MacCorquodale-Gymnasium
+- [[Rurik Olsen]] (17) · Schüler am MacCorquodale-Gymnasium
+- [[Lachlan Weir]] (17) · Schüler am MacCorquodale-Gymnasium
+
+## Fundstellen
+- [[Viertelband_West]]
+  - [[Viertelband_West#1 · Überblick]]
+  - [[Viertelband_West#1908 · Aubry-Ring und Schulpalast]]
+  - [[Viertelband_West#Die Bebauung]]
+  - [[Viertelband_West#Die Straßen]]
+  - [[Viertelband_West#Der Uhrenturm des Schulzentrums · das Bauwerk der Fischerwiek]]
+  - [[Viertelband_West#5 · Grün und Freiflächen]]
+  - [[Viertelband_West#6 · Verkehr im Viertel]]
+  - [[Viertelband_West#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_West#8 · Gefahrenabwehr]]
+  - [[Viertelband_West#An der Sveinssonstraße]]
+  - [[Viertelband_West#Adressen]]
+  - [[Viertelband_West#Wer hier arbeitet]]
+  - … und 4 weitere Abschnitte
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-26 · Wohngebiet Fischerwiek · E]]
+  - [[Gebaeudefuehrer#ST-27 · Schulzentrum der Agatha-MacCorquodale-Schulen · C]]
+  - [[Gebaeudefuehrer#Abschluss Teil 4]]
+- [[Buch_der_Menschen_Doerfer]]
+  - [[Buch_der_Menschen_Doerfer#Hintergassen]]
+  - [[Buch_der_Menschen_Doerfer#Gassen]]
+  - [[Buch_der_Menschen_Doerfer#Hang]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]
+  - [[Buch_der_Menschen_Firbrook#Altwiek]]
+  - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
+  - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]
+  - [[Buch_der_Menschen_Firbrook#Schulzentrum]]
+  - [[Buch_der_Menschen_Firbrook#Cottages]]
+  - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
+- [[Gesellschaftsstruktur]]
+  - [[Gesellschaftsstruktur#Einwohner nach Teilgebieten]]
+- [[Organisationsband_Feuerwehr]]
+  - [[Organisationsband_Feuerwehr#Sonderfälle]]
+- [[Organisationsband_Rettungsdienst]]
+  - [[Organisationsband_Rettungsdienst#Schulsanitätsdienst]]
+  - [[Organisationsband_Rettungsdienst#13 · Verhältnis zu anderen Organisationen]]
+- [[Ortsband_Candlewick]]
+  - [[Ortsband_Candlewick#7 · Menschen]]
+- [[Ortsband_Glenhaven]]
+  - [[Ortsband_Glenhaven#7 · Menschen]]
+- [[Ortsband_Neelville]]
+  - [[Ortsband_Neelville#7 · Menschen]]
+- [[Personenband_Feuerwehr]]
+  - [[Personenband_Feuerwehr#Zugführerinnen und Zugführer · C-Dienst im Wochenwechsel]]
+  - [[Personenband_Feuerwehr#3 · Hauptwache · Erweiterter Kern]]
+- [[Stadtband]]
+  - [[Stadtband#Aubry-Ring]]
+  - [[Stadtband#Fischerwiek]]
+  - [[Stadtband#Straßenbahn]]
+  - [[Stadtband#Einrichtungen in den Stadtteilen]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Gliederung]]
+  - [[Stadtbuch#Bildung und Kultur]]
+  - [[Stadtbuch#Einrichtungen]]
+- [[Themenband_Nahverkehr]]
+  - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
+  - [[Themenband_Nahverkehr#Linie 2 an einem Sommermorgen]]
+- [[Vereinsbuch_Fussball]]
+  - [[Vereinsbuch_Fussball#Trainerstab]]
+  - [[Vereinsbuch_Fussball#Kader der Saison]]
+- [[Vereinsbuch_Handball]]
+  - [[Vereinsbuch_Handball#Kapitel 2 · Geschichte]]
+  - [[Vereinsbuch_Handball#Kapitel 4 · Arena und Trainingshalle]]
+  - [[Vereinsbuch_Handball#Vorstand des e. V., ehrenamtlich]]
+- [[Viertelband_Altstadt]]
+  - [[Viertelband_Altstadt#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Altstadt#Zur Fischerwiek: Schule und Einkauf]]
+- [[Viertelband_Gartenfeld]]
+  - [[Viertelband_Gartenfeld#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Gartenfeld#Zur Fischerwiek: die Schule]]
+- [[Viertelband_Nord]]
+  - [[Viertelband_Nord#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Nord#13 · Menschen]]
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Nordwest#13 · Menschen]]
+  - [[Viertelband_Nordwest#Zur Fischerwiek: über den Kanal]]
+- [[Viertelband_Ost]]
+  - [[Viertelband_Ost#7 · Infrastruktur und Versorgung]]

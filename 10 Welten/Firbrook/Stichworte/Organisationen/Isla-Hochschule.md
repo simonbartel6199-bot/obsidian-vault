@@ -1,0 +1,80 @@
+---
+typ: organisation
+welt: "[[Firbrook]]"
+aliases: ["Hochschule", "Isla-Hochschule für Theologie"]
+art: Hochschule
+nummer: ST-30
+zeit: "gegründet 1923"
+quelle: ["Bauwerksbuch_Kloster", "Viertelband_Nordwest"]
+tags: [firbrook, stichwort, organisation, entwurf]
+---
+# Isla-Hochschule
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Hochschule für Theologie der Abtei St. Johannes in Klosterbrunn.
+
+## Stichworte
+- Die Isla-Hochschule für Theologie liegt in der Nordwestecke des Bezirks an der Straße
+- Abt Aodh gründete sie 1923 aus der Klosterschule und gab ihr den Namen der Isla, die dort 1763 die Mädchen unterrichtete
+- College-Hof in englischer Spätgotik und Tudor gebaut
+- Zwei Wappenschilde zeigen ein goldenes Kreuz auf Blau und ein offenes Buch auf Rot, also Glaube und Wissen
+- rund 40: Dozentinnen und Dozenten, Bibliothek, Verwaltung
+- rund 40–60 im Wohnheim am Kloster
+
+## Verbunden mit
+- [[Abtei St. Johannes]] · [[Klosterbrunn]] · [[Abt Aodh]] · [[Isla]]
+
+## Personen (7)
+- [[Wendy Booth]] (66) · Pförtnerin der Hochschule
+- [[Eva N. Gelium]] (38) · Dozentin für Neues Testament an der Isla-Hochschule
+- [[Wren Halliwell]] (21) · Studentin der Kirchenmusik
+- [[Calla Hepworth]] (22) · Studentin der Handschriftenkunde
+- [[Nora Hesse]] (22) · Studentin an der Isla-Hochschule
+- [[Ilmar Kirkby]] (23) · Student der Theologie
+- [[Jannis Lund]] (26) · Student an der Isla-Hochschule
+
+## Fundstellen
+- [[Bauwerksbuch_Kloster]]
+  - [[Bauwerksbuch_Kloster#Steckbrief]]
+  - [[Bauwerksbuch_Kloster#9 · Hochschule]]
+  - [[Bauwerksbuch_Kloster#Nutzung heute]]
+  - [[Bauwerksbuch_Kloster#Der Bau in Etappen]]
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#1 · Überblick]]
+  - [[Viertelband_Nordwest#1763 · Die Klosterschule]]
+  - [[Viertelband_Nordwest#Die Bebauung]]
+  - [[Viertelband_Nordwest#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Nordwest#Wer hier arbeitet]]
+  - [[Viertelband_Nordwest#11 · Wer hier wohnt]]
+  - [[Viertelband_Nordwest#13 · Menschen]]
+- [[Buch_der_Menschen_Doerfer]]
+  - [[Buch_der_Menschen_Doerfer#Hang]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]
+  - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]
+  - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
+  - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-19 · Volkshochschule · C]]
+  - [[Gebaeudefuehrer#ST-30 · Kloster · G]]
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Die Klosterschule (1763)]]
+  - [[Geschichtsbuch#Die Hochschule (1923)]]
+- [[Gesellschaftsstruktur]]
+  - [[Gesellschaftsstruktur#Einwohner nach Teilgebieten]]
+  - [[Gesellschaftsstruktur#Sondertabellen]]
+- [[Personenband_Feuerwehr]]
+  - [[Personenband_Feuerwehr#Erweiterter Kern]]
+- [[Stadtband]]
+  - [[Stadtband#Klosterbrunn]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Bildung und Kultur]]
+  - [[Stadtbuch#Einrichtungen]]
+  - [[Stadtbuch#Ver- und Entsorgung]]
+  - [[Stadtbuch#Die öffentliche Hand]]
+- [[Viertelband_Altstadt]]
+  - [[Viertelband_Altstadt#13 · Menschen]]
+- [[Viertelband_Nord]]
+  - [[Viertelband_Nord#13 · Menschen]]

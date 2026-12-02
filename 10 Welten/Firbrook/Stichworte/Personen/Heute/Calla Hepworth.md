@@ -4,7 +4,7 @@ welt: "[[Firbrook]]"
 aliases: []
 alter: 22
 viertel: ["[[Klosterbrunn]]"]
-organisation: []
+organisation: ["[[Isla-Hochschule]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -13,14 +13,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-22 Jahre · Studentin der Handschriftenkunde · Cottages · Klosterbrunn
+22 Jahre · Studentin der Handschriftenkunde · Cottages · Klosterbrunn, Isla-Hochschule
 
 ## Stichworte
 - wohnt im Dachzimmer bei Mildred Redfern und hilft Sabine Metcalfe in der Werkstatt der Hochschule
 - Schreibt die Einkaufszettel ihrer Vermieterin in einer Schrift aus dem dreizehnten Jahrhundert, bis Mildred sie lesen lernt
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Mildred Redfern]]
+- [[Klosterbrunn]] · [[Isla-Hochschule]] · [[Mildred Redfern]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]

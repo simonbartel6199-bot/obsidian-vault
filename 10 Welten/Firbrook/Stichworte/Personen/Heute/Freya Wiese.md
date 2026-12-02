@@ -4,7 +4,7 @@ welt: "[[Firbrook]]"
 aliases: []
 alter: 35
 viertel: ["[[Neelville]]"]
-organisation: []
+organisation: ["[[Freiwillige Feuerwehr Neelville]]"]
 quelle: ["Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -13,12 +13,12 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-35 Jahre · Stellvertreterin · Neelville
+35 Jahre · Stellvertreterin · Neelville, Freiwillige Feuerwehr Neelville
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Freiwillige Feuerwehr Neelville]]
 
 ## Fundstellen
 - [[Ortsband_Neelville#Die Dorfwehr]]

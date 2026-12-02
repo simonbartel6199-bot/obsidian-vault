@@ -4,7 +4,7 @@ welt: "[[Firbrook]]"
 aliases: []
 alter: 43
 viertel: ["[[Glenhaven]]"]
-organisation: []
+organisation: ["[[Stadtwerke]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -13,14 +13,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-43 Jahre · Elektriker bei den Stadtwerken · Hintergassen · Glenhaven
+43 Jahre · Elektriker bei den Stadtwerken · Hintergassen · Glenhaven, Stadtwerke
 
 ## Stichworte
 - pendelt mit der Linie 2 zum Betriebshof an der Isabeaustraße und hängt im Advent die Lichterketten an die Veranden der Hauptstraße
 - Vater von Ailbhe Rowe
 
 ## Verbunden mit
-- [[Glenhaven]]
+- [[Glenhaven]] · [[Stadtwerke]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hintergassen]]

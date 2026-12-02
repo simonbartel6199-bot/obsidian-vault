@@ -4,7 +4,7 @@ welt: "[[Firbrook]]"
 aliases: []
 alter: 38
 viertel: ["[[Klosterbrunn]]"]
-organisation: []
+organisation: ["[[Isla-Hochschule]]"]
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -13,14 +13,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-38 Jahre · Dozentin für Neues Testament an der Isla-Hochschule · Klosterbrunn
+38 Jahre · Dozentin für Neues Testament an der Isla-Hochschule · Klosterbrunn, Isla-Hochschule
 
 ## Stichworte
 - hat den Witz über ihren Namen schon in der ersten Vorlesung jedes Semesters selbst gemacht und erklärt dann, dass er ihr den Beruf nicht ausgesucht habe, nur leichter gemacht
 - Ihre Sprechstunde hält sie im Klostercafé
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Ilmar Kirkby]] · [[Rosemary Lennox]]
+- [[Klosterbrunn]] · [[Isla-Hochschule]] · [[Ilmar Kirkby]] · [[Rosemary Lennox]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]

@@ -1,0 +1,57 @@
+---
+typ: organisation
+welt: "[[Firbrook]]"
+aliases: []
+art: Rettung
+zeit: "gegründet 1951"
+quelle: ["Geschichtsbuch", "Stadtbuch", "Organisationsband_Rettungsdienst"]
+tags: [firbrook, stichwort, organisation, entwurf]
+---
+# Bergwacht
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwinter 1951; Band und Standort sind offen.
+
+## Stichworte
+- Der Bergführer Rory MacAskill zieht mit Freiwilligen, Sonden und Schaufeln von Hang zu Hang und holt in diesem Winter dreiundzwanzig Menschen lebend aus dem Schnee
+- Im Frühjahr gründet er mit ihnen die Bergwacht
+- Rory MacAskill und die neue Bergwacht bauen zwei Schutzhütten aus Stein mit Winterraum
+- seit dem Lawinenwinter 1951; Rettung im Gebirge, auf Almen, Pisten und an den Pässen
+- Im Gelände abseits der Straße rettet die Bergwacht und übergibt die Patienten am nächsten mit dem Fahrzeug erreichbaren Punkt an den Rettungsdienst
+- Alastair MacGlashan, der Leiter der Bergwacht, versorgt es mit seinen Leuten zu Fuß und mit dem Hubschrauber mit Brot, Medikamenten und Heizöl
+
+## Verbunden mit
+- [[Rory MacAskill]] · [[Alastair MacGlashan]] · [[Rettungsdienst der Stadt]] · [[Freiwillige Feuerwehr der Stadt]] · [[Glenhaven]]
+
+## Fundstellen
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Zeitleiste]]
+  - [[Geschichtsbuch#Der Lawinenwinter (1951)]]
+  - [[Geschichtsbuch#Der Lawinenwinter (1999)]]
+  - [[Geschichtsbuch#Die Mure (2013)]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#1938 bis heute · Berge, Sport und Winter]]
+  - [[Stadtbuch#5 · Gefahrenabwehr]]
+  - [[Stadtbuch#Spezialisierung]]
+  - [[Stadtbuch#7 · Menschen]]
+- [[Organisationsband_Rettungsdienst]]
+  - [[Organisationsband_Rettungsdienst#1 · Überblick, Träger und Finanzierung]]
+  - [[Organisationsband_Rettungsdienst#2 · Geschichte]]
+  - [[Organisationsband_Rettungsdienst#Sonderfälle]]
+  - [[Organisationsband_Rettungsdienst#13 · Verhältnis zu anderen Organisationen]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-52 · Schutzhütten · E]]
+- [[Organisationsband_Feuerwehr]]
+  - [[Organisationsband_Feuerwehr#2013 · Die Mure im Kessel]]
+  - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]
+  - [[Organisationsband_Feuerwehr#Zusammenarbeit]]
+- [[Ortsband_Candlewick]]
+  - [[Ortsband_Candlewick#Wer von auswärts kommt]]
+- [[Ortsband_Glenhaven]]
+  - [[Ortsband_Glenhaven#1999 und 2013 — Lawine und Mure]]
+  - [[Ortsband_Glenhaven#Wofür man in die Stadt fährt]]
+  - [[Ortsband_Glenhaven#Wer von auswärts kommt]]
+- [[Vereinsbuch_Fussball]]
+  - [[Vereinsbuch_Fussball#Weitere Stationen]]

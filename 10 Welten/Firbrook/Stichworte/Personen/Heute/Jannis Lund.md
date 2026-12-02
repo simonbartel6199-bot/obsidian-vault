@@ -4,7 +4,7 @@ welt: "[[Firbrook]]"
 aliases: []
 alter: 26
 viertel: ["[[Unterstadt]]"]
-organisation: []
+organisation: ["[[Isla-Hochschule]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -13,14 +13,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-26 Jahre · Student an der Isla-Hochschule · An der Ategnatastraße · Unterstadt
+26 Jahre · Student an der Isla-Hochschule · An der Ategnatastraße · Unterstadt, Isla-Hochschule
 
 ## Stichworte
 - studiert Lehramt und wohnt in einer Wohnung im Dachgeschoss eines Zweifamilienhauses; jobbt an Spieltagen am Vereinsstand bei Finn Holmes
 - Will später an die Grundschule Unterstadt, zu Clodagh Brunel
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Lucien Vasseur]] · [[Shona Pugh]]
+- [[Unterstadt]] · [[Isla-Hochschule]] · [[Lucien Vasseur]] · [[Shona Pugh]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

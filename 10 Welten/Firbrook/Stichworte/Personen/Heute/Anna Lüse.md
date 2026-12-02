@@ -4,7 +4,7 @@ welt: "[[Firbrook]]"
 aliases: []
 alter: 41
 viertel: ["[[Fischerwiek]]"]
-organisation: []
+organisation: ["[[Agatha-MacCorquodale-Schulen]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -13,14 +13,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-41 Jahre · Lehrerin für Mathematik am Gymnasium · Schulzentrum · Fischerwiek
+41 Jahre · Lehrerin für Mathematik am Gymnasium · Schulzentrum · Fischerwiek, Agatha-MacCorquodale-Schulen
 
 ## Stichworte
 - unterrichtet die Oberstufe und macht den Witz über ihren Namen in der ersten Stunde jedes Jahrgangs selbst, bevor ihn jemand anders machen kann
 - Malt Kurven an die Tafel, die nach dem Wiekenahorn aussehen
 
 ## Verbunden mit
-- [[Fischerwiek]]
+- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]

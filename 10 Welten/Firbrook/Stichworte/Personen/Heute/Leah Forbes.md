@@ -4,7 +4,7 @@ welt: "[[Firbrook]]"
 aliases: []
 alter: 52
 viertel: ["[[Fischerwiek]]"]
-organisation: []
+organisation: ["[[Agatha-MacCorquodale-Schulen]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -13,14 +13,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Sekretärin des Gymnasiums · Schulzentrum · Fischerwiek
+52 Jahre · Sekretärin des Gymnasiums · Schulzentrum · Fischerwiek, Agatha-MacCorquodale-Schulen
 
 ## Stichworte
 - sitzt im Vorzimmer unter dem Uhrenturm und weiß früher als die Schulleitung, wer krank ist, wer verliebt ist und wer die Fensterscheibe war
 - Hat in der Schublade Pflaster, Kekse und Ersatzschnürsenkel
 
 ## Verbunden mit
-- [[Fischerwiek]]
+- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]

@@ -6,9 +6,8 @@ HIER=os.path.dirname(os.path.abspath(__file__))
 P=json.load(open(os.path.join(HIER,'personen.json'),encoding='utf-8'))
 OUT=sys.argv[1] if len(sys.argv)>1 else os.path.join(HIER,'..','Stichworte','Personen','Heute')
 BAND=sys.argv[2] if len(sys.argv)>2 else os.path.join(HIER,'..','claude')
-ORG={'Personenband_Feuerwehr':'Freiwillige Feuerwehr der Stadt','Organisationsband_Feuerwehr':'Freiwillige Feuerwehr der Stadt','Organisationsband_Rettungsdienst':'Rettungsdienst der Stadt',
- 'Organisationsband_Stadtverwaltung':'Stadtverwaltung Firbrook','Vereinsbuch_Fussball':'Firbrook Athletic 1900',
- 'Vereinsbuch_Handball':'Firbrook HK','Themenband_Nahverkehr':'Firbrooker Verkehrsbetriebe'}
+sys.path.insert(0,HIER)
+from orgregeln import orgs_von
 BANDORT={'Ortsband_Glenhaven':'Glenhaven','Ortsband_Neelville':'Neelville','Ortsband_Candlewick':'Candlewick','Viertelband_Altstadt':'Neustadt','Viertelband_Gartenfeld':'Gartenfeld','Viertelband_Nord':'Unterstadt','Viertelband_Nordwest':'Klosterbrunn','Viertelband_Ost':'Kirchacker','Viertelband_West':'Fischerwiek'}
 ORTBAND={'Buch_der_Menschen_Firbrook','Buch_der_Menschen_Doerfer'}
 def clean(h): 
@@ -60,7 +59,7 @@ for name,ps in by.items():
     viertel=[]; orgs=[]
     for p in ps:
         if p['band'] in ORTBAND and len(p['kopf'])>1: viertel.append(clean(p['kopf'][1]))
-        if p['band'] in ORG: orgs.append(ORG[p['band']])
+        orgs+=orgs_von(p)
         if p['band'] in BANDORT: viertel.append(BANDORT[p['band']])
     for p in ps:
         w=wohnt(p['text'])

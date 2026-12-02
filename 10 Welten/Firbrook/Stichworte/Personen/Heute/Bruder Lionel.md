@@ -4,7 +4,7 @@ welt: "[[Firbrook]]"
 aliases: []
 alter: 53
 viertel: ["[[Klosterbrunn]]"]
-organisation: []
+organisation: ["[[Abtei St. Johannes]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -13,14 +13,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-53 Jahre · Gästepater · Kloster und Hochschule · Klosterbrunn
+53 Jahre · Gästepater · Kloster und Hochschule · Klosterbrunn, Abtei St. Johannes
 
 ## Stichworte
 - empfängt an der Klosterpforte jeden Gast, wie es die Regel verlangt, als käme Christus selbst, und vergisst trotzdem nie, nach dem Gepäck zu fragen
 - Im Advent ist das Gästehaus voll, und er schläft dann, sagen die Novizen, gar nicht
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Wren Halliwell]]
+- [[Klosterbrunn]] · [[Abtei St. Johannes]] · [[Wren Halliwell]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]

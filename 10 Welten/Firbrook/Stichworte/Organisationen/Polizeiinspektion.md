@@ -1,0 +1,98 @@
+---
+typ: organisation
+welt: "[[Firbrook]]"
+aliases: ["Polizei", "Stadtwache"]
+art: Polizei
+nummer: ST-37
+zeit: "Stadtwache seit 1848, Amtshaus 1891"
+quelle: ["Viertelband_Nord", "Gebaeudefuehrer", "Stadtbuch"]
+tags: [firbrook, stichwort, organisation, entwurf]
+---
+# Polizeiinspektion
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unterstadt; ein eigener Organisationsband ist vorgemerkt.
+
+## Stichworte
+- Nach der Abdankung des Fürsten stellt die Stadt eine eigene Wache auf, zuerst im Rathaus
+- Kommandant Clermont Mostyn bekommt ein eigenes Haus an der Ategnatastraße, mit Hof und Ställen
+- das Amtshaus von 1891 aus grauem Kalkstein, mit Uhr und Wappen im Giebel und der blauen Laterne über der Tür, die die ganze Nacht brennt
+- Ategnatastraße 2
+- die Ställe im Hof sind die Fahrzeughalle
+- Wach- und Streifendienst rund um die Uhr in fünf Schichten, dazu Kriminalpolizei und Verwaltung; zuständig für Stadt und Dörfer mit zusammen über 40.000 Einwohnern und vielen Gästen
+- nachts übernimmt die Polizei, was tags der Vollzugsdienst tut
+
+## Verbunden mit
+- [[Unterstadt]] · [[Stadtverwaltung Firbrook]] · [[Clermont Mostyn]]
+
+## Personen (3)
+- [[Uta Brandt]] (59) · Verwaltungsangestellte in der Polizeiinspektion
+- [[Werner G. Fahr]] (54) · Bezirksbeamter der Polizeiinspektion
+- [[Ailsa Kowalczyk]] (32) · Polizeikommissarin im Streifendienst
+
+## Fundstellen
+- [[Viertelband_Nord]]
+  - [[Viertelband_Nord#1 · Überblick]]
+  - [[Viertelband_Nord#1891–1911 · Wache und Bad]]
+  - [[Viertelband_Nord#Die Bebauung]]
+  - [[Viertelband_Nord#Die Straßen]]
+  - [[Viertelband_Nord#Die Polizeiinspektion am Untertor]]
+  - [[Viertelband_Nord#6 · Verkehr im Viertel]]
+  - [[Viertelband_Nord#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Nord#8 · Gefahrenabwehr]]
+  - [[Viertelband_Nord#Adressen]]
+  - [[Viertelband_Nord#10 · Arbeiten im Viertel]]
+  - [[Viertelband_Nord#Wer hier arbeitet]]
+  - [[Viertelband_Nord#Was vom früheren Gewerbe bleibt]]
+  - … und 5 weitere Abschnitte
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-62 · Stadtverwaltung · A]]
+  - [[Gebaeudefuehrer#ST-33 · Wohngebiet Unterstadt · E]]
+  - [[Gebaeudefuehrer#ST-37 · Polizeiinspektion · C]]
+  - [[Gebaeudefuehrer#ST-41 · Stadion · A]]
+  - [[Gebaeudefuehrer#Abschluss Teil 4]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Steckbrief]]
+  - [[Stadtbuch#Verwaltung und Ordnung]]
+  - [[Stadtbuch#5 · Gefahrenabwehr]]
+  - [[Stadtbuch#Die öffentliche Hand]]
+  - [[Stadtbuch#7 · Menschen]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Unterstadt]]
+  - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
+  - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]
+- [[Fuhrparkdokument_Rettungsdienst]]
+  - [[Fuhrparkdokument_Rettungsdienst#MIC · 1 Fahrzeug · 1/82-4 · 2024 · Rettungswache]]
+- [[Organisationsband_Feuerwehr]]
+  - [[Organisationsband_Feuerwehr#Zusammenarbeit]]
+- [[Organisationsband_Rettungsdienst]]
+  - [[Organisationsband_Rettungsdienst#13 · Verhältnis zu anderen Organisationen]]
+- [[Organisationsband_Stadtverwaltung]]
+  - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
+  - [[Organisationsband_Stadtverwaltung#Stadtverwaltung (ST-62)]]
+  - [[Organisationsband_Stadtverwaltung#7 · Qualifikationen und Ausbildungswege]]
+  - [[Organisationsband_Stadtverwaltung#9 · Abläufe]]
+  - [[Organisationsband_Stadtverwaltung#13 · Verhältnis zu anderen Organisationen]]
+- [[Ortsnamenregister]]
+  - [[Ortsnamenregister#1 · Siedlungen]]
+- [[Stadtband]]
+  - [[Stadtband#Unterstadt]]
+- [[Viertelband_Altstadt]]
+  - [[Viertelband_Altstadt#1 · Überblick]]
+  - [[Viertelband_Altstadt#Zur Unterstadt: am ältesten verbunden]]
+- [[Viertelband_Gartenfeld]]
+  - [[Viertelband_Gartenfeld#1 · Überblick]]
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#1 · Überblick]]
+  - [[Viertelband_Nordwest#Die Kuppel der Stadtverwaltung]]
+  - [[Viertelband_Nordwest#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Nordwest#Zur Unterstadt: über die Ategnatastraße]]
+- [[Viertelband_Ost]]
+  - [[Viertelband_Ost#1 · Überblick]]
+  - [[Viertelband_Ost#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Ost#8 · Gefahrenabwehr]]
+  - [[Viertelband_Ost#Zur Unterstadt: die Felder der Alten]]
+- [[Viertelband_West]]
+  - [[Viertelband_West#1 · Überblick]]

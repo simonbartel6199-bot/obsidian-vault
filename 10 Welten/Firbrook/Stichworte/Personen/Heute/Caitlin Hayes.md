@@ -4,7 +4,7 @@ welt: "[[Firbrook]]"
 aliases: []
 alter: 28
 viertel: ["[[Fischerwiek]]"]
-organisation: []
+organisation: ["[[Agatha-MacCorquodale-Schulen]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -13,14 +13,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-28 Jahre · Lehrerin an der Grundschule Fischerwiek · Schulzentrum · Fischerwiek
+28 Jahre · Lehrerin an der Grundschule Fischerwiek · Schulzentrum · Fischerwiek, Agatha-MacCorquodale-Schulen
 
 ## Stichworte
 - hat die erste Klasse und führt im Dezember mit Nele Vasseur das Luciafest; sie stellt die Lichterkronen, Vasseur die Gewänder
 - Fährt jeden Morgen mit der Linie 2 aus der Neustadt und kommt immer mit einer Zimtschnecke von Andersen an
 
 ## Verbunden mit
-- [[Fischerwiek]]
+- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]

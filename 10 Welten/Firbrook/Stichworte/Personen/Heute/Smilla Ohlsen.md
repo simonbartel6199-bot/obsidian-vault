@@ -4,7 +4,7 @@ welt: "[[Firbrook]]"
 aliases: []
 alter: 17
 viertel: ["[[Fischerwiek]]"]
-organisation: []
+organisation: ["[[Agatha-MacCorquodale-Schulen]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -13,14 +13,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-17 Jahre · Schülerin am MacCorquodale-Gymnasium · Altwiek · Fischerwiek
+17 Jahre · Schülerin am MacCorquodale-Gymnasium · Altwiek · Fischerwiek, Agatha-MacCorquodale-Schulen
 
 ## Stichworte
 - war mit neun die Lucia der Grundschule und trägt die Lichterkrone bis heute für die Kleinen zur Probe
 - Arbeitet samstags im Gasthaus Zum Netz und will Bootsbauerin werden, wenn Ubbo Martensen sie lässt
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Jarno Nommensen]] · [[Ronja Tierney]] · [[Ubbo Martensen]]
+- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Jarno Nommensen]] · [[Ronja Tierney]] · [[Ubbo Martensen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Altwiek]]

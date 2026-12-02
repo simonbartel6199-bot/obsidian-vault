@@ -4,7 +4,7 @@ welt: "[[Firbrook]]"
 aliases: []
 alter: 28
 viertel: ["[[Neelville]]"]
-organisation: []
+organisation: ["[[Agatha-MacCorquodale-Schulen]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -13,14 +13,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-28 Jahre · Lehrerin am MacCorquodale-Gymnasium · Gassen · Neelville
+28 Jahre · Lehrerin am MacCorquodale-Gymnasium · Gassen · Neelville, Agatha-MacCorquodale-Schulen
 
 ## Stichworte
 - fährt jeden Morgen mit der RB in die Stadt und hat die Hälfte der Jugendlichen aus Neelville in ihrer Klasse
 - Spielt Trompete in der Blaskapelle von Dirk Tator
 
 ## Verbunden mit
-- [[Neelville]] · [[Dirk Tator]]
+- [[Neelville]] · [[Agatha-MacCorquodale-Schulen]] · [[Dirk Tator]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Gassen]]

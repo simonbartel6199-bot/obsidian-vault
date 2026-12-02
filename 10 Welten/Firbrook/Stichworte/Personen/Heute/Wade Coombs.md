@@ -4,7 +4,7 @@ welt: "[[Firbrook]]"
 aliases: []
 alter: 52
 viertel: ["[[Glenhaven]]"]
-organisation: []
+organisation: ["[[Freiwillige Feuerwehr Glenhaven]]"]
 quelle: ["Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -13,12 +13,12 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Gerätewart · Glenhaven
+52 Jahre · Gerätewart · Glenhaven, Freiwillige Feuerwehr Glenhaven
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Glenhaven]]
+- [[Glenhaven]] · [[Freiwillige Feuerwehr Glenhaven]]
 
 ## Fundstellen
 - [[Ortsband_Glenhaven#Die Dorfwehr]]

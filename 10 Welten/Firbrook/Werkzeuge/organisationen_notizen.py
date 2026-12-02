@@ -3,7 +3,10 @@
 
 Liest die Angaben je Organisation aus ORGS, prüft jedes Stichwort wörtlich
 gegen seinen Band (Fettdruck entfernt), sammelt die Personen aus personen.json
-und schreibt die Notizen nach Stichworte/Organisationen/.
+und schreibt die Notizen nach Stichworte/Organisationen/ (Vereine nach
+Stichworte/Vereine und Ligen/). Stichworte stehen entweder wörtlich im
+Hauptband oder als (Band, Text). Hat eine Organisation keinen eigenen Band,
+sucht `suche` (regulärer Ausdruck) die Fundstellen in allen Bänden.
 Notizen mit dem Tag `handgepflegt` werden nicht überschrieben.
 Aufruf: python3 organisationen_notizen.py   (nach personen.py)
 """
@@ -12,7 +15,10 @@ import json, os, re, sys
 HIER = os.path.dirname(os.path.abspath(__file__))
 WELT = os.path.dirname(HIER)
 BAND = os.path.join(WELT, 'claude')
-ZIEL = os.path.join(WELT, 'Stichworte', 'Organisationen')
+STICH = os.path.join(WELT, 'Stichworte')
+sys.path.insert(0, HIER)
+from orgregeln import orgs_von
+VEREINE = {'Firbrook Athletic 1900', 'Firbrook HK'}  # Ordner „Vereine und Ligen“
 
 # typ, aliases, Bände (erster = Hauptband), Kurz, Stichworte (wörtlich im Hauptband), Verbunden mit
 ORGS = [
@@ -82,47 +88,201 @@ ORGS = [
    '1931 von der Sportlehrerin Astrid Momsen als Fischerwiek Håndboldklub, im Gasthaus Zum Netz',
    'Vorsitzende Bente Kjeldsen; Geschäftsführer der Spielbetriebs-GmbH Kjell Sandberg'],
   verbunden=['Fischerwiek', 'Astrid Momsen', 'Bente Kjeldsen', 'IK Skarvik']),
+ # --- ab hier: Organisationen ohne eigenen Band; Stichworte als (Band, Text), Fundstellen per Suche ---
+ dict(name='Polizeiinspektion', art='Polizei', ordner='Organisationen', nummer='ST-37',
+  aliases=['Polizei', 'Stadtwache'], baende=['Viertelband_Nord', 'Gebaeudefuehrer', 'Stadtbuch'],
+  zeit='Stadtwache seit 1848, Amtshaus 1891',
+  kurz='Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unterstadt; ein eigener Organisationsband ist vorgemerkt.',
+  stichworte=[('Gebaeudefuehrer', 'Nach der Abdankung des Fürsten stellt die Stadt eine eigene Wache auf, zuerst im Rathaus'),
+   ('Gebaeudefuehrer', 'Kommandant Clermont Mostyn bekommt ein eigenes Haus an der Ategnatastraße, mit Hof und Ställen'),
+   ('Viertelband_Nord', 'das Amtshaus von 1891 aus grauem Kalkstein, mit Uhr und Wappen im Giebel und der blauen Laterne über der Tür, die die ganze Nacht brennt'),
+   ('Viertelband_Nord', 'Ategnatastraße 2'),
+   ('Gebaeudefuehrer', 'die Ställe im Hof sind die Fahrzeughalle'),
+   ('Viertelband_Nord', 'Wach- und Streifendienst rund um die Uhr in fünf Schichten, dazu Kriminalpolizei und Verwaltung; zuständig für Stadt und Dörfer mit zusammen über 40.000 Einwohnern und vielen Gästen'),
+   ('Organisationsband_Stadtverwaltung', 'nachts übernimmt die Polizei, was tags der Vollzugsdienst tut')],
+  suche=r'Polizei', verbunden=['Unterstadt', 'Stadtverwaltung Firbrook', 'Clermont Mostyn']),
+ dict(name='Bergwacht', art='Rettung', ordner='Organisationen',
+  aliases=[], baende=['Geschichtsbuch', 'Stadtbuch', 'Organisationsband_Rettungsdienst'],
+  zeit='gegründet 1951',
+  kurz='Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwinter 1951; Band und Standort sind offen.',
+  stichworte=[('Geschichtsbuch', 'Der Bergführer Rory MacAskill zieht mit Freiwilligen, Sonden und Schaufeln von Hang zu Hang und holt in diesem Winter dreiundzwanzig Menschen lebend aus dem Schnee'),
+   ('Geschichtsbuch', 'Im Frühjahr gründet er mit ihnen die Bergwacht'),
+   ('Gebaeudefuehrer', 'Rory MacAskill und die neue Bergwacht bauen zwei Schutzhütten aus Stein mit Winterraum'),
+   ('Stadtbuch', 'seit dem Lawinenwinter 1951; Rettung im Gebirge, auf Almen, Pisten und an den Pässen'),
+   ('Organisationsband_Rettungsdienst', 'Im Gelände abseits der Straße rettet die Bergwacht und übergibt die Patienten am nächsten mit dem Fahrzeug erreichbaren Punkt an den Rettungsdienst'),
+   ('Geschichtsbuch', 'Alastair MacGlashan, der Leiter der Bergwacht, versorgt es mit seinen Leuten zu Fuß und mit dem Hubschrauber mit Brot, Medikamenten und Heizöl')],
+  suche=r'Bergwacht', verbunden=['Rory MacAskill', 'Alastair MacGlashan', 'Rettungsdienst der Stadt', 'Freiwillige Feuerwehr der Stadt', 'Glenhaven']),
+ dict(name='Freiwillige Feuerwehr Glenhaven', art='Feuerwehr', ordner='Organisationen',
+  aliases=['Dorfwehr Glenhaven'], baende=['Ortsband_Glenhaven', 'Fuhrparkdokument_Feuerwehr'], zeit='',
+  kurz='Eigene Freiwillige Feuerwehr des Dorfs Glenhaven.',
+  stichworte=[('Ortsband_Glenhaven', 'eigene Freiwillige Feuerwehr mit eigenem Feuerwehrhaus (GF DK-04)'),
+   ('Ortsband_Glenhaven', 'rund 26; viel für 480 Einwohner'),
+   ('Ortsband_Glenhaven', 'Wehrführer Duncan Rideout (46), Stellvertreterin Kendra Penney (33), Gerätewart Wade Coombs (52)'),
+   ('Ortsband_Glenhaven', 'jeden zweiten Mittwoch ab 19:30 im Feuerwehrhaus'),
+   ('Ortsband_Glenhaven', 'StLF 20/25'), ('Ortsband_Glenhaven', 'TLF 3000-V')],
+  suche={'Ortsband_Glenhaven': r'Wehr|Feuerwehrhaus', 'Organisationsband_Feuerwehr': r'Glenhaven', 'Fuhrparkdokument_Feuerwehr': r'Glenhaven', 'Gebaeudefuehrer': r'DK-04'},
+  verbunden=['Glenhaven', 'Freiwillige Feuerwehr der Stadt']),
+ dict(name='Freiwillige Feuerwehr Neelville', art='Feuerwehr', ordner='Organisationen',
+  aliases=['Dorfwehr Neelville'], baende=['Ortsband_Neelville', 'Fuhrparkdokument_Feuerwehr'], zeit='gegründet nach dem Brand von 1755',
+  kurz='Eigene Freiwillige Feuerwehr des Dorfs Neelville.',
+  stichworte=[('Ortsband_Neelville', 'eigene Freiwillige Feuerwehr mit eigenem Feuerwehrhaus am Anger (GF DV-04), gegründet nach dem Brand von 1755'),
+   ('Ortsband_Neelville', 'rund 24; im Alltag rückt das LF mit einer Staffel aus'),
+   ('Ortsband_Neelville', 'Wehrführer Leif Ohrt (58), Stellvertreterin Freya Wiese (35), Gerätewart Lars Detlefsen (47)'),
+   ('Ortsband_Neelville', 'jeden zweiten Montag ab 19:30 im Feuerwehrhaus'), ('Ortsband_Neelville', 'LF 16-TS')],
+  suche={'Ortsband_Neelville': r'Wehr|Feuerwehrhaus', 'Organisationsband_Feuerwehr': r'Neelville', 'Fuhrparkdokument_Feuerwehr': r'Neelville', 'Gebaeudefuehrer': r'DV-04'},
+  verbunden=['Neelville', 'Freiwillige Feuerwehr der Stadt']),
+ dict(name='Freiwillige Feuerwehr Candlewick', art='Feuerwehr', ordner='Organisationen',
+  aliases=['Dorfwehr Candlewick'], baende=['Ortsband_Candlewick', 'Fuhrparkdokument_Feuerwehr'], zeit='Feuerwehrhaus von 1893',
+  kurz='Eigene Freiwillige Feuerwehr des Dorfs Candlewick.',
+  stichworte=[('Ortsband_Candlewick', 'eigene Freiwillige Feuerwehr im Feuerwehrhaus aus gelbem Backstein von 1893 an der Main Street (GF BS-05)'),
+   ('Ortsband_Candlewick', 'das TLF fasst höchstens 1/2; die übrigen Aktiven rücken zu Fuß nach'),
+   ('Ortsband_Candlewick', 'Wehrführer Callum Strachan (52), Stellvertreterin Mairi Lowther (38), Gerätewart Garth Moffat (61)'),
+   ('Ortsband_Candlewick', 'jeden zweiten Donnerstag ab 19:30 im Feuerwehrhaus'), ('Ortsband_Candlewick', 'TLF 4000'),
+   ('Ortsband_Candlewick', 'einen Einsatzplan für den Stollen')],
+  suche={'Ortsband_Candlewick': r'Wehr|Feuerwehrhaus', 'Organisationsband_Feuerwehr': r'Candlewick', 'Fuhrparkdokument_Feuerwehr': r'Candlewick', 'Gebaeudefuehrer': r'BS-05'},
+  verbunden=['Candlewick', 'Freiwillige Feuerwehr der Stadt', 'Freiwillige Feuerwehr Glenhaven']),
+ dict(name='Abtei St. Johannes', art='Kloster', ordner='Organisationen', nummer='ST-30',
+  aliases=['Kloster', 'Abtei', 'Abtei St. Johannes im Tal', 'Konvent'], baende=['Bauwerksbuch_Kloster', 'Gebaeudefuehrer', 'Geschichtsbuch'],
+  zeit='am Mühlkanal seit 1096–1130',
+  kurz='Benediktinerabtei in Klosterbrunn mit rund 60 Mönchen; Bau und Gelände stehen im Bauwerksbuch Kloster.',
+  stichworte=[('Bauwerksbuch_Kloster', 'Abtei St. Johannes im Tal, nach ihrem Patron Johannes dem Täufer'),
+   ('Bauwerksbuch_Kloster', 'Kloster eines Konvents von rund 60 Mönchen; Kirche zugleich Kirche von Klosterbrunn; Isla-Hochschule für Theologie; Gästehaus; Besucherzentrum mit Laden und Café'),
+   ('Bauwerksbuch_Kloster', 'Rund 60 Mönche leben hier nach der Regel des heiligen Benedikt, geleitet vom Abt; heute ist es Abt Ciarán'),
+   ('Bauwerksbuch_Kloster', 'Abt Ilbert, einer der Überlebenden, erklärt den Hang zum Ort für Einsiedler, nicht für ein Kloster, und baut das Kloster am Mühlkanal neu, romanisch'),
+   ('Bauwerksbuch_Kloster', 'Abt Étienne lässt sie Stück für Stück durch die heutige ersetzen, in englischer Spätgotik'),
+   ('Organisationsband_Stadtverwaltung', 'der Friedhof auf dem Klostergelände gehört allein dem Kloster')],
+  suche=r'Abtei|Konvent|\bAbt\b', verbunden=['Klosterbrunn', 'Isla-Hochschule', 'Orden des heiligen Johannes', 'Abt Ciarán', 'Abt Ilbert', 'Abt Étienne']),
+ dict(name='Orden des heiligen Johannes', art='Ritterorden', ordner='Organisationen',
+  aliases=['Ordensritter', 'Kommende', 'Ordensbrüder'], baende=['Geschichtsbuch'], zeit='um 1170–1811',
+  kurz='Ritterorden, der um 1170 Hospiz und Kommende im Tal gründete und 1811 das Tal verließ.',
+  stichworte=[('Geschichtsbuch', 'ein Ritter des Ordens des heiligen Johannes, der Pilger und Kranke pflegt und schützt'),
+   ('Geschichtsbuch', 'gründet er am Salzpass ein Hospiz für Pilger, Säumer und Kranke'),
+   ('Geschichtsbuch', 'die weißen Kreuze auf rotem Grund vor der Brust'),
+   ('Geschichtsbuch', 'die Ordensritter pflegen die Verwundeten aller Seiten'),
+   ('Geschichtsbuch', 'die Ordensritter vermitteln den Frieden, der Zoll geht zur Hälfte an die Stadt'),
+   ('Geschichtsbuch', 'Im Jahr 1811 hebt er die Kommende des Ordens auf'),
+   ('Geschichtsbuch', 'Nach über sechshundert Jahren verlassen die letzten Ordensritter das Tal')],
+  suche=r'Ordensritter|Ordensbr|Kommende|Komtur', verbunden=['Bruder Baudri', 'Herluin', 'Florent', 'Abtei St. Johannes']),
+ dict(name='Bistum', art='Kirche', ordner='Organisationen',
+  aliases=['Domkapitel', 'Bischof'], baende=['Bauwerksbuch_Kathedrale', 'Geschichtsbuch'], zeit='seit um 1240',
+  kurz='Bistum des Tals mit der Kathedrale St. Nikolaus als Bischofskirche; sein Name ist offen.',
+  stichworte=[('Geschichtsbuch', 'Um 1240 kommt er als Bischof zurück'),
+   ('Bauwerksbuch_Kathedrale', 'vertreten durch das Domkapitel'),
+   ('Bauwerksbuch_Kathedrale', 'Das Bistumswappen ist gespalten'),
+   ('Bauwerksbuch_Kathedrale', 'Domkapitel, Dompropst, Domorganist, Domkapellmeister, Küster, Dombauhütte mit Steinmetzen'),
+   ('Bauwerksbuch_Kathedrale', 'Bischöfe tragen keinen Familiennamen'),
+   ('Bauwerksbuch_Kathedrale', 'Camulogenos, der erste Bischof, legt mit Iantumara den Grundstein')],
+  suche=r'Bistum|Domkapitel|Bischof', verbunden=['Kathedrale St. Nikolaus', 'Bischof Camulogenos', 'Abtei St. Johannes']),
+ dict(name='Isla-Hochschule', art='Hochschule', ordner='Organisationen', nummer='ST-30',
+  aliases=['Hochschule', 'Isla-Hochschule für Theologie'], baende=['Bauwerksbuch_Kloster', 'Viertelband_Nordwest'], zeit='gegründet 1923',
+  kurz='Hochschule für Theologie der Abtei St. Johannes in Klosterbrunn.',
+  stichworte=[('Bauwerksbuch_Kloster', 'Die Isla-Hochschule für Theologie liegt in der Nordwestecke des Bezirks an der Straße'),
+   ('Bauwerksbuch_Kloster', 'Abt Aodh gründete sie 1923 aus der Klosterschule und gab ihr den Namen der Isla, die dort 1763 die Mädchen unterrichtete'),
+   ('Bauwerksbuch_Kloster', 'College-Hof in englischer Spätgotik und Tudor gebaut'),
+   ('Bauwerksbuch_Kloster', 'Zwei Wappenschilde zeigen ein goldenes Kreuz auf Blau und ein offenes Buch auf Rot, also Glaube und Wissen'),
+   ('Viertelband_Nordwest', 'rund 40: Dozentinnen und Dozenten, Bibliothek, Verwaltung'),
+   ('Viertelband_Nordwest', 'rund 40–60 im Wohnheim am Kloster')],
+  suche=r'Isla-Hochschule', verbunden=['Abtei St. Johannes', 'Klosterbrunn', 'Abt Aodh', 'Isla']),
+ dict(name='Agatha-MacCorquodale-Schulen', art='Schule', ordner='Organisationen', nummer='ST-27',
+  aliases=['die MacCorquodale', 'Schulzentrum', 'MacCorquodale-Gymnasium', 'MacCorquodale-Realschule', 'Grundschule Fischerwiek'],
+  baende=['Viertelband_West', 'Gebaeudefuehrer'], zeit='Schulpalast 1912, Grundschule 1928',
+  kurz='Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundschule.',
+  stichworte=[('Viertelband_West', 'MacCorquodale-Gymnasium und MacCorquodale-Realschule für die ganze Stadt und die Dörfer und die Grundschule Fischerwiek'),
+   ('Viertelband_West', 'Direktorin Agatha MacCorquodale setzt im Rat ein Gymnasium und eine Realschule für Jungen und Mädchen durch'),
+   ('Viertelband_West', '1912 ist der Schulpalast aus Backstein fertig, 1928 kommt die Grundschule dazu, 1974 die Dreifeldhalle'),
+   ('Viertelband_West', 'Rund 2.850 Schülerinnen und Schüler und rund 200 Lehrkräfte in vier Bauten an einem Ort'),
+   ('Viertelband_West', 'Sveinssonstraße 7')],
+  suche=r'MacCorquodale|Schulzentrum', verbunden=['Fischerwiek', 'Agatha MacCorquodale', 'Stadtverwaltung Firbrook']),
+ dict(name='Stadtwerke', art='Unternehmen', ordner='Organisationen',
+  aliases=['Bauhof', 'Müllabfuhr', 'Stadtwerke mit Bauhof'], baende=['Stadtbuch', 'Viertelband_Ost'], zeit='',
+  kurz='Städtische Versorgung mit Wasser, Strom, Fernwärme und Müllabfuhr; ein Themenband Infrastruktur ist vorgemerkt.',
+  stichworte=[('Stadtbuch', 'Stadtwerke mit Wasser, Strom und Fernwärme (Themenband Infrastruktur, vorgemerkt)'),
+   ('Stadtbuch', 'Träger von allem sind die Stadtwerke'),
+   ('Stadtbuch', 'Müllabfuhr der Stadtwerke, Wertstoffhof an der Sveinssonstraße'),
+   ('Viertelband_Ost', 'deren Betriebshof vor dem Stadtrand an der Isabeaustraße liegt'),
+   ('Viertelband_Ost', 'Am Betriebshof 4'),
+   ('Themenband_Nahverkehr', 'von denen sie den Strom für Bahnen, Busse und Seilbahn beziehen')],
+  suche=r'Stadtwerk|Bauhof', verbunden=['Stadtverwaltung Firbrook', 'Firbrooker Verkehrsbetriebe', 'Kirchacker']),
 ]
 
 
 def plain(t):
-    return t.replace('**', '').replace('*(Entwurf)*', '').replace('*(offen)*', '')
+    return re.sub(r'\s*\*\([^)]*\)\*', '', t).replace('**', '') if False else t.replace('**', '').replace('*(Entwurf)*', '').replace('*(offen)*', '')
 
 
-def ueberschriften(b):
-    out = []
-    for z in open(os.path.join(BAND, b + '.md'), encoding='utf-8'):
-        if z.startswith('## ') or z.startswith('# '):
-            h = re.sub(r'\s*\*\((?:Entwurf|offen)\)\*', '', z.lstrip('#').strip()).replace('**', '').strip()
-            out.append((z.startswith('# '), h))
+def clean(h):
+    h = re.sub(r'\s*\*\((?:Entwurf|offen)\)\*', '', h)
+    return h.replace('**', '').replace('*', '').strip()
+
+
+_cache = {}
+def text(b):
+    if b not in _cache:
+        _cache[b] = open(os.path.join(BAND, b + '.md'), encoding='utf-8').read()
+    return _cache[b]
+
+
+def kapitel(b):
+    return [clean(z.lstrip('#')) for z in text(b).split('\n') if z.startswith('## ') and not z.startswith('## Gliederung')]
+
+
+def treffer(muster, nur=None):
+    """Band -> Liste der Überschriften (## oder ###), unter denen das Muster vorkommt.
+    muster ist ein regulärer Ausdruck oder ein dict Band -> Ausdruck."""
+    if isinstance(muster, dict):
+        nur = list(muster)
+    out = {}
+    for f in sorted(os.listdir(BAND)):
+        b = f[:-3]
+        if not f.endswith('.md') or (nur and b not in nur) or b.startswith('Namensregister'):
+            continue
+        h = None; hs = []
+        for z in text(b).split('\n'):
+            m = muster[b] if isinstance(muster, dict) else muster
+            if re.match(r'^#{2,3} ', z):
+                h = clean(z.lstrip('#'))
+                if re.search(m, z) and h not in hs: hs.append(h)
+                continue
+            if h and re.search(m, z) and h not in hs:
+                hs.append(h)
+        if hs:
+            out[b] = hs
     return out
 
 
 def main():
     P = json.load(open(os.path.join(HIER, 'personen.json'), encoding='utf-8'))
-    os.makedirs(ZIEL, exist_ok=True)
     fehler = 0
     for o in ORGS:
-        haupt = plain(open(os.path.join(BAND, o['baende'][0] + '.md'), encoding='utf-8').read())
+        ordner = 'Vereine und Ligen' if o['name'] in VEREINE else 'Organisationen'
+        ziel = os.path.join(STICH, ordner); os.makedirs(ziel, exist_ok=True)
+        stw = []
         for s in o['stichworte']:
-            if s not in haupt:
-                print('FEHLT im Band:', o['name'], '|', s); fehler += 1
+            b, s = s if isinstance(s, tuple) else (o['baende'][0], s)
+            if s not in plain(text(b)):
+                print('FEHLT im Band:', o['name'], '|', b, '|', s); fehler += 1
+            stw.append(s)
         pers = {}
         for p in P:
-            if p['band'] in o['baende']:
+            if o['name'] in orgs_von(p):
                 pers.setdefault(p['name'], p)
-        pfad = os.path.join(ZIEL, o['name'] + '.md')
+        pfad = os.path.join(ziel, o['name'] + '.md')
         if os.path.exists(pfad) and 'handgepflegt' in open(pfad, encoding='utf-8').read().split('---')[1]:
             print('übersprungen (handgepflegt):', o['name']); continue
+        quellen = list(o['baende'])
+        fund = treffer(o['suche'], o.get('nur')) if o.get('suche') else {}
+        for b in fund:
+            if b not in quellen: quellen.append(b)
         fm = ['---', 'typ: organisation', 'welt: "[[Firbrook]]"',
               'aliases: ' + json.dumps(o['aliases'], ensure_ascii=False),
               'art: ' + o['art'],
+              *(['nummer: ' + o['nummer']] if o.get('nummer') else []),
               *(['zeit: "' + o['zeit'] + '"'] if o['zeit'] else []),
               'quelle: ' + json.dumps(o['baende'], ensure_ascii=False),
               'tags: [firbrook, stichwort, organisation, entwurf]', '---']
         body = ['# ' + o['name'], '',
                 '*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*', '',
-                '## Kurz', o['kurz'], '', '## Stichworte'] + ['- ' + s for s in o['stichworte']]
+                '## Kurz', o['kurz'], '', '## Stichworte'] + ['- ' + s for s in stw]
         body += ['', '## Verbunden mit', '- ' + ' · '.join('[[' + v + ']]' for v in o['verbunden'])]
         if pers:
             body += ['', f'## Personen ({len(pers)})']
@@ -131,13 +291,23 @@ def main():
                 rolle = p['rolle'].rstrip('.').strip()
                 body.append(f"- [[{n}]] ({p['alter']})" + (' · ' + rolle if rolle else ''))
         body += ['', '## Fundstellen']
-        for b in o['baende']:
-            hs = ueberschriften(b)
-            body.append(f'- [[{b}]]')
-            if b == o['baende'][0]:
-                body += [f'  - [[{b}#{h}]]' for top, h in hs if not top and not h.startswith('Gliederung')]
+        if fund:
+            for b in quellen:
+                if b in fund:
+                    body.append(f'- [[{b}]]')
+                    body += [f'  - [[{b}#{h}]]' for h in fund[b][:12]]
+                    if len(fund[b]) > 12: body.append(f'  - … und {len(fund[b]) - 12} weitere Abschnitte')
+        else:
+            for b in o['baende']:
+                body.append(f'- [[{b}]]')
+                if b == o['baende'][0]:
+                    body += [f'  - [[{b}#{h}]]' for h in kapitel(b)]
+        # alte Fassung in anderem Ordner entfernen
+        for alt in ('Organisationen', 'Vereine und Ligen'):
+            ap = os.path.join(STICH, alt, o['name'] + '.md')
+            if alt != ordner and os.path.exists(ap): os.remove(ap)
         open(pfad, 'w', encoding='utf-8').write('\n'.join(fm + body) + '\n')
-        print('geschrieben:', o['name'], f'({len(pers)} Personen)')
+        print('geschrieben:', ordner + '/' + o['name'], f'({len(pers)} Personen, {sum(map(len, fund.values()))} Fundstellen)')
     sys.exit(1 if fehler else 0)
 
 

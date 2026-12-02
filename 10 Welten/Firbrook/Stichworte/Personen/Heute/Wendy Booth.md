@@ -4,7 +4,7 @@ welt: "[[Firbrook]]"
 aliases: []
 alter: 66
 viertel: ["[[Klosterbrunn]]"]
-organisation: []
+organisation: ["[[Isla-Hochschule]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -13,13 +13,13 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-66 Jahre · Pförtnerin der Hochschule · Kloster und Hochschule · Klosterbrunn
+66 Jahre · Pförtnerin der Hochschule · Kloster und Hochschule · Klosterbrunn, Isla-Hochschule
 
 ## Stichworte
 - sitzt seit dreißig Jahren in der Loge an der Torhalle, kennt jeden Studierenden seit 1996 beim Vornamen und poliert die Ecke am Buch der Isla nie, „weil sie die Prüfungen sonst nicht bestehen“
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Sabine Metcalfe]]
+- [[Klosterbrunn]] · [[Isla-Hochschule]] · [[Sabine Metcalfe]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]

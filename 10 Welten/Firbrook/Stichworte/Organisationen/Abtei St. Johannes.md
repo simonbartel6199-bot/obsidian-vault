@@ -1,0 +1,87 @@
+---
+typ: organisation
+welt: "[[Firbrook]]"
+aliases: ["Kloster", "Abtei", "Abtei St. Johannes im Tal", "Konvent"]
+art: Kloster
+nummer: ST-30
+zeit: "am Mühlkanal seit 1096–1130"
+quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch"]
+tags: [firbrook, stichwort, organisation, entwurf]
+---
+# Abtei St. Johannes
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Benediktinerabtei in Klosterbrunn mit rund 60 Mönchen; Bau und Gelände stehen im Bauwerksbuch Kloster.
+
+## Stichworte
+- Abtei St. Johannes im Tal, nach ihrem Patron Johannes dem Täufer
+- Kloster eines Konvents von rund 60 Mönchen; Kirche zugleich Kirche von Klosterbrunn; Isla-Hochschule für Theologie; Gästehaus; Besucherzentrum mit Laden und Café
+- Rund 60 Mönche leben hier nach der Regel des heiligen Benedikt, geleitet vom Abt; heute ist es Abt Ciarán
+- Abt Ilbert, einer der Überlebenden, erklärt den Hang zum Ort für Einsiedler, nicht für ein Kloster, und baut das Kloster am Mühlkanal neu, romanisch
+- Abt Étienne lässt sie Stück für Stück durch die heutige ersetzen, in englischer Spätgotik
+- der Friedhof auf dem Klostergelände gehört allein dem Kloster
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Isla-Hochschule]] · [[Orden des heiligen Johannes]] · [[Abt Ciarán]] · [[Abt Ilbert]] · [[Abt Étienne]]
+
+## Personen (5)
+- [[Bruder Dominic]] (48) · Braumeister
+- [[Bruder Gregory]] (62) · Klosterladen
+- [[Bruder Jonte]] (22) · Novize
+- [[Rosemary Lennox]] (64) · Köchin der Klosterstube
+- [[Bruder Lionel]] (53) · Gästepater
+
+## Fundstellen
+- [[Bauwerksbuch_Kloster]]
+  - [[Bauwerksbuch_Kloster#Steckbrief]]
+  - [[Bauwerksbuch_Kloster#Kirche]]
+  - [[Bauwerksbuch_Kloster#2 · Klosterkirche]]
+  - [[Bauwerksbuch_Kloster#Westfassade]]
+  - [[Bauwerksbuch_Kloster#Innenraum als Rundgang]]
+  - [[Bauwerksbuch_Kloster#Ausstattung]]
+  - [[Bauwerksbuch_Kloster#4 · Kapitelsaal]]
+  - [[Bauwerksbuch_Kloster#5 · Ostflügel mit Dormitorium]]
+  - [[Bauwerksbuch_Kloster#7 · Westflügel mit Gästehaus]]
+  - [[Bauwerksbuch_Kloster#8 · Abtshaus]]
+  - [[Bauwerksbuch_Kloster#9 · Hochschule]]
+  - [[Bauwerksbuch_Kloster#10 · Gärten und Kanaltor]]
+  - … und 2 weitere Abschnitte
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-17 · Bibliothek · A]]
+  - [[Gebaeudefuehrer#ST-30 · Kloster · G]]
+  - [[Gebaeudefuehrer#ST-31 · Krankenhaus · A]]
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Zeitleiste]]
+  - [[Geschichtsbuch#Die Lawine am Kloster]]
+  - [[Geschichtsbuch#Die Kinder der Ategnata]]
+  - [[Geschichtsbuch#Das Kloster der Normannen]]
+  - [[Geschichtsbuch#Das Bistum]]
+  - [[Geschichtsbuch#Das Kloster wächst (1480–1530)]]
+  - [[Geschichtsbuch#Die Hexenprozesse (1591–1597)]]
+  - [[Geschichtsbuch#Die Klosterschule (1763)]]
+  - [[Geschichtsbuch#Die Klosterstube und der Erntewagen (1817)]]
+  - [[Geschichtsbuch#Die Hochschule (1923)]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Glaube]]
+- [[Terminregister]]
+  - [[Terminregister#Wöchentlich]]
+  - [[Terminregister#Monatlich und vierteljährlich]]
+  - [[Terminregister#Advent und Weihnachten]]
+  - [[Terminregister#Sommer]]
+- [[Vereinsbuch_Fussball]]
+  - [[Vereinsbuch_Fussball#Der Verein · Firbrook Athletic 1900 e. V.]]
+  - [[Vereinsbuch_Fussball#Steckbrief]]
+- [[Vereinsbuch_Handball]]
+  - [[Vereinsbuch_Handball#Kapitel 2 · Geschichte]]
+  - [[Vereinsbuch_Handball#Kapitel 5 · Vereinsstruktur]]
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#Weihnachten 1094 · Die Lawine]]
+  - [[Viertelband_Nordwest#1566 und 1591–1597 · Pest und Hexenprozesse]]
+  - [[Viertelband_Nordwest#1763 · Die Klosterschule]]
+  - [[Viertelband_Nordwest#1811–1817 · Krankenpflege und Klosterstube]]
+  - [[Viertelband_Nordwest#Die Straßen]]
+  - [[Viertelband_Nordwest#7 · Infrastruktur und Versorgung]]

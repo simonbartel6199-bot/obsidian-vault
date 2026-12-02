@@ -4,7 +4,7 @@ welt: "[[Firbrook]]"
 aliases: []
 alter: 59
 viertel: ["[[Fischerwiek]]"]
-organisation: []
+organisation: ["[[Agatha-MacCorquodale-Schulen]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -13,14 +13,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-59 Jahre · Sportlehrer am Gymnasium · Schulzentrum · Fischerwiek
+59 Jahre · Sportlehrer am Gymnasium · Schulzentrum · Fischerwiek, Agatha-MacCorquodale-Schulen
 
 ## Stichworte
 - steht seit dreißig Jahren in der Dreifeldhalle und auf der 400-m-Bahn und kennt die Bestzeit jedes Jahrgangs
 - Pfeift mit einer Trillerpfeife von 1987 und lässt im Winter die Klassen auf der Loipe am Ulfsring laufen
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Craig Cunningham]]
+- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Craig Cunningham]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]

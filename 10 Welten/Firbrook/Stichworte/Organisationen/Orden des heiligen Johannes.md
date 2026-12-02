@@ -1,0 +1,59 @@
+---
+typ: organisation
+welt: "[[Firbrook]]"
+aliases: ["Ordensritter", "Kommende", "Ordensbrüder"]
+art: Ritterorden
+zeit: "um 1170–1811"
+quelle: ["Geschichtsbuch"]
+tags: [firbrook, stichwort, organisation, entwurf]
+---
+# Orden des heiligen Johannes
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Ritterorden, der um 1170 Hospiz und Kommende im Tal gründete und 1811 das Tal verließ.
+
+## Stichworte
+- ein Ritter des Ordens des heiligen Johannes, der Pilger und Kranke pflegt und schützt
+- gründet er am Salzpass ein Hospiz für Pilger, Säumer und Kranke
+- die weißen Kreuze auf rotem Grund vor der Brust
+- die Ordensritter pflegen die Verwundeten aller Seiten
+- die Ordensritter vermitteln den Frieden, der Zoll geht zur Hälfte an die Stadt
+- Im Jahr 1811 hebt er die Kommende des Ordens auf
+- Nach über sechshundert Jahren verlassen die letzten Ordensritter das Tal
+
+## Verbunden mit
+- [[Bruder Baudri]] · [[Herluin]] · [[Florent]] · [[Abtei St. Johannes]]
+
+## Fundstellen
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Zeitleiste]]
+  - [[Geschichtsbuch#Das Hospiz und der Orden]]
+  - [[Geschichtsbuch#Der Wolf am Pilgrims Pass (1203–1205)]]
+  - [[Geschichtsbuch#Das Kreuz (1245–1250)]]
+  - [[Geschichtsbuch#Die Totenmatten (1253)]]
+  - [[Geschichtsbuch#Drogo le Noir (1261)]]
+  - [[Geschichtsbuch#Das Bistum]]
+  - [[Geschichtsbuch#Der Säumerkrieg (1312–1316)]]
+  - [[Geschichtsbuch#Die Pest (1349)]]
+  - [[Geschichtsbuch#Die Lawine am Hospiz (1478)]]
+  - [[Geschichtsbuch#Die Hexenprozesse (1591–1597)]]
+  - [[Geschichtsbuch#Das Ende der Kommende (1811)]]
+  - … und 1 weitere Abschnitte
+- [[Bauwerksbuch_Kloster]]
+  - [[Bauwerksbuch_Kloster#Der Bau in Etappen]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-30 · Kloster · G]]
+  - [[Gebaeudefuehrer#ST-56 · Monument der Totenmatten · A]]
+- [[Organisationsband_Rettungsdienst]]
+  - [[Organisationsband_Rettungsdienst#2 · Geschichte]]
+- [[Ortsband_Neelville]]
+  - [[Ortsband_Neelville#1253 und 1388 — Niederlage und Verrat]]
+- [[Viertelband_Gartenfeld]]
+  - [[Viertelband_Gartenfeld#1253 · Die Felder vor der Stadt]]
+  - [[Viertelband_Gartenfeld#Die Straßen]]
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#1566 und 1591–1597 · Pest und Hexenprozesse]]
+  - [[Viertelband_Nordwest#1811–1817 · Krankenpflege und Klosterstube]]
+  - [[Viertelband_Nordwest#Was vom früheren Gewerbe bleibt]]

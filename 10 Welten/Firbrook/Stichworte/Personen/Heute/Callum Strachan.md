@@ -4,7 +4,7 @@ welt: "[[Firbrook]]"
 aliases: []
 alter: 52
 viertel: ["[[Candlewick]]"]
-organisation: []
+organisation: ["[[Freiwillige Feuerwehr Candlewick]]"]
 quelle: ["Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -13,12 +13,12 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Wehrführer · Candlewick
+52 Jahre · Wehrführer · Candlewick, Freiwillige Feuerwehr Candlewick
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Candlewick]]
+- [[Candlewick]] · [[Freiwillige Feuerwehr Candlewick]]
 
 ## Fundstellen
 - [[Ortsband_Candlewick#Die Dorfwehr]]

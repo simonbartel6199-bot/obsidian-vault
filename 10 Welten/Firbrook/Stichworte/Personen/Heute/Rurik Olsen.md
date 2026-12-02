@@ -4,7 +4,7 @@ welt: "[[Firbrook]]"
 aliases: []
 alter: 17
 viertel: ["[[Glenhaven]]", "[[Fischerwiek]]"]
-organisation: []
+organisation: ["[[Agatha-MacCorquodale-Schulen]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Buch_der_Menschen_Firbrook", "Ortsband_Glenhaven", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -13,7 +13,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-17 Jahre · Schüler am MacCorquodale-Gymnasium · Schüler am Gymnasium · Hintergassen · Schulzentrum · Glenhaven, Fischerwiek
+17 Jahre · Schüler am MacCorquodale-Gymnasium · Schüler am Gymnasium · Hintergassen · Schulzentrum · Glenhaven, Fischerwiek, Agatha-MacCorquodale-Schulen
 
 ## Stichworte
 - fährt jeden Morgen mit der Linie 2 in die Fischerwiek und spielt Gitarre in der Band im Jugendzentrum (Buch der Menschen Firbrook, Fischerwiek)
@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat noch nie einen Auftritt gehabt, aber schon drei Bandnamen
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Fischerwiek]] · [[Ebba Sander]] · [[Fenna Mitchell]] · [[Findlay Gibson]] · [[Gabrielle Pittman]] · [[Trevor Noseworthy]]
+- [[Glenhaven]] · [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Ebba Sander]] · [[Fenna Mitchell]] · [[Findlay Gibson]] · [[Gabrielle Pittman]] · [[Trevor Noseworthy]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hintergassen]]

@@ -4,7 +4,7 @@ welt: "[[Firbrook]]"
 aliases: []
 alter: 21
 viertel: ["[[Klosterbrunn]]"]
-organisation: []
+organisation: ["[[Isla-Hochschule]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -13,14 +13,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-21 Jahre · Studentin der Kirchenmusik · Kloster und Hochschule · Klosterbrunn
+21 Jahre · Studentin der Kirchenmusik · Kloster und Hochschule · Klosterbrunn, Isla-Hochschule
 
 ## Stichworte
 - übt nachts an der Orgel im Musiksaal und sonntags auf dem Lettner, wenn der Organist sie lässt
 - Spielt am Ende der Komplet manchmal einen Takt aus einem Weihnachtslied, und die Mönche tun so, als hätten sie es nicht gehört
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Bruder Lionel]]
+- [[Klosterbrunn]] · [[Isla-Hochschule]] · [[Bruder Lionel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]
