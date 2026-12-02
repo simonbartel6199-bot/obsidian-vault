@@ -1,0 +1,133 @@
+# Zahlenregister *(Entwurf)*
+
+**Zweck:** sammelt die Zahlen der Welt, damit jede Zahl an einer Stelle geprüft werden kann und nichts doppelt oder widersprüchlich angelegt wird.
+
+**Aufnahmekriterium:** jede Zahl, die in einem Kanondokument steht und an anderer Stelle wieder auftaucht oder etwas begründet; dazu die Zahlen, die dieses Register selbst führt (Einsatz- und Fallzahlen).
+
+**Felder je Eintrag:** Gegenstand · Wert · Einheit · Fundstelle im führenden Dokument. **Ein Register erklärt nicht, es verweist.** Summen werden gerechnet, nie fortgeschrieben; jede Summe nennt, woraus sie besteht.
+
+**Gliederung:** nach Sachgebiet.
+
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes. **Abkürzungen der Fundstellen:** SB = Stadtband · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · FP Fw = Fuhrparkdokument Feuerwehr · TB NV = Themenband Nahverkehr · PB Fw = Personenband Feuerwehr · ZR = dieses Register (führt selbst).
+
+*Eintragsregeln: `Leitfaden Register und Chroniken.md`, Abschnitt 2 · `Leitfaden Worldbuilding.md`, Abschnitt 6 und 7.*
+
+---
+
+## 1 · Bevölkerung
+
+| Gegenstand | Wert | Einheit | Fundstelle |
+|---|---|---|---|
+| Einwohner Altstadt | rund 7.000 | Einwohner | SB 1, 3 |
+| Einwohner Süd | rund 15.500 | Einwohner | SB 1, 3 |
+| Einwohner West | rund 5.000 | Einwohner | SB 1, 3 |
+| Einwohner Nordwest | rund 3.600 | Einwohner | SB 1, 3 |
+| Einwohner Nord | rund 4.300 | Einwohner | SB 1, 3 |
+| Einwohner Ost | rund 2.800 | Einwohner | SB 1, 3 |
+| **Einwohner der Stadt** (Altstadt 7.000 + Süd 15.500 + West 5.000 + Nordwest 3.600 + Nord 4.300 + Ost 2.800) | **38.200** | Einwohner | SB 1 |
+| Einwohner Glenhaven | rund 480 | Einwohner | SB 1 |
+| Einwohner Neelville | rund 560 | Einwohner | SB 1 |
+| Einwohner Candlewick | rund 100 | Einwohner | SB 1 |
+| Einwohner der Einzelhöfe | rund 20 | Einwohner | SB 1 |
+| **Einwohner des Tals** (Stadt 38.200 + Glenhaven 480 + Neelville 560 + Candlewick 100 + Einzelhöfe 20) | **39.360** | Einwohner | SB 1 |
+| Stadtgebiet | ca. 100,6 | km² | SB 1 |
+| Bebaute Stadt | ca. 16 | km² | SB 1 |
+| Dichte Stadtgebiet | rund 380 | Einwohner je km² | SB 1 |
+| Dichte bebaute Stadt | rund 2.400 | Einwohner je km² | SB 1 |
+
+## 2 · Feuerwehr
+
+### Personal
+
+| Gegenstand | Wert | Einheit | Fundstelle |
+|---|---|---|---|
+| Aktive, Stadtwehr (Hauptwache 100 + Wache Nordwest 18) | 118 | Personen | OB Fw 3, 6 |
+| Aktive, Hauptwache | 100 | Personen | OB Fw 3, 6 |
+| Aktive, Wache Nordwest | 18 | Personen | OB Fw 3, 6 |
+| Stufe 1, Hauptwache | 30 | Personen | OB Fw 3, 6 |
+| Jugendfeuerwehr | 25 | Jugendliche | OB Fw 8 |
+| Kinderfeuerwehr | 15 | Kinder | OB Fw 8 |
+| Ehrenabteilung | rund 30 | Personen | OB Fw 6, PB Fw 7 |
+| Funktionen je Einsatz mit allen Fahrzeugen, Hauptwache | 51 | Funktionen | OB Fw 3 |
+
+### Fahrzeuge und Gerät
+
+| Gegenstand | Wert | Einheit | Fundstelle |
+|---|---|---|---|
+| Fahrzeuge (Hauptwache 14 + Wache Nordwest 2 + Kommandowagen außerhalb der Halle 3) | 19 | Fahrzeuge | OB Fw 1, 5 |
+| Abrollbehälter | 11 | Behälter | OB Fw 4, 5 |
+| Rollcontainer (RW-K 5 + Rollcontainerlager 20) | 25 | Container | OB Fw 5 |
+| Fahrzeuge der Dorfwehren (Glenhaven 2 + Neelville 1 + Candlewick 1) | 4 | Fahrzeuge | OB Fw 13, FP Fw 2 |
+
+### Einsätze im Jahr *(führt dieses Register)*
+
+| Gegenstand | Wert | Einheit | Fundstelle |
+|---|---|---|---|
+| Brände | rund 90 | Einsätze | ZR |
+| Technische Hilfe | rund 240 | Einsätze | ZR |
+| Fehlalarme, vor allem Brandmeldeanlagen | rund 110 | Einsätze | ZR |
+| **Einsätze zusammen** (Brände 90 + Technische Hilfe 240 + Fehlalarme 110) | **rund 440** | Einsätze | ZR |
+| Brandsicherheitswachen, gesondert gezählt | rund 150 | Wachen | ZR |
+
+## 3 · Rettungsdienst
+
+### Personal
+
+| Gegenstand | Wert | Einheit | Fundstelle |
+|---|---|---|---|
+| Vollzeitstellen, hauptberuflich | rund 95 | Stellen | OB RD 3, 6 |
+| Hauptberufliche Kräfte | rund 125 | Personen | OB RD 6 |
+| Ehrenamtliche der Schnelleinsatzgruppen | 18 | Personen | OB RD 1, 6 |
+| Malteser Jugend | rund 20 | Kinder und Jugendliche | OB RD 8 |
+| Schulsanitätsdienst | rund 15 | Schülerinnen und Schüler | OB RD 8 |
+| Plätze im Freiwilligendienst | 6 | Plätze je Jahr | OB RD 8 |
+
+### Fahrzeuge
+
+| Gegenstand | Wert | Einheit | Fundstelle |
+|---|---|---|---|
+| Regelrettungsdienst (RTW 7 + S-RTW / ITW 1 + NEF 3 + MIC 1 + KTW 5 + KTW 4×4 1 + NKTW 3) | 21 | Fahrzeuge | OB RD 5 |
+| Schnelleinsatzgruppen (GW-San 2 + 4-Tragen-KTW 4×4 2 + GW-SEG Betreuung 1 + GW-Bt 1 + MTW 2 + MTW Dekon 4×4 1) | 9 | Fahrzeuge | OB RD 5 |
+| **Fahrzeuge zusammen** (Regelrettungsdienst 21 + Schnelleinsatzgruppen 9) | **30** | Fahrzeuge | OB RD 5 |
+| Rettungshubschrauber | 1 | Hubschrauber | OB RD 5 |
+
+### Einsätze im Jahr *(führt dieses Register)*
+
+Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt *(Gästezahlen offen)*.
+
+| Gegenstand | Wert | Einheit | Fundstelle |
+|---|---|---|---|
+| Notfallrettung (RTW und NKTW) | rund 4.200 | Einsätze | ZR |
+| davon mit Notarzt (NEF) | rund 1.150 | Einsätze | ZR |
+| MIC | rund 250 | Einsätze | ZR |
+| Krankentransport (KTW, auch RTW und NKTW) | rund 2.600 | Einsätze | ZR |
+| **Einsätze zusammen** (Notfallrettung 4.200 + Krankentransport 2.600) | **rund 6.800** | Einsätze | ZR |
+| Rettungshubschrauber, mit Einsätzen außerhalb des Tals | rund 1.300 | Einsätze | ZR |
+| Sanitätsdienste der Schnelleinsatzgruppen | rund 150 | Dienste | ZR |
+| Alarmierungen der Schnelleinsatzgruppen | rund 15 | Einsätze | ZR |
+
+## 4 · Nahverkehr
+
+| Gegenstand | Wert | Einheit | Fundstelle |
+|---|---|---|---|
+| Straßenbahnlinien | 4 | Linien | TB NV 1, 2 |
+| Strecke Straßenbahn | ca. 31 | km | TB NV 1, 2 |
+| Haltestellen Straßenbahn | 73 | Haltestellen | TB NV 1, 2 |
+| Straßenbahnwagen (GT8 16 + ET12 10) | 26 | Wagen | TB NV 1, 2 |
+| Wagen im Einsatz tagsüber (Linie 1 7 + Linie 2 6 + Linie 3 8) | 21 | Wagen | TB NV 2 |
+| Buslinien | 8 | Linien | TB NV 1 |
+| Busse (Ebusco 6 + Solaris 18) | 24 | Busse | TB NV 1 |
+| Züge (Desiro HC 3 + Talent 2 3) | 6 | Züge | TB NV 1 |
+| Plätze im Dampfzug | 200 | Plätze | TB NV 8 |
+| Kabinen der Seilbahn | 4 | Kabinen, je ca. 60 Personen | TB NV 1 |
+| Beschäftigte der Verkehrsbetriebe | ca. 300 | Personen | TB NV 1 |
+| Einzelfahrt, 90 Minuten | 2,00 | € | TB NV 8 |
+| Tageskarte | 4,50 | € | TB NV 8 |
+| Monatskarte | 29 | € | TB NV 8 |
+| Jahreskarte | 290 | € | TB NV 8 |
+| Schülerkarte | 15 | € je Monat | TB NV 8 |
+| Sozialticket | 12 | € je Monat | TB NV 8 |
+| Seilbahn, Berg- und Talfahrt | 14 | €, Kinder 7 € | TB NV 8 |
+| Seilbahn, einfache Fahrt | 8 | € | TB NV 8 |
+| Seilbahn, Saisonkarte | 120 | € | TB NV 8 |
+| Dampfzug | 12 | €, Kinder 6 € | TB NV 8 |
