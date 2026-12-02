@@ -1,0 +1,106 @@
+# Ligenband *(Entwurf)*
+
+Die drei Profiligen, in denen die Vereine aus Firbrook spielen: Fußball, Handball und Eishockey.
+
+## Gemeinsames Ligasystem
+
+- Geschlossene Ligen nach Vorbild der amerikanischen Profiligen, kein Auf- und Abstieg
+- Nur erfundene Vereine
+- 16 Vereine in zwei Conferences zu je 8
+- Hin- und Rückspiel gegen jeden: 30 Spieltage
+- Playoffs der besten 8, danach Finale (Ausnahme: Handball, Kapitel 2)
+- Nachwuchs: jede Liga hat eigene Regeln; Fußball über ein Draft-System, in dem die schwächsten Teams zuerst wählen, Handball ohne Draft über Ausbildungsentschädigung und Eigengewächs-Quote (Kapitel 2)
+- Das Land hat keinen Namen; Liganamen haben daher keinen Landesbezug
+- **Lizenzen:** Ein Platz in der Liga hängt an einer Lizenz. Gibt ein Verein seine Lizenz ab oder verliert sie, rückt ein anderer Verein nach. *(Entwurf)*
+- **Unterbau:** Unter den Profiligen gibt es Amateur- und Breitensport in den Vereinen; ohne Breitensport kein Spitzensport. *(Entwurf, Aufbau offen)*
+
+## Kapitel 1 · National Football League (NFL) – Fußball
+
+- **Name:** National Football League (NFL). Gewollter Kontrast zur realen NFL, die American Football spielt.
+- **Gründung der Liga, Pokal, Rekordmeister:** *(offen)*
+- **Gründungsmitglieder:** darunter Kilbrannan Rovers *(weitere offen)*
+- **Derby-Rivale von Firbrook:** Kilbrannan Rovers (Nachbar in den Bergen, Rot gegen Grün), „Derby der Pässe“
+- **Firbrook in der NFL:** in den 2000ern nachgerückt, als ein anderer Verein seine Lizenz abgab *(Entwurf; welcher Verein, offen)*
+- **Rückennummern** *(Entwurf, nach UEFA-Ausrüstungsreglement Art. 10)*: Nummern von 1 bis 99, jede nur einmal pro Verein und Saison; die Nummer bleibt die ganze Saison gleich; die 1 trägt nur ein Torhüter. Vereine dürfen Nummern sperren, etwa für ihre Fans oder für verdiente Spieler.
+- **Namensmischung:** britisch-keltische, deutsche, französische, skandinavische und niederländische Vereinsnamen, passend zum gemischten Namensbild der Welt
+
+### Draft
+
+Nach dem Vorbild des SuperDraft und der Homegrown-Regel der Major League Soccer.
+
+- **Wann:** einmal im Jahr, nach dem Finale der Playoffs.
+- **Wer gezogen werden kann:** Spieler zwischen 18 und 22, die bei keinem NFL-Verein unter Vertrag stehen und keinem NFL-Nachwuchszentrum angehören, etwa aus Amateurvereinen, Schulen und Hochschulen oder aus dem Ausland.
+- **Reihenfolge:** umgekehrt zur Tabelle. Zuerst wählen die Vereine ohne Playoffs, der Schwächste zuerst, danach die Playoff-Teilnehmer nach ihrem Abschneiden; der Meister wählt zuletzt.
+- **Runden:** drei Runden, jeder Verein wählt in jeder Runde einen Spieler. Wahlrechte dürfen getauscht werden.
+- **Eigengewächse (Homegrown-Regel):** Wer mindestens zwei Jahre im Nachwuchszentrum eines Vereins gespielt hat, darf von diesem Verein ohne Draft unter Vertrag genommen werden. Die anderen Vereine können ihn nicht ziehen.
+
+### Vereine
+
+**Highland Conference** (Bergland, Norden)
+
+| Stadt | Verein | Herkunft | Farben |
+|---|---|---|---|
+| Firbrook | Firbrook Athletic 1900 | britisch | Rot #bb0000, Grau #666666, Schwarz #000000, Dunkelrot #70071c, Leuchtrot #ed0404 |
+| Kilbrannan | Kilbrannan Rovers | keltisch | Grün #1b5e20, Weiß #ffffff |
+| Hohenstein | SV Hohenstein 08 | deutsch | Marineblau #0b1f4b, Gold #d4a017 |
+| Val d'Orsenne | Olympique Val d'Orsenne | französisch | Himmelblau #6cace4, Weiß #ffffff |
+| Glenrowan | Glenrowan Thistle | keltisch | Violett #5b2a86, Weiß #ffffff |
+| Bergfeld | Bergfelder SC | deutsch | Weinrot #6d1a36, Hellblau #87ceeb |
+| Skarvik | IF Skarvik | skandinavisch | Smaragdgrün #0a6b3c, Gold #f2c200 |
+| Stonehaven | Stonehaven County | britisch | Schwarz #000000, Weiß #ffffff |
+
+**Lowland Conference** (Flachland und Küste, Süden)
+
+| Stadt | Verein | Herkunft | Farben |
+|---|---|---|---|
+| Port Lismore | Port Lismore United | keltisch | Orange #f26b1d, Schwarz #000000 |
+| Lindwijk | FC Lindwijk | niederländisch | Gelb #ffd200, Grün #00703c |
+| Halbrook | Halbrook Rangers | britisch | Königsblau #1e40af, Weiß #ffffff |
+| Saint-Aldric | Racing Saint-Aldric | französisch | Weiß #ffffff, Marineblau #0b1f4b |
+| Corrbridge | Corrbridge City | britisch | Türkis #00a19a, Schwarz #000000 |
+| Altenhafen | VfB Altenhafen | deutsch | Kupfer #b87333, Dunkelblau #1a2a44 |
+| Belmaris | AS Belmaris | französisch | Rosa #e75480, Schwarz #000000 |
+| Tarnmouth | Tarnmouth Swifts | britisch | Gelb #ffcc00, Blau #003da5 |
+
+### Frauenfußball *(Entwurf)*
+
+Zwei Profiligen übereinander; die einzige Ausnahme vom geschlossenen System.
+
+- **NFL Women** *(Name Vorschlag)*: oberste Liga, geschlossen wie die NFL, 16 Vereine mit Lizenz.
+- **Women's Football Championship (WFC)** *(Name Vorschlag)*: zweite Profiliga, **offen**, mit Auf- und Abstieg nach unten in die Amateurligen.
+- **Weg nach oben:** Kein Aufstieg in die NFL Women. Wird dort eine Lizenz frei, darf sich der Meister der WFC um sie bewerben; ist er nicht bereit oder erfüllt die Auflagen nicht, der Zweite.
+- **Teilnehmer der WFC:** darunter die Frauen von Firbrook Athletic und der Kilbrannan Rovers *(weitere offen)*.
+- Größe der WFC und Draftregeln der Frauen *(offen)*.
+
+## Kapitel 2 · Handball-Liga *(offen)*
+
+Name und Vereine *(offen)*. Fest stehen: **Firbrook HK** und **IK Skarvik**; ihr Duell heißt das **Nordduell**, bei den Frauen ist Skarvik der ewige Zweite hinter Firbrook.
+
+### Liga und Pokal *(Entwurf)*
+
+- **Liga:** 16 Vereine in vier Conferences zu je vier, für Frauen und Männer gleich. Klassisches Ligasystem ohne Playoffs: Hin- und Rückspiel gegen jeden, 30 Spieltage; Meister ist der Erste nach Ligapunkten.
+- **Conferences:** zählen nur für den Pokal; maßgeblich ist die Platzierung nach Ligapunkten innerhalb der Conference.
+- **Pokal:** alle 16 Vereine, gestaffelter Einstieg nach der Platzierung in der Conference.
+
+| Runde | Wer spielt | Spiele |
+|---|---|---|
+| 1. Runde | die vier Dritten gegen die vier Vierten, über Kreuz (Dritter gegen Vierten einer anderen Conference); Erste und Zweite spielfrei | 4 |
+| 2. Runde | die vier Zweiten gegen die vier Sieger der 1. Runde; Erste spielfrei | 4 |
+| Viertelfinale | die vier Ersten und die vier Sieger der 2. Runde, gelost | 4 |
+| Halbfinale | gelost | 2 |
+| Finale | | 1 |
+
+15 Spiele, 15 Mannschaften scheiden aus. Erste müssen dreimal gewinnen, Zweite viermal, Dritte und Vierte fünfmal.
+
+### Nachwuchs *(Entwurf)*
+
+Kein Draft. Nach dem Vorbild der Richtlinie zur Ausbildungskostenentschädigung der Handball-Bundesliga, mit eigener Eigengewächs-Quote.
+
+- **Freie Verpflichtung:** Jeder Verein darf jede Spielerin und jeden Spieler verpflichten.
+- **Ausbildungsentschädigung:** Wer ein Talent zwischen 13 und 23 Jahren aus einem anderen Verein holt, zahlt dem ausbildenden Verein eine Entschädigung; anspruchsberechtigt ist der Stammverein. Je Ausbildungsjahr zählt ein Anteil des Grundbetrags: C-Jugend je Jahr 20 %, B-Jugend 25 % und 50 %, A-Jugend 75 % und 100 %, Erwachsene je Jahr 100 %. Jedes Jahr zählt nur, wenn das Talent mindestens einmal auf einem Spielberichtsbogen des ausbildenden Vereins stand. Bei Nationalspielerinnen und Nationalspielern verdoppelt sich die Summe. Amateurvereine erhalten Entschädigung, zahlen aber keine.
+- **Grundbetrag:** für Frauen und Männer gleich hoch *(Höhe offen, bis die Währung feststeht)*.
+- **Eigengewächs-Quote:** Von den 16 Namen auf dem Spielberichtsbogen müssen mindestens vier Eigengewächse sein, also zwischen 13 und 21 Jahren mindestens drei Jahre im Verein ausgebildet.
+
+## Kapitel 3 · Eishockey-Liga *(offen)*
+
+Name, Vereine und eigene Draftregeln werden besprochen, wenn wir beim Eishockey sind.
