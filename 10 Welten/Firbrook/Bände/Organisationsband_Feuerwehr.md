@@ -17,7 +17,7 @@
 | **Wer über Anschaffungen entscheidet** | der Stadtrat auf Grundlage des Feuerwehrbedarfsplans, den die Wehrleitung mit der Verwaltung fortschreibt; kleineres Gerät aus dem laufenden Budget der Wehrleitung |
 | **Zuständigkeitsgebiet** | die Stadt mit allen Stadtteilen und dem Umland innerhalb der Stadtgrenze, einschließlich der Einzelhöfe; überörtlich auf Anforderung mit den Sonderfahrzeugen |
 | **Standorte** | **Hauptwache** in Kirchacker am Aubry-Ring (Dienstgebäudebuch Feuerwache, ST-42) · **Wache Nordwest** an der Südseite des Aubry-Rings (ST-53) |
-| **Personalstärke** | rund **118 Aktive** (Hauptwache rund 100, Wache Nordwest 18), dazu Jugendfeuerwehr mit 25 Jugendlichen, Kinderfeuerwehr mit 15 Kindern und Ehrenabteilung mit rund 30 Mitgliedern |
+| **Personalstärke** | rund **117 Aktive** (Hauptwache 99, Wache Nordwest 18), dazu Jugendfeuerwehr mit 25 Jugendlichen, Kinderfeuerwehr mit 15 Kindern und Ehrenabteilung mit rund 30 Mitgliedern |
 | **Fahrzeugzahl** | **19** Fahrzeuge: Hauptwache 14 (zehn in der Fahrzeughalle, vier im Südflügel), Wache Nordwest 2, drei weitere Kommandowagen (zwei bei den Führungsdiensten, der Ranger Tremor auf dem Parkplatz Nord der Hauptwache, auf dem ersten Stellplatz an der Zufahrt); dazu **11** Abrollbehälter und ein Notstromanhänger |
 | **Gründung** | 1862 (Kapitel 2) |
 | **Leitung** | Wehrleiterin Ivy Cormier, Stellvertreter Rhys Okafor (Personenband) |
@@ -287,9 +287,9 @@ Zwischen 5 und 6 die Durchfahrt unter dem Uhrenturm, ohne Stellplatz. Drehleiter
 
 | Einheit | harter Kern | erweiterter Kern | loser Kern | gesamt |
 |---|---|---|---|---|
-| Hauptwache | 40 | 36 | 24 | 100 |
+| Hauptwache | 40 | 36 | 23 | 99 |
 | Wache Nordwest | 7 | 7 | 4 | 18 |
-| **Stadtwehr** | **47** | **43** | **28** | **118** |
+| **Stadtwehr** | **47** | **43** | **27** | **117** |
 
 Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der Wehr), die Jugendfeuerwehr mit **25** Jugendlichen und die Ehrenabteilung mit rund **30** Mitgliedern. Stufe 1 an der Hauptwache: **30** Aktive; Wache Nordwest ohne Stufen. Ausbildungsstand: **92** Truppführer oder höher (78 %), **32** Maschinisten (27 %), **90** mit Motorkettensäge (76 %); Sprechfunk und Atemschutz haben alle. Führungsdienste und Vertretungen: Kapitel 3.
 

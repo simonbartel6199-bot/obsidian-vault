@@ -27,7 +27,7 @@ Rein ehrenamtliche Freiwillige Feuerwehr mit zwei Wachen, ohne Hauptamtliche; Tr
 ## Verbunden mit
 - [[Stadtverwaltung Firbrook]] · [[Rettungsdienst der Stadt]] · [[Kirchacker]] · [[Klosterbrunn]] · [[Ivy Cormier]] · [[Rhys Okafor]]
 
-## Personen (129)
+## Personen (128)
 - [[Merle Ahlers]] (40) · Hauptfeuerwehrfrau
 - [[Selma Aksoy]] (34) · seit 2017, AL·EX 015, Hauptfeuerwehrfrau, Truppführerin, Motorkettensäge
 - [[Dominik Arsenault]] (35) · Löschmeister
@@ -47,7 +47,6 @@ Rein ehrenamtliche Freiwillige Feuerwehr mit zwei Wachen, ohne Hauptamtliche; Tr
 - [[Elias Cormier]] (14) · Sohn der Wehrleiterin Ivy Cormier
 - [[Ivy Cormier]] (49) · Hauptbrandmeisterin
 - [[Mehmet Ali Demir]] (45) · Löschmeister
-- [[Lars Detlefsen]] (47) · seit 2013, AL·EX 015, Hauptfeuerwehrmann, Truppführer, Motorkettensäge, Stufe 1
 - [[Zuri Diallo]] (24) · Löschmeisterin
 - [[Thabo Dlamini]] (29) · Hauptfeuerwehrmann
 - [[Iker Domínguez]] (19) · Feuerwehrmann-Anwärter

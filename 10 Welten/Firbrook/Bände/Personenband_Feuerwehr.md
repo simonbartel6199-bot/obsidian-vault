@@ -26,9 +26,9 @@ Dieser Band führt alle benannten Mitglieder der Freiwilligen Feuerwehr der Stad
 
 | Standort | harter Kern | erweiterter Kern | loser Kern | gesamt |
 |---|---|---|---|---|
-| Hauptwache | 40 | 36 | 24 | 100 |
+| Hauptwache | 40 | 36 | 23 | 99 |
 | Wache Nordwest | 7 | 7 | 4 | 18 |
-| **Summe** | **47** | **43** | **28** | **118** |
+| **Summe** | **47** | **43** | **27** | **117** |
 
 ## Sonderfahrzeuge
 
@@ -204,7 +204,7 @@ Drehleiter, Wechsellader und Boot fahren nur, wer dafür eigens ausgebildet ist.
 
 ## 4 · Hauptwache · Loser Kern
 
-**24 Personen**, die mal da sind und mal nicht. Je Person eine Zeile.
+**23 Personen**, die mal da sind und mal nicht. Je Person eine Zeile.
 
 - **Tiago Gomes (36)**, seit 2014, AL·EX 015, Löschmeister, Truppführer, Maschinist, Motorkettensäge, Wechsellader — groß, hager, kurzer grauer Bart; Fernfahrer, kommt in den Wochen, in denen er zu Hause ist, zu allem
 - **Rosie Hughes (24)**, seit 2023, AL·EX 019, Feuerwehrfrau, Truppmann 2 — klein, rundes Gesicht, pinke Haarspitzen; kommt zu jedem Fest, zu Übungen seltener
@@ -222,7 +222,6 @@ Drehleiter, Wechsellader und Boot fahren nur, wer dafür eigens ausgebildet ist.
 - **Greta Morgenroth (49)**, seit 2008, AL·EX 019, Hauptfeuerwehrfrau, Truppführerin, Motorkettensäge — groß, hager, kurze graue Haare; Revierleiterin im Staatsforst eines Nachbartals, kommt, wenn sie nicht gerade selbst Bäume fällt
 - **Tarik Rahman (25)**, seit 2022, AL·EX 015, Oberfeuerwehrmann, Truppmann 2, Motorkettensäge — schmal, gepflegter Bart, Seitenscheitel; Kfz-Lackierer, kommt pünktlich und geht früh
 - **Sophie Turner-Baines (30)**, seit 2020, AL·EX 019, Oberfeuerwehrfrau, Truppmann 2, Motorkettensäge — mittelgroß, ovales Gesicht, lange blonde Haare; Lehrerin, entschuldigt sich schriftlich, wenn sie fehlt
-- **Lars Detlefsen (47)**, seit 2013, AL·EX 015, Hauptfeuerwehrmann, Truppführer, Motorkettensäge, Stufe 1 — groß, kräftig, Vollbart, Halbglatze; Landmaschinenmechaniker in Neelville und Gerätewart der Dorfwehr Neelville
 - **Chiara Ricci (28)**, seit 2021, AL·EX 019, Oberfeuerwehrfrau, Truppmann 2 — klein, zierlich, dunkler Zopf; Eisdielenbesitzerin, im Sommer gar nicht, im Winter oft
 - **Soren Kjeldsen (37)**, seit 2016, AL·EX 019, Hauptfeuerwehrmann, Truppführer, Motorkettensäge — schlank, schmales Gesicht, hellblonder Kurzhaarschnitt; Hotelier in der Altstadt, zur Hochsaison verschollen
 - **Mei Zhang (32)**, seit 2019, AL·EX 015, Oberfeuerwehrfrau, Truppmann 2 — mittelgroß, glattes Gesicht, schwarze Haare zum Dutt; Architektin, kommt zu jedem Gebäudebrand aus Neugier

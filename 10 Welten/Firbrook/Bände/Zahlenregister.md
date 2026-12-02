@@ -41,7 +41,7 @@
 
 | Gegenstand | Wert | Einheit | Fundstelle |
 |---|---|---|---|
-| Aktive, Stadtwehr (Hauptwache 100 + Wache Nordwest 18) | 118 | Personen | OB Fw 3, 6 |
+| Aktive, Stadtwehr (Hauptwache 99 + Wache Nordwest 18) | 117 | Personen | OB Fw 3, 6 |
 | Aktive, Hauptwache | 100 | Personen | OB Fw 3, 6 |
 | Aktive, Wache Nordwest | 18 | Personen | OB Fw 3, 6 |
 | Stufe 1, Hauptwache | 30 | Personen | OB Fw 3, 6 |

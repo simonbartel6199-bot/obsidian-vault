@@ -11625,20 +11625,6 @@
   "art": "prosa"
  },
  {
-  "name": "Lars Detlefsen",
-  "alter": 47,
-  "rolle": "seit 2013, AL·EX 015, Hauptfeuerwehrmann, Truppführer, Motorkettensäge, Stufe 1",
-  "text": "groß, kräftig, Vollbart, Halbglatze; Landmaschinenmechaniker in Neelville und Gerätewart der Dorfwehr Neelville",
-  "band": "Personenband_Feuerwehr",
-  "abschnitt": "4 · Hauptwache · Loser Kern",
-  "kopf": [
-   "Personenband Freiwillige Feuerwehr der Stadt",
-   "4 · Hauptwache · Loser Kern"
-  ],
-  "zeile": 225,
-  "art": "prosa"
- },
- {
   "name": "Chiara Ricci",
   "alter": 28,
   "rolle": "seit 2021, AL·EX 019, Oberfeuerwehrfrau, Truppmann 2",
@@ -11649,7 +11635,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 226,
+  "zeile": 225,
   "art": "prosa"
  },
  {
@@ -11663,7 +11649,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 227,
+  "zeile": 226,
   "art": "prosa"
  },
  {
@@ -11677,7 +11663,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 228,
+  "zeile": 227,
   "art": "prosa"
  },
  {
@@ -11691,7 +11677,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 229,
+  "zeile": 228,
   "art": "prosa"
  },
  {
@@ -11705,7 +11691,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 230,
+  "zeile": 229,
   "art": "prosa"
  },
  {
@@ -11719,7 +11705,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 231,
+  "zeile": 230,
   "art": "prosa"
  },
  {
@@ -11733,7 +11719,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 232,
+  "zeile": 231,
   "art": "prosa"
  },
  {
@@ -11748,7 +11734,7 @@
    "5 · Wache Nordwest",
    "Harter Kern"
   ],
-  "zeile": 243,
+  "zeile": 242,
   "art": "prosa"
  },
  {
@@ -11763,7 +11749,7 @@
    "5 · Wache Nordwest",
    "Harter Kern"
   ],
-  "zeile": 245,
+  "zeile": 244,
   "art": "prosa"
  },
  {
@@ -11778,7 +11764,7 @@
    "5 · Wache Nordwest",
    "Harter Kern"
   ],
-  "zeile": 247,
+  "zeile": 246,
   "art": "prosa"
  },
  {
@@ -11793,7 +11779,7 @@
    "5 · Wache Nordwest",
    "Harter Kern"
   ],
-  "zeile": 249,
+  "zeile": 248,
   "art": "prosa"
  },
  {
@@ -11808,7 +11794,7 @@
    "5 · Wache Nordwest",
    "Harter Kern"
   ],
-  "zeile": 251,
+  "zeile": 250,
   "art": "prosa"
  },
  {
@@ -11823,7 +11809,7 @@
    "5 · Wache Nordwest",
    "Erweiterter Kern"
   ],
-  "zeile": 255,
+  "zeile": 254,
   "art": "prosa"
  },
  {
@@ -11838,7 +11824,7 @@
    "5 · Wache Nordwest",
    "Erweiterter Kern"
   ],
-  "zeile": 256,
+  "zeile": 255,
   "art": "prosa"
  },
  {
@@ -11853,7 +11839,7 @@
    "5 · Wache Nordwest",
    "Erweiterter Kern"
   ],
-  "zeile": 257,
+  "zeile": 256,
   "art": "prosa"
  },
  {
@@ -11868,7 +11854,7 @@
    "5 · Wache Nordwest",
    "Erweiterter Kern"
   ],
-  "zeile": 258,
+  "zeile": 257,
   "art": "prosa"
  },
  {
@@ -11883,7 +11869,7 @@
    "5 · Wache Nordwest",
    "Erweiterter Kern"
   ],
-  "zeile": 259,
+  "zeile": 258,
   "art": "prosa"
  },
  {
@@ -11898,7 +11884,7 @@
    "5 · Wache Nordwest",
    "Erweiterter Kern"
   ],
-  "zeile": 260,
+  "zeile": 259,
   "art": "prosa"
  },
  {
@@ -11913,7 +11899,7 @@
    "5 · Wache Nordwest",
    "Erweiterter Kern"
   ],
-  "zeile": 261,
+  "zeile": 260,
   "art": "prosa"
  },
  {
@@ -11928,7 +11914,7 @@
    "5 · Wache Nordwest",
    "Loser Kern"
   ],
-  "zeile": 265,
+  "zeile": 264,
   "art": "prosa"
  },
  {
@@ -11943,7 +11929,7 @@
    "5 · Wache Nordwest",
    "Loser Kern"
   ],
-  "zeile": 266,
+  "zeile": 265,
   "art": "prosa"
  },
  {
@@ -11958,7 +11944,7 @@
    "5 · Wache Nordwest",
    "Loser Kern"
   ],
-  "zeile": 267,
+  "zeile": 266,
   "art": "prosa"
  },
  {
@@ -11973,7 +11959,7 @@
    "5 · Wache Nordwest",
    "Loser Kern"
   ],
-  "zeile": 268,
+  "zeile": 267,
   "art": "prosa"
  },
  {
@@ -11987,7 +11973,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "6 · Jugendfeuerwehr"
   ],
-  "zeile": 277,
+  "zeile": 276,
   "art": "prosa"
  },
  {
@@ -12001,7 +11987,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "6 · Jugendfeuerwehr"
   ],
-  "zeile": 278,
+  "zeile": 277,
   "art": "prosa"
  },
  {
@@ -12015,7 +12001,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "6 · Jugendfeuerwehr"
   ],
-  "zeile": 279,
+  "zeile": 278,
   "art": "prosa"
  },
  {
@@ -12029,7 +12015,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "6 · Jugendfeuerwehr"
   ],
-  "zeile": 280,
+  "zeile": 279,
   "art": "prosa"
  },
  {
@@ -12043,7 +12029,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "6 · Jugendfeuerwehr"
   ],
-  "zeile": 281,
+  "zeile": 280,
   "art": "prosa"
  },
  {
@@ -12058,7 +12044,7 @@
    "6 · Jugendfeuerwehr",
    "Kinderfeuerwehr"
   ],
-  "zeile": 287,
+  "zeile": 286,
   "art": "prosa"
  },
  {
@@ -12072,7 +12058,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "7 · Ehrenabteilung"
   ],
-  "zeile": 296,
+  "zeile": 295,
   "art": "prosa"
  },
  {
@@ -12086,7 +12072,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "7 · Ehrenabteilung"
   ],
-  "zeile": 297,
+  "zeile": 296,
   "art": "prosa"
  },
  {
@@ -12100,7 +12086,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "7 · Ehrenabteilung"
   ],
-  "zeile": 298,
+  "zeile": 297,
   "art": "prosa"
  },
  {
@@ -12114,7 +12100,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "7 · Ehrenabteilung"
   ],
-  "zeile": 299,
+  "zeile": 298,
   "art": "prosa"
  },
  {
