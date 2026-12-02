@@ -1,0 +1,31 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Gartenfeld]]"]
+quelle: ["Viertelband_Gartenfeld"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Thibodeaustraße
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+die Querstraße vom Bahnhofsplatz an der Ostseite zur Herluinstraße
+
+## Stichworte
+- Verlauf: die Querstraße vom Bahnhofsplatz an der Ostseite zur Herluinstraße
+- Breite, Länge: 12 m
+- Name nach: Normand Thibodeau, der das halbe Bahnhofsviertel baute
+
+## Verbunden mit
+- [[Gartenfeld]] · [[Normand Thibodeau]]
+
+## Fundstellen
+- [[Viertelband_Gartenfeld]]
+  - [[Viertelband_Gartenfeld#Die Straßen]]
+  - [[Viertelband_Gartenfeld#6 · Verkehr im Viertel]]
+  - [[Viertelband_Gartenfeld#Herluinstraße und Bahnhofsviertel]]
+  - [[Viertelband_Gartenfeld#Adressen]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]

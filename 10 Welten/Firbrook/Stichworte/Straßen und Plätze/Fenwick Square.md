@@ -1,0 +1,29 @@
+---
+typ: platz
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Candlewick]]"]
+quelle: ["Ortsband_Candlewick"]
+tags: [firbrook, stichwort, platz, entwurf]
+---
+# Fenwick Square
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Platz in der Mitte der Main Street
+
+## Stichworte
+- Lage: Platz in der Mitte der Main Street
+- Name nach: Hattie Fenwick, die 1880 das Hotel eröffnete
+
+## Verbunden mit
+- [[Candlewick]] · [[Hattie Fenwick]] · [[Feuerwehrhaus (Candlewick)]] · [[Hotel mit Saloon-Bar (Candlewick)]]
+
+## Fundstellen
+- [[Ortsband_Candlewick]]
+  - [[Ortsband_Candlewick#3 · Struktur]]
+  - [[Ortsband_Candlewick#Adressen]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#BS-04 · Hotel mit Saloon-Bar · C]]
+  - [[Gebaeudefuehrer#BS-05 · Feuerwehrhaus · C]]

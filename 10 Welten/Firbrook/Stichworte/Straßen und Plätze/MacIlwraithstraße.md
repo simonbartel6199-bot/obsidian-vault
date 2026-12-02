@@ -1,0 +1,37 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Unterstadt]]"]
+quelle: ["Viertelband_Nord"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# MacIlwraithstraße
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+die Straße um Arenapark, Hallenbad und Freibad, mit dem Parkplatz
+
+## Stichworte
+- Verlauf: die Straße um Arenapark, Hallenbad und Freibad, mit dem Parkplatz
+- Breite, Länge: 10 m, ca. 2,2 km
+- Name nach: Ronna MacIlwraith, die 1909 das Volksbad durchsetzte
+
+## Verbunden mit
+- [[Unterstadt]] · [[Ronna MacIlwraith]] · [[Arena (Unterstadt)]] · [[Hallenbad (Unterstadt)]]
+
+## Fundstellen
+- [[Viertelband_Nord]]
+  - [[Viertelband_Nord#Die Straßen]]
+  - [[Viertelband_Nord#5 · Grün und Freiflächen]]
+  - [[Viertelband_Nord#6 · Verkehr im Viertel]]
+  - [[Viertelband_Nord#8 · Gefahrenabwehr]]
+  - [[Viertelband_Nord#Adressen]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-35 · Arena · A]]
+  - [[Gebaeudefuehrer#ST-36 · Hallenbad · B]]
+- [[Vereinsbuch_Handball]]
+  - [[Vereinsbuch_Handball#Kapitel 4 · Arena und Trainingshalle]]

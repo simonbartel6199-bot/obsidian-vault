@@ -1,0 +1,24 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Kirchacker]]"]
+quelle: ["Viertelband_Ost"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Iantumarosstraße
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+
+
+## Stichworte
+- Name nach: Iantumaros, dem Kesselritter, der in der Schlacht fiel
+
+## Verbunden mit
+- [[Kirchacker]]
+
+## Fundstellen
+- [[Viertelband_Ost]]
+  - [[Viertelband_Ost#Die Straßen]]

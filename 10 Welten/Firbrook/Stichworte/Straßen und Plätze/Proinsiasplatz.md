@@ -1,0 +1,34 @@
+---
+typ: platz
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Gartenfeld]]"]
+quelle: ["Viertelband_Gartenfeld"]
+tags: [firbrook, stichwort, platz, entwurf]
+---
+# Proinsiasplatz
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+der Kirchplatz vor der Kirche der Gärtner
+
+## Stichworte
+- Verlauf: der Kirchplatz vor der Kirche der Gärtner
+- Name nach: Pfarrer Proinsias, der das Geld für die Kirche Korb für Korb auf dem Markt sammelte
+
+## Verbunden mit
+- [[Gartenfeld]] · [[Pfarrer Proinsias]] · [[Kirche (Gartenfeld)]]
+
+## Fundstellen
+- [[Viertelband_Gartenfeld]]
+  - [[Viertelband_Gartenfeld#Die Straßen]]
+  - [[Viertelband_Gartenfeld#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Gartenfeld#Im Wohngebiet]]
+  - [[Viertelband_Gartenfeld#Adressen]]
+  - [[Viertelband_Gartenfeld#Die Treffpunkte]]
+  - [[Viertelband_Gartenfeld#Was man hört und riecht]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-24 · Kirche · C]]

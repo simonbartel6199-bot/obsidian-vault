@@ -28,6 +28,7 @@ Wer im Tal krank wird, geboren wird oder zur Kur kommt, kommt nach Klosterbrunn;
 ## Verbunden mit
 - angrenzend: [[Neustadt]] · [[Fischerwiek]] · [[Unterstadt]]
 - Teilgebiete: [[Cottages am Kanal (Klosterbrunn)]] · [[Cottages (Klosterbrunn)]] · [[Kurviertel (Klosterbrunn)]] · [[Wohngebiet Klosterbrunn]]
+- Straßen und Plätze: [[Adrienstraße]] · [[Ategnatastraße]] · [[Aubry-Ring]] · [[Crowtherweg]] · [[Declanstraße]] · [[Fionnánring]] · [[Hannostraße]] · [[Haworthstraße]] · [[Ignacestraße]] · [[Ilbertstraße]] · [[Islastraße]] · [[Ithelweg]] · [[Kincaidstraße]] · [[Kurstraße]] · [[Lovels Garten]] · [[Ludgerstraße]] · [[MacPhailstraße]] · [[Mairistraße]] · [[Morvenstraße]] · [[Mönchsufer]] · [[Ogilvystraße]] · [[Pembertonweg]] · [[Rowntreestraße]] · [[Seonagstraße]] · [[Étiennestraße]] · [[Ó-Ceallaigh-Straße]]
 - Organisationen: [[Abtei St. Johannes]] · [[Freiwillige Feuerwehr der Stadt]] · [[Isla-Hochschule]] · [[Rettungsdienst der Stadt]]
 - Bauwerke: [[Friedhofskapelle (Klosterbrunn)]] · [[Kloster (Klosterbrunn)]] · [[Krankenhaus (Klosterbrunn)]] · [[Kuranlage (Klosterbrunn)]] · [[Kurhotel (Klosterbrunn)]] · [[Kurpark (Klosterbrunn)]] · [[Rettungswache (Klosterbrunn)]] · [[Stadtverwaltung (Klosterbrunn)]] · [[Wache Nordwest (Klosterbrunn)]] · [[Wohngebiet Klosterbrunn]]
 

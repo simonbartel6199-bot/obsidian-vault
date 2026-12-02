@@ -1,0 +1,43 @@
+---
+typ: platz
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Fischerwiek]]"]
+quelle: ["Viertelband_West"]
+tags: [firbrook, stichwort, platz, entwurf]
+---
+# Steinarplatz
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+der Platz vor der alten Kirche, unter den Linden des Kirchhofs
+
+## Stichworte
+- Verlauf: der Platz vor der alten Kirche, unter den Linden des Kirchhofs
+- Name nach: Steinar, dem Fischer, der um 1170 die Kirche baute
+
+## Verbunden mit
+- [[Fischerwiek]] · [[Kirche (Fischerwiek)]]
+
+## Fundstellen
+- [[Viertelband_West]]
+  - [[Viertelband_West#Die Straßen]]
+  - [[Viertelband_West#Belag]]
+  - [[Viertelband_West#Beleuchtung]]
+  - [[Viertelband_West#Die weiße Kirche am Steinarplatz]]
+  - [[Viertelband_West#5 · Grün und Freiflächen]]
+  - [[Viertelband_West#6 · Verkehr im Viertel]]
+  - [[Viertelband_West#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_West#8 · Gefahrenabwehr]]
+  - [[Viertelband_West#In der Altwiek]]
+  - [[Viertelband_West#Adressen]]
+  - … und 1 weitere Abschnitte
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Altwiek]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-28 · Kirche · C]]
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]
+- [[Vereinsbuch_Handball]]
+  - [[Vereinsbuch_Handball#Kapitel 4 · Arena und Trainingshalle]]

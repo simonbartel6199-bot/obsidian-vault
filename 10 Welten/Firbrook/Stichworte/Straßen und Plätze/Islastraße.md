@@ -1,0 +1,35 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Klosterbrunn]]"]
+quelle: ["Viertelband_Nordwest"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Islastraße
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+die Straße an Kloster, Hochschule und Leichtathletikstadion
+
+## Stichworte
+- Verlauf: die Straße an Kloster, Hochschule und Leichtathletikstadion
+- Breite, Länge: 8 m, ca. 1,4 km
+- Name nach: Isla, die 1763 die Klosterschule den Mädchen öffnete
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Isla]] · [[Kloster (Klosterbrunn)]]
+
+## Fundstellen
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#Die Straßen]]
+  - [[Viertelband_Nordwest#Belag]]
+  - [[Viertelband_Nordwest#5 · Grün und Freiflächen]]
+  - [[Viertelband_Nordwest#6 · Verkehr im Viertel]]
+  - [[Viertelband_Nordwest#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Nordwest#8 · Gefahrenabwehr]]
+  - [[Viertelband_Nordwest#Am Kloster]]
+  - [[Viertelband_Nordwest#Adressen]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-30 · Kloster · G]]

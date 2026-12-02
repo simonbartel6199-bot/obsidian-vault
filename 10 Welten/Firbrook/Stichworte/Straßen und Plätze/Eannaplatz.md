@@ -1,0 +1,43 @@
+---
+typ: platz
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Kirchacker]]"]
+quelle: ["Viertelband_Ost"]
+tags: [firbrook, stichwort, platz, entwurf]
+---
+# Eannaplatz
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+der Platz vor der Feldkirche
+
+## Stichworte
+- Verlauf: der Platz vor der Feldkirche
+- Name nach: Eanna, dem Feldpfarrer von 1566
+
+## Verbunden mit
+- [[Kirchacker]] · [[Kirche mit Kirchhof (Kirchacker)]]
+
+## Fundstellen
+- [[Viertelband_Ost]]
+  - [[Viertelband_Ost#Die Straßen]]
+  - [[Viertelband_Ost#Belag]]
+  - [[Viertelband_Ost#Beleuchtung]]
+  - [[Viertelband_Ost#Die Feldkirche]]
+  - [[Viertelband_Ost#5 · Grün und Freiflächen]]
+  - [[Viertelband_Ost#6 · Verkehr im Viertel]]
+  - [[Viertelband_Ost#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Ost#9 · Was es hier gibt]]
+  - [[Viertelband_Ost#Am Eannaplatz]]
+  - [[Viertelband_Ost#Adressen]]
+  - … und 9 weitere Abschnitte
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Kirchacker]]
+  - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]
+  - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-43 · Kirche mit Kirchhof · C]]
+- [[Viertelband_Nord]]
+  - [[Viertelband_Nord#Nach Kirchacker: über die Senovirastraße]]

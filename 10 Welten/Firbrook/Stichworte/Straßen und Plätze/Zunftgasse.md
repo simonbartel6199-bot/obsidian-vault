@@ -1,0 +1,34 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Neustadt]]"]
+quelle: ["Viertelband_Altstadt"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Zunftgasse
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+von der Südwestecke des Platzes nach Südwesten, ca. 400 m
+
+## Stichworte
+- Verlauf: von der Südwestecke des Platzes nach Südwesten, ca. 400 m
+- Name nach: dem Zunftaufstand von 1463, der am Markt ausgefochten wurde
+
+## Verbunden mit
+- [[Neustadt]]
+
+## Fundstellen
+- [[Viertelband_Altstadt]]
+  - [[Viertelband_Altstadt#Die Straßen]]
+  - [[Viertelband_Altstadt#8 · Gefahrenabwehr]]
+  - [[Viertelband_Altstadt#In den Gassen]]
+  - [[Viertelband_Altstadt#Adressen]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#In den Gassen]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Im Jahreslauf]]
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]

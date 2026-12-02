@@ -1,0 +1,49 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Neustadt]]"]
+quelle: ["Viertelband_Altstadt"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Diviciacosstraße
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+vom Südtor über die Diviciacosbrücke an die Südostecke
+
+## Stichworte
+- Verlauf: vom Südtor über die Diviciacosbrücke an die Südostecke
+- Name nach: Diviciacos, dem ersten Schultheißen von 1203
+
+## Verbunden mit
+- [[Neustadt]] · [[Diviciacos]] · [[Diviciacosstraße (Neustadt)]]
+
+## Fundstellen
+- [[Viertelband_Altstadt]]
+  - [[Viertelband_Altstadt#1 · Überblick]]
+  - [[Viertelband_Altstadt#1880er–1902 · Läden und Diviciacosstraße]]
+  - [[Viertelband_Altstadt#Die Bebauung]]
+  - [[Viertelband_Altstadt#Die Straßen]]
+  - [[Viertelband_Altstadt#6 · Verkehr im Viertel]]
+  - [[Viertelband_Altstadt#Diviciacosstraße]]
+  - [[Viertelband_Altstadt#Adressen]]
+  - [[Viertelband_Altstadt#13 · Menschen]]
+  - [[Viertelband_Altstadt#Zu Gartenfeld: der große Nachbar]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-02 · Die Häuser am Hauptplatz · E]]
+  - [[Gebaeudefuehrer#ST-04 · Diviciacosstraße · E]]
+  - [[Gebaeudefuehrer#ST-06 · Die Häuser am Wasser · E]]
+  - [[Gebaeudefuehrer#ST-12 · Kanalbrücken der Hauptstraßen · B]]
+  - [[Gebaeudefuehrer#ST-13 · Stege über den Mühlkanal · B]]
+  - [[Gebaeudefuehrer#Abschluss Teil 4]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Ein Tag im Advent · die Verkäuferin vom Markt]]
+- [[Themenband_Nahverkehr]]
+  - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
+  - [[Themenband_Nahverkehr#Linie 1 an einem Adventsabend]]
+- [[Viertelband_Gartenfeld]]
+  - [[Viertelband_Gartenfeld#Zur Neustadt: der kleine, ältere Nachbar]]

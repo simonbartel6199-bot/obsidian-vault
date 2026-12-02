@@ -1,0 +1,51 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Neustadt]]"]
+quelle: ["Viertelband_Altstadt"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Untertorstraße
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+vom Untertor im Norden an die Nordecke des Platzes, zwischen Rathaus und Kathedrale
+
+## Stichworte
+- Verlauf: vom Untertor im Norden an die Nordecke des Platzes, zwischen Rathaus und Kathedrale
+- Name nach: dem Untertor zur alten Unterstadt, um 1220
+
+## Verbunden mit
+- [[Neustadt]]
+
+## Fundstellen
+- [[Viertelband_Altstadt]]
+  - [[Viertelband_Altstadt#1 · Überblick]]
+  - [[Viertelband_Altstadt#1274 · Der Stadtbrand]]
+  - [[Viertelband_Altstadt#Die Bebauung]]
+  - [[Viertelband_Altstadt#Die Straßen]]
+  - [[Viertelband_Altstadt#Untertorstraße]]
+  - [[Viertelband_Altstadt#Adressen]]
+  - [[Viertelband_Altstadt#13 · Menschen]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-03 · Salz- und Untertorstraße · E]]
+  - [[Gebaeudefuehrer#ST-09 · Hauptplatz mit barockem Brunnen · B]]
+  - [[Gebaeudefuehrer#ST-14 · Bürgerbüro · B]]
+  - [[Gebaeudefuehrer#ST-33 · Wohngebiet Unterstadt · E]]
+  - [[Gebaeudefuehrer#Abschluss Teil 4]]
+- [[Organisationsband_Stadtverwaltung]]
+  - [[Organisationsband_Stadtverwaltung#Bürgerbüro (ST-14)]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Wie man hinkommt]]
+- [[Themenband_Nahverkehr]]
+  - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
+  - [[Themenband_Nahverkehr#Linie 1 an einem Adventsabend]]
+- [[Viertelband_Nord]]
+  - [[Viertelband_Nord#Die Bebauung]]
+  - [[Viertelband_Nord#Zur Neustadt: die alte Rechnung am Untertor]]
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#Die Bebauung]]

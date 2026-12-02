@@ -1,0 +1,25 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Gartenfeld]]"]
+quelle: ["Viertelband_Gartenfeld"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# FitzHamonstraße
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+die Wohnstraße vom Kanalviertel durch das Wohngebiet zum Proinsiasplatz
+
+## Stichworte
+- Verlauf: die Wohnstraße vom Kanalviertel durch das Wohngebiet zum Proinsiasplatz
+- Name nach: Winifred FitzHamon, die das Fachwerkviertel vorschrieb
+
+## Verbunden mit
+- [[Gartenfeld]] · [[Winifred FitzHamon]]
+
+## Fundstellen
+- [[Viertelband_Gartenfeld]]
+  - [[Viertelband_Gartenfeld#Die Straßen]]

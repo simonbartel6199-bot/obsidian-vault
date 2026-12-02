@@ -1,0 +1,34 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Fischerwiek]]"]
+quelle: ["Viertelband_West"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Bootsweg
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+der Weg von der Altwiek nach Westen, erst als Wohnstraße durch die Bunte Reihe (ca. 1,0 km), dann als Feldweg von 4 m über die Felder des Außengebiets West bis an die Firwater (ca. 2,1 km), dort, wo die Bucht gewesen sein soll
+
+## Stichworte
+- Verlauf: der Weg von der Altwiek nach Westen, erst als Wohnstraße durch die Bunte Reihe (ca. 1,0 km), dann als Feldweg von 4 m über die Felder des Außengebiets West bis an die Firwater (ca. 2,1 km), dort, wo die Bucht gewesen sein soll
+- Name nach: dem Weg der Fischer zu ihren Booten
+
+## Verbunden mit
+- [[Fischerwiek]]
+
+## Fundstellen
+- [[Viertelband_West]]
+  - [[Viertelband_West#Die Straßen]]
+  - [[Viertelband_West#Belag]]
+  - [[Viertelband_West#Der Wiekenahorn am Ende des Bootswegs]]
+  - [[Viertelband_West#5 · Grün und Freiflächen]]
+  - [[Viertelband_West#6 · Verkehr im Viertel]]
+  - [[Viertelband_West#Am Wochenende und in den Ferien]]
+  - [[Viertelband_West#Nach Westen: das Außengebiet und die Firwater]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Altwiek]]
+  - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

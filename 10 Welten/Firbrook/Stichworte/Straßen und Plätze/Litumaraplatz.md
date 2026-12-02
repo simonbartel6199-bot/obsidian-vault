@@ -1,0 +1,37 @@
+---
+typ: platz
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Neustadt]]"]
+quelle: ["Viertelband_Altstadt"]
+tags: [firbrook, stichwort, platz, entwurf]
+---
+# Litumaraplatz
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+einer der kleinen Plätze im Nordosten, zum Burghügel hin, nach Fürstin Litumara, die 539 das erste Sonnenfeuer entzünden ließ; von hier sieht man das Feuer in der längsten Nacht.
+
+## Stichworte
+- Beschreibung: einer der kleinen Plätze im Nordosten, zum Burghügel hin, nach Fürstin Litumara, die 539 das erste Sonnenfeuer entzünden ließ; von hier sieht man das Feuer in der längsten Nacht.
+
+## Verbunden mit
+- [[Neustadt]] · [[Volkshochschule (Neustadt)]]
+
+## Fundstellen
+- [[Viertelband_Altstadt]]
+  - [[Viertelband_Altstadt#Die Straßen]]
+  - [[Viertelband_Altstadt#5 · Grün und Freiflächen]]
+  - [[Viertelband_Altstadt#8 · Gefahrenabwehr]]
+  - [[Viertelband_Altstadt#In den Gassen]]
+  - [[Viertelband_Altstadt#Adressen]]
+  - [[Viertelband_Altstadt#Die Treffpunkte]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#In den Gassen]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-19 · Volkshochschule · C]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Im Jahreslauf]]
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]

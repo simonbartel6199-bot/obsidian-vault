@@ -1,0 +1,27 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Gartenfeld]]"]
+quelle: ["Viertelband_Gartenfeld"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Am Güterbahnhof
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+die Straße im Bogen um das Gewerbe an der Bahn
+
+## Stichworte
+- Verlauf: die Straße im Bogen um das Gewerbe an der Bahn
+- Breite, Länge: 8 m
+- Name nach: dem Güterbahnhof daneben
+
+## Verbunden mit
+- [[Gartenfeld]]
+
+## Fundstellen
+- [[Viertelband_Gartenfeld]]
+  - [[Viertelband_Gartenfeld#Die Straßen]]
+  - [[Viertelband_Gartenfeld#Adressen]]

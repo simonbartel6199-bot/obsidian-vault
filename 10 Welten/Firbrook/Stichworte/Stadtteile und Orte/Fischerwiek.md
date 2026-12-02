@@ -28,6 +28,7 @@ Wer in Firbrook zur Schule geht, geht in der Fischerwiek zur Schule, und wer hie
 ## Verbunden mit
 - angrenzend: [[Neustadt]] · [[Gartenfeld]] · [[Klosterbrunn]]
 - Teilgebiete: [[Altwiek (Fischerwiek)]] · [[Bunte Reihe (Fischerwiek)]] · [[Wohngebiet Fischerwiek]]
+- Straßen und Plätze: [[Aubry-Ring]] · [[Bootsweg]] · [[Eddastraße]] · [[MacCorquodalestraße]] · [[Netzgasse]] · [[Netzmacherinnenstraße]] · [[Steinarplatz]] · [[Sveinssonstraße]] · [[Ulfsring]]
 - Organisationen: [[Agatha-MacCorquodale-Schulen]] · [[Firbrook HK]]
 - Bauwerke: [[Kirche (Fischerwiek)]] · [[Schulzentrum der Agatha-MacCorquodale-Schulen (Fischerwiek)]] · [[Wohngebiet Fischerwiek]]
 

@@ -1,0 +1,24 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Unterstadt]]"]
+quelle: ["Viertelband_Nord"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Sweeneystraße
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+
+
+## Stichworte
+- Name nach: dem Lehrling Colin Sweeney (einer der Sieben von 1848)
+
+## Verbunden mit
+- [[Unterstadt]] · [[Colin Sweeney]]
+
+## Fundstellen
+- [[Viertelband_Nord]]
+  - [[Viertelband_Nord#Die Straßen]]

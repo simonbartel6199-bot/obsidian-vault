@@ -1,0 +1,48 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Neustadt]]"]
+quelle: ["Viertelband_Altstadt"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Pilgerstraße
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+vom Osttor südlich an der Kathedrale vorbei an die Südostecke
+
+## Stichworte
+- Verlauf: vom Osttor südlich an der Kathedrale vorbei an die Südostecke
+- Name nach: dem Pilgrims Pass
+
+## Verbunden mit
+- [[Neustadt]] · [[Pilgerstraße (Neustadt)]]
+
+## Fundstellen
+- [[Viertelband_Altstadt]]
+  - [[Viertelband_Altstadt#1 · Überblick]]
+  - [[Viertelband_Altstadt#1490–1560 · Die Pilgerstraße]]
+  - [[Viertelband_Altstadt#1900 · Licht und Straßenbahn]]
+  - [[Viertelband_Altstadt#Die Bebauung]]
+  - [[Viertelband_Altstadt#Die Straßen]]
+  - [[Viertelband_Altstadt#6 · Verkehr im Viertel]]
+  - [[Viertelband_Altstadt#Pilgerstraße]]
+  - [[Viertelband_Altstadt#Adressen]]
+  - [[Viertelband_Altstadt#13 · Menschen]]
+  - [[Viertelband_Altstadt#Zu Kirchacker: die Feuerwehr vor dem Tor]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-05 · Pilgerstraße · E]]
+  - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
+  - [[Gebaeudefuehrer#ST-09 · Hauptplatz mit barockem Brunnen · B]]
+  - [[Gebaeudefuehrer#Abschluss Teil 4]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Wie man hinkommt]]
+- [[Themenband_Nahverkehr]]
+  - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
+  - [[Themenband_Nahverkehr#Linie 2 an einem Sommermorgen]]
+- [[Viertelband_Ost]]
+  - [[Viertelband_Ost#Zur Neustadt: durch das Osttor]]

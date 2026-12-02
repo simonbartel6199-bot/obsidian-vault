@@ -1,0 +1,28 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Candlewick]]"]
+quelle: ["Ortsband_Candlewick"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Cathal Street
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Terrassenstraße am Hang, 5 m
+
+## Stichworte
+- Lage: Terrassenstraße am Hang, 5 m
+- Name nach: Cathal MacEachern, dem Gründer
+
+## Verbunden mit
+- [[Candlewick]] · [[Cathal MacEachern]] · [[Kirche (Candlewick)]]
+
+## Fundstellen
+- [[Ortsband_Candlewick]]
+  - [[Ortsband_Candlewick#3 · Struktur]]
+  - [[Ortsband_Candlewick#Adressen]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#BS-03 · Kirche · C]]

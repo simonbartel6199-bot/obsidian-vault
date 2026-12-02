@@ -28,6 +28,7 @@ Hier lag der Ort, bevor es die Stadt gab, und die Familien sind geblieben; wer h
 ## Verbunden mit
 - angrenzend: [[Neustadt]] · [[Klosterbrunn]] · [[Kirchacker]]
 - Teilgebiete: [[Alte Unterstadt]] · [[Hofblöcke (Unterstadt)]] · [[Arenapark (Unterstadt)]] · [[Wohngebiet Unterstadt]]
+- Straßen und Plätze: [[Ambigatosring]] · [[Ategnatastraße]] · [[Aubry-Ring]] · [[Bellovesosstraße]] · [[Bláthnaidgasse]] · [[Burgweg]] · [[Cammiagasse]] · [[Cingetorixstraße]] · [[Dunnestraße]] · [[Dónalsplatz]] · [[Gaillardstraße]] · [[Gobannitiosstraße]] · [[Gráinnestraße]] · [[Lamontstraße]] · [[MacAulaystraße]] · [[MacIlwraithstraße]] · [[MacNicolstraße]] · [[MacRorystraße]] · [[Mallisastraße]] · [[Maxwellstraße]] · [[McQueenstraße]] · [[Mostynstraße]] · [[Nualastraße]] · [[Riganastraße]] · [[Segomarastraße]] · [[Senovirastraße]] · [[Smertulastraße]] · [[Speicherplatz]] · [[Sweeneystraße]] · [[Urquhartstraße]] · [[Ó-Riain-Straße]]
 - Organisationen: [[Polizeiinspektion]]
 - Bauwerke: [[Arena (Unterstadt)]] · [[Burg (Unterstadt)]] · [[Hallenbad (Unterstadt)]] · [[Kirche mit Kirchhof (Unterstadt)]] · [[Polizeiinspektion (Unterstadt)]] · [[Trainingszentrum Firbrook Athletic (Unterstadt)]] · [[Wohngebiet Unterstadt]]
 

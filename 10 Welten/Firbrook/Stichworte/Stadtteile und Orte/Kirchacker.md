@@ -28,6 +28,7 @@ Die Felder der Unterstadt um die kleine Feldkirche sind geblieben, als Wiesen, W
 ## Verbunden mit
 - angrenzend: [[Neustadt]] · [[Gartenfeld]] · [[Unterstadt]]
 - Teilgebiete: [[Festwiese (Kirchacker)]] · [[Wohngebiet Kirchacker innen]] · [[Wohngebiet Kirchacker außen]]
+- Straßen und Plätze: [[Atepomarosstraße]] · [[Aubry-Ring]] · [[Bjarnasonweg]] · [[Cadocplatz]] · [[Eannaplatz]] · [[Gebhardtring]] · [[Iantumarosstraße]] · [[Isabeaustraße]] · [[Landfriedenstraße]] · [[MacIverstraße]] · [[MacLachlanstraße]] · [[Maletstraße]] · [[Merfynstraße]] · [[Muirnes Trift]] · [[Peverelstraße]] · [[Senovirastraße]] · [[Senovirosstraße]] · [[Togirixstraße]] · [[Totenmattenstraße]] · [[Ó-Floinn-Straße]]
 - Organisationen: [[Firbrook Athletic 1900]] · [[Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke]]
 - Bauwerke: [[Feuerwache (Kirchacker)]] · [[Kirche mit Kirchhof (Kirchacker)]] · [[Monument der Totenmatten (Kirchacker)]] · [[Stadion (Kirchacker)]] · [[Wohngebiet Kirchacker außen]] · [[Wohngebiet Kirchacker innen]]
 

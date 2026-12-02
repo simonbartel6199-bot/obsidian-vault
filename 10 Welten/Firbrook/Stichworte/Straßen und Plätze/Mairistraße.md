@@ -1,0 +1,24 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Klosterbrunn]]"]
+quelle: ["Viertelband_Nordwest"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Mairistraße
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+
+
+## Stichworte
+- Name nach: Mairi, der Meisterin des Spitals der Nuala in der Pest von 1566
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Mairi]] · [[Nuala]]
+
+## Fundstellen
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#Die Straßen]]

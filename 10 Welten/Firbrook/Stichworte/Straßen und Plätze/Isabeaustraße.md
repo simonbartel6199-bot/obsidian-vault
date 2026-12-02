@@ -1,0 +1,69 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: ["Südostachse"]
+liegt_in: ["[[Kirchacker]]"]
+quelle: ["Viertelband_Ost"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Isabeaustraße
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Grenze zu Gartenfeld, vom Bahnhof an den Betriebshöfen vorbei zur Rennstrecke, mit der Linie E
+
+## Stichworte
+- Verlauf: Grenze zu Gartenfeld, vom Bahnhof an den Betriebshöfen vorbei zur Rennstrecke, mit der Linie E
+- Breite, Länge: ca. 2,5 km, rund 1,1 km an Kirchacker
+- Name nach: Isabeau Fitz-Néel, die in den 1930ern die Rennstrecke bauen ließ, zu der die Straße führt
+
+## Verbunden mit
+- [[Kirchacker]] · [[Isabeau Fitz-Néel]] · [[Néel]] · [[Heizkraftwerk (Tal)]] · [[Rennstrecke mit ihren Bauten (Tal)]]
+
+## Fundstellen
+- [[Viertelband_Ost]]
+  - [[Viertelband_Ost#1 · Überblick]]
+  - [[Viertelband_Ost#Die Bebauung]]
+  - [[Viertelband_Ost#Die Straßen]]
+  - [[Viertelband_Ost#Belag]]
+  - [[Viertelband_Ost#Beleuchtung]]
+  - [[Viertelband_Ost#5 · Grün und Freiflächen]]
+  - [[Viertelband_Ost#6 · Verkehr im Viertel]]
+  - [[Viertelband_Ost#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Ost#8 · Gefahrenabwehr]]
+  - [[Viertelband_Ost#Adressen]]
+  - … und 2 weitere Abschnitte
+- [[Buch_der_Menschen_Doerfer]]
+  - [[Buch_der_Menschen_Doerfer#Hintergassen]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]
+  - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-44 · Rennstrecke mit ihren Bauten · G]]
+  - [[Gebaeudefuehrer#ST-45 · Heizkraftwerk · B]]
+- [[Organisationsband_Rettungsdienst]]
+  - [[Organisationsband_Rettungsdienst#Schnelleinsatzgruppen]]
+- [[Ortsnamenregister]]
+  - [[Ortsnamenregister#1 · Siedlungen]]
+- [[Personenband_Feuerwehr]]
+  - [[Personenband_Feuerwehr#Wehrleitung]]
+- [[Stadtband]]
+  - [[Stadtband#Kirchacker]]
+  - [[Stadtband#Straßenbahn]]
+  - [[Stadtband#Busnetz]]
+  - [[Stadtband#Einrichtungen in den Stadtteilen]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Verkehr und Versorgung]]
+  - [[Stadtbuch#Ver- und Entsorgung]]
+- [[Themenband_Nahverkehr]]
+  - [[Themenband_Nahverkehr#1 · Überblick]]
+  - [[Themenband_Nahverkehr#2 · Die Verkehrsbetriebe]]
+  - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
+  - [[Themenband_Nahverkehr#4 · Der Bus]]
+- [[Viertelband_Gartenfeld]]
+  - [[Viertelband_Gartenfeld#6 · Verkehr im Viertel]]
+  - [[Viertelband_Gartenfeld#8 · Gefahrenabwehr]]
+  - [[Viertelband_Gartenfeld#Zu Kirchacker: die Feuerwehr und die Rennstrecke]]
+- [[Vorbildband]]
+  - [[Vorbildband#4 · Bauwerke]]

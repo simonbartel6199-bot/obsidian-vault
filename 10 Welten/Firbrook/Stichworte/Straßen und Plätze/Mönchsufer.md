@@ -1,0 +1,38 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Klosterbrunn]]"]
+quelle: ["Viertelband_Nordwest"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Mönchsufer
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+der Uferweg am Kanal vom Altstadtring bis an den Stadtrand, 5 m, ca. 1,7 km, mit sechs kleinen Brücken und der niedrigen Mauer von 1927
+
+## Stichworte
+- Verlauf: der Uferweg am Kanal vom Altstadtring bis an den Stadtrand, 5 m, ca. 1,7 km, mit sechs kleinen Brücken und der niedrigen Mauer von 1927
+- Name nach: den Mönchen, deren Mühle hier stand
+
+## Verbunden mit
+- [[Klosterbrunn]]
+
+## Fundstellen
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#1 · Überblick]]
+  - [[Viertelband_Nordwest#Die Straßen]]
+  - [[Viertelband_Nordwest#Belag]]
+  - [[Viertelband_Nordwest#Beleuchtung]]
+  - [[Viertelband_Nordwest#Die Marken von 1927 am Mönchsufer]]
+  - [[Viertelband_Nordwest#5 · Grün und Freiflächen]]
+  - [[Viertelband_Nordwest#6 · Verkehr im Viertel]]
+  - [[Viertelband_Nordwest#8 · Gefahrenabwehr]]
+  - [[Viertelband_Nordwest#11 · Wer hier wohnt]]
+  - [[Viertelband_Nordwest#Die Treffpunkte]]
+  - … und 4 weitere Abschnitte
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]
+  - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

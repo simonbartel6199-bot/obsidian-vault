@@ -1,0 +1,30 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Kirchacker]]"]
+quelle: ["Viertelband_Ost"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Ó-Floinn-Straße
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+die Straßen an der Hauptwache
+
+## Stichworte
+- Verlauf: die Straßen an der Hauptwache
+- Breite, Länge: 8 m, ca. 0,4 km
+- Name nach: Kenny Ó Floinn, der 1904 die Hauptwache durchsetzte
+
+## Verbunden mit
+- [[Kirchacker]] · [[Kenny Ó Floinn]]
+
+## Fundstellen
+- [[Viertelband_Ost]]
+  - [[Viertelband_Ost#Die Straßen]]
+  - [[Viertelband_Ost#Belag]]
+  - [[Viertelband_Ost#6 · Verkehr im Viertel]]
+  - [[Viertelband_Ost#8 · Gefahrenabwehr]]
+  - [[Viertelband_Ost#Der Tag]]

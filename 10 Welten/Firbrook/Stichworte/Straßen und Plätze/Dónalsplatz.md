@@ -1,0 +1,50 @@
+---
+typ: platz
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Unterstadt]]"]
+quelle: ["Viertelband_Nord"]
+tags: [firbrook, stichwort, platz, entwurf]
+---
+# Dónalsplatz
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+der Platz vor der Kirche
+
+## Stichworte
+- Verlauf: der Platz vor der Kirche
+- Name nach: Pfarrer Dónal, der die Kirche baute
+
+## Verbunden mit
+- [[Unterstadt]] · [[Pfarrer Dónal]] · [[Kirche mit Kirchhof (Unterstadt)]]
+
+## Fundstellen
+- [[Viertelband_Nord]]
+  - [[Viertelband_Nord#Die Straßen]]
+  - [[Viertelband_Nord#Belag]]
+  - [[Viertelband_Nord#Beleuchtung]]
+  - [[Viertelband_Nord#Der Zinnenturm der Kirche]]
+  - [[Viertelband_Nord#6 · Verkehr im Viertel]]
+  - [[Viertelband_Nord#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Nord#9 · Was es hier gibt]]
+  - [[Viertelband_Nord#Am Speicherplatz und am Dónalsplatz]]
+  - [[Viertelband_Nord#Adressen]]
+  - [[Viertelband_Nord#Wer hier arbeitet]]
+  - … und 6 weitere Abschnitte
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]
+  - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
+  - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-38 · Kirche mit Kirchhof · C]]
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#Zur Unterstadt: über die Ategnatastraße]]
+- [[Viertelband_Ost]]
+  - [[Viertelband_Ost#17. Jahrhundert · Die Feldkirche wird evangelisch]]
+  - [[Viertelband_Ost#6 · Verkehr im Viertel]]
+  - [[Viertelband_Ost#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Ost#Zur Unterstadt: die Felder der Alten]]

@@ -1,0 +1,34 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Gartenfeld]]"]
+quelle: ["Viertelband_Gartenfeld"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# De-la-Haye-Straße
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+vom Bahnhofsplatz in der Achse des Portals nach Norden ins Bahnhofsviertel
+
+## Stichworte
+- Verlauf: vom Bahnhofsplatz in der Achse des Portals nach Norden ins Bahnhofsviertel
+- Breite, Länge: 12 m
+- Name nach: Hippolyte de la Haye, dem Baumeister des Bahnhofs
+
+## Verbunden mit
+- [[Gartenfeld]] · [[Hippolyte de la Haye]]
+
+## Fundstellen
+- [[Viertelband_Gartenfeld]]
+  - [[Viertelband_Gartenfeld#Die Straßen]]
+  - [[Viertelband_Gartenfeld#6 · Verkehr im Viertel]]
+  - [[Viertelband_Gartenfeld#Hotels und Pensionen]]
+  - [[Viertelband_Gartenfeld#Adressen]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Am Bahnhof]]
+  - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-63 · Grand Hôtel de la Gare · B]]

@@ -1,0 +1,38 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Neustadt]]"]
+quelle: ["Viertelband_Altstadt"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Speicherufer
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+6 m, rund 1,1 km am Mühlkanal innerhalb der Mauer, nach dem Speicher am Kanal, den die Bürger im Brotaufstand von 1817 stürmten, und dem Speicherbrand von 1862.
+
+## Stichworte
+- Beschreibung: 6 m, rund 1,1 km am Mühlkanal innerhalb der Mauer, nach dem Speicher am Kanal, den die Bürger im Brotaufstand von 1817 stürmten, und dem Speicherbrand von 1862.
+
+## Verbunden mit
+- [[Neustadt]]
+
+## Fundstellen
+- [[Viertelband_Altstadt]]
+  - [[Viertelband_Altstadt#1 · Überblick]]
+  - [[Viertelband_Altstadt#1520–1650 · Der Kanal]]
+  - [[Viertelband_Altstadt#1924 und 1927 · Brand und Hochwasser]]
+  - [[Viertelband_Altstadt#Die Straßen]]
+  - [[Viertelband_Altstadt#5 · Grün und Freiflächen]]
+  - [[Viertelband_Altstadt#6 · Verkehr im Viertel]]
+  - [[Viertelband_Altstadt#8 · Gefahrenabwehr]]
+  - [[Viertelband_Altstadt#Am Speicherufer]]
+  - [[Viertelband_Altstadt#Adressen]]
+  - [[Viertelband_Altstadt#Was vom früheren Gewerbe bleibt]]
+  - … und 2 weitere Abschnitte
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#Zur Neustadt: Kloster und Krankenhaus vor dem Nordtor]]

@@ -1,0 +1,33 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Kirchacker]]"]
+quelle: ["Viertelband_Ost"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Bjarnasonweg
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+die Wohnstraße, an der die ersten Holzhäuser stehen
+
+## Stichworte
+- Verlauf: die Wohnstraße, an der die ersten Holzhäuser stehen
+- Name nach: Arvid Bjarnason, dem Zimmermeister der Holzhäuser
+
+## Verbunden mit
+- [[Kirchacker]] · [[Arvid Bjarnason]]
+
+## Fundstellen
+- [[Viertelband_Ost]]
+  - [[Viertelband_Ost#Die Straßen]]
+  - [[Viertelband_Ost#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Ost#9 · Was es hier gibt]]
+  - [[Viertelband_Ost#Draußen]]
+  - [[Viertelband_Ost#Adressen]]
+  - [[Viertelband_Ost#Wer hier arbeitet]]
+  - [[Viertelband_Ost#13 · Menschen]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

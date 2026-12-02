@@ -1,0 +1,32 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Klosterbrunn]]"]
+quelle: ["Viertelband_Nordwest"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Kurstraße
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+hinter dem Kurhotel zum Nordtor des Kurparks
+
+## Stichworte
+- Verlauf: hinter dem Kurhotel zum Nordtor des Kurparks
+- Breite, Länge: —
+- Name nach: bleibt
+
+## Verbunden mit
+- [[Klosterbrunn]]
+
+## Fundstellen
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#1 · Überblick]]
+  - [[Viertelband_Nordwest#Die Straßen]]
+  - [[Viertelband_Nordwest#8 · Gefahrenabwehr]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-58 · Kurpark · B]]
+  - [[Gebaeudefuehrer#ST-60 · Kurhotel · A]]
+  - [[Gebaeudefuehrer#Lageplan_Kurpark.svg]]

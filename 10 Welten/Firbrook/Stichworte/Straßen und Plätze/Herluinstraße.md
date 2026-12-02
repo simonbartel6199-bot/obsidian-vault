@@ -1,0 +1,54 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Gartenfeld]]"]
+quelle: ["Viertelband_Gartenfeld"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Herluinstraße
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+die Südachse vom Südtor bis an den Bahnhofsplatz, die Prachtstraße des Viertels, als Allee mit der Straßenbahn
+
+## Stichworte
+- Verlauf: die Südachse vom Südtor bis an den Bahnhofsplatz, die Prachtstraße des Viertels, als Allee mit der Straßenbahn
+- Breite, Länge: 12 m, ca. 1,5 km
+- Name nach: Komtur Herluin, der 1253 nach der Schlacht auf den Totenmatten zwischen die Heere ritt und den Frieden aushandelte; auf diesem Weg zogen die Heere nach Süden
+
+## Verbunden mit
+- [[Gartenfeld]] · [[Herluin]]
+
+## Fundstellen
+- [[Viertelband_Gartenfeld]]
+  - [[Viertelband_Gartenfeld#1 · Überblick]]
+  - [[Viertelband_Gartenfeld#Die Straßen]]
+  - [[Viertelband_Gartenfeld#Belag]]
+  - [[Viertelband_Gartenfeld#Beleuchtung]]
+  - [[Viertelband_Gartenfeld#5 · Grün und Freiflächen]]
+  - [[Viertelband_Gartenfeld#6 · Verkehr im Viertel]]
+  - [[Viertelband_Gartenfeld#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Gartenfeld#8 · Gefahrenabwehr]]
+  - [[Viertelband_Gartenfeld#Herluinstraße und Bahnhofsviertel]]
+  - [[Viertelband_Gartenfeld#Hotels und Pensionen]]
+  - … und 8 weitere Abschnitte
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]
+  - [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-23 · Bahnhof mit Bahnhofsplatz · A]]
+- [[Stadtband]]
+  - [[Stadtband#Gartenfeld]]
+  - [[Stadtband#Straßenbahn]]
+  - [[Stadtband#Busnetz]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Verkehr und Versorgung]]
+  - [[Stadtbuch#Ver- und Entsorgung]]
+- [[Terminregister]]
+  - [[Terminregister#Herbst]]
+- [[Themenband_Nahverkehr]]
+  - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
+  - [[Themenband_Nahverkehr#4 · Der Bus]]
+  - [[Themenband_Nahverkehr#Linie 1 an einem Adventsabend]]

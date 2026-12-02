@@ -1,0 +1,24 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Fischerwiek]]"]
+quelle: ["Viertelband_West"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Eddastraße
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+
+
+## Stichworte
+- Name nach: Edda Sveinsson, die die Bunte Reihe nach den Plänen ihrer Mutter zu Ende baute
+
+## Verbunden mit
+- [[Fischerwiek]] · [[Edda Sveinsson]]
+
+## Fundstellen
+- [[Viertelband_West]]
+  - [[Viertelband_West#Die Straßen]]

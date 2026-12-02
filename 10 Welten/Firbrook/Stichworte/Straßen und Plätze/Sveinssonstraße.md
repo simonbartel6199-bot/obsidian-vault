@@ -1,0 +1,66 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Fischerwiek]]"]
+quelle: ["Viertelband_West"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Sveinssonstraße
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+vom Westtor bis an den Stadtrand und weiter als Passstraße zum Salzpass, auf dem alten Saumweg, zweimal leicht abgeknickt, mit der Straßenbahn
+
+## Stichworte
+- Verlauf: vom Westtor bis an den Stadtrand und weiter als Passstraße zum Salzpass, auf dem alten Saumweg, zweimal leicht abgeknickt, mit der Straßenbahn
+- Breite, Länge: 12 m, ca. 1,7 km
+- Name nach: Solveig Sveinsson, die die Bunte Reihe baute
+
+## Verbunden mit
+- [[Fischerwiek]] · [[Solveig Sveinsson]] · [[Schulzentrum der Agatha-MacCorquodale-Schulen (Fischerwiek)]]
+
+## Fundstellen
+- [[Viertelband_West]]
+  - [[Viertelband_West#1 · Überblick]]
+  - [[Viertelband_West#1210–1260 · Vor dem Westtor]]
+  - [[Viertelband_West#Die Bebauung]]
+  - [[Viertelband_West#Die Straßen]]
+  - [[Viertelband_West#Belag]]
+  - [[Viertelband_West#Beleuchtung]]
+  - [[Viertelband_West#Die Ecktürmchen an der Sveinssonstraße]]
+  - [[Viertelband_West#5 · Grün und Freiflächen]]
+  - [[Viertelband_West#6 · Verkehr im Viertel]]
+  - [[Viertelband_West#7 · Infrastruktur und Versorgung]]
+  - … und 12 weitere Abschnitte
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Altwiek]]
+  - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
+  - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-26 · Wohngebiet Fischerwiek · E]]
+  - [[Gebaeudefuehrer#ST-27 · Schulzentrum der Agatha-MacCorquodale-Schulen · C]]
+- [[Organisationsband_Stadtverwaltung]]
+  - [[Organisationsband_Stadtverwaltung#9 · Abläufe]]
+- [[Ortsnamenregister]]
+  - [[Ortsnamenregister#1 · Siedlungen]]
+- [[Stadtband]]
+  - [[Stadtband#Fischerwiek]]
+  - [[Stadtband#Straßenbahn]]
+  - [[Stadtband#Busnetz]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Bildung und Kultur]]
+  - [[Stadtbuch#Verkehr und Versorgung]]
+  - [[Stadtbuch#Einrichtungen]]
+  - [[Stadtbuch#Ver- und Entsorgung]]
+- [[Themenband_Nahverkehr]]
+  - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
+  - [[Themenband_Nahverkehr#4 · Der Bus]]
+- [[Viertelband_Altstadt]]
+  - [[Viertelband_Altstadt#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Altstadt#9 · Was es hier gibt]]
+- [[Viertelband_Gartenfeld]]
+  - [[Viertelband_Gartenfeld#7 · Infrastruktur und Versorgung]]
+- [[Vorbildband]]
+  - [[Vorbildband#2 · Stadtteile und Ortsteile]]

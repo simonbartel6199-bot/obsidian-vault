@@ -1,0 +1,30 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Glenhaven]]"]
+quelle: ["Ortsband_Glenhaven"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Blandovikastraße
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Hauptstraße, 8 m, von der Landstraße bis zur Passstraße
+
+## Stichworte
+- Was: Hauptstraße, 8 m, von der Landstraße bis zur Passstraße
+- Benannt nach: Blandovika, die 842 bis 858 die Wege zum Kessel mit Steinwällen sperrte
+
+## Verbunden mit
+- [[Glenhaven]] · [[Blandovika]] · [[Gasthäuser mit Frühstückspension (Glenhaven)]] · [[Kirche mit Kirchhof (Glenhaven)]] · [[Rathaus (Glenhaven)]]
+
+## Fundstellen
+- [[Ortsband_Glenhaven]]
+  - [[Ortsband_Glenhaven#3 · Struktur]]
+  - [[Ortsband_Glenhaven#Adressen]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#DK-02 · Kirche mit Kirchhof · C]]
+  - [[Gebaeudefuehrer#DK-03 · Rathaus · C]]
+  - [[Gebaeudefuehrer#DK-07 · Gasthäuser mit Frühstückspension · C]]

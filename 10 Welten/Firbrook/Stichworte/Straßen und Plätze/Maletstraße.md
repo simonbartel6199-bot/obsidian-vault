@@ -1,0 +1,37 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Kirchacker]]"]
+quelle: ["Viertelband_Ost"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Maletstraße
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+die Straße um Stadion und Festwiese
+
+## Stichworte
+- Verlauf: die Straße um Stadion und Festwiese
+- Breite, Länge: 10 m, ca. 1,9 km
+- Name nach: Leopold Malet, dem Baumeister des Hufeisens
+
+## Verbunden mit
+- [[Kirchacker]] · [[Leopold Malet]] · [[Monument der Totenmatten (Kirchacker)]] · [[Stadion (Kirchacker)]]
+
+## Fundstellen
+- [[Viertelband_Ost]]
+  - [[Viertelband_Ost#Die Straßen]]
+  - [[Viertelband_Ost#Belag]]
+  - [[Viertelband_Ost#5 · Grün und Freiflächen]]
+  - [[Viertelband_Ost#6 · Verkehr im Viertel]]
+  - [[Viertelband_Ost#8 · Gefahrenabwehr]]
+  - [[Viertelband_Ost#Adressen]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-41 · Stadion · A]]
+  - [[Gebaeudefuehrer#ST-56 · Monument der Totenmatten · A]]
+- [[Vereinsbuch_Fussball]]
+  - [[Vereinsbuch_Fussball#Kapitel 1 · Steckbrief]]
+  - [[Vereinsbuch_Fussball#Stadion]]

@@ -1,0 +1,52 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Candlewick]]"]
+quelle: ["Ortsband_Candlewick"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Main Street
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Hauptstraße am Nordufer, 8 m
+
+## Stichworte
+- Lage: Hauptstraße am Nordufer, 8 m
+- Name nach: den Main Streets in Übersee
+
+## Verbunden mit
+- [[Candlewick]]
+
+## Fundstellen
+- [[Ortsband_Candlewick]]
+  - [[Ortsband_Candlewick#1 · Überblick]]
+  - [[Ortsband_Candlewick#1878 — Die Ader]]
+  - [[Ortsband_Candlewick#1893 — Das Haus aus Backstein]]
+  - [[Ortsband_Candlewick#3 · Struktur]]
+  - [[Ortsband_Candlewick#Verkehr]]
+  - [[Ortsband_Candlewick#Was das Dorf selbst hat]]
+  - [[Ortsband_Candlewick#Wer die Einrichtungen führt]]
+  - [[Ortsband_Candlewick#Die Dorfwehr]]
+  - [[Ortsband_Candlewick#Wer die Wehr führt]]
+  - [[Ortsband_Candlewick#Ausrücken]]
+  - … und 3 weitere Abschnitte
+- [[Buch_der_Menschen_Doerfer]]
+  - [[Buch_der_Menschen_Doerfer#Candlewick]]
+  - [[Buch_der_Menschen_Doerfer#Main Street]]
+  - [[Buch_der_Menschen_Doerfer#Bergwerk]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#BS-01 · Candlewick am Miner's Lake · E]]
+  - [[Gebaeudefuehrer#BS-03 · Kirche · C]]
+  - [[Gebaeudefuehrer#BS-04 · Hotel mit Saloon-Bar · C]]
+  - [[Gebaeudefuehrer#BS-05 · Feuerwehrhaus · C]]
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Das Silber am Miner's Lake (1878–1912)]]
+- [[Organisationsband_Rettungsdienst]]
+  - [[Organisationsband_Rettungsdienst#NKTW in den Dörfern]]
+- [[Stadtband]]
+  - [[Stadtband#Umland]]
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]

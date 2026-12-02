@@ -1,0 +1,36 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Kirchacker]]"]
+quelle: ["Viertelband_Ost"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Muirnes Trift
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+der Weg hinaus zu den Ziegenweiden am Stadtrand
+
+## Stichworte
+- Verlauf: der Weg hinaus zu den Ziegenweiden am Stadtrand
+- Name nach: Muirne, der Ziegenhirtin aus Ollersgrund
+
+## Verbunden mit
+- [[Kirchacker]]
+
+## Fundstellen
+- [[Viertelband_Ost]]
+  - [[Viertelband_Ost#Die Straßen]]
+  - [[Viertelband_Ost#Belag]]
+  - [[Viertelband_Ost#Die Zeichen der Geschichte]]
+  - [[Viertelband_Ost#5 · Grün und Freiflächen]]
+  - [[Viertelband_Ost#6 · Verkehr im Viertel]]
+  - [[Viertelband_Ost#Draußen]]
+  - [[Viertelband_Ost#Was vom früheren Gewerbe bleibt]]
+  - [[Viertelband_Ost#Die Treffpunkte]]
+  - [[Viertelband_Ost#Am Wochenende]]
+  - [[Viertelband_Ost#Nach Osten: das Außengebiet]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

@@ -1,0 +1,24 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Klosterbrunn]]"]
+quelle: ["Viertelband_Nordwest"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Adrienstraße
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+
+
+## Stichworte
+- Name nach: Abt Adrien, der 1763 die Klosterschule gründete
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Abt Adrien]]
+
+## Fundstellen
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#Die Straßen]]

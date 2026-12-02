@@ -1,0 +1,36 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Klosterbrunn]]"]
+quelle: ["Viertelband_Nordwest"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Ó-Ceallaigh-Straße
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+die Straße an der Nord- und Westseite des Krankenhauses
+
+## Stichworte
+- Verlauf: die Straße an der Nord- und Westseite des Krankenhauses
+- Breite, Länge: 8 m, ca. 0,8 km
+- Name nach: Bronwen Ó Ceallaigh, die das Krankenhaus durchsetzte
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Bronwen Ó Ceallaigh]] · [[Krankenhaus (Klosterbrunn)]] · [[Rettungswache (Klosterbrunn)]]
+
+## Fundstellen
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#Die Straßen]]
+  - [[Viertelband_Nordwest#5 · Grün und Freiflächen]]
+  - [[Viertelband_Nordwest#6 · Verkehr im Viertel]]
+  - [[Viertelband_Nordwest#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Nordwest#Gegenüber dem Krankenhaus]]
+  - [[Viertelband_Nordwest#Adressen]]
+  - [[Viertelband_Nordwest#Wer hier arbeitet]]
+  - [[Viertelband_Nordwest#11 · Wer hier wohnt]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-31 · Krankenhaus · A]]
+  - [[Gebaeudefuehrer#ST-55 · Rettungswache · A]]

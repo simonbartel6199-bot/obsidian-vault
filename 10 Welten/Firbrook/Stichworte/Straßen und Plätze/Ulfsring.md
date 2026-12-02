@@ -1,0 +1,41 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Fischerwiek]]"]
+quelle: ["Viertelband_West"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Ulfsring
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+die Randstraße rings um die Wiek am Stadtrand und am Kanal
+
+## Stichworte
+- Verlauf: die Randstraße rings um die Wiek am Stadtrand und am Kanal
+- Breite, Länge: 8 m, ca. 5,2 km
+- Name nach: Ulf Breitschulter, mit dessen Leuten um 900 die Fischer ins Tal kamen
+
+## Verbunden mit
+- [[Fischerwiek]] · [[Ulf Breitschulter]]
+
+## Fundstellen
+- [[Viertelband_West]]
+  - [[Viertelband_West#1 · Überblick]]
+  - [[Viertelband_West#1927 · Das Hochwasser]]
+  - [[Viertelband_West#Die Straßen]]
+  - [[Viertelband_West#Belag]]
+  - [[Viertelband_West#Der Uhrenturm des Schulzentrums · das Bauwerk der Fischerwiek]]
+  - [[Viertelband_West#Von wo man alles überblickt]]
+  - [[Viertelband_West#5 · Grün und Freiflächen]]
+  - [[Viertelband_West#6 · Verkehr im Viertel]]
+  - [[Viertelband_West#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_West#8 · Gefahrenabwehr]]
+  - … und 2 weitere Abschnitte
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Schulzentrum]]
+  - [[Buch_der_Menschen_Firbrook#Am Stadtrand]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Verkehr und Versorgung]]

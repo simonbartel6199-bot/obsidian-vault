@@ -1,0 +1,30 @@
+---
+typ: platz
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Glenhaven]]"]
+quelle: ["Ortsband_Glenhaven"]
+tags: [firbrook, stichwort, platz, entwurf]
+---
+# Esunertosplatz
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Dorfplatz am Westende, an der Endhaltestelle
+
+## Stichworte
+- Was: Dorfplatz am Westende, an der Endhaltestelle
+- Benannt nach: Esunertos aus dem Kessel, Anführer des Aufstands 1051 bis 1053
+
+## Verbunden mit
+- [[Glenhaven]] · [[Esunertos]] · [[Café und Restaurant (Glenhaven)]] · [[Feuerwehrhaus (Glenhaven)]] · [[Tante-Emma-Laden (Glenhaven)]]
+
+## Fundstellen
+- [[Ortsband_Glenhaven]]
+  - [[Ortsband_Glenhaven#3 · Struktur]]
+  - [[Ortsband_Glenhaven#Adressen]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#DK-04 · Feuerwehrhaus · C]]
+  - [[Gebaeudefuehrer#DK-05 · Café und Restaurant · C]]
+  - [[Gebaeudefuehrer#DK-06 · Tante-Emma-Laden · C]]

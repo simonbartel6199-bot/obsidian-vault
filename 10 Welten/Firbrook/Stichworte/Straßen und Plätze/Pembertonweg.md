@@ -1,0 +1,26 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Klosterbrunn]]"]
+quelle: ["Viertelband_Nordwest"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Pembertonweg
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+die Wohnstraße zwischen Kloster und Kanal mit den ersten Cottages von 1840
+
+## Stichworte
+- Verlauf: die Wohnstraße zwischen Kloster und Kanal mit den ersten Cottages von 1840
+- Name nach: Reginald Pemberton, der die ersten Cottages baute
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Reginald Pemberton]]
+
+## Fundstellen
+- [[Viertelband_Nordwest]]
+  - [[Viertelband_Nordwest#Die Straßen]]
+  - [[Viertelband_Nordwest#Belag]]

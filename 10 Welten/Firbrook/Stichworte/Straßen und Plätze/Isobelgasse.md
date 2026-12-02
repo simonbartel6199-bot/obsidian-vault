@@ -1,0 +1,34 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Neustadt]]"]
+quelle: ["Viertelband_Altstadt"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Isobelgasse
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+hinter dem Rathaus von der Untertorstraße nach Westen, ca. 490 m
+
+## Stichworte
+- Verlauf: hinter dem Rathaus von der Untertorstraße nach Westen, ca. 490 m
+- Name nach: Isobel, der ersten Frau im Rat, 1463
+
+## Verbunden mit
+- [[Neustadt]] · [[Isobel]]
+
+## Fundstellen
+- [[Viertelband_Altstadt]]
+  - [[Viertelband_Altstadt#Die Straßen]]
+  - [[Viertelband_Altstadt#8 · Gefahrenabwehr]]
+  - [[Viertelband_Altstadt#In den Gassen]]
+  - [[Viertelband_Altstadt#Adressen]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#In den Gassen]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Im Jahreslauf]]
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]

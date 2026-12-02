@@ -1,0 +1,57 @@
+---
+typ: straße
+welt: "[[Firbrook]]"
+aliases: []
+liegt_in: ["[[Neustadt]]"]
+quelle: ["Viertelband_Altstadt"]
+tags: [firbrook, stichwort, straße, entwurf]
+---
+# Salzstraße
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+vom Westtor an den Scheitel des Platzbogens, über die Salzbrücke
+
+## Stichworte
+- Verlauf: vom Westtor an den Scheitel des Platzbogens, über die Salzbrücke
+- Name nach: dem Salzpass und dem alten Säumerweg
+
+## Verbunden mit
+- [[Neustadt]] · [[Post (Neustadt)]]
+
+## Fundstellen
+- [[Viertelband_Altstadt]]
+  - [[Viertelband_Altstadt#1 · Überblick]]
+  - [[Viertelband_Altstadt#Um 1180 · Der Markt]]
+  - [[Viertelband_Altstadt#Die Straßen]]
+  - [[Viertelband_Altstadt#Der Rote Turm]]
+  - [[Viertelband_Altstadt#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Altstadt#Salzstraße]]
+  - [[Viertelband_Altstadt#Adressen]]
+  - [[Viertelband_Altstadt#Was vom früheren Gewerbe bleibt]]
+  - [[Viertelband_Altstadt#13 · Menschen]]
+  - [[Viertelband_Altstadt#Zur Fischerwiek: Schule und Einkauf]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-03 · Salz- und Untertorstraße · E]]
+  - [[Gebaeudefuehrer#ST-09 · Hauptplatz mit barockem Brunnen · B]]
+  - [[Gebaeudefuehrer#ST-12 · Kanalbrücken der Hauptstraßen · B]]
+  - [[Gebaeudefuehrer#ST-16 · Post · B]]
+  - [[Gebaeudefuehrer#ST-54 · Roter Turm · A]]
+  - [[Gebaeudefuehrer#ST-57 · Rhiannonplatz mit dem Standbild der Fürstin · A]]
+  - [[Gebaeudefuehrer#ST-26 · Wohngebiet Fischerwiek · E]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Wie man hinkommt]]
+  - [[Stadtbuch#Wem er gehört]]
+  - [[Stadtbuch#Verwaltung und Ordnung]]
+  - [[Stadtbuch#Einrichtungen]]
+- [[Themenband_Nahverkehr]]
+  - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
+  - [[Themenband_Nahverkehr#Linie 2 an einem Sommermorgen]]
+- [[Viertelband_West]]
+  - [[Viertelband_West#1210–1260 · Vor dem Westtor]]
+  - [[Viertelband_West#Die Bebauung]]
+  - [[Viertelband_West#Beleuchtung]]
+  - [[Viertelband_West#Zur Neustadt: durch das Westtor]]

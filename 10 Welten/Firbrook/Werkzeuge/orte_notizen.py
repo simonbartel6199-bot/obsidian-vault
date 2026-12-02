@@ -9,7 +9,7 @@ Personen: alle Personennotizen, deren Feld `viertel` auf den Ort zeigt.
 Fundstellen: alle Kapitel des eigenen Bands, dazu Abschnitte anderer Bände,
 deren Überschrift den Ort nennt.
 Notizen mit dem Tag `handgepflegt` werden nicht überschrieben.
-Aufruf: python3 orte_notizen.py   (nach bauwerke_notizen.py und teilorte_notizen.py)
+Aufruf: python3 orte_notizen.py   (nach bauwerke_notizen.py, teilorte_notizen.py und strassen_notizen.py)
 """
 import json, os, re, sys, glob
 
@@ -104,6 +104,9 @@ def main():
         tg = json.load(open(os.path.join(HIER, 'teilgebiete.json'), encoding='utf-8')) if os.path.exists(os.path.join(HIER, 'teilgebiete.json')) else {}
         teile = tg.get('teilgebiete', {}).get(name, []) + tg.get('ensembles', {}).get(name, [])
         if teile: verb.append('Teilgebiete: ' + ' · '.join(f'[[{x}]]' for x in teile))
+        strassen = sorted(os.path.basename(f)[:-3] for f in glob.glob(os.path.join(STICH, 'Straßen und Plätze', '*.md'))
+                          if f'"[[{name}]]"' in (re.search(r'^liegt_in: (.*)$', frontmatter(f), re.M) or [''])[0])
+        if strassen: verb.append('Straßen und Plätze: ' + ' · '.join(f'[[{x}]]' for x in strassen))
         if orgs.get(name): verb.append('Organisationen: ' + ' · '.join(f'[[{o}]]' for o in sorted(orgs[name])))
         if bauwerke.get(name): verb.append('Bauwerke: ' + ' · '.join(f'[[{b}]]' for b in sorted(bauwerke[name])))
         zeit = clean(felder.get('Bauzeit', felder.get('Gründung', '')))
