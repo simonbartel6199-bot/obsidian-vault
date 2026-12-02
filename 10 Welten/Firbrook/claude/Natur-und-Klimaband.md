@@ -296,24 +296,24 @@ Sikahirsch und Biber bleiben dem Tal vorbehalten.
 | | Landschaftsschutzgebiet | ca. 58 km² | das ganze Weide- und Heckenland |
 | | ohne Schutz | ca. 0,4 km² | Neelville mit Höfen |
 | **Gebirge** | Nationalpark | ca. 390 km² | alles außerhalb des Stadtgebiets und der Dorfgemarkungen |
-| | Naturschutzgebiet | ca. 4 km² | Bergwald und Kalkhänge am Talrand innerhalb des Stadtgebiets |
+| | Naturschutzgebiet | ca. 5 km² | Bergwald und Kalkhänge am Talrand innerhalb des Stadtgebiets |
 | | ohne Schutz | — | keine Fläche |
 
 **Nationalpark.** Der Nationalpark umfasst ca. 407 km², das ganze Gebirge außerhalb der Gemeindegebiete dazu den See und die Engstelle. Er ist in drei Zonen gegliedert:
 
 | Zone des Nationalparks | Fläche | Anteil | Wo |
 |---|---|---|---|
-| Kernzone | ca. 316 km² | ca. 77 % | Bergwald, Almen fern der Straßen, Fels, Gletscher, Karseen |
+| Kernzone | ca. 315 km² | ca. 77 % | Bergwald, Almen fern der Straßen, Fels, Gletscher, Karseen |
 | Pflegezone | ca. 65 km² | ca. 16 % | beweidete Almen bis ca. 1,5 km von Ring- und Passstraßen; ein Streifen von ca. 250 m am Rand zum Tal und Vorland |
 | Erholungszone | ca. 27 km² | ca. 7 % | ca. 100 m beiderseits von Ring- und Passstraßen, um Mittel- und Bergstation der Seilbahn (300 m), am Ufer des Blauen Karsees und ca. 100 m um jede Hütte im Gebirge |
 
 In der Kernzone bleibt die Natur sich selbst überlassen: Kein Holz wird geschlagen, Lawinen, Windwurf, Borkenkäfer und Hochwasser dürfen wirken, die Wege sind markiert und dürfen nicht verlassen werden. In der Pflegezone wird gelenkt: Auf den Almen steht im Sommer Vieh, das die Matten offen hält, am Talrand wird der Schutzwald über Straßen und Häusern gepflegt und das Wild reguliert. In der Erholungszone liegen Straßen, Parkplätze, Hütten, die Stationen der Seilbahn und die Badestellen am Bergsee. Hier leben Grizzly, Wolf, Luchs, Puma, Vielfraß und Bartgeier, hier brunften Wapiti, Gämse, Steinbock und Dickhornschaf ungestört.
 
-**Naturschutzgebiete.** Sie schützen die wertvollsten Stücke außerhalb des Nationalparks, ca. 17 km²:
+**Naturschutzgebiete.** Sie schützen die wertvollsten Stücke außerhalb des Nationalparks, ca. 18 km²:
 - **Auen am Fluss** (ca. 12 km², im Tal und im Vorland): Auwald aus Grauerle, Weiden und Pappeln, Kiesbänke, Rinnen und Auwiesen, die bei der Schneeschmelze überflutet werden dürfen; Biber, Fischotter, Eisvogel, Gänsesäger, Äsche und die laichenden Kröten.
 - **Weiher mit Feuchtwiesen** (ca. 0,5 km², im Norden und Osten des Tals): Seggen, Sumpfdotterblume, Fieberklee und Wollgras, Columbia-Fleckenfrosch und Molche.
 - **Seeufer im Stadtgebiet** (ca. 0,4 km²): Schilf und Feuchtwiesen am Ufer, wo der See an das Stadtgebiet stößt.
-- **Bergwald und Kalkhänge am Talrand** (ca. 4 km²): die steilen Hänge innerhalb des Stadtgebiets mit gemischtem Bergwald, Christrosen auf Kalk und Schutzwald über der Stadt; dazu der Burghügel mit seinen Kalkfelsen.
+- **Bergwald und Kalkhänge am Talrand** (ca. 5 km²): die steilen Hänge innerhalb des Stadtgebiets mit gemischtem Bergwald, Christrosen auf Kalk und Schutzwald über der Stadt; dazu der Burghügel mit seinen Kalkfelsen.
 
 **Landschaftsschutzgebiet.** Es umfasst ca. 130 km², alles offene Land in Tal und Vorland außerhalb von Nationalpark und Naturschutzgebieten: Wiesen, Weiden, Felder, Hecken, Streuobst und Talwald. Es schützt das Bild der Landschaft. Bewirtschaftet wird sie weiter, gebaut wird außerhalb der Orte nicht, Hecken, Feldgehölze und Raine bleiben stehen.
 
@@ -327,8 +327,8 @@ In der Kernzone bleibt die Natur sich selbst überlassen: Kein Holz wird geschla
 
 | Zone des Biosphärenreservats | Fläche im Kartenblatt | Anteil | Was dazugehört |
 |---|---|---|---|
-| Kernzone | ca. 316 km² | ca. 55 % | Kernzone des Nationalparks |
-| Pflegezone | ca. 109 km² | ca. 19 % | Pflege- und Erholungszone des Nationalparks, alle Naturschutzgebiete |
+| Kernzone | ca. 315 km² | ca. 55 % | Kernzone des Nationalparks |
+| Pflegezone | ca. 110 km² | ca. 19 % | Pflege- und Erholungszone des Nationalparks, alle Naturschutzgebiete |
 | Entwicklungszone | ca. 151 km² | ca. 26 % | Landschaftsschutzgebiet, Stadt, Dörfer, Rennstrecke und Anlagen |
 
 Weil die Entwicklungszone eines Biosphärenreservats mindestens die Hälfte seiner Fläche umfassen muss, reicht es außerhalb des Kartenblatts weit ins Vorland und in die Nachbargemeinden hinein; dort liegt fast nur Entwicklungszone.
@@ -531,18 +531,18 @@ Das Schieferband liegt zwischen ca. 1.610 m (5 %) und ca. 2.420 m (95 %), Median
 
 | Schutz | Tal | Vorland | Gebirge | zusammen |
 |---|---|---|---|---|
-| Nationalpark, Kernzone | 12,2 km² | — | 303,3 km² | 315,5 km² |
-| Nationalpark, Pflegezone | 4,4 km² | — | 60,3 km² | 64,7 km² |
-| Nationalpark, Erholungszone | 0,7 km² | — | 26,5 km² | 27,2 km² |
-| Naturschutzgebiet | 9,5 km² | 3,7 km² | 4,1 km² | 17,3 km² |
+| Nationalpark, Kernzone | 12,2 km² | — | 302,4 km² | 314,6 km² |
+| Nationalpark, Pflegezone | 4,4 km² | — | 60,9 km² | 65,3 km² |
+| Nationalpark, Erholungszone | 0,7 km² | — | 26,2 km² | 26,9 km² |
+| Naturschutzgebiet | 9,5 km² | 3,7 km² | 4,7 km² | 17,9 km² |
 | Landschaftsschutzgebiet | 71,9 km² | 57,6 km² | — | 129,5 km² |
 | ohne Schutz | 21,4 km² | 0,4 km² | — | 21,8 km² |
 | **zusammen** | **120,1 km²** | **61,7 km²** | **394,2 km²** | **576,0 km²** |
 
-- **Nationalpark** 407,3 km², Kernzone 77,5 %.
-- **Naturschutzgebiete:** Auen 12,2 km², Bergwald und Kalkhänge am Talrand mit Burghügel 4,2 km², Weiher 0,5 km², Seeufer 0,4 km².
-- **Natura 2000:** FFH-Gebiet 424,7 km², Vogelschutzgebiet 469,6 km².
-- **Biosphärenreservat im Blatt:** Kernzone 315,5 km² (54,8 %), Pflegezone 109,1 km² (18,9 %), Entwicklungszone 151,4 km² (26,3 %).
+- **Nationalpark** 406,7 km², Kernzone 77,3 %.
+- **Naturschutzgebiete:** Auen 12,2 km², Bergwald und Kalkhänge am Talrand mit Burghügel 4,8 km², Weiher 0,5 km², Seeufer 0,4 km².
+- **Natura 2000:** FFH-Gebiet 424,7 km², Vogelschutzgebiet 469,0 km².
+- **Biosphärenreservat im Blatt:** Kernzone 314,6 km² (54,6 %), Pflegezone 110,1 km² (19,1 %), Entwicklungszone 151,4 km² (26,3 %).
 - **Geschützt** sind 554,2 von 576 km² (96,2 %): Tal 82,2 %, Vorland 99,3 %, Gebirge 100 %.
 
 ### 4.7 Besonderheiten der Landschaft, Siedlung und Hecken
