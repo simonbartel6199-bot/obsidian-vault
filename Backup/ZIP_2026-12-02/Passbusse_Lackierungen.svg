@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="850" viewBox="0 0 680 850"><!-- Ebusco Passbusse, drei Vorschläge, 1 m = 40 px --><rect width="100%" height="100%" fill="#f7f4ec"/><text x="40" y="50" font-family="Georgia" font-size="22">Passbusse · drei Vorschläge mit orangener Reflexkontur</text><text x="40.0" y="178.0" font-family="Georgia" font-size="18" fill="#1b1b1b" text-anchor="start" font-weight="normal">Ebusco 3.0 · Lackierung G · Alpenglühen · orangene Reflexkontur</text>
+<line x1="30" y1="340" x2="530" y2="340" stroke="#666" stroke-width="3"/>
+<clipPath id="cG"><rect x="40" y="200.0" width="480" height="128.0" rx="16"/></clipPath>
+<g clip-path="url(#cG)">
+<rect x="40.0" y="200.0" width="480.0" height="128.0" rx="0" fill="#2E3236" stroke="none" stroke-width="1"/>
+<rect x="40.0" y="200.0" width="480.0" height="18.0" rx="0" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<linearGradient id="gl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E7A07C"/><stop offset="1" stop-color="#D9825B"/></linearGradient>
+<rect x="40.0" y="270.4" width="480.0" height="22.0" rx="0" fill="url(#gl)" stroke="none" stroke-width="1"/>
+<polyline points="40,270 100,260 144,268 192,252 240,266 292,254 336,270 392,258 448,268 520,262 520,270" fill="none" stroke="#FAFAF7" stroke-width="2"/>
+</g>
+<rect x="132.0" y="223.0" width="52.0" height="46.1" rx="5" fill="#cfdde3" stroke="#1b1b1b" stroke-width="1"/>
+<rect x="190.0" y="223.0" width="52.0" height="46.1" rx="5" fill="#cfdde3" stroke="#1b1b1b" stroke-width="1"/>
+<rect x="306.0" y="223.0" width="52.0" height="46.1" rx="5" fill="#cfdde3" stroke="#1b1b1b" stroke-width="1"/>
+<rect x="364.0" y="223.0" width="52.0" height="46.1" rx="5" fill="#cfdde3" stroke="#1b1b1b" stroke-width="1"/>
+<rect x="422.0" y="223.0" width="52.0" height="46.1" rx="5" fill="#cfdde3" stroke="#1b1b1b" stroke-width="1"/>
+<rect x="76.0" y="219.2" width="48.0" height="102.4" rx="4" fill="#cfdde3" stroke="#1b1b1b" stroke-width="1.2"/>
+<line x1="100.0" y1="219.2" x2="100.0" y2="321.6" stroke="#1b1b1b"/>
+<rect x="256.0" y="219.2" width="48.0" height="102.4" rx="4" fill="#cfdde3" stroke="#1b1b1b" stroke-width="1.2"/>
+<line x1="280.0" y1="219.2" x2="280.0" y2="321.6" stroke="#1b1b1b"/>
+<rect x="500.0" y="219.2" width="18.0" height="53.8" rx="6" fill="#cfdde3" stroke="#1b1b1b" stroke-width="1"/>
+<rect x="376.0" y="203.2" width="112.0" height="14.4" rx="0" fill="#0d0d0d" stroke="none" stroke-width="1"/>
+<text x="432.0" y="214.0" font-family="Courier" font-size="13" fill="#fff" text-anchor="middle" font-weight="normal">Pass West</text>
+<rect x="160.0" y="203.2" width="112.0" height="12.8" rx="0" fill="#0d0d0d" stroke="none" stroke-width="1"/>
+<text x="216.0" y="213.2" font-family="Courier" font-size="12" fill="#fff" text-anchor="middle" font-weight="normal">Pass West</text>
+<text x="492.0" y="302.4" font-family="Georgia" font-size="15" fill="#ffffff" text-anchor="end" font-weight="normal">301</text>
+<rect x="43" y="203.0" width="474" height="122.0" rx="14" fill="none" stroke="#F07A1A" stroke-width="5" stroke-dasharray="22 8"/><!-- orange Konturmarkierung -->
+<path d="M118.0,328.0 A30.0,30.0 0 0 1 178.0,328.0" fill="none" stroke="#F07A1A" stroke-width="5"/>
+<circle cx="148.0" cy="320.0" r="20.0" fill="#2b2b2b"/><circle cx="148.0" cy="320.0" r="8.8" fill="#888"/>
+<path d="M354.0,328.0 A30.0,30.0 0 0 1 414.0,328.0" fill="none" stroke="#F07A1A" stroke-width="5"/>
+<circle cx="384.0" cy="320.0" r="20.0" fill="#2b2b2b"/><circle cx="384.0" cy="320.0" r="8.8" fill="#888"/>
+<text x="40.0" y="408.0" font-family="Georgia" font-size="18" fill="#1b1b1b" text-anchor="start" font-weight="normal">Ebusco 3.0 · Lackierung H · Gletscher · orangene Reflexkontur</text>
+<line x1="30" y1="570" x2="530" y2="570" stroke="#666" stroke-width="3"/>
+<clipPath id="cH"><rect x="40" y="430.0" width="480" height="128.0" rx="16"/></clipPath>
+<g clip-path="url(#cH)">
+<rect x="40.0" y="430.0" width="480.0" height="128.0" rx="0" fill="#1D4E6B" stroke="none" stroke-width="1"/>
+<rect x="40.0" y="430.0" width="480.0" height="76.8" rx="0" fill="#E6F0F4" stroke="none" stroke-width="1"/>
+<rect x="40.0" y="430.0" width="480.0" height="16.0" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="40,521 88,501 136,515 184,495 224,511 280,491 328,513 376,497 424,513 480,499 520,517 520,557 40,557" fill="#FFFFFF" opacity="0.85"/>
+<rect x="40.0" y="526.0" width="480.0" height="32.0" rx="0" fill="#1D4E6B" stroke="none" stroke-width="1"/>
+</g>
+<rect x="132.0" y="453.0" width="52.0" height="46.1" rx="5" fill="#cfdde3" stroke="#1b1b1b" stroke-width="1"/>
+<rect x="190.0" y="453.0" width="52.0" height="46.1" rx="5" fill="#cfdde3" stroke="#1b1b1b" stroke-width="1"/>
+<rect x="306.0" y="453.0" width="52.0" height="46.1" rx="5" fill="#cfdde3" stroke="#1b1b1b" stroke-width="1"/>
+<rect x="364.0" y="453.0" width="52.0" height="46.1" rx="5" fill="#cfdde3" stroke="#1b1b1b" stroke-width="1"/>
+<rect x="422.0" y="453.0" width="52.0" height="46.1" rx="5" fill="#cfdde3" stroke="#1b1b1b" stroke-width="1"/>
+<rect x="76.0" y="449.2" width="48.0" height="102.4" rx="4" fill="#cfdde3" stroke="#1b1b1b" stroke-width="1.2"/>
+<line x1="100.0" y1="449.2" x2="100.0" y2="551.6" stroke="#1b1b1b"/>
+<rect x="256.0" y="449.2" width="48.0" height="102.4" rx="4" fill="#cfdde3" stroke="#1b1b1b" stroke-width="1.2"/>
+<line x1="280.0" y1="449.2" x2="280.0" y2="551.6" stroke="#1b1b1b"/>
+<rect x="500.0" y="449.2" width="18.0" height="53.8" rx="6" fill="#cfdde3" stroke="#1b1b1b" stroke-width="1"/>
+<rect x="376.0" y="433.2" width="112.0" height="14.4" rx="0" fill="#0d0d0d" stroke="none" stroke-width="1"/>
+<text x="432.0" y="444.0" font-family="Courier" font-size="13" fill="#fff" text-anchor="middle" font-weight="normal">Pass West</text>
+<rect x="160.0" y="433.2" width="112.0" height="12.8" rx="0" fill="#0d0d0d" stroke="none" stroke-width="1"/>
+<text x="216.0" y="443.2" font-family="Courier" font-size="12" fill="#fff" text-anchor="middle" font-weight="normal">Pass West</text>
+<text x="492.0" y="532.4" font-family="Georgia" font-size="15" fill="#ffffff" text-anchor="end" font-weight="normal">301</text>
+<rect x="43" y="433.0" width="474" height="122.0" rx="14" fill="none" stroke="#F07A1A" stroke-width="5" stroke-dasharray="22 8"/><!-- orange Konturmarkierung -->
+<path d="M118.0,558.0 A30.0,30.0 0 0 1 178.0,558.0" fill="none" stroke="#F07A1A" stroke-width="5"/>
+<circle cx="148.0" cy="550.0" r="20.0" fill="#2b2b2b"/><circle cx="148.0" cy="550.0" r="8.8" fill="#888"/>
+<path d="M354.0,558.0 A30.0,30.0 0 0 1 414.0,558.0" fill="none" stroke="#F07A1A" stroke-width="5"/>
+<circle cx="384.0" cy="550.0" r="20.0" fill="#2b2b2b"/><circle cx="384.0" cy="550.0" r="8.8" fill="#888"/>
+<text x="40.0" y="638.0" font-family="Georgia" font-size="18" fill="#1b1b1b" text-anchor="start" font-weight="normal">Ebusco 3.0 · Lackierung I · Passstraße · orangene Reflexkontur</text>
+<line x1="30" y1="800" x2="530" y2="800" stroke="#666" stroke-width="3"/>
+<clipPath id="cI"><rect x="40" y="660.0" width="480" height="128.0" rx="16"/></clipPath>
+<g clip-path="url(#cI)">
+<rect x="40.0" y="660.0" width="480.0" height="128.0" rx="0" fill="#1F4D3A" stroke="none" stroke-width="1"/>
+<rect x="40.0" y="660.0" width="480.0" height="16.0" rx="0" fill="#EFE6CF" stroke="none" stroke-width="1"/>
+<polyline points="60,779 104,768 136,774 180,762 224,772 272,759 320,770 364,764 412,774 456,766 500,779" fill="none" stroke="#C9A24A" stroke-width="3"/>
+<path d="M80.0,786.72 q48.0,-10.0 80.0,-12.0 t72.0,-4.0 t64.0,-14.0" fill="none" stroke="#C9A24A" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="396.0" y="749.6" font-family="Georgia" font-size="18" fill="#C9A24A" text-anchor="middle" font-weight="bold">Passbus West</text>
+</g>
+<rect x="132.0" y="683.0" width="52.0" height="46.1" rx="5" fill="#cfdde3" stroke="#1b1b1b" stroke-width="1"/>
+<rect x="190.0" y="683.0" width="52.0" height="46.1" rx="5" fill="#cfdde3" stroke="#1b1b1b" stroke-width="1"/>
+<rect x="306.0" y="683.0" width="52.0" height="46.1" rx="5" fill="#cfdde3" stroke="#1b1b1b" stroke-width="1"/>
+<rect x="364.0" y="683.0" width="52.0" height="46.1" rx="5" fill="#cfdde3" stroke="#1b1b1b" stroke-width="1"/>
+<rect x="422.0" y="683.0" width="52.0" height="46.1" rx="5" fill="#cfdde3" stroke="#1b1b1b" stroke-width="1"/>
+<rect x="76.0" y="679.2" width="48.0" height="102.4" rx="4" fill="#cfdde3" stroke="#1b1b1b" stroke-width="1.2"/>
+<line x1="100.0" y1="679.2" x2="100.0" y2="781.6" stroke="#1b1b1b"/>
+<rect x="256.0" y="679.2" width="48.0" height="102.4" rx="4" fill="#cfdde3" stroke="#1b1b1b" stroke-width="1.2"/>
+<line x1="280.0" y1="679.2" x2="280.0" y2="781.6" stroke="#1b1b1b"/>
+<rect x="500.0" y="679.2" width="18.0" height="53.8" rx="6" fill="#cfdde3" stroke="#1b1b1b" stroke-width="1"/>
+<rect x="376.0" y="663.2" width="112.0" height="14.4" rx="0" fill="#0d0d0d" stroke="none" stroke-width="1"/>
+<text x="432.0" y="674.0" font-family="Courier" font-size="13" fill="#fff" text-anchor="middle" font-weight="normal">Pass West</text>
+<rect x="160.0" y="663.2" width="112.0" height="12.8" rx="0" fill="#0d0d0d" stroke="none" stroke-width="1"/>
+<text x="216.0" y="673.2" font-family="Courier" font-size="12" fill="#fff" text-anchor="middle" font-weight="normal">Pass West</text>
+<text x="492.0" y="762.4" font-family="Georgia" font-size="15" fill="#ffffff" text-anchor="end" font-weight="normal">301</text>
+<rect x="43" y="663.0" width="474" height="122.0" rx="14" fill="none" stroke="#F07A1A" stroke-width="5" stroke-dasharray="22 8"/><!-- orange Konturmarkierung -->
+<path d="M118.0,788.0 A30.0,30.0 0 0 1 178.0,788.0" fill="none" stroke="#F07A1A" stroke-width="5"/>
+<circle cx="148.0" cy="780.0" r="20.0" fill="#2b2b2b"/><circle cx="148.0" cy="780.0" r="8.8" fill="#888"/>
+<path d="M354.0,788.0 A30.0,30.0 0 0 1 414.0,788.0" fill="none" stroke="#F07A1A" stroke-width="5"/>
+<circle cx="384.0" cy="780.0" r="20.0" fill="#2b2b2b"/><circle cx="384.0" cy="780.0" r="8.8" fill="#888"/></svg>

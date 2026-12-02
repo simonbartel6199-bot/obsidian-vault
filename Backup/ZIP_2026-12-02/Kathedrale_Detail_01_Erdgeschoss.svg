@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="630" viewBox="0 0 1220 630" font-family="Georgia,serif">
+<!-- Kathedrale St. Nikolaus (ST-07) · Grundriss Erdgeschoss · Maßstab 1 m = 5 px · Koordinaten nach Bauwerksbuch -->
+<!-- Palette: wand #5b4636 · stein #e9e1d2 · gold #b8892b · rot #9c2f2f · blau #2f4f7f · grün #4f7a4f -->
+<rect width="1220" height="630" fill="#fbf8f1"/>
+<text x="30" y="34" font-size="22" fill="#2b2b2b">Kathedrale St. Nikolaus · Grundriss Erdgeschoss</text>
+<!-- Bauteile, Grundflächen -->
+<rect x="110.0" y="162.5" width="120.0" height="335.0" fill="#e9e1d2" fill-opacity="1" stroke="#5b4636" stroke-width="2"/><!-- Westbau -->
+<rect x="230.0" y="162.5" width="351.0" height="335.0" fill="#e9e1d2" fill-opacity="1" stroke="#5b4636" stroke-width="2"/><!-- Langhaus -->
+<rect x="603.5" y="82.5" width="120.0" height="495.0" fill="#e9e1d2" fill-opacity="1" stroke="#5b4636" stroke-width="2"/><!-- Querhaus -->
+<rect x="581.0" y="247.5" width="165.0" height="165.0" fill="#e9e1d2" fill-opacity="1" stroke="#5b4636" stroke-width="2"/><!-- Vierung -->
+<rect x="746.0" y="247.5" width="150.0" height="165.0" fill="#e9e1d2" fill-opacity="1" stroke="#5b4636" stroke-width="2"/><!-- Chor -->
+<path d="M896.0,247.5 L902.5,247.8 L908.9,248.5 L915.3,249.8 L921.5,251.5 L927.6,253.8 L933.5,256.5 L939.1,259.7 L944.5,263.3 L949.6,267.3 L954.3,271.7 L958.7,276.4 L962.7,281.5 L966.3,286.9 L969.5,292.5 L972.2,298.4 L974.5,304.5 L976.2,310.7 L977.5,317.1 L978.2,323.5 L978.5,330.0 L978.2,336.5 L977.5,342.9 L976.2,349.3 L974.5,355.5 L972.2,361.6 L969.5,367.5 L966.3,373.1 L962.7,378.5 L958.7,383.6 L954.3,388.3 L949.6,392.7 L944.5,396.7 L939.1,400.3 L933.5,403.5 L927.6,406.2 L921.5,408.5 L915.3,410.2 L908.9,411.5 L902.5,412.2 L896.0,412.5 Z" fill="#e9e1d2" stroke="#5b4636" stroke-width="2"/><!-- Umgang -->
+<circle cx="924.7" cy="241.6" r="22.5" fill="#e9e1d2" stroke="#5b4636"/><!-- Nordkapelle, Mittelpunkt 162.9/-17.7 -->
+<circle cx="924.7" cy="241.6" r="4.5" fill="#b8892b" stroke="none"/><!-- Altar Nordkapelle -->
+<text x="937.7" y="206.6" font-size="9" text-anchor="middle" fill="#2b2b2b">Nordkapelle</text>
+<circle cx="971.2" cy="275.3" r="22.5" fill="#e9e1d2" stroke="#5b4636"/><!-- Nordostkapelle, Mittelpunkt 172.2/-10.9 -->
+<circle cx="971.2" cy="275.3" r="4.5" fill="#b8892b" stroke="none"/><!-- Altar Nordostkapelle -->
+<text x="1005.2" y="255.6" font-size="9" text-anchor="start" fill="#2b2b2b">Nordostkapelle</text>
+<circle cx="989.0" cy="330.0" r="25.0" fill="#e9e1d2" stroke="#5b4636"/><!-- Nikolauskapelle, Mittelpunkt 175.8/0.0 -->
+<circle cx="989.0" cy="330.0" r="4.5" fill="#b8892b" stroke="none"/><!-- Altar Nikolauskapelle -->
+<text x="1031.0" y="335.0" font-size="9" text-anchor="start" fill="#2b2b2b">Nikolauskapelle</text>
+<circle cx="971.2" cy="384.7" r="22.5" fill="#e9e1d2" stroke="#5b4636"/><!-- Südostkapelle, Mittelpunkt 172.2/10.9 -->
+<circle cx="971.2" cy="384.7" r="4.5" fill="#b8892b" stroke="none"/><!-- Altar Südostkapelle -->
+<text x="1005.2" y="414.4" font-size="9" text-anchor="start" fill="#2b2b2b">Südostkapelle</text>
+<circle cx="924.7" cy="418.4" r="22.5" fill="#e9e1d2" stroke="#5b4636"/><!-- Südkapelle, Mittelpunkt 162.9/17.7 -->
+<circle cx="924.7" cy="418.4" r="4.5" fill="#b8892b" stroke="none"/><!-- Altar Südkapelle -->
+<text x="937.7" y="463.4" font-size="9" text-anchor="middle" fill="#2b2b2b">Südkapelle</text>
+<line x1="896.0" y1="247.5" x2="896.0" y2="212.0" stroke="#5b4636" stroke-width="7.0"/><!-- Strebepfeiler -90° -->
+<line x1="944.5" y1="263.3" x2="965.4" y2="234.5" stroke="#5b4636" stroke-width="7.0"/><!-- Strebepfeiler -54° -->
+<line x1="974.5" y1="304.5" x2="1008.2" y2="293.5" stroke="#5b4636" stroke-width="7.0"/><!-- Strebepfeiler -18° -->
+<line x1="974.5" y1="355.5" x2="1008.2" y2="366.5" stroke="#5b4636" stroke-width="7.0"/><!-- Strebepfeiler 18° -->
+<line x1="944.5" y1="396.7" x2="965.4" y2="425.5" stroke="#5b4636" stroke-width="7.0"/><!-- Strebepfeiler 54° -->
+<line x1="896.0" y1="412.5" x2="896.0" y2="448.0" stroke="#5b4636" stroke-width="7.0"/><!-- Strebepfeiler 90° -->
+<rect x="227.0" y="162.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 0 -->
+<rect x="227.0" y="487.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 0 -->
+<rect x="254.0" y="162.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 1 -->
+<rect x="254.0" y="487.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 1 -->
+<rect x="281.0" y="162.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 2 -->
+<rect x="281.0" y="487.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 2 -->
+<rect x="308.0" y="162.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 3 -->
+<rect x="308.0" y="487.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 3 -->
+<rect x="335.0" y="162.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 4 -->
+<rect x="335.0" y="487.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 4 -->
+<rect x="362.0" y="162.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 5 -->
+<rect x="362.0" y="487.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 5 -->
+<rect x="389.0" y="162.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 6 -->
+<rect x="389.0" y="487.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 6 -->
+<rect x="416.0" y="162.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 7 -->
+<rect x="416.0" y="487.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 7 -->
+<rect x="443.0" y="162.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 8 -->
+<rect x="443.0" y="487.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 8 -->
+<rect x="470.0" y="162.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 9 -->
+<rect x="470.0" y="487.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 9 -->
+<rect x="497.0" y="162.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 10 -->
+<rect x="497.0" y="487.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 10 -->
+<rect x="524.0" y="162.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 11 -->
+<rect x="524.0" y="487.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 11 -->
+<rect x="551.0" y="162.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 12 -->
+<rect x="551.0" y="487.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 12 -->
+<rect x="578.0" y="162.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 13 -->
+<rect x="578.0" y="487.5" width="6.0" height="10.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Strebepfeiler Joch 13 -->
+<!-- Türme Westbau -->
+<rect x="130.0" y="280.0" width="100.0" height="100.0" fill="none" fill-opacity="1" stroke="#5b4636" stroke-width="1.5"/>
+<text x="180.0" y="320.0" font-size="10" text-anchor="middle" fill="#2b2b2b">Mittelturm</text>
+<text x="180.0" y="335.0" font-size="9" text-anchor="middle" fill="#2b2b2b">142 m</text>
+<rect x="130.0" y="167.5" width="100.0" height="90.0" fill="none" fill-opacity="1" stroke="#5b4636" stroke-width="1.5"/>
+<text x="180.0" y="215.0" font-size="10" text-anchor="middle" fill="#2b2b2b">Westturm N</text>
+<rect x="130.0" y="402.5" width="100.0" height="90.0" fill="none" fill-opacity="1" stroke="#5b4636" stroke-width="1.5"/>
+<text x="180.0" y="455.0" font-size="10" text-anchor="middle" fill="#2b2b2b">Westturm S</text>
+<text x="170.0" y="392.5" font-size="9" text-anchor="middle" fill="#2b2b2b">Vorhalle · Orgelempore</text>
+<rect x="130.0" y="402.5" width="100.0" height="85.0" fill="#b8892b" fill-opacity="0.12" stroke="none" stroke-width="1"/><!-- Kasse und Domladen -->
+<text x="180.0" y="475.0" font-size="8" text-anchor="middle" fill="#2b2b2b">Kasse/Domladen</text>
+<rect x="104.0" y="312.5" width="8.0" height="35.0" fill="#9c2f2f" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Hauptportal -->
+<rect x="104.0" y="201.2" width="8.0" height="22.5" fill="#9c2f2f" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Portal N -->
+<rect x="104.0" y="436.2" width="8.0" height="22.5" fill="#9c2f2f" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Portal S -->
+<text x="95.0" y="330.0" font-size="10" text-anchor="end" fill="#2b2b2b">Hauptportal</text>
+<rect x="615.0" y="76.5" width="15.0" height="8.0" fill="#9c2f2f" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Querhausportal Nord -->
+<rect x="615.0" y="575.5" width="15.0" height="8.0" fill="#9c2f2f" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Querhausportal Süd -->
+<rect x="648.5" y="76.5" width="30.0" height="8.0" fill="#9c2f2f" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Querhausportal Nord -->
+<rect x="648.5" y="575.5" width="30.0" height="8.0" fill="#9c2f2f" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Querhausportal Süd -->
+<rect x="697.0" y="76.5" width="15.0" height="8.0" fill="#9c2f2f" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Querhausportal Nord -->
+<rect x="697.0" y="575.5" width="15.0" height="8.0" fill="#9c2f2f" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Querhausportal Süd -->
+<!-- Stützen Langhaus -->
+<circle cx="230.0" cy="285.0" r="5.5" fill="#9c2f2f" stroke="#5b4636"/>
+<circle cx="230.0" cy="375.0" r="5.5" fill="#9c2f2f" stroke="#5b4636"/>
+<circle cx="230.0" cy="247.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="230.0" cy="412.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="230.0" cy="210.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="230.0" cy="450.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="257.0" cy="285.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="257.0" cy="375.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="257.0" cy="247.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="257.0" cy="412.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="257.0" cy="210.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="257.0" cy="450.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="284.0" cy="285.0" r="5.5" fill="#9c2f2f" stroke="#5b4636"/>
+<circle cx="284.0" cy="375.0" r="5.5" fill="#9c2f2f" stroke="#5b4636"/>
+<circle cx="284.0" cy="247.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="284.0" cy="412.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="284.0" cy="210.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="284.0" cy="450.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="311.0" cy="285.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="311.0" cy="375.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="311.0" cy="247.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="311.0" cy="412.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="311.0" cy="210.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="311.0" cy="450.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="338.0" cy="285.0" r="5.5" fill="#9c2f2f" stroke="#5b4636"/>
+<circle cx="338.0" cy="375.0" r="5.5" fill="#9c2f2f" stroke="#5b4636"/>
+<circle cx="338.0" cy="247.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="338.0" cy="412.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="338.0" cy="210.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="338.0" cy="450.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="365.0" cy="285.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="365.0" cy="375.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="365.0" cy="247.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="365.0" cy="412.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="365.0" cy="210.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="365.0" cy="450.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="392.0" cy="285.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="392.0" cy="375.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="392.0" cy="247.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="392.0" cy="412.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="392.0" cy="210.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="392.0" cy="450.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="419.0" cy="285.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="419.0" cy="375.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="419.0" cy="247.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="419.0" cy="412.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="419.0" cy="210.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="419.0" cy="450.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="446.0" cy="285.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="446.0" cy="375.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="446.0" cy="247.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="446.0" cy="412.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="446.0" cy="210.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="446.0" cy="450.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="473.0" cy="285.0" r="5.5" fill="#9c2f2f" stroke="#5b4636"/>
+<circle cx="473.0" cy="375.0" r="5.5" fill="#9c2f2f" stroke="#5b4636"/>
+<circle cx="473.0" cy="247.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="473.0" cy="412.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="473.0" cy="210.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="473.0" cy="450.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="500.0" cy="285.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="500.0" cy="375.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="500.0" cy="247.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="500.0" cy="412.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="500.0" cy="210.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="500.0" cy="450.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="527.0" cy="285.0" r="5.5" fill="#9c2f2f" stroke="#5b4636"/>
+<circle cx="527.0" cy="375.0" r="5.5" fill="#9c2f2f" stroke="#5b4636"/>
+<circle cx="527.0" cy="247.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="527.0" cy="412.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="527.0" cy="210.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="527.0" cy="450.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="554.0" cy="285.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="554.0" cy="375.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="554.0" cy="247.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="554.0" cy="412.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="554.0" cy="210.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="554.0" cy="450.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="581.0" cy="285.0" r="5.5" fill="#9c2f2f" stroke="#5b4636"/>
+<circle cx="581.0" cy="375.0" r="5.5" fill="#9c2f2f" stroke="#5b4636"/>
+<circle cx="581.0" cy="247.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="581.0" cy="412.5" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="581.0" cy="210.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<circle cx="581.0" cy="450.0" r="4.0" fill="#8a8a8a" stroke="none"/>
+<line x1="284.0" y1="285" x2="284.0" y2="375" stroke="#b8892b" stroke-dasharray="4 3"/><!-- Gurtbogen -->
+<line x1="338.0" y1="285" x2="338.0" y2="375" stroke="#b8892b" stroke-dasharray="4 3"/><!-- Gurtbogen -->
+<line x1="473.0" y1="285" x2="473.0" y2="375" stroke="#b8892b" stroke-dasharray="4 3"/><!-- Gurtbogen -->
+<line x1="527.0" y1="285" x2="527.0" y2="375" stroke="#b8892b" stroke-dasharray="4 3"/><!-- Gurtbogen -->
+<circle cx="405.5" cy="330.0" r="15.0" fill="#b8892b" stroke="none"/><!-- Stern aus gelbem Marmor ca. 6 m -->
+<text x="405.5" y="367.5" font-size="9" text-anchor="middle" fill="#2b2b2b">Stern 6 m</text>
+<text x="405.5" y="305.0" font-size="10" text-anchor="middle" fill="#2b2b2b">Mitteljoch · Kornwunder</text>
+<text x="255.0" y="267.5" font-size="12" text-anchor="start" fill="#2b2b2b">Langhaus</text>
+<rect x="333.0" y="274.0" width="10.0" height="8.0" fill="#9c2f2f" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Kanzel 1731 am Hauptpfeiler x 45,6 Nord -->
+<text x="338.0" y="265.0" font-size="9" text-anchor="middle" fill="#2b2b2b">Kanzel</text>
+<rect x="399.0" y="372.0" width="13.0" height="6.5" fill="#8a8a8a" fill-opacity="1" stroke="#5b4636" stroke-width="1"/><!-- Grabmal Rhiannon, südliche Arkade im Mitteljoch -->
+<text x="405.5" y="393.0" font-size="9" text-anchor="middle" fill="#2b2b2b">Grabmal Rhiannon</text>
+<!-- Flügelaltäre (je drei an der Außenwand) -->
+<rect x="275.0" y="172.5" width="20.0" height="7.0" fill="#b8892b" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Flügelaltar -->
+<rect x="275.0" y="480.5" width="20.0" height="7.0" fill="#b8892b" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Flügelaltar -->
+<rect x="395.0" y="172.5" width="20.0" height="7.0" fill="#b8892b" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Flügelaltar -->
+<rect x="395.0" y="480.5" width="20.0" height="7.0" fill="#b8892b" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Flügelaltar -->
+<rect x="515.0" y="172.5" width="20.0" height="7.0" fill="#b8892b" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Flügelaltar -->
+<rect x="515.0" y="480.5" width="20.0" height="7.0" fill="#b8892b" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Flügelaltar -->
+<text x="405.0" y="187.5" font-size="9" text-anchor="middle" fill="#2b2b2b">Flügelaltäre (3)</text>
+<text x="405.0" y="480.0" font-size="9" text-anchor="middle" fill="#2b2b2b">Flügelaltäre (3)</text>
+<rect x="265.0" y="225.5" width="10.0" height="6.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Beichtstuhl neugotisch -->
+<rect x="265.0" y="428.5" width="10.0" height="6.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Beichtstuhl neugotisch -->
+<rect x="345.0" y="225.5" width="10.0" height="6.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Beichtstuhl neugotisch -->
+<rect x="345.0" y="428.5" width="10.0" height="6.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Beichtstuhl neugotisch -->
+<rect x="455.0" y="225.5" width="10.0" height="6.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Beichtstuhl neugotisch -->
+<rect x="455.0" y="428.5" width="10.0" height="6.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Beichtstuhl neugotisch -->
+<rect x="535.0" y="225.5" width="10.0" height="6.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Beichtstuhl neugotisch -->
+<rect x="535.0" y="428.5" width="10.0" height="6.0" fill="#5b4636" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Beichtstuhl neugotisch -->
+<text x="405.0" y="227.5" font-size="8" text-anchor="middle" fill="#2b2b2b">Beichtstühle</text>
+<!-- Säulen der Vierungsschrägen -->
+<circle cx="585.0" cy="286.5" r="5.5" fill="#fff" stroke="#b8892b"/>
+<circle cx="585.0" cy="373.5" r="5.5" fill="#fff" stroke="#b8892b"/>
+<circle cx="742.0" cy="286.5" r="5.5" fill="#fff" stroke="#b8892b"/>
+<circle cx="742.0" cy="373.5" r="5.5" fill="#fff" stroke="#b8892b"/>
+<circle cx="596.6" cy="274.9" r="5.5" fill="#fff" stroke="#b8892b"/>
+<circle cx="596.6" cy="385.1" r="5.5" fill="#fff" stroke="#b8892b"/>
+<circle cx="730.4" cy="274.9" r="5.5" fill="#fff" stroke="#b8892b"/>
+<circle cx="730.4" cy="385.1" r="5.5" fill="#fff" stroke="#b8892b"/>
+<circle cx="608.3" cy="263.2" r="5.5" fill="#fff" stroke="#b8892b"/>
+<circle cx="608.3" cy="396.8" r="5.5" fill="#fff" stroke="#b8892b"/>
+<circle cx="718.7" cy="263.2" r="5.5" fill="#fff" stroke="#b8892b"/>
+<circle cx="718.7" cy="396.8" r="5.5" fill="#fff" stroke="#b8892b"/>
+<circle cx="620.0" cy="251.6" r="5.5" fill="#fff" stroke="#b8892b"/>
+<circle cx="620.0" cy="408.4" r="5.5" fill="#fff" stroke="#b8892b"/>
+<circle cx="707.1" cy="251.6" r="5.5" fill="#fff" stroke="#b8892b"/>
+<circle cx="707.1" cy="408.4" r="5.5" fill="#fff" stroke="#b8892b"/>
+<rect x="633.5" y="300.0" width="60.0" height="60.0" fill="none" fill-opacity="1" stroke="#b8892b" stroke-width="2"/><!-- Baldachin ca. 26 m, vier gedrehte Säulen -->
+<circle cx="633.5" cy="300.0" r="4.0" fill="#222" stroke="none"/>
+<circle cx="693.5" cy="300.0" r="4.0" fill="#222" stroke="none"/>
+<circle cx="633.5" cy="360.0" r="4.0" fill="#222" stroke="none"/>
+<circle cx="693.5" cy="360.0" r="4.0" fill="#222" stroke="none"/>
+<rect x="656.0" y="322.5" width="15.0" height="15.0" fill="#4f7a4f" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Hochaltar aus grünem Marmor auf dem Stern -->
+<circle cx="663.5" cy="330" r="82.5" fill="none" stroke="#2f4f7f" stroke-dasharray="6 4"/><!-- Kuppel/Tambour innen Ø 33 -->
+<text x="663.5" y="290.0" font-size="11" text-anchor="middle" fill="#2b2b2b">Vierung · Kuppel</text>
+<text x="663.5" y="377.5" font-size="9" text-anchor="middle" fill="#2b2b2b">Hochaltar unter Baldachin</text>
+<rect x="716.0" y="210.0" width="7.5" height="20.0" fill="#b8892b" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Säulenaltar Maria -->
+<text x="707.5" y="225.0" font-size="8" text-anchor="end" fill="#2b2b2b">Maria</text>
+<rect x="716.0" y="155.0" width="7.5" height="20.0" fill="#b8892b" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Säulenaltar Elisabet -->
+<text x="707.5" y="170.0" font-size="8" text-anchor="end" fill="#2b2b2b">Elisabet</text>
+<rect x="716.0" y="430.0" width="7.5" height="20.0" fill="#b8892b" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Säulenaltar Johannes -->
+<text x="707.5" y="445.0" font-size="8" text-anchor="end" fill="#2b2b2b">Johannes</text>
+<rect x="716.0" y="485.0" width="7.5" height="20.0" fill="#b8892b" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Säulenaltar Hanna -->
+<text x="707.5" y="500.0" font-size="8" text-anchor="end" fill="#2b2b2b">Hanna</text>
+<rect x="603.5" y="137.5" width="120.0" height="55.0" fill="#4f7a4f" fill-opacity="0.15" stroke="none" stroke-width="1"/><!-- Krippe im Advent -->
+<text x="663.5" y="187.5" font-size="9" text-anchor="middle" fill="#2b2b2b">Krippe (Advent)</text>
+<text x="663.5" y="105.0" font-size="10" text-anchor="middle" fill="#2b2b2b">Querhaus Nord</text>
+<text x="663.5" y="560.0" font-size="10" text-anchor="middle" fill="#2b2b2b">Querhaus Süd</text>
+<circle cx="746.0" cy="285.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="746.0" cy="375.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="776.0" cy="285.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="776.0" cy="375.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="806.0" cy="285.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="806.0" cy="375.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="836.0" cy="285.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="836.0" cy="375.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="866.0" cy="285.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="866.0" cy="375.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="896.0" cy="285.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="896.0" cy="375.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="896.0" cy="285.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="918.5" cy="291.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="935.0" cy="307.5" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="941.0" cy="330.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="935.0" cy="352.5" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="918.5" cy="369.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<circle cx="896.0" cy="375.0" r="3.5" fill="#efe3c8" stroke="#5b4636"/>
+<rect x="760.0" y="290.0" width="120.0" height="7.5" fill="#5b4636" fill-opacity="0.6" stroke="none" stroke-width="1"/><!-- Chorgestühl Nord -->
+<rect x="760.0" y="362.5" width="120.0" height="7.5" fill="#5b4636" fill-opacity="0.6" stroke="none" stroke-width="1"/><!-- Chorgestühl Süd -->
+<text x="820.0" y="325.0" font-size="11" text-anchor="middle" fill="#2b2b2b">Chor</text>
+<text x="820.0" y="342.5" font-size="8" text-anchor="middle" fill="#2b2b2b">Chorgestühl</text>
+<ellipse cx="939.0" cy="330" rx="4.0" ry="12.5" fill="#f2d36b" stroke="#b8892b"/><!-- Gloria, ovales Alabasterfenster ca. 5 m im Chorhaupt -->
+<text x="925.0" y="317.5" font-size="8" text-anchor="end" fill="#2b2b2b">Gloria</text>
+<rect x="750.0" y="247.5" width="30.0" height="37.5" fill="#8a8a8a" fill-opacity="0.35" stroke="none" stroke-width="1"/><!-- Treppe Krypta hinab (Nord) -->
+<text x="765.0" y="270.0" font-size="8" text-anchor="middle" fill="#2b2b2b">↓ Krypta</text>
+<rect x="750.0" y="375.0" width="30.0" height="37.5" fill="#8a8a8a" fill-opacity="0.35" stroke="none" stroke-width="1"/><!-- Treppe Krypta herauf (Süd) -->
+<text x="765.0" y="397.5" font-size="8" text-anchor="middle" fill="#2b2b2b">↑ Krypta</text>
+<circle cx="970.0" cy="360.0" r="6.0" fill="#8a8a8a" stroke="none"/><!-- Treppe zur Sakristei -->
+<text x="970.0" y="377.5" font-size="8" text-anchor="middle" fill="#2b2b2b">↓ Sakristei</text>
+<rect x="905.0" y="409.5" width="10.0" height="5.0" fill="#9c2f2f" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Gartenpforte mit Eva, in den Bibelgarten -->
+<text x="920.0" y="429.0" font-size="9" text-anchor="start" fill="#2b2b2b">Gartenpforte</text>
+<rect x="1130.0" y="350.0" width="10.0" height="15.0" fill="#5b4636" fill-opacity="0.6" stroke="none" stroke-width="1"/><!-- Türhaus mit Diensttür über der Treppe zur Sakristei, x 205/y 5,5 -->
+<text x="1135.0" y="380.0" font-size="9" text-anchor="middle" fill="#2b2b2b">Diensttür</text>
+<path d="M1014.0,330 L1130,357.5" stroke="#8a8a8a" stroke-dasharray="3 3"/><!-- Achsweg Richtung Garten (Andeutung) -->
+<text x="1085.0" y="270.0" font-size="10" text-anchor="middle" fill="#2b2b2b">Garten an der Kathedrale</text>
+<g transform="translate(1110,130)"><path d="M0,-30 L9,0 L0,-8 L-9,0 Z" fill="#2b2b2b"/><text y="16" font-size="14" text-anchor="middle">N</text></g><!-- Nordpfeil: Norden oben (y negativ) -->
+<!-- Legende -->
+<rect x="860" y="500" width="12" height="10" fill="#9c2f2f"/><text x="878" y="509" font-size="11">Hauptpfeiler, Türen und Portale</text>
+<rect x="860" y="516" width="12" height="10" fill="#b8892b"/><text x="878" y="525" font-size="11">Altar / Gold</text>
+<rect x="860" y="532" width="12" height="10" fill="#4f7a4f"/><text x="878" y="541" font-size="11">Hochaltar</text>
+<rect x="860" y="548" width="12" height="10" fill="#5b4636"/><text x="878" y="557" font-size="11">Wand</text>
+<rect x="860" y="564" width="12" height="10" fill="#2f4f7f"/><text x="878" y="573" font-size="11">Kuppel innen</text>
+<!-- Maßstabsleiste --><g transform="translate(30,590)"><rect width="100" height="6" fill="#2b2b2b"/><rect width="50.0" height="6" fill="#fff" stroke="#2b2b2b"/><text y="22" font-size="12">0</text><text x="100" y="22" font-size="12" text-anchor="middle">20 m</text><text x="120" y="7" font-size="12">Maßstab 1 m = 5 px</text></g>
+</svg>

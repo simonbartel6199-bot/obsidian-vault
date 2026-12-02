@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="200" viewBox="0 0 380 200">
+<title>Christmas Jersey Firbrook Athletic 1900, Vorder- und Rückseite</title>
+<style>@import url('https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&amp;display=swap');.xm{font-family:'Mountains of Christmas',serif;font-weight:700}</style>
+<defs>
+<path id="sy" d="M-24 -64 L0 -36 L24 -64 L62 -48 L73 -11 L51 -3 L49 -24 L49 70 L-49 70 L-49 -24 L-51 -3 L-73 -11 L-62 -48 Z"/>
+<path id="by" d="M-24 -64 Q0 -58 24 -64 L62 -48 L73 -11 L51 -3 L49 -24 L49 70 L-49 70 L-49 -24 L-51 -3 L-73 -11 L-62 -48 Z"/>
+<clipPath id="cyf"><use href="#sy"/></clipPath><clipPath id="cyb"><use href="#by"/></clipPath>
+<pattern id="zy" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#000000"/><path d="M0 6 L4 2 L8 6" fill="none" stroke="#ffffff" stroke-width="1.6"/></pattern>
+<pattern id="py" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#70071c"/><rect x="2" y="2" width="2" height="2" fill="#ffffff"/></pattern>
+<pattern id="ty" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#666666"/><path d="M8 2 L13 12 H3 Z" fill="#1e4d2b"/><rect x="7" y="12" width="2" height="3" fill="#000000"/></pattern>
+<g id="fy" stroke="#ffffff" stroke-width="1.2"><line x1="-4" y1="0" x2="4" y2="0"/><line x1="0" y1="-4" x2="0" y2="4"/><line x1="-3" y1="-3" x2="3" y2="3"/><line x1="-3" y1="3" x2="3" y2="-3"/></g>
+<g id="ly" fill="#000000"><rect x="-10" y="-3" width="14" height="7"/><rect x="2" y="-7" width="6" height="11"/><rect x="-8" y="-7" width="3" height="4"/><circle cx="-6" cy="5" r="2.2" fill="#ffffff"/><circle cx="0" cy="5" r="2.2" fill="#ffffff"/><circle cx="5" cy="5" r="2.2" fill="#ffffff"/></g>
+<g id="ay"><rect x="-3" y="-4" width="6" height="7" fill="#ffffff" stroke="#000000" stroke-width="1"/><path d="M-4 -4 L0 -8 L4 -4Z" fill="#000000"/></g>
+<g id="bdy">
+<rect x="-80" y="-70" width="160" height="150" fill="#bb0000"/>
+<rect x="-80" y="-30" width="160" height="8" fill="url(#zy)"/>
+<rect x="-80" y="-22" width="160" height="6" fill="url(#py)"/>
+<rect x="-80" y="-16" width="160" height="16" fill="url(#ty)"/>
+<rect x="-80" y="0" width="160" height="6" fill="url(#py)"/>
+<use href="#fy" x="-30" y="20"/><use href="#fy" x="0" y="16"/><use href="#fy" x="30" y="20"/><use href="#fy" x="-15" y="34"/><use href="#fy" x="15" y="34"/>
+<rect x="-80" y="44" width="160" height="8" fill="url(#zy)"/>
+<rect x="-80" y="52" width="160" height="18" fill="#666666"/>
+<use href="#ly" x="-28" y="60"/><use href="#ay" x="-8" y="62"/><use href="#ly" x="14" y="60"/><use href="#ay" x="34" y="62"/>
+</g>
+</defs>
+<g transform="translate(95,90)">
+<g clip-path="url(#cyf)"><use href="#bdy"/></g>
+<path d="M-24 -64 L0 -36 L24 -64 L18 -66 L0 -44 L-18 -66 Z" fill="#ffffff"/>
+<path d="M-73 -11 L-51 -3 L-53 -9 L-70 -16Z M73 -11 L51 -3 L53 -9 L70 -16Z" fill="url(#zy)"/>
+<ellipse cx="24" cy="-46" rx="7" ry="9" fill="#ffffff"/></g>
+<g transform="translate(285,90)">
+<g clip-path="url(#cyb)"><use href="#bdy"/></g>
+<rect x="-34" y="-50" width="68" height="108" fill="#bb0000"/>
+<path d="M-24 -64 Q0 -58 24 -64 Q0 -52 -24 -64Z" fill="#ffffff"/>
+<path d="M-73 -11 L-51 -3 L-53 -9 L-70 -16Z M73 -11 L51 -3 L53 -9 L70 -16Z" fill="url(#zy)"/>
+<text x="0" y="-34" text-anchor="middle" class="xm" fill="#c9a227" font-size="14">MacLachlan</text>
+<text x="0" y="24" text-anchor="middle" class="xm" fill="#c9a227" font-size="56">19</text>
+<text x="0" y="52" text-anchor="middle" class="xm" fill="#c9a227" font-size="12">Firbrook Athletic</text></g>
+</svg>

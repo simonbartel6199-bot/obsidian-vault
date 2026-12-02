@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="330" viewBox="0 0 380 330">
+<title>St.-Patrick's-Trikot Firbrook Athletic 1900, Vorder- und Rückseite</title>
+<style>@import url('https://fonts.googleapis.com/css2?family=Uncial+Antiqua&amp;display=swap');.ga{font-family:'Uncial Antiqua',serif}</style>
+<defs>
+<path id="sq" d="M-24 -64 L0 -36 L24 -64 L62 -48 L73 -11 L51 -3 L49 -24 L49 70 L-49 70 L-49 -24 L-51 -3 L-73 -11 L-62 -48 Z"/>
+<path id="bq" d="M-24 -64 Q0 -58 24 -64 L62 -48 L73 -11 L51 -3 L49 -24 L49 70 L-49 70 L-49 -24 L-51 -3 L-73 -11 L-62 -48 Z"/>
+<path id="hp" d="M-50 0 H50 L56 54 L6 58 L0 28 L-6 58 L-56 54 Z"/>
+<path id="kp" d="M-11 0 H11 L10 70 Q22 72 24 82 L-10 82 L-12 70 Z"/>
+<clipPath id="cqf"><use href="#sq"/></clipPath><clipPath id="cqb"><use href="#bq"/></clipPath><clipPath id="chp"><use href="#hp"/></clipPath>
+<pattern id="kk" width="28" height="28" patternUnits="userSpaceOnUse">
+<g fill="#163a20"><circle cx="7" cy="4.5" r="2.4"/><circle cx="4.8" cy="8" r="2.4"/><circle cx="9.2" cy="8" r="2.4"/><rect x="6.6" y="9" width="0.9" height="4.5"/></g>
+<g fill="none" stroke="#163a20" stroke-width="1.1" transform="translate(21,21)"><circle r="3.6"/><path d="M-5 0 Q0 -7 5 0 Q0 7 -5 0Z"/><path d="M0 -5 Q7 0 0 5 Q-7 0 0 -5Z"/></g>
+</pattern>
+<g id="unten">
+<g transform="translate(0,76)"><use href="#hp" fill="#1e4d2b"/><g clip-path="url(#chp)"><rect x="-58" y="0" width="8" height="60" fill="#bb0000"/><rect x="50" y="0" width="8" height="60" fill="#bb0000"/></g><rect x="-50" y="0" width="100" height="5" fill="#bb0000"/></g>
+<g transform="translate(-28,142)"><use href="#kp" fill="#1e4d2b"/><rect x="-11" y="0" width="22" height="6" fill="#bb0000"/></g>
+<g transform="translate(28,142) scale(-1,1)"><use href="#kp" fill="#1e4d2b"/><rect x="-11" y="0" width="22" height="6" fill="#bb0000"/></g></g>
+</defs>
+<g transform="translate(95,80)">
+<use href="#sq" fill="#1e4d2b"/>
+<g clip-path="url(#cqf)"><rect x="-80" y="-70" width="160" height="150" fill="url(#kk)"/></g>
+<rect x="-49" y="-24" width="5" height="94" fill="#bb0000"/><rect x="44" y="-24" width="5" height="94" fill="#bb0000"/>
+<path d="M-24 -64 L0 -36 L24 -64 L18 -66 L0 -44 L-18 -66 Z" fill="#bb0000"/>
+<path d="M-73 -11 L-51 -3 L-53 -9 L-70 -16Z M73 -11 L51 -3 L53 -9 L70 -16Z" fill="#bb0000"/>
+<ellipse cx="24" cy="-26" rx="8" ry="11" fill="#c9a227"/>
+<use href="#unten"/></g>
+<g transform="translate(285,80)">
+<use href="#bq" fill="#1e4d2b"/>
+<g clip-path="url(#cqb)"><rect x="-80" y="-70" width="160" height="150" fill="url(#kk)"/></g>
+<rect x="-49" y="-24" width="5" height="94" fill="#bb0000"/><rect x="44" y="-24" width="5" height="94" fill="#bb0000"/>
+<path d="M-24 -64 Q0 -58 24 -64 Q0 -52 -24 -64Z" fill="#bb0000"/>
+<path d="M-73 -11 L-51 -3 L-53 -9 L-70 -16Z M73 -11 L51 -3 L53 -9 L70 -16Z" fill="#bb0000"/>
+<text x="0" y="-36" text-anchor="middle" class="ga" fill="#c9a227" font-size="12">MacLachlan</text>
+<text x="0" y="22" text-anchor="middle" class="ga" fill="#c9a227" font-size="52">19</text>
+<text x="0" y="57" text-anchor="middle" class="ga" fill="#c9a227" font-size="10">Firbrook Athletic</text>
+<use href="#unten"/></g>
+</svg>

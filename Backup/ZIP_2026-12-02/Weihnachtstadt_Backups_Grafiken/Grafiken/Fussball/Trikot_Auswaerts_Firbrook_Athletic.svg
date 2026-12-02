@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="330" viewBox="0 0 380 330">
+<title>Auswärtstrikot Firbrook Athletic 1900, Vorder- und Rückseite</title>
+<style>@import url('https://fonts.googleapis.com/css2?family=Uncial+Antiqua&amp;display=swap');.ga{font-family:'Uncial Antiqua',serif}</style>
+<defs>
+<path id="sc" d="M-24 -64 L0 -36 L24 -64 L62 -48 L73 -11 L51 -3 L49 -24 L49 70 L-49 70 L-49 -24 L-51 -3 L-73 -11 L-62 -48 Z"/>
+<path id="bc" d="M-24 -64 Q0 -58 24 -64 L62 -48 L73 -11 L51 -3 L49 -24 L49 70 L-49 70 L-49 -24 L-51 -3 L-73 -11 L-62 -48 Z"/>
+<path id="hc" d="M-50 0 H50 L56 54 L6 58 L0 28 L-6 58 L-56 54 Z"/>
+<path id="sk" d="M-11 0 H11 L10 70 Q22 72 24 82 L-10 82 L-12 70 Z"/>
+</defs>
+<g transform="translate(95,80)">
+<use href="#sc" fill="#000"/>
+<path d="M-24 -64 L0 -36 L24 -64 L18 -66 L0 -44 L-18 -66 Z" fill="#000"/>
+<ellipse cx="24" cy="-26" rx="8" ry="11" fill="#ffffff"/>
+<g transform="translate(0,76)"><use href="#hc" fill="#000"/></g>
+<g transform="translate(-28,142)"><use href="#sk" fill="#000"/></g>
+<g transform="translate(28,142) scale(-1,1)"><use href="#sk" fill="#000"/></g></g>
+<g transform="translate(285,80)">
+<use href="#bc" fill="#000"/>
+<text x="0" y="-38" text-anchor="middle" class="ga" fill="#bb0000" font-size="13">MacLachlan</text>
+<text x="0" y="22" text-anchor="middle" class="ga" fill="#bb0000" font-size="52">19</text>
+<text x="0" y="58" text-anchor="middle" class="ga" fill="#bb0000" font-size="11">Firbrook Athletic</text>
+<g transform="translate(0,76)"><use href="#hc" fill="#000"/></g>
+<g transform="translate(-28,142)"><use href="#sk" fill="#000"/></g>
+<g transform="translate(28,142) scale(-1,1)"><use href="#sk" fill="#000"/></g></g>
+</svg>

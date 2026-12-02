@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="756" viewBox="0 0 980 756" font-family="Georgia,serif">
+<!-- Kathedrale St. Nikolaus (ST-07) · Längsschnitt in der Achse, nach Norden gesehen · Maßstab 1 m = 4 px · Koordinaten nach Bauwerksbuch -->
+<!-- Palette: wand #5b4636 · stein #e9e1d2 · gold #b8892b · rot #9c2f2f · blau #2f4f7f · grün #4f7a4f -->
+<rect width="980" height="756" fill="#fbf8f1"/>
+<text x="30" y="34" font-size="22" fill="#2b2b2b">Kathedrale St. Nikolaus · Längsschnitt in der Achse, nach Norden gesehen</text>
+<line x1="80" y1="660" x2="980" y2="660" stroke="#4f7a4f" stroke-width="2"/><!-- Gelände ±0 -->
+<path d="M496.8,684.0 L784.8,684.0 L784.8,660.0 L496.8,660.0 Z" fill="#d9cdb4" fill-opacity="1" stroke="#5b4636" stroke-width="1.5"/><!-- Krypta −6 m, Gewölbe ca. 5 m -->
+<text x="640.0" y="674.0" font-size="10" text-anchor="middle" fill="#2b2b2b">Krypta −6 m</text>
+<path d="M784.8,682.0 L848.0,682.0 L848.0,670.0 L784.8,670.0 Z" fill="#d9cdb4" fill-opacity="1" stroke="#5b4636" stroke-width="1"/><!-- Gang -->
+<path d="M848.0,680.0 L944.0,680.0 L944.0,662.4 L848.0,662.4 Z" fill="#d9cdb4" fill-opacity="1" stroke="#5b4636" stroke-width="1.5"/><!-- Sakristei −5 m -->
+<text x="896.0" y="672.8" font-size="9" text-anchor="middle" fill="#2b2b2b">Sakristei</text>
+<path d="M120.0,660.0 L136.0,660.0 L136.0,436.0 L120.0,436.0 Z" fill="#e9e1d2" fill-opacity="1" stroke="#5b4636" stroke-width="1.5"/><!-- Schauwand bis 56 m -->
+<path d="M136.0,660.0 L216.0,660.0 L216.0,152.0 L136.0,152.0 Z" fill="#e9e1d2" fill-opacity="1" stroke="#5b4636" stroke-width="1.5"/><!-- Mittelturm bis 127 m (Zinnen) -->
+<path d="M135.6,152.0 L140.4,152.0 L140.4,92.0 L135.6,92.0 Z" fill="#e9e1d2" fill-opacity="1" stroke="#5b4636" stroke-width="1"/><!-- Eckfiale bis 142 m -->
+<path d="M211.6,152.0 L216.4,152.0 L216.4,92.0 L211.6,92.0 Z" fill="#e9e1d2" fill-opacity="1" stroke="#5b4636" stroke-width="1"/><!-- Eckfiale bis 142 m -->
+<path d="M136.0,428.0 L216.0,428.0 L216.0,292.0 L136.0,292.0 Z" fill="none" fill-opacity="1" stroke="#8a8a8a" stroke-width="0.7"/><!-- Glockengeschoss 1 -->
+<path d="M136.0,284.0 L216.0,284.0 L216.0,152.0 L136.0,152.0 Z" fill="none" fill-opacity="1" stroke="#8a8a8a" stroke-width="0.7"/><!-- Glockengeschoss 2 -->
+<circle cx="120" cy="514.0" r="50.0" fill="#d7e2f0" fill-opacity="0.5" stroke="#2f4f7f"/><!-- Hauptrose Ø 25, 24–49 m -->
+<path d="M124.0,596.0 L140.0,596.0 L140.0,592.0 L124.0,592.0 Z" fill="#b8892b" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Orgelempore 16 m -->
+<path d="M124.0,592.0 L140.0,592.0 L140.0,480.0 L124.0,480.0 Z" fill="#b8892b" fill-opacity="0.25" stroke="none" stroke-width="1"/><!-- Orgel bis 45 m -->
+<path d="M216.0,660.0 L496.8,660.0 L496.8,492.0 L216.0,492.0 Z" fill="#f3ecdf" fill-opacity="1" stroke="#5b4636" stroke-width="1.5"/><!-- Langhaus innen bis 42 m -->
+<path d="M216.0,484.0 L496.8,484.0 L496.8,412.0 L216.0,412.0 Z" fill="none" fill-opacity="1" stroke="#8a8a8a" stroke-width="0.8"/>
+<path d="M216.0,484.0 L356.4,412.0 L496.8,484.0 Z" fill="none" fill-opacity="1" stroke="none" stroke-width="1"/>
+<path d="M216.0,484.0 L496.8,484.0 L496.8,412.0 L216.0,412.0 Z" fill="#9c2f2f" fill-opacity="0.15" stroke="none" stroke-width="1"/><!-- Dach Langhaus 44–62 m -->
+<path d="M213.6,660.0 L218.4,660.0 L218.4,492.0 L213.6,492.0 Z" fill="#9c2f2f" fill-opacity="0.6" stroke="none" stroke-width="1"/><!-- Hauptpfeiler -->
+<path d="M256.8,660.0 L261.6,660.0 L261.6,492.0 L256.8,492.0 Z" fill="#9c2f2f" fill-opacity="0.6" stroke="none" stroke-width="1"/><!-- Hauptpfeiler -->
+<path d="M300.0,660.0 L304.8,660.0 L304.8,492.0 L300.0,492.0 Z" fill="#9c2f2f" fill-opacity="0.6" stroke="none" stroke-width="1"/><!-- Hauptpfeiler -->
+<path d="M408.0,660.0 L412.8,660.0 L412.8,492.0 L408.0,492.0 Z" fill="#9c2f2f" fill-opacity="0.6" stroke="none" stroke-width="1"/><!-- Hauptpfeiler -->
+<path d="M451.2,660.0 L456.0,660.0 L456.0,492.0 L451.2,492.0 Z" fill="#9c2f2f" fill-opacity="0.6" stroke="none" stroke-width="1"/><!-- Hauptpfeiler -->
+<path d="M216.0,564.0 L496.8,564.0 L496.8,556.0 L216.0,556.0 Z" fill="#b8892b" fill-opacity="0.5" stroke="none" stroke-width="1"/><!-- Gebälk über den Arkaden ca. 24 m, Oratorien -->
+<path d="M216.0,540.0 L496.8,540.0 L496.8,534.0 L216.0,534.0 Z" fill="#b8892b" fill-opacity="0.3" stroke="none" stroke-width="1"/><!-- Galerie unter dem Obergaden -->
+<text x="356.4" y="516.0" font-size="11" text-anchor="middle" fill="#2b2b2b">Mittelschiff · Gewölbe 42 m</text>
+<text x="356.4" y="550.0" font-size="9" text-anchor="middle" fill="#2b2b2b">Oratorien · Galerie</text>
+<path d="M298.4,628.0 L306.4,628.0 L306.4,612.0 L298.4,612.0 Z" fill="#9c2f2f" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Kanzel -->
+<path d="M496.8,660.0 L628.8,660.0 L628.8,452.0 L496.8,452.0 Z" fill="#f3ecdf" fill-opacity="1" stroke="#5b4636" stroke-width="1.5"/><!-- Vierung bis Ring 52 m -->
+<path d="M496.8,460.0 L628.8,460.0 L628.8,452.0 L496.8,452.0 Z" fill="#b8892b" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Galerie auf 52 m -->
+<path d="M496.8,452.0 L628.8,452.0 L628.8,352.0 L496.8,352.0 Z" fill="#efe6d6" fill-opacity="1" stroke="#5b4636" stroke-width="1.5"/><!-- Tambour 52–77 m, 24 Fenster, Schriftband -->
+<path d="M496.8,448.0 L628.8,448.0 L628.8,440.0 L496.8,440.0 Z" fill="#2f4f7f" fill-opacity="0.7" stroke="none" stroke-width="1"/><!-- Schriftband VIDIMUS STELLAM ... ca. 2 m -->
+<path d="M628.8,352.0 L628.4,347.4 L627.4,342.9 L625.6,338.4 L623.1,334.1 L620.0,330.0 L616.2,326.1 L611.8,322.6 L607.0,319.3 L601.6,316.4 L595.8,313.9 L589.6,311.8 L583.2,310.2 L576.5,309.0 L569.7,308.2 L562.8,308.0 L555.9,308.2 L549.1,309.0 L542.4,310.2 L536.0,311.8 L529.8,313.9 L524.0,316.4 L518.6,319.3 L513.8,322.6 L509.4,326.1 L505.6,330.0 L502.5,334.1 L500.0,338.4 L498.2,342.9 L497.2,347.4 L496.8,352.0 Z" fill="#e6eefa" fill-opacity="1" stroke="#2f4f7f" stroke-width="1.2"/><!-- innere Kuppel bis ca. 88 m -->
+<path d="M634.8,352.0 L634.4,343.6 L633.2,335.4 L631.3,327.3 L628.6,319.5 L625.2,312.0 L621.0,305.0 L616.3,298.5 L611.0,292.5 L605.1,287.3 L598.8,282.7 L592.1,278.9 L585.0,275.9 L577.8,273.7 L570.3,272.4 L562.8,272.0 L555.3,272.4 L547.8,273.7 L540.6,275.9 L533.5,278.9 L526.8,282.7 L520.5,287.3 L514.6,292.5 L509.3,298.5 L504.6,305.0 L500.4,312.0 L497.0,319.5 L494.3,327.3 L492.4,335.4 L491.2,343.6 L490.8,352.0" fill="none" stroke="#4f7a4f" stroke-width="2.5"/><!-- äußere Kuppel Kupfer bis ca. 97 m -->
+<path d="M550.8,272.0 L574.8,272.0 L574.8,244.0 L550.8,244.0 Z" fill="#e9e1d2" fill-opacity="1" stroke="#5b4636" stroke-width="1"/><!-- Laterne -->
+<path d="M560.8,244.0 L564.8,244.0 L564.8,236.0 L560.8,236.0 Z" fill="#b8892b" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Kugel und Kreuz 106 m -->
+<path d="M536.8,660.0 L540.8,660.0 L540.8,580.0 L536.8,580.0 Z" fill="#222" fill-opacity="1" stroke="none" stroke-width="1"/><!-- gedrehte Säule Baldachin -->
+<path d="M584.8,660.0 L588.8,660.0 L588.8,580.0 L584.8,580.0 Z" fill="#222" fill-opacity="1" stroke="none" stroke-width="1"/><!-- gedrehte Säule Baldachin -->
+<path d="M536.0,580.0 L589.6,580.0 L580.0,564.0 L562.8,556.0 L545.6,564.0 Z" fill="#b8892b" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Bekrönung Baldachin bis ca. 26 m -->
+<path d="M556.8,660.0 L568.8,660.0 L568.8,655.2 L556.8,655.2 Z" fill="#4f7a4f" fill-opacity="1" stroke="none" stroke-width="1"/><!-- Hochaltar -->
+<path d="M514.8,660.0 L610.8,660.0 L610.8,660.0 L514.8,660.0 Z" fill="none" fill-opacity="1" stroke="none" stroke-width="1"/>
+<text x="562.8" y="476.0" font-size="11" text-anchor="middle" fill="#2b2b2b">Vierung</text>
+<text x="562.8" y="400.0" font-size="10" text-anchor="middle" fill="#2b2b2b">Tambour</text>
+<text x="562.8" y="332.0" font-size="10" text-anchor="middle" fill="#2b2b2b">Kuppel</text>
+<path d="M628.8,660.0 L748.8,660.0 L748.8,492.0 L628.8,492.0 Z" fill="#f3ecdf" fill-opacity="1" stroke="#5b4636" stroke-width="1.5"/><!-- Chor bis 42 m -->
+<path d="M628.8,484.0 L748.8,484.0 L748.8,412.0 L628.8,412.0 Z" fill="#9c2f2f" fill-opacity="0.15" stroke="none" stroke-width="1"/><!-- Dach Chor -->
+<path d="M748.8,660.0 L784.8,660.0 L784.8,492.0 L748.8,492.0 Z" fill="#f3ecdf" fill-opacity="1" stroke="#5b4636" stroke-width="1.5"/><!-- Chorhaupt mit Halbkuppel -->
+<ellipse cx="781.6" cy="528" rx="3.2" ry="10.0" fill="#f2d36b" stroke="#b8892b"/><!-- Gloria ca. 5 m -->
+<line x1="781.6" y1="528" x2="767.6" y2="552.2487113059643" stroke="#b8892b" stroke-width="1.5"/>
+<line x1="781.6" y1="528" x2="760.1507555926686" y2="545.9980530712231" stroke="#b8892b" stroke-width="1.5"/>
+<line x1="781.6" y1="528" x2="755.2886066179946" y2="537.5765640131187" stroke="#b8892b" stroke-width="1.5"/>
+<line x1="781.6" y1="528" x2="753.6" y2="528.0" stroke="#b8892b" stroke-width="1.5"/>
+<line x1="781.6" y1="528" x2="755.2886066179946" y2="518.4234359868813" stroke="#b8892b" stroke-width="1.5"/>
+<line x1="781.6" y1="528" x2="760.1507555926686" y2="510.0019469287769" stroke="#b8892b" stroke-width="1.5"/>
+<line x1="781.6" y1="528" x2="767.6" y2="503.7512886940357" stroke="#b8892b" stroke-width="1.5"/>
+<text x="760.0" y="556.0" font-size="9" text-anchor="middle" fill="#2b2b2b">Gloria</text>
+<path d="M784.8,660.0 L843.2,660.0 L843.2,564.0 L784.8,564.0 Z" fill="#e9e1d2" fill-opacity="1" stroke="#5b4636" stroke-width="1.2"/><!-- Nikolauskapelle bis 24 m -->
+<text x="814.0" y="612.0" font-size="9" text-anchor="middle" fill="#2b2b2b">Nikolausk.</text>
+<text x="688.0" y="516.0" font-size="11" text-anchor="middle" fill="#2b2b2b">Chor · 42 m</text>
+<!-- Höhenkoten -->
+<line x1="72" y1="684" x2="96" y2="684" stroke="#2b2b2b"/>
+<text x="68.0" y="687.2" font-size="9" text-anchor="end" fill="#2b2b2b">-6 m</text>
+<line x1="72" y1="660" x2="96" y2="660" stroke="#2b2b2b"/>
+<text x="68.0" y="663.2" font-size="9" text-anchor="end" fill="#2b2b2b">±0 m</text>
+<line x1="72" y1="564" x2="96" y2="564" stroke="#2b2b2b"/>
+<text x="68.0" y="567.2" font-size="9" text-anchor="end" fill="#2b2b2b">+24 m</text>
+<line x1="72" y1="492" x2="96" y2="492" stroke="#2b2b2b"/>
+<text x="68.0" y="495.2" font-size="9" text-anchor="end" fill="#2b2b2b">+42 m</text>
+<line x1="72" y1="452" x2="96" y2="452" stroke="#2b2b2b"/>
+<text x="68.0" y="455.2" font-size="9" text-anchor="end" fill="#2b2b2b">+52 m</text>
+<line x1="72" y1="412" x2="96" y2="412" stroke="#2b2b2b"/>
+<text x="68.0" y="415.2" font-size="9" text-anchor="end" fill="#2b2b2b">+62 m</text>
+<line x1="72" y1="352" x2="96" y2="352" stroke="#2b2b2b"/>
+<text x="68.0" y="355.2" font-size="9" text-anchor="end" fill="#2b2b2b">+77 m</text>
+<line x1="72" y1="308" x2="96" y2="308" stroke="#2b2b2b"/>
+<text x="68.0" y="311.2" font-size="9" text-anchor="end" fill="#2b2b2b">+88 m</text>
+<line x1="72" y1="272" x2="96" y2="272" stroke="#2b2b2b"/>
+<text x="68.0" y="275.2" font-size="9" text-anchor="end" fill="#2b2b2b">+97 m</text>
+<line x1="72" y1="236" x2="96" y2="236" stroke="#2b2b2b"/>
+<text x="68.0" y="239.2" font-size="9" text-anchor="end" fill="#2b2b2b">+106 m</text>
+<line x1="72" y1="152" x2="96" y2="152" stroke="#2b2b2b"/>
+<text x="68.0" y="155.2" font-size="9" text-anchor="end" fill="#2b2b2b">+127 m</text>
+<line x1="72" y1="92" x2="96" y2="92" stroke="#2b2b2b"/>
+<text x="68.0" y="95.2" font-size="9" text-anchor="end" fill="#2b2b2b">+142 m</text>
+<text x="176.0" y="132.0" font-size="10" text-anchor="middle" fill="#2b2b2b">Mittelturm 142 m</text>
+<!-- Maßstabsleiste --><g transform="translate(30,716)"><rect width="80" height="6" fill="#2b2b2b"/><rect width="40.0" height="6" fill="#fff" stroke="#2b2b2b"/><text y="22" font-size="12">0</text><text x="80" y="22" font-size="12" text-anchor="middle">20 m</text><text x="100" y="7" font-size="12">Maßstab 1 m = 4 px</text></g>
+</svg>

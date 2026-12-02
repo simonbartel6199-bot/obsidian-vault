@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="330" viewBox="0 0 380 330">
+<title>Whiteout-Trikot Firbrook Athletic 1900, Vorder- und Rückseite</title>
+<desc>Alles Weiß #ffffff; Wappen und Schrift Hellgrau #d9d9d9; Name und Nummer mit Kontur in Grau #666666. Der feine Umriss #d9d9d9 dient nur der Darstellung Weiß auf Weiß.</desc>
+<style>@import url('https://fonts.googleapis.com/css2?family=Uncial+Antiqua&amp;display=swap');.ga{font-family:'Uncial Antiqua',serif}</style>
+<defs>
+<path id="sw" d="M-24 -64 L0 -36 L24 -64 L62 -48 L73 -11 L51 -3 L49 -24 L49 70 L-49 70 L-49 -24 L-51 -3 L-73 -11 L-62 -48 Z"/>
+<path id="bw" d="M-24 -64 Q0 -58 24 -64 L62 -48 L73 -11 L51 -3 L49 -24 L49 70 L-49 70 L-49 -24 L-51 -3 L-73 -11 L-62 -48 Z"/>
+<path id="hw" d="M-50 0 H50 L56 54 L6 58 L0 28 L-6 58 L-56 54 Z"/>
+<path id="kw" d="M-11 0 H11 L10 70 Q22 72 24 82 L-10 82 L-12 70 Z"/>
+</defs>
+<g stroke="#d9d9d9" stroke-width="0.6">
+<g transform="translate(95,80)">
+<use href="#sw" fill="#ffffff"/>
+<path d="M-24 -64 L0 -36 L24 -64 L18 -66 L0 -44 L-18 -66 Z" fill="#ffffff"/>
+<g transform="translate(0,76)"><use href="#hw" fill="#ffffff"/></g>
+<g transform="translate(-28,142)"><use href="#kw" fill="#ffffff"/></g>
+<g transform="translate(28,142) scale(-1,1)"><use href="#kw" fill="#ffffff"/></g></g>
+<g transform="translate(285,80)">
+<use href="#bw" fill="#ffffff"/>
+<g transform="translate(0,76)"><use href="#hw" fill="#ffffff"/></g>
+<g transform="translate(-28,142)"><use href="#kw" fill="#ffffff"/></g>
+<g transform="translate(28,142) scale(-1,1)"><use href="#kw" fill="#ffffff"/></g></g></g>
+<g transform="translate(119,54)">
+<ellipse rx="8" ry="11" fill="#d9d9d9"/><ellipse rx="5.5" ry="8.5" fill="#ffffff"/><rect x="-1.5" y="-5" width="3" height="5" fill="#d9d9d9"/><path d="M-1 2 L-4 7 M1 2 L4 7" stroke="#d9d9d9" stroke-width="1"/></g>
+<g transform="translate(285,80)">
+<text x="0" y="-36" text-anchor="middle" class="ga" fill="#d9d9d9" stroke="#666666" stroke-width="1.6" paint-order="stroke" font-size="12">MacLachlan</text>
+<text x="0" y="22" text-anchor="middle" class="ga" fill="#d9d9d9" stroke="#666666" stroke-width="3" paint-order="stroke" font-size="52">19</text>
+<text x="0" y="57" text-anchor="middle" class="ga" fill="#d9d9d9" font-size="10">Firbrook Athletic</text></g>
+</svg>

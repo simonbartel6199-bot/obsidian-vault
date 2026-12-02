@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="330" viewBox="0 0 380 330">
+<title>Ausweichtrikot Firbrook Athletic 1900, Vorder- und Rückseite</title>
+<style>@import url('https://fonts.googleapis.com/css2?family=Uncial+Antiqua&amp;display=swap');.ga{font-family:'Uncial Antiqua',serif}</style>
+<defs>
+<path id="sg" d="M-24 -64 L0 -36 L24 -64 L62 -48 L73 -11 L51 -3 L49 -24 L49 70 L-49 70 L-49 -24 L-51 -3 L-73 -11 L-62 -48 Z"/>
+<path id="bg" d="M-24 -64 Q0 -58 24 -64 L62 -48 L73 -11 L51 -3 L49 -24 L49 70 L-49 70 L-49 -24 L-51 -3 L-73 -11 L-62 -48 Z"/>
+<path id="hg" d="M-50 0 H50 L56 54 L6 58 L0 28 L-6 58 L-56 54 Z"/>
+<path id="kg" d="M-11 0 H11 L10 70 Q22 72 24 82 L-10 82 L-12 70 Z"/>
+<clipPath id="cgf"><use href="#sg"/></clipPath><clipPath id="cgb"><use href="#bg"/></clipPath><clipPath id="cgh"><use href="#hg"/></clipPath>
+<g id="plan" fill="none" stroke="#ffffff" stroke-width="1.6">
+<path d="M-80 54 H80"/><path d="M-80 40 H-14 Q12 40 38 14 L80 -28"/><path d="M-80 26 H-40 Q-14 26 12 -14 L50 -80"/><path d="M-80 0 H80"/><path d="M-80 -26 H26 Q52 -26 80 -54"/><path d="M-80 -50 H-20 Q0 -50 20 -80"/></g>
+</defs>
+<g transform="translate(95,80)">
+<use href="#sg" fill="#666666"/>
+<g clip-path="url(#cgf)"><use href="#plan"/></g>
+<path d="M-24 -64 L0 -36 L24 -64 L18 -66 L0 -44 L-18 -66 Z" fill="#ffffff"/>
+<path d="M-73 -11 L-51 -3 L-53 -9 L-70 -16Z M73 -11 L51 -3 L53 -9 L70 -16Z" fill="#ffffff"/>
+<ellipse cx="24" cy="-26" rx="8" ry="11" fill="#bb0000"/>
+<g transform="translate(0,76)"><use href="#hg" fill="#666666"/><g clip-path="url(#cgh)" fill="none" stroke="#ffffff" stroke-width="1.6"><path d="M-60 20 H-20 Q0 20 20 40 L40 60"/><path d="M-60 38 H60"/></g><rect x="-50" y="0" width="100" height="5" fill="#ffffff"/></g>
+<g transform="translate(-28,142)"><use href="#kg" fill="#666666"/><rect x="-11" y="0" width="22" height="6" fill="#ffffff"/></g>
+<g transform="translate(28,142) scale(-1,1)"><use href="#kg" fill="#666666"/><rect x="-11" y="0" width="22" height="6" fill="#ffffff"/></g></g>
+<g transform="translate(285,80)">
+<use href="#bg" fill="#666666"/>
+<g clip-path="url(#cgb)"><use href="#plan" transform="scale(-1,1)"/></g>
+<rect x="-34" y="-50" width="68" height="114" rx="3" fill="#666666"/>
+<path d="M-24 -64 Q0 -58 24 -64 Q0 -52 -24 -64Z" fill="#ffffff"/>
+<path d="M-73 -11 L-51 -3 L-53 -9 L-70 -16Z M73 -11 L51 -3 L53 -9 L70 -16Z" fill="#ffffff"/>
+<text x="0" y="-36" text-anchor="middle" class="ga" fill="#bb0000" stroke="#ffffff" stroke-width="1.8" paint-order="stroke" font-size="12">MacLachlan</text>
+<text x="0" y="22" text-anchor="middle" class="ga" fill="#bb0000" stroke="#ffffff" stroke-width="3" paint-order="stroke" font-size="52">19</text>
+<text x="0" y="57" text-anchor="middle" class="ga" fill="#bb0000" stroke="#ffffff" stroke-width="1.5" paint-order="stroke" font-size="10">Firbrook Athletic</text>
+<g transform="translate(0,76)"><use href="#hg" fill="#666666"/><g clip-path="url(#cgh)" fill="none" stroke="#ffffff" stroke-width="1.6"><path d="M60 20 H20 Q0 20 -20 40 L-40 60"/><path d="M-60 38 H60"/></g><rect x="-50" y="0" width="100" height="5" fill="#ffffff"/></g>
+<g transform="translate(-28,142)"><use href="#kg" fill="#666666"/><rect x="-11" y="0" width="22" height="6" fill="#ffffff"/></g>
+<g transform="translate(28,142) scale(-1,1)"><use href="#kg" fill="#666666"/><rect x="-11" y="0" width="22" height="6" fill="#ffffff"/></g></g>
+</svg>
