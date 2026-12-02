@@ -1,0 +1,9 @@
+# Obsidian: gerätespezifische Dateien nicht synchronisieren
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+.obsidian/plugins/obsidian-git/data.json
+
+# Papierkorb und Systemdateien
+.trash/
+.DS_Store
