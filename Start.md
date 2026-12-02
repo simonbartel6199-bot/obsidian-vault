@@ -5,6 +5,7 @@ tags: [start]
 
 ## Welten
 - [[Welten]] (Übersicht aller Welten)
+- [[Firbrook]] (aktuelles Projekt)
 - [[Star Wars]] (Originalgeschichte)
 
 ## Struktur
