@@ -1,6 +1,4 @@
-# Geschichtsbuch der Stadt *(Entwurf)*
-
-**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
+# Geschichtsbuch der Stadt
 
 **Zweck:** die ausführliche Geschichte der Stadt, des Tals und der Dörfer, von der Entstehung des Gebirges bis heute. Das Stadtbuch fasst sie kurz zusammen und verweist hierher.
 
