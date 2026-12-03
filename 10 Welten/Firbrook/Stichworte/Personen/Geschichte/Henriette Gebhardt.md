@@ -1,0 +1,24 @@
+---
+typ: person
+id: FB-P-00965
+welt: "[[Firbrook]]"
+aliases: ["FB-P-00965"]
+zeit: "1892–1902 (Jahreszahlen in den Fundstellen)"
+quelle: ["Gebaeudefuehrer"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Henriette Gebhardt
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+1892–1902 · Die Belle Époque: Kurdirektorin Henriette Gebhardt, die Tochter des Baumeisters Konrad Gebhardt, baut die Anlage aus: über der Quelle das Brunnenhaus, im Park die Trinkhalle mit Wandelhalle und zuletzt das Kurhaus.
+
+## Stichworte
+- 1892–1902 · Die Belle Époque: Kurdirektorin Henriette Gebhardt, die Tochter des Baumeisters Konrad Gebhardt, baut die Anlage aus: über der Quelle das Brunnenhaus, im Park die Trinkhalle mit Wandelhalle und zuletzt das Kurhaus.
+
+## Verbunden mit
+- [[Konrad Gebhardt]]
+
+## Fundstellen
+- [[Gebaeudefuehrer#ST-59 · Kuranlage · A]]

@@ -1,0 +1,26 @@
+---
+typ: person
+id: FB-P-00982
+welt: "[[Firbrook]]"
+aliases: ["FB-P-00982"]
+zeit: "1988–2004 (Jahreszahlen in den Fundstellen)"
+quelle: ["Vereinsbuch_Eishockey"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Bjarne Ekholm
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Bjarne Ekholm (Torhüter, Schweden; 1988–2004), 61 Shutouts
+
+## Stichworte
+- Bjarne Ekholm (Torhüter, Schweden; 1988–2004), 61 Shutouts
+- Bjarne Ekholm hält 61 Shutouts, Vereinsrekord
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Vereinsbuch_Eishockey#Kapitel 11 · Erfolge und Rekorde]]
+- [[Vereinsbuch_Eishockey#Zeitleiste]]

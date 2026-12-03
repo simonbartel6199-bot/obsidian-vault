@@ -1,0 +1,24 @@
+---
+typ: person
+id: FB-P-00978
+welt: "[[Firbrook]]"
+aliases: ["FB-P-00978"]
+zeit:
+quelle: ["Vereinsbuch_Fussball"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Ronald Baird
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Ronald Baird bestreitet 512 Pflichtspiele, Vereinsrekord
+
+## Stichworte
+- Ronald Baird bestreitet 512 Pflichtspiele, Vereinsrekord
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Vereinsbuch_Fussball#Zeitleiste]]

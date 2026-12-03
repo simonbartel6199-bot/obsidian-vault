@@ -1,0 +1,24 @@
+---
+typ: person
+id: FB-P-00974
+welt: "[[Firbrook]]"
+aliases: ["FB-P-00974"]
+zeit:
+quelle: ["Bauwerksbuch_Burg"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Ruaridh Munro
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Pferdepfleger Ruaridh Munro versorgt sie und fährt an den Adventssonntagen den Schlittenzug.
+
+## Stichworte
+- Pferdepfleger Ruaridh Munro versorgt sie und fährt an den Adventssonntagen den Schlittenzug.
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Bauwerksbuch_Burg#4.4 · Pferde und Schlitten]]

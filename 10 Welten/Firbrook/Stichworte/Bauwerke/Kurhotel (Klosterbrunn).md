@@ -34,7 +34,7 @@ Baujahre 1903–1906 · Grandhotel der Belle Époque, heller Kalkstein über Gra
 - Erker: beiderseits des Risalits je ein Erker über zwei Geschosse mit Kupferhaube.
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Hugues Fitz-Néel]] · [[Isabeau Fitz-Néel]] · [[Néel]]
+- [[Klosterbrunn]] · [[Bérénice Fitz-Néel]] · [[Hugues Fitz-Néel]] · [[Isabeau Fitz-Néel]] · [[Néel]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

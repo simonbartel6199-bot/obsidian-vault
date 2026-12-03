@@ -17,7 +17,7 @@ tags: [firbrook, stichwort, straße, entwurf]
 - Name nach: Ghislaine de la Haye, die den Tierkreis in die Kuppel malte
 
 ## Verbunden mit
-- [[Gartenfeld]]
+- [[Gartenfeld]] · [[Ghislaine de la Haye]]
 
 ## Fundstellen
 - [[Viertelband_Gartenfeld]]

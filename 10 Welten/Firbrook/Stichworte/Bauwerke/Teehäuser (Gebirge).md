@@ -25,7 +25,7 @@ Baujahre 1936 · Rustikalstil der Nationalparkbauten · außerhalb der Ortslage,
 - Ausnahmen vom Muster: Keine; die zwei Häuser sind bewusst verschieden.
 
 ## Verbunden mit
-- [[Gebirge]]
+- [[Gebirge]] · [[Neville Hartley]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

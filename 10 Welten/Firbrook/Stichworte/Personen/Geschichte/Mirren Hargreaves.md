@@ -1,0 +1,24 @@
+---
+typ: person
+id: FB-P-00968
+welt: "[[Firbrook]]"
+aliases: ["FB-P-00968"]
+zeit:
+quelle: ["Gebaeudefuehrer"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Mirren Hargreaves
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Heute: Trinkkuren, Bäder und Konzerte; Kurdirektorin ist Mirren Hargreaves.
+
+## Stichworte
+- Heute: Trinkkuren, Bäder und Konzerte; Kurdirektorin ist Mirren Hargreaves.
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Gebaeudefuehrer#ST-59 · Kuranlage · A]]

@@ -26,7 +26,7 @@ Baujahr 1934 · Rustikalstil der Nationalparkbauten, Rundholz auf Feldstein · a
 - Am See: Ein Bootssteg aus Holz, Feuerstelle aus Feldstein, Holzlager unter einem Pultdach an der Wetterseite.
 
 ## Verbunden mit
-- [[Gebirge]]
+- [[Gebirge]] · [[Mhairi Galbraith]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

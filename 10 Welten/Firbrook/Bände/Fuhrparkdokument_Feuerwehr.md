@@ -47,7 +47,7 @@ Dieses Dokument führt die Technik aller Fahrzeuge der Freiwilligen Feuerwehr de
 
 | Funkrufname | Typ | Baujahr | Fahrgestell | Aufbau | L × B × H | zul. Gesamtmasse | Stellplatz |
 |---|---|---|---|---|---|---|---|
-| 2/49-1 | LF 20 | 1984 | Mercedes-Benz SK 1625 | Metz | 8,00 × 2,50 × 3,20 m | 16.000 kg | Halle links |
+| 2/49-1 | LF 16/12 | 1984 | Mercedes-Benz SK 1625 | Metz | 8,00 × 2,50 × 3,20 m | 16.000 kg | Halle links |
 | 2/29-1 | TLF-WB | 2023 | Mercedes-Benz Unimog U 5023 | Rosenbauer | 7,02 × 2,50 × 3,20 m | 14.500 kg | Halle rechts |
 
 **Stadtwehr zusammen: 19 Fahrzeuge** (Hauptwache 14 + Kommandowagen außerhalb der Halle 3 + Wache Nordwest 2), dazu **11** Abrollbehälter (Kapitel 4), **1** Notstromanhänger und **25** Rollcontainer (Kapitel 5) und **1** Traditionsfahrzeug (Kapitel 6).
@@ -95,9 +95,9 @@ Die Tore der Hauptwache lassen **3,5 m** Breite und **4,0 m** Höhe frei, die St
 
 **Maße und Massen.** **7,10 × 2,50 × 3,30 m**, Radstand **3,56 m**. Leergewicht **12.900 kg**, zulässige Gesamtmasse **16.000 kg**.
 
-**Kabine.** Große Staffelkabine, Besatzung **1/5**, mit formschlüssig verbundenem Innenraum, großen Fenstern und Trittholm für sicheren Ein- und Ausstieg.
+**Kabine.** Große Staffelkabine, Besatzung **1/5** (abweichend von der Norm 1/8, bewusst so; Ausnahmenregister 5), mit formschlüssig verbundenem Innenraum, großen Fenstern und Trittholm für sicheren Ein- und Ausstieg.
 
-**Aufbau.** **Schlingmann VARUS** in Edelstahl-Aluminium-Verbundbauweise nach DIN EN 1846 und DIN 14530-11: ein Gerippe aus rostfreien Edelstahl-Spezialprofilen, pneumatisch ausfahrbare Auftritte, dazu Gitterrostelemente, die die Auftrittsfläche erweitern. Helle LED-Lichtleisten in und am Aufbau leuchten Geräteräume und Umfeld aus. Die **Dachbeladung** ist vom Boden aus entnehmbar; am Heck eine **Einpersonen-Haspel**.
+**Aufbau.** **Schlingmann VARUS** in Edelstahl-Aluminium-Verbundbauweise nach DIN EN 1846 und DIN 14530-27: ein Gerippe aus rostfreien Edelstahl-Spezialprofilen, pneumatisch ausfahrbare Auftritte, dazu Gitterrostelemente, die die Auftrittsfläche erweitern. Helle LED-Lichtleisten in und am Aufbau leuchten Geräteräume und Umfeld aus. Die **Dachbeladung** ist vom Boden aus entnehmbar; am Heck eine **Einpersonen-Haspel**.
 
 **Löschtechnik.** Feuerlöschkreiselpumpe **FPN 10-2000**, 2.000 l/min bei 10 bar, gesteuert über Taster, manuelle Ventile und Kugelhähne. Wassertank **1.600 l**. Schaumzumischanlage **FireDos DZ1000 light** mit zusätzlicher Fasspumpe zum Nachfüllen des Schaummittels. **B-Druckabgänge** beidseitig unter den hinteren Geräteräumen, nutzbar ohne vorher eine Klappe zu öffnen, dazu ein **B-Druckabgang an der Front**. **Selbstschutzanlage** mit Bodensprühdüsen.
 
@@ -200,7 +200,7 @@ Die Tore der Hauptwache lassen **3,5 m** Breite und **4,0 m** Höhe frei, die St
 
 **Maße und Massen.** **7,30 × 2,50 × 3,30 m**, Radstand **3,915 m**, zulässige Gesamtmasse **15.000 kg**.
 
-**Kabine.** Gruppenkabine **1/8**, **zwei Pressluftatmer** in der Kabine.
+**Kabine.** Gruppenkabine **1/8**, **zwei Pressluftatmer** in der Kabine (weniger als die Mindestbeladung, bewusst so; Ausnahmenregister 5).
 
 **Aufbau.** **Magirus AluFire 3**, LED-Umfeldbeleuchtung am Aufbau und über den Mannschaftstüren, Rückfahrkamera; ein tiefgezogener Geräteraum.
 
@@ -406,7 +406,7 @@ Die Tore der Hauptwache lassen **3,5 m** Breite und **4,0 m** Höhe frei, die St
 
 **Besonderheiten.** Geländegängig, ohne feste Funktion; erster Stellplatz an der Zufahrt zum Parkplatz Nord.
 
-### 2/49-1 · LF 20 · 1984 · Wache Nordwest, Halle links
+### 2/49-1 · LF 16/12 · 1984 · Wache Nordwest, Halle links
 
 **Fahrgestell und Motor.** Mercedes-Benz SK 1625.
 
@@ -416,7 +416,7 @@ Die Tore der Hauptwache lassen **3,5 m** Breite und **4,0 m** Höhe frei, die St
 
 **Aufbau.** Metz.
 
-**Beladung.** Typische Beladung (Organisationsband, Kapitel 5): *Normbeladung LF 20 nach dem Stand von 1984, mit Geräten von heute.*
+**Beladung.** Typische Beladung (Organisationsband, Kapitel 5): *Normbeladung LF 16/12 nach dem Stand von 1984, mit Geräten von heute.*
 
 **Folierung.** Klassisches Feuerrot, wie zu seiner Zeit üblich.
 

@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 960,
+ "naechste": 988,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -1729,8 +1729,9 @@
    "geburtsjahr": null,
    "zeit": null,
    "rolle": "Kfz-Mechatroniker in einer Werkstatt in Kirchacker, verheiratet, ein Kind unterwegs; seine Schwester Yara ist im erweite",
-   "status": "aktiv",
-   "seit": "2026-12-03"
+   "status": "verwaist",
+   "seit": "2026-12-03",
+   "verwaist_seit": "2026-12-03"
   },
   {
    "id": "FB-P-00174",
@@ -9594,6 +9595,286 @@
    "rolle": "Löschmeister; seit 2018, 8 Jahre, AL·EX 019, Löschmeister, Truppführer, Maschinist, Motorkettensäge, Bootsführer",
    "status": "aktiv",
    "seit": "2026-12-03"
+  },
+  {
+   "id": "FB-P-00960",
+   "seit": "2026-12-03",
+   "name": "Archie MacGillebride",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Archie MacGillebride.md",
+   "geburtsjahr": null,
+   "zeit": "1868–1868 (Jahreszahlen in den Fundstellen)",
+   "status": "aktiv",
+   "rolle": "1868 · Die Turmwärter: In die Wärterwohnung im Turmfuß zieht Archie MacGillebride mit seiner Frau Senga."
+  },
+  {
+   "id": "FB-P-00961",
+   "seit": "2026-12-03",
+   "name": "Blodwen MacOmish",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Blodwen MacOmish.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Der neue, gewählte Rat lässt eine Tafel aus Bronze gießen, die an die sieben Toten erinnert: Seumas Ó Briain, Weber; Wal"
+  },
+  {
+   "id": "FB-P-00962",
+   "seit": "2026-12-03",
+   "name": "Bérénice Fitz-Néel",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Bérénice Fitz-Néel.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Heute: ganzjährig geöffnet, noch im Besitz der Familie; es führt Bérénice Fitz-Néel."
+  },
+  {
+   "id": "FB-P-00963",
+   "seit": "2026-12-03",
+   "name": "Donald MacGillebride",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Donald MacGillebride.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Donald MacGillebride, Archies Enkel, schließt die Schieber zum letzten Mal."
+  },
+  {
+   "id": "FB-P-00964",
+   "seit": "2026-12-03",
+   "name": "Ghislaine de la Haye",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Ghislaine de la Haye.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Ghislaine de la Haye, die den Tierkreis in die Kuppel malte"
+  },
+  {
+   "id": "FB-P-00965",
+   "seit": "2026-12-03",
+   "name": "Henriette Gebhardt",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Henriette Gebhardt.md",
+   "geburtsjahr": null,
+   "zeit": "1892–1902 (Jahreszahlen in den Fundstellen)",
+   "status": "aktiv",
+   "rolle": "1892–1902 · Die Belle Époque: Kurdirektorin Henriette Gebhardt, die Tochter des Baumeisters Konrad Gebhardt, baut die An"
+  },
+  {
+   "id": "FB-P-00966",
+   "seit": "2026-12-03",
+   "name": "Laoghaire Ó Conchobhair",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Laoghaire Ó Conchobhair.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kommandant Laoghaire Ó Conchobhair baut ihr ein Haus am Anger in der Art der Höfe ringsum; die Lüftlmalerei folgt dem Ra"
+  },
+  {
+   "id": "FB-P-00967",
+   "seit": "2026-12-03",
+   "name": "Mhairi Galbraith",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Mhairi Galbraith.md",
+   "geburtsjahr": null,
+   "zeit": "1934–1934 (Jahreszahlen in den Fundstellen)",
+   "status": "aktiv",
+   "rolle": "1934 · Die Hütte: Die Bergführerin Mhairi Galbraith baut sie mit Freunden am Ufer, als Unterkunft für Bergsteiger."
+  },
+  {
+   "id": "FB-P-00968",
+   "seit": "2026-12-03",
+   "name": "Mirren Hargreaves",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Mirren Hargreaves.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Heute: Trinkkuren, Bäder und Konzerte; Kurdirektorin ist Mirren Hargreaves."
+  },
+  {
+   "id": "FB-P-00969",
+   "seit": "2026-12-03",
+   "name": "Muiris Ó Súilleabháin",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Muiris Ó Súilleabháin.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kommandant Muiris Ó Súilleabháin setzt für die Dorfwehr ein Haus aus Kalkstein und Backstein durch."
+  },
+  {
+   "id": "FB-P-00970",
+   "seit": "2026-12-03",
+   "name": "Nesta Corbet",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Nesta Corbet.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Der neue, gewählte Rat lässt eine Tafel aus Bronze gießen, die an die sieben Toten erinnert: Seumas Ó Briain, Weber; Wal"
+  },
+  {
+   "id": "FB-P-00971",
+   "seit": "2026-12-03",
+   "name": "Neville Hartley",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Neville Hartley.md",
+   "geburtsjahr": null,
+   "zeit": "1936–1936 (Jahreszahlen in den Fundstellen)",
+   "status": "aktiv",
+   "rolle": "1936 · Der Höhenweg: Kurdirektor Neville Hartley legt für die Kurgäste den Höhenweg zwischen Edelweißsee und Miner's Lak"
+  },
+  {
+   "id": "FB-P-00972",
+   "seit": "2026-12-03",
+   "name": "Peadar Ó Ruairc",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Peadar Ó Ruairc.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Der neue, gewählte Rat lässt eine Tafel aus Bronze gießen, die an die sieben Toten erinnert: Seumas Ó Briain, Weber; Wal"
+  },
+  {
+   "id": "FB-P-00973",
+   "seit": "2026-12-03",
+   "name": "Ronald Tirel",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Ronald Tirel.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Der neue, gewählte Rat lässt eine Tafel aus Bronze gießen, die an die sieben Toten erinnert: Seumas Ó Briain, Weber; Wal"
+  },
+  {
+   "id": "FB-P-00974",
+   "seit": "2026-12-03",
+   "name": "Ruaridh Munro",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Ruaridh Munro.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Pferdepfleger Ruaridh Munro versorgt sie und fährt an den Adventssonntagen den Schlittenzug."
+  },
+  {
+   "id": "FB-P-00975",
+   "seit": "2026-12-03",
+   "name": "Seumas Ó Briain",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Seumas Ó Briain.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Der neue, gewählte Rat lässt eine Tafel aus Bronze gießen, die an die sieben Toten erinnert: Seumas Ó Briain, Weber; Wal"
+  },
+  {
+   "id": "FB-P-00976",
+   "seit": "2026-12-03",
+   "name": "Sheila Giffard",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Sheila Giffard.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Die junge Lehrerin Sheila Giffard sammelt Unterschriften in den Gassen, und der Abriss wird gestoppt."
+  },
+  {
+   "id": "FB-P-00977",
+   "seit": "2026-12-03",
+   "name": "Wallace MacConnachie",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Wallace MacConnachie.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Der neue, gewählte Rat lässt eine Tafel aus Bronze gießen, die an die sieben Toten erinnert: Seumas Ó Briain, Weber; Wal"
+  },
+  {
+   "id": "FB-P-00978",
+   "seit": "2026-12-03",
+   "name": "Ronald Baird",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Ronald Baird.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Ronald Baird bestreitet 512 Pflichtspiele, Vereinsrekord"
+  },
+  {
+   "id": "FB-P-00979",
+   "seit": "2026-12-03",
+   "name": "Seumas Gunn",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Seumas Gunn.md",
+   "geburtsjahr": null,
+   "zeit": "1926–2004 (Jahreszahlen in den Fundstellen)",
+   "status": "aktiv",
+   "rolle": "1951 · Der Lawinenwinter: Spieler graben mit der Bergwacht; der Torwart Seumas Gunn (1926–2004), Rangierer bei der Bahn,"
+  },
+  {
+   "id": "FB-P-00980",
+   "seit": "2026-12-03",
+   "name": "Lorne Chisholm",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Lorne Chisholm.md",
+   "geburtsjahr": null,
+   "zeit": "1980–2001 (Jahreszahlen in den Fundstellen)",
+   "status": "aktiv",
+   "rolle": "Lorne Chisholm (Verteidiger, aus dem Tal; 1980–2001), 1.247 Spiele"
+  },
+  {
+   "id": "FB-P-00981",
+   "seit": "2026-12-03",
+   "name": "Réjean Thibodeau",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Réjean Thibodeau.md",
+   "geburtsjahr": null,
+   "zeit": "1983–1999 (Jahreszahlen in den Fundstellen)",
+   "status": "aktiv",
+   "rolle": "Réjean Thibodeau (Stürmer, Kanada; 1983–1999), 512 Tore"
+  },
+  {
+   "id": "FB-P-00982",
+   "seit": "2026-12-03",
+   "name": "Bjarne Ekholm",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Bjarne Ekholm.md",
+   "geburtsjahr": null,
+   "zeit": "1988–2004 (Jahreszahlen in den Fundstellen)",
+   "status": "aktiv",
+   "rolle": "Bjarne Ekholm (Torhüter, Schweden; 1988–2004), 61 Shutouts"
+  },
+  {
+   "id": "FB-P-00983",
+   "seit": "2026-12-03",
+   "name": "Yvon Gaudreau",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Yvon Gaudreau.md",
+   "geburtsjahr": null,
+   "zeit": "1979–2019 (Jahreszahlen in den Fundstellen)",
+   "status": "aktiv",
+   "rolle": "Yvon Gaudreau"
+  },
+  {
+   "id": "FB-P-00984",
+   "seit": "2026-12-03",
+   "name": "Glen Rafuse",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Glen Rafuse.md",
+   "geburtsjahr": null,
+   "zeit": "1979–2019 (Jahreszahlen in den Fundstellen)",
+   "status": "aktiv",
+   "rolle": "Frühere Cheftrainer: Yvon Gaudreau (1979–1990), Glen Rafuse (1990–2003), Anders Wiklund (2003–2011), Ray Keddy (2011–201"
+  },
+  {
+   "id": "FB-P-00985",
+   "seit": "2026-12-03",
+   "name": "Anders Wiklund",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Anders Wiklund.md",
+   "geburtsjahr": null,
+   "zeit": "1979–2019 (Jahreszahlen in den Fundstellen)",
+   "status": "aktiv",
+   "rolle": "Anders Wiklund"
+  },
+  {
+   "id": "FB-P-00986",
+   "seit": "2026-12-03",
+   "name": "Ray Keddy",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ray Keddy.md",
+   "geburtsjahr": null,
+   "zeit": "1979–2019 (Jahreszahlen in den Fundstellen)",
+   "status": "aktiv",
+   "rolle": "Frühere Cheftrainer: Yvon Gaudreau (1979–1990), Glen Rafuse (1990–2003), Anders Wiklund (2003–2011), Ray Keddy (2011–201"
+  },
+  {
+   "id": "FB-P-00987",
+   "seit": "2026-12-03",
+   "name": "Dale Fournier",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Dale Fournier.md",
+   "geburtsjahr": null,
+   "zeit": "2019–2026 (Jahreszahlen in den Fundstellen)",
+   "status": "aktiv",
+   "rolle": "Hauptrundensieger 2025/26, Aus im Halbfinale gegen den späteren Meister; Trennung von Cheftrainer Dale Fournier (2019–20"
   }
  ],
  "weltjahr": 2026,

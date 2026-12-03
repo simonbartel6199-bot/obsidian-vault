@@ -277,7 +277,7 @@ An der Kreuzung von Sveinssonstraße und Aubry-Ring halten beide Linien an einer
 
 ## 8 · Gefahrenabwehr
 
-In der Fischerwiek liegt keine Wache; sie wird von der **Wache Nordwest** gleich jenseits des Kanals erreicht, auf höchstens rund 2,5 km Fahrweg in etwa 4 Minuten, mit dem LF 20 und dem TLF-WB. Werden mehr als ein bis zwei Fahrzeuge gebraucht, kommt die Hauptwache in Kirchacker mit, bis zu rund 4,7 km (Kapitel 1, Organisationsband Feuerwehr). Was hier besonders ist:
+In der Fischerwiek liegt keine Wache; sie wird von der **Wache Nordwest** gleich jenseits des Kanals erreicht, auf höchstens rund 2,5 km Fahrweg in etwa 4 Minuten, mit dem LF 16/12 und dem TLF-WB. Werden mehr als ein bis zwei Fahrzeuge gebraucht, kommt die Hauptwache in Kirchacker mit, bis zu rund 4,7 km (Kapitel 1, Organisationsband Feuerwehr). Was hier besonders ist:
 
 **Die Agatha-MacCorquodale-Schulen.** Rund **2.850** Schülerinnen und Schüler und rund **200** Lehrkräfte in vier Bauten an einem Ort (Gebäudeführer ST-27); das Gymnasium mit drei Geschossen und Dachgeschoss unter dem Uhrenturm, seit 1966 um einen geschlossenen Innenhof. Das Schulzentrum hat eine Brandmeldeanlage, die direkt an die Leitstelle meldet, und einen Objektplan mit Aufstellflächen für die Drehleiter an der Sveinssonstraße und am Schulhof (Organisationsband Feuerwehr, Kapitel 9). Einmal im Jahr übt die Wache Nordwest dort die Räumung mit den Schulen.
 
