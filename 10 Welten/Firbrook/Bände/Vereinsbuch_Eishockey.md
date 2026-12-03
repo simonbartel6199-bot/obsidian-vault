@@ -196,7 +196,7 @@ Der Sitz des Investors im Aufsichtsrat wird mit dem Familienunternehmen besetzt 
 
 | Name | Alter | Aufgabe | Herkunft | Charakter |
 |---|---|---|---|---|
-| **Jukka Laaksonen** | 54 | Cheftrainer, seit 2023 | Finnland, zweimal Meister in der finnischen Liga | still, perfektionistisch, plant jedes Spiel bis zur letzten Reihe; je enger die Playoffs, desto mehr greift er ein und desto steifer spielt die Mannschaft |
+| **Kelsey Marchand** | 41 | Cheftrainerin, seit Beginn dieser Saison | Kanada, spielte in der höchsten nordamerikanischen Liga, später Co-Trainerin in Nordamerika | klar, fordernd, spricht Fehler sofort und offen an; holt die Mannschaft aus der Komfortzone und verlangt in den engen Spielen Mut statt Sicherheit |
 | **Luc Pelletier** | 41 | Co-Trainer Angriff | Kanada, früherer Center | locker, laut an der Bande, holt die Spieler aus dem Kopf zurück aufs Eis |
 | **Ewan MacInnis** | 38 | Co-Trainer Verteidigung | aus Glenhaven, früherer Verteidiger der Ospreys | ruhig, kennt jede Schwäche des Vereins aus eigener Erfahrung |
 | **Tomáš Novák** | 49 | Torwarttrainer | Tschechien, früherer Torhüter | geduldig, arbeitet am liebsten allein mit seinen Torhütern auf dem leeren Eis |
@@ -204,7 +204,7 @@ Der Sitz des Investors im Aufsichtsrat wird mit dem Familienunternehmen besetzt 
 | **Owen Pike** | 29 | Videoanalyst | Kanada | nachtaktiv, schneidet jeden Gegner in Szenen, bevor der Bus losfährt |
 | **Dr. Ingrid Aasen** | 44 | Teamärztin | Norwegen | nüchtern, lässt keinen Spieler zu früh zurück aufs Eis, auch nicht in den Playoffs |
 
-**Der Druck:** Laaksonen wurde geholt, um endlich den Titel zu holen; sein Vertrag läuft nach dieser Saison aus *(Vorschlag)*.
+**Der Druck:** Marchand wurde zu Beginn dieser Saison geholt, um den letzten Schritt zum Titel zu gehen; ganz Firbrook schaut, ob sie schafft, was ihren Vorgängern fehlte.
 
 ## Anhang · Grafikquellen
 

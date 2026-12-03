@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 41
+viertel: []
+organisation: []
+quelle: ["Vereinsbuch_Eishockey"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Kelsey Marchand
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+41 Jahre · Cheftrainerin, seit Beginn dieser Saison
+
+## Stichworte
+- Kanada, spielte in der höchsten nordamerikanischen Liga, später Co-Trainerin in Nordamerika
+- klar, fordernd, spricht Fehler sofort und offen an; holt die Mannschaft aus der Komfortzone und verlangt in den engen Spielen Mut statt Sicherheit
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Vereinsbuch_Eishockey#Kapitel 7 · Trainerstab]]
