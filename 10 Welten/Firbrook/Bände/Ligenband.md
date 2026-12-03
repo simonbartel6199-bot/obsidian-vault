@@ -129,13 +129,13 @@ Nach dem Vorbild des SuperDraft und der Homegrown-Regel der Major League Soccer.
 
 ### Frauenfußball *(Entwurf)*
 
-Zwei Profiligen übereinander; die einzige Ausnahme vom geschlossenen System.
+Zwei Profiligen übereinander; die einzige Ausnahme vom geschlossenen System. Beide wurden 1996/97 gemeinsam gegründet; vorher spielten die Frauen nur in Amateurligen.
 
-- **NFL Women** *(Name Vorschlag)*: oberste Liga, geschlossen wie die NFL, 16 Vereine mit Lizenz.
-- **Women's Football Championship (WFC)** *(Name Vorschlag)*: zweite Profiliga, **offen**, mit Auf- und Abstieg nach unten in die Amateurligen.
+- **NFL Women:** oberste Liga, geschlossen wie die NFL, 16 Vereine mit Lizenz: die Frauen von 14 NFL-Vereinen und von 2 Regionalligisten, die 2019 und 2024 als Vizemeister der WFC die frei gewordenen Lizenzen bekamen *(Vereine offen)*.
+- **Women's Football Championship (WFC):** zweite Profiliga, **offen**, 16 Vereine, 30 Spieltage. Die letzten beiden steigen in die Amateurligen ab, die beiden besten Amateurmeister steigen auf.
 - **Weg nach oben:** Kein Aufstieg in die NFL Women. Wird dort eine Lizenz frei, darf sich der Meister der WFC um sie bewerben; ist er nicht bereit oder erfüllt die Auflagen nicht, der Zweite.
-- **Teilnehmer der WFC:** darunter die Frauen von Firbrook Athletic und der Kilbrannan Rovers *(weitere offen)*.
-- Größe der WFC und Draftregeln der Frauen *(offen)*.
+- **Teilnehmer der WFC:** die Frauen von Firbrook Athletic und der Kilbrannan Rovers, der 2 NFL-Vereine, deren Frauen 2019 und 2024 ihre Lizenz der NFL Women abgaben, und von 12 Regionalligisten *(Vereine offen)*.
+- **Draft der Frauen:** nur die NFL Women; wie bei den Männern (umgekehrt zur Tabelle, Homegrown-Regel nach zwei Jahren), aber **2 Runden** und Spielerinnen von 18 bis 23. Die WFC verpflichtet frei.
 
 ## Kapitel 2 · Nationale Handball Liga (NHL) – Handball
 
