@@ -74,51 +74,51 @@ Nach dem Vorbild des SuperDraft und der Homegrown-Regel der Major League Soccer.
 
 | Stadt | Verein | Farben |
 |---|---|---|
-| Glenhaven | Glenhaven Wanderers | *(offen)* |
-| Neelville | Neelville FC | *(offen)* |
-| Ravnsholm | Ravnsholm BK | *(offen)* |
-| Kaltenbrunn | TSV Kaltenbrunn | *(offen)* |
-| Dunmorie | Dunmorie Albion | *(offen)* |
-| Lochgarry | Lochgarry Harriers | *(offen)* |
-| Kirkbride | Kirkbride Town | *(offen)* |
-| Ardnish | Ardnish Saints | *(offen)* |
-| Ballintor | Ballintor Hibernians | *(offen)* |
-| Carrowdale | Carrowdale FC | *(offen)* |
-| Tannrode | SpVgg Tannrode | *(offen)* |
-| Hallstedt | FC Hallstedt | *(offen)* |
-| Haldenmoor | SV Haldenmoor | *(offen)* |
-| Eschenried | 1. FC Eschenried | *(offen)* |
-| Lauterbrück | VfR Lauterbrück | *(offen)* |
-| Fjellvik | Fjellvik IL | *(offen)* |
-| Torsbo | Torsbo FF | *(offen)* |
-| Grønnås | Grønnås SK | *(offen)* |
-| Val-Brémont | US Val-Brémont | *(offen)* |
-| Morvaux | Stade Morvaux | *(offen)* |
+| Glenhaven | Glenhaven Wanderers | Moosgrün #4a6b2f, Gold #c9a227 |
+| Neelville | Neelville FC | Kastanienbraun #7b3f00, Creme #f3e5ab |
+| Ravnsholm | Ravnsholm BK | Schwarz #000000, Silbergrau #a7a9ac |
+| Kaltenbrunn | TSV Kaltenbrunn | Eisblau #9bd3ee, Dunkelblau #1a2a44 |
+| Dunmorie | Dunmorie Albion | Dunkelgrün #0b3d2e, Gelb #ffd100 |
+| Lochgarry | Lochgarry Harriers | Orange #ff8200, Weiß #ffffff |
+| Kirkbride | Kirkbride Town | Hellblau #75aadb, Marineblau #0b1f4b |
+| Ardnish | Ardnish Saints | Schwarz #000000, Gold #d4a017 |
+| Ballintor | Ballintor Hibernians | Grün #009a44, Orange #ff8200 |
+| Carrowdale | Carrowdale FC | Kornblumenblau #6495ed, Weiß #ffffff |
+| Tannrode | SpVgg Tannrode | Grün #2e7d32, Schwarz #000000 |
+| Hallstedt | FC Hallstedt | Rot #c8102e, Gelb #ffd100 |
+| Haldenmoor | SV Haldenmoor | Braun #5d4037, Weiß #ffffff |
+| Eschenried | 1. FC Eschenried | Blau #003da5, Schwarz #000000 |
+| Lauterbrück | VfR Lauterbrück | Steingrau #8a8d8f, Grün #00703c |
+| Fjellvik | Fjellvik IL | Gletscherblau #b9d9eb, Rot #a6192e |
+| Torsbo | Torsbo FF | Gelb #ffcd00, Schwarz #000000 |
+| Grønnås | Grønnås SK | Hellgrün #78be20, Schwarz #000000 |
+| Val-Brémont | US Val-Brémont | Marineblau #0b1f4b, Rot #c8102e |
+| Morvaux | Stade Morvaux | Granatrot #7a1f2b, Weiß #ffffff |
 
 **Division Süd** (Flachland) *(Entwurf)*
 
 | Stadt | Verein | Farben |
 |---|---|---|
-| Westerdiek | SC Westerdiek | *(offen)* |
-| Fort Bellamy | Fort Bellamy FC | *(offen)* |
-| Oosterveld | VV Oosterveld | *(offen)* |
-| Breedmeer | SV Breedmeer | *(offen)* |
-| Hoorndijk | HFC Hoorndijk | *(offen)* |
-| Ellingford | Ellingford Corinthians | *(offen)* |
-| Cradwell | Cradwell Villa | *(offen)* |
-| Saltmere | Saltmere Borough | *(offen)* |
-| Hollesford | Hollesford Wednesday | *(offen)* |
-| Penderby | Penderby Park | *(offen)* |
-| Shannowen | Shannowen FC | *(offen)* |
-| Kilmara | Kilmara Shamrocks | *(offen)* |
-| Brühlstedt | Eintracht Brühlstedt | *(offen)* |
-| Grevenhorst | Borussia Grevenhorst | *(offen)* |
-| Ellerbruch | Germania Ellerbruch | *(offen)* |
-| Rouvenay | FC Rouvenay | *(offen)* |
-| Lamarelle | Sporting Lamarelle | *(offen)* |
-| Saint-Maurin | Étoile Saint-Maurin | *(offen)* |
-| Lundmark | Lundmark BoIS | *(offen)* |
-| Sandvold | Sandvold FK | *(offen)* |
+| Westerdiek | SC Westerdiek | Rot #c8102e, Weiß #ffffff |
+| Fort Bellamy | Fort Bellamy FC | Rot #b5121b, Weiß #ffffff, Blau #002868 |
+| Oosterveld | VV Oosterveld | Oranje #ff6600, Weiß #ffffff |
+| Breedmeer | SV Breedmeer | Wasserblau #0072ce, Gelb #fedd00 |
+| Hoorndijk | HFC Hoorndijk | Rot #c8102e, Schwarz #000000 |
+| Ellingford | Ellingford Corinthians | Weiß #ffffff, Burgunder #800020 |
+| Cradwell | Cradwell Villa | Claret #7a003c, Gold #d4a017 |
+| Saltmere | Saltmere Borough | Sandgelb #e3c16f, Marineblau #0b1f4b |
+| Hollesford | Hollesford Wednesday | Mittelblau #0055a4, Weiß #ffffff |
+| Penderby | Penderby Park | Grün #006747, Gold #d4a017 |
+| Shannowen | Shannowen FC | Flaschengrün #00563f, Hellblau #95bfe5 |
+| Kilmara | Kilmara Shamrocks | Kleegrün #3a9b3a, Weiß #ffffff |
+| Brühlstedt | Eintracht Brühlstedt | Rot #e2001a, Blau #1c3f94 |
+| Grevenhorst | Borussia Grevenhorst | Schwarz #000000, Weiß #ffffff, Grün #00843d |
+| Ellerbruch | Germania Ellerbruch | Kobaltblau #0047ab, Weiß #ffffff, Schwarz #000000 |
+| Rouvenay | FC Rouvenay | Ocker #cc7722, Schwarz #000000 |
+| Lamarelle | Sporting Lamarelle | Petrol #00576b, Weiß #ffffff |
+| Saint-Maurin | Étoile Saint-Maurin | Rot #c8102e, Grün #00843d |
+| Lundmark | Lundmark BoIS | Hellblau #75aadb, Gelb #ffcd00 |
+| Sandvold | Sandvold FK | Silbergrau #a7a9ac, Rot #a6192e |
 
 ### Pokal *(Entwurf, Name offen)*
 
