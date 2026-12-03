@@ -34,13 +34,33 @@ CUE = (r'fest|feste|festes|feier|markt|märkte|konzert|konzerte|führung|führun
        r'ausstellung|sprechstunde|sitzung|versammlung|wettbewerb|meisterschaft|derby|spiel|spieltag|training|dienstabend|'
        r'feuer|spieltag|festtag|markttag|gedenktag|aktionstag|ruhetag|öffnungszeit|übungsabend|liederabend|preis|verleihung|eröffnung|aufstellen|segnung|wallfahrt|'
        r'wallfahrt|schlittenfahrt|kutschfahrt|sonderfahrt|rundfahrt|tanz|kirmes|kerwe|fasching|stammtisch|basar|flohmarkt|auktion|versteigerung|zug|corso|parade|schießen|'
-       r'regatta|chorprobe|kinderfeuerwehr|jugendfeuerwehr')
+       r'regatta|chorprobe|kinderfeuerwehr|jugendfeuerwehr|festival|feierlichkeit|zeremonie|einweihung|jubiläum|aufführung|krippenspiel|'
+       r'theater|lesung|vortrag|brauch|tradition|ritual|kirmes|weihe|gedenkfeier|kranzniederlegung|singen|blasen|schmücken|'
+       r'anzünden|lichterkette|basteln|backen|frühschoppen|party|disco|tanzabend|vorführung|'
+       r'wettkampf|derby|parade|feuerwerk|umtrunk|grillen|ausflug|pilgerfahrt')
 CUE_RX = re.compile(rf'\b(?:[A-ZÄÖÜ][\wäöüß\'-]*?)?(?:{CUE})\b', re.I)
 NAME_RX = re.compile(rf"\b([A-ZÄÖÜ][\wäöüß'-]*?(?:{CUE}))\b(?:\s+(?:der|des|am|im|auf\s+der|auf\s+dem|an\s+der)\s+[A-ZÄÖÜ][\wäöüß'-]+)?", re.I)
 BOLD = re.compile(r'\*\*([^*]{3,80})\*\*')
 LINK = re.compile(r'\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\|([^\]]*))?\]\]')
 KEIN_TERMIN = re.compile(r'(?i)^(?:supermarkt|baumarkt|getränkemarkt|jahreslauf|ablauf|verlauf|wasserlauf|flusslauf|lebenslauf|'
-                         r'hotel\b|gasthaus\b|gasthof\b)|(?:supermarkt|baumarkt|markthalle)$')
+                         r'hotel\b|gasthaus\b|gasthof\b|beispiel|adressen|baujahre)|(?:supermarkt|baumarkt|markthalle)$|'
+                         r'(?:um|aus|ein|hand|ver|ab|an|zu|farbver|wasser)lauf\b|(?:auf|aus|lösch|schrift|last|schwerlastaus|lastenauf)zug\b|'
+                         r'(?:gruppen|zug|schicht|verbands|ein|aus|geschäfts|betriebs)führung\b|\(\d{1,3}\)|\b(?:DLK|TLF|HLF|LF)\b')
+# Für Stellen ohne Zeitangabe muss der Name nach einer Veranstaltung klingen
+STARK = re.compile(r'(?i)(?:fest|feste|feier|markt|märkte|konzert|konzerte|ball|umzug|prozession|gottesdienst|messe|andacht|vesper|'
+                   r'turnier|rennen|wettbewerb|meisterschaft|festival|ausstellung|brauch|tradition|gedenken|kirmes|kerwe|basar|'
+                   r'auktion|versteigerung|wallfahrt|pilgerfahrt|parade|feuerwerk|aufführung|krippenspiel|lesung|versammlung|'
+                   r'sitzung|treffen|stammtisch|derby|heimspiel|spieltag|sprechstunde|führungen|einweihung|jubiläum|'
+                   r'singen|frühschoppen|umtrunk|feuer|lauf|tanz|tanzabend|kranzniederlegung|segnung|weihe)\b')
+VERB = re.compile(r'(?i)\b(?:findet[^.;]{0,60}?statt|stattfinden|stattfindet|feiert|feiern|gefeiert|begeht|begehen|begangen|'
+                  r'veranstaltet|veranstalten|richtet[^.;]{0,40}?aus|ausgerichtet|lädt[^.;]{0,40}?ein|eingeladen|'
+                  r'trifft sich|treffen sich|kommen[^.;]{0,30}?zusammen|versammel\w+ sich|zieht[^.;]{0,40}?durch|ziehen[^.;]{0,40}?durch|'
+                  r'spielt[^.;]{0,20}?auf|tritt[^.;]{0,30}?auf|treten[^.;]{0,30}?auf|eröffnet|wird[^.;]{0,30}?eröffnet|'
+                  r'zündet[^.;]{0,30}?an|entzündet|segnet|gesegnet|pilgern|pilgert|läuten|läutet|singt|singen|'
+                  r'wird[^.;]{0,40}?(?:gefeiert|veranstaltet|ausgetragen|abgehalten|aufgestellt|gezeigt|aufgeführt)|'
+                  r'(?:ist|bleibt) (?:es )?(?:Brauch|Tradition|üblich)|zur Tradition|alter Brauch|jedes Mal|immer wenn|immer dann)\b')
+ANLASS = re.compile(r'(?i)\b(?:(?:bei|nach|vor|zu|zum|zur)\s+(?:jedem|jeder|jedes|allen)\s+[A-ZÄÖÜa-zäöüß-]+(?:\s+[A-ZÄÖÜ][\wäöüß-]+)?|'
+                    r'wenn\s+[^,.;]{3,45}|sobald\s+[^,.;]{3,45}|zu\s+(?:Beginn|Ende|Anfang)\s+(?:der|des)\s+[\wäöüß-]+)')
 WEICH = {'tag', 'nacht', 'woche', 'abend', 'saison', 'feuer', 'fahrt', 'zug', 'spiel', 'preis'}
 
 
@@ -100,7 +120,21 @@ def saetze(text):
                     yield s.strip(), False
 
 
-def kandidaten(t, band, kurz):
+LADENWORT = re.compile(r'(?i)supermarkt|lebensmittel|\bladen\b|geschäft|einkauf|theke|obst|gemüse|kiosk|verkauft|filiale|kasse')
+
+
+def laeden(texte):
+    """Namen auf -markt, die irgendwo in den Bänden als Laden beschrieben sind (z. B. ein Supermarkt)."""
+    out = set()
+    for t in texte:
+        for s, _ in saetze(t):
+            s_k = klar(s)
+            if LADENWORT.search(s_k):
+                out |= {m.lower() for m in re.findall(r"\b([A-ZÄÖÜ][\wäöüß'-]*markt)\b", s_k)}
+    return out - {'markt', 'wochenmarkt', 'weihnachtsmarkt', 'herbstmarkt', 'jahrmarkt', 'flohmarkt', 'bauernmarkt'}
+
+
+def kandidaten(t, band, kurz, streng=False, ladennamen=frozenset()):
     out = []
     for nr, titel, text in abschnitte(t):
         if re.search(r'zeitleiste|chronik|geschichte|^\d+\s*·\s*geschichte', titel, re.I):
@@ -115,7 +149,13 @@ def kandidaten(t, band, kurz):
                     continue               # Datum mit Jahreszahl: Ereignis, kein Termin
                 if w.lower() not in [x.lower() for x in zeiten]:
                     zeiten.append(w)
-            if not zeiten:
+            verb = VERB.search(s_k)
+            anlass = [m.group(0).strip() for m in ANLASS.finditer(s_k)][:2]
+            if not zeiten and (streng or not (verb or anlass or BOLD.search(roh))):
+                continue
+            if not zeiten and re.search(r'\b(?:fand|feierte|wurde|war|hatte|gab es|einst|früher|damals|bis \d{4})\b', s_k, re.I) and not re.search(r'\b(?:heute|noch heute|bis heute|jedes jahr)\b', s_k, re.I):
+                continue                   # Vergangenes
+            if re.search(r'\b(?:kein|keine|nie|nicht mehr)\b[^.;]{0,20}(?:fest|markt|feier)', s_k, re.I):
                 continue
             if re.search(r'\b(?:1[0-9]{3}|20[0-2][0-9])\b', s_k) and not re.search(r'jährlich|jedes jahr|seit|jeden|alljährlich', s_k, re.I):
                 continue                   # datiertes Einzelereignis
@@ -125,6 +165,8 @@ def kandidaten(t, band, kurz):
                 namen = [m.group(0) for m in NAME_RX.finditer(s_k) if m.group(0).lower() not in WEICH]
             stark = [n for n in namen if n[:1].isupper() and not KEIN_TERMIN.search(n) and not re.fullmatch(r'(?i)(?:' + '|'.join(WEICH) + r')', n)]
             if tabelle:
+                if not zeiten:
+                    continue
                 zellen = [klar(c) for c in s.strip('|').split('|')]
                 if not zellen or not CUE_RX.search(zellen[0]) or not zellen[0][:1].isupper():
                     continue
@@ -133,10 +175,25 @@ def kandidaten(t, band, kurz):
                 continue
             else:
                 name = stark[0]
+            if re.search(r'(?i)markt\b', name) and (LADENWORT.search(s_k) or name.lower() in ladennamen):
+                continue                   # Laden, kein Markttag
+            if not zeiten:
+                if re.search(r'(?i)^(?:ausstellung|dauerausstellung)\b', name):
+                    continue
+                if not STARK.search(name) or re.search(r'(?i)^(?:liga|pokal|cup|finale|halbfinale|hauptrunde)$', name):
+                    continue
+                if not (verb or anlass) and name not in fett:
+                    continue
+            if zeiten:
+                erkannt, rahmen = 'Zeitangabe', '; '.join(zeiten[:3])
+            elif anlass:
+                erkannt, rahmen = 'Anlass', 'Anlass: ' + '; '.join(anlass)
+            else:
+                erkannt, rahmen = ('Veranstaltungswort' if verb else 'Name'), '*(offen)*'
             if len(name) > 70:
                 name = name[:67] + '…'
             orte = [m.group(1) for m in LINK.finditer(roh)]
-            out.append({'termin': name, 'rahmen': '; '.join(zeiten[:3]), 'ort': ', '.join(orte[:2]) or '*(offen)*',
+            out.append({'termin': name, 'rahmen': rahmen, 'erkannt': erkannt, 'ort': ', '.join(orte[:2]) or '*(offen)*',
                         'ausrichter': '*(offen)*', 'fundstelle': f"{kurz}{(' ' + nr) if nr else ''}",
                         'abschnitt': titel, 'band': band, 'satz': (s_k[:180] + '…') if len(s_k) > 180 else s_k})
     # Gleicher Termin mehrfach im selben Band: zu einer Zeile zusammenfassen
@@ -155,9 +212,15 @@ def kandidaten(t, band, kurz):
             z[f] = sep.join(teile)
         if z['ort'] == '*(offen)*':
             z['ort'] = k['ort']
+        if RANG[k['erkannt']] < RANG[z['erkannt']]:
+            z['erkannt'] = k['erkannt']
+        z['rahmen'] = '; '.join(x for x in z['rahmen'].split('; ') if x != '*(offen)*') or '*(offen)*'
     for z in zus.values():
         z['fundstelle'] = re.sub(r', (?:' + re.escape(kurz) + r') ', ', ', z['fundstelle'])
-    return list(zus.values())
+    return sorted(zus.values(), key=lambda z: RANG[z['erkannt']])
+
+
+RANG = {'Zeitangabe': 0, 'Anlass': 1, 'Veranstaltungswort': 2, 'Name': 3}
 
 
 def norm(s):
@@ -168,11 +231,29 @@ def norm(s):
 STOP = {'der', 'die', 'das', 'des', 'den', 'dem', 'und', 'mit', 'im', 'am', 'an', 'auf', 'zum', 'zur', 'von', 'vom', 'in', 'ein', 'eine'}
 
 
-def aehnlich(a, b):
-    x = {w for w in norm(a) if w not in STOP and len(w) > 2}
-    y = {w for w in norm(b) if w not in STOP and len(w) > 2}
+def woerter(s):
+    s = re.sub(r'(\w+)-\s+und\s+(\w+?)(konzert\w*|fest\w*|markt\w*|feier\w*|führung\w*)', r'\1\3 \2\3', klar(s), flags=re.I)
+    return {w for w in norm(s) if w not in STOP and len(w) > 2}
+
+
+def kopf(ws):
+    return {w for w in ws if CUE_RX.fullmatch(w) or STARK.search(w)}
+
+
+def aehnlich(a, b, zeile=''):
+    """a: Kandidat, b: Termin im Register, zeile: ganze Registerzeile (Ort, Ausrichter …)."""
+    x, y = woerter(a), woerter(b)
     if not x or not y:
         return False
+    kx, ky = kopf(x), kopf(y)
+    if kx and ky:
+        if not kx & ky:
+            return False
+        qx = x - kx
+        if not qx:
+            return True                      # „Weihnachtsmarkt“ gegen „Weihnachtsmarkt der Stadt“
+        umfeld = woerter(zeile or b)
+        return len(qx & umfeld) / len(qx) >= 0.5
     if x <= y or y <= x:
         return True
     return len(x & y) / min(len(x), len(y)) >= 0.6
@@ -184,8 +265,10 @@ def register_bestand(t):
         if z.startswith('|') and not re.match(r'^\|\s*-', z):
             c = [x.strip() for x in z.strip('|').split('|')]
             if c and c[0].lower() not in ('termin', 'element'):
-                zeilen.append(c[0])
-    zeilen += [klar(b).rstrip(':') for b in BOLD.findall(t)]     # auch Fettgedrucktes in „Zur Klärung“ usw.
+                zeilen.append((c[0], z))
+    for z in t.splitlines():
+        for b in BOLD.findall(z):
+            zeilen.append((klar(b).rstrip(':'), z))     # auch Fettgedrucktes in „Zur Klärung“ usw.
     t_klein = klar(t).lower()
     return zeilen, t_klein
 
@@ -213,7 +296,7 @@ def neue(kand, register):
     bestand, _ = register_bestand(register)
     frisch, schon = [], []
     for k in kand:
-        treffer = next((b for b in bestand if aehnlich(k['termin'], b)), None)
+        treffer = next((b for b, zeile in bestand if aehnlich(k['termin'], b, zeile)), None)
         (schon if treffer else frisch).append(dict(k, im_register=treffer))
     return frisch, schon
 
@@ -226,9 +309,9 @@ KOPF = ('*Automatisch gesammelt (Plugin Terminsammler), sobald ein Band vom Entw
 def eintragen(register, band, frisch):
     heute = dt.date.today().isoformat()
     tab = ['', f'### Aus {band.replace("_", " ")} · {heute}', '',
-           '| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Fundsatz |', '|---|---|---|---|---|---|']
+           '| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |', '|---|---|---|---|---|---|---|']
     for k in frisch:
-        zellen = [k['termin'], k['rahmen'], k['ort'], k['ausrichter'], k['fundstelle'], k['satz']]
+        zellen = [k['termin'], k['rahmen'], k['ort'], k['ausrichter'], k['fundstelle'], k['erkannt'], k['satz']]
         tab.append('| ' + ' | '.join(z.replace('|', '/') for z in zellen) + ' |')
     block = '\n'.join(tab) + '\n'
     if ABSCHNITT in register:
@@ -236,7 +319,7 @@ def eintragen(register, band, frisch):
     return register.rstrip('\n') + '\n\n---\n\n' + ABSCHNITT + '\n\n' + KOPF + '\n' + block
 
 
-def sammle_band(vault, welt, band, schreiben, ausgabe):
+def sammle_band(vault, welt, band, schreiben, ausgabe, streng=False):
     wp = os.path.join(vault, welt)
     pfad = os.path.join(wp, 'Bände', band + '.md')
     rp = os.path.join(wp, 'Bände', 'Terminregister.md')
@@ -245,11 +328,13 @@ def sammle_band(vault, welt, band, schreiben, ausgabe):
     if band.lower() in ('terminregister', 'vorbildband'):
         return None
     register = lesen(rp) if os.path.exists(rp) else ''
-    kand = kandidaten(lesen(pfad), band, bandkurz(band, kuerzel(register)))
+    bd = os.path.join(wp, 'Bände')
+    ln = laeden(lesen(os.path.join(bd, f)) for f in os.listdir(bd) if f.endswith('.md'))
+    kand = kandidaten(lesen(pfad), band, bandkurz(band, kuerzel(register)), streng, ln)
     frisch, schon = neue(kand, register)
     print(f"\n== {band}: {len(kand)} Kandidaten, {len(schon)} schon im Register, {len(frisch)} neu")
     for k in frisch:
-        print(f"  + {k['termin']} | {k['rahmen']} | {k['fundstelle']}")
+        print(f"  + [{k['erkannt']}] {k['termin']} | {k['rahmen']} | {k['fundstelle']}")
     for k in schon[:12]:
         print(f"  = {k['termin']}  ~ {k['im_register']}")
     if schreiben and frisch and os.path.exists(rp):
@@ -294,11 +379,13 @@ def main():
     a = sub.add_parser('abschluss'); a.add_argument('vault'); a.add_argument('--vorher', default='HEAD~1'); a.add_argument('--nachher', default='HEAD')
     a.add_argument('--schreiben', action='store_true'); a.add_argument('--json')
     a = sub.add_parser('alle'); a.add_argument('vault'); a.add_argument('welt'); a.add_argument('--bericht'); a.add_argument('--json')
+    for x in sub.choices.values():
+        x.add_argument('--streng', action='store_true', help='nur Stellen mit Zeitangabe')
     args = ap.parse_args()
     ausgabe = []
     if args.cmd == 'sammeln':
         for b in args.band:
-            sammle_band(args.vault, args.welt, b[:-3] if b.endswith('.md') else b, args.schreiben, ausgabe)
+            sammle_band(args.vault, args.welt, b[:-3] if b.endswith('.md') else b, args.schreiben, ausgabe, args.streng)
     elif args.cmd == 'abschluss':
         if set(args.vorher) == {'0'}:
             print('Erster Push – kein Vergleich möglich.'); return
@@ -307,12 +394,12 @@ def main():
             print('Kein Band abgeschlossen.'); return
         for welt, band, grund in fertig:
             print(f'Abgeschlossen: {welt} / {band} ({grund})')
-            sammle_band(args.vault, os.path.join('10 Welten', welt), band, args.schreiben, ausgabe)
+            sammle_band(args.vault, os.path.join('10 Welten', welt), band, args.schreiben, ausgabe, args.streng)
     elif args.cmd == 'alle':
         wp = os.path.join(args.vault, args.welt, 'Bände')
         for f in sorted(os.listdir(wp)):
             if f.endswith('.md'):
-                sammle_band(args.vault, args.welt, f[:-3], False, ausgabe)
+                sammle_band(args.vault, args.welt, f[:-3], False, ausgabe, args.streng)
         if args.bericht:
             z = ['---', 'typ: bericht', 'dokumentart: arbeit', 'tags: [bericht, terminsammler]', '---',
                  f'# Terminkandidaten {os.path.basename(args.welt)} {dt.date.today().isoformat()}', '',
@@ -321,8 +408,8 @@ def main():
                 if not b['neu']:
                     continue
                 z += ['', f"## {b['band'].replace('_', ' ')} ({len(b['neu'])} neu, {len(b['schon'])} schon im Register)", '',
-                      '| Termin | Rahmen | Ort | Fundstelle | Fundsatz |', '|---|---|---|---|---|']
-                z += ['| ' + ' | '.join(x.replace('|', '/') for x in (k['termin'], k['rahmen'], k['ort'], k['fundstelle'], k['satz'])) + ' |' for k in b['neu']]
+                      '| Termin | Rahmen | Ort | Fundstelle | Erkannt an | Fundsatz |', '|---|---|---|---|---|---|']
+                z += ['| ' + ' | '.join(x.replace('|', '/') for x in (k['termin'], k['rahmen'], k['ort'], k['fundstelle'], k['erkannt'], k['satz'])) + ' |' for k in b['neu']]
             ziel = os.path.join(args.vault, args.bericht)
             open(ziel, 'w', encoding='utf-8').write('\n'.join(z) + '\n')
             print(f'\nBericht: {args.bericht}')
