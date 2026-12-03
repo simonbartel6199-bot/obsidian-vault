@@ -33,5 +33,7 @@ die Straße um Arenapark, Hallenbad und Freibad, mit dem Parkplatz
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-35 · Arena · A]]
   - [[Gebaeudefuehrer#ST-36 · Hallenbad · B]]
+- [[Vereinsbuch_Eishockey]]
+  - [[Vereinsbuch_Eishockey#Kapitel 4 · Arena und Trainingshalle]]
 - [[Vereinsbuch_Handball]]
   - [[Vereinsbuch_Handball#Kapitel 4 · Arena und Trainingshalle]]

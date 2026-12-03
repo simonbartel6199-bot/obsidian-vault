@@ -58,3 +58,4 @@ Mettenschicht im Stollen: Andacht an der Stelle des Wassereinbruchs von 1897, el
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Kapitel 2 · Geschichte]]
   - [[Vereinsbuch_Eishockey#Trikots]]
+  - [[Vereinsbuch_Eishockey#Kapitel 4 · Arena und Trainingshalle]]
