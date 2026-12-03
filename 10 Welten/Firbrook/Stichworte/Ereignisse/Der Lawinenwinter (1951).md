@@ -33,6 +33,8 @@ Lawinenwinter; Gründung der Bergwacht; Bau der Lawinengalerien an den Pässen
 - [[Stadtbuch]]
   - [[Stadtbuch#1938 bis heute · Berge, Sport und Winter]]
   - [[Stadtbuch#5 · Gefahrenabwehr]]
+- [[Vereinsbuch_Eishockey]]
+  - [[Vereinsbuch_Eishockey#Kapitel 2 · Geschichte]]
 - [[Vereinsbuch_Fussball]]
   - [[Vereinsbuch_Fussball#Weitere Stationen]]
   - [[Vereinsbuch_Fussball#Zeitleiste]]

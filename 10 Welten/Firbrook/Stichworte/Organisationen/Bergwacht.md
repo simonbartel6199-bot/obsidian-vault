@@ -53,5 +53,7 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Ortsband_Glenhaven#1999 und 2013 — Lawine und Mure]]
   - [[Ortsband_Glenhaven#Wofür man in die Stadt fährt]]
   - [[Ortsband_Glenhaven#Wer von auswärts kommt]]
+- [[Vereinsbuch_Eishockey]]
+  - [[Vereinsbuch_Eishockey#Kapitel 2 · Geschichte]]
 - [[Vereinsbuch_Fussball]]
   - [[Vereinsbuch_Fussball#Weitere Stationen]]

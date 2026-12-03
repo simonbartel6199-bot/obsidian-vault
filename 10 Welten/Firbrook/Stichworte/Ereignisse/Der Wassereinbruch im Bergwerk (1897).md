@@ -33,3 +33,5 @@ Wassereinbruch im Bergwerk, elf Bergleute sterben; daraus die Mettenschicht
   - [[Gebaeudefuehrer#BS-02 · Altes Bergwerk · C]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
+- [[Vereinsbuch_Eishockey]]
+  - [[Vereinsbuch_Eishockey#Kapitel 2 · Geschichte]]
