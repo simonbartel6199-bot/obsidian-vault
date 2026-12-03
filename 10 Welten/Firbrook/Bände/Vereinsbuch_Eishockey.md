@@ -161,7 +161,7 @@ Der Verein folgt der **50+1-Regel** nach deutschem Vorbild: Die Profimannschaft 
 | **Präsidium** | **3** Personen, ehrenamtlich | führt den e. V., vertritt ihn in der Hauptversammlung der AG, entsendet die Mehrheit des Aufsichtsrats |
 | **Ehrenrat** | **3** Personen | schlichtet im Verein, wacht über Satzung und Tradition (Mettenschicht, Adventstrikot) |
 | **Candlewick Ospreys Eishockey AG** | Aktiengesellschaft | Spielbetrieb der Profis, Lizenz in der Liga, Kader, Arena-Spieltage, Vermarktung |
-| **Anteile der AG** | **50 % + 1 Stimme** e. V. · **35 %** Investor *(offen)* · knapp **15 %** Namensaktien nur für Mitglieder, vinkuliert | Der Investor bringt Geld für den Kader; die Mitgliederaktien dürfen nur an Mitglieder weiterverkauft werden |
+| **Anteile der AG** | **50 % + 1 Stimme** e. V. · **35 %** ein Familienunternehmen aus dem Tal *(Name offen)* · knapp **15 %** Namensaktien nur für Mitglieder, vinkuliert | Der Investor bringt Geld für den Kader; die Mitgliederaktien dürfen nur an Mitglieder weiterverkauft werden |
 | **Aufsichtsrat der AG** | **6** Personen: **4** vom e. V., **1** vom Investor, **1** von den Mitgliederaktionären | bestellt und überwacht den Vorstand der AG |
 | **Vorstand der AG** | **2** Personen, hauptamtlich (Sport, Finanzen) | führt die AG; Geschäftsstelle in der Arena |
 
