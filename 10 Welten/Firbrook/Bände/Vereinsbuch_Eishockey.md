@@ -26,6 +26,7 @@
 | **Spielstätte** | Arena (ST-35), gemeinsam mit dem Firbrook HK |
 | **Liga** | oberste Profiliga im Eishockey (Name mit dem Ligenband *(offen)*); auf dem Papier eine der stärksten Mannschaften, regelmäßig vorn in der Hauptrunde, in den Playoffs fehlt am Ende immer das letzte Stück |
 | **Frauen** | keine Frauenmannschaft |
-| **Gegründet** | *(offen)*, um 1890 in Candlewick |
-| **Mitglieder** | *(offen)* |
+| **Erstes Spiel** | 1889 auf dem Eis des Miner's Lake in Candlewick |
+| **Gegründet** | *(offen)* |
+| **Mitglieder** | rund **4.000** |
 | **Leitung** | *(offen)* (Kapitel 6) |
