@@ -16,6 +16,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 Gründung von *Caladh a' Ghlinne*, dem heutigen Glenhaven: Die Hirtin Senovira überwintert mit drei Familien auf den Sommerweiden im Kessel und bleibt
 
 ## Stichworte
+- Darin stehen acht Figuren von ca. 1,8 m: Christus als Weltenrichter nach Westen, daneben Maria und Nikolaus und die Gestalten des Tals: Ategnata, die Gründerin, Senovira, die Hirtin, Fionnán, der erste Christ im Tal, Komtur Herluin, der nach der Schlacht den Frieden stiftete, und die Heilerin Nuala.
 - um 280 · Die Gründung: Die Hirtin Senovira überwintert mit drei Familien unter dem Pilgrims Pass.
 - Gründung von *Caladh a' Ghlinne*, dem heutigen Glenhaven: Die Hirtin Senovira überwintert mit drei Familien auf den Sommerweiden im Kessel und bleibt
 - Die Hirtin Senovira zieht mit drei Familien in den Kessel hinauf, wo die Sommerweiden liegen, und bleibt über den Winter.
@@ -25,13 +26,13 @@ Gründung von *Caladh a' Ghlinne*, dem heutigen Glenhaven: Die Hirtin Senovira �
 - um 280 als *Caladh a' Ghlinne* durch die Hirtin Senovira mit drei Familien; der heutige Name ist seit etwa Mitte des 19. Jahrhunderts in Gebrauch
 - Die Hirtin Senovira überwintert mit drei Familien auf den Sommerweiden im Kessel, weil es im Hauptort zu eng geworden ist.
 - den Hirten, die vor Senovira jeden Sommer kamen
-- Glenhaven ist der Ort, der dem Tal seine eigene Geschichte am längsten erzählt: Senovira, die Steinwälle gegen den Raben, die Galgenalm, die Blockade von 1969.
-- … weitere 4 Stellen in den Fundstellen
+- … weitere 5 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Ludwig Hartmann]] · [[Glenhaven]] · [[Die Gründung (Epoche)]] · [[Pilgrims Pass]]
+- [[Herluin]] · [[Nuala]] · [[Ludwig Hartmann]] · [[Fionnán]] · [[Glenhaven]] · [[Die Gründung (Epoche)]] · [[Pilgrims Pass]]
 
 ## Fundstellen
+- [[Gebaeudefuehrer#ST-56 · Monument der Totenmatten · A]]
 - [[Gebaeudefuehrer#DK-01 · Das Bergdorf mit seinen Bauernhöfen · E]]
 - [[Geschichtsbuch#Zeitleiste]]
 - [[Geschichtsbuch#Die Blütezeit]]

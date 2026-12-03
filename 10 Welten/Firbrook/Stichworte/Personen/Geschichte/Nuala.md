@@ -17,6 +17,7 @@ Aufhebung der Kommende des Ordens; Hospiz und Krankenpflege gehen an das Kloster
 
 ## Stichworte
 - 1902–1908 · Die Pavillons: Die Ärztin Bronwen Ó Ceallaigh setzt das Krankenhaus durch; die älteren Pavillons entstehen in Formen der Neorenaissance und Neugotik, eine Station trägt den Namen der Nuala.
+- Darin stehen acht Figuren von ca. 1,8 m: Christus als Weltenrichter nach Westen, daneben Maria und Nikolaus und die Gestalten des Tals: Ategnata, die Gründerin, Senovira, die Hirtin, Fionnán, der erste Christ im Tal, Komtur Herluin, der nach der Schlacht den Frieden stiftete, und die Heilerin Nuala.
 - Aufhebung der Kommende des Ordens; Hospiz und Krankenpflege gehen an das Kloster und das Spital der Nuala
 - Nuala, eine Heilerin aus der Unterstadt, hält das für Mord an den Gesunden.
 - In der Unterstadt, wo man auf Nuala hört, ist es jeder Sechste.
@@ -25,14 +26,14 @@ Aufhebung der Kommende des Ordens; Hospiz und Krankenpflege gehen an das Kloster
 - Der letzte Komtur, Florent, übergibt vorher das Hospiz am Salzpass dem Kloster und die Kranken der Kommende dem Spital der Nuala.
 - Das alte Spital der Nuala vor der Mauer ist längst zu klein.
 - Gebaut wird es in Nordwest als Anlage aus Pavillons in einem Park, mit Licht, Luft und Abstand zwischen den Kranken, ganz nach den Regeln, die Nuala schon in der Pest kannte.
-- Den Namen der Nuala trägt eine der Stationen bis heute.
-- … weitere 5 Stellen in den Fundstellen
+- … weitere 6 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Mairi]] · [[Fürst Gethin]] · [[Florent]] · [[Bronwen Ó Ceallaigh]] · [[Unterstadt]] · [[Salzpass]]
+- [[Herluin]] · [[Senovira]] · [[Mairi]] · [[Fürst Gethin]] · [[Florent]] · [[Fionnán]] · [[Bronwen Ó Ceallaigh]] · [[Unterstadt]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-31 · Krankenhaus · A]]
+- [[Gebaeudefuehrer#ST-56 · Monument der Totenmatten · A]]
 - [[Geschichtsbuch#Zeitleiste]]
 - [[Geschichtsbuch#Die Pest (1349)]]
 - [[Geschichtsbuch#Die zweite Pest (1566)]]

@@ -19,22 +19,23 @@ Er heißt Fionnán, ist der erste Christ im Tal, ein Mönch aus dem Westen, und 
 - auf Blau ein goldener Steinbock, der aus einer goldenen Quelle trinkt, die aus einem Felsen springt; hinter dem Schild der Abtsstab. Die Quelle ist die am Hang, an der Fionnán um 990 das erste Kloster baute, und zugleich das Wasser der Taufe; der Steinbock ist das Tier des Tals, nach dem Psalm „Wie der Hirsch lechzt nach frischem Wasser“
 - um 990 · Am Hang: Fionnán und seine Brüder bauen über dem Tal an einer Quelle ein kleines Kloster aus Holz und Bruchstein.
 - um 990 · Am Hang: Fionnán und seine Brüder bauen ein kleines Kloster aus Holz und Bruchstein am Hang über dem Tal.
+- Darin stehen acht Figuren von ca. 1,8 m: Christus als Weltenrichter nach Westen, daneben Maria und Nikolaus und die Gestalten des Tals: Ategnata, die Gründerin, Senovira, die Hirtin, Fionnán, der erste Christ im Tal, Komtur Herluin, der nach der Schlacht den Frieden stiftete, und die Heilerin Nuala.
 - Er heißt Fionnán, ist der erste Christ im Tal, ein Mönch aus dem Westen, und er bleibt.
 - Weil ihm in jenem Winter zwei Zehen abfrieren, nennen ihn die Talleute bald Fionnán den Halberfrorenen, und er trägt den Namen mit Humor.
 - Um 990 haben sich Fionnán genug Brüder angeschlossen, dass sie am Hang über dem Tal ein kleines Kloster bauen, aus Holz und Bruchstein.
 - Dazu kommen die Angerlinde, die größte Sommerlinde auf dem Anger in Neelville, ca. 450 Jahre, unter der früher das Dorfgericht tagte; der Esunertos-Ahorn, ein Bergahorn von ca. 300 Jahren auf dem Esunertosplatz in Glenhaven, gepflanzt zum Gedenken an den Anführer des Aufstands von 1051; die Minenlärche, eine Lärche von ca. 250 Jahren auf dem Dorfplatz in Candlewick, unter der sich die Bergleute vor der Schicht sammelten; der Säumerahorn, ein Bergahorn von ca. 400 Jahren am Talrand bei der Säumerwiese an der Straße zum Salzpass, der Rastplatz der Säumer; Fionnáns Eibe im Klostergarten, ca. 1.000 Jahre alt und nach der Überlieferung von Fionnán um 990 gepflanzt, der älteste Baum des Tals; und die Sonnwendeiche, eine Traubeneiche von ca. 500 Jahren auf der Sonnwendwiese unter dem Burghügel, eigens gepflanzt und die einzige Eiche im Tal; an ihr beginnt der Zug hinauf zum Sonnenfeuer.
 - Berggasthaus (Kategorie III); hier fand Gunnhild um 960 den halb erfrorenen Fionnán
 - *Cill Fhionnáin* — die Talleute, um 990: „Zelle des Fionnán“
-- Nach dem Wandermönch, der sich um 960 an der Quelle niederließ, gründen die Mönche um 990 ihr Kloster oben am Hang, die Zelle des Fionnán.
-- … weitere 1 Stellen in den Fundstellen
+- … weitere 2 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Gunnhild]] · [[Neelville]] · [[Esunertosplatz]] · [[Glenhaven]] · [[Candlewick]] · [[Säumerwiese]] · [[Salzpass]] · [[Sonnwendwiese]] · [[Sonnenfeuer]] · [[Pilgerhaus (Gebirge)]]
+- [[Herluin]] · [[Senovira]] · [[Nuala]] · [[Gunnhild]] · [[Neelville]] · [[Esunertosplatz]] · [[Glenhaven]] · [[Candlewick]] · [[Säumerwiese]] · [[Salzpass]] · [[Sonnwendwiese]] · [[Sonnenfeuer]] · [[Pilgerhaus (Gebirge)]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Kloster#Steckbrief]]
 - [[Bauwerksbuch_Kloster#Der Bau in Etappen]]
 - [[Gebaeudefuehrer#ST-30 · Kloster · G]]
+- [[Gebaeudefuehrer#ST-56 · Monument der Totenmatten · A]]
 - [[Geschichtsbuch#Der Mönch]]
 - [[Natur-und-Klimaband#2.5 Schutzgebiete]]
 - [[Ortsnamenregister#6 · Hütten]]
