@@ -77,28 +77,28 @@ Zwei Profiligen übereinander; die einzige Ausnahme vom geschlossenen System.
 - **Name:** Nationale Handball Liga (NHL) (Simon, 03.12.2026). Gewollter Kontrast zur realen NHL, die Eishockey spielt, wie bei der NFL.
 - **Städte:** dieselben Städte wie in der NFL, mit eigenen Vereinen; zwei Städte der NFL sind durch eigene Handballstädte ersetzt (Simon). Fest stehen **Firbrook HK** und **IK Skarvik**; ihr Duell heißt das **Nordduell**, bei den Frauen ist Skarvik der ewige Zweite hinter Firbrook.
 
-### Vereine *(Entwurf)*
+### Vereine
 
-| Conference | Stadt | Verein | Herkunft |
-|---|---|---|---|
-| Nord | Firbrook | Firbrook HK | skandinavisch |
-| Nord | Skarvik | IK Skarvik | skandinavisch |
-| Nord | Ravnsholm *(neu)* | Ravnsholm HK | skandinavisch |
-| Nord | Kilbrannan | Kilbrannan Handball Club | keltisch |
-| Berg | Hohenstein | HSG Hohenstein | deutsch |
-| Berg | Bergfeld | TV Bergfeld 1885 | deutsch |
-| Berg | Glenrowan | Glenrowan Wolves | keltisch |
-| Berg | Val d'Orsenne | Val d'Orsenne Handball | französisch |
-| Küste | Westerdiek *(neu)* | HC Westerdiek | friesisch |
-| Küste | Port Lismore | Port Lismore Mariners | keltisch |
-| Küste | Lindwijk | HV Lindwijk | niederländisch |
-| Küste | Tarnmouth | Tarnmouth Handball | britisch |
-| Süd | Altenhafen | SG Altenhafen | deutsch |
-| Süd | Saint-Aldric | US Saint-Aldric | französisch |
-| Süd | Halbrook | Halbrook Harriers | britisch |
-| Süd | Stonehaven | Stonehaven HC | britisch |
+| Conference | Stadt | Verein | Herkunft | Farben *(Entwurf)* |
+|---|---|---|---|---|
+| Nord | Firbrook | Firbrook HK | skandinavisch | Blau #0038a8, Rot #ce1126, Weiß #ffffff |
+| Nord | Skarvik | IK Skarvik | skandinavisch | Smaragdgrün #0a6b3c, Gold #f2c200 |
+| Nord | Ravnsholm *(neu)* | Ravnsholm HK | skandinavisch | Schwarz #000000, Silbergrau #a7a9ac |
+| Nord | Kilbrannan | Kilbrannan Handball Club | keltisch | Grün #1b5e20, Gelb #ffd100 |
+| Ost | Hohenstein | HSG Hohenstein | deutsch | Marineblau #0b1f4b, Weiß #ffffff |
+| Ost | Bergfeld | TV Bergfeld 1885 | deutsch | Weinrot #6d1a36, Weiß #ffffff |
+| Ost | Glenrowan | Glenrowan Wolves | keltisch | Grau #4a4a4a, Violett #5b2a86 |
+| Ost | Val d'Orsenne | Val d'Orsenne Handball | französisch | Himmelblau #6cace4, Gelb #ffd100 |
+| West | Westerdiek *(neu)* | HC Westerdiek | friesisch | Rot #c8102e, Weiß #ffffff |
+| West | Port Lismore | Port Lismore Mariners | keltisch | Orange #f26b1d, Marineblau #0b1f4b |
+| West | Lindwijk | HV Lindwijk | niederländisch | Gelb #ffd200, Schwarz #000000 |
+| West | Tarnmouth | Tarnmouth Handball | britisch | Petrol #00606b, Weiß #ffffff |
+| Süd | Altenhafen | SG Altenhafen | deutsch | Kupfer #b87333, Schwarz #000000 |
+| Süd | Saint-Aldric | US Saint-Aldric | französisch | Bordeaux #6b0f2a, Gold #c9a227 |
+| Süd | Halbrook | Halbrook Harriers | britisch | Königsblau #1e40af, Gelb #ffcc00 |
+| Süd | Stonehaven | Stonehaven HC | britisch | Schwarz #000000, Weiß #ffffff, Rot #c8102e |
 
-Ohne Handballverein in der NHL: Corrbridge und Belmaris *(Vorschlag)*. Farben folgen.
+Ohne Handballverein in der NHL: Corrbridge und Belmaris. Conferences nach Himmelsrichtungen: Nord, Ost, West, Süd (Simon).
 
 ### Liga und Pokal *(Entwurf)*
 
