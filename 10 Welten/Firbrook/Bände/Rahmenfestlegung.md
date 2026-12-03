@@ -13,4 +13,5 @@
 | **Zeitpunkt** | Gegenwart, ohne festen Stichtag. Altersangaben rechnen mit dem Weltjahr 2026. |
 | **Genauigkeitsgrad** | Normen, Technik, Abläufe und Fachsprache real und korrekt. Wo Landesrecht gilt (etwa Brand- und Katastrophenschutz, Feuerwehrverordnung, Einsatzgrundzeit), gilt das Recht von Rheinland-Pfalz; das gilt nur für solche Regelungen und sagt nichts über die Lage der Stadt. |
 | **Verortung** | nicht genau verortet: Die Stadt liegt an keinem realen Ort. Für Sonne, Tageslänge und Sternhimmel gilt die Lage ca. 47,4° N, 11° O, Zeitzone Mitteleuropäische Zeit. |
+| **Währung** | Euro. |
 | **Was offen bleibt** | *(offen)* |

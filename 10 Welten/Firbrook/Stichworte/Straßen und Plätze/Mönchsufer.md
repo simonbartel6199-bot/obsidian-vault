@@ -40,3 +40,4 @@ der Uferweg am Kanal vom Altstadtring bis an den Stadtrand, 5 m, ca. 1,7 km, mit
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#Die Teilgebiete im Vergleich]]
   - [[Gesellschaftsstruktur#Klosterbrunn]]
+  - [[Gesellschaftsstruktur#Was Wohnen kostet]]

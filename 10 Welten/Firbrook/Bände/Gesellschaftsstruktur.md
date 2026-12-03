@@ -219,6 +219,53 @@ Nach dem Jahr ohne Sommer wanderten 1817 bis 1819 viele Familien aus Kessel und 
 Fachkräfte von außerhalb des Tals, vor allem in Krankenhaus, Verwaltung, Schulen, Hochschule, Rettungsdienst und bei den Profivereinen, dazu jedes Jahr Saisonkräfte in Hotels, Gasthäusern und an der Seilbahn, von denen einige bleiben. Sie wohnen zuerst in Gartenfeld oder, mit Familie, in Klosterbrunn (Kapitel 2). Wer zuzieht, gilt die ersten Jahre als neu und nach dem ersten Winter als von hier; wer einen Lawinenwinter mitgemacht hat, für immer.
 
 
-## 5 · Wohnen und Mieten *(offen)*
+## 5 · Wohnen und Mieten *(Entwurf)*
+
+Wohnraum ist knapp, aber nicht aussichtslos: Häuser bleiben in den Familien, und frei wird vor allem in Gartenfeld etwas. Preise als Spannen, Stand 2026, in Euro.
+
+### Eigentum und Miete
+
+| Teilgebiet | Einwohner | im Eigentum wohnen | zur Miete wohnen |
+|---|---|---|---|
+| Altstadt | 7.000 | rund 55 % | rund 45 % |
+| Gartenfeld | 15.500 | rund 35 % | rund 65 % |
+| Fischerwiek | 5.000 | rund 80 % | rund 20 % |
+| Klosterbrunn | 3.600 | rund 75 % | rund 25 % |
+| Unterstadt | 4.300 | rund 85 % | rund 15 % |
+| Kirchacker | 2.800 | rund 90 % | rund 10 % |
+| **Stadt** (gewichtet aus den sechs Teilgebieten) | **38.200** | **rund 58 %** | **rund 42 %** |
+
+Gerechnet: (7.000 × 55 + 15.500 × 35 + 5.000 × 80 + 3.600 × 75 + 4.300 × 85 + 2.800 × 90) ÷ 38.200 = 58 %. In den Dörfern wohnen fast alle im eigenen Haus.
+
+### Was Wohnen kostet
+
+| Teilgebiet | Kaltmiete je m² | Kaufpreis je m² | Was den Preis macht |
+|---|---|---|---|
+| Altstadt | 13 bis 16 € | 6.500 bis 8.500 € | kaum je ein Haus frei; Obergeschosse über den Läden |
+| Gartenfeld | 11 bis 13,50 € | 4.800 bis 6.200 € | die meisten Mietwohnungen der Stadt, große Altbauwohnungen am Bahnhof |
+| Fischerwiek | 9,50 bis 11,50 € | 4.200 bis 5.400 €, am Ulfsring bis 6.500 € | kleine Häuser; teuer nur der Blick auf die Felder |
+| Klosterbrunn | 12 bis 14 € | 5.800 bis 7.500 €, am Mönchsufer bis 9.000 € | Cottages, gefragt bei Fachkräften mit Familie |
+| Unterstadt | 10 bis 12 € | 4.500 bis 5.800 € | selten zu haben, meist ausgebaute Scheunen und Einliegerwohnungen |
+| Kirchacker | 10 bis 12 € | 4.500 bis 5.800 € | selten zu haben, Holzhäuser draußen eher als Fachwerk drinnen |
+| Dörfer | 8,50 bis 10,50 € | 3.200 bis 4.500 € | wenig Angebot, lange Wege im Winter |
+
+Ein Zimmer für Studierende oder Saisonkräfte kostet rund **350 bis 500 €** im Monat warm.
+
+### Die Lage
+
+- **Knapp, aber beweglich.** Wer neu kommt, findet in Gartenfeld fast immer eine Wohnung, wenn auch nicht gleich die gewünschte; in den übrigen Vierteln wartet man auf ein Haus oft Jahre.
+- **Saisonal verzerrt.** Vor dem Winter und dem Advent suchen Hotels und Gasthäuser Zimmer für ihre Saisonkräfte; dann sind die Dachgeschosse am Bahnhof voll.
+- **Ferienwohnungen bleiben klein.** Familien vermieten ein Geschoss oder ein Zimmer an Gäste, ganze Häuser kaum; so bleibt der Wohnraum bei denen, die hier leben.
+
+### Wer baut, wer vermietet
+
+- **Familien** vermieten das Obergeschoss, die Einliegerwohnung oder das Cottage, und sie sind die größte Gruppe der Vermieter.
+- **Erben der Bauherren der Gründerzeit und Genossenschaften** besitzen die Mietshäuser im Bahnhofsviertel.
+- **Neu gebaut** wird wenig: Scheunen werden ausgebaut, in Kirchacker entstehen vereinzelt neue Holzhäuser am Rand.
+
+### Wohin, wer nichts findet
+
+In die Dörfer, vor allem nach Glenhaven an der Linie 2; in ein Zimmer im Wohnheim am Kloster oder über den Läden der Ó-Ceallaigh-Straße; oder vorerst in die Dachwohnung am Bahnhof, bis ein Haus in der Familie frei wird.
+
 
 ## 6 · Generationen *(offen)*

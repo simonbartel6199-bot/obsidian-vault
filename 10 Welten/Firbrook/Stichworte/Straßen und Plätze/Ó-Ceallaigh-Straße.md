@@ -37,3 +37,4 @@ die Straße an der Nord- und Westseite des Krankenhauses
   - [[Gebaeudefuehrer#ST-55 · Rettungswache · A]]
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#Was der Vergleich zeigt]]
+  - [[Gesellschaftsstruktur#Wohin, wer nichts findet]]
