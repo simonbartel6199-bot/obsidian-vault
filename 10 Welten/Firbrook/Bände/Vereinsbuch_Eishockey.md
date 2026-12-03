@@ -150,7 +150,7 @@ Getragen in der Adventszeit, zur Erinnerung an die Mettenschicht 1897 (Kapitel 2
 | **Stadion** (ST-41) | Kirchacker | einmal im Jahr im Februar das Freiluftspiel der Ospreys auf einer Eisbühne über dem Rasen |
 | **Kurparkteich** | Kurpark (ST-58), Klosterbrunn | Spielstätte von 1913 bis in die 1960er-Jahre |
 
-## Kapitel 5 · Vereinsstruktur *(Entwurf)*
+## Kapitel 5 · Vereinsstruktur
 
 Der Verein folgt der **50+1-Regel** nach deutschem Vorbild: Die Profimannschaft spielt in einer ausgegliederten Gesellschaft, aber die Mehrheit der Stimmen bleibt immer beim e. V.; ein Investor darf Geld geben, aber nie das Sagen haben.
 
@@ -164,6 +164,33 @@ Der Verein folgt der **50+1-Regel** nach deutschem Vorbild: Die Profimannschaft 
 | **Anteile der AG** | **50 % + 1 Stimme** e. V. · **35 %** ein Familienunternehmen aus dem Tal *(Name offen)* · knapp **15 %** Namensaktien nur für Mitglieder, vinkuliert | Der Investor bringt Geld für den Kader; die Mitgliederaktien dürfen nur an Mitglieder weiterverkauft werden |
 | **Aufsichtsrat der AG** | **6** Personen: **4** vom e. V., **1** vom Investor, **1** von den Mitgliederaktionären | bestellt und überwacht den Vorstand der AG |
 | **Vorstand der AG** | **2** Personen, hauptamtlich (Sport, Finanzen) | führt die AG; Geschäftsstelle in der Arena |
+
+## Kapitel 6 · Präsidium und Vorstand *(Entwurf)*
+
+**Präsidium des e. V.** (ehrenamtlich)
+
+| Name | Alter | Amt | Werdegang | Charakter |
+|---|---|---|---|---|
+| **Malcolm Tremblay** | 61 | Präsident | Vermessungsingenieur, Urgroßvater fuhr in Candlewick ein | ruhig, hartnäckig, wiederholt in jeder Versammlung den Satz „Die Stimmen bleiben bei uns“ |
+| **Joanne Fortier** | 48 | Vizepräsidentin, Nachwuchs | Grundschullehrerin in Glenhaven, früher selbst im Hobbyteam | warm, laut, kennt jedes Kind im Nachwuchs beim Namen |
+| **Gordon Beaton** | 55 | Schatzmeister | Steuerberater | trocken, misstrauisch gegenüber jedem Euro des Investors, rechnet alles zweimal |
+
+**Ehrenrat**
+
+| Name | Alter | Rolle | Charakter |
+|---|---|---|---|
+| **Agnes Coady** | 78 | Vorsitzende | streng, hütet die Mettenschicht und das Adventstrikot wie ihr eigenes |
+| **Wilf Hiltz** | 72 | Mitglied, früherer Kapitän der Regionalligazeit | redet wenig, sitzt bei jedem Heimspiel am selben Platz |
+| **Ross Doucette** | 69 | Mitglied, früherer Zeugwart | gesellig, erzählt jede Geschichte zweimal und immer etwas anders |
+
+**Vorstand der Candlewick Ospreys Eishockey AG** (hauptamtlich)
+
+| Name | Alter | Ressort | Werdegang | Charakter |
+|---|---|---|---|---|
+| **Kristian Holmqvist** | 46 | Sport | früherer Verteidiger aus Schweden, seit zehn Jahren im Tal | kühl, gründlich, holt Spieler lieber zu früh als zu spät |
+| **Nadine Boucher** | 42 | Finanzen und Vermarktung | Betriebswirtin, kam aus dem Tourismus der Kuranlage | schnell, freundlich, verhandelt mit dem Investor auf Augenhöhe |
+
+Der Sitz des Investors im Aufsichtsrat wird mit dem Familienunternehmen besetzt *(offen)*.
 
 ## Anhang · Grafikquellen
 

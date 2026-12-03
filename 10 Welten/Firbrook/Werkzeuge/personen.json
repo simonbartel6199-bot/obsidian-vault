@@ -12398,6 +12398,118 @@
   "art": "prosa"
  },
  {
+  "name": "Malcolm Tremblay",
+  "alter": 61,
+  "rolle": "Präsident",
+  "text": "Vermessungsingenieur, Urgroßvater fuhr in Candlewick ein · ruhig, hartnäckig, wiederholt in jeder Versammlung den Satz „Die Stimmen bleiben bei uns“",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 6 · Präsidium und Vorstand *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 6 · Präsidium und Vorstand *(Entwurf)*"
+  ],
+  "zeile": 174,
+  "art": "tabelle"
+ },
+ {
+  "name": "Joanne Fortier",
+  "alter": 48,
+  "rolle": "Vizepräsidentin, Nachwuchs",
+  "text": "Grundschullehrerin in Glenhaven, früher selbst im Hobbyteam · warm, laut, kennt jedes Kind im Nachwuchs beim Namen",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 6 · Präsidium und Vorstand *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 6 · Präsidium und Vorstand *(Entwurf)*"
+  ],
+  "zeile": 175,
+  "art": "tabelle"
+ },
+ {
+  "name": "Gordon Beaton",
+  "alter": 55,
+  "rolle": "Schatzmeister",
+  "text": "Steuerberater · trocken, misstrauisch gegenüber jedem Euro des Investors, rechnet alles zweimal",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 6 · Präsidium und Vorstand *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 6 · Präsidium und Vorstand *(Entwurf)*"
+  ],
+  "zeile": 176,
+  "art": "tabelle"
+ },
+ {
+  "name": "Agnes Coady",
+  "alter": 78,
+  "rolle": "Vorsitzende",
+  "text": "streng, hütet die Mettenschicht und das Adventstrikot wie ihr eigenes",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 6 · Präsidium und Vorstand *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 6 · Präsidium und Vorstand *(Entwurf)*"
+  ],
+  "zeile": 182,
+  "art": "tabelle"
+ },
+ {
+  "name": "Wilf Hiltz",
+  "alter": 72,
+  "rolle": "Mitglied, früherer Kapitän der Regionalligazeit",
+  "text": "redet wenig, sitzt bei jedem Heimspiel am selben Platz",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 6 · Präsidium und Vorstand *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 6 · Präsidium und Vorstand *(Entwurf)*"
+  ],
+  "zeile": 183,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ross Doucette",
+  "alter": 69,
+  "rolle": "Mitglied, früherer Zeugwart",
+  "text": "gesellig, erzählt jede Geschichte zweimal und immer etwas anders",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 6 · Präsidium und Vorstand *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 6 · Präsidium und Vorstand *(Entwurf)*"
+  ],
+  "zeile": 184,
+  "art": "tabelle"
+ },
+ {
+  "name": "Kristian Holmqvist",
+  "alter": 46,
+  "rolle": "Sport",
+  "text": "früherer Verteidiger aus Schweden, seit zehn Jahren im Tal · kühl, gründlich, holt Spieler lieber zu früh als zu spät",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 6 · Präsidium und Vorstand *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 6 · Präsidium und Vorstand *(Entwurf)*"
+  ],
+  "zeile": 190,
+  "art": "tabelle"
+ },
+ {
+  "name": "Nadine Boucher",
+  "alter": 42,
+  "rolle": "Finanzen und Vermarktung",
+  "text": "Betriebswirtin, kam aus dem Tourismus der Kuranlage · schnell, freundlich, verhandelt mit dem Investor auf Augenhöhe",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 6 · Präsidium und Vorstand *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 6 · Präsidium und Vorstand *(Entwurf)*"
+  ],
+  "zeile": 191,
+  "art": "tabelle"
+ },
+ {
   "name": "Mhairi McKinnon",
   "alter": 31,
   "rolle": "Präsidentin, hauptamtlich",

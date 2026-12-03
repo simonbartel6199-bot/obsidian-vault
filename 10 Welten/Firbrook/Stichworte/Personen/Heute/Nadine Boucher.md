@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 42
+viertel: []
+organisation: []
+quelle: ["Vereinsbuch_Eishockey"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Nadine Boucher
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+42 Jahre · Finanzen und Vermarktung
+
+## Stichworte
+- Betriebswirtin, kam aus dem Tourismus der Kuranlage
+- schnell, freundlich, verhandelt mit dem Investor auf Augenhöhe
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Vereinsbuch_Eishockey#Kapitel 6 · Präsidium und Vorstand]]
