@@ -47,7 +47,7 @@ Dieses Dokument führt die Technik aller Fahrzeuge der Freiwilligen Feuerwehr de
 
 | Funkrufname | Typ | Baujahr | Fahrgestell | Aufbau | L × B × H | zul. Gesamtmasse | Stellplatz |
 |---|---|---|---|---|---|---|---|
-| 2/49-1 | LF 16/12 | 1984 | Mercedes-Benz SK 1625 | Metz | 8,00 × 2,50 × 3,20 m | 16.000 kg | Halle links |
+| 2/49-1 | LF 16/12 | 1984 | Mercedes-Benz 1625 (Baureihe NG 80) | Metz | 8,00 × 2,50 × 3,20 m | 16.000 kg | Halle links |
 | 2/29-1 | TLF-WB | 2023 | Mercedes-Benz Unimog U 5023 | Rosenbauer | 7,02 × 2,50 × 3,20 m | 14.500 kg | Halle rechts |
 
 **Stadtwehr zusammen: 19 Fahrzeuge** (Hauptwache 14 + Kommandowagen außerhalb der Halle 3 + Wache Nordwest 2), dazu **11** Abrollbehälter (Kapitel 4), **1** Notstromanhänger und **25** Rollcontainer (Kapitel 5) und **1** Traditionsfahrzeug (Kapitel 6).
@@ -408,7 +408,7 @@ Die Tore der Hauptwache lassen **3,5 m** Breite und **4,0 m** Höhe frei, die St
 
 ### 2/49-1 · LF 16/12 · 1984 · Wache Nordwest, Halle links
 
-**Fahrgestell und Motor.** Mercedes-Benz SK 1625.
+**Fahrgestell und Motor.** Mercedes-Benz 1625 (Baureihe NG 80).
 
 **Maße und Massen.** **8,00 × 2,50 × 3,20 m**, zulässige Gesamtmasse **16.000 kg**.
 

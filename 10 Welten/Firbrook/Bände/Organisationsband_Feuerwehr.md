@@ -270,7 +270,7 @@ Zwischen 5 und 6 die Durchfahrt unter dem Uhrenturm, ohne Stellplatz. Drehleiter
 
 | Platz | Typ | Baujahr | Fahrgestell · Aufbau | Besatzung | Schwerpunkt | Typische Beladung | Besonderheiten |
 |---|---|---|---|---|---|---|---|
-| links | **LF 16/12** | 1984 | MB SK 1625 · Metz | 1/8 | Erstangriff im Westen und Nordwesten | Normbeladung LF 16/12 nach dem Stand von 1984, mit Geräten von heute | ältestes Fahrzeug im Einsatzdienst, gepflegt wie am ersten Tag |
+| links | **LF 16/12** | 1984 | MB 1625 (NG 80) · Metz | 1/8 | Erstangriff im Westen und Nordwesten | Normbeladung LF 16/12 nach dem Stand von 1984, mit Geräten von heute | ältestes Fahrzeug im Einsatzdienst, gepflegt wie am ersten Tag |
 | rechts | **TLF-WB** | 2023 | Unimog U5023 · Rosenbauer | 1/5 | Wald- und Vegetationsbrand im Gelände, Wasser ohne Hydrant | Baubeschreibung TLF-WB: 2.700 l Wasser, 100 l Schaum, Waldbrandgerät | geländegängig; Selbstschutzanlage mit eigenem Tank; Schnellangriff; Atemluftversorgung in der Kabine vorbereitet; Umkippwarnung |
 
 ### Warum diese Ausstattung
