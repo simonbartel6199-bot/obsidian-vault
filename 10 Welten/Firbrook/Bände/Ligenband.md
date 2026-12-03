@@ -17,10 +17,11 @@ Die drei Profiligen, in denen die Vereine aus Firbrook spielen: Fußball, Handba
 ## Kapitel 1 · National Football League (NFL) – Fußball
 
 - **Name:** National Football League (NFL). Gewollter Kontrast zur realen NFL, die American Football spielt.
-- **Gründung der Liga, Pokal, Rekordmeister:** *(offen)*
-- **Gründungsmitglieder:** darunter Kilbrannan Rovers *(weitere offen)*
+- **Gründung:** 1976/77, als erste der drei Profiligen; Handball (1978/79) und Eishockey (1979/80) übernahmen ihr System. *(Entwurf)*
+- **Rekordmeister:** Stonehaven County (9 Titel). *(Entwurf)*
+- **Gründungsmitglieder:** darunter Kilbrannan Rovers und ein Verein der Highland Conference, der seine Lizenz 2006 nach einem Stadionneubau in Geldnot abgab; Firbrook Athletic rückte nach. *(Entwurf)*
 - **Derby-Rivale von Firbrook:** Kilbrannan Rovers (Nachbar in den Bergen, Rot gegen Grün), „Derby der Pässe“
-- **Firbrook in der NFL:** in den 2000ern nachgerückt, als ein anderer Verein seine Lizenz abgab *(Entwurf; welcher Verein, offen)*
+- **Firbrook in der NFL:** 2006 nachgerückt, als ein Gründungsmitglied der Highland Conference seine Lizenz abgab *(Entwurf)*
 - **Rückennummern** *(Entwurf, nach UEFA-Ausrüstungsreglement Art. 10)*: Nummern von 1 bis 99, jede nur einmal pro Verein und Saison; die Nummer bleibt die ganze Saison gleich; die 1 trägt nur ein Torhüter. Vereine dürfen Nummern sperren, etwa für ihre Fans oder für verdiente Spieler.
 - **Namensmischung:** gemischte Vereinsnamen, passend zum gemischten Namensbild der Welt
 
@@ -61,6 +62,19 @@ Nach dem Vorbild des SuperDraft und der Homegrown-Regel der Major League Soccer.
 | Altenhafen | VfB Altenhafen | Kupfer #b87333, Dunkelblau #1a2a44 |
 | Belmaris | AS Belmaris | Rosa #e75480, Schwarz #000000 |
 | Tarnmouth | Tarnmouth Swifts | Gelb #ffcc00, Blau #003da5 |
+
+### Regionalliga *(Entwurf)*
+
+- Bis 1976 offen; mit der Gründung der NFL 1976/77 auf Lizenzen umgestellt und geschlossen wie die NFL.
+- **40 Vereine in zwei Divisionen zu je 20:** Division Nord und Division Süd *(Vereine offen)*.
+- Hin- und Rückspiel: 38 Spieltage je Division; die beiden Divisionssieger spielen im Finale um die Meisterschaft der Regionalliga.
+- Rückt ein Regionalligist in die NFL nach, geht seine Regionalliga-Lizenz an einen Amateurverein (so 2006 beim Nachrücken von Firbrook Athletic).
+
+### Pokal *(Entwurf, Name offen)*
+
+- **32 Vereine:** die 16 der NFL und die besten 8 jeder Division der Regionalliga aus der Vorsaison; so wechselt das Feld der Regionalligisten jedes Jahr.
+- **K.-o.-System:** fünf Runden mit je einem Spiel, Sechzehntelfinale bis Finale, jede Runde frei gelost.
+- Der Regionalligist hat Heimrecht; das Finale wird an einem festen Ort gespielt *(Ort offen)*.
 
 ### Frauenfußball *(Entwurf)*
 

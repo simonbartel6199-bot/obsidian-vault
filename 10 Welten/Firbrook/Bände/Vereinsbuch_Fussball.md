@@ -49,7 +49,7 @@
 - **1920er · Das Hufeisen:** Bau des Stadions durch Leopold Malet, Sonderzüge an Spieltagen.
 - **1927 · Das Hochwasser:** Die Mannschaft schippt Schlamm in den Gassen am Kanal; das Stadion bleibt trocken und wird Notquartier.
 - **1938 · Tod des Gründers:** Ruairidh stirbt; der Sarg wird auf einer Draisine über die Gleise zum Friedhof gefahren.
-- **Ab 1930er · Die Regionalliga:** Jahrzehntelang in einer offenen Regionalliga unterhalb der Profiligen; mehrere Meistertitel, der Pokal einmal gewonnen.
+- **Ab 1930er · Die Regionalliga:** Jahrzehntelang in der Regionalliga, bis 1976 offen, seit der Gründung der NFL 1976/77 geschlossen mit 40 Lizenzen; mehrere Meistertitel, der Pokal einmal gewonnen.
 - **1951 · Der Lawinenwinter:** Spieler graben mit der Bergwacht; der Torwart Seumas Gunn (1926–2004), Rangierer bei der Bahn, zieht zwei Kinder aus dem Schnee.
 - **1966 · Der Pokallauf:** Als Regionalligist bis ins Pokalfinale gegen einen Profiverein, knapp verloren; die halbe Stadt fährt mit Sonderzügen hinterher.
 - **1980er · Die Krise:** Geldsorgen, Abwanderung der besten Spieler zu Profivereinen; die Mitglieder kaufen neue Anteile und retten den Verein.
