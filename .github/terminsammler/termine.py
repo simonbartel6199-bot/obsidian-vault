@@ -80,6 +80,7 @@ def entwurf_titel(t):
 
 
 def klar(s):
+    s = re.sub(r'%%.*?%%', ' ', s)
     s = LINK.sub(lambda m: m.group(2) or m.group(1), s)
     s = re.sub(r'\*\*?|__|`', '', s)
     return re.sub(r'\s+', ' ', s).strip()
@@ -134,14 +135,36 @@ def laeden(texte):
     return out - {'markt', 'wochenmarkt', 'weihnachtsmarkt', 'herbstmarkt', 'jahrmarkt', 'flohmarkt', 'bauernmarkt'}
 
 
-def kandidaten(t, band, kurz, streng=False, ladennamen=frozenset()):
+def kandidaten(t, band, kurz, streng=False, ladennamen=frozenset(), kategorien='standard', nur_markiert=False):
+    if kategorien == 'standard':
+        kategorien = STANDARD_KAT
     out = []
     for nr, titel, text in abschnitte(t):
-        if re.search(r'zeitleiste|chronik|geschichte|^\d+\s*·\s*geschichte', titel, re.I):
-            continue                       # Vergangenes ist kein Termin
+        geschichte = re.search(r'zeitleiste|chronik|geschichte|^\d+\s*·\s*geschichte', titel, re.I)
         for s, tabelle in saetze(text):
             roh = s
             s_k = klar(s)
+            mk = MARKE.search(roh)
+            if mk:                          # Simons Markierung: immer aufnehmen
+                zeiten = [m.group(0).strip() for m in ZEIT_RX.finditer(s_k)][:3]
+                if mk.group(1):
+                    name = mk.group(1)
+                elif tabelle:
+                    name = klar(roh.strip('|').split('|')[0])
+                else:
+                    fett = [klar(b) for b in BOLD.findall(roh)]
+                    nm = [m.group(0) for m in NAME_RX.finditer(s_k) if m.group(0)[:1].isupper()]
+                    fett_cue = [b for b in fett if CUE_RX.search(b)]
+                    name = (fett_cue or nm or fett or [' '.join(s_k.split()[:8])])[0]
+                rahmen = mk.group(2) or '; '.join(zeiten) or '*(offen)*'
+                orte = [m.group(1) for m in LINK.finditer(roh)]
+                out.append({'termin': name[:70], 'rahmen': rahmen, 'erkannt': 'markiert', 'stufe': 'markiert',
+                            'ort': ', '.join(orte[:2]) or '*(offen)*', 'ausrichter': '*(offen)*',
+                            'fundstelle': f"{kurz}{(' ' + nr) if nr else ''}", 'abschnitt': titel, 'band': band,
+                            'satz': (s_k[:180] + '…') if len(s_k) > 180 else s_k})
+                continue
+            if geschichte or nur_markiert:
+                continue                   # Vergangenes ist kein Termin; nur Markiertes gewünscht
             zeiten = []
             for m in ZEIT_RX.finditer(s_k):
                 w = m.group(0).strip()
@@ -184,6 +207,9 @@ def kandidaten(t, band, kurz, streng=False, ladennamen=frozenset()):
                     continue
                 if not (verb or anlass) and name not in fett:
                     continue
+            kat = kategorie(name, kategorien) if kategorien else 'alle'
+            if not kat:
+                continue                   # nicht automatisch – Simon markiert selbst
             if zeiten:
                 erkannt, rahmen = 'Zeitangabe', '; '.join(zeiten[:3])
             elif anlass:
@@ -193,7 +219,8 @@ def kandidaten(t, band, kurz, streng=False, ladennamen=frozenset()):
             if len(name) > 70:
                 name = name[:67] + '…'
             orte = [m.group(1) for m in LINK.finditer(roh)]
-            out.append({'termin': name, 'rahmen': rahmen, 'erkannt': erkannt, 'ort': ', '.join(orte[:2]) or '*(offen)*',
+            out.append({'termin': name, 'rahmen': rahmen, 'stufe': erkannt,
+                        'erkannt': erkannt + ('' if kat == 'alle' else f' · {kat}'), 'ort': ', '.join(orte[:2]) or '*(offen)*',
                         'ausrichter': '*(offen)*', 'fundstelle': f"{kurz}{(' ' + nr) if nr else ''}",
                         'abschnitt': titel, 'band': band, 'satz': (s_k[:180] + '…') if len(s_k) > 180 else s_k})
     # Gleicher Termin mehrfach im selben Band: zu einer Zeile zusammenfassen
@@ -212,15 +239,46 @@ def kandidaten(t, band, kurz, streng=False, ladennamen=frozenset()):
             z[f] = sep.join(teile)
         if z['ort'] == '*(offen)*':
             z['ort'] = k['ort']
-        if RANG[k['erkannt']] < RANG[z['erkannt']]:
-            z['erkannt'] = k['erkannt']
+        if RANG[k['stufe']] < RANG[z['stufe']]:
+            z['erkannt'], z['stufe'] = k['erkannt'], k['stufe']
         z['rahmen'] = '; '.join(x for x in z['rahmen'].split('; ') if x != '*(offen)*') or '*(offen)*'
     for z in zus.values():
         z['fundstelle'] = re.sub(r', (?:' + re.escape(kurz) + r') ', ', ', z['fundstelle'])
-    return sorted(zus.values(), key=lambda z: RANG[z['erkannt']])
+    return sorted(zus.values(), key=lambda z: RANG[z['stufe']])
 
 
-RANG = {'Zeitangabe': 0, 'Anlass': 1, 'Veranstaltungswort': 2, 'Name': 3}
+RANG = {'markiert': -1, 'Zeitangabe': 0, 'Anlass': 1, 'Veranstaltungswort': 2, 'Name': 3}
+
+# Was automatisch ins Register darf; alles andere nur mit Markierung %%termin%% im Band.
+KATEGORIEN = {
+    'maerkte': ('Markt', re.compile(r'(?i)(?:markt|märkte|basar|flohmarkt|kirmes|kerwe|jahrmarkt|messe)\b')),
+    'feste': ('Fest', re.compile(r'(?i)(?:fest|feste|feier|festival|ball|umzug|prozession|feuerwerk|sonnenfeuer|martinsfeuer|'
+                                 r'kirchweih|jubiläum|parade|brauch)\b')),
+    'sport': ('Sport', re.compile(r'(?i)(?:spiel|heimspiel|spieltag|derby|turnier|rennen|lauf|regatta|wettkampf|wettbewerb|'
+                                  r'cup|pokalspiel|meisterschaftsspiel|finale|rallye|biathlon|abfahrt|springen)\b')),
+    'konzerte': ('Konzert', re.compile(r'(?i)(?:konzert|konzerte|aufführung|krippenspiel|theater|lesung|singen)\b')),
+    'gottesdienste': ('Gottesdienst', re.compile(r'(?i)(?:gottesdienst|messe|hochamt|andacht|vesper|christmette|wallfahrt|segnung)\b')),
+    'fuehrungen': ('Führung', re.compile(r'(?i)(?:führung|führungen|ausstellung)\b')),
+    'versammlungen': ('Versammlung', re.compile(r'(?i)(?:versammlung|sitzung|treffen|stammtisch|sprechstunde)\b')),
+    'uebungen': ('Übung', re.compile(r'(?i)(?:übung|übungen|übungsabend|dienstabend|training|probe|proben)\b')),
+}
+STANDARD_KAT = ('maerkte', 'feste', 'sport')
+MARKE = re.compile(r'%%\s*termin\b\s*(?::\s*([^%|]*?)\s*(?:\|\s*([^%]*?)\s*)?)?%%', re.I)
+
+
+def kategorie(name, kategorien):
+    for k in kategorien:
+        if k in KATEGORIEN and KATEGORIEN[k][1].search(name):
+            return KATEGORIEN[k][0]
+    return None
+
+
+def kategorien_aus(register):
+    m = re.search(r'%%\s*terminsammler\s*:\s*([^%]+)%%', register, re.I)
+    if not m:
+        return STANDARD_KAT
+    ks = [x.strip().lower().replace('ä', 'ae').replace('ü', 'ue').replace('ö', 'oe') for x in m.group(1).split(',')]
+    return tuple(k for k in ks if k in KATEGORIEN) or STANDARD_KAT
 
 
 def norm(s):
@@ -319,7 +377,7 @@ def eintragen(register, band, frisch):
     return register.rstrip('\n') + '\n\n---\n\n' + ABSCHNITT + '\n\n' + KOPF + '\n' + block
 
 
-def sammle_band(vault, welt, band, schreiben, ausgabe, streng=False):
+def sammle_band(vault, welt, band, schreiben, ausgabe, streng=False, nur_markiert=False, alle_kat=False):
     wp = os.path.join(vault, welt)
     pfad = os.path.join(wp, 'Bände', band + '.md')
     rp = os.path.join(wp, 'Bände', 'Terminregister.md')
@@ -330,9 +388,12 @@ def sammle_band(vault, welt, band, schreiben, ausgabe, streng=False):
     register = lesen(rp) if os.path.exists(rp) else ''
     bd = os.path.join(wp, 'Bände')
     ln = laeden(lesen(os.path.join(bd, f)) for f in os.listdir(bd) if f.endswith('.md'))
-    kand = kandidaten(lesen(pfad), band, bandkurz(band, kuerzel(register)), streng, ln)
+    kat = None if alle_kat else kategorien_aus(register)
+    kand = kandidaten(lesen(pfad), band, bandkurz(band, kuerzel(register)), streng, ln, kat, nur_markiert)
     frisch, schon = neue(kand, register)
-    print(f"\n== {band}: {len(kand)} Kandidaten, {len(schon)} schon im Register, {len(frisch)} neu")
+    if nur_markiert and not kand:
+        return []
+    print(f"\n== {band}{' (nur Markiertes)' if nur_markiert else ''}: {len(kand)} Kandidaten, {len(schon)} schon im Register, {len(frisch)} neu")
     for k in frisch:
         print(f"  + [{k['erkannt']}] {k['termin']} | {k['rahmen']} | {k['fundstelle']}")
     for k in schon[:12]:
@@ -359,15 +420,16 @@ def abgeschlossen(vault, vorher, nachher):
             continue
         welt, band = m.groups()
         jetzt = git(vault, 'show', f'{nachher}:{pfad}').stdout
-        if entwurf_titel(jetzt):
-            continue
-        if st.startswith('A'):
-            out.append((welt, band, 'neu ohne Entwurf'))
-            continue
         alt_pfad = teile[1] if st.startswith('R') else pfad
         alt = git(vault, 'show', f'{vorher}:{alt_pfad}')
-        if alt.returncode == 0 and entwurf_titel(alt.stdout):
-            out.append((welt, band, 'Entwurf → Kanon'))
+        if not entwurf_titel(jetzt):
+            if st.startswith('A'):
+                out.append((welt, band, 'neu ohne Entwurf')); continue
+            if alt.returncode == 0 and entwurf_titel(alt.stdout):
+                out.append((welt, band, 'Entwurf → Kanon')); continue
+        neu_marken = len(MARKE.findall(jetzt)) > (len(MARKE.findall(alt.stdout)) if alt.returncode == 0 else 0)
+        if neu_marken:
+            out.append((welt, band, 'markiert'))
     return out
 
 
@@ -381,25 +443,27 @@ def main():
     a = sub.add_parser('alle'); a.add_argument('vault'); a.add_argument('welt'); a.add_argument('--bericht'); a.add_argument('--json')
     for x in sub.choices.values():
         x.add_argument('--streng', action='store_true', help='nur Stellen mit Zeitangabe')
+        x.add_argument('--alle-kategorien', action='store_true', help='auch, was sonst nur mit Markierung kommt')
     args = ap.parse_args()
     ausgabe = []
     if args.cmd == 'sammeln':
         for b in args.band:
-            sammle_band(args.vault, args.welt, b[:-3] if b.endswith('.md') else b, args.schreiben, ausgabe, args.streng)
+            sammle_band(args.vault, args.welt, b[:-3] if b.endswith('.md') else b, args.schreiben, ausgabe, args.streng, alle_kat=args.alle_kategorien)
     elif args.cmd == 'abschluss':
         if set(args.vorher) == {'0'}:
             print('Erster Push – kein Vergleich möglich.'); return
         fertig = abgeschlossen(args.vault, args.vorher, args.nachher)
         if not fertig:
-            print('Kein Band abgeschlossen.'); return
+            print('Kein Band abgeschlossen, keine neue Markierung.'); return
         for welt, band, grund in fertig:
-            print(f'Abgeschlossen: {welt} / {band} ({grund})')
-            sammle_band(args.vault, os.path.join('10 Welten', welt), band, args.schreiben, ausgabe, args.streng)
+            print(f'{"Neue Markierung" if grund == "markiert" else "Abgeschlossen"}: {welt} / {band} ({grund})')
+            sammle_band(args.vault, os.path.join('10 Welten', welt), band, args.schreiben, ausgabe, args.streng,
+                        nur_markiert=(grund == 'markiert'))
     elif args.cmd == 'alle':
         wp = os.path.join(args.vault, args.welt, 'Bände')
         for f in sorted(os.listdir(wp)):
             if f.endswith('.md'):
-                sammle_band(args.vault, args.welt, f[:-3], False, ausgabe, args.streng)
+                sammle_band(args.vault, args.welt, f[:-3], False, ausgabe, args.streng, alle_kat=args.alle_kategorien)
         if args.bericht:
             z = ['---', 'typ: bericht', 'dokumentart: arbeit', 'tags: [bericht, terminsammler]', '---',
                  f'# Terminkandidaten {os.path.basename(args.welt)} {dt.date.today().isoformat()}', '',
