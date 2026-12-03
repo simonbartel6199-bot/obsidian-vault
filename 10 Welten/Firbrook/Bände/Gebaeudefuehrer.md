@@ -1367,8 +1367,8 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 *Lageplan: Stadtplan, Ausschnitt Bahnhofsplatz · 3D-Modell: Artefakt „Grand Hôtel de la Gare“*
 
 **Geschichte**
-- **1899–1902 · Das Hotel am neuen Bahnhof:** Gleichzeitig mit dem Kopfbahnhof entsteht an der Nordseite des Bahnhofsplatzes ein Grandhotel für die Kurgäste, die nun mit dem Zug kommen. Bauherr und Architekt *(offen)*.
-- **Heute:** ganzjährig geöffnet, rund **120** Zimmer und rund **90** Beschäftigte; im Advent und an den Fahrtagen des Dampfzugs ausgebucht. Das Café im Erdgeschoss ist der Treffpunkt am Bahnhof. Betreiber *(offen)*.
+- **1899–1902 · Das Hotel am neuen Bahnhof:** Gleichzeitig mit dem Kopfbahnhof entsteht an der Nordseite des Bahnhofsplatzes ein Grandhotel für die Kurgäste, die nun mit dem Zug kommen. Bauherr ist der Hotelier Théophile Guillot, Architektin Ségolène Lombardi.
+- **Heute:** ganzjährig geöffnet, rund **120** Zimmer und rund **90** Beschäftigte; im Advent und an den Fahrtagen des Dampfzugs ausgebucht. Das Café im Erdgeschoss ist der Treffpunkt am Bahnhof. Hotel und Café führt die Familie Guillot in vierter Generation.
 
 **Lage und Grundriss.** Das Hotel füllt die Ecke zwischen Bahnhofsplatz und De-la-Haye-Straße. Ein **U** von **60 × 40 m**: der Hauptflügel liegt mit **60 m** an der Nordkante des Platzes, der Ostflügel mit **40 m** an der De-la-Haye-Straße, der Westflügel mit **40 m** an der Grenze zum Nachbarblock. Die Flügel sind **13 m** tief; dazwischen ein Lichthof von **34 × 27 m**, nach Norden zum Wirtschaftshof offen. An der Platzecke im Südosten steht der Eckturm.
 
@@ -2995,7 +2995,7 @@ Zusammen stehen in Zwinger, Hof und Vorburg **ca. 60** Bäume.
 *Lageplan: Stadtplan, Ausschnitt Trainingszentrum*
 
 **Geschichte**
-- **2000er · Ein Haus für die Mannschaft:** Mit dem Nachrücken in die National Football League braucht der Verein Plätze, auf denen er unter der Woche trainieren kann, ohne den Rasen des Stadions zu schonen, und ein Zuhause für den Nachwuchs. Die Mitglieder beschließen den Bau auf ihrer Jahresversammlung und bezahlen ihn mit neuen Anteilen. Die Bauten sollen aussehen wie das Atrium des Stadions, damit man sieht, wohin sie gehören. Architekt *(offen)*.
+- **2000er · Ein Haus für die Mannschaft:** Mit dem Nachrücken in die National Football League braucht der Verein Plätze, auf denen er unter der Woche trainieren kann, ohne den Rasen des Stadions zu schonen, und ein Zuhause für den Nachwuchs. Die Mitglieder beschließen den Bau auf ihrer Jahresversammlung und bezahlen ihn mit neuen Anteilen. Die Bauten sollen aussehen wie das Atrium des Stadions, damit man sieht, wohin sie gehören. Architektin ist Una Wallace (61).
 - **Heute:** Trainingsort der Profimannschaft und der Nachwuchsmannschaften, Sitz des Nachwuchszentrums mit Internat für rund **20** Talente aus dem Tal und von außerhalb. Die Geschäftsstelle bleibt im Atrium des Stadions.
 
 **Lage und Grundriss.** Das Gelände liegt auf der freien Wiese zwischen dem Stadtrand und dem Wald, rund **300 m** nordwestlich der Arena. Es misst **ca. 320 × 220 m** (**ca. 7 ha**) und ist von einer niedrigen Mauer aus rotem Sandstein mit einem Gitter aus Stahl umgeben. Der Feldweg aus dem Westen, der früher quer über die Wiese lief, führt seitdem außen an der West- und Südseite um das Gelände herum und dient als Fußweg zu den Plätzen. Die Zufahrt für Busse und Autos kommt als **Eisenbahnerweg** von der Nordachse, wo diese nach Osten zur Arena abbiegt.
