@@ -256,6 +256,25 @@ Der Sitz des Investors im Aufsichtsrat wird mit dem Familienunternehmen besetzt 
 | 14 | **Rory MacKinnon** | 20 | Flügel, 4. Reihe | aus dem Tal (Glenhaven) | jüngster Spieler, gelernter Center, wird für mehr gehandelt |
 | 26 | **Finlay MacAulay** | 22 | Center, 4. Reihe | aus dem Tal | ruhig, defensiv, Ersatz für jede Position im Sturm |
 
+## Kapitel 9 · Nachwuchs und Draft *(Entwurf)*
+
+**Draft nach Vorbild der NHL** (Regeln im Ligenband, Kapitel 3):
+- jedes Jahr im Juni, **7 Runden**; gezogen werden Spieler, die bis zum 15. September **18** Jahre alt sind und noch keinen Profivertrag haben;
+- die Reihenfolge folgt der umgekehrten Tabelle; für die Mannschaften ohne Playoffs gibt es eine **Lotterie** mit zwei Ziehungen für die Plätze 1 und 2; ein Gewinner rückt höchstens **10** Plätze vor, und kein Verein gewinnt die Lotterie öfter als zweimal in fünf Jahren;
+- ein gezogener Spieler bekommt einen **Einstiegsvertrag** über drei Jahre.
+
+Die Ospreys ziehen fast immer weit hinten, weil sie in der Hauptrunde oben stehen; gute junge Spieler kommen deshalb vor allem aus der eigenen Akademie.
+
+**Candlewick HC Akademie**
+
+| | |
+|---|---|
+| **Ort** | Trainingshalle Eishockey unter der Einlasszone der Arena (Kapitel 4) |
+| **Mannschaften** | U11, U13, U15, U17, U20; dazu Laufschule für Kinder ab 4 Jahren |
+| **Schule** | Partnerschaft mit den Agatha-MacCorquodale-Schulen: Training morgens vor dem Unterricht |
+| **Aus der Akademie im Profikader** | Callum MacPhee, Iain Gillies, Dylan Chiasson, Gavin Pothier, Ethan LeBlanc, Rory MacKinnon, Finlay MacAulay |
+| **Regel des Vereins** | Ein Spieler aus der Akademie darf vor seinem ersten Draft nicht an einen anderen Verein abgegeben werden *(Vorschlag)* |
+
 ## Anhang · Grafikquellen
 
 Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angegebenen Namen gespeichert, ergibt er die Grafik 1:1. Schriften: DejaVu Sans, Teko und Graduate (Google Fonts, im Quelltext eingebunden).

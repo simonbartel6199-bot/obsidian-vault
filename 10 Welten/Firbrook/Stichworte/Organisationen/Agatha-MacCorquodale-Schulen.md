@@ -99,6 +99,8 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
   - [[Themenband_Nahverkehr#Linie 2 an einem Sommermorgen]]
+- [[Vereinsbuch_Eishockey]]
+  - [[Vereinsbuch_Eishockey#Kapitel 9 · Nachwuchs und Draft]]
 - [[Vereinsbuch_Fussball]]
   - [[Vereinsbuch_Fussball#Trainerstab]]
   - [[Vereinsbuch_Fussball#Kader der Saison]]

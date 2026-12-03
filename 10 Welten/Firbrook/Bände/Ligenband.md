@@ -104,3 +104,5 @@ Kein Draft. Nach dem Vorbild der Richtlinie zur Ausbildungskostenentschädigung 
 ## Kapitel 3 · Eishockey-Liga *(offen)*
 
 Name, Vereine und eigene Draftregeln werden besprochen, wenn wir beim Eishockey sind.
+
+**Vorbild:** Die Liga orientiert sich in allem an der NHL (Simon, 03.12.2026): Hauptrunde und Playoffs, Draft mit Lotterie, Einstiegsverträge *(Ausarbeitung offen)*.
