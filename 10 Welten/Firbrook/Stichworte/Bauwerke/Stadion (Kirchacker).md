@@ -48,6 +48,8 @@ Baujahre 1920er, Ausbau 2000er · Bau in Form eines Rechtecks mit gerundeten Eck
 - [[Terminregister]]
   - [[Terminregister#An Spieltagen und Veranstaltungstagen]]
   - [[Terminregister#Advent und Weihnachten]]
+- [[Vereinsbuch_Eishockey]]
+  - [[Vereinsbuch_Eishockey#Kapitel 4 · Arena und Trainingshalle]]
 - [[Vereinsbuch_Fussball]]
   - [[Vereinsbuch_Fussball#Kapitel 1 · Steckbrief]]
   - [[Vereinsbuch_Fussball#Stadion]]

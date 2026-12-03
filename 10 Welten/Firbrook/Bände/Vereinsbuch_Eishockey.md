@@ -141,14 +141,14 @@ Getragen in der Adventszeit, zur Erinnerung an die Mettenschicht 1897 (Kapitel 2
 - **Streifen:** an den Ellbogen Altgold, Schwarz, Altgold; an den Bündchen ein Band in Altgold.
 - **Rückseite:** Name und Nummer in Altgold in Teko, die Nummer auch auf beiden Ärmeln.
 
-## Kapitel 4 · Arena und Trainingshalle *(Entwurf)*
+## Kapitel 4 · Arena und Trainingshalle
 
 | Ort | Wo | Für den Verein |
 |---|---|---|
-| **Arena** (ST-35) | MacIlwraithstraße 1, Unterstadt | Spielstätte der Ospreys, gemeinsam mit dem Firbrook HK; klares Eis **60 × 30 m**, ca. **3 cm** dick, auf dem Glasboden, Linien und Sponsoren leuchten aus dem Glas darunter; ca. **7.500** Sitzplätze und ca. **60** Logen. Der Fanshop des Vereins liegt an der Plattform West. In den Vitrinen hinter der Holzwand des Umlaufs stehen die elf Grubenlampen der Mettenschicht von 1897 *(Vorschlag)*; an Spieltagen leuchtet die LED-Fassade in Violett und Gelb *(Vorschlag)*. Die Fankurve liegt im Westen vor der Glasfront zum Vorplatz; sie gehört an ihren Spieltagen beiden Vereinen. Die Geschäftsstelle sitzt in den Büros im Obergeschoss an der Südseite |
+| **Arena** (ST-35) | MacIlwraithstraße 1, Unterstadt | Spielstätte der Ospreys, gemeinsam mit dem Firbrook HK; klares Eis **60 × 30 m**, ca. **3 cm** dick, auf dem Glasboden, Linien und Sponsoren leuchten aus dem Glas darunter; ca. **7.500** Sitzplätze und ca. **60** Logen. Der Fanshop des Vereins liegt an der Plattform West. In den Vitrinen hinter der Holzwand des Umlaufs stehen die elf Grubenlampen der Mettenschicht von 1897; an Spieltagen leuchtet die LED-Fassade in Violett und Gelb. Die Fankurve liegt im Westen vor der Glasfront zum Vorplatz; sie gehört an ihren Spieltagen beiden Vereinen. Die Geschäftsstelle sitzt in den Büros im Obergeschoss an der Südseite |
 | **Trainingshalle Eishockey** | unter der Einlasszone im Südwesten | ca. **66 × 36 m**, Eisfläche **60 × 30 m** mit Banden, lichte Höhe ca. **8 m**, Oberlichter in den Rasenflächen der Einlasszone; Kälte und Eismaschinen aus der Arena; Training der Profis und des Nachwuchses |
-| **Kurparkteich** | Kurpark (ST-58), Klosterbrunn | Spielstätte von 1913 bis in die 1960er-Jahre; in kalten Wintern spielt der Verein dort einmal im Jahr ein Freiluftspiel unter Laternen *(Vorschlag)* |
-| **Vereinsheim** | *(offen)* | *(Vorschlag: ein Pub der Bergleute in der Unterstadt, kein eigener Eintrag im Gebäudeführer)* |
+| **Stadion** (ST-41) | Kirchacker | einmal im Jahr das Freiluftspiel der Ospreys auf einer Eisbühne über dem Rasen *(Termin offen)* |
+| **Kurparkteich** | Kurpark (ST-58), Klosterbrunn | Spielstätte von 1913 bis in die 1960er-Jahre |
 
 ## Anhang · Grafikquellen
 
