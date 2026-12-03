@@ -157,13 +157,13 @@ In allen drei Dörfern liegt der Median über dem der Stadt, aus verschiedenen G
 
 ## 3 · Wovon man lebt *(offen, bis die Bände mit eigenen Beschäftigtenzahlen stehen)*
 
-## 4 · Herkunft und Zugehörigkeit *(Entwurf)*
+## 4 · Herkunft und Zugehörigkeit
 
 Die Stadt ist nicht nach Geld geteilt, sondern nach Herkunft, Alter der Familie und Stadtteil (Stadtbuch 3e). Fast jede alte Familie hat mehrere der folgenden Gruppen im Stammbaum, und man weiß es voneinander.
 
 ### Woher die Menschen stammen
 
-| Herkunft | Wann gekommen | Wo heute | Anteil *(Vorschlag)* |
+| Herkunft | Wann gekommen | Wo heute | Anteil |
 |---|---|---|---|
 | alte Familien des Tals (Kelten, Säumer, Nordmänner, Normannen, Zünfte) | seit der Gründung bis ins späte Mittelalter | in allen Teilen, am dichtesten in Unterstadt, Altstadt, Fischerwiek und auf den Höfen | rund 45 % |
 | Familien aus der Zeit der Bahn | 1868 bis 1912 | Gartenfeld, Kirchacker, Bunte Reihe | rund 20 % |
@@ -180,7 +180,7 @@ Die Stadt ist nicht nach Geld geteilt, sondern nach Herkunft, Alter der Familie 
 
 ### Konfessionen
 
-| Bekenntnis | Kirchen | Anteil *(Vorschlag)* |
+| Bekenntnis | Kirchen | Anteil |
 |---|---|---|
 | katholisch | Kathedrale (Sitz des Bistums), Kloster, Pfarrkirche in der Unterstadt | rund 55 % |
 | evangelisch | Kirche der Gärtner in Gartenfeld, Pfarrkirche in Kirchacker | rund 20 % |
