@@ -284,7 +284,7 @@ Die Ospreys ziehen fast immer weit hinten, weil sie in der Hauptrunde oben stehe
 | **Gruß** | „Glück auf!“ – der alte Gruß der Bergleute, auf den Rängen und in der Kabine |
 | **Einlauf** | Die Halle wird dunkel, nur der Schrei eines Fischadlers hallt durch den Raum. Auf dem Videowürfel und dem LED-Gewebe der Längsseiten zieht ein Fischadler seine Kreise über den Rängen; dann startet der echte Fischadler des Vereins von der Hand seines Falkners auf der Plattform West, fliegt im Scheinwerferlicht über die Westkurve und das Eis und landet am Mittelkreis auf dem Handschuh des zweiten Falkners. Wo er landet, leuchtet der Glasboden unter dem Eis in Violett und Gold auf, und die Mannschaft fährt aufs Eis |
 | **Maskottchen** | **Davy**, ein Fischadler im Kostüm, benannt nach der Davy-Lampe der Bergleute; trägt das Heimtrikot mit der Nummer 97 (für 1897), tanzt in den Pausen, fährt auf Schlittschuhen über das Eis |
-| **Lebender Fischadler** | ein Fischadlerweibchen aus einer Greifvogelstation, betreut von einem Falkner; fliegt nur beim Einlauf und nur, wenn sie ruhig ist; Name *(offen)* |
+| **Lebender Fischadler** | **Lady Kiera**, ein Fischadlerweibchen aus einer Greifvogelstation, betreut von einem Falkner; fliegt nur beim Einlauf und nur, wenn sie ruhig ist |
 | **Tor** | Statt einer Torhupe heult eine alte Grubensirene aus Candlewick |
 | **Stille** | Beim ersten Heimspiel nach dem dritten Advent, dem Tag des Unglücks, bleibt die Westkurve in der ersten Minute still, für die Toten der Mettenschicht |
 | **Rivale** | *(offen; mit dem Ligenband)* |
