@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, person, entwurf]
 41 Jahre · Cheftrainerin, seit Beginn dieser Saison
 
 ## Stichworte
-- Kanada, spielte in der höchsten nordamerikanischen Liga, später Co-Trainerin in Nordamerika
+- Kanada, spielte in der höchsten nordamerikanischen Profiliga der Frauen, später Co-Trainerin in Nordamerika
 - klar, fordernd, spricht Fehler sofort und offen an; holt die Mannschaft aus der Komfortzone und verlangt in den engen Spielen Mut statt Sicherheit
 
 ## Verbunden mit
