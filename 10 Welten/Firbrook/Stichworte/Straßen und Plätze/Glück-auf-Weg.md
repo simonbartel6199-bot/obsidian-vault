@@ -24,3 +24,6 @@ Bergwerksweg zur Halde, 4 m
 ## Fundstellen
 - [[Ortsband_Candlewick]]
   - [[Ortsband_Candlewick#3 · Struktur]]
+  - [[Ortsband_Candlewick#Adressen]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#BS-02 · Altes Bergwerk · C]]

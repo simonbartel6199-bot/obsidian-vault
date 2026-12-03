@@ -410,6 +410,7 @@ Der **Rettungsdienst** kommt aus Klosterbrunn, der **Katastrophenschutz** mit de
 | Kita | Atepomarosstraße 44 |
 | Umspannwerk | Senovirastraße 44 |
 | Heizkraftwerk (ST-45) | Isabeaustraße 31 |
+| Rennstrecke (ST-44) | Isabeaustraße 33 |
 | Straßenbahn-Betriebshof | Am Betriebshof 5 |
 | Busdepot | Am Betriebshof 3 |
 | Stadtwerke mit Betriebshof | Am Betriebshof 4 |

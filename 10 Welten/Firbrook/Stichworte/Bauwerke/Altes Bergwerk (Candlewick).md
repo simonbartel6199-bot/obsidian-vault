@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1878–1882 · Bergwerksbauten um 1880, Holz auf Bruchstein; stillgelegt, heute Schaubergwerk · Candlewick, östlich über der Passstraße, ca. 1.700 m
+Baujahre 1878–1882 · Bergwerksbauten um 1880, Holz auf Bruchstein; stillgelegt, heute Schaubergwerk · Candlewick, östlich über der Passstraße, ca. 1.700 m · Glück-auf-Weg 1
 
 ## Stichworte
 - 1878 · Die Ader: Cathal MacEachern findet das Silber und setzt über das Mundloch den Bogen mit „Glück auf“.
@@ -31,12 +31,13 @@ Baujahre 1878–1882 · Bergwerksbauten um 1880, Holz auf Bruchstein; stillgeleg
 - Zierrat: Schlägel und Eisen über Zechenhaus und Mundloch, Grubenlampen an den Stützen, ausgestellte Loren und ein Erzwagen am Hof; im Advent ein beleuchteter Schwibbogen über dem Mundloch und Lichter am Förderturm.
 
 ## Verbunden mit
-- [[Candlewick]] · [[Cathal MacEachern]] · [[Murray MacCrimmon]] · [[Ruth MacEachern]] · [[Mettenschicht]]
+- [[Candlewick]] · [[Cathal MacEachern]] · [[Murray MacCrimmon]] · [[Ruth MacEachern]] · [[Glück-auf-Weg]] · [[Mettenschicht]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#BS-02 · Altes Bergwerk · C]]
 - [[Ortsband_Candlewick]]
   - [[Ortsband_Candlewick#Was das Dorf selbst hat]]
+  - [[Ortsband_Candlewick#Adressen]]
 - [[Terminregister]]
   - [[Terminregister#Ganzjährig, Rhythmus offen]]

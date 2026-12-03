@@ -2226,7 +2226,7 @@ Adresse: Islastraße 1.
 
 ### ST-58 · Kurpark · **B**
 
-*Baujahre 1834 (Badegarten), 1894–1898 (Park) · Kurpark der Belle Époque, vorne regelmäßig, hinten frei wie eine Landschaft · Klosterbrunn, vor dem Westrand der Stadt, ca. x 9.700–9.875 · y 9.480–9.740 · Adresse (offen)*
+*Baujahre 1834 (Badegarten), 1894–1898 (Park) · Kurpark der Belle Époque, vorne regelmäßig, hinten frei wie eine Landschaft · Klosterbrunn, vor dem Westrand der Stadt, ca. x 9.700–9.875 · y 9.480–9.740 · Fionnánring 68*
 
 *Lageplan: `Lageplan_Kurpark.svg`, Erzeugungsskript im Anhang „Grafikquellen“ · 3D-Modell: Artefakt „Kuranlage im Kurpark“*
 
@@ -3574,7 +3574,7 @@ Fahrzeuge, Rufnamen und Abrollbehälter stehen im Fuhrparkdokument und im Organi
 
 **Adresse:** Isabeaustraße 58
 
-*Erbaut und eröffnet in den 1930er-Jahren, Jahr (offen); Startbrücke mit LED-Anzeige, SAFER-Barrieren, Lichtpaneele, Camping und Hubschrauberlandeplatz später ergänzt (offen) · Art déco der 1920er und 1930er Jahre, in den Bauten der 1930er mit Formen der Stromlinie; Putz in Cremeweiß und Elfenbein über Travertin und schwarzem Granit, Akzente in Dunkelgrün, Rennrot, Schwarz, Messing, Gold und Chrom · außerhalb der Ortslage, im Südosten am Ende der Isabeaustraße, zwischen der Passstraße Süd und den Wiesen des Vorlands · Adresse (offen)*
+*Erbaut und eröffnet in den 1930er-Jahren, Jahr (offen); Startbrücke mit LED-Anzeige, SAFER-Barrieren, Lichtpaneele, Camping und Hubschrauberlandeplatz später ergänzt (offen) · Art déco der 1920er und 1930er Jahre, in den Bauten der 1930er mit Formen der Stromlinie; Putz in Cremeweiß und Elfenbein über Travertin und schwarzem Granit, Akzente in Dunkelgrün, Rennrot, Schwarz, Messing, Gold und Chrom · außerhalb der Ortslage, im Südosten am Ende der Isabeaustraße, zwischen der Passstraße Süd und den Wiesen des Vorlands · Isabeaustraße 33*
 
 **Geschichte**
 - Der Bau in Etappen steht im Bauwerksbuch (`Bauwerksbuch_Rennstrecke.md`).
@@ -4428,7 +4428,7 @@ An der Main Street ist etwa die Hälfte Holzhäuser, meist die schmaleren; die b
 
 ### BS-02 · Altes Bergwerk · **C**
 
-*Baujahre 1878–1882 · Bergwerksbauten um 1880, Holz auf Bruchstein; stillgelegt, heute Schaubergwerk · Candlewick, östlich über der Passstraße, ca. 1.700 m · Adresse (offen)*
+*Baujahre 1878–1882 · Bergwerksbauten um 1880, Holz auf Bruchstein; stillgelegt, heute Schaubergwerk · Candlewick, östlich über der Passstraße, ca. 1.700 m · Glück-auf-Weg 1*
 
 **Geschichte**
 - **1878 · Die Ader:** Cathal MacEachern findet das Silber und setzt über das Mundloch den Bogen mit „Glück auf“.

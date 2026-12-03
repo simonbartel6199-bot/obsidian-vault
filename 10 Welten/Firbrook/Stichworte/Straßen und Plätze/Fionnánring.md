@@ -34,5 +34,6 @@ die Randstraße rings um Klosterbrunn am Stadtrand, mit der Zufahrt zur Luftrett
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Kurviertel]]
 - [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-58 · Kurpark · B]]
   - [[Gebaeudefuehrer#ST-59 · Kuranlage · A]]
   - [[Gebaeudefuehrer#ST-60 · Kurhotel · A]]

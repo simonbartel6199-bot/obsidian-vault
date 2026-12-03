@@ -167,6 +167,7 @@ Hausnummern wechselseitig, links ungerade, rechts gerade, vom Dorfplatz aus aufs
 | Bauwerk oder Betrieb | Adresse |
 |---|---|
 | Feuerwehrhaus (BS-05) | Fenwick Square 1 |
+| Altes Bergwerk mit Zechenhaus und Museum (BS-02) | Glück-auf-Weg 1 |
 | Hotel mit Saloon-Bar (BS-04) | Fenwick Square 3 |
 | General Store mit Post, Café und Rathaus | Fenwick Square 5 |
 | Holzkirche (BS-03) | Cathal Street 5 |
