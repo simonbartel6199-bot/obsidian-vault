@@ -74,6 +74,7 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
   - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#Einwohner nach Teilgebieten]]
+  - [[Gesellschaftsstruktur#Was junge Familien hält]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#Sonderfälle]]
 - [[Organisationsband_Rettungsdienst]]

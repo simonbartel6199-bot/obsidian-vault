@@ -219,7 +219,7 @@ Nach dem Jahr ohne Sommer wanderten 1817 bis 1819 viele Familien aus Kessel und 
 Fachkräfte von außerhalb des Tals, vor allem in Krankenhaus, Verwaltung, Schulen, Hochschule, Rettungsdienst und bei den Profivereinen, dazu jedes Jahr Saisonkräfte in Hotels, Gasthäusern und an der Seilbahn, von denen einige bleiben. Sie wohnen zuerst in Gartenfeld oder, mit Familie, in Klosterbrunn (Kapitel 2). Wer zuzieht, gilt die ersten Jahre als neu und nach dem ersten Winter als von hier; wer einen Lawinenwinter mitgemacht hat, für immer.
 
 
-## 5 · Wohnen und Mieten *(Entwurf)*
+## 5 · Wohnen und Mieten
 
 Wohnraum ist knapp, aber nicht aussichtslos: Häuser bleiben in den Familien, und frei wird vor allem in Gartenfeld etwas. Preise als Spannen, Stand 2026, in Euro.
 
@@ -268,4 +268,35 @@ Ein Zimmer für Studierende oder Saisonkräfte kostet rund **350 bis 500 €** i
 In die Dörfer, vor allem nach Glenhaven an der Linie 2; in ein Zimmer im Wohnheim am Kloster oder über den Läden der Ó-Ceallaigh-Straße; oder vorerst in die Dachwohnung am Bahnhof, bis ein Haus in der Familie frei wird.
 
 
-## 6 · Generationen *(offen)*
+## 6 · Generationen *(Entwurf)*
+
+### Nach der Schule
+
+Rund die Hälfte eines Jahrgangs bleibt nach der Schule im Tal: in einer Ausbildung bei Krankenhaus, Stadt, Verkehrsbetrieben, Handwerk, Hotels und Höfen oder im Studium an der Isla-Hochschule. Die andere Hälfte geht zum Studium oder zur Ausbildung hinaus, mit dem RE in die nächste große Stadt oder weiter *(Anteile Vorschlag)*.
+
+### Wer zurückkommt
+
+Rund zwei Drittel derer, die gehen, kommen wieder, die meisten zwischen 28 und 40, oft mit Partner und Kindern *(Anteil Vorschlag)*. Die Rückkehrer sind die größte Gruppe der Neuen in der Stadt (Stadtbuch 3e). Sie ziehen zuerst nach Gartenfeld oder ins Haus der Großeltern, in der Unterstadt in die ausgebaute Scheune hinter dem Elternhaus. Wer zurückkommt, bringt oft einen Beruf mit, den das Tal braucht: Ärztin, Lehrer, Ingenieurin, Handwerksmeister.
+
+### Was junge Familien hält
+
+- **Kurze Wege:** Grundschulen, Kitas und die MacCorquodale-Schulen in den Vierteln, im Winter zu Fuß erreichbar.
+- **Arbeit im Tal:** Krankenhaus, Verwaltung, Schulen, Hochschule, Bahn und Tourismus bieten sichere Stellen, und mit dem RE ist auch eine Stelle außerhalb erreichbar.
+- **Familie in der Nähe:** Großeltern im selben Viertel, oft im selben Haus.
+- **Die Stadt selbst:** Vereine, Advent und Feste, Berge vor der Tür.
+
+### Was sie vertreibt
+
+- **Ein Haus zu finden** dauert in den meisten Vierteln Jahre (Kapitel 5); wer keines erbt, wartet oder zieht in die Dörfer.
+- **Manche Berufe** gibt es im Tal nicht; wer in die Forschung oder in eine große Firma will, pendelt oder geht.
+
+### Wie die Alten leben
+
+Die meisten Älteren wohnen in ihrem eigenen Haus, mitten im Viertel; in Unterstadt, Kirchacker und auf den Höfen oft mit Kindern und Enkeln unter einem Dach. Manche ziehen im Alter aus den Stadtteilen in die Altstadt, weil dort alles zu Fuß erreichbar ist. Wer Pflege braucht, kommt in die Pflegeheime in Kirchacker und Klosterbrunn, beide mitten im Viertel und nicht am Rand; in Kirchacker sind es rund 80, viele aus dem Viertel selbst.
+
+### Was sich über zwanzig Jahre verändert
+
+- **Die Stadt bleibt jung.** Rückkehrer und Fachkräfte mit Familie gleichen aus, dass die alten Familien älter werden; der Median bleibt um 40.
+- **Die Altstadt altert weiter**, solange dort keine Familien mit kleinen Kindern einziehen; die Läden über den Generationen zu halten, wird ihre Aufgabe.
+- **Gartenfeld wird zum Kern der Familien**, weil dort die meisten Neuen ankommen und die meisten Kinder zur Schule gehen.
+- **Die Dörfer** behalten ihre Jungen, solange Linie 2, RB und Passbus fahren; Candlewick bleibt das Dorf, aus dem man geht und das man im Advent wiederfindet.
