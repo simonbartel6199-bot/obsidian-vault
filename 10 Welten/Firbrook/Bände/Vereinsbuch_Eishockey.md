@@ -192,7 +192,7 @@ Der Verein folgt der **50+1-Regel** nach deutschem Vorbild: Die Profimannschaft 
 
 Der Sitz des Investors im Aufsichtsrat wird mit dem Familienunternehmen besetzt *(offen)*.
 
-## Kapitel 7 · Trainerstab *(Entwurf)*
+## Kapitel 7 · Trainerstab
 
 | Name | Alter | Aufgabe | Herkunft | Charakter |
 |---|---|---|---|---|
