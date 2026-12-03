@@ -3537,7 +3537,7 @@ Fahrzeuge, Rufnamen und Abrollbehälter stehen im Fuhrparkdokument und im Organi
 7. die Ordensritter gehen in der Nacht mit Fackeln über das Feld und tragen die Verwundeten aller drei Heere fort;
 8. Eporedorix wird auf dieser Wiese zum Fürsten ausgerufen.
 
-Über den Reliefs läuft ein Inschriftband aus rotem Sandstein mit vergoldeten Buchstaben: das Jahr der Schlacht, das Jahr der Weihe und der Name des Bauherrn *(Wortlaut offen)*.
+Über den Reliefs läuft ein Inschriftband aus rotem Sandstein mit vergoldeten Buchstaben: „MCCLIII · BLÀR NAM MARBH · HIER SIEGTE EPOREDORIX · MCCCLIII · ERRICHTET VON FÜRST MERFYN“.
 
 **Die offene Halle.** Acht Bündelpfeiler aus je **fünf** Diensten tragen acht Spitzbögen von **ca. 3 m** Weite; der Kämpfer liegt auf **ca. 10 m**, der Scheitel auf **ca. 12,6 m**, darüber das Gesims auf **14,6 m**. Außen stehen an jedem Pfeiler ein Strebepfeiler mit einer Nische auf **ca. 6–8,5 m**, darin eine Figur von **ca. 2,2 m**: abwechselnd Kesselritter in Rüstung und Kriegerheilige: die Kesselritter, die 1253 mit Eporedorix den Hang hinabritten, **Senoviros**, sein Bannerträger, **Togirix**, der als Erster in die Flanke ritt, **Atepomaros**, der älteste und wie Eporedorix ein Kreuzfahrer, und **Iantumaros** aus der Familie der Iantumara, der in der Schlacht fiel; dazwischen der **Erzengel Michael** mit dem Drachen, der **heilige Georg**, der **heilige Martin**, der seinen Mantel teilt, und der **heilige Mauritius** mit der Lanze.
 - **Gewölbe:** ein Sterngewölbe mit Rippen aus rotem Sandstein, die Kappen blau mit goldenen Sternen; im Schlussstein das Wappen des Hauses.
@@ -3562,7 +3562,7 @@ Fahrzeuge, Rufnamen und Abrollbehälter stehen im Fuhrparkdokument und im Organi
 - **Tabernakel:** über jeder Öffnung ein kleiner Wimperg mit Kreuzblume, an den Ecken Fialen bis **ca. 25,5 m**.
 - **Wasserspeier:** neben den Fialen auch an den Ecken des Gesimses, **acht** weitere als Wölfe, Bären, Raben und gehörnte Fratzen.
 
-**Das Gitter.** Ein Ring aus geschmiedetem Eisen, Ø **24 m**, **2,4 m** hoch, schwarz gestrichen; die Stäbe enden in vergoldeten Lilien, dazwischen Medaillons mit den Wappen der Familien, die mit Eporedorix kämpften *(offen)*. **Vier** Tore in den Achsen; tagsüber steht das westliche offen.
+**Das Gitter.** Ein Ring aus geschmiedetem Eisen, Ø **24 m**, **2,4 m** hoch, schwarz gestrichen; die Stäbe enden in vergoldeten Lilien, dazwischen Medaillons mit den Wappen derer, die mit Eporedorix kämpften, im Wechsel rund um den Ring: in Gold ein schwarzer Stierkopf (Haus des Tasgetios), in Grün eine silberne Kuhglocke (Haus des Commios), in Blau ein goldener Brunnen (die Ategnatoi), in Grün zwei gekreuzte silberne Hirtenstäbe (die Hirten des Kessels). **Vier** Tore in den Achsen; tagsüber steht das westliche offen.
 
 **Licht.** Abends wird das Monument von unten angestrahlt, warmweiß wie die Stadt. Im Gewölbe der Halle hängt eine Laterne aus Messing, deren Licht durch die Bögen fällt.
 

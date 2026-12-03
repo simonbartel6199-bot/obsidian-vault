@@ -35,7 +35,7 @@ Baujahr 1353 · hochgotisches Siegesdenkmal, ein offener achteckiger Turm mit Re
 - Wimperge und Fialen: Über jedem Bogen steigt ein Wimperg mit Maßwerk aus Dreipässen bis ca. 20 m, die Kanten mit Krabben besetzt, oben eine vergoldete Kreuzblume.
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Eporedorix]] · [[Fionnán]] · [[Fouque]] · [[Fürst Merfyn]] · [[Herluin]] · [[Iantumara]] · [[Nuala]] · [[Osbern]] · [[Senovira]] · [[Maletstraße]] · [[Totenmatten (Tal)]]
+- [[Kirchacker]] · [[Commios]] · [[Eporedorix]] · [[Fionnán]] · [[Fouque]] · [[Fürst Merfyn]] · [[Herluin]] · [[Iantumara]] · [[Nuala]] · [[Osbern]] · [[Senovira]] · [[Tasgetios]] · [[Maletstraße]] · [[Totenmatten (Tal)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

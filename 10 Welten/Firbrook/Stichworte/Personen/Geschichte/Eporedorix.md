@@ -29,7 +29,7 @@ Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten a
 - … weitere 34 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Fürstin Rhiannon]] · [[Herluin]] · [[Turold]] · [[Tancrède]] · [[Osbern]] · [[Néel]] · [[Fürst Nertomaros]] · [[Fürst Merfyn]] · [[Fürst Idris]] · [[Iantumara]] · [[Fouque]] · [[Fürst Dewi]] · [[Céleste]] · [[Vorland]] · [[Totenmatten (Tal)]]
+- [[Fürstin Rhiannon]] · [[Herluin]] · [[Turold]] · [[Tasgetios]] · [[Tancrède]] · [[Osbern]] · [[Néel]] · [[Fürst Nertomaros]] · [[Fürst Merfyn]] · [[Fürst Idris]] · [[Iantumara]] · [[Fouque]] · [[Fürst Dewi]] · [[Céleste]] · [[Commios]] · [[Vorland]] · [[Totenmatten (Tal)]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#Die Wappen der Burgherren]]
