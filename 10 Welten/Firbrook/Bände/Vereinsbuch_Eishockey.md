@@ -275,7 +275,7 @@ Die Ospreys ziehen fast immer weit hinten, weil sie in der Hauptrunde oben stehe
 | **Aus der Akademie im Profikader** | Callum MacPhee, Iain Gillies, Dylan Chiasson, Gavin Pothier, Ethan LeBlanc, Rory MacKinnon, Finlay MacAulay |
 | **Regel des Vereins** | Ein Spieler aus der Akademie darf vor seinem ersten Draft nicht an einen anderen Verein abgegeben werden |
 
-## Kapitel 10 · Fans und Rivalen *(Entwurf)*
+## Kapitel 10 · Fans und Rivalen
 
 | | |
 |---|---|
@@ -311,7 +311,7 @@ Die Ospreys ziehen fast immer weit hinten, weil sie in der Hauptrunde oben stehe
 | **Rekordtorschütze** | **Réjean Thibodeau** (Stürmer, Kanada; 1983–1999), 512 Tore |
 | **Meiste Shutouts** | **Bjarne Ekholm** (Torhüter, Schweden; 1988–2004), 61 Shutouts |
 
-## Kapitel 12 · Chronik *(Entwurf)*
+## Kapitel 12 · Chronik
 
 ### Zeitleiste
 
@@ -398,7 +398,7 @@ Playoffs der besten acht: Viertelfinale, Halbfinale, Finale.
 | 2025/26 | **1.** | **Halbfinale**, gegen den späteren Meister | Dale Fournier |
 | 2026/27 | *(läuft)* | | Kelsey Marchand |
 
-Frühere Cheftrainer *(Vorschlag)*: Yvon Gaudreau (1979–1990), Glen Rafuse (1990–2003), Anders Wiklund (2003–2011), Ray Keddy (2011–2019).
+Frühere Cheftrainer: Yvon Gaudreau (1979–1990), Glen Rafuse (1990–2003), Anders Wiklund (2003–2011), Ray Keddy (2011–2019).
 
 ## Anhang · Grafikquellen
 
