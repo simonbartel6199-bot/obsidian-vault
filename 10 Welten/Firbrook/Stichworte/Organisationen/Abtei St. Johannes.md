@@ -72,6 +72,8 @@ Benediktinerabtei in Klosterbrunn mit rund 60 Mönchen; Bau und Gelände stehen 
   - [[Terminregister#Monatlich und vierteljährlich]]
   - [[Terminregister#Advent und Weihnachten]]
   - [[Terminregister#Sommer]]
+- [[Vereinsbuch_Eishockey]]
+  - [[Vereinsbuch_Eishockey#Kapitel 5 · Vereinsstruktur]]
 - [[Vereinsbuch_Fussball]]
   - [[Vereinsbuch_Fussball#Der Verein · Firbrook Athletic 1900 e. V.]]
   - [[Vereinsbuch_Fussball#Steckbrief]]

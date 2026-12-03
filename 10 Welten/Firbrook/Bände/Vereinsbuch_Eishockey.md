@@ -150,6 +150,21 @@ Getragen in der Adventszeit, zur Erinnerung an die Mettenschicht 1897 (Kapitel 2
 | **Stadion** (ST-41) | Kirchacker | einmal im Jahr im Februar das Freiluftspiel der Ospreys auf einer Eisbühne über dem Rasen |
 | **Kurparkteich** | Kurpark (ST-58), Klosterbrunn | Spielstätte von 1913 bis in die 1960er-Jahre |
 
+## Kapitel 5 · Vereinsstruktur *(Entwurf)*
+
+Der Verein folgt der **50+1-Regel** nach deutschem Vorbild: Die Profimannschaft spielt in einer ausgegliederten Gesellschaft, aber die Mehrheit der Stimmen bleibt immer beim e. V.; ein Investor darf Geld geben, aber nie das Sagen haben.
+
+| Teil | Form | Aufgabe |
+|---|---|---|
+| **Candlewick HC e. V.** | eingetragener Verein, rund **4.000** Mitglieder | Träger des Vereins und des Nachwuchses; hält die Stimmenmehrheit an der AG; Abteilungen Profis (über die AG), Nachwuchs, Hobby- und Altherrenmannschaften |
+| **Mitgliederversammlung** | einmal im Jahr | wählt das Präsidium und den Ehrenrat, beschließt die Satzung; über Verkauf oder Verringerung der Anteile des e. V. an der AG entscheidet sie allein, mit Dreiviertelmehrheit |
+| **Präsidium** | **3** Personen, ehrenamtlich | führt den e. V., vertritt ihn in der Hauptversammlung der AG, entsendet die Mehrheit des Aufsichtsrats |
+| **Ehrenrat** | **3** Personen | schlichtet im Verein, wacht über Satzung und Tradition (Mettenschicht, Adventstrikot) |
+| **Candlewick Ospreys Eishockey AG** | Aktiengesellschaft | Spielbetrieb der Profis, Lizenz in der Liga, Kader, Arena-Spieltage, Vermarktung |
+| **Anteile der AG** | **50 % + 1 Stimme** e. V. · **35 %** Investor *(offen)* · knapp **15 %** Namensaktien nur für Mitglieder, vinkuliert | Der Investor bringt das Geld für den teuren Kader („auf dem Papier richtig gut“); die Mitgliederaktien dürfen nur an Mitglieder weiterverkauft werden |
+| **Aufsichtsrat der AG** | **6** Personen: **4** vom e. V., **1** vom Investor, **1** von den Mitgliederaktionären | bestellt und überwacht den Vorstand der AG |
+| **Vorstand der AG** | **2** Personen, hauptamtlich (Sport, Finanzen) | führt die AG; Geschäftsstelle in der Arena |
+
 ## Anhang · Grafikquellen
 
 Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angegebenen Namen gespeichert, ergibt er die Grafik 1:1. Schriften: DejaVu Sans, Teko und Graduate (Google Fonts, im Quelltext eingebunden).
