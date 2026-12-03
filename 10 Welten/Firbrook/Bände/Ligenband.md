@@ -79,7 +79,7 @@ Zwei Profiligen übereinander; die einzige Ausnahme vom geschlossenen System.
 
 ### Vereine
 
-| Conference | Stadt | Verein | Herkunft | Farben *(Entwurf)* |
+| Conference | Stadt | Verein | Herkunft | Farben |
 |---|---|---|---|---|
 | Nord | Firbrook | Firbrook HK | skandinavisch | Blau #0038a8, Rot #ce1126, Weiß #ffffff |
 | Nord | Skarvik | IK Skarvik | skandinavisch | Smaragdgrün #0a6b3c, Gold #f2c200 |
