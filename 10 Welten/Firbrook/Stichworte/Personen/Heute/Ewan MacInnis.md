@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 38
+viertel: []
+organisation: []
+quelle: ["Vereinsbuch_Eishockey"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Ewan MacInnis
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+38 Jahre · Co-Trainer Verteidigung
+
+## Stichworte
+- aus Glenhaven, früherer Verteidiger der Ospreys
+- ruhig, kennt jede Schwäche des Vereins aus eigener Erfahrung
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Vereinsbuch_Eishockey#Kapitel 7 · Trainerstab]]

@@ -192,6 +192,20 @@ Der Verein folgt der **50+1-Regel** nach deutschem Vorbild: Die Profimannschaft 
 
 Der Sitz des Investors im Aufsichtsrat wird mit dem Familienunternehmen besetzt *(offen)*.
 
+## Kapitel 7 · Trainerstab *(Entwurf)*
+
+| Name | Alter | Aufgabe | Herkunft | Charakter |
+|---|---|---|---|---|
+| **Jukka Laaksonen** | 54 | Cheftrainer, seit 2023 | Finnland, zweimal Meister in der finnischen Liga | still, perfektionistisch, plant jedes Spiel bis zur letzten Reihe; je enger die Playoffs, desto mehr greift er ein und desto steifer spielt die Mannschaft |
+| **Luc Pelletier** | 41 | Co-Trainer Angriff | Kanada, früherer Center | locker, laut an der Bande, holt die Spieler aus dem Kopf zurück aufs Eis |
+| **Ewan MacInnis** | 38 | Co-Trainer Verteidigung | aus Glenhaven, früherer Verteidiger der Ospreys | ruhig, kennt jede Schwäche des Vereins aus eigener Erfahrung |
+| **Tomáš Novák** | 49 | Torwarttrainer | Tschechien, früherer Torhüter | geduldig, arbeitet am liebsten allein mit seinen Torhütern auf dem leeren Eis |
+| **Saskia Brandt** | 35 | Athletiktrainerin | Deutschland | streng, fröhlich, unerbittlich im Kraftraum |
+| **Owen Pike** | 29 | Videoanalyst | Kanada | nachtaktiv, schneidet jeden Gegner in Szenen, bevor der Bus losfährt |
+| **Dr. Ingrid Aasen** | 44 | Teamärztin | Norwegen | nüchtern, lässt keinen Spieler zu früh zurück aufs Eis, auch nicht in den Playoffs |
+
+**Der Druck:** Laaksonen wurde geholt, um endlich den Titel zu holen; sein Vertrag läuft nach dieser Saison aus *(Vorschlag)*.
+
 ## Anhang · Grafikquellen
 
 Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angegebenen Namen gespeichert, ergibt er die Grafik 1:1. Schriften: DejaVu Sans, Teko und Graduate (Google Fonts, im Quelltext eingebunden).

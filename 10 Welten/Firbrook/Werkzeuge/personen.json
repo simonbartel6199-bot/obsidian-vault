@@ -12510,6 +12510,104 @@
   "art": "tabelle"
  },
  {
+  "name": "Jukka Laaksonen",
+  "alter": 54,
+  "rolle": "Cheftrainer, seit 2023",
+  "text": "Finnland, zweimal Meister in der finnischen Liga · still, perfektionistisch, plant jedes Spiel bis zur letzten Reihe; je enger die Playoffs, desto mehr greift er ein und desto steifer spielt die Mannschaft",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 7 · Trainerstab *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 7 · Trainerstab *(Entwurf)*"
+  ],
+  "zeile": 199,
+  "art": "tabelle"
+ },
+ {
+  "name": "Luc Pelletier",
+  "alter": 41,
+  "rolle": "Co-Trainer Angriff",
+  "text": "Kanada, früherer Center · locker, laut an der Bande, holt die Spieler aus dem Kopf zurück aufs Eis",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 7 · Trainerstab *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 7 · Trainerstab *(Entwurf)*"
+  ],
+  "zeile": 200,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ewan MacInnis",
+  "alter": 38,
+  "rolle": "Co-Trainer Verteidigung",
+  "text": "aus Glenhaven, früherer Verteidiger der Ospreys · ruhig, kennt jede Schwäche des Vereins aus eigener Erfahrung",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 7 · Trainerstab *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 7 · Trainerstab *(Entwurf)*"
+  ],
+  "zeile": 201,
+  "art": "tabelle"
+ },
+ {
+  "name": "Tomáš Novák",
+  "alter": 49,
+  "rolle": "Torwarttrainer",
+  "text": "Tschechien, früherer Torhüter · geduldig, arbeitet am liebsten allein mit seinen Torhütern auf dem leeren Eis",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 7 · Trainerstab *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 7 · Trainerstab *(Entwurf)*"
+  ],
+  "zeile": 202,
+  "art": "tabelle"
+ },
+ {
+  "name": "Saskia Brandt",
+  "alter": 35,
+  "rolle": "Athletiktrainerin",
+  "text": "Deutschland · streng, fröhlich, unerbittlich im Kraftraum",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 7 · Trainerstab *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 7 · Trainerstab *(Entwurf)*"
+  ],
+  "zeile": 203,
+  "art": "tabelle"
+ },
+ {
+  "name": "Owen Pike",
+  "alter": 29,
+  "rolle": "Videoanalyst",
+  "text": "Kanada · nachtaktiv, schneidet jeden Gegner in Szenen, bevor der Bus losfährt",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 7 · Trainerstab *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 7 · Trainerstab *(Entwurf)*"
+  ],
+  "zeile": 204,
+  "art": "tabelle"
+ },
+ {
+  "name": "Dr. Ingrid Aasen",
+  "alter": 44,
+  "rolle": "Teamärztin",
+  "text": "Norwegen · nüchtern, lässt keinen Spieler zu früh zurück aufs Eis, auch nicht in den Playoffs",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 7 · Trainerstab *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 7 · Trainerstab *(Entwurf)*"
+  ],
+  "zeile": 205,
+  "art": "tabelle"
+ },
+ {
   "name": "Mhairi McKinnon",
   "alter": 31,
   "rolle": "Präsidentin, hauptamtlich",

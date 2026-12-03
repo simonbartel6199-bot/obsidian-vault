@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: ["Ingrid Aasen"]
+alter: 44
+viertel: []
+organisation: []
+quelle: ["Vereinsbuch_Eishockey"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Dr. Ingrid Aasen
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+44 Jahre · Teamärztin
+
+## Stichworte
+- Norwegen
+- nüchtern, lässt keinen Spieler zu früh zurück aufs Eis, auch nicht in den Playoffs
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Vereinsbuch_Eishockey#Kapitel 7 · Trainerstab]]
