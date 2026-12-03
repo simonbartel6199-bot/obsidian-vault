@@ -254,3 +254,18 @@
 - **Weihnachtsbaum auf dem Hauptplatz und Obelisk:** folgt später.
 - **Weihnachtsmärkte:** weitere Märkte folgen.
 - **Wochenmarkt auf dem Hauptplatz:** zweimal die Woche rund um Grahams Brunnen (GF ST-09); Tage und Zeiten fehlen.
+
+---
+
+## 6 · Neu gesammelt *(ungeprüft)*
+
+*Automatisch gesammelt (Plugin Terminsammler), sobald ein Band vom Entwurf zum Kanon wird. Prüfen, in die Abschnitte 1–4 übernehmen oder streichen und die Zeile hier löschen. Was hier steht, gilt noch nicht.*
+
+### Aus Geschichtsbuch · 2026-12-03
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Speicherbrauch | im Herbst; im Winter | *(offen)* | *(offen)* | Geschichtsbuch 5, 11 | Zeitangabe · Fest | Aus diesem Speicher wächst der Speicherbrauch: Jede Familie bringt im Herbst einen Teil ihrer Ernte, und im Winter wird gemeinsam ausgeteilt. |
+| Turnier | jedes Jahr | *(offen)* | *(offen)* | Geschichtsbuch 8 | Zeitangabe · Sport | Um den Rittern ein Ventil zu geben, stiftet der Fürst ein Turnier, das von nun an jedes Jahr in den ersten Wintertagen unter der Burg ausgetragen wird, bevor der Schnee die Pässe s… |
+| Bergrennen am Salzpass | jeden Sommer | *(offen)* | *(offen)* | Geschichtsbuch 14 | Zeitangabe · Sport | Hugues Fitz-Néel, Erbe des alten Hauses Néel, das seit den Fehden ein Vermögen mit Holz und Grund gemacht hat, gründet mit ihnen einen Automobilclub und richtet jeden Sommer ein Be… |
+| Käsepreis im Herbst | im Winter; im Herbst; jedes Jahr | *(offen)* | *(offen)* | Geschichtsbuch 15 | Zeitangabe · Sonstiges | Beim Turnier im Winter, beim Käsepreis im Herbst und auf der Festwiese um das Monument der Totenmatten wird der alte Streit noch jedes Jahr ausgetragen, mit Lachen und nach Regeln. |
