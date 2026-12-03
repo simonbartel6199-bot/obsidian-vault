@@ -55,6 +55,8 @@ Wer mit dem Zug ins Tal kommt, betritt die Stadt in Gartenfeld, und wer hier woh
   - [[Buch_der_Menschen_Firbrook#Gartenfeld]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#Gartenfeld]]
+- [[Gesellschaftsstruktur]]
+  - [[Gesellschaftsstruktur#Gartenfeld]]
 - [[Stadtband]]
   - [[Stadtband#Gartenfeld]]
 - [[Viertelband_Altstadt]]

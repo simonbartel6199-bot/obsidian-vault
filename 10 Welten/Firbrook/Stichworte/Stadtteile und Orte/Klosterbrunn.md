@@ -57,6 +57,8 @@ Wer im Tal krank wird, geboren wird oder zur Kur kommt, kommt nach Klosterbrunn;
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#Klosterbrunn]]
   - [[Gebaeudefuehrer#ST-29 · Wohngebiet Klosterbrunn · E]]
+- [[Gesellschaftsstruktur]]
+  - [[Gesellschaftsstruktur#Klosterbrunn]]
 - [[Stadtband]]
   - [[Stadtband#Klosterbrunn]]
 - [[Viertelband_Altstadt]]

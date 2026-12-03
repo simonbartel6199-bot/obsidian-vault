@@ -60,6 +60,8 @@ Hier lag der Ort, bevor es die Stadt gab, und die Familien sind geblieben; wer h
   - [[Gebaeudefuehrer#ST-33 · Wohngebiet Unterstadt · E]]
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#Der Brand in der Unterstadt (1667)]]
+- [[Gesellschaftsstruktur]]
+  - [[Gesellschaftsstruktur#Unterstadt]]
 - [[Stadtband]]
   - [[Stadtband#Unterstadt — Bebauung]]
   - [[Stadtband#Unterstadt]]

@@ -66,6 +66,7 @@ Hochschule für Theologie der Abtei St. Johannes in Klosterbrunn.
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#Einwohner nach Teilgebieten]]
   - [[Gesellschaftsstruktur#Sondertabellen]]
+  - [[Gesellschaftsstruktur#Klosterbrunn]]
 - [[Personenband_Feuerwehr]]
   - [[Personenband_Feuerwehr#Erweiterter Kern]]
 - [[Stadtband]]

@@ -57,6 +57,8 @@ Wer in Firbrook zur Schule geht, geht in der Fischerwiek zur Schule, und wer hie
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#Fischerwiek]]
   - [[Gebaeudefuehrer#ST-26 · Wohngebiet Fischerwiek · E]]
+- [[Gesellschaftsstruktur]]
+  - [[Gesellschaftsstruktur#Fischerwiek]]
 - [[Stadtband]]
   - [[Stadtband#Fischerwiek]]
 - [[Viertelband_Altstadt]]

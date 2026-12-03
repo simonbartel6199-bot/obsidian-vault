@@ -37,3 +37,6 @@ der Uferweg am Kanal vom Altstadtring bis an den Stadtrand, 5 m, ca. 1,7 km, mit
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]
   - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]
+- [[Gesellschaftsstruktur]]
+  - [[Gesellschaftsstruktur#Die Teilgebiete im Vergleich]]
+  - [[Gesellschaftsstruktur#Klosterbrunn]]

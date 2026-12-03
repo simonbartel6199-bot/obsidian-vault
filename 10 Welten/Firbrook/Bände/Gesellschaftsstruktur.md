@@ -102,7 +102,58 @@ Aus dem Zahlenregister und dem Stadtbuch; die Summe ist gerechnet.
 
 ---
 
-## 2 · Wer wo wohnt *(offen, nach den Viertelbänden)*
+## 2 · Wer wo wohnt *(Entwurf)*
+
+Die Viertelbände beschreiben in Kapitel 11, was die Sozialstruktur für ihr Viertel bedeutet; hier stehen die Teilgebiete nebeneinander.
+
+### Die Teilgebiete im Vergleich
+
+| Teilgebiet | Einwohner | Median | Wer vor allem dort wohnt | Wohnform | Bewegung |
+|---|---|---|---|---|---|
+| Altstadt (amtlich Neustadt) | 7.000 | 47 | alte Familien, Ladeninhaber über dem Laden, Alleinstehende und Paare in den Obergeschossen, Künstler in den Speichern | Eigentum der Familien, Obergeschosse und Läden vermietet | kaum Wechsel; Junge ziehen hinaus, Ältere zurück |
+| Gartenfeld | 15.500 | 38 | Familien und junge Paare, Pendler, im Dachgeschoss Studierende, Auszubildende und Saisonkräfte | Bahnhofsviertel Miete, Kanal gemischt, Wohngebiet Eigentum | Ankunftsviertel der Stadt |
+| Fischerwiek | 5.000 | 39 | Familien wegen der Schulen, Lehrkräfte, Pflegekräfte, alte Fischerfamilien | fast ganz Eigentum, an der Sveinssonstraße Miete | Häuser bleiben in der Familie; Junge kommen mit Kindern zurück |
+| Klosterbrunn | 3.600 | 36 | Familien und Fachkräfte aus Krankenhaus, Hochschule und Verwaltung, Studierende, alte Familien am Mönchsufer, die Mönche | Cottages im Eigentum, einige ganz vermietet, Zimmer an Studierende | Zuzug wegen der Arbeit; Studierende mit den Semestern |
+| Unterstadt | 4.300 | 42 | die ältesten Familien der Stadt, Handwerker, Familien in den Steinhäusern, Bauernfamilien, die Burgherren | fast ganz Eigentum, keine Mietshäuser | man bleibt oder kommt zurück; Zuzug durch Einheirat |
+| Kirchacker | 2.800 | 42 | alteingesessene Familien, Leute aus der Wehr, Familien in den Holzhäusern, Bauernfamilien, Pflegeheim | fast ganz Eigentum, keine Mietshäuser | man bleibt oder kommt zurück |
+| Glenhaven | 480 | 44 | Pendler mit Familie, Rancherfamilien, Leute von Rennstrecke und Gasthäusern | Eigentum, Ranches über Generationen | Junge bleiben im Dorf und pendeln |
+| Neelville | 560 | 45 | Bauernfamilien, Handwerk für die Höfe | Eigentum, Höfe über Generationen | wenige pendeln, die Höfe halten die Familien |
+| Candlewick | 100 | 48 | Familien der Rückkehrer, Handwerk und Gastgewerbe | Eigentum | Junge gehen für Ausbildung und Arbeit ins Tal |
+
+### Die Altstadt
+
+Die älteste Bevölkerung der Stadt: Häuser werden vererbt, frei wird meist nur ein Obergeschoss. Familien mit kleinen Kindern sind selten, weil Grundschule und Stellplätze fehlen und die Häuser eng sind. Anders als in Unterstadt und Kirchacker wohnen die Alten hier nicht wegen der Familie, sondern weil alles zu Fuß erreichbar ist; manche ziehen im Alter aus den Stadtteilen zurück in die Mauer. An Platz und Hauptstraßen gehören viele Häuser Kaufmannsfamilien, die selbst nicht mehr dort wohnen; das ist der einzige Ort der Stadt, an dem Eigentum und Bewohner oft auseinanderfallen.
+
+### Gartenfeld
+
+Der größte und nach Klosterbrunn jüngste Stadtteil und der einzige, in dem man eine Mietwohnung findet. Wer neu in die Stadt kommt, fängt meist hier an: im Bahnhofsviertel in den großen Wohnungen der Gründerzeit, die noch den Erben der Bauherren oder Genossenschaften gehören. Mit Kindern zieht man ins Wohngebiet am Rand oder in andere Stadtteile. Gartenfeld ist zugleich das Pendlerviertel am RE und das Viertel der Saisonkräfte. Die alten Gärtnerfamilien im Wohngebiet am Rand sind seine Konstante.
+
+### Fischerwiek
+
+Das Familienviertel der Stadt, so jung wie Gartenfeld, aber ohne dessen Wechsel: Wer hier wohnt, wohnt im eigenen kleinen Haus und gibt es weiter. Der Grund sind die Schulen vor der Tür; deshalb leben hier mehr Lehrkräfte und Pflegekräfte als irgendwo sonst. Wohnen ist hier am günstigsten in der Stadt, weil die Häuser klein sind; wer kaufen will, wartet trotzdem Jahre.
+
+### Klosterbrunn
+
+Der jüngste Stadtteil, aber aus zwei Gründen: Studierende der Isla-Hochschule und junge Fachkräfte. Daneben wohnen am Mönchsufer die alten Familien und Pensionäre, das Pflegeheim liegt mitten im Viertel. Klosterbrunn ist das Viertel der Zugezogenen mit Familie, die wegen Krankenhaus, Hochschule oder Verwaltung kommen; anders als in Gartenfeld kommen sie gleich ins Haus, nicht in die Wohnung.
+
+### Unterstadt
+
+Die ältesten Familien der Stadt, keltisch seit Ategnata, und das Viertel, in dem man am seltensten zuzieht: Man wird hier geboren oder heiratet ein. Trotz des Medians von 42 gibt es viele Kinder, weil die Jungen das Haus der Großeltern übernehmen oder die Scheune hinter dem Elternhaus ausbauen. Mit Kirchacker teilt die Unterstadt die Bauernfamilien auf den Gehöften und das Fehlen von Mietshäusern.
+
+### Kirchacker
+
+Gleich alt im Median wie die Unterstadt, aber jünger in der Geschichte: besiedelt erst ab 1885. Zwei Hälften prägen das Viertel: im Fachwerk innerhalb des Aubry-Rings alteingesessene Familien und die Leute der Wehr, in den Holzhäusern draußen Familien mit Kindern. Das Pflegeheim hebt den Median, die Holzhäuser senken ihn.
+
+### Die Dörfer
+
+In allen drei Dörfern liegt der Median über dem der Stadt, aus verschiedenen Gründen. **Glenhaven** hält seine Jungen, weil sie mit der Linie 2 pendeln und im Dorf wohnen bleiben; rund zwei Drittel der Erwerbstätigen arbeiten in der Stadt. **Neelville** hält sie über die Höfe; nur etwa ein Viertel pendelt. **Candlewick** verliert sie für Ausbildung und Arbeit ins Tal; etwa ein Drittel pendelt, und Gäste und Dorfschule halten ein paar Familien oben.
+
+### Was der Vergleich zeigt
+
+- **Eigentum ist die Regel**, Miete die Ausnahme: Mieten kann man nur in Gartenfeld, an der Sveinssonstraße, über den Läden der Ó-Ceallaigh-Straße und in den Obergeschossen der Altstadt (Kapitel 5).
+- **Die Stadt hat drei Eingänge.** Gartenfeld für alle, die eine Wohnung suchen; Klosterbrunn für Fachkräfte mit Familie; Einheirat für Unterstadt und Kirchacker.
+- **Die Alten bleiben im Viertel.** In Kirchacker und Klosterbrunn liegen die Pflegeheime mitten im Ort; in Unterstadt und Kirchacker wohnen drei Generationen auf den Höfen.
+
 
 ## 3 · Wovon man lebt *(offen)*
 

@@ -50,6 +50,8 @@ Dahinter die Cottages bis an den Stadtrand mit Wiesen und Wäldchen.
   - [[Gebaeudefuehrer#ST-29 · Wohngebiet Klosterbrunn · E]]
   - [[Gebaeudefuehrer#ST-32 · Friedhofskapelle · C]]
   - [[Gebaeudefuehrer#ST-33 · Wohngebiet Unterstadt · E]]
+- [[Gesellschaftsstruktur]]
+  - [[Gesellschaftsstruktur#Die Teilgebiete im Vergleich]]
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#1 · Siedlungen]]
 - [[Stadtband]]
