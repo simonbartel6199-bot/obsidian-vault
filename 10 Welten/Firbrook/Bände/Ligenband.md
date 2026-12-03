@@ -11,6 +11,7 @@ Die drei Profiligen, in denen die Vereine aus Firbrook spielen: Fußball, Handba
 - Playoffs der besten 8, danach Finale (Ausnahme: Handball, Kapitel 2)
 - Nachwuchs: jede Liga hat eigene Regeln; Fußball über ein Draft-System, in dem die schwächsten Teams zuerst wählen, Handball ohne Draft über Ausbildungsentschädigung und Eigengewächs-Quote (Kapitel 2)
 - Das Land hat keinen Namen; Liganamen haben daher keinen Landesbezug
+- Vereine tragen keine echten Nationalitäten, damit die Welt nicht verortet wird (Simon, 03.12.2026)
 - **Lizenzen:** Ein Platz in der Liga hängt an einer Lizenz. Gibt ein Verein seine Lizenz ab oder verliert sie, rückt ein anderer Verein nach. *(Entwurf)*
 - **Unterbau:** Unter den Profiligen gibt es Amateur- und Breitensport in den Vereinen; ohne Breitensport kein Spitzensport. *(Entwurf, Aufbau offen)*
 
@@ -22,7 +23,7 @@ Die drei Profiligen, in denen die Vereine aus Firbrook spielen: Fußball, Handba
 - **Derby-Rivale von Firbrook:** Kilbrannan Rovers (Nachbar in den Bergen, Rot gegen Grün), „Derby der Pässe“
 - **Firbrook in der NFL:** in den 2000ern nachgerückt, als ein anderer Verein seine Lizenz abgab *(Entwurf; welcher Verein, offen)*
 - **Rückennummern** *(Entwurf, nach UEFA-Ausrüstungsreglement Art. 10)*: Nummern von 1 bis 99, jede nur einmal pro Verein und Saison; die Nummer bleibt die ganze Saison gleich; die 1 trägt nur ein Torhüter. Vereine dürfen Nummern sperren, etwa für ihre Fans oder für verdiente Spieler.
-- **Namensmischung:** britisch-keltische, deutsche, französische, skandinavische und niederländische Vereinsnamen, passend zum gemischten Namensbild der Welt
+- **Namensmischung:** gemischte Vereinsnamen, passend zum gemischten Namensbild der Welt; echte Nationalitäten werden den Vereinen nicht zugeschrieben (Simon, 03.12.2026)
 
 ### Draft
 
@@ -38,29 +39,29 @@ Nach dem Vorbild des SuperDraft und der Homegrown-Regel der Major League Soccer.
 
 **Highland Conference** (Bergland, Norden)
 
-| Stadt | Verein | Herkunft | Farben |
-|---|---|---|---|
-| Firbrook | Firbrook Athletic 1900 | britisch | Rot #bb0000, Grau #666666, Schwarz #000000, Dunkelrot #70071c, Leuchtrot #ed0404 |
-| Kilbrannan | Kilbrannan Rovers | keltisch | Grün #1b5e20, Weiß #ffffff |
-| Hohenstein | SV Hohenstein 08 | deutsch | Marineblau #0b1f4b, Gold #d4a017 |
-| Val d'Orsenne | Olympique Val d'Orsenne | französisch | Himmelblau #6cace4, Weiß #ffffff |
-| Glenrowan | Glenrowan Thistle | keltisch | Violett #5b2a86, Weiß #ffffff |
-| Bergfeld | Bergfelder SC | deutsch | Weinrot #6d1a36, Hellblau #87ceeb |
-| Skarvik | IF Skarvik | skandinavisch | Smaragdgrün #0a6b3c, Gold #f2c200 |
-| Stonehaven | Stonehaven County | britisch | Schwarz #000000, Weiß #ffffff |
+| Stadt | Verein | Farben |
+|---|---|---|
+| Firbrook | Firbrook Athletic 1900 | Rot #bb0000, Grau #666666, Schwarz #000000, Dunkelrot #70071c, Leuchtrot #ed0404 |
+| Kilbrannan | Kilbrannan Rovers | Grün #1b5e20, Weiß #ffffff |
+| Hohenstein | SV Hohenstein 08 | Marineblau #0b1f4b, Gold #d4a017 |
+| Val d'Orsenne | Olympique Val d'Orsenne | Himmelblau #6cace4, Weiß #ffffff |
+| Glenrowan | Glenrowan Thistle | Violett #5b2a86, Weiß #ffffff |
+| Bergfeld | Bergfelder SC | Weinrot #6d1a36, Hellblau #87ceeb |
+| Skarvik | IF Skarvik | Smaragdgrün #0a6b3c, Gold #f2c200 |
+| Stonehaven | Stonehaven County | Schwarz #000000, Weiß #ffffff |
 
 **Lowland Conference** (Flachland und Küste, Süden)
 
-| Stadt | Verein | Herkunft | Farben |
-|---|---|---|---|
-| Port Lismore | Port Lismore United | keltisch | Orange #f26b1d, Schwarz #000000 |
-| Lindwijk | FC Lindwijk | niederländisch | Gelb #ffd200, Grün #00703c |
-| Halbrook | Halbrook Rangers | britisch | Königsblau #1e40af, Weiß #ffffff |
-| Saint-Aldric | Racing Saint-Aldric | französisch | Weiß #ffffff, Marineblau #0b1f4b |
-| Corrbridge | Corrbridge City | britisch | Türkis #00a19a, Schwarz #000000 |
-| Altenhafen | VfB Altenhafen | deutsch | Kupfer #b87333, Dunkelblau #1a2a44 |
-| Belmaris | AS Belmaris | französisch | Rosa #e75480, Schwarz #000000 |
-| Tarnmouth | Tarnmouth Swifts | britisch | Gelb #ffcc00, Blau #003da5 |
+| Stadt | Verein | Farben |
+|---|---|---|
+| Port Lismore | Port Lismore United | Orange #f26b1d, Schwarz #000000 |
+| Lindwijk | FC Lindwijk | Gelb #ffd200, Grün #00703c |
+| Halbrook | Halbrook Rangers | Königsblau #1e40af, Weiß #ffffff |
+| Saint-Aldric | Racing Saint-Aldric | Weiß #ffffff, Marineblau #0b1f4b |
+| Corrbridge | Corrbridge City | Türkis #00a19a, Schwarz #000000 |
+| Altenhafen | VfB Altenhafen | Kupfer #b87333, Dunkelblau #1a2a44 |
+| Belmaris | AS Belmaris | Rosa #e75480, Schwarz #000000 |
+| Tarnmouth | Tarnmouth Swifts | Gelb #ffcc00, Blau #003da5 |
 
 ### Frauenfußball *(Entwurf)*
 
@@ -79,24 +80,24 @@ Zwei Profiligen übereinander; die einzige Ausnahme vom geschlossenen System.
 
 ### Vereine
 
-| Conference | Stadt | Verein | Herkunft | Farben |
-|---|---|---|---|---|
-| Nord | Firbrook | Firbrook HK | skandinavisch | Blau #0038a8, Rot #ce1126, Weiß #ffffff |
-| Nord | Skarvik | IK Skarvik | skandinavisch | Smaragdgrün #0a6b3c, Gold #f2c200 |
-| Nord | Ravnsholm *(neu)* | Ravnsholm HK | skandinavisch | Schwarz #000000, Silbergrau #a7a9ac |
-| Nord | Kilbrannan | Kilbrannan Handball Club | keltisch | Grün #1b5e20, Gelb #ffd100 |
-| Ost | Hohenstein | HSG Hohenstein | deutsch | Marineblau #0b1f4b, Weiß #ffffff |
-| Ost | Bergfeld | TV Bergfeld 1885 | deutsch | Weinrot #6d1a36, Weiß #ffffff |
-| Ost | Glenrowan | Glenrowan Wolves | keltisch | Grau #4a4a4a, Violett #5b2a86 |
-| Ost | Val d'Orsenne | Val d'Orsenne Handball | französisch | Himmelblau #6cace4, Gelb #ffd100 |
-| West | Westerdiek *(neu)* | HC Westerdiek | friesisch | Rot #c8102e, Weiß #ffffff |
-| West | Port Lismore | Port Lismore Mariners | keltisch | Orange #f26b1d, Marineblau #0b1f4b |
-| West | Lindwijk | HV Lindwijk | niederländisch | Gelb #ffd200, Schwarz #000000 |
-| West | Tarnmouth | Tarnmouth Handball | britisch | Petrol #00606b, Weiß #ffffff |
-| Süd | Altenhafen | SG Altenhafen | deutsch | Kupfer #b87333, Schwarz #000000 |
-| Süd | Saint-Aldric | US Saint-Aldric | französisch | Bordeaux #6b0f2a, Gold #c9a227 |
-| Süd | Halbrook | Halbrook Harriers | britisch | Königsblau #1e40af, Gelb #ffcc00 |
-| Süd | Stonehaven | Stonehaven HC | britisch | Schwarz #000000, Weiß #ffffff, Rot #c8102e |
+| Conference | Stadt | Verein | Farben |
+|---|---|---|---|
+| Nord | Firbrook | Firbrook HK | Blau #0038a8, Rot #ce1126, Weiß #ffffff |
+| Nord | Skarvik | IK Skarvik | Smaragdgrün #0a6b3c, Gold #f2c200 |
+| Nord | Ravnsholm *(neu)* | Ravnsholm HK | Schwarz #000000, Silbergrau #a7a9ac |
+| Nord | Kilbrannan | Kilbrannan Handball Club | Grün #1b5e20, Gelb #ffd100 |
+| Ost | Hohenstein | HSG Hohenstein | Marineblau #0b1f4b, Weiß #ffffff |
+| Ost | Bergfeld | TV Bergfeld 1885 | Weinrot #6d1a36, Weiß #ffffff |
+| Ost | Glenrowan | Glenrowan Wolves | Grau #4a4a4a, Violett #5b2a86 |
+| Ost | Val d'Orsenne | Val d'Orsenne Handball | Himmelblau #6cace4, Gelb #ffd100 |
+| West | Westerdiek *(neu)* | HC Westerdiek | Rot #c8102e, Weiß #ffffff |
+| West | Port Lismore | Port Lismore Mariners | Orange #f26b1d, Marineblau #0b1f4b |
+| West | Lindwijk | HV Lindwijk | Gelb #ffd200, Schwarz #000000 |
+| West | Tarnmouth | Tarnmouth Handball | Petrol #00606b, Weiß #ffffff |
+| Süd | Altenhafen | SG Altenhafen | Kupfer #b87333, Schwarz #000000 |
+| Süd | Saint-Aldric | US Saint-Aldric | Bordeaux #6b0f2a, Gold #c9a227 |
+| Süd | Halbrook | Halbrook Harriers | Königsblau #1e40af, Gelb #ffcc00 |
+| Süd | Stonehaven | Stonehaven HC | Schwarz #000000, Weiß #ffffff, Rot #c8102e |
 
 Ohne Handballverein in der NHL: Corrbridge und Belmaris. Conferences nach Himmelsrichtungen: Nord, Ost, West, Süd (Simon).
 
@@ -136,30 +137,30 @@ Kein Draft. Nach dem Vorbild der Richtlinie zur Ausbildungskostenentschädigung 
 
 - **Name:** Major League Hockey (MLH) (Simon, 03.12.2026).
 - **Vorbild:** Die Liga orientiert sich in allem an der NHL (Simon, 03.12.2026): Hauptrunde und Playoffs der besten acht, Draft mit Lotterie, Einstiegsverträge. Erste Saison 1979/80; kein Pokal (Simon, 03.12.2026).
-- **Städte:** dieselben Städte wie in der NFL, zwei durch eigene Eishockeystädte ersetzt (Simon): Fort Bellamy und Kaltenbrunn statt Lindwijk und Belmaris *(Vorschlag)*.
+- **Städte:** dieselben Städte wie in der NFL, zwei durch eigene Eishockeystädte ersetzt (Simon): Fort Bellamy und Kaltenbrunn statt Lindwijk und Belmaris.
 
-### Vereine *(Entwurf)*
+### Vereine
 
-| Conference | Stadt | Verein | Herkunft | Farben |
-|---|---|---|---|---|
-| Nord | Firbrook | Candlewick HC (Candlewick Ospreys) | nordamerikanisch | Violett #241773, Altgold #9e7c0c, Blau #003594, Schwarz #000000, Gelb #ffd100 |
-| Nord | Kilbrannan | Kilbrannan Stags | keltisch | Waldgrün #14532d, Weiß #ffffff |
-| Nord | Hohenstein | EC Hohenstein | deutsch | Marineblau #0b1f4b, Rot #c8102e |
-| Nord | Kaltenbrunn *(neu)* | EHC Kaltenbrunn | deutsch | Eisblau #9bd3ee, Dunkelblau #1a2a44 |
-| Nord | Glenrowan | Glenrowan Highlanders | keltisch | Violett #5b2a86, Schwarz #000000 |
-| Nord | Bergfeld | ERC Bergfeld | deutsch | Weinrot #6d1a36, Gold #d4a017 |
-| Nord | Skarvik | Skarvik Frost | skandinavisch | Smaragdgrün #0a6b3c, Weiß #ffffff |
-| Nord | Val d'Orsenne | HC Val d'Orsenne | französisch | Himmelblau #6cace4, Marineblau #0b1f4b |
-| Süd | Fort Bellamy *(neu)* | Fort Bellamy Voyageurs | frankokanadisch und britisch | Rot #b5121b, Weiß #ffffff, Blau #002868 |
-| Süd | Port Lismore | Port Lismore Pirates | keltisch | Orange #f26b1d, Schwarz #000000 |
-| Süd | Halbrook | Halbrook Hawks | britisch | Königsblau #1e40af, Silber #a7a9ac |
-| Süd | Saint-Aldric | Saint-Aldric Voltigeurs | französisch | Marineblau #0b1f4b, Weiß #ffffff, Gold #c9a227 |
-| Süd | Corrbridge | Corrbridge Blades | britisch | Türkis #00a19a, Schwarz #000000 |
-| Süd | Altenhafen | Altenhafen Seewölfe | deutsch | Kupfer #b87333, Dunkelblau #1a2a44 |
-| Süd | Tarnmouth | Tarnmouth Tide | britisch | Petrol #00606b, Gelb #ffcc00 |
-| Süd | Stonehaven | Stonehaven Kings | britisch | Schwarz #000000, Gold #d4a017 |
+| Conference | Stadt | Verein | Farben |
+|---|---|---|---|
+| Nord | Firbrook | Candlewick HC (Candlewick Ospreys) | Violett #241773, Altgold #9e7c0c, Blau #003594, Schwarz #000000, Gelb #ffd100 |
+| Nord | Kilbrannan | Kilbrannan Stags | Waldgrün #14532d, Weiß #ffffff |
+| Nord | Hohenstein | EC Hohenstein | Marineblau #0b1f4b, Rot #c8102e |
+| Nord | Kaltenbrunn *(neu)* | EHC Kaltenbrunn | Eisblau #9bd3ee, Dunkelblau #1a2a44 |
+| Nord | Glenrowan | Glenrowan Highlanders | Violett #5b2a86, Schwarz #000000 |
+| Nord | Bergfeld | ERC Bergfeld | Weinrot #6d1a36, Gold #d4a017 |
+| Nord | Skarvik | Skarvik Frost | Smaragdgrün #0a6b3c, Weiß #ffffff |
+| Nord | Val d'Orsenne | HC Val d'Orsenne | Himmelblau #6cace4, Marineblau #0b1f4b |
+| Süd | Fort Bellamy *(neu)* | Fort Bellamy Voyageurs | Rot #b5121b, Weiß #ffffff, Blau #002868 |
+| Süd | Port Lismore | Port Lismore Pirates | Orange #f26b1d, Schwarz #000000 |
+| Süd | Halbrook | Halbrook Hawks | Königsblau #1e40af, Silber #a7a9ac |
+| Süd | Saint-Aldric | Saint-Aldric Voltigeurs | Marineblau #0b1f4b, Weiß #ffffff, Gold #c9a227 |
+| Süd | Corrbridge | Corrbridge Blades | Türkis #00a19a, Schwarz #000000 |
+| Süd | Altenhafen | Altenhafen Seewölfe | Kupfer #b87333, Dunkelblau #1a2a44 |
+| Süd | Tarnmouth | Tarnmouth Tide | Petrol #00606b, Gelb #ffcc00 |
+| Süd | Stonehaven | Stonehaven Kings | Schwarz #000000, Gold #d4a017 |
 
-### Rivale und Fanfreundschaft des Candlewick HC *(Vorschlag)*
+### Rivale und Fanfreundschaft des Candlewick HC
 
 - **Rivale:** Fort Bellamy Voyageurs, Rekordmeister der MLH; schlugen die Ospreys in zwei der vier Finals und in zwei Halbfinals.
 - **Fanfreundschaft:** Port Lismore Pirates; Hafenarbeiter und Bergleute, beide Kurven Arbeiterkurven.

@@ -26,7 +26,7 @@
 | **Farben** | Blau #0038a8, Rot #ce1126, Weiß #ffffff, Orange #ff4c00, Anthrazit #2e2e2e |
 | **Spielstätte** | Arena (ST-35), gemeinsam mit dem Eishockeyverein |
 | **Schwerpunkt** | die Frauenabteilung, die erfolgreichste des Vereins |
-| **Liga** | Frauen und Männer in der obersten Profiliga im Handball (Name mit dem Ligenband *(offen)*); die Frauen sind ein Spitzenteam und werden regelmäßig Meister, die Männer spielen meist im Mittelfeld |
+| **Liga** | Frauen und Männer in der Nationalen Handball Liga (NHL); die Frauen sind ein Spitzenteam und werden regelmäßig Meister, die Männer spielen meist im Mittelfeld |
 | **Spitzname** | „die Nordlichter“ |
 | **Mitglieder** | rund **2.500** |
 | **Gegründet** | 1931 von der Sportlehrerin Astrid Momsen als Fischerwiek Håndboldklub, im Gasthaus Zum Netz (Kapitel 2) |
@@ -338,7 +338,7 @@ Der Firbrook HK ist kleiner als Firbrook Athletic und schlanker gebaut: Die Prof
 
 | Feld | Angabe |
 |---|---|
-| **Liga** | oberste Liga, meist im Mittelfeld |
+| **Liga** | Nationale Handball Liga (NHL), meist im Mittelfeld |
 | **Größter Erfolg** | Pokalsieg 2008; beste Platzierung Platz 4, 1999 |
 | **Spielweise** | jung und kämpferisch; wächst gegen große Gegner über sich hinaus und lässt gegen kleine Punkte liegen |
 

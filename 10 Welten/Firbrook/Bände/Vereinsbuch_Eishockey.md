@@ -24,7 +24,7 @@
 | **Namensgeber** | der Fischadler (*Osprey*), der am See ins Wasser stößt; der Verein begann auf dem Eis des Miner's Lake |
 | **Farben** | Violett #241773, Altgold #9e7c0c, Blau #003594, Schwarz #000000, Gelb #ffd100 |
 | **Spielstätte** | Arena (ST-35), gemeinsam mit dem Firbrook HK |
-| **Liga** | oberste Profiliga im Eishockey (Name mit dem Ligenband *(offen)*); auf dem Papier eine der stärksten Mannschaften, regelmäßig vorn in der Hauptrunde, in den Playoffs fehlt am Ende immer das letzte Stück |
+| **Liga** | Major League Hockey (MLH); auf dem Papier eine der stärksten Mannschaften, regelmäßig vorn in der Hauptrunde, in den Playoffs fehlt am Ende immer das letzte Stück |
 | **Frauen** | keine Frauenmannschaft |
 | **Erstes Spiel** | 1889 auf dem Eis des Miner's Lake in Candlewick |
 | **Gegründet** | 1913 in Firbrook von früheren Bergleuten aus Candlewick, benannt nach dem Dorf, das sie verlassen hatten |
@@ -287,8 +287,8 @@ Die Ospreys ziehen fast immer weit hinten, weil sie in der Hauptrunde oben stehe
 | **Lebender Fischadler** | **Lady Kiera**, ein Fischadlerweibchen aus einer Greifvogelstation, betreut von einem Falkner; fliegt nur beim Einlauf und nur, wenn sie ruhig ist |
 | **Tor** | Statt einer Torhupe heult eine alte Grubensirene aus Candlewick |
 | **Stille** | Beim ersten Heimspiel nach dem dritten Advent, dem Tag des Unglücks, bleibt die Westkurve in der ersten Minute still, für die Toten der Mettenschicht |
-| **Rivale** | *(offen; mit dem Ligenband)* |
-| **Fanfreundschaft** | *(offen; mit dem Ligenband)* |
+| **Rivale** | **Fort Bellamy Voyageurs**, Rekordmeister der MLH; schlugen die Ospreys in zwei der vier Finals und in zwei Halbfinals |
+| **Fanfreundschaft** | **Port Lismore Pirates**; Hafenarbeiter und Bergleute, beide Kurven Arbeiterkurven (wie im Fußball zwischen Firbrook Athletic und Port Lismore United) |
 
 ## Kapitel 11 · Erfolge und Rekorde
 

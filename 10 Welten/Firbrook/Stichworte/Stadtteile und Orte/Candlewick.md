@@ -50,6 +50,8 @@ Candlewick wurde von den Enkeln der Ausgewanderten von 1817 gegründet, hoch obe
   - [[Fuhrparkdokument_Rettungsdienst#NKTW · System Strobel Typ B · 3 Fahrzeuge · 2/84-1 · 3/84-1 · 4/84-1 · 2023 · Glenhaven, Neelville, Candlewick]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#BS-01 · Candlewick am Miner's Lake · E]]
+- [[Ligenband]]
+  - [[Ligenband#Rivale und Fanfreundschaft des Candlewick HC]]
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#Zu Candlewick: Verwandtschaft]]
 - [[Stadtbuch]]
