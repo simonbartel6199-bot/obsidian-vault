@@ -95,7 +95,30 @@ Nach dem Vorbild des SuperDraft und der Homegrown-Regel der Major League Soccer.
 | Val-Brémont | US Val-Brémont | *(offen)* |
 | Morvaux | Stade Morvaux | *(offen)* |
 
-**Division Süd** *(offen)*
+**Division Süd** (Flachland) *(Entwurf)*
+
+| Stadt | Verein | Farben |
+|---|---|---|
+| Westerdiek | SC Westerdiek | *(offen)* |
+| Fort Bellamy | Fort Bellamy FC | *(offen)* |
+| Oosterveld | VV Oosterveld | *(offen)* |
+| Breedmeer | SV Breedmeer | *(offen)* |
+| Hoorndijk | HFC Hoorndijk | *(offen)* |
+| Ellingford | Ellingford Corinthians | *(offen)* |
+| Cradwell | Cradwell Villa | *(offen)* |
+| Saltmere | Saltmere Borough | *(offen)* |
+| Hollesford | Hollesford Wednesday | *(offen)* |
+| Penderby | Penderby Park | *(offen)* |
+| Shannowen | Shannowen FC | *(offen)* |
+| Kilmara | Kilmara Shamrocks | *(offen)* |
+| Brühlstedt | Eintracht Brühlstedt | *(offen)* |
+| Grevenhorst | Borussia Grevenhorst | *(offen)* |
+| Ellerbruch | Germania Ellerbruch | *(offen)* |
+| Rouvenay | FC Rouvenay | *(offen)* |
+| Lamarelle | Sporting Lamarelle | *(offen)* |
+| Saint-Maurin | Étoile Saint-Maurin | *(offen)* |
+| Lundmark | Lundmark BoIS | *(offen)* |
+| Sandvold | Sandvold FK | *(offen)* |
 
 ### Pokal *(Entwurf, Name offen)*
 
