@@ -74,8 +74,8 @@ Nach dem Vorbild des SuperDraft und der Homegrown-Regel der Major League Soccer.
 
 | Stadt | Verein | Farben |
 |---|---|---|
-| Glenhaven | Glenhaven Wanderers | Moosgrün #4a6b2f, Gold #c9a227 |
-| Neelville | Neelville FC | Kastanienbraun #7b3f00, Creme #f3e5ab |
+| Strathcorran | Strathcorran Wanderers | Moosgrün #4a6b2f, Gold #c9a227 |
+| Achnabrae | Achnabrae FC | Kastanienbraun #7b3f00, Creme #f3e5ab |
 | Ravnsholm | Ravnsholm BK | Schwarz #000000, Silbergrau #a7a9ac |
 | Kaltenbrunn | TSV Kaltenbrunn | Eisblau #9bd3ee, Dunkelblau #1a2a44 |
 | Dunmorie | Dunmorie Albion | Dunkelgrün #0b3d2e, Gelb #ffd100 |
