@@ -2,7 +2,7 @@
 """Stichwortnotizen Natur und Landschaft (Firbrook).
 
 - Zonen Tal, Vorland, Gebirge aus dem Natur- und Klimaband, Kapitel 2.1–2.3
-- Gebirge, Gipfel, Pässe und Gewässer aus dem Ortsnamenregister, Abschnitt 2–4
+- Gebirge, Gipfel, Pässe, Gewässer, Wälder und Wiesen aus dem Ortsnamenregister, Abschnitt 2–4 und 8
 - Schutzgebiete aus dem Natur- und Klimaband, Kapitel 2.5
 Stichworte: Felder des Registers und Sätze der Bände, in denen der Name steht
 (wörtlich). Fundstellen: alle Abschnitte, in denen der Name steht.
@@ -31,6 +31,15 @@ LAGE = {
     "Miner's Lake": ['Gebirge', 'Candlewick'], 'Glaciertarn': ['Gebirge'], 'Froschweiher': ['Tal'], 'Seerosenweiher': ['Tal'],
     'Biberweiher': ['Tal', 'Glenhaven'], 'Fallbrook': ['Gebirge', 'Tal'], 'Steinbach': ['Gebirge', 'Tal'],
     'Teapot Brook': ['Gebirge', 'Tal'], 'Fir Brook': ['Gebirge', 'Tal'], 'Glacierbrook': ['Gebirge', 'Tal'],
+    # Wälder und Wiesen (Ortsnamenregister, Abschnitt 8)
+    'Mönchsholz': ['Tal', 'Klosterbrunn'], 'Haselhag': ['Tal', 'Unterstadt'], 'Krähenholz': ['Tal', 'Unterstadt'],
+    'Birkenhag': ['Tal', 'Unterstadt'], 'Hofholz': ['Tal', 'Kirchacker'], 'Ellernbusch': ['Tal', 'Kirchacker'],
+    'Schäfersholz': ['Tal', 'Kirchacker'], 'Erlenau': ['Tal', 'Vorland'], 'Weidenau': ['Tal'],
+    'Sonnenwald': ['Gebirge'], 'Schattenwald': ['Gebirge'], 'Lärchenwald': ['Gebirge'], 'Rabenwald': ['Gebirge'],
+    'Sturmwald': ['Gebirge'], 'Ulfsholz': ['Gebirge', 'Vorland'], 'Mönchswald am Pilgrims Pass': ['Gebirge'],
+    'Kranichwiese': ['Tal'], 'Krokuswiese': ['Tal', 'Fischerwiek'], 'Sonnwendwiese': ['Tal', 'Unterstadt'],
+    'Hirtenwiese': ['Tal', 'Kirchacker'], 'Säumerwiese': ['Tal', 'Gartenfeld'], 'Bleichwiese': ['Tal', 'Klosterbrunn'],
+    'Gärtnerwiese': ['Tal', 'Gartenfeld'],
 }
 SCHUTZ = [  # Name, fetter Anfang im Band, Aliasse
     ('Nationalpark', 'Nationalpark.', []),
@@ -113,7 +122,7 @@ def main():
         liegt = LAGE[name]
         for zn in liegt:
             if zn in zonen_inhalt: zonen_inhalt[zn].append(name)
-        typ = 'gipfel' if art.startswith('Gipfel') else 'pass' if art.startswith('Pass') else 'gebirge' if art == 'Gebirge' else 'gewässer'
+        typ = 'wiese' if 'iese' in art.split(',')[0] else 'wald' if re.search(r'[Ww]ald|Wäldchen', art.split(';')[0]) else 'gipfel' if art.startswith('Gipfel') else 'pass' if art.startswith('Pass') else 'gebirge' if art == 'Gebirge' else 'gewässer'
         fund = fundstellen(alle, rx)
         alias = [gael.strip('*')] if gael.strip('*') != name else []
         verb = [' · '.join(f'[[{o}]]' for o in liegt)]

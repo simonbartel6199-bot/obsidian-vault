@@ -27,7 +27,7 @@ Der Talboden des Kessels, im Kartenblatt etwa zwischen x 5,5 und 18,7 km und y 4
 
 ## Verbunden mit
 - Teilzone: [[Vorland]] · [[Totenmatten (Tal)]] · [[Witwenbühl (Tal)]]
-- Landschaft: [[Firwater]] · [[Mühlkanal]] · [[Kranichsee]] · [[Whiterush]] · [[Froschweiher]] · [[Seerosenweiher]] · [[Biberweiher]] · [[Fallbrook]] · [[Steinbach]] · [[Teapot Brook]] · [[Fir Brook]] · [[Glacierbrook]]
+- Landschaft: [[Firwater]] · [[Mühlkanal]] · [[Kranichsee]] · [[Whiterush]] · [[Froschweiher]] · [[Seerosenweiher]] · [[Biberweiher]] · [[Fallbrook]] · [[Steinbach]] · [[Teapot Brook]] · [[Fir Brook]] · [[Glacierbrook]] · [[Mönchsholz]] · [[Haselhag]] · [[Krähenholz]] · [[Birkenhag]] · [[Hofholz]] · [[Ellernbusch]] · [[Schäfersholz]] · [[Erlenau]] · [[Weidenau]] · [[Kranichwiese]] · [[Krokuswiese]] · [[Sonnwendwiese]] · [[Hirtenwiese]] · [[Säumerwiese]] · [[Bleichwiese]] · [[Gärtnerwiese]]
 - Schutz: [[Nationalpark]] · [[Naturschutzgebiete]] · [[Landschaftsschutzgebiet]] · [[Natura 2000]] · [[Biosphärenreservat]]
 
 ## Fundstellen

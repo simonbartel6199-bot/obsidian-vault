@@ -52,7 +52,7 @@ tags: [welt, firbrook]
 | `Stichworte/Bauwerke` | 114 | [[Bauwerke.base]] |
 | `Stichworte/Ereignisse` | 80 | [[Ereignisse.base]] |
 | `Stichworte/Feste und Bräuche` | 51 | [[Feste und Bräuche.base]] |
-| `Stichworte/Natur und Landschaft` | 40 |  |
+| `Stichworte/Natur und Landschaft` | 63 |  |
 | `Stichworte/Organisationen` | 15 |  |
 | `Stichworte/Personen` | 983 | [[Personen.base]] |
 | `Stichworte/Stadtteile und Orte` | 23 |  |

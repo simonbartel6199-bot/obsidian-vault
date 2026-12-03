@@ -1,4 +1,4 @@
-# Natur- und Klimaband *(Entwurf)*
+# Natur- und Klimaband
 
 **Gebiet:** das ganze Kartenblatt des Stadtplans, 24 × 24 km, mit Kessel, Graten, Nationalpark und Vorland. Stadtgebiet und Gemarkungen der Dörfer werden in Kapitel 4 als Teilflächen mitgezählt; was jenseits des Blattrands liegt, ist „außerhalb des Kartenblatts“.
 
