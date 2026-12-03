@@ -56,3 +56,5 @@ Karsee, ca. 7,3 ha · Osten, mit Candlewick am Nordufer
   - [[Stadtbuch#Wasser]]
   - [[Stadtbuch#Die Ortsgemeinden]]
   - [[Stadtbuch#Zu Candlewick: klein und geliebt]]
+- [[Vereinsbuch_Eishockey]]
+  - [[Vereinsbuch_Eishockey#Kapitel 1 · Steckbrief]]

@@ -41,6 +41,8 @@ Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus Metallpaneelen in 
   - [[Gebaeudefuehrer#ST-35 · Arena · A]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Sport und Freizeit]]
+- [[Vereinsbuch_Eishockey]]
+  - [[Vereinsbuch_Eishockey#Kapitel 1 · Steckbrief]]
 - [[Vereinsbuch_Handball]]
   - [[Vereinsbuch_Handball#Kapitel 1 · Steckbrief]]
   - [[Vereinsbuch_Handball#Kapitel 2 · Geschichte]]
