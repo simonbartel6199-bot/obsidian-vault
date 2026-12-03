@@ -290,7 +290,7 @@ Die Ospreys ziehen fast immer weit hinten, weil sie in der Hauptrunde oben stehe
 | **Rivale** | *(offen; mit dem Ligenband)* |
 | **Fanfreundschaft** | *(offen; mit dem Ligenband)* |
 
-## Kapitel 11 · Erfolge und Rekorde *(Entwurf)*
+## Kapitel 11 · Erfolge und Rekorde
 
 **Titel und Platzierungen**
 
@@ -303,7 +303,7 @@ Die Ospreys ziehen fast immer weit hinten, weil sie in der Hauptrunde oben stehe
 | **Halbfinale** | dazu 4-mal gegen den späteren Meister ausgeschieden |
 | **Pokal** | Die Liga hat keinen Pokal (nach dem Vorbild der NHL) |
 
-**Rekorde** *(Vorschlag; historische Personen)*
+**Rekorde** *(historische Personen)*
 
 | | |
 |---|---|
