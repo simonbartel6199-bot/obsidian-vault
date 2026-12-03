@@ -206,7 +206,7 @@ Der Sitz des Investors im Aufsichtsrat wird mit dem Familienunternehmen besetzt 
 
 **Der Druck:** Marchand wurde zu Beginn dieser Saison geholt, um den letzten Schritt zum Titel zu gehen; ganz Firbrook schaut, ob sie schafft, was ihren Vorgängern fehlte.
 
-## Kapitel 8 · Kader *(Entwurf)*
+## Kapitel 8 · Kader
 
 **Rahmen:** 25 Spieler – 3 Torhüter, 8 Verteidiger, 14 Stürmer in vier Reihen. Herkunft: Kanada 8, USA 4, Skandinavien 4, Deutschland 2, aus dem Tal 7.
 
@@ -220,7 +220,7 @@ Der Sitz des Investors im Aufsichtsrat wird mit dem Familienunternehmen besetzt 
 
 | Nr. | Name | Alter | Herkunft | Spielweise und Charakter |
 |---|---|---|---|---|
-| 30 | **Mikael Sundqvist** | 29 | Schweden | Nummer eins; ruhig im Torraum, spricht vor dem Spiel mit niemandem |
+| 30 | **Mikael Sundqvist** | 29 | Schweden | Nummer eins; in der Hauptrunde einer der besten der Liga, ruhig im Torraum, spricht vor dem Spiel mit niemandem; in den großen Spielen flattern ihm die Nerven, dann fällt der eine Schuss, den er sonst immer hält |
 | 35 | **Brody Haskins** | 26 | USA | athletisch, spektakulär, manchmal zu weit vor dem Tor |
 | 31 | **Callum MacPhee** | 21 | aus dem Tal (Glenhaven) | dritter Torhüter, lernt bei Novák; fleißig, nervös vor großen Spielen |
 

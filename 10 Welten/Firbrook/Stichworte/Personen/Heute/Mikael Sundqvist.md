@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, person, entwurf]
 29 Jahre · Schweden
 
 ## Stichworte
-- Nummer eins; ruhig im Torraum, spricht vor dem Spiel mit niemandem
+- Nummer eins; in der Hauptrunde einer der besten der Liga, ruhig im Torraum, spricht vor dem Spiel mit niemandem; in den großen Spielen flattern ihm die Nerven, dann fällt der eine Schuss, den er sonst immer hält
 
 ## Verbunden mit
 - 
