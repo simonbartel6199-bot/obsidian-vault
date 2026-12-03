@@ -28,6 +28,8 @@ Das Jahr ohne Sommer: Nach dem Ausbruch des Tambora im Jahr zuvor fällt im Juli
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#Das Jahr ohne Sommer (1816)]]
+- [[Gesellschaftsstruktur]]
+  - [[Gesellschaftsstruktur#Die Rückkehrer]]
 - [[Ortsband_Candlewick]]
   - [[Ortsband_Candlewick#1817 — Die Familien gehen]]
 - [[Ortsband_Glenhaven]]

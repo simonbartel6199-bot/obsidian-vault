@@ -56,6 +56,8 @@ Fluss, *die* Firwater, 28 m · aus dem Kranichsee durch die Außengebiete im Wes
   - [[Geschichtsbuch#Das Hochwasser (1372)]]
   - [[Geschichtsbuch#Der Kanal (1520–1560)]]
   - [[Geschichtsbuch#Das Hochwasser (1927)]]
+- [[Gesellschaftsstruktur]]
+  - [[Gesellschaftsstruktur#Die Nachfahren der Nordmänner]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#1927 · Das Hochwasser]]
 - [[Stadtband]]

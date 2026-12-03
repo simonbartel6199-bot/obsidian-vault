@@ -6,7 +6,7 @@
 
 **Dieser Band führt die Sozialstruktur.** Zahlen, Altersaufbau, Haushalte, Eigentum und Mieten stehen hier und nur hier; Stadtbuch und Viertelbände verweisen darauf.
 
-**Stand:** Kapitel 1 entsteht jetzt, damit das Buch der Menschen seine Altersmediane hat. Die Kapitel 2 bis 6 folgen, wenn die Viertelbände stehen *(offen)*.
+**Stand:** Kapitel 1 entsteht jetzt, damit das Buch der Menschen seine Altersmediane hat. Kapitel 3 folgt, wenn die Bände mit eigenen Beschäftigtenzahlen stehen *(offen)*.
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes, für Neues.
 
@@ -102,7 +102,7 @@ Aus dem Zahlenregister und dem Stadtbuch; die Summe ist gerechnet.
 
 ---
 
-## 2 · Wer wo wohnt *(Entwurf)*
+## 2 · Wer wo wohnt
 
 Die Viertelbände beschreiben in Kapitel 11, was die Sozialstruktur für ihr Viertel bedeutet; hier stehen die Teilgebiete nebeneinander.
 
@@ -155,9 +155,69 @@ In allen drei Dörfern liegt der Median über dem der Stadt, aus verschiedenen G
 - **Die Alten bleiben im Viertel.** In Kirchacker und Klosterbrunn liegen die Pflegeheime mitten im Ort; in Unterstadt und Kirchacker wohnen drei Generationen auf den Höfen.
 
 
-## 3 · Wovon man lebt *(offen)*
+## 3 · Wovon man lebt *(offen, bis die Bände mit eigenen Beschäftigtenzahlen stehen)*
 
-## 4 · Herkunft und Zugehörigkeit *(offen)*
+## 4 · Herkunft und Zugehörigkeit *(Entwurf)*
+
+Die Stadt ist nicht nach Geld geteilt, sondern nach Herkunft, Alter der Familie und Stadtteil (Stadtbuch 3e). Fast jede alte Familie hat mehrere der folgenden Gruppen im Stammbaum, und man weiß es voneinander.
+
+### Woher die Menschen stammen
+
+| Herkunft | Wann gekommen | Wo heute | Anteil *(Vorschlag)* |
+|---|---|---|---|
+| alte Familien des Tals (Kelten, Säumer, Nordmänner, Normannen, Zünfte) | seit der Gründung bis ins späte Mittelalter | in allen Teilen, am dichtesten in Unterstadt, Altstadt, Fischerwiek und auf den Höfen | rund 45 % |
+| Familien aus der Zeit der Bahn | 1868 bis 1912 | Gartenfeld, Kirchacker, Bunte Reihe | rund 20 % |
+| Rückkehrer aus Übersee | ab den 1870ern | Candlewick, Glenhaven, verstreut in der Stadt | rund 5 % |
+| Zugezogene des 20. Jahrhunderts | mit Kraftwerk, Krankenhaus, Schulen, Kur und Rennstrecke | Klosterbrunn, Fischerwiek, Gartenfeld | rund 15 % |
+| Zugezogene von heute | seit rund 30 Jahren, als Fachkräfte und Saisonkräfte | Klosterbrunn, Gartenfeld | rund 15 % |
+| **Summe** (alle fünf Gruppen) | | | **100 %** |
+
+### Sprachen
+
+- **Die Sprache des Tals** spricht jeder. Sie hat Wörter aus allen Gruppen aufgenommen: normannische aus der Zeit der Eroberung, nordische wie *wiek* in der Fischerwiek.
+- **Gälisch** ist die alte Sprache des Tals. Die alten Namen von Stadt, Vierteln, Bächen und Bergen sind gälisch, und die alten Familien kennen sie; im Alltag sprechen es nur noch wenige, am ehesten in der Unterstadt und im Kessel. Der Trainer von Firbrook Athletic hält seine Derbyansprache auf Gälisch.
+- **Die Zugezogenen** bringen ihre eigenen Sprachen mit; in Klinik, Hochschule und bei den Vereinen hört man viele.
+
+### Konfessionen
+
+| Bekenntnis | Kirchen | Anteil *(Vorschlag)* |
+|---|---|---|
+| katholisch | Kathedrale (Sitz des Bistums), Kloster, Pfarrkirche in der Unterstadt | rund 55 % |
+| evangelisch | Kirche der Gärtner in Gartenfeld, Pfarrkirche in Kirchacker | rund 20 % |
+| Freie evangelische Gemeinde | alte Kirche in der Fischerwiek | rund 3 % |
+| andere oder keine | | rund 22 % |
+| **Summe** | | **100 %** |
+
+Die Kirchen sind in der Stadt mehr als Bekenntnis: Advent, Weihnachten, Martinsfeuer und Orgelreihe feiert die ganze Stadt, gleich wer wohin gehört (Themenband Kirchen und Glaube, vorgemerkt).
+
+### Die keltischen Familien
+
+Sie berufen sich auf Ategnata, die Gründerin, und auf die Ategnatoi um Iantumara, die nach 1220 die Bürger gegen Abt und Fürst in den Rat brachten. Heute vor allem in der alten Unterstadt am Burghügel und im Kessel. Sie tragen den Namen Unterstadt mit Stolz und halten die gälischen Namen am Leben. Als eigene Gruppe nimmt man sie wahr, wenn es um die alten Rechte und Bräuche geht, etwa das Sonnenfeuer; im Alltag sind sie längst alle.
+
+### Die Säumerfamilien
+
+Sie gelten als die ältesten des Tals: Ihre Vorfahren haben den Weg über die Pässe gebaut, an dem die Stadt reich wurde. Viele sitzen heute in der Altstadt und in der Unterstadt. Was geblieben ist: der Stolz auf den Weg und die Erinnerung an Cintugnatos, der dem ersten Fürsten den Zoll verweigerte.
+
+### Die Nachfahren der Nordmänner
+
+Um 900 kam Ulf Breitschulter mit dreißig Leuten und blieb. Seine Leute rodeten die Hänge über dem Vorland, einige zogen an die Bucht der Firwater und gründeten die Fischerwiek. Geblieben sind nordische Hofnamen im Vorland, Wörter wie *wiek*, die Maibäume nach nordischer Art auf den Grünplätzen der Fischerwiek und der Handballverein. Als eigene Gruppe nimmt man sie in der Wiek wahr, sonst kaum noch.
+
+### Die normannischen Familien
+
+Seit der Eroberung im 11. Jahrhundert die Rittergeschlechter von Kessel und Vorland, aus denen die Fürsten und die Burgherren kamen. Sieger und Besiegte haben sich früh gemischt; die Enkel des Tancrède sprachen schon beide Sprachen. Heute erkennt man sie an den Namen und an der Burg: Die Nachfahren der Fürsten wohnen als Privatleute in den Wohntürmen. Man lädt sie zu jedem Fest ein, und sie sitzen nie in der ersten Reihe.
+
+### Die Familien der Bahn
+
+Mit der Bahn ab 1874 kamen Eisenbahner, Handwerker, Hoteliers und Kaufleute, für die die Stadt hinter der Mauer zu eng war; um 1885 wuchs Kirchacker, ab 1895 die Bunte Reihe für die Arbeiter von Bahn und Kraftwerk. Nach drei, vier Generationen gelten sie als alt eingesessen; geblieben ist der Stolz auf die Bahn, den man bei Firbrook Athletic, „den Eisenbahnern“, auf den Rängen hört.
+
+### Die Rückkehrer
+
+Nach dem Jahr ohne Sommer wanderten 1817 bis 1819 viele Familien aus Kessel und Vorland nach Übersee aus. Ihre Enkel kamen in den 1870ern zurück, gründeten Candlewick am Miner's Lake, bauten es wie die Städte, in denen sie aufgewachsen waren, und fanden 1878 Silber. Nach der Schließung des Bergwerks 1912 zogen viele in die Stadt und gründeten 1913 den Candlewick HC. Sie gelten im ganzen Tal als die, die zurückkamen, und werden dafür gemocht; viele Familien in Candlewick und Glenhaven sind miteinander verwandt.
+
+### Die Zugezogenen von heute
+
+Fachkräfte von außerhalb des Tals, vor allem in Krankenhaus, Verwaltung, Schulen, Hochschule, Rettungsdienst und bei den Profivereinen, dazu jedes Jahr Saisonkräfte in Hotels, Gasthäusern und an der Seilbahn, von denen einige bleiben. Sie wohnen zuerst in Gartenfeld oder, mit Familie, in Klosterbrunn (Kapitel 2). Wer zuzieht, gilt die ersten Jahre als neu und nach dem ersten Winter als von hier; wer einen Lawinenwinter mitgemacht hat, für immer.
+
 
 ## 5 · Wohnen und Mieten *(offen)*
 

@@ -19,12 +19,15 @@ Orgelreihe
 - Ort: Kathedrale
 - Ausrichter: Kathedrale
 - Domchor, Mädchen- und Knabenchor; Orgelkonzerte das ganze Jahr, im Sommer eine Orgelreihe, im Advent Konzerte an jedem Wochenende.
+- Die Kirchen sind in der Stadt mehr als Bekenntnis: Advent, Weihnachten, Martinsfeuer und Orgelreihe feiert die ganze Stadt, gleich wer wohin gehört (Themenband Kirchen und Glaube, vorgemerkt).
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]]
+- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Martinsfeuer und Martinsumzug]]
 
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Sommer]]
 - [[Bauwerksbuch_Kathedrale]]
   - [[Bauwerksbuch_Kathedrale#Nutzung heute]]
+- [[Gesellschaftsstruktur]]
+  - [[Gesellschaftsstruktur#Konfessionen]]

@@ -46,6 +46,8 @@ Bistum des Tals mit der Kathedrale St. Nikolaus als Bischofskirche.
   - [[Bauwerksbuch_Kloster#8 · Abtshaus]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
+- [[Gesellschaftsstruktur]]
+  - [[Gesellschaftsstruktur#Konfessionen]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Glaube]]
 - [[Terminregister]]

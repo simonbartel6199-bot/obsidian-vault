@@ -47,6 +47,8 @@ Karsee, ca. 7,3 ha · Osten, mit Candlewick am Nordufer
   - [[Geschichtsbuch#Die Rückkehr (1870er)]]
   - [[Geschichtsbuch#Das Silber am Miner's Lake (1878–1912)]]
   - [[Geschichtsbuch#Das Schaubergwerk (späte 1980er)]]
+- [[Gesellschaftsstruktur]]
+  - [[Gesellschaftsstruktur#Die Rückkehrer]]
 - [[Ortsband_Candlewick]]
   - [[Ortsband_Candlewick#1 · Überblick]]
   - [[Ortsband_Candlewick#1870er — Die Rückkehr]]

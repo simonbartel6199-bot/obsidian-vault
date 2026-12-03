@@ -21,10 +21,10 @@ Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hina
 - Seitdem brennt in der längsten Nacht des Jahres ein Feuer auf dem Burghügel, das Sonnenfeuer.
 - In der Wintersonnenwende 858, während auf dem Burghügel das Sonnenfeuer brennt, empfängt Litaviccos den Raben.
 - 540 · Der Kornspeicher: Fürstin Litumara lässt neben der Halle den Kornspeicher mit den drei Schlüsseln bauen; im Winter davor brennt auf der Kuppe das erste Sonnenfeuer.
+- Als eigene Gruppe nimmt man sie wahr, wenn es um die alten Rechte und Bräuche geht, etwa das Sonnenfeuer; im Alltag sind sie längst alle.
 - Was das bedeutet: Das Sonnenfeuer brennt bis heute in der längsten Nacht auf der Burg.
 - Der Litumaraplatz, einer der kleinen Plätze im Nordosten, zum Burghügel hin, nach Fürstin Litumara, die 539 das erste Sonnenfeuer entzünden ließ; von hier sieht man das Feuer in der längsten Nacht.
 - Vindoros befestigt den Fluchtplatz auf dem Burghügel und nimmt am Fuß den Zoll; 539 lässt Fürstin Litumara dort das Sonnenfeuer entzünden, 540 den Kornspeicher mit drei Schlüsseln bauen. 1049 nehmen die Normannen den Fürstensitz.
-- Was das bedeutet: Das Sonnenfeuer brennt bis heute in jeder längsten Nacht auf der Burg, und die Unterstadt steht darunter und sieht zu.
 
 ## Verbunden mit
 - [[Das Sonnenfeuer (539)]] · [[Der Frieden der längsten Nacht (858)]] · [[Burg (Unterstadt)]] · [[Burgweg]] · [[Unterstadt]] · [[Käthe MacDonald]] · [[Chris Tus]] · [[Sandrine Collet]] · [[Mathis Barbier]] · [[Litaviccos]] · [[Fürstin Litumara]] · [[Litumaraplatz]]
@@ -44,6 +44,8 @@ Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hina
   - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-34 · Burg · G]]
+- [[Gesellschaftsstruktur]]
+  - [[Gesellschaftsstruktur#Die keltischen Familien]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Entfernungen]]
   - [[Stadtbuch#Um 100 v. Chr. bis 1049 · Fürsten, Zoll und Nordmänner]]

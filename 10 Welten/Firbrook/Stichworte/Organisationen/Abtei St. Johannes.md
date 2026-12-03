@@ -66,6 +66,8 @@ Benediktinerabtei in Klosterbrunn mit rund 60 Mönchen; Bau und Gelände stehen 
   - [[Geschichtsbuch#Die Hochschule (1923)]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]
+- [[Gesellschaftsstruktur]]
+  - [[Gesellschaftsstruktur#Die keltischen Familien]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Glaube]]
 - [[Terminregister]]
