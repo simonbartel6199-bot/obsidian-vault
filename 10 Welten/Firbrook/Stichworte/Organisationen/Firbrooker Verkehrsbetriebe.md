@@ -22,7 +22,7 @@ Stadteigenes Unternehmen für Straßenbahn, Bus, Bahn und Seilbahn.
 - Ersatzteile für die DÜWAG-Wagen werden zum Teil selbst gefertigt
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook]] · [[Seonaid Whitaker]]
+- [[Stadtverwaltung Firbrook]] · [[Seonaid Whitaker]] · [[Isabeaustraße]] · [[Sternfahrt der Seilbahn]] · [[Weihnachtsbahn]]
 
 ## Personen (12)
 - [[Ioan Bowen]] (36) · Lokführer

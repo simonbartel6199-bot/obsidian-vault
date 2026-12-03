@@ -21,7 +21,7 @@ Mairi, die Meisterin des Spitals der Nuala, holt die alten Regeln der Nuala aus 
 - Mairi, der Meisterin des Spitals der Nuala in der Pest von 1566
 
 ## Verbunden mit
-- [[Nuala]]
+- [[Nuala]] · [[Deirdre O'Sullivan]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Die zweite Pest (1566)]]

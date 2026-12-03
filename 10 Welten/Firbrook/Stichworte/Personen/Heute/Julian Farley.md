@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Joggt nach dem Dienst am Mönchsufer und kennt jede der sechs Brücken am Klang
 
 ## Verbunden mit
-- [[Klosterbrunn]]
+- [[Klosterbrunn]] · [[Mönchsufer]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

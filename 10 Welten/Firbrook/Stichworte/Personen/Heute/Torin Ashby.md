@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Weiß, welcher Baum am Hang wackelt, bevor der Sturm es tut
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Bela Gerung]] · [[Conor MacQuarrie]] · [[Freya Sinclair]] · [[Iona Palmer]]
+- [[Unterstadt]] · [[Bela Gerung]] · [[Conor MacQuarrie]] · [[Freya Sinclair]] · [[Iona Palmer]] · [[Burgweg]] · [[Strohsterne am größten Bergahorn]] · [[Mairead Pryce]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

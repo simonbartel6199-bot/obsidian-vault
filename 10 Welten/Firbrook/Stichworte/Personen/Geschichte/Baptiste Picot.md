@@ -18,7 +18,7 @@ Der Kornhändler Baptiste Picot hat seinen Speicher am Mühlkanal voll, aber er 
 - Der Kornhändler Baptiste Picot hat seinen Speicher am Mühlkanal voll, aber er verkauft nicht.
 
 ## Verbunden mit
-- 
+- [[Mühlkanal]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Der Brotaufstand (1817)]]

@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - mittelgroß, rundes Gesicht, dunkle Locken mit Haarreif; Ergotherapeutin mit Praxis in Gartenfeld, Mutter eines Sohnes in der Kinderfeuerwehr; kam eigentlich nur zum Abholen und hat nach drei Wochen die Bastelkiste übernommen
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Gartenfeld]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#Kinderfeuerwehr]]

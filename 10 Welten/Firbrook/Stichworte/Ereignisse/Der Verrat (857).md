@@ -22,7 +22,7 @@ Der Verrat: Litaviccos verrät dem Raben den Zug des Fürsten zur Alm; Hinterhal
 - Über sechzig Männer sterben, die meisten aus dem Tal.
 
 ## Verbunden mit
-- Epoche: [[Zoll, Blut und Nordmänner (Epoche)]]
+- Epoche: [[Zoll, Blut und Nordmänner (Epoche)]] · [[Vorland]]
 - Personen: [[Cassicos]] · [[Fürst Dumnorix]] · [[Litaviccos]]
 
 ## Fundstellen

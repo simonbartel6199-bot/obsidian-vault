@@ -22,7 +22,7 @@ Auf dem Markt der Stadt ist es Brauch, im Herbst den besten Käse des Tals zu k�
 - Hier lebt die alte Rivalität von Vorland und Kessel weiter, als Spott über den Käse der anderen; beim Käsepreis auf dem Herbstmarkt richtet seit der Käsefehde eine Jury aus der Stadt, damit keine der beiden Seiten über die andere urteilt.
 
 ## Verbunden mit
-- [[Die Käsefehde (1219)]] · [[Neelville]] · [[Solène Guérin]] · [[Marit Ek]]
+- [[Die Käsefehde (1219)]] · [[Neelville]] · [[Solène Guérin]] · [[Marit Ek]] · [[Monument der Totenmatten (Kirchacker)]] · [[Vorland]] · [[Totenmatten (Tal)]]
 
 ## Fundstellen
 - [[Terminregister]]

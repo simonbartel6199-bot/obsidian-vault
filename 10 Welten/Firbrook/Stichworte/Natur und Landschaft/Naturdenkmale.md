@@ -19,7 +19,7 @@ Naturdenkmale sind die 14 Wasserfälle an den Bächen, die Höhlen in den Kalkw�
 - Benannt sind der Wiekenahorn, ein alter Bergahorn mit Bank am Ende des Bootswegs an der Firwater im Außengebiet West (Viertelband Fischerwiek, Kapitel 4), und die Hoflinde der Burg, eine Sommerlinde von ca. 600 Jahren, die älteste Pflanze der Burg, die unteren Äste auf vier Sandsteinsäulen (Bauwerksbuch Burg); die übrigen Bäume sind .
 
 ## Verbunden mit
-- Benannt: [[Wiekenahorn]] · [[Hoflinde (Burg)]]
+- Benannt: [[Wiekenahorn]] · [[Hoflinde (Burg)]] · [[Firwater]] · [[Fischerwiek]]
 - [[Tal]] · [[Vorland]] · [[Gebirge]] · [[Naturschutzgebiete]]
 
 ## Fundstellen

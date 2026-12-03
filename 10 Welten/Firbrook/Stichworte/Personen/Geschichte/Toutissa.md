@@ -20,7 +20,7 @@ Im Winter 1274 bricht in der Backstube der Toutissa in einer Gasse hinter dem Ma
 - Toutissa wird aus der Stadt gewiesen und stirbt im Frühjahr darauf im Vorland.
 
 ## Verbunden mit
-- 
+- [[Vorland]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Der Stadtbrand]]

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat die Ladesäulen an der Tankstelle von Ben Zin geplant
 
 ## Verbunden mit
-- [[Neelville]] · [[Stadtwerke]]
+- [[Neelville]] · [[Stadtwerke]] · [[Vorland]] · [[Ben Zin]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Gassen]]

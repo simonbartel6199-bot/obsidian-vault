@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat in den Gewächshäusern eine Ecke mit Bergahornen aus Samen vom Wiekenahorn
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Jule Ehlers]] · [[Theresa Blanchard]]
+- [[Fischerwiek]] · [[Jule Ehlers]] · [[Theresa Blanchard]] · [[Bunte Reihe (Fischerwiek)]] · [[Wiekenahorn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Stadtrand]]

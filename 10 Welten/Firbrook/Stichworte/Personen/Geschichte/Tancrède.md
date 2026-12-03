@@ -28,7 +28,7 @@ Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten a
 - … weitere 9 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Fürstin Rhiannon]] · [[Mahaut]] · [[Eporedorix]] · [[Fürst Onfroi]]
+- [[Fürstin Rhiannon]] · [[Mahaut]] · [[Eporedorix]] · [[Fürst Onfroi]] · [[Vorland]] · [[Salzpass]] · [[Totenmatten (Tal)]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]

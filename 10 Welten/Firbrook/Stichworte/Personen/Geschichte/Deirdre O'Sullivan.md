@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - Deirdre O'Sullivan
 
 ## Verbunden mit
-- [[Mairi]]
+- [[Mairi]] · [[Corinne Moreau]] · [[Mairi Sutherland]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Geschichte]]

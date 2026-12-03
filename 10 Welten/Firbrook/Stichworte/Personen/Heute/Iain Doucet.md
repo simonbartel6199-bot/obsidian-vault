@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hauptstraße (GF DK-07)
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Bryony Mercer]] · [[Fiona Landry]]
+- [[Glenhaven]] · [[Bryony Mercer]] · [[Fiona Landry]] · [[Gasthäuser mit Frühstückspension (Glenhaven)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hauptstraße]]

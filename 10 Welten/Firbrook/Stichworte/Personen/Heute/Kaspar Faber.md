@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Nachmittags zu, wenn er bläst; dann hängt ein Zettel an der Tür, auf den er eine kleine Kugel malt, jeden Tag eine andere
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[Isobelgasse]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]

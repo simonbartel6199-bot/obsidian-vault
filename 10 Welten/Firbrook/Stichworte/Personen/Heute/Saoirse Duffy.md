@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lässt sie danach den Proinsiasplatz zeichnen, und jedes Jahr malt einer Fontaines Schlange davor
 
 ## Verbunden mit
-- [[Gartenfeld]]
+- [[Gartenfeld]] · [[Wohngebiet am Rand (Gartenfeld)]] · [[Proinsiasplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

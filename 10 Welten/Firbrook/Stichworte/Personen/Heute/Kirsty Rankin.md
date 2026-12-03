@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lässt im Saloon kein Lied über Bergleute spielen, das sie nicht vorher gehört hat
 
 ## Verbunden mit
-- [[Candlewick]] · [[Megan Sutherland]] · [[Owain Hughes]]
+- [[Candlewick]] · [[Megan Sutherland]] · [[Owain Hughes]] · [[Main Street]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]

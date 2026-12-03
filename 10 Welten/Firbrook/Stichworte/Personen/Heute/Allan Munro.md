@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Munro-Hof
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[Munro-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]

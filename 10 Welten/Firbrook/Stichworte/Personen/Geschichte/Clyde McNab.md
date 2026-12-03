@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - Kommandant Clyde McNab setzt an der Main Street ein Feuerwehrhaus aus gelbem Backstein durch (GF BS-05).
 
 ## Verbunden mit
-- 
+- [[Main Street]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#BS-05 · Feuerwehrhaus · C]]

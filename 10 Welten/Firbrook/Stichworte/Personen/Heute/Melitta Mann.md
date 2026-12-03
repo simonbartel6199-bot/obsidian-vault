@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Unten Kuchen, oben die Marsdens; wer nach dem Filterkaffee fragt, bekommt einen Vortrag
 
 ## Verbunden mit
-- [[Neustadt]] · [[Bronwyn Davies]] · [[Finn Marsden]] · [[Philippa Stewart]]
+- [[Neustadt]] · [[Bronwyn Davies]] · [[Finn Marsden]] · [[Philippa Stewart]] · [[Hauptplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

@@ -21,7 +21,7 @@ Am Nikolaustag 1336 weiht ihn Bischof Cormac.
 - Am Nikolaustag 1336 weiht ihn Bischof Cormac.
 
 ## Verbunden mit
-- [[Iantumara]] · [[Bischof Camulogenos]] · [[Bischof Aled]]
+- [[Iantumara]] · [[Bischof Camulogenos]] · [[Bischof Aled]] · [[Nikolaustag]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Kathedrale#Innenraum als Rundgang]]

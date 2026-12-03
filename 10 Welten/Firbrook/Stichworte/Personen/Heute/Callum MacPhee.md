@@ -5,7 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00285"]
 alter: 21
 viertel: []
-organisation: []
+organisation: ["[[Candlewick HC]]"]
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -14,13 +14,13 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-21 Jahre · aus dem Tal (Glenhaven)
+21 Jahre · aus dem Tal (Glenhaven) · Candlewick HC
 
 ## Stichworte
 - dritter Torhüter, lernt bei Novák; fleißig, nervös vor großen Spielen
 
 ## Verbunden mit
-- 
+- [[Candlewick HC]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Vereinsbuch_Eishockey#Kapitel 8 · Kader]]

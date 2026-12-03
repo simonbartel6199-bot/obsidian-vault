@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Läuft heimlich am Mönchsufer, bevor die Torglocken zur Vigil läuten
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Abtei St. Johannes]] · [[Bruder Dominic]] · [[Bruder Gregory]]
+- [[Klosterbrunn]] · [[Abtei St. Johannes]] · [[Bruder Dominic]] · [[Bruder Gregory]] · [[Glenhaven]] · [[Mönchsufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]

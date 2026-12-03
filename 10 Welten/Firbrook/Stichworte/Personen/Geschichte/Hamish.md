@@ -20,7 +20,7 @@ Kornmeister Hamish öffnet die Speicher der Stadt nach dem alten Speicherbrauch,
 - Kornmeister Hamish öffnet die Speicher nach dem alten Speicherbrauch; in der Unterstadt backt die Bäckerin Gráinne aus dem Korn des Speichers jeden Morgen Brot für alle Häuser ihrer Gasse und verlangt dafür nur, dass jeder einmal in der Woche den Ofen mit Holz füttert.
 
 ## Verbunden mit
-- [[Fürstin Litumara]]
+- [[Fürstin Litumara]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Der Hungerwinter (1689)]]

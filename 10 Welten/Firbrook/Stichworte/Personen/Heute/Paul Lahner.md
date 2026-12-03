@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - An Rennwochenenden ist das Fass am Samstagabend leer, und er sagt, so sei es geplant
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Gilles Arsenault]]
+- [[Glenhaven]] · [[Gilles Arsenault]] · [[Iain Doucet]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hauptstraße]]

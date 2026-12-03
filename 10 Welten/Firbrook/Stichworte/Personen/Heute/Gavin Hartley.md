@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hat in dem Bad von 1911 schwimmen gelernt, in dem er heute aufpasst, und bringt jeder Grundschulklasse der Unterstadt bei, was Ronna MacIlwraith wollte: dass niemand im Tal untergeht
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Imke Rowlands]]
+- [[Unterstadt]] · [[Imke Rowlands]] · [[Ronna MacIlwraith]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]

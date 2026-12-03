@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wohnt zur Miete über der Apotheke und hört nachts das Telefon schon im Schlaf
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Bethany Crowther]]
+- [[Klosterbrunn]] · [[Bethany Crowther]] · [[Mönchsufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

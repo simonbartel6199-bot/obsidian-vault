@@ -20,7 +20,7 @@ Sieben Menschen sterben vor dem Tor: der Schmied Roderick Lamont, die Weberin Br
 - dem Schmied Roderick Lamont (einer der Sieben von 1848)
 
 ## Verbunden mit
-- [[René Gaillard]] · [[Martha Dunne]] · [[Isla]] · [[Gregor Urquhart]] · [[Colin Sweeney]] · [[Bridget Maxwell]] · [[Agnes McQueen]]
+- [[René Gaillard]] · [[Martha Dunne]] · [[Isla]] · [[Gregor Urquhart]] · [[Colin Sweeney]] · [[Bridget Maxwell]] · [[Agnes McQueen]] · [[Burgweg]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Der Bürgeraufstand (1848)]]

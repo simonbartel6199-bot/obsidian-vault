@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - groß, kräftig, dunkler Vollbart, Glatze; Holzfäller im Stadtwald, Kollege von Wiebke Hansen-Feddersen
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Wiebke Hansen-Feddersen]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]

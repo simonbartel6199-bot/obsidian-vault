@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Dorfplatz (GF DK-05)
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Maeve Ó Donnchadha]] · [[Paul Lahner]] · [[Sorcha Dawe]]
+- [[Glenhaven]] · [[Maeve Ó Donnchadha]] · [[Paul Lahner]] · [[Sorcha Dawe]] · [[Teapot Brook]] · [[Senovira]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hauptstraße]]

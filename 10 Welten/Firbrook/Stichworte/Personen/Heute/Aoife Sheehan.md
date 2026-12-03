@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat Orla Brunel versprochen, sie in den Ferien mitzunehmen
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Claire Grube]]
+- [[Unterstadt]] · [[Claire Grube]] · [[Orla Brunel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

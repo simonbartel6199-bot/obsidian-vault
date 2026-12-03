@@ -20,7 +20,7 @@ Gipfel · Westen, ca. 2.715 m
 - Lage: Westen, ca. 2.715 m
 
 ## Verbunden mit
-- [[Gebirge]]
+- [[Gebirge]] · [[Eaglerock-Alm (Gebirge)]] · [[Adlerfels-Unterstand (Gebirge)]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

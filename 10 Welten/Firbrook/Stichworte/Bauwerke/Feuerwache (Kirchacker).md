@@ -33,7 +33,7 @@ Nordflügel und Schlauchturm um 1885, Haupthaus mit Uhrenturm um 1904, Südflüg
 - Alarmlampen: an beiden Seiten der Front zwischen Treppenhaus und Halle, senkrecht, die Haube nach vorn, je eine große rote Alarmlampe mit Glashaube und Schutzkorb; sie leuchtet bei jedem Alarm.
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Edmond Aubry]] · [[Ivy Cormier]] · [[Kenny Ó Floinn]] · [[Konrad Gebhardt]]
+- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Edmond Aubry]] · [[Ivy Cormier]] · [[Kenny Ó Floinn]] · [[Konrad Gebhardt]] · [[Aubry-Ring]] · [[Wache Nordwest (Klosterbrunn)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

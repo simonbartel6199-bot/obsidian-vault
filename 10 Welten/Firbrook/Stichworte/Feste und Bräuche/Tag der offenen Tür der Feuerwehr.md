@@ -24,7 +24,7 @@ Tag der offenen Tür der Feuerwehr
 - Vom Uhrenturm des Gymnasiums: Einmal im Jahr, am Tag der offenen Tür der Schule, darf man hinauf; von oben sieht man über die bunten Dächer der Wiek bis an die Firwater, nach Osten über die Mauer auf die Türme der Kathedrale und nach Norden auf das Kloster.
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Feuerwehrfest]] · [[Firwater]]
 
 ## Fundstellen
 - [[Terminregister]]

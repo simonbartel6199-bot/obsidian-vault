@@ -19,7 +19,7 @@ Pflege. Burggärtner Torin Ashby und seine Gehilfin Mairead Pryce pflegen Bäume
 - Kränze: Torin Ashby und Mairead Pryce binden aus Stechpalmen und Tannengrün die Kränze für Tore und Türen.
 
 ## Verbunden mit
-- 
+- [[Torin Ashby]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#3.21 · Bäume und Gärten]]

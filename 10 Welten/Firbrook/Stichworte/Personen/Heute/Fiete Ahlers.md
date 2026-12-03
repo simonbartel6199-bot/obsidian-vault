@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ist inzwischen der Einzige, mit dem die alte Kuh Berta auf die Weide geht
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Solène Guérin]]
+- [[Unterstadt]] · [[Solène Guérin]] · [[Fischerwiek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

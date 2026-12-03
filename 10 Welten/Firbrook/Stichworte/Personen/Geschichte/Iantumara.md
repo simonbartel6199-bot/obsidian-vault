@@ -28,7 +28,7 @@ In der Unterstadt sammelt Iantumara die Kelten um sich, die Tochter eines Gerber
 - … weitere 6 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Vepotalos]] · [[Dombaumeister Tomos]] · [[Baumeister Lorcan]] · [[Eporedorix]] · [[Bischof Cormac]] · [[Bischof Camulogenos]] · [[Dombaumeister Maredudd]]
+- [[Vepotalos]] · [[Dombaumeister Tomos]] · [[Baumeister Lorcan]] · [[Eporedorix]] · [[Bischof Cormac]] · [[Bischof Camulogenos]] · [[Dombaumeister Maredudd]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Kathedrale#Krypta und Sakristei]]

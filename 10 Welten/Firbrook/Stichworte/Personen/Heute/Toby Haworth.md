@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Arbeitet oft mit Kai Mauer und hat dessen Firmenschild in Stein gehauen
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Felicity Bentley]] · [[Georgina Denton]] · [[Neil Radcliffe]] · [[Reuben Barker]]
+- [[Klosterbrunn]] · [[Felicity Bentley]] · [[Georgina Denton]] · [[Neil Radcliffe]] · [[Reuben Barker]] · [[Ategnatastraße]] · [[Cuthbert Haworth]] · [[Kai Mauer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - Die Main Street mit Laden, Hotel (1880, Hattie Fenwick) und Holzkirche (1881, Pastor Horace Dunbar, die Glocke aus dem ersten Silber) entsteht in diesen Jahren (GF BS-01, BS-03, BS-04).
 
 ## Verbunden mit
-- [[Hattie Fenwick]]
+- [[Hattie Fenwick]] · [[Main Street]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#BS-03 · Kirche · C]]

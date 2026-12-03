@@ -18,7 +18,7 @@ BAND = os.path.join(WELT, 'Bände')
 STICH = os.path.join(WELT, 'Stichworte')
 sys.path.insert(0, HIER)
 from orgregeln import orgs_von
-VEREINE = {'Firbrook Athletic 1900', 'Firbrook HK'}  # Ordner „Vereine und Ligen“
+VEREINE = {'Firbrook Athletic 1900', 'Firbrook HK', 'Candlewick HC'}  # Ordner „Vereine und Ligen“
 
 # typ, aliases, Bände (erster = Hauptband), Kurz, Stichworte (wörtlich im Hauptband), Verbunden mit
 ORGS = [
@@ -77,7 +77,7 @@ ORGS = [
    'Rot #bb0000, Grau #666666, Schwarz #000000, Dunkelrot #70071c, Leuchtrot #ed0404',
    '„Dìleas gu Bràth“ (gälisch: „Treu für immer“)', 'rund 9.000',
    'Präsidentin Mhairi McKinnon; Vorstandsvorsitzender der AG Alexandre Beaulieu'],
-  verbunden=['Kirchacker', 'Ruairidh MacLachlan', 'Mhairi McKinnon', 'Kilbrannan Rovers']),
+  verbunden=['Kirchacker', 'Ruairidh MacLachlan', 'Mhairi McKinnon', 'Kilbrannan Rovers', 'Ronald Baird', 'Donald Crawford', 'Alasdair Napier', 'Henrik Strand']),
  dict(name='Firbrook HK', typ='organisation', art='Verein',
   aliases=['Firbrook Håndboldklub', 'Fischerwiek Håndboldklub', 'die Nordlichter', 'FHK'],
   baende=['Vereinsbuch_Handball', 'Ligenband'],
@@ -88,6 +88,16 @@ ORGS = [
    '1931 von der Sportlehrerin Astrid Momsen als Fischerwiek Håndboldklub, im Gasthaus Zum Netz',
    'Vorsitzende Bente Kjeldsen; Geschäftsführer der Spielbetriebs-GmbH Kjell Sandberg'],
   verbunden=['Fischerwiek', 'Astrid Momsen', 'Bente Kjeldsen', 'IK Skarvik']),
+ dict(name='Candlewick HC', typ='organisation', art='Verein',
+  aliases=['Candlewick Ospreys', 'Ospreys'],
+  baende=['Vereinsbuch_Eishockey', 'Ligenband'],
+  zeit='gegründet 1913',
+  kurz='Eishockeyverein der Stadt, Mannschaft Candlewick Ospreys; gegründet von früheren Bergleuten aus Candlewick.',
+  stichworte=['1913 in Firbrook von früheren Bergleuten aus Candlewick, benannt nach dem Dorf, das sie verlassen hatten',
+   'Violett #241773, Altgold #9e7c0c, Blau #003594, Schwarz #000000, Gelb #ffd100',
+   'Arena (ST-35), gemeinsam mit dem Firbrook HK', 'rund 4.000',
+   'Präsident Malcolm Tremblay; Vorstand der AG Kristian Holmqvist (Sport) und Nadine Boucher (Finanzen) (Kapitel 6)'],
+  verbunden=['Candlewick', 'Glenhaven', 'Malcolm Tremblay', 'Kelsey Marchand', 'Jordan Leclair', 'Mettenschicht', 'Firbrook HK', 'Lorne Chisholm', 'Réjean Thibodeau', 'Bjarne Ekholm']),
  # --- ab hier: Organisationen ohne eigenen Band; Stichworte als (Band, Text), Fundstellen per Suche ---
  dict(name='Polizeiinspektion', art='Polizei', ordner='Organisationen', nummer='ST-37',
   aliases=['Polizei', 'Stadtwache'], baende=['Viertelband_Nord', 'Gebaeudefuehrer', 'Stadtbuch'],

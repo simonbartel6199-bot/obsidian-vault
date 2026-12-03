@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Trägt samstags das Freibrot zu den Älteren, die das Holz nicht mehr selbst bringen können
 
 ## Verbunden mit
-- [[Unterstadt]]
+- [[Unterstadt]] · [[Alte Unterstadt]] · [[Christophe Lacroix]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]

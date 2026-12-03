@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Seine Familie stammt von den Nordmännern an den Hängen, und er sagt es jedem, der einen nordischen Namen hat
 
 ## Verbunden mit
-- [[Neelville]] · [[Amaury Fitz-Néel]] · [[Nadège Roussel]]
+- [[Neelville]] · [[Amaury Fitz-Néel]] · [[Nadège Roussel]] · [[Vorland]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Anger]]

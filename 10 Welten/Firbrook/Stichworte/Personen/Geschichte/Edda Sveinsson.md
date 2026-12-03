@@ -20,7 +20,7 @@ Edith Hinrichsen (79), Bewohnerin — wohnt im Haus, das Solveig Sveinsson 1931 
 - Edda Sveinsson, die die Bunte Reihe nach den Plänen ihrer Mutter zu Ende baute
 
 ## Verbunden mit
-- [[Solveig Sveinsson]]
+- [[Solveig Sveinsson]] · [[Edith Hinrichsen]] · [[Bunte Reihe (Fischerwiek)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

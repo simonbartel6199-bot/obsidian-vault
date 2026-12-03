@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hängt im Sommer die Fahnen aller Länder heraus, aus denen Gäste kommen, und an manchen Tagen reicht die Fassade nicht
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Eamon Nolan]] · [[Solène Mercier]] · [[Tobias Seidel]]
+- [[Gartenfeld]] · [[Eamon Nolan]] · [[Solène Mercier]] · [[Tobias Seidel]] · [[Herluinstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]

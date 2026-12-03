@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - mittelgroß, schmales Gesicht, kurze silbergraue Haare; Hausärztin in Gartenfeld, kommt meist dann, wenn es schon vorbei ist, und hilft trotzdem
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Gartenfeld]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]

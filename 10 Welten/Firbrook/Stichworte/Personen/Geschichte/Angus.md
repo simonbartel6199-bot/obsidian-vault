@@ -19,7 +19,7 @@ Ihr Anführer ist Angus, ein Säumer mit vierzig Maultieren, der jeden Pfad zwis
 - Ihr Anführer ist Angus, ein Säumer mit vierzig Maultieren, der jeden Pfad zwischen Pilgrims Pass und Salzpass kennt.
 
 ## Verbunden mit
-- 
+- [[Pilgrims Pass]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]

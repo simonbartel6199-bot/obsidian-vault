@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - mittelgroß, ovales Gesicht, Brille, grau melierter Bart; Lehrer an der Grundschule in Klosterbrunn, kommt in jeder Pause, in der es piept
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Klosterbrunn]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Wache Nordwest · erweiterter Kern]]

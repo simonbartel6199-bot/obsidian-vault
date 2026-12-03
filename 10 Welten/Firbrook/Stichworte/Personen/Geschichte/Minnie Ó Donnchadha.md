@@ -20,7 +20,7 @@ Maeve Ó Donnchadha (51), Tante-Emma-Laden — Urenkelin der Krämerin Minnie Ó
 - 1879 · Der Laden: Die Krämerin Minnie Ó Donnchadha eröffnet ihn mit hoher Scheinfassade, damit man ihn von der Straße aus sieht.
 
 ## Verbunden mit
-- 
+- [[Maeve Ó Donnchadha]] · [[Áine Ó Laoghaire]] · [[Struan Lyons]] · [[Ailbhe Rowe]] · [[Rowan Paradis]] · [[Niamh Snook]] · [[Holly Brennan]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hauptstraße]]

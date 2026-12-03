@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Verteilt im Advent Lakritz an die Pendler, die morgens an ihrer Tür vorbei zum RE laufen
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Eamon Nolan]] · [[Frank Reich]] · [[Nadine Lemieux]] · [[Priya Kennedy]] · [[Tobias Seidel]]
+- [[Gartenfeld]] · [[Eamon Nolan]] · [[Frank Reich]] · [[Nadine Lemieux]] · [[Priya Kennedy]] · [[Tobias Seidel]] · [[Herluinstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]

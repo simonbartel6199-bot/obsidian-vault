@@ -1,7 +1,7 @@
 ---
 typ: bauwerk
 welt: "[[Firbrook]]"
-aliases: ["ST-30", "Kloster"]
+aliases: ["ST-30"]
 liegt_in: "[[Klosterbrunn]]"
 nummer: ST-30
 stufe: G (eigenes Buch)
@@ -34,7 +34,7 @@ Abtei St. Johannes im Tal, Patron Johannes der Täufer · Baujahre 1096–1130, 
 - Die Klosterkirche: Kreuzförmige Basilika aus honigfarbenem Kalkstein, Zier aus hellem Kalkstein, Dächer flach aus Blei hinter Brüstungen.
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Abtei St. Johannes]] · [[Isla-Hochschule]] · [[Abt Adrien]] · [[Abt Aodh]] · [[Abt Declan]] · [[Abt Ignace]] · [[Abt Ilbert]] · [[Abt Serlo]] · [[Abt Étienne]] · [[Bruder Colmán]] · [[Bruder Colmán der Jüngere]] · [[Bruder Fergan]] · [[Bruder Ithel]] · [[Edmond Aubry]] · [[Eilidh MacFie]] · [[Fionnán]] · [[Glockengießer Madoc]] · [[Isla]] · [[Meister Barthélemy]] · [[Meister Richer]] · [[Morven]] · [[Orgelbauer Blaise]]
+- [[Klosterbrunn]] · [[Abtei St. Johannes]] · [[Isla-Hochschule]] · [[Abt Adrien]] · [[Abt Aodh]] · [[Abt Declan]] · [[Abt Ignace]] · [[Abt Ilbert]] · [[Abt Serlo]] · [[Abt Étienne]] · [[Bruder Colmán]] · [[Bruder Colmán der Jüngere]] · [[Bruder Fergan]] · [[Bruder Ithel]] · [[Edmond Aubry]] · [[Eilidh MacFie]] · [[Fionnán]] · [[Glockengießer Madoc]] · [[Isla]] · [[Meister Barthélemy]] · [[Meister Richer]] · [[Morven]] · [[Orgelbauer Blaise]] · [[Mühlkanal]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

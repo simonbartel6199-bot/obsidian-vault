@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat im Wartezimmer ein Aquarium mit Saiblingen aus der Firwater, die Knud Ingwersen ihr gebracht hat
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Jonna Karlsson]]
+- [[Fischerwiek]] · [[Jonna Karlsson]] · [[Sveinssonstraße]] · [[Firwater]] · [[Knud Ingwersen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]

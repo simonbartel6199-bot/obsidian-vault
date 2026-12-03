@@ -30,7 +30,7 @@ Baujahre 1878–1882 · Bergwerksbauten um 1880, Holz auf Bruchstein; stillgeleg
 - Zierrat: Schlägel und Eisen über Zechenhaus und Mundloch, Grubenlampen an den Stützen, ausgestellte Loren und ein Erzwagen am Hof; im Advent ein beleuchteter Schwibbogen über dem Mundloch und Lichter am Förderturm.
 
 ## Verbunden mit
-- [[Candlewick]] · [[Cathal MacEachern]] · [[Murray MacCrimmon]] · [[Ruth MacEachern]]
+- [[Candlewick]] · [[Cathal MacEachern]] · [[Murray MacCrimmon]] · [[Ruth MacEachern]] · [[Mettenschicht]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

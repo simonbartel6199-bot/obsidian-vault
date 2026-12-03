@@ -18,7 +18,7 @@ Angeführt werden sie von Gautier, einem Kaufmann aus einer alten normannischen 
 - Angeführt werden sie von Gautier, einem Kaufmann aus einer alten normannischen Familie, und Isobel, der Meisterin der Weberzunft, einer Ategnatoi aus der Unterstadt.
 
 ## Verbunden mit
-- [[Isobel]]
+- [[Isobel]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Die Zünfte und der Aufstand (1458 und 1463)]]

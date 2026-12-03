@@ -22,7 +22,7 @@ Eroberung durch die Normannen: Normannische Ritter kommen über den Salzpass, sc
 - Er sucht ein Land, das ihm gehört.
 
 ## Verbunden mit
-- Epoche: [[Die Normannen (Epoche)]]
+- Epoche: [[Die Normannen (Epoche)]] · [[Salzpass]]
 - Personen: [[Fürst Viridomaros]] · [[Mahaut]] · [[Tancrède]]
 
 ## Fundstellen

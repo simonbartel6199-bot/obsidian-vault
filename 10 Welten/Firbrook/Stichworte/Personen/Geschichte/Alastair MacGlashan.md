@@ -18,7 +18,7 @@ Alastair MacGlashan, der Leiter der Bergwacht, versorgt es mit seinen Leuten zu 
 - Alastair MacGlashan, der Leiter der Bergwacht, versorgt es mit seinen Leuten zu Fuß und mit dem Hubschrauber mit Brot, Medikamenten und Heizöl.
 
 ## Verbunden mit
-- 
+- [[Bergwacht]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Der Lawinenwinter (1999)]]

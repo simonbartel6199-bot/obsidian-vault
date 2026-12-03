@@ -21,7 +21,7 @@ Streit um den verdoppelten Zoll; Fürst Dumnorix der Harte lässt den nordischen
 - Sie schließen Frieden: Die Nordmänner zahlen nur den einfachen Zoll, das Tal gibt die Verschleppten nicht zurück, und für Ketil wird Wergeld gezahlt, siebzehn Jahre und zweihundert Tote zu spät, wie die Kesselleute sagen.
 
 ## Verbunden mit
-- [[Fürst Dumnorix]]
+- [[Fürst Dumnorix]] · [[Der Frieden der längsten Nacht (858)]] · [[Sonnenfeuer]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Zeitleiste]]

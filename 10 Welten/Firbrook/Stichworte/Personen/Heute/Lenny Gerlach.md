@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wohnt zur Miete im Nebenhaus von Tammo Behrens und bringt ihm dafür jeden Winter die Uhren der Stadtwerke zum Richten
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Stadtwerke]] · [[Tammo Behrens]]
+- [[Fischerwiek]] · [[Stadtwerke]] · [[Tammo Behrens]] · [[Bunte Reihe (Fischerwiek)]] · [[Sveinssonstraße]] · [[Mittsommer in der Fischerwiek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

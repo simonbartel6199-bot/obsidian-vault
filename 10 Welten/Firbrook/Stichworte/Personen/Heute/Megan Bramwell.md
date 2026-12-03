@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wohnt mit ihrer Tochter in einem Cottage gleich hinter dem Krankenhaus
 
 ## Verbunden mit
-- [[Klosterbrunn]]
+- [[Klosterbrunn]] · [[Mönchsufer]] · [[Nuala]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

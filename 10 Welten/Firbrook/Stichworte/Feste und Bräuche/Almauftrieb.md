@@ -20,7 +20,7 @@ Almauftrieb
 - Daraus erklären sich die Baujahre, die Monatsbilder mit dem Almauftrieb am Grundsteintag, die Figur des Glöckners Huw, die Grablege der Gründerin unter ihrem Grundstein, die Namen der Glocken nach dem Brand und die Orgel des Barock.
 
 ## Verbunden mit
-- [[Almhütten (Gebirge)]] · [[Gebirge]]
+- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Grundsteintag der Kathedrale]]
 
 ## Fundstellen
 - [[Terminregister]]

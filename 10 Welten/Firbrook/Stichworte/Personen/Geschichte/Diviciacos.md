@@ -20,7 +20,7 @@ Erster Schultheiß wird Diviciacos, ein Tuchhändler aus der Unterstadt, der mit
 - Diviciacos, dem ersten Schultheißen von 1203
 
 ## Verbunden mit
-- 
+- [[Unterstadt]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Das Stadtrecht]]

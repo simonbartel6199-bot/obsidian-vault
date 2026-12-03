@@ -23,7 +23,7 @@ Bürgermeister Edmond Aubry will kein weiteres Hinterhaus, sondern ein Haus, das
 - Für die vielen Gäste baut die Stadt Trinkhalle und Wandelhalle, das Brunnenhaus an der Quelle und das Kurhaus; Gärtnermeister Struan Kincaid gestaltet den Kurpark neu. 1903–1906 folgen gegenüber dem Nordtor des Parks das Kurhotel und an der Ategnatastraße die Stadtverwaltung, für die Bürgermeister Edmond Aubry den Baumeister Fernand Delattre holt.
 
 ## Verbunden mit
-- [[Fernand Delattre]] · [[Archibald Pantulf]] · [[Struan Kincaid]]
+- [[Fernand Delattre]] · [[Archibald Pantulf]] · [[Struan Kincaid]] · [[Aubry-Ring]] · [[Ategnatastraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-25 · Brücke des Aubry-Rings über den Mühlkanal · C]]

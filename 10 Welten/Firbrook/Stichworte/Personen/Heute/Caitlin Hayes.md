@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fährt jeden Morgen mit der Linie 2 aus der Neustadt und kommt immer mit einer Zimtschnecke von Andersen an
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]]
+- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Nele Vasseur]] · [[Neustadt]] · [[Luciafest in der Fischerwiek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]

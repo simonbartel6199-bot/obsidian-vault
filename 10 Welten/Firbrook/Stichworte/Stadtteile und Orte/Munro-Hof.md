@@ -20,7 +20,7 @@ Einzelhof im Nordnordosten, Getreidehof mit Steinmühle
 - Grant holt sein Fleisch vom Munro-Hof, Hinrichs ihr Mehl vom Boudreau-Hof.
 
 ## Verbunden mit
-- [[Tal]]
+- [[Tal]] · [[Allan Munro]] · [[Finlay Grant]] · [[Boudreau-Hof]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

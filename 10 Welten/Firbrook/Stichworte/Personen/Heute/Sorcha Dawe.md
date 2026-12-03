@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Trägt an Rennwochenenden sechs Teller auf einmal und behauptet, das habe sie beim Almabtrieb gelernt
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Gilles Arsenault]] · [[Maeve Ó Donnchadha]]
+- [[Glenhaven]] · [[Gilles Arsenault]] · [[Maeve Ó Donnchadha]] · [[Almabtrieb]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hauptstraße]]

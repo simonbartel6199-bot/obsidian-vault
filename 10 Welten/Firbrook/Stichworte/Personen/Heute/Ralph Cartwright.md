@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wenn die Glocke von 1612 eine Minute zu spät schlägt, rufen die Leute ihn an, nicht das Rathaus, und er ist meistens schon unterwegs
 
 ## Verbunden mit
-- [[Neustadt]] · [[Udo Hagedorn]]
+- [[Neustadt]] · [[Udo Hagedorn]] · [[Hauptplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

@@ -22,7 +22,7 @@ Der Raubritter vom Salzpass: Der Raubritter Drogo le Noir überfällt vom Schwar
 - Die Ordensritter der Kommende ziehen unter ihrem Komtur Herluin gegen ihn.
 
 ## Verbunden mit
-- Epoche: [[Die Ritterfehden (Epoche)]]
+- Epoche: [[Die Ritterfehden (Epoche)]] · [[Salzpass]]
 - Personen: [[Drogo]] · [[Herluin]]
 
 ## Fundstellen

@@ -28,7 +28,7 @@ Gründung von *Caladh a' Ghlinne*, dem heutigen Glenhaven: Die Hirtin Senovira �
 - … weitere 3 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Ludwig Hartmann]]
+- [[Ludwig Hartmann]] · [[Glenhaven]] · [[Die Gründung (Epoche)]] · [[Pilgrims Pass]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#DK-01 · Das Bergdorf mit seinen Bauernhöfen · E]]

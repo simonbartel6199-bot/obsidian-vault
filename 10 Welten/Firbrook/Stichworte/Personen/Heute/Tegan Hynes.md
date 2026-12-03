@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Main Street, Platz (GF BS-01)
 
 ## Verbunden mit
-- [[Candlewick]] · [[Christa Stollen]] · [[Dale Hogan]]
+- [[Candlewick]] · [[Christa Stollen]] · [[Dale Hogan]] · [[Main Street]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]

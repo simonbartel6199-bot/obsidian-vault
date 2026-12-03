@@ -22,7 +22,7 @@ Turold aus dem Haus des Néel hat nicht vergessen, dass seine Familie einmal nac
 - Turold, verraten 1388
 
 ## Verbunden mit
-- [[Néel]] · [[Eporedorix]]
+- [[Néel]] · [[Eporedorix]] · [[Vorland]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Der Verrat am Salzpass (1388)]]

@@ -19,7 +19,7 @@ Einzelhof im Südsüdwesten, Christbaumhof
 - Lässt jedem Gast am Abreisetag ein Glas Tannenhonig vom Lindberg-Hof auf das Bett stellen.
 
 ## Verbunden mit
-- [[Tal]]
+- [[Tal]] · [[Antke Lindberg]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

@@ -34,7 +34,7 @@ Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus Metallpaneelen in 
 - Eis: Nur für Eishockey liegt Eis auf dem Glasboden, sonst nicht.
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Firbrook HK]] · [[Ailsa Ramsden]]
+- [[Unterstadt]] · [[Firbrook HK]] · [[Ailsa Ramsden]] · [[Lucia-Spiel]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

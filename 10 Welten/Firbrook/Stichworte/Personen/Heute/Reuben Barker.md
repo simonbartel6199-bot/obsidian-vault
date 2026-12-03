@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hört bei der Arbeit Musik, aber nur, wenn keine Beerdigung ist
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Felicity Bentley]] · [[Georgina Denton]] · [[Neil Radcliffe]] · [[Toby Haworth]]
+- [[Klosterbrunn]] · [[Felicity Bentley]] · [[Georgina Denton]] · [[Neil Radcliffe]] · [[Toby Haworth]] · [[Ategnatastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Mutter von Rowan Paradis
 
 ## Verbunden mit
-- [[Glenhaven]]
+- [[Glenhaven]] · [[Biberweiher]] · [[Rowan Paradis]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

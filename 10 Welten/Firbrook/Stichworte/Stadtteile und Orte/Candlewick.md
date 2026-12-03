@@ -25,8 +25,8 @@ Candlewick wurde von den Enkeln der Ausgewanderten von 1817 gegründet, hoch obe
 - Anlageform: Straßendorf an einer kurzen Main Street, dahinter Wohnhäuser am Hang
 
 ## Verbunden mit
-- Straßen und Plätze: [[Cathal Street]] · [[Fenwick Square]] · [[Glück-auf-Weg]] · [[Lakeshore Walk]] · [[Main Street]] · [[Miners' Step]]
-- Organisationen: [[Freiwillige Feuerwehr Candlewick]] · [[Rettungsdienst der Stadt]] · [[Stadtverwaltung Firbrook]]
+- Straßen und Plätze: [[Cathal Street]] · [[Fenwick Square]] · [[Glück-auf-Weg]] · [[Lakeshore Walk]] · [[Main Street]] · [[Miners' Step]] · [[Nationalpark]] · [[Glenhaven]] · [[Miner's Lake]] · [[Cathal MacEachern]] · [[Erntewagenfest]]
+- Organisationen: [[Candlewick HC]] · [[Freiwillige Feuerwehr Candlewick]] · [[Rettungsdienst der Stadt]] · [[Stadtverwaltung Firbrook]]
 - Bauwerke: [[Altes Bergwerk (Candlewick)]] · [[Candlewick am Miner's Lake]] · [[Feuerwehrhaus (Candlewick)]] · [[Hotel mit Saloon-Bar (Candlewick)]] · [[Kirche (Candlewick)]]
 
 ## Personen (29)

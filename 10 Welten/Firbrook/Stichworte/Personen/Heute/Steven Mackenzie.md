@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Vater von Ella Mackenzie
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Stadtwerke]]
+- [[Kirchacker]] · [[Stadtwerke]] · [[Isabeaustraße]] · [[Ella Mackenzie]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]

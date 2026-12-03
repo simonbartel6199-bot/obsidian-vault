@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Arbeitet oft mit Duncan Rideout zusammen: Der richtet die Balken, er schließt das Dach
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Glenys MacFie]] · [[Lorna Tizzard]]
+- [[Glenhaven]] · [[Glenys MacFie]] · [[Lorna Tizzard]] · [[Duncan Rideout]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hintergassen]]

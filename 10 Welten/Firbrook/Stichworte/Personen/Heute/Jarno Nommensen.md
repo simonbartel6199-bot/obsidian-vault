@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Führt jeden Herbst seine Klassen den Bootsweg hinaus zum Wiekenahorn und erzählt dort von der Bucht
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Ronja Tierney]] · [[Smilla Ohlsen]] · [[Ubbo Martensen]]
+- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Ronja Tierney]] · [[Smilla Ohlsen]] · [[Ubbo Martensen]] · [[Bootsweg]] · [[Wiekenahorn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Altwiek]]

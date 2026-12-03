@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Geht jedes Jahr im Lichterzug vorn, aber hinter der Klasse von Eilidh Gunn
 
 ## Verbunden mit
-- [[Candlewick]] · [[Archie Galbraith]] · [[Ewan Kincaid]]
+- [[Candlewick]] · [[Archie Galbraith]] · [[Ewan Kincaid]] · [[Eilidh Gunn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Bergwerk]]

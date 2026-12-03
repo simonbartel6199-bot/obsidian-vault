@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent bindet sie für jede Station einen Adventskranz, umsonst
 
 ## Verbunden mit
-- [[Klosterbrunn]]
+- [[Klosterbrunn]] · [[Mönchsufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

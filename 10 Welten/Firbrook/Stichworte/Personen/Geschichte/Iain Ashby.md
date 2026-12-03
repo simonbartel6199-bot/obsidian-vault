@@ -18,7 +18,7 @@ Der Architekt Iain Ashby baut alle drei Häuser aus Rundholz auf Feldstein: das 
 - Der Architekt Iain Ashby baut alle drei Häuser aus Rundholz auf Feldstein: das Berggasthaus Salzpass, das Pilgerhaus und zuletzt, zur Eröffnung der Seilbahn, das Berggasthaus Edelweißkopf.
 
 ## Verbunden mit
-- 
+- [[Berggasthaus Salzpass (Gebirge)]] · [[Berggasthaus Edelweißkopf (Gebirge)]] · [[Pilgerhaus (Gebirge)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-49 · Berggasthäuser · E]]

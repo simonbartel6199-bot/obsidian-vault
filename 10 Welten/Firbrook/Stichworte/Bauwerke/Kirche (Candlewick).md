@@ -29,7 +29,7 @@ Baujahr 1881 · Holzkirche der Bergbaustädte im Carpenter Gothic · Candlewick,
 - Zierrat: Ortgangbretter mit Laubsägearbeiten, kleine Fialen an den Turmecken, Laternen am Portal; im Advent ein Stern im Turm und Kerzen in allen Fenstern.
 
 ## Verbunden mit
-- [[Candlewick]] · [[Horace Dunbar]]
+- [[Candlewick]] · [[Horace Dunbar]] · [[Main Street]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

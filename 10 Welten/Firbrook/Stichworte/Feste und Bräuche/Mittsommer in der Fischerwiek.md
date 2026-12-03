@@ -21,7 +21,7 @@ Mittsommer in der Fischerwiek: Maibäume nach nordischer Art auf den drei Grünp
 - Es ist die einzige Gaststätte der Wiek, und gerade deshalb geht hier jeder hin: der Stammtisch der alten Fischerfamilien, die Lehrer nach der Konferenz, die Mittsommerfeier, wenn es regnet.
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Lenny Gerlach]]
+- [[Fischerwiek]] · [[Lenny Gerlach]] · [[Firwater]] · [[Wiekenahorn]]
 
 ## Fundstellen
 - [[Terminregister]]

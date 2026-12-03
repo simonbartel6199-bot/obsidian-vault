@@ -24,7 +24,7 @@ Kanal, 8 m, Seitenarm der Firwater · durch den inneren Teil der Stadt
 - Sie kreuzt alle Achsen und zweimal den Mühlkanal.
 
 ## Verbunden mit
-- [[Tal]] · [[Neustadt]] · [[Gartenfeld]] · [[Klosterbrunn]] · [[Fischerwiek]]
+- [[Tal]] · [[Neustadt]] · [[Gartenfeld]] · [[Klosterbrunn]] · [[Fischerwiek]] · [[Firwater]] · [[Kranichsee]] · [[Hauptplatz]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

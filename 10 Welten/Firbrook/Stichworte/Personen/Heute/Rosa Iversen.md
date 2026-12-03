@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - zäh, läuft jeden Gegenstoß mit
 
 ## Verbunden mit
-- [[Firbrook HK]]
+- [[Firbrook HK]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kapitel 8 · Die Frauen: Kader]]

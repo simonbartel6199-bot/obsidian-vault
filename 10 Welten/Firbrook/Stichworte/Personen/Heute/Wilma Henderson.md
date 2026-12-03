@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Korrigiert noch immer die Rechtschreibung auf den Tafeln der Läden, mit Kreide und ohne zu fragen
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Ayla Strachan]] · [[Ilona Hammond]] · [[Laurent Barbier]] · [[Ole Andersen]]
+- [[Fischerwiek]] · [[Ayla Strachan]] · [[Ilona Hammond]] · [[Laurent Barbier]] · [[Ole Andersen]] · [[Sveinssonstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]

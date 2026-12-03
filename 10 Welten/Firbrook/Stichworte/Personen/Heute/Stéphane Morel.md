@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spielt in seiner Freizeit Handball in der Altherrenmannschaft und verliert ungern
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Ailsa Kowalczyk]] · [[Uta Brandt]] · [[Werner G. Fahr]]
+- [[Unterstadt]] · [[Ailsa Kowalczyk]] · [[Uta Brandt]] · [[Werner G. Fahr]] · [[Ategnatastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

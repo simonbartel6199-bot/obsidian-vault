@@ -24,7 +24,7 @@ Um 900 kommt Ulf Breitschulter, einst einer von Hrafns Männern, ein letztes Mal
 - Ulf Breitschulter, mit dessen Leuten um 900 die Fischer ins Tal kamen
 
 ## Verbunden mit
-- [[Gunnhild]]
+- [[Gunnhild]] · [[Firwater]] · [[Vorland]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-28 · Kirche · C]]

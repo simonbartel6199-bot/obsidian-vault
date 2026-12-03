@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Läuft jeden Morgen den Burgweg hinauf, auch bei Schnee
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Bela Gerung]] · [[Conor MacQuarrie]] · [[Freya Sinclair]] · [[Torin Ashby]]
+- [[Unterstadt]] · [[Bela Gerung]] · [[Conor MacQuarrie]] · [[Freya Sinclair]] · [[Torin Ashby]] · [[Burgweg]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

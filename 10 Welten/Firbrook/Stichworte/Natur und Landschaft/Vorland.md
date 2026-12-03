@@ -23,7 +23,7 @@ Das Land vor der Engstelle, im Kartenblatt etwa zwischen x 1,5 und 21 km und von
 - Außerhalb des Kartenblatts: Nach Süden setzt sich das Vorland fort: Es wird flacher und offener, der Fluss breiter, und Weiden, Hecken und Höfe reichen bis zu den Nachbargemeinden.
 
 ## Verbunden mit
-- liegt in [[Tal]]
+- liegt in [[Tal]] · [[Totenmatten (Tal)]]
 - Landschaft: [[Firwater]]
 - Schutz: [[Nationalpark]] · [[Naturschutzgebiete]] · [[Landschaftsschutzgebiet]] · [[Natura 2000]] · [[Biosphärenreservat]]
 

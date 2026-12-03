@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will den Hof einmal übernehmen und hat schon einen Plan für den Hofladen
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Florent Masson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

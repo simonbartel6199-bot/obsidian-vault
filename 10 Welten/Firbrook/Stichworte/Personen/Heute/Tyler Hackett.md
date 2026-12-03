@@ -5,7 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00924"]
 alter: 27
 viertel: []
-organisation: []
+organisation: ["[[Candlewick HC]]"]
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -14,13 +14,13 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-27 Jahre · Kanada
+27 Jahre · Kanada · Candlewick HC
 
 ## Stichworte
 - hart in den Ecken, sucht den Zweikampf, sammelt Strafminuten
 
 ## Verbunden mit
-- 
+- [[Candlewick HC]]
 
 ## Fundstellen
 - [[Vereinsbuch_Eishockey#Kapitel 8 · Kader]]

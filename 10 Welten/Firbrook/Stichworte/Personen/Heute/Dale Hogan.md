@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Weiß, wer auf welchen Brief wartet, und klopft dann zweimal
 
 ## Verbunden mit
-- [[Candlewick]] · [[Christa Stollen]] · [[Tegan Hynes]]
+- [[Candlewick]] · [[Christa Stollen]] · [[Tegan Hynes]] · [[Main Street]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]

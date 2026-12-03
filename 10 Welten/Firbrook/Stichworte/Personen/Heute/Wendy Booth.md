@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - sitzt seit dreißig Jahren in der Loge an der Torhalle, kennt jeden Studierenden seit 1996 beim Vornamen und poliert die Ecke am Buch der Isla nie, „weil sie die Prüfungen sonst nicht bestehen“
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Isla-Hochschule]] · [[Sabine Metcalfe]]
+- [[Klosterbrunn]] · [[Isla-Hochschule]] · [[Sabine Metcalfe]] · [[Isla]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]

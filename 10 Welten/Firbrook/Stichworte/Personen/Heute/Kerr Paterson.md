@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sohn von Stuart Paterson; übernimmt nach und nach den Hof und will die Pferde behalten, auch wenn der Vater rechnet
 
 ## Verbunden mit
-- [[Kirchacker]]
+- [[Kirchacker]] · [[Stuart Paterson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

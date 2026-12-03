@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Verkauft nur im Advent, dann aber alles, und lebt den Rest des Jahres davon
 
 ## Verbunden mit
-- [[Neustadt]] · [[Antoine Avril]] · [[Dylan Griffiths]]
+- [[Neustadt]] · [[Antoine Avril]] · [[Dylan Griffiths]] · [[Speicherufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]

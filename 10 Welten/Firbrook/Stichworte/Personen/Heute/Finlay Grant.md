@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Mittwochnachmittags zu, weil er dann auf den Hof fährt und mit den Rindern redet, sagt er
 
 ## Verbunden mit
-- [[Neustadt]] · [[Karsten Bier]] · [[Róisín Doyle]]
+- [[Neustadt]] · [[Karsten Bier]] · [[Róisín Doyle]] · [[Untertorstraße]] · [[Salzstraße]] · [[Munro-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]

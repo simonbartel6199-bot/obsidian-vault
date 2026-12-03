@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Riecht am Rauch und sagt, was brennt — meistens stimmt es
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
+- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

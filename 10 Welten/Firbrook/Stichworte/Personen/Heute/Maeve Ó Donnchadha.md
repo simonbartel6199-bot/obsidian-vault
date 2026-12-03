@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hauptstraße (GF DK-06)
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Gilles Arsenault]] · [[Sorcha Dawe]]
+- [[Glenhaven]] · [[Gilles Arsenault]] · [[Sorcha Dawe]] · [[Minnie Ó Donnchadha]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hauptstraße]]

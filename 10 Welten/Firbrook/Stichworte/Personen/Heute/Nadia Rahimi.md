@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - mittelgroß, ovales Gesicht, dunkle Haare unter einem Kopftuch, das sie unter der Flammschutzhaube trägt; Notfallsanitäterin auf der Rettungswache, Kollegin von Ngaio Parata
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt]] · [[Ngaio Parata]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]

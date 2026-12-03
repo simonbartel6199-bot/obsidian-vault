@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hält die Briefe von Tammo Behrens über die halbe Minute in einer Mappe und sagt, die Uhr gehe richtig, nur Behrens nicht
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Dennis Fowler]]
+- [[Fischerwiek]] · [[Dennis Fowler]] · [[Tammo Behrens]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]

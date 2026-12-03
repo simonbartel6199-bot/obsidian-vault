@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Erzählt bei den Kinderführungen die Geschichte vom Säumer in der Giebelnische jedes Mal ein bisschen anders
 
 ## Verbunden mit
-- [[Neustadt]] · [[Bronwyn Davies]] · [[Melitta Mann]]
+- [[Neustadt]] · [[Bronwyn Davies]] · [[Melitta Mann]] · [[Hauptplatz]] · [[Weihnachtsmarkt der Stadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

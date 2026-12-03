@@ -23,7 +23,7 @@ Die Zwölfte ist Morven, eine Hebamme aus dem Kessel, die halb Vorland und Kesse
 - der Hebamme Morven, die 1597 freikam
 
 ## Verbunden mit
-- [[Abt Ignace]] · [[Bruder Colmán]] · [[Bruder Colmán der Jüngere]]
+- [[Abt Ignace]] · [[Bruder Colmán]] · [[Bruder Colmán der Jüngere]] · [[Vorland]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Kloster#Der Bau in Etappen]]

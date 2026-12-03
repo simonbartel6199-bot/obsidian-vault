@@ -19,6 +19,9 @@ Orgelreihe
 - Ausrichter: Kathedrale
 - Domchor, Mädchen- und Knabenchor; Orgelkonzerte das ganze Jahr, im Sommer eine Orgelreihe, im Advent Konzerte an jedem Wochenende.
 
+## Verbunden mit
+- [[Kathedrale St. Nikolaus (Neustadt)]]
+
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Sommer]]

@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - MacPherson-Hof
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[MacPherson-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]

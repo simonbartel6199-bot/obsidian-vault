@@ -26,7 +26,7 @@ Grenzsteine auf den Almen zwischen Vorland und Kessel, zum Teil erhalten
 - Alm an den Grenzsteinen des Moritasgos, Richtstätte der Aufständischen von 1053
 
 ## Verbunden mit
-- [[Gebirge]]
+- [[Gebirge]] · [[Vorland]] · [[Fürst Moritasgos]] · [[Esunertos]] · [[Grenzstein-Unterstand (Gebirge)]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

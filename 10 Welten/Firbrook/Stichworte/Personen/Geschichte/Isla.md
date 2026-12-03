@@ -28,7 +28,7 @@ Isla, die Tochter eines Tuchhändlers, hat bei einem Mönch heimlich lesen geler
 - … weitere 12 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Seren Ó Riain]] · [[Roderick Lamont]] · [[René Gaillard]] · [[Martha Dunne]] · [[Gregor Urquhart]] · [[Colin Sweeney]] · [[Bridget Maxwell]] · [[Abt Aodh]] · [[Agnes McQueen]] · [[Abt Adrien]]
+- [[Seren Ó Riain]] · [[Roderick Lamont]] · [[René Gaillard]] · [[Martha Dunne]] · [[Gregor Urquhart]] · [[Colin Sweeney]] · [[Bridget Maxwell]] · [[Abt Aodh]] · [[Agnes McQueen]] · [[Abt Adrien]] · [[Isla-Hochschule]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Kloster#9 · Hochschule]]

@@ -34,7 +34,7 @@ Baujahre um 1160, Sakristei 1890 · romanische Saalkirche in der Art der rheinis
 - Langhaus: ein Saal mit flacher Holzdecke, die Bohlen bemalt mit Ranken und Sternen auf rotem und blauem Grund; die Wände weiß gekalkt, um die Fenster gemalte Quader in Ocker und Rot.
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Edmond Aubry]] · [[Konrad Gebhardt]]
+- [[Kirchacker]] · [[Edmond Aubry]] · [[Konrad Gebhardt]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

@@ -21,7 +21,7 @@ Im Jahr 1923 gründet Abt Aodh daraus am Kloster eine Hochschule mit eigenem Geb
 - Im Jahr 1923 gründet Abt Aodh daraus am Kloster eine Hochschule mit eigenem Gebäude um einen Hof.
 
 ## Verbunden mit
-- [[Isla]]
+- [[Isla]] · [[Isla-Hochschule]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Kloster#9 · Hochschule]]

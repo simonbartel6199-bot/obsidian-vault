@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Treibt die Schafe im Herbst durch die Wohnstraßen auf die Winterweide und hält dabei den Verkehr auf, so lange er will
 
 ## Verbunden mit
-- [[Unterstadt]]
+- [[Unterstadt]] · [[Gregor Urquhart]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

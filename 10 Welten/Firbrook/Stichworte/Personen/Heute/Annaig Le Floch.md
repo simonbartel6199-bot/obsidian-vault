@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stellt im Sommer Bienenstöcke unter die Mauern von *Caisteal Nèill*, weil dort am meisten blüht
 
 ## Verbunden mit
-- [[Neelville]] · [[Bente Martens]]
+- [[Neelville]] · [[Bente Martens]] · [[Caisteal Nèill (Neelville)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Gassen]]

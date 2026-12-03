@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sein Bruder arbeitet in einer Parfümerie; bei Familienfesten heißt es, die beiden glichen sich aus
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Noah Kamp]] · [[Scott Moreau]]
+- [[Gartenfeld]] · [[Noah Kamp]] · [[Scott Moreau]] · [[Gewerbe an der Bahn (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]

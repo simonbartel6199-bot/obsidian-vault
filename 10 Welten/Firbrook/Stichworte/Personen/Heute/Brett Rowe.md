@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Vater von Ailbhe Rowe
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Stadtwerke]]
+- [[Glenhaven]] · [[Stadtwerke]] · [[Isabeaustraße]] · [[Ailbhe Rowe]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hintergassen]]

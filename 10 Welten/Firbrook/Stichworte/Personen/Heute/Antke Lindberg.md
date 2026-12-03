@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lindberg-Hof
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[Lindberg-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]

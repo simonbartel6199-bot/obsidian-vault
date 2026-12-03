@@ -33,7 +33,7 @@ Erbaut und eröffnet in den 1930er-Jahren, Jahr (offen); Startbrücke mit LED-An
 - Tribüne F: Vier Blöcke, Kragdach wie die Haupttribüne, kürzer.
 
 ## Verbunden mit
-- [[Tal]]
+- [[Tal]] · [[Isabeaustraße]] · [[Weihnachtsmarkt im Fahrerlager]] · [[Rennen auf der Rennstrecke]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

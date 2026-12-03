@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wohnt in einem gelben Holzhaus am Bjarnasonweg
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Stadtwerke]] · [[Nils Feddersen]] · [[Riccardo Conti]] · [[Sergej Fährlich]]
+- [[Kirchacker]] · [[Stadtwerke]] · [[Nils Feddersen]] · [[Riccardo Conti]] · [[Sergej Fährlich]] · [[Bjarnasonweg]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

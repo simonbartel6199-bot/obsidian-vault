@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Verkauft am Morgen nach der Christnacht den ersten Quellbock und schreibt die Namen der Ersten in der Schlange in ein Heft
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Abtei St. Johannes]] · [[Bruder Dominic]] · [[Bruder Jonte]]
+- [[Klosterbrunn]] · [[Abtei St. Johannes]] · [[Bruder Dominic]] · [[Bruder Jonte]] · [[Heilige Nacht]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]

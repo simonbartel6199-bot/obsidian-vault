@@ -27,7 +27,7 @@ Er heißt Fionnán, ist der erste Christ im Tal, ein Mönch aus dem Westen, und 
 - Fionnán dem Halberfrorenen, dem Mönch, mit dem um 990 das Kloster begann
 
 ## Verbunden mit
-- [[Gunnhild]]
+- [[Gunnhild]] · [[Pilgerhaus (Gebirge)]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Kloster#Steckbrief]]

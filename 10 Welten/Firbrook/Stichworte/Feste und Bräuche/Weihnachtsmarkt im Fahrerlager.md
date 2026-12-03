@@ -22,7 +22,7 @@ Weihnachtsmarkt im Fahrerlager, Abnahmehalle als Markthalle
 - Ende Juli ist das Musikfestival, im Advent der Weihnachtsmarkt im Fahrerlager.
 
 ## Verbunden mit
-- [[Rennstrecke mit ihren Bauten (Tal)]]
+- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Musikfestival]]
 
 ## Fundstellen
 - [[Terminregister]]

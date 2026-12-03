@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Talent, nervenstark
 
 ## Verbunden mit
-- [[Firbrook HK]]
+- [[Firbrook HK]] · [[Fischerwiek]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kader]]

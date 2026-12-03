@@ -19,7 +19,7 @@ Gipfel · Westen, südlich, ca. 2.776 m
 - Lage: Westen, südlich, ca. 2.776 m
 
 ## Verbunden mit
-- [[Gebirge]]
+- [[Gebirge]] · [[Sturmkappenhütte (Gebirge)]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

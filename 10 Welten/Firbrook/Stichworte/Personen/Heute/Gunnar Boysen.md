@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schneidet Milan Larsen jeden Samstag dieselben zwei Scheiben Schinken ab und fragt nie, ob es mehr sein darf
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Laurent Barbier]] · [[Milan Larsen]]
+- [[Fischerwiek]] · [[Laurent Barbier]] · [[Milan Larsen]] · [[Sveinssonstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]

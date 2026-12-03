@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Nimmt trotzdem jeden kleinen Auftrag an, „wenn er gut riecht“, womit er Lärchenholz meint
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Axel Schweiß]] · [[Noah Kamp]]
+- [[Gartenfeld]] · [[Axel Schweiß]] · [[Noah Kamp]] · [[Gewerbe an der Bahn (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]

@@ -22,7 +22,7 @@ Angeführt werden sie von Gautier, einem Kaufmann aus einer alten normannischen 
 - Isobel, der ersten Frau im Rat, 1463
 
 ## Verbunden mit
-- [[Gautier]]
+- [[Gautier]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-19 · Volkshochschule · C]]

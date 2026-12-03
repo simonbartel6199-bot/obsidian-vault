@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat eine Tafel mit jeder Lieferung der Woche im Büro und wischt sie freitags um fünf mit großer Feierlichkeit sauber
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Duncan Ross]] · [[Kaya Lynch]] · [[Piotr Woźniak]] · [[Ruairi Brady]]
+- [[Gartenfeld]] · [[Duncan Ross]] · [[Kaya Lynch]] · [[Piotr Woźniak]] · [[Ruairi Brady]] · [[Gewerbe an der Bahn (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]

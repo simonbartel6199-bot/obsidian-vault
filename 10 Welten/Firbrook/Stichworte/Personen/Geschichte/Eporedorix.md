@@ -28,7 +28,7 @@ Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten a
 - … weitere 24 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Herluin]] · [[Turold]] · [[Tancrède]] · [[Osbern]] · [[Néel]] · [[Fürst Nertomaros]] · [[Fürst Merfyn]] · [[Iantumara]] · [[Fouque]] · [[Fürst Dewi]]
+- [[Herluin]] · [[Turold]] · [[Tancrède]] · [[Osbern]] · [[Néel]] · [[Fürst Nertomaros]] · [[Fürst Merfyn]] · [[Iantumara]] · [[Fouque]] · [[Fürst Dewi]] · [[Vorland]] · [[Unterstadt]] · [[Totenmatten (Tal)]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#3.19 · Burgvogtei, Wohnhaus der Burgherren]]

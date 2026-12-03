@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wohnt in einem Zimmer über dem Hofladen
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Fiete Ahlers]]
+- [[Unterstadt]] · [[Fiete Ahlers]] · [[Lorenz Wiegand]] · [[Käsepreis]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

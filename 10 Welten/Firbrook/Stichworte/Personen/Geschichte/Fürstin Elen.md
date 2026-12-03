@@ -22,7 +22,7 @@ Fürstin Elen regiert für ihren minderjährigen Sohn.
 - Elen von Eporedor (26), Lesesaal der Burg
 
 ## Verbunden mit
-- 
+- [[Elen von Eporedor]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]

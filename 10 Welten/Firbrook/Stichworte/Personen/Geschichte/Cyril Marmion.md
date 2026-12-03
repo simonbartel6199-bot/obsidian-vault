@@ -18,7 +18,7 @@ Ingenieur Cyril Marmion baut sie neu, passend zu den Häusern der Diviciacosstra
 - Ingenieur Cyril Marmion baut sie neu, passend zu den Häusern der Diviciacosstraße, in Backstein und Haustein.
 
 ## Verbunden mit
-- 
+- [[Diviciacosstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-12 · Kanalbrücken der Hauptstraßen · B]]

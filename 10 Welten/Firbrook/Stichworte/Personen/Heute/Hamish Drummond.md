@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sitzt morgens am Fenster und hält die Uhr, wann die Bahn vorbeikommt; ist sie eine Minute zu spät, sagt er es am Abend dem Fahrer
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Cristina Costa]] · [[Ivy Turner]]
+- [[Gartenfeld]] · [[Cristina Costa]] · [[Ivy Turner]] · [[Herluinstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]

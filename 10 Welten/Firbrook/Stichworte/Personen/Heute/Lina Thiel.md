@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Liest den Bewohnern abends die Zeitung vor, die Rhian Llewellyn hinüberschickt
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Hedwig MacKay]] · [[Lukas Wiśniewski]] · [[Pascale Robichaud]]
+- [[Kirchacker]] · [[Hedwig MacKay]] · [[Lukas Wiśniewski]] · [[Pascale Robichaud]] · [[Rhian Llewellyn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]

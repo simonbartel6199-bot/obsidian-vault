@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat dieselbe Marke an jedes Nachbarhaus nachgezogen, als die Farbe verblasste
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Saga Rushworth]]
+- [[Klosterbrunn]] · [[Saga Rushworth]] · [[Mönchsufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

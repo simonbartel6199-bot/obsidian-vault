@@ -22,7 +22,7 @@ Feuerwehrfest
 - Das Feuerwehrfest auf dem Marktplatz bringt Schauübungen, Essen und Trinken, eine Hüpfburg, Fahrten mit Drehleiter und Löschfahrzeugen, und die Jugendfeuerwehr zeigt ihr Können.
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Feuerwache (Kirchacker)]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Feuerwache (Kirchacker)]] · [[Tag der offenen Tür der Feuerwehr]]
 
 ## Fundstellen
 - [[Terminregister]]

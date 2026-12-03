@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt jede Familie der Gassen beim Vornamen und setzt Fremde an den Tisch der Säumerfamilien, wenn es voll ist; bisher hat sich noch keiner beschwert, weil keiner sich traut
 
 ## Verbunden mit
-- [[Neustadt]] · [[Finlay Grant]] · [[Karsten Bier]]
+- [[Neustadt]] · [[Finlay Grant]] · [[Karsten Bier]] · [[Untertorstraße]] · [[Salzstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]

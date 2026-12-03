@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Am nächsten Tag sitzen sie wieder da
 
 ## Verbunden mit
-- [[Neustadt]] · [[Melitta Mann]]
+- [[Neustadt]] · [[Melitta Mann]] · [[Hauptplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

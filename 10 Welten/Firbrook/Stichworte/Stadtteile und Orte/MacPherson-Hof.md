@@ -20,7 +20,7 @@ Einzelhof im Südwesten jenseits der Firwater, Weidehof
 - Metzgerei Boysen; Gunnar Boysen, 72, steht noch jeden Samstag hinter der Theke, unter der Woche sein Sohn; Weidefleisch vom MacPherson-Hof und eigene Würste.
 
 ## Verbunden mit
-- [[Tal]]
+- [[Tal]] · [[Firwater]] · [[Alison MacPherson]] · [[Marga Rine]] · [[Gunnar Boysen]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

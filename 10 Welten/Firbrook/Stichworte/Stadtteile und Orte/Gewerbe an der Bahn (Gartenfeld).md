@@ -22,7 +22,7 @@ Am Mühlkanal das Kanalviertel mit den Grachten, an der Herluinstraße das Bahnh
 - Im Gewerbe an der Bahn Lagerhäuser mit Anschlussgleis, Speditionen, eine Radwerkstatt und eine Zimmerei; im Kanalviertel kleine Werkstätten in den Souterrains; im Wohngebiet Werkstätten in den Gartenhäusern.
 
 ## Verbunden mit
-- [[Gartenfeld]]
+- [[Gartenfeld]] · [[Mühlkanal]] · [[Herluinstraße]] · [[Wohngebiet am Rand (Gartenfeld)]]
 
 ## Fundstellen
 - [[Viertelband_Gartenfeld]]

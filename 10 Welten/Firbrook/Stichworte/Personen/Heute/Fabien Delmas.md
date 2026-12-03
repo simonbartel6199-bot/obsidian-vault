@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat für den Spielplatz an seiner Straße das hölzerne Fischerboot gebaut
 
 ## Verbunden mit
-- [[Fischerwiek]]
+- [[Fischerwiek]] · [[Bunte Reihe (Fischerwiek)]] · [[Solveig Sveinsson]] · [[Edith Hinrichsen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

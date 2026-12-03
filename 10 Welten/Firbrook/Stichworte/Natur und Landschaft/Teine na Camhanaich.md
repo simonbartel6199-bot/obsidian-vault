@@ -20,7 +20,7 @@ Gipfel · Osten, südlich, ca. 2.848 m
 - Lage: Osten, südlich, ca. 2.848 m
 
 ## Verbunden mit
-- [[Gebirge]]
+- [[Gebirge]] · [[Morgenfeuerhütte (Gebirge)]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

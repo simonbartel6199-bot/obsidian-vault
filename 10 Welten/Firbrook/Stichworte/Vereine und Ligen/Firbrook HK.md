@@ -24,7 +24,7 @@ Handballverein aus der Fischerwiek; die Frauen sind ein Spitzenteam der obersten
 - Vorsitzende Bente Kjeldsen; Geschäftsführer der Spielbetriebs-GmbH Kjell Sandberg
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Astrid Momsen]] · [[Bente Kjeldsen]] · [[IK Skarvik]]
+- [[Fischerwiek]] · [[Astrid Momsen]] · [[Bente Kjeldsen]] · [[IK Skarvik]] · [[Lucia-Spiel]]
 
 ## Personen (50)
 - [[Sindre Bakken]] (29) · Rückraum links

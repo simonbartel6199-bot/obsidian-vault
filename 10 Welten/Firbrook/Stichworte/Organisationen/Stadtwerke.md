@@ -22,7 +22,7 @@ Städtische Versorgung mit Wasser, Strom, Fernwärme und Müllabfuhr; ein Themen
 - von denen sie den Strom für Bahnen, Busse und Seilbahn beziehen
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook]] · [[Firbrooker Verkehrsbetriebe]] · [[Kirchacker]]
+- [[Stadtverwaltung Firbrook]] · [[Firbrooker Verkehrsbetriebe]] · [[Kirchacker]] · [[Sveinssonstraße]] · [[Isabeaustraße]]
 
 ## Personen (5)
 - [[Tanja Arndt]] (52) · Fahrerin beim Bauhof

@@ -22,7 +22,7 @@ Der Ingenieur Euan MacNicol, ein Sohn der Unterstadt, der in der Fremde studiert
 - Euan MacNicol, dem Sohn der Unterstadt, der 1900 das Licht brachte
 
 ## Verbunden mit
-- 
+- [[Unterstadt]] · [[Neustadt]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-11 · Wasserturm · B]]

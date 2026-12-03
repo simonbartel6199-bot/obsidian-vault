@@ -21,7 +21,7 @@ Der Rabe: Hrafn Ketilsson überfällt das Tal Winter für Winter, am schwersten 
 - Hrafn Ketilsson überfällt das Tal Winter für Winter, und das Vorland trifft es am schwersten, weil es offen am Talausgang liegt.
 
 ## Verbunden mit
-- 
+- [[Vorland]] · [[Pilgrims Pass]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Zeitleiste]]

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Pflegt die Linden am Kirchhof wie ihren eigenen Garten und schimpft jeden Herbst über das Laub, das sie dann doch gern zusammenrecht
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Eirik Momsen]]
+- [[Fischerwiek]] · [[Eirik Momsen]] · [[Steinarplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Altwiek]]

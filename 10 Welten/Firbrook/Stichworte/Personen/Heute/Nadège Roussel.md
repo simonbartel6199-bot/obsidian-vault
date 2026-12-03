@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat das Burgfest vor zehn Jahren mit Amaury Fitz-Néel wieder ins Leben gerufen
 
 ## Verbunden mit
-- [[Neelville]] · [[Amaury Fitz-Néel]] · [[Arvid Holm]]
+- [[Neelville]] · [[Amaury Fitz-Néel]] · [[Arvid Holm]] · [[Caisteal Nèill (Neelville)]] · [[Néel]] · [[Burgfest in Caisteal Nèill]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Anger]]

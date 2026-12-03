@@ -23,7 +23,7 @@ Dahinter die Cottages bis an den Stadtrand mit Wiesen und Wäldchen.
 - Rund 1.820 freistehende Cottages auf 2,63 km², dazu rund 1.550 Nebengebäude aus demselben Stein im Garten; die Cottages zusammen bedecken nur rund 12,6 ha, der Rest ist Garten, Wiese und Wald.
 
 ## Verbunden mit
-- [[Klosterbrunn]]
+- [[Klosterbrunn]] · [[Isla-Hochschule]] · [[Reginald Pemberton]] · [[Fischerwiek]] · [[Firwater]] · [[Mühlkanal]] · [[Shona MacPhail]]
 
 ## Fundstellen
 - [[Viertelband_Nordwest]]

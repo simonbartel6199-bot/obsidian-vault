@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hält am Allerseelenabend die Andacht an den Pestgräbern und liest die Namen, die noch zu lesen sind
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Alistair Cameron]] · [[Éamonn Kearney]]
+- [[Kirchacker]] · [[Alistair Cameron]] · [[Éamonn Kearney]] · [[Eannaplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]

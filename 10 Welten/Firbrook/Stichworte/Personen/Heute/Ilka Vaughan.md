@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wohnt drei Häuser von der Schule entfernt und kommt trotzdem zu spät
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Andréanne Pelletier]] · [[Marga Albrecht]] · [[Marion Bonnet]]
+- [[Kirchacker]] · [[Andréanne Pelletier]] · [[Marga Albrecht]] · [[Marion Bonnet]] · [[Lichter an den Pestgräbern]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]

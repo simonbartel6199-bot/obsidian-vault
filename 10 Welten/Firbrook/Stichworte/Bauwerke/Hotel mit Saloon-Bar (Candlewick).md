@@ -28,7 +28,7 @@ Baujahr 1880 · Hotel der Bergbaustädte, Holzbau mit Scheinfassade und umlaufen
 - Zierrat: Laternen aus Messing an den Stützen, Blumenampeln, eine Uhr in der Scheinfassade; im Advent Girlanden an allen Geländern und Lichterketten an jeder Veranda.
 
 ## Verbunden mit
-- [[Candlewick]] · [[Hattie Fenwick]]
+- [[Candlewick]] · [[Hattie Fenwick]] · [[Main Street]] · [[Miner's Lake]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

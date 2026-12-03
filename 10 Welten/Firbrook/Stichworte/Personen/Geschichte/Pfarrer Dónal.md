@@ -21,7 +21,7 @@ Pfarrer Dónal baut eine neue Kirche weiter oben am Hang, mit Zinnenturm, damit 
 - Pfarrer Dónal baute ihn so hoch, damit man die Kirche vom ganzen Tal aus sieht; unter der Burg ist er das zweite Zeichen der Unterstadt.
 
 ## Verbunden mit
-- 
+- [[Unterstadt]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-38 · Kirche mit Kirchhof · C]]

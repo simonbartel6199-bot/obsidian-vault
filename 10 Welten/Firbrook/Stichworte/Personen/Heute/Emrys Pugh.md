@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schnitzt jedes Jahr einen zwölften Bergmann für die Fensterbank des Museums und sagt, elf sei keine gute Zahl
 
 ## Verbunden mit
-- [[Candlewick]] · [[Isla Penry]] · [[Nerys Bevan]]
+- [[Candlewick]] · [[Isla Penry]] · [[Nerys Bevan]] · [[Main Street]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]

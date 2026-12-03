@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent backt sie außerdem Stollen
 
 ## Verbunden mit
-- [[Candlewick]] · [[Dale Hogan]] · [[Tegan Hynes]]
+- [[Candlewick]] · [[Dale Hogan]] · [[Tegan Hynes]] · [[Main Street]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]

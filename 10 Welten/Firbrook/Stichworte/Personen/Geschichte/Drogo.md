@@ -22,7 +22,7 @@ Der Raubritter vom Salzpass: Der Raubritter Drogo le Noir überfällt vom Schwar
 - Turm des Drogo le Noir am Salzpass, 1261 geschleift
 
 ## Verbunden mit
-- 
+- [[Salzpass]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Zeitleiste]]

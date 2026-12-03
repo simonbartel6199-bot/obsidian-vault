@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schickt jede Schulklasse am Ende zu Iona Palmer zum Kakao
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Bela Gerung]] · [[Conor MacQuarrie]] · [[Iona Palmer]] · [[Torin Ashby]]
+- [[Unterstadt]] · [[Bela Gerung]] · [[Conor MacQuarrie]] · [[Iona Palmer]] · [[Torin Ashby]] · [[Burgweg]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

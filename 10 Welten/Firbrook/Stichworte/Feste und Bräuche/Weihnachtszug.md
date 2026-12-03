@@ -24,7 +24,7 @@ Weihnachtszug mit der Dampflok 24 001 nach Neelville
 - Lowena Tregear (23), Heizerin in Ausbildung — hat sich nach ihrer ersten Fahrt im Weihnachtszug beworben.
 
 ## Verbunden mit
-- [[Firbrooker Verkehrsbetriebe]] · [[Neelville]]
+- [[Firbrooker Verkehrsbetriebe]] · [[Neelville]] · [[Nikolaustag]] · [[Lowena Tregear]]
 
 ## Fundstellen
 - [[Terminregister]]

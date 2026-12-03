@@ -24,7 +24,7 @@ Isabeau Fitz-Néel, die Tochter des Hugues, fährt selbst Rennen, hat schon zwei
 - Isabeau Fitz-Néel, die in den 1930ern die Rennstrecke bauen ließ, zu der die Straße führt
 
 ## Verbunden mit
-- 
+- [[Salzpass]] · [[Vorland]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Rennstrecke#Der Bau in Etappen]]

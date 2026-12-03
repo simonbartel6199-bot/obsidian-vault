@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Jüngster im harten Kern, kam mit zwölf in die Jugendfeuerwehr, fährt mit dem Rad zur Wache und ist trotzdem oft vor den Autos da
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Henrik Jacobsen]] · [[Kirchacker]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

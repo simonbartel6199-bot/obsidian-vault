@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will später ein eigenes Wirtshaus, am liebsten am Dónalsplatz
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Maude Gingras]] · [[Sandrine Collet]]
+- [[Unterstadt]] · [[Maude Gingras]] · [[Sandrine Collet]] · [[Burgweg]] · [[Sonnenfeuer]] · [[Dónalsplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

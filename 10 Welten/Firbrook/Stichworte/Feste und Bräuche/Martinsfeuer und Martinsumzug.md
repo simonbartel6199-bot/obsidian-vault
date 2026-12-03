@@ -19,6 +19,9 @@ Martinsfeuer und Martinsumzug
 - Ausrichter: ; abgesichert von der Feuerwehr
 - Wenige Wochen später wird in der Stadt der Obelisk vom Brunnen gehoben, bald kommt der Baum, und am elften November ziehen die Kinder mit Laternen zum Martinsfeuer, im Wechsel auf dem Stadtplatz und auf der Burg.
 
+## Verbunden mit
+- [[Burg (Unterstadt)]] · [[Freiwillige Feuerwehr der Stadt]]
+
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Herbst]]

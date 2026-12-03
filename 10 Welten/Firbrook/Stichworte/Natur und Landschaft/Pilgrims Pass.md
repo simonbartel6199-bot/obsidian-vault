@@ -23,7 +23,7 @@ Pass, Passstraße Ost über Glenhaven · Osten, ca. 2.260 m
 - Einrichtungen: Feuerwehrhaus für ein Fahrzeug, General Store mit Post und Café, Hotel mit Saloon-Bar, kleine Holzkirche, Platz mit Weihnachtsbaum, Haltestelle des Passbusses Pilgrims Pass; östlich der Passstraße das altes Bergwerk, heute Schaubergwerk mit Förderturm, Zechenhaus und Museum (ca. 1.700 m), erreichbar über einen Bergwerksweg (4 m).
 
 ## Verbunden mit
-- [[Gebirge]] · [[Glenhaven]]
+- [[Gebirge]] · [[Glenhaven]] · [[Salzpass]] · [[Herluinstraße]] · [[Aubry-Ring]] · [[Senovirastraße]] · [[Hotel mit Saloon-Bar (Candlewick)]] · [[Pilgerhaus (Gebirge)]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

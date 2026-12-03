@@ -20,7 +20,7 @@ Gunnhild, die Enkelin des Ulf Breitschulter, findet ihn und nimmt ihn auf.
 - Berggasthaus (Kategorie III); hier fand Gunnhild um 960 den halb erfrorenen Fionnán
 
 ## Verbunden mit
-- [[Ulf Breitschulter]] · [[Fionnán]]
+- [[Ulf Breitschulter]] · [[Fionnán]] · [[Pilgerhaus (Gebirge)]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Der Mönch]]

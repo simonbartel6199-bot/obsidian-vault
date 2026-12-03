@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Führt die kleinen Gruppen die einzige Wendeltreppe hinauf und hält oben an jedem Fenster an, „wegen der Aussicht“, damit die Älteren Luft holen können, ohne dass es auffällt
 
 ## Verbunden mit
-- [[Neustadt]] · [[Kieran Falk]]
+- [[Neustadt]] · [[Kieran Falk]] · [[Untertorstraße]] · [[Salzstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]

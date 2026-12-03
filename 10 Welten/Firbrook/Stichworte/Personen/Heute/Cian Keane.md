@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hört mehr, als er erzählt, und schließt erst, wenn der Letzte gegangen ist; die Stammgäste aus den Gassen sitzen schon um sechs auf denselben Plätzen
 
 ## Verbunden mit
-- [[Neustadt]] · [[Gerd Nehr]] · [[Käthe MacDonald]]
+- [[Neustadt]] · [[Gerd Nehr]] · [[Käthe MacDonald]] · [[Litumaraplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]

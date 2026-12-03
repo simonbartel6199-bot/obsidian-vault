@@ -25,7 +25,7 @@ Grundsteintag der Kathedrale, die Iantumaraglocke läutet allein
 - Der Mai erinnert an den Grundsteintag: Am 9.
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]]
+- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Almauftrieb]]
 
 ## Fundstellen
 - [[Terminregister]]

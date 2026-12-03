@@ -19,7 +19,7 @@ Lucia-Spiel: Heimspiel im Lucia-Trikot
 - Ausrichter: Firbrook HK
 
 ## Verbunden mit
-- [[Firbrook HK]] · [[Arena (Unterstadt)]]
+- [[Firbrook HK]] · [[Arena (Unterstadt)]] · [[Nordlicht-Spiel]]
 
 ## Fundstellen
 - [[Terminregister]]

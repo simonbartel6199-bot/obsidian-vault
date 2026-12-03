@@ -19,7 +19,7 @@ das Nordtor der Stadtmauer, Tor zur Unterstadt
 - Gobannitios hat ein Tor zur Unterstadt durchgesetzt, das Untertor.
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[Unterstadt]] · [[Gobannitios]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

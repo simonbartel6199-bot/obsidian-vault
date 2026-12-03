@@ -21,7 +21,7 @@ Hier wohnt der Kastellan, der Verwalter der Burg, mit seiner Familie: Conor MacQ
 - Urenkel des Kastellans Gordon MacQuarrie, der 1927 das Museum einrichtete; wohnt mit seiner Frau Aisling, Lehrerin an der Grundschule Unterstadt, und den Kindern Orla und Senan in Wohnturm 3 (Bauwerksbuch Burg 3.12).
 
 ## Verbunden mit
-- [[Fürst Dewi]]
+- [[Fürst Dewi]] · [[Conor MacQuarrie]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#3.12 · Wohnturm 3, Wohnung des Kastellans]]

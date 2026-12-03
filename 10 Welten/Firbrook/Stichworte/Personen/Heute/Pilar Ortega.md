@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wird bei jeder Tierrettung gerufen, auch wenn es nur eine Katze im Baum ist
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Kirchacker]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

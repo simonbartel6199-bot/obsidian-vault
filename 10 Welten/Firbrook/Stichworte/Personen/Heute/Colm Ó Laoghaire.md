@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat den Anteil an der Rennstrecke geerbt und nutzt ihn vor allem, um im Club mitzureden
 
 ## Verbunden mit
-- [[Glenhaven]]
+- [[Glenhaven]] · [[Almabtrieb]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

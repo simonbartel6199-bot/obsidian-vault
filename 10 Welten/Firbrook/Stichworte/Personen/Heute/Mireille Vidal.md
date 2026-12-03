@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Anger (GF DV-05)
 
 ## Verbunden mit
-- [[Neelville]] · [[Émile Fournier]]
+- [[Neelville]] · [[Émile Fournier]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Anger]]

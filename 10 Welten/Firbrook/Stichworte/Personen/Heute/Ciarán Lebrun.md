@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Geht im April mit Treasa MacIain zum Gedenkstein und lässt sie vorbeten
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Chris Tus]] · [[Fergal Daly]] · [[Nerys Bowen]]
+- [[Unterstadt]] · [[Chris Tus]] · [[Fergal Daly]] · [[Nerys Bowen]] · [[Alte Unterstadt]] · [[Treasa MacIain]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]

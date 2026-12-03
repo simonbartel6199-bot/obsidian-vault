@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - klein, rundes Gesicht, braune Locken; Konditorin in Kirchacker, Kuchen für die verlorenen Wetten der Wehrleiterin kommen oft von ihr
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Kirchacker]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will später die Zimmerei übernehmen und sagt das Ohrt jeden Monat
 
 ## Verbunden mit
-- [[Neelville]] · [[Aurélie Dupuis]] · [[Eirik Hansen]]
+- [[Neelville]] · [[Aurélie Dupuis]] · [[Eirik Hansen]] · [[Leif Ohrt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Gassen]]

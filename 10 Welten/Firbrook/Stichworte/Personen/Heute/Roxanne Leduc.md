@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat Roy Crabtree seine beiden Pferde verkauft und besucht sie jeden Sommer
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Kyle Giguère]]
+- [[Glenhaven]] · [[Kyle Giguère]] · [[Klosterbrunn]] · [[Roy Crabtree]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat die Räucherei vom Onkel übernommen und das Rezept für die Buchen- und Erlenspäne nie aufgeschrieben
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Knud Ingwersen]] · [[Ronja Tierney]]
+- [[Fischerwiek]] · [[Knud Ingwersen]] · [[Ronja Tierney]] · [[Netzgasse]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Altwiek]]

@@ -20,7 +20,7 @@ Einzelhof im Norden, Kartoffelhof
 - Grant holt sein Fleisch vom Munro-Hof, Hinrichs ihr Mehl vom Boudreau-Hof.
 
 ## Verbunden mit
-- [[Tal]]
+- [[Tal]] · [[Johanne Boudreau]] · [[Imke Hinrichs]] · [[Munro-Hof]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

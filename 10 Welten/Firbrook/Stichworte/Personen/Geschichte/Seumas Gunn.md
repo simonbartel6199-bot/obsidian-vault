@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - 1951 · Der Lawinenwinter: Spieler graben mit der Bergwacht; der Torwart Seumas Gunn (1926–2004), Rangierer bei der Bahn, zieht zwei Kinder aus dem Schnee.
 
 ## Verbunden mit
-- 
+- [[Bergwacht]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Weitere Stationen]]

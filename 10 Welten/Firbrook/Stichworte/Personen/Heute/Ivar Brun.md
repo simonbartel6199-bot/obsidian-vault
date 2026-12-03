@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ist der Einzige im Dorf, der gern nach Glenhaven fährt
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

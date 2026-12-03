@@ -25,7 +25,7 @@ Lichter an den Pestgräbern von 1566
 - Die Unterstadt schickt die Polizei und ihre Gäste zum Stadion, Kirchacker die Feuerwehr, die die Osthälfte der Unterstadt anfährt, und an Allerseelen kommen Familien aus der Unterstadt an die Pestgräber.
 
 ## Verbunden mit
-- [[Die zweite Pest (1566)]] · [[Kirchacker]] · [[Sinéad Farrell]] · [[Ilka Vaughan]]
+- [[Die zweite Pest (1566)]] · [[Kirchacker]] · [[Sinéad Farrell]] · [[Ilka Vaughan]] · [[Unterstadt]] · [[Eannaplatz]]
 
 ## Fundstellen
 - [[Terminregister]]

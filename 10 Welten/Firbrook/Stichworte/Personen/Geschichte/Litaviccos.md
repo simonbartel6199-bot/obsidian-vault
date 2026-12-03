@@ -24,7 +24,7 @@ Der Verrat: Litaviccos verrät dem Raben den Zug des Fürsten zur Alm; Hinterhal
 - Mit Litaviccos beginnt das Haus des Cintugnatos als Fürstenhaus.
 
 ## Verbunden mit
-- [[Fürst Dumnorix]]
+- [[Fürst Dumnorix]] · [[Sonnenfeuer]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]

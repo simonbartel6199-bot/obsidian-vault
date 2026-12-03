@@ -19,7 +19,7 @@ Gipfel · Osten, ca. 2.793 m
 - Lage: Osten, ca. 2.793 m
 
 ## Verbunden mit
-- [[Gebirge]]
+- [[Gebirge]] · [[Lärchenalm (Gebirge)]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

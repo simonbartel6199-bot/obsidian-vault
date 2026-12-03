@@ -33,7 +33,7 @@ Baujahre 1560–1650 · Grachtenhäuser und Fachwerk am Wasser mit stetigem Übe
 - Galerien und Lauben: in jedem Obergeschoss eine hölzerne Galerie über dem Wasser auf Kragbalken, 0,8–1,2 m tief, mit gedrechselten oder ausgesägten Brettbalustern, einige überdacht als Laube.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Die Fachwerkgassen (Neustadt)]] · [[Diviciacosstraße (Neustadt)]]
+- [[Neustadt]] · [[Die Fachwerkgassen (Neustadt)]] · [[Diviciacosstraße (Neustadt)]] · [[Mühlkanal]] · [[Hauptplatz]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

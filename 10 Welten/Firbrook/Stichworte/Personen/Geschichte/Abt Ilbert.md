@@ -26,7 +26,7 @@ Abt Ilbert gehört zu den Überlebenden.
 - Abt Ilbert, der das Kloster nach der Lawine von 1094 ins Tal verlegte
 
 ## Verbunden mit
-- [[Abt Étienne]] · [[Abt Serlo]] · [[Abt Adrien]]
+- [[Abt Étienne]] · [[Abt Serlo]] · [[Abt Adrien]] · [[Mühlkanal]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Kloster#Kirche]]

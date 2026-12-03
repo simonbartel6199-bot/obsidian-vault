@@ -21,7 +21,7 @@ Bergsturz über dem Pilgrims Pass begräbt den Saumweg und eine Säumerkolonne; 
 - Der Pilgrims Pass ist wieder offen.
 
 ## Verbunden mit
-- Epoche: [[Brüder, Blüte und die dunklen Jahre (Epoche)]]
+- Epoche: [[Brüder, Blüte und die dunklen Jahre (Epoche)]] · [[Pilgrims Pass]]
 - Personen: [[Fürst Moritasgos]] · [[Senovira]]
 
 ## Fundstellen

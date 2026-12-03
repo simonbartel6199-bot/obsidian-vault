@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Arbeitet als Pflegerin im Krankenhaus über dem Kanal und kennt trotzdem jeden Namen auf den Grabsteinen am Kirchhof, weil die Großmutter sie ihr alle vorgelesen hat
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Ubbo Martensen]]
+- [[Fischerwiek]] · [[Ubbo Martensen]] · [[Netzgasse]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Altwiek]]

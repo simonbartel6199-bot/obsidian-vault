@@ -19,7 +19,7 @@ Obersteiger Murray MacCrimmon geht noch einmal hinunter, um die Letzten zu holen
 - Obersteiger Murray MacCrimmon geht noch einmal hinunter, um die Letzten zu holen, und kommt nicht wieder.
 
 ## Verbunden mit
-- 
+- [[Mettenschicht]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#BS-02 · Altes Bergwerk · C]]

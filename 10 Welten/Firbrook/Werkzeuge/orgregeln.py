@@ -13,6 +13,7 @@ ORG_BAND = {
     'Organisationsband_Stadtverwaltung': 'Stadtverwaltung Firbrook',
     'Vereinsbuch_Fussball': 'Firbrook Athletic 1900',
     'Vereinsbuch_Handball': 'Firbrook HK',
+    'Vereinsbuch_Eishockey': 'Candlewick HC',
     'Themenband_Nahverkehr': 'Firbrooker Verkehrsbetriebe',
 }
 

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stellt Lindsay aus und Fotografien von Griffiths und schwört, dass es manchmal noch nach Korn riecht
 
 ## Verbunden mit
-- [[Neustadt]] · [[Blair Lindsay]] · [[Dylan Griffiths]]
+- [[Neustadt]] · [[Blair Lindsay]] · [[Dylan Griffiths]] · [[Speicherufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]

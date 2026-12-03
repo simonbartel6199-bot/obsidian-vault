@@ -57,6 +57,10 @@ for p in out:
     t=TITEL.match(p['name'])
     if t: p['titel']=t.group(0).strip(); p['name']=p['name'][t.end():]
 out=[p for p in out if p['name'] not in KEINE]
+# Titel „Dr.“: steht dieselbe Person einmal mit, einmal ohne Titel (gleiches Alter), gilt der Name mit Titel
+_dr={(p['name'][4:],p['alter']) for p in out if p['name'].startswith('Dr. ')}
+for p in out:
+    if (p['name'],p['alter']) in _dr: p['name']='Dr. '+p['name']
 json.dump(out,open(os.path.join(HIER,'personen.json'),'w'),ensure_ascii=False,indent=1)
 c=collections.Counter(p['band'] for p in out); print(len(out)); print(c)
 by=collections.defaultdict(list)

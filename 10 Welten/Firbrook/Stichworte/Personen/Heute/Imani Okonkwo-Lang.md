@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - schlank, ovales Gesicht, kurze Afrohaare; Hebammenstudentin, kam über Morag MacLeod
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Morag MacLeod]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]

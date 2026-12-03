@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fährt in der Dorfwehr als Maschinist das TLF
 
 ## Verbunden mit
-- [[Glenhaven]]
+- [[Glenhaven]] · [[Gordon Lyons]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

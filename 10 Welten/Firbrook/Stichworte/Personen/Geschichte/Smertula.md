@@ -21,7 +21,7 @@ Um 1180 stellt Smertula, die Witwe eines Säumers, an der Straße zwischen der U
 - Smertula, die um 1180 den ersten Stand am Markt aufstellte
 
 ## Verbunden mit
-- 
+- [[Unterstadt]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-09 · Hauptplatz mit barockem Brunnen · B]]

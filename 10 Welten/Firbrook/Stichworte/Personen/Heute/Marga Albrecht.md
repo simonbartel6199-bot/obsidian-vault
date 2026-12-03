@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bringt ihrem Nachbarn Ruprecht Gebhardt jeden Sonntag ein Stück Kuchen
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Andréanne Pelletier]] · [[Ilka Vaughan]] · [[Marion Bonnet]]
+- [[Kirchacker]] · [[Andréanne Pelletier]] · [[Ilka Vaughan]] · [[Marion Bonnet]] · [[Ruprecht Gebhardt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]

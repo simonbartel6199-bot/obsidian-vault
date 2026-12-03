@@ -19,7 +19,7 @@ Hugues Fitz-Néel, Erbe des alten Hauses Néel, das seit den Fehden ein Vermöge
 - Hugues Fitz-Néel, Erbe des alten Hauses Néel, das seit den Fehden ein Vermögen mit Holz und Grund gemacht hat, gründet mit ihnen einen Automobilclub und richtet jeden Sommer ein Bergrennen am Salzpass aus.
 
 ## Verbunden mit
-- [[Néel]]
+- [[Néel]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-60 · Kurhotel · A]]

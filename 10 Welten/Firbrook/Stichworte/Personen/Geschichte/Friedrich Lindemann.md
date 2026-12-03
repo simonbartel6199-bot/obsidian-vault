@@ -22,7 +22,7 @@ Im Jahr 1938 baut der Ingenieur Friedrich Lindemann eine Seilbahn auf den breite
 - Friedrich Lindemann, der die Bahn baute und die erste Gondel selbst fuhr
 
 ## Verbunden mit
-- 
+- [[Orlaith Noonan]] · [[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]

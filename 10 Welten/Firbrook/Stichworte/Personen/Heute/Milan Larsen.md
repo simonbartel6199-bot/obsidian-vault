@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sitzt morgens mit dem Laptop am Fenster, zählt nebenbei die Straßenbahnen und weiß, welcher Schüler zu spät ist
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Gunnar Boysen]] · [[Laurent Barbier]]
+- [[Fischerwiek]] · [[Gunnar Boysen]] · [[Laurent Barbier]] · [[Sveinssonstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]

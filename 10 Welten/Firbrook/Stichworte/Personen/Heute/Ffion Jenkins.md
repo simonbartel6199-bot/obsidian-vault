@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schreibt ihre Abschlussarbeit über die Sprache der Rückkehrer und fragt dafür jeden Alten im Dorf aus
 
 ## Verbunden mit
-- [[Candlewick]] · [[Morag Cameron]] · [[Wilf Coates]]
+- [[Candlewick]] · [[Morag Cameron]] · [[Wilf Coates]] · [[Isla-Hochschule]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hang]]

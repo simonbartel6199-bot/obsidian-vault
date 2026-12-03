@@ -5,7 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00560"]
 alter: 32
 viertel: []
-organisation: []
+organisation: ["[[Candlewick HC]]"]
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -14,7 +14,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-32 Jahre · Center, erste Reihe · Center, 1. Reihe
+32 Jahre · Center, erste Reihe · Center, 1. Reihe · Candlewick HC
 
 ## Stichworte
 - Kanada, seit 2021 bei den Ospreys
@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - siehe oben
 
 ## Verbunden mit
-- 
+- [[Candlewick HC]]
 
 ## Fundstellen
 - [[Vereinsbuch_Eishockey#Kapitel 8 · Kader]]

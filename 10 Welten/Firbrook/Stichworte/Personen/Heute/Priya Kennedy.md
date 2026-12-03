@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fährt Hausbesuche mit dem Rad und hat im Korb immer Pflaster und Gummibärchen, für beides gleich viele Abnehmer
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Nadine Lemieux]] · [[Solène Mercier]]
+- [[Gartenfeld]] · [[Nadine Lemieux]] · [[Solène Mercier]] · [[Herluinstraße]] · [[Thibodeaustraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]

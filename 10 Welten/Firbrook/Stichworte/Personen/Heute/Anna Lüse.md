@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Malt Kurven an die Tafel, die nach dem Wiekenahorn aussehen
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]]
+- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Wiekenahorn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]

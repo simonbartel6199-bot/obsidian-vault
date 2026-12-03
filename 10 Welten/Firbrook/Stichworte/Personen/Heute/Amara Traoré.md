@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Die Kinder nennen sie „die mit den Liedern“, weil sie für jeden Weg ein Lied hat
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Finola MacLean]]
+- [[Gartenfeld]] · [[Finola MacLean]] · [[Wohngebiet am Rand (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

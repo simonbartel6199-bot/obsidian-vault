@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Liefert die Wolle für die Socken von Marthe Lefebvre
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Marthe Lefebvre]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

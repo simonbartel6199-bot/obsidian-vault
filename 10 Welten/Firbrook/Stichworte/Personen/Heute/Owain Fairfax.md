@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Singt im Kirchenchor bei Nerys Bowen
 
 ## Verbunden mit
-- [[Unterstadt]]
+- [[Unterstadt]] · [[Ategnatastraße]] · [[Gemma Fairfax]] · [[Nerys Bowen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

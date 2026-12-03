@@ -5,7 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00765"]
 alter: 29
 viertel: []
-organisation: []
+organisation: ["[[Candlewick HC]]"]
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -14,14 +14,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-29 Jahre · Videoanalyst
+29 Jahre · Videoanalyst · Candlewick HC
 
 ## Stichworte
 - Kanada
 - nachtaktiv, schneidet jeden Gegner in Szenen, bevor der Bus losfährt
 
 ## Verbunden mit
-- 
+- [[Candlewick HC]]
 
 ## Fundstellen
 - [[Vereinsbuch_Eishockey#Kapitel 7 · Trainerstab]]

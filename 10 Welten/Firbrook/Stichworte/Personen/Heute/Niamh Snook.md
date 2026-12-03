@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hilft an freien Tagen in der Kita aus, weil Holly Brennan ihre Cousine ist
 
 ## Verbunden mit
-- [[Glenhaven]]
+- [[Glenhaven]] · [[Holly Brennan]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hintergassen]]

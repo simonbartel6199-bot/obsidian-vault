@@ -5,7 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00722"]
 alter: 42
 viertel: []
-organisation: []
+organisation: ["[[Candlewick HC]]"]
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -14,14 +14,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-42 Jahre · Finanzen und Vermarktung
+42 Jahre · Finanzen und Vermarktung · Candlewick HC
 
 ## Stichworte
 - Betriebswirtin, kam aus dem Tourismus der Kuranlage
 - schnell, freundlich, verhandelt mit dem Investor auf Augenhöhe
 
 ## Verbunden mit
-- 
+- [[Candlewick HC]]
 
 ## Fundstellen
 - [[Vereinsbuch_Eishockey#Kapitel 6 · Präsidium und Vorstand]]

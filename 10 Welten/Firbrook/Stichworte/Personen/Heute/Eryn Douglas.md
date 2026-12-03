@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Mutter von Fiadh Douglas
 
 ## Verbunden mit
-- [[Kirchacker]]
+- [[Kirchacker]] · [[Fiadh Douglas]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

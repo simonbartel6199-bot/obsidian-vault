@@ -18,7 +18,7 @@ Um 1170 kommt Bruder Baudri über den Pilgrims Pass, ein Ritter des Ordens des h
 - Um 1170 kommt Bruder Baudri über den Pilgrims Pass, ein Ritter des Ordens des heiligen Johannes, der Pilger und Kranke pflegt und schützt.
 
 ## Verbunden mit
-- 
+- [[Pilgrims Pass]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Das Hospiz und der Orden]]

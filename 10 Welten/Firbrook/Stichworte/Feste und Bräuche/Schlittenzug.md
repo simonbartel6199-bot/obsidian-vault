@@ -22,7 +22,7 @@ Schlittenzug (ohne Schnee Kutsche)
 - Schlittenzug: an den Adventssonntagen (4.4).
 
 ## Verbunden mit
-- [[Burgweg]]
+- [[Burgweg]] · [[Ruaridh Munro]]
 
 ## Fundstellen
 - [[Terminregister]]

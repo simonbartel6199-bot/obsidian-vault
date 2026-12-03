@@ -23,7 +23,7 @@ Zum ersten Mal ziehen Ritter aus allen drei Lagern gemeinsam aus: Kesselritter, 
 - Komtur Herluin, der 1253 nach der Schlacht auf den Totenmatten zwischen die Heere ritt und den Frieden aushandelte; auf diesem Weg zogen die Heere nach Süden
 
 ## Verbunden mit
-- [[Osbern]] · [[Néel]] · [[Eporedorix]]
+- [[Osbern]] · [[Néel]] · [[Eporedorix]] · [[Vorland]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Das Kreuz (1245–1250)]]

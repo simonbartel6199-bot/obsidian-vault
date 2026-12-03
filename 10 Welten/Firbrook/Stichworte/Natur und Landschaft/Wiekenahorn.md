@@ -22,7 +22,7 @@ Ein alter Bergahorn mit Bank am Ende des Bootswegs an der Firwater im Außengebi
 - Sonntags radelt man den Bootsweg hinaus zum Wiekenahorn.
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Bootsweg]] · [[Firwater]] · [[Naturdenkmale]]
+- [[Fischerwiek]] · [[Bootsweg]] · [[Firwater]] · [[Naturdenkmale]] · [[Ulfsring]] · [[Mittsommer in der Fischerwiek]]
 
 ## Fundstellen
 - [[Viertelband_West]]

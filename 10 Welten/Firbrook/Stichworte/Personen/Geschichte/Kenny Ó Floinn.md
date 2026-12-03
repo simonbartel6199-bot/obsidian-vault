@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - Kenny Ó Floinn, der 1904 die Hauptwache durchsetzte
 
 ## Verbunden mit
-- 
+- [[Kirchacker]] · [[Großer Weihnachtsbaum der Stadt]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-09 · Hauptplatz mit barockem Brunnen · B]]

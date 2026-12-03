@@ -34,7 +34,7 @@ Baujahre um 1060, Ausschmückung bis um 1150 · romanischer Hausturm, der erste 
 - Grundfläche und Mauern: 9 × 9 m.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Eporedorix]] · [[Mahaut]] · [[Osbern]] · [[Tancrède]] · [[Burg (Unterstadt)]]
+- [[Neustadt]] · [[Eporedorix]] · [[Mahaut]] · [[Osbern]] · [[Tancrède]] · [[Burg (Unterstadt)]] · [[Salzstraße]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

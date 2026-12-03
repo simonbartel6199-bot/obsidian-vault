@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hauptstraße (GF DK-07)
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Fiona Landry]] · [[Iain Doucet]]
+- [[Glenhaven]] · [[Fiona Landry]] · [[Iain Doucet]] · [[Gasthäuser mit Frühstückspension (Glenhaven)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hauptstraße]]

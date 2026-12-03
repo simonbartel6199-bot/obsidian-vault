@@ -26,7 +26,7 @@ Nikolaustag: Fest des Patrons, Gottesdienst, ganzes Hauptgeläut, Glockenspiel �
 - Im Advent fährt der Zug mit Tannengrün an den Wagen, Sternen in den Fenstern und Glühwein im Gepäckwagen; am Nikolaustag fährt der Nikolaus mit.
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]]
+- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Bischof Cormac]] · [[Nikolausaktion der Malteser]]
 
 ## Fundstellen
 - [[Terminregister]]

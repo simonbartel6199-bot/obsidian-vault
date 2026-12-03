@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - Clermont Mostyn, dem ersten Kommandanten der Stadtwache
 
 ## Verbunden mit
-- [[Ronna MacIlwraith]]
+- [[Ronna MacIlwraith]] · [[Ategnatastraße]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-37 · Polizeiinspektion · C]]

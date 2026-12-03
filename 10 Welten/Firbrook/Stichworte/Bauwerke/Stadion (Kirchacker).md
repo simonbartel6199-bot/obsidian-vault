@@ -34,7 +34,7 @@ Baujahre 1920er, Ausbau 2000er · Bau in Form eines Rechtecks mit gerundeten Eck
 - Beleuchtete Pfeiler: Zwischen den Bögen sind die Pfeiler beleuchtet.
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Firbrook Athletic 1900]]
+- [[Kirchacker]] · [[Firbrook Athletic 1900]] · [[St.-Patrick's-Spiel]] · [[Weihnachtsspiel]] · [[Whiteout Game]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

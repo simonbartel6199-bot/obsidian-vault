@@ -29,3 +29,6 @@ Reihenfolge nach einer Änderung an einem Band: `personen.py`, `personen_notizen
 Notizen mit dem Tag `handgepflegt` überschreibt das Skript nicht.
 
 **Personen-IDs:** `personen_ids.json` nie von Hand umnummerieren und keine Einträge löschen; eine ID gehört für immer zu ihrer Person.
+
+## nachbearbeitung.py
+Läuft in `alle_notizen.sh` nach allen Generatoren: löscht Stichwortnotizen, die kein Generator mehr schreibt (Marke `.laufbeginn`, außer `handgepflegt`), entflicht doppelte Aliase, ergänzt unter „Verbunden mit“ Links auf genannte Notizen und Rückverweise für Notizen ohne eingehenden Link. Titel „Dr.“: `personen.py` führt eine Person mit und ohne Titel zusammen.

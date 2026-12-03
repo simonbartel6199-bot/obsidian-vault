@@ -60,7 +60,7 @@ for name,alias,such in personen:
     ziel=os.path.join(ST,ordner,name+'.md')
     if os.path.exists(ziel) and 'handgepflegt' in open(ziel,encoding='utf-8').read(400):
         REG.id_fuer(name,ziel,zeit=f'{min(jahre)}–{max(jahre)} (Jahreszahlen in den Fundstellen)' if jahre else None); continue
-    if ordner=='Heute' and os.path.exists(ziel): print('SCHON DA',name); continue
+    if ordner=='Heute' and os.path.exists(ziel): os.utime(ziel); print('SCHON DA',name); continue  # Zeitstempel für das Aufräumen
     st=[]; fund=[]
     for b,ab,t in treffer:
         if t not in st: st.append(t)

@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Weiß, wer im Tal was liest, und sagt es niemandem, außer man fragt freundlich
 
 ## Verbunden mit
-- [[Neustadt]] · [[Melitta Mann]] · [[Philippa Stewart]]
+- [[Neustadt]] · [[Melitta Mann]] · [[Philippa Stewart]] · [[Hauptplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

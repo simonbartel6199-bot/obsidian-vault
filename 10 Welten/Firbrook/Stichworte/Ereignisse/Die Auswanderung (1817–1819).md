@@ -22,7 +22,7 @@ Auswanderung: Viele Familien aus dem Kessel und dem Vorland wandern nach Überse
 - Dann werden die Briefe seltener.
 
 ## Verbunden mit
-- Epoche: [[Hunger, Aufstand und Aufbruch (Epoche)]]
+- Epoche: [[Hunger, Aufstand und Aufbruch (Epoche)]] · [[Vorland]]
 - Personen: [[Iestyn MacEachern]]
 
 ## Fundstellen

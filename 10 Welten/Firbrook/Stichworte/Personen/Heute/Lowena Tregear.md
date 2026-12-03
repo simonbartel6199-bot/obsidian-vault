@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hat sich nach ihrer ersten Fahrt im Weihnachtszug beworben
 
 ## Verbunden mit
-- [[Firbrooker Verkehrsbetriebe]]
+- [[Firbrooker Verkehrsbetriebe]] · [[Weihnachtszug]]
 
 ## Fundstellen
 - [[Themenband_Nahverkehr#5 · Die Bahn]]

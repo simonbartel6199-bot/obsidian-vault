@@ -23,7 +23,7 @@ Eigene Freiwillige Feuerwehr des Dorfs Candlewick.
 - einen Einsatzplan für den Stollen
 
 ## Verbunden mit
-- [[Candlewick]] · [[Freiwillige Feuerwehr der Stadt]] · [[Freiwillige Feuerwehr Glenhaven]]
+- [[Candlewick]] · [[Freiwillige Feuerwehr der Stadt]] · [[Freiwillige Feuerwehr Glenhaven]] · [[Main Street]]
 
 ## Personen (3)
 - [[Mairi Lowther]] (38) · Stellvertreterin

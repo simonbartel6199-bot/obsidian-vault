@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Tochter von Eryn Douglas; hilft nach der Schule bei Delyth Robertson mit den Ziegen und hat jeder einen Namen gegeben
 
 ## Verbunden mit
-- [[Kirchacker]]
+- [[Kirchacker]] · [[Eryn Douglas]] · [[Delyth Robertson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

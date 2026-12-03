@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Néelring, nördlich des Matugenaplatzes an der Ecke zur Burggasse
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Néelring]] · [[Burggasse]]
 
 ## Fundstellen
 - [[Ortsband_Neelville#Was das Dorf selbst hat]]

@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Findet jeden verirrten Wanderer am Pilgrims Pass, meist bevor ihn jemand vermisst; er besteht darauf, das sei reiner Zufall, und keiner weiß, ob er es ernst meint
 
 ## Verbunden mit
-- [[Candlewick]] · [[Alasdair Ross]]
+- [[Candlewick]] · [[Alasdair Ross]] · [[Nationalpark]] · [[Miner's Lake]] · [[Pilgrims Pass]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hang]]

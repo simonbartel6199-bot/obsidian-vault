@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ist die Erste der Familie seit Generationen, die selbst Führungen gibt, und erzählt von 1848 ohne Ausreden
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Bela Gerung]]
+- [[Unterstadt]] · [[Bela Gerung]] · [[Isla-Hochschule]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

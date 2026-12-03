@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sitzt jeden Vormittag mit seinem Heft im Dorfladen und fragt die Leute aus
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Margarete Hartwig]] · [[Treasa MacIain]]
+- [[Unterstadt]] · [[Margarete Hartwig]] · [[Treasa MacIain]] · [[Alte Unterstadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]

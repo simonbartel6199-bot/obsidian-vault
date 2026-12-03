@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat durchgesetzt, dass der Garten zum Aubry-Ring offen bleibt, damit die Bewohner sehen, was draußen geschieht
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Hedwig MacKay]] · [[Lina Thiel]] · [[Lukas Wiśniewski]]
+- [[Kirchacker]] · [[Hedwig MacKay]] · [[Lina Thiel]] · [[Lukas Wiśniewski]] · [[Aubry-Ring]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]

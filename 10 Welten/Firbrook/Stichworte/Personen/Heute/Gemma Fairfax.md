@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wohnt mit ihrer Familie in einem der Zweifamilienhäuser
 
 ## Verbunden mit
-- [[Unterstadt]]
+- [[Unterstadt]] · [[Ategnatastraße]] · [[Klosterbrunn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

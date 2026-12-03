@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat bei Gérard Fontaine gelernt und liest seine Chronik Korrektur
 
 ## Verbunden mit
-- [[Unterstadt]]
+- [[Unterstadt]] · [[Dónalsplatz]] · [[Burgweg]] · [[Gérard Fontaine]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]

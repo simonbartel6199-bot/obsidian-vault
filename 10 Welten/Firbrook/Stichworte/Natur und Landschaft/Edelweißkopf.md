@@ -19,7 +19,7 @@ Gipfel, mit der Bergstation der Seilbahn · Nordosten, ca. 2.767 m
 - Lage: Nordosten, ca. 2.767 m
 
 ## Verbunden mit
-- [[Gebirge]]
+- [[Gebirge]] · [[Edelweißalm (Gebirge)]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

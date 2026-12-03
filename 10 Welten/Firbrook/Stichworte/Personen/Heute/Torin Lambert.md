@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Reitet selbst mit, in einer Rüstung, die er bei Eirik Hansen hat ausbessern lassen
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Eirik Hansen]] · [[Burgfest in Caisteal Nèill]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

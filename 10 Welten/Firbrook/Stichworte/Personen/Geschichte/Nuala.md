@@ -28,7 +28,7 @@ Aufhebung der Kommende des Ordens; Hospiz und Krankenpflege gehen an das Kloster
 - … weitere 5 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Mairi]] · [[Fürst Gethin]] · [[Florent]] · [[Bronwen Ó Ceallaigh]]
+- [[Mairi]] · [[Fürst Gethin]] · [[Florent]] · [[Bronwen Ó Ceallaigh]] · [[Unterstadt]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-31 · Krankenhaus · A]]

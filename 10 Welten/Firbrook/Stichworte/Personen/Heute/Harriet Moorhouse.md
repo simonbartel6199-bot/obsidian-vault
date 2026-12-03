@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt die Schichten des Krankenhauses besser als den Kalender
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Anna Mnese]] · [[Cecil Wolstenholme]]
+- [[Klosterbrunn]] · [[Anna Mnese]] · [[Cecil Wolstenholme]] · [[Mönchsufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

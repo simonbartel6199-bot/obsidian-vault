@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Seiner ist der jüngste, und er hat Platz für zehn weitere gelassen
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Chris Tus]] · [[Ciarán Lebrun]] · [[Nerys Bowen]]
+- [[Unterstadt]] · [[Chris Tus]] · [[Ciarán Lebrun]] · [[Nerys Bowen]] · [[Dónalsplatz]] · [[Alte Unterstadt]] · [[Morag Hamilton]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]

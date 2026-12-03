@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - Gründung des Fischerwiek Håndboldklub durch Astrid Momsen im Gasthaus Zum Netz
 
 ## Verbunden mit
-- 
+- [[Firbrook HK]] · [[Die Gründung (Epoche)]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kapitel 1 · Steckbrief]]

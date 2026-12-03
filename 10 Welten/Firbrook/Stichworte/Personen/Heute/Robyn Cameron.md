@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Liebling der Fanabteilung, Flanken mit links
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]]
+- [[Firbrook Athletic 1900]] · [[Gartenfeld]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Kader der Saison]]

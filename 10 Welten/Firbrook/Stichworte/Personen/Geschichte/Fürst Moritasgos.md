@@ -24,7 +24,7 @@ Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirte
 - Unterstand an der Ringstraße; an den Grenzsteinen des Moritasgos
 
 ## Verbunden mit
-- [[Esunertos]]
+- [[Esunertos]] · [[Vorland]] · [[Grenzsteine des Moritasgos (Gebirge)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-48 · Almhütten · E]]

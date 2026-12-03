@@ -18,7 +18,7 @@ der Uferweg am Kanal vom Altstadtring bis an den Stadtrand, 5 m, ca. 1,7 km, mit
 - Name nach: den Mönchen, deren Mühle hier stand
 
 ## Verbunden mit
-- [[Klosterbrunn]]
+- [[Klosterbrunn]] · [[Kurkonzert]]
 
 ## Fundstellen
 - [[Viertelband_Nordwest]]

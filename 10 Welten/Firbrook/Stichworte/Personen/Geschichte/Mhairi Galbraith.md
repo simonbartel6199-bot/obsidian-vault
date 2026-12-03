@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - 1934 · Die Hütte: Die Bergführerin Mhairi Galbraith baut sie mit Freunden am Ufer, als Unterkunft für Bergsteiger.
 
 ## Verbunden mit
-- 
+- [[Karseehütte (Gebirge)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-50 · Karseehütte · E]]

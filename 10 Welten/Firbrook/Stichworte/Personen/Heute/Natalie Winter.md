@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Mischt Salben mit Steinöl nach einem alten Rezept aus dem Tal und verkauft im Winter mehr davon als Hustensaft
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[Diviciacosstraße]] · [[Pilgerstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Probiert neue Sorten mit Kräutern von der Burgruine aus, zum Ärger von Gunnar Ek
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Vorland]] · [[Gunnar Ek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

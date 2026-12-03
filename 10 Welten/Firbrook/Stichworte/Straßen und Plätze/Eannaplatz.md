@@ -18,7 +18,7 @@ der Platz vor der Feldkirche
 - Name nach: Eanna, dem Feldpfarrer von 1566
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Kirche mit Kirchhof (Kirchacker)]]
+- [[Kirchacker]] · [[Kirche mit Kirchhof (Kirchacker)]] · [[Lichter an den Pestgräbern]]
 
 ## Fundstellen
 - [[Viertelband_Ost]]

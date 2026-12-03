@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - Gwen Rowntree, die 1975 den ersten Einsatz der Luftrettung flog
 
 ## Verbunden mit
-- 
+- [[Salzpass]]
 
 ## Fundstellen
 - [[Viertelband_Nordwest#Seit 1975 · Retter und Besucher]]

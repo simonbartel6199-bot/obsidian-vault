@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ist aus der Stadt heraufgekommen, um zwei Winter zu bleiben, und ist jetzt im fünften
 
 ## Verbunden mit
-- [[Candlewick]] · [[Kirsty Rankin]] · [[Megan Sutherland]]
+- [[Candlewick]] · [[Kirsty Rankin]] · [[Megan Sutherland]] · [[Main Street]] · [[Miner's Lake]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]

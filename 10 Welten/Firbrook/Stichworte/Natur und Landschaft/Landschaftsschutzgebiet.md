@@ -18,7 +18,7 @@ Es umfasst ca. 130 km², alles offene Land in Tal und Vorland außerhalb von Nat
 - Bewirtschaftet wird sie weiter, gebaut wird außerhalb der Orte nicht, Hecken, Feldgehölze und Raine bleiben stehen.
 
 ## Verbunden mit
-- [[Tal]] · [[Vorland]] · [[Gebirge]]
+- [[Tal]] · [[Vorland]] · [[Gebirge]] · [[Nationalpark]]
 
 ## Fundstellen
 - [[Natur-und-Klimaband]]

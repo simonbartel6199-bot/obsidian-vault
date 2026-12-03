@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Den Witz über seinen Namen hat er auf eine Tasse drucken lassen
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Polizeiinspektion]] · [[Ailsa Kowalczyk]] · [[Stéphane Morel]] · [[Uta Brandt]]
+- [[Unterstadt]] · [[Polizeiinspektion]] · [[Ailsa Kowalczyk]] · [[Stéphane Morel]] · [[Uta Brandt]] · [[MacIlwraithstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

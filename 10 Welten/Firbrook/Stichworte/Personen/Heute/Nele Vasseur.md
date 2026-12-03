@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Übt im Advent mit den Großen das Luciafest und näht die weißen Gewänder selbst
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Annette Coates]]
+- [[Fischerwiek]] · [[Annette Coates]] · [[Bunte Reihe (Fischerwiek)]] · [[Luciafest in der Fischerwiek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

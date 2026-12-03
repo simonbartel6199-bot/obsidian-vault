@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Geht im Sommer mit Kindern auf die Halde und lässt sie selbst suchen
 
 ## Verbunden mit
-- [[Candlewick]] · [[Emrys Pugh]] · [[Isla Penry]]
+- [[Candlewick]] · [[Emrys Pugh]] · [[Isla Penry]] · [[Main Street]] · [[Gebirge]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]

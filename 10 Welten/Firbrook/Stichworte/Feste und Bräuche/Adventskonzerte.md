@@ -18,6 +18,9 @@ Adventskonzerte
 - Ort: Kathedrale
 - Ausrichter: Kathedrale
 
+## Verbunden mit
+- [[Kathedrale St. Nikolaus (Neustadt)]]
+
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]

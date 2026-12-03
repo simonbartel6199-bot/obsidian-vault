@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hauptstraße (GF DK-07)
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Bryony Mercer]] · [[Iain Doucet]]
+- [[Glenhaven]] · [[Bryony Mercer]] · [[Iain Doucet]] · [[Gasthäuser mit Frühstückspension (Glenhaven)]] · [[Lindberg-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hauptstraße]]

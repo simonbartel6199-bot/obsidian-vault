@@ -19,7 +19,7 @@ Hauptrundensieger 2025/26, Aus im Halbfinale gegen den späteren Meister; Trennu
 - Dale Fournier
 
 ## Verbunden mit
-- 
+- [[Kelsey Marchand]]
 
 ## Fundstellen
 - [[Vereinsbuch_Eishockey#Zeitleiste]]

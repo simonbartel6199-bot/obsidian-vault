@@ -34,7 +34,7 @@ Baujahre um 1150 (Sockel des Bergfrieds), um 1290–1320 (Wohntürme), 1420–14
 - 2024–2025: Die Jugendherberge wird innen saniert.
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Angus]] · [[Baumeister Glyn]] · [[Céleste]] · [[Eporedorix]] · [[Fürst Dumnorix]] · [[Fürst Nertomaros]] · [[Fürst Onfroi]] · [[Fürstin Elen]] · [[Fürstin Litumara]] · [[Fürstin Rhiannon]] · [[Gordon MacQuarrie]] · [[Litaviccos]] · [[Meister Rotrou]] · [[Tancrède]] · [[Toutorix]]
+- [[Unterstadt]] · [[Angus]] · [[Baumeister Glyn]] · [[Céleste]] · [[Eporedorix]] · [[Fürst Dumnorix]] · [[Fürst Nertomaros]] · [[Fürst Onfroi]] · [[Fürstin Elen]] · [[Fürstin Litumara]] · [[Fürstin Rhiannon]] · [[Gordon MacQuarrie]] · [[Litaviccos]] · [[Meister Rotrou]] · [[Tancrède]] · [[Toutorix]] · [[Sonnenfeuer]] · [[Winterturnier der Ritter]] · [[Laternenführung auf der Burg]] · [[Martinsfeuer und Martinsumzug]] · [[Strohsterne am größten Bergahorn]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

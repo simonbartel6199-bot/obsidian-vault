@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Pfeift mit einer Trillerpfeife von 1987 und lässt im Winter die Klassen auf der Loipe am Ulfsring laufen
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Craig Cunningham]]
+- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Craig Cunningham]] · [[Ulfsring]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]

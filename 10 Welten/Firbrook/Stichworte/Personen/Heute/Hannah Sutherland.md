@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Gibt nachts durch die Klappe nicht nur Tabletten heraus, sondern auch, wenn nötig, eine Tasse Tee
 
 ## Verbunden mit
-- [[Klosterbrunn]]
+- [[Klosterbrunn]] · [[Mönchsufer]] · [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

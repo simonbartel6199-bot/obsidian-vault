@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Macht Hausbesuche in den Gassen zu Fuß, weil sie mit dem Auto ohnehin nicht hinkäme, und kennt dadurch jedes Treppenhaus der Neustadt
 
 ## Verbunden mit
-- [[Neustadt]] · [[Lauren Sandford]]
+- [[Neustadt]] · [[Lauren Sandford]] · [[Diviciacosstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]

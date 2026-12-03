@@ -19,7 +19,7 @@ Der letzte Komtur, Florent, übergibt vorher das Hospiz am Salzpass dem Kloster 
 - Als Fürst Gethin die Kommende aufhebt, übergibt der letzte Komtur Florent das Hospiz am Salzpass dem Kloster und die Kranken dem Spital der Nuala.
 
 ## Verbunden mit
-- [[Nuala]] · [[Fürst Gethin]]
+- [[Nuala]] · [[Fürst Gethin]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Das Ende der Kommende (1811)]]

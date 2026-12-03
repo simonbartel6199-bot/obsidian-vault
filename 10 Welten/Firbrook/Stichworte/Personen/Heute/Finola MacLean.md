@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Redet mit den Pflanzen nur auf Gälisch, „weil sie das von der Urgroßmutter so gewohnt sind“
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Amara Traoré]] · [[Lachlan McLaren]] · [[Peter Silie]]
+- [[Gartenfeld]] · [[Amara Traoré]] · [[Lachlan McLaren]] · [[Peter Silie]] · [[Wohngebiet am Rand (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

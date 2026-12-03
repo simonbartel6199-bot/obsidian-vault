@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Steht im Advent mit ihrem Käse auf dem Adventsmarkt
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Karine Ouellet]]
+- [[Kirchacker]] · [[Karine Ouellet]] · [[Gebhardtring]] · [[Muirnes Trift]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

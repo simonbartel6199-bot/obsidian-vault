@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bringt im Frühjahr Setzlinge für den Grillplatz mit, ohne zu fragen
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
+- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Ivy Cormier]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]
