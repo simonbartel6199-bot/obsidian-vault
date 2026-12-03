@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 Die Fresken malt Céleste, die Tochter eines Vergolders aus einer alten Familie der Stadt.
 
 ## Stichworte
-- Kalkputz mit Wandmalerei: ein Turnier vor der Burg, Ritter zu Pferd, Ranken und Spruchbänder; darüber Wandteppiche mit Jagd- und Ritterszenen an Eisenstangen; Wappenschilde der Burgherren *(offen)* auf Konsolen. An der Nordnordostwand unter den gekuppelten Fenstern hängt statt eines Teppichs das Bildnis der Fürstin Rhiannon: Öl auf Leinwand, ca. 2,6 × 3,8 m, 1712 von Céleste gemalt, in einem Rahmen aus geschnitztem, vergoldetem Eichenholz mit Lorbeer, Lilien und einer Krone. Es zeigt sie überlebensgroß, mit etwa 25 Jahren, stehend vor der Burg im Ausbau mit Gerüsten am Zwinger; um sie die Burgmannen, die bleiben, und im Hintergrund die zwei, die gehen. Das Gesicht hat Céleste genau nach dem kleinen Bildnis von 1428 in der Schatzkammer übertragen: das ovale Gesicht mit den hohen Wangenknochen, die gerade, etwas lange Nase, der feste Mund, die graugrünen Augen, die Narbe über der linken Braue und das dunkelrote, offene Haar. Sie trägt Krone, roten Mantel mit Hermelin und den Schlüssel der Burg
+- Kalkputz mit Wandmalerei: ein Turnier vor der Burg, Ritter zu Pferd, Ranken und Spruchbänder; darüber Wandteppiche mit Jagd- und Ritterszenen an Eisenstangen; Wappenschilde der Häuser Tancrède und Eporedorix auf Konsolen. An der Nordnordostwand unter den gekuppelten Fenstern hängt statt eines Teppichs das Bildnis der Fürstin Rhiannon: Öl auf Leinwand, ca. 2,6 × 3,8 m, 1712 von Céleste gemalt, in einem Rahmen aus geschnitztem, vergoldetem Eichenholz mit Lorbeer, Lilien und einer Krone. Es zeigt sie überlebensgroß, mit etwa 25 Jahren, stehend vor der Burg im Ausbau mit Gerüsten am Zwinger; um sie die Burgmannen, die bleiben, und im Hintergrund die zwei, die gehen. Das Gesicht hat Céleste genau nach dem kleinen Bildnis von 1428 in der Schatzkammer übertragen: das ovale Gesicht mit den hohen Wangenknochen, die gerade, etwas lange Nase, der feste Mund, die graugrünen Augen, die Narbe über der linken Braue und das dunkelrote, offene Haar. Sie trägt Krone, roten Mantel mit Hermelin und den Schlüssel der Burg
 - 1712 · Das Bildnis: Céleste malt das große Bildnis der Rhiannon für den Rittersaal.
 - In den Gewölben malte Céleste musizierende Engelchöre um die Orgel.
 - Fresken (Céleste): in Scheinarchitektur, gemalte Säulenhallen öffnen die Tonne zum Himmel und das Geschehen spielt in ihnen; das Leben des Nikolaus in fünf Feldern, von West nach Ost die Bischofswahl, die drei Goldkugeln, in der Mitte über 27 m das Kornwunder, in dem Nikolaus in der Hungersnot die Speicher füllt — im Tal verbindet es jeder mit dem Speicherbrauch —, die Rettung aus Seenot und der Tod des Nikolaus.
@@ -29,7 +29,7 @@ Die Fresken malt Céleste, die Tochter eines Vergolders aus einer alten Familie 
 - … weitere 4 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Fürstin Rhiannon]] · [[Bischof Aled]] · [[Mutter Hortense]] · [[Évrard]]
+- [[Fürstin Rhiannon]] · [[Tancrède]] · [[Eporedorix]] · [[Bischof Aled]] · [[Mutter Hortense]] · [[Évrard]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#3.10 · Wohnturm 1 mit Laubengang und Rittersaal]]

@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00067
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00067"]
-zeit: "1049–1848 (Jahreszahlen in den Fundstellen)"
+zeit: "1000–2000 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Ortsband_Neelville", "Ortsnamenregister", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -16,24 +16,31 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten aus dem Haus des Tancrède siegt der keltische Kreuzfahrer Eporedorix über das Haus vom Vorland und die Burgmannen; rund vierhundert Tote; die Ordensritter pflegen die Verwundeten aller Seiten; Beginn des Hauses des Eporedorix
 
 ## Stichworte
+- Haus des Eporedorix (Fürsten 1253–1848, heute die Burgherren): Dreieckschild; in Rot ein silberner Pferdekopf unter drei goldenen Sternen, der Grund damasziert.
+- Wo an der Burg nur „das Wappen der Burgherren“ steht, ist das Wappen des Hauses Eporedorix gemeint.
+- Wappenstein: über der Tür zum Zwinger, mit dem Wappen des Hauses Eporedorix in Rot, Weiß und Gold.
+- Außenseite zu den Rampen. Ein Spitzbogen von 4 m in einer Rahmung mit zwei Kehlen und einem Rundstab, darüber ein Wappenstein mit dem Stadtwappen und zwei Wappen der früheren Burgherren, des Hauses Tancrède und des Hauses Eporedorix, gefasst in Rot, Weiß und Gold.
+- bis 1,8 m Vertäfelung aus Eiche mit Faltwerk, darüber Wandmalerei: die neun Guten Helden unter gemalten Baldachinen, darunter ein Fries mit den Wappen der Burgherren, der Häuser Tancrède und Eporedorix
+- Kalkputz mit Wandmalerei: ein Turnier vor der Burg, Ritter zu Pferd, Ranken und Spruchbänder; darüber Wandteppiche mit Jagd- und Ritterszenen an Eisenstangen; Wappenschilde der Häuser Tancrède und Eporedorix auf Konsolen. An der Nordnordostwand unter den gekuppelten Fenstern hängt statt eines Teppichs das Bildnis der Fürstin Rhiannon: Öl auf Leinwand, ca. 2,6 × 3,8 m, 1712 von Céleste gemalt, in einem Rahmen aus geschnitztem, vergoldetem Eichenholz mit Lorbeer, Lilien und einer Krone. Es zeigt sie überlebensgroß, mit etwa 25 Jahren, stehend vor der Burg im Ausbau mit Gerüsten am Zwinger; um sie die Burgmannen, die bleiben, und im Hintergrund die zwei, die gehen. Das Gesicht hat Céleste genau nach dem kleinen Bildnis von 1428 in der Schatzkammer übertragen: das ovale Gesicht mit den hohen Wangenknochen, die gerade, etwas lange Nase, der feste Mund, die graugrünen Augen, die Narbe über der linken Braue und das dunkelrote, offene Haar. Sie trägt Krone, roten Mantel mit Hermelin und den Schlüssel der Burg
+- Netzgewölbe aus Sandsteinrippen auf Konsolen mit Köpfen, Kämpfer auf ca. 4,5 m, Scheitel 7 m; drei Schlusssteine in der Achse mit dem Wappen des Hauses Eporedorix, die Rippen rot und ocker gefasst, die Kappen mit Ranken und Sternen
 - Grundsatz. Hier wohnen die Burgherren, die Familie von Eporedor, Nachfahren des Fürstenhauses des Eporedorix: Alwyn, Gwyneth und ihre Tochter Bethan.
+- Die vergoldete Wetterfahne zeigt das Wappen des Hauses Eporedorix.
 - um 1290–1320 · Das Haus des Eporedorix: Fürst Nertomaros lässt den Bergfried in warmgelbem Sandstein aufstocken und nach dem Landfrieden die sechs Wohntürme aus Stein bauen.
-- 1253 · An das Haus des Eporedorix: Nach der Schlacht auf den Totenmatten, in der Osbern, der Hauptmann der Burgmannen, unterliegt, nimmt der neue Fürst den Turm an sich und gibt ihn den Burgmannen nicht zurück.
-- Bedeutung. Das Denkmal für die Schlacht auf den Totenmatten (1253) und ihren Sieger Eporedorix, den ersten keltischen Fürsten nach zweihundert Jahren normannischer Herrschaft.
-- Fürst Merfyn ließ es 1353, zum hundertsten Jahrestag, auf der Wiese errichten, auf der Eporedorix nach der Schlacht seine Männer sammelte und zum Fürsten ausgerufen wurde.
-- Lage. In der Mitte der Festwiese (ca. 180 × 116 m), frei auf einer runden Terrasse, die Hauptseite mit dem Reiter nach Westen zur Stadt; nach Osten sieht Eporedorix über die Festwiese auf das Stadion.
-- Eporedorix zu Pferd, etwa zweieinhalbfache Lebensgröße
-- Wappen: an jeder Seite des Sockels das Wappen des Hauses des Eporedorix *(offen)*, dazu an der Westseite das Wappen des Merfyn.
-- Eporedorix ruft Kessel und Unterstadt zu den Waffen;
-- Eporedorix wird auf dieser Wiese zum Fürsten ausgerufen.
-- … weitere 24 Stellen in den Fundstellen
+- … weitere 34 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Herluin]] · [[Turold]] · [[Tancrède]] · [[Osbern]] · [[Néel]] · [[Fürst Nertomaros]] · [[Fürst Merfyn]] · [[Iantumara]] · [[Fouque]] · [[Fürst Dewi]] · [[Vorland]] · [[Unterstadt]] · [[Totenmatten (Tal)]]
+- [[Fürstin Rhiannon]] · [[Herluin]] · [[Turold]] · [[Tancrède]] · [[Osbern]] · [[Néel]] · [[Fürst Nertomaros]] · [[Fürst Merfyn]] · [[Fürst Idris]] · [[Iantumara]] · [[Fouque]] · [[Fürst Dewi]] · [[Céleste]] · [[Vorland]] · [[Totenmatten (Tal)]]
 
 ## Fundstellen
+- [[Bauwerksbuch_Burg#Die Wappen der Burgherren]]
+- [[Bauwerksbuch_Burg#Das Rondell]]
+- [[Bauwerksbuch_Burg#3.4 · Vorburgtor]]
+- [[Bauwerksbuch_Burg#3.9 · Bergfried mit Trauzimmer]]
+- [[Bauwerksbuch_Burg#3.10 · Wohnturm 1 mit Laubengang und Rittersaal]]
 - [[Bauwerksbuch_Burg#3.19 · Burgvogtei, Wohnhaus der Burgherren]]
 - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]
+- [[Bauwerksbuch_Burg#Fuerstenwappen.svg]]
+- [[Gebaeudefuehrer#ST-12 · Kanalbrücken der Hauptstraßen · B]]
 - [[Gebaeudefuehrer#ST-54 · Roter Turm · A]]
 - [[Gebaeudefuehrer#ST-34 · Burg · G]]
 - [[Gebaeudefuehrer#ST-56 · Monument der Totenmatten · A]]

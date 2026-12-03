@@ -17,7 +17,7 @@ Fürst Idris lässt ab 1520 oberhalb der Stadt einen Seitenarm abzweigen und als
 
 ## Stichworte
 - In die Schlusssteine setzt er das Wappen der Stadt und das des Fürsten Idris.
-- Im Schlussstein der Salzbrücke sitzen zur Stadt das Wappen der Stadt, zum Wasser das Wappen des Fürsten Idris *(Wappen des Fürsten offen)*, darunter in den Keilsteinen die Jahreszahl 1560 und Emlyns Steinmetzzeichen.
+- Im Schlussstein der Salzbrücke sitzen zur Stadt das Wappen der Stadt, zum Wasser das Wappen des Fürsten Idris aus dem Haus Eporedorix, der silberne Pferdekopf unter drei Sternen (Bauwerksbuch Burg, Kapitel 1), darunter in den Keilsteinen die Jahreszahl 1560 und Emlyns Steinmetzzeichen.
 - Fürst Idris lässt ab 1520 oberhalb der Stadt einen Seitenarm abzweigen und als Mühlkanal durch die Stadt führen.
 - Der Kanal von Idris fängt das Schlimmste ab; ohne ihn, sagen die Alten, wäre die halbe Stadt fortgespült worden.
 - Fürst Idris lässt den Mühlkanal graben, von der Firwater durch die Stadt und an den Feldern der Gärtner vorbei.
@@ -25,7 +25,7 @@ Fürst Idris lässt ab 1520 oberhalb der Stadt einen Seitenarm abzweigen und als
 - Seit dem Hochwasser von 1372 fürchtet die Stadt die Firwater; Fürst Idris lässt ab 1520 den Mühlkanal graben, gegen das Hochwasser und für Mühlen und Boote.
 
 ## Verbunden mit
-- [[Mühlkanal]] · [[Firwater]]
+- [[Eporedorix]] · [[Mühlkanal]] · [[Firwater]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-12 · Kanalbrücken der Hauptstraßen · B]]

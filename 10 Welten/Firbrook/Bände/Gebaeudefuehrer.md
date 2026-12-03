@@ -735,7 +735,7 @@ Jeder Giebel hat ein Ochsenauge oder eine kleine Figurennische, auf der Spitze e
 
 **Gemeinsam.** Fahrbahn aus Großpflaster aus Granit mit den Gleisen, Gehwege aus Kalksteinplatten. An jedem Widerlager führt eine steinerne Treppe zum Wasser hinab, mit eisernem Ring zum Festmachen. Unter dem Scheitel hängt beiderseits eine schmiedeeiserne Laterne über dem Wasser. Licht warmweiß.
 
-**Wappen und Inschriften**. Im Schlussstein der Salzbrücke sitzen zur Stadt das Wappen der Stadt, zum Wasser das Wappen des Fürsten Idris *(Wappen des Fürsten offen)*, darunter in den Keilsteinen die Jahreszahl 1560 und Emlyns Steinmetzzeichen. An der Diviciacosbrücke trägt die Kartusche im Scheitel unter dem Stadtwappen die Jahreszahl 1889.
+**Wappen und Inschriften**. Im Schlussstein der Salzbrücke sitzen zur Stadt das Wappen der Stadt, zum Wasser das Wappen des Fürsten Idris aus dem Haus Eporedorix, der silberne Pferdekopf unter drei Sternen (Bauwerksbuch Burg, Kapitel 1), darunter in den Keilsteinen die Jahreszahl 1560 und Emlyns Steinmetzzeichen. An der Diviciacosbrücke trägt die Kartusche im Scheitel unter dem Stadtwappen die Jahreszahl 1889.
 
 **Hochwassermarke**. An beiden Widerlagern ist der Stand von 1927 mit einer Kerbe und einem eisernen Pfeil bezeichnet, knapp unter dem Scheitel.
 
