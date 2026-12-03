@@ -148,7 +148,7 @@
 | **1994** | Unglück an der Seilbahn: Eine Gondel stürzt ab, sechs Tote |
 | **1999** | Lawinenwinter; Glenhaven ist zwei Wochen von der Stadt abgeschnitten |
 | **um 2000** | Die Malteser übernehmen den Rettungsdienst |
-| **2000er** | Der Fußballverein rückt in die National Football League nach; Ausgliederung der Profiabteilung, Anteile nur für Mitglieder; Ausbau des Stadions auf rund 38.000 Plätze |
+| **2006** | Der Fußballverein rückt in die National Football League nach; Ausgliederung der Profiabteilung, Anteile nur für Mitglieder; Ausbau des Stadions auf rund 37.700 Plätze |
 | **2013** | Nach Starkregen verschüttet eine Mure Teile von Glenhaven; drei Tote |
 | **2020er** | Bau der Arena an der Stelle der alten Halle, durch Stadt und Vereine |
 | **2021** | Waldbrand am Osthang im trockenen Sommer; die Feuerwehren des Tals halten ihn vor Neelville auf |

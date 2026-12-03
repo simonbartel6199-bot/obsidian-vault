@@ -2,7 +2,7 @@
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-*Regeln: `Leitfaden Organisationsband.md` · Gebäude: `Bände/Dienstgebaeudebuch_Feuerwache.md` (Hauptwache), Gebäudeführer ST-42 und ST-53 · Fahrzeugtechnik: Fuhrparkdokument (offen) · Handwerk: Projektfassung des Fachleitfadens Feuerwehr (offen)*
+*Regeln: `Leitfaden Organisationsband.md` · Gebäude: `Bände/Dienstgebaeudebuch_Feuerwache.md` (Hauptwache), Gebäudeführer ST-42 und ST-53 · Fahrzeugtechnik: `Bände/Fuhrparkdokument_Feuerwehr.md` · Handwerk: Projektfassung des Fachleitfadens Feuerwehr (offen)*
 
 ---
 
