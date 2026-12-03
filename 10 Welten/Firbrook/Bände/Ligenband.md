@@ -132,8 +132,34 @@ Kein Draft. Nach dem Vorbild der Richtlinie zur Ausbildungskostenentschädigung 
 - **Grundbetrag:** für Frauen und Männer gleich hoch *(Höhe offen, bis die Währung feststeht)*.
 - **Eigengewächs-Quote:** Von den 16 Namen auf dem Spielberichtsbogen müssen mindestens vier Eigengewächse sein, also zwischen 13 und 21 Jahren mindestens drei Jahre im Verein ausgebildet.
 
-## Kapitel 3 · Eishockey-Liga *(offen)*
+## Kapitel 3 · Major League Hockey (MLH) – Eishockey
 
-Name, Vereine und eigene Draftregeln werden besprochen, wenn wir beim Eishockey sind.
+- **Name:** Major League Hockey (MLH) (Simon, 03.12.2026).
+- **Vorbild:** Die Liga orientiert sich in allem an der NHL (Simon, 03.12.2026): Hauptrunde und Playoffs der besten acht, Draft mit Lotterie, Einstiegsverträge. Erste Saison 1979/80; kein Pokal (Simon, 03.12.2026).
+- **Städte:** dieselben Städte wie in der NFL, zwei durch eigene Eishockeystädte ersetzt (Simon): Fort Bellamy und Kaltenbrunn statt Lindwijk und Belmaris *(Vorschlag)*.
 
-**Vorbild:** Die Liga orientiert sich in allem an der NHL (Simon, 03.12.2026): Hauptrunde und Playoffs, Draft mit Lotterie, Einstiegsverträge *(Ausarbeitung offen)*. Erste Saison 1979/80; kein Pokal (Simon, 03.12.2026).
+### Vereine *(Entwurf)*
+
+| Conference | Stadt | Verein | Herkunft | Farben |
+|---|---|---|---|---|
+| Nord | Firbrook | Candlewick HC (Candlewick Ospreys) | nordamerikanisch | Violett #241773, Altgold #9e7c0c, Blau #003594, Schwarz #000000, Gelb #ffd100 |
+| Nord | Kilbrannan | Kilbrannan Stags | keltisch | Waldgrün #14532d, Weiß #ffffff |
+| Nord | Hohenstein | EC Hohenstein | deutsch | Marineblau #0b1f4b, Rot #c8102e |
+| Nord | Kaltenbrunn *(neu)* | EHC Kaltenbrunn | deutsch | Eisblau #9bd3ee, Dunkelblau #1a2a44 |
+| Nord | Glenrowan | Glenrowan Highlanders | keltisch | Violett #5b2a86, Schwarz #000000 |
+| Nord | Bergfeld | ERC Bergfeld | deutsch | Weinrot #6d1a36, Gold #d4a017 |
+| Nord | Skarvik | Skarvik Frost | skandinavisch | Smaragdgrün #0a6b3c, Weiß #ffffff |
+| Nord | Val d'Orsenne | HC Val d'Orsenne | französisch | Himmelblau #6cace4, Marineblau #0b1f4b |
+| Süd | Fort Bellamy *(neu)* | Fort Bellamy Voyageurs | frankokanadisch und britisch | Rot #b5121b, Weiß #ffffff, Blau #002868 |
+| Süd | Port Lismore | Port Lismore Pirates | keltisch | Orange #f26b1d, Schwarz #000000 |
+| Süd | Halbrook | Halbrook Hawks | britisch | Königsblau #1e40af, Silber #a7a9ac |
+| Süd | Saint-Aldric | Saint-Aldric Voltigeurs | französisch | Marineblau #0b1f4b, Weiß #ffffff, Gold #c9a227 |
+| Süd | Corrbridge | Corrbridge Blades | britisch | Türkis #00a19a, Schwarz #000000 |
+| Süd | Altenhafen | Altenhafen Seewölfe | deutsch | Kupfer #b87333, Dunkelblau #1a2a44 |
+| Süd | Tarnmouth | Tarnmouth Tide | britisch | Petrol #00606b, Gelb #ffcc00 |
+| Süd | Stonehaven | Stonehaven Kings | britisch | Schwarz #000000, Gold #d4a017 |
+
+### Rivale und Fanfreundschaft des Candlewick HC *(Vorschlag)*
+
+- **Rivale:** Fort Bellamy Voyageurs, Rekordmeister der MLH; schlugen die Ospreys in zwei der vier Finals und in zwei Halbfinals.
+- **Fanfreundschaft:** Port Lismore Pirates; Hafenarbeiter und Bergleute, beide Kurven Arbeiterkurven.
