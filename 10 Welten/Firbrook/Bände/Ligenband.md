@@ -65,7 +65,7 @@ Nach dem Vorbild des SuperDraft und der Homegrown-Regel der Major League Soccer.
 
 ### Regionalliga *(Entwurf)*
 
-- Bis 1976 offen; mit der Gründung der NFL 1976/77 auf Lizenzen umgestellt und geschlossen wie die NFL.
+- Bis 1976 offen; einige reiche Vereine bezahlten schon vorher ihre Spieler und galten als Profivereine. Mit der Gründung der NFL 1976/77 auf Lizenzen umgestellt und geschlossen wie die NFL.
 - **40 Vereine in zwei Divisionen zu je 20:** Division Nord und Division Süd *(Vereine offen)*.
 - Hin- und Rückspiel: 38 Spieltage je Division; die beiden Divisionssieger spielen im Finale um die Meisterschaft der Regionalliga.
 - Rückt ein Regionalligist in die NFL nach, geht seine Regionalliga-Lizenz an einen Amateurverein (so 2006 beim Nachrücken von Firbrook Athletic).

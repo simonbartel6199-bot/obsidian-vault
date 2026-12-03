@@ -51,7 +51,7 @@
 - **1938 · Tod des Gründers:** Ruairidh stirbt; der Sarg wird auf einer Draisine über die Gleise zum Friedhof gefahren.
 - **Ab 1930er · Die Regionalliga:** Jahrzehntelang in der Regionalliga, bis 1976 offen, seit der Gründung der NFL 1976/77 geschlossen mit 40 Lizenzen; mehrere Meistertitel, der Pokal einmal gewonnen.
 - **1951 · Der Lawinenwinter:** Spieler graben mit der Bergwacht; der Torwart Seumas Gunn (1926–2004), Rangierer bei der Bahn, zieht zwei Kinder aus dem Schnee.
-- **1966 · Der Pokallauf:** Als Regionalligist bis ins Pokalfinale gegen einen Profiverein, knapp verloren; die halbe Stadt fährt mit Sonderzügen hinterher.
+- **1966 · Der Pokallauf:** Als Regionalligist bis ins Pokalfinale gegen einen Profiverein, knapp verloren (vor der NFL bezahlten einige reiche Vereine der Regionalliga ihre Spieler und galten als Profivereine) *(Entwurf)*; die halbe Stadt fährt mit Sonderzügen hinterher.
 - **1980er · Die Krise:** Geldsorgen, Abwanderung der besten Spieler zu Profivereinen; die Mitglieder kaufen neue Anteile und retten den Verein.
 - **1994 · Die Seilbahn:** Unter den Toten des Seilbahnunglücks ist ein früherer Spieler; seitdem eine Schweigeminute am ersten Heimspiel im Winter.
 - **2000er · Das Nachrücken:** Ein NFL-Verein gibt seine Lizenz ab, Firbrook rückt nach; Ausgliederung, Ausbau des Stadions.
