@@ -486,7 +486,7 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 
 **Kommen, bleiben, gehen.** Wer nach Klosterbrunn zieht, kommt meist mit Familie und wegen der Arbeit im Krankenhaus, an der Hochschule oder bei der Stadt; Cottages werden selten verkauft und meist in der Familie weitergegeben. Die Studierenden kommen und gehen mit den Semestern. Wer am Mönchsufer ein Cottage hat, gibt es nicht her.
 
-**Ruf.** Klosterbrunn gilt als das Viertel der Ärzte, Professoren und Pensionäre, ruhig, gebildet und ein wenig vornehm. Die anderen sagen, in Klosterbrunn trinke man Quellwasser statt Bier und grüße sich mit Doktortitel; die Klosterbrunner sagen, ohne sie würde niemand im Tal gesund. *(Entwurf)*
+**Ruf.** Klosterbrunn gilt als das Viertel der Ärzte, Professoren und Pensionäre, ruhig, gebildet und ein wenig vornehm. Die anderen sagen, in Klosterbrunn trinke man Quellwasser statt Bier und grüße sich mit Doktortitel; die Klosterbrunner sagen, ohne sie würde niemand im Tal gesund.
 
 ---
 

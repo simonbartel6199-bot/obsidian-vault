@@ -453,7 +453,7 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 
 **Kommen, bleiben, gehen**. Wer in die Stadt zieht, zieht oft zuerst ins Bahnhofsviertel, weil hier am ehesten eine Wohnung frei wird. Mit Kindern ziehen viele ins Wohngebiet am Rand oder in andere Stadtteile; manche bleiben ihr Leben lang in derselben Wohnung über dem Platz.
 
-**Ruf.** Gartenfeld gilt als das Viertel, in dem jeder anfängt: Wer neu ist, wohnt erst einmal am Bahnhof. Die anderen sagen, in Gartenfeld wohne man nur auf der Durchreise, bis zur Rente. Die Gartenfelder halten dagegen, dass ohne sie kein Zug, kein Hotel und kein Gast in die Stadt käme, und dass die Gärtner schon da waren, als die Neustadt noch Feld war. *(Entwurf)*
+**Ruf.** Gartenfeld gilt als das Viertel, in dem jeder anfängt: Wer neu ist, wohnt erst einmal am Bahnhof. Die anderen sagen, in Gartenfeld wohne man nur auf der Durchreise, bis zur Rente. Die Gartenfelder halten dagegen, dass ohne sie kein Zug, kein Hotel und kein Gast in die Stadt käme, und dass die Gärtner schon da waren, als die Neustadt noch Feld war.
 
 ---
 

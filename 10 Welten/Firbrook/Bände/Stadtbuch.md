@@ -422,7 +422,7 @@ Seit 1848 wohnen die Nachfahren der Fürsten als Privatleute auf der Burg; ihre 
 
 ### Die Stadtteile
 
-Wer in der Unterstadt, Klosterbrunn oder Kirchacker aufgewachsen ist, sagt bis heute, er komme aus dem Dorf, das sein Stadtteil einmal war. Jeder Stadtteil hat seinen eigenen Ruf, über den man sich neckt, mehr nicht; welchen, steht in den Viertelbänden *(offen)*.
+Wer in der Unterstadt, Klosterbrunn oder Kirchacker aufgewachsen ist, sagt bis heute, er komme aus dem Dorf, das sein Stadtteil einmal war. Jeder Stadtteil hat seinen eigenen Ruf, über den man sich neckt, mehr nicht; welchen, steht in den Viertelbänden, Kapitel 11.
 
 ### Die Neuen
 

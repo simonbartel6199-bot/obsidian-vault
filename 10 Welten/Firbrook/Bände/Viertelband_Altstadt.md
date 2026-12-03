@@ -437,7 +437,7 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 
 **Kommen, bleiben, gehen.** Wer hier wohnt, bleibt. Häuser werden vererbt und selten verkauft; frei wird meist nur eine Wohnung im Obergeschoss. Junge Familien ziehen eher hinaus in die Stadtteile und kommen im Alter oft zurück.
 
-**Ruf.** Die Leute in der Mauer gelten in der Stadt als die feinen Alten: Sie wissen, welches Haus wem seit 1463 gehört, und verlassen die Mauer angeblich nur für den Arzt und die Beerdigung. Man neckt sie damit, dass in der Neustadt alles alt ist außer dem Namen, und damit, dass sie jedes Jahr gegen einen größeren Weihnachtsmarkt stimmen und dann jeden Abend auf ihm stehen. *(Entwurf)*
+**Ruf.** Die Leute in der Mauer gelten in der Stadt als die feinen Alten: Sie wissen, welches Haus wem seit 1463 gehört, und verlassen die Mauer angeblich nur für den Arzt und die Beerdigung. Man neckt sie damit, dass in der Neustadt alles alt ist außer dem Namen, und damit, dass sie jedes Jahr gegen einen größeren Weihnachtsmarkt stimmen und dann jeden Abend auf ihm stehen.
 
 ---
 

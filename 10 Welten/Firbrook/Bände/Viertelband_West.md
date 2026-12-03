@@ -408,7 +408,7 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 
 **Kommen, bleiben, gehen.** Wer in die Wiek zieht, zieht meist wegen der Kinder und der Schule; Häuser werden selten verkauft und meist in der Familie weitergegeben, und wer eines kaufen will, wartet oft Jahre. Die Jungen gehen zum Studium hinaus und kommen mit eigenen Kindern zurück.
 
-**Ruf.** Die Wiek gilt als das Viertel der Familien, der Schulen und des Handballs, mit nordischem Dickkopf. Man neckt die Wiekleute mit dem Räucherfisch, den man angeblich an ihren Jacken riecht, und mit dem Maibaum, um den sie zu Mittsommer tanzen, als wäre es Weihnachten. Sie nehmen es als Kompliment. *(Entwurf)*
+**Ruf.** Die Wiek gilt als das Viertel der Familien, der Schulen und des Handballs, mit nordischem Dickkopf. Man neckt die Wiekleute mit dem Räucherfisch, den man angeblich an ihren Jacken riecht, und mit dem Maibaum, um den sie zu Mittsommer tanzen, als wäre es Weihnachten. Sie nehmen es als Kompliment.
 
 ---
 
