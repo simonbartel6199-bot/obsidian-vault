@@ -1,4 +1,4 @@
-# Vereinsbuch Firbrook HK *(Entwurf)*
+# Vereinsbuch Firbrook HK
 
 ## Gliederung
 
