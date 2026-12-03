@@ -32,6 +32,7 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - [[Ortsnamenregister#8 · Wälder und Wiesen]]
 - [[Natur-und-Klimaband]]
   - [[Natur-und-Klimaband#Sonderlagen]]
+  - [[Natur-und-Klimaband#2.5 Schutzgebiete]]
   - [[Natur-und-Klimaband#3 · Was quer liegt]]
 - [[Bauwerksbuch_Rennstrecke]]
   - [[Bauwerksbuch_Rennstrecke#Der Bau in Etappen]]

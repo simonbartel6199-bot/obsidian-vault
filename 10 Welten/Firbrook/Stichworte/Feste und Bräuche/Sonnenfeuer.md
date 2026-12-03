@@ -46,6 +46,8 @@ Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hina
   - [[Gebaeudefuehrer#ST-34 · Burg · G]]
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#Die keltischen Familien]]
+- [[Natur-und-Klimaband]]
+  - [[Natur-und-Klimaband#2.5 Schutzgebiete]]
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#8 · Wälder und Wiesen]]
 - [[Stadtbuch]]

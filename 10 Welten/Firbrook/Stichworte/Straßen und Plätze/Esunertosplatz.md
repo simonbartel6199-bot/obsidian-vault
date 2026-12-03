@@ -29,3 +29,5 @@ Dorfplatz am Westende, an der Endhaltestelle
   - [[Gebaeudefuehrer#DK-04 · Feuerwehrhaus · C]]
   - [[Gebaeudefuehrer#DK-05 · Café und Restaurant · C]]
   - [[Gebaeudefuehrer#DK-06 · Tante-Emma-Laden · C]]
+- [[Natur-und-Klimaband]]
+  - [[Natur-und-Klimaband#2.5 Schutzgebiete]]

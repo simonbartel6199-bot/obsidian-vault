@@ -29,3 +29,4 @@ Wiese, Rastplatz der Säumer vor dem Salzpass · Gartenfeld, an der Straße zum 
   - [[Ortsnamenregister#8 · Wälder und Wiesen]]
 - [[Natur-und-Klimaband]]
   - [[Natur-und-Klimaband#2.1 Tal]]
+  - [[Natur-und-Klimaband#2.5 Schutzgebiete]]

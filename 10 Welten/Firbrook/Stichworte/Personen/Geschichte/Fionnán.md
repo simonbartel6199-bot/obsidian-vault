@@ -4,8 +4,8 @@ dokumentart: abgeleitet
 id: FB-P-00072
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00072"]
-zeit:
-quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Ortsnamenregister", "Viertelband_Nordwest"]
+zeit: "1051–1051 (Jahreszahlen in den Fundstellen)"
+quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Natur-und-Klimaband", "Ortsnamenregister", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Fionnán
@@ -22,19 +22,21 @@ Er heißt Fionnán, ist der erste Christ im Tal, ein Mönch aus dem Westen, und 
 - Er heißt Fionnán, ist der erste Christ im Tal, ein Mönch aus dem Westen, und er bleibt.
 - Weil ihm in jenem Winter zwei Zehen abfrieren, nennen ihn die Talleute bald Fionnán den Halberfrorenen, und er trägt den Namen mit Humor.
 - Um 990 haben sich Fionnán genug Brüder angeschlossen, dass sie am Hang über dem Tal ein kleines Kloster bauen, aus Holz und Bruchstein.
+- Dazu kommen die Angerlinde, die größte Sommerlinde auf dem Anger in Neelville, ca. 450 Jahre, unter der früher das Dorfgericht tagte; der Esunertos-Ahorn, ein Bergahorn von ca. 300 Jahren auf dem Esunertosplatz in Glenhaven, gepflanzt zum Gedenken an den Anführer des Aufstands von 1051; die Minenlärche, eine Lärche von ca. 250 Jahren auf dem Dorfplatz in Candlewick, unter der sich die Bergleute vor der Schicht sammelten; der Säumerahorn, ein Bergahorn von ca. 400 Jahren am Talrand bei der Säumerwiese an der Straße zum Salzpass, der Rastplatz der Säumer; Fionnáns Eibe im Klostergarten, ca. 1.000 Jahre alt und nach der Überlieferung von Fionnán um 990 gepflanzt, der älteste Baum des Tals; und die Sonnwendeiche, eine Traubeneiche von ca. 500 Jahren auf der Sonnwendwiese unter dem Burghügel, eigens gepflanzt und die einzige Eiche im Tal; an ihr beginnt der Zug hinauf zum Sonnenfeuer.
 - Berggasthaus (Kategorie III); hier fand Gunnhild um 960 den halb erfrorenen Fionnán
 - *Cill Fhionnáin* — die Talleute, um 990: „Zelle des Fionnán“
 - Nach dem Wandermönch, der sich um 960 an der Quelle niederließ, gründen die Mönche um 990 ihr Kloster oben am Hang, die Zelle des Fionnán.
-- Fionnán dem Halberfrorenen, dem Mönch, mit dem um 990 das Kloster begann
+- … weitere 1 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Gunnhild]] · [[Pilgerhaus (Gebirge)]]
+- [[Gunnhild]] · [[Neelville]] · [[Esunertosplatz]] · [[Glenhaven]] · [[Candlewick]] · [[Säumerwiese]] · [[Salzpass]] · [[Sonnwendwiese]] · [[Sonnenfeuer]] · [[Pilgerhaus (Gebirge)]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Kloster#Steckbrief]]
 - [[Bauwerksbuch_Kloster#Der Bau in Etappen]]
 - [[Gebaeudefuehrer#ST-30 · Kloster · G]]
 - [[Geschichtsbuch#Der Mönch]]
+- [[Natur-und-Klimaband#2.5 Schutzgebiete]]
 - [[Ortsnamenregister#6 · Hütten]]
 - [[Ortsnamenregister#7 · Historische Orte]]
 - [[Viertelband_Nordwest#Um 990 · Das Kloster am Hang]]

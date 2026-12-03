@@ -29,3 +29,4 @@ Wiese, Sammelplatz zum Sonnenfeuer · Unterstadt, unter dem Burghügel
   - [[Ortsnamenregister#8 · Wälder und Wiesen]]
 - [[Natur-und-Klimaband]]
   - [[Natur-und-Klimaband#2.1 Tal]]
+  - [[Natur-und-Klimaband#2.5 Schutzgebiete]]
