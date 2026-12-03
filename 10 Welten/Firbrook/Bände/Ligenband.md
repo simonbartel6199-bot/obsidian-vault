@@ -105,4 +105,4 @@ Kein Draft. Nach dem Vorbild der Richtlinie zur Ausbildungskostenentschädigung 
 
 Name, Vereine und eigene Draftregeln werden besprochen, wenn wir beim Eishockey sind.
 
-**Vorbild:** Die Liga orientiert sich in allem an der NHL (Simon, 03.12.2026): Hauptrunde und Playoffs, Draft mit Lotterie, Einstiegsverträge *(Ausarbeitung offen)*.
+**Vorbild:** Die Liga orientiert sich in allem an der NHL (Simon, 03.12.2026): Hauptrunde und Playoffs, Draft mit Lotterie, Einstiegsverträge *(Ausarbeitung offen)*. Erste Saison 1979/80; kein Pokal (Simon, 03.12.2026).

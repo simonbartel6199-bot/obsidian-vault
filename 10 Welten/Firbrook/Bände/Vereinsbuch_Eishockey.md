@@ -42,7 +42,7 @@
 - **1920er–1960er · Natureis und Regionalliga:** Der Verein spielt unter freiem Himmel, solange das Eis trägt; in milden Wintern fällt die halbe Saison aus. In der offenen Regionalliga wird er mehrfach Meister und gilt als die Mannschaft, gegen die im ganzen Bergland keiner gern aufs Eis geht.
 - **1951 · Der Lawinenwinter:** Die Saison wird abgebrochen; Spieler graben mit der Bergwacht.
 - **1970er · Die Mehrzweckhalle:** Die Stadt baut in der Unterstadt die Mehrzweckhalle mit Eisfläche für den Verein; erstmals eine ganze Saison auf Kunsteis. Ende der 1970er zieht der Handballverein dazu.
-- **Die Profiliga:** Aufnahme als eines der Gründungsmitglieder der obersten Liga *(Jahr offen, mit dem Ligenband)*.
+- **1979/80 · Die Profiliga:** Aufnahme als eines der Gründungsmitglieder der obersten Liga zu ihrer ersten Saison 1979/80.
 - **Seitdem · Das letzte Stück:** Hauptrundensieger in vielen Jahren, mehrfach im Finale, aber kein Meistertitel in der Profiliga *(Zahlen in Kapitel 11)*.
 - **2022–2025 · Die Arena:** Mit dem Firbrook HK zieht der Verein in die neue Arena (ST-35).
 - **Heute:** auf dem Papier eine der stärksten Mannschaften der Liga, regelmäßig vorn in der Hauptrunde; in den Playoffs fehlt am Ende immer das letzte Stück.
@@ -289,6 +289,27 @@ Die Ospreys ziehen fast immer weit hinten, weil sie in der Hauptrunde oben stehe
 | **Stille** | Beim ersten Heimspiel nach dem dritten Advent, dem Tag des Unglücks, bleibt die Westkurve in der ersten Minute still, für die Toten der Mettenschicht |
 | **Rivale** | *(offen; mit dem Ligenband)* |
 | **Fanfreundschaft** | *(offen; mit dem Ligenband)* |
+
+## Kapitel 11 · Erfolge und Rekorde *(Entwurf)*
+
+**Titel und Platzierungen**
+
+| | |
+|---|---|
+| **Regionalliga (1920er–1970er)** | 9 Meistertitel |
+| **Profiliga (seit 1979/80, 46 Saisons)** | kein Meistertitel |
+| **Hauptrundensieger** | 8-mal, zuletzt in der Vorsaison |
+| **Finals** | 4, alle verloren |
+| **Halbfinale** | dazu 4-mal gegen den späteren Meister ausgeschieden |
+| **Pokal** | Die Liga hat keinen Pokal (nach dem Vorbild der NHL) |
+
+**Rekorde** *(Vorschlag; historische Personen)*
+
+| | |
+|---|---|
+| **Rekordspieler** | **Lorne Chisholm** (Verteidiger, aus dem Tal; 1980–2001), 1.247 Spiele |
+| **Rekordtorschütze** | **Réjean Thibodeau** (Stürmer, Kanada; 1983–1999), 512 Tore |
+| **Meiste Shutouts** | **Bjarne Ekholm** (Torhüter, Schweden; 1988–2004), 61 Shutouts |
 
 ## Anhang · Grafikquellen
 
