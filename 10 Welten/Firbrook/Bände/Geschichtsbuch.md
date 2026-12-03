@@ -792,7 +792,7 @@ Alle Orte, die in der Geschichte einen Namen bekommen, mit ihrer Lage. Die Koord
 | Monument der Schlacht | 8, 10 | in der Mitte der Festwiese, 1353 von Fürst Merfyn errichtet | x 14.350 m · y 11.150 m |
 | Ollersgrund / Stille Halde | 12 | verschütteter Weiler am Osthang, Bergsturz von 1741 | x 19.800 m · y 11.800 m |
 
-## Einwohnerentwicklung *(Entwurf)*
+## Einwohnerentwicklung
 
 Eine Leiste mit der Zahl der Einwohner über die Epochen; sie steht nur hier und nicht in den Kapiteln der Geschichte. Bis ins 19. Jahrhundert geschätzt, gerundet.
 
