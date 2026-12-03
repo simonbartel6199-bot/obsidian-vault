@@ -11,7 +11,6 @@ Die drei Profiligen, in denen die Vereine aus Firbrook spielen: Fußball, Handba
 - Playoffs der besten 8, danach Finale (Ausnahme: Handball, Kapitel 2)
 - Nachwuchs: jede Liga hat eigene Regeln; Fußball über ein Draft-System, in dem die schwächsten Teams zuerst wählen, Handball ohne Draft über Ausbildungsentschädigung und Eigengewächs-Quote (Kapitel 2)
 - Das Land hat keinen Namen; Liganamen haben daher keinen Landesbezug
-- Vereine tragen keine echten Nationalitäten, damit die Welt nicht verortet wird (Simon, 03.12.2026)
 - **Lizenzen:** Ein Platz in der Liga hängt an einer Lizenz. Gibt ein Verein seine Lizenz ab oder verliert sie, rückt ein anderer Verein nach. *(Entwurf)*
 - **Unterbau:** Unter den Profiligen gibt es Amateur- und Breitensport in den Vereinen; ohne Breitensport kein Spitzensport. *(Entwurf, Aufbau offen)*
 
@@ -23,7 +22,7 @@ Die drei Profiligen, in denen die Vereine aus Firbrook spielen: Fußball, Handba
 - **Derby-Rivale von Firbrook:** Kilbrannan Rovers (Nachbar in den Bergen, Rot gegen Grün), „Derby der Pässe“
 - **Firbrook in der NFL:** in den 2000ern nachgerückt, als ein anderer Verein seine Lizenz abgab *(Entwurf; welcher Verein, offen)*
 - **Rückennummern** *(Entwurf, nach UEFA-Ausrüstungsreglement Art. 10)*: Nummern von 1 bis 99, jede nur einmal pro Verein und Saison; die Nummer bleibt die ganze Saison gleich; die 1 trägt nur ein Torhüter. Vereine dürfen Nummern sperren, etwa für ihre Fans oder für verdiente Spieler.
-- **Namensmischung:** gemischte Vereinsnamen, passend zum gemischten Namensbild der Welt; echte Nationalitäten werden den Vereinen nicht zugeschrieben (Simon, 03.12.2026)
+- **Namensmischung:** gemischte Vereinsnamen, passend zum gemischten Namensbild der Welt
 
 ### Draft
 

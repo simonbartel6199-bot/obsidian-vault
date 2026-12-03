@@ -21,7 +21,7 @@
 | Feld | Angabe |
 |---|---|
 | **Name** | Firbrook HK (Håndboldklub) |
-| **Herkunft** | nordisch, aus der Fischerwiek |
+| **Herkunft** | aus der Fischerwiek |
 | **Rechtsform** | eigenständiger Verein |
 | **Farben** | Blau #0038a8, Rot #ce1126, Weiß #ffffff, Orange #ff4c00, Anthrazit #2e2e2e |
 | **Spielstätte** | Arena (ST-35), gemeinsam mit dem Eishockeyverein |

@@ -20,7 +20,7 @@
 | Feld | Angabe |
 |---|---|
 | **Name** | Candlewick HC (Hockey Club); die Mannschaft heißt **Candlewick Ospreys** |
-| **Herkunft** | nordamerikanisch, von den Rückkehrern in Candlewick; seit 1912 in der Stadt |
+| **Herkunft** | von den Rückkehrern aus Übersee in Candlewick; seit 1912 in der Stadt |
 | **Namensgeber** | der Fischadler (*Osprey*), der am See ins Wasser stößt; der Verein begann auf dem Eis des Miner's Lake |
 | **Farben** | Violett #241773, Altgold #9e7c0c, Blau #003594, Schwarz #000000, Gelb #ffd100 |
 | **Spielstätte** | Arena (ST-35), gemeinsam mit dem Firbrook HK |
@@ -208,7 +208,7 @@ Der Sitz des Investors im Aufsichtsrat wird mit dem Familienunternehmen besetzt 
 
 ## Kapitel 8 · Kader
 
-**Rahmen:** 25 Spieler – 3 Torhüter, 8 Verteidiger, 14 Stürmer in vier Reihen. Herkunft: Kanada 8, USA 4, Skandinavien 4, Deutschland 2, aus dem Tal 7.
+**Rahmen:** 25 Spieler – 3 Torhüter, 8 Verteidiger, 14 Stürmer in vier Reihen.
 
 **Kapitän**
 
