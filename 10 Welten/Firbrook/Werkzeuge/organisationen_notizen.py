@@ -18,7 +18,7 @@ BAND = os.path.join(WELT, 'Bände')
 STICH = os.path.join(WELT, 'Stichworte')
 sys.path.insert(0, HIER)
 from orgregeln import orgs_von
-VEREINE = {'Firbrook Athletic 1900', 'Firbrook HK', 'Candlewick HC'}  # Ordner „Vereine und Ligen“
+VEREINE = {'Firbrook Athletic 1900', 'Firbrook HK', 'Candlewick HC', 'Kilbrannan Rovers', 'IK Skarvik'}  # Ordner „Vereine und Ligen“
 
 # typ, aliases, Bände (erster = Hauptband), Kurz, Stichworte (wörtlich im Hauptband), Verbunden mit
 ORGS = [
@@ -98,6 +98,22 @@ ORGS = [
    'Arena (ST-35), gemeinsam mit dem Firbrook HK', 'rund 4.000',
    'Präsident Malcolm Tremblay; Vorstand der AG Kristian Holmqvist (Sport) und Nadine Boucher (Finanzen) (Kapitel 6)'],
   verbunden=['Candlewick', 'Glenhaven', 'Malcolm Tremblay', 'Kelsey Marchand', 'Jordan Leclair', 'Mettenschicht', 'Firbrook HK', 'Lorne Chisholm', 'Réjean Thibodeau', 'Bjarne Ekholm']),
+ dict(name='Kilbrannan Rovers', typ='organisation', art='Verein',
+  aliases=[],
+  baende=['Ligenband', 'Vereinsbuch_Fussball'],
+  zeit='gegründet 1904',
+  kurz='Fußballverein aus Kilbrannan in der NFL; Gründungsmitglied der Liga und Derby-Rivale von Firbrook Athletic.',
+  stichworte=['Kilbrannan, Nachbarstadt in den Bergen', 'Grün #1b5e20, Weiß #ffffff', 'Gründungsmitglied der NFL 1976/77, Highland Conference',
+   '„Derby der Pässe“ gegen Firbrook Athletic, erstes Spiel 1904', 'Frauen in der WFC'],
+  verbunden=['Firbrook Athletic 1900']),
+ dict(name='IK Skarvik', typ='organisation', art='Verein',
+  aliases=[],
+  baende=['Ligenband', 'Vereinsbuch_Handball'],
+  zeit='',
+  kurz='Handballverein aus Skarvik in der NHL; bei den Frauen der große Rivale des Firbrook HK.',
+  stichworte=['Skarvik, Stadt des Fußballvereins IF Skarvik', 'Smaragdgrün #0a6b3c, Gold #f2c200', 'Conference Nord der NHL',
+   '„Nordduell“ gegen den Firbrook HK', 'Frauen: 9 Meistertitel, Rekordsieger im Pokal (8)'],
+  verbunden=['Firbrook HK']),
  # --- ab hier: Organisationen ohne eigenen Band; Stichworte als (Band, Text), Fundstellen per Suche ---
  dict(name='Polizeiinspektion', art='Polizei', ordner='Organisationen', nummer='ST-37',
   aliases=['Polizei', 'Stadtwache'], baende=['Viertelband_Nord', 'Gebaeudefuehrer', 'Stadtbuch'],

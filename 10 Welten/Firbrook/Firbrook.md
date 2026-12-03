@@ -43,7 +43,7 @@ tags: [welt, firbrook]
 
 ## Organisationen und Vereine
 - **Organisationen:** [[Abtei St. Johannes]] · [[Agatha-MacCorquodale-Schulen]] · [[Bergwacht]] · [[Bistum Allt a' Ghiuthais]] · [[Firbrooker Verkehrsbetriebe]] · [[Freiwillige Feuerwehr Candlewick]] · [[Freiwillige Feuerwehr Glenhaven]] · [[Freiwillige Feuerwehr Neelville]] · [[Freiwillige Feuerwehr der Stadt]] · [[Isla-Hochschule]] · [[Orden des heiligen Johannes]] · [[Polizeiinspektion]] · [[Rettungsdienst der Stadt]] · [[Stadtverwaltung Firbrook]] · [[Stadtwerke]]
-- **Vereine und Ligen:** [[Candlewick HC]] · [[Firbrook Athletic 1900]] · [[Firbrook HK]]
+- **Vereine und Ligen:** [[Candlewick HC]] · [[Firbrook Athletic 1900]] · [[Firbrook HK]] · [[IK Skarvik]] · [[Kilbrannan Rovers]]
 
 ## Stichwortnotizen
 | Ordner | Notizen | Übersicht |
@@ -56,7 +56,7 @@ tags: [welt, firbrook]
 | `Stichworte/Personen` | 983 | [[Personen.base]] |
 | `Stichworte/Stadtteile und Orte` | 23 |  |
 | `Stichworte/Straßen und Plätze` | 135 | [[Straßen und Plätze.base]] |
-| `Stichworte/Vereine und Ligen` | 3 |  |
+| `Stichworte/Vereine und Ligen` | 5 |  |
 
 ## Bände
 - **Rahmen und Stadt:** [[Rahmenfestlegung]] · [[Stadtbuch]] · [[Stadtband]] · [[Gesellschaftsstruktur]] · [[Vorbildband]]
