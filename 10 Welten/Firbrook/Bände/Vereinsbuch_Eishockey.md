@@ -120,9 +120,18 @@ Grafik: `Trikot_Ausweich_Candlewick_Ospreys.svg`, Quelltext im Anhang „Grafikq
 - **Streifen:** an den Ellbogen und am Saum Altgold, Violett, Altgold; an den Bündchen ein violettes Band.
 - **Rückseite:** Name und Nummer in Altgold mit violetter Kontur, die Nummer auch auf beiden Ärmeln.
 
+#### Retro
+
+Grafik: `Trikot_Retro_Candlewick_Ospreys.svg`, Quelltext im Anhang „Grafikquellen“
+
+- **Trikot:** Hauptfarben Blau #003594 und Gelb #ffd100: blauer Körper, gelbe Passe über Schultern und Oberarme mit gebogener violetter Kante; gelber Schnürkragen mit violetter Schnürung; feine Kante in Altgold. Kein Print.
+- **Wappen:** das runde Vereinswappen des Candlewick HC groß und mittig auf der Brust.
+- **Streifen:** an den Ellbogen und am Saum Violett, Gelb, Violett; an den Bündchen ein gelbes Band.
+- **Rückseite:** Name unter der Passe und Nummer in Gelb mit violetter Kontur, in **Graduate**; die Nummer auch auf beiden Ärmeln.
+
 ## Anhang · Grafikquellen
 
-Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angegebenen Namen gespeichert, ergibt er die Grafik 1:1. Schriften: DejaVu Sans und Teko (Google Fonts, im Quelltext eingebunden).
+Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angegebenen Namen gespeichert, ergibt er die Grafik 1:1. Schriften: DejaVu Sans, Teko und Graduate (Google Fonts, im Quelltext eingebunden).
 
 ### Mannschaftswappen · `Wappen_Candlewick_Ospreys.svg`
 
@@ -373,6 +382,66 @@ Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angege
 <text class="tk" fill="#9e7c0c" font-size="84" stroke="#241773" stroke-width="2.5" paint-order="stroke" x="90" y="122" text-anchor="middle">89</text>
 <text class="tk" fill="#9e7c0c" font-size="20" stroke="#241773" stroke-width="1" paint-order="stroke" x="24" y="82" text-anchor="middle">89</text>
 <text class="tk" fill="#9e7c0c" font-size="20" stroke="#241773" stroke-width="1" paint-order="stroke" x="156" y="82" text-anchor="middle">89</text>
+</g>
+<text font-family="DejaVu Sans" font-size="12" fill="#2e2e2e" x="98" y="232" text-anchor="middle">Vorderseite</text>
+<text font-family="DejaVu Sans" font-size="12" fill="#2e2e2e" x="286" y="232" text-anchor="middle">Rückseite</text>
+</svg>
+```
+
+### Retrotrikot · `Trikot_Retro_Candlewick_Ospreys.svg`
+
+```svg
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="250" viewBox="0 0 380 250">
+<style>@import url('https://fonts.googleapis.com/css2?family=Graduate&amp;display=swap');.gr{font-family:'Graduate',serif}</style>
+<defs>
+<path id="jf" d="M52,14 L74,6 Q90,18 106,6 L128,14 L170,58 L176,124 L148,128 L142,84 L142,200 L38,200 L38,84 L32,128 L4,124 L10,58 Z"/>
+<clipPath id="cj"><use href="#jf"/></clipPath>
+<symbol id="club" viewBox="95 0 190 190">
+<defs><path id="r_ring" d="M190,95 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0"/><clipPath id="r_in"><circle cx="190" cy="95" r="54"/></clipPath></defs>
+<circle cx="190" cy="95" r="80" fill="#241773" stroke="#9e7c0c" stroke-width="4"/>
+<circle cx="190" cy="95" r="56" fill="#003594" stroke="#9e7c0c" stroke-width="3"/>
+<text font-family="DejaVu Sans" font-size="14" letter-spacing="2" fill="#ffd100"><textPath href="#r_ring" startOffset="25%" text-anchor="middle">CANDLEWICK HC</textPath></text>
+<text font-family="DejaVu Sans" font-size="14" fill="#9e7c0c" x="190" y="168" text-anchor="middle">1913</text>
+<circle cx="130" cy="95" r="3" fill="#9e7c0c"/><circle cx="250" cy="95" r="3" fill="#9e7c0c"/>
+<g clip-path="url(#r_in)">
+<path d="M133,108 L160,76 L175,92 L195,64 L217,90 L231,78 L249,108 Z" fill="#000000"/>
+<path d="M190,64 L186,72 L194,72 Z M158,78 L155,83 L162,83 Z" fill="#ffffff"/>
+<rect x="133" y="108" width="116" height="44" fill="#241773"/>
+<path d="M141,118 C161,112 175,124 195,118 C215,112 229,124 245,118" stroke="#003594" stroke-width="2" fill="none"/>
+<path d="M153,146 L223,98 M227,146 L157,98" stroke="#9e7c0c" stroke-width="5" stroke-linecap="round"/>
+<path d="M223,98 l8,-2 M157,98 l-8,-2" stroke="#9e7c0c" stroke-width="5" stroke-linecap="round"/>
+<path d="M177,92 C177,76 203,76 203,92 C203,104 195,112 190,120 C185,112 177,104 177,92 Z" fill="#9e7c0c" stroke="#000000" stroke-width="1.5"/>
+<path d="M179,90 L201,90" stroke="#000000" stroke-width="3"/>
+<circle cx="184" cy="91" r="2.2" fill="#ffd100"/><circle cx="196" cy="91" r="2.2" fill="#ffd100"/>
+<path d="M187,108 L193,108 L190,118 Z" fill="#000000"/>
+</g>
+</symbol>
+<g id="trim">
+<path d="M0,0 L180,0 L180,40 Q90,58 0,40 Z" fill="#ffd100"/>
+<path d="M0,40 Q90,58 180,40" stroke="#241773" stroke-width="3" fill="none"/>
+<rect x="0" y="88" width="38" height="6" fill="#241773"/><rect x="0" y="94" width="38" height="12" fill="#ffd100"/><rect x="0" y="106" width="38" height="6" fill="#241773"/>
+<rect x="142" y="88" width="38" height="6" fill="#241773"/><rect x="142" y="94" width="38" height="12" fill="#ffd100"/><rect x="142" y="106" width="38" height="6" fill="#241773"/>
+<rect x="0" y="118" width="38" height="12" fill="#ffd100"/><rect x="142" y="118" width="38" height="12" fill="#ffd100"/>
+<rect x="38" y="160" width="104" height="7" fill="#241773"/><rect x="38" y="167" width="104" height="16" fill="#ffd100"/><rect x="38" y="183" width="104" height="7" fill="#241773"/>
+</g>
+</defs>
+<g transform="translate(8,14)">
+<use href="#jf" fill="#003594"/>
+<g clip-path="url(#cj)"><use href="#trim"/></g>
+<use href="#jf" fill="none" stroke="#9e7c0c" stroke-width="1"/>
+<path d="M74,6 Q90,18 106,6 L98,30 L82,30 Z" fill="#ffd100" stroke="#241773" stroke-width="1.5"/>
+<path d="M84,14 L96,18 M84,20 L96,24 M84,26 L96,22" stroke="#241773" stroke-width="1.5"/>
+<use href="#club" x="46" y="60" width="88" height="88"/>
+</g>
+<g transform="translate(196,14)">
+<use href="#jf" fill="#003594"/>
+<g clip-path="url(#cj)"><use href="#trim"/></g>
+<use href="#jf" fill="none" stroke="#9e7c0c" stroke-width="1"/>
+<path d="M74,6 Q90,12 106,6" stroke="#241773" stroke-width="5" fill="none"/>
+<text class="gr" fill="#ffd100" font-size="15" letter-spacing="1" stroke="#241773" stroke-width="0.6" paint-order="stroke" x="90" y="66" text-anchor="middle">MACEACHERN</text>
+<text class="gr" fill="#ffd100" font-size="64" stroke="#241773" stroke-width="2.5" paint-order="stroke" x="90" y="128" text-anchor="middle">89</text>
+<text class="gr" fill="#ffd100" font-size="16" stroke="#241773" stroke-width="0.6" paint-order="stroke" x="22" y="80" text-anchor="middle">89</text>
+<text class="gr" fill="#ffd100" font-size="16" stroke="#241773" stroke-width="0.6" paint-order="stroke" x="158" y="80" text-anchor="middle">89</text>
 </g>
 <text font-family="DejaVu Sans" font-size="12" fill="#2e2e2e" x="98" y="232" text-anchor="middle">Vorderseite</text>
 <text font-family="DejaVu Sans" font-size="12" fill="#2e2e2e" x="286" y="232" text-anchor="middle">Rückseite</text>
