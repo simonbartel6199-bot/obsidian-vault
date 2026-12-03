@@ -59,3 +59,4 @@ Karsee, ca. 7,3 ha · Osten, mit Candlewick am Nordufer
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Kapitel 1 · Steckbrief]]
   - [[Vereinsbuch_Eishockey#Kapitel 2 · Geschichte]]
+  - [[Vereinsbuch_Eishockey#Vereinswappen · Candlewick HC]]

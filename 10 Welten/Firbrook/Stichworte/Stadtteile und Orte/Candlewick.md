@@ -54,3 +54,6 @@ Candlewick wurde von den Enkeln der Ausgewanderten von 1817 gegründet, hoch obe
   - [[Ortsband_Glenhaven#Zu Candlewick: Verwandtschaft]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Zu Candlewick: klein und geliebt]]
+- [[Vereinsbuch_Eishockey]]
+  - [[Vereinsbuch_Eishockey#Mannschaftswappen · Candlewick Ospreys]]
+  - [[Vereinsbuch_Eishockey#Vereinswappen · Candlewick HC]]
