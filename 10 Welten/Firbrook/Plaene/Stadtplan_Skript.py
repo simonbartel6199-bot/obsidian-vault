@@ -1773,7 +1773,7 @@ for sg in _umriss(Z_NW_WOHN):
 for sg, a_ in GRUEN_NW:
     w(f'<path d="{poly_d(sg)}" fill="{P["gruen"]}" fill-opacity="0.55" stroke="{P["gruen"]}" stroke-width="2"/><!-- Grünplatz in Nordwest, ca. {a_:.0f} m² (Block) -->')
 w(f'<path d="{poly_d(KRANKENHAUS)}" fill="{P["gruen"]}" fill-opacity="0.45" stroke="{P["kontur"]}" stroke-width="2" stroke-dasharray="8 5"/><!-- Krankenhaus: Pavillons im Park, Grundstück ca. {area(KRANKENHAUS):.0f} m² (vorgehaltene Fläche) -->')
-w(f'<path d="{poly_d(RETTUNGSWACHE)}" fill="{P["papier"]}" fill-opacity="0.9" stroke="{P["kontur"]}" stroke-width="2" stroke-dasharray="8 5"/><!-- Rettungswache, ca. {area(RETTUNGSWACHE):.0f} m² -->')
+w(f'<path d="{poly_d(RETTUNGSWACHE)}" fill="{P["papier"]}" fill-opacity="0.9" stroke="{P["kontur"]}" stroke-width="2" stroke-dasharray="8 5"/><!-- Rettungswache (ST-55), ca. {area(RETTUNGSWACHE):.0f} m² -->')
 for b_sort in (5, 6, 8, 10, 12):
     for l_, b_, a_ in NET:
         if b_ == b_sort: strasse(l_, b_, P["papier"], kommentar=f"{a_} {b_} m (Nordwest)")
@@ -1821,6 +1821,7 @@ if _fv[1] < 0: _fv = -_fv                                          # von der Rin
 _fb = dict(p=MRING[_ki] + _fv * (6 + 4 + 30 / 2), u=_fu, v=_fv, L=42.0, T=30.0, block=None)
 _zeichne_einr(_fb, "Feuerwache Nordwest")
 EINRICHTUNGEN.append(("Nordwest", "Feuerwache Nordwest", _lokal(_fb, -21, 21, 0, 30)))
+w('<!-- Feuerwache Nordwest (ST-53): Kennnummer nach Gebäudeführer -->')
 FW_NW = _lokal(_fb, -21, 21, 0, 30); FW_NW_SPERR = _lokal(_fb, -33, 33, -10, 42)          # Sperrfläche mit Abstand zu den Nachbarhäusern
 for p_ in STEGE_NW:
     w(f'<circle cx="{p_[0]:.1f}" cy="{p_[1]:.1f}" r="5" fill="none" stroke="{P["kontur"]}" stroke-width="1.5"/><!-- Brücke am Kanal (Nordwest) -->')
@@ -1986,7 +1987,7 @@ w(f'<path d="{poly_d(_r)}" fill="{P["gruen"]}" fill-opacity="0.5" stroke="{P["ko
 _einrichtungen("Nord", _lbN, _blN, _zN + [FREIBAD.mean(0)], [("Kirche mit Kirchhof", "kirche_hof", None, " (Stil: Corfe Castle und Castleton)"), ("Kita", "kita", None, ""), ("Kita", "kita", None, "")])
 w(f'<path d="{poly_d(ARENAPARK)}" fill="{P["gruen"]}" fill-opacity="0.5" stroke="{P["gruen"]}" stroke-width="3"/><!-- Arenapark, ca. {area(ARENAPARK) - area(ARENA):.0f} m² Grün um die Arena -->')
 for nm, poly in (("Hallenbad", HALLENBAD), ("Parkplatz an der Arena", PARKPLATZ_ARENA), ("Polizeiinspektion", POLIZEI), ("Stadtverwaltung", STADTVERWALTUNG), ("Grundschule", GRUNDSCHULE_N)):
-    w(f'<path d="{poly_d(poly)}" fill="{P["papier"]}" fill-opacity="{0.0 if nm in ("Hallenbad", "Polizeiinspektion", "Stadtverwaltung") else 0.9}" stroke="{P["kontur"]}" stroke-width="2" stroke-dasharray="8 5"/><!-- {nm}, ca. {area(poly):.0f} m² (vorgehaltene Fläche) -->')
+    w(f'<path d="{poly_d(poly)}" fill="{P["papier"]}" fill-opacity="{0.0 if nm in ("Hallenbad", "Polizeiinspektion", "Stadtverwaltung") else 0.9}" stroke="{P["kontur"]}" stroke-width="2" stroke-dasharray="8 5"/><!-- {nm}{" (ST-62)" if nm == "Stadtverwaltung" else ""}, ca. {area(poly):.0f} m² (vorgehaltene Fläche) -->')
     c_ = poly.mean(0); txt(c_[0], c_[1] + 6, nm, 18, P["schrift"])
 N_STATS = dict(nord_km2=N_M.sum() * 1e-4, hauptstrasse_km2=Z_N_HAUPT.sum() * 1e-4, efh_km2=Z_N_WOHN.sum() * 1e-4,
                polizei_m2=area(POLIZEI), hallenbad_m2=area(HALLENBAD), parkplatz_m2=area(PARKPLATZ_ARENA), arenapark_ha=area(ARENAPARK) / 1e4, park_gruen_ha=(area(ARENAPARK) - area(ARENA)) / 1e4, parkplatz_in_stadt=float((_poly_m(PARKPLATZ_ARENA) & N_M).sum() * 100), park_in_stadt_ha=float((_poly_m(ARENAPARK) & _mcity).sum() * 1e-2), grundschule_m2=area(GRUNDSCHULE_N),
@@ -2138,7 +2139,7 @@ _rio = _dicht(MRING, 10.0); _rio = _rio[[_inm(O_M, p) for p in _rio]]
 _mvz_ziel = _rio[len(_rio) // 2] if len(_rio) else FEUERWACHE.mean(0)
 _einrichtungen("Ost", _lbO, _blO, _zO, [("Medizinisches Versorgungszentrum", "mvz", _mvz_ziel, ""), ("Pflegeheim", "pflegeheim", _mvz_ziel, ""), ("Grundschule", "grundschule", None, ""),
                                         ("Kirche mit Kirchhof", "kirche_hof", None, " (Stil: Monreal)"), ("Kita", "kita", None, ""), ("Kita", "kita", None, "")])
-w(f'<path d="{poly_d(FEUERWACHE)}" fill="{P["papier"]}" fill-opacity="0.9" stroke="{P["kontur"]}" stroke-width="2" stroke-dasharray="8 5"/><!-- Feuerwache, Grundstück ca. {area(FEUERWACHE):.0f} m² -->')
+w(f'<path d="{poly_d(FEUERWACHE)}" fill="{P["papier"]}" fill-opacity="0.9" stroke="{P["kontur"]}" stroke-width="2" stroke-dasharray="8 5"/><!-- Feuerwache (ST-42), Grundstück ca. {area(FEUERWACHE):.0f} m² -->')
 _FW_FLAECHE = ("vorplatz", "parkplatz_nord", "parkplatz_sued", "parkplatz_sued_ecke", "grillplatz", "zufahrt_nord", "zufahrt_sued", "uebungshof")
 for nm, poly in FW_TEILE.items():
     if nm in _FW_FLAECHE: w(f'<path d="{poly_d(poly)}" fill="{P["weg"]}" fill-opacity="0.5" stroke="{P["kontur"]}" stroke-width="0.6" stroke-dasharray="3 3"/><!-- Feuerwache: {nm}, ca. {area(poly):.0f} m² -->')
