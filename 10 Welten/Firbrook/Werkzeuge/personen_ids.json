@@ -6619,8 +6619,9 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "rolle": "Versorgungszentrum und Pflegeheim",
-   "status": "aktiv",
-   "seit": "2026-12-03"
+   "status": "verwaist",
+   "seit": "2026-12-03",
+   "verwaist_seit": "2026-12-03"
   },
   {
    "id": "FB-P-00663",
@@ -6939,8 +6940,9 @@
    "geburtsjahr": 1991,
    "zeit": null,
    "rolle": "Versorgungszentrum und Pflegeheim",
-   "status": "aktiv",
-   "seit": "2026-12-03"
+   "status": "verwaist",
+   "seit": "2026-12-03",
+   "verwaist_seit": "2026-12-03"
   },
   {
    "id": "FB-P-00695",
@@ -9289,8 +9291,9 @@
    "geburtsjahr": 1978,
    "zeit": null,
    "rolle": "Versorgungszentrum und Pflegeheim",
-   "status": "aktiv",
-   "seit": "2026-12-03"
+   "status": "verwaist",
+   "seit": "2026-12-03",
+   "verwaist_seit": "2026-12-03"
   },
   {
    "id": "FB-P-00930",
