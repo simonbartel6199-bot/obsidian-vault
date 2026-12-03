@@ -115,7 +115,8 @@
 | **1870er** | Nachfahren der Ausgewanderten kommen aus Übersee zurück und gründen Candlewick am Miner's Lake, gebaut wie die Städte, in denen sie aufwuchsen |
 | **1878** | Rückkehrer aus Übersee finden über dem Miner's Lake eine Silberader; Bergwerk von Candlewick |
 | **um 1885** | Die Stadt wächst nach Osten |
-| **Advent 1897** | Wassereinbruch im Bergwerk, elf Bergleute sterben; daraus die Mettenschicht |
+| **1889** | Die Rückkehrer in Candlewick spielen auf dem Miner's Lake das erste richtige Eishockeyspiel |
+| **Advent 1897** | Wassereinbruch im Bergwerk, elf Bergleute sterben, unter ihnen vier Eishockeyspieler; daraus die Mettenschicht |
 | **1899–1900** | Kraftwerk; elektrisches Licht in der Altstadt, erstmals am Weihnachtsmarkt |
 | **um 1900** | Neuer Bahnhof; Straßenbahn; Krankenhaus in Pavillons; Gründung des Fußballvereins |
 | **1901** | Lokschuppen mit Drehscheibe am Bahnhof |
@@ -124,6 +125,8 @@
 | **ab 1905** | Bergrennen auf den Passstraßen; Gründung des Automobilclubs |
 | **1908** | Der Aubry-Ring verbindet die Stadtteile vor der Mauer |
 | **1912** | Das Bergwerk schließt; Candlewick schrumpft |
+| **1913** | Frühere Bergleute aus Candlewick gründen in der Stadt den Eishockeyverein Candlewick HC |
+| **1926** | Der Glenhaven Hockey Club geht im Candlewick HC auf |
 | **1918–1920** | Eine Grippe geht um; über hundert Tote im Tal |
 | **1920** | Maud Rennie wird die erste Bürgermeisterin der Stadt |
 | **1920er** | Stadion in Hufeisenform für den Fußballverein |

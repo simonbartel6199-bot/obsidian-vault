@@ -323,7 +323,8 @@ Die Ospreys ziehen fast immer weit hinten, weil sie in der Hauptrunde oben stehe
 | 1912 | Schließung des Bergwerks, Umzug der Familien in die Stadt |
 | 1913 | Gründung des Candlewick HC in Firbrook; Spiele auf dem Kurparkteich in Klosterbrunn |
 | 1926 | Fusion mit dem Glenhaven Hockey Club |
-| 1920er–1970er | Natureis und Regionalliga, 9 Meistertitel |
+| 1920er–1960er | Natureis: gespielt wird unter freiem Himmel, solange das Eis trägt |
+| 1920er–1970er | Regionalliga, 9 Meistertitel |
 | 1951 | Lawinenwinter, Abbruch der Saison; Spieler graben mit der Bergwacht |
 | 1970er | Umzug in die Mehrzweckhalle, erste ganze Saison auf Kunsteis |
 | 1979 | Gründungsmitglied der Profiliga, erste Saison 1979/80 |

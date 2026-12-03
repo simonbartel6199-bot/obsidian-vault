@@ -67,6 +67,12 @@ Nach dem Jahr ohne Sommer verlassen viele Familien den Kessel, unter ihnen die F
 
 **Was das bedeutet:** Zwischen Glenhaven und Candlewick gibt es Verwandtschaft, die man an den Namen erkennt.
 
+### 1926 — Der Hockey Club geht in die Stadt
+
+Seit den 1890er-Jahren spielt Glenhaven jeden Winter auf dem Miner's Lake gegen Candlewick. Nach dem Wegzug der Candlewicker fehlen dem Glenhaven Hockey Club die Gegner; 1926 geht er im Candlewick HC auf.
+
+**Was das bedeutet:** Die beiden Dörfer, verwandt seit den Rückkehrern, spielen seitdem in einer Mannschaft (Vereinsbuch Eishockey).
+
 ### 1969 bis 1971 — Der Streit um die Rennstrecke
 
 Deirdre Ó Laoghaire stellt sich mit ihren Kühen auf die Zufahrt, die anderen Höfe folgen; zwei Jahre Blockade, im Herbst 1970 brennen die Baumaschinen. Der Vergleich von 1971 gibt dem Dorf Anteile an der Rennstrecke und Arbeit.

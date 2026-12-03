@@ -11,7 +11,7 @@ tags: [firbrook, stichwort, ereignis, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Wassereinbruch im Bergwerk, elf Bergleute sterben; daraus die Mettenschicht
+Wassereinbruch im Bergwerk, elf Bergleute sterben, unter ihnen vier Eishockeyspieler; daraus die Mettenschicht
 
 ## Stichworte
 - Am dritten Adventssonntag 1897 bricht im tiefsten Stollen Wasser aus einer Kluft.

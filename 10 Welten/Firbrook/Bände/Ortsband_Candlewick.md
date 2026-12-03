@@ -54,6 +54,12 @@ Cathal findet in einer Felsrinne über dem See eine Silberader, nicht reich, abe
 
 **Was das bedeutet:** Um 1880 stehen Förderturm, Maschinenhaus und Zechenhaus; das Dorf wächst auf gut hundert Bergleute mit Familien. Die Main Street mit Laden, Hotel (1880, Hattie Fenwick) und Holzkirche (1881, Pastor Horace Dunbar, die Glocke aus dem ersten Silber) entsteht in diesen Jahren (GF BS-01, BS-03, BS-04).
 
+### 1889 — Das erste Spiel
+
+Auf dem zugefrorenen Miner's Lake spielen die Rückkehrer zum ersten Mal richtig Eishockey, so wie sie es aus Übersee kennen, nach der Schicht im Licht der Grubenlampen. Bald stellt auch Glenhaven eine Mannschaft.
+
+**Was das bedeutet:** Candlewick gegen Glenhaven wird zum festen Spiel jedes Winters; daraus wächst später der Candlewick HC (Vereinsbuch Eishockey).
+
 ### 1893 — Das Haus aus Backstein
 
 In einer Siedlung aus Holz fürchtet man das Feuer. Kommandant Clyde McNab setzt an der Main Street ein Feuerwehrhaus aus gelbem Backstein durch (GF BS-05).
@@ -62,7 +68,7 @@ In einer Siedlung aus Holz fürchtet man das Feuer. Kommandant Clyde McNab setzt
 
 ### 1897 — Die Mettenschicht
 
-Am dritten Adventssonntag bricht im tiefsten Stollen Wasser aus einer Kluft. Obersteiger Murray MacCrimmon geht noch einmal hinunter, um die Letzten zu holen, und kommt nicht wieder. Elf Bergleute sterben, unter ihnen zwei Söhne des Cathal. Im Advent darauf halten die Bergleute im Stollen eine Andacht, stellen elf Grubenlampen auf und lesen die Namen.
+Am dritten Adventssonntag bricht im tiefsten Stollen Wasser aus einer Kluft. Obersteiger Murray MacCrimmon geht noch einmal hinunter, um die Letzten zu holen, und kommt nicht wieder. Elf Bergleute sterben, unter ihnen zwei Söhne des Cathal und vier Spieler der Eishockeymannschaft. Im Advent darauf halten die Bergleute im Stollen eine Andacht, stellen elf Grubenlampen auf und lesen die Namen.
 
 **Was das bedeutet:** Daraus werden die Mettenschicht und der Lichterzug zum Mundloch, bis heute die wichtigste Nacht des Jahres in Candlewick. Die elf Namen hängen neben dem Altar der Kirche.
 
@@ -70,7 +76,7 @@ Am dritten Adventssonntag bricht im tiefsten Stollen Wasser aus einer Kluft. Obe
 
 Die Ader wird dünner, je tiefer man gräbt; das Bergwerk schließt. Die meisten ziehen weg, ins Tal oder wieder in die Ferne. Es bleiben ein paar Dutzend, die nirgends sonst hingehören.
 
-**Was das bedeutet:** Förderturm und Zechenhaus verfallen, in der Stadt vergisst man das Bergwerk. Nur in Candlewick geht man weiter jeden Advent mit Grubenlampen zum Mundloch.
+**Was das bedeutet:** Förderturm und Zechenhaus verfallen, in der Stadt vergisst man das Bergwerk. Nur in Candlewick geht man weiter jeden Advent mit Grubenlampen zum Mundloch. 1913 gründen frühere Bergleute in der Stadt den Candlewick HC und nennen ihn nach dem Dorf, das sie verlassen haben.
 
 ### Späte 1980er — Das Schaubergwerk
 

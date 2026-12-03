@@ -547,9 +547,9 @@ Die Menschen von Kirchacker stehen im **Buch der Menschen Firbrooks**, Abschnitt
 | Versorgungszentrum und Pflegeheim | Armin Gips (53), Unfallchirurg |
 | Versorgungszentrum und Pflegeheim | Pascale Robichaud (51), Leiterin des Pflegeheims |
 | Versorgungszentrum und Pflegeheim | Isabelle Bertrand (50), Apotheke im Versorgungszentrum |
-| Versorgungszentrum und Pflegeheim | Valérie Côté (48), Hausärztin |
-| Versorgungszentrum und Pflegeheim | Marcus Ehrhardt (44), Kinderarzt |
-| Versorgungszentrum und Pflegeheim | Meera Nair (35), Zahnärztin |
+| Versorgungszentrum und Pflegeheim | Dr. Valérie Côté (48), Hausärztin |
+| Versorgungszentrum und Pflegeheim | Dr. Marcus Ehrhardt (44), Kinderarzt |
+| Versorgungszentrum und Pflegeheim | Dr. Meera Nair (35), Zahnärztin |
 | Versorgungszentrum und Pflegeheim | Lukas Wiśniewski (31), Pflegefachmann im Pflegeheim |
 | Versorgungszentrum und Pflegeheim | Kayleigh O'Brien (29), Medizinische Fachangestellte |
 | Versorgungszentrum und Pflegeheim | Lina Thiel (20), Auszubildende in der Pflege |
