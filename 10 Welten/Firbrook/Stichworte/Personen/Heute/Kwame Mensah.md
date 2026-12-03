@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00601
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00601"]
 alter: 38
 viertel: ["[[Neustadt]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]

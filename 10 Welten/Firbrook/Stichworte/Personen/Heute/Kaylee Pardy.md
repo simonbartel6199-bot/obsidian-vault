@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00576
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00576"]
 alter: 23
 viertel: []
 organisation: ["[[Rettungsdienst der Stadt]]"]

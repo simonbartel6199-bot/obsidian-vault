@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00062
 welt: "[[Firbrook]]"
-aliases: ["Drogo le Noir"]
+aliases: ["Drogo le Noir", "FB-P-00062"]
 zeit: "1261–1261 (Jahreszahlen in den Fundstellen)"
 quelle: ["Geschichtsbuch", "Ortsnamenregister"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

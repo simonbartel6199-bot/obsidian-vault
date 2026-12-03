@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00580
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00580"]
 alter: 39
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]", "[[Rettungsdienst der Stadt]]"]

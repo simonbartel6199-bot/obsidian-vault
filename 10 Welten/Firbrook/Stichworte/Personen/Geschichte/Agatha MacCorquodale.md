@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00011
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00011"]
 zeit: "1912–1974 (Jahreszahlen in den Fundstellen)"
 quelle: ["Gebaeudefuehrer", "Viertelband_West"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

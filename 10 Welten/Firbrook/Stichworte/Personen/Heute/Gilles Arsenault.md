@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00457
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00457"]
 alter: 44
 viertel: ["[[Glenhaven]]"]
 organisation: []

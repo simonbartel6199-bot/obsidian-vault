@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00742
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00742"]
 alter: 37
 viertel: ["[[Fischerwiek]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]

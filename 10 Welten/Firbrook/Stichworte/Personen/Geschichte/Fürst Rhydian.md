@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00088
 welt: "[[Firbrook]]"
-aliases: ["Rhydian"]
+aliases: ["Rhydian", "FB-P-00088"]
 zeit:
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00286
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00286"]
 alter: 52
 viertel: ["[[Candlewick]]"]
 organisation: ["[[Freiwillige Feuerwehr Candlewick]]"]

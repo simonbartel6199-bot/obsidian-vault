@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00026
 welt: "[[Firbrook]]"
-aliases: ["Lorcan"]
+aliases: ["Lorcan", "FB-P-00026"]
 zeit: "1259–1626 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00182
 welt: "[[Firbrook]]"
-aliases: ["Tancrède le Roux"]
+aliases: ["Tancrède le Roux", "FB-P-00182"]
 zeit: "1060–1470 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

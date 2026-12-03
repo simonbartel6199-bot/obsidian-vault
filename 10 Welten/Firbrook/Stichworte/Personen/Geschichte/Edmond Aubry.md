@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00064
 welt: "[[Firbrook]]"
-aliases: ["Aubry"]
+aliases: ["Aubry", "FB-P-00064"]
 zeit: "1903–1908 (Jahreszahlen in den Fundstellen)"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

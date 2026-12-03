@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00032
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00032"]
 zeit:
 quelle: ["Geschichtsbuch", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00053
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00053"]
 zeit: "1872–1872 (Jahreszahlen in den Fundstellen)"
 quelle: ["Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

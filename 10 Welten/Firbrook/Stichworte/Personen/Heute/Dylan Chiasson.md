@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00360
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00360"]
 alter: 22
 viertel: []
 organisation: []

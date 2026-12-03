@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00929
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00929"]
 alter: 48
 viertel: ["[[Kirchacker]]"]
 organisation: []

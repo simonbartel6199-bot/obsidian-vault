@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00358
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00358"]
 alter: 46
 viertel: ["[[Glenhaven]]"]
 organisation: ["[[Freiwillige Feuerwehr Glenhaven]]"]

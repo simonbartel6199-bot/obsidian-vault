@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00257
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00257"]
 alter: 61
 viertel: ["[[Kirchacker]]"]
 organisation: ["[[Rettungsdienst der Stadt]]"]

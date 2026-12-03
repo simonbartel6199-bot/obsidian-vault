@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00511
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00511"]
 alter: 23
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Isla-Hochschule]]"]

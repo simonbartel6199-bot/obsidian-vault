@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00193
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00193"]
 zeit: "1470–1748 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00454
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00454"]
 alter: 47
 viertel: ["[[Fischerwiek]]"]
 organisation: []

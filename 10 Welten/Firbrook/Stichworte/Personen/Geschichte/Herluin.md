@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00111
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00111"]
 zeit: "1253–1253 (Jahreszahlen in den Fundstellen)"
 quelle: ["Geschichtsbuch", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

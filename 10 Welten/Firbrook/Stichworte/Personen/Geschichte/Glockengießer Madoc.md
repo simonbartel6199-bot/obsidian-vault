@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00098
 welt: "[[Firbrook]]"
-aliases: ["Madoc"]
+aliases: ["Madoc", "FB-P-00098"]
 zeit: "1094–1612 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Kathedrale", "Bauwerksbuch_Kloster", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

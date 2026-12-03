@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00880
 welt: "[[Firbrook]]"
-aliases: ["Pfarrerin Tabea Reinhardt"]
+aliases: ["Pfarrerin Tabea Reinhardt", "FB-P-00880"]
 alter: 37
 viertel: ["[[Kirchacker]]"]
 organisation: []

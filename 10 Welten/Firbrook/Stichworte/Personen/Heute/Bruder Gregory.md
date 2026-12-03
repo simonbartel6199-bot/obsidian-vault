@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00273
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00273"]
 alter: 62
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Abtei St. Johannes]]"]

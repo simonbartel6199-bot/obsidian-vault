@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00134
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00134"]
 zeit: "1969–1969 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Rennstrecke", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

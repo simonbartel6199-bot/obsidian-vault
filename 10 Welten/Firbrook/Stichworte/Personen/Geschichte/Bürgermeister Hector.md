@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00043
 welt: "[[Firbrook]]"
-aliases: ["Hector"]
+aliases: ["Hector", "FB-P-00043"]
 zeit: "1584–1622 (Jahreszahlen in den Fundstellen)"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

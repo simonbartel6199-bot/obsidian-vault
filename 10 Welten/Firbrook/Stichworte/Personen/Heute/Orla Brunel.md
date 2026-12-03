@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00757
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00757"]
 alter: 14
 viertel: ["[[Unterstadt]]"]
 organisation: ["[[Agatha-MacCorquodale-Schulen]]"]

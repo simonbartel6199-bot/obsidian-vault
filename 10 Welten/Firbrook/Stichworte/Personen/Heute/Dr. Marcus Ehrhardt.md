@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00351
 welt: "[[Firbrook]]"
-aliases: ["Marcus Ehrhardt"]
+aliases: ["Marcus Ehrhardt", "FB-P-00351"]
 alter: 44
 viertel: ["[[Kirchacker]]"]
 organisation: []

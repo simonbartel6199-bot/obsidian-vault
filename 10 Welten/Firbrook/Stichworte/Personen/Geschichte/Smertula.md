@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00178
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00178"]
 zeit: "1180–1180 (Jahreszahlen in den Fundstellen)"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

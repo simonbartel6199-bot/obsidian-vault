@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00031
 welt: "[[Firbrook]]"
-aliases: ["Cormac"]
+aliases: ["Cormac", "FB-P-00031"]
 zeit: "1336–1336 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

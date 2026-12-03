@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00037
 welt: "[[Firbrook]]"
-aliases: ["Colmán der Jüngere"]
+aliases: ["Colmán der Jüngere", "FB-P-00037"]
 zeit: "1597–1597 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00348
 welt: "[[Firbrook]]"
-aliases: ["Corinne Lafrance"]
+aliases: ["Corinne Lafrance", "FB-P-00348"]
 alter: 49
 viertel: []
 organisation: ["[[Rettungsdienst der Stadt]]"]

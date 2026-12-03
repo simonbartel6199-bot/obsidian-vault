@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00118
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00118"]
 zeit: "1220–1336 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Altstadt", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00089
 welt: "[[Firbrook]]"
-aliases: ["Viridomaros"]
+aliases: ["Viridomaros", "FB-P-00089"]
 zeit:
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00423
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00423"]
 alter: 16
 viertel: ["[[Neustadt]]"]
 organisation: []

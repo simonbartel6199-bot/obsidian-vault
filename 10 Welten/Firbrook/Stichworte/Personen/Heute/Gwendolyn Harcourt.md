@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00474
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00474"]
 alter: 52
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Rettungsdienst der Stadt]]"]

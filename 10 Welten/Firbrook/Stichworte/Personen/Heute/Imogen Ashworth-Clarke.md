@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00517
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00517"]
 alter: 37
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]

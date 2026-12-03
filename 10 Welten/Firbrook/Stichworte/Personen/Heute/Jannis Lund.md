@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00540
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00540"]
 alter: 26
 viertel: ["[[Unterstadt]]"]
 organisation: ["[[Isla-Hochschule]]"]

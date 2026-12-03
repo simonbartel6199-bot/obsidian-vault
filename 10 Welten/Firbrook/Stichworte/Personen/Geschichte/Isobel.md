@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00122
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00122"]
 zeit: "1463–1463 (Jahreszahlen in den Fundstellen)"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

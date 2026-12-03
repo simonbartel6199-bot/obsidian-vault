@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00069
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00069"]
 zeit: "1899–1900 (Jahreszahlen in den Fundstellen)"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Vereinsbuch_Fussball", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

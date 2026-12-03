@@ -8,6 +8,8 @@ OUT=sys.argv[1] if len(sys.argv)>1 else os.path.join(HIER,'..','Stichworte','Per
 BAND=sys.argv[2] if len(sys.argv)>2 else os.path.join(HIER,'..','Bände')
 sys.path.insert(0,HIER)
 from orgregeln import orgs_von
+from personen_ids import Register, WELTJAHR
+REG=Register()
 BANDORT={'Ortsband_Glenhaven':'Glenhaven','Ortsband_Neelville':'Neelville','Ortsband_Candlewick':'Candlewick','Viertelband_Altstadt':'Neustadt','Viertelband_Gartenfeld':'Gartenfeld','Viertelband_Nord':'Unterstadt','Viertelband_Nordwest':'Klosterbrunn','Viertelband_Ost':'Kirchacker','Viertelband_West':'Fischerwiek'}
 ORTBAND={'Buch_der_Menschen_Firbrook','Buch_der_Menschen_Doerfer'}
 def clean(h): 
@@ -98,6 +100,10 @@ for name,ps in by.items():
         body.append(f"- [[{p['band']}#{clean(p['abschnitt'])}]]" if p['abschnitt'] else f"- [[{p['band']}]]")
     fn=name.replace('/','-')+'.md'
     ziel=os.path.join(OUT,fn)
+    pid=REG.id_fuer(name,ziel,geburtsjahr=WELTJAHR-alters[0] if len(alters)==1 else None,rolle=rolle)
+    fm.insert(2,f'id: {pid}')
+    fm[fm.index(next(x for x in fm if x.startswith('aliases: ')))]=f'aliases: {json.dumps(alias+[pid],ensure_ascii=False)}'
     if os.path.exists(ziel) and 'handgepflegt' in open(ziel,encoding='utf-8').read(400): continue
     open(os.path.join(OUT,fn),'w',encoding='utf-8').write('\n'.join(fm+body)+'\n'); n+=1
+REG.speichern()
 print(n,'Notizen')

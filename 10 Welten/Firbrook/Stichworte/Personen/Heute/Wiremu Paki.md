@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00940
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00940"]
 alter: 46
 viertel: []
 organisation: ["[[Rettungsdienst der Stadt]]"]

@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00354
 welt: "[[Firbrook]]"
-aliases: ["Valérie Côté"]
+aliases: ["Valérie Côté", "FB-P-00354"]
 alter: 48
 viertel: ["[[Kirchacker]]"]
 organisation: []

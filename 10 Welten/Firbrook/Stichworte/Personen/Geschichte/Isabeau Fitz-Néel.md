@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00120
 welt: "[[Firbrook]]"
-aliases: ["Isabeau"]
+aliases: ["Isabeau", "FB-P-00120"]
 zeit:
 quelle: ["Bauwerksbuch_Rennstrecke", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

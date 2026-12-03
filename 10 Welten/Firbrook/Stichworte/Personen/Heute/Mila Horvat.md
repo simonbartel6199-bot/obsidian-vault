@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00707
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00707"]
 alter: 26
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]

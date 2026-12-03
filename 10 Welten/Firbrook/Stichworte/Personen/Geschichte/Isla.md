@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00121
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00121"]
 zeit: "1763–1923 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nord", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

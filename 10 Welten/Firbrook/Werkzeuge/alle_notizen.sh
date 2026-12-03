@@ -8,4 +8,5 @@ for s in personen.py personen_notizen.py geschichte_notizen.py bauwerke_notizen.
          ereignisse_notizen.py feste_notizen.py orte_notizen.py hub_notiz.py; do
   echo "== $s"; python3 "$s" | tail -2
 done
+echo "== personen_ids.py abschluss"; python3 personen_ids.py abschluss
 echo "== pruefen_personen.py"; python3 pruefen_personen.py | tail -8

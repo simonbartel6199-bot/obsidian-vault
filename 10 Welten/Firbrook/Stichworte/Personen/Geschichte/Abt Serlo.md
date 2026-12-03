@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00007
 welt: "[[Firbrook]]"
-aliases: ["Serlo"]
+aliases: ["Serlo", "FB-P-00007"]
 zeit: "1230–1530 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

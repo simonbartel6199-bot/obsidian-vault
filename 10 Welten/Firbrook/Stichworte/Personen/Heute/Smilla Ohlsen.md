@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00854
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00854"]
 alter: 17
 viertel: ["[[Fischerwiek]]"]
 organisation: ["[[Agatha-MacCorquodale-Schulen]]"]

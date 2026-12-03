@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00170
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00170"]
 zeit: "1952–1953 (Jahreszahlen in den Fundstellen)"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

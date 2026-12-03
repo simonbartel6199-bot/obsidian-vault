@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00194
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00194"]
 alter: 78
 viertel: ["[[Neustadt]]"]
 organisation: []

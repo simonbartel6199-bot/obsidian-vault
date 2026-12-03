@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00573
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00573"]
 alter: 39
 viertel: ["[[Neustadt]]"]
 organisation: []

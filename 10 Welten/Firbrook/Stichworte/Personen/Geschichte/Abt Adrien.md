@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00001
 welt: "[[Firbrook]]"
-aliases: ["Adrien"]
+aliases: ["Adrien", "FB-P-00001"]
 zeit: "1763–1763 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

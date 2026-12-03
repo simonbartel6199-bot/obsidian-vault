@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00349
 welt: "[[Firbrook]]"
-aliases: ["Ingrid Aasen"]
+aliases: ["Ingrid Aasen", "FB-P-00349"]
 alter: 44
 viertel: []
 organisation: []

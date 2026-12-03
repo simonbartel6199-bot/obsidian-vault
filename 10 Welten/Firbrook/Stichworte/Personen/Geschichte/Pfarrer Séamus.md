@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00163
 welt: "[[Firbrook]]"
-aliases: ["Séamus"]
+aliases: ["Séamus", "FB-P-00163"]
 zeit:
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

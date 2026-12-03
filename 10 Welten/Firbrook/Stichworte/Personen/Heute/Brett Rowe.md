@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00266
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00266"]
 alter: 43
 viertel: ["[[Glenhaven]]"]
 organisation: ["[[Stadtwerke]]"]

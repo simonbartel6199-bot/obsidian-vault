@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00906
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00906"]
 alter: 34
 viertel: ["[[Neustadt]]"]
 organisation: []

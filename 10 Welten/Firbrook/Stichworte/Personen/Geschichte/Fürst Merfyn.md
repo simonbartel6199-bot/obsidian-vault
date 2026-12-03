@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00083
 welt: "[[Firbrook]]"
-aliases: ["Merfyn"]
+aliases: ["Merfyn", "FB-P-00083"]
 zeit: "1353–1353 (Jahreszahlen in den Fundstellen)"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Ortsnamenregister", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

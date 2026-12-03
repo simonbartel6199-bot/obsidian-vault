@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00065
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00065"]
 zeit:
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

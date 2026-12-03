@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00025
 welt: "[[Firbrook]]"
-aliases: ["Glyn"]
+aliases: ["Glyn", "FB-P-00025"]
 zeit: "1420–1470 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

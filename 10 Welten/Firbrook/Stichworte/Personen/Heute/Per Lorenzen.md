@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00772
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00772"]
 alter: 66
 viertel: []
 organisation: ["[[Firbrook HK]]"]

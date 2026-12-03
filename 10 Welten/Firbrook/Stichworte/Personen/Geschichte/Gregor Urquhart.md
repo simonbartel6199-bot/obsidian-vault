@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00102
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00102"]
 zeit: "1848–1848 (Jahreszahlen in den Fundstellen)"
 quelle: ["Buch_der_Menschen_Firbrook", "Geschichtsbuch", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

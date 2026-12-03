@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00104
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00104"]
 zeit:
 quelle: ["Geschichtsbuch", "Ortsnamenregister"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

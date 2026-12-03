@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00184
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00184"]
 zeit: "1274–1274 (Jahreszahlen in den Fundstellen)"
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

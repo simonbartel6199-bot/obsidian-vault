@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00057
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00057"]
 zeit: "2008–2017 (Jahreszahlen in den Fundstellen)"
 quelle: ["Vereinsbuch_Fussball"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

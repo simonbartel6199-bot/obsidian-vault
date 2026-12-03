@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00822
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00822"]
 alter: 68
 viertel: ["[[Candlewick]]"]
 organisation: []

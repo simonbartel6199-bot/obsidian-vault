@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00352
 welt: "[[Firbrook]]"
-aliases: ["Meera Nair"]
+aliases: ["Meera Nair", "FB-P-00352"]
 alter: 35
 viertel: ["[[Kirchacker]]"]
 organisation: []

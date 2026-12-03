@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00485
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00485"]
 alter: 15
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Agatha-MacCorquodale-Schulen]]"]

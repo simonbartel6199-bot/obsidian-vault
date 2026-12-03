@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00059
 welt: "[[Firbrook]]"
-aliases: ["Maredudd"]
+aliases: ["Maredudd", "FB-P-00059"]
 zeit: "1259–1470 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00229
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00229"]
 alter: 44
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]

@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00332
 welt: "[[Firbrook]]"
-aliases: ["Bürgermeisterin Davina Ó Néill"]
+aliases: ["Bürgermeisterin Davina Ó Néill", "FB-P-00332"]
 alter: 44
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]

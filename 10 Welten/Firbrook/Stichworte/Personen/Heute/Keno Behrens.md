@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00582
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00582"]
 alter: 20
 viertel: []
 organisation: ["[[Firbrook HK]]"]

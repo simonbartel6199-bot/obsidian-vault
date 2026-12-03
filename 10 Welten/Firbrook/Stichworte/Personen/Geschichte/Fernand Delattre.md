@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00070
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00070"]
 zeit: "1891–1906 (Jahreszahlen in den Fundstellen)"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

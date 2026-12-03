@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00103
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00103"]
 zeit: "1316–1316 (Jahreszahlen in den Fundstellen)"
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

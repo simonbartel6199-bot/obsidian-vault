@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00124
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00124"]
 zeit:
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

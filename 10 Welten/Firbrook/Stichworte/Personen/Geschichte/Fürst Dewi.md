@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00077
 welt: "[[Firbrook]]"
-aliases: ["Dewi"]
+aliases: ["Dewi", "FB-P-00077"]
 zeit: "1632–1968 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

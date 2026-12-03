@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00004
 welt: "[[Firbrook]]"
-aliases: ["Declan"]
+aliases: ["Declan", "FB-P-00004"]
 zeit: "1817–1817 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

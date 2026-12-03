@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00636
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00636"]
 alter: 23
 viertel: []
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]

@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00353
 welt: "[[Firbrook]]"
-aliases: ["Tobias Ahmadi"]
+aliases: ["Tobias Ahmadi", "FB-P-00353"]
 alter: 44
 viertel: ["[[Unterstadt]]"]
 organisation: ["[[Rettungsdienst der Stadt]]"]

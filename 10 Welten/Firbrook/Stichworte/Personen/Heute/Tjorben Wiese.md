@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00910
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00910"]
 alter: 10
 viertel: ["[[Neelville]]"]
 organisation: []

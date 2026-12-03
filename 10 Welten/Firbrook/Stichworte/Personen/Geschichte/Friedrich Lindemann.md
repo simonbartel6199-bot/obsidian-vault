@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00076
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00076"]
 zeit: "1938–1996 (Jahreszahlen in den Fundstellen)"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Nahverkehr"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

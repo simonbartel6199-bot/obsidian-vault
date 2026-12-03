@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00292
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00292"]
 alter: 79
 viertel: ["[[Klosterbrunn]]"]
 organisation: []

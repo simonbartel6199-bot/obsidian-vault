@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00350
 welt: "[[Firbrook]]"
-aliases: ["Kelly Bancroft"]
+aliases: ["Kelly Bancroft", "FB-P-00350"]
 alter: 44
 viertel: ["[[Fischerwiek]]"]
 organisation: []

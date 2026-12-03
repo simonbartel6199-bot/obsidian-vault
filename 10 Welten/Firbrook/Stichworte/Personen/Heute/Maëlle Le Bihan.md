@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00692
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00692"]
 alter: 26
 viertel: ["[[Kirchacker]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]

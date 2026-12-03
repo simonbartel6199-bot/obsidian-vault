@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00581
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00581"]
 alter: 66
 viertel: []
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]

@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00171
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00171"]
 zeit: "1871–1938 (Jahreszahlen in den Fundstellen)"
 quelle: ["Geschichtsbuch", "Vereinsbuch_Fussball", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

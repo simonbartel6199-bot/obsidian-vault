@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00673
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00673"]
 alter: 38
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]

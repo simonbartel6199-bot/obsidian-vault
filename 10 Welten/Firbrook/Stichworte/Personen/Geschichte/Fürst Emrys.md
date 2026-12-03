@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00079
 welt: "[[Firbrook]]"
-aliases: ["Emrys"]
+aliases: ["Emrys", "FB-P-00079"]
 zeit:
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

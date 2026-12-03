@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00818
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00818"]
 alter: 41
 viertel: ["[[Unterstadt]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]

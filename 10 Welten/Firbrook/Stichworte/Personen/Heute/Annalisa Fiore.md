@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00225
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00225"]
 alter: 49
 viertel: []
 organisation: ["[[Firbrook Athletic 1900]]"]

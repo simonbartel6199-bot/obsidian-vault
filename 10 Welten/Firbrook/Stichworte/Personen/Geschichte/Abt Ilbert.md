@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00006
 welt: "[[Firbrook]]"
-aliases: ["Ilbert"]
+aliases: ["Ilbert", "FB-P-00006"]
 zeit: "1094–1130 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

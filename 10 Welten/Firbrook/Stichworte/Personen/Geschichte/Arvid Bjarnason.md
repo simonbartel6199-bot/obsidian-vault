@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00021
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00021"]
 zeit:
 quelle: ["Gebaeudefuehrer", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

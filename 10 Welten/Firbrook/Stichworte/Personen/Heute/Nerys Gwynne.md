@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00732
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00732"]
 alter: 48
 viertel: []
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]

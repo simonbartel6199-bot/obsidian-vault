@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00144
 welt: "[[Firbrook]]"
-aliases: ["Gwilyn"]
+aliases: ["Gwilyn", "FB-P-00144"]
 zeit: "1612–1748 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

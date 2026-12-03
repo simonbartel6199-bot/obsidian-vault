@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00101
 welt: "[[Firbrook]]"
-aliases: ["Bürgermeister Graham"]
+aliases: ["Bürgermeister Graham", "FB-P-00101"]
 zeit: "1724–1730 (Jahreszahlen in den Fundstellen)"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtverwaltung"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

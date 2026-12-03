@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00072
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00072"]
 zeit:
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Ortsnamenregister", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

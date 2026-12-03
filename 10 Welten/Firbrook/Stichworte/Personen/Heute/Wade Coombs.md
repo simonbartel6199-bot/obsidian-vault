@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00932
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00932"]
 alter: 52
 viertel: ["[[Glenhaven]]"]
 organisation: ["[[Freiwillige Feuerwehr Glenhaven]]"]

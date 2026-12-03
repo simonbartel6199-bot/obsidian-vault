@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00115
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00115"]
 zeit: "1903–1906 (Jahreszahlen in den Fundstellen)"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

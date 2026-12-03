@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00173
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00173"]
 zeit:
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

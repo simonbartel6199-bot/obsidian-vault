@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00047
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00047"]
 zeit:
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

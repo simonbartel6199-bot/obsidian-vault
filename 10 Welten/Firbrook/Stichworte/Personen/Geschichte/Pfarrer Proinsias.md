@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00162
 welt: "[[Firbrook]]"
-aliases: ["Proinsias"]
+aliases: ["Proinsias", "FB-P-00162"]
 zeit: "1452–1470 (Jahreszahlen in den Fundstellen)"
 quelle: ["Gebaeudefuehrer", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

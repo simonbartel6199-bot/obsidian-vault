@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00864
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00864"]
 alter: 37
 viertel: ["[[Neustadt]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]

@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00927
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00927"]
 alter: 59
 viertel: ["[[Unterstadt]]"]
 organisation: ["[[Polizeiinspektion]]"]

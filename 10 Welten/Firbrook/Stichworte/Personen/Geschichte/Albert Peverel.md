@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00016
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00016"]
 zeit:
 quelle: ["Geschichtsbuch", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

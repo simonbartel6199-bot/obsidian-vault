@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00049
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00049"]
 zeit: "1893–1893 (Jahreszahlen in den Fundstellen)"
 quelle: ["Gebaeudefuehrer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

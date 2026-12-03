@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00492
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00492"]
 alter: 43
 viertel: ["[[Fischerwiek]]"]
 organisation: ["[[Rettungsdienst der Stadt]]"]

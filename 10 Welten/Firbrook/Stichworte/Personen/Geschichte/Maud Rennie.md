@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00141
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00141"]
 zeit: "1918–1920 (Jahreszahlen in den Fundstellen)"
 quelle: ["Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Vereinsbuch_Fussball"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

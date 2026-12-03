@@ -2,6 +2,10 @@
 Sucht jeden Namen in allen Bänden, sammelt die Sätze, in denen er vorkommt, mit Abschnitt.
 Aufruf im Ordner Werkzeuge: python3 geschichte_notizen.py"""
 import os, re, json, collections
+import sys
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from personen_ids import Register
+REG=Register()
 HIER=os.path.dirname(os.path.abspath(__file__))
 BAND=os.path.join(HIER,'..','Bände'); ST=os.path.join(HIER,'..','Stichworte','Personen')
 MODERN={'Buch_der_Menschen_Firbrook','Buch_der_Menschen_Doerfer','Personenband_Feuerwehr','Namensregister_neutral'}
@@ -54,7 +58,8 @@ for name,alias,such in personen:
     kern=re.sub(TITEL,'',name)
     ordner='Heute' if name in HEUTE or any(re.search(re.escape(kern)+r' \(\d{1,3}\)',t) for _,_,t in treffer) else 'Geschichte'
     ziel=os.path.join(ST,ordner,name+'.md')
-    if os.path.exists(ziel) and 'handgepflegt' in open(ziel,encoding='utf-8').read(400): continue
+    if os.path.exists(ziel) and 'handgepflegt' in open(ziel,encoding='utf-8').read(400):
+        REG.id_fuer(name,ziel,zeit=f'{min(jahre)}–{max(jahre)} (Jahreszahlen in den Fundstellen)' if jahre else None); continue
     if ordner=='Heute' and os.path.exists(ziel): print('SCHON DA',name); continue
     st=[]; fund=[]
     for b,ab,t in treffer:
@@ -64,7 +69,8 @@ for name,alias,such in personen:
     gb=[t for b,_,t in treffer if b=='Geschichtsbuch']
     kurz=(gb or st)[0]
     zeit=f'{min(jahre)}–{max(jahre)}' if jahre else ''
-    fm=['---','typ: person','welt: "[[Firbrook]]"',f'aliases: {json.dumps([a for a in alias if a!=name],ensure_ascii=False)}',
+    pid=REG.id_fuer(name,ziel,zeit=f'{zeit} (Jahreszahlen in den Fundstellen)' if zeit else None,rolle=kurz)
+    fm=['---','typ: person',f'id: {pid}','welt: "[[Firbrook]]"',f'aliases: {json.dumps([a for a in alias if a!=name]+[pid],ensure_ascii=False)}',
         f'zeit: "{zeit} (Jahreszahlen in den Fundstellen)"' if zeit else 'zeit:',
         'quelle: '+json.dumps(list(dict.fromkeys(b for b,_,_ in treffer)),ensure_ascii=False),
         'tags: [firbrook, stichwort, person, geschichte, entwurf]','---']
@@ -78,4 +84,5 @@ for name,alias,such in personen:
     body+=['','## Verbunden mit','- '+' · '.join(f'[[{a}]]' for a in andere),'','## Fundstellen']+['- '+f for f in fund]
     os.makedirs(os.path.dirname(ziel),exist_ok=True)
     open(ziel,'w',encoding='utf-8').write('\n'.join(fm+body)+'\n'); n+=1
+REG.speichern()
 print(n,'Notizen')

@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00679
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00679"]
 alter: 84
 viertel: ["[[Neelville]]"]
 organisation: []

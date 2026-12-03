@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00148
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00148"]
 zeit: "1879–1879 (Jahreszahlen in den Fundstellen)"
 quelle: ["Buch_der_Menschen_Doerfer", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

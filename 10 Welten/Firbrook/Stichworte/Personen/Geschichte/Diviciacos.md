@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00058
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00058"]
 zeit: "1203–1203 (Jahreszahlen in den Fundstellen)"
 quelle: ["Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

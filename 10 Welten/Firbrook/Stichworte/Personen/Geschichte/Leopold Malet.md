@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00129
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00129"]
 zeit:
 quelle: ["Geschichtsbuch", "Vereinsbuch_Fussball", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

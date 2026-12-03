@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00532
 welt: "[[Firbrook]]"
-aliases: ["Beigeordneter Iwan Lowther"]
+aliases: ["Beigeordneter Iwan Lowther", "FB-P-00532"]
 alter: 49
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]

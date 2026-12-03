@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00831
 welt: "[[Firbrook]]"
-aliases: ["Beigeordnete Sandrine Morel"]
+aliases: ["Beigeordnete Sandrine Morel", "FB-P-00831"]
 alter: 48
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]

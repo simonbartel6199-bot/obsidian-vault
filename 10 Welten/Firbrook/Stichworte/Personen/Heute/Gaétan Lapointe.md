@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00445
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00445"]
 alter: 64
 viertel: []
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]

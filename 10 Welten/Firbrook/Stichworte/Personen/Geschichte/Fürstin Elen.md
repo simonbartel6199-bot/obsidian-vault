@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00090
 welt: "[[Firbrook]]"
-aliases: ["Elen"]
+aliases: ["Elen", "FB-P-00090"]
 zeit: "1632–1632 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

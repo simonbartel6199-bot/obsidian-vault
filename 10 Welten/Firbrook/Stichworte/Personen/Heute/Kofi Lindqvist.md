@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00596
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00596"]
 alter: 52
 viertel: ["[[Gartenfeld]]"]
 organisation: ["[[Stadtverwaltung Firbrook]]", "[[Freiwillige Feuerwehr der Stadt]]"]

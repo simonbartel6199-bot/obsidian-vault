@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00774
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00774"]
 alter: 33
 viertel: ["[[Gartenfeld]]"]
 organisation: []

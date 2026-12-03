@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00061
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00061"]
 zeit: "1944–2015 (Jahreszahlen in den Fundstellen)"
 quelle: ["Vereinsbuch_Fussball"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

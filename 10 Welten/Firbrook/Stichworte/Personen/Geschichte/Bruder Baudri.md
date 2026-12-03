@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00035
 welt: "[[Firbrook]]"
-aliases: ["Baudri"]
+aliases: ["Baudri", "FB-P-00035"]
 zeit: "1170–1170 (Jahreszahlen in den Fundstellen)"
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

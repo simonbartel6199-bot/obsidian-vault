@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00478
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00478"]
 alter: 60
 viertel: []
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]

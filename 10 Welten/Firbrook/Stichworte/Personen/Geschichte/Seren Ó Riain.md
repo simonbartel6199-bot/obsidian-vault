@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00176
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00176"]
 zeit: "1848–1848 (Jahreszahlen in den Fundstellen)"
 quelle: ["Geschichtsbuch", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

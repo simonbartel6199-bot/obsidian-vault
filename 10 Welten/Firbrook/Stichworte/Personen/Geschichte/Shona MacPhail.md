@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00177
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00177"]
 zeit: "1918–1920 (Jahreszahlen in den Fundstellen)"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

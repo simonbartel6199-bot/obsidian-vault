@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00241
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00241"]
 alter: 44
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]

@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00650
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00650"]
 alter: 46
 viertel: ["[[Gartenfeld]]"]
 organisation: ["[[Rettungsdienst der Stadt]]"]

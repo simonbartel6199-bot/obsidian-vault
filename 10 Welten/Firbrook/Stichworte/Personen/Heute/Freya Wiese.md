@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00436
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00436"]
 alter: 35
 viertel: ["[[Neelville]]"]
 organisation: ["[[Freiwillige Feuerwehr Neelville]]"]

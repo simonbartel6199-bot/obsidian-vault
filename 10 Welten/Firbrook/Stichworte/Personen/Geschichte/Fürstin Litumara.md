@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00091
 welt: "[[Firbrook]]"
-aliases: ["Litumara"]
+aliases: ["Litumara", "FB-P-00091"]
 zeit: "1049–1049 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Stadtbuch", "Viertelband_Altstadt", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

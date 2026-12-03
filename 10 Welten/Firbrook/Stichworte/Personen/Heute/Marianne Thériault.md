@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00670
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00670"]
 alter: 52
 viertel: []
 organisation: ["[[Rettungsdienst der Stadt]]"]

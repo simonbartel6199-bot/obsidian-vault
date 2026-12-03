@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00172
 welt: "[[Firbrook]]"
-aliases: ["Branwen"]
+aliases: ["Branwen", "FB-P-00172"]
 zeit:
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

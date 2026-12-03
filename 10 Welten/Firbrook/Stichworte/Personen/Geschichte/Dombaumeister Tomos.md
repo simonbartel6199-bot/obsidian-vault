@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00060
 welt: "[[Firbrook]]"
-aliases: ["Tomos"]
+aliases: ["Tomos", "FB-P-00060"]
 zeit: "1259–1486 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00028
 welt: "[[Firbrook]]"
-aliases: ["Gwrhyd"]
+aliases: ["Gwrhyd", "FB-P-00028"]
 zeit: "1428–1465 (Jahreszahlen in den Fundstellen)"
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

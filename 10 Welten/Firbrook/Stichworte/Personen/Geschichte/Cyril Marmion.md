@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00054
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00054"]
 zeit:
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

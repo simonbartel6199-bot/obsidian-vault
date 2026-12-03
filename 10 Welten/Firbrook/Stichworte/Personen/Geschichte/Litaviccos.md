@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00131
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00131"]
 zeit: "1049–1049 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

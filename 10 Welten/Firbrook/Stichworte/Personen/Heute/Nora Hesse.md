@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00747
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00747"]
 alter: 22
 viertel: ["[[Neustadt]]"]
 organisation: ["[[Isla-Hochschule]]"]

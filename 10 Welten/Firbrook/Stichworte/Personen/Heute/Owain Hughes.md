@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00763
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00763"]
 alter: 29
 viertel: ["[[Candlewick]]"]
 organisation: []

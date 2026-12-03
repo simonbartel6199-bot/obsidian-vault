@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00038
 welt: "[[Firbrook]]"
-aliases: ["Colmán"]
+aliases: ["Colmán", "FB-P-00038"]
 zeit: "1597–1597 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

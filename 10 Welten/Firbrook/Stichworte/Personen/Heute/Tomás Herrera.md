@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00914
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00914"]
 alter: 31
 viertel: ["[[Gartenfeld]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]

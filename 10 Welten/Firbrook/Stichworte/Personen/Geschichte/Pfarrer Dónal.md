@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00161
 welt: "[[Firbrook]]"
-aliases: ["Dónal"]
+aliases: ["Dónal", "FB-P-00161"]
 zeit:
 quelle: ["Gebaeudefuehrer", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00160
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00160"]
 zeit: "1834–1834 (Jahreszahlen in den Fundstellen)"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

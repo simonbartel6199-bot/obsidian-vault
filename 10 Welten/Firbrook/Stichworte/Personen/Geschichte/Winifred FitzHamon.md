@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00192
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00192"]
 zeit:
 quelle: ["Gebaeudefuehrer", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

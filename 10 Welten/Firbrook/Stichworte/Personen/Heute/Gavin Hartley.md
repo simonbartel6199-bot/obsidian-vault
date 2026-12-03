@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00443
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00443"]
 alter: 46
 viertel: ["[[Unterstadt]]"]
 organisation: []

@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00029
 welt: "[[Firbrook]]"
-aliases: ["Aled"]
+aliases: ["Aled", "FB-P-00029"]
 zeit: "1336–1748 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

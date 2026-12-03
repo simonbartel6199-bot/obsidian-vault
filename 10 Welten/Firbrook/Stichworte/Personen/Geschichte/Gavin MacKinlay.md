@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00094
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00094"]
 zeit: "1864–1864 (Jahreszahlen in den Fundstellen)"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Feuerwehr"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

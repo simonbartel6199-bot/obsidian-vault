@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00493
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00493"]
 alter: 16
 viertel: ["[[Neelville]]"]
 organisation: []

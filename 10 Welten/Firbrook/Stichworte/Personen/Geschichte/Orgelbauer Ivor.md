@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00158
 welt: "[[Firbrook]]"
-aliases: ["Ivor"]
+aliases: ["Ivor", "FB-P-00158"]
 zeit: "1742–1748 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

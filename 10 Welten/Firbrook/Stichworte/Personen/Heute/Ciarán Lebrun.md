@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00303
 welt: "[[Firbrook]]"
-aliases: ["Pfarrer Ciarán Lebrun"]
+aliases: ["Pfarrer Ciarán Lebrun", "FB-P-00303"]
 alter: 45
 viertel: ["[[Unterstadt]]"]
 organisation: []

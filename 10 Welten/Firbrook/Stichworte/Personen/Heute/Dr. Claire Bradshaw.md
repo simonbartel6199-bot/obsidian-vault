@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00347
 welt: "[[Firbrook]]"
-aliases: ["Claire Bradshaw"]
+aliases: ["Claire Bradshaw", "FB-P-00347"]
 alter: 52
 viertel: ["[[Neustadt]]"]
 organisation: []

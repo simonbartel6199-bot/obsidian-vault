@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00605
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00605"]
 alter: 17
 viertel: ["[[Candlewick]]"]
 organisation: ["[[Agatha-MacCorquodale-Schulen]]"]

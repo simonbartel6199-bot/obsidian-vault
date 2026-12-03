@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00155
 welt: "[[Firbrook]]"
-aliases: ["Ritter Néel"]
+aliases: ["Ritter Néel", "FB-P-00155"]
 zeit: "1150–1906 (Jahreszahlen in den Fundstellen)"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Ortsband_Neelville", "Ortsnamenregister"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

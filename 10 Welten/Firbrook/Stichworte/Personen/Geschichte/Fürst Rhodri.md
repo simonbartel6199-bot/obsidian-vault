@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00087
 welt: "[[Firbrook]]"
-aliases: ["Rhodri"]
+aliases: ["Rhodri", "FB-P-00087"]
 zeit:
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

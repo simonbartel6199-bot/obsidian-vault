@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00002
 welt: "[[Firbrook]]"
-aliases: ["Aodh"]
+aliases: ["Aodh", "FB-P-00002"]
 zeit: "1763–1923 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

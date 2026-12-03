@@ -1,7 +1,8 @@
 ---
 typ: person
+id: FB-P-00067
 welt: "[[Firbrook]]"
-aliases: []
+aliases: ["FB-P-00067"]
 zeit: "1049–1848 (Jahreszahlen in den Fundstellen)"
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Ortsband_Neelville", "Ortsnamenregister", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
