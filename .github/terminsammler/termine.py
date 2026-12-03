@@ -207,9 +207,9 @@ def kandidaten(t, band, kurz, streng=False, ladennamen=frozenset(), kategorien='
                     continue
                 if not (verb or anlass) and name not in fett:
                     continue
-            kat = kategorie(name, kategorien) if kategorien else 'alle'
+            kat = kategorie(name, kategorien)
             if not kat:
-                continue                   # nicht automatisch – Simon markiert selbst
+                continue                   # Art ausgeschlossen (Kommentar im Terminregister)
             if zeiten:
                 erkannt, rahmen = 'Zeitangabe', '; '.join(zeiten[:3])
             elif anlass:
@@ -220,7 +220,7 @@ def kandidaten(t, band, kurz, streng=False, ladennamen=frozenset(), kategorien='
                 name = name[:67] + '…'
             orte = [m.group(1) for m in LINK.finditer(roh)]
             out.append({'termin': name, 'rahmen': rahmen, 'stufe': erkannt,
-                        'erkannt': erkannt + ('' if kat == 'alle' else f' · {kat}'), 'ort': ', '.join(orte[:2]) or '*(offen)*',
+                        'erkannt': f'{erkannt} · {kat}', 'ort': ', '.join(orte[:2]) or '*(offen)*',
                         'ausrichter': '*(offen)*', 'fundstelle': f"{kurz}{(' ' + nr) if nr else ''}",
                         'abschnitt': titel, 'band': band, 'satz': (s_k[:180] + '…') if len(s_k) > 180 else s_k})
     # Gleicher Termin mehrfach im selben Band: zu einer Zeile zusammenfassen
@@ -249,7 +249,8 @@ def kandidaten(t, band, kurz, streng=False, ladennamen=frozenset(), kategorien='
 
 RANG = {'markiert': -1, 'Zeitangabe': 0, 'Anlass': 1, 'Veranstaltungswort': 2, 'Name': 3}
 
-# Was automatisch ins Register darf; alles andere nur mit Markierung %%termin%% im Band.
+# Arten für die Spalte „Erkannt an“. Standard: alles automatisch (STANDARD_KAT = None).
+# Ein Kommentar %%terminsammler: …%% im Terminregister kann auf einzelne Arten beschränken.
 KATEGORIEN = {
     'maerkte': ('Markt', re.compile(r'(?i)(?:markt|märkte|basar|flohmarkt|kirmes|kerwe|jahrmarkt|messe)\b')),
     'feste': ('Fest', re.compile(r'(?i)(?:fest|feste|feier|festival|ball|umzug|prozession|feuerwerk|sonnenfeuer|martinsfeuer|'
@@ -262,15 +263,15 @@ KATEGORIEN = {
     'versammlungen': ('Versammlung', re.compile(r'(?i)(?:versammlung|sitzung|treffen|stammtisch|sprechstunde)\b')),
     'uebungen': ('Übung', re.compile(r'(?i)(?:übung|übungen|übungsabend|dienstabend|training|probe|proben)\b')),
 }
-STANDARD_KAT = ('maerkte', 'feste', 'sport')
+STANDARD_KAT = None
 MARKE = re.compile(r'%%\s*termin\b\s*(?::\s*([^%|]*?)\s*(?:\|\s*([^%]*?)\s*)?)?%%', re.I)
 
 
 def kategorie(name, kategorien):
-    for k in kategorien:
+    for k in (kategorien or KATEGORIEN):
         if k in KATEGORIEN and KATEGORIEN[k][1].search(name):
             return KATEGORIEN[k][0]
-    return None
+    return None if kategorien else 'Sonstiges'
 
 
 def kategorien_aus(register):
@@ -388,7 +389,7 @@ def sammle_band(vault, welt, band, schreiben, ausgabe, streng=False, nur_markier
     register = lesen(rp) if os.path.exists(rp) else ''
     bd = os.path.join(wp, 'Bände')
     ln = laeden(lesen(os.path.join(bd, f)) for f in os.listdir(bd) if f.endswith('.md'))
-    kat = None if alle_kat else kategorien_aus(register)
+    kat = None if alle_kat else kategorien_aus(register)   # None = alle Arten
     kand = kandidaten(lesen(pfad), band, bandkurz(band, kuerzel(register)), streng, ln, kat, nur_markiert)
     frisch, schon = neue(kand, register)
     if nur_markiert and not kand:
@@ -443,7 +444,7 @@ def main():
     a = sub.add_parser('alle'); a.add_argument('vault'); a.add_argument('welt'); a.add_argument('--bericht'); a.add_argument('--json')
     for x in sub.choices.values():
         x.add_argument('--streng', action='store_true', help='nur Stellen mit Zeitangabe')
-        x.add_argument('--alle-kategorien', action='store_true', help='auch, was sonst nur mit Markierung kommt')
+        x.add_argument('--alle-kategorien', action='store_true', help='Beschränkung aus dem Terminregister ignorieren')
     args = ap.parse_args()
     ausgabe = []
     if args.cmd == 'sammeln':
