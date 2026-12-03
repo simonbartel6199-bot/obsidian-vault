@@ -28,6 +28,7 @@ Das Jahr ohne Sommer: Nach dem Ausbruch des Tambora im Jahr zuvor fällt im Juli
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#Das Jahr ohne Sommer (1816)]]
+  - [[Geschichtsbuch#Einwohnerentwicklung]]
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#Die Rückkehrer]]
 - [[Ortsband_Candlewick]]

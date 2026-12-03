@@ -608,7 +608,7 @@ Bei langen und großen Einsätzen kümmert sich der **Förderverein** um die Ang
 | **Motorspritze polieren** | formelbasiert | 1. Sonntag im Monat | vormittags | Wache Nordwest |
 | **Berufsfeuerwehrtag** der Jugendfeuerwehr | formelbasiert | 2. Samstag im Februar, Mai, September und November | Samstag 10:00 bis Sonntag 10:00 | Hauptwache |
 | **Feuerwehrfest** | formelbasiert | 2. Wochenende im Juli, Samstag und Sonntag | ab 11:00 | Marktplatz |
-| **Zeltlager** der Jugendfeuerwehr | lose angekündigt | eine Woche in den Sommerferien | — | mit den Nachbarorten *(Ort offen)* |
+| **Zeltlager** der Jugendfeuerwehr | lose angekündigt | eine Woche in den Sommerferien | — | reihum in Glenhaven, Neelville und Candlewick, gemeinsam mit den Dorfwehren |
 | **Jahreshauptübung** | formelbasiert | 3. Samstag im September | 14:00 | wechselndes Objekt |
 | **Tag der offenen Tür** | formelbasiert | 1. Sonntag im Oktober | 10:00–17:00 | Hauptwache |
 | **Martinsfeuer und Martinsumzug** | fest | 11. November | ab 17:00 | jährlich wechselnd auf dem Stadtplatz und auf der Burg; abgesichert von der Wehr |

@@ -792,6 +792,30 @@ Alle Orte, die in der Geschichte einen Namen bekommen, mit ihrer Lage. Die Koord
 | Monument der Schlacht | 8, 10 | in der Mitte der Festwiese, 1353 von Fürst Merfyn errichtet | x 14.350 m · y 11.150 m |
 | Ollersgrund / Stille Halde | 12 | verschütteter Weiler am Osthang, Bergsturz von 1741 | x 19.800 m · y 11.800 m |
 
-## Einwohnerentwicklung *(offen)*
+## Einwohnerentwicklung *(Entwurf)*
 
-Eine Leiste mit der Zahl der Einwohner über die Epochen; sie steht nur hier und nicht in den Kapiteln der Geschichte.
+Eine Leiste mit der Zahl der Einwohner über die Epochen; sie steht nur hier und nicht in den Kapiteln der Geschichte. Bis ins 19. Jahrhundert geschätzt, gerundet.
+
+| Zeit | Hauptort, später Stadt | ganzes Tal | Anlass |
+|---|---|---|---|
+| um 550 v. Chr. | rund 20 | rund 20 | Ategnata und drei Familien am Moränenwall |
+| um 250 v. Chr. | rund 300 | rund 400 | Säumergenossenschaft, Dorf am Wall |
+| um 100 v. Chr. | rund 600 | rund 1.000 | erster Fürstensitz, Zoll |
+| um 280 | rund 900 | rund 1.300 | Hauptort zu eng, Gründung im Kessel |
+| um 540 | rund 700 | rund 1.000 | nach den dunklen Jahren |
+| um 840 | rund 1.400 | rund 2.200 | vor dem Raben |
+| um 860 | rund 1.100 | rund 1.700 | nach sechzehn Jahren Überfälle |
+| um 1050 | rund 1.600 | rund 2.600 | Eroberung durch die Normannen |
+| 1203 | rund 2.500 | rund 4.000 | Stadtrecht |
+| um 1345 | rund 4.200 | rund 6.000 | vor der Pest |
+| um 1350 | rund 2.800 | rund 4.200 | nach der Pest |
+| um 1500 | rund 4.500 | rund 6.500 | Blüte mit Steinöl und Zünften |
+| 1815 | rund 6.000 | rund 8.500 | vor dem Jahr ohne Sommer |
+| um 1820 | rund 5.000 | rund 7.000 | nach Hunger und Auswanderung |
+| 1874 | rund 6.500 | rund 8.800 | Kur und Ankunft der Bahn |
+| um 1900 | rund 11.000 | rund 13.500 | Wachstum nach Osten und Westen, Bergwerk Candlewick |
+| 1912 | rund 13.000 | rund 15.000 | Schließung des Bergwerks, Bergleute ziehen in die Stadt |
+| um 1950 | rund 20.000 | rund 21.500 | Kraftwerk, Krankenhaus, Schulen |
+| um 1975 | rund 28.000 | rund 29.300 | Hochschule, Gründung der Profiligen |
+| um 2000 | rund 34.500 | rund 35.700 | Rückkehrer und Fachkräfte |
+| 2026 | 38.200 | 39.360 | heute (Gesellschaftsstruktur Kapitel 1) |
