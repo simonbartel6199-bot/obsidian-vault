@@ -308,7 +308,7 @@ Jeder Giebel hat ein Ochsenauge oder eine kleine Figurennische, auf der Spitze e
 
 ### ST-07 · Kathedrale St. Nikolaus · **G**
 
-*Baujahre 1248–1486, Kuppel 1618–1626, barocke Ausstattung 1715–1748 · außen Hochgotik mit drei Westtürmen und einer Kuppel über der Vierung, in der Gotik und Barock verschmelzen, innen Barock; heller Kalkstein, Zier aus warmgelbem Sandstein, Sockel aus Granit, Dächer aus bunt glasierten Ziegeln, Kuppel aus Kupfer · Neustadt, gerade Ostseite des Hauptplatzes, Westbau zum Platz, Chor nach Osten · Adresse (offen)*
+*Baujahre 1248–1486, Kuppel 1618–1626, barocke Ausstattung 1715–1748 · außen Hochgotik mit drei Westtürmen und einer Kuppel über der Vierung, in der Gotik und Barock verschmelzen, innen Barock; heller Kalkstein, Zier aus warmgelbem Sandstein, Sockel aus Granit, Dächer aus bunt glasierten Ziegeln, Kuppel aus Kupfer · Neustadt, gerade Ostseite des Hauptplatzes, Westbau zum Platz, Chor nach Osten · Hauptplatz 11*
 
 **Adresse:** Hauptplatz 11
 
@@ -541,7 +541,7 @@ Jeder Giebel hat ein Ochsenauge oder eine kleine Figurennische, auf der Spitze e
 
 ### ST-08 · Rathaus · **A**
 
-*Baujahre 1584–1612 · eigener Mischstil, in dem Weserrenaissance und neoflämische Renaissance in Formen, Farben und Elementen ganz verschmelzen; roter Backstein, heller Kalkstein und warmgelber Sandstein · Neustadt, Nordbogen des Hauptplatzes, Schauseite nach Südosten zum Platz · Adresse (offen)*
+*Baujahre 1584–1612 · eigener Mischstil, in dem Weserrenaissance und neoflämische Renaissance in Formen, Farben und Elementen ganz verschmelzen; roter Backstein, heller Kalkstein und warmgelber Sandstein · Neustadt, Nordbogen des Hauptplatzes, Schauseite nach Südosten zum Platz · Hauptplatz 2*
 
 **Adresse:** Hauptplatz 2
 
@@ -686,7 +686,7 @@ Jeder Giebel hat ein Ochsenauge oder eine kleine Figurennische, auf der Spitze e
 
 ### ST-11 · Wasserturm · **B**
 
-*Baujahr 1868 · neugotischer Wasserturm aus Backstein mit Zinnenkranz · Neustadt, mitten in einem geschlossenen Block der Fachwerkgassen, abseits der Mauer · Adresse (offen)*
+*Baujahr 1868 · neugotischer Wasserturm aus Backstein mit Zinnenkranz · Neustadt, mitten in einem geschlossenen Block der Fachwerkgassen, abseits der Mauer · Metzgergasse 17*
 
 **Adresse:** Metzgergasse 17
 
@@ -775,7 +775,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 ### ST-14 · Bürgerbüro · **B**
 
-*Baujahre 1596–1601 · Weserrenaissance, Kalkstein mit Zier aus Sandstein · Neustadt, Nordbogen des Hauptplatzes zwischen Rathaus und Einmündung der Untertorstraße · Adresse (offen)*
+*Baujahre 1596–1601 · Weserrenaissance, Kalkstein mit Zier aus Sandstein · Neustadt, Nordbogen des Hauptplatzes zwischen Rathaus und Einmündung der Untertorstraße · Hauptplatz 1*
 
 **Adresse:** Hauptplatz 1
 
@@ -804,7 +804,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 ### ST-15 · Tourist-Information · **B**
 
-*Baujahre 1614–1618 · eigener Mischstil aus Weserrenaissance und neoflämischer Renaissance, Kalkstein, Backstein und Sandstein · Neustadt, am Westbogen des Hauptplatzes zur Südseite hin · Adresse (offen)*
+*Baujahre 1614–1618 · eigener Mischstil aus Weserrenaissance und neoflämischer Renaissance, Kalkstein, Backstein und Sandstein · Neustadt, am Westbogen des Hauptplatzes zur Südseite hin · Hauptplatz 7*
 
 **Adresse:** Hauptplatz 7
 
@@ -835,7 +835,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 ### ST-16 · Post · **B**
 
-*Baujahre um 1640 · schottische Altstadt-Bauweise mit Ecktürmchen und Staffelgiebel, grauer Kalkstein · Neustadt, an der Südseite der Salzstraße gleich am Hauptplatz, am Westkopf der Kanalbrücke · Adresse (offen)*
+*Baujahre um 1640 · schottische Altstadt-Bauweise mit Ecktürmchen und Staffelgiebel, grauer Kalkstein · Neustadt, an der Südseite der Salzstraße gleich am Hauptplatz, am Westkopf der Kanalbrücke · Salzstraße 7*
 
 **Adresse:** Salzstraße 7
 
@@ -865,7 +865,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 ### ST-17 · Bibliothek · **A**
 
-*Baujahre um 1200 · Romanik in spätromanischen Formen des Rheinlands; warmgelber Sandstein, Bänder aus rotem Sandstein, Säulchen und Füllungen aus dunklem Basalt · Neustadt, süd-südwestlich des Hauptplatzes an einem der kleinen Plätze im Gassenviertel, Giebel nach Südwesten zum Platz · Adresse (offen)*
+*Baujahre um 1200 · Romanik in spätromanischen Formen des Rheinlands; warmgelber Sandstein, Bänder aus rotem Sandstein, Säulchen und Füllungen aus dunklem Basalt · Neustadt, süd-südwestlich des Hauptplatzes an einem der kleinen Plätze im Gassenviertel, Giebel nach Südwesten zum Platz · Köhlergasse 10*
 
 **Adresse:** Köhlergasse 10
 
@@ -942,7 +942,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 ### ST-18 · Musikschule · **C**
 
-*Baujahre 1612 · Fachwerk über steinernem Erdgeschoss, wie die Fachwerkgassen · Neustadt, an einem der kleinen Plätze · Adresse (offen)*
+*Baujahre 1612 · Fachwerk über steinernem Erdgeschoss, wie die Fachwerkgassen · Neustadt, an einem der kleinen Plätze · Müllergasse 2*
 
 **Adresse:** Müllergasse 2
 
@@ -963,7 +963,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 ### ST-19 · Volkshochschule · **C**
 
-*Baujahre um 1460, Fachwerkgeschoss um 1590 · Steinhaus mit Fachwerkobergeschoss, wie die Fachwerkgassen · Neustadt, an einem der kleinen Plätze · Adresse (offen)*
+*Baujahre um 1460, Fachwerkgeschoss um 1590 · Steinhaus mit Fachwerkobergeschoss, wie die Fachwerkgassen · Neustadt, an einem der kleinen Plätze · Litumaraplatz 6*
 
 **Adresse:** Litumaraplatz 6
 
@@ -985,7 +985,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 ### ST-54 · Roter Turm · **A**
 
-*Baujahre um 1060, Ausschmückung bis um 1150 · romanischer Hausturm, der erste Sitz der normannischen Fürsten im Tal, frei stehend auf einem kleinen Platz · Neustadt, auf dem größten freien kleinen Platz (ca. 860 m²) an der Salzstraße nahe dem Westtor · Adresse (offen)*
+*Baujahre um 1060, Ausschmückung bis um 1150 · romanischer Hausturm, der erste Sitz der normannischen Fürsten im Tal, frei stehend auf einem kleinen Platz · Neustadt, auf dem größten freien kleinen Platz (ca. 860 m²) an der Salzstraße nahe dem Westtor · Pfeilmachergasse 9*
 
 **Adresse:** Pfeilmachergasse 9
 
@@ -1255,7 +1255,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 ### ST-23 · Bahnhof mit Bahnhofsplatz · **A**
 
-*Baujahre 1898–1901 · eigener Mischstil, in dem Neorenaissance und Neobarock mit Beaux-Arts in Formen, Farben und Elementen ganz verschmelzen; heller Kalkstein über Granit, Bänder und Brüstungen aus rosa Marmor, Kuppel aus Kupfer, Gleishalle aus Eisen und Glas · Gartenfeld, Kopfbahnhof am Südrand der Bebauung, Schauseite nach Norden zum Bahnhofsplatz · Adresse (offen)*
+*Baujahre 1898–1901 · eigener Mischstil, in dem Neorenaissance und Neobarock mit Beaux-Arts in Formen, Farben und Elementen ganz verschmelzen; heller Kalkstein über Granit, Bänder und Brüstungen aus rosa Marmor, Kuppel aus Kupfer, Gleishalle aus Eisen und Glas · Gartenfeld, Kopfbahnhof am Südrand der Bebauung, Schauseite nach Norden zum Bahnhofsplatz · Bahnhofsplatz 2*
 
 **Adresse:** Bahnhofsplatz 2
 
@@ -1360,7 +1360,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 
 ### ST-63 · Grand Hôtel de la Gare · **B**
 
-*Baujahre 1899–1902 · neoflämische Renaissance des Bahnhofsviertels in ihrer reichsten Form, roter Backstein mit Bändern aus hellem Haustein, Zier aus warmgelbem Sandstein, Schiefer und vergoldetes Kupfer · Gartenfeld, Nordseite des Bahnhofsplatzes an der Westecke der De-la-Haye-Straße, schräg gegenüber dem Portal des Bahnhofs (ST-23) · Adresse (offen)*
+*Baujahre 1899–1902 · neoflämische Renaissance des Bahnhofsviertels in ihrer reichsten Form, roter Backstein mit Bändern aus hellem Haustein, Zier aus warmgelbem Sandstein, Schiefer und vergoldetes Kupfer · Gartenfeld, Nordseite des Bahnhofsplatzes an der Westecke der De-la-Haye-Straße, schräg gegenüber dem Portal des Bahnhofs (ST-23) · Bahnhofsplatz 4*
 
 **Adresse:** Bahnhofsplatz 4
 
@@ -1463,7 +1463,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 
 ### ST-24 · Kirche · **C**
 
-*Baujahre 1452–1470 · gotische Saalkirche aus rosa Sandstein mit Westturm, passend zum elsässischen Fachwerk ringsum · Gartenfeld, im Wohngebiet am Rand · Adresse (offen)*
+*Baujahre 1452–1470 · gotische Saalkirche aus rosa Sandstein mit Westturm, passend zum elsässischen Fachwerk ringsum · Gartenfeld, im Wohngebiet am Rand · Proinsiasplatz 1*
 
 **Adresse:** Proinsiasplatz 1
 
@@ -1499,7 +1499,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 
 ### ST-61 · Lokschuppen mit Drehscheibe am Bahnhof · **B**
 
-*Baujahr 1901 · eigener Mischstil des Bahnhofs, Neorenaissance und Neobarock mit Beaux-Arts, in Eisen und Glas freier; heller Kalkstein über Granit, Bänder aus rosa Marmor, Dach aus grünem Eisen und Glas · Gartenfeld, südöstlich der Gleishalle des Bahnhofs (ST-23) am Ende des Gleisvorfelds an Gleis 4 · Adresse (offen)*
+*Baujahr 1901 · eigener Mischstil des Bahnhofs, Neorenaissance und Neobarock mit Beaux-Arts, in Eisen und Glas freier; heller Kalkstein über Granit, Bänder aus rosa Marmor, Dach aus grünem Eisen und Glas · Gartenfeld, südöstlich der Gleishalle des Bahnhofs (ST-23) am Ende des Gleisvorfelds an Gleis 4 · Straße am Bahnhof 50*
 
 **Adresse:** Straße am Bahnhof 50
 
@@ -1570,7 +1570,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 
 ### ST-27 · Schulzentrum der Agatha-MacCorquodale-Schulen · **C**
 
-*Baujahre 1908–1912 (Gymnasium und Realschule), 1928 (Grundschule), 1974 (Dreifeldhalle) · südschwedischer Schulpalast aus Backstein, passend zu den bunten Häusern der Fischerwiek · Fischerwiek, Südseite der Sveinssonstraße hinter dem Westtor · Adresse (offen)*
+*Baujahre 1908–1912 (Gymnasium und Realschule), 1928 (Grundschule), 1974 (Dreifeldhalle) · südschwedischer Schulpalast aus Backstein, passend zu den bunten Häusern der Fischerwiek · Fischerwiek, Südseite der Sveinssonstraße hinter dem Westtor · Sveinssonstraße 7*
 
 **Adresse:** Sveinssonstraße 7
 
@@ -1596,7 +1596,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 
 ### ST-28 · Kirche · **C**
 
-*Baujahre um 1170 · weiß gekalkte Landkirche mit Treppengiebeln, passend zu den südschwedischen Häusern der Fischerwiek · Fischerwiek, im Wohngebiet · Adresse (offen)*
+*Baujahre um 1170 · weiß gekalkte Landkirche mit Treppengiebeln, passend zu den südschwedischen Häusern der Fischerwiek · Fischerwiek, im Wohngebiet · Steinarplatz 1*
 
 **Adresse:** Steinarplatz 1
 
@@ -1994,7 +1994,7 @@ Adresse *(offen, mit den Straßennamen)*.
 
 ### ST-31 · Krankenhaus · **A**
 
-*Baujahre 1902–1908 (ältere Pavillons), 1912–1930 (jüngere Pavillons) · Jugendstil, in den älteren Pavillons mit Formen der Neorenaissance und der Neogotik, in den jüngeren sachlicher; heller Kalkstein, Putz in warmem Weiß, Majolika, Eisen und Glas, Dächer aus Schiefer und Kupfer · Klosterbrunn, im Park am Mühlkanal · Adresse (offen)*
+*Baujahre 1902–1908 (ältere Pavillons), 1912–1930 (jüngere Pavillons) · Jugendstil, in den älteren Pavillons mit Formen der Neorenaissance und der Neogotik, in den jüngeren sachlicher; heller Kalkstein, Putz in warmem Weiß, Majolika, Eisen und Glas, Dächer aus Schiefer und Kupfer · Klosterbrunn, im Park am Mühlkanal · Ó-Ceallaigh-Straße 7*
 
 **Adresse:** Ó-Ceallaigh-Straße 7
 
@@ -2077,7 +2077,7 @@ Adresse *(offen, mit den Straßennamen)*.
 
 ### ST-32 · Friedhofskapelle · **C**
 
-*Baujahre 1872 · neugotische Doppelkapelle aus honigfarbenem Kalkstein, passend zu den Steincottages von Klosterbrunn · Klosterbrunn, im Hauptfriedhof · Adresse (offen)*
+*Baujahre 1872 · neugotische Doppelkapelle aus honigfarbenem Kalkstein, passend zu den Steincottages von Klosterbrunn · Klosterbrunn, im Hauptfriedhof · Haworthstraße 2*
 
 **Adresse:** Haworthstraße 2
 
@@ -2096,7 +2096,7 @@ Adresse *(offen, mit den Straßennamen)*.
 
 ### ST-53 · Wache Nordwest · **A**
 
-*1864, erste Wache der Stadt · englisches Steincottage aus Kalkbruchstein, wie die Häuser des Viertels · Klosterbrunn, an der Südseite des Aubry-Rings · Adresse (offen)*
+*1864, erste Wache der Stadt · englisches Steincottage aus Kalkbruchstein, wie die Häuser des Viertels · Klosterbrunn, an der Südseite des Aubry-Rings · Aubry-Ring 140*
 
 **Adresse:** Aubry-Ring 140
 
@@ -2164,7 +2164,7 @@ Adresse *(offen, mit den Straßennamen)*.
 
 ### ST-55 · Rettungswache · **A**
 
-*Baujahre 1914 · später Jugendstil wie die jüngeren Pavillons des Krankenhauses, mit dem reichen Schmuck der älteren; heller Kalkstein, Putz in warmem Weiß, Majolika, Eisen und Glas, Mansarddach aus Schiefer, Turmhaube aus Kupfer · Klosterbrunn, östlich des Krankenhauses am Mühlkanal · Adresse (offen)*
+*Baujahre 1914 · später Jugendstil wie die jüngeren Pavillons des Krankenhauses, mit dem reichen Schmuck der älteren; heller Kalkstein, Putz in warmem Weiß, Majolika, Eisen und Glas, Mansarddach aus Schiefer, Turmhaube aus Kupfer · Klosterbrunn, östlich des Krankenhauses am Mühlkanal · Ó-Ceallaigh-Straße 1*
 
 **Adresse:** Ó-Ceallaigh-Straße 1
 
@@ -2273,7 +2273,7 @@ Innen Notenpulte aus Gusseisen und eine Holzdecke in Blau mit goldenen Sternen.
 
 ### ST-59 · Kuranlage · **A**
 
-*Baujahre 1834 (Badehaus), 1892–1895 (Trinkhalle mit Wandelhalle), 1895 (Brunnenhaus an der Quelle), 1898–1902 (Kurhaus) · Klassizismus (Badehaus) und Belle Époque (Trinkhalle, Kurhaus); heller Kalkstein über Granit, Gusseisen und Glas, Kuppeln aus Kupfer, Gold, Majolika und Mosaik · Klosterbrunn, im Kurpark (ST-58); das Brunnenhaus oben am Hang an der Quelle · Adresse (offen)*
+*Baujahre 1834 (Badehaus), 1892–1895 (Trinkhalle mit Wandelhalle), 1895 (Brunnenhaus an der Quelle), 1898–1902 (Kurhaus) · Klassizismus (Badehaus) und Belle Époque (Trinkhalle, Kurhaus); heller Kalkstein über Granit, Gusseisen und Glas, Kuppeln aus Kupfer, Gold, Majolika und Mosaik · Klosterbrunn, im Kurpark (ST-58); das Brunnenhaus oben am Hang an der Quelle · Fionnánring 70*
 
 **Adresse:** Fionnánring 70
 
@@ -2450,7 +2450,7 @@ Ein Rundtempel von Ø **8 m** auf **drei** Stufen, mit **acht** ionischen Säule
 
 ### ST-60 · Kurhotel · **A**
 
-*Baujahre 1903–1906 · Grandhotel der Belle Époque, heller Kalkstein über Granit, Mansarddach aus Schiefer, Kuppelhauben aus Kupfer, Gold und Majolika · Klosterbrunn, an der Kurstraße gegenüber dem Nordtor des Kurparks · Adresse (offen)*
+*Baujahre 1903–1906 · Grandhotel der Belle Époque, heller Kalkstein über Granit, Mansarddach aus Schiefer, Kuppelhauben aus Kupfer, Gold und Majolika · Klosterbrunn, an der Kurstraße gegenüber dem Nordtor des Kurparks · Fionnánring 66*
 
 **Adresse:** Fionnánring 66
 
@@ -2543,7 +2543,7 @@ Ein Rundtempel von Ø **8 m** auf **drei** Stufen, mit **acht** ionischen Säule
 
 ### ST-62 · Stadtverwaltung · **A**
 
-*Baujahre 1903–1906 · Belle Époque in ihrer prunkvollsten Form, an allen Seiten gleich reich, heller Kalkstein mit Zier aus warmgelbem Sandstein, Mansarddach aus Schiefer, Kuppel aus Kupfer · Klosterbrunn, an der Westseite der Ategnatastraße gleich hinter dem Altstadtring, gegenüber der Polizeiinspektion (ST-37) · Adresse (offen)*
+*Baujahre 1903–1906 · Belle Époque in ihrer prunkvollsten Form, an allen Seiten gleich reich, heller Kalkstein mit Zier aus warmgelbem Sandstein, Mansarddach aus Schiefer, Kuppel aus Kupfer · Klosterbrunn, an der Westseite der Ategnatastraße gleich hinter dem Altstadtring, gegenüber der Polizeiinspektion (ST-37) · Ategnatastraße 5*
 
 **Adresse:** Ategnatastraße 5
 
@@ -2892,7 +2892,7 @@ Zusammen stehen in Zwinger, Hof und Vorburg **ca. 60** Bäume.
 
 ### ST-35 · Arena · **A**
 
-*Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus Metallpaneelen in Silber und Schwarz (vorläufig), Längsseiten mit LED-Fassade, Glasfronten zum Schieben an den Rundungen, die ganze Schüssel im Boden, freistehendes Dach aus klaren ETFE-Folienkissen auf einem Seilnetz über eigenen Stützen · Unterstadt, in der Mitte des Arenaparks, Längsachse von West nach Ost · Adresse (offen)*
+*Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus Metallpaneelen in Silber und Schwarz (vorläufig), Längsseiten mit LED-Fassade, Glasfronten zum Schieben an den Rundungen, die ganze Schüssel im Boden, freistehendes Dach aus klaren ETFE-Folienkissen auf einem Seilnetz über eigenen Stützen · Unterstadt, in der Mitte des Arenaparks, Längsachse von West nach Ost · MacIlwraithstraße 1*
 
 **Adresse:** MacIlwraithstraße 1
 
@@ -3051,7 +3051,7 @@ Zusammen stehen in Zwinger, Hof und Vorburg **ca. 60** Bäume.
 
 ### ST-36 · Hallenbad · **B**
 
-*Baujahre 1909–1911 · Volksbad mit Fassade aus grauem Kalkstein wie in der Unterstadt und Hallen im Jugendstil · Unterstadt, am Ostrand des Arenaparks, gleich neben dem Freibad · Adresse (offen)*
+*Baujahre 1909–1911 · Volksbad mit Fassade aus grauem Kalkstein wie in der Unterstadt und Hallen im Jugendstil · Unterstadt, am Ostrand des Arenaparks, gleich neben dem Freibad · MacIlwraithstraße 3*
 
 **Adresse:** MacIlwraithstraße 3
 
@@ -3092,7 +3092,7 @@ Die kleine Halle hat ein Becken von **12,5 × 8 m** mit wärmerem Wasser, ein fl
 
 ### ST-37 · Polizeiinspektion · **C**
 
-*Baujahr 1891 · Amtsbau aus grauem Kalkstein, passend zu den Steinhäusern der Unterstadt · Unterstadt, an der Ategnatastraße gleich hinter dem Altstadtring · Adresse (offen)*
+*Baujahr 1891 · Amtsbau aus grauem Kalkstein, passend zu den Steinhäusern der Unterstadt · Unterstadt, an der Ategnatastraße gleich hinter dem Altstadtring · Ategnatastraße 2*
 
 **Adresse:** Ategnatastraße 2
 
@@ -3112,7 +3112,7 @@ Die kleine Halle hat ein Becken von **12,5 × 8 m** mit wärmerem Wasser, ein fl
 
 ### ST-38 · Kirche mit Kirchhof · **C**
 
-*Baujahre 1378–1412 · englische Pfarrkirche aus grauem Kalkstein mit Zinnenturm, passend zu den Steinhäusern der Unterstadt · Unterstadt, im Wohngebiet · Adresse (offen)*
+*Baujahre 1378–1412 · englische Pfarrkirche aus grauem Kalkstein mit Zinnenturm, passend zu den Steinhäusern der Unterstadt · Unterstadt, im Wohngebiet · Dónalsplatz 1*
 
 **Adresse:** Dónalsplatz 1
 
@@ -3217,7 +3217,7 @@ Die kleine Halle hat ein Becken von **12,5 × 8 m** mit wärmerem Wasser, ein fl
 
 ### ST-41 · Stadion · **A**
 
-*Baujahre 1920er, Ausbau 2000er · Bau in Form eines Rechtecks mit gerundeten Ecken mit neoklassizistischer Fassade aus hohen Rundbogenarkaden in hellem Kalkstein über Stahlbeton; eine steile Schüssel bis zu einem schmalen Umgang am oberen Rand, dahinter im Süden der Pressebau, im Norden die Logen unter der Fassadenkante, denen der Umgang als Terrasse dient; rundes Atrium in rotem Sandstein, neogotisch, mit einer Pforte aus zwei Pfeilern als Haupteingang; vier freistehende Tragmasten; über den Rängen ein schwebendes, durchsichtiges und beleuchtbares Hängedach aus ETFE an den Spitzen der Masten · Kirchacker, am Ostrand der bebauten Stadt, Längsachse von West nach Ost, Haupteingang nach Westen zur Festwiese · Adresse (offen)*
+*Baujahre 1920er, Ausbau 2000er · Bau in Form eines Rechtecks mit gerundeten Ecken mit neoklassizistischer Fassade aus hohen Rundbogenarkaden in hellem Kalkstein über Stahlbeton; eine steile Schüssel bis zu einem schmalen Umgang am oberen Rand, dahinter im Süden der Pressebau, im Norden die Logen unter der Fassadenkante, denen der Umgang als Terrasse dient; rundes Atrium in rotem Sandstein, neogotisch, mit einer Pforte aus zwei Pfeilern als Haupteingang; vier freistehende Tragmasten; über den Rängen ein schwebendes, durchsichtiges und beleuchtbares Hängedach aus ETFE an den Spitzen der Masten · Kirchacker, am Ostrand der bebauten Stadt, Längsachse von West nach Ost, Haupteingang nach Westen zur Festwiese · Maletstraße 2*
 
 **Adresse:** Maletstraße 2
 
@@ -3444,7 +3444,7 @@ Fahrzeuge, Rufnamen und Abrollbehälter stehen im Fuhrparkdokument und im Organi
 
 ### ST-43 · Kirche mit Kirchhof · **C**
 
-*Baujahre um 1160, Sakristei 1890 · romanische Saalkirche in der Art der rheinischen Dorfromanik, weiß verputzt mit farbig gefassten Lisenen und Rautenhelm, passend zum rot-weißen Fachwerk von Kirchacker; die Sakristei ein späterer Anbau · Kirchacker, im Wohngebiet innerhalb des Aubry-Rings · Adresse (offen)*
+*Baujahre um 1160, Sakristei 1890 · romanische Saalkirche in der Art der rheinischen Dorfromanik, weiß verputzt mit farbig gefassten Lisenen und Rautenhelm, passend zum rot-weißen Fachwerk von Kirchacker; die Sakristei ein späterer Anbau · Kirchacker, im Wohngebiet innerhalb des Aubry-Rings · Eannaplatz 1*
 
 **Adresse:** Eannaplatz 1
 
@@ -3494,7 +3494,7 @@ Fahrzeuge, Rufnamen und Abrollbehälter stehen im Fuhrparkdokument und im Organi
 
 ### ST-56 · Monument der Totenmatten · **A**
 
-*Baujahr 1353 · hochgotisches Siegesdenkmal, ein offener achteckiger Turm mit Reiterstandbild, heller Kalkstein mit Bändern aus rotem Sandstein, farbig gefasst und vergoldet · Kirchacker, in der Mitte der Festwiese vor dem Stadion · Adresse (offen)*
+*Baujahr 1353 · hochgotisches Siegesdenkmal, ein offener achteckiger Turm mit Reiterstandbild, heller Kalkstein mit Bändern aus rotem Sandstein, farbig gefasst und vergoldet · Kirchacker, in der Mitte der Festwiese vor dem Stadion · Maletstraße 1*
 
 **Adresse:** Maletstraße 1
 
@@ -3828,7 +3828,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 
 ### ST-45 · Heizkraftwerk · **B**
 
-*Baujahre 1899, Umbau zum Heizkraftwerk 1968 · Kraftwerk um 1900 in märkischer Backsteingotik, roter Backstein mit weißen Putzfeldern, später zum Heizkraftwerk umgebaut · außerhalb der Ortslage, an der Isabeaustraße zwischen den Betriebshöfen und dem Stadtrand · Adresse (offen)*
+*Baujahre 1899, Umbau zum Heizkraftwerk 1968 · Kraftwerk um 1900 in märkischer Backsteingotik, roter Backstein mit weißen Putzfeldern, später zum Heizkraftwerk umgebaut · außerhalb der Ortslage, an der Isabeaustraße zwischen den Betriebshöfen und dem Stadtrand · Isabeaustraße 31*
 
 **Adresse:** Isabeaustraße 31
 
@@ -3858,7 +3858,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 
 ### ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · **C**
 
-*Baujahre 1938, erneuert 1994–1996 · Pendelbahn mit Stationen im Rustikalstil der Nationalparkbauten, Feldstein und Rundholz · außerhalb der Ortslage, vom Nordostrand des Stadtgebiets auf den Gipfel im Nordosten · Adresse (offen)*
+*Baujahre 1938, erneuert 1994–1996 · Pendelbahn mit Stationen im Rustikalstil der Nationalparkbauten, Feldstein und Rundholz · außerhalb der Ortslage, vom Nordostrand des Stadtgebiets auf den Gipfel im Nordosten · Ategnatastraße 37*
 
 **Adresse:** Ategnatastraße 37
 
@@ -4122,7 +4122,7 @@ Stufe G: 5 · Stufe A: 14 · Stufe B: 12 · Stufe C: 12 · Stufe E: 19 · zusamm
 
 ### DK-02 · Kirche mit Kirchhof · **C**
 
-*Baujahr 1852 · Blockkirche mit Anklängen an die Neugotik, Rundholz auf Feldstein · Glenhaven, Nordseite der Hauptstraße östlich des Dorfplatzes · Adresse (offen)*
+*Baujahr 1852 · Blockkirche mit Anklängen an die Neugotik, Rundholz auf Feldstein · Glenhaven, Nordseite der Hauptstraße östlich des Dorfplatzes · Blandovikastraße 9*
 
 **Adresse:** Blandovikastraße 9
 
@@ -4141,7 +4141,7 @@ Stufe G: 5 · Stufe A: 14 · Stufe B: 12 · Stufe C: 12 · Stufe E: 19 · zusamm
 
 ### DK-03 · Rathaus · **C**
 
-*Baujahr um 1935 · Rustikalstil, Feldstein und Rundholz · Glenhaven, Nordseite der Hauptstraße am Dorfplatz · Adresse (offen)*
+*Baujahr um 1935 · Rustikalstil, Feldstein und Rundholz · Glenhaven, Nordseite der Hauptstraße am Dorfplatz · Blandovikastraße 13*
 
 **Adresse:** Blandovikastraße 13
 
@@ -4159,7 +4159,7 @@ Stufe G: 5 · Stufe A: 14 · Stufe B: 12 · Stufe C: 12 · Stufe E: 19 · zusamm
 
 ### DK-04 · Feuerwehrhaus · **C**
 
-*Baujahr 1902 · Beaux-Arts der amerikanischen Feuerwachen um 1900, heller Kalkstein und roter Backstein · Glenhaven, an der Hauptstraße · Adresse (offen)*
+*Baujahr 1902 · Beaux-Arts der amerikanischen Feuerwachen um 1900, heller Kalkstein und roter Backstein · Glenhaven, an der Hauptstraße · Esunertosplatz 4*
 
 **Adresse:** Esunertosplatz 4
 
@@ -4178,7 +4178,7 @@ Stufe G: 5 · Stufe A: 14 · Stufe B: 12 · Stufe C: 12 · Stufe E: 19 · zusamm
 
 ### DK-05 · Café und Restaurant · **C**
 
-*Baujahr um 1934 · Rustikalstil, Rundholz auf Feldstein · Glenhaven, Nordseite der Hauptstraße am Dorfplatz · Adresse (offen)*
+*Baujahr um 1934 · Rustikalstil, Rundholz auf Feldstein · Glenhaven, Nordseite der Hauptstraße am Dorfplatz · Esunertosplatz 1*
 
 **Adresse:** Esunertosplatz 1
 
@@ -4197,7 +4197,7 @@ Stufe G: 5 · Stufe A: 14 · Stufe B: 12 · Stufe C: 12 · Stufe E: 19 · zusamm
 
 ### DK-06 · Tante-Emma-Laden · **C**
 
-*Baujahr 1879 · Gemischtwarenladen mit Scheinfassade, Holz auf Feldstein · Glenhaven, an der Hauptstraße · Adresse (offen)*
+*Baujahr 1879 · Gemischtwarenladen mit Scheinfassade, Holz auf Feldstein · Glenhaven, an der Hauptstraße · Esunertosplatz 3*
 
 **Adresse:** Esunertosplatz 3
 
@@ -4288,7 +4288,7 @@ Stufe C: 6 · Stufe E: 1 · zusammen 7 Einträge.
 
 ### DV-02 · Kirche mit Kirchhof · **C**
 
-*Baujahre 1758–1764 · alpenländischer Barock, weiß verputzt mit Zwiebelturm · Neelville, am Anger · Adresse (offen)*
+*Baujahre 1758–1764 · alpenländischer Barock, weiß verputzt mit Zwiebelturm · Neelville, am Anger · Matugenaplatz 12*
 
 **Adresse:** Matugenaplatz 12
 
@@ -4307,7 +4307,7 @@ Stufe C: 6 · Stufe E: 1 · zusammen 7 Einträge.
 
 ### DV-03 · Rathaus · **C**
 
-*Baujahr 1782 · alpenländisches Bürgerhaus mit Lüftlmalerei · Neelville, am Anger · Adresse (offen)*
+*Baujahr 1782 · alpenländisches Bürgerhaus mit Lüftlmalerei · Neelville, am Anger · Matugenaplatz 5*
 
 **Adresse:** Matugenaplatz 5
 
@@ -4326,7 +4326,7 @@ Stufe C: 6 · Stufe E: 1 · zusammen 7 Einträge.
 
 ### DV-04 · Feuerwehrhaus · **C**
 
-*Baujahr 1897 · alpenländisch, gemauertes Erdgeschoss und Blockbau-Obergeschoss, mit Lüftlmalerei · Neelville, am Anger · Adresse (offen)*
+*Baujahr 1897 · alpenländisch, gemauertes Erdgeschoss und Blockbau-Obergeschoss, mit Lüftlmalerei · Neelville, am Anger · Matugenaplatz 18*
 
 **Adresse:** Matugenaplatz 18
 
@@ -4346,7 +4346,7 @@ Stufe C: 6 · Stufe E: 1 · zusammen 7 Einträge.
 
 ### DV-05 · Café und Restaurant · **C**
 
-*Baujahr 1761 · alpenländisches Gasthaus, gemauertes Erdgeschoss und Blockbau-Obergeschoss, mit Lüftlmalerei · Neelville, am Anger · Adresse (offen)*
+*Baujahr 1761 · alpenländisches Gasthaus, gemauertes Erdgeschoss und Blockbau-Obergeschoss, mit Lüftlmalerei · Neelville, am Anger · Matugenaplatz 8*
 
 **Adresse:** Matugenaplatz 8
 
@@ -4447,7 +4447,7 @@ An der Main Street ist etwa die Hälfte Holzhäuser, meist die schmaleren; die b
 
 ### BS-03 · Kirche · **C**
 
-*Baujahr 1881 · Holzkirche der Bergbaustädte im Carpenter Gothic · Candlewick, an der Terrassenstraße über der Main Street · Adresse (offen)*
+*Baujahr 1881 · Holzkirche der Bergbaustädte im Carpenter Gothic · Candlewick, an der Terrassenstraße über der Main Street · Cathal Street 5*
 
 **Adresse:** Cathal Street 5
 
@@ -4465,7 +4465,7 @@ An der Main Street ist etwa die Hälfte Holzhäuser, meist die schmaleren; die b
 
 ### BS-04 · Hotel mit Saloon-Bar · **C**
 
-*Baujahr 1880 · Hotel der Bergbaustädte, Holzbau mit Scheinfassade und umlaufenden Veranden · Candlewick, Seeseite der Main Street am Platz · Adresse (offen)*
+*Baujahr 1880 · Hotel der Bergbaustädte, Holzbau mit Scheinfassade und umlaufenden Veranden · Candlewick, Seeseite der Main Street am Platz · Fenwick Square 3*
 
 **Adresse:** Fenwick Square 3
 
