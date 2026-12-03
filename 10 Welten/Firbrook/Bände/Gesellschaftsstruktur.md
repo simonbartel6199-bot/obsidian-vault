@@ -268,15 +268,15 @@ Ein Zimmer für Studierende oder Saisonkräfte kostet rund **350 bis 500 €** i
 In die Dörfer, vor allem nach Glenhaven an der Linie 2; in ein Zimmer im Wohnheim am Kloster oder über den Läden der Ó-Ceallaigh-Straße; oder vorerst in die Dachwohnung am Bahnhof, bis ein Haus in der Familie frei wird.
 
 
-## 6 · Generationen *(Entwurf)*
+## 6 · Generationen
 
 ### Nach der Schule
 
-Rund die Hälfte eines Jahrgangs bleibt nach der Schule im Tal: in einer Ausbildung bei Krankenhaus, Stadt, Verkehrsbetrieben, Handwerk, Hotels und Höfen oder im Studium an der Isla-Hochschule. Die andere Hälfte geht zum Studium oder zur Ausbildung hinaus, mit dem RE in die nächste große Stadt oder weiter *(Anteile Vorschlag)*.
+Rund die Hälfte eines Jahrgangs bleibt nach der Schule im Tal: in einer Ausbildung bei Krankenhaus, Stadt, Verkehrsbetrieben, Handwerk, Hotels und Höfen oder im Studium an der Isla-Hochschule. Die andere Hälfte geht zum Studium oder zur Ausbildung hinaus, mit dem RE in die nächste große Stadt oder weiter.
 
 ### Wer zurückkommt
 
-Rund zwei Drittel derer, die gehen, kommen wieder, die meisten zwischen 28 und 40, oft mit Partner und Kindern *(Anteil Vorschlag)*. Die Rückkehrer sind die größte Gruppe der Neuen in der Stadt (Stadtbuch 3e). Sie ziehen zuerst nach Gartenfeld oder ins Haus der Großeltern, in der Unterstadt in die ausgebaute Scheune hinter dem Elternhaus. Wer zurückkommt, bringt oft einen Beruf mit, den das Tal braucht: Ärztin, Lehrer, Ingenieurin, Handwerksmeister.
+Rund zwei Drittel derer, die gehen, kommen wieder, die meisten zwischen 28 und 40, oft mit Partner und Kindern. Die Rückkehrer sind die größte Gruppe der Neuen in der Stadt (Stadtbuch 3e). Sie ziehen zuerst nach Gartenfeld oder ins Haus der Großeltern, in der Unterstadt in die ausgebaute Scheune hinter dem Elternhaus. Wer zurückkommt, bringt oft einen Beruf mit, den das Tal braucht: Ärztin, Lehrer, Ingenieurin, Handwerksmeister.
 
 ### Was junge Familien hält
 
