@@ -3281,7 +3281,7 @@ Die kleine Halle hat ein Becken von **12,5 × 8 m** mit wärmerem Wasser, ein fl
 - **Pfeiler**: Zwei mächtige Pfeiler von je **ca. 7 × 7 m** treten **ca. 3 m** vor das Atrium. Ihr Sockel ist in Rustika gequadert, darüber fassen Ecklisenen und Pilaster die Flächen, Gurtgesimse teilen sie wie die Geschosse des Atriums. Auf **ca. 22 m** schließt ein kräftiges Gesims auf Konsolen; darüber sitzt ein flaches Zeltdach aus Schiefer mit einer vergoldeten Kugel, bis **ca. 27 m**.
 - **Tor**: Zwischen den Pfeilern öffnet sich ein Rundbogen von **ca. 9 m** Weite, der Kämpfer auf **ca. 12,5 m** wie an den Bögen der Fassade, der Scheitel auf **ca. 17 m**; darin ein Gitter aus Stahl. Über dem Bogen läuft ein Gebälk mit einem Inschriftfeld mit dem Namen des Vereins, **„Firbrook Athletic 1900“**, darüber ein flacher Dreiecksgiebel bis **ca. 24 m** mit einem runden Fenster aus farbigem Glas.
 
-**Die Eingangshalle**. Hinter der Pforte liegt im Atrium eine Eingangshalle über **zwei** Geschosse mit einer Kassettendecke aus Stein; der Boden ist aus Marmor, im Muster mit dem Stadtwappen *(offen)*. Von hier aus führen Treppen ins Atrium und hinauf zum Umgang.
+**Die Eingangshalle**. Hinter der Pforte liegt im Atrium eine Eingangshalle über **zwei** Geschosse mit einer Kassettendecke aus Stein; der Boden ist aus Marmor, im Muster mit dem Stadtwappen. Von hier aus führen Treppen ins Atrium und hinauf zum Umgang.
 
 **Das Dach**. Das Dach ist ein eigener Bau, der über dem Stadion schwebt.
 - **Tragwerk:** Ein Druckring aus Stahl fasst die Außenkante, ein Seilring die Innenkante; dazwischen spannt sich ein Seilnetz. Von der Spitze jedes Tragmasts laufen Seile in einem Fächer zu beiden Ringen, die fernsten **ca. 107 m** weit.
@@ -3440,7 +3440,7 @@ Zusammen rund **43** Stellplätze für die Einsatzkräfte.
 
 **Innen.** Räume, Ausstattung, Stellplätze und Alarmweg stehen im Dienstgebäudebuch.
 
-Alles Weitere *(offen)*: Rufnamen, Abrollbehälter, Wappen, Inschriften, Wetterfahne und Adresse.
+Fahrzeuge, Rufnamen und Abrollbehälter stehen im Fuhrparkdokument und im Organisationsband Feuerwehr; Wappen der Wehr, Inschriften und Wetterfahne *(offen)*.
 
 ### ST-43 · Kirche mit Kirchhof · **C**
 
@@ -3525,7 +3525,7 @@ Alles Weitere *(offen)*: Rufnamen, Abrollbehälter, Wappen, Inschriften, Wetterf
 **Stein und Farbe.**
 - **Stein:** heller, fein gekörnter Kalkstein, die Gesimse, Bänder und Bogenläufe aus rotem Sandstein im Wechsel, wie am Roten Turm, aber feiner und reicher.
 - **Fassung:** Reliefs und Figuren farbig gefasst, Gewänder in Blau, Rot und Grün, Rüstungen silbern; Kreuzblumen, Krabben, Kapitelle und die Kugeln der Fialen vergoldet.
-- **Wappen:** an jeder Seite des Sockels das Wappen des Hauses des Eporedorix *(offen)*, dazu an der Westseite das Wappen des Merfyn.
+- **Wappen:** an jeder Seite des Sockels das Wappen des Hauses des Eporedorix, der silberne Pferdekopf unter drei goldenen Sternen auf Rot (Bauwerksbuch Burg, Kapitel 1), dazu an der Westseite das Wappen des Merfyn.
 
 **Sockel und Reliefs.** Der Sockel steht über einer kräftigen Basis mit Profilen aus rotem Sandstein. Seine acht Seiten tragen je ein Relief von **ca. 3,4 × 2,6 m** in einem Rahmen aus Maßwerk, in Leserichtung von Westen im Uhrzeigersinn:
 1. Eporedorix ruft Kessel und Unterstadt zu den Waffen;
@@ -3548,7 +3548,7 @@ Alles Weitere *(offen)*: Rufnamen, Abrollbehälter, Wappen, Inschriften, Wetterf
 
 **Das Tabernakel.** Hinter den Wimpergen steht ein zweites, kleineres offenes Geschoss, achteckig, **6 m** über die Seiten, mit acht schlanken Säulchen und Kleeblattbögen. Darin stehen **acht** Figuren von **ca. 1,8 m**: Christus als Weltenrichter nach Westen, die übrigen Heilige des Tals *(offen)*. Darüber die Plattform auf **25 m** mit einer Brüstung aus durchbrochenem Maßwerk.
 
-**Das Reiterstandbild.** Eporedorix in voller Rüstung auf einem schreitenden Schlachtross, nach Westen zur Stadt gewandt, den Helm mit dem Visier offen, in der Rechten die Lanze mit dem Banner, an der Seite der Schild mit dem Wappen des Hauses. Pferd und Reiter sind aus Kalkstein, farbig gefasst: das Pferd unter einer Decke in den Farben des Hauses *(offen)*, die Rüstung silbern, Sporen, Zaumzeug und Krone vergoldet. Das Banner an der Lanze ist aus vergoldetem Kupfer und dreht sich im Wind.
+**Das Reiterstandbild.** Eporedorix in voller Rüstung auf einem schreitenden Schlachtross, nach Westen zur Stadt gewandt, den Helm mit dem Visier offen, in der Rechten die Lanze mit dem Banner, an der Seite der Schild mit dem Wappen des Hauses. Pferd und Reiter sind aus Kalkstein, farbig gefasst: das Pferd unter einer Decke in den Farben des Hauses, Rot und Silber, die Rüstung silbern, Sporen, Zaumzeug und Krone vergoldet. Das Banner an der Lanze ist aus vergoldetem Kupfer und dreht sich im Wind.
 
 **Schmuck der Außenseiten**. Keine Fläche am Monument bleibt glatt; außen ist jeder Teil mit Maßwerk, Laub und Figuren besetzt.
 - **Sockelbasis:** ein Rautenmuster aus hellem Kalkstein und rotem Sandstein, darüber ein Wulst mit gedrehtem Seil.

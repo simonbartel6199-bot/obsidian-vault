@@ -26,7 +26,7 @@ Baujahr 1353 · hochgotisches Siegesdenkmal, ein offener achteckiger Turm mit Re
 - Maßkette: Terrasse 0,6 m + Sockel 4,0 m + Halle 10,0 m + Wimperge 5,4 m + Tabernakel 5,0 m + Reiter 4,5 m = 29,5 m, mit dem Banner ca. 32 m.
 - Stein: heller, fein gekörnter Kalkstein, die Gesimse, Bänder und Bogenläufe aus rotem Sandstein im Wechsel, wie am Roten Turm, aber feiner und reicher.
 - Fassung: Reliefs und Figuren farbig gefasst, Gewänder in Blau, Rot und Grün, Rüstungen silbern; Kreuzblumen, Krabben, Kapitelle und die Kugeln der Fialen vergoldet.
-- Wappen: an jeder Seite des Sockels das Wappen des Hauses des Eporedorix , dazu an der Westseite das Wappen des Merfyn.
+- Wappen: an jeder Seite des Sockels das Wappen des Hauses des Eporedorix, der silberne Pferdekopf unter drei goldenen Sternen auf Rot (Bauwerksbuch Burg, Kapitel 1), dazu an der Westseite das Wappen des Merfyn.
 - Sockel und Reliefs: Der Sockel steht über einer kräftigen Basis mit Profilen aus rotem Sandstein.
 - Die offene Halle: Acht Bündelpfeiler aus je fünf Diensten tragen acht Spitzbögen von ca. 3 m Weite; der Kämpfer liegt auf ca. 10 m, der Scheitel auf ca. 12,6 m, darüber das Gesims auf 14,6 m.
 - Gewölbe: ein Sterngewölbe mit Rippen aus rotem Sandstein, die Kappen blau mit goldenen Sternen; im Schlussstein das Wappen des Hauses.

@@ -18,7 +18,7 @@ Fürst Merfyn lässt zum hundertsten Jahrestag der Schlacht das Monument der Tot
 ## Stichworte
 - 1353 · Die Weihe: Fürst Merfyn lässt das Monument zum hundertsten Jahrestag der Schlacht bauen, Baumeister ist Cadoc.
 - Fürst Merfyn ließ es 1353, zum hundertsten Jahrestag, auf der Wiese errichten, auf der Eporedorix nach der Schlacht seine Männer sammelte und zum Fürsten ausgerufen wurde.
-- Wappen: an jeder Seite des Sockels das Wappen des Hauses des Eporedorix *(offen)*, dazu an der Westseite das Wappen des Merfyn.
+- Wappen: an jeder Seite des Sockels das Wappen des Hauses des Eporedorix, der silberne Pferdekopf unter drei goldenen Sternen auf Rot (Bauwerksbuch Burg, Kapitel 1), dazu an der Westseite das Wappen des Merfyn.
 - Fürst Merfyn lässt zum hundertsten Jahrestag der Schlacht das Monument der Totenmatten auf der Wiese vor der Stadt errichten
 - Fürst Merfyn, ein Urenkel des Eporedorix, antwortet nicht mit Waffen, sondern mit Stein.
 - in der Mitte der Festwiese, 1353 von Fürst Merfyn errichtet
