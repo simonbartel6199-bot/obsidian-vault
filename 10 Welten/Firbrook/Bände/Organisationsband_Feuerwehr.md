@@ -255,7 +255,7 @@ Zwischen 5 und 6 die Durchfahrt unter dem Uhrenturm, ohne Stellplatz. Drehleiter
 | 7 | **Schlauch** | Wasserförderung über lange Wegstrecken | B-Schlauch in Buchten zum Verlegen aus der Fahrt, Armaturen |
 | 8 | **Waldbrand** | Vegetations- und Waldbrand am Hang | Auffahrrampen, Flutlichtmast; Rollcontainer Faltbehälter, Stromerzeuger, zwei Löschwasser-Außenlastbehälter, Tragkraftspritze, Schlauch |
 | 9 | **Hochwasser** | Hochwasser von Fluss und Kanälen | Sandsäcke und Füllgerät, Hochleistungspumpen, Schmutzwasserpumpen, Wathosen |
-| 10 | **MANV/BHP 50** | viele Verletzte, Behandlungsplatz für 50 | Zelte, Tragen, Sanitätsmaterial, Licht und Heizung *(mit dem Rettungsdienst, offen)* |
+| 10 | **MANV/BHP 50** | viele Verletzte, Behandlungsplatz für 50 | zwei Schnelleinsatzzelte mit Heizung, Stromerzeuger 8 kVA, Beleuchtung, Krankentragen, Vakuummatratzen und -schienen, vier AED, Beatmungsgeräte, 20 Pulsoxymeter, Decken und Wärmeerhalt, Sanitätsmaterial für 50 Verletzte; besetzt mit dem Rettungsdienst |
 | 11 | **Hygiene** | Hygiene an der Einsatzstelle und nach dem Einsatz | Wassertank und Aufbereitung, Waschplätze, Rollcontainer mit Wechselwäsche und ergänzendem Material |
 
 ### Gerät und Bestände

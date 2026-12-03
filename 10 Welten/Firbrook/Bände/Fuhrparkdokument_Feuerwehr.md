@@ -459,7 +459,7 @@ Elf Behälter in der Abrollbehälterhalle, gezählt aus der Halle zum Hof von li
 | 7 | **AB Schlauch** | B-Schlauch in Buchten zum Verlegen aus der Fahrt, Armaturen |
 | 8 | **AB Waldbrand** | Auffahrrampen, Flutlichtmast; Rollcontainer Faltbehälter, Stromerzeuger, zwei Löschwasser-Außenlastbehälter, Tragkraftspritze, Schlauch |
 | 9 | **AB Hochwasser** | Sandsäcke und Füllgerät, Hochleistungspumpen, Schmutzwasserpumpen, Wathosen |
-| 10 | **AB MANV/BHP 50** | Zelte, Tragen, Sanitätsmaterial, Licht und Heizung *(mit dem Rettungsdienst, offen)* |
+| 10 | **AB MANV/BHP 50** | zwei Schnelleinsatzzelte mit Heizung, Stromerzeuger 8 kVA, Beleuchtung, Krankentragen, Vakuummatratzen und -schienen, vier AED, Beatmungsgeräte, 20 Pulsoxymeter, Decken und Wärmeerhalt, Sanitätsmaterial für 50 Verletzte; besetzt mit dem Rettungsdienst |
 | 11 | **AB Hygiene** | Wassertank und Aufbereitung, Waschplätze, Rollcontainer mit Wechselwäsche und ergänzendem Material |
 
 ---
