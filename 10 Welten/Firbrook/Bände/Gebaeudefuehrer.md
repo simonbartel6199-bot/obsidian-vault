@@ -3338,7 +3338,7 @@ Die kleine Halle hat ein Becken von **12,5 × 8 m** mit wärmerem Wasser, ein fl
 
 **Adresse:** Aubry-Ring 337
 
-*Nordflügel und Schlauchturm um 1885, Haupthaus mit Uhrenturm um 1904, Südflügel um 1928, Abrollbehälterhalle um 1965 (ab den 1980er-Jahren für Abrollbehälter umgenutzt) · Historismus: Beaux-Arts mit Backstein-Neugotik, Nordflügel und Schlauchturm in Backstein und Fachwerk nach Art des Viertels, Südflügel als jüngster Bau ganz Beaux-Arts · Kirchacker, mitten im Stadtteil an der Ostseite des Aubry-Rings, Ausfahrt direkt auf den Aubry-Ring · Adresse (offen)*
+*Nordflügel und Schlauchturm um 1885, Haupthaus mit Uhrenturm um 1904, Südflügel um 1928, Abrollbehälterhalle um 1965 (ab den 1980er-Jahren für Abrollbehälter umgenutzt) · Historismus: Beaux-Arts mit Backstein-Neugotik, Nordflügel und Schlauchturm in Backstein und Fachwerk nach Art des Viertels, Südflügel als jüngster Bau ganz Beaux-Arts · Kirchacker, mitten im Stadtteil an der Ostseite des Aubry-Rings, Ausfahrt direkt auf den Aubry-Ring · Aubry-Ring 337*
 
 **Geschichte**
 - **um 1885 · Die zweite Wache:** Konrad Gebhardt baut sie mit Halle und Schlauchturm, den heutigen Nordflügel.
