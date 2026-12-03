@@ -72,9 +72,33 @@ Zwei Profiligen übereinander; die einzige Ausnahme vom geschlossenen System.
 - **Teilnehmer der WFC:** darunter die Frauen von Firbrook Athletic und der Kilbrannan Rovers *(weitere offen)*.
 - Größe der WFC und Draftregeln der Frauen *(offen)*.
 
-## Kapitel 2 · Handball-Liga *(offen)*
+## Kapitel 2 · Nationale Handball Liga (NHL) – Handball
 
-Name und Vereine *(offen)*. Fest stehen: **Firbrook HK** und **IK Skarvik**; ihr Duell heißt das **Nordduell**, bei den Frauen ist Skarvik der ewige Zweite hinter Firbrook.
+- **Name:** Nationale Handball Liga (NHL) (Simon, 03.12.2026). Gewollter Kontrast zur realen NHL, die Eishockey spielt, wie bei der NFL.
+- **Städte:** dieselben Städte wie in der NFL, mit eigenen Vereinen; zwei Städte der NFL sind durch eigene Handballstädte ersetzt (Simon). Fest stehen **Firbrook HK** und **IK Skarvik**; ihr Duell heißt das **Nordduell**, bei den Frauen ist Skarvik der ewige Zweite hinter Firbrook.
+
+### Vereine *(Entwurf)*
+
+| Conference | Stadt | Verein | Herkunft |
+|---|---|---|---|
+| Nord | Firbrook | Firbrook HK | skandinavisch |
+| Nord | Skarvik | IK Skarvik | skandinavisch |
+| Nord | Ravnsholm *(neu)* | Ravnsholm HK | skandinavisch |
+| Nord | Kilbrannan | Kilbrannan Handball Club | keltisch |
+| Berg | Hohenstein | HSG Hohenstein | deutsch |
+| Berg | Bergfeld | TV Bergfeld 1885 | deutsch |
+| Berg | Glenrowan | Glenrowan Wolves | keltisch |
+| Berg | Val d'Orsenne | Val d'Orsenne Handball | französisch |
+| Küste | Westerdiek *(neu)* | HC Westerdiek | friesisch |
+| Küste | Port Lismore | Port Lismore Mariners | keltisch |
+| Küste | Lindwijk | HV Lindwijk | niederländisch |
+| Küste | Tarnmouth | Tarnmouth Handball | britisch |
+| Süd | Altenhafen | SG Altenhafen | deutsch |
+| Süd | Saint-Aldric | US Saint-Aldric | französisch |
+| Süd | Halbrook | Halbrook Harriers | britisch |
+| Süd | Stonehaven | Stonehaven HC | britisch |
+
+Ohne Handballverein in der NHL: Corrbridge und Belmaris *(Vorschlag)*. Farben folgen.
 
 ### Liga und Pokal *(Entwurf)*
 
