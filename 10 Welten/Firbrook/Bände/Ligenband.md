@@ -1,4 +1,4 @@
-# Ligenband *(Entwurf)*
+# Ligenband
 
 Die drei Profiligen, in denen die Vereine aus Firbrook spielen: Fußball, Handball und Eishockey.
 
@@ -194,7 +194,7 @@ Kein Draft. Nach dem Vorbild der Richtlinie zur Ausbildungskostenentschädigung 
 
 - **Freie Verpflichtung:** Jeder Verein darf jede Spielerin und jeden Spieler verpflichten.
 - **Ausbildungsentschädigung:** Wer ein Talent zwischen 13 und 23 Jahren aus einem anderen Verein holt, zahlt dem ausbildenden Verein eine Entschädigung; anspruchsberechtigt ist der Stammverein. Je Ausbildungsjahr zählt ein Anteil des Grundbetrags: C-Jugend je Jahr 20 %, B-Jugend 25 % und 50 %, A-Jugend 75 % und 100 %, Erwachsene je Jahr 100 %. Jedes Jahr zählt nur, wenn das Talent mindestens einmal auf einem Spielberichtsbogen des ausbildenden Vereins stand. Bei Nationalspielerinnen und Nationalspielern verdoppelt sich die Summe. Amateurvereine erhalten Entschädigung, zahlen aber keine.
-- **Grundbetrag:** für Frauen und Männer gleich hoch *(Höhe offen, bis die Währung feststeht)*.
+- **Grundbetrag:** 1.500 € je Ausbildungsjahr, für Frauen und Männer gleich hoch. Ein Talent, das von 13 bis 22 im Verein war, bringt so 8.850 €, als Nationalspielerin oder Nationalspieler 17.700 €.
 - **Eigengewächs-Quote:** Von den 16 Namen auf dem Spielberichtsbogen müssen mindestens vier Eigengewächse sein, also zwischen 13 und 21 Jahren mindestens drei Jahre im Verein ausgebildet.
 
 ## Kapitel 3 · Major League Hockey (MLH) – Eishockey
