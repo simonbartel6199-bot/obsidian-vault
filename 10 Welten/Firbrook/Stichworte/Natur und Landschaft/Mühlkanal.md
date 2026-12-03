@@ -1,5 +1,6 @@
 ---
 typ: gewässer
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Clais a' Mhuilinn"]
 liegt_in: ["[[Tal]]", "[[Neustadt]]", "[[Gartenfeld]]", "[[Klosterbrunn]]", "[[Fischerwiek]]"]

@@ -1,5 +1,6 @@
 ---
 typ: "ereignis"
+dokumentart: kanon
 welt: "[[Star Wars]]"
 zeitpunkt: "Morvaan 5 J."
 ort: "[[Vael'Koth]]"

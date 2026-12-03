@@ -1,5 +1,6 @@
 ---
 typ: brauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Laternenzug zum Sonnenfeuer"]
 wann: "längste Nacht, 21. Dezember, abends"

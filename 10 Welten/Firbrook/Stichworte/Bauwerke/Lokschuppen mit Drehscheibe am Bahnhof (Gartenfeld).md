@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-61", "Lokschuppen mit Drehscheibe am Bahnhof"]
 liegt_in: "[[Gartenfeld]]"

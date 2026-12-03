@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["DK-06", "Tante-Emma-Laden"]
 liegt_in: "[[Glenhaven]]"

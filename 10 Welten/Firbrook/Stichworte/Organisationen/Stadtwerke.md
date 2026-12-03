@@ -1,5 +1,6 @@
 ---
 typ: organisation
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Bauhof", "Müllabfuhr", "Stadtwerke mit Bauhof"]
 art: Unternehmen

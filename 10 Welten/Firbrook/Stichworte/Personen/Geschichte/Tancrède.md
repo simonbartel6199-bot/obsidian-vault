@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00182
 welt: "[[Firbrook]]"
 aliases: ["Tancrède le Roux", "FB-P-00182"]

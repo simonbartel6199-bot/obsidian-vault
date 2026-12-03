@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-56", "Monument der Totenmatten", "Monument der Schlacht"]
 liegt_in: "[[Kirchacker]]"

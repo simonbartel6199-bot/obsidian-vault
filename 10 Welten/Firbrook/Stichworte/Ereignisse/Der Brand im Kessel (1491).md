@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Großbrand in Glenhaven"]
 zeit: "1491"

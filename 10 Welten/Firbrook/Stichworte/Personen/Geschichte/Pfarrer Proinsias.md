@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00162
 welt: "[[Firbrook]]"
 aliases: ["Proinsias", "FB-P-00162"]

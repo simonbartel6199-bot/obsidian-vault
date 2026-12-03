@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00155
 welt: "[[Firbrook]]"
 aliases: ["Ritter Néel", "FB-P-00155"]

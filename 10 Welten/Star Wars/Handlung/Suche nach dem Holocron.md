@@ -1,5 +1,6 @@
 ---
 typ: "plotstrang"
+dokumentart: arbeit
 welt: "[[Star Wars]]"
 status: "aktiv"
 figuren:

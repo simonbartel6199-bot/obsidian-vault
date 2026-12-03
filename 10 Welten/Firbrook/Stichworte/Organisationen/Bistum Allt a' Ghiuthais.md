@@ -1,5 +1,6 @@
 ---
 typ: organisation
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Bistum", "Domkapitel", "Bischof"]
 art: Kirche

@@ -1,5 +1,6 @@
 ---
 typ: epoche
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Das 18. Jahrhundert"]
 kapitel: 12

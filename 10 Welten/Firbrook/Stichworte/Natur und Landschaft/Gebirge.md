@@ -1,5 +1,6 @@
 ---
 typ: zone
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Silverpeaks-Gebirge"]
 liegt_in: ["[[Firbrook]]"]

@@ -51,7 +51,7 @@ def main():
     zahl = {d: len(glob.glob(os.path.join(STICH, d, '**', '*.md'), recursive=True)) for d in sorted(os.listdir(STICH))}
     epochen = sorted(glob.glob(os.path.join(STICH, 'Ereignisse', '*(Epoche).md')),
                      key=lambda f: int(re.search(r'^kapitel: (\d+)', open(f, encoding='utf-8').read(), re.M).group(1)))
-    z = ['---', 'typ: welt', "aliases: [\"Allt a' Ghiuthais\", Weihnachtsstadt, Weihnachtstadt]", 'tags: [welt, firbrook]', '---',
+    z = ['---', 'typ: welt', 'dokumentart: abgeleitet', "aliases: [\"Allt a' Ghiuthais\", Weihnachtsstadt, Weihnachtstadt]", 'tags: [welt, firbrook]', '---',
          '# Firbrook', '',
          '*Übersicht der Welt. Maßgeblich sind die Bände im Ordner `Bände/`; die Stichwortnotizen führen nur zu ihnen hin.*', '',
          '## Steckbrief']

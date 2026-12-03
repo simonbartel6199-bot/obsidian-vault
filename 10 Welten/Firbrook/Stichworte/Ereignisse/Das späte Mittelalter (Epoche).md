@@ -1,5 +1,6 @@
 ---
 typ: epoche
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Das späte Mittelalter"]
 kapitel: 10

@@ -1,5 +1,6 @@
 ---
 typ: platz
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-09", "Hauptplatz mit barockem Brunnen"]
 liegt_in: ["[[Neustadt]]"]

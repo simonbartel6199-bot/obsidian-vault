@@ -1,5 +1,6 @@
 ---
 typ: gewässer
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Loch na Corra-mhonaidh"]
 liegt_in: ["[[Tal]]"]

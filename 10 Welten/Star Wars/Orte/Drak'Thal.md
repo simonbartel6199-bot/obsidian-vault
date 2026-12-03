@@ -1,5 +1,6 @@
 ---
 typ: "ort"
+dokumentart: kanon
 ortstyp: "Stadt"
 welt: "[[Star Wars]]"
 liegt_in: "[[Vael'Koth]]"

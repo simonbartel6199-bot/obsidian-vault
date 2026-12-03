@@ -1,5 +1,6 @@
 ---
 typ: pruefbericht
+dokumentart: arbeit
 welt: "[[Firbrook]]"
 datum: 2026-12-03
 tags: [pruefbericht, gesamt, verlinkung, konsistenz, namen, fuhrpark, karte]

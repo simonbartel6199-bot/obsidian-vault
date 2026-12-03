@@ -1,5 +1,6 @@
 ---
 typ: epoche
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Die Gegenwart"]
 kapitel: 15

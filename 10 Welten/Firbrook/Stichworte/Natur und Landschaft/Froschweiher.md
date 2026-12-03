@@ -1,5 +1,6 @@
 ---
 typ: gewässer
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Lochan nan Losgann"]
 liegt_in: ["[[Tal]]"]

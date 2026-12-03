@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00092
 welt: "[[Firbrook]]"
 aliases: [Rhiannon]

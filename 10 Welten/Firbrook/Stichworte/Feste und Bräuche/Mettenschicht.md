@@ -1,5 +1,6 @@
 ---
 typ: brauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "dritter Adventssonntag, der Tag des Unglücks von 1897; am Abend der Mettenschicht"

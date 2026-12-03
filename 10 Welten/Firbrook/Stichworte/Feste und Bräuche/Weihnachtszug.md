@@ -1,5 +1,6 @@
 ---
 typ: veranstaltung
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Nikolauszug"]
 wann: "an allen Adventswochenenden, zwei Fahrten am Tag; Nikolaustag"

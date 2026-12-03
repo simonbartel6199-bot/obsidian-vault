@@ -1,5 +1,6 @@
 ---
 typ: fest
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Mittsommer"]
 wann: "Mittsommer, um den 21. Juni *(Tag offen)*"

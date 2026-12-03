@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00089
 welt: "[[Firbrook]]"
 aliases: ["Viridomaros", "FB-P-00089"]

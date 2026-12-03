@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00098
 welt: "[[Firbrook]]"
 aliases: ["Madoc", "FB-P-00098"]

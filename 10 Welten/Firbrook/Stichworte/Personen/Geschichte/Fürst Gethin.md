@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00081
 welt: "[[Firbrook]]"
 aliases: ["Gethin", "FB-P-00081"]

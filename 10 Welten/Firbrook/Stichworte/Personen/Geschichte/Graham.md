@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00101
 welt: "[[Firbrook]]"
 aliases: ["Bürgermeister Graham", "FB-P-00101"]

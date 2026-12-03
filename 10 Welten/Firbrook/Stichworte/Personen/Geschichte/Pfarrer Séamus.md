@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00163
 welt: "[[Firbrook]]"
 aliases: ["Séamus", "FB-P-00163"]

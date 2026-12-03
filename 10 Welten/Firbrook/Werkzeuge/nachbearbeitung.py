@@ -7,6 +7,9 @@
 3. Verbunden mit: Nennt eine Notiz in Kurz oder Stichworte eine andere Notiz über deren Namen
    oder einen mehrwortigen Alias, ohne sie zu verlinken, kommt der Link unter „Verbunden mit“.
 
+4. Rückverweise für Notizen ohne eingehenden Link.
+5. Kanonstatus: `dokumentart: abgeleitet` in jede Stichwortnotiz (außer handgepflegt).
+
 Aufruf: python3 nachbearbeitung.py   (im Ordner Werkzeuge)
 """
 import os, re, collections
@@ -148,3 +151,25 @@ print('Rückverweise ergänzt:', rueck)
 for d in notizen.values():
     if lesen(d['pfad']) != d['text']:
         open(d['pfad'], 'w', encoding='utf-8').write(d['text'])
+
+# ---- 5. Kanonstatus ----
+# Stichwortnotizen sind aus den Bänden abgeleitet: Eigenschaft `dokumentart: abgeleitet` direkt unter `typ`.
+# Notizen mit Tag `handgepflegt` bleiben unberührt (dort setzt das Plugin Kanonstatus die Eigenschaft nach OK).
+gesetzt = 0
+for root, _, fs in os.walk(ST):
+    for f in fs:
+        if not f.endswith('.md'):
+            continue
+        p = os.path.join(root, f)
+        t = lesen(p); fm = frontmatter(t)
+        if not fm or 'handgepflegt' in feld(fm, 'tags') or feld(fm, 'dokumentart') == 'abgeleitet':
+            continue
+        if re.search(r'^dokumentart:', fm, re.M):
+            neu_fm = re.sub(r'^dokumentart:.*$', 'dokumentart: abgeleitet', fm, flags=re.M)
+        elif re.search(r'^typ:', fm, re.M):
+            neu_fm = re.sub(r'^(typ:.*)$', r'\1\ndokumentart: abgeleitet', fm, count=1, flags=re.M)
+        else:
+            neu_fm = 'dokumentart: abgeleitet\n' + fm
+        open(p, 'w', encoding='utf-8').write(t.replace(fm, neu_fm, 1))
+        gesetzt += 1
+print('dokumentart gesetzt:', gesetzt)

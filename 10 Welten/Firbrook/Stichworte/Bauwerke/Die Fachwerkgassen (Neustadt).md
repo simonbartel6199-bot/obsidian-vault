@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-01", "Die Fachwerkgassen"]
 liegt_in: "[[Neustadt]]"

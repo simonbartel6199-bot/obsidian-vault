@@ -9,15 +9,16 @@ tags: [bericht, kanonstatus]
 
 ## Übersicht
 
-| Bereich | Kanon | abgeleitet | Arbeit | Vorbild | davon Entwurf | ohne Eigenschaft | Widersprüche |
+| Bereich | Kanon | Entwurf | abgeleitet | Arbeit | Vorbild | ohne Eigenschaft | Widersprüche |
 |---|---|---|---|---|---|---|---|
-| 00 Inbox | 0 | 0 | 3 | 0 | 0 | 3 | 0 |
-| Firbrook | 39 | 1450 | 1 | 1 | 1457 | 1486 | 0 |
-| Star Wars | 37 | 1 | 1 | 0 | 0 | 38 | 0 |
+| 00 Inbox | 0 | 0 | 0 | 4 | 0 | 0 | 0 |
+| Firbrook | 26 | 13 | 1452 | 1 | 1 | 40 | 0 |
+| Star Wars | 37 | 0 | 1 | 1 | 0 | 0 | 0 |
 
 ## Bedeutung
 
 - **kanon** – maßgeblich – was hier steht, gilt
+- **entwurf** – Kanondokument im Entwurf – gilt, ist aber noch nicht freigegeben
 - **abgeleitet** – aus dem Kanon erzeugt oder zusammengefasst – gilt nur, soweit die Quelle es sagt
 - **arbeit** – Arbeitsstand: Pläne, Szenen, Entwürfe, Berichte, Werkzeugdaten – kein Kanon
 - **vorbild** – reale Vorbilder zur Orientierung – ausdrücklich kein Kanon
@@ -26,20 +27,21 @@ tags: [bericht, kanonstatus]
 
 | Stufe | Regel | Notizen | Beispiele |
 |---|---|---|---|
-| arbeit | 00 Inbox | 3 | [[Inbox]], [[Prüfbericht Gesamt Firbrook 2026-12-03]], [[Prüfbericht Konsistenz Firbrook 2026-12-03]] |
+| arbeit | 00 Inbox | 4 | [[Inbox]], [[Kanonstatus alle Welten 2026-12-03]], [[Prüfbericht Gesamt Firbrook 2026-12-03]] … |
 
 ## Firbrook
 
 | Stufe | Regel | Notizen | Beispiele |
 |---|---|---|---|
-| kanon | Ordner Bände/ | 39 | [[Ausnahmenregister]], [[Bauwerksbuch_Burg]], [[Bauwerksbuch_Kathedrale]] … |
+| kanon | Ordner Bände/ | 26 | [[Ausnahmenregister]], [[Bauwerksbuch_Burg]], [[Bauwerksbuch_Kathedrale]] … |
+| entwurf | Ordner Bände/; „*(Entwurf)*“ in der Überschrift | 13 | [[Buch_der_Menschen_Firbrook]], [[Fuhrparkdokument_Feuerwehr]], [[Fuhrparkdokument_Rettungsdienst]] … |
 | abgeleitet | Base (Übersicht über Notizen) | 5 | [[Bauwerke.base]], [[Ereignisse.base]], [[Feste und Bräuche.base]] … |
 | abgeleitet | Hub-Notiz der Welt | 1 | [[Firbrook]] |
-| abgeleitet | Ordner Stichworte/ (aus den Bänden erzeugt) | 1444 | [[Adlerfels-Unterstand (Gebirge)]], [[Almhütten (Gebirge)]], [[Altes Bergwerk (Candlewick)]] … |
+| abgeleitet | Ordner Stichworte/ (aus den Bänden erzeugt) | 1446 | [[Adlerfels-Unterstand (Gebirge)]], [[Almhütten (Gebirge)]], [[Altes Bergwerk (Candlewick)]] … |
 | arbeit | Ordner Erzählen/ | 1 | [[Neue Würfeltabelle]] |
 | vorbild | Vorbildband | 1 | [[Vorbildband]] |
 
-**Kanon als Entwurf markiert** (13): gilt weiter als Kanon, nur gemeldet
+**Kanon im Entwurf** (13):
 
 - [[Buch_der_Menschen_Firbrook]] – „*(Entwurf)*“ in der Überschrift
 - [[Fuhrparkdokument_Feuerwehr]] – „*(Entwurf)*“ in der Überschrift
@@ -55,7 +57,7 @@ tags: [bericht, kanonstatus]
 - [[Vereinsbuch_Handball]] – „*(Entwurf)*“ in der Überschrift
 - [[Zahlenregister]] – „*(Entwurf)*“ in der Überschrift
 
-1444 abgeleitete Notizen tragen den Tag `entwurf`.
+1446 Notizen außerhalb des Kanons tragen ein Entwurfszeichen; es zählt dort nicht (Entwurf gibt es nur bei Kanon).
 
 ## Star Wars
 

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00303
 welt: "[[Firbrook]]"
 aliases: ["Pfarrer Ciarán Lebrun", "FB-P-00303"]

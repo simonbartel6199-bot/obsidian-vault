@@ -1,5 +1,6 @@
 ---
 typ: pass
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Bealach an t-Salainn"]
 liegt_in: ["[[Gebirge]]"]

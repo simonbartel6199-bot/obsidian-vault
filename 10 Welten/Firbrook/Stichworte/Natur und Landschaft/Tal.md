@@ -1,5 +1,6 @@
 ---
 typ: zone
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Talboden", "Kessel"]
 liegt_in: ["[[Firbrook]]"]

@@ -1,5 +1,6 @@
 ---
 typ: organisation
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Hochschule", "Isla-Hochschule für Theologie"]
 art: Hochschule

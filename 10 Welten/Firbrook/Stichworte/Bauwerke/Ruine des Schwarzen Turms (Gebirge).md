@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Ruine des Schwarzen Turms", "Schwarzer Turm"]
 liegt_in: "[[Gebirge]]"

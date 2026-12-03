@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-54", "Roter Turm"]
 liegt_in: "[[Neustadt]]"

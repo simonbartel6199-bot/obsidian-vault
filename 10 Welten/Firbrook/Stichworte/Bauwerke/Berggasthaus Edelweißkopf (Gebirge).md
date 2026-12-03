@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Berggasthaus Edelweißkopf"]
 liegt_in: ["[[Gebirge]]"]

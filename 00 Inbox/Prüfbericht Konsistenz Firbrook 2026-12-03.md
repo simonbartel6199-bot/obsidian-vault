@@ -1,5 +1,6 @@
 ---
 typ: pruefbericht
+dokumentart: arbeit
 welt: "[[Firbrook]]"
 tags: [pruefbericht, konsistenz]
 datum: 2026-12-03

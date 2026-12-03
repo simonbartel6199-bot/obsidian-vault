@@ -1,5 +1,6 @@
 ---
 typ: fest
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "2. Wochenende im Juli, Samstag und Sonntag ab 11:00"

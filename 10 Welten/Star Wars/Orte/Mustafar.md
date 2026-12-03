@@ -1,5 +1,6 @@
 ---
 typ: "ort"
+dokumentart: kanon
 ortstyp: "Planet"
 welt: "[[Star Wars]]"
 liegt_in: 

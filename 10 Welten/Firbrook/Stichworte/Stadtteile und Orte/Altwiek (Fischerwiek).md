@@ -1,5 +1,6 @@
 ---
 typ: teilgebiet
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Altwiek"]
 liegt_in: "[[Fischerwiek]]"

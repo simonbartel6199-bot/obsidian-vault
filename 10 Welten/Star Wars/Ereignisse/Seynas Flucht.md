@@ -1,5 +1,6 @@
 ---
 typ: "ereignis"
+dokumentart: kanon
 welt: "[[Star Wars]]"
 zeitpunkt: "Seyna 16 J. / Morvaan 36 J."
 ort: 

@@ -1,5 +1,6 @@
 ---
 typ: viertel
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Bàgh nan Iasgairean", "die Wiek", "West"]
 liegt_in: "[[Firbrook]]"

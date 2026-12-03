@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00002
 welt: "[[Firbrook]]"
 aliases: ["Aodh", "FB-P-00002"]

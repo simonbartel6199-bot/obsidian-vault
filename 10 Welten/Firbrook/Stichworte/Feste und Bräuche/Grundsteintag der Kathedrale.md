@@ -1,5 +1,6 @@
 ---
 typ: brauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Grundsteintag", "Viehtrieb über den Domplatz"]
 wann: "9. Mai, 12 Uhr; 9. Mai"

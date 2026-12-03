@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00035
 welt: "[[Firbrook]]"
 aliases: ["Baudri", "FB-P-00035"]

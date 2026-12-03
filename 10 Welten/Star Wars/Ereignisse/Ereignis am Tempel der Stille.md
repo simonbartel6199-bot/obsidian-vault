@@ -1,5 +1,6 @@
 ---
 typ: "ereignis"
+dokumentart: kanon
 welt: "[[Star Wars]]"
 zeitpunkt: "Morvaan 14 J."
 ort: "[[Tempel der Stille]]"

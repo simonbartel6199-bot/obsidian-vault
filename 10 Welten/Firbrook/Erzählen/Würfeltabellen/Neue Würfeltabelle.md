@@ -1,5 +1,6 @@
 ---
 typ: wuerfeltabelle
+dokumentart: arbeit
 tabelle:
 art:
 sperre: 5

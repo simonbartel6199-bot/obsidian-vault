@@ -1,5 +1,6 @@
 ---
 typ: zeitleiste
+dokumentart: kanon
 welt: "[[Star Wars]]"
 tags: [zeitleiste]
 ---

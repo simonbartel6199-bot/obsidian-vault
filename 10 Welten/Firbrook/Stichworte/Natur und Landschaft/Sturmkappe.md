@@ -1,5 +1,6 @@
 ---
 typ: gipfel
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Ceann na Stoirme"]
 liegt_in: ["[[Gebirge]]"]

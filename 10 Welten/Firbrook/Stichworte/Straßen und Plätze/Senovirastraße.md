@@ -1,5 +1,6 @@
 ---
 typ: straße
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Ostachse"]
 liegt_in: ["[[Unterstadt]]", "[[Kirchacker]]"]

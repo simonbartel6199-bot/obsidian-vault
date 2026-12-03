@@ -1,5 +1,6 @@
 ---
 typ: naturdenkmal
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Fischerwiek]]", "[[Tal]]"]

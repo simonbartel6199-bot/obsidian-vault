@@ -1,5 +1,6 @@
 ---
 typ: gipfel
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Binnean na Learaig"]
 liegt_in: ["[[Gebirge]]"]

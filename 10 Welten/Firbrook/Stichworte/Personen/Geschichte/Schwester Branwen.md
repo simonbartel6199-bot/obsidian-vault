@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00172
 welt: "[[Firbrook]]"
 aliases: ["Branwen", "FB-P-00172"]

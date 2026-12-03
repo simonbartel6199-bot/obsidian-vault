@@ -1,5 +1,6 @@
 ---
 typ: welt
+dokumentart: abgeleitet
 aliases: ["Allt a' Ghiuthais", Weihnachtsstadt, Weihnachtstadt]
 tags: [welt, firbrook]
 ---

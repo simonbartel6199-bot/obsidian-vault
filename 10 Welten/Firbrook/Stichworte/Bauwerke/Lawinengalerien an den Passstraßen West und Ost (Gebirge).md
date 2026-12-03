@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-47", "Lawinengalerien an den Passstraßen West und Ost"]
 liegt_in: "[[Gebirge]]"

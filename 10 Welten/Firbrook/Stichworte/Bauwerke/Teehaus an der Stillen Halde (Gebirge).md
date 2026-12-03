@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Teehaus an der Stillen Halde"]
 liegt_in: ["[[Gebirge]]"]

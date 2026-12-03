@@ -1,5 +1,6 @@
 ---
 typ: organisation
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Kloster", "Abtei", "Abtei St. Johannes im Tal", "Konvent"]
 art: Kloster

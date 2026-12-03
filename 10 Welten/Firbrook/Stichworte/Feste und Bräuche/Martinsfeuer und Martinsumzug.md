@@ -1,5 +1,6 @@
 ---
 typ: fest
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Martinsfeuer", "Martinsumzug"]
 wann: "11. November ab 17:00"

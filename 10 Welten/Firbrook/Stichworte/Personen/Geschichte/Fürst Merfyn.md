@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00083
 welt: "[[Firbrook]]"
 aliases: ["Merfyn", "FB-P-00083"]

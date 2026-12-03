@@ -1,5 +1,6 @@
 ---
 typ: gewässer
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Lochan an Fhlùir Bhàin"]
 liegt_in: ["[[Gebirge]]"]

@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Der Raubritter vom Pilgrims Pass"]
 zeit: "1203–1205"

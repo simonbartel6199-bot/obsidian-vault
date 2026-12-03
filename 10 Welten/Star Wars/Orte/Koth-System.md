@@ -1,5 +1,6 @@
 ---
 typ: "ort"
+dokumentart: kanon
 ortstyp: "System"
 welt: "[[Star Wars]]"
 liegt_in: "Outer Rim"

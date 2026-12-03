@@ -1,5 +1,6 @@
 ---
 typ: "lore"
+dokumentart: kanon
 welt: "[[Star Wars]]"
 aliases:
   - "Rule of Two"

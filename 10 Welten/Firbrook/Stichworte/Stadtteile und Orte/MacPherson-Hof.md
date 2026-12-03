@@ -1,5 +1,6 @@
 ---
 typ: hof
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Tal]]"]

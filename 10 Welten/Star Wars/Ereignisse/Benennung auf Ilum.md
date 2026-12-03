@@ -1,5 +1,6 @@
 ---
 typ: "ereignis"
+dokumentart: kanon
 welt: "[[Star Wars]]"
 zeitpunkt: "Seyna 17 J."
 ort: "[[Ilum]]"

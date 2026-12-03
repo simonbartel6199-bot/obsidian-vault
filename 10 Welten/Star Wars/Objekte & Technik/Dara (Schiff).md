@@ -1,5 +1,6 @@
 ---
 typ: "objekt"
+dokumentart: kanon
 objekttyp: "Raumschiff"
 welt: "[[Star Wars]]"
 besitzer: "[[Tolan Vesk]]"

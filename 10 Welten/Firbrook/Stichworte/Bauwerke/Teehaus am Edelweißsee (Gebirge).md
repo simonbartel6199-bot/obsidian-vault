@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Teehaus am Edelweißsee"]
 liegt_in: ["[[Gebirge]]"]

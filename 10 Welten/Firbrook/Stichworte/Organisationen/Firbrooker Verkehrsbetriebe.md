@@ -1,5 +1,6 @@
 ---
 typ: organisation
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["FVB", "Verkehrsbetriebe"]
 art: Unternehmen

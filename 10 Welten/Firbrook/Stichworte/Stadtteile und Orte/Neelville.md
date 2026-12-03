@@ -1,5 +1,6 @@
 ---
 typ: dorf
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: "[[Firbrook]]"

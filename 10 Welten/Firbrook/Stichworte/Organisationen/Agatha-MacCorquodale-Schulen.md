@@ -1,5 +1,6 @@
 ---
 typ: organisation
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["die MacCorquodale", "Schulzentrum", "MacCorquodale-Gymnasium", "MacCorquodale-Realschule", "Grundschule Fischerwiek"]
 art: Schule

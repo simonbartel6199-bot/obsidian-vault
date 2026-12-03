@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-10", "Stadtmauer mit vier Stadttoren"]
 liegt_in: "[[Neustadt]]"

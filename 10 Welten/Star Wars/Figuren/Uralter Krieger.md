@@ -1,5 +1,6 @@
 ---
 typ: "figur"
+dokumentart: kanon
 welt: "[[Star Wars]]"
 aliases:
   - "Uralter Antagonist"

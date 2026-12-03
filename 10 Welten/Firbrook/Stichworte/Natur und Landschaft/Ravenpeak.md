@@ -1,5 +1,6 @@
 ---
 typ: gipfel
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Binnean an Fhithich"]
 liegt_in: ["[[Gebirge]]"]

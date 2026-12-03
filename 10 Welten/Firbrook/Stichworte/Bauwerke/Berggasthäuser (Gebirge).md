@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-49", "Berggasthäuser"]
 liegt_in: "[[Gebirge]]"

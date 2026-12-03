@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-19", "Volkshochschule"]
 liegt_in: "[[Neustadt]]"

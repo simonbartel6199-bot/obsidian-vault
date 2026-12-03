@@ -1,5 +1,6 @@
 ---
 typ: gipfel
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Adharc na h-Eighe"]
 liegt_in: ["[[Gebirge]]"]

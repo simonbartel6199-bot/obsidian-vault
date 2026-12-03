@@ -1,5 +1,6 @@
 ---
 typ: "objekt"
+dokumentart: kanon
 objekttyp: "Holocron"
 welt: "[[Star Wars]]"
 besitzer: 

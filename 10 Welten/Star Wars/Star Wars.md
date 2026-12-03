@@ -1,5 +1,6 @@
 ---
 typ: welt
+dokumentart: kanon
 aliases: ["Star Wars – Originalgeschichte", "Star-Wars-Geschichte"]
 tags: [welt]
 ---

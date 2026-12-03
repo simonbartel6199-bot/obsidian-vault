@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-07", "Kathedrale St. Nikolaus"]
 liegt_in: "[[Neustadt]]"

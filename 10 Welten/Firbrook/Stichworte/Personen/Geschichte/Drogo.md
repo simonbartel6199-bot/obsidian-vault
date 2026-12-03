@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00062
 welt: "[[Firbrook]]"
 aliases: ["Drogo le Noir", "FB-P-00062"]

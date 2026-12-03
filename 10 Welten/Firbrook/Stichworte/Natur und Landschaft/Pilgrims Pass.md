@@ -1,5 +1,6 @@
 ---
 typ: pass
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Bealach an Taistealaich"]
 liegt_in: ["[[Gebirge]]", "[[Glenhaven]]"]

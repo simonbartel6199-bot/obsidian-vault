@@ -1,5 +1,6 @@
 ---
 typ: gewässer
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Allt a' Ghiuthais"]
 liegt_in: ["[[Gebirge]]", "[[Tal]]"]

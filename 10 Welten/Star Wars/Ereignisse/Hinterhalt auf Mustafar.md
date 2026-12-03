@@ -1,5 +1,6 @@
 ---
 typ: "ereignis"
+dokumentart: kanon
 welt: "[[Star Wars]]"
 zeitpunkt: "vor Morvaans Aufstieg"
 ort: "[[Mustafar]]"

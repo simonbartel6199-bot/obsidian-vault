@@ -1,5 +1,6 @@
 ---
 typ: "fraktion"
+dokumentart: kanon
 welt: "[[Star Wars]]"
 sitz: 
 aliases: []

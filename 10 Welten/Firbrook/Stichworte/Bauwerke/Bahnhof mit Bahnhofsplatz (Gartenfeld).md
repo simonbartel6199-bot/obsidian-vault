@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-23", "Bahnhof mit Bahnhofsplatz"]
 liegt_in: "[[Gartenfeld]]"

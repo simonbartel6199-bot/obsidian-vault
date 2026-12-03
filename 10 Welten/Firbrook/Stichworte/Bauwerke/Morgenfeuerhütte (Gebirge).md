@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Morgenfeuerhütte"]
 liegt_in: ["[[Gebirge]]"]

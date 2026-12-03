@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00350
 welt: "[[Firbrook]]"
 aliases: ["Kelly Bancroft", "FB-P-00350"]

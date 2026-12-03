@@ -1,5 +1,6 @@
 ---
 typ: organisation
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Feuerwehr", "Stadtwehr", "Florian Firbrook"]
 art: Feuerwehr

@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Andekamsbrücke"]
 liegt_in: "[[Gebirge]]"
