@@ -11,8 +11,8 @@ Die drei Profiligen, in denen die Vereine aus Firbrook spielen: Fußball, Handba
 - Playoffs der besten 8, danach Finale (Ausnahme: Handball, Kapitel 2)
 - Nachwuchs: jede Liga hat eigene Regeln; Fußball über ein Draft-System, in dem die schwächsten Teams zuerst wählen, Handball ohne Draft über Ausbildungsentschädigung und Eigengewächs-Quote (Kapitel 2)
 - Das Land hat keinen Namen; Liganamen haben daher keinen Landesbezug
-- **Lizenzen:** Ein Platz in der Liga hängt an einer Lizenz. Gibt ein Verein seine Lizenz ab oder verliert sie, rückt ein anderer Verein nach. *(Entwurf)*
-- **Unterbau:** Unter den Profiligen gibt es Amateur- und Breitensport in den Vereinen; ohne Breitensport kein Spitzensport. *(Entwurf, Aufbau offen)*
+- **Lizenzen:** Ein Platz in der Liga hängt an einer Lizenz. Gibt ein Verein seine Lizenz ab oder verliert sie, rückt ein anderer Verein nach.
+- **Unterbau:** Unter den Profiligen gibt es Amateur- und Breitensport in den Vereinen; ohne Breitensport kein Spitzensport.
 
 ## Kapitel 1 · National Football League (NFL) – Fußball
 
@@ -188,7 +188,7 @@ Ohne Handballverein in der NHL: Corrbridge und Belmaris. Conferences nach Himmel
 
 15 Spiele, 15 Mannschaften scheiden aus. Erste müssen dreimal gewinnen, Zweite viermal, Dritte und Vierte fünfmal.
 
-### Nachwuchs *(Entwurf)*
+### Nachwuchs
 
 Kein Draft. Nach dem Vorbild der Richtlinie zur Ausbildungskostenentschädigung der Handball-Bundesliga, mit eigener Eigengewächs-Quote.
 
