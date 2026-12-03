@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr um 1935 · Rustikalstil, Feldstein und Rundholz · Glenhaven, Nordseite der Hauptstraße am Dorfplatz
+Baujahr um 1935 · Rustikalstil, Feldstein und Rundholz · Glenhaven, Nordseite der Hauptstraße am Dorfplatz · Blandovikastraße 13
 
 ## Stichworte
 - 1932–1938 · Mit der Rennstrecke: Die Rennen bringen Gäste ins Dorf.
@@ -29,7 +29,7 @@ Baujahr um 1935 · Rustikalstil, Feldstein und Rundholz · Glenhaven, Nordseite 
 - Zierrat: geschnitzte Holzlettern über dem Portal, Laternen aus Schmiedeeisen am Vorbau, Fahnenmast vor dem Haus, Blumenkästen an allen Fenstern.
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Malvina Ó Dubhghaill]]
+- [[Glenhaven]] · [[Malvina Ó Dubhghaill]] · [[Blandovikastraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

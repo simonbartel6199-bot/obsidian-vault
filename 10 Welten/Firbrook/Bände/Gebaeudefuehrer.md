@@ -3394,8 +3394,8 @@ Zusammen rund **43** Stellplätze für die Einsatzkräfte.
 - **Obergeschoss:** Backstein mit Pilastern aus Sandstein und angedeuteten ionischen Kapitellen, Eckquader; über jedem Tor ein Fenster, vorn wie hinten, mit Ohrenrahmen, Schlussstein, Sohlbank auf Konsolen und Verdachung im Wechsel Dreieck und Segment, davor Balkonette aus Eisen.
 - **Hauptgesims:** kräftig, mit großen Konsolen und Zahnschnitt, darüber eine Kupferrinne mit Patina.
 - **Dach:** Satteldach aus Schiefer; auf dem First ein Kamm aus Gusseisen mit Lilienspitzen und Ringen; an den Schmalseiten Giebel aus Backstein, die Schrägen mit Sandstein abgedeckt und mit Krabben besetzt, auf jeder Giebelspitze ein Knauf mit goldener Spitze, an den Fußpunkten Steinkugeln. Hinter dem Uhrenturm ist das Dach ausgespart, dort liegt ein Balkon mit Balustrade, sodass der Turm frei steht.
-- **Uhrenturm:** in der Mitte der Front, teilt die Halle außen in **zwei** Hälften; Sockel bis zum Fachwerk in Rustika, an beiden Seiten weiße Säulen; zwischen Durchfahrtstor und Fachwerk das Wappen der Wehr in einer Kartusche aus Sandstein *(Wappen offen)*; darüber das Fachwerk des Viertels mit Uhren auf allen **vier** Seiten; in der Rückwand eine Tür zum Balkon.
-- **Turmhelm:** Schiefer auf einem Kranzgesims mit Konsolen; an den vier Ecken Fialen aus Sandstein mit Krabben und goldenem Knauf, die Grate mit kupfernen Grateisen und Krabben, auf jeder Helmseite eine kleine Gaube mit Dreiecksgiebel; oben Turmkugel aus Gold, Windrose und Wetterfahne *(Motiv offen)*.
+- **Uhrenturm:** in der Mitte der Front, teilt die Halle außen in **zwei** Hälften; Sockel bis zum Fachwerk in Rustika, an beiden Seiten weiße Säulen; zwischen Durchfahrtstor und Fachwerk das Wappen der Wehr in einer Kartusche aus Sandstein: in Rot ein goldener Raupenhelm über zwei gekreuzten silbernen Beilen, im Schildfuß ein silberner Wellenbalken; darüber das Fachwerk des Viertels mit Uhren auf allen **vier** Seiten; in der Rückwand eine Tür zum Balkon.
+- **Turmhelm:** Schiefer auf einem Kranzgesims mit Konsolen; an den vier Ecken Fialen aus Sandstein mit Krabben und goldenem Knauf, die Grate mit kupfernen Grateisen und Krabben, auf jeder Helmseite eine kleine Gaube mit Dreiecksgiebel; oben Turmkugel aus Gold, Windrose und Wetterfahne mit der Handdruckspritze von 1862, gezogen von zwei Männern.
 
 **Signal- und Funktechnik.**
 - **Rundumleuchten:** am Schlussstein über jedem Hallentor zum Vorplatz, senkrecht an der Wand, die Haube nach vorn: eine klassische rote Rundumleuchte mit Glashaube und drehendem Spiegel, keine LED; sie leuchtet nur, wenn das Fahrzeug ihres Stellplatzes ausrückt, geschaltet mit dem Tortaster.
@@ -3417,7 +3417,7 @@ Zusammen rund **43** Stellplätze für die Einsatzkräfte.
 - **Erdgeschoss:** Backstein mit **elf** roten Falttoren unter Sandsteinbögen (Kassetten, Sprossenfenster im Bogenfeld, Schlussstein), dazwischen weiße Säulen bis zum weißen Gurtgesims mit Konsolfries.
 - **Kniestock:** rot-weißes Fachwerk, leicht vorkragend, mit Andreaskreuzen; über jedem Tor ein Sprossenfenster mit ochsenblutroten Klappläden.
 - **Dach:** Schiefer mit Firstkamm aus Gusseisen und Kupferrinnen; es läuft über die Enden der Halle hinaus und verschneidet sich mit den Dächern von Nord- und Südflügel, ohne eigene Giebel.
-- **Mitte:** über dem sechsten Tor ein Zwerchgiebel in Fachwerk mit Uhr, darunter eine Kartusche aus Sandstein mit goldener Tafel *(Inschrift offen)*; auf dem First ein Dachreiter in Fachwerk mit Schieferhaube, Kugel und Fahne.
+- **Mitte:** über dem sechsten Tor ein Zwerchgiebel in Fachwerk mit Uhr, darunter eine Kartusche aus Sandstein mit goldener Tafel: „Abrollbehälterhalle · erbaut 1965“; auf dem First ein Dachreiter in Fachwerk mit Schieferhaube, Kugel und Fahne.
 - **Rückseite:** zur Straße Backstein mit Lisenen, Rundbogenfenstern und einer Tür in der Mitte.
 
 **Der Südflügel.** Das jüngste Gebäude, vor allem Beaux-Arts.
@@ -3425,10 +3425,10 @@ Zusammen rund **43** Stellplätze für die Einsatzkräfte.
 - **Tore:** zum Hof **vier** rote Falttore unter Bögen aus Keilsteinen, auf dem Schlussstein ein goldener Ring.
 - **Fenster:** im Obergeschoss mit Ohrenrahmen und Verdachung im Wechsel Dreieck und Segment, mit Balkonetten aus Eisen; zur Außenseite im Erdgeschoss Rundbogenfenster.
 - **Dach:** umlaufende Balustrade auf dem Konsolgesims mit Vasen auf den Ecken; Mansarddach aus Schiefer mit kupfernem Firstgitter, in der Mansarde abwechselnd Fenstergauben mit Segmentgiebel und Ochsenaugen mit Kupferhaube.
-- **Portale:** an beiden Stirnseiten ein Portal mit Säulen, Kartusche und goldener Tafel *(Inschrift offen)*.
+- **Portale:** an beiden Stirnseiten ein Portal mit Säulen, Kartusche und goldener Tafel: im Norden „Freiwillige Feuerwehr Firbrook · gegründet 1862“, im Süden „Gott zur Ehr, dem Nächsten zur Wehr“.
 
 **Tankstelle.** Im Stil des Südflügels.
-- **Überdachung:** auf **vier** Pfeilern aus hellem Sandstein mit Rustika und angedeuteten ionischen Kapitellen ein Konsolgesims mit Balustrade, darüber ein flaches Dach mit Kupferblech; lichte Höhe **ca. 4,5 m**, sodass auch die höchsten Fahrzeuge darunter passen; an der Stirn zum Hof eine Kartusche mit goldener Tafel *(Inschrift offen)*.
+- **Überdachung:** auf **vier** Pfeilern aus hellem Sandstein mit Rustika und angedeuteten ionischen Kapitellen ein Konsolgesims mit Balustrade, darüber ein flaches Dach mit Kupferblech; lichte Höhe **ca. 4,5 m**, sodass auch die höchsten Fahrzeuge darunter passen; an der Stirn zum Hof eine Kartusche mit goldener Tafel: „Dem Nächsten zur Wehr“.
 - **Zapfinsel:** auf einem Sockel aus Sandstein eine Zapfsäule für Diesel und eine für AdBlue, in Rot mit Messingbeschlägen und einer Laterne aus Messing darüber; der Tank liegt unterirdisch.
 - **Boden:** Feinsteinzeug wie in der Halle, mit Rinne und Abscheider.
 
@@ -3440,7 +3440,7 @@ Zusammen rund **43** Stellplätze für die Einsatzkräfte.
 
 **Innen.** Räume, Ausstattung, Stellplätze und Alarmweg stehen im Dienstgebäudebuch.
 
-Fahrzeuge, Rufnamen und Abrollbehälter stehen im Fuhrparkdokument und im Organisationsband Feuerwehr; Wappen der Wehr, Inschriften und Wetterfahne *(offen)*.
+Fahrzeuge, Rufnamen und Abrollbehälter stehen im Fuhrparkdokument und im Organisationsband Feuerwehr; Wappen, Inschriften und Wetterfahne stehen oben.
 
 ### ST-43 · Kirche mit Kirchhof · **C**
 
@@ -4498,7 +4498,7 @@ An der Main Street ist etwa die Hälfte Holzhäuser, meist die schmaleren; die b
 - **Obergeschoss:** Schulungs- und Aufenthaltsraum für die Löschgruppe mit Teeküche, darüber im Turm die Glocke.
 - **Fassade:** gelber Backstein, Pilaster an den Ecken, Tor und Fenster unter Segmentbögen mit Schlusssteinen aus Kalkstein; im Fries über dem Tor die Lettern „FEUERWEHR“ in Rot; Kranzgesims auf Konsolen, darüber die Attika mit Kalksteinabdeckung.
 - **Schlauchtürmchen:** über der Halle, **3 × 3 m**, bis **ca. 17 m**, mit Pyramidendach aus Blech, offener Glockenstube und Wetterfahne.
-- **Zierrat:** rote Laternen am Tor, eine Sirene auf dem Dach, an der Seitenwand ein gemaltes Wappen der Löschgruppe *(offen)*; im Advent ein Kranz über dem Tor und Lichter am Türmchen.
+- **Zierrat:** rote Laternen am Tor, eine Sirene auf dem Dach, an der Seitenwand ein gemaltes Wappen der Löschgruppe: in Schwarz eine goldene Grubenlampe zwischen zwei gekreuzten silbernen Beilen; im Advent ein Kranz über dem Tor und Lichter am Türmchen.
 
 
 ## Abschluss Teil 4

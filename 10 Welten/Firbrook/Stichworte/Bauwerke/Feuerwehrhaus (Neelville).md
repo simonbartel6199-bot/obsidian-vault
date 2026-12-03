@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr 1897 · alpenländisch, gemauertes Erdgeschoss und Blockbau-Obergeschoss, mit Lüftlmalerei · Neelville, am Anger
+Baujahr 1897 · alpenländisch, gemauertes Erdgeschoss und Blockbau-Obergeschoss, mit Lüftlmalerei · Neelville, am Anger · Matugenaplatz 18
 
 ## Stichworte
 - 1897 · Das Feuerwehrhaus: Nach dem Brand von 1755 gründet das Dorf eine eigene Wehr.
@@ -31,7 +31,7 @@ Baujahr 1897 · alpenländisch, gemauertes Erdgeschoss und Blockbau-Obergeschoss
 - Zierrat: über den Toren ein gemaltes Schriftband „FEUERWEHR“ mit Ranken, Wappen im Giebel, schmiedeeiserne Laternen zwischen den Toren, Fahnenmast an der Ausfahrt.
 
 ## Verbunden mit
-- [[Neelville]] · [[Freiwillige Feuerwehr Neelville]] · [[Laoghaire Ó Conchobhair]]
+- [[Neelville]] · [[Freiwillige Feuerwehr Neelville]] · [[Laoghaire Ó Conchobhair]] · [[Matugenaplatz]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

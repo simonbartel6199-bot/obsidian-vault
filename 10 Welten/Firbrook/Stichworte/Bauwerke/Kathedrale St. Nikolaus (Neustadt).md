@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1248–1486, Kuppel 1618–1626, barocke Ausstattung 1715–1748 · außen Hochgotik mit drei Westtürmen und einer Kuppel über der Vierung, in der Gotik und Barock verschmelzen, innen Barock; heller Kalkstein, Zier aus warmgelbem Sandstein, Sockel aus Granit, Dächer aus bunt glasierten Ziegeln, Kuppel aus Kupfer · Neustadt, gerade Ostseite des Hauptplatzes, Westbau zum Platz, Chor nach Osten
+Baujahre 1248–1486, Kuppel 1618–1626, barocke Ausstattung 1715–1748 · außen Hochgotik mit drei Westtürmen und einer Kuppel über der Vierung, in der Gotik und Barock verschmelzen, innen Barock; heller Kalkstein, Zier aus warmgelbem Sandstein, Sockel aus Granit, Dächer aus bunt glasierten Ziegeln, Kuppel aus Kupfer · Neustadt, gerade Ostseite des Hauptplatzes, Westbau zum Platz, Chor nach Osten · Hauptplatz 11
 
 ## Stichworte
 - 9. Mai 1248 · Grundstein: Am Tag der Übertragung des heiligen Nikolaus legen Bischof Camulogenos und Iantumara den Grundstein; Baumeister Vepotalos plant den Bau und beginnt mit der Krypta, bewusst schlicht, weshalb sie romanisch wirkt.
@@ -35,7 +35,7 @@ Baujahre 1248–1486, Kuppel 1618–1626, barocke Ausstattung 1715–1748 · au�
 - 1887 · Der Mädchenchor: Eirlys MacGillivray, Lehrerin an der Klosterschule, gründet den Mädchenchor des Doms, den ersten im Tal.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Bistum Allt a' Ghiuthais]] · [[Baumeister Lorcan]] · [[Bischof Aled]] · [[Bischof Camulogenos]] · [[Bischof Cormac]] · [[Catriona Basset]] · [[Cattavo]] · [[Céleste]] · [[Dombaumeister Maredudd]] · [[Dombaumeister Tomos]] · [[Eirlys MacGillivray]] · [[Fürstin Rhiannon]] · [[Glockengießer Madoc]] · [[Iantumara]] · [[Meister Gwilyn]] · [[Meister Peredur]] · [[Orgelbauer Ivor]] · [[Uxela]] · [[Vepotalos]] · [[Évrard]] · [[Neujahrsgeläut]] · [[Adventskonzerte]] · [[Heilige Nacht]] · [[Nikolausruf]] · [[Grundsteintag der Kathedrale]]
+- [[Neustadt]] · [[Bistum Allt a' Ghiuthais]] · [[Baumeister Lorcan]] · [[Bischof Aled]] · [[Bischof Camulogenos]] · [[Bischof Cormac]] · [[Catriona Basset]] · [[Cattavo]] · [[Céleste]] · [[Dombaumeister Maredudd]] · [[Dombaumeister Tomos]] · [[Eirlys MacGillivray]] · [[Fürstin Rhiannon]] · [[Glockengießer Madoc]] · [[Iantumara]] · [[Meister Gwilyn]] · [[Meister Peredur]] · [[Orgelbauer Ivor]] · [[Uxela]] · [[Vepotalos]] · [[Évrard]] · [[Hauptplatz]] · [[Neujahrsgeläut]] · [[Adventskonzerte]] · [[Heilige Nacht]] · [[Nikolausruf]] · [[Grundsteintag der Kathedrale]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

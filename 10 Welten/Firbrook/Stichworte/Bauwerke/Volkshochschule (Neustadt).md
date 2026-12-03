@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre um 1460, Fachwerkgeschoss um 1590 · Steinhaus mit Fachwerkobergeschoss, wie die Fachwerkgassen · Neustadt, an einem der kleinen Plätze
+Baujahre um 1460, Fachwerkgeschoss um 1590 · Steinhaus mit Fachwerkobergeschoss, wie die Fachwerkgassen · Neustadt, an einem der kleinen Plätze · Litumaraplatz 6
 
 ## Stichworte
 - um 1460 · Das erste Zunfthaus der Säumer: Kurz nach der Gründung der Zünfte kaufen die Säumer ein Steinhaus und richten im Erdgeschoss ihre Stube ein.
@@ -33,7 +33,7 @@ Baujahre um 1460, Fachwerkgeschoss um 1590 · Steinhaus mit Fachwerkobergeschoss
 - Dach: naturrote Biberschwanzziegel, Schleppgauben; der Turmhelm aus Schiefer mit Wetterfahne.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Isla]] · [[Isobel]] · [[Tourist-Information (Neustadt)]] · [[Isla-Hochschule]]
+- [[Neustadt]] · [[Isla]] · [[Isobel]] · [[Tourist-Information (Neustadt)]] · [[Litumaraplatz]] · [[Isla-Hochschule]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

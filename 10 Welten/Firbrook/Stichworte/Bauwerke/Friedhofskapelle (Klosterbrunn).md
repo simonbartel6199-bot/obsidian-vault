@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1872 · neugotische Doppelkapelle aus honigfarbenem Kalkstein, passend zu den Steincottages von Klosterbrunn · Klosterbrunn, im Hauptfriedhof
+Baujahre 1872 · neugotische Doppelkapelle aus honigfarbenem Kalkstein, passend zu den Steincottages von Klosterbrunn · Klosterbrunn, im Hauptfriedhof · Haworthstraße 2
 
 ## Stichworte
 - 1872 · Der Hauptfriedhof: Die Kirchhöfe in der Stadt sind voll.
@@ -30,7 +30,7 @@ Baujahre 1872 · neugotische Doppelkapelle aus honigfarbenem Kalkstein, passend 
 - Umfeld: vor dem Bau ein Vorplatz mit Kalksteinplatten, gerahmt von Eiben; die Wege des Friedhofs laufen auf die Durchfahrt zu.
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Cuthbert Haworth]]
+- [[Klosterbrunn]] · [[Cuthbert Haworth]] · [[Haworthstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

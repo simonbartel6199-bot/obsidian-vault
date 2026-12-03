@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr 1901 · eigener Mischstil des Bahnhofs, Neorenaissance und Neobarock mit Beaux-Arts, in Eisen und Glas freier; heller Kalkstein über Granit, Bänder aus rosa Marmor, Dach aus grünem Eisen und Glas · Gartenfeld, südöstlich der Gleishalle des Bahnhofs (ST-23) am Ende des Gleisvorfelds an Gleis 4
+Baujahr 1901 · eigener Mischstil des Bahnhofs, Neorenaissance und Neobarock mit Beaux-Arts, in Eisen und Glas freier; heller Kalkstein über Granit, Bänder aus rosa Marmor, Dach aus grünem Eisen und Glas · Gartenfeld, südöstlich der Gleishalle des Bahnhofs (ST-23) am Ende des Gleisvorfelds an Gleis 4 · Straße am Bahnhof 50
 
 ## Stichworte
 - 1901 · Der Schuppen: Mit dem neuen Bahnhof baut der Bahnbaumeister Octave Lemaire den Lokschuppen für die Dampfloks, die die Kurgäste ins Tal ziehen.
@@ -34,7 +34,7 @@ Baujahr 1901 · eigener Mischstil des Bahnhofs, Neorenaissance und Neobarock mit
 - Davor: ein Wasserkran aus grünem Eisen mit goldenem Knauf, der Kohlenbansen aus Granit und Laternen auf gusseisernen Säulen.
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Firbrooker Verkehrsbetriebe]] · [[Ciara Hadley]] · [[Hippolyte de la Haye]] · [[Octave Lemaire]] · [[Wilf Greenwood]] · [[Bahnhof mit Bahnhofsplatz (Gartenfeld)]]
+- [[Gartenfeld]] · [[Firbrooker Verkehrsbetriebe]] · [[Ciara Hadley]] · [[Hippolyte de la Haye]] · [[Octave Lemaire]] · [[Wilf Greenwood]] · [[Bahnhof mit Bahnhofsplatz (Gartenfeld)]] · [[Straße am Bahnhof]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

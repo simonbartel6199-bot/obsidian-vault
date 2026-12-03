@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1452–1470 · gotische Saalkirche aus rosa Sandstein mit Westturm, passend zum elsässischen Fachwerk ringsum · Gartenfeld, im Wohngebiet am Rand
+Baujahre 1452–1470 · gotische Saalkirche aus rosa Sandstein mit Westturm, passend zum elsässischen Fachwerk ringsum · Gartenfeld, im Wohngebiet am Rand · Proinsiasplatz 1
 
 ## Stichworte
 - 1452–1470 · Die Kirche der Gärtner: Die Gärtner vor der Stadt bauen sich eine eigene Kirche; Pfarrer Proinsias sammelt das Geld dafür, Korb für Korb auf dem Markt.
@@ -30,7 +30,7 @@ Baujahre 1452–1470 · gotische Saalkirche aus rosa Sandstein mit Westturm, pas
 - Kirchplatz: zur Straße ein kleiner Platz mit Kalksteinpflaster, 10 m tief, eine Sandsteinmauer mit Pforte um den Kirchgarten an den übrigen Seiten.
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Pfarrer Proinsias]] · [[Wohngebiet am Rand (Gartenfeld)]]
+- [[Gartenfeld]] · [[Pfarrer Proinsias]] · [[Wohngebiet am Rand (Gartenfeld)]] · [[Proinsiasplatz]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

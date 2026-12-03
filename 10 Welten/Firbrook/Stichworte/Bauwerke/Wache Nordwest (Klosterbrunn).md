@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-1864, erste Wache der Stadt · englisches Steincottage aus Kalkbruchstein, wie die Häuser des Viertels · Klosterbrunn, an der Südseite des Aubry-Rings
+1864, erste Wache der Stadt · englisches Steincottage aus Kalkbruchstein, wie die Häuser des Viertels · Klosterbrunn, an der Südseite des Aubry-Rings · Aubry-Ring 140
 
 ## Stichworte
 - 1864 · Das Spritzenhaus: Zwei Jahre nach dem Speicherbrand baut die neue Feuerwehr unter Gavin MacKinlay nahe dem Brandort ihre erste Wache, ein Steincottage wie die Häuser ringsum, mit zwei Toren und einer Glocke im Dachreiter.

@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Nordflügel und Schlauchturm um 1885, Haupthaus mit Uhrenturm um 1904, Südflügel um 1928, Abrollbehälterhalle um 1965 (ab den 1980er-Jahren für Abrollbehälter umgenutzt) · Historismus: Beaux-Arts mit Backstein-Neugotik, Nordflügel und Schlauchturm in Backstein und Fachwerk nach Art des Viertels, Südflügel als jüngster Bau ganz Beaux-Arts · Kirchacker, mitten im Stadtteil an der Ostseite des Aubry-Rings, Ausfahrt direkt auf den Aubry-Ring
+Nordflügel und Schlauchturm um 1885, Haupthaus mit Uhrenturm um 1904, Südflügel um 1928, Abrollbehälterhalle um 1965 (ab den 1980er-Jahren für Abrollbehälter umgenutzt) · Historismus: Beaux-Arts mit Backstein-Neugotik, Nordflügel und Schlauchturm in Backstein und Fachwerk nach Art des Viertels, Südflügel als jüngster Bau ganz Beaux-Arts · Kirchacker, mitten im Stadtteil an der Ostseite des Aubry-Rings, Ausfahrt direkt auf den Aubry-Ring · Aubry-Ring 337
 
 ## Stichworte
 - um 1885 · Die zweite Wache: Konrad Gebhardt baut sie mit Halle und Schlauchturm, den heutigen Nordflügel.
@@ -28,7 +28,7 @@ Nordflügel und Schlauchturm um 1885, Haupthaus mit Uhrenturm um 1904, Südflüg
 - Obergeschoss: Backstein mit Pilastern aus Sandstein und angedeuteten ionischen Kapitellen, Eckquader; über jedem Tor ein Fenster, vorn wie hinten, mit Ohrenrahmen, Schlussstein, Sohlbank auf Konsolen und Verdachung im Wechsel Dreieck und Segment, davor Balkonette aus Eisen.
 - Hauptgesims: kräftig, mit großen Konsolen und Zahnschnitt, darüber eine Kupferrinne mit Patina.
 - Dach: Satteldach aus Schiefer; auf dem First ein Kamm aus Gusseisen mit Lilienspitzen und Ringen; an den Schmalseiten Giebel aus Backstein, die Schrägen mit Sandstein abgedeckt und mit Krabben besetzt, auf jeder Giebelspitze ein Knauf mit goldener Spitze, …
-- Uhrenturm: in der Mitte der Front, teilt die Halle außen in zwei Hälften; Sockel bis zum Fachwerk in Rustika, an beiden Seiten weiße Säulen; zwischen Durchfahrtstor und Fachwerk das Wappen der Wehr in einer Kartusche aus Sandstein *(Wappen offen)*; darüber das …
+- Uhrenturm: in der Mitte der Front, teilt die Halle außen in zwei Hälften; Sockel bis zum Fachwerk in Rustika, an beiden Seiten weiße Säulen; zwischen Durchfahrtstor und Fachwerk das Wappen der Wehr in einer Kartusche aus Sandstein: in Rot ein goldener …
 - Turmhelm: Schiefer auf einem Kranzgesims mit Konsolen; an den vier Ecken Fialen aus Sandstein mit Krabben und goldenem Knauf, die Grate mit kupfernen Grateisen und Krabben, auf jeder Helmseite eine kleine Gaube mit Dreiecksgiebel; oben Turmkugel aus Gold, …
 - Rundumleuchten: am Schlussstein über jedem Hallentor zum Vorplatz, senkrecht an der Wand, die Haube nach vorn: eine klassische rote Rundumleuchte mit Glashaube und drehendem Spiegel, keine LED; sie leuchtet nur, wenn das Fahrzeug ihres Stellplatzes ausrückt, …
 - Alarmlampen: an beiden Seiten der Front zwischen Treppenhaus und Halle, senkrecht, die Haube nach vorn, je eine große rote Alarmlampe mit Glashaube und Schutzkorb; sie leuchtet bei jedem Alarm.

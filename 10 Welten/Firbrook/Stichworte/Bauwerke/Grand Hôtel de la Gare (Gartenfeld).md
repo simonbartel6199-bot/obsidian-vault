@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1899–1902 · neoflämische Renaissance des Bahnhofsviertels in ihrer reichsten Form, roter Backstein mit Bändern aus hellem Haustein, Zier aus warmgelbem Sandstein, Schiefer und vergoldetes Kupfer · Gartenfeld, Nordseite des Bahnhofsplatzes an der Westecke der De-la-Haye-Straße, schräg gegenüber dem Portal des Bahnhofs (ST-23)
+Baujahre 1899–1902 · neoflämische Renaissance des Bahnhofsviertels in ihrer reichsten Form, roter Backstein mit Bändern aus hellem Haustein, Zier aus warmgelbem Sandstein, Schiefer und vergoldetes Kupfer · Gartenfeld, Nordseite des Bahnhofsplatzes an der Westecke der De-la-Haye-Straße, schräg gegenüber dem Portal des Bahnhofs (ST-23) · Bahnhofsplatz 4
 
 ## Stichworte
 - 1899–1902 · Das Hotel am neuen Bahnhof: Gleichzeitig mit dem Kopfbahnhof entsteht an der Nordseite des Bahnhofsplatzes ein Grandhotel für die Kurgäste, die nun mit dem Zug kommen.

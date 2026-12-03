@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus Metallpaneelen in Silber und Schwarz (vorläufig), Längsseiten mit LED-Fassade, Glasfronten zum Schieben an den Rundungen, die ganze Schüssel im Boden, freistehendes Dach aus klaren ETFE-Folienkissen auf einem Seilnetz über eigenen Stützen · Unterstadt, in der Mitte des Arenaparks, Längsachse von West nach Ost
+Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus Metallpaneelen in Silber und Schwarz (vorläufig), Längsseiten mit LED-Fassade, Glasfronten zum Schieben an den Rundungen, die ganze Schüssel im Boden, freistehendes Dach aus klaren ETFE-Folienkissen auf einem Seilnetz über eigenen Stützen · Unterstadt, in der Mitte des Arenaparks, Längsachse von West nach Ost · MacIlwraithstraße 1
 
 ## Stichworte
 - 1970er · Die alte Halle: An dieser Stelle steht die Mehrzweckhalle mit Eisfläche.
@@ -35,7 +35,7 @@ Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus Metallpaneelen in 
 - Eis: Nur für Eishockey liegt Eis auf dem Glasboden, sonst nicht.
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Firbrook HK]] · [[Ailsa Ramsden]] · [[Lucia-Spiel]]
+- [[Unterstadt]] · [[Firbrook HK]] · [[Ailsa Ramsden]] · [[MacIlwraithstraße]] · [[Lucia-Spiel]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

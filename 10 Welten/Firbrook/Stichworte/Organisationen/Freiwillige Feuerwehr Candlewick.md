@@ -53,4 +53,6 @@ Eigene Freiwillige Feuerwehr des Dorfs Candlewick.
   - [[Organisationsband_Feuerwehr#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Feuerwehr#Sonderfälle]]
   - [[Organisationsband_Feuerwehr#Wiederkehrende Termine]]
+  - [[Organisationsband_Feuerwehr#Fahrzeuge]]
   - [[Organisationsband_Feuerwehr#Die Dorfwehren]]
+  - [[Organisationsband_Feuerwehr#Wappen_Feuerwehr.svg]]

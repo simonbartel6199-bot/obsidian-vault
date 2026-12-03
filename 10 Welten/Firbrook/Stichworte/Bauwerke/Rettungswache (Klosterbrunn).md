@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1914 · später Jugendstil wie die jüngeren Pavillons des Krankenhauses, mit dem reichen Schmuck der älteren; heller Kalkstein, Putz in warmem Weiß, Majolika, Eisen und Glas, Mansarddach aus Schiefer, Turmhaube aus Kupfer · Klosterbrunn, östlich des Krankenhauses am Mühlkanal
+Baujahre 1914 · später Jugendstil wie die jüngeren Pavillons des Krankenhauses, mit dem reichen Schmuck der älteren; heller Kalkstein, Putz in warmem Weiß, Majolika, Eisen und Glas, Mansarddach aus Schiefer, Turmhaube aus Kupfer · Klosterbrunn, östlich des Krankenhauses am Mühlkanal · Ó-Ceallaigh-Straße 1
 
 ## Stichworte
 - 1914 · Die Krankenwagenhalle: Lorna Ogilvy baut für das Krankenhaus eine Durchfahrtshalle für die Krankenwagen, damals noch mit Pferden, darüber Wohnungen für die Fahrer.
@@ -35,7 +35,7 @@ Baujahre 1914 · später Jugendstil wie die jüngeren Pavillons des Krankenhause
 - Turm: über dem First eine Turmstube aus Kalkstein von 5 × 5 m mit vier Zifferblättern aus Kupfer und Gold, darüber eine geschweifte Kupferhaube mit offener Laterne und einer Spitze mit vergoldetem Stern.
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Rettungsdienst der Stadt]] · [[Lorna Ogilvy]] · [[Mühlkanal]] · [[Weihnachtsessen auf der Rettungswache]]
+- [[Klosterbrunn]] · [[Rettungsdienst der Stadt]] · [[Lorna Ogilvy]] · [[Mühlkanal]] · [[Ó-Ceallaigh-Straße]] · [[Weihnachtsessen auf der Rettungswache]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

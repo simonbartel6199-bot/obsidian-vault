@@ -67,6 +67,7 @@ Kanal, 8 m, Seitenarm der Firwater · durch den inneren Teil der Stadt
   - [[Geschichtsbuch#Das Hochwasser (1927)]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#1862 · Gründung nach dem Brand]]
+  - [[Organisationsband_Feuerwehr#Fahrzeuge]]
 - [[Organisationsband_Rettungsdienst]]
   - [[Organisationsband_Rettungsdienst#Rettungswache am Krankenhaus]]
   - [[Organisationsband_Rettungsdienst#Profile]]

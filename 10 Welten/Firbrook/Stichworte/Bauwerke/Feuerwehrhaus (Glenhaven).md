@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr 1902 · Beaux-Arts der amerikanischen Feuerwachen um 1900, heller Kalkstein und roter Backstein · Glenhaven, an der Hauptstraße
+Baujahr 1902 · Beaux-Arts der amerikanischen Feuerwachen um 1900, heller Kalkstein und roter Backstein · Glenhaven, an der Hauptstraße · Esunertosplatz 4
 
 ## Stichworte
 - 1902 · Das Feuerwehrhaus: Nach dem Brand von 1491 hat der Kessel Feuer nie vergessen.
@@ -30,7 +30,7 @@ Baujahr 1902 · Beaux-Arts der amerikanischen Feuerwachen um 1900, heller Kalkst
 - Zierrat: zwischen den Toren eine Nische mit Wappenschild aus Marmor, Laternen aus Bronze an den Torpfeilern, Fahnenmast auf der Brüstung.
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Freiwillige Feuerwehr Glenhaven]] · [[Muiris Ó Súilleabháin]]
+- [[Glenhaven]] · [[Freiwillige Feuerwehr Glenhaven]] · [[Muiris Ó Súilleabháin]] · [[Esunertosplatz]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

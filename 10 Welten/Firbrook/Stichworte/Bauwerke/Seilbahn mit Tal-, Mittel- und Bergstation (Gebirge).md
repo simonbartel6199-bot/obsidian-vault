@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1938, erneuert 1994–1996 · Pendelbahn mit Stationen im Rustikalstil der Nationalparkbauten, Feldstein und Rundholz · außerhalb der Ortslage, vom Nordostrand des Stadtgebiets auf den Gipfel im Nordosten
+Baujahre 1938, erneuert 1994–1996 · Pendelbahn mit Stationen im Rustikalstil der Nationalparkbauten, Feldstein und Rundholz · außerhalb der Ortslage, vom Nordostrand des Stadtgebiets auf den Gipfel im Nordosten · Ategnatastraße 37
 
 ## Stichworte
 - 1938 · Die Bahn: Der Ingenieur Friedrich Lindemann baut sie mit möglichst wenigen Stützen und fährt die erste Gondel selbst.
@@ -32,7 +32,7 @@ Baujahre 1938, erneuert 1994–1996 · Pendelbahn mit Stationen im Rustikalstil 
 - Zierrat: an allen Stationen Schriftbänder in geschnitzten Holzlettern, Laternen an den Stützen der Hallen.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Firbrooker Verkehrsbetriebe]] · [[Colm Ó Maolagáin]] · [[Friedrich Lindemann]] · [[Berggasthäuser (Gebirge)]] · [[Sternfahrt der Seilbahn]]
+- [[Gebirge]] · [[Firbrooker Verkehrsbetriebe]] · [[Colm Ó Maolagáin]] · [[Friedrich Lindemann]] · [[Berggasthäuser (Gebirge)]] · [[Ategnatastraße]] · [[Sternfahrt der Seilbahn]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

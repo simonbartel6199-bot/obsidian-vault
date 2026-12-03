@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1899, Umbau zum Heizkraftwerk 1968 · Kraftwerk um 1900 in märkischer Backsteingotik, roter Backstein mit weißen Putzfeldern, später zum Heizkraftwerk umgebaut · außerhalb der Ortslage, an der Isabeaustraße zwischen den Betriebshöfen und dem Stadtrand
+Baujahre 1899, Umbau zum Heizkraftwerk 1968 · Kraftwerk um 1900 in märkischer Backsteingotik, roter Backstein mit weißen Putzfeldern, später zum Heizkraftwerk umgebaut · außerhalb der Ortslage, an der Isabeaustraße zwischen den Betriebshöfen und dem Stadtrand · Isabeaustraße 31
 
 ## Stichworte
 - 1899 · Das Kraftwerk: Der Ingenieur Euan MacNicol baut das Kraftwerk in rotem Backstein mit hohem Schornstein; am ersten Adventssonntag 1900 legt er auf dem Markt den Hebel um.

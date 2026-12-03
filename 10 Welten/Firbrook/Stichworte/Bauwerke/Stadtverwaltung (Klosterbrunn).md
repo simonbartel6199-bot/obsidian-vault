@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1903–1906 · Belle Époque in ihrer prunkvollsten Form, an allen Seiten gleich reich, heller Kalkstein mit Zier aus warmgelbem Sandstein, Mansarddach aus Schiefer, Kuppel aus Kupfer · Klosterbrunn, an der Westseite der Ategnatastraße gleich hinter dem Altstadtring, gegenüber der Polizeiinspektion (ST-37)
+Baujahre 1903–1906 · Belle Époque in ihrer prunkvollsten Form, an allen Seiten gleich reich, heller Kalkstein mit Zier aus warmgelbem Sandstein, Mansarddach aus Schiefer, Kuppel aus Kupfer · Klosterbrunn, an der Westseite der Ategnatastraße gleich hinter dem Altstadtring, gegenüber der Polizeiinspektion (ST-37) · Ategnatastraße 5
 
 ## Stichworte
 - 1874–1900 · Zu eng: Mit der Eisenbahn wächst die Stadt über ihre Mauer hinaus.

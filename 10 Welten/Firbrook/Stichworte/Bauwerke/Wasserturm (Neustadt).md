@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr 1868 · neugotischer Wasserturm aus Backstein mit Zinnenkranz · Neustadt, mitten in einem geschlossenen Block der Fachwerkgassen, abseits der Mauer
+Baujahr 1868 · neugotischer Wasserturm aus Backstein mit Zinnenkranz · Neustadt, mitten in einem geschlossenen Block der Fachwerkgassen, abseits der Mauer · Metzgergasse 17
 
 ## Stichworte
 - 1862 · Der Anlass: Beim Speicherbrand am Mühlkanal fehlt den Spritzen der Druck.

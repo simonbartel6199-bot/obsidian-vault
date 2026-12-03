@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr 1879 · Gemischtwarenladen mit Scheinfassade, Holz auf Feldstein · Glenhaven, an der Hauptstraße
+Baujahr 1879 · Gemischtwarenladen mit Scheinfassade, Holz auf Feldstein · Glenhaven, an der Hauptstraße · Esunertosplatz 3
 
 ## Stichworte
 - 1879 · Der Laden: Die Krämerin Minnie Ó Donnchadha eröffnet ihn mit hoher Scheinfassade, damit man ihn von der Straße aus sieht.
@@ -30,7 +30,7 @@ Baujahr 1879 · Gemischtwarenladen mit Scheinfassade, Holz auf Feldstein · Glen
 - Zierrat: Laubsägearbeiten an den Stützen, Laternen aus Schmiedeeisen, Blumenkästen unter den Fenstern.
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Minnie Ó Donnchadha]]
+- [[Glenhaven]] · [[Minnie Ó Donnchadha]] · [[Esunertosplatz]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

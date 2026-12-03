@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1834 (Badehaus), 1892–1895 (Trinkhalle mit Wandelhalle), 1895 (Brunnenhaus an der Quelle), 1898–1902 (Kurhaus) · Klassizismus (Badehaus) und Belle Époque (Trinkhalle, Kurhaus); heller Kalkstein über Granit, Gusseisen und Glas, Kuppeln aus Kupfer, Gold, Majolika und Mosaik · Klosterbrunn, im Kurpark (ST-58); das Brunnenhaus oben am Hang an der Quelle
+Baujahre 1834 (Badehaus), 1892–1895 (Trinkhalle mit Wandelhalle), 1895 (Brunnenhaus an der Quelle), 1898–1902 (Kurhaus) · Klassizismus (Badehaus) und Belle Époque (Trinkhalle, Kurhaus); heller Kalkstein über Granit, Gusseisen und Glas, Kuppeln aus Kupfer, Gold, Majolika und Mosaik · Klosterbrunn, im Kurpark (ST-58); das Brunnenhaus oben am Hang an der Quelle · Fionnánring 70
 
 ## Stichworte
 - 1834 · Das Badehaus: Der Badearzt Osian Lovel baut am Fuß des Hangs das erste Badehaus mit Wannen, Trinkhalle und Garten.
@@ -35,7 +35,7 @@ Baujahre 1834 (Badehaus), 1892–1895 (Trinkhalle mit Wandelhalle), 1895 (Brunne
 - Die Seiten (Osten und Westen): An jedem Eckpavillon drei Achsen, in der Mitte eine Ädikula aus zwei Säulen mit Dreiecksgiebel und einer Figur darauf.
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Gillian Talbot]] · [[Henriette Gebhardt]] · [[Konrad Gebhardt]] · [[Mirren Hargreaves]] · [[Osian Lovel]] · [[Kurpark (Klosterbrunn)]]
+- [[Klosterbrunn]] · [[Gillian Talbot]] · [[Henriette Gebhardt]] · [[Konrad Gebhardt]] · [[Mirren Hargreaves]] · [[Osian Lovel]] · [[Kurpark (Klosterbrunn)]] · [[Fionnánring]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

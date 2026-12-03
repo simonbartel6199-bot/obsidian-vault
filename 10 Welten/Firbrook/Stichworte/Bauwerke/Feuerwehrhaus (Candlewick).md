@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr 1893 · Backsteinbau im Stil der Main Street, gelber Backstein mit Kalkstein · Candlewick, Nordseite der Main Street, **ca. 70 m** von der Einmündung in die Passstraße
+Baujahr 1893 · Backsteinbau im Stil der Main Street, gelber Backstein mit Kalkstein · Candlewick, Nordseite der Main Street, **ca. 70 m** von der Einmündung in die Passstraße · Fenwick Square 1
 
 ## Stichworte
 - 1893 · Das Feuerwehrhaus: In einer Siedlung aus Holz fürchtet man das Feuer; Kommandant Clyde McNab setzt ein Haus aus gelbem Backstein an der Main Street durch.
@@ -28,10 +28,10 @@ Baujahr 1893 · Backsteinbau im Stil der Main Street, gelber Backstein mit Kalks
 - Obergeschoss: Schulungs- und Aufenthaltsraum für die Löschgruppe mit Teeküche, darüber im Turm die Glocke.
 - Fassade: gelber Backstein, Pilaster an den Ecken, Tor und Fenster unter Segmentbögen mit Schlusssteinen aus Kalkstein; im Fries über dem Tor die Lettern „FEUERWEHR“ in Rot; Kranzgesims auf Konsolen, darüber die Attika mit Kalksteinabdeckung.
 - Schlauchtürmchen: über der Halle, 3 × 3 m, bis ca. 17 m, mit Pyramidendach aus Blech, offener Glockenstube und Wetterfahne.
-- Zierrat: rote Laternen am Tor, eine Sirene auf dem Dach, an der Seitenwand ein gemaltes Wappen der Löschgruppe ; im Advent ein Kranz über dem Tor und Lichter am Türmchen.
+- Zierrat: rote Laternen am Tor, eine Sirene auf dem Dach, an der Seitenwand ein gemaltes Wappen der Löschgruppe: in Schwarz eine goldene Grubenlampe zwischen zwei gekreuzten silbernen Beilen; im Advent ein Kranz über dem Tor und Lichter am Türmchen.
 
 ## Verbunden mit
-- [[Candlewick]] · [[Freiwillige Feuerwehr Candlewick]] · [[Clyde McNab]] · [[Main Street]]
+- [[Candlewick]] · [[Freiwillige Feuerwehr Candlewick]] · [[Clyde McNab]] · [[Main Street]] · [[Fenwick Square]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

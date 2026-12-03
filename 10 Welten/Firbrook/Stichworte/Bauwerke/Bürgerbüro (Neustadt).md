@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1596–1601 · Weserrenaissance, Kalkstein mit Zier aus Sandstein · Neustadt, Nordbogen des Hauptplatzes zwischen Rathaus und Einmündung der Untertorstraße
+Baujahre 1596–1601 · Weserrenaissance, Kalkstein mit Zier aus Sandstein · Neustadt, Nordbogen des Hauptplatzes zwischen Rathaus und Einmündung der Untertorstraße · Hauptplatz 1
 
 ## Stichworte
 - 1596–1601 · Die Ratswaage: Während das Rathaus entsteht, baut Baumeister Baudouin daneben die Waage der Stadt; hier wird jede Ware vom Markt gewogen und verzollt.

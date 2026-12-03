@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre um 1640 · schottische Altstadt-Bauweise mit Ecktürmchen und Staffelgiebel, grauer Kalkstein · Neustadt, an der Südseite der Salzstraße gleich am Hauptplatz, am Westkopf der Kanalbrücke
+Baujahre um 1640 · schottische Altstadt-Bauweise mit Ecktürmchen und Staffelgiebel, grauer Kalkstein · Neustadt, an der Südseite der Salzstraße gleich am Hauptplatz, am Westkopf der Kanalbrücke · Salzstraße 7
 
 ## Stichworte
 - um 1640 · Das Haus des Kornmeisters: Hier wohnt der Kornmeister, die Speicher stehen hinten am Mühlkanal.

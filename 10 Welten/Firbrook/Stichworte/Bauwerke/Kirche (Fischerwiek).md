@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre um 1170 · weiß gekalkte Landkirche mit Treppengiebeln, passend zu den südschwedischen Häusern der Fischerwiek · Fischerwiek, im Wohngebiet
+Baujahre um 1170 · weiß gekalkte Landkirche mit Treppengiebeln, passend zu den südschwedischen Häusern der Fischerwiek · Fischerwiek, im Wohngebiet · Steinarplatz 1
 
 ## Stichworte
 - um 1170 · Die Kirche der Fischer: An der Firwater westlich der späteren Mauer leben Fischer aus den Familien der Nordmänner, die um 900 mit Ulf Breitschulter gekommen sind.
@@ -30,7 +30,7 @@ Baujahre um 1170 · weiß gekalkte Landkirche mit Treppengiebeln, passend zu den
 - Kirchhof: ringsum eine niedrige, weiß gekalkte Mauer mit Ziegelabdeckung und zwei Pforten, innen eine Reihe Linden.
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Ulf Breitschulter]] · [[Firwater]]
+- [[Fischerwiek]] · [[Ulf Breitschulter]] · [[Steinarplatz]] · [[Firwater]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

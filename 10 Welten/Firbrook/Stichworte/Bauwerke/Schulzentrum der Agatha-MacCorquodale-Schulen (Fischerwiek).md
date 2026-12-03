@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1908–1912 (Gymnasium und Realschule), 1928 (Grundschule), 1974 (Dreifeldhalle) · südschwedischer Schulpalast aus Backstein, passend zu den bunten Häusern der Fischerwiek · Fischerwiek, Südseite der Sveinssonstraße hinter dem Westtor
+Baujahre 1908–1912 (Gymnasium und Realschule), 1928 (Grundschule), 1974 (Dreifeldhalle) · südschwedischer Schulpalast aus Backstein, passend zu den bunten Häusern der Fischerwiek · Fischerwiek, Südseite der Sveinssonstraße hinter dem Westtor · Sveinssonstraße 7
 
 ## Stichworte
 - 1908–1912 · Der Schulpalast: Die Klosterschule reicht für die wachsende Stadt nicht mehr.

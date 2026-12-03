@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1614–1618 · eigener Mischstil aus Weserrenaissance und neoflämischer Renaissance, Kalkstein, Backstein und Sandstein · Neustadt, am Westbogen des Hauptplatzes zur Südseite hin
+Baujahre 1614–1618 · eigener Mischstil aus Weserrenaissance und neoflämischer Renaissance, Kalkstein, Backstein und Sandstein · Neustadt, am Westbogen des Hauptplatzes zur Südseite hin · Hauptplatz 7
 
 ## Stichworte
 - 1614–1618 · Das Haus der Säumer: Die Säumerzunft ist aus ihrem alten Zunfthaus herausgewachsen und baut sich ihr neues Haus am Markt; in die Figurennische des Giebels kommt ein Säumer mit seinem Maultier in Sandstein.
@@ -34,7 +34,7 @@ Baujahre 1614–1618 · eigener Mischstil aus Weserrenaissance und neoflämische
 - Rückseite zur Uferstraße: Schlichter als die Schauseite: Backstein mit Kalksteinbändern, ein einfacher Dreiecksgiebel, eine Tür zur Uferstraße mit einer steinernen Treppe zum Mühlkanal, an der die Säumer früher ihre Waren von den Booten holten.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Gillian Talbot]] · [[Mühlkanal]]
+- [[Neustadt]] · [[Gillian Talbot]] · [[Hauptplatz]] · [[Mühlkanal]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

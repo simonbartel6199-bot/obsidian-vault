@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr 1782 · alpenländisches Bürgerhaus mit Lüftlmalerei · Neelville, am Anger
+Baujahr 1782 · alpenländisches Bürgerhaus mit Lüftlmalerei · Neelville, am Anger · Matugenaplatz 5
 
 ## Stichworte
 - 1782 · Das Gemeindehaus: Das Dorf baut sich ein eigenes Haus für die Gemeinde; der Lüftlmaler Taliesin bemalt die ganze Front, und das Gasthaus bekommt dieselbe Malerei.
@@ -30,7 +30,7 @@ Baujahr 1782 · alpenländisches Bürgerhaus mit Lüftlmalerei · Neelville, am 
 - Dach: Lärchenschindeln; auf dem First ein Dachreiter mit Uhr, offener Glockenlaube und kleiner Zwiebel aus Kupfer, Spitze auf ca. 19 m.
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Matugenaplatz]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

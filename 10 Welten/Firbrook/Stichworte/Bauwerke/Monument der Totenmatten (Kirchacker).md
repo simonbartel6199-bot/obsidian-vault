@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr 1353 · hochgotisches Siegesdenkmal, ein offener achteckiger Turm mit Reiterstandbild, heller Kalkstein mit Bändern aus rotem Sandstein, farbig gefasst und vergoldet · Kirchacker, in der Mitte der Festwiese vor dem Stadion
+Baujahr 1353 · hochgotisches Siegesdenkmal, ein offener achteckiger Turm mit Reiterstandbild, heller Kalkstein mit Bändern aus rotem Sandstein, farbig gefasst und vergoldet · Kirchacker, in der Mitte der Festwiese vor dem Stadion · Maletstraße 1
 
 ## Stichworte
 - 1353 · Die Weihe: Fürst Merfyn lässt das Monument zum hundertsten Jahrestag der Schlacht bauen, Baumeister ist Cadoc.
@@ -35,7 +35,7 @@ Baujahr 1353 · hochgotisches Siegesdenkmal, ein offener achteckiger Turm mit Re
 - Wimperge und Fialen: Über jedem Bogen steigt ein Wimperg mit Maßwerk aus Dreipässen bis ca. 20 m, die Kanten mit Krabben besetzt, oben eine vergoldete Kreuzblume.
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Eporedorix]] · [[Fouque]] · [[Fürst Merfyn]] · [[Iantumara]] · [[Osbern]] · [[Totenmatten (Tal)]]
+- [[Kirchacker]] · [[Eporedorix]] · [[Fouque]] · [[Fürst Merfyn]] · [[Iantumara]] · [[Osbern]] · [[Maletstraße]] · [[Totenmatten (Tal)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

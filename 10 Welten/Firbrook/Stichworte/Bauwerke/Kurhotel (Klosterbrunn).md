@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1903–1906 · Grandhotel der Belle Époque, heller Kalkstein über Granit, Mansarddach aus Schiefer, Kuppelhauben aus Kupfer, Gold und Majolika · Klosterbrunn, an der Kurstraße gegenüber dem Nordtor des Kurparks
+Baujahre 1903–1906 · Grandhotel der Belle Époque, heller Kalkstein über Granit, Mansarddach aus Schiefer, Kuppelhauben aus Kupfer, Gold und Majolika · Klosterbrunn, an der Kurstraße gegenüber dem Nordtor des Kurparks · Fionnánring 66
 
 ## Stichworte
 - 1903–1906 · Das Grandhotel: Hugues Fitz-Néel, Erbe des alten Hauses Néel, baut am Kurpark das größte der Kurhotels.
@@ -35,7 +35,7 @@ Baujahre 1903–1906 · Grandhotel der Belle Époque, heller Kalkstein über Gra
 - Erker: beiderseits des Risalits je ein Erker über zwei Geschosse mit Kupferhaube.
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Bérénice Fitz-Néel]] · [[Hugues Fitz-Néel]] · [[Isabeau Fitz-Néel]] · [[Néel]] · [[Kurstraße]] · [[Adventsball im Kurhotel]]
+- [[Klosterbrunn]] · [[Bérénice Fitz-Néel]] · [[Hugues Fitz-Néel]] · [[Isabeau Fitz-Néel]] · [[Néel]] · [[Kurstraße]] · [[Fionnánring]] · [[Adventsball im Kurhotel]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

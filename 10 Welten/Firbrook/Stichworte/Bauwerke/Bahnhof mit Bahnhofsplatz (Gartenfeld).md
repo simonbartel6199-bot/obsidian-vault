@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1898–1901 · eigener Mischstil, in dem Neorenaissance und Neobarock mit Beaux-Arts in Formen, Farben und Elementen ganz verschmelzen; heller Kalkstein über Granit, Bänder und Brüstungen aus rosa Marmor, Kuppel aus Kupfer, Gleishalle aus Eisen und Glas · Gartenfeld, Kopfbahnhof am Südrand der Bebauung, Schauseite nach Norden zum Bahnhofsplatz
+Baujahre 1898–1901 · eigener Mischstil, in dem Neorenaissance und Neobarock mit Beaux-Arts in Formen, Farben und Elementen ganz verschmelzen; heller Kalkstein über Granit, Bänder und Brüstungen aus rosa Marmor, Kuppel aus Kupfer, Gleishalle aus Eisen und Glas · Gartenfeld, Kopfbahnhof am Südrand der Bebauung, Schauseite nach Norden zum Bahnhofsplatz · Bahnhofsplatz 2
 
 ## Stichworte
 - 1874 · Der erste Bahnhof: Benoît Crespin baut am Ende der Strecke ein einfaches Empfangsgebäude aus Holz.

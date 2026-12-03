@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr 1852 · Blockkirche mit Anklängen an die Neugotik, Rundholz auf Feldstein · Glenhaven, Nordseite der Hauptstraße östlich des Dorfplatzes
+Baujahr 1852 · Blockkirche mit Anklängen an die Neugotik, Rundholz auf Feldstein · Glenhaven, Nordseite der Hauptstraße östlich des Dorfplatzes · Blandovikastraße 9
 
 ## Stichworte
 - 1852 · Die Blockkirche: Die alte Steinkirche, die 1491 stehen blieb, ist zu klein und baufällig.
@@ -30,7 +30,7 @@ Baujahr 1852 · Blockkirche mit Anklängen an die Neugotik, Rundholz auf Feldste
 - Kirchhof: Mauer aus Feldstein (1,2 m) mit Abdeckung aus Holz; zur Straße ein Tor mit Satteldach aus Schindeln auf Rundholzpfosten; Gräber in Reihen unter Kiefern, Holzkreuze und Steine aus Feldstein.
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Pfarrer Séamus]]
+- [[Glenhaven]] · [[Pfarrer Séamus]] · [[Blandovikastraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

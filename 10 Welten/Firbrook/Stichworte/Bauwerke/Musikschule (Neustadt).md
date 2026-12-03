@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1612 · Fachwerk über steinernem Erdgeschoss, wie die Fachwerkgassen · Neustadt, an einem der kleinen Plätze
+Baujahre 1612 · Fachwerk über steinernem Erdgeschoss, wie die Fachwerkgassen · Neustadt, an einem der kleinen Plätze · Müllergasse 2
 
 ## Stichworte
 - 1612 · Das Haus der Stadtpfeifer: Stadtpfeifer Iolyn, Meister der Musiker, die zu Festen, Ratssitzungen und vom Turm spielen, baut für sich und seine Gesellen ein Haus mit Probensaal.

@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr 1761 · alpenländisches Gasthaus, gemauertes Erdgeschoss und Blockbau-Obergeschoss, mit Lüftlmalerei · Neelville, am Anger
+Baujahr 1761 · alpenländisches Gasthaus, gemauertes Erdgeschoss und Blockbau-Obergeschoss, mit Lüftlmalerei · Neelville, am Anger · Matugenaplatz 8
 
 ## Stichworte
 - 1761 · Das Gasthaus: Die Wirtin Sigríð eröffnet am Anger das erste Gasthaus nach dem Brand, mit Gastgarten unter Linden.
@@ -30,7 +30,7 @@ Baujahr 1761 · alpenländisches Gasthaus, gemauertes Erdgeschoss und Blockbau-O
 - Zierrat: schmiedeeiserner Wirtshausausleger mit vergoldetem Schild über dem Eingang, Laternen aus Schmiedeeisen, geschnitzte Pfettenköpfe, Lärchenschindeln auf dem Dach.
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Matugenaplatz]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

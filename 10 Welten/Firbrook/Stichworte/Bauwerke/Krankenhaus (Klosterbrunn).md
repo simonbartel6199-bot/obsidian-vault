@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1902–1908 (ältere Pavillons), 1912–1930 (jüngere Pavillons) · Jugendstil, in den älteren Pavillons mit Formen der Neorenaissance und der Neogotik, in den jüngeren sachlicher; heller Kalkstein, Putz in warmem Weiß, Majolika, Eisen und Glas, Dächer aus Schiefer und Kupfer · Klosterbrunn, im Park am Mühlkanal
+Baujahre 1902–1908 (ältere Pavillons), 1912–1930 (jüngere Pavillons) · Jugendstil, in den älteren Pavillons mit Formen der Neorenaissance und der Neogotik, in den jüngeren sachlicher; heller Kalkstein, Putz in warmem Weiß, Majolika, Eisen und Glas, Dächer aus Schiefer und Kupfer · Klosterbrunn, im Park am Mühlkanal · Ó-Ceallaigh-Straße 7
 
 ## Stichworte
 - 1902–1908 · Die Pavillons: Die Ärztin Bronwen Ó Ceallaigh setzt das Krankenhaus durch; die älteren Pavillons entstehen in Formen der Neorenaissance und Neugotik, eine Station trägt den Namen der Nuala.
@@ -35,7 +35,7 @@ Baujahre 1902–1908 (ältere Pavillons), 1912–1930 (jüngere Pavillons) · Ju
 - Front: Treppengiebel an den Enden, Spitzbogenfenster im Erdgeschoss, im Obergeschoss Fenster mit Maßwerk aus Enzianblüten und Ranken statt Kreuzblumen.
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Bronwen Ó Ceallaigh]] · [[Lorna Ogilvy]] · [[Nuala]] · [[Shona MacPhail]] · [[Mühlkanal]]
+- [[Klosterbrunn]] · [[Bronwen Ó Ceallaigh]] · [[Lorna Ogilvy]] · [[Nuala]] · [[Shona MacPhail]] · [[Mühlkanal]] · [[Ó-Ceallaigh-Straße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

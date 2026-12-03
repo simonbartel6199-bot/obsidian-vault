@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr um 1934 · Rustikalstil, Rundholz auf Feldstein · Glenhaven, Nordseite der Hauptstraße am Dorfplatz
+Baujahr um 1934 · Rustikalstil, Rundholz auf Feldstein · Glenhaven, Nordseite der Hauptstraße am Dorfplatz · Esunertosplatz 1
 
 ## Stichworte
 - 1932–1938 · Mit der Rennstrecke: Die Rennen bringen Gäste ins Dorf.
@@ -30,7 +30,7 @@ Baujahr um 1934 · Rustikalstil, Rundholz auf Feldstein · Glenhaven, Nordseite 
 - Zierrat: geschnitztes Schild an Ketten über der Veranda, Laternen aus Schmiedeeisen an jeder Stütze, Blumenampeln und Blumenkästen, im Advent Lichterketten entlang der Traufe.
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Malvina Ó Dubhghaill]]
+- [[Glenhaven]] · [[Malvina Ó Dubhghaill]] · [[Esunertosplatz]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

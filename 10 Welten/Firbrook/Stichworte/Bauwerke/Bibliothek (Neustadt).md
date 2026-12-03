@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre um 1200 · Romanik in spätromanischen Formen des Rheinlands; warmgelber Sandstein, Bänder aus rotem Sandstein, Säulchen und Füllungen aus dunklem Basalt · Neustadt, süd-südwestlich des Hauptplatzes an einem der kleinen Plätze im Gassenviertel, Giebel nach Südwesten zum Platz
+Baujahre um 1200 · Romanik in spätromanischen Formen des Rheinlands; warmgelber Sandstein, Bänder aus rotem Sandstein, Säulchen und Füllungen aus dunklem Basalt · Neustadt, süd-südwestlich des Hauptplatzes an einem der kleinen Plätze im Gassenviertel, Giebel nach Südwesten zum Platz · Köhlergasse 10
 
 ## Stichworte
 - um 1200 · Das Steinhaus: Der Burgmann Geoffroi baut sich ein Haus aus Stein, eines der ersten der Stadt.

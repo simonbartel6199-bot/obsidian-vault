@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre um 1060, Ausschmückung bis um 1150 · romanischer Hausturm, der erste Sitz der normannischen Fürsten im Tal, frei stehend auf einem kleinen Platz · Neustadt, auf dem größten freien kleinen Platz (ca. 860 m²) an der Salzstraße nahe dem Westtor
+Baujahre um 1060, Ausschmückung bis um 1150 · romanischer Hausturm, der erste Sitz der normannischen Fürsten im Tal, frei stehend auf einem kleinen Platz · Neustadt, auf dem größten freien kleinen Platz (ca. 860 m²) an der Salzstraße nahe dem Westtor · Pfeilmachergasse 9
 
 ## Stichworte
 - Bedeutung: Der älteste Bau der Stadt.

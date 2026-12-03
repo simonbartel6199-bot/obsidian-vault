@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1909–1911 · Volksbad mit Fassade aus grauem Kalkstein wie in der Unterstadt und Hallen im Jugendstil · Unterstadt, am Ostrand des Arenaparks, gleich neben dem Freibad
+Baujahre 1909–1911 · Volksbad mit Fassade aus grauem Kalkstein wie in der Unterstadt und Hallen im Jugendstil · Unterstadt, am Ostrand des Arenaparks, gleich neben dem Freibad · MacIlwraithstraße 3
 
 ## Stichworte
 - 1909–1911 · Das Volksbad: Stadträtin Ronna MacIlwraith setzt durch, dass auch die Leute ohne Badezimmer warm baden und schwimmen lernen können; das Bad bekommt Wannen, Brausen und eine Schwimmhalle unter der Kuppel.
@@ -31,7 +31,7 @@ Baujahre 1909–1911 · Volksbad mit Fassade aus grauem Kalkstein wie in der Unt
 - Zierrat: Kandelaber mit drei Laternen beiderseits des Portals, Wandlaternen an den Seitenflügeln, über dem Portal eine Uhr in einem Sandsteinrahmen.
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Ronna MacIlwraith]] · [[Wohngebiet Unterstadt]]
+- [[Unterstadt]] · [[Ronna MacIlwraith]] · [[Wohngebiet Unterstadt]] · [[MacIlwraithstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

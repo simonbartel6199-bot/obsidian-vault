@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre um 1160, Sakristei 1890 · romanische Saalkirche in der Art der rheinischen Dorfromanik, weiß verputzt mit farbig gefassten Lisenen und Rautenhelm, passend zum rot-weißen Fachwerk von Kirchacker; die Sakristei ein späterer Anbau · Kirchacker, im Wohngebiet innerhalb des Aubry-Rings
+Baujahre um 1160, Sakristei 1890 · romanische Saalkirche in der Art der rheinischen Dorfromanik, weiß verputzt mit farbig gefassten Lisenen und Rautenhelm, passend zum rot-weißen Fachwerk von Kirchacker; die Sakristei ein späterer Anbau · Kirchacker, im Wohngebiet innerhalb des Aubry-Rings · Eannaplatz 1
 
 ## Stichworte
 - um 1160 · Die Feldkirche: Die Bauern der Unterstadt bauen draußen bei ihren Feldern eine kleine Kirche.
@@ -35,7 +35,7 @@ Baujahre um 1160, Sakristei 1890 · romanische Saalkirche in der Art der rheinis
 - Langhaus: ein Saal mit flacher Holzdecke, die Bohlen bemalt mit Ranken und Sternen auf rotem und blauem Grund; die Wände weiß gekalkt, um die Fenster gemalte Quader in Ocker und Rot.
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Edmond Aubry]] · [[Konrad Gebhardt]] · [[Unterstadt]]
+- [[Kirchacker]] · [[Edmond Aubry]] · [[Konrad Gebhardt]] · [[Eannaplatz]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

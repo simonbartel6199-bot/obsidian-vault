@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr 1891 · Amtsbau aus grauem Kalkstein, passend zu den Steinhäusern der Unterstadt · Unterstadt, an der Ategnatastraße gleich hinter dem Altstadtring
+Baujahr 1891 · Amtsbau aus grauem Kalkstein, passend zu den Steinhäusern der Unterstadt · Unterstadt, an der Ategnatastraße gleich hinter dem Altstadtring · Ategnatastraße 2
 
 ## Stichworte
 - 1848–1891 · Die Stadtwache: Nach der Abdankung des Fürsten stellt die Stadt eine eigene Wache auf, zuerst im Rathaus.

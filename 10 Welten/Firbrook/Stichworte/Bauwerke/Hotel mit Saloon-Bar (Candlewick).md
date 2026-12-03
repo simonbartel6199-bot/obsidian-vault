@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr 1880 · Hotel der Bergbaustädte, Holzbau mit Scheinfassade und umlaufenden Veranden · Candlewick, Seeseite der Main Street am Platz
+Baujahr 1880 · Hotel der Bergbaustädte, Holzbau mit Scheinfassade und umlaufenden Veranden · Candlewick, Seeseite der Main Street am Platz · Fenwick Square 3
 
 ## Stichworte
 - 1880 · Das Hotel: Die Wirtin Hattie Fenwick eröffnet es für Händler, Bergleute und die ersten Gäste über den Pass, mit Veranden zur Main Street und zum Miner's Lake.
@@ -29,7 +29,7 @@ Baujahr 1880 · Hotel der Bergbaustädte, Holzbau mit Scheinfassade und umlaufen
 - Zierrat: Laternen aus Messing an den Stützen, Blumenampeln, eine Uhr in der Scheinfassade; im Advent Girlanden an allen Geländern und Lichterketten an jeder Veranda.
 
 ## Verbunden mit
-- [[Candlewick]] · [[Hattie Fenwick]] · [[Main Street]] · [[Miner's Lake]]
+- [[Candlewick]] · [[Hattie Fenwick]] · [[Main Street]] · [[Fenwick Square]] · [[Miner's Lake]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]
