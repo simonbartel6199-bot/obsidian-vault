@@ -65,3 +65,4 @@ Verwaltung der eigenständigen Stadt, über der kein Kreis steht; führt auch di
   - [[Organisationsband_Stadtverwaltung#11 · Kultur und Traditionen]]
   - [[Organisationsband_Stadtverwaltung#12 · Kennzeichnung und Erscheinungsbild]]
   - [[Organisationsband_Stadtverwaltung#13 · Verhältnis zu anderen Organisationen]]
+  - [[Organisationsband_Stadtverwaltung#Anhang · Grafikquellen]]

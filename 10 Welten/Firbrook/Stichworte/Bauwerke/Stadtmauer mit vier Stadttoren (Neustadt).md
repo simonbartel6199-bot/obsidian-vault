@@ -29,7 +29,7 @@ Baujahre 1210–1260 · mittelalterliche Ringmauer mit überdachtem Wehrgang, Ka
 - Stadttore: Jedes Tor ist eine Torburg von 22 × 22 m: innen ein Torturm von 12 × 12 m über der Durchfahrt, außen ein Vortor zwischen zwei runden Flankentürmen, dazwischen ein kleiner Zwinger.
 - Wassertore: Über dem Kanal (8 m) überspannt die Mauer das Wasser mit einem Rundbogen von 10 m, darin ein Gitter aus Eisen, das sich hochziehen lässt; beiderseits ein viereckiger Turm.
 - Das Untertor: Das Nordtor ist das Untertor zur Unterstadt, das einzige Tor, das nachts offen bleibt.
-- Die Durchbrüche von 1866: Zwei Durchfahrten für Straße und Bahn, ca. 8 m breit, mit Rundbögen aus Werkstein, deren Schlusssteine das Stadtwappen und die Jahreszahl 1866 tragen *(Wappen offen)*; der Wehrgang läuft auf einer steinernen Brücke über sie hinweg.
+- Die Durchbrüche von 1866: Zwei Durchfahrten für Straße und Bahn, ca. 8 m breit, mit Rundbögen aus Werkstein, deren Schlusssteine das Stadtwappen und die Jahreszahl 1866 tragen; der Wehrgang läuft auf einer steinernen Brücke über sie hinweg.
 
 ## Verbunden mit
 - [[Neustadt]] · [[Fürstin Elen]] · [[Gobannitios]] · [[Rhoslyn MacIain]] · [[Unterstadt]]

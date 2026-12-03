@@ -30,7 +30,7 @@
 | **Zuständigkeiten** | keine Kreisstadt; Weiteres *(offen)* |
 | **Durchschnittsalter** | *(offen)* |
 | **Anlageform** | *(offen)* |
-| **Wappen** | *(offen)* |
+| **Wappen** | Mit goldenem Bord, durch einen goldenen Balken von Schneeweiß und Tannengrün geteilt; oben eine grüne Tanne mit goldenem Stamm, unten ein schneeweißer Wellenbalken |
 | **Name** | **Firbrook**, gälisch *Allt a' Ghiuthais* |
 | **Namensdeutung** | „Tannenbach“: nach den Bergbächen aus dem Tannenwald, an denen sich die ersten Siedler niederließen; der gälische Name ist der alte, den die Familien im Tal noch kennen |
 

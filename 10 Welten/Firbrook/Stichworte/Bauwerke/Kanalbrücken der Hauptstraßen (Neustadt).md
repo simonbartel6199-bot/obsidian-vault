@@ -28,7 +28,7 @@ Baujahre 1558–1560 (Salzstraße), 1889 (Diviciacosstraße) · zwei schiefe Seg
 - Brücke der Salzstraße: Ganz aus grauem Kalkstein wie die Häuser der Salzstraße (ST-03): Gewölbe und Stirnen aus Quadern in Lagen, Bogenkranz aus glatten Keilsteinen mit kräftigem Schlussstein, darin beiderseits ein Wappenschild.
 - Brücke der Diviciacosstraße: In neoflämischer Renaissance wie die Diviciacosstraße (ST-04): Stirnen aus rotem Backstein mit Bändern aus hellem Haustein, der Bogenkranz im Wechsel aus Backstein und Haustein, im Scheitel eine Kartusche mit dem Stadtwappen.
 - Gemeinsam: Fahrbahn aus Großpflaster aus Granit mit den Gleisen, Gehwege aus Kalksteinplatten.
-- Wappen und Inschriften: Im Schlussstein der Salzbrücke sitzen zur Stadt das Wappen der Stadt, zum Wasser das Wappen des Fürsten Idris *(beide Wappen offen)*, darunter in den Keilsteinen die Jahreszahl 1560 und Emlyns Steinmetzzeichen.
+- Wappen und Inschriften: Im Schlussstein der Salzbrücke sitzen zur Stadt das Wappen der Stadt, zum Wasser das Wappen des Fürsten Idris *(Wappen des Fürsten offen)*, darunter in den Keilsteinen die Jahreszahl 1560 und Emlyns Steinmetzzeichen.
 - Hochwassermarke: An beiden Widerlagern ist der Stand von 1927 mit einer Kerbe und einem eisernen Pfeil bezeichnet, knapp unter dem Scheitel.
 
 ## Verbunden mit

@@ -29,7 +29,7 @@
 | **Durchschnittsalter** | rund **41 Jahre** |
 | **Anbindung** | Bahn mit Kopfbahnhof, ins Vorland zweigleisig · Bundesstraße durch die Engstelle · zwei Passstraßen über Salzpass und Pilgrims Pass · Straßenbahn mit drei Linien und Sonderlinie, Busse mit Regional-, Pass-, Wander-, Ski- und Shuttlelinien (Themenband Nahverkehr) · Seilbahn auf den Hausberg |
 | **Zuständigkeiten** | **Verwaltung:** eigenständige Stadt ohne Kreis; sie führt auch die Geschäfte der Ortsgemeinden (Organisationsband Stadtverwaltung) · **Versorgung:** Stadtwerke mit Wasser, Strom und Fernwärme (Themenband Infrastruktur, vorgemerkt) · **Notfall:** Feuerwehr, Rettungsdienst, Polizei (Organisationsbände) |
-| **Wappen** | *(offen)*; Farben der Stadt: Tannengrün, Schneeweiß, Lärchengold |
+| **Wappen** | Mit goldenem Bord, durch einen goldenen Balken von Schneeweiß und Tannengrün geteilt; oben eine grüne Tanne mit goldenem Stamm, unten ein schneeweißer Wellenbalken (Organisationsband Stadtverwaltung, Kapitel 12); Farben der Stadt: Tannengrün, Schneeweiß, Lärchengold |
 
 ### Entfernungen
 

@@ -31,7 +31,7 @@
 ## 2 · Geschichte
 
 **1203 · Rat und Siegel.** Fürst Eudes verkauft den Händlern am Markt das Stadtrecht: einen eigenen Rat, ein Siegel, ein Gericht für Händel unter Bürgern und das Recht auf eine Mauer. Erster Schultheiß wird **Diviciacos**, ein Tuchhändler aus der Unterstadt.
-> **Was das bedeutet:** Die Stadt verwaltet sich seit 1203 selbst, wenn auch im Schatten der Burg. Was aus dem Siegel von 1203 im Stadtwappen geworden ist *(offen, mit dem Wappen)*.
+> **Was das bedeutet:** Die Stadt verwaltet sich seit 1203 selbst, wenn auch im Schatten der Burg. Schon das Siegel von 1203 zeigte die Tanne am Bach; das Stadtwappen hat das Bild bewahrt, Farben, Balken und Rand kamen später dazu (Kapitel 12).
 
 **1463 · Die Zünfte im Rat.** Nach dem Zunftaufstand erhalten die Zünfte die Hälfte der Ratssitze; **Isobel** sitzt als erste Frau im Rat.
 > **Was das bedeutet:** Seitdem sitzen im Rat nicht nur die reichen Kaufleute, sondern auch Handwerk und Säumer — der Ursprung des Rats als Vertretung aller Bürger.
@@ -158,7 +158,7 @@ An der Westseite der Ategnatastraße gleich hinter dem Altstadtring, gegenüber 
 
 ## 5 · Ausstattung
 
-Die Verwaltung hat **14** Dienstwagen und **2** Lastenräder. Alle fahren elektrisch, bis auf den Allradwagen für die Baustellen am Berg, der als Plug-in-Hybrid fährt. Die Fahrzeuge tragen weiße Lackierung mit dem Schriftzug „Stadt Firbrook“ *(Wappen offen)*, nur der Dienstwagen der Bürgermeisterin ist dunkelgrün und unbeschriftet; die Streifenwagen des Vollzugsdienstes zusätzlich eine Beklebung (Kapitel 12). Hersteller und Typ stehen nur in diesem Band.
+Die Verwaltung hat **14** Dienstwagen und **2** Lastenräder. Alle fahren elektrisch, bis auf den Allradwagen für die Baustellen am Berg, der als Plug-in-Hybrid fährt. Die Fahrzeuge tragen weiße Lackierung mit dem Schriftzug „Stadt Firbrook“ und dem Stadtwappen, nur der Dienstwagen der Bürgermeisterin ist dunkelgrün und unbeschriftet; die Streifenwagen des Vollzugsdienstes zusätzlich eine Beklebung (Kapitel 12). Hersteller und Typ stehen nur in diesem Band.
 
 | Kennung | Typ | Baujahr | Aufbau | Besatzung | Schwerpunkt | Beladung |
 |---|---|---|---|---|---|---|
@@ -353,17 +353,25 @@ Die Verwaltung hat **14** Dienstwagen und **2** Lastenräder. Alle fahren elektr
 
 ### Farben der Stadt
 
-Die Farben der Stadt sind **Tannengrün** und **Schneeweiß**, dazu **Lärchengold** als Zierfarbe. Das Grün steht für den Bergwald, der das Tal das ganze Jahr einrahmt, das Weiß für Schnee und Gletscher, das Gold für die Lärchen an der Waldgrenze im Herbst. Grün und Weiß tragen Fahrzeuge, Uniformen und Westen; das Gold bleibt der Zierde vorbehalten: den vergoldeten Gliedern der Amtskette, den Streifen der Leitung und später wohl dem Wappen *(Wappen offen)*.
+Die Farben der Stadt sind **Tannengrün** und **Schneeweiß**, dazu **Lärchengold** als Zierfarbe. Das Grün steht für den Bergwald, der das Tal das ganze Jahr einrahmt, das Weiß für Schnee und Gletscher, das Gold für die Lärchen an der Waldgrenze im Herbst. Grün und Weiß tragen Fahrzeuge, Uniformen und Westen; das Gold bleibt der Zierde vorbehalten: den vergoldeten Gliedern der Amtskette, den Streifen der Leitung und dem Wappen.
 
 | Farbe | Hex | RGB |
 |---|---|---|
 | Tannengrün | **#1e4d2b** | (30, 77, 43) |
-| Schneeweiß | **#ffffff** *(Vorschlag)* | (255, 255, 255) |
+| Schneeweiß | **#ffffff** | (255, 255, 255) |
 | Lärchengold | **#c9a227** | (201, 162, 39) |
+
+### Wappen der Stadt
+
+**Beschreibung:** mit goldenem Bord, durch einen goldenen Balken von Schneeweiß und Tannengrün geteilt; oben eine grüne Tanne mit goldenem Stamm, unten ein schneeweißer Wellenbalken.
+
+**Bedeutung:** Das Wappen spricht den Namen der Stadt aus: die Tanne für *Fir*, der Bach für *Brook*, wie im gälischen *Allt a' Ghiuthais*. Grün und Weiß sind die Farben der Stadt, das Lärchengold bleibt Zierde an Rand, Balken und Stamm.
+
+**Grafik:** `Stadtwappen_Firbrook.svg`, Quelltext im Anhang „Grafikquellen“.
 
 ### Fahrzeuge
 
-Alle Dienstwagen sind weiß, mit dem Schriftzug **„Stadt Firbrook“** in Tannengrün an beiden Vordertüren, darunter das Amt in kleinerer Schrift; das Stadtwappen kommt dazu, sobald es feststeht *(Wappen offen)*. Die Kennung (SV 1 bis SV 43) steht klein am Heck. Die **Streifenwagen des Vollzugsdienstes** tragen zusätzlich ein Band aus dunkelgrünen und weißen Blöcken an den Flanken, den Schriftzug **„Ordnungsamt“** auf Motorhaube und Heck, einen Lichtbalken in Gelb und einen Lautsprecher; Blaulicht haben sie nicht. Die **Lastenräder** tragen dieselben Farben an der Kastenwand. Der Dienstwagen der Bürgermeisterin ist dunkelgrün und ohne Beschriftung; zu Festtagen trägt er Stander in Tannengrün und Schneeweiß mit goldenen Fransen.
+Alle Dienstwagen sind weiß, mit dem Schriftzug **„Stadt Firbrook“** in Tannengrün an beiden Vordertüren, darunter das Amt in kleinerer Schrift, davor das Stadtwappen. Die Kennung (SV 1 bis SV 43) steht klein am Heck. Die **Streifenwagen des Vollzugsdienstes** tragen zusätzlich ein Band aus dunkelgrünen und weißen Blöcken an den Flanken, den Schriftzug **„Ordnungsamt“** auf Motorhaube und Heck, einen Lichtbalken in Gelb und einen Lautsprecher; Blaulicht haben sie nicht. Die **Lastenräder** tragen dieselben Farben an der Kastenwand. Der Dienstwagen der Bürgermeisterin ist dunkelgrün und ohne Beschriftung; zu Festtagen trägt er Stander in Tannengrün und Schneeweiß mit goldenen Fransen.
 
 ### Dienst- und Schutzkleidung
 
@@ -385,7 +393,7 @@ Alle Dienstwagen sind weiß, mit dem Schriftzug **„Stadt Firbrook“** in Tann
 | **Verwaltungsstab** | Westen über der Kleidung: **Leitung des Stabes** weiß mit grünem Schriftzug, **Mitglieder des Stabes** grün mit weißem Schriftzug und ihrer Aufgabe auf dem Rücken (S 1 Personal, S 2 Lage, S 3 Einsatz, S 4 Versorgung, S 5 Presse, S 6 Kommunikation), **Verbindungsperson** zur Feuerwehr gelb |
 | **Ausweis** | jede und jeder Beschäftigte trägt im Außendienst den Dienstausweis mit Lichtbild sichtbar oder auf Verlangen |
 
-**Designdateien:** Beklebung der Streifenwagen und Ärmelabzeichen folgen, sobald das Wappen feststeht *(offen)*.
+**Designdateien:** Beklebung der Streifenwagen und Ärmelabzeichen *(offen)*; das Stadtwappen als `Stadtwappen_Firbrook.svg`, Quelltext im Anhang „Grafikquellen“.
 
 ---
 
@@ -416,3 +424,13 @@ Alle Dienstwagen sind weiß, mit dem Schriftzug **„Stadt Firbrook“** in Tann
 - **Die Umlage der Ortsgemeinden.** Die Dörfer zahlen für die Verwaltung, die die Stadt für sie führt, und finden jedes Jahr, dass sie zu viel zahlen und zu selten jemand kommt. Die Kämmerei rechnet vor, dass es umgekehrt ist. Der Streit wird jedes Jahr in der Haushaltsberatung neu geführt und jedes Jahr mit einem Kompromiss beendet.
 - **Fenster und Denkmalpflege.** In einem Tal mit langen, kalten Wintern wollen Hausbesitzer, Kirchengemeinden und die Stadt selbst dichtere Fenster, um Heizkosten zu sparen. Die Denkmalpflege des Landes, die bei jedem Denkmal mitredet, besteht auf Holzfenstern mit Sprossen nach dem alten Vorbild. Iwan Lowther streitet darüber seit Jahren, in jedem Fall aufs Neue; meist endet es mit Holzfenstern und einer zweiten Scheibe dahinter.
 - Mit allen übrigen gibt es keinen Streit, nur unterschiedliche Gewohnheiten.
+
+---
+
+## Anhang · Grafikquellen
+
+### Stadtwappen_Firbrook.svg
+
+```svg
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" width="720" height="840"><g transform="translate(20,5)"><g><clipPath id="cFirbrook"><path d="M10,10 H190 V120 C190,185 140,215 100,235 C60,215 10,185 10,120 Z"/></clipPath><g clip-path="url(#cFirbrook)"><rect x="0" y="0" width="200" height="125" fill="#ffffff"/><rect x="0" y="125" width="200" height="120" fill="#1e4d2b"/><rect x="0" y="119" width="200" height="12" fill="#c9a227" stroke="#1a1a1a" stroke-width="1.5"/><rect x="95" y="112.32000000000001" width="10" height="11.52" fill="#c9a227" stroke="#1a1a1a" stroke-width="1.5"/><path d="M100,24 L114.88,64.32 L85.12,64.32 Z" fill="#1e4d2b" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round"/><path d="M100,48.0 L122.32,89.28 L77.68,89.28 Z" fill="#1e4d2b" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round"/><path d="M100,72.0 L129.76,112.32000000000001 L70.24000000000001,112.32000000000001 Z" fill="#1e4d2b" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round"/><path d="M10,165 q7.5,-8 15.0,0 t15.0,0 q7.5,-8 15.0,0 t15.0,0 q7.5,-8 15.0,0 t15.0,0 q7.5,-8 15.0,0 t15.0,0 q7.5,-8 15.0,0 t15.0,0 q7.5,-8 15.0,0 t15.0,0 V189 q-7.5,8 -15.0,0 t-15.0,0 q-7.5,8 -15.0,0 t-15.0,0 q-7.5,8 -15.0,0 t-15.0,0 q-7.5,8 -15.0,0 t-15.0,0 q-7.5,8 -15.0,0 t-15.0,0 q-7.5,8 -15.0,0 t-15.0,0 Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/><path d="M10,10 H190 V120 C190,185 140,215 100,235 C60,215 10,185 10,120 Z" fill="none" stroke="#c9a227" stroke-width="12"/><path d="M16,16 H184 V120 C184,181 136,209 100,228 C64,209 16,181 16,120 Z" fill="none" stroke="#1a1a1a" stroke-width="1.2"/></g><path d="M10,10 H190 V120 C190,185 140,215 100,235 C60,215 10,185 10,120 Z" fill="none" stroke="#1a1a1a" stroke-width="4"/></g></g></svg>
+```

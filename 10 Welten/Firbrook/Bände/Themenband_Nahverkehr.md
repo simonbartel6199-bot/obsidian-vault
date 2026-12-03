@@ -121,7 +121,7 @@ Mit Reserve von rund **15 %**. Beide Bauarten sind modernisiert und in ihrer alt
 
 **Anzeigen.** Historisch, nicht mit LED: vorn und an der Seite über den Türen ein **Rollband** mit Liniennummer und Ziel hinter Glas, abends von innen beleuchtet; der Fahrer kurbelt es an der Endhaltestelle um. Innen über der Tür ein Rollband mit der Linie, die Haltestellen sagt der Fahrer an.
 
-**Farben.** Drei eigene Lackierungen, bunt gemischt, sodass alle drei auf jeder Linie gleich oft fahren. Alle mit hellgrauem Dach, goldenen Wagennummern an den Fronten und dem Stadtwappen an der Seite *(Wappen offen)*.
+**Farben.** Drei eigene Lackierungen, bunt gemischt, sodass alle drei auf jeder Linie gleich oft fahren. Alle mit hellgrauem Dach, goldenen Wagennummern an den Fronten und dem Stadtwappen an der Seite.
 
 | Lackierung | Grundfarbe | Fensterband | Zierstreifen | Wagen |
 |---|---|---|---|---|

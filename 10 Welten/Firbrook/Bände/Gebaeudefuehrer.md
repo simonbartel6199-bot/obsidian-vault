@@ -681,7 +681,7 @@ Jeder Giebel hat ein Ochsenauge oder eine kleine Figurennische, auf der Spitze e
 
 **Das Untertor**. Das Nordtor ist das Untertor zur Unterstadt, das einzige Tor, das nachts offen bleibt. In der Durchfahrt hängt auf der Stadtseite eine Tafel aus Bronze für die Torwächterin Cammia und die Brandnacht von 1274; an ihr bleibt jeder Stadtführer stehen.
 
-**Die Durchbrüche von 1866**. Zwei Durchfahrten für Straße und Bahn, **ca. 8 m** breit, mit Rundbögen aus Werkstein, deren Schlusssteine das Stadtwappen und die Jahreszahl 1866 tragen *(Wappen offen)*; der Wehrgang läuft auf einer steinernen Brücke über sie hinweg. Am Wehrgang zwischen Untertor und Westturm hängen schmiedeeiserne Laternen an jedem zweiten Pfosten; Licht warmweiß.
+**Die Durchbrüche von 1866**. Zwei Durchfahrten für Straße und Bahn, **ca. 8 m** breit, mit Rundbögen aus Werkstein, deren Schlusssteine das Stadtwappen und die Jahreszahl 1866 tragen; der Wehrgang läuft auf einer steinernen Brücke über sie hinweg. Am Wehrgang zwischen Untertor und Westturm hängen schmiedeeiserne Laternen an jedem zweiten Pfosten; Licht warmweiß.
 
 
 ### ST-11 · Wasserturm · **B**
@@ -735,7 +735,7 @@ Jeder Giebel hat ein Ochsenauge oder eine kleine Figurennische, auf der Spitze e
 
 **Gemeinsam.** Fahrbahn aus Großpflaster aus Granit mit den Gleisen, Gehwege aus Kalksteinplatten. An jedem Widerlager führt eine steinerne Treppe zum Wasser hinab, mit eisernem Ring zum Festmachen. Unter dem Scheitel hängt beiderseits eine schmiedeeiserne Laterne über dem Wasser. Licht warmweiß.
 
-**Wappen und Inschriften**. Im Schlussstein der Salzbrücke sitzen zur Stadt das Wappen der Stadt, zum Wasser das Wappen des Fürsten Idris *(beide Wappen offen)*, darunter in den Keilsteinen die Jahreszahl 1560 und Emlyns Steinmetzzeichen. An der Diviciacosbrücke trägt die Kartusche im Scheitel unter dem Stadtwappen die Jahreszahl 1889.
+**Wappen und Inschriften**. Im Schlussstein der Salzbrücke sitzen zur Stadt das Wappen der Stadt, zum Wasser das Wappen des Fürsten Idris *(Wappen des Fürsten offen)*, darunter in den Keilsteinen die Jahreszahl 1560 und Emlyns Steinmetzzeichen. An der Diviciacosbrücke trägt die Kartusche im Scheitel unter dem Stadtwappen die Jahreszahl 1889.
 
 **Hochwassermarke**. An beiden Widerlagern ist der Stand von 1927 mit einer Kerbe und einem eisernen Pfeil bezeichnet, knapp unter dem Scheitel.
 
@@ -3270,7 +3270,7 @@ Die kleine Halle hat ein Becken von **12,5 × 8 m** mit wärmerem Wasser, ein fl
 - **Beleuchtete Pfeiler**: Zwischen den Bögen sind die Pfeiler beleuchtet. In der Fuge zwischen den Doppelpilastern jedes Pfeilers läuft ein LED-Lichtband vom Sockel bis zum Gesims, und am Fuß strahlt eine Leuchte den Stein von unten an. Abends leuchten sie warmweiß, an Spieltagen rot wie die Bögen.
 - **Unten**: In jedem zweiten Bogen öffnet sich unten ein Eingang, zusammen **30**; in den übrigen liegen hinter verglasten Feldern die Treppenhallen.
 - **Oben**: Auf **ca. +10 m** spannt sich in jedem Bogen eine Balustrade aus Kalkstein vor einer Galerie der Hallen unter den Rängen; darüber ist der Bogen offen, und man sieht hinaus auf Stadt und Berge. Vor Pressebau und Logen Nord ist er verglast.
-- **Attika:** über den Bögen ein Gesims, darauf eine Attika mit den Wappen der Stadt *(Stadtwappen offen)* und der Vereine; in der Mitte über dem Atrium das Wappen von Firbrook Athletic.
+- **Attika:** über den Bögen ein Gesims, darauf eine Attika mit den Wappen der Stadt und der Vereine; in der Mitte über dem Atrium das Wappen von Firbrook Athletic.
 - **Treppen:** Treppenhäuser und Aufzüge liegen hinter der Fassade in den gerundeten Ecken.
 - **Ostseite**: Auf der Seite der Stehtribüne, in der Ostkurve zwischen den beiden östlichen Tragmasten, tritt an die Stelle der Arkaden eine Glasfront über die ganze Höhe bis unter die Attika. Feine senkrechte Streben aus Stahl im Abstand von **ca. 1,5 m** tragen das Glas; in jede ist ein LED-Band eingelassen, sodass die ganze Front leuchten, Farben wechseln und Bilder zeigen kann. In der Mitte öffnet sich ein großer Eingang von **ca. 24 m** Breite und **ca. 9 m** Höhe unter einem **ca. 8 m** weit auskragenden Vordach aus Glas mit leuchtender LED-Kante; darüber steht in Leuchtbuchstaben „Firbrook Athletic“. Dahinter liegt eine Eingangshalle mit Drehkreuzen und Treppen zur Stehtribüne.
 - **Tragmasten**: **vier** schlanke, runde Masten stehen frei vor der Fassade auf den Diagonalen, **ca. 75 m** hoch, ein Kern aus Stahlbeton, verkleidet mit demselben Stein. Sie tragen nur noch das Dach, die Flutlichter sitzen im Dach; oben fasst ein Kopf aus Stahl die Seile; nach außen halten Rückspannseile jeden Turm gegen den Zug des Dachs, verankert in Fundamenten innerhalb der Einfriedung.
