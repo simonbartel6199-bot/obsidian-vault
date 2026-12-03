@@ -139,8 +139,8 @@ Zwei Profiligen übereinander; die einzige Ausnahme vom geschlossenen System. Be
 
 ## Kapitel 2 · Nationale Handball Liga (NHL) – Handball
 
-- **Name:** Nationale Handball Liga (NHL) (Simon, 03.12.2026). Gewollter Kontrast zur realen NHL, die Eishockey spielt, wie bei der NFL.
-- **Städte:** dieselben Städte wie in der NFL, mit eigenen Vereinen; zwei Städte der NFL sind durch eigene Handballstädte ersetzt (Simon). Fest stehen **Firbrook HK** und **IK Skarvik**; ihr Duell heißt das **Nordduell**, bei den Frauen ist Skarvik der ewige Zweite hinter Firbrook.
+- **Name:** Nationale Handball Liga (NHL). Gewollter Kontrast zur realen NHL, die Eishockey spielt, wie bei der NFL.
+- **Städte:** dieselben Städte wie in der NFL, mit eigenen Vereinen; zwei Städte der NFL sind durch eigene Handballstädte ersetzt. Fest stehen **Firbrook HK** und **IK Skarvik**; ihr Duell heißt das **Nordduell**, bei den Frauen ist Skarvik der ewige Zweite hinter Firbrook.
 
 ### Vereine
 
@@ -163,7 +163,7 @@ Zwei Profiligen übereinander; die einzige Ausnahme vom geschlossenen System. Be
 | Süd | Halbrook | Halbrook Harriers | Königsblau #1e40af, Gelb #ffcc00 |
 | Süd | Stonehaven | Stonehaven HC | Schwarz #000000, Weiß #ffffff, Rot #c8102e |
 
-Ohne Handballverein in der NHL: Corrbridge und Belmaris. Conferences nach Himmelsrichtungen: Nord, Ost, West, Süd (Simon).
+Ohne Handballverein in der NHL: Corrbridge und Belmaris. Conferences nach Himmelsrichtungen: Nord, Ost, West, Süd.
 
 ### Geschichte und Titel
 
@@ -199,11 +199,11 @@ Kein Draft. Nach dem Vorbild der Richtlinie zur Ausbildungskostenentschädigung 
 
 ## Kapitel 3 · Major League Hockey (MLH) – Eishockey
 
-- **Name:** Major League Hockey (MLH) (Simon, 03.12.2026).
-- **Vorbild:** Die Liga orientiert sich in allem an der NHL (Simon, 03.12.2026): Hauptrunde und Playoffs der besten acht, Draft mit Lotterie, Einstiegsverträge. Erste Saison 1979/80; kein Pokal (Simon, 03.12.2026).
-- **Städte:** dieselben Städte wie in der NFL, zwei durch eigene Eishockeystädte ersetzt (Simon): Fort Bellamy und Kaltenbrunn statt Lindwijk und Belmaris.
+- **Name:** Major League Hockey (MLH).
+- **Vorbild:** Die Liga orientiert sich in allem an der NHL: Hauptrunde und Playoffs der besten acht, Draft mit Lotterie, Einstiegsverträge. Erste Saison 1979/80; kein Pokal.
+- **Städte:** dieselben Städte wie in der NFL, zwei durch eigene Eishockeystädte ersetzt: Fort Bellamy und Kaltenbrunn statt Lindwijk und Belmaris.
 
-### Draft *(Entwurf)*
+### Draft
 
 Nach dem Vorbild des NHL Entry Draft.
 
