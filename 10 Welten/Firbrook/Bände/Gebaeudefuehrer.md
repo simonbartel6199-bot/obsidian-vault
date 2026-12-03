@@ -4483,7 +4483,7 @@ An der Main Street ist etwa die Hälfte Holzhäuser, meist die schmaleren; die b
 
 ### BS-05 · Feuerwehrhaus · **C**
 
-*Baujahr 1893 · Backsteinbau im Stil der Main Street, gelber Backstein mit Kalkstein · Candlewick, Nordseite der Main Street, **ca. 70 m** von der Einmündung in die Passstraße · Adresse (offen)*
+*Baujahr 1893 · Backsteinbau im Stil der Main Street, gelber Backstein mit Kalkstein · Candlewick, Nordseite der Main Street, **ca. 70 m** von der Einmündung in die Passstraße · Fenwick Square 1*
 
 **Adresse:** Fenwick Square 1
 
