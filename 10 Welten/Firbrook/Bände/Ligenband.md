@@ -17,12 +17,12 @@ Die drei Profiligen, in denen die Vereine aus Firbrook spielen: Fußball, Handba
 ## Kapitel 1 · National Football League (NFL) – Fußball
 
 - **Name:** National Football League (NFL). Gewollter Kontrast zur realen NFL, die American Football spielt.
-- **Gründung:** 1976/77, als erste der drei Profiligen; Handball (1978/79) und Eishockey (1979/80) übernahmen ihr System. *(Entwurf)*
-- **Rekordmeister:** Stonehaven County (9 Titel). *(Entwurf)*
-- **Gründungsmitglieder:** darunter Kilbrannan Rovers und ein Verein der Highland Conference, der seine Lizenz 2006 nach einem Stadionneubau in Geldnot abgab; Firbrook Athletic rückte nach. *(Entwurf)*
+- **Gründung:** 1976/77, als erste der drei Profiligen; Handball (1978/79) und Eishockey (1979/80) übernahmen ihr System.
+- **Rekordmeister:** Stonehaven County (9 Titel).
+- **Gründungsmitglieder:** darunter Kilbrannan Rovers und ein Verein der Highland Conference, der seine Lizenz 2006 nach einem Stadionneubau in Geldnot abgab; Firbrook Athletic rückte nach.
 - **Derby-Rivale von Firbrook:** Kilbrannan Rovers (Nachbar in den Bergen, Rot gegen Grün), „Derby der Pässe“
-- **Firbrook in der NFL:** 2006 nachgerückt, als ein Gründungsmitglied der Highland Conference seine Lizenz abgab *(Entwurf)*
-- **Rückennummern** *(Entwurf, nach UEFA-Ausrüstungsreglement Art. 10)*: Nummern von 1 bis 99, jede nur einmal pro Verein und Saison; die Nummer bleibt die ganze Saison gleich; die 1 trägt nur ein Torhüter. Vereine dürfen Nummern sperren, etwa für ihre Fans oder für verdiente Spieler.
+- **Firbrook in der NFL:** 2006 nachgerückt, als ein Gründungsmitglied der Highland Conference seine Lizenz abgab
+- **Rückennummern**: Nummern von 1 bis 99, jede nur einmal pro Verein und Saison; die Nummer bleibt die ganze Saison gleich; die 1 trägt nur ein Torhüter. Vereine dürfen Nummern sperren, etwa für ihre Fans oder für verdiente Spieler.
 - **Namensmischung:** gemischte Vereinsnamen, passend zum gemischten Namensbild der Welt
 
 ### Draft
@@ -63,14 +63,14 @@ Nach dem Vorbild des SuperDraft und der Homegrown-Regel der Major League Soccer.
 | Belmaris | AS Belmaris | Rosa #e75480, Schwarz #000000 |
 | Tarnmouth | Tarnmouth Swifts | Gelb #ffcc00, Blau #003da5 |
 
-### Regionalliga *(Entwurf)*
+### Regionalliga
 
 - Bis 1976 offen; einige reiche Vereine bezahlten schon vorher ihre Spieler und galten als Profivereine. Mit der Gründung der NFL 1976/77 auf Lizenzen umgestellt und geschlossen wie die NFL.
 - **40 Vereine in zwei Divisionen zu je 20:** Division Nord und Division Süd.
 - Hin- und Rückspiel: 38 Spieltage je Division; die beiden Divisionssieger spielen im Finale um die Meisterschaft der Regionalliga.
 - Rückt ein Regionalligist in die NFL nach, geht seine Regionalliga-Lizenz an einen Amateurverein (so 2006 beim Nachrücken von Firbrook Athletic).
 
-**Division Nord** (Bergland) *(Entwurf)*
+**Division Nord** (Bergland)
 
 | Stadt | Verein | Farben |
 |---|---|---|
@@ -95,7 +95,7 @@ Nach dem Vorbild des SuperDraft und der Homegrown-Regel der Major League Soccer.
 | Val-Brémont | US Val-Brémont | Marineblau #0b1f4b, Rot #c8102e |
 | Morvaux | Stade Morvaux | Granatrot #7a1f2b, Weiß #ffffff |
 
-**Division Süd** (Flachland) *(Entwurf)*
+**Division Süd** (Flachland)
 
 | Stadt | Verein | Farben |
 |---|---|---|
@@ -120,14 +120,14 @@ Nach dem Vorbild des SuperDraft und der Homegrown-Regel der Major League Soccer.
 | Lundmark | Lundmark BoIS | Hellblau #75aadb, Gelb #ffcd00 |
 | Sandvold | Sandvold FK | Silbergrau #a7a9ac, Rot #a6192e |
 
-### Founders' Cup *(Entwurf)*
+### Founders' Cup
 
 - Der Founders' Cup löste 1976/77 mit der Gründung der NFL den alten Pokal ab.
 - **32 Vereine:** die 16 der NFL und die besten 8 jeder Division der Regionalliga aus der Vorsaison; so wechselt das Feld der Regionalligisten jedes Jahr.
 - **K.-o.-System:** fünf Runden mit je einem Spiel, Sechzehntelfinale bis Finale, jede Runde frei gelost.
 - Der Regionalligist hat Heimrecht. Das Finale wechselt jedes Jahr das Stadion und wird reihum in den Stadien der NFL-Vereine gespielt.
 
-### Frauenfußball *(Entwurf)*
+### Frauenfußball
 
 Zwei Profiligen übereinander; die einzige Ausnahme vom geschlossenen System. Beide wurden 1996/97 gemeinsam gegründet; vorher spielten die Frauen nur in Amateurligen.
 
@@ -202,6 +202,16 @@ Kein Draft. Nach dem Vorbild der Richtlinie zur Ausbildungskostenentschädigung 
 - **Name:** Major League Hockey (MLH) (Simon, 03.12.2026).
 - **Vorbild:** Die Liga orientiert sich in allem an der NHL (Simon, 03.12.2026): Hauptrunde und Playoffs der besten acht, Draft mit Lotterie, Einstiegsverträge. Erste Saison 1979/80; kein Pokal (Simon, 03.12.2026).
 - **Städte:** dieselben Städte wie in der NFL, zwei durch eigene Eishockeystädte ersetzt (Simon): Fort Bellamy und Kaltenbrunn statt Lindwijk und Belmaris.
+
+### Draft *(Entwurf)*
+
+Nach dem Vorbild des NHL Entry Draft.
+
+- **Wann:** einmal im Jahr im Juni, nach dem Finale der Playoffs.
+- **Wer gezogen werden kann:** Spieler, die bis zum 15. September 18 Jahre alt sind und noch keinen Profivertrag haben.
+- **Runden:** 7; Wahlrechte dürfen getauscht werden.
+- **Reihenfolge:** umgekehrt zur Tabelle. Für die 8 Vereine ohne Playoffs gibt es eine Lotterie mit zwei Ziehungen um die Plätze 1 und 2; ein Gewinner rückt höchstens 10 Plätze vor, und kein Verein gewinnt die Lotterie öfter als zweimal in fünf Jahren.
+- **Einstiegsvertrag:** Ein gezogener Spieler bekommt einen Vertrag über drei Jahre.
 
 ### Vereine
 
