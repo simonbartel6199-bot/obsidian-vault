@@ -87,7 +87,7 @@ Das Wappen des Vereins, des e. V. und der Retrotrikots.
 
 **Sätze:** Heim, Auswärts, Ausweich, ein Retrotrikot mit dem Vereinswappen und ein Advent-Trikot mit den elf Grubenlampen im Saumstreifen. Die Torhüter tragen dasselbe Trikot wie die Feldspieler.
 
-**Schrift:** Name und Nummern in **Teko**; auf dem Retrotrikot in **Graduate**.
+**Schrift:** Name und Nummern in „Germany - World Cup 2026 Home“, eckige Blockbuchstaben, die Ziffern mit eingelegten Linien wie ein Grubenstempel; Datei `99 Anhänge/Firbrook/Schriften/Germany - World Cup 2026 Home.ttf`. Auf dem Retrotrikot in **Graduate**.
 
 #### Heim
 
@@ -108,7 +108,7 @@ Grafik: `Trikot_Auswaerts_Candlewick_Ospreys.svg`, Quelltext im Anhang „Grafik
 - **Print:** der **Lichtkegel einer Grubenlampe**, der vom Kragen nach unten breiter wird, Ton in Ton in hellerem Gelb (#ffe14d, #ffea80), mit feinen Strahlen an den Rändern; auf beiden Seiten.
 - **Wappen:** der Fischadler groß und mittig auf der Brust, die Fänge auf dem gelben Grund in Altgold.
 - **Streifen:** an den Ellbogen und am Saum Schwarz, Violett, Schwarz; an den Bündchen ein schwarzes Band.
-- **Rückseite:** Name und Nummer in Schwarz mit violetter Kontur, die Nummer auch auf beiden Ärmeln.
+- **Rückseite:** Name in Schwarz, Nummer in Schwarz mit weißer Kontur, die Nummer auch auf beiden Ärmeln.
 
 #### Ausweich
 
@@ -139,7 +139,7 @@ Getragen in der Adventszeit, zur Erinnerung an die Mettenschicht 1897 (Kapitel 2
 - **Saumstreifen:** zwischen zwei schmalen Linien in Altgold eine Reihe aus **elf Grubenlampen** in Altgold mit weichem Schein, eine für jeden Toten der Mettenschicht; rundum vorn und hinten.
 - **Wappen:** der Fischadler groß und mittig auf der Brust.
 - **Streifen:** an den Ellbogen Altgold, Schwarz, Altgold; an den Bündchen ein Band in Altgold.
-- **Rückseite:** Name und Nummer in Altgold in Teko, die Nummer auch auf beiden Ärmeln.
+- **Rückseite:** Name und Nummer in Altgold, die Nummer auch auf beiden Ärmeln.
 
 ## Kapitel 4 · Arena und Trainingshalle
 
@@ -403,7 +403,7 @@ Frühere Cheftrainer: Yvon Gaudreau (1979–1990), Glen Rafuse (1990–2003), An
 
 ## Anhang · Grafikquellen
 
-Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angegebenen Namen gespeichert, ergibt er die Grafik 1:1. Schriften: DejaVu Sans, Teko und Graduate (Google Fonts, im Quelltext eingebunden).
+Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angegebenen Namen gespeichert, ergibt er die Grafik 1:1. Schriften: DejaVu Sans, „Germany - World Cup 2026 Home“ (Namen und Nummern) und Graduate (Retrotrikot, Google Fonts, im Quelltext eingebunden).
 
 ### Mannschaftswappen · `Wappen_Candlewick_Ospreys.svg`
 
@@ -462,7 +462,7 @@ Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angege
 
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="250" viewBox="0 0 380 250">
-<style>@import url('https://fonts.googleapis.com/css2?family=Teko:wght@600&amp;display=swap');.tk{font-family:'Teko',sans-serif;font-weight:600}</style>
+<style>.tk{font-family:'Germany - World Cup 2026 Home',sans-serif}</style>
 <defs>
 <path id="jf" d="M52,14 L74,6 Q90,18 106,6 L128,14 L170,58 L176,124 L148,128 L142,84 L142,200 L38,200 L38,84 L32,128 L4,124 L10,58 Z"/>
 <clipPath id="cj"><use href="#jf"/></clipPath>
@@ -531,7 +531,7 @@ Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angege
 
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="250" viewBox="0 0 380 250">
-<style>@import url('https://fonts.googleapis.com/css2?family=Teko:wght@600&amp;display=swap');.tk{font-family:'Teko',sans-serif;font-weight:600}</style>
+<style>.tk{font-family:'Germany - World Cup 2026 Home',sans-serif}</style>
 <defs>
 <path id="jf" d="M52,14 L74,6 Q90,18 106,6 L128,14 L170,58 L176,124 L148,128 L142,84 L142,200 L38,200 L38,84 L32,128 L4,124 L10,58 Z"/>
 <clipPath id="cj"><use href="#jf"/></clipPath>
@@ -582,9 +582,9 @@ Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angege
 <g clip-path="url(#cj)"><use href="#beam"/><use href="#trim"/></g>
 <path d="M74,6 Q90,12 106,6" stroke="#000000" stroke-width="5" fill="none"/>
 <text class="tk" fill="#000000" font-size="20" letter-spacing="1" x="90" y="44" text-anchor="middle">MACEACHERN</text>
-<text class="tk" fill="#000000" font-size="84" stroke="#241773" stroke-width="2.5" paint-order="stroke" x="90" y="122" text-anchor="middle">89</text>
-<text class="tk" fill="#000000" font-size="20" stroke="#241773" stroke-width="1" paint-order="stroke" x="24" y="82" text-anchor="middle">89</text>
-<text class="tk" fill="#000000" font-size="20" stroke="#241773" stroke-width="1" paint-order="stroke" x="156" y="82" text-anchor="middle">89</text>
+<text class="tk" fill="#000000" font-size="84" stroke="#ffffff" stroke-width="2.5" paint-order="stroke" x="90" y="122" text-anchor="middle">89</text>
+<text class="tk" fill="#000000" font-size="20" stroke="#ffffff" stroke-width="1" paint-order="stroke" x="24" y="82" text-anchor="middle">89</text>
+<text class="tk" fill="#000000" font-size="20" stroke="#ffffff" stroke-width="1" paint-order="stroke" x="156" y="82" text-anchor="middle">89</text>
 </g>
 <text font-family="DejaVu Sans" font-size="12" fill="#2e2e2e" x="98" y="232" text-anchor="middle">Vorderseite</text>
 <text font-family="DejaVu Sans" font-size="12" fill="#2e2e2e" x="286" y="232" text-anchor="middle">Rückseite</text>
@@ -595,7 +595,7 @@ Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angege
 
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="250" viewBox="0 0 380 250">
-<style>@import url('https://fonts.googleapis.com/css2?family=Teko:wght@600&amp;display=swap');.tk{font-family:'Teko',sans-serif;font-weight:600}</style>
+<style>.tk{font-family:'Germany - World Cup 2026 Home',sans-serif}</style>
 <defs>
 <path id="jf" d="M52,14 L74,6 Q90,18 106,6 L128,14 L170,58 L176,124 L148,128 L142,84 L142,200 L38,200 L38,84 L32,128 L4,124 L10,58 Z"/>
 <clipPath id="cj"><use href="#jf"/></clipPath>
@@ -724,7 +724,7 @@ Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angege
 
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="250" viewBox="0 0 380 250">
-<style>@import url('https://fonts.googleapis.com/css2?family=Teko:wght@600&amp;display=swap');.tk{font-family:'Teko',sans-serif;font-weight:600}</style>
+<style>.tk{font-family:'Germany - World Cup 2026 Home',sans-serif}</style>
 <defs>
 <path id="jf" d="M52,14 L74,6 Q90,18 106,6 L128,14 L170,58 L176,124 L148,128 L142,84 L142,200 L38,200 L38,84 L32,128 L4,124 L10,58 Z"/>
 <clipPath id="cj"><use href="#jf"/></clipPath>
