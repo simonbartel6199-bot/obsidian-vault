@@ -1,0 +1,39 @@
+# GitHub Action im Vault-Repo: .github/workflows/terminregister.yml
+# Läuft bei jedem Push, der einen Band ändert. Wird ein Band vom Entwurf zum Kanon (oder kommt ein Band ohne
+# Entwurfszeichen neu dazu), sammelt sie Terminkandidaten und trägt sie ins Terminregister der Welt ein
+# (Abschnitt „Neu gesammelt *(ungeprüft)*“). Skript: .github/terminsammler/termine.py (Kopie aus dem Plugin).
+name: Terminregister
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '10 Welten/*/Bände/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: terminregister
+  cancel-in-progress: false
+
+jobs:
+  sammeln:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Abgeschlossene Bände suchen und Termine sammeln
+        run: |
+          python3 -I .github/terminsammler/termine.py abschluss . \
+            --vorher "${{ github.event.before }}" --nachher "${{ github.sha }}" --schreiben
+      - name: Terminregister committen
+        run: |
+          git config user.name "Terminsammler"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- '10 Welten/*/Bände/Terminregister.md'
+          if git diff --cached --quiet; then echo "Nichts Neues."; exit 0; fi
+          git commit -m "Terminregister: neue Terminkandidaten aus abgeschlossenem Band (ungeprüft)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done
+          exit 1
