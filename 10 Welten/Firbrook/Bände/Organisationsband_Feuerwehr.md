@@ -681,7 +681,7 @@ Rund **30** Mitglieder; sie treffen sich einmal im Monat in der Küche der Haupt
 **Farbe:** alle Fahrzeuge in **Tagesleuchtrot** — im Gebirge muss man gesehen werden. Die älteren Fahrzeuge, das LF 16/12 von 1984 in Klosterbrunn und das LF 16-TS in Neelville, tragen noch das klassische Feuerrot ihrer Zeit.
 
 **Folierung**, an beiden Wachen gleich:
-- **zentral auf dem Aufbau** — auf dem mittleren Geräteraum, beim TLF 20/40 auf der Fläche zwischen den beiden Geräteräumen — ein **Symbol der Stadt** *(Motiv offen)*;
+- **zentral auf dem Aufbau** — auf dem mittleren Geräteraum, beim TLF 20/40 auf der Fläche zwischen den beiden Geräteräumen — das **Stadtwappen**;
 - darunter zieht sich als Band **die Silhouette der Berge** rund um das Fahrzeug, so wie die Gipfel das Tal einkesseln, mit Schattierungen für Grate, Felsen und Wald;
 - alles in **retroreflektierender Folie**;
 - **„FEUERWEHR“** in weiß reflektierender Schrift auf der Motorhaube;
@@ -695,7 +695,7 @@ Rund **30** Mitglieder; sie treffen sich einmal im Monat in der Küche der Haupt
 | HLF 20 | `Folierung_HLF20_links.svg` · `Folierung_HLF20_rechts.svg` · `Folierung_HLF20_vorn.svg` · `Folierung_HLF20_hinten.svg` — erzeugt vom Skript im Anhang „Grafikquellen“ |
 | übrige Fahrzeuge | wie HLF 20 |
 
-Am HLF 20 gilt das Muster für alle: Die Bergsilhouette beginnt an der Tür der Mannschaftskabine und läuft über die Geräteräume bis zum Heck, auf Rot in Weiß, auf den Rollläden aus Aluminium in Grau und Rot; auf dem mittleren Geräteraum das Symbol der Stadt, auf dem Heckgeräteraum der höchste Gipfel als einzelner Berg. Schmale weiße Reflexstreifen laufen an Ober- und Unterkanten und an den senkrechten Kanten, weiße Linien um alle Umrisse von Fahrerhaus, Kabine, Türen, Fenstern und Geräteräumen. Hinten trägt der Aufbau auf den Rändern neben dem Geräteraum die rot-weiße Warnmarkierung, darüber die Heckwarnanlage als LED-Leiste in der Breite des Geräteraums.
+Am HLF 20 gilt das Muster für alle: Die Bergsilhouette beginnt an der Tür der Mannschaftskabine und läuft über die Geräteräume bis zum Heck, auf Rot in Weiß, auf den Rollläden aus Aluminium in Grau und Rot; auf dem mittleren Geräteraum das Stadtwappen, auf dem Heckgeräteraum der höchste Gipfel als einzelner Berg. Schmale weiße Reflexstreifen laufen an Ober- und Unterkanten und an den senkrechten Kanten, weiße Linien um alle Umrisse von Fahrerhaus, Kabine, Türen, Fenstern und Geräteräumen. Hinten trägt der Aufbau auf den Rändern neben dem Geräteraum die rot-weiße Warnmarkierung, darüber die Heckwarnanlage als LED-Leiste in der Breite des Geräteraums.
 
 **Funkrufnamen** nach dem Schema des Landes: **„Florian Firbrook [Standort]/[Fahrzeugkennzahl]-[laufende Nummer]“**. Die **Hauptwache** hat die Standortkennung **1**, die **Wache Nordwest** die **2**. Gesprochen wird ohne führende Null, etwa „Florian Firbrook eins sechsundvierzig eins“.
 
@@ -798,6 +798,7 @@ XF,XR,W,FA,RA,TR=3.55,-3.55,2.5,2.2,-1.36,0.48
 CAB0,CREW0,BODY0,BOT,TOP,CABTOP=1.95,0.75,0.70,0.62,3.12,2.98
 GR=[[BODY0,-0.72,1.05],[-0.75,-1.98,1.42],[-2.01,XR,1.05]]
 S=100 # px je m
+WAPPEN='<g><clipPath id="cWapID"><path d="M10,10 H190 V120 C190,185 140,215 100,235 C60,215 10,185 10,120 Z"/></clipPath><g clip-path="url(#cWapID)"><rect x="0" y="0" width="200" height="125" fill="#ffffff"/><rect x="0" y="125" width="200" height="120" fill="#1e4d2b"/><rect x="0" y="119" width="200" height="12" fill="#c9a227" stroke="#1a1a1a" stroke-width="1.5"/><rect x="95" y="112.32000000000001" width="10" height="11.52" fill="#c9a227" stroke="#1a1a1a" stroke-width="1.5"/><path d="M100,24 L114.88,64.32 L85.12,64.32 Z" fill="#1e4d2b" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round"/><path d="M100,48.0 L122.32,89.28 L77.68,89.28 Z" fill="#1e4d2b" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round"/><path d="M100,72.0 L129.76,112.32000000000001 L70.24000000000001,112.32000000000001 Z" fill="#1e4d2b" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round"/><path d="M10,165 q7.5,-8 15.0,0 t15.0,0 q7.5,-8 15.0,0 t15.0,0 q7.5,-8 15.0,0 t15.0,0 q7.5,-8 15.0,0 t15.0,0 q7.5,-8 15.0,0 t15.0,0 q7.5,-8 15.0,0 t15.0,0 V189 q-7.5,8 -15.0,0 t-15.0,0 q-7.5,8 -15.0,0 t-15.0,0 q-7.5,8 -15.0,0 t-15.0,0 q-7.5,8 -15.0,0 t-15.0,0 q-7.5,8 -15.0,0 t-15.0,0 q-7.5,8 -15.0,0 t-15.0,0 Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/><path d="M10,10 H190 V120 C190,185 140,215 100,235 C60,215 10,185 10,120 Z" fill="none" stroke="#c9a227" stroke-width="12"/><path d="M16,16 H184 V120 C184,181 136,209 100,228 C64,209 16,181 16,120 Z" fill="none" stroke="#1a1a1a" stroke-width="1.2"/></g><path d="M10,10 H190 V120 C190,185 140,215 100,235 C60,215 10,185 10,120 Z" fill="none" stroke="#1a1a1a" stroke-width="4"/></g>'  # Stadtwappen (Organisationsband Stadtverwaltung, Grafikquellen)
 def rnd(seed):
     s=[seed]
     def f():
@@ -825,7 +826,7 @@ def side(left):
     o.append(R(CAB0,CREW0,0.62,CABTOP,fill=RED));o.append(R(BODY0,XR,0.62,TOP,fill=RED))
     # Fahrerhaus-Fenster, Tür, Wappen
     o.append(R(XF-0.2,CAB0+0.15,1.95,2.8,fill='#1b2026'));o.append(R(XF-0.12,CAB0+0.1,0.9,2.88,fill='none',stroke=WHITE,stroke_width=1.5))
-    cx=X((XF+CAB0)/2);o.append(f'<path d="M{cx-12},{Y(1.75)} h24 v8 q0,12 -12,18 q-12,-6 -12,-18 z" fill="{WHITE}"/><text x="{cx}" y="{Y(1.62)}" font-size="5" text-anchor="middle" fill="{RED}" font-family="Barlow,sans-serif">WAPPEN</text>')
+    cx=X((XF+CAB0)/2);sd=0.12;o.append(f'<g transform="translate({cx-100*sd:.1f},{Y(1.75):.1f}) scale({sd})">'+WAPPEN.replace('ID','T'+str(int(left)))+'</g>')  # Stadtwappen an der Tür
     # Mannschaftskabine
     o.append(R(1.85,0.95,1.95,2.8,fill='#1b2026'));
     rollers=[]
@@ -844,8 +845,8 @@ def side(left):
     o.append(f'<g mask="url(#mr{int(left)})">'+mountains(x0,x1,bt,bb,seed,['rgba(255,255,255,0.55)','rgba(240,242,244,0.85)',WHITE,'rgba(200,30,10,0.45)'])+'</g>')
     o.append(f'<g clip-path="url(#cr{int(left)})">'+mountains(x0,x1,bt,bb,seed,['#b5bcc3','#8f979f','#5d656d',RED])+'</g>')
     # Symbol
-    m=GR[1];sx=(X(m[0])+X(m[1]))/2;sy=Y(2.62);r=27
-    o.append(f'<circle cx="{sx}" cy="{sy}" r="{r}" fill="none" stroke="{RED}" stroke-width="2.7"/><path d="M{sx-r*.62},{sy+r*.38} L{sx-r*.2},{sy-r*.3} L{sx},{sy-r*.02} L{sx+r*.26},{sy-r*.5} L{sx+r*.62},{sy+r*.38} Z" fill="{RED}"/><text x="{sx}" y="{sy+r*1.4}" font-size="6" text-anchor="middle" fill="{RED}" font-family="Barlow,sans-serif">SYMBOL DER STADT</text>')
+    m=GR[1];sx=(X(m[0])+X(m[1]))/2;sy=Y(2.62);sc=0.27  # Stadtwappen, ca. 0,54 m hoch
+    o.append(f'<g transform="translate({sx-100*sc:.1f},{sy-120*sc:.1f}) scale({sc})">'+WAPPEN.replace('ID',str(int(left)))+'</g>')
     # Kontur
     lw=4
     o.append(R(CAB0,XR,TOP-0.04,TOP,fill=WHITE) if False else '')
