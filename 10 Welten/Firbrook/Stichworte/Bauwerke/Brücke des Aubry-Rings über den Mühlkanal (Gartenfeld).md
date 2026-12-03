@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1908 · Bogenbrücke aus Backstein und Haustein wie die Brücken der Grachten · Gartenfeld, Kanalviertel, im Lauf des Aubry-Rings
+Baujahre 1908 · Bogenbrücke aus Backstein und Haustein wie die Brücken der Grachten · Gartenfeld, Kanalviertel, im Lauf des Aubry-Rings · im Lauf des Aubry-Rings, ohne Hausnummer
 
 ## Stichworte
 - 1908 · Der Aubry-Ring: Auf Betreiben von Bürgermeister Edmond Aubry legt die Stadt den Aubry-Ring an, der die Stadtteile vor der Mauer verbindet und seinen Namen trägt; der Ingenieur Archibald Pantulf baut die Brücke passend zu den Grachten.

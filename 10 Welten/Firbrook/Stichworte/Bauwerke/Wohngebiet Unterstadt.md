@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, ensemble, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 16. bis 19. Jahrhundert, im Kern älter · englische Steinhäuser aus grauem Kalkstein · Unterstadt, Wohngebiet ohne Arenapark, Hallenbad, Freibad, Burg und Polizeiinspektion
+Baujahre 16. bis 19. Jahrhundert, im Kern älter · englische Steinhäuser aus grauem Kalkstein · Unterstadt, Wohngebiet ohne Arenapark, Hallenbad, Freibad, Burg und Polizeiinspektion · Adressen an den Straßen der Unterstadt
 
 ## Stichworte
 - seit um 550 v. Chr. · Die Unterstadt: Am Fuß des Burghügels liegt der älteste Ort des Tals; die Häuser werden immer wieder auf den alten Grundmauern neu gebaut.

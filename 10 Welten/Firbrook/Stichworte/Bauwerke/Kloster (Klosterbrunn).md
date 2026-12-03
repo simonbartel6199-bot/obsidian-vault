@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Abtei St. Johannes im Tal, Patron Johannes der Täufer · Baujahre 1096–1130, Refektorium um 1230, Neubau 1480–1530, Isla-Hochschule 1923, Besucherzentrum 1986 · Benediktinerabtei in englischer Spätgotik und Tudor aus honigfarbenem Kalkstein; romanisch Torbau, Kapitelsaal und die Kerne von Ostflügel und Abtshaus, frühgotisch das Refektorium · Klosterbrunn, am Mühlkanal westlich des Aubry-Rings
+Abtei St. Johannes im Tal, Patron Johannes der Täufer · Baujahre 1096–1130, Refektorium um 1230, Neubau 1480–1530, Isla-Hochschule 1923, Besucherzentrum 1986 · Benediktinerabtei in englischer Spätgotik und Tudor aus honigfarbenem Kalkstein; romanisch Torbau, Kapitelsaal und die Kerne von Ostflügel und Abtshaus, frühgotisch das Refektorium · Klosterbrunn, am Mühlkanal westlich des Aubry-Rings · Islastraße 1
 
 ## Stichworte
 - um 990 · Am Hang: Fionnán und seine Brüder bauen ein kleines Kloster aus Holz und Bruchstein am Hang über dem Tal.
@@ -35,7 +35,7 @@ Abtei St. Johannes im Tal, Patron Johannes der Täufer · Baujahre 1096–1130, 
 - Die Klosterkirche: Kreuzförmige Basilika aus honigfarbenem Kalkstein, Zier aus hellem Kalkstein, Dächer flach aus Blei hinter Brüstungen.
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Abtei St. Johannes]] · [[Isla-Hochschule]] · [[Abt Adrien]] · [[Abt Aodh]] · [[Abt Declan]] · [[Abt Ignace]] · [[Abt Ilbert]] · [[Abt Serlo]] · [[Abt Étienne]] · [[Bruder Colmán]] · [[Bruder Colmán der Jüngere]] · [[Bruder Fergan]] · [[Bruder Ithel]] · [[Edmond Aubry]] · [[Eilidh MacFie]] · [[Fionnán]] · [[Glockengießer Madoc]] · [[Isla]] · [[Meister Barthélemy]] · [[Meister Richer]] · [[Morven]] · [[Orgelbauer Blaise]] · [[Mühlkanal]]
+- [[Klosterbrunn]] · [[Abtei St. Johannes]] · [[Isla-Hochschule]] · [[Abt Adrien]] · [[Abt Aodh]] · [[Abt Declan]] · [[Abt Ignace]] · [[Abt Ilbert]] · [[Abt Serlo]] · [[Abt Étienne]] · [[Bruder Colmán]] · [[Bruder Colmán der Jüngere]] · [[Bruder Fergan]] · [[Bruder Ithel]] · [[Edmond Aubry]] · [[Eilidh MacFie]] · [[Fionnán]] · [[Glockengießer Madoc]] · [[Isla]] · [[Meister Barthélemy]] · [[Meister Richer]] · [[Morven]] · [[Orgelbauer Blaise]] · [[Mühlkanal]] · [[Islastraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

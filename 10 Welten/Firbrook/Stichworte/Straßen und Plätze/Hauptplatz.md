@@ -12,7 +12,7 @@ tags: [firbrook, stichwort, platz, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Natursteinpflaster · Neustadt, Mitte des Nordteils am Mühlkanal
+Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Natursteinpflaster · Neustadt, Mitte des Nordteils am Mühlkanal · am Hauptplatz, ohne Hausnummer
 
 ## Stichworte
 - um 1180 · Der Markt: Smertula hält den ersten Markt zwischen der Unterstadt und dem alten Turm; daraus wird der Platz.

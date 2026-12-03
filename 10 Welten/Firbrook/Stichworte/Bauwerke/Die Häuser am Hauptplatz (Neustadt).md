@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, ensemble, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1590–1640 · Weserrenaissance und neoflämische Renaissance · Neustadt, Rand des Hauptplatzes
+Baujahre 1590–1640 · Weserrenaissance und neoflämische Renaissance · Neustadt, Rand des Hauptplatzes · Adressen am Hauptplatz
 
 ## Stichworte
 - 1590–1640 · Im Schatten des Rathauses: Die reichen Kaufleute bauen mit dem Rathaus um die Wette.
@@ -34,7 +34,7 @@ Baujahre 1590–1640 · Weserrenaissance und neoflämische Renaissance · Neusta
 - Maueranker: schmiedeeiserne Anker in Zier- und Ziffernform an der Giebelwand.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Diviciacosstraße]]
+- [[Neustadt]] · [[Hauptplatz]] · [[Diviciacosstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

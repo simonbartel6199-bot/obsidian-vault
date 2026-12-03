@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, ensemble, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1924–1975 · elsässisches Fachwerk · Gartenfeld, Wohngebiet zwischen Kanal- und Bahnhofsviertel und Stadtrand
+Baujahre 1924–1975 · elsässisches Fachwerk · Gartenfeld, Wohngebiet zwischen Kanal- und Bahnhofsviertel und Stadtrand · Adressen an den Straßen des Wohngebiets
 
 ## Stichworte
 - um 1450 · Die Gärtner: Vor der Stadt liegt ein Weiler von Gärtnern, die den Markt mit Gemüse versorgen; ihre Fachwerkhöfe stehen rund um die Kirche (ST-24).

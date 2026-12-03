@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, ensemble, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1874–1905 · neoflämische Renaissance der Gründerzeit, Läden im Haussmann-Stil · Gartenfeld, zwischen Kanalviertel und Bahnhof
+Baujahre 1874–1905 · neoflämische Renaissance der Gründerzeit, Läden im Haussmann-Stil · Gartenfeld, zwischen Kanalviertel und Bahnhof · Adressen an den Straßen des Bahnhofsviertels
 
 ## Stichworte
 - 1874–1905 · Die Gründerzeit: Mit der Bahn wächst zwischen Kanalviertel und Gleisen ein neues Viertel.

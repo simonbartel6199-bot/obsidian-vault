@@ -12,7 +12,7 @@ tags: [firbrook, stichwort, platz, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr des Standbilds um 1465 · spätgotisches Standbild aus Kalkstein, farbig gefasst und vergoldet, auf einem Sockel mit Stufen · Neustadt, auf dem größten freien kleinen Platz südwestlich des Hauptplatzes nahe der Salzstraße (ca. 765 m², etwa 26 × 41 m), x 11.901 m · y 10.883 m
+Baujahr des Standbilds um 1465 · spätgotisches Standbild aus Kalkstein, farbig gefasst und vergoldet, auf einem Sockel mit Stufen · Neustadt, auf dem größten freien kleinen Platz südwestlich des Hauptplatzes nahe der Salzstraße (ca. 765 m², etwa 26 × 41 m), x 11.901 m · y 10.883 m · am Rhiannonplatz, ohne Hausnummer
 
 ## Stichworte
 - um 1465 · Das Standbild: Rat und Bürger stiften es gegen Ende ihrer Regentschaft; der Bildhauer Gwrhyd arbeitet nach dem Bildnis von 1428.

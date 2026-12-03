@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, ensemble, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1936 · Rustikalstil der Nationalparkbauten · außerhalb der Ortslage, am Edelweißsee (ca. 1.790 m) und am Miner's Lake (ca. 1.480 m), verbunden durch den Höhenweg
+Baujahre 1936 · Rustikalstil der Nationalparkbauten · außerhalb der Ortslage, am Edelweißsee (ca. 1.790 m) und am Miner's Lake (ca. 1.480 m), verbunden durch den Höhenweg · am Höhenweg, ohne Hausnummer
 
 ## Stichworte
 - 1936 · Der Höhenweg: Kurdirektor Neville Hartley legt für die Kurgäste den Höhenweg zwischen Edelweißsee und Miner's Lake an und lässt an beiden Enden ein Teehaus bauen: das Teehaus am Edelweißsee und das Teehaus an der Stillen Halde.

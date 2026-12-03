@@ -12,7 +12,7 @@
 
 **Nummern:** Ortskürzel und laufende Nummer, dauerhaft. Die Kürzel ST, DK und DV sind Arbeitsnamen, bis Stadt und Dörfer ihre Namen haben.
 
-**Baujahre und Adressen** stehen *(offen)*, bis Geschichte und Straßennamen festliegen.
+**Baujahre** stehen *(offen)*, wo Geschichte und Quellen noch nichts festlegen; die Adressen folgen den Adresstabellen der Viertel- und Ortsbände.
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -24,7 +24,7 @@
 
 ### ST-01 · Die Fachwerkgassen · **E**
 
-*Baujahre 1275–1320, Ladenfronten 1880er · Fachwerk über steinernen Erdgeschossen, Ladenfronten im Haussmann-Stil · Neustadt, Gassennetz zwischen den vier Hauptstraßen · Adressen (offen)*
+*Baujahre 1275–1320, Ladenfronten 1880er · Fachwerk über steinernen Erdgeschossen, Ladenfronten im Haussmann-Stil · Neustadt, Gassennetz zwischen den vier Hauptstraßen · Adressen an den Gassen der Altstadt*
 
 **Geschichte**
 - **1275–1320 · Nach dem Brand:** Der Rat schreibt steinerne Erdgeschosse vor. Zimmermeister Aonghus setzt die ersten Fachwerkhäuser darauf, und die anderen bauen ihm nach.
@@ -66,7 +66,7 @@
 
 ### ST-02 · Die Häuser am Hauptplatz · **E**
 
-*Baujahre 1590–1640 · Weserrenaissance und neoflämische Renaissance · Neustadt, Rand des Hauptplatzes · Adressen (offen)*
+*Baujahre 1590–1640 · Weserrenaissance und neoflämische Renaissance · Neustadt, Rand des Hauptplatzes · Adressen am Hauptplatz*
 
 **Geschichte**
 - **1590–1640 · Im Schatten des Rathauses:** Die reichen Kaufleute bauen mit dem Rathaus um die Wette. Die Witwe Ealasaid baut 1622 das höchste Haus am Platz, mit sieben Stufen am Giebel.
@@ -111,7 +111,7 @@
 
 ### ST-03 · Salz- und Untertorstraße · **E**
 
-*Baujahre 1280–1350 · schottische Altstadt-Bauweise mit hohen Steinhäusern, Staffelgiebeln und Closes · Neustadt, Salzstraße (Westtor – Hauptplatz) und Untertorstraße (Nordtor – Hauptplatz) · Adressen (offen)*
+*Baujahre 1280–1350 · schottische Altstadt-Bauweise mit hohen Steinhäusern, Staffelgiebeln und Closes · Neustadt, Salzstraße (Westtor – Hauptplatz) und Untertorstraße (Nordtor – Hauptplatz) · Adressen an Salzstraße und Untertorstraße*
 
 **Geschichte**
 - **1280–1350 · Die Steinhäuser:** Nach dem Brand bauen die Burgmannen und reichen Bürger nur noch in Stein. Steinmetz Cináed baut die ersten Häuser mit Staffelgiebeln und Closes.
@@ -154,7 +154,7 @@
 
 ### ST-04 · Diviciacosstraße · **E**
 
-*Baujahre 1886–1902 · neoflämische Renaissance · Neustadt, Diviciacosstraße (Südtor – Kanalbrücke – Hauptplatz) · Adressen (offen)*
+*Baujahre 1886–1902 · neoflämische Renaissance · Neustadt, Diviciacosstraße (Südtor – Kanalbrücke – Hauptplatz) · Adressen an der Diviciacosstraße*
 
 **Geschichte**
 - **1886–1902 · Die Straße zum Bahnhof:** Die alten Häuser sind zu klein für den Verkehr vom Bahnhof. Der Architekt Prosper Mauduit baut die Diviciacosstraße fast ganz neu, in Backstein und Haustein.
@@ -196,7 +196,7 @@ Jeder Giebel hat ein Ochsenauge oder eine kleine Figurennische, auf der Spitze e
 
 ### ST-05 · Pilgerstraße · **E**
 
-*Baujahre 1490–1560 · englisches Schwarz-Weiß-Fachwerk der Tudor- und elisabethanischen Zeit, ganz vereinzelt Steinhäuser aus Kalkstein in Tudorgotik · Neustadt, Pilgerstraße (Osttor – südlich an der Kathedrale vorbei – Hauptplatz) · Adressen (offen)*
+*Baujahre 1490–1560 · englisches Schwarz-Weiß-Fachwerk der Tudor- und elisabethanischen Zeit, ganz vereinzelt Steinhäuser aus Kalkstein in Tudorgotik · Neustadt, Pilgerstraße (Osttor – südlich an der Kathedrale vorbei – Hauptplatz) · Adressen an der Pilgerstraße*
 
 **Geschichte**
 - **1490–1560 · Die Schwarz-Weiß-Häuser:** Mit dem Neubau des Klosters kommen Zimmerleute aus dem Westen ins Tal. Zimmermeister Godfrey baut die Pilgerstraße in ihrer Art um.
@@ -261,7 +261,7 @@ Jeder Giebel hat ein Ochsenauge oder eine kleine Figurennische, auf der Spitze e
 
 ### ST-06 · Die Häuser am Wasser · **E**
 
-*Baujahre 1560–1650 · Grachtenhäuser und Fachwerk am Wasser mit stetigem Übergang · Neustadt, am Mühlkanal und an der Uferstraße · Adressen (offen)*
+*Baujahre 1560–1650 · Grachtenhäuser und Fachwerk am Wasser mit stetigem Übergang · Neustadt, am Mühlkanal und an der Uferstraße · Adressen am Mühlkanal und an der Uferstraße*
 
 **Geschichte**
 - **1560–1650 · Am neuen Kanal:** Die Händler bauen ihre Häuser mit Speicher und Ladeluke ans Wasser. Die Holzhändlerin Rodina baut das erste Grachtenhaus.
@@ -632,7 +632,7 @@ Jeder Giebel hat ein Ochsenauge oder eine kleine Figurennische, auf der Spitze e
 
 ### ST-09 · Hauptplatz mit barockem Brunnen · **B**
 
-*Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Natursteinpflaster · Neustadt, Mitte des Nordteils am Mühlkanal · Adresse (offen)*
+*Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Natursteinpflaster · Neustadt, Mitte des Nordteils am Mühlkanal · am Hauptplatz, ohne Hausnummer*
 
 **Geschichte**
 - **um 1180 · Der Markt:** Smertula hält den ersten Markt zwischen der Unterstadt und dem alten Turm; daraus wird der Platz.
@@ -659,7 +659,7 @@ Jeder Giebel hat ein Ochsenauge oder eine kleine Figurennische, auf der Spitze e
 
 ### ST-10 · Stadtmauer mit vier Stadttoren · **B**
 
-*Baujahre 1210–1260 · mittelalterliche Ringmauer mit überdachtem Wehrgang, Kalkbruchstein · Neustadt, rings um die Altstadt am Altstadtring · Adresse (offen)*
+*Baujahre 1210–1260 · mittelalterliche Ringmauer mit überdachtem Wehrgang, Kalkbruchstein · Neustadt, rings um die Altstadt am Altstadtring · am Altstadtring, ohne Hausnummer*
 
 **Geschichte**
 - **1210–1260 · Der Bau:** Die Bürger bauen die Mauer mit vier Toren und bezahlen sie selbst, mit einem Pfennig auf jede Ware, die über den Markt geht. Baumeister ist Gobannitios aus einer Schmiedefamilie der Unterstadt; er baut fünfzig Jahre lang an ihr. Die Unterstadt bleibt draußen, doch Gobannitios setzt das Untertor zu ihr durch.
@@ -716,7 +716,7 @@ Jeder Giebel hat ein Ochsenauge oder eine kleine Figurennische, auf der Spitze e
 
 ### ST-12 · Kanalbrücken der Hauptstraßen · **B**
 
-*Baujahre 1558–1560 (Salzstraße), 1889 (Diviciacosstraße) · zwei schiefe Segmentbogenbrücken, an der Salzstraße aus grauem Kalkstein, an der Diviciacosstraße aus Backstein und Haustein · Neustadt, Salzstraße nahe dem Westscheitel des Hauptplatzes und Diviciacosstraße nahe der Südostecke · Adressen (offen)*
+*Baujahre 1558–1560 (Salzstraße), 1889 (Diviciacosstraße) · zwei schiefe Segmentbogenbrücken, an der Salzstraße aus grauem Kalkstein, an der Diviciacosstraße aus Backstein und Haustein · Neustadt, Salzstraße nahe dem Westscheitel des Hauptplatzes und Diviciacosstraße nahe der Südostecke · im Lauf von Salzstraße und Diviciacosstraße, ohne Hausnummer*
 
 **Geschichte**
 - **1558–1560 · Die ersten Brücken:** Als der Mühlkanal fertig wird, baut Brückenmeister Emlyn an beiden Hauptstraßen schiefe Brücken aus Kalkstein. Er mauert sie schräg, damit die alten Straßen nicht verlegt werden müssen. In die Schlusssteine setzt er das Wappen der Stadt und das des Fürsten Idris.
@@ -742,7 +742,7 @@ Jeder Giebel hat ein Ochsenauge oder eine kleine Figurennische, auf der Spitze e
 
 ### ST-13 · Stege über den Mühlkanal · **B**
 
-*Baujahre 1612 (Steg West), um 1720 (Ost, nördlicher), 1876 (Ost, mittlerer), 1906 (Ost, südlicher) · vier Fußgängerstege in Holz, Backstein und Gusseisen, jeder in eigener Bauart · Neustadt, ein Steg im Westen bei den Fachwerkgassen, drei im Osten zwischen Diviciacosstraße und Mauer · Adressen (offen)*
+*Baujahre 1612 (Steg West), um 1720 (Ost, nördlicher), 1876 (Ost, mittlerer), 1906 (Ost, südlicher) · vier Fußgängerstege in Holz, Backstein und Gusseisen, jeder in eigener Bauart · Neustadt, ein Steg im Westen bei den Fachwerkgassen, drei im Osten zwischen Diviciacosstraße und Mauer · im Lauf der Uferwege, ohne Hausnummer*
 
 **Geschichte**
 - **1612 · Der gedeckte Steg:** Zimmermeister Donncha baut für die Weber der Fachwerkgassen einen Steg mit Dach, damit sie ihr Tuch trocken zum Markt bringen.
@@ -1065,7 +1065,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 ### ST-57 · Rhiannonplatz mit dem Standbild der Fürstin · **A**
 
-*Baujahr des Standbilds um 1465 · spätgotisches Standbild aus Kalkstein, farbig gefasst und vergoldet, auf einem Sockel mit Stufen · Neustadt, auf dem größten freien kleinen Platz südwestlich des Hauptplatzes nahe der Salzstraße (ca. 765 m², etwa 26 × 41 m), x 11.901 m · y 10.883 m · Adresse (offen)*
+*Baujahr des Standbilds um 1465 · spätgotisches Standbild aus Kalkstein, farbig gefasst und vergoldet, auf einem Sockel mit Stufen · Neustadt, auf dem größten freien kleinen Platz südwestlich des Hauptplatzes nahe der Salzstraße (ca. 765 m², etwa 26 × 41 m), x 11.901 m · y 10.883 m · am Rhiannonplatz, ohne Hausnummer*
 
 **Geschichte**
 - **um 1465 · Das Standbild:** Rat und Bürger stiften es gegen Ende ihrer Regentschaft; der Bildhauer Gwrhyd arbeitet nach dem Bildnis von 1428.
@@ -1131,7 +1131,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 ### ST-20 · Bahnhofsviertel · **E**
 
-*Baujahre 1874–1905 · neoflämische Renaissance der Gründerzeit, Läden im Haussmann-Stil · Gartenfeld, zwischen Kanalviertel und Bahnhof · Adressen (offen)*
+*Baujahre 1874–1905 · neoflämische Renaissance der Gründerzeit, Läden im Haussmann-Stil · Gartenfeld, zwischen Kanalviertel und Bahnhof · Adressen an den Straßen des Bahnhofsviertels*
 
 **Geschichte**
 - **1874–1905 · Die Gründerzeit:** Mit der Bahn wächst zwischen Kanalviertel und Gleisen ein neues Viertel. Der Bauunternehmer Normand Thibodeau baut fast die Hälfte der Häuser.
@@ -1169,7 +1169,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 ### ST-21 · Kanalviertel · **E**
 
-*Baujahre 1660–1760 · Grachtenhäuser · Gartenfeld, beiderseits des Mühlkanals zwischen Altstadt und Bahnhofsviertel · Adressen (offen)*
+*Baujahre 1660–1760 · Grachtenhäuser · Gartenfeld, beiderseits des Mühlkanals zwischen Altstadt und Bahnhofsviertel · Adressen an den Straßen beiderseits des Mühlkanals*
 
 **Geschichte**
 - **1660–1760 · Vor der Mauer:** In der Altstadt ist am Kanal kein Platz mehr. Die Händler bauen nach Süden weiter, beiderseits des Wassers bis zu den Feldern. Der Kaufmann Gervais legt 1662 die erste Lände mit Kran an.
@@ -1213,7 +1213,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 ### ST-22 · Wohngebiet am Rand · **E**
 
-*Baujahre 1924–1975 · elsässisches Fachwerk · Gartenfeld, Wohngebiet zwischen Kanal- und Bahnhofsviertel und Stadtrand · Adressen (offen)*
+*Baujahre 1924–1975 · elsässisches Fachwerk · Gartenfeld, Wohngebiet zwischen Kanal- und Bahnhofsviertel und Stadtrand · Adressen an den Straßen des Wohngebiets*
 
 **Geschichte**
 - **um 1450 · Die Gärtner:** Vor der Stadt liegt ein Weiler von Gärtnern, die den Markt mit Gemüse versorgen; ihre Fachwerkhöfe stehen rund um die Kirche (ST-24).
@@ -1482,7 +1482,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 
 ### ST-25 · Brücke des Aubry-Rings über den Mühlkanal · **C**
 
-*Baujahre 1908 · Bogenbrücke aus Backstein und Haustein wie die Brücken der Grachten · Gartenfeld, Kanalviertel, im Lauf des Aubry-Rings · Adresse (offen)*
+*Baujahre 1908 · Bogenbrücke aus Backstein und Haustein wie die Brücken der Grachten · Gartenfeld, Kanalviertel, im Lauf des Aubry-Rings · im Lauf des Aubry-Rings, ohne Hausnummer*
 
 **Geschichte**
 - **1908 · Der Aubry-Ring:** Auf Betreiben von Bürgermeister Edmond Aubry legt die Stadt den Aubry-Ring an, der die Stadtteile vor der Mauer verbindet und seinen Namen trägt; der Ingenieur Archibald Pantulf baut die Brücke passend zu den Grachten.
@@ -1523,7 +1523,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 
 ### ST-26 · Wohngebiet Fischerwiek · **E**
 
-*Baujahre um 1600 bis 1960 · südschwedische Straßen- und Fischerhäuser · Fischerwiek, ganzer Stadtteil außer Schulzentrum und Wiekmarkt · Adressen (offen)*
+*Baujahre um 1600 bis 1960 · südschwedische Straßen- und Fischerhäuser · Fischerwiek, ganzer Stadtteil außer Schulzentrum und Wiekmarkt · Adressen an den Straßen der Fischerwiek*
 
 **Geschichte**
 - **um 1600 · Die Fischerhäuser:** Um die Kirche stehen lange, niedrige Häuser mit einem Nebenhaus im Garten für Netze und Boote.
@@ -1617,7 +1617,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 
 ### ST-29 · Wohngebiet Klosterbrunn · **E**
 
-*Baujahre 1840–1960 · englische Steincottages aus Kalkbruchstein · Klosterbrunn, Wohngebiet ohne Krankenhaus, Kloster, Hauptfriedhof und Leichtathletikstadion · Adressen (offen)*
+*Baujahre 1840–1960 · englische Steincottages aus Kalkbruchstein · Klosterbrunn, Wohngebiet ohne Krankenhaus, Kloster, Hauptfriedhof und Leichtathletikstadion · Adressen an den Straßen von Klosterbrunn*
 
 **Geschichte**
 - **1840 · Die ersten Cottages:** Mit dem Badehaus an der Quelle kommen die Kurgäste. Der Baumeister Reginald Pemberton baut zwischen Kloster und Mühlkanal Cottages zum Mieten, aus Kalkbruchstein mit Steinplattendach.
@@ -1658,7 +1658,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 
 **Adresse:** Islastraße 1
 
-*Abtei St. Johannes im Tal, Patron Johannes der Täufer · Baujahre 1096–1130, Refektorium um 1230, Neubau 1480–1530, Isla-Hochschule 1923, Besucherzentrum 1986 · Benediktinerabtei in englischer Spätgotik und Tudor aus honigfarbenem Kalkstein; romanisch Torbau, Kapitelsaal und die Kerne von Ostflügel und Abtshaus, frühgotisch das Refektorium · Klosterbrunn, am Mühlkanal westlich des Aubry-Rings · Adresse (offen)*
+*Abtei St. Johannes im Tal, Patron Johannes der Täufer · Baujahre 1096–1130, Refektorium um 1230, Neubau 1480–1530, Isla-Hochschule 1923, Besucherzentrum 1986 · Benediktinerabtei in englischer Spätgotik und Tudor aus honigfarbenem Kalkstein; romanisch Torbau, Kapitelsaal und die Kerne von Ostflügel und Abtshaus, frühgotisch das Refektorium · Klosterbrunn, am Mühlkanal westlich des Aubry-Rings · Islastraße 1*
 
 **Geschichte.**
 - **um 990 · Am Hang:** Fionnán und seine Brüder bauen ein kleines Kloster aus Holz und Bruchstein am Hang über dem Tal.
@@ -1990,7 +1990,7 @@ Südlich der Kirche liegen die Gärten bis zum Mühlkanal; eine Mittelachse füh
 - **Lindenallee:** beidseits des Mittelwegs Linden in Reihe, vom Weg des Südportals bis zum Kanaltor.
 - **Kanaltor:** Spitzbogen zwischen zwei runden Türmchen mit Bleihauben, Zinnen und ein Wappenfeld mit dem Wappen der Abtei; davor auf dem Uferweg ein Bootssteg am Kanal.
 
-Adresse *(offen, mit den Straßennamen)*.
+Adresse: Islastraße 1.
 
 ### ST-31 · Krankenhaus · **A**
 
@@ -2669,7 +2669,7 @@ Ein Rundtempel von Ø **8 m** auf **drei** Stufen, mit **acht** ionischen Säule
 
 ### ST-33 · Wohngebiet Unterstadt · **E**
 
-*Baujahre 16. bis 19. Jahrhundert, im Kern älter · englische Steinhäuser aus grauem Kalkstein · Unterstadt, Wohngebiet ohne Arenapark, Hallenbad, Freibad, Burg und Polizeiinspektion · Adressen (offen)*
+*Baujahre 16. bis 19. Jahrhundert, im Kern älter · englische Steinhäuser aus grauem Kalkstein · Unterstadt, Wohngebiet ohne Arenapark, Hallenbad, Freibad, Burg und Polizeiinspektion · Adressen an den Straßen der Unterstadt*
 
 **Geschichte**
 - **seit um 550 v. Chr. · Die Unterstadt:** Am Fuß des Burghügels liegt der älteste Ort des Tals; die Häuser werden immer wieder auf den alten Grundmauern neu gebaut.
@@ -2718,7 +2718,7 @@ Ein Rundtempel von Ø **8 m** auf **drei** Stufen, mit **acht** ionischen Säule
 
 **Adresse:** Burgweg 2
 
-*Baujahre um 1150 (Sockel des Bergfrieds), um 1290–1320 (Wohntürme), 1420–1470 (Zwinger und Ausbau) · mittelalterliche Höhenburg mit Wohntürmen um einen engen Hof, Bergfried und Zwinger, Romanik im Sockel des Bergfrieds, sonst Gotik und Spätgotik; grauer Kalkstein, Zier aus warmgelbem Sandstein, Eichenfachwerk, Schiefer in altdeutscher Deckung · Unterstadt, auf der Kuppe des Burghügels (ca. 1.086 m), die Vorburg nach Südwesten zur Stadt · Adresse (offen)*
+*Baujahre um 1150 (Sockel des Bergfrieds), um 1290–1320 (Wohntürme), 1420–1470 (Zwinger und Ausbau) · mittelalterliche Höhenburg mit Wohntürmen um einen engen Hof, Bergfried und Zwinger, Romanik im Sockel des Bergfrieds, sonst Gotik und Spätgotik; grauer Kalkstein, Zier aus warmgelbem Sandstein, Eichenfachwerk, Schiefer in altdeutscher Deckung · Unterstadt, auf der Kuppe des Burghügels (ca. 1.086 m), die Vorburg nach Südwesten zur Stadt · Burgweg 2*
 
 **Geschichte.**
 - **um 100 v. Chr. · Die erste Wehranlage:** Vindoros macht aus dem alten Fluchtplatz mit Wall auf der Kuppe einen Sitz mit Palisade und Torbau, von dem aus er den Zoll eintreibt.
@@ -2934,7 +2934,7 @@ Zusammen stehen in Zwinger, Hof und Vorburg **ca. 60** Bäume.
 | LED-Fassade an den Längsseiten | **ca. 14 m** hoch |
 | Glasfronten | **ca. 12 m** |
 
-**Außenhaut.** Die Wand ist aus gebogenen Metallpaneelen, abwechselnd in Tannengrün, Rot und Lärchengold, in Bändern um das Oval gelegt. Beide Längsseiten tragen außen über **ca. 100 m** Länge und **ca. 14 m** Höhe eine LED-Fassade, die dem Bogen der Wand folgt: Sie kann die Arena ganz in einer Farbe leuchten lassen, Muster, Schrift und Bilder zeigen und jede Veranstaltung eigens beleuchten; im Advent trägt sie die Farben der Weihnacht. Unter ihr liegen in jeder Längsseite **vier** Ausgänge von je **2,4 m**.
+**Außenhaut.** Die Wand ist aus gebogenen Metallpaneelen, abwechselnd in Tannengrün, Rot (Kerzenrot #C8102E) und Lärchengold, in Bändern um das Oval gelegt. Beide Längsseiten tragen außen über **ca. 100 m** Länge und **ca. 14 m** Höhe eine LED-Fassade, die dem Bogen der Wand folgt: Sie kann die Arena ganz in einer Farbe leuchten lassen, Muster, Schrift und Bilder zeigen und jede Veranstaltung eigens beleuchten; im Advent trägt sie die Farben der Weihnacht. Unter ihr liegen in jeder Längsseite **vier** Ausgänge von je **2,4 m**.
 - **Aufbau der Längsseiten**: Unten, bis **ca. 5 m**, ist die LED-Fassade geschlossen; innen ist die Wand dort mit Lärchenholz aus dem Tal verkleidet, mit Sitznischen, warmem Licht und Vitrinen zur Geschichte beider Vereine, sodass der Umlauf auf Ebene 1 gemütlich ist. Darüber, von **ca. 5 m** bis **ca. 14,5 m**, besteht die LED-Fassade aus einem Gewebe aus Edelstahl mit eingewebten LED-Leisten, zu etwa **60 %** durchsichtig, vor einer Glaswand; dazwischen liegt ein Wartungsgang von **ca. 1 m**, die Hülle ist hier **ca. 1,5 m** dick. Von innen sieht man über dem Holz durch Glas und Gewebe hinaus auf Park und Berge, Tageslicht fällt in Umlauf und Obergeschoss; von außen leuchtet die Fassade unverändert.
 
 **Die Rundungen**. An beiden Rundungen schließt die Arena mit einer gebogenen Glasfront von **ca. 40 × 12 m**, die der Form der Hülle folgt und **ca. 2 m** vor der Wand steht. Sie besteht aus **zwei** Flügeln, die dem Bogen folgend vor der Wand zur Seite gleiten. Vor Spielbeginn stehen sie ein Stück offen, sodass die Besucher von der Einlasszone hineingehen; im Sommer öffnen sie sich ganz zum Park, im Winter bleiben sie geschlossen und geben den Blick auf den verschneiten Park, die Berge und im Osten auf den Burghügel frei.
@@ -3133,7 +3133,7 @@ Die kleine Halle hat ein Becken von **12,5 × 8 m** mit wärmerem Wasser, ein fl
 
 ### ST-39 · Wohngebiet Kirchacker innen · **E**
 
-*Baujahre um 1885–1910 · rot-weißes Fachwerk über Bruchstein, Schieferdächer · Kirchacker, Wohngebiet innerhalb des Aubry-Rings · Adressen (offen)*
+*Baujahre um 1885–1910 · rot-weißes Fachwerk über Bruchstein, Schieferdächer · Kirchacker, Wohngebiet innerhalb des Aubry-Rings · Adressen an den Straßen innerhalb des Aubry-Rings*
 
 **Geschichte**
 - **um 1885 · Über die Felder:** Der Baumeister Konrad Gebhardt legt im Osten neue Straßen über die Felder der Bauern der Unterstadt an und baut in rot-weißem Fachwerk über Bruchstein, mit großen Gärten.
@@ -3174,7 +3174,7 @@ Die kleine Halle hat ein Becken von **12,5 × 8 m** mit wärmerem Wasser, ein fl
 
 ### ST-40 · Wohngebiet Kirchacker außen · **E**
 
-*Baujahre 1920er–1970er · norwegische Holzhäuser · Kirchacker, Wohngebiet außerhalb des Aubry-Rings · Adressen (offen)*
+*Baujahre 1920er–1970er · norwegische Holzhäuser · Kirchacker, Wohngebiet außerhalb des Aubry-Rings · Adressen an den Straßen außerhalb des Aubry-Rings*
 
 **Geschichte**
 - **1920er–1970er · Die Holzhäuser:** Hinter dem Aubry-Ring baut Zimmermeister Arvid Bjarnason, aus einer Familie vom Hang über dem Vorland, Holzhäuser nach Art seiner nordischen Vorfahren; die anderen bauen ihm nach.
@@ -3879,7 +3879,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 
 ### ST-47 · Lawinengalerien an den Passstraßen West und Ost · **C**
 
-*Baujahre 1790–1820, verlängert und verstärkt nach 1951 · gewölbte Schutzgalerien aus Bruchstein nach Art der Passgalerien des 19. Jahrhunderts · außerhalb der Ortslage, Passstraße West auf ca. 1.740 m und Passstraße Ost auf ca. 1.260 m · Adressen (offen)*
+*Baujahre 1790–1820, verlängert und verstärkt nach 1951 · gewölbte Schutzgalerien aus Bruchstein nach Art der Passgalerien des 19. Jahrhunderts · außerhalb der Ortslage, Passstraße West auf ca. 1.740 m und Passstraße Ost auf ca. 1.260 m · an der Passstraße, ohne Hausnummer*
 
 **Geschichte**
 - **1790–1820 · Die Galerien:** Beim Ausbau der Passstraßen baut der Straßenbaumeister Malcolm an beiden Pässen gewölbte Galerien aus Bruchstein gegen die Lawinen.
@@ -3897,7 +3897,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 
 ### ST-48 · Almhütten · **E**
 
-*Baujahre 1750–1850, auf älteren Grundmauern · alpine Almhütte, Blockbau auf Bruchstein · außerhalb der Ortslage, Almen an der Ringstraße, ca. 1.960–2.200 m · Adressen (offen)*
+*Baujahre 1750–1850, auf älteren Grundmauern · alpine Almhütte, Blockbau auf Bruchstein · außerhalb der Ortslage, Almen an der Ringstraße, ca. 1.960–2.200 m · an der Ringstraße, ohne Hausnummer*
 
 **Geschichte**
 - **seit ca. 3500 v. Chr. · Die Almen:** Die Hirten treiben im Sommer das Vieh hinauf; seit Moritasgos teilen Grenzsteine die Almen zwischen Vorland und Kessel.
@@ -3935,7 +3935,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 
 ### ST-49 · Berggasthäuser · **E**
 
-*Baujahre 1932 (Berggasthaus Salzpass), 1936 (Pilgerhaus), 1938 (Berggasthaus Edelweißkopf) · Rustikalstil der Nationalparkbauten, Rundholz auf Feldstein · außerhalb der Ortslage, an der Bergstation der Seilbahn (ca. 2.710 m) und auf den Passhöhen von Salzpass (ca. 2.170 m) und Pilgrims Pass (ca. 2.240 m) · Adressen (offen)*
+*Baujahre 1932 (Berggasthaus Salzpass), 1936 (Pilgerhaus), 1938 (Berggasthaus Edelweißkopf) · Rustikalstil der Nationalparkbauten, Rundholz auf Feldstein · außerhalb der Ortslage, an der Bergstation der Seilbahn (ca. 2.710 m) und auf den Passhöhen von Salzpass (ca. 2.170 m) und Pilgrims Pass (ca. 2.240 m) · an Bergstation und Passhöhen, ohne Hausnummer*
 
 **Geschichte**
 - **1932–1938 · Die Gasthäuser:** Mit dem Passbus und der Seilbahn kommen Gäste auf die Höhen. Der Architekt Iain Ashby baut alle drei Häuser aus Rundholz auf Feldstein: das Berggasthaus Salzpass, das Pilgerhaus und zuletzt, zur Eröffnung der Seilbahn, das Berggasthaus Edelweißkopf.
@@ -3973,7 +3973,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 
 ### ST-50 · Karseehütte · **E**
 
-*Baujahr 1934 · Rustikalstil der Nationalparkbauten, Rundholz auf Feldstein · außerhalb der Ortslage, am Blauen Karsee im Nordwesten, ca. 1.880 m · Adressen (offen)*
+*Baujahr 1934 · Rustikalstil der Nationalparkbauten, Rundholz auf Feldstein · außerhalb der Ortslage, am Blauen Karsee im Nordwesten, ca. 1.880 m · am Blauen Karsee, ohne Hausnummer*
 
 **Geschichte**
 - **1934 · Die Hütte:** Die Bergführerin Mhairi Galbraith baut sie mit Freunden am Ufer, als Unterkunft für Bergsteiger.
@@ -4004,7 +4004,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 
 ### ST-51 · Teehäuser · **E**
 
-*Baujahre 1936 · Rustikalstil der Nationalparkbauten · außerhalb der Ortslage, am Edelweißsee (ca. 1.790 m) und am Miner's Lake (ca. 1.480 m), verbunden durch den Höhenweg · Adressen (offen)*
+*Baujahre 1936 · Rustikalstil der Nationalparkbauten · außerhalb der Ortslage, am Edelweißsee (ca. 1.790 m) und am Miner's Lake (ca. 1.480 m), verbunden durch den Höhenweg · am Höhenweg, ohne Hausnummer*
 
 **Geschichte**
 - **1936 · Der Höhenweg:** Kurdirektor Neville Hartley legt für die Kurgäste den Höhenweg zwischen Edelweißsee und Miner's Lake an und lässt an beiden Enden ein Teehaus bauen: das Teehaus am Edelweißsee und das Teehaus an der Stillen Halde.
@@ -4031,7 +4031,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 
 ### ST-52 · Schutzhütten · **E**
 
-*Baujahre 1952–1953 · alpine Schutzhütte aus Stein · außerhalb der Ortslage, im Süden am West- und Ostrand, ca. 2.310 und 2.380 m · Adressen (offen)*
+*Baujahre 1952–1953 · alpine Schutzhütte aus Stein · außerhalb der Ortslage, im Süden am West- und Ostrand, ca. 2.310 und 2.380 m · im Gebirge, ohne Hausnummer*
 
 **Geschichte**
 - **1952–1953 · Nach dem Lawinenwinter:** Rory MacAskill und die neue Bergwacht bauen zwei Schutzhütten aus Stein mit Winterraum, damit niemand mehr im Sturm draußen bleiben muss: die Sturmkappenhütte im Westen und die Morgenfeuerhütte im Osten.
@@ -4075,7 +4075,7 @@ Stufe G: 5 · Stufe A: 14 · Stufe B: 12 · Stufe C: 12 · Stufe E: 19 · zusamm
 
 ### DK-01 · Das Bergdorf mit seinen Bauernhöfen · **E**
 
-*Baujahre 1500–1900, auf Höfen seit um 280 · Bergdorf nordamerikanischer Art, Blockhäuser und Holzcottages · Glenhaven, Straßendorf an der Hauptstraße zwischen Landstraße und Passstraße · Adressen (offen)*
+*Baujahre 1500–1900, auf Höfen seit um 280 · Bergdorf nordamerikanischer Art, Blockhäuser und Holzcottages · Glenhaven, Straßendorf an der Hauptstraße zwischen Landstraße und Passstraße · Adressen an der Hauptstraße*
 
 **Geschichte**
 - **um 280 · Die Gründung:** Die Hirtin Senovira überwintert mit drei Familien unter dem Pilgrims Pass.
@@ -4216,7 +4216,7 @@ Stufe G: 5 · Stufe A: 14 · Stufe B: 12 · Stufe C: 12 · Stufe E: 19 · zusamm
 
 ### DK-07 · Gasthäuser mit Frühstückspension · **C**
 
-*Baujahre 1932–1938 · Lodges im Rustikalstil, Feldstein und Rundholz · Glenhaven, an der Hauptstraße zur Rennstrecke hin · Adressen (offen)*
+*Baujahre 1932–1938 · Lodges im Rustikalstil, Feldstein und Rundholz · Glenhaven, an der Hauptstraße zur Rennstrecke hin · Adressen an der Hauptstraße*
 
 **Adresse:** Blandovikastraße 24, 26 und 28
 
@@ -4243,7 +4243,7 @@ Stufe C: 6 · Stufe E: 1 · zusammen 7 Einträge.
 
 ### DV-01 · Das Bauerndorf mit seinen Bauernhöfen und Hofläden · **E**
 
-*Baujahre 1755–1800, auf Höfen seit um 50 v. Chr. · alpines Bauernhaus, gemauertes Erdgeschoss und Blockbau-Obergeschoss · Neelville, Haufendorf um den Anger · Adressen (offen)*
+*Baujahre 1755–1800, auf Höfen seit um 50 v. Chr. · alpines Bauernhaus, gemauertes Erdgeschoss und Blockbau-Obergeschoss · Neelville, Haufendorf um den Anger · Adressen am Anger und an den Wegen des Dorfs*
 
 **Geschichte**
 - **um 50 v. Chr. · Die Gründung:** Matugena zieht mit ihren Kindern und zwei Familien vor die Engstelle und rodet die beste Weide des Tals.
@@ -4373,7 +4373,7 @@ Stufe C: 4 · Stufe E: 1 · zusammen 5 Einträge.
 
 ### BS-01 · Candlewick am Miner's Lake · **E**
 
-*Baujahre 1874–1895 · Bergbaustadt amerikanischer Art um 1880, viktorianische Main Street mit Holzhäusern und Backsteinblöcken, dahinter Holzhäuser am Hang · Candlewick an der Passstraße Ost, Nordufer des Miner's Lake, ca. 1.500–1.560 m · Adressen (offen)*
+*Baujahre 1874–1895 · Bergbaustadt amerikanischer Art um 1880, viktorianische Main Street mit Holzhäusern und Backsteinblöcken, dahinter Holzhäuser am Hang · Candlewick an der Passstraße Ost, Nordufer des Miner's Lake, ca. 1.500–1.560 m · Adressen an Main Street und Terrassenstraße*
 
 **Geschichte**
 - **1870er · Die Rückkehrer:** Cathal MacEachern bringt den Korb mit der Erde zurück und kauft mit anderen Rückkehrern das Land am Miner's Lake; sie bauen so, wie sie es in Übersee gelernt haben.

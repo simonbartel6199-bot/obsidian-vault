@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1612 (Steg West), um 1720 (Ost, nördlicher), 1876 (Ost, mittlerer), 1906 (Ost, südlicher) · vier Fußgängerstege in Holz, Backstein und Gusseisen, jeder in eigener Bauart · Neustadt, ein Steg im Westen bei den Fachwerkgassen, drei im Osten zwischen Diviciacosstraße und Mauer
+Baujahre 1612 (Steg West), um 1720 (Ost, nördlicher), 1876 (Ost, mittlerer), 1906 (Ost, südlicher) · vier Fußgängerstege in Holz, Backstein und Gusseisen, jeder in eigener Bauart · Neustadt, ein Steg im Westen bei den Fachwerkgassen, drei im Osten zwischen Diviciacosstraße und Mauer · im Lauf der Uferwege, ohne Hausnummer
 
 ## Stichworte
 - 1612 · Der gedeckte Steg: Zimmermeister Donncha baut für die Weber der Fachwerkgassen einen Steg mit Dach, damit sie ihr Tuch trocken zum Markt bringen.

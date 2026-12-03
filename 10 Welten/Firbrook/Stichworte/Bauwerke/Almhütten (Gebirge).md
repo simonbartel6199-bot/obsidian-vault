@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, ensemble, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1750–1850, auf älteren Grundmauern · alpine Almhütte, Blockbau auf Bruchstein · außerhalb der Ortslage, Almen an der Ringstraße, ca. 1.960–2.200 m
+Baujahre 1750–1850, auf älteren Grundmauern · alpine Almhütte, Blockbau auf Bruchstein · außerhalb der Ortslage, Almen an der Ringstraße, ca. 1.960–2.200 m · an der Ringstraße, ohne Hausnummer
 
 ## Stichworte
 - seit ca. 3500 v. Chr. · Die Almen: Die Hirten treiben im Sommer das Vieh hinauf; seit Moritasgos teilen Grenzsteine die Almen zwischen Vorland und Kessel.

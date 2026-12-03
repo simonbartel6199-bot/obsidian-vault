@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, ensemble, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1886–1902 · neoflämische Renaissance · Neustadt, Diviciacosstraße (Südtor – Kanalbrücke – Hauptplatz)
+Baujahre 1886–1902 · neoflämische Renaissance · Neustadt, Diviciacosstraße (Südtor – Kanalbrücke – Hauptplatz) · Adressen an der Diviciacosstraße
 
 ## Stichworte
 - 1886–1902 · Die Straße zum Bahnhof: Die alten Häuser sind zu klein für den Verkehr vom Bahnhof.

@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, ensemble, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1840–1960 · englische Steincottages aus Kalkbruchstein · Klosterbrunn, Wohngebiet ohne Krankenhaus, Kloster, Hauptfriedhof und Leichtathletikstadion
+Baujahre 1840–1960 · englische Steincottages aus Kalkbruchstein · Klosterbrunn, Wohngebiet ohne Krankenhaus, Kloster, Hauptfriedhof und Leichtathletikstadion · Adressen an den Straßen von Klosterbrunn
 
 ## Stichworte
 - 1840 · Die ersten Cottages: Mit dem Badehaus an der Quelle kommen die Kurgäste.

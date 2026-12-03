@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, ensemble, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1755–1800, auf Höfen seit um 50 v. Chr. · alpines Bauernhaus, gemauertes Erdgeschoss und Blockbau-Obergeschoss · Neelville, Haufendorf um den Anger
+Baujahre 1755–1800, auf Höfen seit um 50 v. Chr. · alpines Bauernhaus, gemauertes Erdgeschoss und Blockbau-Obergeschoss · Neelville, Haufendorf um den Anger · Adressen am Anger und an den Wegen des Dorfs
 
 ## Stichworte
 - um 50 v. Chr. · Die Gründung: Matugena zieht mit ihren Kindern und zwei Familien vor die Engstelle und rodet die beste Weide des Tals.

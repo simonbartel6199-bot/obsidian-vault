@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, ensemble, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre um 1600 bis 1960 · südschwedische Straßen- und Fischerhäuser · Fischerwiek, ganzer Stadtteil außer Schulzentrum und Wiekmarkt
+Baujahre um 1600 bis 1960 · südschwedische Straßen- und Fischerhäuser · Fischerwiek, ganzer Stadtteil außer Schulzentrum und Wiekmarkt · Adressen an den Straßen der Fischerwiek
 
 ## Stichworte
 - um 1600 · Die Fischerhäuser: Um die Kirche stehen lange, niedrige Häuser mit einem Nebenhaus im Garten für Netze und Boote.

@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, ensemble, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre um 1885–1910 · rot-weißes Fachwerk über Bruchstein, Schieferdächer · Kirchacker, Wohngebiet innerhalb des Aubry-Rings
+Baujahre um 1885–1910 · rot-weißes Fachwerk über Bruchstein, Schieferdächer · Kirchacker, Wohngebiet innerhalb des Aubry-Rings · Adressen an den Straßen innerhalb des Aubry-Rings
 
 ## Stichworte
 - um 1885 · Über die Felder: Der Baumeister Konrad Gebhardt legt im Osten neue Straßen über die Felder der Bauern der Unterstadt an und baut in rot-weißem Fachwerk über Bruchstein, mit großen Gärten.

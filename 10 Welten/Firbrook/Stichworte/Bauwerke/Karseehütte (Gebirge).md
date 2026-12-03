@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, ensemble, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr 1934 · Rustikalstil der Nationalparkbauten, Rundholz auf Feldstein · außerhalb der Ortslage, am Blauen Karsee im Nordwesten, ca. 1.880 m
+Baujahr 1934 · Rustikalstil der Nationalparkbauten, Rundholz auf Feldstein · außerhalb der Ortslage, am Blauen Karsee im Nordwesten, ca. 1.880 m · am Blauen Karsee, ohne Hausnummer
 
 ## Stichworte
 - 1934 · Die Hütte: Die Bergführerin Mhairi Galbraith baut sie mit Freunden am Ufer, als Unterkunft für Bergsteiger.

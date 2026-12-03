@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, ensemble, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1932 (Berggasthaus Salzpass), 1936 (Pilgerhaus), 1938 (Berggasthaus Edelweißkopf) · Rustikalstil der Nationalparkbauten, Rundholz auf Feldstein · außerhalb der Ortslage, an der Bergstation der Seilbahn (ca. 2.710 m) und auf den Passhöhen von Salzpass (ca. 2.170 m) und Pilgrims Pass (ca. 2.240 m)
+Baujahre 1932 (Berggasthaus Salzpass), 1936 (Pilgerhaus), 1938 (Berggasthaus Edelweißkopf) · Rustikalstil der Nationalparkbauten, Rundholz auf Feldstein · außerhalb der Ortslage, an der Bergstation der Seilbahn (ca. 2.710 m) und auf den Passhöhen von Salzpass (ca. 2.170 m) und Pilgrims Pass (ca. 2.240 m) · an Bergstation und Passhöhen, ohne Hausnummer
 
 ## Stichworte
 - 1932–1938 · Die Gasthäuser: Mit dem Passbus und der Seilbahn kommen Gäste auf die Höhen.

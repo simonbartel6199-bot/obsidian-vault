@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, ensemble, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1920er–1970er · norwegische Holzhäuser · Kirchacker, Wohngebiet außerhalb des Aubry-Rings
+Baujahre 1920er–1970er · norwegische Holzhäuser · Kirchacker, Wohngebiet außerhalb des Aubry-Rings · Adressen an den Straßen außerhalb des Aubry-Rings
 
 ## Stichworte
 - 1920er–1970er · Die Holzhäuser: Hinter dem Aubry-Ring baut Zimmermeister Arvid Bjarnason, aus einer Familie vom Hang über dem Vorland, Holzhäuser nach Art seiner nordischen Vorfahren; die anderen bauen ihm nach.

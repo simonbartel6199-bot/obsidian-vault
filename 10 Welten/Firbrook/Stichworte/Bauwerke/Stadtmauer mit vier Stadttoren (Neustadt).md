@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1210–1260 · mittelalterliche Ringmauer mit überdachtem Wehrgang, Kalkbruchstein · Neustadt, rings um die Altstadt am Altstadtring
+Baujahre 1210–1260 · mittelalterliche Ringmauer mit überdachtem Wehrgang, Kalkbruchstein · Neustadt, rings um die Altstadt am Altstadtring · am Altstadtring, ohne Hausnummer
 
 ## Stichworte
 - 1210–1260 · Der Bau: Die Bürger bauen die Mauer mit vier Toren und bezahlen sie selbst, mit einem Pfennig auf jede Ware, die über den Markt geht.

@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1790–1820, verlängert und verstärkt nach 1951 · gewölbte Schutzgalerien aus Bruchstein nach Art der Passgalerien des 19. Jahrhunderts · außerhalb der Ortslage, Passstraße West auf ca. 1.740 m und Passstraße Ost auf ca. 1.260 m
+Baujahre 1790–1820, verlängert und verstärkt nach 1951 · gewölbte Schutzgalerien aus Bruchstein nach Art der Passgalerien des 19. Jahrhunderts · außerhalb der Ortslage, Passstraße West auf ca. 1.740 m und Passstraße Ost auf ca. 1.260 m · an der Passstraße, ohne Hausnummer
 
 ## Stichworte
 - 1790–1820 · Die Galerien: Beim Ausbau der Passstraßen baut der Straßenbaumeister Malcolm an beiden Pässen gewölbte Galerien aus Bruchstein gegen die Lawinen.

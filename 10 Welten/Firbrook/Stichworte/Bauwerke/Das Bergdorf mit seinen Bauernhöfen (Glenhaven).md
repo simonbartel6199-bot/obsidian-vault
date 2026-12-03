@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, ensemble, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1500–1900, auf Höfen seit um 280 · Bergdorf nordamerikanischer Art, Blockhäuser und Holzcottages · Glenhaven, Straßendorf an der Hauptstraße zwischen Landstraße und Passstraße
+Baujahre 1500–1900, auf Höfen seit um 280 · Bergdorf nordamerikanischer Art, Blockhäuser und Holzcottages · Glenhaven, Straßendorf an der Hauptstraße zwischen Landstraße und Passstraße · Adressen an der Hauptstraße
 
 ## Stichworte
 - um 280 · Die Gründung: Die Hirtin Senovira überwintert mit drei Familien unter dem Pilgrims Pass.

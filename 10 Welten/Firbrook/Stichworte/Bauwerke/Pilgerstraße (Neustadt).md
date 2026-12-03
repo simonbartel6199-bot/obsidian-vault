@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, ensemble, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1490–1560 · englisches Schwarz-Weiß-Fachwerk der Tudor- und elisabethanischen Zeit, ganz vereinzelt Steinhäuser aus Kalkstein in Tudorgotik · Neustadt, Pilgerstraße (Osttor – südlich an der Kathedrale vorbei – Hauptplatz)
+Baujahre 1490–1560 · englisches Schwarz-Weiß-Fachwerk der Tudor- und elisabethanischen Zeit, ganz vereinzelt Steinhäuser aus Kalkstein in Tudorgotik · Neustadt, Pilgerstraße (Osttor – südlich an der Kathedrale vorbei – Hauptplatz) · Adressen an der Pilgerstraße
 
 ## Stichworte
 - 1490–1560 · Die Schwarz-Weiß-Häuser: Mit dem Neubau des Klosters kommen Zimmerleute aus dem Westen ins Tal.

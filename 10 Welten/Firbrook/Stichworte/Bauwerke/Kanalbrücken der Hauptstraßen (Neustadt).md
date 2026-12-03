@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1558–1560 (Salzstraße), 1889 (Diviciacosstraße) · zwei schiefe Segmentbogenbrücken, an der Salzstraße aus grauem Kalkstein, an der Diviciacosstraße aus Backstein und Haustein · Neustadt, Salzstraße nahe dem Westscheitel des Hauptplatzes und Diviciacosstraße nahe der Südostecke
+Baujahre 1558–1560 (Salzstraße), 1889 (Diviciacosstraße) · zwei schiefe Segmentbogenbrücken, an der Salzstraße aus grauem Kalkstein, an der Diviciacosstraße aus Backstein und Haustein · Neustadt, Salzstraße nahe dem Westscheitel des Hauptplatzes und Diviciacosstraße nahe der Südostecke · im Lauf von Salzstraße und Diviciacosstraße, ohne Hausnummer
 
 ## Stichworte
 - 1558–1560 · Die ersten Brücken: Als der Mühlkanal fertig wird, baut Brückenmeister Emlyn an beiden Hauptstraßen schiefe Brücken aus Kalkstein.

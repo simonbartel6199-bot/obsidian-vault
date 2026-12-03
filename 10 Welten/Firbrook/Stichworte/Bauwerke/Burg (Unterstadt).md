@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre um 1150 (Sockel des Bergfrieds), um 1290–1320 (Wohntürme), 1420–1470 (Zwinger und Ausbau) · mittelalterliche Höhenburg mit Wohntürmen um einen engen Hof, Bergfried und Zwinger, Romanik im Sockel des Bergfrieds, sonst Gotik und Spätgotik; grauer Kalkstein, Zier aus warmgelbem Sandstein, Eichenfachwerk, Schiefer in altdeutscher Deckung · Unterstadt, auf der Kuppe des Burghügels (ca. 1.086 m), die Vorburg nach Südwesten zur Stadt
+Baujahre um 1150 (Sockel des Bergfrieds), um 1290–1320 (Wohntürme), 1420–1470 (Zwinger und Ausbau) · mittelalterliche Höhenburg mit Wohntürmen um einen engen Hof, Bergfried und Zwinger, Romanik im Sockel des Bergfrieds, sonst Gotik und Spätgotik; grauer Kalkstein, Zier aus warmgelbem Sandstein, Eichenfachwerk, Schiefer in altdeutscher Deckung · Unterstadt, auf der Kuppe des Burghügels (ca. 1.086 m), die Vorburg nach Südwesten zur Stadt · Burgweg 2
 
 ## Stichworte
 - um 100 v. Chr. · Die erste Wehranlage: Vindoros macht aus dem alten Fluchtplatz mit Wall auf der Kuppe einen Sitz mit Palisade und Torbau, von dem aus er den Zoll eintreibt.
@@ -35,7 +35,7 @@ Baujahre um 1150 (Sockel des Bergfrieds), um 1290–1320 (Wohntürme), 1420–14
 - 2024–2025: Die Jugendherberge wird innen saniert.
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Angus]] · [[Baumeister Glyn]] · [[Céleste]] · [[Eporedorix]] · [[Fürst Dumnorix]] · [[Fürst Nertomaros]] · [[Fürst Onfroi]] · [[Fürstin Elen]] · [[Fürstin Litumara]] · [[Fürstin Rhiannon]] · [[Gordon MacQuarrie]] · [[Litaviccos]] · [[Meister Rotrou]] · [[Tancrède]] · [[Toutorix]] · [[Sonnenfeuer]] · [[Winterturnier der Ritter]] · [[Laternenführung auf der Burg]] · [[Martinsfeuer und Martinsumzug]] · [[Strohsterne am größten Bergahorn]]
+- [[Unterstadt]] · [[Angus]] · [[Baumeister Glyn]] · [[Céleste]] · [[Eporedorix]] · [[Fürst Dumnorix]] · [[Fürst Nertomaros]] · [[Fürst Onfroi]] · [[Fürstin Elen]] · [[Fürstin Litumara]] · [[Fürstin Rhiannon]] · [[Gordon MacQuarrie]] · [[Litaviccos]] · [[Meister Rotrou]] · [[Tancrède]] · [[Toutorix]] · [[Burgweg]] · [[Sonnenfeuer]] · [[Winterturnier der Ritter]] · [[Laternenführung auf der Burg]] · [[Martinsfeuer und Martinsumzug]] · [[Strohsterne am größten Bergahorn]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

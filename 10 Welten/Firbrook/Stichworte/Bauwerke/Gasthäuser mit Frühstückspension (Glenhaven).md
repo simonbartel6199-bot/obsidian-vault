@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1932–1938 · Lodges im Rustikalstil, Feldstein und Rundholz · Glenhaven, an der Hauptstraße zur Rennstrecke hin
+Baujahre 1932–1938 · Lodges im Rustikalstil, Feldstein und Rundholz · Glenhaven, an der Hauptstraße zur Rennstrecke hin · Adressen an der Hauptstraße
 
 ## Stichworte
 - 1932–1938 · Mit der Rennstrecke: Die Rennen bringen Gäste ins Dorf.

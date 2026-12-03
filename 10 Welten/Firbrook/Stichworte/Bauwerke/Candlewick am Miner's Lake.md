@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, ensemble, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1874–1895 · Bergbaustadt amerikanischer Art um 1880, viktorianische Main Street mit Holzhäusern und Backsteinblöcken, dahinter Holzhäuser am Hang · Candlewick an der Passstraße Ost, Nordufer des Miner's Lake, ca. 1.500–1.560 m
+Baujahre 1874–1895 · Bergbaustadt amerikanischer Art um 1880, viktorianische Main Street mit Holzhäusern und Backsteinblöcken, dahinter Holzhäuser am Hang · Candlewick an der Passstraße Ost, Nordufer des Miner's Lake, ca. 1.500–1.560 m · Adressen an Main Street und Terrassenstraße
 
 ## Stichworte
 - 1870er · Die Rückkehrer: Cathal MacEachern bringt den Korb mit der Erde zurück und kauft mit anderen Rückkehrern das Land am Miner's Lake; sie bauen so, wie sie es in Übersee gelernt haben.

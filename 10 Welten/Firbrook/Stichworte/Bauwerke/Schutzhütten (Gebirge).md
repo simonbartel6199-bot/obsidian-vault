@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, ensemble, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1952–1953 · alpine Schutzhütte aus Stein · außerhalb der Ortslage, im Süden am West- und Ostrand, ca. 2.310 und 2.380 m
+Baujahre 1952–1953 · alpine Schutzhütte aus Stein · außerhalb der Ortslage, im Süden am West- und Ostrand, ca. 2.310 und 2.380 m · im Gebirge, ohne Hausnummer
 
 ## Stichworte
 - 1952–1953 · Nach dem Lawinenwinter: Rory MacAskill und die neue Bergwacht bauen zwei Schutzhütten aus Stein mit Winterraum, damit niemand mehr im Sturm draußen bleiben muss: die Sturmkappenhütte im Westen und die Morgenfeuerhütte im Osten.

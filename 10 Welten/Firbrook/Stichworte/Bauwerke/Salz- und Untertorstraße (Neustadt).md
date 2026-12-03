@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, ensemble, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1280–1350 · schottische Altstadt-Bauweise mit hohen Steinhäusern, Staffelgiebeln und Closes · Neustadt, Salzstraße (Westtor – Hauptplatz) und Untertorstraße (Nordtor – Hauptplatz)
+Baujahre 1280–1350 · schottische Altstadt-Bauweise mit hohen Steinhäusern, Staffelgiebeln und Closes · Neustadt, Salzstraße (Westtor – Hauptplatz) und Untertorstraße (Nordtor – Hauptplatz) · Adressen an Salzstraße und Untertorstraße
 
 ## Stichworte
 - 1280–1350 · Die Steinhäuser: Nach dem Brand bauen die Burgmannen und reichen Bürger nur noch in Stein.

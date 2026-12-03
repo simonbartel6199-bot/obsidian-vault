@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, ensemble, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1560–1650 · Grachtenhäuser und Fachwerk am Wasser mit stetigem Übergang · Neustadt, am Mühlkanal und an der Uferstraße
+Baujahre 1560–1650 · Grachtenhäuser und Fachwerk am Wasser mit stetigem Übergang · Neustadt, am Mühlkanal und an der Uferstraße · Adressen am Mühlkanal und an der Uferstraße
 
 ## Stichworte
 - 1560–1650 · Am neuen Kanal: Die Händler bauen ihre Häuser mit Speicher und Ladeluke ans Wasser.

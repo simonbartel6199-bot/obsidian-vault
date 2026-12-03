@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, ensemble, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1660–1760 · Grachtenhäuser · Gartenfeld, beiderseits des Mühlkanals zwischen Altstadt und Bahnhofsviertel
+Baujahre 1660–1760 · Grachtenhäuser · Gartenfeld, beiderseits des Mühlkanals zwischen Altstadt und Bahnhofsviertel · Adressen an den Straßen beiderseits des Mühlkanals
 
 ## Stichworte
 - 1660–1760 · Vor der Mauer: In der Altstadt ist am Kanal kein Platz mehr.

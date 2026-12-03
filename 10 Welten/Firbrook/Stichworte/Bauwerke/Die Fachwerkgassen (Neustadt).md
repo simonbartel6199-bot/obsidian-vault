@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, ensemble, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1275–1320, Ladenfronten 1880er · Fachwerk über steinernen Erdgeschossen, Ladenfronten im Haussmann-Stil · Neustadt, Gassennetz zwischen den vier Hauptstraßen
+Baujahre 1275–1320, Ladenfronten 1880er · Fachwerk über steinernen Erdgeschossen, Ladenfronten im Haussmann-Stil · Neustadt, Gassennetz zwischen den vier Hauptstraßen · Adressen an den Gassen der Altstadt
 
 ## Stichworte
 - 1275–1320 · Nach dem Brand: Der Rat schreibt steinerne Erdgeschosse vor.
