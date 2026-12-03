@@ -206,6 +206,18 @@ Der Sitz des Investors im Aufsichtsrat wird mit dem Familienunternehmen besetzt 
 
 **Der Druck:** Marchand wurde zu Beginn dieser Saison geholt, um den letzten Schritt zum Titel zu gehen; ganz Firbrook schaut, ob sie schafft, was ihren Vorgängern fehlte.
 
+## Kapitel 8 · Kader *(Entwurf)*
+
+**Rahmen:** 25 Spieler – 3 Torhüter, 8 Verteidiger, 14 Stürmer in vier Reihen. Herkunft: Kanada 8, USA 4, Skandinavien 4, Deutschland 2, aus dem Tal 7.
+
+**Kapitän**
+
+| Nr. | Name | Alter | Position | Herkunft | Spielweise und Charakter |
+|---|---|---|---|---|---|
+| 19 | **Jordan Leclair** (K) | 32 | Center, erste Reihe | Kanada, seit 2021 bei den Ospreys | gewinnt die Bullys, die zählen; führt durch Leistung, nicht durch Worte; der Erste beim Training, der Letzte vom Eis; nach jeder verlorenen Playoff-Serie trägt er den Satz „Nächstes Jahr“ wie eine Last |
+
+*(übriger Kader folgt)*
+
 ## Anhang · Grafikquellen
 
 Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angegebenen Namen gespeichert, ergibt er die Grafik 1:1. Schriften: DejaVu Sans, Teko und Graduate (Google Fonts, im Quelltext eingebunden).
