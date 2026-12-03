@@ -35,7 +35,7 @@
 
 - **1889 · Das erste Spiel:** Die Rückkehrer in Candlewick spielen auf dem zugefrorenen Miner's Lake zum ersten Mal richtig Eishockey, so wie sie es aus Übersee kennen; die Schläger schnitzen sie selbst, gespielt wird nach der Schicht im Licht der Grubenlampen.
 - **1890er · Dorf gegen Dorf:** Glenhaven stellt eine eigene Mannschaft; das Spiel Candlewick gegen Glenhaven auf dem Miner's Lake wird zum festen Termin jedes Winters.
-- **1897 · Die Mettenschicht:** Beim Grubenunglück am dritten Adventssonntag sterben elf Bergleute, unter ihnen vier Spieler der Mannschaft. In diesem Winter bleibt das Eis leer. Seitdem tragen die Ospreys im Advent elf Grubenlampen auf dem Trikotärmel (Kapitel 3).
+- **1897 · Die Mettenschicht:** Beim Grubenunglück am dritten Adventssonntag sterben elf Bergleute, unter ihnen vier Spieler der Mannschaft. In diesem Winter bleibt das Eis leer. Seitdem tragen die Ospreys im Advent elf Grubenlampen im Saumstreifen des Trikots (Kapitel 3).
 - **1912 · Der Abschied:** Das Bergwerk schließt, die meisten Familien ziehen hinunter in die Stadt.
 - **1913 · Die Gründung:** Frühere Bergleute gründen in Firbrook den **Candlewick HC** und nennen ihn nach dem Dorf, das sie verlassen haben. Gespielt wird auf dem zugefrorenen Kurparkteich in Klosterbrunn.
 - **1926 · Die Fusion:** Der Glenhaven Hockey Club, dem nach dem Wegzug der Candlewicker die Gegner fehlen, geht im Candlewick HC auf. Die beiden Dörfer, verwandt seit den Rückkehrern, spielen von da an in einer Mannschaft.
@@ -85,7 +85,7 @@ Das Wappen des Vereins, des e. V. und der Retrotrikots.
 
 **Regeln nach IIHF:** Jede Spielerin und jeder Spieler trägt eine eigene Nummer, auf dem Rücken **25–30 cm** hoch, auf den Ärmeln **10 cm**. Alle Trikots einer Mannschaft sind gleich gestaltet, mit dem Wappen vorn, den Nummern an Ärmeln und Rücken und dem Namen auf dem Rücken.
 
-**Sätze:** Heim, Auswärts, Ausweich, ein Retrotrikot mit dem Vereinswappen und ein Advent-Trikot mit den elf Grubenlampen am Ärmel *(Entwurf)*. Die Torhüter tragen dasselbe Trikot wie die Feldspieler.
+**Sätze:** Heim, Auswärts, Ausweich, ein Retrotrikot mit dem Vereinswappen und ein Advent-Trikot mit den elf Grubenlampen im Saumstreifen. Die Torhüter tragen dasselbe Trikot wie die Feldspieler.
 
 **Schrift:** Name und Nummern in **Teko**; auf dem Retrotrikot in **Graduate**.
 
@@ -128,6 +128,18 @@ Grafik: `Trikot_Retro_Candlewick_Ospreys.svg`, Quelltext im Anhang „Grafikquel
 - **Wappen:** das runde Vereinswappen des Candlewick HC groß und mittig auf der Brust.
 - **Streifen:** an den Ellbogen und am Saum Violett, Gelb, Violett; an den Bündchen ein gelbes Band.
 - **Rückseite:** Name unter der Passe und Nummer in Gelb mit violetter Kontur, in **Graduate**; die Nummer auch auf beiden Ärmeln.
+
+#### Advent
+
+Grafik: `Trikot_Advent_Candlewick_Ospreys.svg`, Quelltext im Anhang „Grafikquellen“
+
+Getragen in der Adventszeit, zur Erinnerung an die Mettenschicht 1897 (Kapitel 2).
+
+- **Trikot:** Schwarz #000000 ohne Print; Altgold #9e7c0c als Leuchtfarbe: Schnürkragen mit Schnürung, Schulterpasse, Streifen und Bündchenband in Altgold.
+- **Saumstreifen:** zwischen zwei schmalen Linien in Altgold eine Reihe aus **elf Grubenlampen** in Altgold mit weichem Schein, eine für jeden Toten der Mettenschicht; rundum vorn und hinten.
+- **Wappen:** der Fischadler groß und mittig auf der Brust.
+- **Streifen:** an den Ellbogen Altgold, Schwarz, Altgold; an den Bündchen ein Band in Altgold.
+- **Rückseite:** Name und Nummer in Altgold in Teko, die Nummer auch auf beiden Ärmeln.
 
 ## Anhang · Grafikquellen
 
@@ -442,6 +454,68 @@ Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angege
 <text class="gr" fill="#ffd100" font-size="64" stroke="#241773" stroke-width="2.5" paint-order="stroke" x="90" y="128" text-anchor="middle">89</text>
 <text class="gr" fill="#ffd100" font-size="16" stroke="#241773" stroke-width="0.6" paint-order="stroke" x="22" y="80" text-anchor="middle">89</text>
 <text class="gr" fill="#ffd100" font-size="16" stroke="#241773" stroke-width="0.6" paint-order="stroke" x="158" y="80" text-anchor="middle">89</text>
+</g>
+<text font-family="DejaVu Sans" font-size="12" fill="#2e2e2e" x="98" y="232" text-anchor="middle">Vorderseite</text>
+<text font-family="DejaVu Sans" font-size="12" fill="#2e2e2e" x="286" y="232" text-anchor="middle">Rückseite</text>
+</svg>
+```
+
+### Adventstrikot · `Trikot_Advent_Candlewick_Ospreys.svg`
+
+```svg
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="250" viewBox="0 0 380 250">
+<style>@import url('https://fonts.googleapis.com/css2?family=Teko:wght@600&amp;display=swap');.tk{font-family:'Teko',sans-serif;font-weight:600}</style>
+<defs>
+<path id="jf" d="M52,14 L74,6 Q90,18 106,6 L128,14 L170,58 L176,124 L148,128 L142,84 L142,200 L38,200 L38,84 L32,128 L4,124 L10,58 Z"/>
+<clipPath id="cj"><use href="#jf"/></clipPath>
+<symbol id="crest" viewBox="0 0 380 260"><defs><g id="c_wing">
+<path d="M180,124 C160,104 136,84 112,66 C86,52 56,42 24,34 L40,52 L22,56 L44,66 L28,74 L52,80 L40,90 L66,94 L58,104 L88,110 C112,124 136,140 158,156 L176,160 Z" fill="#241773" stroke="#9e7c0c" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M114,72 C90,60 66,52 44,46 L54,58 L44,64 L60,70 L50,78 L66,82 L60,90 L80,94 C100,104 120,116 140,128 C134,112 126,92 114,72 Z" fill="#ffffff"/>
+<path d="M60,56 L68,86 M76,60 L84,96 M92,66 L100,104 M108,74 L116,114 M124,86 L130,122" stroke="#003594" stroke-width="3" stroke-linecap="round"/>
+<path d="M168,128 C160,118 152,110 142,102" stroke="#ffffff" stroke-width="3" stroke-linecap="round" fill="none"/>
+</g></defs>
+<use href="#c_wing"/>
+<use href="#c_wing" transform="translate(380,0) scale(-1,1)"/>
+<path d="M190,176 L146,228 L162,232 L174,226 L182,234 L190,228 L198,234 L206,226 L218,232 L234,228 Z" fill="#ffffff" stroke="#9e7c0c" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M160,210 L220,210 M168,220 L212,220 M154,222 L226,222" stroke="#241773" stroke-width="3"/>
+<path d="M190,122 C206,122 210,140 208,160 C206,178 198,186 190,186 C182,186 174,178 172,160 C170,140 174,122 190,122 Z" fill="#ffffff" stroke="#9e7c0c" stroke-width="2.5"/>
+<path d="M180,150 l4,4 l4,-4 M192,146 l4,4 l4,-4 M186,162 l4,4 l4,-4" stroke="#241773" stroke-width="2" fill="none"/>
+<path d="M182,186 L178,212 M198,186 L202,212" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+<path d="M178,210 L168,222 M178,210 L176,226 M178,210 L186,222 M202,210 L194,222 M202,210 L204,226 M202,210 L212,222" stroke="#ffd100" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M168,222 l-2,5 M176,226 l0,5 M186,222 l2,5 M194,222 l-2,5 M204,226 l0,5 M212,222 l2,5" stroke="#000000" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M176,112 C176,98 186,92 196,92 C208,92 214,100 214,110 C214,122 208,132 198,136 C186,136 176,126 176,112 Z" fill="#ffffff" stroke="#9e7c0c" stroke-width="2.5"/>
+<path d="M180,100 C186,94 200,92 208,98 C200,98 190,100 182,104 Z" fill="#241773"/>
+<path d="M176,110 C184,104 196,104 212,110 C208,114 198,114 190,116 C184,118 178,120 176,124 Z" fill="#000000"/>
+<circle cx="203" cy="110" r="3.6" fill="#ffd100" stroke="#000000" stroke-width="1.4"/><circle cx="203.8" cy="110" r="1.5" fill="#000000"/>
+<path d="M206,113 C212,112 217,116 217,122 C217,128 214,132 210,134 C211,130 210,126 206,124 C204,122 204,116 206,113 Z" fill="#000000" stroke="#9e7c0c" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M206,113 C209,113 211,114 212,116" stroke="#003594" stroke-width="2" fill="none" stroke-linecap="round"/>
+</symbol>
+<radialGradient id="glow"><stop offset="0" stop-color="#9e7c0c" stop-opacity="0.55"/><stop offset="1" stop-color="#9e7c0c" stop-opacity="0"/></radialGradient>
+<g id="lamp"><circle r="5" fill="url(#glow)"/><path d="M-1.6,-3.2 L1.6,-3.2 L2.2,1.6 L-2.2,1.6 Z" fill="#9e7c0c"/><path d="M0,-3.2 Q0,-5.2 1.2,-5.6" stroke="#9e7c0c" stroke-width="0.6" fill="none"/><circle cy="2.6" r="1.1" fill="#9e7c0c"/></g>
+<g id="trim">
+<rect x="0" y="92" width="38" height="5" fill="#9e7c0c"/><rect x="0" y="97" width="38" height="9" fill="#000000"/><rect x="0" y="106" width="38" height="5" fill="#9e7c0c"/>
+<rect x="142" y="92" width="38" height="5" fill="#9e7c0c"/><rect x="142" y="97" width="38" height="9" fill="#000000"/><rect x="142" y="106" width="38" height="5" fill="#9e7c0c"/>
+<rect x="0" y="118" width="38" height="12" fill="#9e7c0c"/><rect x="142" y="118" width="38" height="12" fill="#9e7c0c"/>
+<rect x="38" y="166" width="104" height="5" fill="#9e7c0c"/><rect x="38" y="171" width="104" height="11" fill="#000000"/><rect x="38" y="182" width="104" height="5" fill="#9e7c0c"/>
+<use href="#lamp" transform="translate(44.0,177) scale(1.2)"/><use href="#lamp" transform="translate(53.2,177) scale(1.2)"/><use href="#lamp" transform="translate(62.4,177) scale(1.2)"/><use href="#lamp" transform="translate(71.6,177) scale(1.2)"/><use href="#lamp" transform="translate(80.8,177) scale(1.2)"/><use href="#lamp" transform="translate(90.0,177) scale(1.2)"/><use href="#lamp" transform="translate(99.2,177) scale(1.2)"/><use href="#lamp" transform="translate(108.4,177) scale(1.2)"/><use href="#lamp" transform="translate(117.6,177) scale(1.2)"/><use href="#lamp" transform="translate(126.8,177) scale(1.2)"/><use href="#lamp" transform="translate(136.0,177) scale(1.2)"/>
+<path d="M52,14 L74,6 L76,12 L56,20 Z M128,14 L106,6 L104,12 L124,20 Z" fill="#9e7c0c"/>
+</g>
+</defs>
+<g transform="translate(8,14)">
+<use href="#jf" fill="#000000"/>
+<g clip-path="url(#cj)"><use href="#trim"/></g>
+<path d="M74,6 Q90,18 106,6 L98,30 L82,30 Z" fill="#000000" stroke="#9e7c0c" stroke-width="1.5"/>
+<path d="M84,14 L96,18 M84,20 L96,24 M84,26 L96,22" stroke="#9e7c0c" stroke-width="1.5"/>
+<use href="#crest" x="34" y="60" width="112" height="80"/>
+</g>
+<g transform="translate(196,14)">
+<use href="#jf" fill="#000000"/>
+<g clip-path="url(#cj)"><use href="#trim"/></g>
+<path d="M74,6 Q90,12 106,6" stroke="#9e7c0c" stroke-width="5" fill="none"/>
+<text class="tk" fill="#9e7c0c" font-size="20" letter-spacing="1" x="90" y="44" text-anchor="middle">MACEACHERN</text>
+<text class="tk" fill="#9e7c0c" font-size="84" stroke="#000000" stroke-width="2.5" paint-order="stroke" x="90" y="122" text-anchor="middle">89</text>
+<text class="tk" fill="#9e7c0c" font-size="20" stroke="#000000" stroke-width="1" paint-order="stroke" x="24" y="82" text-anchor="middle">89</text>
+<text class="tk" fill="#9e7c0c" font-size="20" stroke="#000000" stroke-width="1" paint-order="stroke" x="156" y="82" text-anchor="middle">89</text>
 </g>
 <text font-family="DejaVu Sans" font-size="12" fill="#2e2e2e" x="98" y="232" text-anchor="middle">Vorderseite</text>
 <text font-family="DejaVu Sans" font-size="12" fill="#2e2e2e" x="286" y="232" text-anchor="middle">Rückseite</text>

@@ -57,3 +57,4 @@ Mettenschicht im Stollen: Andacht an der Stelle des Wassereinbruchs von 1897, el
   - [[Stadtbuch#Zu Candlewick: klein und geliebt]]
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Kapitel 2 · Geschichte]]
+  - [[Vereinsbuch_Eishockey#Trikots]]
