@@ -64,6 +64,8 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - [[Stadtbuch#Verkehr und Versorgung]]
   - [[Stadtbuch#Im Gebirge]]
   - [[Stadtbuch#Verkehr]]
+- [[Terminregister]]
+  - [[Terminregister#Aus Geschichtsbuch · 2026-12-03]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#1 · Überblick]]
   - [[Themenband_Nahverkehr#4 · Der Bus]]

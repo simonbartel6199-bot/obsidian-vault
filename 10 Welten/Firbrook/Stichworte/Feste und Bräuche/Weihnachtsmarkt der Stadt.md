@@ -66,6 +66,7 @@ Weihnachtsmarkt der Stadt
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#1900 · Licht und Straßenbahn]]
   - [[Viertelband_Altstadt#8 · Gefahrenabwehr]]
+  - [[Viertelband_Altstadt#11 · Wer hier wohnt]]
   - [[Viertelband_Altstadt#Im Advent]]
   - [[Viertelband_Altstadt#Zur Fischerwiek: Schule und Einkauf]]
 - [[Viertelband_Gartenfeld]]

@@ -20,6 +20,7 @@ Mittsommer in der Fischerwiek: Maibäume nach nordischer Art auf den drei Grünp
 - Ausrichter: Bewohner der Wiek
 - Im Sommer feiert die Wiek Mittsommer auf den Grünplätzen um die geschmückten Maibäume; in den Gärten wird geerntet, die Kinder baden an der Firwater beim Wiekenahorn.
 - Es ist die einzige Gaststätte der Wiek, und gerade deshalb geht hier jeder hin: der Stammtisch der alten Fischerfamilien, die Lehrer nach der Konferenz, die Mittsommerfeier, wenn es regnet.
+- Man neckt die Wiekleute mit dem Räucherfisch, den man angeblich an ihren Jacken riecht, und mit dem Maibaum, um den sie zu Mittsommer tanzen, als wäre es Weihnachten.
 
 ## Verbunden mit
 - [[Fischerwiek]] · [[Lenny Gerlach]] · [[Firwater]] · [[Wiekenahorn]]
@@ -32,4 +33,5 @@ Mittsommer in der Fischerwiek: Maibäume nach nordischer Art auf den drei Grünp
 - [[Viertelband_West]]
   - [[Viertelband_West#5 · Grün und Freiflächen]]
   - [[Viertelband_West#In der Altwiek]]
+  - [[Viertelband_West#11 · Wer hier wohnt]]
   - [[Viertelband_West#Die Treffpunkte]]

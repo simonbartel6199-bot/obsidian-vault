@@ -5,7 +5,7 @@ id: FB-P-00155
 welt: "[[Firbrook]]"
 aliases: ["Ritter Néel", "FB-P-00155"]
 zeit: "1150–1906 (Jahreszahlen in den Fundstellen)"
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Ortsband_Neelville", "Ortsnamenregister"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Ortsband_Neelville", "Ortsnamenregister", "Terminregister"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Néel
@@ -26,7 +26,7 @@ Der erste und bekannteste von ihnen ist Néel, der ein Lehen im Vorland erhält 
 - Zum ersten Mal ziehen Ritter aus allen drei Lagern gemeinsam aus: Kesselritter, Ritter aus dem Haus des Néel, Burgmannen der Stadt und die Ordensbrüder unter ihrem Komtur Herluin.
 - Fouque aus dem Haus des Néel beruft sich auf das Blut der Eroberer.
 - Sie wollen die Höfe des Hauses Néel plündern, für die Käsefehde, für die Galgenalm und für zweihundert Jahre unter den Eroberern.
-- … weitere 16 Stellen in den Fundstellen
+- … weitere 17 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Herluin]] · [[Waleran]] · [[Turold]] · [[Segovesos]] · [[Josce]] · [[Hugues Fitz-Néel]] · [[Hamon]] · [[Fouque]] · [[Eporedorix]] · [[Aelis]] · [[Vorland]]
@@ -51,3 +51,4 @@ Der erste und bekannteste von ihnen ist Néel, der ein Lehen im Vorland erhält 
 - [[Ortsnamenregister#Ortsnamenregister]]
 - [[Ortsnamenregister#1 · Siedlungen]]
 - [[Ortsnamenregister#7 · Historische Orte]]
+- [[Terminregister#Aus Geschichtsbuch · 2026-12-03]]

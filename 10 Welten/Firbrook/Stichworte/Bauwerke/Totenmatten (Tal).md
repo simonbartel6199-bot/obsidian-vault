@@ -45,6 +45,8 @@ Felder zwischen Stadt und Vorland, Schlachtfeld von 1253
   - [[Ortsnamenregister#7 · Historische Orte]]
 - [[Stadtbuch]]
   - [[Stadtbuch#1049 · Die Normannen]]
+- [[Terminregister]]
+  - [[Terminregister#Aus Geschichtsbuch · 2026-12-03]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#Linie 2 an einem Sommermorgen]]
 - [[Viertelband_Gartenfeld]]

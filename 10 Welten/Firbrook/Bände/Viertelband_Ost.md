@@ -479,7 +479,7 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 
 **Kommen, bleiben, gehen.** Wer in Kirchacker aufwächst, bleibt meist oder kommt mit Kindern zurück; wer neu kommt, kauft eines der seltenen Häuser, die frei werden, oft ein Holzhaus draußen.
 
-**Ruf.** *(offen, wie im Stadtbuch)*
+**Ruf.** Kirchacker gilt als das Viertel der Bauern, des Fachwerks und der Feuerwehr: Wer hier wohnt, hat Hühner im Garten und den Piepser am Gürtel. Man neckt die Kirchackerer als die Leute auf dem Acker, die zufällig ein Stadion vor der Tür haben; sie antworten, dass dafür zweimal im Monat die ganze Stadt zu ihnen kommt. *(Entwurf)*
 
 ---
 

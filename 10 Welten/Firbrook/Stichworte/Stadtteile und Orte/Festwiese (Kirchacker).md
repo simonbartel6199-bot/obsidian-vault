@@ -68,6 +68,7 @@ Am Ostrand Stadion und Festwiese mit dem Monument der Totenmatten.
   - [[Terminregister#An Spieltagen und Veranstaltungstagen]]
   - [[Terminregister#Advent und Weihnachten]]
   - [[Terminregister#3 · Ohne Rahmen]]
+  - [[Terminregister#Aus Geschichtsbuch · 2026-12-03]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
   - [[Themenband_Nahverkehr#Linie 2 an einem Sommermorgen]]

@@ -488,7 +488,7 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 
 **Kommen, bleiben, gehen.** Wer in der Unterstadt geboren ist, bleibt meist oder kommt zurück; wer neu kommt, heiratet ein oder kauft eines der seltenen Häuser, die frei werden. Junge Leute ziehen für Ausbildung und Studium fort und kehren mit Kindern wieder, manche in eine ausgebaute Scheune hinter dem Elternhaus.
 
-**Ruf.** *(offen, wie im Stadtbuch)*
+**Ruf.** Die Unterstadt gilt als das älteste und stolzeste Viertel: Hier war alles zuerst, und das sagt man auch jedem. Man neckt die Unterstädter mit ihrem Dickkopf, der seit den Ategnatoi derselbe sei, und damit, dass sie die Burg über sich für ihre eigene halten. Sie widersprechen nicht. *(Entwurf)*
 
 ---
 
