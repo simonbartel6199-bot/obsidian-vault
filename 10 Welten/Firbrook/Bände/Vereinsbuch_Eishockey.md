@@ -311,6 +311,42 @@ Die Ospreys ziehen fast immer weit hinten, weil sie in der Hauptrunde oben stehe
 | **Rekordtorschütze** | **Réjean Thibodeau** (Stürmer, Kanada; 1983–1999), 512 Tore |
 | **Meiste Shutouts** | **Bjarne Ekholm** (Torhüter, Schweden; 1988–2004), 61 Shutouts |
 
+## Kapitel 12 · Chronik *(Entwurf)*
+
+### Zeitleiste
+
+| Jahr | Ereignis |
+|---|---|
+| 1889 | erstes richtiges Eishockeyspiel der Rückkehrer auf dem Miner's Lake in Candlewick |
+| 1890er | Candlewick gegen Glenhaven wird zum festen Spiel jedes Winters |
+| 1897 | Mettenschicht am dritten Adventssonntag: elf Bergleute sterben, vier von ihnen Spieler; der Winter bleibt ohne Spiel |
+| 1912 | Schließung des Bergwerks, Umzug der Familien in die Stadt |
+| 1913 | Gründung des Candlewick HC in Firbrook; Spiele auf dem Kurparkteich in Klosterbrunn |
+| 1926 | Fusion mit dem Glenhaven Hockey Club |
+| 1920er–1970er | Natureis und Regionalliga, 9 Meistertitel |
+| 1951 | Lawinenwinter, Abbruch der Saison; Spieler graben mit der Bergwacht |
+| 1970er | Umzug in die Mehrzweckhalle, erste ganze Saison auf Kunsteis |
+| 1979 | Gründungsmitglied der Profiliga, erste Saison 1979/80 |
+| 1980–2001 | Lorne Chisholm bestreitet 1.247 Spiele, Vereinsrekord |
+| 1983–1999 | Réjean Thibodeau schießt 512 Tore, Vereinsrekord |
+| 1987 | erster Hauptrundensieg, erstes Finale, verloren |
+| 1988–2004 | Bjarne Ekholm hält 61 Shutouts, Vereinsrekord |
+| 1994 | Hauptrundensieger, Aus im Halbfinale gegen den späteren Meister |
+| 2000 | Hauptrundensieger, zweites Finale, verloren |
+| 2005 | Hauptrundensieger, Aus im Halbfinale gegen den späteren Meister |
+| 2012 | Hauptrundensieger, drittes Finale, verloren |
+| 2017 | Hauptrundensieger, Aus im Halbfinale gegen den späteren Meister |
+| 2022 | Hauptrundensieger, viertes Finale, verloren; Beginn des Baus der Arena |
+| 2025 | Umzug in die Arena (ST-35) |
+| 2026 | Hauptrundensieger 2025/26, Aus im Halbfinale gegen den späteren Meister; Trennung von Cheftrainer **Dale Fournier** *(Vorschlag; 2019–2026)*; Kelsey Marchand wird Cheftrainerin |
+| 2026 | Saison 2026/27 läuft, Kapitän Jordan Leclair |
+
+Jeder der acht Hauptrundensiege endete im Finale oder im Halbfinale; nie kam der Verein als Erster der Hauptrunde früher heraus, nie gewann er den Titel.
+
+### Saisons in der Profiliga
+
+*(offen: ab welcher Saison die Tabelle geführt wird)*
+
 ## Anhang · Grafikquellen
 
 Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angegebenen Namen gespeichert, ergibt er die Grafik 1:1. Schriften: DejaVu Sans, Teko und Graduate (Google Fonts, im Quelltext eingebunden).

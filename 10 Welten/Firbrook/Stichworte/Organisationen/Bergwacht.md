@@ -55,5 +55,6 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Ortsband_Glenhaven#Wer von auswärts kommt]]
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Kapitel 2 · Geschichte]]
+  - [[Vereinsbuch_Eishockey#Zeitleiste]]
 - [[Vereinsbuch_Fussball]]
   - [[Vereinsbuch_Fussball#Weitere Stationen]]

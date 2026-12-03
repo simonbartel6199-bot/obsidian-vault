@@ -45,6 +45,7 @@ Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus Metallpaneelen in 
   - [[Vereinsbuch_Eishockey#Kapitel 1 · Steckbrief]]
   - [[Vereinsbuch_Eishockey#Kapitel 2 · Geschichte]]
   - [[Vereinsbuch_Eishockey#Kapitel 4 · Arena und Trainingshalle]]
+  - [[Vereinsbuch_Eishockey#Zeitleiste]]
 - [[Vereinsbuch_Handball]]
   - [[Vereinsbuch_Handball#Kapitel 1 · Steckbrief]]
   - [[Vereinsbuch_Handball#Kapitel 2 · Geschichte]]

@@ -33,6 +33,7 @@ Lawinenwinter; Glenhaven ist zwei Wochen von der Stadt abgeschnitten
   - [[Personenband_Feuerwehr#4 · Hauptwache · Loser Kern]]
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Kapitel 11 · Erfolge und Rekorde]]
+  - [[Vereinsbuch_Eishockey#Zeitleiste]]
 - [[Vereinsbuch_Handball]]
   - [[Vereinsbuch_Handball#Männer]]
   - [[Vereinsbuch_Handball#Kapitel 12 · Chronik]]
