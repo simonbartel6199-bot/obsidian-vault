@@ -1,0 +1,306 @@
+#!/usr/bin/env python3
+"""Nachtprüfung: prüft den ganzen Kanon aller Welten mechanisch und schreibt den Bericht in 00 Inbox.
+
+  nacht.py lauf <vault> [--datum JJJJ-MM-TT] [--werkzeuge <ordner>] [--ohne-stand]
+  nacht.py aenderungen <vault>          # seit der letzten Nacht geänderte Kanondokumente (für Claudes Lesung)
+  nacht.py inhalt <vault> <bericht.md> <befunde.md>   # Claudes inhaltliche Befunde in den Bericht einsetzen
+  nacht.py abschluss <vault>            # Stand (Commit, Fingerabdrücke) für die nächste Nacht festhalten
+
+Werkzeuge (Kopien aus den Plugins, im Repo unter .github/nachtpruefung/werkzeuge/):
+  konsistenz.py, verlinkung.py (Weltenpflege) · namen.py (Namenswerk) · fuhrpark/ (Fuhrparkprüfung) · kanon.py (Kanonstatus)
+Eigene Prüfungen: Summen im Zahlenregister, doppelte Termine im Terminregister, doppelte Personen im ID-Register,
+wörtlich doppelte Sätze in verschiedenen Bänden.
+Liest den Vault; schreibt nur den Bericht und .github/nachtpruefung/stand.json.
+"""
+import argparse, collections, datetime as dt, hashlib, json, os, re, subprocess, sys, tempfile
+
+HIER = os.path.dirname(os.path.abspath(__file__))
+STAND = os.path.join('.github', 'nachtpruefung', 'stand.json')
+MARKE = '<!-- INHALT -->'
+
+TITEL = {
+    'alter_widerspruch': ('Widerspruch', 'Person mit verschiedenen Altersangaben'),
+    'alter_geburtsjahr': ('Widerspruch', 'Alter passt nicht zum Geburtsjahr'),
+    'geburtsjahr_widerspruch': ('Widerspruch', 'verschiedene Geburtsjahre'),
+    'lebensdaten_widerspruch': ('Widerspruch', 'verschiedene Lebens- oder Amtszeiten'),
+    'zeitspanne_verkehrt': ('Fehler', 'Zeitspanne endet vor ihrem Anfang'),
+    'nummer_doppelt': ('Dopplung', 'Nummer bei mehreren Notizen'),
+    'namensvarianten': ('Dopplung', 'Notizen, die sich nur in der Schreibweise unterscheiden'),
+    'alias_mehrfach': ('Dopplung', 'Alias in mehreren Notizen'),
+    'typ_unbekannt': ('Hinweis', 'seltener typ-Wert'),
+    'links_ohne_ziel': ('Fehler', 'Link ohne Ziel'),
+    'abschnitt_fehlt': ('Fehler', 'Link auf fehlenden Abschnitt'),
+    'mehrdeutige_namen': ('Dopplung', 'gleicher Dateiname in mehreren Ordnern'),
+    'alias_kollisionen': ('Dopplung', 'Alias zugleich Name oder Alias einer anderen Notiz'),
+    'zaehler_abweichend': ('Fehler', 'Zähler im Namensregister weicht ab'),
+    'ohne_registereintrag': ('Fehler', 'vergebener Name ohne Registereintrag'),
+    'gesperrt_oder_drueber': ('Fehler', 'Name über der Obergrenze'),
+    'voller_name_doppelt': ('Dopplung', 'voller Name doppelt vergeben'),
+    'fuhrpark': ('Fehler', 'Fuhrparkdokument'),
+    'kanonstatus': ('Widerspruch', 'Eigenschaft dokumentart widerspricht der Einstufung'),
+    'zahlenregister_summe': ('Fehler', 'Summe im Zahlenregister stimmt nicht'),
+    'termin_doppelt': ('Dopplung', 'Termin mehrfach im Terminregister'),
+    'person_doppelt': ('Dopplung', 'Person mehrfach im ID-Register'),
+    'satz_doppelt': ('Dopplung', 'derselbe Satz in mehreren Bänden'),
+}
+ORDNUNG = ('Widerspruch', 'Fehler', 'Dopplung', 'Hinweis')
+
+
+def fp(*teile):
+    return hashlib.sha1(json.dumps(teile, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:12]
+
+
+def kurz(x):
+    if isinstance(x, dict):
+        return ' · '.join(f"{k}: {kurz(v)}" for k, v in x.items() if v not in (None, '', []))
+    if isinstance(x, list):
+        return ', '.join(kurz(v) for v in x[:6]) + (' …' if len(x) > 6 else '')
+    s = str(x)
+    s = re.sub(r'10 Welten/[^/]+/(?:Stichworte/[^/]+/(?:[^/]+/)?|Bände/)?', '', s)
+    return s[:-3] if s.endswith('.md') else s
+
+
+def lauf_json(cmd):
+    with tempfile.NamedTemporaryFile(suffix='.json', delete=False) as f:
+        out = f.name
+    r = subprocess.run([sys.executable, '-I', *cmd, '--json', out], capture_output=True, text=True)
+    try:
+        return json.load(open(out, encoding='utf-8')), None
+    except Exception:
+        return None, (r.stderr or r.stdout)[-300:]
+    finally:
+        os.unlink(out)
+
+
+def welten(vault):
+    wd = os.path.join(vault, '10 Welten')
+    return sorted(d for d in os.listdir(wd) if os.path.isdir(os.path.join(wd, d)) and not d.startswith('.'))
+
+
+def lesen(p):
+    return open(p, encoding='utf-8', errors='replace').read()
+
+
+# ---------- eigene Prüfungen
+def zahl(s):
+    s = re.sub(r'\*|rund|ca\.|etwa|~', '', s).strip()
+    m = re.match(r'^([\d.]+(?:,\d+)?)', s)
+    if not m:
+        return None
+    return float(m.group(1).replace('.', '').replace(',', '.'))
+
+
+def zahlenregister(baende):
+    out = []
+    p = os.path.join(baende, 'Zahlenregister.md')
+    if not os.path.exists(p):
+        return out
+    for z in lesen(p).splitlines():
+        if not z.startswith('|'):
+            continue
+        c = [x.strip() for x in z.strip('|').split('|')]
+        if len(c) < 2:
+            continue
+        m = re.search(r'\(([^()]*\+[^()]*)\)', c[0])
+        if not m:
+            continue
+        teile = re.findall(r'(?:^|\+)\s*[^+]*?([\d.]+(?:,\d+)?)\s*(?=\+|$)', m.group(1))
+        wert = zahl(c[1])
+        if not teile or wert is None:
+            continue
+        summe = sum(float(t.replace('.', '').replace(',', '.')) for t in teile)
+        if abs(summe - wert) > 0.01:
+            out.append({'zeile': re.sub(r'\*', '', c[0])[:120], 'steht': c[1], 'summe': round(summe, 2)})
+    return out
+
+
+def terminregister(baende):
+    p = os.path.join(baende, 'Terminregister.md')
+    if not os.path.exists(p):
+        return []
+    t = lesen(p).split('## 6 · Neu gesammelt')[0]
+    zaehl = collections.defaultdict(list)
+    abschnitt = ''
+    for z in t.splitlines():
+        if z.startswith('#'):
+            abschnitt = z.strip('# ').strip()
+        if z.startswith('|') and not re.match(r'^\|\s*-', z):
+            c = [x.strip() for x in z.strip('|').split('|')]
+            if c and c[0].lower() not in ('termin', 'element'):
+                key = re.sub(r'\*\(.*?\)\*|\W+', ' ', c[0].lower()).strip()
+                zaehl[key].append(f'{c[0]} ({abschnitt})')
+    return [{'termin': v[0], 'stellen': v} for v in zaehl.values() if len(v) > 1]
+
+
+def personenregister(wp):
+    for p in (os.path.join(wp, 'Werkzeuge', 'personen_ids.json'), os.path.join(wp, 'personen_ids.json')):
+        if os.path.exists(p):
+            d = json.load(open(p, encoding='utf-8'))
+            g = collections.defaultdict(list)
+            for r in d.get('personen', []):
+                if r.get('status', 'aktiv') == 'aktiv' and r.get('geburtsjahr'):
+                    g[(r['name'], r['geburtsjahr'])].append(r['id'])
+            return [{'name': n, 'geburtsjahr': j, 'ids': ids} for (n, j), ids in g.items() if len(ids) > 1]
+    return []
+
+
+def saetze_doppelt(baende):
+    sitz = collections.defaultdict(set)
+    for f in sorted(os.listdir(baende)):
+        if not f.endswith('.md') or f.startswith(('Vorbildband', 'Terminregister', 'Zahlenregister', 'Namensregister', 'Ortsnamenregister')):
+            continue
+        for s in re.split(r'(?<=[.!?])\s+', re.sub(r'\s+', ' ', re.sub(r'^\|.*$|^#.*$', '', lesen(os.path.join(baende, f)), flags=re.M))):
+            s = re.sub(r'\*|\[\[|\]\]', '', s).strip()
+            if len(s.split()) >= 18:
+                sitz[s].add(f[:-3])
+    return [{'satz': s[:140] + '…', 'baende': sorted(b)} for s, b in sitz.items() if len(b) > 1]
+
+
+# ---------- Lauf
+def lauf(vault, werkzeuge):
+    befunde, stoerungen = [], []
+
+    def add(welt, pruefung, item):
+        stufe, titel = TITEL.get(pruefung, ('Hinweis', pruefung))
+        if pruefung == 'fuhrpark' and isinstance(item, dict):
+            stufe = {'Fehler': 'Fehler', 'Rückfrage': 'Hinweis'}.get(item.get('stufe'), 'Hinweis')
+        befunde.append({'welt': welt, 'pruefung': pruefung, 'stufe': stufe, 'titel': titel,
+                        'text': kurz(item), 'fp': fp(welt, pruefung, item)})
+
+    W = lambda n: os.path.join(werkzeuge, n)
+    for welt in welten(vault):
+        rel = f'10 Welten/{welt}'
+        wp = os.path.join(vault, rel)
+        baende = os.path.join(wp, 'Bände')
+        hat_baende = os.path.isdir(baende)
+        d, err = lauf_json([W('konsistenz.py'), vault, rel, '--ohne', 'Werkzeuge'])
+        if err: stoerungen.append(f'{welt} konsistenz: {err}')
+        for k, v in (d or {}).items():
+            if isinstance(v, list):
+                for x in v: add(welt, k, x)
+        cmd = [W('verlinkung.py'), vault, rel, '--ohne', 'Werkzeuge'] + (['--kanon', 'Bände'] if hat_baende else [])
+        d, err = lauf_json(cmd)
+        if err: stoerungen.append(f'{welt} verlinkung: {err}')
+        for k in ('links_ohne_ziel', 'abschnitt_fehlt', 'mehrdeutige_namen', 'alias_kollisionen'):
+            for x in (d or {}).get(k, []): add(welt, k, x)
+        if hat_baende and any(f.startswith('Namensregister') for f in os.listdir(baende)):
+            d, err = lauf_json([W('namen.py'), 'stand', vault, rel])
+            if err: stoerungen.append(f'{welt} namen: {err}')
+            for k in ('zaehler_abweichend', 'ohne_registereintrag', 'gesperrt_oder_drueber', 'voller_name_doppelt'):
+                for x in (d or {}).get(k, []): add(welt, k, x)
+        if hat_baende:
+            for f in sorted(os.listdir(baende)):
+                if f.startswith('Fuhrparkdokument'):
+                    d, err = lauf_json([os.path.join(werkzeuge, 'fuhrpark', 'scripts', 'fuhrpark.py'), 'pruefen', os.path.join(baende, f)])
+                    if err: stoerungen.append(f'{welt} fuhrpark {f}: {err}')
+                    for x in (d or {}).get('befunde', []): add(welt, 'fuhrpark', dict(x, dokument=f[:-3]))
+            for x in zahlenregister(baende): add(welt, 'zahlenregister_summe', x)
+            for x in terminregister(baende): add(welt, 'termin_doppelt', x)
+            for x in saetze_doppelt(baende): add(welt, 'satz_doppelt', x)
+        for x in personenregister(wp): add(welt, 'person_doppelt', x)
+        d, err = lauf_json([W('kanon.py'), 'einstufen', vault, rel])
+        if err: stoerungen.append(f'{welt} kanonstatus: {err}')
+        for x in (d or []):
+            if x.get('widerspruch') and x['stufe'] in ('kanon', 'entwurf', 'vorbild'):
+                add(welt, 'kanonstatus', {'notiz': x['pfad'], 'befund': x['widerspruch']})
+    return befunde, stoerungen
+
+
+def stand_lesen(vault):
+    p = os.path.join(vault, STAND)
+    return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
+
+
+def git(vault, *a):
+    return subprocess.run(['git', '-c', 'core.quotepath=off', '-C', vault, *a], capture_output=True, text=True).stdout
+
+
+def aenderungen(vault):
+    st = stand_lesen(vault)
+    seit = st.get('commit')
+    if not seit:
+        return {'seit': None, 'dateien': [], 'hinweis': 'erste Nacht – keine Vergleichsbasis'}
+    out = []
+    for z in git(vault, 'diff', '--numstat', seit, 'HEAD', '--', '10 Welten').splitlines():
+        plus, minus, pfad = z.split('\t', 2)
+        if re.search(r'/Bände/[^/]+\.md$', pfad) and not re.search(r'Vorbildband', pfad) \
+                or (re.match(r'10 Welten/[^/]+/', pfad) and not re.search(r'/(Bände|Stichworte|Werkzeuge|Plaene|Erzählen|Handlung)/', pfad) and pfad.endswith('.md')):
+            out.append({'datei': pfad, 'plus': plus, 'minus': minus})
+    return {'seit': seit, 'datum': st.get('datum'), 'dateien': out}
+
+
+def bericht(vault, datum, befunde, stoerungen, vorher, aend):
+    alt = set(vorher.get('befunde', []))
+    jetzt = {b['fp'] for b in befunde}
+    neu = [b for b in befunde if b['fp'] not in alt] if alt else []
+    erledigt = len(alt - jetzt) if alt else 0
+    z = ['---', 'typ: bericht', 'dokumentart: arbeit', 'tags: [bericht, nachtpruefung]', '---',
+         f'# Nachtprüfung {datum}', '',
+         f"*Ganzer Kanon aller Welten, automatisch in der Nacht geprüft. {len(befunde)} Befunde offen"
+         + (f", **{len(neu)} neu**, {erledigt} seit der letzten Nacht erledigt" if alt else ' (erste Nacht, alles gilt als Bestand)')
+         + '. Geändert wird nichts – Korrekturen nur nach deinem OK.*', '']
+    if stoerungen:
+        z += ['> [!warning] Nicht alle Prüfungen liefen', ''] + [f'> - {s}' for s in stoerungen] + ['']
+    z += ['## Inhaltlich (Claude)', '', MARKE, '']
+    if alt:
+        z += ['## Neu seit der letzten Nacht', '']
+        if not neu:
+            z.append('Nichts Neues aus den Prüfskripten.')
+        for st in ORDNUNG:
+            xs = [b for b in neu if b['stufe'] == st]
+            if xs:
+                z += [f'### {st} ({len(xs)})', '']
+                z += [f"- **{b['welt']}** · {b['titel']}: {b['text']}" for b in xs[:60]]
+                if len(xs) > 60:
+                    z.append(f'- … und {len(xs) - 60} weitere')
+                z.append('')
+    z += ['## Gesamtstand', '', '| Welt | Prüfung | Art | Anzahl |', '|---|---|---|---|']
+    c = collections.Counter((b['welt'], b['titel'], b['stufe']) for b in befunde)
+    for (w, t, s), n in sorted(c.items(), key=lambda kv: (kv[0][0], ORDNUNG.index(kv[0][2]), -kv[1])):
+        z.append(f'| {w} | {t} | {s} | {n} |')
+    z += ['', '## Alle Befunde', '']
+    for (w, t, s), n in sorted(c.items(), key=lambda kv: (kv[0][0], ORDNUNG.index(kv[0][2]), -kv[1])):
+        xs = [b for b in befunde if (b['welt'], b['titel'], b['stufe']) == (w, t, s)]
+        z += [f'> [!note]- {w} · {t} ({n})'] + [f"> - {b['text']}" for b in xs[:200]] + ([f'> - … {n - 200} weitere'] if n > 200 else []) + ['']
+    if aend.get('dateien'):
+        z += ['## Seit der letzten Nacht geändert', ''] + [f"- {a['datei']} (+{a['plus']} / −{a['minus']})" for a in aend['dateien']]
+    return '\n'.join(z) + '\n', neu
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    sub = ap.add_subparsers(dest='cmd', required=True)
+    a = sub.add_parser('lauf'); a.add_argument('vault'); a.add_argument('--datum'); a.add_argument('--werkzeuge')
+    a = sub.add_parser('aenderungen'); a.add_argument('vault')
+    a = sub.add_parser('inhalt'); a.add_argument('vault'); a.add_argument('bericht'); a.add_argument('befunde')
+    a = sub.add_parser('abschluss'); a.add_argument('vault')
+    args = ap.parse_args()
+    v = os.path.abspath(args.vault)
+    if args.cmd == 'lauf':
+        datum = args.datum or dt.date.today().isoformat()
+        wz = args.werkzeuge or os.path.join(v, '.github', 'nachtpruefung', 'werkzeuge')
+        befunde, stoer = lauf(v, wz)
+        vorher = stand_lesen(v)
+        text, neu = bericht(v, datum, befunde, stoer, vorher, aenderungen(v))
+        ziel = os.path.join('00 Inbox', f'Nachtprüfung {datum}.md')
+        open(os.path.join(v, ziel), 'w', encoding='utf-8').write(text)
+        json.dump({'befunde': befunde}, open(os.path.join(tempfile.gettempdir(), 'nacht_befunde.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+        c = collections.Counter(b['stufe'] for b in befunde)
+        print(f"{len(befunde)} Befunde (" + ', '.join(f'{k} {c[k]}' for k in ORDNUNG if c[k]) + f"), neu {len(neu)}, Störungen {len(stoer)}")
+        print(f'Bericht: {ziel}')
+    elif args.cmd == 'aenderungen':
+        print(json.dumps(aenderungen(v), ensure_ascii=False, indent=1))
+    elif args.cmd == 'inhalt':
+        p = os.path.join(v, args.bericht)
+        t = lesen(p); b = lesen(args.befunde).strip() or 'Keine inhaltlichen Widersprüche gefunden.'
+        open(p, 'w', encoding='utf-8').write(t.replace(MARKE, b, 1))
+    elif args.cmd == 'abschluss':
+        bf = json.load(open(os.path.join(tempfile.gettempdir(), 'nacht_befunde.json'), encoding='utf-8'))['befunde']
+        os.makedirs(os.path.join(v, '.github', 'nachtpruefung'), exist_ok=True)
+        json.dump({'commit': git(v, 'rev-parse', 'HEAD').strip(), 'datum': dt.date.today().isoformat(),
+                   'befunde': sorted({b['fp'] for b in bf})}, open(os.path.join(v, STAND), 'w', encoding='utf-8'), indent=1)
+        print('Stand gespeichert.')
+
+
+if __name__ == '__main__':
+    main()
