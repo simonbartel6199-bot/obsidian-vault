@@ -76,7 +76,7 @@ Die Ader wird dünner, je tiefer man gräbt; das Bergwerk schließt. Die meisten
 
 Ruth MacEachern, Lehrerin an der kleinen Schule des Orts, räumt mit ein paar alten Leuten den Stollen frei, stellt den Förderturm wieder auf und richtet im Zechenhaus ein Museum ein.
 
-**Was das bedeutet:** Seitdem kommen Gäste aus dem ganzen Tal zur Mettenschicht hinauf, und das Dorf lebt wieder ein wenig vom Bergwerk, diesmal ohne Silber. Im Museum steht seitdem auch der Korb mit der Erde, den Cathal aus Übersee zurückbrachte.
+**Was das bedeutet:** Seitdem kommen Gäste aus dem ganzen Tal zur Mettenschicht hinauf, und das Dorf lebt wieder ein wenig vom Bergwerk, diesmal ohne Silber. Im Museum steht seitdem auch der Korb mit der Erde, den Cathal aus Übersee zurückbrachte. Dort liegen auch die elf Grubenlampen der Mettenschicht von 1897; der Candlewick HC zeigt in der Arena Nachbauten.
 
 ---
 
