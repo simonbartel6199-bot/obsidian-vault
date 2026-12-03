@@ -49,7 +49,7 @@
 - **1920er · Das Hufeisen:** Bau des Stadions durch Leopold Malet, Sonderzüge an Spieltagen.
 - **1927 · Das Hochwasser:** Die Mannschaft schippt Schlamm in den Gassen am Kanal; das Stadion bleibt trocken und wird Notquartier.
 - **1938 · Tod des Gründers:** Ruairidh stirbt; der Sarg wird auf einer Draisine über die Gleise zum Friedhof gefahren.
-- **Ab 1930er · Die Regionalliga:** Jahrzehntelang in der Regionalliga, bis 1976 offen, seit der Gründung der NFL 1976/77 geschlossen mit 40 Lizenzen; mehrere Meistertitel, der Pokal einmal gewonnen.
+- **Ab 1930er · Die Regionalliga:** Jahrzehntelang in der Regionalliga, bis 1976 offen, seit der Gründung der NFL 1976/77 geschlossen mit 40 Lizenzen; mehrere Meistertitel, 1979 den Founders' Cup gewonnen.
 - **1951 · Der Lawinenwinter:** Spieler graben mit der Bergwacht; der Torwart Seumas Gunn (1926–2004), Rangierer bei der Bahn, zieht zwei Kinder aus dem Schnee.
 - **1966 · Der Pokallauf:** Als Regionalligist bis ins Pokalfinale gegen einen Profiverein, knapp verloren (vor der NFL bezahlten einige reiche Vereine der Regionalliga ihre Spieler und galten als Profivereine) *(Entwurf)*; die halbe Stadt fährt mit Sonderzügen hinterher.
 - **1980er · Die Krise:** Geldsorgen, Abwanderung der besten Spieler zu Profivereinen; die Mitglieder kaufen neue Anteile und retten den Verein.
@@ -408,7 +408,8 @@ Die Stehtribüne in der Ostkurve, innen hinter der gläsernen Ostfassade des Sta
 | **NFL-Finale** | zweimal erreicht, beide verloren: **2011** 1:2 n. V. gegen Racing Saint-Aldric, nach Führung bis zur 88. Minute; **2022** 0:1 gegen Stonehaven County, durch das Tor eines Spielers, den Stonehaven ein Jahr zuvor aus dem Nachwuchszentrum von Firbrook geholt hatte |
 | **NFL-Playoffs** | **17-mal** in rund **20** Saisons, davon **6-mal** im Halbfinale |
 | **Regionalliga** | **6** Meistertitel |
-| **Pokal** | **1979** gewonnen, 2:1 als Regionalligist gegen den Profiverein VfB Altenhafen, Siegtor Donald Crawford; Finale 1966 knapp verloren |
+| **Founders' Cup** | **1979** gewonnen, 2:1 als Regionalligist gegen den NFL-Verein VfB Altenhafen, Siegtor Donald Crawford |
+| **Alter Pokal** | Finale 1966 knapp verloren |
 
 ### Rekorde
 
@@ -441,7 +442,7 @@ Die Stehtribüne in der Ostkurve, innen hinter der gläsernen Ostfassade des Sta
 | 1956–1974 | Ronald Baird bestreitet 512 Pflichtspiele, Vereinsrekord |
 | 1962–1979 | Donald Crawford schießt 287 Tore, Vereinsrekord |
 | 1966 | Pokalfinale gegen einen Profiverein knapp verloren |
-| 1979 | Pokalsieg, 2:1 gegen den VfB Altenhafen |
+| 1979 | Sieg im Founders' Cup, 2:1 gegen den VfB Altenhafen |
 | 1980er | Krise, Rettung durch neue Anteile der Mitglieder; Fanfreundschaft mit Port Lismore United beim gemeinsamen Streik |
 | 1990er | Gründung der Ultragruppe Lanternmen |
 | 1994 | Seilbahnunglück; seitdem Schweigeminute |

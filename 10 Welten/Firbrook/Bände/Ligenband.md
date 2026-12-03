@@ -122,6 +122,7 @@ Nach dem Vorbild des SuperDraft und der Homegrown-Regel der Major League Soccer.
 
 ### Founders' Cup *(Entwurf)*
 
+- Der Founders' Cup löste 1976/77 mit der Gründung der NFL den alten Pokal ab.
 - **32 Vereine:** die 16 der NFL und die besten 8 jeder Division der Regionalliga aus der Vorsaison; so wechselt das Feld der Regionalligisten jedes Jahr.
 - **K.-o.-System:** fünf Runden mit je einem Spiel, Sechzehntelfinale bis Finale, jede Runde frei gelost.
 - Der Regionalligist hat Heimrecht. Das Finale wechselt jedes Jahr das Stadion und wird reihum in den Stadien der NFL-Vereine gespielt.
