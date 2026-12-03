@@ -23,7 +23,7 @@ Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus Metallpaneelen in 
 - 2022–2025 · Die Arena: Stadt und Vereine bauen an ihrer Stelle die Arena, ohne große Reden, weil es nötig ist.
 - Heute: Spielstätte für Eishockey und Handball, dazu Konzerte, Theater und Messen.
 - Lage und Grundriss: Die Arena steht in der Mitte einer Einlasszone von 300 × 240 m, die ihrerseits der Arenapark ringsum auf ca. 100 m Breite umschließt.
-- Außenhaut: Die Wand ist aus gebogenen Metallpaneelen, abwechselnd silbern und schwarz, in Bändern um das Oval gelegt; die Farben sind vorläufig, bis die heimischen Mannschaften feststehen .
+- Außenhaut: Die Wand ist aus gebogenen Metallpaneelen, abwechselnd in Tannengrün, Rot und Lärchengold, in Bändern um das Oval gelegt.
 - Aufbau der Längsseiten: Unten, bis ca. 5 m, ist die LED-Fassade geschlossen; innen ist die Wand dort mit Lärchenholz aus dem Tal verkleidet, mit Sitznischen, warmem Licht und Vitrinen zur Geschichte beider Vereine, sodass der Umlauf auf Ebene 1 gemütlich ist.
 - Die Rundungen: An beiden Rundungen schließt die Arena mit einer gebogenen Glasfront von ca. 40 × 12 m, die der Form der Hülle folgt und ca. 2 m vor der Wand steht.
 - Plattformen: Hinter jeder Glasfront liegt ebenerdig eine Plattform, die bis an die oberste Reihe reicht.
