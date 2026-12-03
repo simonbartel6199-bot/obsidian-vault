@@ -29,6 +29,7 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - [[Ortsnamenregister#3 · Pässe]]
   - [[Ortsnamenregister#6 · Hütten]]
   - [[Ortsnamenregister#7 · Historische Orte]]
+  - [[Ortsnamenregister#8 · Wälder und Wiesen]]
 - [[Natur-und-Klimaband]]
   - [[Natur-und-Klimaband#Sonderlagen]]
   - [[Natur-und-Klimaband#3 · Was quer liegt]]

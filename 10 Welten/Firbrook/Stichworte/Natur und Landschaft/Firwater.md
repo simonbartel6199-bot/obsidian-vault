@@ -20,22 +20,23 @@ Fluss, *die* Firwater, 28 m · aus dem Kranichsee durch die Außengebiete im Wes
 - Art: Fluss, *die* Firwater, 28 m
 - Lage: aus dem Kranichsee durch die Außengebiete im Westen und Süden, durch die Engstelle ins Vorland
 - Im Herbst steigt morgens Nebel vom Kranichsee und von der Firwater auf.
+- Benannt sind der Stadtwald Mönchsholz, die Wäldchen Haselhag, Krähenholz, Birkenhag, Hofholz, Ellernbusch und Schäfersholz sowie die Erlenau an der Firwater und die Weidenau am Mühlkanal (Ortsnamenregister, Abschnitt 8).
 - Wer aus der Engstelle herauskommt, sieht zuerst das weite, sanft fallende Weideland mit Hecken und Feldgehölzen, die Firwater in ihrem Auwald und Neelville mit seinen Höfen.
 - Unter allen Tal- und Auenböden liegt Kies und Schotter der Gletscher und der Firwater, darunter der Kalk der unteren Bank.
-- Benannt sind der Wiekenahorn, ein alter Bergahorn mit Bank am Ende des Bootswegs an der Firwater im Außengebiet West (Viertelband Fischerwiek, Kapitel 4), und die Hoflinde der Burg, eine Sommerlinde von ca. 600 Jahren, die älteste Pflanze der Burg, die unteren Äste auf vier Sandsteinsäulen (Bauwerksbuch Burg); die übrigen Bäume sind .
 - Die Öffnung ist ein Tal von ca. 4,3 km Länge, dessen Talsohle ca. 1,1–1,3 km breit ist, an der engsten Stelle ca. 1,1 km; darin Firwater, Bahn und Bundesstraße.
 - Firwater: ca. 28 m breit, mäandert natürlich; kommt aus dem Kranichsee, fließt durch die unbebauten Außengebiete im Westen und Süden des Stadtgebiets und verlässt den Kessel durch die Öffnung im Süden.
 - Ein Seitenarm zweigt oberhalb der Stadt von der Firwater ab, fließt als gefasster Kanal vor allem durch den inneren Teil der Stadt und mündet unterhalb wieder in die Firwater.
 - Speisung: Blauer Karsee → Whiterush → Kranichsee → Firwater.
 
 ## Verbunden mit
-- [[Tal]] · [[Vorland]] · [[Kranichsee]] · [[Neelville]] · [[Wiekenahorn]] · [[Fischerwiek]] · [[Blauer Karsee]] · [[Whiterush]] · [[Tag der offenen Tür der Feuerwehr]] · [[Mittsommer in der Fischerwiek]]
+- [[Tal]] · [[Vorland]] · [[Kranichsee]] · [[Mühlkanal]] · [[Neelville]] · [[Blauer Karsee]] · [[Whiterush]] · [[Tag der offenen Tür der Feuerwehr]] · [[Mittsommer in der Fischerwiek]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#1 · Siedlungen]]
   - [[Ortsnamenregister#4 · Gewässer]]
   - [[Ortsnamenregister#5 · Höfe]]
+  - [[Ortsnamenregister#8 · Wälder und Wiesen]]
 - [[Natur-und-Klimaband]]
   - [[Natur-und-Klimaband#Sonderlagen]]
   - [[Natur-und-Klimaband#2.1 Tal]]

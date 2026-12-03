@@ -145,3 +145,32 @@ Orte, die in der Geschichte einen Namen bekommen haben. Hauptname ist der deutsc
 | **Ollersgrund** | *Lag Ollobhaig* — seit alter Zeit, nach Ollovicos: „Mulde des Ollovicos“ | Weiler am Osthang, 1741 vom Bergsturz verschüttet | x 19.800 · y 11.800 | Geschichtsbuch 12 |
 | **Stille Halde** | *An Leathad Sàmhach* — die Leute, 1741: „der stille Hang“ | Flurname der Bergsturzstelle über Ollersgrund, seit 1741 | x 19.800 · y 11.800 | Geschichtsbuch 12 |
 | **Caisteal Nèill** | *Caisteal Nèill* — die Talleute, um 1180: „Burg des Néel“ | Ruine der Burg des Hauses des Néel, aus dem festen Hof des Néel um 1150 zur Burg ausgebaut, nach dem Landfrieden von 1290 verlassen | am Nordrand von Neelville, x 13.382 · y 22.296 | Geschichtsbuch 8, Ortsband Neelville |
+
+## 8 · Wälder und Wiesen
+
+| Name | gälisch | deutsche Bedeutung | Art | Lage | Fundstelle |
+|---|---|---|---|---|---|
+| **Mönchsholz** | *Coille nam Manach* | Wald der Mönche | Stadtwald, zwei Teile; alter Klosterwald, Waldtag der Grundschule | Klosterbrunn, x 11.840 · y 9.480 | NK |
+| **Haselhag** | *Doire nan Calltainn* | Haselgehölz | Wäldchen; Haselgebüsch am Rand der alten Äcker | Unterstadt, x 13.820 · y 11.030 | NK |
+| **Krähenholz** | *Coille nan Feannag* | Krähenwald | Wäldchen; Schlafplatz der Krähen im Winter | Unterstadt, x 14.230 · y 11.090 | NK |
+| **Birkenhag** | *Doire Bheithe* | Birkengehölz | Wäldchen; junge Birken auf einem alten Feld | Unterstadt, x 14.620 · y 11.000 | NK |
+| **Hofholz** | *Coille an Taighe* | Wald am Haus | Wäldchen mit dem Hof in der Mitte | Kirchacker, x 13.080 · y 12.940 | NK |
+| **Ellernbusch** | *Feàrnach* | Erlenort | Wäldchen; Erlen an einer nassen Senke | Kirchacker, x 13.820 · y 11.170 | NK |
+| **Schäfersholz** | *Coille a' Chìobair* | Wald des Schäfers | Wäldchen; Unterstand der Schäfer der Unterstadt | Kirchacker, x 13.930 · y 11.370 | NK |
+| **Erlenau** | *Innis nam Feàrna* | Erlenaue | Auwald an der Firwater | Außengebiete West und Süd, an der Firwater | NK |
+| **Weidenau** | *Innis nan Seileach* | Weidenaue | Auwald am Mühlkanal | am Mühlkanal | NK |
+| **Sonnenwald** | *Coille na Grèine* | Sonnenwald | Bergwald am Nordhang des Kessels, nach Süden offen | Gebirge, Nordhang | NK |
+| **Schattenwald** | *Coille an Sgàile* | Schattenwald | Bergwald am Südhang, nach Norden offen, mit dem längsten Schnee | Gebirge, Südhang | NK |
+| **Lärchenwald** | *Coille nan Learag* | Lärchenwald | Bergwald unter dem Lärchengipfel, im Herbst golden | Gebirge, Osthang | NK |
+| **Rabenwald** | *Coille an Fhithich* | Rabenwald | Bergwald unter dem Ravenpeak; Versteck Hrafns, des Raben | Gebirge, Nordwesthang | NK |
+| **Sturmwald** | *Coille na Stoirme* | Sturmwald | Bergwald unter der Sturmkappe, mit Windwurf | Gebirge, Westhang | NK |
+| **Ulfsholz** | *Coille Ulf* | Ulfs Wald | Bergwald über dem Vorland, von den Leuten Ulf Breitschulters gerodet und wieder aufgeforstet | Gebirge, Hänge über dem Vorland | NK |
+| **Mönchswald am Pilgrims Pass** | *Coille an t-Slighe* | Wald am Weg | Bergwald unter dem alten Pilgerweg | Gebirge, am Pilgrims Pass | NK |
+| **Kranichwiese** | *Lèana nan Corra* | Kranichwiese | Feuchtwiese, Rastplatz der Kraniche | am Kranichsee | NK |
+| **Krokuswiese** | *Lèana a' Chròch* | Krokuswiese | Wiese, auf der die ersten Krokusse blühen | Fischerwiek | NK |
+| **Sonnwendwiese** | *Lèana na Grian-stad* | Wiese der Sonnenwende | Wiese, Sammelplatz zum Sonnenfeuer | Unterstadt, unter dem Burghügel | NK |
+| **Hirtenwiese** | *Lèana na Buachaille* | Wiese der Hirtin | Wiese, nach der Hirtin Senovira | Kirchacker | NK |
+| **Säumerwiese** | *Lèana nan Each* | Pferdewiese | Wiese, Rastplatz der Säumer vor dem Salzpass | Gartenfeld, an der Straße zum Salzpass | NK |
+| **Bleichwiese** | *Lèana a' Ghealachaidh* | Bleichwiese | Wiese, auf der früher Leinen gebleicht wurde | Klosterbrunn, am Mühlkanal | NK |
+| **Gärtnerwiese** | *Lèana nan Gàirnealairean* | Wiese der Gärtner | Wiese am Wohngebiet der Gärtner | Gartenfeld | NK |
+

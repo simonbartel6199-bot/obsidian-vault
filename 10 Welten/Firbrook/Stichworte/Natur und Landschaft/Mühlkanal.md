@@ -18,6 +18,7 @@ Kanal, 8 m, Seitenarm der Firwater · durch den inneren Teil der Stadt
 - gälisch: Clais a' Mhuilinn
 - Art: Kanal, 8 m, Seitenarm der Firwater
 - Lage: durch den inneren Teil der Stadt
+- Benannt sind der Stadtwald Mönchsholz, die Wäldchen Haselhag, Krähenholz, Birkenhag, Hofholz, Ellernbusch und Schäfersholz sowie die Erlenau an der Firwater und die Weidenau am Mühlkanal (Ortsnamenregister, Abschnitt 8).
 - Unterhalb des Sees zweigt der Mühlkanal ab, läuft durch die Altstadt und das Kanalviertel und mündet unterhalb der Stadt wieder ein.
 - Mühlkanal: ca. 8 m breit, in der bebauten Fläche ohne Schlingen, außerhalb natürlich geschwungen.
 - Gewässer im Winter: Mühlkanal und Firwater frieren nicht ganz zu; der Kranichsee friert in den meisten Wintern zu und trägt dann.
@@ -31,6 +32,7 @@ Kanal, 8 m, Seitenarm der Firwater · durch den inneren Teil der Stadt
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#1 · Siedlungen]]
   - [[Ortsnamenregister#4 · Gewässer]]
+  - [[Ortsnamenregister#8 · Wälder und Wiesen]]
 - [[Natur-und-Klimaband]]
   - [[Natur-und-Klimaband#2.1 Tal]]
   - [[Natur-und-Klimaband#3 · Was quer liegt]]

@@ -26,7 +26,7 @@ Gründung von *Caladh a' Ghlinne*, dem heutigen Glenhaven: Die Hirtin Senovira �
 - Die Hirtin Senovira überwintert mit drei Familien auf den Sommerweiden im Kessel, weil es im Hauptort zu eng geworden ist.
 - den Hirten, die vor Senovira jeden Sommer kamen
 - Glenhaven ist der Ort, der dem Tal seine eigene Geschichte am längsten erzählt: Senovira, die Steinwälle gegen den Raben, die Galgenalm, die Blockade von 1969.
-- … weitere 3 Stellen in den Fundstellen
+- … weitere 4 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Ludwig Hartmann]] · [[Glenhaven]] · [[Die Gründung (Epoche)]] · [[Pilgrims Pass]]
@@ -42,5 +42,6 @@ Gründung von *Caladh a' Ghlinne*, dem heutigen Glenhaven: Die Hirtin Senovira �
 - [[Ortsband_Glenhaven#3 · Struktur]]
 - [[Ortsband_Glenhaven#Die Sonderstellung]]
 - [[Ortsnamenregister#1 · Siedlungen]]
+- [[Ortsnamenregister#8 · Wälder und Wiesen]]
 - [[Viertelband_Nord#Die Straßen]]
 - [[Viertelband_Ost#Die Straßen]]

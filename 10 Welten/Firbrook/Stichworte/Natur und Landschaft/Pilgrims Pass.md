@@ -20,6 +20,7 @@ Pass, Passstraße Ost über Glenhaven · Osten, ca. 2.260 m
 - Art: Pass, Passstraße Ost über Glenhaven
 - Lage: Osten, ca. 2.260 m
 - Zwei Lawinengalerien schützen die Passstraßen, eine am Salzpass (ca. 200 m lang, auf ca. 1.740 m) und eine am Pilgrims Pass (ca. 210 m, auf ca. 1.260 m).
+- Nach den Hängen heißt er Sonnenwald, Schattenwald, Lärchenwald, Rabenwald, Sturmwald, Ulfsholz und Mönchswald am Pilgrims Pass (Ortsnamenregister, Abschnitt 8).
 - Passbus Pilgrims Pass: Busbahnhof – Herluinstraße – Aubry-Ring – Senovirastraße – Glenhaven – Passstraße Ost über den Pilgrims Pass (ca. 2.260 m) – aus dem Tal; alle 2 Stunden.
 - Einrichtungen: Feuerwehrhaus für ein Fahrzeug, General Store mit Post und Café, Hotel mit Saloon-Bar, kleine Holzkirche, Platz mit Weihnachtsbaum, Haltestelle des Passbusses Pilgrims Pass; östlich der Passstraße das altes Bergwerk, heute Schaubergwerk mit Förderturm, Zechenhaus und Museum (ca. 1.700 m), erreichbar über einen Bergwerksweg (4 m).
 
@@ -31,8 +32,10 @@ Pass, Passstraße Ost über Glenhaven · Osten, ca. 2.260 m
   - [[Ortsnamenregister#3 · Pässe]]
   - [[Ortsnamenregister#6 · Hütten]]
   - [[Ortsnamenregister#7 · Historische Orte]]
+  - [[Ortsnamenregister#8 · Wälder und Wiesen]]
 - [[Natur-und-Klimaband]]
   - [[Natur-und-Klimaband#Sonderlagen]]
+  - [[Natur-und-Klimaband#2.3 Gebirge]]
   - [[Natur-und-Klimaband#3 · Was quer liegt]]
 - [[Buch_der_Menschen_Doerfer]]
   - [[Buch_der_Menschen_Doerfer#Glenhaven]]

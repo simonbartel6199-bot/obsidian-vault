@@ -26,6 +26,7 @@ Gipfel · Osten, ca. 2.793 m
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#2 · Gebirge und Gipfel]]
   - [[Ortsnamenregister#6 · Hütten]]
+  - [[Ortsnamenregister#8 · Wälder und Wiesen]]
 - [[Natur-und-Klimaband]]
   - [[Natur-und-Klimaband#4.1 Zonen und Höhen]]
 - [[Bauwerksbuch_Burg]]
