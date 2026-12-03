@@ -40,7 +40,8 @@
 - **1950er–1960er · Feld und Turnhalle:** Im Sommer Feldhandball auf dem Sportplatz des Schulzentrums, im Winter in der kleinen Turnhalle der Schule; die Frauen gewinnen die ersten regionalen Titel.
 - **1974 · Die Dreifeldhalle:** Mit der neuen Halle am Schulzentrum wechselt der Verein ganz zum Hallenhandball; sie wird sein Zuhause, und die Wiek kommt in Scharen.
 - **Ende der 1970er · Die alte Mehrzweckhalle:** Für die großen Spiele zieht der Verein in die neue Mehrzweckhalle in der Unterstadt, gemeinsam mit dem Eishockeyverein.
-- **1980er–1990er · Der Aufstieg der Frauen:** Die Frauen steigen in die oberste Liga auf und werden **1989** zum ersten Mal Meister. Der Verein nennt sich nun **Firbrook HK**, weil er längst die ganze Stadt vertritt.
+- **1978/79 · Die Männer in der NHL:** Die Männer gehören zu den Gründungsmitgliedern der Nationalen Handball Liga (NHL).
+- **1987–1990er · Der Aufstieg der Frauen:** Die Frauen gehören 1987 zu den Gründungsmitgliedern der Frauenliga der NHL und werden **1989** zum ersten Mal Meister. Der Verein nennt sich nun **Firbrook HK**, weil er längst die ganze Stadt vertritt.
 - **2022–2025 · Die Arena:** Mit dem Eishockeyverein zieht der Verein in die neue Arena (ST-35); in ihren Vitrinen hängt das Netz aus den 1940er-Jahren.
 - **Heute:** Die Frauen sind Spitzenteam und regelmäßig Meister, die Männer spielen meist im Mittelfeld der obersten Liga; die Jugend trainiert weiter in der Dreifeldhalle der Wiek.
 
@@ -315,9 +316,10 @@ Der Firbrook HK ist kleiner als Firbrook Athletic und schlanker gebaut: Die Prof
 | 1974 | Die Dreifeldhalle wird Zuhause des Vereins |
 | 1975 | Zuschauerrekord in der Dreifeldhalle mit rund 1.200 |
 | Ende der 1970er | Umzug in die Mehrzweckhalle in der Unterstadt |
-| 1980er | Aufstieg der Frauen in die oberste Liga; der Verein nennt sich Firbrook HK |
+| 1978/79 | die Männer als Gründungsmitglied der NHL |
+| 1980er | der Verein nennt sich Firbrook HK |
 | 1984–2001 | Bente Kjeldsen bestreitet über 450 Pflichtspiele, Vereinsrekord |
-| 1987 | erste Saison der Frauen in der obersten Liga |
+| 1987 | die Frauen als Gründungsmitglied der Frauenliga der NHL, erste Saison |
 | 1989 | erster Meistertitel der Frauen, Kapitänin Bente Kjeldsen |
 | 1993, 1998, 2004, 2009, 2012 | weitere Meistertitel der Frauen |
 | 1999 | Männer auf Platz 4, ihre beste Platzierung |

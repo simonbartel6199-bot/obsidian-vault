@@ -100,7 +100,14 @@ Zwei Profiligen übereinander; die einzige Ausnahme vom geschlossenen System.
 
 Ohne Handballverein in der NHL: Corrbridge und Belmaris. Conferences nach Himmelsrichtungen: Nord, Ost, West, Süd (Simon).
 
-### Liga und Pokal *(Entwurf)*
+### Geschichte und Titel
+
+- **Gründung:** Männer 1978/79, eine Saison vor der Eishockeyliga; Frauenliga 1987/88 mit denselben 16 Vereinen. Firbrook HK ist bei beiden Gründungsmitglied.
+- **Rekordmeister Frauen:** Firbrook HK (11), vor IK Skarvik (9).
+- **Rekordmeister Männer:** HSG Hohenstein (12); Firbrook HK nie Meister, bestes Ergebnis Platz 4 (1999).
+- **Pokal:** seit 1980 bei den Männern, seit 1988 bei den Frauen. Rekordsieger Frauen IK Skarvik (8), dahinter Firbrook HK (6); bei den Männern einziger Pokal des Firbrook HK 2008.
+
+### Liga und Pokal
 
 - **Liga:** 16 Vereine in vier Conferences zu je vier, für Frauen und Männer gleich. Klassisches Ligasystem ohne Playoffs: Hin- und Rückspiel gegen jeden, 30 Spieltage; Meister ist der Erste nach Ligapunkten.
 - **Conferences:** zählen nur für den Pokal; maßgeblich ist die Platzierung nach Ligapunkten innerhalb der Conference.

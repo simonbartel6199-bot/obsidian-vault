@@ -25,6 +25,8 @@ Lawinenwinter; Glenhaven ist zwei Wochen von der Stadt abgeschnitten
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#Der Lawinenwinter (1999)]]
+- [[Ligenband]]
+  - [[Ligenband#Geschichte und Titel]]
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#1999 und 2013 — Lawine und Mure]]
   - [[Ortsband_Glenhaven#Wofür man in die Stadt fährt]]
