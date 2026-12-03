@@ -29,7 +29,7 @@
 | **Erstes Spiel** | 1889 auf dem Eis des Miner's Lake in Candlewick |
 | **Gegründet** | 1913 in Firbrook von früheren Bergleuten aus Candlewick, benannt nach dem Dorf, das sie verlassen hatten |
 | **Mitglieder** | rund **4.000** |
-| **Leitung** | *(offen)* (Kapitel 6) |
+| **Leitung** | Präsident Malcolm Tremblay; Vorstand der AG Kristian Holmqvist (Sport) und Nadine Boucher (Finanzen) (Kapitel 6) |
 
 ## Kapitel 2 · Geschichte
 
@@ -165,7 +165,7 @@ Der Verein folgt der **50+1-Regel** nach deutschem Vorbild: Die Profimannschaft 
 | **Aufsichtsrat der AG** | **6** Personen: **4** vom e. V., **1** vom Investor, **1** von den Mitgliederaktionären | bestellt und überwacht den Vorstand der AG |
 | **Vorstand der AG** | **2** Personen, hauptamtlich (Sport, Finanzen) | führt die AG; Geschäftsstelle in der Arena |
 
-## Kapitel 6 · Präsidium und Vorstand *(Entwurf)*
+## Kapitel 6 · Präsidium und Vorstand
 
 **Präsidium des e. V.** (ehrenamtlich)
 
