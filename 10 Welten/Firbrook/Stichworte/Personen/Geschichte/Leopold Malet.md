@@ -17,7 +17,7 @@ In den 1920er-Jahren baut der Baumeister Leopold Malet, Sohn einer alten normann
 
 ## Stichworte
 - In den 1920er-Jahren baut der Baumeister Leopold Malet, Sohn einer alten normannischen Familie und selbst Anteilseigner, im Osten der Stadt ein Stadion in Hufeisenform: Ränge aus Beton hinter einer Fassade aus hohen Rundbogenarkaden in hellem Kalkstein, als Eingang ein rundes Atrium aus rotem Sandstein mit Spitzbögen.
-- *(Entwurf)* Bürgermeister Albert Peverel setzt gegen viel Widerstand den Ausbau des alten Hufeisens durch: Die Ränge werden zu einer geschlossenen Schüssel für rund 38.000 Menschen, vier Masten tragen ein durchsichtiges Dach, und die Arkaden und das Atrium von Leopold Malet bleiben stehen.
+- Bürgermeister Albert Peverel setzt gegen viel Widerstand den Ausbau des alten Hufeisens durch: Die Ränge werden zu einer geschlossenen Schüssel für rund 38.000 Menschen, vier Masten tragen ein durchsichtiges Dach, und die Arkaden und das Atrium von Leopold Malet bleiben stehen.
 - 1920er · Das Hufeisen: Bau des Stadions durch Leopold Malet, Sonderzüge an Spieltagen.
 - Bau des Stadions als Hufeisen durch Leopold Malet
 - Der Fußballverein baut mit dem Geld seiner Anteilseigner am Ostrand ein Stadion in Hufeisenform; Baumeister Leopold Malet gibt ihm die Arkaden aus hellem Kalkstein und das Atrium aus rotem Sandstein, zur Festwiese hin.

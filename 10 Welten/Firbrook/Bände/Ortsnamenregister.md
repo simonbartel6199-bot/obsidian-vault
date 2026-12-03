@@ -17,7 +17,7 @@
 - Candlewick hatte keinen früheren Namen; es wurde erst in den 1870ern gegründet.
 - Neelville hatte bis zum Lehen des Néel um 1150 keinen eigenen Namen; seitdem heißt es Neelville.
 - Die Haltestelle von Glenhaven heißt wie das Dorf.
-- **Straßen, Gassen und Plätze** *(Entwurf)* werden in drei Stufen benannt: Die **wichtigsten** (Hauptstraßen, prägende Gassen und Plätze) tragen Namen von Personen und Ereignissen aus der Geschichte des Tals; die **nächsten** Namen allgemeiner Personen und gegebenenfalls Ereignisse; **alle übrigen** Namen nach Pflanzen, Werkstoffen, Handwerken und dem, was dort war. Benannt wird je Viertel mit seinem Band; jede Straße der Karte kann einen Namen bekommen.
+- **Straßen, Gassen und Plätze** werden in drei Stufen benannt: Die **wichtigsten** (Hauptstraßen, prägende Gassen und Plätze) tragen Namen von Personen und Ereignissen aus der Geschichte des Tals; die **nächsten** Namen allgemeiner Personen und gegebenenfalls Ereignisse; **alle übrigen** Namen nach Pflanzen, Werkstoffen, Handwerken und dem, was dort war. Benannt wird je Viertel mit seinem Band; jede Straße der Karte kann einen Namen bekommen.
 
 *Eintragsregeln: `Leitfaden Register und Chroniken.md`, Abschnitt 2.*
 
@@ -144,4 +144,4 @@ Orte, die in der Geschichte einen Namen bekommen haben. Hauptname ist der deutsc
 | **Untertor** | *An Geata Ìochdrach* — der Rat, um 1220: „das untere Tor“ | Nordtor der Stadtmauer, Tor zur Unterstadt | x 12.050 · y 10.320 | Geschichtsbuch 9 |
 | **Ollersgrund** | *Lag Ollobhaig* — seit alter Zeit, nach Ollovicos: „Mulde des Ollovicos“ | Weiler am Osthang, 1741 vom Bergsturz verschüttet | x 19.800 · y 11.800 | Geschichtsbuch 12 |
 | **Stille Halde** | *An Leathad Sàmhach* — die Leute, 1741: „der stille Hang“ | Flurname der Bergsturzstelle über Ollersgrund, seit 1741 | x 19.800 · y 11.800 | Geschichtsbuch 12 |
-| **Caisteal Nèill** *(Entwurf)* | *Caisteal Nèill* — die Talleute, um 1180: „Burg des Néel“ | Ruine der Burg des Hauses des Néel, aus dem festen Hof des Néel um 1150 zur Burg ausgebaut, nach dem Landfrieden von 1290 verlassen | am Nordrand von Neelville, x 13.382 · y 22.296 | Geschichtsbuch 8, Ortsband Neelville |
+| **Caisteal Nèill** | *Caisteal Nèill* — die Talleute, um 1180: „Burg des Néel“ | Ruine der Burg des Hauses des Néel, aus dem festen Hof des Néel um 1150 zur Burg ausgebaut, nach dem Landfrieden von 1290 verlassen | am Nordrand von Neelville, x 13.382 · y 22.296 | Geschichtsbuch 8, Ortsband Neelville |

@@ -325,7 +325,7 @@ In der Fischerwiek liegt keine Wache; sie wird von der **Wache Nordwest** gleich
 - **Gärtnerei Blanchard**, ein ganzer Block mit Beeten und Gewächshäusern; **Theresa Blanchard**, 33, führt sie in vierter Generation, zieht die Blumen für die Gärten der Wiek und die Tannen- und Kränze für den Advent. Werktags ab 8 Uhr, im Frühjahr Pflanzenmarkt im Hof.
 - **Radwerkstatt Weir** in einem Nebenhaus an einer Wohnstraße; **Kalle Weir**, 24, repariert die Räder der Schüler, im Winter montiert er Spikes. Nachmittags und samstags.
 
-### Adressen *(Entwurf)*
+### Adressen
 
 | Bauwerk oder Betrieb | Adresse |
 |---|---|

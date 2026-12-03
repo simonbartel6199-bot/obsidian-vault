@@ -148,7 +148,7 @@
 | **1994** | Unglück an der Seilbahn: Eine Gondel stürzt ab, sechs Tote |
 | **1999** | Lawinenwinter; Glenhaven ist zwei Wochen von der Stadt abgeschnitten |
 | **um 2000** | Die Malteser übernehmen den Rettungsdienst |
-| **2000er** | Der Fußballverein rückt in die National Football League nach; Ausgliederung der Profiabteilung, Anteile nur für Mitglieder; Ausbau des Stadions auf rund 38.000 Plätze *(Entwurf)* |
+| **2000er** | Der Fußballverein rückt in die National Football League nach; Ausgliederung der Profiabteilung, Anteile nur für Mitglieder; Ausbau des Stadions auf rund 38.000 Plätze |
 | **2013** | Nach Starkregen verschüttet eine Mure Teile von Glenhaven; drei Tote |
 | **2020er** | Bau der Arena an der Stelle der alten Halle, durch Stadt und Vereine |
 | **2021** | Waldbrand am Osthang im trockenen Sommer; die Feuerwehren des Tals halten ihn vor Neelville auf |
@@ -394,7 +394,7 @@ Im Winter 1261 überfällt er eine Gruppe von Pilgern auf dem Weg zum Kloster un
 
 Im Jahr 1290 hat das Tal genug. Fürst **Nertomaros**, ein Enkel des Eporedorix, ruft die Ritter des Vorlands, des Kessels und die Burgmannen auf die Burg und lässt sie einen **Landfrieden** beschwören, Kelten und Normannen auf dieselbe Reliquie. Wer eine Fehde beginnt, verliert sein Lehen. Um den Rittern ein Ventil zu geben, stiftet der Fürst ein **Turnier**, das von nun an jedes Jahr in den ersten Wintertagen unter der Burg ausgetragen wird, bevor der Schnee die Pässe schließt. Dort dürfen sich die Ritter des Vorlands und des Kessels, Normannen und Kelten, einmal im Jahr nach Regeln verprügeln. Der Landfrieden hält, mit Unterbrechungen, und das Turnier wird zum größten Fest des Tals.
 
-*(Entwurf)* Weil die großen Geschlechter nun einen Teil des Jahres auf der Burg wohnen müssen, verlässt auch das Haus des Néel seine Burg im Vorland. *Caisteal Nèill* verfällt langsam; ihre Mauern stehen bis heute am Rand von Neelville.
+Weil die großen Geschlechter nun einen Teil des Jahres auf der Burg wohnen müssen, verlässt auch das Haus des Néel seine Burg im Vorland. *Caisteal Nèill* verfällt langsam; ihre Mauern stehen bis heute am Rand von Neelville.
 
 ## 9 · Vom Markt zur Stadt
 
@@ -672,7 +672,7 @@ Um 1900 bekommt die Stadt einen neuen Bahnhof und eine Straßenbahn, die vom Bah
 
 Um 1900 gründet der Bahnarbeiter **Ruairidh MacLachlan** mit Kollegen aus dem Bahnbetriebswerk, Turnern und ein paar Kurgästen, die das Spiel aus ihren Heimatstädten kennen, einen **Fußballverein**. Er gehört von Anfang an seinen Mitgliedern: Wer einen Anteil kauft, besitzt ein Stück des Vereins, und kein Reicher kann ihn je übernehmen. Bald halten Bahnarbeiter, Bauern aus dem Kessel, Händler aus der Altstadt und Hirten aus dem Vorland Anteile. Zum ersten Mal steht das ganze Tal auf derselben Seite, jeden Sonntag, neunzig Minuten lang.
 
-### Das erste Prachthaus vor der Mauer (1903–1906) *(Entwurf)*
+### Das erste Prachthaus vor der Mauer (1903–1906)
 
 Mit der Bahn wächst nicht nur die Stadt, sondern auch ihre Verwaltung. Schreiber, Kassen und Ämter drängen sich in Rathaus und Stadtkanzlei, die Akten stapeln sich auf dem Dachboden des Rathauses. Bürgermeister **Edmond Aubry** will kein weiteres Hinterhaus, sondern ein Haus, das zeigt, dass die Stadt vor ihrer Mauer angekommen ist. Er holt den Baumeister **Fernand Delattre** aus dem Nordwesten ins Tal, und gegenüber dem schlichten Amtshaus der Stadtwache von 1891 entsteht vor dem Nordtor die **Stadtverwaltung**: ein Palast aus hellem Kalkstein mit Kuppel, Marquise und Wintergärten, prunkvoller als alles, was das Tal bis dahin gesehen hat. Manche im Rat schimpfen über das Geld; als 1906 die Laterne auf der Kuppel zum ersten Mal leuchtet, schimpft keiner mehr.
 
@@ -690,7 +690,7 @@ Die Ader wird dünner, je tiefer man gräbt. Im Jahr 1912 schließt das Bergwerk
 
 ### Die Grippe (1918–1920)
 
-In drei Wellen geht eine Grippe durch das Tal. Sie trifft vor allem junge Menschen, oft innerhalb von Tagen. Oberschwester **Shona MacPhail** hält das Krankenhaus zwei Winter lang am Laufen, als die Hälfte der Schwestern selbst krank im Bett liegt. Sie richtet in der Turnhalle der Schule ein Notlazarett ein und schläft monatelang nur auf einem Stuhl. Über hundert Menschen sterben im Tal. Shona überlebt die Grippe und arbeitet noch zwanzig Jahre. Draußen in den Dörfern und auf den Höfen hält die Ratsfrau **Maud Rennie** das Tal zusammen: Sie richtet Suppenküchen ein, schickt Pflegerinnen auf die Höfe und Boten in die abgeschnittenen Dörfer. 1920 wählt der Rat sie zur ersten Bürgermeisterin der Stadt. *(Entwurf)*
+In drei Wellen geht eine Grippe durch das Tal. Sie trifft vor allem junge Menschen, oft innerhalb von Tagen. Oberschwester **Shona MacPhail** hält das Krankenhaus zwei Winter lang am Laufen, als die Hälfte der Schwestern selbst krank im Bett liegt. Sie richtet in der Turnhalle der Schule ein Notlazarett ein und schläft monatelang nur auf einem Stuhl. Über hundert Menschen sterben im Tal. Shona überlebt die Grippe und arbeitet noch zwanzig Jahre. Draußen in den Dörfern und auf den Höfen hält die Ratsfrau **Maud Rennie** das Tal zusammen: Sie richtet Suppenküchen ein, schickt Pflegerinnen auf die Höfe und Boten in die abgeschnittenen Dörfer. 1920 wählt der Rat sie zur ersten Bürgermeisterin der Stadt.
 
 ### Das Hufeisen (1920er)
 
@@ -738,7 +738,7 @@ Im Tal sagt man, es sei der letzte Streit zwischen Kessel und Stadt gewesen, der
 
 ### Halle, Stadion und Arena (1970er bis 2020er)
 
-In den 1970er-Jahren baut die Stadt im Norden eine **Mehrzweckhalle** mit Eisfläche, für den Eishockeyverein, für Bälle, Konzerte und den Weihnachtsmarkt bei schlechtem Wetter. In den 2000er-Jahren gibt ein Verein der **National Football League** seine Lizenz ab, und der Fußballverein rückt nach. Die Profiabteilung wird ausgegliedert; aus den alten Anteilen werden Anteile an der neuen Gesellschaft, und wie seit 1900 kann sie nur erwerben, wer Mitglied ist. Für die Lizenz braucht er ein größeres, überdachtes Stadion. *(Entwurf)* Bürgermeister **Albert Peverel** setzt gegen viel Widerstand den Ausbau des alten Hufeisens durch: Die Ränge werden zu einer geschlossenen Schüssel für rund 38.000 Menschen, vier Masten tragen ein durchsichtiges Dach, und die Arkaden und das Atrium von Leopold Malet bleiben stehen. Die einen halten es für Größenwahn, die anderen für die Zukunft der Stadt. Das Tal trägt den Verein bis heute; das Stadion ist an den meisten Spieltagen ausverkauft.
+In den 1970er-Jahren baut die Stadt im Norden eine **Mehrzweckhalle** mit Eisfläche, für den Eishockeyverein, für Bälle, Konzerte und den Weihnachtsmarkt bei schlechtem Wetter. In den 2000er-Jahren gibt ein Verein der **National Football League** seine Lizenz ab, und der Fußballverein rückt nach. Die Profiabteilung wird ausgegliedert; aus den alten Anteilen werden Anteile an der neuen Gesellschaft, und wie seit 1900 kann sie nur erwerben, wer Mitglied ist. Für die Lizenz braucht er ein größeres, überdachtes Stadion. Bürgermeister **Albert Peverel** setzt gegen viel Widerstand den Ausbau des alten Hufeisens durch: Die Ränge werden zu einer geschlossenen Schüssel für rund 38.000 Menschen, vier Masten tragen ein durchsichtiges Dach, und die Arkaden und das Atrium von Leopold Malet bleiben stehen. Die einen halten es für Größenwahn, die anderen für die Zukunft der Stadt. Das Tal trägt den Verein bis heute; das Stadion ist an den meisten Spieltagen ausverkauft.
 
 In den 2020er-Jahren ist die alte Halle zu alt geworden, und für jedes Spiel gibt es deutlich mehr Nachfrage nach Karten als Plätze. Stadt und Vereine bauen deshalb gemeinsam an ihrer Stelle die **Arena**, ohne große Reden, weil es nötig ist.
 

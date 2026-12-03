@@ -90,7 +90,7 @@ Vorbilder ohne Zuordnung. Sie wandern in die Abschnitte 1 bis 8, sobald feststeh
 | Burg — Kombination | Burg Eltz, Wierschem (Rheinland-Pfalz) | *(offen)* | | |
 | Burg — Kombination | Reichsburg Cochem, Cochem (Rheinland-Pfalz) | *(offen)* | | |
 | Burg — Kombination | Burg Hohenzollern, bei Hechingen (Baden-Württemberg) | *(offen)* | | |
-| Burgruine *Caisteal Nèill* bei Neelville *(Entwurf)* | Burgruinen der schottischen Highlands | Bild der Ruine: Ringmauer zum großen Teil stehend, Gebäude darin bis auf Mauerstümpfe verschwunden, Burghof als offene Wiese | Größe, Lage auf einem Hügel oder am Wasser, Geschichte, Namen | |
+| Burgruine *Caisteal Nèill* bei Neelville | Burgruinen der schottischen Highlands | Bild der Ruine: Ringmauer zum großen Teil stehend, Gebäude darin bis auf Mauerstümpfe verschwunden, Burghof als offene Wiese | Größe, Lage auf einem Hügel oder am Wasser, Geschichte, Namen | |
 | Kathedrale | Notre-Dame de Paris | *(offen)* | | |
 | Kathedrale | Straßburger Münster (Cathédrale Notre-Dame de Strasbourg), Straßburg | *(offen)* | | |
 | Kathedrale | Sant'Andrea della Valle, Rom | *(offen)* | | |
@@ -123,8 +123,8 @@ Vorbilder ohne Zuordnung. Sie wandern in die Abschnitte 1 bis 8, sobald feststeh
 
 | Element in der Welt | Reales Vorbild | Was übernommen wird | Was nicht übernommen wird | Quelle |
 |---|---|---|---|---|
-| Wagen 31–35 des Dampfzugs (Themenband Nahverkehr, Kapitel 5) *(Entwurf)* | Personenwagen C 32, SIG Neuhausen 1889 (Schweiz) | zweiachsige Holzwagen, 2+2 mit Mittelgang, kleines Damenabteil, Fenster mit Riemenzug | Spurweite (hier Normalspur), Geschichte, Namen | schmalerote.ch (C 32) |
-| Kabinen der Seilbahn (GF ST-46, Themenband Nahverkehr, Kapitel 6) *(Entwurf)* | Kabinen der Predigtstuhlbahn, Bad Reichenhall (Bayern) | zwölfeckige Form, ringsum Fenster | Größe (hier ca. 60 Personen), Farbe, Geschichte | *(offen)* |
+| Wagen 31–35 des Dampfzugs (Themenband Nahverkehr, Kapitel 5) | Personenwagen C 32, SIG Neuhausen 1889 (Schweiz) | zweiachsige Holzwagen, 2+2 mit Mittelgang, kleines Damenabteil, Fenster mit Riemenzug | Spurweite (hier Normalspur), Geschichte, Namen | schmalerote.ch (C 32) |
+| Kabinen der Seilbahn (GF ST-46, Themenband Nahverkehr, Kapitel 6) | Kabinen der Predigtstuhlbahn, Bad Reichenhall (Bayern) | zwölfeckige Form, ringsum Fenster | Größe (hier ca. 60 Personen), Farbe, Geschichte | *(offen)* |
 
 ## 8 · Feste, Märkte und Bräuche
 

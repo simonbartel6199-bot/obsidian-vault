@@ -347,7 +347,7 @@ Etwa jedes fünfte Haus hat einen Betrieb: Werkstätten, kleine Läden, Cafés. 
 - **Café am Steg** in einem Speicherhaus mit Blick auf den gedeckten Steg; **Cerys Owen**, 34, mit Kuchen und Tischen am Wasser im Sommer. Ab 9 Uhr, sonntags voll.
 - Ateliers und Galerien in den Speichern, meist nur nachmittags offen.
 
-### Adressen *(Entwurf)*
+### Adressen
 
 Hausnummern wechselseitig, links ungerade, rechts gerade, vom Ende zur Altstadtmitte hin aufsteigend; am Hauptplatz, an den Kais und an den kleinen Plätzen fortlaufend.
 

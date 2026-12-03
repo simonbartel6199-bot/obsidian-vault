@@ -459,7 +459,7 @@ Agricola, Faber **(2)**, Fabricius, Mercator, Sartorius **(1)**, Textor, Molitor
 
 ---
 
-## 7 · Historische Namen *(Entwurf)*
+## 7 · Historische Namen
 
 **Für Personen der Geschichte**, nicht für Lebende. Die Namen folgen den belegten Namen und Namensbildungen ihrer Zeit und Sprache; die acht Grundsätze gelten auch hier, die Jahrgangsgruppen nicht. Statt Nachnamen tragen die frühen Epochen Vatersnamen oder Beinamen. Gegliedert nach Epoche, darin nach Geschlecht.
 
@@ -488,7 +488,7 @@ Agricola, Faber **(2)**, Fabricius, Mercator, Sartorius **(1)**, Textor, Molitor
 
 **Die Namen dieser Herkunftsgruppen in den Abschnitten 1 bis 4 passen geschichtlich zu Kelten, Nordmännern und Normannen** und dürfen auch für Personen der Geschichte vergeben werden; ihr Zähler zählt dann mit.
 
-### Alte Familiennamen *(Entwurf)*
+### Alte Familiennamen
 
 **Für Personen der Geschichte ab etwa 1300** und für alte Familien bis heute. Familiennamen verfestigen sich im Tal zuerst bei Adel, Burgmannen und Bürgern der Stadt (ab etwa 1300), dann in Unterstadt und Vorland (bis etwa 1550), zuletzt im Kessel und auf abgelegenen Höfen (um 1600–1700), wo sich Vatersnamen am längsten halten. Im Geschichtsbuch tragen Personen erst ab Kapitel 13 (1816) ihren Familiennamen.
 
@@ -498,7 +498,7 @@ Agricola, Faber **(2)**, Fabricius, Mercator, Sartorius **(1)**, Textor, Molitor
 *adelig, vom Fürstenhaus abgeleitet:* von Eporedor **(5)**
 *nordisch:* Ketilsson, Hrafnsson **(1)**, Ulfsson **(1)**, Ormsson, Grímsson, Steinsson, Bjarnason **(1)**, Hákonsson, Eiríksson, Sveinsson **(1)**, Kolbeinsson, Þorsteinsson, Ásgeirsson, Önundarson, Ragnvaldsson
 
-### Beinamen *(Entwurf)*
+### Beinamen
 
 **Für Personen der Geschichte**, die nach Herkunft, Gestalt oder Rang unterschieden werden; gezählt wie Nachnamen.
 
@@ -529,7 +529,7 @@ Paul Lahner **(1)**, Gerold Steiner **(1)**, Gerd Nehr **(1)**, Jan G. Sund **(1
 | Vornamen unisex | 130 | 2 |
 | Nachnamen (einfach) | 1372 | 536 |
 | Doppelvornamen und Doppelnachnamen | 567 | 17 |
-| Historische Namen *(Entwurf)* | 184 | 82 |
-| Alte Familiennamen *(Entwurf)* | 76 | 55 |
+| Historische Namen | 184 | 82 |
+| Alte Familiennamen | 76 | 55 |
 
 **Vergeben insgesamt:** 769 lebende Personen (Burg: Gehilfin des Burggärtners und Pferdepfleger 2; Freiwillige Feuerwehr der Stadt mit Jugendfeuerwehr, Kinderfeuerwehr und Ehrenabteilung 129; Rettungsdienst mit Schnelleinsatzgruppen 39, ohne die drei, die auch in der Feuerwehr sind; Verkehrsbetriebe 12; Stadtverwaltung 18, ohne Kofi Lindqvist, der schon in der Feuerwehr steht; Inhaber in der Neustadt 11 und weitere Bewohner im Buch der Menschen, Neustadt, 41, davon 5 mit Scherznamen; Inhaber in Gartenfeld 11 und weitere Bewohner im Buch der Menschen, Gartenfeld, 37, davon 5 mit Scherznamen; Inhaber in der Fischerwiek 11 und weitere Bewohner im Buch der Menschen, Fischerwiek, 39, davon 5 mit Scherznamen; Inhaber in Klosterbrunn 10 und weitere Bewohner im Buch der Menschen, Klosterbrunn, 39, davon 5 mit Scherznamen; Inhaber in der Unterstadt 10 und weitere Bewohner im Buch der Menschen, Unterstadt, 45, davon 5 mit Scherznamen; Inhaber in Kirchacker 10 und weitere Bewohner im Buch der Menschen, Kirchacker, 40, davon 5 mit Scherznamen; Funktionsträger in Glenhaven 6 und Bewohner im Buch der Menschen der Dörfer, Glenhaven, 28 neu, davon 3 mit Scherznamen; Funktionsträger in Neelville 6 und Bewohner im Buch der Menschen der Dörfer, Neelville, 30, davon 3 mit Scherznamen; Funktionsträger in Candlewick 8 und Bewohner im Buch der Menschen der Dörfer, Candlewick, 20 neu, davon 2 mit Scherznamen; Präsidium, Vorstand der AG und Ehrenrat von Firbrook Athletic 9; Trainerstab von Firbrook Athletic 7; Kader von Firbrook Athletic 25; frühere Cheftrainer von Firbrook Athletic 2; Trainerstab der Frauen 4; Kader der Frauen 25; frühere Trainerin der Frauen 1; Vorstand und Geschäftsführung des Firbrook HK 4; Trainerstab der Frauen des Firbrook HK 6; Kader der Frauen des Firbrook HK 18; Trainerstab und Kader der Männer des Firbrook HK 22; Präsidium, Ehrenrat und AG-Vorstand des Candlewick HC 8; Trainerstab des Candlewick HC 7; Kader des Candlewick HC 25; frühere Cheftrainer des Candlewick HC 5; Stand 03.12.2026). Dazu vier Familien auf den Einzelhöfen (MacPherson, Munro, Boudreau, Lindberg), aus jeder eine Person auf dem Wochenmarkt benannt. Gesperrte Namen (Zähler 5): keine.

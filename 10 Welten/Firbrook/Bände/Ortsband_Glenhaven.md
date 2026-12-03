@@ -161,7 +161,7 @@ Schule, Wiekmarkt, Ärzte außerhalb der Rollenden Praxis, Apotheke, Krankenhaus
 **Was das bedeutet.** Glenhaven hängt an einer einzigen Straße und einem einzigen Gleis in die Stadt. Fallen beide aus, wie im Februar 1999, ist das Dorf auf das angewiesen, was im Laden, in den Kellern und auf den Ranches liegt, bis die Bergwacht durchkommt.
 
 
-### Adressen *(Entwurf)*
+### Adressen
 
 Hausnummern wechselseitig, links ungerade, rechts gerade, vom Dorfplatz aus aufsteigend; am Platz fortlaufend.
 

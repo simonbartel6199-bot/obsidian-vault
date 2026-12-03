@@ -169,7 +169,7 @@ Schule, Wiekmarkt, Ärzte außerhalb der Rollenden Praxis, Apotheke, Krankenhaus
 **Was das bedeutet.** Neelville braucht keinen eigenen Laden: Die Höfe liefern fast alles, und was sie nicht haben, holt man im kleinen Laden der Tankstelle oder in der Stadt. Dafür hat es zwei Wege dorthin, Bahn und Bus, und anders als Glenhaven ist es nie ganz abgeschnitten.
 
 
-### Adressen *(Entwurf)*
+### Adressen
 
 Hausnummern wechselseitig, links ungerade, rechts gerade, vom Dorfplatz aus aufsteigend; am Platz fortlaufend.
 

@@ -30,9 +30,9 @@ Baujahre um 1060, Ausschmückung bis um 1150 · romanischer Hausturm, der erste 
 - 1890er · Der Turmverein: Bürger gründen den Turmverein, den Verein zur Erhaltung des Roten Turms.
 - um 1925 · Museum: Der Turm wird Museum der frühen Stadtgeschichte, die Hauskapelle neu geweiht.
 - Heute: Museum, Hauskapelle und Festort der Stadt (siehe Nutzung heute).
+- Nutzung heute: Der Turm hat drei Rollen zugleich: Er ist das Museum der frühen Stadtgeschichte, gezeigt nur mit Führung in kleinen Gruppen, weil es nur die eine Wendeltreppe gibt; am Schluss geht die Führung auf die Galerie.
 - Mauerreste: Der Platz zeichnet den Umriss einer niedrigen Hofmauer nach, die einst den Turm umgab.
 - Lage: Frei auf dem Platz, das Portal zur Südseite, der Kapellenerker nach Osten.
-- Grundfläche und Mauern: 9 × 9 m.
 
 ## Verbunden mit
 - [[Neustadt]] · [[Eporedorix]] · [[Mahaut]] · [[Osbern]] · [[Tancrède]] · [[Burg (Unterstadt)]] · [[Salzstraße]] · [[Salzpass]]

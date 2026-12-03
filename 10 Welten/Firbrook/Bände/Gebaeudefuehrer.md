@@ -310,7 +310,7 @@ Jeder Giebel hat ein Ochsenauge oder eine kleine Figurennische, auf der Spitze e
 
 *Baujahre 1248–1486, Kuppel 1618–1626, barocke Ausstattung 1715–1748 · außen Hochgotik mit drei Westtürmen und einer Kuppel über der Vierung, in der Gotik und Barock verschmelzen, innen Barock; heller Kalkstein, Zier aus warmgelbem Sandstein, Sockel aus Granit, Dächer aus bunt glasierten Ziegeln, Kuppel aus Kupfer · Neustadt, gerade Ostseite des Hauptplatzes, Westbau zum Platz, Chor nach Osten · Adresse (offen)*
 
-**Adresse:** Hauptplatz 11 *(Entwurf)*
+**Adresse:** Hauptplatz 11
 
 **Geschichte.**
 - **9. Mai 1248 · Grundstein:** Am Tag der Übertragung des heiligen Nikolaus legen Bischof Camulogenos und Iantumara den Grundstein; Baumeister Vepotalos plant den Bau und beginnt mit der Krypta, bewusst schlicht, weshalb sie romanisch wirkt. Cattavo, der erste Steinmetz der Hütte, ein Mann aus der Unterstadt, haut ihre Würfelkapitelle und setzt sein Zeichen in jede Säule.
@@ -543,7 +543,7 @@ Jeder Giebel hat ein Ochsenauge oder eine kleine Figurennische, auf der Spitze e
 
 *Baujahre 1584–1612 · eigener Mischstil, in dem Weserrenaissance und neoflämische Renaissance in Formen, Farben und Elementen ganz verschmelzen; roter Backstein, heller Kalkstein und warmgelber Sandstein · Neustadt, Nordbogen des Hauptplatzes, Schauseite nach Südosten zum Platz · Adresse (offen)*
 
-**Adresse:** Hauptplatz 2 *(Entwurf)*
+**Adresse:** Hauptplatz 2
 
 **Geschichte**
 - **1584–1612 · Der Bau:** Bürgermeister Hector lässt das Rathaus bauen, damit man auch den Bürgern ansieht, was sie sind. Baumeister ist Baudouin, ein Meister aus dem Nordwesten, der die bunten Giebel und Voluten seiner Heimat mitbringt und mit dem Stil des Tals verschmilzt.
@@ -688,7 +688,7 @@ Jeder Giebel hat ein Ochsenauge oder eine kleine Figurennische, auf der Spitze e
 
 *Baujahr 1868 · neugotischer Wasserturm aus Backstein mit Zinnenkranz · Neustadt, mitten in einem geschlossenen Block der Fachwerkgassen, abseits der Mauer · Adresse (offen)*
 
-**Adresse:** Metzgergasse 17 *(Entwurf)*
+**Adresse:** Metzgergasse 17
 
 **Geschichte**
 - **1862 · Der Anlass:** Beim Speicherbrand am Mühlkanal fehlt den Spritzen der Druck. Gavin MacKinlay, der Gründer der Feuerwehr, fordert vor dem Rat eine Leitung mit Hochbehälter.
@@ -777,7 +777,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 *Baujahre 1596–1601 · Weserrenaissance, Kalkstein mit Zier aus Sandstein · Neustadt, Nordbogen des Hauptplatzes zwischen Rathaus und Einmündung der Untertorstraße · Adresse (offen)*
 
-**Adresse:** Hauptplatz 1 *(Entwurf)*
+**Adresse:** Hauptplatz 1
 
 **Geschichte**
 - **1596–1601 · Die Ratswaage:** Während das Rathaus entsteht, baut Baumeister Baudouin daneben die Waage der Stadt; hier wird jede Ware vom Markt gewogen und verzollt.
@@ -806,7 +806,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 *Baujahre 1614–1618 · eigener Mischstil aus Weserrenaissance und neoflämischer Renaissance, Kalkstein, Backstein und Sandstein · Neustadt, am Westbogen des Hauptplatzes zur Südseite hin · Adresse (offen)*
 
-**Adresse:** Hauptplatz 7 *(Entwurf)*
+**Adresse:** Hauptplatz 7
 
 **Geschichte**
 - **1614–1618 · Das Haus der Säumer:** Die Säumerzunft ist aus ihrem alten Zunfthaus herausgewachsen und baut sich ihr neues Haus am Markt; in die Figurennische des Giebels kommt ein Säumer mit seinem Maultier in Sandstein.
@@ -837,7 +837,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 *Baujahre um 1640 · schottische Altstadt-Bauweise mit Ecktürmchen und Staffelgiebel, grauer Kalkstein · Neustadt, an der Südseite der Salzstraße gleich am Hauptplatz, am Westkopf der Kanalbrücke · Adresse (offen)*
 
-**Adresse:** Salzstraße 7 *(Entwurf)*
+**Adresse:** Salzstraße 7
 
 **Geschichte**
 - **um 1640 · Das Haus des Kornmeisters:** Hier wohnt der Kornmeister, die Speicher stehen hinten am Mühlkanal.
@@ -867,7 +867,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 *Baujahre um 1200 · Romanik in spätromanischen Formen des Rheinlands; warmgelber Sandstein, Bänder aus rotem Sandstein, Säulchen und Füllungen aus dunklem Basalt · Neustadt, süd-südwestlich des Hauptplatzes an einem der kleinen Plätze im Gassenviertel, Giebel nach Südwesten zum Platz · Adresse (offen)*
 
-**Adresse:** Köhlergasse 10 *(Entwurf)*
+**Adresse:** Köhlergasse 10
 
 **Geschichte**
 - **um 1200 · Das Steinhaus:** Der Burgmann Geoffroi baut sich ein Haus aus Stein, eines der ersten der Stadt.
@@ -944,7 +944,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 *Baujahre 1612 · Fachwerk über steinernem Erdgeschoss, wie die Fachwerkgassen · Neustadt, an einem der kleinen Plätze · Adresse (offen)*
 
-**Adresse:** Müllergasse 2 *(Entwurf)*
+**Adresse:** Müllergasse 2
 
 **Geschichte**
 - **1612 · Das Haus der Stadtpfeifer:** Stadtpfeifer Iolyn, Meister der Musiker, die zu Festen, Ratssitzungen und vom Turm spielen, baut für sich und seine Gesellen ein Haus mit Probensaal. Er lässt die Notenbänder in die Brüstungen schnitzen und die Lyra als Wetterfahne auf den First setzen.
@@ -965,7 +965,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 *Baujahre um 1460, Fachwerkgeschoss um 1590 · Steinhaus mit Fachwerkobergeschoss, wie die Fachwerkgassen · Neustadt, an einem der kleinen Plätze · Adresse (offen)*
 
-**Adresse:** Litumaraplatz 6 *(Entwurf)*
+**Adresse:** Litumaraplatz 6
 
 **Geschichte**
 - **um 1460 · Das erste Zunfthaus der Säumer:** Kurz nach der Gründung der Zünfte kaufen die Säumer ein Steinhaus und richten im Erdgeschoss ihre Stube ein. Säumermeister Fergus führt die Zunft 1463 an der Seite der Isobel in den Zunftaufstand.
@@ -987,7 +987,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 *Baujahre um 1060, Ausschmückung bis um 1150 · romanischer Hausturm, der erste Sitz der normannischen Fürsten im Tal, frei stehend auf einem kleinen Platz · Neustadt, auf dem größten freien kleinen Platz (ca. 860 m²) an der Salzstraße nahe dem Westtor · Adresse (offen)*
 
-**Adresse:** Pfeilmachergasse 9 *(Entwurf)*
+**Adresse:** Pfeilmachergasse 9
 
 **Bedeutung.** Der älteste Bau der Stadt. Er heißt nach seinem Erbauer Tancrède le Roux, dem Roten, normannisch *la Tour Rousse*, gälisch *An Tùr Ruadh*; dass er aus hellem Sandstein ist, erklärt im Tal jeder gern. Hier saß der erste normannische Fürst, Tancrède le Roux, um seinen Turm wuchs die erste normannische Siedlung im Tal. Der Turm war kein Wehrbau, sondern ein Haus von Rang: Saal, Hauskapelle und Wohnräume übereinander, das Portal ebenerdig zum Platz. Er wurde in einem Zug in voller Höhe gebaut und später, solange die Fürsten noch hier wohnten, reicher ausgeschmückt; daran erkennt man die zweite Zeit, nicht an einer Aufstockung. Nach dem Umzug des Fürsten auf den Burghügel um 1150 wurde er weiter genutzt, aber nicht mehr verändert. Seine reichsten Formen gehen deshalb nicht über die des Bergfried-Sockels der Burg (ST-34) hinaus. Um den Turm wurde nie gebaut; die Häuser halten **ca. 7–12 m** Abstand.
 
@@ -1003,7 +1003,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 - **um 1925 · Museum:** Der Turm wird Museum der frühen Stadtgeschichte, die Hauskapelle neu geweiht.
 - **Heute:** Museum, Hauskapelle und Festort der Stadt (siehe Nutzung heute).
 
-**Nutzung heute** *(Entwurf)*. Der Turm hat drei Rollen zugleich: Er ist das **Museum der frühen Stadtgeschichte**, gezeigt nur mit Führung in kleinen Gruppen, weil es nur die eine Wendeltreppe gibt; am Schluss geht die Führung auf die Galerie. Die **Hauskapelle** ist weiter geweiht und wird für kleine Andachten und Taufen genutzt. Und er ist ein **Festort der Stadt**: Im Saal empfängt der Bürgermeister besondere Gäste, am Gründungstag und im Advent ist der Turm offen und die Arkaden sind erleuchtet *(Tage offen)*.
+**Nutzung heute**. Der Turm hat drei Rollen zugleich: Er ist das **Museum der frühen Stadtgeschichte**, gezeigt nur mit Führung in kleinen Gruppen, weil es nur die eine Wendeltreppe gibt; am Schluss geht die Führung auf die Galerie. Die **Hauskapelle** ist weiter geweiht und wird für kleine Andachten und Taufen genutzt. Und er ist ein **Festort der Stadt**: Im Saal empfängt der Bürgermeister besondere Gäste, am Gründungstag und im Advent ist der Turm offen und die Arkaden sind erleuchtet *(Tage offen)*.
 
 **Mauerreste.** Der Platz zeichnet den Umriss einer niedrigen Hofmauer nach, die einst den Turm umgab. Ihre Reste stecken in den Rückwänden und Erdgeschossen der Häuser am Platzrand: Partien aus Sandsteinquadern und Bruchstein, die sich vom Putz der Häuser abheben, an einer Stelle ein vermauerter Rundbogen der alten Hofpforte.
 
@@ -1257,7 +1257,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 *Baujahre 1898–1901 · eigener Mischstil, in dem Neorenaissance und Neobarock mit Beaux-Arts in Formen, Farben und Elementen ganz verschmelzen; heller Kalkstein über Granit, Bänder und Brüstungen aus rosa Marmor, Kuppel aus Kupfer, Gleishalle aus Eisen und Glas · Gartenfeld, Kopfbahnhof am Südrand der Bebauung, Schauseite nach Norden zum Bahnhofsplatz · Adresse (offen)*
 
-**Adresse:** Bahnhofsplatz 2 *(Entwurf)*
+**Adresse:** Bahnhofsplatz 2
 
 **Geschichte**
 - **1874 · Der erste Bahnhof:** Benoît Crespin baut am Ende der Strecke ein einfaches Empfangsgebäude aus Holz.
@@ -1362,7 +1362,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 
 *Baujahre 1899–1902 · neoflämische Renaissance des Bahnhofsviertels in ihrer reichsten Form, roter Backstein mit Bändern aus hellem Haustein, Zier aus warmgelbem Sandstein, Schiefer und vergoldetes Kupfer · Gartenfeld, Nordseite des Bahnhofsplatzes an der Westecke der De-la-Haye-Straße, schräg gegenüber dem Portal des Bahnhofs (ST-23) · Adresse (offen)*
 
-**Adresse:** Bahnhofsplatz 4 *(Entwurf)*
+**Adresse:** Bahnhofsplatz 4
 
 *Lageplan: Stadtplan, Ausschnitt Bahnhofsplatz · 3D-Modell: Artefakt „Grand Hôtel de la Gare“*
 
@@ -1465,7 +1465,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 
 *Baujahre 1452–1470 · gotische Saalkirche aus rosa Sandstein mit Westturm, passend zum elsässischen Fachwerk ringsum · Gartenfeld, im Wohngebiet am Rand · Adresse (offen)*
 
-**Adresse:** Proinsiasplatz 1 *(Entwurf)*
+**Adresse:** Proinsiasplatz 1
 
 **Geschichte**
 - **1452–1470 · Die Kirche der Gärtner:** Die Gärtner vor der Stadt bauen sich eine eigene Kirche; Pfarrer Proinsias sammelt das Geld dafür, Korb für Korb auf dem Markt.
@@ -1501,7 +1501,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 
 *Baujahr 1901 · eigener Mischstil des Bahnhofs, Neorenaissance und Neobarock mit Beaux-Arts, in Eisen und Glas freier; heller Kalkstein über Granit, Bänder aus rosa Marmor, Dach aus grünem Eisen und Glas · Gartenfeld, südöstlich der Gleishalle des Bahnhofs (ST-23) am Ende des Gleisvorfelds an Gleis 4 · Adresse (offen)*
 
-**Adresse:** Straße am Bahnhof 50 *(Entwurf)*
+**Adresse:** Straße am Bahnhof 50
 
 **Geschichte**
 - **1901 · Der Schuppen:** Mit dem neuen Bahnhof baut der Bahnbaumeister Octave Lemaire den Lokschuppen für die Dampfloks, die die Kurgäste ins Tal ziehen. Er hält sich an die Formen, die Hippolyte de la Haye am Bahnhof gesetzt hat, und lässt sich bei Eisen und Glas mehr Freiheit.
@@ -1572,7 +1572,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 
 *Baujahre 1908–1912 (Gymnasium und Realschule), 1928 (Grundschule), 1974 (Dreifeldhalle) · südschwedischer Schulpalast aus Backstein, passend zu den bunten Häusern der Fischerwiek · Fischerwiek, Südseite der Sveinssonstraße hinter dem Westtor · Adresse (offen)*
 
-**Adresse:** Sveinssonstraße 7 *(Entwurf)*
+**Adresse:** Sveinssonstraße 7
 
 **Geschichte**
 - **1908–1912 · Der Schulpalast:** Die Klosterschule reicht für die wachsende Stadt nicht mehr. Direktorin Agatha MacCorquodale setzt im Rat ein Gymnasium und eine Realschule für Jungen und Mädchen durch und wird ihre erste Leiterin.
@@ -1598,7 +1598,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 
 *Baujahre um 1170 · weiß gekalkte Landkirche mit Treppengiebeln, passend zu den südschwedischen Häusern der Fischerwiek · Fischerwiek, im Wohngebiet · Adresse (offen)*
 
-**Adresse:** Steinarplatz 1 *(Entwurf)*
+**Adresse:** Steinarplatz 1
 
 **Geschichte**
 - **um 1170 · Die Kirche der Fischer:** An der Firwater westlich der späteren Mauer leben Fischer aus den Familien der Nordmänner, die um 900 mit Ulf Breitschulter gekommen sind. Der Fischer Steinar baut ihnen eine kleine Kirche, weiß gekalkt und mit Treppengiebeln, wie die Kirchen im Norden.
@@ -1656,7 +1656,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 
 *Bauwerksbuch: `Bände/Bauwerksbuch_Kloster.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt Nordwest (`KLOSTER_TEILE`), 1 Einheit = 1 m; Detailpläne als Tabellen im Bauwerksbuch*
 
-**Adresse:** Islastraße 1 *(Entwurf)*
+**Adresse:** Islastraße 1
 
 *Abtei St. Johannes im Tal, Patron Johannes der Täufer · Baujahre 1096–1130, Refektorium um 1230, Neubau 1480–1530, Isla-Hochschule 1923, Besucherzentrum 1986 · Benediktinerabtei in englischer Spätgotik und Tudor aus honigfarbenem Kalkstein; romanisch Torbau, Kapitelsaal und die Kerne von Ostflügel und Abtshaus, frühgotisch das Refektorium · Klosterbrunn, am Mühlkanal westlich des Aubry-Rings · Adresse (offen)*
 
@@ -1996,7 +1996,7 @@ Adresse *(offen, mit den Straßennamen)*.
 
 *Baujahre 1902–1908 (ältere Pavillons), 1912–1930 (jüngere Pavillons) · Jugendstil, in den älteren Pavillons mit Formen der Neorenaissance und der Neogotik, in den jüngeren sachlicher; heller Kalkstein, Putz in warmem Weiß, Majolika, Eisen und Glas, Dächer aus Schiefer und Kupfer · Klosterbrunn, im Park am Mühlkanal · Adresse (offen)*
 
-**Adresse:** Ó-Ceallaigh-Straße 7 *(Entwurf)*
+**Adresse:** Ó-Ceallaigh-Straße 7
 
 **Geschichte**
 - **1902–1908 · Die Pavillons:** Die Ärztin Bronwen Ó Ceallaigh setzt das Krankenhaus durch; die älteren Pavillons entstehen in Formen der Neorenaissance und Neugotik, eine Station trägt den Namen der Nuala.
@@ -2072,14 +2072,14 @@ Adresse *(offen, mit den Straßennamen)*.
 | Eingangshalle zum Park | Bettenhaus, Mittelbau | **ca. 18 × 14 m** | über zwei Geschosse, Treppe mit schmiedeeisernem Geländer aus Christrosen und Tannenzweigen, Wandbilder mit Almwiesen, Majolikabrunnen, Kapelle im 1. OG |
 | Küche, Apotheke, Technik | Wirtschaftsgebäude | | Küche, Apotheke, Lager, Notstrom, Anschluss an die Fernwärme |
 
-**Der Park.** Um die Pavillons, vor allem südlich des Bettenhauses auf **ca. 115 m** Tiefe bis zum Kanal, liegt ein Park mit alten Linden, Kastanien und Ahorn, Rosenbeeten in **vier** Rondellen von **8 m**, Bänken und geschwungenen Wegen. Vor dem Bettenhaus ein Brunnen mit Majolikaschale von **ca. 6 m**, zum Kanal hin eine Liegewiese und ein Tor zum Uferweg. **Hubschrauberlandestelle** *(Entwurf)*: auf der Liegewiese in der Südostecke des Parks, **30 × 30 m**, aus Rasengittersteinen, damit die Wiese grün bleibt; in der Mitte ein Aufsetzkreis von **20 m** mit weißem „H“ aus Natursteinplatten; an den Ecken versenkte Unterflurfeuer, am Rand ein Windsack an einem Mast aus Schmiedeeisen mit Ranken wie an den Laternen. Angeflogen wird über den Kanal; zur Rettungswache auf der anderen Seite des Wegs sind es wenige Schritte, zur Notaufnahme **ca. 140 m**. Vor dem Haupteingang steht im Advent ein beleuchteter Weihnachtsbaum. Laternen aus Schmiedeeisen mit Schirmen in Form von Glockenblumen, Licht warmweiß.
+**Der Park.** Um die Pavillons, vor allem südlich des Bettenhauses auf **ca. 115 m** Tiefe bis zum Kanal, liegt ein Park mit alten Linden, Kastanien und Ahorn, Rosenbeeten in **vier** Rondellen von **8 m**, Bänken und geschwungenen Wegen. Vor dem Bettenhaus ein Brunnen mit Majolikaschale von **ca. 6 m**, zum Kanal hin eine Liegewiese und ein Tor zum Uferweg. **Hubschrauberlandestelle**: auf der Liegewiese in der Südostecke des Parks, **30 × 30 m**, aus Rasengittersteinen, damit die Wiese grün bleibt; in der Mitte ein Aufsetzkreis von **20 m** mit weißem „H“ aus Natursteinplatten; an den Ecken versenkte Unterflurfeuer, am Rand ein Windsack an einem Mast aus Schmiedeeisen mit Ranken wie an den Laternen. Angeflogen wird über den Kanal; zur Rettungswache auf der anderen Seite des Wegs sind es wenige Schritte, zur Notaufnahme **ca. 140 m**. Vor dem Haupteingang steht im Advent ein beleuchteter Weihnachtsbaum. Laternen aus Schmiedeeisen mit Schirmen in Form von Glockenblumen, Licht warmweiß.
 
 
 ### ST-32 · Friedhofskapelle · **C**
 
 *Baujahre 1872 · neugotische Doppelkapelle aus honigfarbenem Kalkstein, passend zu den Steincottages von Klosterbrunn · Klosterbrunn, im Hauptfriedhof · Adresse (offen)*
 
-**Adresse:** Haworthstraße 2 *(Entwurf)*
+**Adresse:** Haworthstraße 2
 
 **Geschichte**
 - **1872 · Der Hauptfriedhof:** Die Kirchhöfe in der Stadt sind voll. Die Stadt legt in Klosterbrunn den Hauptfriedhof an; der Steinmetz Cuthbert Haworth baut die Doppelkapelle mit der Durchfahrt für den Leichenwagen.
@@ -2098,7 +2098,7 @@ Adresse *(offen, mit den Straßennamen)*.
 
 *1864, erste Wache der Stadt · englisches Steincottage aus Kalkbruchstein, wie die Häuser des Viertels · Klosterbrunn, an der Südseite des Aubry-Rings · Adresse (offen)*
 
-**Adresse:** Aubry-Ring 140 *(Entwurf)*
+**Adresse:** Aubry-Ring 140
 
 **Geschichte**
 - **1864 · Das Spritzenhaus:** Zwei Jahre nach dem Speicherbrand baut die neue Feuerwehr unter Gavin MacKinlay nahe dem Brandort ihre erste Wache, ein Steincottage wie die Häuser ringsum, mit zwei Toren und einer Glocke im Dachreiter.
@@ -2166,7 +2166,7 @@ Adresse *(offen, mit den Straßennamen)*.
 
 *Baujahre 1914 · später Jugendstil wie die jüngeren Pavillons des Krankenhauses, mit dem reichen Schmuck der älteren; heller Kalkstein, Putz in warmem Weiß, Majolika, Eisen und Glas, Mansarddach aus Schiefer, Turmhaube aus Kupfer · Klosterbrunn, östlich des Krankenhauses am Mühlkanal · Adresse (offen)*
 
-**Adresse:** Ó-Ceallaigh-Straße 1 *(Entwurf)*
+**Adresse:** Ó-Ceallaigh-Straße 1
 
 **Geschichte**
 - **1914 · Die Krankenwagenhalle:** Lorna Ogilvy baut für das Krankenhaus eine Durchfahrtshalle für die Krankenwagen, damals noch mit Pferden, darüber Wohnungen für die Fahrer.
@@ -2275,7 +2275,7 @@ Innen Notenpulte aus Gusseisen und eine Holzdecke in Blau mit goldenen Sternen.
 
 *Baujahre 1834 (Badehaus), 1892–1895 (Trinkhalle mit Wandelhalle), 1895 (Brunnenhaus an der Quelle), 1898–1902 (Kurhaus) · Klassizismus (Badehaus) und Belle Époque (Trinkhalle, Kurhaus); heller Kalkstein über Granit, Gusseisen und Glas, Kuppeln aus Kupfer, Gold, Majolika und Mosaik · Klosterbrunn, im Kurpark (ST-58); das Brunnenhaus oben am Hang an der Quelle · Adresse (offen)*
 
-**Adresse:** Fionnánring 70 *(Entwurf)*
+**Adresse:** Fionnánring 70
 
 *Lageplan: `Lageplan_Kurpark.svg`, Erzeugungsskript im Anhang „Grafikquellen“ · 3D-Modell: Artefakt „Kuranlage im Kurpark“*
 
@@ -2452,7 +2452,7 @@ Ein Rundtempel von Ø **8 m** auf **drei** Stufen, mit **acht** ionischen Säule
 
 *Baujahre 1903–1906 · Grandhotel der Belle Époque, heller Kalkstein über Granit, Mansarddach aus Schiefer, Kuppelhauben aus Kupfer, Gold und Majolika · Klosterbrunn, an der Kurstraße gegenüber dem Nordtor des Kurparks · Adresse (offen)*
 
-**Adresse:** Fionnánring 66 *(Entwurf)*
+**Adresse:** Fionnánring 66
 
 *Lageplan: `Lageplan_Kurpark.svg`, Erzeugungsskript im Anhang „Grafikquellen“ · 3D-Modell: Artefakt „Kurhotel am Kurpark“*
 
@@ -2545,7 +2545,7 @@ Ein Rundtempel von Ø **8 m** auf **drei** Stufen, mit **acht** ionischen Säule
 
 *Baujahre 1903–1906 · Belle Époque in ihrer prunkvollsten Form, an allen Seiten gleich reich, heller Kalkstein mit Zier aus warmgelbem Sandstein, Mansarddach aus Schiefer, Kuppel aus Kupfer · Klosterbrunn, an der Westseite der Ategnatastraße gleich hinter dem Altstadtring, gegenüber der Polizeiinspektion (ST-37) · Adresse (offen)*
 
-**Adresse:** Ategnatastraße 5 *(Entwurf)*
+**Adresse:** Ategnatastraße 5
 
 **Geschichte**
 - **1874–1900 · Zu eng:** Mit der Eisenbahn wächst die Stadt über ihre Mauer hinaus. Rathaus und Stadtkanzlei im Bürgerbüro reichen für die Schreiber, Kassen und Ämter bald nicht mehr; Akten lagern auf dem Dachboden des Rathauses.
@@ -2716,7 +2716,7 @@ Ein Rundtempel von Ø **8 m** auf **drei** Stufen, mit **acht** ionischen Säule
 
 *Bauwerksbuch: `Bauwerksbuch_Burg.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt ST-34, 1 Einheit = 1 m; Lageplan `Plaene/Burg/Burg_Lageplan.svg`; Detailpläne (offen)*
 
-**Adresse:** Burgweg 2 *(Entwurf)*
+**Adresse:** Burgweg 2
 
 *Baujahre um 1150 (Sockel des Bergfrieds), um 1290–1320 (Wohntürme), 1420–1470 (Zwinger und Ausbau) · mittelalterliche Höhenburg mit Wohntürmen um einen engen Hof, Bergfried und Zwinger, Romanik im Sockel des Bergfrieds, sonst Gotik und Spätgotik; grauer Kalkstein, Zier aus warmgelbem Sandstein, Eichenfachwerk, Schiefer in altdeutscher Deckung · Unterstadt, auf der Kuppe des Burghügels (ca. 1.086 m), die Vorburg nach Südwesten zur Stadt · Adresse (offen)*
 
@@ -2894,7 +2894,7 @@ Zusammen stehen in Zwinger, Hof und Vorburg **ca. 60** Bäume.
 
 *Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus Metallpaneelen in Silber und Schwarz (vorläufig), Längsseiten mit LED-Fassade, Glasfronten zum Schieben an den Rundungen, die ganze Schüssel im Boden, freistehendes Dach aus klaren ETFE-Folienkissen auf einem Seilnetz über eigenen Stützen · Unterstadt, in der Mitte des Arenaparks, Längsachse von West nach Ost · Adresse (offen)*
 
-**Adresse:** MacIlwraithstraße 1 *(Entwurf)*
+**Adresse:** MacIlwraithstraße 1
 
 **Geschichte**
 - **1970er · Die alte Halle:** An dieser Stelle steht die Mehrzweckhalle mit Eisfläche.
@@ -3053,7 +3053,7 @@ Zusammen stehen in Zwinger, Hof und Vorburg **ca. 60** Bäume.
 
 *Baujahre 1909–1911 · Volksbad mit Fassade aus grauem Kalkstein wie in der Unterstadt und Hallen im Jugendstil · Unterstadt, am Ostrand des Arenaparks, gleich neben dem Freibad · Adresse (offen)*
 
-**Adresse:** MacIlwraithstraße 3 *(Entwurf)*
+**Adresse:** MacIlwraithstraße 3
 
 **Geschichte**
 - **1909–1911 · Das Volksbad:** Stadträtin Ronna MacIlwraith setzt durch, dass auch die Leute ohne Badezimmer warm baden und schwimmen lernen können; das Bad bekommt Wannen, Brausen und eine Schwimmhalle unter der Kuppel.
@@ -3094,7 +3094,7 @@ Die kleine Halle hat ein Becken von **12,5 × 8 m** mit wärmerem Wasser, ein fl
 
 *Baujahr 1891 · Amtsbau aus grauem Kalkstein, passend zu den Steinhäusern der Unterstadt · Unterstadt, an der Ategnatastraße gleich hinter dem Altstadtring · Adresse (offen)*
 
-**Adresse:** Ategnatastraße 2 *(Entwurf)*
+**Adresse:** Ategnatastraße 2
 
 **Geschichte**
 - **1848–1891 · Die Stadtwache:** Nach der Abdankung des Fürsten stellt die Stadt eine eigene Wache auf, zuerst im Rathaus.
@@ -3114,7 +3114,7 @@ Die kleine Halle hat ein Becken von **12,5 × 8 m** mit wärmerem Wasser, ein fl
 
 *Baujahre 1378–1412 · englische Pfarrkirche aus grauem Kalkstein mit Zinnenturm, passend zu den Steinhäusern der Unterstadt · Unterstadt, im Wohngebiet · Adresse (offen)*
 
-**Adresse:** Dónalsplatz 1 *(Entwurf)*
+**Adresse:** Dónalsplatz 1
 
 **Geschichte**
 - **1378–1412 · Die Kirche der Unterstadt:** Das Hochwasser von 1372 hat die alte Kapelle an der Firwater mitgerissen. Pfarrer Dónal baut eine neue Kirche weiter oben am Hang, mit Zinnenturm, damit man sie vom ganzen Tal aus sieht.
@@ -3219,7 +3219,7 @@ Die kleine Halle hat ein Becken von **12,5 × 8 m** mit wärmerem Wasser, ein fl
 
 *Baujahre 1920er, Ausbau 2000er · Bau in Form eines Rechtecks mit gerundeten Ecken mit neoklassizistischer Fassade aus hohen Rundbogenarkaden in hellem Kalkstein über Stahlbeton; eine steile Schüssel bis zu einem schmalen Umgang am oberen Rand, dahinter im Süden der Pressebau, im Norden die Logen unter der Fassadenkante, denen der Umgang als Terrasse dient; rundes Atrium in rotem Sandstein, neogotisch, mit einer Pforte aus zwei Pfeilern als Haupteingang; vier freistehende Tragmasten; über den Rängen ein schwebendes, durchsichtiges und beleuchtbares Hängedach aus ETFE an den Spitzen der Masten · Kirchacker, am Ostrand der bebauten Stadt, Längsachse von West nach Ost, Haupteingang nach Westen zur Festwiese · Adresse (offen)*
 
-**Adresse:** Maletstraße 2 *(Entwurf)*
+**Adresse:** Maletstraße 2
 
 **Bauzeiten.**
 - **1920er · das Hufeisen:** Der Verein baut mit seinen Mitgliedern die Ränge als Hufeisen, zur Ostseite offen, mit den Arkaden aus Kalkstein, dem Atrium und der Pforte.
@@ -3304,8 +3304,8 @@ Die kleine Halle hat ein Becken von **12,5 × 8 m** mit wärmerem Wasser, ein fl
 |---|---|
 | Liga, Schüssel der Ostkurve als Stehtribüne | **ca. 37.700** |
 | nur Sitzplätze, auch in der Ostkurve | **ca. 32.100** |
-| davon Ostkurve als Stehtribüne *(Entwurf)* | **ca. 11.200** Stehplätze |
-| davon Ostkurve mit Sitzplätzen *(Entwurf)* | **ca. 5.600** Sitzplätze |
+| davon Ostkurve als Stehtribüne | **ca. 11.200** Stehplätze |
+| davon Ostkurve mit Sitzplätzen | **ca. 5.600** Sitzplätze |
 
 **Vereinsfarben.** Das Stadion trägt die Farben des Fußballvereins: Rot, Grau, Schwarz, Dunkelrot und Leuchtrot. Kalkstein und roter Sandstein bleiben, wie sie sind; die Farben liegen auf Sitzen, Stahl und Licht.
 - **Sitze:** Alle Sitze sind rot (Farbe 1). Mit schwarzen Sitzen (Farbe 3) steht auf der Längsseite mit dem Pressebau das Motto des Vereins, auf der anderen Längsseite sein Name und in der Westkurve, gegenüber der Stehtribüne, sein Wappen (Motto „Dìleas gu Bràth“ auf der Südseite, „Firbrook Athletic“ auf der Nordseite, das Wappen mit Laterne und Gleis in der Westkurve). Schriftzüge und Wappen reichen über die volle Höhe der Ränge: Die Buchstaben auf den Längsseiten laufen von der ersten bis zur obersten Reihe, auf der Südseite über alle **38** Reihen, auf der Nordseite über die **36** Reihen unter den gepolsterten Reihen der Logen; sie sind am Hang **ca. 30 m** hoch, der Schriftzug ist bis **ca. 110 m** lang. Das Wappen in der Westkurve steht unter der Videowand und reicht von der ersten Reihe bis an ihre Unterkante, über **25** Reihen und **ca. 22 m** am Hang; ob das Wappen über die volle Höhe reicht und die Videowand dafür versetzt wird, ist *(offen)*. Die Größe der Buchstaben richtet sich nach dem Wortlaut von Motto und Name *(offen)*.
@@ -3336,7 +3336,7 @@ Die kleine Halle hat ein Becken von **12,5 × 8 m** mit wärmerem Wasser, ein fl
 
 *Dienstgebäudebuch: `Bände/Dienstgebaeudebuch_Feuerwache.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt Ost, 1 Einheit = 1 m; Detailpläne (offen)*
 
-**Adresse:** Aubry-Ring 337 *(Entwurf)*
+**Adresse:** Aubry-Ring 337
 
 *Nordflügel und Schlauchturm um 1885, Haupthaus mit Uhrenturm um 1904, Südflügel um 1928, Abrollbehälterhalle um 1965 (ab den 1980er-Jahren für Abrollbehälter umgenutzt) · Historismus: Beaux-Arts mit Backstein-Neugotik, Nordflügel und Schlauchturm in Backstein und Fachwerk nach Art des Viertels, Südflügel als jüngster Bau ganz Beaux-Arts · Kirchacker, mitten im Stadtteil an der Ostseite des Aubry-Rings, Ausfahrt direkt auf den Aubry-Ring · Adresse (offen)*
 
@@ -3446,7 +3446,7 @@ Alles Weitere *(offen)*: Rufnamen, Abrollbehälter, Wappen, Inschriften, Wetterf
 
 *Baujahre um 1160, Sakristei 1890 · romanische Saalkirche in der Art der rheinischen Dorfromanik, weiß verputzt mit farbig gefassten Lisenen und Rautenhelm, passend zum rot-weißen Fachwerk von Kirchacker; die Sakristei ein späterer Anbau · Kirchacker, im Wohngebiet innerhalb des Aubry-Rings · Adresse (offen)*
 
-**Adresse:** Eannaplatz 1 *(Entwurf)*
+**Adresse:** Eannaplatz 1
 
 **Geschichte**
 - **um 1160 · Die Feldkirche:** Die Bauern der Unterstadt bauen draußen bei ihren Feldern eine kleine Kirche.
@@ -3496,7 +3496,7 @@ Alles Weitere *(offen)*: Rufnamen, Abrollbehälter, Wappen, Inschriften, Wetterf
 
 *Baujahr 1353 · hochgotisches Siegesdenkmal, ein offener achteckiger Turm mit Reiterstandbild, heller Kalkstein mit Bändern aus rotem Sandstein, farbig gefasst und vergoldet · Kirchacker, in der Mitte der Festwiese vor dem Stadion · Adresse (offen)*
 
-**Adresse:** Maletstraße 1 *(Entwurf)*
+**Adresse:** Maletstraße 1
 
 **Geschichte**
 - **1353 · Die Weihe:** Fürst Merfyn lässt das Monument zum hundertsten Jahrestag der Schlacht bauen, Baumeister ist Cadoc. Die Normannen des Vorlands kommen nicht, die Unterstadt kommt vollzählig.
@@ -3572,7 +3572,7 @@ Alles Weitere *(offen)*: Rufnamen, Abrollbehälter, Wappen, Inschriften, Wetterf
 
 *Bauwerksbuch: `Bauwerksbuch_Rennstrecke.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt ST-44, 1 Einheit = 1 m; Detailpläne (offen)*
 
-**Adresse:** Isabeaustraße 58 *(Entwurf)*
+**Adresse:** Isabeaustraße 58
 
 *Erbaut und eröffnet in den 1930er-Jahren, Jahr (offen); Startbrücke mit LED-Anzeige, SAFER-Barrieren, Lichtpaneele, Camping und Hubschrauberlandeplatz später ergänzt (offen) · Art déco der 1920er und 1930er Jahre, in den Bauten der 1930er mit Formen der Stromlinie; Putz in Cremeweiß und Elfenbein über Travertin und schwarzem Granit, Akzente in Dunkelgrün, Rennrot, Schwarz, Messing, Gold und Chrom · außerhalb der Ortslage, im Südosten am Ende der Isabeaustraße, zwischen der Passstraße Süd und den Wiesen des Vorlands · Adresse (offen)*
 
@@ -3830,7 +3830,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 
 *Baujahre 1899, Umbau zum Heizkraftwerk 1968 · Kraftwerk um 1900 in märkischer Backsteingotik, roter Backstein mit weißen Putzfeldern, später zum Heizkraftwerk umgebaut · außerhalb der Ortslage, an der Isabeaustraße zwischen den Betriebshöfen und dem Stadtrand · Adresse (offen)*
 
-**Adresse:** Isabeaustraße 31 *(Entwurf)*
+**Adresse:** Isabeaustraße 31
 
 **Geschichte**
 - **1899 · Das Kraftwerk:** Der Ingenieur Euan MacNicol baut das Kraftwerk in rotem Backstein mit hohem Schornstein; am ersten Adventssonntag 1900 legt er auf dem Markt den Hebel um.
@@ -3860,7 +3860,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 
 *Baujahre 1938, erneuert 1994–1996 · Pendelbahn mit Stationen im Rustikalstil der Nationalparkbauten, Feldstein und Rundholz · außerhalb der Ortslage, vom Nordostrand des Stadtgebiets auf den Gipfel im Nordosten · Adresse (offen)*
 
-**Adresse:** Ategnatastraße 37 *(Entwurf)*
+**Adresse:** Ategnatastraße 37
 
 **Geschichte**
 - **1938 · Die Bahn:** Der Ingenieur Friedrich Lindemann baut sie mit möglichst wenigen Stützen und fährt die erste Gondel selbst.
@@ -4124,7 +4124,7 @@ Stufe G: 5 · Stufe A: 14 · Stufe B: 12 · Stufe C: 12 · Stufe E: 19 · zusamm
 
 *Baujahr 1852 · Blockkirche mit Anklängen an die Neugotik, Rundholz auf Feldstein · Glenhaven, Nordseite der Hauptstraße östlich des Dorfplatzes · Adresse (offen)*
 
-**Adresse:** Blandovikastraße 9 *(Entwurf)*
+**Adresse:** Blandovikastraße 9
 
 **Geschichte**
 - **1852 · Die Blockkirche:** Die alte Steinkirche, die 1491 stehen blieb, ist zu klein und baufällig. Pfarrer Séamus lässt eine neue aus Rundholz auf Feldstein bauen, mit spitzen Fenstern; die Glocke der alten Kirche hängt im neuen Turm.
@@ -4143,7 +4143,7 @@ Stufe G: 5 · Stufe A: 14 · Stufe B: 12 · Stufe C: 12 · Stufe E: 19 · zusamm
 
 *Baujahr um 1935 · Rustikalstil, Feldstein und Rundholz · Glenhaven, Nordseite der Hauptstraße am Dorfplatz · Adresse (offen)*
 
-**Adresse:** Blandovikastraße 13 *(Entwurf)*
+**Adresse:** Blandovikastraße 13
 
 **Geschichte**
 - **1932–1938 · Mit der Rennstrecke:** Die Rennen bringen Gäste ins Dorf. Bürgermeisterin Malvina Ó Dubhghaill lässt Rathaus, Café und drei Lodges im Rustikalstil bauen.
@@ -4161,7 +4161,7 @@ Stufe G: 5 · Stufe A: 14 · Stufe B: 12 · Stufe C: 12 · Stufe E: 19 · zusamm
 
 *Baujahr 1902 · Beaux-Arts der amerikanischen Feuerwachen um 1900, heller Kalkstein und roter Backstein · Glenhaven, an der Hauptstraße · Adresse (offen)*
 
-**Adresse:** Esunertosplatz 4 *(Entwurf)*
+**Adresse:** Esunertosplatz 4
 
 **Geschichte**
 - **1902 · Das Feuerwehrhaus:** Nach dem Brand von 1491 hat der Kessel Feuer nie vergessen. Kommandant Muiris Ó Súilleabháin setzt für die Dorfwehr ein Haus aus Kalkstein und Backstein durch.
@@ -4180,7 +4180,7 @@ Stufe G: 5 · Stufe A: 14 · Stufe B: 12 · Stufe C: 12 · Stufe E: 19 · zusamm
 
 *Baujahr um 1934 · Rustikalstil, Rundholz auf Feldstein · Glenhaven, Nordseite der Hauptstraße am Dorfplatz · Adresse (offen)*
 
-**Adresse:** Esunertosplatz 1 *(Entwurf)*
+**Adresse:** Esunertosplatz 1
 
 **Geschichte**
 - **1932–1938 · Mit der Rennstrecke:** Die Rennen bringen Gäste ins Dorf. Bürgermeisterin Malvina Ó Dubhghaill lässt Rathaus, Café und drei Lodges im Rustikalstil bauen.
@@ -4199,7 +4199,7 @@ Stufe G: 5 · Stufe A: 14 · Stufe B: 12 · Stufe C: 12 · Stufe E: 19 · zusamm
 
 *Baujahr 1879 · Gemischtwarenladen mit Scheinfassade, Holz auf Feldstein · Glenhaven, an der Hauptstraße · Adresse (offen)*
 
-**Adresse:** Esunertosplatz 3 *(Entwurf)*
+**Adresse:** Esunertosplatz 3
 
 **Geschichte**
 - **1879 · Der Laden:** Die Krämerin Minnie Ó Donnchadha eröffnet ihn mit hoher Scheinfassade, damit man ihn von der Straße aus sieht.
@@ -4218,7 +4218,7 @@ Stufe G: 5 · Stufe A: 14 · Stufe B: 12 · Stufe C: 12 · Stufe E: 19 · zusamm
 
 *Baujahre 1932–1938 · Lodges im Rustikalstil, Feldstein und Rundholz · Glenhaven, an der Hauptstraße zur Rennstrecke hin · Adressen (offen)*
 
-**Adresse:** Blandovikastraße 24, 26 und 28 *(Entwurf)*
+**Adresse:** Blandovikastraße 24, 26 und 28
 
 **Geschichte**
 - **1932–1938 · Mit der Rennstrecke:** Die Rennen bringen Gäste ins Dorf. Bürgermeisterin Malvina Ó Dubhghaill lässt Rathaus, Café und drei Lodges im Rustikalstil bauen.
@@ -4290,7 +4290,7 @@ Stufe C: 6 · Stufe E: 1 · zusammen 7 Einträge.
 
 *Baujahre 1758–1764 · alpenländischer Barock, weiß verputzt mit Zwiebelturm · Neelville, am Anger · Adresse (offen)*
 
-**Adresse:** Matugenaplatz 12 *(Entwurf)*
+**Adresse:** Matugenaplatz 12
 
 **Geschichte**
 - **1758–1764 · Die neue Kirche:** Die alte Kirche ist 1755 mitverbrannt. Pfarrer Domhnall baut sie im neuen Stil mit Zwiebelturm, so hell, wie man es aus der Kathedrale kennt.
@@ -4309,7 +4309,7 @@ Stufe C: 6 · Stufe E: 1 · zusammen 7 Einträge.
 
 *Baujahr 1782 · alpenländisches Bürgerhaus mit Lüftlmalerei · Neelville, am Anger · Adresse (offen)*
 
-**Adresse:** Matugenaplatz 5 *(Entwurf)*
+**Adresse:** Matugenaplatz 5
 
 **Geschichte**
 - **1782 · Das Gemeindehaus:** Das Dorf baut sich ein eigenes Haus für die Gemeinde; der Lüftlmaler Taliesin bemalt die ganze Front, und das Gasthaus bekommt dieselbe Malerei.
@@ -4328,7 +4328,7 @@ Stufe C: 6 · Stufe E: 1 · zusammen 7 Einträge.
 
 *Baujahr 1897 · alpenländisch, gemauertes Erdgeschoss und Blockbau-Obergeschoss, mit Lüftlmalerei · Neelville, am Anger · Adresse (offen)*
 
-**Adresse:** Matugenaplatz 18 *(Entwurf)*
+**Adresse:** Matugenaplatz 18
 
 **Geschichte**
 - **1897 · Das Feuerwehrhaus:** Nach dem Brand von 1755 gründet das Dorf eine eigene Wehr. Kommandant Laoghaire Ó Conchobhair baut ihr ein Haus am Anger in der Art der Höfe ringsum; die Lüftlmalerei folgt dem Rathaus.
@@ -4348,7 +4348,7 @@ Stufe C: 6 · Stufe E: 1 · zusammen 7 Einträge.
 
 *Baujahr 1761 · alpenländisches Gasthaus, gemauertes Erdgeschoss und Blockbau-Obergeschoss, mit Lüftlmalerei · Neelville, am Anger · Adresse (offen)*
 
-**Adresse:** Matugenaplatz 8 *(Entwurf)*
+**Adresse:** Matugenaplatz 8
 
 **Geschichte**
 - **1761 · Das Gasthaus:** Die Wirtin Sigríð eröffnet am Anger das erste Gasthaus nach dem Brand, mit Gastgarten unter Linden.
@@ -4449,7 +4449,7 @@ An der Main Street ist etwa die Hälfte Holzhäuser, meist die schmaleren; die b
 
 *Baujahr 1881 · Holzkirche der Bergbaustädte im Carpenter Gothic · Candlewick, an der Terrassenstraße über der Main Street · Adresse (offen)*
 
-**Adresse:** Cathal Street 5 *(Entwurf)*
+**Adresse:** Cathal Street 5
 
 **Geschichte**
 - **1881 · Die Holzkirche:** Pastor Horace Dunbar baut sie mit den Bergleuten über der Main Street; die Glocke ist aus dem ersten Silber gegossen.
@@ -4467,7 +4467,7 @@ An der Main Street ist etwa die Hälfte Holzhäuser, meist die schmaleren; die b
 
 *Baujahr 1880 · Hotel der Bergbaustädte, Holzbau mit Scheinfassade und umlaufenden Veranden · Candlewick, Seeseite der Main Street am Platz · Adresse (offen)*
 
-**Adresse:** Fenwick Square 3 *(Entwurf)*
+**Adresse:** Fenwick Square 3
 
 **Geschichte**
 - **1880 · Das Hotel:** Die Wirtin Hattie Fenwick eröffnet es für Händler, Bergleute und die ersten Gäste über den Pass, mit Veranden zur Main Street und zum Miner's Lake.
@@ -4485,7 +4485,7 @@ An der Main Street ist etwa die Hälfte Holzhäuser, meist die schmaleren; die b
 
 *Baujahr 1893 · Backsteinbau im Stil der Main Street, gelber Backstein mit Kalkstein · Candlewick, Nordseite der Main Street, **ca. 70 m** von der Einmündung in die Passstraße · Adresse (offen)*
 
-**Adresse:** Fenwick Square 1 *(Entwurf)*
+**Adresse:** Fenwick Square 1
 
 **Geschichte**
 - **1893 · Das Feuerwehrhaus:** In einer Siedlung aus Holz fürchtet man das Feuer; Kommandant Clyde McNab setzt ein Haus aus gelbem Backstein an der Main Street durch.

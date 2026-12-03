@@ -395,7 +395,7 @@ Der **Rettungsdienst** kommt aus Klosterbrunn, der **Katastrophenschutz** mit de
 
 - **Stadiongaststätte** im Atrium von Malet; **Stefano Lang**, 46, kocht unter der Woche Mittagstisch für die Praxen, das Pflegeheim und die Betriebshöfe, an Spieltagen ist sie voll.
 
-### Adressen *(Entwurf)*
+### Adressen
 
 | Bauwerk oder Betrieb | Adresse |
 |---|---|

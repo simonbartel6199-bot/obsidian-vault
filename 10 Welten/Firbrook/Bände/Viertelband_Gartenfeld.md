@@ -362,7 +362,7 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 - **Zimmerei Moreau**, Fachwerk und Dachstühle; **Scott Moreau**, 45, arbeitet an den Gärtnerhöfen und an den Häusern des Wohngebiets und ist auf ein Jahr ausgebucht.
 - Lagerhäuser, Speditionen und kleine Betriebe ohne Laden.
 
-### Adressen *(Entwurf)*
+### Adressen
 
 | Bauwerk oder Betrieb | Adresse |
 |---|---|

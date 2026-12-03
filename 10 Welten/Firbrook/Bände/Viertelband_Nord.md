@@ -407,7 +407,7 @@ Was mehr als ein bis zwei Fahrzeuge braucht, holt die Hauptwache dazu. Der **Ret
 
 - **Vereinsstand** draußen vor der Plattform West; **Finn Holmes**, 24, verkauft Trikots, Schals und Karten für Eishockey und Handball und weiß vor allen anderen, wann ein Spiel ausverkauft ist.
 
-### Adressen *(Entwurf)*
+### Adressen
 
 | Bauwerk oder Betrieb | Adresse |
 |---|---|

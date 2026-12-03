@@ -160,7 +160,7 @@ Kita in Glenhaven, weiterführende Schulen, Wiekmarkt, Ärzte außerhalb der Rol
 **Was das bedeutet.** Candlewick hat das Nötigste und den Passbus. Im Winter, wenn der Pass zu ist, fährt der Bus bis Candlewick und dreht dort, solange er es hinaufschafft; was der General Store nicht hat, bestellt man oder holt es unten.
 
 
-### Adressen *(Entwurf)*
+### Adressen
 
 Hausnummern wechselseitig, links ungerade, rechts gerade, vom Dorfplatz aus aufsteigend; am Platz fortlaufend.
 
