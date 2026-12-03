@@ -256,7 +256,7 @@ Der Sitz des Investors im Aufsichtsrat wird mit dem Familienunternehmen besetzt 
 | 14 | **Rory MacKinnon** | 20 | Flügel, 4. Reihe | aus dem Tal (Glenhaven) | jüngster Spieler, gelernter Center, wird für mehr gehandelt |
 | 26 | **Finlay MacAulay** | 22 | Center, 4. Reihe | aus dem Tal | ruhig, defensiv, Ersatz für jede Position im Sturm |
 
-## Kapitel 9 · Nachwuchs und Draft *(Entwurf)*
+## Kapitel 9 · Nachwuchs und Draft
 
 **Draft nach Vorbild der NHL** (Regeln im Ligenband, Kapitel 3):
 - jedes Jahr im Juni, **7 Runden**; gezogen werden Spieler, die bis zum 15. September **18** Jahre alt sind und noch keinen Profivertrag haben;
@@ -273,7 +273,20 @@ Die Ospreys ziehen fast immer weit hinten, weil sie in der Hauptrunde oben stehe
 | **Mannschaften** | U11, U13, U15, U17, U20; dazu Laufschule für Kinder ab 4 Jahren |
 | **Schule** | Partnerschaft mit den Agatha-MacCorquodale-Schulen: Training morgens vor dem Unterricht |
 | **Aus der Akademie im Profikader** | Callum MacPhee, Iain Gillies, Dylan Chiasson, Gavin Pothier, Ethan LeBlanc, Rory MacKinnon, Finlay MacAulay |
-| **Regel des Vereins** | Ein Spieler aus der Akademie darf vor seinem ersten Draft nicht an einen anderen Verein abgegeben werden *(Vorschlag)* |
+| **Regel des Vereins** | Ein Spieler aus der Akademie darf vor seinem ersten Draft nicht an einen anderen Verein abgegeben werden |
+
+## Kapitel 10 · Fans und Rivalen *(Entwurf)*
+
+| | |
+|---|---|
+| **Kurve** | Westkurve der Arena vor der Glasfront zum Vorplatz; an Eishockeytagen gehört sie den Ospreys, an Handballtagen dem Firbrook HK (Kapitel 4) |
+| **Fanclub** | **The Night Shift** – benannt nach der Mettenschicht von 1897; trifft sich vor den Spielen auf dem Vorplatz der Arena *(Vorschlag)* |
+| **Gruß** | „Glück auf!“ – der alte Gruß der Bergleute, auf den Rängen und in der Kabine *(Vorschlag)* |
+| **Einlauf** | Die Halle wird dunkel; auf dem Videowürfel leuchten nacheinander elf Grubenlampen auf, dann fährt die Mannschaft durch einen Nebel in Violett aufs Eis *(Vorschlag)* |
+| **Tor** | Statt einer Torhupe heult eine alte Grubensirene aus Candlewick *(Vorschlag)* |
+| **Stille** | Beim ersten Heimspiel nach dem dritten Advent, dem Tag des Unglücks, bleibt die Westkurve in der ersten Minute still, für die Toten der Mettenschicht *(Vorschlag)* |
+| **Rivale** | *(offen; mit dem Ligenband)* |
+| **Fanfreundschaft** | *(offen; mit dem Ligenband)* |
 
 ## Anhang · Grafikquellen
 

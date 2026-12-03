@@ -61,3 +61,4 @@ Mettenschicht im Stollen: Andacht an der Stelle des Wassereinbruchs von 1897, el
   - [[Vereinsbuch_Eishockey#Kapitel 4 · Arena und Trainingshalle]]
   - [[Vereinsbuch_Eishockey#Kapitel 5 · Vereinsstruktur]]
   - [[Vereinsbuch_Eishockey#Kapitel 6 · Präsidium und Vorstand]]
+  - [[Vereinsbuch_Eishockey#Kapitel 10 · Fans und Rivalen]]
