@@ -34,6 +34,7 @@ Lawinenwinter; Glenhaven ist zwei Wochen von der Stadt abgeschnitten
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Kapitel 11 · Erfolge und Rekorde]]
   - [[Vereinsbuch_Eishockey#Zeitleiste]]
+  - [[Vereinsbuch_Eishockey#Saisons in der Profiliga]]
 - [[Vereinsbuch_Handball]]
   - [[Vereinsbuch_Handball#Männer]]
   - [[Vereinsbuch_Handball#Kapitel 12 · Chronik]]

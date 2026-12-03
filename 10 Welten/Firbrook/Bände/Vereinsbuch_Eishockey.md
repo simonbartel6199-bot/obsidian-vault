@@ -338,14 +338,67 @@ Die Ospreys ziehen fast immer weit hinten, weil sie in der Hauptrunde oben stehe
 | 2017 | Hauptrundensieger, Aus im Halbfinale gegen den späteren Meister |
 | 2022 | Hauptrundensieger, viertes Finale, verloren; Beginn des Baus der Arena |
 | 2025 | Umzug in die Arena (ST-35) |
-| 2026 | Hauptrundensieger 2025/26, Aus im Halbfinale gegen den späteren Meister; Trennung von Cheftrainer **Dale Fournier** *(Vorschlag; 2019–2026)*; Kelsey Marchand wird Cheftrainerin |
+| 2026 | Hauptrundensieger 2025/26, Aus im Halbfinale gegen den späteren Meister; Trennung von Cheftrainer **Dale Fournier** (2019–2026); Kelsey Marchand wird Cheftrainerin |
 | 2026 | Saison 2026/27 läuft, Kapitän Jordan Leclair |
 
 Jeder der acht Hauptrundensiege endete im Finale oder im Halbfinale; nie kam der Verein als Erster der Hauptrunde früher heraus, nie gewann er den Titel.
 
 ### Saisons in der Profiliga
 
-*(offen: ab welcher Saison die Tabelle geführt wird)*
+Playoffs der besten acht: Viertelfinale, Halbfinale, Finale.
+
+| Saison | Platz nach der Hauptrunde (von 16) | Playoffs | Cheftrainer |
+|---|---|---|---|
+| 1979/80 | 11. | verpasst | Yvon Gaudreau |
+| 1980/81 | 9. | verpasst | Yvon Gaudreau |
+| 1981/82 | 7. | Viertelfinale | Yvon Gaudreau |
+| 1982/83 | 10. | verpasst | Yvon Gaudreau |
+| 1983/84 | 6. | Viertelfinale | Yvon Gaudreau |
+| 1984/85 | 4. | Viertelfinale | Yvon Gaudreau |
+| 1985/86 | 3. | Viertelfinale | Yvon Gaudreau |
+| 1986/87 | **1.** | **Finale**, verloren | Yvon Gaudreau |
+| 1987/88 | 2. | Viertelfinale | Yvon Gaudreau |
+| 1988/89 | 5. | Viertelfinale | Yvon Gaudreau |
+| 1989/90 | 9. | verpasst | Yvon Gaudreau |
+| 1990/91 | 6. | Viertelfinale | Glen Rafuse |
+| 1991/92 | 4. | Viertelfinale | Glen Rafuse |
+| 1992/93 | 3. | Viertelfinale | Glen Rafuse |
+| 1993/94 | **1.** | **Halbfinale**, gegen den späteren Meister | Glen Rafuse |
+| 1994/95 | 2. | Viertelfinale | Glen Rafuse |
+| 1995/96 | 5. | Viertelfinale | Glen Rafuse |
+| 1996/97 | 8. | Viertelfinale | Glen Rafuse |
+| 1997/98 | 4. | Viertelfinale | Glen Rafuse |
+| 1998/99 | 2. | Viertelfinale | Glen Rafuse |
+| 1999/00 | **1.** | **Finale**, verloren | Glen Rafuse |
+| 2000/01 | 3. | Viertelfinale | Glen Rafuse |
+| 2001/02 | 6. | Viertelfinale | Glen Rafuse |
+| 2002/03 | 10. | verpasst | Glen Rafuse |
+| 2003/04 | 4. | Viertelfinale | Anders Wiklund |
+| 2004/05 | **1.** | **Halbfinale**, gegen den späteren Meister | Anders Wiklund |
+| 2005/06 | 2. | Viertelfinale | Anders Wiklund |
+| 2006/07 | 5. | Viertelfinale | Anders Wiklund |
+| 2007/08 | 3. | Viertelfinale | Anders Wiklund |
+| 2008/09 | 7. | Viertelfinale | Anders Wiklund |
+| 2009/10 | 4. | Viertelfinale | Anders Wiklund |
+| 2010/11 | 2. | Viertelfinale | Anders Wiklund |
+| 2011/12 | **1.** | **Finale**, verloren | Ray Keddy |
+| 2012/13 | 3. | Viertelfinale | Ray Keddy |
+| 2013/14 | 6. | Viertelfinale | Ray Keddy |
+| 2014/15 | 9. | verpasst | Ray Keddy |
+| 2015/16 | 2. | Viertelfinale | Ray Keddy |
+| 2016/17 | **1.** | **Halbfinale**, gegen den späteren Meister | Ray Keddy |
+| 2017/18 | 4. | Viertelfinale | Ray Keddy |
+| 2018/19 | 5. | Viertelfinale | Ray Keddy |
+| 2019/20 | 3. | Viertelfinale | Dale Fournier |
+| 2020/21 | 2. | Viertelfinale | Dale Fournier |
+| 2021/22 | **1.** | **Finale**, verloren | Dale Fournier |
+| 2022/23 | 3. | Viertelfinale | Dale Fournier |
+| 2023/24 | 2. | Viertelfinale | Dale Fournier |
+| 2024/25 | 4. | Viertelfinale | Dale Fournier |
+| 2025/26 | **1.** | **Halbfinale**, gegen den späteren Meister | Dale Fournier |
+| 2026/27 | *(läuft)* | | Kelsey Marchand |
+
+Frühere Cheftrainer *(Vorschlag)*: Yvon Gaudreau (1979–1990), Glen Rafuse (1990–2003), Anders Wiklund (2003–2011), Ray Keddy (2011–2019).
 
 ## Anhang · Grafikquellen
 
