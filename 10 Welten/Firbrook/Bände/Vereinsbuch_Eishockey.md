@@ -15,7 +15,7 @@
 11. Erfolge und Rekorde
 12. Chronik
 
-## Kapitel 1 · Steckbrief *(Entwurf)*
+## Kapitel 1 · Steckbrief
 
 | Feld | Angabe |
 |---|---|
@@ -31,11 +31,11 @@
 | **Mitglieder** | rund **4.000** |
 | **Leitung** | *(offen)* (Kapitel 6) |
 
-## Kapitel 2 · Geschichte *(Entwurf)*
+## Kapitel 2 · Geschichte
 
 - **1889 · Das erste Spiel:** Die Rückkehrer in Candlewick spielen auf dem zugefrorenen Miner's Lake zum ersten Mal richtig Eishockey, so wie sie es aus Übersee kennen; die Schläger schnitzen sie selbst, gespielt wird nach der Schicht im Licht der Grubenlampen.
 - **1890er · Dorf gegen Dorf:** Glenhaven stellt eine eigene Mannschaft; das Spiel Candlewick gegen Glenhaven auf dem Miner's Lake wird zum festen Termin jedes Winters.
-- **1897 · Die Mettenschicht:** Beim Grubenunglück am dritten Adventssonntag sterben elf Bergleute, unter ihnen vier Spieler der Mannschaft. In diesem Winter bleibt das Eis leer. Seitdem tragen die Ospreys im Advent elf Grubenlampen auf dem Trikotärmel *(Entwurf, Kapitel 3)*.
+- **1897 · Die Mettenschicht:** Beim Grubenunglück am dritten Adventssonntag sterben elf Bergleute, unter ihnen vier Spieler der Mannschaft. In diesem Winter bleibt das Eis leer. Seitdem tragen die Ospreys im Advent elf Grubenlampen auf dem Trikotärmel (Kapitel 3).
 - **1912 · Der Abschied:** Das Bergwerk schließt, die meisten Familien ziehen hinunter in die Stadt.
 - **1913 · Die Gründung:** Frühere Bergleute gründen in Firbrook den **Candlewick HC** und nennen ihn nach dem Dorf, das sie verlassen haben. Gespielt wird auf dem zugefrorenen Kurparkteich in Klosterbrunn.
 - **1926 · Die Fusion:** Der Glenhaven Hockey Club, dem nach dem Wegzug der Candlewicker die Gegner fehlen, geht im Candlewick HC auf. Die beiden Dörfer, verwandt seit den Rückkehrern, spielen von da an in einer Mannschaft.

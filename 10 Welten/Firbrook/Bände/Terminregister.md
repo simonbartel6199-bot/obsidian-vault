@@ -80,8 +80,8 @@
 | Fußball, National Football League | Saison *(offen)* | Stadion | Firbrook Athletic 1900 | GF ST-41, SB, Vereinsbuch Fußball |
 | Derby der Pässe gegen die Kilbrannan Rovers; zum Auswärtsspiel der Sonderzug „Lantern Express“ | zweimal je Saison, ein Heim- und ein Auswärtsspiel | Stadion; Kilbrannan | Firbrook Athletic 1900, Fanabteilung | Vereinsbuch Fußball 10 |
 | American Football | gelegentlich *(offen)* | Stadion | *(offen)* | SB, SL |
-| Eishockey als Stadionspiel | gelegentlich, mit Eisbühne auf dem Rasen *(offen)* | Stadion | Eishockeyverein *(offen)* | GF ST-41, SB |
-| Eishockey | Saison *(offen)* | Arena | Eishockeyverein *(Name offen)* | GF Arena, SL |
+| Eishockey als Stadionspiel | gelegentlich, mit Eisbühne auf dem Rasen *(offen)* | Stadion | Candlewick HC | GF ST-41, SB, Vereinsbuch Eishockey |
+| Eishockey | Saison *(offen)* | Arena | Candlewick HC (Candlewick Ospreys) | GF Arena, SL, Vereinsbuch Eishockey |
 | Handball | Saison *(offen)* | Arena | Firbrook HK | GF Arena, SL, Vereinsbuch Handball |
 | Heimspiele im Nordlicht-Trikot | erstes Heimspiel der Saison, Heimspiel im Nordduell gegen IK Skarvik, letztes Heimspiel der Saison (dazu das Nordlicht-Spiel zur längsten Nacht) | Arena | Firbrook HK | Vereinsbuch Handball 3 |
 | Konzerte, Theater, Messen | *(offen)* | Arena | *(offen)* | GF Arena, SL |
