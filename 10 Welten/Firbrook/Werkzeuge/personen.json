@@ -12622,6 +12622,356 @@
   "art": "tabelle"
  },
  {
+  "name": "Mikael Sundqvist",
+  "alter": 29,
+  "rolle": "Schweden",
+  "text": "Nummer eins; ruhig im Torraum, spricht vor dem Spiel mit niemandem",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 223,
+  "art": "tabelle"
+ },
+ {
+  "name": "Brody Haskins",
+  "alter": 26,
+  "rolle": "USA",
+  "text": "athletisch, spektakulär, manchmal zu weit vor dem Tor",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 224,
+  "art": "tabelle"
+ },
+ {
+  "name": "Callum MacPhee",
+  "alter": 21,
+  "rolle": "aus dem Tal (Glenhaven)",
+  "text": "dritter Torhüter, lernt bei Novák; fleißig, nervös vor großen Spielen",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 225,
+  "art": "tabelle"
+ },
+ {
+  "name": "Iain Gillies",
+  "alter": 30,
+  "rolle": "aus dem Tal (Candlewick-Familie)",
+  "text": "Defensivverteidiger, blockt jeden Schuss; spricht in der Kabine für die Einheimischen",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 231,
+  "art": "tabelle"
+ },
+ {
+  "name": "Nils Ekdahl",
+  "alter": 28,
+  "rolle": "Schweden",
+  "text": "ruhiger Aufbau, erster Pass sitzt fast immer",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 232,
+  "art": "tabelle"
+ },
+ {
+  "name": "Tyler Hackett",
+  "alter": 27,
+  "rolle": "Kanada",
+  "text": "hart in den Ecken, sucht den Zweikampf, sammelt Strafminuten",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 233,
+  "art": "tabelle"
+ },
+ {
+  "name": "Jake Moffatt",
+  "alter": 25,
+  "rolle": "USA",
+  "text": "schneller Offensivverteidiger, schießt von der blauen Linie",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 234,
+  "art": "tabelle"
+ },
+ {
+  "name": "Jonas Mertens",
+  "alter": 24,
+  "rolle": "Deutschland",
+  "text": "solide, unauffällig, macht selten Fehler",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 235,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ryan Arsenault",
+  "alter": 31,
+  "rolle": "Kanada",
+  "text": "Powerplay-Verteidiger mit hartem Schuss, schwach im Rückwärtsgang",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 236,
+  "art": "tabelle"
+ },
+ {
+  "name": "Dylan Chiasson",
+  "alter": 22,
+  "rolle": "aus dem Tal",
+  "text": "junges Talent, mutig mit der Scheibe, noch ungeduldig",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 237,
+  "art": "tabelle"
+ },
+ {
+  "name": "Marc-Olivier Gagné",
+  "alter": 29,
+  "rolle": "Kanada",
+  "text": "groß, langer Stock, führt die Unterzahl an",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 238,
+  "art": "tabelle"
+ },
+ {
+  "name": "Jordan Leclair",
+  "alter": 32,
+  "rolle": "Center, 1. Reihe",
+  "text": "Kanada · siehe oben",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 244,
+  "art": "tabelle"
+ },
+ {
+  "name": "Evan Boudreau",
+  "alter": 24,
+  "rolle": "Flügel, 1. Reihe",
+  "text": "Kanada · Torjäger, schnellster Schuss der Liga; verschwindet in engen Spielen",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 245,
+  "art": "tabelle"
+ },
+ {
+  "name": "Oskar Lindahl",
+  "alter": 31,
+  "rolle": "Flügel, 1. Reihe",
+  "text": "Schweden · Spielmacher, sieht Pässe, die sonst keiner sieht; gelassen, vermittelt zwischen Trainerin und Kabine",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 246,
+  "art": "tabelle"
+ },
+ {
+  "name": "Cole Landry",
+  "alter": 27,
+  "rolle": "Center, 2. Reihe",
+  "text": "Kanada · Zwei-Wege-Center, zuverlässig in beiden Zonen",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 247,
+  "art": "tabelle"
+ },
+ {
+  "name": "Austin Reilly",
+  "alter": 25,
+  "rolle": "Flügel, 2. Reihe",
+  "text": "USA · trickreich im Eins gegen eins, liebt die große Geste",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 248,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ty Kowalczyk",
+  "alter": 26,
+  "rolle": "Flügel, 2. Reihe",
+  "text": "USA · Kraftstürmer vor dem Tor, nimmt jeden Check",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 249,
+  "art": "tabelle"
+ },
+ {
+  "name": "Sam Beaulieu",
+  "alter": 30,
+  "rolle": "Center, 3. Reihe",
+  "text": "Kanada · Bullyspezialist und Unterzahlspieler, redet viel und laut",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 250,
+  "art": "tabelle"
+ },
+ {
+  "name": "Mads Kragh",
+  "alter": 27,
+  "rolle": "Flügel, 3. Reihe",
+  "text": "Dänemark · läuferisch stark, arbeitet ohne Pause, wenig Tore",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 251,
+  "art": "tabelle"
+ },
+ {
+  "name": "Felix Hartmann",
+  "alter": 26,
+  "rolle": "Flügel, 3. Reihe",
+  "text": "Deutschland · ehrlicher Arbeiter, trifft in wichtigen Momenten",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 252,
+  "art": "tabelle"
+ },
+ {
+  "name": "Nolan Fraser",
+  "alter": 23,
+  "rolle": "Flügel, 3. Reihe",
+  "text": "Kanada · schnell, frech, noch zu verspielt",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 253,
+  "art": "tabelle"
+ },
+ {
+  "name": "Gavin Pothier",
+  "alter": 29,
+  "rolle": "Center, 4. Reihe",
+  "text": "aus dem Tal · Energiereihe, bringt die Halle mit einem Check zum Kochen",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 254,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ethan LeBlanc",
+  "alter": 24,
+  "rolle": "Flügel, 4. Reihe",
+  "text": "aus dem Tal · unermüdlich im Forechecking",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 255,
+  "art": "tabelle"
+ },
+ {
+  "name": "Rory MacKinnon",
+  "alter": 20,
+  "rolle": "Flügel, 4. Reihe",
+  "text": "aus dem Tal (Glenhaven) · jüngster Spieler, gelernter Center, wird für mehr gehandelt",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 256,
+  "art": "tabelle"
+ },
+ {
+  "name": "Finlay MacAulay",
+  "alter": 22,
+  "rolle": "Center, 4. Reihe",
+  "text": "aus dem Tal · ruhig, defensiv, Ersatz für jede Position im Sturm",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 8 · Kader *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 8 · Kader *(Entwurf)*"
+  ],
+  "zeile": 257,
+  "art": "tabelle"
+ },
+ {
   "name": "Mhairi McKinnon",
   "alter": 31,
   "rolle": "Präsidentin, hauptamtlich",

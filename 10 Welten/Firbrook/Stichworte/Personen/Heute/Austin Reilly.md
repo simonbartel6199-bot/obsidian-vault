@@ -1,0 +1,26 @@
+---
+typ: person
+welt: "[[Firbrook]]"
+aliases: []
+alter: 25
+viertel: []
+organisation: []
+quelle: ["Vereinsbuch_Eishockey"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Austin Reilly
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+25 Jahre · Flügel, 2. Reihe
+
+## Stichworte
+- USA
+- trickreich im Eins gegen eins, liebt die große Geste
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Vereinsbuch_Eishockey#Kapitel 8 · Kader]]

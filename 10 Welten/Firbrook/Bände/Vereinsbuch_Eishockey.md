@@ -216,7 +216,45 @@ Der Sitz des Investors im Aufsichtsrat wird mit dem Familienunternehmen besetzt 
 |---|---|---|---|---|---|
 | 19 | **Jordan Leclair** (K) | 32 | Center, erste Reihe | Kanada, seit 2021 bei den Ospreys | gewinnt die Bullys, die zählen; führt durch Leistung, nicht durch Worte; der Erste beim Training, der Letzte vom Eis; nach jeder verlorenen Playoff-Serie trägt er den Satz „Nächstes Jahr“ wie eine Last |
 
-*(übriger Kader folgt)*
+**Torhüter**
+
+| Nr. | Name | Alter | Herkunft | Spielweise und Charakter |
+|---|---|---|---|---|
+| 30 | **Mikael Sundqvist** | 29 | Schweden | Nummer eins; ruhig im Torraum, spricht vor dem Spiel mit niemandem |
+| 35 | **Brody Haskins** | 26 | USA | athletisch, spektakulär, manchmal zu weit vor dem Tor |
+| 31 | **Callum MacPhee** | 21 | aus dem Tal (Glenhaven) | dritter Torhüter, lernt bei Novák; fleißig, nervös vor großen Spielen |
+
+**Verteidiger**
+
+| Nr. | Name | Alter | Herkunft | Spielweise und Charakter |
+|---|---|---|---|---|
+| 4 | **Iain Gillies** (A) | 30 | aus dem Tal (Candlewick-Familie) | Defensivverteidiger, blockt jeden Schuss; spricht in der Kabine für die Einheimischen |
+| 5 | **Nils Ekdahl** | 28 | Schweden | ruhiger Aufbau, erster Pass sitzt fast immer |
+| 2 | **Tyler Hackett** | 27 | Kanada | hart in den Ecken, sucht den Zweikampf, sammelt Strafminuten |
+| 6 | **Jake Moffatt** | 25 | USA | schneller Offensivverteidiger, schießt von der blauen Linie |
+| 3 | **Jonas Mertens** | 24 | Deutschland | solide, unauffällig, macht selten Fehler |
+| 44 | **Ryan Arsenault** | 31 | Kanada | Powerplay-Verteidiger mit hartem Schuss, schwach im Rückwärtsgang |
+| 7 | **Dylan Chiasson** | 22 | aus dem Tal | junges Talent, mutig mit der Scheibe, noch ungeduldig |
+| 55 | **Marc-Olivier Gagné** | 29 | Kanada | groß, langer Stock, führt die Unterzahl an |
+
+**Stürmer**
+
+| Nr. | Name | Alter | Position | Herkunft | Spielweise und Charakter |
+|---|---|---|---|---|---|
+| 19 | **Jordan Leclair** (K) | 32 | Center, 1. Reihe | Kanada | siehe oben |
+| 91 | **Evan Boudreau** | 24 | Flügel, 1. Reihe | Kanada | Torjäger, schnellster Schuss der Liga; verschwindet in engen Spielen |
+| 10 | **Oskar Lindahl** (A) | 31 | Flügel, 1. Reihe | Schweden | Spielmacher, sieht Pässe, die sonst keiner sieht; gelassen, vermittelt zwischen Trainerin und Kabine |
+| 17 | **Cole Landry** | 27 | Center, 2. Reihe | Kanada | Zwei-Wege-Center, zuverlässig in beiden Zonen |
+| 88 | **Austin Reilly** | 25 | Flügel, 2. Reihe | USA | trickreich im Eins gegen eins, liebt die große Geste |
+| 9 | **Ty Kowalczyk** | 26 | Flügel, 2. Reihe | USA | Kraftstürmer vor dem Tor, nimmt jeden Check |
+| 27 | **Sam Beaulieu** | 30 | Center, 3. Reihe | Kanada | Bullyspezialist und Unterzahlspieler, redet viel und laut |
+| 23 | **Mads Kragh** | 27 | Flügel, 3. Reihe | Dänemark | läuferisch stark, arbeitet ohne Pause, wenig Tore |
+| 15 | **Felix Hartmann** | 26 | Flügel, 3. Reihe | Deutschland | ehrlicher Arbeiter, trifft in wichtigen Momenten |
+| 12 | **Nolan Fraser** | 23 | Flügel, 3. Reihe | Kanada | schnell, frech, noch zu verspielt |
+| 28 | **Gavin Pothier** | 29 | Center, 4. Reihe | aus dem Tal | Energiereihe, bringt die Halle mit einem Check zum Kochen |
+| 21 | **Ethan LeBlanc** | 24 | Flügel, 4. Reihe | aus dem Tal | unermüdlich im Forechecking |
+| 14 | **Rory MacKinnon** | 20 | Flügel, 4. Reihe | aus dem Tal (Glenhaven) | jüngster Spieler, gelernter Center, wird für mehr gehandelt |
+| 26 | **Finlay MacAulay** | 22 | Center, 4. Reihe | aus dem Tal | ruhig, defensiv, Ersatz für jede Position im Sturm |
 
 ## Anhang · Grafikquellen
 
