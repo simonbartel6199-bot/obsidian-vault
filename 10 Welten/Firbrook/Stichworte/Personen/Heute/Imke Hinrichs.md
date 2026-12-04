@@ -18,11 +18,11 @@ tags: [firbrook, stichwort, person, entwurf]
 47 Jahre · Bäckerei Hinrichs · Untertorstraße und Salzstraße · Neustadt
 
 ## Stichworte
-- backt gleich innen am Untertor mit Mehl vom Boudreau-Hof
+- backt gleich innen am Untertor mit Mehl vom Munro-Hof
 - Steht ab vier in der Backstube und ab sechs im Laden; mittags ist das Brot aus, und sie backt aus Prinzip nicht nach
 
 ## Verbunden mit
-- [[Neustadt]] · [[Untertorstraße]] · [[Salzstraße]] · [[Boudreau-Hof]]
+- [[Neustadt]] · [[Untertorstraße]] · [[Salzstraße]] · [[Munro-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]

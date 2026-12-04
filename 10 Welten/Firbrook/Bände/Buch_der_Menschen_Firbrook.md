@@ -48,7 +48,7 @@ Ashworth und Pelletier grüßen sich jeden Morgen über den Platz. Cartwright st
 
 *Steinhäuser mit Closes, Bäcker, Metzger, Post und die Wirtshäuser der Säumer*
 
-**Imke Hinrichs (47), Bäckerei Hinrichs** — backt gleich innen am Untertor mit Mehl vom Boudreau-Hof. Steht ab vier in der Backstube und ab sechs im Laden; mittags ist das Brot aus, und sie backt aus Prinzip nicht nach.
+**Imke Hinrichs (47), Bäckerei Hinrichs** — backt gleich innen am Untertor mit Mehl vom Munro-Hof. Steht ab vier in der Backstube und ab sechs im Laden; mittags ist das Brot aus, und sie backt aus Prinzip nicht nach.
 
 **Emil Hinrichs (19), Bäckerlehrling** — ihr Sohn, steht dreimal die Woche ab vier mit in der Backstube und schläft dafür in jeder Straßenbahn. Fährt nachmittags mit dem Lastenrad das Brot in die Gassen, in die kein Lieferwagen kommt, und klingelt an jeder Ecke, auch wenn keiner da ist.
 
@@ -58,7 +58,7 @@ Ashworth und Pelletier grüßen sich jeden Morgen über den Platz. Cartwright st
 
 **Mechthild Dixon (82), Bewohnerin** — wohnt über dem Postamt, im selben Haus, in dem sie geboren ist. Geht jeden Vormittag einmal die Salzstraße hinauf bis zum Roten Turm und zurück, „damit der Turm noch steht“, und kauft auf dem Rückweg zwei Brötchen bei Hinrichs.
 
-**Finlay Grant (40), Metzgerei Grant** — dritte Generation, verkauft Weidefleisch vom Munro-Hof und räuchert die Wurst in der Kammer im Hof. Mittwochnachmittags zu, weil er dann auf den Hof fährt und mit den Rindern redet, sagt er.
+**Finlay Grant (40), Metzgerei Grant** — dritte Generation, verkauft Weidefleisch vom MacPherson-Hof und räuchert die Wurst in der Kammer im Hof. Mittwochnachmittags zu, weil er dann auf den Hof fährt und mit den Rindern redet, sagt er.
 
 **Róisín Doyle (38), Gasthaus an der Salzbrücke** — hat das älteste Wirtshaus der Neustadt mit Mitte zwanzig von ihrer Tante übernommen. Kennt jede Familie der Gassen beim Vornamen und setzt Fremde an den Tisch der Säumerfamilien, wenn es voll ist; bisher hat sich noch keiner beschwert, weil keiner sich traut.
 
@@ -72,7 +72,7 @@ Ashworth und Pelletier grüßen sich jeden Morgen über den Platz. Cartwright st
 
 #### Leise Verbindungen
 
-Dixon kauft bei Hinrichs, deren Sohn das Brot in die Gassen fährt. Lister legt Pakete bei Gardner ab. Grant holt sein Fleisch vom Munro-Hof, Hinrichs ihr Mehl vom Boudreau-Hof. Bier zapft bei Doyle, die ihr Brot von Hinrichs und ihre Wurst von Grant bekommt. Falk und Gagnon arbeiten beide am Roten Turm.
+Dixon kauft bei Hinrichs, deren Sohn das Brot in die Gassen fährt. Lister legt Pakete bei Gardner ab. Grant holt sein Fleisch vom MacPherson-Hof, Hinrichs ihr Mehl vom Munro-Hof. Bier zapft bei Doyle, die ihr Brot von Hinrichs und ihre Wurst von Grant bekommt. Falk und Gagnon arbeiten beide am Roten Turm.
 
 ### Diviciacosstraße und Pilgerstraße
 
@@ -168,10 +168,10 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 | Stand | Betrieb | Wer steht dort |
 |---|---|---|
-| **Käse** | MacPherson-Hof | Alison MacPherson (58) |
-| **Weidefleisch und Wurst** | Munro-Hof | Allan Munro (64) |
-| **Mehl und Brot** | Boudreau-Hof | Johanne Boudreau (60) |
-| **Alte Kartoffelsorten, Tannenhonig, im Advent Christbäume** | Lindberg-Hof | Antke Lindberg (49) |
+| **Käse und Weidefleisch** | MacPherson-Hof | Alison MacPherson (58) |
+| **Mehl, Haferflocken und Brot** | Munro-Hof | Allan Munro (64) |
+| **Alte Kartoffelsorten** | Boudreau-Hof | Johanne Boudreau (60) |
+| **Tannenhonig, Bienenwachskerzen, im Advent Christbäume** | Lindberg-Hof | Antke Lindberg (49) |
 | **Blumen, im Advent Mistelzweige** | eigener Stand | Misty Toe (29) |
 | **Hofstände der Ortsgemeinden** | Höfe aus Glenhaven, Neelville und Candlewick | ohne eigene Personen |
 

@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Käse · Wochenmarkt · Neustadt
+58 Jahre · Käse und Weidefleisch · Wochenmarkt · Neustadt
 
 ## Stichworte
 - MacPherson-Hof

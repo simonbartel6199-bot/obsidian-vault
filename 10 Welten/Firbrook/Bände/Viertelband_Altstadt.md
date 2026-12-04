@@ -535,10 +535,10 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Am Speicherufer | Tim Buktu (27), Reiseschriftsteller |
 | Am Speicherufer | Gilbert Bouchard (68), Bewohner |
 | Am Speicherufer | Doris Sherwood (79), Bewohnerin |
-| Wochenmarkt | Alison MacPherson (58), Stand Käse |
-| Wochenmarkt | Allan Munro (64), Stand Weidefleisch und Wurst |
-| Wochenmarkt | Johanne Boudreau (60), Stand Mehl und Brot |
-| Wochenmarkt | Antke Lindberg (49), Stand Alte Kartoffelsorten, Tannenhonig, im Advent Christbäume |
+| Wochenmarkt | Alison MacPherson (58), Stand Käse und Weidefleisch |
+| Wochenmarkt | Allan Munro (64), Stand Mehl, Haferflocken und Brot |
+| Wochenmarkt | Johanne Boudreau (60), Stand Alte Kartoffelsorten |
+| Wochenmarkt | Antke Lindberg (49), Stand Tannenhonig, Bienenwachskerzen, im Advent Christbäume |
 
 **54 Benannte**, je zehn in den fünf Teilgebieten und vier auf dem Wochenmarkt; 27 Frauen und 27 Männer, von 16 bis 85 Jahren (Viertelmedian 47, Gesellschaftsstruktur Kap. 1).
 

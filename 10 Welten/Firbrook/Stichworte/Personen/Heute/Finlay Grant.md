@@ -18,11 +18,11 @@ tags: [firbrook, stichwort, person, entwurf]
 40 Jahre · Metzgerei Grant · Untertorstraße und Salzstraße · Neustadt
 
 ## Stichworte
-- dritte Generation, verkauft Weidefleisch vom Munro-Hof und räuchert die Wurst in der Kammer im Hof
+- dritte Generation, verkauft Weidefleisch vom MacPherson-Hof und räuchert die Wurst in der Kammer im Hof
 - Mittwochnachmittags zu, weil er dann auf den Hof fährt und mit den Rindern redet, sagt er
 
 ## Verbunden mit
-- [[Neustadt]] · [[Karsten Bier]] · [[Róisín Doyle]] · [[Untertorstraße]] · [[Salzstraße]] · [[Munro-Hof]]
+- [[Neustadt]] · [[Karsten Bier]] · [[Róisín Doyle]] · [[Untertorstraße]] · [[Salzstraße]] · [[MacPherson-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]

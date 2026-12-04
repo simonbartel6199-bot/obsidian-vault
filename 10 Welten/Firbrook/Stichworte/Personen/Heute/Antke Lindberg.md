@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Alte Kartoffelsorten, Tannenhonig, im Advent Christbäume · Wochenmarkt · Neustadt
+49 Jahre · Tannenhonig, Bienenwachskerzen, im Advent Christbäume · Wochenmarkt · Neustadt
 
 ## Stichworte
 - Lindberg-Hof

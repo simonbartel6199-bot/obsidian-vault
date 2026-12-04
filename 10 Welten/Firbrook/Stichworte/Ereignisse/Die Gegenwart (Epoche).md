@@ -29,7 +29,7 @@ Nach dem Lawinenwinter kommen die Gäste zurück, und mit ihnen etwas Neues: Sie
 
 ## Verbunden mit
 - Ereignisse: [[Der Streit um den Ausbau der Rennstrecke (1969–1971)]] · [[Das Unglück an der Seilbahn (1994)]] · [[Der Lawinenwinter (1999)]] · [[Die Mure (2013)]] · [[Der Waldbrand (2021)]] · [[Nationalpark]]
-- Personen: [[Alastair MacGlashan]] · [[Albert Peverel]] · [[Colm Ó Maolagáin]] · [[Gillian Talbot]] · [[Keith Ulfsson]] · [[Leopold Malet]] · [[Ludwig Hartmann]] · [[Senovira]]
+- Personen: [[Alastair MacGlashan]] · [[Albert Peverel]] · [[Colm Ó Maolagáin]] · [[Gillian Talbot]] · [[Leopold Malet]] · [[Ludwig Hartmann]] · [[Senovira]]
 - davor und danach: [[Licht, Bahn und Berge (Epoche)]]
 
 ## Fundstellen

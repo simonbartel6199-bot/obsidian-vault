@@ -16,12 +16,12 @@ Einzelhof im Nordnordosten, Getreidehof mit Steinmühle
 
 ## Stichworte
 - Art: Einzelhof im Nordnordosten, Getreidehof mit Steinmühle
-- Weidefleisch und Wurst · Allan Munro (64)
-- Finlay Grant (40), Metzgerei Grant — dritte Generation, verkauft Weidefleisch vom Munro-Hof und räuchert die Wurst in der Kammer im Hof.
-- Grant holt sein Fleisch vom Munro-Hof, Hinrichs ihr Mehl vom Boudreau-Hof.
+- Mehl, Haferflocken und Brot · Allan Munro (64)
+- Imke Hinrichs (47), Bäckerei Hinrichs — backt gleich innen am Untertor mit Mehl vom Munro-Hof.
+- Grant holt sein Fleisch vom MacPherson-Hof, Hinrichs ihr Mehl vom Munro-Hof.
 
 ## Verbunden mit
-- [[Tal]] · [[Allan Munro]] · [[Finlay Grant]] · [[Boudreau-Hof]]
+- [[Tal]] · [[Allan Munro]] · [[Imke Hinrichs]] · [[MacPherson-Hof]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

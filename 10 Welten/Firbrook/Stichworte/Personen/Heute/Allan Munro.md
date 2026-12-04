@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-64 Jahre · Weidefleisch und Wurst · Wochenmarkt · Neustadt
+64 Jahre · Mehl, Haferflocken und Brot · Wochenmarkt · Neustadt
 
 ## Stichworte
 - Munro-Hof

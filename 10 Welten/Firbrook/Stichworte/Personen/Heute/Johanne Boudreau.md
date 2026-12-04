@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-60 Jahre · Mehl und Brot · Wochenmarkt · Neustadt
+60 Jahre · Alte Kartoffelsorten · Wochenmarkt · Neustadt
 
 ## Stichworte
 - Boudreau-Hof

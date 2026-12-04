@@ -1413,7 +1413,7 @@
   "name": "Imke Hinrichs",
   "alter": 47,
   "rolle": "Bäckerei Hinrichs",
-  "text": "backt gleich innen am Untertor mit Mehl vom Boudreau-Hof. Steht ab vier in der Backstube und ab sechs im Laden; mittags ist das Brot aus, und sie backt aus Prinzip nicht nach.",
+  "text": "backt gleich innen am Untertor mit Mehl vom Munro-Hof. Steht ab vier in der Backstube und ab sechs im Laden; mittags ist das Brot aus, und sie backt aus Prinzip nicht nach.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Untertorstraße und Salzstraße",
   "kopf": [
@@ -1488,7 +1488,7 @@
   "name": "Finlay Grant",
   "alter": 40,
   "rolle": "Metzgerei Grant",
-  "text": "dritte Generation, verkauft Weidefleisch vom Munro-Hof und räuchert die Wurst in der Kammer im Hof. Mittwochnachmittags zu, weil er dann auf den Hof fährt und mit den Rindern redet, sagt er.",
+  "text": "dritte Generation, verkauft Weidefleisch vom MacPherson-Hof und räuchert die Wurst in der Kammer im Hof. Mittwochnachmittags zu, weil er dann auf den Hof fährt und mit den Rindern redet, sagt er.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Untertorstraße und Salzstraße",
   "kopf": [
@@ -2012,7 +2012,7 @@
  {
   "name": "Alison MacPherson",
   "alter": 58,
-  "rolle": "Käse",
+  "rolle": "Käse und Weidefleisch",
   "text": "MacPherson-Hof",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Die Stände des Wochenmarkts",
@@ -2027,7 +2027,7 @@
  {
   "name": "Allan Munro",
   "alter": 64,
-  "rolle": "Weidefleisch und Wurst",
+  "rolle": "Mehl, Haferflocken und Brot",
   "text": "Munro-Hof",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Die Stände des Wochenmarkts",
@@ -2042,7 +2042,7 @@
  {
   "name": "Johanne Boudreau",
   "alter": 60,
-  "rolle": "Mehl und Brot",
+  "rolle": "Alte Kartoffelsorten",
   "text": "Boudreau-Hof",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Die Stände des Wochenmarkts",
@@ -2057,7 +2057,7 @@
  {
   "name": "Antke Lindberg",
   "alter": 49,
-  "rolle": "Alte Kartoffelsorten, Tannenhonig, im Advent Christbäume",
+  "rolle": "Tannenhonig, Bienenwachskerzen, im Advent Christbäume",
   "text": "Lindberg-Hof",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Die Stände des Wochenmarkts",

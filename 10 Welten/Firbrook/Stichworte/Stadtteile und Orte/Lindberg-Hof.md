@@ -16,7 +16,7 @@ Einzelhof im Südsüdwesten, Christbaumhof
 
 ## Stichworte
 - Art: Einzelhof im Südsüdwesten, Christbaumhof
-- Alte Kartoffelsorten, Tannenhonig, im Advent Christbäume · Antke Lindberg (49)
+- Tannenhonig, Bienenwachskerzen, im Advent Christbäume · Antke Lindberg (49)
 - Lässt jedem Gast am Abreisetag ein Glas Tannenhonig vom Lindberg-Hof auf das Bett stellen.
 
 ## Verbunden mit
