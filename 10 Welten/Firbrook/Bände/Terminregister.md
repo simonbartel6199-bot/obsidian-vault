@@ -143,7 +143,7 @@
 | Sanitätsdienst auf dem Weihnachtsmarkt | während des Weihnachtsmarkts zu den Öffnungszeiten | Unfallhilfsstelle am Markt | Malteser | OB RD 9, 11 |
 | Luciafest in der Fischerwiek: Kinder der Grundschule Fischerwiek mit Lichterkronen durch die Bunte Reihe zur alten Kirche, danach Safranbrötchen im Gasthaus Zum Netz | 13. Dezember | Fischerwiek, Bunte Reihe, Steinarplatz | Grundschule Fischerwiek mit der Freien evangelischen Gemeinde *(offen)* | Viertelband Fischerwiek 12 |
 | Adventssingen der Grundschule Klosterbrunn auf den Stationen | Advent *(Tag offen)* | Krankenhaus | Grundschule Klosterbrunn | Viertelband Klosterbrunn 12 |
-| Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hinauf, beim Entzünden läuten die Glocken der Kirche | längste Nacht, 21. Dezember, abends | Unterstadt, Burgweg und Burg | Leute der Unterstadt, Stiftung der Burgherren, Kirche | Viertelband Unterstadt 12 |
+| Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hinauf, beim Entzünden läuten die Glocken der Kirche | längste Nacht, 21. Dezember, abends | Unterstadt, Burgweg und Burg | Stadt, mit der Stiftung der Burgherren und der Kirche | Viertelband Unterstadt 12 |
 | Weihnachtsbaum am Dónalsplatz aus dem Wäldchen der Bauern | Advent *(Tag offen)* | Unterstadt, Dónalsplatz | Bauern und Nachbarn der Unterstadt | Viertelband Unterstadt 12 |
 | Winterturnier der Ritter, seit 1290 | in den ersten Wintertagen *(Tag offen)* | Unterstadt, Wiesen am Burghügel | *(Ausrichter offen)* | Geschichtsbuch 8, Viertelband Unterstadt 12 |
 | Mettenschicht im Stollen: Andacht an der Stelle des Wassereinbruchs von 1897, elf Grubenlampen, die Namen werden gelesen | dritter Adventssonntag, der Tag des Unglücks von 1897 | Candlewick, Stollen des alten Bergwerks | Grubenverein, Kirche Candlewick | Geschichtsbuch 14, Ortsband Candlewick 2 |
@@ -212,7 +212,7 @@
 | Erntewagenfest: der erste Erntewagen wird bekränzt durch die Stadt gefahren, seit 1817 | Herbst *(Tag offen)* | Stadt | *(offen)* | Geschichtsbuch 13, Stadtbuch, Themenband Nahverkehr 9 |
 | Jahreshauptübung der Feuerwehr | 3. Samstag im September, 14:00 | wechselndes Objekt | Feuerwehr | OB Fw 11 |
 | Tag der offenen Tür der Feuerwehr | 1. Sonntag im Oktober, 10:00–17:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 11 |
-| Martinsfeuer und Martinsumzug | 11. November ab 17:00 | jährlich wechselnd Stadtplatz und Burg | *(offen)*; abgesichert von der Feuerwehr | OB Fw 11 |
+| Martinsfeuer und Martinsumzug | 11. November ab 17:00 | jährlich wechselnd Stadtplatz und Burg | Stadt; abgesichert von der Feuerwehr | OB Fw 11 |
 | Lichter an den Pestgräbern von 1566 | Allerseelen, 2. November, abends | Kirchacker, Kirchhof der Feldkirche | Leute von Kirchacker | Viertelband Kirchacker 2 |
 | Jahreshauptversammlung der Feuerwehr | 4. Freitag im November, 19:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 11 |
 | Mitgliederversammlung Firbrook Athletic 1900 e. V., danach Hauptversammlung der AG | Herbst *(Tag offen)* | *(Ort offen)* | Firbrook Athletic 1900 | Vereinsbuch Fußball 5 |

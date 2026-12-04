@@ -17,7 +17,7 @@ Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hina
 ## Stichworte
 - Rahmen: längste Nacht, 21. Dezember, abends
 - Ort: Unterstadt, Burgweg und Burg
-- Ausrichter: Leute der Unterstadt, Stiftung der Burgherren, Kirche
+- Ausrichter: Stadt, mit der Stiftung der Burgherren und der Kirche
 - Seitdem brennt in der längsten Nacht des Jahres ein Feuer auf dem Burghügel, das Sonnenfeuer.
 - In der Wintersonnenwende 858, während auf dem Burghügel das Sonnenfeuer brennt, empfängt Litaviccos den Raben.
 - 540 · Der Kornspeicher: Fürstin Litumara lässt neben der Halle den Kornspeicher mit den drei Schlüsseln bauen; im Winter davor brennt auf der Kuppe das erste Sonnenfeuer.
