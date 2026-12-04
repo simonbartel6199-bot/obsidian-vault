@@ -693,7 +693,7 @@
   "name": "Annaig Le Floch",
   "alter": 51,
   "rolle": "Imkerin",
-  "text": "hält Bienen an den Rändern der Weiden und verkauft den Honig in beiden Hofläden. Stellt im Sommer Bienenstöcke unter die Mauern von *Caisteal Nèill*, weil dort am meisten blüht.",
+  "text": "hält Bienen an den Rändern der Weiden und verkauft den Honig in beiden Hofläden; Vorsitzende des Imkervereins Firbrook und Tal. Stellt im Sommer Bienenstöcke unter die Mauern von *Caisteal Nèill*, weil dort am meisten blüht.",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Gassen",
   "kopf": [
@@ -6135,6 +6135,21 @@
    "Angelverein Firwater"
   ],
   "zeile": 297,
+  "art": "zelle"
+ },
+ {
+  "name": "Annaig Le Floch",
+  "alter": 51,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Imkerverein Firbrook und Tal",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 4 · Natur und Land",
+   "Imkerverein Firbrook und Tal"
+  ],
+  "zeile": 311,
   "art": "zelle"
  },
  {

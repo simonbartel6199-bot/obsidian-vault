@@ -146,7 +146,7 @@ Vidal kauft den Käse bei den Eks, Fournier bedient bei ihr. Janisch spielt in d
 
 **Matthieu Leroux (33), Ingenieur bei den Stadtwerken** — fährt jeden Morgen mit der RB in die Stadt und kümmert sich um das Stromnetz bis hinaus ins Vorland. Hat die Ladesäulen an der Tankstelle von Ben Zin geplant.
 
-**Annaig Le Floch (51), Imkerin** — hält Bienen an den Rändern der Weiden und verkauft den Honig in beiden Hofläden. Stellt im Sommer Bienenstöcke unter die Mauern von *Caisteal Nèill*, weil dort am meisten blüht.
+**Annaig Le Floch (51), Imkerin** — hält Bienen an den Rändern der Weiden und verkauft den Honig in beiden Hofläden; Vorsitzende des Imkervereins Firbrook und Tal. Stellt im Sommer Bienenstöcke unter die Mauern von *Caisteal Nèill*, weil dort am meisten blüht.
 
 **Marthe Lefebvre (84), die Älteste im Dorf** — hat den Brand von 1755 nicht erlebt, erzählt ihn aber so, als hätte ihre Urgroßmutter es ihr selbst erzählt. Strickt Socken für die ganze Feuerwehr.
 

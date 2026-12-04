@@ -207,6 +207,7 @@
 | Saatgutbörse | im März *(Tag offen)* | Vereinsheim der Kleingärten, Gartenfeld | Kleingartenverein Firbrook | Buch der kleinen Vereine |
 | Anfischen | im April *(Tag offen)* | Firwater und Mühlkanal | Angelverein Firwater | Buch der kleinen Vereine |
 | Uferputz | im Mai *(Tag offen)* | Ufer von Firwater, Mühlkanal und Weihern | Angelverein Firwater | Buch der kleinen Vereine |
+| Schwarmsaison mit Notruf für Bienenschwärme | Mai und Juni | Stadt und Dörfer | Imkerverein Firbrook und Tal | Buch der kleinen Vereine |
 
 ### Sommer
 
@@ -260,6 +261,7 @@
 | Premiere des Herbststücks der Laienbühne | im Herbst *(Tag offen)* | Festsaal der Burg | Laienbühne Firbrook | Buch der kleinen Vereine |
 | Erntedank mit Preis für den schwersten Kürbis | im Oktober *(Tag offen)* | Kleingärten in Gartenfeld | Kleingartenverein Firbrook | Buch der kleinen Vereine |
 | Königsfischen | im September *(Tag offen)* | Firwater *(Abschnitt offen)* | Angelverein Firwater | Buch der kleinen Vereine |
+| Honigmarkt mit Honigprämierung | im September *(Tag und Ort offen)* | *(offen)* | Imkerverein Firbrook und Tal | Buch der kleinen Vereine |
 
 ---
 

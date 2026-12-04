@@ -33,7 +33,7 @@
 | 15 | Grubenverein Candlewick | Kultur und Brauchtum | Candlewick, Altes Bergwerk | Kapitel 3 |
 | 16 | Kleingartenverein Firbrook | Natur und Land | Gartenfeld, Fischerwiek | Kapitel 4 |
 | 17 | Angelverein Firwater | Natur und Land | Firwater, Mühlkanal, Weiher, Miner's Lake | Kapitel 4 |
-| 18 | Imkerverein | Natur und Land | *(offen)* | *(offen)* |
+| 18 | Imkerverein Firbrook und Tal | Natur und Land | Klosterbrunn, Neelville | Kapitel 4 |
 | 19 | Käsergilde | Natur und Land | *(offen)* | *(offen)* |
 | 20 | Landfrauen | Natur und Land | *(offen)* | *(offen)* |
 | 21 | Pfadfinder | Jugend | *(offen)* | *(offen)* |
@@ -299,3 +299,17 @@ Die Warteliste ist drei Jahre lang. In Gartenfeld sagt man, eine Parzelle bekomm
 | **Feste Termine** | Anfischen im April; Uferputz im Mai; Königsfischen im September |
 
 Der Verein lebt mit einem Ehrenmitglied, das keine Mitgliedschaft braucht: Knud Ingwersen, der letzte Fischer der Wiek, darf mit Reuse fischen, was sonst keiner darf. Beim Königsfischen sitzt er am Ufer und sagt nichts, und wer gewinnt, bringt ihm den Fisch zum Ansehen.
+
+### Imkerverein Firbrook und Tal
+
+| | |
+|---|---|
+| **Name** | Imkerverein Firbrook und Tal |
+| **Gegründet** | 1888 |
+| **Mitglieder** | rund 70, mit etwa 600 Völkern im ganzen Tal |
+| **Ort** | Lehrbienenstand im Obstgarten des Klosters, Klosterbrunn (BWB Kloster); Versammlungen im Café und Restaurant am Anger in Neelville |
+| **Vorsitz** | **Annaig Le Floch** (51), Imkerin in Neelville |
+| **Was er tut** | Kurse für Neuimker; Schwarmfang in der Stadt im Mai und Juni; Bekämpfung der Varroamilbe; Honigprämierung; im Sommer Wanderung der Völker auf die Almen für den Almrosenhonig |
+| **Feste Termine** | Honigmarkt im September; Schwarmsaison im Mai und Juni mit Notruf |
+
+Wer in Firbrook im Mai einen Schwarm am Gartenzaun hängen hat, ruft den Verein an, und meistens kommt jemand mit Kiste und Schleier, bevor die Nachbarn die Feuerwehr gerufen haben.

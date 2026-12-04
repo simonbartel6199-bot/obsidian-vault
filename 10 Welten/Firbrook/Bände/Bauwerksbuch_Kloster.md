@@ -58,7 +58,7 @@ Hinter der Kirche wird es still und grün. Gärten mit Beeten, Obstbäumen und e
 
 - **Nord, die Zone der Besucher und Gäste:** Torhaus mit Besucherzentrum an der Straße, die Hochschule in der Nordwestecke, dazwischen der Vorhof; im Nordosten das Abtshaus mit Abtsgarten.
 - **Mitte, die Klausur:** Kreuzgang (**43 × 43 m**) mit Westflügel, Refektorium und Ostflügel samt Kapitelsaal; südlich daran die Kirche, quer von West nach Ost.
-- **Süd, die Gärten:** Gemüsegarten, Lindenallee mit Fischteich, Obstgarten, östlich des Chors Mönchsfriedhof und Kräutergarten; an der Südmauer das Kanaltor, westlich davon Mühle und Brauhaus.
+- **Süd, die Gärten:** Gemüsegarten, Lindenallee mit Fischteich, Obstgarten, östlich des Chors Mönchsfriedhof und Kräutergarten; an der Südmauer das Kanaltor, westlich davon Mühle und Brauhaus. Im Obstgarten stehen die Bienenstöcke der Mönche und der Lehrbienenstand des Imkervereins Firbrook und Tal.
 
 **Maße der Bauten.**
 
