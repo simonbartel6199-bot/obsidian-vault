@@ -150,6 +150,21 @@
   "art": "prosa"
  },
  {
+  "name": "Keith Ulfsson",
+  "alter": 91,
+  "rolle": "Förster im Ruhestand",
+  "text": "hat sein Leben in den Wäldern über dem Tal verbracht und zehn Jahre lang für den Nationalpark von 1984 geworben. Wohnt bei seiner Tochter am Ende der Hauptstraße, wo die Passstraße beginnt, sitzt auf der Bank vor dem Haus und zählt die Autos, die zu hoch hinauffahren. Bei der Feier des Nationalparks hält er jedes Jahr dieselbe kurze Rede.",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Hauptstraße",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Glenhaven",
+   "Hauptstraße"
+  ],
+  "zeile": 37,
+  "art": "prosa"
+ },
+ {
   "name": "Rurik Olsen",
   "alter": 17,
   "rolle": "Schüler am MacCorquodale-Gymnasium",
@@ -161,7 +176,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 45,
+  "zeile": 47,
   "art": "prosa"
  },
  {
@@ -176,7 +191,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 47,
+  "zeile": 49,
   "art": "prosa"
  },
  {
@@ -191,7 +206,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 49,
+  "zeile": 51,
   "art": "prosa"
  },
  {
@@ -206,7 +221,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 51,
+  "zeile": 53,
   "art": "prosa"
  },
  {
@@ -221,7 +236,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 53,
+  "zeile": 55,
   "art": "prosa"
  },
  {
@@ -236,7 +251,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 55,
+  "zeile": 57,
   "art": "prosa"
  },
  {
@@ -251,7 +266,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 57,
+  "zeile": 59,
   "art": "prosa"
  },
  {
@@ -266,7 +281,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 59,
+  "zeile": 61,
   "art": "prosa"
  },
  {
@@ -281,7 +296,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 61,
+  "zeile": 63,
   "art": "prosa"
  },
  {
@@ -296,7 +311,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 63,
+  "zeile": 65,
   "art": "prosa"
  },
  {
@@ -311,7 +326,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 73,
+  "zeile": 75,
   "art": "prosa"
  },
  {
@@ -326,7 +341,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 75,
+  "zeile": 77,
   "art": "prosa"
  },
  {
@@ -341,7 +356,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 77,
+  "zeile": 79,
   "art": "prosa"
  },
  {
@@ -356,7 +371,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 79,
+  "zeile": 81,
   "art": "prosa"
  },
  {
@@ -371,7 +386,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 81,
+  "zeile": 83,
   "art": "prosa"
  },
  {
@@ -386,7 +401,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 83,
+  "zeile": 85,
   "art": "prosa"
  },
  {
@@ -401,7 +416,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 85,
+  "zeile": 87,
   "art": "prosa"
  },
  {
@@ -416,7 +431,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 87,
+  "zeile": 89,
   "art": "prosa"
  },
  {
@@ -431,7 +446,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 89,
+  "zeile": 91,
   "art": "prosa"
  },
  {
@@ -446,7 +461,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 91,
+  "zeile": 93,
   "art": "prosa"
  },
  {
@@ -461,7 +476,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 109,
+  "zeile": 111,
   "art": "prosa"
  },
  {
@@ -476,7 +491,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 111,
+  "zeile": 113,
   "art": "prosa"
  },
  {
@@ -491,7 +506,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 113,
+  "zeile": 115,
   "art": "prosa"
  },
  {
@@ -506,7 +521,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 115,
+  "zeile": 117,
   "art": "prosa"
  },
  {
@@ -521,7 +536,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 117,
+  "zeile": 119,
   "art": "prosa"
  },
  {
@@ -536,7 +551,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 119,
+  "zeile": 121,
   "art": "prosa"
  },
  {
@@ -551,7 +566,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 121,
+  "zeile": 123,
   "art": "prosa"
  },
  {
@@ -566,7 +581,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 123,
+  "zeile": 125,
   "art": "prosa"
  },
  {
@@ -581,7 +596,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 125,
+  "zeile": 127,
   "art": "prosa"
  },
  {
@@ -596,7 +611,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 127,
+  "zeile": 129,
   "art": "prosa"
  },
  {
@@ -611,7 +626,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 137,
+  "zeile": 139,
   "art": "prosa"
  },
  {
@@ -626,7 +641,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 139,
+  "zeile": 141,
   "art": "prosa"
  },
  {
@@ -641,7 +656,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 141,
+  "zeile": 143,
   "art": "prosa"
  },
  {
@@ -656,7 +671,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 143,
+  "zeile": 145,
   "art": "prosa"
  },
  {
@@ -671,7 +686,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 145,
+  "zeile": 147,
   "art": "prosa"
  },
  {
@@ -686,7 +701,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 147,
+  "zeile": 149,
   "art": "prosa"
  },
  {
@@ -701,7 +716,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 149,
+  "zeile": 151,
   "art": "prosa"
  },
  {
@@ -716,7 +731,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 151,
+  "zeile": 153,
   "art": "prosa"
  },
  {
@@ -731,7 +746,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 153,
+  "zeile": 155,
   "art": "prosa"
  },
  {
@@ -746,7 +761,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 155,
+  "zeile": 157,
   "art": "prosa"
  },
  {
@@ -761,7 +776,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 165,
+  "zeile": 167,
   "art": "prosa"
  },
  {
@@ -776,7 +791,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 167,
+  "zeile": 169,
   "art": "prosa"
  },
  {
@@ -791,7 +806,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 169,
+  "zeile": 171,
   "art": "prosa"
  },
  {
@@ -806,7 +821,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 171,
+  "zeile": 173,
   "art": "prosa"
  },
  {
@@ -821,7 +836,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 173,
+  "zeile": 175,
   "art": "prosa"
  },
  {
@@ -836,7 +851,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 175,
+  "zeile": 177,
   "art": "prosa"
  },
  {
@@ -851,7 +866,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 177,
+  "zeile": 179,
   "art": "prosa"
  },
  {
@@ -866,7 +881,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 179,
+  "zeile": 181,
   "art": "prosa"
  },
  {
@@ -881,7 +896,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 181,
+  "zeile": 183,
   "art": "prosa"
  },
  {
@@ -896,7 +911,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 183,
+  "zeile": 185,
   "art": "prosa"
  },
  {
@@ -911,7 +926,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 202,
+  "zeile": 204,
   "art": "prosa"
  },
  {
@@ -926,7 +941,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 204,
+  "zeile": 206,
   "art": "prosa"
  },
  {
@@ -941,7 +956,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 206,
+  "zeile": 208,
   "art": "prosa"
  },
  {
@@ -956,7 +971,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 208,
+  "zeile": 210,
   "art": "prosa"
  },
  {
@@ -971,7 +986,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 210,
+  "zeile": 212,
   "art": "prosa"
  },
  {
@@ -986,7 +1001,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 212,
+  "zeile": 214,
   "art": "prosa"
  },
  {
@@ -1001,7 +1016,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 214,
+  "zeile": 216,
   "art": "prosa"
  },
  {
@@ -1016,7 +1031,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 216,
+  "zeile": 218,
   "art": "prosa"
  },
  {
@@ -1031,7 +1046,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 218,
+  "zeile": 220,
   "art": "prosa"
  },
  {
@@ -1046,7 +1061,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 220,
+  "zeile": 222,
   "art": "prosa"
  },
  {
@@ -1061,7 +1076,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 230,
+  "zeile": 232,
   "art": "prosa"
  },
  {
@@ -1076,7 +1091,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 232,
+  "zeile": 234,
   "art": "prosa"
  },
  {
@@ -1091,7 +1106,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 234,
+  "zeile": 236,
   "art": "prosa"
  },
  {
@@ -1106,7 +1121,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 236,
+  "zeile": 238,
   "art": "prosa"
  },
  {
@@ -1121,7 +1136,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 238,
+  "zeile": 240,
   "art": "prosa"
  },
  {
@@ -1136,7 +1151,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 240,
+  "zeile": 242,
   "art": "prosa"
  },
  {
@@ -1151,7 +1166,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 242,
+  "zeile": 244,
   "art": "prosa"
  },
  {
@@ -1166,7 +1181,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 244,
+  "zeile": 246,
   "art": "prosa"
  },
  {
@@ -1181,7 +1196,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 246,
+  "zeile": 248,
   "art": "prosa"
  },
  {
@@ -1196,7 +1211,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 248,
+  "zeile": 250,
   "art": "prosa"
  },
  {
@@ -1211,7 +1226,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 258,
+  "zeile": 260,
   "art": "prosa"
  },
  {
@@ -1226,7 +1241,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 260,
+  "zeile": 262,
   "art": "prosa"
  },
  {
@@ -1241,7 +1256,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 262,
+  "zeile": 264,
   "art": "prosa"
  },
  {

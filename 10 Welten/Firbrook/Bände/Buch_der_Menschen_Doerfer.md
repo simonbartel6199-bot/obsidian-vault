@@ -34,6 +34,8 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 
 **Cillian Hiscock (10), Schüler** — fährt jeden Morgen mit der Linie 2 zur Grundschule in die Stadt und steigt immer in den ersten Wagen, „damit ich zuerst da bin“. Will Streckenposten werden und übt das Fahnenschwenken mit einem Geschirrtuch.
 
+**Keith Ulfsson (91), Förster im Ruhestand** — hat sein Leben in den Wäldern über dem Tal verbracht und zehn Jahre lang für den Nationalpark von 1984 geworben. Wohnt bei seiner Tochter am Ende der Hauptstraße, wo die Passstraße beginnt, sitzt auf der Bank vor dem Haus und zählt die Autos, die zu hoch hinauffahren. Bei der Feier des Nationalparks hält er jedes Jahr dieselbe kurze Rede.
+
 #### Leise Verbindungen
 
 Ó Donnchadha bestellt für Arsenault, was ihm in der Küche fehlt; Dawe bedient bei ihm. Landry, Doucet und Mercer schicken sich an vollen Wochenenden die Gäste gegenseitig. Lahner braut hinter Doucets Lodge das Bier, das alle drei Lodges und Arsenault ausschenken. Cloutier schließt die Kirche auf, deren Glocke Parsons seit achtzig Jahren hört. Hiscock wartet morgens an der Haltestelle unter Parsons’ Veranda, und sie winkt.
@@ -96,7 +98,7 @@ Deirdre, Colm und Áine Ó Laoghaire sind drei Generationen auf einer Ranch. Gor
 
 ---
 
-**Verteilung Glenhaven.** Je zehn Benannte in den drei Teilgebieten: 30, davon 28 neu, Deirdre Ó Laoghaire aus dem Geschichtsbuch und Rurik Olsen aus dem Buch der Menschen Firbrook; 16 Frauen und 14 Männer. Alter von 8 bis 82, Median 44. **Scherznamen** je einer in jedem Teilgebiet: Paul Lahner, Christian Steifen, Franz Ohse. **Verwandtschaft:** Deirdre, Colm und Áine Ó Laoghaire; Gordon und Struan Lyons; Brett und Ailbhe Rowe; Mylène und Rowan Paradis; Maeve Ó Donnchadha ist Urenkelin von Minnie Ó Donnchadha (GF DK-06); Niamh Snook ist Cousine von Holly Brennan (Ortsband Glenhaven 4).
+**Verteilung Glenhaven.** Je zehn Benannte in den drei Teilgebieten, dazu Keith Ulfsson aus dem Geschichtsbuch: 31, davon 28 neu, Deirdre Ó Laoghaire aus dem Geschichtsbuch und Rurik Olsen aus dem Buch der Menschen Firbrook; 16 Frauen und 15 Männer. Alter von 8 bis 91, Median 44. **Scherznamen** je einer in jedem Teilgebiet: Paul Lahner, Christian Steifen, Franz Ohse. **Verwandtschaft:** Deirdre, Colm und Áine Ó Laoghaire; Gordon und Struan Lyons; Brett und Ailbhe Rowe; Mylène und Rowan Paradis; Maeve Ó Donnchadha ist Urenkelin von Minnie Ó Donnchadha (GF DK-06); Niamh Snook ist Cousine von Holly Brennan (Ortsband Glenhaven 4).
 
 ## Neelville
 

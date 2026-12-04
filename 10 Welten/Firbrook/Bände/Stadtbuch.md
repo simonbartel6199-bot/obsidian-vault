@@ -312,7 +312,7 @@ Weiler gibt es im Tal nicht. Vier **Einzelhöfe** liegen an den Fluren abseits d
 
 | Hof | Lage | Was er macht |
 |---|---|---|
-| **MacPherson-Hof**, Weidehof | Südwesten, jenseits der Firwater | Hochlandrinder und Galloways, alte Schaf- und Ziegenrassen; Käse, Weidefleisch, Wolle |
+| **MacPherson-Hof**, Weidehof | Südwesten, jenseits der Firwater | Hochlandrinder und Galloways, alte Schaf- und Ziegenrassen; Käse, Weidefleisch, Wolle; eine kleine Biogasanlage für den Mist aus dem Winterstall, deren Wärme die Käserei heizt |
 | **Munro-Hof**, Getreidehof mit Steinmühle | Nordnordosten | Waldstaudenroggen und Fahnenhafer; Mehl, Haferflocken, Bauernbrot |
 | **Boudreau-Hof**, Kartoffelhof | Norden | alte Kartoffelsorten und Futterhafer; Pflanzkartoffeln |
 | **Lindberg-Hof**, Christbaumhof | Südsüdwesten | Weißtanne, Fichte und Nobilistanne, Bienen; Christbäume, Tannenhonig, Bienenwachskerzen |

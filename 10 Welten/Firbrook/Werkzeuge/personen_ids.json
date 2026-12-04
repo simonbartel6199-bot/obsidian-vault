@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1012,
+ "naechste": 1013,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -1239,8 +1239,9 @@
    "geburtsjahr": null,
    "zeit": null,
    "rolle": "Der Förster Keith Ulfsson hat sein Leben in den Wäldern über dem Tal verbracht und gesehen, wie Lifte, Straßen und Hütte",
-   "status": "aktiv",
-   "seit": "2026-12-03"
+   "status": "verwaist",
+   "seit": "2026-12-03",
+   "verwaist_seit": "2026-12-04"
   },
   {
    "id": "FB-P-00125",
@@ -10115,6 +10116,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Lichtertechniker der Stadtwerke"
+  },
+  {
+   "id": "FB-P-01012",
+   "seit": "2026-12-04",
+   "name": "Keith Ulfsson",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Keith Ulfsson.md",
+   "geburtsjahr": 1935,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Förster im Ruhestand"
   }
  ],
  "weltjahr": 2026,

@@ -30,8 +30,8 @@ Wer über den Pass will oder von ihm herunterkommt, kommt durch Glenhaven.
 - Organisationen: [[Bergwacht]] · [[Candlewick HC]] · [[Freiwillige Feuerwehr Glenhaven]] · [[Rettungsdienst der Stadt]] · [[Stadtverwaltung Firbrook]]
 - Bauwerke: [[Café und Restaurant (Glenhaven)]] · [[Das Bergdorf mit seinen Bauernhöfen (Glenhaven)]] · [[Feuerwehrhaus (Glenhaven)]] · [[Gasthäuser mit Frühstückspension (Glenhaven)]] · [[Kirche mit Kirchhof (Glenhaven)]] · [[Rathaus (Glenhaven)]] · [[Tante-Emma-Laden (Glenhaven)]]
 
-## Personen (36)
-[[Gilles Arsenault]] · [[Holly Brennan]] · [[Eileen Cloutier]] · [[Wade Coombs]] · [[Shay Cullen]] · [[Sorcha Dawe]] · [[Maeve Ó Donnchadha]] · [[Iain Doucet]] · [[Kyle Giguère]] · [[Cillian Hiscock]] · [[Paul Lahner]] · [[Fiona Landry]] · [[Colm Ó Laoghaire]] · [[Deirdre Ó Laoghaire]] · [[Áine Ó Laoghaire]] · [[Aisling Lapointe]] · [[Roxanne Leduc]] · [[Conor Lessard]] · [[Gordon Lyons]] · [[Struan Lyons]] · [[Glenys MacFie]] · [[Bryony Mercer]] · [[Trevor Noseworthy]] · [[Franz Ohse]] · [[Rurik Olsen]] · [[Mylène Paradis]] · [[Rowan Paradis]] · [[Síle Parsons]] · [[Kendra Penney]] · [[Gabrielle Pittman]] · [[Duncan Rideout]] · [[Ailbhe Rowe]] · [[Brett Rowe]] · [[Niamh Snook]] · [[Christian Steifen]] · [[Lorna Tizzard]]
+## Personen (37)
+[[Gilles Arsenault]] · [[Holly Brennan]] · [[Eileen Cloutier]] · [[Wade Coombs]] · [[Shay Cullen]] · [[Sorcha Dawe]] · [[Maeve Ó Donnchadha]] · [[Iain Doucet]] · [[Kyle Giguère]] · [[Cillian Hiscock]] · [[Paul Lahner]] · [[Fiona Landry]] · [[Colm Ó Laoghaire]] · [[Deirdre Ó Laoghaire]] · [[Áine Ó Laoghaire]] · [[Aisling Lapointe]] · [[Roxanne Leduc]] · [[Conor Lessard]] · [[Gordon Lyons]] · [[Struan Lyons]] · [[Glenys MacFie]] · [[Bryony Mercer]] · [[Trevor Noseworthy]] · [[Franz Ohse]] · [[Rurik Olsen]] · [[Mylène Paradis]] · [[Rowan Paradis]] · [[Síle Parsons]] · [[Kendra Penney]] · [[Gabrielle Pittman]] · [[Duncan Rideout]] · [[Ailbhe Rowe]] · [[Brett Rowe]] · [[Niamh Snook]] · [[Christian Steifen]] · [[Lorna Tizzard]] · [[Keith Ulfsson]]
 
 ## Fundstellen
 - [[Ortsband_Glenhaven]]
