@@ -75,6 +75,7 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#TV Firbrook 1848]]
   - [[Buch_der_kleinen_Vereine#Laufclub Wiek]]
+  - [[Buch_der_kleinen_Vereine#Ruderclub Firwater]]
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#Einwohner nach Teilgebieten]]
   - [[Gesellschaftsstruktur#Was junge Familien hält]]

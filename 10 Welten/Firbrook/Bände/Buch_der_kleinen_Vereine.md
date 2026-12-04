@@ -21,7 +21,7 @@
 | 3 | Laufclub Wiek | Sport; Hobbyläufer, kein eingetragener Verein | Fischerwiek | Kapitel 2 |
 | 4 | SC Firbrook | Sport, Wintersport | Nord, Talstation der Seilbahn | Kapitel 2 |
 | 5 | Firbrook Curling Club | Sport | Unterstadt, Arena; Klosterbrunn, Kurparkteich | Kapitel 2 |
-| 6 | Ruderclub | Sport | *(offen)* | *(offen)* |
+| 6 | Ruderclub Firwater | Sport | Außengebiet West, Ostufer der Firwater | Kapitel 2 |
 | 7 | Bergsteiger- und Hüttenverein | Sport, Hütten | *(offen)* | *(offen)* |
 | 8 | Schachclub | Sport | *(offen)* | *(offen)* |
 | 9 | Verein für skandinavische Kultur | Kultur und Brauchtum | *(offen)* | *(offen)* |
@@ -118,3 +118,17 @@ Im Winter der zweitlauteste Verein der Stadt nach den Eishockeyfans. Fast jedes 
 | **Feste Termine** | Bonspiel auf dem Kurparkteich, wenn das Eis trägt, mit Whisky und Dudelsack; Vereinsmeisterschaft im Januar |
 
 Der ruhigste Sport der Stadt und der älteste auf Eis. Wenn der Kurparkteich zufriert und die Stadt das Eis freigibt, kommt der Club mit Besen und Steinen hinaus, und halb Klosterbrunn steht am Ufer.
+
+### Ruderclub Firwater
+
+| | |
+|---|---|
+| **Name** | Ruderclub Firwater |
+| **Gegründet** | 1909, von Lehrern des neuen MacCorquodale-Gymnasiums und jungen Fischern aus der Wiek |
+| **Mitglieder** | rund 180 |
+| **Ort** | Bootshaus am Ostufer der Firwater, westlich der Fischerwiek, über den Feldweg vom Ulfsring (ca. 1,9 km): Holzhaus, rot gestrichen wie die Häuser der Wiek, ca. 30 × 12 m, unten die Bootshalle mit zwei Toren zum Steg, oben der Vereinsraum mit Veranda zum Fluss, davor ein Steg von ca. 20 m |
+| **Vorsitz** | **Pauline Fortin** (40), Lehrerin am MacCorquodale-Gymnasium und Trainerin des Schulruderns |
+| **Was er tut** | Wanderrudern auf der Firwater zwischen der Grenze des Nationalparks am Kranichsee und der Engstelle; Schulrudern mit den MacCorquodale-Schulen; im Winter Ergometer und Krafttraining in der Dreifeldhalle |
+| **Feste Termine** | Anrudern im Mai, wenn das Schmelzwasser abgeflossen ist; Abrudern im Oktober mit Bootstaufe |
+
+Ein stiller Verein am Wasser. Morgens im Nebel liegen die Boote schon auf der Firwater, bevor in der Wiek die ersten Läden öffnen.

@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 992,
+ "naechste": 993,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -9912,6 +9912,16 @@
    "name": "Glenn Rennie",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Glenn Rennie.md",
    "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vorsitz"
+  },
+  {
+   "id": "FB-P-00992",
+   "seit": "2026-12-04",
+   "name": "Pauline Fortin",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Pauline Fortin.md",
+   "geburtsjahr": 1986,
    "zeit": null,
    "status": "aktiv",
    "rolle": "Vorsitz"

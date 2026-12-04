@@ -5050,6 +5050,18 @@ leg = [("ort", P["rot"], "Benannter Ort der Geschichte"), ("rect", P["hgruen"], 
        ("rect", P["ziegel_h"], "bebaute Fläche"), ("rect", P["weg"], "Platzhalter (Sonderbauten, vorgehaltene Gebäudeflächen)"), ("rect", P["papier"], "Platz"),
        ("line", P["kontur"], "Gemeinde- bzw. Gemarkungsgrenze"), ("dash", P["schrift2"], "Gemarkung innerhalb der Stadt"),
        ("line", P["fels"], "Stadtmauer der Altstadt mit Türmen und Toren (Grundriss 1:1)"), ("line", P["bau"], "Höhenlinie"), ("str", P["ziegel_h"], "Bundesstraße"), ("str", P["weg"], "Land-, Pass- und Ringstraße"), ("str", P["papier"], "Hauptstraße (vorläufig)"), ("bahn", P["kontur"], "Bahn, zweigleisig"), ("seil", P["kontur"], "Seilbahn"), ("np", P["gruen"], "Nationalparkgrenze"), ("stg", "#6b3fa0", "Grenze Stadtteil / Außengebiet"), ("tram", P["rot"], "Straßenbahn mit Haltestelle"), ("bus", "#c25e00", "Bus: Linie · Saison · Shuttle"), ("huette", P["rot"], "Hütte; ohne Namen: Unterstand an der Ringstraße; Höhenweg gestrichelt"), ("quelle", P["wasser"], "Quelle mit Rinnsal"), ("tuempel", P["wasser"], "Tümpel"), ("verbau", "#4a3f35", "Lawinen-Stützverbau"), ("galerie", P["kontur"], "Lawinengalerie; Lawinendamm braun")]
+# ---- Bootshaus des Ruderclubs Firwater (Entwurf, Buch der kleinen Vereine): Ostufer der Firwater westlich der Fischerwiek, auf Höhe des Ulfsrings ----
+_bf = _dicht(np.asarray(FLUSS, float), 5.0); _bk = int(np.argmin(np.abs(_bf[:, 1] - 11290))); _bp = _bf[_bk]                       # am Ostufer, rund 100 m nördlich des Feldwegs über den Fluss
+_bt = _bf[min(_bk + 3, len(_bf) - 1)] - _bf[max(_bk - 3, 0)]; _bt = _bt / np.hypot(*_bt)
+_bn = np.array([-_bt[1], _bt[0]]); _bn = _bn if _bn[0] > 0 else -_bn             # Normale nach Osten
+_bw = float(np.degrees(np.arctan2(_bt[1], _bt[0])))
+_bc = _bp + _bn * (14 + 4 + 6)                                                   # Flussmitte + halbe Breite + Uferstreifen + halbe Tiefe
+w(f'<path d="{poly_d(rect(_bc[0], _bc[1], 30, 12, np.radians(_bw)))}" fill="#b5442e" stroke="{P["kontur"]}" stroke-width="1"/><!-- Bootshaus Ruderclub Firwater 30 x 12 m (Entwurf), Holzhaus rot gestrichen, Bootshalle mit zwei Toren zum Steg, Vereinsraum mit Veranda -->')
+_bs0 = _bp + _bn * 14; _bs1 = _bs0 - _bn * 6
+_bs2 = _bs1 + _bt * 10; _bs3 = _bs1 - _bt * 10
+w(f'<path d="M{_bs2[0]:.1f},{_bs2[1]:.1f} L{_bs3[0]:.1f},{_bs3[1]:.1f}" stroke="#8a6a44" stroke-width="2.5"/><!-- Steg Ruderclub Firwater ca. 20 m (Entwurf) -->')
+txt(_bc[0] + 25, _bc[1] - 18, "Bootshaus Ruderclub", 11, P["schrift"], anchor="start")
+print("BOOTSHAUS", round(_bc[0]), round(_bc[1]))
 w(f'<g transform="translate(24500,1200)"><rect x="-200" y="-450" width="6600" height="{len(leg)*300+650}" fill="{P["papier"]}" fill-opacity="0.92" stroke="{P["kontur"]}" stroke-width="12"/>')
 w(f'<text x="0" y="-130" font-family="Georgia, serif" font-size="200" font-weight="bold" fill="{P["schrift"]}">Legende · Stufen a–c · Stufe d (Grenzen)</text>')
 for i, (k, c, t_) in enumerate(leg):

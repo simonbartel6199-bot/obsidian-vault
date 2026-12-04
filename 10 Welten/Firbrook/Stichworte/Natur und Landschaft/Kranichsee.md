@@ -45,6 +45,8 @@ See, ca. 2,2 km² · Nordwesten des Kessels, ca. 996 m
   - [[Bauwerksbuch_Burg#3.18 · Jugendherberge]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Altwiek]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Ruderclub Firwater]]
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#1 · Wie Gebirge und Tal entstanden]]

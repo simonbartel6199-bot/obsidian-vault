@@ -187,6 +187,7 @@
 | St.-Patrick's-Spiel: Heimspiel im St.-Patrick's-Trikot | das Heimspiel, das dem 17. März am nächsten liegt | Stadion | Firbrook Athletic 1900 | Vereinsbuch Fußball 3 |
 | Obstblüte | Mitte Mai im Tal, auf der Burg eine Woche später | Dörfer, Burg | — | NK, BWB Burg 3.21 |
 | Schauturnen | im Frühjahr *(Tag offen)* | Dreifeldhalle der MacCorquodale-Schulen (ST-27) | TV Firbrook 1848 | Buch der kleinen Vereine |
+| Anrudern | im Mai, wenn das Schmelzwasser abgeflossen ist *(Tag offen)* | Bootshaus an der Firwater | Ruderclub Firwater | Buch der kleinen Vereine |
 
 ### Sommer
 
@@ -229,6 +230,7 @@
 | Mitgliederversammlung Firbrook Athletic 1900 e. V., danach Hauptversammlung der AG | Herbst *(Tag offen)* | *(Ort offen)* | Firbrook Athletic 1900 | Vereinsbuch Fußball 5 |
 | NFL-Draft | nach dem Finale der Playoffs | *(Ort offen)* | National Football League | Ligenband 1 |
 | Skibörse | im November *(Tag offen)* | Talstation der Seilbahn (ST-46) | SC Firbrook | Buch der kleinen Vereine |
+| Abrudern mit Bootstaufe | im Oktober *(Tag offen)* | Bootshaus an der Firwater | Ruderclub Firwater | Buch der kleinen Vereine |
 
 ---
 
