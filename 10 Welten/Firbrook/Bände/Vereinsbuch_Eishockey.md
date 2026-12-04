@@ -290,6 +290,49 @@ Die Ospreys ziehen fast immer weit hinten, weil sie in der Hauptrunde oben stehe
 | **Rivale** | **Fort Bellamy Voyageurs**, Rekordmeister der MLH; schlugen die Ospreys in zwei der vier Finals und in zwei Halbfinals |
 | **Fanfreundschaft** | **Port Lismore Pirates**; Hafenarbeiter und Bergleute, beide Kurven Arbeiterkurven (wie im Fußball zwischen Firbrook Athletic und Port Lismore United) |
 
+### Stimmung bei Heimspielen
+
+**Der Grundton.** Eishockey in Candlewick ist laut, schnell und körperlich, und die Halle ist es auch. Die Night Shift singt das ganze Spiel über, und die übrige Halle geht mit jedem Wechsel, jedem Check und jedem Schuss mit. Gefeiert wird harte Arbeit: ein geblockter Schuss, ein gewonnener Zweikampf an der Bande, ein Check, der den Gegner vom Puck trennt.
+
+**Die Kurve.** Die Westkurve steht in Violett und Gold, Schulter an Schulter. Die Vorsänger der Night Shift stehen mit dem Megafon am Plexiglas, die Trommeln geben den Takt. Die Kurve singt lange Dauergesänge, kurze Schlachtrufe und Lieder zum Springen, und manche Lieder wandern über die ganze Halle. Zu großen Spielen gibt es eine Choreografie, oft mit der Grubenlampe oder dem Fischadler.
+
+**Vereinshymne „Light the Lamps“:** gesungen vor dem ersten Bully und nach jedem Heimsieg, die ganze Halle mit erhobenem Schal. Text:
+
+> *1.* Down the shaft at Candlewick, where the dark is deep and old,
+> we went down with lamp and hammer for the silver in the cold.
+> On the third Sunday of Advent, when the mountain shook and cried,
+> there were brothers in the Night Shift, and we sing for those who died.
+>
+> *Refrain:* So light the lamps, let them shine on the ice,
+> violet and gold, we will pay any price!
+> From the shaft to the sky, where the osprey flies free,
+> Glück auf, Candlewick, you and me!
+>
+> *2.* When the whistle calls the morning and the cage comes up to light,
+> every face is black with labour, every heart is burning bright.
+> And we carry on our shoulders what the fathers carried too,
+> for the mountain and the valley, for the eleven and for you.
+>
+> *Refrain*
+
+**Torlied „Fire in the Hole“:** nach der Grubensirene eine kurze Melodie mit Trommeln; in ihrer Pause ruft die ganze Halle „Fire in the hole!“, den Warnruf der Bergleute vor der Sprengung, dann setzt die Musik wieder ein.
+
+**Vor dem ersten Bully.** Nach dem Einlauf mit dem Fischadler wird die Halle wieder hell. Die ganze Halle singt mit erhobenen Schals „Light the Lamps“. Beim letzten Ton bricht der Lärm los und hält an, bis der Puck fällt. Bei der Aufstellung nennt der Hallensprecher die Vornamen, die Halle brüllt die Nachnamen und ruft am Ende gemeinsam „Glück auf!“.
+
+**Tore.** Nach jedem Tor heult die Grubensirene, dann folgt das Torlied „Fire in the Hole“. Der Sprecher ruft Vornamen und Nummer des Torschützen, die Halle den Nachnamen. Wirft jemand drei Tore in einem Spiel, fliegen Mützen aufs Eis.
+
+**Das Spiel.** Jeder harte Check wird mit Gebrüll begrüßt, jeder geblockte Schuss mit Beifall. Muss ein Gegner auf die Strafbank, verabschiedet ihn die Halle, und im Überzahlspiel singt die Kurve lauter. In Unterzahl wird jeder befreite Puck gefeiert. Bei einer Schlägerei steht die ganze Halle.
+
+**Die Drittelpausen.** Davy fährt auf Schlittschuhen über das Eis, Kinder spielen auf der Eisfläche kleine Spiele, die Halle holt sich Bier und Pasties.
+
+**Die Schlussminuten.** Ist es knapp, steht die ganze Halle. Nimmt der Gegner den Torwart vom Eis, wird jeder Befreiungsschlag gefeiert wie ein Tor. Die letzten zehn Sekunden zählt die Halle laut mit.
+
+**Nach dem Spiel.** Die Mannschaft fährt nach jedem Spiel vor die Westkurve und hebt die Schläger, auch nach Niederlagen. Nach einem Sieg singen Mannschaft und Kurve gemeinsam „Light the Lamps“.
+
+**Play-offs.** In den Play-offs trägt die ganze Halle Violett. Bei Auswärtsspielen ist der Vorplatz der Arena voll, und das Spiel läuft auf der Fassade. In Candlewick hängen Fischadlerfahnen an den Häusern der Main Street, und in den Pubs läuft nur Eishockey.
+
+**Der Spieltag.** Die Night Shift trifft sich auf dem Vorplatz der Arena, die Fans aus Candlewick kommen mit Bussen und Sonderzügen. In Candlewick grüßt man sich an Spieltagen schon morgens mit „Glück auf!“.
+
 ## Kapitel 11 · Erfolge und Rekorde
 
 **Titel und Platzierungen**

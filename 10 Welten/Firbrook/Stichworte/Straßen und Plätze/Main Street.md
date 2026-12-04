@@ -51,3 +51,5 @@ Hauptstraße am Nordufer, 8 m
   - [[Stadtband#Umland]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
+- [[Vereinsbuch_Eishockey]]
+  - [[Vereinsbuch_Eishockey#Stimmung bei Heimspielen]]
