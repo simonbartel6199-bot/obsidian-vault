@@ -256,6 +256,7 @@ Der Firbrook HK ist kleiner als Firbrook Athletic und schlanker gebaut: Die Prof
 - **Fankurve:** die Westkurve der Arena vor der Glasfront, bei Handballspielen in Blau und Orange.
 - **Fanclub „Nordlys“:** der größte Fanclub, gegründet in den 1990er-Jahren, mit Trommeln und Fahnen; *Nordlys* ist norwegisch und dänisch für Nordlicht. Treffpunkt ist das Gasthaus Zum Netz.
 - **Einlauf:** Die Halle ist dunkel, über die LED-Bänder ziehen Nordlichtbänder in Orange und Weiß, dann geht das Licht in Blau an.
+- **Maskottchen · Glimt:** ein Polarfuchs im Kostüm mit Schweif in Orange und Weiß. Beim Einlauf erzählt er den Kindern die alte Sage aus dem Norden, nach der ein Fuchs mit seinem Schweif Funken in den Himmel schlägt und so das Nordlicht entsteht; bei jedem Tor schwenkt er den Schweif mit leuchtenden Bändern.
 - **Gesang:** Nach jedem Heimsieg singen Mannschaft und Kurve gemeinsam ein altes Lied der Fischer aus der Wiek auf Hochdeutsch, **„Hol ein das Netz“**; der Titel erinnert an die Netzmacherinnen und das Gasthaus Zum Netz.
 
 > Wir fuhren aus vor Tag und Tau,

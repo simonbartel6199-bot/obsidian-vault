@@ -357,6 +357,7 @@ Die Stehtribüne in der Ostkurve, innen hinter der gläsernen Ostfassade des Sta
 - **Fanclubs:** rund **60** eingetragene Fanclubs im Tal und darüber hinaus, etwa in jedem Viertel und jedem Dorf; der älteste, die „Old Sleepers“, wurde von Bahnarbeitern gegründet.
 - **Choreografien:** zu den großen Spielen über die ganze Kurve, oft mit Laterne und Gleis; beim Weihnachtsspiel eine Kurve aus Kerzenlicht.
 - **Der 12. Mann:** Die Nummer 12 ist für die Fans gesperrt. In der Mitte der ersten Reihe der Ostkurve steht ein roter Klappsitz mit der 12, der immer leer bleibt; auf den Schals der Fanabteilung steht die 12.
+- **Maskottchen · Funzel:** eine lebende Laterne im Kostüm, mit Spitzdach, Armen und Beinen, das Glas in warmem Gelb wie im Wappen. Funzel geht beim Einlauf an und vor dem Anpfiff aus; Kinder dürfen an ihr klopfen, damit sie wieder leuchtet.
 
 ### Lieder und Rituale
 
