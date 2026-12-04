@@ -24833,6 +24833,8 @@ Stadtgebiet 100.0 km² (Grenze bei geglätteter Höhe 1035 m) -->
 <text x="4000" y="-60" font-family="Georgia, serif" font-size="150" text-anchor="middle" fill="#1a1a1a">4 km</text>
 <text x="5000" y="-60" font-family="Georgia, serif" font-size="150" text-anchor="middle" fill="#1a1a1a">5 km</text>
 <text x="0" y="340" font-family="Georgia, serif" font-size="130" fill="#5a584f">Maßstab 1 : 1 · 1 Einheit = 1 m · Höhenlinien 100 m (Tal 50 m)</text></g>
+<path d="M12937,12945 L12955,12945 L12955,12955 L12937,12955 Z" fill="#5c5442" stroke="#2a2622" stroke-width="0.8"/><!-- Vereinsheim Kleingartenverein Firbrook 18 x 10 m, Fachwerk wie die Lauben (Entwurf) -->
+<text x="12946" y="12938" font-family="Georgia, serif" font-size="7" fill="#1a1a1a" font-weight="normal" text-anchor="middle" stroke="#f4f1ea" stroke-width="1" paint-order="stroke">Vereinsheim</text>
 <path d="M7635,11257 L7659,11275 L7652,11284 L7628,11266 Z" fill="#b5442e" stroke="#2a2622" stroke-width="1"/><!-- Bootshaus Ruderclub Firwater 30 x 12 m (Entwurf), Holzhaus rot gestrichen, Bootshalle mit zwei Toren zum Steg, Vereinsraum mit Veranda -->
 <path d="M7641.7,11289.2 L7625.8,11277.1" stroke="#8a6a44" stroke-width="2.5"/><!-- Steg Ruderclub Firwater ca. 20 m (Entwurf) -->
 <text x="7668" y="11252" font-family="Georgia, serif" font-size="11" fill="#1a1a1a" font-weight="normal" text-anchor="start" stroke="#f4f1ea" stroke-width="1" paint-order="stroke">Bootshaus Ruderclub</text>
