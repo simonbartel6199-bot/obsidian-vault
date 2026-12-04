@@ -137,7 +137,7 @@ Grafik: `Trikot_StPatricks_Firbrook_Athletic.svg`, Quelltext im Anhang „Grafik
 - **Anlass:** St.-Patrick's-Spiel um den 17. März (siehe Terminregister).
 - **Trikot:** Tannengrün #1e4d2b, die Farbe der Stadt; V-Ausschnitt, Ärmelbündchen und Seitenstreifen in Vereinsrot #bb0000; Wappen in Lärchengold auf der linken Brust.
 - **Muster:** Ton in Ton in dunklerem Tannengrün #163a20, im Wechsel Kleeblätter und keltische Knoten über das ganze Trikot, auch hinter der Nummer (ΔL ≈ 8, erlaubt).
-- **Schrift:** Spielername, Nummer und „Firbrook Athletic“ in Lärchengold #c9a227, Uncial Antiqua (Gold auf Grün ΔL ≈ 40), Schrift „Lombardy Personal Use 3“.
+- **Schrift:** Spielername, Nummer und „Firbrook Athletic“ in Lärchengold #c9a227 (Gold auf Grün ΔL ≈ 40), Schrift „Lombardy Personal Use 3“.
 - **Hose und Stutzen:** Tannengrün mit roten Seitenstreifen, rotem Bund und roten Umschlägen.
 - **Farbe:** Stadtfarben statt Vereinsfarben; Ausnahme als Sondertrikot.
 
