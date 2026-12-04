@@ -603,7 +603,7 @@
   "name": "Dirk Tator",
   "alter": 55,
   "rolle": "Dirigent der Blaskapelle",
-  "text": "Schreiner im Hauptberuf, leitet die Blaskapelle des Dorfs, die bei jedem Fest auf dem Anger spielt, und duldet bei der Probe keinen Ton zu spät. Den Witz über seinen Namen haben ihm die Musiker auf ein Schild an den Probenraum geschrieben, und er hat es hängen lassen.",
+  "text": "Schreiner im Hauptberuf, leitet die Blaskapelle des Dorfs, die über seiner Werkstatt probt und bei jedem Fest auf dem Anger spielt, und duldet bei der Probe keinen Ton zu spät. Den Witz über seinen Namen haben ihm die Musiker auf ein Schild an den Probenraum geschrieben, und er hat es hängen lassen.",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Gassen",
   "kopf": [
@@ -6195,6 +6195,36 @@
    "Pfadfinderstamm Firbrook"
   ],
   "zeile": 359,
+  "art": "zelle"
+ },
+ {
+  "name": "Glenna Li",
+  "alter": 34,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Blaskapelle Neelville",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 6 · Chöre und Musik",
+   "Blaskapelle Neelville"
+  ],
+  "zeile": 375,
+  "art": "zelle"
+ },
+ {
+  "name": "Dirk Tator",
+  "alter": 55,
+  "rolle": "Dirigent",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Blaskapelle Neelville",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 6 · Chöre und Musik",
+   "Blaskapelle Neelville"
+  ],
+  "zeile": 376,
   "art": "zelle"
  },
  {

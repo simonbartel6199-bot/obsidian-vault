@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1005,
+ "naechste": 1006,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -3409,7 +3409,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Dirk Tator.md",
    "geburtsjahr": 1971,
    "zeit": null,
-   "rolle": "Dirigent der Blaskapelle; Gassen",
+   "rolle": "Dirigent der Blaskapelle; Dirigent; Gassen",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -10042,6 +10042,16 @@
    "name": "Conán Gosselin",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Conán Gosselin.md",
    "geburtsjahr": 2000,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vorsitz"
+  },
+  {
+   "id": "FB-P-01005",
+   "seit": "2026-12-04",
+   "name": "Glenna Li",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Glenna Li.md",
+   "geburtsjahr": 1992,
    "zeit": null,
    "status": "aktiv",
    "rolle": "Vorsitz"

@@ -37,7 +37,7 @@
 | 19 | Käsergilde vom Tal | Natur und Land | Höfe reihum, Herbstmarkt | Kapitel 4 |
 | 20 | Landfrauen Firbrook und Tal | Natur und Land | Dorfgemeinschaftshäuser reihum | Kapitel 4 |
 | 21 | Pfadfinderstamm Firbrook | Jugend | Stammesheim in der Unterstadt | Kapitel 5 |
-| 22 | Blaskapelle Neelville | Chöre und Musik; Dirigent Dirk Tator | Neelville | Ortsband Neelville, Terminregister |
+| 22 | Blaskapelle Neelville | Chöre und Musik | Neelville, Probenraum über der Schreinerei Tator | Kapitel 6 |
 | 23 | Kirchenchor der Unterstadt | Chöre und Musik; Leiterin Nerys Bowen | Unterstadt | Buch der Menschen Firbrook |
 | 24 | Kirchenchor Neelville | Chöre und Musik; Organist und Chorleiter Gregor Janisch | Neelville | Buch der Menschen Dörfer |
 | 25 | Stammtisch der Fischerfamilien | Gruppen und Runden; Gasthaus Zum Netz | Fischerwiek | Viertelband West |
@@ -361,3 +361,20 @@ Valerie Butler hat den Hof von ihrem Mann übernommen, als er lieber Lkw fahren 
 | **Feste Termine** | Friedenslicht im Advent; Sommerlager in den Ferien; Georgstag im April |
 
 Conán Gosselin studiert und organisiert nebenher alles, vom Gruppenplan bis zum letzten Hering im Sommerlager. Seine Mutter fragt jedes Jahr, ob er nicht lieber für die Prüfungen lernen sollte.
+
+## Kapitel 6 · Chöre und Musik
+
+### Blaskapelle Neelville
+
+| | |
+|---|---|
+| **Name** | Musikverein Blaskapelle Neelville |
+| **Gegründet** | 1891 |
+| **Mitglieder** | rund 45 Aktive, dazu eine Jugendkapelle mit etwa 20 Kindern |
+| **Ort** | Probenraum über der Schreinerei Tator am Anger; gespielt wird bei jedem Fest auf dem Anger |
+| **Vorsitz** | **Glenna Li** (34), Grundschullehrerin in Neelville, Klarinette |
+| **Dirigent** | Dirk Tator (55) |
+| **Was sie tut** | Marschmusik bei Umzügen und beim Almabtrieb; Frühschoppen auf dem Anger; Adventskonzert; Turmblasen an Heiligabend; Ausbildung der Jugendkapelle |
+| **Feste Termine** | Frühjahrskonzert; Almabtrieb im September; Adventskonzert; Turmblasen an Heiligabend |
+
+Glenna Li hat die Jugendkapelle von sechs auf zwanzig Kinder gebracht, indem sie jedem Erstklässler ein Instrument in die Hand drückte, bevor die Eltern widersprechen konnten. Seit sie Vorsitzende ist, sitzt in jeder Probe mindestens ein Kind auf der Bank und wartet auf seinen Einsatz.

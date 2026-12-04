@@ -134,7 +134,7 @@ Vidal kauft den Käse bei den Eks, Fournier bedient bei ihr. Janisch spielt in d
 
 *die sieben Gassen und der äußere Dorfweg, Häuser giebelständig mit Vorgärten, Stadel und Holzlegen dahinter*
 
-**Dirk Tator (55), Dirigent der Blaskapelle** — Schreiner im Hauptberuf, leitet die Blaskapelle des Dorfs, die bei jedem Fest auf dem Anger spielt, und duldet bei der Probe keinen Ton zu spät. Den Witz über seinen Namen haben ihm die Musiker auf ein Schild an den Probenraum geschrieben, und er hat es hängen lassen.
+**Dirk Tator (55), Dirigent der Blaskapelle** — Schreiner im Hauptberuf, leitet die Blaskapelle des Dorfs, die über seiner Werkstatt probt und bei jedem Fest auf dem Anger spielt, und duldet bei der Probe keinen Ton zu spät. Den Witz über seinen Namen haben ihm die Musiker auf ein Schild an den Probenraum geschrieben, und er hat es hängen lassen.
 
 **Aurélie Dupuis (44), Lüftlmalerin** — erneuert die Wandmalereien an den Häusern, Heilige, Sonnenuhren und Erntebilder, und malt jedes Jahr ein Haus neu, immer nach den alten Vorlagen. Hat das Wandbild am Feuerwehrhaus aufgefrischt und dafür von der Wehr ein Fass Bier bekommen.
 

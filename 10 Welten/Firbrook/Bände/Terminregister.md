@@ -37,7 +37,7 @@
 | Übungsabend Dorfwehr Glenhaven | jeden zweiten Mittwoch ab 19:30 | Feuerwehrhaus Glenhaven | Dorfwehr Glenhaven | Ortsband Glenhaven 5 |
 | Übungsabend Dorfwehr Neelville | jeden zweiten Montag ab 19:30 | Feuerwehrhaus Neelville | Dorfwehr Neelville | Ortsband Neelville 5 |
 | Übungsabend Dorfwehr Candlewick | jeden zweiten Donnerstag ab 19:30 | Feuerwehrhaus Candlewick | Dorfwehr Candlewick | Ortsband Candlewick 5 |
-| Probe Blaskapelle Neelville | *(offen)* | Probenraum *(offen)* | Blaskapelle (Dirk Tator) | Buch der Menschen der Dörfer |
+| Probe Blaskapelle Neelville | *(offen)* | Probenraum über der Schreinerei Tator am Anger | Blaskapelle Neelville | Buch der Menschen der Dörfer, Buch der kleinen Vereine |
 | Rollende Praxis | montags und donnerstags Glenhaven, dienstags und freitags Neelville, mittwochs Candlewick, nachmittags | Dörfer | Dr. Valérie Côté, Hausärztin im Versorgungszentrum Kirchacker | Ortsband Glenhaven 4, Buch der Menschen (Kirchacker) |
 | Führung durchs Brauhaus des Klosters | samstags | Kloster, Brauhaus | Abtei St. Johannes | Viertelband Klosterbrunn 9 |
 | Fiddle im Saloon | freitags abends | Candlewick, Hotel mit Saloon-Bar | Alasdair Ross | Buch der Menschen der Dörfer (Candlewick) |
@@ -170,6 +170,8 @@
 | Barbaratag mit dem Licht am Mundloch | 4. Dezember | Candlewick, Mundloch des Alten Bergwerks (BS-02) | Grubenverein Candlewick | Buch der kleinen Vereine |
 | Adventsstand mit Plätzchen und Stollen | im Advent | Weihnachtsmarkt | Landfrauen Firbrook und Tal | Buch der kleinen Vereine |
 | Friedenslicht | im Advent *(Tag offen)* | Kathedrale | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
+| Adventskonzert der Blaskapelle | im Advent *(Tag offen)* | Neelville *(Ort offen)* | Blaskapelle Neelville | Buch der kleinen Vereine |
+| Turmblasen der Blaskapelle | 24. Dezember | Neelville *(Ort offen)* | Blaskapelle Neelville | Buch der kleinen Vereine |
 
 ### Winter
 
@@ -212,6 +214,7 @@
 | Schwarmsaison mit Notruf für Bienenschwärme | Mai und Juni | Stadt und Dörfer | Imkerverein Firbrook und Tal | Buch der kleinen Vereine |
 | Gildentag der Käsergilde | im Frühjahr *(Tag offen)* | reihum auf einem Hof, abwechselnd Vorland, Kessel, Stadt | Ehrbare Käsergilde vom Tal | Buch der kleinen Vereine |
 | Georgstag der Pfadfinder | im April *(Tag offen)* | Stammesheim in der Unterstadt | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
+| Frühjahrskonzert der Blaskapelle | im Frühjahr *(Tag offen)* | Neelville *(Ort offen)* | Blaskapelle Neelville | Buch der kleinen Vereine |
 
 ### Sommer
 
@@ -281,7 +284,7 @@
 | Gemeinsame Übung Vegetationsbrand der Stadt- und Dorfwehren, jährlich | *(offen)* | Feuerwehr und Dorfwehren | OB Fw 2 |
 | Gottesdienste an den hohen Festen (Ostern, Pfingsten, Weihnachten) mit dem ganzen Hauptgeläut | Kathedrale | Kathedrale | BWB Kathedrale |
 | Burgfest mit Markt und Ritterspielen *(Termin offen)* | Burghof der Ruine *Caisteal Nèill*, Neelville | Nadège Roussel und Amaury Fitz-Néel | Ortsband Neelville 6, Buch der Menschen der Dörfer |
-| Auftritte der Blaskapelle Neelville | bei jedem Fest auf dem Anger | Anger, Neelville | Blaskapelle (Dirk Tator) | Ortsband Neelville 6 |
+| Auftritte der Blaskapelle Neelville | bei jedem Fest auf dem Anger | Anger, Neelville | Blaskapelle Neelville | Ortsband Neelville 6, Buch der kleinen Vereine |
 
 ---
 
