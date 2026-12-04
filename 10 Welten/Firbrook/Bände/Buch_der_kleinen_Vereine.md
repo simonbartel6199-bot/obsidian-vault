@@ -42,7 +42,7 @@
 | 24 | Kirchenchor Neelville | Chöre und Musik | Neelville, Kirche am Anger | Kapitel 6 |
 | 25 | Stammtisch der Fischerfamilien | Gruppen und Runden | Fischerwiek, Gasthaus Zum Netz | Kapitel 7 |
 | 26 | Stammtisch der Ehemaligen | Gruppen und Runden | Altstadt, Gasthaus an der Salzbrücke | Kapitel 7 |
-| 27 | Stammtisch der Feuerwehrleute | Gruppen und Runden; nach der Übung | Ost | Viertelband Ost |
+| 27 | Stammtisch der Feuerwehrleute | Gruppen und Runden | Ost, Wirtshaus am Eannaplatz | Kapitel 7 |
 
 ## Kapitel 2 · Sport
 
@@ -436,3 +436,16 @@ Tessa Nissen hat den Platz ihres Großvaters geerbt und mit ihm die Pflicht, jed
 | **Was er tut** | trifft sich jeden ersten Donnerstag im Monat; liest die Ratsprotokolle vor und kommentiert sie; schickt jedes Jahr einen Brief an den Bürgermeister mit allem, was früher besser geregelt war |
 
 Montague Richardson bezahlt jeden ersten Donnerstag die erste Runde und schreibt sie in ein kleines Heft. Seit 2011 rechnet er damit vor, dass der Stammtisch die Stadt weniger gekostet hat als jeder Ausschuss.
+
+### Stammtisch der Feuerwehrleute
+
+| | |
+|---|---|
+| **Name** | Stammtisch der Feuerwehrleute |
+| **Gegründet** | 1885, im Jahr des Schlauchturms |
+| **Mitglieder** | wer nach der Übung noch Durst hat; meist 15 bis 25 aus der Freiwilligen Feuerwehr |
+| **Ort** | Wirtshaus am Eannaplatz, der lange Tisch hinten links, über dem ein alter Feuerwehrhelm hängt |
+| **Vorsitz** | **Giulia Rossi** (48), Hauptlöschmeisterin, seit 1990 in der Wehr |
+| **Was er tut** | sitzt dienstags nach der Übung zusammen; bespricht die Übung zum zweiten Mal, diesmal ehrlich; sammelt für die Kinderfeuerwehr in einem alten Strahlrohr auf dem Tisch |
+
+Giulia Rossi sitzt seit 36 Jahren am selben Tisch und hat jeden Wirt seit 1990 überlebt. Wer zum ersten Mal mitkommt, bekommt von ihr das erste Bier und die erste Geschichte. Die Geschichte ist jedes Mal eine andere, das Bier immer dasselbe.

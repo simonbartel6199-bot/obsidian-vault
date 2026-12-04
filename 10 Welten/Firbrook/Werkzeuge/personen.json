@@ -6318,6 +6318,21 @@
   "art": "zelle"
  },
  {
+  "name": "Giulia Rossi",
+  "alter": 48,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Stammtisch der Feuerwehrleute",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 7 · Gruppen und Runden",
+   "Stammtisch der Feuerwehrleute"
+  ],
+  "zeile": 448,
+  "art": "zelle"
+ },
+ {
   "name": "Ivy Cormier",
   "alter": 49,
   "rolle": "Hauptbrandmeisterin",
@@ -11246,7 +11261,7 @@
   "name": "Giulia Rossi",
   "alter": 48,
   "rolle": ". Seit 1990 dabei, 36 Jahre, Stufe 1, AL·EX 015; Hauptlöschmeisterin, Truppführerin, Maschinistin, Sanitätsdienst.",
-  "text": "Mittelgroß und aufrecht, ovales Gesicht mit Lachfalten um die Augen, dunkle Haare zum Bob, die ersten grauen Fäden lässt sie stehen. Buchhalterin bei einem Handwerksbetrieb in Kirchacker, verheiratet, ein Kind, wohnt in Kirchacker; ihre Schwiegermutter Annunziata ist in der Ehrenabteilung. Erfahrenste im harten Kern außerhalb der Führung; führt die Kasse der Wehr und die des Fördervereins in zwei verschiedenen Ordnern, die niemand verwechseln darf.",
+  "text": "Mittelgroß und aufrecht, ovales Gesicht mit Lachfalten um die Augen, dunkle Haare zum Bob, die ersten grauen Fäden lässt sie stehen. Buchhalterin bei einem Handwerksbetrieb in Kirchacker, verheiratet, ein Kind, wohnt in Kirchacker; ihre Schwiegermutter Annunziata ist in der Ehrenabteilung. Erfahrenste im harten Kern außerhalb der Führung; führt die Kasse der Wehr und die des Fördervereins in zwei verschiedenen Ordnern, die niemand verwechseln darf. Führt den Stammtisch der Feuerwehrleute im Wirtshaus am Eannaplatz.",
   "band": "Personenband_Feuerwehr",
   "abschnitt": "Weitere im harten Kern",
   "kopf": [
