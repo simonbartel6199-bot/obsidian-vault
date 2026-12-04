@@ -18,7 +18,7 @@
 |---|---|---|---|---|
 | 1 | TV Firbrook 1848 | Sport, Breitensport | Fischerwiek, Unterstadt, Klosterbrunn | Kapitel 2 |
 | 2 | FC Klosterbrunn | Sport | Klosterbrunn, Leichtathletik- und Breitensportstadion | Kapitel 2 |
-| 3 | Laufclub | Sport; Hobbyläufer, kein eingetragener Verein; mit dem Lauftreff donnerstags auf dem Sportplatz der Fischerwiek (Jan G. Sund) | Fischerwiek | *(offen)* |
+| 3 | Laufclub Wiek | Sport; Hobbyläufer, kein eingetragener Verein | Fischerwiek | Kapitel 2 |
 | 4 | Wintersportverein | Sport | *(offen)* | *(offen)* |
 | 5 | Curlingclub | Sport | *(offen)* | *(offen)* |
 | 6 | Ruderclub | Sport | *(offen)* | *(offen)* |
@@ -74,3 +74,18 @@ Der älteste Verein der Stadt. Aus ihm gingen die Feuerwehr von 1862 und, zur H�
 | **Feste Termine** | Sommerturnier der Freizeitmannschaften im Stadion |
 
 Der kleine Verein der Stadt, gegründet von Arbeitern, die bei Athletic nicht unterkamen. Sonntags stehen hundert Zuschauer an der Bande, es gibt Würstchen vom Grill, und gelegentlich kommt ein Profi von Athletic vorbei, der hier als Kind gespielt hat.
+
+### Laufclub Wiek
+
+| | |
+|---|---|
+| **Name** | Laufclub Wiek, im Viertel nur „die Sechs-Uhr-Läufer“ |
+| **Gegründet** | 2011, aus der Runde von Jan G. Sund |
+| **Form** | lose Gruppe, kein eingetragener Verein, kein Beitrag |
+| **Teilnehmer** | rund 60, an einem Donnerstag meist 20 bis 30 |
+| **Ort** | Sportplatz der MacCorquodale-Schulen (GF ST-27); Strecke über den Bootsweg bis zum Wiekenahorn und zurück |
+| **Leitung** | **Jan G. Sund** (40), Lauftrainer |
+| **Was er tut** | Lauftreff donnerstags auf dem Sportplatz; jeden Morgen um sechs der Lauf von Sunds Haustür aus, für alle, die mitwollen; einmal im Jahr gemeinsam beim Kurpark-Lauf |
+| **Feste Termine** | Lauftreff donnerstags; Silvesterlauf auf dem Bootsweg |
+
+Hier läuft, wer nicht schnell sein will: Rentner, Mütter mit Laufwagen, Lehrer nach der Konferenz. Wer zu schnell wird, den schickt Sund zum Turnverein.

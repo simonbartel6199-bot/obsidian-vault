@@ -32,5 +32,6 @@ Kurpark-Lauf durch den Kurpark und über den Bannasteig zur Quelle
   - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#TV Firbrook 1848]]
+  - [[Buch_der_kleinen_Vereine#Laufclub Wiek]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#5 · Grün und Freiflächen]]

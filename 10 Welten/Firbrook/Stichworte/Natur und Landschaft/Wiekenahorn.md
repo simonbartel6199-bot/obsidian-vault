@@ -37,6 +37,8 @@ Ein alter Bergahorn mit Bank am Ende des Bootswegs an der Firwater im Außengebi
   - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
   - [[Buch_der_Menschen_Firbrook#Schulzentrum]]
   - [[Buch_der_Menschen_Firbrook#Am Stadtrand]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Laufclub Wiek]]
 - [[Natur-und-Klimaband]]
   - [[Natur-und-Klimaband#2.5 Schutzgebiete]]
 - [[Viertelband_Nordwest]]

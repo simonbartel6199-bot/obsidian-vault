@@ -42,6 +42,7 @@
 | Führung durchs Brauhaus des Klosters | samstags | Kloster, Brauhaus | Abtei St. Johannes | Viertelband Klosterbrunn 9 |
 | Fiddle im Saloon | freitags abends | Candlewick, Hotel mit Saloon-Bar | Alasdair Ross | Buch der Menschen der Dörfer (Candlewick) |
 | Malteser Jugend | jeden zweiten Freitag nachmittags, außer in den Schulferien | Standort des Katastrophenschutzes | Malteser | OB RD 8, 11 |
+| Lauftreff | donnerstags | Sportplatz der MacCorquodale-Schulen (ST-27) | Laufclub Wiek (Jan G. Sund) | Buch der Menschen, Buch der kleinen Vereine |
 
 ### Monatlich und vierteljährlich
 
@@ -155,6 +156,7 @@
 | Lucia-Spiel: Heimspiel im Lucia-Trikot | das Heimspiel, das dem 13. Dezember am nächsten liegt; geht dem Nordlicht-Spiel vor, wenn beide auf dasselbe Spiel fallen | Arena | Firbrook HK | Vereinsbuch Handball 3 |
 | Nordlicht-Spiel: Heimspiel im Nordlicht-Trikot zur längsten Nacht | das Heimspiel, das dem 21. Dezember am nächsten liegt | Arena | Firbrook HK | Vereinsbuch Handball 3 |
 | Weihnachtsturnen der Kinder | im Advent *(Tag offen)* | Dreifeldhalle der MacCorquodale-Schulen (ST-27) | TV Firbrook 1848 | Buch der kleinen Vereine |
+| Silvesterlauf auf dem Bootsweg | 31. Dezember *(Uhrzeit offen)* | Fischerwiek, Bootsweg | Laufclub Wiek | Buch der kleinen Vereine |
 
 ### Winter
 

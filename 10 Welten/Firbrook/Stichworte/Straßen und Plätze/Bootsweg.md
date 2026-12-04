@@ -33,3 +33,7 @@ der Weg von der Altwiek nach Westen, erst als Wohnstraße durch die Bunte Reihe 
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Altwiek]]
   - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Laufclub Wiek]]
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]
