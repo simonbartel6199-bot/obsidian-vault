@@ -167,6 +167,7 @@
 | Nachtwache und Ritterschlag | längste Nacht, 21. Dezember | Kapelle der Burg | Ritterschaft vom Burghügel | Buch der kleinen Vereine, BWB Burg |
 | Krippenspiel der Laienbühne | an den Adventswochenenden | Festsaal der Burg | Laienbühne Firbrook | Buch der kleinen Vereine |
 | Lichter in den Arkaden des Roten Turms, Turm geöffnet | im Advent *(Tage offen)* | Roter Turm (ST-54) | Turmverein | GF ST-54, Buch der kleinen Vereine |
+| Barbaratag mit dem Licht am Mundloch | 4. Dezember | Candlewick, Mundloch des Alten Bergwerks (BS-02) | Grubenverein Candlewick | Buch der kleinen Vereine |
 
 ### Winter
 
@@ -202,6 +203,7 @@
 | Anrudern | im Mai, wenn das Schmelzwasser abgeflossen ist *(Tag offen)* | Bootshaus an der Firwater | Ruderclub Firwater | Buch der kleinen Vereine |
 | Premiere des Lustspiels der Laienbühne | im Frühjahr *(Tag offen)* | Festsaal der Burg | Laienbühne Firbrook | Buch der kleinen Vereine |
 | Mitgliederversammlung des Turmvereins | im Frühjahr *(Tag offen)* | Saal im Roten Turm (ST-54) | Turmverein | Buch der kleinen Vereine |
+| Saisonbeginn der Führungen im Schaubergwerk | im Frühjahr *(Tag offen)* | Candlewick, Altes Bergwerk (BS-02) | Grubenverein Candlewick | Buch der kleinen Vereine |
 
 ### Sommer
 

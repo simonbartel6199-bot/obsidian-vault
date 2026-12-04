@@ -41,7 +41,7 @@ Mettenschicht im Stollen: Andacht an der Stelle des Wassereinbruchs von 1897, el
   - [[Buch_der_Menschen_Doerfer#Main Street]]
   - [[Buch_der_Menschen_Doerfer#Hang]]
 - [[Buch_der_kleinen_Vereine]]
-  - [[Buch_der_kleinen_Vereine#Kapitel 1 · Übersicht]]
+  - [[Buch_der_kleinen_Vereine#Grubenverein Candlewick]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#BS-01 · Candlewick am Miner's Lake · E]]
   - [[Gebaeudefuehrer#BS-02 · Altes Bergwerk · C]]

@@ -36,8 +36,12 @@ Baujahre 1878–1882 · Bergwerksbauten um 1880, Holz auf Bruchstein; stillgeleg
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#BS-02 · Altes Bergwerk · C]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Grubenverein Candlewick]]
 - [[Ortsband_Candlewick]]
   - [[Ortsband_Candlewick#Was das Dorf selbst hat]]
   - [[Ortsband_Candlewick#Adressen]]
 - [[Terminregister]]
   - [[Terminregister#Ganzjährig, Rhythmus offen]]
+  - [[Terminregister#Advent und Weihnachten]]
+  - [[Terminregister#Frühling]]

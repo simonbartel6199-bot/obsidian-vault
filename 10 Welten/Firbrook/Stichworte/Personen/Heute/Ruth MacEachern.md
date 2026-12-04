@@ -7,7 +7,7 @@ aliases: ["FB-P-00822"]
 alter: 68
 viertel: ["[[Candlewick]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
+quelle: ["Buch_der_Menschen_Doerfer", "Buch_der_kleinen_Vereine", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ruth MacEachern
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-68 Jahre · Vorsitzende des Grubenvereins · Bergwerk · Candlewick
+68 Jahre · Vorsitzende des Grubenvereins · Vorsitz · Bergwerk · Candlewick
 
 ## Stichworte
 - war Lehrerin an der Dorfschule und hat in den späten 1980er-Jahren das Bergwerk wieder geöffnet (Geschichtsbuch 16)
@@ -27,4 +27,5 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Bergwerk]]
+- [[Buch_der_kleinen_Vereine#Grubenverein Candlewick]]
 - [[Ortsband_Candlewick#7 · Menschen]]

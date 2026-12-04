@@ -25,5 +25,7 @@ Bergwerksweg zur Halde, 4 m
 - [[Ortsband_Candlewick]]
   - [[Ortsband_Candlewick#3 · Struktur]]
   - [[Ortsband_Candlewick#Adressen]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Grubenverein Candlewick]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#BS-02 · Altes Bergwerk · C]]

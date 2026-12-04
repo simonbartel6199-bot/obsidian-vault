@@ -30,7 +30,7 @@
 | 12 | Ritterschaft vom Burghügel | Kultur und Brauchtum | Unterstadt, Burg | Kapitel 3 |
 | 13 | Laienbühne Firbrook | Kultur und Brauchtum | Unterstadt, Burg | Kapitel 3 |
 | 14 | Turmverein | Kultur und Brauchtum; Erhaltung des Roten Turms | Altstadt, Roter Turm | Kapitel 3 |
-| 15 | Grubenverein Candlewick | Kultur und Brauchtum; betreibt das Schaubergwerk, Vorsitzende Ruth MacEachern; richtet den Lichterzug zur Mettenschicht aus | Candlewick | Buch der Menschen Dörfer, Terminregister |
+| 15 | Grubenverein Candlewick | Kultur und Brauchtum | Candlewick, Altes Bergwerk | Kapitel 3 |
 | 16 | Kleingartenverein | Natur und Land | *(offen)* | *(offen)* |
 | 17 | Angelverein | Natur und Land | *(offen)* | *(offen)* |
 | 18 | Imkerverein | Natur und Land | *(offen)* | *(offen)* |
@@ -255,3 +255,17 @@ Die Bühne spielt seit Jahrzehnten vor ausverkauftem Saal, weil jeder im Tal jem
 | **Feste Termine** | Tag des offenen Turms am Gründungstag der Stadt; Lichter in den Arkaden im Advent; Mitgliederversammlung im Saal im Frühjahr |
 
 Ohne den Turmverein stünde der älteste Bau der Altstadt vielleicht nicht mehr. Die Führerinnen und Führer kennen jede Malerei und jeden Riss, und sie erzählen sie so, als hätten sie selbst die Tünche abgekratzt.
+
+### Grubenverein Candlewick
+
+| | |
+|---|---|
+| **Name** | Grubenverein Candlewick |
+| **Gegründet** | 1988, als Ruth MacEachern mit Eltern und alten Bergmannsfamilien den Stollen wieder öffnete |
+| **Mitglieder** | rund 120, fast jede Familie im Dorf und viele Nachfahren in der Stadt |
+| **Ort** | Altes Bergwerk mit Zechenhaus und Museum (GF BS-02), Glück-auf-Weg 1 |
+| **Vorsitz** | **Ruth MacEachern** (68), früher Lehrerin an der Dorfschule |
+| **Was er tut** | betreibt das Schaubergwerk und das Museum im Zechenhaus mit Führungen durch den Stollen; richtet mit der Dorfschule den Lichterzug zum Mundloch aus und bereitet mit der Kirche die Mettenschicht im Stollen vor; trägt jedes Jahr das Harmonium hinauf; pflegt die Grubenlampen und die Tafel der elf Namen |
+| **Feste Termine** | Mettenschicht und Lichterzug am dritten Advent; Saisonbeginn der Führungen im Frühjahr; Barbaratag am 4. Dezember mit dem Licht am Mundloch |
+
+Der Verein hat dem Dorf das Bergwerk zurückgegeben, diesmal ohne Silber. Wer in Candlewick aufwächst, führt irgendwann einmal eine Gruppe durch den Stollen, und fast jeder kann die elf Namen auswendig.
