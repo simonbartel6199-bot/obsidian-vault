@@ -65,7 +65,7 @@ Abt Adrien gründet am Kloster eine Schule für die Söhne der Stadt; Isla, die 
 
 ### 1811–1817 · Krankenpflege und Klosterstube
 
-Als Fürst Gethin die Kommende aufhebt, übergibt der letzte Komtur Florent das Hospiz am Salzpass dem Kloster und die Kranken dem Spital der Nuala. Im Hungerfrühjahr 1817 öffnet Abt Declan die Klosterstube und gibt jeden Mittag Suppe und Brot an alle, ohne Frage nach Name und Herkunft; am ersten Tag kommen dreihundert.
+Als Fürst Gethin die Kommende aufhebt, übergibt der letzte Komtur Florent das Hospiz am Salzpass dem Kloster und die Kranken dem Spital der Nuala. Gegenüber der Nordmauer des Klosters steht die **alte Kommende** des Ordens, ein Steinhaus aus der Zeit um 1170 mit kleinem Hof; über der Tür ist bis heute das weiße Kreuz auf rotem Grund im Stein. Seit 1811 gehört sie dem Kloster und ist sein Pfarrhaus; dort wohnen Laien, die im Klostergarten und in der Klosterstube helfen. Im Hungerfrühjahr 1817 öffnet Abt Declan die Klosterstube und gibt jeden Mittag Suppe und Brot an alle, ohne Frage nach Name und Herkunft; am ersten Tag kommen dreihundert.
 > **Was das bedeutet:** Die Klosterstube gibt es bis heute; mittags sitzen dort Studierende, Alte und Pflegekräfte vom Krankenhaus an denselben Tischen.
 
 ### 1834 · Das Badehaus

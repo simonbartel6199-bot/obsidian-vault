@@ -5071,6 +5071,11 @@ _ptx = _sc - _nn * 18 - _nn * 4
 w(f'<text x="{_ptx[0]:.0f}" y="{_ptx[1] + 1:.0f}" font-size="3.2" fill="{P["schrift"]}" font-family="sans-serif" text-anchor="middle" opacity="0.85">1</text>')
 txt(float(_sc[0]), float(_sc[1]) + 30, "Spital der Nuala", 9, P["schrift"], italic=True)
 print("SPITAL", [round(float(v)) for v in _sc])
+# ---- Alte Kommende des Ordens, um 1170, gegenüber der Nordmauer des Klosters, heute Pfarrhaus des Klosters: Haus ca. 30 x 14 m mit Hof ----
+_kmc = np.array([10520.0, 10062.0])
+w(f'<path d="{poly_d(rechteck(_kmc, np.array([0.0, -1.0]), 30, 14))}" fill="{P["kontur"]}" fill-opacity="0.75"/><!-- Alte Kommende, Steinhaus ca. 30 x 14 m, um 1170 -->')
+w(f'<path d="{poly_d(rechteck(_kmc + np.array([0.0, -14.0]), np.array([0.0, -1.0]), 18, 12))}" fill="{P["hgruen"]}" fill-opacity="0.8"/><!-- Hof der Alten Kommende -->')
+txt(float(_kmc[0]), float(_kmc[1]) - 30, "Alte Kommende", 7, P["schrift"], italic=True)
 # ---- ST-64 Trainingszentrum Firbrook Athletic, Eisenbahnerweg 1 (Entwurf) ----
 w(f'<path d="{poly_d(TRAIN)}" fill="{P["hgruen"]}" fill-opacity="0.6" stroke="{P["kontur"]}" stroke-width="2" stroke-dasharray="8 5"/><!-- ST-64 Trainingszentrum, Gelände ca. 320 x 220 m = 7 ha (Entwurf) -->')
 for _nm, (_x0, _y0, _x1, _y1), _f in (("Rasenplatz 1, beheizt, 105 x 68 m", (11712, 8672, 11832, 8752), P["gruen"]),

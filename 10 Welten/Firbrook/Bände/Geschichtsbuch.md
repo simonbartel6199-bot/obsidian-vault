@@ -101,7 +101,7 @@
 | **1763** | Stiftung der Klosterschule |
 | **1790–1820** | Ausbau der Passstraßen für Kutschen |
 | **1799–1801** | **Die Durchzüge:** Fremde Truppen ziehen über beide Pässe, quartieren sich ein und plündern das Vorland; im Kessel wehren sich Bauern, achtzehn Tote |
-| **1811** | Aufhebung der Kommende des Ordens; Hospiz und Krankenpflege gehen an das Kloster und das Spital der Nuala |
+| **1811** | Aufhebung der Kommende des Ordens; Hospiz und Krankenpflege gehen an das Kloster und das Spital der Nuala; die alte Kommende gegenüber der Nordmauer wird Pfarrhaus des Klosters |
 | **1816** | **Das Jahr ohne Sommer:** Nach dem Ausbruch des Tambora im Jahr zuvor fällt im Juli Schnee im Tal, das Korn verfault auf den Feldern, das Vieh bleibt im Stall; Hunger bis ins nächste Frühjahr |
 | **Frühjahr 1817** | **Der Brotaufstand:** Ein Kornhändler hält Getreide zurück und treibt den Preis; Bürger, Säumer und Leute aus den Dörfern stürmen seinen Speicher am Mühlkanal; die Feuerwehr gibt es noch nicht, der Speicher brennt |
 | **1817** | Das Kloster öffnet die **Klosterstube** und gibt jeden Mittag Suppe an alle; sie besteht bis heute |

@@ -25497,6 +25497,9 @@ Stadtgebiet 100.0 km² (Grenze bei geglätteter Höhe 1035 m) -->
 <path d="M11897,10371 L11880,10376 L11876,10363 L11893,10358 Z" fill="#8fa87a"/><!-- ST-65 Kreuzganghof mit Kräutergarten, ca. 18 x 14 m -->
 <text x="11881" y="10350" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">1</text>
 <text x="11888" y="10400" font-family="Georgia, serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="middle" font-style="italic" stroke="#f4f1ea" stroke-width="1" paint-order="stroke">Spital der Nuala</text>
+<path d="M10535,10062 L10505,10062 L10505,10048 L10535,10048 Z" fill="#2a2622" fill-opacity="0.75"/><!-- Alte Kommende, Steinhaus ca. 30 x 14 m, um 1170 -->
+<path d="M10529,10048 L10511,10048 L10511,10036 L10529,10036 Z" fill="#8fa87a" fill-opacity="0.8"/><!-- Hof der Alten Kommende -->
+<text x="10520" y="10032" font-family="Georgia, serif" font-size="7" fill="#1a1a1a" font-weight="normal" text-anchor="middle" font-style="italic" stroke="#f4f1ea" stroke-width="1" paint-order="stroke">Alte Kommende</text>
 <path d="M11700,8660 L12020,8660 L12020,8880 L11700,8880 Z" fill="#8fa87a" fill-opacity="0.6" stroke="#2a2622" stroke-width="2" stroke-dasharray="8 5"/><!-- ST-64 Trainingszentrum, Gelände ca. 320 x 220 m = 7 ha (Entwurf) -->
 <rect x="11712" y="8672" width="120" height="80" fill="#5f8a4a" fill-opacity="0.8" stroke="#f4f1ea" stroke-width="2"/><!-- ST-64 Rasenplatz 1, beheizt, 105 x 68 m (Entwurf) -->
 <rect x="11719.5" y="8678.0" width="105" height="68" fill="none" stroke="#f4f1ea" stroke-width="1"/><line x1="11772.0" y1="8678.0" x2="11772.0" y2="8746.0" stroke="#f4f1ea" stroke-width="1"/>
