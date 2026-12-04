@@ -40,3 +40,4 @@ Baujahre 1758–1764 · alpenländischer Barock, weiß verputzt mit Zwiebelturm 
   - [[Ortsband_Neelville#Adressen]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
+  - [[Themenband_Kirchen_und_Glaube#Die Kirche am Anger in Neelville (Entwurf, Teilstück)]]

@@ -12902,6 +12902,51 @@
   "art": "prosa"
  },
  {
+  "name": "Ywain Bourgeois",
+  "alter": 70,
+  "rolle": "Ältester, Vorsitz des Gemeinderats",
+  "text": "früher Ortsbürgermeister; leitet die Sitzungen wie einst den Ortsgemeinderat und lässt über alles abstimmen, sogar über die Liedauswahl.",
+  "band": "Themenband_Kirchen_und_Glaube",
+  "abschnitt": "Die Kirche am Anger in Neelville *(Entwurf, Teilstück)*",
+  "kopf": [
+   "Themenband Kirchen und Glaube *(Entwurf)*",
+   "5 · Die evangelischen Gemeinden *(offen)*",
+   "Die Kirche am Anger in Neelville *(Entwurf, Teilstück)*"
+  ],
+  "zeile": 88,
+  "art": "prosa"
+ },
+ {
+  "name": "Brieuc Van de Velde",
+  "alter": 48,
+  "rolle": "Ältester, Kasse und Gebäude",
+  "text": "Restaurator; pflegt die barocke Ausmalung und streitet mit Aurélie Dupuis darüber, ob Lüftlmalerei an eine Kirche gehört.",
+  "band": "Themenband_Kirchen_und_Glaube",
+  "abschnitt": "Die Kirche am Anger in Neelville *(Entwurf, Teilstück)*",
+  "kopf": [
+   "Themenband Kirchen und Glaube *(Entwurf)*",
+   "5 · Die evangelischen Gemeinden *(offen)*",
+   "Die Kirche am Anger in Neelville *(Entwurf, Teilstück)*"
+  ],
+  "zeile": 90,
+  "art": "prosa"
+ },
+ {
+  "name": "Persis Geis",
+  "alter": 42,
+  "rolle": "Älteste, Kinder, Jugend und Familien",
+  "text": "Sportlehrerin; leitet die Jugendgruppe und fährt mit den Konfirmanden jedes Jahr zum Friedenslicht der Pfadfinder in die Stadt.",
+  "band": "Themenband_Kirchen_und_Glaube",
+  "abschnitt": "Die Kirche am Anger in Neelville *(Entwurf, Teilstück)*",
+  "kopf": [
+   "Themenband Kirchen und Glaube *(Entwurf)*",
+   "5 · Die evangelischen Gemeinden *(offen)*",
+   "Die Kirche am Anger in Neelville *(Entwurf, Teilstück)*"
+  ],
+  "zeile": 92,
+  "art": "prosa"
+ },
+ {
   "name": "Seonaid Whitaker",
   "alter": 52,
   "rolle": "Geschäftsführerin",

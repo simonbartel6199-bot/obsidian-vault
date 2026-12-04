@@ -81,6 +81,16 @@ Evangelische Pfarrkirche von Kirchacker, die kleinste Kirche der Stadt (GF ST-43
 
 **Leon Bryant (34), Ältester, Kinder, Jugend und Familien** — Jugendtrainer; leitet die Jugendgruppe im Gemeindehaus und hält mit den Konfirmanden im Sommer ein Fußballturnier gegen die Gärtnerkirche.
 
+### Die Kirche am Anger in Neelville *(Entwurf, Teilstück)*
+
+Evangelische Pfarrkirche von Neelville (GF DV-02); Pfarrerin Ylva Rousseau, Organist und Chorleiter Gregor Janisch.
+
+**Ywain Bourgeois (70), Ältester, Vorsitz des Gemeinderats** — früher Ortsbürgermeister; leitet die Sitzungen wie einst den Ortsgemeinderat und lässt über alles abstimmen, sogar über die Liedauswahl.
+
+**Brieuc Van de Velde (48), Ältester, Kasse und Gebäude** — Restaurator; pflegt die barocke Ausmalung und streitet mit Aurélie Dupuis darüber, ob Lüftlmalerei an eine Kirche gehört.
+
+**Persis Geis (42), Älteste, Kinder, Jugend und Familien** — Sportlehrerin; leitet die Jugendgruppe und fährt mit den Konfirmanden jedes Jahr zum Friedenslicht der Pfadfinder in die Stadt.
+
 ## 6 · Die Freie evangelische Gemeinde *(offen)*
 
 Die weiße Kirche am Steinarplatz (GF ST-28) baute um 1170 der Fischer Steinar, und sie gehörte nie einer Gemeinde, sondern den Fischerfamilien selbst; ein Priester kam nur zu Taufen, Hochzeiten und Beerdigungen. In den 1990er-Jahren gründet sich die Freie evangelische Gemeinde, eine junge Gemeinde mit vielen Familien aus der Bunten Reihe, und die Familien überlassen ihr die Kirche. Die Küsterin der Familien, Margaret Wainwright, behält die Schlüssel.

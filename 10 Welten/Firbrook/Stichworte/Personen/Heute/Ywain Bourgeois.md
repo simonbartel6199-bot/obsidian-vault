@@ -1,0 +1,27 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01023
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01023"]
+alter: 70
+viertel: []
+organisation: []
+quelle: ["Themenband_Kirchen_und_Glaube"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Ywain Bourgeois
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+70 Jahre · Ältester, Vorsitz des Gemeinderats
+
+## Stichworte
+- früher Ortsbürgermeister; leitet die Sitzungen wie einst den Ortsgemeinderat und lässt über alles abstimmen, sogar über die Liedauswahl
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Themenband_Kirchen_und_Glaube#Die Kirche am Anger in Neelville (Entwurf, Teilstück)]]

@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1023,
+ "naechste": 1026,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -10226,6 +10226,36 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Ältester, Kinder, Jugend und Familien"
+  },
+  {
+   "id": "FB-P-01023",
+   "seit": "2026-12-05",
+   "name": "Ywain Bourgeois",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ywain Bourgeois.md",
+   "geburtsjahr": 1956,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Ältester, Vorsitz des Gemeinderats"
+  },
+  {
+   "id": "FB-P-01024",
+   "seit": "2026-12-05",
+   "name": "Brieuc Van de Velde",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Brieuc Van de Velde.md",
+   "geburtsjahr": 1978,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Ältester, Kasse und Gebäude"
+  },
+  {
+   "id": "FB-P-01025",
+   "seit": "2026-12-05",
+   "name": "Persis Geis",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Persis Geis.md",
+   "geburtsjahr": 1984,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Älteste, Kinder, Jugend und Familien"
   }
  ],
  "weltjahr": 2026,

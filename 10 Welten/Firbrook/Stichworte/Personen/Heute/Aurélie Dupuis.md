@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat das Wandbild am Feuerwehrhaus aufgefrischt und dafür von der Wehr ein Fass Bier bekommen
 
 ## Verbunden mit
-- [[Neelville]] · [[Eirik Hansen]] · [[Keno Johannsen]]
+- [[Neelville]] · [[Eirik Hansen]] · [[Keno Johannsen]] · [[Brieuc Van de Velde]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Gassen]]

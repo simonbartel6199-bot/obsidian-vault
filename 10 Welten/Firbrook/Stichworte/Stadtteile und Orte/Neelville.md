@@ -56,3 +56,5 @@ Neelville liegt auf der besten Weide des Tals, gerodet von einer Familie, die de
   - [[Ortsband_Glenhaven#Zu Neelville: Spott und Hilfe]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Zu Neelville: freundlich, mit altem Spott]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#Die Kirche am Anger in Neelville (Entwurf, Teilstück)]]
