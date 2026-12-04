@@ -20,6 +20,7 @@ Orgelreihe
 - Ausrichter: Kathedrale
 - Domchor, Mädchen- und Knabenchor; Orgelkonzerte das ganze Jahr, im Sommer eine Orgelreihe, im Advent Konzerte an jedem Wochenende.
 - Die Kirchen sind in der Stadt mehr als Konfession: Advent, Weihnachten, Martinsfeuer und Orgelreihe feiert die ganze Stadt, gleich wer wohin gehört (Themenband Kirchen und Glaube, vorgemerkt).
+- Advent, Weihnachten, Martinsfeuer und Orgelreihe feiert die ganze Stadt, gleich wer wohin gehört; in den Dörfern ist die Kirche neben Rathaus, Laden und Café einer der wenigen gemeinsamen Räume.
 
 ## Verbunden mit
 - [[Kathedrale St. Nikolaus (Neustadt)]] · [[Martinsfeuer und Martinsumzug]]
@@ -31,3 +32,5 @@ Orgelreihe
   - [[Bauwerksbuch_Kathedrale#Nutzung heute]]
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#Konfessionen]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]

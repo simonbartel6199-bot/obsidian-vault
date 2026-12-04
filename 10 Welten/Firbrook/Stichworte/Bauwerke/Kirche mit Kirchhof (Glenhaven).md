@@ -38,3 +38,5 @@ Baujahr 1852 · Blockkirche mit Anklängen an die Neugotik, Rundholz auf Feldste
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#Was das Dorf selbst hat]]
   - [[Ortsband_Glenhaven#Adressen]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]

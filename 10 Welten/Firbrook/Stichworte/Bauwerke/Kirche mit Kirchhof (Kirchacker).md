@@ -40,6 +40,8 @@ Baujahre um 1160, Sakristei 1890 · romanische Saalkirche in der Art der rheinis
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-43 · Kirche mit Kirchhof · C]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
 - [[Viertelband_Ost]]
   - [[Viertelband_Ost#Bis um 1160 · Die Felder der Unterstadt]]
   - [[Viertelband_Ost#3 · Straßen und Bebauung]]

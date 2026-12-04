@@ -35,6 +35,8 @@ Baujahre 1452–1470 · gotische Saalkirche aus rosa Sandstein mit Westturm, pas
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-24 · Kirche · C]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
 - [[Viertelband_Gartenfeld]]
   - [[Viertelband_Gartenfeld#Um 1450 · Die Gärtner]]
   - [[Viertelband_Gartenfeld#Die Bebauung]]

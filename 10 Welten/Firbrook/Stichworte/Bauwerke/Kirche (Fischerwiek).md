@@ -39,6 +39,8 @@ Baujahre um 1170 · weiß gekalkte Landkirche mit Treppengiebeln, passend zu den
   - [[Buch_der_kleinen_Vereine#Norden-Verein Wiek]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
 - [[Viertelband_West]]
   - [[Viertelband_West#Um 1170 · Die Kirche der Fischer]]
   - [[Viertelband_West#3 · Straßen und Bebauung]]

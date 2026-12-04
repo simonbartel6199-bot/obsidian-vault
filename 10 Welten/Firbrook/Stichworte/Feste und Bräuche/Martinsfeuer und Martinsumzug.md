@@ -20,6 +20,7 @@ Martinsfeuer und Martinsumzug
 - Ausrichter: Stadt; abgesichert von der Feuerwehr
 - Die Kirchen sind in der Stadt mehr als Konfession: Advent, Weihnachten, Martinsfeuer und Orgelreihe feiert die ganze Stadt, gleich wer wohin gehört (Themenband Kirchen und Glaube, vorgemerkt).
 - Wenige Wochen später wird in der Stadt der Obelisk vom Brunnen gehoben, bald kommt der Baum, und am elften November ziehen die Kinder mit Laternen zum Martinsfeuer, im Wechsel auf dem Stadtplatz und auf der Burg.
+- Advent, Weihnachten, Martinsfeuer und Orgelreihe feiert die ganze Stadt, gleich wer wohin gehört; in den Dörfern ist die Kirche neben Rathaus, Laden und Café einer der wenigen gemeinsamen Räume.
 
 ## Verbunden mit
 - [[Burg (Unterstadt)]] · [[Freiwillige Feuerwehr der Stadt]] · [[Orgelreihe]]
@@ -33,3 +34,5 @@ Martinsfeuer und Martinsumzug
   - [[Organisationsband_Feuerwehr#Wiederkehrende Termine]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Ein Herbsttag · der Bauer vom Kartoffelhof]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]

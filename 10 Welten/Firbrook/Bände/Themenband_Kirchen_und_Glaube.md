@@ -6,7 +6,27 @@
 
 ---
 
-## 1 · Überblick *(offen)*
+## 1 · Überblick *(Entwurf)*
+
+| | |
+|---|---|
+| **Bistum** | Allt a' Ghiuthais, um 1240 gegründet; Bischofssitz Kathedrale St. Nikolaus |
+| **Konfessionen in der Stadt** | katholisch rund 55 %, evangelisch rund 20 %, Freie evangelische Gemeinde rund 3 %, andere oder keine rund 22 % (Gesellschaftsstruktur Kap. 4) |
+| **Katholisch** | Kathedrale St. Nikolaus (GF ST-07), Kloster mit rund 60 Mönchen (GF ST-30), Pfarrkirche der Unterstadt (GF ST-38), Blockkirche in Glenhaven (GF DK-02) |
+| **Evangelisch** | Kirche der Gärtner in Gartenfeld (GF ST-24), Pfarrkirche in Kirchacker (GF ST-43), Kirche am Anger in Neelville (GF DV-02), Holzkirche in Candlewick (GF BS-03) |
+| **Freikirchlich** | Freie evangelische Gemeinde in der alten Landkirche der Fischerwiek (GF ST-28) |
+| **Weitere Orte** | Kapelle der Burg (BWB Burg 3.16), Friedhofskapelle am Hauptfriedhof (GF ST-32), Kirchhöfe an den Kirchen |
+| **Ausbildung** | Isla-Hochschule für Theologie am Kloster, gegründet 1923 (BWB Kloster) |
+| **Seelsorge** | Notfallseelsorge der Kirche für Feuerwehr und Rettungsdienst; Krankenhaus und Pflegeheime *(offen)* |
+| **Andere Gotteshäuser** | keine |
+
+**Wer wofür zuständig ist.** Die Kathedrale ist Bischofskirche und zugleich die Kirche der Altstadt; das Domkapitel unter dem Dompropst führt sie für das Bistum. Das Kloster untersteht dem Bischof nicht: Seit der Gründung des Bistums stehen Abt und Bischof nebeneinander, und die Klosterkirche ist zugleich die Kirche von Klosterbrunn. Die katholischen Pfarreien der Unterstadt und von Glenhaven gehören zum Bistum, die evangelischen Gemeinden in Gartenfeld, Kirchacker, Neelville und Candlewick werden von ihren Pfarrern und Pfarrerinnen mit den Ältesten geleitet, die Freie evangelische Gemeinde vom Pastor mit ihren Ältesten. Wie die evangelischen Gemeinden ins Tal kamen, ist *(offen)*.
+
+**Was hier besonders ist.** Die Stadt ist ein Bischofssitz in einem Tal, und das sieht man: Die Kathedrale am Markt ist größer als alles, was die Stadt sonst gebaut hat, und wurde von den Bürgern Stein für Stein bezahlt. Die Kirchen sind in der Stadt mehr als Konfession. Advent, Weihnachten, Martinsfeuer und Orgelreihe feiert die ganze Stadt, gleich wer wohin gehört; in den Dörfern ist die Kirche neben Rathaus, Laden und Café einer der wenigen gemeinsamen Räume. Keine Kirche ist geschlossen oder verkauft, jede Gemeinde hat ihre Leitung vor Ort.
+
+**Wer es trägt.** Die katholischen Kirchen trägt das Bistum, das Kloster sich selbst mit Gästehaus, Laden, Café und Hochschule; die evangelischen Gemeinden und die Freie evangelische Gemeinde tragen sich aus ihren Mitgliedern. Die Bauten der Kathedrale hält die Dombauhütte instand.
+
+**Was das bedeutet.** Wer in Firbrook getauft, getraut oder begraben wird, hat die Wahl zwischen dem Dom, dem Kloster, der Burgkapelle und der Kirche seines Viertels, und die meisten wählen ihr Viertel. Im Advent aber gehört die Stadt dem Dom.
 
 ## 2 · Das Bistum und die Kathedrale *(Entwurf)*
 

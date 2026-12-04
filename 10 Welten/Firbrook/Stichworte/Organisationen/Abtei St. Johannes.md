@@ -80,6 +80,8 @@ Benediktinerabtei in Klosterbrunn mit rund 60 Mönchen; Bau und Gelände stehen 
   - [[Terminregister#Monatlich und vierteljährlich]]
   - [[Terminregister#Advent und Weihnachten]]
   - [[Terminregister#Sommer]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Kapitel 5 · Vereinsstruktur]]
 - [[Vereinsbuch_Fussball]]
