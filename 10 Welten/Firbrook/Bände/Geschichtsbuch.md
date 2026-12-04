@@ -111,7 +111,7 @@
 | **1848** | **Der Bürgeraufstand:** Bürger, Zünfte und Dörfer verlangen eine Verfassung; der Fürst lässt auf die Menge schießen, sieben Tote; im Herbst dankt er ab, die Stadt regiert sich selbst, die Fürstenfamilie behält die Burg; ihre Nachfahren bewohnen bis heute einen Teil davon |
 | **Frühjahr 1862** | Speicherbrand am Mühlkanal; Gründung der Freiwilligen Feuerwehr |
 | **1868–1874** | Bau der Eisenbahn ins Tal |
-| **1870er** | Nachfahren der Ausgewanderten kommen aus Übersee zurück und gründen Candlewick am Miner's Lake, gebaut wie die Städte, in denen sie aufwuchsen |
+| **1870er** | Nachfahren der Ausgewanderten kommen aus Übersee zurück und gründen Candlewick am Miner's Lake, gebaut wie die Städte, in denen sie aufwuchsen; sie bringen die evangelische Konfession mit |
 | **1878** | Rückkehrer aus Übersee finden über dem Miner's Lake eine Silberader; Bergwerk von Candlewick |
 | **um 1885** | Die Stadt wächst nach Osten |
 | **1889** | Die Rückkehrer in Candlewick spielen auf dem Miner's Lake das erste richtige Eishockeyspiel |
