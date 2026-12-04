@@ -87,7 +87,7 @@ Das Wappen des Vereins, des e. V. und der Retrotrikots.
 
 **Sätze:** Heim, Auswärts, Ausweich, ein Retrotrikot mit dem Vereinswappen und ein Advent-Trikot mit den elf Grubenlampen im Saumstreifen. Die Torhüter tragen dasselbe Trikot wie die Feldspieler.
 
-**Schrift:** Name und Nummern in „Germany - World Cup 2026 Home“, eckige Blockbuchstaben, die Ziffern mit eingelegten Linien wie ein Grubenstempel; Datei `99 Anhänge/Firbrook/Schriften/Germany - World Cup 2026 Home.ttf`. Auf dem Retrotrikot in **Graduate**.
+**Schrift:** Name und Nummern auf Heim in „Germany - World Cup 2026 Home“, eckige Blockbuchstaben, die Ziffern mit eingelegten Linien wie ein Grubenstempel; auf Auswärts in „Feijenoord Personal Use 4“ (schwarz mit weißer Kontur), auf Ausweich in „Feijenoord Personal Use 6“, breite Ziffern mit Innenlinien; auf dem Adventstrikot in „Arvexa“, feine Linienschrift, der Name mit goldener Kontur verstärkt; auf dem Retrotrikot in **Graduate**. Dateien in `99 Anhänge/Firbrook/Schriften`.
 
 #### Heim
 
@@ -403,7 +403,7 @@ Frühere Cheftrainer: Yvon Gaudreau (1979–1990), Glen Rafuse (1990–2003), An
 
 ## Anhang · Grafikquellen
 
-Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angegebenen Namen gespeichert, ergibt er die Grafik 1:1. Schriften: DejaVu Sans, „Germany - World Cup 2026 Home“ (Namen und Nummern) und Graduate (Retrotrikot, Google Fonts, im Quelltext eingebunden).
+Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angegebenen Namen gespeichert, ergibt er die Grafik 1:1. Schriften: DejaVu Sans, „Germany - World Cup 2026 Home“, „Feijenoord Personal Use 4“, „Feijenoord Personal Use 6“, „Arvexa“ (Namen und Nummern) und Graduate (Retrotrikot, Google Fonts, im Quelltext eingebunden).
 
 ### Mannschaftswappen · `Wappen_Candlewick_Ospreys.svg`
 
@@ -531,7 +531,7 @@ Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angege
 
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="250" viewBox="0 0 380 250">
-<style>.tk{font-family:'Germany - World Cup 2026 Home',sans-serif}</style>
+<style>.tk{font-family:'Feijenoord Personal Use 4',sans-serif}</style>
 <defs>
 <path id="jf" d="M52,14 L74,6 Q90,18 106,6 L128,14 L170,58 L176,124 L148,128 L142,84 L142,200 L38,200 L38,84 L32,128 L4,124 L10,58 Z"/>
 <clipPath id="cj"><use href="#jf"/></clipPath>
@@ -595,7 +595,7 @@ Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angege
 
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="250" viewBox="0 0 380 250">
-<style>.tk{font-family:'Germany - World Cup 2026 Home',sans-serif}</style>
+<style>.tk{font-family:'Feijenoord Personal Use 6',sans-serif}</style>
 <defs>
 <path id="jf" d="M52,14 L74,6 Q90,18 106,6 L128,14 L170,58 L176,124 L148,128 L142,84 L142,200 L38,200 L38,84 L32,128 L4,124 L10,58 Z"/>
 <clipPath id="cj"><use href="#jf"/></clipPath>
@@ -724,7 +724,7 @@ Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angege
 
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="250" viewBox="0 0 380 250">
-<style>.tk{font-family:'Germany - World Cup 2026 Home',sans-serif}</style>
+<style>.tk{font-family:'Arvexa',sans-serif}</style>
 <defs>
 <path id="jf" d="M52,14 L74,6 Q90,18 106,6 L128,14 L170,58 L176,124 L148,128 L142,84 L142,200 L38,200 L38,84 L32,128 L4,124 L10,58 Z"/>
 <clipPath id="cj"><use href="#jf"/></clipPath>
@@ -772,7 +772,7 @@ Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angege
 <use href="#jf" fill="#000000"/>
 <g clip-path="url(#cj)"><use href="#trim"/></g>
 <path d="M74,6 Q90,12 106,6" stroke="#9e7c0c" stroke-width="5" fill="none"/>
-<text class="tk" fill="#9e7c0c" font-size="20" letter-spacing="1" x="90" y="44" text-anchor="middle">MACEACHERN</text>
+<text class="tk" fill="#9e7c0c" font-size="20" letter-spacing="1" x="90" y="44" text-anchor="middle" stroke="#9e7c0c" stroke-width="0.9">MACEACHERN</text>
 <text class="tk" fill="#9e7c0c" font-size="84" stroke="#000000" stroke-width="2.5" paint-order="stroke" x="90" y="122" text-anchor="middle">89</text>
 <text class="tk" fill="#9e7c0c" font-size="20" stroke="#000000" stroke-width="1" paint-order="stroke" x="24" y="82" text-anchor="middle">89</text>
 <text class="tk" fill="#9e7c0c" font-size="20" stroke="#000000" stroke-width="1" paint-order="stroke" x="156" y="82" text-anchor="middle">89</text>
