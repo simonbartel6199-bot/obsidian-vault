@@ -19,7 +19,7 @@
 | 1 | TV Firbrook 1848 | Sport, Breitensport | Fischerwiek, Unterstadt, Klosterbrunn | Kapitel 2 |
 | 2 | FC Klosterbrunn | Sport | Klosterbrunn, Leichtathletik- und Breitensportstadion | Kapitel 2 |
 | 3 | Laufclub Wiek | Sport; Hobbyläufer, kein eingetragener Verein | Fischerwiek | Kapitel 2 |
-| 4 | Wintersportverein | Sport | *(offen)* | *(offen)* |
+| 4 | SC Firbrook | Sport, Wintersport | Nord, Talstation der Seilbahn | Kapitel 2 |
 | 5 | Curlingclub | Sport | *(offen)* | *(offen)* |
 | 6 | Ruderclub | Sport | *(offen)* | *(offen)* |
 | 7 | Bergsteiger- und Hüttenverein | Sport, Hütten | *(offen)* | *(offen)* |
@@ -89,3 +89,18 @@ Der kleine Verein der Stadt, gegründet von Arbeitern, die bei Athletic nicht un
 | **Feste Termine** | Lauftreff donnerstags; Silvesterlauf auf dem Bootsweg |
 
 Hier läuft, wer nicht schnell sein will: Rentner, Mütter mit Laufwagen, Lehrer nach der Konferenz. Wer zu schnell wird, den schickt Sund zum Turnverein.
+
+### SC Firbrook
+
+| | |
+|---|---|
+| **Name** | Skiclub Firbrook, kurz SC Firbrook |
+| **Gegründet** | 1952, nach dem Lawinenwinter, von jungen Leuten, die mit der neuen Bergwacht in die Berge gingen |
+| **Mitglieder** | rund 900 |
+| **Ort** | Pisten am Hausberg (Seilbahn, GF ST-46); Loipe ab dem Ulfsring; Vereinsraum und Skikeller im Erdgeschoss der Talstation |
+| **Vorsitz** | **Kaja Wynn** (46), Skilehrerin und Pensionswirtin, früher Rennläuferin im Verein; leitet seit sechs Jahren die Kinderskikurse und übernahm den Vorsitz, als niemand sonst wollte |
+| **Abteilungen** | Ski alpin, Langlauf, Skitouren, Rodeln; im Sommer Berglauf und Trockentraining |
+| **Was er tut** | Skikurse für Kinder an den Winterwochenenden; spurt mit der Stadt die Loipe; viele Mitglieder sind zugleich in der Bergwacht |
+| **Feste Termine** | Vereinsmeisterschaft am Hausberg im Februar; Nachtrodeln im Januar; Skibörse im November |
+
+Im Winter der zweitlauteste Verein der Stadt nach den Eishockeyfans. Fast jedes Kind aus dem Tal hat beim SC das Skifahren gelernt, und die Bergwacht holt ihren Nachwuchs fast nur von hier.

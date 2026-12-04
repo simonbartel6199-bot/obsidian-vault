@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 990,
+ "naechste": 991,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -9892,6 +9892,16 @@
    "name": "Dustin Serra",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Dustin Serra.md",
    "geburtsjahr": 1978,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vorsitz"
+  },
+  {
+   "id": "FB-P-00990",
+   "seit": "2026-12-04",
+   "name": "Kaja Wynn",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Kaja Wynn.md",
+   "geburtsjahr": 1980,
    "zeit": null,
    "status": "aktiv",
    "rolle": "Vorsitz"

@@ -170,6 +170,8 @@
 | Museum Burg, Winterzeit | November bis März | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
 | Whiteout Game: ein Heimspiel, bei dem Mannschaft und ganzes Stadion in Weiß kommen; die Mannschaft spielt im Whiteout-Trikot | erstes Heimspiel im Januar | Stadion | Firbrook Athletic 1900, Fanabteilung | Vereinsbuch Fußball 3, 10 |
 | Schweigeminute für die Toten des Seilbahnunglücks von 1994 | erstes Heimspiel im Winter | Stadion | Firbrook Athletic 1900 | Vereinsbuch Fußball 2, 10 |
+| Nachtrodeln | im Januar *(Tag offen)* | Rodelwege am Hausberg *(Strecke offen)* | SC Firbrook | Buch der kleinen Vereine |
+| Vereinsmeisterschaft im Skifahren | im Februar *(Tag offen)* | Pisten am Hausberg (ST-46) | SC Firbrook | Buch der kleinen Vereine |
 
 ### Frühling
 
@@ -223,6 +225,7 @@
 | Jahreshauptversammlung der Feuerwehr | 4. Freitag im November, 19:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 11 |
 | Mitgliederversammlung Firbrook Athletic 1900 e. V., danach Hauptversammlung der AG | Herbst *(Tag offen)* | *(Ort offen)* | Firbrook Athletic 1900 | Vereinsbuch Fußball 5 |
 | NFL-Draft | nach dem Finale der Playoffs | *(Ort offen)* | National Football League | Ligenband 1 |
+| Skibörse | im November *(Tag offen)* | Talstation der Seilbahn (ST-46) | SC Firbrook | Buch der kleinen Vereine |
 
 ---
 

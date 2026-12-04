@@ -5912,6 +5912,21 @@
   "art": "zelle"
  },
  {
+  "name": "Kaja Wynn",
+  "alter": 46,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "SC Firbrook",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 2 · Sport",
+   "SC Firbrook"
+  ],
+  "zeile": 101,
+  "art": "zelle"
+ },
+ {
   "name": "Ivy Cormier",
   "alter": 49,
   "rolle": "Hauptbrandmeisterin",

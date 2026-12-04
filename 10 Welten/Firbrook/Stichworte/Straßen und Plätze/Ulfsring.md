@@ -38,6 +38,8 @@ die Randstraße rings um die Wiek am Stadtrand und am Kanal
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Schulzentrum]]
   - [[Buch_der_Menschen_Firbrook#Am Stadtrand]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#SC Firbrook]]
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#Was Wohnen kostet]]
 - [[Stadtbuch]]

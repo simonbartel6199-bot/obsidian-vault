@@ -26,7 +26,7 @@ Baujahre 1938, erneuert 1994–1996 · Pendelbahn mit Stationen im Rustikalstil 
 - Strecke: Pendelbahn in zwei Sektionen mit je zwei Kabinen an Trag- und Zugseilen; Sektion 1 von der Talstation (ca. 1.025 m, am Südwestufer des Weihers Nordost) zur Mittelstation (ca. 1.880 m), ca. 2,4 km waagerecht über den Weiher, Steigung im Mittel ca. 36 …
 - Stützen: je Sektion zwei Stützen aus Stahlfachwerk, 30–40 m hoch, dunkelgrün gestrichen, auf Sockeln aus Feldstein.
 - Kabinen: rot lackiert mit cremefarbenem Band, große Fenster ringsum, Dach mit Laufbühne.
-- Talstation: 40 × 18 m, Sockel und Erdgeschoss aus Feldstein, darüber die Seilhalle aus Rundholz unter steilem Satteldach (45°) mit Zedernschindeln, Firsthöhe ca. 16 m; zur Stadt eine Halle auf Rundholzstützen als Eingang, ein Kamin aus Feldstein über den First.
+- Talstation: 40 × 18 m, Sockel und Erdgeschoss aus Feldstein, darüber die Seilhalle aus Rundholz unter steilem Satteldach (45°) mit Zedernschindeln, Firsthöhe ca. 16 m; zur Stadt eine Halle auf Rundholzstützen als Eingang, ein Kamin aus Feldstein über den First; …
 - Mittelstation: 30 × 15 m, wie die Talstation, kleiner, mit umlaufender Veranda auf Rundholzstützen; bergseitig der Stützverbau gegen Lawinen.
 - Bergstation: 30 × 15 m, ganz aus Feldstein bis unter das Dach, Seilhalle mit Holzbindern, flacheres Dach (30°) mit Schneefang; davor eine Aussichtsterrasse mit Brüstung aus Feldstein, ca. 60 m vom Berggasthaus (ST-49).
 - Zierrat: an allen Stationen Schriftbänder in geschnitzten Holzlettern, Laternen an den Stützen der Hallen.
@@ -37,9 +37,14 @@ Baujahre 1938, erneuert 1994–1996 · Pendelbahn mit Stationen im Rustikalstil 
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#SC Firbrook]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Sport und Freizeit]]
   - [[Stadtbuch#Im Gebirge]]
+- [[Terminregister]]
+  - [[Terminregister#Winter]]
+  - [[Terminregister#Herbst]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#2 · Die Verkehrsbetriebe]]
   - [[Themenband_Nahverkehr#6 · Die Seilbahn]]

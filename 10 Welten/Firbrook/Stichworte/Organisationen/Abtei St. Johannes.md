@@ -68,6 +68,7 @@ Benediktinerabtei in Klosterbrunn mit rund 60 Mönchen; Bau und Gelände stehen 
   - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#TV Firbrook 1848]]
+  - [[Buch_der_kleinen_Vereine#SC Firbrook]]
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#Die keltischen Familien]]
 - [[Stadtbuch]]
