@@ -15,7 +15,7 @@
 | **Katholisch** | Kathedrale St. Nikolaus (GF ST-07), Kloster mit rund 60 Mönchen (GF ST-30), Pfarrkirche der Unterstadt (GF ST-38), Blockkirche in Glenhaven (GF DK-02) |
 | **Evangelisch** | Kirche der Gärtner in Gartenfeld (GF ST-24), Pfarrkirche in Kirchacker (GF ST-43), Kirche am Anger in Neelville (GF DV-02), Holzkirche in Candlewick (GF BS-03) |
 | **Freikirchlich** | Freie evangelische Gemeinde in der alten Landkirche der Fischerwiek (GF ST-28) |
-| **Weitere Orte** | Kapelle der Burg (BWB Burg 3.16), Friedhofskapelle am Hauptfriedhof (GF ST-32), Kirchhöfe an den Kirchen |
+| **Weitere Orte** | Kapelle der Burg ohne Konfession, früher die der Burgherren (BWB Burg 3.16), Friedhofskapelle am Hauptfriedhof (GF ST-32), Kirchhöfe an den Kirchen |
 | **Ausbildung** | Isla-Hochschule für Theologie am Kloster, gegründet 1923 (BWB Kloster) |
 | **Seelsorge** | Notfallseelsorge der Kirche für Feuerwehr und Rettungsdienst; Krankenhaus und Pflegeheime *(offen)* |
 | **Andere Gotteshäuser** | keine |
