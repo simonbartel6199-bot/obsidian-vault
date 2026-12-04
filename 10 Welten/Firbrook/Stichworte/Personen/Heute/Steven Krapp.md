@@ -5,7 +5,7 @@ id: FB-P-01009
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01009"]
 alter: 30
-viertel: ["[[Fischerwiek]]"]
+viertel: ["[[Im Wald an der Passstraße West]]"]
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-30 Jahre · Einsiedler · Fischerwiek
+30 Jahre · Einsiedler · Im Wald an der Passstraße West
 
 ## Stichworte
 - *Was man sich erzählt:* Im Wald an der Passstraße lebe ein Mann, zwei, manche sagen drei Meter groß, am ganzen Körper behaart und über dreihundert Jahre alt
@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wovon er lebt, weiß niemand
 
 ## Verbunden mit
-- [[Fischerwiek]]
+- [[Im Wald an der Passstraße West]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wald an der Passstraße West]]
