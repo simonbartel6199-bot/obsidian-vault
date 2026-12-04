@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Nur hat ihn noch nie jemand gesehen oder gehört, und keiner von denen, die davon erzählen, war selbst dabei. *Wie es ist:* Steven Krapp ist 1,30 m groß
 - Er hat eine Glatze, dafür einen wilden Bart, und über der Augenbraue sitzt eine tätowierte Krone; auch Hände und Finger sind tätowiert, die Bilder längst verblasst
 - Er trägt Jeans und Hemd und den Schlüsselbund an einer Kette immer um den Hals
-- Er ist stark kurzsichtig und spricht leise, zu hoch und mit einem Lispeln
+- Er ist stark kurzsichtig und spricht leise, mit hoher, piepsiger Stimme und lispelt
 - Er hat Schuhgröße 35, schlurft in der Hütte in karierten Filzpantoffeln herum und schläft nie ohne Nachtlicht
 - Er ist Veganer
 - Mit ihm leben der Chihuahua Napoleon und acht Katzen, Europäisch und Britisch Kurzhaar; vor Eichhörnchen dagegen hat er Angst
