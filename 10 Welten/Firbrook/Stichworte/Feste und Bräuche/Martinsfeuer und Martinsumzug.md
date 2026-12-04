@@ -18,7 +18,7 @@ Martinsfeuer und Martinsumzug
 - Rahmen: 11. November ab 17:00
 - Ort: jährlich wechselnd Stadtplatz und Burg
 - Ausrichter: Stadt; abgesichert von der Feuerwehr
-- Die Kirchen sind in der Stadt mehr als Bekenntnis: Advent, Weihnachten, Martinsfeuer und Orgelreihe feiert die ganze Stadt, gleich wer wohin gehört (Themenband Kirchen und Glaube, vorgemerkt).
+- Die Kirchen sind in der Stadt mehr als Konfession: Advent, Weihnachten, Martinsfeuer und Orgelreihe feiert die ganze Stadt, gleich wer wohin gehört (Themenband Kirchen und Glaube, vorgemerkt).
 - Wenige Wochen später wird in der Stadt der Obelisk vom Brunnen gehoben, bald kommt der Baum, und am elften November ziehen die Kinder mit Laternen zum Martinsfeuer, im Wechsel auf dem Stadtplatz und auf der Burg.
 
 ## Verbunden mit

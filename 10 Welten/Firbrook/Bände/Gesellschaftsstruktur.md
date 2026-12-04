@@ -180,7 +180,7 @@ Die Stadt ist nicht nach Geld geteilt, sondern nach Herkunft, Alter der Familie 
 
 ### Konfessionen
 
-| Bekenntnis | Kirchen | Anteil |
+| Konfession | Kirchen | Anteil |
 |---|---|---|
 | katholisch | Kathedrale (Sitz des Bistums), Kloster, Pfarrkirche in der Unterstadt | rund 55 % |
 | evangelisch | Kirche der Gärtner in Gartenfeld, Pfarrkirche in Kirchacker | rund 20 % |
@@ -188,7 +188,7 @@ Die Stadt ist nicht nach Geld geteilt, sondern nach Herkunft, Alter der Familie 
 | andere oder keine | | rund 22 % |
 | **Summe** | | **100 %** |
 
-Die Kirchen sind in der Stadt mehr als Bekenntnis: Advent, Weihnachten, Martinsfeuer und Orgelreihe feiert die ganze Stadt, gleich wer wohin gehört (Themenband Kirchen und Glaube, vorgemerkt).
+Die Kirchen sind in der Stadt mehr als Konfession: Advent, Weihnachten, Martinsfeuer und Orgelreihe feiert die ganze Stadt, gleich wer wohin gehört (Themenband Kirchen und Glaube, vorgemerkt).
 
 ### Die keltischen Familien
 
