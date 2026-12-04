@@ -19,7 +19,7 @@ der Platz vor der Kirche
 - Name nach: Pfarrer Dónal, der die Kirche baute
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Pfarrer Dónal]] · [[Kirche mit Kirchhof (Unterstadt)]] · [[Weihnachtsbaum am Dónalsplatz]]
+- [[Unterstadt]] · [[Pfarrer Dónal]] · [[Kirche mit Kirchhof (Unterstadt)]] · [[Heilige Nacht]] · [[Weihnachtsbaum am Dónalsplatz]]
 
 ## Fundstellen
 - [[Viertelband_Nord]]
@@ -38,10 +38,13 @@ der Platz vor der Kirche
   - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]
   - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
   - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Kirchenchor St. Dónal der Unterstadt]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-38 · Kirche mit Kirchhof · C]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
+  - [[Terminregister#Frühling]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#Zur Unterstadt: über die Ategnatastraße]]
 - [[Viertelband_Ost]]

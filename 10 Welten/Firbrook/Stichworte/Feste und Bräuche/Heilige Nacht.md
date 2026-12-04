@@ -3,7 +3,7 @@ typ: fest
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Christnacht", "Christmette"]
-wann: "Heilige Nacht; Christnacht; ab dem Morgen danach im Klosterladen; Christnacht, vor der Mette; Heilige Nacht, Mitternacht"
+wann: "Heilige Nacht; Christnacht; ab dem Morgen danach im Klosterladen; Christnacht, vor der Mette; Heilige Nacht, Mitternacht; Heiligabend *(Uhrzeit offen)*"
 quelle: ["Terminregister"]
 tags: [firbrook, stichwort, fest, entwurf]
 ---
@@ -27,9 +27,12 @@ Heilige Nacht: Gottesdienst, alle 16 Glocken zehn Minuten um Mitternacht, danach
 - Christmette, danach die Torglocken · Rahmen: Heilige Nacht, Mitternacht
 - Christmette, danach die Torglocken · Ort: Kloster
 - Christmette, danach die Torglocken · Ausrichter: Abtei St. Johannes
+- Christmette mit dem Kirchenchor der Unterstadt · Rahmen: Heiligabend *(Uhrzeit offen)*
+- Christmette mit dem Kirchenchor der Unterstadt · Ort: Kirche mit Kirchhof (ST-38), Dónalsplatz
+- Christmette mit dem Kirchenchor der Unterstadt · Ausrichter: Kirchenchor St. Dónal der Unterstadt
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Die Lawine am Kloster (1094)]] · [[Abtei St. Johannes]] · [[Hauptplatz]] · [[Bruder Gregory]]
+- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Die Lawine am Kloster (1094)]] · [[Abtei St. Johannes]] · [[Dónalsplatz]] · [[Hauptplatz]] · [[Unterstadt]] · [[Bruder Gregory]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -51,6 +54,8 @@ Heilige Nacht: Gottesdienst, alle 16 Glocken zehn Minuten um Mitternacht, danach
   - [[Bauwerksbuch_Kloster#Der Bau in Etappen]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Kirchenchor St. Dónal der Unterstadt]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
   - [[Gebaeudefuehrer#ST-30 · Kloster · G]]

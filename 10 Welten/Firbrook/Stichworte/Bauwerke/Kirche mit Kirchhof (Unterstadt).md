@@ -35,6 +35,12 @@ Baujahre 1378–1412 · englische Pfarrkirche aus grauem Kalkstein mit Zinnentur
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-38 · Kirche mit Kirchhof · C]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Kapitel 1 · Übersicht]]
+  - [[Buch_der_kleinen_Vereine#Kirchenchor St. Dónal der Unterstadt]]
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]
+  - [[Terminregister#Frühling]]
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#1378–1412 · Die Kirche der Unterstadt]]
   - [[Viertelband_Nord#3 · Straßen und Bebauung]]

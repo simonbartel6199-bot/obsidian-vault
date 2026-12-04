@@ -172,6 +172,8 @@
 | Friedenslicht | im Advent *(Tag offen)* | Kathedrale | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
 | Adventskonzert der Blaskapelle | im Advent *(Tag offen)* | Kirche am Anger, Neelville | Blaskapelle Neelville | Buch der kleinen Vereine |
 | Turmblasen der Blaskapelle | 24. Dezember | Turm der Kirche am Anger, Neelville | Blaskapelle Neelville | Buch der kleinen Vereine |
+| Christmette mit dem Kirchenchor der Unterstadt | Heiligabend *(Uhrzeit offen)* | Kirche mit Kirchhof (ST-38), Dónalsplatz | Kirchenchor St. Dónal der Unterstadt | Buch der kleinen Vereine |
+| Adventssingen des Kirchenchors der Unterstadt | im Advent *(Tag offen)* | Kirche mit Kirchhof (ST-38), Dónalsplatz | Kirchenchor St. Dónal der Unterstadt | Buch der kleinen Vereine |
 
 ### Winter
 
@@ -215,6 +217,7 @@
 | Gildentag der Käsergilde | im Frühjahr *(Tag offen)* | reihum auf einem Hof, abwechselnd Vorland, Kessel, Stadt | Ehrbare Käsergilde vom Tal | Buch der kleinen Vereine |
 | Georgstag der Pfadfinder | im April *(Tag offen)* | Stammesheim in der Unterstadt | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
 | Frühjahrskonzert der Blaskapelle | im Frühjahr *(Tag offen)* | Gastgarten des Cafés und Restaurants am Anger, Neelville; bei schlechtem Wetter im Saal | Blaskapelle Neelville | Buch der kleinen Vereine |
+| Hochamt zu Ostern mit dem Kirchenchor der Unterstadt | Ostersonntag | Kirche mit Kirchhof (ST-38), Dónalsplatz | Kirchenchor St. Dónal der Unterstadt | Buch der kleinen Vereine |
 
 ### Sommer
 

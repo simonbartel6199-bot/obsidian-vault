@@ -794,7 +794,7 @@ Urquhart lehrt Finlay Hamilton das Treiben, Morag Hamilton verkauft die Wolle an
 
 **Gemma Fairfax (42), Ärztin in der Notaufnahme** — fährt jeden Tag über die Ategnatastraße nach Klosterbrunn und kennt die Arena vor allem von den Abenden, an denen sie danach Dienst hat. Wohnt mit ihrer Familie in einem der Zweifamilienhäuser.
 
-**Owain Fairfax (40), Sachbearbeiter in der Stadtverwaltung** — Mann von Gemma Fairfax; geht morgens über die Straße zur Arbeit, gegenüber in die Kuppel, und holt mittags Nora von der Schule ab. Singt im Kirchenchor bei Nerys Bowen.
+**Owain Fairfax (40), Sachbearbeiter in der Stadtverwaltung** — Mann von Gemma Fairfax; geht morgens über die Straße zur Arbeit, gegenüber in die Kuppel, und holt mittags Nora von der Schule ab. Singt Bass im Kirchenchor bei Nerys Bowen und ist dessen Vorsitzender.
 
 **Ailsa Kowalczyk (32), Polizeikommissarin im Streifendienst** — fährt Streife in Stadt und Dörfern, im Winter mit Schneeketten, und kennt nachts die Unterstadt besser als bei Tag. Läuft morgens nach dem Nachtdienst einmal den Burgweg hinauf, um wach zu bleiben.
 

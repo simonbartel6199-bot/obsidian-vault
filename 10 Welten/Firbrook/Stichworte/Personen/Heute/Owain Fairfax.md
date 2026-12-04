@@ -7,7 +7,7 @@ aliases: ["FB-P-00762"]
 alter: 40
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
+quelle: ["Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Owain Fairfax
@@ -15,15 +15,16 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-40 Jahre · Sachbearbeiter in der Stadtverwaltung · An der Ategnatastraße · Unterstadt
+40 Jahre · Sachbearbeiter in der Stadtverwaltung · Vorsitz · An der Ategnatastraße · Unterstadt
 
 ## Stichworte
 - Mann von Gemma Fairfax; geht morgens über die Straße zur Arbeit, gegenüber in die Kuppel, und holt mittags Nora von der Schule ab
-- Singt im Kirchenchor bei Nerys Bowen
+- Singt Bass im Kirchenchor bei Nerys Bowen und ist dessen Vorsitzender
 
 ## Verbunden mit
 - [[Unterstadt]] · [[Ategnatastraße]] · [[Gemma Fairfax]] · [[Nerys Bowen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
+- [[Buch_der_kleinen_Vereine#Kirchenchor St. Dónal der Unterstadt]]
 - [[Viertelband_Nord#13 · Menschen]]

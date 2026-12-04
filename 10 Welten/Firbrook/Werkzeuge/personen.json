@@ -4984,7 +4984,7 @@
   "name": "Owain Fairfax",
   "alter": 40,
   "rolle": "Sachbearbeiter in der Stadtverwaltung",
-  "text": "Mann von Gemma Fairfax; geht morgens über die Straße zur Arbeit, gegenüber in die Kuppel, und holt mittags Nora von der Schule ab. Singt im Kirchenchor bei Nerys Bowen.",
+  "text": "Mann von Gemma Fairfax; geht morgens über die Straße zur Arbeit, gegenüber in die Kuppel, und holt mittags Nora von der Schule ab. Singt Bass im Kirchenchor bei Nerys Bowen und ist dessen Vorsitzender.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "An der Ategnatastraße",
   "kopf": [
@@ -6225,6 +6225,36 @@
    "Blaskapelle Neelville"
   ],
   "zeile": 376,
+  "art": "zelle"
+ },
+ {
+  "name": "Owain Fairfax",
+  "alter": 40,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Kirchenchor St. Dónal der Unterstadt",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 6 · Chöre und Musik",
+   "Kirchenchor St. Dónal der Unterstadt"
+  ],
+  "zeile": 390,
+  "art": "zelle"
+ },
+ {
+  "name": "Nerys Bowen",
+  "alter": 50,
+  "rolle": "Chorleiterin",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Kirchenchor St. Dónal der Unterstadt",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 6 · Chöre und Musik",
+   "Kirchenchor St. Dónal der Unterstadt"
+  ],
+  "zeile": 391,
   "art": "zelle"
  },
  {

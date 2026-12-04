@@ -38,7 +38,7 @@
 | 20 | Landfrauen Firbrook und Tal | Natur und Land | Dorfgemeinschaftshäuser reihum | Kapitel 4 |
 | 21 | Pfadfinderstamm Firbrook | Jugend | Stammesheim in der Unterstadt | Kapitel 5 |
 | 22 | Blaskapelle Neelville | Chöre und Musik | Neelville, Probenraum über der Schreinerei Tator | Kapitel 6 |
-| 23 | Kirchenchor der Unterstadt | Chöre und Musik; Leiterin Nerys Bowen | Unterstadt | Buch der Menschen Firbrook |
+| 23 | Kirchenchor St. Dónal der Unterstadt | Chöre und Musik | Unterstadt, Kirche ST-38 | Kapitel 6 |
 | 24 | Kirchenchor Neelville | Chöre und Musik; Organist und Chorleiter Gregor Janisch | Neelville | Buch der Menschen Dörfer |
 | 25 | Stammtisch der Fischerfamilien | Gruppen und Runden; Gasthaus Zum Netz | Fischerwiek | Viertelband West |
 | 26 | Stammtisch der Ehemaligen | Gruppen und Runden; Ruheständler der Stadtverwaltung, jeden ersten Donnerstag im Monat | Altstadt | Organisationsband Stadtverwaltung |
@@ -378,3 +378,18 @@ Conán Gosselin studiert und organisiert nebenher alles, vom Gruppenplan bis zum
 | **Feste Termine** | Frühjahrskonzert im Gastgarten des Cafés am Anger; Almabtrieb im September; Adventskonzert in der Kirche am Anger; Turmblasen an Heiligabend vom Kirchturm |
 
 Glenna Li hat die Jugendkapelle von sechs auf zwanzig Kinder gebracht, indem sie jedem Erstklässler ein Instrument in die Hand drückte, bevor die Eltern widersprechen konnten. Seit sie Vorsitzende ist, sitzt in jeder Probe mindestens ein Kind auf der Bank und wartet auf seinen Einsatz.
+
+### Kirchenchor St. Dónal der Unterstadt
+
+| | |
+|---|---|
+| **Name** | Kirchenchor St. Dónal der Unterstadt |
+| **Gegründet** | 1412, mit der Weihe der Kirche |
+| **Mitglieder** | rund 60 Sängerinnen und Sänger |
+| **Ort** | Kirche mit Kirchhof (ST-38), Dónalsplatz 1; geprobt wird auf der Empore |
+| **Vorsitz** | **Owain Fairfax** (40), Sachbearbeiter in der Stadtverwaltung, Bass |
+| **Chorleiterin** | Nerys Bowen (50), Organistin |
+| **Was er tut** | singt in den Hochämtern an Ostern, Fronleichnam und Weihnachten; Adventssingen; die Christmette |
+| **Feste Termine** | Christmette an Heiligabend; Adventssingen; Hochamt zu Ostern |
+
+Owain Fairfax führt die Chorkasse wie eine Akte mit Aktenzeichen und hat für jede Notenmappe eine Ausleihkarte angelegt. Nerys Bowen nennt ihn den einzigen Bass, der nie zu spät kommt, aber immer zu früh fertig ist.

@@ -27,7 +27,7 @@ Hier lag der Ort, bevor es die Stadt gab, und die Familien sind geblieben; wer h
 - Gliederung: am Fuß des Burghügels die alte Unterstadt mit Kirche und den Gassen von 1667, der historische Ort, aus dem das Viertel gewachsen ist und den die Karte als „Alte Unterstadt“ markiert (Geschichtsbuch, Benannte Orte); am Hang der Burgweg hinauf zur Burg; ringsum das Wohngebiet der grauen …
 
 ## Verbunden mit
-- angrenzend: [[Neustadt]] · [[Klosterbrunn]] · [[Kirchacker]] · [[Die Normannen (Epoche)]] · [[Winterturnier der Ritter]] · [[Gedenken an die Sieben von 1848]] · [[Laternenführung auf der Burg]] · [[Weihnachtsbaum am Dónalsplatz]] · [[Lichter an den Pestgräbern]]
+- angrenzend: [[Neustadt]] · [[Klosterbrunn]] · [[Kirchacker]] · [[Die Normannen (Epoche)]] · [[Winterturnier der Ritter]] · [[Gedenken an die Sieben von 1848]] · [[Laternenführung auf der Burg]] · [[Heilige Nacht]] · [[Weihnachtsbaum am Dónalsplatz]] · [[Lichter an den Pestgräbern]]
 - Teilgebiete: [[Alte Unterstadt]] · [[Hofblöcke (Unterstadt)]] · [[Arenapark (Unterstadt)]] · [[Wohngebiet Unterstadt]]
 - Straßen und Plätze: [[Ambigatosring]] · [[Ategnatastraße]] · [[Aubry-Ring]] · [[Bellovesosstraße]] · [[Bláthnaidgasse]] · [[Burgweg]] · [[Cammiagasse]] · [[Cingetorixstraße]] · [[Dunnestraße]] · [[Dónalsplatz]] · [[Gaillardstraße]] · [[Gobannitiosstraße]] · [[Gráinnestraße]] · [[Lamontstraße]] · [[MacAulaystraße]] · [[MacIlwraithstraße]] · [[MacNicolstraße]] · [[MacRorystraße]] · [[Mallisastraße]] · [[Maxwellstraße]] · [[McQueenstraße]] · [[Mostynstraße]] · [[Nualastraße]] · [[Riganastraße]] · [[Segomarastraße]] · [[Senovirastraße]] · [[Smertulastraße]] · [[Speicherplatz]] · [[Sweeneystraße]] · [[Urquhartstraße]] · [[Ó-Riain-Straße]]
 - Organisationen: [[Polizeiinspektion]]
@@ -55,6 +55,8 @@ Hier lag der Ort, bevor es die Stadt gab, und die Familien sind geblieben; wer h
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Unterstadt]]
   - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Kirchenchor St. Dónal der Unterstadt]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#Unterstadt]]
   - [[Gebaeudefuehrer#ST-33 · Wohngebiet Unterstadt · E]]
