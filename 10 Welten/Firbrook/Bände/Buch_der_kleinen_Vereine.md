@@ -36,7 +36,7 @@
 | 18 | Imkerverein Firbrook und Tal | Natur und Land | Klosterbrunn, Neelville | Kapitel 4 |
 | 19 | Käsergilde vom Tal | Natur und Land | Höfe reihum, Herbstmarkt | Kapitel 4 |
 | 20 | Landfrauen Firbrook und Tal | Natur und Land | Dorfgemeinschaftshäuser reihum | Kapitel 4 |
-| 21 | Pfadfinderstamm Firbrook | Jugend | Stammesheim *(offen)* | Kapitel 5 |
+| 21 | Pfadfinderstamm Firbrook | Jugend | Stammesheim in der Unterstadt | Kapitel 5 |
 | 22 | Blaskapelle Neelville | Chöre und Musik; Dirigent Dirk Tator | Neelville | Ortsband Neelville, Terminregister |
 | 23 | Kirchenchor der Unterstadt | Chöre und Musik; Leiterin Nerys Bowen | Unterstadt | Buch der Menschen Firbrook |
 | 24 | Kirchenchor Neelville | Chöre und Musik; Organist und Chorleiter Gregor Janisch | Neelville | Buch der Menschen Dörfer |
@@ -101,7 +101,7 @@ Hier läuft, wer nicht schnell sein will: Rentner, Mütter mit Laufwagen, Lehrer
 | **Vorsitz** | **Kaja Wynn** (46), Skilehrerin und Pensionswirtin, früher Rennläuferin im Verein; leitet seit sechs Jahren die Kinderskikurse und übernahm den Vorsitz, als niemand sonst wollte |
 | **Abteilungen** | Ski alpin, Langlauf, Skitouren, Rodeln; im Sommer Berglauf und Trockentraining |
 | **Was er tut** | Skikurse für Kinder an den Winterwochenenden; spurt mit der Stadt die Loipe; viele Mitglieder sind zugleich in der Bergwacht |
-| **Feste Termine** | Vereinsmeisterschaft am Hausberg im Februar; Nachtrodeln im Januar; Skibörse im November |
+| **Feste Termine** | Vereinsmeisterschaft am Hausberg im Februar; Nachtrodeln im Januar auf dem Rodelweg von der Mittelstation zur Talstation; Skibörse im November |
 
 Im Winter der zweitlauteste Verein der Stadt nach den Eishockeyfans. Fast jedes Kind aus dem Tal hat beim SC das Skifahren gelernt, und die Bergwacht holt ihren Nachwuchs fast nur von hier.
 
@@ -174,7 +174,7 @@ Ein Verein, der fast verschwunden wäre, bis zwei junge Männer unter der Marqui
 | **Ort** | Gasthaus Zum Netz am Steinarplatz für Treffen und Versammlungen; die drei Grünplätze der Wiek |
 | **Vorsitz** | **Svantje Lorenzen** (51), aus einer alten Fischerfamilie der Wiek, Tanzleiterin der Volkstanzgruppe |
 | **Was er tut** | richtet Mittsommer in der Wiek aus und schmückt die Maibäume; Luciafest im Advent mit Lichterkronen und Gesang; Sprachkurse in Schwedisch, Norwegisch und Dänisch an der Volkshochschule; Volkstanzgruppe; pflegt die Geschichte der Nordmänner im Tal |
-| **Feste Termine** | Mittsommer auf den Grünplätzen; Luciafest am 13. Dezember; Krebsfest im August |
+| **Feste Termine** | Mittsommer auf den Grünplätzen; Luciafest am 13. Dezember mit Lichterzug über den Steinarplatz und Gesang vor dem Gasthaus Zum Netz; Krebsfest im August |
 
 Der Verein hält das Nordische der Wiek lebendig, ohne ein Museum daraus zu machen. Wer zu Mittsommer an einem Maibaum mittanzt, ist für einen Abend Wiekmann, egal woher er kommt.
 
@@ -310,7 +310,7 @@ Der Verein lebt mit einem Ehrenmitglied, das keine Mitgliedschaft braucht: Knud 
 | **Ort** | Lehrbienenstand im Obstgarten des Klosters, Klosterbrunn (BWB Kloster); Versammlungen im Café und Restaurant am Anger in Neelville |
 | **Vorsitz** | **Annaig Le Floch** (51), Imkerin in Neelville |
 | **Was er tut** | Kurse für Neuimker; Schwarmfang in der Stadt im Mai und Juni; Bekämpfung der Varroamilbe; Honigprämierung; im Sommer Wanderung der Völker auf die Almen für den Almrosenhonig |
-| **Feste Termine** | Honigmarkt im September; Schwarmsaison im Mai und Juni mit Notruf |
+| **Feste Termine** | Honigmarkt im September im Obstgarten des Klosters; Schwarmsaison im Mai und Juni mit Notruf |
 
 Wer in Firbrook im Mai einen Schwarm am Gartenzaun hängen hat, ruft den Verein an, und meistens kommt jemand mit Kiste und Schleier, bevor die Nachbarn die Feuerwehr gerufen haben.
 
@@ -342,7 +342,7 @@ Ole Ek und Franz Ohse stellen beim Käsepreis ihre Laibe so weit auseinander, wi
 | **Ort** | Treffen reihum in den Dorfgemeinschaftshäusern; im Advent der Stand auf dem Weihnachtsmarkt |
 | **Vorsitz** | **Valerie Butler** (41), Bäuerin auf einem Milchviehhof im Vorland |
 | **Was sie tun** | Kurse für Einkochen, Brot und Kränze; Vorträge; Ausflüge; der Erntedankkranz; im Advent Plätzchen- und Stollenverkauf für einen guten Zweck |
-| **Feste Termine** | Erntedank im Oktober; Adventsstand auf dem Weihnachtsmarkt |
+| **Feste Termine** | Erntedank im Oktober mit dem Kranz in der Kathedrale; Adventsstand auf dem Weihnachtsmarkt |
 
 Valerie Butler hat den Hof von ihrem Mann übernommen, als er lieber Lkw fahren wollte. Den Erntedankkranz bindet sie jedes Jahr allein und lässt niemanden zusehen.
 
@@ -355,9 +355,9 @@ Valerie Butler hat den Hof von ihrem Mann übernommen, als er lieber Lkw fahren 
 | **Name** | Pfadfinderstamm Firbrook |
 | **Gegründet** | 1929 |
 | **Mitglieder** | rund 90, davon etwa 70 Kinder und Jugendliche in vier Stufen von Wölflingen bis Rover |
-| **Ort** | Stammesheim *(offen)*; Zeltplatz für Sommerlager *(offen)* |
+| **Ort** | Stammesheim in einer alten Scheune in der Unterstadt; Zeltplatz für das Sommerlager auf einer Wiese am Karsee unterhalb der Karseehütte (ST-50) |
 | **Vorsitz** | **Conán Gosselin** (26), Stammesvorsitzender, Student |
-| **Was sie tun** | Gruppenstunden; Wochenendfahrten und Sommerlager; Knotenkunde, Kartenlesen, Feuer machen; im Advent bringen sie das Friedenslicht in die Stadt |
+| **Was sie tun** | Gruppenstunden; Wochenendfahrten und Sommerlager; Knotenkunde, Kartenlesen, Feuer machen; im Advent bringen sie das Friedenslicht in die Stadt und senden es in der Kathedrale aus |
 | **Feste Termine** | Friedenslicht im Advent; Sommerlager in den Ferien; Georgstag im April |
 
 Conán Gosselin studiert und organisiert nebenher alles, vom Gruppenplan bis zum letzten Hering im Sommerlager. Seine Mutter fragt jedes Jahr, ob er nicht lieber für die Prüfungen lernen sollte.

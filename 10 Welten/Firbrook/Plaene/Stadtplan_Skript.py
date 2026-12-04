@@ -4253,6 +4253,11 @@ HUETTEN_STATS["Teehaus Abstand Ringstraße m"] = [round(float(_hd_ring[int(p[1] 
 HUETTEN_STATS["Kat I Abstand Straße m"] = [round(float(_hd_str[int(h[1][1] / G), int(h[1][0] / G)])) for h in HUETTEN if h[0].startswith("Schutzhütte")]
 w('<!-- Hütten im Gebirge -->')
 w(f'<path d="{poly_d(HOEHENWEG, False)}" fill="none" stroke="{P["rot"]}" stroke-width="{8 * LS:.0f}" stroke-dasharray="{30 * LS:.0f} {20 * LS:.0f}" stroke-opacity="0.8"/><!-- Höhenweg zwischen den Teehäusern, ca. {length(HOEHENWEG) / 1000:.1f} km -->')
+# Rodelweg des SC Firbrook: Mittelstation – Talstation, Gefälle höchstens 18 % (Entwurf)
+RODELWEG = route(tuple(MITTE), tuple(TAL), 0.18, _hwasser, climb_w=1.0, step=1)
+HUETTEN_STATS["Rodelweg km"] = round(length(RODELWEG) / 1000, 1)
+w(f'<path d="{poly_d(RODELWEG, False)}" fill="none" stroke="{P["kontur"]}" stroke-width="{7 * LS:.0f}" stroke-dasharray="{12 * LS:.0f} {12 * LS:.0f}" stroke-opacity="0.85"/><!-- Rodelweg des SC Firbrook, Mittelstation – Talstation, ca. {length(RODELWEG) / 1000:.1f} km, Gefälle höchstens 18 % (Entwurf) -->')
+w(f'<text x="{RODELWEG[len(RODELWEG)//2][0]:.0f}" y="{RODELWEG[len(RODELWEG)//2][1]:.0f}" font-size="{60 * LS:.0f}" fill="{P["schrift2"]}">Rodelweg</text>')
 for _a, (_x, _y), _b, _t, _z in HUETTEN:
     w(f'<rect x="{_x - _b / 2:.1f}" y="{_y - _t / 2:.1f}" width="{_b}" height="{_t}" fill="{P["bau"]}"/><g transform="translate({_x:.0f},{_y:.0f})"><path d="M-130,85 L0,-120 L130,85 Z" fill="{P["papier"]}" stroke="{P["rot"]}" stroke-width="22"/></g><!-- {_a}, ca. {f"{_z:,.0f}".replace(",", ".")} m, Grundfläche ca. {_b} x {_t} m -->')
 print("HUETTEN", json.dumps(HUETTEN_STATS, ensure_ascii=False))

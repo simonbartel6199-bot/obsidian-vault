@@ -19,7 +19,7 @@ Luciafest in der Fischerwiek: Kinder der Grundschule Fischerwiek mit Lichterkron
 - Luciafest in der Fischerwiek: Kinder der Grundschule Fischerwiek mit Lichterkronen durch die Bunte Reihe zur alten Kirche, danach Safranbrötchen im Gasthaus Zum Netz · Ort: Fischerwiek, Bunte Reihe, Steinarplatz
 - Luciafest in der Fischerwiek: Kinder der Grundschule Fischerwiek mit Lichterkronen durch die Bunte Reihe zur alten Kirche, danach Safranbrötchen im Gasthaus Zum Netz · Ausrichter: Grundschule Fischerwiek mit der Freien evangelischen Gemeinde
 - Luciafest mit Lichterkronen und Gesang · Rahmen: 13. Dezember
-- Luciafest mit Lichterkronen und Gesang · Ort: Fischerwiek *(Ort offen)*
+- Luciafest mit Lichterkronen und Gesang · Ort: Fischerwiek, Lichterzug über den Steinarplatz, Gesang vor dem Gasthaus Zum Netz
 - Luciafest mit Lichterkronen und Gesang · Ausrichter: Norden-Verein Wiek
 - Dezember das Luciafest gefeiert wird.
 - Dezember ziehen die Kinder der Grundschule Fischerwiek mit Lichterkronen durch die Bunte Reihe zur weißen Kirche, zum Luciafest; danach gibt es im Gasthaus Zum Netz Safranbrötchen.

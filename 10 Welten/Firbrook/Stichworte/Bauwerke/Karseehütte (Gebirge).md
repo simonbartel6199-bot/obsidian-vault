@@ -34,6 +34,7 @@ Baujahr 1934 · Rustikalstil der Nationalparkbauten, Rundholz auf Feldstein · a
   - [[Gebaeudefuehrer#ST-50 · Karseehütte · E]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Bergsteigerverein Firbrook]]
+  - [[Buch_der_kleinen_Vereine#Pfadfinderstamm Firbrook]]
 - [[Terminregister]]
   - [[Terminregister#Sommer]]
   - [[Terminregister#Herbst]]

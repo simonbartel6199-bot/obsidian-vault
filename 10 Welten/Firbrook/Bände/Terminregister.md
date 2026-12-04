@@ -163,13 +163,13 @@
 | Nordlicht-Spiel: Heimspiel im Nordlicht-Trikot zur längsten Nacht | das Heimspiel, das dem 21. Dezember am nächsten liegt | Arena | Firbrook HK | Vereinsbuch Handball 3 |
 | Weihnachtsturnen der Kinder | im Advent *(Tag offen)* | Dreifeldhalle der MacCorquodale-Schulen (ST-27) | TV Firbrook 1848 | Buch der kleinen Vereine |
 | Silvesterlauf auf dem Bootsweg | 31. Dezember *(Uhrzeit offen)* | Fischerwiek, Bootsweg | Laufclub Wiek | Buch der kleinen Vereine |
-| Luciafest mit Lichterkronen und Gesang | 13. Dezember | Fischerwiek *(Ort offen)* | Norden-Verein Wiek | Buch der kleinen Vereine |
+| Luciafest mit Lichterkronen und Gesang | 13. Dezember | Fischerwiek, Lichterzug über den Steinarplatz, Gesang vor dem Gasthaus Zum Netz | Norden-Verein Wiek | Buch der kleinen Vereine |
 | Nachtwache und Ritterschlag | längste Nacht, 21. Dezember | Kapelle der Burg | Ritterschaft vom Burghügel | Buch der kleinen Vereine, BWB Burg |
 | Krippenspiel der Laienbühne | an den Adventswochenenden | Festsaal der Burg | Laienbühne Firbrook | Buch der kleinen Vereine |
 | Lichter in den Arkaden des Roten Turms, Turm geöffnet | im Advent *(Tage offen)* | Roter Turm (ST-54) | Turmverein | GF ST-54, Buch der kleinen Vereine |
 | Barbaratag mit dem Licht am Mundloch | 4. Dezember | Candlewick, Mundloch des Alten Bergwerks (BS-02) | Grubenverein Candlewick | Buch der kleinen Vereine |
 | Adventsstand mit Plätzchen und Stollen | im Advent | Weihnachtsmarkt | Landfrauen Firbrook und Tal | Buch der kleinen Vereine |
-| Friedenslicht | im Advent *(Tag offen)* | *(offen)* | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
+| Friedenslicht | im Advent *(Tag offen)* | Kathedrale | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
 
 ### Winter
 
@@ -183,7 +183,7 @@
 | Museum Burg, Winterzeit | November bis März | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
 | Whiteout Game: ein Heimspiel, bei dem Mannschaft und ganzes Stadion in Weiß kommen; die Mannschaft spielt im Whiteout-Trikot | erstes Heimspiel im Januar | Stadion | Firbrook Athletic 1900, Fanabteilung | Vereinsbuch Fußball 3, 10 |
 | Schweigeminute für die Toten des Seilbahnunglücks von 1994 | erstes Heimspiel im Winter | Stadion | Firbrook Athletic 1900 | Vereinsbuch Fußball 2, 10 |
-| Nachtrodeln | im Januar *(Tag offen)* | Rodelwege am Hausberg *(Strecke offen)* | SC Firbrook | Buch der kleinen Vereine |
+| Nachtrodeln | im Januar *(Tag offen)* | Rodelweg von der Mittelstation zur Talstation (ST-46) | SC Firbrook | Buch der kleinen Vereine |
 | Vereinsmeisterschaft im Skifahren | im Februar *(Tag offen)* | Pisten am Hausberg (ST-46) | SC Firbrook | Buch der kleinen Vereine |
 | Vereinsmeisterschaft im Curling | im Januar *(Tag offen)* | Trainingshalle Eishockey an der Arena (ST-35) | Firbrook Curling Club | Buch der kleinen Vereine |
 | Bonspiel auf dem Kurparkteich | in kalten Wintern, wenn die Stadt das Eis freigibt (lose) | Kurparkteich, Klosterbrunn | Firbrook Curling Club | Buch der kleinen Vereine |
@@ -211,7 +211,7 @@
 | Uferputz | im Mai *(Tag offen)* | Ufer von Firwater, Mühlkanal und Weihern | Angelverein Firwater | Buch der kleinen Vereine |
 | Schwarmsaison mit Notruf für Bienenschwärme | Mai und Juni | Stadt und Dörfer | Imkerverein Firbrook und Tal | Buch der kleinen Vereine |
 | Gildentag der Käsergilde | im Frühjahr *(Tag offen)* | reihum auf einem Hof, abwechselnd Vorland, Kessel, Stadt | Ehrbare Käsergilde vom Tal | Buch der kleinen Vereine |
-| Georgstag der Pfadfinder | im April *(Tag offen)* | *(offen)* | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
+| Georgstag der Pfadfinder | im April *(Tag offen)* | Stammesheim in der Unterstadt | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
 
 ### Sommer
 
@@ -241,7 +241,7 @@
 | Blitzturnier am Bahnhofsplatz | im Sommer *(Tag offen)* | Bahnhofsplatz, unter der Marquise des Grand Hôtel | Schachclub Firbrook | Buch der kleinen Vereine |
 | Krebsfest | im August *(Tag offen)* | Gasthaus Zum Netz, Steinarplatz | Norden-Verein Wiek | Buch der kleinen Vereine |
 | Gartenfest mit Rosenschau | im August *(Tag offen)* | Kleingärten in Gartenfeld | Kleingartenverein Firbrook | Buch der kleinen Vereine |
-| Sommerlager der Pfadfinder | in den Sommerferien | Zeltplatz *(offen)* | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
+| Sommerlager der Pfadfinder | in den Sommerferien | Wiese am Karsee unterhalb der Karseehütte (ST-50) | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
 
 ### Herbst
 
@@ -266,8 +266,8 @@
 | Premiere des Herbststücks der Laienbühne | im Herbst *(Tag offen)* | Festsaal der Burg | Laienbühne Firbrook | Buch der kleinen Vereine |
 | Erntedank mit Preis für den schwersten Kürbis | im Oktober *(Tag offen)* | Kleingärten in Gartenfeld | Kleingartenverein Firbrook | Buch der kleinen Vereine |
 | Königsfischen | im September *(Tag offen)* | Firwater *(Abschnitt offen)* | Angelverein Firwater | Buch der kleinen Vereine |
-| Honigmarkt mit Honigprämierung | im September *(Tag und Ort offen)* | *(offen)* | Imkerverein Firbrook und Tal | Buch der kleinen Vereine |
-| Erntedank mit Erntedankkranz | im Oktober *(Tag offen)* | *(offen)* | Landfrauen Firbrook und Tal | Buch der kleinen Vereine |
+| Honigmarkt mit Honigprämierung | im September *(Tag offen)* | Obstgarten des Klosters, Klosterbrunn | Imkerverein Firbrook und Tal | Buch der kleinen Vereine |
+| Erntedank mit Erntedankkranz | im Oktober *(Tag offen)* | Kathedrale | Landfrauen Firbrook und Tal | Buch der kleinen Vereine |
 
 ---
 
