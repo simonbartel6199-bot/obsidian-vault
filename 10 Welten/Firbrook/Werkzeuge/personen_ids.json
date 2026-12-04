@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1010,
+ "naechste": 1012,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -10095,6 +10095,26 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Einsiedler"
+  },
+  {
+   "id": "FB-P-01010",
+   "seit": "2026-12-04",
+   "name": "Misty Toe",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Misty Toe.md",
+   "geburtsjahr": 1997,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Blumen, im Advent Mistelzweige; Floristin auf dem Wochenmarkt"
+  },
+  {
+   "id": "FB-P-01011",
+   "seit": "2026-12-04",
+   "name": "Lars Krismes",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Lars Krismes.md",
+   "geburtsjahr": 1988,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Lichtertechniker der Stadtwerke"
   }
  ],
  "weltjahr": 2026,

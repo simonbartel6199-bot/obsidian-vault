@@ -172,12 +172,19 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 | **Weidefleisch und Wurst** | Munro-Hof | Allan Munro (64) |
 | **Mehl und Brot** | Boudreau-Hof | Johanne Boudreau (60) |
 | **Alte Kartoffelsorten, Tannenhonig, im Advent Christbäume** | Lindberg-Hof | Antke Lindberg (49) |
+| **Blumen, im Advent Mistelzweige** | eigener Stand | Misty Toe (29) |
 | **Hofstände der Ortsgemeinden** | Höfe aus Glenhaven, Neelville und Candlewick | ohne eigene Personen |
 
 
+**Misty Toe (29), Floristin auf dem Wochenmarkt** — verkauft Schnittblumen aus dem Tal und im Advent Mistelzweige, die sie selbst von den alten Obstbäumen am Kloster schneidet. Über ihrem Stand hängt ein Zweig; wer darunter stehen bleibt, kauft meistens zwei.
+
+### Die Lichter in der Stadt
+
+**Lars Krismes (38), Lichtertechniker der Stadtwerke** — hängt jedes Jahr im November die Lichterketten in der Altstadt auf, sitzt dafür drei Wochen im Hubsteiger und legt am ersten Advent den großen Schalter um, der die ganze Altstadt auf einmal hell macht.
+
 ---
 
-**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, dazu vier auf dem Wochenmarkt: 54, davon 27 Frauen und 27 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu.
+**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 56, davon 28 Frauen und 28 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
 
 ---
 

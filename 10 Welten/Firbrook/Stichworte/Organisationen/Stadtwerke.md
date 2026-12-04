@@ -25,9 +25,10 @@ Städtische Versorgung mit Wasser, Strom, Fernwärme und Müllabfuhr; ein Themen
 ## Verbunden mit
 - [[Stadtverwaltung Firbrook]] · [[Firbrooker Verkehrsbetriebe]] · [[Kirchacker]] · [[Sveinssonstraße]] · [[Isabeaustraße]]
 
-## Personen (5)
+## Personen (6)
 - [[Tanja Arndt]] (52) · Fahrerin beim Bauhof
 - [[Lenny Gerlach]] (31) · Elektriker bei den Stadtwerken
+- [[Lars Krismes]] (38) · Lichtertechniker der Stadtwerke
 - [[Matthieu Leroux]] (33) · Ingenieur bei den Stadtwerken
 - [[Steven Mackenzie]] (42) · Elektriker bei den Stadtwerken
 - [[Brett Rowe]] (43) · Elektriker bei den Stadtwerken
@@ -54,6 +55,7 @@ Städtische Versorgung mit Wasser, Strom, Fernwärme und Müllabfuhr; ein Themen
   - [[Buch_der_Menschen_Doerfer#Hintergassen]]
   - [[Buch_der_Menschen_Doerfer#Gassen]]
 - [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Die Lichter in der Stadt]]
   - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
   - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]
   - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]
