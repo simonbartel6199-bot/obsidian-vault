@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1006,
+ "naechste": 1007,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -4689,7 +4689,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gregor Janisch.md",
    "geburtsjahr": 1974,
    "zeit": null,
-   "rolle": "Organist und Chorleiter; Anger",
+   "rolle": "Organist und Chorleiter; Chorleiter; Anger",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -10052,6 +10052,16 @@
    "name": "Glenna Li",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Glenna Li.md",
    "geburtsjahr": 1992,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vorsitz"
+  },
+  {
+   "id": "FB-P-01006",
+   "seit": "2026-12-04",
+   "name": "Brietta Kranich",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Brietta Kranich.md",
+   "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
    "rolle": "Vorsitz"

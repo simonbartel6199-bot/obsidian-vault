@@ -47,6 +47,7 @@ Neelville liegt auf der besten Weide des Tals, gerodet von einer Familie, die de
   - [[Buch_der_Menschen_Doerfer#Neelville]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Blaskapelle Neelville]]
+  - [[Buch_der_kleinen_Vereine#Kirchenchor Neelville]]
 - [[Fuhrparkdokument_Feuerwehr]]
   - [[Fuhrparkdokument_Feuerwehr#8 · Dorfwehr Neelville]]
 - [[Fuhrparkdokument_Rettungsdienst]]

@@ -39,7 +39,7 @@
 | 21 | Pfadfinderstamm Firbrook | Jugend | Stammesheim in der Unterstadt | Kapitel 5 |
 | 22 | Blaskapelle Neelville | Chöre und Musik | Neelville, Probenraum über der Schreinerei Tator | Kapitel 6 |
 | 23 | Kirchenchor St. Dónal der Unterstadt | Chöre und Musik | Unterstadt, Kirche ST-38 | Kapitel 6 |
-| 24 | Kirchenchor Neelville | Chöre und Musik; Organist und Chorleiter Gregor Janisch | Neelville | Buch der Menschen Dörfer |
+| 24 | Kirchenchor Neelville | Chöre und Musik | Neelville, Kirche am Anger | Kapitel 6 |
 | 25 | Stammtisch der Fischerfamilien | Gruppen und Runden; Gasthaus Zum Netz | Fischerwiek | Viertelband West |
 | 26 | Stammtisch der Ehemaligen | Gruppen und Runden; Ruheständler der Stadtverwaltung, jeden ersten Donnerstag im Monat | Altstadt | Organisationsband Stadtverwaltung |
 | 27 | Stammtisch der Feuerwehrleute | Gruppen und Runden; nach der Übung | Ost | Viertelband Ost |
@@ -393,3 +393,18 @@ Glenna Li hat die Jugendkapelle von sechs auf zwanzig Kinder gebracht, indem sie
 | **Feste Termine** | Christmette an Heiligabend; Adventssingen; Hochamt zu Ostern |
 
 Owain Fairfax führt die Chorkasse wie eine Akte mit Aktenzeichen und hat für jede Notenmappe eine Ausleihkarte angelegt. Nerys Bowen nennt ihn den einzigen Bass, der nie zu spät kommt, aber immer zu früh fertig ist.
+
+### Kirchenchor Neelville
+
+| | |
+|---|---|
+| **Name** | Kirchenchor Neelville |
+| **Gegründet** | 1764, mit der Weihe der Kirche am Anger |
+| **Mitglieder** | rund 35 |
+| **Ort** | Kirche am Anger, Neelville; Proben im Winter in der Sakristei, weil die Kirche nicht geheizt wird |
+| **Vorsitz** | **Brietta Kranich** (44), Gemeindesekretärin im Pfarrbüro, Sopran |
+| **Chorleiter** | Gregor Janisch (52), Organist |
+| **Was er tut** | singt in den Gottesdiensten an den Festtagen und zum Erntedank im Gastgarten des Cafés am Anger; Weihnachtsgottesdienst |
+| **Feste Termine** | Erntedank; Gottesdienst an Heiligabend; Osternacht |
+
+Brietta Kranich führt Ylva Rousseaus Kalender und den des Chors im selben Heft. Seitdem fallen Probe und Gemeinderat nie mehr auf denselben Abend, und niemand weiß, wie sie das macht.

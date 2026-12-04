@@ -6258,6 +6258,36 @@
   "art": "zelle"
  },
  {
+  "name": "Brietta Kranich",
+  "alter": 44,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Kirchenchor Neelville",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 6 · Chöre und Musik",
+   "Kirchenchor Neelville"
+  ],
+  "zeile": 405,
+  "art": "zelle"
+ },
+ {
+  "name": "Gregor Janisch",
+  "alter": 52,
+  "rolle": "Chorleiter",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Kirchenchor Neelville",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 6 · Chöre und Musik",
+   "Kirchenchor Neelville"
+  ],
+  "zeile": 406,
+  "art": "zelle"
+ },
+ {
   "name": "Ivy Cormier",
   "alter": 49,
   "rolle": "Hauptbrandmeisterin",
