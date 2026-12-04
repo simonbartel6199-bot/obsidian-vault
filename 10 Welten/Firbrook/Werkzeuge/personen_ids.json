@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 996,
+ "naechste": 997,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -9952,6 +9952,16 @@
    "name": "Svantje Lorenzen",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Svantje Lorenzen.md",
    "geburtsjahr": 1975,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vorsitz"
+  },
+  {
+   "id": "FB-P-00996",
+   "seit": "2026-12-04",
+   "name": "Russell MacKay",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Russell MacKay.md",
+   "geburtsjahr": 1970,
    "zeit": null,
    "status": "aktiv",
    "rolle": "Vorsitz"

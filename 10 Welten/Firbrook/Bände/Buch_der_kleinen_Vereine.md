@@ -25,8 +25,8 @@
 | 7 | Bergsteigerverein Firbrook | Sport, Hütten | Gebirge, Karseehütte | Kapitel 2 |
 | 8 | Schachclub Firbrook | Sport | Altstadt, Stadtbibliothek | Kapitel 2 |
 | 9 | Norden-Verein Wiek | Kultur und Brauchtum | Fischerwiek | Kapitel 3 |
-| 10 | Gesellschaft für gälische Kultur | Kultur und Brauchtum | *(offen)* | *(offen)* |
-| 11 | Pipe Band | Kultur und Brauchtum, Musik | *(offen)* | *(offen)* |
+| 10 | Gälische Gesellschaft Firbrook | Kultur und Brauchtum | Altstadt, Musikschule | Kapitel 3 |
+| 11 | Pipe Band | Kultur und Brauchtum, Musik; Abteilung der Gälischen Gesellschaft | *(offen)* | *(offen)* |
 | 12 | Ritterschaft vom Burghügel | Kultur und Brauchtum | Unterstadt, Burghügel | *(offen)* |
 | 13 | Laienbühne | Kultur und Brauchtum | *(offen)* | *(offen)* |
 | 14 | Turmverein | Kultur und Brauchtum; Erhaltung des Roten Turms, gegründet in den 1890er-Jahren | Altstadt | Gebäudeführer |
@@ -177,3 +177,17 @@ Ein Verein, der fast verschwunden wäre, bis zwei junge Männer unter der Marqui
 | **Feste Termine** | Mittsommer auf den Grünplätzen; Luciafest am 13. Dezember; Krebsfest im August |
 
 Der Verein hält das Nordische der Wiek lebendig, ohne ein Museum daraus zu machen. Wer zu Mittsommer an einem Maibaum mittanzt, ist für einen Abend Wiekmann, egal woher er kommt.
+
+### Gälische Gesellschaft Firbrook
+
+| | |
+|---|---|
+| **Name** | Gälische Gesellschaft Firbrook |
+| **Gegründet** | 1891 |
+| **Mitglieder** | rund 300 |
+| **Ort** | Saal der Stadtpfeifer in der Musikschule (GF ST-18) für Kurse, Lieder und Tanzabende |
+| **Vorsitz** | **Russell MacKay** (56), Fiddler und Ceilidh-Rufer |
+| **Was er tut** | Gälischkurse für Erwachsene und Kinder; Liederabende mit alten Arbeits- und Klageliedern; Ceilidh, ein Tanzabend mit Livemusik; pflegt Ortsnamen, Sagen und Lieder des Tals; übersetzt Sprüche und Inschriften, wenn die Stadt oder ein Verein einen gälischen Satz braucht; die Pipe Band ist eine Abteilung der Gesellschaft |
+| **Feste Termine** | Ceilidh am ersten Samstag im Monat im Winterhalbjahr; Liederabend zu Samhain Ende Oktober; Burns-Abend im Januar |
+
+Die Gesellschaft ist der Grund, warum in Firbrook noch Gälisch klingt: auf dem Trikot von Athletic, in der Kabine vor dem Derby und auf dem Stein am Monument. Wer einen gälischen Satz braucht, fragt hier.

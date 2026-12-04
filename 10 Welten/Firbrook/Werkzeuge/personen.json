@@ -6017,6 +6017,21 @@
   "art": "zelle"
  },
  {
+  "name": "Russell MacKay",
+  "alter": 56,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Gälische Gesellschaft Firbrook",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 3 · Kultur und Brauchtum",
+   "Gälische Gesellschaft Firbrook"
+  ],
+  "zeile": 189,
+  "art": "zelle"
+ },
+ {
   "name": "Ivy Cormier",
   "alter": 49,
   "rolle": "Hauptbrandmeisterin",

@@ -58,6 +58,7 @@
 | Sprechstunde der Stadt in Candlewick | einmal im Monat *(Tag offen)* | Candlewick, Rathaus im Obergeschoss des General Store | Stadt | Ortsband Candlewick 4 |
 | Berufsfeuerwehrtag der Jugendfeuerwehr | 2. Samstag im Februar, Mai, September und November, 24 Stunden ab 10:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 8, 11 |
 | Dienstabend der Schnelleinsatzgruppen | 1. und 3. Mittwoch im Monat ab 19:30 | Standort des Katastrophenschutzes | Malteser | OB RD 11 |
+| Ceilidh | am ersten Samstag im Monat, im Winterhalbjahr | Saal der Stadtpfeifer, Musikschule (ST-18) | Gälische Gesellschaft Firbrook | Buch der kleinen Vereine |
 
 ### Ganzjährig, Rhythmus offen
 
@@ -178,6 +179,7 @@
 | Vereinsmeisterschaft im Curling | im Januar *(Tag offen)* | Trainingshalle Eishockey an der Arena (ST-35) | Firbrook Curling Club | Buch der kleinen Vereine |
 | Bonspiel auf dem Kurparkteich | in kalten Wintern, wenn die Stadt das Eis freigibt (lose) | Kurparkteich, Klosterbrunn | Firbrook Curling Club | Buch der kleinen Vereine |
 | Stadtmeisterschaft im Schach | im Winter *(Tag offen)* | Lesesaal der Stadtbibliothek (ST-17) | Schachclub Firbrook | Buch der kleinen Vereine |
+| Burns-Abend | im Januar *(Tag offen)* | Saal der Stadtpfeifer, Musikschule (ST-18) | Gälische Gesellschaft Firbrook | Buch der kleinen Vereine |
 
 ### Frühling
 
@@ -239,6 +241,7 @@
 | Skibörse | im November *(Tag offen)* | Talstation der Seilbahn (ST-46) | SC Firbrook | Buch der kleinen Vereine |
 | Abrudern mit Bootstaufe | im Oktober *(Tag offen)* | Bootshaus an der Firwater | Ruderclub Firwater | Buch der kleinen Vereine |
 | Hüttenschluss mit Bergmesse | im September *(Tag offen)* | Karseehütte (ST-50) | Bergsteigerverein Firbrook | Buch der kleinen Vereine |
+| Liederabend zu Samhain | Ende Oktober *(Tag offen)* | Saal der Stadtpfeifer, Musikschule (ST-18) | Gälische Gesellschaft Firbrook | Buch der kleinen Vereine |
 
 ---
 

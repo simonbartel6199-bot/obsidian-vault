@@ -22,7 +22,7 @@ Baujahre 1612 · Fachwerk über steinernem Erdgeschoss, wie die Fachwerkgassen �
 - 1612 · Das Haus der Stadtpfeifer: Stadtpfeifer Iolyn, Meister der Musiker, die zu Festen, Ratssitzungen und vom Turm spielen, baut für sich und seine Gesellen ein Haus mit Probensaal.
 - 1742 · Die Orgelwerkstatt: Ivor baut hier die Teile der Domorgel.
 - 1887 · Die Singschule: Eirlys MacGillivray probt hier mit dem Mädchenchor der Kathedrale.
-- Heute: Musikschule; geprobt wird im alten Saal der Stadtpfeifer.
+- Heute: Musikschule; geprobt wird im alten Saal der Stadtpfeifer, in dem auch die Ceilidh der Gälischen Gesellschaft stattfinden.
 - Form: freistehender Kopfbau an der Platzkante, Grundfläche 20 × 16 m, traufständig zum Platz, drei Geschosse und ein steiles Satteldach mit zwei Zwerchhäusern; das stattlichste Haus am Platz.
 - Höhen: Sockel 0,6 m, Erdgeschoss 3,8 m, zwei Fachwerkgeschosse je 2,9 m, Traufhöhe ca. 10,2 m; Dach 50°, Firsthöhe ca. 19,7 m.
 - Erdgeschoss: heller Kalkstein, zum Platz eine offene Laube aus drei Rundbögen auf kurzen Säulen, dahinter Portal und Fenster in Steingewänden.
@@ -37,7 +37,13 @@ Baujahre 1612 · Fachwerk über steinernem Erdgeschoss, wie die Fachwerkgassen �
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-18 · Musikschule · C]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Gälische Gesellschaft Firbrook]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Bildung und Kultur]]
+- [[Terminregister]]
+  - [[Terminregister#Monatlich und vierteljährlich]]
+  - [[Terminregister#Winter]]
+  - [[Terminregister#Herbst]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#Adressen]]
