@@ -18,17 +18,20 @@ tags: [firbrook, stichwort, person, entwurf]
 30 Jahre · Einsiedler
 
 ## Stichworte
-- *Was man sich erzählt:* Im Wald an der Passstraße lebe ein Mann, zwei, manche sagen drei Meter groß, am ganzen Körper behaart und über dreihundert Jahre alt
-- Er halte Luchse und Pumas wie andere Leute Hunde und esse die wilden Tiere, die er im Wald erlegt. *(Entwurf:)* Bei Föhn sollen von seinem Brüllen im Tal die Fensterscheiben klirren, nachts sollen seine Augen gelb zwischen den Bäumen leuchten, und seine Spuren im Schnee seien so groß wie Schneeschuhe
+- *(Entwurf, Prosafassung:)* *Was man sich erzählt:* Im Wald an der Passstraße, so heißt es, lebe ein Mann, zwei Meter groß, manche sagen drei, behaart vom Scheitel bis zu den Zehen und älter als dreihundert Jahre
+- Luchse und Pumas folgten ihm wie anderen Leuten die Hunde, und was er im Wald erlegt, das esse er
+- Wenn der Föhn durchs Tal geht, sollen unten die Fensterscheiben von seinem Brüllen klirren; nachts sollen zwischen den Bäumen seine Augen gelb leuchten, und seine Spuren im Schnee seien so groß wie Schneeschuhe
 - Wer ihm begegne, komme nicht zurück
-- Noch nie hat ihn jemand gesehen oder gehört, und keiner, der davon erzählt, war selbst dabei; einen Beweis gibt es nicht. *Wie es ist:* Steven Krapp ist 1,30 m groß, hat eine Glatze, einen wilden Bart und über der Augenbraue eine tätowierte Krone; Hände und Finger tragen verblasste Tätowierungen
-- Er trägt ein Monokel, Jeans und Hemd und seinen Schlüsselbund an einer Schlüsselkette immer um den Hals. *(Entwurf:)* Er ist stark kurzsichtig, daher das Monokel, und schläft mit Nachtlicht
-- Er spricht leise, etwas zu hoch und lispelt
-- Er hat Schuhgröße 35 und trägt in der Hütte karierte Filzpantoffeln
-- Er hat Angst vor Eichhörnchen
-- Er ist Veganer
+- Nur hat ihn noch nie jemand gesehen oder gehört, und keiner von denen, die davon erzählen, war selbst dabei
+- Einen Beweis gibt es nicht. *Wie es ist:* Steven Krapp ist 1,30 m groß
+- Er hat eine Glatze, dafür einen wilden Bart, und über der Augenbraue sitzt eine tätowierte Krone; auch Hände und Finger sind tätowiert, die Bilder längst verblasst
+- Er trägt Jeans und Hemd, den Schlüsselbund an einer Kette immer um den Hals und ein Monokel, weil er stark kurzsichtig ist
+- Er spricht leise, etwas zu hoch und mit einem Lispeln
+- Er hat Schuhgröße 35 und schlurft in der Hütte in karierten Filzpantoffeln herum, nachts brennt bei ihm ein Nachtlicht, und vor Eichhörnchen hat er Angst
+- Fleisch isst er nicht, er ist Veganer
 - Mit ihm leben der Chihuahua Napoleon und acht Katzen, Europäisch und Britisch Kurzhaar
-- Mit einer von ihnen, Barry, spricht er wie mit einem Menschen und führt lange Gespräche: Sind die beiden allein, antwortet Barry in ganzen Sätzen; ist jemand anderes dabei, miaut sie nur. *(Entwurf:)* Barry widerspricht ihm auch und hat dabei meist die besseren Argumente
+- Mit einer von ihnen, Barry, spricht er wie mit einem Menschen, und die beiden führen lange Gespräche
+- Sind sie allein, antwortet Barry in ganzen Sätzen, widerspricht ihm auch und hat dabei meist die besseren Argumente; ist jemand anderes dabei, miaut sie nur
 - Wovon er lebt, weiß niemand
 
 ## Verbunden mit
