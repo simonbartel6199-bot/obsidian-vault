@@ -1,6 +1,6 @@
 # Buch der kleinen Vereine *(Entwurf)*
 
-**Zweck:** alle Vereine, Gruppen und festen Runden der Stadt und der Dörfer außer den drei großen Vereinen (Vereinsbücher Fußball, Handball, Eishockey) und den Organisationen mit eigenem Band.
+**Zweck:** alle Vereine, Gruppen und festen Runden der Stadt und der Dörfer außer den drei großen Vereinen (Vereinsbücher Fußball, Handball, Eishockey) und den Organisationen mit eigenem Band. Die kleinen Vereine stehen nur hier, im Terminregister und, wo sie einen Ort haben, im Gebäudeführer.
 
 ## Gliederung
 
@@ -16,9 +16,9 @@
 
 | Nr. | Verein oder Gruppe | Bereich | Ort | Stand |
 |---|---|---|---|---|
-| 1 | Turnverein | Sport, Breitensport | *(offen)* | *(offen)* |
+| 1 | TV Firbrook 1848 | Sport, Breitensport | Fischerwiek, Unterstadt | Kapitel 2 |
 | 2 | kleiner Fußballverein | Sport | *(offen)* | *(offen)* |
-| 3 | Laufclub | Sport; mit dem Lauftreff donnerstags auf dem Sportplatz der Fischerwiek (Jan G. Sund) | Fischerwiek | *(offen)* |
+| 3 | Laufclub | Sport; Hobbyläufer, kein eingetragener Verein; mit dem Lauftreff donnerstags auf dem Sportplatz der Fischerwiek (Jan G. Sund) | Fischerwiek | *(offen)* |
 | 4 | Wintersportverein | Sport | *(offen)* | *(offen)* |
 | 5 | Curlingclub | Sport | *(offen)* | *(offen)* |
 | 6 | Ruderclub | Sport | *(offen)* | *(offen)* |
@@ -43,3 +43,19 @@
 | 25 | Stammtisch der Fischerfamilien | Gruppen und Runden; Gasthaus Zum Netz | Fischerwiek | Viertelband West |
 | 26 | Stammtisch der Ehemaligen | Gruppen und Runden; Ruheständler der Stadtverwaltung, jeden ersten Donnerstag im Monat | Altstadt | Organisationsband Stadtverwaltung |
 | 27 | Stammtisch der Feuerwehrleute | Gruppen und Runden; nach der Übung | Ost | Viertelband Ost |
+
+## Kapitel 2 · Sport
+
+### TV Firbrook 1848
+
+| | |
+|---|---|
+| **Name** | TV Firbrook 1848 |
+| **Gegründet** | 1848 |
+| **Mitglieder** | rund 2.400, nach Mitgliedern der zweitgrößte Verein der Stadt hinter Firbrook Athletic |
+| **Ort** | Dreifeldhalle und Sportplatz der MacCorquodale-Schulen (GF ST-27), Hallenbad und Freibad (GF ST-36); keine eigene Halle |
+| **Vorsitz** | *(offen)* |
+| **Abteilungen** | Turnen und Gymnastik, Kinderturnen, Leichtathletik, Schwimmen, Volleyball, Basketball, Badminton, Tischtennis, Tanz, Gesundheits- und Seniorensport |
+| **Feste Termine** | Schauturnen im Frühjahr in der Dreifeldhalle; Sportabzeichentag im Sommer auf dem Sportplatz; Weihnachtsturnen der Kinder im Advent |
+
+Der älteste Verein der Stadt. Aus ihm gingen die Feuerwehr von 1862 und, zur Hälfte, der Fußballverein von 1900 hervor. Bis heute turnt hier fast jedes Kind der Stadt einmal. Der Verein gewinnt selten etwas und will es auch nicht: Er ist dafür da, dass jeder Sport treiben kann.

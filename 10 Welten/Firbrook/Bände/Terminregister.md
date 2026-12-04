@@ -154,6 +154,7 @@
 | Weihnachtsspiel: Heimspiel im Christmas Jersey, Kurve aus Kerzenlicht | letztes Heimspiel vor Weihnachten | Stadion | Firbrook Athletic 1900 | Vereinsbuch Fußball 3, 10 |
 | Lucia-Spiel: Heimspiel im Lucia-Trikot | das Heimspiel, das dem 13. Dezember am nächsten liegt; geht dem Nordlicht-Spiel vor, wenn beide auf dasselbe Spiel fallen | Arena | Firbrook HK | Vereinsbuch Handball 3 |
 | Nordlicht-Spiel: Heimspiel im Nordlicht-Trikot zur längsten Nacht | das Heimspiel, das dem 21. Dezember am nächsten liegt | Arena | Firbrook HK | Vereinsbuch Handball 3 |
+| Weihnachtsturnen der Kinder | im Advent *(Tag offen)* | Dreifeldhalle der MacCorquodale-Schulen (ST-27) | TV Firbrook 1848 | Buch der kleinen Vereine |
 
 ### Winter
 
@@ -178,6 +179,7 @@
 | Viehtrieb über den Domplatz, eine Herde zieht wie am Grundsteintag 1248 zum Maiensäß | 9. Mai | Domplatz | Hirten des Tals, Kathedrale | BWB Kathedrale, Monatsbilder |
 | St.-Patrick's-Spiel: Heimspiel im St.-Patrick's-Trikot | das Heimspiel, das dem 17. März am nächsten liegt | Stadion | Firbrook Athletic 1900 | Vereinsbuch Fußball 3 |
 | Obstblüte | Mitte Mai im Tal, auf der Burg eine Woche später | Dörfer, Burg | — | NK, BWB Burg 3.21 |
+| Schauturnen | im Frühjahr *(Tag offen)* | Dreifeldhalle der MacCorquodale-Schulen (ST-27) | TV Firbrook 1848 | Buch der kleinen Vereine |
 
 ### Sommer
 
@@ -200,6 +202,7 @@
 | Kurpark-Lauf durch den Kurpark und über den Bannasteig zur Quelle | einmal im Jahr im Sommer *(Tag offen)* | Kurpark, Bannasteig | *(offen)* | Viertelband Klosterbrunn 5, Buch der Menschen |
 | Johannistag, Fest des Patrons, volles Geläut | 24. Juni | Kloster | Abtei St. Johannes | BWB Kloster |
 | Johannifeier der Malteser mit Fahrzeugsegnung und Ehrungen | um den 24. Juni, Sonntag nach dem Gottesdienst | Kirche und Rettungswache | Malteser | OB RD 11 |
+| Sportabzeichentag | im Sommer *(Tag offen)* | Sportplatz der MacCorquodale-Schulen (ST-27) | TV Firbrook 1848 | Buch der kleinen Vereine |
 
 ### Herbst
 

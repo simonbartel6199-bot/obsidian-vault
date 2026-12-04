@@ -36,6 +36,8 @@ Baujahre 1909–1911 · Volksbad mit Fassade aus grauem Kalkstein wie in der Unt
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-36 · Hallenbad · B]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#TV Firbrook 1848]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Sport und Freizeit]]
 - [[Viertelband_Nord]]
