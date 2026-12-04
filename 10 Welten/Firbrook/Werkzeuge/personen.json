@@ -6183,6 +6183,21 @@
   "art": "zelle"
  },
  {
+  "name": "Conán Gosselin",
+  "alter": 26,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Pfadfinderstamm Firbrook",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 5 · Jugend",
+   "Pfadfinderstamm Firbrook"
+  ],
+  "zeile": 359,
+  "art": "zelle"
+ },
+ {
   "name": "Ivy Cormier",
   "alter": 49,
   "rolle": "Hauptbrandmeisterin",

@@ -36,7 +36,7 @@
 | 18 | Imkerverein Firbrook und Tal | Natur und Land | Klosterbrunn, Neelville | Kapitel 4 |
 | 19 | Käsergilde vom Tal | Natur und Land | Höfe reihum, Herbstmarkt | Kapitel 4 |
 | 20 | Landfrauen Firbrook und Tal | Natur und Land | Dorfgemeinschaftshäuser reihum | Kapitel 4 |
-| 21 | Pfadfinder | Jugend | *(offen)* | *(offen)* |
+| 21 | Pfadfinderstamm Firbrook | Jugend | Stammesheim *(offen)* | Kapitel 5 |
 | 22 | Blaskapelle Neelville | Chöre und Musik; Dirigent Dirk Tator | Neelville | Ortsband Neelville, Terminregister |
 | 23 | Kirchenchor der Unterstadt | Chöre und Musik; Leiterin Nerys Bowen | Unterstadt | Buch der Menschen Firbrook |
 | 24 | Kirchenchor Neelville | Chöre und Musik; Organist und Chorleiter Gregor Janisch | Neelville | Buch der Menschen Dörfer |
@@ -345,3 +345,19 @@ Ole Ek und Franz Ohse stellen beim Käsepreis ihre Laibe so weit auseinander, wi
 | **Feste Termine** | Erntedank im Oktober; Adventsstand auf dem Weihnachtsmarkt |
 
 Valerie Butler hat den Hof von ihrem Mann übernommen, als er lieber Lkw fahren wollte. Den Erntedankkranz bindet sie jedes Jahr allein und lässt niemanden zusehen.
+
+## Kapitel 5 · Jugend
+
+### Pfadfinderstamm Firbrook
+
+| | |
+|---|---|
+| **Name** | Pfadfinderstamm Firbrook |
+| **Gegründet** | 1929 |
+| **Mitglieder** | rund 90, davon etwa 70 Kinder und Jugendliche in vier Stufen von Wölflingen bis Rover |
+| **Ort** | Stammesheim *(offen)*; Zeltplatz für Sommerlager *(offen)* |
+| **Vorsitz** | **Conán Gosselin** (26), Stammesvorsitzender, Student |
+| **Was sie tun** | Gruppenstunden; Wochenendfahrten und Sommerlager; Knotenkunde, Kartenlesen, Feuer machen; im Advent bringen sie das Friedenslicht in die Stadt |
+| **Feste Termine** | Friedenslicht im Advent; Sommerlager in den Ferien; Georgstag im April |
+
+Conán Gosselin studiert und organisiert nebenher alles, vom Gruppenplan bis zum letzten Hering im Sommerlager. Seine Mutter fragt jedes Jahr, ob er nicht lieber für die Prüfungen lernen sollte.

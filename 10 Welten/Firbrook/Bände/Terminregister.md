@@ -169,6 +169,7 @@
 | Lichter in den Arkaden des Roten Turms, Turm geöffnet | im Advent *(Tage offen)* | Roter Turm (ST-54) | Turmverein | GF ST-54, Buch der kleinen Vereine |
 | Barbaratag mit dem Licht am Mundloch | 4. Dezember | Candlewick, Mundloch des Alten Bergwerks (BS-02) | Grubenverein Candlewick | Buch der kleinen Vereine |
 | Adventsstand mit Plätzchen und Stollen | im Advent | Weihnachtsmarkt | Landfrauen Firbrook und Tal | Buch der kleinen Vereine |
+| Friedenslicht | im Advent *(Tag offen)* | *(offen)* | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
 
 ### Winter
 
@@ -210,6 +211,7 @@
 | Uferputz | im Mai *(Tag offen)* | Ufer von Firwater, Mühlkanal und Weihern | Angelverein Firwater | Buch der kleinen Vereine |
 | Schwarmsaison mit Notruf für Bienenschwärme | Mai und Juni | Stadt und Dörfer | Imkerverein Firbrook und Tal | Buch der kleinen Vereine |
 | Gildentag der Käsergilde | im Frühjahr *(Tag offen)* | reihum auf einem Hof, abwechselnd Vorland, Kessel, Stadt | Ehrbare Käsergilde vom Tal | Buch der kleinen Vereine |
+| Georgstag der Pfadfinder | im April *(Tag offen)* | *(offen)* | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
 
 ### Sommer
 
@@ -239,6 +241,7 @@
 | Blitzturnier am Bahnhofsplatz | im Sommer *(Tag offen)* | Bahnhofsplatz, unter der Marquise des Grand Hôtel | Schachclub Firbrook | Buch der kleinen Vereine |
 | Krebsfest | im August *(Tag offen)* | Gasthaus Zum Netz, Steinarplatz | Norden-Verein Wiek | Buch der kleinen Vereine |
 | Gartenfest mit Rosenschau | im August *(Tag offen)* | Kleingärten in Gartenfeld | Kleingartenverein Firbrook | Buch der kleinen Vereine |
+| Sommerlager der Pfadfinder | in den Sommerferien | Zeltplatz *(offen)* | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
 
 ### Herbst
 
