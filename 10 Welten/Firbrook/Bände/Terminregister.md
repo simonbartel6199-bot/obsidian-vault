@@ -59,6 +59,7 @@
 | Berufsfeuerwehrtag der Jugendfeuerwehr | 2. Samstag im Februar, Mai, September und November, 24 Stunden ab 10:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 8, 11 |
 | Dienstabend der Schnelleinsatzgruppen | 1. und 3. Mittwoch im Monat ab 19:30 | Standort des Katastrophenschutzes | Malteser | OB RD 11 |
 | Ceilidh | am ersten Samstag im Monat, im Winterhalbjahr | Saal der Stadtpfeifer, Musikschule (ST-18) | Gälische Gesellschaft Firbrook | Buch der kleinen Vereine |
+| Ordenskapitel der Ritterschaft | am ersten Freitag im Monat | Rittersaal der Burg | Ritterschaft vom Burghügel | Buch der kleinen Vereine, BWB Burg |
 
 ### Ganzjährig, Rhythmus offen
 
@@ -149,7 +150,7 @@
 | Adventssingen der Grundschule Klosterbrunn auf den Stationen | Advent *(Tag offen)* | Krankenhaus | Grundschule Klosterbrunn | Viertelband Klosterbrunn 12 |
 | Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hinauf, beim Entzünden läuten die Glocken der Kirche | längste Nacht, 21. Dezember, abends | Unterstadt, Burgweg und Burg | Stadt, mit der Stiftung der Burgherren und der Kirche | Viertelband Unterstadt 12 |
 | Weihnachtsbaum am Dónalsplatz aus dem Wäldchen der Bauern | Advent *(Tag offen)* | Unterstadt, Dónalsplatz | Bauern und Nachbarn der Unterstadt | Viertelband Unterstadt 12 |
-| Winterturnier der Ritter, seit 1290 | in den ersten Wintertagen *(Tag offen)* | Unterstadt, Wiesen am Burghügel | *(Ausrichter offen)* | Geschichtsbuch 8, Viertelband Unterstadt 12 |
+| Winterturnier der Ritter, seit 1290 | in den ersten Wintertagen *(Tag offen)* | Unterstadt, Wiesen am Burghügel | Ritterschaft vom Burghügel | Geschichtsbuch 8, Viertelband Unterstadt 12, Buch der kleinen Vereine |
 | Mettenschicht im Stollen: Andacht an der Stelle des Wassereinbruchs von 1897, elf Grubenlampen, die Namen werden gelesen | dritter Adventssonntag, der Tag des Unglücks von 1897 | Candlewick, Stollen des alten Bergwerks | Grubenverein, Kirche Candlewick | Geschichtsbuch 14, Ortsband Candlewick 2 |
 | Lichterzug mit Grubenlampen über den Bergwerksweg zum Mundloch | am Abend der Mettenschicht | Candlewick, Main Street – Mundloch | Grubenverein, Dorfschule | GF BS-01, Ortsband Candlewick 2 |
 | Laterne auf dem Steg des Hotels | erster Advent bis Dreikönig | Candlewick, Hotel | Hotel | Buch der Menschen der Dörfer (Candlewick) |
@@ -161,6 +162,7 @@
 | Weihnachtsturnen der Kinder | im Advent *(Tag offen)* | Dreifeldhalle der MacCorquodale-Schulen (ST-27) | TV Firbrook 1848 | Buch der kleinen Vereine |
 | Silvesterlauf auf dem Bootsweg | 31. Dezember *(Uhrzeit offen)* | Fischerwiek, Bootsweg | Laufclub Wiek | Buch der kleinen Vereine |
 | Luciafest mit Lichterkronen und Gesang | 13. Dezember | Fischerwiek *(Ort offen)* | Norden-Verein Wiek | Buch der kleinen Vereine |
+| Nachtwache und Ritterschlag | längste Nacht, 21. Dezember | Kapelle der Burg | Ritterschaft vom Burghügel | Buch der kleinen Vereine, BWB Burg |
 
 ### Winter
 
@@ -180,6 +182,7 @@
 | Bonspiel auf dem Kurparkteich | in kalten Wintern, wenn die Stadt das Eis freigibt (lose) | Kurparkteich, Klosterbrunn | Firbrook Curling Club | Buch der kleinen Vereine |
 | Stadtmeisterschaft im Schach | im Winter *(Tag offen)* | Lesesaal der Stadtbibliothek (ST-17) | Schachclub Firbrook | Buch der kleinen Vereine |
 | Burns-Abend | im Januar *(Tag offen)* | Saal der Stadtpfeifer, Musikschule (ST-18) | Gälische Gesellschaft Firbrook | Buch der kleinen Vereine |
+| Schwur des Landfriedens zum Auftakt des Winterturniers | am ersten Turniertag | Burg | Ritterschaft vom Burghügel | Buch der kleinen Vereine |
 
 ### Frühling
 

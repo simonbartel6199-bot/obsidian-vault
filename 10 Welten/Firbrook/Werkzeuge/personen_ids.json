@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 998,
+ "naechste": 999,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -9975,6 +9975,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Leitung"
+  },
+  {
+   "id": "FB-P-00998",
+   "seit": "2026-12-04",
+   "name": "Tristan Lacroix",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Tristan Lacroix.md",
+   "geburtsjahr": 1982,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vorsitz"
   }
  ],
  "weltjahr": 2026,

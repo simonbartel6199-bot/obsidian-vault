@@ -498,6 +498,8 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 
 ### 3.7 · Marstall
 
+**Ritterschaft vom Burghügel.** Zum Winterturnier stehen die Pferde der Ritter in den Boxen; auf dem Dachboden hinter der Aufzugsgaube liegt die Rüstkammer des Ordens.
+
 *Plan: `Burg_Detail_06_Marstall.svg`, **1 : 50**, Erdgeschoss, Heuboden, Dach. Die Längsachse läuft von Westnordwest nach Ostsüdost; das Stalltor öffnet sich an der Langseite nach Südsüdwesten zum Vorburghof, die Rückseite liegt nach Nordnordosten zur Kernburg. Im Plan liegt Ostsüdost rechts und der Vorburghof unten. Station 5 der Ausstellung (4.1).*
 
 **Das Haus.** **16 × 11 m**, Traufe **7 m**, First **ca. 13 m**. Ein spätgotischer Stall aus grauem Kalkstein mit Ecken und Gewänden aus warmgelbem Sandstein, unter einem Satteldach aus Schiefer in altdeutscher Deckung, **ca. 47°**, mit **zwei** Schleppgauben zur Kernburg.
@@ -673,6 +675,8 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 **Im Advent.** Ein Kranz aus Tannengrün um den Hocheingang, Kerzen in den Fenstern des Trauzimmers. Das Wandbild von Raphael und Tobias wird abends von unten warmweiß angestrahlt.
 
 ### 3.10 · Wohnturm 1 mit Laubengang und Rittersaal
+
+**Ritterschaft vom Burghügel.** Im Rittersaal hält der Orden am ersten Freitag im Monat sein Kapitel; die Rangliste der Ritterschaft hängt dort an der Wand.
 
 *Plan: `Burg_Detail_08_Wohnturm_1.svg`, **1 : 50**, acht Ebenen. Der Turm steht östlich des Bergfrieds; seine Nordecke zeigt auf den Hof. Die Langseiten liegen nach Westnordwest (Hof, Laubengang) und Ostsüdost (innere Mauer, Gang zur Jugendherberge), die Schmalseiten nach Nordnordost (Treppengiebel zur Kapelle) und Südsüdwest. Im Plan liegt die Hofseite oben und der Treppengiebel rechts. Station 8 der Ausstellung (4.1).*
 
@@ -1213,6 +1217,8 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 **Im Advent.** Der ganze Turm leuchtet: Sterne in allen Fenstern, Kerzen im Kapellenerker. Die Burgkrippe im Erdgeschoss ist Ziel der Familien aus der Stadt.
 
 ### 3.16 · Kapelle mit Chorturm
+
+**Ritterschaft vom Burghügel.** In der längsten Nacht halten die Anwärter hier Wache, bis sie zum Ritter geschlagen werden.
 
 *Plan: `Burg_Detail_15_Kapelle.svg`, **1 : 50**: Schiff und Chor, Empore, Turmkammer, Glockenstube, Dach. Die Kapelle steht im Zwinger im Nordosten. Ihre Längsachse läuft nach der Karte von Süden nach Norden: Der Chor liegt im runden Turm im Norden, das Portal im Süden, der Gang von Wohnturm 3 trifft die Westseite. Im Plan liegt Norden oben. Alle Höhen gelten ab dem Kapellenboden. Station 13 der Ausstellung (4.1).*
 

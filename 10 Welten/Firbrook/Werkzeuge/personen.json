@@ -6048,6 +6048,21 @@
   "art": "zelle"
  },
  {
+  "name": "Tristan Lacroix",
+  "alter": 44,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Ritterschaft vom Burghügel",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 3 · Kultur und Brauchtum",
+   "Ritterschaft vom Burghügel"
+  ],
+  "zeile": 217,
+  "art": "zelle"
+ },
+ {
   "name": "Ivy Cormier",
   "alter": 49,
   "rolle": "Hauptbrandmeisterin",

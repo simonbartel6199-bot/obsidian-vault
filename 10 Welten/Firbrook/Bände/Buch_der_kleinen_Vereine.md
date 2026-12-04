@@ -27,7 +27,7 @@
 | 9 | Norden-Verein Wiek | Kultur und Brauchtum | Fischerwiek | Kapitel 3 |
 | 10 | Gälische Gesellschaft Firbrook | Kultur und Brauchtum | Altstadt, Musikschule | Kapitel 3 |
 | 11 | Firbrook Pipe Band | Kultur und Brauchtum, Musik; Abteilung der Gälischen Gesellschaft | Altstadt, Musikschule | Kapitel 3 |
-| 12 | Ritterschaft vom Burghügel | Kultur und Brauchtum | Unterstadt, Burghügel | *(offen)* |
+| 12 | Ritterschaft vom Burghügel | Kultur und Brauchtum | Unterstadt, Burg | Kapitel 3 |
 | 13 | Laienbühne | Kultur und Brauchtum | *(offen)* | *(offen)* |
 | 14 | Turmverein | Kultur und Brauchtum; Erhaltung des Roten Turms, gegründet in den 1890er-Jahren | Altstadt | Gebäudeführer |
 | 15 | Grubenverein Candlewick | Kultur und Brauchtum; betreibt das Schaubergwerk, Vorsitzende Ruth MacEachern; richtet den Lichterzug zur Mettenschicht aus | Candlewick | Buch der Menschen Dörfer, Terminregister |
@@ -205,3 +205,25 @@ Die Gesellschaft ist der Grund, warum in Firbrook noch Gälisch klingt: auf dem 
 | **Auftritte** | Laternenzug zum Sonnenfeuer am 21. Dezember; Winterturnier der Ritter; Bonspiel des Curling Club auf dem Kurparkteich; Burns-Abend; Hochzeiten und Beerdigungen im Tal |
 
 Wenn in Firbrook ein Dudelsack zu hören ist, gehört er meistens zur Band. Bei Beerdigungen spielt sie ohne Lohn, das ist ein Versprechen aus der Gründungszeit.
+
+### Ritterschaft vom Burghügel
+
+| | |
+|---|---|
+| **Name** | Ritterschaft vom Burghügel. Nach Artikel 1 der Satzung „der Orden“; wer „Verein“ sagt, zahlt beim ersten Mal einen Taler in die Ordenskasse und erhält beim zweiten Mal eine Rüge des Ehrengerichts |
+| **Gegründet** | 1925 wieder aufgenommen, als Bürger das seit dem 19. Jahrhundert eingeschlafene Winterturnier erneuerten. Der Orden selbst rechnet ab 1290 und datiert alle Schriftstücke „im Jahr des Landfriedens“, zurzeit im 736. Jahr |
+| **Mitglieder** | rund 150, streng nach Rang: Ritter, Knappen, Pagen und Burgvolk; die Rangliste hängt im Rittersaal und wird bei jedem Kapitel verlesen |
+| **Ort** | auf der Burg: Ordenskapitel am ersten Freitag im Monat im Rittersaal; Rüstkammer auf dem Dachboden des Marstalls; Nachtwache und Ritterschlag in der Kapelle; zum Turnier stehen die Pferde der Ritter im Marstall; Turnier auf den Wiesen am Burghügel |
+| **Vorsitz** | **Tristan Lacroix** (44), Pferdewirt; im Orden „Herr Tristan, Großmeister der Ritterschaft vom Burghügel“, so auch auf dem Briefkasten seines Hofes |
+| **Schirmherrschaft** | die Familie von Eporedor; der Großmeister kniet vor dem Burgherrn, wenn er ihm den Jahresbericht überreicht, auch wenn Alwyn von Eporedor ihn jedes Jahr bittet, das zu lassen |
+| **Was er tut** | richtet das Winterturnier aus, mit Lanzenstechen am Ring, Schwertkampf und Bogenschießen; Rüstungen, Gewänder, Zelte und Speisen ausschließlich nach Funden und Quellen um 1290 |
+| **Regeln** | Die Satzung hat 214 Artikel und einen Anhang über zulässige Knöpfe. Moderne Stoffe, Reißverschlüsse, Sonnenbrillen und sichtbare Uhren sind auf dem Turnierplatz verboten, auch beim Auf- und Abbau. Während des Kapitels wird gesiezt und mit Titel angesprochen. Das Protokoll wird von Hand geführt, mit Feder. Pagen dienen ein Jahr, bevor sie Knappe werden können. Wer Ritter werden will, legt eine Prüfung in Reiten, Waffenkunde, Wappenkunde und Satzung ab, fastet am Tag davor und hält in der längsten Nacht Wache in der Kapelle, bis er geschlagen wird. Streitfragen entscheidet ein Ehrengericht aus drei Rittern, das in voller Rüstung tagt. |
+| **Feste Termine** | Ordenskapitel am ersten Freitag im Monat; Schwur des Landfriedens auf der Burg zum Auftakt des Turniers; Winterturnier in den ersten Wintertagen; Nachtwache und Ritterschlag in der längsten Nacht |
+
+Der Orden versteht sich als Hüter des Landfriedens von 1290. Jedes Jahr schwören die Ritter ihn neu, Kelten und Normannen auf dieselbe Reliquie, mit einem Wortlaut, den der Großmeister selbst aus dem Lateinischen übertragen hat und an dem seit 1987 kein Wort geändert werden darf.
+
+Das Ehrengericht hat in den letzten Jahren unter anderem verhandelt: eine Gürtelschnalle, die nachweislich aus dem 14. Jahrhundert stammte; die Frage, ob ein Pferd namens Kevin turnierfähig ist (abgelehnt; es tritt seitdem als „Cunobelinos“ an); einen Knappen, der beim Aufbau aus einer Thermoskanne trank (Verwarnung, Thermoskanne eingezogen).
+
+Briefe an die Stadt richtet der Orden „an den Vogt“, gesiegelt mit rotem Wachs. Die Stadtverwaltung beantwortet sie seit Jahren per E-Mail, was der Orden jedes Mal im Protokoll vermerkt.
+
+In der Unterstadt sagt man, dass seit 1290 keine Fehde mehr im Tal begonnen hat. Der Orden sagt, das liege an ihm.

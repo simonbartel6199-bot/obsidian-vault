@@ -17,7 +17,8 @@ Winterturnier der Ritter, seit 1290
 ## Stichworte
 - Rahmen: in den ersten Wintertagen *(Tag offen)*
 - Ort: Unterstadt, Wiesen am Burghügel
-- Ausrichter: *(Ausrichter offen)*
+- Ausrichter: Ritterschaft vom Burghügel
+- Zum Winterturnier stehen die Pferde der Ritter in den Boxen; auf dem Dachboden hinter der Aufzugsgaube liegt die Rüstkammer des Ordens.
 - Beim Winterturnier unter der Burg wird das bis heute ausgetragen, nach Regeln.
 - Beim Winterturnier unter der Burg wird der alte Gegensatz nach Regeln ausgetragen.
 - Was das bedeutet: Die Burg auf dem Hügel, das Monument auf der Festwiese, das Winterturnier unter der Burg und eine Stadt, in der keltische und normannische Namen nebeneinander stehen.
@@ -29,8 +30,12 @@ Winterturnier der Ritter, seit 1290
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
+  - [[Terminregister#Winter]]
+- [[Bauwerksbuch_Burg]]
+  - [[Bauwerksbuch_Burg#3.7 · Marstall]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Gälische Gesellschaft Firbrook]]
+  - [[Buch_der_kleinen_Vereine#Ritterschaft vom Burghügel]]
 - [[Ortsband_Neelville]]
   - [[Ortsband_Neelville#1253 und 1388 — Niederlage und Verrat]]
   - [[Ortsband_Neelville#8 · Beziehungen]]
