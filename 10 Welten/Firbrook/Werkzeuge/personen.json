@@ -4834,7 +4834,7 @@
   "name": "Lorenz Wiegand",
   "alter": 34,
   "rolle": "Hofladen Wiegand",
-  "text": "hat den Hof der Eltern übernommen, melkt zwanzig Kühe und macht in der alten Milchkammer Käse, darunter einen harten Bergkäse, der zwei Winter im Keller reift. Liefert an die Burgschenke, das Wirtshaus und an den Käsestand in der Arena.",
+  "text": "Gildenmeister der Ehrbaren Käsergilde vom Tal; hat den Hof der Eltern übernommen, melkt zwanzig Kühe und macht in der alten Milchkammer Käse, darunter einen harten Bergkäse, der zwei Winter im Keller reift. Liefert an die Burgschenke, das Wirtshaus und an den Käsestand in der Arena.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Gehöfte und Hofblöcke",
   "kopf": [
@@ -4849,7 +4849,7 @@
   "name": "Solène Guérin",
   "alter": 33,
   "rolle": "Käserin",
-  "text": "arbeitet bei Lorenz Wiegand in der Käserei, wendet die Laibe im Keller und hat den Bergkäse mit Kräutern von der Streuobstwiese erfunden, der beim Käsepreis auf dem Herbstmarkt schon zweimal gewonnen hat. Wohnt in einem Zimmer über dem Hofladen.",
+  "text": "arbeitet bei Lorenz Wiegand in der Käserei, wendet die Laibe im Keller und hat den Bergkäse mit Kräutern von der Streuobstwiese erfunden, der beim Käsepreis auf dem Herbstmarkt schon zweimal gewonnen hat und seit einem Urteil des Gildengerichts als „Kräuterlaib“ antritt. Wohnt in einem Zimmer über dem Hofladen.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Gehöfte und Hofblöcke",
   "kopf": [
@@ -6150,6 +6150,21 @@
    "Imkerverein Firbrook und Tal"
   ],
   "zeile": 311,
+  "art": "zelle"
+ },
+ {
+  "name": "Lorenz Wiegand",
+  "alter": 34,
+  "rolle": "Gildenmeister",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Käsergilde vom Tal",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 4 · Natur und Land",
+   "Käsergilde vom Tal"
+  ],
+  "zeile": 325,
   "art": "zelle"
  },
  {

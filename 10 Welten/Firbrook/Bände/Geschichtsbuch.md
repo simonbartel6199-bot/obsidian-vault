@@ -56,7 +56,7 @@
 | **1203–1205** | **Der Raubritter vom Pilgrims Pass:** Ein verarmter Ritter vom Kessel setzt sich in einer Säumerhütte am Pilgrims Pass fest und überfällt Händler; neun Händler werden ermordet; Burgmannen und Ordensritter stürmen die Hütte, sieben seiner Männer fallen; er und vierzehn weitere werden am Pass gehängt |
 | **1203** | Stadtrecht; die Bürger erhalten Rat und Siegel |
 | **1210–1260** | Bau der Stadtmauer mit vier Toren |
-| **1219** | **Die Käsefehde:** Beim Käsepreis auf dem Herbstmarkt gewinnt das Vorland; ein Ritter vom Kessel verspottet den Käse, einer vom Vorland antwortet mit Spott über den Kessel; Käsereien brennen, neunzehn Tote in einem Jahr; die Jury kommt seitdem aus der Stadt |
+| **1219** | **Die Käsefehde:** Beim Käsepreis auf dem Herbstmarkt gewinnt das Vorland; ein Ritter vom Kessel verspottet den Käse, einer vom Vorland antwortet mit Spott über den Kessel; Käsereien brennen, neunzehn Tote in einem Jahr; die Jury kommt seitdem aus der Stadt; 1220 gründet der Fürst die Käsergilde |
 | **um 1220** | Die Kelten der Unterstadt schließen sich als **Ategnatoi** zusammen |
 | **um 1230** | **Erweiterung des Klosters:** frühgotisches Refektorium |
 | **1236** | **Die Hochzeit:** Erste Ehe zwischen einem keltischen und einem normannischen Rittergeschlecht; beim Fest auf der Burg lässt der Brautvater Käse aus dem Vorland auftragen; Kampf im Burghof, zwölf Tote; die Ehe wird trotzdem geschlossen |

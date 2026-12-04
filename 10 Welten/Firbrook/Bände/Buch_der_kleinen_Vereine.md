@@ -34,7 +34,7 @@
 | 16 | Kleingartenverein Firbrook | Natur und Land | Gartenfeld, Fischerwiek | Kapitel 4 |
 | 17 | Angelverein Firwater | Natur und Land | Firwater, Mühlkanal, Weiher, Miner's Lake | Kapitel 4 |
 | 18 | Imkerverein Firbrook und Tal | Natur und Land | Klosterbrunn, Neelville | Kapitel 4 |
-| 19 | Käsergilde | Natur und Land | *(offen)* | *(offen)* |
+| 19 | Käsergilde vom Tal | Natur und Land | Höfe reihum, Herbstmarkt | Kapitel 4 |
 | 20 | Landfrauen | Natur und Land | *(offen)* | *(offen)* |
 | 21 | Pfadfinder | Jugend | *(offen)* | *(offen)* |
 | 22 | Blaskapelle Neelville | Chöre und Musik; Dirigent Dirk Tator | Neelville | Ortsband Neelville, Terminregister |
@@ -313,3 +313,21 @@ Der Verein lebt mit einem Ehrenmitglied, das keine Mitgliedschaft braucht: Knud 
 | **Feste Termine** | Honigmarkt im September; Schwarmsaison im Mai und Juni mit Notruf |
 
 Wer in Firbrook im Mai einen Schwarm am Gartenzaun hängen hat, ruft den Verein an, und meistens kommt jemand mit Kiste und Schleier, bevor die Nachbarn die Feuerwehr gerufen haben.
+
+### Käsergilde vom Tal
+
+| | |
+|---|---|
+| **Name** | Ehrbare Käsergilde vom Tal. Wer „Käseverein“ sagt, wird vom Gildenmeister schweigend angesehen, bis er sich verbessert |
+| **Gegründet** | 1220, ein Jahr nach der Käsefehde, auf Befehl des Fürsten, „damit über Käse nie wieder mit Fackeln gestritten werde“. So steht es auf der Urkunde, die in einem Eichenkasten im Hofladen Wiegand liegt und nur zum Käsepreis geöffnet wird |
+| **Mitglieder** | rund 30 Höfe und Käsereien aus Vorland, Kessel und Stadt; geführt in der Gildenrolle, einem Buch in Schweinsleder, seit 1220 ohne Lücke fortgeschrieben, zuletzt mit Füller |
+| **Ort** | Gildentage reihum auf den Höfen, streng abwechselnd Vorland, Kessel, Stadt; der Käsepreis auf dem Herbstmarkt |
+| **Gildenmeister** | **Lorenz Wiegand** (34), Hofladen Wiegand in der Unterstadt. Die Gilde wählt den Meister immer aus der Stadt, weil weder Vorland noch Kessel einen Meister aus dem jeweils anderen Teil hinnehmen würde. Er trägt beim Käsepreis die Meisterkette mit einem silbernen Käsemesser und ist mit 34 der jüngste Meister seit 1612, was die Gilde bis heute nicht ganz verwunden hat |
+| **Was sie tut** | Sie richtet den Käsepreis aus und beruft die Jury aus der Stadt, deren Namen bis zum Morgen des Preises versiegelt beim Gildenmeister liegen. Sie prüft und siegelt jeden Laib, der antritt, und hält die alten Regeln: wie lange ein Laib reifen muss, wie dick die Rinde sein darf, wie viele Löcher ein Bergkäse haben darf. Sie bildet junge Käserinnen und Käser aus, die nach drei Jahren den Gildeneid schwören |
+| **Feste Termine** | Käsepreis auf dem Herbstmarkt; Gildentag im Frühjahr |
+
+**Der Käsepreis** folgt seit 1220 derselben Ordnung. Die Laibe werden am Vorabend versiegelt und in der Nacht von zwei Gildenbrüdern bewacht, einem aus dem Vorland und einem aus dem Kessel, die nicht miteinander sprechen dürfen. Am Morgen schwört die Jury, „ohne Ansehen von Hof, Tal und Herkunft“ zu urteilen. Dann probiert sie blind, schweigend, mit Brot und Wasser zwischen den Laiben, und der Gildenmeister verkündet den Sieger mit dem Satz von 1220: „Der Käse ist gut. Es gibt keinen Grund zum Streit.“ Darauf schweigen alle eine Minute für die neunzehn Toten der Käsefehde.
+
+**Das Gildengericht** aus drei Meistern verhandelt Streitfälle. Die längste Verhandlung der letzten Jahre dauerte vier Gildentage und betraf die Frage, ob ein Bergkäse mit Kräutern von der Streuobstwiese noch ein Bergkäse ist. Solène Guérin, die ihn gemacht hatte, wurde nicht ausgeschlossen. Ihr Käse darf seitdem nur unter dem Namen „Kräuterlaib“ antreten.
+
+Ole Ek aus dem Vorland und Franz Ohse aus Glenhaven haben seit Jahren kein Wort miteinander gewechselt. Am Morgen des Käsepreises stehen sie trotzdem nebeneinander, weil die Gildenordnung es so verlangt. Gunnar Ek sagt, ein Käse müsse zwei Winter schlafen. Ohse sagt, das sei Vorländer Faulheit. Die Gilde hat beide Sätze ins Protokoll aufgenommen.

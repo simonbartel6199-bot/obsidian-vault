@@ -12,7 +12,7 @@ tags: [firbrook, stichwort, ereignis, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Die Käsefehde: Beim Käsepreis auf dem Herbstmarkt gewinnt das Vorland; ein Ritter vom Kessel verspottet den Käse, einer vom Vorland antwortet mit Spott über den Kessel; Käsereien brennen, neunzehn Tote in einem Jahr; die Jury kommt seitdem aus der Stadt
+Die Käsefehde: Beim Käsepreis auf dem Herbstmarkt gewinnt das Vorland; ein Ritter vom Kessel verspottet den Käse, einer vom Vorland antwortet mit Spott über den Kessel; Käsereien brennen, neunzehn Tote in einem Jahr; die Jury kommt seitdem aus der Stadt; 1220 gründet der Fürst die Käsergilde
 
 ## Stichworte
 - Auf dem Markt der Stadt ist es Brauch, im Herbst den besten Käse des Tals zu küren.
@@ -32,6 +32,8 @@ Die Käsefehde: Beim Käsepreis auf dem Herbstmarkt gewinnt das Vorland; ein Rit
   - [[Geschichtsbuch#Die Käsefehde (1219)]]
   - [[Geschichtsbuch#Die Hochzeit (1236)]]
   - [[Geschichtsbuch#Die Totenmatten (1253)]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Käsergilde vom Tal]]
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#Zu Neelville: Spott und Hilfe]]
 - [[Ortsband_Neelville]]

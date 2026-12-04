@@ -764,9 +764,9 @@ Ketelsen schmiedet, Volkmann näht das Leder dazu, Steiner bringt beiden samstag
 
 **Aoife Sheehan (39), Tierärztin für Großvieh** — fährt mit einem alten Geländewagen von Hof zu Hof, zieht Kälber und impft Schafe, und in jedem Stall gibt es für sie einen Kaffee. Hat Orla Brunel versprochen, sie in den Ferien mitzunehmen.
 
-**Lorenz Wiegand (34), Hofladen Wiegand** — hat den Hof der Eltern übernommen, melkt zwanzig Kühe und macht in der alten Milchkammer Käse, darunter einen harten Bergkäse, der zwei Winter im Keller reift. Liefert an die Burgschenke, das Wirtshaus und an den Käsestand in der Arena.
+**Lorenz Wiegand (34), Hofladen Wiegand** — Gildenmeister der Ehrbaren Käsergilde vom Tal; hat den Hof der Eltern übernommen, melkt zwanzig Kühe und macht in der alten Milchkammer Käse, darunter einen harten Bergkäse, der zwei Winter im Keller reift. Liefert an die Burgschenke, das Wirtshaus und an den Käsestand in der Arena.
 
-**Solène Guérin (33), Käserin** — arbeitet bei Lorenz Wiegand in der Käserei, wendet die Laibe im Keller und hat den Bergkäse mit Kräutern von der Streuobstwiese erfunden, der beim Käsepreis auf dem Herbstmarkt schon zweimal gewonnen hat. Wohnt in einem Zimmer über dem Hofladen.
+**Solène Guérin (33), Käserin** — arbeitet bei Lorenz Wiegand in der Käserei, wendet die Laibe im Keller und hat den Bergkäse mit Kräutern von der Streuobstwiese erfunden, der beim Käsepreis auf dem Herbstmarkt schon zweimal gewonnen hat und seit einem Urteil des Gildengerichts als „Kräuterlaib“ antritt. Wohnt in einem Zimmer über dem Hofladen.
 
 **Finlay Hamilton (28), Schafscherer** — Sohn von Morag Hamilton; schert im Frühjahr die Schafe aller Gehöfte der Unterstadt und darüber hinaus bis Neelville und lernt nebenbei bei Seumas Urquhart, wie man eine Herde durch die Stadt treibt.
 

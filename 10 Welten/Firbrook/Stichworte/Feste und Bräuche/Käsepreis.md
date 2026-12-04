@@ -17,6 +17,8 @@ Auf dem Markt der Stadt ist es Brauch, im Herbst den besten Käse des Tals zu k�
 - Auf dem Markt der Stadt ist es Brauch, im Herbst den besten Käse des Tals zu küren.
 - Den Käsepreis gibt es auf dem Markt bis heute, aber die Jury kommt seitdem aus der Stadt.
 - Beim Turnier im Winter, beim Käsepreis im Herbst und auf der Festwiese um das Monument der Totenmatten wird der alte Streit noch jedes Jahr ausgetragen, mit Lachen und nach Regeln.
+- Der Käsepreis folgt seit 1220 derselben Ordnung.
+- Am Morgen des Käsepreises stehen sie trotzdem nebeneinander, weil die Gildenordnung es so verlangt.
 - Beim Käsepreis auf dem Herbstmarkt richtet seit der Käsefehde von 1219 eine Jury aus der Stadt, damit keine der beiden Seiten über die andere urteilt, und jeder weiß warum.
 - Am Stand der Jury aus der Stadt wird der Käsepreis vergeben, und die Leute aus Neelville und die aus dem Kessel stehen nebeneinander und spotten.
 - Vorland und Kessel: Spott über den Käse der anderen, seit 1219; beim Käsepreis richtet deshalb eine Jury aus der Stadt.
@@ -37,6 +39,8 @@ Auf dem Markt der Stadt ist es Brauch, im Herbst den besten Käse des Tals zu k�
   - [[Buch_der_Menschen_Doerfer#Höfe]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Käsergilde vom Tal]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Was die Stadt über ihre Geschichte weiß]]
   - [[Stadtbuch#Ein Herbsttag · der Bauer vom Kartoffelhof]]
