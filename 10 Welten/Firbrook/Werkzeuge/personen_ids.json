@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1017,
+ "naechste": 1020,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -10166,6 +10166,36 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Pfarrerin der Gärtnerkirche"
+  },
+  {
+   "id": "FB-P-01017",
+   "seit": "2026-12-04",
+   "name": "Françoise Beauchamp",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Françoise Beauchamp.md",
+   "geburtsjahr": 1962,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Älteste, Vorsitz des Gemeinderats"
+  },
+  {
+   "id": "FB-P-01018",
+   "seit": "2026-12-04",
+   "name": "Morwenna Archambault",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Morwenna Archambault.md",
+   "geburtsjahr": 1963,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Älteste, Kasse und Gebäude"
+  },
+  {
+   "id": "FB-P-01019",
+   "seit": "2026-12-04",
+   "name": "Wibke Regan",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Wibke Regan.md",
+   "geburtsjahr": 1990,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Älteste, Kinder, Jugend und Familien"
   }
  ],
  "weltjahr": 2026,

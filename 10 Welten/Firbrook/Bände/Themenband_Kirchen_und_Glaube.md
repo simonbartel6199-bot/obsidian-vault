@@ -65,6 +65,12 @@ Evangelische Pfarrkirche von Gartenfeld (GF ST-24, Proinsiasplatz 1); Küsterin 
 
 **Soazig McFarlane (48), Pfarrerin der Gärtnerkirche** — seit vierzehn Jahren in Gartenfeld. Hält im Frühjahr den Gottesdienst unter freiem Himmel zwischen den Gärtnerhöfen und segnet Saatgut und Setzlinge, die die Leute in Körben mitbringen, so wie einst Pfarrer Proinsias Korb für Korb das Geld für die Kirche sammelte. Predigt kurz, weil nach dem Gottesdienst ohnehin alle zu Fontaine wollen.
 
+**Françoise Beauchamp (64), Älteste, Vorsitz des Gemeinderats** — frühere Lehrerin an der Grundschule im Wohngebiet; kennt die halbe Gemeinde aus der ersten Klasse und redet sie in den Sitzungen manchmal noch so an.
+
+**Morwenna Archambault (63), Älteste, Kasse und Gebäude** — führt die Kirchenkasse in einem Kassenbuch von Hand und tippt alles erst danach ab.
+
+**Wibke Regan (36), Älteste, Kinder, Jugend und Familien** — Erzieherin; leitet den Kindergottesdienst und das Krippenspiel an Heiligabend, bei dem jedes Jahr ein Gartenfelder Schaf mitspielt.
+
 ## 6 · Die Freie evangelische Gemeinde *(offen)*
 
 Die weiße Kirche am Steinarplatz (GF ST-28) baute um 1170 der Fischer Steinar, und sie gehörte nie einer Gemeinde, sondern den Fischerfamilien selbst; ein Priester kam nur zu Taufen, Hochzeiten und Beerdigungen. In den 1990er-Jahren gründet sich die Freie evangelische Gemeinde, eine junge Gemeinde mit vielen Familien aus der Bunten Reihe, und die Familien überlassen ihr die Kirche. Die Küsterin der Familien, Margaret Wainwright, behält die Schlüssel.

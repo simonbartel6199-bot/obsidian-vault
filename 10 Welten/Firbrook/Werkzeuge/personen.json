@@ -12812,6 +12812,51 @@
   "art": "prosa"
  },
  {
+  "name": "Françoise Beauchamp",
+  "alter": 64,
+  "rolle": "Älteste, Vorsitz des Gemeinderats",
+  "text": "frühere Lehrerin an der Grundschule im Wohngebiet; kennt die halbe Gemeinde aus der ersten Klasse und redet sie in den Sitzungen manchmal noch so an.",
+  "band": "Themenband_Kirchen_und_Glaube",
+  "abschnitt": "Die Gärtnerkirche in Gartenfeld *(Entwurf, Teilstück)*",
+  "kopf": [
+   "Themenband Kirchen und Glaube *(Entwurf)*",
+   "5 · Die evangelischen Gemeinden *(offen)*",
+   "Die Gärtnerkirche in Gartenfeld *(Entwurf, Teilstück)*"
+  ],
+  "zeile": 68,
+  "art": "prosa"
+ },
+ {
+  "name": "Morwenna Archambault",
+  "alter": 63,
+  "rolle": "Älteste, Kasse und Gebäude",
+  "text": "führt die Kirchenkasse in einem Kassenbuch von Hand und tippt alles erst danach ab.",
+  "band": "Themenband_Kirchen_und_Glaube",
+  "abschnitt": "Die Gärtnerkirche in Gartenfeld *(Entwurf, Teilstück)*",
+  "kopf": [
+   "Themenband Kirchen und Glaube *(Entwurf)*",
+   "5 · Die evangelischen Gemeinden *(offen)*",
+   "Die Gärtnerkirche in Gartenfeld *(Entwurf, Teilstück)*"
+  ],
+  "zeile": 70,
+  "art": "prosa"
+ },
+ {
+  "name": "Wibke Regan",
+  "alter": 36,
+  "rolle": "Älteste, Kinder, Jugend und Familien",
+  "text": "Erzieherin; leitet den Kindergottesdienst und das Krippenspiel an Heiligabend, bei dem jedes Jahr ein Gartenfelder Schaf mitspielt.",
+  "band": "Themenband_Kirchen_und_Glaube",
+  "abschnitt": "Die Gärtnerkirche in Gartenfeld *(Entwurf, Teilstück)*",
+  "kopf": [
+   "Themenband Kirchen und Glaube *(Entwurf)*",
+   "5 · Die evangelischen Gemeinden *(offen)*",
+   "Die Gärtnerkirche in Gartenfeld *(Entwurf, Teilstück)*"
+  ],
+  "zeile": 72,
+  "art": "prosa"
+ },
+ {
   "name": "Seonaid Whitaker",
   "alter": 52,
   "rolle": "Geschäftsführerin",
