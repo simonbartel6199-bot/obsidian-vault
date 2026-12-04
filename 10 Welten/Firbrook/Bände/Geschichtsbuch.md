@@ -75,6 +75,7 @@
 | **1388** | Ein Ritter vom Vorland verbündet sich mit dem Fürsten jenseits des Salzpasses gegen die Burg; Gefecht an der Passhöhe; der Verräter wird enthauptet |
 | **1420–1470** | **Fürstin Rhiannon** herrscht aus eigenem Recht und baut die Burg aus: Zwinger, sechs Rondelle, Wohntürme mit Fachwerk |
 | **1446** | Privileg für das Steinöl; Handel bis weit über das Gebirge |
+| **1450–1462** | Das Spital der Nuala vor dem Untertor wird in Stein gebaut, mit Saal, Kapelle und Kreuzgang |
 | **1458** | Die Handwerker und Säumer schließen sich zu Zünften zusammen |
 | **1463** | **Der Zunftaufstand:** Die Zünfte fordern Sitze im Rat; Straßenkämpfe am Markt, vierzehn Tote; die Zünfte erhalten die Hälfte der Ratssitze |
 | **1478** | Eine Lawine verschüttet das Hospiz am Salzpass; dreiundzwanzig Tote, Ordensbrüder und Reisende |
@@ -120,6 +121,7 @@
 | **1901** | Lokschuppen mit Drehscheibe am Bahnhof |
 | **1903–1906** | Die Stadtverwaltung vor dem Nordtor, das erste Prachthaus vor der Mauer |
 | **1904** | Neue Hauptwache der Feuerwehr |
+| **1907–1909** | Das alte Spital der Nuala wird Stadtarchiv und Museum der Heilkunde |
 | **ab 1905** | Bergrennen auf den Passstraßen; Gründung des Automobilclubs |
 | **1908** | Der Aubry-Ring verbindet die Stadtteile vor der Mauer |
 | **1912** | Das Bergwerk schließt; Candlewick schrumpft |

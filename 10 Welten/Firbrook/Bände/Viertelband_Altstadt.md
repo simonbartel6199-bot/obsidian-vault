@@ -218,7 +218,7 @@ Vom **Wehrgang der Stadtmauer** zwischen Untertor und Westturm, unter seinem Zie
 
 **Am Wasser.** Das Speicherufer hat keine Bäume, aber Blumenkästen auf jedem Fensterbrett; im Sommer stehen Tische der Cafés auf dem Streifen aus Kalksteinplatten am Wasser.
 
-**Der Wallgarten.** Vor der Mauer, zwischen Mauer und Rhiannonring, liegt rund um die ganze Neustadt ein grüner Gürtel von rund **48 ha**: Rasen und alte Bäume, Linden, Kastanien und Ahorn, und auf halbem Weg zwischen Mauer und Ring die **Wallpromenade**, ein Weg von rund **3,7 km** einmal um die Stadt. Angelegt wurde er 1866 mit dem Rhiannonring, als die Mauer stehen blieb und das Land davor frei wurde. Die vier Hauptstraßen, die beiden Durchbrüche und der Mühlkanal queren ihn.
+**Der Wallgarten.** Vor der Mauer, zwischen Mauer und Rhiannonring, liegt rund um die ganze Neustadt ein grüner Gürtel von rund **48 ha**: Rasen und alte Bäume, Linden, Kastanien und Ahorn, und auf halbem Weg zwischen Mauer und Ring die **Wallpromenade**, ein Weg von rund **3,7 km** einmal um die Stadt. Angelegt wurde er 1866 mit dem Rhiannonring, als die Mauer stehen blieb und das Land davor frei wurde. Die vier Hauptstraßen, die beiden Durchbrüche und der Mühlkanal queren ihn. Vor dem Untertor steht im Wallgarten das alte **Spital der Nuala** (ST-65), heute Stadtarchiv und Museum der Heilkunde.
 
 **Wohin man ins Freie geht.** In den Wallgarten, in den Garten an der Kathedrale und auf den Wehrgang der Mauer.
 

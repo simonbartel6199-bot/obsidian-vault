@@ -1127,6 +1127,61 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 **Im Advent**. Um den Sockel liegt ein Kranz aus Tannengrün mit roten Bändern, auf den Stufen stehen Laternen; die Linden tragen Lichterketten in Warmweiß.
 
+### ST-65 · Spital der Nuala · **A**
+
+*Baujahre 1450–1462, Umbau zum Archiv 1907–1909 · spätgotische Spitalanlage um einen Kreuzgang, grauer Kalkstein mit Gliederungen aus rotem Sandstein · Neustadt, im Wallgarten vor dem Untertor · Rhiannonring 1*
+
+**Adresse:** Rhiannonring 1
+
+**Bedeutung.** Das erste Spital der Stadt und eines der ältesten erhaltenen Gebäude außerhalb der Mauer. Es steht dort, wo 1349 die Pesthütten standen, in denen Nuala die Kranken pflegte und selbst starb. Die Unterstädter haben es nach ihr benannt, und den Namen hat es nie verloren. Seit 1909 liegen hier das **Stadtarchiv** und das **Museum der Heilkunde**.
+
+**Geschichte**
+- **1349 · Das Pesthaus:** Hütten vor der Mauer, in denen Nuala die Kranken nach ihren Regeln pflegt; nach ihrem Tod nennen die Unterstädter das Haus nach ihr.
+- **1450–1462 · Der Steinbau:** Unter Fürstin Rhiannon stiften Rat und Bürger einen Steinbau: den Spitalsaal mit Kapelle, einen Kreuzgang und die Meisterinnenstube.
+- **1566 · Die zweite Pest:** Meisterin Mairi holt die alten Regeln aus der Truhe; was im Saal keinen Platz findet, pflegen die Mönche im Kloster.
+- **1811 · Die Kranken der Kommende:** Das Spital übernimmt die Kranken des aufgehobenen Ordens.
+- **1866 · Der Ring:** Der Rat legt den Ring und den Wallgarten an; das Spital bleibt stehen, der Garten wird um seine Mauer herum gepflanzt.
+- **um 1900 · Zu klein:** Mit dem neuen Krankenhaus ziehen die Kranken aus.
+- **1907–1909 · Archiv und Museum:** Die Stadt baut den Saal zum Lesesaal und Magazin um; Kapelle und Meisterinnenstube werden Museum.
+- **Heute:** Stadtarchiv und Museum der Heilkunde.
+
+**Die Anlage.** Vier Flügel um einen Kreuzganghof, zusammen **ca. 42 × 36 m**, eingefasst von einer niedrigen Mauer mit Tor zum Rhiannonring.
+
+| Bauteil | Maße | Nutzung früher · heute |
+|---|---|---|
+| Saalflügel (Süd) | **30 × 11 m**, zwei Geschosse | Spitalsaal mit Kojen · Lesesaal (unten), Magazin (oben) |
+| Kapelle (Ost) | **16 × 8 m**, Chor **5 × 6 m** | Spitalkapelle · Museum: Nuala und die Pest |
+| Meisterinnenflügel (West) | **20 × 9 m** | Stube der Meisterin, Kammern · Museum: Heilkunde, Mairis Truhe |
+| Wirtschaftsflügel (Nord) | **24 × 8 m** | Küche, Badstube, Wäscherei · Verwaltung des Archivs, Werkstatt |
+| Kreuzganghof | **ca. 18 × 14 m** | Kräutergarten der Spitalfrauen · Kräutergarten |
+
+**Bauteile und Höhen.**
+
+| Bauteil | Höhe | Ausführung |
+|---|---|---|
+| Saalflügel, Traufe | **9 m** | zwei Geschosse |
+| Saalflügel, First | **ca. 15,5 m** | Satteldach **50°**, Schiefer |
+| Kapelle, Traufe | **8 m** | mit Strebepfeilern |
+| Kapelle, First | **ca. 12,8 m** | Satteldach **50°** |
+| Dachreiter | **ca. 21 m** | achteckig, mit kupferner Spitze und Glöckchen |
+| Kreuzgang | **4,2 m** | Pultdach zum Hof |
+
+**Maßkette.** Saalflügel: Traufe **9 m**, dazu bei **11 m** Breite und 50° Dachneigung **5,5 × tan 50° ≈ 6,6 m** = **ca. 15,6 m**, gerundet **15,5 m**. Kapelle: **8 m** + **4 × tan 50° ≈ 4,8 m** = **12,8 m**.
+
+**Wand.** Grauer Kalkstein in Lagen wie an der Pfarrkirche der Unterstadt (ST-38). Ecken, Gesimse, Fenstergewände und Maßwerk sind aus rotem Sandstein, wie am Sockel des Standbilds der Fürstin. Am Saal sitzen zweibahnige Spitzbogenfenster, an der Kapelle dreibahnige mit Fischblasenmaßwerk.
+
+**Portal.** Ein Spitzbogenportal zum Rhiannonring mit Gewände aus rotem Sandstein. Darüber steht in einer Nische eine Figur der Nuala mit Krug und Tuch, und unter ihr eine Tafel mit ihren Regeln: *„Die Kranken vor die Mauer, das Bettzeug ins Feuer, Rauch in die Häuser.“*
+
+**Der Spitalsaal.** Hölzerne Balkendecke auf einem Mittelunterzug mit **fünf** Eichenstützen. An den Längswänden standen einst **28** Kojen, deren Balkenlöcher man noch sieht. Am Ostende öffnet sich der Saal über einen Bogen zur Kapelle, sodass die Kranken die Messe von den Betten aus hörten. Heute ist er der Lesesaal mit langen Eichentischen.
+
+**Die Kapelle.** Ein Netzgewölbe mit gemalten Schlusssteinen: Nuala, Mairi, die heilige Elisabeth und das Stadtwappen. Die Wandmalereien zeigen die Pest von 1349. Heute steht hier das Museum, im Chor eine Vitrine mit Nualas Krug, nach der Überlieferung.
+
+**Der Kreuzgang.** Vier Gänge mit Spitzbogenarkaden auf achteckigen Pfeilern um den Kräutergarten. Dort wachsen nach den Listen der Meisterinnen Salbei, Thymian, Ringelblume, Kamille und Wermut.
+
+**Das Archiv.** Im Obergeschoss des Saalflügels liegt das Magazin mit den Urkunden der Stadt, seit dem Siegel von 1203. Dort stehen die Ratsprotokolle seit 1463 und die Akten des Spitals.
+
+**Im Advent.** Laternen im Kreuzgang. Am Abend vor dem ersten Advent liest die Archivarin am Portal die Regeln der Nuala vor.
+
 ## Gartenfeld
 
 ### ST-20 · Bahnhofsviertel · **E**
@@ -4573,6 +4628,7 @@ Stufe C: 4 · Stufe E: 1 · zusammen 5 Einträge.
 | ST-60 | Kurhotel | A | Stadt, Klosterbrunn |
 | ST-61 | Lokschuppen mit Drehscheibe am Bahnhof | B | Stadt, Gartenfeld |
 | ST-62 | Stadtverwaltung | A | Stadt, Klosterbrunn |
+| ST-65 | Spital der Nuala | A | Stadt, Neustadt |
 | DK-01 | Das Bergdorf mit seinen Bauernhöfen | E | Glenhaven, Ortslage |
 | DK-02 | Kirche mit Kirchhof | C | Glenhaven, Ortslage |
 | DK-03 | Rathaus | C | Glenhaven, Ortslage |

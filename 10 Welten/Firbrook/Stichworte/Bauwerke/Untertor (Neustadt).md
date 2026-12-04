@@ -17,13 +17,15 @@ tags: [firbrook, stichwort, benannter-ort, entwurf]
 das Nordtor der Stadtmauer, Tor zur Unterstadt
 
 ## Stichworte
+- Das Spital der Nuala vor dem Untertor wird in Stein gebaut, mit Saal, Kapelle und Kreuzgang
 - Gobannitios hat ein Tor zur Unterstadt durchgesetzt, das Untertor.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Unterstadt]] · [[Gobannitios]]
+- [[Neustadt]] · [[Unterstadt]] · [[Spital der Nuala (Neustadt)]] · [[Gobannitios]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#Die Mauer]]
   - [[Geschichtsbuch#Anhang · Benannte Orte]]
 - [[Buch_der_Menschen_Firbrook]]
@@ -35,6 +37,7 @@ das Nordtor der Stadtmauer, Tor zur Unterstadt
   - [[Gebaeudefuehrer#ST-10 · Stadtmauer mit vier Stadttoren · B]]
   - [[Gebaeudefuehrer#ST-14 · Bürgerbüro · B]]
   - [[Gebaeudefuehrer#ST-57 · Rhiannonplatz mit dem Standbild der Fürstin · A]]
+  - [[Gebaeudefuehrer#ST-65 · Spital der Nuala · A]]
   - [[Gebaeudefuehrer#ST-33 · Wohngebiet Unterstadt · E]]
   - [[Gebaeudefuehrer#Abschluss Teil 4]]
 - [[Organisationsband_Stadtverwaltung]]
@@ -59,9 +62,9 @@ das Nordtor der Stadtmauer, Tor zur Unterstadt
   - [[Viertelband_Altstadt#Die Straßen]]
   - [[Viertelband_Altstadt#Das Untertor]]
   - [[Viertelband_Altstadt#Von wo man alles überblickt]]
+  - [[Viertelband_Altstadt#5 · Grün und Freiflächen]]
   - [[Viertelband_Altstadt#6 · Verkehr im Viertel]]
-  - [[Viertelband_Altstadt#Untertorstraße]]
-  - … und 4 weitere Abschnitte
+  - … und 5 weitere Abschnitte
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#1 · Überblick]]
   - [[Viertelband_Nord#1210–1274 · Draußen vor der Mauer]]

@@ -5054,6 +5054,23 @@ for _e in _HN:
     _x, _y, _n = _e.split(",")
     w(f'<text x="{_x}" y="{int(_y) + 1}" font-size="3.2" fill="{P["schrift"]}" font-family="sans-serif" text-anchor="middle" opacity="0.85">{_n}</text>')
 print("HAUSNUMMERN", len(_HN))
+# ---- ST-65 Spital der Nuala, Rhiannonring 1: Anlage ca. 42 x 36 m im Wallgarten vor dem Untertor ----
+_rr2 = _dicht(np.asarray(HAUPT["Rhiannonring"], float), 2.0)
+_ut = np.array([12067.0, 10351.0])
+_ik = int(np.argmin(np.hypot(*(_rr2 - _ut).T)))
+_ik = (_ik - 95) % len(_rr2)                                   # ca. 190 m am Ring entlang westlich vom Untertor
+_tg = _rr2[(_ik + 1) % len(_rr2)] - _rr2[_ik - 1]; _tg = _tg / np.hypot(*_tg)
+_nn = np.array([-_tg[1], _tg[0]])
+if np.dot(_nn, np.array([12000.0, 10800.0]) - _rr2[_ik]) < 0: _nn = -_nn   # zur Altstadt hin
+_sc = _rr2[_ik] + _nn * 40.0
+SPITAL = np.array([_sc + 21 * _tg + 18 * _nn, _sc - 21 * _tg + 18 * _nn, _sc - 21 * _tg - 18 * _nn, _sc + 21 * _tg - 18 * _nn])
+_hof = np.array([_sc + 9 * _tg + 4 * _nn, _sc - 9 * _tg + 4 * _nn, _sc - 9 * _tg - 10 * _nn, _sc + 9 * _tg - 10 * _nn])
+w(f'<path d="{poly_d(SPITAL)}" fill="{P["kontur"]}" fill-opacity="0.75"/><!-- ST-65 Spital der Nuala, Anlage ca. 42 x 36 m, vier Flügel um den Kreuzgang -->')
+w(f'<path d="{poly_d(_hof)}" fill="{P["hgruen"]}"/><!-- ST-65 Kreuzganghof mit Kräutergarten, ca. 18 x 14 m -->')
+_ptx = _sc - _nn * 18 - _nn * 4
+w(f'<text x="{_ptx[0]:.0f}" y="{_ptx[1] + 1:.0f}" font-size="3.2" fill="{P["schrift"]}" font-family="sans-serif" text-anchor="middle" opacity="0.85">1</text>')
+txt(float(_sc[0]), float(_sc[1]) + 30, "Spital der Nuala", 9, P["schrift"], italic=True)
+print("SPITAL", [round(float(v)) for v in _sc])
 # ---- ST-64 Trainingszentrum Firbrook Athletic, Eisenbahnerweg 1 (Entwurf) ----
 w(f'<path d="{poly_d(TRAIN)}" fill="{P["hgruen"]}" fill-opacity="0.6" stroke="{P["kontur"]}" stroke-width="2" stroke-dasharray="8 5"/><!-- ST-64 Trainingszentrum, Gelände ca. 320 x 220 m = 7 ha (Entwurf) -->')
 for _nm, (_x0, _y0, _x1, _y1), _f in (("Rasenplatz 1, beheizt, 105 x 68 m", (11712, 8672, 11832, 8752), P["gruen"]),

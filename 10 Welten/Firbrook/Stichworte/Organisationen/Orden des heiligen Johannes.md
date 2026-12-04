@@ -48,6 +48,7 @@ Ritterorden, der um 1170 Hospiz und Kommende im Tal gründete und 1811 das Tal v
 - [[Bauwerksbuch_Kloster]]
   - [[Bauwerksbuch_Kloster#Der Bau in Etappen]]
 - [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-65 · Spital der Nuala · A]]
   - [[Gebaeudefuehrer#ST-30 · Kloster · G]]
   - [[Gebaeudefuehrer#ST-56 · Monument der Totenmatten · A]]
 - [[Organisationsband_Rettungsdienst]]
