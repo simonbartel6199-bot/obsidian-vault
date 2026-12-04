@@ -203,7 +203,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 **Svea Dahl (27), Barista im Café de la Gare** — kam als Saisonkraft für einen Advent und blieb, weil sie die Abfahrtstafel an der Wand so mochte. Malt jedem Gast einen kleinen Zug in den Milchschaum, und wer ihr Trinkgeld gibt, bekommt einen mit Waggon.
 
-**Mateo Ferreira (29), Taxifahrer am Bahnhofsplatz** — wartet mit seinem Elektrotaxi in der Reihe vor dem Grand Hôtel und kennt jede Adresse im Tal, auch die, die noch keine Hausnummer haben. Spielt in den Pausen Schach mit Rhys auf der Motorhaube und verliert absichtlich, wenn ein Gast zusieht.
+**Mateo Ferreira (29), Taxifahrer am Bahnhofsplatz** — wartet mit seinem Elektrotaxi in der Reihe vor dem Grand Hôtel und kennt jede Adresse im Tal, auch die, die noch keine Hausnummer haben. Vorsitzender des Schachclubs Firbrook. Spielt in den Pausen Schach mit Rhys auf der Motorhaube und verliert absichtlich, wenn ein Gast zusieht.
 
 **Jekaterina Mazur (42), Blumenladen im Grand Hôtel** — bindet im Erdgeschoss an der De-la-Haye-Straße Sträuße für Ankommende, Abreisende und alle, die am Bahnsteig jemanden abholen. Fragt immer, ob es ein Willkommens- oder ein Abschiedsstrauß werden soll, und bindet beide gleich, nur die Schleife ist anders.
 

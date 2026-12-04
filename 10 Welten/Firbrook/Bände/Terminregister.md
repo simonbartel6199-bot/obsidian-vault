@@ -44,6 +44,7 @@
 | Malteser Jugend | jeden zweiten Freitag nachmittags, außer in den Schulferien | Standort des Katastrophenschutzes | Malteser | OB RD 8, 11 |
 | Lauftreff | donnerstags | Sportplatz der MacCorquodale-Schulen (ST-27) | Laufclub Wiek (Jan G. Sund) | Buch der Menschen, Buch der kleinen Vereine |
 | Curling | zwei Abende in der Woche *(Tage offen)* | Trainingshalle Eishockey an der Arena (ST-35) | Firbrook Curling Club | Buch der kleinen Vereine |
+| Spielabend des Schachclubs | donnerstags ab 19:00 | Lesesaal der Stadtbibliothek (ST-17) | Schachclub Firbrook | Buch der kleinen Vereine |
 
 ### Monatlich und vierteljährlich
 
@@ -175,6 +176,7 @@
 | Vereinsmeisterschaft im Skifahren | im Februar *(Tag offen)* | Pisten am Hausberg (ST-46) | SC Firbrook | Buch der kleinen Vereine |
 | Vereinsmeisterschaft im Curling | im Januar *(Tag offen)* | Trainingshalle Eishockey an der Arena (ST-35) | Firbrook Curling Club | Buch der kleinen Vereine |
 | Bonspiel auf dem Kurparkteich | in kalten Wintern, wenn die Stadt das Eis freigibt (lose) | Kurparkteich, Klosterbrunn | Firbrook Curling Club | Buch der kleinen Vereine |
+| Stadtmeisterschaft im Schach | im Winter *(Tag offen)* | Lesesaal der Stadtbibliothek (ST-17) | Schachclub Firbrook | Buch der kleinen Vereine |
 
 ### Frühling
 
@@ -214,6 +216,7 @@
 | Sommerturnier der Freizeitmannschaften | im Sommer *(Tag offen)* | Leichtathletik- und Breitensportstadion, Klosterbrunn | FC Klosterbrunn | Buch der kleinen Vereine |
 | Hüttenöffnung der Karseehütte | im Juni *(Tag offen)* | Karseehütte (ST-50) | Bergsteigerverein Firbrook | Buch der kleinen Vereine |
 | Wegebautag | im Juli *(Tag offen)* | Wege im Gebirge | Bergsteigerverein Firbrook | Buch der kleinen Vereine |
+| Blitzturnier am Bahnhofsplatz | im Sommer *(Tag offen)* | Bahnhofsplatz, unter der Marquise des Grand Hôtel | Schachclub Firbrook | Buch der kleinen Vereine |
 
 ### Herbst
 

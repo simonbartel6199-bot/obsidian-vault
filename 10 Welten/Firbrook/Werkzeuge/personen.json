@@ -2163,7 +2163,7 @@
   "name": "Mateo Ferreira",
   "alter": 29,
   "rolle": "Taxifahrer am Bahnhofsplatz",
-  "text": "wartet mit seinem Elektrotaxi in der Reihe vor dem Grand Hôtel und kennt jede Adresse im Tal, auch die, die noch keine Hausnummer haben. Spielt in den Pausen Schach mit Rhys auf der Motorhaube und verliert absichtlich, wenn ein Gast zusieht.",
+  "text": "wartet mit seinem Elektrotaxi in der Reihe vor dem Grand Hôtel und kennt jede Adresse im Tal, auch die, die noch keine Hausnummer haben. Vorsitzender des Schachclubs Firbrook. Spielt in den Pausen Schach mit Rhys auf der Motorhaube und verliert absichtlich, wenn ein Gast zusieht.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Am Bahnhof",
   "kopf": [
@@ -5984,6 +5984,21 @@
    "Bergsteigerverein Firbrook"
   ],
   "zeile": 145,
+  "art": "zelle"
+ },
+ {
+  "name": "Mateo Ferreira",
+  "alter": 29,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Schachclub Firbrook",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 2 · Sport",
+   "Schachclub Firbrook"
+  ],
+  "zeile": 159,
   "art": "zelle"
  },
  {

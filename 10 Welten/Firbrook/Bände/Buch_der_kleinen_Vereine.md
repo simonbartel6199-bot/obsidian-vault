@@ -23,7 +23,7 @@
 | 5 | Firbrook Curling Club | Sport | Unterstadt, Arena; Klosterbrunn, Kurparkteich | Kapitel 2 |
 | 6 | Ruderclub Firwater | Sport | Außengebiet West, Ostufer der Firwater | Kapitel 2 |
 | 7 | Bergsteigerverein Firbrook | Sport, Hütten | Gebirge, Karseehütte | Kapitel 2 |
-| 8 | Schachclub | Sport | *(offen)* | *(offen)* |
+| 8 | Schachclub Firbrook | Sport | Altstadt, Stadtbibliothek | Kapitel 2 |
 | 9 | Verein für skandinavische Kultur | Kultur und Brauchtum | *(offen)* | *(offen)* |
 | 10 | Gesellschaft für gälische Kultur | Kultur und Brauchtum | *(offen)* | *(offen)* |
 | 11 | Pipe Band | Kultur und Brauchtum, Musik | *(offen)* | *(offen)* |
@@ -147,3 +147,17 @@ Ein stiller Verein am Wasser. Morgens im Nebel liegen die Boote schon auf der Fi
 | **Feste Termine** | Hüttenöffnung im Juni; Wegebautag im Juli; Hüttenschluss mit Bergmesse im September |
 
 Wer im Tal auf die Berge will, landet früher oder später hier. Die Älteren kennen jeden Weg, den sie selbst markiert haben, und die Hüttenwirte der Karseehütte waren fast immer Mitglieder.
+
+### Schachclub Firbrook
+
+| | |
+|---|---|
+| **Name** | Schachclub Firbrook |
+| **Gegründet** | 1896, im Lesesaal der Stadtbibliothek |
+| **Mitglieder** | rund 70, dazu eine Schulschachgruppe |
+| **Ort** | Lesesaal der Stadtbibliothek (GF ST-17), donnerstags ab 19 Uhr nach Schließung |
+| **Vorsitz** | **Mateo Ferreira** (29), Taxifahrer am Bahnhofsplatz; der jüngste Vorsitzende der Vereinsgeschichte, gewählt, als die Alten aufhörten |
+| **Was er tut** | Spielabend donnerstags; Mannschaft in der Liga des Vorlands; Schulschach an den MacCorquodale-Schulen; im Sommer Blitzschach unter der Marquise des Grand Hôtel |
+| **Feste Termine** | Spielabend donnerstags; Stadtmeisterschaft im Winter; Blitzturnier am Bahnhofsplatz im Sommer |
+
+Ein Verein, der fast verschwunden wäre, bis zwei junge Männer unter der Marquise anfingen, Leute zuzulassen, die einfach stehen blieben und zusahen. Rhys Parry spielt am ersten Brett.
