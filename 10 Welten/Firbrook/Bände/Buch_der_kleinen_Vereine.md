@@ -330,7 +330,7 @@ Wer in Firbrook im Mai einen Schwarm am Gartenzaun hängen hat, ruft den Verein 
 
 **Das Gildengericht** aus drei Meistern verhandelt Streitfälle. Die längste Verhandlung der letzten Jahre dauerte vier Gildentage und betraf die Frage, ob ein Bergkäse mit Kräutern von der Streuobstwiese noch ein Bergkäse ist. Solène Guérin, die ihn gemacht hatte, wurde nicht ausgeschlossen. Ihr Käse darf seitdem nur unter dem Namen „Kräuterlaib“ antreten.
 
-Ole Ek aus dem Vorland und Franz Ohse aus Glenhaven haben seit Jahren kein Wort miteinander gewechselt. Am Morgen des Käsepreises stehen sie trotzdem nebeneinander, weil die Gildenordnung es so verlangt. Gunnar Ek sagt, ein Käse müsse zwei Winter schlafen. Ohse sagt, das sei Vorländer Faulheit. Die Gilde hat beide Sätze ins Protokoll aufgenommen.
+Ole Ek und Franz Ohse stellen beim Käsepreis ihre Laibe so weit auseinander, wie die Gildenordnung es erlaubt.
 
 ### Landfrauen Firbrook und Tal
 
