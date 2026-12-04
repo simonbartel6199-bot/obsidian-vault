@@ -44,6 +44,8 @@ Ringsum die Bunte Reihe, das Wohnviertel von 1895–1960.
   - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
   - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]
   - [[Buch_der_Menschen_Firbrook#Am Stadtrand]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Norden-Verein Wiek]]
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#Woher die Menschen stammen]]
   - [[Gesellschaftsstruktur#Die Familien der Bahn]]

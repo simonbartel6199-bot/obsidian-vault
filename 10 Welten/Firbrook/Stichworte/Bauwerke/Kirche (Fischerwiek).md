@@ -35,6 +35,10 @@ Baujahre um 1170 · weiß gekalkte Landkirche mit Treppengiebeln, passend zu den
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-28 · Kirche · C]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Norden-Verein Wiek]]
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]
 - [[Viertelband_West]]
   - [[Viertelband_West#Um 1170 · Die Kirche der Fischer]]
   - [[Viertelband_West#3 · Straßen und Bebauung]]

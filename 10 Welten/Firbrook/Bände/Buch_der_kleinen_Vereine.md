@@ -174,7 +174,7 @@ Ein Verein, der fast verschwunden wäre, bis zwei junge Männer unter der Marqui
 | **Ort** | Gasthaus Zum Netz am Steinarplatz für Treffen und Versammlungen; die drei Grünplätze der Wiek |
 | **Vorsitz** | **Svantje Lorenzen** (51), aus einer alten Fischerfamilie der Wiek, Tanzleiterin der Volkstanzgruppe |
 | **Was er tut** | richtet Mittsommer in der Wiek aus und schmückt die Maibäume; Luciafest im Advent mit Lichterkronen und Gesang; Sprachkurse in Schwedisch, Norwegisch und Dänisch an der Volkshochschule; Volkstanzgruppe; pflegt die Geschichte der Nordmänner im Tal |
-| **Feste Termine** | Mittsommer auf den Grünplätzen; Luciafest am 13. Dezember mit Lichterzug über den Steinarplatz und Gesang vor dem Gasthaus Zum Netz; Krebsfest im August |
+| **Feste Termine** | Mittsommer auf den Grünplätzen; Luciafest am 13. Dezember mit der Grundschule Fischerwiek und der Freien evangelischen Gemeinde: Lichterzug der Kinder durch die Bunte Reihe zur alten Kirche (ST-28) am Steinarplatz, danach Safranbrötchen im Gasthaus Zum Netz; Krebsfest im August |
 
 Der Verein hält das Nordische der Wiek lebendig, ohne ein Museum daraus zu machen. Wer zu Mittsommer an einem Maibaum mittanzt, ist für einen Abend Wiekmann, egal woher er kommt.
 
