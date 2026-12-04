@@ -15,13 +15,13 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1210–1260 · mittelalterliche Ringmauer mit überdachtem Wehrgang, Kalkbruchstein · Neustadt, rings um die Altstadt am Altstadtring · am Altstadtring, ohne Hausnummer
+Baujahre 1210–1260 · mittelalterliche Ringmauer mit überdachtem Wehrgang, Kalkbruchstein · Neustadt, rings um die Altstadt am Rhiannonring · am Rhiannonring, ohne Hausnummer
 
 ## Stichworte
 - 1210–1260 · Der Bau: Die Bürger bauen die Mauer mit vier Toren und bezahlen sie selbst, mit einem Pfennig auf jede Ware, die über den Markt geht.
 - 1274 · Die Brandnacht: Als die Stadt brennt, hält die Torwächterin Cammia das Untertor die ganze Nacht offen, gegen den Befehl des Rats, damit die Leute aus der Stadt zu ihren Verwandten in die Unterstadt fliehen können.
 - 1632 · Die Söldner: Hinter der Mauer wartet die Stadt, bis Fürstin Elen sie freikauft.
-- 1866 · Der Ring: Der Rat legt außen den Altstadtring an, und ein Teil des Rats will die Mauer schleifen.
+- 1866 · Der Ring: Der Rat legt außen den Ring an, den heutigen Rhiannonring, und ein Teil des Rats will die Mauer schleifen.
 - Heute: Der Wehrgang ist zwischen Untertor und Westturm begehbar.
 - Grundriss: Die Mauer umschließt die ganze Altstadt in einem geschlossenen Ring von ca. 3,3 km.
 - Mauer: Die Mauer ist aus grauem Kalkbruchstein in Lagen gemauert, mit Ecken und Scharten aus behauenem Kalkstein.

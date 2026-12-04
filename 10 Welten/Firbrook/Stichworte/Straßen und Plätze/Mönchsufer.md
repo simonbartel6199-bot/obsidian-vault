@@ -12,10 +12,10 @@ tags: [firbrook, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-der Uferweg am Kanal vom Altstadtring bis an den Stadtrand, 5 m, ca. 1,7 km, mit sechs kleinen Brücken und der niedrigen Mauer von 1927
+der Uferweg am Kanal vom Rhiannonring bis an den Stadtrand, 5 m, ca. 1,7 km, mit sechs kleinen Brücken und der niedrigen Mauer von 1927
 
 ## Stichworte
-- Verlauf: der Uferweg am Kanal vom Altstadtring bis an den Stadtrand, 5 m, ca. 1,7 km, mit sechs kleinen Brücken und der niedrigen Mauer von 1927
+- Verlauf: der Uferweg am Kanal vom Rhiannonring bis an den Stadtrand, 5 m, ca. 1,7 km, mit sechs kleinen Brücken und der niedrigen Mauer von 1927
 - Name nach: den Mönchen, deren Mühle hier stand
 
 ## Verbunden mit

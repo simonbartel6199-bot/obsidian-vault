@@ -17,7 +17,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 
 ## Stichworte
 - 1866–1868 · Der Bau: Ingenieurin des Turms ist Glenys Paynel, die erste Frau im Bauamt des Tals.
-- Mitten in einem Block der Gassen baut die Ingenieurin Glenys Paynel den Wasserturm. 1866 legt der Rat außen den Altstadtring an und davor den Wallgarten; die Kaufmannswitwe Rhoslyn MacIain rettet die Mauer vor dem Abriss, stattdessen werden zwei Durchbrüche geschlagen.
+- Mitten in einem Block der Gassen baut die Ingenieurin Glenys Paynel den Wasserturm. 1866 legt der Rat außen den Ring an, den heutigen Rhiannonring, und davor den Wallgarten; die Kaufmannswitwe Rhoslyn MacIain rettet die Mauer vor dem Abriss, stattdessen werden zwei Durchbrüche geschlagen.
 
 ## Verbunden mit
 - [[Rhoslyn MacIain]]

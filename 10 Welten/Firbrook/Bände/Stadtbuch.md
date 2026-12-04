@@ -166,13 +166,13 @@ Was alle verbindet: Nirgends steht ein Hochhaus, kein Haus hat mehr als vier Ges
 
 ### Erschließung
 
-Vier **Achsen** von den Stadttoren nach außen und eine fünfte nach Südosten tragen den Verkehr, dazu der **Aubry-Ring** und der Altstadtring vor der Mauer. In der Altstadt führen vier Hauptstraßen von den Toren zum Hauptplatz, dazwischen Gassen von 2,5 bis 6 m. Die Wohnstraßen der Stadtteile sind leicht geschwungen und an Ring und Achsen ausgerichtet. Die Straßenbahn fährt auf den Achsen und dem Ring, die Busse nur auf den Hauptachsen (Themenband Nahverkehr).
+Vier **Achsen** von den Stadttoren nach außen und eine fünfte nach Südosten tragen den Verkehr, dazu der **Aubry-Ring** und der Rhiannonring vor der Mauer. In der Altstadt führen vier Hauptstraßen von den Toren zum Hauptplatz, dazwischen Gassen von 2,5 bis 6 m. Die Wohnstraßen der Stadtteile sind leicht geschwungen und an Ring und Achsen ausgerichtet. Die Straßenbahn fährt auf den Achsen und dem Ring, die Busse nur auf den Hauptachsen (Themenband Nahverkehr).
 
 ### Gliederung
 
 | Teil | Lage | Fläche |
 |---|---|---|
-| **Altstadt**, amtlich Neustadt | im Mauerring, dazu der Streifen bis zum Altstadtring | ca. 0,83 km² im Mauerring, ca. 1,31 km² bis zum Altstadtring |
+| **Altstadt**, amtlich Neustadt | im Mauerring, dazu der Streifen bis zum Rhiannonring | ca. 0,83 km² im Mauerring, ca. 1,31 km² bis zum Rhiannonring |
 | **Unterstadt** | Arena, Burghügel, Seilbahn | ca. 3,9 km² |
 | **Kirchacker** | Feuerwache, Stadion, Rennstrecke | ca. 3,2 km² |
 | **Gartenfeld** | Bahnhof, Kanalviertel | ca. 2,7 km² |

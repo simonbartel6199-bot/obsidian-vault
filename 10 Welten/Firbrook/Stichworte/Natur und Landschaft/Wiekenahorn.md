@@ -18,7 +18,7 @@ Ein alter Bergahorn mit Bank am Ende des Bootswegs an der Firwater im Außengebi
 - Wo der Bootsweg an der Firwater endet, an der Stelle, an der die Bucht gewesen sein soll, steht ein alter, breiter Bergahorn mit einer Bank darunter; im Herbst leuchtet er golden und rot über den Feldern.
 - Die Leute der Wiek nennen ihn den Wiekenahorn und gehen sonntags zu ihm hinaus.
 - Hinter dem Ulfsring beginnen die Felder des Außengebiets West; der Bootsweg führt durch sie zum Wiekenahorn an der Firwater (Sammelliste Nr. 53).
-- Auf die Grünplätze und Wiesen, in die Kleingärten, sonntags den Bootsweg hinaus zum Wiekenahorn und an den Fluss, und im Osten über den Altstadtring in den Wallgarten.
+- Auf die Grünplätze und Wiesen, in die Kleingärten, sonntags den Bootsweg hinaus zum Wiekenahorn und an den Fluss, und im Osten über den Rhiannonring in den Wallgarten.
 - Im Sommer feiert die Wiek Mittsommer auf den Grünplätzen um die geschmückten Maibäume; in den Gärten wird geerntet, die Kinder baden an der Firwater beim Wiekenahorn.
 - Sonntags radelt man den Bootsweg hinaus zum Wiekenahorn.
 

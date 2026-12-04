@@ -676,7 +676,7 @@ Mit der Bahn wächst nicht nur die Stadt, sondern auch ihre Verwaltung. Schreibe
 
 ### Der Aubry-Ring vor der Mauer (1908)
 
-Die Stadtverwaltung steht, aber die Stadtteile vor der Mauer, die aus den alten Dörfern gewachsen sind, erreichen einander nur über den Altstadtring. Bürgermeister **Edmond Aubry** setzt im Rat einen zweiten Ring durch, auf halbem Weg zwischen Mauer und Feldern, der alle Stadtteile miteinander verbindet. Im Kanalviertel lässt er ihn auf den Uferstraßen der Grachten führen, statt Häuser abzureißen; der Ingenieur **Archibald Pantulf** baut dafür die Brücke über den Mühlkanal. Die Leute nennen die Straße nach ihm, noch bevor der Rat es beschließt: den **Aubry-Ring**.
+Die Stadtverwaltung steht, aber die Stadtteile vor der Mauer, die aus den alten Dörfern gewachsen sind, erreichen einander nur über den Rhiannonring. Bürgermeister **Edmond Aubry** setzt im Rat einen zweiten Ring durch, auf halbem Weg zwischen Mauer und Feldern, der alle Stadtteile miteinander verbindet. Im Kanalviertel lässt er ihn auf den Uferstraßen der Grachten führen, statt Häuser abzureißen; der Ingenieur **Archibald Pantulf** baut dafür die Brücke über den Mühlkanal. Die Leute nennen die Straße nach ihm, noch bevor der Rat es beschließt: den **Aubry-Ring**.
 
 ### Die Bergrennen (ab 1905)
 

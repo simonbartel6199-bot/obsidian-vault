@@ -14,14 +14,14 @@
 |---|---|
 | **Einwohner** | rund **5.000**; Median 39 Jahre (Gesellschaftsstruktur Kap. 1) |
 | **Fläche** | ca. **2,33 km²**: Altwiek und Bunte Reihe 2,04 km², Häuser an der Sveinssonstraße 0,21 km², Schulzentrum 7,4 ha, Supermarkt 0,7 ha |
-| **Grenzen** | im Osten der Altstadtring vor dem Westtor; im Norden der Westarm des Mühlkanals; im Süden die Grenze zu Gartenfeld zwischen den Randstraßen beider Stadtteile; im Westen der Ulfsring, dahinter die Felder des Außengebiets West bis an die Firwater |
+| **Grenzen** | im Osten der Rhiannonring vor dem Westtor; im Norden der Westarm des Mühlkanals; im Süden die Grenze zu Gartenfeld zwischen den Randstraßen beider Stadtteile; im Westen der Ulfsring, dahinter die Felder des Außengebiets West bis an die Firwater |
 | **Angrenzende Viertel** | **Neustadt** im Osten, **Klosterbrunn** im Norden jenseits des Kanals, **Gartenfeld** im Süden, im Westen das Außengebiet West mit Firwater, Wertstoffhof, Tierheim und Luftrettung |
 | **Name** | amtlich **Fischerwiek**, gälisch *Bàgh nan Iasgairean*, „Bucht der Fischer“; im Alltag sagt man „die Wiek“, „West“ sagt nur die Verwaltung |
 | **Namensherkunft** | An der Firwater westlich der späteren Mauer lebten seit um 900 Fischer aus den Familien der Nordmänner; *wiek* ist ihr altes Wort für die Bucht am Fluss, an der sie ihre Boote liegen hatten. Um ihre Kirche von um 1170 ist der Stadtteil gewachsen |
 | **Bauzeit** | Kirche der Fischer um 1170; Fischerhäuser um die Kirche ab um 1600; Wohnviertel 1895–1960; Schulzentrum 1908–1912, Grundschule 1928, Dreifeldhalle 1974 |
 | **Gliederung** | an der **Sveinssonstraße**, der Hauptstraße vom Westtor bis zum Stadtrand, ein Streifen Zwei- und Dreifamilienhäuser mit Läden; gleich hinter dem Tor das **Schulzentrum**; um die alte Kirche die **Altwiek** mit den Fischerhäusern ab um 1600; ringsum die **Bunte Reihe**, das Wohnviertel von 1895–1960; am Stadtrand der Supermarkt |
 | **Anbindung** | Straßenbahn Linie 2 über die Sveinssonstraße in die Neustadt und weiter bis Glenhaven, Linie 3 auf dem Aubry-Ring; der Passbus Salzpass fährt über die Sveinssonstraße aus dem Tal |
-| **Zuständigkeiten** | **Verwaltung:** Rathaus und Bürgerbüro in der Neustadt · **Versorgung:** Stadtwerke · **Feuerwehr:** Die Wache Nordwest erreicht jeden Punkt der Fischerwiek auf höchstens rund 2,5 km Fahrweg in etwa 4 Minuten Fahrzeit; am weitesten liegt die Südostecke am Altstadtring zu Gartenfeld hin; dazu kommt die Zeit bis zum Ausrücken. Die Hauptwache in Kirchacker braucht bis zu rund 4,7 km und kommt mit, wenn mehr als ein bis zwei Fahrzeuge gebraucht werden · **Rettungsdienst:** Rettungswache in Klosterbrunn · **Polizei:** Polizeiinspektion in der Unterstadt |
+| **Zuständigkeiten** | **Verwaltung:** Rathaus und Bürgerbüro in der Neustadt · **Versorgung:** Stadtwerke · **Feuerwehr:** Die Wache Nordwest erreicht jeden Punkt der Fischerwiek auf höchstens rund 2,5 km Fahrweg in etwa 4 Minuten Fahrzeit; am weitesten liegt die Südostecke am Rhiannonring zu Gartenfeld hin; dazu kommt die Zeit bis zum Ausrücken. Die Hauptwache in Kirchacker braucht bis zu rund 4,7 km und kommt mit, wenn mehr als ein bis zwei Fahrzeuge gebraucht werden · **Rettungsdienst:** Rettungswache in Klosterbrunn · **Polizei:** Polizeiinspektion in der Unterstadt |
 
 **Wo die Stadt bunt wird: in den Häusern der Fischer und auf dem Schulweg.**
 
@@ -201,7 +201,7 @@ Vom **Uhrenturm des Gymnasiums**: Einmal im Jahr, am Tag der offenen Tür der Sc
 
 **Am Rand.** Hinter dem Ulfsring beginnen die Felder des Außengebiets West; der **Bootsweg** führt durch sie zum **Wiekenahorn** an der Firwater (Sammelliste Nr. 53).
 
-**Wohin man ins Freie geht.** Auf die Grünplätze und Wiesen, in die Kleingärten, sonntags den Bootsweg hinaus zum Wiekenahorn und an den Fluss, und im Osten über den Altstadtring in den Wallgarten.
+**Wohin man ins Freie geht.** Auf die Grünplätze und Wiesen, in die Kleingärten, sonntags den Bootsweg hinaus zum Wiekenahorn und an den Fluss, und im Osten über den Rhiannonring in den Wallgarten.
 
 **Im Sommer** feiert die Wiek Mittsommer auf den Grünplätzen um die geschmückten Maibäume; in den Gärten wird geerntet, die Kinder baden an der Firwater beim Wiekenahorn.
 

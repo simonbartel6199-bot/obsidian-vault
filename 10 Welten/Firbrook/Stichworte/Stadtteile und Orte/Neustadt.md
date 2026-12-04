@@ -19,7 +19,7 @@ Hier ist die Stadt am dichtesten, am ältesten und am vollsten.
 
 ## Stichworte
 - Einwohner: rund 7.000
-- Fläche: ca. 0,83 km² im Mauerring; mit dem Streifen vor der Mauer bis zum Altstadtring ca. 1,31 km²
+- Fläche: ca. 0,83 km² im Mauerring; mit dem Streifen vor der Mauer bis zum Rhiannonring ca. 1,31 km²
 - Angrenzende Viertel: Unterstadt vor dem Untertor, Klosterbrunn am Mühlkanal flussaufwärts, Fischerwiek vor dem Westtor, Gartenfeld vor dem Südtor, Kirchacker vor dem Osttor
 - Name: amtlich Neustadt, gälisch *Am Baile Ùr*; im Alltag sagt jeder „die Altstadt“
 - Namensherkunft: Um 1180 entstand am Markt eine neue Händlerstadt neben der alten keltischen Unterstadt am Burghügel, *Am Baile Ìochdrach*

@@ -16,7 +16,7 @@ Am Ostrand Stadion und Festwiese mit dem Monument der Totenmatten.
 
 ## Stichworte
 - ca. 3,2 km², davon Wohngebiet ca. 3,1 km²: innen das Fachwerk, außen die Holzhäuser; dazu Stadion und Festwiese am Ostrand mit rund 11 ha
-- im Westen der Altstadtring vor dem Osttor; im Nordwesten die Senovirastraße zur Unterstadt; im Süden die Isabeaustraße zu Gartenfeld; im Osten der Stadtrand mit Stadion und Festwiese, dahinter das Außengebiet mit Betriebshöfen, Umspannwerk und der Landstraße nach Glenhaven
+- im Westen der Rhiannonring vor dem Osttor; im Nordwesten die Senovirastraße zur Unterstadt; im Süden die Isabeaustraße zu Gartenfeld; im Osten der Stadtrand mit Stadion und Festwiese, dahinter das Außengebiet mit Betriebshöfen, Umspannwerk und der Landstraße nach Glenhaven
 - Feldkirche um 1160; Monument auf der Festwiese 1353; zweite Feuerwache um 1885, Hauptwache 1904; Fachwerkhäuser innerhalb des Aubry-Rings um 1885–1910; Holzhäuser außerhalb 1920er–1970er; Stadion in den 1920er-Jahren, ausgebaut in den 2000ern
 - Linie 2 auf der Senovirastraße an der Grenze zur Unterstadt, hinaus zu Stadion und Festwiese und weiter nach Glenhaven; Linie 3 auf dem Aubry-Ring, rund 1,4 km durch das Viertel; Linie E auf der Isabeaustraße, rund 1,1 km am Viertel, zu Veranstaltungen an die Rennstrecke; an Spieltagen der Shuttle Stadion
 - Was das bedeutet: Die Festwiese mit dem Monument (ST-56) ist seit 1353 der Festplatz des Tals; Volksfeste, Märkte und Zirkus finden bis heute hier statt.

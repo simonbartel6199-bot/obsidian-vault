@@ -13,8 +13,8 @@
 | Feld | Angabe |
 |---|---|
 | **Einwohner** | rund **7.000** |
-| **Fläche** | ca. **0,83 km²** im Mauerring; mit dem Streifen vor der Mauer bis zum Altstadtring ca. **1,31 km²** |
-| **Grenzen** | die Stadtmauer mit ihren vier Toren, rund 3,29 km; davor der Streifen bis zum **Altstadtring**, der die Altstadt von den Stadtteilen trennt |
+| **Fläche** | ca. **0,83 km²** im Mauerring; mit dem Streifen vor der Mauer bis zum Rhiannonring ca. **1,31 km²** |
+| **Grenzen** | die Stadtmauer mit ihren vier Toren, rund 3,29 km; davor der Streifen bis zum **Rhiannonring**, der die Altstadt von den Stadtteilen trennt |
 | **Angrenzende Viertel** | **Unterstadt** vor dem Untertor, **Klosterbrunn** am Mühlkanal flussaufwärts, **Fischerwiek** vor dem Westtor, **Gartenfeld** vor dem Südtor, **Kirchacker** vor dem Osttor |
 | **Name** | amtlich **Neustadt**, gälisch *Am Baile Ùr*; im Alltag sagt jeder „die Altstadt“ |
 | **Namensherkunft** | Um 1180 entstand am Markt eine neue Händlerstadt neben der alten keltischen Unterstadt am Burghügel, *Am Baile Ìochdrach*; Rat und Kelten nannten sie „die neue Stadt“. Der Name blieb amtlich, auch als sie längst der älteste bewohnte Teil der Stadt war, und jeder im Tal kennt den Widerspruch |
@@ -65,7 +65,7 @@ Bürgermeister Hector lässt das Rathaus bauen, daneben die Ratswaage; die reich
 
 ### 1862–1868 · Speicherbrand und Wasserturm
 
-Beim Speicherbrand am Mühlkanal fehlt den Spritzen der Druck. Mitten in einem Block der Gassen baut die Ingenieurin Glenys Paynel den Wasserturm. 1866 legt der Rat außen den Altstadtring an und davor den Wallgarten; die Kaufmannswitwe Rhoslyn MacIain rettet die Mauer vor dem Abriss, stattdessen werden zwei Durchbrüche geschlagen.
+Beim Speicherbrand am Mühlkanal fehlt den Spritzen der Druck. Mitten in einem Block der Gassen baut die Ingenieurin Glenys Paynel den Wasserturm. 1866 legt der Rat außen den Ring an, den heutigen Rhiannonring, und davor den Wallgarten; die Kaufmannswitwe Rhoslyn MacIain rettet die Mauer vor dem Abriss, stattdessen werden zwei Durchbrüche geschlagen.
 > **Was das bedeutet:** Der Wasserturm (ST-11) überragt die Gassen; um die Mauer, die noch ganz steht, liegen der Wallgarten und der Ring.
 
 ### 1880er–1902 · Läden und Diviciacosstraße
@@ -118,6 +118,8 @@ Die Häuser im Einzelnen im Gebäudeführer (ST-01 bis ST-06), Lage und Verlauf 
 | **Salzstraße** | vom Westtor an den Scheitel des Platzbogens, über die Salzbrücke | dem Salzpass und dem alten Säumerweg |
 | **Pilgerstraße** | vom Osttor südlich an der Kathedrale vorbei an die Südostecke | dem Pilgrims Pass |
 | **Diviciacosstraße** | vom Südtor über die Diviciacosbrücke an die Südostecke | Diviciacos, dem ersten Schultheißen von 1203 |
+
+**Der Rhiannonring**, **12 m**, läuft außen vor dem Wallgarten rund um die ganze Neustadt; an ihm enden alle Achsen der Stadt, und wer von einer Seite auf die andere will, fährt über ihn. Er ist benannt nach **Fürstin Rhiannon**, die von 1420 bis 1470 aus eigenem Recht über das Tal herrschte.
 
 **Das Speicherufer**, **6 m**, rund **1,1 km** am Mühlkanal innerhalb der Mauer, nach dem Speicher am Kanal, den die Bürger im Brotaufstand von 1817 stürmten, und dem Speicherbrand von 1862.
 
@@ -216,7 +218,7 @@ Vom **Wehrgang der Stadtmauer** zwischen Untertor und Westturm, unter seinem Zie
 
 **Am Wasser.** Das Speicherufer hat keine Bäume, aber Blumenkästen auf jedem Fensterbrett; im Sommer stehen Tische der Cafés auf dem Streifen aus Kalksteinplatten am Wasser.
 
-**Der Wallgarten.** Vor der Mauer, zwischen Mauer und Altstadtring, liegt rund um die ganze Neustadt ein grüner Gürtel von rund **48 ha**: Rasen und alte Bäume, Linden, Kastanien und Ahorn, und auf halbem Weg zwischen Mauer und Ring die **Wallpromenade**, ein Weg von rund **3,7 km** einmal um die Stadt. Angelegt wurde er 1866 mit dem Altstadtring, als die Mauer stehen blieb und das Land davor frei wurde. Die vier Hauptstraßen, die beiden Durchbrüche und der Mühlkanal queren ihn.
+**Der Wallgarten.** Vor der Mauer, zwischen Mauer und Rhiannonring, liegt rund um die ganze Neustadt ein grüner Gürtel von rund **48 ha**: Rasen und alte Bäume, Linden, Kastanien und Ahorn, und auf halbem Weg zwischen Mauer und Ring die **Wallpromenade**, ein Weg von rund **3,7 km** einmal um die Stadt. Angelegt wurde er 1866 mit dem Rhiannonring, als die Mauer stehen blieb und das Land davor frei wurde. Die vier Hauptstraßen, die beiden Durchbrüche und der Mühlkanal queren ihn.
 
 **Wohin man ins Freie geht.** In den Wallgarten, in den Garten an der Kathedrale und auf den Wehrgang der Mauer.
 
@@ -230,7 +232,7 @@ Vom **Wehrgang der Stadtmauer** zwischen Untertor und Westturm, unter seinem Zie
 
 **Innerhalb der Mauer fährt die Straßenbahn, nicht das Auto.**
 
-**Durchgangsverkehr** gibt es nicht. Wer von einer Seite der Stadt auf die andere will, fährt außen über den Altstadtring; durch die Tore kommen nur Straßenbahn, Taxis, Fahrräder, Lieferverkehr und Anlieger.
+**Durchgangsverkehr** gibt es nicht. Wer von einer Seite der Stadt auf die andere will, fährt außen über den Rhiannonring; durch die Tore kommen nur Straßenbahn, Taxis, Fahrräder, Lieferverkehr und Anlieger.
 
 | Wo | Wer fahren darf |
 |---|---|
@@ -544,7 +546,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 
 ## 14 · Verhältnis zu den Nachbarvierteln
 
-**Die Grenze im Kopf ist die Mauer, nicht der Ring.** Amtlich gehört der Streifen bis zum Altstadtring mit dem Wallgarten zur Neustadt; wer in den Gassen wohnt, sagt aber schon am Tor „ich geh raus“. Durch jedes Tor geht es in einen anderen Stadtteil, und jeder holt sich etwas anderes aus der Mauer.
+**Die Grenze im Kopf ist die Mauer, nicht der Ring.** Amtlich gehört der Streifen bis zum Rhiannonring mit dem Wallgarten zur Neustadt; wer in den Gassen wohnt, sagt aber schon am Tor „ich geh raus“. Durch jedes Tor geht es in einen anderen Stadtteil, und jeder holt sich etwas anderes aus der Mauer.
 
 ### Zur Unterstadt: am ältesten verbunden
 

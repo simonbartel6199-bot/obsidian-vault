@@ -40,7 +40,7 @@
 
 ## Gesamteindruck
 
-Aus der Ferne zeigt sich das Kloster zuerst an seinen Türmen. Über den niedrigen Steincottages von Klosterbrunn steht der breite Vierungsturm mit seiner Krone aus Fialen, davor die beiden schlankeren Westtürme. Bei klarem Wetter sieht man sie schon vom Altstadtring; im Winter leuchten die goldenen Zifferblätter über dem Schnee.
+Aus der Ferne zeigt sich das Kloster zuerst an seinen Türmen. Über den niedrigen Steincottages von Klosterbrunn steht der breite Vierungsturm mit seiner Krone aus Fialen, davor die beiden schlankeren Westtürme. Bei klarem Wetter sieht man sie schon vom Rhiannonring; im Winter leuchten die goldenen Zifferblätter über dem Schnee.
 
 Beim Näherkommen wird es breit und warm. Alles ist aus demselben honigfarbenen Kalkstein wie die Häuser ringsum, nur heller in den Verzierungen und an manchen Stellen dunkler, wo die alten Bauteile stehen. Eine Mauer umschließt den ganzen Block. An der Straße wartet der kleine, dicke Torbau mit seinem Glockengiebel zwischen den Flügeln des Besucherzentrums; davor steht auf dem Vorplatz im Advent der große Weihnachtsbaum.
 

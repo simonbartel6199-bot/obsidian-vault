@@ -362,7 +362,7 @@ SEILBAHN = np.array([TAL, MITTE, BERG])
 # Hauptstraßen (vorläufig, verschieben sich mit den Stadtteilen)
 ring_pts = blob(12000, 10900, 720, 580, rot=-0.35, rough=0.06, n=48, seed=42)
 HAUPT = {
-    "Altstadtring": np.r_[ring_pts, ring_pts[:1]],
+    "Rhiannonring": np.r_[ring_pts, ring_pts[:1]],
     "Südachse (Bundesstraße – Bahnhof – Altstadt)": np.array([B_END, (12500, 16000), (12450, 14800), (12250, 13600), (12050, 12950), (12000, 11480)]),
     "Ostachse (Altstadt – Stadion – Dorf Ost)": np.array([(12700, 10950), (13600, 11050), (14300, 11150), (14850, 10500)]),
     "Nordachse (Altstadt – Arena – Seilbahn)": np.array([(12050, 10320), (12250, 9750), (12300, 9320)]),
@@ -602,7 +602,7 @@ for x_, y_, dz in WASSERFAELLE:
 w('<!-- Bebaute Flächen (Umriss) -->')
 w(f'<path d="{poly_d(CITY)}" fill="{P["ziegel_h"]}" fill-opacity="0.35" stroke="{P["ziegel_h"]}" stroke-width="12"/><!-- bebaute Stadt -->')
 w(f'<path d="{poly_d(ALTSTADT)}" fill="{P["ziegel_h"]}" fill-opacity="0.45" stroke="none"/><!-- Altstadt; die Stadtmauer steht als Grundriss bei ST-10 (Entwurf) -->')
-# Wallgarten (Entwurf): grüner Gürtel zwischen Stadtmauer und Altstadtring, angelegt mit dem Ring 1866; Bäume und die Wallpromenade rund um die Mauer
+# Wallgarten (Entwurf): grüner Gürtel zwischen Stadtmauer und Rhiannonring, angelegt mit dem Ring 1866; Bäume und die Wallpromenade rund um die Mauer
 w(f'<path d="{poly_d(ring_pts)} {poly_d(ALTSTADT)}" fill="{P["hgruen"]}" fill-opacity="0.55" fill-rule="evenodd" stroke="none"/><!-- Wallgarten, ca. {(area(ring_pts) - area(ALTSTADT)) / 1e4:.0f} ha -->')
 WALLPROMENADE = blob(12000, 10900, 655, 515, rot=-0.35, rough=0.06, n=48, seed=42)
 w(f'<path d="{poly_d(WALLPROMENADE)}" fill="none" stroke="{P["papier"]}" stroke-width="4" stroke-dasharray="14 8"/><!-- Wallpromenade, ca. {length(np.r_[WALLPROMENADE, WALLPROMENADE[:1]]) / 1000:.1f} km -->')
@@ -1016,7 +1016,7 @@ def _konturen(m):
     return [_glatt(sg) for sg in cs_.allsegs[0] if len(sg) > 6]
 _PLATZ_M = _platz_m & SUED_M
 # ---- Stufe d (Entwurf): Aubry-Ring ----
-# glatter Verlauf auf 45 % zwischen Altstadtring und Stadtrand, an die Feuerwache in Ost herangeführt;
+# glatter Verlauf auf 45 % zwischen Rhiannonring und Stadtrand, an die Feuerwache in Ost herangeführt;
 # um die Grünplätze von Süd herum; im Kanal- und Bahnhofsviertel über deren vorhandene Straßen (Raster und Grachten bleiben)
 from matplotlib.path import Path as _MP
 from scipy.sparse import coo_matrix as _coo
@@ -1612,7 +1612,7 @@ _kn3 = np.where((_kn3[:, 1] < 0)[:, None], _kn3, -_kn3)        # Normale nach No
 _UFER_NW = _knw + _kn3 * 14
 _un_in = np.array([_inm(NW_M, p) for p in _UFER_NW])
 _ui = np.where(_un_in)[0]
-# Krankenhaus: Grundstück ca. 250 x 200 m (5 ha) am Kanal, 250 m westlich des Altstadtrings
+# Krankenhaus: Grundstück ca. 250 x 200 m (5 ha) am Kanal, 250 m westlich des Rhiannonrings
 _kd_nw = np.r_[0, np.cumsum(np.hypot(*np.diff(_knw, axis=0).T))]
 _k0 = _kd_nw[_ui[0]] + 250.0
 _kp = np.array([np.interp(_k0, _kd_nw, _knw[:, 0]), np.interp(_k0, _kd_nw, _knw[:, 1])])
@@ -1848,10 +1848,10 @@ def _frame(pts, s_, ost=True):
     return p_, u_, v_
 _NA = _dicht(np.asarray(HAUPT["Nordachse (Altstadt – Arena – Seilbahn)"], float), 5.0)
 _na_in = np.where([_inm(N_M, p) or _inm(ndimage.binary_dilation(N_M, iterations=3), p) for p in _NA])[0]
-_NA_N = _NA[_na_in[0]:]                                         # Nordachse ab dem Altstadtring
+_NA_N = _NA[_na_in[0]:]                                         # Nordachse ab dem Rhiannonring
 _na_arena = np.argmin(np.hypot(*(_NA_N - ARENA.mean(0)).T))
 _na_len_arena = length(_NA_N[:_na_arena + 1])
-# Polizeiinspektion: 80 x 60 m an der Ostseite der Nordachse, 40 m hinter dem Altstadtring
+# Polizeiinspektion: 80 x 60 m an der Ostseite der Nordachse, 40 m hinter dem Rhiannonring
 _pp, _pu, _pv = _frame(_NA_N, 40.0)
 POLIZEI = _rechteck(_pp, _pu, _pv, 0, 80, 14, 74)
 # Stadtverwaltung (ST-62): 80 x 60 m an der Westseite der Nordachse, gegenüber der Polizeiinspektion (Entwurf)
@@ -4185,7 +4185,7 @@ w('<!-- Stufe d: Grenzen der sechs Stadtteile (bebaute Stadt) und der vier Auße
 for nm, l in GRENZEN_ST.items():
     for seg in _abschnitte(l, _in_bebaut):
         w(f'<path d="{poly_d(seg[::3], False)}" fill="none" stroke="#6b3fa0" stroke-width="{10 * LS:.0f}" stroke-dasharray="{70 * LS:.0f} {30 * LS:.0f} {15 * LS:.0f} {30 * LS:.0f}" stroke-opacity="0.85"/><!-- Stadtteilgrenze {nm} -->')
-w(f'<path d="{poly_d(ring_pts)}" fill="none" stroke="#6b3fa0" stroke-width="{10 * LS:.0f}" stroke-dasharray="{70 * LS:.0f} {30 * LS:.0f} {15 * LS:.0f} {30 * LS:.0f}" stroke-opacity="0.85"/><!-- Stadtteilgrenze Altstadt (Altstadtring) -->')
+w(f'<path d="{poly_d(ring_pts)}" fill="none" stroke="#6b3fa0" stroke-width="{10 * LS:.0f}" stroke-dasharray="{70 * LS:.0f} {30 * LS:.0f} {15 * LS:.0f} {30 * LS:.0f}" stroke-opacity="0.85"/><!-- Stadtteilgrenze Altstadt (Rhiannonring) -->')
 for nm, l in GRENZEN_AUSSEN.items():
     for seg in _abschnitte(l, lambda p: _stadtP.contains_point(p) and not _cityP.contains_point(p)):
         w(f'<path d="{poly_d(seg[::5], False)}" fill="none" stroke="#6b3fa0" stroke-width="{14 * LS:.0f}" stroke-dasharray="{120 * LS:.0f} {60 * LS:.0f}" stroke-opacity="0.6"/><!-- Grenze der Außengebiete {nm} -->')
@@ -4873,6 +4873,11 @@ for _hk, _neu, _frs in (("Ostachse (Altstadt – Stadion – Dorf Ost)", "Senovi
         _p = _ha[int(len(_ha) * _fr)]
         txt(float(_p[0]), float(_p[1]) - 16, _neu, 20, P["schrift"], italic=True)
         _kapos.setdefault(_neu, []).append([round(float(_p[0])), round(float(_p[1]))])
+_rr = _dicht(np.asarray(HAUPT["Rhiannonring"], float), 5.0)   # Beschriftung Rhiannonring (Entwurf)
+for _fr in (0.125, 0.375, 0.625, 0.875):
+    _p = _rr[int(len(_rr) * _fr)]
+    txt(float(_p[0]), float(_p[1]) - 16, "Rhiannonring", 20, P["schrift"], italic=True)
+    _kapos.setdefault("Rhiannonring", []).append([round(float(_p[0])), round(float(_p[1]))])
 _bjw = [np.asarray(_e[0], float) for _e in NET_O if _e[2] == "Wohnstraße" and not _MRP.contains_point(np.asarray(_e[0], float).mean(0))]
 _bjl = max(_bjw, key=lambda l_: float(np.sum(np.hypot(*np.diff(l_, axis=0).T))))
 _p = _bjl[len(_bjl) // 2]; txt(float(_p[0]), float(_p[1]) - 10, "Bjarnasonweg", 15, P["schrift"], italic=True); _kapos["Bjarnasonweg"] = [[round(float(_p[0])), round(float(_p[1]))]]
@@ -5156,7 +5161,7 @@ pr = dict(platz_m2=area(PLATZ), kath_m2=area(KATH), rath_m2=area(RATH),
           kanal_min_platz=min(_dseg(p, KANAL) for p in PLATZ), kanal_min_kath=min(_dseg(p, KANAL) for p in KATH),
           kanal_min_rath=min(_dseg(p, KANAL) for p in RATH), kanal_ecke_so=_dseg(np.array([X0, YC + PL_B]), KANAL), kanal_min_tram=min(_dseg(p, KANAL) for p in TRAM),
           in_altstadt=bool(all(_alt.contains_point(p) for p in np.r_[PLATZ, KATH, RATH])),
-          ring_min=min(_dseg(p, HAUPT["Altstadtring"]) for p in np.r_[PLATZ, KATH, RATH]),
+          ring_min=min(_dseg(p, HAUPT["Rhiannonring"]) for p in np.r_[PLATZ, KATH, RATH]),
           hoehe=[float(hs[int(p[1]/G), int(p[0]/G)]) for p in np.r_[PLATZ[::10], KATH]])
 pr.update(gassen=len(GASSEN), gassen_km=sum(length(g) for g, _ in GASSEN)/1000, haupt_km=sum(length(h_) for h_ in ALT_HAUPT.values())/1000,
           ufer_km=length(UFER)/1000 if len(UFER) > 2 else 0, kleinplaetze=[round(area(k)) for k in KLEINPLAETZE], platz_abstaende=PLATZ_ABST, bruecken=len(BRUECKEN), stege=len(STEGE), tore=len(TORE),

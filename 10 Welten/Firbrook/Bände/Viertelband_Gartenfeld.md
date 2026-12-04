@@ -14,7 +14,7 @@
 |---|---|
 | **Einwohner** | rund **15.500**, der größte Stadtteil; Median 38 Jahre (Gesellschaftsstruktur Kap. 1) |
 | **Fläche** | ca. **2,72 km²**: Wohngebiet am Rand 1,61 km², Bahnhofsviertel 0,51 km², Kanalviertel 0,42 km², Bahngelände 0,13 km², Gewerbe an der Bahn 0,08 km² |
-| **Grenzen** | im Norden der Altstadtring vor dem Südtor; nach Westen und Osten die Grenzen der Nachbarstadtteile von der Altstadt nach außen; im Süden der Gärtnerring, dahinter die Felder des Außengebiets Süd |
+| **Grenzen** | im Norden der Rhiannonring vor dem Südtor; nach Westen und Osten die Grenzen der Nachbarstadtteile von der Altstadt nach außen; im Süden der Gärtnerring, dahinter die Felder des Außengebiets Süd |
 | **Angrenzende Viertel** | **Neustadt** im Norden, **Fischerwiek** im Westen, **Kirchacker** im Osten, im Süden das Außengebiet Süd mit Kläranlage und dem Weg zur Engstelle |
 | **Name** | amtlich **Gartenfeld**, gälisch *Achadh nan Gàrradh*, „Feld der Gärten“; so sagt man auch im Alltag, „Süd“ sagt nur die Verwaltung |
 | **Namensherkunft** | Um 1450 lag vor der Stadt ein Weiler von Gärtnern, die den Markt mit Gemüse versorgten; um ihre Kirche ist der Stadtteil gewachsen, und nach ihren Höfen ist sein größter Teil gebaut |
@@ -223,7 +223,7 @@ Von der **Ringbrücke**: nach Norden den Kanal entlang mit den Giebeln und Stege
 
 **Am Wasser.** Die Kais mit Bäumen, Pollern, Ringen und Treppen zum Wasser, die acht Stege mit Blumenkästen.
 
-**Wohin man ins Freie geht.** Auf die Grünplätze am Ring, in die Wiesen und Parks, an den Kanal, und im Norden über den Altstadtring in den Wallgarten.
+**Wohin man ins Freie geht.** Auf die Grünplätze am Ring, in die Wiesen und Parks, an den Kanal, und im Norden über den Rhiannonring in den Wallgarten.
 
 **Im Sommer** sitzen die Leute an den Kais und auf den Stegen, in den Kleingärten wird geerntet, und in der Gärtnerei kauft man das Gemüse direkt vom Beet.
 
@@ -235,7 +235,7 @@ Von der **Ringbrücke**: nach Norden den Kanal entlang mit den Giebeln und Stege
 
 **Hier kommt die Stadt an, mit Bahn, Bus, Straßenbahn und Auto.**
 
-**Durchgangsverkehr.** Die **Herluinstraße** ist die Südachse: Wer über die Bundesstraße durch die Engstelle ins Tal kommt, fährt auf ihr am Bahnhof vorbei bis an den Altstadtring. Quer durch Gartenfeld läuft der **Aubry-Ring**, rund 2,1 km im Viertel; im Kanal- und Bahnhofsviertel folgt er den vorhandenen Straßen und quert den Kanal auf der Ringbrücke. Alle übrigen Straßen sind Wohnstraßen ohne Durchgangsverkehr.
+**Durchgangsverkehr.** Die **Herluinstraße** ist die Südachse: Wer über die Bundesstraße durch die Engstelle ins Tal kommt, fährt auf ihr am Bahnhof vorbei bis an den Rhiannonring. Quer durch Gartenfeld läuft der **Aubry-Ring**, rund 2,1 km im Viertel; im Kanal- und Bahnhofsviertel folgt er den vorhandenen Straßen und quert den Kanal auf der Ringbrücke. Alle übrigen Straßen sind Wohnstraßen ohne Durchgangsverkehr.
 
 | Wo | Was dort fährt |
 |---|---|

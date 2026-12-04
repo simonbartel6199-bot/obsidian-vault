@@ -14,7 +14,7 @@
 |---|---|
 | **Einwohner** | rund **4.300**; Median 42 Jahre: aus dem alten Ort gewachsen, alteingesessene Familien, die ihre Kinder im Stadtteil halten (Gesellschaftsstruktur Kap. 1) |
 | **Fläche** | ca. **4,0 km²**, der größte Stadtteil nach Fläche: Steinhäuser rund 3,6 km², Häuser an der Ategnatastraße rund 0,07 km², Arenapark rund 22 ha, Parkplatz 2 ha, Polizeiinspektion, Grundschule; dazu die Stadtseite des Burghügels |
-| **Grenzen** | im Süden der Altstadtring vor dem Nordtor; im Westen die Ategnatastraße zu Klosterbrunn; im Norden und Osten der Stadtrand mit dem Burghügel, dahinter das Außengebiet Nord; im Südosten die Senovirastraße zu Kirchacker, rund 2,5 km lang |
+| **Grenzen** | im Süden der Rhiannonring vor dem Nordtor; im Westen die Ategnatastraße zu Klosterbrunn; im Norden und Osten der Stadtrand mit dem Burghügel, dahinter das Außengebiet Nord; im Südosten die Senovirastraße zu Kirchacker, rund 2,5 km lang |
 | **Angrenzende Viertel** | **Neustadt** im Süden, **Klosterbrunn** im Westen jenseits der Ategnatastraße, **Kirchacker** im Südosten, im Norden das Außengebiet mit Seilbahn, Weihern und den Höfen |
 | **Name** | amtlich **Unterstadt**, gälisch *Am Baile Ìochdrach*, „die untere Stadt“; bei den Kelten selbst einst nur *Am Baile*, „die Stadt“; „Nord“ sagt nur die Verwaltung |
 | **Namensherkunft** | Die Normannen nannten den alten keltischen Ort unter ihrer Burg verächtlich die Unterstadt; die Leute dort tragen den Namen seit dem 12. Jahrhundert mit Stolz. 1210 blieb sie vor der Mauer, nur das Untertor führt zu ihr |
@@ -217,7 +217,7 @@ Am Arenapark die achteckige Kuppel aus grün patiniertem Kupfer auf ihrem Tambou
 
 ### Die Polizeiinspektion am Untertor
 
-Gleich hinter dem Altstadtring an der Ategnatastraße das Amtshaus von 1891 aus grauem Kalkstein, mit Uhr und Wappen im Giebel und der **blauen Laterne** über der Tür, die die ganze Nacht brennt. Mit der Kuppel der Stadtverwaltung gegenüber bildet es das Tor vor dem Untertor.
+Gleich hinter dem Rhiannonring an der Ategnatastraße das Amtshaus von 1891 aus grauem Kalkstein, mit Uhr und Wappen im Giebel und der **blauen Laterne** über der Tür, die die ganze Nacht brennt. Mit der Kuppel der Stadtverwaltung gegenüber bildet es das Tor vor dem Untertor.
 → Gebäudeführer ST-37 (Stufe C)
 
 ### Die Zeichen der Geschichte
@@ -322,7 +322,7 @@ Wartehäuschen aus grauem Bruchstein mit Steinplattendach, wie die Häuser der U
 | **Burg** | Museum mit **14** Stationen und Führungen, Trauzimmer im Bergfried, Kapelle, Festsaal, Burgschenke mit rund **120** Plätzen, Turmcafé, Kochschule und Gästezimmer; daneben die Wohnung der Familie der Burgherren | auf dem Burghügel (ST-34) |
 | **Glaube** | die **Kirche der Unterstadt** mit Kirchhof, die Pfarrkirche der alten Familien | am Dónalsplatz (ST-38) |
 | **Sport und Baden** | die **Arena** für Eishockey, Handball, Konzerte und Messen; das **Hallenbad** von 1911 und das **Freibad** | im Arenapark (ST-35, ST-36) |
-| **Sicherheit** | die **Polizeiinspektion** der Stadt | an der Ategnatastraße hinter dem Altstadtring (ST-37) |
+| **Sicherheit** | die **Polizeiinspektion** der Stadt | an der Ategnatastraße hinter dem Rhiannonring (ST-37) |
 | **Bildung** | die **Grundschule Unterstadt** an der Nualastraße; zwei **Kitas** im Süden und Osten des Viertels | Wohngebiet |
 | **Einkaufen** | kein Supermarkt; der **Bäcker im Speicher** am Speicherplatz; ein **Dorfladen** am Dónalsplatz mit dem Nötigsten, Post und Zeitung; **Hofläden** an den Gehöften mit Eiern, Milch, Käse, Lammfleisch und Wolle; an der Arena die Läden der Vereine | Speicherplatz, Dónalsplatz, Ambigatosring |
 | **Gasthaus** | die **Burgschenke** oben; unten ein Wirtshaus am Dónalsplatz | Burg, Dónalsplatz |

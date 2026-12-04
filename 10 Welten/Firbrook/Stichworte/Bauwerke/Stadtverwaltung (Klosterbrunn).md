@@ -16,13 +16,13 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1903–1906 · Belle Époque in ihrer prunkvollsten Form, an allen Seiten gleich reich, heller Kalkstein mit Zier aus warmgelbem Sandstein, Mansarddach aus Schiefer, Kuppel aus Kupfer · Klosterbrunn, an der Westseite der Ategnatastraße gleich hinter dem Altstadtring, gegenüber der Polizeiinspektion (ST-37) · Ategnatastraße 5
+Baujahre 1903–1906 · Belle Époque in ihrer prunkvollsten Form, an allen Seiten gleich reich, heller Kalkstein mit Zier aus warmgelbem Sandstein, Mansarddach aus Schiefer, Kuppel aus Kupfer · Klosterbrunn, an der Westseite der Ategnatastraße gleich hinter dem Rhiannonring, gegenüber der Polizeiinspektion (ST-37) · Ategnatastraße 5
 
 ## Stichworte
 - 1874–1900 · Zu eng: Mit der Eisenbahn wächst die Stadt über ihre Mauer hinaus.
 - 1903–1906 · Das erste Prachthaus vor der Mauer: Gegenüber dem Amtshaus der Stadtwache von 1891 baut die Stadt ihr Verwaltungsgebäude, diesmal nicht schlicht, sondern so festlich, wie es die neue Zeit erlaubt.
 - Heute: Sitz der Ämter, die nicht im Rathaus oder im Bürgerbüro arbeiten.
-- Lage und Grundriss: Grundstück 80 × 60 m an der Westseite der Ategnatastraße, 40 m hinter dem Altstadtring, spiegelgleich zur Polizeiinspektion; beide Häuser stehen links und rechts der Straße wie ein Tor vor dem Nordtor.
+- Lage und Grundriss: Grundstück 80 × 60 m an der Westseite der Ategnatastraße, 40 m hinter dem Rhiannonring, spiegelgleich zur Polizeiinspektion; beide Häuser stehen links und rechts der Straße wie ein Tor vor dem Nordtor.
 - Die Schauseite zur Ategnatastraße: Fünfzehn Achsen, symmetrisch um die Mitte:
 - Portal: drei Rundbögen von 3,2 m Weite über einer Freitreppe aus vier Stufen zu 15 cm über die ganze Breite des Risalits, seitlich zwei Kandelaber auf Wangen aus Sandstein; dahinter ein Windfang.
 - Marquise: über dem Portal ein Vordach aus Schmiedeeisen und Glas, 12 × 3 m, in Fächerform, auf geschwungenen Konsolen mit vergoldeten Blüten; am Rand hängen Glaskugeln als Lampen.

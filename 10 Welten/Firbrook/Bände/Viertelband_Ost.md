@@ -14,7 +14,7 @@
 |---|---|
 | **Einwohner** | rund **2.800**; Median 42 Jahre: alteingesessene Familien, die ihre Kinder im Stadtteil halten, dazu ein Pflegeheim (Gesellschaftsstruktur Kap. 1) |
 | **Fläche** | ca. **3,2 km²**, davon Wohngebiet ca. 3,1 km²: innen das Fachwerk, außen die Holzhäuser; dazu Stadion und Festwiese am Ostrand mit rund 11 ha |
-| **Grenzen** | im Westen der Altstadtring vor dem Osttor; im Nordwesten die Senovirastraße zur Unterstadt; im Süden die Isabeaustraße zu Gartenfeld; im Osten der Stadtrand mit Stadion und Festwiese, dahinter das Außengebiet mit Betriebshöfen, Umspannwerk und der Landstraße nach Glenhaven |
+| **Grenzen** | im Westen der Rhiannonring vor dem Osttor; im Nordwesten die Senovirastraße zur Unterstadt; im Süden die Isabeaustraße zu Gartenfeld; im Osten der Stadtrand mit Stadion und Festwiese, dahinter das Außengebiet mit Betriebshöfen, Umspannwerk und der Landstraße nach Glenhaven |
 | **Angrenzende Viertel** | **Neustadt** im Westen, **Unterstadt** im Nordwesten jenseits der Senovirastraße, **Gartenfeld** im Süden jenseits der Isabeaustraße, im Osten das Außengebiet |
 | **Name** | amtlich **Kirchacker**, gälisch *Achadh na Cille*, „Acker der Kirche“; „Ost“ sagt nur die Verwaltung |
 | **Namensherkunft** | Um 1160 bauten die Bauern der Unterstadt draußen bei ihren Äckern eine kleine Feldkirche; über 700 Jahre stand sie allein zwischen den Feldern, bis Konrad Gebhardt um 1885 die Straßen um sie legte und der Stadtteil um sie wuchs |

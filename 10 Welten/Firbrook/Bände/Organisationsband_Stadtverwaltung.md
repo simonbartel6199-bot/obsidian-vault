@@ -140,7 +140,7 @@ Eckhaus zwischen Rathaus und Untertorstraße, erbaut **1596–1601** als Ratswaa
 
 ### Stadtverwaltung (ST-62)
 
-An der Westseite der Ategnatastraße gleich hinter dem Altstadtring, gegenüber der Polizeiinspektion, erbaut **1903–1906** in der Belle Époque. Hier sitzen alle übrigen Ämter der vier Dezernate und die Büros der drei Beigeordneten; der Sitzungssaal in der Beletage dient den Ausschüssen des Stadtrats. Das Haus ist dicht belegt, auch Mansardgeschoss und Seitenflügel sind voll genutzt.
+An der Westseite der Ategnatastraße gleich hinter dem Rhiannonring, gegenüber der Polizeiinspektion, erbaut **1903–1906** in der Belle Époque. Hier sitzen alle übrigen Ämter der vier Dezernate und die Büros der drei Beigeordneten; der Sitzungssaal in der Beletage dient den Ausschüssen des Stadtrats. Das Haus ist dicht belegt, auch Mansardgeschoss und Seitenflügel sind voll genutzt.
 
 | Teil | Ämter |
 |---|---|

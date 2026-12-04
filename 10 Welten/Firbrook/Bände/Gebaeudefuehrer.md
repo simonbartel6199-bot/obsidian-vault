@@ -659,13 +659,13 @@ Jeder Giebel hat ein Ochsenauge oder eine kleine Figurennische, auf der Spitze e
 
 ### ST-10 · Stadtmauer mit vier Stadttoren · **B**
 
-*Baujahre 1210–1260 · mittelalterliche Ringmauer mit überdachtem Wehrgang, Kalkbruchstein · Neustadt, rings um die Altstadt am Altstadtring · am Altstadtring, ohne Hausnummer*
+*Baujahre 1210–1260 · mittelalterliche Ringmauer mit überdachtem Wehrgang, Kalkbruchstein · Neustadt, rings um die Altstadt am Rhiannonring · am Rhiannonring, ohne Hausnummer*
 
 **Geschichte**
 - **1210–1260 · Der Bau:** Die Bürger bauen die Mauer mit vier Toren und bezahlen sie selbst, mit einem Pfennig auf jede Ware, die über den Markt geht. Baumeister ist Gobannitios aus einer Schmiedefamilie der Unterstadt; er baut fünfzig Jahre lang an ihr. Die Unterstadt bleibt draußen, doch Gobannitios setzt das Untertor zu ihr durch.
 - **1274 · Die Brandnacht:** Als die Stadt brennt, hält die Torwächterin Cammia das Untertor die ganze Nacht offen, gegen den Befehl des Rats, damit die Leute aus der Stadt zu ihren Verwandten in die Unterstadt fliehen können.
 - **1632 · Die Söldner:** Hinter der Mauer wartet die Stadt, bis Fürstin Elen sie freikauft.
-- **1866 · Der Ring:** Der Rat legt außen den Altstadtring an, und ein Teil des Rats will die Mauer schleifen. Rhoslyn MacIain, Witwe eines Kaufmanns, sammelt Unterschriften und Geld, und die Mauer bleibt. Statt der Abrisse schlägt man zwei Durchbrüche für Straße und Bahn.
+- **1866 · Der Ring:** Der Rat legt außen den Ring an, den heutigen Rhiannonring, und ein Teil des Rats will die Mauer schleifen. Rhoslyn MacIain, Witwe eines Kaufmanns, sammelt Unterschriften und Geld, und die Mauer bleibt. Statt der Abrisse schlägt man zwei Durchbrüche für Straße und Bahn.
 - **Heute:** Der Wehrgang ist zwischen Untertor und Westturm begehbar. Die Tore und die beiden Durchbrüche von 1866 führen den Verkehr in die Altstadt.
 
 
@@ -2543,7 +2543,7 @@ Ein Rundtempel von Ø **8 m** auf **drei** Stufen, mit **acht** ionischen Säule
 
 ### ST-62 · Stadtverwaltung · **A**
 
-*Baujahre 1903–1906 · Belle Époque in ihrer prunkvollsten Form, an allen Seiten gleich reich, heller Kalkstein mit Zier aus warmgelbem Sandstein, Mansarddach aus Schiefer, Kuppel aus Kupfer · Klosterbrunn, an der Westseite der Ategnatastraße gleich hinter dem Altstadtring, gegenüber der Polizeiinspektion (ST-37) · Ategnatastraße 5*
+*Baujahre 1903–1906 · Belle Époque in ihrer prunkvollsten Form, an allen Seiten gleich reich, heller Kalkstein mit Zier aus warmgelbem Sandstein, Mansarddach aus Schiefer, Kuppel aus Kupfer · Klosterbrunn, an der Westseite der Ategnatastraße gleich hinter dem Rhiannonring, gegenüber der Polizeiinspektion (ST-37) · Ategnatastraße 5*
 
 **Adresse:** Ategnatastraße 5
 
@@ -2552,7 +2552,7 @@ Ein Rundtempel von Ø **8 m** auf **drei** Stufen, mit **acht** ionischen Säule
 - **1903–1906 · Das erste Prachthaus vor der Mauer:** Gegenüber dem Amtshaus der Stadtwache von 1891 baut die Stadt ihr Verwaltungsgebäude, diesmal nicht schlicht, sondern so festlich, wie es die neue Zeit erlaubt. Bürgermeister **Edmond Aubry** holt dafür den Baumeister **Fernand Delattre** aus dem Nordwesten ins Tal.
 - **Heute:** Sitz der Ämter, die nicht im Rathaus oder im Bürgerbüro arbeiten.
 
-**Lage und Grundriss.** Grundstück **80 × 60 m** an der Westseite der Ategnatastraße, **40 m** hinter dem Altstadtring, spiegelgleich zur Polizeiinspektion; beide Häuser stehen links und rechts der Straße wie ein Tor vor dem Nordtor. Der Bau ist ein **U**, das die Schauseite der Ategnatastraße zukehrt und den Hof nach Westen zum Garten öffnet.
+**Lage und Grundriss.** Grundstück **80 × 60 m** an der Westseite der Ategnatastraße, **40 m** hinter dem Rhiannonring, spiegelgleich zur Polizeiinspektion; beide Häuser stehen links und rechts der Straße wie ein Tor vor dem Nordtor. Der Bau ist ein **U**, das die Schauseite der Ategnatastraße zukehrt und den Hof nach Westen zum Garten öffnet.
 
 | Bauteil | Grundfläche | Geschosse |
 |---|---|---|
@@ -3092,7 +3092,7 @@ Die kleine Halle hat ein Becken von **12,5 × 8 m** mit wärmerem Wasser, ein fl
 
 ### ST-37 · Polizeiinspektion · **C**
 
-*Baujahr 1891 · Amtsbau aus grauem Kalkstein, passend zu den Steinhäusern der Unterstadt · Unterstadt, an der Ategnatastraße gleich hinter dem Altstadtring · Ategnatastraße 2*
+*Baujahr 1891 · Amtsbau aus grauem Kalkstein, passend zu den Steinhäusern der Unterstadt · Unterstadt, an der Ategnatastraße gleich hinter dem Rhiannonring · Ategnatastraße 2*
 
 **Adresse:** Ategnatastraße 2
 

@@ -14,7 +14,7 @@
 |---|---|
 | **Einwohner** | rund **3.600**; Median 36 Jahre, der jüngste Stadtteil: Studierende der Isla-Hochschule und die Beschäftigten des Krankenhauses (Gesellschaftsstruktur Kap. 1) |
 | **Fläche** | ca. **2,6 km²**, fast ganz Cottages; dazu Krankenhaus 5 ha, Kloster 4,6 ha, Hauptfriedhof 5,5 ha, Leichtathletikstadion 4,5 ha; der Kurpark mit 4,5 ha liegt vor dem Westrand |
-| **Grenzen** | im Südosten der Altstadtring vor dem Nordtor; im Osten die Ategnatastraße; im Süden der Westarm des Mühlkanals zur Fischerwiek; im Westen und Norden der Stadtrand, dahinter Kurpark, Luftrettung und die Felder bis zum Hang mit der Quelle |
+| **Grenzen** | im Südosten der Rhiannonring vor dem Nordtor; im Osten die Ategnatastraße; im Süden der Westarm des Mühlkanals zur Fischerwiek; im Westen und Norden der Stadtrand, dahinter Kurpark, Luftrettung und die Felder bis zum Hang mit der Quelle |
 | **Angrenzende Viertel** | **Neustadt** im Südosten, **Unterstadt** im Osten jenseits der Ategnatastraße, **Fischerwiek** im Süden jenseits des Kanals, im Westen und Norden das Außengebiet mit Kurpark, Luftrettung und dem Hang zur Quelle |
 | **Name** | amtlich **Klosterbrunn**, gälisch *Tobar nam Manach*, „Brunnen der Mönche“; „Nordwest“ sagt nur die Verwaltung |
 | **Namensherkunft** | Um 990 gründeten die Mönche ihr Kloster am Hang bei der heiligen Quelle; aus ihr kam das Wasser für Kloster, Bad und Kur, und um das Kloster am Kanal ist der Stadtteil gewachsen |
@@ -158,7 +158,7 @@ Zusammen rund **39,3 km** in **141** Stücken, ohne lose Enden.
 
 | Name | Verlauf | Name nach |
 |---|---|---|
-| **Mönchsufer** | der Uferweg am Kanal vom Altstadtring bis an den Stadtrand, 5 m, ca. 1,7 km, mit **sechs** kleinen Brücken und der niedrigen Mauer von 1927 | den Mönchen, deren Mühle hier stand |
+| **Mönchsufer** | der Uferweg am Kanal vom Rhiannonring bis an den Stadtrand, 5 m, ca. 1,7 km, mit **sechs** kleinen Brücken und der niedrigen Mauer von 1927 | den Mönchen, deren Mühle hier stand |
 | **Pembertonweg** | die Wohnstraße zwischen Kloster und Kanal mit den ersten Cottages von 1840 | Reginald Pemberton, der die ersten Cottages baute |
 | **Lovels Garten** | der kleine Platz vor dem Badehaus am Kurpark | Osian Lovel, dem Badearzt |
 

@@ -17,7 +17,7 @@ Rhoslyn MacIain, Witwe eines Kaufmanns, sammelt Unterschriften und Geld, und die
 
 ## Stichworte
 - Rhoslyn MacIain, Witwe eines Kaufmanns, sammelt Unterschriften und Geld, und die Mauer bleibt.
-- Mitten in einem Block der Gassen baut die Ingenieurin Glenys Paynel den Wasserturm. 1866 legt der Rat außen den Altstadtring an und davor den Wallgarten; die Kaufmannswitwe Rhoslyn MacIain rettet die Mauer vor dem Abriss, stattdessen werden zwei Durchbrüche geschlagen.
+- Mitten in einem Block der Gassen baut die Ingenieurin Glenys Paynel den Wasserturm. 1866 legt der Rat außen den Ring an, den heutigen Rhiannonring, und davor den Wallgarten; die Kaufmannswitwe Rhoslyn MacIain rettet die Mauer vor dem Abriss, stattdessen werden zwei Durchbrüche geschlagen.
 
 ## Verbunden mit
 - [[Glenys Paynel]]
