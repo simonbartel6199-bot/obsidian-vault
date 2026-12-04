@@ -29,7 +29,7 @@
 | 11 | Firbrook Pipe Band | Kultur und Brauchtum, Musik; Abteilung der Gälischen Gesellschaft | Altstadt, Musikschule | Kapitel 3 |
 | 12 | Ritterschaft vom Burghügel | Kultur und Brauchtum | Unterstadt, Burg | Kapitel 3 |
 | 13 | Laienbühne Firbrook | Kultur und Brauchtum | Unterstadt, Burg | Kapitel 3 |
-| 14 | Turmverein | Kultur und Brauchtum; Erhaltung des Roten Turms, gegründet in den 1890er-Jahren | Altstadt | Gebäudeführer |
+| 14 | Turmverein | Kultur und Brauchtum; Erhaltung des Roten Turms | Altstadt, Roter Turm | Kapitel 3 |
 | 15 | Grubenverein Candlewick | Kultur und Brauchtum; betreibt das Schaubergwerk, Vorsitzende Ruth MacEachern; richtet den Lichterzug zur Mettenschicht aus | Candlewick | Buch der Menschen Dörfer, Terminregister |
 | 16 | Kleingartenverein | Natur und Land | *(offen)* | *(offen)* |
 | 17 | Angelverein | Natur und Land | *(offen)* | *(offen)* |
@@ -241,3 +241,17 @@ In der Unterstadt sagt man, dass seit 1290 keine Fehde mehr im Tal begonnen hat.
 | **Feste Termine** | Premiere im Frühjahr; Premiere im Herbst; Krippenspiel an den Adventswochenenden |
 
 Die Bühne spielt seit Jahrzehnten vor ausverkauftem Saal, weil jeder im Tal jemanden kennt, der mitspielt. Zwischen ihr und der Ritterschaft gibt es einen Frieden, den der Festsaal und der Terminkalender der Stiftung erzwingen.
+
+### Turmverein
+
+| | |
+|---|---|
+| **Name** | Turmverein, Verein zur Erhaltung des Roten Turms |
+| **Gegründet** | 1893 |
+| **Mitglieder** | rund 250, viele aus alten Familien der Altstadt |
+| **Ort** | Roter Turm (GF ST-54); Versammlungen im Saal |
+| **Vorsitz** | **Gildas Praetorius** (64), Gymnasiallehrer für Geschichte im Ruhestand; macht die meisten Führungen |
+| **Was er tut** | führt ehrenamtlich durch das Museum; sammelt Spenden für Dach, Mauern und Malereien; berät die Stadt bei jeder Arbeit am Turm; schmückt die Arkaden im Advent und öffnet den Turm am Gründungstag |
+| **Feste Termine** | Tag des offenen Turms am Gründungstag der Stadt; Lichter in den Arkaden im Advent; Mitgliederversammlung im Saal im Frühjahr |
+
+Ohne den Turmverein stünde der älteste Bau der Altstadt vielleicht nicht mehr. Die Führerinnen und Führer kennen jede Malerei und jeden Riss, und sie erzählen sie so, als hätten sie selbst die Tünche abgekratzt.

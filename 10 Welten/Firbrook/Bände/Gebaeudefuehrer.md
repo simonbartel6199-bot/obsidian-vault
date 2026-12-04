@@ -1003,7 +1003,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 - **um 1925 · Museum:** Der Turm wird Museum der frühen Stadtgeschichte, die Hauskapelle neu geweiht.
 - **Heute:** Museum, Hauskapelle und Festort der Stadt (siehe Nutzung heute).
 
-**Nutzung heute**. Der Turm hat drei Rollen zugleich: Er ist das **Museum der frühen Stadtgeschichte**, gezeigt nur mit Führung in kleinen Gruppen, weil es nur die eine Wendeltreppe gibt; am Schluss geht die Führung auf die Galerie. Die **Hauskapelle** ist weiter geweiht und wird für kleine Andachten und Taufen genutzt. Und er ist ein **Festort der Stadt**: Im Saal empfängt der Bürgermeister besondere Gäste, am Gründungstag und im Advent ist der Turm offen und die Arkaden sind erleuchtet *(Tage offen)*.
+**Nutzung heute**. Der Turm hat drei Rollen zugleich: Er ist das **Museum der frühen Stadtgeschichte**, gezeigt nur mit Führung in kleinen Gruppen, weil es nur die eine Wendeltreppe gibt; die Führungen machen ehrenamtlich die Mitglieder des Turmvereins, der sich auch im Saal trifft; am Schluss geht die Führung auf die Galerie. Die **Hauskapelle** ist weiter geweiht und wird für kleine Andachten und Taufen genutzt. Und er ist ein **Festort der Stadt**: Im Saal empfängt der Bürgermeister besondere Gäste, am Gründungstag und im Advent ist der Turm offen und die Arkaden sind erleuchtet *(Tage offen)*.
 
 **Mauerreste.** Der Platz zeichnet den Umriss einer niedrigen Hofmauer nach, die einst den Turm umgab. Ihre Reste stecken in den Rückwänden und Erdgeschossen der Häuser am Platzrand: Partien aus Sandsteinquadern und Bruchstein, die sich vom Putz der Häuser abheben, an einer Stelle ein vermauerter Rundbogen der alten Hofpforte.
 

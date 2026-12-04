@@ -30,7 +30,7 @@ Baujahre um 1060, Ausschmückung bis um 1150 · romanischer Hausturm, der erste 
 - 1890er · Der Turmverein: Bürger gründen den Turmverein, den Verein zur Erhaltung des Roten Turms.
 - um 1925 · Museum: Der Turm wird Museum der frühen Stadtgeschichte, die Hauskapelle neu geweiht.
 - Heute: Museum, Hauskapelle und Festort der Stadt (siehe Nutzung heute).
-- Nutzung heute: Der Turm hat drei Rollen zugleich: Er ist das Museum der frühen Stadtgeschichte, gezeigt nur mit Führung in kleinen Gruppen, weil es nur die eine Wendeltreppe gibt; am Schluss geht die Führung auf die Galerie.
+- Nutzung heute: Der Turm hat drei Rollen zugleich: Er ist das Museum der frühen Stadtgeschichte, gezeigt nur mit Führung in kleinen Gruppen, weil es nur die eine Wendeltreppe gibt; die Führungen machen ehrenamtlich die Mitglieder des Turmvereins, der sich auch im …
 - Mauerreste: Der Platz zeichnet den Umriss einer niedrigen Hofmauer nach, die einst den Turm umgab.
 - Lage: Frei auf dem Platz, das Portal zur Südseite, der Kapellenerker nach Osten.
 
@@ -40,8 +40,14 @@ Baujahre um 1060, Ausschmückung bis um 1150 · romanischer Hausturm, der erste 
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-54 · Roter Turm · A]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Turmverein]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Bildung und Kultur]]
+- [[Terminregister]]
+  - [[Terminregister#Ganzjährig, Rhythmus offen]]
+  - [[Terminregister#Advent und Weihnachten]]
+  - [[Terminregister#Frühling]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#Um 1180 · Der Markt]]
   - [[Viertelband_Altstadt#Die Bebauung]]

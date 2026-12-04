@@ -77,6 +77,8 @@
 | Clubabende, Bälle, Siegerfeiern, Hochzeiten | *(offen)* | Rennstrecke, Saal des Clubhauses | Automobilclub | BWB Rennstrecke |
 | Feste im Ballsaal | *(offen)* | Rennstrecke, Hotel | Hotel *(Name offen)* | BWB Rennstrecke |
 | Feiern auf der Terrasse der Boxen | zu mieten, an Tagen ohne Rennen | Rennstrecke | Betreiber *(offen)* | BWB Rennstrecke |
+| Führungen im Museum der frühen Stadtgeschichte | *(offen)* | Roter Turm (ST-54) | Turmverein | GF ST-54, Buch der kleinen Vereine |
+| Tag des offenen Turms | am Gründungstag der Stadt *(Tag offen)* | Roter Turm (ST-54) | Turmverein | GF ST-54, Buch der kleinen Vereine |
 
 ### An Spieltagen und Veranstaltungstagen
 
@@ -164,6 +166,7 @@
 | Luciafest mit Lichterkronen und Gesang | 13. Dezember | Fischerwiek *(Ort offen)* | Norden-Verein Wiek | Buch der kleinen Vereine |
 | Nachtwache und Ritterschlag | längste Nacht, 21. Dezember | Kapelle der Burg | Ritterschaft vom Burghügel | Buch der kleinen Vereine, BWB Burg |
 | Krippenspiel der Laienbühne | an den Adventswochenenden | Festsaal der Burg | Laienbühne Firbrook | Buch der kleinen Vereine |
+| Lichter in den Arkaden des Roten Turms, Turm geöffnet | im Advent *(Tage offen)* | Roter Turm (ST-54) | Turmverein | GF ST-54, Buch der kleinen Vereine |
 
 ### Winter
 
@@ -198,6 +201,7 @@
 | Schauturnen | im Frühjahr *(Tag offen)* | Dreifeldhalle der MacCorquodale-Schulen (ST-27) | TV Firbrook 1848 | Buch der kleinen Vereine |
 | Anrudern | im Mai, wenn das Schmelzwasser abgeflossen ist *(Tag offen)* | Bootshaus an der Firwater | Ruderclub Firwater | Buch der kleinen Vereine |
 | Premiere des Lustspiels der Laienbühne | im Frühjahr *(Tag offen)* | Festsaal der Burg | Laienbühne Firbrook | Buch der kleinen Vereine |
+| Mitgliederversammlung des Turmvereins | im Frühjahr *(Tag offen)* | Saal im Roten Turm (ST-54) | Turmverein | Buch der kleinen Vereine |
 
 ### Sommer
 

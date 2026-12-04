@@ -6078,6 +6078,21 @@
   "art": "zelle"
  },
  {
+  "name": "Gildas Praetorius",
+  "alter": 64,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Turmverein",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 3 · Kultur und Brauchtum",
+   "Turmverein"
+  ],
+  "zeile": 253,
+  "art": "zelle"
+ },
+ {
   "name": "Ivy Cormier",
   "alter": 49,
   "rolle": "Hauptbrandmeisterin",
