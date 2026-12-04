@@ -5927,6 +5927,21 @@
   "art": "zelle"
  },
  {
+  "name": "Glenn Rennie",
+  "alter": 58,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Firbrook Curling Club",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 2 · Sport",
+   "Firbrook Curling Club"
+  ],
+  "zeile": 116,
+  "art": "zelle"
+ },
+ {
   "name": "Ivy Cormier",
   "alter": 49,
   "rolle": "Hauptbrandmeisterin",

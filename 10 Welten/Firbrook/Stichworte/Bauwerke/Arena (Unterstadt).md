@@ -40,8 +40,13 @@ Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus Metallpaneelen in 
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-35 · Arena · A]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Firbrook Curling Club]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Sport und Freizeit]]
+- [[Terminregister]]
+  - [[Terminregister#Wöchentlich]]
+  - [[Terminregister#Winter]]
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Kapitel 1 · Steckbrief]]
   - [[Vereinsbuch_Eishockey#Kapitel 2 · Geschichte]]

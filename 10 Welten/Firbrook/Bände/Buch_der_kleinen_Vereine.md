@@ -20,7 +20,7 @@
 | 2 | FC Klosterbrunn | Sport | Klosterbrunn, Leichtathletik- und Breitensportstadion | Kapitel 2 |
 | 3 | Laufclub Wiek | Sport; Hobbyläufer, kein eingetragener Verein | Fischerwiek | Kapitel 2 |
 | 4 | SC Firbrook | Sport, Wintersport | Nord, Talstation der Seilbahn | Kapitel 2 |
-| 5 | Curlingclub | Sport | *(offen)* | *(offen)* |
+| 5 | Firbrook Curling Club | Sport | Unterstadt, Arena; Klosterbrunn, Kurparkteich | Kapitel 2 |
 | 6 | Ruderclub | Sport | *(offen)* | *(offen)* |
 | 7 | Bergsteiger- und Hüttenverein | Sport, Hütten | *(offen)* | *(offen)* |
 | 8 | Schachclub | Sport | *(offen)* | *(offen)* |
@@ -104,3 +104,17 @@ Hier läuft, wer nicht schnell sein will: Rentner, Mütter mit Laufwagen, Lehrer
 | **Feste Termine** | Vereinsmeisterschaft am Hausberg im Februar; Nachtrodeln im Januar; Skibörse im November |
 
 Im Winter der zweitlauteste Verein der Stadt nach den Eishockeyfans. Fast jedes Kind aus dem Tal hat beim SC das Skifahren gelernt, und die Bergwacht holt ihren Nachwuchs fast nur von hier.
+
+### Firbrook Curling Club
+
+| | |
+|---|---|
+| **Name** | Firbrook Curling Club |
+| **Gegründet** | 1887, von schottischen Kurgästen und Bahnbeamten auf dem Kurparkteich |
+| **Mitglieder** | rund 120 |
+| **Ort** | zwei Abende in der Woche auf der Eisfläche der Trainingshalle Eishockey an der Arena (GF ST-35); in kalten Wintern auf dem Kurparkteich |
+| **Vorsitz** | **Glenn Rennie** (58), pensionierter Bahnbeamter; seine Familie spielt seit vier Generationen, die Steine schärft er selbst |
+| **Was er tut** | Ligaspiele der Rinks gegen Vereine aus dem Vorland; Einsteigerabende; die Steine aus Granit gehören dem Verein, einige sind über hundert Jahre alt |
+| **Feste Termine** | Bonspiel auf dem Kurparkteich, wenn das Eis trägt, mit Whisky und Dudelsack; Vereinsmeisterschaft im Januar |
+
+Der ruhigste Sport der Stadt und der älteste auf Eis. Wenn der Kurparkteich zufriert und die Stadt das Eis freigibt, kommt der Club mit Besen und Steinen hinaus, und halb Klosterbrunn steht am Ufer.

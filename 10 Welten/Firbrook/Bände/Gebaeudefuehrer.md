@@ -2916,7 +2916,7 @@ Zusammen stehen in Zwinger, Hof und Vorburg **ca. 60** Bäume.
 | Plattformen | an der Glasfront **ca. 40 m** breit, bis an die oberste Reihe | an der West- und der Ostrundung, **±0** |
 | Glasfronten | je **ca. 40 × 12 m**, gebogen nach der Form der Hülle, **zwei** Flügel je Seite, die dem Bogen folgend zur Seite gleiten | **ca. 2 m** vor der Rundung |
 | Dach | **ca. 165 × 125 m**, auf **zwölf** Stützen | über der Arena, nach Westen **ca. 30 m** über die Glasfront hinaus |
-| Trainingshalle Eishockey | **ca. 66 × 36 m**, Eisfläche **60 × 30 m**, lichte Höhe **ca. 8 m** | unter der Einlasszone im Südwesten, **ca. −15,5 m** |
+| Trainingshalle Eishockey | **ca. 66 × 36 m**, Eisfläche **60 × 30 m**, lichte Höhe **ca. 8 m**; an zwei Abenden in der Woche Curling des Firbrook Curling Club | unter der Einlasszone im Südwesten, **ca. −15,5 m** |
 | Trainingshalle Handball | **ca. 48 × 28 m**, Spielfeld **40 × 20 m**, lichte Höhe **ca. 8 m** | unter der Einlasszone im Südosten, **ca. −15,5 m** |
 | Trainingstrakt | **ca. 60 × 20 m** | zwischen den Hallen, mit Gang zum Innenraum |
 | Ladehof und Rampe | Ladehof **ca. 40 × 25 m**; Rampe im Tunnel **ca. 145 m**, Neigung **ca. 11 %**, **8 m** breit | unter der Einlasszone im Norden, **ca. −15,5 m**; Portal im Park östlich der Einlasszone |

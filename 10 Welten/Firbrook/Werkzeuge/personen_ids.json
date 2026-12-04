@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 991,
+ "naechste": 992,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -9902,6 +9902,16 @@
    "name": "Kaja Wynn",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Kaja Wynn.md",
    "geburtsjahr": 1980,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vorsitz"
+  },
+  {
+   "id": "FB-P-00991",
+   "seit": "2026-12-04",
+   "name": "Glenn Rennie",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Glenn Rennie.md",
+   "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
    "rolle": "Vorsitz"

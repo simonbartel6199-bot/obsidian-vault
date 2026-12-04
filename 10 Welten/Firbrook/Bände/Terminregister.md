@@ -43,6 +43,7 @@
 | Fiddle im Saloon | freitags abends | Candlewick, Hotel mit Saloon-Bar | Alasdair Ross | Buch der Menschen der Dörfer (Candlewick) |
 | Malteser Jugend | jeden zweiten Freitag nachmittags, außer in den Schulferien | Standort des Katastrophenschutzes | Malteser | OB RD 8, 11 |
 | Lauftreff | donnerstags | Sportplatz der MacCorquodale-Schulen (ST-27) | Laufclub Wiek (Jan G. Sund) | Buch der Menschen, Buch der kleinen Vereine |
+| Curling | zwei Abende in der Woche *(Tage offen)* | Trainingshalle Eishockey an der Arena (ST-35) | Firbrook Curling Club | Buch der kleinen Vereine |
 
 ### Monatlich und vierteljährlich
 
@@ -172,6 +173,8 @@
 | Schweigeminute für die Toten des Seilbahnunglücks von 1994 | erstes Heimspiel im Winter | Stadion | Firbrook Athletic 1900 | Vereinsbuch Fußball 2, 10 |
 | Nachtrodeln | im Januar *(Tag offen)* | Rodelwege am Hausberg *(Strecke offen)* | SC Firbrook | Buch der kleinen Vereine |
 | Vereinsmeisterschaft im Skifahren | im Februar *(Tag offen)* | Pisten am Hausberg (ST-46) | SC Firbrook | Buch der kleinen Vereine |
+| Vereinsmeisterschaft im Curling | im Januar *(Tag offen)* | Trainingshalle Eishockey an der Arena (ST-35) | Firbrook Curling Club | Buch der kleinen Vereine |
+| Bonspiel auf dem Kurparkteich | in kalten Wintern, wenn die Stadt das Eis freigibt (lose) | Kurparkteich, Klosterbrunn | Firbrook Curling Club | Buch der kleinen Vereine |
 
 ### Frühling
 
