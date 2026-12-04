@@ -36,9 +36,12 @@ der Platz vor der alten Kirche, unter den Linden des Kirchhofs
   - … und 1 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Altwiek]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Norden-Verein Wiek]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-28 · Kirche · C]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
+  - [[Terminregister#Sommer]]
 - [[Vereinsbuch_Handball]]
   - [[Vereinsbuch_Handball#Kapitel 4 · Arena und Trainingshalle]]

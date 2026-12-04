@@ -24,7 +24,7 @@
 | 6 | Ruderclub Firwater | Sport | Außengebiet West, Ostufer der Firwater | Kapitel 2 |
 | 7 | Bergsteigerverein Firbrook | Sport, Hütten | Gebirge, Karseehütte | Kapitel 2 |
 | 8 | Schachclub Firbrook | Sport | Altstadt, Stadtbibliothek | Kapitel 2 |
-| 9 | Verein für skandinavische Kultur | Kultur und Brauchtum | *(offen)* | *(offen)* |
+| 9 | Norden-Verein Wiek | Kultur und Brauchtum | Fischerwiek | Kapitel 3 |
 | 10 | Gesellschaft für gälische Kultur | Kultur und Brauchtum | *(offen)* | *(offen)* |
 | 11 | Pipe Band | Kultur und Brauchtum, Musik | *(offen)* | *(offen)* |
 | 12 | Ritterschaft vom Burghügel | Kultur und Brauchtum | Unterstadt, Burghügel | *(offen)* |
@@ -161,3 +161,19 @@ Wer im Tal auf die Berge will, landet früher oder später hier. Die Älteren ke
 | **Feste Termine** | Spielabend donnerstags; Stadtmeisterschaft im Winter; Blitzturnier am Bahnhofsplatz im Sommer |
 
 Ein Verein, der fast verschwunden wäre, bis zwei junge Männer unter der Marquise anfingen, Leute zuzulassen, die einfach stehen blieben und zusahen. Rhys Parry spielt am ersten Brett.
+
+## Kapitel 3 · Kultur und Brauchtum
+
+### Norden-Verein Wiek
+
+| | |
+|---|---|
+| **Name** | Norden-Verein Wiek, Verein für skandinavische Kultur |
+| **Gegründet** | 1950 |
+| **Mitglieder** | rund 400 |
+| **Ort** | Gasthaus Zum Netz am Steinarplatz für Treffen und Versammlungen; die drei Grünplätze der Wiek |
+| **Vorsitz** | **Svantje Lorenzen** (51), aus einer alten Fischerfamilie der Wiek, Tanzleiterin der Volkstanzgruppe |
+| **Was er tut** | richtet Mittsommer in der Wiek aus und schmückt die Maibäume; Luciafest im Advent mit Lichterkronen und Gesang; Sprachkurse in Schwedisch, Norwegisch und Dänisch an der Volkshochschule; Volkstanzgruppe; pflegt die Geschichte der Nordmänner im Tal |
+| **Feste Termine** | Mittsommer auf den Grünplätzen; Luciafest am 13. Dezember; Krebsfest im August |
+
+Der Verein hält das Nordische der Wiek lebendig, ohne ein Museum daraus zu machen. Wer zu Mittsommer an einem Maibaum mittanzt, ist für einen Abend Wiekmann, egal woher er kommt.

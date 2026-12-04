@@ -159,6 +159,7 @@
 | Nordlicht-Spiel: Heimspiel im Nordlicht-Trikot zur längsten Nacht | das Heimspiel, das dem 21. Dezember am nächsten liegt | Arena | Firbrook HK | Vereinsbuch Handball 3 |
 | Weihnachtsturnen der Kinder | im Advent *(Tag offen)* | Dreifeldhalle der MacCorquodale-Schulen (ST-27) | TV Firbrook 1848 | Buch der kleinen Vereine |
 | Silvesterlauf auf dem Bootsweg | 31. Dezember *(Uhrzeit offen)* | Fischerwiek, Bootsweg | Laufclub Wiek | Buch der kleinen Vereine |
+| Luciafest mit Lichterkronen und Gesang | 13. Dezember | Fischerwiek *(Ort offen)* | Norden-Verein Wiek | Buch der kleinen Vereine |
 
 ### Winter
 
@@ -206,7 +207,7 @@
 | Musikfestival | einmal im Jahr, Ende Juli, Freitag bis Sonntag | Rennstrecke, Besucherplatz und Innenfeld | *(offen)* | BWB Rennstrecke |
 | Feuerwehrfest | 2. Wochenende im Juli, Samstag und Sonntag ab 11:00 | Marktplatz | Feuerwehr | OB Fw 11 |
 | Zeltlager der Jugendfeuerwehr | eine Woche in den Sommerferien | *(Ort offen)* | Jugendfeuerwehren der Stadt und der Nachbarorte | OB Fw 8, 11 |
-| Mittsommer in der Fischerwiek: Maibäume nach nordischer Art auf den drei Grünplätzen geschmückt, Feier um die Bäume | Mittsommer, um den 21. Juni *(Tag offen)* | Fischerwiek, Grünplätze | Bewohner der Wiek *(offen)* | Viertelband Fischerwiek 5 |
+| Mittsommer in der Fischerwiek: Maibäume nach nordischer Art auf den drei Grünplätzen geschmückt, Feier um die Bäume | Mittsommer, um den 21. Juni *(Tag offen)* | Fischerwiek, Grünplätze | Norden-Verein Wiek, mit den Bewohnern der Wiek | Viertelband Fischerwiek 5, Buch der kleinen Vereine |
 | Pferdeomnibus Nordtor – Kloster – Kurpark | Mai bis September, stündlich; im Advent geschlossen mit Decken und Laternen | Klosterbrunn | Roy Crabtree | Viertelband Klosterbrunn 6, 9 |
 | Kurkonzert im Musikpavillon | im Sommer jeden Sonntag | Kurpark | Kurverwaltung *(offen)* | GF ST-58, Viertelband Klosterbrunn 5 |
 | Kurpark-Lauf durch den Kurpark und über den Bannasteig zur Quelle | einmal im Jahr im Sommer *(Tag offen)* | Kurpark, Bannasteig | TV Firbrook 1848 | Viertelband Klosterbrunn 5, Buch der Menschen, Buch der kleinen Vereine |
@@ -217,6 +218,7 @@
 | Hüttenöffnung der Karseehütte | im Juni *(Tag offen)* | Karseehütte (ST-50) | Bergsteigerverein Firbrook | Buch der kleinen Vereine |
 | Wegebautag | im Juli *(Tag offen)* | Wege im Gebirge | Bergsteigerverein Firbrook | Buch der kleinen Vereine |
 | Blitzturnier am Bahnhofsplatz | im Sommer *(Tag offen)* | Bahnhofsplatz, unter der Marquise des Grand Hôtel | Schachclub Firbrook | Buch der kleinen Vereine |
+| Krebsfest | im August *(Tag offen)* | Gasthaus Zum Netz, Steinarplatz | Norden-Verein Wiek | Buch der kleinen Vereine |
 
 ### Herbst
 

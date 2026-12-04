@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 995,
+ "naechste": 996,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -9942,6 +9942,16 @@
    "name": "Tudual Hopkins",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Tudual Hopkins.md",
    "geburtsjahr": 1978,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vorsitz"
+  },
+  {
+   "id": "FB-P-00995",
+   "seit": "2026-12-04",
+   "name": "Svantje Lorenzen",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Svantje Lorenzen.md",
+   "geburtsjahr": 1975,
    "zeit": null,
    "status": "aktiv",
    "rolle": "Vorsitz"

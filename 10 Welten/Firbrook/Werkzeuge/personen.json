@@ -6002,6 +6002,21 @@
   "art": "zelle"
  },
  {
+  "name": "Svantje Lorenzen",
+  "alter": 51,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Norden-Verein Wiek",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 3 · Kultur und Brauchtum",
+   "Norden-Verein Wiek"
+  ],
+  "zeile": 175,
+  "art": "zelle"
+ },
+ {
   "name": "Ivy Cormier",
   "alter": 49,
   "rolle": "Hauptbrandmeisterin",
