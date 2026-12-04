@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1008,
+ "naechste": 1009,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -10075,6 +10075,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Vorsitz"
+  },
+  {
+   "id": "FB-P-01008",
+   "seit": "2026-12-04",
+   "name": "Imogen Halvorsen",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Imogen Halvorsen.md",
+   "geburtsjahr": 1971,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Geschäftsführerin und Glasbläsermeisterin"
   }
  ],
  "weltjahr": 2026,

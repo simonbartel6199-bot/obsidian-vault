@@ -40,3 +40,5 @@ Am Mühlkanal das Kanalviertel mit den Grachten, an der Herluinstraße das Bahnh
   - [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]
 - [[Stadtband]]
   - [[Stadtband#Gartenfeld]]
+- [[Vereinsbuch_Eishockey]]
+  - [[Vereinsbuch_Eishockey#Kapitel 6 · Präsidium und Vorstand]]

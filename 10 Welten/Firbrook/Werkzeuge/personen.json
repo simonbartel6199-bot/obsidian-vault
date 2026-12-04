@@ -12961,6 +12961,20 @@
   "art": "tabelle"
  },
  {
+  "name": "Imogen Halvorsen",
+  "alter": 55,
+  "rolle": "Geschäftsführerin und Glasbläsermeisterin",
+  "text": ", sitzt für die Manufaktur im Aufsichtsrat. Sie bläst die Adventskugel jedes Jahr selbst als erste. In den Sitzungen sagt sie selten etwas; liegt der Etat für den Kader auf dem Tisch, legt sie eine Kugel daneben und sagt, auch Glas halte nur, wenn man es nicht überhitzt.",
+  "band": "Vereinsbuch_Eishockey",
+  "abschnitt": "Kapitel 6 · Präsidium und Vorstand",
+  "kopf": [
+   "Vereinsbuch Candlewick HC *(Entwurf)*",
+   "Kapitel 6 · Präsidium und Vorstand"
+  ],
+  "zeile": 195,
+  "art": "prosa"
+ },
+ {
   "name": "Kelsey Marchand",
   "alter": 41,
   "rolle": "Cheftrainerin, seit Beginn dieser Saison",
@@ -12971,7 +12985,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 7 · Trainerstab"
   ],
-  "zeile": 199,
+  "zeile": 201,
   "art": "tabelle"
  },
  {
@@ -12985,7 +12999,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 7 · Trainerstab"
   ],
-  "zeile": 200,
+  "zeile": 202,
   "art": "tabelle"
  },
  {
@@ -12999,7 +13013,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 7 · Trainerstab"
   ],
-  "zeile": 201,
+  "zeile": 203,
   "art": "tabelle"
  },
  {
@@ -13013,7 +13027,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 7 · Trainerstab"
   ],
-  "zeile": 202,
+  "zeile": 204,
   "art": "tabelle"
  },
  {
@@ -13027,7 +13041,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 7 · Trainerstab"
   ],
-  "zeile": 203,
+  "zeile": 205,
   "art": "tabelle"
  },
  {
@@ -13041,7 +13055,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 7 · Trainerstab"
   ],
-  "zeile": 204,
+  "zeile": 206,
   "art": "tabelle"
  },
  {
@@ -13055,7 +13069,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 7 · Trainerstab"
   ],
-  "zeile": 205,
+  "zeile": 207,
   "art": "tabelle"
  },
  {
@@ -13069,7 +13083,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 217,
+  "zeile": 219,
   "art": "tabelle"
  },
  {
@@ -13083,7 +13097,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 223,
+  "zeile": 225,
   "art": "tabelle"
  },
  {
@@ -13097,7 +13111,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 224,
+  "zeile": 226,
   "art": "tabelle"
  },
  {
@@ -13111,7 +13125,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 225,
+  "zeile": 227,
   "art": "tabelle"
  },
  {
@@ -13125,7 +13139,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 231,
+  "zeile": 233,
   "art": "tabelle"
  },
  {
@@ -13139,7 +13153,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 232,
+  "zeile": 234,
   "art": "tabelle"
  },
  {
@@ -13153,7 +13167,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 233,
+  "zeile": 235,
   "art": "tabelle"
  },
  {
@@ -13167,7 +13181,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 234,
+  "zeile": 236,
   "art": "tabelle"
  },
  {
@@ -13181,7 +13195,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 235,
+  "zeile": 237,
   "art": "tabelle"
  },
  {
@@ -13195,7 +13209,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 236,
+  "zeile": 238,
   "art": "tabelle"
  },
  {
@@ -13209,7 +13223,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 237,
+  "zeile": 239,
   "art": "tabelle"
  },
  {
@@ -13223,7 +13237,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 238,
+  "zeile": 240,
   "art": "tabelle"
  },
  {
@@ -13237,7 +13251,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 244,
+  "zeile": 246,
   "art": "tabelle"
  },
  {
@@ -13251,7 +13265,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 245,
+  "zeile": 247,
   "art": "tabelle"
  },
  {
@@ -13265,7 +13279,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 246,
+  "zeile": 248,
   "art": "tabelle"
  },
  {
@@ -13279,7 +13293,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 247,
+  "zeile": 249,
   "art": "tabelle"
  },
  {
@@ -13293,7 +13307,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 248,
+  "zeile": 250,
   "art": "tabelle"
  },
  {
@@ -13307,7 +13321,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 249,
+  "zeile": 251,
   "art": "tabelle"
  },
  {
@@ -13321,7 +13335,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 250,
+  "zeile": 252,
   "art": "tabelle"
  },
  {
@@ -13335,7 +13349,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 251,
+  "zeile": 253,
   "art": "tabelle"
  },
  {
@@ -13349,7 +13363,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 252,
+  "zeile": 254,
   "art": "tabelle"
  },
  {
@@ -13363,7 +13377,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 253,
+  "zeile": 255,
   "art": "tabelle"
  },
  {
@@ -13377,7 +13391,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 254,
+  "zeile": 256,
   "art": "tabelle"
  },
  {
@@ -13391,7 +13405,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 255,
+  "zeile": 257,
   "art": "tabelle"
  },
  {
@@ -13405,7 +13419,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 256,
+  "zeile": 258,
   "art": "tabelle"
  },
  {
@@ -13419,7 +13433,7 @@
    "Vereinsbuch Candlewick HC *(Entwurf)*",
    "Kapitel 8 · Kader"
   ],
-  "zeile": 257,
+  "zeile": 259,
   "art": "tabelle"
  },
  {

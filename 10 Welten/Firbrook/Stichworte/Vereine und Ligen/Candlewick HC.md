@@ -25,7 +25,7 @@ Eishockeyverein der Stadt, Mannschaft Candlewick Ospreys; gegründet von früher
 ## Verbunden mit
 - [[Candlewick]] · [[Glenhaven]] · [[Malcolm Tremblay]] · [[Kelsey Marchand]] · [[Jordan Leclair]] · [[Mettenschicht]] · [[Firbrook HK]] · [[Lorne Chisholm]] · [[Réjean Thibodeau]] · [[Bjarne Ekholm]]
 
-## Personen (40)
+## Personen (41)
 - [[Dr. Ingrid Aasen]] (44) · Teamärztin
 - [[Ryan Arsenault]] (31) · Kanada
 - [[Gordon Beaton]] (55) · Schatzmeister
@@ -42,6 +42,7 @@ Eishockeyverein der Stadt, Mannschaft Candlewick Ospreys; gegründet von früher
 - [[Marc-Olivier Gagné]] (29) · Kanada
 - [[Iain Gillies]] (30) · aus dem Tal (Candlewick-Familie)
 - [[Tyler Hackett]] (27) · Kanada
+- [[Imogen Halvorsen]] (55) · Geschäftsführerin und Glasbläsermeisterin
 - [[Felix Hartmann]] (26) · Flügel, 3. Reihe
 - [[Brody Haskins]] (26) · USA
 - [[Wilf Hiltz]] (72) · Mitglied, früherer Kapitän der Regionalligazeit

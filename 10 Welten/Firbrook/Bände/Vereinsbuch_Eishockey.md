@@ -161,7 +161,7 @@ Der Verein folgt der **50+1-Regel** nach deutschem Vorbild: Die Profimannschaft 
 | **Präsidium** | **3** Personen, ehrenamtlich | führt den e. V., vertritt ihn in der Hauptversammlung der AG, entsendet die Mehrheit des Aufsichtsrats |
 | **Ehrenrat** | **3** Personen | schlichtet im Verein, wacht über Satzung und Tradition (Mettenschicht, Adventstrikot) |
 | **Candlewick Ospreys Eishockey AG** | Aktiengesellschaft | Spielbetrieb der Profis, Lizenz in der Liga, Kader, Arena-Spieltage, Vermarktung |
-| **Anteile der AG** | **50 % + 1 Stimme** e. V. · **35 %** ein Familienunternehmen aus dem Tal *(Name offen)* · knapp **15 %** Namensaktien nur für Mitglieder, vinkuliert | Der Investor bringt Geld für den Kader; die Mitgliederaktien dürfen nur an Mitglieder weiterverkauft werden |
+| **Anteile der AG** | **50 % + 1 Stimme** e. V. · **35 %** die **Christbaumschmuck-Manufaktur Halvorsen**, ein Familienunternehmen aus dem Tal · knapp **15 %** Namensaktien nur für Mitglieder, vinkuliert | Der Investor bringt Geld für den Kader; die Mitgliederaktien dürfen nur an Mitglieder weiterverkauft werden |
 | **Aufsichtsrat der AG** | **6** Personen: **4** vom e. V., **1** vom Investor, **1** von den Mitgliederaktionären | bestellt und überwacht den Vorstand der AG |
 | **Vorstand der AG** | **2** Personen, hauptamtlich (Sport, Finanzen) | führt die AG; Geschäftsstelle in der Arena |
 
@@ -190,7 +190,9 @@ Der Verein folgt der **50+1-Regel** nach deutschem Vorbild: Die Profimannschaft 
 | **Kristian Holmqvist** | 46 | Sport | früherer Verteidiger aus Schweden, seit zehn Jahren im Tal | kühl, gründlich, holt Spieler lieber zu früh als zu spät |
 | **Nadine Boucher** | 42 | Finanzen und Vermarktung | Betriebswirtin, kam aus dem Tourismus der Kuranlage | schnell, freundlich, verhandelt mit dem Investor auf Augenhöhe |
 
-Der Sitz des Investors im Aufsichtsrat wird mit dem Familienunternehmen besetzt *(offen)*.
+**Der Investor.** Die Christbaumschmuck-Manufaktur Halvorsen bläst und bemalt Glasschmuck von Hand, Kugeln, Laternen und Sterne, und verschickt ihn in alle Welt; Werkstatt und Lager stehen im Gewerbe an der Bahn in Gartenfeld, im Advent hat sie ein Schaufenster in der Altstadt. Sie ist in dritter Generation in Familienhand; der Großvater kam als Glasbläser ins Tal und spielte mit den Bergleuten auf dem Kurparkteich. Seitdem hängt in jeder Werkstatt eine violett-gelbe Kugel. Zum Advent gibt es jedes Jahr eine Sonderkugel mit Grubenlampe, deren Erlös an die Akademie geht.
+
+**Imogen Halvorsen (55), Geschäftsführerin und Glasbläsermeisterin**, sitzt für die Manufaktur im Aufsichtsrat. Sie bläst die Adventskugel jedes Jahr selbst als erste. In den Sitzungen sagt sie selten etwas; liegt der Etat für den Kader auf dem Tisch, legt sie eine Kugel daneben und sagt, auch Glas halte nur, wenn man es nicht überhitzt.
 
 ## Kapitel 7 · Trainerstab
 
