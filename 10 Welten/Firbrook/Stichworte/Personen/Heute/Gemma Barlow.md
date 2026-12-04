@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-42 Jahre · Betreuung · Rettungsdienst der Stadt
+42 Jahre · Betreuung, stellvertretende Leitung der Schnelleinsatzgruppen · Rettungsdienst der Stadt
 
 ## Stichworte
 - Schnelleinsatzgruppen, ehrenamtlich

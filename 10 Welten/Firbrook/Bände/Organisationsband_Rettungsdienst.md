@@ -75,7 +75,7 @@
 | **Schichtführung** | eine NotSan je Schicht | die nächste NotSan der Schicht |
 | **Leitender Notarzt (LNA)** | Notärztin oder Notarzt des Krankenhauses, von der Stadt zum Ehrenbeamten ernannt, Dienstplan | zweiter LNA im Dienstplan |
 | **Organisatorischer Leiter (OrgL)** | erfahrene NotSan der Malteser, von der Stadt zum Ehrenbeamten ernannt; bildet mit dem LNA die Abschnittsleitung Gesundheit, Dienstplan | zweiter OrgL im Dienstplan |
-| **Leitung der Schnelleinsatzgruppen** | Bernhard Feiertag | Stellvertretung *(offen)* |
+| **Leitung der Schnelleinsatzgruppen** | Bernhard Feiertag | Stellvertretung Gemma Barlow |
 
 ### Woraus sich die Stärke ergibt
 
@@ -230,7 +230,7 @@ Jede Kraft hat ihren eigenen **Dienstplan**, der Monat für Monat aufgestellt wi
 | Haruto Nakamura | 20 | Rettungshelfer |  | Rettungswache |
 | Joaquín Peña | 23 | Rettungshelfer |  | Rettungswache |
 | Wiremu Paki | 46 | Gruppenführung Behandlung |  | Schnelleinsatzgruppen, ehrenamtlich |
-| Gemma Barlow | 42 | Betreuung |  | Schnelleinsatzgruppen, ehrenamtlich |
+| Gemma Barlow | 42 | Betreuung, stellvertretende Leitung der Schnelleinsatzgruppen |  | Schnelleinsatzgruppen, ehrenamtlich |
 | Defne Keskin | 19 | Helferin |  | Schnelleinsatzgruppen, ehrenamtlich |
 | Edmund Thwaite | 24 | Helfer |  | Schnelleinsatzgruppen, ehrenamtlich |
 

@@ -33,7 +33,7 @@ tags: [firbrook, stichwort, organisation, entwurf]
 ## Personen (42)
 - [[Emeka Adeyemi]] (39) · NotSan
 - [[Dr. Tobias Ahmadi]] (44) · stellvertretende Ärztliche Leitung
-- [[Gemma Barlow]] (42) · Betreuung
+- [[Gemma Barlow]] (42) · Betreuung, stellvertretende Leitung der Schnelleinsatzgruppen
 - [[Ilaria Benedetti]] (32) · RettSan
 - [[Kjell Bergeron]] (37) · NotSan
 - [[Lowri Bevan]] (21) · Rettungshelferin
