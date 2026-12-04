@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 30 Jahre · Einsiedler
 
 ## Stichworte
-- *(Entwurf, Prosafassung:)* *Was man sich erzählt:* Im Wald an der Passstraße, so heißt es, lebe ein Mann, zwei Meter groß, manche sagen drei, behaart vom Scheitel bis zu den Zehen und älter als dreihundert Jahre
+- *Was man sich erzählt:* Im Wald an der Passstraße, so heißt es, lebe ein Mann, zwei Meter groß, manche sagen drei, behaart vom Scheitel bis zu den Zehen und älter als dreihundert Jahre
 - Luchse und Pumas folgten ihm wie anderen Leuten die Hunde, und was er im Wald erlegt, das esse er
 - Wenn der Föhn durchs Tal geht, sollen unten die Fensterscheiben von seinem Brüllen klirren; nachts sollen zwischen den Bäumen seine Augen gelb leuchten, und seine Spuren im Schnee seien so groß wie Schneeschuhe
 - Wer ihm begegne, komme nicht zurück
