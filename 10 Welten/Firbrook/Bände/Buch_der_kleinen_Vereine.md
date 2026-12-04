@@ -296,7 +296,7 @@ Die Warteliste ist drei Jahre lang. In Gartenfeld sagt man, eine Parzelle bekomm
 | **Ort** | Gewässer: Firwater außerhalb des Nationalparks, Mühlkanal, die drei Weiher am Talrand und der Miner's Lake; Treffen im Gasthaus Zum Netz |
 | **Vorsitz** | **Sidonie Metcalfe** (54), Tante von Tjark Eriksson; stand zwanzig Jahre mit ihrem Mann am Ofen der Räucherei und hat Tjark das Räuchern beigebracht, bevor er sie übernahm. Das Rezept für die Späne kennt außer Tjark nur sie. Heute angelt sie nur noch, nimmt den Verein aber genauso ernst wie früher den Ofen |
 | **Was er tut** | Pacht und Pflege der Gewässer; setzt jedes Frühjahr Saiblinge und Forellen ein; Fischereikurse für die Prüfung; Uferputz; Jugendgruppe am Mühlkanal |
-| **Feste Termine** | Anfischen im April; Uferputz im Mai; Königsfischen im September |
+| **Feste Termine** | Anfischen im April; Uferputz im Mai; Königsfischen im September an der Flussschleife der Firwater am Wiekenahorn |
 
 Der Verein lebt mit einem Ehrenmitglied, das keine Mitgliedschaft braucht: Knud Ingwersen, der letzte Fischer der Wiek, darf mit Reuse fischen, was sonst keiner darf. Beim Königsfischen sitzt er am Ufer und sagt nichts, und wer gewinnt, bringt ihm den Fisch zum Ansehen.
 

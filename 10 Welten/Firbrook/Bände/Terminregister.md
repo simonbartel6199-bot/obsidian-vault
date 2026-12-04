@@ -265,7 +265,7 @@
 | Liederabend zu Samhain | Ende Oktober *(Tag offen)* | Saal der Stadtpfeifer, Musikschule (ST-18) | Gälische Gesellschaft Firbrook | Buch der kleinen Vereine |
 | Premiere des Herbststücks der Laienbühne | im Herbst *(Tag offen)* | Festsaal der Burg | Laienbühne Firbrook | Buch der kleinen Vereine |
 | Erntedank mit Preis für den schwersten Kürbis | im Oktober *(Tag offen)* | Kleingärten in Gartenfeld | Kleingartenverein Firbrook | Buch der kleinen Vereine |
-| Königsfischen | im September *(Tag offen)* | Firwater *(Abschnitt offen)* | Angelverein Firwater | Buch der kleinen Vereine |
+| Königsfischen | im September *(Tag offen)* | Flussschleife der Firwater am Wiekenahorn, Ende des Bootswegs, Außengebiet West | Angelverein Firwater | Buch der kleinen Vereine |
 | Honigmarkt mit Honigprämierung | im September *(Tag offen)* | Obstgarten des Klosters, Klosterbrunn | Imkerverein Firbrook und Tal | Buch der kleinen Vereine |
 | Erntedank mit Erntedankkranz | im Oktober *(Tag offen)* | Kathedrale | Landfrauen Firbrook und Tal | Buch der kleinen Vereine |
 
