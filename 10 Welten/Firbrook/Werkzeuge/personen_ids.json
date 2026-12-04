@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1020,
+ "naechste": 1023,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -10196,8 +10196,38 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Älteste, Kinder, Jugend und Familien"
+  },
+  {
+   "id": "FB-P-01020",
+   "seit": "2026-12-05",
+   "name": "Allen Chapman",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Allen Chapman.md",
+   "geburtsjahr": 1958,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Ältester, Vorsitz des Gemeinderats"
+  },
+  {
+   "id": "FB-P-01021",
+   "seit": "2026-12-05",
+   "name": "Klaudia Young",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Klaudia Young.md",
+   "geburtsjahr": 1960,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Älteste, Kasse und Gebäude"
+  },
+  {
+   "id": "FB-P-01022",
+   "seit": "2026-12-05",
+   "name": "Leon Bryant",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Leon Bryant.md",
+   "geburtsjahr": 1992,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Ältester, Kinder, Jugend und Familien"
   }
  ],
  "weltjahr": 2026,
- "stand": "2026-12-04"
+ "stand": "2026-12-05"
 }

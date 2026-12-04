@@ -27,7 +27,7 @@ Die Felder der Unterstadt um die kleine Feldkirche sind geblieben, als Wiesen, W
 - Gliederung: innerhalb des Aubry-Rings das Fachwerkviertel in Rot und Weiß mit der Feldkirche und der Hauptwache am Aubry-Ring; außerhalb die Holzhäuser in Rot, Weiß, Gelb und Blau zwischen Ziegen- und Schafweiden; am Ostrand Stadion und Festwiese mit dem Monument der Totenmatten
 
 ## Verbunden mit
-- angrenzend: [[Neustadt]] · [[Gartenfeld]] · [[Unterstadt]] · [[Konrad Gebhardt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]] · [[Adventszirkus]] · [[Lichter an den Pestgräbern]]
+- angrenzend: [[Neustadt]] · [[Gartenfeld]] · [[Unterstadt]] · [[Konrad Gebhardt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]] · [[Adventszirkus]] · [[Lichter an den Pestgräbern]] · [[Allen Chapman]]
 - Teilgebiete: [[Festwiese (Kirchacker)]] · [[Wohngebiet Kirchacker innen]] · [[Wohngebiet Kirchacker außen]]
 - Straßen und Plätze: [[Atepomarosstraße]] · [[Aubry-Ring]] · [[Bjarnasonweg]] · [[Cadocplatz]] · [[Eannaplatz]] · [[Gebhardtring]] · [[Iantumarosstraße]] · [[Isabeaustraße]] · [[Landfriedenstraße]] · [[MacIverstraße]] · [[MacLachlanstraße]] · [[Maletstraße]] · [[Merfynstraße]] · [[Muirnes Trift]] · [[Peverelstraße]] · [[Senovirastraße]] · [[Senovirosstraße]] · [[Togirixstraße]] · [[Totenmattenstraße]] · [[Ó-Floinn-Straße]]
 - Organisationen: [[Firbrook Athletic 1900]] · [[Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke]]
@@ -63,6 +63,8 @@ Die Felder der Unterstadt um die kleine Feldkirche sind geblieben, als Wiesen, W
 - [[Stadtband]]
   - [[Stadtband#Kirchacker — Bebauung]]
   - [[Stadtband#Kirchacker]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#Die Feldkirche in Kirchacker (Entwurf, Teilstück)]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#Zu Kirchacker: die Feuerwehr vor dem Tor]]
 - [[Viertelband_Gartenfeld]]

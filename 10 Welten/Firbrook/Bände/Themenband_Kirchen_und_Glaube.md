@@ -71,6 +71,16 @@ Evangelische Pfarrkirche von Gartenfeld (GF ST-24, Proinsiasplatz 1); Küsterin 
 
 **Wibke Regan (36), Älteste, Kinder, Jugend und Familien** — Erzieherin; leitet den Kindergottesdienst und das Krippenspiel an Heiligabend, bei dem jedes Jahr ein Gartenfelder Schaf mitspielt.
 
+### Die Feldkirche in Kirchacker *(Entwurf, Teilstück)*
+
+Evangelische Pfarrkirche von Kirchacker, die kleinste Kirche der Stadt (GF ST-43); Pfarrerin Tabea Reinhardt, Küster Éamonn Kearney.
+
+**Allen Chapman (68), Ältester, Vorsitz des Gemeinderats** — Bauer auf einem der letzten Höfe am Rand von Kirchacker; seine Familie sitzt seit Generationen im Gemeinderat. Erinnert in jeder Sitzung daran, dass die Bauern die Kirche gebaut haben und nicht die Stadt.
+
+**Klaudia Young (66), Älteste, Kasse und Gebäude** — Kassenwartin seit dreißig Jahren; hat die kleinste Kirche der Stadt nie in die roten Zahlen kommen lassen und ist stolz darauf.
+
+**Leon Bryant (34), Ältester, Kinder, Jugend und Familien** — Jugendtrainer; leitet die Jugendgruppe im Gemeindehaus und hält mit den Konfirmanden im Sommer ein Fußballturnier gegen die Gärtnerkirche.
+
 ## 6 · Die Freie evangelische Gemeinde *(offen)*
 
 Die weiße Kirche am Steinarplatz (GF ST-28) baute um 1170 der Fischer Steinar, und sie gehörte nie einer Gemeinde, sondern den Fischerfamilien selbst; ein Priester kam nur zu Taufen, Hochzeiten und Beerdigungen. In den 1990er-Jahren gründet sich die Freie evangelische Gemeinde, eine junge Gemeinde mit vielen Familien aus der Bunten Reihe, und die Familien überlassen ihr die Kirche. Die Küsterin der Familien, Margaret Wainwright, behält die Schlüssel.

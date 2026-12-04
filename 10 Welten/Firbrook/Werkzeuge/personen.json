@@ -12857,6 +12857,51 @@
   "art": "prosa"
  },
  {
+  "name": "Allen Chapman",
+  "alter": 68,
+  "rolle": "Ältester, Vorsitz des Gemeinderats",
+  "text": "Bauer auf einem der letzten Höfe am Rand von Kirchacker; seine Familie sitzt seit Generationen im Gemeinderat. Erinnert in jeder Sitzung daran, dass die Bauern die Kirche gebaut haben und nicht die Stadt.",
+  "band": "Themenband_Kirchen_und_Glaube",
+  "abschnitt": "Die Feldkirche in Kirchacker *(Entwurf, Teilstück)*",
+  "kopf": [
+   "Themenband Kirchen und Glaube *(Entwurf)*",
+   "5 · Die evangelischen Gemeinden *(offen)*",
+   "Die Feldkirche in Kirchacker *(Entwurf, Teilstück)*"
+  ],
+  "zeile": 78,
+  "art": "prosa"
+ },
+ {
+  "name": "Klaudia Young",
+  "alter": 66,
+  "rolle": "Älteste, Kasse und Gebäude",
+  "text": "Kassenwartin seit dreißig Jahren; hat die kleinste Kirche der Stadt nie in die roten Zahlen kommen lassen und ist stolz darauf.",
+  "band": "Themenband_Kirchen_und_Glaube",
+  "abschnitt": "Die Feldkirche in Kirchacker *(Entwurf, Teilstück)*",
+  "kopf": [
+   "Themenband Kirchen und Glaube *(Entwurf)*",
+   "5 · Die evangelischen Gemeinden *(offen)*",
+   "Die Feldkirche in Kirchacker *(Entwurf, Teilstück)*"
+  ],
+  "zeile": 80,
+  "art": "prosa"
+ },
+ {
+  "name": "Leon Bryant",
+  "alter": 34,
+  "rolle": "Ältester, Kinder, Jugend und Familien",
+  "text": "Jugendtrainer; leitet die Jugendgruppe im Gemeindehaus und hält mit den Konfirmanden im Sommer ein Fußballturnier gegen die Gärtnerkirche.",
+  "band": "Themenband_Kirchen_und_Glaube",
+  "abschnitt": "Die Feldkirche in Kirchacker *(Entwurf, Teilstück)*",
+  "kopf": [
+   "Themenband Kirchen und Glaube *(Entwurf)*",
+   "5 · Die evangelischen Gemeinden *(offen)*",
+   "Die Feldkirche in Kirchacker *(Entwurf, Teilstück)*"
+  ],
+  "zeile": 82,
+  "art": "prosa"
+ },
+ {
   "name": "Seonaid Whitaker",
   "alter": 52,
   "rolle": "Geschäftsführerin",
