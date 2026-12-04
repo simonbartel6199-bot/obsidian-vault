@@ -54,7 +54,7 @@
 | **Gegründet** | 1848 |
 | **Mitglieder** | rund 2.400, nach Mitgliedern der zweitgrößte Verein der Stadt hinter Firbrook Athletic |
 | **Ort** | Dreifeldhalle und Sportplatz der MacCorquodale-Schulen (GF ST-27), Hallenbad und Freibad (GF ST-36); keine eigene Halle |
-| **Vorsitz** | *(offen)* |
+| **Vorsitz** | **Morgane Gittins** (42), Grundschullehrerin in der Fischerwiek, im Verein großgeworden, früher Übungsleiterin im Kinderturnen; gewählt, damit der Verein jünger wird |
 | **Abteilungen** | Turnen und Gymnastik, Kinderturnen, Leichtathletik, Schwimmen, Volleyball, Basketball, Badminton, Tischtennis, Tanz, Gesundheits- und Seniorensport |
 | **Feste Termine** | Schauturnen im Frühjahr in der Dreifeldhalle; Sportabzeichentag im Sommer auf dem Sportplatz; Weihnachtsturnen der Kinder im Advent |
 

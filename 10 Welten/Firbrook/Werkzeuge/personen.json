@@ -5882,6 +5882,21 @@
   "art": "prosa"
  },
  {
+  "name": "Morgane Gittins",
+  "alter": 42,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "TV Firbrook 1848",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 2 · Sport",
+   "TV Firbrook 1848"
+  ],
+  "zeile": 57,
+  "art": "zelle"
+ },
+ {
   "name": "Ivy Cormier",
   "alter": 49,
   "rolle": "Hauptbrandmeisterin",

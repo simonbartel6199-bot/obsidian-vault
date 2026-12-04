@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 988,
+ "naechste": 989,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -9875,6 +9875,16 @@
    "zeit": "2019–2026 (Jahreszahlen in den Fundstellen)",
    "status": "aktiv",
    "rolle": "Hauptrundensieger 2025/26, Aus im Halbfinale gegen den späteren Meister; Trennung von Cheftrainer Dale Fournier (2019–20"
+  },
+  {
+   "id": "FB-P-00988",
+   "seit": "2026-12-04",
+   "name": "Morgane Gittins",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Morgane Gittins.md",
+   "geburtsjahr": 1984,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vorsitz"
   }
  ],
  "weltjahr": 2026,
