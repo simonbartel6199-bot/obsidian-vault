@@ -4628,6 +4628,8 @@ Stufe C: 4 · Stufe E: 1 · zusammen 5 Einträge.
 | ST-60 | Kurhotel | A | Stadt, Klosterbrunn |
 | ST-61 | Lokschuppen mit Drehscheibe am Bahnhof | B | Stadt, Gartenfeld |
 | ST-62 | Stadtverwaltung | A | Stadt, Klosterbrunn |
+| ST-63 | Grand Hôtel de la Gare | B | Stadt, Gartenfeld |
+| ST-64 | Trainingszentrum Firbrook Athletic | B | Stadt, Unterstadt |
 | ST-65 | Spital der Nuala | A | Stadt, Neustadt |
 | DK-01 | Das Bergdorf mit seinen Bauernhöfen | E | Glenhaven, Ortslage |
 | DK-02 | Kirche mit Kirchhof | C | Glenhaven, Ortslage |
