@@ -25,12 +25,11 @@ tags: [firbrook, stichwort, person, entwurf]
 - Nur hat ihn noch nie jemand gesehen oder gehört, und keiner von denen, die davon erzählen, war selbst dabei. *Wie es ist:* Steven Krapp ist 1,30 m groß
 - Er hat eine Glatze, dafür einen wilden Bart, und über der Augenbraue sitzt eine tätowierte Krone; auch Hände und Finger sind tätowiert, die Bilder längst verblasst
 - Er trägt Jeans und Hemd und den Schlüsselbund an einer Kette immer um den Hals
-- Er spricht leise, etwas zu hoch und mit einem Lispeln
-- Er hat Schuhgröße 35 und schlurft in der Hütte in karierten Filzpantoffeln herum
-- Er ist stark kurzsichtig, und sobald es dämmert, hält er jeden Schatten am Fenster für ein Eichhörnchen; vor Eichhörnchen aber hat er Angst, und darum brennt bei ihm die ganze Nacht ein Nachtlicht
+- Er ist stark kurzsichtig und spricht leise, etwas zu hoch und mit einem Lispeln
+- Er hat Schuhgröße 35, schlurft in der Hütte in karierten Filzpantoffeln herum und schläft nie ohne Nachtlicht
 - Fleisch isst er nicht, er ist Veganer
-- Mit ihm leben der Chihuahua Napoleon und acht Katzen, Europäisch und Britisch Kurzhaar
-- Mit einer von ihnen, Barry, spricht er wie mit einem Menschen, und die beiden führen lange Gespräche
+- Mit ihm leben der Chihuahua Napoleon und acht Katzen, Europäisch und Britisch Kurzhaar; vor Eichhörnchen dagegen hat er Angst
+- Mit einer der Katzen, Barry, spricht er wie mit einem Menschen, und die beiden führen lange Gespräche
 - Sind sie allein, antwortet Barry in ganzen Sätzen, widerspricht ihm auch und hat dabei meist die besseren Argumente; ist jemand anderes dabei, miaut sie nur
 
 ## Verbunden mit
