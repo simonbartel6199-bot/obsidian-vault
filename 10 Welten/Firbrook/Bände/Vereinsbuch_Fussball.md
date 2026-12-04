@@ -383,6 +383,34 @@ Die Stehtribüne in der Ostkurve, innen hinter der gläsernen Ostfassade des Sta
 - **Schweigeminute:** beim ersten Heimspiel im Winter, für die Toten des Seilbahnunglücks von 1994 (siehe Kapitel 2).
 - **Whiteout Game:** siehe Kapitel 3 und Terminregister.
 
+### Stimmung bei Heimspielen
+
+**Der Grundton.** Firbrook ist kein Publikum, das unterhalten werden will, sondern eines, das mitspielt. Der Verein der Eisenbahner verlangt von seiner Mannschaft Arbeit: Wer rennt, grätscht und nicht aufgibt, wird getragen, auch bei einer Niederlage. Fehler verzeiht das Stadion, fehlenden Einsatz nicht. Gegner sprechen vom **„Kessel am Kirchacker“**: Die steilen Ränge reichen bis an den Rasen, das Hängedach wirft den Schall zurück aufs Feld, und auf dem Platz verstehen die Spieler ihr eigenes Wort nicht. Wer unten am Zaun steht, spürt die Trommeln im Brustkorb und die Sprünge der Kurve in den Stufen.
+
+**Die Kurve und ihre Lieder.** Die Ostkurve singt neunzig Minuten. Die Vorsänger der Lanternmen stehen mit dem Megafon auf dem Zaun, mit dem Rücken zum Spiel. Sie lesen den Verlauf in den Gesichtern der Kurve und wählen danach die Lieder: lange, gleichmäßige Dauergesänge, die sich über Minuten wiederholen, kurze Schlachtrufe nach einer Grätsche, Klatschrhythmen, die langsam beginnen und immer schneller werden, und Lieder zum Springen, bei denen die ganze Kurve auf und ab geht und die Fahnen über den Köpfen wogen. Die Trommeln geben den Takt, große rote und schwarze Schwenkfahnen bewegen sich vor dem Glas der Ostfassade. Manche Lieder bleiben in der Kurve, andere wandern über die Tribünen, bis das ganze Stadion mitsingt. Die Hymne singt das Stadion nur zu festen Momenten: vor dem Anpfiff und nach einem Sieg.
+
+**Vor dem Anpfiff.** Das Stadion füllt sich früh, die Ostkurve ist eine Stunde vor dem Spiel voll. Die Kurve singt sich mit den alten Liedern warm, auf den Tribünen hört man erst zu, dann klatschen die ersten mit. Beim Aufwärmen wird jeder eigene Spieler einzeln mit seinem Namen gerufen. Bei der Aufstellung nennt der Stadionsprecher die Vornamen, das Stadion brüllt die Nachnamen. Die Spieler des Gegners verliest er unter Pfiffen. Dann das Einlaufritual mit der Laterne und die Hymne mit erhobenen Schals. In der kurzen Stille nach dem letzten Refrain pfeift der Schiedsrichter an, und der Lärm bricht los.
+
+**Die erste Halbzeit.** Die Kurve singt durch, die Tribünen gehen mit dem Spiel. Gefeiert wird nicht nur das Tor. Eine gewonnene Grätsche bekommt einen eigenen Schrei, ein erkämpfter Einwurf Beifall, eine Ecke für Firbrook fast den Jubel eines halben Tors, und die Tribünen stehen auf, wenn der Ball in den Strafraum fliegt. Bei jedem Angriff des Gegners wird es lauter statt leiser: Pfiffe bei jedem Ballkontakt, Gebrüll in jeden Zweikampf, ein langes Raunen, wenn der Ball knapp vorbeigeht. Läuft es zäh, wird die Kurve nicht leiser, sondern trotziger.
+
+**Die Halbzeit.** Die Kurve setzt sich auf die Stufen, die Leute holen Luft, Bier und Pies, die Tribünen reden über das Spiel. Führt Firbrook, wird die Mannschaft mit Beifall in die Kabine geschickt. Liegt sie zurück, singt die Ostkurve beim Weg in die Kabine weiter, als Zeichen, dass sie bleibt.
+
+**Die zweite Halbzeit.** Jetzt wird es dichter. Die Kurve nimmt die Tribünen immer öfter mit, die Lieder werden kürzer und härter, und das Stadion klingt zunehmend wie eine einzige Stimme. Je knapper das Spiel, desto weniger sitzt noch jemand. Liegt Firbrook zurück, wird es nicht stiller, sondern lauter, Minute um Minute.
+
+**Die Schlussphase.** Steht es eng, steht das ganze Stadion. Jeder Ballgewinn wird bejubelt, jeder Abstoß des Gegners ausgepfiffen, jedes Zeitspiel mit einem Pfeifkonzert bestraft. Die Kurve singt ohne Pause, die Tribünen klatschen den Takt. Auf den Rängen erzählen die Älteren von späten Toren früherer Jahrzehnte, als hätten sie selbst dort gestanden. Führt Firbrook, zählt das Stadion die Nachspielzeit laut herunter.
+
+**Wechselgesang.** Die Ostkurve ruft „Firbrook!“, Haupttribüne, Gegentribüne und Westkurve antworten „Athletic!“, erst nacheinander, dann alle zusammen, bis die Ostkurve das Zeichen zum Ende gibt.
+
+**Choreografien.** Zu den großen Spielen verwandelt die Fanabteilung die Ostkurve vor dem Anpfiff in ein Bild aus Pappen, Fahnen und Bannern, beim Derby oft über das ganze Stadion. Die Vorbereitung dauert Wochen. Wer in der Kurve steht, hält seine Pappe hoch, ohne das Bild selbst zu sehen.
+
+**Gegner und Schiedsrichter.** Der Gegner bekommt keinen Frieden, aber Anstand. Verletzt sich ein Spieler, wird es still, und wird er vom Platz getragen, gibt es Beifall. Ein Gegner, der groß gespielt hat, wird beim Abgang beklatscht. Den Schiedsrichter begleitet jede Entscheidung gegen Firbrook mit einem Pfeifkonzert, jede strittige mit Sprechchören.
+
+**Die Stille.** Bei der Schweigeminute für die Toten von 1994 schweigt das ganze Stadion, auch die Gästekurve. Am Ende steht Beifall.
+
+**Nach dem Abpfiff.** Die Mannschaft geht nach jedem Heimspiel zur Ostkurve, auch nach Niederlagen. Nach einem Sieg singt die Kurve mit den Spielern die Hymne noch einmal und feiert sie mit ihren Liedern, bis die Ordner das Licht dimmen. Nach einer Niederlage, in der gekämpft wurde, gibt es Beifall und aufmunternde Gesänge. Nach einer, in der nicht gekämpft wurde, pfeift die Kurve, und die Spieler hören es sich an.
+
+**Der Spieltag in der Stadt.** Schon am Vormittag hängen rot-schwarze Schals in den Fenstern der Altstadt und Fahnen an den Pubs. Die Lanternmen und viele Fanclubs treffen sich im Crooked Lantern am Bahnhof. Zwei Stunden vor dem Anpfiff ziehen sie gemeinsam zu Fuß über die Senovirastraße zum Kirchacker, mit Trommeln und Fahnen voran, und wer an der Straße steht, schließt sich an. Aus den Dörfern kommen die Fans mit Sonderzügen und Bussen. Nach einem Sieg hört man die Gesänge bis in die Nacht aus den Pubs der Unterstadt.
+
 ### Das Derby gegen Kilbrannan
 
 - **Name:** „Derby der Pässe“, nach den Bergpässen zwischen den beiden Städten; in Kilbrannan sagt man nur „das Spiel“.

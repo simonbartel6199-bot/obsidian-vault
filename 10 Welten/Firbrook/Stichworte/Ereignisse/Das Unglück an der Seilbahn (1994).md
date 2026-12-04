@@ -43,6 +43,7 @@ Unglück an der Seilbahn: Eine Gondel stürzt ab, sechs Tote
 - [[Vereinsbuch_Fussball]]
   - [[Vereinsbuch_Fussball#Weitere Stationen]]
   - [[Vereinsbuch_Fussball#Lieder und Rituale]]
+  - [[Vereinsbuch_Fussball#Stimmung bei Heimspielen]]
   - [[Vereinsbuch_Fussball#Zeitleiste]]
 - [[Vorbildband]]
   - [[Vorbildband#4 · Bauwerke]]
