@@ -340,6 +340,8 @@ Ole Ek und Franz Ohse stellen beim Käsepreis ihre Laibe so weit auseinander, wi
 | **Gegründet** | 1952 |
 | **Mitglieder** | rund 140, aus den Höfen, den Dörfern und längst auch aus der Stadt |
 | **Ort** | Treffen reihum in den Dorfgemeinschaftshäusern; im Advent der Stand auf dem Weihnachtsmarkt |
-| **Vorsitz** | **Valerie Butler** (41) |
+| **Vorsitz** | **Valerie Butler** (41), Bäuerin auf einem Milchviehhof im Vorland |
 | **Was sie tun** | Kurse für Einkochen, Brot und Kränze; Vorträge; Ausflüge; der Erntedankkranz; im Advent Plätzchen- und Stollenverkauf für einen guten Zweck |
 | **Feste Termine** | Erntedank im Oktober; Adventsstand auf dem Weihnachtsmarkt |
+
+Valerie Butler hat den Hof von ihrem Mann übernommen, als er lieber Lkw fahren wollte. Den Erntedankkranz bindet sie jedes Jahr allein und lässt niemanden zusehen.
