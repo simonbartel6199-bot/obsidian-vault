@@ -12,6 +12,7 @@ from personen_ids import Register, WELTJAHR
 REG=Register()
 BANDORT={'Ortsband_Glenhaven':'Glenhaven','Ortsband_Neelville':'Neelville','Ortsband_Candlewick':'Candlewick','Viertelband_Altstadt':'Neustadt','Viertelband_Gartenfeld':'Gartenfeld','Viertelband_Nord':'Unterstadt','Viertelband_Nordwest':'Klosterbrunn','Viertelband_Ost':'Kirchacker','Viertelband_West':'Fischerwiek'}
 ORTBAND={'Buch_der_Menschen_Firbrook','Buch_der_Menschen_Doerfer'}
+OHNE_VIERTEL={'Im Wald an der Passstraße West'}   # Abschnitte, die für sich allein stehen und kein Viertel sind
 def clean(h): 
     h=re.sub(r'\s*\*\((?:Entwurf|offen)\)\*','',h); return h.replace('**','').replace('*','').strip()
 # Leise Verbindungen je Abschnitt
@@ -60,7 +61,7 @@ for name,ps in by.items():
         falsch=[p for p in ps if p['alter']!=GILT_ALTER[name][0]]; alters=[GILT_ALTER[name][0]]
     viertel=[]; orgs=[]
     for p in ps:
-        if p['band'] in ORTBAND and len(p['kopf'])>1: viertel.append(clean(p['kopf'][1]))
+        if p['band'] in ORTBAND and len(p['kopf'])>1 and clean(p['kopf'][1]) not in OHNE_VIERTEL: viertel.append(clean(p['kopf'][1]))
         orgs+=orgs_von(p)
         if p['band'] in BANDORT: viertel.append(BANDORT[p['band']])
     for p in ps:
