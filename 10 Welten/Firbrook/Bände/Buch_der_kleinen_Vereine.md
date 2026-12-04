@@ -28,7 +28,7 @@
 | 10 | Gälische Gesellschaft Firbrook | Kultur und Brauchtum | Altstadt, Musikschule | Kapitel 3 |
 | 11 | Firbrook Pipe Band | Kultur und Brauchtum, Musik; Abteilung der Gälischen Gesellschaft | Altstadt, Musikschule | Kapitel 3 |
 | 12 | Ritterschaft vom Burghügel | Kultur und Brauchtum | Unterstadt, Burg | Kapitel 3 |
-| 13 | Laienbühne | Kultur und Brauchtum | *(offen)* | *(offen)* |
+| 13 | Laienbühne Firbrook | Kultur und Brauchtum | Unterstadt, Burg | Kapitel 3 |
 | 14 | Turmverein | Kultur und Brauchtum; Erhaltung des Roten Turms, gegründet in den 1890er-Jahren | Altstadt | Gebäudeführer |
 | 15 | Grubenverein Candlewick | Kultur und Brauchtum; betreibt das Schaubergwerk, Vorsitzende Ruth MacEachern; richtet den Lichterzug zur Mettenschicht aus | Candlewick | Buch der Menschen Dörfer, Terminregister |
 | 16 | Kleingartenverein | Natur und Land | *(offen)* | *(offen)* |
@@ -227,3 +227,17 @@ Das Ehrengericht hat in den letzten Jahren unter anderem verhandelt: eine Gürte
 Briefe an die Stadt richtet der Orden „an den Vogt“, gesiegelt mit rotem Wachs. Die Stadtverwaltung beantwortet sie seit Jahren per E-Mail, was der Orden jedes Mal im Protokoll vermerkt.
 
 In der Unterstadt sagt man, dass seit 1290 keine Fehde mehr im Tal begonnen hat. Der Orden sagt, das liege an ihm.
+
+### Laienbühne Firbrook
+
+| | |
+|---|---|
+| **Name** | Laienbühne Firbrook, im Tal nur „die Bühne“ |
+| **Gegründet** | 1948 |
+| **Mitglieder** | rund 80, davon 30 auf der Bühne, der Rest hinter ihr, an der Kasse und am Buffet |
+| **Ort** | Festsaal der Burg, gemietet von der Stiftung der Burgherren; Kulissen im Lager der Burg |
+| **Vorsitz** | **Faustine Ricci** (42), Deutschlehrerin; führt Regie und schreibt die Mundartfassungen |
+| **Was er tut** | ein Lustspiel im Frühjahr, ein ernstes Stück im Herbst, im Advent das Krippenspiel für Kinder; spielt Mundart des Tals, wenn ein Stück es zulässt |
+| **Feste Termine** | Premiere im Frühjahr; Premiere im Herbst; Krippenspiel an den Adventswochenenden |
+
+Die Bühne spielt seit Jahrzehnten vor ausverkauftem Saal, weil jeder im Tal jemanden kennt, der mitspielt. Zwischen ihr und der Ritterschaft gibt es einen Frieden, den der Festsaal und der Terminkalender der Stiftung erzwingen.

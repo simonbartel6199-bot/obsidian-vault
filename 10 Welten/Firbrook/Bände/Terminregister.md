@@ -163,6 +163,7 @@
 | Silvesterlauf auf dem Bootsweg | 31. Dezember *(Uhrzeit offen)* | Fischerwiek, Bootsweg | Laufclub Wiek | Buch der kleinen Vereine |
 | Luciafest mit Lichterkronen und Gesang | 13. Dezember | Fischerwiek *(Ort offen)* | Norden-Verein Wiek | Buch der kleinen Vereine |
 | Nachtwache und Ritterschlag | längste Nacht, 21. Dezember | Kapelle der Burg | Ritterschaft vom Burghügel | Buch der kleinen Vereine, BWB Burg |
+| Krippenspiel der Laienbühne | an den Adventswochenenden | Festsaal der Burg | Laienbühne Firbrook | Buch der kleinen Vereine |
 
 ### Winter
 
@@ -196,6 +197,7 @@
 | Obstblüte | Mitte Mai im Tal, auf der Burg eine Woche später | Dörfer, Burg | — | NK, BWB Burg 3.21 |
 | Schauturnen | im Frühjahr *(Tag offen)* | Dreifeldhalle der MacCorquodale-Schulen (ST-27) | TV Firbrook 1848 | Buch der kleinen Vereine |
 | Anrudern | im Mai, wenn das Schmelzwasser abgeflossen ist *(Tag offen)* | Bootshaus an der Firwater | Ruderclub Firwater | Buch der kleinen Vereine |
+| Premiere des Lustspiels der Laienbühne | im Frühjahr *(Tag offen)* | Festsaal der Burg | Laienbühne Firbrook | Buch der kleinen Vereine |
 
 ### Sommer
 
@@ -245,6 +247,7 @@
 | Abrudern mit Bootstaufe | im Oktober *(Tag offen)* | Bootshaus an der Firwater | Ruderclub Firwater | Buch der kleinen Vereine |
 | Hüttenschluss mit Bergmesse | im September *(Tag offen)* | Karseehütte (ST-50) | Bergsteigerverein Firbrook | Buch der kleinen Vereine |
 | Liederabend zu Samhain | Ende Oktober *(Tag offen)* | Saal der Stadtpfeifer, Musikschule (ST-18) | Gälische Gesellschaft Firbrook | Buch der kleinen Vereine |
+| Premiere des Herbststücks der Laienbühne | im Herbst *(Tag offen)* | Festsaal der Burg | Laienbühne Firbrook | Buch der kleinen Vereine |
 
 ---
 

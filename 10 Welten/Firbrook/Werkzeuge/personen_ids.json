@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 999,
+ "naechste": 1000,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -9982,6 +9982,16 @@
    "name": "Tristan Lacroix",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Tristan Lacroix.md",
    "geburtsjahr": 1982,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vorsitz"
+  },
+  {
+   "id": "FB-P-00999",
+   "seit": "2026-12-04",
+   "name": "Faustine Ricci",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Faustine Ricci.md",
+   "geburtsjahr": 1984,
    "zeit": null,
    "status": "aktiv",
    "rolle": "Vorsitz"

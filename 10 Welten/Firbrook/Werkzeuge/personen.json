@@ -6063,6 +6063,21 @@
   "art": "zelle"
  },
  {
+  "name": "Faustine Ricci",
+  "alter": 42,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Laienbühne Firbrook",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 3 · Kultur und Brauchtum",
+   "Laienbühne Firbrook"
+  ],
+  "zeile": 239,
+  "art": "zelle"
+ },
+ {
   "name": "Ivy Cormier",
   "alter": 49,
   "rolle": "Hauptbrandmeisterin",

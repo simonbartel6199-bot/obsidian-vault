@@ -1269,6 +1269,8 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 
 ### 3.17 · Festsaal mit Vorhalle
 
+**Laienbühne Firbrook.** Die Bühne mietet den Festsaal von der Stiftung für ihre beiden Stücke im Jahr und das Krippenspiel im Advent; ihre Kulissen lagern auf der Burg.
+
 *Plan: `Burg_Detail_16_Festsaal.svg`, **1 : 50**: Vorhalle, Saal, Musikantenempore, Dach. Der Festsaal steht im Nordnordosten auf der inneren Mauer. Die Langseiten liegen nach Norden (Tal) und Süden (Kernburg, Portal), die Giebel nach Westen (Empore, Gang von Wohnturm 4) und Osten (Kamin). Im Plan liegt Norden oben. Alle Höhen gelten ab dem Boden der Vorhalle. Station 14 der Ausstellung (4.1).*
 
 **Grundsatz.** Der Saal ist so erhalten, wie er gebaut wurde, ganz im spätgotischen Zustand und überall farbig: Boden, Wände, Fenster und Decke sind reich verziert. Das Licht kommt aus Kronleuchtern und Wandleuchtern; heute ist alles elektrisch, sieht aber aus wie damals. Was die Bilder, Wappen und Teppiche im Einzelnen zeigen, ist *(offen)*.
