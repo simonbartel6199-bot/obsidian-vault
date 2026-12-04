@@ -44,6 +44,7 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Organisationsband_Rettungsdienst#13 · Verhältnis zu anderen Organisationen]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#SC Firbrook]]
+  - [[Buch_der_kleinen_Vereine#Bergsteigerverein Firbrook]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-52 · Schutzhütten · E]]
 - [[Organisationsband_Feuerwehr]]

@@ -19,7 +19,7 @@ Baujahr 1934 · Rustikalstil der Nationalparkbauten, Rundholz auf Feldstein · a
 
 ## Stichworte
 - 1934 · Die Hütte: Die Bergführerin Mhairi Galbraith baut sie mit Freunden am Ufer, als Unterkunft für Bergsteiger.
-- Heute: Hütte mit Lager und Gaststube, im Sommer bewirtschaftet.
+- Heute: Hütte mit Lager und Gaststube, im Sommer bewirtschaftet; gehört dem Bergsteigerverein Firbrook.
 - Umfang: 1 Hütte der Kategorie II am Ufer des Blauen Karsees, mit Unterkunft und Gaststube.
 - Grundriss und Maße: Grundfläche 25 × 15 m.
 - Wand und Dach: Geschälte Fichtenstämme, die Stammenden vorstehend; der Kamin aus grobem Feldstein außen an der Rückseite, mächtig und bis über den First.
@@ -32,3 +32,8 @@ Baujahr 1934 · Rustikalstil der Nationalparkbauten, Rundholz auf Feldstein · a
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-50 · Karseehütte · E]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Bergsteigerverein Firbrook]]
+- [[Terminregister]]
+  - [[Terminregister#Sommer]]
+  - [[Terminregister#Herbst]]

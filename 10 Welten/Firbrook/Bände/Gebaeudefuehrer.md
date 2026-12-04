@@ -3977,7 +3977,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 
 **Geschichte**
 - **1934 · Die Hütte:** Die Bergführerin Mhairi Galbraith baut sie mit Freunden am Ufer, als Unterkunft für Bergsteiger.
-- **Heute:** Hütte mit Lager und Gaststube, im Sommer bewirtschaftet.
+- **Heute:** Hütte mit Lager und Gaststube, im Sommer bewirtschaftet; gehört dem Bergsteigerverein Firbrook.
 
 **Umfang.** **1 Hütte der Kategorie II** am Ufer des Blauen Karsees, mit Unterkunft und Gaststube. Ein zweigeschossiger Rundholzbau mit steilem Dach und vielen Gauben, an der Rückseite ein eingeschossiger Küchenflügel, an der Seeseite eine Veranda.
 

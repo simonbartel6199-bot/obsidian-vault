@@ -22,7 +22,7 @@
 | 4 | SC Firbrook | Sport, Wintersport | Nord, Talstation der Seilbahn | Kapitel 2 |
 | 5 | Firbrook Curling Club | Sport | Unterstadt, Arena; Klosterbrunn, Kurparkteich | Kapitel 2 |
 | 6 | Ruderclub Firwater | Sport | Außengebiet West, Ostufer der Firwater | Kapitel 2 |
-| 7 | Bergsteiger- und Hüttenverein | Sport, Hütten | *(offen)* | *(offen)* |
+| 7 | Bergsteigerverein Firbrook | Sport, Hütten | Gebirge, Karseehütte | Kapitel 2 |
 | 8 | Schachclub | Sport | *(offen)* | *(offen)* |
 | 9 | Verein für skandinavische Kultur | Kultur und Brauchtum | *(offen)* | *(offen)* |
 | 10 | Gesellschaft für gälische Kultur | Kultur und Brauchtum | *(offen)* | *(offen)* |
@@ -132,3 +132,17 @@ Der ruhigste Sport der Stadt und der älteste auf Eis. Wenn der Kurparkteich zuf
 | **Feste Termine** | Anrudern im Mai, wenn das Schmelzwasser abgeflossen ist; Abrudern im Oktober mit Bootstaufe |
 
 Ein stiller Verein am Wasser. Morgens im Nebel liegen die Boote schon auf der Firwater, bevor in der Wiek die ersten Läden öffnen.
+
+### Bergsteigerverein Firbrook
+
+| | |
+|---|---|
+| **Name** | Bergsteigerverein Firbrook |
+| **Gegründet** | 1934, von Mhairi Galbraith und den Freunden, mit denen sie die Karseehütte baute |
+| **Mitglieder** | rund 1.100 |
+| **Ort** | Karseehütte am Blauen Karsee (GF ST-50), Eigentum des Vereins |
+| **Vorsitz** | Doppelspitze: **Sian Perry** (48), Bergführerin und im Sommer Hüttenwirtin der Karseehütte, und **Tudual Hopkins** (48), Schreiner, der mit seinen Leuten jedes Jahr die Schutzhütten ausbaut |
+| **Was er tut** | betreibt die Karseehütte und hält die Schutzhütten der Kategorie I und die Biwakschachteln instand; markiert die Wege im Gebirge; Kletterkurse, Gletscherkurse, Touren für Familien; arbeitet eng mit Bergwacht und Nationalpark zusammen |
+| **Feste Termine** | Hüttenöffnung im Juni; Wegebautag im Juli; Hüttenschluss mit Bergmesse im September |
+
+Wer im Tal auf die Berge will, landet früher oder später hier. Die Älteren kennen jeden Weg, den sie selbst markiert haben, und die Hüttenwirte der Karseehütte waren fast immer Mitglieder.

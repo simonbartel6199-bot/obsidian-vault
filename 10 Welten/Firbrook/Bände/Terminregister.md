@@ -212,6 +212,8 @@
 | Johannifeier der Malteser mit Fahrzeugsegnung und Ehrungen | um den 24. Juni, Sonntag nach dem Gottesdienst | Kirche und Rettungswache | Malteser | OB RD 11 |
 | Sportabzeichentag | im Sommer *(Tag offen)* | Leichtathletik- und Breitensportstadion, Klosterbrunn | TV Firbrook 1848 | Buch der kleinen Vereine |
 | Sommerturnier der Freizeitmannschaften | im Sommer *(Tag offen)* | Leichtathletik- und Breitensportstadion, Klosterbrunn | FC Klosterbrunn | Buch der kleinen Vereine |
+| Hüttenöffnung der Karseehütte | im Juni *(Tag offen)* | Karseehütte (ST-50) | Bergsteigerverein Firbrook | Buch der kleinen Vereine |
+| Wegebautag | im Juli *(Tag offen)* | Wege im Gebirge | Bergsteigerverein Firbrook | Buch der kleinen Vereine |
 
 ### Herbst
 
@@ -231,6 +233,7 @@
 | NFL-Draft | nach dem Finale der Playoffs | *(Ort offen)* | National Football League | Ligenband 1 |
 | Skibörse | im November *(Tag offen)* | Talstation der Seilbahn (ST-46) | SC Firbrook | Buch der kleinen Vereine |
 | Abrudern mit Bootstaufe | im Oktober *(Tag offen)* | Bootshaus an der Firwater | Ruderclub Firwater | Buch der kleinen Vereine |
+| Hüttenschluss mit Bergmesse | im September *(Tag offen)* | Karseehütte (ST-50) | Bergsteigerverein Firbrook | Buch der kleinen Vereine |
 
 ---
 
