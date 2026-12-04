@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Er ist Veganer
 - Mit ihm leben der Chihuahua Napoleon und acht Katzen, Europäisch und Britisch Kurzhaar
 - Mit einer von ihnen, Barry, spricht er wie mit einem Menschen und führt lange Gespräche: Sind die beiden allein, antwortet Barry in ganzen Sätzen; ist jemand anderes dabei, miaut sie nur. *(Entwurf:)* Barry widerspricht ihm auch und hat dabei meist die besseren Argumente
-- Wovon er lebt, weiß niemand *(Entwurf:)* außer Barry, und Barry sagt es nicht
+- Wovon er lebt, weiß niemand
 
 ## Verbunden mit
 - 
