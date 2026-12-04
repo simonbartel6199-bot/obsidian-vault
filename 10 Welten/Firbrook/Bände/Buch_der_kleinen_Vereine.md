@@ -31,7 +31,7 @@
 | 13 | Laienbühne Firbrook | Kultur und Brauchtum | Unterstadt, Burg | Kapitel 3 |
 | 14 | Turmverein | Kultur und Brauchtum; Erhaltung des Roten Turms | Altstadt, Roter Turm | Kapitel 3 |
 | 15 | Grubenverein Candlewick | Kultur und Brauchtum | Candlewick, Altes Bergwerk | Kapitel 3 |
-| 16 | Kleingartenverein | Natur und Land | *(offen)* | *(offen)* |
+| 16 | Kleingartenverein Firbrook | Natur und Land | Gartenfeld, Fischerwiek | Kapitel 4 |
 | 17 | Angelverein | Natur und Land | *(offen)* | *(offen)* |
 | 18 | Imkerverein | Natur und Land | *(offen)* | *(offen)* |
 | 19 | Käsergilde | Natur und Land | *(offen)* | *(offen)* |
@@ -269,3 +269,19 @@ Ohne den Turmverein stünde der älteste Bau der Altstadt vielleicht nicht mehr.
 | **Feste Termine** | Mettenschicht und Lichterzug am dritten Advent; Saisonbeginn der Führungen im Frühjahr; Barbaratag am 4. Dezember mit dem Licht am Mundloch |
 
 Der Verein hat dem Dorf das Bergwerk zurückgegeben, diesmal ohne Silber. Wer in Candlewick aufwächst, führt irgendwann einmal eine Gruppe durch den Stollen, und fast jeder kann die elf Namen auswendig.
+
+## Kapitel 4 · Natur und Land
+
+### Kleingartenverein Firbrook
+
+| | |
+|---|---|
+| **Name** | Kleingartenverein Firbrook |
+| **Gegründet** | 1919, nach dem Hunger der Kriegsjahre, auf Land, das die Stadt den Arbeiterfamilien in Gartenfeld überließ |
+| **Mitglieder** | rund 380, eine Parzelle je Mitglied |
+| **Ort** | fünf Anlagen, drei in Gartenfeld, zwei in der Fischerwiek; Vereinsheim in der größten Anlage in Gartenfeld, am Radieschenweg |
+| **Vorsitz** | **Émilie Winterbottom** (66), Lehrerin für Französisch im Ruhestand; züchtet alte Rosensorten, die in der Höhenlage eigentlich nicht wachsen dürften, und hat einer davon den Namen „Firbrook“ gegeben. Am Gartenfest stellt sie sie aus, und niemand darf sie anfassen |
+| **Was er tut** | verpachtet die Parzellen und wacht über die Gartenordnung: Heckenhöhe, Laubengröße, ein Drittel Gemüse; Saatgutbörse; Fachberatung für Obstbäume in der Höhenlage; Schulgarten mit der Grundschule |
+| **Feste Termine** | Saatgutbörse im März; Gartenfest im August; Erntedank mit Preis für den schwersten Kürbis im Oktober |
+
+Die Warteliste ist drei Jahre lang. In Gartenfeld sagt man, eine Parzelle bekomme man erst, wenn jemand stirbt, und auch dann nur, wenn man beim Erntedank schon einmal mit angepackt hat.

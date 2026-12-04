@@ -204,6 +204,7 @@
 | Premiere des Lustspiels der Laienbühne | im Frühjahr *(Tag offen)* | Festsaal der Burg | Laienbühne Firbrook | Buch der kleinen Vereine |
 | Mitgliederversammlung des Turmvereins | im Frühjahr *(Tag offen)* | Saal im Roten Turm (ST-54) | Turmverein | Buch der kleinen Vereine |
 | Saisonbeginn der Führungen im Schaubergwerk | im Frühjahr *(Tag offen)* | Candlewick, Altes Bergwerk (BS-02) | Grubenverein Candlewick | Buch der kleinen Vereine |
+| Saatgutbörse | im März *(Tag offen)* | Vereinsheim der Kleingärten, Gartenfeld | Kleingartenverein Firbrook | Buch der kleinen Vereine |
 
 ### Sommer
 
@@ -232,6 +233,7 @@
 | Wegebautag | im Juli *(Tag offen)* | Wege im Gebirge | Bergsteigerverein Firbrook | Buch der kleinen Vereine |
 | Blitzturnier am Bahnhofsplatz | im Sommer *(Tag offen)* | Bahnhofsplatz, unter der Marquise des Grand Hôtel | Schachclub Firbrook | Buch der kleinen Vereine |
 | Krebsfest | im August *(Tag offen)* | Gasthaus Zum Netz, Steinarplatz | Norden-Verein Wiek | Buch der kleinen Vereine |
+| Gartenfest mit Rosenschau | im August *(Tag offen)* | Kleingärten in Gartenfeld | Kleingartenverein Firbrook | Buch der kleinen Vereine |
 
 ### Herbst
 
@@ -254,6 +256,7 @@
 | Hüttenschluss mit Bergmesse | im September *(Tag offen)* | Karseehütte (ST-50) | Bergsteigerverein Firbrook | Buch der kleinen Vereine |
 | Liederabend zu Samhain | Ende Oktober *(Tag offen)* | Saal der Stadtpfeifer, Musikschule (ST-18) | Gälische Gesellschaft Firbrook | Buch der kleinen Vereine |
 | Premiere des Herbststücks der Laienbühne | im Herbst *(Tag offen)* | Festsaal der Burg | Laienbühne Firbrook | Buch der kleinen Vereine |
+| Erntedank mit Preis für den schwersten Kürbis | im Oktober *(Tag offen)* | Kleingärten in Gartenfeld | Kleingartenverein Firbrook | Buch der kleinen Vereine |
 
 ---
 

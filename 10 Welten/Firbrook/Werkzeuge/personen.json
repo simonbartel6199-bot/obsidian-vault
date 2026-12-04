@@ -6108,6 +6108,21 @@
   "art": "zelle"
  },
  {
+  "name": "Émilie Winterbottom",
+  "alter": 66,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Kleingartenverein Firbrook",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 4 · Natur und Land",
+   "Kleingartenverein Firbrook"
+  ],
+  "zeile": 283,
+  "art": "zelle"
+ },
+ {
   "name": "Ivy Cormier",
   "alter": 49,
   "rolle": "Hauptbrandmeisterin",
