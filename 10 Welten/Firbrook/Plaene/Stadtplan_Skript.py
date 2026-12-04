@@ -10,6 +10,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.path import Path
+KG_PARZELLEN = []   # Parzellen der Kleingartenanlagen (Entwurf), je (Stadtteil, Anlage)
 
 rng = np.random.default_rng(20261115)
 W = H = 24000
@@ -3083,6 +3084,33 @@ def _bebauen(name, region10, linien, sperr_polys, sperr10, typ_at, typen, freira
         fig = plt.figure(); cs_ = plt.contour(gx, gy, ndimage.binary_opening(mk, iterations=1).astype(float), [0.5]); plt.close(fig)
         for sg in cs_.allsegs[0]:
             if len(sg) > 8: w(f'<path d="{poly_d(sg[::2])}" fill="{farbe_gb[art.split(" (")[0]][0]}" fill-opacity="{farbe_gb[art.split(" (")[0]][1]}" stroke="{P["kontur"]}" stroke-width="0.6"/><!-- {art} in {name}, ca. {a_} m² (Entwurf) -->')
+        # Kleingärten (Entwurf, Buch der kleinen Vereine): Hauptweg 3 m längs, Querwege 1,5 m alle 31,5 m, Parzellen ca. 11 x 15 m mit Laube 3 x 4 m
+        if art.startswith("Kleingärten") and len(cs_.allsegs[0]):
+            _kp = max(cs_.allsegs[0], key=len); _kP = Path(_kp); _kc = _kp.mean(0)
+            _ev, _evec = np.linalg.eigh(np.cov((_kp - _kc).T)); _ku = _evec[:, -1]; _kv = np.array([-_ku[1], _ku[0]])
+            _ks = (_kp - _kc) @ _ku; _kt = (_kp - _kc) @ _kv
+            _kL = lambda a_, b_: _kc + _ku * a_ + _kv * b_
+            _lfarbe = "#b5442e" if name == "West" else "#8a5a3c"
+            _anz = 0
+            _hw = [_kL(a_, 0) for a_ in np.arange(_ks.min(), _ks.max(), 2.0) if _kP.contains_point(_kL(a_, 0))]
+            if len(_hw) > 1: w(f'<path d="M{_hw[0][0]:.1f},{_hw[0][1]:.1f} L{_hw[-1][0]:.1f},{_hw[-1][1]:.1f}" stroke="{P["papier"]}" stroke-width="3"/><!-- Kleingärten in {name}: Hauptweg 3 m (Entwurf) -->')
+            for _q in np.arange(_ks.min() + 16.5, _ks.max() - 15, 31.5):        # Querwege
+                for _sd in (1, -1):
+                    _qw = [_kL(_q, _sd * b_) for b_ in np.arange(1.5, 400, 2.0)]
+                    _qw = [p_ for p_ in _qw if _kP.contains_point(p_)]
+                    if len(_qw) < 6: continue
+                    w(f'<path d="M{_kL(_q, _sd * 1.5)[0]:.1f},{_kL(_q, _sd * 1.5)[1]:.1f} L{_qw[-1][0]:.1f},{_qw[-1][1]:.1f}" stroke="{P["papier"]}" stroke-width="1.5"/>')
+                    for _r in np.arange(1.5, 400, 11.0):                         # Parzellen beiderseits des Querwegs
+                        for _qs in (1, -1):
+                            _ec = [_kL(_q + _qs * 0.75, _sd * _r), _kL(_q + _qs * 15.75, _sd * _r), _kL(_q + _qs * 15.75, _sd * (_r + 11)), _kL(_q + _qs * 0.75, _sd * (_r + 11))]
+                            if not all(_kP.contains_point(e_) for e_ in _ec): continue
+                            if any(abs(e_[0] - 12946) < 15 and abs(e_[1] - 12950) < 11 for e_ in _ec + [np.mean(_ec, 0)]): continue   # Platz für das Vereinsheim
+                            w(f'<path d="M{" L".join(f"{e_[0]:.1f},{e_[1]:.1f}" for e_ in _ec)} Z" fill="none" stroke="{P["kontur"]}" stroke-width="0.3"/>')
+                            _lb = [_kL(_q + _qs * 11.75, _sd * (_r + 7)), _kL(_q + _qs * 15.25, _sd * (_r + 7)), _kL(_q + _qs * 15.25, _sd * (_r + 10.5)), _kL(_q + _qs * 11.75, _sd * (_r + 10.5))]
+                            w(f'<path d="M{" L".join(f"{e_[0]:.1f},{e_[1]:.1f}" for e_ in _lb)} Z" fill="{_lfarbe}" stroke="none"/>')
+                            _anz += 1
+            KG_PARZELLEN.append((name, round(a_ if isinstance(a_, (int, float)) else 0), _anz))
+            w(f'<!-- Kleingärten in {name}: {_anz} Parzellen ca. 11 x 15 m mit Laube 3 x 4 m (Entwurf) -->')
         c_ = np.array([GX[mk].mean(), GY[mk].mean()]); txt(c_[0], c_[1] + 3, art.split(" (")[0], 8, P["schrift"])
     farbe_bu = {"Stadtwald": ("#3f6b35", 0.8), "Klosterumfeld": (P["hgruen"], 0.45)}
     for art, mk, a_ in BU:
@@ -5050,6 +5078,7 @@ leg = [("ort", P["rot"], "Benannter Ort der Geschichte"), ("rect", P["hgruen"], 
        ("rect", P["ziegel_h"], "bebaute Fläche"), ("rect", P["weg"], "Platzhalter (Sonderbauten, vorgehaltene Gebäudeflächen)"), ("rect", P["papier"], "Platz"),
        ("line", P["kontur"], "Gemeinde- bzw. Gemarkungsgrenze"), ("dash", P["schrift2"], "Gemarkung innerhalb der Stadt"),
        ("line", P["fels"], "Stadtmauer der Altstadt mit Türmen und Toren (Grundriss 1:1)"), ("line", P["bau"], "Höhenlinie"), ("str", P["ziegel_h"], "Bundesstraße"), ("str", P["weg"], "Land-, Pass- und Ringstraße"), ("str", P["papier"], "Hauptstraße (vorläufig)"), ("bahn", P["kontur"], "Bahn, zweigleisig"), ("seil", P["kontur"], "Seilbahn"), ("np", P["gruen"], "Nationalparkgrenze"), ("stg", "#6b3fa0", "Grenze Stadtteil / Außengebiet"), ("tram", P["rot"], "Straßenbahn mit Haltestelle"), ("bus", "#c25e00", "Bus: Linie · Saison · Shuttle"), ("huette", P["rot"], "Hütte; ohne Namen: Unterstand an der Ringstraße; Höhenweg gestrichelt"), ("quelle", P["wasser"], "Quelle mit Rinnsal"), ("tuempel", P["wasser"], "Tümpel"), ("verbau", "#4a3f35", "Lawinen-Stützverbau"), ("galerie", P["kontur"], "Lawinengalerie; Lawinendamm braun")]
+print("KLEINGAERTEN", KG_PARZELLEN, sum(x[2] for x in KG_PARZELLEN))
 # ---- Vereinsheim des Kleingartenvereins Firbrook (Entwurf, Buch der kleinen Vereine): in der größten Kleingartenanlage in Gartenfeld (ca. 2,2 ha), nördlich der Mitte ----
 w(f'<path d="{poly_d(rect(12946, 12950, 18, 10, 0.0))}" fill="{P["bau"]}" stroke="{P["kontur"]}" stroke-width="0.8"/><!-- Vereinsheim Kleingartenverein Firbrook 18 x 10 m, Fachwerk wie die Lauben (Entwurf) -->')
 txt(12946, 12938, "Vereinsheim", 7, P["schrift"])
