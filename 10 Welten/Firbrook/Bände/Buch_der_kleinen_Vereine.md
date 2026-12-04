@@ -141,7 +141,8 @@ Ein stiller Verein am Wasser. Morgens im Nebel liegen die Boote schon auf der Fi
 | **Gegründet** | 1934, von Mhairi Galbraith und den Freunden, mit denen sie die Karseehütte baute |
 | **Mitglieder** | rund 1.100 |
 | **Ort** | Karseehütte am Blauen Karsee (GF ST-50), Eigentum des Vereins |
-| **Vorsitz** | Doppelspitze: **Sian Perry** (48), Bergführerin und im Sommer Hüttenwirtin der Karseehütte, und **Tudual Hopkins** (48), Schreiner, der mit seinen Leuten jedes Jahr die Schutzhütten ausbaut |
+| **Vorsitz** | **Sian Perry** (48), Bergführerin und im Sommer Hüttenwirtin der Karseehütte |
+| **Vorsitz** | **Tudual Hopkins** (48), Schreiner, der mit seinen Leuten jedes Jahr die Schutzhütten ausbaut; mit Sian Perry die Doppelspitze des Vereins |
 | **Was er tut** | betreibt die Karseehütte und hält die Schutzhütten der Kategorie I und die Biwakschachteln instand; markiert die Wege im Gebirge; Kletterkurse, Gletscherkurse, Touren für Familien; arbeitet eng mit Bergwacht und Nationalpark zusammen |
 | **Feste Termine** | Hüttenöffnung im Juni; Wegebautag im Juli; Hüttenschluss mit Bergmesse im September |
 

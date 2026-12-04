@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 993,
+ "naechste": 995,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -9922,6 +9922,26 @@
    "name": "Pauline Fortin",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Pauline Fortin.md",
    "geburtsjahr": 1986,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vorsitz"
+  },
+  {
+   "id": "FB-P-00993",
+   "seit": "2026-12-04",
+   "name": "Sian Perry",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Sian Perry.md",
+   "geburtsjahr": 1978,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vorsitz"
+  },
+  {
+   "id": "FB-P-00994",
+   "seit": "2026-12-04",
+   "name": "Tudual Hopkins",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Tudual Hopkins.md",
+   "geburtsjahr": 1978,
    "zeit": null,
    "status": "aktiv",
    "rolle": "Vorsitz"

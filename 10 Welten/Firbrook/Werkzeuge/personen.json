@@ -5957,6 +5957,36 @@
   "art": "zelle"
  },
  {
+  "name": "Sian Perry",
+  "alter": 48,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Bergsteigerverein Firbrook",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 2 · Sport",
+   "Bergsteigerverein Firbrook"
+  ],
+  "zeile": 144,
+  "art": "zelle"
+ },
+ {
+  "name": "Tudual Hopkins",
+  "alter": 48,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Bergsteigerverein Firbrook",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 2 · Sport",
+   "Bergsteigerverein Firbrook"
+  ],
+  "zeile": 145,
+  "art": "zelle"
+ },
+ {
   "name": "Ivy Cormier",
   "alter": 49,
   "rolle": "Hauptbrandmeisterin",
