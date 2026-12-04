@@ -159,7 +159,7 @@ Im trockenen Sommer wandert ein Waldbrand vom Osthang auf das Dorf zu. Wehrleite
 ### Wer die Einrichtungen führt
 
 - **Henrik Brodersen**, 54, Ortsbürgermeister, fraktionslos; Milchbauer auf einem der Höfe am Anger. Leitet den Rat im Rathaus wie eine Versammlung in der Stube, mit Käse auf dem Tisch, und hat noch nie eine Sitzung länger als eine Stunde dauern lassen. Sagt über die Stadt: „Wir brauchen sie, aber sie braucht uns mehr.“
-- **Pfarrerin Ylva Rousseau**, 41, seit acht Jahren an der Kirche am Anger. Hält die Messe zum Erntedank im Gastgarten des Cafés, weil die Kirche zu klein ist, und liest beim Gedenken am Stein neben dem Kirchhoftor die Namen derer, die der Rabe mitnahm, soweit sie überliefert sind.
+- **Pfarrerin Ylva Rousseau**, 41, seit acht Jahren an der Kirche am Anger. Hält den Gottesdienst zum Erntedank im Gastgarten des Cafés, weil die Kirche zu klein ist, und liest beim Gedenken am Stein neben dem Kirchhoftor die Namen derer, die der Rabe mitnahm, soweit sie überliefert sind.
 - **Jonna Garnier**, 37, Leiterin der Kita. Geht mit den Kindern jede Woche auf einen der Höfe, zum Melken, zum Eiersammeln oder zum Käsewenden, und hat erreicht, dass jedes Kind im Dorf weiß, woher seine Milch kommt.
 
 ### Wofür man in die Stadt fährt

@@ -278,7 +278,7 @@
 | Königsfischen | im September *(Tag offen)* | Flussschleife der Firwater am Wiekenahorn, Ende des Bootswegs, Außengebiet West | Angelverein Firwater | Buch der kleinen Vereine |
 | Honigmarkt mit Honigprämierung | im September *(Tag offen)* | Obstgarten des Klosters, Klosterbrunn | Imkerverein Firbrook und Tal | Buch der kleinen Vereine |
 | Erntedank mit Erntedankkranz | im Oktober *(Tag offen)* | Kathedrale | Landfrauen Firbrook und Tal | Buch der kleinen Vereine |
-| Erntedankmesse mit dem Kirchenchor Neelville | Erntedank *(Tag offen)* | Gastgarten des Cafés und Restaurants am Anger, Neelville | Kirchenchor Neelville mit Pastorin Ylva Rousseau | Buch der Menschen der Dörfer, Buch der kleinen Vereine |
+| Erntedankgottesdienst mit dem Kirchenchor Neelville | Erntedank *(Tag offen)* | Gastgarten des Cafés und Restaurants am Anger, Neelville | Kirchenchor Neelville mit Pfarrerin Ylva Rousseau | Buch der Menschen der Dörfer, Buch der kleinen Vereine |
 
 ---
 
