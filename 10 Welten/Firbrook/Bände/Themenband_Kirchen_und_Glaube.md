@@ -59,6 +59,12 @@ Unterstadt, Glenhaven.
 
 Gartenfeld, Kirchacker, Neelville, Candlewick.
 
+### Die Gärtnerkirche in Gartenfeld *(Entwurf, Teilstück)*
+
+Evangelische Pfarrkirche von Gartenfeld (GF ST-24, Proinsiasplatz 1); Küsterin Lindsay Gray.
+
+**Soazig McFarlane (48), Pfarrerin der Gärtnerkirche** — seit vierzehn Jahren in Gartenfeld. Hält im Frühjahr den Gottesdienst unter freiem Himmel zwischen den Gärtnerhöfen und segnet Saatgut und Setzlinge, die die Leute in Körben mitbringen, so wie einst Pfarrer Proinsias Korb für Korb das Geld für die Kirche sammelte. Predigt kurz, weil nach dem Gottesdienst ohnehin alle zu Fontaine wollen.
+
 ## 6 · Die Freie evangelische Gemeinde *(offen)*
 
 Die weiße Kirche am Steinarplatz (GF ST-28) baute um 1170 der Fischer Steinar, und sie gehörte nie einer Gemeinde, sondern den Fischerfamilien selbst; ein Priester kam nur zu Taufen, Hochzeiten und Beerdigungen. In den 1990er-Jahren gründet sich die Freie evangelische Gemeinde, eine junge Gemeinde mit vielen Familien aus der Bunten Reihe, und die Familien überlassen ihr die Kirche. Die Küsterin der Familien, Margaret Wainwright, behält die Schlüssel.

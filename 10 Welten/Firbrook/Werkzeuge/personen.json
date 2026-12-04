@@ -12797,6 +12797,21 @@
   "art": "prosa"
  },
  {
+  "name": "Soazig McFarlane",
+  "alter": 48,
+  "rolle": "Pfarrerin der Gärtnerkirche",
+  "text": "seit vierzehn Jahren in Gartenfeld. Hält im Frühjahr den Gottesdienst unter freiem Himmel zwischen den Gärtnerhöfen und segnet Saatgut und Setzlinge, die die Leute in Körben mitbringen, so wie einst Pfarrer Proinsias Korb für Korb das Geld für die Kirche sammelte. Predigt kurz, weil nach dem Gottesdienst ohnehin alle zu Fontaine wollen.",
+  "band": "Themenband_Kirchen_und_Glaube",
+  "abschnitt": "Die Gärtnerkirche in Gartenfeld *(Entwurf, Teilstück)*",
+  "kopf": [
+   "Themenband Kirchen und Glaube *(Entwurf)*",
+   "5 · Die evangelischen Gemeinden *(offen)*",
+   "Die Gärtnerkirche in Gartenfeld *(Entwurf, Teilstück)*"
+  ],
+  "zeile": 66,
+  "art": "prosa"
+ },
+ {
   "name": "Seonaid Whitaker",
   "alter": 52,
   "rolle": "Geschäftsführerin",

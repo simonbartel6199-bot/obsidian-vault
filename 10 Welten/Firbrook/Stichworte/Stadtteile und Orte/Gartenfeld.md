@@ -27,7 +27,7 @@ Wer mit dem Zug ins Tal kommt, betritt die Stadt in Gartenfeld, und wer hier woh
 - Gliederung: am Mühlkanal das Kanalviertel mit den Grachten, an der Herluinstraße das Bahnhofsviertel bis zum Bahnhofsplatz, östlich des Bahnhofs das Gewerbe an der Bahn, außen das Wohngebiet am Rand um die alte Kirche der Gärtner
 
 ## Verbunden mit
-- angrenzend: [[Neustadt]] · [[Fischerwiek]] · [[Kirchacker]] · [[Mühlkanal]]
+- angrenzend: [[Neustadt]] · [[Fischerwiek]] · [[Kirchacker]] · [[Mühlkanal]] · [[Soazig McFarlane]]
 - Teilgebiete: [[Gewerbe an der Bahn (Gartenfeld)]] · [[Bahnhofsviertel (Gartenfeld)]] · [[Kanalviertel (Gartenfeld)]] · [[Wohngebiet am Rand (Gartenfeld)]]
 - Straßen und Plätze: [[Am Güterbahnhof]] · [[Aubry-Ring]] · [[Crespinstraße]] · [[De-la-Haye-Straße]] · [[FitzHamonstraße]] · [[Gervaiskai und Idriskai]] · [[Ghislainestraße]] · [[Greenwoodstraße]] · [[Gärtnergasse]] · [[Gärtnerring]] · [[Herluinstraße]] · [[Lagerhausstraße]] · [[Lemairestraße]] · [[Pantulfstraße]] · [[Proinsiasplatz]] · [[Straße am Bahnhof]] · [[Thibodeaustraße]]
 - Bauwerke: [[Bahnhof mit Bahnhofsplatz (Gartenfeld)]] · [[Bahnhofsviertel (Gartenfeld)]] · [[Brücke des Aubry-Rings über den Mühlkanal (Gartenfeld)]] · [[Grand Hôtel de la Gare (Gartenfeld)]] · [[Kanalviertel (Gartenfeld)]] · [[Kirche (Gartenfeld)]] · [[Lokschuppen mit Drehscheibe am Bahnhof (Gartenfeld)]] · [[Wohngebiet am Rand (Gartenfeld)]]
@@ -59,6 +59,8 @@ Wer mit dem Zug ins Tal kommt, betritt die Stadt in Gartenfeld, und wer hier woh
   - [[Gesellschaftsstruktur#Gartenfeld]]
 - [[Stadtband]]
   - [[Stadtband#Gartenfeld]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#Die Gärtnerkirche in Gartenfeld (Entwurf, Teilstück)]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#Zu Gartenfeld: der große Nachbar]]
 - [[Viertelband_Ost]]
