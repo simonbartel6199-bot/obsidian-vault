@@ -350,7 +350,7 @@ Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie
 
 **Tessa Nissen (30), Enkelin des letzten Fischers mit eigenem Boot** — hat das älteste Fischerhaus an der Netzgasse von der Großmutter geerbt, im Schuppen das Boot des Großvaters von 1927, das sie jedes Frühjahr selbst ölt. Arbeitet als Pflegerin im Krankenhaus über dem Kanal und kennt trotzdem jeden Namen auf den Grabsteinen am Kirchhof, weil die Großmutter sie ihr alle vorgelesen hat.
 
-**Knud Ingwersen (78), Stammtisch im Gasthaus Zum Netz** — fischt als Einziger noch an der Firwater, mit Reuse und Lizenz der Stadt, und bringt Tjark Eriksson im Herbst die Saiblinge. Hat Tessa Nissen gezeigt, wie man das Boot ihres Großvaters ölt. Sitzt jeden Abend am selben Platz unter dem Ruder von 1927 und erzählt von der Bucht, als hätte er sie selbst gesehen.
+**Knud Ingwersen (78), Stammtisch im Gasthaus Zum Netz** — fischt als Einziger noch an der Firwater, mit Reuse und Lizenz der Stadt, und bringt Tjark Eriksson im Herbst die Saiblinge. Ehrenmitglied des Angelvereins Firwater. Hat Tessa Nissen gezeigt, wie man das Boot ihres Großvaters ölt. Sitzt jeden Abend am selben Platz unter dem Ruder von 1927 und erzählt von der Bucht, als hätte er sie selbst gesehen.
 
 **Ronja Tierney (32), Wirtin des Gasthauses Zum Netz** — hat das Gasthaus vor drei Jahren von ihrer Mutter übernommen und behutsam erneuert: neue Küche, helle Wände, Tische am Fenster, Karte auch auf Gälisch, abends Musik aus der Wiek. Die Netze unter der Decke, das Ruder von 1927, die Fischsuppe nach dem Rezept der Urgroßmutter und der Stammtisch sind geblieben, „weil man ein Gasthaus erneuern kann, aber keine Erinnerung“.
 

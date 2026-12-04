@@ -205,6 +205,8 @@
 | Mitgliederversammlung des Turmvereins | im Frühjahr *(Tag offen)* | Saal im Roten Turm (ST-54) | Turmverein | Buch der kleinen Vereine |
 | Saisonbeginn der Führungen im Schaubergwerk | im Frühjahr *(Tag offen)* | Candlewick, Altes Bergwerk (BS-02) | Grubenverein Candlewick | Buch der kleinen Vereine |
 | Saatgutbörse | im März *(Tag offen)* | Vereinsheim der Kleingärten, Gartenfeld | Kleingartenverein Firbrook | Buch der kleinen Vereine |
+| Anfischen | im April *(Tag offen)* | Firwater und Mühlkanal | Angelverein Firwater | Buch der kleinen Vereine |
+| Uferputz | im Mai *(Tag offen)* | Ufer von Firwater, Mühlkanal und Weihern | Angelverein Firwater | Buch der kleinen Vereine |
 
 ### Sommer
 
@@ -257,6 +259,7 @@
 | Liederabend zu Samhain | Ende Oktober *(Tag offen)* | Saal der Stadtpfeifer, Musikschule (ST-18) | Gälische Gesellschaft Firbrook | Buch der kleinen Vereine |
 | Premiere des Herbststücks der Laienbühne | im Herbst *(Tag offen)* | Festsaal der Burg | Laienbühne Firbrook | Buch der kleinen Vereine |
 | Erntedank mit Preis für den schwersten Kürbis | im Oktober *(Tag offen)* | Kleingärten in Gartenfeld | Kleingartenverein Firbrook | Buch der kleinen Vereine |
+| Königsfischen | im September *(Tag offen)* | Firwater *(Abschnitt offen)* | Angelverein Firwater | Buch der kleinen Vereine |
 
 ---
 

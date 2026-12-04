@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - fischt als Einziger noch an der Firwater, mit Reuse und Lizenz der Stadt, und bringt Tjark Eriksson im Herbst die Saiblinge
+- Ehrenmitglied des Angelvereins Firwater
 - Hat Tessa Nissen gezeigt, wie man das Boot ihres Großvaters ölt
 - Sitzt jeden Abend am selben Platz unter dem Ruder von 1927 und erzählt von der Bucht, als hätte er sie selbst gesehen
 

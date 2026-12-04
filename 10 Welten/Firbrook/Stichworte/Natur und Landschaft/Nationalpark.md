@@ -33,6 +33,7 @@ Der Nationalpark umfasst ca. 407 km², das ganze Gebirge außerhalb der Gemeinde
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Ruderclub Firwater]]
   - [[Buch_der_kleinen_Vereine#Bergsteigerverein Firbrook]]
+  - [[Buch_der_kleinen_Vereine#Angelverein Firwater]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]
   - [[Gebaeudefuehrer#ST-49 · Berggasthäuser · E]]

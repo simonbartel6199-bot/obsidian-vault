@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1002,
+ "naechste": 1003,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -10012,6 +10012,16 @@
    "name": "Émilie Winterbottom",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Émilie Winterbottom.md",
    "geburtsjahr": 1960,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vorsitz"
+  },
+  {
+   "id": "FB-P-01002",
+   "seit": "2026-12-04",
+   "name": "Sidonie Metcalfe",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Sidonie Metcalfe.md",
+   "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
    "rolle": "Vorsitz"

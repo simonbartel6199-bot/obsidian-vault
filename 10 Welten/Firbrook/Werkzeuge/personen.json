@@ -2823,7 +2823,7 @@
   "name": "Knud Ingwersen",
   "alter": 78,
   "rolle": "Stammtisch im Gasthaus Zum Netz",
-  "text": "fischt als Einziger noch an der Firwater, mit Reuse und Lizenz der Stadt, und bringt Tjark Eriksson im Herbst die Saiblinge. Hat Tessa Nissen gezeigt, wie man das Boot ihres Großvaters ölt. Sitzt jeden Abend am selben Platz unter dem Ruder von 1927 und erzählt von der Bucht, als hätte er sie selbst gesehen.",
+  "text": "fischt als Einziger noch an der Firwater, mit Reuse und Lizenz der Stadt, und bringt Tjark Eriksson im Herbst die Saiblinge. Ehrenmitglied des Angelvereins Firwater. Hat Tessa Nissen gezeigt, wie man das Boot ihres Großvaters ölt. Sitzt jeden Abend am selben Platz unter dem Ruder von 1927 und erzählt von der Bucht, als hätte er sie selbst gesehen.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Altwiek",
   "kopf": [
@@ -6120,6 +6120,21 @@
    "Kleingartenverein Firbrook"
   ],
   "zeile": 283,
+  "art": "zelle"
+ },
+ {
+  "name": "Sidonie Metcalfe",
+  "alter": 54,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Angelverein Firwater",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 4 · Natur und Land",
+   "Angelverein Firwater"
+  ],
+  "zeile": 297,
   "art": "zelle"
  },
  {

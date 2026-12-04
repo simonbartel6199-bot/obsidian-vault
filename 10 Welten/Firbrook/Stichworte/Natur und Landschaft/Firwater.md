@@ -51,6 +51,7 @@ Fluss, *die* Firwater, 28 m · aus dem Kranichsee durch die Außengebiete im Wes
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Kapitel 1 · Übersicht]]
   - [[Buch_der_kleinen_Vereine#Ruderclub Firwater]]
+  - [[Buch_der_kleinen_Vereine#Angelverein Firwater]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-11 · Wasserturm · B]]
   - [[Gebaeudefuehrer#ST-28 · Kirche · C]]

@@ -32,7 +32,7 @@
 | 14 | Turmverein | Kultur und Brauchtum; Erhaltung des Roten Turms | Altstadt, Roter Turm | Kapitel 3 |
 | 15 | Grubenverein Candlewick | Kultur und Brauchtum | Candlewick, Altes Bergwerk | Kapitel 3 |
 | 16 | Kleingartenverein Firbrook | Natur und Land | Gartenfeld, Fischerwiek | Kapitel 4 |
-| 17 | Angelverein | Natur und Land | *(offen)* | *(offen)* |
+| 17 | Angelverein Firwater | Natur und Land | Firwater, Mühlkanal, Weiher, Miner's Lake | Kapitel 4 |
 | 18 | Imkerverein | Natur und Land | *(offen)* | *(offen)* |
 | 19 | Käsergilde | Natur und Land | *(offen)* | *(offen)* |
 | 20 | Landfrauen | Natur und Land | *(offen)* | *(offen)* |
@@ -285,3 +285,17 @@ Der Verein hat dem Dorf das Bergwerk zurückgegeben, diesmal ohne Silber. Wer in
 | **Feste Termine** | Saatgutbörse im März; Gartenfest im August; Erntedank mit Preis für den schwersten Kürbis im Oktober |
 
 Die Warteliste ist drei Jahre lang. In Gartenfeld sagt man, eine Parzelle bekomme man erst, wenn jemand stirbt, und auch dann nur, wenn man beim Erntedank schon einmal mit angepackt hat.
+
+### Angelverein Firwater
+
+| | |
+|---|---|
+| **Name** | Angelverein Firwater |
+| **Gegründet** | 1952, als die Stadt das Fischrecht an Firwater und Mühlkanal den Anglern überließ, nachdem die letzten Berufsfischer aufgehört hatten |
+| **Mitglieder** | rund 260, dazu eine Jugendgruppe |
+| **Ort** | Gewässer: Firwater außerhalb des Nationalparks, Mühlkanal, die drei Weiher am Talrand und der Miner's Lake; Treffen im Gasthaus Zum Netz |
+| **Vorsitz** | **Sidonie Metcalfe** (54), Tante von Tjark Eriksson; stand zwanzig Jahre mit ihrem Mann am Ofen der Räucherei und hat Tjark das Räuchern beigebracht, bevor er sie übernahm. Das Rezept für die Späne kennt außer Tjark nur sie. Heute angelt sie nur noch, nimmt den Verein aber genauso ernst wie früher den Ofen |
+| **Was er tut** | Pacht und Pflege der Gewässer; setzt jedes Frühjahr Saiblinge und Forellen ein; Fischereikurse für die Prüfung; Uferputz; Jugendgruppe am Mühlkanal |
+| **Feste Termine** | Anfischen im April; Uferputz im Mai; Königsfischen im September |
+
+Der Verein lebt mit einem Ehrenmitglied, das keine Mitgliedschaft braucht: Knud Ingwersen, der letzte Fischer der Wiek, darf mit Reuse fischen, was sonst keiner darf. Beim Königsfischen sitzt er am Ufer und sagt nichts, und wer gewinnt, bringt ihm den Fisch zum Ansehen.
