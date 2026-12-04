@@ -6168,6 +6168,21 @@
   "art": "zelle"
  },
  {
+  "name": "Valerie Butler",
+  "alter": 41,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Landfrauen Firbrook und Tal",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 4 · Natur und Land",
+   "Landfrauen Firbrook und Tal"
+  ],
+  "zeile": 343,
+  "art": "zelle"
+ },
+ {
   "name": "Ivy Cormier",
   "alter": 49,
   "rolle": "Hauptbrandmeisterin",

@@ -43,6 +43,8 @@ Weihnachtsmarkt der Stadt
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]
   - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Landfrauen Firbrook und Tal]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#Wiederkehrende Termine]]
 - [[Organisationsband_Rettungsdienst]]

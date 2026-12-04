@@ -168,6 +168,7 @@
 | Krippenspiel der Laienbühne | an den Adventswochenenden | Festsaal der Burg | Laienbühne Firbrook | Buch der kleinen Vereine |
 | Lichter in den Arkaden des Roten Turms, Turm geöffnet | im Advent *(Tage offen)* | Roter Turm (ST-54) | Turmverein | GF ST-54, Buch der kleinen Vereine |
 | Barbaratag mit dem Licht am Mundloch | 4. Dezember | Candlewick, Mundloch des Alten Bergwerks (BS-02) | Grubenverein Candlewick | Buch der kleinen Vereine |
+| Adventsstand mit Plätzchen und Stollen | im Advent | Weihnachtsmarkt | Landfrauen Firbrook und Tal | Buch der kleinen Vereine |
 
 ### Winter
 
@@ -263,6 +264,7 @@
 | Erntedank mit Preis für den schwersten Kürbis | im Oktober *(Tag offen)* | Kleingärten in Gartenfeld | Kleingartenverein Firbrook | Buch der kleinen Vereine |
 | Königsfischen | im September *(Tag offen)* | Firwater *(Abschnitt offen)* | Angelverein Firwater | Buch der kleinen Vereine |
 | Honigmarkt mit Honigprämierung | im September *(Tag und Ort offen)* | *(offen)* | Imkerverein Firbrook und Tal | Buch der kleinen Vereine |
+| Erntedank mit Erntedankkranz | im Oktober *(Tag offen)* | *(offen)* | Landfrauen Firbrook und Tal | Buch der kleinen Vereine |
 
 ---
 

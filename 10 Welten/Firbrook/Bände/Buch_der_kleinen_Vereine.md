@@ -35,7 +35,7 @@
 | 17 | Angelverein Firwater | Natur und Land | Firwater, Mühlkanal, Weiher, Miner's Lake | Kapitel 4 |
 | 18 | Imkerverein Firbrook und Tal | Natur und Land | Klosterbrunn, Neelville | Kapitel 4 |
 | 19 | Käsergilde vom Tal | Natur und Land | Höfe reihum, Herbstmarkt | Kapitel 4 |
-| 20 | Landfrauen | Natur und Land | *(offen)* | *(offen)* |
+| 20 | Landfrauen Firbrook und Tal | Natur und Land | Dorfgemeinschaftshäuser reihum | Kapitel 4 |
 | 21 | Pfadfinder | Jugend | *(offen)* | *(offen)* |
 | 22 | Blaskapelle Neelville | Chöre und Musik; Dirigent Dirk Tator | Neelville | Ortsband Neelville, Terminregister |
 | 23 | Kirchenchor der Unterstadt | Chöre und Musik; Leiterin Nerys Bowen | Unterstadt | Buch der Menschen Firbrook |
@@ -331,3 +331,15 @@ Wer in Firbrook im Mai einen Schwarm am Gartenzaun hängen hat, ruft den Verein 
 **Das Gildengericht** aus drei Meistern verhandelt Streitfälle. Die längste Verhandlung der letzten Jahre dauerte vier Gildentage und betraf die Frage, ob ein Bergkäse mit Kräutern von der Streuobstwiese noch ein Bergkäse ist. Solène Guérin, die ihn gemacht hatte, wurde nicht ausgeschlossen. Ihr Käse darf seitdem nur unter dem Namen „Kräuterlaib“ antreten.
 
 Ole Ek aus dem Vorland und Franz Ohse aus Glenhaven haben seit Jahren kein Wort miteinander gewechselt. Am Morgen des Käsepreises stehen sie trotzdem nebeneinander, weil die Gildenordnung es so verlangt. Gunnar Ek sagt, ein Käse müsse zwei Winter schlafen. Ohse sagt, das sei Vorländer Faulheit. Die Gilde hat beide Sätze ins Protokoll aufgenommen.
+
+### Landfrauen Firbrook und Tal
+
+| | |
+|---|---|
+| **Name** | Landfrauen Firbrook und Tal |
+| **Gegründet** | 1952 |
+| **Mitglieder** | rund 140, aus den Höfen, den Dörfern und längst auch aus der Stadt |
+| **Ort** | Treffen reihum in den Dorfgemeinschaftshäusern; im Advent der Stand auf dem Weihnachtsmarkt |
+| **Vorsitz** | **Valerie Butler** (41) |
+| **Was sie tun** | Kurse für Einkochen, Brot und Kränze; Vorträge; Ausflüge; der Erntedankkranz; im Advent Plätzchen- und Stollenverkauf für einen guten Zweck |
+| **Feste Termine** | Erntedank im Oktober; Adventsstand auf dem Weihnachtsmarkt |

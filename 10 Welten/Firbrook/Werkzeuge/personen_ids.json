@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1003,
+ "naechste": 1004,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -10022,6 +10022,16 @@
    "name": "Sidonie Metcalfe",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Sidonie Metcalfe.md",
    "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vorsitz"
+  },
+  {
+   "id": "FB-P-01003",
+   "seit": "2026-12-04",
+   "name": "Valerie Butler",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Valerie Butler.md",
+   "geburtsjahr": 1985,
    "zeit": null,
    "status": "aktiv",
    "rolle": "Vorsitz"
