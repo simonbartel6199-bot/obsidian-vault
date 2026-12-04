@@ -6303,6 +6303,21 @@
   "art": "zelle"
  },
  {
+  "name": "Montague Richardson",
+  "alter": 74,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Stammtisch der Ehemaligen",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 7 · Gruppen und Runden",
+   "Stammtisch der Ehemaligen"
+  ],
+  "zeile": 435,
+  "art": "zelle"
+ },
+ {
   "name": "Ivy Cormier",
   "alter": 49,
   "rolle": "Hauptbrandmeisterin",

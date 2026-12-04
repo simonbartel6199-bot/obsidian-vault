@@ -41,7 +41,7 @@
 | 23 | Kirchenchor St. Dónal der Unterstadt | Chöre und Musik | Unterstadt, Kirche ST-38 | Kapitel 6 |
 | 24 | Kirchenchor Neelville | Chöre und Musik | Neelville, Kirche am Anger | Kapitel 6 |
 | 25 | Stammtisch der Fischerfamilien | Gruppen und Runden | Fischerwiek, Gasthaus Zum Netz | Kapitel 7 |
-| 26 | Stammtisch der Ehemaligen | Gruppen und Runden; Ruheständler der Stadtverwaltung, jeden ersten Donnerstag im Monat | Altstadt | Organisationsband Stadtverwaltung |
+| 26 | Stammtisch der Ehemaligen | Gruppen und Runden | Altstadt, Gasthaus an der Salzbrücke | Kapitel 7 |
 | 27 | Stammtisch der Feuerwehrleute | Gruppen und Runden; nach der Übung | Ost | Viertelband Ost |
 
 ## Kapitel 2 · Sport
@@ -423,3 +423,16 @@ Brietta Kranich führt Ylva Rousseaus Kalender und den des Chors im selben Heft.
 | **Was er tut** | trifft sich jeden Freitagabend; kommentiert Wetter, Wasserstand und Stadtrat; hält fest, wer welchen Fisch wann gefangen hat, auch wenn außer Knud Ingwersen keiner mehr fischt |
 
 Tessa Nissen hat den Platz ihres Großvaters geerbt und mit ihm die Pflicht, jeden Freitag zu erscheinen. Sie ist die Jüngste am Tisch und die Einzige, die das Protokollbuch lesen kann, weil sie es abgetippt hat.
+
+### Stammtisch der Ehemaligen
+
+| | |
+|---|---|
+| **Name** | Stammtisch der Ehemaligen |
+| **Gegründet** | 1974, als die erste Generation nach dem Krieg in Ruhestand ging |
+| **Mitglieder** | rund 40 Ruheständler der Stadtverwaltung, von der Amtsleiterin bis zum Stadtgärtner |
+| **Ort** | Gasthaus an der Salzbrücke, Altstadt; das Hinterzimmer mit Blick auf die Brücke |
+| **Vorsitz** | **Montague Richardson** (74), ehemaliger Stadtkämmerer |
+| **Was er tut** | trifft sich jeden ersten Donnerstag im Monat; liest die Ratsprotokolle vor und kommentiert sie; schickt jedes Jahr einen Brief an den Bürgermeister mit allem, was früher besser geregelt war |
+
+Montague Richardson bezahlt jeden ersten Donnerstag die erste Runde und schreibt sie in ein kleines Heft. Seit 2011 rechnet er damit vor, dass der Stammtisch die Stadt weniger gekostet hat als jeder Ausschuss.

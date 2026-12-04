@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1007,
+ "naechste": 1008,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -10062,6 +10062,16 @@
    "name": "Brietta Kranich",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Brietta Kranich.md",
    "geburtsjahr": 1982,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vorsitz"
+  },
+  {
+   "id": "FB-P-01007",
+   "seit": "2026-12-04",
+   "name": "Montague Richardson",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Montague Richardson.md",
+   "geburtsjahr": 1952,
    "zeit": null,
    "status": "aktiv",
    "rolle": "Vorsitz"

@@ -61,6 +61,7 @@
 | Dienstabend der Schnelleinsatzgruppen | 1. und 3. Mittwoch im Monat ab 19:30 | Standort des Katastrophenschutzes | Malteser | OB RD 11 |
 | Ceilidh | am ersten Samstag im Monat, im Winterhalbjahr | Saal der Stadtpfeifer, Musikschule (ST-18) | Gälische Gesellschaft Firbrook | Buch der kleinen Vereine |
 | Ordenskapitel der Ritterschaft | am ersten Freitag im Monat | Rittersaal der Burg | Ritterschaft vom Burghügel | Buch der kleinen Vereine, BWB Burg |
+| Stammtisch der Ehemaligen | jeden ersten Donnerstag im Monat | Gasthaus an der Salzbrücke, Altstadt | Stammtisch der Ehemaligen | Organisationsband Stadtverwaltung, Buch der kleinen Vereine |
 
 ### Ganzjährig, Rhythmus offen
 
