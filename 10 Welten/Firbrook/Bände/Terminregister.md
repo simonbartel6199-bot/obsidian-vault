@@ -45,6 +45,7 @@
 | Lauftreff | donnerstags | Sportplatz der MacCorquodale-Schulen (ST-27) | Laufclub Wiek (Jan G. Sund) | Buch der Menschen, Buch der kleinen Vereine |
 | Curling | zwei Abende in der Woche *(Tage offen)* | Trainingshalle Eishockey an der Arena (ST-35) | Firbrook Curling Club | Buch der kleinen Vereine |
 | Spielabend des Schachclubs | donnerstags ab 19:00 | Lesesaal der Stadtbibliothek (ST-17) | Schachclub Firbrook | Buch der kleinen Vereine |
+| Stammtisch der Fischerfamilien | freitags abends | Gasthaus Zum Netz, Steinarplatz | Stammtisch der Fischerfamilien | Viertelband West, Buch der kleinen Vereine |
 
 ### Monatlich und vierteljährlich
 

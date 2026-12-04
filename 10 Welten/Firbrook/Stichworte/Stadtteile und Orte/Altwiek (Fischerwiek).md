@@ -41,6 +41,8 @@ Um die alte Kirche die Altwiek mit den Fischerhäusern ab um 1600.
   - … und 13 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Altwiek]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Stammtisch der Fischerfamilien]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-26 · Wohngebiet Fischerwiek · E]]
 - [[Ortsnamenregister]]

@@ -40,7 +40,7 @@
 | 22 | Blaskapelle Neelville | Chöre und Musik | Neelville, Probenraum über der Schreinerei Tator | Kapitel 6 |
 | 23 | Kirchenchor St. Dónal der Unterstadt | Chöre und Musik | Unterstadt, Kirche ST-38 | Kapitel 6 |
 | 24 | Kirchenchor Neelville | Chöre und Musik | Neelville, Kirche am Anger | Kapitel 6 |
-| 25 | Stammtisch der Fischerfamilien | Gruppen und Runden; Gasthaus Zum Netz | Fischerwiek | Viertelband West |
+| 25 | Stammtisch der Fischerfamilien | Gruppen und Runden | Fischerwiek, Gasthaus Zum Netz | Kapitel 7 |
 | 26 | Stammtisch der Ehemaligen | Gruppen und Runden; Ruheständler der Stadtverwaltung, jeden ersten Donnerstag im Monat | Altstadt | Organisationsband Stadtverwaltung |
 | 27 | Stammtisch der Feuerwehrleute | Gruppen und Runden; nach der Übung | Ost | Viertelband Ost |
 
@@ -408,3 +408,18 @@ Owain Fairfax führt die Chorkasse wie eine Akte mit Aktenzeichen und hat für j
 | **Feste Termine** | Erntedank; Gottesdienst an Heiligabend; Osternacht |
 
 Brietta Kranich führt Ylva Rousseaus Kalender und den des Chors im selben Heft. Seitdem fallen Probe und Gemeinderat nie mehr auf denselben Abend, und niemand weiß, wie sie das macht.
+
+## Kapitel 7 · Gruppen und Runden
+
+### Stammtisch der Fischerfamilien
+
+| | |
+|---|---|
+| **Name** | Stammtisch der Fischerfamilien |
+| **Gegründet** | 1927, im Jahr des letzten neuen Fischerboots der Wiek |
+| **Mitglieder** | rund 15, aus den alten Fischerfamilien der Altwiek |
+| **Ort** | Gasthaus Zum Netz am Steinarplatz, der runde Tisch unter dem Ruder von 1927 |
+| **Vorsitz** | **Tessa Nissen** (30), Wortführerin, Pflegerin im Krankenhaus |
+| **Was er tut** | trifft sich jeden Freitagabend; kommentiert Wetter, Wasserstand und Stadtrat; hält fest, wer welchen Fisch wann gefangen hat, auch wenn außer Knud Ingwersen keiner mehr fischt |
+
+Tessa Nissen hat den Platz ihres Großvaters geerbt und mit ihm die Pflicht, jeden Freitag zu erscheinen. Sie ist die Jüngste am Tisch und die Einzige, die das Protokollbuch lesen kann, weil sie es abgetippt hat.

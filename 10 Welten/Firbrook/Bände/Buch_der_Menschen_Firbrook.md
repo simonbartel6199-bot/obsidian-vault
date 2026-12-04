@@ -348,7 +348,7 @@ Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie
 
 *Fischerhäuser um die weiße Kirche, Steinarplatz, Netzgasse und Netzschuppen*
 
-**Tessa Nissen (30), Enkelin des letzten Fischers mit eigenem Boot** — hat das älteste Fischerhaus an der Netzgasse von der Großmutter geerbt, im Schuppen das Boot des Großvaters von 1927, das sie jedes Frühjahr selbst ölt. Arbeitet als Pflegerin im Krankenhaus über dem Kanal und kennt trotzdem jeden Namen auf den Grabsteinen am Kirchhof, weil die Großmutter sie ihr alle vorgelesen hat.
+**Tessa Nissen (30), Enkelin des letzten Fischers mit eigenem Boot** — hat das älteste Fischerhaus an der Netzgasse von der Großmutter geerbt, im Schuppen das Boot des Großvaters von 1927, das sie jedes Frühjahr selbst ölt. Arbeitet als Pflegerin im Krankenhaus über dem Kanal und kennt trotzdem jeden Namen auf den Grabsteinen am Kirchhof, weil die Großmutter sie ihr alle vorgelesen hat. Führt das Wort am Stammtisch der Fischerfamilien.
 
 **Knud Ingwersen (78), Stammtisch im Gasthaus Zum Netz** — fischt als Einziger noch an der Firwater, mit Reuse und Lizenz der Stadt, und bringt Tjark Eriksson im Herbst die Saiblinge. Ehrenmitglied des Angelvereins Firwater. Hat Tessa Nissen gezeigt, wie man das Boot ihres Großvaters ölt. Sitzt jeden Abend am selben Platz unter dem Ruder von 1927 und erzählt von der Bucht, als hätte er sie selbst gesehen.
 
