@@ -397,7 +397,7 @@ Die Stehtribüne in der Ostkurve, innen hinter der gläsernen Ostfassade des Sta
 
 **Die zweite Halbzeit.** Jetzt wird es dichter. Die Kurve nimmt die Tribünen immer öfter mit, die Lieder werden kürzer und härter, und das Stadion klingt zunehmend wie eine einzige Stimme. Je knapper das Spiel, desto weniger sitzt noch jemand. Liegt Firbrook zurück, wird es nicht stiller, sondern lauter, Minute um Minute.
 
-**Die Schlussphase.** Steht es eng, steht das ganze Stadion. Jeder Ballgewinn wird bejubelt, jeder Abstoß des Gegners ausgepfiffen, jedes Zeitspiel mit einem Pfeifkonzert bestraft. Die Kurve singt ohne Pause, die Tribünen klatschen den Takt. Auf den Rängen erzählen die Älteren von späten Toren früherer Jahrzehnte, als hätten sie selbst dort gestanden. Führt Firbrook, zählt das Stadion die Nachspielzeit laut herunter.
+**Die Schlussphase.** Ist es knapp, steht das ganze Stadion. Jeder Ballgewinn wird bejubelt, jeder Abstoß des Gegners ausgepfiffen, jedes Zeitspiel mit einem Pfeifkonzert bestraft. Die Kurve singt ohne Pause, die Tribünen klatschen den Takt. Auf den Rängen erzählen die Älteren von späten Toren früherer Jahrzehnte, als hätten sie selbst dort gestanden. Führt Firbrook, zählt das Stadion die Nachspielzeit laut herunter.
 
 **Wechselgesang.** Die Ostkurve ruft „Firbrook!“, Haupttribüne, Gegentribüne und Westkurve antworten „Athletic!“, erst nacheinander, dann alle zusammen, bis die Ostkurve das Zeichen zum Ende gibt.
 

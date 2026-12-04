@@ -280,6 +280,32 @@ Der Firbrook HK ist kleiner als Firbrook Athletic und schlanker gebaut: Die Prof
 - **Siebenmeter des Gegners:** Die Halle pfeift nicht, sondern wird völlig still.
 - **Rivale · IK Skarvik:** Handballverein aus Skarvik, der Stadt des Fußballvereins IF Skarvik; bei den Frauen der ewige Zweite hinter Firbrook. Das Duell heißt das **Nordduell**.
 
+### Stimmung bei Heimspielen
+
+**Der Grundton.** Die Halle ist nah, laut und fachkundig. Die Ränge steigen dicht am Spielfeld auf, die erste Reihe sitzt fast an der Seitenlinie, und unter dem Dach steht der Lärm wie in einem Kessel. Das Publikum kennt den Handball: Es feiert nicht nur Tore, sondern einen gestohlenen Ball, ein Stürmerfoul, das die Abwehr herausholt, eine Parade, einen Tempogegenstoß. Wer in Firbrook verteidigt, wird geliebt.
+
+**Die blaue Wand.** Die Westkurve vor der Glasfront ist an Handballtagen eine Wand aus Blau und Orange, Schulter an Schulter vom Spielfeldrand bis unter das Dach. Nordlys gibt mit den Trommeln den Takt, die Vorsänger stehen vorn am Geländer. Bei großen Spielen zieht sich eine Choreografie über die ganze Kurve, oft mit dem Nordlicht oder dem Netz der Netzmacherinnen.
+
+**Vor dem Anwurf.** Beim Aufwärmen wird jede Spielerin einzeln gerufen. Nach dem Einlauf im Nordlicht hebt die ganze Halle die Schals und singt die erste Strophe von „Hol ein das Netz“, langsam und laut, bis das Licht in Blau angeht. Dann kommt der Anwurf.
+
+**Tore und Paraden.** Nach jedem Tor ruft der Hallensprecher den Vornamen der Torschützin, die Halle brüllt den Nachnamen, dreimal. Dann ruft er „Danke!“, und die Halle antwortet „Bitte!“. Jede Parade der eigenen Torhüterin bekommt einen eigenen Trommelwirbel und Jubel wie ein Tor. Ein Tempogegenstoß reißt die Halle schon beim Ballgewinn von den Sitzen.
+
+**Abwehr.** Steht der Gegner im Angriff, wird es nicht leiser, sondern dichter: Die Halle stampft im Takt der Trommeln, die Kurve ruft „Abwehr!“, und bei jedem Zeitspielzeichen der Schiedsrichter zählt sie mit. Ein herausgeholtes Stürmerfoul wird gefeiert wie ein Tor.
+
+**Auszeiten und Pausen.** In den Auszeiten trommelt Nordlys weiter, die Halle klatscht mit. In der Halbzeit holt man sich Luft, Bier und Fischbrötchen und redet über die Abwehr.
+
+**Die Schlussminuten.** Ist es knapp, steht die ganze Halle. Jeder Ballgewinn wird mit einem Schrei begrüßt, jede Parade mit Gebrüll. Die letzten Sekunden zählt die Halle laut mit, und beim Schlusspfiff kippt der Lärm in Jubel oder in Beifall.
+
+**Der Siebenmeter.** Beim Siebenmeter des Gegners ist die Halle still. Beim Siebenmeter für Firbrook trommelt Nordlys einen langsamen Wirbel, der beim Wurf abbricht.
+
+**Gegner und Schiedsrichter.** Gegen strittige Entscheidungen pfeift die Halle. Verletzt sich eine Spielerin, wird es still, und beim Abgang gibt es Beifall, egal von welcher Mannschaft. Eine Torhüterin des Gegners, die groß gehalten hat, bekommt Beifall.
+
+**Nach dem Abpfiff.** Die Mannschaft geht nach jedem Spiel vor die Westkurve, auch nach Niederlagen. Nach einem Sieg singen Mannschaft und Kurve gemeinsam „Hol ein das Netz“. Nach einer Niederlage singt die Kurve weiter, bis die Spielerinnen die Halle verlassen haben.
+
+**Der Spieltag in der Stadt.** In der Fischerwiek hängen blau-orangene Fahnen an den Häusern, das Gasthaus Zum Netz ist ab dem Nachmittag voll. Von dort gehen Nordlys und die Wiek gemeinsam zur Arena in der Unterstadt. Nach einem Sieg geht das Feiern im Netz weiter.
+
+**Die Männer.** Bei den Spielen der Männer gilt alles ebenso.
+
 ## Kapitel 11 · Erfolge und Rekorde
 
 ### Frauen
