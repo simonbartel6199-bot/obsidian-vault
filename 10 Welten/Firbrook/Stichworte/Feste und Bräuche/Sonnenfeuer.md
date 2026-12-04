@@ -42,6 +42,8 @@ Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hina
   - [[Buch_der_Menschen_Firbrook#In den Gassen]]
   - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]
   - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Gälische Gesellschaft Firbrook]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-34 · Burg · G]]
 - [[Gesellschaftsstruktur]]

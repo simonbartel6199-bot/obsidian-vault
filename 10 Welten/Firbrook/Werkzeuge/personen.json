@@ -6032,6 +6032,22 @@
   "art": "zelle"
  },
  {
+  "name": "Morag Tait",
+  "alter": 54,
+  "rolle": "Leitung",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Firbrook Pipe Band",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 3 · Kultur und Brauchtum",
+   "Gälische Gesellschaft Firbrook",
+   "Firbrook Pipe Band"
+  ],
+  "zeile": 202,
+  "art": "zelle"
+ },
+ {
   "name": "Ivy Cormier",
   "alter": 49,
   "rolle": "Hauptbrandmeisterin",

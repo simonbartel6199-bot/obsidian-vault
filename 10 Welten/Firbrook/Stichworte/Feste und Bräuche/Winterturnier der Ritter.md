@@ -29,6 +29,8 @@ Winterturnier der Ritter, seit 1290
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Gälische Gesellschaft Firbrook]]
 - [[Ortsband_Neelville]]
   - [[Ortsband_Neelville#1253 und 1388 — Niederlage und Verrat]]
   - [[Ortsband_Neelville#8 · Beziehungen]]

@@ -26,7 +26,7 @@
 | 8 | Schachclub Firbrook | Sport | Altstadt, Stadtbibliothek | Kapitel 2 |
 | 9 | Norden-Verein Wiek | Kultur und Brauchtum | Fischerwiek | Kapitel 3 |
 | 10 | Gälische Gesellschaft Firbrook | Kultur und Brauchtum | Altstadt, Musikschule | Kapitel 3 |
-| 11 | Pipe Band | Kultur und Brauchtum, Musik; Abteilung der Gälischen Gesellschaft | *(offen)* | *(offen)* |
+| 11 | Firbrook Pipe Band | Kultur und Brauchtum, Musik; Abteilung der Gälischen Gesellschaft | Altstadt, Musikschule | Kapitel 3 |
 | 12 | Ritterschaft vom Burghügel | Kultur und Brauchtum | Unterstadt, Burghügel | *(offen)* |
 | 13 | Laienbühne | Kultur und Brauchtum | *(offen)* | *(offen)* |
 | 14 | Turmverein | Kultur und Brauchtum; Erhaltung des Roten Turms, gegründet in den 1890er-Jahren | Altstadt | Gebäudeführer |
@@ -191,3 +191,17 @@ Der Verein hält das Nordische der Wiek lebendig, ohne ein Museum daraus zu mach
 | **Feste Termine** | Ceilidh am ersten Samstag im Monat im Winterhalbjahr; Liederabend zu Samhain Ende Oktober; Burns-Abend im Januar |
 
 Die Gesellschaft ist der Grund, warum in Firbrook noch Gälisch klingt: auf dem Trikot von Athletic, in der Kabine vor dem Derby und auf dem Stein am Monument. Wer einen gälischen Satz braucht, fragt hier.
+
+#### Firbrook Pipe Band
+
+| | |
+|---|---|
+| **Name** | Firbrook Pipe Band, Abteilung der Gälischen Gesellschaft |
+| **Gegründet** | 1912 |
+| **Mitglieder** | rund 25 Spielerinnen und Spieler: Dudelsäcke, Snare Drums, Tenortrommeln und eine Basstrommel |
+| **Leitung** | **Morag Tait** (54), Pipe Major, Musiklehrerin an der Musikschule; die erste Frau als Pipe Major der Band |
+| **Kleidung** | Kilt im eigenen Tartan der Band in Tannengrün, Rot und Lärchengold, den Stadtfarben; Federhaube nur zu großen Anlässen |
+| **Ort** | probt im Saal der Stadtpfeifer (GF ST-18); im Sommer marschiert sie auf der Festwiese |
+| **Auftritte** | Laternenzug zum Sonnenfeuer am 21. Dezember; Winterturnier der Ritter; Bonspiel des Curling Club auf dem Kurparkteich; Burns-Abend; Hochzeiten und Beerdigungen im Tal |
+
+Wenn in Firbrook ein Dudelsack zu hören ist, gehört er meistens zur Band. Bei Beerdigungen spielt sie ohne Lohn, das ist ein Versprechen aus der Gründungszeit.

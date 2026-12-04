@@ -44,6 +44,8 @@ Am Ostrand Stadion und Festwiese mit dem Monument der Totenmatten.
   - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]
   - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]
   - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Gälische Gesellschaft Firbrook]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-41 · Stadion · A]]
   - [[Gebaeudefuehrer#ST-56 · Monument der Totenmatten · A]]

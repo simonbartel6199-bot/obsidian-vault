@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 997,
+ "naechste": 998,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -9965,6 +9965,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Vorsitz"
+  },
+  {
+   "id": "FB-P-00997",
+   "seit": "2026-12-04",
+   "name": "Morag Tait",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Morag Tait.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Leitung"
   }
  ],
  "weltjahr": 2026,
