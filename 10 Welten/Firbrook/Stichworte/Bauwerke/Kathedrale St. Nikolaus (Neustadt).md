@@ -50,6 +50,8 @@ Baujahre 1248–1486, Kuppel 1618–1626, barocke Ausstattung 1715–1748 · au�
   - [[Terminregister#Täglich]]
   - [[Terminregister#Advent und Weihnachten]]
   - [[Terminregister#Herbst]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#2 · Das Bistum und die Kathedrale]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#Die Bebauung]]
   - [[Viertelband_Altstadt#Die Kathedrale St. Nikolaus · das Bauwerk der Neustadt]]

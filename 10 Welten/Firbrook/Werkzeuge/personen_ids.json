@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1013,
+ "naechste": 1016,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -10126,6 +10126,36 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Förster im Ruhestand"
+  },
+  {
+   "id": "FB-P-01013",
+   "seit": "2026-12-04",
+   "name": "Anatolius O'Donnell",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Anatolius O'Donnell.md",
+   "geburtsjahr": 1963,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Dompropst"
+  },
+  {
+   "id": "FB-P-01014",
+   "seit": "2026-12-04",
+   "name": "Jakobus Bélanger",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Jakobus Bélanger.md",
+   "geburtsjahr": 1971,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Domkapellmeister"
+  },
+  {
+   "id": "FB-P-01015",
+   "seit": "2026-12-04",
+   "name": "Martial Champagne",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Martial Champagne.md",
+   "geburtsjahr": 1992,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kaplan an der Kathedrale"
   }
  ],
  "weltjahr": 2026,

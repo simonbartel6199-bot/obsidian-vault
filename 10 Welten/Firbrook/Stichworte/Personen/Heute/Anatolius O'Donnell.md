@@ -1,0 +1,28 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01013
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01013"]
+alter: 63
+viertel: []
+organisation: []
+quelle: ["Themenband_Kirchen_und_Glaube"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Anatolius O'Donnell
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+63 Jahre · Dompropst
+
+## Stichworte
+- führt das Domkapitel seit elf Jahren, kennt jede Rechnung der Dombauhütte auswendig und streitet mit Catriona Basset um jeden Stein
+- Am Ende unterschreibt er immer, aber erst nach einem Rundgang auf dem Dach, das er mit 63 noch selbst hinaufsteigt
+
+## Verbunden mit
+- [[Catriona Basset]]
+
+## Fundstellen
+- [[Themenband_Kirchen_und_Glaube#2 · Das Bistum und die Kathedrale]]

@@ -24,7 +24,7 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
 - Alastair MacGlashan, der Leiter der Bergwacht, versorgt es mit seinen Leuten zu Fuß und mit dem Hubschrauber mit Brot, Medikamenten und Heizöl
 
 ## Verbunden mit
-- [[Rory MacAskill]] · [[Alastair MacGlashan]] · [[Rettungsdienst der Stadt]] · [[Freiwillige Feuerwehr der Stadt]] · [[Glenhaven]] · [[Gebirge]] · [[Seumas Gunn]] · [[Sturmkappenhütte (Gebirge)]] · [[Morgenfeuerhütte (Gebirge)]]
+- [[Rory MacAskill]] · [[Alastair MacGlashan]] · [[Rettungsdienst der Stadt]] · [[Freiwillige Feuerwehr der Stadt]] · [[Glenhaven]] · [[Gebirge]] · [[Seumas Gunn]] · [[Martial Champagne]] · [[Sturmkappenhütte (Gebirge)]] · [[Morgenfeuerhütte (Gebirge)]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]
@@ -57,6 +57,8 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Ortsband_Glenhaven#1999 und 2013 — Lawine und Mure]]
   - [[Ortsband_Glenhaven#Wofür man in die Stadt fährt]]
   - [[Ortsband_Glenhaven#Wer von auswärts kommt]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#2 · Das Bistum und die Kathedrale]]
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Kapitel 2 · Geschichte]]
   - [[Vereinsbuch_Eishockey#Zeitleiste]]
