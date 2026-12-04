@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 989,
+ "naechste": 990,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -9882,6 +9882,16 @@
    "name": "Morgane Gittins",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Morgane Gittins.md",
    "geburtsjahr": 1984,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vorsitz"
+  },
+  {
+   "id": "FB-P-00989",
+   "seit": "2026-12-04",
+   "name": "Dustin Serra",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Dustin Serra.md",
+   "geburtsjahr": 1978,
    "zeit": null,
    "status": "aktiv",
    "rolle": "Vorsitz"

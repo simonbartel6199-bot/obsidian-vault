@@ -17,7 +17,7 @@
 | Nr. | Verein oder Gruppe | Bereich | Ort | Stand |
 |---|---|---|---|---|
 | 1 | TV Firbrook 1848 | Sport, Breitensport | Fischerwiek, Unterstadt | Kapitel 2 |
-| 2 | kleiner Fußballverein | Sport | *(offen)* | *(offen)* |
+| 2 | FC Klosterbrunn | Sport | Klosterbrunn, Leichtathletik- und Breitensportstadion | Kapitel 2 |
 | 3 | Laufclub | Sport; Hobbyläufer, kein eingetragener Verein; mit dem Lauftreff donnerstags auf dem Sportplatz der Fischerwiek (Jan G. Sund) | Fischerwiek | *(offen)* |
 | 4 | Wintersportverein | Sport | *(offen)* | *(offen)* |
 | 5 | Curlingclub | Sport | *(offen)* | *(offen)* |
@@ -59,3 +59,18 @@
 | **Feste Termine** | Schauturnen im Frühjahr in der Dreifeldhalle; Sportabzeichentag im Sommer auf dem Sportplatz; Weihnachtsturnen der Kinder im Advent |
 
 Der älteste Verein der Stadt. Aus ihm gingen die Feuerwehr von 1862 und, zur Hälfte, der Fußballverein von 1900 hervor. Bis heute turnt hier fast jedes Kind der Stadt einmal. Der Verein gewinnt selten etwas und will es auch nicht: Er ist dafür da, dass jeder Sport treiben kann.
+
+### FC Klosterbrunn
+
+| | |
+|---|---|
+| **Name** | FC Klosterbrunn |
+| **Gegründet** | 1921 |
+| **Mitglieder** | rund 350 |
+| **Ort** | Leichtathletik- und Breitensportstadion, Ategnatastraße 31: Spiele auf dem Rasenfeld, Training auf dem Nebenplatz; Vereinsraum im Funktionsgebäude |
+| **Vorsitz** | **Dustin Serra** (48), Elektriker mit eigenem Betrieb, früher Mittelstürmer der ersten Mannschaft; steht sonntags selbst am Grill |
+| **Mannschaften** | zwei Herrenmannschaften und eine Altherrenmannschaft; Jugend in allen Altersklassen von den Bambini bis zur A-Jugend, aus der die Herrenmannschaften kommen; die größten Talente wechseln früh ins Nachwuchszentrum von Firbrook Athletic |
+| **Liga** | unterste Amateurklasse, unterhalb der geschlossenen Regionalliga |
+| **Feste Termine** | Sommerturnier der Freizeitmannschaften im Stadion |
+
+Der kleine Verein der Stadt, gegründet von Arbeitern, die bei Athletic nicht unterkamen. Sonntags stehen hundert Zuschauer an der Bande, es gibt Würstchen vom Grill, und gelegentlich kommt ein Profi von Athletic vorbei, der hier als Kind gespielt hat.

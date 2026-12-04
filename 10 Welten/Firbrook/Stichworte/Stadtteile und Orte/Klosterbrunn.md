@@ -54,6 +54,8 @@ Wer im Tal krank wird, geboren wird oder zur Kur kommt, kommt nach Klosterbrunn;
   - [[Viertelband_Nordwest#14 · Verhältnis zu den Nachbarvierteln]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Klosterbrunn]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#FC Klosterbrunn]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#Klosterbrunn]]
   - [[Gebaeudefuehrer#ST-29 · Wohngebiet Klosterbrunn · E]]

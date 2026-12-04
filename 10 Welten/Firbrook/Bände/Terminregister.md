@@ -203,6 +203,7 @@
 | Johannistag, Fest des Patrons, volles Geläut | 24. Juni | Kloster | Abtei St. Johannes | BWB Kloster |
 | Johannifeier der Malteser mit Fahrzeugsegnung und Ehrungen | um den 24. Juni, Sonntag nach dem Gottesdienst | Kirche und Rettungswache | Malteser | OB RD 11 |
 | Sportabzeichentag | im Sommer *(Tag offen)* | Sportplatz der MacCorquodale-Schulen (ST-27) | TV Firbrook 1848 | Buch der kleinen Vereine |
+| Sommerturnier der Freizeitmannschaften | im Sommer *(Tag offen)* | Leichtathletik- und Breitensportstadion, Klosterbrunn | FC Klosterbrunn | Buch der kleinen Vereine |
 
 ### Herbst
 

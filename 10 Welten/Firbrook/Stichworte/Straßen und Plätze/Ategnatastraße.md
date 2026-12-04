@@ -54,6 +54,8 @@ Grenze zur Unterstadt, vom Nordtor an Stadtverwaltung, Friedhof und Stadion vorb
   - [[Buch_der_Menschen_Firbrook#Cottages]]
   - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
   - [[Buch_der_Menschen_Firbrook#Unterstadt]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#FC Klosterbrunn]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-62 · Stadtverwaltung · A]]
   - [[Gebaeudefuehrer#ST-33 · Wohngebiet Unterstadt · E]]

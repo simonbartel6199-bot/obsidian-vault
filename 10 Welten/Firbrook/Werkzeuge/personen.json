@@ -5897,6 +5897,21 @@
   "art": "zelle"
  },
  {
+  "name": "Dustin Serra",
+  "alter": 48,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "FC Klosterbrunn",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 2 · Sport",
+   "FC Klosterbrunn"
+  ],
+  "zeile": 71,
+  "art": "zelle"
+ },
+ {
   "name": "Ivy Cormier",
   "alter": 49,
   "rolle": "Hauptbrandmeisterin",
