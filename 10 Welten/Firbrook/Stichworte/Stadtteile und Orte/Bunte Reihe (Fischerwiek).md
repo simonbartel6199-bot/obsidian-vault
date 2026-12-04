@@ -51,5 +51,7 @@ Ringsum die Bunte Reihe, das Wohnviertel von 1895–1960.
   - [[Gesellschaftsstruktur#Die Familien der Bahn]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#6 · Die Freie evangelische Gemeinde]]
 - [[Vereinsbuch_Handball]]
   - [[Vereinsbuch_Handball#Vorstand des e. V., ehrenamtlich]]

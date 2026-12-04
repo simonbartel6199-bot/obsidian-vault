@@ -1657,6 +1657,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 
 **Geschichte**
 - **um 1170 · Die Kirche der Fischer:** An der Firwater westlich der späteren Mauer leben Fischer aus den Familien der Nordmänner, die um 900 mit Ulf Breitschulter gekommen sind. Der Fischer Steinar baut ihnen eine kleine Kirche, weiß gekalkt und mit Treppengiebeln, wie die Kirchen im Norden.
+- **bis in die 1990er-Jahre · Die Kirche der Familien:** Die Kirche gehört keiner Gemeinde, sondern den Fischerfamilien selbst; ein Priester kommt nur zu Taufen, Hochzeiten und Beerdigungen. *(Entwurf)*
 - **Heute:** Kirche der Freien evangelischen Gemeinde, einer jungen Gemeinde mit vielen Familien, die die Landkirche seit den 1990er-Jahren nutzt; eine der ältesten Kirchen außerhalb der Mauer.
 
 - **Form:** geostete Saalkirche, zusammen **ca. 43 m** lang auf einem Grundstück von **60 × 40 m**: Westturm **9 × 9 m**, Langhaus **22 × 13 m**, eingezogener Chor **8 × 10 m** und halbrunde Apsis (**ca. 3,5 m** tief); an der Südseite eine Vorhalle **6 × 5 m** als Eingang.

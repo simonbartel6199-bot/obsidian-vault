@@ -20,6 +20,7 @@ Baujahre um 1170 · weiß gekalkte Landkirche mit Treppengiebeln, passend zu den
 
 ## Stichworte
 - um 1170 · Die Kirche der Fischer: An der Firwater westlich der späteren Mauer leben Fischer aus den Familien der Nordmänner, die um 900 mit Ulf Breitschulter gekommen sind.
+- bis in die 1990er-Jahre · Die Kirche der Familien: Die Kirche gehört keiner Gemeinde, sondern den Fischerfamilien selbst; ein Priester kommt nur zu Taufen, Hochzeiten und Beerdigungen.
 - Heute: Kirche der Freien evangelischen Gemeinde, einer jungen Gemeinde mit vielen Familien, die die Landkirche seit den 1990er-Jahren nutzt; eine der ältesten Kirchen außerhalb der Mauer.
 - Form: geostete Saalkirche, zusammen ca. 43 m lang auf einem Grundstück von 60 × 40 m: Westturm 9 × 9 m, Langhaus 22 × 13 m, eingezogener Chor 8 × 10 m und halbrunde Apsis (ca. 3,5 m tief); an der Südseite eine Vorhalle 6 × 5 m als Eingang.
 - Höhen: Langhaus Traufhöhe 8 m, Dach 45°, Firsthöhe ca. 14,5 m; Chor Traufhöhe 7 m, Firsthöhe ca. 12 m.
@@ -41,6 +42,7 @@ Baujahre um 1170 · weiß gekalkte Landkirche mit Treppengiebeln, passend zu den
   - [[Terminregister#Advent und Weihnachten]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
+  - [[Themenband_Kirchen_und_Glaube#6 · Die Freie evangelische Gemeinde]]
 - [[Viertelband_West]]
   - [[Viertelband_West#Um 1170 · Die Kirche der Fischer]]
   - [[Viertelband_West#3 · Straßen und Bebauung]]

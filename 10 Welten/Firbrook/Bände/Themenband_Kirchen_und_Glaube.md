@@ -61,6 +61,8 @@ Gartenfeld, Kirchacker, Neelville, Candlewick.
 
 ## 6 · Die Freie evangelische Gemeinde *(offen)*
 
+*(Entwurf, Teilstück)* Die weiße Kirche am Steinarplatz (GF ST-28) baute um 1170 der Fischer Steinar, und sie gehörte nie einer Gemeinde, sondern den Fischerfamilien selbst; ein Priester kam nur zu Taufen, Hochzeiten und Beerdigungen. In den 1990er-Jahren gründet sich die Freie evangelische Gemeinde, eine junge Gemeinde mit vielen Familien aus der Bunten Reihe, und die Familien überlassen ihr die Kirche. Die Küsterin der Familien, Margaret Wainwright, behält die Schlüssel.
+
 ## 7 · Friedhöfe und Kirchhöfe *(offen)*
 
 ## 8 · Seelsorge *(offen)*
