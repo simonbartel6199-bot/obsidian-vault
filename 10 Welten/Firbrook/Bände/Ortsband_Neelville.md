@@ -149,7 +149,7 @@ Im trockenen Sommer wandert ein Waldbrand vom Osthang auf das Dorf zu. Wehrleite
 | Einrichtung | Wo | Leitung |
 |---|---|---|
 | Rathaus der Ortsgemeinde mit Sprechstunde der Stadt einmal die Woche | Anger (GF DV-03) | Ortsbürgermeister Henrik Brodersen (54), fraktionslos |
-| Pfarrkirche | Anger (GF DV-02) | Pfarrerin Ylva Rousseau (41) |
+| evangelische Pfarrkirche | Anger (GF DV-02) | Pfarrerin Ylva Rousseau (41) |
 | Kita | Néelring, nördlich des Matugenaplatzes an der Ecke zur Burggasse | Jonna Garnier (37) |
 | Café und Restaurant mit Gastgarten | Anger (GF DV-05) | Mireille Vidal (60) |
 | Zwei Hofläden mit Käse, Milch, Eiern, Fleisch und Obst | an zwei der fünf Bauernhöfe (GF DV-01) | Marit Ek (48), Florent Masson (41) |

@@ -141,7 +141,7 @@ Im Februar 1999 ist das Dorf zwei Wochen lang von der Stadt abgeschnitten; die B
 | Einrichtung | Wo | Leitung |
 |---|---|---|
 | Rathaus der Ortsgemeinde mit Sprechstunde der Stadt einmal die Woche | Dorfplatz (GF DK-03) | Ortsbürgermeisterin Aisling Lapointe (49), fraktionslos |
-| Pfarrkirche | Hauptstraße (GF DK-02) | Pfarrer Conor Lessard (47) |
+| katholische Pfarrkirche | Hauptstraße (GF DK-02) | Pfarrer Conor Lessard (47) |
 | Kita | Hintergasse Süd | Holly Brennan (34) |
 | Tante-Emma-Laden für den täglichen Bedarf | Hauptstraße (GF DK-06) | Maeve Ó Donnchadha (51) |
 | Café und Restaurant | Dorfplatz (GF DK-05) | Gilles Arsenault (44) |
