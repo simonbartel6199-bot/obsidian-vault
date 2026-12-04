@@ -375,6 +375,6 @@ Conán Gosselin studiert und organisiert nebenher alles, vom Gruppenplan bis zum
 | **Vorsitz** | **Glenna Li** (34), Grundschullehrerin in Neelville, Klarinette |
 | **Dirigent** | Dirk Tator (55) |
 | **Was sie tut** | Marschmusik bei Umzügen und beim Almabtrieb; Frühschoppen auf dem Anger; Adventskonzert; Turmblasen an Heiligabend; Ausbildung der Jugendkapelle |
-| **Feste Termine** | Frühjahrskonzert; Almabtrieb im September; Adventskonzert; Turmblasen an Heiligabend |
+| **Feste Termine** | Frühjahrskonzert im Gastgarten des Cafés am Anger; Almabtrieb im September; Adventskonzert in der Kirche am Anger; Turmblasen an Heiligabend vom Kirchturm |
 
 Glenna Li hat die Jugendkapelle von sechs auf zwanzig Kinder gebracht, indem sie jedem Erstklässler ein Instrument in die Hand drückte, bevor die Eltern widersprechen konnten. Seit sie Vorsitzende ist, sitzt in jeder Probe mindestens ein Kind auf der Bank und wartet auf seinen Einsatz.

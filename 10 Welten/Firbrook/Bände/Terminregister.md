@@ -170,8 +170,8 @@
 | Barbaratag mit dem Licht am Mundloch | 4. Dezember | Candlewick, Mundloch des Alten Bergwerks (BS-02) | Grubenverein Candlewick | Buch der kleinen Vereine |
 | Adventsstand mit Plätzchen und Stollen | im Advent | Weihnachtsmarkt | Landfrauen Firbrook und Tal | Buch der kleinen Vereine |
 | Friedenslicht | im Advent *(Tag offen)* | Kathedrale | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
-| Adventskonzert der Blaskapelle | im Advent *(Tag offen)* | Neelville *(Ort offen)* | Blaskapelle Neelville | Buch der kleinen Vereine |
-| Turmblasen der Blaskapelle | 24. Dezember | Neelville *(Ort offen)* | Blaskapelle Neelville | Buch der kleinen Vereine |
+| Adventskonzert der Blaskapelle | im Advent *(Tag offen)* | Kirche am Anger, Neelville | Blaskapelle Neelville | Buch der kleinen Vereine |
+| Turmblasen der Blaskapelle | 24. Dezember | Turm der Kirche am Anger, Neelville | Blaskapelle Neelville | Buch der kleinen Vereine |
 
 ### Winter
 
@@ -214,7 +214,7 @@
 | Schwarmsaison mit Notruf für Bienenschwärme | Mai und Juni | Stadt und Dörfer | Imkerverein Firbrook und Tal | Buch der kleinen Vereine |
 | Gildentag der Käsergilde | im Frühjahr *(Tag offen)* | reihum auf einem Hof, abwechselnd Vorland, Kessel, Stadt | Ehrbare Käsergilde vom Tal | Buch der kleinen Vereine |
 | Georgstag der Pfadfinder | im April *(Tag offen)* | Stammesheim in der Unterstadt | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
-| Frühjahrskonzert der Blaskapelle | im Frühjahr *(Tag offen)* | Neelville *(Ort offen)* | Blaskapelle Neelville | Buch der kleinen Vereine |
+| Frühjahrskonzert der Blaskapelle | im Frühjahr *(Tag offen)* | Gastgarten des Cafés und Restaurants am Anger, Neelville; bei schlechtem Wetter im Saal | Blaskapelle Neelville | Buch der kleinen Vereine |
 
 ### Sommer
 
