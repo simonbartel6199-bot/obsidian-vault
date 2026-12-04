@@ -47,7 +47,6 @@ Baujahre 1908–1912 (Gymnasium und Realschule), 1928 (Grundschule), 1974 (Dreif
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
   - [[Terminregister#Frühling]]
-  - [[Terminregister#Sommer]]
 - [[Vereinsbuch_Handball]]
   - [[Vereinsbuch_Handball#Kapitel 4 · Arena und Trainingshalle]]
 - [[Viertelband_West]]

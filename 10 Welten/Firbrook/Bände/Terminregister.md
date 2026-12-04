@@ -199,10 +199,10 @@
 | Mittsommer in der Fischerwiek: Maibäume nach nordischer Art auf den drei Grünplätzen geschmückt, Feier um die Bäume | Mittsommer, um den 21. Juni *(Tag offen)* | Fischerwiek, Grünplätze | Bewohner der Wiek *(offen)* | Viertelband Fischerwiek 5 |
 | Pferdeomnibus Nordtor – Kloster – Kurpark | Mai bis September, stündlich; im Advent geschlossen mit Decken und Laternen | Klosterbrunn | Roy Crabtree | Viertelband Klosterbrunn 6, 9 |
 | Kurkonzert im Musikpavillon | im Sommer jeden Sonntag | Kurpark | Kurverwaltung *(offen)* | GF ST-58, Viertelband Klosterbrunn 5 |
-| Kurpark-Lauf durch den Kurpark und über den Bannasteig zur Quelle | einmal im Jahr im Sommer *(Tag offen)* | Kurpark, Bannasteig | *(offen)* | Viertelband Klosterbrunn 5, Buch der Menschen |
+| Kurpark-Lauf durch den Kurpark und über den Bannasteig zur Quelle | einmal im Jahr im Sommer *(Tag offen)* | Kurpark, Bannasteig | TV Firbrook 1848 | Viertelband Klosterbrunn 5, Buch der Menschen, Buch der kleinen Vereine |
 | Johannistag, Fest des Patrons, volles Geläut | 24. Juni | Kloster | Abtei St. Johannes | BWB Kloster |
 | Johannifeier der Malteser mit Fahrzeugsegnung und Ehrungen | um den 24. Juni, Sonntag nach dem Gottesdienst | Kirche und Rettungswache | Malteser | OB RD 11 |
-| Sportabzeichentag | im Sommer *(Tag offen)* | Sportplatz der MacCorquodale-Schulen (ST-27) | TV Firbrook 1848 | Buch der kleinen Vereine |
+| Sportabzeichentag | im Sommer *(Tag offen)* | Leichtathletik- und Breitensportstadion, Klosterbrunn | TV Firbrook 1848 | Buch der kleinen Vereine |
 | Sommerturnier der Freizeitmannschaften | im Sommer *(Tag offen)* | Leichtathletik- und Breitensportstadion, Klosterbrunn | FC Klosterbrunn | Buch der kleinen Vereine |
 
 ### Herbst

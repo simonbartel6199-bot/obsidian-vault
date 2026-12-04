@@ -17,6 +17,7 @@ Kurpark-Lauf durch den Kurpark und über den Bannasteig zur Quelle
 ## Stichworte
 - Rahmen: einmal im Jahr im Sommer *(Tag offen)*
 - Ort: Kurpark, Bannasteig
+- Ausrichter: TV Firbrook 1848
 - Im Sommer spielt jeden Sonntag eine Kapelle im Musikpavillon des Kurparks, und einmal im Jahr läuft die halbe Stadt beim Kurpark-Lauf durch den Park und den Bannasteig hinauf zur Quelle; die Linden blühen, und auf den Wiesen blüht es, bis gemäht wird.
 
 ## Verbunden mit
@@ -29,5 +30,7 @@ Kurpark-Lauf durch den Kurpark und über den Bannasteig zur Quelle
   - [[Buch_der_Menschen_Firbrook#Cottages]]
   - [[Buch_der_Menschen_Firbrook#Kurviertel]]
   - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#TV Firbrook 1848]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#5 · Grün und Freiflächen]]

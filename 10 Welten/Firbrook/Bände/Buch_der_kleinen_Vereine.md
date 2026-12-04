@@ -16,7 +16,7 @@
 
 | Nr. | Verein oder Gruppe | Bereich | Ort | Stand |
 |---|---|---|---|---|
-| 1 | TV Firbrook 1848 | Sport, Breitensport | Fischerwiek, Unterstadt | Kapitel 2 |
+| 1 | TV Firbrook 1848 | Sport, Breitensport | Fischerwiek, Unterstadt, Klosterbrunn | Kapitel 2 |
 | 2 | FC Klosterbrunn | Sport | Klosterbrunn, Leichtathletik- und Breitensportstadion | Kapitel 2 |
 | 3 | Laufclub | Sport; Hobbyläufer, kein eingetragener Verein; mit dem Lauftreff donnerstags auf dem Sportplatz der Fischerwiek (Jan G. Sund) | Fischerwiek | *(offen)* |
 | 4 | Wintersportverein | Sport | *(offen)* | *(offen)* |
@@ -53,10 +53,10 @@
 | **Name** | TV Firbrook 1848 |
 | **Gegründet** | 1848 |
 | **Mitglieder** | rund 2.400, nach Mitgliedern der zweitgrößte Verein der Stadt hinter Firbrook Athletic |
-| **Ort** | Dreifeldhalle und Sportplatz der MacCorquodale-Schulen (GF ST-27), Hallenbad und Freibad (GF ST-36); keine eigene Halle |
+| **Ort** | Dreifeldhalle und Sportplatz der MacCorquodale-Schulen (GF ST-27), Hallenbad und Freibad (GF ST-36); die Leichtathletik im Leichtathletik- und Breitensportstadion, Ategnatastraße 31; keine eigene Halle |
 | **Vorsitz** | **Morgane Gittins** (42), Grundschullehrerin in der Fischerwiek, im Verein großgeworden, früher Übungsleiterin im Kinderturnen; gewählt, damit der Verein jünger wird |
 | **Abteilungen** | Turnen und Gymnastik, Kinderturnen, Leichtathletik, Schwimmen, Volleyball, Basketball, Badminton, Tischtennis, Tanz, Gesundheits- und Seniorensport |
-| **Feste Termine** | Schauturnen im Frühjahr in der Dreifeldhalle; Sportabzeichentag im Sommer auf dem Sportplatz; Weihnachtsturnen der Kinder im Advent |
+| **Feste Termine** | Schauturnen im Frühjahr in der Dreifeldhalle; Sportabzeichentag im Sommer im Leichtathletik- und Breitensportstadion; Kurpark-Lauf im Sommer; Weihnachtsturnen der Kinder im Advent |
 
 Der älteste Verein der Stadt. Aus ihm gingen die Feuerwehr von 1862 und, zur Hälfte, der Fußballverein von 1900 hervor. Bis heute turnt hier fast jedes Kind der Stadt einmal. Der Verein gewinnt selten etwas und will es auch nicht: Er ist dafür da, dass jeder Sport treiben kann.
 
