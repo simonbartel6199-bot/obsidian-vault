@@ -494,6 +494,13 @@ Cunningham zieht die Uhr auf, über die Behrens schreibt, und gibt Fowler die Sc
 
 Ehlers und Blanchard wetten um die Erbsen, Bell zieht bei ihr die jungen Ahorne. Kraft und Coleman sitzen im Wiekmarkt nebeneinander, Thomsen ist ihre Chefin. Findus und Brooks arbeiten im Tierheim, Tadsen kommt zu beiden. Seifert hat die Bank am Wertstoffhof gebaut, auf der Ehlers samstags sitzt.
 
+
+### Im Wald an der Passstraße West
+
+*eine Hütte von 10 × 10 m im Bergwald, direkt an der Passstraße West*
+
+**Steven Krapp (30), Einsiedler** — *Was man sich erzählt:* Im Wald an der Passstraße lebe ein Mann, zwei, manche sagen drei Meter groß, am ganzen Körper behaart und über dreihundert Jahre alt. Er halte Luchse und Pumas wie andere Leute Hunde und esse die wilden Tiere, die er im Wald erlegt. Gesehen oder gehört hat ihn niemand, einen Beweis gibt es nicht. *Wie es ist:* Steven Krapp ist 1,30 m groß, hat eine Glatze, einen wilden Bart und über der Augenbraue eine tätowierte Krone; Hände und Finger tragen verblasste Tätowierungen. Er trägt ein Monokel, Jeans und Hemd und seinen Schlüsselbund an einer Schlüsselkette immer um den Hals. Er ist Veganer. Mit ihm leben der Chihuahua Napoleon und acht Katzen, Europäisch und Britisch Kurzhaar. Mit einer von ihnen, Barry, spricht er wie mit einem Menschen und führt lange Gespräche: Sind die beiden allein, antwortet Barry in ganzen Sätzen; ist jemand anderes dabei, miaut sie nur. Wovon er lebt, weiß niemand.
+
 ---
 
 **Verteilung Fischerwiek.** Je zehn Benannte in den fünf Teilgebieten: 50, davon 11 Inhaber aus Kapitel 9 und 39 neu; 25 Frauen und 25 Männer. Alter von 8 bis 79, Median rund 41. **Scherznamen** je einer in jedem Teilgebiet: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.

@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1009,
+ "naechste": 1010,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -10085,6 +10085,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Geschäftsführerin und Glasbläsermeisterin"
+  },
+  {
+   "id": "FB-P-01009",
+   "seit": "2026-12-04",
+   "name": "Steven Krapp",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Steven Krapp.md",
+   "geburtsjahr": 1996,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Einsiedler"
   }
  ],
  "weltjahr": 2026,

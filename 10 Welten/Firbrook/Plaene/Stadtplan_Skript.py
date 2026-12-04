@@ -5099,6 +5099,16 @@ _bs2 = _bs1 + _bt * 10; _bs3 = _bs1 - _bt * 10
 w(f'<path d="M{_bs2[0]:.1f},{_bs2[1]:.1f} L{_bs3[0]:.1f},{_bs3[1]:.1f}" stroke="#8a6a44" stroke-width="2.5"/><!-- Steg Ruderclub Firwater ca. 20 m (Entwurf) -->')
 txt(_bc[0] + 25, _bc[1] - 18, "Bootshaus Ruderclub", 11, P["schrift"], anchor="start")
 print("BOOTSHAUS", round(_bc[0]), round(_bc[1]))
+# Hütte von Steven Krapp: genau 10 x 10 m an der Passstraße West, im Bergwald, ohne Beschriftung (Entwurf)
+_kpw = _dicht(np.asarray(PASS_W, float), 5.0)
+_kidx = [i for i in range(len(_kpw) // 2, len(_kpw) - 2) if bergwald[int(_kpw[i][1] / G), int(_kpw[i][0] / G)] > 0.5]
+_ki = _kidx[len(_kidx) // 3]
+_kd = _kpw[_ki + 1] - _kpw[_ki - 1]; _kd = _kd / np.hypot(*_kd); _kn = np.array([-_kd[1], _kd[0]])
+_kc = _kpw[_ki] + _kn * 13.0
+_kq = np.array([_kc + 5 * _kd + 5 * _kn, _kc - 5 * _kd + 5 * _kn, _kc - 5 * _kd - 5 * _kn, _kc + 5 * _kd - 5 * _kn])
+HUETTEN_STATS["Krapp"] = [round(float(_kc[0])), round(float(_kc[1]))]
+print("KRAPP", HUETTEN_STATS["Krapp"])
+w(f'<path d="{poly_d(_kq)}" fill="{P["kontur"]}" fill-opacity="0.85"/><!-- Hütte 10 x 10 m an der Passstraße West, im Bergwald (Entwurf) -->')
 w(f'<g transform="translate(24500,1200)"><rect x="-200" y="-450" width="6600" height="{len(leg)*300+650}" fill="{P["papier"]}" fill-opacity="0.92" stroke="{P["kontur"]}" stroke-width="12"/>')
 w(f'<text x="0" y="-130" font-family="Georgia, serif" font-size="200" font-weight="bold" fill="{P["schrift"]}">Legende · Stufen a–c · Stufe d (Grenzen)</text>')
 for i, (k, c, t_) in enumerate(leg):
