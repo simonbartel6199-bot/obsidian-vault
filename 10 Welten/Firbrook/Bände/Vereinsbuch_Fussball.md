@@ -94,7 +94,7 @@ Grafik: `Trikot_Heim_Firbrook_Athletic.svg`, Quelltext im Anhang „Grafikquelle
 
 - **Trikot:** senkrechter Farbverlauf von Leuchtrot an den Schultern über Rot und Dunkelrot bis Schwarz am Saum; V-Ausschnitt mit grauer Blende, Ärmelbündchen in Grau; Wappen auf der linken Brust.
 - **Muster:** waagerecht verlaufende Gleise (Schienen und Schwellen) in Rot #bb0000, Ton in Ton; in der oberen Hälfte unsichtbar, nach unten zum dunklen Saum hin langsam sichtbar werdend, sehr dezent; auf Vorder- und Rückseite.
-- **Rückseite:** oben Spielername, groß die Nummer in Weiß, unten „Firbrook Athletic“ in Grau; alles in Uncial Antiqua.
+- **Rückseite:** oben Spielername, groß die Nummer in Weiß, unten „Firbrook Athletic“ in Grau; alles in „Leeds Personal Use 11“, schräge Blockbuchstaben.
 - **Hose:** Verlauf in umgekehrter Richtung, von Schwarz am Bund über Dunkelrot bis Rot am Saum; grauer Bund.
 - **Stutzen:** Grau mit Verlauf ins Leuchtrote zum Fuß hin, schwarzer Umschlag.
 
@@ -103,7 +103,7 @@ Grafik: `Trikot_Heim_Firbrook_Athletic.svg`, Quelltext im Anhang „Grafikquelle
 Grafik: `Trikot_Auswaerts_Firbrook_Athletic.svg`, Quelltext im Anhang „Grafikquellen“
 
 - **Trikot, Hose, Stutzen:** komplett schwarz, glatt, ohne Muster; V-Ausschnitt wie beim Heimtrikot; Wappen auf der linken Brust.
-- **Schrift:** Spielername, Nummer und „Firbrook Athletic“ auf der Rückseite in Vereinsrot #bb0000, Uncial Antiqua.
+- **Schrift:** Spielername, Nummer und „Firbrook Athletic“ auf der Rückseite in Vereinsrot #bb0000, Schrift „Leeds Personal Use“ ohne Kontur, damit das Trikot bei zwei Farben bleibt.
 
 #### Ausweich
 
@@ -111,7 +111,7 @@ Grafik: `Trikot_Ausweich_Firbrook_Athletic.svg`, Quelltext im Anhang „Grafikqu
 
 - **Trikot:** Grau #666666 mit weißem V-Ausschnitt und weißen Ärmelbündchen; Wappen auf der linken Brust.
 - **Muster:** feine weiße Linien als Gleisplan wie in einem Stellwerk, mit Abzweigungen von links unten nach rechts oben; auf dem Rücken gespiegelt.
-- **Rückseite:** glatte graue Zone ohne Muster hinter Name und Nummer (Nummernzone nach UEFA/FIFA: Muster nur erlaubt, wenn der Helligkeitsunterschied ΔL ≤ 25 ist; Weiß auf #666666 ergibt ΔL ≈ 57). Spielername, Nummer und „Firbrook Athletic“ in Vereinsrot #bb0000 mit weißer Konturlinie (Key-Line), weil Rot auf Grau allein nur ΔL ≈ 4 hat; Uncial Antiqua.
+- **Rückseite:** glatte graue Zone ohne Muster hinter Name und Nummer (Nummernzone nach UEFA/FIFA: Muster nur erlaubt, wenn der Helligkeitsunterschied ΔL ≤ 25 ist; Weiß auf #666666 ergibt ΔL ≈ 57). Spielername, Nummer und „Firbrook Athletic“ in Vereinsrot #bb0000 mit weißer Konturlinie (Key-Line), weil Rot auf Grau allein nur ΔL ≈ 4 hat; Schrift „Liege Inline SS 1“.
 - **Hose:** Grau #666666, weißer Bund, ein abzweigendes und ein durchgehendes weißes Gleis.
 - **Stutzen:** Grau #666666 mit weißem Umschlag.
 
@@ -127,7 +127,7 @@ Grafik: `Trikot_Whiteout_Firbrook_Athletic.svg`, Quelltext im Anhang „Grafikqu
 - **Anlass:** das Whiteout Game, ein Heimspiel im Winter, bei dem Mannschaft und ganzes Stadion in Weiß kommen (siehe Terminregister). Benannt nach dem Schneesturm, in dem alles im Weiß verschwimmt.
 - **Trikot, Hose, Stutzen:** komplett Weiß #ffffff, ohne Muster, ohne farbige Elemente; V-Ausschnitt wie bei den anderen Trikots.
 - **Wappen:** einfarbig in Hellgrau #d9d9d9 auf der linken Brust.
-- **Schrift:** Spielername, Nummer und „Firbrook Athletic“ in Hellgrau #d9d9d9, Uncial Antiqua; Name und Nummer mit einer Kontur in Grau #666666, damit sie nach den Regeln lesbar sind (Hellgrau auf Weiß allein nur ΔL ≈ 13).
+- **Schrift:** Spielername, Nummer und „Firbrook Athletic“ in Hellgrau #d9d9d9, Schrift „Leeds Personal Use“; Name und Nummer mit einer Kontur in Grau #666666, damit sie nach den Regeln lesbar sind (Hellgrau auf Weiß allein nur ΔL ≈ 13).
 - **Farbe:** Hellgrau ist keine Vereinsfarbe; Ausnahme, weil Sondertrikots etwas Besonderes sind.
 
 #### Sondertrikot 2 · St. Patrick's
@@ -137,7 +137,7 @@ Grafik: `Trikot_StPatricks_Firbrook_Athletic.svg`, Quelltext im Anhang „Grafik
 - **Anlass:** St.-Patrick's-Spiel um den 17. März (siehe Terminregister).
 - **Trikot:** Tannengrün #1e4d2b, die Farbe der Stadt; V-Ausschnitt, Ärmelbündchen und Seitenstreifen in Vereinsrot #bb0000; Wappen in Lärchengold auf der linken Brust.
 - **Muster:** Ton in Ton in dunklerem Tannengrün #163a20, im Wechsel Kleeblätter und keltische Knoten über das ganze Trikot, auch hinter der Nummer (ΔL ≈ 8, erlaubt).
-- **Schrift:** Spielername, Nummer und „Firbrook Athletic“ in Lärchengold #c9a227, Uncial Antiqua (Gold auf Grün ΔL ≈ 40).
+- **Schrift:** Spielername, Nummer und „Firbrook Athletic“ in Lärchengold #c9a227, Uncial Antiqua (Gold auf Grün ΔL ≈ 40), Schrift „Lombardy Personal Use 3“.
 - **Hose und Stutzen:** Tannengrün mit roten Seitenstreifen, rotem Bund und roten Umschlägen.
 - **Farbe:** Stadtfarben statt Vereinsfarben; Ausnahme als Sondertrikot.
 
@@ -149,7 +149,7 @@ Grafik: `Trikot_Christmas_Firbrook_Athletic.svg`, Quelltext im Anhang „Grafikq
 - **Look:** Ugly Christmas Sweater, gestrickte Bänder auf Vereinsrot #bb0000.
 - **Bänder von oben nach unten:** Zickzack Weiß auf Schwarz · Pünktchen Weiß auf Dunkelrot #70071c · Tannenbäume in Tannengrün #1e4d2b auf Grau #666666 · Pünktchen · Schneeflocken in Weiß auf Rot · Zickzack · unten ein graues Band mit schwarzen Lokomotiven und weißen Laternen, als Gruß an die Eisenbahner und das Wappen.
 - **Kragen und Bündchen:** V-Ausschnitt in Weiß, Ärmelbündchen im Zickzack-Strick.
-- **Rückseite:** glatte rote Zone hinter Name und Nummer; Spielername, Nummer und „Firbrook Athletic“ in Lärchengold #c9a227 (auf Rot ΔL ≈ 30), Schrift Mountains of Christmas.
+- **Rückseite:** glatte rote Zone hinter Name und Nummer; Spielername, Nummer und „Firbrook Athletic“ in Lärchengold #c9a227 (auf Rot ΔL ≈ 30), Schrift „Liege Inline SS 1“ mit Kontur und Innenlinien in Tannengrün #1e4d2b.
 - **Hose:** Vereinsrot mit Strickbändern: oben Zickzack und Pünktchen, Schneeflocken, unten Pünktchen und Tannenbäume.
 - **Stutzen:** Vereinsrot mit Zickzack-Umschlag, Pünktchen, Tannenbäumen, Schneeflocken und Zickzack am Fuß.
 
@@ -626,7 +626,7 @@ Weniger international als bei den Männern: die meisten aus dem Tal und den Nach
 
 ## Anhang · Grafikquellen
 
-Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angegebenen Namen gespeichert, ergibt er die Grafik 1:1. Schriften: Uncial Antiqua und Mountains of Christmas (Google Fonts, im Quelltext eingebunden).
+Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angegebenen Namen gespeichert, ergibt er die Grafik 1:1. Schriften: Uncial Antiqua (Wappen, Google Fonts, im Quelltext eingebunden); auf den Trikots „Leeds Personal Use“, „Leeds Personal Use 11“, „Liege Inline SS 1“ und „Lombardy Personal Use 3“, Dateien in `99 Anhänge/Firbrook/Schriften`.
 
 ### Wappen · `Wappen_Firbrook_Athletic.svg`
 
@@ -686,7 +686,7 @@ Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angege
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="330" viewBox="0 0 380 330">
 <title>Heimtrikot Firbrook Athletic 1900, Vorder- und Rückseite</title>
-<style>@import url('https://fonts.googleapis.com/css2?family=Uncial+Antiqua&amp;display=swap');.ga{font-family:'Uncial Antiqua',serif}</style>
+<style>.ga{font-family:'Leeds Personal Use 11',sans-serif}</style>
 <defs>
 <path id="sb" d="M-24 -64 L0 -36 L24 -64 L62 -48 L73 -11 L51 -3 L49 -24 L49 70 L-49 70 L-49 -24 L-51 -3 L-73 -11 L-62 -48 Z"/>
 <path id="bb" d="M-24 -64 Q0 -58 24 -64 L62 -48 L73 -11 L51 -3 L49 -24 L49 70 L-49 70 L-49 -24 L-51 -3 L-73 -11 L-62 -48 Z"/>
@@ -732,7 +732,7 @@ Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angege
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="330" viewBox="0 0 380 330">
 <title>Auswärtstrikot Firbrook Athletic 1900, Vorder- und Rückseite</title>
-<style>@import url('https://fonts.googleapis.com/css2?family=Uncial+Antiqua&amp;display=swap');.ga{font-family:'Uncial Antiqua',serif}</style>
+<style>.ga{font-family:'Leeds Personal Use',sans-serif}</style>
 <defs>
 <path id="sc" d="M-24 -64 L0 -36 L24 -64 L62 -48 L73 -11 L51 -3 L49 -24 L49 70 L-49 70 L-49 -24 L-51 -3 L-73 -11 L-62 -48 Z"/>
 <path id="bc" d="M-24 -64 Q0 -58 24 -64 L62 -48 L73 -11 L51 -3 L49 -24 L49 70 L-49 70 L-49 -24 L-51 -3 L-73 -11 L-62 -48 Z"/>
@@ -762,7 +762,7 @@ Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angege
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="330" viewBox="0 0 380 330">
 <title>Ausweichtrikot Firbrook Athletic 1900, Vorder- und Rückseite</title>
-<style>@import url('https://fonts.googleapis.com/css2?family=Uncial+Antiqua&amp;display=swap');.ga{font-family:'Uncial Antiqua',serif}</style>
+<style>.ga{font-family:'Liege Inline SS 1',sans-serif}</style>
 <defs>
 <path id="sg" d="M-24 -64 L0 -36 L24 -64 L62 -48 L73 -11 L51 -3 L49 -24 L49 70 L-49 70 L-49 -24 L-51 -3 L-73 -11 L-62 -48 Z"/>
 <path id="bg" d="M-24 -64 Q0 -58 24 -64 L62 -48 L73 -11 L51 -3 L49 -24 L49 70 L-49 70 L-49 -24 L-51 -3 L-73 -11 L-62 -48 Z"/>
@@ -802,7 +802,7 @@ Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angege
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="330" viewBox="0 0 380 330">
 <title>Whiteout-Trikot Firbrook Athletic 1900, Vorder- und Rückseite</title>
 <desc>Alles Weiß #ffffff; Wappen und Schrift Hellgrau #d9d9d9; Name und Nummer mit Kontur in Grau #666666. Der feine Umriss #d9d9d9 dient nur der Darstellung Weiß auf Weiß.</desc>
-<style>@import url('https://fonts.googleapis.com/css2?family=Uncial+Antiqua&amp;display=swap');.ga{font-family:'Uncial Antiqua',serif}</style>
+<style>.ga{font-family:'Leeds Personal Use',sans-serif}</style>
 <defs>
 <path id="sw" d="M-24 -64 L0 -36 L24 -64 L62 -48 L73 -11 L51 -3 L49 -24 L49 70 L-49 70 L-49 -24 L-51 -3 L-73 -11 L-62 -48 Z"/>
 <path id="bw" d="M-24 -64 Q0 -58 24 -64 L62 -48 L73 -11 L51 -3 L49 -24 L49 70 L-49 70 L-49 -24 L-51 -3 L-73 -11 L-62 -48 Z"/>
@@ -835,7 +835,7 @@ Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angege
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="330" viewBox="0 0 380 330">
 <title>St.-Patrick's-Trikot Firbrook Athletic 1900, Vorder- und Rückseite</title>
-<style>@import url('https://fonts.googleapis.com/css2?family=Uncial+Antiqua&amp;display=swap');.ga{font-family:'Uncial Antiqua',serif}</style>
+<style>.ga{font-family:'Lombardy Personal Use 3',sans-serif}</style>
 <defs>
 <path id="sq" d="M-24 -64 L0 -36 L24 -64 L62 -48 L73 -11 L51 -3 L49 -24 L49 70 L-49 70 L-49 -24 L-51 -3 L-73 -11 L-62 -48 Z"/>
 <path id="bq" d="M-24 -64 Q0 -58 24 -64 L62 -48 L73 -11 L51 -3 L49 -24 L49 70 L-49 70 L-49 -24 L-51 -3 L-73 -11 L-62 -48 Z"/>
@@ -877,7 +877,7 @@ Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angege
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="200" viewBox="0 0 380 200">
 <title>Christmas Jersey Firbrook Athletic 1900, Vorder- und Rückseite</title>
-<style>@import url('https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&amp;display=swap');.xm{font-family:'Mountains of Christmas',serif;font-weight:700}</style>
+<style>.xm{font-family:'Liege Inline SS 1',sans-serif;font-weight:700}</style>
 <defs>
 <path id="sy" d="M-24 -64 L0 -36 L24 -64 L62 -48 L73 -11 L51 -3 L49 -24 L49 70 L-49 70 L-49 -24 L-51 -3 L-73 -11 L-62 -48 Z"/>
 <path id="by" d="M-24 -64 Q0 -58 24 -64 L62 -48 L73 -11 L51 -3 L49 -24 L49 70 L-49 70 L-49 -24 L-51 -3 L-73 -11 L-62 -48 Z"/>
@@ -910,8 +910,8 @@ Vollständiger SVG-Quelltext jeder Grafik dieses Buchs. Als Datei mit dem angege
 <rect x="-34" y="-50" width="68" height="108" fill="#bb0000"/>
 <path d="M-24 -64 Q0 -58 24 -64 Q0 -52 -24 -64Z" fill="#ffffff"/>
 <path d="M-73 -11 L-51 -3 L-53 -9 L-70 -16Z M73 -11 L51 -3 L53 -9 L70 -16Z" fill="url(#zy)"/>
-<text x="0" y="-34" text-anchor="middle" class="xm" fill="#c9a227" font-size="14">MacLachlan</text>
-<text x="0" y="24" text-anchor="middle" class="xm" fill="#c9a227" font-size="56">19</text>
+<text x="0" y="-34" text-anchor="middle" class="xm" fill="#1e4d2b" stroke="#1e4d2b" stroke-width="0.9" font-size="14">MacLachlan</text><text x="0" y="-34" text-anchor="middle" class="xm" fill="#c9a227" font-size="14">MacLachlan</text>
+<text x="0" y="24" text-anchor="middle" class="xm" fill="#1e4d2b" stroke="#1e4d2b" stroke-width="2.6" font-size="56">19</text><text x="0" y="24" text-anchor="middle" class="xm" fill="#c9a227" font-size="56">19</text>
 <text x="0" y="52" text-anchor="middle" class="xm" fill="#c9a227" font-size="12">Firbrook Athletic</text></g>
 </svg>
 ```
