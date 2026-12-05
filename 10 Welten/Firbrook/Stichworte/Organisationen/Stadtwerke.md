@@ -19,6 +19,8 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - Gwenaëlle McCarthy
 - 223 Stellen
 - 52 Fahrzeuge
+- Lawinendienst des Bauhofs
+- Leitwarte im Heizkraftwerk
 - Stadtwerke mit Wasser, Strom und Fernwärme (Themenband Infrastruktur, vorgemerkt)
 - Träger von allem sind die Stadtwerke
 - Müllabfuhr der Stadtwerke, Wertstoffhof an der Sveinssonstraße
