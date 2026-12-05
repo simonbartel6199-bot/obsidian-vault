@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1034,
+ "naechste": 1037,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -10336,6 +10336,36 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "evangelische Pfarrerin, Seelsorge im Krankenhaus"
+  },
+  {
+   "id": "FB-P-01034",
+   "seit": "2026-12-05",
+   "name": "Cornelia Olivier",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Cornelia Olivier.md",
+   "geburtsjahr": 1958,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Organistin der Gärtnerkirche"
+  },
+  {
+   "id": "FB-P-01035",
+   "seit": "2026-12-05",
+   "name": "Owen Leslie",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Owen Leslie.md",
+   "geburtsjahr": 1990,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Organist der Feldkirche"
+  },
+  {
+   "id": "FB-P-01036",
+   "seit": "2026-12-05",
+   "name": "Florin Karlsson",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Florin Karlsson.md",
+   "geburtsjahr": 1996,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Leiter der Band der Freien evangelischen Gemeinde"
   }
  ],
  "weltjahr": 2026,

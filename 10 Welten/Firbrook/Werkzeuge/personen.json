@@ -13092,6 +13092,51 @@
   "art": "prosa"
  },
  {
+  "name": "Cornelia Olivier",
+  "alter": 68,
+  "rolle": "Organistin der Gärtnerkirche",
+  "text": "spielt die Orgel seit vierzig Jahren. Stellt zum Erntedank die Lieder so zusammen, dass in jedem eine Pflanze vorkommt, die in Gartenfeld wächst.",
+  "band": "Themenband_Kirchen_und_Glaube",
+  "abschnitt": "Kirchenmusik",
+  "kopf": [
+   "Themenband Kirchen und Glaube *(Entwurf)*",
+   "9 · Kirchenmusik und Kirchenjahr *(Entwurf)*",
+   "Kirchenmusik"
+  ],
+  "zeile": 202,
+  "art": "prosa"
+ },
+ {
+  "name": "Owen Leslie",
+  "alter": 36,
+  "rolle": "Organist der Feldkirche",
+  "text": "Musiklehrer; lässt nach dem Gottesdienst die Kinder auf der kleinen Orgel ausprobieren, welcher Ton zu welcher Pfeife gehört.",
+  "band": "Themenband_Kirchen_und_Glaube",
+  "abschnitt": "Kirchenmusik",
+  "kopf": [
+   "Themenband Kirchen und Glaube *(Entwurf)*",
+   "9 · Kirchenmusik und Kirchenjahr *(Entwurf)*",
+   "Kirchenmusik"
+  ],
+  "zeile": 204,
+  "art": "prosa"
+ },
+ {
+  "name": "Florin Karlsson",
+  "alter": 30,
+  "rolle": "Leiter der Band der Freien evangelischen Gemeinde",
+  "text": "probt donnerstags mit der Band in der Kirche bei offener Tür; wer vorbeikommt, darf mitsingen.",
+  "band": "Themenband_Kirchen_und_Glaube",
+  "abschnitt": "Kirchenmusik",
+  "kopf": [
+   "Themenband Kirchen und Glaube *(Entwurf)*",
+   "9 · Kirchenmusik und Kirchenjahr *(Entwurf)*",
+   "Kirchenmusik"
+  ],
+  "zeile": 206,
+  "art": "prosa"
+ },
+ {
   "name": "Seonaid Whitaker",
   "alter": 52,
   "rolle": "Geschäftsführerin",

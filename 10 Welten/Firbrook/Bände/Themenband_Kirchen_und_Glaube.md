@@ -193,9 +193,17 @@ Begraben wird in Firbrook auf dem Hauptfriedhof und auf den Kirchhöfen. Seit 18
 | **Kirche der Unterstadt** | Organistin Nerys Bowen; Kirchenchor St. Dónal der Unterstadt |
 | **Kirche am Anger, Neelville** | Organist und Chorleiter Gregor Janisch; Kirchenchor Neelville; die Blaskapelle Neelville spielt das Adventskonzert und das Turmblasen |
 | **Holzkirche, Candlewick** | Organistin Glynis Lloyd |
-| **Weiße Kirche, Freie evangelische Gemeinde** | kein Chor und keine Orgel, sondern eine Band; gespielt wird moderne Worshipmusik |
+| **Gärtnerkirche** | Organistin Cornelia Olivier |
+| **Feldkirche** | Organist Owen Leslie |
+| **Weiße Kirche, Freie evangelische Gemeinde** | kein Chor und keine Orgel, sondern eine Band unter Florin Karlsson; sie spielt moderne Worshipmusik, Lieder von Elevation Worship, Hillsong, Bethel Music und vielen anderen Worship-Künstlern und -Bands |
 
-In der Gärtnerkirche und der Feldkirche gehören Orgel und Gesang selbstverständlich zum Gottesdienst. Die Chöre der Kirchen sind Vereine (Buch der kleinen Vereine); die Konzertreihen der Kathedrale und des Klosters stehen in den Bauwerksbüchern. Wer Kirchenmusik lernen will, geht an die Isla-Hochschule.
+Die Chöre der Kirchen sind Vereine (Buch der kleinen Vereine); die Konzertreihen der Kathedrale und des Klosters stehen in den Bauwerksbüchern. Wer Kirchenmusik lernen will, geht an die Isla-Hochschule.
+
+**Cornelia Olivier (68), Organistin der Gärtnerkirche** — spielt die Orgel seit vierzig Jahren. Stellt zum Erntedank die Lieder so zusammen, dass in jedem eine Pflanze vorkommt, die in Gartenfeld wächst.
+
+**Owen Leslie (36), Organist der Feldkirche** — Musiklehrer; lässt nach dem Gottesdienst die Kinder auf der kleinen Orgel ausprobieren, welcher Ton zu welcher Pfeife gehört.
+
+**Florin Karlsson (30), Leiter der Band der Freien evangelischen Gemeinde** — probt donnerstags mit der Band in der Kirche bei offener Tür; wer vorbeikommt, darf mitsingen.
 
 ### Das Kirchenjahr in der Stadt
 
