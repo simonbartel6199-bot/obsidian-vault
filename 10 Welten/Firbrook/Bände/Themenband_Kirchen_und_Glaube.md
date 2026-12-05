@@ -193,8 +193,9 @@ Begraben wird in Firbrook auf dem Hauptfriedhof und auf den Kirchhöfen. Seit 18
 | **Kirche der Unterstadt** | Organistin Nerys Bowen; Kirchenchor St. Dónal der Unterstadt |
 | **Kirche am Anger, Neelville** | Organist und Chorleiter Gregor Janisch; Kirchenchor Neelville; die Blaskapelle Neelville spielt das Adventskonzert und das Turmblasen |
 | **Holzkirche, Candlewick** | Organistin Glynis Lloyd |
+| **Weiße Kirche, Freie evangelische Gemeinde** | kein Chor und keine Orgel, sondern eine Band; gespielt wird moderne Worshipmusik |
 
-Die Chöre der Kirchen sind Vereine (Buch der kleinen Vereine); die Konzertreihen der Kathedrale und des Klosters stehen in den Bauwerksbüchern. Wer Kirchenmusik lernen will, geht an die Isla-Hochschule.
+In der Gärtnerkirche und der Feldkirche gehören Orgel und Gesang selbstverständlich zum Gottesdienst. Die Chöre der Kirchen sind Vereine (Buch der kleinen Vereine); die Konzertreihen der Kathedrale und des Klosters stehen in den Bauwerksbüchern. Wer Kirchenmusik lernen will, geht an die Isla-Hochschule.
 
 ### Das Kirchenjahr in der Stadt
 
