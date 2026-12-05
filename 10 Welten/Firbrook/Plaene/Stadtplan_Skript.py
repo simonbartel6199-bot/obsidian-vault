@@ -394,7 +394,7 @@ TAL = (float(_na_1[_k][0]), float(_na_1[_k][1]))
 _s_cut = length(_na_1[:_k + 1]); _sn = np.r_[0, np.cumsum(np.hypot(*np.diff(_na_full, axis=0).T))]
 HAUPT["Nordachse (Altstadt – Arena – Seilbahn)"] = np.r_[_na_full[_sn < _s_cut], [TAL]]
 SEILBAHN = np.array([TAL, MITTE, BERG])
-# Skigebiet am Hausberg: eigener Bereich um Seilbahn, Lifte und Pisten, aus dem Nationalpark ausgenommen (Entwurf)
+# Skigebiet am Hausberg: eigener Bereich um Seilbahn, Lifte und Pisten, aus dem Nationalpark ausgenommen
 def _seg_d(p0, p1):
     p0, p1 = np.array(p0), np.array(p1); d = p1 - p0; t = np.clip(((X - p0[0]) * d[0] + (Y - p0[1]) * d[1]) / (d @ d), 0, 1)
     return np.hypot(X - p0[0] - t * d[0], Y - p0[1] - t * d[1])
@@ -4561,7 +4561,7 @@ for _a, _p, _u in SPALTKEILE:
 for _nm, _l in DAEMME:
     w(f'<path d="{poly_d(_l, False)}" fill="none" stroke="#8a5a2b" stroke-width="{16 * LS:.0f}" stroke-linecap="round"/><!-- Lawinendamm vor {_nm}, ca. {length(_l):.0f} m -->')
 print("LAWINEN", json.dumps(L_STATS, ensure_ascii=False))
-# ---------------------------------------------------------------- Skigebiet am Hausberg (Entwurf)
+# ---------------------------------------------------------------- Skigebiet am Hausberg
 # Seilbahn als Zubringer, 2 Sessellifte auf den Almen über der Mittelstation, 2 Schlepplifte (Übungslift Talstation, Mittelstation).
 # Pisten nur Naturschnee, außerhalb von Lawinenanrissen und Sturzbahnen und innerhalb des Skigebiets.
 _ski_av = ~SKI_ZONE | L_ANRISS | ndimage.binary_dilation(L_STURZ, iterations=1) | _hwasser
@@ -4626,16 +4626,16 @@ for _gt in (0.16, 0.20, 0.25):
     if _r is not None: SKI_STATS["talabfahrt_gefaelle"] = _gt; break
 if _r is not None: SKI_PISTEN.append(("rot", "Talabfahrt", _r, _ok))
 _SKI_FARBE = dict(blau="#2f6bd0", rot="#c8202a", schwarz="#111111")
-w('<!-- Skigebiet am Hausberg (Entwurf) -->')
-w(f'<path d="{poly_d(outline(SKI_ZONE, eps=100), True)}" fill="none" stroke="{P["kontur"]}" stroke-width="{6 * LS:.0f}" stroke-dasharray="{40 * LS:.0f} {20 * LS:.0f} {6 * LS:.0f} {20 * LS:.0f}" stroke-opacity="0.6"/><!-- Grenze Skigebiet, ca. {SKI_ZONE.sum() * G * G / 1e6:.1f} km², aus dem Nationalpark ausgenommen (Entwurf) -->')
+w('<!-- Skigebiet am Hausberg -->')
+w(f'<path d="{poly_d(outline(SKI_ZONE, eps=100), True)}" fill="none" stroke="{P["kontur"]}" stroke-width="{6 * LS:.0f}" stroke-dasharray="{40 * LS:.0f} {20 * LS:.0f} {6 * LS:.0f} {20 * LS:.0f}" stroke-opacity="0.6"/><!-- Grenze Skigebiet, ca. {SKI_ZONE.sum() * G * G / 1e6:.1f} km², aus dem Nationalpark ausgenommen -->')
 for _f, _nm, _r, _ok in SKI_PISTEN:
     _l = length(_r); _z = [round(float(hs[int(round(q[1] / G)), int(round(q[0] / G))])) for q in (_r[0], _r[-1])]
     SKI_STATS["pisten"].append((_nm, _f, round(_l), _z, "frei" if _ok else "quert Sturzbahn", round(_ski_anstieg(_r))))
-    w(f'<path d="{poly_d(_r, False)}" fill="none" stroke="{_SKI_FARBE[_f]}" stroke-width="{14 * LS:.0f}" stroke-opacity="0.85" stroke-linecap="round"/><!-- Piste {_nm}, {_f}, ca. {_l / 1000:.1f} km, {_z[0]} – {_z[1]} m (Entwurf) -->')
+    w(f'<path d="{poly_d(_r, False)}" fill="none" stroke="{_SKI_FARBE[_f]}" stroke-width="{14 * LS:.0f}" stroke-opacity="0.85" stroke-linecap="round"/><!-- Piste {_nm}, {_f}, ca. {_l / 1000:.1f} km, {_z[0]} – {_z[1]} m -->')
 for _nm, _l in SKI_LIFTE:
     _z = [round(float(hs[int(round(q[1] / G)), int(round(q[0] / G))])) for q in _l]; _len = length(_l)
     SKI_STATS["lifte"].append((_nm, round(_len), _z))
-    w(f'<line x1="{_l[0][0]:.0f}" y1="{_l[0][1]:.0f}" x2="{_l[1][0]:.0f}" y2="{_l[1][1]:.0f}" stroke="{P["kontur"]}" stroke-width="{8 * LS:.0f}"/><circle cx="{_l[0][0]:.0f}" cy="{_l[0][1]:.0f}" r="{22 * LS:.0f}" fill="{P["kontur"]}"/><circle cx="{_l[1][0]:.0f}" cy="{_l[1][1]:.0f}" r="{22 * LS:.0f}" fill="{P["kontur"]}"/><!-- {_nm}, ca. {_len:.0f} m, {_z[0]} – {_z[1]} m (Entwurf) -->')
+    w(f'<line x1="{_l[0][0]:.0f}" y1="{_l[0][1]:.0f}" x2="{_l[1][0]:.0f}" y2="{_l[1][1]:.0f}" stroke="{P["kontur"]}" stroke-width="{8 * LS:.0f}"/><circle cx="{_l[0][0]:.0f}" cy="{_l[0][1]:.0f}" r="{22 * LS:.0f}" fill="{P["kontur"]}"/><circle cx="{_l[1][0]:.0f}" cy="{_l[1][1]:.0f}" r="{22 * LS:.0f}" fill="{P["kontur"]}"/><!-- {_nm}, ca. {_len:.0f} m, {_z[0]} – {_z[1]} m -->')
     _mp = _l.mean(0); w(f'<text x="{_mp[0] + 40:.0f}" y="{_mp[1]:.0f}" font-size="{55 * LS:.0f}" fill="{P["schrift2"]}">{_nm}</text>')
 SKI_STATS["flaeche_km2"] = round(float(SKI_ZONE.sum()) * G * G / 1e6, 1)
 SKI_STATS["km"] = {f: round(sum(length(r) for ff, _, r, _ in SKI_PISTEN if ff == f) / 1000, 1) for f in _SKI_FARBE}

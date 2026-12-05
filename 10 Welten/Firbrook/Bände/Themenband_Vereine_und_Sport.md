@@ -171,11 +171,11 @@ Der Winter im Tal ist lang und schneesicher, und die Berge beginnen am Stadtrand
 **Was es ist.** Die Seilbahn (GF ST-46) fährt seit 1938 vom Nordostrand der Stadt in zwei Sektionen auf den Gipfel: von der Talstation (ca. 1.025 m) zur Mittelstation (ca. 1.880 m) und weiter zur Bergstation (ca. 2.720 m). Sie bringt im Winter die Skifahrer auf die Pisten am Hausberg und im Sommer die Wanderer. Den Betrieb beschreibt der Organisationsband Seilbahn.
 
 **Was dazugehört.**
-- **Skigebiet am Hausberg** *(Entwurf)*: eigener Bereich um Seilbahn, Lifte und Pisten, ca. 19 km², aus dem Nationalpark ausgenommen. Hier fährt der SC seine Vereinsmeisterschaft.
+- **Skigebiet am Hausberg**: eigener Bereich um Seilbahn, Lifte und Pisten, ca. 19 km², aus dem Nationalpark ausgenommen. Hier fährt der SC seine Vereinsmeisterschaft.
   - **Lifte:** die Seilbahn als Zubringer; Sessellift Nordalm (ca. 1,5 km, 1.940–2.370 m) und Sessellift Südalm (ca. 1.300 m, 1.800–2.340 m) auf den Almen; Schlepplift Mittelstation (ca. 640 m) und Übungslift an der Talstation (ca. 290 m).
   - **Pisten:** ca. 16 km, davon ca. 6 km blau, 8 km rot und 2,5 km schwarz. Die Gipfelabfahrt (schwarz, ca. 2,4 km) führt von der Bergstation am Gletscher vorbei zur Mittelstation, die Talabfahrt (rot, ca. 3,2 km) durch den Wald zur Talstation.
   - **Schnee:** nur Naturschnee, keine Beschneiung. Saison Mitte Dezember bis Ostern, die Talabfahrt meist bis Mitte März.
-  - **Lawinenschutz:** Die Pisten liegen außerhalb der Anrissgebiete und Sturzbahnen. Der Lawinendienst der Seilbahn sprengt bei Gefahr und sperrt die Pisten.
+  - **Lawinenschutz:** Die Pisten liegen außerhalb der Anrissgebiete und Sturzbahnen. Der Lawinendienst der Gemeinde sprengt bei Gefahr und sperrt die Pisten.
   - **Skischule und Verleih** an der Talstation.
 - **Rodelweg** von der Mittelstation zur Talstation, ca. 3,0 km, an der steilsten Stelle 18 %; im Januar das Nachtrodeln des SC.
 - **Loipe** ab dem Ulfsring, gespurt vom SC gemeinsam mit der Stadt.
