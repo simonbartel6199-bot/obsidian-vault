@@ -31,6 +31,8 @@ Whiteout Game: ein Heimspiel, bei dem Mannschaft und ganzes Stadion in Weiß kom
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Winter]]
+- [[Themenband_Vereine_und_Sport]]
+  - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]
 - [[Vereinsbuch_Fussball]]
   - [[Vereinsbuch_Fussball#Trikots]]
   - [[Vereinsbuch_Fussball#Der Verein · Firbrook Athletic 1900 e. V.]]

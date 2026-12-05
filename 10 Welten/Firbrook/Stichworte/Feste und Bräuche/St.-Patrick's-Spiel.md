@@ -27,6 +27,8 @@ St.-Patrick's-Spiel: Heimspiel im St.-Patrick's-Trikot
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Frühling]]
+- [[Themenband_Vereine_und_Sport]]
+  - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]
 - [[Vereinsbuch_Fussball]]
   - [[Vereinsbuch_Fussball#Trikots]]
   - [[Vereinsbuch_Fussball#Sondertrikot St. Patrick's · `Trikot_StPatricks_Firbrook_Athletic.svg`]]

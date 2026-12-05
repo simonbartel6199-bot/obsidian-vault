@@ -39,3 +39,4 @@ der Weg von der Altwiek nach Westen, erst als Wohnstraße durch die Bunte Reihe 
   - [[Terminregister#Advent und Weihnachten]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#Laufclub Wiek]]
+  - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]

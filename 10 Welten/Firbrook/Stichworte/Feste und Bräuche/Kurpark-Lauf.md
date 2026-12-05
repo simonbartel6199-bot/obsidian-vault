@@ -36,5 +36,6 @@ Kurpark-Lauf durch den Kurpark und über den Bannasteig zur Quelle
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#TV Firbrook 1848]]
   - [[Themenband_Vereine_und_Sport#Laufclub Wiek]]
+  - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#5 · Grün und Freiflächen]]

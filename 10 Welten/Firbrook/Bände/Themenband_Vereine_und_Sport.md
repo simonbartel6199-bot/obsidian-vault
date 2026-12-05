@@ -264,7 +264,54 @@ Die Sportstätten stehen mit Bau und Maßen im Gebäudeführer oder im Stadtband
 
 **Was das bedeutet:** Eine Halle teilen sich in Firbrook fast alle. Nur Athletic hat Stadion und Trainingsplätze für sich; Eishockey, Handball und Curling teilen sich die Arena und ihre Trainingshallen, die Breitensportler die Halle der Schulen.
 
-## 7 · Das Sportjahr *(offen)*
+## 7 · Das Sportjahr *(Entwurf)*
+
+Das Sportjahr nach Jahreszeiten, nur mit Terminen aus dem Terminregister. Tage und Uhrzeiten setzt erst der Terminkalender; hier steht der Rahmen, wie ihn das Register nennt.
+
+**Das ganze Jahr.** Die Saisons von Firbrook Athletic (Firwaterstadion), Firbrook HK und Candlewick HC (Rosalie-Bouchard-Arena); zweimal je Saison das Derby der Pässe gegen die Kilbrannan Rovers, zum Auswärtsspiel mit dem Lantern Express. Jede Woche: Lauftreff des Laufclubs Wiek donnerstags, Spielabend des Schachclubs donnerstags ab 19:00, Curling an zwei Abenden.
+
+| Zeit | Termin | Ausrichter |
+|---|---|---|
+| **Winter** | | |
+| ersten Wintertage | Winterturnier der Ritter mit dem Schwur des Landfriedens | Ritterschaft vom Burghügel |
+| erstes Heimspiel im Winter | Schweigeminute für die Toten des Seilbahnunglücks von 1994 | Firbrook Athletic |
+| Dezember bis Februar | Eislaufen für alle an der Rennstrecke | Betreiber der Rennstrecke |
+| Winter | Eis- und Schneerennen | Rennstrecke |
+| Winter | Stadtmeisterschaft im Schach | Schachclub Firbrook |
+| erstes Heimspiel im Januar | Whiteout Game | Firbrook Athletic, Fanabteilung |
+| Januar | Nachtrodeln | SC Firbrook |
+| Januar | Vereinsmeisterschaft im Curling | Firbrook Curling Club |
+| kalte Winter | Bonspiel auf dem Kurparkteich | Firbrook Curling Club |
+| Februar | Freiluftspiel der Candlewick Ospreys im Firwaterstadion | Candlewick HC |
+| Februar | Vereinsmeisterschaft im Skifahren | SC Firbrook |
+| **Frühjahr** | | |
+| Heimspiel am nächsten zum 17. März | St.-Patrick's-Spiel | Firbrook Athletic |
+| Frühjahr | Schauturnen | TV Firbrook 1848 |
+| April | Anfischen | Angelverein Firwater |
+| Mai | Anrudern, wenn das Schmelzwasser abgeflossen ist | Ruderclub Firwater |
+| Mai | Uferputz | Angelverein Firwater |
+| **Sommer** | | |
+| Juni | Hüttenöffnung der Karseehütte | Bergsteigerverein Firbrook |
+| Juli | Wegebautag | Bergsteigerverein Firbrook |
+| Sommer | Rennen und Trackdays an der Rennstrecke | Automobilclub Salzpass, Serien |
+| Sommer | Kurpark-Lauf | TV Firbrook 1848 |
+| Sommer | Sportabzeichentag | TV Firbrook 1848 |
+| Sommer | Sommerturnier der Freizeitmannschaften | FC Klosterbrunn |
+| Sommer | Blitzturnier am Bahnhofsplatz | Schachclub Firbrook |
+| **Herbst** | | |
+| September | Hüttenschluss mit Bergmesse | Bergsteigerverein Firbrook |
+| September | Königsfischen am Wiekenahorn | Angelverein Firwater |
+| Oktober | Abrudern mit Bootstaufe | Ruderclub Firwater |
+| Herbst | Mitgliederversammlung von Firbrook Athletic | Firbrook Athletic |
+| November | Skibörse | SC Firbrook |
+| **Advent** | | |
+| Advent | Weihnachtsturnen der Kinder | TV Firbrook 1848 |
+| Heimspiel am nächsten zum 13. Dezember | Lucia-Spiel | Firbrook HK |
+| Heimspiel am nächsten zum 21. Dezember | Nordlicht-Spiel | Firbrook HK |
+| letztes Heimspiel vor Weihnachten | Weihnachtsspiel im Christmas Jersey | Firbrook Athletic |
+| 31. Dezember | Silvesterlauf auf dem Bootsweg | Laufclub Wiek |
+
+**Was das bedeutet:** Im Winter ist am meisten los. Dann laufen alle drei Profisaisons, dazu Schnee und Eis. Im Sommer gehört der Sport den kleinen Vereinen, den Bergen und der Rennstrecke.
 
 ## 8 · Was quer liegt *(offen)*
 

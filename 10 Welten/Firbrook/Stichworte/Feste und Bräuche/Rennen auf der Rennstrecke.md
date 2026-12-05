@@ -46,3 +46,4 @@ Eis- und Schneerennen
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#Das Eis]]
   - [[Themenband_Vereine_und_Sport#Automobilclub Salzpass]]
+  - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]

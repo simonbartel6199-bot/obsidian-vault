@@ -27,6 +27,8 @@ Weihnachtsspiel: Heimspiel im Christmas Jersey, Kurve aus Kerzenlicht
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
+- [[Themenband_Vereine_und_Sport]]
+  - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]
 - [[Vereinsbuch_Fussball]]
   - [[Vereinsbuch_Fussball#Trikots]]
   - [[Vereinsbuch_Fussball#Die Ostkurve]]

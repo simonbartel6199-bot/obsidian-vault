@@ -28,6 +28,8 @@ Schweigeminute für die Toten des Seilbahnunglücks von 1994
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Winter]]
+- [[Themenband_Vereine_und_Sport]]
+  - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]
 - [[Vereinsbuch_Fussball]]
   - [[Vereinsbuch_Fussball#Weitere Stationen]]
   - [[Vereinsbuch_Fussball#Lieder und Rituale]]

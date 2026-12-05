@@ -30,5 +30,7 @@ Heimspiele im Nordlicht-Trikot
 - [[Terminregister]]
   - [[Terminregister#An Spieltagen und Veranstaltungstagen]]
   - [[Terminregister#Advent und Weihnachten]]
+- [[Themenband_Vereine_und_Sport]]
+  - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]
 - [[Vereinsbuch_Handball]]
   - [[Vereinsbuch_Handball#Trikots]]
