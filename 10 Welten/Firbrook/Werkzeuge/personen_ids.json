@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1026,
+ "naechste": 1034,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -1608,7 +1608,7 @@
    "name": "Pfarrer Dónal",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Pfarrer Dónal.md",
    "geburtsjahr": null,
-   "zeit": null,
+   "zeit": "1372–1372 (Jahreszahlen in den Fundstellen)",
    "rolle": "Kirchenchor St. Dónal der Unterstadt",
    "status": "aktiv",
    "seit": "2026-12-03"
@@ -1628,7 +1628,7 @@
    "name": "Pfarrer Séamus",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Pfarrer Séamus.md",
    "geburtsjahr": null,
-   "zeit": null,
+   "zeit": "1491–1852 (Jahreszahlen in den Fundstellen)",
    "rolle": "Pfarrer Séamus lässt eine neue aus Rundholz auf Feldstein bauen, mit spitzen Fenstern; die Glocke der alten Kirche hängt",
    "status": "aktiv",
    "seit": "2026-12-03"
@@ -2770,7 +2770,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Bryony Mercer.md",
    "geburtsjahr": 1990,
    "zeit": null,
-   "rolle": "Lodge mit den tannenblauen Läden; Drei Gasthäuser mit Frühstückspension; Hauptstraße",
+   "rolle": "Lodge mit den tannenblauen Läden; Drei Gasthäuser mit Frühstückspension; Blandovikastraße",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -3040,7 +3040,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Cillian Hiscock.md",
    "geburtsjahr": 2016,
    "zeit": null,
-   "rolle": "Schüler; Hauptstraße",
+   "rolle": "Schüler; Blandovikastraße",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -3150,7 +3150,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Conor Lessard.md",
    "geburtsjahr": 1979,
    "zeit": null,
-   "rolle": "Pfarrer",
+   "rolle": "Pfarrer; Pfarrer in Glenhaven",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -3660,7 +3660,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Eileen Cloutier.md",
    "geburtsjahr": 1960,
    "zeit": null,
-   "rolle": "Küsterin der Blockkirche; Hauptstraße",
+   "rolle": "Küsterin der Blockkirche; Blandovikastraße",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -4260,7 +4260,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Fiona Landry.md",
    "geburtsjahr": 1978,
    "zeit": null,
-   "rolle": "Lodge mit den dunkelgrünen Läden; Drei Gasthäuser mit Frühstückspension; Hauptstraße",
+   "rolle": "Lodge mit den dunkelgrünen Läden; Drei Gasthäuser mit Frühstückspension; Blandovikastraße",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -4570,7 +4570,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gilles Arsenault.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "rolle": "Café und Restaurant am Dorfplatz; Café und Restaurant; Hauptstraße",
+   "rolle": "Café und Restaurant am Dorfplatz; Café und Restaurant; Blandovikastraße",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -5010,7 +5010,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Iain Doucet.md",
    "geburtsjahr": 1966,
    "zeit": null,
-   "rolle": "Lodge mit den ochsenblutroten Läden; Drei Gasthäuser mit Frühstückspension; Hauptstraße",
+   "rolle": "Lodge mit den ochsenblutroten Läden; Drei Gasthäuser mit Frühstückspension; Blandovikastraße",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -6480,7 +6480,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Maeve Ó Donnchadha.md",
    "geburtsjahr": 1975,
    "zeit": null,
-   "rolle": "Tante-Emma-Laden; Tante-Emma-Laden für den täglichen Bedarf; Hauptstraße",
+   "rolle": "Tante-Emma-Laden; Tante-Emma-Laden für den täglichen Bedarf; Blandovikastraße",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -7702,7 +7702,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Paul Lahner.md",
    "geburtsjahr": 1984,
    "zeit": null,
-   "rolle": "Hausbrauerei hinter der Lodge von Iain Doucet; Hauptstraße",
+   "rolle": "Hausbrauerei hinter der Lodge von Iain Doucet; Blandovikastraße",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -8612,7 +8612,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Sorcha Dawe.md",
    "geburtsjahr": 2004,
    "zeit": null,
-   "rolle": "Kellnerin im Café; Hauptstraße",
+   "rolle": "Kellnerin im Café; Blandovikastraße",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -8792,7 +8792,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Síle Parsons.md",
    "geburtsjahr": 1947,
    "zeit": null,
-   "rolle": "Bewohnerin am Dorfplatz; Hauptstraße",
+   "rolle": "Bewohnerin am Dorfplatz; Blandovikastraße",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -10256,6 +10256,86 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Älteste, Kinder, Jugend und Familien"
+  },
+  {
+   "id": "FB-P-01026",
+   "seit": "2026-12-05",
+   "name": "Zebedee Martin",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Zebedee Martin.md",
+   "geburtsjahr": 1954,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Ältester, Vorsitz des Gemeinderats"
+  },
+  {
+   "id": "FB-P-01027",
+   "seit": "2026-12-05",
+   "name": "Merlin Jones",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Merlin Jones.md",
+   "geburtsjahr": 1976,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Ältester, Kasse und Gebäude"
+  },
+  {
+   "id": "FB-P-01028",
+   "seit": "2026-12-05",
+   "name": "Anwen Prydderch",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Anwen Prydderch.md",
+   "geburtsjahr": 1988,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Älteste, Kinder, Jugend und Familien"
+  },
+  {
+   "id": "FB-P-01029",
+   "seit": "2026-12-05",
+   "name": "Cari Behrens",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Cari Behrens.md",
+   "geburtsjahr": 1966,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Älteste, Vorsitz der Gemeindeleitung"
+  },
+  {
+   "id": "FB-P-01030",
+   "seit": "2026-12-05",
+   "name": "Corey Holm",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Corey Holm.md",
+   "geburtsjahr": 1982,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Ältester, Kasse und Gebäude"
+  },
+  {
+   "id": "FB-P-01031",
+   "seit": "2026-12-05",
+   "name": "Cordelia Johansson",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Cordelia Johansson.md",
+   "geburtsjahr": 1992,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Älteste, Kinder, Jugend und Familien"
+  },
+  {
+   "id": "FB-P-01032",
+   "seit": "2026-12-05",
+   "name": "Barnabas Maguire",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Barnabas Maguire.md",
+   "geburtsjahr": 1974,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Diakon an der Kathedrale, Leitung der Notfallseelsorge"
+  },
+  {
+   "id": "FB-P-01033",
+   "seit": "2026-12-05",
+   "name": "Annette Leduc",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Annette Leduc.md",
+   "geburtsjahr": 1970,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "evangelische Pfarrerin, Seelsorge im Krankenhaus"
   }
  ],
  "weltjahr": 2026,

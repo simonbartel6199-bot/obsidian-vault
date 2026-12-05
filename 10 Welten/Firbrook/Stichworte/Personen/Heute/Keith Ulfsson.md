@@ -19,11 +19,11 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - hat sein Leben in den Wäldern über dem Tal verbracht und zehn Jahre lang für den Nationalpark von 1984 geworben
-- Wohnt bei seiner Tochter am Ende der Hauptstraße, wo die Passstraße beginnt, sitzt auf der Bank vor dem Haus und zählt die Autos, die zu hoch hinauffahren
+- Wohnt bei seiner Tochter am Ende der Blandovikastraße, wo die Passstraße beginnt, sitzt auf der Bank vor dem Haus und zählt die Autos, die zu hoch hinauffahren
 - Bei der Feier des Nationalparks hält er jedes Jahr dieselbe kurze Rede
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Nationalpark]]
+- [[Glenhaven]] · [[Nationalpark]] · [[Blandovikastraße]]
 
 ## Fundstellen
-- [[Buch_der_Menschen_Doerfer#Hauptstraße]]
+- [[Buch_der_Menschen_Doerfer#Blandovikastraße]]

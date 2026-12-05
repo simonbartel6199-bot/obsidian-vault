@@ -15,15 +15,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-42 Jahre · Hausbrauerei hinter der Lodge von Iain Doucet · Hauptstraße · Glenhaven
+42 Jahre · Hausbrauerei hinter der Lodge von Iain Doucet · Blandovikastraße · Glenhaven
 
 ## Stichworte
 - braut in der alten Scheune hinter dem Gasthaus ein dunkles Passbier und im Advent einen Bock mit Tannenspitzen, ausgeschenkt in allen drei Lodges und im Café
 - An Rennwochenenden ist das Fass am Samstagabend leer, und er sagt, so sei es geplant
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Gilles Arsenault]] · [[Iain Doucet]]
+- [[Glenhaven]] · [[Gilles Arsenault]] · [[Iain Doucet]] · [[Blandovikastraße]]
 
 ## Fundstellen
-- [[Buch_der_Menschen_Doerfer#Hauptstraße]]
+- [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
 - [[Ortsband_Glenhaven#7 · Menschen]]

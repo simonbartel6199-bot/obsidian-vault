@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre · Café und Restaurant am Dorfplatz · Café und Restaurant · Hauptstraße · Glenhaven
+44 Jahre · Café und Restaurant am Dorfplatz · Café und Restaurant · Blandovikastraße · Glenhaven
 
 ## Stichworte
 - kocht Wild aus dem Bergwald und Forelle aus dem Teapot Brook und schließt an Rennwochenenden erst, wenn der letzte Streckenposten gegessen hat
@@ -23,9 +23,9 @@ tags: [firbrook, stichwort, person, entwurf]
 - Dorfplatz (GF DK-05)
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Maeve Ó Donnchadha]] · [[Paul Lahner]] · [[Sorcha Dawe]] · [[Teapot Brook]] · [[Senovira]]
+- [[Glenhaven]] · [[Maeve Ó Donnchadha]] · [[Paul Lahner]] · [[Sorcha Dawe]] · [[Blandovikastraße]] · [[Teapot Brook]] · [[Senovira]]
 
 ## Fundstellen
-- [[Buch_der_Menschen_Doerfer#Hauptstraße]]
+- [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
 - [[Ortsband_Glenhaven#Was das Dorf selbst hat]]
 - [[Ortsband_Glenhaven#7 · Menschen]]

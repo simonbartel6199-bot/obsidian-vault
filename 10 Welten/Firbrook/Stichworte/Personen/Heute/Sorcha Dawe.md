@@ -15,15 +15,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-22 Jahre · Kellnerin im Café · Hauptstraße · Glenhaven
+22 Jahre · Kellnerin im Café · Blandovikastraße · Glenhaven
 
 ## Stichworte
 - studiert in der Stadt und bedient an den Wochenenden bei Arsenault
 - Trägt an Rennwochenenden sechs Teller auf einmal und behauptet, das habe sie beim Almabtrieb gelernt
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Gilles Arsenault]] · [[Maeve Ó Donnchadha]] · [[Almabtrieb]]
+- [[Glenhaven]] · [[Gilles Arsenault]] · [[Maeve Ó Donnchadha]] · [[Blandovikastraße]] · [[Almabtrieb]]
 
 ## Fundstellen
-- [[Buch_der_Menschen_Doerfer#Hauptstraße]]
+- [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
 - [[Ortsband_Glenhaven#7 · Menschen]]

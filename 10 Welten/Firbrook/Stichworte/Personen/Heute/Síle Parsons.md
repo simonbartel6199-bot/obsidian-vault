@@ -15,15 +15,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-79 Jahre · Bewohnerin am Dorfplatz · Hauptstraße · Glenhaven
+79 Jahre · Bewohnerin am Dorfplatz · Blandovikastraße · Glenhaven
 
 ## Stichworte
 - wohnt im zweigeschossigen Blockhaus gegenüber dem Rathaus und sieht von der oberen Veranda jede Straßenbahn kommen
 - Hat 1969 mit Deirdre Ó Laoghaire auf der Zufahrt gestanden und erzählt es jedem, der fragt, und manchem, der nicht fragt
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Cillian Hiscock]] · [[Eileen Cloutier]] · [[Deirdre Ó Laoghaire]]
+- [[Glenhaven]] · [[Cillian Hiscock]] · [[Eileen Cloutier]] · [[Blandovikastraße]] · [[Deirdre Ó Laoghaire]]
 
 ## Fundstellen
-- [[Buch_der_Menschen_Doerfer#Hauptstraße]]
+- [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
 - [[Ortsband_Glenhaven#7 · Menschen]]

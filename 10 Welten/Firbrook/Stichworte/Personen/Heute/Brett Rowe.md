@@ -18,11 +18,11 @@ tags: [firbrook, stichwort, person, entwurf]
 43 Jahre · Elektriker bei den Stadtwerken · Hintergassen · Glenhaven, Stadtwerke
 
 ## Stichworte
-- pendelt mit der Linie 2 zum Betriebshof an der Isabeaustraße und hängt im Advent die Lichterketten an die Veranden der Hauptstraße
+- pendelt mit der Linie 2 zum Betriebshof an der Isabeaustraße und hängt im Advent die Lichterketten an die Veranden der Blandovikastraße
 - Vater von Ailbhe Rowe
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Stadtwerke]] · [[Isabeaustraße]] · [[Ailbhe Rowe]]
+- [[Glenhaven]] · [[Stadtwerke]] · [[Isabeaustraße]] · [[Blandovikastraße]] · [[Ailbhe Rowe]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hintergassen]]

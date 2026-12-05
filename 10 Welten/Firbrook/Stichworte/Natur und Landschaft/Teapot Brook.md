@@ -28,7 +28,7 @@ Bach, 4 m, an den Teehäusern vorbei · vom Miner's Lake in den Biberweiher
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#4 · Gewässer]]
 - [[Buch_der_Menschen_Doerfer]]
-  - [[Buch_der_Menschen_Doerfer#Hauptstraße]]
+  - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#1 · Überblick]]
   - [[Ortsband_Glenhaven#3 · Struktur]]

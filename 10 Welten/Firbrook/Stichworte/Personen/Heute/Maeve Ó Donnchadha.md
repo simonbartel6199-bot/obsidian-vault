@@ -15,17 +15,17 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-51 Jahre · Tante-Emma-Laden · Tante-Emma-Laden für den täglichen Bedarf · Hauptstraße · Glenhaven
+51 Jahre · Tante-Emma-Laden · Tante-Emma-Laden für den täglichen Bedarf · Blandovikastraße · Glenhaven
 
 ## Stichworte
 - Urenkelin der Krämerin Minnie Ó Donnchadha, die den Laden 1879 eröffnete; führt ihn unter derselben Scheinfassade
 - Bestellt alles, was fehlt, bis zum nächsten Tag mit der Linie 2 und schreibt die Namen der Besteller mit Kreide an die Tafel, bis sie abgeholt haben
-- Hauptstraße (GF DK-06)
+- Blandovikastraße (GF DK-06)
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Gilles Arsenault]] · [[Sorcha Dawe]] · [[Minnie Ó Donnchadha]]
+- [[Glenhaven]] · [[Gilles Arsenault]] · [[Sorcha Dawe]] · [[Blandovikastraße]] · [[Minnie Ó Donnchadha]]
 
 ## Fundstellen
-- [[Buch_der_Menschen_Doerfer#Hauptstraße]]
+- [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
 - [[Ortsband_Glenhaven#Was das Dorf selbst hat]]
 - [[Ortsband_Glenhaven#7 · Menschen]]

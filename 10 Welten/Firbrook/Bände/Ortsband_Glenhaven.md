@@ -141,11 +141,11 @@ Im Februar 1999 ist das Dorf zwei Wochen lang von der Stadt abgeschnitten; die B
 | Einrichtung | Wo | Leitung |
 |---|---|---|
 | Rathaus der Ortsgemeinde mit Sprechstunde der Stadt einmal die Woche | Dorfplatz (GF DK-03) | Ortsbürgermeisterin Aisling Lapointe (49), fraktionslos |
-| katholische Pfarrkirche | Hauptstraße (GF DK-02) | Pfarrer Conor Lessard (47) |
+| katholische Pfarrkirche | Blandovikastraße (GF DK-02) | Pfarrer Conor Lessard (47) |
 | Kita | Hintergasse Süd | Holly Brennan (34) |
-| Tante-Emma-Laden für den täglichen Bedarf | Hauptstraße (GF DK-06) | Maeve Ó Donnchadha (51) |
+| Tante-Emma-Laden für den täglichen Bedarf | Blandovikastraße (GF DK-06) | Maeve Ó Donnchadha (51) |
 | Café und Restaurant | Dorfplatz (GF DK-05) | Gilles Arsenault (44) |
-| Drei Gasthäuser mit Frühstückspension | Hauptstraße (GF DK-07) | Fiona Landry (48), Iain Doucet (60), Bryony Mercer (36) |
+| Drei Gasthäuser mit Frühstückspension | Blandovikastraße (GF DK-07) | Fiona Landry (48), Iain Doucet (60), Bryony Mercer (36) |
 | Rollende Praxis, die Dr. Valérie Côté besitzt und selbst fährt | montags und donnerstags nachmittags | Dr. Valérie Côté, Hausärztin im Versorgungszentrum Kirchacker |
 
 ### Wer die Einrichtungen führt
@@ -257,16 +257,16 @@ Die Menschen von Glenhaven stehen im **Buch der Menschen der Dörfer**, Abschnit
 
 | Wo | Person, Rolle |
 |---|---|
-| Hauptstraße | Maeve Ó Donnchadha (51), Tante-Emma-Laden |
-| Hauptstraße | Gilles Arsenault (44), Café und Restaurant am Dorfplatz |
-| Hauptstraße | Fiona Landry (48), Lodge mit den dunkelgrünen Läden |
-| Hauptstraße | Iain Doucet (60), Lodge mit den ochsenblutroten Läden |
-| Hauptstraße | Bryony Mercer (36), Lodge mit den tannenblauen Läden |
-| Hauptstraße | Eileen Cloutier (66), Küsterin der Blockkirche |
-| Hauptstraße | Paul Lahner (42), Hausbrauerei hinter der Lodge von Iain Doucet |
-| Hauptstraße | Sorcha Dawe (22), Kellnerin im Café |
-| Hauptstraße | Síle Parsons (79), Bewohnerin am Dorfplatz |
-| Hauptstraße | Cillian Hiscock (10), Schüler |
+| Blandovikastraße | Maeve Ó Donnchadha (51), Tante-Emma-Laden |
+| Blandovikastraße | Gilles Arsenault (44), Café und Restaurant am Dorfplatz |
+| Blandovikastraße | Fiona Landry (48), Lodge mit den dunkelgrünen Läden |
+| Blandovikastraße | Iain Doucet (60), Lodge mit den ochsenblutroten Läden |
+| Blandovikastraße | Bryony Mercer (36), Lodge mit den tannenblauen Läden |
+| Blandovikastraße | Eileen Cloutier (66), Küsterin der Blockkirche |
+| Blandovikastraße | Paul Lahner (42), Hausbrauerei hinter der Lodge von Iain Doucet |
+| Blandovikastraße | Sorcha Dawe (22), Kellnerin im Café |
+| Blandovikastraße | Síle Parsons (79), Bewohnerin am Dorfplatz |
+| Blandovikastraße | Cillian Hiscock (10), Schüler |
 | Hintergassen | Rurik Olsen (17), Schüler am MacCorquodale-Gymnasium |
 | Hintergassen | Christian Steifen (45), Dachdecker |
 | Hintergassen | Niamh Snook (24), Pflegerin im Krankenhaus |

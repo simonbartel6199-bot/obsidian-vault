@@ -3864,7 +3864,7 @@ _ho = np.array([LANDSTR_O[-1], (17000.0, 10070.0), (17150.0, 10080.0), (17300.0,
 _ho = _dicht(bogen(_ho, 40), 4.0)
 _PDO = _MP(DORF_O)
 _lin_do = [(_ho, 8)]
-_beschrift(_ho, "Hauptstraße", 12)   # Glenhaven (nachgetragen 05.12.2026)
+_beschrift(_ho, "Blandovikastraße", 12)   # Hauptstraße von Glenhaven (nachgetragen 05.12.2026)
 _pu = np.array([1.0, 0.0])
 _DO_R = np.r_[DORF_O, DORF_O[:1]]
 _in_do = lambda p, r_=45.0: _PDO.contains_point(p) and _dseg_pt(p, _DO_R) > r_      # Gassen enden vor dem Ortsrand (Platz für Höfe und Wiesen)

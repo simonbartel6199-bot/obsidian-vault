@@ -24,7 +24,13 @@ Hauptstraße, 8 m, von der Landstraße bis zur Passstraße
 ## Fundstellen
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#3 · Struktur]]
+  - [[Ortsband_Glenhaven#Was das Dorf selbst hat]]
   - [[Ortsband_Glenhaven#Adressen]]
+  - [[Ortsband_Glenhaven#7 · Menschen]]
+- [[Buch_der_Menschen_Doerfer]]
+  - [[Buch_der_Menschen_Doerfer#Glenhaven]]
+  - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
+  - [[Buch_der_Menschen_Doerfer#Hintergassen]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#DK-02 · Kirche mit Kirchhof · C]]
   - [[Gebaeudefuehrer#DK-03 · Rathaus · C]]

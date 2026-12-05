@@ -32,7 +32,7 @@ Almabtrieb
 - [[Bauwerksbuch_Kathedrale]]
   - [[Bauwerksbuch_Kathedrale#Die übrigen Fassaden]]
 - [[Buch_der_Menschen_Doerfer]]
-  - [[Buch_der_Menschen_Doerfer#Hauptstraße]]
+  - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
   - [[Buch_der_Menschen_Doerfer#Höfe]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Blaskapelle Neelville]]

@@ -24,6 +24,6 @@ Maeve Ó Donnchadha (51), Tante-Emma-Laden — Urenkelin der Krämerin Minnie Ó
 - [[Maeve Ó Donnchadha]] · [[Áine Ó Laoghaire]] · [[Struan Lyons]] · [[Ailbhe Rowe]] · [[Rowan Paradis]] · [[Niamh Snook]] · [[Holly Brennan]] · [[Glenhaven]]
 
 ## Fundstellen
-- [[Buch_der_Menschen_Doerfer#Hauptstraße]]
+- [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
 - [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]
 - [[Gebaeudefuehrer#DK-06 · Tante-Emma-Laden · C]]

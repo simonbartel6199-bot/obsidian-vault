@@ -28,6 +28,6 @@ Einzelhof im Südsüdwesten, Christbaumhof
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]
 - [[Buch_der_Menschen_Doerfer]]
-  - [[Buch_der_Menschen_Doerfer#Hauptstraße]]
+  - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Höfe]]

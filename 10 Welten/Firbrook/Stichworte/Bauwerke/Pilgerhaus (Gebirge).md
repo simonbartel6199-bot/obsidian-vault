@@ -27,7 +27,7 @@ Berggasthaus (Kategorie III); hier fand Gunnhild um 960 den halb erfrorenen Fion
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#6 · Hütten]]
 - [[Buch_der_Menschen_Doerfer]]
-  - [[Buch_der_Menschen_Doerfer#Hauptstraße]]
+  - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-49 · Berggasthäuser · E]]
 - [[Ortsband_Candlewick]]

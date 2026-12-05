@@ -15,15 +15,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-10 Jahre · Schüler · Hauptstraße · Glenhaven
+10 Jahre · Schüler · Blandovikastraße · Glenhaven
 
 ## Stichworte
 - fährt jeden Morgen mit der Linie 2 zur Grundschule in die Stadt und steigt immer in den ersten Wagen, „damit ich zuerst da bin“
 - Will Streckenposten werden und übt das Fahnenschwenken mit einem Geschirrtuch
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Síle Parsons]]
+- [[Glenhaven]] · [[Síle Parsons]] · [[Blandovikastraße]]
 
 ## Fundstellen
-- [[Buch_der_Menschen_Doerfer#Hauptstraße]]
+- [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
 - [[Ortsband_Glenhaven#7 · Menschen]]

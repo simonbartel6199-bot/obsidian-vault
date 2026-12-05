@@ -15,17 +15,17 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-36 Jahre · Lodge mit den tannenblauen Läden · Drei Gasthäuser mit Frühstückspension · Hauptstraße · Glenhaven
+36 Jahre · Lodge mit den tannenblauen Läden · Drei Gasthäuser mit Frühstückspension · Blandovikastraße · Glenhaven
 
 ## Stichworte
 - hat das dritte Gasthaus vor fünf Jahren gekauft und zur Herberge für Wanderer über den Pass gemacht, mit Trockenraum für Stiefel und Frühstück ab fünf
 - Läuft jeden Sommersonntag selbst bis zum Pilgerhaus hinauf
-- Hauptstraße (GF DK-07)
+- Blandovikastraße (GF DK-07)
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Fiona Landry]] · [[Iain Doucet]] · [[Gasthäuser mit Frühstückspension (Glenhaven)]]
+- [[Glenhaven]] · [[Fiona Landry]] · [[Iain Doucet]] · [[Gasthäuser mit Frühstückspension (Glenhaven)]] · [[Blandovikastraße]]
 
 ## Fundstellen
-- [[Buch_der_Menschen_Doerfer#Hauptstraße]]
+- [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
 - [[Ortsband_Glenhaven#Was das Dorf selbst hat]]
 - [[Ortsband_Glenhaven#7 · Menschen]]

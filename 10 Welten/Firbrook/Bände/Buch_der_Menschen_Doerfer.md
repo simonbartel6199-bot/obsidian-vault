@@ -8,9 +8,9 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 
 ## Glenhaven
 
-*Median 44 Jahre · das letzte Dorf vor dem Pilgrims Pass; Blockhäuser und Holzcottages an der Hauptstraße, Gärten an den Hintergassen, fünf Ranches am Rand*
+*Median 44 Jahre · das letzte Dorf vor dem Pilgrims Pass; Blockhäuser und Holzcottages an der Blandovikastraße, Gärten an den Hintergassen, fünf Ranches am Rand*
 
-### Hauptstraße
+### Blandovikastraße
 
 *Dorfplatz an der Endhaltestelle, Kirche, Rathaus, Feuerwehrhaus, Café, Laden und die drei Lodges*
 
@@ -34,7 +34,7 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 
 **Cillian Hiscock (10), Schüler** — fährt jeden Morgen mit der Linie 2 zur Grundschule in die Stadt und steigt immer in den ersten Wagen, „damit ich zuerst da bin“. Will Streckenposten werden und übt das Fahnenschwenken mit einem Geschirrtuch.
 
-**Keith Ulfsson (91), Förster im Ruhestand** — hat sein Leben in den Wäldern über dem Tal verbracht und zehn Jahre lang für den Nationalpark von 1984 geworben. Wohnt bei seiner Tochter am Ende der Hauptstraße, wo die Passstraße beginnt, sitzt auf der Bank vor dem Haus und zählt die Autos, die zu hoch hinauffahren. Bei der Feier des Nationalparks hält er jedes Jahr dieselbe kurze Rede.
+**Keith Ulfsson (91), Förster im Ruhestand** — hat sein Leben in den Wäldern über dem Tal verbracht und zehn Jahre lang für den Nationalpark von 1984 geworben. Wohnt bei seiner Tochter am Ende der Blandovikastraße, wo die Passstraße beginnt, sitzt auf der Bank vor dem Haus und zählt die Autos, die zu hoch hinauffahren. Bei der Feier des Nationalparks hält er jedes Jahr dieselbe kurze Rede.
 
 #### Leise Verbindungen
 
@@ -54,7 +54,7 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 
 **Lorna Tizzard (61), Quilterin** — näht Decken aus den Farben der Holzcottages, Waldgrün, Ochsenblut, Senfgelb und Taubenblau, und verkauft sie im Laden von Ó Donnchadha. Für jedes neugeborene Kind im Dorf näht sie eine, umsonst.
 
-**Brett Rowe (43), Elektriker bei den Stadtwerken** — pendelt mit der Linie 2 zum Betriebshof an der Isabeaustraße und hängt im Advent die Lichterketten an die Veranden der Hauptstraße. Vater von Ailbhe Rowe.
+**Brett Rowe (43), Elektriker bei den Stadtwerken** — pendelt mit der Linie 2 zum Betriebshof an der Isabeaustraße und hängt im Advent die Lichterketten an die Veranden der Blandovikastraße. Vater von Ailbhe Rowe.
 
 **Gabrielle Pittman (38), Lehrerin an einer Grundschule in der Stadt** — fährt mit den Kindern des Dorfs in derselben Bahn zur Arbeit und hat dort längst den Platz der Lehrerin: vorn, mit Blick auf alle. Liest auf der Rückfahrt die Hefte.
 
