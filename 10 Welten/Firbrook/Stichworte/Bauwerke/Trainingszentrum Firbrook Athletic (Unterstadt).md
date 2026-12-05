@@ -38,5 +38,7 @@ Baujahre 2000er, mit dem Nachrücken in die National Football League · Neugotik
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-64 · Trainingszentrum Firbrook Athletic · B]]
+- [[Themenband_Vereine_und_Sport]]
+  - [[Themenband_Vereine_und_Sport#1 · Überblick]]
 - [[Vereinsbuch_Fussball]]
   - [[Vereinsbuch_Fussball#Trainingszentrum]]

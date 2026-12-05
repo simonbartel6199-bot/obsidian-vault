@@ -40,6 +40,8 @@ Baujahre 1909–1911 · Volksbad mit Fassade aus grauem Kalkstein wie in der Unt
   - [[Buch_der_kleinen_Vereine#TV Firbrook 1848]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Sport und Freizeit]]
+- [[Themenband_Vereine_und_Sport]]
+  - [[Themenband_Vereine_und_Sport#1 · Überblick]]
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#1891–1911 · Wache und Bad]]
   - [[Viertelband_Nord#Die Bebauung]]
