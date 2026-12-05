@@ -42,6 +42,7 @@ Baujahr 1868 · neugotischer Wasserturm aus Backstein mit Zinnenkranz · Neustad
   - [[Gebaeudefuehrer#ST-11 · Wasserturm · B]]
 - [[Organisationsband_Stadtwerke]]
   - [[Organisationsband_Stadtwerke#1 · Überblick, Träger und Finanzierung]]
+  - [[Organisationsband_Stadtwerke#1866–1868 · Wasserturm und Pumpwerk]]
 - [[Stadtband]]
   - [[Stadtband#Einrichtungen in den Stadtteilen]]
 - [[Stadtbuch]]

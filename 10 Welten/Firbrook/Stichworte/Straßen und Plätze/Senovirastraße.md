@@ -47,6 +47,8 @@ Grenze zu Kirchacker, vom Osttor hinaus nach Glenhaven, mit der Linie 2
   - [[Viertelband_Ost#Adressen]]
   - [[Viertelband_Ost#Am Wochenende]]
   - … und 2 weitere Abschnitte
+- [[Organisationsband_Stadtwerke]]
+  - [[Organisationsband_Stadtwerke#1962–1968 · Wasserwerk und Heizkraftwerk]]
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#1 · Siedlungen]]
 - [[Stadtband]]

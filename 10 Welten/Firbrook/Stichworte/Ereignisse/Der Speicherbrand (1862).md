@@ -32,6 +32,8 @@ Speicherbrand am Mühlkanal; Gründung der Freiwilligen Feuerwehr
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-11 · Wasserturm · B]]
   - [[Gebaeudefuehrer#ST-53 · Wache Nordwest · A]]
+- [[Organisationsband_Stadtwerke]]
+  - [[Organisationsband_Stadtwerke#1866–1868 · Wasserturm und Pumpwerk]]
 - [[Stadtbuch]]
   - [[Stadtbuch#1862 bis 1910 · Kurort, Bahn und Gründerzeit]]
 - [[Viertelband_Altstadt]]

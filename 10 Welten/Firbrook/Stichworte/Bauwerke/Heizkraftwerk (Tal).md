@@ -40,6 +40,7 @@ Baujahre 1899, Umbau zum Heizkraftwerk 1968 · Kraftwerk um 1900 in märkischer 
   - [[Gebaeudefuehrer#ST-45 · Heizkraftwerk · B]]
 - [[Organisationsband_Stadtwerke]]
   - [[Organisationsband_Stadtwerke#1 · Überblick, Träger und Finanzierung]]
+  - [[Organisationsband_Stadtwerke#1899–1900 · Das Licht]]
 - [[Stadtband]]
   - [[Stadtband#Einrichtungen in den Stadtteilen]]
 - [[Stadtbuch]]

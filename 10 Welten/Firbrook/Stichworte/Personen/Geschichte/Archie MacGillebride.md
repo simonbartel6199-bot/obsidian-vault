@@ -5,7 +5,7 @@ id: FB-P-00960
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00960"]
 zeit: "1868–1868 (Jahreszahlen in den Fundstellen)"
-quelle: ["Gebaeudefuehrer"]
+quelle: ["Gebaeudefuehrer", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Archie MacGillebride
@@ -17,9 +17,11 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 
 ## Stichworte
 - 1868 · Die Turmwärter: In die Wärterwohnung im Turmfuß zieht Archie MacGillebride mit seiner Frau Senga.
+- In die Wärterwohnung im Turmfuß zieht Archie MacGillebride, dessen Familie drei Generationen lang im Turm bleibt.
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-11 · Wasserturm · B]]
+- [[Organisationsband_Stadtwerke#1866–1868 · Wasserturm und Pumpwerk]]

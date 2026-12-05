@@ -65,6 +65,8 @@ Fluss, *die* Firwater, 28 m · aus dem Kranichsee durch die Außengebiete im Wes
   - [[Gesellschaftsstruktur#Die Nachfahren der Nordmänner]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#1927 · Das Hochwasser]]
+- [[Organisationsband_Stadtwerke]]
+  - [[Organisationsband_Stadtwerke#1972 · Die Kläranlage]]
 - [[Stadtband]]
   - [[Stadtband#Steckbrief]]
   - [[Stadtband#Topografie]]

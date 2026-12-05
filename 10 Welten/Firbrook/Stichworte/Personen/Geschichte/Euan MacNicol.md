@@ -20,6 +20,7 @@ Der Ingenieur Euan MacNicol, ein Sohn der Unterstadt, der in der Fremde studiert
 - 1899 · Das Kraftwerk: Der Ingenieur Euan MacNicol baut das Kraftwerk in rotem Backstein mit hohem Schornstein; am ersten Adventssonntag 1900 legt er auf dem Markt den Hebel um.
 - Der Ingenieur Euan MacNicol, ein Sohn der Unterstadt, der in der Fremde studiert hat, verlegt die Leitungen bis in die Altstadt.
 - 1868 mit dem Wasserturm und dem Pumpwerk am Fluss von Glenys Paynel; 1899 kommt das Kraftwerk von Euan MacNicol hinzu, 1962 das Wasserwerk, 1968 der Umbau zum Heizkraftwerk durch Gwladys Penry (Kapitel 2)
+- Der Ingenieur Euan MacNicol verlegt die Leitungen bis in die Altstadt, und Wasserwerk und Kraftwerk werden zu den Städtischen Werken zusammengelegt.
 - Gründung am ersten Adventssonntag 1900 im Hinterzimmer des Pubs The Crooked Lantern am Bahnhof, am Abend, an dem Euan MacNicol die ersten elektrischen Lichter einschaltet: „Das Tal bekam an einem Abend Licht und einen Verein.“
 - Euan MacNicol, dem Sohn der Unterstadt, der 1900 das Licht brachte
 
@@ -31,5 +32,6 @@ Der Ingenieur Euan MacNicol, ein Sohn der Unterstadt, der in der Fremde studiert
 - [[Gebaeudefuehrer#ST-45 · Heizkraftwerk · B]]
 - [[Geschichtsbuch#Das Licht (1899–1900)]]
 - [[Organisationsband_Stadtwerke#1 · Überblick, Träger und Finanzierung]]
+- [[Organisationsband_Stadtwerke#1899–1900 · Das Licht]]
 - [[Vereinsbuch_Fussball#Gründer und Anlass]]
 - [[Viertelband_Nord#Die Straßen]]

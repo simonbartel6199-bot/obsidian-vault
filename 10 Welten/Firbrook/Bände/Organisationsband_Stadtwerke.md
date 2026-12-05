@@ -28,7 +28,48 @@
 
 ---
 
-## 2 · Geschichte *(offen)*
+## 2 · Geschichte *(Entwurf)*
+
+### 1866–1868 · Wasserturm und Pumpwerk
+
+Nach dem Speicherbrand von 1862 fehlt den Spritzen der Druck. Gavin MacKinlay, der Gründer der Feuerwehr, fordert vor dem Rat eine Leitung mit Hochbehälter. Die Ingenieurin **Glenys Paynel** baut den Wasserturm in der Altstadt (ST-11) und das Pumpwerk am Fluss; 1868 läuft das erste Wasser durch die Leitungen. Die Stadt gründet dafür das **Städtische Wasserwerk**. In die Wärterwohnung im Turmfuß zieht Archie MacGillebride, dessen Familie drei Generationen lang im Turm bleibt.
+
+**Was das bedeutet:** Die Stadtwerke zählen ihre Gründung ab 1868. Der Wasserturm gehört ihnen bis heute.
+
+### 1899–1900 · Das Licht
+
+1899 baut die Stadt das Kraftwerk aus rotem Backstein an der Isabeaustraße (ST-45). Der Ingenieur **Euan MacNicol** verlegt die Leitungen bis in die Altstadt, und Wasserwerk und Kraftwerk werden zu den **Städtischen Werken** zusammengelegt. Am ersten Adventssonntag 1900 legt MacNicol auf dem Markt den Hebel um, und die ersten elektrischen Lampen des Tals gehen an. Im selben Jahr ersetzt eine elektrische Pumpe am Turm das Pumpwerk am Fluss.
+
+**Was das bedeutet:** MacNicols Hebel wird jedes Jahr am ersten Adventssonntag auf dem Markt aufgebaut, und die Leitung der Stadtwerke legt ihn um.
+
+### 1931 · Die Müllabfuhr
+
+Bis 1931 bringt jedes Haus seinen Abfall selbst vor die Stadt. Dann übernehmen die Werke die Abfuhr und beauftragen den Fuhrhalter **Maelwyn Vallée** (26), der mit zwei Pferdewagen durch die Gassen fährt. 1952 kommt der erste Müllwagen mit Motor.
+
+**Was das bedeutet:** Der Müllwagen von 1952 steht restauriert im Betriebshof und fährt bei Umzügen mit.
+
+### 1962–1968 · Wasserwerk und Heizkraftwerk
+
+1962 geht das **Wasserwerk am Hang** an der Ategnatastraße in Betrieb; es hält den Druck mit Pumpen, und Donald MacGillebride, Archies Enkel, schließt am Wasserturm die Schieber zum letzten Mal. 1968 baut die Ingenieurin **Gwladys Penry** das Kraftwerk zum **Heizkraftwerk** um. Es liefert Strom und Fernwärme für die Stadt; das Umspannwerk an der Senovirastraße verbindet das Tal mit dem Netz draußen. Hallen und Schornstein bleiben stehen.
+
+**Was das bedeutet:** Die Stadt heizt mit Fernwärme aus dem eigenen Werk, und das Kraftwerk von 1899 ist bis heute in Betrieb.
+
+### 1972 · Die Kläranlage
+
+Bis dahin fließt das Abwasser ungeklärt in die Firwater. Die Ingenieurin **Clarisse Parent** baut flussabwärts der Stadt die **Kläranlage** im Außengebiet Süd, rund 200 × 150 m groß, und legt das Kanalnetz der Stadt an sie an.
+
+**Was das bedeutet:** Abwasser wird ein eigener Bereich der Werke.
+
+### 1994 · Die Stadtwerke Firbrook GmbH
+
+Die Stadt wandelt die Städtischen Werke in die **Stadtwerke Firbrook GmbH** um, die ihr ganz gehört. Erster Geschäftsführer wird **Seth McNeil** (heute 81). Mit der Umwandlung kommen der **Bauhof**, bis dahin ein Amt der Stadtverwaltung, und die Versorgung der drei Ortsgemeinden dazu; an der Sveinssonstraße öffnet der **Wertstoffhof**.
+
+**Was das bedeutet:** Seit 1994 haben die Stadtwerke ihre fünf Bereiche und sind für das ganze Tal zuständig.
+
+### Seit 2019
+
+Seit 2019 führt **Gwenaëlle McCarthy** die Stadtwerke.
+
 
 ## 3 · Aufbau, Leitung und Personal *(offen)*
 

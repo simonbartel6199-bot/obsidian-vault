@@ -5,7 +5,7 @@ id: FB-P-00094
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00094"]
 zeit: "1864–1864 (Jahreszahlen in den Fundstellen)"
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Feuerwehr"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Feuerwehr", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Gavin MacKinlay
@@ -29,3 +29,4 @@ Noch im selben Jahr gründet der Turnwart Gavin MacKinlay mit Bürgern und den M
 - [[Gebaeudefuehrer#ST-53 · Wache Nordwest · A]]
 - [[Geschichtsbuch#Die Feuerwehr (1862)]]
 - [[Organisationsband_Feuerwehr#1862 · Gründung nach dem Brand]]
+- [[Organisationsband_Stadtwerke#1866–1868 · Wasserturm und Pumpwerk]]

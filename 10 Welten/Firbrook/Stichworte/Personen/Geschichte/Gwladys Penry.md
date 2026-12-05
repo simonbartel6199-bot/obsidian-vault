@@ -18,10 +18,12 @@ Die Ingenieurin Gwladys Penry baut die Anlage zum Heizkraftwerk mit Fernwärme f
 ## Stichworte
 - Die Ingenieurin Gwladys Penry baut die Anlage zum Heizkraftwerk mit Fernwärme für die Stadt um; Hallen und Schornstein bleiben stehen.
 - 1868 mit dem Wasserturm und dem Pumpwerk am Fluss von Glenys Paynel; 1899 kommt das Kraftwerk von Euan MacNicol hinzu, 1962 das Wasserwerk, 1968 der Umbau zum Heizkraftwerk durch Gwladys Penry (Kapitel 2)
+- 1962 geht das Wasserwerk am Hang an der Ategnatastraße in Betrieb; es hält den Druck mit Pumpen, und Donald MacGillebride, Archies Enkel, schließt am Wasserturm die Schieber zum letzten Mal. 1968 baut die Ingenieurin Gwladys Penry das Kraftwerk zum Heizkraftwerk um.
 
 ## Verbunden mit
-- [[Euan MacNicol]] · [[Glenys Paynel]]
+- [[Euan MacNicol]] · [[Glenys Paynel]] · [[Donald MacGillebride]] · [[Ategnatastraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-45 · Heizkraftwerk · B]]
 - [[Organisationsband_Stadtwerke#1 · Überblick, Träger und Finanzierung]]
+- [[Organisationsband_Stadtwerke#1962–1968 · Wasserwerk und Heizkraftwerk]]
