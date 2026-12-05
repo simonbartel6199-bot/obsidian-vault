@@ -36,27 +36,20 @@ Vorgehen für eine neue Adresse: Lage des Gebäudes auf der Karte bestimmen (`ka
 - Abgleich mit den Adressen in den Bänden (145 Adressen): 83 stehen bis 30 m von ihrer Straße auf der Karte, 45 zwischen 30 und 60 m (große Grundstücke, zurückgesetzte Gebäude), 17 nicht (siehe unten).
 - Schwach: Plätze (fortlaufende Nummern), Kreuzungen, die Dörfer (Straßen dort ohne Verlauf mit Namen; die Abfrage nennt die nächsten Beschriftungen), Achsen mit wenigen Stützpunkten im Skript.
 
-## Abgleich mit den Bänden: zu prüfen
+## Abgleich mit den Bänden
 
-Diese Adressen aus den Bänden finden auf der Karte keine passende Nummer bis 60 m von der Straße. Das kann an großen Grundstücken liegen oder an einem Verlauf, der im Register fehlt. Erst mit Kartenausschnitt prüfen, dann mit Simon klären.
+Geprüft am 05.12.2026 mit Kartenausschnitten. Große Anlagen tragen ihre Nummer in der Mitte des Geländes, nicht an der Straße; das Register erfasst sie deshalb nicht immer.
 
-| Adresse | Band | nächste passende Nummer |
+**Passt (Nummer steht auf der Karte am Gebäude):** Am Betriebshof 2 (Bauhof) und 5 (Straßenbahn-Betriebshof), Ategnatastraße 31 (Leichtathletikstadion), Burgweg 2 (Burg, ST-34), Eisenbahnerweg 1 (Trainingszentrum, ST-64), Herluinstraße 109 (Tankstelle an der Südachse südlich von Gartenfeld), MacIlwraithstraße 1 (Arena, ST-35) und 5 (Freibad), Sveinssonstraße 7 (Schulzentrum, ST-27), Salzstraße 2 (Gasthaus an der Salzbrücke, rund 70 m östlich der Brücke). Ategnatastraße 43 im Stadtband ist keine Adresse, sondern eine Häuserzahl.
+
+**Rückfragen an Simon (offen):**
+
+| Adresse | Band | Befund auf der Karte |
 |---|---|---|
-| MacIlwraithstraße 1 | Gebaeudefuehrer | 63 m |
-| MacIlwraithstraße 5 | Viertelband Nord | 71 m |
-| Sveinssonstraße 7 | Gebaeudefuehrer | 60 m |
-| Am Betriebshof 5 | Viertelband Ost | 69 m |
-| Am Betriebshof 2 | Viertelband Ost | 62 m |
-| Ategnatastraße 31 | Buch der kleinen Vereine | 80 m |
-| Ategnatastraße 43 | Stadtband | 160 m |
-| Eisenbahnerweg 1 | Gebaeudefuehrer | 80 m |
-| Herluinstraße 109 | Viertelband Gartenfeld | 86 m |
-| Schneisenweg 30 | Ortsband Neelville | 289 m |
-| Fionnánring 68 | Gebaeudefuehrer | 85 m |
-| Fionnánring 70 | Gebaeudefuehrer | 66 m |
-| Fionnánring 66 | Gebaeudefuehrer | 108 m |
-| Aubry-Ring 310 | Viertelband Ost | 192 m |
-| Burgweg 2 | Gebaeudefuehrer | 110 m |
+| Fionnánring 66, 68, 70 (Kurhotel, Kurpark, Kuranlage) | Gebäudeführer, Viertelband Nordwest | Die Nummern stehen an den Gebäuden, aber Kurhotel und Kurpark liegen an der Kurstraße, die vom Fionnánring abzweigt; der Gebäudeführer nennt beim Kurhotel selbst „an der Kurstraße“. |
+| Aubry-Ring 310 (Pflegeheim) | Viertelband Ost | Nummer 310 steht am Pflegeheim, das Heim liegt aber im Block am Feldrainweg, rund 190 m vom Aubry-Ring. |
+| Schneisenweg 30 (Bauernhof) | Ortsband Neelville | Nummer 30 steht am Hof im Norden des Dorfs zwischen Rabengasse und Burggasse; der Schneisenweg liegt im Süden. Schneisenweg 54 passt. |
+| Tulpenstraße 78 (Vereinsheim der Kleingärten) | Buch der kleinen Vereine | An der Tulpenstraße steht keine 78 (gerade Seite bis 76); die 78 in der Nähe gehört zur Himbeerstraße. |
 
 ## Straßen
 
@@ -528,24 +521,24 @@ Ketten ab drei Nummern, die keiner Straße zugeordnet werden konnten. Teils fehl
 | Candlewick | 20259, 12303 | 2–16 | 8 | Fenwick Square (26 m) |
 | Candlewick | 20273, 12294 | 1–5 | 3 | Main Street (36 m) |
 | Candlewick | 20289, 12327 | 1–27 | 14 | Main Street (23 m) |
-| Glenhaven | 13173, 22461 | 1–11 | 6 | Rabengasse (69 m) |
-| Glenhaven | 13217, 22458 | 2–22 | 11 | Rabengasse (88 m) |
-| Glenhaven | 13262, 22561 | 1–17 | 9 | Matugenaplatz (69 m) |
-| Glenhaven | 13288, 22414 | 1–9 | 5 | Néelring (39 m) |
-| Glenhaven | 13303, 22438 | 2–12 | 6 | Néelring (11 m) |
-| Glenhaven | 13385, 22461 | 2–92 | 46 | Néelring (79 m) |
-| Glenhaven | 13400, 22521 | 2–22 | 11 | Eyvindgasse (72 m) |
-| Glenhaven | 13465, 22499 | 1–11 | 6 | Eyvindgasse (27 m) |
-| Glenhaven | 13466, 22471 | 1–71 | 36 | Eyvindgasse (54 m) |
-| Neelville | 16937, 10092 | 2–12 | 6 | Esunertosplatz (84 m) |
-| Neelville | 16962, 10111 | 1–11 | 6 | Esunertosplatz (94 m) |
-| Neelville | 17018, 10056 | 1–5 | 3 | Esunertosplatz (56 m) |
-| Neelville | 17042, 9896 | 2–30 | 15 | Esunertosplatz (138 m) |
-| Neelville | 17089, 9868 | 1–29 | 15 | Steinwallgasse (171 m) |
-| Neelville | 17163, 9897 | 2–30 | 15 | Steinwallgasse (94 m) |
-| Neelville | 17188, 9894 | 1–33 | 17 | Steinwallgasse (80 m) |
-| Neelville | 17255, 9917 | 2–26 | 13 | Steinwallgasse (47 m) |
-| Neelville | 17279, 9915 | 1–35 | 18 | Steinwallgasse (63 m) |
+| Neelville | 13173, 22461 | 1–11 | 6 | Rabengasse (69 m) |
+| Neelville | 13217, 22458 | 2–22 | 11 | Rabengasse (88 m) |
+| Neelville | 13262, 22561 | 1–17 | 9 | Matugenaplatz (69 m) |
+| Neelville | 13288, 22414 | 1–9 | 5 | Néelring (39 m) |
+| Neelville | 13303, 22438 | 2–12 | 6 | Néelring (11 m) |
+| Neelville | 13385, 22461 | 2–92 | 46 | Néelring (79 m) |
+| Neelville | 13400, 22521 | 2–22 | 11 | Eyvindgasse (72 m) |
+| Neelville | 13465, 22499 | 1–11 | 6 | Eyvindgasse (27 m) |
+| Neelville | 13466, 22471 | 1–71 | 36 | Eyvindgasse (54 m) |
+| Glenhaven | 16937, 10092 | 2–12 | 6 | Esunertosplatz (84 m) |
+| Glenhaven | 16962, 10111 | 1–11 | 6 | Esunertosplatz (94 m) |
+| Glenhaven | 17018, 10056 | 1–5 | 3 | Esunertosplatz (56 m) |
+| Glenhaven | 17042, 9896 | 2–30 | 15 | Esunertosplatz (138 m) |
+| Glenhaven | 17089, 9868 | 1–29 | 15 | Steinwallgasse (171 m) |
+| Glenhaven | 17163, 9897 | 2–30 | 15 | Steinwallgasse (94 m) |
+| Glenhaven | 17188, 9894 | 1–33 | 17 | Steinwallgasse (80 m) |
+| Glenhaven | 17255, 9917 | 2–26 | 13 | Steinwallgasse (47 m) |
+| Glenhaven | 17279, 9915 | 1–35 | 18 | Steinwallgasse (63 m) |
 | Stadt | 9738, 9431 | 66–70 | 3 | Fionnánring (343 m) |
 | Stadt | 9922, 10839 | 84–90 | 4 | Sveinssonstraße (246 m) |
 | Stadt | 10144, 11318 | 15–77 | 32 | Sveinssonstraße (386 m) |
