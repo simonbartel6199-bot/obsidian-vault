@@ -47,6 +47,8 @@ vom Westtor bis an den Stadtrand und weiter als Passstraße zum Salzpass, auf de
   - [[Gesellschaftsstruktur#Was der Vergleich zeigt]]
 - [[Organisationsband_Stadtverwaltung]]
   - [[Organisationsband_Stadtverwaltung#9 · Abläufe]]
+- [[Organisationsband_Stadtwerke]]
+  - [[Organisationsband_Stadtwerke#1 · Überblick, Träger und Finanzierung]]
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#1 · Siedlungen]]
 - [[Stadtband]]

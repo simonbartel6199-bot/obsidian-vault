@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1039,
+ "naechste": 1040,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -687,7 +687,7 @@
    "name": "Euan MacNicol",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Euan MacNicol.md",
    "geburtsjahr": null,
-   "zeit": "1899–1900 (Jahreszahlen in den Fundstellen)",
+   "zeit": "1868–1968 (Jahreszahlen in den Fundstellen)",
    "rolle": "Der Ingenieur Euan MacNicol, ein Sohn der Unterstadt, der in der Fremde studiert hat, verlegt die Leitungen bis in die A",
    "status": "aktiv",
    "seit": "2026-12-03"
@@ -967,7 +967,7 @@
    "name": "Glenys Paynel",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Glenys Paynel.md",
    "geburtsjahr": null,
-   "zeit": "1866–1868 (Jahreszahlen in den Fundstellen)",
+   "zeit": "1866–1968 (Jahreszahlen in den Fundstellen)",
    "rolle": "1866–1868 · Der Bau: Ingenieurin des Turms ist Glenys Paynel, die erste Frau im Bauamt des Tals.",
    "status": "aktiv",
    "seit": "2026-12-03"
@@ -1057,7 +1057,7 @@
    "name": "Gwladys Penry",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Gwladys Penry.md",
    "geburtsjahr": null,
-   "zeit": null,
+   "zeit": "1868–1968 (Jahreszahlen in den Fundstellen)",
    "rolle": "Die Ingenieurin Gwladys Penry baut die Anlage zum Heizkraftwerk mit Fernwärme für die Stadt um; Hallen und Schornstein b",
    "status": "aktiv",
    "seit": "2026-12-03"
@@ -10386,6 +10386,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Legende"
+  },
+  {
+   "id": "FB-P-01039",
+   "seit": "2026-12-05",
+   "name": "Gwenaëlle McCarthy",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gwenaëlle McCarthy.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Leitung"
   }
  ],
  "weltjahr": 2026,

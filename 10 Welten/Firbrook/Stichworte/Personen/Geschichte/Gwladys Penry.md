@@ -4,8 +4,8 @@ dokumentart: abgeleitet
 id: FB-P-00106
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00106"]
-zeit:
-quelle: ["Gebaeudefuehrer"]
+zeit: "1868–1968 (Jahreszahlen in den Fundstellen)"
+quelle: ["Gebaeudefuehrer", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Gwladys Penry
@@ -17,9 +17,11 @@ Die Ingenieurin Gwladys Penry baut die Anlage zum Heizkraftwerk mit Fernwärme f
 
 ## Stichworte
 - Die Ingenieurin Gwladys Penry baut die Anlage zum Heizkraftwerk mit Fernwärme für die Stadt um; Hallen und Schornstein bleiben stehen.
+- 1868 mit dem Wasserturm und dem Pumpwerk am Fluss von Glenys Paynel; 1899 kommt das Kraftwerk von Euan MacNicol hinzu, 1962 das Wasserwerk, 1968 der Umbau zum Heizkraftwerk durch Gwladys Penry (Kapitel 2)
 
 ## Verbunden mit
-- 
+- [[Euan MacNicol]] · [[Glenys Paynel]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-45 · Heizkraftwerk · B]]
+- [[Organisationsband_Stadtwerke#1 · Überblick, Träger und Finanzierung]]

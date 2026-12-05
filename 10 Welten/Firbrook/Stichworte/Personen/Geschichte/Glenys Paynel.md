@@ -4,8 +4,8 @@ dokumentart: abgeleitet
 id: FB-P-00097
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00097"]
-zeit: "1866–1868 (Jahreszahlen in den Fundstellen)"
-quelle: ["Gebaeudefuehrer", "Viertelband_Altstadt"]
+zeit: "1866–1968 (Jahreszahlen in den Fundstellen)"
+quelle: ["Gebaeudefuehrer", "Organisationsband_Stadtwerke", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Glenys Paynel
@@ -17,11 +17,13 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 
 ## Stichworte
 - 1866–1868 · Der Bau: Ingenieurin des Turms ist Glenys Paynel, die erste Frau im Bauamt des Tals.
+- 1868 mit dem Wasserturm und dem Pumpwerk am Fluss von Glenys Paynel; 1899 kommt das Kraftwerk von Euan MacNicol hinzu, 1962 das Wasserwerk, 1968 der Umbau zum Heizkraftwerk durch Gwladys Penry (Kapitel 2)
 - Mitten in einem Block der Gassen baut die Ingenieurin Glenys Paynel den Wasserturm. 1866 legt der Rat außen den Ring an, den heutigen Rhiannonring, und davor den Wallgarten; die Kaufmannswitwe Rhoslyn MacIain rettet die Mauer vor dem Abriss, stattdessen werden zwei Durchbrüche geschlagen.
 
 ## Verbunden mit
-- [[Rhoslyn MacIain]]
+- [[Euan MacNicol]] · [[Gwladys Penry]] · [[Rhoslyn MacIain]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-11 · Wasserturm · B]]
+- [[Organisationsband_Stadtwerke#1 · Überblick, Träger und Finanzierung]]
 - [[Viertelband_Altstadt#1862–1868 · Speicherbrand und Wasserturm]]

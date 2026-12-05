@@ -69,6 +69,8 @@ Städtische Versorgung mit Wasser, Strom, Fernwärme und Müllabfuhr; ein Themen
   - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Stadtverwaltung#9 · Abläufe]]
   - [[Organisationsband_Stadtverwaltung#13 · Verhältnis zu anderen Organisationen]]
+- [[Organisationsband_Stadtwerke]]
+  - [[Organisationsband_Stadtwerke#1 · Überblick, Träger und Finanzierung]]
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#7 · Menschen]]
 - [[Ortsband_Neelville]]
