@@ -24,7 +24,7 @@
 | **Herkunft** | aus der Fischerwiek |
 | **Rechtsform** | eigenständiger Verein |
 | **Farben** | Blau #0038a8, Rot #ce1126, Weiß #ffffff, Orange #ff4c00, Anthrazit #2e2e2e |
-| **Spielstätte** | Frauen: Rosalie-Bouchard-Arena (ST-35), gemeinsam mit dem Eishockeyverein; Männer: Dreifeldhalle der MacCorquodale-Schulen (ST-27) *(Entwurf)* |
+| **Spielstätte** | Frauen: Rosalie-Bouchard-Arena (ST-35), gemeinsam mit dem Eishockeyverein; Männer: Dreifeldhalle der MacCorquodale-Schulen (ST-27) |
 | **Schwerpunkt** | die Frauenabteilung, die erfolgreichste des Vereins |
 | **Liga** | Frauen und Männer in der Nationalen Handball Liga (NHL); die Frauen sind ein Spitzenteam und werden regelmäßig Meister, die Männer spielen meist im Mittelfeld |
 | **Spitzname** | „die Nordlichter“ |
@@ -146,9 +146,9 @@ Grafik: `Trikot_Torwart_Firbrook_HK.svg`, Quelltext im Anhang „Grafikquellen�
 
 | Ort | Wo | Für den Verein |
 |---|---|---|
-| **Rosalie-Bouchard-Arena** (ST-35) | MacIlwraithstraße 1, Unterstadt | Spielstätte der Frauen, gemeinsam mit dem Eishockeyverein *(Entwurf)*; gespielt wird auf dem Glasboden mit leuchtenden Linien, Spielfeld 40 × 20 m, vor ca. **7.500** Sitzplätzen und ca. **60** Logen; der Fanshop des Vereins liegt an der Plattform Ost. In den Vitrinen hinter der Holzwand hängt das Netz der Netzmacherinnen aus den 1940er-Jahren; an Spieltagen leuchtet die LED-Fassade in Blau und Orange. Die Fankurve liegt im Westen vor der Glasfront zum Vorplatz; sie gehört an ihren Spieltagen beiden Vereinen |
+| **Rosalie-Bouchard-Arena** (ST-35) | MacIlwraithstraße 1, Unterstadt | Spielstätte der Frauen, gemeinsam mit dem Eishockeyverein; gespielt wird auf dem Glasboden mit leuchtenden Linien, Spielfeld 40 × 20 m, vor ca. **7.500** Sitzplätzen und ca. **60** Logen; der Fanshop des Vereins liegt an der Plattform Ost. In den Vitrinen hinter der Holzwand hängt das Netz der Netzmacherinnen aus den 1940er-Jahren; an Spieltagen leuchtet die LED-Fassade in Blau und Orange. Die Fankurve liegt im Westen vor der Glasfront zum Vorplatz; sie gehört an ihren Spieltagen beiden Vereinen |
 | **Trainingshalle Handball** | unter der Einlasszone der Arena im Südosten | ca. **48 × 28 m**, Spielfeld **40 × 20 m**, lichte Höhe ca. **8 m**; über den Trainingstrakt mit Kabinen, Kraftraum und Physiotherapie mit dem Innenraum verbunden; Training der Frauen und der Männer |
-| **Dreifeldhalle** der MacCorquodale-Schulen (ST-27) | Fischerwiek, MacCorquodalestraße | Heimat der Jugend und Herz des Vereins: von 1974 bis Ende der 1970er-Jahre Spielstätte, heute Spielstätte der Männer, Halle der Jugend und der zweiten Mannschaften *(Entwurf)*; abends fest vom Verein belegt |
+| **Dreifeldhalle** der MacCorquodale-Schulen (ST-27) | Fischerwiek, MacCorquodalestraße | Heimat der Jugend und Herz des Vereins: von 1974 bis Ende der 1970er-Jahre Spielstätte, heute Spielstätte der Männer, Halle der Jugend und der zweiten Mannschaften; abends fest vom Verein belegt |
 | **Vereinsheim · Gasthaus Zum Netz** | Steinarplatz 2, Altwiek | Gründungsort von 1931; an der Wand die Meisterfotos der Frauen; kein eigener Eintrag im Gebäudeführer |
 
 ## Kapitel 5 · Vereinsstruktur

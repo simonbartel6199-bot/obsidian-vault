@@ -2698,7 +2698,7 @@ w('<!-- Grundrisse der fertigen Bauwerke, Altstadt (Gebäudeführer ST-08 bis ST
 # ST-09 Hauptplatz: Randband aus Granit 3 m, acht Strahlen aus Basalt, barocker Brunnen (Vierpass 14 m), Bänke, Kandelaber
 _th = np.linspace(-np.pi / 2, np.pi / 2, 61)
 _innen = np.c_[X0 - 3 - (PL_A - 3) * np.cos(_th), YC + (PL_B - 3) * np.sin(_th)]
-w(f'<path d="{_pd(PLATZ)} {_pd(_innen[::-1])}" fill="{P["fels"]}" fill-opacity="0.9" fill-rule="evenodd" stroke="none"/><!-- ST-09 Randband aus Granit-Großpflaster, 3 m, mit Rinne (Entwurf) -->')
+w(f'<path d="{_pd(PLATZ)} {_pd(_innen[::-1])}" fill="{P["fels"]}" fill-opacity="0.9" fill-rule="evenodd" stroke="none"/><!-- ST-09 Randband aus Granit-Großpflaster, 3 m, mit Rinne -->')
 _bc = np.array(BRUNNEN, float)
 for k in range(8):
     a_ = k * math.pi / 4; d_ = np.array([math.cos(a_), math.sin(a_)])
@@ -5019,16 +5019,16 @@ txt(9680, 10140, "Luftrettung", 12, P["schrift"])
 _kx, _ky = 9700.0, 9480.0     # Nordwestecke des Kurparks; Park 175 x 260 m, Norden oben
 strasse(np.array([[_kx - 20, _ky - 88.0], [_kx + 191.0, _ky - 88.0], [_kx + 191.0, _ky + 114.0], [10040.0, _ky + 114.0]]), 8, P["papier"], kommentar="Kurstraße 8 m: nördlich am Kurhotel vorbei, an der Ostseite des Parks hinab und am Osttor zum Stadtrand")
 _beschrift(np.array([[_kx - 20, _ky - 88.0], [_kx + 191.0, _ky - 88.0]]), "Kurstraße", 10)   # nachgetragen 05.12.2026
-_beschrift(np.array([[10930.0, 11121.0], [11220.0, 11111.0]]), "MacCorquodalestraße", 10)   # drei Straßen um das Schulzentrum (Viertelband West); nachgetragen 05.12.2026 (Entwurf)
-_beschrift(np.array([[10901.0, 11060.0], [10897.0, 10930.0]]), "MacCorquodalestraße", 10)   # Westseite am Jugendzentrum (Nr. 41); nachgetragen 05.12.2026 (Entwurf)
-_beschrift(np.array([[10960.0, 11665.0], [10700.0, 11682.0]]), "Netzgasse", 10)   # vom Steinarplatz nach Westen durch die Altwiek; nachgetragen 05.12.2026 (Entwurf)
-txt(10912.0, 11618.0, "Steinarplatz", 11, P["schrift"], anchor="start", italic=True)   # Platz vor der weißen Kirche ST-28 (Viertelband West); nachgetragen 05.12.2026 (Entwurf)
-# Speicherplatz und Kornspeicher in der alten Unterstadt, an der Bláthnaidgasse (Viertelband Nord; Geschichtsbuch 540) (Entwurf)
+_beschrift(np.array([[10930.0, 11121.0], [11220.0, 11111.0]]), "MacCorquodalestraße", 10)   # drei Straßen um das Schulzentrum (Viertelband West); nachgetragen 05.12.2026
+_beschrift(np.array([[10901.0, 11060.0], [10897.0, 10930.0]]), "MacCorquodalestraße", 10)   # Westseite am Jugendzentrum (Nr. 41); nachgetragen 05.12.2026
+_beschrift(np.array([[10960.0, 11665.0], [10700.0, 11682.0]]), "Netzgasse", 10)   # vom Steinarplatz nach Westen durch die Altwiek; nachgetragen 05.12.2026
+txt(10912.0, 11618.0, "Steinarplatz", 11, P["schrift"], anchor="start", italic=True)   # Platz vor der weißen Kirche ST-28 (Viertelband West); nachgetragen 05.12.2026
+# Speicherplatz und Kornspeicher in der alten Unterstadt, an der Bláthnaidgasse (Viertelband Nord; Geschichtsbuch 540)
 _sp0 = np.array([13320.0, 9426.0]); _su_ = np.array([193.0, 41.0]) / np.hypot(193.0, 41.0); _sn_ = np.array([-_su_[1], _su_[0]])
 def _sprect(c, l, b): return np.array([c + _su_ * l / 2 * i + _sn_ * b / 2 * j for i, j in ((-1, -1), (1, -1), (1, 1), (-1, 1))])
 _spl = _sprect(_sp0 + _sn_ * 14.0, 30.0, 20.0); _spk = _sprect(_sp0 + _sn_ * 30.0, 24.0, 12.0)
-w(f'<path d="{poly_d(_spl, True)}" fill="{P["papier"]}" stroke="{P["kontur"]}" stroke-width="1"/><!-- Speicherplatz 30 x 20 m, grobes Kalksteinpflaster mit Rinne (Entwurf) -->')
-w(f'<path d="{poly_d(_spk, True)}" fill="{P["bau"]}" stroke="{P["kontur"]}" stroke-width="1.2"/><!-- Kornspeicher 24 x 12 m, grauer Stein, 2 Geschosse und steiles Dach mit Ladeluken, an der Stelle von Litumaras Speicher von 540; im Erdgeschoss die Bäckerei, Speicherplatz 1 (Entwurf) -->')
+w(f'<path d="{poly_d(_spl, True)}" fill="{P["papier"]}" stroke="{P["kontur"]}" stroke-width="1"/><!-- Speicherplatz 30 x 20 m, grobes Kalksteinpflaster mit Rinne -->')
+w(f'<path d="{poly_d(_spk, True)}" fill="{P["bau"]}" stroke="{P["kontur"]}" stroke-width="1.2"/><!-- Kornspeicher 24 x 12 m, grauer Stein, 2 Geschosse und steiles Dach mit Ladeluken, an der Stelle von Litumaras Speicher von 540; im Erdgeschoss die Bäckerei, Speicherplatz 1 -->')
 txt(*(_sp0 + _sn_ * 30.0 + np.array([0, 2.0])), "1", 5, P["schrift"])
 txt(*(_sp0 + _sn_ * 14.0 + np.array([0, 3.0])), "Speicherplatz", 3.5, P["schrift"], italic=True)
 def _kr(x, y, b, h, f, op=1.0, k=""): w(f'<rect x="{_kx + x:.1f}" y="{_ky + y:.1f}" width="{b}" height="{h}" fill="{f}" fill-opacity="{op}" stroke="{P["kontur"]}" stroke-width="1"/><!-- {k} -->')

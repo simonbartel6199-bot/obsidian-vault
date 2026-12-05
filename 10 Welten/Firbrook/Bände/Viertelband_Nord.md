@@ -513,7 +513,7 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 
 ### Der Tag
 
-- **Um sechs** brennt im Speicher der Ofen, und es riecht durch die Gassen von 1667 nach Brot *(Entwurf)*; auf den Gehöften wird gemolken.
+- **Um sechs** brennt im Speicher der Ofen, und es riecht durch die Gassen von 1667 nach Brot; auf den Gehöften wird gemolken.
 - **Um sieben** fahren die meisten mit Linie 1 und 3 zur Arbeit, die Kinder gehen zur Grundschule an der Nualastraße.
 - **Vormittags** ist es still zwischen den Trockenmauern; Schafe auf den Weiden, ein Traktor am Ambigatosring, die Schmiede hämmert.
 - **Mittags** sitzen Handwerker und Ältere im Wirtshaus.

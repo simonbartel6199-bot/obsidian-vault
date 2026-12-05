@@ -7,14 +7,14 @@ Die drei Profiligen, in denen die Vereine aus Firbrook spielen: Fußball, Handba
 - Geschlossene Ligen nach Vorbild der amerikanischen Profiligen, kein Auf- und Abstieg
 - Nur erfundene Vereine
 - 16 Vereine in zwei Conferences zu je 8
-- Spieltage: jede Liga für sich (Abschnitt Saisonrahmen und Spielplanformel) *(Entwurf)*
-- Meisterschaft: jede Liga für sich; Fußball und Eishockey mit Playoffs der besten 8 und Finale, Handball ohne Playoffs (Kapitel 1–3) *(Entwurf)*
+- Spieltage: jede Liga für sich (Abschnitt Saisonrahmen und Spielplanformel)
+- Meisterschaft: jede Liga für sich; Fußball und Eishockey mit Playoffs der besten 8 und Finale, Handball ohne Playoffs (Kapitel 1–3)
 - Nachwuchs: jede Liga hat eigene Regeln; Fußball über ein Draft-System, in dem die schwächsten Teams zuerst wählen, Handball ohne Draft über Ausbildungsentschädigung und Eigengewächs-Quote (Kapitel 2)
 - Das Land hat keinen Namen; Liganamen haben daher keinen Landesbezug
 - **Lizenzen:** Ein Platz in der Liga hängt an einer Lizenz. Gibt ein Verein seine Lizenz ab oder verliert sie, rückt ein anderer Verein nach.
 - **Unterbau:** Unter den Profiligen gibt es Amateur- und Breitensport in den Vereinen; ohne Breitensport kein Spitzensport.
 
-## Saisonrahmen und Spielplanformel *(Entwurf)*
+## Saisonrahmen und Spielplanformel
 
 ### A · Wie die Spielpläne entstehen
 
