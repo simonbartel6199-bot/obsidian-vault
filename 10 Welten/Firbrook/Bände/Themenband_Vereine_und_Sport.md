@@ -242,7 +242,7 @@ Vier Vereine treiben ihren Sport draußen, an den Bergen, auf dem Fluss und an d
 
 Der Bergsteigerverein ist nach dem TV Firbrook 1848 und dem Automobilclub einer der größten Vereine der Stadt. Ruderclub und Angelverein teilen sich die Firwater: Die einen sind morgens im Nebel auf dem Wasser, die anderen sitzen am Ufer.
 
-## 6 · Sportstätten *(Entwurf)*
+## 6 · Sportstätten
 
 Die Sportstätten stehen mit Bau und Maßen im Gebäudeführer oder im Stadtband; hier steht nur, wer sie nutzt. Die meisten liegen beieinander um den Arenapark: Arena, Hallenbad und Freibad, gegenüber an der Ategnatastraße das Leichtathletik- und Breitensportstadion, dazu rund 300 m nordwestlich das Trainingszentrum.
 
@@ -252,6 +252,7 @@ Die Sportstätten stehen mit Bau und Maßen im Gebäudeführer oder im Stadtband
 | **Trainingszentrum Firbrook Athletic** | Eisenbahnerweg 1, Unterstadt | Profimannschaft und Nachwuchs von Athletic, Internat für rund 20 Talente | GF ST-64 |
 | **Rosalie-Bouchard-Arena** | MacIlwraithstraße 1, Unterstadt | Firbrook HK (Handball) und Candlewick HC (Eishockey); dazu Konzerte, Theater und Messen | GF ST-35 |
 | **Trainingshalle Eishockey** | an der Arena | Candlewick HC; an zwei Abenden in der Woche der Curling Club | GF ST-35 |
+| **Trainingshalle Handball** | an der Arena | Firbrook HK | GF ST-35 |
 | **Leichtathletik- und Breitensportstadion** | Ategnatastraße 31, gegenüber dem Arenapark | FC Klosterbrunn; Leichtathletik und Sportabzeichentag des TV Firbrook 1848 | Stadtband |
 | **Dreifeldhalle und Sportplatz der MacCorquodale-Schulen** | Sveinssonstraße 7, Fischerwiek | Schulsport; TV Firbrook 1848; Jugend des Firbrook HK; Wurftraining von Rosalie Bouchard dienstags; Ergometer des Ruderclubs im Winter | GF ST-27 |
 | **Hallenbad und Freibad** | MacIlwraithstraße 3, Unterstadt | Schwimmen des TV Firbrook 1848, öffentlicher Badebetrieb | GF ST-36 |
@@ -261,7 +262,7 @@ Die Sportstätten stehen mit Bau und Maßen im Gebäudeführer oder im Stadtband
 | **Bootshaus des Ruderclubs** | Ostufer der Firwater, westlich der Fischerwiek | Ruderclub Firwater | Stadtplan |
 | **Kurparkteich** | Kurpark, Kurstraße 2 | in kalten Wintern Eislaufen und Curling | GF ST-58 |
 
-**Was das bedeutet:** Eine Halle teilen sich in Firbrook fast alle. Nur Athletic hat Stadion und Trainingsplätze für sich; Eishockey, Handball und Curling teilen sich die Arena und ihre Trainingshalle, die Breitensportler die Halle der Schulen.
+**Was das bedeutet:** Eine Halle teilen sich in Firbrook fast alle. Nur Athletic hat Stadion und Trainingsplätze für sich; Eishockey, Handball und Curling teilen sich die Arena und ihre Trainingshallen, die Breitensportler die Halle der Schulen.
 
 ## 7 · Das Sportjahr *(offen)*
 
