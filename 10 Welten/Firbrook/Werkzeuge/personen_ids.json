@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1040,
+ "naechste": 1046,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -10395,7 +10395,67 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Leitung"
+   "rolle": "Leitung; Geschäftsführung"
+  },
+  {
+   "id": "FB-P-01040",
+   "seit": "2026-12-05",
+   "name": "Jory Douglas",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Jory Douglas.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kaufmännischer Bereich, Stellvertretung der Geschäftsführung"
+  },
+  {
+   "id": "FB-P-01041",
+   "seit": "2026-12-05",
+   "name": "Ina James",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ina James.md",
+   "geburtsjahr": 1976,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Netze"
+  },
+  {
+   "id": "FB-P-01042",
+   "seit": "2026-12-05",
+   "name": "Damaris Desmarais",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Damaris Desmarais.md",
+   "geburtsjahr": 1982,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Erzeugung"
+  },
+  {
+   "id": "FB-P-01043",
+   "seit": "2026-12-05",
+   "name": "Abel Carpentier",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Abel Carpentier.md",
+   "geburtsjahr": 1980,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Entsorgung"
+  },
+  {
+   "id": "FB-P-01044",
+   "seit": "2026-12-05",
+   "name": "Aline Pothier",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Aline Pothier.md",
+   "geburtsjahr": 1985,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Abwasser"
+  },
+  {
+   "id": "FB-P-01045",
+   "seit": "2026-12-05",
+   "name": "Brian Power",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Brian Power.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bauhof"
   }
  ],
  "weltjahr": 2026,

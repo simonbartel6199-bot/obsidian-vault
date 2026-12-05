@@ -15,12 +15,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-54 Jahre · Leitung
+54 Jahre · Leitung · Geschäftsführung
 
 ## Stichworte
+- Jory Douglas
 
 ## Verbunden mit
-- 
+- [[Jory Douglas]]
 
 ## Fundstellen
 - [[Organisationsband_Stadtwerke#1 · Überblick, Träger und Finanzierung]]
+- [[Organisationsband_Stadtwerke#Führung und Vertretung]]

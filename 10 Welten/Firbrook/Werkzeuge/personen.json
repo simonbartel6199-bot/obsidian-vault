@@ -9224,6 +9224,111 @@
   "art": "zelle"
  },
  {
+  "name": "Gwenaëlle McCarthy",
+  "alter": 54,
+  "rolle": "Geschäftsführung",
+  "text": "Jory Douglas",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "Führung und Vertretung",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "3 · Struktur *(Entwurf)*",
+   "Führung und Vertretung"
+  ],
+  "zeile": 100,
+  "art": "zelle"
+ },
+ {
+  "name": "Jory Douglas",
+  "alter": 58,
+  "rolle": "Kaufmännischer Bereich, Stellvertretung der Geschäftsführung",
+  "text": "Leitung des Kundenservice",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "Führung und Vertretung",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "3 · Struktur *(Entwurf)*",
+   "Führung und Vertretung"
+  ],
+  "zeile": 101,
+  "art": "zelle"
+ },
+ {
+  "name": "Ina James",
+  "alter": 50,
+  "rolle": "Netze",
+  "text": "Netzmeisterin oder Netzmeister Strom",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "Führung und Vertretung",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "3 · Struktur *(Entwurf)*",
+   "Führung und Vertretung"
+  ],
+  "zeile": 102,
+  "art": "zelle"
+ },
+ {
+  "name": "Damaris Desmarais",
+  "alter": 44,
+  "rolle": "Erzeugung",
+  "text": "Schichtleitung des Heizkraftwerks",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "Führung und Vertretung",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "3 · Struktur *(Entwurf)*",
+   "Führung und Vertretung"
+  ],
+  "zeile": 103,
+  "art": "zelle"
+ },
+ {
+  "name": "Abel Carpentier",
+  "alter": 46,
+  "rolle": "Entsorgung",
+  "text": "Meisterin oder Meister der Müllabfuhr",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "Führung und Vertretung",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "3 · Struktur *(Entwurf)*",
+   "Führung und Vertretung"
+  ],
+  "zeile": 104,
+  "art": "zelle"
+ },
+ {
+  "name": "Aline Pothier",
+  "alter": 41,
+  "rolle": "Abwasser",
+  "text": "Meisterin oder Meister der Kläranlage",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "Führung und Vertretung",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "3 · Struktur *(Entwurf)*",
+   "Führung und Vertretung"
+  ],
+  "zeile": 105,
+  "art": "zelle"
+ },
+ {
+  "name": "Brian Power",
+  "alter": 54,
+  "rolle": "Bauhof",
+  "text": "Meisterin oder Meister Straßen und Winterdienst",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "Führung und Vertretung",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "3 · Struktur *(Entwurf)*",
+   "Führung und Vertretung"
+  ],
+  "zeile": 106,
+  "art": "zelle"
+ },
+ {
   "name": "Gethin Rowlands",
   "alter": 58,
   "rolle": "Ortsbürgermeister",

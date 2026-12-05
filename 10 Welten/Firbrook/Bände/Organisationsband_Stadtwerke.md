@@ -18,7 +18,7 @@
 | **Wer über Anschaffungen entscheidet** | die **Geschäftsführung** im Rahmen des Wirtschaftsplans; größere Anschaffungen nach Zustimmung des **Aufsichtsrats**; der Wirtschaftsplan wird vom Stadtrat als Gesellschafter festgestellt |
 | **Zuständigkeitsgebiet** | das ganze Tal: Stadt Firbrook und die Ortsgemeinden Glenhaven, Neelville und Candlewick, rund **39.360** Einwohner |
 | **Standorte** | **Betriebshof** an der Nordseite der Isabeaustraße im Außengebiet Ost · **Heizkraftwerk** (ST-45) · **Wasserwerk** am Hang · **Umspannwerk** · **Kläranlage** im Außengebiet Süd · **Wertstoffhof** an der Sveinssonstraße · **Splittlager** · der **Wasserturm** (ST-11) ist seit 1962 stillgelegt und bleibt im Besitz der Stadtwerke |
-| **Personalstärke** | *(offen, Kapitel 3)* |
+| **Personalstärke** | *(Entwurf)* **223 Stellen** in sechs Bereichen, dazu rund **15 Auszubildende** (Kapitel 3) |
 | **Dienstform** | Tagdienst Montag bis Freitag; Bereitschaft rund um die Uhr; im Winter Schichtdienst |
 | **Fahrzeugzahl** | *(offen, Kapitel 5 und Fuhrparkdokument)* |
 | **Gründung** | **1868** mit dem Wasserturm und dem Pumpwerk am Fluss von Glenys Paynel; 1899 kommt das Kraftwerk von Euan MacNicol hinzu, 1962 das Wasserwerk, 1968 der Umbau zum Heizkraftwerk durch Gwladys Penry (Kapitel 2) |
@@ -71,7 +71,66 @@ Die Stadt wandelt die Städtischen Werke in die **Stadtwerke Firbrook GmbH** um,
 Seit 2019 führt **Gwenaëlle McCarthy** die Stadtwerke.
 
 
-## 3 · Aufbau, Leitung und Personal *(offen)*
+## 3 · Struktur *(Entwurf)*
+
+### Gliederung
+
+Unter der Geschäftsführung stehen der **kaufmännische Bereich** und fünf **technische Bereiche**. Jeder Bereich hat eine Leitung und ist in Gruppen mit Meisterinnen und Meistern gegliedert.
+
+| Bereich | Gruppen |
+|---|---|
+| **Kaufmännischer Bereich** | Kundenservice, Abrechnung, Einkauf und Lager, IT, Personal |
+| **Netze** | Strom, Fernwärme, Wasser, Straßenbeleuchtung mit Weihnachtsbeleuchtung |
+| **Erzeugung** | Heizkraftwerk, Wasserwerk, Wasserkraft am Mühlkanal |
+| **Entsorgung** | Müllabfuhr, Wertstoffhof |
+| **Abwasser** | Kläranlage, Kanalnetz |
+| **Bauhof** | Straßen und Winterdienst, Grünpflege, Werkstatt |
+
+### Dienstformen
+
+- **Tagdienst** Montag bis Freitag in allen Bereichen.
+- **Schichtbetrieb** rund um die Uhr in der Leitwarte des Heizkraftwerks.
+- **Bereitschaft** rund um die Uhr in Netze, Erzeugung, Abwasser und Bauhof, je Bereich eine Person, die von zu Hause ausrückt.
+- **Winterdienst im Schichtdienst** von November bis März: Der Bauhof räumt und streut in zwei Schichten; bei Neuschnee rücken die ersten Fahrzeuge um vier Uhr aus.
+
+### Führung und Vertretung
+
+| Rolle | Person | Vertretung |
+|---|---|---|
+| **Geschäftsführung** | **Gwenaëlle McCarthy** (54) | Jory Douglas |
+| **Kaufmännischer Bereich**, Stellvertretung der Geschäftsführung | **Jory Douglas** (58) | Leitung des Kundenservice |
+| **Netze** | **Ina James** (50) | Netzmeisterin oder Netzmeister Strom |
+| **Erzeugung** | **Damaris Desmarais** (44) | Schichtleitung des Heizkraftwerks |
+| **Entsorgung** | **Abel Carpentier** (46) | Meisterin oder Meister der Müllabfuhr |
+| **Abwasser** | **Aline Pothier** (41) | Meisterin oder Meister der Kläranlage |
+| **Bauhof** | **Brian Power** (54) | Meisterin oder Meister Straßen und Winterdienst |
+
+**Jory Douglas** rechnet jede Abschlagszahlung erst im Kopf, dann am Rechner, und lag noch nie daneben; beim Kurpark-Lauf fährt er als Schlussradler hinter dem Feld her.
+
+**Ina James** kennt jede Trafostation im Tal; die grauen Stationskästen lässt sie von Schulklassen mit Tieren des Tals bemalen.
+
+**Damaris Desmarais** bringt jeden Morgen vor dem Schichtwechsel eine Thermoskanne Tee in die Leitwarte des Heizkraftwerks, für die Nachtschicht.
+
+**Abel Carpentier** fährt an Heiligabend die letzte Tour selbst mit und hängt an jede Tonne einen Strohstern.
+
+**Aline Pothier** führt Schulklassen durch die Kläranlage und lässt sie am Ende ein Glas gereinigtes Wasser gegen das Licht halten.
+
+**Brian Power** fährt beim ersten Schnee selbst den ersten Pflug durch die Altstadt, immer um vier Uhr morgens.
+
+### Stärken
+
+| Bereich | Stellen |
+|---|---|
+| Geschäftsführung und kaufmännischer Bereich | 30 |
+| Netze | 55 |
+| Erzeugung | 30 |
+| Entsorgung | 28 |
+| Abwasser | 20 |
+| Bauhof | 60 |
+| **Summe** | **223** |
+
+Dazu kommen rund **15 Auszubildende**. Der Bauhof ist mit gut 1,5 Stellen je 1.000 Einwohner des Tals stärker besetzt als im Flachland, weil Winterdienst und Gebirge es verlangen.
+
 
 ## 4 · Standorte und Anlagen *(offen)*
 
