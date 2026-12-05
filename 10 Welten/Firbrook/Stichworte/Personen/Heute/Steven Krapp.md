@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wenn der Föhn durchs Tal geht, sollen unten die Fensterscheiben von seinem Brüllen klirren; nachts sollen zwischen den Bäumen seine Augen gelb leuchten, und seine Spuren im Schnee seien so groß wie Schneeschuhe
 - Wer ihm begegne, komme nicht zurück
 - Nur hat ihn noch nie jemand gesehen oder gehört, und keiner von denen, die davon erzählen, war selbst dabei. *Wie es ist:* Steven Krapp ist *(Entwurf:)* 30 Jahre alt, 1,30 m groß und hat sehr dünne, untrainierte Arme
-- Er hat eine Glatze, dafür einen wilden Bart, und über der Augenbraue sitzt eine tätowierte Krone; auch Hände und Finger sind tätowiert, die Bilder längst verblasst
+- Er hat eine Glatze, einen wilden Bart, und über der Augenbraue sitzt eine tätowierte Krone; auch Hände und Finger sind tätowiert, die Bilder längst verblasst
 - Er trägt Jeans und Hemd und den Schlüsselbund an einer Kette immer um den Hals
 - Er ist stark kurzsichtig und spricht leise, mit hoher, piepsiger Stimme und lispelt
 - Er hat Schuhgröße 35, schlurft in der Hütte in karierten Filzpantoffeln herum und schläft nie ohne Nachtlicht
@@ -32,7 +32,6 @@ tags: [firbrook, stichwort, person, entwurf]
 - Mit ihm leben der Chihuahua Napoleon und acht Katzen, Europäisch und Britisch Kurzhaar. *(Entwurf:)* Vor Eichhörnchen hat er Angst
 - Mit einer der Katzen, Barry, *(Entwurf:)* führt er lange Gespräche
 - Barry widerspricht ihm auch und hat dabei meist die besseren Argumente
-- Sind sie allein, antwortet Barry in ganzen Sätzen
 
 ## Verbunden mit
 - 
