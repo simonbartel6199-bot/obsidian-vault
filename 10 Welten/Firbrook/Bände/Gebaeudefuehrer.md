@@ -2952,7 +2952,7 @@ Zusammen stehen in Zwinger, Hof und Vorburg **ca. 60** Bäume.
 
 **Adresse:** MacIlwraithstraße 1
 
-**Name:** Rosalie-Bouchard-Arena, nach Rosalie Bouchard, der Kapitänin der ersten Meistermannschaft des Firbrook HK *(Entwurf)*
+**Name:** Rosalie-Bouchard-Arena, nach Rosalie Bouchard, der Kapitänin der ersten Meistermannschaft des Firbrook HK
 
 **Geschichte**
 - **1970er · Die alte Halle:** An dieser Stelle steht die Mehrzweckhalle mit Eisfläche.
@@ -3279,7 +3279,7 @@ Die kleine Halle hat ein Becken von **12,5 × 8 m** mit wärmerem Wasser, ein fl
 
 **Adresse:** Maletstraße 2
 
-**Name:** Firwaterstadion, nach dem Fluss der Stadt *(Entwurf)*
+**Name:** Firwaterstadion, nach dem Fluss der Stadt
 
 **Bauzeiten.**
 - **1920er · das Hufeisen:** Der Verein baut mit seinen Mitgliedern die Ränge als Hufeisen, zur Ostseite offen, mit den Arkaden aus Kalkstein, dem Atrium und der Pforte.

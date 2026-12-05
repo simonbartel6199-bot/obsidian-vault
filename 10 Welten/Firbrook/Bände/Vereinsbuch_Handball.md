@@ -24,7 +24,7 @@
 | **Herkunft** | aus der Fischerwiek |
 | **Rechtsform** | eigenständiger Verein |
 | **Farben** | Blau #0038a8, Rot #ce1126, Weiß #ffffff, Orange #ff4c00, Anthrazit #2e2e2e |
-| **Spielstätte** | Rosalie-Bouchard-Arena *(Entwurf)* (ST-35), gemeinsam mit dem Eishockeyverein |
+| **Spielstätte** | Rosalie-Bouchard-Arena (ST-35), gemeinsam mit dem Eishockeyverein |
 | **Schwerpunkt** | die Frauenabteilung, die erfolgreichste des Vereins |
 | **Liga** | Frauen und Männer in der Nationalen Handball Liga (NHL); die Frauen sind ein Spitzenteam und werden regelmäßig Meister, die Männer spielen meist im Mittelfeld |
 | **Spitzname** | „die Nordlichter“ |
@@ -41,8 +41,8 @@
 - **1974 · Die Dreifeldhalle:** Mit der neuen Halle am Schulzentrum wechselt der Verein ganz zum Hallenhandball; sie wird sein Zuhause, und die Wiek kommt in Scharen.
 - **Ende der 1970er · Die alte Mehrzweckhalle:** Für die großen Spiele zieht der Verein in die neue Mehrzweckhalle in der Unterstadt, gemeinsam mit dem Eishockeyverein.
 - **1978/79 · Die Männer in der NHL:** Die Männer gehören zu den Gründungsmitgliedern der Nationalen Handball Liga (NHL).
-- **1987–1990er · Der Aufstieg der Frauen:** Die Frauen gehören 1987 zu den Gründungsmitgliedern der Frauenliga der NHL und werden **1989** zum ersten Mal Meister, angeführt von ihrer Kapitänin **Rosalie Bouchard** *(Entwurf)*. Der Verein nennt sich nun **Firbrook HK**, weil er längst die ganze Stadt vertritt.
-- **2022–2025 · Die Arena:** Mit dem Eishockeyverein zieht der Verein in die neue Arena (ST-35), die nach Rosalie Bouchard benannt wird *(Entwurf)*; in ihren Vitrinen hängt das Netz aus den 1940er-Jahren.
+- **1987–1990er · Der Aufstieg der Frauen:** Die Frauen gehören 1987 zu den Gründungsmitgliedern der Frauenliga der NHL und werden **1989** zum ersten Mal Meister, angeführt von ihrer Kapitänin **Rosalie Bouchard**. Der Verein nennt sich nun **Firbrook HK**, weil er längst die ganze Stadt vertritt.
+- **2022–2025 · Die Arena:** Mit dem Eishockeyverein zieht der Verein in die neue Arena (ST-35), die nach Rosalie Bouchard benannt wird; in ihren Vitrinen hängt das Netz aus den 1940er-Jahren.
 - **Heute:** Die Frauen sind Spitzenteam und regelmäßig Meister, die Männer spielen meist im Mittelfeld der obersten Liga; die Jugend trainiert weiter in der Dreifeldhalle der Wiek.
 
 ## Kapitel 3 · Farben, Wappen und Trikots
@@ -146,7 +146,7 @@ Grafik: `Trikot_Torwart_Firbrook_HK.svg`, Quelltext im Anhang „Grafikquellen�
 
 | Ort | Wo | Für den Verein |
 |---|---|---|
-| **Rosalie-Bouchard-Arena** *(Entwurf)* (ST-35) | MacIlwraithstraße 1, Unterstadt | Spielstätte von Frauen und Männern, gemeinsam mit dem Eishockeyverein; gespielt wird auf dem Glasboden mit leuchtenden Linien, Spielfeld 40 × 20 m, vor ca. **7.500** Sitzplätzen und ca. **60** Logen; der Fanshop des Vereins liegt an der Plattform Ost. In den Vitrinen hinter der Holzwand hängt das Netz der Netzmacherinnen aus den 1940er-Jahren; an Spieltagen leuchtet die LED-Fassade in Blau und Orange. Die Fankurve liegt im Westen vor der Glasfront zum Vorplatz; sie gehört an ihren Spieltagen beiden Vereinen |
+| **Rosalie-Bouchard-Arena** (ST-35) | MacIlwraithstraße 1, Unterstadt | Spielstätte von Frauen und Männern, gemeinsam mit dem Eishockeyverein; gespielt wird auf dem Glasboden mit leuchtenden Linien, Spielfeld 40 × 20 m, vor ca. **7.500** Sitzplätzen und ca. **60** Logen; der Fanshop des Vereins liegt an der Plattform Ost. In den Vitrinen hinter der Holzwand hängt das Netz der Netzmacherinnen aus den 1940er-Jahren; an Spieltagen leuchtet die LED-Fassade in Blau und Orange. Die Fankurve liegt im Westen vor der Glasfront zum Vorplatz; sie gehört an ihren Spieltagen beiden Vereinen |
 | **Trainingshalle Handball** | unter der Einlasszone der Arena im Südosten | ca. **48 × 28 m**, Spielfeld **40 × 20 m**, lichte Höhe ca. **8 m**; über den Trainingstrakt mit Kabinen, Kraftraum und Physiotherapie mit dem Innenraum verbunden; Training der Frauen und der Männer |
 | **Dreifeldhalle** der MacCorquodale-Schulen (ST-27) | Fischerwiek, MacCorquodalestraße | Heimat der Jugend und Herz des Vereins: von 1974 bis Ende der 1970er-Jahre Spielstätte, heute Halle der Jugend und der zweiten Mannschaften; abends fest vom Verein belegt |
 | **Vereinsheim · Gasthaus Zum Netz** | Steinarplatz 2, Altwiek | Gründungsort von 1931; an der Wand die Meisterfotos der Frauen; kein eigener Eintrag im Gebäudeführer |
@@ -331,7 +331,7 @@ Der Firbrook HK ist kleiner als Firbrook Athletic und schlanker gebaut: Die Prof
 |---|---|
 | **Rekordspielerin** | Bente Kjeldsen, heute Vorsitzende, über **450** Pflichtspiele von 1984 bis 2001 |
 | **Rekordtorschützin** | Tilda Nommensen, Kapitänin |
-| **Legende** | **Rosalie Bouchard** (66) *(Entwurf)*, Spielmacherin im Rückraum, 1977–1995 nur beim Firbrook HK; Kapitänin der ersten Meistermannschaft 1989 und der Meisterjahre danach, Kapitänin der Nationalmannschaft, die bekannteste Sportlerin des Tals; die Arena trägt ihren Namen. Sie sitzt bei jedem Heimspiel auf demselben Platz hinter der Bank und gibt dienstags den Mädchen in der Dreifeldhalle der Wiek Wurftraining, wo sie selbst angefangen hat. |
+| **Legende** | **Rosalie Bouchard** (66), Spielmacherin im Rückraum, 1977–1995 nur beim Firbrook HK; Kapitänin der ersten Meistermannschaft 1989 und der Meisterjahre danach, Kapitänin der Nationalmannschaft, die bekannteste Sportlerin des Tals; die Arena trägt ihren Namen. Sie sitzt bei jedem Heimspiel auf demselben Platz hinter der Bank und gibt dienstags den Mädchen in der Dreifeldhalle der Wiek Wurftraining, wo sie selbst angefangen hat. |
 | **Zuschauerrekord Arena** | ca. **7.500**, ausverkauft, beim entscheidenden Spiel um die Meisterschaft 2025 gegen IK Skarvik |
 | **Zuschauerrekord Dreifeldhalle** | rund **1.200** beim Frauenspiel 1975, mit Zuschauern auf der Galerie und am Hallenrand |
 

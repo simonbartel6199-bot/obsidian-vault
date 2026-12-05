@@ -61,6 +61,8 @@ Candlewick wurde von den Enkeln der Ausgewanderten von 1817 gegründet, hoch obe
   - [[Stadtbuch#Zu Candlewick: klein und geliebt]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Die Holzkirche in Candlewick]]
+- [[Themenband_Vereine_und_Sport]]
+  - [[Themenband_Vereine_und_Sport#Candlewick HC]]
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Mannschaftswappen · Candlewick Ospreys]]
   - [[Vereinsbuch_Eishockey#Vereinswappen · Candlewick HC]]

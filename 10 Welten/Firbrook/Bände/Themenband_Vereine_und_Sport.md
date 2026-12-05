@@ -34,13 +34,54 @@
 
 **Wer wofür zuständig ist.** Den Spitzensport tragen die drei Profivereine, jeder mit eigener Gesellschaft für den Spielbetrieb; Firbrook Athletic spielt im Firwaterstadion am Ostrand von Kirchacker, Handball und Eishockey teilen sich die Rosalie-Bouchard-Arena in der Unterstadt. Den Breitensport trägt vor allem der TV Firbrook 1848 mit seinen Abteilungen in den Schulhallen, dem Hallen- und Freibad und dem Leichtathletik- und Breitensportstadion. Wintersport, Berg und Wasser haben je ihren Verein: der SC Firbrook an der Talstation, der Curlingclub in der Arena und auf dem Kurparkteich, der Bergsteigerverein mit seiner Hütte am Karsee, der Ruderclub an der Firwater. Die Rennstrecke trägt der Automobilclub Salzpass.
 
-**Was hier besonders ist.** Eine Stadt von 38.000 Einwohnern hat drei Vereine in den höchsten Ligen. Der Fußballverein entstand 1900 bei der Eisenbahn, der Handball 1931 in einem Gasthaus der Fischerwiek, das Eishockey 1913 auf dem Eis des Miner's Lake bei Bergleuten aus Candlewick. Dazu kommen eine Rennstrecke für die großen Serien, ein Skigebiet mit Seilbahn direkt über der Stadt und ein Ruderclub auf einem Gebirgsfluss. Kaum ein Verein klagt über fehlenden Nachwuchs.
+**Was hier besonders ist.** Eine Stadt von 38.000 Einwohnern hat drei Vereine in den höchsten Ligen. Der Fußballverein entstand 1900 bei der Eisenbahn, der Handball 1931 in einem Gasthaus der Fischerwiek, das Eishockey 1913 bei früheren Bergleuten aus Candlewick, die schon seit 1889 auf dem Eis des Miner's Lake spielten. Dazu kommen eine Rennstrecke für die großen Serien, ein Skigebiet mit Seilbahn direkt über der Stadt und ein Ruderclub auf einem Gebirgsfluss. Kaum ein Verein klagt über fehlenden Nachwuchs.
 
 **Was das bedeutet.** In Firbrook ist fast jeder irgendwo Mitglied, oft in zwei oder drei Vereinen zugleich. An Spieltagen füllen sich Stadion und Arena, im Sommer an Renntagen die Rennstrecke; die Linie E bringt die Gäste dann zur Strecke.
 
 ---
 
-## 2 · Profisport *(offen)*
+## 2 · Profisport *(Entwurf)*
+
+Drei Vereine spielen in den obersten Ligen. Jeder hat ein eigenes Vereinsbuch; hier stehen sie nur im Kurzeintrag.
+
+### Firbrook Athletic 1900
+
+| | |
+|---|---|
+| **Sport und Liga** | Fußball, National Football League (NFL), geschlossene Liga; in den 2000ern nachgerückt |
+| **Gegründet** | 1900 von Ruairidh MacLachlan; Spitzname „die Eisenbahner“ |
+| **Mitglieder** | rund 9.000; der e. V. trägt Breitensport und Amateure, die Profiabteilung ist als AG ausgegliedert, Anteile nur für Mitglieder |
+| **Leitung** | Präsidentin **Mhairi McKinnon**; Vorstandsvorsitzender der AG **Alexandre Beaulieu**; Cheftrainer **Gonzalo Herrera** |
+| **Spielstätte** | Firwaterstadion, Maletstraße 2, rund 37.700 Plätze (GF ST-41); Training im Trainingszentrum am Eisenbahnerweg 1 (GF ST-64) |
+| **Besonderheit** | jedes Jahr um die Playoffs, nie Meister; der Sonderzug „Lantern Express“ bringt die Ostkurve zu den Auswärtsspielen |
+| **Verweis** | Vereinsbuch Firbrook Athletic 1900 |
+
+### Firbrook HK
+
+| | |
+|---|---|
+| **Sport und Liga** | Handball, Frauen und Männer in der Nationalen Handball Liga (NHL) |
+| **Gegründet** | 1931 von der Sportlehrerin Astrid Momsen als Fischerwiek Håndboldklub, im Gasthaus Zum Netz; Spitzname „die Nordlichter“ |
+| **Mitglieder** | rund 2.500 |
+| **Leitung** | Vorsitzende **Bente Kjeldsen**; Geschäftsführer der Spielbetriebs-GmbH **Kjell Sandberg**; Cheftrainerin der Frauen **Mette Hjorth** |
+| **Spielstätte** | Rosalie-Bouchard-Arena, MacIlwraithstraße 1 (GF ST-35), gemeinsam mit dem Candlewick HC; die Jugend in der Dreifeldhalle der MacCorquodale-Schulen (GF ST-27) |
+| **Besonderheit** | ein Verein, der als Frauenverein begann: Die Frauen sind elfmal Meister, zuletzt 2025, die Männer spielen meist im Mittelfeld; Legende ist **Rosalie Bouchard**, Kapitänin der ersten Meistermannschaft 1989 |
+| **Verweis** | Vereinsbuch Firbrook HK |
+
+### Candlewick HC
+
+| | |
+|---|---|
+| **Sport und Liga** | Eishockey, Major League Hockey (MLH); die Mannschaft heißt **Candlewick Ospreys** |
+| **Gegründet** | 1913 in Firbrook von früheren Bergleuten aus Candlewick; erstes Spiel 1889 auf dem Eis des Miner's Lake |
+| **Mitglieder** | rund 4.000 |
+| **Leitung** | Präsident **Malcolm Tremblay**; Vorstand der AG **Kristian Holmqvist** (Sport) und **Nadine Boucher** (Finanzen); Cheftrainerin **Kelsey Marchand** |
+| **Spielstätte** | Rosalie-Bouchard-Arena, MacIlwraithstraße 1 (GF ST-35), gemeinsam mit dem Firbrook HK |
+| **Besonderheit** | auf dem Papier eine der stärksten Mannschaften der Liga, achtmal Hauptrundensieger, in den Playoffs fehlt immer das letzte Stück; Investor ist die Christbaumschmuck-Manufaktur Halvorsen |
+| **Verweis** | Vereinsbuch Candlewick HC |
+
+**Was die drei verbindet.** Alle drei sind aus einem Teil der Stadt gewachsen, der Fußball aus der Eisenbahn, der Handball aus der Fischerwiek, das Eishockey aus dem Bergbau von Candlewick, und alle drei tragen heute die ganze Stadt. Handball und Eishockey teilen sich seit den 1970er-Jahren eine Halle, erst die alte Mehrzweckhalle, seit 2025 die Rosalie-Bouchard-Arena.
+
 
 ## 3 · Breitensport *(offen)*
 
