@@ -6,7 +6,7 @@
 
 ---
 
-## 1 · Überblick, Träger und Finanzierung *(Entwurf)*
+## 1 · Überblick, Träger und Finanzierung
 
 > **Zuschnitt.** Die Stadtwerke versorgen das ganze Tal, die Stadt und die drei Ortsgemeinden Glenhaven, Neelville und Candlewick, mit Strom, Wärme und Wasser, sie entsorgen Abfall und Abwasser und halten mit dem Bauhof Straßen, Grün und Plätze in Ordnung. Sie sind eine eigene Gesellschaft, die ganz der Stadt gehört; der Bauhof ist einer ihrer fünf Betriebsbereiche.
 
