@@ -394,6 +394,14 @@ TAL = (float(_na_1[_k][0]), float(_na_1[_k][1]))
 _s_cut = length(_na_1[:_k + 1]); _sn = np.r_[0, np.cumsum(np.hypot(*np.diff(_na_full, axis=0).T))]
 HAUPT["Nordachse (Altstadt – Arena – Seilbahn)"] = np.r_[_na_full[_sn < _s_cut], [TAL]]
 SEILBAHN = np.array([TAL, MITTE, BERG])
+# Skigebiet am Hausberg: eigener Bereich um Seilbahn, Lifte und Pisten, aus dem Nationalpark ausgenommen (Entwurf)
+def _seg_d(p0, p1):
+    p0, p1 = np.array(p0), np.array(p1); d = p1 - p0; t = np.clip(((X - p0[0]) * d[0] + (Y - p0[1]) * d[1]) / (d @ d), 0, 1)
+    return np.hypot(X - p0[0] - t * d[0], Y - p0[1] - t * d[1])
+SKI_ZONE = (np.minimum(_seg_d(TAL, MITTE), _seg_d(MITTE, BERG)) < 450) | ((np.hypot(X - MITTE[0], Y - MITTE[1]) < 2300) & (hs < 2450) & (hs > hs[int(round(MITTE[1] / G)), int(round(MITTE[0] / G))] - 350))
+SKI_ZONE = ndimage.binary_closing(SKI_ZONE, iterations=3)
+m_np = m_np & ~SKI_ZONE
+NP = outline(m_np & (X > 100) & (Y > 100) & (X < W - 100) & (Y < H - 100), eps=150)
 print("TALSTATION", json.dumps(dict(alt=[round(c) for c in TAL_IM_WEIHER], neu=[round(c) for c in TAL], zurueck_m=round(float(np.hypot(TAL[0] - TAL_IM_WEIHER[0], TAL[1] - TAL_IM_WEIHER[1]))), sektion1_m=round(float(np.hypot(MITTE[0] - TAL[0], MITTE[1] - TAL[1]))))))
 VERKEHR_STATS = dict(bundesstrasse_km=length(BUNDESSTR) / 1000, bahn_km=length(BAHN) / 1000, bahn_max_steig=float(np.max(np.abs(np.diff(ndimage.gaussian_filter1d(zprof(BAHN), 3))) / np.maximum(np.hypot(*np.diff(BAHN, axis=0).T), 1)) * 1000),
                      bahn_dz=float(zprof(BAHN)[-1] - zprof(BAHN)[0]), landstr_km=length(LANDSTR_O) / 1000, pass_km=length(PASS) / 1000, pass_hoehe=float(pass_z.max()),
@@ -4553,6 +4561,62 @@ for _a, _p, _u in SPALTKEILE:
 for _nm, _l in DAEMME:
     w(f'<path d="{poly_d(_l, False)}" fill="none" stroke="#8a5a2b" stroke-width="{16 * LS:.0f}" stroke-linecap="round"/><!-- Lawinendamm vor {_nm}, ca. {length(_l):.0f} m -->')
 print("LAWINEN", json.dumps(L_STATS, ensure_ascii=False))
+# ---------------------------------------------------------------- Skigebiet am Hausberg (Entwurf)
+# Seilbahn als Zubringer, 2 Sessellifte auf den Almen über der Mittelstation, 2 Schlepplifte (Übungslift Talstation, Mittelstation).
+# Pisten nur Naturschnee, außerhalb von Lawinenanrissen und Sturzbahnen und innerhalb des Skigebiets.
+_ski_av = ~SKI_ZONE | L_ANRISS | ndimage.binary_dilation(L_STURZ, iterations=1) | _hwasser
+_mi = np.array(MITTE); _ax = (np.array(BERG) - np.array(TAL)) / np.hypot(*(np.array(BERG) - np.array(TAL)))
+_side = (X - _mi[0]) * _ax[1] - (Y - _mi[1]) * _ax[0]
+_dm = np.hypot(X - _mi[0], Y - _mi[1])
+_cand = SKI_ZONE & ~_ski_av & (hs >= 2320) & (hs <= 2420) & (_dm > 1000) & (_dm < 2200)
+SKI_LIFTE, SKI_PISTEN, SKI_STATS = [], [], dict(lifte=[], pisten=[])
+def _ski_route(a, b, g, cw):
+    for av in (_ski_av, ~SKI_ZONE | L_ANRISS | _hwasser):
+        try: return route(tuple(a), tuple(b), g, av, climb_w=cw, step=1), av is _ski_av
+        except RuntimeError: pass
+    return None, False
+for _sg, _nm in ((1, "Sessellift Nordalm"), (-1, "Sessellift Südalm")):
+    _c = _cand & (np.sign(_side) == _sg)
+    if not _c.any(): SKI_STATS["lifte"].append((_nm, "kein Bergpunkt")); continue
+    _i, _j = np.unravel_index(np.argmax(np.where(_c, -np.abs(_dm - 1600), -1e9)), hs.shape)
+    _top = np.array([_j * G, _i * G], float); _u = _top - _mi; _u /= np.hypot(*_u)
+    _bot = _mi + _u * 120
+    SKI_LIFTE.append((_nm, np.array([_bot, _top])))
+    for _farbe, _g, _cw in (("blau", 0.25, 4.0), ("rot", 0.45, 0.5)):
+        _r, _ok = _ski_route(_top, _bot, _g, _cw)
+        if _r is not None: SKI_PISTEN.append((_farbe, f"{_nm}, {_farbe}", _r, _ok))
+# Schlepplifte
+for _nm, _p0, _len in (("Übungslift Talstation", np.array(TAL), 350), ("Schlepplift Mittelstation", _mi, 700)):
+    _i0, _j0 = int(round(_p0[1] / G)), int(round(_p0[0] / G)); _best = None
+    for _a in np.linspace(0, 2 * np.pi, 36, endpoint=False):
+        _q = _p0 + _len * np.array([np.cos(_a), np.sin(_a)]); _ii, _jj = int(round(_q[1] / G)), int(round(_q[0] / G))
+        if not (0 <= _ii < hs.shape[0] and 0 <= _jj < hs.shape[1]) or _ski_av[_ii, _jj]: continue
+        _gr = (hs[_ii, _jj] - hs[_i0, _j0]) / _len
+        if 0.10 <= _gr <= (0.20 if _nm.startswith("Übung") else 0.35) and (_best is None or _gr > _best[0]): _best = (_gr, _q)
+    if _best is None: SKI_STATS["lifte"].append((_nm, "keine Trasse")); continue
+    _bot = _p0 + (_best[1] - _p0) / _len * 60
+    SKI_LIFTE.append((_nm, np.array([_bot, _best[1]])))
+    _r, _ok = _ski_route(_best[1], _bot, 0.20 if _nm.startswith("Übung") else 0.25, 4.0)
+    if _r is not None: SKI_PISTEN.append(("blau", f"{_nm}, blau", _r, _ok))
+_r, _ok = _ski_route(BERG, MITTE, 0.9, 0.3)
+if _r is not None: SKI_PISTEN.append(("schwarz", "Gipfelabfahrt", _r, _ok))
+_r, _ok = _ski_route(MITTE, TAL, 0.45, 0.5)
+if _r is not None: SKI_PISTEN.append(("rot", "Talabfahrt", _r, _ok))
+_SKI_FARBE = dict(blau="#2f6bd0", rot="#c8202a", schwarz="#111111")
+w('<!-- Skigebiet am Hausberg (Entwurf) -->')
+w(f'<path d="{poly_d(outline(SKI_ZONE, eps=100), True)}" fill="none" stroke="{P["kontur"]}" stroke-width="{6 * LS:.0f}" stroke-dasharray="{40 * LS:.0f} {20 * LS:.0f} {6 * LS:.0f} {20 * LS:.0f}" stroke-opacity="0.6"/><!-- Grenze Skigebiet, ca. {SKI_ZONE.sum() * G * G / 1e6:.1f} km², aus dem Nationalpark ausgenommen (Entwurf) -->')
+for _f, _nm, _r, _ok in SKI_PISTEN:
+    _l = length(_r); _z = [round(float(hs[int(round(q[1] / G)), int(round(q[0] / G))])) for q in (_r[0], _r[-1])]
+    SKI_STATS["pisten"].append((_nm, _f, round(_l), _z, "frei" if _ok else "quert Sturzbahn"))
+    w(f'<path d="{poly_d(_r, False)}" fill="none" stroke="{_SKI_FARBE[_f]}" stroke-width="{14 * LS:.0f}" stroke-opacity="0.85" stroke-linecap="round"/><!-- Piste {_nm}, {_f}, ca. {_l / 1000:.1f} km, {_z[0]} – {_z[1]} m (Entwurf) -->')
+for _nm, _l in SKI_LIFTE:
+    _z = [round(float(hs[int(round(q[1] / G)), int(round(q[0] / G))])) for q in _l]; _len = length(_l)
+    SKI_STATS["lifte"].append((_nm, round(_len), _z))
+    w(f'<line x1="{_l[0][0]:.0f}" y1="{_l[0][1]:.0f}" x2="{_l[1][0]:.0f}" y2="{_l[1][1]:.0f}" stroke="{P["kontur"]}" stroke-width="{8 * LS:.0f}"/><circle cx="{_l[0][0]:.0f}" cy="{_l[0][1]:.0f}" r="{22 * LS:.0f}" fill="{P["kontur"]}"/><circle cx="{_l[1][0]:.0f}" cy="{_l[1][1]:.0f}" r="{22 * LS:.0f}" fill="{P["kontur"]}"/><!-- {_nm}, ca. {_len:.0f} m, {_z[0]} – {_z[1]} m (Entwurf) -->')
+    _mp = _l.mean(0); w(f'<text x="{_mp[0] + 40:.0f}" y="{_mp[1]:.0f}" font-size="{55 * LS:.0f}" fill="{P["schrift2"]}">{_nm}</text>')
+SKI_STATS["flaeche_km2"] = round(float(SKI_ZONE.sum()) * G * G / 1e6, 1)
+SKI_STATS["km"] = {f: round(sum(length(r) for ff, _, r, _ in SKI_PISTEN if ff == f) / 1000, 1) for f in _SKI_FARBE}
+print("SKIGEBIET", json.dumps(SKI_STATS, ensure_ascii=False))
 # ---- Grundriss ST-44 Rennstrecke mit ihren Bauten (Entwurf): Strecke 5,8 km im Uhrzeigersinn, Bauten im Art déco, Fahrerlager, Eisbahn, Camping, Hotel, Parkwiesen ----
 # Daten aus der gemeinsam ausgearbeiteten 3D-Fassung (Lage 278°, Mitte 15.440 / 14.060), 1 Einheit = 1 m; G = Flächen (Füllung, Kommentar, Deckkraft, Linie, Strich, Umriss),
 # NA = Anzahl der Geländeflächen vor den Bauten, TRACK = Fahrbahnränder außen/innen (12 m, Start-Ziel-Gerade 15 m), EIS = Eisbahn außen/innen, KP = Kurvennummern, STICH = Stichstraße zum Hotel
