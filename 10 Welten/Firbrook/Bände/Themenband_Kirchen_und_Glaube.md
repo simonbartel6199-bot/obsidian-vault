@@ -182,7 +182,7 @@ Begraben wird in Firbrook auf dem Hauptfriedhof und auf den Kirchhöfen. Seit 18
 
 **Annette Leduc (56), evangelische Pfarrerin, Seelsorge im Krankenhaus** — hat ihr Zimmer im Krankenhaus (GF ST-31). Geht an jedem Adventssonntag mit Kindern aus dem Kirchenchor singend über die Stationen; die Lieder dürfen sich die Kranken wünschen.
 
-## 9 · Kirchenmusik und Kirchenjahr *(Entwurf)*
+## 9 · Kirchenmusik und Kirchenjahr
 
 ### Kirchenmusik
 
@@ -219,7 +219,7 @@ Die Termine im Einzelnen stehen im Terminregister; hier steht, wie sich das Jahr
 - **Sommer.** Die Orgelreihe in der Kathedrale.
 - **Herbst.** Bergmesse zum Hüttenschluss an der Karseehütte, Erntedank mit dem Kranz der Landfrauen in der Kathedrale und unter freiem Himmel im Gastgarten am Anger in Neelville, an Allerseelen die Lichter an den Pestgräbern.
 
-## 10 · Was quer liegt *(Entwurf)*
+## 10 · Was quer liegt
 
 **Die Kirchen untereinander.** Katholiken, Evangelische und die Freie evangelische Gemeinde leben in Firbrook Tür an Tür, und an den großen Tagen kommen sie zusammen: Die Notfallseelsorge ist ein ökumenischer Kreis unter Diakon Barnabas Maguire, in dem Pfarrer und Pfarrerinnen beider Konfessionen Dienst tun; zum Luciafest zieht die Grundschule Fischerwiek mit der Freien evangelischen Gemeinde und dem Norden-Verein zur weißen Kirche; das Friedenslicht der Pfadfinder kommt in die Kathedrale und wird von dort in alle Kirchen getragen. Bistum und Kloster stehen seit der Gründung des Bistums nebeneinander, nicht übereinander.
 
@@ -237,4 +237,14 @@ Die Termine im Einzelnen stehen im Terminregister; hier steht, wie sich das Jahr
 
 **Reibung.** Im Alltag gibt es keine, die der Rede wert wäre. Die Kirchen haben sich über die Jahrhunderte so eingerichtet, dass jede ihr Viertel hat und die Stadt allen gehört.
 
-## 11 · Alltagskapitel *(offen)*
+## 11 · Wenn die Glocken läuten *(Entwurf)*
+
+**Der Sonntag.** Um fünf, wenn die Stadt noch schläft, singen im Kloster die Mönche die Vigil; wer früh auf ist, sitzt auf den Bänken vor dem Lettner und singt mit. Um sieben läutet die Kathedrale den Angelus, und kurz danach schließt in der Unterstadt Chris Tus die Kirche auf, in Glenhaven Eileen Cloutier die Blockkirche und am Steinarplatz Margaret Wainwright die weiße Kirche. Am Vormittag läuten alle Kirchen der Stadt fast zur selben Zeit, und wer auf dem Burgweg steht, hört sie nacheinander: zuerst das Hauptgeläut der Kathedrale, dann den Zinnenturm der Unterstadt, die Glocke der Feldkirche, und von weit draußen die alte Glocke von Glenhaven, die den Brand von 1491 überlebt hat.
+
+**Nach dem Gottesdienst.** Jede Gemeinde hat ihre Gewohnheit. In der Unterstadt geht man ins Wirtshaus am Dónalsplatz und erfährt dort, wie die Predigt war; in Gartenfeld holt man bei Fontaine das Sonntagsbrot; in der Fischerwiek deckt Cari Behrens den langen Tisch, und die Freie evangelische Gemeinde isst zusammen; in Candlewick gibt es Kirchenkaffee mit dem, was die Kinder bei Anwen Prydderch gebacken haben. Wer neu in Candlewick ist, hat bis dahin schon einen Brief von Zebedee Martin im Briefkasten.
+
+**Unter der Woche.** Die Kirchen sind offen. Morgens beten im Kloster Gäste mit, die ein paar Tage Stille suchen, mittags gibt es in der Klosterstube Suppe für jeden, der kommt. Donnerstags probt die Band der weißen Kirche bei offener Tür, dienstags übt Nerys Bowen an der Orgel der Unterstadt, und der Dónalsplatz hört zu. Freitags ist in der Fischerwiek Familienabend.
+
+**Im Advent** wird aus dem Alltag ein Fest. Jeden Abend um sechs spielt das Glockenspiel der Kathedrale Weihnachtslieder über den Hauptplatz, und die Leute bleiben auf dem Weihnachtsmarkt stehen, bis das Lied der Säumer verklungen ist. In der Kathedrale wächst die Krippe Szene um Szene, im Kloster brennen bei den Rorate-Messen nur Kerzen, und in Candlewick schnitzt Merlin Jones eine neue Figur, von der bis zum ersten Advent niemand weiß, wessen Gesicht sie trägt. In der Heiligen Nacht läuten um Mitternacht alle sechzehn Glocken der Kathedrale zehn Minuten lang, und wer zu Hause geblieben ist, öffnet das Fenster.
+
+**Was schön ist.** Dass man in Firbrook nicht fragen muss, wohin man gehört, um mitfeiern zu dürfen. **Was lästig ist.** Dass am Sonntagvormittag in der Altstadt kein Durchkommen ist, wenn das Hochamt endet und die Führungen beginnen.
