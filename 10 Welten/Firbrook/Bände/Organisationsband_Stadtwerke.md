@@ -255,4 +255,27 @@ Die Stadtwerke bilden selbst aus, rund **15 Auszubildende** in sechs Berufen:
 
 Einer von ihnen ist **Fionn Byrne** (21) in den Netzen. Nach der Ausbildung führt der Weg über einige Jahre Praxis zur Meisterschule oder Technikerschule; daraus kommen die Meisterinnen und Meister der Gruppen und die Schichtleitungen. Die Leitungen der Bereiche haben studiert oder sind über den Meister aufgestiegen. Fahrerinnen und Fahrer kommen oft als Quereinsteiger und machen den Führerschein C auf Kosten der Stadtwerke.
 
-## 8–13 · weitere Kapitel nach dem Leitfaden Organisationsband *(offen)*
+## 8 · Nachwuchs *(Entwurf)*
+
+### Schule und Praktikum
+
+Die Stadtwerke holen ihren Nachwuchs vor allem aus dem Tal. Schülerinnen und Schüler der **MacCorquodale-Realschule** und des **MacCorquodale-Gymnasiums** machen ihr Berufspraktikum im Betriebshof, im Heizkraftwerk oder in der Kläranlage; wer dort gut war, bekommt im Herbst danach eine Einladung zur Bewerbung. Am **Tag der offenen Tür im Heizkraftwerk** stehen die Auszubildenden an den Stationen und erklären die Anlagen selbst.
+
+### Ausbildung und Übernahme
+
+Jedes Jahr beginnen fünf neue Auszubildende, zusammen rund **15** in drei Jahrgängen. Wer die Prüfung besteht, wird übernommen, zuerst in die Gruppe, in der er gelernt hat. Die Berufsschule liegt außerhalb des Tals; die Auszubildenden fahren in Blöcken dorthin und wohnen dann im Wohnheim der Schule.
+
+### Quereinstieg
+
+Fahrerinnen und Fahrer für Müllabfuhr und Winterdienst kommen oft aus anderen Berufen, aus der Landwirtschaft, vom Bau oder aus der Gastronomie. Sie beginnen als Lader oder im Bauhof, machen den Führerschein C auf Kosten der Stadtwerke und fahren nach einem Jahr selbst.
+
+### Aushilfen
+
+- **Winterdienst:** In schneereichen Wochen helfen Landwirte aus den Ortsgemeinden mit eigenen Traktoren und Schneeschilden auf Feldwegen und in den Dörfern; die Stadtwerke bezahlen sie nach Stunden.
+- **Sommer:** Studierende der Isla-Hochschule und ältere Schülerinnen und Schüler arbeiten in den Ferien in der Grünpflege und auf dem Wertstoffhof.
+
+### Übergang in den festen Dienst
+
+Aus Auszubildenden, Quereinsteigern und Aushilfen werden feste Kräfte, sobald eine Stelle frei wird; die Bereichsleitungen kennen sie dann schon aus der Arbeit.
+
+## 9–13 · weitere Kapitel nach dem Leitfaden Organisationsband *(offen)*

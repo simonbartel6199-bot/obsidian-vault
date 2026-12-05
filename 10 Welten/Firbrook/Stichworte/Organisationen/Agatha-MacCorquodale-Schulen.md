@@ -87,6 +87,8 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
 - [[Organisationsband_Rettungsdienst]]
   - [[Organisationsband_Rettungsdienst#Schulsanitätsdienst]]
   - [[Organisationsband_Rettungsdienst#13 · Verhältnis zu anderen Organisationen]]
+- [[Organisationsband_Stadtwerke]]
+  - [[Organisationsband_Stadtwerke#Schule und Praktikum]]
 - [[Ortsband_Candlewick]]
   - [[Ortsband_Candlewick#7 · Menschen]]
 - [[Ortsband_Glenhaven]]
