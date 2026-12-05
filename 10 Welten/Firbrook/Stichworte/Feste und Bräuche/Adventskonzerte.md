@@ -27,3 +27,5 @@ Adventskonzerte
   - [[Terminregister#Advent und Weihnachten]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Blaskapelle Neelville]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#Kirchenmusik]]

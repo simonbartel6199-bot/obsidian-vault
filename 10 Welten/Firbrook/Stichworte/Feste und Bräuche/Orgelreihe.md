@@ -21,6 +21,7 @@ Orgelreihe
 - Domchor, Mädchen- und Knabenchor; Orgelkonzerte das ganze Jahr, im Sommer eine Orgelreihe, im Advent Konzerte an jedem Wochenende.
 - Die Kirchen sind in der Stadt mehr als Konfession: Advent, Weihnachten, Martinsfeuer und Orgelreihe feiert die ganze Stadt, gleich wer wohin gehört (Themenband Kirchen und Glaube, vorgemerkt).
 - Advent, Weihnachten, Martinsfeuer und Orgelreihe feiert die ganze Stadt, gleich wer wohin gehört; in den Dörfern ist die Kirche neben Rathaus, Laden und Café einer der wenigen gemeinsamen Räume.
+- Die Orgelreihe in der Kathedrale.
 
 ## Verbunden mit
 - [[Kathedrale St. Nikolaus (Neustadt)]] · [[Martinsfeuer und Martinsumzug]]
@@ -34,3 +35,4 @@ Orgelreihe
   - [[Gesellschaftsstruktur#Konfessionen]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
+  - [[Themenband_Kirchen_und_Glaube#Das Kirchenjahr in der Stadt]]

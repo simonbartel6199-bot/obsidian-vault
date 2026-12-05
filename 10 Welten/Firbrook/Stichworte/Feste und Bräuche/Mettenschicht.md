@@ -27,7 +27,7 @@ Mettenschicht im Stollen: Andacht an der Stelle des Wassereinbruchs von 1897, el
 - Am Abend der Mettenschicht zieht der Lichterzug mit Grubenlampen über den Bergwerksweg hinauf zum Mundloch.
 
 ## Verbunden mit
-- [[Der Wassereinbruch im Bergwerk (1897)]] · [[Altes Bergwerk (Candlewick)]] · [[Candlewick]] · [[Main Street]] · [[Megan Sutherland]] · [[Owain Hughes]] · [[Morag Cameron]]
+- [[Der Wassereinbruch im Bergwerk (1897)]] · [[Altes Bergwerk (Candlewick)]] · [[Candlewick]] · [[Main Street]] · [[Megan Sutherland]] · [[Owain Hughes]] · [[Morag Cameron]] · [[Luciafest in der Fischerwiek]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -58,6 +58,8 @@ Mettenschicht im Stollen: Andacht an der Stelle des Wassereinbruchs von 1897, el
   - [[Stadtband#Umland]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Zu Candlewick: klein und geliebt]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#Das Kirchenjahr in der Stadt]]
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Kapitel 2 · Geschichte]]
   - [[Vereinsbuch_Eishockey#Trikots]]

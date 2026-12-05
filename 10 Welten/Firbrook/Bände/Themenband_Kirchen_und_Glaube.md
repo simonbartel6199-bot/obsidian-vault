@@ -152,7 +152,7 @@ Pastor Eirik Momsen. *(Entwurf, Teilstück)*
 
 **Cordelia Johansson (34), Älteste, Kinder, Jugend und Familien** — Erzieherin in der Kita der Gemeinde; lädt freitags zum Familienabend mit Liedern und Suppe, zu dem die Eltern genauso kommen wie die Kinder.
 
-## 7 · Friedhöfe und Kirchhöfe *(Entwurf)*
+## 7 · Friedhöfe und Kirchhöfe
 
 Begraben wird in Firbrook auf dem Hauptfriedhof und auf den Kirchhöfen. Seit 1872 bestattet die Stadt auf dem Hauptfriedhof; die Kirchhöfe an den Kirchen sind nie aufgegeben worden, und wer dort ein Familiengrab hat, wird dort begraben.
 
@@ -182,7 +182,33 @@ Begraben wird in Firbrook auf dem Hauptfriedhof und auf den Kirchhöfen. Seit 18
 
 **Annette Leduc (56), evangelische Pfarrerin, Seelsorge im Krankenhaus** — hat ihr Zimmer im Krankenhaus (GF ST-31). Geht an jedem Adventssonntag mit Kindern aus dem Kirchenchor singend über die Stationen; die Lieder dürfen sich die Kranken wünschen.
 
-## 9 · Kirchenmusik und Kirchenjahr *(offen)*
+## 9 · Kirchenmusik und Kirchenjahr *(Entwurf)*
+
+### Kirchenmusik
+
+| Kirche | Musik |
+|---|---|
+| **Kathedrale** | Domkapellmeister Jakobus Bélanger, Domorganist Timothy Blackwood; Domchor, Mädchenchor (seit 1887) und Knabenchor; Glockenspiel im Mittelturm zur vollen Stunde |
+| **Kloster** | Choral der Mönche zu allen Gebetszeiten; Orgel- und Chorkonzerte in Kirche und Great Hall; Kurse in Kirchenmusik an der Isla-Hochschule |
+| **Kirche der Unterstadt** | Organistin Nerys Bowen; Kirchenchor St. Dónal der Unterstadt |
+| **Kirche am Anger, Neelville** | Organist und Chorleiter Gregor Janisch; Kirchenchor Neelville; die Blaskapelle Neelville spielt das Adventskonzert und das Turmblasen |
+| **Holzkirche, Candlewick** | Organistin Glynis Lloyd |
+
+Die Chöre der Kirchen sind Vereine (Buch der kleinen Vereine); die Konzertreihen der Kathedrale und des Klosters stehen in den Bauwerksbüchern. Wer Kirchenmusik lernen will, geht an die Isla-Hochschule.
+
+### Das Kirchenjahr in der Stadt
+
+Die Termine im Einzelnen stehen im Terminregister; hier steht, wie sich das Jahr der Kirchen über die Stadt legt.
+
+- **Advent.** Die Zeit der Kirchen. In der Kathedrale der Adventskranz unter der Kuppel, der zweite Weihnachtsbaum am Chorhaupt, die Krippe mit Verkündigung und Herbergssuche und an jedem Wochenende ein Konzert; jeden Abend um 18 Uhr spielt das Glockenspiel Weihnachtslieder. Im Kloster Rorate-Messen bei Kerzenlicht, in der Fischerwiek das Luciafest, in Candlewick am dritten Advent die Mettenschicht im Stollen, und die Pfadfinder holen das Friedenslicht in die Kathedrale.
+- **Nikolaustag.** Das Fest des Patrons der Kathedrale mit dem ganzen Hauptgeläut.
+- **Heilige Nacht.** In allen Kirchen der Stadt und der Dörfer Gottesdienst; um Mitternacht läuten in der Kathedrale alle 16 Glocken zehn Minuten lang, im Kloster vor der Mette die Lawinenglocke mit 14 Schlägen.
+- **Neujahr und Dreikönig.** Das Neujahrsgeläut der Kathedrale; ab Dreikönig die nächste Szene der Krippe.
+- **Ostern.** Osternacht und Hochamt in den Pfarrkirchen mit ihren Chören.
+- **9. Mai.** Grundsteintag der Kathedrale: Die Iantumaraglocke läutet allein, und eine Herde zieht wie 1248 über den Domplatz zum Maiensäß.
+- **Johannistag.** Das Fest des Patrons des Klosters mit vollem Geläut; die Malteser feiern dazu ihre Johannifeier mit Fahrzeugsegnung.
+- **Sommer.** Die Orgelreihe in der Kathedrale.
+- **Herbst.** Bergmesse zum Hüttenschluss an der Karseehütte, Erntedank mit dem Kranz der Landfrauen in der Kathedrale und unter freiem Himmel im Gastgarten am Anger in Neelville, an Allerseelen die Lichter an den Pestgräbern.
 
 ## 10 · Was quer liegt *(offen)*
 

@@ -18,6 +18,7 @@ Neujahrsgeläut, ganzes Hauptgeläut
 - Rahmen: Neujahr, Mitternacht
 - Ort: Kathedrale
 - Ausrichter: Kathedrale
+- Das Neujahrsgeläut der Kathedrale; ab Dreikönig die nächste Szene der Krippe.
 
 ## Verbunden mit
 - [[Kathedrale St. Nikolaus (Neustadt)]] · [[Glenn Heathcote]]
@@ -29,3 +30,5 @@ Neujahrsgeläut, ganzes Hauptgeläut
   - [[Bauwerksbuch_Kathedrale#Dächer und Türme]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Cottages]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#Das Kirchenjahr in der Stadt]]

@@ -20,6 +20,7 @@ Johannifeier der Malteser mit Fahrzeugsegnung und Ehrungen
 - Ausrichter: Malteser
 - Die Johannifeier ist das Fest der Malteser zum Tag Johannes des Täufers, ihres Schutzpatrons: Gottesdienst, Segnung neuer Fahrzeuge, Ehrungen, danach Grillen an der Wache.
 - Dienstzeitauszeichnungen der Malteser nach 10, 20, 25, 30, 40 und 50 Jahren, verliehen auf der Johannifeier.
+- Das Fest des Patrons des Klosters mit vollem Geläut; die Malteser feiern dazu ihre Johannifeier mit Fahrzeugsegnung.
 
 ## Verbunden mit
 - [[Rettungsdienst der Stadt]] · [[Johannistag]]
@@ -31,3 +32,5 @@ Johannifeier der Malteser mit Fahrzeugsegnung und Ehrungen
   - [[Organisationsband_Rettungsdienst#Wiederkehrende Termine]]
   - [[Organisationsband_Rettungsdienst#Ehrungen]]
   - [[Organisationsband_Rettungsdienst#13 · Verhältnis zu anderen Organisationen]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#Das Kirchenjahr in der Stadt]]

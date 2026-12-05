@@ -42,5 +42,7 @@ Nikolaustag: Fest des Patrons, Gottesdienst, ganzes Hauptgeläut, Glockenspiel �
   - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
 - [[Ortsband_Neelville]]
   - [[Ortsband_Neelville#Verkehr]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#Das Kirchenjahr in der Stadt]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#5 · Die Bahn]]

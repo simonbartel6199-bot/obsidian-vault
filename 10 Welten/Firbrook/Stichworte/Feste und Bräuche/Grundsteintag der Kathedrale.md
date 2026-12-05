@@ -24,6 +24,7 @@ Grundsteintag der Kathedrale, die Iantumaraglocke läutet allein
 - Der Mai zeigt den Auftrieb auf die Maiensäße, die tiefen Vorweiden: Am Grundsteintag, dem 9.
 - Daraus erklären sich die Baujahre, die Monatsbilder mit dem Almauftrieb am Grundsteintag, die Figur des Glöckners Huw, die Grablege der Gründerin unter ihrem Grundstein, die Namen der Glocken nach dem Brand und die Orgel des Barock.
 - Der Mai erinnert an den Grundsteintag: Am 9.
+- Grundsteintag der Kathedrale: Die Iantumaraglocke läutet allein, und eine Herde zieht wie 1248 über den Domplatz zum Maiensäß.
 
 ## Verbunden mit
 - [[Kathedrale St. Nikolaus (Neustadt)]] · [[Almauftrieb]]
@@ -37,3 +38,5 @@ Grundsteintag der Kathedrale, die Iantumaraglocke läutet allein
   - [[Bauwerksbuch_Kathedrale#Der Bau in Etappen]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#Das Kirchenjahr in der Stadt]]

@@ -80,6 +80,7 @@ Hochschule für Theologie der Abtei St. Johannes in Klosterbrunn.
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
   - [[Themenband_Kirchen_und_Glaube#3 · Das Kloster]]
+  - [[Themenband_Kirchen_und_Glaube#Kirchenmusik]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#13 · Menschen]]
 - [[Viertelband_Nord]]

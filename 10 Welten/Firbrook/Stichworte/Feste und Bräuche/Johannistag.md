@@ -32,5 +32,7 @@ Johannistag, Fest des Patrons, volles Geläut
   - [[Bauwerksbuch_Kloster#10 · Gärten und Kanaltor]]
 - [[Organisationsband_Rettungsdienst]]
   - [[Organisationsband_Rettungsdienst#Wiederkehrende Termine]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#Das Kirchenjahr in der Stadt]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#7 · Infrastruktur und Versorgung]]

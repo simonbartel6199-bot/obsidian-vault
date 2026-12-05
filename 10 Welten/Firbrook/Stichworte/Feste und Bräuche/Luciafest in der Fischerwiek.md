@@ -18,11 +18,12 @@ Luciafest in der Fischerwiek: Kinder der Grundschule Fischerwiek mit Lichterkron
 - Rahmen: 13. Dezember
 - Ort: Fischerwiek, Bunte Reihe, Steinarplatz
 - Ausrichter: Norden-Verein Wiek mit der Grundschule Fischerwiek und der Freien evangelischen Gemeinde
+- Im Kloster Rorate-Messen bei Kerzenlicht, in der Fischerwiek das Luciafest, in Candlewick am dritten Advent die Mettenschicht im Stollen, und die Pfadfinder holen das Friedenslicht in die Kathedrale.
 - Dezember das Luciafest gefeiert wird.
 - Dezember ziehen die Kinder der Grundschule Fischerwiek mit Lichterkronen durch die Bunte Reihe zur weißen Kirche, zum Luciafest; danach gibt es im Gasthaus Zum Netz Safranbrötchen.
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Bunte Reihe (Fischerwiek)]] · [[Steinarplatz]] · [[Nele Vasseur]] · [[Caitlin Hayes]] · [[Agatha-MacCorquodale-Schulen]]
+- [[Fischerwiek]] · [[Bunte Reihe (Fischerwiek)]] · [[Steinarplatz]] · [[Nele Vasseur]] · [[Caitlin Hayes]] · [[Agatha-MacCorquodale-Schulen]] · [[Candlewick]] · [[Mettenschicht]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -32,6 +33,8 @@ Luciafest in der Fischerwiek: Kinder der Grundschule Fischerwiek mit Lichterkron
   - [[Buch_der_Menschen_Firbrook#Schulzentrum]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Norden-Verein Wiek]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#Das Kirchenjahr in der Stadt]]
 - [[Vereinsbuch_Handball]]
   - [[Vereinsbuch_Handball#Trikots]]
 - [[Viertelband_West]]
