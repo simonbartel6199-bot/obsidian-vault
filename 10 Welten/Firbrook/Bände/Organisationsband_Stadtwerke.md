@@ -218,4 +218,41 @@ Der Fuhrpark folgt den Aufgaben im Tal: Winterdienst auf Pass- und Hauptstraßen
 
 Die Profile der Leitung stehen in Kapitel 3, die der übrigen in den genannten Bänden; die Beschäftigten ohne eigenes Viertel stehen im Buch der Menschen Firbrook unter „Bei den Stadtwerken“.
 
-## 7–13 · weitere Kapitel nach dem Leitfaden Organisationsband *(offen)*
+## 7 · Qualifikationen und Ausbildungswege *(Entwurf)*
+
+### Wer was darf
+
+| Bereich | Tätigkeit | Voraussetzung |
+|---|---|---|
+| **Netze** | Schalten und Arbeiten an Anlagen unter Spannung | Elektrofachkraft mit Schaltberechtigung für das 20-kV-Netz; Schaltberechtigung für 110 kV nur Netzmeister und Ingenieure |
+| | Hubsteiger | Elektrofachkraft mit Unterweisung für Hubarbeitsbühnen |
+| | Fernwärme und Wasser | Anlagenmechanikerin oder Anlagenmechaniker; Rohrnetzmonteur |
+| **Erzeugung** | Leitwarte im Heizkraftwerk | Kraftwerkerin oder Kraftwerker mit Prüfung; Schichtleitung mit Meister- oder Technikerabschluss |
+| | Wasserwerk | Fachkraft für Wasserversorgungstechnik |
+| **Entsorgung** | Müllfahrzeuge fahren | Führerschein C, Berufskraftfahrerqualifikation mit Weiterbildung alle fünf Jahre |
+| | Kranlader | Führerschein C und Unterweisung als Ladekranführer |
+| | Wertstoffhof | Fachkraft für Kreislauf- und Abfallwirtschaft oder Unterweisung |
+| **Abwasser** | Kläranlage | Fachkraft für Abwassertechnik; Leitung mit Abwassermeister |
+| | Einstieg in Kanäle und Schächte | Unterweisung für Arbeiten in engen Räumen, Gaswarngerät, immer mit Sicherungsposten |
+| **Bauhof** | Winterdienst auf Lkw und Unimog | Führerschein C bzw. CE, Berufskraftfahrerqualifikation |
+| | Multicar, Kehrmaschinen, Kompaktlader | Führerschein C1 oder T und Einweisung |
+| | Grünpflege mit Motorsäge | Motorsägenlehrgang; Baumpflege nur mit Seilklettertechnik |
+| | Straßen | Straßenwärterin oder Straßenwärter |
+| **Alle** | Bereitschaft | mindestens zwei Jahre im Bereich, Einweisung in die Anlagen und Netze des ganzen Tals |
+
+### Wie man dahin kommt
+
+Die Stadtwerke bilden selbst aus, rund **15 Auszubildende** in sechs Berufen:
+
+| Beruf | Bereich | Dauer |
+|---|---|---|
+| Elektronikerin oder Elektroniker für Betriebstechnik | Netze, Erzeugung | 3½ Jahre |
+| Anlagenmechanikerin oder Anlagenmechaniker | Netze | 3½ Jahre |
+| Fachkraft für Wasserversorgungstechnik | Erzeugung | 3 Jahre |
+| Fachkraft für Abwassertechnik | Abwasser | 3 Jahre |
+| Straßenwärterin oder Straßenwärter | Bauhof | 3 Jahre |
+| Industriekauffrau oder Industriekaufmann | Kaufmännischer Bereich | 3 Jahre |
+
+Einer von ihnen ist **Fionn Byrne** (21) in den Netzen. Nach der Ausbildung führt der Weg über einige Jahre Praxis zur Meisterschule oder Technikerschule; daraus kommen die Meisterinnen und Meister der Gruppen und die Schichtleitungen. Die Leitungen der Bereiche haben studiert oder sind über den Meister aufgestiegen. Fahrerinnen und Fahrer kommen oft als Quereinsteiger und machen den Führerschein C auf Kosten der Stadtwerke.
+
+## 8–13 · weitere Kapitel nach dem Leitfaden Organisationsband *(offen)*
