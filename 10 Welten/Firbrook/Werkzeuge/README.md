@@ -32,3 +32,6 @@ Notizen mit dem Tag `handgepflegt` überschreibt das Skript nicht.
 
 ## nachbearbeitung.py
 Läuft in `alle_notizen.sh` nach allen Generatoren: löscht Stichwortnotizen, die kein Generator mehr schreibt (Marke `.laufbeginn`, außer `handgepflegt`), entflicht doppelte Aliase, ergänzt unter „Verbunden mit“ Links auf genannte Notizen und Rückverweise für Notizen ohne eingehenden Link. Titel „Dr.“: `personen.py` führt eine Person mit und ohne Titel zusammen.
+
+## strassenregister.py
+Arbeitsregister für Claude, kein Kanon: Hausnummern der Karte mit Lage und Straße (`Strassenregister.json`), Abfrage nach Punkt, Nummer oder Straße. Verfahren, Verlässlichkeit und offene Stellen in `Strassenregister.md`. Läuft nicht in `alle_notizen.sh`; nach Änderungen an Hausnummern oder Straßennamen im Kartenskript neu aufbauen.
