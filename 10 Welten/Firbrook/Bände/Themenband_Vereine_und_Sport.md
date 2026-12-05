@@ -312,7 +312,7 @@ Das Sportjahr nach Jahreszeiten, nur mit Terminen aus dem Terminregister. Tage u
 
 **Was das bedeutet:** Die drei Profisaisons laufen vom Spätsommer bis ins Frühjahr, Eishockey mit den Play-offs bis in den April, Handball bis in den Juni; im Winter kommen Schnee und Eis dazu. Im Sommer ruhen die Profis, und der Sport gehört den kleinen Vereinen, den Bergen und der Rennstrecke.
 
-## 8 · Was quer liegt *(Entwurf)*
+## 8 · Was quer liegt
 
 **Die Vereine untereinander.** Die Vereine der Stadt hängen zusammen: Aus dem TV Firbrook 1848 gingen die Feuerwehr von 1862 und zur Hälfte der Fußballverein von 1900 hervor, der FC Klosterbrunn gründeten 1921 Arbeiter, die bei Athletic nicht unterkamen. Firbrook HK und Candlewick HC teilen sich die Arena, der Curling Club spielt in der Trainingshalle des Eishockeys. Beim ersten Heimspiel im Winter hält Athletic eine Schweigeminute für die Toten des Seilbahnunglücks von 1994, unter ihnen ein früherer Spieler.
 
@@ -323,6 +323,7 @@ Das Sportjahr nach Jahreszeiten, nur mit Terminen aus dem Terminregister. Tage u
 | Band | Was er von hier übernimmt |
 |---|---|
 | **Vereinsbücher Fußball, Handball, Eishockey** | die Profivereine im Einzelnen |
+| **Ligenband** | Ligen und Saisonrahmen |
 | **Buch der kleinen Vereine** | die kleinen Vereine im Einzelnen |
 | **Gebäudeführer, Bauwerksbuch Rennstrecke** | Bau und Maße der Sportstätten |
 | **Organisationsband Seilbahn** | Betrieb der Seilbahn |
@@ -332,4 +333,12 @@ Das Sportjahr nach Jahreszeiten, nur mit Terminen aus dem Terminregister. Tage u
 
 **Was das bedeutet:** Kein Verein steht für sich. Halle, Fluss und Berg teilen sie sich, und viele sind auseinander hervorgegangen.
 
-## 9 · Wenn das Flutlicht angeht *(offen)*
+## 9 · Wenn das Flutlicht angeht *(Entwurf)*
+
+**Am Stadion.** Spielt Athletic, füllt sich die Ostkurve hinter der Glasfront, rund 11.200 auf den Stehplätzen. Die Lanternmen treffen sich vorher im Crooked Lantern, der Vorsänger steht mit dem Megafon auf dem Zaun. Vor dem Anpfiff singt das ganze Stadion mit erhobenem Schal den Lantern Song, und Funzel, die Laterne, geht beim Einlauf an und vor dem Anpfiff aus. In der Mitte der ersten Reihe bleibt der rote Klappsitz mit der 12 leer.
+
+**In der Arena.** An Handballtagen steht die Westkurve in Blau und Orange. Die Halle wird dunkel, Nordlichtbänder ziehen über die LED-Bänder, Glimt erzählt den Kindern die Sage vom Fuchs, der das Nordlicht schlägt. Beim Siebenmeter des Gegners wird es still, nach einem Heimsieg singen Mannschaft und Kurve „Hol ein das Netz“. Hinter der Bank sitzt Rosalie Bouchard, wie bei jedem Heimspiel.
+
+An Eishockeytagen gehört dieselbe Kurve den Ospreys, in Violett und Gold. Die Night Shift trifft sich auf dem Vorplatz, in der dunklen Halle schreit ein Fischadler, und Lady Kiera fliegt von der Hand ihres Falkners durch das Scheinwerferlicht. Fällt ein Tor, heult die alte Grubensirene aus Candlewick, und von den Rängen ruft es „Glück auf!“.
+
+**Und daneben.** Während das Flutlicht brennt, läuft donnerstags der Laufclub Wiek seine Runden auf dem Sportplatz der MacCorquodale-Schulen, im Lesesaal der Stadtbibliothek spielt der Schachclub, und an zwei Abenden in der Woche gleiten unter der Arena die Curlingsteine über das Eis der Trainingshalle.
