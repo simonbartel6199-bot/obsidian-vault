@@ -398,7 +398,7 @@ SEILBAHN = np.array([TAL, MITTE, BERG])
 def _seg_d(p0, p1):
     p0, p1 = np.array(p0), np.array(p1); d = p1 - p0; t = np.clip(((X - p0[0]) * d[0] + (Y - p0[1]) * d[1]) / (d @ d), 0, 1)
     return np.hypot(X - p0[0] - t * d[0], Y - p0[1] - t * d[1])
-SKI_ZONE = (np.minimum(_seg_d(TAL, MITTE), _seg_d(MITTE, BERG)) < 450) | ((np.hypot(X - MITTE[0], Y - MITTE[1]) < 2300) & (hs < 2450) & (hs > hs[int(round(MITTE[1] / G)), int(round(MITTE[0] / G))] - 350))
+SKI_ZONE = (np.minimum(_seg_d(TAL, MITTE), _seg_d(MITTE, BERG)) < 1000) | ((np.hypot(X - MITTE[0], Y - MITTE[1]) < 2300) & (hs < 2450) & (hs > hs[int(round(MITTE[1] / G)), int(round(MITTE[0] / G))] - 350))
 SKI_ZONE = ndimage.binary_closing(SKI_ZONE, iterations=3)
 m_np = m_np & ~SKI_ZONE
 NP = outline(m_np & (X > 100) & (Y > 100) & (X < W - 100) & (Y < H - 100), eps=150)
@@ -4570,11 +4570,21 @@ _side = (X - _mi[0]) * _ax[1] - (Y - _mi[1]) * _ax[0]
 _dm = np.hypot(X - _mi[0], Y - _mi[1])
 _cand = SKI_ZONE & ~_ski_av & (hs >= 2320) & (hs <= 2420) & (_dm > 1000) & (_dm < 2200)
 SKI_LIFTE, SKI_PISTEN, SKI_STATS = [], [], dict(lifte=[], pisten=[])
-def _ski_route(a, b, g, cw):
-    for av in (_ski_av, ~SKI_ZONE | L_ANRISS | _hwasser):
-        try: return route(tuple(a), tuple(b), g, av, climb_w=cw, step=1), av is _ski_av
+def _ski_frei(q, av):
+    _ff = ~av; _ii, _jj = int(round(q[1] / G)), int(round(q[0] / G))
+    if _ff[_ii, _jj]: return np.array(q, float)
+    _ys, _xs = np.nonzero(_ff); _k = np.argmin((_xs - _jj) ** 2 + (_ys - _ii) ** 2); return np.array([_xs[_k] * G, _ys[_k] * G], float)
+def _ski_route(a, b, g, cw, via=(), extra=None):
+    for _ia, av in enumerate((_ski_av, ~SKI_ZONE | L_ANRISS | _hwasser)):
+        if extra is not None: av = av | extra
+        av = av & ~((np.hypot(X - a[0], Y - a[1]) < 200) | (np.hypot(X - b[0], Y - b[1]) < 200))
+        pts = [np.array(a, float)] + [_ski_frei(v, av) for v in via] + [np.array(b, float)]
+        try: return np.vstack([route(tuple(pts[k]), tuple(pts[k + 1]), g, av, climb_w=cw, step=1)[(1 if k else 0):] for k in range(len(pts) - 1)]), _ia == 0
         except RuntimeError: pass
     return None, False
+def _ski_anstieg(r):
+    z = np.array([hs[int(np.clip(round(q[1] / G), 0, hs.shape[0] - 1)), int(np.clip(round(q[0] / G), 0, hs.shape[1] - 1))] for q in _dicht(np.asarray(r, float), 25.0)])
+    return float(np.clip(np.diff(ndimage.uniform_filter1d(z, 5)), 0, None).sum())
 for _sg, _nm in ((1, "Sessellift Nordalm"), (-1, "Sessellift Südalm")):
     _c = _cand & (np.sign(_side) == _sg)
     if not _c.any(): SKI_STATS["lifte"].append((_nm, "kein Bergpunkt")); continue
@@ -4582,8 +4592,11 @@ for _sg, _nm in ((1, "Sessellift Nordalm"), (-1, "Sessellift Südalm")):
     _top = np.array([_j * G, _i * G], float); _u = _top - _mi; _u /= np.hypot(*_u)
     _bot = _mi + _u * 120
     SKI_LIFTE.append((_nm, np.array([_bot, _top])))
-    for _farbe, _g, _cw in (("blau", 0.25, 4.0), ("rot", 0.45, 0.5)):
-        _r, _ok = _ski_route(_top, _bot, _g, _cw)
+    _n = np.array([-_u[1], _u[0]]); _mid = (_top + _bot) / 2
+    for _farbe, _g, _cw, _off in (("blau", 0.25, 4.0, 550), ("rot", 0.45, 0.5, -300)):
+        for _o in (_off, _off * 0.6, _off * 0.3, 0):
+            _r, _ok = _ski_route(_top, _bot, _g, _cw, via=((_mid + _n * _o,) if _o else ()))
+            if _r is not None and _ski_anstieg(_r) <= 25: break
         if _r is not None: SKI_PISTEN.append((_farbe, f"{_nm}, {_farbe}", _r, _ok))
 # Schlepplifte
 for _nm, _p0, _len in (("Übungslift Talstation", np.array(TAL), 350), ("Schlepplift Mittelstation", _mi, 700)):
@@ -4598,16 +4611,20 @@ for _nm, _p0, _len in (("Übungslift Talstation", np.array(TAL), 350), ("Schlepp
     SKI_LIFTE.append((_nm, np.array([_bot, _best[1]])))
     _r, _ok = _ski_route(_best[1], _bot, 0.20 if _nm.startswith("Übung") else 0.25, 4.0)
     if _r is not None: SKI_PISTEN.append(("blau", f"{_nm}, blau", _r, _ok))
-_r, _ok = _ski_route(BERG, MITTE, 0.9, 0.3)
+_r, _ok = _ski_route(BERG, MITTE, 0.9, 0.3, extra=ndimage.binary_dilation(_hice, iterations=3))
 if _r is not None: SKI_PISTEN.append(("schwarz", "Gipfelabfahrt", _r, _ok))
-_r, _ok = _ski_route(MITTE, TAL, 0.45, 0.5)
+_rodel = np.zeros(hs.shape, bool)
+for q in _dicht(np.asarray(RODELWEG, float), 25.0): _rodel[int(np.clip(round(q[1] / G), 0, hs.shape[0] - 1)), int(np.clip(round(q[0] / G), 0, hs.shape[1] - 1))] = True
+for _gt in (0.16, 0.20, 0.25):
+    _r, _ok = _ski_route(MITTE, TAL, _gt, 0.3, extra=ndimage.binary_dilation(_rodel, iterations=2))
+    if _r is not None: SKI_STATS["talabfahrt_gefaelle"] = _gt; break
 if _r is not None: SKI_PISTEN.append(("rot", "Talabfahrt", _r, _ok))
 _SKI_FARBE = dict(blau="#2f6bd0", rot="#c8202a", schwarz="#111111")
 w('<!-- Skigebiet am Hausberg (Entwurf) -->')
 w(f'<path d="{poly_d(outline(SKI_ZONE, eps=100), True)}" fill="none" stroke="{P["kontur"]}" stroke-width="{6 * LS:.0f}" stroke-dasharray="{40 * LS:.0f} {20 * LS:.0f} {6 * LS:.0f} {20 * LS:.0f}" stroke-opacity="0.6"/><!-- Grenze Skigebiet, ca. {SKI_ZONE.sum() * G * G / 1e6:.1f} km², aus dem Nationalpark ausgenommen (Entwurf) -->')
 for _f, _nm, _r, _ok in SKI_PISTEN:
     _l = length(_r); _z = [round(float(hs[int(round(q[1] / G)), int(round(q[0] / G))])) for q in (_r[0], _r[-1])]
-    SKI_STATS["pisten"].append((_nm, _f, round(_l), _z, "frei" if _ok else "quert Sturzbahn"))
+    SKI_STATS["pisten"].append((_nm, _f, round(_l), _z, "frei" if _ok else "quert Sturzbahn", round(_ski_anstieg(_r))))
     w(f'<path d="{poly_d(_r, False)}" fill="none" stroke="{_SKI_FARBE[_f]}" stroke-width="{14 * LS:.0f}" stroke-opacity="0.85" stroke-linecap="round"/><!-- Piste {_nm}, {_f}, ca. {_l / 1000:.1f} km, {_z[0]} – {_z[1]} m (Entwurf) -->')
 for _nm, _l in SKI_LIFTE:
     _z = [round(float(hs[int(round(q[1] / G)), int(round(q[0] / G))])) for q in _l]; _len = length(_l)
