@@ -333,7 +333,7 @@ Das Sportjahr nach Jahreszeiten, nur mit Terminen aus dem Terminregister. Tage u
 
 **Was das bedeutet:** Kein Verein steht für sich. Halle, Fluss und Berg teilen sie sich, und viele sind auseinander hervorgegangen.
 
-## 9 · Wenn das Flutlicht angeht *(Entwurf)*
+## 9 · Wenn das Flutlicht angeht
 
 **Am Stadion.** Spielt Athletic, füllt sich die Ostkurve hinter der Glasfront, rund 11.200 auf den Stehplätzen. Die Lanternmen treffen sich vorher im Crooked Lantern, der Vorsänger steht mit dem Megafon auf dem Zaun. Vor dem Anpfiff singt das ganze Stadion mit erhobenem Schal den Lantern Song, und Funzel, die Laterne, geht beim Einlauf an und vor dem Anpfiff aus. In der Mitte der ersten Reihe bleibt der rote Klappsitz mit der 12 leer.
 
