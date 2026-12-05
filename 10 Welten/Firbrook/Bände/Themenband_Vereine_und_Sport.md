@@ -53,7 +53,8 @@ Drei Vereine spielen in den obersten Ligen. Jeder hat ein eigenes Vereinsbuch; h
 | **Mitglieder** | rund 9.000; der e. V. trägt Breitensport und Amateure, die Profiabteilung ist als AG ausgegliedert, Anteile nur für Mitglieder |
 | **Leitung** | Präsidentin **Mhairi McKinnon**; Vorstandsvorsitzender der AG **Alexandre Beaulieu**; Cheftrainer **Gonzalo Herrera** |
 | **Spielstätte** | Firwaterstadion, Maletstraße 2, rund 37.700 Plätze (GF ST-41); Training im Trainingszentrum am Eisenbahnerweg 1 (GF ST-64) |
-| **Besonderheit** | jedes Jahr um die Playoffs, nie Meister; der Sonderzug „Lantern Express“ bringt die Ostkurve zu den Auswärtsspielen |
+| **Sportlicher Stand** | jedes Jahr um die Playoffs, nie Meister |
+| **Besonderheit** | der Sonderzug „Lantern Express“ bringt die Ostkurve zu den Auswärtsspielen |
 | **Verweis** | Vereinsbuch Firbrook Athletic 1900 |
 
 ### Firbrook HK
@@ -77,7 +78,8 @@ Drei Vereine spielen in den obersten Ligen. Jeder hat ein eigenes Vereinsbuch; h
 | **Mitglieder** | rund 4.000 |
 | **Leitung** | Präsident **Malcolm Tremblay**; Vorstand der AG **Kristian Holmqvist** (Sport) und **Nadine Boucher** (Finanzen); Cheftrainerin **Kelsey Marchand** |
 | **Spielstätte** | Rosalie-Bouchard-Arena, MacIlwraithstraße 1 (GF ST-35), gemeinsam mit dem Firbrook HK |
-| **Besonderheit** | auf dem Papier eine der stärksten Mannschaften der Liga, achtmal Hauptrundensieger, in den Playoffs fehlt immer das letzte Stück; Investor ist die Christbaumschmuck-Manufaktur Halvorsen |
+| **Sportlicher Stand** | auf dem Papier eine der stärksten Mannschaften der Liga, achtmal Hauptrundensieger, in den Playoffs fehlt immer das letzte Stück |
+| **Investor** | die Christbaumschmuck-Manufaktur Halvorsen |
 | **Verweis** | Vereinsbuch Candlewick HC |
 
 **Was die drei verbindet.** Alle drei sind aus einem Teil der Stadt gewachsen, der Fußball aus der Eisenbahn, der Handball aus der Fischerwiek, das Eishockey aus dem Bergbau von Candlewick, und alle drei tragen heute die ganze Stadt. Handball und Eishockey teilen sich seit den 1970er-Jahren eine Halle, erst die alte Mehrzweckhalle, seit 2025 die Rosalie-Bouchard-Arena.
