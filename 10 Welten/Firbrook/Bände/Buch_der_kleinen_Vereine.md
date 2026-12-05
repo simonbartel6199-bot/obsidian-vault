@@ -279,7 +279,7 @@ Der Verein hat dem Dorf das Bergwerk zurückgegeben, diesmal ohne Silber. Wer in
 | **Name** | Kleingartenverein Firbrook |
 | **Gegründet** | 1919, nach dem Hunger der Kriegsjahre, auf Land, das die Stadt den Arbeiterfamilien in Gartenfeld überließ |
 | **Mitglieder** | rund 320, eine Parzelle je Mitglied; 317 Parzellen von etwa 11 × 15 m mit Laube |
-| **Ort** | fünf Anlagen, drei in Gartenfeld, zwei in der Fischerwiek; Vereinsheim in der größten Anlage in Gartenfeld, an der Radieschengasse |
+| **Ort** | fünf Anlagen, drei in Gartenfeld, zwei in der Fischerwiek; Vereinsheim in der größten Anlage in Gartenfeld, Tulpenstraße 78 |
 | **Vorsitz** | **Émilie Winterbottom** (66), Lehrerin für Französisch im Ruhestand; züchtet alte Rosensorten, die in der Höhenlage eigentlich nicht wachsen dürften, und hat einer davon den Namen „Firbrook“ gegeben. Am Gartenfest stellt sie sie aus, und niemand darf sie anfassen |
 | **Was er tut** | verpachtet die Parzellen und wacht über die Gartenordnung: Heckenhöhe, Laubengröße, ein Drittel Gemüse; Saatgutbörse; Fachberatung für Obstbäume in der Höhenlage; Schulgarten mit der Grundschule |
 | **Feste Termine** | Saatgutbörse im März; Gartenfest im August; Erntedank mit Preis für den schwersten Kürbis im Oktober |
