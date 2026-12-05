@@ -515,7 +515,7 @@ Ehlers und Blanchard wetten um die Erbsen, Bell zieht bei ihr die jungen Ahorne.
 ---
 
 
-## Bei den Stadtwerken *(Entwurf)*
+## Bei den Stadtwerken
 
 *Betriebshof und Bauhof Am Betriebshof, Heizkraftwerk, Kläranlage, Wertstoffhof und die Wege dazwischen*
 

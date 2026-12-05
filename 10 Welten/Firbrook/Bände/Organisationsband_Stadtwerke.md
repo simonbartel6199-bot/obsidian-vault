@@ -179,7 +179,7 @@ Die Stadtwerke haben **52 Fahrzeuge**, dazu Anbaugeräte. Einzelheiten zu jedem 
 Der Fuhrpark folgt den Aufgaben im Tal: Winterdienst auf Pass- und Hauptstraßen mit schweren Lkw, in den Gassen mit kleinen Fahrzeugen; Müllabfuhr mit großen Fahrzeugen in den Wohngebieten und kleinen in Altstadt, Neustadt und Bergsiedlung. Die Kehrmaschinen holen im Frühjahr den Splitt aus der ganzen Stadt.
 
 
-## 6 · Personal *(Entwurf)*
+## 6 · Personal
 
 **223 Stellen** und rund **15 Auszubildende** (Kapitel 3). Benannt sind:
 
