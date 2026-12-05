@@ -18,6 +18,7 @@ Lichter an den Pestgräbern von 1566
 - Rahmen: Allerseelen, 2. November, abends
 - Ort: Kirchacker, Kirchhof der Feldkirche
 - Ausrichter: Leute von Kirchacker
+- November stellen die Leute von Kirchacker Lichter an die Pestgräber von 1566, und Pfarrerin Tabea Reinhardt liest die Namen, die noch zu lesen sind (Terminregister).
 - An Allerseelen gehen Familien aus der Unterstadt an die Pestgräber an der Feldkirche.
 - Mitten im Fachwerk die kleine weiße Saalkirche von um 1160 mit farbig gefassten Lisenen, der Westturm 8 × 8 m unter dem Rautenhelm bis rund 34 m; davor der Eannaplatz, dahinter der Kirchhof mit den Pestgräbern von 1566.
 - An Allerseelen brennen auf dem Kirchhof die Lichter an den Pestgräbern.
@@ -26,7 +27,7 @@ Lichter an den Pestgräbern von 1566
 - Die Unterstadt schickt die Polizei und ihre Gäste zum Stadion, Kirchacker die Feuerwehr, die die Osthälfte der Unterstadt anfährt, und an Allerseelen kommen Familien aus der Unterstadt an die Pestgräber.
 
 ## Verbunden mit
-- [[Die zweite Pest (1566)]] · [[Kirchacker]] · [[Sinéad Farrell]] · [[Ilka Vaughan]] · [[Unterstadt]] · [[Eannaplatz]]
+- [[Die zweite Pest (1566)]] · [[Kirchacker]] · [[Sinéad Farrell]] · [[Ilka Vaughan]] · [[Tabea Reinhardt]] · [[Unterstadt]] · [[Eannaplatz]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -34,6 +35,8 @@ Lichter an den Pestgräbern von 1566
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]
   - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#7 · Friedhöfe und Kirchhöfe]]
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#Nach Kirchacker: über die Senovirastraße]]
 - [[Viertelband_Ost]]

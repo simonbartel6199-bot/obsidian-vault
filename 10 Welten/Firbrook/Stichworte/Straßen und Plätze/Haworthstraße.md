@@ -37,3 +37,5 @@ die Straße rings um den Hauptfriedhof
   - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-32 · Friedhofskapelle · C]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#7 · Friedhöfe und Kirchhöfe]]

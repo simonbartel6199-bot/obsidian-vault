@@ -47,5 +47,6 @@ der Platz vor der alten Kirche, unter den Linden des Kirchhofs
   - [[Terminregister#Sommer]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#6 · Die Freie evangelische Gemeinde]]
+  - [[Themenband_Kirchen_und_Glaube#7 · Friedhöfe und Kirchhöfe]]
 - [[Vereinsbuch_Handball]]
   - [[Vereinsbuch_Handball#Kapitel 4 · Arena und Trainingshalle]]

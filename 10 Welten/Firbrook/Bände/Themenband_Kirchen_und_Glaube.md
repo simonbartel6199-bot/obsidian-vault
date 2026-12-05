@@ -63,7 +63,7 @@ Das Kloster untersteht nicht dem Bischof; Abt und Bischof stehen seit der Gründ
 
 Für die Stadt ist der Advent die Zeit des Klosters: der große Baum auf dem Vorplatz, Rorate-Messen bei Kerzenlicht in der Marienkapelle, jede Woche ein Konzert in der Kirche oder der Great Hall und um Mitternacht an Heiligabend die Christmette, zu der die Kirche bis in die Seitenschiffe voll ist. Tagesablauf, Räume und Angebote im Einzelnen stehen im Bauwerksbuch Kloster, „Nutzung heute“.
 
-## 4 · Die katholischen Pfarreien *(Entwurf)*
+## 4 · Die katholischen Pfarreien
 
 Neben der Kathedrale und der Klosterkirche hat das Bistum zwei Pfarrkirchen: die Kirche der Unterstadt und die Blockkirche in Glenhaven.
 
@@ -152,7 +152,27 @@ Pastor Eirik Momsen. *(Entwurf, Teilstück)*
 
 **Cordelia Johansson (34), Älteste, Kinder, Jugend und Familien** — Erzieherin in der Kita der Gemeinde; lädt freitags zum Familienabend mit Liedern und Suppe, zu dem die Eltern genauso kommen wie die Kinder.
 
-## 7 · Friedhöfe und Kirchhöfe *(offen)*
+## 7 · Friedhöfe und Kirchhöfe *(Entwurf)*
+
+Begraben wird in Firbrook auf dem Hauptfriedhof und auf den Kirchhöfen. Seit 1872 bestattet die Stadt auf dem Hauptfriedhof; die Kirchhöfe an den Kirchen sind nie aufgegeben worden, und wer dort ein Familiengrab hat, wird dort begraben.
+
+| Ort | Wo | Was dort ist |
+|---|---|---|
+| **Hauptfriedhof** | Klosterbrunn, an der Haworthstraße, ca. 5,5 ha | Gräberfelder unter alten Linden und Eiben, in der Mitte die Friedhofskapelle (GF ST-32) |
+| **Bischofsgruft und Krypta** | unter dem Chor der Kathedrale | die Bischöfe des Bistums bis auf den amtierenden, das Grab der Iantumara (Bauwerksbuch Kathedrale) |
+| **Mönchsfriedhof** | östlich des Chors der Klosterkirche, ca. 13 × 12 m | schlichte weiße Holzkreuze in Reihen und ein steinernes Hochkreuz (Bauwerksbuch Kloster) |
+| **Friedhof der Burg** | an der Ostseite der Burgkapelle, ca. 8 × 12 m | hinter einer Bruchsteinmauer mit schmiedeeiserner Pforte (Bauwerksbuch Burg) |
+| **Kirchhof der Unterstadt** | um die Kirche am Dónalsplatz, ca. 0,7 ha | die alten Familien der Unterstadt unter Eiben und Linden (GF ST-38) |
+| **Kirchhof der Feldkirche** | Kirchacker, um die Feldkirche | die Pestgräber von 1566 und das Grab des Feldpfarrers Eanna (GF ST-43) |
+| **Kirchhof der weißen Kirche** | Fischerwiek, Steinarplatz | eine Reihe Linden hinter der weiß gekalkten Mauer (GF ST-28) |
+| **Kirchhof in Glenhaven** | um die Blockkirche | Holzkreuze und Feldsteine unter Kiefern (GF DK-02) |
+| **Kirchhof in Neelville** | um die Kirche am Anger | Arkadengang mit Grabnischen an drei Seiten, schmiedeeiserne Grabkreuze (GF DV-02) |
+
+**Der Hauptfriedhof.** Als die Kirchhöfe in der Stadt voll waren, legte die Stadt 1872 den Hauptfriedhof an; der Steinmetz Cuthbert Haworth baute die Doppelkapelle mit der Durchfahrt für den Leichenwagen. Er gehört der Stadt; die Grabstätten vergibt Amt 67, auf den Kirchhöfen gemeinsam mit der Kirchengemeinde (Organisationsband Stadtverwaltung). Der Hauptfriedhof ist für alle offen, gleich welcher Konfession. Felicity Bentley verwaltet ihn und führt die Bücher über jedes Grab seit 1872; die Friedhofsgärtnerei Radcliffe pflegt die Gräber, und Toby Haworth, ein Ururenkel des Baumeisters, haut die Grabsteine aus dem Kalkstein des Tals (Buch der Menschen). Hier nehmen auch die Feuerwehrleute Abschied: Die Motorspritze fährt durch die Durchfahrt voraus.
+
+**Allerseelen.** Am Abend des 2. November stellen die Leute von Kirchacker Lichter an die Pestgräber von 1566, und Pfarrerin Tabea Reinhardt liest die Namen, die noch zu lesen sind (Terminregister).
+
+**Im Advent** legt die Friedhofsgärtnerei auf jedes Grab, das sie pflegt, ein Tannengesteck (Buch der Menschen).
 
 ## 8 · Seelsorge *(offen)*
 

@@ -5,7 +5,7 @@ id: FB-P-00118
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00118"]
 zeit: "1220–1336 (Jahreszahlen in den Fundstellen)"
-quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Geschichtsbuch", "Gesellschaftsstruktur", "Viertelband_Altstadt", "Viertelband_Nord"]
+quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Geschichtsbuch", "Gesellschaftsstruktur", "Themenband_Kirchen_und_Glaube", "Viertelband_Altstadt", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Iantumara
@@ -26,7 +26,7 @@ In der Unterstadt sammelt Iantumara die Kelten um sich, die Tochter eines Gerber
 - In der Unterstadt sammelt Iantumara die Kelten um sich, die Tochter eines Gerbers mit einer Stimme, die man über den ganzen Markt hört.
 - Iantumara schickt einen jungen Priester aus der Unterstadt über die Pässe zum Papst.
 - Iantumara will mehr als eine Kirche.
-- … weitere 7 Stellen in den Fundstellen
+- … weitere 8 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Vepotalos]] · [[Dombaumeister Tomos]] · [[Baumeister Lorcan]] · [[Eporedorix]] · [[Bischof Cormac]] · [[Bischof Camulogenos]] · [[Dombaumeister Maredudd]] · [[Unterstadt]]
@@ -43,6 +43,7 @@ In der Unterstadt sammelt Iantumara die Kelten um sich, die Tochter eines Gerber
 - [[Geschichtsbuch#Die Kathedrale]]
 - [[Geschichtsbuch#Die Weihe des Chors (1336)]]
 - [[Gesellschaftsstruktur#Die keltischen Familien]]
+- [[Themenband_Kirchen_und_Glaube#7 · Friedhöfe und Kirchhöfe]]
 - [[Viertelband_Altstadt#Die Straßen]]
 - [[Viertelband_Nord#1210–1274 · Draußen vor der Mauer]]
 - [[Viertelband_Nord#Was vom früheren Gewerbe bleibt]]

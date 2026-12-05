@@ -5,7 +5,7 @@ id: FB-P-00053
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00053"]
 zeit: "1872–1872 (Jahreszahlen in den Fundstellen)"
-quelle: ["Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Viertelband_Nordwest"]
+quelle: ["Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Themenband_Kirchen_und_Glaube", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Cuthbert Haworth
@@ -18,6 +18,7 @@ Toby Haworth (33), Steinmetz Haworth — Ururenkel von Cuthbert Haworth, der 187
 ## Stichworte
 - Toby Haworth (33), Steinmetz Haworth — Ururenkel von Cuthbert Haworth, der 1872 die Friedhofskapelle baute; haut Grabsteine aus dem Kalkstein des Tals und bessert an den Cottages Fenstergewände und Knäufe aus.
 - Die Stadt legt in Klosterbrunn den Hauptfriedhof an; der Steinmetz Cuthbert Haworth baut die Doppelkapelle mit der Durchfahrt für den Leichenwagen.
+- Der Hauptfriedhof. Als die Kirchhöfe in der Stadt voll waren, legte die Stadt 1872 den Hauptfriedhof an; der Steinmetz Cuthbert Haworth baute die Doppelkapelle mit der Durchfahrt für den Leichenwagen.
 - Die Kirchhöfe in der Stadt sind voll; die Stadt legt an der Ategnatastraße den Hauptfriedhof an, und der Steinmetz Cuthbert Haworth baut die neugotische Doppelkapelle.
 - Cuthbert Haworth, der Steinmetz der Friedhofskapelle
 - Steinmetz Haworth; Toby Haworth, 33, Ururenkel von Cuthbert Haworth, der 1872 die Friedhofskapelle baute; haut Grabsteine aus dem Kalkstein des Tals und bessert an den Cottages Fenstergewände und Knäufe aus.
@@ -28,6 +29,7 @@ Toby Haworth (33), Steinmetz Haworth — Ururenkel von Cuthbert Haworth, der 187
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
 - [[Gebaeudefuehrer#ST-32 · Friedhofskapelle · C]]
+- [[Themenband_Kirchen_und_Glaube#7 · Friedhöfe und Kirchhöfe]]
 - [[Viertelband_Nordwest#1872 · Der Hauptfriedhof]]
 - [[Viertelband_Nordwest#Die Straßen]]
 - [[Viertelband_Nordwest#Am Friedhof]]

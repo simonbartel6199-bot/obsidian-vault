@@ -44,6 +44,7 @@ Baujahre 1378–1412 · englische Pfarrkirche aus grauem Kalkstein mit Zinnentur
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
   - [[Themenband_Kirchen_und_Glaube#Die Kirche der Unterstadt]]
+  - [[Themenband_Kirchen_und_Glaube#7 · Friedhöfe und Kirchhöfe]]
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#1378–1412 · Die Kirche der Unterstadt]]
   - [[Viertelband_Nord#3 · Straßen und Bebauung]]

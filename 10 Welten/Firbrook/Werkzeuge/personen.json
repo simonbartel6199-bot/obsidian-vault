@@ -12805,7 +12805,7 @@
   "abschnitt": "Die Kirche der Unterstadt",
   "kopf": [
    "Themenband Kirchen und Glaube *(Entwurf)*",
-   "4 · Die katholischen Pfarreien *(Entwurf)*",
+   "4 · Die katholischen Pfarreien",
    "Die Kirche der Unterstadt"
   ],
   "zeile": 82,
@@ -12820,7 +12820,7 @@
   "abschnitt": "Die Blockkirche in Glenhaven",
   "kopf": [
    "Themenband Kirchen und Glaube *(Entwurf)*",
-   "4 · Die katholischen Pfarreien *(Entwurf)*",
+   "4 · Die katholischen Pfarreien",
    "Die Blockkirche in Glenhaven"
   ],
   "zeile": 95,
@@ -13074,7 +13074,7 @@
    "Themenband Kirchen und Glaube *(Entwurf)*",
    "8 · Seelsorge *(offen)*"
   ],
-  "zeile": 161,
+  "zeile": 181,
   "art": "prosa"
  },
  {
@@ -13088,7 +13088,7 @@
    "Themenband Kirchen und Glaube *(Entwurf)*",
    "8 · Seelsorge *(offen)*"
   ],
-  "zeile": 163,
+  "zeile": 183,
   "art": "prosa"
  },
  {
