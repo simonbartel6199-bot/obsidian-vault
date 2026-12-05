@@ -76,7 +76,7 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
   - [[Organisationsband_Stadtwerke#4 · Standorte]]
   - [[Organisationsband_Stadtwerke#Fahrzeuge]]
   - [[Organisationsband_Stadtwerke#Gerät und Bestände]]
-  - … und 6 weitere Abschnitte
+  - … und 9 weitere Abschnitte
 - [[Stadtbuch]]
   - [[Stadtbuch#Steckbrief]]
   - [[Stadtbuch#Sicherheit und Gesundheit]]
@@ -129,6 +129,7 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#2 · Die Verkehrsbetriebe]]
 - [[Themenband_Vereine_und_Sport]]
+  - [[Themenband_Vereine_und_Sport#Der Hausberg]]
   - [[Themenband_Vereine_und_Sport#8 · Was quer liegt]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#1 · Überblick]]

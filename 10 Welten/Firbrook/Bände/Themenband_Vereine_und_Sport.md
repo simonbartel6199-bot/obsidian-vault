@@ -175,7 +175,7 @@ Der Winter im Tal ist lang und schneesicher, und die Berge beginnen am Stadtrand
   - **Lifte:** die Seilbahn als Zubringer; Sessellift Nordalm (ca. 1,5 km, 1.940–2.370 m) und Sessellift Südalm (ca. 1.300 m, 1.800–2.340 m) auf den Almen; Schlepplift Mittelstation (ca. 640 m) und Übungslift an der Talstation (ca. 290 m).
   - **Pisten:** ca. 16 km, davon ca. 6 km blau, 8 km rot und 2,5 km schwarz. Die Gipfelabfahrt (schwarz, ca. 2,4 km) führt von der Bergstation am Gletscher vorbei zur Mittelstation, die Talabfahrt (rot, ca. 3,2 km) durch den Wald zur Talstation.
   - **Schnee:** nur Naturschnee, keine Beschneiung. Saison Mitte Dezember bis Ostern, die Talabfahrt meist bis Mitte März.
-  - **Lawinenschutz:** Die Pisten liegen außerhalb der Anrissgebiete und Sturzbahnen. Der Lawinendienst der Gemeinde sprengt bei Gefahr und sperrt die Pisten.
+  - **Lawinenschutz:** Die Pisten liegen außerhalb der Anrissgebiete und Sturzbahnen. Der Lawinendienst des Bauhofs *(Entwurf)* sprengt bei Gefahr und sperrt die Pisten.
   - **Skischule und Verleih** an der Talstation.
 - **Rodelweg** von der Mittelstation zur Talstation, ca. 3,0 km, an der steilsten Stelle 18 %; im Januar das Nachtrodeln des SC.
 - **Loipe** ab dem Ulfsring, gespurt vom SC gemeinsam mit der Stadt.
@@ -328,7 +328,7 @@ Das Sportjahr nach Jahreszeiten, nur mit Terminen aus dem Terminregister. Tage u
 | **Gebäudeführer, Bauwerksbuch Rennstrecke** | Bau und Maße der Sportstätten |
 | **Organisationsband Seilbahn** | Betrieb der Seilbahn |
 | **Organisationsband Bergwacht** | Rettung am Berg und im Skigebiet |
-| **Themenband Infrastruktur** | Lawinendienst der Gemeinde (Bauhof) |
+| **Organisationsband Stadtwerke** *(Entwurf)* | Lawinendienst des Bauhofs (Kapitel 9) |
 | **Terminregister** | alle Termine des Sportjahrs |
 
 **Was das bedeutet:** Kein Verein steht für sich. Halle, Fluss und Berg teilen sie sich, und viele sind auseinander hervorgegangen.

@@ -238,6 +238,7 @@ Die Profile der Leitung stehen in Kapitel 3, die der übrigen in den genannten B
 | | Multicar, Kehrmaschinen, Kompaktlader | Führerschein C1 oder T und Einweisung |
 | | Grünpflege mit Motorsäge | Motorsägenlehrgang; Baumpflege nur mit Seilklettertechnik |
 | | Straßen | Straßenwärterin oder Straßenwärter |
+| | Lawinendienst *(Entwurf)* | Befähigungsschein für Sprengarbeiten, Ausbildung in Lawinenkunde |
 | **Alle** | Bereitschaft | mindestens zwei Jahre im Bereich, Einweisung in die Anlagen und Netze des ganzen Tals |
 
 ### Wie man dahin kommt
@@ -278,4 +279,44 @@ Fahrerinnen und Fahrer für Müllabfuhr und Winterdienst kommen oft aus anderen 
 
 Aus Auszubildenden, Quereinsteigern und Aushilfen werden feste Kräfte, sobald eine Stelle frei wird; die Bereichsleitungen kennen sie dann schon aus der Arbeit.
 
-## 9–13 · weitere Kapitel nach dem Leitfaden Organisationsband *(offen)*
+## 9 · Abläufe *(Entwurf)*
+
+### Störungsannahme
+
+Störungen nimmt rund um die Uhr die **Leitwarte im Heizkraftwerk** an, tagsüber auch der Kundenservice. Die Leitwarte ruft die Bereitschaft des betroffenen Bereichs; die **Leitstelle** der Feuerwehr meldet sich dort, wenn sie Strom, Wasser oder Wärme abgeschaltet braucht.
+
+### Anlässe
+
+| Anlass | Wer rückt aus | Wer hilft | Wer entscheidet |
+|---|---|---|---|
+| **Stromausfall** | Bereitschaft Netze, nachts mit einem Sprinter | Leitwarte schaltet um, Umspannwerk | Netzmeisterin oder Netzmeister; bei großen Ausfällen Ina James |
+| **Rohrbruch Wasser oder Fernwärme** | Bereitschaft Netze mit Rohrnetzmonteur | Bauhof sperrt die Straße | Bereitschaft vor Ort |
+| **Kanal verstopft oder läuft über** | Bereitschaft Abwasser mit dem Kanalreinigungsfahrzeug | Kläranlage | Bereitschaft vor Ort |
+| **Hochwasser an Firwater und Mühlkanal** | Abwasser, Bauhof | Feuerwehr | Einsatzleitung der Feuerwehr; die Stadtwerke halten Pumpwerke und Kanäle in Gang |
+| **Neuschnee** | Bauhof im Winterdienst, ab vier Uhr | Landwirte als Aushilfen in den Dörfern | Meisterin oder Meister Straßen und Winterdienst |
+| **Lawinengefahr** | Lawinendienst des Bauhofs | Amt 32 sperrt, Verkehrsbetriebe stellen den Passbus ein | Lawinenkommission der Stadt; Brian Power gehört ihr an |
+| **Sturm, umgestürzter Baum** | Bauhof mit Motorsäge | Feuerwehr bei Gefahr | Bereitschaft Bauhof |
+| **Einsatz der Feuerwehr** | Bereitschaft des Bereichs, auf Anforderung der Leitstelle | Fachberatung aus den Stadtwerken | Einsatzleitung der Feuerwehr |
+
+### Reihenfolge im Winterdienst
+
+1. Passstraßen West und Ost und die Galerien
+2. Hauptstraßen, Ringe und die Linien von Bus und Straßenbahn
+3. Zufahrten zu Krankenhaus, Wachen und Schulen
+4. Wohnstraßen
+5. Gassen, Gehwege und Treppenwege mit Multicar und Unimog
+
+Gestreut wird Splitt.
+
+### Lawinendienst
+
+Der **Lawinendienst** ist eine Gruppe im Bauhof. Er beobachtet im Winter Schnee und Wetter an den Hängen über den Passstraßen, der Seilbahn und den Pisten und meldet der **Lawinenkommission der Stadt**, wenn Gefahr besteht. Die Kommission entscheidet, ob gesperrt oder gesprengt wird; gesprengt wird von den Leuten des Lawinendiensts mit Befähigungsschein für Sprengarbeiten, die Pisten sperrt er für das Skigebiet gleich mit.
+
+### Jahreslauf
+
+- **November:** Lars Krismes hängt die Weihnachtsbeleuchtung in der Altstadt auf; der Bauhof stellt die Splittvorräte und die Pflüge bereit.
+- **November bis März:** Winterdienst im Schichtdienst.
+- **Frühjahr:** die Kehrmaschinen holen den Splitt aus der Stadt.
+- **Sommer:** Grünpflege, Bauarbeiten an Netzen und Straßen.
+
+## 10–13 · weitere Kapitel nach dem Leitfaden Organisationsband *(offen)*
