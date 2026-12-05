@@ -55,3 +55,5 @@ Bistum des Tals mit der Kathedrale St. Nikolaus als Bischofskirche.
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
   - [[Themenband_Kirchen_und_Glaube#2 · Das Bistum und die Kathedrale]]
+  - [[Themenband_Kirchen_und_Glaube#3 · Das Kloster]]
+  - [[Themenband_Kirchen_und_Glaube#4 · Die katholischen Pfarreien]]

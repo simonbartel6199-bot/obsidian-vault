@@ -51,6 +51,7 @@ Abtei St. Johannes im Tal, Patron Johannes der Täufer · Baujahre 1096–1130, 
   - [[Stadtbuch#Glaube]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
+  - [[Themenband_Kirchen_und_Glaube#3 · Das Kloster]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#Weihnachten 1094 · Die Lawine]]
   - [[Viertelband_Nordwest#Die Bebauung]]

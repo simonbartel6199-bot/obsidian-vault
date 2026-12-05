@@ -45,6 +45,8 @@ der Platz vor der Kirche
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
   - [[Terminregister#Frühling]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#Die Kirche der Unterstadt]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#Zur Unterstadt: über die Ategnatastraße]]
 - [[Viertelband_Ost]]

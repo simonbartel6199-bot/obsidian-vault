@@ -4,8 +4,8 @@ dokumentart: abgeleitet
 id: FB-P-00163
 welt: "[[Firbrook]]"
 aliases: ["Séamus", "FB-P-00163"]
-zeit:
-quelle: ["Gebaeudefuehrer"]
+zeit: "1491–1852 (Jahreszahlen in den Fundstellen)"
+quelle: ["Gebaeudefuehrer", "Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Pfarrer Séamus
@@ -17,9 +17,11 @@ Pfarrer Séamus lässt eine neue aus Rundholz auf Feldstein bauen, mit spitzen F
 
 ## Stichworte
 - Pfarrer Séamus lässt eine neue aus Rundholz auf Feldstein bauen, mit spitzen Fenstern; die Glocke der alten Kirche hängt im neuen Turm.
+- Pfarrer Séamus ließ die Blockkirche 1852 bauen, als die alte Steinkirche, die 1491 stehen geblieben war, zu klein wurde.
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
 - [[Gebaeudefuehrer#DK-02 · Kirche mit Kirchhof · C]]
+- [[Themenband_Kirchen_und_Glaube#Die Blockkirche in Glenhaven]]

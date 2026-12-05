@@ -40,3 +40,4 @@ Baujahr 1852 · Blockkirche mit Anklängen an die Neugotik, Rundholz auf Feldste
   - [[Ortsband_Glenhaven#Adressen]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
+  - [[Themenband_Kirchen_und_Glaube#Die Blockkirche in Glenhaven]]

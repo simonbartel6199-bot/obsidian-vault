@@ -61,6 +61,8 @@ Heilige Nacht: Gottesdienst, alle 16 Glocken zehn Minuten um Mitternacht, danach
   - [[Gebaeudefuehrer#ST-30 · Kloster · G]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#2 · Das Bistum und die Kathedrale]]
+  - [[Themenband_Kirchen_und_Glaube#3 · Das Kloster]]
+  - [[Themenband_Kirchen_und_Glaube#Die Kirche der Unterstadt]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#9 · Was quer liegt]]
 - [[Viertelband_Nord]]

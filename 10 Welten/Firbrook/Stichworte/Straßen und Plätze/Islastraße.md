@@ -34,3 +34,5 @@ die Straße an Kloster, Hochschule und Leichtathletikstadion
   - [[Viertelband_Nordwest#Adressen]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-30 · Kloster · G]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#3 · Das Kloster]]

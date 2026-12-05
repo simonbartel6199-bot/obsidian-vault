@@ -49,7 +49,7 @@ Bischöfe tragen keinen Familiennamen; alle bis auf den amtierenden liegen in de
 
 **Martial Champagne (34), Kaplan an der Kathedrale** — wird wegen seines Namens bei jeder Hochzeit gefoppt und hat sich daran gewöhnt. Im Winter betreut er die Notfallseelsorge mit, weil er ehrenamtlich bei der Bergwacht ist.
 
-## 3 · Das Kloster *(Entwurf)*
+## 3 · Das Kloster
 
 | | |
 |---|---|
@@ -63,9 +63,36 @@ Das Kloster untersteht nicht dem Bischof; Abt und Bischof stehen seit der Gründ
 
 Für die Stadt ist der Advent die Zeit des Klosters: der große Baum auf dem Vorplatz, Rorate-Messen bei Kerzenlicht in der Marienkapelle, jede Woche ein Konzert in der Kirche oder der Great Hall und um Mitternacht an Heiligabend die Christmette, zu der die Kirche bis in die Seitenschiffe voll ist. Tagesablauf, Räume und Angebote im Einzelnen stehen im Bauwerksbuch Kloster, „Nutzung heute“.
 
-## 4 · Die katholischen Pfarreien *(offen)*
+## 4 · Die katholischen Pfarreien *(Entwurf)*
 
-Unterstadt, Glenhaven.
+Neben der Kathedrale und der Klosterkirche hat das Bistum zwei Pfarrkirchen: die Kirche der Unterstadt und die Blockkirche in Glenhaven.
+
+### Die Kirche der Unterstadt
+
+| | |
+|---|---|
+| **Kirche** | katholische Pfarrkirche der Unterstadt, 1378–1412, Dónalsplatz 1 (GF ST-38) |
+| **Pfarrer** | Ciarán Lebrun |
+| **Küster** | Chris Tus |
+| **Kirchenmusik** | Organistin Nerys Bowen; Kirchenchor St. Dónal der Unterstadt (Buch der kleinen Vereine) |
+| **Kirchhof** | die Gräber der alten Familien der Unterstadt |
+
+Pfarrer Dónal baute die Kirche nach dem Hochwasser von 1372 weiter oben am Hang, mit einem Zinnenturm, den man im ganzen Tal sieht. Sie ist die Kirche der alten Familien: Wer in der Unterstadt geboren ist, wird hier getauft und liegt später im Kirchhof hinter der Trockenmauer. Sonntags ist die Messe, danach geht die Gemeinde ins Wirtshaus am Dónalsplatz. Der Chor singt an Heiligabend die Christmette, im Advent das Adventssingen und zu Ostern das Hochamt.
+
+**Ciarán Lebrun (45), Pfarrer der Kirche der Unterstadt** — kam vor zehn Jahren aus der Kathedrale herüber und hat gelernt, dass man in der Unterstadt erst nach der Messe im Wirtshaus erfährt, wie die Predigt war. *(Buch der Menschen)*
+
+### Die Blockkirche in Glenhaven
+
+| | |
+|---|---|
+| **Kirche** | katholische Pfarrkirche von Glenhaven, 1852, Blockkirche aus Rundholz auf Feldstein (GF DK-02) |
+| **Pfarrer** | Conor Lessard |
+| **Küsterin** | Eileen Cloutier |
+| **Kirchhof** | Holzkreuze und Feldsteine unter Kiefern |
+
+Pfarrer Séamus ließ die Blockkirche 1852 bauen, als die alte Steinkirche, die 1491 stehen geblieben war, zu klein wurde. Ihre Glocke hängt heute im neuen Turm. Die Kirche ist neben Rathaus, Laden und Café einer der wenigen Räume, in denen das ganze Dorf zusammenkommt.
+
+**Conor Lessard (47), Pfarrer in Glenhaven** — seit zwölf Jahren an der Blockkirche. Läutet die alte Glocke von vor 1491 selbst und fährt im Winter mit Schneeschuhen zu den Kranken. *(Ortsband Glenhaven)*
 
 ## 5 · Die evangelischen Gemeinden *(offen)*
 
