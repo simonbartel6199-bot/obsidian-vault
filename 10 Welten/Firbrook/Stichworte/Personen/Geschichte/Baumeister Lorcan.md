@@ -5,6 +5,7 @@ id: FB-P-00026
 welt: "[[Firbrook]]"
 aliases: ["Lorcan", "FB-P-00026"]
 zeit: "1259–1626 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

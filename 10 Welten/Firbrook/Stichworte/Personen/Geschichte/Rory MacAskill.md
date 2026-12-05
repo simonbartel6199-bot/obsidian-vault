@@ -5,6 +5,7 @@ id: FB-P-00170
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00170"]
 zeit: "1952–1953 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

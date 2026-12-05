@@ -5,6 +5,7 @@ id: FB-P-00136
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00136"]
 zeit: "1566–1566 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

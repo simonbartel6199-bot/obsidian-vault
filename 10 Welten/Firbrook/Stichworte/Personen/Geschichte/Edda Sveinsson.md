@@ -5,6 +5,7 @@ id: FB-P-00063
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00063"]
 zeit: "1931–1931 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

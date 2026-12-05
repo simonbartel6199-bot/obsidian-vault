@@ -5,6 +5,7 @@ id: FB-P-00088
 welt: "[[Firbrook]]"
 aliases: ["Rhydian", "FB-P-00088"]
 zeit:
+organisation: []
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

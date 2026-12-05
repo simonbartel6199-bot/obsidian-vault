@@ -5,6 +5,7 @@ id: FB-P-00079
 welt: "[[Firbrook]]"
 aliases: ["Emrys", "FB-P-00079"]
 zeit:
+organisation: []
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

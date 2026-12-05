@@ -5,6 +5,7 @@ id: FB-P-00139
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00139"]
 zeit: "1848–1848 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Geschichtsbuch", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

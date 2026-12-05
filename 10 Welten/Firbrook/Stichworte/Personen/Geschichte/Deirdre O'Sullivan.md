@@ -5,6 +5,7 @@ id: FB-P-00057
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00057"]
 zeit: "2008–2017 (Jahreszahlen in den Fundstellen)"
+organisation: ["[[Firbrook Athletic 1900]]"]
 quelle: ["Vereinsbuch_Fussball"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - Deirdre O'Sullivan
 
 ## Verbunden mit
-- [[Mairi]] · [[Corinne Moreau]] · [[Mairi Sutherland]]
+- [[Firbrook Athletic 1900]] · [[Mairi]] · [[Corinne Moreau]] · [[Mairi Sutherland]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Geschichte]]

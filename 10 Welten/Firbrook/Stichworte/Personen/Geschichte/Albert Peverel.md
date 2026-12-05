@@ -5,6 +5,7 @@ id: FB-P-00016
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00016"]
 zeit:
+organisation: []
 quelle: ["Geschichtsbuch", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

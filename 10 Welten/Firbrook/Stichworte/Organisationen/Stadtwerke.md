@@ -27,13 +27,14 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - von denen sie den Strom für Bahnen, Busse und Seilbahn beziehen
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook]] · [[Firbrooker Verkehrsbetriebe]] · [[Kirchacker]] · [[Gwenaëlle McCarthy]] · [[Lars Krismes]] · [[Sveinssonstraße]] · [[Isabeaustraße]]
+- [[Stadtverwaltung Firbrook]] · [[Firbrooker Verkehrsbetriebe]] · [[Kirchacker]] · [[Gwenaëlle McCarthy]] · [[Lars Krismes]] · [[Sveinssonstraße]] · [[Isabeaustraße]] · [[Clarisse Parent]] · [[Maelwyn Vallée]] · [[Seth McNeil]]
 
-## Personen (33)
-- [[Alke ATX]] (4) · Bauhof · Grün
+## Personen (30)
 - [[Tanja Arndt]] (52) · Fahrerin beim Bauhof
 - [[Carlotta Babineau]] (58) · Kundenservice der Stadtwerke
 - [[Mona Berger]] (43) · Fachkraft in der Kläranlage der Stadtwerke
+- [[Maëlle Le Bihan]] (26) · Gruppenführerin. Seit 2016 dabei, 10 Jahre, mit 16 nach einem Tag der offenen Tür, Stufe 1, AL·EX 015; Brandmeisterin, Motorkettensäge, Fachberaterin Strom und Energie
+- [[Fionn Byrne]] (21) · seit 2023, 3 Jahre, Stufe 1, AL·EX 015, Feuerwehrmann, Truppmann 2, Motorkettensäge
 - [[Abel Carpentier]] (46) · Leitung Entsorgung
 - [[Damaris Desmarais]] (44) · Leitung Erzeugung
 - [[Jory Douglas]] (58) · Leitung des kaufmännischen Bereichs und Stellvertretung der Geschäftsführung
@@ -42,11 +43,9 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - [[Lenny Gerlach]] (31) · Elektriker bei den Stadtwerken
 - [[Aengus Hackett]] (64) · Winterdienst im Bauhof der Stadtwerke
 - [[Ina James]] (50) · Leitung Netze
-- [[FAUN Variopress Kompakt]] (2) · Entsorgung
 - [[Lars Krismes]] (38) · Lichtertechniker der Stadtwerke
 - [[Cedrik Laflamme]] (36) · Lader bei der Müllabfuhr der Stadtwerke
 - [[Matthieu Leroux]] (33) · Ingenieur bei den Stadtwerken
-- [[Multicar M31]] (3) · Bauhof · Winter
 - [[Steven Mackenzie]] (42) · Elektriker bei den Stadtwerken
 - [[Gwenaëlle McCarthy]] (54) · Leitung
 - [[Tali McInnes]] (31) · Fahrerin bei der Müllabfuhr der Stadtwerke
@@ -56,9 +55,7 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - [[Aline Pothier]] (41) · Leitung Abwasser
 - [[Brian Power]] (54) · Leitung Bauhof
 - [[Perrine Prieto]] (31) · Gärtnerin im Bauhof der Stadtwerke
-- [[Mercedes-Benz Sprinter Pritsche]] (12) · Netze und alle Bereiche
 - [[Ciara Ramos]] (43) · Wertstoffhof der Stadtwerke
-- [[THS Rotoline]] (2) · Entsorgung
 - [[Brett Rowe]] (43) · Elektriker bei den Stadtwerken
 - [[Damhnait Spencer]] (43) · Unimog-Fahrerin im Bauhof der Stadtwerke
 - [[Floyd Wahl]] (36) · Kanalarbeiter der Stadtwerke

@@ -5,6 +5,7 @@ id: FB-P-00104
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00104"]
 zeit:
+organisation: []
 quelle: ["Geschichtsbuch", "Ortsnamenregister"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

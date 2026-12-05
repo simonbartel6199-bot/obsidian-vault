@@ -5,6 +5,7 @@ id: FB-P-00087
 welt: "[[Firbrook]]"
 aliases: ["Rhodri", "FB-P-00087"]
 zeit:
+organisation: []
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

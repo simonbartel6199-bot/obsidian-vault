@@ -5,6 +5,7 @@ id: FB-P-00971
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00971"]
 zeit: "1936–1936 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

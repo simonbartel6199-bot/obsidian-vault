@@ -44,7 +44,7 @@ Nach dem Speicherbrand von 1862 fehlt den Spritzen der Druck. Gavin MacKinlay, d
 
 ### 1931 · Die Müllabfuhr
 
-Bis 1931 bringt jedes Haus seinen Abfall selbst vor die Stadt. Dann übernehmen die Werke die Abfuhr und beauftragen den Fuhrhalter **Maelwyn Vallée** (26), der mit zwei Pferdewagen durch die Gassen fährt. 1952 kommt der erste Müllwagen mit Motor.
+Bis 1931 bringt jedes Haus seinen Abfall selbst vor die Stadt. Dann übernehmen die Werke die Abfuhr und beauftragen den 26-jährigen Fuhrhalter **Maelwyn Vallée**, der mit zwei Pferdewagen durch die Gassen fährt. 1952 kommt der erste Müllwagen mit Motor.
 
 **Was das bedeutet:** Der Müllwagen von 1952 steht restauriert im Betriebshof und fährt bei Umzügen mit.
 
@@ -157,12 +157,12 @@ Die Stadtwerke haben **52 Fahrzeuge**, dazu Anbaugeräte. Einzelheiten zu jedem 
 
 | Bereich | Fahrzeuge | Stück |
 |---|---|---|
-| **Entsorgung** | FAUN Variopress Kompakt (2), FAUN Variopress Urban, THS Rotoline (2), THS Orus, THS Olympus mini, FAUN City auf Iveco, FAUN Frontpress, Schmidt Hades | 10 |
-| **Bauhof · Winter** | Scania mit Pflug und Splittstreuer (5), Mercedes-Benz Unimog U 423 (2), Unimog U 219 (2), Multicar M31 (3), Multicar Tremo T (2) | 14 |
-| **Bauhof · Grün** | Bobcat-Kompaktlader mit Schlegelmäher, Alke ATX (4) | 5 |
+| **Entsorgung** | 2 × FAUN Variopress Kompakt, FAUN Variopress Urban, 2 × THS Rotoline, THS Orus, THS Olympus mini, FAUN City auf Iveco, FAUN Frontpress, Schmidt Hades | 10 |
+| **Bauhof · Winter** | 5 × Scania mit Pflug und Splittstreuer, 2 × Mercedes-Benz Unimog U 423, 2 × Unimog U 219, 3 × Multicar M31, 2 × Multicar Tremo T | 14 |
+| **Bauhof · Grün** | Bobcat-Kompaktlader mit Schlegelmäher, 4 × Alke ATX | 5 |
 | **Bauhof · Kehren** | Scania G 410 XT mit Straßenkehrmaschine, Schmidt Themis, Dulevo DT7, Dulevo 6000 CNG, Kärcher MCM 600, Kärcher MC 250 Electric, Kärcher MC 80 | 7 |
 | **Abwasser** | Scania mit Schmidt-Kanalreinigungsaufbau, Schmidt Poseidon | 2 |
-| **Netze und alle Bereiche** | Mercedes-Benz Sprinter Pritsche (12), Lkw-Hubsteiger mit Arbeitsbühne, rund 20 m Arbeitshöhe | 13 |
+| **Netze und alle Bereiche** | 12 × Mercedes-Benz Sprinter Pritsche, Lkw-Hubsteiger mit Arbeitsbühne, rund 20 m Arbeitshöhe | 13 |
 | **Tradition** | Müllwagen von 1952 | 1 |
 | **Summe** | | **52** |
 

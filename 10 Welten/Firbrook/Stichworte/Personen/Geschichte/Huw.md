@@ -5,6 +5,7 @@ id: FB-P-00116
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00116"]
 zeit: "1517–1517 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

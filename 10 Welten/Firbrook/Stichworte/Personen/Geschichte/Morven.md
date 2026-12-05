@@ -5,6 +5,7 @@ id: FB-P-00149
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00149"]
 zeit: "1597–1597 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Ortsband_Glenhaven", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

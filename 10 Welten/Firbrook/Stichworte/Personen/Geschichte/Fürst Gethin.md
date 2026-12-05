@@ -5,6 +5,7 @@ id: FB-P-00081
 welt: "[[Firbrook]]"
 aliases: ["Gethin", "FB-P-00081"]
 zeit:
+organisation: []
 quelle: ["Geschichtsbuch", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

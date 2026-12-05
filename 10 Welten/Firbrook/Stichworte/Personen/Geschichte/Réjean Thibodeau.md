@@ -5,6 +5,7 @@ id: FB-P-00981
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00981"]
 zeit: "1983–1999 (Jahreszahlen in den Fundstellen)"
+organisation: ["[[Candlewick HC]]"]
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -20,7 +21,7 @@ Réjean Thibodeau (Stürmer, Kanada; 1983–1999), 512 Tore
 - Réjean Thibodeau schießt 512 Tore, Vereinsrekord
 
 ## Verbunden mit
-- 
+- [[Candlewick HC]]
 
 ## Fundstellen
 - [[Vereinsbuch_Eishockey#Kapitel 11 · Erfolge und Rekorde]]

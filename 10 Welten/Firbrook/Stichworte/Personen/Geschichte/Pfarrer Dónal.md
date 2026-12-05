@@ -5,6 +5,7 @@ id: FB-P-00161
 welt: "[[Firbrook]]"
 aliases: ["Dónal", "FB-P-00161"]
 zeit: "1372–1372 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Terminregister", "Themenband_Kirchen_und_Glaube", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

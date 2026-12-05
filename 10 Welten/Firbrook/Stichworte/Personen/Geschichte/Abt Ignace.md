@@ -5,6 +5,7 @@ id: FB-P-00005
 welt: "[[Firbrook]]"
 aliases: ["Ignace", "FB-P-00005"]
 zeit: "1597–1597 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

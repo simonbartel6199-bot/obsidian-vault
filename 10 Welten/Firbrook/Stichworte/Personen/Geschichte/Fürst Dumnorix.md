@@ -5,6 +5,7 @@ id: FB-P-00078
 welt: "[[Firbrook]]"
 aliases: ["Dumnorix", "FB-P-00078"]
 zeit: "1049–1049 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

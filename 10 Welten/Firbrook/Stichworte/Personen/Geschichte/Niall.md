@@ -5,6 +5,7 @@ id: FB-P-00152
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00152"]
 zeit: "1799–1801 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Geschichtsbuch", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

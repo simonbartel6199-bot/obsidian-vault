@@ -5,6 +5,7 @@ id: FB-P-00084
 welt: "[[Firbrook]]"
 aliases: ["Moritasgos", "FB-P-00084"]
 zeit: "1053–1053 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Ortsnamenregister"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

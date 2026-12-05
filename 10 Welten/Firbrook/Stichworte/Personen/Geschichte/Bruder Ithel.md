@@ -5,6 +5,7 @@ id: FB-P-00041
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00041"]
 zeit: "1094–1094 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Bauwerksbuch_Kloster", "Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

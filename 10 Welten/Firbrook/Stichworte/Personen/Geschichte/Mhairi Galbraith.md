@@ -5,6 +5,7 @@ id: FB-P-00967
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00967"]
 zeit: "1934–1934 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Themenband_Vereine_und_Sport"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

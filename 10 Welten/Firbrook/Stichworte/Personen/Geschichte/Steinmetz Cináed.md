@@ -5,6 +5,7 @@ id: FB-P-00180
 welt: "[[Firbrook]]"
 aliases: ["Cináed", "FB-P-00180"]
 zeit:
+organisation: []
 quelle: ["Gebaeudefuehrer", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -5,6 +5,7 @@ id: FB-P-00119
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00119"]
 zeit:
+organisation: []
 quelle: ["Geschichtsbuch", "Ortsband_Candlewick", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

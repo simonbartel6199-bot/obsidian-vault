@@ -5,6 +5,7 @@ id: FB-P-00974
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00974"]
 zeit:
+organisation: []
 quelle: ["Bauwerksbuch_Burg"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

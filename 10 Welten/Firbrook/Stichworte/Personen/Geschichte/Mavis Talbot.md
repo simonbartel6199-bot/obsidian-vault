@@ -5,6 +5,7 @@ id: FB-P-00142
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00142"]
 zeit: "1906–1906 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

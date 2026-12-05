@@ -5,6 +5,7 @@ id: FB-P-00167
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00167"]
 zeit: "1866–1866 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Gebaeudefuehrer", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

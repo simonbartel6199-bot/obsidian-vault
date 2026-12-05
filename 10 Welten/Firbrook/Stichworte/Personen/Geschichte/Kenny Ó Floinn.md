@@ -5,6 +5,7 @@ id: FB-P-00125
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00125"]
 zeit: "1903–1904 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Gebaeudefuehrer", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

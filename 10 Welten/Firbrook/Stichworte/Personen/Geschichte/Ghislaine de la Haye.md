@@ -5,6 +5,7 @@ id: FB-P-00964
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00964"]
 zeit:
+organisation: []
 quelle: ["Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

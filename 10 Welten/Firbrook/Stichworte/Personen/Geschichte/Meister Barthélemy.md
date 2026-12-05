@@ -5,6 +5,7 @@ id: FB-P-00143
 welt: "[[Firbrook]]"
 aliases: ["Barthélemy", "FB-P-00143"]
 zeit:
+organisation: []
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

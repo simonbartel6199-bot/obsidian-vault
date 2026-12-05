@@ -5,6 +5,7 @@ id: FB-P-00154
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00154"]
 zeit: "1349–1908 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Altstadt", "Viertelband_Nord", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

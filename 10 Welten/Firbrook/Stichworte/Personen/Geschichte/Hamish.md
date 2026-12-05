@@ -5,6 +5,7 @@ id: FB-P-00107
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00107"]
 zeit:
+organisation: []
 quelle: ["Geschichtsbuch", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

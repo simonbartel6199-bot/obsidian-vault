@@ -5,6 +5,7 @@ id: FB-P-00076
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00076"]
 zeit: "1938–1996 (Jahreszahlen in den Fundstellen)"
+organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Nahverkehr"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -23,7 +24,7 @@ Im Jahr 1938 baut der Ingenieur Friedrich Lindemann eine Seilbahn auf den breite
 - Friedrich Lindemann, der die Bahn baute und die erste Gondel selbst fuhr
 
 ## Verbunden mit
-- [[Orlaith Noonan]] · [[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]]
+- [[Firbrooker Verkehrsbetriebe]] · [[Orlaith Noonan]] · [[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]

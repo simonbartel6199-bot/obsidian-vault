@@ -5,6 +5,7 @@ id: FB-P-00157
 welt: "[[Firbrook]]"
 aliases: ["Blaise", "FB-P-00157"]
 zeit: "1528–1529 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

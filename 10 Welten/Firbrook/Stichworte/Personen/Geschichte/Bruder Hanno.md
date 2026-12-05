@@ -5,6 +5,7 @@ id: FB-P-00040
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00040"]
 zeit: "1560–1560 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Bauwerksbuch_Kloster", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

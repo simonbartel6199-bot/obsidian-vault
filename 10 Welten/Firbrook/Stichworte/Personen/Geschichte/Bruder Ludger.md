@@ -5,6 +5,7 @@ id: FB-P-00042
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00042"]
 zeit: "1566–1566 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

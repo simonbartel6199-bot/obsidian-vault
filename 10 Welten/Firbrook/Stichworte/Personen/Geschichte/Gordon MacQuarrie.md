@@ -5,6 +5,7 @@ id: FB-P-00100
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00100"]
 zeit: "1632–2017 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Bauwerksbuch_Burg", "Buch_der_Menschen_Firbrook", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

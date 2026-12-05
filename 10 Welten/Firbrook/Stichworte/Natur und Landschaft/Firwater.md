@@ -29,7 +29,7 @@ Fluss, *die* Firwater, 28 m · aus dem Kranichsee durch die Außengebiete im Wes
 - Speisung: Blauer Karsee → Whiterush → Kranichsee → Firwater.
 
 ## Verbunden mit
-- [[Tal]] · [[Vorland]] · [[Kranichsee]] · [[Mönchsholz]] · [[Haselhag]] · [[Krähenholz]] · [[Birkenhag]] · [[Hofholz]] · [[Ellernbusch]] · [[Schäfersholz]] · [[Erlenau]] · [[Weidenau]] · [[Mühlkanal]] · [[Neelville]] · [[Blauer Karsee]] · [[Whiterush]] · [[Tag der offenen Tür der Feuerwehr]] · [[Mittsommer in der Fischerwiek]]
+- [[Tal]] · [[Vorland]] · [[Kranichsee]] · [[Mönchsholz]] · [[Haselhag]] · [[Krähenholz]] · [[Birkenhag]] · [[Hofholz]] · [[Ellernbusch]] · [[Schäfersholz]] · [[Erlenau]] · [[Weidenau]] · [[Mühlkanal]] · [[Neelville]] · [[Blauer Karsee]] · [[Whiterush]] · [[Mittsommer in der Fischerwiek]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

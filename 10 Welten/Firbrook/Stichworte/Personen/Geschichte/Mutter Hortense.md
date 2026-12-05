@@ -5,6 +5,7 @@ id: FB-P-00151
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00151"]
 zeit:
+organisation: []
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

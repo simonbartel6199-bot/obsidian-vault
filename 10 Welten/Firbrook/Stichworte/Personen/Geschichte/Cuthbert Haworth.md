@@ -5,6 +5,7 @@ id: FB-P-00053
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00053"]
 zeit: "1872–1872 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Themenband_Kirchen_und_Glaube", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

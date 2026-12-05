@@ -5,6 +5,7 @@ id: FB-P-00064
 welt: "[[Firbrook]]"
 aliases: ["Aubry", "FB-P-00064"]
 zeit: "1903–1908 (Jahreszahlen in den Fundstellen)"
+organisation: ["[[Stadtverwaltung Firbrook]]"]
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -24,7 +25,7 @@ Bürgermeister Edmond Aubry will kein weiteres Hinterhaus, sondern ein Haus, das
 - Für die vielen Gäste baut die Stadt Trinkhalle und Wandelhalle, das Brunnenhaus an der Quelle und das Kurhaus; Gärtnermeister Struan Kincaid gestaltet den Kurpark neu. 1903–1906 folgen gegenüber dem Nordtor des Parks das Kurhotel und an der Ategnatastraße die Stadtverwaltung, für die Bürgermeister Edmond Aubry den Baumeister Fernand Delattre holt.
 
 ## Verbunden mit
-- [[Fernand Delattre]] · [[Archibald Pantulf]] · [[Struan Kincaid]] · [[Aubry-Ring]] · [[Ategnatastraße]]
+- [[Stadtverwaltung Firbrook]] · [[Fernand Delattre]] · [[Archibald Pantulf]] · [[Struan Kincaid]] · [[Aubry-Ring]] · [[Ategnatastraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-25 · Brücke des Aubry-Rings über den Mühlkanal · C]]

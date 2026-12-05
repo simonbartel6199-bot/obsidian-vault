@@ -5,6 +5,7 @@ id: FB-P-00127
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00127"]
 zeit: "1160–1902 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

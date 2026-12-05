@@ -5,6 +5,7 @@ id: FB-P-00043
 welt: "[[Firbrook]]"
 aliases: ["Hector", "FB-P-00043"]
 zeit: "1584–1622 (Jahreszahlen in den Fundstellen)"
+organisation: ["[[Stadtverwaltung Firbrook]]"]
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -22,7 +23,7 @@ Bürgermeister Hector, Kaufmann aus einer alten normannischen Familie, will, das
 - Bürgermeister Hector lässt das Rathaus bauen, daneben die Ratswaage; die reichen Kaufleute bauen mit ihm um die Wette, die Witwe Ealasaid 1622 das höchste Haus am Platz.
 
 ## Verbunden mit
-- 
+- [[Stadtverwaltung Firbrook]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-08 · Rathaus · A]]

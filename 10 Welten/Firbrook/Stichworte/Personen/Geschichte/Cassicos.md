@@ -5,6 +5,7 @@ id: FB-P-00044
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00044"]
 zeit:
+organisation: []
 quelle: ["Geschichtsbuch", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

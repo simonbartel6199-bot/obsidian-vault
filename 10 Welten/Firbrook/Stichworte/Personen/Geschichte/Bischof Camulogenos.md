@@ -5,6 +5,7 @@ id: FB-P-00030
 welt: "[[Firbrook]]"
 aliases: ["Camulogenos", "FB-P-00030"]
 zeit: "1248–1336 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

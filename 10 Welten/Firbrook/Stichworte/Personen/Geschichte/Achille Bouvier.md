@@ -5,6 +5,7 @@ id: FB-P-00009
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00009"]
 zeit:
+organisation: []
 quelle: ["Gebaeudefuehrer", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -5,6 +5,7 @@ id: FB-P-00024
 welt: "[[Firbrook]]"
 aliases: ["Baudouin", "FB-P-00024"]
 zeit: "1596–1601 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -5,6 +5,7 @@ id: FB-P-00133
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00133"]
 zeit:
+organisation: []
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

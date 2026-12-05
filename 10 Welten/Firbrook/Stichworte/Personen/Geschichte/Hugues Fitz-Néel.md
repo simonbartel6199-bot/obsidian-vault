@@ -5,6 +5,7 @@ id: FB-P-00115
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00115"]
 zeit: "1903–1906 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Geschichtsbuch", "Terminregister", "Themenband_Vereine_und_Sport"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

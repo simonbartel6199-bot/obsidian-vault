@@ -5,6 +5,7 @@ id: FB-P-00185
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00185"]
 zeit:
+organisation: []
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

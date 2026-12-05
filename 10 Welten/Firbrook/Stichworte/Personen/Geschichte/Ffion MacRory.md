@@ -5,6 +5,7 @@ id: FB-P-00071
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00071"]
 zeit: "1817–1817 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Geschichtsbuch", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

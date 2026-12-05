@@ -5,6 +5,7 @@ id: FB-P-00097
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00097"]
 zeit: "1866–1968 (Jahreszahlen in den Fundstellen)"
+organisation: ["[[Stadtwerke]]"]
 quelle: ["Gebaeudefuehrer", "Organisationsband_Stadtwerke", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - Mitten in einem Block der Gassen baut die Ingenieurin Glenys Paynel den Wasserturm. 1866 legt der Rat außen den Ring an, den heutigen Rhiannonring, und davor den Wallgarten; die Kaufmannswitwe Rhoslyn MacIain rettet die Mauer vor dem Abriss, stattdessen werden zwei Durchbrüche geschlagen.
 
 ## Verbunden mit
-- [[Euan MacNicol]] · [[Gwladys Penry]] · [[Rhoslyn MacIain]]
+- [[Stadtwerke]] · [[Euan MacNicol]] · [[Gwladys Penry]] · [[Rhoslyn MacIain]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-11 · Wasserturm · B]]

@@ -5,6 +5,7 @@ import os, re, json, collections
 import sys
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from personen_ids import Register
+from orgregeln import ORG_BAND
 REG=Register()
 HIER=os.path.dirname(os.path.abspath(__file__))
 BAND=os.path.join(HIER,'..','Bände'); ST=os.path.join(HIER,'..','Stichworte','Personen')
@@ -72,12 +73,14 @@ for name,alias,such in personen:
     pid=REG.id_fuer(name,ziel,zeit=f'{zeit} (Jahreszahlen in den Fundstellen)' if zeit else None,rolle=kurz)
     fm=['---','typ: person',f'id: {pid}','welt: "[[Firbrook]]"',f'aliases: {json.dumps([a for a in alias if a!=name]+[pid],ensure_ascii=False)}',
         f'zeit: "{zeit} (Jahreszahlen in den Fundstellen)"' if zeit else 'zeit:',
+        'organisation: '+json.dumps([f'[[{o}]]' for o in dict.fromkeys(ORG_BAND[b] for b,_,_ in treffer if b in ORG_BAND)],ensure_ascii=False),
         'quelle: '+json.dumps(list(dict.fromkeys(b for b,_,_ in treffer)),ensure_ascii=False),
         'tags: [firbrook, stichwort, person, geschichte, entwurf]','---']
     body=[f'# {name}','','*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*','',
           '## Kurz',kurz,'','## Stichworte']+['- '+s for s in st[:10]]
     if len(st)>10: body.append(f'- … weitere {len(st)-10} Stellen in den Fundstellen')
-    andere=[]
+    orgs=list(dict.fromkeys(ORG_BAND[b] for b,_,_ in treffer if b in ORG_BAND))
+    andere=list(orgs)
     for n2,_,ss2 in personen:
         if n2==name or n2 in LEBEND: continue
         if any(re.search(r'(?<![\w-])'+re.escape(x)+r'(?![\w-])',t) for x in ss2 for t in st): andere.append(n2)

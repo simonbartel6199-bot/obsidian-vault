@@ -5,6 +5,7 @@ id: FB-P-00186
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00186"]
 zeit: "1253–1388 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Geschichtsbuch", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

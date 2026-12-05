@@ -5,6 +5,7 @@ id: FB-P-00020
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00020"]
 zeit: "1908–1908 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

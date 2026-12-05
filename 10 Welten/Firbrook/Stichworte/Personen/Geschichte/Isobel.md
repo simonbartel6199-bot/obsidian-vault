@@ -5,6 +5,7 @@ id: FB-P-00122
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00122"]
 zeit: "1463–1463 (Jahreszahlen in den Fundstellen)"
+organisation: ["[[Stadtverwaltung Firbrook]]"]
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -23,7 +24,7 @@ Angeführt werden sie von Gautier, einem Kaufmann aus einer alten normannischen 
 - Isobel, der ersten Frau im Rat, 1463
 
 ## Verbunden mit
-- [[Gautier]] · [[Unterstadt]]
+- [[Stadtverwaltung Firbrook]] · [[Gautier]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-19 · Volkshochschule · C]]

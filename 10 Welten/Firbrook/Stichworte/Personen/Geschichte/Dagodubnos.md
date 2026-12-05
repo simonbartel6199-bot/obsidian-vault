@@ -5,6 +5,7 @@ id: FB-P-00056
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00056"]
 zeit:
+organisation: []
 quelle: ["Geschichtsbuch", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

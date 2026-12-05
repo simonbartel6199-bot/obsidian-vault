@@ -5,6 +5,7 @@ id: FB-P-00960
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00960"]
 zeit: "1868–1868 (Jahreszahlen in den Fundstellen)"
+organisation: ["[[Stadtwerke]]"]
 quelle: ["Gebaeudefuehrer", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -20,7 +21,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - In die Wärterwohnung im Turmfuß zieht Archie MacGillebride, dessen Familie drei Generationen lang im Turm bleibt.
 
 ## Verbunden mit
-- 
+- [[Stadtwerke]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-11 · Wasserturm · B]]

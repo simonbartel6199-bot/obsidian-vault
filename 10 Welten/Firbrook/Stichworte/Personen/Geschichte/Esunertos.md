@@ -5,6 +5,7 @@ id: FB-P-00068
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00068"]
 zeit: "1051–1053 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Geschichtsbuch", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

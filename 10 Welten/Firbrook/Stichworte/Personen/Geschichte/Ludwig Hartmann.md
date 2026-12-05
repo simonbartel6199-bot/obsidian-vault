@@ -5,6 +5,7 @@ id: FB-P-00134
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00134"]
 zeit: "1969–1969 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Bauwerksbuch_Rennstrecke", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

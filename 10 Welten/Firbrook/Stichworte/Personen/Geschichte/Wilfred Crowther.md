@@ -5,6 +5,7 @@ id: FB-P-00191
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00191"]
 zeit: "1927–1927 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -5,6 +5,7 @@ id: FB-P-00103
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00103"]
 zeit: "1316–1316 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -5,6 +5,7 @@ id: FB-P-00073
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00073"]
 zeit:
+organisation: []
 quelle: ["Geschichtsbuch", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

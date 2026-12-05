@@ -5,6 +5,7 @@ id: FB-P-00187
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00187"]
 zeit: "1170–1170 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Gesellschaftsstruktur", "Ortsband_Neelville", "Viertelband_West"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

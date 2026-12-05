@@ -5,6 +5,7 @@ id: FB-P-00147
 welt: "[[Firbrook]]"
 aliases: ["Rotrou", "FB-P-00147"]
 zeit:
+organisation: []
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

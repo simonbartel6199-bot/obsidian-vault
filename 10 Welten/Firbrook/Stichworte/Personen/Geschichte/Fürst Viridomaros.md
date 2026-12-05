@@ -5,6 +5,7 @@ id: FB-P-00089
 welt: "[[Firbrook]]"
 aliases: ["Viridomaros", "FB-P-00089"]
 zeit:
+organisation: []
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

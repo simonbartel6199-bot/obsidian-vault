@@ -5,6 +5,7 @@ id: FB-P-00086
 welt: "[[Firbrook]]"
 aliases: ["Onfroi", "FB-P-00086"]
 zeit: "1150–1150 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

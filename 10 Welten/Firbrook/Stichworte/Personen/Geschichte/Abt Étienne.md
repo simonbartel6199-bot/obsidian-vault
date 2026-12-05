@@ -5,6 +5,7 @@ id: FB-P-00008
 welt: "[[Firbrook]]"
 aliases: ["Étienne", "FB-P-00008"]
 zeit: "1230–1530 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

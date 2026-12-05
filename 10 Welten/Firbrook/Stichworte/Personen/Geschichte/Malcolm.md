@@ -5,6 +5,7 @@ id: FB-P-00137
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00137"]
 zeit: "1790–1820 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

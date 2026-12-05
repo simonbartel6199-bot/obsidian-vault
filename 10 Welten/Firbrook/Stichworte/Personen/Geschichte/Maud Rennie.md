@@ -5,6 +5,7 @@ id: FB-P-00141
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00141"]
 zeit: "1918–1920 (Jahreszahlen in den Fundstellen)"
+organisation: ["[[Stadtverwaltung Firbrook]]", "[[Firbrook Athletic 1900]]"]
 quelle: ["Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Vereinsbuch_Fussball"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -22,7 +23,7 @@ Maud Rennie wird die erste Bürgermeisterin der Stadt
 - 1918–1920 · Die stillen Jahre: Die Grippe holt drei Spieler; der Spielbetrieb ruht, der Verein organisiert mit Maud Rennie Botengänge in die Dörfer.
 
 ## Verbunden mit
-- 
+- [[Stadtverwaltung Firbrook]] · [[Firbrook Athletic 1900]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Zeitleiste]]

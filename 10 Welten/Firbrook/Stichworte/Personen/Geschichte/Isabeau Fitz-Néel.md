@@ -5,6 +5,7 @@ id: FB-P-00120
 welt: "[[Firbrook]]"
 aliases: ["Isabeau", "FB-P-00120"]
 zeit:
+organisation: []
 quelle: ["Bauwerksbuch_Rennstrecke", "Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1066,
+ "naechste": 1070,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -10464,8 +10464,9 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/FAUN Variopress Kompakt.md",
    "geburtsjahr": 2024,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Entsorgung"
+   "status": "verwaist",
+   "rolle": "Entsorgung",
+   "verwaist_seit": "2026-12-06"
   },
   {
    "id": "FB-P-01047",
@@ -10474,8 +10475,9 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/THS Rotoline.md",
    "geburtsjahr": 2024,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Entsorgung"
+   "status": "verwaist",
+   "rolle": "Entsorgung",
+   "verwaist_seit": "2026-12-06"
   },
   {
    "id": "FB-P-01048",
@@ -10484,8 +10486,9 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Multicar M31.md",
    "geburtsjahr": 2023,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Bauhof · Winter"
+   "status": "verwaist",
+   "rolle": "Bauhof · Winter",
+   "verwaist_seit": "2026-12-06"
   },
   {
    "id": "FB-P-01049",
@@ -10494,8 +10497,9 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Alke ATX.md",
    "geburtsjahr": 2022,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Bauhof · Grün"
+   "status": "verwaist",
+   "rolle": "Bauhof · Grün",
+   "verwaist_seit": "2026-12-06"
   },
   {
    "id": "FB-P-01050",
@@ -10504,8 +10508,9 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Mercedes-Benz Sprinter Pritsche.md",
    "geburtsjahr": 2014,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Netze und alle Bereiche"
+   "status": "verwaist",
+   "rolle": "Netze und alle Bereiche",
+   "verwaist_seit": "2026-12-06"
   },
   {
    "id": "FB-P-01051",
@@ -10656,6 +10661,47 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Kundenservice der Stadtwerke"
+  },
+  {
+   "id": "FB-P-01066",
+   "seit": "2026-12-06",
+   "name": "Maelwyn Vallée",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Maelwyn Vallée.md",
+   "geburtsjahr": null,
+   "zeit": "1952–1952 (Jahreszahlen in den Fundstellen)",
+   "status": "verwaist",
+   "rolle": "Dann übernehmen die Werke die Abfuhr und beauftragen den Fuhrhalter Maelwyn Vallée (26), der mit zwei Pferdewagen durch ",
+   "verwaist_seit": "2026-12-06"
+  },
+  {
+   "id": "FB-P-01067",
+   "seit": "2026-12-06",
+   "name": "Clarisse Parent",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Clarisse Parent.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Die Ingenieurin Clarisse Parent baut flussabwärts der Stadt die Kläranlage im Außengebiet Süd, rund 200 × 150 m groß, un"
+  },
+  {
+   "id": "FB-P-01068",
+   "seit": "2026-12-06",
+   "name": "Seth McNeil",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Seth McNeil.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Erster Geschäftsführer wird Seth McNeil (heute 81)."
+  },
+  {
+   "id": "FB-P-01069",
+   "seit": "2026-12-06",
+   "name": "Maelwyn Vallée",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Maelwyn Vallée.md",
+   "geburtsjahr": null,
+   "zeit": "1952–1952 (Jahreszahlen in den Fundstellen)",
+   "status": "aktiv",
+   "rolle": "Dann übernehmen die Werke die Abfuhr und beauftragen den 26-jährigen Fuhrhalter Maelwyn Vallée, der mit zwei Pferdewagen"
   }
  ],
  "weltjahr": 2026,

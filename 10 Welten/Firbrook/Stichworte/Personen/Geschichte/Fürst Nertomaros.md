@@ -5,6 +5,7 @@ id: FB-P-00085
 welt: "[[Firbrook]]"
 aliases: ["Nertomaros", "FB-P-00085"]
 zeit: "1290–1320 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

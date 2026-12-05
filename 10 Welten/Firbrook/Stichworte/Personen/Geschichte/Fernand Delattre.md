@@ -5,6 +5,7 @@ id: FB-P-00070
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00070"]
 zeit: "1891–1906 (Jahreszahlen in den Fundstellen)"
+organisation: ["[[Stadtverwaltung Firbrook]]"]
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -22,7 +23,7 @@ Er holt den Baumeister Fernand Delattre aus dem Nordwesten ins Tal, und gegenüb
 - Für die vielen Gäste baut die Stadt Trinkhalle und Wandelhalle, das Brunnenhaus an der Quelle und das Kurhaus; Gärtnermeister Struan Kincaid gestaltet den Kurpark neu. 1903–1906 folgen gegenüber dem Nordtor des Parks das Kurhotel und an der Ategnatastraße die Stadtverwaltung, für die Bürgermeister Edmond Aubry den Baumeister Fernand Delattre holt.
 
 ## Verbunden mit
-- [[Edmond Aubry]] · [[Struan Kincaid]] · [[Ategnatastraße]]
+- [[Stadtverwaltung Firbrook]] · [[Edmond Aubry]] · [[Struan Kincaid]] · [[Ategnatastraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-62 · Stadtverwaltung · A]]

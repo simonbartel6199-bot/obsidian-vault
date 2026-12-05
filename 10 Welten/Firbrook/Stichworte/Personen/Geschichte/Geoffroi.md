@@ -5,6 +5,7 @@ id: FB-P-00095
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00095"]
 zeit: "1188–1200 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

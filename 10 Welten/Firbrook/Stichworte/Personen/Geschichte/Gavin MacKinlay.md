@@ -5,6 +5,7 @@ id: FB-P-00094
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00094"]
 zeit: "1864–1864 (Jahreszahlen in den Fundstellen)"
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]", "[[Stadtwerke]]"]
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Feuerwehr", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -22,7 +23,7 @@ Noch im selben Jahr gründet der Turnwart Gavin MacKinlay mit Bürgern und den M
 - Gründer und erster Kommandant ist der Turnwart Gavin MacKinlay (Geschichtsbuch, Kapitel 13) *(Gründungsdatum offen)*.
 
 ## Verbunden mit
-- 
+- [[Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-11 · Wasserturm · B]]

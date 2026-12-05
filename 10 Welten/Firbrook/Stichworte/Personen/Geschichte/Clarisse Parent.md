@@ -1,0 +1,26 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01067
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01067"]
+zeit:
+organisation: ["[[Stadtwerke]]"]
+quelle: ["Organisationsband_Stadtwerke"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Clarisse Parent
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Die Ingenieurin Clarisse Parent baut flussabwärts der Stadt die Kläranlage im Außengebiet Süd, rund 200 × 150 m groß, und legt das Kanalnetz der Stadt an sie an.
+
+## Stichworte
+- Die Ingenieurin Clarisse Parent baut flussabwärts der Stadt die Kläranlage im Außengebiet Süd, rund 200 × 150 m groß, und legt das Kanalnetz der Stadt an sie an.
+
+## Verbunden mit
+- [[Stadtwerke]]
+
+## Fundstellen
+- [[Organisationsband_Stadtwerke#1972 · Die Kläranlage]]

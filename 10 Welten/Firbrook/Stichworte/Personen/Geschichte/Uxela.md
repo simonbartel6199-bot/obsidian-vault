@@ -5,6 +5,7 @@ id: FB-P-00188
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00188"]
 zeit: "1290–1290 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

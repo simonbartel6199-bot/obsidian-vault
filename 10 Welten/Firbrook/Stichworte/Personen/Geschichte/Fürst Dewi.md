@@ -5,6 +5,7 @@ id: FB-P-00077
 welt: "[[Firbrook]]"
 aliases: ["Dewi", "FB-P-00077"]
 zeit: "1632–1968 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

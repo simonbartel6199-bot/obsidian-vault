@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00692"]
 alter: 26
 viertel: ["[[Kirchacker]]"]
-organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+organisation: ["[[Freiwillige Feuerwehr der Stadt]]", "[[Stadtwerke]]"]
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-26 Jahre · Brandmeisterin · Gruppenführerin. Seit 2016 dabei, 10 Jahre, mit 16 nach einem Tag der offenen Tür, Stufe 1, AL·EX 015 · Brandmeisterin, Motorkettensäge, Fachberaterin Strom und Energie · Kirchacker, Freiwillige Feuerwehr der Stadt
+26 Jahre · Brandmeisterin · Gruppenführerin. Seit 2016 dabei, 10 Jahre, mit 16 nach einem Tag der offenen Tür, Stufe 1, AL·EX 015 · Brandmeisterin, Motorkettensäge, Fachberaterin Strom und Energie · Kirchacker, Freiwillige Feuerwehr der Stadt, Stadtwerke
 
 ## Stichworte
 - Gruppenführerin
@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat beim Gruppenführerlehrgang jede Prüfung bestanden und sich auf dem Heimweg verfahren
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
+- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

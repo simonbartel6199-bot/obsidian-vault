@@ -5,6 +5,7 @@ id: FB-P-00022
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00022"]
 zeit: "1931–1931 (Jahreszahlen in den Fundstellen)"
+organisation: ["[[Firbrook HK]]"]
 quelle: ["Themenband_Vereine_und_Sport", "Vereinsbuch_Handball"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

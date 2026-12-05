@@ -5,6 +5,7 @@ id: FB-P-00109
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00109"]
 zeit: "1880–1881 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Buch_der_Menschen_Doerfer", "Gebaeudefuehrer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

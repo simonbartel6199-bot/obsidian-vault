@@ -5,6 +5,7 @@ id: FB-P-00021
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00021"]
 zeit:
+organisation: []
 quelle: ["Gebaeudefuehrer", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

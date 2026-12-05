@@ -5,6 +5,7 @@ id: FB-P-00048
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00048"]
 zeit: "1891–1911 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Gebaeudefuehrer", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

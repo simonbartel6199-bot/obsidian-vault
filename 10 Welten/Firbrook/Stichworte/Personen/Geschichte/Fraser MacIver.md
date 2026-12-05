@@ -5,6 +5,7 @@ id: FB-P-00075
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00075"]
 zeit: "1817–1817 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Geschichtsbuch", "Ortsband_Glenhaven", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

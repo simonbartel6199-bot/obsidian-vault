@@ -5,6 +5,7 @@ id: FB-P-00179
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00179"]
 zeit: "1895–1931 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Viertelband_West"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

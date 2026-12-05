@@ -5,6 +5,7 @@ id: FB-P-00129
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00129"]
 zeit:
+organisation: ["[[Firbrook Athletic 1900]]"]
 quelle: ["Geschichtsbuch", "Vereinsbuch_Fussball", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -24,7 +25,7 @@ In den 1920er-Jahren baut der Baumeister Leopold Malet, Sohn einer alten normann
 - Leopold Malet, dem Baumeister des Hufeisens
 
 ## Verbunden mit
-- [[Albert Peverel]]
+- [[Firbrook Athletic 1900]] · [[Albert Peverel]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Das Hufeisen (1920er)]]

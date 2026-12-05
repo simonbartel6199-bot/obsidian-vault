@@ -5,6 +5,7 @@ id: FB-P-00963
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00963"]
 zeit: "1962–1968 (Jahreszahlen in den Fundstellen)"
+organisation: ["[[Stadtwerke]]"]
 quelle: ["Gebaeudefuehrer", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -20,7 +21,7 @@ Donald MacGillebride, Archies Enkel, schließt die Schieber zum letzten Mal.
 - 1962 geht das Wasserwerk am Hang an der Ategnatastraße in Betrieb; es hält den Druck mit Pumpen, und Donald MacGillebride, Archies Enkel, schließt am Wasserturm die Schieber zum letzten Mal. 1968 baut die Ingenieurin Gwladys Penry das Kraftwerk zum Heizkraftwerk um.
 
 ## Verbunden mit
-- [[Gwladys Penry]] · [[Ategnatastraße]]
+- [[Stadtwerke]] · [[Gwladys Penry]] · [[Ategnatastraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-11 · Wasserturm · B]]

@@ -5,6 +5,7 @@ id: FB-P-00106
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00106"]
 zeit: "1868–1968 (Jahreszahlen in den Fundstellen)"
+organisation: ["[[Stadtwerke]]"]
 quelle: ["Gebaeudefuehrer", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -21,7 +22,7 @@ Die Ingenieurin Gwladys Penry baut die Anlage zum Heizkraftwerk mit Fernwärme f
 - 1962 geht das Wasserwerk am Hang an der Ategnatastraße in Betrieb; es hält den Druck mit Pumpen, und Donald MacGillebride, Archies Enkel, schließt am Wasserturm die Schieber zum letzten Mal. 1968 baut die Ingenieurin Gwladys Penry das Kraftwerk zum Heizkraftwerk um.
 
 ## Verbunden mit
-- [[Euan MacNicol]] · [[Glenys Paynel]] · [[Donald MacGillebride]] · [[Ategnatastraße]]
+- [[Stadtwerke]] · [[Euan MacNicol]] · [[Glenys Paynel]] · [[Donald MacGillebride]] · [[Ategnatastraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-45 · Heizkraftwerk · B]]

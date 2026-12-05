@@ -5,6 +5,7 @@ id: FB-P-00027
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00027"]
 zeit: "1868–1874 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

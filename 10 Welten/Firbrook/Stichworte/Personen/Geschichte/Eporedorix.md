@@ -5,6 +5,7 @@ id: FB-P-00067
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00067"]
 zeit: "1000–2000 (Jahreszahlen in den Fundstellen)"
+organisation: []
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Ortsband_Neelville", "Ortsnamenregister", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
