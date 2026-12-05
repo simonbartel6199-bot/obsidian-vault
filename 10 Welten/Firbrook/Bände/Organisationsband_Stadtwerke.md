@@ -132,7 +132,7 @@ Unter der Geschäftsführung stehen der **kaufmännische Bereich** und fünf **t
 Dazu kommen rund **15 Auszubildende**. Der Bauhof ist mit gut 1,5 Stellen je 1.000 Einwohner des Tals stärker besetzt als im Flachland, weil Winterdienst und Gebirge es verlangen.
 
 
-## 4 · Standorte *(Entwurf)*
+## 4 · Standorte
 
 Alle Anlagen liegen außerhalb der bebauten Stadt, bis auf den Wasserturm in der Neustadt.
 
