@@ -595,3 +595,5 @@ Ketten ab drei Nummern, die keiner Straße zugeordnet werden konnten. Teils fehl
 | Stadt | 13514, 9371 | 35–39 | 3 | Burgweg (122 m) |
 | Stadt | 13637, 12574 | 40–46 | 4 | Bjarnasonweg (295 m) |
 | Stadt | 13879, 11262 | 20–26 | 4 | Dónalsplatz (316 m) |
+
+**Nachtrag 05.12.2026:** MacCorquodalestraße (die drei Straßen um das Schulzentrum, ca. 0,86 km, Nummern 1–51 ungerade, 41 = Jugendzentrum) und Netzgasse (südlich der weißen Kirche nach Westen, ca. 0,45 km) auf der Karte beschriftet und hier nachgetragen; Verlauf aus der Karte gemessen. Netzgasse: Zuordnung der Nummern 27–35 und 57–67 unsicher (Nachbarketten). Schulzentrum als Ganzes: Sveinssonstraße 7 (Nummer mitten auf dem Gelände).
