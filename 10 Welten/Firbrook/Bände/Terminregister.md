@@ -6,7 +6,7 @@
 
 **Felder je Eintrag:** Termin · Rahmen (ungefähr, wenn es schon einen gibt) · Ort · Ausrichter · Fundstelle. **Daten werden noch nicht gesetzt**; Terminart (formelbasiert, fest, beweglich, lose) und Formel folgen mit dem Terminkalender.
 
-**Kennzeichnung:** *(offen)* = noch kein Rahmen oder kein Ausrichter. **Abkürzungen der Fundstellen:** GF = Gebäudeführer · BWB = Bauwerksbuch · SB = Stadtband · NK = Natur-und-Klimaband · GK = Gestaltungskatalog · SL = Sammelliste · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst.
+**Kennzeichnung:** *(offen)* = noch kein Rahmen oder kein Ausrichter. **Abkürzungen der Fundstellen:** GF = Gebäudeführer · BWB = Bauwerksbuch · SB = Stadtband · NK = Natur-und-Klimaband · GK = Gestaltungskatalog · SL = Sammelliste · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · OB SW = Organisationsband Stadtwerke.
 
 **Beschreibungen stehen nicht hier**, sondern in der Fundstelle (Leitfaden Register und Chroniken, Abschnitt 2 und 5).
 
@@ -264,6 +264,7 @@
 | Erntewagenfest: der erste Erntewagen wird bekränzt durch die Stadt gefahren, seit 1817 | Herbst *(Tag offen)* | Stadt | *(offen)* | Geschichtsbuch 13, Stadtbuch, Themenband Nahverkehr 9 |
 | Jahreshauptübung der Feuerwehr | 3. Samstag im September, 14:00 | wechselndes Objekt | Feuerwehr | OB Fw 11 |
 | Tag der offenen Tür der Feuerwehr | 1. Sonntag im Oktober, 10:00–17:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 11 |
+| Tag der offenen Tür im Heizkraftwerk *(Entwurf)* | *(offen)* | Heizkraftwerk, Isabeaustraße 31 | Stadtwerke | OB SW 1, 8 |
 | Martinsfeuer und Martinsumzug | 11. November ab 17:00 | jährlich wechselnd Stadtplatz und Burg | Stadt; abgesichert von der Feuerwehr | OB Fw 11 |
 | Lichter an den Pestgräbern von 1566 | Allerseelen, 2. November, abends | Kirchacker, Kirchhof der Feldkirche | Leute von Kirchacker | Viertelband Kirchacker 2 |
 | Jahreshauptversammlung der Feuerwehr | 4. Freitag im November, 19:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 11 |

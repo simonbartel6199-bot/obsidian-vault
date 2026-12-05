@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kap. 1
 
 ## Verbunden mit
-- [[Stadtwerke]]
+- [[Stadtwerke]] · [[Tag der offenen Tür im Heizkraftwerk]]
 
 ## Fundstellen
 - [[Organisationsband_Stadtwerke#1 · Überblick, Träger und Finanzierung]]

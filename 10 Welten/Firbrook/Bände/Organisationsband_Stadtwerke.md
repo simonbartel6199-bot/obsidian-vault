@@ -255,7 +255,7 @@ Die Stadtwerke bilden selbst aus, rund **15 Auszubildende** in sechs Berufen:
 
 Einer von ihnen ist **Fionn Byrne** (21) in den Netzen. Nach der Ausbildung führt der Weg über einige Jahre Praxis zur Meisterschule oder Technikerschule; daraus kommen die Meisterinnen und Meister der Gruppen und die Schichtleitungen. Die Leitungen der Bereiche haben studiert oder sind über den Meister aufgestiegen. Fahrerinnen und Fahrer kommen oft als Quereinsteiger und machen den Führerschein C auf Kosten der Stadtwerke.
 
-## 8 · Nachwuchs *(Entwurf)*
+## 8 · Nachwuchs
 
 ### Schule und Praktikum
 
