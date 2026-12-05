@@ -48,3 +48,4 @@
 | Geschichte des Rettungsdienstes kürzer als 25 Zeilen | `Organisationsband_Rettungsdienst.md`, Kapitel 2 | Umfang 25 bis 60 Zeilen (`Leitfaden Organisationsband.md`, Abschnitt 5) | der Rettungsdienst steht im Kanon erst seit der Rückkehr der Malteser mit Namen | 27.11.2026 |
 | HLF 20 (1/46-1) mit Staffelkabine, Besatzung 1/5 | `Fuhrparkdokument_Feuerwehr.md`, 1/46-1 | DIN 14530-27: Besatzung 1/8 | so im Datenblatt des Vorbildfahrzeugs | 03.12.2026 |
 | LF 10 (1/44-1) mit zwei Pressluftatmern in der Kabine | `Fuhrparkdokument_Feuerwehr.md`, 1/44-1 | Mindestbeladung LF 10: vier Atemschutzgeräte | so im Datenblatt des Vorbildfahrzeugs | 03.12.2026 |
+| Reale Bandnamen (Elevation Worship, Hillsong, Bethel Music) im Kanon | `Themenband_Kirchen_und_Glaube.md`, Kapitel 9 | reale Namen nur im Vorbildband | die Band der Freien evangelischen Gemeinde spielt ausdrücklich deren Lieder (Auftraggeber) | 05.12.2026 |
