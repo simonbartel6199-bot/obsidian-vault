@@ -57,6 +57,8 @@ Weihnachtsmarkt der Stadt
   - [[Organisationsband_Stadtverwaltung#6 · Personal]]
   - [[Organisationsband_Stadtverwaltung#9 · Abläufe]]
   - [[Organisationsband_Stadtverwaltung#10 · Belastung und Nachsorge]]
+- [[Organisationsband_Stadtwerke]]
+  - [[Organisationsband_Stadtwerke#1899–1900 · Das Licht]]
 - [[Stadtbuch]]
   - [[Stadtbuch#1862 bis 1910 · Kurort, Bahn und Gründerzeit]]
   - [[Stadtbuch#Im Jahreslauf]]

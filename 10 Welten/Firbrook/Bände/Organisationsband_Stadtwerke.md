@@ -24,7 +24,7 @@
 | **Gründung** | **1868** mit dem Wasserturm und dem Pumpwerk am Fluss von Glenys Paynel; 1899 kommt das Kraftwerk von Euan MacNicol hinzu, 1962 das Wasserwerk, 1968 der Umbau zum Heizkraftwerk durch Gwladys Penry (Kapitel 2) |
 | **Leitung** | **Gwenaëlle McCarthy** (54), Geschäftsführerin, Ingenieurin für Energietechnik, seit 2011 bei den Stadtwerken, seit 2019 an der Spitze; Vertretung mit Kapitel 3 |
 
-**Gwenaëlle McCarthy.** Am ersten Adventssonntag legt sie auf dem Markt mit MacNicols Hebel von 1900 die Weihnachtsbeleuchtung um und holt dafür jedes Jahr ein Kind aus der Stadt nach vorn.
+**Gwenaëlle McCarthy.** *(Entwurf)* Am Tag der offenen Tür im Heizkraftwerk führt sie selbst durch die Hallen und lässt jedes Kind einmal den Dampfpfeifenzug von 1899 ziehen.
 
 ---
 
@@ -38,9 +38,9 @@ Nach dem Speicherbrand von 1862 fehlt den Spritzen der Druck. Gavin MacKinlay, d
 
 ### 1899–1900 · Das Licht
 
-1899 baut die Stadt das Kraftwerk aus rotem Backstein an der Isabeaustraße (ST-45). Der Ingenieur **Euan MacNicol** verlegt die Leitungen bis in die Altstadt, und Wasserwerk und Kraftwerk werden zu den **Städtischen Werken** zusammengelegt. Am ersten Adventssonntag 1900 legt MacNicol auf dem Markt den Hebel um, und die ersten elektrischen Lampen des Tals gehen an. Im selben Jahr ersetzt eine elektrische Pumpe am Turm das Pumpwerk am Fluss.
+1899 baut die Stadt das Kraftwerk aus rotem Backstein an der Isabeaustraße (ST-45). Der Ingenieur **Euan MacNicol** verlegt die Leitungen bis in die Altstadt, und Wasserwerk und Kraftwerk werden zu den **Städtischen Werken** zusammengelegt. Am ersten Adventssonntag 1900 gehen über dem Weihnachtsmarkt die ersten elektrischen Lampen des Tals an. Im selben Jahr ersetzt eine elektrische Pumpe am Turm das Pumpwerk am Fluss.
 
-**Was das bedeutet:** MacNicols Hebel wird jedes Jahr am ersten Adventssonntag auf dem Markt aufgebaut, und die Leitung der Stadtwerke legt ihn um.
+**Was das bedeutet:** *(Entwurf)* Seitdem beginnt der Weihnachtsmarkt mit dem Einschalten der Lichter, und das Licht der Altstadt kommt von den Stadtwerken.
 
 ### 1931 · Die Müllabfuhr
 
