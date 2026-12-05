@@ -24,7 +24,7 @@
 | **Spitzname** | die Eisenbahner |
 | **Gegründet** | 1900 von Ruairidh MacLachlan |
 | **Liga** | National Football League (NFL), geschlossene Liga, siehe Ligenband; in den 2000ern nachgerückt, als ein anderer Verein seine Lizenz abgab |
-| **Spielstätte** | Stadion am Ostrand von Kirchacker, rund 37.700 Plätze (ST-41), Maletstraße 2 |
+| **Spielstätte** | Firwaterstadion *(Entwurf)* am Ostrand von Kirchacker, rund 37.700 Plätze (ST-41), Maletstraße 2 |
 | **Farben** | Rot #bb0000, Grau #666666, Schwarz #000000, Dunkelrot #70071c, Leuchtrot #ed0404 |
 | **Wappen** | Oval mit Laterne und Gleis, siehe Kapitel 3 |
 | **Motto** | „Dìleas gu Bràth“ (gälisch: „Treu für immer“), siehe Kapitel 3 |

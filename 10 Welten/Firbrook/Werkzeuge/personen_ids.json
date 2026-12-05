@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1038,
+ "naechste": 1039,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -10376,6 +10376,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Vorsitz"
+  },
+  {
+   "id": "FB-P-01038",
+   "seit": "2026-12-05",
+   "name": "Rosalie Bouchard",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Rosalie Bouchard.md",
+   "geburtsjahr": 1960,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Legende"
   }
  ],
  "weltjahr": 2026,

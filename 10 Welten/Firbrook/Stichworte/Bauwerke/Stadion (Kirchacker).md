@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 Baujahre 1920er, Ausbau 2000er · Bau in Form eines Rechtecks mit gerundeten Ecken mit neoklassizistischer Fassade aus hohen Rundbogenarkaden in hellem Kalkstein über Stahlbeton; eine steile Schüssel bis zu einem schmalen Umgang am oberen Rand, dahinter im Süden der Pressebau, im Norden die Logen unter der Fassadenkante, denen der Umgang als Terrasse dient; rundes Atrium in rotem Sandstein, neogotisch, mit einer Pforte aus zwei Pfeilern als Haupteingang; vier freistehende Tragmasten; über den Rängen ein schwebendes, durchsichtiges und beleuchtbares Hängedach aus ETFE an den Spitzen der Masten · Kirchacker, am Ostrand der bebauten Stadt, Längsachse von West nach Ost, Haupteingang nach Westen zur Festwiese · Maletstraße 2
 
 ## Stichworte
+- Name: Firwaterstadion, nach dem Fluss der Stadt
 - 1920er · das Hufeisen: Der Verein baut mit seinen Mitgliedern die Ränge als Hufeisen, zur Ostseite offen, mit den Arkaden aus Kalkstein, dem Atrium und der Pforte.
 - 2000er · der Ausbau: Nach dem Nachrücken in die National Football League wird das Hufeisen in der Ostkurve zur Schüssel geschlossen, mit der Stehtribüne und der Glasfront; dazu kommen Pressebau, Logen Nord, die vier Tragmasten und das Dach.
 - Gelände: ca. 370 × 300 m, mit Einfriedung und innerem Umlauf; Vorplätze im Westen 50 m als Hauptvorplatz an der Festwiese, sonst 30 m.
@@ -32,7 +33,6 @@ Baujahre 1920er, Ausbau 2000er · Bau in Form eines Rechtecks mit gerundeten Eck
 - Dach: Über den Rängen schwebt ein Ring in der Form des Stadions aus durchsichtigen ETFE-Kissen, der an Seilen von den Spitzen der vier Tragmasten hängt und das Stadion sonst nirgends berührt.
 - Fassade: Ringsum läuft heller Kalkstein über dem Stahlbeton, in einer Reihe hoher Rundbogenarkaden über die ganze Höhe, die der Form des Stadions folgt.
 - Bögen: 60 Rundbögen von ca. 9,5 m Weite auf Pfeilern von ca. 2,6 m mit vorgelegten Doppelpilastern, im Abstand von ca. 12,1 m.
-- Beleuchtete Pfeiler: Zwischen den Bögen sind die Pfeiler beleuchtet.
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Firbrook Athletic 1900]] · [[Maletstraße]] · [[St.-Patrick's-Spiel]] · [[Weihnachtsspiel]] · [[Whiteout Game]]

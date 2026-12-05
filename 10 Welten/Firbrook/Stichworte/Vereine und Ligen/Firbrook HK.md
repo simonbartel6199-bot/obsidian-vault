@@ -27,11 +27,12 @@ Handballverein aus der Fischerwiek; die Frauen sind ein Spitzenteam der obersten
 ## Verbunden mit
 - [[Fischerwiek]] · [[Astrid Momsen]] · [[Bente Kjeldsen]] · [[IK Skarvik]] · [[Lucia-Spiel]]
 
-## Personen (50)
+## Personen (51)
 - [[Sindre Bakken]] (29) · Rückraum links
 - [[Sanne Bakker]] (25) · Niederländerin
 - [[Keno Behrens]] (20) · Linksaußen
 - [[Annika Berg]] (30) · Schwedin
+- [[Rosalie Bouchard]] (66) · Legende
 - [[Lasse Boysen]] (26) · Kreis
 - [[Lena Brandt]] (27) · Deutsche
 - [[Thea Carstens]] (20) · aus Klosterbrunn

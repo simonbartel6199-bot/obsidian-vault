@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus Metallpaneelen in Silber und Schwarz (vorläufig), Längsseiten mit LED-Fassade, Glasfronten zum Schieben an den Rundungen, die ganze Schüssel im Boden, freistehendes Dach aus klaren ETFE-Folienkissen auf einem Seilnetz über eigenen Stützen · Unterstadt, in der Mitte des Arenaparks, Längsachse von West nach Ost · MacIlwraithstraße 1
 
 ## Stichworte
+- Name: Rosalie-Bouchard-Arena, nach Rosalie Bouchard, der Kapitänin der ersten Meistermannschaft des Firbrook HK
 - 1970er · Die alte Halle: An dieser Stelle steht die Mehrzweckhalle mit Eisfläche.
 - 2022–2025 · Die Arena: Stadt und Vereine bauen an ihrer Stelle die Arena, ohne große Reden, weil es nötig ist.
 - Heute: Spielstätte für Eishockey und Handball, dazu Konzerte, Theater und Messen.
@@ -32,10 +33,9 @@ Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus Metallpaneelen in 
 - Das Dach: Das Dach ist ein eigener Bau: Es ruht auf zwölf Stützen, die außerhalb der Wände in der Einlasszone stehen, je sechs an den Längsseiten ca. 6–9 m vor der Wand, keine vor den Rundungen, sodass die Glasfronten frei bleiben, alle innerhalb der …
 - Der Innenraum: Die Ränge umschließen die Fläche ringsum ohne Lücke.
 - Glasboden: Den Innenraum deckt fest ein Glasboden ASB LumiFlex, gehärtetes Sicherheitsglas über einer vollflächigen LED-Fläche.
-- Eis: Nur für Eishockey liegt Eis auf dem Glasboden, sonst nicht.
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Firbrook HK]] · [[Ailsa Ramsden]] · [[MacIlwraithstraße]] · [[Lucia-Spiel]]
+- [[Unterstadt]] · [[Firbrook HK]] · [[Ailsa Ramsden]] · [[Rosalie Bouchard]] · [[MacIlwraithstraße]] · [[Lucia-Spiel]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

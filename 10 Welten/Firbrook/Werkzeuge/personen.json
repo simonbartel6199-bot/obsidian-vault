@@ -15421,6 +15421,21 @@
   "art": "tabelle"
  },
  {
+  "name": "Rosalie Bouchard",
+  "alter": 66,
+  "rolle": "Legende",
+  "text": "",
+  "band": "Vereinsbuch_Handball",
+  "abschnitt": "Rekorde",
+  "kopf": [
+   "Vereinsbuch Firbrook HK",
+   "Kapitel 11 · Erfolge und Rekorde",
+   "Rekorde"
+  ],
+  "zeile": 334,
+  "art": "zelle"
+ },
+ {
   "name": "Torben Kjær",
   "alter": 49,
   "rolle": "Cheftrainer",
@@ -15432,7 +15447,7 @@
    "Kapitel 13 · Die Männer",
    "Trainerstab"
   ],
-  "zeile": 378,
+  "zeile": 379,
   "art": "tabelle"
  },
  {
@@ -15447,7 +15462,7 @@
    "Kapitel 13 · Die Männer",
    "Trainerstab"
   ],
-  "zeile": 379,
+  "zeile": 380,
   "art": "tabelle"
  },
  {
@@ -15462,7 +15477,7 @@
    "Kapitel 13 · Die Männer",
    "Trainerstab"
   ],
-  "zeile": 380,
+  "zeile": 381,
   "art": "tabelle"
  },
  {
@@ -15477,7 +15492,7 @@
    "Kapitel 13 · Die Männer",
    "Trainerstab"
   ],
-  "zeile": 381,
+  "zeile": 382,
   "art": "tabelle"
  },
  {
@@ -15492,7 +15507,7 @@
    "Kapitel 13 · Die Männer",
    "Kader"
   ],
-  "zeile": 389,
+  "zeile": 390,
   "art": "tabelle"
  },
  {
@@ -15507,7 +15522,7 @@
    "Kapitel 13 · Die Männer",
    "Kader"
   ],
-  "zeile": 390,
+  "zeile": 391,
   "art": "tabelle"
  },
  {
@@ -15522,7 +15537,7 @@
    "Kapitel 13 · Die Männer",
    "Kader"
   ],
-  "zeile": 391,
+  "zeile": 392,
   "art": "tabelle"
  },
  {
@@ -15537,7 +15552,7 @@
    "Kapitel 13 · Die Männer",
    "Kader"
   ],
-  "zeile": 392,
+  "zeile": 393,
   "art": "tabelle"
  },
  {
@@ -15552,7 +15567,7 @@
    "Kapitel 13 · Die Männer",
    "Kader"
   ],
-  "zeile": 393,
+  "zeile": 394,
   "art": "tabelle"
  },
  {
@@ -15567,7 +15582,7 @@
    "Kapitel 13 · Die Männer",
    "Kader"
   ],
-  "zeile": 394,
+  "zeile": 395,
   "art": "tabelle"
  },
  {
@@ -15582,7 +15597,7 @@
    "Kapitel 13 · Die Männer",
    "Kader"
   ],
-  "zeile": 395,
+  "zeile": 396,
   "art": "tabelle"
  },
  {
@@ -15597,7 +15612,7 @@
    "Kapitel 13 · Die Männer",
    "Kader"
   ],
-  "zeile": 396,
+  "zeile": 397,
   "art": "tabelle"
  },
  {
@@ -15612,7 +15627,7 @@
    "Kapitel 13 · Die Männer",
    "Kader"
   ],
-  "zeile": 397,
+  "zeile": 398,
   "art": "tabelle"
  },
  {
@@ -15627,7 +15642,7 @@
    "Kapitel 13 · Die Männer",
    "Kader"
   ],
-  "zeile": 398,
+  "zeile": 399,
   "art": "tabelle"
  },
  {
@@ -15642,7 +15657,7 @@
    "Kapitel 13 · Die Männer",
    "Kader"
   ],
-  "zeile": 399,
+  "zeile": 400,
   "art": "tabelle"
  },
  {
@@ -15657,7 +15672,7 @@
    "Kapitel 13 · Die Männer",
    "Kader"
   ],
-  "zeile": 400,
+  "zeile": 401,
   "art": "tabelle"
  },
  {
@@ -15672,7 +15687,7 @@
    "Kapitel 13 · Die Männer",
    "Kader"
   ],
-  "zeile": 401,
+  "zeile": 402,
   "art": "tabelle"
  },
  {
@@ -15687,7 +15702,7 @@
    "Kapitel 13 · Die Männer",
    "Kader"
   ],
-  "zeile": 402,
+  "zeile": 403,
   "art": "tabelle"
  },
  {
@@ -15702,7 +15717,7 @@
    "Kapitel 13 · Die Männer",
    "Kader"
   ],
-  "zeile": 403,
+  "zeile": 404,
   "art": "tabelle"
  },
  {
@@ -15717,7 +15732,7 @@
    "Kapitel 13 · Die Männer",
    "Kader"
   ],
-  "zeile": 404,
+  "zeile": 405,
   "art": "tabelle"
  },
  {
@@ -15732,7 +15747,7 @@
    "Kapitel 13 · Die Männer",
    "Kader"
   ],
-  "zeile": 405,
+  "zeile": 406,
   "art": "tabelle"
  },
  {
@@ -15747,7 +15762,7 @@
    "Kapitel 13 · Die Männer",
    "Kader"
   ],
-  "zeile": 406,
+  "zeile": 407,
   "art": "tabelle"
  },
  {

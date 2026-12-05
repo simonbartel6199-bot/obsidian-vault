@@ -2952,6 +2952,8 @@ Zusammen stehen in Zwinger, Hof und Vorburg **ca. 60** Bäume.
 
 **Adresse:** MacIlwraithstraße 1
 
+**Name:** Rosalie-Bouchard-Arena, nach Rosalie Bouchard, der Kapitänin der ersten Meistermannschaft des Firbrook HK *(Entwurf)*
+
 **Geschichte**
 - **1970er · Die alte Halle:** An dieser Stelle steht die Mehrzweckhalle mit Eisfläche.
 - **2022–2025 · Die Arena:** Stadt und Vereine bauen an ihrer Stelle die Arena, ohne große Reden, weil es nötig ist. Der Rat bringt die Vereine an einen Tisch, die Architektin Ailsa Ramsden plant die Schüssel im Boden; in den Vitrinen hinter der Holzwand steht die Geschichte beider Vereine.
@@ -3276,6 +3278,8 @@ Die kleine Halle hat ein Becken von **12,5 × 8 m** mit wärmerem Wasser, ein fl
 *Baujahre 1920er, Ausbau 2000er · Bau in Form eines Rechtecks mit gerundeten Ecken mit neoklassizistischer Fassade aus hohen Rundbogenarkaden in hellem Kalkstein über Stahlbeton; eine steile Schüssel bis zu einem schmalen Umgang am oberen Rand, dahinter im Süden der Pressebau, im Norden die Logen unter der Fassadenkante, denen der Umgang als Terrasse dient; rundes Atrium in rotem Sandstein, neogotisch, mit einer Pforte aus zwei Pfeilern als Haupteingang; vier freistehende Tragmasten; über den Rängen ein schwebendes, durchsichtiges und beleuchtbares Hängedach aus ETFE an den Spitzen der Masten · Kirchacker, am Ostrand der bebauten Stadt, Längsachse von West nach Ost, Haupteingang nach Westen zur Festwiese · Maletstraße 2*
 
 **Adresse:** Maletstraße 2
+
+**Name:** Firwaterstadion, nach dem Fluss der Stadt *(Entwurf)*
 
 **Bauzeiten.**
 - **1920er · das Hufeisen:** Der Verein baut mit seinen Mitgliedern die Ränge als Hufeisen, zur Ostseite offen, mit den Arkaden aus Kalkstein, dem Atrium und der Pforte.
