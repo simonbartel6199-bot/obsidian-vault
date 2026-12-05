@@ -20,14 +20,16 @@ hinter dem Kurhotel zum Nordtor des Kurparks
 - Name nach: bleibt
 
 ## Verbunden mit
-- [[Klosterbrunn]]
+- [[Klosterbrunn]] · [[Kuranlage (Klosterbrunn)]] · [[Kurhotel (Klosterbrunn)]]
 
 ## Fundstellen
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#1 · Überblick]]
   - [[Viertelband_Nordwest#Die Straßen]]
   - [[Viertelband_Nordwest#8 · Gefahrenabwehr]]
+  - [[Viertelband_Nordwest#Adressen]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-58 · Kurpark · B]]
+  - [[Gebaeudefuehrer#ST-59 · Kuranlage · A]]
   - [[Gebaeudefuehrer#ST-60 · Kurhotel · A]]
   - [[Gebaeudefuehrer#Lageplan_Kurpark.svg]]

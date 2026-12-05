@@ -418,9 +418,9 @@ Die **Wache Nordwest** liegt mitten in Klosterbrunn am Aubry-Ring; sie erreicht 
 | Wache Nordwest (ST-53) | Aubry-Ring 140 |
 | Hauptfriedhof (ST-32) | Haworthstraße 2 |
 | Leichtathletikstadion | Ategnatastraße 31 |
-| Kurhotel (ST-60) | Fionnánring 66 |
-| Kuranlage (ST-59) | Fionnánring 70 |
-| Kurpark (ST-58) | Fionnánring 68 |
+| Kurhotel (ST-60) | Kurstraße 1 *(Entwurf)* |
+| Kuranlage (ST-59) | Kurstraße 3 *(Entwurf)* |
+| Kurpark (ST-58) | Kurstraße 2 *(Entwurf)* |
 | Luftrettungsstation | Fionnánring 94 |
 | Friedhofsgärtnerei Radcliffe | Haworthstraße 4 |
 | Steinmetz Haworth | Haworthstraße 1 |

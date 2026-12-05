@@ -2282,7 +2282,7 @@ Adresse: Islastraße 1.
 
 ### ST-58 · Kurpark · **B**
 
-*Baujahre 1834 (Badegarten), 1894–1898 (Park) · Kurpark der Belle Époque, vorne regelmäßig, hinten frei wie eine Landschaft · Klosterbrunn, vor dem Westrand der Stadt, ca. x 9.700–9.875 · y 9.480–9.740 · Fionnánring 68*
+*Baujahre 1834 (Badegarten), 1894–1898 (Park) · Kurpark der Belle Époque, vorne regelmäßig, hinten frei wie eine Landschaft · Klosterbrunn, vor dem Westrand der Stadt, ca. x 9.700–9.875 · y 9.480–9.740 · Kurstraße 2 *(Entwurf)**
 
 *Lageplan: `Lageplan_Kurpark.svg`, Erzeugungsskript im Anhang „Grafikquellen“ · 3D-Modell: Artefakt „Kuranlage im Kurpark“*
 
@@ -2329,9 +2329,9 @@ Innen Notenpulte aus Gusseisen und eine Holzdecke in Blau mit goldenen Sternen.
 
 ### ST-59 · Kuranlage · **A**
 
-*Baujahre 1834 (Badehaus), 1892–1895 (Trinkhalle mit Wandelhalle), 1895 (Brunnenhaus an der Quelle), 1898–1902 (Kurhaus) · Klassizismus (Badehaus) und Belle Époque (Trinkhalle, Kurhaus); heller Kalkstein über Granit, Gusseisen und Glas, Kuppeln aus Kupfer, Gold, Majolika und Mosaik · Klosterbrunn, im Kurpark (ST-58); das Brunnenhaus oben am Hang an der Quelle · Fionnánring 70*
+*Baujahre 1834 (Badehaus), 1892–1895 (Trinkhalle mit Wandelhalle), 1895 (Brunnenhaus an der Quelle), 1898–1902 (Kurhaus) · Klassizismus (Badehaus) und Belle Époque (Trinkhalle, Kurhaus); heller Kalkstein über Granit, Gusseisen und Glas, Kuppeln aus Kupfer, Gold, Majolika und Mosaik · Klosterbrunn, im Kurpark (ST-58); das Brunnenhaus oben am Hang an der Quelle · Kurstraße 3 *(Entwurf)**
 
-**Adresse:** Fionnánring 70
+**Adresse:** Kurstraße 3 *(Entwurf)*
 
 *Lageplan: `Lageplan_Kurpark.svg`, Erzeugungsskript im Anhang „Grafikquellen“ · 3D-Modell: Artefakt „Kuranlage im Kurpark“*
 
@@ -2506,9 +2506,9 @@ Ein Rundtempel von Ø **8 m** auf **drei** Stufen, mit **acht** ionischen Säule
 
 ### ST-60 · Kurhotel · **A**
 
-*Baujahre 1903–1906 · Grandhotel der Belle Époque, heller Kalkstein über Granit, Mansarddach aus Schiefer, Kuppelhauben aus Kupfer, Gold und Majolika · Klosterbrunn, an der Kurstraße gegenüber dem Nordtor des Kurparks · Fionnánring 66*
+*Baujahre 1903–1906 · Grandhotel der Belle Époque, heller Kalkstein über Granit, Mansarddach aus Schiefer, Kuppelhauben aus Kupfer, Gold und Majolika · Klosterbrunn, an der Kurstraße gegenüber dem Nordtor des Kurparks · Kurstraße 1 *(Entwurf)**
 
-**Adresse:** Fionnánring 66
+**Adresse:** Kurstraße 1 *(Entwurf)*
 
 *Lageplan: `Lageplan_Kurpark.svg`, Erzeugungsskript im Anhang „Grafikquellen“ · 3D-Modell: Artefakt „Kurhotel am Kurpark“*
 

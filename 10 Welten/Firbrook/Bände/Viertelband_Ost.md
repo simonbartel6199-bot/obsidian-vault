@@ -404,7 +404,7 @@ Der **Rettungsdienst** kommt aus Klosterbrunn, der **Katastrophenschutz** mit de
 | Festwiese mit Monument (ST-56) | Maletstraße 1 |
 | Feldkirche (ST-43) | Eannaplatz 1 |
 | Medizinisches Versorgungszentrum mit Apotheke | Aubry-Ring 304 |
-| Pflegeheim | Aubry-Ring 310 |
+| Pflegeheim | Feldrainweg 27a *(Entwurf)* |
 | Grundschule Kirchacker | Atepomarosstraße 21 |
 | Kita | Bjarnasonweg 39 |
 | Kita | Atepomarosstraße 44 |

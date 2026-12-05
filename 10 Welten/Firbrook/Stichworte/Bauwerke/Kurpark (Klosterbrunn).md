@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1834 (Badegarten), 1894–1898 (Park) · Kurpark der Belle Époque, vorne regelmäßig, hinten frei wie eine Landschaft · Klosterbrunn, vor dem Westrand der Stadt, ca. x 9.700–9.875 · y 9.480–9.740 · Fionnánring 68
+Baujahre 1834 (Badegarten), 1894–1898 (Park) · Kurpark der Belle Époque, vorne regelmäßig, hinten frei wie eine Landschaft · Klosterbrunn, vor dem Westrand der Stadt, ca. x 9.700–9.875 · y 9.480–9.740 · Kurstraße 2 *(Entwurf)
 
 ## Stichworte
 - 1834 · Der Badegarten: Der Badearzt Osian Lovel legt am Badehaus einen kleinen Garten an.
@@ -31,7 +31,7 @@ Baujahre 1834 (Badegarten), 1894–1898 (Park) · Kurpark der Belle Époque, vor
 - Licht: Abends warmweiß an Allee, Parterre und Pavillon; im Winter Lichterketten in den Linden.
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Osian Lovel]] · [[Struan Kincaid]] · [[Kuranlage (Klosterbrunn)]] · [[Kurhotel (Klosterbrunn)]] · [[Fionnánring]] · [[Kurkonzert]]
+- [[Klosterbrunn]] · [[Osian Lovel]] · [[Struan Kincaid]] · [[Kuranlage (Klosterbrunn)]] · [[Kurhotel (Klosterbrunn)]] · [[Kurstraße]] · [[Kurkonzert]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

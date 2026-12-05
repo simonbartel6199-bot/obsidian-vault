@@ -42,14 +42,7 @@ Geprüft am 05.12.2026 mit Kartenausschnitten. Große Anlagen tragen ihre Nummer
 
 **Passt (Nummer steht auf der Karte am Gebäude):** Am Betriebshof 2 (Bauhof) und 5 (Straßenbahn-Betriebshof), Ategnatastraße 31 (Leichtathletikstadion), Burgweg 2 (Burg, ST-34), Eisenbahnerweg 1 (Trainingszentrum, ST-64), Herluinstraße 109 (Tankstelle an der Südachse südlich von Gartenfeld), MacIlwraithstraße 1 (Arena, ST-35) und 5 (Freibad), Sveinssonstraße 7 (Schulzentrum, ST-27), Salzstraße 2 (Gasthaus an der Salzbrücke, rund 70 m östlich der Brücke). Ategnatastraße 43 im Stadtband ist keine Adresse, sondern eine Häuserzahl.
 
-**Rückfragen an Simon (offen):**
-
-| Adresse | Band | Befund auf der Karte |
-|---|---|---|
-| Fionnánring 66, 68, 70 (Kurhotel, Kurpark, Kuranlage) | Gebäudeführer, Viertelband Nordwest | Die Nummern stehen an den Gebäuden, aber Kurhotel und Kurpark liegen an der Kurstraße, die vom Fionnánring abzweigt; der Gebäudeführer nennt beim Kurhotel selbst „an der Kurstraße“. |
-| Aubry-Ring 310 (Pflegeheim) | Viertelband Ost | Nummer 310 steht am Pflegeheim, das Heim liegt aber im Block am Feldrainweg, rund 190 m vom Aubry-Ring. |
-| Schneisenweg 30 (Bauernhof) | Ortsband Neelville | Nummer 30 steht am Hof im Norden des Dorfs zwischen Rabengasse und Burggasse; der Schneisenweg liegt im Süden. Schneisenweg 54 passt. |
-| Tulpenstraße 78 (Vereinsheim der Kleingärten) | Buch der kleinen Vereine | An der Tulpenstraße steht keine 78 (gerade Seite bis 76); die 78 in der Nähe gehört zur Himbeerstraße. |
+**Geklärt mit Simon am 05.12.2026 (Entwurf in Bänden und Karte):** Kurhotel, Kurpark und Kuranlage heißen Kurstraße 1, 2 und 3 (statt Fionnánring 66, 68, 70); Pflegeheim Feldrainweg 27a (statt Aubry-Ring 310); Hof im Norden von Neelville Burggasse 11 (statt Schneisenweg 30); Vereinsheim der Kleingärten Tulpenstraße 78, die Nummer steht jetzt auf der Karte. Kurstraße, Burggasse und Feldrainweg haben im Register noch keinen vollständigen Verlauf; die Nummern sind von Hand zugeordnet.
 
 ## Straßen
 

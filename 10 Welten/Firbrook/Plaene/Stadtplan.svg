@@ -24953,15 +24953,15 @@ Stadtgebiet 100.0 km² (Grenze bei geglätteter Höhe 1035 m) -->
 <text x="12898" y="10716" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">4</text>
 <text x="14128" y="10209" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">58</text>
 <text x="13408" y="11686" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">304</text>
-<text x="13231" y="11660" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">310</text>
+<text x="13231" y="11660" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">27a</text>
 <text x="13918" y="11396" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">21</text>
 <text x="13482" y="12323" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">39</text>
 <text x="14368" y="11799" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">44</text>
 <text x="11064" y="10346" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">7</text>
 <text x="11206" y="10453" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">1</text>
 <text x="12040" y="10217" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">5</text>
-<text x="9738" y="9432" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">66</text>
-<text x="9731" y="9586" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">70</text>
+<text x="9738" y="9432" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">1</text>
+<text x="9731" y="9586" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">3</text>
 <text x="9775" y="10181" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">94</text>
 <text x="11420" y="9991" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">4</text>
 <text x="11300" y="9991" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">1</text>
@@ -25441,7 +25441,7 @@ Stadtgebiet 100.0 km² (Grenze bei geglätteter Höhe 1035 m) -->
 <text x="13196" y="22472" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">18</text>
 <text x="13263" y="22429" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">11</text>
 <text x="13017" y="22387" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">11</text>
-<text x="13209" y="22312" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">30</text>
+<text x="13209" y="22312" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">11</text>
 <text x="13549" y="22576" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">16</text>
 <text x="13344" y="22660" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">12</text>
 <text x="13122" y="22654" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">54</text>
@@ -25490,9 +25490,10 @@ Stadtgebiet 100.0 km² (Grenze bei geglätteter Höhe 1035 m) -->
 <text x="20194" y="12309" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">5</text>
 <text x="20225" y="12333" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">3</text>
 <text x="20144" y="12214" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">5</text>
-<text x="9725" y="9511" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">68</text>
+<text x="9725" y="9511" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">2</text>
 <text x="15240" y="13331" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">33</text>
 <text x="20440" y="12129" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">1</text>
+<text x="12946" y="12932" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">78</text>
 <path d="M11913,10381 L11873,10393 L11862,10359 L11903,10346 Z" fill="#2a2622" fill-opacity="0.75"/><!-- ST-65 Spital der Nuala, Anlage ca. 42 x 36 m, vier Flügel um den Kreuzgang -->
 <path d="M11897,10371 L11880,10376 L11876,10363 L11893,10358 Z" fill="#8fa87a"/><!-- ST-65 Kreuzganghof mit Kräutergarten, ca. 18 x 14 m -->
 <text x="11881" y="10350" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">1</text>

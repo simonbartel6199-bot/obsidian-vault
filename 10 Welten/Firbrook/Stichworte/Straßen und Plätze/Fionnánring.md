@@ -20,7 +20,7 @@ die Randstraße rings um Klosterbrunn am Stadtrand, mit der Zufahrt zur Luftrett
 - Name nach: Fionnán dem Halberfrorenen, dem Mönch, mit dem um 990 das Kloster begann
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Fionnán]] · [[Kuranlage (Klosterbrunn)]] · [[Kurhotel (Klosterbrunn)]]
+- [[Klosterbrunn]] · [[Fionnán]]
 
 ## Fundstellen
 - [[Viertelband_Nordwest]]
@@ -33,7 +33,3 @@ die Randstraße rings um Klosterbrunn am Stadtrand, mit der Zufahrt zur Luftrett
   - [[Viertelband_Nordwest#Nach Westen und Norden: das Außengebiet und die Quelle]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Kurviertel]]
-- [[Gebaeudefuehrer]]
-  - [[Gebaeudefuehrer#ST-58 · Kurpark · B]]
-  - [[Gebaeudefuehrer#ST-59 · Kuranlage · A]]
-  - [[Gebaeudefuehrer#ST-60 · Kurhotel · A]]
