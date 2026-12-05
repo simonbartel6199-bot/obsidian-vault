@@ -840,8 +840,19 @@ for g, b in GASSEN:
     w(f'<path d="{poly_d(g, False)}" fill="none" stroke="{P["papier"]}" stroke-width="{b:.1f}" stroke-linecap="round" stroke-linejoin="round"/><!-- Gasse {b:.1f} m -->')
 if len(UFER) > 2:
     strasse(UFER, 6, P["papier"], kommentar="Uferstraße am Kanal, 6 m")
+_SPAET_NAMEN = []
+def _beschrift(poly, name, groesse=12):
+    _SPAET_NAMEN.append((np.asarray(poly, float).copy(), name, groesse))
+def _beschrift_jetzt(poly, name, groesse=12):
+    _p = np.asarray(poly, float); _j = len(_p) // 2; _m = _p[_j]
+    _t = _p[min(_j + 3, len(_p) - 1)] - _p[max(_j - 3, 0)]
+    _w = float(np.degrees(np.arctan2(_t[1], _t[0])))
+    if _w > 90: _w -= 180
+    if _w < -90: _w += 180
+    w(f'<text x="{_m[0]:.1f}" y="{_m[1]:.1f}" transform="rotate({_w:.1f} {_m[0]:.1f} {_m[1]:.1f})" dy="-8" font-size="{groesse}" font-style="italic" text-anchor="middle" fill="{P["schrift"]}" font-family="serif" stroke="{P["papier"]}" stroke-width="1.5" paint-order="stroke">{name}</text>')
 for nm, h_ in ALT_HAUPT.items():
     strasse(h_, 12, P["papier"], kommentar=f"Hauptstraße der Altstadt 12 m: {nm}")
+    _beschrift(h_, nm.split(" (")[0], 14)   # Straßennamen der vier Hauptstraßen (nachgetragen 05.12.2026)
 for i, kp in enumerate(KLEINPLAETZE):
     w(f'<path d="{poly_d(kp)}" fill="{P["papier"]}" stroke="{P["kontur"]}" stroke-width="1.2"/><!-- kleiner Platz {i+1}, ca. {area(kp):.0f} m² -->')
 # Brücken, Stege und Stadttore: Grundrisse bei ST-10, ST-12 und ST-13 (Entwurf)
@@ -3853,6 +3864,7 @@ _ho = np.array([LANDSTR_O[-1], (17000.0, 10070.0), (17150.0, 10080.0), (17300.0,
 _ho = _dicht(bogen(_ho, 40), 4.0)
 _PDO = _MP(DORF_O)
 _lin_do = [(_ho, 8)]
+_beschrift(_ho, "Hauptstraße", 12)   # Glenhaven (nachgetragen 05.12.2026)
 _pu = np.array([1.0, 0.0])
 _DO_R = np.r_[DORF_O, DORF_O[:1]]
 _in_do = lambda p, r_=45.0: _PDO.contains_point(p) and _dseg_pt(p, _DO_R) > r_      # Gassen enden vor dem Ortsrand (Platz für Höfe und Wiesen)
@@ -4919,6 +4931,7 @@ txt(9680, 10140, "Luftrettung", 12, P["schrift"])
 # ---- ST-58 Kurpark, ST-59 Kuranlage, ST-60 Kurhotel vor dem Westrand von Nordwest (Entwurf; Lageplan: Plaene/Lageplan_Kurpark.svg) ----
 _kx, _ky = 9700.0, 9480.0     # Nordwestecke des Kurparks; Park 175 x 260 m, Norden oben
 strasse(np.array([[_kx - 20, _ky - 88.0], [_kx + 191.0, _ky - 88.0], [_kx + 191.0, _ky + 114.0], [10040.0, _ky + 114.0]]), 8, P["papier"], kommentar="Kurstraße 8 m: nördlich am Kurhotel vorbei, an der Ostseite des Parks hinab und am Osttor zum Stadtrand")
+_beschrift(np.array([[_kx - 20, _ky - 88.0], [_kx + 191.0, _ky - 88.0]]), "Kurstraße", 10)   # nachgetragen 05.12.2026
 def _kr(x, y, b, h, f, op=1.0, k=""): w(f'<rect x="{_kx + x:.1f}" y="{_ky + y:.1f}" width="{b}" height="{h}" fill="{f}" fill-opacity="{op}" stroke="{P["kontur"]}" stroke-width="1"/><!-- {k} -->')
 _kr(0, 0, 175, 260, P["gruen"], 0.75, "ST-58 Kurpark, 175 x 260 m, Gitter mit drei Toren")
 _kr(81.5, 0, 12, 222, P["papier"], 0.8, "Mittelallee mit Linden, 12 m")
@@ -5076,6 +5089,8 @@ _kmc = np.array([10520.0, 10062.0])
 w(f'<path d="{poly_d(rechteck(_kmc, np.array([0.0, -1.0]), 30, 14))}" fill="{P["kontur"]}" fill-opacity="0.75"/><!-- Alte Kommende, Steinhaus ca. 30 x 14 m, um 1170 -->')
 w(f'<path d="{poly_d(rechteck(_kmc + np.array([0.0, -14.0]), np.array([0.0, -1.0]), 18, 12))}" fill="{P["hgruen"]}" fill-opacity="0.8"/><!-- Hof der Alten Kommende -->')
 txt(float(_kmc[0]), float(_kmc[1]) - 30, "Alte Kommende", 7, P["schrift"], italic=True)
+# ---- Nachgetragene Straßennamen zuletzt zeichnen, damit sie über Häusern und Linien liegen ----
+for _p_, _n_, _g_ in _SPAET_NAMEN: _beschrift_jetzt(_p_, _n_, _g_)
 # ---- ST-64 Trainingszentrum Firbrook Athletic, Eisenbahnerweg 1 (Entwurf) ----
 w(f'<path d="{poly_d(TRAIN)}" fill="{P["hgruen"]}" fill-opacity="0.6" stroke="{P["kontur"]}" stroke-width="2" stroke-dasharray="8 5"/><!-- ST-64 Trainingszentrum, Gelände ca. 320 x 220 m = 7 ha (Entwurf) -->')
 for _nm, (_x0, _y0, _x1, _y1), _f in (("Rasenplatz 1, beheizt, 105 x 68 m", (11712, 8672, 11832, 8752), P["gruen"]),
