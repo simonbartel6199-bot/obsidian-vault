@@ -219,6 +219,22 @@ Die Termine im Einzelnen stehen im Terminregister; hier steht, wie sich das Jahr
 - **Sommer.** Die Orgelreihe in der Kathedrale.
 - **Herbst.** Bergmesse zum Hüttenschluss an der Karseehütte, Erntedank mit dem Kranz der Landfrauen in der Kathedrale und unter freiem Himmel im Gastgarten am Anger in Neelville, an Allerseelen die Lichter an den Pestgräbern.
 
-## 10 · Was quer liegt *(offen)*
+## 10 · Was quer liegt *(Entwurf)*
+
+**Die Kirchen untereinander.** Katholiken, Evangelische und die Freie evangelische Gemeinde leben in Firbrook Tür an Tür, und an den großen Tagen kommen sie zusammen: Die Notfallseelsorge ist ein ökumenischer Kreis unter Diakon Barnabas Maguire, in dem Pfarrer und Pfarrerinnen beider Konfessionen Dienst tun; zum Luciafest zieht die Grundschule Fischerwiek mit der Freien evangelischen Gemeinde und dem Norden-Verein zur weißen Kirche; das Friedenslicht der Pfadfinder kommt in die Kathedrale und wird von dort in alle Kirchen getragen. Bistum und Kloster stehen seit der Gründung des Bistums nebeneinander, nicht übereinander.
+
+**Wer sich was teilt.** Die Kathedrale ist Bischofskirche und Kirche der ganzen Stadt: Ihre Glocken läuten zu Neujahr, zum Grundsteintag und in der Heiligen Nacht für alle, ihr Baum steht auf dem Hauptplatz, und der Kranz der Landfrauen hängt dort zum Erntedank. Die Isla-Hochschule bildet aus, was die Kirchen des Tals brauchen, Theologen ebenso wie Kirchenmusiker. Die Kirchenchöre sind Vereine und stehen im Buch der kleinen Vereine; die Malteser feiern ihre Johannifeier mit Fahrzeugsegnung am Patronatsfest des Klosters, und die Feuerwehr nimmt in der Friedhofskapelle Abschied von ihren Toten.
+
+**Überschneidungen mit anderen Themenbänden.**
+
+| Themenband | Was er von hier übernimmt |
+|---|---|
+| **Weihnachten und Advent** | Krippen, Bäume, Glockenspiel, Rorate-Messen, Christmetten, Luciafest, Mettenschicht, Friedenslicht |
+| **Bildung** | Isla-Hochschule mit ihrer Leitung; die Kita der Freien evangelischen Gemeinde |
+| **Kultur und Medien** | Orgel- und Chorkonzerte in Kathedrale und Kloster, Orgelreihe im Sommer |
+| **Sehenswürdigkeiten und Tourismus** | Führungen durch Kathedrale, Schatzkammer, Kloster und Brauhaus, Turmführungen; das Gästehaus des Klosters |
+| **Gesundheitsversorgung** | Seelsorge im Krankenhaus, Nikolausaktion der Malteser in Krankenhaus und Pflegeheimen |
+
+**Reibung.** Im Alltag gibt es keine, die der Rede wert wäre. Die Kirchen haben sich über die Jahrhunderte so eingerichtet, dass jede ihr Viertel hat und die Stadt allen gehört.
 
 ## 11 · Alltagskapitel *(offen)*
