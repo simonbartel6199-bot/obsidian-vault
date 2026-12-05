@@ -27,7 +27,7 @@ Weihnachtsmarkt der Stadt
 - Im Advent: die Markthalle des Weihnachtsmarkts.
 
 ## Verbunden mit
-- [[Hauptplatz]] · [[Isobelgasse]] · [[Litumaraplatz]] · [[Zunftgasse]] · [[Philippa Stewart]] · [[Gwyneth Morrison]]
+- [[Hauptplatz]] · [[Isobelgasse]] · [[Litumaraplatz]] · [[Zunftgasse]] · [[Philippa Stewart]] · [[Aliza Le Meur]] · [[Gwyneth Morrison]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -42,6 +42,7 @@ Weihnachtsmarkt der Stadt
   - [[Bauwerksbuch_Rennstrecke#Im Winter]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]
+  - [[Buch_der_Menschen_Firbrook#Bei den Stadtwerken]]
   - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Landfrauen Firbrook und Tal]]

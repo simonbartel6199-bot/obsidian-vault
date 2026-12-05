@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01040"]
 alter: 58
 viertel: []
-organisation: []
+organisation: ["[[Stadtwerke]]"]
 quelle: ["Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -15,13 +15,13 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Kaufmännischer Bereich, Stellvertretung der Geschäftsführung
+58 Jahre · Leitung des kaufmännischen Bereichs und Stellvertretung der Geschäftsführung · Stadtwerke
 
 ## Stichworte
-- Leitung des Kundenservice
+- rechnet jede Abschlagszahlung erst im Kopf, dann am Rechner, und lag noch nie daneben; beim Kurpark-Lauf fährt er als Schlussradler hinter dem Feld her
 
 ## Verbunden mit
-- [[Gwenaëlle McCarthy]]
+- [[Stadtwerke]] · [[Kurpark-Lauf]]
 
 ## Fundstellen
 - [[Organisationsband_Stadtwerke#Führung und Vertretung]]

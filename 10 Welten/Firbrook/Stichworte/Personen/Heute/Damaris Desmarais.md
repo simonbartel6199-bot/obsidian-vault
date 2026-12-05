@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01042"]
 alter: 44
 viertel: []
-organisation: []
+organisation: ["[[Stadtwerke]]"]
 quelle: ["Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -15,13 +15,13 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre · Erzeugung
+44 Jahre · Leitung Erzeugung · Stadtwerke
 
 ## Stichworte
-- Schichtleitung des Heizkraftwerks
+- bringt jeden Morgen vor dem Schichtwechsel eine Thermoskanne Tee in die Leitwarte des Heizkraftwerks, für die Nachtschicht
 
 ## Verbunden mit
-- 
+- [[Stadtwerke]]
 
 ## Fundstellen
 - [[Organisationsband_Stadtwerke#Führung und Vertretung]]

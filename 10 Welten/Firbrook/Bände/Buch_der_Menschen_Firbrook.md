@@ -514,6 +514,47 @@ Ehlers und Blanchard wetten um die Erbsen, Bell zieht bei ihr die jungen Ahorne.
 
 ---
 
+
+## Bei den Stadtwerken *(Entwurf)*
+
+*Betriebshof und Bauhof Am Betriebshof, Heizkraftwerk, Kläranlage, Wertstoffhof und die Wege dazwischen*
+
+**Coilín Wheeler (36), Müllwerker der Stadtwerke** — fährt den kleinen Hecklader durch die Gassen von Altstadt und Neustadt und kennt jede Hofeinfahrt so genau, dass er rückwärts um Ecken kommt, an denen andere aussteigen.
+
+**Cedrik Laflamme (36), Lader bei der Müllabfuhr der Stadtwerke** — pfeift auf der Tour, und in der Neustadt wissen die Leute an seinem Lied, welcher Tag ist.
+
+**Tali McInnes (31), Fahrerin bei der Müllabfuhr der Stadtwerke** — fährt den Frontlader zu den Betrieben an der Bahn und spielt in der Freizeit Curling im Firbrook Curling Club.
+
+**Giles Nicholas (51), Kranladerfahrer der Stadtwerke** — hebt die Glascontainer so sanft, dass man es kaum klirren hört; in seinem Führerhaus hängen die Bilder seiner Enkel.
+
+**Ciara Ramos (43), Wertstoffhof der Stadtwerke** — stellt brauchbare Möbel aus dem Sperrmüll an den Rand, und jeden Samstag holt sich jemand einen Stuhl oder eine Kommode ab.
+
+**Aengus Hackett (64), Winterdienst im Bauhof der Stadtwerke** — räumt seit über vierzig Wintern den Salzpass und sagt Schneefall einen Tag vor dem Wetterbericht voraus.
+
+**Damhnait Spencer (43), Unimog-Fahrerin im Bauhof der Stadtwerke** — fräst im Winter den Schnee von den Passstraßen und mäht im Sommer mit demselben Unimog die Böschungen.
+
+**Tiernan Emerson (25), Winterdienst im Bauhof der Stadtwerke** — seit drei Wintern dabei; räumt die Gassen der Altstadt vor Sonnenaufgang mit Musik im Ohr.
+
+**Perrine Prieto (31), Gärtnerin im Bauhof der Stadtwerke** — pflegt den Kurpark mit Gary Langley und pflanzt jedes Frühjahr ein Beet nach den Wünschen der Kurgäste, die im Herbst einen Zettel in den Kasten am Teich werfen.
+
+**Ornella Flanagan (58), Gärtnerin im Bauhof der Stadtwerke** — pflegt den Hauptfriedhof, gießt die Gräber der Leute, die keine Angehörigen mehr im Tal haben, und kennt jeden Namen.
+
+**Aliza Le Meur (31), Kehrmaschinenfahrerin im Bauhof der Stadtwerke** — fährt nach Marktschluss mit der kleinen Elektrokehrmaschine durch die leeren Buden des Weihnachtsmarkts und ist meist die Letzte, die den Glühweinduft noch riecht.
+
+**Floyd Wahl (36), Kanalarbeiter der Stadtwerke** — spült und saugt das Kanalnetz und zeigt der Feuerwehr, wie man in Schächte einsteigt.
+
+**Mona Berger (43), Fachkraft in der Kläranlage der Stadtwerke** — zieht am Zaun der Kläranlage Tomaten und verteilt sie an die Kollegen.
+
+**Ruadhar Pierre (51), Schichtleiter im Heizkraftwerk der Stadtwerke** — trinkt jeden Morgen den Tee von Damaris Desmarais und gibt ihr dafür die Zahlen der Nacht von Hand geschrieben.
+
+**Carlotta Babineau (58), Kundenservice der Stadtwerke** — erkennt Stammkunden an der Stimme, bevor sie ihren Namen sagen.
+
+#### Leise Verbindungen
+
+Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und die Container bei Ramos. Hackett, Spencer und Emerson räumen im Winter Pass, Straßen und Gassen; Le Meur kehrt danach den Splitt. Prieto und Flanagan pflegen Kurpark und Friedhof. Wahl und Berger halten das Abwasser in Gang, Pierre das Heizkraftwerk, und Babineau nimmt die Anrufe an, wenn etwas nicht läuft.
+
+---
+
 ## Klosterbrunn
 
 *Median 36 Jahre · Mönche und Studierende am Kloster, Krankenhaus und Stadtverwaltung, alte Familien in den Cottages, Kurgäste am Park*

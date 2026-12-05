@@ -40,6 +40,7 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - [[Bauwerksbuch_Rennstrecke#Der Bau in Etappen]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
+  - [[Buch_der_Menschen_Firbrook#Bei den Stadtwerken]]
   - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]
   - [[Buch_der_Menschen_Firbrook#Kurviertel]]
 - [[Buch_der_kleinen_Vereine]]
@@ -60,6 +61,8 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - [[Geschichtsbuch#Der Verrat am Salzpass (1388)]]
   - [[Geschichtsbuch#Die Lawine am Hospiz (1478)]]
   - … und 3 weitere Abschnitte
+- [[Organisationsband_Stadtwerke]]
+  - [[Organisationsband_Stadtwerke#6 · Personal]]
 - [[Stadtband]]
   - [[Stadtband#Steckbrief]]
   - [[Stadtband#Busnetz]]

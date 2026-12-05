@@ -11,6 +11,7 @@ ORG_BAND = {
     'Organisationsband_Feuerwehr': 'Freiwillige Feuerwehr der Stadt',
     'Organisationsband_Rettungsdienst': 'Rettungsdienst der Stadt',
     'Organisationsband_Stadtverwaltung': 'Stadtverwaltung Firbrook',
+    'Organisationsband_Stadtwerke': 'Stadtwerke',
     'Vereinsbuch_Fussball': 'Firbrook Athletic 1900',
     'Vereinsbuch_Handball': 'Firbrook HK',
     'Vereinsbuch_Eishockey': 'Candlewick HC',

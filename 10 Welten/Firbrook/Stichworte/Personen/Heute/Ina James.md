@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01041"]
 alter: 50
 viertel: []
-organisation: []
+organisation: ["[[Stadtwerke]]"]
 quelle: ["Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -15,13 +15,13 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-50 Jahre · Netze
+50 Jahre · Leitung Netze · Stadtwerke
 
 ## Stichworte
-- Netzmeisterin oder Netzmeister Strom
+- kennt jede Trafostation im Tal; die grauen Stationskästen lässt sie von Schulklassen mit Tieren des Tals bemalen
 
 ## Verbunden mit
-- 
+- [[Stadtwerke]]
 
 ## Fundstellen
 - [[Organisationsband_Stadtwerke#Führung und Vertretung]]

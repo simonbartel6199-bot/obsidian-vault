@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01045"]
 alter: 54
 viertel: []
-organisation: []
+organisation: ["[[Stadtwerke]]"]
 quelle: ["Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -15,13 +15,13 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-54 Jahre · Bauhof
+54 Jahre · Leitung Bauhof · Stadtwerke
 
 ## Stichworte
-- Meisterin oder Meister Straßen und Winterdienst
+- fährt beim ersten Schnee selbst den ersten Pflug durch die Altstadt, immer um vier Uhr morgens
 
 ## Verbunden mit
-- 
+- [[Stadtwerke]] · [[Neustadt]]
 
 ## Fundstellen
 - [[Organisationsband_Stadtwerke#Führung und Vertretung]]

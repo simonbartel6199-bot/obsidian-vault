@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01046"]
 alter: 2
 viertel: []
-organisation: []
+organisation: ["[[Stadtwerke]]"]
 quelle: ["Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -15,13 +15,13 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-2 Jahre · Entsorgung
+2 Jahre · Entsorgung · Stadtwerke
 
 ## Stichworte
 - 10
 
 ## Verbunden mit
-- 
+- [[Stadtwerke]]
 
 ## Fundstellen
 - [[Organisationsband_Stadtwerke#Fahrzeuge]]

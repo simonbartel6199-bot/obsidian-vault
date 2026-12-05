@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Bauhof", "Müllabfuhr", "Stadtwerke mit Bauhof"]
 art: Unternehmen
-quelle: ["Stadtbuch", "Viertelband_Ost"]
+quelle: ["Organisationsband_Stadtwerke", "Stadtbuch", "Viertelband_Ost", "Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, organisation, entwurf]
 ---
 # Stadtwerke
@@ -12,9 +12,13 @@ tags: [firbrook, stichwort, organisation, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Städtische Versorgung mit Wasser, Strom, Fernwärme und Müllabfuhr; ein Themenband Infrastruktur ist vorgemerkt.
+Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfall, Abwasser und Bauhof für das ganze Tal, gegründet 1868.
 
 ## Stichworte
+- Stadtwerke Firbrook GmbH
+- Gwenaëlle McCarthy
+- 223 Stellen
+- 52 Fahrzeuge
 - Stadtwerke mit Wasser, Strom und Fernwärme (Themenband Infrastruktur, vorgemerkt)
 - Träger von allem sind die Stadtwerke
 - Müllabfuhr der Stadtwerke, Wertstoffhof an der Sveinssonstraße
@@ -23,17 +27,58 @@ Städtische Versorgung mit Wasser, Strom, Fernwärme und Müllabfuhr; ein Themen
 - von denen sie den Strom für Bahnen, Busse und Seilbahn beziehen
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook]] · [[Firbrooker Verkehrsbetriebe]] · [[Kirchacker]] · [[Sveinssonstraße]] · [[Isabeaustraße]]
+- [[Stadtverwaltung Firbrook]] · [[Firbrooker Verkehrsbetriebe]] · [[Kirchacker]] · [[Gwenaëlle McCarthy]] · [[Lars Krismes]] · [[Sveinssonstraße]] · [[Isabeaustraße]]
 
-## Personen (6)
+## Personen (33)
+- [[Alke ATX]] (4) · Bauhof · Grün
 - [[Tanja Arndt]] (52) · Fahrerin beim Bauhof
+- [[Carlotta Babineau]] (58) · Kundenservice der Stadtwerke
+- [[Mona Berger]] (43) · Fachkraft in der Kläranlage der Stadtwerke
+- [[Abel Carpentier]] (46) · Leitung Entsorgung
+- [[Damaris Desmarais]] (44) · Leitung Erzeugung
+- [[Jory Douglas]] (58) · Leitung des kaufmännischen Bereichs und Stellvertretung der Geschäftsführung
+- [[Tiernan Emerson]] (25) · Winterdienst im Bauhof der Stadtwerke
+- [[Ornella Flanagan]] (58) · Gärtnerin im Bauhof der Stadtwerke
 - [[Lenny Gerlach]] (31) · Elektriker bei den Stadtwerken
+- [[Aengus Hackett]] (64) · Winterdienst im Bauhof der Stadtwerke
+- [[Ina James]] (50) · Leitung Netze
+- [[FAUN Variopress Kompakt]] (2) · Entsorgung
 - [[Lars Krismes]] (38) · Lichtertechniker der Stadtwerke
+- [[Cedrik Laflamme]] (36) · Lader bei der Müllabfuhr der Stadtwerke
 - [[Matthieu Leroux]] (33) · Ingenieur bei den Stadtwerken
+- [[Multicar M31]] (3) · Bauhof · Winter
 - [[Steven Mackenzie]] (42) · Elektriker bei den Stadtwerken
+- [[Gwenaëlle McCarthy]] (54) · Leitung
+- [[Tali McInnes]] (31) · Fahrerin bei der Müllabfuhr der Stadtwerke
+- [[Aliza Le Meur]] (31) · Kehrmaschinenfahrerin im Bauhof der Stadtwerke
+- [[Giles Nicholas]] (51) · Kranladerfahrer der Stadtwerke
+- [[Ruadhar Pierre]] (51) · Schichtleiter im Heizkraftwerk der Stadtwerke
+- [[Aline Pothier]] (41) · Leitung Abwasser
+- [[Brian Power]] (54) · Leitung Bauhof
+- [[Perrine Prieto]] (31) · Gärtnerin im Bauhof der Stadtwerke
+- [[Mercedes-Benz Sprinter Pritsche]] (12) · Netze und alle Bereiche
+- [[Ciara Ramos]] (43) · Wertstoffhof der Stadtwerke
+- [[THS Rotoline]] (2) · Entsorgung
 - [[Brett Rowe]] (43) · Elektriker bei den Stadtwerken
+- [[Damhnait Spencer]] (43) · Unimog-Fahrerin im Bauhof der Stadtwerke
+- [[Floyd Wahl]] (36) · Kanalarbeiter der Stadtwerke
+- [[Coilín Wheeler]] (36) · Müllwerker der Stadtwerke
 
 ## Fundstellen
+- [[Organisationsband_Stadtwerke]]
+  - [[Organisationsband_Stadtwerke#1 · Überblick, Träger und Finanzierung]]
+  - [[Organisationsband_Stadtwerke#1866–1868 · Wasserturm und Pumpwerk]]
+  - [[Organisationsband_Stadtwerke#1899–1900 · Das Licht]]
+  - [[Organisationsband_Stadtwerke#1994 · Die Stadtwerke Firbrook GmbH]]
+  - [[Organisationsband_Stadtwerke#Seit 2019]]
+  - [[Organisationsband_Stadtwerke#Gliederung]]
+  - [[Organisationsband_Stadtwerke#Dienstformen]]
+  - [[Organisationsband_Stadtwerke#Führung und Vertretung]]
+  - [[Organisationsband_Stadtwerke#Stärken]]
+  - [[Organisationsband_Stadtwerke#4 · Standorte]]
+  - [[Organisationsband_Stadtwerke#Fahrzeuge]]
+  - [[Organisationsband_Stadtwerke#Gerät und Bestände]]
+  - … und 1 weitere Abschnitte
 - [[Stadtbuch]]
   - [[Stadtbuch#Steckbrief]]
   - [[Stadtbuch#Sicherheit und Gesundheit]]
@@ -51,14 +96,15 @@ Städtische Versorgung mit Wasser, Strom, Fernwärme und Müllabfuhr; ein Themen
   - [[Viertelband_Ost#8 · Gefahrenabwehr]]
   - [[Viertelband_Ost#Adressen]]
   - [[Viertelband_Ost#13 · Menschen]]
-- [[Buch_der_Menschen_Doerfer]]
-  - [[Buch_der_Menschen_Doerfer#Hintergassen]]
-  - [[Buch_der_Menschen_Doerfer#Gassen]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Die Lichter in der Stadt]]
   - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
+  - [[Buch_der_Menschen_Firbrook#Bei den Stadtwerken]]
   - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]
   - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]
+- [[Buch_der_Menschen_Doerfer]]
+  - [[Buch_der_Menschen_Doerfer#Hintergassen]]
+  - [[Buch_der_Menschen_Doerfer#Gassen]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#Quereinstieg]]
   - [[Organisationsband_Feuerwehr#Zusammenarbeit]]
@@ -69,19 +115,6 @@ Städtische Versorgung mit Wasser, Strom, Fernwärme und Müllabfuhr; ein Themen
   - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Stadtverwaltung#9 · Abläufe]]
   - [[Organisationsband_Stadtverwaltung#13 · Verhältnis zu anderen Organisationen]]
-- [[Organisationsband_Stadtwerke]]
-  - [[Organisationsband_Stadtwerke#1 · Überblick, Träger und Finanzierung]]
-  - [[Organisationsband_Stadtwerke#1866–1868 · Wasserturm und Pumpwerk]]
-  - [[Organisationsband_Stadtwerke#1899–1900 · Das Licht]]
-  - [[Organisationsband_Stadtwerke#1994 · Die Stadtwerke Firbrook GmbH]]
-  - [[Organisationsband_Stadtwerke#Seit 2019]]
-  - [[Organisationsband_Stadtwerke#Gliederung]]
-  - [[Organisationsband_Stadtwerke#Dienstformen]]
-  - [[Organisationsband_Stadtwerke#Führung und Vertretung]]
-  - [[Organisationsband_Stadtwerke#Stärken]]
-  - [[Organisationsband_Stadtwerke#4 · Standorte]]
-  - [[Organisationsband_Stadtwerke#Fahrzeuge]]
-  - [[Organisationsband_Stadtwerke#Gerät und Bestände]]
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#7 · Menschen]]
 - [[Ortsband_Neelville]]

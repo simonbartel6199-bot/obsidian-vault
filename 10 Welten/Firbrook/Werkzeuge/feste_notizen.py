@@ -58,7 +58,7 @@ F = [
  ('Nordlicht-Spiel', 'vereinsbrauch', [r'Nordlicht-Spiel', r'Heimspiele im Nordlicht-Trikot'], r'Nordlicht-Spiel|Nordlicht-Trikot', [], ['Firbrook HK', 'Arena (Unterstadt)']),
  # Feste der Organisationen
  ('Feuerwehrfest', 'fest', [r'Feuerwehrfest'], r'Feuerwehrfest', [], ['Freiwillige Feuerwehr der Stadt', 'Feuerwache (Kirchacker)']),
- ('Tag der offenen Tür der Feuerwehr', 'fest', [r'Tag der offenen Tür der Feuerwehr'], r'Tag der offenen Tür', [], ['Freiwillige Feuerwehr der Stadt']),
+ ('Tag der offenen Tür der Feuerwehr', 'fest', [r'Tag der offenen Tür der Feuerwehr'], r'Tag der offenen Tür(?! im Heizkraftwerk)', [], ['Freiwillige Feuerwehr der Stadt']),
  ('Glühweinstand der Feuerwehr', 'brauch', [r'Glühweinstand der Feuerwehr'], r'Glühweinstand', [], ['Freiwillige Feuerwehr der Stadt']),
  ('Johannifeier der Malteser', 'fest', [r'Johannifeier'], r'Johannifeier', [], ['Rettungsdienst der Stadt', 'Johannistag']),
  ('Nikolausaktion der Malteser', 'brauch', [r'Nikolausaktion'], r'Nikolausaktion', [], ['Rettungsdienst der Stadt', 'Nikolaustag']),

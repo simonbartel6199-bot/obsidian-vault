@@ -33,6 +33,7 @@ Unglück an der Seilbahn: Eine Gondel stürzt ab, sechs Tote
   - [[Organisationsband_Rettungsdienst#2 · Geschichte]]
 - [[Organisationsband_Stadtwerke]]
   - [[Organisationsband_Stadtwerke#1994 · Die Stadtwerke Firbrook GmbH]]
+  - [[Organisationsband_Stadtwerke#6 · Personal]]
 - [[Personenband_Feuerwehr]]
   - [[Personenband_Feuerwehr#Gerätewarte]]
 - [[Terminregister]]

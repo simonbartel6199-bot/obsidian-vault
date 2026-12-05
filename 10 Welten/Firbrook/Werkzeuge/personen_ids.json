@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1051,
+ "naechste": 1066,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -10395,7 +10395,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Leitung; Geschäftsführung"
+   "rolle": "Leitung; Geschäftsführerin"
   },
   {
    "id": "FB-P-01040",
@@ -10405,7 +10405,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Kaufmännischer Bereich, Stellvertretung der Geschäftsführung"
+   "rolle": "Leitung des kaufmännischen Bereichs und Stellvertretung der Geschäftsführung"
   },
   {
    "id": "FB-P-01041",
@@ -10415,7 +10415,7 @@
    "geburtsjahr": 1976,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Netze"
+   "rolle": "Leitung Netze"
   },
   {
    "id": "FB-P-01042",
@@ -10425,7 +10425,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Erzeugung"
+   "rolle": "Leitung Erzeugung"
   },
   {
    "id": "FB-P-01043",
@@ -10435,7 +10435,7 @@
    "geburtsjahr": 1980,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Entsorgung"
+   "rolle": "Leitung Entsorgung"
   },
   {
    "id": "FB-P-01044",
@@ -10445,7 +10445,7 @@
    "geburtsjahr": 1985,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Abwasser"
+   "rolle": "Leitung Abwasser"
   },
   {
    "id": "FB-P-01045",
@@ -10455,7 +10455,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bauhof"
+   "rolle": "Leitung Bauhof"
   },
   {
    "id": "FB-P-01046",
@@ -10506,6 +10506,156 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Netze und alle Bereiche"
+  },
+  {
+   "id": "FB-P-01051",
+   "seit": "2026-12-06",
+   "name": "Coilín Wheeler",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Coilín Wheeler.md",
+   "geburtsjahr": 1990,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Müllwerker der Stadtwerke"
+  },
+  {
+   "id": "FB-P-01052",
+   "seit": "2026-12-06",
+   "name": "Cedrik Laflamme",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Cedrik Laflamme.md",
+   "geburtsjahr": 1990,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Lader bei der Müllabfuhr der Stadtwerke"
+  },
+  {
+   "id": "FB-P-01053",
+   "seit": "2026-12-06",
+   "name": "Tali McInnes",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Tali McInnes.md",
+   "geburtsjahr": 1995,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fahrerin bei der Müllabfuhr der Stadtwerke"
+  },
+  {
+   "id": "FB-P-01054",
+   "seit": "2026-12-06",
+   "name": "Giles Nicholas",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Giles Nicholas.md",
+   "geburtsjahr": 1975,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kranladerfahrer der Stadtwerke"
+  },
+  {
+   "id": "FB-P-01055",
+   "seit": "2026-12-06",
+   "name": "Ciara Ramos",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ciara Ramos.md",
+   "geburtsjahr": 1983,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Wertstoffhof der Stadtwerke"
+  },
+  {
+   "id": "FB-P-01056",
+   "seit": "2026-12-06",
+   "name": "Aengus Hackett",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Aengus Hackett.md",
+   "geburtsjahr": 1962,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Winterdienst im Bauhof der Stadtwerke"
+  },
+  {
+   "id": "FB-P-01057",
+   "seit": "2026-12-06",
+   "name": "Damhnait Spencer",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Damhnait Spencer.md",
+   "geburtsjahr": 1983,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Unimog-Fahrerin im Bauhof der Stadtwerke"
+  },
+  {
+   "id": "FB-P-01058",
+   "seit": "2026-12-06",
+   "name": "Tiernan Emerson",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Tiernan Emerson.md",
+   "geburtsjahr": 2001,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Winterdienst im Bauhof der Stadtwerke"
+  },
+  {
+   "id": "FB-P-01059",
+   "seit": "2026-12-06",
+   "name": "Perrine Prieto",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Perrine Prieto.md",
+   "geburtsjahr": 1995,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Gärtnerin im Bauhof der Stadtwerke"
+  },
+  {
+   "id": "FB-P-01060",
+   "seit": "2026-12-06",
+   "name": "Ornella Flanagan",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ornella Flanagan.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Gärtnerin im Bauhof der Stadtwerke"
+  },
+  {
+   "id": "FB-P-01061",
+   "seit": "2026-12-06",
+   "name": "Aliza Le Meur",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Aliza Le Meur.md",
+   "geburtsjahr": 1995,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kehrmaschinenfahrerin im Bauhof der Stadtwerke"
+  },
+  {
+   "id": "FB-P-01062",
+   "seit": "2026-12-06",
+   "name": "Floyd Wahl",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Floyd Wahl.md",
+   "geburtsjahr": 1990,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kanalarbeiter der Stadtwerke"
+  },
+  {
+   "id": "FB-P-01063",
+   "seit": "2026-12-06",
+   "name": "Mona Berger",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Mona Berger.md",
+   "geburtsjahr": 1983,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fachkraft in der Kläranlage der Stadtwerke"
+  },
+  {
+   "id": "FB-P-01064",
+   "seit": "2026-12-06",
+   "name": "Ruadhar Pierre",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ruadhar Pierre.md",
+   "geburtsjahr": 1975,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Schichtleiter im Heizkraftwerk der Stadtwerke"
+  },
+  {
+   "id": "FB-P-01065",
+   "seit": "2026-12-06",
+   "name": "Carlotta Babineau",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Carlotta Babineau.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kundenservice der Stadtwerke"
   }
  ],
  "weltjahr": 2026,

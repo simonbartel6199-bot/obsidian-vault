@@ -1,0 +1,27 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01054
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01054"]
+alter: 51
+viertel: []
+organisation: ["[[Stadtwerke]]"]
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Giles Nicholas
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+51 Jahre · Kranladerfahrer der Stadtwerke · Stadtwerke
+
+## Stichworte
+- hebt die Glascontainer so sanft, dass man es kaum klirren hört; in seinem Führerhaus hängen die Bilder seiner Enkel
+
+## Verbunden mit
+- [[Stadtwerke]] · [[Cedrik Laflamme]] · [[Ciara Ramos]] · [[Coilín Wheeler]] · [[Tali McInnes]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Bei den Stadtwerken]]

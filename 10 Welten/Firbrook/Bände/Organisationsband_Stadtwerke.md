@@ -24,7 +24,7 @@
 | **Gründung** | **1868** mit dem Wasserturm und dem Pumpwerk am Fluss von Glenys Paynel; 1899 kommt das Kraftwerk von Euan MacNicol hinzu, 1962 das Wasserwerk, 1968 der Umbau zum Heizkraftwerk durch Gwladys Penry (Kapitel 2) |
 | **Leitung** | **Gwenaëlle McCarthy** (54), Geschäftsführerin, Ingenieurin für Energietechnik, seit 2011 bei den Stadtwerken, seit 2019 an der Spitze; Vertretung mit Kapitel 3 |
 
-**Gwenaëlle McCarthy.** Am Tag der offenen Tür im Heizkraftwerk führt sie selbst durch die Hallen und lässt jedes Kind einmal den Dampfpfeifenzug von 1899 ziehen.
+**Gwenaëlle McCarthy (54), Geschäftsführerin** — Am Tag der offenen Tür im Heizkraftwerk führt sie selbst durch die Hallen und lässt jedes Kind einmal den Dampfpfeifenzug von 1899 ziehen.
 
 ---
 
@@ -95,27 +95,27 @@ Unter der Geschäftsführung stehen der **kaufmännische Bereich** und fünf **t
 
 ### Führung und Vertretung
 
-| Rolle | Person | Vertretung |
-|---|---|---|
-| **Geschäftsführung** | **Gwenaëlle McCarthy** (54) | Jory Douglas |
-| **Kaufmännischer Bereich**, Stellvertretung der Geschäftsführung | **Jory Douglas** (58) | Leitung des Kundenservice |
-| **Netze** | **Ina James** (50) | Netzmeisterin oder Netzmeister Strom |
-| **Erzeugung** | **Damaris Desmarais** (44) | Schichtleitung des Heizkraftwerks |
-| **Entsorgung** | **Abel Carpentier** (46) | Meisterin oder Meister der Müllabfuhr |
-| **Abwasser** | **Aline Pothier** (41) | Meisterin oder Meister der Kläranlage |
-| **Bauhof** | **Brian Power** (54) | Meisterin oder Meister Straßen und Winterdienst |
+| Person | Rolle | Vertretung |
+| --- | --- | --- |
+| **Gwenaëlle McCarthy** | **Geschäftsführung** | Jory Douglas |
+| **Jory Douglas** | **Kaufmännischer Bereich**, Stellvertretung der Geschäftsführung | Leitung des Kundenservice |
+| **Ina James** | **Netze** | Netzmeisterin oder Netzmeister Strom |
+| **Damaris Desmarais** | **Erzeugung** | Schichtleitung des Heizkraftwerks |
+| **Abel Carpentier** | **Entsorgung** | Meisterin oder Meister der Müllabfuhr |
+| **Aline Pothier** | **Abwasser** | Meisterin oder Meister der Kläranlage |
+| **Brian Power** | **Bauhof** | Meisterin oder Meister Straßen und Winterdienst |
 
-**Jory Douglas** rechnet jede Abschlagszahlung erst im Kopf, dann am Rechner, und lag noch nie daneben; beim Kurpark-Lauf fährt er als Schlussradler hinter dem Feld her.
+**Jory Douglas (58), Leitung des kaufmännischen Bereichs und Stellvertretung der Geschäftsführung** — rechnet jede Abschlagszahlung erst im Kopf, dann am Rechner, und lag noch nie daneben; beim Kurpark-Lauf fährt er als Schlussradler hinter dem Feld her.
 
-**Ina James** kennt jede Trafostation im Tal; die grauen Stationskästen lässt sie von Schulklassen mit Tieren des Tals bemalen.
+**Ina James (50), Leitung Netze** — kennt jede Trafostation im Tal; die grauen Stationskästen lässt sie von Schulklassen mit Tieren des Tals bemalen.
 
-**Damaris Desmarais** bringt jeden Morgen vor dem Schichtwechsel eine Thermoskanne Tee in die Leitwarte des Heizkraftwerks, für die Nachtschicht.
+**Damaris Desmarais (44), Leitung Erzeugung** — bringt jeden Morgen vor dem Schichtwechsel eine Thermoskanne Tee in die Leitwarte des Heizkraftwerks, für die Nachtschicht.
 
-**Abel Carpentier** fährt an Heiligabend die letzte Tour selbst mit und hängt an jede Tonne einen Strohstern.
+**Abel Carpentier (46), Leitung Entsorgung** — fährt an Heiligabend die letzte Tour selbst mit und hängt an jede Tonne einen Strohstern.
 
-**Aline Pothier** führt Schulklassen durch die Kläranlage und lässt sie am Ende ein Glas gereinigtes Wasser gegen das Licht halten.
+**Aline Pothier (41), Leitung Abwasser** — führt Schulklassen durch die Kläranlage und lässt sie am Ende ein Glas gereinigtes Wasser gegen das Licht halten.
 
-**Brian Power** fährt beim ersten Schnee selbst den ersten Pflug durch die Altstadt, immer um vier Uhr morgens.
+**Brian Power (54), Leitung Bauhof** — fährt beim ersten Schnee selbst den ersten Pflug durch die Altstadt, immer um vier Uhr morgens.
 
 ### Stärken
 
@@ -179,4 +179,43 @@ Die Stadtwerke haben **52 Fahrzeuge**, dazu Anbaugeräte. Einzelheiten zu jedem 
 Der Fuhrpark folgt den Aufgaben im Tal: Winterdienst auf Pass- und Hauptstraßen mit schweren Lkw, in den Gassen mit kleinen Fahrzeugen; Müllabfuhr mit großen Fahrzeugen in den Wohngebieten und kleinen in Altstadt, Neustadt und Bergsiedlung. Die Kehrmaschinen holen im Frühjahr den Splitt aus der ganzen Stadt.
 
 
-## 6–13 · weitere Kapitel nach dem Leitfaden Organisationsband *(offen)*
+## 6 · Personal *(Entwurf)*
+
+**223 Stellen** und rund **15 Auszubildende** (Kapitel 3). Benannt sind:
+
+| Person | Alter | Bereich | Funktion | Profil |
+|---|---|---|---|---|
+| **Gwenaëlle McCarthy** | 54 | Geschäftsführung | Geschäftsführerin | Kap. 1 |
+| **Jory Douglas** | 58 | Kaufmännischer Bereich | Leitung, Stellvertretung der Geschäftsführung | Kap. 3 |
+| **Carlotta Babineau** | 58 | Kaufmännischer Bereich | Kundenservice | Buch der Menschen Firbrook |
+| **Ina James** | 50 | Netze | Leitung | Kap. 3 |
+| **Lars Krismes** | 38 | Netze | Lichtertechniker | Buch der Menschen Firbrook |
+| **Steven Mackenzie** | 42 | Netze | Elektriker | Viertelband Ost |
+| **Brett Rowe** | 43 | Netze | Elektriker | Buch der Menschen der Dörfer |
+| **Lenny Gerlach** | 31 | Netze | Elektriker | Viertelband West |
+| **Matthieu Leroux** | 33 | Netze | Ingenieur, Stromnetz bis ins Vorland | Buch der Menschen der Dörfer |
+| **Fionn Byrne** | 21 | Netze | Auszubildender | Personenband Feuerwehr |
+| **Damaris Desmarais** | 44 | Erzeugung | Leitung | Kap. 3 |
+| **Ruadhar Pierre** | 51 | Erzeugung | Schichtleiter im Heizkraftwerk | Buch der Menschen Firbrook |
+| **Abel Carpentier** | 46 | Entsorgung | Leitung | Kap. 3 |
+| **Coilín Wheeler** | 36 | Entsorgung | Müllwerker, kleiner Hecklader | Buch der Menschen Firbrook |
+| **Cedrik Laflamme** | 36 | Entsorgung | Lader | Buch der Menschen Firbrook |
+| **Tali McInnes** | 31 | Entsorgung | Fahrerin, Frontlader | Buch der Menschen Firbrook |
+| **Giles Nicholas** | 51 | Entsorgung | Kranladerfahrer | Buch der Menschen Firbrook |
+| **Ciara Ramos** | 43 | Entsorgung | Wertstoffhof | Buch der Menschen Firbrook |
+| **Aline Pothier** | 41 | Abwasser | Leitung | Kap. 3 |
+| **Floyd Wahl** | 36 | Abwasser | Kanalarbeiter | Buch der Menschen Firbrook |
+| **Mona Berger** | 43 | Abwasser | Fachkraft in der Kläranlage | Buch der Menschen Firbrook |
+| **Brian Power** | 54 | Bauhof | Leitung | Kap. 3 |
+| **Aengus Hackett** | 64 | Bauhof | Winterdienst, Salzpass | Buch der Menschen Firbrook |
+| **Damhnait Spencer** | 43 | Bauhof | Unimog-Fahrerin | Buch der Menschen Firbrook |
+| **Tiernan Emerson** | 25 | Bauhof | Winterdienst in den Gassen | Buch der Menschen Firbrook |
+| **Perrine Prieto** | 31 | Bauhof | Gärtnerin, Kurpark | Buch der Menschen Firbrook |
+| **Ornella Flanagan** | 58 | Bauhof | Gärtnerin, Hauptfriedhof | Buch der Menschen Firbrook |
+| **Aliza Le Meur** | 31 | Bauhof | Kehrmaschinenfahrerin | Buch der Menschen Firbrook |
+| **Tanja Arndt** | 52 | Bauhof | Fahrerin im Winterdienst | Viertelband Ost |
+| **Seth McNeil** | 81 | im Ruhestand | erster Geschäftsführer 1994 | Kap. 2 |
+
+Die Profile der Leitung stehen in Kapitel 3, die der übrigen in den genannten Bänden; die Beschäftigten ohne eigenes Viertel stehen im Buch der Menschen Firbrook unter „Bei den Stadtwerken“.
+
+## 7–13 · weitere Kapitel nach dem Leitfaden Organisationsband *(offen)*

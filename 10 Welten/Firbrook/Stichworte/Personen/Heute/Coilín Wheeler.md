@@ -1,0 +1,27 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01051
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01051"]
+alter: 36
+viertel: []
+organisation: ["[[Stadtwerke]]"]
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Coilín Wheeler
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+36 Jahre · Müllwerker der Stadtwerke · Stadtwerke
+
+## Stichworte
+- fährt den kleinen Hecklader durch die Gassen von Altstadt und Neustadt und kennt jede Hofeinfahrt so genau, dass er rückwärts um Ecken kommt, an denen andere aussteigen
+
+## Verbunden mit
+- [[Stadtwerke]] · [[Cedrik Laflamme]] · [[Ciara Ramos]] · [[Giles Nicholas]] · [[Tali McInnes]] · [[Neustadt]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Bei den Stadtwerken]]
