@@ -4123,7 +4123,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 
 ## Abschluss Teil 1
 
-Stufe G: 5 · Stufe A: 14 · Stufe B: 12 · Stufe C: 12 · Stufe E: 19 · zusammen 62 Einträge.
+Stufe G: 5 · Stufe A: 15 · Stufe B: 14 · Stufe C: 12 · Stufe E: 19 · zusammen 65 Einträge.
 
 # Teil 2 · Glenhaven (Arbeitskürzel DK)
 

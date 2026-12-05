@@ -1,6 +1,6 @@
 # Buch der kleinen Vereine *(Entwurf)*
 
-**Zweck:** alle Vereine, Gruppen und festen Runden der Stadt und der Dörfer außer den drei großen Vereinen (Vereinsbücher Fußball, Handball, Eishockey) und den Organisationen mit eigenem Band. Die kleinen Vereine stehen nur hier, im Terminregister und, wo sie einen Ort haben, im Gebäudeführer.
+**Zweck:** alle Vereine, Gruppen und festen Runden der Stadt und der Dörfer außer den drei großen Vereinen (Vereinsbücher Fußball, Handball, Eishockey) und den Organisationen mit eigenem Band.
 
 ## Gliederung
 
@@ -52,7 +52,7 @@
 |---|---|
 | **Name** | TV Firbrook 1848 |
 | **Gegründet** | 1848 |
-| **Mitglieder** | rund 2.400, nach Mitgliedern der zweitgrößte Verein der Stadt hinter Firbrook Athletic |
+| **Mitglieder** | rund 2.400 |
 | **Ort** | Dreifeldhalle und Sportplatz der MacCorquodale-Schulen (GF ST-27), Hallenbad und Freibad (GF ST-36); die Leichtathletik im Leichtathletik- und Breitensportstadion, Ategnatastraße 31; keine eigene Halle |
 | **Vorsitz** | **Morgane Gittins** (42), Grundschullehrerin in der Fischerwiek, im Verein großgeworden, früher Übungsleiterin im Kinderturnen; gewählt, damit der Verein jünger wird |
 | **Abteilungen** | Turnen und Gymnastik, Kinderturnen, Leichtathletik, Schwimmen, Volleyball, Basketball, Badminton, Tischtennis, Tanz, Gesundheits- und Seniorensport |
@@ -124,7 +124,7 @@ Der ruhigste Sport der Stadt und der älteste auf Eis. Wenn der Kurparkteich zuf
 | | |
 |---|---|
 | **Name** | Ruderclub Firwater |
-| **Gegründet** | 1909, von Lehrern des neuen MacCorquodale-Gymnasiums und jungen Fischern aus der Wiek |
+| **Gegründet** | 1909, von Lehrern der Stadt und jungen Fischern aus der Wiek |
 | **Mitglieder** | rund 180 |
 | **Ort** | Bootshaus am Ostufer der Firwater, westlich der Fischerwiek, über den Feldweg vom Ulfsring (ca. 1,9 km): Holzhaus, rot gestrichen wie die Häuser der Wiek, ca. 30 × 12 m, unten die Bootshalle mit zwei Toren zum Steg, oben der Vereinsraum mit Veranda zum Fluss, davor ein Steg von ca. 20 m |
 | **Vorsitz** | **Pauline Fortin** (40), Lehrerin am MacCorquodale-Gymnasium und Trainerin des Schulruderns |
@@ -211,7 +211,7 @@ Wenn in Firbrook ein Dudelsack zu hören ist, gehört er meistens zur Band. Bei 
 | | |
 |---|---|
 | **Name** | Ritterschaft vom Burghügel. Nach Artikel 1 der Satzung „der Orden“; wer „Verein“ sagt, zahlt beim ersten Mal einen Taler in die Ordenskasse und erhält beim zweiten Mal eine Rüge des Ehrengerichts |
-| **Gegründet** | 1925 wieder aufgenommen, als Bürger das seit dem 19. Jahrhundert eingeschlafene Winterturnier erneuerten. Der Orden selbst rechnet ab 1290 und datiert alle Schriftstücke „im Jahr des Landfriedens“, zurzeit im 736. Jahr |
+| **Gegründet** | 1925 wieder aufgenommen, als Bürger das seit dem 19. Jahrhundert eingeschlafene Winterturnier erneuerten. Der Orden selbst rechnet ab 1290 und datiert alle Schriftstücke „im Jahr des Landfriedens“, zurzeit im 737. Jahr |
 | **Mitglieder** | rund 150, streng nach Rang: Ritter, Knappen, Pagen und Burgvolk; die Rangliste hängt im Rittersaal und wird bei jedem Kapitel verlesen |
 | **Ort** | auf der Burg: Ordenskapitel am ersten Freitag im Monat im Rittersaal; Rüstkammer auf dem Dachboden des Marstalls; Nachtwache und Ritterschlag in der Kapelle; zum Turnier stehen die Pferde der Ritter im Marstall; Turnier auf den Wiesen am Burghügel |
 | **Vorsitz** | **Tristan Lacroix** (44), Pferdewirt; im Orden „Herr Tristan, Großmeister der Ritterschaft vom Burghügel“, so auch auf dem Briefkasten seines Hofes |
@@ -220,7 +220,7 @@ Wenn in Firbrook ein Dudelsack zu hören ist, gehört er meistens zur Band. Bei 
 | **Regeln** | Die Satzung hat 214 Artikel und einen Anhang über zulässige Knöpfe. Moderne Stoffe, Reißverschlüsse, Sonnenbrillen und sichtbare Uhren sind auf dem Turnierplatz verboten, auch beim Auf- und Abbau. Während des Kapitels wird gesiezt und mit Titel angesprochen. Das Protokoll wird von Hand geführt, mit Feder. Pagen dienen ein Jahr, bevor sie Knappe werden können. Wer Ritter werden will, legt eine Prüfung in Reiten, Waffenkunde, Wappenkunde und Satzung ab, fastet am Tag davor und hält in der längsten Nacht Wache in der Kapelle, bis er geschlagen wird. Streitfragen entscheidet ein Ehrengericht aus drei Rittern, das in voller Rüstung tagt. |
 | **Feste Termine** | Ordenskapitel am ersten Freitag im Monat; Schwur des Landfriedens auf der Burg zum Auftakt des Turniers; Winterturnier in den ersten Wintertagen; Nachtwache und Ritterschlag in der längsten Nacht |
 
-Der Orden versteht sich als Hüter des Landfriedens von 1290. Jedes Jahr schwören die Ritter ihn neu, Kelten und Normannen auf dieselbe Reliquie, mit einem Wortlaut, den der Großmeister selbst aus dem Lateinischen übertragen hat und an dem seit 1987 kein Wort geändert werden darf.
+Der Orden versteht sich als Hüter des Landfriedens von 1290. Jedes Jahr schwören die Ritter ihn neu, Kelten und Normannen auf dieselbe Reliquie, mit einem Wortlaut, den ein früherer Großmeister aus dem Lateinischen übertragen hat und an dem seit 1987 kein Wort geändert werden darf.
 
 Das Ehrengericht hat in den letzten Jahren unter anderem verhandelt: eine Gürtelschnalle, die nachweislich aus dem 14. Jahrhundert stammte; die Frage, ob ein Pferd namens Kevin turnierfähig ist (abgelehnt; es tritt seitdem als „Cunobelinos“ an); einen Knappen, der beim Aufbau aus einer Thermoskanne trank (Verwarnung, Thermoskanne eingezogen).
 
@@ -279,7 +279,7 @@ Der Verein hat dem Dorf das Bergwerk zurückgegeben, diesmal ohne Silber. Wer in
 | **Name** | Kleingartenverein Firbrook |
 | **Gegründet** | 1919, nach dem Hunger der Kriegsjahre, auf Land, das die Stadt den Arbeiterfamilien in Gartenfeld überließ |
 | **Mitglieder** | rund 320, eine Parzelle je Mitglied; 317 Parzellen von etwa 11 × 15 m mit Laube |
-| **Ort** | fünf Anlagen, drei in Gartenfeld, zwei in der Fischerwiek; Vereinsheim in der größten Anlage in Gartenfeld, am Radieschenweg |
+| **Ort** | fünf Anlagen, drei in Gartenfeld, zwei in der Fischerwiek; Vereinsheim in der größten Anlage in Gartenfeld, an der Radieschengasse |
 | **Vorsitz** | **Émilie Winterbottom** (66), Lehrerin für Französisch im Ruhestand; züchtet alte Rosensorten, die in der Höhenlage eigentlich nicht wachsen dürften, und hat einer davon den Namen „Firbrook“ gegeben. Am Gartenfest stellt sie sie aus, und niemand darf sie anfassen |
 | **Was er tut** | verpachtet die Parzellen und wacht über die Gartenordnung: Heckenhöhe, Laubengröße, ein Drittel Gemüse; Saatgutbörse; Fachberatung für Obstbäume in der Höhenlage; Schulgarten mit der Grundschule |
 | **Feste Termine** | Saatgutbörse im März; Gartenfest im August; Erntedank mit Preis für den schwersten Kürbis im Oktober |
@@ -431,7 +431,7 @@ Tessa Nissen hat den Platz ihres Großvaters geerbt und mit ihm die Pflicht, jed
 | **Name** | Stammtisch der Ehemaligen |
 | **Gegründet** | 1974, als die erste Generation nach dem Krieg in Ruhestand ging |
 | **Mitglieder** | rund 40 Ruheständler der Stadtverwaltung, von der Amtsleiterin bis zum Stadtgärtner |
-| **Ort** | Gasthaus an der Salzbrücke, Altstadt; das Hinterzimmer mit Blick auf die Brücke |
+| **Ort** | Gasthaus an der Salzbrücke, Salzstraße 2, Altstadt; das Hinterzimmer mit Blick auf die Brücke |
 | **Vorsitz** | **Montague Richardson** (74), ehemaliger Stadtkämmerer |
 | **Was er tut** | trifft sich jeden ersten Donnerstag im Monat; liest die Ratsprotokolle vor und kommentiert sie; schickt jedes Jahr einen Brief an den Bürgermeister mit allem, was früher besser geregelt war |
 

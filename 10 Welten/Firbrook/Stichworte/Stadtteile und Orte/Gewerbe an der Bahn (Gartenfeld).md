@@ -20,7 +20,7 @@ Am Mühlkanal das Kanalviertel mit den Grachten, an der Herluinstraße das Bahnh
 - die Straße im Bogen um das Gewerbe an der Bahn
 - Gewerbe an der Bahn und Güterbahnhof
 - Güterbahnhof und Gewerbe an der Bahn.
-- Im Gewerbe an der Bahn Lagerhäuser mit Anschlussgleis, Speditionen, eine Radwerkstatt und eine Zimmerei; im Kanalviertel kleine Werkstätten in den Souterrains; im Wohngebiet Werkstätten in den Gartenhäusern.
+- Im Gewerbe an der Bahn Lagerhäuser mit Anschlussgleis, Speditionen, eine Radwerkstatt, eine Zimmerei und die Christbaumschmuck-Manufaktur Halvorsen mit Werkstatt und Lager, die gläserne Figuren bläst und bemalt; im Kanalviertel kleine Werkstätten in den Souterrains; im Wohngebiet Werkstätten in den Gartenhäusern.
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Mühlkanal]] · [[Herluinstraße]] · [[Wohngebiet am Rand (Gartenfeld)]]

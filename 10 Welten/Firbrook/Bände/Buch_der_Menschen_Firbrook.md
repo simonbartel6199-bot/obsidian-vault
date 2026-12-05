@@ -636,7 +636,7 @@ Hepworth wohnt bei Redfern und lernt bei Metcalfe. Die Oldroyds und die Midgleys
 
 #### Leise Verbindungen
 
-Townsend wohnt bei Prescott und fährt mit Crabtree, den Winterbottom ankündigt. Pickering spielt im Pavillon, um den Langley die Beete pflanzt. Marlow schickt die Kurgäste nach dem Bad in die Trinkhalle. Worthington, Stanley und Arm bilden das Team am Westrand; Stanley läuft beim Kurpark-Lauf, den Langley mit den Gärtnern ausrichtet.
+Townsend wohnt bei Prescott und fährt mit Crabtree, den Winterbottom ankündigt. Pickering spielt im Pavillon, um den Langley die Beete pflanzt. Marlow schickt die Kurgäste nach dem Bad in die Trinkhalle. Worthington, Stanley und Arm bilden das Team am Westrand; Stanley läuft beim Kurpark-Lauf, den der TV Firbrook 1848 ausrichtet und bei dem Langley mit den Gärtnern hilft.
 
 ### An der Ategnatastraße
 
@@ -666,7 +666,7 @@ Townsend wohnt bei Prescott und fährt mit Crabtree, den Winterbottom ankündigt
 
 #### Leise Verbindungen
 
-Radcliffe, Haworth und Barker arbeiten am Friedhof, den Bentley verwaltet; Denton holt sich bei ihr die alten Grablisten. Eastwood schließt das Haus auf, in dem Denton unter dem Dach sitzt. Horn lässt seine Fahrschüler vor der Wache halten, damit Wolff ihnen zeigt, wie viel Platz ein Löschfahrzeug braucht. Birch und Dawes richten am Stadion den Kurpark-Lauf aus, bei dem Flynn Stanley gewinnt.
+Radcliffe, Haworth und Barker arbeiten am Friedhof, den Bentley verwaltet; Denton holt sich bei ihr die alten Grablisten. Eastwood schließt das Haus auf, in dem Denton unter dem Dach sitzt. Horn lässt seine Fahrschüler vor der Wache halten, damit Wolff ihnen zeigt, wie viel Platz ein Löschfahrzeug braucht. Birch und Dawes richten am Stadion den Kurpark-Lauf mit aus, bei dem Flynn Stanley gewinnt.
 
 ---
 

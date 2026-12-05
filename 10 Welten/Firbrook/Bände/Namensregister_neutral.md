@@ -37,7 +37,7 @@
 ### Britisch (englisch)
 *vor 1955:* Ethel, Hattie **(1)**, Lilian, Marjorie, Maud **(1)**, Mildred **(1)**, Olive, Primrose, Prudence, Rosamund, Winnie, Agatha **(1)**, Dorothy, Joan, Mavis **(1)**, Millicent, Nettie, Peggy **(1)**, Phyllis, Sybil, Thomasina, Freda, Beryl, Edna, Doris **(1)**, Gladys, Irene, Joyce
 *1955–1970:* Shirley, Sheila **(1)**, Brenda **(1)**, Gillian **(1)**, Janet **(1)**, Julie **(1)**, Karen **(1)**, Linda, Lynne, Maureen, Pamela, Sandra **(1)**, Rosemary **(1)**, Wendy **(1)**
-*1970–1985:* Tracey **(1)**, Imogen **(1)**, Hayley **(1)**, Stacey **(1)**, Kelly **(1)**, Leanne **(1)**, Natalie **(1)**, Samantha, Vicky **(1)**, Gemma **(2)**, Amber **(1)**, Bethany **(1)**, Lauren **(1)**, Leah **(1)**
+*1970–1985:* Tracey **(1)**, Imogen **(2)**, Hayley **(1)**, Stacey **(1)**, Kelly **(1)**, Leanne **(1)**, Natalie **(1)**, Samantha, Vicky **(1)**, Gemma **(2)**, Amber **(1)**, Bethany **(1)**, Lauren **(1)**, Leah **(1)**
 *1985–2000:* Harriet **(1)**, Kate **(1)**, Philippa **(1)**, Pippa **(1)**, Bryony **(3)**, Felicity **(1)**, Georgina **(2)**, Lucinda, Tabitha, Verity, Hope, Joy
 *nach 2000:* Beatrix, Cecily, Honor, Nancy, Audrey, Eleanor, Emmeline, Hermione, Hester, Edie, Ottoline, Araminta, Octavia, Clemency, Jessamine, Lettice, Willa, Bella, Lexi, Lacey, Theodora, Julie
 
@@ -54,7 +54,7 @@
 *1970–1985:* Davina **(1)**, Mairead **(2)**, Seonaid **(1)**, Morven **(1)**, Karis
 *1985–2000:* Ailsa **(3)**, Ainsley **(1)**, Ainslie, Blair **(1)**, Caitlin **(2)**, Eilidh **(3)**, Iona **(3)**, Isobel **(1)**, Mhairi **(2)**, Mairi **(3)**, Mirren **(1)**, Fergie, Finola **(1)**, Eryn **(1)**, Kelsi, Jessica, Hannah **(1)**, Holly **(1)**, Sophie **(2)**, Nina **(1)**, Robyn **(2)**, Lucy, Chloe
 *nach 2000:* Maisie **(1)**, Caitriona, Caoimhe, Darcey **(1)**, Sorcha **(2)**, Cailin, Fia **(2)**, Raelyn, Pixie, Grace, Emily, Millie, Lily, Ella **(2)**, Evie **(1)**, Hallie, Maya, Elsie **(1)**, Orla **(3)**, Aria, Daisy, Willow, Lottie, Ruby, Gracie, Poppy, Sienna **(1)**, Georgia, Mila **(2)**, Arabella, Layla, Remi, Phoebe, Ellie **(1)**, Lyla, Alice, Florence, Zara, Molly, Mabel, Sadie, Skye, Callie, Violet, Maeva, Summer, Fiadh **(2)**, Penelope, Eva, Rose, Nova, Myla, Niamh **(1)**, Cora, Quinn, Romy, Clara, Lilly, Rosa **(1)**, Nora **(2)**, Eloise, Heidi, Matilda, Mollie, Flora, Annie, Hazel, Darcy, Billie, Lilah
-*zeitlos:* Bonnie, Glenna **(1)**, Deenah, Ivera, Muira, Mór, Muirne **(1)**, Murron, Rowan **(1)**, Morag **(4)**, Rosie **(1)**, Margot **(1)**, Imogen **(1)**
+*zeitlos:* Bonnie, Glenna **(1)**, Deenah, Ivera, Muira, Mór, Muirne **(1)**, Murron, Rowan **(1)**, Morag **(4)**, Rosie **(1)**, Margot **(1)**
 
 ### Walisisch
 *vor 1955:* Blodwen **(1)**, Gwladys **(1)**, Glenys **(2)**, Winifred **(1)**, Winnifred, Olwen **(1)**, Olwyn, Nesta **(1)**, Gwenfrewi

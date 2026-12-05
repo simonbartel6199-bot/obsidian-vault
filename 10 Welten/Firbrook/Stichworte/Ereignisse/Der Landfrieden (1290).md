@@ -12,7 +12,7 @@ tags: [firbrook, stichwort, ereignis, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Der Landfrieden: Der Fürst lässt Kelten und Normannen einen Frieden beschwören; wer eine Fehde beginnt, verliert sein Lehen; dazu stiftet er ein Turnier, das jedes Jahr in den ersten Wintertagen unter der Burg stattfindet
+Der Landfrieden: Der Fürst lässt Kelten und Normannen einen Frieden beschwören; wer eine Fehde beginnt, verliert sein Lehen; dazu stiftet er ein Turnier, das jedes Jahr in den ersten Wintertagen unter der Burg stattfindet, bis es im 19. Jahrhundert einschläft
 
 ## Stichworte
 - Im Jahr 1290 hat das Tal genug.

@@ -66,7 +66,7 @@
 | **1253** | **Schlacht auf den Totenmatten:** Im Thronstreit nach dem Tod des letzten Fürsten aus dem Haus des Tancrède siegt der keltische Kreuzfahrer Eporedorix über das Haus vom Vorland und die Burgmannen; rund vierhundert Tote; die Ordensritter pflegen die Verwundeten aller Seiten; Beginn des Hauses des Eporedorix |
 | **1261** | **Der Raubritter vom Salzpass:** Der Raubritter Drogo le Noir überfällt vom Schwarzen Turm am Salzpass aus Reisende und erschlägt fünf Pilger; die Ordensritter stürmen den Turm, neun fallen; nach einem Winter Belagerung wird er ausgeliefert und enthauptet, der Turm geschleift |
 | **1274** | Großer Stadtbrand; Neubau der Altstadt in Stein und Fachwerk |
-| **1290** | **Der Landfrieden:** Der Fürst lässt Kelten und Normannen einen Frieden beschwören; wer eine Fehde beginnt, verliert sein Lehen; dazu stiftet er ein Turnier, das jedes Jahr in den ersten Wintertagen unter der Burg stattfindet |
+| **1290** | **Der Landfrieden:** Der Fürst lässt Kelten und Normannen einen Frieden beschwören; wer eine Fehde beginnt, verliert sein Lehen; dazu stiftet er ein Turnier, das jedes Jahr in den ersten Wintertagen unter der Burg stattfindet, bis es im 19. Jahrhundert einschläft |
 | **1312–1316** | **Säumerkrieg:** Aufstand der Säumer und Bürger gegen den Fürsten und seine Ritter wegen des Zolls; Belagerung der Burg; die Ordensritter vermitteln den Frieden, der Zoll geht zur Hälfte an die Stadt |
 | **1336** | Weihe des Chors der Kathedrale am Nikolaustag |
 | **1349** | Die Pest erreicht über die Pässe das Tal; Pesthaus vor den Mauern, daraus das erste Spital |
@@ -131,6 +131,7 @@
 | **1920** | Maud Rennie wird die erste Bürgermeisterin der Stadt |
 | **1920er** | Stadion in Hufeisenform für den Fußballverein |
 | **1923** | **Gründung der Hochschule** am Kloster aus der Klosterschule |
+| **1925** | Bürger erneuern das eingeschlafene Winterturnier unter der Burg |
 | **1924** | Brand in den Fachwerkgassen, der Wasserturm hält den Druck |
 | **1927** | Großes Hochwasser; die Dampflok 24 001 kommt ins Tal |
 | **1930er** | Bau und Eröffnung der Rennstrecke durch den Automobilclub; wenige Jahre später das Hotel |

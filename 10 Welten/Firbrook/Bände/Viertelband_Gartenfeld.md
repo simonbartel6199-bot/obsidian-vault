@@ -422,7 +422,7 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 
 **Kein großer Betrieb, aber ein großer Knoten.** Kein einzelnes Haus hat mehr als hundert Beschäftigte; was Gartenfeld prägt, ist der Takt des Bahnhofs. Zur vollen Stunde, wenn der RE kommt und geht, füllen sich Bahnhofsplatz und Herluinstraße; dazwischen ist es ruhig.
 
-**Werkstätten und Lager.** Im Gewerbe an der Bahn Lagerhäuser mit Anschlussgleis, Speditionen, eine Radwerkstatt und eine Zimmerei; im Kanalviertel kleine Werkstätten in den Souterrains; im Wohngebiet Werkstätten in den Gartenhäusern.
+**Werkstätten und Lager.** Im Gewerbe an der Bahn Lagerhäuser mit Anschlussgleis, Speditionen, eine Radwerkstatt, eine Zimmerei und die Christbaumschmuck-Manufaktur Halvorsen mit Werkstatt und Lager, die gläserne Figuren bläst und bemalt; im Kanalviertel kleine Werkstätten in den Souterrains; im Wohngebiet Werkstätten in den Gartenhäusern.
 
 ### Was vom früheren Gewerbe bleibt
 

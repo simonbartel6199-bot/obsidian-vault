@@ -190,9 +190,9 @@ Der Verein folgt der **50+1-Regel** nach deutschem Vorbild: Die Profimannschaft 
 | **Kristian Holmqvist** | 46 | Sport | früherer Verteidiger aus Schweden, seit zehn Jahren im Tal | kühl, gründlich, holt Spieler lieber zu früh als zu spät |
 | **Nadine Boucher** | 42 | Finanzen und Vermarktung | Betriebswirtin, kam aus dem Tourismus der Kuranlage | schnell, freundlich, verhandelt mit dem Investor auf Augenhöhe |
 
-**Der Investor.** Die Christbaumschmuck-Manufaktur Halvorsen bläst und bemalt Glasschmuck von Hand, Kugeln, Laternen und Sterne, und verschickt ihn in alle Welt; Werkstatt und Lager stehen im Gewerbe an der Bahn in Gartenfeld, im Advent hat sie ein Schaufenster in der Altstadt. Sie ist in dritter Generation in Familienhand; der Großvater kam als Glasbläser ins Tal und spielte mit den Bergleuten auf dem Kurparkteich. Seitdem hängt in jeder Werkstatt eine violett-gelbe Kugel. Zum Advent gibt es jedes Jahr eine Sonderkugel mit Grubenlampe, deren Erlös an die Akademie geht.
+**Der Investor.** Die Christbaumschmuck-Manufaktur Halvorsen bläst und bemalt gläserne Figuren von Hand, Engel, Nikoläuse, Vögel und Tiere des Tals, und verschickt sie in alle Welt; Werkstatt und Lager stehen im Gewerbe an der Bahn in Gartenfeld, im Advent hat sie ein Schaufenster in der Altstadt. Sie ist in dritter Generation in Familienhand; der Großvater kam als Glasbläser ins Tal und spielte mit den Bergleuten auf dem Kurparkteich. Seitdem hängt in jeder Werkstatt ein violett-gelber Fischadler aus Glas. Zum Advent gibt es jedes Jahr einen gläsernen Bergmann mit Grubenlampe, dessen Erlös an die Akademie geht.
 
-**Imogen Halvorsen (55), Geschäftsführerin und Glasbläsermeisterin**, sitzt für die Manufaktur im Aufsichtsrat. Sie bläst die Adventskugel jedes Jahr selbst als erste. In den Sitzungen sagt sie selten etwas; liegt der Etat für den Kader auf dem Tisch, legt sie eine Kugel daneben und sagt, auch Glas halte nur, wenn man es nicht überhitzt.
+**Imogen Halvorsen (55), Geschäftsführerin und Glasbläsermeisterin**, sitzt für die Manufaktur im Aufsichtsrat. Sie bläst den gläsernen Bergmann jedes Jahr selbst als ersten. In den Sitzungen sagt sie selten etwas; liegt der Etat für den Kader auf dem Tisch, legt sie eine Glasfigur daneben und sagt, auch Glas halte nur, wenn man es nicht überhitzt.
 
 ## Kapitel 7 · Trainerstab
 

@@ -22,7 +22,7 @@ Winterturnier der Ritter, seit 1290
 - Beim Winterturnier unter der Burg wird das bis heute ausgetragen, nach Regeln.
 - Beim Winterturnier unter der Burg wird der alte Gegensatz nach Regeln ausgetragen.
 - Was das bedeutet: Die Burg auf dem Hügel, das Monument auf der Festwiese, das Winterturnier unter der Burg und eine Stadt, in der keltische und normannische Namen nebeneinander stehen.
-- Schon in den ersten Wintertagen kommt die Stadt zum Winterturnier auf die Wiesen am Burghügel, wie seit 1290.
+- Schon in den ersten Wintertagen kommt die Stadt zum Winterturnier auf die Wiesen am Burghügel, gestiftet 1290 und seit 1925 wieder jedes Jahr.
 
 ## Verbunden mit
 - [[Der Landfrieden (1290)]] · [[Burg (Unterstadt)]] · [[Unterstadt]]
@@ -31,6 +31,8 @@ Winterturnier der Ritter, seit 1290
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
   - [[Terminregister#Winter]]
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Zeitleiste]]
 - [[Bauwerksbuch_Burg]]
   - [[Bauwerksbuch_Burg#3.7 · Marstall]]
 - [[Buch_der_kleinen_Vereine]]

@@ -19,8 +19,8 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - , sitzt für die Manufaktur im Aufsichtsrat
-- Sie bläst die Adventskugel jedes Jahr selbst als erste
-- In den Sitzungen sagt sie selten etwas; liegt der Etat für den Kader auf dem Tisch, legt sie eine Kugel daneben und sagt, auch Glas halte nur, wenn man es nicht überhitzt
+- Sie bläst den gläsernen Bergmann jedes Jahr selbst als ersten
+- In den Sitzungen sagt sie selten etwas; liegt der Etat für den Kader auf dem Tisch, legt sie eine Glasfigur daneben und sagt, auch Glas halte nur, wenn man es nicht überhitzt
 
 ## Verbunden mit
 - [[Candlewick HC]]
