@@ -33,3 +33,5 @@ hinter dem Kurhotel zum Nordtor des Kurparks
   - [[Gebaeudefuehrer#ST-59 · Kuranlage · A]]
   - [[Gebaeudefuehrer#ST-60 · Kurhotel · A]]
   - [[Gebaeudefuehrer#Lageplan_Kurpark.svg]]
+- [[Themenband_Vereine_und_Sport]]
+  - [[Themenband_Vereine_und_Sport#6 · Sportstätten]]

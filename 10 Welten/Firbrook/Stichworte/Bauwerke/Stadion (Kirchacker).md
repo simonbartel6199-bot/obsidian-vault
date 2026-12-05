@@ -52,6 +52,7 @@ Baujahre 1920er, Ausbau 2000er · Bau in Form eines Rechtecks mit gerundeten Eck
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#1 · Überblick]]
   - [[Themenband_Vereine_und_Sport#Firbrook Athletic 1900]]
+  - [[Themenband_Vereine_und_Sport#6 · Sportstätten]]
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Kapitel 4 · Arena und Trainingshalle]]
 - [[Vereinsbuch_Fussball]]

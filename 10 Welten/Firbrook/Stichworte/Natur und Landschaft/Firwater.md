@@ -88,6 +88,7 @@ Fluss, *die* Firwater, 28 m · aus dem Kranichsee durch die Außengebiete im Wes
   - [[Themenband_Vereine_und_Sport#Ruderclub Firwater]]
   - [[Themenband_Vereine_und_Sport#Angelverein Firwater]]
   - [[Themenband_Vereine_und_Sport#Automobilclub Salzpass]]
+  - [[Themenband_Vereine_und_Sport#6 · Sportstätten]]
 - [[Viertelband_Gartenfeld]]
   - [[Viertelband_Gartenfeld#1520–1560 · Der Kanal]]
   - [[Viertelband_Gartenfeld#1927 · Das Hochwasser]]

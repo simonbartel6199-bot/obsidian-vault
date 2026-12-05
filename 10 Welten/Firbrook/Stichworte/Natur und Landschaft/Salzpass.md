@@ -81,6 +81,7 @@ Pass, Passstraße West · Westen, ca. 2.170 m
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#1 · Überblick]]
   - [[Themenband_Vereine_und_Sport#Automobilclub Salzpass]]
+  - [[Themenband_Vereine_und_Sport#6 · Sportstätten]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#Um 1180 · Der Markt]]
   - [[Viertelband_Altstadt#Die Straßen]]

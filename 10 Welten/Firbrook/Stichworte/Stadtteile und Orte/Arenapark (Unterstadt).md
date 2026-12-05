@@ -56,3 +56,5 @@ Im Osten der Arenapark mit Arena, Hallenbad und Freibad.
   - [[Stadtband#Einrichtungen in den Stadtteilen]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Sport und Freizeit]]
+- [[Themenband_Vereine_und_Sport]]
+  - [[Themenband_Vereine_und_Sport#6 · Sportstätten]]

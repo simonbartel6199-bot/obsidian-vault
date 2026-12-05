@@ -43,6 +43,7 @@ Baujahre 1834 (Badegarten), 1894–1898 (Park) · Kurpark der Belle Époque, vor
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#Firbrook Curling Club]]
   - [[Themenband_Vereine_und_Sport#Das Eis]]
+  - [[Themenband_Vereine_und_Sport#6 · Sportstätten]]
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Kapitel 4 · Arena und Trainingshalle]]
 - [[Viertelband_Nordwest]]

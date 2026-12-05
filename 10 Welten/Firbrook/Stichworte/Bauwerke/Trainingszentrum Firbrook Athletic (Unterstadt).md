@@ -41,5 +41,6 @@ Baujahre 2000er, mit dem Nachrücken in die National Football League · Neugotik
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#1 · Überblick]]
   - [[Themenband_Vereine_und_Sport#Firbrook Athletic 1900]]
+  - [[Themenband_Vereine_und_Sport#6 · Sportstätten]]
 - [[Vereinsbuch_Fussball]]
   - [[Vereinsbuch_Fussball#Trainingszentrum]]

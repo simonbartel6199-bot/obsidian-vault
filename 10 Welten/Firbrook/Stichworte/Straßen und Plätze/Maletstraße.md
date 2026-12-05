@@ -35,6 +35,7 @@ die Straße um Stadion und Festwiese
   - [[Gebaeudefuehrer#ST-56 · Monument der Totenmatten · A]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#Firbrook Athletic 1900]]
+  - [[Themenband_Vereine_und_Sport#6 · Sportstätten]]
 - [[Vereinsbuch_Fussball]]
   - [[Vereinsbuch_Fussball#Kapitel 1 · Steckbrief]]
   - [[Vereinsbuch_Fussball#Stadion]]

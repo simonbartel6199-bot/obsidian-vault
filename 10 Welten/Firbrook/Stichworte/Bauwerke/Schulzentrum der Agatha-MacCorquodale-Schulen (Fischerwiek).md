@@ -54,6 +54,7 @@ Baujahre 1908–1912 (Gymnasium und Realschule), 1928 (Grundschule), 1974 (Dreif
   - [[Themenband_Vereine_und_Sport#Firbrook HK]]
   - [[Themenband_Vereine_und_Sport#TV Firbrook 1848]]
   - [[Themenband_Vereine_und_Sport#Laufclub Wiek]]
+  - [[Themenband_Vereine_und_Sport#6 · Sportstätten]]
 - [[Vereinsbuch_Handball]]
   - [[Vereinsbuch_Handball#Kapitel 4 · Arena und Trainingshalle]]
 - [[Viertelband_West]]

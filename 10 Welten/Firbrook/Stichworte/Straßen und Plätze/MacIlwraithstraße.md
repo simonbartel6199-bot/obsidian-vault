@@ -37,6 +37,7 @@ die Straße um Arenapark, Hallenbad und Freibad, mit dem Parkplatz
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#Firbrook HK]]
   - [[Themenband_Vereine_und_Sport#Candlewick HC]]
+  - [[Themenband_Vereine_und_Sport#6 · Sportstätten]]
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Kapitel 4 · Arena und Trainingshalle]]
 - [[Vereinsbuch_Handball]]
