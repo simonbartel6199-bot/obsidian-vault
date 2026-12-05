@@ -341,4 +341,4 @@ Das Sportjahr nach Jahreszeiten, nur mit Terminen aus dem Terminregister. Tage u
 
 An Eishockeytagen gehört dieselbe Kurve den Ospreys, in Violett und Gold. Die Night Shift trifft sich auf dem Vorplatz, in der dunklen Halle schreit ein Fischadler, und Lady Kiera fliegt von der Hand ihres Falkners durch das Scheinwerferlicht. Fällt ein Tor, heult die alte Grubensirene aus Candlewick, und von den Rängen ruft es „Glück auf!“.
 
-**Und daneben.** Während das Flutlicht brennt, läuft donnerstags der Laufclub Wiek seine Runden auf dem Sportplatz der MacCorquodale-Schulen, im Lesesaal der Stadtbibliothek spielt der Schachclub, und an zwei Abenden in der Woche gleiten unter der Arena die Curlingsteine über das Eis der Trainingshalle.
+**Und daneben.** *(offen: hängt von den Spieltagen im Ligenband ab)* Während das Flutlicht brennt, läuft donnerstags der Laufclub Wiek seine Runden auf dem Sportplatz der MacCorquodale-Schulen, im Lesesaal der Stadtbibliothek spielt der Schachclub, und an zwei Abenden in der Woche gleiten unter der Arena die Curlingsteine über das Eis der Trainingshalle.
