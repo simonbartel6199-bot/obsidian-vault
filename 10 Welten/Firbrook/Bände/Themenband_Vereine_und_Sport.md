@@ -40,7 +40,7 @@
 
 ---
 
-## 2 · Profisport *(Entwurf)*
+## 2 · Profisport
 
 Drei Vereine spielen in den obersten Ligen. Jeder hat ein eigenes Vereinsbuch; hier stehen sie nur im Kurzeintrag.
 
@@ -85,7 +85,59 @@ Drei Vereine spielen in den obersten Ligen. Jeder hat ein eigenes Vereinsbuch; h
 **Was die drei verbindet.** Alle drei sind aus einem Teil der Stadt gewachsen, der Fußball aus der Eisenbahn, der Handball aus der Fischerwiek, das Eishockey aus dem Bergbau von Candlewick, und alle drei tragen heute die ganze Stadt. Handball und Eishockey teilen sich seit den 1970er-Jahren eine Halle, erst die alte Mehrzweckhalle, seit 2025 die Rosalie-Bouchard-Arena.
 
 
-## 3 · Breitensport *(offen)*
+## 3 · Breitensport *(Entwurf)*
+
+Den Breitensport tragen vier Vereine und Gruppen, alle mit Eintrag im Buch der kleinen Vereine, Kapitel 2; hier stehen sie im Kurzeintrag. Keiner hat eine eigene Halle: Sie teilen sich die Dreifeldhalle und den Sportplatz der MacCorquodale-Schulen, das Hallen- und Freibad und das Leichtathletik- und Breitensportstadion.
+
+### TV Firbrook 1848
+
+| | |
+|---|---|
+| **Gegründet** | 1848, der älteste Verein der Stadt; aus ihm gingen die Feuerwehr von 1862 und zur Hälfte der Fußballverein von 1900 hervor |
+| **Mitglieder** | rund 2.400 |
+| **Abteilungen** | Turnen und Gymnastik, Kinderturnen, Leichtathletik, Schwimmen, Volleyball, Basketball, Badminton, Tischtennis, Tanz, Gesundheits- und Seniorensport |
+| **Vorsitz** | **Morgane Gittins** (42), Grundschullehrerin in der Fischerwiek, früher Übungsleiterin im Kinderturnen |
+| **Ort** | Dreifeldhalle und Sportplatz der MacCorquodale-Schulen (GF ST-27), Hallenbad und Freibad (GF ST-36), Leichtathletik- und Breitensportstadion, Ategnatastraße 31 |
+| **Im Jahreslauf** | Schauturnen im Frühjahr, Sportabzeichentag und Kurpark-Lauf im Sommer, Weihnachtsturnen der Kinder im Advent (Terminregister) |
+| **Besonderheit** | fast jedes Kind der Stadt turnt hier einmal; der Verein gewinnt selten etwas und will es auch nicht |
+
+### FC Klosterbrunn
+
+| | |
+|---|---|
+| **Gegründet** | 1921 von Arbeitern, die bei Athletic nicht unterkamen |
+| **Mitglieder** | rund 350; zwei Herrenmannschaften, Altherren, Jugend von den Bambini bis zur A-Jugend |
+| **Liga** | unterste Amateurklasse |
+| **Vorsitz** | **Dustin Serra** (48), Elektriker mit eigenem Betrieb, früher Mittelstürmer der ersten Mannschaft |
+| **Ort** | Leichtathletik- und Breitensportstadion, Ategnatastraße 31: Rasenfeld, Nebenplatz, Vereinsraum im Funktionsgebäude |
+| **Im Jahreslauf** | Sommerturnier der Freizeitmannschaften (Terminregister) |
+| **Besonderheit** | die größten Talente wechseln früh ins Nachwuchszentrum von Firbrook Athletic; manchmal kommt einer als Profi zum Zuschauen zurück |
+
+### Laufclub Wiek
+
+| | |
+|---|---|
+| **Gegründet** | 2011, lose Gruppe ohne Verein und Beitrag |
+| **Teilnehmer** | rund 60, donnerstags meist 20 bis 30 |
+| **Leitung** | **Jan G. Sund** (40), Lauftrainer |
+| **Ort** | Sportplatz der MacCorquodale-Schulen (GF ST-27); Strecke über den Bootsweg zum Wiekenahorn |
+| **Im Jahreslauf** | Lauftreff donnerstags, Kurpark-Lauf, Silvesterlauf auf dem Bootsweg (Terminregister) |
+| **Besonderheit** | jeden Morgen um sechs der Lauf von Sunds Haustür aus; wer zu schnell wird, den schickt er zum Turnverein |
+
+### Schachclub Firbrook
+
+| | |
+|---|---|
+| **Gegründet** | 1896 im Lesesaal der Stadtbibliothek |
+| **Mitglieder** | rund 70, dazu eine Schulschachgruppe |
+| **Liga** | Mannschaft in der Liga des Vorlands |
+| **Vorsitz** | **Mateo Ferreira** (29), Taxifahrer am Bahnhofsplatz, der jüngste Vorsitzende der Vereinsgeschichte |
+| **Ort** | Lesesaal der Stadtbibliothek (GF ST-17), donnerstags ab 19 Uhr |
+| **Im Jahreslauf** | Stadtmeisterschaft im Winter, Blitzturnier am Bahnhofsplatz im Sommer (Terminregister) |
+| **Besonderheit** | im Sommer Blitzschach unter der Marquise des Grand Hôtel, wo stehen bleibt, wer zusehen will |
+
+**Was das bedeutet.** Wer in Firbrook Sport treiben will, ohne in einem der großen Vereine zu spielen, kommt fast immer beim Turnverein unter, und wer es noch einfacher will, läuft donnerstags mit der Wiek. Der Breitensport hat keine eigenen Bauten, er lebt in den Schulhallen und im Stadion an der Ategnatastraße, und abends sind diese Hallen voll.
+
 
 ## 4 · Wintersport *(offen)*
 
