@@ -13,12 +13,12 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hugues Fitz-Néel, Erbe des alten Hauses Néel, das seit den Fehden ein Vermögen mit Holz und Grund gemacht hat, gründet mit ihnen den Automobilclub Salzpass *(Entwurf)* und richtet jeden Sommer ein Bergrennen am Salzpass aus.
+Hugues Fitz-Néel, Erbe des alten Hauses Néel, das seit den Fehden ein Vermögen mit Holz und Grund gemacht hat, gründet mit ihnen den Automobilclub Salzpass und richtet jeden Sommer ein Bergrennen am Salzpass aus.
 
 ## Stichworte
 - 1905 von Hugues Fitz-Néel und Kurgästen, für die Bergrennen am Salzpass (Geschichtsbuch)
 - 1903–1906 · Das Grandhotel: Hugues Fitz-Néel, Erbe des alten Hauses Néel, baut am Kurpark das größte der Kurhotels.
-- Hugues Fitz-Néel, Erbe des alten Hauses Néel, das seit den Fehden ein Vermögen mit Holz und Grund gemacht hat, gründet mit ihnen den Automobilclub Salzpass *(Entwurf)* und richtet jeden Sommer ein Bergrennen am Salzpass aus.
+- Hugues Fitz-Néel, Erbe des alten Hauses Néel, das seit den Fehden ein Vermögen mit Holz und Grund gemacht hat, gründet mit ihnen den Automobilclub Salzpass und richtet jeden Sommer ein Bergrennen am Salzpass aus.
 - Hugues Fitz-Néel, Erbe des alten Hauses Néel, das seit den Fehden ein Vermögen mit Holz und Grund gemacht hat, gründet mit ihnen einen Automobilclub und richtet jeden Sommer ein Be…
 - 1905 von Hugues Fitz-Néel und Kurgästen, für die Bergrennen am Salzpass
 

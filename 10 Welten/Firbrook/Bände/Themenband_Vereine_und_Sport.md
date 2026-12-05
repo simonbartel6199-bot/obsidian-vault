@@ -194,7 +194,7 @@ Der Winter im Tal ist lang und schneesicher, und die Berge beginnen am Stadtrand
 
 ## 5 · Berg, Wasser und Motor *(Entwurf)*
 
-Drei Vereine treiben ihren Sport draußen, an den Bergen, auf dem Fluss und an der Rennstrecke. Alle drei stehen ausführlich im Buch der kleinen Vereine, Kapitel 2; hier stehen sie im Kurzeintrag.
+Vier Vereine treiben ihren Sport draußen, an den Bergen, auf dem Fluss und an der Rennstrecke. Alle vier stehen ausführlich im Buch der kleinen Vereine, Kapitel 2; hier stehen sie im Kurzeintrag.
 
 ### Bergsteigerverein Firbrook
 
@@ -229,7 +229,7 @@ Drei Vereine treiben ihren Sport draußen, an den Bergen, auf dem Fluss und an d
 | **Was er tut** | Pacht und Pflege der Gewässer, Besatz mit Saiblingen und Forellen, Fischereikurse, Uferputz |
 | **Im Jahreslauf** | Anfischen im April, Uferputz im Mai, Königsfischen im September am Wiekenahorn (Terminregister) |
 
-### Automobilclub Salzpass *(Entwurf)*
+### Automobilclub Salzpass
 
 | | |
 |---|---|

@@ -24,7 +24,7 @@
 | 6 | Ruderclub Firwater | Sport | Außengebiet West, Ostufer der Firwater | Kapitel 2 |
 | 7 | Bergsteigerverein Firbrook | Sport, Hütten | Gebirge, Karseehütte | Kapitel 2 |
 | 8 | Schachclub Firbrook | Sport | Altstadt, Stadtbibliothek | Kapitel 2 |
-| 9 | Automobilclub Salzpass | Sport, Motorsport; Träger der Rennstrecke | Ost, Clubhaus an der Rennstrecke | Kapitel 2 *(Entwurf)* |
+| 9 | Automobilclub Salzpass | Sport, Motorsport; Träger der Rennstrecke | Ost, Clubhaus an der Rennstrecke | Kapitel 2 |
 | 10 | Norden-Verein Wiek | Kultur und Brauchtum | Fischerwiek | Kapitel 3 |
 | 11 | Gälische Gesellschaft Firbrook | Kultur und Brauchtum | Altstadt, Musikschule | Kapitel 3 |
 | 12 | Firbrook Pipe Band | Kultur und Brauchtum, Musik; Abteilung der Gälischen Gesellschaft | Altstadt, Musikschule | Kapitel 3 |
@@ -163,7 +163,7 @@ Wer im Tal auf die Berge will, landet früher oder später hier. Die Älteren ke
 
 Ein Verein, der fast verschwunden wäre, bis zwei junge Männer unter der Marquise anfingen, Leute zuzulassen, die einfach stehen blieben und zusahen. Rhys Parry spielt am ersten Brett.
 
-### Automobilclub Salzpass *(Entwurf)*
+### Automobilclub Salzpass
 
 | | |
 |---|---|

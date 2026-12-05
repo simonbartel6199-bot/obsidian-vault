@@ -122,7 +122,7 @@
 | **1903–1906** | Die Stadtverwaltung vor dem Nordtor, das erste Prachthaus vor der Mauer |
 | **1904** | Neue Hauptwache der Feuerwehr |
 | **1907–1909** | Das alte Spital der Nuala wird Stadtarchiv und Museum der Heilkunde |
-| **ab 1905** | Bergrennen auf den Passstraßen; Gründung des Automobilclubs Salzpass *(Entwurf)* |
+| **ab 1905** | Bergrennen auf den Passstraßen; Gründung des Automobilclubs Salzpass |
 | **1908** | Der Aubry-Ring verbindet die Stadtteile vor der Mauer |
 | **1912** | Das Bergwerk schließt; Candlewick schrumpft |
 | **1913** | Frühere Bergleute aus Candlewick gründen in der Stadt den Eishockeyverein Candlewick HC |
@@ -683,7 +683,7 @@ Die Stadtverwaltung steht, aber die Stadtteile vor der Mauer, die aus den alten 
 
 ### Die Bergrennen (ab 1905)
 
-Mit den Kurgästen kommen die ersten Automobile ins Tal. Ab 1905 fahren reiche Gäste auf den Passstraßen um die Wette, bergauf, gegen die Uhr, und die Talleute stehen an den Kehren und staunen. **Hugues Fitz-Néel**, Erbe des alten Hauses Néel, das seit den Fehden ein Vermögen mit Holz und Grund gemacht hat, gründet mit ihnen den **Automobilclub Salzpass** *(Entwurf)* und richtet jeden Sommer ein Bergrennen am Salzpass aus.
+Mit den Kurgästen kommen die ersten Automobile ins Tal. Ab 1905 fahren reiche Gäste auf den Passstraßen um die Wette, bergauf, gegen die Uhr, und die Talleute stehen an den Kehren und staunen. **Hugues Fitz-Néel**, Erbe des alten Hauses Néel, das seit den Fehden ein Vermögen mit Holz und Grund gemacht hat, gründet mit ihnen den **Automobilclub Salzpass** und richtet jeden Sommer ein Bergrennen am Salzpass aus.
 
 ### Das Ende des Silbers (1912)
 

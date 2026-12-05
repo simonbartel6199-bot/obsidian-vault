@@ -23,7 +23,7 @@
 | Große Burgführung | stündlich zu den Öffnungszeiten, letzte 2,5 Stunden vor Schluss | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
 | Kurze Burgführung mit Aufzug | zweimal am Tag | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
 | Führung Boxen, Rennleitung, Zielturm | Dienstag bis Sonntag, zweimal am Tag, an Tagen ohne Veranstaltung | Rennstrecke | Betreiber *(offen)* | BWB Rennstrecke |
-| Clubhaus mit Restaurant | täglich | Rennstrecke | Automobilclub Salzpass *(Entwurf)* | BWB Rennstrecke |
+| Clubhaus mit Restaurant | täglich | Rennstrecke | Automobilclub Salzpass | BWB Rennstrecke |
 
 ### Wöchentlich
 
