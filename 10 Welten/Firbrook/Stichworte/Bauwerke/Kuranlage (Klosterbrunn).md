@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1834 (Badehaus), 1892–1895 (Trinkhalle mit Wandelhalle), 1895 (Brunnenhaus an der Quelle), 1898–1902 (Kurhaus) · Klassizismus (Badehaus) und Belle Époque (Trinkhalle, Kurhaus); heller Kalkstein über Granit, Gusseisen und Glas, Kuppeln aus Kupfer, Gold, Majolika und Mosaik · Klosterbrunn, im Kurpark (ST-58); das Brunnenhaus oben am Hang an der Quelle · Kurstraße 3 *(Entwurf)
+Baujahre 1834 (Badehaus), 1892–1895 (Trinkhalle mit Wandelhalle), 1895 (Brunnenhaus an der Quelle), 1898–1902 (Kurhaus) · Klassizismus (Badehaus) und Belle Époque (Trinkhalle, Kurhaus); heller Kalkstein über Granit, Gusseisen und Glas, Kuppeln aus Kupfer, Gold, Majolika und Mosaik · Klosterbrunn, im Kurpark (ST-58); das Brunnenhaus oben am Hang an der Quelle · Kurstraße 3
 
 ## Stichworte
 - 1834 · Das Badehaus: Der Badearzt Osian Lovel baut am Fuß des Hangs das erste Badehaus mit Wannen, Trinkhalle und Garten.

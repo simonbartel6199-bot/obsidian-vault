@@ -42,7 +42,7 @@ Geprüft am 05.12.2026 mit Kartenausschnitten. Große Anlagen tragen ihre Nummer
 
 **Passt (Nummer steht auf der Karte am Gebäude):** Am Betriebshof 2 (Bauhof) und 5 (Straßenbahn-Betriebshof), Ategnatastraße 31 (Leichtathletikstadion), Burgweg 2 (Burg, ST-34), Eisenbahnerweg 1 (Trainingszentrum, ST-64), Herluinstraße 109 (Tankstelle an der Südachse südlich von Gartenfeld), MacIlwraithstraße 1 (Arena, ST-35) und 5 (Freibad), Sveinssonstraße 7 (Schulzentrum, ST-27), Salzstraße 2 (Gasthaus an der Salzbrücke, rund 70 m östlich der Brücke). Ategnatastraße 43 im Stadtband ist keine Adresse, sondern eine Häuserzahl.
 
-**Geklärt mit Simon am 05.12.2026 (Entwurf in Bänden und Karte):** Kurhotel, Kurpark und Kuranlage heißen Kurstraße 1, 2 und 3 (statt Fionnánring 66, 68, 70); Pflegeheim Feldrainweg 27a (statt Aubry-Ring 310); Hof im Norden von Neelville Burggasse 11 (statt Schneisenweg 30); Vereinsheim der Kleingärten Tulpenstraße 78, die Nummer steht jetzt auf der Karte. Kurstraße, Burggasse und Feldrainweg haben im Register noch keinen vollständigen Verlauf; die Nummern sind von Hand zugeordnet.
+**Geklärt mit Simon am 05.12.2026 (in Bänden und Karte):** Kurhotel, Kurpark und Kuranlage heißen Kurstraße 1, 2 und 3 (statt Fionnánring 66, 68, 70); Pflegeheim Feldrainweg 27a (statt Aubry-Ring 310); Hof im Norden von Neelville Burggasse 11 (statt Schneisenweg 30); Vereinsheim der Kleingärten Tulpenstraße 78, die Nummer steht jetzt auf der Karte. Kurstraße, Burggasse und Feldrainweg haben im Register noch keinen vollständigen Verlauf; die Nummern sind von Hand zugeordnet.
 
 ## Straßen
 

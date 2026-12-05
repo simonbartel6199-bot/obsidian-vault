@@ -181,7 +181,7 @@ Hausnummern wechselseitig, links ungerade, rechts gerade, vom Dorfplatz aus aufs
 | Feuerwehrhaus (DV-04) | Matugenaplatz 18 |
 | Kita | Néelring 11 |
 | Bauernhöfe mit Hofladen | Rabengasse 11 und Eyvindgasse 16 |
-| Bauernhöfe | Burggasse 11 *(Entwurf)*, Schneisenweg 54, Sigríðgasse 12 |
+| Bauernhöfe | Burggasse 11, Schneisenweg 54, Sigríðgasse 12 |
 
 ---
 
