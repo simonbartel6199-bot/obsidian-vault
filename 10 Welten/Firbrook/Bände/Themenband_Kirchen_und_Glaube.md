@@ -6,7 +6,7 @@
 
 ---
 
-## 1 · Überblick *(Entwurf)*
+## 1 · Überblick
 
 | | |
 |---|---|
@@ -28,7 +28,7 @@
 
 **Was das bedeutet.** Wer in Firbrook getauft, getraut oder begraben wird, hat die Wahl zwischen dem Dom, dem Kloster, der Burgkapelle und der Kirche seines Viertels, und die meisten wählen ihr Viertel. Im Advent aber gehört die Stadt dem Dom.
 
-## 2 · Das Bistum und die Kathedrale *(Entwurf)*
+## 2 · Das Bistum und die Kathedrale
 
 | | |
 |---|---|
@@ -94,7 +94,7 @@ Pfarrer Séamus ließ die Blockkirche 1852 bauen, als die alte Steinkirche, die 
 
 **Conor Lessard (47), Pfarrer in Glenhaven** — seit zwölf Jahren an der Blockkirche. Läutet die alte Glocke von vor 1491 selbst und fährt im Winter mit Schneeschuhen zu den Kranken. *(Ortsband Glenhaven)*
 
-## 5 · Die evangelischen Gemeinden *(Entwurf)*
+## 5 · Die evangelischen Gemeinden
 
 Vier evangelische Gemeinden gibt es im Tal: zwei in der Stadt, in Gartenfeld und Kirchacker, und zwei in den Dörfern, in Neelville und Candlewick. Drei ihrer Kirchen sind älter als die Konfession; sie wurden evangelisch, als ein Fürst zur neuen Lehre übertrat. Candlewick brachten die Rückkehrer aus Übersee in den 1870er-Jahren evangelisch mit. Jede Gemeinde wird von ihrer Pfarrerin oder ihrem Pfarrer zusammen mit drei Ältesten geleitet: einer oder einem für den Vorsitz des Gemeinderats, einer oder einem für Kasse und Gebäude, einer oder einem für Kinder, Jugend und Familien.
 
@@ -170,7 +170,7 @@ Pastor Horace Dunbar baute sie 1881 mit den Bergleuten über der Main Street; di
 
 **Anwen Prydderch (38), Älteste, Kinder, Jugend und Familien** — Lehrerin; hat den Kindergottesdienst in die Küche des Gemeindehauses verlegt, weil Kinder beim Backen besser zuhören. Was sie backen, gibt es nach dem Gottesdienst zum Kirchenkaffee.
 
-## 6 · Die Freie evangelische Gemeinde *(Entwurf)*
+## 6 · Die Freie evangelische Gemeinde
 
 | | |
 |---|---|
@@ -215,7 +215,7 @@ Begraben wird in Firbrook auf dem Hauptfriedhof und auf den Kirchhöfen. Seit 18
 
 **Im Advent** legt die Friedhofsgärtnerei auf jedes Grab, das sie pflegt, ein Tannengesteck (Buch der Menschen).
 
-## 8 · Seelsorge *(Entwurf)*
+## 8 · Seelsorge
 
 Seelsorge gibt es in Firbrook nicht nur in den Kirchen. Die **Notfallseelsorge** steht als ökumenischer Kreis für Feuerwehr und Rettungsdienst bereit, für die Einsatzkräfte ebenso wie für Betroffene (Organisationsbände Feuerwehr und Rettungsdienst). Im **Krankenhaus** hat die Seelsorge ein eigenes Zimmer; in die **Pflegeheime** gehen die Pfarrer und Pfarrerinnen ihrer Viertel, und am Nikolaustag kommen die Malteser mit ihrer Nikolausaktion. Im **Kloster** gibt es täglich Beichte und Gespräch mit einem Mönch, in den Seitenkapellen des Querhauses. Den Hauptfriedhof verwaltet Felicity Bentley (Buch der Menschen, Klosterbrunn).
 
