@@ -28,7 +28,7 @@
 
 ---
 
-## 2 · Geschichte *(Entwurf)*
+## 2 · Geschichte
 
 ### 1866–1868 · Wasserturm und Pumpwerk
 
