@@ -18,7 +18,7 @@
 | **Wer über Anschaffungen entscheidet** | die **Geschäftsführung** im Rahmen des Wirtschaftsplans; größere Anschaffungen nach Zustimmung des **Aufsichtsrats**; der Wirtschaftsplan wird vom Stadtrat als Gesellschafter festgestellt |
 | **Zuständigkeitsgebiet** | das ganze Tal: Stadt Firbrook und die Ortsgemeinden Glenhaven, Neelville und Candlewick, rund **39.360** Einwohner |
 | **Standorte** | **Betriebshof** an der Nordseite der Isabeaustraße im Außengebiet Ost · **Heizkraftwerk** (ST-45) · **Wasserwerk** am Hang · **Umspannwerk** · **Kläranlage** im Außengebiet Süd · **Wertstoffhof** an der Sveinssonstraße · **Splittlager** · der **Wasserturm** (ST-11) ist seit 1962 stillgelegt und bleibt im Besitz der Stadtwerke |
-| **Personalstärke** | *(Entwurf)* **223 Stellen** in sechs Bereichen, dazu rund **15 Auszubildende** (Kapitel 3) |
+| **Personalstärke** | **223 Stellen** in sechs Bereichen, dazu rund **15 Auszubildende** (Kapitel 3) |
 | **Dienstform** | Tagdienst Montag bis Freitag; Bereitschaft rund um die Uhr; im Winter Schichtdienst |
 | **Fahrzeugzahl** | *(offen, Kapitel 5 und Fuhrparkdokument)* |
 | **Gründung** | **1868** mit dem Wasserturm und dem Pumpwerk am Fluss von Glenys Paynel; 1899 kommt das Kraftwerk von Euan MacNicol hinzu, 1962 das Wasserwerk, 1968 der Umbau zum Heizkraftwerk durch Gwladys Penry (Kapitel 2) |
@@ -71,7 +71,7 @@ Die Stadt wandelt die Städtischen Werke in die **Stadtwerke Firbrook GmbH** um,
 Seit 2019 führt **Gwenaëlle McCarthy** die Stadtwerke.
 
 
-## 3 · Struktur *(Entwurf)*
+## 3 · Struktur
 
 ### Gliederung
 
