@@ -355,7 +355,7 @@ Valerie Butler hat den Hof von ihrem Mann übernommen, als er lieber Lkw fahren 
 | **Name** | Pfadfinderstamm Firbrook |
 | **Gegründet** | 1929 |
 | **Mitglieder** | rund 90, davon etwa 70 Kinder und Jugendliche in vier Stufen von Wölflingen bis Rover |
-| **Ort** | Stammesheim in einer alten Scheune in der Unterstadt; Zeltplatz für das Sommerlager auf einer Wiese am Karsee unterhalb der Karseehütte (ST-50) |
+| **Ort** | Stammesheim in der alten Scheune hinter dem Steinhaus Bláthnaidgasse 68 in der alten Unterstadt, rund 8 × 4,5 m, für die Gruppenstunden der Stufen; größere Treffen finden woanders statt *(Entwurf)*; Zeltplatz für das Sommerlager auf einer Wiese am Karsee unterhalb der Karseehütte (ST-50) |
 | **Vorsitz** | **Conán Gosselin** (26), Stammesvorsitzender, Student |
 | **Was sie tun** | Gruppenstunden; Wochenendfahrten und Sommerlager; Knotenkunde, Kartenlesen, Feuer machen; im Advent bringen sie das Friedenslicht in die Stadt und senden es in der Kathedrale aus |
 | **Feste Termine** | Friedenslicht im Advent; Sommerlager in den Ferien; Georgstag im April |

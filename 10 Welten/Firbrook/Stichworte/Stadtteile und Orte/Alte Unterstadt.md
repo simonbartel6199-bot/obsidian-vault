@@ -31,6 +31,8 @@ Am Fuß des Burghügels die alte Unterstadt mit Kirche und den Gassen von 1667, 
   - [[Viertelband_Nord#13 · Menschen]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Pfadfinderstamm Firbrook]]
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#Anhang · Benannte Orte]]
 - [[Gesellschaftsstruktur]]

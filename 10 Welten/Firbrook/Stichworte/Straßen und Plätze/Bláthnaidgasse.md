@@ -28,3 +28,5 @@ die beiden Gassen von 1667
   - [[Viertelband_Nord#6 · Verkehr im Viertel]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Pfadfinderstamm Firbrook]]
