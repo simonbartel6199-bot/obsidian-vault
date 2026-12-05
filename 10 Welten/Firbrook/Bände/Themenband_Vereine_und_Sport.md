@@ -85,7 +85,7 @@ Drei Vereine spielen in den obersten Ligen. Jeder hat ein eigenes Vereinsbuch; h
 **Was die drei verbindet.** Alle drei sind aus einem Teil der Stadt gewachsen, der Fußball aus der Eisenbahn, der Handball aus der Fischerwiek, das Eishockey aus dem Bergbau von Candlewick, und alle drei tragen heute die ganze Stadt. Handball und Eishockey teilen sich seit den 1970er-Jahren eine Halle, erst die alte Mehrzweckhalle, seit 2025 die Rosalie-Bouchard-Arena.
 
 
-## 3 · Breitensport *(Entwurf)*
+## 3 · Breitensport
 
 Den Breitensport tragen vier Vereine und Gruppen, alle mit Eintrag im Buch der kleinen Vereine, Kapitel 2; hier stehen sie im Kurzeintrag. Keiner hat eine eigene Halle: Sie teilen sich die Dreifeldhalle und den Sportplatz der MacCorquodale-Schulen, das Hallen- und Freibad und das Leichtathletik- und Breitensportstadion.
 
@@ -139,7 +139,53 @@ Den Breitensport tragen vier Vereine und Gruppen, alle mit Eintrag im Buch der k
 **Was das bedeutet.** Wer in Firbrook Sport treiben will, ohne in einem der großen Vereine zu spielen, kommt fast immer beim Turnverein unter, und wer es noch einfacher will, läuft donnerstags mit der Wiek. Der Breitensport hat keine eigenen Bauten, er lebt in den Schulhallen und im Stadion an der Ategnatastraße, und abends sind diese Hallen voll.
 
 
-## 4 · Wintersport *(offen)*
+## 4 · Wintersport *(Entwurf)*
+
+Der Winter im Tal ist lang und schneesicher, und die Berge beginnen am Stadtrand. Wintersport ist hier kein Urlaub, sondern das, was man nach der Schule oder nach der Arbeit tut. Zwei Vereine tragen ihn, dazu kommen der Hausberg mit der Seilbahn und das Eis.
+
+### SC Firbrook
+
+| | |
+|---|---|
+| **Gegründet** | 1952, nach dem Lawinenwinter, von jungen Leuten, die mit der neuen Bergwacht in die Berge gingen |
+| **Mitglieder** | rund 900 |
+| **Abteilungen** | Ski alpin, Langlauf, Skitouren, Rodeln; im Sommer Berglauf und Trockentraining |
+| **Vorsitz** | **Kaja Wynn** (46), Skilehrerin und Pensionswirtin, früher Rennläuferin im Verein, leitet die Kinderskikurse |
+| **Ort** | Vereinsraum und Skikeller im Erdgeschoss der Talstation (GF ST-46); Pisten am Hausberg; Loipe ab dem Ulfsring |
+| **Im Jahreslauf** | Skibörse im November, Nachtrodeln im Januar, Vereinsmeisterschaft am Hausberg im Februar (Terminregister) |
+| **Besonderheit** | fast jedes Kind aus dem Tal hat hier das Skifahren gelernt; die Bergwacht holt ihren Nachwuchs fast nur vom SC |
+
+### Firbrook Curling Club
+
+| | |
+|---|---|
+| **Gegründet** | 1887 von schottischen Kurgästen und Bahnbeamten auf dem Kurparkteich |
+| **Mitglieder** | rund 120 |
+| **Vorsitz** | **Glenn Rennie** (58), pensionierter Bahnbeamter, die vierte Generation am Stein; die Steine schärft er selbst |
+| **Ort** | zwei Abende in der Woche in der Trainingshalle Eishockey an der Rosalie-Bouchard-Arena (GF ST-35); in kalten Wintern auf dem Kurparkteich (GF ST-58) |
+| **Im Jahreslauf** | Vereinsmeisterschaft im Januar; Bonspiel auf dem Kurparkteich, wenn das Eis trägt (Terminregister) |
+| **Besonderheit** | der älteste Sport auf Eis in der Stadt; die Steine aus Granit gehören dem Verein, einige sind über hundert Jahre alt |
+
+### Der Hausberg
+
+**Was es ist.** Die Seilbahn (GF ST-46) fährt seit 1938 vom Nordostrand der Stadt in zwei Sektionen auf den Gipfel: von der Talstation (ca. 1.025 m) zur Mittelstation (ca. 1.880 m) und weiter zur Bergstation (ca. 2.720 m). Sie bringt im Winter die Skifahrer auf die Pisten am Hausberg und im Sommer die Wanderer. Den Betrieb beschreibt der Organisationsband Seilbahn.
+
+**Was dazugehört.**
+- **Pisten am Hausberg** an der Seilbahn; hier fährt der SC seine Vereinsmeisterschaft.
+- **Rodelweg** von der Mittelstation zur Talstation, ca. 3,0 km, an der steilsten Stelle 18 %; im Januar das Nachtrodeln des SC.
+- **Loipe** ab dem Ulfsring, gespurt vom SC gemeinsam mit der Stadt.
+
+**Über das Jahr.** Im November die Skibörse des SC, im Januar das Nachtrodeln, im Februar die Vereinsmeisterschaft. Im Frühjahr wandert der Schnee nach oben, im Sommer gehört der Berg den Wanderern und dem Bergsteigerverein.
+
+### Das Eis
+
+**Wo es Eis gibt.**
+- **Trainingshalle Eishockey** an der Rosalie-Bouchard-Arena (GF ST-35): für den Candlewick HC und an zwei Abenden in der Woche für den Curlingclub.
+- **Eisbahn an der Rennstrecke** (GF ST-44): Eislaufen für alle von Dezember bis Februar täglich; dazu im Winter die Eis- und Schneerennen auf der Runde (Terminregister).
+- **Kurparkteich** (GF ST-58): in kalten Wintern freigegeben; hier begann 1887 das Curling und hier spielte der Eishockeyverein von 1913 bis in die 1960er-Jahre.
+
+**Was daraus folgt.** Wer im Winter in Firbrook aufwächst, steht früh auf Skiern und auf Kufen. Die Kinder lernen das Skifahren beim SC, das Eislaufen an der Rennstrecke, und wenn der Kurparkteich trägt, ist halb Klosterbrunn auf dem Eis. Der Wintersport braucht wenig eigene Bauten: Er nutzt die Seilbahn, die Halle an der Arena und das Eis, das der Winter von selbst macht.
+
 
 ## 5 · Berg, Wasser und Motor *(offen)*
 
