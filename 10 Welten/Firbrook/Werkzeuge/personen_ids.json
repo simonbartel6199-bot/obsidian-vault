@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1037,
+ "naechste": 1038,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -10366,6 +10366,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Leiter der Band der Freien evangelischen Gemeinde"
+  },
+  {
+   "id": "FB-P-01037",
+   "seit": "2026-12-05",
+   "name": "Brynn Duval",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Brynn Duval.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vorsitz"
   }
  ],
  "weltjahr": 2026,

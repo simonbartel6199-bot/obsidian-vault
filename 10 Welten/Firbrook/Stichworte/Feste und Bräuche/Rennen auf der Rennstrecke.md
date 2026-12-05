@@ -39,5 +39,7 @@ Eis- und Schneerennen
   - [[Bauwerksbuch_Rennstrecke#Die Tribünen und der Besucherweg]]
   - [[Bauwerksbuch_Rennstrecke#Im Winter]]
   - [[Bauwerksbuch_Rennstrecke#Nutzung heute]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Automobilclub Salzpass]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-44 · Rennstrecke mit ihren Bauten · G]]

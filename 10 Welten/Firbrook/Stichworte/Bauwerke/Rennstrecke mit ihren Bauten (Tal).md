@@ -42,6 +42,8 @@ Erbaut und eröffnet in den 1930er-Jahren, Jahr (offen); Startbrücke mit LED-An
 - [[Bauwerksbuch_Rennstrecke]]
   - [[Bauwerksbuch_Rennstrecke#Kopf]]
   - [[Bauwerksbuch_Rennstrecke#Grundriss und Maße]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Automobilclub Salzpass]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Sport und Freizeit]]
 - [[Viertelband_Ost]]

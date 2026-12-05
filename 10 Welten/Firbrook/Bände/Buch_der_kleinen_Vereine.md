@@ -24,25 +24,26 @@
 | 6 | Ruderclub Firwater | Sport | Außengebiet West, Ostufer der Firwater | Kapitel 2 |
 | 7 | Bergsteigerverein Firbrook | Sport, Hütten | Gebirge, Karseehütte | Kapitel 2 |
 | 8 | Schachclub Firbrook | Sport | Altstadt, Stadtbibliothek | Kapitel 2 |
-| 9 | Norden-Verein Wiek | Kultur und Brauchtum | Fischerwiek | Kapitel 3 |
-| 10 | Gälische Gesellschaft Firbrook | Kultur und Brauchtum | Altstadt, Musikschule | Kapitel 3 |
-| 11 | Firbrook Pipe Band | Kultur und Brauchtum, Musik; Abteilung der Gälischen Gesellschaft | Altstadt, Musikschule | Kapitel 3 |
-| 12 | Ritterschaft vom Burghügel | Kultur und Brauchtum | Unterstadt, Burg | Kapitel 3 |
-| 13 | Laienbühne Firbrook | Kultur und Brauchtum | Unterstadt, Burg | Kapitel 3 |
-| 14 | Turmverein | Kultur und Brauchtum; Erhaltung des Roten Turms | Altstadt, Roter Turm | Kapitel 3 |
-| 15 | Grubenverein Candlewick | Kultur und Brauchtum | Candlewick, Altes Bergwerk | Kapitel 3 |
-| 16 | Kleingartenverein Firbrook | Natur und Land | Gartenfeld, Fischerwiek | Kapitel 4 |
-| 17 | Angelverein Firwater | Natur und Land | Firwater, Mühlkanal, Weiher, Miner's Lake | Kapitel 4 |
-| 18 | Imkerverein Firbrook und Tal | Natur und Land | Klosterbrunn, Neelville | Kapitel 4 |
-| 19 | Käsergilde vom Tal | Natur und Land | Höfe reihum, Herbstmarkt | Kapitel 4 |
-| 20 | Landfrauen Firbrook und Tal | Natur und Land | Dorfgemeinschaftshäuser reihum | Kapitel 4 |
-| 21 | Pfadfinderstamm Firbrook | Jugend | Stammesheim in der Unterstadt | Kapitel 5 |
-| 22 | Blaskapelle Neelville | Chöre und Musik | Neelville, Probenraum über der Schreinerei Tator | Kapitel 6 |
-| 23 | Kirchenchor St. Dónal der Unterstadt | Chöre und Musik | Unterstadt, Kirche ST-38 | Kapitel 6 |
-| 24 | Kirchenchor Neelville | Chöre und Musik | Neelville, Kirche am Anger | Kapitel 6 |
-| 25 | Stammtisch der Fischerfamilien | Gruppen und Runden | Fischerwiek, Gasthaus Zum Netz | Kapitel 7 |
-| 26 | Stammtisch der Ehemaligen | Gruppen und Runden | Altstadt, Gasthaus an der Salzbrücke | Kapitel 7 |
-| 27 | Stammtisch der Feuerwehrleute | Gruppen und Runden | Ost, Wirtshaus am Eannaplatz | Kapitel 7 |
+| 9 | Automobilclub Salzpass | Sport, Motorsport; Träger der Rennstrecke | Ost, Clubhaus an der Rennstrecke | Kapitel 2 *(Entwurf)* |
+| 10 | Norden-Verein Wiek | Kultur und Brauchtum | Fischerwiek | Kapitel 3 |
+| 11 | Gälische Gesellschaft Firbrook | Kultur und Brauchtum | Altstadt, Musikschule | Kapitel 3 |
+| 12 | Firbrook Pipe Band | Kultur und Brauchtum, Musik; Abteilung der Gälischen Gesellschaft | Altstadt, Musikschule | Kapitel 3 |
+| 13 | Ritterschaft vom Burghügel | Kultur und Brauchtum | Unterstadt, Burg | Kapitel 3 |
+| 14 | Laienbühne Firbrook | Kultur und Brauchtum | Unterstadt, Burg | Kapitel 3 |
+| 15 | Turmverein | Kultur und Brauchtum; Erhaltung des Roten Turms | Altstadt, Roter Turm | Kapitel 3 |
+| 16 | Grubenverein Candlewick | Kultur und Brauchtum | Candlewick, Altes Bergwerk | Kapitel 3 |
+| 17 | Kleingartenverein Firbrook | Natur und Land | Gartenfeld, Fischerwiek | Kapitel 4 |
+| 18 | Angelverein Firwater | Natur und Land | Firwater, Mühlkanal, Weiher, Miner's Lake | Kapitel 4 |
+| 19 | Imkerverein Firbrook und Tal | Natur und Land | Klosterbrunn, Neelville | Kapitel 4 |
+| 20 | Käsergilde vom Tal | Natur und Land | Höfe reihum, Herbstmarkt | Kapitel 4 |
+| 21 | Landfrauen Firbrook und Tal | Natur und Land | Dorfgemeinschaftshäuser reihum | Kapitel 4 |
+| 22 | Pfadfinderstamm Firbrook | Jugend | Stammesheim in der Unterstadt | Kapitel 5 |
+| 23 | Blaskapelle Neelville | Chöre und Musik | Neelville, Probenraum über der Schreinerei Tator | Kapitel 6 |
+| 24 | Kirchenchor St. Dónal der Unterstadt | Chöre und Musik | Unterstadt, Kirche ST-38 | Kapitel 6 |
+| 25 | Kirchenchor Neelville | Chöre und Musik | Neelville, Kirche am Anger | Kapitel 6 |
+| 26 | Stammtisch der Fischerfamilien | Gruppen und Runden | Fischerwiek, Gasthaus Zum Netz | Kapitel 7 |
+| 27 | Stammtisch der Ehemaligen | Gruppen und Runden | Altstadt, Gasthaus an der Salzbrücke | Kapitel 7 |
+| 28 | Stammtisch der Feuerwehrleute | Gruppen und Runden | Ost, Wirtshaus am Eannaplatz | Kapitel 7 |
 
 ## Kapitel 2 · Sport
 
@@ -161,6 +162,21 @@ Wer im Tal auf die Berge will, landet früher oder später hier. Die Älteren ke
 | **Feste Termine** | Spielabend donnerstags; Stadtmeisterschaft im Winter; Blitzturnier am Bahnhofsplatz im Sommer |
 
 Ein Verein, der fast verschwunden wäre, bis zwei junge Männer unter der Marquise anfingen, Leute zuzulassen, die einfach stehen blieben und zusahen. Rhys Parry spielt am ersten Brett.
+
+### Automobilclub Salzpass *(Entwurf)*
+
+| | |
+|---|---|
+| **Name** | Automobilclub Salzpass |
+| **Gegründet** | 1905 von Hugues Fitz-Néel und Kurgästen, für die Bergrennen am Salzpass (Geschichtsbuch) |
+| **Mitglieder** | rund 1.200, davon etwa 350 aktiv als Fahrer, Sportwarte und Streckenposten |
+| **Abteilungen** | Rennsport; historische Fahrzeuge; Jugend mit Kartbahn im Fahrerlager; Sportwarte und Streckenposten, viele aus Glenhaven |
+| **Ort** | Clubhaus G an der Rennstrecke, Isabeaustraße 58 (GF ST-44, Bauwerksbuch Rennstrecke); der Club trägt die Strecke |
+| **Vorsitz** | **Brynn Duval** (54), Präsidentin |
+| **Was er tut** | trägt die Rennstrecke; richtet die Rennen im Sommer, die Trackdays und die Eis- und Schneerennen im Winter aus; Clubabende, Bälle und Siegerfeiern im Clubhaus |
+| **Feste Termine** | Rennen im Sommer; Trackdays; Eis- und Schneerennen im Winter; Clubabende und Ball (Terminregister) |
+
+Brynn Duval hat den Rennwagen restauriert, mit dem Isabeau Fitz-Néel am Salzpass gewann, und fährt ihn jedes Jahr beim historischen Rennen die Ehrenrunde.
 
 ## Kapitel 3 · Kultur und Brauchtum
 

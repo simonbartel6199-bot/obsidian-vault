@@ -53,7 +53,7 @@
 | Baujahr | 1930er-Jahre, Jahr *(offen)* |
 | Stil | Art déco mit Formen der Stromlinie |
 | Standort | außerhalb der Ortslage, im Südosten am Ende der Südostachse |
-| Träger | Automobilclub der Strecke *(Name offen)* |
+| Träger | Automobilclub Salzpass *(Entwurf)* |
 | Nutzung | Motorsport im Sommer und Winter, Trackdays, Musikfestival, Weihnachtsmarkt |
 | Fassungsvermögen | **45.000** Zuschauer |
 
@@ -352,7 +352,7 @@ Rasenterrassen im natürlichen Hang an den S-Kurven und an Kurve 5, **ca. 3,5 ha
 | Boden | Platten aus Granit, im Durchgang ein Band aus Messing mit dem Streckenplan |
 | Licht | Leuchten aus Opalglas unter dem Vordach, nachts leuchten Schrift und Pylonen |
 
-**Das Clubhaus G.** **61 × 40 m**, **zwei** Geschosse, **9 m** hoch, das Haus des Automobilclubs der Strecke *(Name offen)*. Es ist der Bau mit der stärksten Stromlinie: alle Ecken gerundet, die Ecke nach Südwesten mit einem Halbmesser von **10 m** und ganz verglast. Um das Haus laufen Fensterbänder mit **drei** Chromlinien darüber, an den Treppen Bullaugen in Messingrahmen, oben eine Attika mit Zickzackfries. Die runde Glasfront zeigt nach Südwesten in die Lücke zwischen Tribüne F und Haupttribüne: Man sieht die Ausfahrt der Kehre und den Anfang der Start-Ziel-Geraden. Von der Dachterrasse sieht man über Tribüne F hinweg auf die Kehre.
+**Das Clubhaus G.** **61 × 40 m**, **zwei** Geschosse, **9 m** hoch, das Haus des Automobilclubs Salzpass *(Entwurf)*. Es ist der Bau mit der stärksten Stromlinie: alle Ecken gerundet, die Ecke nach Südwesten mit einem Halbmesser von **10 m** und ganz verglast. Um das Haus laufen Fensterbänder mit **drei** Chromlinien darüber, an den Treppen Bullaugen in Messingrahmen, oben eine Attika mit Zickzackfries. Die runde Glasfront zeigt nach Südwesten in die Lücke zwischen Tribüne F und Haupttribüne: Man sieht die Ausfahrt der Kehre und den Anfang der Start-Ziel-Geraden. Von der Dachterrasse sieht man über Tribüne F hinweg auf die Kehre.
 
 **Erdgeschoss, 0–4,5 m.**
 
@@ -552,4 +552,4 @@ Zum Hubschrauberlandeplatz (**40 × 40 m**, Aufsetzkreis Ø **20 m**) jenseits d
 
 *Was das bedeutet:* Die neuen Anlagen sind in die alten Formen eingepasst: Stützen in Elfenbein, Chromlinien, Messing.
 
-**Heute.** Der Automobilclub *(Name offen)* trägt die Strecke; Betreiber und Personal *(offen)*.
+**Heute.** Der Automobilclub Salzpass *(Entwurf)* trägt die Strecke; Betreiber und Personal *(offen)*.
