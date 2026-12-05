@@ -218,7 +218,7 @@ Der Fuhrpark folgt den Aufgaben im Tal: Winterdienst auf Pass- und Hauptstraßen
 
 Die Profile der Leitung stehen in Kapitel 3, die der übrigen in den genannten Bänden; die Beschäftigten ohne eigenes Viertel stehen im Buch der Menschen Firbrook unter „Bei den Stadtwerken“.
 
-## 7 · Qualifikationen und Ausbildungswege *(Entwurf)*
+## 7 · Qualifikationen und Ausbildungswege
 
 ### Wer was darf
 
