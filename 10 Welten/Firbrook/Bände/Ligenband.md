@@ -7,8 +7,8 @@ Die drei Profiligen, in denen die Vereine aus Firbrook spielen: Fußball, Handba
 - Geschlossene Ligen nach Vorbild der amerikanischen Profiligen, kein Auf- und Abstieg
 - Nur erfundene Vereine
 - 16 Vereine in zwei Conferences zu je 8
-- Hin- und Rückspiel gegen jeden: 30 Spieltage (Ausnahme: Eishockey mit 60 Spieltagen, Kapitel 3) *(Entwurf)*
-- Playoffs der besten 8, danach Finale (Ausnahme: Handball, Kapitel 2)
+- Spieltage: jede Liga für sich (Abschnitt Saisonrahmen und Spielplanformel) *(Entwurf)*
+- Meisterschaft: jede Liga für sich; Fußball und Eishockey mit Playoffs der besten 8 und Finale, Handball ohne Playoffs (Kapitel 1–3) *(Entwurf)*
 - Nachwuchs: jede Liga hat eigene Regeln; Fußball über ein Draft-System, in dem die schwächsten Teams zuerst wählen, Handball ohne Draft über Ausbildungsentschädigung und Eigengewächs-Quote (Kapitel 2)
 - Das Land hat keinen Namen; Liganamen haben daher keinen Landesbezug
 - **Lizenzen:** Ein Platz in der Liga hängt an einer Lizenz. Gibt ein Verein seine Lizenz ab oder verliert sie, rückt ein anderer Verein nach.
@@ -29,7 +29,7 @@ Die drei Profiligen, in denen die Vereine aus Firbrook spielen: Fußball, Handba
 - **Heim und auswärts:** wechseln streng ab.
 - **Länderspielfenster:** ein Fenster im Herbst, eines im Frühjahr und die lange Pause im Januar für das große Turnier der Nationalmannschaften; die Liga ruht.
 - **Englische Wochen und Pokal:** Dienstag bis Donnerstag.
-- **Frauen und Männer:** spielen in eigenen Ligen mit eigenem Plan; die Männer des Firbrook HK spielen nicht regelmäßig in der Arena *(Spielstätte offen)*.
+- **Frauen und Männer:** spielen in eigenen Ligen mit eigenem Plan; die Männer des Firbrook HK spielen in der Dreifeldhalle der MacCorquodale-Schulen (GF ST-27), nicht regelmäßig in der Arena.
 
 ### C · Eishockey (MLH)
 

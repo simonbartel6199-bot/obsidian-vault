@@ -65,7 +65,7 @@ Drei Vereine spielen in den obersten Ligen. Jeder hat ein eigenes Vereinsbuch; h
 | **Gegründet** | 1931 von der Sportlehrerin Astrid Momsen als Fischerwiek Håndboldklub, im Gasthaus Zum Netz; Spitzname „die Nordlichter“ |
 | **Mitglieder** | rund 2.500 |
 | **Leitung** | Vorsitzende **Bente Kjeldsen**; Geschäftsführer der Spielbetriebs-GmbH **Kjell Sandberg**; Cheftrainerin der Frauen **Mette Hjorth** |
-| **Spielstätte** | Rosalie-Bouchard-Arena, MacIlwraithstraße 1 (GF ST-35), gemeinsam mit dem Candlewick HC; die Jugend in der Dreifeldhalle der MacCorquodale-Schulen (GF ST-27) |
+| **Spielstätte** | Frauen: Rosalie-Bouchard-Arena, MacIlwraithstraße 1 (GF ST-35), gemeinsam mit dem Candlewick HC; Männer und Jugend: Dreifeldhalle der MacCorquodale-Schulen (GF ST-27) *(Entwurf)* |
 | **Besonderheit** | ein Verein, der als Frauenverein begann: Die Frauen sind elfmal Meister, zuletzt 2025, die Männer spielen meist im Mittelfeld; Legende ist **Rosalie Bouchard**, Kapitänin der ersten Meistermannschaft 1989 |
 | **Verweis** | Vereinsbuch Firbrook HK |
 
@@ -250,11 +250,11 @@ Die Sportstätten stehen mit Bau und Maßen im Gebäudeführer oder im Stadtband
 |---|---|---|---|
 | **Firwaterstadion** | Maletstraße 2, Kirchacker | Firbrook Athletic, rund 37.700 Plätze | GF ST-41 |
 | **Trainingszentrum Firbrook Athletic** | Eisenbahnerweg 1, Unterstadt | Profimannschaft und Nachwuchs von Athletic, Internat für rund 20 Talente | GF ST-64 |
-| **Rosalie-Bouchard-Arena** | MacIlwraithstraße 1, Unterstadt | Firbrook HK (Handball) und Candlewick HC (Eishockey); dazu Konzerte, Theater und Messen | GF ST-35 |
+| **Rosalie-Bouchard-Arena** | MacIlwraithstraße 1, Unterstadt | Frauen des Firbrook HK (Handball) und Candlewick HC (Eishockey) *(Entwurf)*; dazu Konzerte, Theater und Messen | GF ST-35 |
 | **Trainingshalle Eishockey** | an der Arena | Candlewick HC; an zwei Abenden in der Woche der Curling Club | GF ST-35 |
 | **Trainingshalle Handball** | an der Arena | Firbrook HK | GF ST-35 |
 | **Leichtathletik- und Breitensportstadion** | Ategnatastraße 31, gegenüber dem Arenapark | FC Klosterbrunn; Leichtathletik und Sportabzeichentag des TV Firbrook 1848 | Stadtband |
-| **Dreifeldhalle und Sportplatz der MacCorquodale-Schulen** | Sveinssonstraße 7, Fischerwiek | Schulsport; TV Firbrook 1848; Jugend des Firbrook HK; Wurftraining von Rosalie Bouchard dienstags; Ergometer des Ruderclubs im Winter | GF ST-27 |
+| **Dreifeldhalle und Sportplatz der MacCorquodale-Schulen** | Sveinssonstraße 7, Fischerwiek | Schulsport; TV Firbrook 1848; Männer und Jugend des Firbrook HK *(Entwurf)*; Wurftraining von Rosalie Bouchard dienstags; Ergometer des Ruderclubs im Winter | GF ST-27 |
 | **Hallenbad und Freibad** | MacIlwraithstraße 3, Unterstadt | Schwimmen des TV Firbrook 1848, öffentlicher Badebetrieb | GF ST-36 |
 | **Rennstrecke** | Isabeaustraße 58, außerhalb der Ortslage | Automobilclub Salzpass; im Winter Eisbahn für alle | GF ST-44, Bauwerksbuch Rennstrecke |
 | **Seilbahn und Skigebiet am Hausberg** | Talstation am Nordostrand der Stadt | SC Firbrook, Skischule, Gäste | GF ST-46, Kap. 4 |
