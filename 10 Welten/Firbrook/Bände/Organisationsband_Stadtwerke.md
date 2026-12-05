@@ -20,7 +20,7 @@
 | **Standorte** | **Betriebshof** an der Nordseite der Isabeaustraße im Außengebiet Ost · **Heizkraftwerk** (ST-45) · **Wasserwerk** am Hang · **Umspannwerk** · **Kläranlage** im Außengebiet Süd · **Wertstoffhof** an der Sveinssonstraße · **Splittlager** · der **Wasserturm** (ST-11) ist seit 1962 stillgelegt und bleibt im Besitz der Stadtwerke |
 | **Personalstärke** | **223 Stellen** in sechs Bereichen, dazu rund **15 Auszubildende** (Kapitel 3) |
 | **Dienstform** | Tagdienst Montag bis Freitag; Bereitschaft rund um die Uhr; im Winter Schichtdienst |
-| **Fahrzeugzahl** | *(Entwurf)* **52** Fahrzeuge (Kapitel 5) |
+| **Fahrzeugzahl** | **52** Fahrzeuge (Kapitel 5) |
 | **Gründung** | **1868** mit dem Wasserturm und dem Pumpwerk am Fluss von Glenys Paynel; 1899 kommt das Kraftwerk von Euan MacNicol hinzu, 1962 das Wasserwerk, 1968 der Umbau zum Heizkraftwerk durch Gwladys Penry (Kapitel 2) |
 | **Leitung** | **Gwenaëlle McCarthy** (54), Geschäftsführerin, Ingenieurin für Energietechnik, seit 2011 bei den Stadtwerken, seit 2019 an der Spitze; Vertretung mit Kapitel 3 |
 
@@ -149,7 +149,7 @@ Alle Anlagen liegen außerhalb der bebauten Stadt, bis auf den Wasserturm in der
 | **Wasserturm** | Metzgergasse 17 | Neustadt, in den Fachwerkgassen | wie im Gebäudeführer | seit 1962 stillgelegt, im Besitz der Stadtwerke | GF ST-11 |
 
 
-## 5 · Ausstattung *(Entwurf)*
+## 5 · Ausstattung
 
 ### Fahrzeuge
 
