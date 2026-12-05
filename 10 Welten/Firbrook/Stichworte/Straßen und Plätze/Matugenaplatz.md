@@ -30,3 +30,5 @@ der Anger in der Mitte
   - [[Gebaeudefuehrer#DV-03 · Rathaus · C]]
   - [[Gebaeudefuehrer#DV-04 · Feuerwehrhaus · C]]
   - [[Gebaeudefuehrer#DV-05 · Café und Restaurant · C]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#Die Kirche am Anger in Neelville]]

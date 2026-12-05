@@ -40,3 +40,4 @@ Grundsteintag der Kathedrale, die Iantumaraglocke läutet allein
   - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Das Kirchenjahr in der Stadt]]
+  - [[Themenband_Kirchen_und_Glaube#10 · Was quer liegt]]

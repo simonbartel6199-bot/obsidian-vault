@@ -28,4 +28,4 @@ Terrassenstraße am Hang, 5 m
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#BS-03 · Kirche · C]]
 - [[Themenband_Kirchen_und_Glaube]]
-  - [[Themenband_Kirchen_und_Glaube#Die Holzkirche in Candlewick (Entwurf, Teilstück)]]
+  - [[Themenband_Kirchen_und_Glaube#Die Holzkirche in Candlewick]]

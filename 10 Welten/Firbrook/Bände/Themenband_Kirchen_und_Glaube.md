@@ -17,7 +17,7 @@
 | **Freikirchlich** | Freie evangelische Gemeinde in der alten Landkirche der Fischerwiek (GF ST-28) |
 | **Weitere Orte** | Kapelle der Burg ohne Konfession, früher die der Burgherren (BWB Burg 3.16), Friedhofskapelle am Hauptfriedhof (GF ST-32), Kirchhöfe an den Kirchen |
 | **Ausbildung** | Isla-Hochschule für Theologie am Kloster, gegründet 1923 (BWB Kloster) |
-| **Seelsorge** | Notfallseelsorge der Kirche für Feuerwehr und Rettungsdienst; Krankenhaus und Pflegeheime *(offen)* |
+| **Seelsorge** | ökumenische Notfallseelsorge für Feuerwehr und Rettungsdienst; Seelsorge im Krankenhaus; Pfarrer und Pfarrerinnen in den Pflegeheimen (Kapitel 8) |
 | **Andere Gotteshäuser** | keine |
 
 **Wer wofür zuständig ist.** Die Kathedrale ist Bischofskirche und zugleich die Kirche der Altstadt; das Domkapitel unter dem Dompropst führt sie für das Bistum. Das Kloster untersteht dem Bischof nicht: Seit der Gründung des Bistums stehen Abt und Bischof nebeneinander, und die Klosterkirche ist zugleich die Kirche von Klosterbrunn. Die katholischen Pfarreien der Unterstadt und von Glenhaven gehören zum Bistum, die evangelischen Gemeinden in Gartenfeld, Kirchacker, Neelville und Candlewick werden von ihren Pfarrern und Pfarrerinnen mit den Ältesten geleitet, die Freie evangelische Gemeinde vom Pastor mit ihren Ältesten. Evangelisch wurden Gartenfeld, Kirchacker und Neelville, als ein Fürst zur neuen Lehre übertrat und die Burgkapelle mit ihm; die Stadt blieb beim Bischof, und als spätere Fürsten wieder katholisch wurden, blieben die Gemeinden evangelisch *(Geschichte offen, Geschichtsbuch)*. Candlewick brachten die Rückkehrer aus Übersee in den 1870er-Jahren evangelisch mit.
@@ -94,13 +94,19 @@ Pfarrer Séamus ließ die Blockkirche 1852 bauen, als die alte Steinkirche, die 
 
 **Conor Lessard (47), Pfarrer in Glenhaven** — seit zwölf Jahren an der Blockkirche. Läutet die alte Glocke von vor 1491 selbst und fährt im Winter mit Schneeschuhen zu den Kranken. *(Ortsband Glenhaven)*
 
-## 5 · Die evangelischen Gemeinden *(offen)*
+## 5 · Die evangelischen Gemeinden *(Entwurf)*
 
-Gartenfeld, Kirchacker, Neelville, Candlewick.
+Vier evangelische Gemeinden gibt es im Tal: zwei in der Stadt, in Gartenfeld und Kirchacker, und zwei in den Dörfern, in Neelville und Candlewick. Drei ihrer Kirchen sind älter als die Konfession; sie wurden evangelisch, als ein Fürst zur neuen Lehre übertrat. Candlewick brachten die Rückkehrer aus Übersee in den 1870er-Jahren evangelisch mit. Jede Gemeinde wird von ihrer Pfarrerin oder ihrem Pfarrer zusammen mit drei Ältesten geleitet: einer oder einem für den Vorsitz des Gemeinderats, einer oder einem für Kasse und Gebäude, einer oder einem für Kinder, Jugend und Familien.
 
-### Die Gärtnerkirche in Gartenfeld *(Entwurf, Teilstück)*
+### Die Gärtnerkirche in Gartenfeld
 
-Evangelische Pfarrkirche von Gartenfeld (GF ST-24, Proinsiasplatz 1); Küsterin Lindsay Gray.
+| | |
+|---|---|
+| **Kirche** | gotische Saalkirche aus rosa Sandstein, 1452–1470, Proinsiasplatz 1 (GF ST-24) |
+| **Pfarrerin** | Soazig McFarlane |
+| **Küsterin** | Lindsay Gray |
+
+Die Gärtner vor der Stadt bauten sich die Kirche selbst; Pfarrer Proinsias sammelte das Geld dafür Korb für Korb auf dem Markt. Bis heute ist sie die Kirche der Gärtnerhöfe, und gegenüber backt Fontaine das Sonntagsbrot.
 
 **Soazig McFarlane (48), Pfarrerin der Gärtnerkirche** — seit vierzehn Jahren in Gartenfeld. Hält im Frühjahr den Gottesdienst unter freiem Himmel zwischen den Gärtnerhöfen und segnet Saatgut und Setzlinge, die die Leute in Körben mitbringen, so wie einst Pfarrer Proinsias Korb für Korb das Geld für die Kirche sammelte. Predigt kurz, weil nach dem Gottesdienst ohnehin alle zu Fontaine wollen.
 
@@ -110,9 +116,17 @@ Evangelische Pfarrkirche von Gartenfeld (GF ST-24, Proinsiasplatz 1); Küsterin 
 
 **Wibke Regan (36), Älteste, Kinder, Jugend und Familien** — Erzieherin; leitet den Kindergottesdienst und das Krippenspiel an Heiligabend, bei dem jedes Jahr ein Gartenfelder Schaf mitspielt.
 
-### Die Feldkirche in Kirchacker *(Entwurf, Teilstück)*
+### Die Feldkirche in Kirchacker
 
-Evangelische Pfarrkirche von Kirchacker, die kleinste Kirche der Stadt (GF ST-43); Pfarrerin Tabea Reinhardt, Küster Éamonn Kearney.
+| | |
+|---|---|
+| **Kirche** | romanische Saalkirche um 1160, Sakristei 1890, Eannaplatz 1 (GF ST-43), die kleinste Kirche der Stadt |
+| **Pfarrerin** | Tabea Reinhardt |
+| **Küster** | Éamonn Kearney |
+
+Die Bauern der Unterstadt bauten sie draußen bei ihren Feldern; bis 1885 stand sie allein auf dem Feld, dann wuchs Kirchacker um sie herum. Im Kirchhof liegen die Pestgräber von 1566 und der Feldpfarrer Eanna.
+
+**Tabea Reinhardt (37), Pfarrerin der Feldkirche** — kam vor sechs Jahren ins Tal; hält am Allerseelenabend die Andacht an den Pestgräbern und liest die Namen, die noch zu lesen sind. *(Buch der Menschen)*
 
 **Allen Chapman (68), Ältester, Vorsitz des Gemeinderats** — Bauer auf einem der letzten Höfe am Rand von Kirchacker; seine Familie sitzt seit Generationen im Gemeinderat. Erinnert in jeder Sitzung daran, dass die Bauern die Kirche gebaut haben und nicht die Stadt.
 
@@ -120,9 +134,17 @@ Evangelische Pfarrkirche von Kirchacker, die kleinste Kirche der Stadt (GF ST-43
 
 **Leon Bryant (34), Ältester, Kinder, Jugend und Familien** — Jugendtrainer; leitet die Jugendgruppe im Gemeindehaus und hält mit den Konfirmanden im Sommer ein Fußballturnier gegen die Gärtnerkirche.
 
-### Die Kirche am Anger in Neelville *(Entwurf, Teilstück)*
+### Die Kirche am Anger in Neelville
 
-Evangelische Pfarrkirche von Neelville (GF DV-02); Pfarrerin Ylva Rousseau, Organist und Chorleiter Gregor Janisch.
+| | |
+|---|---|
+| **Kirche** | alpenländischer Barock mit Zwiebelturm, 1758–1764, Matugenaplatz 12 (GF DV-02) |
+| **Pfarrerin** | Ylva Rousseau |
+| **Kirchenmusik** | Organist und Chorleiter Gregor Janisch; Kirchenchor Neelville |
+
+Nachdem die alte Kirche 1755 mitverbrannt war, baute Pfarrer Domhnall die neue so hell, wie man es aus der Kathedrale kannte. Zum Erntedank ist sie zu klein; dann feiert die Gemeinde im Gastgarten des Cafés am Anger.
+
+**Ylva Rousseau (41), Pfarrerin an der Kirche am Anger** — seit acht Jahren in Neelville; hält den Gottesdienst zum Erntedank im Gastgarten des Cafés, weil die Kirche zu klein ist. *(Ortsband Neelville)*
 
 **Ywain Bourgeois (70), Ältester, Vorsitz des Gemeinderats** — früher Ortsbürgermeister; leitet die Sitzungen wie einst den Ortsgemeinderat und lässt über alles abstimmen, sogar über die Liedauswahl.
 
@@ -130,9 +152,17 @@ Evangelische Pfarrkirche von Neelville (GF DV-02); Pfarrerin Ylva Rousseau, Orga
 
 **Persis Geis (42), Älteste, Kinder, Jugend und Familien** — Sportlehrerin; leitet die Jugendgruppe und fährt mit den Konfirmanden jedes Jahr zum Friedenslicht der Pfadfinder in die Stadt.
 
-### Die Holzkirche in Candlewick *(Entwurf, Teilstück)*
+### Die Holzkirche in Candlewick
 
-Evangelische Kirche von Candlewick (GF BS-03, Cathal Street 5); Pastorin Rhian Prosser, Organistin Glynis Lloyd.
+| | |
+|---|---|
+| **Kirche** | Holzkirche im Carpenter Gothic, 1881, Cathal Street 5 (GF BS-03) |
+| **Pastorin** | Rhian Prosser |
+| **Kirchenmusik** | Organistin Glynis Lloyd |
+
+Pastor Horace Dunbar baute sie 1881 mit den Bergleuten über der Main Street; die Glocke ist aus dem ersten Silber gegossen. Seit 1897 hängen neben dem Altar die Namen der elf Bergleute, die beim Unglück starben, und am dritten Advent liest die Pastorin sie bei der Mettenschicht im Stollen.
+
+**Rhian Prosser (44), Pastorin an der Holzkirche** — liest jedes Jahr bei der Mettenschicht im Stollen die elf Namen, langsam, und lässt nach jedem Namen eine Lampe anzünden. *(Ortsband Candlewick)*
 
 **Zebedee Martin (72), Ältester, Vorsitz des Gemeinderats** — läutet seit fünfzig Jahren am Sonntag die Glocke und kennt jeden, der durch die Tür kommt, beim Namen. Wer neu ins Dorf zieht, findet in der ersten Woche einen Brief von ihm im Briefkasten, mit einer Einladung zum Kirchenkaffee und seiner Telefonnummer.
 
@@ -140,11 +170,22 @@ Evangelische Kirche von Candlewick (GF BS-03, Cathal Street 5); Pastorin Rhian P
 
 **Anwen Prydderch (38), Älteste, Kinder, Jugend und Familien** — Lehrerin; hat den Kindergottesdienst in die Küche des Gemeindehauses verlegt, weil Kinder beim Backen besser zuhören. Was sie backen, gibt es nach dem Gottesdienst zum Kirchenkaffee.
 
-## 6 · Die Freie evangelische Gemeinde *(offen)*
+## 6 · Die Freie evangelische Gemeinde *(Entwurf)*
+
+| | |
+|---|---|
+| **Kirche** | die weiße Kirche am Steinarplatz, um 1170 (GF ST-28) |
+| **Gegründet** | in den 1990er-Jahren |
+| **Pastor** | Eirik Momsen |
+| **Küsterin** | Margaret Wainwright |
+| **Musik** | Band unter Florin Karlsson |
+| **Einrichtungen** | Kita der Gemeinde |
 
 Die weiße Kirche am Steinarplatz (GF ST-28) baute um 1170 der Fischer Steinar, und sie gehörte nie einer Gemeinde, sondern den Fischerfamilien selbst; ein Priester kam nur zu Taufen, Hochzeiten und Beerdigungen. In den 1990er-Jahren gründet sich die Freie evangelische Gemeinde, eine junge Gemeinde mit vielen Familien aus der Bunten Reihe, und die Familien überlassen ihr die Kirche. Die Küsterin der Familien, Margaret Wainwright, behält die Schlüssel.
 
-Pastor Eirik Momsen. *(Entwurf, Teilstück)*
+Die Gemeinde ist jung und hat viele Familien; sonntags isst sie nach dem Gottesdienst gemeinsam, freitags ist Familienabend. Ihre Kita ist für Pastor Momsen das wichtigste Amt.
+
+**Eirik Momsen (42), Pastor der Freien evangelischen Gemeinde** — kam vor acht Jahren mit Frau und drei kleinen Kindern in die Wiek und wohnt im Pfarrhaus gleich neben der Kirche; predigt kurz, damit die Kinder sitzen bleiben. *(Buch der Menschen)*
 
 **Cari Behrens (60), Älteste, Vorsitz der Gemeindeleitung** — gehörte zu den Familien, die die Gemeinde in den 1990er-Jahren gegründet haben. Deckt bis heute vor jedem Gottesdienst den langen Tisch, denn in dieser Gemeinde isst man nach dem Gottesdienst gemeinsam, jeden Sonntag.
 
@@ -174,9 +215,9 @@ Begraben wird in Firbrook auf dem Hauptfriedhof und auf den Kirchhöfen. Seit 18
 
 **Im Advent** legt die Friedhofsgärtnerei auf jedes Grab, das sie pflegt, ein Tannengesteck (Buch der Menschen).
 
-## 8 · Seelsorge *(offen)*
+## 8 · Seelsorge *(Entwurf)*
 
-*(Entwurf, Teilstück)* Den Hauptfriedhof verwaltet Felicity Bentley (Buch der Menschen, Klosterbrunn).
+Seelsorge gibt es in Firbrook nicht nur in den Kirchen. Die **Notfallseelsorge** steht als ökumenischer Kreis für Feuerwehr und Rettungsdienst bereit, für die Einsatzkräfte ebenso wie für Betroffene (Organisationsbände Feuerwehr und Rettungsdienst). Im **Krankenhaus** hat die Seelsorge ein eigenes Zimmer; in die **Pflegeheime** gehen die Pfarrer und Pfarrerinnen ihrer Viertel, und am Nikolaustag kommen die Malteser mit ihrer Nikolausaktion. Im **Kloster** gibt es täglich Beichte und Gespräch mit einem Mönch, in den Seitenkapellen des Querhauses. Den Hauptfriedhof verwaltet Felicity Bentley (Buch der Menschen, Klosterbrunn).
 
 **Barnabas Maguire (52), Diakon an der Kathedrale, Leitung der Notfallseelsorge** — führt den ökumenischen Kreis aus Pfarrern, Pfarrerinnen und Ehrenamtlichen, der für Feuerwehr und Rettungsdienst bereitsteht. Lädt den Kreis jeden ersten Montag im Monat zum Abendessen ins Pfarrhaus, damit niemand mit dem allein bleibt, was er gesehen hat.
 
@@ -237,7 +278,7 @@ Die Termine im Einzelnen stehen im Terminregister; hier steht, wie sich das Jahr
 
 **Reibung.** Im Alltag gibt es keine, die der Rede wert wäre. Die Kirchen haben sich über die Jahrhunderte so eingerichtet, dass jede ihr Viertel hat und die Stadt allen gehört.
 
-## 11 · Wenn die Glocken läuten *(Entwurf)*
+## 11 · Wenn die Glocken läuten
 
 **Der Sonntag.** Um fünf, wenn die Stadt noch schläft, singen im Kloster die Mönche die Vigil; wer früh auf ist, sitzt auf den Bänken vor dem Lettner und singt mit. Um sieben läutet die Kathedrale den Angelus, und kurz danach schließt in der Unterstadt Chris Tus die Kirche auf, in Glenhaven Eileen Cloutier die Blockkirche und am Steinarplatz Margaret Wainwright die weiße Kirche. Am Vormittag läuten alle Kirchen der Stadt fast zur selben Zeit, und wer auf dem Burgweg steht, hört sie nacheinander: zuerst das Hauptgeläut der Kathedrale, dann den Zinnenturm der Unterstadt, die Glocke der Feldkirche, und von weit draußen die alte Glocke von Glenhaven, die den Brand von 1491 überlebt hat.
 

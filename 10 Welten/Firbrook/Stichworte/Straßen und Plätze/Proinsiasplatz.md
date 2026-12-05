@@ -34,4 +34,4 @@ der Kirchplatz vor der Kirche der Gärtner
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-24 · Kirche · C]]
 - [[Themenband_Kirchen_und_Glaube]]
-  - [[Themenband_Kirchen_und_Glaube#Die Gärtnerkirche in Gartenfeld (Entwurf, Teilstück)]]
+  - [[Themenband_Kirchen_und_Glaube#Die Gärtnerkirche in Gartenfeld]]

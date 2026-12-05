@@ -25,4 +25,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Kirchacker]]
 
 ## Fundstellen
-- [[Themenband_Kirchen_und_Glaube#Die Feldkirche in Kirchacker (Entwurf, Teilstück)]]
+- [[Themenband_Kirchen_und_Glaube#Die Feldkirche in Kirchacker]]

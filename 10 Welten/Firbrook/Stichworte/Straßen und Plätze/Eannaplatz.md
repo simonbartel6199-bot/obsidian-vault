@@ -47,5 +47,7 @@ der Platz vor der Feldkirche
   - [[Personenband_Feuerwehr#Weitere im harten Kern]]
 - [[Terminregister]]
   - [[Terminregister#Wöchentlich]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#Die Feldkirche in Kirchacker]]
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#Nach Kirchacker: über die Senovirastraße]]

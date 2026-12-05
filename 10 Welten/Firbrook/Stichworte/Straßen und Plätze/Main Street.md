@@ -51,5 +51,7 @@ Hauptstraße am Nordufer, 8 m
   - [[Stadtband#Umland]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#Die Holzkirche in Candlewick]]
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Stimmung bei Heimspielen]]

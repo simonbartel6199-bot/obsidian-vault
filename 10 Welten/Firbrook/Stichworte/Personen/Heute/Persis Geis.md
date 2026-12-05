@@ -24,4 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - 
 
 ## Fundstellen
-- [[Themenband_Kirchen_und_Glaube#Die Kirche am Anger in Neelville (Entwurf, Teilstück)]]
+- [[Themenband_Kirchen_und_Glaube#Die Kirche am Anger in Neelville]]

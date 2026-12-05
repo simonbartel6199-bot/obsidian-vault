@@ -64,7 +64,7 @@ Die Felder der Unterstadt um die kleine Feldkirche sind geblieben, als Wiesen, W
   - [[Stadtband#Kirchacker — Bebauung]]
   - [[Stadtband#Kirchacker]]
 - [[Themenband_Kirchen_und_Glaube]]
-  - [[Themenband_Kirchen_und_Glaube#Die Feldkirche in Kirchacker (Entwurf, Teilstück)]]
+  - [[Themenband_Kirchen_und_Glaube#Die Feldkirche in Kirchacker]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#Zu Kirchacker: die Feuerwehr vor dem Tor]]
 - [[Viertelband_Gartenfeld]]

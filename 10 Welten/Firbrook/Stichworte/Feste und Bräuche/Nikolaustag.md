@@ -24,7 +24,7 @@ Nikolaustag: Fest des Patrons, Gottesdienst, ganzes Hauptgeläut, Glockenspiel �
 - Am Sonntag findet ein festliches Hochamt mit Chor und Orgel statt, dazu Gottesdienste an den hohen Festen, am Nikolaustag und in der Heiligen Nacht.
 - Am Nikolaustag läutet die Nikolausglocke, der Patron wird mit einem Fest gefeiert.
 - Die Nikolausglocke läutet nur an hohen Festen, am Nikolaustag und in der Heiligen Nacht; dann läuten alle 16 (Bauwerksbuch).
-- Im Advent fährt der Zug mit Tannengrün an den Wagen, Sternen in den Fenstern und Glühwein im Gepäckwagen; am Nikolaustag fährt der Nikolaus mit.
+- Im Krankenhaus hat die Seelsorge ein eigenes Zimmer; in die Pflegeheime gehen die Pfarrer und Pfarrerinnen ihrer Viertel, und am Nikolaustag kommen die Malteser mit ihrer Nikolausaktion.
 
 ## Verbunden mit
 - [[Kathedrale St. Nikolaus (Neustadt)]] · [[Bischof Cormac]] · [[Nikolausaktion der Malteser]]
@@ -43,6 +43,7 @@ Nikolaustag: Fest des Patrons, Gottesdienst, ganzes Hauptgeläut, Glockenspiel �
 - [[Ortsband_Neelville]]
   - [[Ortsband_Neelville#Verkehr]]
 - [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#8 · Seelsorge]]
   - [[Themenband_Kirchen_und_Glaube#Das Kirchenjahr in der Stadt]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#5 · Die Bahn]]

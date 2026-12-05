@@ -12832,13 +12832,13 @@
   "rolle": "Pfarrerin der Gärtnerkirche",
   "text": "seit vierzehn Jahren in Gartenfeld. Hält im Frühjahr den Gottesdienst unter freiem Himmel zwischen den Gärtnerhöfen und segnet Saatgut und Setzlinge, die die Leute in Körben mitbringen, so wie einst Pfarrer Proinsias Korb für Korb das Geld für die Kirche sammelte. Predigt kurz, weil nach dem Gottesdienst ohnehin alle zu Fontaine wollen.",
   "band": "Themenband_Kirchen_und_Glaube",
-  "abschnitt": "Die Gärtnerkirche in Gartenfeld *(Entwurf, Teilstück)*",
+  "abschnitt": "Die Gärtnerkirche in Gartenfeld",
   "kopf": [
    "Themenband Kirchen und Glaube *(Entwurf)*",
-   "5 · Die evangelischen Gemeinden *(offen)*",
-   "Die Gärtnerkirche in Gartenfeld *(Entwurf, Teilstück)*"
+   "5 · Die evangelischen Gemeinden *(Entwurf)*",
+   "Die Gärtnerkirche in Gartenfeld"
   ],
-  "zeile": 105,
+  "zeile": 111,
   "art": "prosa"
  },
  {
@@ -12847,13 +12847,13 @@
   "rolle": "Älteste, Vorsitz des Gemeinderats",
   "text": "frühere Lehrerin an der Grundschule im Wohngebiet; kennt die halbe Gemeinde aus der ersten Klasse und redet sie in den Sitzungen manchmal noch so an.",
   "band": "Themenband_Kirchen_und_Glaube",
-  "abschnitt": "Die Gärtnerkirche in Gartenfeld *(Entwurf, Teilstück)*",
+  "abschnitt": "Die Gärtnerkirche in Gartenfeld",
   "kopf": [
    "Themenband Kirchen und Glaube *(Entwurf)*",
-   "5 · Die evangelischen Gemeinden *(offen)*",
-   "Die Gärtnerkirche in Gartenfeld *(Entwurf, Teilstück)*"
+   "5 · Die evangelischen Gemeinden *(Entwurf)*",
+   "Die Gärtnerkirche in Gartenfeld"
   ],
-  "zeile": 107,
+  "zeile": 113,
   "art": "prosa"
  },
  {
@@ -12862,13 +12862,13 @@
   "rolle": "Älteste, Kasse und Gebäude",
   "text": "führt die Kirchenkasse in einem Kassenbuch von Hand und tippt alles erst danach ab.",
   "band": "Themenband_Kirchen_und_Glaube",
-  "abschnitt": "Die Gärtnerkirche in Gartenfeld *(Entwurf, Teilstück)*",
+  "abschnitt": "Die Gärtnerkirche in Gartenfeld",
   "kopf": [
    "Themenband Kirchen und Glaube *(Entwurf)*",
-   "5 · Die evangelischen Gemeinden *(offen)*",
-   "Die Gärtnerkirche in Gartenfeld *(Entwurf, Teilstück)*"
+   "5 · Die evangelischen Gemeinden *(Entwurf)*",
+   "Die Gärtnerkirche in Gartenfeld"
   ],
-  "zeile": 109,
+  "zeile": 115,
   "art": "prosa"
  },
  {
@@ -12877,13 +12877,28 @@
   "rolle": "Älteste, Kinder, Jugend und Familien",
   "text": "Erzieherin; leitet den Kindergottesdienst und das Krippenspiel an Heiligabend, bei dem jedes Jahr ein Gartenfelder Schaf mitspielt.",
   "band": "Themenband_Kirchen_und_Glaube",
-  "abschnitt": "Die Gärtnerkirche in Gartenfeld *(Entwurf, Teilstück)*",
+  "abschnitt": "Die Gärtnerkirche in Gartenfeld",
   "kopf": [
    "Themenband Kirchen und Glaube *(Entwurf)*",
-   "5 · Die evangelischen Gemeinden *(offen)*",
-   "Die Gärtnerkirche in Gartenfeld *(Entwurf, Teilstück)*"
+   "5 · Die evangelischen Gemeinden *(Entwurf)*",
+   "Die Gärtnerkirche in Gartenfeld"
   ],
-  "zeile": 111,
+  "zeile": 117,
+  "art": "prosa"
+ },
+ {
+  "name": "Tabea Reinhardt",
+  "alter": 37,
+  "rolle": "Pfarrerin der Feldkirche",
+  "text": "kam vor sechs Jahren ins Tal; hält am Allerseelenabend die Andacht an den Pestgräbern und liest die Namen, die noch zu lesen sind. *(Buch der Menschen)*",
+  "band": "Themenband_Kirchen_und_Glaube",
+  "abschnitt": "Die Feldkirche in Kirchacker",
+  "kopf": [
+   "Themenband Kirchen und Glaube *(Entwurf)*",
+   "5 · Die evangelischen Gemeinden *(Entwurf)*",
+   "Die Feldkirche in Kirchacker"
+  ],
+  "zeile": 129,
   "art": "prosa"
  },
  {
@@ -12892,13 +12907,13 @@
   "rolle": "Ältester, Vorsitz des Gemeinderats",
   "text": "Bauer auf einem der letzten Höfe am Rand von Kirchacker; seine Familie sitzt seit Generationen im Gemeinderat. Erinnert in jeder Sitzung daran, dass die Bauern die Kirche gebaut haben und nicht die Stadt.",
   "band": "Themenband_Kirchen_und_Glaube",
-  "abschnitt": "Die Feldkirche in Kirchacker *(Entwurf, Teilstück)*",
+  "abschnitt": "Die Feldkirche in Kirchacker",
   "kopf": [
    "Themenband Kirchen und Glaube *(Entwurf)*",
-   "5 · Die evangelischen Gemeinden *(offen)*",
-   "Die Feldkirche in Kirchacker *(Entwurf, Teilstück)*"
+   "5 · Die evangelischen Gemeinden *(Entwurf)*",
+   "Die Feldkirche in Kirchacker"
   ],
-  "zeile": 117,
+  "zeile": 131,
   "art": "prosa"
  },
  {
@@ -12907,13 +12922,13 @@
   "rolle": "Älteste, Kasse und Gebäude",
   "text": "Kassenwartin seit dreißig Jahren; hat die kleinste Kirche der Stadt nie in die roten Zahlen kommen lassen und ist stolz darauf.",
   "band": "Themenband_Kirchen_und_Glaube",
-  "abschnitt": "Die Feldkirche in Kirchacker *(Entwurf, Teilstück)*",
+  "abschnitt": "Die Feldkirche in Kirchacker",
   "kopf": [
    "Themenband Kirchen und Glaube *(Entwurf)*",
-   "5 · Die evangelischen Gemeinden *(offen)*",
-   "Die Feldkirche in Kirchacker *(Entwurf, Teilstück)*"
+   "5 · Die evangelischen Gemeinden *(Entwurf)*",
+   "Die Feldkirche in Kirchacker"
   ],
-  "zeile": 119,
+  "zeile": 133,
   "art": "prosa"
  },
  {
@@ -12922,13 +12937,28 @@
   "rolle": "Ältester, Kinder, Jugend und Familien",
   "text": "Jugendtrainer; leitet die Jugendgruppe im Gemeindehaus und hält mit den Konfirmanden im Sommer ein Fußballturnier gegen die Gärtnerkirche.",
   "band": "Themenband_Kirchen_und_Glaube",
-  "abschnitt": "Die Feldkirche in Kirchacker *(Entwurf, Teilstück)*",
+  "abschnitt": "Die Feldkirche in Kirchacker",
   "kopf": [
    "Themenband Kirchen und Glaube *(Entwurf)*",
-   "5 · Die evangelischen Gemeinden *(offen)*",
-   "Die Feldkirche in Kirchacker *(Entwurf, Teilstück)*"
+   "5 · Die evangelischen Gemeinden *(Entwurf)*",
+   "Die Feldkirche in Kirchacker"
   ],
-  "zeile": 121,
+  "zeile": 135,
+  "art": "prosa"
+ },
+ {
+  "name": "Ylva Rousseau",
+  "alter": 41,
+  "rolle": "Pfarrerin an der Kirche am Anger",
+  "text": "seit acht Jahren in Neelville; hält den Gottesdienst zum Erntedank im Gastgarten des Cafés, weil die Kirche zu klein ist. *(Ortsband Neelville)*",
+  "band": "Themenband_Kirchen_und_Glaube",
+  "abschnitt": "Die Kirche am Anger in Neelville",
+  "kopf": [
+   "Themenband Kirchen und Glaube *(Entwurf)*",
+   "5 · Die evangelischen Gemeinden *(Entwurf)*",
+   "Die Kirche am Anger in Neelville"
+  ],
+  "zeile": 147,
   "art": "prosa"
  },
  {
@@ -12937,13 +12967,13 @@
   "rolle": "Ältester, Vorsitz des Gemeinderats",
   "text": "früher Ortsbürgermeister; leitet die Sitzungen wie einst den Ortsgemeinderat und lässt über alles abstimmen, sogar über die Liedauswahl.",
   "band": "Themenband_Kirchen_und_Glaube",
-  "abschnitt": "Die Kirche am Anger in Neelville *(Entwurf, Teilstück)*",
+  "abschnitt": "Die Kirche am Anger in Neelville",
   "kopf": [
    "Themenband Kirchen und Glaube *(Entwurf)*",
-   "5 · Die evangelischen Gemeinden *(offen)*",
-   "Die Kirche am Anger in Neelville *(Entwurf, Teilstück)*"
+   "5 · Die evangelischen Gemeinden *(Entwurf)*",
+   "Die Kirche am Anger in Neelville"
   ],
-  "zeile": 127,
+  "zeile": 149,
   "art": "prosa"
  },
  {
@@ -12952,13 +12982,13 @@
   "rolle": "Ältester, Kasse und Gebäude",
   "text": "Restaurator; pflegt die barocke Ausmalung und streitet mit Aurélie Dupuis darüber, ob Lüftlmalerei an eine Kirche gehört.",
   "band": "Themenband_Kirchen_und_Glaube",
-  "abschnitt": "Die Kirche am Anger in Neelville *(Entwurf, Teilstück)*",
+  "abschnitt": "Die Kirche am Anger in Neelville",
   "kopf": [
    "Themenband Kirchen und Glaube *(Entwurf)*",
-   "5 · Die evangelischen Gemeinden *(offen)*",
-   "Die Kirche am Anger in Neelville *(Entwurf, Teilstück)*"
+   "5 · Die evangelischen Gemeinden *(Entwurf)*",
+   "Die Kirche am Anger in Neelville"
   ],
-  "zeile": 129,
+  "zeile": 151,
   "art": "prosa"
  },
  {
@@ -12967,13 +12997,28 @@
   "rolle": "Älteste, Kinder, Jugend und Familien",
   "text": "Sportlehrerin; leitet die Jugendgruppe und fährt mit den Konfirmanden jedes Jahr zum Friedenslicht der Pfadfinder in die Stadt.",
   "band": "Themenband_Kirchen_und_Glaube",
-  "abschnitt": "Die Kirche am Anger in Neelville *(Entwurf, Teilstück)*",
+  "abschnitt": "Die Kirche am Anger in Neelville",
   "kopf": [
    "Themenband Kirchen und Glaube *(Entwurf)*",
-   "5 · Die evangelischen Gemeinden *(offen)*",
-   "Die Kirche am Anger in Neelville *(Entwurf, Teilstück)*"
+   "5 · Die evangelischen Gemeinden *(Entwurf)*",
+   "Die Kirche am Anger in Neelville"
   ],
-  "zeile": 131,
+  "zeile": 153,
+  "art": "prosa"
+ },
+ {
+  "name": "Rhian Prosser",
+  "alter": 44,
+  "rolle": "Pastorin an der Holzkirche",
+  "text": "liest jedes Jahr bei der Mettenschicht im Stollen die elf Namen, langsam, und lässt nach jedem Namen eine Lampe anzünden. *(Ortsband Candlewick)*",
+  "band": "Themenband_Kirchen_und_Glaube",
+  "abschnitt": "Die Holzkirche in Candlewick",
+  "kopf": [
+   "Themenband Kirchen und Glaube *(Entwurf)*",
+   "5 · Die evangelischen Gemeinden *(Entwurf)*",
+   "Die Holzkirche in Candlewick"
+  ],
+  "zeile": 165,
   "art": "prosa"
  },
  {
@@ -12982,13 +13027,13 @@
   "rolle": "Ältester, Vorsitz des Gemeinderats",
   "text": "läutet seit fünfzig Jahren am Sonntag die Glocke und kennt jeden, der durch die Tür kommt, beim Namen. Wer neu ins Dorf zieht, findet in der ersten Woche einen Brief von ihm im Briefkasten, mit einer Einladung zum Kirchenkaffee und seiner Telefonnummer.",
   "band": "Themenband_Kirchen_und_Glaube",
-  "abschnitt": "Die Holzkirche in Candlewick *(Entwurf, Teilstück)*",
+  "abschnitt": "Die Holzkirche in Candlewick",
   "kopf": [
    "Themenband Kirchen und Glaube *(Entwurf)*",
-   "5 · Die evangelischen Gemeinden *(offen)*",
-   "Die Holzkirche in Candlewick *(Entwurf, Teilstück)*"
+   "5 · Die evangelischen Gemeinden *(Entwurf)*",
+   "Die Holzkirche in Candlewick"
   ],
-  "zeile": 137,
+  "zeile": 167,
   "art": "prosa"
  },
  {
@@ -12997,13 +13042,13 @@
   "rolle": "Ältester, Kasse und Gebäude",
   "text": "Zimmermann; schnitzt jedes Jahr zum ersten Advent eine neue Figur für die Krippe und stellt sie ohne ein Wort dazu. Die Gemeinde rätselt jedes Mal, wer es diesmal ist, denn jede Figur trägt das Gesicht von jemandem aus dem Dorf.",
   "band": "Themenband_Kirchen_und_Glaube",
-  "abschnitt": "Die Holzkirche in Candlewick *(Entwurf, Teilstück)*",
+  "abschnitt": "Die Holzkirche in Candlewick",
   "kopf": [
    "Themenband Kirchen und Glaube *(Entwurf)*",
-   "5 · Die evangelischen Gemeinden *(offen)*",
-   "Die Holzkirche in Candlewick *(Entwurf, Teilstück)*"
+   "5 · Die evangelischen Gemeinden *(Entwurf)*",
+   "Die Holzkirche in Candlewick"
   ],
-  "zeile": 139,
+  "zeile": 169,
   "art": "prosa"
  },
  {
@@ -13012,13 +13057,27 @@
   "rolle": "Älteste, Kinder, Jugend und Familien",
   "text": "Lehrerin; hat den Kindergottesdienst in die Küche des Gemeindehauses verlegt, weil Kinder beim Backen besser zuhören. Was sie backen, gibt es nach dem Gottesdienst zum Kirchenkaffee.",
   "band": "Themenband_Kirchen_und_Glaube",
-  "abschnitt": "Die Holzkirche in Candlewick *(Entwurf, Teilstück)*",
+  "abschnitt": "Die Holzkirche in Candlewick",
   "kopf": [
    "Themenband Kirchen und Glaube *(Entwurf)*",
-   "5 · Die evangelischen Gemeinden *(offen)*",
-   "Die Holzkirche in Candlewick *(Entwurf, Teilstück)*"
+   "5 · Die evangelischen Gemeinden *(Entwurf)*",
+   "Die Holzkirche in Candlewick"
   ],
-  "zeile": 141,
+  "zeile": 171,
+  "art": "prosa"
+ },
+ {
+  "name": "Eirik Momsen",
+  "alter": 42,
+  "rolle": "Pastor der Freien evangelischen Gemeinde",
+  "text": "kam vor acht Jahren mit Frau und drei kleinen Kindern in die Wiek und wohnt im Pfarrhaus gleich neben der Kirche; predigt kurz, damit die Kinder sitzen bleiben. *(Buch der Menschen)*",
+  "band": "Themenband_Kirchen_und_Glaube",
+  "abschnitt": "6 · Die Freie evangelische Gemeinde *(Entwurf)*",
+  "kopf": [
+   "Themenband Kirchen und Glaube *(Entwurf)*",
+   "6 · Die Freie evangelische Gemeinde *(Entwurf)*"
+  ],
+  "zeile": 188,
   "art": "prosa"
  },
  {
@@ -13027,12 +13086,12 @@
   "rolle": "Älteste, Vorsitz der Gemeindeleitung",
   "text": "gehörte zu den Familien, die die Gemeinde in den 1990er-Jahren gegründet haben. Deckt bis heute vor jedem Gottesdienst den langen Tisch, denn in dieser Gemeinde isst man nach dem Gottesdienst gemeinsam, jeden Sonntag.",
   "band": "Themenband_Kirchen_und_Glaube",
-  "abschnitt": "6 · Die Freie evangelische Gemeinde *(offen)*",
+  "abschnitt": "6 · Die Freie evangelische Gemeinde *(Entwurf)*",
   "kopf": [
    "Themenband Kirchen und Glaube *(Entwurf)*",
-   "6 · Die Freie evangelische Gemeinde *(offen)*"
+   "6 · Die Freie evangelische Gemeinde *(Entwurf)*"
   ],
-  "zeile": 149,
+  "zeile": 190,
   "art": "prosa"
  },
  {
@@ -13041,12 +13100,12 @@
   "rolle": "Ältester, Kasse und Gebäude",
   "text": "Bootsbauer; hat die Bänke der weißen Kirche so umgebaut, dass sie sich für das Familienfest zur Seite klappen lassen, und baut sie danach jedes Mal selbst wieder auf.",
   "band": "Themenband_Kirchen_und_Glaube",
-  "abschnitt": "6 · Die Freie evangelische Gemeinde *(offen)*",
+  "abschnitt": "6 · Die Freie evangelische Gemeinde *(Entwurf)*",
   "kopf": [
    "Themenband Kirchen und Glaube *(Entwurf)*",
-   "6 · Die Freie evangelische Gemeinde *(offen)*"
+   "6 · Die Freie evangelische Gemeinde *(Entwurf)*"
   ],
-  "zeile": 151,
+  "zeile": 192,
   "art": "prosa"
  },
  {
@@ -13055,12 +13114,12 @@
   "rolle": "Älteste, Kinder, Jugend und Familien",
   "text": "Erzieherin in der Kita der Gemeinde; lädt freitags zum Familienabend mit Liedern und Suppe, zu dem die Eltern genauso kommen wie die Kinder.",
   "band": "Themenband_Kirchen_und_Glaube",
-  "abschnitt": "6 · Die Freie evangelische Gemeinde *(offen)*",
+  "abschnitt": "6 · Die Freie evangelische Gemeinde *(Entwurf)*",
   "kopf": [
    "Themenband Kirchen und Glaube *(Entwurf)*",
-   "6 · Die Freie evangelische Gemeinde *(offen)*"
+   "6 · Die Freie evangelische Gemeinde *(Entwurf)*"
   ],
-  "zeile": 153,
+  "zeile": 194,
   "art": "prosa"
  },
  {
@@ -13069,12 +13128,12 @@
   "rolle": "Diakon an der Kathedrale, Leitung der Notfallseelsorge",
   "text": "führt den ökumenischen Kreis aus Pfarrern, Pfarrerinnen und Ehrenamtlichen, der für Feuerwehr und Rettungsdienst bereitsteht. Lädt den Kreis jeden ersten Montag im Monat zum Abendessen ins Pfarrhaus, damit niemand mit dem allein bleibt, was er gesehen hat.",
   "band": "Themenband_Kirchen_und_Glaube",
-  "abschnitt": "8 · Seelsorge *(offen)*",
+  "abschnitt": "8 · Seelsorge *(Entwurf)*",
   "kopf": [
    "Themenband Kirchen und Glaube *(Entwurf)*",
-   "8 · Seelsorge *(offen)*"
+   "8 · Seelsorge *(Entwurf)*"
   ],
-  "zeile": 181,
+  "zeile": 222,
   "art": "prosa"
  },
  {
@@ -13083,12 +13142,12 @@
   "rolle": "evangelische Pfarrerin, Seelsorge im Krankenhaus",
   "text": "hat ihr Zimmer im Krankenhaus (GF ST-31). Geht an jedem Adventssonntag mit Kindern aus dem Kirchenchor singend über die Stationen; die Lieder dürfen sich die Kranken wünschen.",
   "band": "Themenband_Kirchen_und_Glaube",
-  "abschnitt": "8 · Seelsorge *(offen)*",
+  "abschnitt": "8 · Seelsorge *(Entwurf)*",
   "kopf": [
    "Themenband Kirchen und Glaube *(Entwurf)*",
-   "8 · Seelsorge *(offen)*"
+   "8 · Seelsorge *(Entwurf)*"
   ],
-  "zeile": 183,
+  "zeile": 224,
   "art": "prosa"
  },
  {
@@ -13100,10 +13159,10 @@
   "abschnitt": "Kirchenmusik",
   "kopf": [
    "Themenband Kirchen und Glaube *(Entwurf)*",
-   "9 · Kirchenmusik und Kirchenjahr *(Entwurf)*",
+   "9 · Kirchenmusik und Kirchenjahr",
    "Kirchenmusik"
   ],
-  "zeile": 202,
+  "zeile": 243,
   "art": "prosa"
  },
  {
@@ -13115,10 +13174,10 @@
   "abschnitt": "Kirchenmusik",
   "kopf": [
    "Themenband Kirchen und Glaube *(Entwurf)*",
-   "9 · Kirchenmusik und Kirchenjahr *(Entwurf)*",
+   "9 · Kirchenmusik und Kirchenjahr",
    "Kirchenmusik"
   ],
-  "zeile": 204,
+  "zeile": 245,
   "art": "prosa"
  },
  {
@@ -13130,10 +13189,10 @@
   "abschnitt": "Kirchenmusik",
   "kopf": [
    "Themenband Kirchen und Glaube *(Entwurf)*",
-   "9 · Kirchenmusik und Kirchenjahr *(Entwurf)*",
+   "9 · Kirchenmusik und Kirchenjahr",
    "Kirchenmusik"
   ],
-  "zeile": 206,
+  "zeile": 247,
   "art": "prosa"
  },
  {

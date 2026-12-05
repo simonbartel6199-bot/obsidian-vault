@@ -42,7 +42,7 @@ Baujahre um 1160, Sakristei 1890 · romanische Saalkirche in der Art der rheinis
   - [[Gebaeudefuehrer#ST-43 · Kirche mit Kirchhof · C]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
-  - [[Themenband_Kirchen_und_Glaube#Die Feldkirche in Kirchacker (Entwurf, Teilstück)]]
+  - [[Themenband_Kirchen_und_Glaube#Die Feldkirche in Kirchacker]]
   - [[Themenband_Kirchen_und_Glaube#7 · Friedhöfe und Kirchhöfe]]
 - [[Viertelband_Ost]]
   - [[Viertelband_Ost#Bis um 1160 · Die Felder der Unterstadt]]

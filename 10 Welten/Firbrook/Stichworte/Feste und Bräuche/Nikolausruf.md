@@ -39,3 +39,5 @@ Glockenspiel: Nikolausruf, mittags ein Lied nach dem Kirchenjahr
   - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Ein Tag im Advent · die Verkäuferin vom Markt]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#11 · Wenn die Glocken läuten]]

@@ -35,6 +35,7 @@ Luciafest in der Fischerwiek: Kinder der Grundschule Fischerwiek mit Lichterkron
   - [[Buch_der_kleinen_Vereine#Norden-Verein Wiek]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Das Kirchenjahr in der Stadt]]
+  - [[Themenband_Kirchen_und_Glaube#10 · Was quer liegt]]
 - [[Vereinsbuch_Handball]]
   - [[Vereinsbuch_Handball#Trikots]]
 - [[Viertelband_West]]

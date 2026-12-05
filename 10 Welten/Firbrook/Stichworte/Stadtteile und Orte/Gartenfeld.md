@@ -60,7 +60,7 @@ Wer mit dem Zug ins Tal kommt, betritt die Stadt in Gartenfeld, und wer hier woh
 - [[Stadtband]]
   - [[Stadtband#Gartenfeld]]
 - [[Themenband_Kirchen_und_Glaube]]
-  - [[Themenband_Kirchen_und_Glaube#Die Gärtnerkirche in Gartenfeld (Entwurf, Teilstück)]]
+  - [[Themenband_Kirchen_und_Glaube#Die Gärtnerkirche in Gartenfeld]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#Zu Gartenfeld: der große Nachbar]]
 - [[Viertelband_Ost]]

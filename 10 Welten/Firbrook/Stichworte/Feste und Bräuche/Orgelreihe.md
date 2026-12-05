@@ -36,3 +36,4 @@ Orgelreihe
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
   - [[Themenband_Kirchen_und_Glaube#Das Kirchenjahr in der Stadt]]
+  - [[Themenband_Kirchen_und_Glaube#10 · Was quer liegt]]

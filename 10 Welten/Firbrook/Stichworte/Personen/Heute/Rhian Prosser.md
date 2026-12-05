@@ -7,7 +7,7 @@ aliases: ["FB-P-00794"]
 alter: 44
 viertel: ["[[Candlewick]]"]
 organisation: []
-quelle: ["Ortsband_Candlewick"]
+quelle: ["Ortsband_Candlewick", "Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Rhian Prosser
@@ -15,12 +15,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre · Pastorin · Candlewick
+44 Jahre · Pastorin · Pastorin an der Holzkirche · Candlewick
 
 ## Stichworte
+- liest jedes Jahr bei der Mettenschicht im Stollen die elf Namen, langsam, und lässt nach jedem Namen eine Lampe anzünden. *(Ortsband Candlewick)*
 
 ## Verbunden mit
-- [[Candlewick]]
+- [[Candlewick]] · [[Mettenschicht]]
 
 ## Fundstellen
 - [[Ortsband_Candlewick#Was das Dorf selbst hat]]
+- [[Themenband_Kirchen_und_Glaube#Die Holzkirche in Candlewick]]

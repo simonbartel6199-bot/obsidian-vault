@@ -25,4 +25,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - 
 
 ## Fundstellen
-- [[Themenband_Kirchen_und_Glaube#Die Holzkirche in Candlewick (Entwurf, Teilstück)]]
+- [[Themenband_Kirchen_und_Glaube#Die Holzkirche in Candlewick]]

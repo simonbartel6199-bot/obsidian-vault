@@ -19,9 +19,10 @@ Neujahrsgeläut, ganzes Hauptgeläut
 - Ort: Kathedrale
 - Ausrichter: Kathedrale
 - Das Neujahrsgeläut der Kathedrale; ab Dreikönig die nächste Szene der Krippe.
+- Die Kathedrale ist Bischofskirche und Kirche der ganzen Stadt: Ihre Glocken läuten zu Neujahr, zum Grundsteintag und in der Heiligen Nacht für alle, ihr Baum steht auf dem Hauptplatz, und der Kranz der Landfrauen hängt dort zum Erntedank.
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Glenn Heathcote]]
+- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Glenn Heathcote]] · [[Hauptplatz]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -32,3 +33,4 @@ Neujahrsgeläut, ganzes Hauptgeläut
   - [[Buch_der_Menschen_Firbrook#Cottages]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Das Kirchenjahr in der Stadt]]
+  - [[Themenband_Kirchen_und_Glaube#10 · Was quer liegt]]
