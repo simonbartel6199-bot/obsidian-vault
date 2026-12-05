@@ -4597,6 +4597,12 @@ for _sg, _nm in ((1, "Sessellift Nordalm"), (-1, "Sessellift Südalm")):
         for _o in (_off, _off * 0.6, _off * 0.3, 0):
             _r, _ok = _ski_route(_top, _bot, _g, _cw, via=((_mid + _n * _o,) if _o else ()))
             if _r is not None and _ski_anstieg(_r) <= 25: break
+        if _r is not None and _ski_anstieg(_r) > 25:          # Gegenanstieg: Piste endet am tiefsten Punkt, die Talstation des Lifts rückt dorthin
+            _zr = np.array([hs[int(round(q[1] / G)), int(round(q[0] / G))] for q in _r]); _r = _r[:int(np.argmin(_zr)) + 1]
+            if _farbe == "blau": SKI_LIFTE[-1] = (_nm, np.array([_r[-1], _top]))
+            else:
+                _bl = SKI_LIFTE[-1][1][0]; _rv, _ = _ski_route(_r[-1], _bl, 0.45, 0.5)
+                if _rv is not None and _ski_anstieg(_rv) <= 25: _r = np.vstack([_r, _rv[1:]])
         if _r is not None: SKI_PISTEN.append((_farbe, f"{_nm}, {_farbe}", _r, _ok))
 # Schlepplifte
 for _nm, _p0, _len in (("Übungslift Talstation", np.array(TAL), 350), ("Schlepplift Mittelstation", _mi, 700)):
