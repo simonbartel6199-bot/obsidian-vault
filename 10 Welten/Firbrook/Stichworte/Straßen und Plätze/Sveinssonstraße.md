@@ -50,6 +50,7 @@ vom Westtor bis an den Stadtrand und weiter als Passstraße zum Salzpass, auf de
 - [[Organisationsband_Stadtwerke]]
   - [[Organisationsband_Stadtwerke#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Stadtwerke#1994 · Die Stadtwerke Firbrook GmbH]]
+  - [[Organisationsband_Stadtwerke#4 · Standorte]]
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#1 · Siedlungen]]
 - [[Stadtband]]

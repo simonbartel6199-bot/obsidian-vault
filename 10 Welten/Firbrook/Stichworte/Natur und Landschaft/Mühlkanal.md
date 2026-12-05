@@ -76,6 +76,7 @@ Kanal, 8 m, Seitenarm der Firwater · durch den inneren Teil der Stadt
   - [[Organisationsband_Rettungsdienst#Profile]]
 - [[Organisationsband_Stadtwerke]]
   - [[Organisationsband_Stadtwerke#Gliederung]]
+  - [[Organisationsband_Stadtwerke#4 · Standorte]]
 - [[Stadtband]]
   - [[Stadtband#Steckbrief]]
   - [[Stadtband#Wasser]]

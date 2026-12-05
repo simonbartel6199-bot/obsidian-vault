@@ -70,6 +70,7 @@ Grenze zur Unterstadt, vom Nordtor an Stadtverwaltung, Friedhof und Stadion vorb
   - [[Organisationsband_Stadtverwaltung#13 · Verhältnis zu anderen Organisationen]]
 - [[Organisationsband_Stadtwerke]]
   - [[Organisationsband_Stadtwerke#1962–1968 · Wasserwerk und Heizkraftwerk]]
+  - [[Organisationsband_Stadtwerke#4 · Standorte]]
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#1 · Siedlungen]]
 - [[Stadtband]]

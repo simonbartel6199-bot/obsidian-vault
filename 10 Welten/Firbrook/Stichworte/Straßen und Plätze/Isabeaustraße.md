@@ -50,6 +50,7 @@ Grenze zu Gartenfeld, vom Bahnhof an den Betriebshöfen vorbei zur Rennstrecke, 
 - [[Organisationsband_Stadtwerke]]
   - [[Organisationsband_Stadtwerke#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Stadtwerke#1899–1900 · Das Licht]]
+  - [[Organisationsband_Stadtwerke#4 · Standorte]]
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#1 · Siedlungen]]
 - [[Personenband_Feuerwehr]]

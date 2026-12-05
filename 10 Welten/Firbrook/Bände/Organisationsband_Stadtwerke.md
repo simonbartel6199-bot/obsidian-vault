@@ -132,7 +132,22 @@ Unter der Geschäftsführung stehen der **kaufmännische Bereich** und fünf **t
 Dazu kommen rund **15 Auszubildende**. Der Bauhof ist mit gut 1,5 Stellen je 1.000 Einwohner des Tals stärker besetzt als im Flachland, weil Winterdienst und Gebirge es verlangen.
 
 
-## 4 · Standorte und Anlagen *(offen)*
+## 4 · Standorte *(Entwurf)*
+
+Alle Anlagen liegen außerhalb der bebauten Stadt, bis auf den Wasserturm in der Neustadt.
+
+| Standort | Adresse | Lage | Größe | Was dort ist | Verweis |
+|---|---|---|---|---|---|
+| **Betriebshof der Stadtwerke** | Am Betriebshof 4 | Außengebiet Ost, nördlich der Isabeaustraße, neben dem Straßenbahn-Betriebshof | ca. 120 × 100 m | Verwaltung, Kundenservice, Werkstätten und Lager der Netze, Fahrzeughallen, Garage der Müllabfuhr; der Müllwagen von 1952 | — |
+| **Bauhof** | Am Betriebshof 2 | daneben, östlich | ca. 160 × 110 m | Hallen für Winterdienst und Grünpflege, Werkstatt, **Splittlager** in einer offenen Halle | — |
+| **Heizkraftwerk** | Isabeaustraße 31 | Außengebiet Ost, zwischen den Betriebshöfen und dem Stadtrand, mit Anschlussgleis | wie im Gebäudeführer | Strom und Fernwärme, Leitwarte im Schichtbetrieb | GF ST-45 |
+| **Wasserwerk** | Ategnatastraße 20 | Außengebiet Nord, am Hang | ca. 80 × 60 m | Tiefbehälter mit Druckerhöhung, Quellen und Brunnen im Kalk am Hangfuß | — |
+| **Umspannwerk** | Senovirastraße 44 | Außengebiet Ost, an der Ostachse | ca. 120 × 85 m | Umspannwerk 110/20 kV, Verbindung zum Netz außerhalb des Tals | — |
+| **Kläranlage** | an der Herluinstraße | Außengebiet Süd, flussabwärts zwischen Herluinstraße und Firwater | ca. 200 × 150 m | Kläranlage für rund 50.000 Einwohnerwerte mit den Gästen | — |
+| **Wertstoffhof** | Sveinssonstraße 87 | Außengebiet West, an der Westachse | ca. 80 × 70 m | Annahme von Wertstoffen, Sperrmüll und Grünschnitt | — |
+| **Wasserkraft** | — | am Mühlkanal und an den Bächen | — | kleine Wasserkraftwerke | — |
+| **Wasserturm** | Metzgergasse 17 | Neustadt, in den Fachwerkgassen | wie im Gebäudeführer | seit 1962 stillgelegt, im Besitz der Stadtwerke | GF ST-11 |
+
 
 ## 5 · Fahrzeuge *(offen)*
 

@@ -40,6 +40,8 @@ die Südachse vom Südtor bis an den Bahnhofsplatz, die Prachtstraße des Vierte
   - [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-23 · Bahnhof mit Bahnhofsplatz · A]]
+- [[Organisationsband_Stadtwerke]]
+  - [[Organisationsband_Stadtwerke#4 · Standorte]]
 - [[Stadtband]]
   - [[Stadtband#Gartenfeld]]
   - [[Stadtband#Straßenbahn]]
