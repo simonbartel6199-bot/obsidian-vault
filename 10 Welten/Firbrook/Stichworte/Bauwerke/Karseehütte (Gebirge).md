@@ -40,3 +40,4 @@ Baujahr 1934 · Rustikalstil der Nationalparkbauten, Rundholz auf Feldstein · a
   - [[Terminregister#Herbst]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#1 · Überblick]]
+  - [[Themenband_Vereine_und_Sport#Bergsteigerverein Firbrook]]

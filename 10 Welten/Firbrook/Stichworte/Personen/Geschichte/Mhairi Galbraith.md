@@ -5,7 +5,7 @@ id: FB-P-00967
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00967"]
 zeit: "1934–1934 (Jahreszahlen in den Fundstellen)"
-quelle: ["Buch_der_kleinen_Vereine", "Gebaeudefuehrer"]
+quelle: ["Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Themenband_Vereine_und_Sport"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Mhairi Galbraith
@@ -25,3 +25,4 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine#Bergsteigerverein Firbrook]]
 - [[Gebaeudefuehrer#ST-50 · Karseehütte · E]]
+- [[Themenband_Vereine_und_Sport#Bergsteigerverein Firbrook]]

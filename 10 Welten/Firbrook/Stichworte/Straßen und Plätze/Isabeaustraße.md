@@ -64,6 +64,8 @@ Grenze zu Gartenfeld, vom Bahnhof an den Betriebshöfen vorbei zur Rennstrecke, 
   - [[Themenband_Nahverkehr#2 · Die Verkehrsbetriebe]]
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
   - [[Themenband_Nahverkehr#4 · Der Bus]]
+- [[Themenband_Vereine_und_Sport]]
+  - [[Themenband_Vereine_und_Sport#Automobilclub Salzpass]]
 - [[Viertelband_Gartenfeld]]
   - [[Viertelband_Gartenfeld#6 · Verkehr im Viertel]]
   - [[Viertelband_Gartenfeld#8 · Gefahrenabwehr]]

@@ -13432,7 +13432,7 @@
   "abschnitt": "SC Firbrook",
   "kopf": [
    "Themenband Vereine und Sport *(Entwurf)*",
-   "4 · Wintersport *(Entwurf)*",
+   "4 · Wintersport",
    "SC Firbrook"
   ],
   "zeile": 153,
@@ -13447,10 +13447,55 @@
   "abschnitt": "Firbrook Curling Club",
   "kopf": [
    "Themenband Vereine und Sport *(Entwurf)*",
-   "4 · Wintersport *(Entwurf)*",
+   "4 · Wintersport",
    "Firbrook Curling Club"
   ],
   "zeile": 164,
+  "art": "zelle"
+ },
+ {
+  "name": "Pauline Fortin",
+  "alter": 40,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Themenband_Vereine_und_Sport",
+  "abschnitt": "Ruderclub Firwater",
+  "kopf": [
+   "Themenband Vereine und Sport *(Entwurf)*",
+   "5 · Berg, Wasser und Motor *(Entwurf)*",
+   "Ruderclub Firwater"
+  ],
+  "zeile": 216,
+  "art": "zelle"
+ },
+ {
+  "name": "Sidonie Metcalfe",
+  "alter": 54,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Themenband_Vereine_und_Sport",
+  "abschnitt": "Angelverein Firwater",
+  "kopf": [
+   "Themenband Vereine und Sport *(Entwurf)*",
+   "5 · Berg, Wasser und Motor *(Entwurf)*",
+   "Angelverein Firwater"
+  ],
+  "zeile": 227,
+  "art": "zelle"
+ },
+ {
+  "name": "Brynn Duval",
+  "alter": 54,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Themenband_Vereine_und_Sport",
+  "abschnitt": "Automobilclub Salzpass *(Entwurf)*",
+  "kopf": [
+   "Themenband Vereine und Sport *(Entwurf)*",
+   "5 · Berg, Wasser und Motor *(Entwurf)*",
+   "Automobilclub Salzpass *(Entwurf)*"
+  ],
+  "zeile": 238,
   "art": "zelle"
  },
  {

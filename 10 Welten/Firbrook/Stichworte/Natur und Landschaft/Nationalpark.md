@@ -58,5 +58,8 @@ Der Nationalpark umfasst ca. 407 km², das ganze Gebirge außerhalb der Gemeinde
   - [[Stadtbuch#Die Fraktionen]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#Der Hausberg]]
+  - [[Themenband_Vereine_und_Sport#Bergsteigerverein Firbrook]]
+  - [[Themenband_Vereine_und_Sport#Ruderclub Firwater]]
+  - [[Themenband_Vereine_und_Sport#Angelverein Firwater]]
 - [[Vorbildband]]
   - [[Vorbildband#1 · Die Stadt als Ganzes]]

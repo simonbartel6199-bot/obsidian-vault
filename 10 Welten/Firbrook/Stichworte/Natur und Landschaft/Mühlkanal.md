@@ -90,6 +90,8 @@ Kanal, 8 m, Seitenarm der Firwater · durch den inneren Teil der Stadt
   - [[Stadtbuch#Ver- und Entsorgung]]
 - [[Terminregister]]
   - [[Terminregister#Frühling]]
+- [[Themenband_Vereine_und_Sport]]
+  - [[Themenband_Vereine_und_Sport#Angelverein Firwater]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#1 · Überblick]]
   - [[Viertelband_Altstadt#1520–1650 · Der Kanal]]

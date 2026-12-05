@@ -7,7 +7,7 @@ aliases: ["FB-P-00992"]
 alter: 40
 viertel: []
 organisation: []
-quelle: ["Buch_der_kleinen_Vereine"]
+quelle: ["Buch_der_kleinen_Vereine", "Themenband_Vereine_und_Sport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Pauline Fortin
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine#Ruderclub Firwater]]
+- [[Themenband_Vereine_und_Sport#Ruderclub Firwater]]

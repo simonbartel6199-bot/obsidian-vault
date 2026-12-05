@@ -61,6 +61,7 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Themenband_Kirchen_und_Glaube#2 · Das Bistum und die Kathedrale]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#SC Firbrook]]
+  - [[Themenband_Vereine_und_Sport#Bergsteigerverein Firbrook]]
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Kapitel 2 · Geschichte]]
   - [[Vereinsbuch_Eishockey#Zeitleiste]]

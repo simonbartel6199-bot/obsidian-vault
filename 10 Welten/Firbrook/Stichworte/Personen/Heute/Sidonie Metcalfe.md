@@ -7,7 +7,7 @@ aliases: ["FB-P-01002"]
 alter: 54
 viertel: []
 organisation: []
-quelle: ["Buch_der_kleinen_Vereine"]
+quelle: ["Buch_der_kleinen_Vereine", "Themenband_Vereine_und_Sport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Sidonie Metcalfe
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine#Angelverein Firwater]]
+- [[Themenband_Vereine_und_Sport#Angelverein Firwater]]

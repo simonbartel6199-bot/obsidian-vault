@@ -139,7 +139,7 @@ Den Breitensport tragen vier Vereine und Gruppen, alle mit Eintrag im Buch der k
 **Was das bedeutet.** Wer in Firbrook Sport treiben will, ohne in einem der großen Vereine zu spielen, kommt fast immer beim Turnverein unter, und wer es noch einfacher will, läuft donnerstags mit der Wiek. Der Breitensport hat keine eigenen Bauten, er lebt in den Schulhallen und im Stadion an der Ategnatastraße, und abends sind diese Hallen voll.
 
 
-## 4 · Wintersport *(Entwurf)*
+## 4 · Wintersport
 
 Der Winter im Tal ist lang und schneesicher, und die Berge beginnen am Stadtrand. Wintersport ist hier kein Urlaub, sondern das, was man nach der Schule oder nach der Arbeit tut. Zwei Vereine tragen ihn, dazu kommen der Hausberg mit der Seilbahn und das Eis.
 
@@ -192,7 +192,55 @@ Der Winter im Tal ist lang und schneesicher, und die Berge beginnen am Stadtrand
 **Was daraus folgt.** Wer im Winter in Firbrook aufwächst, steht früh auf Skiern und auf Kufen. Die Kinder lernen das Skifahren beim SC, das Eislaufen an der Rennstrecke, und wenn der Kurparkteich trägt, ist halb Klosterbrunn auf dem Eis. Der Wintersport braucht wenig eigene Bauten: Er nutzt die Seilbahn, die Halle an der Arena und das Eis, das der Winter von selbst macht.
 
 
-## 5 · Berg, Wasser und Motor *(offen)*
+## 5 · Berg, Wasser und Motor *(Entwurf)*
+
+Drei Vereine treiben ihren Sport draußen, an den Bergen, auf dem Fluss und an der Rennstrecke. Alle drei stehen ausführlich im Buch der kleinen Vereine, Kapitel 2; hier stehen sie im Kurzeintrag.
+
+### Bergsteigerverein Firbrook
+
+| | |
+|---|---|
+| **Gegründet** | 1934, von Mhairi Galbraith und den Freunden, mit denen sie die Karseehütte baute |
+| **Mitglieder** | rund 1.100 |
+| **Vorsitz** | Doppelspitze: **Sian Perry** (48), Bergführerin und im Sommer Hüttenwirtin der Karseehütte; **Tudual Hopkins** (48), Schreiner |
+| **Ort** | Karseehütte am Blauen Karsee (GF ST-50), Eigentum des Vereins |
+| **Was er tut** | betreibt die Karseehütte, hält Schutzhütten und Biwakschachteln instand, markiert die Wege; Kletter-, Gletscher- und Familienkurse; eng mit Bergwacht und Nationalpark |
+| **Im Jahreslauf** | Hüttenöffnung im Juni, Wegebautag im Juli, Hüttenschluss mit Bergmesse im September (Terminregister) |
+
+### Ruderclub Firwater
+
+| | |
+|---|---|
+| **Gegründet** | 1909, von Lehrern der Stadt und jungen Fischern aus der Wiek |
+| **Mitglieder** | rund 180 |
+| **Vorsitz** | **Pauline Fortin** (40), Lehrerin am MacCorquodale-Gymnasium und Trainerin des Schulruderns |
+| **Ort** | Bootshaus am Ostufer der Firwater, westlich der Fischerwiek |
+| **Was er tut** | Wanderrudern zwischen der Grenze des Nationalparks am Kranichsee und der Engstelle; Schulrudern mit den MacCorquodale-Schulen; im Winter Ergometer in der Dreifeldhalle |
+| **Im Jahreslauf** | Anrudern im Mai, Abrudern mit Bootstaufe im Oktober (Terminregister) |
+
+### Angelverein Firwater
+
+| | |
+|---|---|
+| **Gegründet** | 1952, als die Stadt das Fischrecht an Firwater und Mühlkanal den Anglern überließ |
+| **Mitglieder** | rund 260, dazu eine Jugendgruppe |
+| **Vorsitz** | **Sidonie Metcalfe** (54) |
+| **Ort** | Firwater außerhalb des Nationalparks, Mühlkanal, die drei Weiher am Talrand und der Miner's Lake; Treffen im Gasthaus Zum Netz |
+| **Was er tut** | Pacht und Pflege der Gewässer, Besatz mit Saiblingen und Forellen, Fischereikurse, Uferputz |
+| **Im Jahreslauf** | Anfischen im April, Uferputz im Mai, Königsfischen im September am Wiekenahorn (Terminregister) |
+
+### Automobilclub Salzpass *(Entwurf)*
+
+| | |
+|---|---|
+| **Gegründet** | 1905 von Hugues Fitz-Néel und Kurgästen, für die Bergrennen am Salzpass |
+| **Mitglieder** | rund 1.200, davon etwa 350 aktiv als Fahrer, Sportwarte und Streckenposten |
+| **Vorsitz** | **Brynn Duval** (54), Präsidentin |
+| **Ort** | Clubhaus G an der Rennstrecke, Isabeaustraße 58 (GF ST-44, Bauwerksbuch Rennstrecke) |
+| **Was er tut** | trägt die Rennstrecke; Rennen im Sommer, Trackdays, Eis- und Schneerennen im Winter; Jugend mit Kartbahn im Fahrerlager |
+| **Im Jahreslauf** | Rennen im Sommer, Trackdays, Eis- und Schneerennen, Clubabende und Ball (Terminregister) |
+
+Der Bergsteigerverein ist nach dem TV Firbrook 1848 und dem Automobilclub einer der größten Vereine der Stadt. Ruderclub und Angelverein teilen sich die Firwater: Die einen sind morgens im Nebel auf dem Wasser, die anderen sitzen am Ufer.
 
 ## 6 · Sportstätten *(offen)*
 

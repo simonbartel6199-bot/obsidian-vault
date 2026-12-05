@@ -65,5 +65,7 @@ See, ca. 2,2 km² · Nordwesten des Kessels, ca. 996 m
   - [[Stadtbuch#Nationalpark]]
   - [[Stadtbuch#Ein Wintertag · der Junge aus der Unterstadt]]
   - [[Stadtbuch#Ein Herbsttag · der Bauer vom Kartoffelhof]]
+- [[Themenband_Vereine_und_Sport]]
+  - [[Themenband_Vereine_und_Sport#Ruderclub Firwater]]
 - [[Viertelband_West]]
   - [[Viertelband_West#In der Altwiek]]

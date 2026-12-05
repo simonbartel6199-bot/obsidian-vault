@@ -46,5 +46,6 @@ Ein alter Bergahorn mit Bank am Ende des Bootswegs an der Firwater im Außengebi
   - [[Terminregister#Herbst]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#Laufclub Wiek]]
+  - [[Themenband_Vereine_und_Sport#Angelverein Firwater]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#5 · Grün und Freiflächen]]

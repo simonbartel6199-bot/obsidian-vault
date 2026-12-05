@@ -45,3 +45,4 @@ Eis- und Schneerennen
   - [[Gebaeudefuehrer#ST-44 · Rennstrecke mit ihren Bauten · G]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#Das Eis]]
+  - [[Themenband_Vereine_und_Sport#Automobilclub Salzpass]]
