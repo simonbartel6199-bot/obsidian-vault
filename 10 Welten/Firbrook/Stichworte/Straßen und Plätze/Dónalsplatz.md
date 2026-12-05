@@ -33,7 +33,7 @@ der Platz vor der Kirche
   - [[Viertelband_Nord#Am Speicherplatz und am Dónalsplatz]]
   - [[Viertelband_Nord#Adressen]]
   - [[Viertelband_Nord#Wer hier arbeitet]]
-  - … und 6 weitere Abschnitte
+  - … und 5 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]
   - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

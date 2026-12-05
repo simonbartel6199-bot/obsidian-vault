@@ -9023,6 +9023,10 @@ Stadtgebiet 100.0 km² (Grenze bei geglätteter Höhe 1035 m) -->
 <path d="M9680,9392 L9891,9392 L9891,9594 L10040,9594" fill="none" stroke="#2a2622" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M9680,9392 L9891,9392 L9891,9594 L10040,9594" fill="none" stroke="#f4f1ea" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/><!-- Kurstraße 8 m: nördlich am Kurhotel vorbei, an der Ostseite des Parks hinab und am Osttor zum Stadtrand -->
 <text x="10912" y="11618" font-family="Georgia, serif" font-size="11" fill="#1a1a1a" font-weight="normal" text-anchor="start" font-style="italic" stroke="#f4f1ea" stroke-width="1" paint-order="stroke">Steinarplatz</text>
+<path d="M13304,9427 L13334,9433 L13330,9453 L13300,9446 Z" fill="#f4f1ea" stroke="#2a2622" stroke-width="1"/><!-- Speicherplatz 30 x 20 m, grobes Kalksteinpflaster mit Rinne (Entwurf) -->
+<path d="M13303,9447 L13327,9452 L13324,9464 L13301,9459 Z" fill="#5c5442" stroke="#2a2622" stroke-width="1.2"/><!-- Kornspeicher 24 x 12 m, grauer Stein, 2 Geschosse und steiles Dach mit Ladeluken, an der Stelle von Litumaras Speicher von 540; im Erdgeschoss die Bäckerei, Speicherplatz 1 (Entwurf) -->
+<text x="13314" y="9457" font-family="Georgia, serif" font-size="5" fill="#1a1a1a" font-weight="normal" text-anchor="middle" stroke="#f4f1ea" stroke-width="1" paint-order="stroke">1</text>
+<text x="13317" y="9443" font-family="Georgia, serif" font-size="3.5" fill="#1a1a1a" font-weight="normal" text-anchor="middle" font-style="italic" stroke="#f4f1ea" stroke-width="0" paint-order="stroke">Speicherplatz</text>
 <rect x="9700.0" y="9480.0" width="175" height="260" fill="#5f8a4a" fill-opacity="0.75" stroke="#2a2622" stroke-width="1"/><!-- ST-58 Kurpark, 175 x 260 m, Gitter mit drei Toren -->
 <rect x="9781.5" y="9480.0" width="12" height="222" fill="#f4f1ea" fill-opacity="0.8" stroke="#2a2622" stroke-width="1"/><!-- Mittelallee mit Linden, 12 m -->
 <rect x="9757.5" y="9643.0" width="60" height="45" fill="#c7d6a9" fill-opacity="1" stroke="#2a2622" stroke-width="1"/><!-- Parterre 60 x 45 m mit Springbrunnen -->
