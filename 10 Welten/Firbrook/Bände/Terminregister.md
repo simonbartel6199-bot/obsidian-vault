@@ -218,7 +218,7 @@
 | Uferputz | im Mai *(Tag offen)* | Ufer von Firwater, Mühlkanal und Weihern | Angelverein Firwater | Buch der kleinen Vereine |
 | Schwarmsaison mit Notruf für Bienenschwärme | Mai und Juni | Stadt und Dörfer | Imkerverein Firbrook und Tal | Buch der kleinen Vereine |
 | Gildentag der Käsergilde | im Frühjahr *(Tag offen)* | reihum auf einem Hof, abwechselnd Vorland, Kessel, Stadt | Ehrbare Käsergilde vom Tal | Buch der kleinen Vereine |
-| Georgstag der Pfadfinder | im April *(Tag offen)* | Stammesheim in der Unterstadt | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
+| Georgstag der Pfadfinder | im April *(Tag offen)* | Wiesen am Burghügel | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
 | Frühjahrskonzert der Blaskapelle | im Frühjahr *(Tag offen)* | Gastgarten des Cafés und Restaurants am Anger, Neelville; bei schlechtem Wetter im Saal | Blaskapelle Neelville | Buch der kleinen Vereine |
 | Hochamt zu Ostern mit dem Kirchenchor der Unterstadt | Ostersonntag | Kirche mit Kirchhof (ST-38), Dónalsplatz | Kirchenchor St. Dónal der Unterstadt | Buch der kleinen Vereine |
 | Osternacht mit dem Kirchenchor Neelville | Karsamstag auf Ostersonntag | Kirche am Anger, Neelville | Kirchenchor Neelville | Buch der kleinen Vereine |
