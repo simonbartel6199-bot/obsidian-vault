@@ -87,12 +87,12 @@
 
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle |
 |---|---|---|---|---|
-| Fußball, National Football League | Saison Mitte August bis Mai, Spieltage Freitag bis Sonntag, Winterpause um Weihnachten (Ligenband) *(Entwurf)* | Stadion | Firbrook Athletic 1900 | GF ST-41, SB, Vereinsbuch Fußball |
+| Fußball, National Football League | Saison Mitte August bis Mai, Spieltage Freitag bis Sonntag, Winterpause um Weihnachten (Ligenband) | Stadion | Firbrook Athletic 1900 | GF ST-41, SB, Vereinsbuch Fußball |
 | Derby der Pässe gegen die Kilbrannan Rovers; zum Auswärtsspiel der Sonderzug „Lantern Express“ | zweimal je Saison, ein Heim- und ein Auswärtsspiel | Stadion; Kilbrannan | Firbrook Athletic 1900, Fanabteilung | Vereinsbuch Fußball 10 |
 | American Football | gelegentlich *(offen)* | Stadion | *(offen)* | SB, SL |
 | Eishockey als Stadionspiel: Freiluftspiel der Candlewick Ospreys | einmal im Jahr im Februar *(Tag offen)*, mit Eisbühne auf dem Rasen | Stadion | Candlewick HC | GF ST-41, SB, Vereinsbuch Eishockey |
-| Eishockey | Hauptrunde Mitte September bis Mitte März, Playoffs bis Anfang Mai (Ligenband) *(Entwurf)* | Arena | Candlewick HC (Candlewick Ospreys) | GF Arena, SL, Vereinsbuch Eishockey |
-| Handball | Saison September bis Juni, Spieltage Freitag bis Montag, Pause im Januar (Ligenband) *(Entwurf)* | Arena | Firbrook HK | GF Arena, SL, Vereinsbuch Handball |
+| Eishockey | Hauptrunde Mitte September bis Mitte März, Playoffs bis Anfang Mai (Ligenband) | Arena | Candlewick HC (Candlewick Ospreys) | GF Arena, SL, Vereinsbuch Eishockey |
+| Handball | Saison September bis Juni, Spieltage Freitag bis Montag, Pause im Januar (Ligenband) | Arena (Frauen), Dreifeldhalle (Männer) | Firbrook HK | GF Arena, SL, Vereinsbuch Handball |
 | Heimspiele im Nordlicht-Trikot | erstes Heimspiel der Saison, Heimspiel im Nordduell gegen IK Skarvik, letztes Heimspiel der Saison (dazu das Nordlicht-Spiel zur längsten Nacht) | Arena | Firbrook HK | Vereinsbuch Handball 3 |
 | Konzerte, Theater, Messen | *(offen)* | Arena | *(offen)* | GF Arena, SL |
 | Shuttlebusse zu Arena und Stadion | an Spieltagen | Busbahnhof – Arena / Stadion | Verkehrsbetriebe | SB, Übergabedokument |
