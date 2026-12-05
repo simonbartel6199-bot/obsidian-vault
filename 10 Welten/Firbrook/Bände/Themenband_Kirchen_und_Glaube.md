@@ -105,6 +105,14 @@ Evangelische Kirche von Candlewick (GF BS-03, Cathal Street 5); Pastorin Rhian P
 
 Die weiße Kirche am Steinarplatz (GF ST-28) baute um 1170 der Fischer Steinar, und sie gehörte nie einer Gemeinde, sondern den Fischerfamilien selbst; ein Priester kam nur zu Taufen, Hochzeiten und Beerdigungen. In den 1990er-Jahren gründet sich die Freie evangelische Gemeinde, eine junge Gemeinde mit vielen Familien aus der Bunten Reihe, und die Familien überlassen ihr die Kirche. Die Küsterin der Familien, Margaret Wainwright, behält die Schlüssel.
 
+Pastor Eirik Momsen. *(Entwurf, Teilstück)*
+
+**Cari Behrens (60), Älteste, Vorsitz der Gemeindeleitung** — gehörte zu den Familien, die die Gemeinde in den 1990er-Jahren gegründet haben. Deckt bis heute vor jedem Gottesdienst den langen Tisch, denn in dieser Gemeinde isst man nach dem Gottesdienst gemeinsam, jeden Sonntag.
+
+**Corey Holm (44), Ältester, Kasse und Gebäude** — Bootsbauer; hat die Bänke der weißen Kirche so umgebaut, dass sie sich für das Familienfest zur Seite klappen lassen, und baut sie danach jedes Mal selbst wieder auf.
+
+**Cordelia Johansson (34), Älteste, Kinder, Jugend und Familien** — Erzieherin in der Kita der Gemeinde; lädt freitags zum Familienabend mit Liedern und Suppe, zu dem die Eltern genauso kommen wie die Kinder.
+
 ## 7 · Friedhöfe und Kirchhöfe *(offen)*
 
 ## 8 · Seelsorge *(offen)*
