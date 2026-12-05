@@ -2660,7 +2660,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Brett Rowe.md",
    "geburtsjahr": 1983,
    "zeit": null,
-   "rolle": "Elektriker bei den Stadtwerken; Hintergassen",
+   "rolle": "Elektriker bei den Stadtwerken; Netze; Hintergassen",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -4270,7 +4270,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Fionn Byrne.md",
    "geburtsjahr": 2005,
    "zeit": null,
-   "rolle": "Feuerwehrmann; seit 2023, 3 Jahre, Stufe 1, AL·EX 015, Feuerwehrmann, Truppmann 2, Motorkettensäge",
+   "rolle": "Feuerwehrmann; Netze; seit 2023, 3 Jahre, Stufe 1, AL·EX 015, Feuerwehrmann, Truppmann 2, Motorkettensäge",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -6220,7 +6220,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Lenny Gerlach.md",
    "geburtsjahr": 1995,
    "zeit": null,
-   "rolle": "Elektriker bei den Stadtwerken; Bunte Reihe",
+   "rolle": "Elektriker bei den Stadtwerken; Netze; Bunte Reihe",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -6881,7 +6881,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Matthieu Leroux.md",
    "geburtsjahr": 1993,
    "zeit": null,
-   "rolle": "Ingenieur bei den Stadtwerken; Gassen",
+   "rolle": "Ingenieur bei den Stadtwerken; Netze; Gassen",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -8672,7 +8672,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Steven Mackenzie.md",
    "geburtsjahr": 1984,
    "zeit": null,
-   "rolle": "Elektriker bei den Stadtwerken; Fachwerkviertel",
+   "rolle": "Elektriker bei den Stadtwerken; Netze; Fachwerkviertel",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -8852,7 +8852,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Tanja Arndt.md",
    "geburtsjahr": 1974,
    "zeit": null,
-   "rolle": "Fahrerin beim Bauhof; Holzhäuser und Höfe",
+   "rolle": "Fahrerin beim Bauhof; Bauhof; Holzhäuser und Höfe",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -10115,7 +10115,7 @@
    "geburtsjahr": 1988,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Lichtertechniker der Stadtwerke"
+   "rolle": "Lichtertechniker der Stadtwerke; Netze"
   },
   {
    "id": "FB-P-01012",
@@ -10395,7 +10395,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Leitung; Geschäftsführerin"
+   "rolle": "Leitung; Geschäftsführerin; Geschäftsführung"
   },
   {
    "id": "FB-P-01040",
@@ -10405,7 +10405,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Leitung des kaufmännischen Bereichs und Stellvertretung der Geschäftsführung"
+   "rolle": "Leitung des kaufmännischen Bereichs und Stellvertretung der Geschäftsführung; Kaufmännischer Bereich"
   },
   {
    "id": "FB-P-01041",
@@ -10415,7 +10415,7 @@
    "geburtsjahr": 1976,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Leitung Netze"
+   "rolle": "Leitung Netze; Netze"
   },
   {
    "id": "FB-P-01042",
@@ -10425,7 +10425,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Leitung Erzeugung"
+   "rolle": "Leitung Erzeugung; Erzeugung"
   },
   {
    "id": "FB-P-01043",
@@ -10435,7 +10435,7 @@
    "geburtsjahr": 1980,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Leitung Entsorgung"
+   "rolle": "Leitung Entsorgung; Entsorgung"
   },
   {
    "id": "FB-P-01044",
@@ -10445,7 +10445,7 @@
    "geburtsjahr": 1985,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Leitung Abwasser"
+   "rolle": "Leitung Abwasser; Abwasser"
   },
   {
    "id": "FB-P-01045",
@@ -10455,7 +10455,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Leitung Bauhof"
+   "rolle": "Leitung Bauhof; Bauhof"
   },
   {
    "id": "FB-P-01046",
@@ -10520,7 +10520,7 @@
    "geburtsjahr": 1990,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Müllwerker der Stadtwerke"
+   "rolle": "Müllwerker der Stadtwerke; Entsorgung"
   },
   {
    "id": "FB-P-01052",
@@ -10530,7 +10530,7 @@
    "geburtsjahr": 1990,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Lader bei der Müllabfuhr der Stadtwerke"
+   "rolle": "Lader bei der Müllabfuhr der Stadtwerke; Entsorgung"
   },
   {
    "id": "FB-P-01053",
@@ -10540,7 +10540,7 @@
    "geburtsjahr": 1995,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Fahrerin bei der Müllabfuhr der Stadtwerke"
+   "rolle": "Fahrerin bei der Müllabfuhr der Stadtwerke; Entsorgung"
   },
   {
    "id": "FB-P-01054",
@@ -10550,7 +10550,7 @@
    "geburtsjahr": 1975,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Kranladerfahrer der Stadtwerke"
+   "rolle": "Kranladerfahrer der Stadtwerke; Entsorgung"
   },
   {
    "id": "FB-P-01055",
@@ -10560,7 +10560,7 @@
    "geburtsjahr": 1983,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Wertstoffhof der Stadtwerke"
+   "rolle": "Wertstoffhof der Stadtwerke; Entsorgung"
   },
   {
    "id": "FB-P-01056",
@@ -10570,7 +10570,7 @@
    "geburtsjahr": 1962,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Winterdienst im Bauhof der Stadtwerke"
+   "rolle": "Winterdienst im Bauhof der Stadtwerke; Bauhof"
   },
   {
    "id": "FB-P-01057",
@@ -10580,7 +10580,7 @@
    "geburtsjahr": 1983,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Unimog-Fahrerin im Bauhof der Stadtwerke"
+   "rolle": "Unimog-Fahrerin im Bauhof der Stadtwerke; Bauhof"
   },
   {
    "id": "FB-P-01058",
@@ -10590,7 +10590,7 @@
    "geburtsjahr": 2001,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Winterdienst im Bauhof der Stadtwerke"
+   "rolle": "Winterdienst im Bauhof der Stadtwerke; Bauhof"
   },
   {
    "id": "FB-P-01059",
@@ -10600,7 +10600,7 @@
    "geburtsjahr": 1995,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Gärtnerin im Bauhof der Stadtwerke"
+   "rolle": "Gärtnerin im Bauhof der Stadtwerke; Bauhof"
   },
   {
    "id": "FB-P-01060",
@@ -10610,7 +10610,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Gärtnerin im Bauhof der Stadtwerke"
+   "rolle": "Gärtnerin im Bauhof der Stadtwerke; Bauhof"
   },
   {
    "id": "FB-P-01061",
@@ -10620,7 +10620,7 @@
    "geburtsjahr": 1995,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Kehrmaschinenfahrerin im Bauhof der Stadtwerke"
+   "rolle": "Kehrmaschinenfahrerin im Bauhof der Stadtwerke; Bauhof"
   },
   {
    "id": "FB-P-01062",
@@ -10630,7 +10630,7 @@
    "geburtsjahr": 1990,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Kanalarbeiter der Stadtwerke"
+   "rolle": "Kanalarbeiter der Stadtwerke; Abwasser"
   },
   {
    "id": "FB-P-01063",
@@ -10640,7 +10640,7 @@
    "geburtsjahr": 1983,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Fachkraft in der Kläranlage der Stadtwerke"
+   "rolle": "Fachkraft in der Kläranlage der Stadtwerke; Abwasser"
   },
   {
    "id": "FB-P-01064",
@@ -10650,7 +10650,7 @@
    "geburtsjahr": 1975,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Schichtleiter im Heizkraftwerk der Stadtwerke"
+   "rolle": "Schichtleiter im Heizkraftwerk der Stadtwerke; Erzeugung"
   },
   {
    "id": "FB-P-01065",
@@ -10660,7 +10660,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Kundenservice der Stadtwerke"
+   "rolle": "Kundenservice der Stadtwerke; Kaufmännischer Bereich"
   },
   {
    "id": "FB-P-01066",
@@ -10688,10 +10688,10 @@
    "seit": "2026-12-06",
    "name": "Seth McNeil",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Seth McNeil.md",
-   "geburtsjahr": null,
+   "geburtsjahr": 1945,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Erster Geschäftsführer wird Seth McNeil (heute 81)."
+   "rolle": "im Ruhestand"
   },
   {
    "id": "FB-P-01069",

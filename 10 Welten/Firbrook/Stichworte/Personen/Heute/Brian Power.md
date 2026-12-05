@@ -15,13 +15,16 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-54 Jahre · Leitung Bauhof · Stadtwerke
+54 Jahre · Leitung Bauhof · Bauhof · Stadtwerke
 
 ## Stichworte
 - fährt beim ersten Schnee selbst den ersten Pflug durch die Altstadt, immer um vier Uhr morgens
+- Leitung
+- Kap. 3
 
 ## Verbunden mit
 - [[Stadtwerke]] · [[Neustadt]]
 
 ## Fundstellen
 - [[Organisationsband_Stadtwerke#Führung und Vertretung]]
+- [[Organisationsband_Stadtwerke#6 · Personal]]

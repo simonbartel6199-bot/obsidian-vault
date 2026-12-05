@@ -27,14 +27,14 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - von denen sie den Strom für Bahnen, Busse und Seilbahn beziehen
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook]] · [[Firbrooker Verkehrsbetriebe]] · [[Kirchacker]] · [[Gwenaëlle McCarthy]] · [[Lars Krismes]] · [[Sveinssonstraße]] · [[Isabeaustraße]] · [[Clarisse Parent]] · [[Maelwyn Vallée]] · [[Seth McNeil]]
+- [[Stadtverwaltung Firbrook]] · [[Firbrooker Verkehrsbetriebe]] · [[Kirchacker]] · [[Gwenaëlle McCarthy]] · [[Lars Krismes]] · [[Sveinssonstraße]] · [[Isabeaustraße]] · [[Clarisse Parent]] · [[Maelwyn Vallée]]
 
-## Personen (30)
+## Personen (31)
 - [[Tanja Arndt]] (52) · Fahrerin beim Bauhof
 - [[Carlotta Babineau]] (58) · Kundenservice der Stadtwerke
 - [[Mona Berger]] (43) · Fachkraft in der Kläranlage der Stadtwerke
 - [[Maëlle Le Bihan]] (26) · Gruppenführerin. Seit 2016 dabei, 10 Jahre, mit 16 nach einem Tag der offenen Tür, Stufe 1, AL·EX 015; Brandmeisterin, Motorkettensäge, Fachberaterin Strom und Energie
-- [[Fionn Byrne]] (21) · seit 2023, 3 Jahre, Stufe 1, AL·EX 015, Feuerwehrmann, Truppmann 2, Motorkettensäge
+- [[Fionn Byrne]] (21) · Netze
 - [[Abel Carpentier]] (46) · Leitung Entsorgung
 - [[Damaris Desmarais]] (44) · Leitung Erzeugung
 - [[Jory Douglas]] (58) · Leitung des kaufmännischen Bereichs und Stellvertretung der Geschäftsführung
@@ -49,6 +49,7 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - [[Steven Mackenzie]] (42) · Elektriker bei den Stadtwerken
 - [[Gwenaëlle McCarthy]] (54) · Leitung
 - [[Tali McInnes]] (31) · Fahrerin bei der Müllabfuhr der Stadtwerke
+- [[Seth McNeil]] (81) · im Ruhestand
 - [[Aliza Le Meur]] (31) · Kehrmaschinenfahrerin im Bauhof der Stadtwerke
 - [[Giles Nicholas]] (51) · Kranladerfahrer der Stadtwerke
 - [[Ruadhar Pierre]] (51) · Schichtleiter im Heizkraftwerk der Stadtwerke

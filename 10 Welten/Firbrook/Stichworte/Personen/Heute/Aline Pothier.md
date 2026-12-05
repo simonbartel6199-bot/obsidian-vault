@@ -15,13 +15,16 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-41 Jahre · Leitung Abwasser · Stadtwerke
+41 Jahre · Leitung Abwasser · Abwasser · Stadtwerke
 
 ## Stichworte
 - führt Schulklassen durch die Kläranlage und lässt sie am Ende ein Glas gereinigtes Wasser gegen das Licht halten
+- Leitung
+- Kap. 3
 
 ## Verbunden mit
 - [[Stadtwerke]]
 
 ## Fundstellen
 - [[Organisationsband_Stadtwerke#Führung und Vertretung]]
+- [[Organisationsband_Stadtwerke#6 · Personal]]

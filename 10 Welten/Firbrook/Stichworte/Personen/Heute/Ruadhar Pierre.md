@@ -7,7 +7,7 @@ aliases: ["FB-P-01064"]
 alter: 51
 viertel: []
 organisation: ["[[Stadtwerke]]"]
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ruadhar Pierre
@@ -15,13 +15,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-51 Jahre · Schichtleiter im Heizkraftwerk der Stadtwerke · Stadtwerke
+51 Jahre · Schichtleiter im Heizkraftwerk der Stadtwerke · Erzeugung · Stadtwerke
 
 ## Stichworte
 - trinkt jeden Morgen den Tee von Damaris Desmarais und gibt ihr dafür die Zahlen der Nacht von Hand geschrieben
+- Schichtleiter im Heizkraftwerk
 
 ## Verbunden mit
 - [[Stadtwerke]] · [[Carlotta Babineau]] · [[Floyd Wahl]] · [[Mona Berger]] · [[Damaris Desmarais]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bei den Stadtwerken]]
+- [[Organisationsband_Stadtwerke#6 · Personal]]

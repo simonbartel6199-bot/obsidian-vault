@@ -183,7 +183,7 @@ Der Fuhrpark folgt den Aufgaben im Tal: Winterdienst auf Pass- und Hauptstraßen
 
 **223 Stellen** und rund **15 Auszubildende** (Kapitel 3). Benannt sind:
 
-| Person | Alter | Bereich | Funktion | Profil |
+| Name | Alter | Bereich | Funktion | Profil |
 |---|---|---|---|---|
 | **Gwenaëlle McCarthy** | 54 | Geschäftsführung | Geschäftsführerin | Kap. 1 |
 | **Jory Douglas** | 58 | Kaufmännischer Bereich | Leitung, Stellvertretung der Geschäftsführung | Kap. 3 |

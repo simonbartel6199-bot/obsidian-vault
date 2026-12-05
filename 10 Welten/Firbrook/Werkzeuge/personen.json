@@ -9538,6 +9538,426 @@
   "art": "prosa"
  },
  {
+  "name": "Gwenaëlle McCarthy",
+  "alter": 54,
+  "rolle": "Geschäftsführung",
+  "text": "Geschäftsführerin · Kap. 1",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 188,
+  "art": "tabelle"
+ },
+ {
+  "name": "Jory Douglas",
+  "alter": 58,
+  "rolle": "Kaufmännischer Bereich",
+  "text": "Leitung, Stellvertretung der Geschäftsführung · Kap. 3",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 189,
+  "art": "tabelle"
+ },
+ {
+  "name": "Carlotta Babineau",
+  "alter": 58,
+  "rolle": "Kaufmännischer Bereich",
+  "text": "Kundenservice · Buch der Menschen Firbrook",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 190,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ina James",
+  "alter": 50,
+  "rolle": "Netze",
+  "text": "Leitung · Kap. 3",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 191,
+  "art": "tabelle"
+ },
+ {
+  "name": "Lars Krismes",
+  "alter": 38,
+  "rolle": "Netze",
+  "text": "Lichtertechniker · Buch der Menschen Firbrook",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 192,
+  "art": "tabelle"
+ },
+ {
+  "name": "Steven Mackenzie",
+  "alter": 42,
+  "rolle": "Netze",
+  "text": "Elektriker · Viertelband Ost",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 193,
+  "art": "tabelle"
+ },
+ {
+  "name": "Brett Rowe",
+  "alter": 43,
+  "rolle": "Netze",
+  "text": "Elektriker · Buch der Menschen der Dörfer",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 194,
+  "art": "tabelle"
+ },
+ {
+  "name": "Lenny Gerlach",
+  "alter": 31,
+  "rolle": "Netze",
+  "text": "Elektriker · Viertelband West",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 195,
+  "art": "tabelle"
+ },
+ {
+  "name": "Matthieu Leroux",
+  "alter": 33,
+  "rolle": "Netze",
+  "text": "Ingenieur, Stromnetz bis ins Vorland · Buch der Menschen der Dörfer",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 196,
+  "art": "tabelle"
+ },
+ {
+  "name": "Fionn Byrne",
+  "alter": 21,
+  "rolle": "Netze",
+  "text": "Auszubildender · Personenband Feuerwehr",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 197,
+  "art": "tabelle"
+ },
+ {
+  "name": "Damaris Desmarais",
+  "alter": 44,
+  "rolle": "Erzeugung",
+  "text": "Leitung · Kap. 3",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 198,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ruadhar Pierre",
+  "alter": 51,
+  "rolle": "Erzeugung",
+  "text": "Schichtleiter im Heizkraftwerk · Buch der Menschen Firbrook",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 199,
+  "art": "tabelle"
+ },
+ {
+  "name": "Abel Carpentier",
+  "alter": 46,
+  "rolle": "Entsorgung",
+  "text": "Leitung · Kap. 3",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 200,
+  "art": "tabelle"
+ },
+ {
+  "name": "Coilín Wheeler",
+  "alter": 36,
+  "rolle": "Entsorgung",
+  "text": "Müllwerker, kleiner Hecklader · Buch der Menschen Firbrook",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 201,
+  "art": "tabelle"
+ },
+ {
+  "name": "Cedrik Laflamme",
+  "alter": 36,
+  "rolle": "Entsorgung",
+  "text": "Lader · Buch der Menschen Firbrook",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 202,
+  "art": "tabelle"
+ },
+ {
+  "name": "Tali McInnes",
+  "alter": 31,
+  "rolle": "Entsorgung",
+  "text": "Fahrerin, Frontlader · Buch der Menschen Firbrook",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 203,
+  "art": "tabelle"
+ },
+ {
+  "name": "Giles Nicholas",
+  "alter": 51,
+  "rolle": "Entsorgung",
+  "text": "Kranladerfahrer · Buch der Menschen Firbrook",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 204,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ciara Ramos",
+  "alter": 43,
+  "rolle": "Entsorgung",
+  "text": "Wertstoffhof · Buch der Menschen Firbrook",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 205,
+  "art": "tabelle"
+ },
+ {
+  "name": "Aline Pothier",
+  "alter": 41,
+  "rolle": "Abwasser",
+  "text": "Leitung · Kap. 3",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 206,
+  "art": "tabelle"
+ },
+ {
+  "name": "Floyd Wahl",
+  "alter": 36,
+  "rolle": "Abwasser",
+  "text": "Kanalarbeiter · Buch der Menschen Firbrook",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 207,
+  "art": "tabelle"
+ },
+ {
+  "name": "Mona Berger",
+  "alter": 43,
+  "rolle": "Abwasser",
+  "text": "Fachkraft in der Kläranlage · Buch der Menschen Firbrook",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 208,
+  "art": "tabelle"
+ },
+ {
+  "name": "Brian Power",
+  "alter": 54,
+  "rolle": "Bauhof",
+  "text": "Leitung · Kap. 3",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 209,
+  "art": "tabelle"
+ },
+ {
+  "name": "Aengus Hackett",
+  "alter": 64,
+  "rolle": "Bauhof",
+  "text": "Winterdienst, Salzpass · Buch der Menschen Firbrook",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 210,
+  "art": "tabelle"
+ },
+ {
+  "name": "Damhnait Spencer",
+  "alter": 43,
+  "rolle": "Bauhof",
+  "text": "Unimog-Fahrerin · Buch der Menschen Firbrook",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 211,
+  "art": "tabelle"
+ },
+ {
+  "name": "Tiernan Emerson",
+  "alter": 25,
+  "rolle": "Bauhof",
+  "text": "Winterdienst in den Gassen · Buch der Menschen Firbrook",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 212,
+  "art": "tabelle"
+ },
+ {
+  "name": "Perrine Prieto",
+  "alter": 31,
+  "rolle": "Bauhof",
+  "text": "Gärtnerin, Kurpark · Buch der Menschen Firbrook",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 213,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ornella Flanagan",
+  "alter": 58,
+  "rolle": "Bauhof",
+  "text": "Gärtnerin, Hauptfriedhof · Buch der Menschen Firbrook",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 214,
+  "art": "tabelle"
+ },
+ {
+  "name": "Aliza Le Meur",
+  "alter": 31,
+  "rolle": "Bauhof",
+  "text": "Kehrmaschinenfahrerin · Buch der Menschen Firbrook",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 215,
+  "art": "tabelle"
+ },
+ {
+  "name": "Tanja Arndt",
+  "alter": 52,
+  "rolle": "Bauhof",
+  "text": "Fahrerin im Winterdienst · Viertelband Ost",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 216,
+  "art": "tabelle"
+ },
+ {
+  "name": "Seth McNeil",
+  "alter": 81,
+  "rolle": "im Ruhestand",
+  "text": "erster Geschäftsführer 1994 · Kap. 2",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 217,
+  "art": "tabelle"
+ },
+ {
   "name": "Gethin Rowlands",
   "alter": 58,
   "rolle": "Ortsbürgermeister",

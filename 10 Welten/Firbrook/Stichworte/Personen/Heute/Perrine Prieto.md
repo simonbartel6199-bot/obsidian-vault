@@ -7,7 +7,7 @@ aliases: ["FB-P-01059"]
 alter: 31
 viertel: []
 organisation: ["[[Stadtwerke]]"]
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Perrine Prieto
@@ -15,13 +15,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-31 Jahre · Gärtnerin im Bauhof der Stadtwerke · Stadtwerke
+31 Jahre · Gärtnerin im Bauhof der Stadtwerke · Bauhof · Stadtwerke
 
 ## Stichworte
 - pflegt den Kurpark mit Gary Langley und pflanzt jedes Frühjahr ein Beet nach den Wünschen der Kurgäste, die im Herbst einen Zettel in den Kasten am Teich werfen
+- Gärtnerin, Kurpark
 
 ## Verbunden mit
 - [[Stadtwerke]] · [[Ornella Flanagan]] · [[Gary Langley]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bei den Stadtwerken]]
+- [[Organisationsband_Stadtwerke#6 · Personal]]
