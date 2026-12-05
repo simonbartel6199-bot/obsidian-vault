@@ -51,6 +51,8 @@ Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus Metallpaneelen in 
   - [[Themenband_Vereine_und_Sport#1 · Überblick]]
   - [[Themenband_Vereine_und_Sport#Firbrook HK]]
   - [[Themenband_Vereine_und_Sport#Candlewick HC]]
+  - [[Themenband_Vereine_und_Sport#Firbrook Curling Club]]
+  - [[Themenband_Vereine_und_Sport#Das Eis]]
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Kapitel 1 · Steckbrief]]
   - [[Vereinsbuch_Eishockey#Kapitel 2 · Geschichte]]

@@ -50,6 +50,8 @@ Baujahre 1938, erneuert 1994–1996 · Pendelbahn mit Stationen im Rustikalstil 
   - [[Themenband_Nahverkehr#6 · Die Seilbahn]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#1 · Überblick]]
+  - [[Themenband_Vereine_und_Sport#SC Firbrook]]
+  - [[Themenband_Vereine_und_Sport#Der Hausberg]]
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#Adressen]]
 - [[Vorbildband]]

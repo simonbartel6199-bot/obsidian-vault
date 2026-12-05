@@ -45,3 +45,6 @@ die Randstraße rings um die Wiek am Stadtrand und am Kanal
   - [[Gesellschaftsstruktur#Was Wohnen kostet]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Verkehr und Versorgung]]
+- [[Themenband_Vereine_und_Sport]]
+  - [[Themenband_Vereine_und_Sport#SC Firbrook]]
+  - [[Themenband_Vereine_und_Sport#Der Hausberg]]

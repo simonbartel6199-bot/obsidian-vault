@@ -86,6 +86,8 @@ Benediktinerabtei in Klosterbrunn mit rund 60 Mönchen; Bau und Gelände stehen 
   - [[Themenband_Kirchen_und_Glaube#3 · Das Kloster]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#1 · Überblick]]
+  - [[Themenband_Vereine_und_Sport#TV Firbrook 1848]]
+  - [[Themenband_Vereine_und_Sport#SC Firbrook]]
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Kapitel 5 · Vereinsstruktur]]
 - [[Vereinsbuch_Fussball]]

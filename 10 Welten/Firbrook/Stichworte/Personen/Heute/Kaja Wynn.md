@@ -7,7 +7,7 @@ aliases: ["FB-P-00990"]
 alter: 46
 viertel: []
 organisation: []
-quelle: ["Buch_der_kleinen_Vereine"]
+quelle: ["Buch_der_kleinen_Vereine", "Themenband_Vereine_und_Sport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Kaja Wynn
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine#SC Firbrook]]
+- [[Themenband_Vereine_und_Sport#SC Firbrook]]

@@ -7,7 +7,7 @@ aliases: ["FB-P-00989"]
 alter: 48
 viertel: []
 organisation: []
-quelle: ["Buch_der_kleinen_Vereine"]
+quelle: ["Buch_der_kleinen_Vereine", "Themenband_Vereine_und_Sport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Dustin Serra
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine#FC Klosterbrunn]]
+- [[Themenband_Vereine_und_Sport#FC Klosterbrunn]]

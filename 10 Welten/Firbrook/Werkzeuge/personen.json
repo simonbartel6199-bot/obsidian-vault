@@ -13379,6 +13379,81 @@
   "art": "prosa"
  },
  {
+  "name": "Morgane Gittins",
+  "alter": 42,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Themenband_Vereine_und_Sport",
+  "abschnitt": "TV Firbrook 1848",
+  "kopf": [
+   "Themenband Vereine und Sport *(Entwurf)*",
+   "3 · Breitensport",
+   "TV Firbrook 1848"
+  ],
+  "zeile": 99,
+  "art": "zelle"
+ },
+ {
+  "name": "Dustin Serra",
+  "alter": 48,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Themenband_Vereine_und_Sport",
+  "abschnitt": "FC Klosterbrunn",
+  "kopf": [
+   "Themenband Vereine und Sport *(Entwurf)*",
+   "3 · Breitensport",
+   "FC Klosterbrunn"
+  ],
+  "zeile": 111,
+  "art": "zelle"
+ },
+ {
+  "name": "Mateo Ferreira",
+  "alter": 29,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Themenband_Vereine_und_Sport",
+  "abschnitt": "Schachclub Firbrook",
+  "kopf": [
+   "Themenband Vereine und Sport *(Entwurf)*",
+   "3 · Breitensport",
+   "Schachclub Firbrook"
+  ],
+  "zeile": 134,
+  "art": "zelle"
+ },
+ {
+  "name": "Kaja Wynn",
+  "alter": 46,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Themenband_Vereine_und_Sport",
+  "abschnitt": "SC Firbrook",
+  "kopf": [
+   "Themenband Vereine und Sport *(Entwurf)*",
+   "4 · Wintersport *(Entwurf)*",
+   "SC Firbrook"
+  ],
+  "zeile": 153,
+  "art": "zelle"
+ },
+ {
+  "name": "Glenn Rennie",
+  "alter": 58,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Themenband_Vereine_und_Sport",
+  "abschnitt": "Firbrook Curling Club",
+  "kopf": [
+   "Themenband Vereine und Sport *(Entwurf)*",
+   "4 · Wintersport *(Entwurf)*",
+   "Firbrook Curling Club"
+  ],
+  "zeile": 164,
+  "art": "zelle"
+ },
+ {
   "name": "Malcolm Tremblay",
   "alter": 61,
   "rolle": "Präsident",

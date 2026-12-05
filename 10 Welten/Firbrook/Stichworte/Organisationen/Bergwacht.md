@@ -59,6 +59,8 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Ortsband_Glenhaven#Wer von auswärts kommt]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#2 · Das Bistum und die Kathedrale]]
+- [[Themenband_Vereine_und_Sport]]
+  - [[Themenband_Vereine_und_Sport#SC Firbrook]]
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Kapitel 2 · Geschichte]]
   - [[Vereinsbuch_Eishockey#Zeitleiste]]

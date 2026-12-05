@@ -7,7 +7,7 @@ aliases: ["FB-P-00991"]
 alter: 58
 viertel: []
 organisation: []
-quelle: ["Buch_der_kleinen_Vereine"]
+quelle: ["Buch_der_kleinen_Vereine", "Themenband_Vereine_und_Sport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Glenn Rennie
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine#Firbrook Curling Club]]
+- [[Themenband_Vereine_und_Sport#Firbrook Curling Club]]

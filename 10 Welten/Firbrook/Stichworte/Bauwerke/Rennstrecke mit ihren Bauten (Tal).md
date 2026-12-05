@@ -48,5 +48,6 @@ Erbaut und eröffnet in den 1930er-Jahren, Jahr (offen); Startbrücke mit LED-An
   - [[Stadtbuch#Sport und Freizeit]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#1 · Überblick]]
+  - [[Themenband_Vereine_und_Sport#Das Eis]]
 - [[Viertelband_Ost]]
   - [[Viertelband_Ost#Adressen]]

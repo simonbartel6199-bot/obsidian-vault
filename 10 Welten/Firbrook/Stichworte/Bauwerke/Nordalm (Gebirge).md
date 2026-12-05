@@ -24,3 +24,5 @@ Almhütte mit Stall · Norden, ca. 2.026 m
 ## Fundstellen
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#6 · Hütten]]
+- [[Themenband_Vereine_und_Sport]]
+  - [[Themenband_Vereine_und_Sport#Der Hausberg]]

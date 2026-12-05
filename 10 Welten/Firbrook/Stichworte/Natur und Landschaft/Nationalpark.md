@@ -56,5 +56,7 @@ Der Nationalpark umfasst ca. 407 km², das ganze Gebirge außerhalb der Gemeinde
   - [[Stadtbuch#Ränder]]
   - [[Stadtbuch#Nationalpark]]
   - [[Stadtbuch#Die Fraktionen]]
+- [[Themenband_Vereine_und_Sport]]
+  - [[Themenband_Vereine_und_Sport#Der Hausberg]]
 - [[Vorbildband]]
   - [[Vorbildband#1 · Die Stadt als Ganzes]]

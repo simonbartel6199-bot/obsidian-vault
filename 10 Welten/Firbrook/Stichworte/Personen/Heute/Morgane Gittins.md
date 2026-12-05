@@ -7,7 +7,7 @@ aliases: ["FB-P-00988"]
 alter: 42
 viertel: []
 organisation: []
-quelle: ["Buch_der_kleinen_Vereine"]
+quelle: ["Buch_der_kleinen_Vereine", "Themenband_Vereine_und_Sport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Morgane Gittins
@@ -24,3 +24,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine#TV Firbrook 1848]]
+- [[Themenband_Vereine_und_Sport#TV Firbrook 1848]]

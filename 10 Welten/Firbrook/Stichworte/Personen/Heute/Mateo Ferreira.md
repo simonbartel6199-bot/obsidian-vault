@@ -7,7 +7,7 @@ aliases: ["FB-P-00681"]
 alter: 29
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine", "Viertelband_Gartenfeld"]
+quelle: ["Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine", "Themenband_Vereine_und_Sport", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Mateo Ferreira
@@ -28,4 +28,5 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Bahnhof]]
 - [[Buch_der_kleinen_Vereine#Schachclub Firbrook]]
+- [[Themenband_Vereine_und_Sport#Schachclub Firbrook]]
 - [[Viertelband_Gartenfeld#13 · Menschen]]
