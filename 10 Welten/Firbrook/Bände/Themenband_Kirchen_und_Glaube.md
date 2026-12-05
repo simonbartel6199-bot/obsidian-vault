@@ -117,6 +117,12 @@ Pastor Eirik Momsen. *(Entwurf, Teilstück)*
 
 ## 8 · Seelsorge *(offen)*
 
+*(Entwurf, Teilstück)* Den Hauptfriedhof verwaltet Felicity Bentley (Buch der Menschen, Klosterbrunn).
+
+**Barnabas Maguire (52), Diakon an der Kathedrale, Leitung der Notfallseelsorge** — führt den ökumenischen Kreis aus Pfarrern, Pfarrerinnen und Ehrenamtlichen, der für Feuerwehr und Rettungsdienst bereitsteht. Lädt den Kreis jeden ersten Montag im Monat zum Abendessen ins Pfarrhaus, damit niemand mit dem allein bleibt, was er gesehen hat.
+
+**Annette Leduc (56), evangelische Pfarrerin, Seelsorge im Krankenhaus** — hat ihr Zimmer im Krankenhaus (GF ST-31). Geht an jedem Adventssonntag mit Kindern aus dem Kirchenchor singend über die Stationen; die Lieder dürfen sich die Kranken wünschen.
+
 ## 9 · Kirchenmusik und Kirchenjahr *(offen)*
 
 ## 10 · Was quer liegt *(offen)*

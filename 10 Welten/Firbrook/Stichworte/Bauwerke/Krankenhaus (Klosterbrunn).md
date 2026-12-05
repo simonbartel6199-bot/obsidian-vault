@@ -44,6 +44,8 @@ Baujahre 1902–1908 (ältere Pavillons), 1912–1930 (jüngere Pavillons) · Ju
   - [[Organisationsband_Rettungsdienst#Rettungswache am Krankenhaus]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Sicherheit und Gesundheit]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#8 · Seelsorge]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#1902–1930 · Das Krankenhaus]]
   - [[Viertelband_Nordwest#Die Bebauung]]
