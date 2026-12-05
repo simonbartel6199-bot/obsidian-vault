@@ -264,7 +264,7 @@ Die Sportstätten stehen mit Bau und Maßen im Gebäudeführer oder im Stadtband
 
 **Was das bedeutet:** Eine Halle teilen sich in Firbrook fast alle. Nur Athletic hat Stadion und Trainingsplätze für sich; Eishockey, Handball und Curling teilen sich die Arena und ihre Trainingshallen, die Breitensportler die Halle der Schulen.
 
-## 7 · Das Sportjahr *(Entwurf)*
+## 7 · Das Sportjahr
 
 Das Sportjahr nach Jahreszeiten, nur mit Terminen aus dem Terminregister. Tage und Uhrzeiten setzt erst der Terminkalender; hier steht der Rahmen, wie ihn das Register nennt.
 
@@ -312,6 +312,24 @@ Das Sportjahr nach Jahreszeiten, nur mit Terminen aus dem Terminregister. Tage u
 
 **Was das bedeutet:** Die drei Profisaisons laufen vom Spätsommer bis ins Frühjahr, Eishockey mit den Play-offs bis in den April, Handball bis in den Juni; im Winter kommen Schnee und Eis dazu. Im Sommer ruhen die Profis, und der Sport gehört den kleinen Vereinen, den Bergen und der Rennstrecke.
 
-## 8 · Was quer liegt *(offen)*
+## 8 · Was quer liegt *(Entwurf)*
+
+**Die Vereine untereinander.** Die Vereine der Stadt hängen zusammen: Aus dem TV Firbrook 1848 gingen die Feuerwehr von 1862 und zur Hälfte der Fußballverein von 1900 hervor, der FC Klosterbrunn gründeten 1921 Arbeiter, die bei Athletic nicht unterkamen. Firbrook HK und Candlewick HC teilen sich die Arena, der Curling Club spielt in der Trainingshalle des Eishockeys. Beim ersten Heimspiel im Winter hält Athletic eine Schweigeminute für die Toten des Seilbahnunglücks von 1994, unter ihnen ein früherer Spieler.
+
+**Wer sich was teilt.** Die Halle der MacCorquodale-Schulen nutzen Schulsport, TV, Handballjugend und Ruderclub. Die Firwater teilen sich Ruderclub und Angelverein, das Gebirge Bergsteigerverein, Skigebiet und Nationalpark: Der Bergsteigerverein arbeitet eng mit Bergwacht und Nationalpark, das Skigebiet ist aus dem Nationalpark ausgenommen.
+
+**Überschneidungen mit anderen Bänden.**
+
+| Band | Was er von hier übernimmt |
+|---|---|
+| **Vereinsbücher Fußball, Handball, Eishockey** | die Profivereine im Einzelnen |
+| **Buch der kleinen Vereine** | die kleinen Vereine im Einzelnen |
+| **Gebäudeführer, Bauwerksbuch Rennstrecke** | Bau und Maße der Sportstätten |
+| **Organisationsband Seilbahn** | Betrieb der Seilbahn |
+| **Organisationsband Bergwacht** | Rettung am Berg und im Skigebiet |
+| **Themenband Infrastruktur** | Lawinendienst der Gemeinde (Bauhof) |
+| **Terminregister** | alle Termine des Sportjahrs |
+
+**Was das bedeutet:** Kein Verein steht für sich. Halle, Fluss und Berg teilen sie sich, und viele sind auseinander hervorgegangen.
 
 ## 9 · Wenn das Flutlicht angeht *(offen)*

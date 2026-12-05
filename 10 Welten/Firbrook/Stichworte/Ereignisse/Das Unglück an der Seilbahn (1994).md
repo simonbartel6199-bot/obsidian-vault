@@ -39,6 +39,7 @@ Unglück an der Seilbahn: Eine Gondel stürzt ab, sechs Tote
   - [[Themenband_Nahverkehr#6 · Die Seilbahn]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]
+  - [[Themenband_Vereine_und_Sport#8 · Was quer liegt]]
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Zeitleiste]]
   - [[Vereinsbuch_Eishockey#Saisons in der Profiliga]]

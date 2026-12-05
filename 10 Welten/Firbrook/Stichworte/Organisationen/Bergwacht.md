@@ -62,6 +62,7 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#SC Firbrook]]
   - [[Themenband_Vereine_und_Sport#Bergsteigerverein Firbrook]]
+  - [[Themenband_Vereine_und_Sport#8 · Was quer liegt]]
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Kapitel 2 · Geschichte]]
   - [[Vereinsbuch_Eishockey#Zeitleiste]]
