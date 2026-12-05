@@ -91,6 +91,16 @@ Evangelische Pfarrkirche von Neelville (GF DV-02); Pfarrerin Ylva Rousseau, Orga
 
 **Persis Geis (42), Älteste, Kinder, Jugend und Familien** — Sportlehrerin; leitet die Jugendgruppe und fährt mit den Konfirmanden jedes Jahr zum Friedenslicht der Pfadfinder in die Stadt.
 
+### Die Holzkirche in Candlewick *(Entwurf, Teilstück)*
+
+Evangelische Kirche von Candlewick (GF BS-03, Cathal Street 5); Pastorin Rhian Prosser, Organistin Glynis Lloyd.
+
+**Zebedee Martin (72), Ältester, Vorsitz des Gemeinderats** — läutet seit fünfzig Jahren am Sonntag die Glocke und kennt jeden, der durch die Tür kommt, beim Namen. Wer neu ins Dorf zieht, findet in der ersten Woche einen Brief von ihm im Briefkasten, mit einer Einladung zum Kirchenkaffee und seiner Telefonnummer.
+
+**Merlin Jones (50), Ältester, Kasse und Gebäude** — Zimmermann; schnitzt jedes Jahr zum ersten Advent eine neue Figur für die Krippe und stellt sie ohne ein Wort dazu. Die Gemeinde rätselt jedes Mal, wer es diesmal ist, denn jede Figur trägt das Gesicht von jemandem aus dem Dorf.
+
+**Anwen Prydderch (38), Älteste, Kinder, Jugend und Familien** — Lehrerin; hat den Kindergottesdienst in die Küche des Gemeindehauses verlegt, weil Kinder beim Backen besser zuhören. Was sie backen, gibt es nach dem Gottesdienst zum Kirchenkaffee.
+
 ## 6 · Die Freie evangelische Gemeinde *(offen)*
 
 Die weiße Kirche am Steinarplatz (GF ST-28) baute um 1170 der Fischer Steinar, und sie gehörte nie einer Gemeinde, sondern den Fischerfamilien selbst; ein Priester kam nur zu Taufen, Hochzeiten und Beerdigungen. In den 1990er-Jahren gründet sich die Freie evangelische Gemeinde, eine junge Gemeinde mit vielen Familien aus der Bunten Reihe, und die Familien überlassen ihr die Kirche. Die Küsterin der Familien, Margaret Wainwright, behält die Schlüssel.

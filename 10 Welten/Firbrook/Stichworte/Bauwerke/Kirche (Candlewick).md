@@ -41,3 +41,4 @@ Baujahr 1881 · Holzkirche der Bergbaustädte im Carpenter Gothic · Candlewick,
   - [[Ortsband_Candlewick#Adressen]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
+  - [[Themenband_Kirchen_und_Glaube#Die Holzkirche in Candlewick (Entwurf, Teilstück)]]
