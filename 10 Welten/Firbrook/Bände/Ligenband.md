@@ -7,12 +7,45 @@ Die drei Profiligen, in denen die Vereine aus Firbrook spielen: Fußball, Handba
 - Geschlossene Ligen nach Vorbild der amerikanischen Profiligen, kein Auf- und Abstieg
 - Nur erfundene Vereine
 - 16 Vereine in zwei Conferences zu je 8
-- Hin- und Rückspiel gegen jeden: 30 Spieltage
+- Hin- und Rückspiel gegen jeden: 30 Spieltage (Ausnahme: Eishockey mit 60 Spieltagen, Kapitel 3) *(Entwurf)*
 - Playoffs der besten 8, danach Finale (Ausnahme: Handball, Kapitel 2)
 - Nachwuchs: jede Liga hat eigene Regeln; Fußball über ein Draft-System, in dem die schwächsten Teams zuerst wählen, Handball ohne Draft über Ausbildungsentschädigung und Eigengewächs-Quote (Kapitel 2)
 - Das Land hat keinen Namen; Liganamen haben daher keinen Landesbezug
 - **Lizenzen:** Ein Platz in der Liga hängt an einer Lizenz. Gibt ein Verein seine Lizenz ab oder verliert sie, rückt ein anderer Verein nach.
 - **Unterbau:** Unter den Profiligen gibt es Amateur- und Breitensport in den Vereinen; ohne Breitensport kein Spitzensport.
+
+## Saisonrahmen und Spielplanformel *(Entwurf)*
+
+### A · Wie die Spielpläne entstehen
+
+- Jede Liga stellt ihren Spielplan vor der Saison selbst auf, für alle Spielstätten ihrer Vereine. Die Vereine melden dazu ihre Heimspielstätte und die Tage, an denen sie nicht frei ist.
+- Teilen sich Vereine verschiedener Ligen eine Spielstätte, stimmen die Ligen ihre Pläne für diese Stätte miteinander ab; an keinem Tag ist eine Stätte doppelt belegt.
+- **Rosalie-Bouchard-Arena:** Heimspielstätte der Frauen des Firbrook HK (NHL) und des Candlewick HC (MLH). Höchstens eine Veranstaltung am Tag; umgebaut wird über Nacht, sodass auf ein Handballspiel am nächsten Tag ein Eishockeyspiel und danach ein Konzert folgen kann. Reihenfolge der Belegung: Playoffs der MLH (vorab als Zeitraum reserviert, kurzfristig angesetzt), Ligaspiele, Pokalspiele im Handball, danach Messen, Konzerte und andere Veranstaltungen an den freien Tagen; große Termine meldet die Arena vorab als gesperrte Tage.
+
+### B · Handball (NHL)
+
+- **Liga:** 30 Spieltage; Hinrunde September bis Dezember, Rückrunde Februar bis Juni, die Rückrunde ist die gespiegelte Hinrunde.
+- **Spieltage:** Freitag bis Montag; die Liga verteilt die Spiele eines Spieltags auf diese Tage.
+- **Heim und auswärts:** wechseln streng ab.
+- **Länderspielfenster:** ein Fenster im Herbst, eines im Frühjahr und die lange Pause im Januar für das große Turnier der Nationalmannschaften; die Liga ruht.
+- **Englische Wochen und Pokal:** Dienstag bis Donnerstag.
+- **Frauen und Männer:** spielen in eigenen Ligen mit eigenem Plan; die Männer des Firbrook HK spielen nicht regelmäßig in der Arena *(Spielstätte offen)*.
+
+### C · Eishockey (MLH)
+
+- **Hauptrunde:** 60 Spieltage, jeder viermal gegen jeden (zweimal zu Hause, zweimal auswärts), Mitte September bis Mitte März.
+- **Rhythmus:** Freitag und Sonntag, dazu etwa jede zweite Woche ein Spiel am Dienstag oder Donnerstag.
+- **Heim und auswärts:** gemischt, höchstens drei Heim- oder drei Auswärtsspiele hintereinander.
+- **Länderspielpausen:** im November und im Februar.
+- **Playoffs:** Mitte März bis Anfang Mai, Best-of-seven, alle zwei bis drei Tage unabhängig vom Wochentag, Heimrecht 2-2-1-1-1.
+
+### D · Fußball (NFL)
+
+- **Hauptrunde:** 30 Spieltage, Mitte August bis April; Winterpause etwa vom 20. Dezember bis Mitte Januar.
+- **Spieltage:** Freitag bis Sonntag.
+- **Englische Wochen und Founders' Cup:** Dienstag und Mittwoch.
+- **Länderspielpausen:** im Herbst und im Frühjahr.
+- **Playoffs:** Viertel- und Halbfinale mit Hin- und Rückspiel, der Besserplatzierte hat im Rückspiel Heimrecht. Das **Finale** im Mai vergibt die Liga im Voraus an wechselnde Stadien ihrer Vereine; es kann auch in einem Stadion stattfinden, dessen Verein nicht im Finale steht.
 
 ## Kapitel 1 · National Football League (NFL) – Fußball
 

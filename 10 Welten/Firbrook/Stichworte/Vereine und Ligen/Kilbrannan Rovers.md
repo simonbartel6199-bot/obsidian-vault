@@ -28,6 +28,7 @@ Fußballverein aus Kilbrannan in der NFL; Gründungsmitglied der Liga und Derby-
 ## Fundstellen
 - [[Ligenband]]
   - [[Ligenband#Gemeinsames Ligasystem]]
+  - [[Ligenband#Saisonrahmen und Spielplanformel]]
   - [[Ligenband#Kapitel 1 · National Football League (NFL) – Fußball]]
   - [[Ligenband#Kapitel 2 · Nationale Handball Liga (NHL) – Handball]]
   - [[Ligenband#Kapitel 3 · Major League Hockey (MLH) – Eishockey]]
