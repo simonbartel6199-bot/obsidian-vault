@@ -20,7 +20,7 @@
 | **Standorte** | **Betriebshof** an der Nordseite der Isabeaustraße im Außengebiet Ost · **Heizkraftwerk** (ST-45) · **Wasserwerk** am Hang · **Umspannwerk** · **Kläranlage** im Außengebiet Süd · **Wertstoffhof** an der Sveinssonstraße · **Splittlager** · der **Wasserturm** (ST-11) ist seit 1962 stillgelegt und bleibt im Besitz der Stadtwerke |
 | **Personalstärke** | **223 Stellen** in sechs Bereichen, dazu rund **15 Auszubildende** (Kapitel 3) |
 | **Dienstform** | Tagdienst Montag bis Freitag; Bereitschaft rund um die Uhr; im Winter Schichtdienst |
-| **Fahrzeugzahl** | *(offen, Kapitel 5 und Fuhrparkdokument)* |
+| **Fahrzeugzahl** | *(Entwurf)* **52** Fahrzeuge (Kapitel 5) |
 | **Gründung** | **1868** mit dem Wasserturm und dem Pumpwerk am Fluss von Glenys Paynel; 1899 kommt das Kraftwerk von Euan MacNicol hinzu, 1962 das Wasserwerk, 1968 der Umbau zum Heizkraftwerk durch Gwladys Penry (Kapitel 2) |
 | **Leitung** | **Gwenaëlle McCarthy** (54), Geschäftsführerin, Ingenieurin für Energietechnik, seit 2011 bei den Stadtwerken, seit 2019 an der Spitze; Vertretung mit Kapitel 3 |
 
@@ -149,6 +149,34 @@ Alle Anlagen liegen außerhalb der bebauten Stadt, bis auf den Wasserturm in der
 | **Wasserturm** | Metzgergasse 17 | Neustadt, in den Fachwerkgassen | wie im Gebäudeführer | seit 1962 stillgelegt, im Besitz der Stadtwerke | GF ST-11 |
 
 
-## 5 · Fahrzeuge *(offen)*
+## 5 · Ausstattung *(Entwurf)*
+
+### Fahrzeuge
+
+Die Stadtwerke haben **52 Fahrzeuge**, dazu Anbaugeräte. Einzelheiten zu jedem Fahrzeug stehen im Fuhrparkdokument Stadtwerke *(vorgemerkt)*.
+
+| Bereich | Fahrzeuge | Stück |
+|---|---|---|
+| **Entsorgung** | FAUN Variopress Kompakt (2), FAUN Variopress Urban, THS Rotoline (2), THS Orus, THS Olympus mini, FAUN City auf Iveco, FAUN Frontpress, Schmidt Hades | 10 |
+| **Bauhof · Winter** | Scania mit Pflug und Splittstreuer (5), Mercedes-Benz Unimog U 423 (2), Unimog U 219 (2), Multicar M31 (3), Multicar Tremo T (2) | 14 |
+| **Bauhof · Grün** | Bobcat-Kompaktlader mit Schlegelmäher, Alke ATX (4) | 5 |
+| **Bauhof · Kehren** | Scania G 410 XT mit Straßenkehrmaschine, Schmidt Themis, Dulevo DT7, Dulevo 6000 CNG, Kärcher MCM 600, Kärcher MC 250 Electric, Kärcher MC 80 | 7 |
+| **Abwasser** | Scania mit Schmidt-Kanalreinigungsaufbau, Schmidt Poseidon | 2 |
+| **Netze und alle Bereiche** | Mercedes-Benz Sprinter Pritsche (12), Lkw-Hubsteiger mit Arbeitsbühne, rund 20 m Arbeitshöhe | 13 |
+| **Tradition** | Müllwagen von 1952 | 1 |
+| **Summe** | | **52** |
+
+**Anbaugeräte:** Pflüge und Splittstreuer für alle Winterdienstfahrzeuge, Schneefräsen für die Unimog U 423, Schlegelmäher für Bobcat und Unimog.
+
+### Gerät und Bestände
+
+- **Splitt** im Splittlager des Bauhofs, aufgefüllt im Herbst für den ganzen Winter.
+- **Lager der Netze** im Betriebshof: Kabel, Rohre, Zähler, Leuchten und die Lichterketten der Weihnachtsbeleuchtung.
+- **Werkstatt** im Bauhof für alle Fahrzeuge und Geräte.
+
+### Begründung
+
+Der Fuhrpark folgt den Aufgaben im Tal: Winterdienst auf Pass- und Hauptstraßen mit schweren Lkw, in den Gassen mit kleinen Fahrzeugen; Müllabfuhr mit großen Fahrzeugen in den Wohngebieten und kleinen in Altstadt, Neustadt und Bergsiedlung. Die Kehrmaschinen holen im Frühjahr den Splitt aus der ganzen Stadt.
+
 
 ## 6–13 · weitere Kapitel nach dem Leitfaden Organisationsband *(offen)*

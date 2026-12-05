@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1046,
+ "naechste": 1051,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -10456,6 +10456,56 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Bauhof"
+  },
+  {
+   "id": "FB-P-01046",
+   "seit": "2026-12-05",
+   "name": "FAUN Variopress Kompakt",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/FAUN Variopress Kompakt.md",
+   "geburtsjahr": 2024,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Entsorgung"
+  },
+  {
+   "id": "FB-P-01047",
+   "seit": "2026-12-05",
+   "name": "THS Rotoline",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/THS Rotoline.md",
+   "geburtsjahr": 2024,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Entsorgung"
+  },
+  {
+   "id": "FB-P-01048",
+   "seit": "2026-12-05",
+   "name": "Multicar M31",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Multicar M31.md",
+   "geburtsjahr": 2023,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bauhof · Winter"
+  },
+  {
+   "id": "FB-P-01049",
+   "seit": "2026-12-05",
+   "name": "Alke ATX",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Alke ATX.md",
+   "geburtsjahr": 2022,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bauhof · Grün"
+  },
+  {
+   "id": "FB-P-01050",
+   "seit": "2026-12-05",
+   "name": "Mercedes-Benz Sprinter Pritsche",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Mercedes-Benz Sprinter Pritsche.md",
+   "geburtsjahr": 2014,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Netze und alle Bereiche"
   }
  ],
  "weltjahr": 2026,
