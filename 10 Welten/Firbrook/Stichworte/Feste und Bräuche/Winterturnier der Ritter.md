@@ -43,8 +43,6 @@ Winterturnier der Ritter, seit 1290
   - [[Ortsband_Neelville#8 · Beziehungen]]
 - [[Stadtbuch]]
   - [[Stadtbuch#1049 · Die Normannen]]
-- [[Themenband_Vereine_und_Sport]]
-  - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#Die Treffpunkte]]
   - [[Viertelband_Nord#Im Advent]]

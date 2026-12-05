@@ -273,7 +273,6 @@ Das Sportjahr nach Jahreszeiten, nur mit Terminen aus dem Terminregister. Tage u
 | Zeit | Termin | Ausrichter |
 |---|---|---|
 | **Winter** | | |
-| ersten Wintertage | Winterturnier der Ritter mit dem Schwur des Landfriedens | Ritterschaft vom Burghügel |
 | erstes Heimspiel im Winter | Schweigeminute für die Toten des Seilbahnunglücks von 1994 | Firbrook Athletic |
 | Dezember bis Februar | Eislaufen für alle an der Rennstrecke | Betreiber der Rennstrecke |
 | Winter | Eis- und Schneerennen | Rennstrecke |
@@ -311,7 +310,7 @@ Das Sportjahr nach Jahreszeiten, nur mit Terminen aus dem Terminregister. Tage u
 | letztes Heimspiel vor Weihnachten | Weihnachtsspiel im Christmas Jersey | Firbrook Athletic |
 | 31. Dezember | Silvesterlauf auf dem Bootsweg | Laufclub Wiek |
 
-**Was das bedeutet:** Im Winter ist am meisten los. Dann laufen alle drei Profisaisons, dazu Schnee und Eis. Im Sommer gehört der Sport den kleinen Vereinen, den Bergen und der Rennstrecke.
+**Was das bedeutet:** Die drei Profisaisons laufen vom Spätsommer bis ins Frühjahr, Eishockey mit den Play-offs bis in den April, Handball bis in den Juni; im Winter kommen Schnee und Eis dazu. Im Sommer ruhen die Profis, und der Sport gehört den kleinen Vereinen, den Bergen und der Rennstrecke.
 
 ## 8 · Was quer liegt *(offen)*
 

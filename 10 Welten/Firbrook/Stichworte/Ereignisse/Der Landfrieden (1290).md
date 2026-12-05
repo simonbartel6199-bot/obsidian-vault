@@ -45,7 +45,5 @@ Der Landfrieden: Der Fürst lässt Kelten und Normannen einen Frieden beschwöre
   - [[Stadtbuch#Was die Stadt über ihre Geschichte weiß]]
 - [[Terminregister]]
   - [[Terminregister#Winter]]
-- [[Themenband_Vereine_und_Sport]]
-  - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]
 - [[Viertelband_Ost]]
   - [[Viertelband_Ost#Die Straßen]]
