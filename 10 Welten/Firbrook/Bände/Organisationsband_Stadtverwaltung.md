@@ -287,7 +287,7 @@ Die Verwaltung hat **14** Dienstwagen und **2** Lastenräder. Alle fahren elektr
 
 **Feste Regeln der Stadt.**
 - **E-Scooter** sind im ganzen Stadtgebiet verboten, auch zum Verleih; durchgesetzt vom Ordnungsamt.
-- **Lieferverkehr** in der Altstadt: Regel folgt mit dem Themenband Infrastruktur *(offen)*.
+- **Lieferverkehr:** in der Altstadt bis 9 Uhr morgens, in den übrigen Vierteln frei mit Ladezonen an den Hauptstraßen (Themenband Infrastruktur, Kapitel 6).
 
 **Von außen.** Wo die Stadt nicht allein entscheiden kann, wendet sie sich an das Land; die Rechtsaufsicht über die Stadt führt eine Landesbehörde außerhalb des Tals.
 

@@ -161,7 +161,7 @@ Dazu heizt das Heizkraftwerk den Bahnhof (Gebäudeführer ST-45).
 
 ---
 
-## 6 · Straßen, Brücken und Pässe *(Entwurf)*
+## 6 · Straßen, Brücken und Pässe
 
 | Feld | Angabe |
 |---|---|
@@ -181,7 +181,7 @@ Dazu heizt das Heizkraftwerk den Bahnhof (Gebäudeführer ST-45).
 
 **Der Winter.** Gestreut wird Splitt, kein Salz. Der Bauhof räumt in fester Reihenfolge: zuerst die Zufahrten zu Krankenhaus, Wachen und Schulen, dann Hauptstraßen und Linien, dann Wohnstraßen, dann Gassen und Treppenwege mit Multicar und Unimog, zuletzt die Passstraßen (Organisationsband Stadtwerke, Kapitel 9). Die Bundesstraße durch die Engstelle hält er offen, so lange es geht; sie ist die Verbindung ins Vorland, wenn die Pässe zu sind. Im Frühjahr holen die Kehrmaschinen den Splitt aus der ganzen Stadt.
 
-**Lieferverkehr.** In der Altstadt fahren Lieferwagen und Transporter an allen Tagen bis 9 Uhr morgens in Gassen und Hauptstraßen; größere Lieferungen gehen an die Hauptstraßen und von dort mit Handwagen in die Gassen (Viertelband Neustadt, Kapitel 6). In den übrigen Vierteln gilt: Lieferverkehr ist frei, in den engen Gassen der Altwiek, des Fachwerkviertels in Kirchacker und der Unterstadt bis 10 Uhr morgens; an den Hauptstraßen gibt es Ladezonen vor den Läden. Für die engen Gassen nehmen Spediteure kleine Elektrotransporter.
+**Lieferverkehr.** In der Altstadt fahren Lieferwagen und Transporter an allen Tagen bis 9 Uhr morgens in Gassen und Hauptstraßen; größere Lieferungen gehen an die Hauptstraßen und von dort mit Handwagen in die Gassen (Viertelband Neustadt, Kapitel 6). In den übrigen Vierteln, deren Wohnstraßen 6 m breit sind, ist der Lieferverkehr frei; an den Hauptstraßen gibt es Ladezonen vor den Läden. Für die Gassen der Altstadt nehmen die Spediteure kleine Elektrotransporter.
 
 **Über das Jahr.** Im Frühjahr kehren, flicken und prüfen: Die Frostschäden kommen zum Vorschein, Amt 66 schreibt sie auf, der Bauhof flickt. Im Sommer bauen Amt 66 und Stadtwerke, wenn die Straßen trocken sind und Leitungen unter ihnen getauscht werden müssen. Im Herbst füllt der Bauhof das Splittlager. Im Winter räumen und streuen.
 
