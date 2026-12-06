@@ -63,6 +63,7 @@ Grenze zu Kirchacker, vom Osttor hinaus nach Glenhaven, mit der Linie 2
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#1 · Überblick]]
   - [[Themenband_Infrastruktur#3 · Strom]]
+  - [[Themenband_Infrastruktur#6 · Straßen, Brücken und Pässe]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#1 · Überblick]]
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]

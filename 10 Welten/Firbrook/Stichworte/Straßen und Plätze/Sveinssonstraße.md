@@ -64,6 +64,7 @@ vom Westtor bis an den Stadtrand und weiter als Passstraße zum Salzpass, auf de
   - [[Stadtbuch#Ver- und Entsorgung]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#4 · Fernwärme]]
+  - [[Themenband_Infrastruktur#6 · Straßen, Brücken und Pässe]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
   - [[Themenband_Nahverkehr#4 · Der Bus]]

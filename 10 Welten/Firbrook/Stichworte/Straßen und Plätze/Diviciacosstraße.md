@@ -46,6 +46,8 @@ vom Südtor über die Diviciacosbrücke an die Südostecke
   - [[Stadtband#Straßenbahn]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Ein Tag im Advent · die Verkäuferin vom Markt]]
+- [[Themenband_Infrastruktur]]
+  - [[Themenband_Infrastruktur#6 · Straßen, Brücken und Pässe]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
   - [[Themenband_Nahverkehr#Linie 1 an einem Adventsabend]]

@@ -39,5 +39,6 @@ Baujahre 1558–1560 (Salzstraße), 1889 (Diviciacosstraße) · zwei schiefe Seg
   - [[Gebaeudefuehrer#ST-12 · Kanalbrücken der Hauptstraßen · B]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#1 · Überblick]]
+  - [[Themenband_Infrastruktur#6 · Straßen, Brücken und Pässe]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#1520–1650 · Der Kanal]]

@@ -158,3 +158,31 @@ Dazu heizt das Heizkraftwerk den Bahnhof (Gebäudeführer ST-45).
 **Über das Jahr.** Im Frühjahr bringt die Schneeschmelze viel Wasser und mit dem Regen den Splitt aus den Straßen in die Kanäle; dann sind Kanalreinigung und Saugwagen am meisten unterwegs. Im Sommer, mit den Gästen, hat die Kläranlage am meisten zu tun. Im Winter arbeiten die Bakterien in der Kälte langsamer, und die Becken dampfen am Morgen.
 
 **Was daraus folgt.** Unter der Stadt fließt ein zweites Netz, das niemand sieht und das alle brauchen; die Firwater bleibt so sauber, dass Ruderclub und Angelverein sie sich teilen.
+
+---
+
+## 6 · Straßen, Brücken und Pässe *(Entwurf)*
+
+| Feld | Angabe |
+|---|---|
+| **Anbindung** | Bundesstraße von Süden durch die Engstelle, an der Stadtgrenze übergehend in die Hauptstraße; Passstraße West über den Salzpass (ca. 2.170 m) und Passstraße Ost über den Pilgrims Pass (ca. 2.260 m) aus dem Tal |
+| **In der Stadt** | die vier Hauptstraßen der Altstadt, der Rhiannonring um die Altstadt, der Aubry-Ring (ca. 9,5 km, 12 m breit) durch alle fünf äußeren Stadtteile, die Achsen wie Ategnata-, Isabeau-, Senovira-, Sveinsson- und Herluinstraße |
+| **Ins Gebirge** | Passstraßen Nord und Süd bis zur Ringstraße (ca. 58 km) am Unterrand der Almen, im Nationalpark |
+| **Zu den Dörfern** | Landstraße nach Glenhaven, Dorfstraße von Neelville zur Bundesstraße, Passstraße Ost nach Candlewick; Feldwege zu den Einzelhöfen |
+| **Brücken** | Kanalbrücken der Salz- und der Diviciacosstraße (ST-12), Brücke des Aubry-Rings über den Mühlkanal (ST-25), dazu Brücken und Stege an den Grachten und am Speicherufer |
+| **Schutz** | je eine Lawinengalerie an den Passstraßen West und Ost |
+| **Träger** | Stadt, Amt 66 Tiefbau unter **Leif Petersen**; Räumen, Streuen und Flicken durch den Bauhof der Stadtwerke |
+
+**Das Netz.** In die Altstadt führen vier Hauptstraßen von den Toren zum Hauptplatz; Durchgangsverkehr fährt außen über den Rhiannonring. Weiter draußen läuft der Aubry-Ring durch alle fünf äußeren Stadtteile, kreuzt alle Achsen und zweimal den Mühlkanal. Von ihm gehen die großen Straßen ab: die Ategnatastraße nach Norden zu Stadtverwaltung, Wasserwerk und Passstraße Nord, die Isabeaustraße nach Osten zu Betriebshöfen und Heizkraftwerk, die Senovirastraße zu Umspannwerk, Stadion und weiter nach Glenhaven, die Sveinssonstraße nach Westen zur Passstraße West, die Herluinstraße nach Süden zu Bahnhof, Kläranlage und Bundesstraße. Die Gassen der Altstadt sind 2 bis 6 m breit und gepflastert; die Hauptstraßen 12 m.
+
+**Die Brücken.** Die älteste Brücke der Altstadt ist die Salzbrücke, 1558 bis 1560 von Brückenmeister Emlyn als schiefe Bogenbrücke aus Kalkstein über den Mühlkanal gebaut; die Diviciacosbrücke daneben baute Cyril Marmion 1889 neu in Backstein und Haustein. Beide hielten das Hochwasser von 1927 und tragen heute Straßenbahn und Verkehr (Gebäudeführer ST-12). Der Aubry-Ring quert den Mühlkanal auf der Ringbrücke aus dunkelrotem Backstein (ST-25). An den Grachten und am Speicherufer führen kleine Brücken und Stege über das Wasser, auf denen gusseiserne Kandelaber stehen. Amt 66 prüft alle Brücken und Durchlässe regelmäßig; Leif Petersen kennt jede von ihnen.
+
+**Die Pässe.** Zwei Straßen führen über das Gebirge aus dem Tal: die Passstraße West über den Salzpass auf rund 2.170 m und die Passstraße Ost über Glenhaven und Candlewick zum Pilgrims Pass auf rund 2.260 m. Beide sind gegen Lawinen mit je einer Galerie geschützt. Ob sie im Winter offen sind, entscheidet sich mit jedem Schnee; die Passbusse fahren, solange der Pass befahrbar ist. Bei Lawinengefahr sperrt Amt 32, die Lawinenkommission unter dem Ersten Beigeordneten entscheidet, der Lawinendienst des Bauhofs beobachtet und sprengt (Organisationsband Stadtwerke, Kapitel 9). Die Passstraßen Nord und Süd führen nur bis zur Ringstraße; diese ist im Winter zu und wird bei Lawinengefahr gesperrt.
+
+**Der Winter.** Gestreut wird Splitt, kein Salz. Der Bauhof räumt in fester Reihenfolge: zuerst die Zufahrten zu Krankenhaus, Wachen und Schulen, dann Hauptstraßen und Linien, dann Wohnstraßen, dann Gassen und Treppenwege mit Multicar und Unimog, zuletzt die Passstraßen (Organisationsband Stadtwerke, Kapitel 9). Die Bundesstraße durch die Engstelle hält er offen, so lange es geht; sie ist die Verbindung ins Vorland, wenn die Pässe zu sind. Im Frühjahr holen die Kehrmaschinen den Splitt aus der ganzen Stadt.
+
+**Lieferverkehr.** In der Altstadt fahren Lieferwagen und Transporter an allen Tagen bis 9 Uhr morgens in Gassen und Hauptstraßen; größere Lieferungen gehen an die Hauptstraßen und von dort mit Handwagen in die Gassen (Viertelband Neustadt, Kapitel 6). In den übrigen Vierteln gilt: Lieferverkehr ist frei, in den engen Gassen der Altwiek, des Fachwerkviertels in Kirchacker und der Unterstadt bis 10 Uhr morgens; an den Hauptstraßen gibt es Ladezonen vor den Läden. Für die engen Gassen nehmen Spediteure kleine Elektrotransporter.
+
+**Über das Jahr.** Im Frühjahr kehren, flicken und prüfen: Die Frostschäden kommen zum Vorschein, Amt 66 schreibt sie auf, der Bauhof flickt. Im Sommer bauen Amt 66 und Stadtwerke, wenn die Straßen trocken sind und Leitungen unter ihnen getauscht werden müssen. Im Herbst füllt der Bauhof das Splittlager. Im Winter räumen und streuen.
+
+**Was daraus folgt.** Die Stadt ist auf kurzen Wegen gebaut, die Altstadt für Fußgänger. Wer ins Vorland will, fährt durch die Engstelle; wer über die Berge will, fragt im Winter erst, ob der Pass offen ist.

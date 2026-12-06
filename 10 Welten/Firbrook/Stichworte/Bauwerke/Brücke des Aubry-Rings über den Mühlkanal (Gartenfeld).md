@@ -36,6 +36,7 @@ Baujahre 1908 · Bogenbrücke aus Backstein und Haustein wie die Brücken der Gr
   - [[Gebaeudefuehrer#ST-25 · Brücke des Aubry-Rings über den Mühlkanal · C]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#1 · Überblick]]
+  - [[Themenband_Infrastruktur#6 · Straßen, Brücken und Pässe]]
 - [[Viertelband_Gartenfeld]]
   - [[Viertelband_Gartenfeld#1908 · Der Aubry-Ring]]
   - [[Viertelband_Gartenfeld#Beleuchtung]]
