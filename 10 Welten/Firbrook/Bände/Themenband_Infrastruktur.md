@@ -132,3 +132,29 @@ Dazu heizt das Heizkraftwerk den Bahnhof (Gebäudeführer ST-45).
 **Über das Jahr.** Im Herbst, wenn die Nächte kalt werden, fahren die Stadtwerke das Netz hoch; im Winter laufen alle Kessel, und an den kältesten Tagen ist das Netz voll ausgelastet. Im Sommer liefert es nur noch warmes Wasser, und die Stadtwerke nutzen die ruhigen Wochen, um Leitungen zu prüfen und auszutauschen. Im Advent, wenn Hotels, Gasthäuser und Geschäfte bis spät offen sind, ist der Bedarf am höchsten.
 
 **Was daraus folgt.** Wer in Firbrook an der Fernwärme hängt, hat es warm, ohne einen Ofen anzuheizen, und trotzdem steht im Winter über vielen Dächern Rauch: Der Ofen gehört zum Haus, auch wenn die Heizung läuft.
+
+---
+
+## 5 · Abwasser *(Entwurf)*
+
+| Feld | Angabe |
+|---|---|
+| **Kläranlage** | an der Herluinstraße im Außengebiet Süd, flussabwärts zwischen Herluinstraße und Firwater, ca. 200 × 150 m, für rund 50.000 Einwohnerwerte mit den Gästen; seit 1972 |
+| **Kanalnetz** | in der ganzen Stadt; in der Altstadt Mischkanäle, in den neueren Vierteln getrennte Kanäle für Schmutz- und Regenwasser; Pumpwerke an den tiefen Stellen |
+| **Dörfer** | Glenhaven und Neelville über Leitungen an die Kläranlage angeschlossen; Candlewick mit einer eigenen kleinen Pflanzenkläranlage am Miner's Lake |
+| **Gewässer** | gereinigtes Wasser in die Firwater; Regenwasser aus den neueren Vierteln in Mühlkanal und Firwater |
+| **Träger** | Stadtwerke, Bereich Abwasser unter **Aline Pothier** |
+
+**Wie es dazu kam.** Bis 1972 floss das Abwasser der Stadt ungeklärt in die Firwater. Dann baute die Ingenieurin **Clarisse Parent** flussabwärts die Kläranlage und legte das Kanalnetz der Stadt an sie an (Organisationsband Stadtwerke, Kapitel 2). Unter der Altstadt liegen bis heute Kanäle aus gemauertem Stein, die älter sind als die Kläranlage; Clarisse Parent hat sie gesammelt und an die neuen Sammler angeschlossen.
+
+**Das Kanalnetz.** In der Altstadt fließen Schmutz- und Regenwasser in denselben Kanälen, wie es in alten Städten üblich ist. Bei starkem Regen fangen Regenüberlaufbecken am Rand der Altstadt auf, was die Kläranlage nicht auf einmal aufnehmen kann. In den neueren Vierteln liegen zwei Kanäle nebeneinander: einer für das Schmutzwasser zur Kläranlage, einer für das Regenwasser in Mühlkanal und Firwater. Wo die Kanäle zu tief liegen, heben Pumpwerke das Wasser an. Das Netz spült und saugt der Kanalarbeiter **Floyd Wahl** mit dem Kanalreinigungsfahrzeug und dem Saugwagen (Fuhrparkdokument Stadtwerke, SW 37 und 38); er zeigt auch der Feuerwehr, wie man in Schächte einsteigt.
+
+**Die Kläranlage.** Sie reinigt in drei Stufen: Rechen und Sandfang holen das Grobe heraus, im Belebungsbecken bauen Bakterien den Schmutz ab, in den Nachklärbecken setzt sich der Schlamm. Der Schlamm fault im Faulturm aus; das Gas heizt die Anlage selbst, der ausgefaulte Schlamm geht ins Heizkraftwerk und wird dort in Kessel 1 mit verbrannt. Das gereinigte Wasser fließt in die Firwater. In der Kläranlage arbeitet unter anderen die Fachkraft **Mona Berger**, die am Zaun Tomaten zieht und an die Kollegen verteilt. **Aline Pothier** führt Schulklassen durch die Anlage und lässt sie am Ende ein Glas gereinigtes Wasser gegen das Licht halten.
+
+**Die Dörfer.** Glenhaven und Neelville hängen über Druckleitungen entlang der Landstraßen an der Kläranlage der Stadt. Candlewick liegt zu hoch und zu weit; dort reinigt eine kleine Pflanzenkläranlage unterhalb des Dorfes das Abwasser der rund hundert Einwohner, bevor es in den Bach läuft. Die Einzelhöfe haben eigene Kleinkläranlagen, die der Saugwagen leert.
+
+**Hochwasser.** Hochwasser kommt mit der Schneeschmelze im Mai und Juni, stärker, wenn warmer Regen auf den Schnee fällt (Natur- und Klimaband). Steigen Firwater und Mühlkanal, schließen Rückstauklappen die Auslässe, damit das Wasser nicht durch die Kanäle in die Stadt drückt, und die Pumpwerke laufen. Dann sind Abwasser und Bauhof mit der Feuerwehr im Einsatz, die die Einsatzleitung hat (Organisationsband Stadtwerke, Kapitel 9). An einem Speicherhaus am Kanal erinnert die Hochwassermarke von 1927 daran, wie hoch es schon stand.
+
+**Über das Jahr.** Im Frühjahr bringt die Schneeschmelze viel Wasser und mit dem Regen den Splitt aus den Straßen in die Kanäle; dann sind Kanalreinigung und Saugwagen am meisten unterwegs. Im Sommer, mit den Gästen, hat die Kläranlage am meisten zu tun. Im Winter arbeiten die Bakterien in der Kälte langsamer, und die Becken dampfen am Morgen.
+
+**Was daraus folgt.** Unter der Stadt fließt ein zweites Netz, das niemand sieht und das alle brauchen; die Firwater unterhalb der Kläranlage ist so sauber, dass der Angelverein dort fischt.

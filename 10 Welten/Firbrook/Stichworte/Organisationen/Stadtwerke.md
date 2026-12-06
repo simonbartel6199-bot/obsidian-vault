@@ -153,6 +153,7 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
   - [[Themenband_Infrastruktur#2 · Wasser]]
   - [[Themenband_Infrastruktur#3 · Strom]]
   - [[Themenband_Infrastruktur#4 · Fernwärme]]
+  - [[Themenband_Infrastruktur#5 · Abwasser]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#2 · Die Verkehrsbetriebe]]
 - [[Themenband_Vereine_und_Sport]]
