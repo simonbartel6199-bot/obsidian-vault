@@ -228,7 +228,7 @@ ORGS = [
    ('Viertelband_Ost', 'deren Betriebshof vor dem Stadtrand an der Isabeaustraße liegt'),
    ('Viertelband_Ost', 'Am Betriebshof 4'),
    ('Themenband_Nahverkehr', 'von denen sie den Strom für Bahnen, Busse und Seilbahn beziehen')],
-  suche=r'Stadtwerk|Bauhof', verbunden=['Stadtverwaltung Firbrook', 'Firbrooker Verkehrsbetriebe', 'Kirchacker', 'Gwenaëlle McCarthy', 'Lars Krismes', 'Barnabas Maguire']),
+  suche=r'Stadtwerk|Bauhof', verbunden=['Stadtverwaltung Firbrook', 'Firbrooker Verkehrsbetriebe', 'Kirchacker', 'Gwenaëlle McCarthy', 'Lars Krismes', 'Barnabas Maguire', 'Freiwillige Feuerwehr der Stadt', 'Rettungsdienst der Stadt', 'Polizeiinspektion', 'Glenhaven', 'Neelville', 'Candlewick']),
 ]
 
 
