@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-30 Jahre · Brandmeisterin · Erzeugung · Gruppenführerin. Seit 2014 dabei, 12 Jahre, mit 18, weil ihr Vater schon dabei war, Stufe 1, AL·EX 019 · Brandmeisterin, Fachberaterin Chemie und Gefahrstoffe sowie Wasser und Hochwasser · Kirchacker, Freiwillige Feuerwehr der Stadt, Stadtwerke
+30 Jahre · Brandmeisterin · Erzeugung · Gruppenführerin. Seit 2014 dabei, 12 Jahre, mit 18, weil ihr Vater schon dabei war, Stufe 1, AL·EX 019 · Brandmeisterin · Kirchacker, Freiwillige Feuerwehr der Stadt, Stadtwerke
 
 ## Stichworte
 - Gruppenführerin
@@ -24,6 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Mittelgroß und zierlich, schmales Gesicht mit runder Brille, glattes schwarzes Haar mit geradem Pony, das sie im Einsatz unter eine Mütze steckt
 - Chemielaborantin im Wasserlabor der Stadtwerke, verheiratet, wohnt in Kirchacker
 - Riecht am Rauch und sagt, was brennt — meistens stimmt es
+- Expertin der Wehr für Chemie und Wasser; leitet im Jahreslauf die Übungen zu Gefahrstoffen und Hochwasser. *(Entwurf)*
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke]]

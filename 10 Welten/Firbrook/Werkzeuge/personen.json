@@ -6632,6 +6632,396 @@
   "art": "zelle"
  },
  {
+  "name": "Kathleen Garrido",
+  "alter": 49,
+  "rolle": "Chemie und Gefahrstoffe",
+  "text": "Apothekerin des Krankenhauses · Gefahrgut, Austritt, unbekannte Stoffe",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 143,
+  "art": "zelle"
+ },
+ {
+  "name": "Ina James",
+  "alter": 50,
+  "rolle": "Wasser und Hochwasser",
+  "text": "Leitung Netze der Stadtwerke · Pegel von Fluss und Kanal, Trinkwasser",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 144,
+  "art": "zelle"
+ },
+ {
+  "name": "Matthis Giroux",
+  "alter": 46,
+  "rolle": "Bau und Statik",
+  "text": "Tragwerksplaner mit eigenem Büro in der Altstadt · Gebäudeschäden, Einsturz, Schneelast",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 145,
+  "art": "zelle"
+ },
+ {
+  "name": "Aedd Lutz",
+  "alter": 51,
+  "rolle": "Forst und Wald",
+  "text": "Revierförster des Landes · Waldbrand, Sturmholz, Wege und Löschteiche",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 146,
+  "art": "zelle"
+ },
+ {
+  "name": "Aoife Sheehan",
+  "alter": 39,
+  "rolle": "Tiere",
+  "text": "Tierärztin für Großvieh · Tierrettung, Höfe, Almvieh",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 147,
+  "art": "zelle"
+ },
+ {
+  "name": "Matthieu Leroux",
+  "alter": 33,
+  "rolle": "Strom und Energie",
+  "text": "Ingenieur für das Stromnetz der Stadtwerke · Leitungen, Umspannwerk",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 148,
+  "art": "zelle"
+ },
+ {
+  "name": "Kenneth Fairweather",
+  "alter": 66,
+  "rolle": "Bahn",
+  "text": "Betriebsleiter Bahn · Bahnhof, Gleise, Oberleitung",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 149,
+  "art": "zelle"
+ },
+ {
+  "name": "Gaétan Lapointe",
+  "alter": 64,
+  "rolle": "Straßenbahn",
+  "text": "Betriebsleiter Straßenbahn · Unfälle mit der Straßenbahn, Fahrleitung, Bergung von Wagen",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 150,
+  "art": "zelle"
+ },
+ {
+  "name": "Orlaith Noonan",
+  "alter": 38,
+  "rolle": "Seilbahn",
+  "text": "Betriebsleiterin Seilbahn · Störung und Bergung an der Seilbahn",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 151,
+  "art": "zelle"
+ },
+ {
+  "name": "Aline Pothier",
+  "alter": 41,
+  "rolle": "Abwasser und Kanal",
+  "text": "Leitung Abwasser der Stadtwerke · Kanäle, Pumpwerke, Kläranlage, Stoffe im Abwasser",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 152,
+  "art": "zelle"
+ },
+ {
+  "name": "Damaris Desmarais",
+  "alter": 44,
+  "rolle": "Fernwärme und Heizkraftwerk",
+  "text": "Leitung Erzeugung der Stadtwerke · Heizkraftwerk, Fernwärmeleitungen, Übergabestationen",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 153,
+  "art": "zelle"
+ },
+ {
+  "name": "Brian Power",
+  "alter": 54,
+  "rolle": "Lawinen",
+  "text": "Leitung Bauhof, Mitglied der Lawinenkommission · Lawinen an Pässen, Seilbahn und Pisten",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 154,
+  "art": "zelle"
+ },
+ {
+  "name": "Carwyn Price",
+  "alter": 55,
+  "rolle": "Denkmal und Kulturgut",
+  "text": "Leitung Amt 63 Bauordnung und Denkmalschutz · Brände und Schäden an Kathedrale, Burg, Kloster und Altstadt; Bergung von Kulturgut",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 155,
+  "art": "zelle"
+ },
+ {
+  "name": "Nerys Gwynne",
+  "alter": 48,
+  "rolle": "Alternative Antriebe",
+  "text": "Betriebsleiterin Bus · Elektro- und andere Antriebe in Bussen und Fahrzeugen",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 156,
+  "art": "zelle"
+ },
+ {
+  "name": "Jeremy Laberge",
+  "alter": 46,
+  "rolle": "Solaranlagen und Batteriespeicher",
+  "text": "Elektromeister mit eigenem Solarbetrieb · Brände an Dächern mit Solaranlagen, Speicher in Häusern",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 157,
+  "art": "zelle"
+ },
+ {
+  "name": "Ewan Kincaid",
+  "alter": 27,
+  "rolle": "Bergbau und Stollen",
+  "text": "Bergwerksführer im Schaubergwerk Candlewick · Unfälle und Eingeschlossene im Stollen",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 158,
+  "art": "zelle"
+ },
+ {
+  "name": "Murielle Bourque",
+  "alter": 42,
+  "rolle": "Fels, Hang und Steinschlag",
+  "text": "Geologin mit eigenem Büro · Steinschlag, Muren, Hangrutsch an Pässen und Hängen",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 159,
+  "art": "zelle"
+ },
+ {
+  "name": "Vito McGrath",
+  "alter": 51,
+  "rolle": "Motorsport",
+  "text": "Rennleiter der Rennstrecke · Unfälle und Brände an der Rennstrecke, Rennkraftstoffe",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 160,
+  "art": "zelle"
+ },
+ {
+  "name": "Lorenz Wiegand",
+  "alter": 34,
+  "rolle": "Landwirtschaft",
+  "text": "Landwirt, Hofladen Wiegand · Silos, Güllegruben, Heubrände, große Tierbestände",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 161,
+  "art": "zelle"
+ },
+ {
+  "name": "Gavin Hartley",
+  "alter": 46,
+  "rolle": "Eis und Wasserrettung",
+  "text": "Schwimmmeister im Hallenbad · Einbruch ins Eis, Rettung aus Seen, Fluss und Kanal",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 162,
+  "art": "zelle"
+ },
+ {
+  "name": "Kathleen Garrido",
+  "alter": 49,
+  "rolle": "Apothekerin des Krankenhauses",
+  "text": "kennt jeden Stoff im Lager des Krankenhauses mit Namen und Nummer.",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 164,
+  "art": "prosa"
+ },
+ {
+  "name": "Matthis Giroux",
+  "alter": 46,
+  "rolle": "Tragwerksplaner",
+  "text": "hat für fast jedes Dach der Altstadt die Schneelast gerechnet.",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 166,
+  "art": "prosa"
+ },
+ {
+  "name": "Aedd Lutz",
+  "alter": 51,
+  "rolle": "Revierförster des Landes",
+  "text": "zeichnet im Herbst die Bäume im Schutzwald über den Pässen selbst aus.",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 168,
+  "art": "prosa"
+ },
+ {
+  "name": "Jeremy Laberge",
+  "alter": 46,
+  "rolle": "Elektromeister mit Solarbetrieb",
+  "text": "hat die meisten Solaranlagen im Tal selbst aufs Dach gebracht und weiß, wo welche liegt.",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 170,
+  "art": "prosa"
+ },
+ {
+  "name": "Murielle Bourque",
+  "alter": 42,
+  "rolle": "Geologin",
+  "text": "läuft jedes Frühjahr nach der Schneeschmelze die Hänge über den Passstraßen ab.",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 172,
+  "art": "prosa"
+ },
+ {
+  "name": "Vito McGrath",
+  "alter": 51,
+  "rolle": "Rennleiter der Rennstrecke",
+  "text": "steht bei jedem Rennen auf dem Turm und kennt jede Kurve, in der es schon gebrannt hat.",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 174,
+  "art": "prosa"
+ },
+ {
   "name": "Ivy Cormier",
   "alter": 49,
   "rolle": "Hauptbrandmeisterin",
@@ -6643,7 +7033,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 302,
+  "zeile": 326,
   "art": "tabelle"
  },
  {
@@ -6658,7 +7048,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 303,
+  "zeile": 327,
   "art": "tabelle"
  },
  {
@@ -6673,7 +7063,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 304,
+  "zeile": 328,
   "art": "tabelle"
  },
  {
@@ -6688,7 +7078,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 305,
+  "zeile": 329,
   "art": "tabelle"
  },
  {
@@ -6703,7 +7093,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 306,
+  "zeile": 330,
   "art": "tabelle"
  },
  {
@@ -6718,7 +7108,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 307,
+  "zeile": 331,
   "art": "tabelle"
  },
  {
@@ -6733,7 +7123,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 308,
+  "zeile": 332,
   "art": "tabelle"
  },
  {
@@ -6748,7 +7138,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 309,
+  "zeile": 333,
   "art": "tabelle"
  },
  {
@@ -6763,7 +7153,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 310,
+  "zeile": 334,
   "art": "tabelle"
  },
  {
@@ -6778,7 +7168,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 311,
+  "zeile": 335,
   "art": "tabelle"
  },
  {
@@ -6793,7 +7183,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 312,
+  "zeile": 336,
   "art": "tabelle"
  },
  {
@@ -6808,7 +7198,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 313,
+  "zeile": 337,
   "art": "tabelle"
  },
  {
@@ -6823,7 +7213,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 314,
+  "zeile": 338,
   "art": "tabelle"
  },
  {
@@ -6838,7 +7228,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 315,
+  "zeile": 339,
   "art": "tabelle"
  },
  {
@@ -6853,7 +7243,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 316,
+  "zeile": 340,
   "art": "tabelle"
  },
  {
@@ -6868,7 +7258,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 317,
+  "zeile": 341,
   "art": "tabelle"
  },
  {
@@ -6883,7 +7273,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 318,
+  "zeile": 342,
   "art": "tabelle"
  },
  {
@@ -6898,7 +7288,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 319,
+  "zeile": 343,
   "art": "tabelle"
  },
  {
@@ -6913,7 +7303,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 320,
+  "zeile": 344,
   "art": "tabelle"
  },
  {
@@ -6928,7 +7318,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 321,
+  "zeile": 345,
   "art": "tabelle"
  },
  {
@@ -6943,7 +7333,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 322,
+  "zeile": 346,
   "art": "tabelle"
  },
  {
@@ -6958,7 +7348,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 323,
+  "zeile": 347,
   "art": "tabelle"
  },
  {
@@ -6973,7 +7363,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 324,
+  "zeile": 348,
   "art": "tabelle"
  },
  {
@@ -6988,7 +7378,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 325,
+  "zeile": 349,
   "art": "tabelle"
  },
  {
@@ -7003,7 +7393,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 326,
+  "zeile": 350,
   "art": "tabelle"
  },
  {
@@ -7018,7 +7408,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 327,
+  "zeile": 351,
   "art": "tabelle"
  },
  {
@@ -7033,7 +7423,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 328,
+  "zeile": 352,
   "art": "tabelle"
  },
  {
@@ -7048,7 +7438,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 329,
+  "zeile": 353,
   "art": "tabelle"
  },
  {
@@ -7063,7 +7453,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 330,
+  "zeile": 354,
   "art": "tabelle"
  },
  {
@@ -7078,7 +7468,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 331,
+  "zeile": 355,
   "art": "tabelle"
  },
  {
@@ -7093,7 +7483,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 332,
+  "zeile": 356,
   "art": "tabelle"
  },
  {
@@ -7108,7 +7498,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 333,
+  "zeile": 357,
   "art": "tabelle"
  },
  {
@@ -7123,7 +7513,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 334,
+  "zeile": 358,
   "art": "tabelle"
  },
  {
@@ -7138,7 +7528,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 335,
+  "zeile": 359,
   "art": "tabelle"
  },
  {
@@ -7153,7 +7543,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 336,
+  "zeile": 360,
   "art": "tabelle"
  },
  {
@@ -7168,7 +7558,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 337,
+  "zeile": 361,
   "art": "tabelle"
  },
  {
@@ -7183,7 +7573,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 338,
+  "zeile": 362,
   "art": "tabelle"
  },
  {
@@ -7198,7 +7588,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 339,
+  "zeile": 363,
   "art": "tabelle"
  },
  {
@@ -7213,7 +7603,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 340,
+  "zeile": 364,
   "art": "tabelle"
  },
  {
@@ -7228,7 +7618,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 341,
+  "zeile": 365,
   "art": "tabelle"
  },
  {
@@ -7243,7 +7633,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 347,
+  "zeile": 371,
   "art": "tabelle"
  },
  {
@@ -7258,7 +7648,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 348,
+  "zeile": 372,
   "art": "tabelle"
  },
  {
@@ -7273,7 +7663,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 349,
+  "zeile": 373,
   "art": "tabelle"
  },
  {
@@ -7288,7 +7678,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 350,
+  "zeile": 374,
   "art": "tabelle"
  },
  {
@@ -7303,7 +7693,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 351,
+  "zeile": 375,
   "art": "tabelle"
  },
  {
@@ -7318,7 +7708,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 352,
+  "zeile": 376,
   "art": "tabelle"
  },
  {
@@ -7333,7 +7723,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 353,
+  "zeile": 377,
   "art": "tabelle"
  },
  {
@@ -7348,7 +7738,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 354,
+  "zeile": 378,
   "art": "tabelle"
  },
  {
@@ -7363,7 +7753,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 355,
+  "zeile": 379,
   "art": "tabelle"
  },
  {
@@ -7378,7 +7768,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 356,
+  "zeile": 380,
   "art": "tabelle"
  },
  {
@@ -7393,7 +7783,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 357,
+  "zeile": 381,
   "art": "tabelle"
  },
  {
@@ -7408,7 +7798,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 358,
+  "zeile": 382,
   "art": "tabelle"
  },
  {
@@ -7423,7 +7813,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 359,
+  "zeile": 383,
   "art": "tabelle"
  },
  {
@@ -7438,7 +7828,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 360,
+  "zeile": 384,
   "art": "tabelle"
  },
  {
@@ -7453,7 +7843,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 361,
+  "zeile": 385,
   "art": "tabelle"
  },
  {
@@ -7468,7 +7858,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 362,
+  "zeile": 386,
   "art": "tabelle"
  },
  {
@@ -7483,7 +7873,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 363,
+  "zeile": 387,
   "art": "tabelle"
  },
  {
@@ -7498,7 +7888,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 364,
+  "zeile": 388,
   "art": "tabelle"
  },
  {
@@ -7513,7 +7903,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 365,
+  "zeile": 389,
   "art": "tabelle"
  },
  {
@@ -7528,7 +7918,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 366,
+  "zeile": 390,
   "art": "tabelle"
  },
  {
@@ -7543,7 +7933,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 367,
+  "zeile": 391,
   "art": "tabelle"
  },
  {
@@ -7558,7 +7948,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 368,
+  "zeile": 392,
   "art": "tabelle"
  },
  {
@@ -7573,7 +7963,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 369,
+  "zeile": 393,
   "art": "tabelle"
  },
  {
@@ -7588,7 +7978,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 370,
+  "zeile": 394,
   "art": "tabelle"
  },
  {
@@ -7603,7 +7993,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 371,
+  "zeile": 395,
   "art": "tabelle"
  },
  {
@@ -7618,7 +8008,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 372,
+  "zeile": 396,
   "art": "tabelle"
  },
  {
@@ -7633,7 +8023,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 373,
+  "zeile": 397,
   "art": "tabelle"
  },
  {
@@ -7648,7 +8038,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 374,
+  "zeile": 398,
   "art": "tabelle"
  },
  {
@@ -7663,7 +8053,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 375,
+  "zeile": 399,
   "art": "tabelle"
  },
  {
@@ -7678,7 +8068,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 376,
+  "zeile": 400,
   "art": "tabelle"
  },
  {
@@ -7693,7 +8083,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 377,
+  "zeile": 401,
   "art": "tabelle"
  },
  {
@@ -7708,7 +8098,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 378,
+  "zeile": 402,
   "art": "tabelle"
  },
  {
@@ -7723,7 +8113,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 379,
+  "zeile": 403,
   "art": "tabelle"
  },
  {
@@ -7738,7 +8128,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 380,
+  "zeile": 404,
   "art": "tabelle"
  },
  {
@@ -7753,7 +8143,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 381,
+  "zeile": 405,
   "art": "tabelle"
  },
  {
@@ -7768,7 +8158,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 382,
+  "zeile": 406,
   "art": "tabelle"
  },
  {
@@ -7783,7 +8173,7 @@
    "6 · Personal",
    "Wache Nordwest · harter Kern"
   ],
-  "zeile": 388,
+  "zeile": 412,
   "art": "tabelle"
  },
  {
@@ -7798,7 +8188,7 @@
    "6 · Personal",
    "Wache Nordwest · harter Kern"
   ],
-  "zeile": 389,
+  "zeile": 413,
   "art": "tabelle"
  },
  {
@@ -7813,7 +8203,7 @@
    "6 · Personal",
    "Wache Nordwest · harter Kern"
   ],
-  "zeile": 390,
+  "zeile": 414,
   "art": "tabelle"
  },
  {
@@ -7828,7 +8218,7 @@
    "6 · Personal",
    "Wache Nordwest · harter Kern"
   ],
-  "zeile": 391,
+  "zeile": 415,
   "art": "tabelle"
  },
  {
@@ -7843,7 +8233,7 @@
    "6 · Personal",
    "Wache Nordwest · harter Kern"
   ],
-  "zeile": 392,
+  "zeile": 416,
   "art": "tabelle"
  },
  {
@@ -7858,7 +8248,7 @@
    "6 · Personal",
    "Wache Nordwest · harter Kern"
   ],
-  "zeile": 393,
+  "zeile": 417,
   "art": "tabelle"
  },
  {
@@ -7873,7 +8263,7 @@
    "6 · Personal",
    "Wache Nordwest · harter Kern"
   ],
-  "zeile": 394,
+  "zeile": 418,
   "art": "tabelle"
  },
  {
@@ -7888,7 +8278,7 @@
    "6 · Personal",
    "Wache Nordwest · erweiterter Kern"
   ],
-  "zeile": 400,
+  "zeile": 424,
   "art": "tabelle"
  },
  {
@@ -7903,7 +8293,7 @@
    "6 · Personal",
    "Wache Nordwest · erweiterter Kern"
   ],
-  "zeile": 401,
+  "zeile": 425,
   "art": "tabelle"
  },
  {
@@ -7918,7 +8308,7 @@
    "6 · Personal",
    "Wache Nordwest · erweiterter Kern"
   ],
-  "zeile": 402,
+  "zeile": 426,
   "art": "tabelle"
  },
  {
@@ -7933,7 +8323,7 @@
    "6 · Personal",
    "Wache Nordwest · erweiterter Kern"
   ],
-  "zeile": 403,
+  "zeile": 427,
   "art": "tabelle"
  },
  {
@@ -7948,7 +8338,7 @@
    "6 · Personal",
    "Wache Nordwest · erweiterter Kern"
   ],
-  "zeile": 404,
+  "zeile": 428,
   "art": "tabelle"
  },
  {
@@ -7963,7 +8353,7 @@
    "6 · Personal",
    "Wache Nordwest · erweiterter Kern"
   ],
-  "zeile": 405,
+  "zeile": 429,
   "art": "tabelle"
  },
  {
@@ -7978,7 +8368,7 @@
    "6 · Personal",
    "Wache Nordwest · erweiterter Kern"
   ],
-  "zeile": 406,
+  "zeile": 430,
   "art": "tabelle"
  },
  {
@@ -11745,8 +12135,8 @@
  {
   "name": "Céline Marchand",
   "alter": 46,
-  "rolle": "Zugführerin. Seit 2010 dabei, 16 Jahre, Quereinstieg mit 30, AL·EX 015; Oberbrandmeisterin, Zugführerin, Motorkettensäge, Fachberaterin Bau und Statik.",
-  "text": "Mittelgroß, kurze dunkle Haare, immer dieselbe grüne Fleecejacke. Statikerin im Bauamt, getrennt lebend, zwei Kinder, wohnt in der Unterstadt. Kam erst mit dreißig und war nach sechs Jahren Gruppenführerin. Klopft bei jeder Wand, an der sie vorbeigeht, einmal mit dem Knöchel dagegen.",
+  "rolle": "Zugführerin. Seit 2010 dabei, 16 Jahre, Quereinstieg mit 30, AL·EX 015; Oberbrandmeisterin, Zugführerin, Motorkettensäge.",
+  "text": "Mittelgroß, kurze dunkle Haare, immer dieselbe grüne Fleecejacke. Statikerin im Bauamt, getrennt lebend, zwei Kinder, wohnt in der Unterstadt. Kam erst mit dreißig und war nach sechs Jahren Gruppenführerin. Klopft bei jeder Wand, an der sie vorbeigeht, einmal mit dem Knöchel dagegen. Expertin der Wehr für Bau und Statik; leitet im Jahreslauf die Übungen zu Einsturz und Abstützen. *(Entwurf)*",
   "band": "Personenband_Feuerwehr",
   "abschnitt": "Zugführerinnen und Zugführer · C-Dienst im Wochenwechsel",
   "kopf": [
@@ -11820,8 +12210,8 @@
  {
   "name": "Tomás Herrera",
   "alter": 31,
-  "rolle": "Gruppenführer. Seit 2013 dabei, 13 Jahre, mit 18 zur Lehre bei der Bahn in die Stadt gekommen und gleich eingetreten, AL·EX 015; Brandmeister, Maschinist, Motorkettensäge, Bootsführer, Fachberater Bahn.",
-  "text": "Groß und kräftig, breites Gesicht mit dunklen Augen und einer kleinen Narbe am Kinn, Glatze aus Überzeugung, dazu ein sorgfältig gestutzter schwarzer Bart. Lokführer auf der Nebenbahn, Wechselschicht; verheiratet, ein Kind, wohnt in Gartenfeld. Kann jeden Knoten blind und mit links und bringt ihn den Neuen am liebsten im Dunkeln bei.",
+  "rolle": "Gruppenführer. Seit 2013 dabei, 13 Jahre, mit 18 zur Lehre bei der Bahn in die Stadt gekommen und gleich eingetreten, AL·EX 015; Brandmeister, Maschinist, Motorkettensäge, Bootsführer.",
+  "text": "Groß und kräftig, breites Gesicht mit dunklen Augen und einer kleinen Narbe am Kinn, Glatze aus Überzeugung, dazu ein sorgfältig gestutzter schwarzer Bart. Lokführer auf der Nebenbahn, Wechselschicht; verheiratet, ein Kind, wohnt in Gartenfeld. Kann jeden Knoten blind und mit links und bringt ihn den Neuen am liebsten im Dunkeln bei. Experte der Wehr für die Bahn; leitet im Jahreslauf die Übungen an Gleisen und Oberleitung. *(Entwurf)*",
   "band": "Personenband_Feuerwehr",
   "abschnitt": "Gruppenführerinnen und Gruppenführer",
   "kopf": [
@@ -11865,8 +12255,8 @@
  {
   "name": "Maëlle Le Bihan",
   "alter": 26,
-  "rolle": "Gruppenführerin. Seit 2016 dabei, 10 Jahre, mit 16 nach einem Tag der offenen Tür, Stufe 1, AL·EX 015; Brandmeisterin, Motorkettensäge, Fachberaterin Strom und Energie.",
-  "text": "Sehr groß und schlank, kantiges Gesicht mit hohen Wangenknochen, dunkelblonde Haare kurz geschnitten, an den Händen kleine Brandflecken vom Löten. Elektrikerin bei den Stadtwerken, ledig, wohnt in Kirchacker. Hat beim Gruppenführerlehrgang jede Prüfung bestanden und sich auf dem Heimweg verfahren.",
+  "rolle": "Gruppenführerin. Seit 2016 dabei, 10 Jahre, mit 16 nach einem Tag der offenen Tür, Stufe 1, AL·EX 015; Brandmeisterin, Motorkettensäge.",
+  "text": "Sehr groß und schlank, kantiges Gesicht mit hohen Wangenknochen, dunkelblonde Haare kurz geschnitten, an den Händen kleine Brandflecken vom Löten. Elektrikerin bei den Stadtwerken, ledig, wohnt in Kirchacker. Hat beim Gruppenführerlehrgang jede Prüfung bestanden und sich auf dem Heimweg verfahren. Expertin der Wehr für Strom und Energie; leitet im Jahreslauf die Übungen an Leitungen und elektrischen Anlagen. *(Entwurf)*",
   "band": "Personenband_Feuerwehr",
   "abschnitt": "Gruppenführerinnen und Gruppenführer",
   "kopf": [
@@ -11895,8 +12285,8 @@
  {
   "name": "Hana Tanaka",
   "alter": 30,
-  "rolle": "Gruppenführerin. Seit 2014 dabei, 12 Jahre, mit 18, weil ihr Vater schon dabei war, Stufe 1, AL·EX 019; Brandmeisterin, Fachberaterin Chemie und Gefahrstoffe sowie Wasser und Hochwasser.",
-  "text": "Mittelgroß und zierlich, schmales Gesicht mit runder Brille, glattes schwarzes Haar mit geradem Pony, das sie im Einsatz unter eine Mütze steckt. Chemielaborantin im Wasserlabor der Stadtwerke, verheiratet, wohnt in Kirchacker. Riecht am Rauch und sagt, was brennt — meistens stimmt es.",
+  "rolle": "Gruppenführerin. Seit 2014 dabei, 12 Jahre, mit 18, weil ihr Vater schon dabei war, Stufe 1, AL·EX 019; Brandmeisterin.",
+  "text": "Mittelgroß und zierlich, schmales Gesicht mit runder Brille, glattes schwarzes Haar mit geradem Pony, das sie im Einsatz unter eine Mütze steckt. Chemielaborantin im Wasserlabor der Stadtwerke, verheiratet, wohnt in Kirchacker. Riecht am Rauch und sagt, was brennt — meistens stimmt es. Expertin der Wehr für Chemie und Wasser; leitet im Jahreslauf die Übungen zu Gefahrstoffen und Hochwasser. *(Entwurf)*",
   "band": "Personenband_Feuerwehr",
   "abschnitt": "Gruppenführerinnen und Gruppenführer",
   "kopf": [
@@ -12255,8 +12645,8 @@
  {
   "name": "Wiebke Hansen-Feddersen",
   "alter": 35,
-  "rolle": ". Seit 2016 dabei, 10 Jahre, mit 25 nach einem Waldbrand in ihrem Revier, AL·EX 019; Löschmeisterin, Truppführerin, Motorkettensäge, Fachberaterin Forst und Wald.",
-  "text": "Mittelgroß und drahtig, wettergebräuntes Gesicht mit Lachfalten, dunkelblonde Haare zum langen Zopf, eine wetterfeste Jacke zu jeder Jahreszeit. Försterin im Stadtwald, verheiratet, zwei Kinder, wohnt in Gartenfeld. Kennt jeden Waldweg und jeden Löschteich im Tal.",
+  "rolle": ". Seit 2016 dabei, 10 Jahre, mit 25 nach einem Waldbrand in ihrem Revier, AL·EX 019; Löschmeisterin, Truppführerin, Motorkettensäge.",
+  "text": "Mittelgroß und drahtig, wettergebräuntes Gesicht mit Lachfalten, dunkelblonde Haare zum langen Zopf, eine wetterfeste Jacke zu jeder Jahreszeit. Försterin im Stadtwald, verheiratet, zwei Kinder, wohnt in Gartenfeld. Kennt jeden Waldweg und jeden Löschteich im Tal. Expertin der Wehr für Forst und Wald; leitet im Jahreslauf die Übungen zu Waldbrand und Sturmholz. *(Entwurf)*",
   "band": "Personenband_Feuerwehr",
   "abschnitt": "Weitere im harten Kern",
   "kopf": [
@@ -12439,8 +12829,8 @@
  {
   "name": "Takumi Suzuki",
   "alter": 28,
-  "rolle": "seit 2018, 8 Jahre, AL·EX 019, Löschmeister, Truppführer, Absturzsicherung, Drohnenpilot, Motorkettensäge, Fachberater Seilbahn",
-  "text": "schmal, glattes Gesicht, schwarze Haare mit Undercut; Mechatroniker bei der Seilbahn, kennt die Bergung aus der Kabine",
+  "rolle": "seit 2018, 8 Jahre, AL·EX 019, Löschmeister, Truppführer, Absturzsicherung, Drohnenpilot, Motorkettensäge",
+  "text": "schmal, glattes Gesicht, schwarze Haare mit Undercut; Mechatroniker bei der Seilbahn, kennt die Bergung aus der Kabine; Experte der Wehr für die Seilbahn, leitet im Jahreslauf die Übungen zur Bergung aus der Kabine *(Entwurf)*",
   "band": "Personenband_Feuerwehr",
   "abschnitt": "3 · Hauptwache · Erweiterter Kern",
   "kopf": [
@@ -12523,8 +12913,8 @@
  {
   "name": "Arjun Gupta",
   "alter": 35,
-  "rolle": "seit 2017, 9 Jahre, AL·EX 015, Löschmeister, Truppführer, Gefahrstoffe, Fachberater Chemie und Gefahrstoffe",
-  "text": "schlank, schmales Gesicht, kurzer schwarzer Bart, Seitenscheitel; Apotheker in der Unterstadt, klärt nach jedem Gefahrguteinsatz, was wirklich giftig war",
+  "rolle": "seit 2017, 9 Jahre, AL·EX 015, Löschmeister, Truppführer, Gefahrstoffe",
+  "text": "schlank, schmales Gesicht, kurzer schwarzer Bart, Seitenscheitel; Apotheker in der Unterstadt, klärt nach jedem Gefahrguteinsatz, was wirklich giftig war; Experte der Wehr für Chemie und Gefahrstoffe, leitet im Jahreslauf die Gefahrgutübungen *(Entwurf)*",
   "band": "Personenband_Feuerwehr",
   "abschnitt": "3 · Hauptwache · Erweiterter Kern",
   "kopf": [
@@ -13291,8 +13681,8 @@
  {
   "name": "Ondine Roussel",
   "alter": 47,
-  "rolle": "seit 2006, AL·EX 019, Hauptfeuerwehrfrau, Truppführerin, Motorkettensäge, Fachberaterin Tiere",
-  "text": "schlank, schmales Gesicht, kurze silberne Haare; Tierärztin mit Praxis im Viertel, kommt, wenn das Wartezimmer leer ist",
+  "rolle": "seit 2006, AL·EX 019, Hauptfeuerwehrfrau, Truppführerin, Motorkettensäge",
+  "text": "schlank, schmales Gesicht, kurze silberne Haare; Tierärztin mit Praxis im Viertel, kommt, wenn das Wartezimmer leer ist; Expertin der Wehr für Tiere, leitet im Jahreslauf die Übungen zur Tierrettung *(Entwurf)*",
   "band": "Personenband_Feuerwehr",
   "abschnitt": "Loser Kern",
   "kopf": [

@@ -7,7 +7,7 @@ aliases: ["FB-P-00289"]
 alter: 55
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
-quelle: ["Organisationsband_Stadtverwaltung"]
+quelle: ["Organisationsband_Feuerwehr", "Organisationsband_Stadtverwaltung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Carwyn Price
@@ -15,14 +15,17 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-55 Jahre · 63 Bauordnung und Denkmalschutz · Stadtverwaltung Firbrook
+55 Jahre · Denkmal und Kulturgut · 63 Bauordnung und Denkmalschutz · Stadtverwaltung Firbrook
 
 ## Stichworte
+- Leitung Amt 63 Bauordnung und Denkmalschutz
+- Brände und Schäden an Kathedrale, Burg, Kloster und Altstadt; Bergung von Kulturgut
 - streng nach Vorschrift, privat ein Sammler alter Ziegel und Türklinken
 
 ## Verbunden mit
 - [[Stadtverwaltung Firbrook]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]
 - [[Organisationsband_Stadtverwaltung#Führung]]
 - [[Organisationsband_Stadtverwaltung#6 · Personal]]

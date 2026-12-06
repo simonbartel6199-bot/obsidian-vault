@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-46 Jahre · Oberbrandmeisterin · Zugführerin. Seit 2010 dabei, 16 Jahre, Quereinstieg mit 30, AL·EX 015 · Oberbrandmeisterin, Zugführerin, Motorkettensäge, Fachberaterin Bau und Statik · Unterstadt, Freiwillige Feuerwehr der Stadt
+46 Jahre · Oberbrandmeisterin · Zugführerin. Seit 2010 dabei, 16 Jahre, Quereinstieg mit 30, AL·EX 015 · Oberbrandmeisterin, Zugführerin, Motorkettensäge · Unterstadt, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - Zugführerin
@@ -24,6 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Statikerin im Bauamt, getrennt lebend, zwei Kinder, wohnt in der Unterstadt
 - Kam erst mit dreißig und war nach sechs Jahren Gruppenführerin
 - Klopft bei jeder Wand, an der sie vorbeigeht, einmal mit dem Knöchel dagegen
+- Expertin der Wehr für Bau und Statik; leitet im Jahreslauf die Übungen zu Einsturz und Abstützen. *(Entwurf)*
 
 ## Verbunden mit
 - [[Unterstadt]] · [[Freiwillige Feuerwehr der Stadt]]

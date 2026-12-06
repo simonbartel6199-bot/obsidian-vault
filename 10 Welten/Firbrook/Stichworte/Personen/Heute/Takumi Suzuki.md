@@ -15,13 +15,13 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-28 Jahre · Löschmeister · seit 2018, 8 Jahre, AL·EX 019, Löschmeister, Truppführer, Absturzsicherung, Drohnenpilot, Motorkettensäge, Fachberater Seilbahn · Freiwillige Feuerwehr der Stadt
+28 Jahre · Löschmeister · seit 2018, 8 Jahre, AL·EX 019, Löschmeister, Truppführer, Absturzsicherung, Drohnenpilot, Motorkettensäge · Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - Truppführer
 - Absturzsicherung, Drohnenpilot, Motorkettensäge
 - Seilbahn, in der Saison gebunden
-- schmal, glattes Gesicht, schwarze Haare mit Undercut; Mechatroniker bei der Seilbahn, kennt die Bergung aus der Kabine
+- schmal, glattes Gesicht, schwarze Haare mit Undercut; Mechatroniker bei der Seilbahn, kennt die Bergung aus der Kabine; Experte der Wehr für die Seilbahn, leitet im Jahreslauf die Übungen zur Bergung aus der Kabine *(Entwurf)*
 
 ## Verbunden mit
 - [[Freiwillige Feuerwehr der Stadt]]

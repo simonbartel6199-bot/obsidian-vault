@@ -15,13 +15,13 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-35 Jahre · Löschmeister · seit 2017, 9 Jahre, AL·EX 015, Löschmeister, Truppführer, Gefahrstoffe, Fachberater Chemie und Gefahrstoffe · Freiwillige Feuerwehr der Stadt
+35 Jahre · Löschmeister · seit 2017, 9 Jahre, AL·EX 015, Löschmeister, Truppführer, Gefahrstoffe · Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - Truppführer
 - Gefahrstoffe
 - Apotheke, Öffnungszeiten
-- schlank, schmales Gesicht, kurzer schwarzer Bart, Seitenscheitel; Apotheker in der Unterstadt, klärt nach jedem Gefahrguteinsatz, was wirklich giftig war
+- schlank, schmales Gesicht, kurzer schwarzer Bart, Seitenscheitel; Apotheker in der Unterstadt, klärt nach jedem Gefahrguteinsatz, was wirklich giftig war; Experte der Wehr für Chemie und Gefahrstoffe, leitet im Jahreslauf die Gefahrgutübungen *(Entwurf)*
 
 ## Verbunden mit
 - [[Freiwillige Feuerwehr der Stadt]] · [[Unterstadt]]

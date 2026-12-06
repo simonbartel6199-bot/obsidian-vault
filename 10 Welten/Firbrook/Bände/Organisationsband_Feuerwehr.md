@@ -136,18 +136,42 @@ Die Wehr ist **rein ehrenamtlich**, ohne Tagbereitschaft und ohne Wachbesetzung.
 
 ### Fachberater und Fachgruppen
 
-**Fachberater** beraten die Einsatzleitung in ihrem Fach; sie kommen aus der Wehr und bringen ihr Wissen aus dem Beruf mit. Gerufen werden sie von der Einsatzleitung über die Leitstelle.
+**Fachberater** *(Entwurf)* beraten die Einsatzleitung in ihrem Fach; sie kommen von außerhalb der Wehr und bringen ihr Wissen aus dem Beruf mit. Gerufen werden sie von der Einsatzleitung über die Leitstelle. Die Kameradinnen und Kameraden mit demselben Wissen leiten in der Wehr die Übungen dazu (Personenband).
 
-| Fach | Wer | Wann |
-|---|---|---|
-| **Chemie und Gefahrstoffe** | Arjun Gupta · Hana Tanaka | Gefahrgut, Austritt, unbekannte Stoffe |
-| **Wasser und Hochwasser** | Hana Tanaka | Pegel von Fluss und Kanal, Trinkwasser |
-| **Bau und Statik** | Céline Marchand | Gebäudeschäden, Einsturz, Schneelast |
-| **Forst und Wald** | Wiebke Hansen-Feddersen | Waldbrand, Sturmholz, Wege und Löschteiche |
-| **Tiere** | Ondine Roussel | Tierrettung, Höfe, Almvieh |
-| **Strom und Energie** | Maëlle Le Bihan | Leitungen, Umspannwerk, Heizkraftwerk |
-| **Bahn** | Tomás Herrera | Bahnhof, Gleise, Oberleitung |
-| **Seilbahn** | Takumi Suzuki | Störung und Bergung an der Seilbahn |
+| Fach | Fachberater | Beruf | Wann |
+|---|---|---|---|
+| **Chemie und Gefahrstoffe** | Kathleen Garrido (49) | Apothekerin des Krankenhauses | Gefahrgut, Austritt, unbekannte Stoffe |
+| **Wasser und Hochwasser** | Ina James (50) | Leitung Netze der Stadtwerke | Pegel von Fluss und Kanal, Trinkwasser |
+| **Bau und Statik** | Matthis Giroux (46) | Tragwerksplaner mit eigenem Büro in der Altstadt | Gebäudeschäden, Einsturz, Schneelast |
+| **Forst und Wald** | Aedd Lutz (51) | Revierförster des Landes | Waldbrand, Sturmholz, Wege und Löschteiche |
+| **Tiere** | Aoife Sheehan (39) | Tierärztin für Großvieh | Tierrettung, Höfe, Almvieh |
+| **Strom und Energie** | Matthieu Leroux (33) | Ingenieur für das Stromnetz der Stadtwerke | Leitungen, Umspannwerk |
+| **Bahn** | Kenneth Fairweather (66) | Betriebsleiter Bahn | Bahnhof, Gleise, Oberleitung |
+| **Straßenbahn** | Gaétan Lapointe (64) | Betriebsleiter Straßenbahn | Unfälle mit der Straßenbahn, Fahrleitung, Bergung von Wagen |
+| **Seilbahn** | Orlaith Noonan (38) | Betriebsleiterin Seilbahn | Störung und Bergung an der Seilbahn |
+| **Abwasser und Kanal** | Aline Pothier (41) | Leitung Abwasser der Stadtwerke | Kanäle, Pumpwerke, Kläranlage, Stoffe im Abwasser |
+| **Fernwärme und Heizkraftwerk** | Damaris Desmarais (44) | Leitung Erzeugung der Stadtwerke | Heizkraftwerk, Fernwärmeleitungen, Übergabestationen |
+| **Lawinen** | Brian Power (54) | Leitung Bauhof, Mitglied der Lawinenkommission | Lawinen an Pässen, Seilbahn und Pisten |
+| **Denkmal und Kulturgut** | Carwyn Price (55) | Leitung Amt 63 Bauordnung und Denkmalschutz | Brände und Schäden an Kathedrale, Burg, Kloster und Altstadt; Bergung von Kulturgut |
+| **Alternative Antriebe** | Nerys Gwynne (48) | Betriebsleiterin Bus | Elektro- und andere Antriebe in Bussen und Fahrzeugen |
+| **Solaranlagen und Batteriespeicher** | Jeremy Laberge (46) | Elektromeister mit eigenem Solarbetrieb | Brände an Dächern mit Solaranlagen, Speicher in Häusern |
+| **Bergbau und Stollen** | Ewan Kincaid (27) | Bergwerksführer im Schaubergwerk Candlewick | Unfälle und Eingeschlossene im Stollen |
+| **Fels, Hang und Steinschlag** | Murielle Bourque (42) | Geologin mit eigenem Büro | Steinschlag, Muren, Hangrutsch an Pässen und Hängen |
+| **Motorsport** | Vito McGrath (51) | Rennleiter der Rennstrecke | Unfälle und Brände an der Rennstrecke, Rennkraftstoffe |
+| **Landwirtschaft** | Lorenz Wiegand (34) | Landwirt, Hofladen Wiegand | Silos, Güllegruben, Heubrände, große Tierbestände |
+| **Eis und Wasserrettung** | Gavin Hartley (46) | Schwimmmeister im Hallenbad | Einbruch ins Eis, Rettung aus Seen, Fluss und Kanal |
+
+**Kathleen Garrido (49), Apothekerin des Krankenhauses** — kennt jeden Stoff im Lager des Krankenhauses mit Namen und Nummer.
+
+**Matthis Giroux (46), Tragwerksplaner** — hat für fast jedes Dach der Altstadt die Schneelast gerechnet.
+
+**Aedd Lutz (51), Revierförster des Landes** — zeichnet im Herbst die Bäume im Schutzwald über den Pässen selbst aus.
+
+**Jeremy Laberge (46), Elektromeister mit Solarbetrieb** — hat die meisten Solaranlagen im Tal selbst aufs Dach gebracht und weiß, wo welche liegt.
+
+**Murielle Bourque (42), Geologin** — läuft jedes Frühjahr nach der Schneeschmelze die Hänge über den Passstraßen ab.
+
+**Vito McGrath (51), Rennleiter der Rennstrecke** — steht bei jedem Rennen auf dem Turm und kennt jede Kurve, in der es schon gebrannt hat.
 
 **Fachgruppe Drohne:** sechs Drohnenpiloten mit dem Drohnenkoffer des ELW 1 (Kapitel 5); Leitung **Bao Tran**, Vertretung **Yusuf Aydın**, dazu Clémence Fournier, Takumi Suzuki, Yusuf Aydın, Mila Horvat und Ellie Thornton. Im Einsatz sind sie allein für die Drohne zuständig.
 
@@ -748,7 +772,7 @@ Am HLF 20 gilt das Muster für alle: Die Bergsilhouette beginnt an der Tür der 
 | **Rot** | Zugführer und C-Dienst |
 | **Gelb** | B-Dienst |
 
-**Westen** tragen der **A-Dienst**, die **Fachberater der Wehr** (Kapitel 3, rot) und die **Einsatzabschnittsleiter** — diese nur, wenn sie nicht schon eine Funktion mit Koller haben. Die **Drohnenpiloten** tragen im Einsatz die graue Weste der Fachgruppe, weil sie dann allein für die Drohne zuständig sind; die Leitung der Fachgruppe trägt Dunkelblau. Von außen tragen nur **LNA und OrgL** eine Weste; die übrigen Fachleute von außen tragen keine Weste der Wehr.
+**Westen** tragen der **A-Dienst**, die **Fachberater** (Kapitel 3, rot) *(Entwurf)* und die **Einsatzabschnittsleiter** — diese nur, wenn sie nicht schon eine Funktion mit Koller haben. Die **Drohnenpiloten** tragen im Einsatz die graue Weste der Fachgruppe, weil sie dann allein für die Drohne zuständig sind; die Leitung der Fachgruppe trägt Dunkelblau. Von außen tragen nur **LNA und OrgL** eine Weste; die übrigen Fachleute von außen tragen keine Weste der Wehr, außer den Fachberatern *(Entwurf)*.
 
 ---
 
@@ -786,6 +810,84 @@ Die Wehren von Glenhaven, Neelville und Candlewick sind **eigene Wehren** mit ei
 **Alle Brandsicherheitswachen stellt die Wehr** — an Rennstrecke, Arena, Stadion, Heizkraftwerk und bei Veranstaltungen in der Stadt; eine eigene Werk- oder Betriebsfeuerwehr gibt es nicht.
 
 ---
+
+
+## 14 · Übungskalender *(Entwurf)*
+
+**Zweck:** die Übungsdienste der Hauptwache und die gemeinsamen Dienste beider Wachen vom 7. Dezember 2026 bis 31. Dezember 2027, nach den Formeln in Kapitel 11. An Feiertagen ist keine Übung. Was geübt wird und wer die Übung leitet, wird später festgelegt.
+
+| Datum | Tag | Dienst | Zeit | Ort | Übung |
+|---|---|---|---|---|---|
+| 08.12.2026 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 09.12.2026 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | wechselnd | *(offen)* |
+| 15.12.2026 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 22.12.2026 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 29.12.2026 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 05.01.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 12.01.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 13.01.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | wechselnd | *(offen)* |
+| 19.01.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 26.01.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 02.02.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 09.02.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 10.02.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | wechselnd | *(offen)* |
+| 16.02.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 23.02.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 02.03.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 09.03.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 10.03.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | wechselnd | *(offen)* |
+| 16.03.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 23.03.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 30.03.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 06.04.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 13.04.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 14.04.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | wechselnd | *(offen)* |
+| 20.04.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 27.04.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 04.05.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 11.05.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 12.05.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | wechselnd | *(offen)* |
+| 18.05.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 25.05.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 01.06.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 08.06.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 09.06.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | wechselnd | *(offen)* |
+| 15.06.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 22.06.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 29.06.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 06.07.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 13.07.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 14.07.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | wechselnd | *(offen)* |
+| 20.07.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 27.07.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 03.08.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 10.08.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 11.08.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | wechselnd | *(offen)* |
+| 17.08.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 24.08.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 31.08.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 07.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 08.09.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | wechselnd | *(offen)* |
+| 14.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 18.09.2027 | Samstag | Jahreshauptübung | 14:00 | wechselndes Objekt | *(offen)* |
+| 21.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 28.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 05.10.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 12.10.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 13.10.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | wechselnd | *(offen)* |
+| 19.10.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 26.10.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 02.11.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 09.11.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 10.11.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | wechselnd | *(offen)* |
+| 16.11.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 23.11.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 30.11.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 07.12.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 08.12.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | wechselnd | *(offen)* |
+| 14.12.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 21.12.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
+| 28.12.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | *(offen)* |
 
 ## Anhang · Grafikquellen
 

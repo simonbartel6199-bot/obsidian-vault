@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1127,
+ "naechste": 1133,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -2331,7 +2331,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Aoife Sheehan.md",
    "geburtsjahr": 1987,
    "zeit": null,
-   "rolle": "Tierärztin für Großvieh; Gehöfte",
+   "rolle": "Tierärztin für Großvieh; Tiere; Gehöfte",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -2351,7 +2351,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Arjun Gupta.md",
    "geburtsjahr": 1991,
    "zeit": null,
-   "rolle": "Löschmeister; seit 2017, 9 Jahre, AL·EX 015, Löschmeister, Truppführer, Gefahrstoffe, Fachberater Chemie und Gefahrstoff",
+   "rolle": "Löschmeister; seit 2017, 9 Jahre, AL·EX 015, Löschmeister, Truppführer, Gefahrstoffe",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -2891,7 +2891,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Carwyn Price.md",
    "geburtsjahr": 1971,
    "zeit": null,
-   "rolle": "63 Bauordnung und Denkmalschutz",
+   "rolle": "Denkmal und Kulturgut; 63 Bauordnung und Denkmalschutz",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -3931,7 +3931,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ewan Kincaid.md",
    "geburtsjahr": 1999,
    "zeit": null,
-   "rolle": "Bergwerksführer; Bergwerk",
+   "rolle": "Bergwerksführer; Bergbau und Stollen; Bergwerk",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -4431,7 +4431,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gavin Hartley.md",
    "geburtsjahr": 1980,
    "zeit": null,
-   "rolle": "Schwimmmeister im Hallenbad; Steinhäuser",
+   "rolle": "Schwimmmeister im Hallenbad; Eis und Wasserrettung; Steinhäuser",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -4451,7 +4451,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gaétan Lapointe.md",
    "geburtsjahr": 1962,
    "zeit": null,
-   "rolle": "Betriebsleiter Straßenbahn",
+   "rolle": "Straßenbahn; Betriebsleiter Straßenbahn",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -5811,7 +5811,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Kenneth Fairweather.md",
    "geburtsjahr": 1960,
    "zeit": null,
-   "rolle": "Betriebsleiter Bahn",
+   "rolle": "Bahn; Betriebsleiter Bahn",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -6321,7 +6321,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Lorenz Wiegand.md",
    "geburtsjahr": 1992,
    "zeit": null,
-   "rolle": "Hofladen Wiegand; Gildenmeister; Gehöfte",
+   "rolle": "Hofladen Wiegand; Gildenmeister; Landwirtschaft; Gehöfte",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -6882,7 +6882,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Matthieu Leroux.md",
    "geburtsjahr": 1993,
    "zeit": null,
-   "rolle": "Ingenieur bei den Stadtwerken; Netze; Gassen",
+   "rolle": "Ingenieur bei den Stadtwerken; Strom und Energie; Netze; Gassen",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -7323,7 +7323,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Nerys Gwynne.md",
    "geburtsjahr": 1978,
    "zeit": null,
-   "rolle": "Betriebsleiterin Bus",
+   "rolle": "Alternative Antriebe; Betriebsleiterin Bus",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -7553,7 +7553,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ondine Roussel.md",
    "geburtsjahr": 1979,
    "zeit": null,
-   "rolle": "seit 2006, AL·EX 019, Hauptfeuerwehrfrau, Truppführerin, Motorkettensäge, Fachberaterin Tiere",
+   "rolle": "seit 2006, AL·EX 019, Hauptfeuerwehrfrau, Truppführerin, Motorkettensäge",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -7583,7 +7583,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Orlaith Noonan.md",
    "geburtsjahr": 1988,
    "zeit": null,
-   "rolle": "Betriebsleiterin Seilbahn",
+   "rolle": "Seilbahn; Betriebsleiterin Seilbahn",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -8813,7 +8813,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Takumi Suzuki.md",
    "geburtsjahr": 1998,
    "zeit": null,
-   "rolle": "Löschmeister; seit 2018, 8 Jahre, AL·EX 019, Löschmeister, Truppführer, Absturzsicherung, Drohnenpilot, Motorkettensäge,",
+   "rolle": "Löschmeister; seit 2018, 8 Jahre, AL·EX 019, Löschmeister, Truppführer, Absturzsicherung, Drohnenpilot, Motorkettensäge",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -10416,7 +10416,7 @@
    "geburtsjahr": 1976,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Leitung Netze; Netze"
+   "rolle": "Wasser und Hochwasser; Leitung Netze; Netze"
   },
   {
    "id": "FB-P-01042",
@@ -10426,7 +10426,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Leitung Erzeugung; Erzeugung"
+   "rolle": "Fernwärme und Heizkraftwerk; Leitung Erzeugung; Erzeugung"
   },
   {
    "id": "FB-P-01043",
@@ -10446,7 +10446,7 @@
    "geburtsjahr": 1985,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Leitung Abwasser; Abwasser"
+   "rolle": "Abwasser und Kanal; Leitung Abwasser; Abwasser"
   },
   {
    "id": "FB-P-01045",
@@ -10456,7 +10456,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Leitung Bauhof; Bauhof"
+   "rolle": "Lawinen; Leitung Bauhof; Bauhof"
   },
   {
    "id": "FB-P-01046",
@@ -11273,6 +11273,66 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Schiedsmann"
+  },
+  {
+   "id": "FB-P-01127",
+   "seit": "2026-12-06",
+   "name": "Kathleen Garrido",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Kathleen Garrido.md",
+   "geburtsjahr": 1977,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Chemie und Gefahrstoffe; Apothekerin des Krankenhauses"
+  },
+  {
+   "id": "FB-P-01128",
+   "seit": "2026-12-06",
+   "name": "Matthis Giroux",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Matthis Giroux.md",
+   "geburtsjahr": 1980,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bau und Statik; Tragwerksplaner"
+  },
+  {
+   "id": "FB-P-01129",
+   "seit": "2026-12-06",
+   "name": "Aedd Lutz",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Aedd Lutz.md",
+   "geburtsjahr": 1975,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Forst und Wald; Revierförster des Landes"
+  },
+  {
+   "id": "FB-P-01130",
+   "seit": "2026-12-06",
+   "name": "Jeremy Laberge",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Jeremy Laberge.md",
+   "geburtsjahr": 1980,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Solaranlagen und Batteriespeicher; Elektromeister mit Solarbetrieb"
+  },
+  {
+   "id": "FB-P-01131",
+   "seit": "2026-12-06",
+   "name": "Murielle Bourque",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Murielle Bourque.md",
+   "geburtsjahr": 1984,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fels, Hang und Steinschlag; Geologin"
+  },
+  {
+   "id": "FB-P-01132",
+   "seit": "2026-12-06",
+   "name": "Vito McGrath",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Vito McGrath.md",
+   "geburtsjahr": 1975,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Motorsport; Rennleiter der Rennstrecke"
   }
  ],
  "weltjahr": 2026,

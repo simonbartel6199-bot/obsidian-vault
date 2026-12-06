@@ -7,7 +7,7 @@ aliases: ["FB-P-00632"]
 alter: 34
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine", "Viertelband_Nord"]
+quelle: ["Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine", "Organisationsband_Feuerwehr", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Lorenz Wiegand
@@ -15,11 +15,13 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-34 Jahre · Hofladen Wiegand · Gildenmeister · Gehöfte · Unterstadt
+34 Jahre · Hofladen Wiegand · Gildenmeister · Landwirtschaft · Gehöfte · Unterstadt
 
 ## Stichworte
 - Gildenmeister der Ehrbaren Käsergilde vom Tal; hat den Hof der Eltern übernommen, melkt zwanzig Kühe und macht in der alten Milchkammer Käse, darunter einen harten Bergkäse, der zwei Winter im Keller reift
 - Liefert an die Burgschenke, das Wirtshaus und an den Käsestand in der Arena
+- Landwirt, Hofladen Wiegand
+- Silos, Güllegruben, Heubrände, große Tierbestände
 
 ## Verbunden mit
 - [[Unterstadt]]
@@ -27,4 +29,5 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]
 - [[Buch_der_kleinen_Vereine#Käsergilde vom Tal]]
+- [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]
 - [[Viertelband_Nord#13 · Menschen]]

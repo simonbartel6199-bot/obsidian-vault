@@ -39,6 +39,9 @@ ORG_ROLLE = [
 def orgs_von(p):
     """Organisationen einer Person (Eintrag aus personen.json)."""
     out = []
+    # Fachberater kommen von außerhalb der Wehr (Organisationsband Feuerwehr Kap. 3)
+    if p['band'] == 'Organisationsband_Feuerwehr' and p.get('abschnitt') == 'Fachberater und Fachgruppen' and p.get('art') != 'liste':
+        return out
     if p['band'] in ORG_BAND:
         out.append(ORG_BAND[p['band']])
     kap = p['kopf'][1] if len(p.get('kopf', [])) > 1 else ''

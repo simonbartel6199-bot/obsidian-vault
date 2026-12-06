@@ -134,7 +134,7 @@ Rein ehrenamtliche Freiwillige Feuerwehr mit zwei Wachen, ohne Hauptamtliche; Tr
 - [[Gonçalo Rocha]] (41) · Löschmeister
 - [[Annunziata Rossi]] (74) · Schwiegermutter von Giulia Rossi, Löschmeisterin a. D
 - [[Giulia Rossi]] (48) · Hauptlöschmeisterin
-- [[Ondine Roussel]] (47) · seit 2006, AL·EX 019, Hauptfeuerwehrfrau, Truppführerin, Motorkettensäge, Fachberaterin Tiere
+- [[Ondine Roussel]] (47) · seit 2006, AL·EX 019, Hauptfeuerwehrfrau, Truppführerin, Motorkettensäge
 - [[Kiana Saleh]] (33) · Brandmeisterin
 - [[Bente Sandberg]] (41) · seit 2012, AL·EX 015, Hauptfeuerwehrfrau, Truppführerin, Motorkettensäge
 - [[Yuki Sato]] (26) · Hauptfeuerwehrfrau
@@ -173,6 +173,7 @@ Rein ehrenamtliche Freiwillige Feuerwehr mit zwei Wachen, ohne Hauptamtliche; Tr
   - [[Organisationsband_Feuerwehr#11 · Kultur und Traditionen]]
   - [[Organisationsband_Feuerwehr#12 · Kennzeichnung und Erscheinungsbild]]
   - [[Organisationsband_Feuerwehr#13 · Verhältnis zu anderen Organisationen]]
+  - [[Organisationsband_Feuerwehr#14 · Übungskalender]]
   - [[Organisationsband_Feuerwehr#Anhang · Grafikquellen]]
 - [[Personenband_Feuerwehr]]
 - [[Fuhrparkdokument_Feuerwehr]]

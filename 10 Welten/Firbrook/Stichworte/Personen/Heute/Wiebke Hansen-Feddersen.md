@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-35 Jahre · Löschmeisterin · . Seit 2016 dabei, 10 Jahre, mit 25 nach einem Waldbrand in ihrem Revier, AL·EX 019 · Löschmeisterin, Truppführerin, Motorkettensäge, Fachberaterin Forst und Wald · Gartenfeld, Freiwillige Feuerwehr der Stadt
+35 Jahre · Löschmeisterin · . Seit 2016 dabei, 10 Jahre, mit 25 nach einem Waldbrand in ihrem Revier, AL·EX 019 · Löschmeisterin, Truppführerin, Motorkettensäge · Gartenfeld, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - Truppführerin
@@ -23,6 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Mittelgroß und drahtig, wettergebräuntes Gesicht mit Lachfalten, dunkelblonde Haare zum langen Zopf, eine wetterfeste Jacke zu jeder Jahreszeit
 - Försterin im Stadtwald, verheiratet, zwei Kinder, wohnt in Gartenfeld
 - Kennt jeden Waldweg und jeden Löschteich im Tal
+- Expertin der Wehr für Forst und Wald; leitet im Jahreslauf die Übungen zu Waldbrand und Sturmholz. *(Entwurf)*
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Freiwillige Feuerwehr der Stadt]]

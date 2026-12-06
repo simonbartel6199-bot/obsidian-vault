@@ -7,7 +7,7 @@ aliases: ["FB-P-00581"]
 alter: 66
 viertel: []
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
-quelle: ["Themenband_Nahverkehr"]
+quelle: ["Organisationsband_Feuerwehr", "Themenband_Nahverkehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Kenneth Fairweather
@@ -15,13 +15,16 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-66 Jahre · Betriebsleiter Bahn · Firbrooker Verkehrsbetriebe
+66 Jahre · Bahn · Betriebsleiter Bahn · Firbrooker Verkehrsbetriebe
 
 ## Stichworte
+- Betriebsleiter Bahn
+- Bahnhof, Gleise, Oberleitung
 - war Lokführer und fährt zu Weihnachten noch selbst einen Zug
 
 ## Verbunden mit
 - [[Firbrooker Verkehrsbetriebe]]
 
 ## Fundstellen
+- [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]
 - [[Themenband_Nahverkehr#2 · Die Verkehrsbetriebe]]

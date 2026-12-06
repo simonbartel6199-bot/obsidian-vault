@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-26 Jahre · Brandmeisterin · Netze · Gruppenführerin. Seit 2016 dabei, 10 Jahre, mit 16 nach einem Tag der offenen Tür, Stufe 1, AL·EX 015 · Brandmeisterin, Motorkettensäge, Fachberaterin Strom und Energie · Kirchacker, Freiwillige Feuerwehr der Stadt, Stadtwerke
+26 Jahre · Brandmeisterin · Netze · Gruppenführerin. Seit 2016 dabei, 10 Jahre, mit 16 nach einem Tag der offenen Tür, Stufe 1, AL·EX 015 · Brandmeisterin, Motorkettensäge · Kirchacker, Freiwillige Feuerwehr der Stadt, Stadtwerke
 
 ## Stichworte
 - Gruppenführerin
@@ -25,6 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sehr groß und schlank, kantiges Gesicht mit hohen Wangenknochen, dunkelblonde Haare kurz geschnitten, an den Händen kleine Brandflecken vom Löten
 - Elektrikerin bei den Stadtwerken, ledig, wohnt in Kirchacker
 - Hat beim Gruppenführerlehrgang jede Prüfung bestanden und sich auf dem Heimweg verfahren
+- Expertin der Wehr für Strom und Energie; leitet im Jahreslauf die Übungen an Leitungen und elektrischen Anlagen. *(Entwurf)*
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke]]
