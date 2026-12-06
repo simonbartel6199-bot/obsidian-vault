@@ -368,4 +368,38 @@ Beim Weihnachtsessen werden die **Dienstjubiläen** nach 10, 25 und 40 Jahren ge
 
 Über alle Bereiche hinweg duzt man sich, vom Lader bis zur Geschäftsführerin. Die Bereiche necken sich gern: Die Netze heißen bei den anderen die Lichtmacher, der Bauhof die Schneeschieber.
 
-## 12–13 · weitere Kapitel nach dem Leitfaden Organisationsband *(offen)*
+## 12 · Kennzeichnung und Erscheinungsbild *(Entwurf)*
+
+### Fahrzeuge
+
+| Element | Ausführung |
+|---|---|
+| **Grundfarbe** | Kommunalorange RAL 2011 Tieforange, Aufbauten und Fahrerhäuser gleich |
+| **Reflexmarkierung** | Konturmarkierung rundum aus retroreflektierender Folie; an Front und Heck der Winterdienst-, Kehr- und Müllfahrzeuge rot-weiße Warnmarkierung |
+| **Sondersignal** | orangefarbene Rundumkennleuchten (gelbes Blinklicht) auf dem Dach, bei Müll- und Kehrfahrzeugen zusätzlich am Heck; Arbeitsscheinwerfer für den Winterdienst |
+| **Schriftzug** | „Stadtwerke Firbrook“ in Tannengrün #1e4d2b an beiden Türen, darunter der Bereich (Netze, Erzeugung, Entsorgung, Abwasser, Bauhof) in kleinerer Schrift |
+| **Stadtfarben** | Das Stadtwappen vor dem Schriftzug; eine Zierlinie in Lärchengold #c9a227 unter dem Schriftzug über die ganze Fahrzeuglänge |
+| **Kennung** | SW 1 bis SW 52, klein am Heck und auf dem Dach |
+| **Traditionsfahrzeug** | Der Müllwagen von 1952 behält seinen alten Anstrich in Tannengrün mit goldener Schrift. |
+
+### Arbeitskleidung
+
+| Element | Ausführung |
+|---|---|
+| **Warnschutz** | Warnkleidung in fluoreszierendem Orange nach EN ISO 20471, Klasse 3 im Straßendienst, sonst Klasse 2, mit silbernen Reflexstreifen |
+| **Stadtfarben** | Schulterpartie und Kragen in Tannengrün; das Wappen auf der linken Brust, darunter „Stadtwerke Firbrook“ in Lärchengold |
+| **Winter** | Wetterschutzjacke und Latzhose in Orange mit Fleecefutter, Wintermütze in Tannengrün |
+| **Schutzausrüstung** | Helm, Sicherheitsschuhe S3, Gehörschutz; Elektrofachkräfte zusätzlich Störlichtbogen-Schutzkleidung; Kanal und Kläranlage mit Gaswarngerät und Auffanggurt |
+| **Kundenservice und Verwaltung** | eigene Kleidung; bei Terminen draußen eine orange Warnweste mit Wappen |
+
+### Woran man Funktionen erkennt
+
+| Funktion | Erkennungszeichen |
+|---|---|
+| **Leitung und Meister** | weißer Helm; Funktion auf dem Namensschild |
+| **Mitarbeitende** | orangefarbener Helm; Namensschild auf der Brust |
+| **Auszubildende** | orangefarbener Helm mit grünem Streifen |
+| **Lawinendienst** | Weste mit der Aufschrift „Lawinendienst“ auf dem Rücken |
+| **Bereitschaft** | Bereitschaftstasche und das Bereitschaftstelefon |
+
+## 13 · weiteres Kapitel nach dem Leitfaden Organisationsband *(offen)*
