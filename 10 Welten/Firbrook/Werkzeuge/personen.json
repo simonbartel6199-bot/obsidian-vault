@@ -14246,6 +14246,34 @@
   "art": "prosa"
  },
  {
+  "name": "Marc Cook",
+  "alter": 55,
+  "rolle": "Leiter der Volkshochschule",
+  "text": "kam aus Kanada als Lehrer für Englisch und hat in seinem ersten Winter im Tal selbst einen Kurs in Gälisch belegt. Sitzt in der alten Zunftstube unter dem Schild mit dem Maultier und hängt an jedes neue Programmheft eine Seite mit einer Sage aus dem Tal.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "6 · Volkshochschule *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "6 · Volkshochschule *(Entwurf)*"
+  ],
+  "zeile": 188,
+  "art": "prosa"
+ },
+ {
+  "name": "Valerie Thibault",
+  "alter": 39,
+  "rolle": "Programmplanerin",
+  "text": "stellt zweimal im Jahr das Programm zusammen und fragt dafür in jedem Viertel nach, was die Leute lernen wollen. Hat den Kurs „Lesen der alten Hausinschriften“ eingeführt, der jedes Semester als Erster voll ist.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "6 · Volkshochschule *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "6 · Volkshochschule *(Entwurf)*"
+  ],
+  "zeile": 189,
+  "art": "prosa"
+ },
+ {
   "name": "Anatolius O'Donnell",
   "alter": 63,
   "rolle": "Dompropst",

@@ -36,3 +36,5 @@ einer der kleinen Plätze im Nordosten, zum Burghügel hin, nach Fürstin Lituma
   - [[Stadtbuch#Im Jahreslauf]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
+- [[Themenband_Bildung]]
+  - [[Themenband_Bildung#6 · Volkshochschule]]

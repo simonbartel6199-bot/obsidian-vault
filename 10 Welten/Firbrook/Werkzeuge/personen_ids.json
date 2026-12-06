@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1092,
+ "naechste": 1094,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -10922,6 +10922,26 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Spiritual der Isla-Hochschule"
+  },
+  {
+   "id": "FB-P-01092",
+   "seit": "2026-12-06",
+   "name": "Marc Cook",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Marc Cook.md",
+   "geburtsjahr": 1971,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Leiter der Volkshochschule"
+  },
+  {
+   "id": "FB-P-01093",
+   "seit": "2026-12-06",
+   "name": "Valerie Thibault",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Valerie Thibault.md",
+   "geburtsjahr": 1987,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Programmplanerin"
   }
  ],
  "weltjahr": 2026,

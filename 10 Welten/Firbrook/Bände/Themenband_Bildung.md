@@ -174,9 +174,31 @@
 
 **Wann es voll ist.** Mit Beginn der Semester im Oktober und April; morgens vor den Vorlesungen in der Kollegskapelle und mittags in der Great Hall. Alle 350 sind nie zugleich da: Nicht jeder Tag ist ein Vorlesungstag, manches läuft aus der Ferne, und nicht jeder kommt zu jeder Vorlesung; so reichen die Plätze an den Langtischen. Zu den Semesterferien wird es im Hof still.
 
-## 6 · Volkshochschule
+## 6 · Volkshochschule *(Entwurf)*
 
-*(folgt)*
+| Feld | Angabe |
+|---|---|
+| **Träger** | die Stadt, Amt 40 |
+| **Liegenschaft** | das alte Zunfthaus der Säumer, Litumaraplatz 6, Neustadt (GF ST-19) |
+| **Angebot** | rund 400 Kurse im Jahr mit rund 5.000 Anmeldungen |
+| **Beschäftigte** | rund 8 fest angestellt, dazu rund 150 Kursleiterinnen und Kursleiter aus dem Tal |
+| **Für wen** | alle Erwachsenen im Tal, manche Kurse auch für Kinder und Jugendliche |
+
+**Leitung:**
+- **Marc Cook (55), Leiter der Volkshochschule** — kam aus Kanada als Lehrer für Englisch und hat in seinem ersten Winter im Tal selbst einen Kurs in Gälisch belegt. Sitzt in der alten Zunftstube unter dem Schild mit dem Maultier und hängt an jedes neue Programmheft eine Seite mit einer Sage aus dem Tal.
+- **Valerie Thibault (39), Programmplanerin** — stellt zweimal im Jahr das Programm zusammen und fragt dafür in jedem Viertel nach, was die Leute lernen wollen. Hat den Kurs „Lesen der alten Hausinschriften“ eingeführt, der jedes Semester als Erster voll ist.
+
+**Geschichte.** Um 1460 kaufen die Säumer das Steinhaus als ihr erstes Zunfthaus; um 1590 setzen sie das Fachwerkgeschoss auf, 1618 ziehen sie ins neue Haus am Markt, und das alte geht an die Weberzunft. 1923 geben Lehrer der Isla-Hochschule hier Abendkurse für Arbeiter; daraus ist die Volkshochschule gewachsen. In der alten Zunftstube hängt bis heute der Zunftschild mit dem Maultier (GF ST-19).
+
+**Das Programm.**
+- **Sprachen:** Gälisch mit der Gälischen Gesellschaft; Schwedisch, Norwegisch und Dänisch mit dem Norden-Verein der Fischerwiek (Buch der kleinen Vereine); Englisch, Französisch und Deutsch für alle, die neu ins Tal kommen.
+- **Das Tal:** Lesen der alten Hausinschriften, Geschichte des Tals mit Lehrenden der Isla-Hochschule, Führungen zu den Orten der Sagen.
+- **Handwerk und Küche:** Kränze binden, Brot backen, Einkochen, Schnitzen, Bleiglas; zum Teil mit den Landfrauen und den Werkstätten in der Stadt.
+- **Gesundheit und Bewegung:** Yoga, Rückenschule, Erste Hilfe mit dem Rettungsdienst.
+- **Berg und Winter:** Lawinenkunde und Verhalten im Gebirge, Skitourengrundkurs.
+- **Beruf:** Computerkurse, Buchhaltung, Vorbereitung auf Prüfungen.
+
+**Wann es voll ist.** Im Herbst- und im Frühjahrssemester an den Abenden unter der Woche. Im Winter sind die Kurse am vollsten, wenn draußen früh Dunkel ist; im Advent kommen die Kränze und das Backen dazu.
 
 ## 7 · Musikschule
 

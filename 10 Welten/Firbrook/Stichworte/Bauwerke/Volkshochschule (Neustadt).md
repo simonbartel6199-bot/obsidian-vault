@@ -40,6 +40,8 @@ Baujahre um 1460, Fachwerkgeschoss um 1590 · Steinhaus mit Fachwerkobergeschoss
   - [[Gebaeudefuehrer#ST-19 · Volkshochschule · C]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Bildung und Kultur]]
+- [[Themenband_Bildung]]
+  - [[Themenband_Bildung#6 · Volkshochschule]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Altstadt#Adressen]]
