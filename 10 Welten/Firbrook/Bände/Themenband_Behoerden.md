@@ -133,7 +133,7 @@
 
 **Was das bedeutet:** Das Gesundheitsamt sieht man selten; man merkt es, wenn das Wasser sauber ist und im Krankenhaus keine Keime die Station schließen.
 
-## 9 · Bund *(Entwurf)*
+## 9 · Bund
 
 | Behörde | Lage | Was sie für das Tal tut |
 |---|---|---|
@@ -142,3 +142,13 @@
 | **Lawinenwarndienst** des Landes | außerhalb des Tals | Lawinenlagebericht für das Gebirge; die Lawinenkommission der Stadt entscheidet danach vor Ort (Organisationsband Stadtverwaltung, Organisationsband Stadtwerke) |
 
 **Was das bedeutet:** Vom Bund sieht man im Tal wenig: die Bundespolizei am Bahnhof, wenn Derby ist, die Warnungen im Radio und den Lawinenbericht am Aushang der Talstation.
+
+## 10 · Was quer liegt *(Entwurf)*
+
+**Die Stadt trägt fast alles selbst.** Weil über ihr kein Kreis steht, sitzen Jugendamt, Sozialamt, Gesundheitsamt, Ausländerbehörde und Zulassung in der Stadtverwaltung an der Ategnatastraße, dazu der Nationalpark. Von außerhalb kommen Gericht, Finanzamt, Arbeitsagentur und die Behörden von Land und Bund.
+
+**Der Notruf geht hinaus, die Hilfe kommt aus dem Tal.** Die Leitstelle sitzt außerhalb und alarmiert Feuerwehr und Rettungsdienst des Tals; die Fachberater, die sie auf Anforderung ruft, arbeiten bei Stadtwerken, Verkehrsbetrieben, Stadtverwaltung, auf den Höfen und an der Rennstrecke (Organisationsband Feuerwehr Kap. 3).
+
+**Dieselben Leute in zwei Rollen.** Brian Power leitet den Bauhof und sitzt in der Lawinenkommission; Ina James, Aline Pothier und Damaris Desmarais führen ihre Bereiche bei den Stadtwerken und beraten die Feuerwehr; Wiebke Hansen-Feddersen betreut den Stadtwald und übt mit der Wehr den Waldbrand.
+
+**Überschneidungen mit anderen Bänden.** Die Ämter der Stadt stehen im Organisationsband Stadtverwaltung, die Polizeiinspektion im Organisationsband Polizei *(vorgemerkt)*, Feuerwehr und Rettungsdienst in ihren Organisationsbänden, Straßen und Winterdienst im Themenband Infrastruktur und im Organisationsband Stadtwerke, der Nationalpark auch im Natur- und Klimaband und im Geschichtsbuch.
