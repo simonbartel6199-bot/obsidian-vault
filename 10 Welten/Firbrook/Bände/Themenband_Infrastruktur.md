@@ -98,3 +98,37 @@ Der Dampf treibt im Maschinenhaus die Turbine; neben ihr steht, grün gestrichen
 **Über das Jahr.** Im Winter läuft das Heizkraftwerk mit allen Kesseln, weil die Stadt Wärme braucht, und der Strom reicht dann für das Tal und mehr. Im Sommer läuft vor allem Kessel 1; die Wasserkraft hat nach der Schneeschmelze ihre beste Zeit, und über das Umspannwerk kommt dazu, was fehlt. Der Advent ist die Zeit mit dem meisten Licht und dem höchsten Verbrauch.
 
 **Was daraus folgt.** Das Tal macht seinen Strom zum größten Teil selbst und vor allem dann, wenn es ihn am meisten braucht: im Winter, wenn die Pässe zu sein können.
+
+---
+
+## 4 · Fernwärme *(Entwurf)*
+
+| Feld | Angabe |
+|---|---|
+| **Erzeugung** | Heizkraftwerk an der Isabeaustraße 31 (ST-45), Abwärme aus der Stromerzeugung; dazu Thermalwasser aus einer Bohrung auf dem Gelände |
+| **Netz** | vom Schieberhaus am Kesselhaus unterirdisch in die Stadt, als gedämmte Doppelleitung mit Vorlauf und Rücklauf |
+| **Angeschlossen** | die großen Häuser der Stadt und viele Wohnhäuser in allen Vierteln (Tabelle unten) |
+| **Daneben** | Holz- und Kachelöfen in den Steinhäusern und Cottages, Wärmepumpen an freistehenden Häusern, Kamine in den Dörfern |
+| **Träger** | Stadtwerke, Bereich Erzeugung (Heizkraftwerk) und Bereich Netze (Leitungen) |
+
+**Woher die Wärme kommt.** Seit dem Umbau von 1968 nutzt das Heizkraftwerk die Wärme, die bei der Stromerzeugung anfällt: Der Dampf gibt nach der Turbine seine Wärme an das Wasser im Fernwärmenetz ab. An den kältesten Tagen hilft der Gaskessel nach. Seit einigen Jahren holt eine **Geothermiebohrung** auf dem Gelände warmes Thermalwasser aus der Tiefe; es wärmt das Wasser vor, das aus der Stadt zurückkommt, und spart so Brennstoff. Die Bohrung ist klein, aber sie ist der Anfang dessen, worüber im Stadtrat beim Kohleausstieg gestritten wird (Kapitel 3).
+
+**Das Netz.** Die Leitungen verlassen das Gelände unter dem kleinen Schieberhaus aus Backstein neben dem Kesselhaus (Gebäudeführer ST-45). Von dort laufen sie als gedämmte Doppelleitung, ein Rohr hin, eines zurück, unter der Isabeaustraße in die Stadt und weiter unter den Hauptstraßen. Im Winter geht das Wasser mit über 100 °C hinaus und kommt mit rund 55 °C zurück, im Sommer, wenn nur noch warmes Wasser gebraucht wird, deutlich kühler. In jedem angeschlossenen Haus sitzt im Keller eine Übergabestation, die die Wärme ans Haus abgibt. Wo eine Leitung unter der Straße liegt, taut der Schnee darüber zuerst; im Winter sieht man den Verlauf an den nassen Streifen auf dem Pflaster.
+
+**Wer angeschlossen ist.**
+
+| Viertel | Angeschlossen | Daneben |
+|---|---|---|
+| **Altstadt** (Neustadt) | die Häuser an den Hauptstraßen | — |
+| **Gartenfeld** | Bahnhofsviertel und Kanalviertel, Reihen- und Doppelhäuser | Holzöfen; Wärmepumpen an den freistehenden Häusern |
+| **Unterstadt** (Viertel Nord) | Arena, Bäder, Polizeiinspektion, Schule und die Häuser | Holz- oder Kachelofen in fast jedem Steinhaus; die Gehöfte heizen mit Holz aus dem eigenen Wäldchen |
+| **Klosterbrunn** (Viertel Nordwest) | Krankenhaus, Stadtverwaltung, Kuranlage und die Cottages | Holz- oder Kachelofen in fast jedem Cottage |
+| **Kirchacker** (Viertel Ost) | Hauptwache, Versorgungszentrum, Pflegeheim, Schule, Stadion und die Fachwerkhäuser innerhalb des Rings | Holz aus den Wäldchen in den Holzhäusern draußen |
+| **Fischerwiek** (Viertel West) | Sveinssonstraße und Schulzentrum | Holzöfen und Wärmepumpen in der Bunten Reihe und der Altwiek |
+| **Dörfer** | — | Holz; in Glenhaven hat jedes Haus seinen Kamin aus Feldstein |
+
+Dazu heizt das Heizkraftwerk den Bahnhof (Gebäudeführer ST-45).
+
+**Über das Jahr.** Im Herbst, wenn die Nächte kalt werden, fahren die Stadtwerke das Netz hoch; im Winter laufen alle Kessel, und an den kältesten Tagen ist das Netz voll ausgelastet. Im Sommer liefert es nur noch warmes Wasser, und die Stadtwerke nutzen die ruhigen Wochen, um Leitungen zu prüfen und auszutauschen. Im Advent, wenn Hotels, Gasthäuser und Geschäfte bis spät offen sind, ist der Bedarf am höchsten.
+
+**Was daraus folgt.** Wer in Firbrook an der Fernwärme hängt, hat es warm, ohne einen Ofen anzuheizen, und trotzdem steht im Winter über vielen Dächern Rauch: Der Ofen gehört zum Haus, auch wenn die Heizung läuft.

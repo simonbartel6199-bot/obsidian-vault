@@ -59,5 +59,7 @@ Dahinter die Cottages bis an den Stadtrand mit Wiesen und Wäldchen.
   - [[Stadtband#Klosterbrunn]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Bebauung]]
+- [[Themenband_Infrastruktur]]
+  - [[Themenband_Infrastruktur#4 · Fernwärme]]
 - [[Viertelband_West]]
   - [[Viertelband_West#Die Bebauung]]

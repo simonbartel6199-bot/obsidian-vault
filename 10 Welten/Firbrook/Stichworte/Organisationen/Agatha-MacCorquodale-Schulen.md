@@ -111,6 +111,8 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
   - [[Terminregister#Wöchentlich]]
   - [[Terminregister#Advent und Weihnachten]]
   - [[Terminregister#Frühling]]
+- [[Themenband_Infrastruktur]]
+  - [[Themenband_Infrastruktur#4 · Fernwärme]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
   - [[Themenband_Nahverkehr#Linie 2 an einem Sommermorgen]]
