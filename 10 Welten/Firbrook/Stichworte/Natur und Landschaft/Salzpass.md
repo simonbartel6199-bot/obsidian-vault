@@ -62,6 +62,7 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - [[Geschichtsbuch#Die Lawine am Hospiz (1478)]]
   - … und 3 weitere Abschnitte
 - [[Organisationsband_Polizei]]
+  - [[Organisationsband_Polizei#Um 250 v. Chr. bis 1049 · Säumer, Fürsten und Wergeld]]
   - [[Organisationsband_Polizei#1049 bis 1290 · Burgmannen und Ordensritter]]
 - [[Organisationsband_Stadtwerke]]
   - [[Organisationsband_Stadtwerke#6 · Personal]]

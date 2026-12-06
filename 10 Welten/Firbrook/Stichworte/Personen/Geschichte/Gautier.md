@@ -4,9 +4,9 @@ dokumentart: abgeleitet
 id: FB-P-00093
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00093"]
-zeit:
-organisation: []
-quelle: ["Geschichtsbuch"]
+zeit: "1463–1463 (Jahreszahlen in den Fundstellen)"
+organisation: ["[[Polizeiinspektion]]"]
+quelle: ["Geschichtsbuch", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Gautier
@@ -18,9 +18,11 @@ Angeführt werden sie von Gautier, einem Kaufmann aus einer alten normannischen 
 
 ## Stichworte
 - Angeführt werden sie von Gautier, einem Kaufmann aus einer alten normannischen Familie, und Isobel, der Meisterin der Weberzunft, einer Ategnatoi aus der Unterstadt.
+- 1463 · Der Zunftaufstand. Die Zünfte unter dem Kaufmann Gautier und der Webermeisterin Isobel fordern die Hälfte der Ratssitze, und der Rat ruft die Stadtwache.
 
 ## Verbunden mit
-- [[Isobel]] · [[Unterstadt]]
+- [[Polizeiinspektion]] · [[Isobel]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Die Zünfte und der Aufstand (1458 und 1463)]]
+- [[Organisationsband_Polizei#1290 bis 1848 · Die Wache des Rats]]

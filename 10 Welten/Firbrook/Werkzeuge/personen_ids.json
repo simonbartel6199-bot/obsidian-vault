@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1135,
+ "naechste": 1142,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -167,7 +167,7 @@
    "name": "Alun",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Alun.md",
    "geburtsjahr": null,
-   "zeit": "1446–1446 (Jahreszahlen in den Fundstellen)",
+   "zeit": "1446–1506 (Jahreszahlen in den Fundstellen)",
    "rolle": "Im Jahr 1446 verleiht Fürstin Rhiannon dem Ölsieder Alun ein Privileg: Er darf das Steinöl sieden, reinigen und unter de",
    "status": "aktiv",
    "seit": "2026-12-03"
@@ -177,7 +177,7 @@
    "name": "Ambroise",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Ambroise.md",
    "geburtsjahr": null,
-   "zeit": null,
+   "zeit": "1506–1506 (Jahreszahlen in den Fundstellen)",
    "rolle": "Der Händler Ambroise und drei Helfer strecken es mit Pech und Tran und verkaufen es als echtes Steinöl über die Pässe.",
    "status": "aktiv",
    "seit": "2026-12-03"
@@ -347,7 +347,7 @@
    "name": "Bruder Baudri",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Bruder Baudri.md",
    "geburtsjahr": null,
-   "zeit": "1170–1170 (Jahreszahlen in den Fundstellen)",
+   "zeit": "1170–1261 (Jahreszahlen in den Fundstellen)",
    "rolle": "Um 1170 kommt Bruder Baudri über den Pilgrims Pass, ein Ritter des Ordens des heiligen Johannes, der Pilger und Kranke p",
    "status": "aktiv",
    "seit": "2026-12-03"
@@ -867,7 +867,7 @@
    "name": "Fürst Rhodri",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Fürst Rhodri.md",
    "geburtsjahr": null,
-   "zeit": null,
+   "zeit": "1312–1316 (Jahreszahlen in den Fundstellen)",
    "rolle": "Fürst Rhodri braucht Geld für seine Burg und verdoppelt den Zoll an den Pässen.",
    "status": "aktiv",
    "seit": "2026-12-03"
@@ -877,7 +877,7 @@
    "name": "Fürst Rhydian",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Fürst Rhydian.md",
    "geburtsjahr": null,
-   "zeit": null,
+   "zeit": "1724–1724 (Jahreszahlen in den Fundstellen)",
    "rolle": "Fürst Rhydian liebt Feste, Jagden und neue Säle.",
    "status": "aktiv",
    "seit": "2026-12-03"
@@ -927,7 +927,7 @@
    "name": "Gautier",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Gautier.md",
    "geburtsjahr": null,
-   "zeit": null,
+   "zeit": "1463–1463 (Jahreszahlen in den Fundstellen)",
    "rolle": "Angeführt werden sie von Gautier, einem Kaufmann aus einer alten normannischen Familie, und Isobel, der Meisterin der We",
    "status": "aktiv",
    "seit": "2026-12-03"
@@ -1108,7 +1108,7 @@
    "name": "Herluin",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Herluin.md",
    "geburtsjahr": null,
-   "zeit": "1253–1253 (Jahreszahlen in den Fundstellen)",
+   "zeit": "1170–1261 (Jahreszahlen in den Fundstellen)",
    "rolle": "Zum ersten Mal ziehen Ritter aus allen drei Lagern gemeinsam aus: Kesselritter, Ritter aus dem Haus des Néel, Burgmannen",
    "status": "aktiv",
    "seit": "2026-12-03"
@@ -1329,7 +1329,7 @@
    "name": "Lucterios",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Lucterios.md",
    "geburtsjahr": null,
-   "zeit": null,
+   "zeit": "1170–1261 (Jahreszahlen in den Fundstellen)",
    "rolle": "Lucterios, den die Normannen le Loup nennen, den Wolf, ist ein Kesselritter, der seinen Hof verspielt hat.",
    "status": "aktiv",
    "seit": "2026-12-03"
@@ -1339,7 +1339,7 @@
    "name": "Ludwig Hartmann",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Ludwig Hartmann.md",
    "geburtsjahr": null,
-   "zeit": "1969–1969 (Jahreszahlen in den Fundstellen)",
+   "zeit": "1969–1971 (Jahreszahlen in den Fundstellen)",
    "rolle": "Im Jahr 1969 will der Club unter seinem Präsidenten, dem Unternehmer Ludwig Hartmann, sie groß ausbauen: ein Fahrerlager",
    "status": "aktiv",
    "seit": "2026-12-03"
@@ -1399,7 +1399,7 @@
    "name": "Mathieu",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Mathieu.md",
    "geburtsjahr": null,
-   "zeit": null,
+   "zeit": "1591–1597 (Jahreszahlen in den Fundstellen)",
    "rolle": "Richter Mathieu, aus einer normannischen Familie des Vorlands, findet ihn in den Frauen, die Kräuter kennen, Kinder hole",
    "status": "aktiv",
    "seit": "2026-12-03"
@@ -11353,6 +11353,76 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Leitung; Leiterin der Polizeiinspektion"
+  },
+  {
+   "id": "FB-P-01135",
+   "seit": "2026-12-06",
+   "name": "Aymeric",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Aymeric.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Ihr Hauptmann Aymeric hält drei Tage lang den Markt; vierzehn Menschen sterben."
+  },
+  {
+   "id": "FB-P-01136",
+   "seit": "2026-12-06",
+   "name": "Tudwal",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Tudwal.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Hauptmann Tudwal lässt die Tore schließen und hält mit der Stadtwache zwei Tage lang die Mauer, während Fürstin Elen im "
+  },
+  {
+   "id": "FB-P-01137",
+   "seit": "2026-12-06",
+   "name": "Murdo",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Murdo.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Die Zöllner der Stadt unter dem Zolleinnehmer Murdo ziehen in die Ratswaage."
+  },
+  {
+   "id": "FB-P-01138",
+   "seit": "2026-12-06",
+   "name": "Wendel Gethin",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Wendel Gethin.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fürst Gethin hat wenig mehr als die Burg und seinen Namen."
+  },
+  {
+   "id": "FB-P-01139",
+   "seit": "2026-12-06",
+   "name": "Vaughan Davis",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Vaughan Davis.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Aus der Stadtwache wird die Polizeiinspektion des Landes; ihr erster Leiter ist Vaughan Davis, zuvor Kommandant der Stad"
+  },
+  {
+   "id": "FB-P-01140",
+   "seit": "2026-12-06",
+   "name": "Talvan Skene",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Talvan Skene.md",
+   "geburtsjahr": null,
+   "zeit": "1971–1971 (Jahreszahlen in den Fundstellen)",
+   "status": "aktiv",
+   "rolle": "Inspektionsleiter Talvan Skene ermittelt einen Winter lang im Kessel; wer das Feuer gelegt hat, wird nie herausgefunden."
+  },
+  {
+   "id": "FB-P-01141",
+   "seit": "2026-12-06",
+   "name": "Cordula Fitzpatrick",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Cordula Fitzpatrick.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kriminalhauptkommissarin Cordula Fitzpatrick leitet die Ermittlungen."
   }
  ],
  "weltjahr": 2026,

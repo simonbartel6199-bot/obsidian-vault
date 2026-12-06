@@ -5,8 +5,8 @@ id: FB-P-00108
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00108"]
 zeit:
-organisation: []
-quelle: ["Geschichtsbuch"]
+organisation: ["[[Polizeiinspektion]]"]
+quelle: ["Geschichtsbuch", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Hamon
@@ -21,10 +21,12 @@ Hamon, der Sohn des Néel, besitzt den größten Stier im Tal, ein schwarzes Tie
 - Hamon reitet mit seinen Männern hinauf, um ihn zu holen.
 - Hamon verweigert die Zahlung und reitet mit dreißig Männern über die Brücke.
 - Unter ihnen ist Hamon.
+- Hamon vom Vorland reitet mit dreißig Männern darüber, und Geoffroi lässt die Brücke an beiden Enden sperren.
 
 ## Verbunden mit
-- [[Néel]]
+- [[Polizeiinspektion]] · [[Néel]] · [[Geoffroi]] · [[Vorland]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Der Stier (1174)]]
 - [[Geschichtsbuch#Der Brückenkrieg (1188)]]
+- [[Organisationsband_Polizei#1049 bis 1290 · Burgmannen und Ordensritter]]

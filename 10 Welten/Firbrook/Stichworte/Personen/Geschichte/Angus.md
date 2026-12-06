@@ -5,8 +5,8 @@ id: FB-P-00019
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00019"]
 zeit: "1312–1316 (Jahreszahlen in den Fundstellen)"
-organisation: []
-quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch"]
+organisation: ["[[Polizeiinspektion]]"]
+quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Angus
@@ -19,11 +19,13 @@ Ihr Anführer ist Angus, ein Säumer mit vierzig Maultieren, der jeden Pfad zwis
 ## Stichworte
 - 1312–1316 · Der Säumerkrieg: Kastellan Turlough hält die Burg vier Winter lang gegen Angus und die Säumer, ohne dass Blut auf den Mauern fließt; abends lässt er die Belagerer am Tor Wasser holen.
 - Ihr Anführer ist Angus, ein Säumer mit vierzig Maultieren, der jeden Pfad zwischen Pilgrims Pass und Salzpass kennt.
+- 1312–1316 · Der Säumerkrieg. Fürst Rhodri verdoppelt den Zoll, und die Säumer unter Angus tragen vier Jahre lang nichts mehr über die Pässe.
 
 ## Verbunden mit
-- [[Pilgrims Pass]] · [[Salzpass]]
+- [[Polizeiinspektion]] · [[Fürst Rhodri]] · [[Pilgrims Pass]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]
 - [[Gebaeudefuehrer#ST-34 · Burg · G]]
 - [[Geschichtsbuch#Der Säumerkrieg (1312–1316)]]
+- [[Organisationsband_Polizei#1290 bis 1848 · Die Wache des Rats]]

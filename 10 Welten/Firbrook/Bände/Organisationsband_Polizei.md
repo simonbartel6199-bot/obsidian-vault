@@ -36,57 +36,61 @@ Für Ordnung im Tal haben immer andere gesorgt: die Säumer auf dem Weg, der Fü
 
 ### Um 250 v. Chr. bis 1049 · Säumer, Fürsten und Wergeld
 
-**Um 250 v. Chr. · Der Weg der Säumer.** Die Säumergenossenschaft baut den Saumweg über beide Pässe aus und hält auf ihm selbst Ordnung: Wer eine Kolonne bestiehlt, wird von den Säumern gestellt und vor die Alten der Genossenschaft gebracht.
+**Um 250 v. Chr. · Der Weg der Säumer.** **Andecamulos** ruft die Säumerfamilien zusammen, und gemeinsam bauen sie den Saumweg über beide Pässe aus. Auf dem Weg halten sie selbst Ordnung: Wer eine Kolonne bestiehlt, wird von den Säumern gestellt und vor die Genossen gebracht.
 
-**Um 100 v. Chr. · Das Gefolge des Fürsten.** Mit dem ersten Fürstensitz auf dem Burghügel kommt der Zoll an der Andekamsbrücke, und mit dem Zoll die Männer des Fürsten, die ihn eintreiben. Von nun an gibt es zwei Ordnungen im Tal, die der Säumer auf dem Weg und die des Fürsten an der Brücke, und sie geraten oft aneinander.
+**Um 100 v. Chr. · Die Männer des Vindoros.** **Vindoros** befestigt den Burghügel, setzt bewaffnete Männer darauf und lässt jeden Zug am Fuß des Hügels zahlen. Als **Cintugnatos** seinen Zug an der Zollstelle vorbeitreibt, halten ihn Vindoros' Männer auf. Auf der Versammlung am Wall spricht Vindoros das Urteil, und Cintugnatos geht in die Verbannung über den Salzpass. Von nun an gibt es zwei Ordnungen im Tal, die der Säumer auf dem Weg und die des Fürsten am Zoll.
 
-**Um 700 · Die Grenzsteine.** Im Almstreit zwischen Vorland und Kessel setzt sich Fürst Moritasgos allein zwischen die Herden und teilt die Almen mit Grenzsteinen. Wer einen Stein versetzt, steht vor dem Fürsten.
+**Um 700 · Die Grenzsteine.** Im Almstreit erschlagen Kesselleute Hirten aus dem Vorland, und Hütten brennen. Fürst **Moritasgos** setzt sich allein zwischen die Herden und teilt die Almen mit Grenzsteinen. Wer einen Stein versetzt, steht vor dem Fürsten.
 
-**858 · Der Frieden der längsten Nacht.** Nach den Jahren des Raben wird beim Sonnenfeuer zum ersten Mal ein Wergeld bezahlt: ein Preis für ein Leben statt einer Rache. Damit beginnt im Tal das Recht, das Streit mit Buße beendet.
+**841–858 · Vom Totschlag zum Wergeld.** Fürst **Dumnorix der Harte** lässt den nordischen Händler **Ketil** und vier seiner Männer an der Andekamsbrücke erschlagen, weil sie den verdreifachten Zoll nicht zahlen. Sechzehn Winter lang nimmt **Hrafn Ketilsson**, der Rabe, dafür Rache. In der Wintersonnenwende 858 empfängt Fürst **Litaviccos** den Raben beim Sonnenfeuer, und für Ketil wird Wergeld gezahlt: ein Preis für ein Leben statt einer Rache. Damit beginnt im Tal das Recht, das Streit mit Buße beendet.
 
 ### 1049 bis 1290 · Burgmannen und Ordensritter
 
-**Um 1060 bis 1253 · Der Hauptmann der Burgmannen.** Die Normannen bringen die Burgmannen mit, Ritter und Knechte im Dienst des Fürsten. Als der Fürst um 1150 auf den Burghügel zieht, wird der Rote Turm Amtssitz ihres Hauptmanns in der wachsenden Stadt (GF ST-54). Von dort aus wachen sie über Markt und Straße, bis ihr Hauptmann Osbern 1253 auf den Totenmatten unterliegt.
+**Um 1060 bis 1253 · Die Burgmannen im Roten Turm.** Die Normannen bringen die Burgmannen mit, Ritter und Knechte im Dienst des Fürsten. Als der Fürst um 1150 auf den Burghügel zieht, wird der Rote Turm Amtssitz ihres Hauptmanns in der wachsenden Stadt (GF ST-54). Von dort aus wachen sie über Markt, Straße und Andekamsbrücke. Um 1180 stellt die Säumerwitwe **Smertula** zwischen Unterstadt und Turm ihren Stand auf, und unter den Augen der Burgmannen wächst daraus der Markt.
 
-**Um 1170 · Die Ordensritter auf den Pässen.** Der Ritterorden des heiligen Johannes schützt vom Hospiz am Salzpass Reisende und Pilger. 1203–1205 stellen Burgmannen und Ordensritter gemeinsam den Raubritter vom Pilgrims Pass, 1261 stürmen die Ordensritter den Schwarzen Turm des Drogo le Noir am Salzpass.
+**1188 · Der Brückenkrieg.** Der Burgmann **Geoffroi** verlangt an der Andekamsbrücke Zoll auch von Rittern, für jedes Pferd. **Hamon** vom Vorland reitet mit dreißig Männern darüber, und Geoffroi lässt die Brücke an beiden Enden sperren. Einen Tag lang wird auf der Brücke gekämpft; über zwanzig Männer sterben, viele stürzen in die Schlucht.
+
+**Um 1170 bis 1261 · Die Ordensritter auf den Pässen.** **Bruder Baudri** gründet am Salzpass das Hospiz des Ordens des heiligen Johannes, und seine Ritter schützen Reisende und Pilger. 1203–1205 stellen Burgmannen und Ordensritter gemeinsam **Lucterios le Loup**, den Raubritter vom Pilgrims Pass; er und vierzehn seiner Männer werden am Pass gehängt. 1261 stürmen die Ordensritter unter Komtur **Herluin** den Schwarzen Turm des **Drogo le Noir** am Salzpass und belagern ihn einen Winter lang, bis Drogos eigene Männer ihn ausliefern.
 
 **1203 · Rat, Siegel und Gericht.** Mit dem Stadtrecht bekommt die Stadt ein eigenes Gericht für Händel unter Bürgern und das Recht, ihren Markt selbst zu hüten. Der Rat bestellt dafür Bürger, die reihum Wache gehen.
 
-**1210–1260 · Die Torwache.** Mit der Stadtmauer und ihren vier Toren wird aus der Marktwache die Wache des Rats: Bürger der Zünfte und Viertel schließen abends die Tore, gehen nachts die Mauer ab und rufen die Stunden.
+**1210–1260 · Die Torwache.** Mit der Stadtmauer und ihren vier Toren wird aus der Marktwache die Wache des Rats: Bürger der Viertel schließen abends die Tore, gehen nachts die Mauer ab und rufen die Stunden.
 
-**Ab 1290 · Der Landfrieden.** Der Fürst lässt Kelten und Normannen einen Frieden beschwören; wer eine Fehde beginnt, verliert sein Lehen. Im Saal des Roten Turms spricht nun der Richter des Fürsten Recht über die Stadt (GF ST-54).
+**1253 · Das Ende der Burgmannen.** Im Thronstreit führt **Osbern**, der Hauptmann der Burgmannen, seine Männer und die Bürger, die zur Burg halten, auf die Totenmatten. Er unterliegt dem Kreuzfahrer **Eporedorix** und muss ihm als Erster die Treue schwören, auf den Knien, vor den Burgmannen.
+
+**Ab 1290 · Der Landfrieden.** Fürst **Nertomaros** lässt Kelten und Normannen auf dieselbe Reliquie einen Frieden beschwören; wer eine Fehde beginnt, verliert sein Lehen. Im Saal des Roten Turms spricht nun der Richter des Fürsten Recht über die Stadt (GF ST-54).
 
 ### 1290 bis 1848 · Die Wache des Rats
 
-**1312–1316 · Der Säumerkrieg.** Säumer und Bürger belagern die Burg. Die Ordensritter vermitteln; mit dem halben Zoll wächst auch die Wache des Rats, die nun die Zollstellen der Stadt mit bewacht.
+**1312–1316 · Der Säumerkrieg.** Fürst **Rhodri** verdoppelt den Zoll, und die Säumer unter **Angus** tragen vier Jahre lang nichts mehr über die Pässe. Säumer und Bürger belagern die Burg, bis Komtur **Guillaume** den Frieden vermittelt. Mit dem halben Zoll der Stadt wächst auch die Wache des Rats; sie bewacht nun die Zollstellen der Stadt mit.
 
-**1463 · Der Zunftaufstand.** Als die Zünfte Sitze im Rat fordern, ruft der Rat seine Wache. Drei Tage wird am Markt gekämpft, vierzehn Menschen sterben. Danach sitzen die Zünfte im Rat und stellen die Hälfte der Wache.
+**1463 · Der Zunftaufstand.** Die Zünfte unter dem Kaufmann **Gautier** und der Webermeisterin **Isobel** fordern die Hälfte der Ratssitze, und der Rat ruft die Stadtwache. Ihr Hauptmann **Aymeric** hält drei Tage lang den Markt; vierzehn Menschen sterben. Dann geben die Kaufleute nach, Isobel zieht als erste Frau in den Rat, und die Zünfte stellen von nun an die Hälfte der Wache.
 
-**1506 · Der Ölfälscherprozess.** Die Wache des Rats deckt auf, dass Händler das Steinöl mit Pech und Tran strecken; vier werden auf dem Markt gehängt, und das Steinöl bekommt das Siegel der Stadt.
+**1506 · Der Ölfälscherprozess.** Der Sohn des **Alun** riecht an den Fässern, dass der Händler **Ambroise** und drei Helfer das Steinöl mit Pech und Tran strecken, und klagt sie an. Die Stadtwache bringt alle vier vor das Gericht der Stadt; sie werden auf dem Markt gehängt, und das Steinöl bekommt das Siegel der Stadt.
 
-**1591–1597 · Die Hexenprozesse.** Elf Frauen werden hingerichtet, bis der Abt des Klosters und der Rat die Prozesse beenden. Seitdem führt die Wache des Rats niemanden mehr ab, den nicht der Rat selbst anklagt.
+**1591–1597 · Die Hexenprozesse.** Richter **Mathieu** lässt Frauen aus dem Kessel und dem Vorland anklagen, foltern und verbrennen; elf sterben vor der Mauer. Als die Hebamme **Morven** im Winter 1597 in den Kerker kommt, zieht Abt **Ignace** mit seinen Mönchen und den Ordensbrüdern vor das Gericht. Morven kommt frei, und der Rat stellt sich hinter den Abt.
 
-**1632 · Die Söldner.** Söldner von jenseits der Pässe belagern die Stadt. Die Wache hält die Tore, bis die Stadt sich freikauft.
+**1632 · Die Söldner.** Söldner von jenseits der Pässe ziehen vor die Stadt. Hauptmann **Tudwal** lässt die Tore schließen und hält mit der Stadtwache zwei Tage lang die Mauer, während Fürstin **Elen** im Lager der Söldner verhandelt und die Stadt freikauft.
 
-**1724 · Der Zoll der Stadt.** Die Stadt kauft dem Fürsten den Zoll vollständig ab; die Zöllner der Stadt ziehen in die Ratswaage (Organisationsband Stadtverwaltung).
+**1724 · Der Zoll der Stadt.** Bürgermeister **Graham** kauft Fürst **Rhydian** den Zoll an beiden Pässen vollständig ab. Die Zöllner der Stadt unter dem Zolleinnehmer **Murdo** ziehen in die Ratswaage.
 
-**1817 · Der Brotaufstand.** Als die Menge den Speicher des Kornhändlers Baptiste Picot am Mühlkanal stürmt, ist die Wache des Rats zu wenige; der Speicher brennt nieder.
+**1817 · Der Brotaufstand.** Der Kornhändler **Baptiste Picot** hält sein Korn im Speicher am Mühlkanal zurück. Die Wäscherin **Ffion MacRory** zieht mit den Frauen von den Waschplätzen vor den Speicher, Bürger, Säumer und Dörfler folgen, und der Speicher brennt nieder. Wachtmeister **Wendel Gethin** sucht danach Zeugen gegen Ffion und findet keinen; sie wird freigesprochen.
 
 ### 1848 bis 1947 · Die Stadtwache
 
-**1848 · Die Stadtwache.** Im April lässt Fürst Dewi seine Burgwache auf die Bürger schießen; sieben Menschen sterben vor dem Tor. Nach seiner Abdankung macht die Stadt aus der Wache des Rats eine ständige, besoldete Stadtwache mit eigenem Kommandanten, **Clermont Mostyn**. Sie sitzt zuerst im Rathaus.
+**1848 · Die Stadtwache.** Der Anwalt **Lachlan MacAulay** führt die Bürger mit der Bittschrift von **Seren Ó Riain** zur Burg. Im April lässt Fürst **Dewi** seine Burgwache schießen; sieben Menschen sterben vor dem Tor. Nach seiner Abdankung macht die Stadt aus der Wache des Rats eine ständige, besoldete Stadtwache mit eigenem Kommandanten, **Clermont Mostyn**. Sie sitzt zuerst im Rathaus.
 
 **1891 · Das Amtshaus.** Mostyn bekommt das Amtshaus an der Ategnatastraße mit Hof und Ställen und der blauen Laterne über der Tür (GF ST-37). Die Straße daneben trägt seinen Namen.
 
-**1947 · Die Polizei des Landes.** Das Land übernimmt die Polizei aller Städte. Aus der Stadtwache wird die Polizeiinspektion des Landes; das Amtshaus bleibt der Stadt.
+**1947 · Die Polizei des Landes.** Das Land übernimmt die Polizei aller Städte. Aus der Stadtwache wird die Polizeiinspektion des Landes; ihr erster Leiter ist **Vaughan Davis**, zuvor Kommandant der Stadtwache. Das Amtshaus bleibt der Stadt.
 
 ### 1947 bis heute · Die Polizeiinspektion
 
-**1969–1971 · Der Streit um die Rennstrecke.** Blockaden der Bauern im Kessel und ein Brandanschlag auf die Baumaschinen; die Inspektion steht zwischen Club und Dorf, bis ein Vergleich den Streit beendet.
+**1969–1971 · Der Streit um die Rennstrecke.** Die Bäuerin **Deirdre Ó Laoghaire** stellt sich mit ihren Kühen gegen die Pläne des Clubpräsidenten **Ludwig Hartmann** auf die Zufahrt, und die Höfe des Kessels folgen ihr. Im Herbst 1970 brennen nachts die Baumaschinen. Inspektionsleiter **Talvan Skene** ermittelt einen Winter lang im Kessel; wer das Feuer gelegt hat, wird nie herausgefunden. 1971 beendet ein Vergleich den Streit.
 
 **1993 · Das Präsidium.** Die Inspektion kommt unter ein Polizeipräsidium außerhalb des Tals.
 
-**1994 · Die Seilbahn.** Nach dem Absturz einer Gondel mit sechs Toten ermittelt die Kriminalpolizei der Inspektion.
+**1994 · Die Seilbahn.** Bei Sturm reißt ein Tragseil, eine Gondel stürzt ab, und sechs Menschen sterben, unter ihnen der Gondelbegleiter **Colm Ó Maolagáin**. Kriminalhauptkommissarin **Cordula Fitzpatrick** leitet die Ermittlungen.
 
 **Heute.** Die Ställe im Hof sind die Fahrzeughalle, und die blaue Laterne brennt jede Nacht.
 

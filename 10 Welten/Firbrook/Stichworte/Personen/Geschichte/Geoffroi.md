@@ -5,8 +5,8 @@ id: FB-P-00095
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00095"]
 zeit: "1188–1200 (Jahreszahlen in den Fundstellen)"
-organisation: []
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch"]
+organisation: ["[[Polizeiinspektion]]"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Geoffroi
@@ -20,10 +20,13 @@ Im Jahr 1188 beschließt der Burgmann Geoffroi, dass auch Ritter künftig Brück
 - um 1200 · Das Steinhaus: Der Burgmann Geoffroi baut sich ein Haus aus Stein, eines der ersten der Stadt.
 - Im Jahr 1188 beschließt der Burgmann Geoffroi, dass auch Ritter künftig Brückenzoll zahlen, und zwar für jedes Pferd.
 - Geoffroi lässt sie an beiden Enden sperren.
+- 1188 · Der Brückenkrieg. Der Burgmann Geoffroi verlangt an der Andekamsbrücke Zoll auch von Rittern, für jedes Pferd.
+- Hamon vom Vorland reitet mit dreißig Männern darüber, und Geoffroi lässt die Brücke an beiden Enden sperren.
 
 ## Verbunden mit
-- 
+- [[Polizeiinspektion]] · [[Hamon]] · [[Vorland]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-17 · Bibliothek · A]]
 - [[Geschichtsbuch#Der Brückenkrieg (1188)]]
+- [[Organisationsband_Polizei#1049 bis 1290 · Burgmannen und Ordensritter]]

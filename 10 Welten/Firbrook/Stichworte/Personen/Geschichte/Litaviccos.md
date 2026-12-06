@@ -5,8 +5,8 @@ id: FB-P-00131
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00131"]
 zeit: "1049–1049 (Jahreszahlen in den Fundstellen)"
-organisation: []
-quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch"]
+organisation: ["[[Polizeiinspektion]]"]
+quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Litaviccos
@@ -24,9 +24,10 @@ Der Verrat: Litaviccos verrät dem Raben den Zug des Fürsten zur Alm; Hinterhal
 - Im Herbst 857 lässt Litaviccos sich zum Fürsten ausrufen.
 - In der Wintersonnenwende 858, während auf dem Burghügel das Sonnenfeuer brennt, empfängt Litaviccos den Raben.
 - Mit Litaviccos beginnt das Haus des Cintugnatos als Fürstenhaus.
+- In der Wintersonnenwende 858 empfängt Fürst Litaviccos den Raben beim Sonnenfeuer, und für Ketil wird Wergeld gezahlt: ein Preis für ein Leben statt einer Rache.
 
 ## Verbunden mit
-- [[Fürst Dumnorix]] · [[Sonnenfeuer]]
+- [[Polizeiinspektion]] · [[Ketil]] · [[Fürst Dumnorix]] · [[Sonnenfeuer]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]
@@ -34,3 +35,4 @@ Der Verrat: Litaviccos verrät dem Raben den Zug des Fürsten zur Alm; Hinterhal
 - [[Geschichtsbuch#Zeitleiste]]
 - [[Geschichtsbuch#Der Verrat]]
 - [[Geschichtsbuch#Der Frieden der längsten Nacht]]
+- [[Organisationsband_Polizei#Um 250 v. Chr. bis 1049 · Säumer, Fürsten und Wergeld]]

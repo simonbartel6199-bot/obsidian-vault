@@ -21,11 +21,11 @@ Der Raubritter vom Salzpass: Der Raubritter Drogo le Noir überfällt vom Schwar
 - Der schlimmste Raubritter des Tals ist Drogo, den man le Noir nennt, den Schwarzen.
 - Drogo le Noir wird vor dem Turm enthauptet, der Turm geschleift.
 - Turm des Raubritters Drogo le Noir am Salzpass, 1261 geschleift
-- Um 1170 · Die Ordensritter auf den Pässen. Der Ritterorden des heiligen Johannes schützt vom Hospiz am Salzpass Reisende und Pilger. 1203–1205 stellen Burgmannen und Ordensritter gemeinsam den Raubritter vom Pilgrims Pass, 1261 stürmen die Ordensritter den Schwarzen Turm des Drogo le Noir am Salzpass.
+- Um 1170 bis 1261 · Die Ordensritter auf den Pässen. Bruder Baudri gründet am Salzpass das Hospiz des Ordens des heiligen Johannes, und seine Ritter schützen Reisende und Pilger. 1203–1205 stellen Burgmannen und Ordensritter gemeinsam Lucterios le Loup, den Raubritter vom Pilgrims Pass; er und vierzehn seiner Männer werden am Pass gehängt. 1261 stürmen die Ordensritter unter Komtur Herluin den Schwarzen Turm des Drogo le Noir am Salzpass und belagern ihn einen Winter lang, bis Drogos eigene Männer ihn ausliefern.
 - Turm des Drogo le Noir am Salzpass, 1261 geschleift
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Salzpass]] · [[Pilgrims Pass]]
+- [[Polizeiinspektion]] · [[Herluin]] · [[Lucterios]] · [[Bruder Baudri]] · [[Salzpass]] · [[Pilgrims Pass]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Zeitleiste]]

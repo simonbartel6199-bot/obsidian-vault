@@ -44,6 +44,7 @@ Brücke über die Schlucht, heute die Passstraße
   - [[Gebaeudefuehrer#ST-34 · Burg · G]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Um 250 v. Chr. bis 1049 · Säumer, Fürsten und Wergeld]]
+  - [[Organisationsband_Polizei#1049 bis 1290 · Burgmannen und Ordensritter]]
 - [[Ortsband_Neelville]]
   - [[Ortsband_Neelville#Um 30 v. Chr. — Dagodubnos kommt]]
 - [[Ortsnamenregister]]

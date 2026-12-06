@@ -5,8 +5,8 @@ id: FB-P-00067
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00067"]
 zeit: "1000–2000 (Jahreszahlen in den Fundstellen)"
-organisation: []
-quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Ortsband_Neelville", "Ortsnamenregister", "Viertelband_Ost"]
+organisation: ["[[Polizeiinspektion]]"]
+quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Ortsband_Neelville", "Ortsnamenregister", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Eporedorix
@@ -27,10 +27,10 @@ Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten a
 - Grundsatz. Hier wohnen die Burgherren, die Familie von Eporedor, Nachfahren des Fürstenhauses des Eporedorix: Alwyn, Gwyneth und ihre Tochter Bethan.
 - Die vergoldete Wetterfahne zeigt das Wappen des Hauses Eporedorix.
 - um 1290–1320 · Das Haus des Eporedorix: Fürst Nertomaros lässt den Bergfried in warmgelbem Sandstein aufstocken und nach dem Landfrieden die sechs Wohntürme aus Stein bauen.
-- … weitere 34 Stellen in den Fundstellen
+- … weitere 35 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Fürstin Rhiannon]] · [[Herluin]] · [[Turold]] · [[Tasgetios]] · [[Tancrède]] · [[Osbern]] · [[Néel]] · [[Fürst Nertomaros]] · [[Fürst Merfyn]] · [[Fürst Idris]] · [[Iantumara]] · [[Fouque]] · [[Fürst Dewi]] · [[Céleste]] · [[Commios]] · [[Vorland]] · [[Totenmatten (Tal)]]
+- [[Polizeiinspektion]] · [[Fürstin Rhiannon]] · [[Herluin]] · [[Turold]] · [[Tasgetios]] · [[Tancrède]] · [[Osbern]] · [[Néel]] · [[Fürst Nertomaros]] · [[Fürst Merfyn]] · [[Fürst Idris]] · [[Iantumara]] · [[Fouque]] · [[Fürst Dewi]] · [[Céleste]] · [[Commios]] · [[Vorland]] · [[Totenmatten (Tal)]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#Die Wappen der Burgherren]]
@@ -53,6 +53,7 @@ Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten a
 - [[Geschichtsbuch#Das Monument (1353)]]
 - [[Geschichtsbuch#Der Verrat am Salzpass (1388)]]
 - [[Geschichtsbuch#Der Bürgeraufstand (1848)]]
+- [[Organisationsband_Polizei#1049 bis 1290 · Burgmannen und Ordensritter]]
 - [[Ortsband_Neelville#1253 und 1388 — Niederlage und Verrat]]
 - [[Ortsnamenregister#7 · Historische Orte]]
 - [[Viertelband_Ost#1253 und 1353 · Die Wiese des Reiters]]

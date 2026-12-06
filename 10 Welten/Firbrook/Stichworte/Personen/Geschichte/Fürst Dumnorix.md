@@ -5,8 +5,8 @@ id: FB-P-00078
 welt: "[[Firbrook]]"
 aliases: ["Dumnorix", "FB-P-00078"]
 zeit: "1049–1049 (Jahreszahlen in den Fundstellen)"
-organisation: []
-quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch"]
+organisation: ["[[Polizeiinspektion]]"]
+quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Fürst Dumnorix
@@ -24,9 +24,10 @@ Streit um den verdoppelten Zoll; Fürst Dumnorix der Harte lässt den nordischen
 - Dumnorix lässt ihn und vier seiner Männer an der Andekamsbrücke erschlagen und ihre Ware einziehen.
 - Dumnorix zahlt kein Wergeld und gibt keinen Fußbreit nach.
 - Dumnorix der Harte fällt mit einer Axt im Schädel.
+- 841–858 · Vom Totschlag zum Wergeld. Fürst Dumnorix der Harte lässt den nordischen Händler Ketil und vier seiner Männer an der Andekamsbrücke erschlagen, weil sie den verdreifachten Zoll nicht zahlen.
 
 ## Verbunden mit
-- [[Litaviccos]] · [[Ketil]]
+- [[Polizeiinspektion]] · [[Litaviccos]] · [[Ketil]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]
@@ -35,3 +36,4 @@ Streit um den verdoppelten Zoll; Fürst Dumnorix der Harte lässt den nordischen
 - [[Geschichtsbuch#Die Händler aus dem Norden]]
 - [[Geschichtsbuch#Der Rabe]]
 - [[Geschichtsbuch#Der Verrat]]
+- [[Organisationsband_Polizei#Um 250 v. Chr. bis 1049 · Säumer, Fürsten und Wergeld]]

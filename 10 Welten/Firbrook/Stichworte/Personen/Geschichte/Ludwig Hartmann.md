@@ -4,9 +4,9 @@ dokumentart: abgeleitet
 id: FB-P-00134
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00134"]
-zeit: "1969–1969 (Jahreszahlen in den Fundstellen)"
-organisation: []
-quelle: ["Bauwerksbuch_Rennstrecke", "Geschichtsbuch"]
+zeit: "1969–1971 (Jahreszahlen in den Fundstellen)"
+organisation: ["[[Polizeiinspektion]]"]
+quelle: ["Bauwerksbuch_Rennstrecke", "Geschichtsbuch", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Ludwig Hartmann
@@ -19,10 +19,12 @@ Im Jahr 1969 will der Club unter seinem Präsidenten, dem Unternehmer Ludwig Har
 ## Stichworte
 - Der Club unter seinem Präsidenten, dem Unternehmer Ludwig Hartmann, will ein Fahrerlager und einen Campingplatz auf weiteren Wiesen im Kessel bauen.
 - Im Jahr 1969 will der Club unter seinem Präsidenten, dem Unternehmer Ludwig Hartmann, sie groß ausbauen: ein Fahrerlager und einen Campingplatz auf weiteren Wiesen im Kessel, auf denen die Bauern seit Senovira ihr Vieh weiden.
+- 1969–1971 · Der Streit um die Rennstrecke. Die Bäuerin Deirdre Ó Laoghaire stellt sich mit ihren Kühen gegen die Pläne des Clubpräsidenten Ludwig Hartmann auf die Zufahrt, und die Höfe des Kessels folgen ihr.
 
 ## Verbunden mit
-- [[Senovira]]
+- [[Polizeiinspektion]] · [[Senovira]] · [[Deirdre Ó Laoghaire]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Rennstrecke#Der Bau in Etappen]]
 - [[Geschichtsbuch#Der Streit um den Ausbau der Rennstrecke (1969–1971)]]
+- [[Organisationsband_Polizei#1947 bis heute · Die Polizeiinspektion]]

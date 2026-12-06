@@ -26,7 +26,7 @@ Osbern, der Hauptmann der Burgmannen, beruft sich darauf, dass er die Burg ohneh
 - Osbern wird vom Pferd geholt und gefangen genommen.
 - Herluin handelt den Frieden aus: Der Sieg des Eporedorix bleibt unangetastet, und Osbern kommt frei, wenn er ihm die Treue schwört.
 - Osbern muss ihm als Erster die Treue schwören, auf den Knien, vor den Burgmannen.
-- Von dort aus wachen sie über Markt und Straße, bis ihr Hauptmann Osbern 1253 auf den Totenmatten unterliegt.
+- 1253 · Das Ende der Burgmannen. Im Thronstreit führt Osbern, der Hauptmann der Burgmannen, seine Männer und die Bürger, die zur Burg halten, auf die Totenmatten.
 
 ## Verbunden mit
 - [[Polizeiinspektion]] · [[Herluin]] · [[Fouque]] · [[Eporedorix]]

@@ -21,7 +21,7 @@ Im Frühjahr 1848 sitzt auf der Burg Fürst Dewi aus dem Haus des Eporedorix.
 - Im Frühjahr 1848 sitzt auf der Burg Fürst Dewi aus dem Haus des Eporedorix.
 - Dewi lässt die Burgwache vor dem Tor aufstellen, und als die Menge nicht weicht, wird geschossen.
 - Im Herbst 1848 dankt Dewi ab.
-- 1848 · Die Stadtwache. Im April lässt Fürst Dewi seine Burgwache auf die Bürger schießen; sieben Menschen sterben vor dem Tor.
+- Im April lässt Fürst Dewi seine Burgwache schießen; sieben Menschen sterben vor dem Tor.
 
 ## Verbunden mit
 - [[Polizeiinspektion]] · [[Eporedorix]] · [[Gordon MacQuarrie]]

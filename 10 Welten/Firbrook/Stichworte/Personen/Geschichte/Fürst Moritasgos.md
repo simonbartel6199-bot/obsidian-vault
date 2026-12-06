@@ -23,7 +23,7 @@ Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirte
 - Esunertos und neununddreißig seiner Männer werden an den Grenzsteinen auf der Alm gehängt, die einst Moritasgos gesetzt hatte.
 - Grenzsteine des Moritasgos
 - Alm an den Grenzsteinen des Moritasgos, Richtstätte der Aufständischen von 1053
-- Um 700 · Die Grenzsteine. Im Almstreit zwischen Vorland und Kessel setzt sich Fürst Moritasgos allein zwischen die Herden und teilt die Almen mit Grenzsteinen.
+- Fürst Moritasgos setzt sich allein zwischen die Herden und teilt die Almen mit Grenzsteinen.
 - Unterstand an der Ringstraße; an den Grenzsteinen des Moritasgos
 
 ## Verbunden mit
