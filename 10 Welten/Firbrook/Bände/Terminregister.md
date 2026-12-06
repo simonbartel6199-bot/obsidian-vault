@@ -339,3 +339,11 @@
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
 |---|---|---|---|---|---|---|
 | Im Jahreslauf | im Frühjahr; im Sommer; im Advent; donnerstags; im Winter; November; Januar; Februar; Juni; Juli; September; Mai; Oktober; April | *(offen)* | *(offen)* | Themenband Vereine und Sport 3, 4, 5 | Zeitangabe · Sport | / Im Jahreslauf / Schauturnen im Frühjahr, Sportabzeichentag und Kurpark-Lauf im Sommer, Weihnachtsturnen der Kinder im Advent (Terminregister) / |
+
+### Aus Themenband Infrastruktur · 2026-12-06
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Verbrauch am höchsten | Im Sommer | *(offen)* | *(offen)* | Themenband Infrastruktur 2 | Zeitangabe · Fest | Im Sommer ist der Verbrauch am höchsten, mit den Gästen, den Gärten und den Almen. |
+| Verbrauch | Im Advent | *(offen)* | *(offen)* | Themenband Infrastruktur 2 | Zeitangabe · Fest | Im Advent, wenn Stadt und Hotels voll sind, steigt der Verbrauch wieder. |
+| Rücklauf | 2 Uhr | *(offen)* | *(offen)* | Themenband Infrastruktur 10 | Zeitangabe · Sport | 2 Uhr · Netzleitstelle. Im Heizkraftwerk sieht Schichtleiter Rhys Okafor die Fernwärme steigen: Die Stadt wird kalt, der Rücklauf kommt kühler zurück. |
