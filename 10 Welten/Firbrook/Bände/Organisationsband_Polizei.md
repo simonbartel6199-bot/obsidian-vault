@@ -183,6 +183,6 @@ Im Giebel des Mittelrisalits sitzt über dem Wappenfeld die Uhr, nach der die Un
 
 ### Der Außenposten an der Main Street
 
-Ein schmales Backsteinhaus in der Häuserzeile der Main Street, zwischen General Store und Feuerwehrhaus gut sichtbar vom Fenwick Square. Unten das Dienstzimmer mit Schreibtisch, Tresen, Funk und einem Ofen, hinten ein Abstellraum für das Schneemobil; oben über der Galerie zur Straße wohnt Gustav McAllister mit seiner Frau. Der Streifenwagen steht vor dem Haus. Über der Tür hängt ein Holzschild mit der Aufschrift **Sheriff**, das die Leute des Dorfs dort angebracht haben.
+Ein schmales Backsteinhaus in der Häuserzeile der Main Street, wenige Häuser vom Fenwick Square. Unten das Dienstzimmer mit Schreibtisch, Tresen, Funk und einem Ofen, hinten ein Abstellraum für das Schneemobil; oben über der Galerie zur Straße wohnt Gustav McAllister mit seiner Frau. Der Streifenwagen steht vor dem Haus. Über der Tür hängt ein Holzschild mit der Aufschrift **Sheriff**, das die Leute des Dorfs dort angebracht haben.
 
 > **Was das bedeutet:** Die Polizei des Tals sitzt in einem Haus, das älter ist als sie selbst, und in Candlewick über einem Laden an der Main Street. Wer sie sucht, findet sie unter der blauen Laterne oder unter dem Schild am Fenwick Square.
