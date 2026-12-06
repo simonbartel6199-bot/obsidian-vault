@@ -226,9 +226,9 @@ Dazu heizt das Heizkraftwerk den Bahnhof (Gebäudeführer ST-45).
 | **Mobilfunk** | Sendemasten auf dem Heizkraftwerk, am Bahnhof und an der Bergstation der Seilbahn; im Talboden überall Empfang, an den Hängen und Pässen Lücken |
 | **Post in der Stadt** | Postamt an der Salzstraße 7 (ST-16); Post an der Herluinstraße in Gartenfeld; Postfiliale im Wiekmarkt in der Fischerwiek; Post im Dorfladen in Kirchacker und in der Unterstadt |
 | **Post in den Dörfern** | in Candlewick im General Store am Platz; Glenhaven und Neelville beliefert die Post aus der Stadt |
-| **Träger** | Stadtwerke für Glasfaser und Telefon; Mobilfunkanbieter für die Masten; die Post für Filialen und Zustellung |
+| **Träger** | Stadtwerke für das Glasfasernetz, Telefon und Internet von den Stadtwerken und anderen Anbietern; Mobilfunkanbieter für die Masten; die Post für Filialen und Zustellung |
 
-**Das Netz.** Mit dem Umbau der Leitungen haben die Stadtwerke Glasfaser bis in jedes Haus gelegt, in der Altstadt in den Gräben von Wasser und Fernwärme, Stein für Stein unter dem Pflaster, in die Dörfer entlang der Leitungen für Strom und Wasser. Telefon und Internet laufen über dasselbe Netz; die Stadtwerke verkaufen beides selbst, und wer in Firbrook einen Anschluss hat, hat ihn bei den Stadtwerken. Gestört wird das Netz selten; dann ist die Bereitschaft Netze unterwegs.
+**Das Netz.** Mit dem Umbau der Leitungen haben die Stadtwerke Glasfaser bis in jedes Haus gelegt, in der Altstadt in den Gräben von Wasser und Fernwärme, Stein für Stein unter dem Pflaster, in die Dörfer entlang der Leitungen für Strom und Wasser. Telefon und Internet laufen über dasselbe Netz. Die Stadtwerke bieten beides selbst an, und andere Anbieter nutzen ihr Netz für ihre eigenen Tarife; die Kunden wählen. Gestört wird das Netz selten; dann ist die Bereitschaft Netze unterwegs.
 
 **Mobilfunk.** Die Masten stehen auf dem Schornstein des Heizkraftwerks, auf dem Dach des Bahnhofs und an der Bergstation der Seilbahn; von dort reicht das Netz über den ganzen Talboden. An den steilen Hängen, auf der Ringstraße und auf den Pässen reißt es ab, und wer dort unterwegs ist, weiß, wo er wieder Empfang hat. An den Passstraßen und an der Ringstraße stehen Notrufsäulen, die über Funk mit der Leitstelle verbunden sind.
 
