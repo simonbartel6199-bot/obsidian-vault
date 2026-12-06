@@ -772,7 +772,7 @@ Am HLF 20 gilt das Muster für alle: Die Bergsilhouette beginnt an der Tür der 
 | **Rot** | Zugführer und C-Dienst |
 | **Gelb** | B-Dienst |
 
-**Westen** tragen der **A-Dienst**, die **Fachberater** (Kapitel 3, rot) und die **Einsatzabschnittsleiter** — diese nur, wenn sie nicht schon eine Funktion mit Koller haben. Die **Drohnenpiloten** tragen im Einsatz die graue Weste der Fachgruppe, weil sie dann allein für die Drohne zuständig sind; die Leitung der Fachgruppe trägt Dunkelblau. Von außen tragen nur **LNA und OrgL** eine Weste; die übrigen Fachleute von außen tragen keine Weste der Wehr. Die rote Weste ist für die Fachberater; für jeden Fachberater gibt es einen Klettstreifen.
+**Westen** tragen der **A-Dienst**, die **Fachberater** (Kapitel 3, rot) und die **Einsatzabschnittsleiter** — diese nur, wenn sie nicht schon eine Funktion mit Koller haben. Die **Drohnenpiloten** tragen im Einsatz die graue Weste der Fachgruppe, weil sie dann allein für die Drohne zuständig sind; die Leitung der Fachgruppe trägt Dunkelblau. Die rote Weste ist für die Fachberater; für jeden Fachberater gibt es einen Klettstreifen. **LNA und OrgL** bringen ihre eigene Weste mit; sie sind die einzigen von außerhalb der Wehr mit eigener Weste.
 
 ---
 
