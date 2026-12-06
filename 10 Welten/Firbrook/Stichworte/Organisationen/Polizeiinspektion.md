@@ -49,7 +49,7 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
 - [[Mara Kennedy]] (48) · Dienstgruppenleiterin A
 - [[Gwenna Knight]] (43) · Bezirksbeamtin für Gartenfeld und Fischerwiek
 - [[Ailsa Kowalczyk]] (32) · Polizeikommissarin im Streifendienst
-- [[Kevin Logan]] (41) · Polizeihauptmeister in der Dienstgruppe B
+- [[Kevin Logan]] (52) · Polizeihauptmeister in der Dienstgruppe B
 - [[Edwige Lougher]] (43) · Kriminalhauptkommissarin, Gewalt und Todesermittlungen
 - [[Virginie Lévesque]] (50) · Polizeihauptkommissarin, Unfallaufnahme
 - [[Gustav McAllister]] (60) · Polizeihauptmeister, Leiter des Außenpostens Candlewick

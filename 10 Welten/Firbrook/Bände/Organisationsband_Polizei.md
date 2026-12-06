@@ -296,7 +296,7 @@ Die Streifenwagen fahren im Winter mit Winterreifen und haben Schneeketten an Bo
 
 **Diego Doyle (32), Polizeioberkommissar in der Dienstgruppe D** — kam aus einer Großstadt außerhalb des Tals, wollte zwei Jahre bleiben und ist nach sechs noch da. Steht jede Silvesternacht neben Thorne Johnstone auf dem Hauptplatz und hat von ihm gelernt, dass man im Tal zuerst redet und dann schreibt. Fährt im Sommer mit dem Rad über beide Pässe und im Winter mit dem Q5 dieselben Kehren hinauf.
 
-**Kevin Logan (41), Polizeihauptmeister in der Dienstgruppe B** — einer der letzten im mittleren Dienst und der, den die Neuen zuerst fragen. Hat die Schneeketten der Streifenwagen im Kopf, jede Größe, und wechselt sie schneller als jeder andere auf der Wache. Spielt in der Altherrenmannschaft des Handballvereins neben Stéphane Morel und verliert genauso ungern wie er.
+**Kevin Logan (52), Polizeihauptmeister in der Dienstgruppe B** — einer der letzten im mittleren Dienst und der, den die Neuen zuerst fragen. Hat die Schneeketten der Streifenwagen im Kopf, jede Größe, und wechselt sie schneller als jeder andere auf der Wache. Spielt in der Altherrenmannschaft des Handballvereins neben Stéphane Morel und verliert genauso ungern wie er. *(Entwurf)*
 
 ### Bezirksdienst
 
