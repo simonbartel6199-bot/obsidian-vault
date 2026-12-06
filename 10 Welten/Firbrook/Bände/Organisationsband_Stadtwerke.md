@@ -238,7 +238,7 @@ Die Profile der Leitung stehen in Kapitel 3, die der übrigen in den genannten B
 | | Multicar, Kehrmaschinen, Kompaktlader | Führerschein C1 oder T und Einweisung |
 | | Grünpflege mit Motorsäge | Motorsägenlehrgang; Baumpflege nur mit Seilklettertechnik |
 | | Straßen | Straßenwärterin oder Straßenwärter |
-| | Lawinendienst *(Entwurf)* | Befähigungsschein für Sprengarbeiten, Ausbildung in Lawinenkunde |
+| | Lawinendienst | Befähigungsschein für Sprengarbeiten, Ausbildung in Lawinenkunde |
 | **Alle** | Bereitschaft | mindestens zwei Jahre im Bereich, Einweisung in die Anlagen und Netze des ganzen Tals |
 
 ### Wie man dahin kommt
@@ -279,7 +279,7 @@ Fahrerinnen und Fahrer für Müllabfuhr und Winterdienst kommen oft aus anderen 
 
 Aus Auszubildenden, Quereinsteigern und Aushilfen werden feste Kräfte, sobald eine Stelle frei wird; die Bereichsleitungen kennen sie dann schon aus der Arbeit.
 
-## 9 · Abläufe *(Entwurf)*
+## 9 · Abläufe
 
 ### Störungsannahme
 
