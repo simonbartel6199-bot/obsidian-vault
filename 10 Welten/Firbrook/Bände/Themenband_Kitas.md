@@ -1,4 +1,4 @@
-# Themenband Kitas *(Entwurf)*
+# Themenband Kitas
 
 **Zweck:** der Band über die Kindertagesstätten im Tal — die Kitas der Stadt, die Kitas in den Dörfern und die Kitas der Kirchen. Er regelt, welche Kitas es gibt, wer sie trägt und leitet, wie viele Plätze sie haben, wie der Tag und das Jahr dort laufen und wie die Kinder hinkommen. Die Schulen stehen im Themenband Bildung, die Ämter im Organisationsband Stadtverwaltung, die Gemeinden im Themenband Kirchen und Glaube.
 
@@ -212,7 +212,7 @@ Zwei der sechzehn Kitas der Stadt tragen Kirchengemeinden; beide sind evangelisc
 
 **Überschneidungen mit anderen Bänden.** Die Grundschulen stehen im Themenband Bildung, das Jugendamt im Organisationsband Stadtverwaltung, die Gemeinden im Themenband Kirchen und Glaube, die Kitas der Dörfer in den Ortsbänden, die Feste im Terminregister, der Weg zur Kita mit Bahn und Bus im Themenband Nahverkehr.
 
-## 8 · Der Weg zur Kita *(Entwurf)*
+## 8 · Der Weg zur Kita
 
 **Zu Fuß.** Die meisten Kinder werden zu Fuß gebracht; keine Kita liegt weiter als ein paar hundert Meter von den Häusern ihres Viertels. Elsie Midgley geht mit ihren Eltern durch Klosterbrunn zur Kita im Norden, wo Vicky Oldroyd, die Nachbarin, schon wartet. Lotta Wiegand kommt aus den Gehöften der Unterstadt.
 
