@@ -87,18 +87,18 @@
 - **Baustile der Altstadt:**
   - **Gassen:** zum Teil eng; Fachwerkhäuser, im Erdgeschoss Läden im Stil der Pariser Haussmann-Bauten unter den Fachwerkgeschossen.
   - **Hauptplatz:** Häuser in Weserrenaissance und neoflämischer Renaissance gemischt; das Rathaus ebenso, Einzelheiten im Gebäudeführer. Stil der Kathedrale im Gebäudeführer.
-  - **Hauptstraßen:** Jede Hauptstraße ist durchgehend in einem Stil gebaut, die Stile werden nicht gemischt. Die Salzstraße (Westtor – Hauptplatz) bekommt Häuser nach Edinburgh mit 3–4 Geschossen und bunten Fassaden im Erdgeschoss. Die Südstraße (Südtor – Brücke – Hauptplatz) bekommt Häuser in neoflämischer Renaissance, passend zum Hauptplatz; im Erdgeschoss Läden, Gewerbe, Restaurants und Cafés. Die Nordstraße (Nordtor – Hauptplatz) bekommt Häuser nach Edinburgh, als Übergang zu den Steinhäusern der Unterstadt: Alle Erdgeschosse sind bunt; zum Nordtor hin wird der Übergang sanft und stetig, der Rauputz wird seltener, Schiefer weicht Kalksteinplatten, Staffelgiebel werden häufiger. Die Oststraße bekommt englisches Schwarz-Weiß-Fachwerk der Tudor- und elisabethanischen Zeit, ganz vereinzelt Steinhäuser aus Kalkstein am Ende zum Hauptplatz.
+  - **Hauptstraßen:** Jede Hauptstraße ist durchgehend in einem Stil gebaut, die Stile werden nicht gemischt. Die Salzstraße (Westtor – Hauptplatz) bekommt Häuser nach Edinburgh mit 3–4 Geschossen und bunten Fassaden im Erdgeschoss. Die Diviciacosstraße (Südtor – Brücke – Hauptplatz) bekommt Häuser in neoflämischer Renaissance, passend zum Hauptplatz; im Erdgeschoss Läden, Gewerbe, Restaurants und Cafés. Die Untertorstraße (Nordtor – Hauptplatz) bekommt Häuser nach Edinburgh, als Übergang zu den Steinhäusern der Unterstadt: Alle Erdgeschosse sind bunt; zum Nordtor hin wird der Übergang sanft und stetig, der Rauputz wird seltener, Schiefer weicht Kalksteinplatten, Staffelgiebel werden häufiger. Die Pilgerstraße bekommt englisches Schwarz-Weiß-Fachwerk der Tudor- und elisabethanischen Zeit, ganz vereinzelt Steinhäuser aus Kalkstein am Ende zum Hauptplatz.
 - **Bebauung**: Jedes Haus ist mit der Fläche gezeichnet, die es einnimmt; die Häuser stehen in geschlossener Reihe an der Straße, dahinter Höfe und Gärten im Blockinneren. Grundflächen je Haustyp:
   - **Gassen (Fachwerk):** 6–9 m breit, 9–12 m tief; 2–3 Geschosse und Dach, trauf- und giebelständig gemischt; im Erdgeschoss zum Teil Läden.
   - **Hauptplatz (Weserrenaissance und neoflämische Renaissance):** giebelständig, 8–14 m breit, 14–18 m tief; 3–4 Geschosse.
-  - **Salzstraße und Nordstraße (Edinburgh):** 7–10 m breit, 12–16 m tief; 3–4 Geschosse; zwischen einzelnen Häusern schmale Durchgänge (Closes) in die Höfe.
-  - **Südstraße (neoflämische Renaissance):** 7–10 m breit, 14–16 m tief; 3–4 Geschosse; Läden, Gewerbe und Gastronomie im Erdgeschoss.
-  - **Oststraße (Tudor):** 7,5–15 m breit, 20–25 m tief; 2–3 Geschosse und Dachgeschoss; Läden im Erdgeschoss.
+  - **Salz- und Untertorstraße (Edinburgh):** 7–10 m breit, 12–16 m tief; 3–4 Geschosse; zwischen einzelnen Häusern schmale Durchgänge (Closes) in die Höfe.
+  - **Diviciacosstraße (neoflämische Renaissance):** 7–10 m breit, 14–16 m tief; 3–4 Geschosse; Läden, Gewerbe und Gastronomie im Erdgeschoss.
+  - **Pilgerstraße (Tudor):** 7,5–15 m breit, 20–25 m tief; 2–3 Geschosse und Dachgeschoss; Läden im Erdgeschoss.
   - **Uferstraße und Kanal:** schmale Häuser direkt am Wasser wie im Kanalviertel von Gartenfeld, 5–7 m breit, 10–14 m tief; 2–3 Geschosse.
   - **Einrichtungen der Altstadt:** Bürgerbüro neben dem Rathaus am Nordbogen, Tourist-Information am Westbogen des Hauptplatzes; die Post an der Salzstraße gleich am Platz, weil der Westbogen zwischen Platz und Uferstraße nur rund 13 m tief ist; Bibliothek, Musikschule und Volkshochschule an drei der kleinen Plätze.
   - **Nutzung:** An den Hauptstraßen und am Hauptplatz hat jedes Haus im Erdgeschoss Gewerbe; darüber Wohnungen, in einigen Obergeschossen Büros. In den Gassen sind die meisten Häuser Einfamilienhäuser; dazwischen Gewerbe, vor allem Manufakturen, Handwerk, Cafés und Restaurants; im Schnitt etwa jedes fünfte Haus in den Gassen hat Gewerbe. Daraus ergeben sich rund 7.000 Einwohner in der Altstadt, gut ein Fünftel der Stadt (Schätzung).
   - **Freiraum:** Die Häuser stehen dicht an dicht, dazwischen öffnet sich die Altstadt: acht weitere kleine Plätze an Gassenkreuzungen (zusammen 14), vier öffentliche Gärten (je ca. 2.100–2.500 m²), sechs Spielplätze (je ca. 500–600 m²) und zehn kleine öffentliche Höfe (je ca. 330–430 m²) im Inneren der Blöcke, jeweils über einen schmalen Durchgang von der Gasse erreichbar. Die übrigen Blockinnenflächen sind private Höfe und Gärten.
-  - **Im Plan:** 3.101 Häuser, davon 2.527 an den Gassen, 253 am Wasser, 115 an West- und Nordstraße, 117 an der Südstraße, 82 an der Oststraße und 7 am Hauptplatz; überbaut sind rund 25 % der Altstadt.
+  - **Im Plan:** 3.101 Häuser, davon 2.527 an den Gassen, 253 am Wasser, 115 an Salz- und Untertorstraße, 117 an der Diviciacosstraße, 82 an der Pilgerstraße und 7 am Hauptplatz; überbaut sind rund 25 % der Altstadt.
 
 
 ### Aubry-Ring
@@ -195,8 +195,8 @@
 ### Straßenbahn
 
 - **Spurweite und Gleise:** Meterspur; in der Stadt zweigleisig, nach Glenhaven eingleisig mit Ausweichen.
-- **Linie 1:** Talstation der Seilbahn – Arena – Ategnatastraße – Nordtor – Nordstraße – Hauptplatz (an der geraden Seite vor der Kathedrale) – Südstraße – Südtor – Herluinstraße – Bahnhof; ca. 9,4 km.
-- **Linie 2:** Sveinssonstraße am Stadtrand (Wiekmarkt) – Schulzentrum – Westtor – Salzstraße – Hauptplatz (Südbogen) – Oststraße – Osttor – Senovirastraße – Stadion und Festwiese – Landstraße – Glenhaven; ca. 7,7 km.
+- **Linie 1:** Talstation der Seilbahn – Arena – Ategnatastraße – Nordtor – Untertorstraße – Hauptplatz (an der geraden Seite vor der Kathedrale) – Diviciacosstraße – Südtor – Herluinstraße – Bahnhof; ca. 9,4 km.
+- **Linie 2:** Sveinssonstraße am Stadtrand (Wiekmarkt) – Schulzentrum – Westtor – Salzstraße – Hauptplatz (Südbogen) – Pilgerstraße – Osttor – Senovirastraße – Stadion und Festwiese – Landstraße – Glenhaven; ca. 7,7 km.
 - **Linie 3 (Ringlinie):** auf dem Aubry-Ring in beiden Richtungen; im Bahnhofsviertel verlassen die Gleise den Ring, führen über die Herluinstraße zum Bahnhofsplatz und über die Bahnhofstraße und die Straßen des Kanalviertels zurück; ca. 11,1 km.
 - **Linie E (Sonderlinie):** Bahnhof – Isabeaustraße – Betriebshof – Rennstrecke, nur zu Veranstaltungen; sonst Zufahrt zum Betriebshof (Betriebsgleis); ca. 4,5 km.
 - **Knotenpunkt Bahnhof:** Am Bahnhofsplatz treffen sich Bahn, Busbahnhof und die Linien 1, 3 und E; Linie 2 kreuzt Linie 1 am Hauptplatz und den Aubry-Ring an der West- und an der Senovirastraße.
