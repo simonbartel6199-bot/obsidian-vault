@@ -59,7 +59,7 @@
 
 ---
 
-## 3 · Strom *(Entwurf)*
+## 3 · Strom
 
 | Feld | Angabe |
 |---|---|
