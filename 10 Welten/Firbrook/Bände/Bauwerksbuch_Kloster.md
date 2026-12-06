@@ -462,7 +462,7 @@ Die Glocken im Torhaus und im Vierungsturm läuten zu den Gebetszeiten.
 
 **Die Gemeinde.** Die Kirche ist auch die Pfarrkirche von Klosterbrunn. Die Gemeinde feiert im Langhaus vor dem Lettner: sonntags das Hochamt, dazu Taufen, Hochzeiten und Beerdigungen. Außerhalb von Gottesdiensten und Veranstaltungen ist die Kirche für alle offen.
 
-**Die Hochschule.** An der Isla-Hochschule für Theologie studieren junge Mönche, Priesteramtskandidaten und weltliche Studierende. Gelehrt werden Theologie, Kirchenmusik, Handschriftenkunde und Geschichte *(Entwurf)*. Dozenten sind Mönche und Gastdozenten.
+**Die Hochschule.** An der Isla-Hochschule für Theologie studieren junge Mönche, Priesteramtskandidaten und weltliche Studierende. Gelehrt werden Theologie, Kirchenmusik, Handschriftenkunde und Geschichte. Dozenten sind Mönche und Gastdozenten.
 
 **Für Gläubige.** Das Kloster versteht sich als offenes Haus des Gebets:
 - **Alle Gebetszeiten** von der Vigil bis zur Komplet sind offen. Vor dem Lettner sind Bänke für die Mitbetenden reserviert. Zu den Gebetszeiten steht die **Tür im Lettner** offen, so sieht man aus der Vierung in den Chor und kann mitsingen.

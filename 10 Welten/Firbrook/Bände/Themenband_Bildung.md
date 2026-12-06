@@ -146,7 +146,7 @@
 
 **Wann es voll ist.** Am 1. April, wenn der neue Kurs der Pflegeschule in der Rotunde steht, und am 1. September, wenn in den Betrieben die neuen Auszubildenden anfangen. An den Schultagen der Berufsschule ist der erste RE am Morgen voller Auszubildender.
 
-## 5 · Isla-Hochschule *(Entwurf)*
+## 5 · Isla-Hochschule
 
 | Feld | Angabe |
 |---|---|

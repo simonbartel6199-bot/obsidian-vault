@@ -86,7 +86,7 @@ Aus dem Zahlenregister und dem Stadtbuch; die Summe ist gerechnet.
 
 | Gruppe | Zahl | Stand |
 |---|---|---|
-| Studierende der Isla-Hochschule | rund 350 *(Entwurf)* | Themenband Bildung, Kapitel 5 |
+| Studierende der Isla-Hochschule | rund 350 | Themenband Bildung, Kapitel 5 |
 | Gäste: Betten, Übernachtungen, Tagesgäste | *(offen)* | mit dem Themenband Sehenswürdigkeiten und Tourismus |
 | Saisonkräfte | *(offen)* | mit dem Themenband Wirtschaft und Handel |
 
