@@ -234,7 +234,7 @@
 **Wer sich was teilt.**
 - **Räume:** Der Saal der Stadtpfeifer in der Musikschule gehört an Abenden der Gälischen Gesellschaft; die Volkshochschule lehrt Sprachen mit der Gälischen Gesellschaft und dem Norden-Verein.
 - **Personal:** Die Lehrkräfte stellt das Land, die Hausmeister, Sekretariate und Integrationshelfer die Stadt; Kursleitende der Volkshochschule kommen aus Vereinen, Werkstätten und der Hochschule.
-- **Wege:** Die Schülerinnen und Schüler fahren mit den Linien im 10-Minuten-Takt, der werktags von 5 bis 20 Uhr gilt, aus Neelville mit der RB und aus Candlewick mit dem Passbus (Themenband Nahverkehr).
+- **Wege:** Die Schüler fahren mit dem Nahverkehr zur Schule (Themenband Nahverkehr).
 
 **Wer das Tal verlässt.** Für die Berufsschule und jedes Studium außer an der Isla-Hochschule geht man aus dem Tal; rund die Hälfte eines Jahrgangs bleibt (Gesellschaftsstruktur).
 
