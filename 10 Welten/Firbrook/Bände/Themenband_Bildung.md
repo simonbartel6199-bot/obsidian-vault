@@ -213,7 +213,7 @@
 **Leitung und Lehrende:**
 - **Patricia Tudor (56), Leiterin der Musikschule** — Harfenistin aus Wales, spielt jeden ersten Advent im Saal der Stadtpfeifer das Konzert, mit dem die Musikschule den Winter eröffnet. Hat durchgesetzt, dass jedes Kind im ersten Jahr ein Instrument mit nach Hause nehmen darf, ohne dafür zu zahlen.
 - **Romain Quinn (36), Lehrer für Geige** — spielt in der Band der Ceilidh und bringt seinen Schülern die alten Tanzweisen des Tals bei, bevor sie die Etüden lernen.
-- **Morag Tait (54), Musiklehrerin und Pipe Major der Firbrook Pipe Band** — unterrichtet Dudelsack und die erste Frau als Pipe Major der Band (Buch der kleinen Vereine).
+- **Morag Tait (54), Musiklehrerin und Pipe Major der Firbrook Pipe Band** — unterrichtet Dudelsack; sie ist die erste Frau als Pipe Major der Band (Buch der kleinen Vereine).
 
 **Geschichte.** 1612 baut Stadtpfeifer Iolyn, Meister der Musiker, die zu Festen, Ratssitzungen und vom Turm spielen, das Haus mit Probensaal; er lässt die Notenbänder in die Brüstungen schnitzen und die Lyra als Wetterfahne auf den First setzen. 1742 baut Ivor hier die Teile der Domorgel, 1887 probt Eirlys MacGillivray hier mit dem Mädchenchor der Kathedrale. Heute ist das Haus die Musikschule (GF ST-18).
 
