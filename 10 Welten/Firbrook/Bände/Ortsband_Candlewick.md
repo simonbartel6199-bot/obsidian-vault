@@ -171,7 +171,7 @@ Hausnummern wechselseitig, links ungerade, rechts gerade, vom Dorfplatz aus aufs
 | Hotel mit Saloon-Bar (BS-04) | Fenwick Square 3 |
 | General Store mit Post, Café und Rathaus | Fenwick Square 5 |
 | Holzkirche (BS-03) | Cathal Street 5 |
-| Außenposten der Polizeiinspektion | Main Street 14 *(Entwurf)* |
+| Außenposten der Polizeiinspektion | Main Street 14 |
 
 ---
 

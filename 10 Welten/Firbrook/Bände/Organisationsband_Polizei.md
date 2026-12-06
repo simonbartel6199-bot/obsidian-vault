@@ -19,7 +19,7 @@
 | **Finanzierung** | Landeshaushalt: Personal, Fahrzeuge und Ausstattung zahlt das Land; das Gebäude an der Ategnatastraße gehört der Stadt |
 | **Wer über Anschaffungen entscheidet** | das Polizeipräsidium im Rahmen des Landeshaushalts, auf Anforderung der Inspektionsleitung |
 | **Zuständigkeitsgebiet** | das ganze Tal: Stadt Firbrook und die Ortsgemeinden Glenhaven, Neelville und Candlewick, rund **39.360** Einwohner, dazu die Gäste, die Pässe und die Rennstrecke |
-| **Standorte** | **Polizeiinspektion** an der Ategnatastraße 2 (GF ST-37) · **Außenposten Candlewick** an der Main Street 14 (Kapitel 4) *(Entwurf)* |
+| **Standorte** | **Polizeiinspektion** an der Ategnatastraße 2 (GF ST-37) · **Außenposten Candlewick** an der Main Street 14 (Kapitel 4) |
 | **Personalstärke** | rund **110** Beschäftigte, davon zwei im Außenposten Candlewick (Kapitel 3) |
 | **Dienstform** | Wach- und Streifendienst rund um die Uhr in fünf Dienstgruppen im Wechselschichtdienst; Kriminalpolizei, Bezirksdienst und Verwaltung im Tagdienst mit Rufbereitschaft |
 | **Fahrzeuge** | Streifenwagen von Audi, Mannschaftswagen Ford Transit, kleine Fahrzeuge für die engen Gassen, Fahrzeuge der Verkehrspolizei (Kapitel 5) |
@@ -159,7 +159,7 @@ Zwei Beamte des Bezirksdienstes sitzen in Candlewick und betreuen das Dorf, die 
 
 ---
 
-## 4 · Standorte *(Entwurf)*
+## 4 · Standorte
 
 > **Zuschnitt.** Die Inspektion hat zwei Standorte: das Amtshaus von 1891 an der Ategnatastraße in der Unterstadt und den Außenposten an der Main Street in Candlewick.
 
