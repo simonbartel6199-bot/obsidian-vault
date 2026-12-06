@@ -67,6 +67,8 @@ Weihnachtsmarkt der Stadt
   - [[Stadtbuch#Im Jahreslauf]]
   - [[Stadtbuch#Wer mit wem nicht redet]]
   - [[Stadtbuch#Die Fraktionen]]
+- [[Themenband_Bildung]]
+  - [[Themenband_Bildung#7 · Musikschule]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#7 · Güterverkehr]]
   - [[Themenband_Infrastruktur#8 · Telefon, Internet und Post]]

@@ -14251,10 +14251,10 @@
   "rolle": "Leiter der Volkshochschule",
   "text": "kam aus Kanada als Lehrer für Englisch und hat in seinem ersten Winter im Tal selbst einen Kurs in Gälisch belegt. Sitzt in der alten Zunftstube unter dem Schild mit dem Maultier und hängt an jedes neue Programmheft eine Seite mit einer Sage aus dem Tal.",
   "band": "Themenband_Bildung",
-  "abschnitt": "6 · Volkshochschule *(Entwurf)*",
+  "abschnitt": "6 · Volkshochschule",
   "kopf": [
    "Themenband Bildung *(Entwurf)*",
-   "6 · Volkshochschule *(Entwurf)*"
+   "6 · Volkshochschule"
   ],
   "zeile": 188,
   "art": "prosa"
@@ -14265,12 +14265,54 @@
   "rolle": "Programmplanerin",
   "text": "stellt zweimal im Jahr das Programm zusammen und fragt dafür in jedem Viertel nach, was die Leute lernen wollen. Hat den Kurs „Lesen der alten Hausinschriften“ eingeführt, der jedes Semester als Erster voll ist.",
   "band": "Themenband_Bildung",
-  "abschnitt": "6 · Volkshochschule *(Entwurf)*",
+  "abschnitt": "6 · Volkshochschule",
   "kopf": [
    "Themenband Bildung *(Entwurf)*",
-   "6 · Volkshochschule *(Entwurf)*"
+   "6 · Volkshochschule"
   ],
   "zeile": 189,
+  "art": "prosa"
+ },
+ {
+  "name": "Patricia Tudor",
+  "alter": 56,
+  "rolle": "Leiterin der Musikschule",
+  "text": "Harfenistin aus Wales, spielt jeden ersten Advent im Saal der Stadtpfeifer das Konzert, mit dem die Musikschule den Winter eröffnet. Hat durchgesetzt, dass jedes Kind im ersten Jahr ein Instrument mit nach Hause nehmen darf, ohne dafür zu zahlen.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "7 · Musikschule *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "7 · Musikschule *(Entwurf)*"
+  ],
+  "zeile": 214,
+  "art": "prosa"
+ },
+ {
+  "name": "Romain Quinn",
+  "alter": 36,
+  "rolle": "Lehrer für Geige",
+  "text": "spielt in der Band der Ceilidh und bringt seinen Schülern die alten Tanzweisen des Tals bei, bevor sie die Etüden lernen.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "7 · Musikschule *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "7 · Musikschule *(Entwurf)*"
+  ],
+  "zeile": 215,
+  "art": "prosa"
+ },
+ {
+  "name": "Morag Tait",
+  "alter": 54,
+  "rolle": "Musiklehrerin und Pipe Major der Firbrook Pipe Band",
+  "text": "unterrichtet Dudelsack und die erste Frau als Pipe Major der Band (Buch der kleinen Vereine).",
+  "band": "Themenband_Bildung",
+  "abschnitt": "7 · Musikschule *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "7 · Musikschule *(Entwurf)*"
+  ],
+  "zeile": 216,
   "art": "prosa"
  },
  {

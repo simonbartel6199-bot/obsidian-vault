@@ -45,5 +45,7 @@ Baujahre 1612 · Fachwerk über steinernem Erdgeschoss, wie die Fachwerkgassen �
   - [[Terminregister#Monatlich und vierteljährlich]]
   - [[Terminregister#Winter]]
   - [[Terminregister#Herbst]]
+- [[Themenband_Bildung]]
+  - [[Themenband_Bildung#7 · Musikschule]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#Adressen]]

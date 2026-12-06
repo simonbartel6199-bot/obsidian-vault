@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1094,
+ "naechste": 1096,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -657,7 +657,7 @@
    "name": "Eirlys MacGillivray",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Eirlys MacGillivray.md",
    "geburtsjahr": null,
-   "zeit": "1887–1887 (Jahreszahlen in den Fundstellen)",
+   "zeit": "1612–1887 (Jahreszahlen in den Fundstellen)",
    "rolle": "1887 · Der Mädchenchor: Eirlys MacGillivray, Lehrerin an der Klosterschule, gründet den Mädchenchor des Doms, den ersten",
    "status": "aktiv",
    "seit": "2026-12-03"
@@ -1578,7 +1578,7 @@
    "name": "Orgelbauer Ivor",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Orgelbauer Ivor.md",
    "geburtsjahr": null,
-   "zeit": "1742–1748 (Jahreszahlen in den Fundstellen)",
+   "zeit": "1612–1887 (Jahreszahlen in den Fundstellen)",
    "rolle": "Erbaut 1742 von Orgelbauer Ivor; man nennt sie die Ivor-Orgel.",
    "status": "aktiv",
    "seit": "2026-12-03"
@@ -9975,7 +9975,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Leitung"
+   "rolle": "Leitung; Musiklehrerin und Pipe Major der Firbrook Pipe Band"
   },
   {
    "id": "FB-P-00998",
@@ -10942,6 +10942,26 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Programmplanerin"
+  },
+  {
+   "id": "FB-P-01094",
+   "seit": "2026-12-06",
+   "name": "Patricia Tudor",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Patricia Tudor.md",
+   "geburtsjahr": 1970,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Leiterin der Musikschule"
+  },
+  {
+   "id": "FB-P-01095",
+   "seit": "2026-12-06",
+   "name": "Romain Quinn",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Romain Quinn.md",
+   "geburtsjahr": 1990,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Lehrer für Geige"
   }
  ],
  "weltjahr": 2026,

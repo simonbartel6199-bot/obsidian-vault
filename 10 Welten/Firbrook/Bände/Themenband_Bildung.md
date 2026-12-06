@@ -174,7 +174,7 @@
 
 **Wann es voll ist.** Mit Beginn der Semester im Oktober und April; morgens vor den Vorlesungen in der Kollegskapelle und mittags in der Great Hall. Alle 350 sind nie zugleich da: Nicht jeder Tag ist ein Vorlesungstag, manches läuft aus der Ferne, und nicht jeder kommt zu jeder Vorlesung; so reichen die Plätze an den Langtischen. Zu den Semesterferien wird es im Hof still.
 
-## 6 · Volkshochschule *(Entwurf)*
+## 6 · Volkshochschule
 
 | Feld | Angabe |
 |---|---|
@@ -200,9 +200,28 @@
 
 **Wann es voll ist.** Im Herbst- und im Frühjahrssemester an den Abenden unter der Woche. Im Winter sind die Kurse am vollsten, wenn draußen früh Dunkel ist; im Advent kommen die Kränze und das Backen dazu.
 
-## 7 · Musikschule
+## 7 · Musikschule *(Entwurf)*
 
-*(folgt)*
+| Feld | Angabe |
+|---|---|
+| **Träger** | die Stadt, Amt 40 |
+| **Liegenschaft** | das Haus der Stadtpfeifer, Müllergasse 2, Neustadt (GF ST-18) |
+| **Größe** | rund 900 Schülerinnen und Schüler, rund 35 Lehrkräfte |
+| **Fächer** | Streicher, Bläser, Tasten, Gitarre, Harfe, Schlagwerk, Gesang; dazu Dudelsack und Trommel mit der Pipe Band |
+| **Für wen** | Kinder ab vier, Jugendliche und Erwachsene aus der Stadt und den Dörfern |
+
+**Leitung und Lehrende:**
+- **Patricia Tudor (56), Leiterin der Musikschule** — Harfenistin aus Wales, spielt jeden ersten Advent im Saal der Stadtpfeifer das Konzert, mit dem die Musikschule den Winter eröffnet. Hat durchgesetzt, dass jedes Kind im ersten Jahr ein Instrument mit nach Hause nehmen darf, ohne dafür zu zahlen.
+- **Romain Quinn (36), Lehrer für Geige** — spielt in der Band der Ceilidh und bringt seinen Schülern die alten Tanzweisen des Tals bei, bevor sie die Etüden lernen.
+- **Morag Tait (54), Musiklehrerin und Pipe Major der Firbrook Pipe Band** — unterrichtet Dudelsack und die erste Frau als Pipe Major der Band (Buch der kleinen Vereine).
+
+**Geschichte.** 1612 baut Stadtpfeifer Iolyn, Meister der Musiker, die zu Festen, Ratssitzungen und vom Turm spielen, das Haus mit Probensaal; er lässt die Notenbänder in die Brüstungen schnitzen und die Lyra als Wetterfahne auf den First setzen. 1742 baut Ivor hier die Teile der Domorgel, 1887 probt Eirlys MacGillivray hier mit dem Mädchenchor der Kathedrale. Heute ist das Haus die Musikschule (GF ST-18).
+
+**Das Haus.** Im Saal der Stadtpfeifer wird geprobt und gespielt; die Unterrichtsräume liegen in den beiden Fachwerkgeschossen, die Kleinsten singen im Eckerker. Am ersten Samstag im Monat gehört der Saal im Winterhalbjahr der Ceilidh der Gälischen Gesellschaft, dazu der Burns-Abend im Januar und der Liederabend zu Samhain (Terminregister).
+
+**Mit wem sie spielt.** Die Pipe Band der Gälischen Gesellschaft probt im Haus; ihr Nachwuchs lernt hier Dudelsack und Trommel. Die Kinder spielen in den Chören der Kirchen und in der Jugendkapelle der Blaskapelle Neelville; wer Kirchenmusik studieren will, geht danach an die Isla-Hochschule.
+
+**Wann es voll ist.** Nachmittags nach der Schule, wenn aus allen Fenstern am Platz Musik kommt. Im Advent, wenn jede Gruppe für die Konzerte in den Kirchen und auf dem Weihnachtsmarkt probt.
 
 ## 8 · Was quer liegt
 
