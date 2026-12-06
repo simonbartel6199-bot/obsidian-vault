@@ -20,6 +20,7 @@ Einzelhof im Südwesten jenseits der Firwater, Weidehof
 - Finlay Grant (40), Metzgerei Grant — dritte Generation, verkauft Weidefleisch vom MacPherson-Hof und räuchert die Wurst in der Kammer im Hof.
 - Grant holt sein Fleisch vom MacPherson-Hof, Hinrichs ihr Mehl vom Munro-Hof.
 - Marga Rine (39), Feinkost am Kai — verkauft Butter vom MacPherson-Hof, Öle, Käse und Eingelegtes in einem Laden im Souterrain.
+- Der MacPherson-Hof.
 - Metzgerei Boysen; Gunnar Boysen, 72, steht noch jeden Samstag hinter der Theke, unter der Woche sein Sohn; Weidefleisch vom MacPherson-Hof und eigene Würste.
 
 ## Verbunden mit
@@ -34,5 +35,7 @@ Einzelhof im Südwesten jenseits der Firwater, Weidehof
   - [[Buch_der_Menschen_Firbrook#Im Kanalviertel]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Höfe]]
+- [[Themenband_Infrastruktur]]
+  - [[Themenband_Infrastruktur#3 · Strom]]
 - [[Viertelband_West]]
   - [[Viertelband_West#An der Sveinssonstraße]]

@@ -56,3 +56,45 @@
 **Über das Jahr.** Im Frühjahr, wenn der Schnee schmilzt, laufen die Quellen am stärksten; das Labor prüft dann öfter, weil das Wasser trüber werden kann. Im Sommer ist der Verbrauch am höchsten, mit den Gästen, den Gärten und den Almen. Im Winter liegen die Leitungen sicher unter dem Frost, aber wo eine Hausleitung zu flach liegt oder ein Keller kalt bleibt, friert es; dann ist die Bereitschaft unterwegs. Im Advent, wenn Stadt und Hotels voll sind, steigt der Verbrauch wieder.
 
 **Was daraus folgt.** Das Tal trinkt sein eigenes Wasser, aus dem eigenen Berg. Wer zu Besuch kommt, bekommt im Gasthaus ungefragt eine Karaffe Leitungswasser auf den Tisch.
+
+---
+
+## 3 · Strom *(Entwurf)*
+
+| Feld | Angabe |
+|---|---|
+| **Erzeugung** | Heizkraftwerk an der Isabeaustraße 31 (ST-45) mit Kraft-Wärme-Kopplung; kleine Wasserkraftwerke am Mühlkanal und an den Bächen |
+| **Brennstoffe** | Müll, Hackschnitzel, Steinkohle und Erdgas, dazu Thermalwasser als Ergänzung für die Wärme |
+| **Verbindung nach außen** | Umspannwerk 110/20 kV an der Senovirastraße 44 |
+| **Netz** | 20-kV-Netz zu den Ortsnetzstationen in Stadt, Dörfern und Vorland, von dort die Leitungen in die Häuser |
+| **Licht** | Straßenbeleuchtung in der ganzen Stadt, Weihnachtsbeleuchtung in der Altstadt |
+| **Leitung des Netzes** | Netzleitstelle im Heizkraftwerk |
+| **Träger** | Stadtwerke, Bereich Erzeugung (Kraftwerk, Wasserkraft, Netzleitstelle) und Bereich Netze (Leitungen, Licht) |
+
+**Das Heizkraftwerk.** Seit 1899 steht an der Isabeaustraße das Kraftwerk aus rotem Backstein; 1968 hat Gwladys Penry es zum Heizkraftwerk umgebaut, das Strom und Fernwärme zugleich liefert. Bis dahin lief es mit **Steinkohle**, die über das Anschlussgleis kam. Heute stehen im Kesselhaus drei Kessel, jeder für seinen Brennstoff:
+
+| Kessel | Brennstoff | Aufgabe |
+|---|---|---|
+| **Kessel 1**, Rostfeuerung | Müll aus der eigenen Abfuhr und Hackschnitzel | Grundlast das ganze Jahr; mit eigener Rauchgasreinigung am Kesselhaus |
+| **Kessel 2**, Kohlekessel | Steinkohle, dazu Hackschnitzel beigemischt | Mittellast im Winter |
+| **Kessel 3**, Gaskessel | Erdgas aus der Leitung von außerhalb des Tals | Spitzenlast an den kältesten Tagen, Reserve bei Revisionen |
+
+Der Dampf treibt im Maschinenhaus die Turbine; neben ihr steht, grün gestrichen, die Dampfmaschine von 1899. Kohle und Hackschnitzel kommen mit dem Zug über das Anschlussgleis entlang der Isabeaustraße, der Müll mit den Fahrzeugen der Stadtwerke. Die Hackschnitzel stammen aus Waldpflege und Sägewerken im Tal und im Vorland.
+
+**Der Kohleausstieg.** Der Kohlekessel steht auf Zeit: Bis spätestens 2038 muss er vom Netz. Die Stadtwerke wollen ihn bis dahin ganz auf Holz umstellen, doch Holz aus dem Tal gibt es wegen der Schutzgebiete nur wenig, und was aus dem Vorland kommt, kostet. Im Stadtrat wird darüber gestritten, wie viel Holz von außen das Tal kaufen will und ob eine größere Geothermie sich lohnt.
+
+**Die Wasserkraft.** Am Mühlkanal in der Neustadt und an den Bächen laufen kleine Wasserkraftwerke, manche in alten Mühlen. Sie liefern das ganze Jahr, am meisten zur Schneeschmelze, am wenigsten im Spätwinter, wenn die Bäche zugefroren sind.
+
+**Der MacPherson-Hof.** Der Hof versorgt sich mit seiner Biogasanlage selbst und speist höchstens einen Überschuss ins Netz *(offen: Leistung der Anlage, kommt mit dem Hausbuch des Hofes)*.
+
+**Das Umspannwerk.** An der Senovirastraße verbindet das Umspannwerk das Tal mit dem 110-kV-Netz außerhalb. Hier gleicht das Tal aus: Im Winter, wenn das Heizkraftwerk voll läuft, gibt es Strom ab, im Sommer bezieht es dazu.
+
+**Das Netz.** Vom Umspannwerk und vom Heizkraftwerk läuft das 20-kV-Netz zu den Ortsnetzstationen in den Vierteln, in kleinen Häuschen aus Stein oder in Kellern der Altstadt; von dort gehen die Leitungen in die Häuser. In der Stadt liegt alles als Kabel im Boden, hinaus in die Dörfer und ins Vorland zum Teil als Freileitung entlang der Landstraßen. Das Netz bis ins Vorland betreut der Ingenieur **Matthieu Leroux**; geplant hat er auch die Ladesäulen an der Tankstelle in Neelville. Die Straßenbahn bekommt ihren Strom aus demselben Netz über die Gleichrichterwerke der Verkehrsbetriebe (Themenband Nahverkehr).
+
+**Die Netzleitstelle.** Im Heizkraftwerk überwacht die Netzleitstelle rund um die Uhr Strom, Wärme und Wasser; Schichtleiter wie **Rhys Okafor** schalten bei einer Störung um und rufen die Bereitschaft. Bei einem Stromausfall ist nachts die Bereitschaft Netze mit einem Sprinter unterwegs (Organisationsband Stadtwerke, Kapitel 9).
+
+**Das Licht.** In den Gassen der Altstadt hängen schmiedeeiserne Fassadenlaternen, auf Hauptplatz, Brücken und Stegen stehen gusseiserne Kandelaber, in Kirchacker die Laternen von 1885 (Viertelbände). Das Licht ist überall warmweiß. Im November hängt **Lars Krismes** drei Wochen lang vom Hubsteiger aus die Lichterketten in der Altstadt auf und legt am ersten Advent den großen Schalter um, der die ganze Altstadt auf einmal hell macht.
+
+**Über das Jahr.** Im Winter läuft das Heizkraftwerk mit allen Kesseln, weil die Stadt Wärme braucht, und der Strom reicht dann für das Tal und mehr. Im Sommer läuft vor allem Kessel 1; die Wasserkraft hat nach der Schneeschmelze ihre beste Zeit, und über das Umspannwerk kommt dazu, was fehlt. Der Advent ist die Zeit mit dem meisten Licht und dem höchsten Verbrauch.
+
+**Was daraus folgt.** Das Tal macht seinen Strom zum größten Teil selbst und vor allem dann, wenn es ihn am meisten braucht: im Winter, wenn die Pässe zu sein können.

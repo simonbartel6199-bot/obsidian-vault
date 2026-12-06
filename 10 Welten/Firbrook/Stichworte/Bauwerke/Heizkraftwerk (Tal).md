@@ -48,6 +48,7 @@ Baujahre 1899, Umbau zum Heizkraftwerk 1968 · Kraftwerk um 1900 in märkischer 
   - [[Stadtbuch#Verkehr und Versorgung]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#1 · Überblick]]
+  - [[Themenband_Infrastruktur#3 · Strom]]
 - [[Viertelband_Ost]]
   - [[Viertelband_Ost#Adressen]]
 - [[Vorbildband]]

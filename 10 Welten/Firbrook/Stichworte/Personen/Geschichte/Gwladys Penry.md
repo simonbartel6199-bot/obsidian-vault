@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00106"]
 zeit: "1868–1968 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtwerke]]"]
-quelle: ["Gebaeudefuehrer", "Organisationsband_Stadtwerke"]
+quelle: ["Gebaeudefuehrer", "Organisationsband_Stadtwerke", "Themenband_Infrastruktur"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Gwladys Penry
@@ -20,11 +20,13 @@ Die Ingenieurin Gwladys Penry baut die Anlage zum Heizkraftwerk mit Fernwärme f
 - Die Ingenieurin Gwladys Penry baut die Anlage zum Heizkraftwerk mit Fernwärme für die Stadt um; Hallen und Schornstein bleiben stehen.
 - 1868 mit dem Wasserturm und dem Pumpwerk am Fluss von Glenys Paynel; 1899 kommt das Kraftwerk von Euan MacNicol hinzu, 1962 das Wasserwerk, 1968 der Umbau zum Heizkraftwerk durch Gwladys Penry (Kapitel 2)
 - 1962 geht das Wasserwerk am Hang an der Ategnatastraße in Betrieb; es hält den Druck mit Pumpen, und Donald MacGillebride, Archies Enkel, schließt am Wasserturm die Schieber zum letzten Mal. 1968 baut die Ingenieurin Gwladys Penry das Kraftwerk zum Heizkraftwerk um.
+- Das Heizkraftwerk. Seit 1899 steht an der Isabeaustraße das Kraftwerk aus rotem Backstein; 1968 hat Gwladys Penry es zum Heizkraftwerk umgebaut, das Strom und Fernwärme zugleich liefert.
 
 ## Verbunden mit
-- [[Stadtwerke]] · [[Euan MacNicol]] · [[Glenys Paynel]] · [[Donald MacGillebride]] · [[Ategnatastraße]]
+- [[Stadtwerke]] · [[Euan MacNicol]] · [[Glenys Paynel]] · [[Donald MacGillebride]] · [[Ategnatastraße]] · [[Isabeaustraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-45 · Heizkraftwerk · B]]
 - [[Organisationsband_Stadtwerke#1 · Überblick, Träger und Finanzierung]]
 - [[Organisationsband_Stadtwerke#1962–1968 · Wasserwerk und Heizkraftwerk]]
+- [[Themenband_Infrastruktur#3 · Strom]]
