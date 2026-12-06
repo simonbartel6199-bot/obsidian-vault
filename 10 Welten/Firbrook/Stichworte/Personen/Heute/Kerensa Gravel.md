@@ -15,10 +15,10 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-47 Jahre · 69 Nationalpark *(Entwurf)* · 69 Nationalpark · Stadtverwaltung Firbrook
+47 Jahre · 69 Nationalpark · Stadtverwaltung Firbrook
 
 ## Stichworte
-- geht jeden ersten Montag im Monat mit den Rangern hinaus, statt im Büro zu sitzen; kennt die Zahl der Gämsen im Park auf das Tier genau *(Entwurf)*
+- geht jeden ersten Montag im Monat mit den Rangern hinaus, statt im Büro zu sitzen; kennt die Zahl der Gämsen im Park auf das Tier genau
 
 ## Verbunden mit
 - [[Stadtverwaltung Firbrook]] · [[Nationalpark]]

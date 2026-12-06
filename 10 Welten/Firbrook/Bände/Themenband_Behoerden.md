@@ -84,13 +84,13 @@
 
 **Was das bedeutet:** Wer Arbeit sucht, hat es mit Behörden außerhalb des Tals zu tun; wer Hilfe zum Leben braucht, kommt ins Sozialamt in der Stadtverwaltung an der Ategnatastraße, und das Sozialamt kommt, wo nötig, zum Hausbesuch.
 
-## 6 · Land und Wald *(Entwurf)*
+## 6 · Land und Wald
 
 | Wald | Wem er gehört | Wer ihn betreut |
 |---|---|---|
 | **Stadtwald und Talwald** | der Stadt | Revier Stadtwald des Landes, Försterin Wiebke Hansen-Feddersen |
 | **Bergwald und Schutzwald** über den Pässen, außerhalb des Nationalparks | dem Land | Revier Bergwald des Landes, Revierförster Aedd Lutz |
-| **Nationalpark** im Gebirge, seit 1984 | dem Land | Amt 69 Nationalpark der Stadt, Leiterin Kerensa Gravel (Organisationsband Stadtverwaltung) |
+| **Nationalpark** im Gebirge, seit 1984 | dem Tal | Amt 69 Nationalpark der Stadt, Leiterin Kerensa Gravel (Organisationsband Stadtverwaltung) |
 
 **Das Forsthaus.** Beide Reviere sitzen im Forsthaus an der Ategnatastraße 22 im Außengebiet Nord, am Waldrand gleich hinter dem Wasserwerk. Das Land betreut auch den Wald der Stadt.
 

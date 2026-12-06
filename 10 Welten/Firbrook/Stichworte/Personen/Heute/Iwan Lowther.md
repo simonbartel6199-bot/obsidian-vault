@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - 65 Hochbau und Liegenschaften
 - 66 Tiefbau
 - 67 Grünflächen und Friedhöfe
-- 69 Nationalpark *(Entwurf)*
+- 69 Nationalpark
 - Bauingenieur, der lieber auf der Baustelle steht als im Ausschuss; streitet seit Jahren mit dem Denkmalschutz über Fenster
 
 ## Verbunden mit

@@ -36,7 +36,7 @@ Verwaltung der eigenständigen Stadt, über der kein Kreis steht; führt auch di
 - [[Julien Faure]] (42) · 65 Hochbau und Liegenschaften
 - [[Marco Ferraro]] (47) · 36 Straßenverkehr, Zulassung und Führerscheine
 - [[Nicolas Garnier]] (45) · 80 Wirtschaft und Tourismus
-- [[Kerensa Gravel]] (47) · 69 Nationalpark *(Entwurf)*
+- [[Kerensa Gravel]] (47) · 69 Nationalpark
 - [[Iona Gunn]] (38) · 67 Grünflächen und Friedhöfe
 - [[Maeve Hogan]] (50) · 20 Kämmerei
 - [[Clive Holloway]] (60) · Erster Beigeordneter, Dezernat II, allgemeiner Vertreter

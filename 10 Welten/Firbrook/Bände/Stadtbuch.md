@@ -554,7 +554,7 @@ Die Stadt lebt zuerst von ihren Gästen. Seit 1834 ist sie Kurort, mit Kuranlage
 
 ### Die öffentliche Hand
 
-Zweitgrößter Arbeitgeber ist die Stadt selbst mit allem, was sie trägt: Stadtverwaltung mit 344 Stellen *(Entwurf)*, Stadtwerke mit Bauhof, Verkehrsbetriebe, Schulen und Kitas. Dazu kommen das Krankenhaus mit Pflegeheimen und Versorgungszentrum, der Rettungsdienst der Malteser mit rund 95 Stellen, die Polizeiinspektion und die Isla-Hochschule. Weil die Stadt die Aufgaben eines ganzen Tals trägt, arbeiten hier mehr Menschen im öffentlichen Dienst als in anderen Städten ihrer Größe.
+Zweitgrößter Arbeitgeber ist die Stadt selbst mit allem, was sie trägt: Stadtverwaltung mit 344 Stellen, Stadtwerke mit Bauhof, Verkehrsbetriebe, Schulen und Kitas. Dazu kommen das Krankenhaus mit Pflegeheimen und Versorgungszentrum, der Rettungsdienst der Malteser mit rund 95 Stellen, die Polizeiinspektion und die Isla-Hochschule. Weil die Stadt die Aufgaben eines ganzen Tals trägt, arbeiten hier mehr Menschen im öffentlichen Dienst als in anderen Städten ihrer Größe.
 
 ### Handwerk und Manufakturen
 
