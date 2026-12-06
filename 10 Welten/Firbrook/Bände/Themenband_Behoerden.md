@@ -99,3 +99,16 @@
 **Außerhalb des Tals.** Das Vermessungs- und Katasteramt und die Landwirtschaftsbehörde.
 
 **Was das bedeutet:** Wer im Tal einen Baum fällen will, fragt im Forsthaus; wer im Nationalpark etwas will, fragt in der Stadtverwaltung.
+
+## 7 · Straßen und Pässe *(Entwurf)*
+
+| Straße | Wem sie gehört | Wer sie unterhält und räumt |
+|---|---|---|
+| **Bundesstraße** durch die Engstelle | dem Bund, verwaltet von der Straßenbehörde des Landes außerhalb des Tals | im Winter der Bauhof der Stadtwerke im Auftrag |
+| **Passstraße West** über den Salzpass und **Passstraße Ost** über den Pilgrims Pass | dem Land, verwaltet von der Straßenbehörde des Landes | der Bauhof im Auftrag, die Pässe zuletzt |
+| **Straßen der Stadt** | der Stadt | Amt 66 Tiefbau baut, der Bauhof räumt (Organisationsband Stadtverwaltung, Organisationsband Stadtwerke) |
+| **Straßen der Dörfer** | den Ortsgemeinden | der Bauhof im Auftrag |
+
+**Wer sperrt.** Sperrungen wegen Lawinen ordnet Amt 32 an, nach Entscheidung der Lawinenkommission der Stadt unter Vorsitz des Ersten Beigeordneten; den Verkehr regelt Amt 36 (Organisationsband Stadtverwaltung Kap. 9, Organisationsband Stadtwerke Kap. 9).
+
+**Was das bedeutet:** Die Straßen gehören Bund, Land, Stadt und Dörfern, aber im Winter fährt auf allen derselbe Pflug, der orangefarbene des Bauhofs.
