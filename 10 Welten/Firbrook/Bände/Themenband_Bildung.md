@@ -1,4 +1,4 @@
-# Themenband Bildung *(Entwurf)*
+# Themenband Bildung
 
 **Zweck:** der Band über das Lernen im Tal — Grundschulen und Dorfschule, die Agatha-MacCorquodale-Schulen, die berufliche Bildung, die Isla-Hochschule, die Volkshochschule und die Musikschule. Er regelt, welche Schulen es gibt, wer sie trägt und leitet, wie die Kinder und Erwachsenen dorthin kommen und wie das Schuljahr läuft. Die Kitas stehen im Themenband Kitas, die Bibliothek im Themenband Kultur und Medien, die Gebäude im Gebäudeführer und in den Bauwerksbüchern, die Ämter im Organisationsband Stadtverwaltung.
 
@@ -240,7 +240,7 @@
 
 **Überschneidungen mit anderen Bänden.** Die Kitas stehen im Themenband Kitas *(vorgemerkt)*, die Bibliothek im Themenband Kultur und Medien *(vorgemerkt)*, die Schulgebäude im Gebäudeführer, das Kloster im Bauwerksbuch Kloster, die Ämter im Organisationsband Stadtverwaltung, die Vereine an Schulen und Musikschule im Buch der kleinen Vereine.
 
-## 9 · Schulwege *(Entwurf)*
+## 9 · Schulwege
 
 **Zu Fuß ins Viertel.** Die Grundschulkinder gehen zu Fuß. In Klosterbrunn führt der Weg durch den kleinen Stadtwald, in der Unterstadt die Nualastraße entlang, wo Nora Fairfax jeden Morgen Werner G. Fahr zuwinkt und er zurückwinkt. Die Kinder der Neustadt gehen durch die Tore in die Nachbarviertel. Im Winter ist es auf dem Hinweg noch dunkel; die Sonne geht im Dezember erst gegen acht auf.
 
