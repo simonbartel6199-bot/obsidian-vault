@@ -374,10 +374,10 @@ Beim Weihnachtsessen werden die **Dienstjubiläen** nach 10, 25 und 40 Jahren ge
 
 | Element | Ausführung |
 |---|---|
-| **Grundfarbe** | Kommunalorange RAL 2011 Tieforange, Aufbauten und Fahrerhäuser gleich |
+| **Grundfarbe** | Kommunalorange RAL 2011 Tieforange, Aufbauten und Fahrerhäuser gleich; die Müllfahrzeuge der Entsorgung in Tannengrün #1e4d2b |
 | **Reflexmarkierung** | Konturmarkierung rundum aus retroreflektierender Folie; an Front und Heck der Winterdienst-, Kehr- und Müllfahrzeuge rot-weiße Warnmarkierung |
 | **Sondersignal** | orangefarbene Rundumkennleuchten (gelbes Blinklicht) auf dem Dach, bei Müll- und Kehrfahrzeugen zusätzlich am Heck; Arbeitsscheinwerfer für den Winterdienst |
-| **Schriftzug** | „Stadtwerke Firbrook“ in Tannengrün #1e4d2b an beiden Türen, darunter der Bereich (Netze, Erzeugung, Entsorgung, Abwasser, Bauhof) in kleinerer Schrift |
+| **Schriftzug** | „Stadtwerke Firbrook“ in Tannengrün #1e4d2b an beiden Türen, auf den grünen Müllfahrzeugen in Schneeweiß, darunter der Bereich (Netze, Erzeugung, Entsorgung, Abwasser, Bauhof) in kleinerer Schrift |
 | **Stadtfarben** | Das Stadtwappen vor dem Schriftzug; eine Zierlinie in Lärchengold #c9a227 unter dem Schriftzug über die ganze Fahrzeuglänge |
 | **Kennung** | SW 1 bis SW 52, klein am Heck und auf dem Dach |
 | **Traditionsfahrzeug** | Der Müllwagen von 1952 behält seinen alten Anstrich in Tannengrün mit goldener Schrift. |
