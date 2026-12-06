@@ -13,7 +13,7 @@
 | Feld | Angabe |
 |---|---|
 | **Träger der Schulen** | die Stadt, Amt 40 Schule, Kultur und Sport (Organisationsband Stadtverwaltung); Anmeldung zur Schule im Bürgerbüro |
-| **Grundschulen in der Stadt** | sechs: Gartenfeld Ost (Lupinenweg 32, vierzügig), Gartenfeld West (Wirsingstraße 61, dreizügig), Fischerwiek (im Schulzentrum, Sveinssonstraße 7, rund 200 Kinder), Klosterbrunn (Ignacestraße 10), Unterstadt (Nualastraße 7, rund 170 Kinder in acht Klassen), Kirchacker (Atepomarosstraße 21, rund 110 Kinder in sechs Klassen) |
+| **Grundschulen in der Stadt** | sechs: Gartenfeld Ost (Lupinenweg 32, vierzügig), Gartenfeld West (Wirsingstraße 61, dreizügig), Fischerwiek (im Schulzentrum, Sveinssonstraße 7, rund 200 Kinder), Klosterbrunn (Ignacestraße 10, rund 120 Kinder in sechs Klassen), Unterstadt (Nualastraße 7, rund 170 Kinder in acht Klassen), Kirchacker (Atepomarosstraße 21, rund 110 Kinder in sechs Klassen) |
 | **Dorfschule** | eine: Candlewick, eine Klasse für alle Grundschuljahre, Lehrerin Eilidh Gunn |
 | **Weiterführende Schulen** | die Agatha-MacCorquodale-Schulen (GF ST-27): MacCorquodale-Gymnasium mit Platz für rund 1.700 und MacCorquodale-Realschule mit Platz für rund 950 Schülerinnen und Schüler, für die ganze Stadt und die Dörfer |
 | **Berufliche Bildung** | Ausbildung in den Betrieben des Tals; die Berufsschule liegt außerhalb des Tals |
@@ -22,7 +22,7 @@
 | **Inklusion** | alle Kinder lernen gemeinsam an den Schulen ihres Viertels und im Schulzentrum |
 | **Schuljahr** | nach dem Ferienkalender des Landes (Terminregister) |
 
-**Wer was trägt.** Die Schulgebäude, die Hausmeister und die Schulwege gehören der Stadt: Amt 40 plant, Amt 66 baut und unterhält, die Verkehrsbetriebe fahren die Schüler. Die Lehrkräfte stellt das Land. Die Isla-Hochschule trägt das Kloster.
+**Wer was trägt.** Die Schulgebäude, die Hausmeister und die Schulwege gehören der Stadt: Amt 40 plant, Amt 66 baut und unterhält, die Verkehrsbetriebe fahren die Schüler. Die Lehrkräfte stellt das Land, und das Tal hat mehr davon als anderswo: Die Klassen sind klein, mit rund 20 Kindern, und in vielen Stunden stehen zwei Lehrkräfte im Raum. Die Isla-Hochschule trägt das Kloster.
 
 **Jedes Viertel hat seine Grundschule.** Die Kinder gehen zu Fuß. Wo ein Viertel keine eigene hat, gehen sie ins nächste: die Neustadt nach Kirchacker und Gartenfeld, Glenhaven und Neelville mit der Bahn in die Stadt. Nur Candlewick, oben am Hang, hat seine eigene kleine Schule.
 
