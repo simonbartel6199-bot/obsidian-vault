@@ -111,6 +111,8 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
   - [[Terminregister#Wöchentlich]]
   - [[Terminregister#Advent und Weihnachten]]
   - [[Terminregister#Frühling]]
+- [[Themenband_Behoerden]]
+  - [[Themenband_Behoerden#5 · Arbeit und Soziales]]
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#1 · Überblick]]
   - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]

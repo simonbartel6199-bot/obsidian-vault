@@ -60,7 +60,7 @@
 
 **Was das bedeutet:** Vor Gericht muss man aus dem Tal. Was sich unter Nachbarn klären lässt, klärt sich im Rathaus.
 
-## 4 · Finanzamt *(Entwurf)*
+## 4 · Finanzamt
 
 | Feld | Angabe |
 |---|---|
@@ -70,3 +70,16 @@
 **Wer was bekommt.** Das Finanzamt setzt die Messbeträge fest, die Stadt erhebt danach Grund- und Gewerbesteuer selbst; aus Einkommen- und Umsatzsteuer bekommt sie ihren Anteil.
 
 **Was das bedeutet:** Mit dem Finanzamt hat man im Tal per Post und online zu tun; für die Steuern der Stadt geht man in die Kämmerei an der Ategnatastraße.
+
+## 5 · Arbeit und Soziales *(Entwurf)*
+
+| Feld | Angabe |
+|---|---|
+| **Agentur für Arbeit** | außerhalb des Tals; Arbeitslosengeld, Vermittlung, Berufsberatung, Familienkasse |
+| **Jobcenter** | außerhalb des Tals; Bürgergeld und Vermittlung |
+| **Rentenversicherung** | außerhalb des Tals |
+| **Im Tal** | Amt 50 Sozialamt: Wohngeld, Grundsicherung, Hilfe zur Pflege, Unterbringung von Wohnungslosen und Geflüchteten mit der Ausländerbehörde; Amt 51 Jugendamt (Organisationsband Stadtverwaltung) |
+
+**Berufsberatung in der Schule.** Die Berufsberatung der Agentur kommt zu Sprechstunden in die Agatha-MacCorquodale-Schulen (Themenband Bildung).
+
+**Was das bedeutet:** Wer Arbeit sucht, hat es mit Behörden außerhalb des Tals zu tun; wer Hilfe zum Leben braucht, kommt ins Sozialamt in der Stadtverwaltung an der Ategnatastraße, und das Sozialamt kommt, wo nötig, zum Hausbesuch.
