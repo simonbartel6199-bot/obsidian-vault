@@ -24,7 +24,7 @@
 
 **Was das bedeutet:** Fast jedes Kind im Tal geht ab drei in die Kita, viele schon ab eins. Wer in Gartenfeld wohnt, hat sieben zur Auswahl, wer in Candlewick wohnt, fährt nach Glenhaven.
 
-## 2 · Die Kitas der Stadt *(Entwurf)*
+## 2 · Die Kitas der Stadt
 
 | Kita | Viertel | Plätze | Leitung | Weitere Benannte | Träger |
 |---|---|---|---|---|---|
@@ -104,3 +104,22 @@
 **Estrella Jarvis (25), Erzieherin in der Kita Bjarnasonweg** — malt mit den Kindern die Fahrzeuge der Wehr nach und hängt die Bilder ins Gerätehaus.
 
 **Die Viertel.** Gartenfeld hat mit sieben Kitas die meisten, fünf im Westen und zwei im Osten des Wohngebiets; alle sind voll. In der Altstadt liegt die einzige Kita am kleinen Platz, der am weitesten vom Hauptplatz entfernt ist. Die Kinder der Neustadt gehen in die Kitas der Unterstadt und von Kirchacker. In Klosterbrunn öffnet die Kita im Westen um sechs, für die Frühschicht des Krankenhauses.
+
+## 3 · Die Kitas in den Dörfern *(Entwurf)*
+
+| Kita | Ort | Plätze | Leitung | Weitere Benannte | Träger |
+|---|---|---|---|---|---|
+| **Kita Glenhaven**, Blandovikastraße 18, an der Morvengasse | Glenhaven | rund 25, mit den Kindern aus Candlewick | Holly Brennan (34) | Niamh Snook (24), hilft an freien Tagen aus | Ortsgemeinde Glenhaven |
+| **Kita Neelville**, Néelring 11, nördlich des Matugenaplatzes an der Ecke zur Burggasse | Neelville | rund 25 | Jonna Garnier (37) | Clíodhna Porter (50), Erzieherin | Ortsgemeinde Neelville |
+
+**Holly Brennan (34), Leiterin der Kita Glenhaven** — ist in Glenhaven aufgewachsen, in der Stadt ausgebildet und wieder heimgekommen; geht mit den Kindern jeden Herbst an die Steinwälle im Wald und erzählt vom Raben (Ortsband Glenhaven).
+
+**Jonna Garnier (37), Leiterin der Kita Neelville** — geht mit den Kindern jede Woche auf einen der Höfe, zum Melken, zum Eiersammeln oder zum Käsewenden (Ortsband Neelville).
+
+**Clíodhna Porter (50), Erzieherin in der Kita Neelville** — stammt von einem der Höfe und kennt jede Kuh, die die Kinder melken dürfen.
+
+**Glenhaven.** Die Kita liegt in der südlichen Hintergasse beim Spielplatz, zwischen Wohnhäusern in Gärten. Aus Candlewick bringen die Eltern ihre Kinder mit dem Auto die Passstraße Ost hinunter, rund 5 km; der Passbus fährt nur alle zwei Stunden.
+
+**Neelville.** Die Kita liegt am Néelring nahe dem Anger. Fast jedes Kind kommt von einem Hof, und die Höfe sind ihr zweiter Garten.
+
+**Was das bedeutet:** Jedes Dorf hat eine Kita mit einer Gruppe, in der die Kleinen und die Großen zusammen sind. Wer dort Leiterin ist, kennt jede Familie im Dorf.

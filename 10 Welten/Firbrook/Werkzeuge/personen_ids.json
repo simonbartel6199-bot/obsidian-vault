@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1124,
+ "naechste": 1125,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -4961,7 +4961,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Holly Brennan.md",
    "geburtsjahr": 1992,
    "zeit": null,
-   "rolle": "Kita",
+   "rolle": "Kita; Kita Glenhaven, Blandovikastraße 18, an der Morvengasse; Leiterin der Kita Glenhaven",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -5561,7 +5561,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Jonna Garnier.md",
    "geburtsjahr": 1989,
    "zeit": null,
-   "rolle": "Kita",
+   "rolle": "Kita; Kita Neelville, Néelring 11, nördlich des Matugenaplatzes an der Ecke zur Burggasse; Leiterin der Kita Neelville",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -7343,7 +7343,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Niamh Snook.md",
    "geburtsjahr": 2002,
    "zeit": null,
-   "rolle": "Pflegerin im Krankenhaus; Hintergassen",
+   "rolle": "Pflegerin im Krankenhaus; Hintergassen; Kita Glenhaven, Blandovikastraße 18, an der Morvengasse",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -11243,6 +11243,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Kita Bjarnasonweg, Bjarnasonweg 39; Erzieherin in der Kita Bjarnasonweg"
+  },
+  {
+   "id": "FB-P-01124",
+   "seit": "2026-12-06",
+   "name": "Clíodhna Porter",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Clíodhna Porter.md",
+   "geburtsjahr": 1976,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita Neelville, Néelring 11, nördlich des Matugenaplatzes an der Ecke zur Burggasse; Erzieherin in der Kita Neelville"
   }
  ],
  "weltjahr": 2026,

@@ -35,3 +35,5 @@ Hauptstraße, 8 m, von der Landstraße bis zur Passstraße
   - [[Gebaeudefuehrer#DK-02 · Kirche mit Kirchhof · C]]
   - [[Gebaeudefuehrer#DK-03 · Rathaus · C]]
   - [[Gebaeudefuehrer#DK-07 · Gasthäuser mit Frühstückspension · C]]
+- [[Themenband_Kitas]]
+  - [[Themenband_Kitas#3 · Die Kitas in den Dörfern]]
