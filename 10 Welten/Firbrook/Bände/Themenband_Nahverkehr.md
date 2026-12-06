@@ -1,6 +1,6 @@
 # Themenband Nahverkehr *(Entwurf)*
 
-**Zweck:** der Band über den öffentlichen Nahverkehr der Stadt und ihres Tals — Straßenbahn, Bus, Bahn und Seilbahn, mit dem Verkehrsbetrieb, der alles fährt. Er regelt Netz, Fahrzeuge, Takt, Tarif und wie die Leute fahren. Er regelt nicht die Gebäude (Gebäudeführer: Bahnhof ST-23, Seilbahn ST-46, Betriebshof und Busdepot), nicht die Stadtwerke als Ganzes (Themenband Infrastruktur, vorgemerkt) und nicht das Personal im Einzelnen (Personenband der Stadt, vorgemerkt). Netz und Linienwege stehen im Stadtband und im `Plaene/Stadtplan_Skript.py` (`TRAM_LINIEN`, `BUSLINIEN`); bei Widerspruch gilt das Skript.
+**Zweck:** der Band über den öffentlichen Nahverkehr der Stadt und ihres Tals — Straßenbahn, Bus, Bahn und Seilbahn, mit dem Verkehrsbetrieb, der alles fährt. Er regelt Netz, Fahrzeuge, Takt, Tarif und wie die Leute fahren. Er regelt nicht die Gebäude (Gebäudeführer: Bahnhof ST-23, Seilbahn ST-46, Betriebshof und Busdepot), nicht die Stadtwerke als Ganzes (Organisationsband Stadtwerke) und nicht das Personal im Einzelnen (Personenband der Stadt, vorgemerkt). Netz und Linienwege stehen im Stadtband und im `Plaene/Stadtplan_Skript.py` (`TRAM_LINIEN`, `BUSLINIEN`); bei Widerspruch gilt das Skript.
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -12,7 +12,7 @@
 
 | | |
 |---|---|
-| **Träger** | **Firbrooker Verkehrsbetriebe (FVB)**, stadteigen |
+| **Träger** | **Firbrooker Verkehrsbetriebe (FVB)**, städtisch |
 | **Betriebszweige** | Straßenbahn · Bus · Bahn · Seilbahn |
 | **Straßenbahn** | Meterspur, **4** Linien (1, 2, 3, E), Strecke **ca. 31 km**, Linien zusammen **ca. 33 km**, **67** Haltestellen |
 | **Straßenbahnwagen** | **16** DÜWAG GT8 (Zweirichtung) · **10** DÜWAG ET12 „Tatzelwurm“ (Einrichtung) |
