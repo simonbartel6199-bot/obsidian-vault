@@ -342,7 +342,7 @@ Der **Lawinendienst** ist eine Gruppe im Bauhof. Er beobachtet im Winter Schnee 
 
 Zuständig ist die jeweilige **Bereichsleitung**, im Bauhof also **Brian Power**; er kennt jeden seiner Fahrer beim Namen und fährt im ersten Schnee selbst mit.
 
-## 11 · Kultur und Traditionen *(Entwurf)*
+## 11 · Kultur und Traditionen
 
 ### Durch das Jahr
 

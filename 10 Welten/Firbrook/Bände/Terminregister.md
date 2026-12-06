@@ -111,6 +111,7 @@
 | Zeit des Weihnachtsschmucks in der Stadt | Advent | ganze Stadt | Stadt | GK |
 | Weihnachtsmarkt der Stadt | Advent | Hauptplatz, Zunftgasse, Isobelgasse, Litumaraplatz | Stadt, Amt 80 Wirtschaft und Tourismus | Stadtbuch 3a, Viertelband Neustadt 8 |
 | Großer Weihnachtsbaum der Stadt im Brunnen | Advent *(Aufstellen und Abbau offen)* | Hauptplatz, vor der Kathedrale | Stadt | GF ST-07, ST-09 |
+| Weihnachtsessen der Stadtwerke *(Entwurf)* | Advent *(Tag offen)* | Fahrzeughalle des Betriebshofs, Am Betriebshof 4 | Stadtwerke | OB SW 11 |
 | Advent an der Kathedrale: Girlanden, Sterne in den Tambourfenstern | Advent | Kathedrale | Kathedrale | GF ST-07, BWB Kathedrale |
 | Glockenspiel mit Weihnachtsliedern, zum Schluss das Lied der Säumer | im Advent jeden Abend um 18 Uhr, etwa 15 Minuten | Kathedrale | Kathedrale | GF ST-07, BWB Kathedrale |
 | Adventskranz unter der Kuppel | Advent | Kathedrale, Vierung | Kathedrale | GF ST-07 |

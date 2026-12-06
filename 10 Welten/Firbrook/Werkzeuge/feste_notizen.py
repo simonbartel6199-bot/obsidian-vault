@@ -60,6 +60,7 @@ F = [
  ('Feuerwehrfest', 'fest', [r'Feuerwehrfest'], r'Feuerwehrfest', [], ['Freiwillige Feuerwehr der Stadt', 'Feuerwache (Kirchacker)']),
  ('Tag der offenen Tür der Feuerwehr', 'fest', [r'Tag der offenen Tür der Feuerwehr'], r'Tag der offenen Tür(?! im Heizkraftwerk| der Schule)', [], ['Freiwillige Feuerwehr der Stadt']),
  ('Tag der offenen Tür im Heizkraftwerk', 'fest', [r'Tag der offenen Tür im Heizkraftwerk'], r'Tag der offenen Tür im Heizkraftwerk', [], ['Stadtwerke', 'Heizkraftwerk (Tal)']),
+ ('Weihnachtsessen der Stadtwerke', 'fest', [r'Weihnachtsessen der Stadtwerke'], r'Weihnachtsessen (der Stadtwerke|aller Bereiche)', [], ['Stadtwerke']),
  ('Glühweinstand der Feuerwehr', 'brauch', [r'Glühweinstand der Feuerwehr'], r'Glühweinstand', [], ['Freiwillige Feuerwehr der Stadt']),
  ('Johannifeier der Malteser', 'fest', [r'Johannifeier'], r'Johannifeier', [], ['Rettungsdienst der Stadt', 'Johannistag']),
  ('Nikolausaktion der Malteser', 'brauch', [r'Nikolausaktion'], r'Nikolausaktion', [], ['Rettungsdienst der Stadt', 'Nikolaustag']),
