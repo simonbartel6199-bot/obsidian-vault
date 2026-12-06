@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - ist im Kessel aufgewachsen und kennt jede Kehre der Passstraßen
-- Fährt im Winter in jeder Schicht zuerst selbst hinauf bis zur Galerie, bevor er die Streifen in die Dörfer schickt, und nimmt die Schneeketten erst wieder ab, wenn er unten ist
+- Fährt im Winter in jeder Schicht zuerst selbst hinauf bis zur Lawinengalerie, bevor er die Streifen in die Dörfer schickt, und nimmt die Schneeketten erst wieder ab, wenn er unten ist
 - Trainiert donnerstags die E-Jugend des Fußballvereins und steht beim Derby der Pässe trotzdem im Dienst, nie auf der Tribüne. *(Entwurf)*
 
 ## Verbunden mit

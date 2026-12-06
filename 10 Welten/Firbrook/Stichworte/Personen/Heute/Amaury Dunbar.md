@@ -19,11 +19,11 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - ist der zweite Mann im Posten und soll ihn übernehmen, wenn der Sheriff geht
-- Fährt im Winter mit dem Schneemobil zu den Höfen am Hang, wenn die Straße zu ist, und bringt dabei oft Medikamente aus der Apotheke mit
+- Fährt im Winter mit dem Schneemobil zu den Höfen am Hang, wenn die Straße zu ist, und bringt dabei oft Medikamente aus der Apotheke im Versorgungszentrum am Aubry-Ring mit
 - Stammt aus der Stadt und lernt seit drei Jahren von den Alten im Dorf, wie man Wetter am Grat liest. *(Entwurf)*
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Candlewick]]
+- [[Polizeiinspektion]] · [[Candlewick]] · [[Aubry-Ring]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Außenposten Candlewick]]

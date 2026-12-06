@@ -20,10 +20,10 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - die jüngste der fünf Dienstgruppenleitungen; kam nach dem Studium an der Hochschule der Polizei zurück ins Tal und führt die Dienstgruppe, in der Ailsa Kowalczyk Streife fährt
 - Schreibt ihre Lagemeldungen so knapp, dass das Präsidium sie einmal als Muster herumgeschickt hat
-- Läuft im Winter mit Stirnlampe über die Loipe am Arenapark, bevor die Frühschicht beginnt. *(Entwurf)*
+- Läuft im Winter mit Stirnlampe über die Loipe am Ulfsring, bevor die Frühschicht beginnt. *(Entwurf)*
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Ailsa Kowalczyk]]
+- [[Polizeiinspektion]] · [[Ailsa Kowalczyk]] · [[Ulfsring]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Die fünf Dienstgruppen]]

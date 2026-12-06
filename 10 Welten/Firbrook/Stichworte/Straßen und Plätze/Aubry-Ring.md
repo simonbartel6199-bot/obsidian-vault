@@ -112,6 +112,8 @@ durch Kanal- und Bahnhofsviertel über die vorhandenen Straßen, über die Ringb
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Feuerwehr#Wache Nordwest]]
+- [[Organisationsband_Polizei]]
+  - [[Organisationsband_Polizei#Außenposten Candlewick]]
 - [[Stadtband]]
   - [[Stadtband#Aubry-Ring]]
   - [[Stadtband#Klosterbrunn]]
