@@ -18,10 +18,10 @@ tags: [firbrook, stichwort, person, entwurf]
 54 Jahre · 53 Gesundheitsamt, Amtsärztin · Stadtverwaltung Firbrook
 
 ## Stichworte
-- kennt jedes Kind des Tals aus der Einschulungsuntersuchung und erkennt es zehn Jahre später noch *(Entwurf)*
+- kommt jedes Quartal unangemeldet ins Wasserlabor der Stadtwerke und lässt sich von Hana Tanaka die Proben zeigen *(Entwurf)*
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook]]
+- [[Stadtverwaltung Firbrook]] · [[Stadtwerke]] · [[Hana Tanaka]]
 
 ## Fundstellen
 - [[Organisationsband_Stadtverwaltung#6 · Personal]]

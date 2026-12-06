@@ -198,7 +198,7 @@ Die Verwaltung hat **14** Dienstwagen und **2** Lastenräder. Alle fahren elektr
 | **Hélène Dupuis** | 53 | 40 Schule, Kultur und Sport | kämpft um jede Turnhalle und jede Bühne; sitzt in mehr Vereinen, als sie zählen kann |
 | **Rebekka Stern** | 46 | 50 Sozialamt | ruhig, genau und unbestechlich; kennt die Armut hinter den hübschen Fassaden |
 | **Carys Morgan** | 40 | 51 Jugendamt | jüngste Amtsleiterin, kam aus der Stadt draußen ins Tal und hat das Amt umgekrempelt |
-| **Dr. Sirona Antoniou** | 54 | 53 Gesundheitsamt, Amtsärztin | kennt jedes Kind des Tals aus der Einschulungsuntersuchung und erkennt es zehn Jahre später noch *(Entwurf)* |
+| **Dr. Sirona Antoniou** | 54 | 53 Gesundheitsamt, Amtsärztin | kommt jedes Quartal unangemeldet ins Wasserlabor der Stadtwerke und lässt sich von Hana Tanaka die Proben zeigen *(Entwurf)* |
 | **Anouk Vermeulen** | 44 | 61 Stadtplanung | will die Stadt wachsen lassen, ohne dass man es sieht; Liebling der Denkmalpflege, Schrecken der Bauträger |
 | **Carwyn Price** | 55 | 63 Bauordnung und Denkmalschutz | streng nach Vorschrift, privat ein Sammler alter Ziegel und Türklinken |
 | **Julien Faure** | 42 | 65 Hochbau und Liegenschaften | kümmert sich um jedes städtische Haus wie um sein eigenes; ringt um Geld für die Kuppel der Stadtverwaltung |

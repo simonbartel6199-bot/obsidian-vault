@@ -132,6 +132,7 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
   - [[Organisationsband_Rettungsdienst#Schnelleinsatzgruppen]]
 - [[Organisationsband_Stadtverwaltung]]
   - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
+  - [[Organisationsband_Stadtverwaltung#6 · Personal]]
   - [[Organisationsband_Stadtverwaltung#9 · Abläufe]]
   - [[Organisationsband_Stadtverwaltung#13 · Verhältnis zu anderen Organisationen]]
 - [[Ortsband_Glenhaven]]
