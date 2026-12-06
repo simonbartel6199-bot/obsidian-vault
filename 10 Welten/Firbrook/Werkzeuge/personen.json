@@ -13602,6 +13602,21 @@
   "art": "tabelle"
  },
  {
+  "name": "Patrick Carroll",
+  "alter": 58,
+  "rolle": "Schulfeier",
+  "text": "*(offen)* · *(offen)* · *(offen)* · Themenband Bildung 2 · Veranstaltungswort · Fest",
+  "band": "Terminregister",
+  "abschnitt": "Aus Themenband Bildung · 2026-12-06",
+  "kopf": [
+   "Terminregister *(Entwurf)*",
+   "6 · Neu gesammelt *(ungeprüft)*",
+   "Aus Themenband Bildung · 2026-12-06"
+  ],
+  "zeile": 356,
+  "art": "zelle"
+ },
+ {
   "name": "Saoirse Duffy",
   "alter": 35,
   "rolle": "Grundschule Gartenfeld Ost",
