@@ -300,11 +300,11 @@ Störungen nimmt rund um die Uhr die **Leitwarte im Heizkraftwerk** an, tagsübe
 
 ### Reihenfolge im Winterdienst
 
-1. Passstraßen West und Ost und die Galerien
+1. Zufahrten zu Krankenhaus, Wachen und Schulen
 2. Hauptstraßen, Ringe und die Linien von Bus und Straßenbahn
-3. Zufahrten zu Krankenhaus, Wachen und Schulen
-4. Wohnstraßen
-5. Gassen, Gehwege und Treppenwege mit Multicar und Unimog
+3. Wohnstraßen
+4. Gassen, Gehwege und Treppenwege mit Multicar und Unimog
+5. Passstraßen West und Ost und die Galerien
 
 Gestreut wird Splitt.
 
