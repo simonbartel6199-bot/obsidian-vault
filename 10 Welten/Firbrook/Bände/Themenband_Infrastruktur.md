@@ -157,4 +157,4 @@ Dazu heizt das Heizkraftwerk den Bahnhof (Gebäudeführer ST-45).
 
 **Über das Jahr.** Im Frühjahr bringt die Schneeschmelze viel Wasser und mit dem Regen den Splitt aus den Straßen in die Kanäle; dann sind Kanalreinigung und Saugwagen am meisten unterwegs. Im Sommer, mit den Gästen, hat die Kläranlage am meisten zu tun. Im Winter arbeiten die Bakterien in der Kälte langsamer, und die Becken dampfen am Morgen.
 
-**Was daraus folgt.** Unter der Stadt fließt ein zweites Netz, das niemand sieht und das alle brauchen; die Firwater unterhalb der Kläranlage ist so sauber, dass der Angelverein dort fischt.
+**Was daraus folgt.** Unter der Stadt fließt ein zweites Netz, das niemand sieht und das alle brauchen; die Firwater bleibt so sauber, dass Ruderclub und Angelverein sie sich teilen.
