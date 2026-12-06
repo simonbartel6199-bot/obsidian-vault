@@ -28,3 +28,5 @@ Platz in der Mitte der Main Street
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#BS-04 · Hotel mit Saloon-Bar · C]]
   - [[Gebaeudefuehrer#BS-05 · Feuerwehrhaus · C]]
+- [[Organisationsband_Polizei]]
+  - [[Organisationsband_Polizei#Der Außenposten an der Main Street]]

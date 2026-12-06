@@ -19,7 +19,7 @@
 | **Finanzierung** | Landeshaushalt: Personal, Fahrzeuge und Ausstattung zahlt das Land; das Gebäude an der Ategnatastraße gehört der Stadt |
 | **Wer über Anschaffungen entscheidet** | das Polizeipräsidium im Rahmen des Landeshaushalts, auf Anforderung der Inspektionsleitung |
 | **Zuständigkeitsgebiet** | das ganze Tal: Stadt Firbrook und die Ortsgemeinden Glenhaven, Neelville und Candlewick, rund **39.360** Einwohner, dazu die Gäste, die Pässe und die Rennstrecke |
-| **Standorte** | **Polizeiinspektion** an der Ategnatastraße 2 (GF ST-37) · **Außenposten Candlewick** *(Lage offen)* (Kapitel 4) |
+| **Standorte** | **Polizeiinspektion** an der Ategnatastraße 2 (GF ST-37) · **Außenposten Candlewick** an der Main Street 14 (Kapitel 4) *(Entwurf)* |
 | **Personalstärke** | rund **110** Beschäftigte, davon zwei im Außenposten Candlewick (Kapitel 3) |
 | **Dienstform** | Wach- und Streifendienst rund um die Uhr in fünf Dienstgruppen im Wechselschichtdienst; Kriminalpolizei, Bezirksdienst und Verwaltung im Tagdienst mit Rufbereitschaft |
 | **Fahrzeuge** | Streifenwagen von Audi, Mannschaftswagen Ford Transit, kleine Fahrzeuge für die engen Gassen, Fahrzeuge der Verkehrspolizei (Kapitel 5) |
@@ -156,3 +156,33 @@ Zwei Beamte des Bezirksdienstes sitzen in Candlewick und betreuen das Dorf, die 
 **Amaury Dunbar (36), Polizeioberkommissar im Außenposten Candlewick** — ist der zweite Mann im Posten und soll ihn übernehmen, wenn der Sheriff geht. Fährt im Winter mit dem Schneemobil zu den Höfen am Hang, wenn die Straße zu ist, und bringt dabei oft Medikamente aus der Apotheke im Versorgungszentrum am Aubry-Ring mit. Stammt aus der Stadt und lernt seit drei Jahren von den Alten im Dorf, wie man Wetter am Grat liest.
 
 > **Was das bedeutet:** Rund um die Uhr sind dreizehn Beamte einer Dienstgruppe für das ganze Tal da; was länger dauert, übernehmen Kriminalpolizei, Verkehrspolizei und Bezirksdienst am Tag. In Candlewick ist die Polizei ein Gesicht.
+
+---
+
+## 4 · Standorte *(Entwurf)*
+
+> **Zuschnitt.** Die Inspektion hat zwei Standorte: das Amtshaus von 1891 an der Ategnatastraße in der Unterstadt und den Außenposten an der Main Street in Candlewick.
+
+| Standort | Adresse | Gebäude | Wer dort arbeitet |
+|---|---|---|---|
+| **Polizeiinspektion** | Ategnatastraße 2, Unterstadt (GF ST-37) | Amtshaus von 1891 aus grauem Kalkstein, **40 × 14 m**, zwei Geschosse und ausgebautes Dach; Hof mit Fahrzeughalle **30 × 10 m**, Grundstück **80 × 60 m** | Leitung, fünf Dienstgruppen, Kriminalpolizei, Verkehrspolizei, Führungsgruppe, Verwaltung, Bezirksdienst der Stadt |
+| **Außenposten Candlewick** | Main Street 14, Candlewick | Geschäftshaus aus rotem Backstein an der Main Street; unten das Dienstzimmer, oben die Wohnung des Postenleiters | Gustav McAllister, Amaury Dunbar |
+
+### Das Amtshaus an der Ategnatastraße
+
+Das Haus gehört der Stadt; das Land nutzt es. Man betritt es von der Ategnatastraße über die Freitreppe unter der blauen Laterne, die Fahrzeuge kommen durch den Torbogen von der Mostynstraße in den Hof.
+
+| Geschoss | Räume |
+|---|---|
+| **Erdgeschoss** | hinter dem Portal die Wache mit Tresen und Funkplatz, rund um die Uhr besetzt; daneben der Raum der Dienstgruppe im Dienst, Vernehmungszimmer, Anzeigenaufnahme; im Hofflügel der Gewahrsam mit zwei Zellen und die Zufahrt für Vorführungen |
+| **Obergeschoss** | Büro der Leiterin und ihres Stellvertreters, Raum der Führungsgruppe mit der Pinnwand, Kriminalpolizei mit Spurenraum, Verkehrspolizei, Verwaltung mit Geschäftszimmer |
+| **Dachgeschoss** | Umkleiden und Duschen, Ruheraum für die Nachtschicht, Sportraum, Archiv mit den Akten seit 1848 |
+| **Hof** | Fahrzeughalle mit vier Toren in den alten Ställen, Stellplätze für die übrigen Fahrzeuge an der Hofmauer, Waschplatz |
+
+Im Giebel des Mittelrisalits sitzt über dem Wappenfeld die Uhr, nach der die Unterstadt ihre Uhren stellt. Die Aufschrift über dem Portal ist dieselbe wie 1891: **Stadtwache**.
+
+### Der Außenposten an der Main Street
+
+Ein schmales Backsteinhaus in der Häuserzeile der Main Street, zwischen General Store und Feuerwehrhaus gut sichtbar vom Fenwick Square. Unten das Dienstzimmer mit Schreibtisch, Tresen, Funk und einem Ofen, hinten ein Abstellraum für das Schneemobil; oben über der Galerie zur Straße wohnt Gustav McAllister mit seiner Frau. Der Streifenwagen steht vor dem Haus. Über der Tür hängt ein Holzschild mit der Aufschrift **Sheriff**, das die Leute des Dorfs dort angebracht haben.
+
+> **Was das bedeutet:** Die Polizei des Tals sitzt in einem Haus, das älter ist als sie selbst, und in Candlewick über einem Laden an der Main Street. Wer sie sucht, findet sie unter der blauen Laterne oder unter dem Schild am Fenwick Square.

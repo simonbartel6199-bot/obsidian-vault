@@ -40,6 +40,7 @@ Baujahr 1891 · Amtsbau aus grauem Kalkstein, passend zu den Steinhäusern der U
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Polizei#1848 bis 1947 · Die Stadtwache]]
+  - [[Organisationsband_Polizei#4 · Standorte]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Verwaltung und Ordnung]]
 - [[Viertelband_Nord]]

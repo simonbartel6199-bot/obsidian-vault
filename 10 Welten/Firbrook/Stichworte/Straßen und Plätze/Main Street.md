@@ -30,10 +30,10 @@ Hauptstraße am Nordufer, 8 m
   - [[Ortsband_Candlewick#Verkehr]]
   - [[Ortsband_Candlewick#Was das Dorf selbst hat]]
   - [[Ortsband_Candlewick#Wer die Einrichtungen führt]]
+  - [[Ortsband_Candlewick#Adressen]]
   - [[Ortsband_Candlewick#Die Dorfwehr]]
   - [[Ortsband_Candlewick#Wer die Wehr führt]]
-  - [[Ortsband_Candlewick#Ausrücken]]
-  - … und 3 weitere Abschnitte
+  - … und 4 weitere Abschnitte
 - [[Buch_der_Menschen_Doerfer]]
   - [[Buch_der_Menschen_Doerfer#Candlewick]]
   - [[Buch_der_Menschen_Doerfer#Main Street]]
@@ -45,6 +45,10 @@ Hauptstraße am Nordufer, 8 m
   - [[Gebaeudefuehrer#BS-05 · Feuerwehrhaus · C]]
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#Das Silber am Miner's Lake (1878–1912)]]
+- [[Organisationsband_Polizei]]
+  - [[Organisationsband_Polizei#1 · Überblick, Träger und Finanzierung]]
+  - [[Organisationsband_Polizei#4 · Standorte]]
+  - [[Organisationsband_Polizei#Der Außenposten an der Main Street]]
 - [[Organisationsband_Rettungsdienst]]
   - [[Organisationsband_Rettungsdienst#NKTW in den Dörfern]]
 - [[Stadtband]]

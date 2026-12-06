@@ -32,3 +32,4 @@ die Straße an der Polizeiinspektion
   - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#1947 bis heute · Die Polizeiinspektion]]
+  - [[Organisationsband_Polizei#Das Amtshaus an der Ategnatastraße]]
