@@ -55,6 +55,8 @@ Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hina
 - [[Stadtbuch]]
   - [[Stadtbuch#Entfernungen]]
   - [[Stadtbuch#Um 100 v. Chr. bis 1049 · Fürsten, Zoll und Nordmänner]]
+- [[Themenband_Kitas]]
+  - [[Themenband_Kitas#6 · Alltag und Jahreslauf]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#Die Straßen]]
 - [[Viertelband_Nord]]

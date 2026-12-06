@@ -32,5 +32,7 @@ Weihnachtszug mit der Dampflok 24 001 nach Neelville
   - [[Terminregister#Advent und Weihnachten]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Zu Neelville: freundlich, mit altem Spott]]
+- [[Themenband_Kitas]]
+  - [[Themenband_Kitas#6 · Alltag und Jahreslauf]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#5 · Die Bahn]]

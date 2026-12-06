@@ -36,3 +36,5 @@ Martinsfeuer und Martinsumzug
   - [[Stadtbuch#Ein Herbsttag · der Bauer vom Kartoffelhof]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
+- [[Themenband_Kitas]]
+  - [[Themenband_Kitas#6 · Alltag und Jahreslauf]]

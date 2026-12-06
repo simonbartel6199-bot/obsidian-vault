@@ -45,5 +45,7 @@ Nikolaustag: Fest des Patrons, Gottesdienst, ganzes Hauptgeläut, Glockenspiel �
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#8 · Seelsorge]]
   - [[Themenband_Kirchen_und_Glaube#Das Kirchenjahr in der Stadt]]
+- [[Themenband_Kitas]]
+  - [[Themenband_Kitas#6 · Alltag und Jahreslauf]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#5 · Die Bahn]]

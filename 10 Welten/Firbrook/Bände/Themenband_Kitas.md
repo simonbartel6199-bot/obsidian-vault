@@ -143,7 +143,7 @@ Zwei der sechzehn Kitas der Stadt tragen Kirchengemeinden; beide sind evangelisc
 
 **Was das bedeutet:** Wer sein Kind in eine der beiden Kitas gibt, bekommt die Gemeinde mit dazu, ob er will oder nicht, und die meisten wollen.
 
-## 5 · Personal und Ausbildung *(Entwurf)*
+## 5 · Personal und Ausbildung
 
 | Kita | Beschäftigte |
 |---|---|
@@ -163,3 +163,37 @@ Zwei der sechzehn Kitas der Stadt tragen Kirchengemeinden; beide sind evangelisc
 **Die Ausbildung.** Erzieherinnen und Erzieher lernen praxisintegriert: drei Tage in der Kita, zwei Tage an der Fachschule außerhalb des Tals, mit dem RE. Angela Harries ist im zweiten Jahr in der Kita im Süden; Ava McCulloch hat in der Kita Erdbeerstraße ihr erstes Jahr nach der Ausbildung. Viele, die im Tal aufgewachsen sind, kommen nach der Ausbildung zurück, so wie Holly Brennan nach Glenhaven.
 
 **Was das bedeutet:** Rund 250 Menschen arbeiten in den Kitas des Tals, fast alle aus dem Tal. Wer hier Kind war, wird oft von jemandem betreut, der schon die eigenen Eltern kannte.
+
+## 6 · Alltag und Jahreslauf *(Entwurf)*
+
+**Der Tag.** Die Kitas öffnen um sieben, die Kita im Westen in Klosterbrunn schon um sechs, und schließen um fünf. Jedes Kind kann sieben Stunden am Stück bleiben, mit Frühstück und Mittagessen aus der eigenen Küche. Morgens Morgenkreis, dann Spiel und Ausflug, mittags Essen und Ruhe, nachmittags Garten.
+
+**Die festen Ausflüge.** Jede Kita hat ihren Weg:
+
+| Kita | Ausflug |
+|---|---|
+| Kita am Feldrand | an den Kanal, Enten zählen |
+| Kita am Feldrand | freitags zur Gärtnerei MacLean, Tomaten gießen (Amara Traoré) |
+| Kita der Freien evangelischen Gemeinde | mittwochs zu den Maibäumen (Nele Vasseur); zu den Fischerbooten |
+| Kita im Süden | zur Schmiede |
+| Kita im Osten | freitags zu den Schafen, im Herbst zur Streuobstwiese (Imke Rowlands) |
+| Kita im Norden | freitags in den kleinen Stadtwald, Hütten bauen (Vicky Oldroyd) |
+| Kita im Fachwerk | freitags auf die Festwiese, bei jedem Wetter (Andréanne Pelletier); einmal im Monat mit der Straßenbahn zum Hauptplatz |
+| Kita Glenhaven | im Herbst an die Steinwälle im Wald |
+| Kita Neelville | jede Woche auf einen der Höfe |
+
+**Der Jahreslauf**
+
+| Zeit | Was |
+|---|---|
+| **Spätsommer** | Eingewöhnung der Neuen; Jenna Callaghan hält die Kuscheltiere bereit |
+| **Herbst** | Ernte in den Beeten der Kita Sonnenblumenstraße und Suppe von Neta Savoie; Obsternte; Laternenbasteln für den Martinsumzug |
+| **11. November** | Martinsfeuer und Martinsumzug, alle Kitas mit ihren Laternen |
+| **Advent** | Sterne in den Schaufenstern am kleinen Platz; Krippenspiel der Laienbühne; die Burgkrippe; am Nikolaustag der Nikolauszug nach Neelville |
+| **13. Dezember** | die Großen der Kita der Freien evangelischen Gemeinde gehen beim Luciafest mit |
+| **21. Dezember** | die Kita im Osten geht beim Laternenzug zum Sonnenfeuer mit, die Kleinsten bis zur zweiten Kehre |
+| **Frühjahr** | Seifenkisten in der Kita der Gärtnerkirche; Gottesdienst zwischen den Gärtnerhöfen mit Setzlingen |
+| **Mittsommer** | Feier um die Maibäume in der Fischerwiek |
+| **Sommer** | Abschied der Großen vor der Einschulung |
+
+**Was das bedeutet:** Die Kinder des Tals kennen ihr Viertel, bevor sie lesen können: den Kanal, die Schafe, die Schmiede, den Wald, die Höfe.
