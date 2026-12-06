@@ -6,8 +6,8 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00641"]
 alter: 19
 viertel: ["[[Kirchacker]]"]
-organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
+organisation: ["[[Polizeiinspektion]]"]
+quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Polizei", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Lucas Simard
@@ -15,15 +15,18 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-19 Jahre · Ordner · Stadion und Festwiese · Kirchacker
+19 Jahre · Ordner · Stadion und Festwiese · Kirchacker, Polizeiinspektion
 
 ## Stichworte
 - steht an Spieltagen am Tor zur Festwiese und will später zur Polizei
 - Spielt selbst in der zweiten Mannschaft
+- steht an Spieltagen am Tor zur Festwiese und bewirbt sich für das Studium bei der Polizei (Buch der Menschen Firbrook)
+- Hat sein Schülerpraktikum an der Ategnatastraße gemacht und ist dabei mit Kevin Logan Streife gefahren; seitdem fragt Logan nach jedem Heimspiel, wie es am Tor war
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Alan Crawford]] · [[Dale Gallant]] · [[Jake Ellison]] · [[Maja Thomson]]
+- [[Kirchacker]] · [[Polizeiinspektion]] · [[Alan Crawford]] · [[Dale Gallant]] · [[Jake Ellison]] · [[Maja Thomson]] · [[Ategnatastraße]] · [[Kevin Logan]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]
+- [[Organisationsband_Polizei#Die Jungen]]
 - [[Viertelband_Ost#13 · Menschen]]

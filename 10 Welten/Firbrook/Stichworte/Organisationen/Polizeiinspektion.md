@@ -26,9 +26,9 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
 - nachts übernimmt die Polizei, was tags der Vollzugsdienst tut
 
 ## Verbunden mit
-- [[Polizeiinspektion (Unterstadt)]] · [[Unterstadt]] · [[Stadtverwaltung Firbrook]] · [[Clermont Mostyn]] · [[Ategnatastraße]] · [[Talvan Skene]] · [[Vaughan Davis]] · [[Murdo]] · [[Aymeric]]
+- [[Polizeiinspektion (Unterstadt)]] · [[Unterstadt]] · [[Stadtverwaltung Firbrook]] · [[Clermont Mostyn]] · [[Ategnatastraße]] · [[Tag der offenen Tür der Polizeiinspektion]] · [[Talvan Skene]] · [[Vaughan Davis]] · [[Murdo]] · [[Aymeric]]
 
-## Personen (33)
+## Personen (34)
 - [[Kirrily Boyd]] (46) · Dienstgruppenleiterin E
 - [[Vicky Brady]] (58) · Angestellte, Personal
 - [[Uta Brandt]] (59) · Verwaltungsangestellte in der Polizeiinspektion
@@ -61,6 +61,7 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
 - [[Arthur Palmieri]] (47) · Kriminalhauptkommissar, Spurensicherung
 - [[Jérôme Plante]] (56) · Bezirksbeamter für die Altstadt
 - [[Kate Probert]] (40) · Dienstgruppenleiterin C
+- [[Lucas Simard]] (19) · Ordner
 - [[Maximilien Wynn]] (47) · Polizeihauptkommissar, Technik und Funk
 
 ## Fundstellen
@@ -111,7 +112,7 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
   - [[Organisationsband_Polizei#Funk und Technik]]
   - [[Organisationsband_Polizei#6 · Personal]]
   - [[Organisationsband_Polizei#Zahlen]]
-  - … und 8 weitere Abschnitte
+  - … und 12 weitere Abschnitte
 - [[Organisationsband_Rettungsdienst]]
   - [[Organisationsband_Rettungsdienst#13 · Verhältnis zu anderen Organisationen]]
 - [[Organisationsband_Stadtverwaltung]]
@@ -128,6 +129,8 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
   - [[Ortsnamenregister#1 · Siedlungen]]
 - [[Stadtband]]
   - [[Stadtband#Unterstadt]]
+- [[Terminregister]]
+  - [[Terminregister#Herbst]]
 - [[Themenband_Behoerden]]
   - [[Themenband_Behoerden#1 · Überblick]]
   - [[Themenband_Behoerden#2 · Die Leitstelle]]

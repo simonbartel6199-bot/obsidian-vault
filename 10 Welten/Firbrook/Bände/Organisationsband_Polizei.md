@@ -382,3 +382,31 @@ Die Streifenwagen fahren im Winter mit Winterreifen und haben Schneeketten an Bo
 | Polizeimeisterin bis Polizeihauptmeister | mittlerer Dienst, zum Beispiel Gustav McAllister |
 
 > **Was das bedeutet:** Wer im Tal Polizist werden will, muss einmal fort und kommt mit dem Studium zurück. Den Rest lernt man an der Ategnatastraße, an den Pässen und bei den Älteren.
+
+---
+
+## 8 · Nachwuchs *(Entwurf)*
+
+> **Zuschnitt.** Die Polizei holt ihren Nachwuchs aus dem Tal: aus den Agatha-MacCorquodale-Schulen, aus den Vereinen und von den Spieltagen. Wer studiert, geht für drei Jahre fort; die meisten kommen zurück.
+
+### Der Weg zur Polizei
+
+| Station | Was dort passiert | Wer |
+|---|---|---|
+| **Schülerpraktikum** | zwei Wochen an der Ategnatastraße: Wache, Streife im Q5 als Beifahrer, ein Tag bei der Kriminalpolizei im Spurenraum | Schülerinnen und Schüler der Agatha-MacCorquodale-Schulen ab der neunten Klasse, rund zehn im Jahr |
+| **Berufsberatung** | Sprechstunde der Polizei zweimal im Jahr in den Agatha-MacCorquodale-Schulen, zusammen mit der Berufsberatung | Jeanne Gagnon |
+| **Bewerbung und Auswahl** | Bewerbung für das Studium, Test und Sporttest außerhalb des Tals | Abiturientinnen und Abiturienten des Gymnasiums, Absolventen mit Fachhochschulreife |
+| **Praktikum im Studium** | die Praxisabschnitte des Studiums in einer Dienstgruppe an der Ategnatastraße | zwei bis drei Studierende im Jahr |
+| **Rückkehr** | nach dem Studium die Bewerbung zurück ins Tal; die Neuen fahren die ersten Monate neben einem Erfahrenen | zwei bis vier im Jahr |
+
+Mit jährlich zwei bis vier Rückkehrern hält die Inspektion ihre Stärke von 110: so viele gehen im Jahr in den Ruhestand oder werden versetzt.
+
+### Die Jungen
+
+**Lucas Simard (19), Ordner** — steht an Spieltagen am Tor zur Festwiese und bewirbt sich für das Studium bei der Polizei (Buch der Menschen Firbrook). Hat sein Schülerpraktikum an der Ategnatastraße gemacht und ist dabei mit Kevin Logan Streife gefahren; seitdem fragt Logan nach jedem Heimspiel, wie es am Tor war.
+
+### Tag der offenen Tür der Polizeiinspektion
+
+Einmal im Jahr öffnet die Inspektion das Amtshaus und den Hof für alle. Im Hof stehen die Streifenwagen, die Q4 und das Schneemobil aus Candlewick, das Gustav McAllister dafür herunterbringt; Iker Evans setzt Kinder auf die BMW. Arthur Palmieri nimmt im Spurenraum Fingerabdrücke von Kindern und gibt sie ihnen als Karte mit. Ronnie Morrison baut im Hof den Fahrradparcours auf. Uta Brandt öffnet das Archiv und zeigt die ältesten Akten der Stadtwache von 1848. Wer will, darf einmal in die Zelle und die Tür hinter sich zumachen lassen.
+
+> **Was das bedeutet:** Die Polizei des Tals wächst aus dem Tal. Wer als Kind im Hof an der Ategnatastraße auf dem Motorrad saß, steht später manchmal selbst unter der blauen Laterne.

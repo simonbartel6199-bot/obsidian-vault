@@ -8880,6 +8880,21 @@
   "art": "prosa"
  },
  {
+  "name": "Lucas Simard",
+  "alter": 19,
+  "rolle": "Ordner",
+  "text": "steht an Spieltagen am Tor zur Festwiese und bewirbt sich für das Studium bei der Polizei (Buch der Menschen Firbrook). Hat sein Schülerpraktikum an der Ategnatastraße gemacht und ist dabei mit Kevin Logan Streife gefahren; seitdem fragt Logan nach jedem Heimspiel, wie es am Tor war.",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Die Jungen",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "8 · Nachwuchs *(Entwurf)*",
+   "Die Jungen"
+  ],
+  "zeile": 406,
+  "art": "prosa"
+ },
+ {
   "name": "Gwendolyn Harcourt",
   "alter": 52,
   "rolle": "Leitung Rettungsdienst",
@@ -14568,7 +14583,7 @@
    "6 · Neu gesammelt *(ungeprüft)*",
    "Aus Themenband Bildung · 2026-12-06"
   ],
-  "zeile": 356,
+  "zeile": 357,
   "art": "zelle"
  },
  {
@@ -14583,7 +14598,7 @@
    "6 · Neu gesammelt *(ungeprüft)*",
    "Aus Themenband Kitas · 2026-12-06"
   ],
-  "zeile": 362,
+  "zeile": 363,
   "art": "zelle"
  },
  {
