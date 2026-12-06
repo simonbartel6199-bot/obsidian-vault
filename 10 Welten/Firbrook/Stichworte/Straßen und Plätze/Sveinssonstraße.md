@@ -64,6 +64,7 @@ vom Westtor bis an den Stadtrand und weiter als Passstraße zum Salzpass, auf de
   - [[Stadtbuch#Ver- und Entsorgung]]
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#1 · Überblick]]
+  - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#4 · Fernwärme]]
   - [[Themenband_Infrastruktur#6 · Straßen, Brücken und Pässe]]

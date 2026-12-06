@@ -7,7 +7,7 @@ aliases: ["FB-P-00308"]
 alter: 47
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Clodagh Brunel
@@ -15,15 +15,19 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-47 Jahre · Lehrerin an der Grundschule Unterstadt · Steinhäuser · Unterstadt
+47 Jahre · Lehrerin an der Grundschule Unterstadt · Grundschule Unterstadt · Steinhäuser · Unterstadt
 
 ## Stichworte
 - unterrichtet die dritte und vierte Klasse und macht jedes Jahr mit ihnen den Weg der Sieben vom Dónalsplatz zum Burgweg
 - Hat bei Gérard Fontaine gelernt und liest seine Chronik Korrektur
+- Nualastraße 7, Unterstadt
+- rund 170 Kinder in acht Klassen
+- Unterstadt, ein Teil der Neustadt, Glenhaven und Neelville
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Dónalsplatz]] · [[Burgweg]] · [[Gérard Fontaine]]
+- [[Unterstadt]] · [[Dónalsplatz]] · [[Burgweg]] · [[Gérard Fontaine]] · [[Nualastraße]] · [[Neustadt]] · [[Glenhaven]] · [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
+- [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]
 - [[Viertelband_Nord#13 · Menschen]]

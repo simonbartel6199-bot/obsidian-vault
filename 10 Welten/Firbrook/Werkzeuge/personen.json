@@ -13602,6 +13602,90 @@
   "art": "tabelle"
  },
  {
+  "name": "Saoirse Duffy",
+  "alter": 35,
+  "rolle": "Grundschule Gartenfeld Ost",
+  "text": "Lupinenweg 32, Gartenfeld · rund 1 ha, vierzügig · Gartenfeld, ein Teil der Neustadt",
+  "band": "Themenband_Bildung",
+  "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "2 · Grundschulen und Dorfschule *(Entwurf)*"
+  ],
+  "zeile": 39,
+  "art": "zelle"
+ },
+ {
+  "name": "Caitlin Hayes",
+  "alter": 28,
+  "rolle": "Grundschule Fischerwiek",
+  "text": "im Schulzentrum, Sveinssonstraße 7 (GF ST-27) · rund 200 Kinder · Fischerwiek",
+  "band": "Themenband_Bildung",
+  "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "2 · Grundschulen und Dorfschule *(Entwurf)*"
+  ],
+  "zeile": 41,
+  "art": "zelle"
+ },
+ {
+  "name": "Bethany Crowther",
+  "alter": 46,
+  "rolle": "Grundschule Klosterbrunn",
+  "text": "Ignacestraße 10, Klosterbrunn · rund 120 Kinder in sechs Klassen · Klosterbrunn, ein Teil der Neustadt",
+  "band": "Themenband_Bildung",
+  "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "2 · Grundschulen und Dorfschule *(Entwurf)*"
+  ],
+  "zeile": 42,
+  "art": "zelle"
+ },
+ {
+  "name": "Clodagh Brunel",
+  "alter": 47,
+  "rolle": "Grundschule Unterstadt",
+  "text": "Nualastraße 7, Unterstadt · rund 170 Kinder in acht Klassen · Unterstadt, ein Teil der Neustadt, Glenhaven und Neelville",
+  "band": "Themenband_Bildung",
+  "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "2 · Grundschulen und Dorfschule *(Entwurf)*"
+  ],
+  "zeile": 43,
+  "art": "zelle"
+ },
+ {
+  "name": "Ilka Vaughan",
+  "alter": 46,
+  "rolle": "Grundschule Kirchacker",
+  "text": "Atepomarosstraße 21, Kirchacker · rund 110 Kinder in sechs Klassen · Kirchacker, ein Teil der Neustadt",
+  "band": "Themenband_Bildung",
+  "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "2 · Grundschulen und Dorfschule *(Entwurf)*"
+  ],
+  "zeile": 44,
+  "art": "zelle"
+ },
+ {
+  "name": "Eilidh Gunn",
+  "alter": 36,
+  "rolle": "Dorfschule Candlewick",
+  "text": "Backsteinhaus am Platz, Candlewick (GF BS-01) · eine Klasse für alle Grundschuljahre · Candlewick",
+  "band": "Themenband_Bildung",
+  "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "2 · Grundschulen und Dorfschule *(Entwurf)*"
+  ],
+  "zeile": 45,
+  "art": "zelle"
+ },
+ {
   "name": "Anatolius O'Donnell",
   "alter": 63,
   "rolle": "Dompropst",

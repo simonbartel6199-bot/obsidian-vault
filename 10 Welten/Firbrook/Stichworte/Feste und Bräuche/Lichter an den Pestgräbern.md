@@ -18,16 +18,16 @@ Lichter an den Pestgräbern von 1566
 - Rahmen: Allerseelen, 2. November, abends
 - Ort: Kirchacker, Kirchhof der Feldkirche
 - Ausrichter: Leute von Kirchacker
+- Ilka Vaughan geht mit jeder Klasse einmal zur Hauptwache und einmal zu den Pestgräbern; Jeff Trainer, der Hausmeister, trainiert nachmittags die D-Jugend.
 - Im Kirchhof liegen die Pestgräber von 1566 und der Feldpfarrer Eanna.
 - Tabea Reinhardt (37), Pfarrerin der Feldkirche — kam vor sechs Jahren ins Tal; hält am Allerseelenabend die Andacht an den Pestgräbern und liest die Namen, die noch zu lesen sind. *(Buch der Menschen)*
 - November stellen die Leute von Kirchacker Lichter an die Pestgräber von 1566, und Pfarrerin Tabea Reinhardt liest die Namen, die noch zu lesen sind (Terminregister).
 - Bergmesse zum Hüttenschluss an der Karseehütte, Erntedank mit dem Kranz der Landfrauen in der Kathedrale und unter freiem Himmel im Gastgarten am Anger in Neelville, an Allerseelen die Lichter an den Pestgräbern.
 - An Allerseelen gehen Familien aus der Unterstadt an die Pestgräber an der Feldkirche.
 - Mitten im Fachwerk die kleine weiße Saalkirche von um 1160 mit farbig gefassten Lisenen, der Westturm 8 × 8 m unter dem Rautenhelm bis rund 34 m; davor der Eannaplatz, dahinter der Kirchhof mit den Pestgräbern von 1566.
-- An Allerseelen brennen auf dem Kirchhof die Lichter an den Pestgräbern.
 
 ## Verbunden mit
-- [[Die zweite Pest (1566)]] · [[Kirchacker]] · [[Sinéad Farrell]] · [[Ilka Vaughan]] · [[Tabea Reinhardt]] · [[Neelville]] · [[Unterstadt]] · [[Eannaplatz]]
+- [[Die zweite Pest (1566)]] · [[Kirchacker]] · [[Sinéad Farrell]] · [[Ilka Vaughan]] · [[Jeff Trainer]] · [[Tabea Reinhardt]] · [[Neelville]] · [[Unterstadt]] · [[Eannaplatz]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -35,6 +35,8 @@ Lichter an den Pestgräbern von 1566
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]
   - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]
+- [[Themenband_Bildung]]
+  - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Die Feldkirche in Kirchacker]]
   - [[Themenband_Kirchen_und_Glaube#7 · Friedhöfe und Kirchhöfe]]

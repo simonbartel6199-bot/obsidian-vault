@@ -36,6 +36,8 @@ Großes Hochwasser; die Dampflok 24 001 kommt ins Tal
   - [[Gebaeudefuehrer#ST-21 · Kanalviertel · E]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#1927 · Das Hochwasser]]
+- [[Themenband_Bildung]]
+  - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#5 · Abwasser]]
   - [[Themenband_Infrastruktur#6 · Straßen, Brücken und Pässe]]

@@ -53,6 +53,7 @@ Baujahre 1908–1912 (Gymnasium und Realschule), 1928 (Grundschule), 1974 (Dreif
   - [[Terminregister#Frühling]]
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#1 · Überblick]]
+  - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#1 · Überblick]]
   - [[Themenband_Vereine_und_Sport#Firbrook HK]]

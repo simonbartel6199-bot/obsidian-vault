@@ -8,7 +8,7 @@
 
 ---
 
-## 1 · Überblick *(Entwurf)*
+## 1 · Überblick
 
 | Feld | Angabe |
 |---|---|
@@ -32,9 +32,35 @@
 
 **Was das bedeutet:** Eine Stadt von rund 38.200 Einwohnern hat ein einziges Schulzentrum für alle nach der vierten Klasse. Damit kennt jeder jeden aus seinem Jahrgang, aus Gartenfeld wie aus Klosterbrunn. Theologie studiert man am Kloster; für die Berufsschule und jedes andere Studium geht man aus dem Tal.
 
-## 2 · Grundschulen und Dorfschule
+## 2 · Grundschulen und Dorfschule *(Entwurf)*
 
-*(folgt)*
+| Schule | Adresse | Größe | Aus welchen Vierteln | Benannt |
+|---|---|---|---|---|
+| **Grundschule Gartenfeld Ost** | Lupinenweg 32, Gartenfeld | rund 1 ha, vierzügig | Gartenfeld, ein Teil der Neustadt | Saoirse Duffy (35), Lehrerin der dritten Klasse; Thilo Beck (42), Hausmeister |
+| **Grundschule Gartenfeld West** | Wirsingstraße 61, Gartenfeld | rund 0,74 ha, dreizügig | Gartenfeld | |
+| **Grundschule Fischerwiek** | im Schulzentrum, Sveinssonstraße 7 (GF ST-27) | rund 200 Kinder | Fischerwiek | Caitlin Hayes (28), Lehrerin der ersten Klasse |
+| **Grundschule Klosterbrunn** | Ignacestraße 10, Klosterbrunn | rund 120 Kinder in sechs Klassen | Klosterbrunn, ein Teil der Neustadt | Bethany Crowther (46), Lehrerin |
+| **Grundschule Unterstadt** | Nualastraße 7, Unterstadt | rund 170 Kinder in acht Klassen | Unterstadt, ein Teil der Neustadt, Glenhaven und Neelville | Clodagh Brunel (47), Lehrerin der dritten und vierten Klasse |
+| **Grundschule Kirchacker** | Atepomarosstraße 21, Kirchacker | rund 110 Kinder in sechs Klassen | Kirchacker, ein Teil der Neustadt | Ilka Vaughan (46), Lehrerin der dritten und vierten Klasse; Jeff Trainer (51), Hausmeister |
+| **Dorfschule Candlewick** | Backsteinhaus am Platz, Candlewick (GF BS-01) | eine Klasse für alle Grundschuljahre | Candlewick | Eilidh Gunn (36), Lehrerin |
+
+**Leitung:** Jede Grundschule hat eine Schulleitung *(offen)*.
+
+**Gartenfeld.** Das kinderreichste Viertel hat zwei Schulen. Die große im Osten nimmt auch Kinder aus der Neustadt auf, die durch das Südtor über die Diviciacosbrücke kommen. Ihr Hausmeister Thilo Beck hat auf dem Schulhof ein Vogelhaus in Form des Bahnhofs gebaut, mit Kuppel; Saoirse Duffy erzählt jeder dritten Klasse die Geschichte vom Gärtnerweiler. Beide Schulen sind voll.
+
+**Fischerwiek.** Die Grundschule steht seit 1928 im Schulzentrum, hinter Gymnasium und Realschule, ein roter Backsteinbau mit Dachreiter und Schulglocke und einer offenen Pausenhalle zum Hof. Ihre Kinder teilen sich Sportplatz und Dreifeldhalle mit den Großen. Am 13. Dezember ziehen sie mit Lichterkronen durch die Bunte Reihe zur weißen Kirche; Caitlin Hayes stellt die Kronen, Nele Vasseur die Gewänder.
+
+**Klosterbrunn.** Die Schule steht in einem kleinen Stadtwald von rund 1,3 ha aus Bergahorn, Buche und Eberesche, mit einem Klassenzimmer im Freien. Morgens gehen die Kinder durch den Wald zum Unterricht. Im Advent singen sie auf den Stationen des Krankenhauses. Bethany Crowther zeigt jeder dritten Klasse die Hochwassermarke von 1927 an ihrer Hauswand.
+
+**Unterstadt.** Die Schule an der Nualastraße trägt den Namen der Heilerin, die 1349 die Pestkranken pflegte. Clodagh Brunel geht mit jeder dritten und vierten Klasse den Weg der Sieben vom Dónalsplatz zum Burgweg. Die Kinder aus Glenhaven und Neelville kommen mit der Bahn.
+
+**Kirchacker.** Die kleinste Stadtschule liegt im Fachwerkviertel. Ilka Vaughan geht mit jeder Klasse einmal zur Hauptwache und einmal zu den Pestgräbern; Jeff Trainer, der Hausmeister, trainiert nachmittags die D-Jugend.
+
+**Candlewick.** Eilidh Gunn unterrichtet alle Grundschulkinder des Dorfs in einem Raum, so wie vor ihr Ruth MacEachern. Jeden Advent geht sie mit der Klasse im Lichterzug zum Mundloch, und jedes Kind trägt eine eigene Grubenlampe.
+
+**Der Tag.** Unterricht ist von acht bis Mittag, danach gibt es an allen Schulen Mittagessen und eine Betreuung bis in den Nachmittag. Schulanmeldung im Frühjahr über Amt 40, die Kinder gehen in die Schule ihres Viertels.
+
+**Wann es voll ist.** Gartenfeld und die Fischerwiek sind voll belegt. In der ersten Schulwoche nach den Sommerferien stehen vor allen Schulen die Eltern mit den Schultüten.
 
 ## 3 · Die Agatha-MacCorquodale-Schulen
 

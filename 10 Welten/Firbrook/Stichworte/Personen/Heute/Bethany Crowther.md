@@ -7,7 +7,7 @@ aliases: ["FB-P-00260"]
 alter: 46
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Bethany Crowther
@@ -15,15 +15,19 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-46 Jahre · Lehrerin an der Grundschule Klosterbrunn · Krankenhaus und Mönchsufer · Klosterbrunn
+46 Jahre · Lehrerin an der Grundschule Klosterbrunn · Grundschule Klosterbrunn · Krankenhaus und Mönchsufer · Klosterbrunn
 
 ## Stichworte
 - wohnt im Cottage ihres Urgroßvaters Wilfred, das 1927 bis zum Fensterbrett im Wasser stand, und zeigt jeder dritten Klasse die Marke an ihrer Hauswand
 - Hat dieselbe Marke an jedes Nachbarhaus nachgezogen, als die Farbe verblasste
+- Ignacestraße 10, Klosterbrunn
+- rund 120 Kinder in sechs Klassen
+- Klosterbrunn, ein Teil der Neustadt
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Saga Rushworth]] · [[Mönchsufer]]
+- [[Klosterbrunn]] · [[Saga Rushworth]] · [[Mönchsufer]] · [[Ignacestraße]] · [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]
+- [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]
 - [[Viertelband_Nordwest#13 · Menschen]]

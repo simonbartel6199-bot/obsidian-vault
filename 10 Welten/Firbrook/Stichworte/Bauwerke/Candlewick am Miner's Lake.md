@@ -45,3 +45,5 @@ Baujahre 1874–1895 · Bergbaustadt amerikanischer Art um 1880, viktorianische 
   - [[Ortsband_Candlewick#Was das Dorf selbst hat]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
+- [[Themenband_Bildung]]
+  - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]

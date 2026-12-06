@@ -36,3 +36,4 @@ die Straßen um die Grundschule
   - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#1 · Überblick]]
+  - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]

@@ -7,7 +7,7 @@ aliases: ["FB-P-00833"]
 alter: 35
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Saoirse Duffy
@@ -15,15 +15,19 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-35 Jahre · Grundschullehrerin · Im Wohngebiet am Rand · Gartenfeld
+35 Jahre · Grundschullehrerin · Grundschule Gartenfeld Ost · Im Wohngebiet am Rand · Gartenfeld
 
 ## Stichworte
 - unterrichtet die dritte Klasse an der Grundschule im Wohngebiet und erzählt ihren Kindern jedes Jahr die Geschichte vom Gärtnerweiler
 - Lässt sie danach den Proinsiasplatz zeichnen, und jedes Jahr malt einer Fontaines Schlange davor
+- Lupinenweg 32, Gartenfeld
+- rund 1 ha, vierzügig
+- Gartenfeld, ein Teil der Neustadt
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Wohngebiet am Rand (Gartenfeld)]] · [[Proinsiasplatz]]
+- [[Gartenfeld]] · [[Wohngebiet am Rand (Gartenfeld)]] · [[Proinsiasplatz]] · [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]
+- [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]
 - [[Viertelband_Gartenfeld#13 · Menschen]]
