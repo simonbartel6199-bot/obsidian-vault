@@ -9217,7 +9217,7 @@
   "name": "Iwan Lowther",
   "alter": 49,
   "rolle": "IV · Bauen und Umwelt",
-  "text": "61 Stadtplanung · 63 Bauordnung und Denkmalschutz · 65 Hochbau und Liegenschaften · 66 Tiefbau · 67 Grünflächen und Friedhöfe",
+  "text": "61 Stadtplanung · 63 Bauordnung und Denkmalschutz · 65 Hochbau und Liegenschaften · 66 Tiefbau · 67 Grünflächen und Friedhöfe · 69 Nationalpark *(Entwurf)*",
   "band": "Organisationsband_Stadtverwaltung",
   "abschnitt": "Gliederung",
   "kopf": [
@@ -9530,6 +9530,21 @@
   "art": "zelle"
  },
  {
+  "name": "Kerensa Gravel",
+  "alter": 47,
+  "rolle": "69 Nationalpark *(Entwurf)*",
+  "text": "",
+  "band": "Organisationsband_Stadtverwaltung",
+  "abschnitt": "Führung",
+  "kopf": [
+   "Organisationsband Stadtverwaltung Firbrook",
+   "3 · Struktur",
+   "Führung"
+  ],
+  "zeile": 109,
+  "art": "zelle"
+ },
+ {
   "name": "Davina Ó Néill",
   "alter": 44,
   "rolle": "Bürgermeisterin, Dezernat I",
@@ -9540,7 +9555,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 186,
+  "zeile": 187,
   "art": "tabelle"
  },
  {
@@ -9554,7 +9569,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 187,
+  "zeile": 188,
   "art": "tabelle"
  },
  {
@@ -9568,7 +9583,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 188,
+  "zeile": 189,
   "art": "tabelle"
  },
  {
@@ -9582,7 +9597,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 189,
+  "zeile": 190,
   "art": "tabelle"
  },
  {
@@ -9596,7 +9611,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 190,
+  "zeile": 191,
   "art": "tabelle"
  },
  {
@@ -9610,7 +9625,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 191,
+  "zeile": 192,
   "art": "tabelle"
  },
  {
@@ -9624,7 +9639,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 192,
+  "zeile": 193,
   "art": "tabelle"
  },
  {
@@ -9638,7 +9653,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 193,
+  "zeile": 194,
   "art": "tabelle"
  },
  {
@@ -9652,7 +9667,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 194,
+  "zeile": 195,
   "art": "tabelle"
  },
  {
@@ -9666,7 +9681,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 195,
+  "zeile": 196,
   "art": "tabelle"
  },
  {
@@ -9680,7 +9695,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 196,
+  "zeile": 197,
   "art": "tabelle"
  },
  {
@@ -9694,7 +9709,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 197,
+  "zeile": 198,
   "art": "tabelle"
  },
  {
@@ -9708,7 +9723,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 198,
+  "zeile": 199,
   "art": "tabelle"
  },
  {
@@ -9722,7 +9737,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 199,
+  "zeile": 200,
   "art": "tabelle"
  },
  {
@@ -9736,7 +9751,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 200,
+  "zeile": 201,
   "art": "tabelle"
  },
  {
@@ -9750,7 +9765,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 201,
+  "zeile": 202,
   "art": "tabelle"
  },
  {
@@ -9764,7 +9779,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 202,
+  "zeile": 203,
   "art": "tabelle"
  },
  {
@@ -9778,7 +9793,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 203,
+  "zeile": 204,
   "art": "tabelle"
  },
  {
@@ -9792,7 +9807,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 204,
+  "zeile": 205,
   "art": "tabelle"
  },
  {
@@ -9806,7 +9821,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 205,
+  "zeile": 206,
   "art": "tabelle"
  },
  {
@@ -9820,7 +9835,21 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 206,
+  "zeile": 207,
+  "art": "tabelle"
+ },
+ {
+  "name": "Kerensa Gravel",
+  "alter": 47,
+  "rolle": "69 Nationalpark",
+  "text": "geht jeden ersten Montag im Monat mit den Rangern hinaus, statt im Büro zu sitzen; kennt die Zahl der Gämsen im Park auf das Tier genau *(Entwurf)*",
+  "band": "Organisationsband_Stadtverwaltung",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtverwaltung Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 208,
   "art": "tabelle"
  },
  {

@@ -2192,6 +2192,8 @@ HKW_FRAME = (_bp, _bu, _bv)                                    # für die Grundr
 HEIZKRAFTWERK = _rechteck(_bp, _bu, _bv, -150, -40, 15, 95)                   # zwischen Betriebshöfen und Stadtrand, an der Südostachse (Entwurf, Größe offen)
 _na_aus = _dicht(np.asarray(HAUPT["Nordachse (Altstadt – Arena – Seilbahn)"], float), 5.0)
 WASSERWERK, _ = _vor_rand(_na_aus, 300.0, 80.0, 60.0, 1)
+FORSTHAUS, (_fp, _fu, _fv) = _vor_rand(_na_aus, 410.0, 30.0, 25.0, 1)          # Forsthaus der Reviere Stadtwald und Bergwald, Ategnatastraße 22, hinter dem Wasserwerk (Entwurf)
+ANL_STR.append(_dicht(np.array([_fp + _fu * 15, _fp + _fu * 15 + _fv * 14]), 4.0))
 TIERHEIM, (_tp, _tu, _tv) = _vor_rand(_wa_aus, 260.0, 70.0, 60.0, 1)            # Tierheim an der Nordseite der Westachse, außerhalb der bebauten Stadt (Entwurf, nur Lage)
 ANL_STR.append(_dicht(np.array([_tp + _tu * 35, _tp + _tu * 35 + _tv * 14]), 4.0))
 print("TIERHEIM", [round(float(x)) for x in TIERHEIM.mean(0)])
@@ -2219,6 +2221,9 @@ print("KLAERANLAGE", [round(float(x)) for x in KLAERANLAGE.mean(0)], "ab", _ab, 
 ANL_ABST = {nm: round(float(min(np.hypot(*(np.asarray(CITY) - q).T).min() for q in _dicht(np.r_[r_, r_[:1]], 5.0)))) for nm, r_ in (("wertstoffhof", WERTSTOFFHOF), ("umspannwerk", UMSPANNWERK), ("heizkraftwerk", HEIZKRAFTWERK), ("wasserwerk", WASSERWERK))}
 w(f'<path d="{poly_d(KATS_ZENTRUM)}" fill="{P["bau"]}" fill-opacity="0.35" stroke="{P["kontur"]}" stroke-width="2" stroke-dasharray="8 5"/><!-- Standort Katastrophen- und Zivilschutz (Schnelleinsatzgruppen), ca. {area(KATS_ZENTRUM):.0f} m² (Entwurf) -->')
 _c_ = KATS_ZENTRUM.mean(0); txt(_c_[0], _c_[1] + 6, "Katastrophenschutz", 14, P["schrift"])
+w(f'<path d="{poly_d(FORSTHAUS)}" fill="{P["bau"]}" fill-opacity="0.35" stroke="{P["kontur"]}" stroke-width="2" stroke-dasharray="8 5"/><!-- Forsthaus, Ategnatastraße 22, ca. {area(FORSTHAUS):.0f} m² (Entwurf) -->')
+_c_ = FORSTHAUS.mean(0); txt(_c_[0], _c_[1] + 6, "Forsthaus", 14, P["schrift"])
+print("FORSTHAUS", [round(float(x)) for x in FORSTHAUS.mean(0)])
 w('<!-- Stufe d (Entwurf): Umspannwerk an der Ostachse Richtung Dorf Ost und Wertstoffhof an der Westachse, beide außerhalb der bebauten Stadt -->')
 for l_ in ANL_STR: strasse(l_, 8, P["papier"], kommentar="Zufahrt 8 m")
 for nm, poly, lab in (("Wertstoffhof", WERTSTOFFHOF, "Wertstoffhof"), ("Umspannwerk 110/20 kV", UMSPANNWERK, "Umspannwerk"), ("Heizkraftwerk mit Fernwärme (Entwurf)", HEIZKRAFTWERK, "Heizkraftwerk"), ("Wasserwerk (Entwurf)", WASSERWERK, "Wasserwerk"), ("Tierheim (Entwurf)", TIERHEIM, "Tierheim"), ("Kläranlage (Entwurf)", KLAERANLAGE, "Kläranlage")):
@@ -4375,7 +4380,7 @@ for _k, (_a, _p, _b, _t, _z) in enumerate(HUETTEN): _lobj(f"Hütte {_k + 1}: {_a
 _lobj("Stadt", ndimage.binary_dilation(poly_mask(CITY), iterations=1)); _lobj("Dorf im Kessel", ndimage.binary_dilation(poly_mask(DORF_O), iterations=1))
 _lobj("Dorf im Vorland", ndimage.binary_dilation(poly_mask(DORF_V), iterations=1)); _lobj("Rennstrecke", poly_mask(RENN))
 _anl = np.zeros_like(hs, bool)
-for _p in [WERTSTOFFHOF, UMSPANNWERK, HEIZKRAFTWERK, WASSERWERK] + list(BETRIEB.values()): _anl |= poly_mask(_p)
+for _p in [WERTSTOFFHOF, UMSPANNWERK, HEIZKRAFTWERK, WASSERWERK, FORSTHAUS] + list(BETRIEB.values()): _anl |= poly_mask(_p)
 _lobj("Anlagen am Stadtrand", ndimage.binary_dilation(_anl, iterations=1))
 # nur gezählt, ohne Schutzbauten (im Winter gesperrt bzw. nicht festgelegt)
 L_NUR = {"Ringstraße": rasterize_line(RING, 50), "Passstraße Nord": rasterize_line(PASS_N, 50), "Passstraße Süd": rasterize_line(PASS_S, 50)}
@@ -5512,7 +5517,7 @@ for _k in range(3):
 ZONEN = {n: _Z == k for k, n in enumerate(_ZN)}
 # Klassen in der Reihenfolge der Karte
 _sied = poly_mask(CITY) | poly_mask(DORF_O) | poly_mask(DORF_V) | poly_mask(RENN)
-for _p in [WERTSTOFFHOF, UMSPANNWERK, HEIZKRAFTWERK, WASSERWERK] + list(BETRIEB.values()): _sied |= poly_mask(_p)
+for _p in [WERTSTOFFHOF, UMSPANNWERK, HEIZKRAFTWERK, WASSERWERK, FORSTHAUS] + list(BETRIEB.values()): _sied |= poly_mask(_p)
 _steh = lake_t | lake_b
 for _v in KS.values(): _steh |= poly_mask(_v)
 _KL = [("Siedlung", _sied), ("stehende Gewässer", _steh), ("Talwald und Gehölze", talwald >= 0.95), ("Felder", m_felder),

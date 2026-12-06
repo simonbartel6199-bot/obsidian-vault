@@ -3891,11 +3891,15 @@ Stadtgebiet 100.0 km² (Grenze bei geglätteter Höhe 1035 m) -->
 <text x="14709" y="12314" font-family="Georgia, serif" font-size="16" fill="#1a1a1a" font-weight="normal" text-anchor="middle" stroke="#f4f1ea" stroke-width="2" paint-order="stroke">Bauhof / Winterdienst</text>
 <path d="M14812,12352 L14902,12343 L14895,12273 L14805,12282 Z" fill="#5c5442" fill-opacity="0.35" stroke="#2a2622" stroke-width="2" stroke-dasharray="8 5"/><!-- Standort Katastrophen- und Zivilschutz (Schnelleinsatzgruppen), ca. 6300 m² (Entwurf) -->
 <text x="14854" y="12319" font-family="Georgia, serif" font-size="14" fill="#1a1a1a" font-weight="normal" text-anchor="middle" stroke="#f4f1ea" stroke-width="2" paint-order="stroke">Katastrophenschutz</text>
+<path d="M13077,8621 L13105,8609 L13115,8632 L13087,8644 Z" fill="#5c5442" fill-opacity="0.35" stroke="#2a2622" stroke-width="2" stroke-dasharray="8 5"/><!-- Forsthaus, Ategnatastraße 22, ca. 750 m² (Entwurf) -->
+<text x="13096" y="8632" font-family="Georgia, serif" font-size="14" fill="#1a1a1a" font-weight="normal" text-anchor="middle" stroke="#f4f1ea" stroke-width="2" paint-order="stroke">Forsthaus</text>
 <!-- Stufe d (Entwurf): Umspannwerk an der Ostachse Richtung Dorf Ost und Wertstoffhof an der Westachse, beide außerhalb der bebauten Stadt -->
 <path d="M9505,11061 L9506,11065 L9507,11069 L9507,11073" fill="none" stroke="#2a2622" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M9505,11061 L9506,11065 L9507,11069 L9507,11073" fill="none" stroke="#f4f1ea" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/><!-- Zufahrt 8 m -->
 <path d="M14715,10660 L14718,10662 L14721,10665 L14724,10667" fill="none" stroke="#2a2622" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M14715,10660 L14718,10662 L14721,10665 L14724,10667" fill="none" stroke="#f4f1ea" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/><!-- Zufahrt 8 m -->
+<path d="M13085,8602 L13087,8606 L13088,8609 L13090,8613" fill="none" stroke="#2a2622" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M13085,8602 L13087,8606 L13088,8609 L13090,8613" fill="none" stroke="#f4f1ea" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/><!-- Zufahrt 8 m -->
 <path d="M9334,11097 L9333,11093 L9332,11089 L9331,11085" fill="none" stroke="#2a2622" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M9334,11097 L9333,11093 L9332,11089 L9331,11085" fill="none" stroke="#f4f1ea" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/><!-- Zufahrt 8 m -->
 <path d="M12491,15777 L12487,15777 L12483,15777 L12479,15777" fill="none" stroke="#2a2622" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>

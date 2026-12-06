@@ -71,7 +71,7 @@
 
 **Was das bedeutet:** Mit dem Finanzamt hat man im Tal per Post und online zu tun; für die Steuern der Stadt geht man in die Kämmerei an der Ategnatastraße.
 
-## 5 · Arbeit und Soziales *(Entwurf)*
+## 5 · Arbeit und Soziales
 
 | Feld | Angabe |
 |---|---|
@@ -83,3 +83,19 @@
 **Berufsberatung in der Schule.** Die Berufsberatung der Agentur kommt zu Sprechstunden in die Agatha-MacCorquodale-Schulen (Themenband Bildung).
 
 **Was das bedeutet:** Wer Arbeit sucht, hat es mit Behörden außerhalb des Tals zu tun; wer Hilfe zum Leben braucht, kommt ins Sozialamt in der Stadtverwaltung an der Ategnatastraße, und das Sozialamt kommt, wo nötig, zum Hausbesuch.
+
+## 6 · Land und Wald *(Entwurf)*
+
+| Wald | Wem er gehört | Wer ihn betreut |
+|---|---|---|
+| **Stadtwald und Talwald** | der Stadt | Revier Stadtwald des Landes, Försterin Wiebke Hansen-Feddersen |
+| **Bergwald und Schutzwald** über den Pässen, außerhalb des Nationalparks | dem Land | Revier Bergwald des Landes, Revierförster Aedd Lutz |
+| **Nationalpark** im Gebirge, seit 1984 | dem Land | Amt 69 Nationalpark der Stadt, Leiterin Kerensa Gravel (Organisationsband Stadtverwaltung) |
+
+**Das Forsthaus.** Beide Reviere sitzen im Forsthaus an der Ategnatastraße 22 im Außengebiet Nord, am Waldrand gleich hinter dem Wasserwerk. Das Land betreut auch den Wald der Stadt.
+
+**Der Nationalpark.** Die Stadt führt ihn selbst, mit Rangern wie Rainer Zufall und Waldarbeitern wie Alasdair Ross (Buch der Menschen der Dörfer). Angestoßen hat ihn der Förster Keith Ulfsson, der zehn Jahre lang dafür warb (Geschichtsbuch).
+
+**Außerhalb des Tals.** Das Vermessungs- und Katasteramt und die Landwirtschaftsbehörde.
+
+**Was das bedeutet:** Wer im Tal einen Baum fällen will, fragt im Forsthaus; wer im Nationalpark etwas will, fragt in der Stadtverwaltung.

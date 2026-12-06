@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1133,
+ "naechste": 1134,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -11333,6 +11333,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Motorsport; Rennleiter der Rennstrecke"
+  },
+  {
+   "id": "FB-P-01133",
+   "seit": "2026-12-06",
+   "name": "Kerensa Gravel",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Kerensa Gravel.md",
+   "geburtsjahr": 1979,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "69 Nationalpark *(Entwurf)*; 69 Nationalpark"
   }
  ],
  "weltjahr": 2026,

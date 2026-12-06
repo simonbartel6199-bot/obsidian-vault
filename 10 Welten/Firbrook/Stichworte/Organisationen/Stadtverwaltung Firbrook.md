@@ -28,7 +28,7 @@ Verwaltung der eigenständigen Stadt, über der kein Kreis steht; führt auch di
 ## Verbunden mit
 - [[Neustadt]] · [[Glenhaven]] · [[Neelville]] · [[Candlewick]] · [[Freiwillige Feuerwehr der Stadt]] · [[Firbrooker Verkehrsbetriebe]] · [[Davina Ó Néill]]
 
-## Personen (21)
+## Personen (22)
 - [[Dr. Sirona Antoniou]] (54) · 53 Gesundheitsamt, Amtsärztin
 - [[Ross Buchanan]] (52) · 32 Ordnungsamt
 - [[Hélène Dupuis]] (53) · 40 Schule, Kultur und Sport
@@ -36,6 +36,7 @@ Verwaltung der eigenständigen Stadt, über der kein Kreis steht; führt auch di
 - [[Julien Faure]] (42) · 65 Hochbau und Liegenschaften
 - [[Marco Ferraro]] (47) · 36 Straßenverkehr, Zulassung und Führerscheine
 - [[Nicolas Garnier]] (45) · 80 Wirtschaft und Tourismus
+- [[Kerensa Gravel]] (47) · 69 Nationalpark *(Entwurf)*
 - [[Iona Gunn]] (38) · 67 Grünflächen und Friedhöfe
 - [[Maeve Hogan]] (50) · 20 Kämmerei
 - [[Clive Holloway]] (60) · Erster Beigeordneter, Dezernat II, allgemeiner Vertreter
