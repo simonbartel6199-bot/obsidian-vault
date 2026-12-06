@@ -115,7 +115,7 @@
 
 **Wann es voll ist.** Morgens zwischen halb acht und acht, wenn die Linien 2 und 3 und die RB ankommen, und mittags an der Haltestelle. In der großen Pause steht die Schlange am Kiosk Strachan.
 
-## 4 · Berufliche Bildung *(Entwurf)*
+## 4 · Berufliche Bildung
 
 | Feld | Angabe |
 |---|---|

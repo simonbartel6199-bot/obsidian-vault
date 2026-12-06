@@ -2118,7 +2118,7 @@ Adresse: Islastraße 1.
 | Eingangshalle mit Information | Ambulanzen, EG, im Turm und dahinter | **ca. 16 × 12 m** | Kreuzrippengewölbe mit gemalten Alpenrosen, Enzian und Arnika, Boden aus Terrazzo, Information an einem Tresen aus Eiche, Café mit Wintergarten zum Glasgang |
 | Ambulanzen | Ambulanzen, EG und 1. OG | je Geschoss **ca. 1.400 m²** | Ambulanzen der Fachrichtungen, Endoskopie, Labor; Wartezonen in den Erkern mit farbigen Fenstern |
 | Verwaltung | Ambulanzen, 2. OG | | Büros, Sitzungssaal mit Vertäfelung |
-| Pflegeschule *(Entwurf)* | Ambulanzen, 2. OG, Westteil | **ca. 600 m²** | **drei** Unterrichtsräume, ein Übungszimmer mit Krankenbetten und Puppen, Bibliothek, Büros der Lehrenden (Themenband Bildung, Kapitel 4) |
+| Pflegeschule | Ambulanzen, 2. OG, Westteil | **ca. 600 m²** | **drei** Unterrichtsräume, ein Übungszimmer mit Krankenbetten und Puppen, Bibliothek, Büros der Lehrenden (Themenband Bildung, Kapitel 4) |
 | Zentrale Notaufnahme | Notaufnahme, EG | **ca. 1.500 m²** | Ersteinschätzung am Eingang, **zwei** Schockräume an der Liegendanfahrt, **zwölf** Behandlungsplätze, Gipsraum, Beobachtungsbetten |
 | Radiologie | Notaufnahme, EG | | CT und Röntgen, rund um die Uhr |
 | Intensivstation | Notaufnahme, OG | **ca. 1.500 m²** | **zehn** Betten in Einzelzimmern mit Glasfronten zum Stützpunkt, davon alle mit Beatmung; Fenster zum Park |
