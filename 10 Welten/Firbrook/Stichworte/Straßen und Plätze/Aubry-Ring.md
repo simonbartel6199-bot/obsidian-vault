@@ -130,6 +130,8 @@ durch Kanal- und Bahnhofsviertel über die vorhandenen Straßen, über die Ringb
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
   - [[Terminregister#Herbst]]
+- [[Themenband_Infrastruktur]]
+  - [[Themenband_Infrastruktur#1 · Überblick]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#1 · Überblick]]
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]

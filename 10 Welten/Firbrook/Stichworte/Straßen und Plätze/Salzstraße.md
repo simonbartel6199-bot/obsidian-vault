@@ -50,6 +50,8 @@ vom Westtor an den Scheitel des Platzbogens, über die Salzbrücke
   - [[Stadtbuch#Wem er gehört]]
   - [[Stadtbuch#Verwaltung und Ordnung]]
   - [[Stadtbuch#Einrichtungen]]
+- [[Themenband_Infrastruktur]]
+  - [[Themenband_Infrastruktur#1 · Überblick]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
   - [[Themenband_Nahverkehr#Linie 2 an einem Sommermorgen]]
