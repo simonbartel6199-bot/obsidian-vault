@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 54 Jahre · 53 Gesundheitsamt, Amtsärztin · Stadtverwaltung Firbrook
 
 ## Stichworte
-- kommt jedes Quartal unangemeldet ins Wasserlabor der Stadtwerke und lässt sich von Hana Tanaka die Proben zeigen *(Entwurf)*
+- kommt jedes Quartal unangemeldet ins Wasserlabor der Stadtwerke und lässt sich von Hana Tanaka die Proben zeigen
 
 ## Verbunden mit
 - [[Stadtverwaltung Firbrook]] · [[Stadtwerke]] · [[Hana Tanaka]]

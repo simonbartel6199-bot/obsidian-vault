@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - 40 Schule, Kultur und Sport
 - 50 Sozialamt
 - 51 Jugendamt
-- 53 Gesundheitsamt *(Entwurf)*
+- 53 Gesundheitsamt
 - kam aus der Sozialarbeit und hat nie aufgehört, Hausbesuche zu machen; verteidigt im Rat jeden Euro für Kinder
 
 ## Verbunden mit
