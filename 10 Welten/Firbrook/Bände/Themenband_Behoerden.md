@@ -1,4 +1,4 @@
-# Themenband Behörden *(Entwurf)*
+# Themenband Behörden
 
 **Zweck:** der Band über die Behörden, die für das Tal zuständig sind — die Leitstelle, Gericht, Finanzamt, Arbeit und Soziales, Land und Wald, Straßen und Pässe, Gesundheitsamt und Bund. Er regelt, welche Behörde im Tal sitzt und welche von außerhalb zuständig ist. Die Ämter der Stadt stehen im Organisationsband Stadtverwaltung, die Polizeiinspektion im Organisationsband Polizei *(vorgemerkt)*.
 
@@ -143,7 +143,7 @@
 
 **Was das bedeutet:** Vom Bund sieht man im Tal wenig: die Bundespolizei am Bahnhof, wenn Derby ist, die Warnungen im Radio und den Lawinenbericht am Aushang der Talstation.
 
-## 10 · Was quer liegt *(Entwurf)*
+## 10 · Was quer liegt
 
 **Die Stadt trägt fast alles selbst.** Weil über ihr kein Kreis steht, sitzen Jugendamt, Sozialamt, Gesundheitsamt, Ausländerbehörde und Zulassung in der Stadtverwaltung an der Ategnatastraße, dazu der Nationalpark. Von außerhalb kommen Gericht, Finanzamt, Arbeitsagentur und die Behörden von Land und Bund.
 
