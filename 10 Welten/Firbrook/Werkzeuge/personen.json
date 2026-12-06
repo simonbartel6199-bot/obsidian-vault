@@ -5313,7 +5313,7 @@
   "name": "Jannis Lund",
   "alter": 26,
   "rolle": "Student",
-  "text": "studiert Lehramt außerhalb des Tals und fährt dafür mit dem RE *(Entwurf)*; wohnt in einer Wohnung im Dachgeschoss eines Zweifamilienhauses; jobbt an Spieltagen am Vereinsstand bei Finn Holmes. Will später an die Grundschule Unterstadt, zu Clodagh Brunel.",
+  "text": "studiert Lehramt außerhalb des Tals und fährt dafür mit dem RE; wohnt in einer Wohnung im Dachgeschoss eines Zweifamilienhauses; jobbt an Spieltagen am Vereinsstand bei Finn Holmes. Will später an die Grundschule Unterstadt, zu Clodagh Brunel.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "An der Ategnatastraße",
   "kopf": [
@@ -13607,10 +13607,10 @@
   "rolle": "Grundschule Gartenfeld Ost",
   "text": "Lupinenweg 32, Gartenfeld · rund 1 ha, vierzügig · Gartenfeld, ein Teil der Neustadt",
   "band": "Themenband_Bildung",
-  "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
+  "abschnitt": "2 · Grundschulen und Dorfschule",
   "kopf": [
    "Themenband Bildung *(Entwurf)*",
-   "2 · Grundschulen und Dorfschule *(Entwurf)*"
+   "2 · Grundschulen und Dorfschule"
   ],
   "zeile": 39,
   "art": "zelle"
@@ -13621,10 +13621,10 @@
   "rolle": "Grundschule Fischerwiek",
   "text": "im Schulzentrum, Sveinssonstraße 7 (GF ST-27) · rund 200 Kinder · Fischerwiek",
   "band": "Themenband_Bildung",
-  "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
+  "abschnitt": "2 · Grundschulen und Dorfschule",
   "kopf": [
    "Themenband Bildung *(Entwurf)*",
-   "2 · Grundschulen und Dorfschule *(Entwurf)*"
+   "2 · Grundschulen und Dorfschule"
   ],
   "zeile": 41,
   "art": "zelle"
@@ -13635,10 +13635,10 @@
   "rolle": "Grundschule Klosterbrunn",
   "text": "Ignacestraße 10, Klosterbrunn · rund 120 Kinder in sechs Klassen · Klosterbrunn, ein Teil der Neustadt",
   "band": "Themenband_Bildung",
-  "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
+  "abschnitt": "2 · Grundschulen und Dorfschule",
   "kopf": [
    "Themenband Bildung *(Entwurf)*",
-   "2 · Grundschulen und Dorfschule *(Entwurf)*"
+   "2 · Grundschulen und Dorfschule"
   ],
   "zeile": 42,
   "art": "zelle"
@@ -13649,10 +13649,10 @@
   "rolle": "Grundschule Unterstadt",
   "text": "Nualastraße 7, Unterstadt · rund 230 Kinder in zwölf Klassen · Unterstadt, ein Teil der Neustadt, Glenhaven und Neelville",
   "band": "Themenband_Bildung",
-  "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
+  "abschnitt": "2 · Grundschulen und Dorfschule",
   "kopf": [
    "Themenband Bildung *(Entwurf)*",
-   "2 · Grundschulen und Dorfschule *(Entwurf)*"
+   "2 · Grundschulen und Dorfschule"
   ],
   "zeile": 43,
   "art": "zelle"
@@ -13663,10 +13663,10 @@
   "rolle": "Grundschule Kirchacker",
   "text": "Atepomarosstraße 21, Kirchacker · rund 170 Kinder in acht Klassen · Kirchacker, ein Teil der Neustadt",
   "band": "Themenband_Bildung",
-  "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
+  "abschnitt": "2 · Grundschulen und Dorfschule",
   "kopf": [
    "Themenband Bildung *(Entwurf)*",
-   "2 · Grundschulen und Dorfschule *(Entwurf)*"
+   "2 · Grundschulen und Dorfschule"
   ],
   "zeile": 44,
   "art": "zelle"
@@ -13677,10 +13677,10 @@
   "rolle": "Dorfschule Candlewick",
   "text": "Backsteinhaus am Platz, Candlewick (GF BS-01) · eine Klasse für alle Grundschuljahre · Candlewick",
   "band": "Themenband_Bildung",
-  "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
+  "abschnitt": "2 · Grundschulen und Dorfschule",
   "kopf": [
    "Themenband Bildung *(Entwurf)*",
-   "2 · Grundschulen und Dorfschule *(Entwurf)*"
+   "2 · Grundschulen und Dorfschule"
   ],
   "zeile": 45,
   "art": "zelle"
@@ -13691,10 +13691,10 @@
   "rolle": "Rektorin der Grundschule Gartenfeld Ost",
   "text": "kennt jedes der rund 320 Kinder beim Vornamen und steht jeden Morgen am Tor zum Lupinenweg. Hat auf dem Schulhof Hochbeete anlegen lassen, und jede Klasse zieht dort ihr eigenes Gemüse wie die Gärtner im Viertel.",
   "band": "Themenband_Bildung",
-  "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
+  "abschnitt": "2 · Grundschulen und Dorfschule",
   "kopf": [
    "Themenband Bildung *(Entwurf)*",
-   "2 · Grundschulen und Dorfschule *(Entwurf)*"
+   "2 · Grundschulen und Dorfschule"
   ],
   "zeile": 48,
   "art": "prosa"
@@ -13705,10 +13705,10 @@
   "rolle": "Rektor der Grundschule Gartenfeld West",
   "text": "spielt Fiedel und eröffnet jede Schulfeier mit einem irischen Reel. Spielt statt der Schulglocke auf dem Flur eine Melodie, wenn die Pause zu Ende ist.",
   "band": "Themenband_Bildung",
-  "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
+  "abschnitt": "2 · Grundschulen und Dorfschule",
   "kopf": [
    "Themenband Bildung *(Entwurf)*",
-   "2 · Grundschulen und Dorfschule *(Entwurf)*"
+   "2 · Grundschulen und Dorfschule"
   ],
   "zeile": 49,
   "art": "prosa"
@@ -13717,12 +13717,12 @@
   "name": "Perdita Solberg",
   "alter": 47,
   "rolle": "Rektorin der Grundschule Fischerwiek",
-  "text": "Enkelin einer Fischerfamilie aus der Altwiek.",
+  "text": "Enkelin einer Fischerfamilie aus der Altwiek. In der Pausenhalle hängt das Netz ihres Großvaters, und zu jedem alten Foto der Fischer im Flur kennt sie die Geschichte und erzählt sie jeder neuen Klasse.",
   "band": "Themenband_Bildung",
-  "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
+  "abschnitt": "2 · Grundschulen und Dorfschule",
   "kopf": [
    "Themenband Bildung *(Entwurf)*",
-   "2 · Grundschulen und Dorfschule *(Entwurf)*"
+   "2 · Grundschulen und Dorfschule"
   ],
   "zeile": 50,
   "art": "prosa"
@@ -13733,10 +13733,10 @@
   "rolle": "Rektorin der Grundschule Klosterbrunn",
   "text": "hat das Klassenzimmer im Freien im kleinen Stadtwald durchgesetzt und unterrichtet dort bei jedem Wetter außer Gewitter. Kennt jeden Baum im Wald beim Namen und lässt jede neue erste Klasse einen pflanzen.",
   "band": "Themenband_Bildung",
-  "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
+  "abschnitt": "2 · Grundschulen und Dorfschule",
   "kopf": [
    "Themenband Bildung *(Entwurf)*",
-   "2 · Grundschulen und Dorfschule *(Entwurf)*"
+   "2 · Grundschulen und Dorfschule"
   ],
   "zeile": 51,
   "art": "prosa"
@@ -13747,10 +13747,10 @@
   "rolle": "Rektor der Grundschule Unterstadt",
   "text": "kam vor zwanzig Jahren als Lehrer aus dem Vorland und ist geblieben. Holt jeden Morgen an der Haltestelle die Kinder aus Glenhaven und Neelville selbst ab.",
   "band": "Themenband_Bildung",
-  "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
+  "abschnitt": "2 · Grundschulen und Dorfschule",
   "kopf": [
    "Themenband Bildung *(Entwurf)*",
-   "2 · Grundschulen und Dorfschule *(Entwurf)*"
+   "2 · Grundschulen und Dorfschule"
   ],
   "zeile": 52,
   "art": "prosa"
@@ -13759,12 +13759,12 @@
   "name": "Joschua Lloyd",
   "alter": 45,
   "rolle": "Rektor der Grundschule Kirchacker",
-  "text": "der jüngste Rektor der Stadt, früher Lehrer neben Ilka Vaughan.",
+  "text": "der jüngste Rektor der Stadt, früher Lehrer neben Ilka Vaughan. Baut mit jeder vierten Klasse ein Fachwerkhaus aus dem Viertel als Modell nach; die Modelle stehen auf den Fensterbänken im Flur und sind inzwischen eine halbe Straße lang.",
   "band": "Themenband_Bildung",
-  "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
+  "abschnitt": "2 · Grundschulen und Dorfschule",
   "kopf": [
    "Themenband Bildung *(Entwurf)*",
-   "2 · Grundschulen und Dorfschule *(Entwurf)*"
+   "2 · Grundschulen und Dorfschule"
   ],
   "zeile": 53,
   "art": "prosa"

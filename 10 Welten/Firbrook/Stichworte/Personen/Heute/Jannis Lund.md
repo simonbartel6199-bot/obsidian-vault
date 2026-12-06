@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 26 Jahre · Student · An der Ategnatastraße · Unterstadt
 
 ## Stichworte
-- studiert Lehramt außerhalb des Tals und fährt dafür mit dem RE *(Entwurf)*; wohnt in einer Wohnung im Dachgeschoss eines Zweifamilienhauses; jobbt an Spieltagen am Vereinsstand bei Finn Holmes
+- studiert Lehramt außerhalb des Tals und fährt dafür mit dem RE; wohnt in einer Wohnung im Dachgeschoss eines Zweifamilienhauses; jobbt an Spieltagen am Vereinsstand bei Finn Holmes
 - Will später an die Grundschule Unterstadt, zu Clodagh Brunel
 
 ## Verbunden mit

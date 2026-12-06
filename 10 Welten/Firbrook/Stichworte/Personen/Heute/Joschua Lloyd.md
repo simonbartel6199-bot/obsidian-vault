@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - der jüngste Rektor der Stadt, früher Lehrer neben Ilka Vaughan
+- Baut mit jeder vierten Klasse ein Fachwerkhaus aus dem Viertel als Modell nach; die Modelle stehen auf den Fensterbänken im Flur und sind inzwischen eine halbe Straße lang
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Ilka Vaughan]]

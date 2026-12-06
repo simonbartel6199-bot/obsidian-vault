@@ -440,7 +440,7 @@ Der **Rettungsdienst** kommt aus Klosterbrunn, der **Katastrophenschutz** mit de
 | **Pflegeheim** | Aubry-Ring | rund **65** | rund **80** Plätze; Pflege in drei Schichten, Küche, Hauswirtschaft, Haustechnik, Verwaltung, viele in Teilzeit |
 | **Medizinisches Versorgungszentrum mit Apotheke** | Aubry-Ring | rund **55** | Hausärzte, Kinderarzt, Zahnarzt und Fachpraxen mit Ärzten und Praxisteams, dazu rund 6 in der Apotheke |
 | **Stadion und Verein** | Ostrand (ST-41) | rund **60** fest, an Spieltagen dazu rund **400** Aushilfen | Geschäftsstelle, Platzwart und Greenkeeper, Technik, Stadiongaststätte, Fanladen, Stadionführungen; an Spieltagen Ordner, Kassen und Stände |
-| **Grundschule und Kitas** | Wohngebiet | rund **45** *(Entwurf)* | rund 170 Grundschulkinder in acht Klassen, mit den Kindern aus der Neustadt *(Entwurf)*, zwei Kitas mit je rund 12 Kräften |
+| **Grundschule und Kitas** | Wohngebiet | rund **45** | rund 170 Grundschulkinder in acht Klassen, mit den Kindern aus der Neustadt, zwei Kitas mit je rund 12 Kräften |
 | **Läden, Wirtshaus und Handwerk** | Eannaplatz, Kirchhof, Bjarnasonweg | rund **35** | Bäckerei mit Café, Metzgerei, Dorfladen, Wirtshaus, Friseur, Blumenladen, Fahrradwerkstatt (Kapitel 9) |
 | **Höfe** | Hofblöcke am Rand | rund **20** | rund zehn Höfe mit Ziegen, Schafen, Pferden und Kühen, einer mit Hofladen |
 | **Feldkirche** | Eannaplatz (ST-43) | rund **3** | Pfarrerin oder Pfarrer, Küster, Organist |

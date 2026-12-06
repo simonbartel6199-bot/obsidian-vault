@@ -857,7 +857,7 @@ Urquhart lehrt Finlay Hamilton das Treiben, Morag Hamilton verkauft die Wolle an
 
 **Lucien Vasseur (30), Hausmeister der Arena** — wohnt mit seiner Frau in einer Mietwohnung an der Ategnatastraße und ist an Spieltagen der Erste in der Arena und der Letzte, der geht. Kennt jeden Gang unter der Schüssel und hat mit Bjorn Eriksson den kürzesten Weg zur Eismaschine gefunden.
 
-**Jannis Lund (26), Student** — studiert Lehramt außerhalb des Tals und fährt dafür mit dem RE *(Entwurf)*; wohnt in einer Wohnung im Dachgeschoss eines Zweifamilienhauses; jobbt an Spieltagen am Vereinsstand bei Finn Holmes. Will später an die Grundschule Unterstadt, zu Clodagh Brunel.
+**Jannis Lund (26), Student** — studiert Lehramt außerhalb des Tals und fährt dafür mit dem RE; wohnt in einer Wohnung im Dachgeschoss eines Zweifamilienhauses; jobbt an Spieltagen am Vereinsstand bei Finn Holmes. Will später an die Grundschule Unterstadt, zu Clodagh Brunel.
 
 **Nora Fairfax (9), Schülerin an der Grundschule Unterstadt** — Tochter von Gemma und Owain Fairfax; geht jeden Morgen die Nualastraße entlang zur Schule und winkt dabei Werner G. Fahr, der zurückwinkt.
 
