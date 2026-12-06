@@ -1,4 +1,4 @@
-# Themenband Infrastruktur *(Entwurf)*
+# Themenband Infrastruktur
 
 **Zweck:** der Band über die Netze und Wege der Stadt und ihres Tals — Wasser, Strom, Fernwärme, Abwasser, Straßen, Brücken und Pässe, Güterverkehr, Telefon, Internet und Post. Er regelt, was im Boden, an den Masten und auf den Straßen liegt, wie es über das Jahr läuft und was es für die Leute bedeutet. Er regelt nicht die Stadtwerke als Unternehmen (Organisationsband Stadtwerke), nicht ihre Fahrzeuge (Fuhrparkdokument Stadtwerke), nicht die Ämter der Verwaltung (Organisationsband Stadtverwaltung), nicht den Nahverkehr (Themenband Nahverkehr) und nicht die Gebäude (Gebäudeführer).
 
@@ -258,7 +258,7 @@ Dazu heizt das Heizkraftwerk den Bahnhof (Gebäudeführer ST-45).
 
 **Überschneidungen mit anderen Bänden.** Straßenbahn, Busse und Fahrstrom stehen im Themenband Nahverkehr, die Stadtwerke als Unternehmen im Organisationsband Stadtwerke, Amt 66 und die Lawinenkommission im Organisationsband Stadtverwaltung, Quellen, Schutzgebiete und Hochwasser im Natur- und Klimaband. Die Spedition, die Läden mit Post und das Gewerbe an der Bahn gehören in den Themenband Wirtschaft und Handel *(vorgemerkt)*.
 
-## 10 · Ein Tag im Tal *(Entwurf)*
+## 10 · Ein Tag im Tal
 
 Dienstag, 15. Dezember. In der Nacht sind zwanzig Zentimeter Neuschnee gefallen.
 
