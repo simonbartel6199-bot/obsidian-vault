@@ -36,6 +36,8 @@ Baujahr 1891 · Amtsbau aus grauem Kalkstein, passend zu den Steinhäusern der U
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-37 · Polizeiinspektion · C]]
+- [[Organisationsband_Polizei]]
+  - [[Organisationsband_Polizei#1 · Überblick, Träger und Finanzierung]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Verwaltung und Ordnung]]
 - [[Viertelband_Nord]]

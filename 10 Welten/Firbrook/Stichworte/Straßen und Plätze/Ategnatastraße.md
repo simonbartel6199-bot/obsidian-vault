@@ -63,6 +63,8 @@ Grenze zur Unterstadt, vom Nordtor an Stadtverwaltung, Friedhof und Stadion vorb
   - [[Gebaeudefuehrer#ST-35 · Arena · A]]
   - [[Gebaeudefuehrer#ST-37 · Polizeiinspektion · C]]
   - [[Gebaeudefuehrer#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]
+- [[Organisationsband_Polizei]]
+  - [[Organisationsband_Polizei#1 · Überblick, Träger und Finanzierung]]
 - [[Organisationsband_Stadtverwaltung]]
   - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Stadtverwaltung#Stadtverwaltung (ST-62)]]

@@ -16,6 +16,7 @@ ORG_BAND = {
     'Vereinsbuch_Handball': 'Firbrook HK',
     'Vereinsbuch_Eishockey': 'Candlewick HC',
     'Themenband_Nahverkehr': 'Firbrooker Verkehrsbetriebe',
+    'Organisationsband_Polizei': 'Polizeiinspektion',
 }
 
 # Abschnitt eines Bandes (Kapitelüberschrift beginnt mit ...) -> Organisation

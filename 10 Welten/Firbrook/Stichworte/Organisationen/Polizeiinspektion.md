@@ -28,9 +28,10 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
 ## Verbunden mit
 - [[Polizeiinspektion (Unterstadt)]] · [[Unterstadt]] · [[Stadtverwaltung Firbrook]] · [[Clermont Mostyn]] · [[Ategnatastraße]]
 
-## Personen (3)
+## Personen (4)
 - [[Uta Brandt]] (59) · Verwaltungsangestellte in der Polizeiinspektion
 - [[Werner G. Fahr]] (54) · Bezirksbeamter der Polizeiinspektion
+- [[Josée Harrison]] (57) · Leitung
 - [[Ailsa Kowalczyk]] (32) · Polizeikommissarin im Streifendienst
 
 ## Fundstellen
@@ -68,6 +69,8 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
   - [[Fuhrparkdokument_Rettungsdienst#MIC · 1 Fahrzeug · 1/82-4 · 2024 · Rettungswache]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#Zusammenarbeit]]
+- [[Organisationsband_Polizei]]
+  - [[Organisationsband_Polizei#1 · Überblick, Träger und Finanzierung]]
 - [[Organisationsband_Rettungsdienst]]
   - [[Organisationsband_Rettungsdienst#13 · Verhältnis zu anderen Organisationen]]
 - [[Organisationsband_Stadtverwaltung]]

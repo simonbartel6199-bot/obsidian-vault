@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1134,
+ "naechste": 1135,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -11343,6 +11343,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "69 Nationalpark"
+  },
+  {
+   "id": "FB-P-01134",
+   "seit": "2026-12-06",
+   "name": "Josée Harrison",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Josée Harrison.md",
+   "geburtsjahr": 1969,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Leitung; Leiterin der Polizeiinspektion"
   }
  ],
  "weltjahr": 2026,
