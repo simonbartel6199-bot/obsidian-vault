@@ -115,6 +115,7 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
   - [[Themenband_Bildung#1 · Überblick]]
   - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]
   - [[Themenband_Bildung#3 · Die Agatha-MacCorquodale-Schulen]]
+  - [[Themenband_Bildung#8 · Was quer liegt]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#4 · Fernwärme]]
 - [[Themenband_Nahverkehr]]

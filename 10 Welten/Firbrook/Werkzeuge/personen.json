@@ -14279,10 +14279,10 @@
   "rolle": "Leiterin der Musikschule",
   "text": "Harfenistin aus Wales, spielt jeden ersten Advent im Saal der Stadtpfeifer das Konzert, mit dem die Musikschule den Winter eröffnet. Hat durchgesetzt, dass jedes Kind im ersten Jahr ein Instrument mit nach Hause nehmen darf, ohne dafür zu zahlen.",
   "band": "Themenband_Bildung",
-  "abschnitt": "7 · Musikschule *(Entwurf)*",
+  "abschnitt": "7 · Musikschule",
   "kopf": [
    "Themenband Bildung *(Entwurf)*",
-   "7 · Musikschule *(Entwurf)*"
+   "7 · Musikschule"
   ],
   "zeile": 214,
   "art": "prosa"
@@ -14293,10 +14293,10 @@
   "rolle": "Lehrer für Geige",
   "text": "spielt in der Band der Ceilidh und bringt seinen Schülern die alten Tanzweisen des Tals bei, bevor sie die Etüden lernen.",
   "band": "Themenband_Bildung",
-  "abschnitt": "7 · Musikschule *(Entwurf)*",
+  "abschnitt": "7 · Musikschule",
   "kopf": [
    "Themenband Bildung *(Entwurf)*",
-   "7 · Musikschule *(Entwurf)*"
+   "7 · Musikschule"
   ],
   "zeile": 215,
   "art": "prosa"
@@ -14305,12 +14305,12 @@
   "name": "Morag Tait",
   "alter": 54,
   "rolle": "Musiklehrerin und Pipe Major der Firbrook Pipe Band",
-  "text": "unterrichtet Dudelsack und die erste Frau als Pipe Major der Band (Buch der kleinen Vereine).",
+  "text": "unterrichtet Dudelsack; sie ist die erste Frau als Pipe Major der Band (Buch der kleinen Vereine).",
   "band": "Themenband_Bildung",
-  "abschnitt": "7 · Musikschule *(Entwurf)*",
+  "abschnitt": "7 · Musikschule",
   "kopf": [
    "Themenband Bildung *(Entwurf)*",
-   "7 · Musikschule *(Entwurf)*"
+   "7 · Musikschule"
   ],
   "zeile": 216,
   "art": "prosa"

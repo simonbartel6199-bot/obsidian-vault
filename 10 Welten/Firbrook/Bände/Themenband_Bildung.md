@@ -200,7 +200,7 @@
 
 **Wann es voll ist.** Im Herbst- und im Frühjahrssemester an den Abenden unter der Woche. Im Winter sind die Kurse am vollsten, wenn draußen früh Dunkel ist; im Advent kommen die Kränze und das Backen dazu.
 
-## 7 · Musikschule *(Entwurf)*
+## 7 · Musikschule
 
 | Feld | Angabe |
 |---|---|
@@ -223,9 +223,22 @@
 
 **Wann es voll ist.** Nachmittags nach der Schule, wenn aus allen Fenstern am Platz Musik kommt. Im Advent, wenn jede Gruppe für die Konzerte in den Kirchen und auf dem Weihnachtsmarkt probt.
 
-## 8 · Was quer liegt
+## 8 · Was quer liegt *(Entwurf)*
 
-*(folgt)*
+**Ein Schulzentrum für alle.** Nach der vierten Klasse kommen alle Kinder aus der Stadt und den Dörfern ins Schulzentrum der Fischerwiek. Dort teilen sich Gymnasium, Realschule und die Grundschule Fischerwiek Sportplatz, Dreifeldhalle und Mensa (Kapitel 3). Nachmittags und am Wochenende gehören Platz und Halle den Vereinen (Themenband Vereine und Sport).
+
+**Das Kloster und die Schulen.** Die Klosterschule von 1763 ist der Anfang von allem: Aus ihr wurden 1923 die Isla-Hochschule und die Abendschule im alten Zunfthaus der Säumer, aus der die Volkshochschule wuchs (Kapitel 5 und 6). Lehrende der Hochschule geben heute an der Volkshochschule die Kurse zur Geschichte des Tals; wer Kirchenmusik studieren will, kommt aus der Musikschule.
+
+**Das Krankenhaus bildet aus.** Die Pflegeschule im Ambulanzpavillon, die Rettungswache als Lehrrettungswache und die Stationen gehören zusammen; Gwilym Bernhardt übt mit jedem Kurs mit der Rettungswache, und die Malteser bilden am Schulzentrum den Schulsanitätsdienst aus (Kapitel 3 und 4, Organisationsband Rettungsdienst).
+
+**Wer sich was teilt.**
+- **Räume:** Der Saal der Stadtpfeifer in der Musikschule gehört an Abenden der Gälischen Gesellschaft; die Volkshochschule lehrt Sprachen mit der Gälischen Gesellschaft und dem Norden-Verein.
+- **Personal:** Die Lehrkräfte stellt das Land, die Hausmeister, Sekretariate und Integrationshelfer die Stadt; Kursleitende der Volkshochschule kommen aus Vereinen, Werkstätten und der Hochschule.
+- **Wege:** Die Verkehrsbetriebe fahren morgens und mittags dichter, wenn die Schulen anfangen und enden (Themenband Nahverkehr).
+
+**Wer das Tal verlässt.** Für die Berufsschule und jedes Studium außer an der Isla-Hochschule geht man aus dem Tal; rund die Hälfte eines Jahrgangs bleibt (Gesellschaftsstruktur).
+
+**Überschneidungen mit anderen Bänden.** Die Kitas stehen im Themenband Kitas *(vorgemerkt)*, die Bibliothek im Themenband Kultur und Medien *(vorgemerkt)*, die Schulgebäude im Gebäudeführer, das Kloster im Bauwerksbuch Kloster, die Ämter im Organisationsband Stadtverwaltung, die Vereine an Schulen und Musikschule im Buch der kleinen Vereine.
 
 ## 9 · Schulwege
 

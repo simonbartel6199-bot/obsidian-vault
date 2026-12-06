@@ -83,6 +83,7 @@ Hochschule für Theologie der Abtei St. Johannes in Klosterbrunn.
   - [[Themenband_Bildung#5 · Isla-Hochschule]]
   - [[Themenband_Bildung#6 · Volkshochschule]]
   - [[Themenband_Bildung#7 · Musikschule]]
+  - [[Themenband_Bildung#8 · Was quer liegt]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
   - [[Themenband_Kirchen_und_Glaube#3 · Das Kloster]]

@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 54 Jahre · Leitung · Musiklehrerin und Pipe Major der Firbrook Pipe Band
 
 ## Stichworte
-- unterrichtet Dudelsack und die erste Frau als Pipe Major der Band (Buch der kleinen Vereine)
+- unterrichtet Dudelsack; sie ist die erste Frau als Pipe Major der Band (Buch der kleinen Vereine)
 
 ## Verbunden mit
 - 
