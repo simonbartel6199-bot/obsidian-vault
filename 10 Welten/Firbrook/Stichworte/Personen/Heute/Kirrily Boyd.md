@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - führt die Dienstgruppe, die an den meisten Heimspielen in der Arena im Dienst ist, und kennt die Kennzeichen der Stammgäste auf dem Parkplatz auswendig, auch wer nach dem Spiel lieber den Bus nehmen sollte
 - Hat die Spielpläne des Firbrook HK und der Candlewick Ospreys im Kopf, bevor sie gedruckt sind
-- Lebt mit zwei Kindern in Fischerwiek und angelt sonntags am Fluss. *(Entwurf)*
+- Lebt mit zwei Kindern in Fischerwiek und angelt sonntags am Fluss
 
 ## Verbunden mit
 - [[Polizeiinspektion]] · [[Firbrook HK]] · [[Candlewick HC]] · [[Fischerwiek]]

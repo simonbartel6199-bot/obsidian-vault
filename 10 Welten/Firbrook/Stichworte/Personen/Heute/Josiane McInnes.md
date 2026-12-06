@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - leitet die vierzehn Ermittlerinnen und Ermittler der Inspektion, von Einbrüchen in Ferienwohnungen bis zu den seltenen Todesfällen, die nicht natürlich sind
 - Hat die Akte zum Brand an den Baumaschinen der Rennstrecke von 1970 aus dem Keller geholt und liest sie jeden Herbst noch einmal, in der Hoffnung, dass jemand im Kessel endlich redet
 - Hat 1994 als junge Kommissarin unter Cordula Fitzpatrick am Seilbahnunglück ermittelt und sitzt heute an ihrem Schreibtisch
-- Strickt in Besprechungen. *(Entwurf)*
+- Strickt in Besprechungen
 
 ## Verbunden mit
 - [[Polizeiinspektion]] · [[Cordula Fitzpatrick]]

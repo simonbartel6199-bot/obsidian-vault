@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - plant mit der Führungsgruppe jeden Einsatz, der mehr als eine Dienstgruppe braucht: das Derby der Pässe, den Weihnachtsmarkt, die Rennwochenenden und das Sonnenfeuer
 - Die Pläne hängen an einer Pinnwand in seinem Büro, die alten unter den neuen, bis zurück zu seinem ersten Derby; wer wissen will, wie es vor fünfzehn Jahren lief, blättert dort
-- Wohnt in Gartenfeld, zieht im Sommer Tomaten in seinem Garten und bringt im Herbst Kisten davon in die Wache. *(Entwurf)*
+- Wohnt in Gartenfeld, zieht im Sommer Tomaten in seinem Garten und bringt im Herbst Kisten davon in die Wache
 
 ## Verbunden mit
 - [[Polizeiinspektion]] · [[Derby der Pässe]] · [[Sonnenfeuer]] · [[Gartenfeld]]

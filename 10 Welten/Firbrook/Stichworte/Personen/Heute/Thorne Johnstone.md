@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hat in dreißig Dienstjahren jede Silvesternacht auf der Straße verbracht und tauscht sie mit niemandem: Er kennt die Feuerwerksverbote in den Fachwerkgassen auswendig und weiß, in welchem Hinterhof die Böller zuerst krachen
 - Um Mitternacht steht er mit seiner Dienstgruppe auf dem Hauptplatz und stößt mit Kinderpunsch an
-- Repariert in seiner Garage alte Motorräder und fährt im Sommer eine von 1962. *(Entwurf)*
+- Repariert in seiner Garage alte Motorräder und fährt im Sommer eine von 1962
 
 ## Verbunden mit
 - [[Polizeiinspektion]] · [[Hauptplatz]]

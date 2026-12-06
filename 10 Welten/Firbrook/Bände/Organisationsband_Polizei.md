@@ -98,7 +98,7 @@ Für Ordnung im Tal haben immer andere gesorgt: die Säumer auf dem Weg, der Fü
 
 ---
 
-## 3 · Struktur *(Entwurf)*
+## 3 · Struktur
 
 > **Zuschnitt.** Die Inspektion hat eine Leitung, fünf Dienstgruppen im Wach- und Streifendienst und daneben die Bereiche im Tagdienst: Bezirksdienst, Kriminalpolizei, Verkehrspolizei, Führungsgruppe und Verwaltung. Der Außenposten Candlewick gehört zum Bezirksdienst.
 
@@ -119,31 +119,31 @@ Für Ordnung im Tal haben immer andere gesorgt: die Säumer auf dem Weg, der Fü
 
 **Josée Harrison (57), Leiterin der Polizeiinspektion** — Kapitel 1.
 
-**Giles Coady (53), Erster Polizeihauptkommissar, Stellvertreter und Leiter der Führungsgruppe** — plant mit der Führungsgruppe jeden Einsatz, der mehr als eine Dienstgruppe braucht: das Derby der Pässe, den Weihnachtsmarkt, die Rennwochenenden und das Sonnenfeuer. Die Pläne hängen an einer Pinnwand in seinem Büro, die alten unter den neuen, bis zurück zu seinem ersten Derby; wer wissen will, wie es vor fünfzehn Jahren lief, blättert dort. Wohnt in Gartenfeld, zieht im Sommer Tomaten in seinem Garten und bringt im Herbst Kisten davon in die Wache. *(Entwurf)*
+**Giles Coady (53), Erster Polizeihauptkommissar, Stellvertreter und Leiter der Führungsgruppe** — plant mit der Führungsgruppe jeden Einsatz, der mehr als eine Dienstgruppe braucht: das Derby der Pässe, den Weihnachtsmarkt, die Rennwochenenden und das Sonnenfeuer. Die Pläne hängen an einer Pinnwand in seinem Büro, die alten unter den neuen, bis zurück zu seinem ersten Derby; wer wissen will, wie es vor fünfzehn Jahren lief, blättert dort. Wohnt in Gartenfeld, zieht im Sommer Tomaten in seinem Garten und bringt im Herbst Kisten davon in die Wache.
 
 ### Die fünf Dienstgruppen
 
 Die Dienstgruppen A bis E wechseln im Schichtdienst; jede hat eine Dienstgruppenleitung im Rang einer Polizeihauptkommissarin oder eines Polizeihauptkommissars und dreizehn Beamtinnen und Beamte.
 
-**Mara Kennedy (48), Dienstgruppenleiterin A** — führt die Dienstgruppe seit acht Jahren und teilt jede Schicht selbst ein, damit niemand zwei Feste hintereinander auf der Straße steht. Kocht in jeder Nachtschicht um drei Uhr eine große Kanne schwarzen Tee mit Milch für die Wache und alle, die gerade hereinkommen, auch für die Besatzung des Rettungswagens. Singt Alt in einem Chor und tauscht dafür ihre Sonntagsdienste. *(Entwurf)*
+**Mara Kennedy (48), Dienstgruppenleiterin A** — führt die Dienstgruppe seit acht Jahren und teilt jede Schicht selbst ein, damit niemand zwei Feste hintereinander auf der Straße steht. Kocht in jeder Nachtschicht um drei Uhr eine große Kanne schwarzen Tee mit Milch für die Wache und alle, die gerade hereinkommen, auch für die Besatzung des Rettungswagens. Singt Alt in einem Chor und tauscht dafür ihre Sonntagsdienste.
 
-**Fabio Grant (44), Dienstgruppenleiter B** — ist im Kessel aufgewachsen und kennt jede Kehre der Passstraßen. Fährt im Winter in jeder Schicht zuerst selbst hinauf bis zur Lawinengalerie, bevor er die Streifen in die Dörfer schickt, und nimmt die Schneeketten erst wieder ab, wenn er unten ist. Trainiert donnerstags die E-Jugend des Fußballvereins und steht beim Derby der Pässe trotzdem im Dienst, nie auf der Tribüne. *(Entwurf)*
+**Fabio Grant (44), Dienstgruppenleiter B** — ist im Kessel aufgewachsen und kennt jede Kehre der Passstraßen. Fährt im Winter in jeder Schicht zuerst selbst hinauf bis zur Lawinengalerie, bevor er die Streifen in die Dörfer schickt, und nimmt die Schneeketten erst wieder ab, wenn er unten ist. Trainiert donnerstags die E-Jugend des Fußballvereins und steht beim Derby der Pässe trotzdem im Dienst, nie auf der Tribüne.
 
-**Kate Probert (40), Dienstgruppenleiterin C** — die jüngste der fünf Dienstgruppenleitungen; kam nach dem Studium an der Hochschule der Polizei zurück ins Tal und führt die Dienstgruppe, in der Ailsa Kowalczyk Streife fährt. Schreibt ihre Lagemeldungen so knapp, dass das Präsidium sie einmal als Muster herumgeschickt hat. Läuft im Winter mit Stirnlampe über die Loipe am Ulfsring, bevor die Frühschicht beginnt. *(Entwurf)*
+**Kate Probert (40), Dienstgruppenleiterin C** — die jüngste der fünf Dienstgruppenleitungen; kam nach dem Studium an der Hochschule der Polizei zurück ins Tal und führt die Dienstgruppe, in der Ailsa Kowalczyk Streife fährt. Schreibt ihre Lagemeldungen so knapp, dass das Präsidium sie einmal als Muster herumgeschickt hat. Läuft im Winter mit Stirnlampe über die Loipe am Ulfsring, bevor die Frühschicht beginnt.
 
-**Thorne Johnstone (51), Dienstgruppenleiter D** — hat in dreißig Dienstjahren jede Silvesternacht auf der Straße verbracht und tauscht sie mit niemandem: Er kennt die Feuerwerksverbote in den Fachwerkgassen auswendig und weiß, in welchem Hinterhof die Böller zuerst krachen. Um Mitternacht steht er mit seiner Dienstgruppe auf dem Hauptplatz und stößt mit Kinderpunsch an. Repariert in seiner Garage alte Motorräder und fährt im Sommer eine von 1962. *(Entwurf)*
+**Thorne Johnstone (51), Dienstgruppenleiter D** — hat in dreißig Dienstjahren jede Silvesternacht auf der Straße verbracht und tauscht sie mit niemandem: Er kennt die Feuerwerksverbote in den Fachwerkgassen auswendig und weiß, in welchem Hinterhof die Böller zuerst krachen. Um Mitternacht steht er mit seiner Dienstgruppe auf dem Hauptplatz und stößt mit Kinderpunsch an. Repariert in seiner Garage alte Motorräder und fährt im Sommer eine von 1962.
 
-**Kirrily Boyd (46), Dienstgruppenleiterin E** — führt die Dienstgruppe, die an den meisten Heimspielen in der Arena im Dienst ist, und kennt die Kennzeichen der Stammgäste auf dem Parkplatz auswendig, auch wer nach dem Spiel lieber den Bus nehmen sollte. Hat die Spielpläne des Firbrook HK und der Candlewick Ospreys im Kopf, bevor sie gedruckt sind. Lebt mit zwei Kindern in Fischerwiek und angelt sonntags am Fluss. *(Entwurf)*
+**Kirrily Boyd (46), Dienstgruppenleiterin E** — führt die Dienstgruppe, die an den meisten Heimspielen in der Arena im Dienst ist, und kennt die Kennzeichen der Stammgäste auf dem Parkplatz auswendig, auch wer nach dem Spiel lieber den Bus nehmen sollte. Hat die Spielpläne des Firbrook HK und der Candlewick Ospreys im Kopf, bevor sie gedruckt sind. Lebt mit zwei Kindern in Fischerwiek und angelt sonntags am Fluss.
 
 ### Tagdienst
 
 **Werner G. Fahr (54), Bezirksbeamter** — leitet den Bezirksdienst (Buch der Menschen Firbrook).
 
-**Josiane McInnes (57), Kriminalhauptkommissarin, Leiterin der Kriminalpolizei** — leitet die vierzehn Ermittlerinnen und Ermittler der Inspektion, von Einbrüchen in Ferienwohnungen bis zu den seltenen Todesfällen, die nicht natürlich sind. Hat die Akte zum Brand an den Baumaschinen der Rennstrecke von 1970 aus dem Keller geholt und liest sie jeden Herbst noch einmal, in der Hoffnung, dass jemand im Kessel endlich redet. Hat 1994 als junge Kommissarin unter Cordula Fitzpatrick am Seilbahnunglück ermittelt und sitzt heute an ihrem Schreibtisch. Strickt in Besprechungen. *(Entwurf)*
+**Josiane McInnes (57), Kriminalhauptkommissarin, Leiterin der Kriminalpolizei** — leitet die vierzehn Ermittlerinnen und Ermittler der Inspektion, von Einbrüchen in Ferienwohnungen bis zu den seltenen Todesfällen, die nicht natürlich sind. Hat die Akte zum Brand an den Baumaschinen der Rennstrecke von 1970 aus dem Keller geholt und liest sie jeden Herbst noch einmal, in der Hoffnung, dass jemand im Kessel endlich redet. Hat 1994 als junge Kommissarin unter Cordula Fitzpatrick am Seilbahnunglück ermittelt und sitzt heute an ihrem Schreibtisch. Strickt in Besprechungen.
 
 **Stéphane Morel (50), Kriminalbeamter** — Kriminalpolizei (Buch der Menschen Firbrook).
 
-**Johannes Doucet (60), Polizeihauptkommissar, Leiter der Verkehrspolizei** — nimmt mit seinen acht Leuten jeden Unfall auf den Pässen und in der Stadt auf, kontrolliert Lastwagen vor der Galerie und sichert die Rennwochenenden an der Rennstrecke. Steht an jedem ersten Schultag selbst am Zebrastreifen vor der Grundschule Unterstadt und hat dort schon die Eltern der heutigen Erstklässler über die Straße gebracht. Geht in zwei Jahren in den Ruhestand und hat schon eine Liste der Pässe, die er dann mit dem Rad fährt. *(Entwurf)*
+**Johannes Doucet (60), Polizeihauptkommissar, Leiter der Verkehrspolizei** — nimmt mit seinen acht Leuten jeden Unfall auf den Pässen und in der Stadt auf, kontrolliert Lastwagen vor der Galerie und sichert die Rennwochenenden an der Rennstrecke. Steht an jedem ersten Schultag selbst am Zebrastreifen vor der Grundschule Unterstadt und hat dort schon die Eltern der heutigen Erstklässler über die Straße gebracht. Geht in zwei Jahren in den Ruhestand und hat schon eine Liste der Pässe, die er dann mit dem Rad fährt.
 
 **Uta Brandt (59), Verwaltungsangestellte** — leitet die Verwaltung (Buch der Menschen Firbrook).
 
@@ -151,8 +151,8 @@ Die Dienstgruppen A bis E wechseln im Schichtdienst; jede hat eine Dienstgruppen
 
 Zwei Beamte des Bezirksdienstes sitzen in Candlewick und betreuen das Dorf, die Höfe am Hang und die Passstraße. Im Dorf heißt der Leiter des Postens nur **der Sheriff**.
 
-**Gustav McAllister (60), Polizeihauptmeister, Leiter des Außenpostens Candlewick** — im Dorf nur der Sheriff; wohnt seit zwanzig Jahren mit seiner Frau über dem Posten und hat den Schlüssel zu fast jeder Scheune im Dorf, weil die Leute ihn ihm geben, bevor sie verreisen. Schlichtet Streit um Zäune, Wege und Kühe meist am Küchentisch, bevor eine Anzeige daraus wird. Trägt im Winter eine Pelzmütze, die nicht zur Uniform gehört, und niemand im Präsidium hat es je gewagt, etwas zu sagen. *(Entwurf)*
+**Gustav McAllister (60), Polizeihauptmeister, Leiter des Außenpostens Candlewick** — im Dorf nur der Sheriff; wohnt seit zwanzig Jahren mit seiner Frau über dem Posten und hat den Schlüssel zu fast jeder Scheune im Dorf, weil die Leute ihn ihm geben, bevor sie verreisen. Schlichtet Streit um Zäune, Wege und Kühe meist am Küchentisch, bevor eine Anzeige daraus wird. Trägt im Winter eine Pelzmütze, die nicht zur Uniform gehört, und niemand im Präsidium hat es je gewagt, etwas zu sagen.
 
-**Amaury Dunbar (36), Polizeioberkommissar im Außenposten Candlewick** — ist der zweite Mann im Posten und soll ihn übernehmen, wenn der Sheriff geht. Fährt im Winter mit dem Schneemobil zu den Höfen am Hang, wenn die Straße zu ist, und bringt dabei oft Medikamente aus der Apotheke im Versorgungszentrum am Aubry-Ring mit. Stammt aus der Stadt und lernt seit drei Jahren von den Alten im Dorf, wie man Wetter am Grat liest. *(Entwurf)*
+**Amaury Dunbar (36), Polizeioberkommissar im Außenposten Candlewick** — ist der zweite Mann im Posten und soll ihn übernehmen, wenn der Sheriff geht. Fährt im Winter mit dem Schneemobil zu den Höfen am Hang, wenn die Straße zu ist, und bringt dabei oft Medikamente aus der Apotheke im Versorgungszentrum am Aubry-Ring mit. Stammt aus der Stadt und lernt seit drei Jahren von den Alten im Dorf, wie man Wetter am Grat liest.
 
 > **Was das bedeutet:** Rund um die Uhr sind dreizehn Beamte einer Dienstgruppe für das ganze Tal da; was länger dauert, übernehmen Kriminalpolizei, Verkehrspolizei und Bezirksdienst am Tag. In Candlewick ist die Polizei ein Gesicht.

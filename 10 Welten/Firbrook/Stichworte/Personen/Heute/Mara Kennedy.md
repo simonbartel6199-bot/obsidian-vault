@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - führt die Dienstgruppe seit acht Jahren und teilt jede Schicht selbst ein, damit niemand zwei Feste hintereinander auf der Straße steht
 - Kocht in jeder Nachtschicht um drei Uhr eine große Kanne schwarzen Tee mit Milch für die Wache und alle, die gerade hereinkommen, auch für die Besatzung des Rettungswagens
-- Singt Alt in einem Chor und tauscht dafür ihre Sonntagsdienste. *(Entwurf)*
+- Singt Alt in einem Chor und tauscht dafür ihre Sonntagsdienste
 
 ## Verbunden mit
 - [[Polizeiinspektion]]
