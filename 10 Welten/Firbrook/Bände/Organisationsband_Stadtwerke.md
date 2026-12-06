@@ -176,7 +176,7 @@ Die Stadtwerke haben **52 Fahrzeuge**, dazu Anbaugeräte. Einzelheiten zu jedem 
 
 ### Begründung
 
-Der Fuhrpark folgt den Aufgaben im Tal: Winterdienst auf Pass- und Hauptstraßen mit schweren Lkw, in den Gassen mit kleinen Fahrzeugen; Müllabfuhr mit großen Fahrzeugen in den Wohngebieten und kleinen in Altstadt, Neustadt und Bergsiedlung. Die Kehrmaschinen holen im Frühjahr den Splitt aus der ganzen Stadt.
+Der Fuhrpark folgt den Aufgaben im Tal: Winterdienst auf Pass- und Hauptstraßen mit schweren Lkw, in den Gassen mit kleinen Fahrzeugen; Müllabfuhr mit großen Fahrzeugen in den Wohngebieten und kleinen in den Gassen der Altstadt *(Entwurf)*. Die Kehrmaschinen holen im Frühjahr den Splitt aus der ganzen Stadt.
 
 
 ## 6 · Personal
