@@ -14,7 +14,7 @@
 |---|---|
 | **Träger** | **Stadtwerke Firbrook GmbH**, zu 100 % im Besitz der Stadt Firbrook; Organe sind Gesellschafterversammlung, Aufsichtsrat und Geschäftsführung |
 | **Aufgaben** | fünf Betriebsbereiche: **Netze** (Strom, Wärme, Wasser), **Erzeugung** (Heizkraftwerk, Wasserwerk), **Entsorgung** (Müllabfuhr, Wertstoffhof), **Abwasser** (Kanalnetz, Kläranlage), **Bauhof** (Winterdienst, Straßenunterhalt, Grünpflege) |
-| **Finanzierung** | **Entgelte** für Strom, Wärme und Wasser zu Tarifen, die die Stadtwerke festlegen; hier entsteht der Gewinn. **Gebühren** für Abfall und Abwasser nach der Gebührensatzung des Stadtrats, kostendeckend, abgerechnet im Auftrag der Stadt. **Konzessionsabgabe** an die Stadt für die Leitungen unter ihren Straßen. **Bauhof** nach einem Leistungsvertrag mit der Stadt und den drei Ortsgemeinden, abgerechnet nach Stunden und Einsätzen. **Investitionen** über Kredite und Fördermittel des Landes, genehmigt mit dem Wirtschaftsplan. Die städtischen Unternehmen finanzieren sich gegenseitig: Der Gewinn der Stadtwerke trägt den Nahverkehr der Firbrooker Verkehrsbetriebe mit. *(Entwurf)* |
+| **Finanzierung** | **Entgelte** für Strom, Wärme und Wasser zu Tarifen, die die Stadtwerke festlegen; hier entsteht der Gewinn. **Gebühren** für Abfall und Abwasser nach der Gebührensatzung des Stadtrats, kostendeckend, abgerechnet im Auftrag der Stadt. **Konzessionsabgabe** an die Stadt für die Leitungen unter ihren Straßen. **Bauhof** nach einem Leistungsvertrag mit der Stadt und den drei Ortsgemeinden, abgerechnet nach Stunden und Einsätzen. **Investitionen** über Kredite und Fördermittel des Landes, genehmigt mit dem Wirtschaftsplan. Die städtischen Unternehmen finanzieren sich gegenseitig: Der Gewinn der Stadtwerke trägt den Nahverkehr der Firbrooker Verkehrsbetriebe mit. |
 | **Wer über Anschaffungen entscheidet** | die **Geschäftsführung** im Rahmen des Wirtschaftsplans; größere Anschaffungen nach Zustimmung des **Aufsichtsrats**; der Wirtschaftsplan wird vom Stadtrat als Gesellschafter festgestellt |
 | **Zuständigkeitsgebiet** | das ganze Tal: Stadt Firbrook und die Ortsgemeinden Glenhaven, Neelville und Candlewick, rund **39.360** Einwohner |
 | **Standorte** | **Betriebshof** an der Nordseite der Isabeaustraße im Außengebiet Ost · **Heizkraftwerk** (ST-45) · **Wasserwerk** am Hang · **Umspannwerk** · **Kläranlage** im Außengebiet Süd · **Wertstoffhof** an der Sveinssonstraße · **Splittlager** · der **Wasserturm** (ST-11) ist seit 1962 stillgelegt und bleibt im Besitz der Stadtwerke |
@@ -402,7 +402,7 @@ Beim Weihnachtsessen werden die **Dienstjubiläen** nach 10, 25 und 40 Jahren ge
 | **Lawinendienst** | Weste mit der Aufschrift „Lawinendienst“ auf dem Rücken |
 | **Bereitschaft** | Bereitschaftstasche und das Bereitschaftstelefon |
 
-## 13 · Verhältnis zu anderen Organisationen *(Entwurf)*
+## 13 · Verhältnis zu anderen Organisationen
 
 | Organisation | Zusammenarbeit | Überschneidung und Reibung |
 |---|---|---|
