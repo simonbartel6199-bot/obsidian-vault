@@ -76,7 +76,7 @@
 | **Träger** | die Stadt, Amt 40 |
 | **Schulen** | MacCorquodale-Gymnasium (Klassen 5 bis 13, Abitur) und MacCorquodale-Realschule (Klassen 5 bis 10, Mittlere Reife); dazu die Grundschule Fischerwiek auf demselben Gelände (Kapitel 2) |
 | **Größe** | rund 2.850 Schülerinnen und Schüler in vier Bauten, davon rund 200 in der Grundschule; Platz für rund 1.700 im Gymnasium und rund 950 in der Realschule |
-| **Beschäftigte** | rund 260: rund 200 Lehrkräfte, dazu Sekretariate, Hausmeister, Mensa und Schulsozialarbeit (Viertelband West) |
+| **Beschäftigte** | rund 300: rund 220 Lehrkräfte, rund 35 Integrationshelfer, rund 8 Schulsozialarbeiter, dazu Sekretariate, Hausmeister, Mensa und Technik (Viertelband West) |
 | **Liegenschaft** | Schulzentrum, Sveinssonstraße 7, Fischerwiek, auf rund 7,4 ha (GF ST-27) |
 | **Im Alltag** | „die MacCorquodale“ |
 
