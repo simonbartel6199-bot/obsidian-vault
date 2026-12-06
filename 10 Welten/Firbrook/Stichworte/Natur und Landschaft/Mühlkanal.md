@@ -100,6 +100,7 @@ Kanal, 8 m, Seitenarm der Firwater · durch den inneren Teil der Stadt
   - [[Themenband_Infrastruktur#3 · Strom]]
   - [[Themenband_Infrastruktur#5 · Abwasser]]
   - [[Themenband_Infrastruktur#6 · Straßen, Brücken und Pässe]]
+  - [[Themenband_Infrastruktur#9 · Was quer liegt]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#Angelverein Firwater]]
 - [[Viertelband_Altstadt]]

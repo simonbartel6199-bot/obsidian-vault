@@ -44,5 +44,6 @@ Am Mühlkanal das Kanalviertel mit den Grachten, an der Herluinstraße das Bahnh
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#1 · Überblick]]
   - [[Themenband_Infrastruktur#7 · Güterverkehr]]
+  - [[Themenband_Infrastruktur#9 · Was quer liegt]]
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Kapitel 6 · Präsidium und Vorstand]]

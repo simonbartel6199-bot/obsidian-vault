@@ -218,7 +218,7 @@ Dazu heizt das Heizkraftwerk den Bahnhof (Gebäudeführer ST-45).
 
 ---
 
-## 8 · Telefon, Internet und Post *(Entwurf)*
+## 8 · Telefon, Internet und Post
 
 | Feld | Angabe |
 |---|---|
@@ -239,3 +239,21 @@ Dazu heizt das Heizkraftwerk den Bahnhof (Gebäudeführer ST-45).
 **Über das Jahr.** Im Advent ist die Post am vollsten: Pakete, Karten und Briefe, dazu die Ansichtskarten der Gäste vom Weihnachtsmarkt. Am Schalter an der Salzstraße steht dann die Schlange bis auf die Straße. Im Sommer schreiben die Wanderer und Kurgäste Karten. Im Winter, wenn die Pässe zu sind, kommt die Post mit der Bahn.
 
 **Was daraus folgt.** In Firbrook ist man schnell im Netz und hat trotzdem einen Briefträger, der weiß, wer im Haus wohnt; und in den Bergen ist man manchmal ohne Empfang.
+
+---
+
+## 9 · Was quer liegt *(Entwurf)*
+
+**Ein Kraftwerk für fast alles.** Das Heizkraftwerk an der Isabeaustraße hängt an fast jedem Kapitel dieses Bandes: Es macht Strom (Kapitel 3) und Wärme (Kapitel 4), verbrennt den Müll der Abfuhr und den Klärschlamm der Kläranlage (Kapitel 5), bekommt Kohle und Hackschnitzel über das Anschlussgleis (Kapitel 7) und trägt auf seinem Schornstein einen Mobilfunkmast (Kapitel 8). In seiner Netzleitstelle laufen Strom, Wärme und Wasser zusammen. Fällt es aus, merkt es das ganze Tal.
+
+**Ein Graben für alles.** Wasser, Fernwärme, Strom und Glasfaser liegen oft im selben Graben unter derselben Straße. Wenn Amt 66 eine Straße aufreißt, legen die Stadtwerke mit; in der Altstadt wird dafür jedes Mal das Pflaster Stein für Stein aufgenommen und wieder gesetzt. Gestritten wird darüber, wer wann gräbt: Die Händler an den Hauptstraßen wollen keine Baustelle im Advent, die Stadtwerke wollen im Sommer bauen, wenn die Gäste da sind.
+
+**Stadt und Stadtwerke.** Die Straßen gehören der Stadt, das Räumen, Streuen und Flicken macht der Bauhof der Stadtwerke im Auftrag von Amt 66. Leif Petersen und Brian Power telefonieren im Winter jeden Tag; wenn ein Ortsteil sich beschwert, dass er zu spät geräumt wurde, landet die Beschwerde bei beiden.
+
+**Dieselben Leute.** Viele, die bei den Stadtwerken arbeiten, sind auch in der Feuerwehr. Bei Unwetter, Hochwasser oder einem großen Rohrbruch brauchen beide dieselben Leute zur selben Zeit (Organisationsband Stadtwerke, Kapitel 13). Hydranten und Mühlkanal sind das Löschwasser der Feuerwehr; Floyd Wahl zeigt ihr den Einstieg in die Schächte.
+
+**Der Kohleausstieg.** Er berührt drei Kapitel zugleich: Fällt der Kohlekessel weg, braucht das Heizkraftwerk mehr Holz (Kapitel 3), das Anschlussgleis bringt dann Hackschnitzel statt Kohle (Kapitel 7), und eine größere Geothermie würde die Fernwärme verändern (Kapitel 4). Holz aus dem Tal gibt es wegen der Schutzgebiete nur wenig (Natur- und Klimaband); im Stadtrat wird darüber gestritten.
+
+**Wenn die Pässe zu sind.** Im Winter hängen Post, Güter und Brennstoff an der Bahn durch die Engstelle und an der Bundesstraße daneben. Beide hält der Bauhof frei, so lange es geht.
+
+**Überschneidungen mit anderen Bänden.** Straßenbahn, Busse und Fahrstrom stehen im Themenband Nahverkehr, die Stadtwerke als Unternehmen im Organisationsband Stadtwerke, Amt 66 und die Lawinenkommission im Organisationsband Stadtverwaltung, Quellen, Schutzgebiete und Hochwasser im Natur- und Klimaband. Die Spedition, die Läden mit Post und das Gewerbe an der Bahn gehören in den Themenband Wirtschaft und Handel *(vorgemerkt)*.
