@@ -189,7 +189,7 @@ Ein schmales Backsteinhaus in der Häuserzeile der Main Street, wenige Häuser v
 
 ---
 
-## 5 · Ausstattung *(Entwurf)*
+## 5 · Ausstattung
 
 > **Zuschnitt.** Die Inspektion hat **30** Fahrzeuge. Das Land stellt sie, die Werkstatt liegt beim Präsidium außerhalb des Tals; kleine Arbeiten und der Reifenwechsel im Herbst laufen im Hof an der Ategnatastraße.
 
