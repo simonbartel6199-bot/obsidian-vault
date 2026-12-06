@@ -137,8 +137,8 @@
 
 | Behörde | Lage | Was sie für das Tal tut |
 |---|---|---|
-| **Bundespolizei** | außerhalb des Tals | Bahnhof und Bahnstrecke durch die Engstelle |
+| **Bundespolizei** | außerhalb des Tals | Bahnhof und Bahnstrecke durch die Engstelle; an Spieltagen von Firbrook Athletic am Bahnhof und in den Zügen der Fans, besonders beim Derby der Pässe gegen Kilbrannan (Vereinsbuch Fußball) |
 | **Wetterdienst** | außerhalb des Tals | Wetterwarnungen für das Tal, Sturm, Schnee und Starkregen |
 | **Lawinenwarndienst** des Landes | außerhalb des Tals | Lawinenlagebericht für das Gebirge; die Lawinenkommission der Stadt entscheidet danach vor Ort (Organisationsband Stadtverwaltung, Organisationsband Stadtwerke) |
 
-**Was das bedeutet:** Vom Bund sieht man im Tal wenig: eine Streife der Bundespolizei im Zug, die Warnungen im Radio und den Lawinenbericht am Aushang der Talstation.
+**Was das bedeutet:** Vom Bund sieht man im Tal wenig: die Bundespolizei am Bahnhof, wenn Derby ist, die Warnungen im Radio und den Lawinenbericht am Aushang der Talstation.
