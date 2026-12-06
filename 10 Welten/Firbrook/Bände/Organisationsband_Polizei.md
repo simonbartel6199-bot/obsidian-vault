@@ -186,3 +186,45 @@ Im Giebel des Mittelrisalits sitzt über dem Wappenfeld die Uhr, nach der die Un
 Ein schmales Backsteinhaus in der Häuserzeile der Main Street, wenige Häuser vom Fenwick Square. Unten das Dienstzimmer mit Schreibtisch, Tresen, Funk und einem Ofen, hinten ein Abstellraum für das Schneemobil; oben über der Galerie zur Straße wohnt Gustav McAllister mit seiner Frau. Der Streifenwagen steht vor dem Haus. Über der Tür hängt ein Holzschild mit der Aufschrift **Sheriff**, das die Leute des Dorfs dort angebracht haben.
 
 > **Was das bedeutet:** Die Polizei des Tals sitzt in einem Haus, das älter ist als sie selbst, und in Candlewick über einem Laden an der Main Street. Wer sie sucht, findet sie unter der blauen Laterne oder unter dem Schild am Fenwick Square.
+
+---
+
+## 5 · Ausstattung *(Entwurf)*
+
+> **Zuschnitt.** Die Inspektion hat **30** Fahrzeuge. Das Land stellt sie, die Werkstatt liegt beim Präsidium außerhalb des Tals; kleine Arbeiten und der Reifenwechsel im Herbst laufen im Hof an der Ategnatastraße.
+
+### Fahrzeuge
+
+| Bereich | Fahrzeug | Zahl | Wo es steht | Wofür |
+|---|---|---|---|---|
+| **Wach- und Streifendienst** | Audi A6 Avant, Streifenwagen | 8 | Hof | Streifen in Stadt und Dörfern, vier rund um die Uhr im Dienst, die übrigen in Reserve und Werkstatt |
+| **Pässe und Winter** | Audi Q5 quattro, Streifenwagen | 3 | zwei im Hof, einer vor dem Außenposten Candlewick | Passstraßen, Höfe am Hang, Schneefahrten |
+| **Einsätze mit vielen Kräften** | Ford Transit, Mannschaftswagen für neun Personen | 3 | Halle | Derby der Pässe, Heimspiele in der Arena, Weihnachtsmarkt, Rennwochenenden, Sonnenfeuer |
+| **Gefangenentransport** | Ford Transit mit zwei Zellen im Laderaum | 1 | Halle | Vorführungen und Transporte zum Gewahrsam und aus dem Tal |
+| **Gassen der Altstadt** | Elektro-Kleinwagen *(Modell offen)*, dazu Pedelecs | 2 | Halle, mit Ladestation | Streife in den Fachwerkgassen und auf dem Weihnachtsmarkt |
+| **Kriminalpolizei** | Audi A4 Avant, zivil | 4 | Hof | Ermittlungen, Spurensicherung, Fahrten zum Präsidium |
+| **Verkehrspolizei** | BMW R 1250 RT, Motorrad | 3 | Halle | Verkehrsüberwachung und Begleitung, von April bis Oktober |
+| | Audi A4 Avant, zivil, mit Messtechnik | 1 | Hof | Geschwindigkeitsmessung, besonders an den Passstraßen |
+| | Iveco Daily, Kontrollstellenfahrzeug | 1 | Hof | Kontrolle der Lastwagen vor den Lawinengalerien |
+| **Bezirksdienst** | Kleinwagen, zivil | 2 | Hof | Bezirksbeamte in den Vierteln und Dörfern |
+| **Leitung** | Audi A6 Avant, zivil | 1 | Hof | Inspektionsleitung und Führungsgruppe |
+| **Außenposten Candlewick** | Schneemobil | 1 | Abstellraum des Postens | Höfe am Hang bei gesperrter Straße |
+| **Summe** | | **30** | | |
+
+Die Streifenwagen fahren im Winter mit Winterreifen und haben Schneeketten an Bord; die beiden Q5 im Hof sind die ersten, die bei Neuschnee hinaufgeschickt werden.
+
+### Funk und Technik
+
+| Gerät | Wo | Wozu |
+|---|---|---|
+| Digitalfunk | in jedem Fahrzeug und als Handfunkgerät für jede Streife | Verbindung mit der Wache und der Leitstelle außerhalb des Tals |
+| Funkplatz der Wache | Erdgeschoss des Amtshauses | Führung der Streifen im Tal |
+| Videosystem | in den Streifenwagen | Aufzeichnung bei Kontrollen |
+| Körperkameras | je Streife | Aufzeichnung im Einsatz |
+| Atemalkoholmessgeräte | in jedem Streifenwagen | Verkehrskontrollen |
+| Lasermessgeräte | Verkehrspolizei | Geschwindigkeitsmessung |
+| Absperrmaterial, Warnleuchten, Verkehrskegel | in jedem Streifenwagen, Vorrat in der Halle | Unfallstellen und Sperrungen |
+| Spurensicherungskoffer | Kriminalpolizei | Tatorte |
+| Lawinenverschüttetensuchgerät, Schaufel und Sonde | in den Q5 und beim Außenposten | Einsätze an den Passstraßen im Winter |
+
+> **Was das bedeutet:** Rund um die Uhr fahren vier Streifenwagen durch das Tal, im Winter zuerst die Q5 die Pässe hinauf. Für die großen Tage kommen die Transits aus der Halle, und in den Gassen der Altstadt fährt die Polizei leise und klein.

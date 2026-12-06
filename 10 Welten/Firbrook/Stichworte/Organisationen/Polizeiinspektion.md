@@ -90,6 +90,7 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
   - [[Organisationsband_Polizei#Außenposten Candlewick]]
   - [[Organisationsband_Polizei#4 · Standorte]]
   - [[Organisationsband_Polizei#Der Außenposten an der Main Street]]
+  - [[Organisationsband_Polizei#Funk und Technik]]
 - [[Organisationsband_Rettungsdienst]]
   - [[Organisationsband_Rettungsdienst#13 · Verhältnis zu anderen Organisationen]]
 - [[Organisationsband_Stadtverwaltung]]

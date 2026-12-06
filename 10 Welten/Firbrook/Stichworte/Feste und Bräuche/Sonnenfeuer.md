@@ -53,6 +53,7 @@ Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hina
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Um 250 v. Chr. bis 1049 · Säumer, Fürsten und Wergeld]]
   - [[Organisationsband_Polizei#Leitung]]
+  - [[Organisationsband_Polizei#Fahrzeuge]]
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#8 · Wälder und Wiesen]]
 - [[Stadtbuch]]

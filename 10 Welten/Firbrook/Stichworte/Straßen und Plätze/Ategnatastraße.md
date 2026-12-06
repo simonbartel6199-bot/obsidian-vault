@@ -68,6 +68,7 @@ Grenze zur Unterstadt, vom Nordtor an Stadtverwaltung, Friedhof und Stadion vorb
   - [[Organisationsband_Polizei#1848 bis 1947 · Die Stadtwache]]
   - [[Organisationsband_Polizei#4 · Standorte]]
   - [[Organisationsband_Polizei#Das Amtshaus an der Ategnatastraße]]
+  - [[Organisationsband_Polizei#5 · Ausstattung]]
 - [[Organisationsband_Stadtverwaltung]]
   - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Stadtverwaltung#Stadtverwaltung (ST-62)]]

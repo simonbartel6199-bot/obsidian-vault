@@ -52,6 +52,7 @@ Weihnachtsmarkt der Stadt
   - [[Organisationsband_Feuerwehr#Wiederkehrende Termine]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Leitung]]
+  - [[Organisationsband_Polizei#Fahrzeuge]]
 - [[Organisationsband_Rettungsdienst]]
   - [[Organisationsband_Rettungsdienst#Profile]]
   - [[Organisationsband_Rettungsdienst#Sonderfälle]]
