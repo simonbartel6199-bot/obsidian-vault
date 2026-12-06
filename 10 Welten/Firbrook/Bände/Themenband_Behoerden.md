@@ -43,7 +43,7 @@
 
 **Was das bedeutet:** Die Stimme am Notruf sitzt nicht im Tal. Wer dort anruft, wird nach Straße, Viertel und Dorf gefragt, und alarmiert wird, was in Firbrook steht.
 
-## 3 · Gericht und Justiz *(Entwurf)*
+## 3 · Gericht und Justiz
 
 | Feld | Angabe |
 |---|---|
