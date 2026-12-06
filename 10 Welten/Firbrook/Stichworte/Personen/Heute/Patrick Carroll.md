@@ -18,6 +18,8 @@ tags: [firbrook, stichwort, person, entwurf]
 58 Jahre · Rektor der Grundschule Gartenfeld West
 
 ## Stichworte
+- spielt Fiedel und eröffnet jede Schulfeier mit einem irischen Reel
+- Spielt statt der Schulglocke auf dem Flur eine Melodie, wenn die Pause zu Ende ist
 
 ## Verbunden mit
 - [[Gartenfeld]]

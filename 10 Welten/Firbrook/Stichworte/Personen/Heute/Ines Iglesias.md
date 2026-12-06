@@ -18,6 +18,8 @@ tags: [firbrook, stichwort, person, entwurf]
 54 Jahre · Rektorin der Grundschule Gartenfeld Ost
 
 ## Stichworte
+- kennt jedes der rund 320 Kinder beim Vornamen und steht jeden Morgen am Tor zum Lupinenweg
+- Hat auf dem Schulhof Hochbeete anlegen lassen, und jede Klasse zieht dort ihr eigenes Gemüse wie die Gärtner im Viertel
 
 ## Verbunden mit
 - [[Gartenfeld]]

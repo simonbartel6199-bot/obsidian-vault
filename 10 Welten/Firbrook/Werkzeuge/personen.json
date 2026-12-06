@@ -5312,8 +5312,8 @@
  {
   "name": "Jannis Lund",
   "alter": 26,
-  "rolle": "Student an der Isla-Hochschule",
-  "text": "studiert Lehramt und wohnt in einer Wohnung im Dachgeschoss eines Zweifamilienhauses; jobbt an Spieltagen am Vereinsstand bei Finn Holmes. Will später an die Grundschule Unterstadt, zu Clodagh Brunel.",
+  "rolle": "Student",
+  "text": "studiert Lehramt außerhalb des Tals und fährt dafür mit dem RE *(Entwurf)*; wohnt in einer Wohnung im Dachgeschoss eines Zweifamilienhauses; jobbt an Spieltagen am Vereinsstand bei Finn Holmes. Will später an die Grundschule Unterstadt, zu Clodagh Brunel.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "An der Ategnatastraße",
   "kopf": [
@@ -13689,7 +13689,7 @@
   "name": "Ines Iglesias",
   "alter": 54,
   "rolle": "Rektorin der Grundschule Gartenfeld Ost",
-  "text": "",
+  "text": "kennt jedes der rund 320 Kinder beim Vornamen und steht jeden Morgen am Tor zum Lupinenweg. Hat auf dem Schulhof Hochbeete anlegen lassen, und jede Klasse zieht dort ihr eigenes Gemüse wie die Gärtner im Viertel.",
   "band": "Themenband_Bildung",
   "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
   "kopf": [
@@ -13703,7 +13703,7 @@
   "name": "Patrick Carroll",
   "alter": 58,
   "rolle": "Rektor der Grundschule Gartenfeld West",
-  "text": "",
+  "text": "spielt Fiedel und eröffnet jede Schulfeier mit einem irischen Reel. Spielt statt der Schulglocke auf dem Flur eine Melodie, wenn die Pause zu Ende ist.",
   "band": "Themenband_Bildung",
   "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
   "kopf": [
@@ -13717,7 +13717,7 @@
   "name": "Perdita Solberg",
   "alter": 47,
   "rolle": "Rektorin der Grundschule Fischerwiek",
-  "text": "",
+  "text": "Enkelin einer Fischerfamilie aus der Altwiek.",
   "band": "Themenband_Bildung",
   "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
   "kopf": [
@@ -13731,7 +13731,7 @@
   "name": "Vika Doucette",
   "alter": 60,
   "rolle": "Rektorin der Grundschule Klosterbrunn",
-  "text": "",
+  "text": "hat das Klassenzimmer im Freien im kleinen Stadtwald durchgesetzt und unterrichtet dort bei jedem Wetter außer Gewitter. Kennt jeden Baum im Wald beim Namen und lässt jede neue erste Klasse einen pflanzen.",
   "band": "Themenband_Bildung",
   "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
   "kopf": [
@@ -13745,7 +13745,7 @@
   "name": "Frederik Dumas",
   "alter": 51,
   "rolle": "Rektor der Grundschule Unterstadt",
-  "text": "",
+  "text": "kam vor zwanzig Jahren als Lehrer aus dem Vorland und ist geblieben. Holt jeden Morgen an der Haltestelle die Kinder aus Glenhaven und Neelville selbst ab.",
   "band": "Themenband_Bildung",
   "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
   "kopf": [
@@ -13759,7 +13759,7 @@
   "name": "Joschua Lloyd",
   "alter": 45,
   "rolle": "Rektor der Grundschule Kirchacker",
-  "text": "",
+  "text": "der jüngste Rektor der Stadt, früher Lehrer neben Ilka Vaughan.",
   "band": "Themenband_Bildung",
   "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
   "kopf": [

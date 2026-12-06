@@ -445,7 +445,7 @@ Was mehr als ein bis zwei Fahrzeuge braucht, holt die Hauptwache dazu. Der **Ret
 | **Polizeiinspektion** | Ategnatastraße (ST-37) | rund **110** | Wach- und Streifendienst rund um die Uhr in fünf Schichten, dazu Kriminalpolizei und Verwaltung; zuständig für Stadt und Dörfer mit zusammen über 40.000 Einwohnern und vielen Gästen |
 | **Arena** | Arenapark (ST-35) | rund **80** fest, an Spieltagen dazu rund **250** Aushilfen | Betrieb, Technik, Eismeister, Gastronomie, Verwaltung und die Geschäftsstellen beider Vereine |
 | **Burg** | Burghügel (ST-34) | rund **45** | Stiftung, Museum und Führungen, Burgschenke, Turmcafé, Kochschule, Gästezimmer, Hausmeister und Gärtner |
-| **Grundschule und Kitas** | Nualastraße, Wohngebiet | rund **50** | rund 230 Grundschulkinder in zwölf Klassen, mit den Kindern aus der Neustadt *(Entwurf)*, zwei Kitas mit je rund 15 Kräften |
+| **Grundschule und Kitas** | Nualastraße, Wohngebiet | rund **60** *(Entwurf)* | rund 230 Grundschulkinder in zwölf Klassen, mit den Kindern aus der Neustadt *(Entwurf)*, zwei Kitas mit je rund 15 Kräften |
 | **Hallenbad und Freibad** | Arenapark (ST-36) | rund **25**, im Sommer mehr | Schwimmmeister, Kasse, Technik, Sauna |
 | **Gehöfte** | Hofblöcke | rund **30** | rund ein Dutzend Gehöfte mit Vieh, Käserei und Hofladen |
 | **Läden, Wirtshaus und Handwerk** | Dónalsplatz, Speicherplatz, Ambigatosring | rund **30** | Bäckerei, Dorfladen, Wirtshaus, Schmiede, Vereinsstand (Kapitel 9) |

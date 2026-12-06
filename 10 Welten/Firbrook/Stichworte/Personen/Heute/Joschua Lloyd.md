@@ -18,9 +18,10 @@ tags: [firbrook, stichwort, person, entwurf]
 45 Jahre · Rektor der Grundschule Kirchacker
 
 ## Stichworte
+- der jüngste Rektor der Stadt, früher Lehrer neben Ilka Vaughan
 
 ## Verbunden mit
-- [[Kirchacker]]
+- [[Kirchacker]] · [[Ilka Vaughan]]
 
 ## Fundstellen
 - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]

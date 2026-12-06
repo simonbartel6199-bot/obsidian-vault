@@ -27,14 +27,13 @@ Hochschule für Theologie der Abtei St. Johannes in Klosterbrunn.
 ## Verbunden mit
 - [[Kloster (Klosterbrunn)]] · [[Abtei St. Johannes]] · [[Klosterbrunn]] · [[Abt Aodh]] · [[Isla]]
 
-## Personen (7)
+## Personen (6)
 - [[Wendy Booth]] (66) · Pförtnerin der Hochschule
 - [[Eva N. Gelium]] (38) · Dozentin für Neues Testament an der Isla-Hochschule
 - [[Wren Halliwell]] (21) · Studentin der Kirchenmusik
 - [[Calla Hepworth]] (22) · Studentin der Handschriftenkunde
 - [[Nora Hesse]] (22) · Studentin an der Isla-Hochschule
 - [[Ilmar Kirkby]] (23) · Student der Theologie
-- [[Jannis Lund]] (26) · Student an der Isla-Hochschule
 
 ## Fundstellen
 - [[Bauwerksbuch_Kloster]]
@@ -56,7 +55,6 @@ Hochschule für Theologie der Abtei St. Johannes in Klosterbrunn.
   - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]
   - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]
   - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
-  - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-19 · Volkshochschule · C]]
   - [[Gebaeudefuehrer#ST-30 · Kloster · G]]

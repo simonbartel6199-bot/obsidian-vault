@@ -47,6 +47,8 @@ Um die alte Kirche die Altwiek mit den Fischerhäusern ab um 1600.
   - [[Gebaeudefuehrer#ST-26 · Wohngebiet Fischerwiek · E]]
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#1 · Siedlungen]]
+- [[Themenband_Bildung]]
+  - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#4 · Fernwärme]]
 - [[Vereinsbuch_Handball]]

@@ -18,9 +18,11 @@ tags: [firbrook, stichwort, person, entwurf]
 51 Jahre · Rektor der Grundschule Unterstadt
 
 ## Stichworte
+- kam vor zwanzig Jahren als Lehrer aus dem Vorland und ist geblieben
+- Holt jeden Morgen an der Haltestelle die Kinder aus Glenhaven und Neelville selbst ab
 
 ## Verbunden mit
-- [[Unterstadt]]
+- [[Unterstadt]] · [[Vorland]] · [[Glenhaven]] · [[Neelville]]
 
 ## Fundstellen
 - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]

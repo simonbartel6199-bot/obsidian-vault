@@ -45,12 +45,12 @@
 | **Dorfschule Candlewick** | Backsteinhaus am Platz, Candlewick (GF BS-01) | eine Klasse für alle Grundschuljahre | Candlewick | Eilidh Gunn (36), Lehrerin |
 
 **Leitung** *(Entwurf)*:
-- **Ines Iglesias (54), Rektorin der Grundschule Gartenfeld Ost**
-- **Patrick Carroll (58), Rektor der Grundschule Gartenfeld West**
-- **Perdita Solberg (47), Rektorin der Grundschule Fischerwiek**
-- **Vika Doucette (60), Rektorin der Grundschule Klosterbrunn**
-- **Frederik Dumas (51), Rektor der Grundschule Unterstadt**
-- **Joschua Lloyd (45), Rektor der Grundschule Kirchacker**
+- **Ines Iglesias (54), Rektorin der Grundschule Gartenfeld Ost** — kennt jedes der rund 320 Kinder beim Vornamen und steht jeden Morgen am Tor zum Lupinenweg. Hat auf dem Schulhof Hochbeete anlegen lassen, und jede Klasse zieht dort ihr eigenes Gemüse wie die Gärtner im Viertel.
+- **Patrick Carroll (58), Rektor der Grundschule Gartenfeld West** — spielt Fiedel und eröffnet jede Schulfeier mit einem irischen Reel. Spielt statt der Schulglocke auf dem Flur eine Melodie, wenn die Pause zu Ende ist.
+- **Perdita Solberg (47), Rektorin der Grundschule Fischerwiek** — Enkelin einer Fischerfamilie aus der Altwiek.
+- **Vika Doucette (60), Rektorin der Grundschule Klosterbrunn** — hat das Klassenzimmer im Freien im kleinen Stadtwald durchgesetzt und unterrichtet dort bei jedem Wetter außer Gewitter. Kennt jeden Baum im Wald beim Namen und lässt jede neue erste Klasse einen pflanzen.
+- **Frederik Dumas (51), Rektor der Grundschule Unterstadt** — kam vor zwanzig Jahren als Lehrer aus dem Vorland und ist geblieben. Holt jeden Morgen an der Haltestelle die Kinder aus Glenhaven und Neelville selbst ab.
+- **Joschua Lloyd (45), Rektor der Grundschule Kirchacker** — der jüngste Rektor der Stadt, früher Lehrer neben Ilka Vaughan.
 - In Candlewick leitet Eilidh Gunn die Dorfschule selbst.
 
 **Gartenfeld.** Das kinderreichste Viertel hat zwei Schulen. Die große im Osten nimmt auch Kinder aus der Neustadt auf, die durch das Südtor über die Diviciacosbrücke kommen. Ihr Hausmeister Thilo Beck hat auf dem Schulhof ein Vogelhaus in Form des Bahnhofs gebaut, mit Kuppel; Saoirse Duffy erzählt jeder dritten Klasse die Geschichte vom Gärtnerweiler. Beide Schulen sind voll.

@@ -18,6 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 47 Jahre · Rektorin der Grundschule Fischerwiek
 
 ## Stichworte
+- Enkelin einer Fischerfamilie aus der Altwiek
 
 ## Verbunden mit
 - [[Agatha-MacCorquodale-Schulen]]

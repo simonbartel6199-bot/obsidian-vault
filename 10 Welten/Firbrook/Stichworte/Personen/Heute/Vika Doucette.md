@@ -18,6 +18,8 @@ tags: [firbrook, stichwort, person, entwurf]
 60 Jahre · Rektorin der Grundschule Klosterbrunn
 
 ## Stichworte
+- hat das Klassenzimmer im Freien im kleinen Stadtwald durchgesetzt und unterrichtet dort bei jedem Wetter außer Gewitter
+- Kennt jeden Baum im Wald beim Namen und lässt jede neue erste Klasse einen pflanzen
 
 ## Verbunden mit
 - [[Klosterbrunn]]
