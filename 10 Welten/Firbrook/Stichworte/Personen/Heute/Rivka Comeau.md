@@ -20,11 +20,12 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Gartenfeld
 - rund 90
+- Jenna Callaghan (48), stellvertretende Leiterin
 - Stadt
 - spricht vier Sprachen, weil im Bahnhofsviertel viele Familien neu ankommen; führt ein Begrüßungsbuch, in das jedes neue Kind sein Bild malt
 
 ## Verbunden mit
-- [[Gartenfeld]]
+- [[Gartenfeld]] · [[Jenna Callaghan]]
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

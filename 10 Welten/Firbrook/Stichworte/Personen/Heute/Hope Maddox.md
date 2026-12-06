@@ -20,11 +20,12 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Gartenfeld
 - rund 90
+- Bracha Williams (41), Erzieherin
 - Stadt
 - beginnt jeden Morgenkreis mit der Gitarre; die Eltern kennen die Lieder auswendig
 
 ## Verbunden mit
-- [[Gartenfeld]]
+- [[Gartenfeld]] · [[Bracha Williams]]
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

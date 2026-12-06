@@ -27,7 +27,7 @@ Wer in Firbrook zur Schule geht, geht in der Fischerwiek zur Schule, und wer hie
 - Gliederung: an der Sveinssonstraße, der Hauptstraße vom Westtor bis zum Stadtrand, ein Streifen Zwei- und Dreifamilienhäuser mit Läden; gleich hinter dem Tor das Schulzentrum; um die alte Kirche die Altwiek mit den Fischerhäusern ab um 1600; ringsum die Bunte Reihe, das Wohnviertel von 1895–1960; am …
 
 ## Verbunden mit
-- angrenzend: [[Neustadt]] · [[Gartenfeld]] · [[Klosterbrunn]] · [[Firwater]] · [[Luciafest in der Fischerwiek]] · [[Mittsommer in der Fischerwiek]] · [[Lara MacIntyre]]
+- angrenzend: [[Neustadt]] · [[Gartenfeld]] · [[Klosterbrunn]] · [[Firwater]] · [[Luciafest in der Fischerwiek]] · [[Mittsommer in der Fischerwiek]]
 - Teilgebiete: [[Altwiek (Fischerwiek)]] · [[Bunte Reihe (Fischerwiek)]] · [[Wohngebiet Fischerwiek]]
 - Straßen und Plätze: [[Aubry-Ring]] · [[Bootsweg]] · [[Eddastraße]] · [[MacCorquodalestraße]] · [[Netzgasse]] · [[Netzmacherinnenstraße]] · [[Steinarplatz]] · [[Sveinssonstraße]] · [[Ulfsring]]
 - Organisationen: [[Agatha-MacCorquodale-Schulen]] · [[Firbrook HK]]

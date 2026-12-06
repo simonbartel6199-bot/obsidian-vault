@@ -19,7 +19,7 @@ die Wohnstraße, an der die ersten Holzhäuser stehen
 - Name nach: Arvid Bjarnason, dem Zimmermeister der Holzhäuser
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Arvid Bjarnason]] · [[Arran Klee]]
+- [[Kirchacker]] · [[Arvid Bjarnason]]
 
 ## Fundstellen
 - [[Viertelband_Ost]]

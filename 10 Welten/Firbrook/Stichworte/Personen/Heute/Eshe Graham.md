@@ -20,11 +20,12 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Gartenfeld
 - rund 90
+- Tova Thomas (41), Heilpädagogin
 - Stadt
 - jüngste Leiterin in Gartenfeld; hat eine Bücherecke mit Bilderbüchern in allen Sprachen der Kinder eingerichtet
 
 ## Verbunden mit
-- [[Gartenfeld]]
+- [[Gartenfeld]] · [[Tova Thomas]]
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

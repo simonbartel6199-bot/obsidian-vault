@@ -20,11 +20,12 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Gartenfeld
 - rund 90
+- Ywen Barnes (48), Erzieherin
 - evangelische Gemeinde der Gärtnerkirche
 - einer der wenigen Männer in einer Kita; baut mit den Großen jedes Frühjahr Seifenkisten
 
 ## Verbunden mit
-- [[Gartenfeld]]
+- [[Gartenfeld]] · [[Ywen Barnes]]
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

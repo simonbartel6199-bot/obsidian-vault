@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1113,
+ "naechste": 1124,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -11133,6 +11133,116 @@
    "zeit": "1724–1730 (Jahreszahlen in den Fundstellen)",
    "status": "aktiv",
    "rolle": "Im Jahr 1724 kauft ihm Bürgermeister Graham im Namen der Stadt den Zoll an beiden Pässen vollständig ab."
+  },
+  {
+   "id": "FB-P-01113",
+   "seit": "2026-12-06",
+   "name": "Siana Borell",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Siana Borell.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita am kleinen Platz; Erzieherin in der Kita am kleinen Platz"
+  },
+  {
+   "id": "FB-P-01114",
+   "seit": "2026-12-06",
+   "name": "Neta Savoie",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Neta Savoie.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita Sonnenblumenstraße, Sonnenblumenstraße 54; Köchin in der Kita Sonnenblumenstraße"
+  },
+  {
+   "id": "FB-P-01115",
+   "seit": "2026-12-06",
+   "name": "Jenna Callaghan",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Jenna Callaghan.md",
+   "geburtsjahr": 1978,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita Kartoffelstraße, Kartoffelstraße 36; stellvertretende Leiterin der Kita Kartoffelstraße"
+  },
+  {
+   "id": "FB-P-01116",
+   "seit": "2026-12-06",
+   "name": "Ywen Barnes",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ywen Barnes.md",
+   "geburtsjahr": 1978,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita der Gärtnerkirche, Möhrenstraße 144; Erzieherin in der Kita der Gärtnerkirche"
+  },
+  {
+   "id": "FB-P-01117",
+   "seit": "2026-12-06",
+   "name": "Tova Thomas",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Tova Thomas.md",
+   "geburtsjahr": 1985,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita Rhabarberweg, Rhabarberweg 5; Heilpädagogin in der Kita Rhabarberweg"
+  },
+  {
+   "id": "FB-P-01118",
+   "seit": "2026-12-06",
+   "name": "Bracha Williams",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Bracha Williams.md",
+   "geburtsjahr": 1985,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita Spargelstraße, Spargelstraße 7; Erzieherin in der Kita Spargelstraße"
+  },
+  {
+   "id": "FB-P-01119",
+   "seit": "2026-12-06",
+   "name": "Ava McCulloch",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ava McCulloch.md",
+   "geburtsjahr": 2001,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita Erdbeerstraße, Erdbeerstraße 135; Erzieherin in der Kita Erdbeerstraße"
+  },
+  {
+   "id": "FB-P-01120",
+   "seit": "2026-12-06",
+   "name": "Guy Mulligan",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Guy Mulligan.md",
+   "geburtsjahr": 1982,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita Äschenweg, Äschenweg 28; Hausmeister der Kita Äschenweg"
+  },
+  {
+   "id": "FB-P-01121",
+   "seit": "2026-12-06",
+   "name": "Angela Harries",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Angela Harries.md",
+   "geburtsjahr": 2001,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita im Süden, Ó-Riain-Straße 4; Auszubildende in der Kita im Süden"
+  },
+  {
+   "id": "FB-P-01122",
+   "seit": "2026-12-06",
+   "name": "Maxen West",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Maxen West.md",
+   "geburtsjahr": 1999,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita im Westen, Fenchelweg 26; Erzieher in der Kita im Westen"
+  },
+  {
+   "id": "FB-P-01123",
+   "seit": "2026-12-06",
+   "name": "Estrella Jarvis",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Estrella Jarvis.md",
+   "geburtsjahr": 2001,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita Bjarnasonweg, Bjarnasonweg 39; Erzieherin in der Kita Bjarnasonweg"
   }
  ],
  "weltjahr": 2026,

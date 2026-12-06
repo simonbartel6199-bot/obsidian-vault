@@ -20,11 +20,12 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Gartenfeld
 - rund 90
+- Ava McCulloch (25), Erzieherin
 - Stadt
 - hat den Bewegungsraum zur Kletterhalle gemacht; turnt mit, bis sie die Letzte an der Sprossenwand ist
 
 ## Verbunden mit
-- [[Gartenfeld]]
+- [[Gartenfeld]] · [[Ava McCulloch]]
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

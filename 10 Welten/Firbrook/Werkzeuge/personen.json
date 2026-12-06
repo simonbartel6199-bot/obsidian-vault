@@ -14775,7 +14775,21 @@
   "name": "Luisa McDougall",
   "alter": 36,
   "rolle": "Kita am kleinen Platz",
-  "text": "Altstadt · rund 80 ·  · Stadt",
+  "text": "Altstadt · rund 80 · Siana Borell (58), Erzieherin · Stadt",
+  "band": "Themenband_Kitas",
+  "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "2 · Die Kitas der Stadt *(Entwurf)*"
+  ],
+  "zeile": 31,
+  "art": "zelle"
+ },
+ {
+  "name": "Siana Borell",
+  "alter": 58,
+  "rolle": "Kita am kleinen Platz",
+  "text": "Altstadt · rund 80 · Luisa McDougall (36) · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -14789,7 +14803,21 @@
   "name": "Gaëlle Whelan",
   "alter": 33,
   "rolle": "Kita Sonnenblumenstraße, Sonnenblumenstraße 54",
-  "text": "Gartenfeld · rund 90 ·  · Stadt",
+  "text": "Gartenfeld · rund 90 · Neta Savoie (58), Köchin · Stadt",
+  "band": "Themenband_Kitas",
+  "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "2 · Die Kitas der Stadt *(Entwurf)*"
+  ],
+  "zeile": 32,
+  "art": "zelle"
+ },
+ {
+  "name": "Neta Savoie",
+  "alter": 58,
+  "rolle": "Kita Sonnenblumenstraße, Sonnenblumenstraße 54",
+  "text": "Gartenfeld · rund 90 · Gaëlle Whelan (33) · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -14803,7 +14831,21 @@
   "name": "Rivka Comeau",
   "alter": 33,
   "rolle": "Kita Kartoffelstraße, Kartoffelstraße 36",
-  "text": "Gartenfeld · rund 90 ·  · Stadt",
+  "text": "Gartenfeld · rund 90 · Jenna Callaghan (48), stellvertretende Leiterin · Stadt",
+  "band": "Themenband_Kitas",
+  "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "2 · Die Kitas der Stadt *(Entwurf)*"
+  ],
+  "zeile": 33,
+  "art": "zelle"
+ },
+ {
+  "name": "Jenna Callaghan",
+  "alter": 48,
+  "rolle": "Kita Kartoffelstraße, Kartoffelstraße 36",
+  "text": "Gartenfeld · rund 90 · Rivka Comeau (33) · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -14817,7 +14859,21 @@
   "name": "Eoghan Friedrich",
   "alter": 35,
   "rolle": "Kita der Gärtnerkirche, Möhrenstraße 144",
-  "text": "Gartenfeld · rund 90 ·  · evangelische Gemeinde der Gärtnerkirche",
+  "text": "Gartenfeld · rund 90 · Ywen Barnes (48), Erzieherin · evangelische Gemeinde der Gärtnerkirche",
+  "band": "Themenband_Kitas",
+  "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "2 · Die Kitas der Stadt *(Entwurf)*"
+  ],
+  "zeile": 34,
+  "art": "zelle"
+ },
+ {
+  "name": "Ywen Barnes",
+  "alter": 48,
+  "rolle": "Kita der Gärtnerkirche, Möhrenstraße 144",
+  "text": "Gartenfeld · rund 90 · Eoghan Friedrich (35) · evangelische Gemeinde der Gärtnerkirche",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -14831,7 +14887,21 @@
   "name": "Eshe Graham",
   "alter": 30,
   "rolle": "Kita Rhabarberweg, Rhabarberweg 5",
-  "text": "Gartenfeld · rund 90 ·  · Stadt",
+  "text": "Gartenfeld · rund 90 · Tova Thomas (41), Heilpädagogin · Stadt",
+  "band": "Themenband_Kitas",
+  "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "2 · Die Kitas der Stadt *(Entwurf)*"
+  ],
+  "zeile": 35,
+  "art": "zelle"
+ },
+ {
+  "name": "Tova Thomas",
+  "alter": 41,
+  "rolle": "Kita Rhabarberweg, Rhabarberweg 5",
+  "text": "Gartenfeld · rund 90 · Eshe Graham (30) · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -14845,7 +14915,21 @@
   "name": "Hope Maddox",
   "alter": 30,
   "rolle": "Kita Spargelstraße, Spargelstraße 7",
-  "text": "Gartenfeld · rund 90 ·  · Stadt",
+  "text": "Gartenfeld · rund 90 · Bracha Williams (41), Erzieherin · Stadt",
+  "band": "Themenband_Kitas",
+  "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "2 · Die Kitas der Stadt *(Entwurf)*"
+  ],
+  "zeile": 36,
+  "art": "zelle"
+ },
+ {
+  "name": "Bracha Williams",
+  "alter": 41,
+  "rolle": "Kita Spargelstraße, Spargelstraße 7",
+  "text": "Gartenfeld · rund 90 · Hope Maddox (30) · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -14859,7 +14943,21 @@
   "name": "Leonor Madden",
   "alter": 28,
   "rolle": "Kita Erdbeerstraße, Erdbeerstraße 135",
-  "text": "Gartenfeld · rund 90 ·  · Stadt",
+  "text": "Gartenfeld · rund 90 · Ava McCulloch (25), Erzieherin · Stadt",
+  "band": "Themenband_Kitas",
+  "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "2 · Die Kitas der Stadt *(Entwurf)*"
+  ],
+  "zeile": 37,
+  "art": "zelle"
+ },
+ {
+  "name": "Ava McCulloch",
+  "alter": 25,
+  "rolle": "Kita Erdbeerstraße, Erdbeerstraße 135",
+  "text": "Gartenfeld · rund 90 · Leonor Madden (28) · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -14943,7 +15041,21 @@
   "name": "Lara MacIntyre",
   "alter": 28,
   "rolle": "Kita Äschenweg, Äschenweg 28",
-  "text": "Fischerwiek · rund 100 ·  · Stadt",
+  "text": "Fischerwiek · rund 100 · Guy Mulligan (44), Hausmeister · Stadt",
+  "band": "Themenband_Kitas",
+  "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "2 · Die Kitas der Stadt *(Entwurf)*"
+  ],
+  "zeile": 40,
+  "art": "zelle"
+ },
+ {
+  "name": "Guy Mulligan",
+  "alter": 44,
+  "rolle": "Kita Äschenweg, Äschenweg 28",
+  "text": "Fischerwiek · rund 100 · Lara MacIntyre (28) · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -14957,7 +15069,21 @@
   "name": "Valentine Powys",
   "alter": 30,
   "rolle": "Kita im Süden, Ó-Riain-Straße 4",
-  "text": "Unterstadt · rund 90 ·  · Stadt",
+  "text": "Unterstadt · rund 90 · Angela Harries (25), Auszubildende · Stadt",
+  "band": "Themenband_Kitas",
+  "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "2 · Die Kitas der Stadt *(Entwurf)*"
+  ],
+  "zeile": 41,
+  "art": "zelle"
+ },
+ {
+  "name": "Angela Harries",
+  "alter": 25,
+  "rolle": "Kita im Süden, Ó-Riain-Straße 4",
+  "text": "Unterstadt · rund 90 · Valentine Powys (30) · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -15027,7 +15153,21 @@
   "name": "Joy Bérubé",
   "alter": 30,
   "rolle": "Kita im Westen, Fenchelweg 26",
-  "text": "Klosterbrunn · rund 90 ·  · Stadt",
+  "text": "Klosterbrunn · rund 90 · Maxen West (27), Erzieher · Stadt",
+  "band": "Themenband_Kitas",
+  "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "2 · Die Kitas der Stadt *(Entwurf)*"
+  ],
+  "zeile": 44,
+  "art": "zelle"
+ },
+ {
+  "name": "Maxen West",
+  "alter": 27,
+  "rolle": "Kita im Westen, Fenchelweg 26",
+  "text": "Klosterbrunn · rund 90 · Joy Bérubé (30) · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -15041,7 +15181,21 @@
   "name": "Arran Klee",
   "alter": 31,
   "rolle": "Kita Bjarnasonweg, Bjarnasonweg 39",
-  "text": "Kirchacker · rund 60 ·  · Stadt",
+  "text": "Kirchacker · rund 60 · Estrella Jarvis (25), Erzieherin · Stadt",
+  "band": "Themenband_Kitas",
+  "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "2 · Die Kitas der Stadt *(Entwurf)*"
+  ],
+  "zeile": 45,
+  "art": "zelle"
+ },
+ {
+  "name": "Estrella Jarvis",
+  "alter": 25,
+  "rolle": "Kita Bjarnasonweg, Bjarnasonweg 39",
+  "text": "Kirchacker · rund 60 · Arran Klee (31) · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -15301,6 +15455,160 @@
    "2 · Die Kitas der Stadt *(Entwurf)*"
   ],
   "zeile": 80,
+  "art": "prosa"
+ },
+ {
+  "name": "Siana Borell",
+  "alter": 58,
+  "rolle": "Erzieherin in der Kita am kleinen Platz",
+  "text": "arbeitet dort seit 35 Jahren und hat schon die Eltern vieler Kinder in ihrer Gruppe gehabt.",
+  "band": "Themenband_Kitas",
+  "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "2 · Die Kitas der Stadt *(Entwurf)*"
+  ],
+  "zeile": 84,
+  "art": "prosa"
+ },
+ {
+  "name": "Neta Savoie",
+  "alter": 58,
+  "rolle": "Köchin in der Kita Sonnenblumenstraße",
+  "text": "kocht im Herbst die Suppe aus der Ernte der Beete und lässt jedes Kind einmal umrühren.",
+  "band": "Themenband_Kitas",
+  "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "2 · Die Kitas der Stadt *(Entwurf)*"
+  ],
+  "zeile": 86,
+  "art": "prosa"
+ },
+ {
+  "name": "Jenna Callaghan",
+  "alter": 48,
+  "rolle": "stellvertretende Leiterin der Kita Kartoffelstraße",
+  "text": "macht die Eingewöhnung und hat für jedes weinende Kind ein Kuscheltier in der Schublade.",
+  "band": "Themenband_Kitas",
+  "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "2 · Die Kitas der Stadt *(Entwurf)*"
+  ],
+  "zeile": 88,
+  "art": "prosa"
+ },
+ {
+  "name": "Ywen Barnes",
+  "alter": 48,
+  "rolle": "Erzieherin in der Kita der Gärtnerkirche",
+  "text": "erzählt jeden Freitag eine Geschichte aus der Kinderbibel.",
+  "band": "Themenband_Kitas",
+  "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "2 · Die Kitas der Stadt *(Entwurf)*"
+  ],
+  "zeile": 90,
+  "art": "prosa"
+ },
+ {
+  "name": "Tova Thomas",
+  "alter": 41,
+  "rolle": "Heilpädagogin in der Kita Rhabarberweg",
+  "text": "begleitet die Kinder mit Förderbedarf, damit alle gemeinsam in einer Gruppe bleiben.",
+  "band": "Themenband_Kitas",
+  "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "2 · Die Kitas der Stadt *(Entwurf)*"
+  ],
+  "zeile": 92,
+  "art": "prosa"
+ },
+ {
+  "name": "Bracha Williams",
+  "alter": 41,
+  "rolle": "Erzieherin in der Kita Spargelstraße",
+  "text": "singt zur Gitarre von Hope Maddox die zweite Stimme und bringt die Rasseln mit.",
+  "band": "Themenband_Kitas",
+  "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "2 · Die Kitas der Stadt *(Entwurf)*"
+  ],
+  "zeile": 94,
+  "art": "prosa"
+ },
+ {
+  "name": "Ava McCulloch",
+  "alter": 25,
+  "rolle": "Erzieherin in der Kita Erdbeerstraße",
+  "text": "im ersten Jahr nach der Ausbildung; hält beim Klettern unten die Matte.",
+  "band": "Themenband_Kitas",
+  "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "2 · Die Kitas der Stadt *(Entwurf)*"
+  ],
+  "zeile": 96,
+  "art": "prosa"
+ },
+ {
+  "name": "Guy Mulligan",
+  "alter": 44,
+  "rolle": "Hausmeister der Kita Äschenweg",
+  "text": "repariert jedes kaputte Spielzeug in seiner Werkstatt im Keller.",
+  "band": "Themenband_Kitas",
+  "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "2 · Die Kitas der Stadt *(Entwurf)*"
+  ],
+  "zeile": 98,
+  "art": "prosa"
+ },
+ {
+  "name": "Angela Harries",
+  "alter": 25,
+  "rolle": "Auszubildende in der Kita im Süden",
+  "text": "lernt praxisintegriert: drei Tage in der Kita, zwei Tage an der Fachschule außerhalb des Tals.",
+  "band": "Themenband_Kitas",
+  "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "2 · Die Kitas der Stadt *(Entwurf)*"
+  ],
+  "zeile": 100,
+  "art": "prosa"
+ },
+ {
+  "name": "Maxen West",
+  "alter": 27,
+  "rolle": "Erzieher in der Kita im Westen",
+  "text": "übernimmt die Frühschicht ab sechs und schneidet für die ersten Kinder das Brot.",
+  "band": "Themenband_Kitas",
+  "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "2 · Die Kitas der Stadt *(Entwurf)*"
+  ],
+  "zeile": 102,
+  "art": "prosa"
+ },
+ {
+  "name": "Estrella Jarvis",
+  "alter": 25,
+  "rolle": "Erzieherin in der Kita Bjarnasonweg",
+  "text": "malt mit den Kindern die Fahrzeuge der Wehr nach und hängt die Bilder ins Gerätehaus.",
+  "band": "Themenband_Kitas",
+  "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "2 · Die Kitas der Stadt *(Entwurf)*"
+  ],
+  "zeile": 104,
   "art": "prosa"
  },
  {

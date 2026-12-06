@@ -28,21 +28,21 @@
 
 | Kita | Viertel | Plätze | Leitung | Weitere Benannte | Träger |
 |---|---|---|---|---|---|
-| **Kita am kleinen Platz** | Altstadt | rund 80 | Luisa McDougall (36) | | Stadt |
-| **Kita Sonnenblumenstraße**, Sonnenblumenstraße 54 | Gartenfeld | rund 90 | Gaëlle Whelan (33) | | Stadt |
-| **Kita Kartoffelstraße**, Kartoffelstraße 36 | Gartenfeld | rund 90 | Rivka Comeau (33) | | Stadt |
-| **Kita der Gärtnerkirche**, Möhrenstraße 144 | Gartenfeld | rund 90 | Eoghan Friedrich (35) | | evangelische Gemeinde der Gärtnerkirche |
-| **Kita Rhabarberweg**, Rhabarberweg 5 | Gartenfeld | rund 90 | Eshe Graham (30) | | Stadt |
-| **Kita Spargelstraße**, Spargelstraße 7 | Gartenfeld | rund 90 | Hope Maddox (30) | | Stadt |
-| **Kita Erdbeerstraße**, Erdbeerstraße 135 | Gartenfeld | rund 90 | Leonor Madden (28) | | Stadt |
+| **Kita am kleinen Platz** | Altstadt | rund 80 | Luisa McDougall (36) | Siana Borell (58), Erzieherin | Stadt |
+| **Kita Sonnenblumenstraße**, Sonnenblumenstraße 54 | Gartenfeld | rund 90 | Gaëlle Whelan (33) | Neta Savoie (58), Köchin | Stadt |
+| **Kita Kartoffelstraße**, Kartoffelstraße 36 | Gartenfeld | rund 90 | Rivka Comeau (33) | Jenna Callaghan (48), stellvertretende Leiterin | Stadt |
+| **Kita der Gärtnerkirche**, Möhrenstraße 144 | Gartenfeld | rund 90 | Eoghan Friedrich (35) | Ywen Barnes (48), Erzieherin | evangelische Gemeinde der Gärtnerkirche |
+| **Kita Rhabarberweg**, Rhabarberweg 5 | Gartenfeld | rund 90 | Eshe Graham (30) | Tova Thomas (41), Heilpädagogin | Stadt |
+| **Kita Spargelstraße**, Spargelstraße 7 | Gartenfeld | rund 90 | Hope Maddox (30) | Bracha Williams (41), Erzieherin | Stadt |
+| **Kita Erdbeerstraße**, Erdbeerstraße 135 | Gartenfeld | rund 90 | Leonor Madden (28) | Ava McCulloch (25), Erzieherin | Stadt |
 | **Kita am Feldrand**, Kartoffelstraße 86 | Gartenfeld | rund 90 | Asaf McMillan (35) | Amara Traoré (24), Erzieherin | Stadt |
 | **Kita der Freien evangelischen Gemeinde**, Groppenstraße 81 | Fischerwiek | rund 100 | Morgane O'Connor (33) | Nele Vasseur (35), Cordelia Johansson (34), Erzieherinnen | Freie evangelische Gemeinde |
-| **Kita Äschenweg**, Äschenweg 28 | Fischerwiek | rund 100 | Lara MacIntyre (28) | | Stadt |
-| **Kita im Süden**, Ó-Riain-Straße 4 | Unterstadt | rund 90 | Valentine Powys (30) | | Stadt |
+| **Kita Äschenweg**, Äschenweg 28 | Fischerwiek | rund 100 | Lara MacIntyre (28) | Guy Mulligan (44), Hausmeister | Stadt |
+| **Kita im Süden**, Ó-Riain-Straße 4 | Unterstadt | rund 90 | Valentine Powys (30) | Angela Harries (25), Auszubildende | Stadt |
 | **Kita im Osten**, Gobannitiosstraße 58 | Unterstadt | rund 90 | Janto Girard (31) | Imke Rowlands (42), Erzieherin | Stadt |
 | **Kita im Norden**, Étiennestraße 76 | Klosterbrunn | rund 90 | Dearbhla Alexiou (36) | Vicky Oldroyd (47), Erzieherin | Stadt |
-| **Kita im Westen**, Fenchelweg 26 | Klosterbrunn | rund 90 | Joy Bérubé (30) | | Stadt |
-| **Kita Bjarnasonweg**, Bjarnasonweg 39 | Kirchacker | rund 60 | Arran Klee (31) | | Stadt |
+| **Kita im Westen**, Fenchelweg 26 | Klosterbrunn | rund 90 | Joy Bérubé (30) | Maxen West (27), Erzieher | Stadt |
+| **Kita Bjarnasonweg**, Bjarnasonweg 39 | Kirchacker | rund 60 | Arran Klee (31) | Estrella Jarvis (25), Erzieherin | Stadt |
 | **Kita im Fachwerk**, Atepomarosstraße 44 | Kirchacker | rund 60 | Lea Patenaude (28) | Andréanne Pelletier (30), Erzieherin | Stadt |
 
 **Die Leitungen**
@@ -78,5 +78,29 @@
 **Arran Klee (31), Leiter der Kita Bjarnasonweg** — war selbst als Kind in der Kita, die er jetzt leitet.
 
 **Lea Patenaude (28), Leiterin der Kita im Fachwerk** — fährt einmal im Monat mit den Großen in der Straßenbahn zum Hauptplatz an Grahams Brunnen.
+
+**Weitere Benannte**
+
+**Siana Borell (58), Erzieherin in der Kita am kleinen Platz** — arbeitet dort seit 35 Jahren und hat schon die Eltern vieler Kinder in ihrer Gruppe gehabt.
+
+**Neta Savoie (58), Köchin in der Kita Sonnenblumenstraße** — kocht im Herbst die Suppe aus der Ernte der Beete und lässt jedes Kind einmal umrühren.
+
+**Jenna Callaghan (48), stellvertretende Leiterin der Kita Kartoffelstraße** — macht die Eingewöhnung und hat für jedes weinende Kind ein Kuscheltier in der Schublade.
+
+**Ywen Barnes (48), Erzieherin in der Kita der Gärtnerkirche** — erzählt jeden Freitag eine Geschichte aus der Kinderbibel.
+
+**Tova Thomas (41), Heilpädagogin in der Kita Rhabarberweg** — begleitet die Kinder mit Förderbedarf, damit alle gemeinsam in einer Gruppe bleiben.
+
+**Bracha Williams (41), Erzieherin in der Kita Spargelstraße** — singt zur Gitarre von Hope Maddox die zweite Stimme und bringt die Rasseln mit.
+
+**Ava McCulloch (25), Erzieherin in der Kita Erdbeerstraße** — im ersten Jahr nach der Ausbildung; hält beim Klettern unten die Matte.
+
+**Guy Mulligan (44), Hausmeister der Kita Äschenweg** — repariert jedes kaputte Spielzeug in seiner Werkstatt im Keller.
+
+**Angela Harries (25), Auszubildende in der Kita im Süden** — lernt praxisintegriert: drei Tage in der Kita, zwei Tage an der Fachschule außerhalb des Tals.
+
+**Maxen West (27), Erzieher in der Kita im Westen** — übernimmt die Frühschicht ab sechs und schneidet für die ersten Kinder das Brot.
+
+**Estrella Jarvis (25), Erzieherin in der Kita Bjarnasonweg** — malt mit den Kindern die Fahrzeuge der Wehr nach und hängt die Bilder ins Gerätehaus.
 
 **Die Viertel.** Gartenfeld hat mit sieben Kitas die meisten, fünf im Westen und zwei im Osten des Wohngebiets; alle sind voll. In der Altstadt liegt die einzige Kita am kleinen Platz, der am weitesten vom Hauptplatz entfernt ist. Die Kinder der Neustadt gehen in die Kitas der Unterstadt und von Kirchacker. In Klosterbrunn öffnet die Kita im Westen um sechs, für die Frühschicht des Krankenhauses.

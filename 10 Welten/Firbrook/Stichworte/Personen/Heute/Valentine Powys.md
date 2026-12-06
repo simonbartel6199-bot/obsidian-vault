@@ -20,11 +20,12 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Unterstadt
 - rund 90
+- Angela Harries (25), Auszubildende
 - Stadt
 - geht mit den Kindern zur Schmiede und lässt sie zusehen, wie Hufeisen entstehen
 
 ## Verbunden mit
-- [[Ó-Riain-Straße]] · [[Unterstadt]]
+- [[Ó-Riain-Straße]] · [[Unterstadt]] · [[Angela Harries]]
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]
