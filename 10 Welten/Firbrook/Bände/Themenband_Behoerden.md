@@ -100,7 +100,7 @@
 
 **Was das bedeutet:** Wer im Tal einen Baum fällen will, fragt im Forsthaus; wer im Nationalpark etwas will, fragt in der Stadtverwaltung.
 
-## 7 · Straßen und Pässe *(Entwurf)*
+## 7 · Straßen und Pässe
 
 | Straße | Wem sie gehört | Wer sie unterhält und räumt |
 |---|---|---|
@@ -112,3 +112,25 @@
 **Wer sperrt.** Sperrungen wegen Lawinen ordnet Amt 32 an, nach Entscheidung der Lawinenkommission der Stadt unter Vorsitz des Ersten Beigeordneten; den Verkehr regelt Amt 36 (Organisationsband Stadtverwaltung Kap. 9, Organisationsband Stadtwerke Kap. 9).
 
 **Was das bedeutet:** Die Straßen gehören Bund, Land, Stadt und Dörfern, aber im Winter fährt auf allen derselbe Pflug, der orangefarbene des Bauhofs.
+
+## 8 · Gesundheitsamt *(Entwurf)*
+
+| Feld | Angabe |
+|---|---|
+| **Amt** | Amt 53 Gesundheitsamt der Stadt, Dezernat III, rund 16 Stellen (Organisationsband Stadtverwaltung) |
+| **Leitung** | Dr. Sirona Antoniou, Amtsärztin |
+| **Sitz** | Stadtverwaltung an der Ategnatastraße (ST-62), Seitenflügel Nord über der Kassenhalle |
+| **Zuständig für** | die Stadt und die drei Dörfer |
+
+**Was es tut**
+
+| Aufgabe | Wo |
+|---|---|
+| Infektionsschutz und Hygiene | Krankenhaus, Pflegeheime, Kitas, Schulen, Hallenbad und Freibad |
+| Trinkwasseraufsicht | Wasserwerk und Wasserlabor der Stadtwerke |
+| Sozialpsychiatrischer Dienst | Beratung und Hilfe für Menschen in seelischen Krisen und ihre Angehörigen |
+| Amtsärztliche Gutachten | Dienstfähigkeit, Einstellungen, Bescheinigungen |
+
+**Die Einschulungsuntersuchungen** machen die Kinderärzte im Tal.
+
+**Was das bedeutet:** Das Gesundheitsamt sieht man selten; man merkt es, wenn das Wasser sauber ist und im Krankenhaus keine Keime die Station schließen.

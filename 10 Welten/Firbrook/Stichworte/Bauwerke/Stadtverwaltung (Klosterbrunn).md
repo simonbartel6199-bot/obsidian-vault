@@ -46,6 +46,8 @@ Baujahre 1903–1906 · Belle Époque in ihrer prunkvollsten Form, an allen Seit
   - [[Organisationsband_Stadtverwaltung#5 · Ausstattung]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Verwaltung und Ordnung]]
+- [[Themenband_Behoerden]]
+  - [[Themenband_Behoerden#8 · Gesundheitsamt]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#1892–1906 · Die Kur]]
   - [[Viertelband_Nordwest#3 · Straßen und Bebauung]]
