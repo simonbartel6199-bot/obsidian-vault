@@ -152,7 +152,7 @@
 |---|---|
 | **Träger** | das Kloster (Abt Ciarán) |
 | **Gegründet** | 1923 von Abt Aodh aus der Klosterschule von 1763; erste Rektorin Professorin Eilidh MacFie |
-| **Fächer** | Theologie, Kirchenmusik und Handschriftenkunde (Bauwerksbuch Kloster, Kapitel 9) |
+| **Fächer** | Theologie, Kirchenmusik, Handschriftenkunde und Geschichte (Bauwerksbuch Kloster, Kapitel 9) |
 | **Größe** | rund 350 Studierende, rund 40 Lehrende, Mönche und Gastdozenten |
 | **Wer dort studiert** | junge Mönche, Priesteramtskandidaten und weltliche Studierende |
 | **Liegenschaft** | College-Hof in der Nordwestecke des Klosterbezirks, 40 × 42 m, Klosterbrunn (GF ST-30, Bauwerksbuch Kloster) |
@@ -167,12 +167,12 @@
 
 **Studierende:**
 - **Elen von Eporedor (26)** — studiert Geschichte und betreut den Lesesaal in Wohnturm 5 der Burg.
-- **Ffion Jenkins (25)** — fährt jeden Tag mit Passbus und Straßenbahn aus Candlewick herunter und schreibt ihre Abschlussarbeit über die Sprache der Rückkehrer.
+- **Ffion Jenkins (25)** — fährt jeden Tag mit Passbus und Straßenbahn aus Candlewick herunter und studiert Handschriftenkunde und schreibt ihre Abschlussarbeit über die Sprache der Rückkehrer.
 - **Maja Thomson (26)** — studiert an der Hochschule und arbeitet an Spieltagen an der Kasse.
 
 **Für die Stadt.** Die Hochschule bietet Kurse in Kirchenmusik an; wer Kirchenmusik lernen will, geht hierher (Themenband Kirchen und Glaube). Besucher dürfen tagsüber in die Torhalle, in den Hof und in die Kapelle.
 
-**Wann es voll ist.** Mit Beginn der Semester im Oktober und April; morgens vor den Vorlesungen in der Kollegskapelle und mittags in der Great Hall. Zu den Semesterferien wird es im Hof still.
+**Wann es voll ist.** Mit Beginn der Semester im Oktober und April; morgens vor den Vorlesungen in der Kollegskapelle und mittags in der Great Hall. Alle 350 sind nie zugleich da: Nicht jeder Tag ist ein Vorlesungstag, manches läuft aus der Ferne, und nicht jeder kommt zu jeder Vorlesung; so reichen die Plätze an den Langtischen. Zu den Semesterferien wird es im Hof still.
 
 ## 6 · Volkshochschule
 

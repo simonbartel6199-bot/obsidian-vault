@@ -243,7 +243,7 @@ Hynes nimmt die Bestellungen an, Hogan trägt sie den Hang hinauf, Stollen backt
 
 **Alasdair Ross (50), Holzfäller** — arbeitet für den Nationalpark im Bergwald und räumt im Winter mit dem Traktor die Terrassenstraße. Spielt in der Saloon-Bar am Freitag Fiddle, die Lieder, die seine Familie aus Übersee mitgebracht hat.
 
-**Ffion Jenkins (25), Studentin** — studiert an der Isla-Hochschule und fährt jeden Tag mit Passbus und Straßenbahn hinunter. Schreibt ihre Abschlussarbeit über die Sprache der Rückkehrer und fragt dafür jeden Alten im Dorf aus.
+**Ffion Jenkins (25), Studentin** — studiert Handschriftenkunde an der Isla-Hochschule und fährt jeden Tag mit Passbus und Straßenbahn hinunter. Schreibt ihre Abschlussarbeit über die Sprache der Rückkehrer und fragt dafür jeden Alten im Dorf aus.
 
 **Lachlan Weir (17), Schüler am MacCorquodale-Gymnasium** — fährt jeden Morgen mit dem Passbus hinunter und kommt als Letzter wieder hinauf. Hilft im Sommer im Schaubergwerk und kann die Führung schon auswendig.
 

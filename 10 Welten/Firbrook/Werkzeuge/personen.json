@@ -1173,7 +1173,7 @@
   "name": "Ffion Jenkins",
   "alter": 25,
   "rolle": "Studentin",
-  "text": "studiert an der Isla-Hochschule und fährt jeden Tag mit Passbus und Straßenbahn hinunter. Schreibt ihre Abschlussarbeit über die Sprache der Rückkehrer und fragt dafür jeden Alten im Dorf aus.",
+  "text": "studiert Handschriftenkunde an der Isla-Hochschule und fährt jeden Tag mit Passbus und Straßenbahn hinunter. Schreibt ihre Abschlussarbeit über die Sprache der Rückkehrer und fragt dafür jeden Alten im Dorf aus.",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Hang",
   "kopf": [
@@ -14221,7 +14221,7 @@
   "name": "Ffion Jenkins",
   "alter": 25,
   "rolle": "",
-  "text": "fährt jeden Tag mit Passbus und Straßenbahn aus Candlewick herunter und schreibt ihre Abschlussarbeit über die Sprache der Rückkehrer.",
+  "text": "fährt jeden Tag mit Passbus und Straßenbahn aus Candlewick herunter und studiert Handschriftenkunde und schreibt ihre Abschlussarbeit über die Sprache der Rückkehrer.",
   "band": "Themenband_Bildung",
   "abschnitt": "5 · Isla-Hochschule *(Entwurf)*",
   "kopf": [
