@@ -279,7 +279,7 @@ An der Kreuzung von Sveinssonstraße und Aubry-Ring halten beide Linien an einer
 
 In der Fischerwiek liegt keine Wache; sie wird von der **Wache Nordwest** gleich jenseits des Kanals erreicht, auf höchstens rund 2,5 km Fahrweg in etwa 4 Minuten, mit dem LF 16/12 und dem TLF-WB. Werden mehr als ein bis zwei Fahrzeuge gebraucht, kommt die Hauptwache in Kirchacker mit, bis zu rund 4,7 km (Kapitel 1, Organisationsband Feuerwehr). Was hier besonders ist:
 
-**Die Agatha-MacCorquodale-Schulen.** Rund **2.850** Schülerinnen und Schüler und rund **220** Lehrkräfte *(Entwurf)* in vier Bauten an einem Ort (Gebäudeführer ST-27); das Gymnasium mit drei Geschossen und Dachgeschoss unter dem Uhrenturm, seit 1966 um einen geschlossenen Innenhof. Das Schulzentrum hat eine Brandmeldeanlage, die direkt an die Leitstelle meldet, und einen Objektplan mit Aufstellflächen für die Drehleiter an der Sveinssonstraße und am Schulhof (Organisationsband Feuerwehr, Kapitel 9). Einmal im Jahr übt die Wache Nordwest dort die Räumung mit den Schulen.
+**Die Agatha-MacCorquodale-Schulen.** Rund **2.850** Schülerinnen und Schüler und rund **220** Lehrkräfte in vier Bauten an einem Ort (Gebäudeführer ST-27); das Gymnasium mit drei Geschossen und Dachgeschoss unter dem Uhrenturm, seit 1966 um einen geschlossenen Innenhof. Das Schulzentrum hat eine Brandmeldeanlage, die direkt an die Leitstelle meldet, und einen Objektplan mit Aufstellflächen für die Drehleiter an der Sveinssonstraße und am Schulhof (Organisationsband Feuerwehr, Kapitel 9). Einmal im Jahr übt die Wache Nordwest dort die Räumung mit den Schulen.
 
 **Die Häuser aus Holz.** Viele Häuser der Bunten Reihe und alle Netzschuppen der Altwiek sind aus Holz mit Bretterschalung, die Nebenhäuser stehen nur **6–12 m** hinter den Haupthäusern. Ein Feuer im Schuppen kann auf das Haus übergreifen; bei Wind auch auf den Schuppen des Nachbarn. Im Winter kommen Schornsteinbrände dazu, weil in der Bunten Reihe und der Altwiek mit Holz geheizt wird.
 
@@ -365,7 +365,7 @@ In der Fischerwiek liegt keine Wache; sie wird von der **Wache Nordwest** gleich
 
 | Arbeitgeber | Wo | Beschäftigte | Leitung |
 |---|---|---|---|
-| **Agatha-MacCorquodale-Schulen** | Schulzentrum, Sveinssonstraße | rund **300** *(Entwurf)*: rund 220 Lehrkräfte, rund 35 Integrationshelfer, rund 8 Schulsozialarbeiter, dazu Sekretariate, Hausmeister, Mensa und Technik | Themenband Bildung |
+| **Agatha-MacCorquodale-Schulen** | Schulzentrum, Sveinssonstraße | rund **300**: rund 220 Lehrkräfte, rund 35 Integrationshelfer, rund 8 Schulsozialarbeiter, dazu Sekretariate, Hausmeister, Mensa und Technik | Themenband Bildung |
 | **Läden, Café, Gasthaus und Handwerk** | Sveinssonstraße und Altwiek, rund 30 Betriebe | rund **120** | die Inhaberinnen und Inhaber; die großen in Kapitel 9 |
 | **Wiekmarkt** | Stadtrand | rund **50** | Gesa Thomsen (Kapitel 9) |
 | **Kitas und Jugendzentrum** | Bunte Reihe, MacCorquodalestraße | rund **50** | Themenband Kitas, Themenband Bildung |

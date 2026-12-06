@@ -69,7 +69,7 @@
 
 **Wann es voll ist.** Gartenfeld und die Fischerwiek sind voll belegt. In der ersten Schulwoche nach den Sommerferien stehen vor allen Schulen die Eltern mit den Schultüten.
 
-## 3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*
+## 3 · Die Agatha-MacCorquodale-Schulen
 
 | Feld | Angabe |
 |---|---|
