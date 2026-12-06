@@ -8,7 +8,7 @@
 
 ---
 
-## 1 · Überblick *(Entwurf)*
+## 1 · Überblick
 
 | Feld | Angabe |
 |---|---|
@@ -16,6 +16,6 @@
 | **Im Tal** | die Stadtverwaltung mit ihren Ämtern, die Polizeiinspektion, das Forstrevier des Landes mit seinem Förster |
 | **Außerhalb des Tals** | Leitstelle, Amtsgericht mit Grundbuchamt, Finanzamt, Agentur für Arbeit und Jobcenter, Vermessungs- und Katasteramt, Landwirtschaftsbehörde, Straßenbehörde des Landes, Bundespolizei, Wetterdienst und Lawinenwarndienst |
 
-**Was außerhalb sitzt, bleibt ohne Ort.** Die Behörden außerhalb des Tals werden nur mit ihrer Aufgabe genannt. Wer dorthin muss, fährt mit dem RE aus dem Tal; vieles geht per Post oder online.
+**Was außerhalb sitzt, bleibt ohne Ort.** Die Behörden außerhalb des Tals werden nur mit ihrer Aufgabe genannt. Vieles geht per Post oder online.
 
 **Was das bedeutet:** Fast alles, was die Menschen im Alltag mit Behörden zu tun haben, erledigen sie im Rathaus, im Bürgerbüro oder in der Stadtverwaltung an der Ategnatastraße. Aus dem Tal fahren muss nur, wer vor Gericht steht oder einen Termin beim Finanzamt hat.
