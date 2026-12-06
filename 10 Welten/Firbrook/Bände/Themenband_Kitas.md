@@ -198,7 +198,7 @@ Zwei der sechzehn Kitas der Stadt tragen Kirchengemeinden; beide sind evangelisc
 
 **Was das bedeutet:** Die Kinder des Tals kennen ihr Viertel, bevor sie lesen können: den Kanal, die Schafe, die Schmiede, den Wald, die Höfe.
 
-## 7 · Was quer liegt *(Entwurf)*
+## 7 · Was quer liegt
 
 **Kita und Grundschule.** Die Kitas liegen in denselben Vierteln wie die Grundschulen; die Großen kennen den Schulweg schon, bevor sie ihn gehen. In Klosterbrunn liegt die Grundschule im kleinen Stadtwald, in den die Kita im Norden jeden Freitag geht (Themenband Bildung Kap. 2).
 
@@ -211,3 +211,15 @@ Zwei der sechzehn Kitas der Stadt tragen Kirchengemeinden; beide sind evangelisc
 **Kita und Höfe.** In Neelville und in der Unterstadt sind die Höfe der Kita nah: Melken, Eiersammeln, Schafe, Obsternte.
 
 **Überschneidungen mit anderen Bänden.** Die Grundschulen stehen im Themenband Bildung, das Jugendamt im Organisationsband Stadtverwaltung, die Gemeinden im Themenband Kirchen und Glaube, die Kitas der Dörfer in den Ortsbänden, die Feste im Terminregister, der Weg zur Kita mit Bahn und Bus im Themenband Nahverkehr.
+
+## 8 · Der Weg zur Kita *(Entwurf)*
+
+**Zu Fuß.** Die meisten Kinder werden zu Fuß gebracht; keine Kita liegt weiter als ein paar hundert Meter von den Häusern ihres Viertels. Elsie Midgley geht mit ihren Eltern durch Klosterbrunn zur Kita im Norden, wo Vicky Oldroyd, die Nachbarin, schon wartet. Lotta Wiegand kommt aus den Gehöften der Unterstadt.
+
+**Durch die Tore.** Die Kinder der Neustadt werden durch die Tore in die Kitas der Unterstadt und von Kirchacker gebracht.
+
+**Mit dem Auto.** Aus Candlewick fahren die Eltern die Passstraße Ost hinunter nach Glenhaven.
+
+**Im Winter.** Morgens ist es noch dunkel; viele Kinder kommen auf dem Schlitten, gezogen von Mutter oder Vater, und der Schlitten bleibt vor der Tür stehen, bis sie abgeholt werden.
+
+**Was das bedeutet:** Der Weg zur Kita ist kurz und jeden Tag derselbe; die Kinder kennen ihn bald besser als die Eltern.
