@@ -246,7 +246,7 @@ Dazu heizt das Heizkraftwerk den Bahnhof (Gebäudeführer ST-45).
 
 **Ein Kraftwerk für fast alles.** Das Heizkraftwerk an der Isabeaustraße hängt an fast jedem Kapitel dieses Bandes: Es macht Strom (Kapitel 3) und Wärme (Kapitel 4), verbrennt den Müll der Abfuhr und den Klärschlamm der Kläranlage (Kapitel 5), bekommt Kohle und Hackschnitzel über das Anschlussgleis (Kapitel 7) und trägt auf seinem Schornstein einen Mobilfunkmast (Kapitel 8). In seiner Netzleitstelle laufen Strom, Wärme und Wasser zusammen. Fällt es aus, merkt es das ganze Tal.
 
-**Ein Graben für alles.** Wasser, Fernwärme, Strom und Glasfaser liegen oft im selben Graben unter derselben Straße. Wenn Amt 66 eine Straße aufreißt, legen die Stadtwerke mit; in der Altstadt wird dafür jedes Mal das Pflaster Stein für Stein aufgenommen und wieder gesetzt. Gestritten wird darüber, wer wann gräbt: Die Händler an den Hauptstraßen wollen keine Baustelle im Advent, die Stadtwerke wollen im Sommer bauen, wenn die Gäste da sind.
+**Ein Graben für alles.** Wasser, Fernwärme, Strom und Glasfaser liegen oft im selben Graben unter derselben Straße. Wenn Amt 66 eine Straße aufreißt, legen die Stadtwerke mit; in der Altstadt wird dafür jedes Mal das Pflaster Stein für Stein aufgenommen und wieder gesetzt.
 
 **Stadt und Stadtwerke.** Die Straßen gehören der Stadt, das Räumen, Streuen und Flicken macht der Bauhof der Stadtwerke im Auftrag von Amt 66. Leif Petersen und Brian Power telefonieren im Winter jeden Tag; wenn ein Ortsteil sich beschwert, dass er zu spät geräumt wurde, landet die Beschwerde bei beiden.
 
