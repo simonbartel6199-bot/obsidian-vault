@@ -223,7 +223,7 @@
 
 **Wann es voll ist.** Nachmittags nach der Schule, wenn aus allen Fenstern am Platz Musik kommt. Im Advent, wenn jede Gruppe für die Konzerte in den Kirchen und auf dem Weihnachtsmarkt probt.
 
-## 8 · Was quer liegt *(Entwurf)*
+## 8 · Was quer liegt
 
 **Ein Schulzentrum für alle.** Nach der vierten Klasse kommen alle Kinder aus der Stadt und den Dörfern ins Schulzentrum der Fischerwiek. Dort teilen sich Gymnasium, Realschule und die Grundschule Fischerwiek Sportplatz, Dreifeldhalle und Mensa (Kapitel 3). Nachmittags und am Wochenende gehören Platz und Halle den Vereinen (Themenband Vereine und Sport).
 
@@ -240,6 +240,14 @@
 
 **Überschneidungen mit anderen Bänden.** Die Kitas stehen im Themenband Kitas *(vorgemerkt)*, die Bibliothek im Themenband Kultur und Medien *(vorgemerkt)*, die Schulgebäude im Gebäudeführer, das Kloster im Bauwerksbuch Kloster, die Ämter im Organisationsband Stadtverwaltung, die Vereine an Schulen und Musikschule im Buch der kleinen Vereine.
 
-## 9 · Schulwege
+## 9 · Schulwege *(Entwurf)*
 
-*(folgt)*
+**Zu Fuß ins Viertel.** Die Grundschulkinder gehen zu Fuß. In Klosterbrunn führt der Weg durch den kleinen Stadtwald, in der Unterstadt die Nualastraße entlang, wo Nora Fairfax jeden Morgen Werner G. Fahr zuwinkt und er zurückwinkt. Die Kinder der Neustadt gehen durch die Tore in die Nachbarviertel. Im Winter ist es auf dem Hinweg noch dunkel; die Sonne geht im Dezember erst gegen acht auf.
+
+**Mit der Bahn aus den Dörfern.** Aus Glenhaven fahren die Kinder mit der Linie 2 bis vor das Schulzentrum. Cillian Hiscock steigt immer in den ersten Wagen, „damit ich zuerst da bin“, und Gabrielle Pittman, Lehrerin an einer Grundschule in der Stadt, sitzt vorn mit Blick auf alle und liest auf der Rückfahrt die Hefte. Aus Neelville kommen sie mit der RB zum Bahnhof; Idun Paulsen winkt jedem Dampfzug am Haltepunkt, und Clémence Brion fährt im selben Zug zur Arbeit. Aus Candlewick fährt Lachlan Weir jeden Morgen mit dem Passbus hinunter und kommt als Letzter wieder hinauf.
+
+**Ins Schulzentrum.** Nach der vierten Klasse fahren die meisten mit der Straßenbahn: Harris Oldroyd mit der Linie 3 über den Kanal, Ivy Turner mit der Linie 1, an Hamish Drummond vorbei, der ihr jeden Morgen vom Fenster zuwinkt. Die Kinder der Fischerwiek gehen zu Fuß oder fahren mit dem Rad. An der Haltestelle Schulzentrum steht ab sieben der Kiosk Strachan, und hinter dem Westtor die Schlange vor der Bäckerei Andersen.
+
+**Was lästig ist.** Morgens zwischen halb acht und acht sind die Bahnen an der Sveinssonstraße voll. Wenn der Pass zu ist, fährt der Passbus aus Candlewick nicht, und die Kinder lernen an diesen Tagen bei Eilidh Gunn in der Dorfschule mit.
+
+**Was schön ist.** Im Advent fahren die Kinder durch die beleuchtete Stadt nach Hause, und am letzten Schultag vor Weihnachten tragen sie den Lebkuchen aus der Mensa in der Bahn heim.

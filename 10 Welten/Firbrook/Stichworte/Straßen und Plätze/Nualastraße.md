@@ -37,3 +37,4 @@ die Straßen um die Grundschule
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#1 · Überblick]]
   - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]
+  - [[Themenband_Bildung#9 · Schulwege]]
