@@ -8,7 +8,7 @@
 
 ---
 
-## 1 · Überblick *(Entwurf)*
+## 1 · Überblick
 
 | Feld | Angabe |
 |---|---|
@@ -17,7 +17,7 @@
 | **Kitas in der Stadt** | sechzehn: Altstadt eine, Gartenfeld sieben, Fischerwiek zwei, Klosterbrunn zwei, Unterstadt zwei, Kirchacker zwei |
 | **Kitas in den Dörfern** | zwei: Glenhaven und Neelville; die Kinder aus Candlewick gehen nach Glenhaven |
 | **Plätze** | rund 1.440: Gartenfeld rund 630, Fischerwiek rund 200, Unterstadt rund 180, Klosterbrunn rund 180, Kirchacker rund 120, Altstadt rund 80, Glenhaven rund 25, Neelville rund 25 |
-| **Recht** | nach dem Land Rheinland-Pfalz: Rechtsanspruch auf einen Platz ab dem ersten Geburtstag, sieben Stunden am Stück mit Mittagessen; ab dem zweiten Geburtstag beitragsfrei |
+| **Recht** | Rechtsanspruch auf einen Platz ab dem ersten Geburtstag, sieben Stunden am Stück mit Mittagessen; ab dem zweiten Geburtstag beitragsfrei |
 | **Inklusion** | alle Kinder gehen gemeinsam in die Kita ihres Viertels |
 
 **Jedes Viertel hat seine Kitas.** Die Kinder gehen zu Fuß. Die Neustadt hat keine eigene Kita; ihre Kinder gehen durch die Tore in die Kitas der Nachbarviertel.
