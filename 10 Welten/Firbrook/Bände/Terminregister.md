@@ -347,3 +347,10 @@
 | Verbrauch am höchsten | Im Sommer | *(offen)* | *(offen)* | Themenband Infrastruktur 2 | Zeitangabe · Fest | Im Sommer ist der Verbrauch am höchsten, mit den Gästen, den Gärten und den Almen. |
 | Verbrauch | Im Advent | *(offen)* | *(offen)* | Themenband Infrastruktur 2 | Zeitangabe · Fest | Im Advent, wenn Stadt und Hotels voll sind, steigt der Verbrauch wieder. |
 | Rücklauf | 2 Uhr | *(offen)* | *(offen)* | Themenband Infrastruktur 10 | Zeitangabe · Sport | 2 Uhr · Netzleitstelle. Im Heizkraftwerk sieht Schichtleiter Rhys Okafor die Fernwärme steigen: Die Stadt wird kalt, der Rücklauf kommt kühler zurück. |
+
+### Aus Themenband Bildung · 2026-12-06
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Vorlesung | Anlass: zu jeder Vorlesung | *(offen)* | *(offen)* | Themenband Bildung 5 | Anlass · Konzert | Alle 350 sind nie zugleich da: Nicht jeder Tag ist ein Vorlesungstag, manches läuft aus der Ferne, und nicht jeder kommt zu jeder Vorlesung; so reichen die Plätze an den Langtische… |
+| Schulfeier | *(offen)* | *(offen)* | *(offen)* | Themenband Bildung 2 | Veranstaltungswort · Fest | Patrick Carroll (58), Rektor der Grundschule Gartenfeld West — spielt Fiedel und eröffnet jede Schulfeier mit einem irischen Reel. |
