@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - einer der letzten im mittleren Dienst und der, den die Neuen zuerst fragen
 - Hat die Schneeketten der Streifenwagen im Kopf, jede Größe, und wechselt sie schneller als jeder andere auf der Wache
-- Spielt in der Altherrenmannschaft des Handballvereins neben Stéphane Morel und verliert genauso ungern wie er. *(Entwurf)*
+- Spielt in der Altherrenmannschaft des Handballvereins neben Stéphane Morel und verliert genauso ungern wie er
 
 ## Verbunden mit
 - [[Polizeiinspektion]] · [[Stéphane Morel]]
