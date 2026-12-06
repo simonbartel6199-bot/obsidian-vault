@@ -28,11 +28,22 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
 ## Verbunden mit
 - [[Polizeiinspektion (Unterstadt)]] · [[Unterstadt]] · [[Stadtverwaltung Firbrook]] · [[Clermont Mostyn]] · [[Ategnatastraße]] · [[Cordula Fitzpatrick]] · [[Talvan Skene]] · [[Vaughan Davis]] · [[Murdo]] · [[Aymeric]]
 
-## Personen (4)
+## Personen (15)
+- [[Kirrily Boyd]] (46) · Dienstgruppenleiterin E
 - [[Uta Brandt]] (59) · Verwaltungsangestellte in der Polizeiinspektion
+- [[Giles Coady]] (53) · Erster Polizeihauptkommissar, Stellvertreter und Leiter der Führungsgruppe
+- [[Johannes Doucet]] (60) · Polizeihauptkommissar, Leiter der Verkehrspolizei
+- [[Amaury Dunbar]] (36) · Polizeioberkommissar im Außenposten Candlewick
 - [[Werner G. Fahr]] (54) · Bezirksbeamter der Polizeiinspektion
+- [[Fabio Grant]] (44) · Dienstgruppenleiter B
 - [[Josée Harrison]] (57) · Leitung
+- [[Thorne Johnstone]] (51) · Dienstgruppenleiter D
+- [[Mara Kennedy]] (48) · Dienstgruppenleiterin A
 - [[Ailsa Kowalczyk]] (32) · Polizeikommissarin im Streifendienst
+- [[Gustav McAllister]] (60) · Polizeihauptmeister, Leiter des Außenpostens Candlewick
+- [[Josiane McInnes]] (57) · Kriminalhauptkommissarin, Leiterin der Kriminalpolizei
+- [[Stéphane Morel]] (50) · Kriminalbeamter
+- [[Kate Probert]] (40) · Dienstgruppenleiterin C
 
 ## Fundstellen
 - [[Viertelband_Nord]]
@@ -73,6 +84,10 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
   - [[Organisationsband_Polizei#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Polizei#1848 bis 1947 · Die Stadtwache]]
   - [[Organisationsband_Polizei#1947 bis heute · Die Polizeiinspektion]]
+  - [[Organisationsband_Polizei#Leitung]]
+  - [[Organisationsband_Polizei#Die fünf Dienstgruppen]]
+  - [[Organisationsband_Polizei#Tagdienst]]
+  - [[Organisationsband_Polizei#Außenposten Candlewick]]
 - [[Organisationsband_Rettungsdienst]]
   - [[Organisationsband_Rettungsdienst#13 · Verhältnis zu anderen Organisationen]]
 - [[Organisationsband_Stadtverwaltung]]

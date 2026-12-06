@@ -95,3 +95,64 @@ Für Ordnung im Tal haben immer andere gesorgt: die Säumer auf dem Weg, der Fü
 **Heute.** Die Ställe im Hof sind die Fahrzeughalle, und die blaue Laterne brennt jede Nacht.
 
 > **Was das bedeutet:** Die Polizei des Tals ist jünger als ihr Amt. Die Säumer, die Burgmannen, die Bürger auf der Mauer und die Stadtwache haben alle dieselbe Aufgabe gehabt; geblieben sind der Rote Turm, die Tore, die Mostynstraße und das Haus mit der blauen Laterne.
+
+---
+
+## 3 · Struktur *(Entwurf)*
+
+> **Zuschnitt.** Die Inspektion hat eine Leitung, fünf Dienstgruppen im Wach- und Streifendienst und daneben die Bereiche im Tagdienst: Bezirksdienst, Kriminalpolizei, Verkehrspolizei, Führungsgruppe und Verwaltung. Der Außenposten Candlewick gehört zum Bezirksdienst.
+
+### Gliederung
+
+| Bereich | Aufgabe | Stärke | Leitung |
+|---|---|---|---|
+| **Leitung** | Leitung der Inspektion und Vertretung | 2 | Josée Harrison, Giles Coady |
+| **Wach- und Streifendienst** | fünf Dienstgruppen rund um die Uhr: Wache, Notrufe, Streifen in Stadt und Dörfern | 65 (5 × 13) | je eine Dienstgruppenleitung |
+| **Bezirksdienst** | feste Bezirksbeamte für die Viertel und Dörfer, Außenposten Candlewick | 8 | Werner G. Fahr |
+| **Kriminalpolizei** | Ermittlungen: Einbruch, Betrug, Gewalt, Unglücke mit Todesfolge, Spurensicherung | 14 | Josiane McInnes |
+| **Verkehrspolizei** | Verkehrsunfälle, Kontrollen, Pässe, Rennstrecke, Schulwege | 8 | Johannes Doucet |
+| **Führungsgruppe** | Einsatzplanung für Spieltage, Feste und Rennen, Lage und Statistik | 6 | Giles Coady |
+| **Verwaltung** | Personal, Akten, Geschäftszimmer, Fahrzeuge und Gerät | 7 | Uta Brandt |
+| **Summe** | | **110** | |
+
+### Leitung
+
+**Josée Harrison (57), Leiterin der Polizeiinspektion** — Kapitel 1.
+
+**Giles Coady (53), Erster Polizeihauptkommissar, Stellvertreter und Leiter der Führungsgruppe** — plant jedes Jahr die Einsatzpläne für das Derby der Pässe und den Weihnachtsmarkt an derselben Pinnwand und hängt die alten nie ab. *(Entwurf)*
+
+### Die fünf Dienstgruppen
+
+Die Dienstgruppen A bis E wechseln im Schichtdienst; jede hat eine Dienstgruppenleitung im Rang einer Polizeihauptkommissarin oder eines Polizeihauptkommissars und dreizehn Beamtinnen und Beamte.
+
+**Mara Kennedy (48), Dienstgruppenleiterin A** — kocht in jeder Nachtschicht um drei Uhr eine große Kanne Tee für die Wache und alle, die gerade hereinkommen. *(Entwurf)*
+
+**Fabio Grant (44), Dienstgruppenleiter B** — fährt im Winter jede Streife zuerst die Passstraße hinauf, bevor er die Schneeketten wieder abnimmt. *(Entwurf)*
+
+**Kate Probert (40), Dienstgruppenleiterin C** — führt die Dienstgruppe, in der Ailsa Kowalczyk Streife fährt. *(Entwurf)*
+
+**Thorne Johnstone (51), Dienstgruppenleiter D** — hat in dreißig Jahren jede Silvesternacht im Dienst verbracht und will es so. *(Entwurf)*
+
+**Kirrily Boyd (46), Dienstgruppenleiterin E** — kennt die Kennzeichen der Stammgäste auf dem Parkplatz an der Arena auswendig. *(Entwurf)*
+
+### Tagdienst
+
+**Werner G. Fahr (54), Bezirksbeamter** — leitet den Bezirksdienst (Buch der Menschen Firbrook).
+
+**Josiane McInnes (57), Kriminalhauptkommissarin, Leiterin der Kriminalpolizei** — hat die Akte zum Brand an der Rennstrecke von 1970 auf ihrem Schreibtisch und liest sie jeden Herbst noch einmal. *(Entwurf)*
+
+**Stéphane Morel (50), Kriminalbeamter** — Kriminalpolizei (Buch der Menschen Firbrook).
+
+**Johannes Doucet (60), Polizeihauptkommissar, Leiter der Verkehrspolizei** — steht an jedem ersten Schultag selbst am Zebrastreifen vor der Grundschule Unterstadt. *(Entwurf)*
+
+**Uta Brandt (59), Verwaltungsangestellte** — leitet die Verwaltung (Buch der Menschen Firbrook).
+
+### Außenposten Candlewick
+
+Zwei Beamte des Bezirksdienstes sitzen in Candlewick und betreuen das Dorf, die Höfe am Hang und die Passstraße. Im Dorf heißt der Leiter des Postens nur **der Sheriff**.
+
+**Gustav McAllister (60), Polizeihauptmeister, Leiter des Außenpostens Candlewick** — der Sheriff; wohnt seit zwanzig Jahren über dem Posten und hat den Schlüssel zu fast jeder Scheune im Dorf. *(Entwurf)*
+
+**Amaury Dunbar (36), Polizeioberkommissar im Außenposten Candlewick** — fährt im Winter mit dem Schneemobil zu den Höfen, wenn die Straße zu ist. *(Entwurf)*
+
+> **Was das bedeutet:** Rund um die Uhr sind dreizehn Beamte einer Dienstgruppe für das ganze Tal da; was länger dauert, übernehmen Kriminalpolizei, Verkehrspolizei und Bezirksdienst am Tag. In Candlewick ist die Polizei ein Gesicht.

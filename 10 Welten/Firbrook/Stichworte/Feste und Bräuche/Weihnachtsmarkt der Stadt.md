@@ -50,6 +50,8 @@ Weihnachtsmarkt der Stadt
   - [[Fuhrparkdokument_Stadtwerke#SW 35 · Saugkehrmaschine, elektrisch · Bauhof]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#Wiederkehrende Termine]]
+- [[Organisationsband_Polizei]]
+  - [[Organisationsband_Polizei#Leitung]]
 - [[Organisationsband_Rettungsdienst]]
   - [[Organisationsband_Rettungsdienst#Profile]]
   - [[Organisationsband_Rettungsdienst#Sonderfälle]]

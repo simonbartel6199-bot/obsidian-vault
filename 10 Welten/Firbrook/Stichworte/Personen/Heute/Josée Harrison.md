@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - fährt einmal im Monat selbst eine Nachtschicht im Streifenwagen mit, damit sie weiß, wie das Tal nachts klingt
+- Kapitel 1
 
 ## Verbunden mit
 - [[Polizeiinspektion]]
@@ -26,3 +27,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Organisationsband_Polizei#1 · Überblick, Träger und Finanzierung]]
 - [[Organisationsband_Polizei#1 · Überblick, Träger und Finanzierung]]
+- [[Organisationsband_Polizei#Leitung]]

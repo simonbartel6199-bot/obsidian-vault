@@ -8400,6 +8400,216 @@
   "art": "prosa"
  },
  {
+  "name": "Josée Harrison",
+  "alter": 57,
+  "rolle": "Leiterin der Polizeiinspektion",
+  "text": "Kapitel 1.",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Leitung",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "3 · Struktur *(Entwurf)*",
+   "Leitung"
+  ],
+  "zeile": 120,
+  "art": "prosa"
+ },
+ {
+  "name": "Giles Coady",
+  "alter": 53,
+  "rolle": "Erster Polizeihauptkommissar, Stellvertreter und Leiter der Führungsgruppe",
+  "text": "plant jedes Jahr die Einsatzpläne für das Derby der Pässe und den Weihnachtsmarkt an derselben Pinnwand und hängt die alten nie ab. *(Entwurf)*",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Leitung",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "3 · Struktur *(Entwurf)*",
+   "Leitung"
+  ],
+  "zeile": 122,
+  "art": "prosa"
+ },
+ {
+  "name": "Mara Kennedy",
+  "alter": 48,
+  "rolle": "Dienstgruppenleiterin A",
+  "text": "kocht in jeder Nachtschicht um drei Uhr eine große Kanne Tee für die Wache und alle, die gerade hereinkommen. *(Entwurf)*",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Die fünf Dienstgruppen",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "3 · Struktur *(Entwurf)*",
+   "Die fünf Dienstgruppen"
+  ],
+  "zeile": 128,
+  "art": "prosa"
+ },
+ {
+  "name": "Fabio Grant",
+  "alter": 44,
+  "rolle": "Dienstgruppenleiter B",
+  "text": "fährt im Winter jede Streife zuerst die Passstraße hinauf, bevor er die Schneeketten wieder abnimmt. *(Entwurf)*",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Die fünf Dienstgruppen",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "3 · Struktur *(Entwurf)*",
+   "Die fünf Dienstgruppen"
+  ],
+  "zeile": 130,
+  "art": "prosa"
+ },
+ {
+  "name": "Kate Probert",
+  "alter": 40,
+  "rolle": "Dienstgruppenleiterin C",
+  "text": "führt die Dienstgruppe, in der Ailsa Kowalczyk Streife fährt. *(Entwurf)*",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Die fünf Dienstgruppen",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "3 · Struktur *(Entwurf)*",
+   "Die fünf Dienstgruppen"
+  ],
+  "zeile": 132,
+  "art": "prosa"
+ },
+ {
+  "name": "Thorne Johnstone",
+  "alter": 51,
+  "rolle": "Dienstgruppenleiter D",
+  "text": "hat in dreißig Jahren jede Silvesternacht im Dienst verbracht und will es so. *(Entwurf)*",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Die fünf Dienstgruppen",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "3 · Struktur *(Entwurf)*",
+   "Die fünf Dienstgruppen"
+  ],
+  "zeile": 134,
+  "art": "prosa"
+ },
+ {
+  "name": "Kirrily Boyd",
+  "alter": 46,
+  "rolle": "Dienstgruppenleiterin E",
+  "text": "kennt die Kennzeichen der Stammgäste auf dem Parkplatz an der Arena auswendig. *(Entwurf)*",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Die fünf Dienstgruppen",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "3 · Struktur *(Entwurf)*",
+   "Die fünf Dienstgruppen"
+  ],
+  "zeile": 136,
+  "art": "prosa"
+ },
+ {
+  "name": "Werner G. Fahr",
+  "alter": 54,
+  "rolle": "Bezirksbeamter",
+  "text": "leitet den Bezirksdienst (Buch der Menschen Firbrook).",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Tagdienst",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "3 · Struktur *(Entwurf)*",
+   "Tagdienst"
+  ],
+  "zeile": 140,
+  "art": "prosa"
+ },
+ {
+  "name": "Josiane McInnes",
+  "alter": 57,
+  "rolle": "Kriminalhauptkommissarin, Leiterin der Kriminalpolizei",
+  "text": "hat die Akte zum Brand an der Rennstrecke von 1970 auf ihrem Schreibtisch und liest sie jeden Herbst noch einmal. *(Entwurf)*",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Tagdienst",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "3 · Struktur *(Entwurf)*",
+   "Tagdienst"
+  ],
+  "zeile": 142,
+  "art": "prosa"
+ },
+ {
+  "name": "Stéphane Morel",
+  "alter": 50,
+  "rolle": "Kriminalbeamter",
+  "text": "Kriminalpolizei (Buch der Menschen Firbrook).",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Tagdienst",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "3 · Struktur *(Entwurf)*",
+   "Tagdienst"
+  ],
+  "zeile": 144,
+  "art": "prosa"
+ },
+ {
+  "name": "Johannes Doucet",
+  "alter": 60,
+  "rolle": "Polizeihauptkommissar, Leiter der Verkehrspolizei",
+  "text": "steht an jedem ersten Schultag selbst am Zebrastreifen vor der Grundschule Unterstadt. *(Entwurf)*",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Tagdienst",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "3 · Struktur *(Entwurf)*",
+   "Tagdienst"
+  ],
+  "zeile": 146,
+  "art": "prosa"
+ },
+ {
+  "name": "Uta Brandt",
+  "alter": 59,
+  "rolle": "Verwaltungsangestellte",
+  "text": "leitet die Verwaltung (Buch der Menschen Firbrook).",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Tagdienst",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "3 · Struktur *(Entwurf)*",
+   "Tagdienst"
+  ],
+  "zeile": 148,
+  "art": "prosa"
+ },
+ {
+  "name": "Gustav McAllister",
+  "alter": 60,
+  "rolle": "Polizeihauptmeister, Leiter des Außenpostens Candlewick",
+  "text": "der Sheriff; wohnt seit zwanzig Jahren über dem Posten und hat den Schlüssel zu fast jeder Scheune im Dorf. *(Entwurf)*",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Außenposten Candlewick",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "3 · Struktur *(Entwurf)*",
+   "Außenposten Candlewick"
+  ],
+  "zeile": 154,
+  "art": "prosa"
+ },
+ {
+  "name": "Amaury Dunbar",
+  "alter": 36,
+  "rolle": "Polizeioberkommissar im Außenposten Candlewick",
+  "text": "fährt im Winter mit dem Schneemobil zu den Höfen, wenn die Straße zu ist. *(Entwurf)*",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Außenposten Candlewick",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "3 · Struktur *(Entwurf)*",
+   "Außenposten Candlewick"
+  ],
+  "zeile": 156,
+  "art": "prosa"
+ },
+ {
   "name": "Gwendolyn Harcourt",
   "alter": 52,
   "rolle": "Leitung Rettungsdienst",

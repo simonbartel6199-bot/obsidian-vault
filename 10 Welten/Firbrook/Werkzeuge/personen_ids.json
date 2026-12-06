@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1142,
+ "naechste": 1152,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -9273,7 +9273,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Uta Brandt.md",
    "geburtsjahr": 1967,
    "zeit": null,
-   "rolle": "Verwaltungsangestellte in der Polizeiinspektion; An der Ategnatastraße",
+   "rolle": "Verwaltungsangestellte in der Polizeiinspektion; Verwaltungsangestellte; An der Ategnatastraße",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -9344,7 +9344,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Werner G. Fahr.md",
    "geburtsjahr": 1972,
    "zeit": null,
-   "rolle": "Bezirksbeamter der Polizeiinspektion",
+   "rolle": "Bezirksbeamter der Polizeiinspektion; Bezirksbeamter",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -11423,6 +11423,106 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Kriminalhauptkommissarin Cordula Fitzpatrick leitet die Ermittlungen."
+  },
+  {
+   "id": "FB-P-01142",
+   "seit": "2026-12-06",
+   "name": "Giles Coady",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Giles Coady.md",
+   "geburtsjahr": 1973,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Erster Polizeihauptkommissar, Stellvertreter und Leiter der Führungsgruppe"
+  },
+  {
+   "id": "FB-P-01143",
+   "seit": "2026-12-06",
+   "name": "Mara Kennedy",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Mara Kennedy.md",
+   "geburtsjahr": 1978,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Dienstgruppenleiterin A"
+  },
+  {
+   "id": "FB-P-01144",
+   "seit": "2026-12-06",
+   "name": "Fabio Grant",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Fabio Grant.md",
+   "geburtsjahr": 1982,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Dienstgruppenleiter B"
+  },
+  {
+   "id": "FB-P-01145",
+   "seit": "2026-12-06",
+   "name": "Kate Probert",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Kate Probert.md",
+   "geburtsjahr": 1986,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Dienstgruppenleiterin C"
+  },
+  {
+   "id": "FB-P-01146",
+   "seit": "2026-12-06",
+   "name": "Thorne Johnstone",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Thorne Johnstone.md",
+   "geburtsjahr": 1975,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Dienstgruppenleiter D"
+  },
+  {
+   "id": "FB-P-01147",
+   "seit": "2026-12-06",
+   "name": "Kirrily Boyd",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Kirrily Boyd.md",
+   "geburtsjahr": 1980,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Dienstgruppenleiterin E"
+  },
+  {
+   "id": "FB-P-01148",
+   "seit": "2026-12-06",
+   "name": "Josiane McInnes",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Josiane McInnes.md",
+   "geburtsjahr": 1969,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kriminalhauptkommissarin, Leiterin der Kriminalpolizei"
+  },
+  {
+   "id": "FB-P-01149",
+   "seit": "2026-12-06",
+   "name": "Johannes Doucet",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Johannes Doucet.md",
+   "geburtsjahr": 1966,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Polizeihauptkommissar, Leiter der Verkehrspolizei"
+  },
+  {
+   "id": "FB-P-01150",
+   "seit": "2026-12-06",
+   "name": "Gustav McAllister",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gustav McAllister.md",
+   "geburtsjahr": 1966,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Polizeihauptmeister, Leiter des Außenpostens Candlewick"
+  },
+  {
+   "id": "FB-P-01151",
+   "seit": "2026-12-06",
+   "name": "Amaury Dunbar",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Amaury Dunbar.md",
+   "geburtsjahr": 1990,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Polizeioberkommissar im Außenposten Candlewick"
   }
  ],
  "weltjahr": 2026,

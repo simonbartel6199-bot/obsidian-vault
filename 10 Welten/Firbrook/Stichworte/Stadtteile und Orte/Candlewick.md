@@ -55,6 +55,8 @@ Candlewick wurde von den Enkeln der Ausgewanderten von 1817 gegründet, hoch obe
   - [[Gebaeudefuehrer#BS-01 · Candlewick am Miner's Lake · E]]
 - [[Ligenband]]
   - [[Ligenband#Rivale und Fanfreundschaft des Candlewick HC]]
+- [[Organisationsband_Polizei]]
+  - [[Organisationsband_Polizei#Außenposten Candlewick]]
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#Zu Candlewick: Verwandtschaft]]
 - [[Stadtbuch]]

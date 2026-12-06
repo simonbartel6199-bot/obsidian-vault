@@ -6,8 +6,8 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00871"]
 alter: 50
 viertel: ["[[Unterstadt]]"]
-organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
+organisation: ["[[Polizeiinspektion]]"]
+quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Polizei", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Stéphane Morel
@@ -15,15 +15,17 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-50 Jahre · Kriminalbeamter · An der Ategnatastraße · Unterstadt
+50 Jahre · Kriminalbeamter · An der Ategnatastraße · Unterstadt, Polizeiinspektion
 
 ## Stichworte
 - arbeitet in der Kriminalpolizei der Inspektion an Einbrüchen, Betrug und den seltenen ernsten Fällen im Tal
 - Spielt in seiner Freizeit Handball in der Altherrenmannschaft und verliert ungern
+- Kriminalpolizei (Buch der Menschen Firbrook)
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Ailsa Kowalczyk]] · [[Uta Brandt]] · [[Werner G. Fahr]] · [[Ategnatastraße]]
+- [[Unterstadt]] · [[Polizeiinspektion]] · [[Ailsa Kowalczyk]] · [[Uta Brandt]] · [[Werner G. Fahr]] · [[Ategnatastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
+- [[Organisationsband_Polizei#Tagdienst]]
 - [[Viertelband_Nord#13 · Menschen]]
