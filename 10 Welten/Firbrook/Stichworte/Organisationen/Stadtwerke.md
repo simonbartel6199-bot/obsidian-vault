@@ -20,7 +20,7 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - 223 Stellen
 - 52 Fahrzeuge
 - Lawinendienst des Bauhofs
-- Leitwarte im Heizkraftwerk
+- Netzleitstelle im Heizkraftwerk
 - Stadtwerke mit Wasser, Strom und Fernwärme (Themenband Infrastruktur, vorgemerkt)
 - Träger von allem sind die Stadtwerke
 - Müllabfuhr der Stadtwerke, Wertstoffhof an der Sveinssonstraße
@@ -31,13 +31,14 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 ## Verbunden mit
 - [[Stadtverwaltung Firbrook]] · [[Firbrooker Verkehrsbetriebe]] · [[Kirchacker]] · [[Gwenaëlle McCarthy]] · [[Lars Krismes]] · [[Barnabas Maguire]] · [[Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt]] · [[Polizeiinspektion]] · [[Glenhaven]] · [[Neelville]] · [[Candlewick]] · [[Sveinssonstraße]] · [[Isabeaustraße]] · [[Weihnachtsessen der Stadtwerke]] · [[Clarisse Parent]] · [[Maelwyn Vallée]]
 
-## Personen (31)
+## Personen (36)
 - [[Tanja Arndt]] (52) · Fahrerin beim Bauhof
 - [[Carlotta Babineau]] (58) · Kundenservice der Stadtwerke
 - [[Mona Berger]] (43) · Fachkraft in der Kläranlage der Stadtwerke
-- [[Maëlle Le Bihan]] (26) · Gruppenführerin. Seit 2016 dabei, 10 Jahre, mit 16 nach einem Tag der offenen Tür, Stufe 1, AL·EX 015; Brandmeisterin, Motorkettensäge, Fachberaterin Strom und Energie
+- [[Maëlle Le Bihan]] (26) · Netze
 - [[Fionn Byrne]] (21) · Netze
 - [[Abel Carpentier]] (46) · Leitung Entsorgung
+- [[Ivy Cormier]] (49) · Bauhof
 - [[Damaris Desmarais]] (44) · Leitung Erzeugung
 - [[Jory Douglas]] (58) · Leitung des kaufmännischen Bereichs und Stellvertretung der Geschäftsführung
 - [[Tiernan Emerson]] (25) · Winterdienst im Bauhof der Stadtwerke
@@ -45,6 +46,7 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - [[Lenny Gerlach]] (31) · Elektriker bei den Stadtwerken
 - [[Aengus Hackett]] (64) · Winterdienst im Bauhof der Stadtwerke
 - [[Ina James]] (50) · Leitung Netze
+- [[Jarek Kowalczyk]] (25) · Bauhof
 - [[Lars Krismes]] (38) · Lichtertechniker der Stadtwerke
 - [[Cedrik Laflamme]] (36) · Lader bei der Müllabfuhr der Stadtwerke
 - [[Matthieu Leroux]] (33) · Ingenieur bei den Stadtwerken
@@ -54,6 +56,8 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - [[Seth McNeil]] (81) · im Ruhestand
 - [[Aliza Le Meur]] (31) · Kehrmaschinenfahrerin im Bauhof der Stadtwerke
 - [[Giles Nicholas]] (51) · Kranladerfahrer der Stadtwerke
+- [[Freya Nilsson]] (28) · Bauhof
+- [[Rhys Okafor]] (45) · Erzeugung
 - [[Ruadhar Pierre]] (51) · Schichtleiter im Heizkraftwerk der Stadtwerke
 - [[Aline Pothier]] (41) · Leitung Abwasser
 - [[Brian Power]] (54) · Leitung Bauhof
@@ -61,6 +65,7 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - [[Ciara Ramos]] (43) · Wertstoffhof der Stadtwerke
 - [[Brett Rowe]] (43) · Elektriker bei den Stadtwerken
 - [[Damhnait Spencer]] (43) · Unimog-Fahrerin im Bauhof der Stadtwerke
+- [[Hana Tanaka]] (30) · Erzeugung
 - [[Floyd Wahl]] (36) · Kanalarbeiter der Stadtwerke
 - [[Coilín Wheeler]] (36) · Müllwerker der Stadtwerke
 

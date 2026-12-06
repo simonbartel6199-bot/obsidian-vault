@@ -3632,7 +3632,7 @@
   "name": "Coilín Wheeler",
   "alter": 36,
   "rolle": "Müllwerker der Stadtwerke",
-  "text": "fährt den kleinen Hecklader durch die Gassen von Altstadt und Neustadt und kennt jede Hofeinfahrt so genau, dass er rückwärts um Ecken kommt, an denen andere aussteigen.",
+  "text": "fährt den kleinen Hecklader durch die Gassen der Altstadt *(Entwurf)* und kennt jede Hofeinfahrt so genau, dass er rückwärts um Ecken kommt, an denen andere aussteigen.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Bei den Stadtwerken",
   "kopf": [
@@ -9481,7 +9481,7 @@
   "name": "Damaris Desmarais",
   "alter": 44,
   "rolle": "Leitung Erzeugung",
-  "text": "bringt jeden Morgen vor dem Schichtwechsel eine Thermoskanne Tee in die Leitwarte des Heizkraftwerks, für die Nachtschicht.",
+  "text": "bringt jeden Morgen vor dem Schichtwechsel eine Thermoskanne Tee in die Netzleitstelle im Heizkraftwerk, für die Nachtschicht.",
   "band": "Organisationsband_Stadtwerke",
   "abschnitt": "Führung und Vertretung",
   "kopf": [
@@ -9526,7 +9526,7 @@
   "name": "Brian Power",
   "alter": 54,
   "rolle": "Leitung Bauhof",
-  "text": "fährt beim ersten Schnee selbst den ersten Pflug durch die Altstadt, immer um vier Uhr morgens.",
+  "text": "fährt beim ersten Schnee selbst den ersten Pflug, die Zufahrt zum Krankenhaus, immer um vier Uhr morgens *(Entwurf)*.",
   "band": "Organisationsband_Stadtwerke",
   "abschnitt": "Führung und Vertretung",
   "kopf": [
@@ -9678,6 +9678,20 @@
   "art": "tabelle"
  },
  {
+  "name": "Maëlle Le Bihan",
+  "alter": 26,
+  "rolle": "Netze",
+  "text": "Elektrikerin *(Entwurf)* · Personenband Feuerwehr",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 198,
+  "art": "tabelle"
+ },
+ {
   "name": "Damaris Desmarais",
   "alter": 44,
   "rolle": "Erzeugung",
@@ -9688,7 +9702,7 @@
    "Organisationsband Stadtwerke Firbrook",
    "6 · Personal"
   ],
-  "zeile": 198,
+  "zeile": 199,
   "art": "tabelle"
  },
  {
@@ -9702,7 +9716,35 @@
    "Organisationsband Stadtwerke Firbrook",
    "6 · Personal"
   ],
-  "zeile": 199,
+  "zeile": 200,
+  "art": "tabelle"
+ },
+ {
+  "name": "Rhys Okafor",
+  "alter": 45,
+  "rolle": "Erzeugung",
+  "text": "Schichtleiter in der Netzleitstelle *(Entwurf)* · Personenband Feuerwehr",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 201,
+  "art": "tabelle"
+ },
+ {
+  "name": "Hana Tanaka",
+  "alter": 30,
+  "rolle": "Erzeugung",
+  "text": "Chemielaborantin im Wasserlabor *(Entwurf)* · Personenband Feuerwehr",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 202,
   "art": "tabelle"
  },
  {
@@ -9716,7 +9758,7 @@
    "Organisationsband Stadtwerke Firbrook",
    "6 · Personal"
   ],
-  "zeile": 200,
+  "zeile": 203,
   "art": "tabelle"
  },
  {
@@ -9730,7 +9772,7 @@
    "Organisationsband Stadtwerke Firbrook",
    "6 · Personal"
   ],
-  "zeile": 201,
+  "zeile": 204,
   "art": "tabelle"
  },
  {
@@ -9744,7 +9786,7 @@
    "Organisationsband Stadtwerke Firbrook",
    "6 · Personal"
   ],
-  "zeile": 202,
+  "zeile": 205,
   "art": "tabelle"
  },
  {
@@ -9758,7 +9800,7 @@
    "Organisationsband Stadtwerke Firbrook",
    "6 · Personal"
   ],
-  "zeile": 203,
+  "zeile": 206,
   "art": "tabelle"
  },
  {
@@ -9772,7 +9814,7 @@
    "Organisationsband Stadtwerke Firbrook",
    "6 · Personal"
   ],
-  "zeile": 204,
+  "zeile": 207,
   "art": "tabelle"
  },
  {
@@ -9786,7 +9828,7 @@
    "Organisationsband Stadtwerke Firbrook",
    "6 · Personal"
   ],
-  "zeile": 205,
+  "zeile": 208,
   "art": "tabelle"
  },
  {
@@ -9800,7 +9842,7 @@
    "Organisationsband Stadtwerke Firbrook",
    "6 · Personal"
   ],
-  "zeile": 206,
+  "zeile": 209,
   "art": "tabelle"
  },
  {
@@ -9814,7 +9856,7 @@
    "Organisationsband Stadtwerke Firbrook",
    "6 · Personal"
   ],
-  "zeile": 207,
+  "zeile": 210,
   "art": "tabelle"
  },
  {
@@ -9828,7 +9870,7 @@
    "Organisationsband Stadtwerke Firbrook",
    "6 · Personal"
   ],
-  "zeile": 208,
+  "zeile": 211,
   "art": "tabelle"
  },
  {
@@ -9842,7 +9884,49 @@
    "Organisationsband Stadtwerke Firbrook",
    "6 · Personal"
   ],
-  "zeile": 209,
+  "zeile": 212,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ivy Cormier",
+  "alter": 49,
+  "rolle": "Bauhof",
+  "text": "Leitung der Disposition *(Entwurf)* · Personenband Feuerwehr",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 213,
+  "art": "tabelle"
+ },
+ {
+  "name": "Freya Nilsson",
+  "alter": 28,
+  "rolle": "Bauhof",
+  "text": "Gärtnerin *(Entwurf)* · Personenband Feuerwehr",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 214,
+  "art": "tabelle"
+ },
+ {
+  "name": "Jarek Kowalczyk",
+  "alter": 25,
+  "rolle": "Bauhof",
+  "text": "Lagerist *(Entwurf)* · Personenband Feuerwehr",
+  "band": "Organisationsband_Stadtwerke",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtwerke Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 215,
   "art": "tabelle"
  },
  {
@@ -9856,7 +9940,7 @@
    "Organisationsband Stadtwerke Firbrook",
    "6 · Personal"
   ],
-  "zeile": 210,
+  "zeile": 216,
   "art": "tabelle"
  },
  {
@@ -9870,7 +9954,7 @@
    "Organisationsband Stadtwerke Firbrook",
    "6 · Personal"
   ],
-  "zeile": 211,
+  "zeile": 217,
   "art": "tabelle"
  },
  {
@@ -9884,7 +9968,7 @@
    "Organisationsband Stadtwerke Firbrook",
    "6 · Personal"
   ],
-  "zeile": 212,
+  "zeile": 218,
   "art": "tabelle"
  },
  {
@@ -9898,7 +9982,7 @@
    "Organisationsband Stadtwerke Firbrook",
    "6 · Personal"
   ],
-  "zeile": 213,
+  "zeile": 219,
   "art": "tabelle"
  },
  {
@@ -9912,7 +9996,7 @@
    "Organisationsband Stadtwerke Firbrook",
    "6 · Personal"
   ],
-  "zeile": 214,
+  "zeile": 220,
   "art": "tabelle"
  },
  {
@@ -9926,7 +10010,7 @@
    "Organisationsband Stadtwerke Firbrook",
    "6 · Personal"
   ],
-  "zeile": 215,
+  "zeile": 221,
   "art": "tabelle"
  },
  {
@@ -9940,7 +10024,7 @@
    "Organisationsband Stadtwerke Firbrook",
    "6 · Personal"
   ],
-  "zeile": 216,
+  "zeile": 222,
   "art": "tabelle"
  },
  {
@@ -9954,7 +10038,7 @@
    "Organisationsband Stadtwerke Firbrook",
    "6 · Personal"
   ],
-  "zeile": 217,
+  "zeile": 223,
   "art": "tabelle"
  },
  {

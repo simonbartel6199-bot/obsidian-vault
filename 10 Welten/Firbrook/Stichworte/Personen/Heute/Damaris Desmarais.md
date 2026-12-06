@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 44 Jahre · Leitung Erzeugung · Erzeugung · Stadtwerke
 
 ## Stichworte
-- bringt jeden Morgen vor dem Schichtwechsel eine Thermoskanne Tee in die Leitwarte des Heizkraftwerks, für die Nachtschicht
+- bringt jeden Morgen vor dem Schichtwechsel eine Thermoskanne Tee in die Netzleitstelle im Heizkraftwerk, für die Nachtschicht
 - Leitung
 - Kap. 3
 

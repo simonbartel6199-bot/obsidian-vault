@@ -18,12 +18,12 @@ tags: [firbrook, stichwort, person, entwurf]
 54 Jahre · Leitung Bauhof · Bauhof · Stadtwerke
 
 ## Stichworte
-- fährt beim ersten Schnee selbst den ersten Pflug durch die Altstadt, immer um vier Uhr morgens
+- fährt beim ersten Schnee selbst den ersten Pflug, die Zufahrt zum Krankenhaus, immer um vier Uhr morgens *(Entwurf)*
 - Leitung
 - Kap. 3
 
 ## Verbunden mit
-- [[Stadtwerke]] · [[Neustadt]]
+- [[Stadtwerke]]
 
 ## Fundstellen
 - [[Organisationsband_Stadtwerke#Führung und Vertretung]]

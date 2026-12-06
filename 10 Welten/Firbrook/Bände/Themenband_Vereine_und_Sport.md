@@ -26,7 +26,7 @@
 |---|---|
 | **Profivereine** | drei: **Firbrook Athletic 1900** (Fußball, NFL, rund 9.000 Mitglieder), **Firbrook HK** (Handball, Frauen und Männer in der NHL, rund 2.500), **Candlewick HC** (Eishockey, MLH, rund 4.000) |
 | **Sportvereine** | neun: TV Firbrook 1848 (rund 2.400), FC Klosterbrunn (rund 350), SC Firbrook (rund 900), Firbrook Curling Club (rund 120), Ruderclub Firwater (rund 180), Bergsteigerverein Firbrook (rund 1.100), Schachclub Firbrook (rund 70), Automobilclub Salzpass (rund 1.200), dazu der Laufclub Wiek als lose Gruppe (rund 60) |
-| **Mitglieder zusammen** | rund 21.900 in Profi- und Sportvereinen, mit Doppelmitgliedschaften; die Stadt hat rund 38.200 Einwohner (Stadtband) |
+| **Mitglieder zusammen** | rund 22.160 in Profi- und Sportvereinen *(Entwurf)*, mit Doppelmitgliedschaften; die Stadt hat rund 38.200 Einwohner (Stadtband) |
 | **Große Sportstätten** | Firwaterstadion (GF ST-41, rund 37.700 Plätze), Rosalie-Bouchard-Arena (GF ST-35) für Handball und Eishockey, Leichtathletik- und Breitensportstadion an der Ategnatastraße 31, Trainingszentrum von Firbrook Athletic (GF ST-64), Hallenbad und Freibad (GF ST-36), Rennstrecke (GF ST-44, 45.000 Zuschauer), Seilbahn und Skigebiet (GF ST-46) |
 | **Weitere Orte** | Dreifeldhalle und Sportplatz der MacCorquodale-Schulen (GF ST-27), Karseehütte (GF ST-50), Bootshaus an der Firwater, Kurparkteich, Rodelweg von der Mittel- zur Talstation, Eisbahn an der Rennstrecke |
 | **Ligen** | NFL (Fußball), NHL (Handball), MLH (Eishockey); die kleinen Vereine spielen in den Ligen des Vorlands |
@@ -268,7 +268,7 @@ Die Sportstätten stehen mit Bau und Maßen im Gebäudeführer oder im Stadtband
 
 Das Sportjahr nach Jahreszeiten, nur mit Terminen aus dem Terminregister. Tage und Uhrzeiten setzt erst der Terminkalender; hier steht der Rahmen, wie ihn das Register nennt.
 
-**Das ganze Jahr.** Die Saisons von Firbrook Athletic (Firwaterstadion), Firbrook HK und Candlewick HC (Rosalie-Bouchard-Arena); zweimal je Saison das Derby der Pässe gegen die Kilbrannan Rovers, zum Auswärtsspiel mit dem Lantern Express. Jede Woche: Lauftreff des Laufclubs Wiek donnerstags, Spielabend des Schachclubs donnerstags ab 19:00, Curling an zwei Abenden.
+**Das ganze Jahr.** Die Saisons von Firbrook Athletic (Firwaterstadion), Firbrook HK (Frauen in der Rosalie-Bouchard-Arena, Männer in der Dreifeldhalle der MacCorquodale-Schulen) und Candlewick HC (Rosalie-Bouchard-Arena) *(Entwurf)*; zweimal je Saison das Derby der Pässe gegen die Kilbrannan Rovers, zum Auswärtsspiel mit dem Lantern Express. Jede Woche: Lauftreff des Laufclubs Wiek donnerstags, Spielabend des Schachclubs donnerstags ab 19:00, Curling an zwei Abenden.
 
 | Zeit | Termin | Ausrichter |
 |---|---|---|
@@ -310,13 +310,13 @@ Das Sportjahr nach Jahreszeiten, nur mit Terminen aus dem Terminregister. Tage u
 | letztes Heimspiel vor Weihnachten | Weihnachtsspiel im Christmas Jersey | Firbrook Athletic |
 | 31. Dezember | Silvesterlauf auf dem Bootsweg | Laufclub Wiek |
 
-**Was das bedeutet:** Die drei Profisaisons laufen vom Spätsommer bis ins Frühjahr, Eishockey mit den Play-offs bis in den April, Handball bis in den Juni; im Winter kommen Schnee und Eis dazu. Im Sommer ruhen die Profis, und der Sport gehört den kleinen Vereinen, den Bergen und der Rennstrecke.
+**Was das bedeutet:** Die drei Profisaisons laufen vom Spätsommer bis ins Frühjahr, Eishockey mit den Play-offs von Mitte März bis Anfang Mai *(Entwurf)*, Handball bis in den Juni; im Winter kommen Schnee und Eis dazu. Im Sommer ruhen die Profis, und der Sport gehört den kleinen Vereinen, den Bergen und der Rennstrecke.
 
 ## 8 · Was quer liegt
 
-**Die Vereine untereinander.** Die Vereine der Stadt hängen zusammen: Aus dem TV Firbrook 1848 gingen die Feuerwehr von 1862 und zur Hälfte der Fußballverein von 1900 hervor, der FC Klosterbrunn gründeten 1921 Arbeiter, die bei Athletic nicht unterkamen. Firbrook HK und Candlewick HC teilen sich die Arena, der Curling Club spielt in der Trainingshalle des Eishockeys. Beim ersten Heimspiel im Winter hält Athletic eine Schweigeminute für die Toten des Seilbahnunglücks von 1994, unter ihnen ein früherer Spieler.
+**Die Vereine untereinander.** Die Vereine der Stadt hängen zusammen: Aus dem TV Firbrook 1848 gingen die Feuerwehr von 1862 und zur Hälfte der Fußballverein von 1900 hervor, der FC Klosterbrunn gründeten 1921 Arbeiter, die bei Athletic nicht unterkamen. Die Frauen des Firbrook HK und der Candlewick HC teilen sich die Arena *(Entwurf)*, der Curling Club spielt in der Trainingshalle des Eishockeys. Beim ersten Heimspiel im Winter hält Athletic eine Schweigeminute für die Toten des Seilbahnunglücks von 1994, unter ihnen ein früherer Spieler.
 
-**Wer sich was teilt.** Die Halle der MacCorquodale-Schulen nutzen Schulsport, TV, Handballjugend und Ruderclub. Die Firwater teilen sich Ruderclub und Angelverein, das Gebirge Bergsteigerverein, Skigebiet und Nationalpark: Der Bergsteigerverein arbeitet eng mit Bergwacht und Nationalpark, das Skigebiet ist aus dem Nationalpark ausgenommen.
+**Wer sich was teilt.** Die Halle der MacCorquodale-Schulen nutzen Schulsport, TV, Männer und Jugend des Firbrook HK und Ruderclub *(Entwurf)*. Die Firwater teilen sich Ruderclub und Angelverein, das Gebirge Bergsteigerverein, Skigebiet und Nationalpark: Der Bergsteigerverein arbeitet eng mit Bergwacht und Nationalpark, das Skigebiet ist aus dem Nationalpark ausgenommen.
 
 **Überschneidungen mit anderen Bänden.**
 

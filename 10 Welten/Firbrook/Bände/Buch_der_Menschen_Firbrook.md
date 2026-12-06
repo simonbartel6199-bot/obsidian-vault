@@ -519,7 +519,7 @@ Ehlers und Blanchard wetten um die Erbsen, Bell zieht bei ihr die jungen Ahorne.
 
 *Betriebshof und Bauhof Am Betriebshof, Heizkraftwerk, Kläranlage, Wertstoffhof und die Wege dazwischen*
 
-**Coilín Wheeler (36), Müllwerker der Stadtwerke** — fährt den kleinen Hecklader durch die Gassen von Altstadt und Neustadt und kennt jede Hofeinfahrt so genau, dass er rückwärts um Ecken kommt, an denen andere aussteigen.
+**Coilín Wheeler (36), Müllwerker der Stadtwerke** — fährt den kleinen Hecklader durch die Gassen der Altstadt *(Entwurf)* und kennt jede Hofeinfahrt so genau, dass er rückwärts um Ecken kommt, an denen andere aussteigen.
 
 **Cedrik Laflamme (36), Lader bei der Müllabfuhr der Stadtwerke** — pfeift auf der Tour, und in der Neustadt wissen die Leute an seinem Lied, welcher Tag ist.
 

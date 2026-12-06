@@ -122,6 +122,7 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
   - [[Themenband_Vereine_und_Sport#Laufclub Wiek]]
   - [[Themenband_Vereine_und_Sport#Ruderclub Firwater]]
   - [[Themenband_Vereine_und_Sport#6 · Sportstätten]]
+  - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]
   - [[Themenband_Vereine_und_Sport#8 · Was quer liegt]]
   - [[Themenband_Vereine_und_Sport#9 · Wenn das Flutlicht angeht]]
 - [[Vereinsbuch_Eishockey]]

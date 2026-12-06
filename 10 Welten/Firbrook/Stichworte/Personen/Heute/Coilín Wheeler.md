@@ -18,11 +18,11 @@ tags: [firbrook, stichwort, person, entwurf]
 36 Jahre · Müllwerker der Stadtwerke · Entsorgung · Stadtwerke
 
 ## Stichworte
-- fährt den kleinen Hecklader durch die Gassen von Altstadt und Neustadt und kennt jede Hofeinfahrt so genau, dass er rückwärts um Ecken kommt, an denen andere aussteigen
+- fährt den kleinen Hecklader durch die Gassen der Altstadt *(Entwurf)* und kennt jede Hofeinfahrt so genau, dass er rückwärts um Ecken kommt, an denen andere aussteigen
 - Müllwerker, kleiner Hecklader
 
 ## Verbunden mit
-- [[Stadtwerke]] · [[Cedrik Laflamme]] · [[Ciara Ramos]] · [[Giles Nicholas]] · [[Tali McInnes]] · [[Neustadt]]
+- [[Stadtwerke]] · [[Cedrik Laflamme]] · [[Ciara Ramos]] · [[Giles Nicholas]] · [[Tali McInnes]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bei den Stadtwerken]]

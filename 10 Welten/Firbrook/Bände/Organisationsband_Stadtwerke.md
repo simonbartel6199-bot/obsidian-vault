@@ -81,16 +81,16 @@ Unter der Geschäftsführung stehen der **kaufmännische Bereich** und fünf **t
 |---|---|
 | **Kaufmännischer Bereich** | Kundenservice, Abrechnung, Einkauf und Lager, IT, Personal |
 | **Netze** | Strom, Fernwärme, Wasser, Straßenbeleuchtung mit Weihnachtsbeleuchtung |
-| **Erzeugung** | Heizkraftwerk, Wasserwerk, Wasserkraft am Mühlkanal |
+| **Erzeugung** | Heizkraftwerk mit der Netzleitstelle, Wasserwerk mit dem Wasserlabor, Wasserkraft am Mühlkanal *(Entwurf)* |
 | **Entsorgung** | Müllabfuhr, Wertstoffhof |
 | **Abwasser** | Kläranlage, Kanalnetz |
-| **Bauhof** | Straßen und Winterdienst, Grünpflege, Werkstatt |
+| **Bauhof** | Disposition, Straßen und Winterdienst, Grünpflege, Werkstatt, Lawinendienst *(Entwurf)* |
 
 ### Dienstformen
 
 - **Tagdienst** Montag bis Freitag in allen Bereichen.
-- **Schichtbetrieb** rund um die Uhr in der Leitwarte des Heizkraftwerks.
-- **Bereitschaft** rund um die Uhr in Netze, Erzeugung, Abwasser und Bauhof, je Bereich eine Person, die von zu Hause ausrückt.
+- **Schichtbetrieb** rund um die Uhr in der Netzleitstelle im Heizkraftwerk.
+- **Bereitschaft** rund um die Uhr in Netze, Erzeugung, Abwasser und Bauhof, je Bereich eine Person, bei den Netzen zwei, Netzmonteur und Rohrnetzmonteur, die von zu Hause ausrücken *(Entwurf)*.
 - **Winterdienst im Schichtdienst** von November bis März: Der Bauhof räumt und streut in zwei Schichten; bei Neuschnee rücken die ersten Fahrzeuge um vier Uhr aus.
 
 ### Führung und Vertretung
@@ -109,13 +109,13 @@ Unter der Geschäftsführung stehen der **kaufmännische Bereich** und fünf **t
 
 **Ina James (50), Leitung Netze** — kennt jede Trafostation im Tal; die grauen Stationskästen lässt sie von Schulklassen mit Tieren des Tals bemalen.
 
-**Damaris Desmarais (44), Leitung Erzeugung** — bringt jeden Morgen vor dem Schichtwechsel eine Thermoskanne Tee in die Leitwarte des Heizkraftwerks, für die Nachtschicht.
+**Damaris Desmarais (44), Leitung Erzeugung** — bringt jeden Morgen vor dem Schichtwechsel eine Thermoskanne Tee in die Netzleitstelle im Heizkraftwerk, für die Nachtschicht.
 
 **Abel Carpentier (46), Leitung Entsorgung** — fährt an Heiligabend die letzte Tour selbst mit und hängt an jede Tonne einen Strohstern.
 
 **Aline Pothier (41), Leitung Abwasser** — führt Schulklassen durch die Kläranlage und lässt sie am Ende ein Glas gereinigtes Wasser gegen das Licht halten.
 
-**Brian Power (54), Leitung Bauhof** — fährt beim ersten Schnee selbst den ersten Pflug durch die Altstadt, immer um vier Uhr morgens.
+**Brian Power (54), Leitung Bauhof** — fährt beim ersten Schnee selbst den ersten Pflug, die Zufahrt zum Krankenhaus, immer um vier Uhr morgens *(Entwurf)*.
 
 ### Stärken
 
@@ -134,13 +134,13 @@ Dazu kommen rund **15 Auszubildende**. Der Bauhof ist mit gut 1,5 Stellen je 1.0
 
 ## 4 · Standorte
 
-Alle Anlagen liegen außerhalb der bebauten Stadt, bis auf den Wasserturm in der Neustadt.
+Alle Anlagen liegen außerhalb der bebauten Stadt, bis auf den Wasserturm in der Neustadt und die kleinen Wasserkraftwerke am Mühlkanal *(Entwurf)*.
 
 | Standort | Adresse | Lage | Größe | Was dort ist | Verweis |
 |---|---|---|---|---|---|
 | **Betriebshof der Stadtwerke** | Am Betriebshof 4 | Außengebiet Ost, nördlich der Isabeaustraße, neben dem Straßenbahn-Betriebshof | ca. 120 × 100 m | Verwaltung, Kundenservice, Werkstätten und Lager der Netze, Fahrzeughallen, Garage der Müllabfuhr; der Müllwagen von 1952 | — |
 | **Bauhof** | Am Betriebshof 2 | daneben, östlich | ca. 160 × 110 m | Hallen für Winterdienst und Grünpflege, Werkstatt, **Splittlager** in einer offenen Halle | — |
-| **Heizkraftwerk** | Isabeaustraße 31 | Außengebiet Ost, zwischen den Betriebshöfen und dem Stadtrand, mit Anschlussgleis | wie im Gebäudeführer | Strom und Fernwärme, Leitwarte im Schichtbetrieb | GF ST-45 |
+| **Heizkraftwerk** | Isabeaustraße 31 | Außengebiet Ost, zwischen den Betriebshöfen und dem Stadtrand, mit Anschlussgleis | wie im Gebäudeführer | Strom und Fernwärme, Netzleitstelle im Schichtbetrieb | GF ST-45 |
 | **Wasserwerk** | Ategnatastraße 20 | Außengebiet Nord, am Hang | ca. 80 × 60 m | Tiefbehälter mit Druckerhöhung, Quellen und Brunnen im Kalk am Hangfuß | — |
 | **Umspannwerk** | Senovirastraße 44 | Außengebiet Ost, an der Ostachse | ca. 120 × 85 m | Umspannwerk 110/20 kV, Verbindung zum Netz außerhalb des Tals | — |
 | **Kläranlage** | an der Herluinstraße | Außengebiet Süd, flussabwärts zwischen Herluinstraße und Firwater | ca. 200 × 150 m | Kläranlage für rund 50.000 Einwohnerwerte mit den Gästen | — |
@@ -195,8 +195,11 @@ Der Fuhrpark folgt den Aufgaben im Tal: Winterdienst auf Pass- und Hauptstraßen
 | **Lenny Gerlach** | 31 | Netze | Elektriker | Viertelband West |
 | **Matthieu Leroux** | 33 | Netze | Ingenieur, Stromnetz bis ins Vorland | Buch der Menschen der Dörfer |
 | **Fionn Byrne** | 21 | Netze | Auszubildender | Personenband Feuerwehr |
+| **Maëlle Le Bihan** | 26 | Netze | Elektrikerin *(Entwurf)* | Personenband Feuerwehr |
 | **Damaris Desmarais** | 44 | Erzeugung | Leitung | Kap. 3 |
 | **Ruadhar Pierre** | 51 | Erzeugung | Schichtleiter im Heizkraftwerk | Buch der Menschen Firbrook |
+| **Rhys Okafor** | 45 | Erzeugung | Schichtleiter in der Netzleitstelle *(Entwurf)* | Personenband Feuerwehr |
+| **Hana Tanaka** | 30 | Erzeugung | Chemielaborantin im Wasserlabor *(Entwurf)* | Personenband Feuerwehr |
 | **Abel Carpentier** | 46 | Entsorgung | Leitung | Kap. 3 |
 | **Coilín Wheeler** | 36 | Entsorgung | Müllwerker, kleiner Hecklader | Buch der Menschen Firbrook |
 | **Cedrik Laflamme** | 36 | Entsorgung | Lader | Buch der Menschen Firbrook |
@@ -207,6 +210,9 @@ Der Fuhrpark folgt den Aufgaben im Tal: Winterdienst auf Pass- und Hauptstraßen
 | **Floyd Wahl** | 36 | Abwasser | Kanalarbeiter | Buch der Menschen Firbrook |
 | **Mona Berger** | 43 | Abwasser | Fachkraft in der Kläranlage | Buch der Menschen Firbrook |
 | **Brian Power** | 54 | Bauhof | Leitung | Kap. 3 |
+| **Ivy Cormier** | 49 | Bauhof | Leitung der Disposition *(Entwurf)* | Personenband Feuerwehr |
+| **Freya Nilsson** | 28 | Bauhof | Gärtnerin *(Entwurf)* | Personenband Feuerwehr |
+| **Jarek Kowalczyk** | 25 | Bauhof | Lagerist *(Entwurf)* | Personenband Feuerwehr |
 | **Aengus Hackett** | 64 | Bauhof | Winterdienst, Salzpass | Buch der Menschen Firbrook |
 | **Damhnait Spencer** | 43 | Bauhof | Unimog-Fahrerin | Buch der Menschen Firbrook |
 | **Tiernan Emerson** | 25 | Bauhof | Winterdienst in den Gassen | Buch der Menschen Firbrook |
@@ -227,7 +233,7 @@ Die Profile der Leitung stehen in Kapitel 3, die der übrigen in den genannten B
 | **Netze** | Schalten und Arbeiten an Anlagen unter Spannung | Elektrofachkraft mit Schaltberechtigung für das 20-kV-Netz; Schaltberechtigung für 110 kV nur Netzmeister und Ingenieure |
 | | Hubsteiger | Elektrofachkraft mit Unterweisung für Hubarbeitsbühnen |
 | | Fernwärme und Wasser | Anlagenmechanikerin oder Anlagenmechaniker; Rohrnetzmonteur |
-| **Erzeugung** | Leitwarte im Heizkraftwerk | Kraftwerkerin oder Kraftwerker mit Prüfung; Schichtleitung mit Meister- oder Technikerabschluss |
+| **Erzeugung** | Netzleitstelle im Heizkraftwerk | Kraftwerkerin oder Kraftwerker mit Prüfung; Schichtleitung mit Meister- oder Technikerabschluss |
 | | Wasserwerk | Fachkraft für Wasserversorgungstechnik |
 | **Entsorgung** | Müllfahrzeuge fahren | Führerschein C, Berufskraftfahrerqualifikation mit Weiterbildung alle fünf Jahre |
 | | Kranlader | Führerschein C und Unterweisung als Ladekranführer |
@@ -264,7 +270,7 @@ Die Stadtwerke holen ihren Nachwuchs vor allem aus dem Tal. Schülerinnen und Sc
 
 ### Ausbildung und Übernahme
 
-Jedes Jahr beginnen fünf neue Auszubildende, zusammen rund **15** in drei Jahrgängen. Wer die Prüfung besteht, wird übernommen, zuerst in die Gruppe, in der er gelernt hat. Die Berufsschule liegt außerhalb des Tals; die Auszubildenden fahren in Blöcken dorthin und wohnen dann im Wohnheim der Schule.
+Jedes Jahr beginnen fünf neue Auszubildende, zusammen rund **15 bis 17**, je nach Jahrgang *(Entwurf)*. Wer die Prüfung besteht, wird übernommen, zuerst in die Gruppe, in der er gelernt hat. Die Berufsschule liegt außerhalb des Tals; die Auszubildenden fahren in Blöcken dorthin und wohnen dann im Wohnheim der Schule.
 
 ### Quereinstieg
 
@@ -283,18 +289,18 @@ Aus Auszubildenden, Quereinsteigern und Aushilfen werden feste Kräfte, sobald e
 
 ### Störungsannahme
 
-Störungen nimmt rund um die Uhr die **Leitwarte im Heizkraftwerk** an, tagsüber auch der Kundenservice. Die Leitwarte ruft die Bereitschaft des betroffenen Bereichs; die **Leitstelle** der Feuerwehr meldet sich dort, wenn sie Strom, Wasser oder Wärme abgeschaltet braucht.
+Störungen nimmt rund um die Uhr die **Netzleitstelle im Heizkraftwerk** an, tagsüber auch der Kundenservice. Die Netzleitstelle ruft die Bereitschaft des betroffenen Bereichs; die **Leitstelle** der Feuerwehr meldet sich dort, wenn sie Strom, Wasser oder Wärme abgeschaltet braucht.
 
 ### Anlässe
 
 | Anlass | Wer rückt aus | Wer hilft | Wer entscheidet |
 |---|---|---|---|
-| **Stromausfall** | Bereitschaft Netze, nachts mit einem Sprinter | Leitwarte schaltet um, Umspannwerk | Netzmeisterin oder Netzmeister; bei großen Ausfällen Ina James |
+| **Stromausfall** | Bereitschaft Netze, nachts mit einem Sprinter | Netzleitstelle schaltet um, Umspannwerk | Netzmeisterin oder Netzmeister; bei großen Ausfällen Ina James |
 | **Rohrbruch Wasser oder Fernwärme** | Bereitschaft Netze mit Rohrnetzmonteur | Bauhof sperrt die Straße | Bereitschaft vor Ort |
 | **Kanal verstopft oder läuft über** | Bereitschaft Abwasser mit dem Kanalreinigungsfahrzeug | Kläranlage | Bereitschaft vor Ort |
 | **Hochwasser an Firwater und Mühlkanal** | Abwasser, Bauhof | Feuerwehr | Einsatzleitung der Feuerwehr; die Stadtwerke halten Pumpwerke und Kanäle in Gang |
 | **Neuschnee** | Bauhof im Winterdienst, ab vier Uhr | Landwirte als Aushilfen in den Dörfern | Meisterin oder Meister Straßen und Winterdienst |
-| **Lawinengefahr** | Lawinendienst des Bauhofs | Amt 32 sperrt, Verkehrsbetriebe stellen den Passbus ein | Lawinenkommission der Stadt; Brian Power gehört ihr an |
+| **Lawinengefahr** | Lawinendienst des Bauhofs | Amt 32 sperrt, Verkehrsbetriebe stellen den Passbus ein | Lawinenkommission der Stadt unter Vorsitz des Ersten Beigeordneten; Brian Power gehört ihr an *(Entwurf)* |
 | **Sturm, umgestürzter Baum** | Bauhof mit Motorsäge | Feuerwehr bei Gefahr | Bereitschaft Bauhof |
 | **Einsatz der Feuerwehr** | Bereitschaft des Bereichs, auf Anforderung der Leitstelle | Fachberatung aus den Stadtwerken | Einsatzleitung der Feuerwehr |
 
@@ -335,7 +341,7 @@ Der **Lawinendienst** ist eine Gruppe im Bauhof. Er beobachtet im Winter Schnee 
 | **Schichtplan im Winter** | Nach drei Nachtschichten folgt ein freier Tag; Lenk- und Ruhezeiten gelten auch bei Neuschnee. |
 | **Ruheraum im Bauhof** | Feldbetten, Kaffee und eine warme Suppe für die Schichten, die nachts zurückkommen. |
 | **Fachkraft für Arbeitssicherheit** und **Betriebsarzt** | prüfen die Arbeitsplätze und begleiten jeden Unfall. |
-| **Notfallseelsorge** | Nach schweren Ereignissen kommt der Kreis von Diakon **Barnabas Maguire**, auf Anforderung der Bereichsleitung oder der Leitwarte. |
+| **Notfallseelsorge** | Nach schweren Ereignissen kommt der Kreis von Diakon **Barnabas Maguire**, auf Anforderung der Bereichsleitung oder der Netzleitstelle. |
 | **Die Leitung** | Nach einem schweren Ereignis fährt die Bereichsleitung selbst hin, und am nächsten Morgen sitzt die Gruppe gemeinsam beim Frühstück im Betriebshof. |
 
 ### Wer sich kümmert
@@ -356,8 +362,8 @@ Zuständig ist die jeweilige **Bereichsleitung**, im Bauhof also **Brian Power**
 
 ### Im Alltag
 
-- **Tee in der Leitwarte:** Damaris Desmarais bringt der Nachtschicht jeden Morgen eine Thermoskanne Tee, Ruadhar Pierre gibt ihr dafür die Zahlen der Nacht von Hand geschrieben.
-- **Der erste Schnee:** Brian Power fährt selbst den ersten Pflug durch die Altstadt, um vier Uhr morgens.
+- **Tee in der Netzleitstelle:** Damaris Desmarais bringt der Nachtschicht jeden Morgen eine Thermoskanne Tee, Ruadhar Pierre gibt ihr dafür die Zahlen der Nacht von Hand geschrieben.
+- **Der erste Schnee:** Brian Power fährt selbst den ersten Pflug, die Zufahrt zum Krankenhaus, um vier Uhr morgens *(Entwurf)*.
 - **Frühstück nach schweren Ereignissen** im Betriebshof (Kapitel 10).
 
 ### Ehrungen

@@ -20,7 +20,7 @@ Baujahre 1899, Umbau zum Heizkraftwerk 1968 · Kraftwerk um 1900 in märkischer 
 
 ## Stichworte
 - 1899 · Das Kraftwerk: Der Ingenieur Euan MacNicol baut das Kraftwerk in rotem Backstein mit hohem Schornstein; am ersten Adventssonntag 1900 legt er auf dem Markt den Hebel um.
-- 1968 · Das Heizkraftwerk: Der Strom kommt inzwischen über das Umspannwerk.
+- 1968 · Das Heizkraftwerk: Seit 1968 liefert das Heizkraftwerk Strom und Fernwärme; das Umspannwerk verbindet mit dem Netz außerhalb des Tals .
 - Heute: Es heizt Bahnhof, Krankenhaus und große Teile der Stadt; im Maschinenhaus steht noch eine Dampfmaschine von 1899.
 - Lage und Grundriss: Das Gelände misst 110 × 80 m, mit der Langseite an der Isabeaustraße, zur Straße ein Vorhof von 15 m hinter einem Gitter auf Backsteinpfeilern.
 - Maschinenhaus: Die schönste der Hallen.

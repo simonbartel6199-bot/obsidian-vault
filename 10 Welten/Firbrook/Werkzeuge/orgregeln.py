@@ -50,6 +50,6 @@ def orgs_von(p):
             if re.search(muster, p['rolle']) or (org == 'Abtei St. Johannes' and p['name'].startswith('Bruder ')):
                 out.append(org)
     # Beruf neben dem Ehrenamt (Personenband Feuerwehr): „… bei den Stadtwerken“
-    if p['band'] == 'Personenband_Feuerwehr' and re.search(r'bei den Stadtwerken', p.get('text', '')):
+    if p['band'] == 'Personenband_Feuerwehr' and re.search(r'bei den Stadtwerken|der Stadtwerke|im Bauhof', p.get('text', '')):
         out.append('Stadtwerke')
     return out
