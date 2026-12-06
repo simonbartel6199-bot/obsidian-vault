@@ -18,7 +18,9 @@ tags: [firbrook, stichwort, person, entwurf]
 36 Jahre · Polizeioberkommissar im Außenposten Candlewick · Polizeiinspektion
 
 ## Stichworte
-- fährt im Winter mit dem Schneemobil zu den Höfen, wenn die Straße zu ist. *(Entwurf)*
+- ist der zweite Mann im Posten und soll ihn übernehmen, wenn der Sheriff geht
+- Fährt im Winter mit dem Schneemobil zu den Höfen am Hang, wenn die Straße zu ist, und bringt dabei oft Medikamente aus der Apotheke mit
+- Stammt aus der Stadt und lernt seit drei Jahren von den Alten im Dorf, wie man Wetter am Grat liest. *(Entwurf)*
 
 ## Verbunden mit
 - [[Polizeiinspektion]] · [[Candlewick]]

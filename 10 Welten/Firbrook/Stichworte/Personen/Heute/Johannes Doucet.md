@@ -18,7 +18,9 @@ tags: [firbrook, stichwort, person, entwurf]
 60 Jahre · Polizeihauptkommissar, Leiter der Verkehrspolizei · Polizeiinspektion
 
 ## Stichworte
-- steht an jedem ersten Schultag selbst am Zebrastreifen vor der Grundschule Unterstadt. *(Entwurf)*
+- nimmt mit seinen acht Leuten jeden Unfall auf den Pässen und in der Stadt auf, kontrolliert Lastwagen vor der Galerie und sichert die Rennwochenenden an der Rennstrecke
+- Steht an jedem ersten Schultag selbst am Zebrastreifen vor der Grundschule Unterstadt und hat dort schon die Eltern der heutigen Erstklässler über die Straße gebracht
+- Geht in zwei Jahren in den Ruhestand und hat schon eine Liste der Pässe, die er dann mit dem Rad fährt. *(Entwurf)*
 
 ## Verbunden mit
 - [[Polizeiinspektion]] · [[Unterstadt]]

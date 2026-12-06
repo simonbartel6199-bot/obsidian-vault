@@ -19,14 +19,15 @@ Derby der Pässe gegen die Kilbrannan Rovers; zum Auswärtsspiel der Sonderzug �
 - Ort: Stadion; Kilbrannan
 - Ausrichter: Firbrook Athletic 1900, Fanabteilung
 - Derby-Rivale von Firbrook: Kilbrannan Rovers (Nachbar in den Bergen, Rot gegen Grün), „Derby der Pässe“
-- Giles Coady (53), Erster Polizeihauptkommissar, Stellvertreter und Leiter der Führungsgruppe — plant jedes Jahr die Einsatzpläne für das Derby der Pässe und den Weihnachtsmarkt an derselben Pinnwand und hängt die alten nie ab.
+- Giles Coady (53), Erster Polizeihauptkommissar, Stellvertreter und Leiter der Führungsgruppe — plant mit der Führungsgruppe jeden Einsatz, der mehr als eine Dienstgruppe braucht: das Derby der Pässe, den Weihnachtsmarkt, die Rennwochenenden und das Sonnenfeuer.
+- Trainiert donnerstags die E-Jugend des Fußballvereins und steht beim Derby der Pässe trotzdem im Dienst, nie auf der Tribüne.
 - Die Saisons von Firbrook Athletic (Firwaterstadion), Firbrook HK (Frauen in der Rosalie-Bouchard-Arena, Männer in der Dreifeldhalle der MacCorquodale-Schulen) und Candlewick HC (Rosalie-Bouchard-Arena); zweimal je Saison das Derby der Pässe gegen die Kilbrannan Rovers, zum Auswärtsspiel mit dem Lantern Express.
 - Name: „Derby der Pässe“, nach den Bergpässen zwischen den beiden Städten; in Kilbrannan sagt man nur „das Spiel“.
 - Rituale: Zum Auswärtsspiel fährt die Ostkurve mit einem Sonderzug über die Bergstrecke, den „Lantern Express“.
 - Auch die Frauen der Kilbrannan Rovers spielen in der WFC; das Derby der Pässe gibt es so auch bei den Frauen, die Heimspiele im Stadion.
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]] · [[Kilbrannan Rovers]] · [[Giles Coady]] · [[Firbrook HK]] · [[Candlewick HC]]
+- [[Firbrook Athletic 1900]] · [[Kilbrannan Rovers]] · [[Giles Coady]] · [[Sonnenfeuer]] · [[Firbrook HK]] · [[Candlewick HC]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -35,6 +36,7 @@ Derby der Pässe gegen die Kilbrannan Rovers; zum Auswärtsspiel der Sonderzug �
   - [[Ligenband#Kapitel 1 · National Football League (NFL) – Fußball]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Leitung]]
+  - [[Organisationsband_Polizei#Die fünf Dienstgruppen]]
 - [[Themenband_Behoerden]]
   - [[Themenband_Behoerden#9 · Bund]]
 - [[Themenband_Vereine_und_Sport]]

@@ -18,10 +18,12 @@ tags: [firbrook, stichwort, person, entwurf]
 46 Jahre · Dienstgruppenleiterin E · Polizeiinspektion
 
 ## Stichworte
-- kennt die Kennzeichen der Stammgäste auf dem Parkplatz an der Arena auswendig. *(Entwurf)*
+- führt die Dienstgruppe, die an den meisten Heimspielen in der Arena im Dienst ist, und kennt die Kennzeichen der Stammgäste auf dem Parkplatz auswendig, auch wer nach dem Spiel lieber den Bus nehmen sollte
+- Hat mit dem Fanbeauftragten des Eishockeyvereins einen festen Treffpunkt vor jedem Derby
+- Lebt mit zwei Kindern in Fischerwiek und angelt sonntags am Fluss. *(Entwurf)*
 
 ## Verbunden mit
-- [[Polizeiinspektion]]
+- [[Polizeiinspektion]] · [[Fischerwiek]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Die fünf Dienstgruppen]]

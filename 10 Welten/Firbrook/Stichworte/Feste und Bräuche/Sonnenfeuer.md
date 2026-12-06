@@ -23,11 +23,11 @@ Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hina
 - 540 · Der Kornspeicher: Fürstin Litumara lässt neben der Halle den Kornspeicher mit den drei Schlüsseln bauen; im Winter davor brennt auf der Kuppe das erste Sonnenfeuer.
 - Als eigene Gruppe nimmt man sie wahr, wenn es um die alten Rechte und Bräuche geht, etwa das Sonnenfeuer; im Alltag sind sie längst alle.
 - In der Wintersonnenwende 858 empfängt Fürst Litaviccos den Raben beim Sonnenfeuer, und für Ketil wird Wergeld gezahlt: ein Preis für ein Leben statt einer Rache.
+- Giles Coady (53), Erster Polizeihauptkommissar, Stellvertreter und Leiter der Führungsgruppe — plant mit der Führungsgruppe jeden Einsatz, der mehr als eine Dienstgruppe braucht: das Derby der Pässe, den Weihnachtsmarkt, die Rennwochenenden und das Sonnenfeuer.
 - Was das bedeutet: Das Sonnenfeuer brennt bis heute in der längsten Nacht auf der Burg.
-- Der Litumaraplatz, einer der kleinen Plätze im Nordosten, zum Burghügel hin, nach Fürstin Litumara, die 539 das erste Sonnenfeuer entzünden ließ; von hier sieht man das Feuer in der längsten Nacht.
 
 ## Verbunden mit
-- [[Das Sonnenfeuer (539)]] · [[Der Frieden der längsten Nacht (858)]] · [[Burg (Unterstadt)]] · [[Burgweg]] · [[Unterstadt]] · [[Käthe MacDonald]] · [[Chris Tus]] · [[Sandrine Collet]] · [[Mathis Barbier]] · [[Litaviccos]] · [[Fürstin Litumara]] · [[Ketil]] · [[Litumaraplatz]]
+- [[Das Sonnenfeuer (539)]] · [[Der Frieden der längsten Nacht (858)]] · [[Burg (Unterstadt)]] · [[Burgweg]] · [[Unterstadt]] · [[Käthe MacDonald]] · [[Chris Tus]] · [[Sandrine Collet]] · [[Mathis Barbier]] · [[Litaviccos]] · [[Fürstin Litumara]] · [[Ketil]] · [[Giles Coady]] · [[Derby der Pässe]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -52,6 +52,7 @@ Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hina
   - [[Natur-und-Klimaband#2.5 Schutzgebiete]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Um 250 v. Chr. bis 1049 · Säumer, Fürsten und Wergeld]]
+  - [[Organisationsband_Polizei#Leitung]]
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#8 · Wälder und Wiesen]]
 - [[Stadtbuch]]

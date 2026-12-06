@@ -18,10 +18,12 @@ tags: [firbrook, stichwort, person, entwurf]
 44 Jahre · Dienstgruppenleiter B · Polizeiinspektion
 
 ## Stichworte
-- fährt im Winter jede Streife zuerst die Passstraße hinauf, bevor er die Schneeketten wieder abnimmt. *(Entwurf)*
+- ist im Kessel aufgewachsen und kennt jede Kehre der Passstraßen
+- Fährt im Winter in jeder Schicht zuerst selbst hinauf bis zur Galerie, bevor er die Streifen in die Dörfer schickt, und nimmt die Schneeketten erst wieder ab, wenn er unten ist
+- Trainiert donnerstags die E-Jugend des Fußballvereins und steht beim Derby der Pässe trotzdem im Dienst, nie auf der Tribüne. *(Entwurf)*
 
 ## Verbunden mit
-- [[Polizeiinspektion]]
+- [[Polizeiinspektion]] · [[Derby der Pässe]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Die fünf Dienstgruppen]]

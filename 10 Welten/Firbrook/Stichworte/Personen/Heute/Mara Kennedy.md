@@ -18,7 +18,9 @@ tags: [firbrook, stichwort, person, entwurf]
 48 Jahre · Dienstgruppenleiterin A · Polizeiinspektion
 
 ## Stichworte
-- kocht in jeder Nachtschicht um drei Uhr eine große Kanne Tee für die Wache und alle, die gerade hereinkommen. *(Entwurf)*
+- führt die Dienstgruppe seit acht Jahren und teilt jede Schicht selbst ein, damit niemand zwei Feste hintereinander auf der Straße steht
+- Kocht in jeder Nachtschicht um drei Uhr eine große Kanne schwarzen Tee mit Milch für die Wache und alle, die gerade hereinkommen, auch für die Besatzung des Rettungswagens
+- Singt Alt in einem Chor und tauscht dafür ihre Sonntagsdienste. *(Entwurf)*
 
 ## Verbunden mit
 - [[Polizeiinspektion]]

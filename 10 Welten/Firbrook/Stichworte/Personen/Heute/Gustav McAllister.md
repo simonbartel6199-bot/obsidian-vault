@@ -18,7 +18,9 @@ tags: [firbrook, stichwort, person, entwurf]
 60 Jahre · Polizeihauptmeister, Leiter des Außenpostens Candlewick · Polizeiinspektion
 
 ## Stichworte
-- der Sheriff; wohnt seit zwanzig Jahren über dem Posten und hat den Schlüssel zu fast jeder Scheune im Dorf. *(Entwurf)*
+- im Dorf nur der Sheriff; wohnt seit zwanzig Jahren mit seiner Frau über dem Posten und hat den Schlüssel zu fast jeder Scheune im Dorf, weil die Leute ihn ihm geben, bevor sie verreisen
+- Schlichtet Streit um Zäune, Wege und Kühe meist am Küchentisch, bevor eine Anzeige daraus wird
+- Trägt im Winter eine Pelzmütze, die nicht zur Uniform gehört, und niemand im Präsidium hat es je gewagt, etwas zu sagen. *(Entwurf)*
 
 ## Verbunden mit
 - [[Polizeiinspektion]] · [[Candlewick]]

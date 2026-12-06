@@ -8418,7 +8418,7 @@
   "name": "Giles Coady",
   "alter": 53,
   "rolle": "Erster Polizeihauptkommissar, Stellvertreter und Leiter der Führungsgruppe",
-  "text": "plant jedes Jahr die Einsatzpläne für das Derby der Pässe und den Weihnachtsmarkt an derselben Pinnwand und hängt die alten nie ab. *(Entwurf)*",
+  "text": "plant mit der Führungsgruppe jeden Einsatz, der mehr als eine Dienstgruppe braucht: das Derby der Pässe, den Weihnachtsmarkt, die Rennwochenenden und das Sonnenfeuer. Die Pläne hängen an einer Pinnwand in seinem Büro, die alten unter den neuen, bis zurück zu seinem ersten Derby; wer wissen will, wie es vor fünfzehn Jahren lief, blättert dort. Wohnt in Gartenfeld, zieht im Sommer Tomaten in seinem Garten und bringt im Herbst Kisten davon in die Wache. *(Entwurf)*",
   "band": "Organisationsband_Polizei",
   "abschnitt": "Leitung",
   "kopf": [
@@ -8433,7 +8433,7 @@
   "name": "Mara Kennedy",
   "alter": 48,
   "rolle": "Dienstgruppenleiterin A",
-  "text": "kocht in jeder Nachtschicht um drei Uhr eine große Kanne Tee für die Wache und alle, die gerade hereinkommen. *(Entwurf)*",
+  "text": "führt die Dienstgruppe seit acht Jahren und teilt jede Schicht selbst ein, damit niemand zwei Feste hintereinander auf der Straße steht. Kocht in jeder Nachtschicht um drei Uhr eine große Kanne schwarzen Tee mit Milch für die Wache und alle, die gerade hereinkommen, auch für die Besatzung des Rettungswagens. Singt Alt in einem Chor und tauscht dafür ihre Sonntagsdienste. *(Entwurf)*",
   "band": "Organisationsband_Polizei",
   "abschnitt": "Die fünf Dienstgruppen",
   "kopf": [
@@ -8448,7 +8448,7 @@
   "name": "Fabio Grant",
   "alter": 44,
   "rolle": "Dienstgruppenleiter B",
-  "text": "fährt im Winter jede Streife zuerst die Passstraße hinauf, bevor er die Schneeketten wieder abnimmt. *(Entwurf)*",
+  "text": "ist im Kessel aufgewachsen und kennt jede Kehre der Passstraßen. Fährt im Winter in jeder Schicht zuerst selbst hinauf bis zur Galerie, bevor er die Streifen in die Dörfer schickt, und nimmt die Schneeketten erst wieder ab, wenn er unten ist. Trainiert donnerstags die E-Jugend des Fußballvereins und steht beim Derby der Pässe trotzdem im Dienst, nie auf der Tribüne. *(Entwurf)*",
   "band": "Organisationsband_Polizei",
   "abschnitt": "Die fünf Dienstgruppen",
   "kopf": [
@@ -8463,7 +8463,7 @@
   "name": "Kate Probert",
   "alter": 40,
   "rolle": "Dienstgruppenleiterin C",
-  "text": "führt die Dienstgruppe, in der Ailsa Kowalczyk Streife fährt. *(Entwurf)*",
+  "text": "die jüngste der fünf Dienstgruppenleitungen; kam nach dem Studium an der Hochschule der Polizei zurück ins Tal und führt die Dienstgruppe, in der Ailsa Kowalczyk Streife fährt. Schreibt ihre Lagemeldungen so knapp, dass das Präsidium sie einmal als Muster herumgeschickt hat. Läuft im Winter mit Stirnlampe über die Loipe am Arenapark, bevor die Frühschicht beginnt. *(Entwurf)*",
   "band": "Organisationsband_Polizei",
   "abschnitt": "Die fünf Dienstgruppen",
   "kopf": [
@@ -8478,7 +8478,7 @@
   "name": "Thorne Johnstone",
   "alter": 51,
   "rolle": "Dienstgruppenleiter D",
-  "text": "hat in dreißig Jahren jede Silvesternacht im Dienst verbracht und will es so. *(Entwurf)*",
+  "text": "hat in dreißig Dienstjahren jede Silvesternacht auf der Straße verbracht und tauscht sie mit niemandem: Er kennt die Feuerwerksverbote in den Fachwerkgassen auswendig und weiß, in welchem Hinterhof die Böller zuerst krachen. Um Mitternacht steht er mit seiner Dienstgruppe auf dem Hauptplatz und stößt mit Kinderpunsch an. Repariert in seiner Garage alte Motorräder und fährt im Sommer eine von 1962. *(Entwurf)*",
   "band": "Organisationsband_Polizei",
   "abschnitt": "Die fünf Dienstgruppen",
   "kopf": [
@@ -8493,7 +8493,7 @@
   "name": "Kirrily Boyd",
   "alter": 46,
   "rolle": "Dienstgruppenleiterin E",
-  "text": "kennt die Kennzeichen der Stammgäste auf dem Parkplatz an der Arena auswendig. *(Entwurf)*",
+  "text": "führt die Dienstgruppe, die an den meisten Heimspielen in der Arena im Dienst ist, und kennt die Kennzeichen der Stammgäste auf dem Parkplatz auswendig, auch wer nach dem Spiel lieber den Bus nehmen sollte. Hat mit dem Fanbeauftragten des Eishockeyvereins einen festen Treffpunkt vor jedem Derby. Lebt mit zwei Kindern in Fischerwiek und angelt sonntags am Fluss. *(Entwurf)*",
   "band": "Organisationsband_Polizei",
   "abschnitt": "Die fünf Dienstgruppen",
   "kopf": [
@@ -8523,7 +8523,7 @@
   "name": "Josiane McInnes",
   "alter": 57,
   "rolle": "Kriminalhauptkommissarin, Leiterin der Kriminalpolizei",
-  "text": "hat die Akte zum Brand an der Rennstrecke von 1970 auf ihrem Schreibtisch und liest sie jeden Herbst noch einmal. *(Entwurf)*",
+  "text": "leitet die vierzehn Ermittlerinnen und Ermittler der Inspektion, von Einbrüchen in Ferienwohnungen bis zu den seltenen Todesfällen, die nicht natürlich sind. Hat die Akte zum Brand an den Baumaschinen der Rennstrecke von 1970 aus dem Keller geholt und liest sie jeden Herbst noch einmal, in der Hoffnung, dass jemand im Kessel endlich redet. Hat 1994 als junge Kommissarin unter Cordula Fitzpatrick am Seilbahnunglück ermittelt und sitzt heute an ihrem Schreibtisch. Strickt in Besprechungen. *(Entwurf)*",
   "band": "Organisationsband_Polizei",
   "abschnitt": "Tagdienst",
   "kopf": [
@@ -8553,7 +8553,7 @@
   "name": "Johannes Doucet",
   "alter": 60,
   "rolle": "Polizeihauptkommissar, Leiter der Verkehrspolizei",
-  "text": "steht an jedem ersten Schultag selbst am Zebrastreifen vor der Grundschule Unterstadt. *(Entwurf)*",
+  "text": "nimmt mit seinen acht Leuten jeden Unfall auf den Pässen und in der Stadt auf, kontrolliert Lastwagen vor der Galerie und sichert die Rennwochenenden an der Rennstrecke. Steht an jedem ersten Schultag selbst am Zebrastreifen vor der Grundschule Unterstadt und hat dort schon die Eltern der heutigen Erstklässler über die Straße gebracht. Geht in zwei Jahren in den Ruhestand und hat schon eine Liste der Pässe, die er dann mit dem Rad fährt. *(Entwurf)*",
   "band": "Organisationsband_Polizei",
   "abschnitt": "Tagdienst",
   "kopf": [
@@ -8583,7 +8583,7 @@
   "name": "Gustav McAllister",
   "alter": 60,
   "rolle": "Polizeihauptmeister, Leiter des Außenpostens Candlewick",
-  "text": "der Sheriff; wohnt seit zwanzig Jahren über dem Posten und hat den Schlüssel zu fast jeder Scheune im Dorf. *(Entwurf)*",
+  "text": "im Dorf nur der Sheriff; wohnt seit zwanzig Jahren mit seiner Frau über dem Posten und hat den Schlüssel zu fast jeder Scheune im Dorf, weil die Leute ihn ihm geben, bevor sie verreisen. Schlichtet Streit um Zäune, Wege und Kühe meist am Küchentisch, bevor eine Anzeige daraus wird. Trägt im Winter eine Pelzmütze, die nicht zur Uniform gehört, und niemand im Präsidium hat es je gewagt, etwas zu sagen. *(Entwurf)*",
   "band": "Organisationsband_Polizei",
   "abschnitt": "Außenposten Candlewick",
   "kopf": [
@@ -8598,7 +8598,7 @@
   "name": "Amaury Dunbar",
   "alter": 36,
   "rolle": "Polizeioberkommissar im Außenposten Candlewick",
-  "text": "fährt im Winter mit dem Schneemobil zu den Höfen, wenn die Straße zu ist. *(Entwurf)*",
+  "text": "ist der zweite Mann im Posten und soll ihn übernehmen, wenn der Sheriff geht. Fährt im Winter mit dem Schneemobil zu den Höfen am Hang, wenn die Straße zu ist, und bringt dabei oft Medikamente aus der Apotheke mit. Stammt aus der Stadt und lernt seit drei Jahren von den Alten im Dorf, wie man Wetter am Grat liest. *(Entwurf)*",
   "band": "Organisationsband_Polizei",
   "abschnitt": "Außenposten Candlewick",
   "kopf": [

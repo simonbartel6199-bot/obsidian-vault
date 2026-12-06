@@ -45,6 +45,8 @@ Im Osten der Arenapark mit Arena, Hallenbad und Freibad.
   - [[Gebaeudefuehrer#ST-33 · Wohngebiet Unterstadt · E]]
   - [[Gebaeudefuehrer#ST-35 · Arena · A]]
   - [[Gebaeudefuehrer#ST-36 · Hallenbad · B]]
+- [[Organisationsband_Polizei]]
+  - [[Organisationsband_Polizei#Die fünf Dienstgruppen]]
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#1 · Siedlungen]]
 - [[Stadtband]]
