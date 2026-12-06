@@ -8811,7 +8811,7 @@
   "name": "Sandrine Morel",
   "alter": 48,
   "rolle": "III · Soziales, Jugend und Bildung",
-  "text": "40 Schule, Kultur und Sport · 50 Sozialamt · 51 Jugendamt",
+  "text": "40 Schule, Kultur und Sport · 50 Sozialamt · 51 Jugendamt · 53 Gesundheitsamt *(Entwurf)*",
   "band": "Organisationsband_Stadtverwaltung",
   "abschnitt": "Gliederung",
   "kopf": [
@@ -9076,7 +9076,7 @@
    "3 · Struktur",
    "Führung"
   ],
-  "zeile": 103,
+  "zeile": 104,
   "art": "zelle"
  },
  {
@@ -9091,7 +9091,7 @@
    "3 · Struktur",
    "Führung"
   ],
-  "zeile": 104,
+  "zeile": 105,
   "art": "zelle"
  },
  {
@@ -9106,7 +9106,7 @@
    "3 · Struktur",
    "Führung"
   ],
-  "zeile": 105,
+  "zeile": 106,
   "art": "zelle"
  },
  {
@@ -9121,7 +9121,7 @@
    "3 · Struktur",
    "Führung"
   ],
-  "zeile": 106,
+  "zeile": 107,
   "art": "zelle"
  },
  {
@@ -9136,7 +9136,7 @@
    "3 · Struktur",
    "Führung"
   ],
-  "zeile": 107,
+  "zeile": 108,
   "art": "zelle"
  },
  {
@@ -9150,7 +9150,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 185,
+  "zeile": 186,
   "art": "tabelle"
  },
  {
@@ -9164,7 +9164,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 186,
+  "zeile": 187,
   "art": "tabelle"
  },
  {
@@ -9178,7 +9178,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 187,
+  "zeile": 188,
   "art": "tabelle"
  },
  {
@@ -9192,7 +9192,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 188,
+  "zeile": 189,
   "art": "tabelle"
  },
  {
@@ -9206,7 +9206,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 189,
+  "zeile": 190,
   "art": "tabelle"
  },
  {
@@ -9220,7 +9220,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 190,
+  "zeile": 191,
   "art": "tabelle"
  },
  {
@@ -9234,7 +9234,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 191,
+  "zeile": 192,
   "art": "tabelle"
  },
  {
@@ -9248,7 +9248,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 192,
+  "zeile": 193,
   "art": "tabelle"
  },
  {
@@ -9262,7 +9262,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 193,
+  "zeile": 194,
   "art": "tabelle"
  },
  {
@@ -9276,7 +9276,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 194,
+  "zeile": 195,
   "art": "tabelle"
  },
  {
@@ -9290,7 +9290,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 195,
+  "zeile": 196,
   "art": "tabelle"
  },
  {
@@ -9304,7 +9304,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 196,
+  "zeile": 197,
   "art": "tabelle"
  },
  {
@@ -9318,7 +9318,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 197,
+  "zeile": 198,
   "art": "tabelle"
  },
  {
@@ -9332,7 +9332,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 198,
+  "zeile": 199,
   "art": "tabelle"
  },
  {
@@ -9346,7 +9346,21 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 199,
+  "zeile": 200,
+  "art": "tabelle"
+ },
+ {
+  "name": "Dr. Sirona Antoniou",
+  "alter": 54,
+  "rolle": "53 Gesundheitsamt, Amtsärztin",
+  "text": "kennt jedes Kind des Tals aus der Einschulungsuntersuchung und erkennt es zehn Jahre später noch *(Entwurf)*",
+  "band": "Organisationsband_Stadtverwaltung",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Stadtverwaltung Firbrook",
+   "6 · Personal"
+  ],
+  "zeile": 201,
   "art": "tabelle"
  },
  {
@@ -9360,7 +9374,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 200,
+  "zeile": 202,
   "art": "tabelle"
  },
  {
@@ -9374,7 +9388,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 201,
+  "zeile": 203,
   "art": "tabelle"
  },
  {
@@ -9388,7 +9402,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 202,
+  "zeile": 204,
   "art": "tabelle"
  },
  {
@@ -9402,7 +9416,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 203,
+  "zeile": 205,
   "art": "tabelle"
  },
  {
@@ -9416,7 +9430,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 204,
+  "zeile": 206,
   "art": "tabelle"
  },
  {
@@ -13614,6 +13628,21 @@
    "Aus Themenband Bildung · 2026-12-06"
   ],
   "zeile": 356,
+  "art": "zelle"
+ },
+ {
+  "name": "Janto Girard",
+  "alter": 31,
+  "rolle": "Fußball auf der Wiese",
+  "text": "jeden Mittag · *(offen)* · *(offen)* · Themenband Kitas 2 · Zeitangabe · Fest",
+  "band": "Terminregister",
+  "abschnitt": "Aus Themenband Kitas · 2026-12-06",
+  "kopf": [
+   "Terminregister *(Entwurf)*",
+   "6 · Neu gesammelt *(ungeprüft)*",
+   "Aus Themenband Kitas · 2026-12-06"
+  ],
+  "zeile": 362,
   "art": "zelle"
  },
  {

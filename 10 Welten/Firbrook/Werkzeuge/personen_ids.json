@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1125,
+ "naechste": 1126,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -11082,7 +11082,7 @@
    "geburtsjahr": 1995,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Kita im Osten, Gobannitiosstraße 58; Leiter der Kita im Osten"
+   "rolle": "Fußball auf der Wiese; Kita im Osten, Gobannitiosstraße 58; Leiter der Kita im Osten"
   },
   {
    "id": "FB-P-01108",
@@ -11253,6 +11253,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Kita Neelville, Néelring 11, nördlich des Matugenaplatzes an der Ecke zur Burggasse; Erzieherin in der Kita Neelville"
+  },
+  {
+   "id": "FB-P-01125",
+   "seit": "2026-12-06",
+   "name": "Dr. Sirona Antoniou",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Dr. Sirona Antoniou.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "53 Gesundheitsamt, Amtsärztin"
   }
  ],
  "weltjahr": 2026,

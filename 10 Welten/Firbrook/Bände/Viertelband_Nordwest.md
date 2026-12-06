@@ -441,7 +441,7 @@ Die **Wache Nordwest** liegt mitten in Klosterbrunn am Aubry-Ring; sie erreicht 
 | Arbeitgeber | Wo | Beschäftigte | Woher die Zahl |
 |---|---|---|---|
 | **Krankenhaus** | am Kanal (ST-31) | rund **650**: Ärztinnen und Ärzte, Pflege, Technik, Küche, Verwaltung | rund 2,7 Beschäftigte je Bett bei 220–250 Betten, wie in Krankenhäusern der Grundversorgung üblich |
-| **Stadtverwaltung** | Ategnatastraße (ST-62) | rund **170** | etwa die Hälfte der 313 Stellen der Verwaltung; die übrigen in Rathaus, Bürgerbüro und auf den Betriebshöfen (Organisationsband Stadtverwaltung) |
+| **Stadtverwaltung** | Ategnatastraße (ST-62) | rund **170** | etwa die Hälfte der 331 Stellen *(Entwurf)* der Verwaltung; die übrigen in Rathaus, Bürgerbüro und auf den Betriebshöfen (Organisationsband Stadtverwaltung) |
 | **Rettungswache** | am Krankenhaus (ST-55) | rund **125** Köpfe | Organisationsband Rettungsdienst |
 | **Kur**: Kurhotel, Kurhaus, Badehaus, Trinkhalle | vor dem Westrand (ST-58 bis ST-60) | rund **120** | Hotel mit Ballsaal, Badebetrieb, Gastronomie, Gärtner des Parks |
 | **Kloster** | am Kanal (ST-30) | rund **60** Mönche, dazu rund **30** weltliche Kräfte in Laden, Café, Gästehaus, Brauhaus und Klosterstube | Bauwerksbuch Kloster |

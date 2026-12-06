@@ -13,13 +13,13 @@
 | Feld | Angabe |
 |---|---|
 | **Träger** | die Stadt Firbrook als Gebietskörperschaft; Organe sind der **Stadtrat** und die hauptamtliche **Bürgermeisterin**; die Verwaltung arbeitet nach der Gemeindeordnung, wie sie in Rheinland-Pfalz gilt |
-| **Aufgaben** | Selbstverwaltung der Stadt; Aufgaben, die sonst ein Kreis trägt (unter anderem Bauaufsicht, Fahrerlaubnis und Zulassung, Ausländerangelegenheiten, ein eigenes Jugendamt und Sozialamt); Verwaltungsgeschäfte der drei Ortsgemeinden nach deren Beschlüssen |
+| **Aufgaben** | Selbstverwaltung der Stadt; Aufgaben, die sonst ein Kreis trägt (unter anderem Bauaufsicht, Fahrerlaubnis und Zulassung, Ausländerangelegenheiten, ein eigenes Jugendamt, Sozialamt und Gesundheitsamt *(Entwurf)*); Verwaltungsgeschäfte der drei Ortsgemeinden nach deren Beschlüssen |
 | **Trägerschaften** | die Stadt ist Träger von Feuerwehr, Verkehrsbetrieben (FVB), Stadtwerken mit Bauhof und Müllabfuhr, Schulen, städtischen Kitas, Bibliothek (ST-17), Tourist-Information (ST-15) und den Friedhöfen ohne Kirche; die Friedhöfe an den Kirchen verwalten Stadt und Kirchengemeinde gemeinsam, der Friedhof auf dem Klostergelände gehört allein dem Kloster; Einzelheiten in den jeweiligen Bänden |
 | **Finanzierung** | Haushalt der Stadt: Grundsteuer, Gewerbesteuer, Anteil an Einkommen- und Umsatzsteuer, Gebühren und Beiträge, **Gästebeitrag (Kurtaxe)**; Zuweisungen des Landes aus dem Finanzausgleich, dazu Erstattungen für die Aufgaben, die sonst ein Kreis trägt; eine **Umlage der Ortsgemeinden** für die Verwaltung, die die Stadt für sie führt |
 | **Wer über Anschaffungen entscheidet** | der **Stadtrat** mit der Haushaltssatzung und dem Stellenplan; im Rahmen der Wertgrenzen der Hauptsatzung die Bürgermeisterin; kleinere Anschaffungen aus dem Budget der Ämter |
 | **Zuständigkeitsgebiet** | das Stadtgebiet mit Kerngemarkung und drei eingemeindeten Gemarkungen; für die Verwaltungsgeschäfte zusätzlich die Gemarkungen von Glenhaven, Neelville und Candlewick — das ganze Tal mit rund **39.360** Einwohnern |
 | **Standorte** | **Rathaus** am Nordbogen des Hauptplatzes (ST-08) · **Bürgerbüro** daneben, durch den gedeckten Gang verbunden (ST-14) · **Stadtverwaltung** vor dem Untertor an der Ategnatastraße, gegenüber der Polizeiinspektion (ST-62), mit den übrigen Ämtern |
-| **Personalstärke** | **313 Stellen** in der Kernverwaltung, rund 8 je 1.000 Einwohner des Tals (Herleitung in Kapitel 3), dazu rund **20 Auszubildende** |
+| **Personalstärke** | **331 Stellen** *(Entwurf)* in der Kernverwaltung, rund 8 je 1.000 Einwohner des Tals (Herleitung in Kapitel 3), dazu rund **20 Auszubildende** |
 | **Fahrzeugzahl** | **14** Dienstwagen und **2** Lastenräder (Kapitel 5) |
 | **Gründung** | **1203** Stadtrecht mit eigenem Rat und Siegel; **1848** gewählter Rat und Stadtkanzlei (Kapitel 2) |
 | **Leitung** | **Davina Ó Néill** (*1982), Bürgermeisterin; Vertretung mit Kapitel 3 |
@@ -62,13 +62,13 @@
 
 ### Gliederung
 
-Die Verwaltung ist nach dem Verwaltungsgliederungsplan in **vier Dezernate** mit **16 Ämtern** geteilt. An der Spitze steht die hauptamtliche Bürgermeisterin; die drei Dezernate II bis IV führen hauptamtliche Beigeordnete, die der Stadtrat wählt. Bürgermeisterin und Beigeordnete bilden zusammen den Stadtvorstand, der jede Woche im Rathaus tagt.
+Die Verwaltung ist nach dem Verwaltungsgliederungsplan in **vier Dezernate** mit **17 Ämtern** *(Entwurf)* geteilt. An der Spitze steht die hauptamtliche Bürgermeisterin; die drei Dezernate II bis IV führen hauptamtliche Beigeordnete, die der Stadtrat wählt. Bürgermeisterin und Beigeordnete bilden zusammen den Stadtvorstand, der jede Woche im Rathaus tagt.
 
 | Dezernat | Leitung | Ämter |
 |---|---|---|
 | **I · Verwaltung und Finanzen** | Bürgermeisterin **Davina Ó Néill** (44) | Büro der Bürgermeisterin · 10 Hauptamt, mit Personal, IT, Ratsbüro, Archiv und der Geschäftsstelle der Ortsgemeinden · 14 Rechnungsprüfung · 20 Kämmerei mit Stadtkasse und Steueramt, einschließlich Kurtaxe · 80 Wirtschaft und Tourismus |
 | **II · Bürger und Ordnung** | Erster Beigeordneter **Clive Holloway** (60), zugleich allgemeiner Vertreter der Bürgermeisterin | 32 Ordnungsamt mit Vollzugsdienst und Ausländerbehörde · 33 Bürgerbüro mit 34 Standesamt · 36 Straßenverkehr, Zulassung und Führerscheine · 37 Brand- und Katastrophenschutz |
-| **III · Soziales, Jugend und Bildung** | Beigeordnete **Sandrine Morel** (48) | 40 Schule, Kultur und Sport · 50 Sozialamt · 51 Jugendamt |
+| **III · Soziales, Jugend und Bildung** | Beigeordnete **Sandrine Morel** (48) | 40 Schule, Kultur und Sport · 50 Sozialamt · 51 Jugendamt · 53 Gesundheitsamt *(Entwurf)* |
 | **IV · Bauen und Umwelt** | Beigeordneter **Iwan Lowther** (49) | 61 Stadtplanung · 63 Bauordnung und Denkmalschutz · 65 Hochbau und Liegenschaften · 66 Tiefbau · 67 Grünflächen und Friedhöfe |
 
 ### Dienstformen
@@ -100,6 +100,7 @@ Die Verwaltung ist nach dem Verwaltungsgliederungsplan in **vier Dezernate** mit
 | 40 Schule, Kultur und Sport | **Hélène Dupuis** (53) |
 | 50 Sozialamt | **Rebekka Stern** (46) |
 | 51 Jugendamt | **Carys Morgan** (40) |
+| 53 Gesundheitsamt *(Entwurf)* | **Dr. Sirona Antoniou** (54), Amtsärztin |
 | 61 Stadtplanung | **Anouk Vermeulen** (44) |
 | 63 Bauordnung und Denkmalschutz | **Carwyn Price** (55) |
 | 65 Hochbau und Liegenschaften | **Julien Faure** (42) |
@@ -114,11 +115,11 @@ Die Verwaltung ist nach dem Verwaltungsgliederungsplan in **vier Dezernate** mit
 |---|---|---|
 | I | Büro der Bürgermeisterin 6 · Hauptamt 30 · Rechnungsprüfung 4 · Kämmerei 30 · Wirtschaft und Tourismus 4 | **74** |
 | II | Ordnungsamt 28 · Bürgerbüro und Standesamt 22 · Straßenverkehr 14 · Brand- und Katastrophenschutz 6 | **70** |
-| III | Schule, Kultur und Sport 12 · Sozialamt 30 · Jugendamt 45 | **87** |
+| III | Schule, Kultur und Sport 12 · Sozialamt 30 · Jugendamt 45 · Gesundheitsamt 16 *(Entwurf)* | **103** |
 | IV | Stadtplanung 9 · Bauordnung 12 · Hochbau und Liegenschaften 12 · Tiefbau 8 · Grünflächen und Friedhöfe 4 | **45** |
-| **zusammen** | | **276** |
+| **zusammen** | | **292** *(Entwurf)* |
 
-**Ausfallreserve:** rund **12 %** für Urlaub, Krankheit und Fortbildung, also **33** Stellen. Daraus ergeben sich **309 Stellen**, mit Bürgermeisterin und Beigeordneten **313**. Dazu kommen rund **20 Auszubildende** und Studierende im dualen Studium, verteilt auf alle Dezernate. Das entspricht rund **8 Stellen je 1.000 Einwohner** des Tals.
+**Ausfallreserve:** rund **12 %** für Urlaub, Krankheit und Fortbildung, also **35** Stellen. Daraus ergeben sich **327 Stellen**, mit Bürgermeisterin und Beigeordneten **331** *(Entwurf)*. Dazu kommen rund **20 Auszubildende** und Studierende im dualen Studium, verteilt auf alle Dezernate. Das entspricht rund **8 Stellen je 1.000 Einwohner** des Tals.
 
 ---
 
@@ -147,11 +148,11 @@ An der Westseite der Ategnatastraße gleich hinter dem Rhiannonring, gegenüber 
 | Erdgeschoss, Vorderflügel | Empfang, Amt 36 mit Zulassung und Führerscheinen |
 | Beletage | Sitzungssaal, Büros der Beigeordneten, Amt 10 Hauptamt, Amt 20 Kämmerei |
 | 2. Obergeschoss | Amt 80 Wirtschaft und Tourismus, Amt 40 Schule, Kultur und Sport, Amt 50 Sozialamt |
-| Seitenflügel Nord | im Erdgeschoss die Kassenhalle der Stadtkasse, darüber Amt 51 Jugendamt |
+| Seitenflügel Nord | im Erdgeschoss die Kassenhalle der Stadtkasse, darüber Amt 51 Jugendamt und Amt 53 Gesundheitsamt *(Entwurf)* |
 | Seitenflügel Süd | Amt 32 Ordnungsamt mit dem Vollzugsdienst, Ausländerbehörde |
 | Mansardgeschoss | Dezernat IV mit den Ämtern 61, 63, 65, 66 und 67, Planarchiv |
 
-- **Stellen:** rund **260**.
+- **Stellen:** rund **275** *(Entwurf)*.
 - **Gebäude:** Gebäudeführer ST-62.
 
 ---
@@ -176,7 +177,7 @@ Die Verwaltung hat **14** Dienstwagen und **2** Lastenräder. Alle fahren elektr
 
 ## 6 · Personal
 
-**Personalstruktur.** Von den **313** Stellen sind rund **47** mit Beamtinnen und Beamten besetzt, vor allem in Leitung, Ordnung und Finanzen, die übrigen rund **266** mit Tarifbeschäftigten; das entspricht dem Anteil von etwa einem Siebtel, der in den Kernverwaltungen der Gemeinden üblich ist. Gut **60 %** der Beschäftigten sind Frauen, rund ein Drittel arbeitet in Teilzeit, sodass mehr Menschen als Stellen in der Verwaltung arbeiten. Dazu kommen rund **20** Auszubildende und dual Studierende.
+**Personalstruktur.** Von den **331** Stellen sind rund **49** mit Beamtinnen und Beamten besetzt, vor allem in Leitung, Ordnung und Finanzen, die übrigen rund **282** mit Tarifbeschäftigten *(Entwurf)*; das entspricht dem Anteil von etwa einem Siebtel, der in den Kernverwaltungen der Gemeinden üblich ist. Gut **60 %** der Beschäftigten sind Frauen, rund ein Drittel arbeitet in Teilzeit, sodass mehr Menschen als Stellen in der Verwaltung arbeiten. Dazu kommen rund **20** Auszubildende und dual Studierende.
 
 **Aufstellung.** Der Aufhänger ist das, woran man sich im Rat und in der Stadt an die Person erinnert; das Öffentliche Netz greift ihn auf.
 
@@ -197,6 +198,7 @@ Die Verwaltung hat **14** Dienstwagen und **2** Lastenräder. Alle fahren elektr
 | **Hélène Dupuis** | 53 | 40 Schule, Kultur und Sport | kämpft um jede Turnhalle und jede Bühne; sitzt in mehr Vereinen, als sie zählen kann |
 | **Rebekka Stern** | 46 | 50 Sozialamt | ruhig, genau und unbestechlich; kennt die Armut hinter den hübschen Fassaden |
 | **Carys Morgan** | 40 | 51 Jugendamt | jüngste Amtsleiterin, kam aus der Stadt draußen ins Tal und hat das Amt umgekrempelt |
+| **Dr. Sirona Antoniou** | 54 | 53 Gesundheitsamt, Amtsärztin | kennt jedes Kind des Tals aus der Einschulungsuntersuchung und erkennt es zehn Jahre später noch *(Entwurf)* |
 | **Anouk Vermeulen** | 44 | 61 Stadtplanung | will die Stadt wachsen lassen, ohne dass man es sieht; Liebling der Denkmalpflege, Schrecken der Bauträger |
 | **Carwyn Price** | 55 | 63 Bauordnung und Denkmalschutz | streng nach Vorschrift, privat ein Sammler alter Ziegel und Türklinken |
 | **Julien Faure** | 42 | 65 Hochbau und Liegenschaften | kümmert sich um jedes städtische Haus wie um sein eigenes; ringt um Geld für die Kuppel der Stadtverwaltung |
