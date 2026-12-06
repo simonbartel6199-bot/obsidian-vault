@@ -101,7 +101,7 @@ Der Dampf treibt im Maschinenhaus die Turbine; neben ihr steht, grün gestrichen
 
 ---
 
-## 4 · Fernwärme *(Entwurf)*
+## 4 · Fernwärme
 
 | Feld | Angabe |
 |---|---|
