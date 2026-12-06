@@ -20,7 +20,7 @@
 
 **Was das bedeutet:** Fast alles, was die Menschen im Alltag mit Behörden zu tun haben, erledigen sie im Rathaus, im Bürgerbüro oder in der Stadtverwaltung an der Ategnatastraße. Aus dem Tal fahren muss nur, wer vor Gericht steht oder einen Termin beim Finanzamt hat.
 
-## 2 · Die Leitstelle *(Entwurf)*
+## 2 · Die Leitstelle
 
 | Feld | Angabe |
 |---|---|
@@ -39,6 +39,23 @@
 | Notfall | alarmiert das nächste freie, geeignete Rettungsmittel, das MIC nach eigenem Indikationskatalog, den Rettungshubschrauber, wenn er schneller ist; nachts die Rufbereitschaft der Dörfer per Meldeempfänger | Organisationsband Rettungsdienst Kap. 9 |
 | viele Verletzte | löst die Alarmstufe MANV aus | Organisationsband Rettungsdienst Kap. 9 |
 | Krankentransport | nimmt die Anmeldung mit ärztlicher Verordnung an und plant die Fahrten | Organisationsband Rettungsdienst Kap. 9 |
-| Fachberater | ruft sie auf Anforderung der Einsatzleitung | Organisationsband Feuerwehr Kap. 3 |
+| Fachberater | ruft sie auf Anforderung der Einsatzleitung: die Fachberater der Wehr, die in ihrem Beruf bei den Stadtwerken, der Bahn, der Seilbahn, im Forst und auf den Höfen arbeiten | Organisationsband Feuerwehr Kap. 3 |
 
 **Was das bedeutet:** Die Stimme am Notruf sitzt nicht im Tal. Wer dort anruft, wird nach Straße, Viertel und Dorf gefragt, und alarmiert wird, was in Firbrook steht.
+
+## 3 · Gericht und Justiz *(Entwurf)*
+
+| Feld | Angabe |
+|---|---|
+| **Amtsgericht** | außerhalb des Tals; Zivilsachen, Strafsachen, Familiensachen, Betreuung und Nachlass |
+| **Grundbuchamt** | beim Amtsgericht, außerhalb des Tals |
+| **Höhere Gerichte** | außerhalb des Tals |
+| **Im Tal** | die Schiedsperson der Stadt; Notar und Anwälte in den Obergeschossen der Altstadt (Viertelband Altstadt) |
+
+**Die Schiedsperson.** Streit unter Nachbarn um Hecken, Lärm und Beleidigungen kommt zuerst vor die Schiedsperson, ein Ehrenamt der Stadt. Sie hält ihre Sprechstunde im Rathaus.
+
+**Ardal Frey (69), Schiedsmann** — früher Lehrer, seit zwölf Jahren im Amt; hat noch jeden Heckenstreit mit einem Händedruck am Zaun beendet.
+
+**Früher.** Ab 1290 sprach der Richter des Fürsten im Saal des Roten Turms Recht, bis das Rathaus fertig war (GF ST-54); mit dem Stadtrecht von 1203 bekam die Stadt ein eigenes Gericht für Händel unter Bürgern (Organisationsband Stadtverwaltung Kap. 2).
+
+**Was das bedeutet:** Vor Gericht muss man aus dem Tal. Was sich unter Nachbarn klären lässt, klärt sich im Rathaus.

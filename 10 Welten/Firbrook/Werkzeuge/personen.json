@@ -13646,6 +13646,20 @@
   "art": "zelle"
  },
  {
+  "name": "Ardal Frey",
+  "alter": 69,
+  "rolle": "Schiedsmann",
+  "text": "früher Lehrer, seit zwölf Jahren im Amt; hat noch jeden Heckenstreit mit einem Händedruck am Zaun beendet.",
+  "band": "Themenband_Behoerden",
+  "abschnitt": "3 · Gericht und Justiz *(Entwurf)*",
+  "kopf": [
+   "Themenband Behörden *(Entwurf)*",
+   "3 · Gericht und Justiz *(Entwurf)*"
+  ],
+  "zeile": 57,
+  "art": "prosa"
+ },
+ {
   "name": "Saoirse Duffy",
   "alter": 35,
   "rolle": "Grundschule Gartenfeld Ost",
