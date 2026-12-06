@@ -354,3 +354,9 @@
 |---|---|---|---|---|---|---|
 | Vorlesung | Anlass: zu jeder Vorlesung | *(offen)* | *(offen)* | Themenband Bildung 5 | Anlass · Konzert | Alle 350 sind nie zugleich da: Nicht jeder Tag ist ein Vorlesungstag, manches läuft aus der Ferne, und nicht jeder kommt zu jeder Vorlesung; so reichen die Plätze an den Langtische… |
 | Schulfeier | *(offen)* | *(offen)* | *(offen)* | Themenband Bildung 2 | Veranstaltungswort · Fest | Patrick Carroll (58), Rektor der Grundschule Gartenfeld West — spielt Fiedel und eröffnet jede Schulfeier mit einem irischen Reel. |
+
+### Aus Themenband Kitas · 2026-12-06
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Fußball auf der Wiese | jeden Mittag | *(offen)* | *(offen)* | Themenband Kitas 2 | Zeitangabe · Fest | Janto Girard (31), Leiter der Kita im Osten — spielt jeden Mittag mit den Großen Fußball auf der Wiese hinter der Kita. |
