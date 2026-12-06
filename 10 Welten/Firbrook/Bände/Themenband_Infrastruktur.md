@@ -242,7 +242,7 @@ Dazu heizt das Heizkraftwerk den Bahnhof (Gebäudeführer ST-45).
 
 ---
 
-## 9 · Was quer liegt *(Entwurf)*
+## 9 · Was quer liegt
 
 **Ein Kraftwerk für fast alles.** Das Heizkraftwerk an der Isabeaustraße hängt an fast jedem Kapitel dieses Bandes: Es macht Strom (Kapitel 3) und Wärme (Kapitel 4), verbrennt den Müll der Abfuhr und den Klärschlamm der Kläranlage (Kapitel 5), bekommt Kohle und Hackschnitzel über das Anschlussgleis (Kapitel 7) und trägt auf seinem Schornstein einen Mobilfunkmast (Kapitel 8). In seiner Netzleitstelle laufen Strom, Wärme und Wasser zusammen. Fällt es aus, merkt es das ganze Tal.
 
@@ -254,6 +254,6 @@ Dazu heizt das Heizkraftwerk den Bahnhof (Gebäudeführer ST-45).
 
 **Der Kohleausstieg.** Er berührt drei Kapitel zugleich: Fällt der Kohlekessel weg, braucht das Heizkraftwerk mehr Holz (Kapitel 3), das Anschlussgleis bringt dann Hackschnitzel statt Kohle (Kapitel 7), und eine größere Geothermie würde die Fernwärme verändern (Kapitel 4). Holz aus dem Tal gibt es wegen der Schutzgebiete nur wenig (Natur- und Klimaband); im Stadtrat wird darüber gestritten.
 
-**Wenn die Pässe zu sind.** Im Winter hängen Post, Güter und Brennstoff an der Bahn durch die Engstelle und an der Bundesstraße daneben. Beide hält der Bauhof frei, so lange es geht.
+**Wenn die Pässe zu sind.** Im Winter hängen Post, Güter und Brennstoff an der Bahn durch die Engstelle und an der Bundesstraße daneben. Die Bundesstraße hält der Bauhof frei, die Gleise die Verkehrsbetriebe, so lange es geht.
 
 **Überschneidungen mit anderen Bänden.** Straßenbahn, Busse und Fahrstrom stehen im Themenband Nahverkehr, die Stadtwerke als Unternehmen im Organisationsband Stadtwerke, Amt 66 und die Lawinenkommission im Organisationsband Stadtverwaltung, Quellen, Schutzgebiete und Hochwasser im Natur- und Klimaband. Die Spedition, die Läden mit Post und das Gewerbe an der Bahn gehören in den Themenband Wirtschaft und Handel *(vorgemerkt)*.
