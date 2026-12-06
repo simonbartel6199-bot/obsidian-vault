@@ -70,6 +70,7 @@ Grenze zu Gartenfeld, vom Bahnhof an den Betriebshöfen vorbei zur Rennstrecke, 
   - [[Themenband_Infrastruktur#3 · Strom]]
   - [[Themenband_Infrastruktur#4 · Fernwärme]]
   - [[Themenband_Infrastruktur#6 · Straßen, Brücken und Pässe]]
+  - [[Themenband_Infrastruktur#7 · Güterverkehr]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#1 · Überblick]]
   - [[Themenband_Nahverkehr#2 · Die Verkehrsbetriebe]]

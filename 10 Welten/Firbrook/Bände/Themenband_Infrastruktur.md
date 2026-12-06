@@ -186,3 +186,32 @@ Dazu heizt das Heizkraftwerk den Bahnhof (Gebäudeführer ST-45).
 **Über das Jahr.** Im Frühjahr kehren, flicken und prüfen: Die Frostschäden kommen zum Vorschein, Amt 66 schreibt sie auf, der Bauhof flickt. Im Sommer bauen Amt 66 und Stadtwerke, wenn die Straßen trocken sind und Leitungen unter ihnen getauscht werden müssen. Im Herbst füllt der Bauhof das Splittlager. Im Winter räumen und streuen.
 
 **Was daraus folgt.** Die Stadt ist auf kurzen Wegen gebaut, die Altstadt für Fußgänger. Wer ins Vorland will, fährt durch die Engstelle; wer über die Berge will, fragt im Winter erst, ob der Pass offen ist.
+
+---
+
+## 7 · Güterverkehr *(Entwurf)*
+
+| Feld | Angabe |
+|---|---|
+| **Güterbahnhof** | Güterbahnhof Gartenfeld, östlich der Hauptstrecke südlich des Bahnhofs, ca. 430 × 193 m (8,3 ha): sechs Rangier- und Abstellgleise, Freiladegleis mit Ladestraße und Portalkran, Güterschuppen, Wartungshalle für RE und RB, Lokschuppen der Güterlok |
+| **Anschlussgleise** | zum Gewerbe an der Bahn (ca. 460 m) und zum Heizkraftwerk entlang der Isabeaustraße (ca. 3,2 km) |
+| **Lok** | das **Krokodil** (Ce 6/8) |
+| **Betrieb** | Firbrooker Verkehrsbetriebe, Zweig Güterverkehr |
+| **Straße** | Lastwagen über Bundesstraße, Herluinstraße und Isabeaustraße, nicht durch die Wohnstraßen |
+| **Weiter in die Stadt** | Spedition Lavoie mit Lastwagen und Alke-Transportern |
+
+**Was ins Tal kommt.** Fast alles, was das Tal von außen braucht und nicht über die Pässe kommt, kommt mit der Bahn durch die Engstelle. Auf den Gleisen des Güterbahnhofs stehen Wagen mit Salz, Baustoffen, Holz und Brennstoff für das Heizkraftwerk; dazu kommen Kesselwagen mit Gefahrgut, vor allem Heizöl und Diesel für die Tankstellen des Tals (Viertelband Gartenfeld). Hinaus gehen Holz aus den Sägewerken, Käse von den Höfen und, was das Gewerbe an der Bahn baut.
+
+**Das Krokodil.** Die Güterzüge zieht das Krokodil, eine schwere Elektrolok mit langer Nase vorn und hinten. Es holt die Wagen am Übergabebahnhof im Vorland ab, bringt sie durch die Engstelle auf den Güterbahnhof und fährt sie von dort auf die Anschlussgleise. Abends steht es im Lokschuppen. Die Verkehrsbetriebe fahren den Güterverkehr als eigenen Zweig neben Straßenbahn, Bus, Bahn und Seilbahn.
+
+**Der Güterbahnhof.** Hier wird umgeladen. Der Wagenmeister **Duncan Ross** prüft jeden Güterwagen, der ins Tal kommt, auf Bremsen, Kupplungen und Ladung. Am Portalkran hebt **Piotr Woźniak** Container und Paletten vom Zug, aus zwanzig Metern Höhe mit Blick über das ganze Viertel. Die **Spedition Lavoie** unter **Hélène Lavoie** lädt die Ladung auf Lastwagen und, für die Gassen der Altstadt, auf kleine Alke-Transporter um. Neben den Gleisen liegen Güterschuppen, Wartungshalle und Lokschuppen.
+
+**Die Anschlussgleise.** Ein kurzes Gleis von rund 460 m führt in das Gewerbe an der Bahn, zur Zimmerei, zu den Lagerhäusern und Werkstätten. Das lange Gleis läuft 3,2 km neben der Isabeaustraße zum Heizkraftwerk; auf ihm kommen Steinkohle und Hackschnitzel für die Kessel (Kapitel 3). Wenn der Kohlezug die Isabeaustraße entlangfährt, halten an den Übergängen die Autos.
+
+**Gefahrgut.** Kesselwagen mit Heizöl und Diesel stehen auf einem eigenen Gleis am Rand des Güterbahnhofs. Bei Gefahrgut ist die Hauptwache der Feuerwehr zuständig (Stadtbuch, Kapitel 5).
+
+**Über die Straße.** Was nicht mit der Bahn kommt, kommt mit Lastwagen über die Bundesstraße durch die Engstelle, im Sommer auch über die Pässe. Die Lastwagen fahren über Herluinstraße und Isabeaustraße zum Gewerbe und zum Güterbahnhof, nicht durch die Wohnstraßen (Viertelband Gartenfeld).
+
+**Über das Jahr.** Im Herbst kommen die meisten Züge: Brennstoff für den Winter und Baustoffe, bevor der Schnee kommt. Im Advent bringt die Bahn, was Weihnachtsmarkt, Läden und Hotels brauchen; Hélène Lavoies Tafel ist dann voll. Im Winter, wenn die Pässe zu sind, ist die Bahn die wichtigste Verbindung nach draußen. Nachts hört man in Gartenfeld das Rangieren auf dem Güterbahnhof.
+
+**Was daraus folgt.** Das Tal bekommt seine Güter zum großen Teil mit der Bahn; so bleiben die Lastwagen aus den Wohnstraßen und die Gassen der Altstadt den kleinen Transportern.

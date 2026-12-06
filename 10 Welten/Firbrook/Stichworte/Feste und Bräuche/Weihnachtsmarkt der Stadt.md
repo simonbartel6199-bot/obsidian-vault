@@ -67,6 +67,8 @@ Weihnachtsmarkt der Stadt
   - [[Stadtbuch#Im Jahreslauf]]
   - [[Stadtbuch#Wer mit wem nicht redet]]
   - [[Stadtbuch#Die Fraktionen]]
+- [[Themenband_Infrastruktur]]
+  - [[Themenband_Infrastruktur#7 · Güterverkehr]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#11 · Wenn die Glocken läuten]]
 - [[Themenband_Nahverkehr]]
