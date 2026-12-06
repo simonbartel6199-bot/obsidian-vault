@@ -146,9 +146,33 @@
 
 **Wann es voll ist.** Am 1. April, wenn der neue Kurs der Pflegeschule in der Rotunde steht, und am 1. September, wenn in den Betrieben die neuen Auszubildenden anfangen. An den Schultagen der Berufsschule ist der erste RE am Morgen voller Auszubildender.
 
-## 5 · Isla-Hochschule
+## 5 · Isla-Hochschule *(Entwurf)*
 
-*(folgt)*
+| Feld | Angabe |
+|---|---|
+| **Träger** | das Kloster (Abt Ciarán) |
+| **Gegründet** | 1923 von Abt Aodh aus der Klosterschule von 1763; erste Rektorin Professorin Eilidh MacFie |
+| **Fächer** | Theologie, Kirchenmusik und Handschriftenkunde (Bauwerksbuch Kloster, Kapitel 9) |
+| **Größe** | rund 350 Studierende, rund 40 Lehrende, Mönche und Gastdozenten |
+| **Wer dort studiert** | junge Mönche, Priesteramtskandidaten und weltliche Studierende |
+| **Liegenschaft** | College-Hof in der Nordwestecke des Klosterbezirks, 40 × 42 m, Klosterbrunn (GF ST-30, Bauwerksbuch Kloster) |
+
+**Leitung.** Die Hochschule hat eine weltliche und eine geistliche Leitung. Die Rektorin führt Lehre, Prüfungen und Verwaltung; der Spiritual begleitet die Mönche und Priesteramtskandidaten und hält die Gebetszeiten in der Kollegskapelle.
+- **Daireann Egan (58), Rektorin der Isla-Hochschule** — Professorin für Handschriftenkunde, steigt jeden Morgen zuerst in die Werkstatt über der Bibliothek und sieht nach, welches Blatt über Nacht getrocknet ist. Hat das Bild von Eilidh MacFie in ihr Arbeitszimmer gehängt, gegenüber dem Fenster zum Hof.
+- **Pater Timotheus (64), Spiritual der Isla-Hochschule** — Mönch des Klosters und Lehrer für Choral. Singt jeden Morgen in der Kollegskapelle vor, bevor die Vorlesungen beginnen, und hört am Abend in der Great Hall jedem zu, der reden will.
+
+**Der College-Hof.** Vier Flügel um einen Hof mit Brunnenhaus. Im Nordflügel liegen unter dem Torturm die Torhalle mit dem Standbild der Isla und den Namen der ersten Jahrgänge, dahinter Hörsäle und Seminarräume. Im Westflügel ist die Bibliothek mit Lesesaal, darüber die Werkstatt, in der die alten Handschriften des Klosters restauriert werden. Im Ostflügel liegen der Musiksaal mit der Orgel von 1923 und die Übungsräume, im Südflügel die Great Hall und die Kollegskapelle (Bauwerksbuch Kloster, Kapitel 9).
+
+**Wohnen.** In den Obergeschossen und im Dach wohnen die Dozenten und rund 40 bis 60 Studierende, die sich keine Wohnung leisten können oder über Förderprogramme studieren. Alle anderen wohnen in der Stadt, viele in Klosterbrunn und in den Speichern am Speicherufer.
+
+**Studierende:**
+- **Elen von Eporedor (26)** — studiert Geschichte und betreut den Lesesaal in Wohnturm 5 der Burg.
+- **Ffion Jenkins (25)** — fährt jeden Tag mit Passbus und Straßenbahn aus Candlewick herunter und schreibt ihre Abschlussarbeit über die Sprache der Rückkehrer.
+- **Maja Thomson (26)** — studiert an der Hochschule und arbeitet an Spieltagen an der Kasse.
+
+**Für die Stadt.** Die Hochschule bietet Kurse in Kirchenmusik an; wer Kirchenmusik lernen will, geht hierher (Themenband Kirchen und Glaube). Besucher dürfen tagsüber in die Torhalle, in den Hof und in die Kapelle.
+
+**Wann es voll ist.** Mit Beginn der Semester im Oktober und April; morgens vor den Vorlesungen in der Kollegskapelle und mittags in der Great Hall. Zu den Semesterferien wird es im Hof still.
 
 ## 6 · Volkshochschule
 

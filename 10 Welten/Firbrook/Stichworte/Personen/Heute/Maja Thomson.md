@@ -7,7 +7,7 @@ aliases: ["FB-P-00654"]
 alter: 26
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Maja Thomson
@@ -20,10 +20,12 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - studiert an der Hochschule und arbeitet an Spieltagen an der Kasse
 - Kennt die Dauerkarteninhaber beim Gesicht
+- studiert an der Hochschule und arbeitet an Spieltagen an der Kasse
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Alan Crawford]] · [[Dale Gallant]] · [[Jake Ellison]] · [[Lucas Simard]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]
+- [[Themenband_Bildung#5 · Isla-Hochschule]]
 - [[Viertelband_Ost#13 · Menschen]]

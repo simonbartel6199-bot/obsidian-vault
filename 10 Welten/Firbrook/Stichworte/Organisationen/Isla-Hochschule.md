@@ -25,7 +25,7 @@ Hochschule für Theologie der Abtei St. Johannes in Klosterbrunn.
 - rund 40–60 im Wohnheim am Kloster
 
 ## Verbunden mit
-- [[Kloster (Klosterbrunn)]] · [[Abtei St. Johannes]] · [[Klosterbrunn]] · [[Abt Aodh]] · [[Isla]]
+- [[Kloster (Klosterbrunn)]] · [[Abtei St. Johannes]] · [[Klosterbrunn]] · [[Abt Aodh]] · [[Isla]] · [[Pater Timotheus]] · [[Daireann Egan]]
 
 ## Personen (6)
 - [[Wendy Booth]] (66) · Pförtnerin der Hochschule

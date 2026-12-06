@@ -14176,6 +14176,76 @@
   "art": "prosa"
  },
  {
+  "name": "Daireann Egan",
+  "alter": 58,
+  "rolle": "Rektorin der Isla-Hochschule",
+  "text": "Professorin für Handschriftenkunde, steigt jeden Morgen zuerst in die Werkstatt über der Bibliothek und sieht nach, welches Blatt über Nacht getrocknet ist. Hat das Bild von Eilidh MacFie in ihr Arbeitszimmer gehängt, gegenüber dem Fenster zum Hof.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "5 · Isla-Hochschule *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "5 · Isla-Hochschule *(Entwurf)*"
+  ],
+  "zeile": 161,
+  "art": "prosa"
+ },
+ {
+  "name": "Pater Timotheus",
+  "alter": 64,
+  "rolle": "Spiritual der Isla-Hochschule",
+  "text": "Mönch des Klosters und Lehrer für Choral. Singt jeden Morgen in der Kollegskapelle vor, bevor die Vorlesungen beginnen, und hört am Abend in der Great Hall jedem zu, der reden will.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "5 · Isla-Hochschule *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "5 · Isla-Hochschule *(Entwurf)*"
+  ],
+  "zeile": 162,
+  "art": "prosa"
+ },
+ {
+  "name": "Elen von Eporedor",
+  "alter": 26,
+  "rolle": "",
+  "text": "studiert Geschichte und betreut den Lesesaal in Wohnturm 5 der Burg.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "5 · Isla-Hochschule *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "5 · Isla-Hochschule *(Entwurf)*"
+  ],
+  "zeile": 169,
+  "art": "prosa"
+ },
+ {
+  "name": "Ffion Jenkins",
+  "alter": 25,
+  "rolle": "",
+  "text": "fährt jeden Tag mit Passbus und Straßenbahn aus Candlewick herunter und schreibt ihre Abschlussarbeit über die Sprache der Rückkehrer.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "5 · Isla-Hochschule *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "5 · Isla-Hochschule *(Entwurf)*"
+  ],
+  "zeile": 170,
+  "art": "prosa"
+ },
+ {
+  "name": "Maja Thomson",
+  "alter": 26,
+  "rolle": "",
+  "text": "studiert an der Hochschule und arbeitet an Spieltagen an der Kasse.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "5 · Isla-Hochschule *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "5 · Isla-Hochschule *(Entwurf)*"
+  ],
+  "zeile": 171,
+  "art": "prosa"
+ },
+ {
   "name": "Anatolius O'Donnell",
   "alter": 63,
   "rolle": "Dompropst",

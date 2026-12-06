@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1090,
+ "naechste": 1092,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -647,7 +647,7 @@
    "name": "Eilidh MacFie",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Eilidh MacFie.md",
    "geburtsjahr": null,
-   "zeit": null,
+   "zeit": "1763–1923 (Jahreszahlen in den Fundstellen)",
    "rolle": "Erste Rektorin ist Professorin Eilidh MacFie, eine Nachfahrin aus Islas Familie.",
    "status": "aktiv",
    "seit": "2026-12-03"
@@ -10902,6 +10902,26 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Pflegepädagogin"
+  },
+  {
+   "id": "FB-P-01090",
+   "seit": "2026-12-06",
+   "name": "Daireann Egan",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Daireann Egan.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Rektorin der Isla-Hochschule"
+  },
+  {
+   "id": "FB-P-01091",
+   "seit": "2026-12-06",
+   "name": "Pater Timotheus",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Pater Timotheus.md",
+   "geburtsjahr": 1962,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Spiritual der Isla-Hochschule"
   }
  ],
  "weltjahr": 2026,

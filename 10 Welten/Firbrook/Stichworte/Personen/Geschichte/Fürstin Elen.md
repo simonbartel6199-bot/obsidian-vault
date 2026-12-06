@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Elen", "FB-P-00090"]
 zeit: "1632–1632 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nord"]
+quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Bildung", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Fürstin Elen
@@ -21,6 +21,7 @@ Fürstin Elen regiert für ihren minderjährigen Sohn.
 - 1632 · Die Söldner: Hinter der Mauer wartet die Stadt, bis Fürstin Elen sie freikauft.
 - Fürstin Elen regiert für ihren minderjährigen Sohn.
 - Elen reitet mit drei Begleitern aus dem Tor, verhandelt zwei Tage lang im Lager der Söldner und kauft die Stadt frei, mit dem Silber der Burg, des Rats und der Kathedrale.
+- Elen von Eporedor (26) — studiert Geschichte und betreut den Lesesaal in Wohnturm 5 der Burg.
 - Elen von Eporedor (26), Lesesaal der Burg
 
 ## Verbunden mit
@@ -31,4 +32,5 @@ Fürstin Elen regiert für ihren minderjährigen Sohn.
 - [[Gebaeudefuehrer#ST-10 · Stadtmauer mit vier Stadttoren · B]]
 - [[Gebaeudefuehrer#ST-34 · Burg · G]]
 - [[Geschichtsbuch#Die Söldner (1632)]]
+- [[Themenband_Bildung#5 · Isla-Hochschule]]
 - [[Viertelband_Nord#13 · Menschen]]

@@ -35,6 +35,8 @@ tags: [firbrook, stichwort, straße, entwurf]
   - … und 2 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]
+- [[Themenband_Bildung]]
+  - [[Themenband_Bildung#5 · Isla-Hochschule]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#2 · Wasser]]
   - [[Themenband_Infrastruktur#6 · Straßen, Brücken und Pässe]]

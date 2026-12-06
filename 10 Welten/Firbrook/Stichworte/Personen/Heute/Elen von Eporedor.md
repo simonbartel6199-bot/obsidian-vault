@@ -7,7 +7,7 @@ aliases: ["FB-P-00371"]
 alter: 26
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Elen von Eporedor
@@ -20,9 +20,11 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Nichte des Burgherrn Alwyn von Eporedor, studiert Geschichte an der Isla-Hochschule und betreut den Lesesaal in Wohnturm 5
 - Ist die Erste der Familie seit Generationen, die selbst Führungen gibt, und erzählt von 1848 ohne Ausreden
+- studiert Geschichte und betreut den Lesesaal in Wohnturm 5 der Burg
 
 ## Verbunden mit
 - [[Unterstadt]] · [[Bela Gerung]] · [[Isla-Hochschule]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
+- [[Themenband_Bildung#5 · Isla-Hochschule]]

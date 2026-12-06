@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00003"]
 zeit:
 organisation: []
-quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer"]
+quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Themenband_Bildung"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Abt Ciarán
@@ -21,6 +21,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - Der Konvent. Rund 60 Mönche leben hier nach der Regel des heiligen Benedikt, geleitet vom Abt; heute ist es Abt Ciarán.
 - Heute: Abt ist Ciarán.
 - Eingang: zur Gartenseite eine rote Tudortür mit gestuftem Gewände und Tudorrosen; darüber ein kantiger Erker über zwei Geschosse auf gestufter Konsole, mit Maßwerkbrüstung und dem Wappen des Abtes Ciarán: geviert aus dem Wappen der Abtei und einer goldenen Laterne auf Grün, darunter LUX IN VALLE.
+- das Kloster (Abt Ciarán)
 
 ## Verbunden mit
 - 
@@ -31,3 +32,4 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - [[Bauwerksbuch_Kloster#Der Bau in Etappen]]
 - [[Gebaeudefuehrer#ST-30 · Kloster · G]]
 - [[Gebaeudefuehrer#Abtshaus]]
+- [[Themenband_Bildung#5 · Isla-Hochschule]]
