@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Truppführer
 - Absturzsicherung, Drohnenpilot, Motorkettensäge
 - Seilbahn, in der Saison gebunden
-- schmal, glattes Gesicht, schwarze Haare mit Undercut; Mechatroniker bei der Seilbahn, kennt die Bergung aus der Kabine; Experte der Wehr für die Seilbahn, leitet im Jahreslauf die Übungen zur Bergung aus der Kabine *(Entwurf)*
+- schmal, glattes Gesicht, schwarze Haare mit Undercut; Mechatroniker bei der Seilbahn, kennt die Bergung aus der Kabine; Experte der Wehr für die Seilbahn, leitet im Jahreslauf die Übungen zur Bergung aus der Kabine
 
 ## Verbunden mit
 - [[Freiwillige Feuerwehr der Stadt]]

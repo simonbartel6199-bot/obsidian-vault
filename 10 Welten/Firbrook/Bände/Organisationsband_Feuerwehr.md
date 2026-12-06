@@ -136,7 +136,7 @@ Die Wehr ist **rein ehrenamtlich**, ohne Tagbereitschaft und ohne Wachbesetzung.
 
 ### Fachberater und Fachgruppen
 
-**Fachberater** *(Entwurf)* beraten die Einsatzleitung in ihrem Fach; sie kommen von außerhalb der Wehr und bringen ihr Wissen aus dem Beruf mit. Gerufen werden sie von der Einsatzleitung über die Leitstelle. Die Kameradinnen und Kameraden mit demselben Wissen leiten in der Wehr die Übungen dazu (Personenband).
+**Fachberater** beraten die Einsatzleitung in ihrem Fach; sie kommen von außerhalb der Wehr und bringen ihr Wissen aus dem Beruf mit. Gerufen werden sie von der Einsatzleitung über die Leitstelle. Die Kameradinnen und Kameraden mit demselben Wissen leiten in der Wehr die Übungen dazu (Personenband).
 
 | Fach | Fachberater | Beruf | Wann |
 |---|---|---|---|
@@ -161,7 +161,7 @@ Die Wehr ist **rein ehrenamtlich**, ohne Tagbereitschaft und ohne Wachbesetzung.
 | **Landwirtschaft** | Lorenz Wiegand (34) | Landwirt, Hofladen Wiegand | Silos, Güllegruben, Heubrände, große Tierbestände |
 | **Eis und Wasserrettung** | Gavin Hartley (46) | Schwimmmeister im Hallenbad | Einbruch ins Eis, Rettung aus Seen, Fluss und Kanal |
 
-**Kathleen Garrido (49), Chemikerin** — leitet das Wasserlabor der Stadtwerke, in dem Hana Tanaka arbeitet; kennt jeden Stoff, der je in die Firwater gelangt ist. *(Entwurf)*
+**Kathleen Garrido (49), Chemikerin** — leitet das Wasserlabor der Stadtwerke, in dem Hana Tanaka arbeitet; kennt jeden Stoff, der je in die Firwater gelangt ist.
 
 **Matthis Giroux (46), Tragwerksplaner** — hat für fast jedes Dach der Altstadt die Schneelast gerechnet.
 
@@ -238,7 +238,7 @@ Zwischen 5 und 6 die Durchfahrt unter dem Uhrenturm, ohne Stellplatz. Drehleiter
 
 | Platz | Typ | Baujahr | Fahrgestell · Aufbau | Besatzung | Schwerpunkt | Typische Beladung | Besonderheiten |
 |---|---|---|---|---|---|---|---|
-| 1 | **ELW 1** | 2021 | VW Crafter · Schäfer | 1/2 | Führungsunterstützung von Zug und Verband | Normbeladung ELW 1: Funk, Lagekarten, Führungsmittel, Warnkleidung | zwei Arbeitsplätze mit je zwei Bildschirmen, getrenntes Büro- und Funknetz, vier Digitalfunkgeräte, Telefonanlage mit zwei Mobilfunkkarten, Drucker; Drohnenkoffer mit Drohne mit Zoom-, Weitwinkel- und Wärmebildkamera, zwei Fernsteuerungen, Akkus mit Ladegerät, Tablet, Laptop, aufstellbarem Bildschirm, Powerstation und Material zur Absicherung des Landeplatzes; ein Satz roter Westen für die Fachberater mit den Klettstreifen aller Fächer *(Entwurf)* |
+| 1 | **ELW 1** | 2021 | VW Crafter · Schäfer | 1/2 | Führungsunterstützung von Zug und Verband | Normbeladung ELW 1: Funk, Lagekarten, Führungsmittel, Warnkleidung | zwei Arbeitsplätze mit je zwei Bildschirmen, getrenntes Büro- und Funknetz, vier Digitalfunkgeräte, Telefonanlage mit zwei Mobilfunkkarten, Drucker; Drohnenkoffer mit Drohne mit Zoom-, Weitwinkel- und Wärmebildkamera, zwei Fernsteuerungen, Akkus mit Ladegerät, Tablet, Laptop, aufstellbarem Bildschirm, Powerstation und Material zur Absicherung des Landeplatzes; ein Satz roter Westen für die Fachberater mit den Klettstreifen aller Fächer |
 | 2 | **HLF 20** | 2026 | MB Atego · Schlingmann | 1/5 | Erstangriff Brand und Technische Hilfe in der Stadt | DIN 14530-27: 4 Pressluftatmer, 1.600 l Wasser, Schaum, hydraulischer Rettungssatz, Stromerzeuger, Tauchpumpe, Steckleiter, Wärmebildkamera | kompakt für enge Straßen; Aufbau aus Edelstahl und Aluminium; Rettungssatz, Licht und Werkzeug im Akkusystem; Selbstschutzanlage; Druckabgang an der Front; Dachbeladung vom Boden aus entnehmbar |
 | 3 | **DLK 23/12** | 2021 | Iveco Eurocargo · Magirus | 1/2 | Menschenrettung und Löschangriff aus der Höhe | Normbeladung DLK: Rettungskorb, Krankentragenhalterung, Wasserführung, Höhensicherung | niedrige Bauart für Durchfahrten und enge Gassen; Gelenkarm reicht 4,9 m über Kanten und in die Tiefe; Lastösen bis 4.000 kg |
 | 4 | **TLF 20/40** | 2010 | Iveco Eurocargo 4×4 · Magirus | 1/2 | Brand ohne Hydrant, Wald und Vegetation, Pendelverkehr | DIN 14530-21: 4.600 l Wasser, Pressluftatmer, Schaum | Faltbehälter 10.000 l, 2 Hitzeschutzanzüge, Motorkettensäge, Stromerzeuger 6 kVA, Bioversal, Ölbindemittel mit Streuwagen, Kaffeemaschine für lange Einsätze |
@@ -772,7 +772,7 @@ Am HLF 20 gilt das Muster für alle: Die Bergsilhouette beginnt an der Tür der 
 | **Rot** | Zugführer und C-Dienst |
 | **Gelb** | B-Dienst |
 
-**Westen** tragen der **A-Dienst**, die **Fachberater** (Kapitel 3, rot) *(Entwurf)* und die **Einsatzabschnittsleiter** — diese nur, wenn sie nicht schon eine Funktion mit Koller haben. Die **Drohnenpiloten** tragen im Einsatz die graue Weste der Fachgruppe, weil sie dann allein für die Drohne zuständig sind; die Leitung der Fachgruppe trägt Dunkelblau. Von außen tragen nur **LNA und OrgL** eine Weste; die übrigen Fachleute von außen tragen keine Weste der Wehr, außer den Fachberatern. Die rote Weste tragen nur die Fachberater; für jedes Fach gibt es einen Klettstreifen mit seinem Namen. Ein Satz Westen und alle Klettstreifen liegen im ELW 1. *(Entwurf)*
+**Westen** tragen der **A-Dienst**, die **Fachberater** (Kapitel 3, rot) und die **Einsatzabschnittsleiter** — diese nur, wenn sie nicht schon eine Funktion mit Koller haben. Die **Drohnenpiloten** tragen im Einsatz die graue Weste der Fachgruppe, weil sie dann allein für die Drohne zuständig sind; die Leitung der Fachgruppe trägt Dunkelblau. Von außen tragen nur **LNA und OrgL** eine Weste; die übrigen Fachleute von außen tragen keine Weste der Wehr. Die rote Weste ist für die Fachberater; für jeden Fachberater gibt es einen Klettstreifen.
 
 ---
 
@@ -812,7 +812,7 @@ Die Wehren von Glenhaven, Neelville und Candlewick sind **eigene Wehren** mit ei
 ---
 
 
-## 14 · Übungskalender *(Entwurf)*
+## 14 · Übungskalender
 
 **Zweck:** die Übungsdienste der Hauptwache und die gemeinsamen Dienste beider Wachen vom 7. Dezember 2026 bis 31. Dezember 2027, nach den Formeln in Kapitel 11. An Feiertagen ist keine Übung. Was geübt wird und wer die Übung leitet, wird später festgelegt.
 

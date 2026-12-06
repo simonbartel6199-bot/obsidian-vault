@@ -59,3 +59,14 @@
 **Früher.** Ab 1290 sprach der Richter des Fürsten im Saal des Roten Turms Recht, bis das Rathaus fertig war (GF ST-54); mit dem Stadtrecht von 1203 bekam die Stadt ein eigenes Gericht für Händel unter Bürgern (Organisationsband Stadtverwaltung Kap. 2).
 
 **Was das bedeutet:** Vor Gericht muss man aus dem Tal. Was sich unter Nachbarn klären lässt, klärt sich im Rathaus.
+
+## 4 · Finanzamt *(Entwurf)*
+
+| Feld | Angabe |
+|---|---|
+| **Finanzamt** | außerhalb des Tals; Einkommen- und Lohnsteuer, Umsatzsteuer, Körperschaftsteuer, die Messbeträge für Grund- und Gewerbesteuer |
+| **Im Tal** | Amt 20 Kämmerei mit Stadtkasse und Steueramt: Grundsteuer, Gewerbesteuer, Hundesteuer und Gästebeitrag (Kurtaxe) (Organisationsband Stadtverwaltung); Steuerberater in den Obergeschossen der Altstadt (Viertelband Altstadt) |
+
+**Wer was bekommt.** Das Finanzamt setzt die Messbeträge fest, die Stadt erhebt danach Grund- und Gewerbesteuer selbst; aus Einkommen- und Umsatzsteuer bekommt sie ihren Anteil.
+
+**Was das bedeutet:** Mit dem Finanzamt hat man im Tal per Post und online zu tun; für die Steuern der Stadt geht man in die Kämmerei an der Ategnatastraße.

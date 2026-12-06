@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sehr groß und schlank, kantiges Gesicht mit hohen Wangenknochen, dunkelblonde Haare kurz geschnitten, an den Händen kleine Brandflecken vom Löten
 - Elektrikerin bei den Stadtwerken, ledig, wohnt in Kirchacker
 - Hat beim Gruppenführerlehrgang jede Prüfung bestanden und sich auf dem Heimweg verfahren
-- Expertin der Wehr für Strom und Energie; leitet im Jahreslauf die Übungen an Leitungen und elektrischen Anlagen. *(Entwurf)*
+- Expertin der Wehr für Strom und Energie; leitet im Jahreslauf die Übungen an Leitungen und elektrischen Anlagen
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke]]

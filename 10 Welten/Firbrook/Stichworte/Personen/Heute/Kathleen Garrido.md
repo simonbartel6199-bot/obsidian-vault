@@ -20,8 +20,8 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Chemikerin, Leitung des Wasserlabors der Stadtwerke
 - Gefahrgut, Austritt, unbekannte Stoffe
-- leitet das Wasserlabor der Stadtwerke, in dem Hana Tanaka arbeitet; kennt jeden Stoff, der je in die Firwater gelangt ist. *(Entwurf)*
-- Chemikerin, Leitung des Wasserlabors *(Entwurf)*
+- leitet das Wasserlabor der Stadtwerke, in dem Hana Tanaka arbeitet; kennt jeden Stoff, der je in die Firwater gelangt ist
+- Chemikerin, Leitung des Wasserlabors
 
 ## Verbunden mit
 - [[Stadtwerke]] · [[Hana Tanaka]] · [[Firwater]]

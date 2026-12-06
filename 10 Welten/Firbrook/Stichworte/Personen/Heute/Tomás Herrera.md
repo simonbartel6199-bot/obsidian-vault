@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Groß und kräftig, breites Gesicht mit dunklen Augen und einer kleinen Narbe am Kinn, Glatze aus Überzeugung, dazu ein sorgfältig gestutzter schwarzer Bart
 - Lokführer auf der Nebenbahn, Wechselschicht; verheiratet, ein Kind, wohnt in Gartenfeld
 - Kann jeden Knoten blind und mit links und bringt ihn den Neuen am liebsten im Dunkeln bei
-- Experte der Wehr für die Bahn; leitet im Jahreslauf die Übungen an Gleisen und Oberleitung. *(Entwurf)*
+- Experte der Wehr für die Bahn; leitet im Jahreslauf die Übungen an Gleisen und Oberleitung
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Freiwillige Feuerwehr der Stadt]]

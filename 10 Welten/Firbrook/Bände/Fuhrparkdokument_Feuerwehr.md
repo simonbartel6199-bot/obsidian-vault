@@ -83,7 +83,7 @@ Die Tore der Hauptwache lassen **3,5 m** Breite und **4,0 m** Höhe frei, die St
 
 **Sondertechnik.** **Vier Digitalfunkgeräte**, eingebunden über ein Funk-IP-System, eigene Antennenanlage auf dem Dach; Telefonanlage mit **zwei Mobilfunkkarten**. Stromversorgung im Stand über einen Landanschluss am Heck.
 
-**Beladung.** Typische Beladung (Organisationsband, Kapitel 5): *Normbeladung ELW 1: Funk, Lagekarten, Führungsmittel, Warnkleidung.* Dazu: zwei Arbeitsplätze mit je zwei Bildschirmen, getrenntes Büro- und Funknetz, vier Digitalfunkgeräte, Telefonanlage mit zwei Mobilfunkkarten, Drucker; **Drohnenkoffer** mit Drohne mit Zoom-, Weitwinkel- und Wärmebildkamera, zwei Fernsteuerungen, Akkus mit Ladegerät, Tablet, Laptop, aufstellbarem Bildschirm, Powerstation und Material zur Absicherung des Landeplatzes; ein Satz roter Westen für die Fachberater mit den Klettstreifen aller Fächer *(Entwurf)*.
+**Beladung.** Typische Beladung (Organisationsband, Kapitel 5): *Normbeladung ELW 1: Funk, Lagekarten, Führungsmittel, Warnkleidung.* Dazu: zwei Arbeitsplätze mit je zwei Bildschirmen, getrenntes Büro- und Funknetz, vier Digitalfunkgeräte, Telefonanlage mit zwei Mobilfunkkarten, Drucker; **Drohnenkoffer** mit Drohne mit Zoom-, Weitwinkel- und Wärmebildkamera, zwei Fernsteuerungen, Akkus mit Ladegerät, Tablet, Laptop, aufstellbarem Bildschirm, Powerstation und Material zur Absicherung des Landeplatzes; ein Satz roter Westen für die Fachberater mit den Klettstreifen aller Fächer.
 
 **Folierung.** wie HLF 20 (Organisationsband, Kapitel 12).
 

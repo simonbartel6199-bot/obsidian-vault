@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 47 Jahre · seit 2006, AL·EX 019, Hauptfeuerwehrfrau, Truppführerin, Motorkettensäge · Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
-- schlank, schmales Gesicht, kurze silberne Haare; Tierärztin mit Praxis im Viertel, kommt, wenn das Wartezimmer leer ist; Expertin der Wehr für Tiere, leitet im Jahreslauf die Übungen zur Tierrettung *(Entwurf)*
+- schlank, schmales Gesicht, kurze silberne Haare; Tierärztin mit Praxis im Viertel, kommt, wenn das Wartezimmer leer ist; Expertin der Wehr für Tiere, leitet im Jahreslauf die Übungen zur Tierrettung
 
 ## Verbunden mit
 - [[Freiwillige Feuerwehr der Stadt]]

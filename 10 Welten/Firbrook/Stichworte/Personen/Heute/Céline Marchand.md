@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Statikerin im Bauamt, getrennt lebend, zwei Kinder, wohnt in der Unterstadt
 - Kam erst mit dreißig und war nach sechs Jahren Gruppenführerin
 - Klopft bei jeder Wand, an der sie vorbeigeht, einmal mit dem Knöchel dagegen
-- Expertin der Wehr für Bau und Statik; leitet im Jahreslauf die Übungen zu Einsturz und Abstützen. *(Entwurf)*
+- Expertin der Wehr für Bau und Statik; leitet im Jahreslauf die Übungen zu Einsturz und Abstützen
 
 ## Verbunden mit
 - [[Unterstadt]] · [[Freiwillige Feuerwehr der Stadt]]

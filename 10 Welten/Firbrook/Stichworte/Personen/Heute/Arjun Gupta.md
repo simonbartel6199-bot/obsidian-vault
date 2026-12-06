@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Truppführer
 - Gefahrstoffe
 - Apotheke, Öffnungszeiten
-- schlank, schmales Gesicht, kurzer schwarzer Bart, Seitenscheitel; Apotheker in der Unterstadt, klärt nach jedem Gefahrguteinsatz, was wirklich giftig war; Experte der Wehr für Chemie und Gefahrstoffe, leitet im Jahreslauf die Gefahrgutübungen *(Entwurf)*
+- schlank, schmales Gesicht, kurzer schwarzer Bart, Seitenscheitel; Apotheker in der Unterstadt, klärt nach jedem Gefahrguteinsatz, was wirklich giftig war; Experte der Wehr für Chemie und Gefahrstoffe, leitet im Jahreslauf die Gefahrgutübungen
 
 ## Verbunden mit
 - [[Freiwillige Feuerwehr der Stadt]] · [[Unterstadt]]

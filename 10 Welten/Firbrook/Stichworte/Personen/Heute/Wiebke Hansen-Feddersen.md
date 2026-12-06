@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Mittelgroß und drahtig, wettergebräuntes Gesicht mit Lachfalten, dunkelblonde Haare zum langen Zopf, eine wetterfeste Jacke zu jeder Jahreszeit
 - Försterin im Stadtwald, verheiratet, zwei Kinder, wohnt in Gartenfeld
 - Kennt jeden Waldweg und jeden Löschteich im Tal
-- Expertin der Wehr für Forst und Wald; leitet im Jahreslauf die Übungen zu Waldbrand und Sturmholz. *(Entwurf)*
+- Expertin der Wehr für Forst und Wald; leitet im Jahreslauf die Übungen zu Waldbrand und Sturmholz
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Freiwillige Feuerwehr der Stadt]]
