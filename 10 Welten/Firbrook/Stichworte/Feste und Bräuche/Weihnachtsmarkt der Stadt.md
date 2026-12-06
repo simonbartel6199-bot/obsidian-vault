@@ -46,6 +46,8 @@ Weihnachtsmarkt der Stadt
   - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Landfrauen Firbrook und Tal]]
+- [[Fuhrparkdokument_Stadtwerke]]
+  - [[Fuhrparkdokument_Stadtwerke#SW 35 · Saugkehrmaschine, elektrisch · Baujahr · Bauhof, Halle]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#Wiederkehrende Termine]]
 - [[Organisationsband_Rettungsdienst]]

@@ -2,7 +2,7 @@
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-*Regeln: `Leitfaden Organisationsband.md` · Träger: Organisationsband Stadtverwaltung · Gebäude: Gebäudeführer ST-11 (Wasserturm), ST-45 (Heizkraftwerk) · Fahrzeuge: Fuhrparkdokument Stadtwerke (vorgemerkt) · Netze und Anlagen: Themenband Infrastruktur (vorgemerkt)*
+*Regeln: `Leitfaden Organisationsband.md` · Träger: Organisationsband Stadtverwaltung · Gebäude: Gebäudeführer ST-11 (Wasserturm), ST-45 (Heizkraftwerk) · Fahrzeuge: Fuhrparkdokument Stadtwerke · Netze und Anlagen: Themenband Infrastruktur (vorgemerkt)*
 
 ---
 
@@ -153,7 +153,7 @@ Alle Anlagen liegen außerhalb der bebauten Stadt, bis auf den Wasserturm in der
 
 ### Fahrzeuge
 
-Die Stadtwerke haben **52 Fahrzeuge**, dazu Anbaugeräte. Einzelheiten zu jedem Fahrzeug stehen im Fuhrparkdokument Stadtwerke *(vorgemerkt)*.
+Die Stadtwerke haben **52 Fahrzeuge**, dazu Anbaugeräte. Einzelheiten zu jedem Fahrzeug stehen im Fuhrparkdokument Stadtwerke.
 
 | Bereich | Fahrzeuge | Stück |
 |---|---|---|

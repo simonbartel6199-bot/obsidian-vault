@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Bauhof", "Müllabfuhr", "Stadtwerke mit Bauhof"]
 art: Unternehmen
-quelle: ["Organisationsband_Stadtwerke", "Stadtbuch", "Viertelband_Ost", "Buch_der_Menschen_Firbrook"]
+quelle: ["Organisationsband_Stadtwerke", "Fuhrparkdokument_Stadtwerke", "Stadtbuch", "Viertelband_Ost", "Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, organisation, entwurf]
 ---
 # Stadtwerke
@@ -79,6 +79,20 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
   - [[Organisationsband_Stadtwerke#Fahrzeuge]]
   - [[Organisationsband_Stadtwerke#Gerät und Bestände]]
   - … und 16 weitere Abschnitte
+- [[Fuhrparkdokument_Stadtwerke]]
+  - [[Fuhrparkdokument_Stadtwerke#1 · Zuschnitt]]
+  - [[Fuhrparkdokument_Stadtwerke#Bauhof · Winter]]
+  - [[Fuhrparkdokument_Stadtwerke#Bauhof · Grün]]
+  - [[Fuhrparkdokument_Stadtwerke#Bauhof · Kehren]]
+  - [[Fuhrparkdokument_Stadtwerke#Tradition]]
+  - [[Fuhrparkdokument_Stadtwerke#Prüfung gegen die Tore]]
+  - [[Fuhrparkdokument_Stadtwerke#SW 11 · Winterdienst-Lkw · Baujahr · Bauhof, Halle]]
+  - [[Fuhrparkdokument_Stadtwerke#SW 12 · Winterdienst-Lkw · Baujahr · Bauhof, Halle]]
+  - [[Fuhrparkdokument_Stadtwerke#SW 13 · Winterdienst-Lkw · Baujahr · Bauhof, Halle]]
+  - [[Fuhrparkdokument_Stadtwerke#SW 14 · Winterdienst-Lkw · Baujahr · Bauhof, Halle]]
+  - [[Fuhrparkdokument_Stadtwerke#SW 15 · Winterdienst-Lkw · Baujahr · Bauhof, Halle]]
+  - [[Fuhrparkdokument_Stadtwerke#SW 16 · Geräteträger · Baujahr · Bauhof, Halle]]
+  - … und 21 weitere Abschnitte
 - [[Stadtbuch]]
   - [[Stadtbuch#Steckbrief]]
   - [[Stadtbuch#Sicherheit und Gesundheit]]

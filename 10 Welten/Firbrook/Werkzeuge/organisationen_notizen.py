@@ -220,7 +220,7 @@ ORGS = [
    ('Viertelband_West', 'Sveinssonstraße 7')],
   suche=r'MacCorquodale|Schulzentrum', verbunden=['Fischerwiek', 'Agatha MacCorquodale', 'Stadtverwaltung Firbrook']),
  dict(name='Stadtwerke', art='Unternehmen', ordner='Organisationen',
-  aliases=['Bauhof', 'Müllabfuhr', 'Stadtwerke mit Bauhof'], baende=['Organisationsband_Stadtwerke', 'Stadtbuch', 'Viertelband_Ost', 'Buch_der_Menschen_Firbrook'], zeit='',
+  aliases=['Bauhof', 'Müllabfuhr', 'Stadtwerke mit Bauhof'], baende=['Organisationsband_Stadtwerke', 'Fuhrparkdokument_Stadtwerke', 'Stadtbuch', 'Viertelband_Ost', 'Buch_der_Menschen_Firbrook'], zeit='',
   kurz='Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfall, Abwasser und Bauhof für das ganze Tal, gegründet 1868.',
   stichworte=[('Organisationsband_Stadtwerke', 'Stadtwerke Firbrook GmbH'), ('Organisationsband_Stadtwerke', 'Gwenaëlle McCarthy'), ('Organisationsband_Stadtwerke', '223 Stellen'), ('Organisationsband_Stadtwerke', '52 Fahrzeuge'), ('Organisationsband_Stadtwerke', 'Lawinendienst des Bauhofs'), ('Organisationsband_Stadtwerke', 'Leitwarte im Heizkraftwerk'), ('Stadtbuch', 'Stadtwerke mit Wasser, Strom und Fernwärme (Themenband Infrastruktur, vorgemerkt)'),
    ('Stadtbuch', 'Träger von allem sind die Stadtwerke'),
