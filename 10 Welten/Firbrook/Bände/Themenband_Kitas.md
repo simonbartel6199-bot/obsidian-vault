@@ -124,7 +124,7 @@
 
 **Was das bedeutet:** Jedes Dorf hat eine Kita mit einer Gruppe, in der die Kleinen und die Großen zusammen sind. Wer dort Leiterin ist, kennt jede Familie im Dorf.
 
-## 4 · Die kirchlichen Kitas *(Entwurf)*
+## 4 · Die kirchlichen Kitas
 
 Zwei der sechzehn Kitas der Stadt tragen Kirchengemeinden; beide sind evangelisch. Was sie unterscheidet, ist das Kirchenjahr im Alltag.
 
@@ -142,3 +142,24 @@ Zwei der sechzehn Kitas der Stadt tragen Kirchengemeinden; beide sind evangelisc
 **Die Kita der Freien evangelischen Gemeinde.** Für Pastor Momsen ist sie das wichtigste Amt der Gemeinde. Freitags lädt Cordelia Johansson zum Familienabend mit Liedern und Suppe, und im Advent übt Nele Vasseur mit den Großen das Luciafest.
 
 **Was das bedeutet:** Wer sein Kind in eine der beiden Kitas gibt, bekommt die Gemeinde mit dazu, ob er will oder nicht, und die meisten wollen.
+
+## 5 · Personal und Ausbildung *(Entwurf)*
+
+| Kita | Beschäftigte |
+|---|---|
+| Kita am kleinen Platz, Altstadt | rund 15 |
+| sieben Kitas in Gartenfeld | rund 105, je rund 15 |
+| zwei Kitas in der Fischerwiek | rund 32, je rund 16 |
+| zwei Kitas in der Unterstadt | rund 30, je rund 15 |
+| zwei Kitas in Klosterbrunn | rund 30, je rund 15 |
+| zwei Kitas in Kirchacker | rund 24, je rund 12 |
+| Kitas Glenhaven und Neelville | rund 10, je rund 5 |
+| **Zusammen** | **rund 250** |
+
+**Wer dort arbeitet.** In jeder Kita eine Leitung, meist mit einer Stellvertretung, dazu Erzieherinnen und Erzieher, Heilpädagogen für die Kinder mit Förderbedarf, Auszubildende, eine Köchin und ein Hausmeister. In den Dörfern macht die Leitung vieles selbst.
+
+**Genug Leute.** Wie an den Schulen sind die Kitas so besetzt, dass praktisch keine Gruppe ausfällt; wird jemand krank, springt eine Kraft aus einer Nachbarkita ein.
+
+**Die Ausbildung.** Erzieherinnen und Erzieher lernen praxisintegriert: drei Tage in der Kita, zwei Tage an der Fachschule außerhalb des Tals, mit dem RE. Angela Harries ist im zweiten Jahr in der Kita im Süden; Ava McCulloch hat in der Kita Erdbeerstraße ihr erstes Jahr nach der Ausbildung. Viele, die im Tal aufgewachsen sind, kommen nach der Ausbildung zurück, so wie Holly Brennan nach Glenhaven.
+
+**Was das bedeutet:** Rund 250 Menschen arbeiten in den Kitas des Tals, fast alle aus dem Tal. Wer hier Kind war, wird oft von jemandem betreut, der schon die eigenen Eltern kannte.

@@ -272,7 +272,7 @@ Die Termine im Einzelnen stehen im Terminregister; hier steht, wie sich das Jahr
 |---|---|
 | **Weihnachten und Advent** | Krippen, Bäume, Glockenspiel, Rorate-Messen, Christmetten, Luciafest, Mettenschicht, Friedenslicht |
 | **Bildung** | Isla-Hochschule mit ihrer Leitung |
-| **Kitas** *(Entwurf)* | die Kita der Gärtnerkirche und die Kita der Freien evangelischen Gemeinde |
+| **Kitas** | die Kita der Gärtnerkirche und die Kita der Freien evangelischen Gemeinde |
 | **Kultur und Medien** | Orgel- und Chorkonzerte in Kathedrale und Kloster, Orgelreihe im Sommer |
 | **Sehenswürdigkeiten und Tourismus** | Führungen durch Kathedrale, Schatzkammer, Kloster und Brauhaus, Turmführungen; das Gästehaus des Klosters |
 | **Gesundheitsversorgung** | Seelsorge im Krankenhaus, Nikolausaktion der Malteser in Krankenhaus und Pflegeheimen |
