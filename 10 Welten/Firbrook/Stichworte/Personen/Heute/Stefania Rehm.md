@@ -1,0 +1,28 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01080
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01080"]
+alter: 50
+viertel: []
+organisation: []
+quelle: ["Themenband_Bildung"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Stefania Rehm
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+50 Jahre · Lehrerin für Deutsch an der Realschule
+
+## Stichworte
+- leitet die Schülerzeitung „Der Uhrenturm“, die viermal im Jahr erscheint
+- Liest jede Ausgabe vor dem Druck zweimal und lässt die Fehler stehen, die die Kinder selbst finden sollen
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Themenband_Bildung#3 · Die Agatha-MacCorquodale-Schulen]]

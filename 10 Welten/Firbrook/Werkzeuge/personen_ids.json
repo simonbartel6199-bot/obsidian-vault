@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1078,
+ "naechste": 1087,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -10782,6 +10782,96 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Direktor der MacCorquodale-Realschule"
+  },
+  {
+   "id": "FB-P-01078",
+   "seit": "2026-12-06",
+   "name": "Talaith Picard",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Talaith Picard.md",
+   "geburtsjahr": 1991,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Lehrerin für Physik am Gymnasium"
+  },
+  {
+   "id": "FB-P-01079",
+   "seit": "2026-12-06",
+   "name": "Travis Carré",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Travis Carré.md",
+   "geburtsjahr": 1981,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Lehrer für Technik an der Realschule"
+  },
+  {
+   "id": "FB-P-01080",
+   "seit": "2026-12-06",
+   "name": "Stefania Rehm",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Stefania Rehm.md",
+   "geburtsjahr": 1976,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Lehrerin für Deutsch an der Realschule"
+  },
+  {
+   "id": "FB-P-01081",
+   "seit": "2026-12-06",
+   "name": "Priska Lang",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Priska Lang.md",
+   "geburtsjahr": 1996,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Integrationshelferin am Gymnasium"
+  },
+  {
+   "id": "FB-P-01082",
+   "seit": "2026-12-06",
+   "name": "Anton Veselý",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Anton Veselý.md",
+   "geburtsjahr": 2002,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Integrationshelfer an der Realschule"
+  },
+  {
+   "id": "FB-P-01083",
+   "seit": "2026-12-06",
+   "name": "Lynn Dachs",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Lynn Dachs.md",
+   "geburtsjahr": 1988,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Schulsozialarbeiterin am Gymnasium"
+  },
+  {
+   "id": "FB-P-01084",
+   "seit": "2026-12-06",
+   "name": "Campbell Thwaite",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Campbell Thwaite.md",
+   "geburtsjahr": 1982,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Schulsozialarbeiter an der Realschule"
+  },
+  {
+   "id": "FB-P-01085",
+   "seit": "2026-12-06",
+   "name": "Cécile Wilkinson",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Cécile Wilkinson.md",
+   "geburtsjahr": 1971,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Küchenleiterin der Mensa"
+  },
+  {
+   "id": "FB-P-01086",
+   "seit": "2026-12-06",
+   "name": "Ylva Lerche",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ylva Lerche.md",
+   "geburtsjahr": 1978,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Sekretärin der Realschule"
   }
  ],
  "weltjahr": 2026,

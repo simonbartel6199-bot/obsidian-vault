@@ -99,6 +99,15 @@
 - **Leah Forbes (52), Sekretärin des Gymnasiums** — sitzt im Vorzimmer unter dem Uhrenturm.
 - **Craig Cunningham (64), Hausmeister des Schulzentrums** — zieht jeden Montag das Uhrwerk auf.
 - **Fenna Mitchell (15), Schülersprecherin der Realschule** — hat den Innenhof in den Pausen auch für die Jüngeren geöffnet.
+- **Talaith Picard (35), Lehrerin für Physik am Gymnasium** — baut mit der Oberstufe jedes Jahr eine Sonnenuhr für den Innenhof und vergleicht sie eine Woche lang mit der Uhr im Turm; die Sonnenuhr gewinnt.
+- **Travis Carré (45), Lehrer für Technik an der Realschule** — kam aus Kanada und baut mit den achten Klassen Schlitten aus Eschenholz, die die Klasse am ersten Schneetag am Burghügel einfährt.
+- **Stefania Rehm (50), Lehrerin für Deutsch an der Realschule** — leitet die Schülerzeitung „Der Uhrenturm“, die viermal im Jahr erscheint. Liest jede Ausgabe vor dem Druck zweimal und lässt die Fehler stehen, die die Kinder selbst finden sollen.
+- **Priska Lang (30), Integrationshelferin am Gymnasium** — begleitet seit der fünften Klasse dasselbe Mädchen, jetzt in der neunten. Hat dafür Gebärdensprache gelernt und bringt sie in der Mittagspause jedem bei, der fragt.
+- **Anton Veselý (24), Integrationshelfer an der Realschule** — studiert nebenbei Sozialpädagogik im Fernstudium. Spielt in der Pause mit den Jüngeren Fußball auf dem Sportplatz und kann danach als Einziger noch rennen.
+- **Lynn Dachs (38), Schulsozialarbeiterin am Gymnasium** — hat ihr Büro im Erdgeschoss neben dem Haupteingang, die Tür immer offen. Auf ihrem Tisch steht eine Dose mit Zimtschnecken aus der Bäckerei Andersen, und wer eine nimmt, erzählt meistens auch etwas.
+- **Campbell Thwaite (44), Schulsozialarbeiter an der Realschule** — kommt aus den Highlands und leitet nachmittags im Jugendzentrum gegenüber die Werkstatt; er kennt die meisten Jugendlichen aus beiden Häusern.
+- **Cécile Wilkinson (55), Küchenleiterin der Mensa** — kocht jeden Tag rund 1.500 Essen aus der Region, mit Käse aus dem Tal und Gemüse aus Gartenfeld. Freitags gibt es Fisch, und am letzten Schultag vor Weihnachten backt die Mensa für jedes Kind einen Lebkuchen.
+- **Ylva Lerche (48), Sekretärin der Realschule** — führt die Schülerkartei zusätzlich auf Karteikarten und findet damit jeden ehemaligen Schüler schneller als der Computer.
 
 **Was dazugehört.** Die Schulen teilen sich Sportplatz, Dreifeldhalle und Mensa. Am Schulzentrum stellen rund 15 Schülerinnen und Schüler den Schulsanitätsdienst, ausgebildet von den Maltesern (Organisationsband Rettungsdienst). Gegenüber an der MacCorquodalestraße liegt das Jugendzentrum der Stadt, schräg gegenüber die Buchhandlung Hammond mit den Schulbüchern für die ganze Stadt, an der Haltestelle der Kiosk Strachan. Nachmittags und am Wochenende gehören Sportplatz und Innenhof den Vereinen und Läufern der Wiek.
 

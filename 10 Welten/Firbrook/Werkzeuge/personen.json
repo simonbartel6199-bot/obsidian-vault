@@ -13910,6 +13910,132 @@
   "art": "prosa"
  },
  {
+  "name": "Talaith Picard",
+  "alter": 35,
+  "rolle": "Lehrerin für Physik am Gymnasium",
+  "text": "baut mit der Oberstufe jedes Jahr eine Sonnenuhr für den Innenhof und vergleicht sie eine Woche lang mit der Uhr im Turm; die Sonnenuhr gewinnt.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*"
+  ],
+  "zeile": 102,
+  "art": "prosa"
+ },
+ {
+  "name": "Travis Carré",
+  "alter": 45,
+  "rolle": "Lehrer für Technik an der Realschule",
+  "text": "kam aus Kanada und baut mit den achten Klassen Schlitten aus Eschenholz, die die Klasse am ersten Schneetag am Burghügel einfährt.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*"
+  ],
+  "zeile": 103,
+  "art": "prosa"
+ },
+ {
+  "name": "Stefania Rehm",
+  "alter": 50,
+  "rolle": "Lehrerin für Deutsch an der Realschule",
+  "text": "leitet die Schülerzeitung „Der Uhrenturm“, die viermal im Jahr erscheint. Liest jede Ausgabe vor dem Druck zweimal und lässt die Fehler stehen, die die Kinder selbst finden sollen.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*"
+  ],
+  "zeile": 104,
+  "art": "prosa"
+ },
+ {
+  "name": "Priska Lang",
+  "alter": 30,
+  "rolle": "Integrationshelferin am Gymnasium",
+  "text": "begleitet seit der fünften Klasse dasselbe Mädchen, jetzt in der neunten. Hat dafür Gebärdensprache gelernt und bringt sie in der Mittagspause jedem bei, der fragt.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*"
+  ],
+  "zeile": 105,
+  "art": "prosa"
+ },
+ {
+  "name": "Anton Veselý",
+  "alter": 24,
+  "rolle": "Integrationshelfer an der Realschule",
+  "text": "studiert nebenbei Sozialpädagogik im Fernstudium. Spielt in der Pause mit den Jüngeren Fußball auf dem Sportplatz und kann danach als Einziger noch rennen.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*"
+  ],
+  "zeile": 106,
+  "art": "prosa"
+ },
+ {
+  "name": "Lynn Dachs",
+  "alter": 38,
+  "rolle": "Schulsozialarbeiterin am Gymnasium",
+  "text": "hat ihr Büro im Erdgeschoss neben dem Haupteingang, die Tür immer offen. Auf ihrem Tisch steht eine Dose mit Zimtschnecken aus der Bäckerei Andersen, und wer eine nimmt, erzählt meistens auch etwas.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*"
+  ],
+  "zeile": 107,
+  "art": "prosa"
+ },
+ {
+  "name": "Campbell Thwaite",
+  "alter": 44,
+  "rolle": "Schulsozialarbeiter an der Realschule",
+  "text": "kommt aus den Highlands und leitet nachmittags im Jugendzentrum gegenüber die Werkstatt; er kennt die meisten Jugendlichen aus beiden Häusern.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*"
+  ],
+  "zeile": 108,
+  "art": "prosa"
+ },
+ {
+  "name": "Cécile Wilkinson",
+  "alter": 55,
+  "rolle": "Küchenleiterin der Mensa",
+  "text": "kocht jeden Tag rund 1.500 Essen aus der Region, mit Käse aus dem Tal und Gemüse aus Gartenfeld. Freitags gibt es Fisch, und am letzten Schultag vor Weihnachten backt die Mensa für jedes Kind einen Lebkuchen.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*"
+  ],
+  "zeile": 109,
+  "art": "prosa"
+ },
+ {
+  "name": "Ylva Lerche",
+  "alter": 48,
+  "rolle": "Sekretärin der Realschule",
+  "text": "führt die Schülerkartei zusätzlich auf Karteikarten und findet damit jeden ehemaligen Schüler schneller als der Computer.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*"
+  ],
+  "zeile": 110,
+  "art": "prosa"
+ },
+ {
   "name": "Anatolius O'Donnell",
   "alter": 63,
   "rolle": "Dompropst",

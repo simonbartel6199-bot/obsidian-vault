@@ -1,0 +1,28 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01082
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01082"]
+alter: 24
+viertel: []
+organisation: []
+quelle: ["Themenband_Bildung"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Anton Veselý
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+24 Jahre · Integrationshelfer an der Realschule
+
+## Stichworte
+- studiert nebenbei Sozialpädagogik im Fernstudium
+- Spielt in der Pause mit den Jüngeren Fußball auf dem Sportplatz und kann danach als Einziger noch rennen
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Themenband_Bildung#3 · Die Agatha-MacCorquodale-Schulen]]
