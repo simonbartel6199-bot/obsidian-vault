@@ -199,6 +199,7 @@ Der Fuhrpark folgt den Aufgaben im Tal: Winterdienst auf Pass- und Hauptstraßen
 | **Damaris Desmarais** | 44 | Erzeugung | Leitung | Kap. 3 |
 | **Ruadhar Pierre** | 51 | Erzeugung | Schichtleiter im Heizkraftwerk | Buch der Menschen Firbrook |
 | **Rhys Okafor** | 45 | Erzeugung | Schichtleiter in der Netzleitstelle | Personenband Feuerwehr |
+| **Kathleen Garrido** | 49 | Erzeugung | Chemikerin, Leitung des Wasserlabors *(Entwurf)* | Organisationsband Feuerwehr |
 | **Hana Tanaka** | 30 | Erzeugung | Chemielaborantin im Wasserlabor | Personenband Feuerwehr |
 | **Abel Carpentier** | 46 | Entsorgung | Leitung | Kap. 3 |
 | **Coilín Wheeler** | 36 | Entsorgung | Müllwerker, kleiner Hecklader | Buch der Menschen Firbrook |

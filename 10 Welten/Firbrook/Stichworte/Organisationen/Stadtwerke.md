@@ -31,7 +31,7 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 ## Verbunden mit
 - [[Stadtverwaltung Firbrook]] · [[Firbrooker Verkehrsbetriebe]] · [[Kirchacker]] · [[Gwenaëlle McCarthy]] · [[Lars Krismes]] · [[Barnabas Maguire]] · [[Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt]] · [[Polizeiinspektion]] · [[Glenhaven]] · [[Neelville]] · [[Candlewick]] · [[Sveinssonstraße]] · [[Isabeaustraße]] · [[Weihnachtsessen der Stadtwerke]] · [[Clarisse Parent]] · [[Maelwyn Vallée]]
 
-## Personen (36)
+## Personen (37)
 - [[Tanja Arndt]] (52) · Fahrerin beim Bauhof
 - [[Carlotta Babineau]] (58) · Kundenservice der Stadtwerke
 - [[Mona Berger]] (43) · Fachkraft in der Kläranlage der Stadtwerke
@@ -43,6 +43,7 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - [[Jory Douglas]] (58) · Leitung des kaufmännischen Bereichs und Stellvertretung der Geschäftsführung
 - [[Tiernan Emerson]] (25) · Winterdienst im Bauhof der Stadtwerke
 - [[Ornella Flanagan]] (58) · Gärtnerin im Bauhof der Stadtwerke
+- [[Kathleen Garrido]] (49) · Erzeugung
 - [[Lenny Gerlach]] (31) · Elektriker bei den Stadtwerken
 - [[Aengus Hackett]] (64) · Winterdienst im Bauhof der Stadtwerke
 - [[Ina James]] (50) · Leitung Netze
