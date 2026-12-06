@@ -215,3 +215,27 @@ Dazu heizt das Heizkraftwerk den Bahnhof (Gebäudeführer ST-45).
 **Über das Jahr.** Im Herbst kommen die meisten Züge: Brennstoff für den Winter und Baustoffe, bevor der Schnee kommt. Im Advent bringt die Bahn, was Weihnachtsmarkt, Läden und Hotels brauchen; Hélène Lavoies Tafel ist dann voll. Im Winter, wenn die Pässe zu sind, ist die Bahn die wichtigste Verbindung nach draußen. Nachts hört man in Gartenfeld das Rangieren auf dem Güterbahnhof.
 
 **Was daraus folgt.** Das Tal bekommt seine Güter zum großen Teil mit der Bahn; so bleiben die Lastwagen aus den Wohnstraßen und die Gassen der Altstadt den kleinen Transportern.
+
+---
+
+## 8 · Telefon, Internet und Post *(Entwurf)*
+
+| Feld | Angabe |
+|---|---|
+| **Netz** | Glasfaser der Stadtwerke bis in jedes Haus in Stadt und Dörfern; Telefon über dasselbe Netz |
+| **Mobilfunk** | Sendemasten auf dem Heizkraftwerk, am Bahnhof und an der Bergstation der Seilbahn; im Talboden überall Empfang, an den Hängen und Pässen Lücken |
+| **Post in der Stadt** | Postamt an der Salzstraße 7 (ST-16); Post an der Herluinstraße in Gartenfeld; Postfiliale im Wiekmarkt in der Fischerwiek; Post im Dorfladen in Kirchacker und in der Unterstadt |
+| **Post in den Dörfern** | in Candlewick im General Store am Platz; Glenhaven und Neelville beliefert die Post aus der Stadt |
+| **Träger** | Stadtwerke für Glasfaser und Telefon; Mobilfunkanbieter für die Masten; die Post für Filialen und Zustellung |
+
+**Das Netz.** Mit dem Umbau der Leitungen haben die Stadtwerke Glasfaser bis in jedes Haus gelegt, in der Altstadt in den Gräben von Wasser und Fernwärme, Stein für Stein unter dem Pflaster, in die Dörfer entlang der Leitungen für Strom und Wasser. Telefon und Internet laufen über dasselbe Netz; die Stadtwerke verkaufen beides selbst, und wer in Firbrook einen Anschluss hat, hat ihn bei den Stadtwerken. Gestört wird das Netz selten; dann ist die Bereitschaft Netze unterwegs.
+
+**Mobilfunk.** Die Masten stehen auf dem Schornstein des Heizkraftwerks, auf dem Dach des Bahnhofs und an der Bergstation der Seilbahn; von dort reicht das Netz über den ganzen Talboden. An den steilen Hängen, auf der Ringstraße und auf den Pässen reißt es ab, und wer dort unterwegs ist, weiß, wo er wieder Empfang hat. An den Passstraßen und an der Ringstraße stehen Notrufsäulen, die über Funk mit der Leitstelle verbunden sind.
+
+**Die Post.** Das Postamt steht an der Salzstraße 7 im Haus des Kornmeisters von 1640, in dem seit 1820 die Posthalterei war; über der Tür hängt noch das vergoldete Posthorn (Gebäudeführer ST-16). Am Schalter steht seit dreißig Jahren **Brenda Lister**, die jede Adresse in den Gassen kennt. In den Vierteln gibt es die Post in Läden: an der Herluinstraße in Gartenfeld, im Wiekmarkt, wo **Mélanie Coleman** neben der Kasse Pakete wiegt, und in den Dorfläden von Kirchacker und der Unterstadt; in Kirchacker führt **Rhian Llewellyn** den Laden mit Post, Zeitung und Lotto.
+
+**Die Zustellung.** Briefträger tragen die Post zu Fuß und mit dem Rad aus, **Tobias Seidel** im Bahnhofsviertel, Haus für Haus und Geschoss für Geschoss. In den Gassen der Altstadt geht es nur zu Fuß. In Candlewick holt **Dale Hogan** die Post im General Store von **Tegan Hynes** ab und trägt sie zu Fuß den Hang hinauf, auch wenn der Schnee hüfthoch liegt. Glenhaven und Neelville beliefert die Post mit dem Wagen aus der Stadt.
+
+**Über das Jahr.** Im Advent ist die Post am vollsten: Pakete, Karten und Briefe, dazu die Ansichtskarten der Gäste vom Weihnachtsmarkt. Am Schalter an der Salzstraße steht dann die Schlange bis auf die Straße. Im Sommer schreiben die Wanderer und Kurgäste Karten. Im Winter, wenn die Pässe zu sind, kommt die Post mit der Bahn.
+
+**Was daraus folgt.** In Firbrook ist man schnell im Netz und hat trotzdem einen Briefträger, der weiß, wer im Haus wohnt; und in den Bergen ist man manchmal ohne Empfang.

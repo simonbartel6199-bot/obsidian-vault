@@ -42,6 +42,7 @@ Baujahre um 1640 · schottische Altstadt-Bauweise mit Ecktürmchen und Staffelgi
   - [[Stadtbuch#Verwaltung und Ordnung]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#1 · Überblick]]
+  - [[Themenband_Infrastruktur#8 · Telefon, Internet und Post]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Altstadt#Salzstraße]]

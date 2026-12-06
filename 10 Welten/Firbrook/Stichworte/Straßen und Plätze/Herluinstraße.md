@@ -56,6 +56,7 @@ die Südachse vom Südtor bis an den Bahnhofsplatz, die Prachtstraße des Vierte
   - [[Themenband_Infrastruktur#5 · Abwasser]]
   - [[Themenband_Infrastruktur#6 · Straßen, Brücken und Pässe]]
   - [[Themenband_Infrastruktur#7 · Güterverkehr]]
+  - [[Themenband_Infrastruktur#8 · Telefon, Internet und Post]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
   - [[Themenband_Nahverkehr#4 · Der Bus]]
