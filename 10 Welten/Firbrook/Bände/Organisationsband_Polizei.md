@@ -8,7 +8,7 @@
 
 ---
 
-## 1 · Überblick, Träger und Finanzierung *(Entwurf)*
+## 1 · Überblick, Träger und Finanzierung
 
 > **Zuschnitt.** Die Polizeiinspektion ist die Polizei des ganzen Tals, der Stadt und der drei Ortsgemeinden Glenhaven, Neelville und Candlewick. Sie gehört dem Land und untersteht einem Polizeipräsidium außerhalb des Tals. In Candlewick hat sie einen Außenposten.
 
@@ -16,7 +16,7 @@
 |---|---|
 | **Träger** | das Land; die Inspektion untersteht einem Polizeipräsidium außerhalb des Tals |
 | **Aufgaben** | Gefahrenabwehr und Strafverfolgung im Tal: Wach- und Streifendienst, Bezirksdienst, Verkehrspolizei, Kriminalpolizei |
-| **Finanzierung** | Landeshaushalt: Personal, Fahrzeuge und Ausstattung zahlt das Land; das Gebäude an der Ategnatastraße gehört dem Land |
+| **Finanzierung** | Landeshaushalt: Personal, Fahrzeuge und Ausstattung zahlt das Land; das Gebäude an der Ategnatastraße gehört der Stadt |
 | **Wer über Anschaffungen entscheidet** | das Polizeipräsidium im Rahmen des Landeshaushalts, auf Anforderung der Inspektionsleitung |
 | **Zuständigkeitsgebiet** | das ganze Tal: Stadt Firbrook und die Ortsgemeinden Glenhaven, Neelville und Candlewick, rund **39.360** Einwohner, dazu die Gäste, die Pässe und die Rennstrecke |
 | **Standorte** | **Polizeiinspektion** an der Ategnatastraße 2 (GF ST-37) · **Außenposten Candlewick** *(Lage offen)* (Kapitel 4) |
