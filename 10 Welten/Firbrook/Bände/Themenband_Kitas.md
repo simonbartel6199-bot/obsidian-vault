@@ -126,7 +126,7 @@
 
 ## 4 · Die kirchlichen Kitas *(Entwurf)*
 
-Zwei der sechzehn Kitas der Stadt tragen Kirchengemeinden; beide sind evangelisch. Das Jugendamt vergibt ihre Plätze wie die der städtischen Kitas. Was sie unterscheidet, ist das Kirchenjahr im Alltag.
+Zwei der sechzehn Kitas der Stadt tragen Kirchengemeinden; beide sind evangelisch. Was sie unterscheidet, ist das Kirchenjahr im Alltag.
 
 | | Kita der Gärtnerkirche | Kita der Freien evangelischen Gemeinde |
 |---|---|---|
