@@ -18,6 +18,7 @@ Weihnachtsessen auf der Rettungswache
 - Rahmen: 24. Dezember, Tag- und Nachtdienst
 - Ort: Rettungswache
 - Ausrichter: Malteser
+- Beim Weihnachtsessen werden die Dienstjubiläen nach 10, 25 und 40 Jahren geehrt.
 
 ## Verbunden mit
 - [[Rettungsdienst der Stadt]] · [[Rettungswache (Klosterbrunn)]]
@@ -27,3 +28,6 @@ Weihnachtsessen auf der Rettungswache
   - [[Terminregister#Advent und Weihnachten]]
 - [[Organisationsband_Rettungsdienst]]
   - [[Organisationsband_Rettungsdienst#Wiederkehrende Termine]]
+- [[Organisationsband_Stadtwerke]]
+  - [[Organisationsband_Stadtwerke#Durch das Jahr]]
+  - [[Organisationsband_Stadtwerke#Ehrungen]]

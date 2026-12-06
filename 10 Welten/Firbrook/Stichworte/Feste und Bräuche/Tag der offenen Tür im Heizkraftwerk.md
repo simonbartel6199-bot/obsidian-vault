@@ -28,3 +28,4 @@ Tag der offenen Tür im Heizkraftwerk
 - [[Organisationsband_Stadtwerke]]
   - [[Organisationsband_Stadtwerke#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Stadtwerke#Schule und Praktikum]]
+  - [[Organisationsband_Stadtwerke#Durch das Jahr]]

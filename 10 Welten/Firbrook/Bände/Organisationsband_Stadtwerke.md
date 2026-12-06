@@ -342,4 +342,30 @@ Der **Lawinendienst** ist eine Gruppe im Bauhof. Er beobachtet im Winter Schnee 
 
 Zuständig ist die jeweilige **Bereichsleitung**, im Bauhof also **Brian Power**; er kennt jeden seiner Fahrer beim Namen und fährt im ersten Schnee selbst mit.
 
-## 11–13 · weitere Kapitel nach dem Leitfaden Organisationsband *(offen)*
+## 11 · Kultur und Traditionen *(Entwurf)*
+
+### Durch das Jahr
+
+| Wann | Was |
+|---|---|
+| **November** | Lars Krismes hängt die Lichterketten in der Altstadt auf und legt am ersten Advent den großen Schalter um. |
+| **Advent** | Weihnachtsessen aller Bereiche in der Fahrzeughalle des Betriebshofs; die Fahrzeuge stehen solange draußen, die Ehrungen des Jahres werden dort ausgesprochen. |
+| **Heiligabend** | Abel Carpentier fährt die letzte Tour mit und hängt an jede Tonne einen Strohstern. |
+| **Tag der offenen Tür im Heizkraftwerk** | Gwenaëlle McCarthy führt durch die Hallen, jedes Kind zieht einmal den Dampfpfeifenzug von 1899; die Auszubildenden erklären die Anlagen. |
+| **Umzüge** | Der Müllwagen von 1952 fährt mit, gefahren von den Ältesten der Müllabfuhr. |
+
+### Im Alltag
+
+- **Tee in der Leitwarte:** Damaris Desmarais bringt der Nachtschicht jeden Morgen eine Thermoskanne Tee, Ruadhar Pierre gibt ihr dafür die Zahlen der Nacht von Hand geschrieben.
+- **Der erste Schnee:** Brian Power fährt selbst den ersten Pflug durch die Altstadt, um vier Uhr morgens.
+- **Frühstück nach schweren Ereignissen** im Betriebshof (Kapitel 10).
+
+### Ehrungen
+
+Beim Weihnachtsessen werden die **Dienstjubiläen** nach 10, 25 und 40 Jahren geehrt. Wer 40 Winter im Winterdienst gefahren ist, bekommt eine kleine Messingplakette mit seinem Namen, die im Ruheraum des Bauhofs an die Wand kommt; **Aengus Hackett** hat seine schon.
+
+### Umgangston
+
+Über alle Bereiche hinweg duzt man sich, vom Lader bis zur Geschäftsführerin. Die Bereiche necken sich gern: Die Netze heißen bei den anderen die Lichtmacher, der Bauhof die Schneeschieber.
+
+## 12–13 · weitere Kapitel nach dem Leitfaden Organisationsband *(offen)*
