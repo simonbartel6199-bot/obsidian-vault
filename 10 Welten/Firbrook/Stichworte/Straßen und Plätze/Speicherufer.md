@@ -35,5 +35,7 @@ tags: [firbrook, stichwort, straße, entwurf]
   - … und 2 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]
+- [[Themenband_Infrastruktur]]
+  - [[Themenband_Infrastruktur#2 · Wasser]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#Zur Neustadt: Kloster und Krankenhaus vor dem Nordtor]]

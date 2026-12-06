@@ -27,3 +27,32 @@
 **Welche Ebene es trägt.** Fast alles trägt die Stadt selbst, über ihre Ämter und ihre Unternehmen; die Ortsgemeinden hängen an den Netzen der Stadt. Von außen kommen nur der Ausgleich im Stromnetz, die Fernstraßen jenseits der Pässe und die Bahn über die Talgrenze.
 
 **Was das bedeutet:** Für den Alltag braucht das Tal nichts von außen (Stadtbuch, Kapitel 4). Wenn im Winter die Pässe zu sind, laufen Wasser, Licht und Wärme trotzdem weiter, und die Leute wissen das.
+
+---
+
+## 2 · Wasser *(Entwurf)*
+
+| Feld | Angabe |
+|---|---|
+| **Herkunft** | Quellen und Brunnen im Kalk am Hangfuß, gespeist vom Wasser, das oben am Schieferband aus den Quellen tritt und in der unteren Kalkbank versickert (Natur- und Klimaband, 4.4) |
+| **Anlage** | Wasserwerk an der Ategnatastraße 20 im Außengebiet Nord, ca. 80 × 60 m, mit Tiefbehälter und Druckerhöhung; Wasserlabor im Wasserwerk |
+| **Netz** | Leitungen in der ganzen bebauten Stadt und bis in die drei Dörfer; Hydranten in Hauptstraßen und Gassen |
+| **Reserve** | der Mühlkanal als Löschwasser, angesaugt am Speicherufer und an den Brücken |
+| **Denkmal** | Wasserturm in der Altstadt, Metzgergasse 17 (ST-11), ca. 49 m hoch, seit 1962 außer Betrieb |
+| **Träger** | Stadtwerke, Bereich Erzeugung (Wasserwerk) und Bereich Netze (Leitungen) |
+
+**Woher das Wasser kommt.** Hoch oben im Gebirge treten am Schieferband die Quellen aus, fünfundzwanzig an der Zahl; die meisten ihrer Rinnsale versickern bald in der unteren Kalkbank. Im Kalk läuft das Wasser durch Klüfte nach unten, wird dabei gefiltert und kommt am Hangfuß über dem Tal wieder heraus. Dort fassen es die Stadtwerke in Quellfassungen und Brunnen. Das Wasser ist kühl, klar und hart vom Kalk; Wasserkocher und Kaffeemaschinen im Tal brauchen regelmäßig Essig.
+
+**Das Wasserwerk.** Seit 1962 sammelt das Wasserwerk an der Ategnatastraße das Wasser in einem Tiefbehälter im Hang und drückt es mit Pumpen ins Netz. Die Pumpen halten den Druck überall, auch in den höheren Lagen am Burghügel. Eine UV-Anlage entkeimt das Wasser, bevor es in die Leitungen geht. Im **Wasserlabor** prüft die Chemielaborantin **Hana Tanaka** jeden Tag Proben aus Fassungen, Behälter und Netz. Das Werk gehört zum Bereich Erzeugung unter **Damaris Desmarais**; Fachkräfte für Wasserversorgungstechnik fahren es im Tagdienst, nachts überwacht es die Netzleitstelle im Heizkraftwerk.
+
+**Das Netz.** Die Leitungen liegen unter allen Straßen und den meisten Gassen der Stadt, im Winter frostfrei in rund 1,5 m Tiefe. In der Altstadt liegen sie oft seit 1868 im selben Graben, unter Pflaster, das bei jeder Reparatur Stein für Stein aufgenommen und wieder gesetzt wird. Glenhaven und Neelville hängen über Leitungen entlang der Landstraßen am Netz, Candlewick über eine Leitung entlang der Passstraße mit einem eigenen Pumpwerk, das das Wasser zum Miner's Lake hinaufdrückt. Die Gruppe Wasser im Bereich Netze legt, spült und repariert die Leitungen; bei einem Rohrbruch rückt die Bereitschaft mit Netzmonteur und Rohrnetzmonteur aus (Organisationsband Stadtwerke, Kapitel 9).
+
+**Hydranten und Löschwasser.** In der Stadt stehen Hydranten in Hauptstraßen und Gassen, in den Gassen der Altstadt als Unterflurhydranten unter gusseisernen Deckeln, in den neueren Vierteln als rote Überflurhydranten. In Neelville gibt es Hydranten im Dorf, draußen auf den Höfen und am Waldrand nicht. Wo kein Hydrant ist, bringt die Feuerwehr das Wasser selbst mit (Organisationsband Feuerwehr). Als Reserve in der Stadt dient der Mühlkanal.
+
+**Die Brunnen der Stadt.** Grahams Brunnen auf dem Hauptplatz und die Laufbrunnen an den Plätzen der Altstadt hängen am Netz und laufen mit Trinkwasser. Im Winter, wenn Frost kommt, stellt der Bauhof sie ab und deckt sie mit Holzhauben zu; im Advent bekommen sie Tannengrün.
+
+**Die heilige Quelle.** Die größte Quelle des Tals am Hang über Klosterbrunn speist seit jeher Kloster, Bad und Kur (Viertelband Nordwest). Sie hat eine eigene Fassung und gehört nicht zum Trinkwassernetz; ihr Wasser läuft in die Trinkhalle und das Badehaus.
+
+**Über das Jahr.** Im Frühjahr, wenn der Schnee schmilzt, laufen die Quellen am stärksten; das Labor prüft dann öfter, weil das Wasser trüber werden kann. Im Sommer ist der Verbrauch am höchsten, mit den Gästen, den Gärten und den Almen. Im Winter liegen die Leitungen sicher unter dem Frost, aber wo eine Hausleitung zu flach liegt oder ein Keller kalt bleibt, friert es; dann ist die Bereitschaft unterwegs. Im Advent, wenn Stadt und Hotels voll sind, steigt der Verbrauch wieder.
+
+**Was daraus folgt.** Das Tal trinkt sein eigenes Wasser, aus dem eigenen Berg. Niemand kauft Wasser in Flaschen, und wer zu Besuch kommt, bekommt im Gasthaus ungefragt eine Karaffe Leitungswasser auf den Tisch.

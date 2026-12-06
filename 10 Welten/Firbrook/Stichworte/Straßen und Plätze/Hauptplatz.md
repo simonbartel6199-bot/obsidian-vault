@@ -70,6 +70,7 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
   - [[Terminregister#5 · Zur Klärung]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#1 · Überblick]]
+  - [[Themenband_Infrastruktur#2 · Wasser]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#10 · Was quer liegt]]
   - [[Themenband_Kirchen_und_Glaube#11 · Wenn die Glocken läuten]]
