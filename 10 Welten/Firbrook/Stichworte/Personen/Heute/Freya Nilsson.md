@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Gruppenführerin
 - Motorkettensäge
 - ja
-- Gärtnerin *(Entwurf)*
+- Gärtnerin
 - Klein und kräftig, rundes Gesicht mit Sommersprossen auf der Nase, lange hellbraune Haare zum Dutt, aus dem immer ein Bleistift ragt
 - Gärtnerin im Bauhof — unter Ivy Cormier, die sie dadurch öfter sieht, als beiden lieb ist
 - Ledig, wohnt in Kirchacker

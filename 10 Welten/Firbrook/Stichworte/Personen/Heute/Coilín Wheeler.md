@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 36 Jahre · Müllwerker der Stadtwerke · Entsorgung · Stadtwerke
 
 ## Stichworte
-- fährt den kleinen Hecklader durch die Gassen der Altstadt *(Entwurf)* und kennt jede Hofeinfahrt so genau, dass er rückwärts um Ecken kommt, an denen andere aussteigen
+- fährt den kleinen Hecklader durch die Gassen der Altstadt und kennt jede Hofeinfahrt so genau, dass er rückwärts um Ecken kommt, an denen andere aussteigen
 - Müllwerker, kleiner Hecklader
 
 ## Verbunden mit

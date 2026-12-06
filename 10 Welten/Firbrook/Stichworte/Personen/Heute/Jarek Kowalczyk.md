@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Truppführer
 - Motorkettensäge
 - ja
-- Lagerist *(Entwurf)*
+- Lagerist
 - Groß und breit, eckiges Gesicht mit blauen Augen, dunkelblondes Haar kurz geschoren und ein Vollbart, der breiter ist als sein Hals
 - Lagerist im Bauhof, ledig, wohnt in Kirchacker; sein Cousin Daniel Kowalczyk-Schmitt ist im erweiterten Kern
 - Hebt allein, wofür andere zu zweit sind, und wird deshalb bei jeder Tragehilfe zuerst gerufen

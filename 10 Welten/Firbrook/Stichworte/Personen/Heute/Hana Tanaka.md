@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Gruppenführerin
 - ja
-- Chemielaborantin im Wasserlabor *(Entwurf)*
+- Chemielaborantin im Wasserlabor
 - Mittelgroß und zierlich, schmales Gesicht mit runder Brille, glattes schwarzes Haar mit geradem Pony, das sie im Einsatz unter eine Mütze steckt
 - Chemielaborantin im Wasserlabor der Stadtwerke, verheiratet, wohnt in Kirchacker
 - Riecht am Rauch und sagt, was brennt — meistens stimmt es

@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Verbandsführerin
 - Motorkettensäge
 - ja
-- Leitung der Disposition *(Entwurf)*
+- Leitung der Disposition
 - Mittelgroß, dunkelblondes Haar meist zum Zopf, Lesebrille, die sie ständig sucht und meist auf dem Kopf findet
 - Leitet die Disposition im Bauhof an der Isabeaustraße, fünf Minuten von der Wache
 - Kam mit sechzehn über die Jugendfeuerwehr

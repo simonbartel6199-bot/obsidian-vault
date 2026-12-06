@@ -269,7 +269,7 @@ Die Verwaltung hat **14** Dienstwagen und **2** Lastenräder. Alle fahren elektr
 | **Bauantrag** | Amt 63 prüft, holt Stellungnahmen ein (61 Planung, Denkmalschutz, Feuerwehr über Amt 37) | Bauausschuss bei Abweichungen | Amt 63; bei Denkmälern mit der Denkmalpflege |
 | **Meldung zum Kinderschutz** | Jugendamt, Rufbereitschaft rund um die Uhr | Hausbesuch noch am selben Tag zu zweit; Polizei, wenn nötig | Jugendamt, bei Gefahr sofort |
 | **Feste und Märkte** (Weihnachtsmarkt, Festwiese, Bergrennen) | Amt 32 nimmt den Antrag an, Amt 80 berät die Veranstalter | Amt 36 für Sperrungen, Amt 37 und Feuerwehr für Sicherheit | Amt 32 mit Auflagen |
-| **Wintersperre der Pässe und Lawinengefahr** | Amt 66 mit Bauhof und Stadtwerken | Amt 32 sperrt, Verkehrsbetriebe stellen den Passbus ein | Erster Beigeordneter als Vorsitzender der Lawinenkommission *(Entwurf)* |
+| **Wintersperre der Pässe und Lawinengefahr** | Amt 66 mit Bauhof und Stadtwerken | Amt 32 sperrt, Verkehrsbetriebe stellen den Passbus ein | Erster Beigeordneter als Vorsitzender der Lawinenkommission |
 | **Wahl** | Hauptamt mit Wahlamt, Wahlvorstände aus der ganzen Verwaltung | alle Ämter stellen Helfende | Wahlleiterin ist die Bürgermeisterin |
 | **Gewerbe und Gaststätten** (Anmeldung, Gaststättenerlaubnis, Tische vor dem Lokal) | Amt 32 | Amt 80 berät, Amt 66 bei Sondernutzung der Straße | Amt 32 |
 | **Lärm, Falschparken, Ruhestörung** | Vollzugsdienst, nachts die Polizei | Bußgeldstelle im Amt 32 | Amt 32 |

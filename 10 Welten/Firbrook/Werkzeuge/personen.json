@@ -3632,7 +3632,7 @@
   "name": "Coilín Wheeler",
   "alter": 36,
   "rolle": "Müllwerker der Stadtwerke",
-  "text": "fährt den kleinen Hecklader durch die Gassen der Altstadt *(Entwurf)* und kennt jede Hofeinfahrt so genau, dass er rückwärts um Ecken kommt, an denen andere aussteigen.",
+  "text": "fährt den kleinen Hecklader durch die Gassen der Altstadt und kennt jede Hofeinfahrt so genau, dass er rückwärts um Ecken kommt, an denen andere aussteigen.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Bei den Stadtwerken",
   "kopf": [
@@ -9526,7 +9526,7 @@
   "name": "Brian Power",
   "alter": 54,
   "rolle": "Leitung Bauhof",
-  "text": "fährt beim ersten Schnee selbst den ersten Pflug, die Zufahrt zum Krankenhaus, immer um vier Uhr morgens *(Entwurf)*.",
+  "text": "fährt beim ersten Schnee selbst den ersten Pflug, die Zufahrt zum Krankenhaus, immer um vier Uhr morgens.",
   "band": "Organisationsband_Stadtwerke",
   "abschnitt": "Führung und Vertretung",
   "kopf": [
@@ -9681,7 +9681,7 @@
   "name": "Maëlle Le Bihan",
   "alter": 26,
   "rolle": "Netze",
-  "text": "Elektrikerin *(Entwurf)* · Personenband Feuerwehr",
+  "text": "Elektrikerin · Personenband Feuerwehr",
   "band": "Organisationsband_Stadtwerke",
   "abschnitt": "6 · Personal",
   "kopf": [
@@ -9723,7 +9723,7 @@
   "name": "Rhys Okafor",
   "alter": 45,
   "rolle": "Erzeugung",
-  "text": "Schichtleiter in der Netzleitstelle *(Entwurf)* · Personenband Feuerwehr",
+  "text": "Schichtleiter in der Netzleitstelle · Personenband Feuerwehr",
   "band": "Organisationsband_Stadtwerke",
   "abschnitt": "6 · Personal",
   "kopf": [
@@ -9737,7 +9737,7 @@
   "name": "Hana Tanaka",
   "alter": 30,
   "rolle": "Erzeugung",
-  "text": "Chemielaborantin im Wasserlabor *(Entwurf)* · Personenband Feuerwehr",
+  "text": "Chemielaborantin im Wasserlabor · Personenband Feuerwehr",
   "band": "Organisationsband_Stadtwerke",
   "abschnitt": "6 · Personal",
   "kopf": [
@@ -9891,7 +9891,7 @@
   "name": "Ivy Cormier",
   "alter": 49,
   "rolle": "Bauhof",
-  "text": "Leitung der Disposition *(Entwurf)* · Personenband Feuerwehr",
+  "text": "Leitung der Disposition · Personenband Feuerwehr",
   "band": "Organisationsband_Stadtwerke",
   "abschnitt": "6 · Personal",
   "kopf": [
@@ -9905,7 +9905,7 @@
   "name": "Freya Nilsson",
   "alter": 28,
   "rolle": "Bauhof",
-  "text": "Gärtnerin *(Entwurf)* · Personenband Feuerwehr",
+  "text": "Gärtnerin · Personenband Feuerwehr",
   "band": "Organisationsband_Stadtwerke",
   "abschnitt": "6 · Personal",
   "kopf": [
@@ -9919,7 +9919,7 @@
   "name": "Jarek Kowalczyk",
   "alter": 25,
   "rolle": "Bauhof",
-  "text": "Lagerist *(Entwurf)* · Personenband Feuerwehr",
+  "text": "Lagerist · Personenband Feuerwehr",
   "band": "Organisationsband_Stadtwerke",
   "abschnitt": "6 · Personal",
   "kopf": [

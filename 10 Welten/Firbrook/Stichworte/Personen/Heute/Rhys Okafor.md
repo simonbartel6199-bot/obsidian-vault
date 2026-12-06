@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Motorkettensäge
 - ja
 - Wechselschicht in der Netzleitstelle
-- Schichtleiter in der Netzleitstelle *(Entwurf)*
+- Schichtleiter in der Netzleitstelle
 - Groß, schmal, Halbglatze, die er im Winter unter Mützen versteckt, im Alltag Laufschuhe zu allem
 - Schichtleiter in der Netzleitstelle der Stadtwerke; wenn er Nachtschicht hat, ist er für die Wache der Nächste
 - Lebt mit seinem Mann in Kirchacker; sein Neffe Femi Okafor ist Anwärter im losen Kern

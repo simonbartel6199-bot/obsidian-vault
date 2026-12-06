@@ -3894,7 +3894,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 
 **Geschichte**
 - **1899 · Das Kraftwerk:** Der Ingenieur Euan MacNicol baut das Kraftwerk in rotem Backstein mit hohem Schornstein; am ersten Adventssonntag 1900 legt er auf dem Markt den Hebel um.
-- **1968 · Das Heizkraftwerk:** Seit 1968 liefert das Heizkraftwerk Strom und Fernwärme; das Umspannwerk verbindet mit dem Netz außerhalb des Tals *(Entwurf)*. Die Ingenieurin Gwladys Penry baut die Anlage zum Heizkraftwerk mit Fernwärme für die Stadt um; Hallen und Schornstein bleiben stehen.
+- **1968 · Das Heizkraftwerk:** Seit 1968 liefert das Heizkraftwerk Strom und Fernwärme; das Umspannwerk verbindet mit dem Netz außerhalb des Tals. Die Ingenieurin Gwladys Penry baut die Anlage zum Heizkraftwerk mit Fernwärme für die Stadt um; Hallen und Schornstein bleiben stehen.
 - **Heute:** Es heizt Bahnhof, Krankenhaus und große Teile der Stadt; im Maschinenhaus steht noch eine Dampfmaschine von 1899.
 
 **Lage und Grundriss.** Das Gelände misst **110 × 80 m**, mit der Langseite an der Isabeaustraße, zur Straße ein Vorhof von **15 m** hinter einem Gitter auf Backsteinpfeilern. Senkrecht zur Straße stehen zwei Hallen Wand an Wand, beide **60 m** tief und mit den Schaugiebeln zur Achse: das Maschinenhaus (**22 m** breit) und das Kesselhaus (**26 m** breit). Hinter dem Kesselhaus steht der Schornstein. Neben den Hallen, an der Straße, liegen das Verwaltungsgebäude (**30 × 14 m**) und das Wohnhaus für Betriebsleiter und Maschinenmeister (**16 × 12 m**); dazwischen ein gepflasterter Hof mit dem Tor.
