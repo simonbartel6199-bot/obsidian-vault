@@ -319,7 +319,7 @@ Der **Lawinendienst** ist eine Gruppe im Bauhof. Er beobachtet im Winter Schnee 
 - **Frühjahr:** die Kehrmaschinen holen den Splitt aus der Stadt.
 - **Sommer:** Grünpflege, Bauarbeiten an Netzen und Straßen.
 
-## 10 · Belastung und Nachsorge *(Entwurf)*
+## 10 · Belastung und Nachsorge
 
 ### Was belastet
 
