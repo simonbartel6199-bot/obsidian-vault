@@ -402,4 +402,15 @@ Beim Weihnachtsessen werden die **Dienstjubiläen** nach 10, 25 und 40 Jahren ge
 | **Lawinendienst** | Weste mit der Aufschrift „Lawinendienst“ auf dem Rücken |
 | **Bereitschaft** | Bereitschaftstasche und das Bereitschaftstelefon |
 
-## 13 · weiteres Kapitel nach dem Leitfaden Organisationsband *(offen)*
+## 13 · Verhältnis zu anderen Organisationen *(Entwurf)*
+
+| Organisation | Zusammenarbeit | Überschneidung und Reibung |
+|---|---|---|
+| **Stadtverwaltung Firbrook** | Gesellschafterin; der Stadtrat stellt den Wirtschaftsplan fest. Im Alltag läuft alles über Amt 66 und 67: Winterdienst, Straßen, Schäden, Grünflächen, täglich am Telefon. In der Lawinenkommission sitzen beide. | Was ein Bürger meldet, landet oft erst im Bürgerbüro und dann bei den Stadtwerken; im Winter will jeder Ortsteil zuerst geräumt sein. |
+| **Freiwillige Feuerwehr der Stadt** | Die Leitstelle fordert die Bereitschaft an, wenn Strom, Wasser oder Wärme abgeschaltet werden müssen; Fachberatung aus Netzen und Abwasser. Viele Feuerwehrleute arbeiten bei den Stadtwerken, und Floyd Wahl zeigt der Feuerwehr den Einstieg in Schächte. | Bei Unwetter brauchen beide dieselben Leute: Wer bei den Stadtwerken Bereitschaft hat, fehlt auf dem Löschfahrzeug. |
+| **Firbrooker Verkehrsbetriebe** | Die Stadtwerke liefern den Strom für Straßenbahn, Busse, Bahn und Seilbahn; der Bauhof räumt zuerst die Linien. | Bei einem Stromausfall stehen die Bahnen als Erste still. |
+| **Ortsgemeinden** Glenhaven, Neelville, Candlewick | Versorgung, Müllabfuhr und Winterdienst auch in den Dörfern; Landwirte helfen im Winterdienst aus. | Die Dörfer kommen im Winterdienst nach der Stadt. |
+| **Skigebiet am Hausberg** | Der Lawinendienst des Bauhofs sperrt bei Gefahr auch die Pisten. | |
+| **Notfallseelsorge** | Nach schweren Ereignissen kommt der Kreis von Barnabas Maguire (Kapitel 10). | |
+| **Rettungsdienst und Polizei** | Zufahrten zu Krankenhaus und Wachen werden im Winter zuerst geräumt; die Polizei sperrt Straßen bei Rohrbrüchen und Lawinen mit. | |
+

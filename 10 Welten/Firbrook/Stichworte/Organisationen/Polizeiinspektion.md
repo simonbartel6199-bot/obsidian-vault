@@ -76,6 +76,8 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
   - [[Organisationsband_Stadtverwaltung#7 · Qualifikationen und Ausbildungswege]]
   - [[Organisationsband_Stadtverwaltung#9 · Abläufe]]
   - [[Organisationsband_Stadtverwaltung#13 · Verhältnis zu anderen Organisationen]]
+- [[Organisationsband_Stadtwerke]]
+  - [[Organisationsband_Stadtwerke#13 · Verhältnis zu anderen Organisationen]]
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#1 · Siedlungen]]
 - [[Stadtband]]
