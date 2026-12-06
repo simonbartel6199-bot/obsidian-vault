@@ -113,7 +113,7 @@
 
 **Was das bedeutet:** Die Straßen gehören Bund, Land, Stadt und Dörfern, aber im Winter fährt auf allen derselbe Pflug, der orangefarbene des Bauhofs.
 
-## 8 · Gesundheitsamt *(Entwurf)*
+## 8 · Gesundheitsamt
 
 | Feld | Angabe |
 |---|---|
@@ -132,3 +132,13 @@
 | Amtsärztliche Gutachten | Dienstfähigkeit, Einstellungen, Bescheinigungen |
 
 **Was das bedeutet:** Das Gesundheitsamt sieht man selten; man merkt es, wenn das Wasser sauber ist und im Krankenhaus keine Keime die Station schließen.
+
+## 9 · Bund *(Entwurf)*
+
+| Behörde | Lage | Was sie für das Tal tut |
+|---|---|---|
+| **Bundespolizei** | außerhalb des Tals | Bahnhof und Bahnstrecke durch die Engstelle |
+| **Wetterdienst** | außerhalb des Tals | Wetterwarnungen für das Tal, Sturm, Schnee und Starkregen |
+| **Lawinenwarndienst** des Landes | außerhalb des Tals | Lawinenlagebericht für das Gebirge; die Lawinenkommission der Stadt entscheidet danach vor Ort (Organisationsband Stadtverwaltung, Organisationsband Stadtwerke) |
+
+**Was das bedeutet:** Vom Bund sieht man im Tal wenig: eine Streife der Bundespolizei im Zug, die Warnungen im Radio und den Lawinenbericht am Aushang der Talstation.
