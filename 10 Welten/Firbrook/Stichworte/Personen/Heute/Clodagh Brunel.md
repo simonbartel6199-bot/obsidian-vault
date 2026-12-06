@@ -22,10 +22,10 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat bei Gérard Fontaine gelernt und liest seine Chronik Korrektur
 - Nualastraße 7, Unterstadt
 - rund 230 Kinder in zwölf Klassen
-- Unterstadt, ein Teil der Neustadt, Glenhaven und Neelville
+- Unterstadt, ein Teil der Neustadt
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Dónalsplatz]] · [[Burgweg]] · [[Gérard Fontaine]] · [[Nualastraße]] · [[Neustadt]] · [[Glenhaven]] · [[Neelville]]
+- [[Unterstadt]] · [[Dónalsplatz]] · [[Burgweg]] · [[Gérard Fontaine]] · [[Nualastraße]] · [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]

@@ -22,10 +22,10 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fährt jeden Morgen mit der Linie 2 aus der Neustadt und kommt immer mit einer Zimtschnecke von Andersen an
 - im Schulzentrum, Sveinssonstraße 7 (GF ST-27)
 - rund 200 Kinder
-- Fischerwiek
+- Fischerwiek, Glenhaven
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Nele Vasseur]] · [[Neustadt]] · [[Sveinssonstraße]] · [[Luciafest in der Fischerwiek]]
+- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Nele Vasseur]] · [[Neustadt]] · [[Sveinssonstraße]] · [[Glenhaven]] · [[Luciafest in der Fischerwiek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]

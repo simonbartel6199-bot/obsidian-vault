@@ -36,11 +36,11 @@
 
 | Schule | Adresse | Größe | Aus welchen Vierteln | Benannt |
 |---|---|---|---|---|
-| **Grundschule Gartenfeld Ost** | Lupinenweg 32, Gartenfeld | rund 1 ha, vierzügig | Gartenfeld, ein Teil der Neustadt | Saoirse Duffy (35), Lehrerin der dritten Klasse; Thilo Beck (42), Hausmeister |
+| **Grundschule Gartenfeld Ost** | Lupinenweg 32, Gartenfeld | rund 1 ha, vierzügig | Gartenfeld, ein Teil der Neustadt, Neelville | Saoirse Duffy (35), Lehrerin der dritten Klasse; Thilo Beck (42), Hausmeister |
 | **Grundschule Gartenfeld West** | Wirsingstraße 61, Gartenfeld | rund 0,74 ha, dreizügig | Gartenfeld | |
-| **Grundschule Fischerwiek** | im Schulzentrum, Sveinssonstraße 7 (GF ST-27) | rund 200 Kinder | Fischerwiek | Caitlin Hayes (28), Lehrerin der ersten Klasse |
+| **Grundschule Fischerwiek** | im Schulzentrum, Sveinssonstraße 7 (GF ST-27) | rund 200 Kinder | Fischerwiek, Glenhaven | Caitlin Hayes (28), Lehrerin der ersten Klasse |
 | **Grundschule Klosterbrunn** | Ignacestraße 10, Klosterbrunn | rund 120 Kinder in sechs Klassen | Klosterbrunn, ein Teil der Neustadt | Bethany Crowther (46), Lehrerin |
-| **Grundschule Unterstadt** | Nualastraße 7, Unterstadt | rund 230 Kinder in zwölf Klassen | Unterstadt, ein Teil der Neustadt, Glenhaven und Neelville | Clodagh Brunel (47), Lehrerin der dritten und vierten Klasse |
+| **Grundschule Unterstadt** | Nualastraße 7, Unterstadt | rund 230 Kinder in zwölf Klassen | Unterstadt, ein Teil der Neustadt | Clodagh Brunel (47), Lehrerin der dritten und vierten Klasse |
 | **Grundschule Kirchacker** | Atepomarosstraße 21, Kirchacker | rund 170 Kinder in acht Klassen | Kirchacker, ein Teil der Neustadt | Ilka Vaughan (46), Lehrerin der dritten und vierten Klasse; Jeff Trainer (51), Hausmeister |
 | **Dorfschule Candlewick** | Backsteinhaus am Platz, Candlewick (GF BS-01) | eine Klasse für alle Grundschuljahre | Candlewick | Eilidh Gunn (36), Lehrerin |
 
@@ -49,17 +49,17 @@
 - **Patrick Carroll (58), Rektor der Grundschule Gartenfeld West** — spielt Fiedel und eröffnet jede Schulfeier mit einem irischen Reel. Spielt statt der Schulglocke auf dem Flur eine Melodie, wenn die Pause zu Ende ist.
 - **Perdita Solberg (47), Rektorin der Grundschule Fischerwiek** — Enkelin einer Fischerfamilie aus der Altwiek. In der Pausenhalle hängt das Netz ihres Großvaters, und zu jedem alten Foto der Fischer im Flur kennt sie die Geschichte und erzählt sie jeder neuen Klasse.
 - **Vika Doucette (60), Rektorin der Grundschule Klosterbrunn** — hat das Klassenzimmer im Freien im kleinen Stadtwald durchgesetzt und unterrichtet dort bei jedem Wetter außer Gewitter. Kennt jeden Baum im Wald beim Namen und lässt jede neue erste Klasse einen pflanzen.
-- **Frederik Dumas (51), Rektor der Grundschule Unterstadt** — kam vor zwanzig Jahren als Lehrer aus dem Vorland und ist geblieben. Holt jeden Morgen an der Haltestelle die Kinder aus Glenhaven und Neelville selbst ab.
+- **Frederik Dumas (51), Rektor der Grundschule Unterstadt** — kam vor zwanzig Jahren als Lehrer aus dem Vorland und ist geblieben. Liest jeder vierten Klasse ein Kapitel aus Gérard Fontaines Chronik der Unterstadt vor und lässt die Kinder dann den Ort suchen, um den es geht.
 - **Joschua Lloyd (45), Rektor der Grundschule Kirchacker** — der jüngste Rektor der Stadt, früher Lehrer neben Ilka Vaughan. Baut mit jeder vierten Klasse ein Fachwerkhaus aus dem Viertel als Modell nach; die Modelle stehen auf den Fensterbänken im Flur und sind inzwischen eine halbe Straße lang.
 - In Candlewick leitet Eilidh Gunn die Dorfschule selbst.
 
-**Gartenfeld.** Das kinderreichste Viertel hat zwei Schulen. Die große im Osten nimmt auch Kinder aus der Neustadt auf, die durch das Südtor über die Diviciacosbrücke kommen. Ihr Hausmeister Thilo Beck hat auf dem Schulhof ein Vogelhaus in Form des Bahnhofs gebaut, mit Kuppel; Saoirse Duffy erzählt jeder dritten Klasse die Geschichte vom Gärtnerweiler. Beide Schulen sind voll.
+**Gartenfeld.** Das kinderreichste Viertel hat zwei Schulen. Die große im Osten nimmt auch Kinder aus der Neustadt auf, die durch das Südtor über die Diviciacosbrücke kommen. Ihr Hausmeister Thilo Beck hat auf dem Schulhof ein Vogelhaus in Form des Bahnhofs gebaut, mit Kuppel; Saoirse Duffy erzählt jeder dritten Klasse die Geschichte vom Gärtnerweiler. Die Kinder aus Neelville kommen mit der RB zum Bahnhof. Beide Schulen sind voll.
 
-**Fischerwiek.** Die Grundschule steht seit 1928 im Schulzentrum, hinter Gymnasium und Realschule, ein roter Backsteinbau mit Dachreiter und Schulglocke und einer offenen Pausenhalle zum Hof. Ihre Kinder teilen sich Sportplatz und Dreifeldhalle mit den Großen. Am 13. Dezember ziehen sie mit Lichterkronen durch die Bunte Reihe zur weißen Kirche; Caitlin Hayes stellt die Kronen, Nele Vasseur die Gewänder.
+**Fischerwiek.** Die Grundschule steht seit 1928 im Schulzentrum, hinter Gymnasium und Realschule, ein roter Backsteinbau mit Dachreiter und Schulglocke und einer offenen Pausenhalle zum Hof. Die Kinder aus Glenhaven kommen mit der Linie 2 bis vor das Schulzentrum. Alle teilen sich Sportplatz und Dreifeldhalle mit den Großen. Am 13. Dezember ziehen sie mit Lichterkronen durch die Bunte Reihe zur weißen Kirche; Caitlin Hayes stellt die Kronen, Nele Vasseur die Gewänder.
 
 **Klosterbrunn.** Die Schule steht in einem kleinen Stadtwald von rund 1,3 ha aus Bergahorn, Buche und Eberesche, mit einem Klassenzimmer im Freien. Morgens gehen die Kinder durch den Wald zum Unterricht. Im Advent singen sie auf den Stationen des Krankenhauses. Bethany Crowther zeigt jeder dritten Klasse die Hochwassermarke von 1927 an ihrer Hauswand.
 
-**Unterstadt.** Die Schule an der Nualastraße trägt den Namen der Heilerin, die 1349 die Pestkranken pflegte. Clodagh Brunel geht mit jeder dritten und vierten Klasse den Weg der Sieben vom Dónalsplatz zum Burgweg. Die Kinder aus Glenhaven und Neelville kommen mit der Bahn.
+**Unterstadt.** Die Schule an der Nualastraße trägt den Namen der Heilerin, die 1349 die Pestkranken pflegte. Clodagh Brunel geht mit jeder dritten und vierten Klasse den Weg der Sieben vom Dónalsplatz zum Burgweg.
 
 **Kirchacker.** Die Schule liegt im Fachwerkviertel. Ilka Vaughan geht mit jeder Klasse einmal zur Hauptwache und einmal zu den Pestgräbern; Jeff Trainer, der Hausmeister, trainiert nachmittags die D-Jugend.
 

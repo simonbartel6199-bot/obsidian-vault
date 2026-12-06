@@ -22,10 +22,10 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lässt sie danach den Proinsiasplatz zeichnen, und jedes Jahr malt einer Fontaines Schlange davor
 - Lupinenweg 32, Gartenfeld
 - rund 1 ha, vierzügig
-- Gartenfeld, ein Teil der Neustadt
+- Gartenfeld, ein Teil der Neustadt, Neelville
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Wohngebiet am Rand (Gartenfeld)]] · [[Proinsiasplatz]] · [[Neustadt]]
+- [[Gartenfeld]] · [[Wohngebiet am Rand (Gartenfeld)]] · [[Proinsiasplatz]] · [[Neustadt]] · [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

@@ -19,10 +19,10 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - kam vor zwanzig Jahren als Lehrer aus dem Vorland und ist geblieben
-- Holt jeden Morgen an der Haltestelle die Kinder aus Glenhaven und Neelville selbst ab
+- Liest jeder vierten Klasse ein Kapitel aus Gérard Fontaines Chronik der Unterstadt vor und lässt die Kinder dann den Ort suchen, um den es geht
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Vorland]] · [[Glenhaven]] · [[Neelville]]
+- [[Unterstadt]] · [[Vorland]]
 
 ## Fundstellen
 - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]
