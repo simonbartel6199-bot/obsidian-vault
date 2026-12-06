@@ -332,3 +332,9 @@
 | Turnier | jedes Jahr | *(offen)* | *(offen)* | Geschichtsbuch 8 | Zeitangabe · Sport | Um den Rittern ein Ventil zu geben, stiftet der Fürst ein Turnier, das von nun an jedes Jahr in den ersten Wintertagen unter der Burg ausgetragen wird, bevor der Schnee die Pässe s… |
 | Bergrennen am Salzpass | jeden Sommer | *(offen)* | *(offen)* | Geschichtsbuch 14 | Zeitangabe · Sport | Hugues Fitz-Néel, Erbe des alten Hauses Néel, das seit den Fehden ein Vermögen mit Holz und Grund gemacht hat, gründet mit ihnen einen Automobilclub und richtet jeden Sommer ein Be… |
 | Käsepreis im Herbst | im Winter; im Herbst; jedes Jahr | *(offen)* | *(offen)* | Geschichtsbuch 15 | Zeitangabe · Sonstiges | Beim Turnier im Winter, beim Käsepreis im Herbst und auf der Festwiese um das Monument der Totenmatten wird der alte Streit noch jedes Jahr ausgetragen, mit Lachen und nach Regeln. |
+
+### Aus Themenband Vereine und Sport · 2026-12-06
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Im Jahreslauf | im Frühjahr; im Sommer; im Advent; donnerstags; im Winter; November; Januar; Februar; Juni; Juli; September; Mai; Oktober; April | *(offen)* | *(offen)* | Themenband Vereine und Sport 3, 4, 5 | Zeitangabe · Sport | / Im Jahreslauf / Schauturnen im Frühjahr, Sportabzeichentag und Kurpark-Lauf im Sommer, Weihnachtsturnen der Kinder im Advent (Terminregister) / |
