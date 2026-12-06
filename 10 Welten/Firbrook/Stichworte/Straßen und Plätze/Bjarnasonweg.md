@@ -34,3 +34,4 @@ die Wohnstraße, an der die ersten Holzhäuser stehen
   - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]
 - [[Themenband_Kitas]]
   - [[Themenband_Kitas#2 · Die Kitas der Stadt]]
+  - [[Themenband_Kitas#7 · Was quer liegt]]

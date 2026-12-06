@@ -164,7 +164,7 @@ Zwei der sechzehn Kitas der Stadt tragen Kirchengemeinden; beide sind evangelisc
 
 **Was das bedeutet:** Rund 250 Menschen arbeiten in den Kitas des Tals, fast alle aus dem Tal. Wer hier Kind war, wird oft von jemandem betreut, der schon die eigenen Eltern kannte.
 
-## 6 · Alltag und Jahreslauf *(Entwurf)*
+## 6 · Alltag und Jahreslauf
 
 **Der Tag.** Die Kitas öffnen um sieben, die Kita im Westen in Klosterbrunn schon um sechs, und schließen um fünf. Jedes Kind kann sieben Stunden am Stück bleiben, mit Frühstück und Mittagessen aus der eigenen Küche. Morgens Morgenkreis, dann Spiel und Ausflug, mittags Essen und Ruhe, nachmittags Garten.
 
@@ -197,3 +197,17 @@ Zwei der sechzehn Kitas der Stadt tragen Kirchengemeinden; beide sind evangelisc
 | **Sommer** | Abschied der Großen vor der Einschulung |
 
 **Was das bedeutet:** Die Kinder des Tals kennen ihr Viertel, bevor sie lesen können: den Kanal, die Schafe, die Schmiede, den Wald, die Höfe.
+
+## 7 · Was quer liegt *(Entwurf)*
+
+**Kita und Grundschule.** Die Kitas liegen in denselben Vierteln wie die Grundschulen; die Großen kennen den Schulweg schon, bevor sie ihn gehen. In Klosterbrunn liegt die Grundschule im kleinen Stadtwald, in den die Kita im Norden jeden Freitag geht (Themenband Bildung Kap. 2).
+
+**Kita und Kirche.** Zwei Kitas tragen Gemeinden; die übrigen gehen zu den Festen des Kirchenjahrs, zum Martinsumzug, zum Krippenspiel und zur Burgkrippe (Themenband Kirchen und Glaube).
+
+**Kita und Krankenhaus.** Die Kita im Westen in Klosterbrunn öffnet um sechs für die Frühschicht. Eryn Douglas, Hebamme, hat die halbe Kita auf die Welt geholfen, und Niamh Snook, Pflegerin im Krankenhaus, hilft an freien Tagen in Glenhaven aus.
+
+**Kita und Wehr.** Kendra Penney hat die halbe Kita in Glenhaven schon in den Fahrersitz des StLF gesetzt; in Kirchacker hängen die Bilder der Kita Bjarnasonweg im Gerätehaus.
+
+**Kita und Höfe.** In Neelville und in der Unterstadt sind die Höfe der Kita nah: Melken, Eiersammeln, Schafe, Obsternte.
+
+**Überschneidungen mit anderen Bänden.** Die Grundschulen stehen im Themenband Bildung, das Jugendamt im Organisationsband Stadtverwaltung, die Gemeinden im Themenband Kirchen und Glaube, die Kitas der Dörfer in den Ortsbänden, die Feste im Terminregister, der Weg zur Kita mit Bahn und Bus im Themenband Nahverkehr.
