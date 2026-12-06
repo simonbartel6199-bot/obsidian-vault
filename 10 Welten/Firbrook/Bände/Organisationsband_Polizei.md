@@ -339,3 +339,46 @@ Die Streifenwagen fahren im Winter mit Winterreifen und haben Schneeketten an Bo
 **Corentin Coombs (27), Angestellter, Fahrzeuge und Gerät** — betreut die 30 Fahrzeuge, die Reifenwechsel im Herbst, die Ladesäulen der Q4 und die Termine in der Werkstatt des Präsidiums. Kennt jeden Kratzer an jedem Streifenwagen und fragt nach, wenn ein neuer dazukommt. Spielt Eishockey in einem Hobbyteam und fährt vor jedem Spiel des Firbrook HK mit dem Fahrrad zur Arena.
 
 > **Was das bedeutet:** Die Inspektion ist klein genug, dass jeder jeden kennt, und groß genug, dass für jede Aufgabe jemand da ist. Die meisten sind aus dem Tal, und die von außerhalb sind geblieben.
+
+---
+
+## 7 · Qualifikationen und Ausbildungswege *(Entwurf)*
+
+> **Zuschnitt.** Wer bei der Polizei im Tal Dienst tut, hat an der Hochschule der Polizei außerhalb des Tals drei Jahre studiert und kommt als Kommissarin oder Kommissar zurück. Alles Weitere lernt man in Lehrgängen, im Dienst und von den Älteren.
+
+### Wer was darf
+
+| Bereich | Was man dafür braucht |
+|---|---|
+| **Wach- und Streifendienst** | Bachelor im Polizeidienst, Studienrichtung Schutzpolizei; Führerschein für Streifenwagen und Mannschaftswagen; jährliches Schießtraining und Einsatztraining |
+| **Dienstgruppenleitung** | Polizeihauptkommissarin oder -kommissar, Lehrgang für Führungskräfte im Einsatz |
+| **Bezirksdienst** | mehrere Jahre im Streifendienst, Lehrgang Bezirksdienst; die Bezirksbeamten werden aus der eigenen Inspektion ausgewählt |
+| **Kriminalpolizei** | Bachelor im Polizeidienst, Studienrichtung Kriminalpolizei, oder Wechsel aus der Schutzpolizei mit Lehrgang; Fachlehrgänge für Spurensicherung, Todesermittlung, Betrug und Internet |
+| **Verkehrspolizei** | Lehrgänge Verkehrsunfallaufnahme und Verkehrsüberwachung; für das Motorrad der Lehrgang Kradfahrer; für die Messtechnik die Schulung am Gerät |
+| **Führungsgruppe** | Erfahrung als Dienstgruppenleitung; Lehrgang Einsatzplanung; für Technik und Funk die Fachausbildung Digitalfunk |
+| **Leitung** | Erste Polizeihauptkommissarin oder -kommissar mit Erfahrung in Führung und Einsatz |
+| **Verwaltung** | Verwaltungsfachangestellte oder Kauffrau und Kaufmann für Büromanagement |
+| **Winterdienst an den Pässen** | für die Besatzungen der Q5 und den Außenposten Candlewick die Lawinenausbildung mit der Bergwacht: Verschüttetensuche, Sonde, Schaufel, Gelände bei Lawinengefahr |
+
+### Ausbildungswege
+
+**Das Studium.** Drei Jahre Bachelor im Polizeidienst an der Hochschule der Polizei außerhalb des Tals, im Wechsel aus Studium und Praxis. Die Praktika laufen auf den Inspektionen; jedes Jahr kommen zwei bis drei Studierende für ihr Praktikum an die Ategnatastraße. Am Ende steht die Ernennung zur Polizeikommissarin oder zum Polizeikommissar.
+
+**Die Rückkehr ins Tal.** Wer aus dem Tal stammt, bewirbt sich nach dem Studium zurück; wer von außerhalb kommt, kommt meist über eine Versetzung. Die Inspektion setzt die Neuen ihre ersten Monate in eine Dienstgruppe neben einen Erfahrenen.
+
+**Fortbildung.** Lehrgänge laufen beim Präsidium und an der Hochschule außerhalb des Tals; das Schießtraining und das Einsatztraining finden zweimal im Jahr statt. Die Lawinenausbildung macht die Bergwacht im Winter im Tal.
+
+**Der mittlere Dienst.** Die Meisterinnen und Meister der Inspektion sind die Letzten, die noch im mittleren Dienst eingestellt wurden; ihre Stellen gehen in den gehobenen Dienst über, wenn sie in den Ruhestand gehen.
+
+### Laufbahn
+
+| Amt | Wer im Tal |
+|---|---|
+| Polizeikommissarin, Polizeikommissar | nach dem Studium, zum Beispiel Katharina McArthur, Ronnie Morrison |
+| Polizeioberkommissarin, Polizeioberkommissar | nach einigen Jahren, zum Beispiel Diego Doyle, Amaury Dunbar |
+| Polizeihauptkommissarin, Polizeihauptkommissar | Dienstgruppenleitungen, Leitungen der Fachbereiche |
+| Erste Polizeihauptkommissarin, Erster Polizeihauptkommissar | Josée Harrison, Giles Coady |
+| Kriminalkommissarin bis Kriminalhauptkommissarin | Kriminalpolizei, zum Beispiel Tiphaine McFarlane, Josiane McInnes |
+| Polizeimeisterin bis Polizeihauptmeister | mittlerer Dienst, zum Beispiel Gustav McAllister |
+
+> **Was das bedeutet:** Wer im Tal Polizist werden will, muss einmal fort und kommt mit dem Studium zurück. Den Rest lernt man an der Ategnatastraße, an den Pässen und bei den Älteren.
