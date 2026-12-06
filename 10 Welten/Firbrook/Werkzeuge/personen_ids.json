@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1070,
+ "naechste": 1076,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -10702,6 +10702,66 @@
    "zeit": "1952–1952 (Jahreszahlen in den Fundstellen)",
    "status": "aktiv",
    "rolle": "Dann übernehmen die Werke die Abfuhr und beauftragen den 26-jährigen Fuhrhalter Maelwyn Vallée, der mit zwei Pferdewagen"
+  },
+  {
+   "id": "FB-P-01070",
+   "seit": "2026-12-06",
+   "name": "Ines Iglesias",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ines Iglesias.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Rektorin der Grundschule Gartenfeld Ost"
+  },
+  {
+   "id": "FB-P-01071",
+   "seit": "2026-12-06",
+   "name": "Patrick Carroll",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Patrick Carroll.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Rektor der Grundschule Gartenfeld West"
+  },
+  {
+   "id": "FB-P-01072",
+   "seit": "2026-12-06",
+   "name": "Perdita Solberg",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Perdita Solberg.md",
+   "geburtsjahr": 1979,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Rektorin der Grundschule Fischerwiek"
+  },
+  {
+   "id": "FB-P-01073",
+   "seit": "2026-12-06",
+   "name": "Vika Doucette",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Vika Doucette.md",
+   "geburtsjahr": 1966,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Rektorin der Grundschule Klosterbrunn"
+  },
+  {
+   "id": "FB-P-01074",
+   "seit": "2026-12-06",
+   "name": "Frederik Dumas",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Frederik Dumas.md",
+   "geburtsjahr": 1975,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Rektor der Grundschule Unterstadt"
+  },
+  {
+   "id": "FB-P-01075",
+   "seit": "2026-12-06",
+   "name": "Joschua Lloyd",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Joschua Lloyd.md",
+   "geburtsjahr": 1981,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Rektor der Grundschule Kirchacker"
   }
  ],
  "weltjahr": 2026,

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - unterrichtet die dritte und vierte Klasse und macht jedes Jahr mit ihnen den Weg der Sieben vom Dónalsplatz zum Burgweg
 - Hat bei Gérard Fontaine gelernt und liest seine Chronik Korrektur
 - Nualastraße 7, Unterstadt
-- rund 170 Kinder in acht Klassen
+- rund 230 Kinder in zwölf Klassen
 - Unterstadt, ein Teil der Neustadt, Glenhaven und Neelville
 
 ## Verbunden mit

@@ -13,7 +13,7 @@
 | Feld | Angabe |
 |---|---|
 | **Träger der Schulen** | die Stadt, Amt 40 Schule, Kultur und Sport (Organisationsband Stadtverwaltung); Anmeldung zur Schule im Bürgerbüro |
-| **Grundschulen in der Stadt** | sechs: Gartenfeld Ost (Lupinenweg 32, vierzügig), Gartenfeld West (Wirsingstraße 61, dreizügig), Fischerwiek (im Schulzentrum, Sveinssonstraße 7, rund 200 Kinder), Klosterbrunn (Ignacestraße 10, rund 120 Kinder in sechs Klassen), Unterstadt (Nualastraße 7, rund 170 Kinder in acht Klassen), Kirchacker (Atepomarosstraße 21, rund 110 Kinder in sechs Klassen) |
+| **Grundschulen in der Stadt** | sechs: Gartenfeld Ost (Lupinenweg 32, vierzügig), Gartenfeld West (Wirsingstraße 61, dreizügig), Fischerwiek (im Schulzentrum, Sveinssonstraße 7, rund 200 Kinder), Klosterbrunn (Ignacestraße 10, rund 120 Kinder in sechs Klassen), Unterstadt (Nualastraße 7, rund 230 Kinder in zwölf Klassen), Kirchacker (Atepomarosstraße 21, rund 170 Kinder in acht Klassen) |
 | **Dorfschule** | eine: Candlewick, eine Klasse für alle Grundschuljahre, Lehrerin Eilidh Gunn |
 | **Weiterführende Schulen** | die Agatha-MacCorquodale-Schulen (GF ST-27): MacCorquodale-Gymnasium mit Platz für rund 1.700 und MacCorquodale-Realschule mit Platz für rund 950 Schülerinnen und Schüler, für die ganze Stadt und die Dörfer |
 | **Berufliche Bildung** | Ausbildung in den Betrieben des Tals; die Berufsschule liegt außerhalb des Tals |
@@ -40,11 +40,18 @@
 | **Grundschule Gartenfeld West** | Wirsingstraße 61, Gartenfeld | rund 0,74 ha, dreizügig | Gartenfeld | |
 | **Grundschule Fischerwiek** | im Schulzentrum, Sveinssonstraße 7 (GF ST-27) | rund 200 Kinder | Fischerwiek | Caitlin Hayes (28), Lehrerin der ersten Klasse |
 | **Grundschule Klosterbrunn** | Ignacestraße 10, Klosterbrunn | rund 120 Kinder in sechs Klassen | Klosterbrunn, ein Teil der Neustadt | Bethany Crowther (46), Lehrerin |
-| **Grundschule Unterstadt** | Nualastraße 7, Unterstadt | rund 170 Kinder in acht Klassen | Unterstadt, ein Teil der Neustadt, Glenhaven und Neelville | Clodagh Brunel (47), Lehrerin der dritten und vierten Klasse |
-| **Grundschule Kirchacker** | Atepomarosstraße 21, Kirchacker | rund 110 Kinder in sechs Klassen | Kirchacker, ein Teil der Neustadt | Ilka Vaughan (46), Lehrerin der dritten und vierten Klasse; Jeff Trainer (51), Hausmeister |
+| **Grundschule Unterstadt** | Nualastraße 7, Unterstadt | rund 230 Kinder in zwölf Klassen | Unterstadt, ein Teil der Neustadt, Glenhaven und Neelville | Clodagh Brunel (47), Lehrerin der dritten und vierten Klasse |
+| **Grundschule Kirchacker** | Atepomarosstraße 21, Kirchacker | rund 170 Kinder in acht Klassen | Kirchacker, ein Teil der Neustadt | Ilka Vaughan (46), Lehrerin der dritten und vierten Klasse; Jeff Trainer (51), Hausmeister |
 | **Dorfschule Candlewick** | Backsteinhaus am Platz, Candlewick (GF BS-01) | eine Klasse für alle Grundschuljahre | Candlewick | Eilidh Gunn (36), Lehrerin |
 
-**Leitung:** Jede Grundschule hat eine Schulleitung *(offen)*.
+**Leitung** *(Entwurf)*:
+- **Ines Iglesias (54), Rektorin der Grundschule Gartenfeld Ost**
+- **Patrick Carroll (58), Rektor der Grundschule Gartenfeld West**
+- **Perdita Solberg (47), Rektorin der Grundschule Fischerwiek**
+- **Vika Doucette (60), Rektorin der Grundschule Klosterbrunn**
+- **Frederik Dumas (51), Rektor der Grundschule Unterstadt**
+- **Joschua Lloyd (45), Rektor der Grundschule Kirchacker**
+- In Candlewick leitet Eilidh Gunn die Dorfschule selbst.
 
 **Gartenfeld.** Das kinderreichste Viertel hat zwei Schulen. Die große im Osten nimmt auch Kinder aus der Neustadt auf, die durch das Südtor über die Diviciacosbrücke kommen. Ihr Hausmeister Thilo Beck hat auf dem Schulhof ein Vogelhaus in Form des Bahnhofs gebaut, mit Kuppel; Saoirse Duffy erzählt jeder dritten Klasse die Geschichte vom Gärtnerweiler. Beide Schulen sind voll.
 
@@ -54,7 +61,7 @@
 
 **Unterstadt.** Die Schule an der Nualastraße trägt den Namen der Heilerin, die 1349 die Pestkranken pflegte. Clodagh Brunel geht mit jeder dritten und vierten Klasse den Weg der Sieben vom Dónalsplatz zum Burgweg. Die Kinder aus Glenhaven und Neelville kommen mit der Bahn.
 
-**Kirchacker.** Die kleinste Stadtschule liegt im Fachwerkviertel. Ilka Vaughan geht mit jeder Klasse einmal zur Hauptwache und einmal zu den Pestgräbern; Jeff Trainer, der Hausmeister, trainiert nachmittags die D-Jugend.
+**Kirchacker.** Die Schule liegt im Fachwerkviertel. Ilka Vaughan geht mit jeder Klasse einmal zur Hauptwache und einmal zu den Pestgräbern; Jeff Trainer, der Hausmeister, trainiert nachmittags die D-Jugend.
 
 **Candlewick.** Eilidh Gunn unterrichtet alle Grundschulkinder des Dorfs in einem Raum, so wie vor ihr Ruth MacEachern. Jeden Advent geht sie mit der Klasse im Lichterzug zum Mundloch, und jedes Kind trägt eine eigene Grubenlampe.
 

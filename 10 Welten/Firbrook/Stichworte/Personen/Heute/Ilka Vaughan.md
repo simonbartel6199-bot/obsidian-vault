@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - unterrichtet die dritte und vierte Klasse und geht mit jeder Klasse einmal zur Hauptwache und einmal zu den Pestgräbern
 - Wohnt drei Häuser von der Schule entfernt und kommt trotzdem zu spät
 - Atepomarosstraße 21, Kirchacker
-- rund 110 Kinder in sechs Klassen
+- rund 170 Kinder in acht Klassen
 - Kirchacker, ein Teil der Neustadt
 
 ## Verbunden mit

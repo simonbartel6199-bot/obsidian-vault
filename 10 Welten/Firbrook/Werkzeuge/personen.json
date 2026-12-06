@@ -13647,7 +13647,7 @@
   "name": "Clodagh Brunel",
   "alter": 47,
   "rolle": "Grundschule Unterstadt",
-  "text": "Nualastraße 7, Unterstadt · rund 170 Kinder in acht Klassen · Unterstadt, ein Teil der Neustadt, Glenhaven und Neelville",
+  "text": "Nualastraße 7, Unterstadt · rund 230 Kinder in zwölf Klassen · Unterstadt, ein Teil der Neustadt, Glenhaven und Neelville",
   "band": "Themenband_Bildung",
   "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
   "kopf": [
@@ -13661,7 +13661,7 @@
   "name": "Ilka Vaughan",
   "alter": 46,
   "rolle": "Grundschule Kirchacker",
-  "text": "Atepomarosstraße 21, Kirchacker · rund 110 Kinder in sechs Klassen · Kirchacker, ein Teil der Neustadt",
+  "text": "Atepomarosstraße 21, Kirchacker · rund 170 Kinder in acht Klassen · Kirchacker, ein Teil der Neustadt",
   "band": "Themenband_Bildung",
   "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
   "kopf": [
@@ -13684,6 +13684,90 @@
   ],
   "zeile": 45,
   "art": "zelle"
+ },
+ {
+  "name": "Ines Iglesias",
+  "alter": 54,
+  "rolle": "Rektorin der Grundschule Gartenfeld Ost",
+  "text": "",
+  "band": "Themenband_Bildung",
+  "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "2 · Grundschulen und Dorfschule *(Entwurf)*"
+  ],
+  "zeile": 48,
+  "art": "prosa"
+ },
+ {
+  "name": "Patrick Carroll",
+  "alter": 58,
+  "rolle": "Rektor der Grundschule Gartenfeld West",
+  "text": "",
+  "band": "Themenband_Bildung",
+  "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "2 · Grundschulen und Dorfschule *(Entwurf)*"
+  ],
+  "zeile": 49,
+  "art": "prosa"
+ },
+ {
+  "name": "Perdita Solberg",
+  "alter": 47,
+  "rolle": "Rektorin der Grundschule Fischerwiek",
+  "text": "",
+  "band": "Themenband_Bildung",
+  "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "2 · Grundschulen und Dorfschule *(Entwurf)*"
+  ],
+  "zeile": 50,
+  "art": "prosa"
+ },
+ {
+  "name": "Vika Doucette",
+  "alter": 60,
+  "rolle": "Rektorin der Grundschule Klosterbrunn",
+  "text": "",
+  "band": "Themenband_Bildung",
+  "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "2 · Grundschulen und Dorfschule *(Entwurf)*"
+  ],
+  "zeile": 51,
+  "art": "prosa"
+ },
+ {
+  "name": "Frederik Dumas",
+  "alter": 51,
+  "rolle": "Rektor der Grundschule Unterstadt",
+  "text": "",
+  "band": "Themenband_Bildung",
+  "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "2 · Grundschulen und Dorfschule *(Entwurf)*"
+  ],
+  "zeile": 52,
+  "art": "prosa"
+ },
+ {
+  "name": "Joschua Lloyd",
+  "alter": 45,
+  "rolle": "Rektor der Grundschule Kirchacker",
+  "text": "",
+  "band": "Themenband_Bildung",
+  "abschnitt": "2 · Grundschulen und Dorfschule *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "2 · Grundschulen und Dorfschule *(Entwurf)*"
+  ],
+  "zeile": 53,
+  "art": "prosa"
  },
  {
   "name": "Anatolius O'Donnell",
