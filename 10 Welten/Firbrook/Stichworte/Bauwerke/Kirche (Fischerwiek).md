@@ -44,6 +44,8 @@ Baujahre um 1170 · weiß gekalkte Landkirche mit Treppengiebeln, passend zu den
   - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
   - [[Themenband_Kirchen_und_Glaube#6 · Die Freie evangelische Gemeinde]]
   - [[Themenband_Kirchen_und_Glaube#7 · Friedhöfe und Kirchhöfe]]
+- [[Themenband_Kitas]]
+  - [[Themenband_Kitas#4 · Die kirchlichen Kitas]]
 - [[Viertelband_West]]
   - [[Viertelband_West#Um 1170 · Die Kirche der Fischer]]
   - [[Viertelband_West#3 · Straßen und Bebauung]]

@@ -49,5 +49,7 @@ der Platz vor der alten Kirche, unter den Linden des Kirchhofs
   - [[Themenband_Kirchen_und_Glaube#6 · Die Freie evangelische Gemeinde]]
   - [[Themenband_Kirchen_und_Glaube#7 · Friedhöfe und Kirchhöfe]]
   - [[Themenband_Kirchen_und_Glaube#11 · Wenn die Glocken läuten]]
+- [[Themenband_Kitas]]
+  - [[Themenband_Kitas#4 · Die kirchlichen Kitas]]
 - [[Vereinsbuch_Handball]]
   - [[Vereinsbuch_Handball#Kapitel 4 · Arena und Trainingshalle]]

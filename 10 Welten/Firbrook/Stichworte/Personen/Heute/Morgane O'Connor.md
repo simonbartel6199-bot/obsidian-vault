@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-33 Jahre · Kita der Freien evangelischen Gemeinde, Groppenstraße 81 · Leiterin der Kita der Freien evangelischen Gemeinde
+33 Jahre · Kita der Freien evangelischen Gemeinde, Groppenstraße 81 · Leiterin der Kita der Freien evangelischen Gemeinde · Leitung
 
 ## Stichworte
 - Fischerwiek
@@ -23,10 +23,12 @@ tags: [firbrook, stichwort, person, entwurf]
 - Nele Vasseur (35), Cordelia Johansson (34), Erzieherinnen
 - Freie evangelische Gemeinde
 - geht mit den Kindern zu den Fischerbooten und lässt sie die Netze anfassen
+- Eoghan Friedrich (35)
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Nele Vasseur]] · [[Cordelia Johansson]]
+- [[Fischerwiek]] · [[Nele Vasseur]] · [[Cordelia Johansson]] · [[Eoghan Friedrich]]
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]
+- [[Themenband_Kitas#4 · Die kirchlichen Kitas]]

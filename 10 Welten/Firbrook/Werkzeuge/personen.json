@@ -15617,10 +15617,10 @@
   "rolle": "Kita Glenhaven, Blandovikastraße 18, an der Morvengasse",
   "text": "Glenhaven · rund 25, mit den Kindern aus Candlewick · Niamh Snook (24), hilft an freien Tagen aus · Ortsgemeinde Glenhaven",
   "band": "Themenband_Kitas",
-  "abschnitt": "3 · Die Kitas in den Dörfern *(Entwurf)*",
+  "abschnitt": "3 · Die Kitas in den Dörfern",
   "kopf": [
    "Themenband Kitas *(Entwurf)*",
-   "3 · Die Kitas in den Dörfern *(Entwurf)*"
+   "3 · Die Kitas in den Dörfern"
   ],
   "zeile": 112,
   "art": "zelle"
@@ -15631,10 +15631,10 @@
   "rolle": "Kita Glenhaven, Blandovikastraße 18, an der Morvengasse",
   "text": "Glenhaven · rund 25, mit den Kindern aus Candlewick · Holly Brennan (34) · Ortsgemeinde Glenhaven",
   "band": "Themenband_Kitas",
-  "abschnitt": "3 · Die Kitas in den Dörfern *(Entwurf)*",
+  "abschnitt": "3 · Die Kitas in den Dörfern",
   "kopf": [
    "Themenband Kitas *(Entwurf)*",
-   "3 · Die Kitas in den Dörfern *(Entwurf)*"
+   "3 · Die Kitas in den Dörfern"
   ],
   "zeile": 112,
   "art": "zelle"
@@ -15645,10 +15645,10 @@
   "rolle": "Kita Neelville, Néelring 11, nördlich des Matugenaplatzes an der Ecke zur Burggasse",
   "text": "Neelville · rund 25 · Clíodhna Porter (50), Erzieherin · Ortsgemeinde Neelville",
   "band": "Themenband_Kitas",
-  "abschnitt": "3 · Die Kitas in den Dörfern *(Entwurf)*",
+  "abschnitt": "3 · Die Kitas in den Dörfern",
   "kopf": [
    "Themenband Kitas *(Entwurf)*",
-   "3 · Die Kitas in den Dörfern *(Entwurf)*"
+   "3 · Die Kitas in den Dörfern"
   ],
   "zeile": 113,
   "art": "zelle"
@@ -15659,10 +15659,10 @@
   "rolle": "Kita Neelville, Néelring 11, nördlich des Matugenaplatzes an der Ecke zur Burggasse",
   "text": "Neelville · rund 25 · Jonna Garnier (37) · Ortsgemeinde Neelville",
   "band": "Themenband_Kitas",
-  "abschnitt": "3 · Die Kitas in den Dörfern *(Entwurf)*",
+  "abschnitt": "3 · Die Kitas in den Dörfern",
   "kopf": [
    "Themenband Kitas *(Entwurf)*",
-   "3 · Die Kitas in den Dörfern *(Entwurf)*"
+   "3 · Die Kitas in den Dörfern"
   ],
   "zeile": 113,
   "art": "zelle"
@@ -15673,10 +15673,10 @@
   "rolle": "Leiterin der Kita Glenhaven",
   "text": "ist in Glenhaven aufgewachsen, in der Stadt ausgebildet und wieder heimgekommen; geht mit den Kindern jeden Herbst an die Steinwälle im Wald und erzählt vom Raben (Ortsband Glenhaven).",
   "band": "Themenband_Kitas",
-  "abschnitt": "3 · Die Kitas in den Dörfern *(Entwurf)*",
+  "abschnitt": "3 · Die Kitas in den Dörfern",
   "kopf": [
    "Themenband Kitas *(Entwurf)*",
-   "3 · Die Kitas in den Dörfern *(Entwurf)*"
+   "3 · Die Kitas in den Dörfern"
   ],
   "zeile": 115,
   "art": "prosa"
@@ -15687,10 +15687,10 @@
   "rolle": "Leiterin der Kita Neelville",
   "text": "geht mit den Kindern jede Woche auf einen der Höfe, zum Melken, zum Eiersammeln oder zum Käsewenden (Ortsband Neelville).",
   "band": "Themenband_Kitas",
-  "abschnitt": "3 · Die Kitas in den Dörfern *(Entwurf)*",
+  "abschnitt": "3 · Die Kitas in den Dörfern",
   "kopf": [
    "Themenband Kitas *(Entwurf)*",
-   "3 · Die Kitas in den Dörfern *(Entwurf)*"
+   "3 · Die Kitas in den Dörfern"
   ],
   "zeile": 117,
   "art": "prosa"
@@ -15701,13 +15701,69 @@
   "rolle": "Erzieherin in der Kita Neelville",
   "text": "stammt von einem der Höfe und kennt jede Kuh, die die Kinder melken dürfen.",
   "band": "Themenband_Kitas",
-  "abschnitt": "3 · Die Kitas in den Dörfern *(Entwurf)*",
+  "abschnitt": "3 · Die Kitas in den Dörfern",
   "kopf": [
    "Themenband Kitas *(Entwurf)*",
-   "3 · Die Kitas in den Dörfern *(Entwurf)*"
+   "3 · Die Kitas in den Dörfern"
   ],
   "zeile": 119,
   "art": "prosa"
+ },
+ {
+  "name": "Eoghan Friedrich",
+  "alter": 35,
+  "rolle": "Leitung",
+  "text": "Morgane O'Connor (33)",
+  "band": "Themenband_Kitas",
+  "abschnitt": "4 · Die kirchlichen Kitas *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "4 · Die kirchlichen Kitas *(Entwurf)*"
+  ],
+  "zeile": 137,
+  "art": "zelle"
+ },
+ {
+  "name": "Morgane O'Connor",
+  "alter": 33,
+  "rolle": "Leitung",
+  "text": "Eoghan Friedrich (35)",
+  "band": "Themenband_Kitas",
+  "abschnitt": "4 · Die kirchlichen Kitas *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "4 · Die kirchlichen Kitas *(Entwurf)*"
+  ],
+  "zeile": 137,
+  "art": "zelle"
+ },
+ {
+  "name": "Ywen Barnes",
+  "alter": 48,
+  "rolle": "Benannt",
+  "text": "Nele Vasseur (35) und Cordelia Johansson (34), Erzieherinnen",
+  "band": "Themenband_Kitas",
+  "abschnitt": "4 · Die kirchlichen Kitas *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "4 · Die kirchlichen Kitas *(Entwurf)*"
+  ],
+  "zeile": 138,
+  "art": "zelle"
+ },
+ {
+  "name": "Nele Vasseur",
+  "alter": 35,
+  "rolle": "Benannt",
+  "text": "Ywen Barnes (48), Erzieherin",
+  "band": "Themenband_Kitas",
+  "abschnitt": "4 · Die kirchlichen Kitas *(Entwurf)*",
+  "kopf": [
+   "Themenband Kitas *(Entwurf)*",
+   "4 · Die kirchlichen Kitas *(Entwurf)*"
+  ],
+  "zeile": 138,
+  "art": "zelle"
  },
  {
   "name": "Seonaid Whitaker",

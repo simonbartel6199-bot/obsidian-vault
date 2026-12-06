@@ -105,7 +105,7 @@
 
 **Die Viertel.** Gartenfeld hat mit sieben Kitas die meisten, fünf im Westen und zwei im Osten des Wohngebiets; alle sind voll. In der Altstadt liegt die einzige Kita am kleinen Platz, der am weitesten vom Hauptplatz entfernt ist. Die Kinder der Neustadt gehen in die Kitas der Unterstadt und von Kirchacker. In Klosterbrunn öffnet die Kita im Westen um sechs, für die Frühschicht des Krankenhauses.
 
-## 3 · Die Kitas in den Dörfern *(Entwurf)*
+## 3 · Die Kitas in den Dörfern
 
 | Kita | Ort | Plätze | Leitung | Weitere Benannte | Träger |
 |---|---|---|---|---|---|
@@ -123,3 +123,22 @@
 **Neelville.** Die Kita liegt am Néelring nahe dem Anger. Fast jedes Kind kommt von einem Hof, und die Höfe sind ihr zweiter Garten.
 
 **Was das bedeutet:** Jedes Dorf hat eine Kita mit einer Gruppe, in der die Kleinen und die Großen zusammen sind. Wer dort Leiterin ist, kennt jede Familie im Dorf.
+
+## 4 · Die kirchlichen Kitas *(Entwurf)*
+
+Zwei der sechzehn Kitas der Stadt tragen Kirchengemeinden; beide sind evangelisch. Sie nehmen jedes Kind auf, gleich welchen Glaubens, und das Jugendamt vergibt ihre Plätze wie die der städtischen Kitas. Was sie unterscheidet, ist das Kirchenjahr im Alltag.
+
+| | Kita der Gärtnerkirche | Kita der Freien evangelischen Gemeinde |
+|---|---|---|
+| **Adresse** | Möhrenstraße 144, Gartenfeld | Groppenstraße 81, Fischerwiek |
+| **Gemeinde** | evangelische Gemeinde der Gärtnerkirche, Pfarrerin Soazig McFarlane | Freie evangelische Gemeinde, Pastor Eirik Momsen |
+| **Kirche** | Gärtnerkirche, Proinsiasplatz 1 (GF ST-24) | weiße Kirche am Steinarplatz (GF ST-28) |
+| **Plätze** | rund 90 | rund 100 |
+| **Leitung** | Eoghan Friedrich (35) | Morgane O'Connor (33) |
+| **Benannt** | Ywen Barnes (48), Erzieherin | Nele Vasseur (35) und Cordelia Johansson (34), Erzieherinnen |
+
+**Die Kita der Gärtnerkirche.** Die Kinder kommen zum Gottesdienst unter freiem Himmel zwischen den Gärtnerhöfen und bringen Setzlinge in Körben mit. Freitags erzählt Ywen Barnes eine Geschichte aus der Kinderbibel.
+
+**Die Kita der Freien evangelischen Gemeinde.** Für Pastor Momsen ist sie das wichtigste Amt der Gemeinde. Freitags lädt Cordelia Johansson zum Familienabend mit Liedern und Suppe, und im Advent übt Nele Vasseur mit den Großen das Luciafest.
+
+**Was das bedeutet:** Wer sein Kind in eine der beiden Kitas gibt, bekommt die Gemeinde mit dazu, ob er will oder nicht, und die meisten wollen.

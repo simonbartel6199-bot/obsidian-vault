@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-48 Jahre · Kita der Gärtnerkirche, Möhrenstraße 144 · Erzieherin in der Kita der Gärtnerkirche
+48 Jahre · Kita der Gärtnerkirche, Möhrenstraße 144 · Erzieherin in der Kita der Gärtnerkirche · Benannt
 
 ## Stichworte
 - Gartenfeld
@@ -23,10 +23,12 @@ tags: [firbrook, stichwort, person, entwurf]
 - Eoghan Friedrich (35)
 - evangelische Gemeinde der Gärtnerkirche
 - erzählt jeden Freitag eine Geschichte aus der Kinderbibel
+- Nele Vasseur (35) und Cordelia Johansson (34), Erzieherinnen
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Eoghan Friedrich]]
+- [[Gartenfeld]] · [[Eoghan Friedrich]] · [[Nele Vasseur]] · [[Cordelia Johansson]]
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]
+- [[Themenband_Kitas#4 · Die kirchlichen Kitas]]

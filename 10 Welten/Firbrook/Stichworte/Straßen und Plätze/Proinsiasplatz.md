@@ -35,3 +35,5 @@ der Kirchplatz vor der Kirche der Gärtner
   - [[Gebaeudefuehrer#ST-24 · Kirche · C]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Die Gärtnerkirche in Gartenfeld]]
+- [[Themenband_Kitas]]
+  - [[Themenband_Kitas#4 · Die kirchlichen Kitas]]
