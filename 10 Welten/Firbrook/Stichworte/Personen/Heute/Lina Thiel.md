@@ -7,7 +7,7 @@ aliases: ["FB-P-00625"]
 alter: 20
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Lina Thiel
@@ -18,12 +18,14 @@ tags: [firbrook, stichwort, person, entwurf]
 20 Jahre · Auszubildende in der Pflege · Versorgungszentrum und Pflegeheim · Kirchacker
 
 ## Stichworte
-- lernt im Pflegeheim und in der Berufsschule
+- lernt im Pflegeheim und in der Pflegeschule am Krankenhaus
 - Liest den Bewohnern abends die Zeitung vor, die Rhian Llewellyn hinüberschickt
+- lernt im Pflegeheim und in der Pflegeschule am Krankenhaus
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Hedwig MacKay]] · [[Lukas Wiśniewski]] · [[Pascale Robichaud]] · [[Rhian Llewellyn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]
+- [[Themenband_Bildung#4 · Berufliche Bildung]]
 - [[Viertelband_Ost#13 · Menschen]]

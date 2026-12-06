@@ -945,7 +945,7 @@ Kearney läutet, Pfarrerin Reinhardt predigt, und nach dem Gottesdienst gehen al
 
 **Kayleigh O'Brien (29), Medizinische Fachangestellte** — sitzt am Empfang der Praxis von Dr. Côté und kennt jede Stimme am Telefon. Spielt sonntags Handball und kommt montags mit blauen Flecken.
 
-**Lina Thiel (20), Auszubildende in der Pflege** — lernt im Pflegeheim und in der Berufsschule. Liest den Bewohnern abends die Zeitung vor, die Rhian Llewellyn hinüberschickt.
+**Lina Thiel (20), Auszubildende in der Pflege** — lernt im Pflegeheim und in der Pflegeschule am Krankenhaus. Liest den Bewohnern abends die Zeitung vor, die Rhian Llewellyn hinüberschickt.
 
 #### Leise Verbindungen
 

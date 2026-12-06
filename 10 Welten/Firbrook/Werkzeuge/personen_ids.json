@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1087,
+ "naechste": 1090,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -10872,6 +10872,36 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Sekretärin der Realschule"
+  },
+  {
+   "id": "FB-P-01087",
+   "seit": "2026-12-06",
+   "name": "Isolde Trelawny",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Isolde Trelawny.md",
+   "geburtsjahr": 1974,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Leiterin der Pflegeschule"
+  },
+  {
+   "id": "FB-P-01088",
+   "seit": "2026-12-06",
+   "name": "Gwilym Bernhardt",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gwilym Bernhardt.md",
+   "geburtsjahr": 1985,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Pflegepädagoge"
+  },
+  {
+   "id": "FB-P-01089",
+   "seit": "2026-12-06",
+   "name": "Muira Richard",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Muira Richard.md",
+   "geburtsjahr": 1992,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Pflegepädagogin"
   }
  ],
  "weltjahr": 2026,

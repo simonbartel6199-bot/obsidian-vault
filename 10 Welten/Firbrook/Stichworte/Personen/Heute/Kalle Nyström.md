@@ -7,7 +7,7 @@ aliases: ["FB-P-00568"]
 alter: 19
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Kalle Nyström
@@ -20,10 +20,12 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - steht um vier in der Backstube bei Christophe Lacroix und schläft nachmittags, wenn alle anderen arbeiten
 - Trägt samstags das Freibrot zu den Älteren, die das Holz nicht mehr selbst bringen können
+- steht um vier in der Backstube bei Christophe Lacroix
 
 ## Verbunden mit
 - [[Unterstadt]] · [[Alte Unterstadt]] · [[Christophe Lacroix]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]
+- [[Themenband_Bildung#4 · Berufliche Bildung]]
 - [[Viertelband_Nord#13 · Menschen]]

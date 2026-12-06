@@ -38,3 +38,5 @@ die Straße an der Nord- und Westseite des Krankenhauses
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#Was der Vergleich zeigt]]
   - [[Gesellschaftsstruktur#Wohin, wer nichts findet]]
+- [[Themenband_Bildung]]
+  - [[Themenband_Bildung#4 · Berufliche Bildung]]

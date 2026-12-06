@@ -115,9 +115,36 @@
 
 **Wann es voll ist.** Morgens zwischen halb acht und acht, wenn die Linien 2 und 3 und die RB ankommen, und mittags an der Haltestelle. In der großen Pause steht die Schlange am Kiosk Strachan.
 
-## 4 · Berufliche Bildung
+## 4 · Berufliche Bildung *(Entwurf)*
 
-*(folgt)*
+| Feld | Angabe |
+|---|---|
+| **Nach der Schule** | rund die Hälfte eines Jahrgangs bleibt im Tal, in einer Ausbildung oder im Studium an der Isla-Hochschule; die andere Hälfte geht zum Studium oder zur Ausbildung hinaus (Gesellschaftsstruktur) |
+| **Ausbildung im Tal** | in den Betrieben: Krankenhaus und Pflegeheime, Stadtverwaltung, Stadtwerke, Verkehrsbetriebe, Rettungsdienst, Handwerk, Hotels und Gastgewerbe, Höfe |
+| **Schulischer Teil** | die Berufsschule außerhalb des Tals; für die Pflege die Pflegeschule am Krankenhaus |
+| **Pflegeschule** | Krankenhaus, Ambulanzpavillon, 2. OG, Ó-Ceallaigh-Straße 7 (GF ST-31); rund 75 Auszubildende |
+
+**Lernen im Betrieb.** Wer im Tal eine Ausbildung macht, lernt bei den Betrieben, die das Tal tragen. Die Stadtwerke nehmen jedes Jahr fünf Auszubildende in sechs Berufen (Organisationsband Stadtwerke). Bäckereien, Zimmereien, Gärtnereien, Küchen und Höfe bilden ihre Lehrlinge selbst aus:
+- **Keno Johannsen (19), Lehrling in der Zimmerei von Leif Ohrt** — lernt, die Blockbohlen an den Ecken zu verkämmen.
+- **Kalle Nyström (19), Lehrling in der Bäckerei** — steht um vier in der Backstube bei Christophe Lacroix.
+- **Rasmus Bell (19), Auszubildender bei Blanchard** — fährt die Kränze mit dem Lastenrad durch die Bunte Reihe.
+- **Mathis Barbier (20), Koch in Ausbildung in der Burgschenke** — lernt bei Sandrine Collet.
+- **Fiete Ahlers (18), Auszubildender in der Landwirtschaft** — lernt auf dem Hof Wiegand.
+
+**Die Berufsschule.** Sie liegt außerhalb des Tals. Je nach Beruf fahren die Auszubildenden an ihren Schultagen mit dem RE hin und zurück oder haben Blockunterricht über mehrere Wochen.
+
+**Die Pflegeschule am Krankenhaus.** Das Krankenhaus bildet in der Pflege selbst aus: drei Jahre generalistische Pflegeausbildung, ein Kurs je Jahr mit rund 25 Plätzen. Die Schule liegt im zweiten Obergeschoss des Ambulanzpavillons, über den Ambulanzen und neben der Verwaltung; im Übungszimmer stehen Krankenbetten und Puppen. Praxisorte sind die Stationen des Krankenhauses, die beiden Pflegeheime und die ambulante Pflege im Tal.
+
+**Leitung und Lehrende der Pflegeschule:**
+- **Isolde Trelawny (52), Leiterin der Pflegeschule** — war zwanzig Jahre Pflegerin auf der Intensivstation und hat danach Pflegepädagogik studiert. Begrüßt jeden neuen Kurs in der Rotunde unter den Kränzen und gibt jedem eine Schere mit seinem Namen.
+- **Gwilym Bernhardt (41), Pflegepädagoge** — unterrichtet Anatomie und Notfälle und übt mit jedem Kurs einmal im Jahr mit der Rettungswache. Hat das Skelett im Übungszimmer „Nuala“ getauft.
+- **Muira Richard (34), Pflegepädagogin** — betreut die Auszubildenden in den Pflegeheimen und fährt dafür mit dem Rad zwischen Krankenhaus und Heimen hin und her.
+- **Megan Bramwell (39), Stationsleiterin im Bettenhaus** — erzählt den neuen Schülerinnen jedes Jahr die Geschichte von der Pest und von Nuala, deren Namen ihre Station trägt.
+- **Lina Thiel (20), Auszubildende in der Pflege** — lernt im Pflegeheim und in der Pflegeschule am Krankenhaus.
+
+**Der Rettungsdienst.** Rettungshelfer und Rettungssanitäter lernen an der Rettungsdienstschule und auf der Wache. Notfallsanitäterinnen und Notfallsanitäter lernen drei Jahre an einer Berufsfachschule außerhalb des Tals, auf der Rettungswache am Krankenhaus als Lehrrettungswache und im Krankenhaus (Organisationsband Rettungsdienst). Catrin Lockwood leitet die Auszubildenden auf der Wache an, darunter Ngaio Parata im letzten Ausbildungsjahr.
+
+**Wann es voll ist.** Am ersten September, wenn die neuen Auszubildenden anfangen und der neue Kurs der Pflegeschule in der Rotunde steht. An den Schultagen der Berufsschule ist der erste RE am Morgen voller Auszubildender.
 
 ## 5 · Isla-Hochschule
 

@@ -371,7 +371,7 @@ In der Fischerwiek liegt keine Wache; sie wird von der **Wache Nordwest** gleich
 | **Kitas und Jugendzentrum** | Bunte Reihe, MacCorquodalestraße | rund **50** | Themenband Kitas, Themenband Bildung |
 | **Praxen und Apotheke** | Sveinssonstraße | rund **30** | — |
 | **Gärtnerei Blanchard** | Bunte Reihe | rund **15** | Theresa Blanchard (Kapitel 9) |
-| **Wertstoffhof und Tierheim** | vor dem Stadtrand an der Sveinssonstraße | rund **25** | Themenband Infrastruktur |
+| **Wertstoffhof und Tierheim** | vor dem Stadtrand an der Sveinssonstraße | rund **25** | Organisationsband Stadtwerke, Themenband Infrastruktur |
 | **Arbeit im eigenen Haus** | Nebenhäuser in der ganzen Wiek | rund **15** Werkstätten und Ateliers | — |
 
 **Kein großer Betrieb, aber ein großer Schulweg.** Zwischen halb acht und acht füllen sich die Straßenbahnen an der Sveinssonstraße mit Schülern, mittags zwischen eins und zwei leeren sie sich wieder; nachmittags bleiben die Älteren im Jugendzentrum, im Café und auf dem Sportplatz. In den Ferien ist die Wiek still wie ein Dorf.

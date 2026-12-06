@@ -7,7 +7,7 @@ aliases: ["FB-P-00415"]
 alter: 18
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Fiete Ahlers
@@ -20,10 +20,12 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - lernt auf dem Hof Wiegand, mistet, melkt und fährt den kleinen Traktor; kommt aus der Fischerwiek, wo er nie eine Kuh gesehen hatte
 - Ist inzwischen der Einzige, mit dem die alte Kuh Berta auf die Weide geht
+- lernt auf dem Hof Wiegand
 
 ## Verbunden mit
 - [[Unterstadt]] · [[Solène Guérin]] · [[Fischerwiek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]
+- [[Themenband_Bildung#4 · Berufliche Bildung]]
 - [[Viertelband_Nord#13 · Menschen]]

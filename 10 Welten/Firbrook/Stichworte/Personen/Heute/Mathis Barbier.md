@@ -7,7 +7,7 @@ aliases: ["FB-P-00683"]
 alter: 20
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Mathis Barbier
@@ -20,10 +20,12 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - lernt bei Sandrine Collet und trägt beim Sonnenfeuer den Würzwein in großen Kannen über den Hof
 - Will später ein eigenes Wirtshaus, am liebsten am Dónalsplatz
+- lernt bei Sandrine Collet
 
 ## Verbunden mit
 - [[Unterstadt]] · [[Maude Gingras]] · [[Sandrine Collet]] · [[Burgweg]] · [[Sonnenfeuer]] · [[Dónalsplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
+- [[Themenband_Bildung#4 · Berufliche Bildung]]
 - [[Viertelband_Nord#13 · Menschen]]

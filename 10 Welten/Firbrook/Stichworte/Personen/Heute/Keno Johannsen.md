@@ -7,7 +7,7 @@ aliases: ["FB-P-00583"]
 alter: 19
 viertel: ["[[Neelville]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville", "Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Keno Johannsen
@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - lernt, die Blockbohlen an den Ecken zu verkämmen, und baut nebenbei Sitzbänke für den Anger
 - Will später die Zimmerei übernehmen und sagt das Ohrt jeden Monat
+- lernt, die Blockbohlen an den Ecken zu verkämmen
 
 ## Verbunden mit
 - [[Neelville]] · [[Aurélie Dupuis]] · [[Eirik Hansen]] · [[Leif Ohrt]]
@@ -27,3 +28,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Gassen]]
 - [[Ortsband_Neelville#7 · Menschen]]
+- [[Themenband_Bildung#4 · Berufliche Bildung]]

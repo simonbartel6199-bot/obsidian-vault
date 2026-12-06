@@ -7,7 +7,7 @@ aliases: ["FB-P-00695"]
 alter: 39
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Megan Bramwell
@@ -20,10 +20,12 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - führt die Station, die den Namen der Nuala trägt, und kennt die Geschichte von der Pest so gut, dass sie sie den neuen Schülerinnen jedes Jahr erzählt
 - Wohnt mit ihrer Tochter in einem Cottage gleich hinter dem Krankenhaus
+- erzählt den neuen Schülerinnen jedes Jahr die Geschichte von der Pest und von Nuala, deren Namen ihre Station trägt
 
 ## Verbunden mit
 - [[Klosterbrunn]] · [[Mönchsufer]] · [[Nuala]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]
+- [[Themenband_Bildung#4 · Berufliche Bildung]]
 - [[Viertelband_Nordwest#13 · Menschen]]

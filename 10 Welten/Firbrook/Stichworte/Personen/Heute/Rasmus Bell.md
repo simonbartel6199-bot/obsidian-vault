@@ -7,7 +7,7 @@ aliases: ["FB-P-00787"]
 alter: 19
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Rasmus Bell
@@ -20,10 +20,12 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - fährt die Kränze mit dem Lastenrad durch die Bunte Reihe und will später eine eigene Baumschule im Tal
 - Hat in den Gewächshäusern eine Ecke mit Bergahornen aus Samen vom Wiekenahorn
+- fährt die Kränze mit dem Lastenrad durch die Bunte Reihe
 
 ## Verbunden mit
 - [[Fischerwiek]] · [[Jule Ehlers]] · [[Theresa Blanchard]] · [[Bunte Reihe (Fischerwiek)]] · [[Wiekenahorn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Stadtrand]]
+- [[Themenband_Bildung#4 · Berufliche Bildung]]
 - [[Viertelband_West#13 · Menschen]]
