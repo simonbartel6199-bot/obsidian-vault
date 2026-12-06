@@ -19,7 +19,7 @@ die Wohnstraße, an der die ersten Holzhäuser stehen
 - Name nach: Arvid Bjarnason, dem Zimmermeister der Holzhäuser
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Arvid Bjarnason]]
+- [[Kirchacker]] · [[Arvid Bjarnason]] · [[Arran Klee]]
 
 ## Fundstellen
 - [[Viertelband_Ost]]
@@ -32,3 +32,5 @@ die Wohnstraße, an der die ersten Holzhäuser stehen
   - [[Viertelband_Ost#13 · Menschen]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]
+- [[Themenband_Kitas]]
+  - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

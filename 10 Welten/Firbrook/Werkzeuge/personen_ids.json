@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1096,
+ "naechste": 1113,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -1009,8 +1009,9 @@
    "geburtsjahr": null,
    "zeit": "1724–1730 (Jahreszahlen in den Fundstellen)",
    "rolle": "Im Jahr 1724 kauft ihm Bürgermeister Graham im Namen der Stadt den Zoll an beiden Pässen vollständig ab.",
-   "status": "aktiv",
-   "seit": "2026-12-03"
+   "status": "verwaist",
+   "seit": "2026-12-03",
+   "verwaist_seit": "2026-12-06"
   },
   {
    "id": "FB-P-00102",
@@ -2130,7 +2131,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Amara Traoré.md",
    "geburtsjahr": 2002,
    "zeit": null,
-   "rolle": "Erzieherin; Im Wohngebiet am Rand",
+   "rolle": "Erzieherin; Kita am Feldrand, Kartoffelstraße 86; Im Wohngebiet am Rand",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -2190,7 +2191,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Andréanne Pelletier.md",
    "geburtsjahr": 1996,
    "zeit": null,
-   "rolle": "Erzieherin in der Kita; Fachwerkviertel",
+   "rolle": "Erzieherin in der Kita; Kita im Fachwerk, Atepomarosstraße 44; Fachwerkviertel",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -5160,7 +5161,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Imke Rowlands.md",
    "geburtsjahr": 1984,
    "zeit": null,
-   "rolle": "Erzieherin in der Kita im Osten; Steinhäuser",
+   "rolle": "Erzieherin in der Kita im Osten; Kita im Osten, Gobannitiosstraße 58; Steinhäuser",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -7292,7 +7293,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Nele Vasseur.md",
    "geburtsjahr": 1991,
    "zeit": null,
-   "rolle": "Erzieherin in der Kita der Freien evangelischen Gemeinde; Bunte Reihe",
+   "rolle": "Erzieherin in der Kita der Freien evangelischen Gemeinde; Kita der Freien evangelischen Gemeinde, Groppenstraße 81; Bunt",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -9303,7 +9304,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Vicky Oldroyd.md",
    "geburtsjahr": 1979,
    "zeit": null,
-   "rolle": "Erzieherin in der Kita im Norden; Cottages",
+   "rolle": "Erzieherin in der Kita im Norden; Kita im Norden, Étiennestraße 76; Cottages",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -10315,7 +10316,7 @@
    "geburtsjahr": 1992,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Älteste, Kinder, Jugend und Familien"
+   "rolle": "Älteste, Kinder, Jugend und Familien; Kita der Freien evangelischen Gemeinde, Groppenstraße 81"
   },
   {
    "id": "FB-P-01032",
@@ -10962,6 +10963,176 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Lehrer für Geige"
+  },
+  {
+   "id": "FB-P-01096",
+   "seit": "2026-12-06",
+   "name": "Luisa McDougall",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Luisa McDougall.md",
+   "geburtsjahr": 1990,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita am kleinen Platz; Leiterin der Kita am kleinen Platz"
+  },
+  {
+   "id": "FB-P-01097",
+   "seit": "2026-12-06",
+   "name": "Gaëlle Whelan",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gaëlle Whelan.md",
+   "geburtsjahr": 1993,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita Sonnenblumenstraße, Sonnenblumenstraße 54; Leiterin der Kita Sonnenblumenstraße"
+  },
+  {
+   "id": "FB-P-01098",
+   "seit": "2026-12-06",
+   "name": "Rivka Comeau",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Rivka Comeau.md",
+   "geburtsjahr": 1993,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita Kartoffelstraße, Kartoffelstraße 36; Leiterin der Kita Kartoffelstraße"
+  },
+  {
+   "id": "FB-P-01099",
+   "seit": "2026-12-06",
+   "name": "Eoghan Friedrich",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Eoghan Friedrich.md",
+   "geburtsjahr": 1991,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita der Gärtnerkirche, Möhrenstraße 144; Leiter der Kita der Gärtnerkirche"
+  },
+  {
+   "id": "FB-P-01100",
+   "seit": "2026-12-06",
+   "name": "Eshe Graham",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Eshe Graham.md",
+   "geburtsjahr": 1996,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita Rhabarberweg, Rhabarberweg 5; Leiterin der Kita Rhabarberweg"
+  },
+  {
+   "id": "FB-P-01101",
+   "seit": "2026-12-06",
+   "name": "Hope Maddox",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Hope Maddox.md",
+   "geburtsjahr": 1996,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita Spargelstraße, Spargelstraße 7; Leiterin der Kita Spargelstraße"
+  },
+  {
+   "id": "FB-P-01102",
+   "seit": "2026-12-06",
+   "name": "Leonor Madden",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Leonor Madden.md",
+   "geburtsjahr": 1998,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita Erdbeerstraße, Erdbeerstraße 135; Leiterin der Kita Erdbeerstraße"
+  },
+  {
+   "id": "FB-P-01103",
+   "seit": "2026-12-06",
+   "name": "Asaf McMillan",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Asaf McMillan.md",
+   "geburtsjahr": 1991,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita am Feldrand, Kartoffelstraße 86; Leiter der Kita am Feldrand"
+  },
+  {
+   "id": "FB-P-01104",
+   "seit": "2026-12-06",
+   "name": "Morgane O'Connor",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Morgane O'Connor.md",
+   "geburtsjahr": 1993,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita der Freien evangelischen Gemeinde, Groppenstraße 81; Leiterin der Kita der Freien evangelischen Gemeinde"
+  },
+  {
+   "id": "FB-P-01105",
+   "seit": "2026-12-06",
+   "name": "Lara MacIntyre",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Lara MacIntyre.md",
+   "geburtsjahr": 1998,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita Äschenweg, Äschenweg 28; Leiterin der Kita Äschenweg"
+  },
+  {
+   "id": "FB-P-01106",
+   "seit": "2026-12-06",
+   "name": "Valentine Powys",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Valentine Powys.md",
+   "geburtsjahr": 1996,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita im Süden, Ó-Riain-Straße 4; Leiterin der Kita im Süden"
+  },
+  {
+   "id": "FB-P-01107",
+   "seit": "2026-12-06",
+   "name": "Janto Girard",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Janto Girard.md",
+   "geburtsjahr": 1995,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita im Osten, Gobannitiosstraße 58; Leiter der Kita im Osten"
+  },
+  {
+   "id": "FB-P-01108",
+   "seit": "2026-12-06",
+   "name": "Dearbhla Alexiou",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Dearbhla Alexiou.md",
+   "geburtsjahr": 1990,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita im Norden, Étiennestraße 76; Leiterin der Kita im Norden"
+  },
+  {
+   "id": "FB-P-01109",
+   "seit": "2026-12-06",
+   "name": "Joy Bérubé",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Joy Bérubé.md",
+   "geburtsjahr": 1996,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita im Westen, Fenchelweg 26; Leiterin der Kita im Westen"
+  },
+  {
+   "id": "FB-P-01110",
+   "seit": "2026-12-06",
+   "name": "Arran Klee",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Arran Klee.md",
+   "geburtsjahr": 1995,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita Bjarnasonweg, Bjarnasonweg 39; Leiter der Kita Bjarnasonweg"
+  },
+  {
+   "id": "FB-P-01111",
+   "seit": "2026-12-06",
+   "name": "Lea Patenaude",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Lea Patenaude.md",
+   "geburtsjahr": 1998,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kita im Fachwerk, Atepomarosstraße 44; Leiterin der Kita im Fachwerk"
+  },
+  {
+   "id": "FB-P-01112",
+   "seit": "2026-12-06",
+   "name": "Graham",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Graham.md",
+   "geburtsjahr": null,
+   "zeit": "1724–1730 (Jahreszahlen in den Fundstellen)",
+   "status": "aktiv",
+   "rolle": "Im Jahr 1724 kauft ihm Bürgermeister Graham im Namen der Stadt den Zoll an beiden Pässen vollständig ab."
   }
  ],
  "weltjahr": 2026,

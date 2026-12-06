@@ -27,7 +27,7 @@ Wer im Tal krank wird, geboren wird oder zur Kur kommt, kommt nach Klosterbrunn;
 - Gliederung: am Kanal das Kloster mit der Isla-Hochschule; daneben das Krankenhaus im Park mit der Rettungswache; am Uferweg die Cottages am Kanal mit der Schauseite zum Wasser; dahinter die Cottages bis an den Stadtrand mit Wiesen und Wäldchen; vor dem Westrand das Kurviertel mit Kurpark, Kuranlage …
 
 ## Verbunden mit
-- angrenzend: [[Neustadt]] · [[Fischerwiek]] · [[Unterstadt]] · [[Vika Doucette]]
+- angrenzend: [[Neustadt]] · [[Fischerwiek]] · [[Unterstadt]] · [[Vika Doucette]] · [[Joy Bérubé]]
 - Teilgebiete: [[Cottages am Kanal (Klosterbrunn)]] · [[Cottages (Klosterbrunn)]] · [[Kurviertel (Klosterbrunn)]] · [[Wohngebiet Klosterbrunn]]
 - Straßen und Plätze: [[Adrienstraße]] · [[Ategnatastraße]] · [[Aubry-Ring]] · [[Crowtherweg]] · [[Declanstraße]] · [[Fionnánring]] · [[Hannostraße]] · [[Haworthstraße]] · [[Ignacestraße]] · [[Ilbertstraße]] · [[Islastraße]] · [[Ithelweg]] · [[Kincaidstraße]] · [[Kurstraße]] · [[Lovels Garten]] · [[Ludgerstraße]] · [[MacPhailstraße]] · [[Mairistraße]] · [[Morvenstraße]] · [[Mönchsufer]] · [[Ogilvystraße]] · [[Pembertonweg]] · [[Rowntreestraße]] · [[Seonagstraße]] · [[Étiennestraße]] · [[Ó-Ceallaigh-Straße]]
 - Organisationen: [[Abtei St. Johannes]] · [[Freiwillige Feuerwehr der Stadt]] · [[Isla-Hochschule]] · [[Rettungsdienst der Stadt]]

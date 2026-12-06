@@ -7,7 +7,7 @@ aliases: ["FB-P-00219"]
 alter: 30
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kitas", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Andréanne Pelletier
@@ -15,14 +15,19 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-30 Jahre · Erzieherin in der Kita · Fachwerkviertel · Kirchacker
+30 Jahre · Erzieherin in der Kita · Kita im Fachwerk, Atepomarosstraße 44 · Fachwerkviertel · Kirchacker
 
 ## Stichworte
 - leitet die Gruppe der Großen und geht mit ihnen jeden Freitag auf die Festwiese, bei jedem Wetter
+- Kirchacker
+- rund 60
+- Stadt
+- Lea Patenaude (28)
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Ilka Vaughan]] · [[Marga Albrecht]] · [[Marion Bonnet]]
+- [[Kirchacker]] · [[Ilka Vaughan]] · [[Marga Albrecht]] · [[Marion Bonnet]] · [[Atepomarosstraße]] · [[Lea Patenaude]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]
+- [[Themenband_Kitas#2 · Die Kitas der Stadt]]
 - [[Viertelband_Ost#13 · Menschen]]

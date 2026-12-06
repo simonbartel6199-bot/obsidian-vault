@@ -1,0 +1,31 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01099
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01099"]
+alter: 35
+viertel: []
+organisation: []
+quelle: ["Themenband_Kitas"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Eoghan Friedrich
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+35 Jahre · Kita der Gärtnerkirche, Möhrenstraße 144 · Leiter der Kita der Gärtnerkirche
+
+## Stichworte
+- Gartenfeld
+- rund 90
+- evangelische Gemeinde der Gärtnerkirche ·
+- einer der wenigen Männer in einer Kita; baut mit den Großen jedes Frühjahr Seifenkisten
+
+## Verbunden mit
+- [[Gartenfeld]]
+
+## Fundstellen
+- [[Themenband_Kitas#2 · Die Kitas der Stadt]]
+- [[Themenband_Kitas#2 · Die Kitas der Stadt]]

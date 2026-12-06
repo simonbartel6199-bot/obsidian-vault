@@ -18,9 +18,11 @@ tags: [firbrook, stichwort, straße, entwurf]
 - Name nach: Seren Ó Riain, die 1848 die Bittschrift schrieb
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Seren Ó Riain]]
+- [[Unterstadt]] · [[Seren Ó Riain]] · [[Valentine Powys]]
 
 ## Fundstellen
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#Die Straßen]]
   - [[Viertelband_Nord#Adressen]]
+- [[Themenband_Kitas]]
+  - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

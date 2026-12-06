@@ -1,0 +1,32 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01104
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01104"]
+alter: 33
+viertel: []
+organisation: []
+quelle: ["Themenband_Kitas"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Morgane O'Connor
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+33 Jahre · Kita der Freien evangelischen Gemeinde, Groppenstraße 81 · Leiterin der Kita der Freien evangelischen Gemeinde
+
+## Stichworte
+- Fischerwiek
+- rund 100
+- Freie evangelische Gemeinde
+- Nele Vasseur (35), Cordelia Johansson (34), Erzieherinnen
+- geht mit den Kindern zu den Fischerbooten und lässt sie die Netze anfassen
+
+## Verbunden mit
+- [[Fischerwiek]] · [[Nele Vasseur]] · [[Cordelia Johansson]]
+
+## Fundstellen
+- [[Themenband_Kitas#2 · Die Kitas der Stadt]]
+- [[Themenband_Kitas#2 · Die Kitas der Stadt]]

@@ -1,0 +1,31 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01109
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01109"]
+alter: 30
+viertel: []
+organisation: []
+quelle: ["Themenband_Kitas"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Joy Bérubé
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+30 Jahre · Kita im Westen, Fenchelweg 26 · Leiterin der Kita im Westen
+
+## Stichworte
+- Klosterbrunn
+- rund 90
+- Stadt ·
+- öffnet schon um sechs, damit die Pflegekräfte aus dem Krankenhaus zur Frühschicht können
+
+## Verbunden mit
+- [[Klosterbrunn]]
+
+## Fundstellen
+- [[Themenband_Kitas#2 · Die Kitas der Stadt]]
+- [[Themenband_Kitas#2 · Die Kitas der Stadt]]

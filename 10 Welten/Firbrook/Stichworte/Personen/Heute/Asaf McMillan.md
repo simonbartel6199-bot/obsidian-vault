@@ -1,0 +1,32 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01103
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01103"]
+alter: 35
+viertel: []
+organisation: []
+quelle: ["Themenband_Kitas"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Asaf McMillan
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+35 Jahre · Kita am Feldrand, Kartoffelstraße 86 · Leiter der Kita am Feldrand
+
+## Stichworte
+- Gartenfeld
+- rund 90
+- Stadt
+- Amara Traoré (24), Erzieherin
+- geht mit den Großen an den Kanal und zählt die Enten; das Ergebnis hängt an der Tür
+
+## Verbunden mit
+- [[Gartenfeld]] · [[Amara Traoré]]
+
+## Fundstellen
+- [[Themenband_Kitas#2 · Die Kitas der Stadt]]
+- [[Themenband_Kitas#2 · Die Kitas der Stadt]]

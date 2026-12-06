@@ -1,0 +1,31 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01098
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01098"]
+alter: 33
+viertel: []
+organisation: []
+quelle: ["Themenband_Kitas"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Rivka Comeau
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+33 Jahre · Kita Kartoffelstraße, Kartoffelstraße 36 · Leiterin der Kita Kartoffelstraße
+
+## Stichworte
+- Gartenfeld
+- rund 90
+- Stadt ·
+- spricht vier Sprachen, weil im Bahnhofsviertel viele Familien neu ankommen; führt ein Begrüßungsbuch, in das jedes neue Kind sein Bild malt
+
+## Verbunden mit
+- [[Gartenfeld]]
+
+## Fundstellen
+- [[Themenband_Kitas#2 · Die Kitas der Stadt]]
+- [[Themenband_Kitas#2 · Die Kitas der Stadt]]
