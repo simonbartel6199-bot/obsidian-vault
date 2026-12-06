@@ -30,7 +30,7 @@
 
 ---
 
-## 2 · Geschichte *(Entwurf)*
+## 2 · Geschichte
 
 Für Ordnung im Tal haben immer andere gesorgt: die Säumer auf dem Weg, der Fürst mit seinem Gefolge, die Burgmannen der Normannen, die Ordensritter auf den Pässen, die Bürger auf der Mauer, die Stadtwache und heute das Land. Die Strukturen haben sich mit der Macht verschoben; die Aufgabe ist geblieben.
 
