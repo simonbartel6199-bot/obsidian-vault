@@ -282,7 +282,7 @@ Dienstag, 15. Dezember. In der Nacht sind zwanzig Zentimeter Neuschnee gefallen.
 
 **14 Uhr · Pass.** Die Lawinenkommission entscheidet, ob die Passstraßen heute geräumt werden. Wer über die Berge will, fragt vorher (Kapitel 6).
 
-**16 Uhr · Dämmerung.** In der Altstadt gehen die Lichterketten an, die **Lars Krismes** im November aufgehängt hat. Der Weihnachtsmarkt zieht Strom, die Netzleitstelle sieht die Last steigen (Kapitel 3).
+**16:30 Uhr · Dämmerung.** Seit kurz nach zwei liegt der Hauptplatz im Schatten der Grate; um 16:25 Uhr geht die Sonne unter, gegen 17 Uhr ist es dunkel (Natur- und Klimaband). In der Altstadt gehen die Lichterketten an, die **Lars Krismes** im November aufgehängt hat. Der Weihnachtsmarkt zieht Strom, die Netzleitstelle sieht die Last steigen (Kapitel 3).
 
 **18 Uhr · Feierabend.** Die Stadt heizt, kocht und lädt; der Tag erreicht seine höchste Last bei Strom und Wärme.
 
