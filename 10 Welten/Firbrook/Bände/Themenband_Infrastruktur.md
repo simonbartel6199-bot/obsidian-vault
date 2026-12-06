@@ -30,7 +30,7 @@
 
 ---
 
-## 2 · Wasser *(Entwurf)*
+## 2 · Wasser
 
 | Feld | Angabe |
 |---|---|
