@@ -368,13 +368,13 @@ Beim Weihnachtsessen werden die **Dienstjubiläen** nach 10, 25 und 40 Jahren ge
 
 Über alle Bereiche hinweg duzt man sich, vom Lader bis zur Geschäftsführerin. Die Bereiche necken sich gern: Die Netze heißen bei den anderen die Lichtmacher, der Bauhof die Schneeschieber.
 
-## 12 · Kennzeichnung und Erscheinungsbild *(Entwurf)*
+## 12 · Kennzeichnung und Erscheinungsbild
 
 ### Fahrzeuge
 
 | Element | Ausführung |
 |---|---|
-| **Grundfarbe** | Kommunalorange RAL 2011 Tieforange, Aufbauten und Fahrerhäuser gleich; die Müllfahrzeuge der Entsorgung in Tannengrün #1e4d2b |
+| **Grundfarbe** | Kommunalorange RAL 2011 Tieforange, Aufbauten und Fahrerhäuser gleich; die Müllfahrzeuge der Entsorgung mit dem Kranlader in Tannengrün #1e4d2b |
 | **Reflexmarkierung** | Konturmarkierung rundum aus retroreflektierender Folie; an Front und Heck der Winterdienst-, Kehr- und Müllfahrzeuge rot-weiße Warnmarkierung |
 | **Sondersignal** | orangefarbene Rundumkennleuchten (gelbes Blinklicht) auf dem Dach, bei Müll- und Kehrfahrzeugen zusätzlich am Heck; Arbeitsscheinwerfer für den Winterdienst |
 | **Schriftzug** | „Stadtwerke Firbrook“ in Tannengrün #1e4d2b an beiden Türen, auf den grünen Müllfahrzeugen in Schneeweiß, darunter der Bereich (Netze, Erzeugung, Entsorgung, Abwasser, Bauhof) in kleinerer Schrift |
