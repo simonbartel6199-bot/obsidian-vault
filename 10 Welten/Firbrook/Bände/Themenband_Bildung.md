@@ -22,13 +22,13 @@
 | **Inklusion** | alle Kinder lernen gemeinsam an den Schulen ihres Viertels und im Schulzentrum |
 | **Schuljahr** | nach dem Ferienkalender des Landes (Terminregister) |
 
-**Wer was trägt.** Die Schulgebäude, die Hausmeister und die Schulwege gehören der Stadt: Amt 40 plant, Amt 66 baut und unterhält, die Verkehrsbetriebe fahren die Schüler. Die Lehrkräfte stellt das Land, und das Tal hat mehr davon als anderswo: Die Klassen sind klein, mit rund 20 Kindern, und in vielen Stunden stehen zwei Lehrkräfte im Raum. Die Isla-Hochschule trägt das Kloster.
+**Wer was trägt.** Die Schulgebäude, die Hausmeister und die Schulwege gehören der Stadt: Amt 40 plant, Amt 66 baut und unterhält, die Verkehrsbetriebe fahren die Schüler. Die Lehrkräfte stellt das Land, genug, dass der Unterricht praktisch nie ausfällt; die Klassen sind klein, mit rund 20 Kindern. Die Isla-Hochschule trägt das Kloster.
 
 **Jedes Viertel hat seine Grundschule.** Die Kinder gehen zu Fuß. Wo ein Viertel keine eigene hat, gehen sie ins nächste: die Neustadt nach Kirchacker und Gartenfeld, Glenhaven und Neelville mit der Bahn in die Stadt. Nur Candlewick, oben am Hang, hat seine eigene kleine Schule.
 
 **Nach der Grundschule kommen alle an denselben Ort.** Das Schulzentrum hinter dem Westtor nimmt jedes Kind der Stadt und der Dörfer auf; im Alltag heißt es „die MacCorquodale“. Wer dort war, kennt den Uhrenturm des Gymnasiums ein Leben lang.
 
-**Alle lernen gemeinsam.** Kinder mit Behinderung gehen in dieselben Klassen wie ihre Nachbarn. Die Schulen haben dafür Förderlehrkräfte, Schulbegleitungen und ebenerdige Zugänge.
+**Alle lernen gemeinsam.** Kinder mit Behinderung gehen in dieselben Klassen wie ihre Nachbarn. Die Schulen haben dafür Förderlehrkräfte, genug Integrationshelfer und Sozialhelfer für jedes Kind mit Förderbedarf und ebenerdige Zugänge.
 
 **Was das bedeutet:** Eine Stadt von rund 38.200 Einwohnern hat ein einziges Schulzentrum für alle nach der vierten Klasse. Damit kennt jeder jeden aus seinem Jahrgang, aus Gartenfeld wie aus Klosterbrunn. Theologie studiert man am Kloster; für die Berufsschule und jedes andere Studium geht man aus dem Tal.
 
