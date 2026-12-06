@@ -201,7 +201,7 @@ Ein schmales Backsteinhaus in der Häuserzeile der Main Street, wenige Häuser v
 | **Pässe und Winter** | Audi Q5 quattro, Streifenwagen | 3 | zwei im Hof, einer vor dem Außenposten Candlewick | Passstraßen, Höfe am Hang, Schneefahrten |
 | **Einsätze mit vielen Kräften** | Ford Transit, Mannschaftswagen für neun Personen | 3 | Halle | Derby der Pässe, Heimspiele in der Arena, Weihnachtsmarkt, Rennwochenenden, Sonnenfeuer |
 | **Gefangenentransport** | Ford Transit mit zwei Zellen im Laderaum | 1 | Halle | Vorführungen und Transporte zum Gewahrsam und aus dem Tal |
-| **Gassen der Altstadt** | Elektro-Kleinwagen *(Modell offen)*, dazu Pedelecs | 2 | Halle, mit Ladestation | Streife in den Fachwerkgassen und auf dem Weihnachtsmarkt |
+| **Altstadt** | Audi Q4 e-tron, Streifenwagen mit Elektroantrieb, dazu Pedelecs für die engsten Gassen | 2 | Halle, mit Ladestation | Streife in den Fachwerkgassen und auf dem Weihnachtsmarkt |
 | **Kriminalpolizei** | Audi A4 Avant, zivil | 4 | Hof | Ermittlungen, Spurensicherung, Fahrten zum Präsidium |
 | **Verkehrspolizei** | BMW R 1250 RT, Motorrad | 3 | Halle | Verkehrsüberwachung und Begleitung, von April bis Oktober |
 | | Audi A4 Avant, zivil, mit Messtechnik | 1 | Hof | Geschwindigkeitsmessung, besonders an den Passstraßen |
