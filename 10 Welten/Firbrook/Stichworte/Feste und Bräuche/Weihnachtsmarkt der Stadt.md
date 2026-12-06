@@ -70,6 +70,7 @@ Weihnachtsmarkt der Stadt
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#7 · Güterverkehr]]
   - [[Themenband_Infrastruktur#8 · Telefon, Internet und Post]]
+  - [[Themenband_Infrastruktur#10 · Ein Tag im Tal]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#11 · Wenn die Glocken läuten]]
 - [[Themenband_Nahverkehr]]

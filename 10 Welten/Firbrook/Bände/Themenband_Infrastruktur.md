@@ -257,3 +257,35 @@ Dazu heizt das Heizkraftwerk den Bahnhof (Gebäudeführer ST-45).
 **Wenn die Pässe zu sind.** Im Winter hängen Post, Güter und Brennstoff an der Bahn durch die Engstelle und an der Bundesstraße daneben. Die Bundesstraße hält der Bauhof frei, die Gleise die Verkehrsbetriebe, so lange es geht.
 
 **Überschneidungen mit anderen Bänden.** Straßenbahn, Busse und Fahrstrom stehen im Themenband Nahverkehr, die Stadtwerke als Unternehmen im Organisationsband Stadtwerke, Amt 66 und die Lawinenkommission im Organisationsband Stadtverwaltung, Quellen, Schutzgebiete und Hochwasser im Natur- und Klimaband. Die Spedition, die Läden mit Post und das Gewerbe an der Bahn gehören in den Themenband Wirtschaft und Handel *(vorgemerkt)*.
+
+## 10 · Ein Tag im Tal *(Entwurf)*
+
+Dienstag, 15. Dezember. In der Nacht sind zwanzig Zentimeter Neuschnee gefallen.
+
+**2 Uhr · Netzleitstelle.** Im Heizkraftwerk sieht Schichtleiter **Rhys Okafor** die Fernwärme steigen: Die Stadt wird kalt, der Rücklauf kommt kühler zurück. Er lässt den Gaskessel zuschalten (Kapitel 4).
+
+**4 Uhr · Bauhof.** Die Pflüge rücken aus, zuerst zu Krankenhaus, Wachen und Schulen. **Brian Power** steht in der Disposition und schickt Multicar und Unimog in die Gassen, sobald die Hauptstraßen frei sind (Kapitel 6).
+
+**5 Uhr · Engstelle.** Das Krokodil holt am Übergabebahnhof im Vorland die Wagen ab: Hackschnitzel für das Heizkraftwerk, Salz für Läden, Käsereien und Küchen, Paletten für den Weihnachtsmarkt. Die Gleise haben die Verkehrsbetriebe in der Nacht geräumt (Kapitel 7).
+
+**6 Uhr · Güterbahnhof.** **Duncan Ross** prüft jeden Wagen, **Piotr Woźniak** hebt die Paletten vom Zug. Auf der Tafel der **Spedition Lavoie** ist kein Feld frei.
+
+**7 Uhr · Altstadt.** Kleine Elektrotransporter fahren in die Gassen; bis 9 Uhr muss alles ausgeladen sein (Kapitel 6). Die Müllwagen der Entsorgung sammeln die Tonnen ein und fahren sie zum Heizkraftwerk (Kapitel 3).
+
+**8 Uhr · Wasserwerk.** **Hana Tanaka** nimmt die ersten Proben des Tages (Kapitel 2).
+
+**9 Uhr · Post.** An der Salzstraße 7 öffnet **Brenda Lister** den Schalter. **Tobias Seidel** trägt im Bahnhofsviertel die Weihnachtspost aus, Haus für Haus. In Candlewick holt **Dale Hogan** die Post im General Store ab und trägt sie zu Fuß den Hang hinauf (Kapitel 8).
+
+**10 Uhr · Amt 66.** **Leif Petersen** und **Brian Power** telefonieren: welcher Ortsteil noch wartet, wo der Splitt knapp wird, wann die Passstraßen drankommen (Kapitel 9).
+
+**11 Uhr · Kläranlage.** **Mona Berger** fährt ihre Runde. Das Schmelzwasser von den geräumten Straßen kommt durch die Kanäle an (Kapitel 5).
+
+**14 Uhr · Pass.** Die Lawinenkommission entscheidet, ob die Passstraßen heute geräumt werden. Wer über die Berge will, fragt vorher (Kapitel 6).
+
+**16 Uhr · Dämmerung.** In der Altstadt gehen die Lichterketten an, die **Lars Krismes** im November aufgehängt hat. Der Weihnachtsmarkt zieht Strom, die Netzleitstelle sieht die Last steigen (Kapitel 3).
+
+**18 Uhr · Feierabend.** Die Stadt heizt, kocht und lädt; der Tag erreicht seine höchste Last bei Strom und Wärme.
+
+**22 Uhr · Kanal.** Ein Schacht in der Altstadt läuft über. **Floyd Wahl** fährt mit dem Saugwagen hin; die Bereitschaft kommt dazu (Kapitel 5).
+
+**Mitternacht · Netzleitstelle.** Die Nachtschicht übernimmt. Draußen schneit es wieder; um vier rücken die Pflüge aus.

@@ -57,6 +57,7 @@ vom Westtor an den Scheitel des Platzbogens, über die Salzbrücke
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#1 · Überblick]]
   - [[Themenband_Infrastruktur#8 · Telefon, Internet und Post]]
+  - [[Themenband_Infrastruktur#10 · Ein Tag im Tal]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
   - [[Themenband_Nahverkehr#Linie 2 an einem Sommermorgen]]
