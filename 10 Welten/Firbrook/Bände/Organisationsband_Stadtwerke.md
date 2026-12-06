@@ -319,4 +319,27 @@ Der **Lawinendienst** ist eine Gruppe im Bauhof. Er beobachtet im Winter Schnee 
 - **Frühjahr:** die Kehrmaschinen holen den Splitt aus der Stadt.
 - **Sommer:** Grünpflege, Bauarbeiten an Netzen und Straßen.
 
-## 10–13 · weitere Kapitel nach dem Leitfaden Organisationsband *(offen)*
+## 10 · Belastung und Nachsorge *(Entwurf)*
+
+### Was belastet
+
+- **Lange Winter:** Von November bis März fährt der Bauhof in zwei Schichten, nach Neuschnee oft mehrere Nächte hintereinander; die Fahrer sind allein im Fahrzeug, im Dunkeln, auf glatten Straßen.
+- **Arbeit an der Grenze:** Schalten unter Spannung, Einstieg in Kanäle, Sprengen am Hang.
+- **Unfälle und Funde:** Ein Unfall auf der Passstraße, eine Lawine über der Straße, ein Mensch, den die Müllabfuhr am Morgen in einem Hauseingang findet.
+- **Bereitschaft:** Die Nacht, in der das Telefon klingelt, und die Woche, in der es jede Nacht klingelt.
+
+### Was hilft
+
+| Wer | Was |
+|---|---|
+| **Schichtplan im Winter** | Nach drei Nachtschichten folgt ein freier Tag; Lenk- und Ruhezeiten gelten auch bei Neuschnee. |
+| **Ruheraum im Bauhof** | Feldbetten, Kaffee und eine warme Suppe für die Schichten, die nachts zurückkommen. |
+| **Fachkraft für Arbeitssicherheit** und **Betriebsarzt** | prüfen die Arbeitsplätze und begleiten jeden Unfall. |
+| **Notfallseelsorge** | Nach schweren Ereignissen kommt der Kreis von Diakon **Barnabas Maguire**, auf Anforderung der Bereichsleitung oder der Leitwarte. |
+| **Die Leitung** | Nach einem schweren Ereignis fährt die Bereichsleitung selbst hin, und am nächsten Morgen sitzt die Gruppe gemeinsam beim Frühstück im Betriebshof. |
+
+### Wer sich kümmert
+
+Zuständig ist die jeweilige **Bereichsleitung**, im Bauhof also **Brian Power**; er kennt jeden seiner Fahrer beim Namen und fährt im ersten Schnee selbst mit.
+
+## 11–13 · weitere Kapitel nach dem Leitfaden Organisationsband *(offen)*

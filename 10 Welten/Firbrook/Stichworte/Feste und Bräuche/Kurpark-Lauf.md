@@ -27,6 +27,7 @@ Kurpark-Lauf durch den Kurpark und über den Bannasteig zur Quelle
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Sommer]]
+  - [[Terminregister#Aus Themenband Vereine und Sport · 2026-12-06]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Cottages]]
   - [[Buch_der_Menschen_Firbrook#Kurviertel]]
