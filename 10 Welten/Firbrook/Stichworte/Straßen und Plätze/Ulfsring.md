@@ -45,6 +45,7 @@ die Randstraße rings um die Wiek am Stadtrand und am Kanal
   - [[Gesellschaftsstruktur#Was Wohnen kostet]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Die fünf Dienstgruppen]]
+  - [[Organisationsband_Polizei#Führungsgruppe]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Verkehr und Versorgung]]
 - [[Themenband_Vereine_und_Sport]]

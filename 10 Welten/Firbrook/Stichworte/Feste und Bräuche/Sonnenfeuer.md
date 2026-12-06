@@ -24,10 +24,10 @@ Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hina
 - Als eigene Gruppe nimmt man sie wahr, wenn es um die alten Rechte und Bräuche geht, etwa das Sonnenfeuer; im Alltag sind sie längst alle.
 - In der Wintersonnenwende 858 empfängt Fürst Litaviccos den Raben beim Sonnenfeuer, und für Ketil wird Wergeld gezahlt: ein Preis für ein Leben statt einer Rache.
 - Giles Coady (53), Erster Polizeihauptkommissar, Stellvertreter und Leiter der Führungsgruppe — plant mit der Führungsgruppe jeden Einsatz, der mehr als eine Dienstgruppe braucht: das Derby der Pässe, den Weihnachtsmarkt, die Rennwochenenden und das Sonnenfeuer.
-- Was das bedeutet: Das Sonnenfeuer brennt bis heute in der längsten Nacht auf der Burg.
+- Olivier Hay (41), Polizeihauptkommissar, Einsatzplanung — rechnet für Giles Coady aus, wie viele Kräfte das Derby der Pässe, der Weihnachtsmarkt und das Sonnenfeuer brauchen, und fordert beim Präsidium an, was das Tal nicht selbst hat.
 
 ## Verbunden mit
-- [[Das Sonnenfeuer (539)]] · [[Der Frieden der längsten Nacht (858)]] · [[Burg (Unterstadt)]] · [[Burgweg]] · [[Unterstadt]] · [[Käthe MacDonald]] · [[Chris Tus]] · [[Sandrine Collet]] · [[Mathis Barbier]] · [[Litaviccos]] · [[Fürstin Litumara]] · [[Ketil]] · [[Giles Coady]] · [[Derby der Pässe]]
+- [[Das Sonnenfeuer (539)]] · [[Der Frieden der längsten Nacht (858)]] · [[Burg (Unterstadt)]] · [[Burgweg]] · [[Unterstadt]] · [[Käthe MacDonald]] · [[Chris Tus]] · [[Sandrine Collet]] · [[Mathis Barbier]] · [[Litaviccos]] · [[Fürstin Litumara]] · [[Ketil]] · [[Giles Coady]] · [[Derby der Pässe]] · [[Olivier Hay]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -54,6 +54,7 @@ Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hina
   - [[Organisationsband_Polizei#Um 250 v. Chr. bis 1049 · Säumer, Fürsten und Wergeld]]
   - [[Organisationsband_Polizei#Leitung]]
   - [[Organisationsband_Polizei#Fahrzeuge]]
+  - [[Organisationsband_Polizei#Führungsgruppe]]
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#8 · Wälder und Wiesen]]
 - [[Stadtbuch]]

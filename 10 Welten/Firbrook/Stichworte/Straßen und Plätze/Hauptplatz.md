@@ -45,6 +45,8 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
   - [[Natur-und-Klimaband#Sonderlagen]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Die fünf Dienstgruppen]]
+  - [[Organisationsband_Polizei#Wach- und Streifendienst]]
+  - [[Organisationsband_Polizei#Bezirksdienst]]
 - [[Organisationsband_Stadtverwaltung]]
   - [[Organisationsband_Stadtverwaltung#2 · Geschichte]]
 - [[Ortsband_Glenhaven]]

@@ -8610,6 +8610,276 @@
   "art": "prosa"
  },
  {
+  "name": "Katharina McArthur",
+  "alter": 29,
+  "rolle": "Polizeikommissarin in der Dienstgruppe A",
+  "text": "ist in Kirchacker aufgewachsen und hat nach der Hochschule nur eine Stelle gewollt, die im Tal. Fährt am liebsten die Nachtschicht mit Mara Kennedy, weil um drei Uhr der Tee kommt und um vier die Unterstadt so still ist, dass man die Glocken der Kathedrale von der Altstadt herüber hört. Kennt jeden Stammgast der Pubs mit Vornamen und bringt manchen lieber nach Hause als auf die Wache. Schwimmt an ihren freien Morgen im Hallenbad an der Unterstadt.",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Wach- und Streifendienst",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "6 · Personal *(Entwurf)*",
+   "Wach- und Streifendienst"
+  ],
+  "zeile": 295,
+  "art": "prosa"
+ },
+ {
+  "name": "Diego Doyle",
+  "alter": 32,
+  "rolle": "Polizeioberkommissar in der Dienstgruppe D",
+  "text": "kam aus einer Großstadt außerhalb des Tals, wollte zwei Jahre bleiben und ist nach sechs noch da. Steht jede Silvesternacht neben Thorne Johnstone auf dem Hauptplatz und hat von ihm gelernt, dass man im Tal zuerst redet und dann schreibt. Fährt im Sommer mit dem Rad über beide Pässe und im Winter mit dem Q5 dieselben Kehren hinauf.",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Wach- und Streifendienst",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "6 · Personal *(Entwurf)*",
+   "Wach- und Streifendienst"
+  ],
+  "zeile": 297,
+  "art": "prosa"
+ },
+ {
+  "name": "Kevin Logan",
+  "alter": 41,
+  "rolle": "Polizeihauptmeister in der Dienstgruppe B",
+  "text": "einer der letzten im mittleren Dienst und der, den die Neuen zuerst fragen. Hat die Schneeketten der Streifenwagen im Kopf, jede Größe, und wechselt sie schneller als jeder andere auf der Wache. Spielt in der Altherrenmannschaft des Handballvereins neben Stéphane Morel und verliert genauso ungern wie er.",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Wach- und Streifendienst",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "6 · Personal *(Entwurf)*",
+   "Wach- und Streifendienst"
+  ],
+  "zeile": 299,
+  "art": "prosa"
+ },
+ {
+  "name": "Carmen Donnelly",
+  "alter": 54,
+  "rolle": "Bezirksbeamtin für Glenhaven und Neelville",
+  "text": "fährt jeden Vormittag hinaus in die beiden Dörfer, sitzt eine Stunde im Rathaus der Ortsgemeinde und eine im Café, und wer etwas loswerden will, weiß, wann sie da ist. Kennt die Höfe im Vorland seit dreißig Jahren und weiß, welche Familien seit dem Brückenkrieg nicht miteinander reden, auch wenn das achthundert Jahre her ist. Hält im Advent an jeder Kita der Dörfer eine Stunde Verkehrserziehung mit Rentier-Warnwesten.",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Bezirksdienst",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "6 · Personal *(Entwurf)*",
+   "Bezirksdienst"
+  ],
+  "zeile": 303,
+  "art": "prosa"
+ },
+ {
+  "name": "Jérôme Plante",
+  "alter": 56,
+  "rolle": "Bezirksbeamter für die Altstadt",
+  "text": "geht seinen Bezirk zu Fuß, vom Hauptplatz durch die Fachwerkgassen zum Speicherufer am Mühlkanal, und kennt jeden Ladeninhaber und jeden Lieferwagen, der nach neun Uhr noch in der Gasse steht. Ist im Advent den ganzen Tag auf dem Weihnachtsmarkt und findet verlorene Kinder meistens schneller als ihre Eltern. Sammelt alte Ansichtskarten der Altstadt und hat sie im Flur der Wache aufgehängt.",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Bezirksdienst",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "6 · Personal *(Entwurf)*",
+   "Bezirksdienst"
+  ],
+  "zeile": 305,
+  "art": "prosa"
+ },
+ {
+  "name": "Gwenna Knight",
+  "alter": 43,
+  "rolle": "Bezirksbeamtin für Gartenfeld und Fischerwiek",
+  "text": "fährt mit dem Pedelec durch ihre beiden Viertel, an den Gärtnerhöfen vorbei bis zum Bootsweg, und hält an, wo jemand winkt. Schlichtet Streit um Grenzhecken und Gartenzäune und hat einmal einen Schwan vom Bootsweg zurück ins Wasser getragen, was in Fischerwiek bis heute erzählt wird. Läuft beim Silvesterlauf auf dem Bootsweg mit, in Uniformjacke.",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Bezirksdienst",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "6 · Personal *(Entwurf)*",
+   "Bezirksdienst"
+  ],
+  "zeile": 307,
+  "art": "prosa"
+ },
+ {
+  "name": "Arthur Palmieri",
+  "alter": 47,
+  "rolle": "Kriminalhauptkommissar, Spurensicherung",
+  "text": "führt den Spurenraum im Obergeschoss, den er so aufgeräumt hält wie andere ihre Werkstatt. Fotografiert jeden Tatort zweimal, einmal für die Akte und einmal für sich, und hat ein Gedächtnis für Schuhsohlen, über das die Wache Witze macht. Fotografiert in seiner Freizeit die Berge um das Tal bei Vollmond.",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Kriminalpolizei",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "6 · Personal *(Entwurf)*",
+   "Kriminalpolizei"
+  ],
+  "zeile": 311,
+  "art": "prosa"
+ },
+ {
+  "name": "Tiphaine McFarlane",
+  "alter": 35,
+  "rolle": "Kriminaloberkommissarin, Betrug und Internet",
+  "text": "die einzige in der Kriminalpolizei, die mit dem Computer schneller ist als mit dem Telefon. Bekommt im Advent die meisten Anzeigen des Jahres, falsche Ferienwohnungen und Pakete, die nie ankommen, und arbeitet sie vor Weihnachten ab, so gut es geht. Spielt in einer Band in der Unterstadt Bass und schreibt die Setlist auf die Rückseite alter Vernehmungsbögen.",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Kriminalpolizei",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "6 · Personal *(Entwurf)*",
+   "Kriminalpolizei"
+  ],
+  "zeile": 313,
+  "art": "prosa"
+ },
+ {
+  "name": "Edwige Lougher",
+  "alter": 43,
+  "rolle": "Kriminalhauptkommissarin, Gewalt und Todesermittlungen",
+  "text": "übernimmt die Fälle, über die im Tal niemand gern spricht, und die Gespräche mit den Angehörigen gleich mit. Hat Josiane McInnes zugesagt, die Akte zur Rennstrecke weiterzulesen, wenn diese einmal geht. Wandert jeden Sonntag allein auf eine der Hütten im Gebirge und spricht dort mit niemandem über die Arbeit.",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Kriminalpolizei",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "6 · Personal *(Entwurf)*",
+   "Kriminalpolizei"
+  ],
+  "zeile": 315,
+  "art": "prosa"
+ },
+ {
+  "name": "Iker Evans",
+  "alter": 38,
+  "rolle": "Polizeioberkommissar, Motorrad",
+  "text": "fährt von April bis Oktober die BMW, begleitet Radgruppen über die Pässe und sichert die Rennwochenenden an der Rennstrecke. Stellt das Motorrad im Winter in die Halle, poliert es einmal im Monat und fährt bis zum Frühjahr Streife im Q5. Schraubt mit Thorne Johnstone an dessen Motorrad von 1962 und hat ihm versprochen, nie etwas dazu zu sagen.",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Verkehrspolizei",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "6 · Personal *(Entwurf)*",
+   "Verkehrspolizei"
+  ],
+  "zeile": 319,
+  "art": "prosa"
+ },
+ {
+  "name": "Virginie Lévesque",
+  "alter": 50,
+  "rolle": "Polizeihauptkommissarin, Unfallaufnahme",
+  "text": "hat jeden schweren Unfall an den Passstraßen der letzten zwanzig Jahre aufgenommen und kennt die Kehren, in denen es im ersten Schnee kracht. Vermisst die Bremsspuren mit derselben Messradtasche, die sie 2006 bekommen hat. Backt für die Verkehrspolizei jedes Jahr im Advent Zimtsterne, und wer sie isst, muss beim nächsten Unfall die Kegel stellen.",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Verkehrspolizei",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "6 · Personal *(Entwurf)*",
+   "Verkehrspolizei"
+  ],
+  "zeile": 321,
+  "art": "prosa"
+ },
+ {
+  "name": "Ronnie Morrison",
+  "alter": 27,
+  "rolle": "Polizeikommissar, Verkehrsprävention",
+  "text": "der jüngste der Verkehrspolizei; fährt mit einem der Transits zu den Grundschulen, zur Fahrradprüfung der vierten Klassen und zu den Senioren, die ihren Führerschein noch einmal prüfen wollen. Steht mit Johannes Doucet am ersten Schultag am Zebrastreifen und soll ihn dort einmal ablösen. Fährt Ski, seit er laufen kann, und ist am Wochenende oft an der Seilbahn.",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Verkehrspolizei",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "6 · Personal *(Entwurf)*",
+   "Verkehrspolizei"
+  ],
+  "zeile": 323,
+  "art": "prosa"
+ },
+ {
+  "name": "Olivier Hay",
+  "alter": 41,
+  "rolle": "Polizeihauptkommissar, Einsatzplanung",
+  "text": "rechnet für Giles Coady aus, wie viele Kräfte das Derby der Pässe, der Weihnachtsmarkt und das Sonnenfeuer brauchen, und fordert beim Präsidium an, was das Tal nicht selbst hat. Kennt die Laufwege vom Stadion zum Bahnhof auf den Meter. Singt im Advent mit seinen Kindern die Lieder des Luciafests mit, obwohl er den Text nie ganz kann.",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Führungsgruppe",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "6 · Personal *(Entwurf)*",
+   "Führungsgruppe"
+  ],
+  "zeile": 327,
+  "art": "prosa"
+ },
+ {
+  "name": "Jeanne Gagnon",
+  "alter": 35,
+  "rolle": "Polizeioberkommissarin, Lage und Pressearbeit",
+  "text": "schreibt die Lagebilder für die Leitung und die Meldungen für die Zeitung und das Netz, knapp und ohne Ausrufezeichen. Ist die Stimme der Inspektion, wenn ein Pass gesperrt ist oder ein Kind vermisst wird. Läuft im Sommer die Bergläufe und im Winter die Loipe am Ulfsring.",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Führungsgruppe",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "6 · Personal *(Entwurf)*",
+   "Führungsgruppe"
+  ],
+  "zeile": 329,
+  "art": "prosa"
+ },
+ {
+  "name": "Maximilien Wynn",
+  "alter": 47,
+  "rolle": "Polizeihauptkommissar, Technik und Funk",
+  "text": "hält den Digitalfunk, die Kameras und die Rechner der Inspektion am Laufen und kennt die Funklöcher im Tal besser als jede Karte. Ist mit Maschinen geduldiger als mit Menschen und mit Kindern geduldiger als mit beiden. Baut zu Hause eine Modelleisenbahn des Tals mit der Bahnschleife und dem Bahnhof.",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Führungsgruppe",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "6 · Personal *(Entwurf)*",
+   "Führungsgruppe"
+  ],
+  "zeile": 331,
+  "art": "prosa"
+ },
+ {
+  "name": "Vicky Brady",
+  "alter": 58,
+  "rolle": "Angestellte, Personal",
+  "text": "führt die Akten aller 110, Urlaubspläne, Dienstjubiläen und Geburtstage, und weiß vor der Leitung, wer einen Antrag auf Versetzung schreibt. Sitzt seit fünfundzwanzig Jahren Schreibtisch an Schreibtisch mit Uta Brandt. Stickt jedem, der in den Ruhestand geht, die Jahre seines Dienstes auf ein Kissen.",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Verwaltung",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "6 · Personal *(Entwurf)*",
+   "Verwaltung"
+  ],
+  "zeile": 335,
+  "art": "prosa"
+ },
+ {
+  "name": "Yonit Farrell",
+  "alter": 50,
+  "rolle": "Angestellte, Geschäftszimmer der Leitung",
+  "text": "hält den Kalender von Josée Harrison und Giles Coady und sagt Termine ab, bevor beide wissen, dass sie keine Zeit haben. Kocht montags Suppe für das Obergeschoss. Fährt im Urlaub immer an denselben See außerhalb des Tals und schickt jedes Jahr dieselbe Postkarte an die Wache.",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Verwaltung",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "6 · Personal *(Entwurf)*",
+   "Verwaltung"
+  ],
+  "zeile": 337,
+  "art": "prosa"
+ },
+ {
+  "name": "Corentin Coombs",
+  "alter": 27,
+  "rolle": "Angestellter, Fahrzeuge und Gerät",
+  "text": "betreut die 30 Fahrzeuge, die Reifenwechsel im Herbst, die Ladesäulen der Q4 und die Termine in der Werkstatt des Präsidiums. Kennt jeden Kratzer an jedem Streifenwagen und fragt nach, wenn ein neuer dazukommt. Spielt Eishockey in einem Hobbyteam und fährt vor jedem Spiel des Firbrook HK mit dem Fahrrad zur Arena.",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Verwaltung",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook *(Entwurf)*",
+   "6 · Personal *(Entwurf)*",
+   "Verwaltung"
+  ],
+  "zeile": 339,
+  "art": "prosa"
+ },
+ {
   "name": "Gwendolyn Harcourt",
   "alter": 52,
   "rolle": "Leitung Rettungsdienst",

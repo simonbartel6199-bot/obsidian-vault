@@ -1,0 +1,29 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01165
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01165"]
+alter: 35
+viertel: []
+organisation: ["[[Polizeiinspektion]]"]
+quelle: ["Organisationsband_Polizei"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Jeanne Gagnon
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+35 Jahre · Polizeioberkommissarin, Lage und Pressearbeit · Polizeiinspektion
+
+## Stichworte
+- schreibt die Lagebilder für die Leitung und die Meldungen für die Zeitung und das Netz, knapp und ohne Ausrufezeichen
+- Ist die Stimme der Inspektion, wenn ein Pass gesperrt ist oder ein Kind vermisst wird
+- Läuft im Sommer die Bergläufe und im Winter die Loipe am Ulfsring
+
+## Verbunden mit
+- [[Polizeiinspektion]] · [[Ulfsring]]
+
+## Fundstellen
+- [[Organisationsband_Polizei#Führungsgruppe]]

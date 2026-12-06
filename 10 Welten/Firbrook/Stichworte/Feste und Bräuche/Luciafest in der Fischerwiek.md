@@ -18,6 +18,7 @@ Luciafest in der Fischerwiek: Kinder der Grundschule Fischerwiek mit Lichterkron
 - Rahmen: 13. Dezember
 - Ort: Fischerwiek, Bunte Reihe, Steinarplatz
 - Ausrichter: Norden-Verein Wiek mit der Grundschule Fischerwiek und der Freien evangelischen Gemeinde
+- Singt im Advent mit seinen Kindern die Lieder des Luciafests mit, obwohl er den Text nie ganz kann.
 - Im Kloster Rorate-Messen bei Kerzenlicht, in der Fischerwiek das Luciafest, in Candlewick am dritten Advent die Mettenschicht im Stollen, und die Pfadfinder holen das Friedenslicht in die Kathedrale.
 - Freitags lädt Cordelia Johansson zum Familienabend mit Liedern und Suppe, und im Advent übt Nele Vasseur mit den Großen das Luciafest.
 - Dezember das Luciafest gefeiert wird.
@@ -34,6 +35,8 @@ Luciafest in der Fischerwiek: Kinder der Grundschule Fischerwiek mit Lichterkron
   - [[Buch_der_Menschen_Firbrook#Schulzentrum]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Norden-Verein Wiek]]
+- [[Organisationsband_Polizei]]
+  - [[Organisationsband_Polizei#Führungsgruppe]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Das Kirchenjahr in der Stadt]]
   - [[Themenband_Kirchen_und_Glaube#10 · Was quer liegt]]

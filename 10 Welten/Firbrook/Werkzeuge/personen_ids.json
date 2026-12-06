@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1152,
+ "naechste": 1170,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -11523,6 +11523,186 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Polizeioberkommissar im Außenposten Candlewick"
+  },
+  {
+   "id": "FB-P-01152",
+   "seit": "2026-12-07",
+   "name": "Katharina McArthur",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Katharina McArthur.md",
+   "geburtsjahr": 1997,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Polizeikommissarin in der Dienstgruppe A"
+  },
+  {
+   "id": "FB-P-01153",
+   "seit": "2026-12-07",
+   "name": "Diego Doyle",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Diego Doyle.md",
+   "geburtsjahr": 1994,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Polizeioberkommissar in der Dienstgruppe D"
+  },
+  {
+   "id": "FB-P-01154",
+   "seit": "2026-12-07",
+   "name": "Kevin Logan",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Kevin Logan.md",
+   "geburtsjahr": 1985,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Polizeihauptmeister in der Dienstgruppe B"
+  },
+  {
+   "id": "FB-P-01155",
+   "seit": "2026-12-07",
+   "name": "Carmen Donnelly",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Carmen Donnelly.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bezirksbeamtin für Glenhaven und Neelville"
+  },
+  {
+   "id": "FB-P-01156",
+   "seit": "2026-12-07",
+   "name": "Jérôme Plante",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Jérôme Plante.md",
+   "geburtsjahr": 1970,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bezirksbeamter für die Altstadt"
+  },
+  {
+   "id": "FB-P-01157",
+   "seit": "2026-12-07",
+   "name": "Gwenna Knight",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gwenna Knight.md",
+   "geburtsjahr": 1983,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bezirksbeamtin für Gartenfeld und Fischerwiek"
+  },
+  {
+   "id": "FB-P-01158",
+   "seit": "2026-12-07",
+   "name": "Arthur Palmieri",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Arthur Palmieri.md",
+   "geburtsjahr": 1979,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kriminalhauptkommissar, Spurensicherung"
+  },
+  {
+   "id": "FB-P-01159",
+   "seit": "2026-12-07",
+   "name": "Tiphaine McFarlane",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Tiphaine McFarlane.md",
+   "geburtsjahr": 1991,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kriminaloberkommissarin, Betrug und Internet"
+  },
+  {
+   "id": "FB-P-01160",
+   "seit": "2026-12-07",
+   "name": "Edwige Lougher",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Edwige Lougher.md",
+   "geburtsjahr": 1983,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kriminalhauptkommissarin, Gewalt und Todesermittlungen"
+  },
+  {
+   "id": "FB-P-01161",
+   "seit": "2026-12-07",
+   "name": "Iker Evans",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Iker Evans.md",
+   "geburtsjahr": 1988,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Polizeioberkommissar, Motorrad"
+  },
+  {
+   "id": "FB-P-01162",
+   "seit": "2026-12-07",
+   "name": "Virginie Lévesque",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Virginie Lévesque.md",
+   "geburtsjahr": 1976,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Polizeihauptkommissarin, Unfallaufnahme"
+  },
+  {
+   "id": "FB-P-01163",
+   "seit": "2026-12-07",
+   "name": "Ronnie Morrison",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ronnie Morrison.md",
+   "geburtsjahr": 1999,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Polizeikommissar, Verkehrsprävention"
+  },
+  {
+   "id": "FB-P-01164",
+   "seit": "2026-12-07",
+   "name": "Olivier Hay",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Olivier Hay.md",
+   "geburtsjahr": 1985,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Polizeihauptkommissar, Einsatzplanung"
+  },
+  {
+   "id": "FB-P-01165",
+   "seit": "2026-12-07",
+   "name": "Jeanne Gagnon",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Jeanne Gagnon.md",
+   "geburtsjahr": 1991,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Polizeioberkommissarin, Lage und Pressearbeit"
+  },
+  {
+   "id": "FB-P-01166",
+   "seit": "2026-12-07",
+   "name": "Maximilien Wynn",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Maximilien Wynn.md",
+   "geburtsjahr": 1979,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Polizeihauptkommissar, Technik und Funk"
+  },
+  {
+   "id": "FB-P-01167",
+   "seit": "2026-12-07",
+   "name": "Vicky Brady",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Vicky Brady.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Angestellte, Personal"
+  },
+  {
+   "id": "FB-P-01168",
+   "seit": "2026-12-07",
+   "name": "Yonit Farrell",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Yonit Farrell.md",
+   "geburtsjahr": 1976,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Angestellte, Geschäftszimmer der Leitung"
+  },
+  {
+   "id": "FB-P-01169",
+   "seit": "2026-12-07",
+   "name": "Corentin Coombs",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Corentin Coombs.md",
+   "geburtsjahr": 1999,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Angestellter, Fahrzeuge und Gerät"
   }
  ],
  "weltjahr": 2026,

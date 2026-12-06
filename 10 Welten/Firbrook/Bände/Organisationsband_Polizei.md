@@ -228,3 +228,114 @@ Die Streifenwagen fahren im Winter mit Winterreifen und haben Schneeketten an Bo
 | Lawinenverschüttetensuchgerät, Schaufel und Sonde | in den Q5 und beim Außenposten | Einsätze an den Passstraßen im Winter |
 
 > **Was das bedeutet:** Rund um die Uhr fahren vier Streifenwagen durch das Tal, im Winter zuerst die Q5 die Pässe hinauf. Für die großen Tage kommen die Transits aus der Halle, und in den Gassen der Altstadt fährt die Polizei leise und klein.
+
+---
+
+## 6 · Personal *(Entwurf)*
+
+> **Zuschnitt.** **110** Beschäftigte: **103** Polizeivollzugsbeamtinnen und -beamte und **7** Beschäftigte in der Verwaltung. Rund ein Drittel sind Frauen. Die meisten kommen aus dem Tal; wer von außerhalb kommt, bleibt meist.
+
+### Zahlen
+
+| Gruppe | Zahl |
+|---|---|
+| Polizeivollzug, gehobener Dienst (Kommissarinnen und Kommissare bis Erste Hauptkommissare) | 88 |
+| Polizeivollzug, mittlerer Dienst (Meisterinnen und Meister, auslaufend) | 15 |
+| Verwaltung (Angestellte) | 7 |
+| **Summe** | **110** |
+| davon Frauen | rund 35 |
+
+| Alter | Zahl |
+|---|---|
+| unter 30 | 22 |
+| 30 bis 44 | 40 |
+| 45 bis 54 | 30 |
+| 55 und älter | 18 |
+
+### Benannte Personen
+
+| Name | Bereich | Funktion | Fundstelle |
+|---|---|---|---|
+| Josée Harrison | Leitung | Leiterin der Inspektion | Kapitel 1 |
+| Giles Coady | Leitung, Führungsgruppe | Stellvertreter, Leiter der Führungsgruppe | Kapitel 3 |
+| Mara Kennedy | Wach- und Streifendienst | Dienstgruppenleiterin A | Kapitel 3 |
+| Fabio Grant | Wach- und Streifendienst | Dienstgruppenleiter B | Kapitel 3 |
+| Kate Probert | Wach- und Streifendienst | Dienstgruppenleiterin C | Kapitel 3 |
+| Thorne Johnstone | Wach- und Streifendienst | Dienstgruppenleiter D | Kapitel 3 |
+| Kirrily Boyd | Wach- und Streifendienst | Dienstgruppenleiterin E | Kapitel 3 |
+| Ailsa Kowalczyk | Wach- und Streifendienst | Polizeikommissarin, Dienstgruppe C | Buch der Menschen Firbrook |
+| Katharina McArthur | Wach- und Streifendienst | Polizeikommissarin, Dienstgruppe A | Kapitel 6 |
+| Diego Doyle | Wach- und Streifendienst | Polizeioberkommissar, Dienstgruppe D | Kapitel 6 |
+| Kevin Logan | Wach- und Streifendienst | Polizeihauptmeister, Dienstgruppe B | Kapitel 6 |
+| Werner G. Fahr | Bezirksdienst | Leiter, Bezirksbeamter Unterstadt | Kapitel 3, Buch der Menschen Firbrook |
+| Carmen Donnelly | Bezirksdienst | Bezirksbeamtin Glenhaven und Neelville | Kapitel 6 |
+| Jérôme Plante | Bezirksdienst | Bezirksbeamter Altstadt | Kapitel 6 |
+| Gwenna Knight | Bezirksdienst | Bezirksbeamtin Gartenfeld und Fischerwiek | Kapitel 6 |
+| Gustav McAllister | Bezirksdienst | Leiter des Außenpostens Candlewick | Kapitel 3 |
+| Amaury Dunbar | Bezirksdienst | Außenposten Candlewick | Kapitel 3 |
+| Josiane McInnes | Kriminalpolizei | Leiterin | Kapitel 3 |
+| Stéphane Morel | Kriminalpolizei | Kriminalbeamter | Buch der Menschen Firbrook |
+| Arthur Palmieri | Kriminalpolizei | Kriminalhauptkommissar, Spurensicherung | Kapitel 6 |
+| Tiphaine McFarlane | Kriminalpolizei | Kriminaloberkommissarin, Betrug und Internet | Kapitel 6 |
+| Edwige Lougher | Kriminalpolizei | Kriminalhauptkommissarin, Gewalt und Todesermittlungen | Kapitel 6 |
+| Johannes Doucet | Verkehrspolizei | Leiter | Kapitel 3 |
+| Iker Evans | Verkehrspolizei | Polizeioberkommissar, Motorrad | Kapitel 6 |
+| Virginie Lévesque | Verkehrspolizei | Polizeihauptkommissarin, Unfallaufnahme | Kapitel 6 |
+| Ronnie Morrison | Verkehrspolizei | Polizeikommissar, Verkehrsprävention | Kapitel 6 |
+| Olivier Hay | Führungsgruppe | Polizeihauptkommissar, Einsatzplanung | Kapitel 6 |
+| Jeanne Gagnon | Führungsgruppe | Polizeioberkommissarin, Lage und Pressearbeit | Kapitel 6 |
+| Maximilien Wynn | Führungsgruppe | Polizeihauptkommissar, Technik und Funk | Kapitel 6 |
+| Uta Brandt | Verwaltung | Leiterin | Kapitel 3, Buch der Menschen Firbrook |
+| Vicky Brady | Verwaltung | Personal | Kapitel 6 |
+| Yonit Farrell | Verwaltung | Geschäftszimmer der Leitung | Kapitel 6 |
+| Corentin Coombs | Verwaltung | Fahrzeuge und Gerät | Kapitel 6 |
+
+### Wach- und Streifendienst
+
+**Katharina McArthur (29), Polizeikommissarin in der Dienstgruppe A** — ist in Kirchacker aufgewachsen und hat nach der Hochschule nur eine Stelle gewollt, die im Tal. Fährt am liebsten die Nachtschicht mit Mara Kennedy, weil um drei Uhr der Tee kommt und um vier die Unterstadt so still ist, dass man die Glocken der Kathedrale von der Altstadt herüber hört. Kennt jeden Stammgast der Pubs mit Vornamen und bringt manchen lieber nach Hause als auf die Wache. Schwimmt an ihren freien Morgen im Hallenbad an der Unterstadt.
+
+**Diego Doyle (32), Polizeioberkommissar in der Dienstgruppe D** — kam aus einer Großstadt außerhalb des Tals, wollte zwei Jahre bleiben und ist nach sechs noch da. Steht jede Silvesternacht neben Thorne Johnstone auf dem Hauptplatz und hat von ihm gelernt, dass man im Tal zuerst redet und dann schreibt. Fährt im Sommer mit dem Rad über beide Pässe und im Winter mit dem Q5 dieselben Kehren hinauf.
+
+**Kevin Logan (41), Polizeihauptmeister in der Dienstgruppe B** — einer der letzten im mittleren Dienst und der, den die Neuen zuerst fragen. Hat die Schneeketten der Streifenwagen im Kopf, jede Größe, und wechselt sie schneller als jeder andere auf der Wache. Spielt in der Altherrenmannschaft des Handballvereins neben Stéphane Morel und verliert genauso ungern wie er.
+
+### Bezirksdienst
+
+**Carmen Donnelly (54), Bezirksbeamtin für Glenhaven und Neelville** — fährt jeden Vormittag hinaus in die beiden Dörfer, sitzt eine Stunde im Rathaus der Ortsgemeinde und eine im Café, und wer etwas loswerden will, weiß, wann sie da ist. Kennt die Höfe im Vorland seit dreißig Jahren und weiß, welche Familien seit dem Brückenkrieg nicht miteinander reden, auch wenn das achthundert Jahre her ist. Hält im Advent an jeder Kita der Dörfer eine Stunde Verkehrserziehung mit Rentier-Warnwesten.
+
+**Jérôme Plante (56), Bezirksbeamter für die Altstadt** — geht seinen Bezirk zu Fuß, vom Hauptplatz durch die Fachwerkgassen zum Speicherufer am Mühlkanal, und kennt jeden Ladeninhaber und jeden Lieferwagen, der nach neun Uhr noch in der Gasse steht. Ist im Advent den ganzen Tag auf dem Weihnachtsmarkt und findet verlorene Kinder meistens schneller als ihre Eltern. Sammelt alte Ansichtskarten der Altstadt und hat sie im Flur der Wache aufgehängt.
+
+**Gwenna Knight (43), Bezirksbeamtin für Gartenfeld und Fischerwiek** — fährt mit dem Pedelec durch ihre beiden Viertel, an den Gärtnerhöfen vorbei bis zum Bootsweg, und hält an, wo jemand winkt. Schlichtet Streit um Grenzhecken und Gartenzäune und hat einmal einen Schwan vom Bootsweg zurück ins Wasser getragen, was in Fischerwiek bis heute erzählt wird. Läuft beim Silvesterlauf auf dem Bootsweg mit, in Uniformjacke.
+
+### Kriminalpolizei
+
+**Arthur Palmieri (47), Kriminalhauptkommissar, Spurensicherung** — führt den Spurenraum im Obergeschoss, den er so aufgeräumt hält wie andere ihre Werkstatt. Fotografiert jeden Tatort zweimal, einmal für die Akte und einmal für sich, und hat ein Gedächtnis für Schuhsohlen, über das die Wache Witze macht. Fotografiert in seiner Freizeit die Berge um das Tal bei Vollmond.
+
+**Tiphaine McFarlane (35), Kriminaloberkommissarin, Betrug und Internet** — die einzige in der Kriminalpolizei, die mit dem Computer schneller ist als mit dem Telefon. Bekommt im Advent die meisten Anzeigen des Jahres, falsche Ferienwohnungen und Pakete, die nie ankommen, und arbeitet sie vor Weihnachten ab, so gut es geht. Spielt in einer Band in der Unterstadt Bass und schreibt die Setlist auf die Rückseite alter Vernehmungsbögen.
+
+**Edwige Lougher (43), Kriminalhauptkommissarin, Gewalt und Todesermittlungen** — übernimmt die Fälle, über die im Tal niemand gern spricht, und die Gespräche mit den Angehörigen gleich mit. Hat Josiane McInnes zugesagt, die Akte zur Rennstrecke weiterzulesen, wenn diese einmal geht. Wandert jeden Sonntag allein auf eine der Hütten im Gebirge und spricht dort mit niemandem über die Arbeit.
+
+### Verkehrspolizei
+
+**Iker Evans (38), Polizeioberkommissar, Motorrad** — fährt von April bis Oktober die BMW, begleitet Radgruppen über die Pässe und sichert die Rennwochenenden an der Rennstrecke. Stellt das Motorrad im Winter in die Halle, poliert es einmal im Monat und fährt bis zum Frühjahr Streife im Q5. Schraubt mit Thorne Johnstone an dessen Motorrad von 1962 und hat ihm versprochen, nie etwas dazu zu sagen.
+
+**Virginie Lévesque (50), Polizeihauptkommissarin, Unfallaufnahme** — hat jeden schweren Unfall an den Passstraßen der letzten zwanzig Jahre aufgenommen und kennt die Kehren, in denen es im ersten Schnee kracht. Vermisst die Bremsspuren mit derselben Messradtasche, die sie 2006 bekommen hat. Backt für die Verkehrspolizei jedes Jahr im Advent Zimtsterne, und wer sie isst, muss beim nächsten Unfall die Kegel stellen.
+
+**Ronnie Morrison (27), Polizeikommissar, Verkehrsprävention** — der jüngste der Verkehrspolizei; fährt mit einem der Transits zu den Grundschulen, zur Fahrradprüfung der vierten Klassen und zu den Senioren, die ihren Führerschein noch einmal prüfen wollen. Steht mit Johannes Doucet am ersten Schultag am Zebrastreifen und soll ihn dort einmal ablösen. Fährt Ski, seit er laufen kann, und ist am Wochenende oft an der Seilbahn.
+
+### Führungsgruppe
+
+**Olivier Hay (41), Polizeihauptkommissar, Einsatzplanung** — rechnet für Giles Coady aus, wie viele Kräfte das Derby der Pässe, der Weihnachtsmarkt und das Sonnenfeuer brauchen, und fordert beim Präsidium an, was das Tal nicht selbst hat. Kennt die Laufwege vom Stadion zum Bahnhof auf den Meter. Singt im Advent mit seinen Kindern die Lieder des Luciafests mit, obwohl er den Text nie ganz kann.
+
+**Jeanne Gagnon (35), Polizeioberkommissarin, Lage und Pressearbeit** — schreibt die Lagebilder für die Leitung und die Meldungen für die Zeitung und das Netz, knapp und ohne Ausrufezeichen. Ist die Stimme der Inspektion, wenn ein Pass gesperrt ist oder ein Kind vermisst wird. Läuft im Sommer die Bergläufe und im Winter die Loipe am Ulfsring.
+
+**Maximilien Wynn (47), Polizeihauptkommissar, Technik und Funk** — hält den Digitalfunk, die Kameras und die Rechner der Inspektion am Laufen und kennt die Funklöcher im Tal besser als jede Karte. Ist mit Maschinen geduldiger als mit Menschen und mit Kindern geduldiger als mit beiden. Baut zu Hause eine Modelleisenbahn des Tals mit der Bahnschleife und dem Bahnhof.
+
+### Verwaltung
+
+**Vicky Brady (58), Angestellte, Personal** — führt die Akten aller 110, Urlaubspläne, Dienstjubiläen und Geburtstage, und weiß vor der Leitung, wer einen Antrag auf Versetzung schreibt. Sitzt seit fünfundzwanzig Jahren Schreibtisch an Schreibtisch mit Uta Brandt. Stickt jedem, der in den Ruhestand geht, die Jahre seines Dienstes auf ein Kissen.
+
+**Yonit Farrell (50), Angestellte, Geschäftszimmer der Leitung** — hält den Kalender von Josée Harrison und Giles Coady und sagt Termine ab, bevor beide wissen, dass sie keine Zeit haben. Kocht montags Suppe für das Obergeschoss. Fährt im Urlaub immer an denselben See außerhalb des Tals und schickt jedes Jahr dieselbe Postkarte an die Wache.
+
+**Corentin Coombs (27), Angestellter, Fahrzeuge und Gerät** — betreut die 30 Fahrzeuge, die Reifenwechsel im Herbst, die Ladesäulen der Q4 und die Termine in der Werkstatt des Präsidiums. Kennt jeden Kratzer an jedem Streifenwagen und fragt nach, wenn ein neuer dazukommt. Spielt Eishockey in einem Hobbyteam und fährt vor jedem Spiel des Firbrook HK mit dem Fahrrad zur Arena.
+
+> **Was das bedeutet:** Die Inspektion ist klein genug, dass jeder jeden kennt, und groß genug, dass für jede Aufgabe jemand da ist. Die meisten sind aus dem Tal, und die von außerhalb sind geblieben.

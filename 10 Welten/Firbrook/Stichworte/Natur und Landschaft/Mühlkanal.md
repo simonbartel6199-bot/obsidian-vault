@@ -73,6 +73,7 @@ Kanal, 8 m, Seitenarm der Firwater · durch den inneren Teil der Stadt
   - [[Organisationsband_Feuerwehr#Fahrzeuge]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#1290 bis 1848 · Die Wache des Rats]]
+  - [[Organisationsband_Polizei#Bezirksdienst]]
 - [[Organisationsband_Rettungsdienst]]
   - [[Organisationsband_Rettungsdienst#Rettungswache am Krankenhaus]]
   - [[Organisationsband_Rettungsdienst#Profile]]

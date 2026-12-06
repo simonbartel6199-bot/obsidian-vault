@@ -28,22 +28,40 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
 ## Verbunden mit
 - [[Polizeiinspektion (Unterstadt)]] · [[Unterstadt]] · [[Stadtverwaltung Firbrook]] · [[Clermont Mostyn]] · [[Ategnatastraße]] · [[Talvan Skene]] · [[Vaughan Davis]] · [[Murdo]] · [[Aymeric]]
 
-## Personen (15)
+## Personen (33)
 - [[Kirrily Boyd]] (46) · Dienstgruppenleiterin E
+- [[Vicky Brady]] (58) · Angestellte, Personal
 - [[Uta Brandt]] (59) · Verwaltungsangestellte in der Polizeiinspektion
 - [[Giles Coady]] (53) · Erster Polizeihauptkommissar, Stellvertreter und Leiter der Führungsgruppe
+- [[Corentin Coombs]] (27) · Angestellter, Fahrzeuge und Gerät
+- [[Carmen Donnelly]] (54) · Bezirksbeamtin für Glenhaven und Neelville
 - [[Johannes Doucet]] (60) · Polizeihauptkommissar, Leiter der Verkehrspolizei
+- [[Diego Doyle]] (32) · Polizeioberkommissar in der Dienstgruppe D
 - [[Amaury Dunbar]] (36) · Polizeioberkommissar im Außenposten Candlewick
+- [[Iker Evans]] (38) · Polizeioberkommissar, Motorrad
 - [[Werner G. Fahr]] (54) · Bezirksbeamter der Polizeiinspektion
+- [[Yonit Farrell]] (50) · Angestellte, Geschäftszimmer der Leitung
+- [[Jeanne Gagnon]] (35) · Polizeioberkommissarin, Lage und Pressearbeit
 - [[Fabio Grant]] (44) · Dienstgruppenleiter B
 - [[Josée Harrison]] (57) · Leitung
+- [[Olivier Hay]] (41) · Polizeihauptkommissar, Einsatzplanung
 - [[Thorne Johnstone]] (51) · Dienstgruppenleiter D
 - [[Mara Kennedy]] (48) · Dienstgruppenleiterin A
+- [[Gwenna Knight]] (43) · Bezirksbeamtin für Gartenfeld und Fischerwiek
 - [[Ailsa Kowalczyk]] (32) · Polizeikommissarin im Streifendienst
+- [[Kevin Logan]] (41) · Polizeihauptmeister in der Dienstgruppe B
+- [[Edwige Lougher]] (43) · Kriminalhauptkommissarin, Gewalt und Todesermittlungen
+- [[Virginie Lévesque]] (50) · Polizeihauptkommissarin, Unfallaufnahme
 - [[Gustav McAllister]] (60) · Polizeihauptmeister, Leiter des Außenpostens Candlewick
+- [[Katharina McArthur]] (29) · Polizeikommissarin in der Dienstgruppe A
+- [[Tiphaine McFarlane]] (35) · Kriminaloberkommissarin, Betrug und Internet
 - [[Josiane McInnes]] (57) · Kriminalhauptkommissarin, Leiterin der Kriminalpolizei
 - [[Stéphane Morel]] (50) · Kriminalbeamter
+- [[Ronnie Morrison]] (27) · Polizeikommissar, Verkehrsprävention
+- [[Arthur Palmieri]] (47) · Kriminalhauptkommissar, Spurensicherung
+- [[Jérôme Plante]] (56) · Bezirksbeamter für die Altstadt
 - [[Kate Probert]] (40) · Dienstgruppenleiterin C
+- [[Maximilien Wynn]] (47) · Polizeihauptkommissar, Technik und Funk
 
 ## Fundstellen
 - [[Viertelband_Nord]]
@@ -91,6 +109,9 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
   - [[Organisationsband_Polizei#4 · Standorte]]
   - [[Organisationsband_Polizei#Der Außenposten an der Main Street]]
   - [[Organisationsband_Polizei#Funk und Technik]]
+  - [[Organisationsband_Polizei#6 · Personal]]
+  - [[Organisationsband_Polizei#Zahlen]]
+  - … und 4 weitere Abschnitte
 - [[Organisationsband_Rettungsdienst]]
   - [[Organisationsband_Rettungsdienst#13 · Verhältnis zu anderen Organisationen]]
 - [[Organisationsband_Stadtverwaltung]]

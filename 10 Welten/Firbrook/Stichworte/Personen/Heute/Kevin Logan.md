@@ -1,0 +1,29 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01154
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01154"]
+alter: 41
+viertel: []
+organisation: ["[[Polizeiinspektion]]"]
+quelle: ["Organisationsband_Polizei"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Kevin Logan
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+41 Jahre · Polizeihauptmeister in der Dienstgruppe B · Polizeiinspektion
+
+## Stichworte
+- einer der letzten im mittleren Dienst und der, den die Neuen zuerst fragen
+- Hat die Schneeketten der Streifenwagen im Kopf, jede Größe, und wechselt sie schneller als jeder andere auf der Wache
+- Spielt in der Altherrenmannschaft des Handballvereins neben Stéphane Morel und verliert genauso ungern wie er
+
+## Verbunden mit
+- [[Polizeiinspektion]] · [[Stéphane Morel]]
+
+## Fundstellen
+- [[Organisationsband_Polizei#Wach- und Streifendienst]]
