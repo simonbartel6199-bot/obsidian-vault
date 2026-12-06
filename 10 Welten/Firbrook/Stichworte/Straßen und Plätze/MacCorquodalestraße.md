@@ -30,5 +30,7 @@ die drei Straßen um das Schulzentrum
   - [[Viertelband_West#Adressen]]
   - [[Viertelband_West#Wer hier arbeitet]]
   - [[Viertelband_West#Der Tag]]
+- [[Themenband_Bildung]]
+  - [[Themenband_Bildung#3 · Die Agatha-MacCorquodale-Schulen]]
 - [[Vereinsbuch_Handball]]
   - [[Vereinsbuch_Handball#Kapitel 4 · Arena und Trainingshalle]]

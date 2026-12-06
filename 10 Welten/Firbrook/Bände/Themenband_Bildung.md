@@ -69,9 +69,42 @@
 
 **Wann es voll ist.** Gartenfeld und die Fischerwiek sind voll belegt. In der ersten Schulwoche nach den Sommerferien stehen vor allen Schulen die Eltern mit den Schultüten.
 
-## 3 · Die Agatha-MacCorquodale-Schulen
+## 3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*
 
-*(folgt)*
+| Feld | Angabe |
+|---|---|
+| **Träger** | die Stadt, Amt 40 |
+| **Schulen** | MacCorquodale-Gymnasium (Klassen 5 bis 13, Abitur) und MacCorquodale-Realschule (Klassen 5 bis 10, Mittlere Reife); dazu die Grundschule Fischerwiek auf demselben Gelände (Kapitel 2) |
+| **Größe** | rund 2.850 Schülerinnen und Schüler in vier Bauten, davon rund 200 in der Grundschule; Platz für rund 1.700 im Gymnasium und rund 950 in der Realschule |
+| **Beschäftigte** | rund 260: rund 200 Lehrkräfte, dazu Sekretariate, Hausmeister, Mensa und Schulsozialarbeit (Viertelband West) |
+| **Liegenschaft** | Schulzentrum, Sveinssonstraße 7, Fischerwiek, auf rund 7,4 ha (GF ST-27) |
+| **Im Alltag** | „die MacCorquodale“ |
+
+**Leitung:**
+- **Hafren Goodwin (59), Direktorin des MacCorquodale-Gymnasiums** — steigt am ersten Schultag jedes Jahres mit den neuen Fünftklässlern auf den Uhrenturm und zeigt ihnen von oben ihre Viertel. Hat über ihrem Schreibtisch das Bild von Agatha MacCorquodale hängen und sagt, sie frage es bei jeder schweren Entscheidung um Rat.
+- **Selwyn Pierre (56), Direktor der MacCorquodale-Realschule** — war selbst Schüler der Realschule und hat danach als Schreiner gearbeitet, bevor er Lehrer wurde. Baut mit jeder neunten Klasse eine Bank für den Innenhof der Realschule; jede trägt die Jahreszahl und die Namen der Klasse.
+
+**Geschichte.** 1908 setzt Direktorin Agatha MacCorquodale im Rat ein Gymnasium und eine Realschule für Jungen und Mädchen durch und wird ihre erste Leiterin. 1912 ist der Schulpalast aus Backstein fertig, 1928 kommt die Grundschule dazu. 1962 bis 1966 werden Gymnasium und Realschule nach hinten erweitert, in demselben Backstein und nach den alten Plänen, und schließen sich um je einen grünen Innenhof. 1974 ersetzt die Dreifeldhalle die alte Turnhalle. Die drei Straßen um das Schulzentrum heißen nach ihr MacCorquodalestraße.
+
+**Die Bauten.** Vorn an der Sveinssonstraße stehen das Gymnasium aus rotem Backstein mit grün und braun glasierten Bändern und dem Uhrenturm von rund 34 m, das Höchste in der Wiek, und die Realschule aus gelbem Backstein mit Schweifgiebel. Dahinter liegen der Sportplatz mit 400-m-Bahn und Holztribüne, die Dreifeldhalle und die Grundschule (GF ST-27). Die Uhr schlägt zur vollen Stunde; nach ihr richtet sich die Wiek.
+
+**Wer dort lernt.** Alle Kinder der Stadt und der Dörfer nach der vierten Klasse. Aus Glenhaven kommen sie mit der Linie 2 bis vor die Tür, aus Neelville mit der RB, aus Candlewick mit dem Passbus, aus Gartenfeld mit den Linien 3 und 2. Clémence Brion hat die Hälfte der Jugendlichen aus Neelville in ihrer Klasse.
+
+**Lehrkräfte und Mitarbeiter:**
+- **Jarno Nommensen (29), Lehrer für Geschichte am Gymnasium** — führt jeden Herbst seine Klassen den Bootsweg hinaus zum Wiekenahorn.
+- **Anna Lüse (41), Lehrerin für Mathematik am Gymnasium** — unterrichtet die Oberstufe.
+- **Dennis Fowler (59), Sportlehrer am Gymnasium** — kennt die Bestzeit jedes Jahrgangs auf der 400-m-Bahn.
+- **Pauline Fortin (40), Lehrerin am Gymnasium** — trainiert das Schulrudern.
+- **Clémence Brion (28), Lehrerin am Gymnasium** — kommt jeden Morgen mit der RB aus Neelville.
+- **Leah Forbes (52), Sekretärin des Gymnasiums** — sitzt im Vorzimmer unter dem Uhrenturm.
+- **Craig Cunningham (64), Hausmeister des Schulzentrums** — zieht jeden Montag das Uhrwerk auf.
+- **Fenna Mitchell (15), Schülersprecherin der Realschule** — hat den Innenhof in den Pausen auch für die Jüngeren geöffnet.
+
+**Was dazugehört.** Die Schulen teilen sich Sportplatz, Dreifeldhalle und Mensa. Am Schulzentrum stellen rund 15 Schülerinnen und Schüler den Schulsanitätsdienst, ausgebildet von den Maltesern (Organisationsband Rettungsdienst). Gegenüber an der MacCorquodalestraße liegt das Jugendzentrum der Stadt, schräg gegenüber die Buchhandlung Hammond mit den Schulbüchern für die ganze Stadt, an der Haltestelle der Kiosk Strachan. Nachmittags und am Wochenende gehören Sportplatz und Innenhof den Vereinen und Läufern der Wiek.
+
+**Im Jahr.** Einmal im Jahr, am Tag der offenen Tür, darf jeder auf den Uhrenturm. Einmal im Jahr übt die Wache Nordwest mit den Schulen die Räumung (Organisationsband Feuerwehr). Im August ist die Buchhandlung Hammond bis auf die Straße voll.
+
+**Wann es voll ist.** Morgens zwischen halb acht und acht, wenn die Linien 2 und 3 und die RB ankommen, und mittags an der Haltestelle. In der großen Pause steht die Schlange am Kiosk Strachan.
 
 ## 4 · Berufliche Bildung
 

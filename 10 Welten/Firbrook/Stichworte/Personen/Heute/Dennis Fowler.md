@@ -7,7 +7,7 @@ aliases: ["FB-P-00337"]
 alter: 59
 viertel: ["[[Fischerwiek]]"]
 organisation: ["[[Agatha-MacCorquodale-Schulen]]"]
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Dennis Fowler
@@ -20,10 +20,12 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - steht seit dreißig Jahren in der Dreifeldhalle und auf der 400-m-Bahn und kennt die Bestzeit jedes Jahrgangs
 - Pfeift mit einer Trillerpfeife von 1987 und lässt im Winter die Klassen auf der Loipe am Ulfsring laufen
+- kennt die Bestzeit jedes Jahrgangs auf der 400-m-Bahn
 
 ## Verbunden mit
 - [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Craig Cunningham]] · [[Ulfsring]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]
+- [[Themenband_Bildung#3 · Die Agatha-MacCorquodale-Schulen]]
 - [[Viertelband_West#13 · Menschen]]

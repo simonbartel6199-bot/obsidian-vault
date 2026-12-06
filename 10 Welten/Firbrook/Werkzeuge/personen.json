@@ -13770,6 +13770,146 @@
   "art": "prosa"
  },
  {
+  "name": "Hafren Goodwin",
+  "alter": 59,
+  "rolle": "Direktorin des MacCorquodale-Gymnasiums",
+  "text": "steigt am ersten Schultag jedes Jahres mit den neuen Fünftklässlern auf den Uhrenturm und zeigt ihnen von oben ihre Viertel. Hat über ihrem Schreibtisch das Bild von Agatha MacCorquodale hängen und sagt, sie frage es bei jeder schweren Entscheidung um Rat.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*"
+  ],
+  "zeile": 84,
+  "art": "prosa"
+ },
+ {
+  "name": "Selwyn Pierre",
+  "alter": 56,
+  "rolle": "Direktor der MacCorquodale-Realschule",
+  "text": "war selbst Schüler der Realschule und hat danach als Schreiner gearbeitet, bevor er Lehrer wurde. Baut mit jeder neunten Klasse eine Bank für den Innenhof der Realschule; jede trägt die Jahreszahl und die Namen der Klasse.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*"
+  ],
+  "zeile": 85,
+  "art": "prosa"
+ },
+ {
+  "name": "Jarno Nommensen",
+  "alter": 29,
+  "rolle": "Lehrer für Geschichte am Gymnasium",
+  "text": "führt jeden Herbst seine Klassen den Bootsweg hinaus zum Wiekenahorn.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*"
+  ],
+  "zeile": 94,
+  "art": "prosa"
+ },
+ {
+  "name": "Anna Lüse",
+  "alter": 41,
+  "rolle": "Lehrerin für Mathematik am Gymnasium",
+  "text": "unterrichtet die Oberstufe.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*"
+  ],
+  "zeile": 95,
+  "art": "prosa"
+ },
+ {
+  "name": "Dennis Fowler",
+  "alter": 59,
+  "rolle": "Sportlehrer am Gymnasium",
+  "text": "kennt die Bestzeit jedes Jahrgangs auf der 400-m-Bahn.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*"
+  ],
+  "zeile": 96,
+  "art": "prosa"
+ },
+ {
+  "name": "Pauline Fortin",
+  "alter": 40,
+  "rolle": "Lehrerin am Gymnasium",
+  "text": "trainiert das Schulrudern.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*"
+  ],
+  "zeile": 97,
+  "art": "prosa"
+ },
+ {
+  "name": "Clémence Brion",
+  "alter": 28,
+  "rolle": "Lehrerin am Gymnasium",
+  "text": "kommt jeden Morgen mit der RB aus Neelville.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*"
+  ],
+  "zeile": 98,
+  "art": "prosa"
+ },
+ {
+  "name": "Leah Forbes",
+  "alter": 52,
+  "rolle": "Sekretärin des Gymnasiums",
+  "text": "sitzt im Vorzimmer unter dem Uhrenturm.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*"
+  ],
+  "zeile": 99,
+  "art": "prosa"
+ },
+ {
+  "name": "Craig Cunningham",
+  "alter": 64,
+  "rolle": "Hausmeister des Schulzentrums",
+  "text": "zieht jeden Montag das Uhrwerk auf.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*"
+  ],
+  "zeile": 100,
+  "art": "prosa"
+ },
+ {
+  "name": "Fenna Mitchell",
+  "alter": 15,
+  "rolle": "Schülersprecherin der Realschule",
+  "text": "hat den Innenhof in den Pausen auch für die Jüngeren geöffnet.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*",
+  "kopf": [
+   "Themenband Bildung *(Entwurf)*",
+   "3 · Die Agatha-MacCorquodale-Schulen *(Entwurf)*"
+  ],
+  "zeile": 101,
+  "art": "prosa"
+ },
+ {
   "name": "Anatolius O'Donnell",
   "alter": 63,
   "rolle": "Dompropst",

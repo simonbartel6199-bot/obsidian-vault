@@ -37,6 +37,8 @@ der Weg von der Altwiek nach Westen, erst als Wohnstraße durch die Bunte Reihe 
   - [[Buch_der_kleinen_Vereine#Laufclub Wiek]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
+- [[Themenband_Bildung]]
+  - [[Themenband_Bildung#3 · Die Agatha-MacCorquodale-Schulen]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#Laufclub Wiek]]
   - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]

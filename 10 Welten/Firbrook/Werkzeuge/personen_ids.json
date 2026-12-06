@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1076,
+ "naechste": 1078,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -107,7 +107,7 @@
    "name": "Agatha MacCorquodale",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Agatha MacCorquodale.md",
    "geburtsjahr": null,
-   "zeit": "1912–1974 (Jahreszahlen in den Fundstellen)",
+   "zeit": "1908–1974 (Jahreszahlen in den Fundstellen)",
    "rolle": "Direktorin Agatha MacCorquodale setzt im Rat ein Gymnasium und eine Realschule für Jungen und Mädchen durch und wird ihr",
    "status": "aktiv",
    "seit": "2026-12-03"
@@ -3090,7 +3090,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Clémence Brion.md",
    "geburtsjahr": 1998,
    "zeit": null,
-   "rolle": "Lehrerin am MacCorquodale-Gymnasium; Gassen",
+   "rolle": "Lehrerin am MacCorquodale-Gymnasium; Gassen; Lehrerin am Gymnasium",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -5430,7 +5430,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Jarno Nommensen.md",
    "geburtsjahr": 1997,
    "zeit": null,
-   "rolle": "Lehrer für Geschichte am MacCorquodale-Gymnasium; Altwiek",
+   "rolle": "Lehrer für Geschichte am MacCorquodale-Gymnasium; Lehrer für Geschichte am Gymnasium; Altwiek",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -9925,7 +9925,7 @@
    "geburtsjahr": 1986,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Vorsitz"
+   "rolle": "Vorsitz; Lehrerin am Gymnasium"
   },
   {
    "id": "FB-P-00993",
@@ -10762,6 +10762,26 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Rektor der Grundschule Kirchacker"
+  },
+  {
+   "id": "FB-P-01076",
+   "seit": "2026-12-06",
+   "name": "Hafren Goodwin",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Hafren Goodwin.md",
+   "geburtsjahr": 1967,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Direktorin des MacCorquodale-Gymnasiums"
+  },
+  {
+   "id": "FB-P-01077",
+   "seit": "2026-12-06",
+   "name": "Selwyn Pierre",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Selwyn Pierre.md",
+   "geburtsjahr": 1970,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Direktor der MacCorquodale-Realschule"
   }
  ],
  "weltjahr": 2026,
