@@ -64,7 +64,7 @@
 | Feld | Angabe |
 |---|---|
 | **Erzeugung** | Heizkraftwerk an der Isabeaustraße 31 (ST-45) mit Kraft-Wärme-Kopplung; kleine Wasserkraftwerke am Mühlkanal und an den Bächen |
-| **Brennstoffe** | Müll, Hackschnitzel, Steinkohle und Erdgas, dazu Thermalwasser als Ergänzung für die Wärme |
+| **Brennstoffe** | Müll, Hackschnitzel, Klärschlamm, Steinkohle und Erdgas, dazu Thermalwasser als Ergänzung für die Wärme |
 | **Verbindung nach außen** | Umspannwerk 110/20 kV an der Senovirastraße 44 |
 | **Netz** | 20-kV-Netz zu den Ortsnetzstationen in Stadt, Dörfern und Vorland, von dort die Leitungen in die Häuser |
 | **Licht** | Straßenbeleuchtung in der ganzen Stadt, Weihnachtsbeleuchtung in der Altstadt |
@@ -75,11 +75,11 @@
 
 | Kessel | Brennstoff | Aufgabe |
 |---|---|---|
-| **Kessel 1**, Rostfeuerung | Müll aus der eigenen Abfuhr und Hackschnitzel | Grundlast das ganze Jahr; mit eigener Rauchgasreinigung am Kesselhaus |
+| **Kessel 1**, Rostfeuerung | Müll aus der eigenen Abfuhr, Hackschnitzel und Klärschlamm aus der Kläranlage | Grundlast das ganze Jahr; mit eigener Rauchgasreinigung am Kesselhaus |
 | **Kessel 2**, Kohlekessel | Steinkohle, dazu Hackschnitzel beigemischt | Mittellast im Winter |
 | **Kessel 3**, Gaskessel | Erdgas aus der Leitung von außerhalb des Tals | Spitzenlast an den kältesten Tagen, Reserve bei Revisionen |
 
-Der Dampf treibt im Maschinenhaus die Turbine; neben ihr steht, grün gestrichen, die Dampfmaschine von 1899. Kohle und Hackschnitzel kommen mit dem Zug über das Anschlussgleis entlang der Isabeaustraße, der Müll mit den Fahrzeugen der Stadtwerke. Die Hackschnitzel stammen aus Waldpflege und Sägewerken im Tal und im Vorland.
+Der Dampf treibt im Maschinenhaus die Turbine; neben ihr steht, grün gestrichen, die Dampfmaschine von 1899. Kohle und Hackschnitzel kommen mit dem Zug über das Anschlussgleis entlang der Isabeaustraße, der Müll und der Klärschlamm mit den Fahrzeugen der Stadtwerke. Die Hackschnitzel stammen aus Waldpflege und Sägewerken im Tal und im Vorland.
 
 **Der Kohleausstieg.** Der Kohlekessel steht auf Zeit: Bis spätestens 2038 muss er vom Netz. Die Stadtwerke wollen ihn bis dahin ganz auf Holz umstellen, doch Holz aus dem Tal gibt es wegen der Schutzgebiete nur wenig, und was aus dem Vorland kommt, kostet. Im Stadtrat wird darüber gestritten, wie viel Holz von außen das Tal kaufen will und ob eine größere Geothermie sich lohnt.
 
@@ -135,7 +135,7 @@ Dazu heizt das Heizkraftwerk den Bahnhof (Gebäudeführer ST-45).
 
 ---
 
-## 5 · Abwasser *(Entwurf)*
+## 5 · Abwasser
 
 | Feld | Angabe |
 |---|---|
