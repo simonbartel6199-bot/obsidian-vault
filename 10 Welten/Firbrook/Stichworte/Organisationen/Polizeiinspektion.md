@@ -71,6 +71,8 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
   - [[Organisationsband_Feuerwehr#Zusammenarbeit]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#1 · Überblick, Träger und Finanzierung]]
+  - [[Organisationsband_Polizei#1848 bis 1947 · Die Stadtwache]]
+  - [[Organisationsband_Polizei#1947 bis heute · Die Polizeiinspektion]]
 - [[Organisationsband_Rettungsdienst]]
   - [[Organisationsband_Rettungsdienst#13 · Verhältnis zu anderen Organisationen]]
 - [[Organisationsband_Stadtverwaltung]]

@@ -34,3 +34,5 @@ Säumerkrieg: Aufstand der Säumer und Bürger gegen den Fürsten und seine Ritt
   - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-34 · Burg · G]]
+- [[Organisationsband_Polizei]]
+  - [[Organisationsband_Polizei#1290 bis 1848 · Die Wache des Rats]]

@@ -30,6 +30,8 @@ Der Brotaufstand: Ein Kornhändler hält Getreide zurück und treibt den Preis; 
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#Der Brotaufstand (1817)]]
+- [[Organisationsband_Polizei]]
+  - [[Organisationsband_Polizei#1290 bis 1848 · Die Wache des Rats]]
 - [[Stadtbuch]]
   - [[Stadtbuch#1816 bis 1819 · Hunger und Auswanderung]]
 - [[Viertelband_Altstadt]]

@@ -4,9 +4,9 @@ dokumentart: abgeleitet
 id: FB-P-00062
 welt: "[[Firbrook]]"
 aliases: ["Drogo le Noir", "FB-P-00062"]
-zeit: "1261–1261 (Jahreszahlen in den Fundstellen)"
-organisation: []
-quelle: ["Geschichtsbuch", "Ortsnamenregister"]
+zeit: "1170–1261 (Jahreszahlen in den Fundstellen)"
+organisation: ["[[Polizeiinspektion]]"]
+quelle: ["Geschichtsbuch", "Organisationsband_Polizei", "Ortsnamenregister"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Drogo
@@ -21,13 +21,15 @@ Der Raubritter vom Salzpass: Der Raubritter Drogo le Noir überfällt vom Schwar
 - Der schlimmste Raubritter des Tals ist Drogo, den man le Noir nennt, den Schwarzen.
 - Drogo le Noir wird vor dem Turm enthauptet, der Turm geschleift.
 - Turm des Raubritters Drogo le Noir am Salzpass, 1261 geschleift
+- Um 1170 · Die Ordensritter auf den Pässen. Der Ritterorden des heiligen Johannes schützt vom Hospiz am Salzpass Reisende und Pilger. 1203–1205 stellen Burgmannen und Ordensritter gemeinsam den Raubritter vom Pilgrims Pass, 1261 stürmen die Ordensritter den Schwarzen Turm des Drogo le Noir am Salzpass.
 - Turm des Drogo le Noir am Salzpass, 1261 geschleift
 
 ## Verbunden mit
-- [[Salzpass]]
+- [[Polizeiinspektion]] · [[Salzpass]] · [[Pilgrims Pass]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Zeitleiste]]
 - [[Geschichtsbuch#Drogo le Noir (1261)]]
 - [[Geschichtsbuch#Anhang · Benannte Orte]]
+- [[Organisationsband_Polizei#1049 bis 1290 · Burgmannen und Ordensritter]]
 - [[Ortsnamenregister#7 · Historische Orte]]

@@ -19,9 +19,10 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 Baujahr 1891 · Amtsbau aus grauem Kalkstein, passend zu den Steinhäusern der Unterstadt · Unterstadt, an der Ategnatastraße gleich hinter dem Rhiannonring · Ategnatastraße 2
 
 ## Stichworte
-- 1848–1891 · Die Stadtwache: Nach der Abdankung des Fürsten stellt die Stadt eine eigene Wache auf, zuerst im Rathaus.
+- 1848–1891 · Die Stadtwache: Nach der Abdankung des Fürsten macht die Stadt aus der alten Wache des Rats eine ständige Stadtwache, zuerst im Rathaus.
 - 1891 · Das Amtshaus: Kommandant Clermont Mostyn bekommt ein eigenes Haus an der Ategnatastraße, mit Hof und Ställen.
-- Heute: Polizeiinspektion der Stadt; die Ställe im Hof sind die Fahrzeughalle.
+- 1947 · Die Polizei des Landes: Das Land übernimmt die Polizei; das Haus bleibt der Stadt.
+- Heute: Polizeiinspektion des Landes; die Ställe im Hof sind die Fahrzeughalle.
 - Anlage: Grundstück 80 × 60 m: vorn an der Ategnatastraße das Hauptgebäude, dahinter ein Hof mit Fahrzeughalle, ringsum eine Mauer aus grauem Bruchstein mit Torbogen von 6 m zur Seitenstraße.
 - Hauptgebäude: 40 × 14 m, traufständig zur Achse, symmetrisch, zwei Geschosse und ausgebautes Dach; Sockel 0,6 m, Erdgeschoss 3,5 m, Obergeschoss 3,3 m, Traufhöhe ca. 7,4 m, Dach 45°, Firsthöhe ca. 14,4 m.
 - Mittelrisalit: 10 m breit mit Giebel aus Werkstein, darin ein Wappenfeld und eine Uhr; darunter das Portal in braunem Sandstein mit Freitreppe aus fünf Stufen und schmiedeeisernem Geländer; über der Tür eine blaue Laterne an einem eisernen Ausleger.
@@ -38,6 +39,7 @@ Baujahr 1891 · Amtsbau aus grauem Kalkstein, passend zu den Steinhäusern der U
   - [[Gebaeudefuehrer#ST-37 · Polizeiinspektion · C]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#1 · Überblick, Träger und Finanzierung]]
+  - [[Organisationsband_Polizei#1848 bis 1947 · Die Stadtwache]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Verwaltung und Ordnung]]
 - [[Viertelband_Nord]]

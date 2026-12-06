@@ -3156,9 +3156,10 @@ Die kleine Halle hat ein Becken von **12,5 × 8 m** mit wärmerem Wasser, ein fl
 **Adresse:** Ategnatastraße 2
 
 **Geschichte**
-- **1848–1891 · Die Stadtwache:** Nach der Abdankung des Fürsten stellt die Stadt eine eigene Wache auf, zuerst im Rathaus.
+- **1848–1891 · Die Stadtwache:** Nach der Abdankung des Fürsten macht die Stadt aus der alten Wache des Rats eine ständige Stadtwache, zuerst im Rathaus. *(Entwurf)*
 - **1891 · Das Amtshaus:** Kommandant Clermont Mostyn bekommt ein eigenes Haus an der Ategnatastraße, mit Hof und Ställen.
-- **Heute:** Polizeiinspektion der Stadt; die Ställe im Hof sind die Fahrzeughalle.
+- **1947 · Die Polizei des Landes:** Das Land übernimmt die Polizei; das Haus bleibt der Stadt. *(Entwurf)*
+- **Heute:** Polizeiinspektion des Landes; die Ställe im Hof sind die Fahrzeughalle. *(Entwurf)*
 
 - **Anlage:** Grundstück **80 × 60 m**: vorn an der Ategnatastraße das Hauptgebäude, dahinter ein Hof mit Fahrzeughalle, ringsum eine Mauer aus grauem Bruchstein mit Torbogen von **6 m** zur Seitenstraße.
 - **Hauptgebäude:** **40 × 14 m**, traufständig zur Achse, symmetrisch, zwei Geschosse und ausgebautes Dach; Sockel **0,6 m**, Erdgeschoss **3,5 m**, Obergeschoss **3,3 m**, Traufhöhe **ca. 7,4 m**, Dach **45°**, Firsthöhe **ca. 14,4 m**.

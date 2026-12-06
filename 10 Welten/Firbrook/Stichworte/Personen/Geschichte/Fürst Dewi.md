@@ -5,8 +5,8 @@ id: FB-P-00077
 welt: "[[Firbrook]]"
 aliases: ["Dewi", "FB-P-00077"]
 zeit: "1632–1968 (Jahreszahlen in den Fundstellen)"
-organisation: []
-quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch"]
+organisation: ["[[Polizeiinspektion]]"]
+quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Fürst Dewi
@@ -21,10 +21,12 @@ Im Frühjahr 1848 sitzt auf der Burg Fürst Dewi aus dem Haus des Eporedorix.
 - Im Frühjahr 1848 sitzt auf der Burg Fürst Dewi aus dem Haus des Eporedorix.
 - Dewi lässt die Burgwache vor dem Tor aufstellen, und als die Menge nicht weicht, wird geschossen.
 - Im Herbst 1848 dankt Dewi ab.
+- 1848 · Die Stadtwache. Im April lässt Fürst Dewi seine Burgwache auf die Bürger schießen; sieben Menschen sterben vor dem Tor.
 
 ## Verbunden mit
-- [[Eporedorix]] · [[Gordon MacQuarrie]]
+- [[Polizeiinspektion]] · [[Eporedorix]] · [[Gordon MacQuarrie]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#3.21 · Bäume und Gärten]]
 - [[Geschichtsbuch#Der Bürgeraufstand (1848)]]
+- [[Organisationsband_Polizei#1848 bis 1947 · Die Stadtwache]]

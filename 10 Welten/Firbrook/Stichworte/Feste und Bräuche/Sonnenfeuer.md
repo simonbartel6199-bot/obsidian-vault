@@ -22,9 +22,9 @@ Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hina
 - In der Wintersonnenwende 858, während auf dem Burghügel das Sonnenfeuer brennt, empfängt Litaviccos den Raben.
 - 540 · Der Kornspeicher: Fürstin Litumara lässt neben der Halle den Kornspeicher mit den drei Schlüsseln bauen; im Winter davor brennt auf der Kuppe das erste Sonnenfeuer.
 - Als eigene Gruppe nimmt man sie wahr, wenn es um die alten Rechte und Bräuche geht, etwa das Sonnenfeuer; im Alltag sind sie längst alle.
+- Nach den Jahren des Raben wird beim Sonnenfeuer zum ersten Mal ein Wergeld bezahlt: ein Preis für ein Leben statt einer Rache.
 - Was das bedeutet: Das Sonnenfeuer brennt bis heute in der längsten Nacht auf der Burg.
 - Der Litumaraplatz, einer der kleinen Plätze im Nordosten, zum Burghügel hin, nach Fürstin Litumara, die 539 das erste Sonnenfeuer entzünden ließ; von hier sieht man das Feuer in der längsten Nacht.
-- Vindoros befestigt den Fluchtplatz auf dem Burghügel und nimmt am Fuß den Zoll; 539 lässt Fürstin Litumara dort das Sonnenfeuer entzünden, 540 den Kornspeicher mit drei Schlüsseln bauen. 1049 nehmen die Normannen den Fürstensitz.
 
 ## Verbunden mit
 - [[Das Sonnenfeuer (539)]] · [[Der Frieden der längsten Nacht (858)]] · [[Burg (Unterstadt)]] · [[Burgweg]] · [[Unterstadt]] · [[Käthe MacDonald]] · [[Chris Tus]] · [[Sandrine Collet]] · [[Mathis Barbier]] · [[Litaviccos]] · [[Fürstin Litumara]] · [[Litumaraplatz]]
@@ -50,6 +50,8 @@ Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hina
   - [[Gesellschaftsstruktur#Die keltischen Familien]]
 - [[Natur-und-Klimaband]]
   - [[Natur-und-Klimaband#2.5 Schutzgebiete]]
+- [[Organisationsband_Polizei]]
+  - [[Organisationsband_Polizei#Um 250 v. Chr. bis 1049 · Säumer, Fürsten und Wergeld]]
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#8 · Wälder und Wiesen]]
 - [[Stadtbuch]]

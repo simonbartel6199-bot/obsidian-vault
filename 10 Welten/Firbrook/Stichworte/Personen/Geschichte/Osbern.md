@@ -5,8 +5,8 @@ id: FB-P-00159
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00159"]
 zeit: "1253–1253 (Jahreszahlen in den Fundstellen)"
-organisation: []
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch"]
+organisation: ["[[Polizeiinspektion]]"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Osbern
@@ -26,11 +26,13 @@ Osbern, der Hauptmann der Burgmannen, beruft sich darauf, dass er die Burg ohneh
 - Osbern wird vom Pferd geholt und gefangen genommen.
 - Herluin handelt den Frieden aus: Der Sieg des Eporedorix bleibt unangetastet, und Osbern kommt frei, wenn er ihm die Treue schwört.
 - Osbern muss ihm als Erster die Treue schwören, auf den Knien, vor den Burgmannen.
+- Von dort aus wachen sie über Markt und Straße, bis ihr Hauptmann Osbern 1253 auf den Totenmatten unterliegt.
 
 ## Verbunden mit
-- [[Herluin]] · [[Fouque]] · [[Eporedorix]]
+- [[Polizeiinspektion]] · [[Herluin]] · [[Fouque]] · [[Eporedorix]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-54 · Roter Turm · A]]
 - [[Gebaeudefuehrer#ST-56 · Monument der Totenmatten · A]]
 - [[Geschichtsbuch#Die Totenmatten (1253)]]
+- [[Organisationsband_Polizei#1049 bis 1290 · Burgmannen und Ordensritter]]

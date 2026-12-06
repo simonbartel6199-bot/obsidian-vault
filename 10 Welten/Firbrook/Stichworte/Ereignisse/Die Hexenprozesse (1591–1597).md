@@ -30,6 +30,8 @@ Die Hexenprozesse: Nach Missernten und Viehsterben werden Frauen aus dem Vorland
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#Die Hexenprozesse (1591–1597)]]
+- [[Organisationsband_Polizei]]
+  - [[Organisationsband_Polizei#1290 bis 1848 · Die Wache des Rats]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#1566 und 1591–1597 · Pest und Hexenprozesse]]
   - [[Viertelband_Nordwest#Die Straßen]]

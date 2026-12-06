@@ -32,6 +32,8 @@ Der Zunftaufstand: Die Zünfte fordern Sitze im Rat; Straßenkämpfe am Markt, v
   - [[Geschichtsbuch#Die Zünfte und der Aufstand (1458 und 1463)]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-19 · Volkshochschule · C]]
+- [[Organisationsband_Polizei]]
+  - [[Organisationsband_Polizei#1290 bis 1848 · Die Wache des Rats]]
 - [[Organisationsband_Stadtverwaltung]]
   - [[Organisationsband_Stadtverwaltung#2 · Geschichte]]
 - [[Viertelband_Altstadt]]

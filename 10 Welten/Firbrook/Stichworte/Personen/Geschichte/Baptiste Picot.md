@@ -4,9 +4,9 @@ dokumentart: abgeleitet
 id: FB-P-00023
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00023"]
-zeit:
-organisation: []
-quelle: ["Geschichtsbuch"]
+zeit: "1817–1817 (Jahreszahlen in den Fundstellen)"
+organisation: ["[[Polizeiinspektion]]"]
+quelle: ["Geschichtsbuch", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Baptiste Picot
@@ -18,9 +18,11 @@ Der Kornhändler Baptiste Picot hat seinen Speicher am Mühlkanal voll, aber er 
 
 ## Stichworte
 - Der Kornhändler Baptiste Picot hat seinen Speicher am Mühlkanal voll, aber er verkauft nicht.
+- 1817 · Der Brotaufstand. Als die Menge den Speicher des Kornhändlers Baptiste Picot am Mühlkanal stürmt, ist die Wache des Rats zu wenige; der Speicher brennt nieder.
 
 ## Verbunden mit
-- [[Mühlkanal]]
+- [[Polizeiinspektion]] · [[Mühlkanal]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Der Brotaufstand (1817)]]
+- [[Organisationsband_Polizei#1290 bis 1848 · Die Wache des Rats]]

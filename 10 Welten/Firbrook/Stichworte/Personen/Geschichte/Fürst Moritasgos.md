@@ -5,8 +5,8 @@ id: FB-P-00084
 welt: "[[Firbrook]]"
 aliases: ["Moritasgos", "FB-P-00084"]
 zeit: "1053–1053 (Jahreszahlen in den Fundstellen)"
-organisation: []
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Ortsnamenregister"]
+organisation: ["[[Polizeiinspektion]]"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Ortsnamenregister"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Fürst Moritasgos
@@ -23,10 +23,11 @@ Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirte
 - Esunertos und neununddreißig seiner Männer werden an den Grenzsteinen auf der Alm gehängt, die einst Moritasgos gesetzt hatte.
 - Grenzsteine des Moritasgos
 - Alm an den Grenzsteinen des Moritasgos, Richtstätte der Aufständischen von 1053
+- Um 700 · Die Grenzsteine. Im Almstreit zwischen Vorland und Kessel setzt sich Fürst Moritasgos allein zwischen die Herden und teilt die Almen mit Grenzsteinen.
 - Unterstand an der Ringstraße; an den Grenzsteinen des Moritasgos
 
 ## Verbunden mit
-- [[Esunertos]] · [[Vorland]] · [[Grenzsteine des Moritasgos (Gebirge)]]
+- [[Polizeiinspektion]] · [[Esunertos]] · [[Vorland]] · [[Grenzsteine des Moritasgos (Gebirge)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-48 · Almhütten · E]]
@@ -34,5 +35,6 @@ Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirte
 - [[Geschichtsbuch#Der verschüttete Pass]]
 - [[Geschichtsbuch#Der Aufstand]]
 - [[Geschichtsbuch#Anhang · Benannte Orte]]
+- [[Organisationsband_Polizei#Um 250 v. Chr. bis 1049 · Säumer, Fürsten und Wergeld]]
 - [[Ortsnamenregister#6 · Hütten]]
 - [[Ortsnamenregister#7 · Historische Orte]]

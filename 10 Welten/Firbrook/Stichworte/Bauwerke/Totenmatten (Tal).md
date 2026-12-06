@@ -39,6 +39,8 @@ Felder zwischen Stadt und Vorland, Schlachtfeld von 1253
   - [[Gebaeudefuehrer#ST-54 · Roter Turm · A]]
   - [[Gebaeudefuehrer#ST-56 · Monument der Totenmatten · A]]
   - [[Gebaeudefuehrer#Abschluss Teil 4]]
+- [[Organisationsband_Polizei]]
+  - [[Organisationsband_Polizei#1049 bis 1290 · Burgmannen und Ordensritter]]
 - [[Ortsband_Neelville]]
   - [[Ortsband_Neelville#1253 und 1388 — Niederlage und Verrat]]
 - [[Ortsnamenregister]]

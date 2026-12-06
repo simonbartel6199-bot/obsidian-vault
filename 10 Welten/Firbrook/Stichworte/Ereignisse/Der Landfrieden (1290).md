@@ -36,6 +36,8 @@ Der Landfrieden: Der Fürst lässt Kelten und Normannen einen Frieden beschwöre
   - [[Buch_der_kleinen_Vereine#Ritterschaft vom Burghügel]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-34 · Burg · G]]
+- [[Organisationsband_Polizei]]
+  - [[Organisationsband_Polizei#1049 bis 1290 · Burgmannen und Ordensritter]]
 - [[Ortsband_Neelville]]
   - [[Ortsband_Neelville#Um 1150 — Das Lehen des Néel]]
 - [[Ortsnamenregister]]

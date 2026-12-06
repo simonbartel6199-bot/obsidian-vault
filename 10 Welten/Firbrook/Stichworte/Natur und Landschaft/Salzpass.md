@@ -61,6 +61,8 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - [[Geschichtsbuch#Der Verrat am Salzpass (1388)]]
   - [[Geschichtsbuch#Die Lawine am Hospiz (1478)]]
   - … und 3 weitere Abschnitte
+- [[Organisationsband_Polizei]]
+  - [[Organisationsband_Polizei#1049 bis 1290 · Burgmannen und Ordensritter]]
 - [[Organisationsband_Stadtwerke]]
   - [[Organisationsband_Stadtwerke#6 · Personal]]
 - [[Stadtband]]

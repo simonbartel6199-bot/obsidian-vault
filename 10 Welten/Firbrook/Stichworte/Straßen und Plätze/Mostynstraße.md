@@ -30,3 +30,5 @@ die Straße an der Polizeiinspektion
   - [[Viertelband_Nord#Der Tag]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
+- [[Organisationsband_Polizei]]
+  - [[Organisationsband_Polizei#1947 bis heute · Die Polizeiinspektion]]
