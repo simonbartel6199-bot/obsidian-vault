@@ -189,7 +189,7 @@ Dazu heizt das Heizkraftwerk den Bahnhof (Gebäudeführer ST-45).
 
 ---
 
-## 7 · Güterverkehr *(Entwurf)*
+## 7 · Güterverkehr
 
 | Feld | Angabe |
 |---|---|
@@ -200,7 +200,7 @@ Dazu heizt das Heizkraftwerk den Bahnhof (Gebäudeführer ST-45).
 | **Straße** | Lastwagen über Bundesstraße, Herluinstraße und Isabeaustraße, nicht durch die Wohnstraßen |
 | **Weiter in die Stadt** | Spedition Lavoie mit Lastwagen und Alke-Transportern |
 
-**Was ins Tal kommt.** Fast alles, was das Tal von außen braucht und nicht über die Pässe kommt, kommt mit der Bahn durch die Engstelle. Auf den Gleisen des Güterbahnhofs stehen Wagen mit Salz, Baustoffen, Holz und Brennstoff für das Heizkraftwerk; dazu kommen Kesselwagen mit Gefahrgut, vor allem Heizöl und Diesel für die Tankstellen des Tals (Viertelband Gartenfeld). Hinaus gehen Holz aus den Sägewerken, Käse von den Höfen und, was das Gewerbe an der Bahn baut.
+**Was ins Tal kommt.** Fast alles, was das Tal von außen braucht und nicht über die Pässe kommt, kommt mit der Bahn durch die Engstelle. Auf den Gleisen des Güterbahnhofs stehen Wagen mit Salz für Läden, Käsereien und Küchen, mit Baustoffen, Holz und Brennstoff für das Heizkraftwerk; dazu kommen Kesselwagen mit Gefahrgut, vor allem Heizöl und Diesel für die Tankstellen des Tals (Viertelband Gartenfeld). Hinaus gehen Holz aus den Sägewerken, Käse von den Höfen und, was das Gewerbe an der Bahn baut.
 
 **Das Krokodil.** Die Güterzüge zieht das Krokodil, eine schwere Elektrolok mit langer Nase vorn und hinten. Es holt die Wagen am Übergabebahnhof im Vorland ab, bringt sie durch die Engstelle auf den Güterbahnhof und fährt sie von dort auf die Anschlussgleise. Abends steht es im Lokschuppen. Die Verkehrsbetriebe fahren den Güterverkehr als eigenen Zweig neben Straßenbahn, Bus, Bahn und Seilbahn.
 

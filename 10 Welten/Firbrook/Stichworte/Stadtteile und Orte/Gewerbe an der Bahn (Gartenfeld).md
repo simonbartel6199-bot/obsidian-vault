@@ -20,6 +20,7 @@ Am Mühlkanal das Kanalviertel mit den Grachten, an der Herluinstraße das Bahnh
 - die Straße im Bogen um das Gewerbe an der Bahn
 - Gewerbe an der Bahn und Güterbahnhof
 - Güterbahnhof und Gewerbe an der Bahn.
+- Der Güterbahnhof misst ca. 430 × 193 m (8,3 ha), mit sechs Rangier- und Abstellgleisen, Freiladegleis mit Ladestraße und Portalkran, Güterschuppen, Wartungshalle für RE und RB und dem Lokschuppen des Krokodils (Ce 6/8), das die Güterzüge der Verkehrsbetriebe zieht; ein zweites Anschlussgleis von ca. 460 m führt ins Gewerbe an der Bahn (Themenband Infrastruktur, Kapitel 7) .
 - Im Gewerbe an der Bahn Lagerhäuser mit Anschlussgleis, Speditionen, eine Radwerkstatt, eine Zimmerei und die Christbaumschmuck-Manufaktur Halvorsen mit Werkstatt und Lager, die gläserne Figuren bläst und bemalt; im Kanalviertel kleine Werkstätten in den Souterrains; im Wohngebiet Werkstätten in den Gartenhäusern.
 
 ## Verbunden mit
