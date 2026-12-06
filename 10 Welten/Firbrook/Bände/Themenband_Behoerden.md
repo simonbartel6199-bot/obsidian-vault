@@ -131,6 +131,4 @@
 | Sozialpsychiatrischer Dienst | Beratung und Hilfe für Menschen in seelischen Krisen und ihre Angehörigen |
 | Amtsärztliche Gutachten | Dienstfähigkeit, Einstellungen, Bescheinigungen |
 
-**Die Einschulungsuntersuchungen** machen die Kinderärzte im Tal.
-
 **Was das bedeutet:** Das Gesundheitsamt sieht man selten; man merkt es, wenn das Wasser sauber ist und im Krankenhaus keine Keime die Station schließen.
