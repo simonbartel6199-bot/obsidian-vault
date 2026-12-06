@@ -133,7 +133,7 @@
 
 **Die Berufsschule.** Sie liegt außerhalb des Tals. Je nach Beruf fahren die Auszubildenden an ihren Schultagen mit dem RE hin und zurück oder haben Blockunterricht über mehrere Wochen.
 
-**Die Pflegeschule am Krankenhaus.** Das Krankenhaus bildet in der Pflege selbst aus: drei Jahre generalistische Pflegeausbildung, ein Kurs je Jahr mit rund 25 Plätzen. Die Schule liegt im zweiten Obergeschoss des Ambulanzpavillons, über den Ambulanzen und neben der Verwaltung; im Übungszimmer stehen Krankenbetten und Puppen. Praxisorte sind die Stationen des Krankenhauses, die beiden Pflegeheime und die ambulante Pflege im Tal.
+**Die Pflegeschule am Krankenhaus.** Das Krankenhaus bildet in der Pflege selbst aus: drei Jahre generalistische Pflegeausbildung, ein Kurs je Jahr mit rund 25 Plätzen, Beginn immer am 1. April. Die Schule liegt im zweiten Obergeschoss des Ambulanzpavillons, über den Ambulanzen und neben der Verwaltung; im Übungszimmer stehen Krankenbetten und Puppen. Praxisorte sind die Stationen des Krankenhauses, die beiden Pflegeheime und die ambulante Pflege im Tal.
 
 **Leitung und Lehrende der Pflegeschule:**
 - **Isolde Trelawny (52), Leiterin der Pflegeschule** — war zwanzig Jahre Pflegerin auf der Intensivstation und hat danach Pflegepädagogik studiert. Begrüßt jeden neuen Kurs in der Rotunde unter den Kränzen und gibt jedem eine Schere mit seinem Namen.
@@ -144,7 +144,7 @@
 
 **Der Rettungsdienst.** Rettungshelfer und Rettungssanitäter lernen an der Rettungsdienstschule und auf der Wache. Notfallsanitäterinnen und Notfallsanitäter lernen drei Jahre an einer Berufsfachschule außerhalb des Tals, auf der Rettungswache am Krankenhaus als Lehrrettungswache und im Krankenhaus (Organisationsband Rettungsdienst). Catrin Lockwood leitet die Auszubildenden auf der Wache an, darunter Ngaio Parata im letzten Ausbildungsjahr.
 
-**Wann es voll ist.** Am ersten September, wenn die neuen Auszubildenden anfangen und der neue Kurs der Pflegeschule in der Rotunde steht. An den Schultagen der Berufsschule ist der erste RE am Morgen voller Auszubildender.
+**Wann es voll ist.** Am 1. April, wenn der neue Kurs der Pflegeschule in der Rotunde steht, und am 1. September, wenn in den Betrieben die neuen Auszubildenden anfangen. An den Schultagen der Berufsschule ist der erste RE am Morgen voller Auszubildender.
 
 ## 5 · Isla-Hochschule
 
