@@ -231,7 +231,7 @@ Die Streifenwagen fahren im Winter mit Winterreifen und haben Schneeketten an Bo
 
 ---
 
-## 6 · Personal *(Entwurf)*
+## 6 · Personal
 
 > **Zuschnitt.** **110** Beschäftigte: **103** Polizeivollzugsbeamtinnen und -beamte und **7** Beschäftigte in der Verwaltung. Rund ein Drittel sind Frauen. Die meisten kommen aus dem Tal; wer von außerhalb kommt, bleibt meist.
 
