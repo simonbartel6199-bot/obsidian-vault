@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Gartenfeld
 - rund 90
-- Stadt ·
+- Stadt
 - beginnt jeden Morgenkreis mit der Gitarre; die Eltern kennen die Lieder auswendig
 
 ## Verbunden mit

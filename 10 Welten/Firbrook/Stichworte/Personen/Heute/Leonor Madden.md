@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Gartenfeld
 - rund 90
-- Stadt ·
+- Stadt
 - hat den Bewegungsraum zur Kletterhalle gemacht; turnt mit, bis sie die Letzte an der Sprossenwand ist
 
 ## Verbunden mit

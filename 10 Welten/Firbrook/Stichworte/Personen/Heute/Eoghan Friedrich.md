@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Gartenfeld
 - rund 90
-- evangelische Gemeinde der Gärtnerkirche ·
+- evangelische Gemeinde der Gärtnerkirche
 - einer der wenigen Männer in einer Kita; baut mit den Großen jedes Frühjahr Seifenkisten
 
 ## Verbunden mit

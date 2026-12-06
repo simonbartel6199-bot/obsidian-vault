@@ -26,24 +26,24 @@
 
 ## 2 · Die Kitas der Stadt *(Entwurf)*
 
-| Kita | Viertel | Plätze | Träger | Leitung | Weitere Benannte |
+| Kita | Viertel | Plätze | Leitung | Weitere Benannte | Träger |
 |---|---|---|---|---|---|
-| **Kita am kleinen Platz** | Altstadt | rund 80 | Stadt | Luisa McDougall (36) | |
-| **Kita Sonnenblumenstraße**, Sonnenblumenstraße 54 | Gartenfeld | rund 90 | Stadt | Gaëlle Whelan (33) | |
-| **Kita Kartoffelstraße**, Kartoffelstraße 36 | Gartenfeld | rund 90 | Stadt | Rivka Comeau (33) | |
-| **Kita der Gärtnerkirche**, Möhrenstraße 144 | Gartenfeld | rund 90 | evangelische Gemeinde der Gärtnerkirche | Eoghan Friedrich (35) | |
-| **Kita Rhabarberweg**, Rhabarberweg 5 | Gartenfeld | rund 90 | Stadt | Eshe Graham (30) | |
-| **Kita Spargelstraße**, Spargelstraße 7 | Gartenfeld | rund 90 | Stadt | Hope Maddox (30) | |
-| **Kita Erdbeerstraße**, Erdbeerstraße 135 | Gartenfeld | rund 90 | Stadt | Leonor Madden (28) | |
-| **Kita am Feldrand**, Kartoffelstraße 86 | Gartenfeld | rund 90 | Stadt | Asaf McMillan (35) | Amara Traoré (24), Erzieherin |
-| **Kita der Freien evangelischen Gemeinde**, Groppenstraße 81 | Fischerwiek | rund 100 | Freie evangelische Gemeinde | Morgane O'Connor (33) | Nele Vasseur (35), Cordelia Johansson (34), Erzieherinnen |
-| **Kita Äschenweg**, Äschenweg 28 | Fischerwiek | rund 100 | Stadt | Lara MacIntyre (28) | |
-| **Kita im Süden**, Ó-Riain-Straße 4 | Unterstadt | rund 90 | Stadt | Valentine Powys (30) | |
-| **Kita im Osten**, Gobannitiosstraße 58 | Unterstadt | rund 90 | Stadt | Janto Girard (31) | Imke Rowlands (42), Erzieherin |
-| **Kita im Norden**, Étiennestraße 76 | Klosterbrunn | rund 90 | Stadt | Dearbhla Alexiou (36) | Vicky Oldroyd (47), Erzieherin |
-| **Kita im Westen**, Fenchelweg 26 | Klosterbrunn | rund 90 | Stadt | Joy Bérubé (30) | |
-| **Kita Bjarnasonweg**, Bjarnasonweg 39 | Kirchacker | rund 60 | Stadt | Arran Klee (31) | |
-| **Kita im Fachwerk**, Atepomarosstraße 44 | Kirchacker | rund 60 | Stadt | Lea Patenaude (28) | Andréanne Pelletier (30), Erzieherin |
+| **Kita am kleinen Platz** | Altstadt | rund 80 | Luisa McDougall (36) | | Stadt |
+| **Kita Sonnenblumenstraße**, Sonnenblumenstraße 54 | Gartenfeld | rund 90 | Gaëlle Whelan (33) | | Stadt |
+| **Kita Kartoffelstraße**, Kartoffelstraße 36 | Gartenfeld | rund 90 | Rivka Comeau (33) | | Stadt |
+| **Kita der Gärtnerkirche**, Möhrenstraße 144 | Gartenfeld | rund 90 | Eoghan Friedrich (35) | | evangelische Gemeinde der Gärtnerkirche |
+| **Kita Rhabarberweg**, Rhabarberweg 5 | Gartenfeld | rund 90 | Eshe Graham (30) | | Stadt |
+| **Kita Spargelstraße**, Spargelstraße 7 | Gartenfeld | rund 90 | Hope Maddox (30) | | Stadt |
+| **Kita Erdbeerstraße**, Erdbeerstraße 135 | Gartenfeld | rund 90 | Leonor Madden (28) | | Stadt |
+| **Kita am Feldrand**, Kartoffelstraße 86 | Gartenfeld | rund 90 | Asaf McMillan (35) | Amara Traoré (24), Erzieherin | Stadt |
+| **Kita der Freien evangelischen Gemeinde**, Groppenstraße 81 | Fischerwiek | rund 100 | Morgane O'Connor (33) | Nele Vasseur (35), Cordelia Johansson (34), Erzieherinnen | Freie evangelische Gemeinde |
+| **Kita Äschenweg**, Äschenweg 28 | Fischerwiek | rund 100 | Lara MacIntyre (28) | | Stadt |
+| **Kita im Süden**, Ó-Riain-Straße 4 | Unterstadt | rund 90 | Valentine Powys (30) | | Stadt |
+| **Kita im Osten**, Gobannitiosstraße 58 | Unterstadt | rund 90 | Janto Girard (31) | Imke Rowlands (42), Erzieherin | Stadt |
+| **Kita im Norden**, Étiennestraße 76 | Klosterbrunn | rund 90 | Dearbhla Alexiou (36) | Vicky Oldroyd (47), Erzieherin | Stadt |
+| **Kita im Westen**, Fenchelweg 26 | Klosterbrunn | rund 90 | Joy Bérubé (30) | | Stadt |
+| **Kita Bjarnasonweg**, Bjarnasonweg 39 | Kirchacker | rund 60 | Arran Klee (31) | | Stadt |
+| **Kita im Fachwerk**, Atepomarosstraße 44 | Kirchacker | rund 60 | Lea Patenaude (28) | Andréanne Pelletier (30), Erzieherin | Stadt |
 
 **Die Leitungen**
 

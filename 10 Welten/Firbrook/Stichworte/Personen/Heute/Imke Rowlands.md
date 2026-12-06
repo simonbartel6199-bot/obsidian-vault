@@ -22,8 +22,8 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bringt im Advent die Kita zum Laternenzug, auch wenn die Kleinsten nur bis zur zweiten Kehre kommen
 - Unterstadt
 - rund 90
-- Stadt
 - Janto Girard (31)
+- Stadt
 
 ## Verbunden mit
 - [[Unterstadt]] · [[Gavin Hartley]] · [[Gobannitiosstraße]] · [[Janto Girard]]

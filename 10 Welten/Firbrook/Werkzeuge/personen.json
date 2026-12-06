@@ -14775,7 +14775,7 @@
   "name": "Luisa McDougall",
   "alter": 36,
   "rolle": "Kita am kleinen Platz",
-  "text": "Altstadt · rund 80 · Stadt · ",
+  "text": "Altstadt · rund 80 ·  · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -14789,7 +14789,7 @@
   "name": "Gaëlle Whelan",
   "alter": 33,
   "rolle": "Kita Sonnenblumenstraße, Sonnenblumenstraße 54",
-  "text": "Gartenfeld · rund 90 · Stadt · ",
+  "text": "Gartenfeld · rund 90 ·  · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -14803,7 +14803,7 @@
   "name": "Rivka Comeau",
   "alter": 33,
   "rolle": "Kita Kartoffelstraße, Kartoffelstraße 36",
-  "text": "Gartenfeld · rund 90 · Stadt · ",
+  "text": "Gartenfeld · rund 90 ·  · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -14817,7 +14817,7 @@
   "name": "Eoghan Friedrich",
   "alter": 35,
   "rolle": "Kita der Gärtnerkirche, Möhrenstraße 144",
-  "text": "Gartenfeld · rund 90 · evangelische Gemeinde der Gärtnerkirche · ",
+  "text": "Gartenfeld · rund 90 ·  · evangelische Gemeinde der Gärtnerkirche",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -14831,7 +14831,7 @@
   "name": "Eshe Graham",
   "alter": 30,
   "rolle": "Kita Rhabarberweg, Rhabarberweg 5",
-  "text": "Gartenfeld · rund 90 · Stadt · ",
+  "text": "Gartenfeld · rund 90 ·  · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -14845,7 +14845,7 @@
   "name": "Hope Maddox",
   "alter": 30,
   "rolle": "Kita Spargelstraße, Spargelstraße 7",
-  "text": "Gartenfeld · rund 90 · Stadt · ",
+  "text": "Gartenfeld · rund 90 ·  · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -14859,7 +14859,7 @@
   "name": "Leonor Madden",
   "alter": 28,
   "rolle": "Kita Erdbeerstraße, Erdbeerstraße 135",
-  "text": "Gartenfeld · rund 90 · Stadt · ",
+  "text": "Gartenfeld · rund 90 ·  · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -14873,7 +14873,7 @@
   "name": "Asaf McMillan",
   "alter": 35,
   "rolle": "Kita am Feldrand, Kartoffelstraße 86",
-  "text": "Gartenfeld · rund 90 · Stadt · Amara Traoré (24), Erzieherin",
+  "text": "Gartenfeld · rund 90 · Amara Traoré (24), Erzieherin · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -14887,7 +14887,7 @@
   "name": "Amara Traoré",
   "alter": 24,
   "rolle": "Kita am Feldrand, Kartoffelstraße 86",
-  "text": "Gartenfeld · rund 90 · Stadt · Asaf McMillan (35)",
+  "text": "Gartenfeld · rund 90 · Asaf McMillan (35) · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -14901,7 +14901,7 @@
   "name": "Morgane O'Connor",
   "alter": 33,
   "rolle": "Kita der Freien evangelischen Gemeinde, Groppenstraße 81",
-  "text": "Fischerwiek · rund 100 · Freie evangelische Gemeinde · Nele Vasseur (35), Cordelia Johansson (34), Erzieherinnen",
+  "text": "Fischerwiek · rund 100 · Nele Vasseur (35), Cordelia Johansson (34), Erzieherinnen · Freie evangelische Gemeinde",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -14915,7 +14915,7 @@
   "name": "Nele Vasseur",
   "alter": 35,
   "rolle": "Kita der Freien evangelischen Gemeinde, Groppenstraße 81",
-  "text": "Fischerwiek · rund 100 · Freie evangelische Gemeinde · Morgane O'Connor (33)",
+  "text": "Fischerwiek · rund 100 · Morgane O'Connor (33) · Freie evangelische Gemeinde",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -14929,7 +14929,7 @@
   "name": "Cordelia Johansson",
   "alter": 34,
   "rolle": "Kita der Freien evangelischen Gemeinde, Groppenstraße 81",
-  "text": "Fischerwiek · rund 100 · Freie evangelische Gemeinde · Morgane O'Connor (33)",
+  "text": "Fischerwiek · rund 100 · Morgane O'Connor (33) · Freie evangelische Gemeinde",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -14943,7 +14943,7 @@
   "name": "Lara MacIntyre",
   "alter": 28,
   "rolle": "Kita Äschenweg, Äschenweg 28",
-  "text": "Fischerwiek · rund 100 · Stadt · ",
+  "text": "Fischerwiek · rund 100 ·  · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -14957,7 +14957,7 @@
   "name": "Valentine Powys",
   "alter": 30,
   "rolle": "Kita im Süden, Ó-Riain-Straße 4",
-  "text": "Unterstadt · rund 90 · Stadt · ",
+  "text": "Unterstadt · rund 90 ·  · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -14971,7 +14971,7 @@
   "name": "Janto Girard",
   "alter": 31,
   "rolle": "Kita im Osten, Gobannitiosstraße 58",
-  "text": "Unterstadt · rund 90 · Stadt · Imke Rowlands (42), Erzieherin",
+  "text": "Unterstadt · rund 90 · Imke Rowlands (42), Erzieherin · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -14985,7 +14985,7 @@
   "name": "Imke Rowlands",
   "alter": 42,
   "rolle": "Kita im Osten, Gobannitiosstraße 58",
-  "text": "Unterstadt · rund 90 · Stadt · Janto Girard (31)",
+  "text": "Unterstadt · rund 90 · Janto Girard (31) · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -14999,7 +14999,7 @@
   "name": "Dearbhla Alexiou",
   "alter": 36,
   "rolle": "Kita im Norden, Étiennestraße 76",
-  "text": "Klosterbrunn · rund 90 · Stadt · Vicky Oldroyd (47), Erzieherin",
+  "text": "Klosterbrunn · rund 90 · Vicky Oldroyd (47), Erzieherin · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -15013,7 +15013,7 @@
   "name": "Vicky Oldroyd",
   "alter": 47,
   "rolle": "Kita im Norden, Étiennestraße 76",
-  "text": "Klosterbrunn · rund 90 · Stadt · Dearbhla Alexiou (36)",
+  "text": "Klosterbrunn · rund 90 · Dearbhla Alexiou (36) · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -15027,7 +15027,7 @@
   "name": "Joy Bérubé",
   "alter": 30,
   "rolle": "Kita im Westen, Fenchelweg 26",
-  "text": "Klosterbrunn · rund 90 · Stadt · ",
+  "text": "Klosterbrunn · rund 90 ·  · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -15041,7 +15041,7 @@
   "name": "Arran Klee",
   "alter": 31,
   "rolle": "Kita Bjarnasonweg, Bjarnasonweg 39",
-  "text": "Kirchacker · rund 60 · Stadt · ",
+  "text": "Kirchacker · rund 60 ·  · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -15055,7 +15055,7 @@
   "name": "Lea Patenaude",
   "alter": 28,
   "rolle": "Kita im Fachwerk, Atepomarosstraße 44",
-  "text": "Kirchacker · rund 60 · Stadt · Andréanne Pelletier (30), Erzieherin",
+  "text": "Kirchacker · rund 60 · Andréanne Pelletier (30), Erzieherin · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [
@@ -15069,7 +15069,7 @@
   "name": "Andréanne Pelletier",
   "alter": 30,
   "rolle": "Kita im Fachwerk, Atepomarosstraße 44",
-  "text": "Kirchacker · rund 60 · Stadt · Lea Patenaude (28)",
+  "text": "Kirchacker · rund 60 · Lea Patenaude (28) · Stadt",
   "band": "Themenband_Kitas",
   "abschnitt": "2 · Die Kitas der Stadt *(Entwurf)*",
   "kopf": [

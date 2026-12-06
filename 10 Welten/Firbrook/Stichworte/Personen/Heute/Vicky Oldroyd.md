@@ -22,8 +22,8 @@ tags: [firbrook, stichwort, person, entwurf]
 - Backt im Advent mit der Kita Plätzchen für die Klosterstube
 - Klosterbrunn
 - rund 90
-- Stadt
 - Dearbhla Alexiou (36)
+- Stadt
 
 ## Verbunden mit
 - [[Klosterbrunn]] · [[Étiennestraße]] · [[Dearbhla Alexiou]]

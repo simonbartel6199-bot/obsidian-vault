@@ -22,8 +22,8 @@ tags: [firbrook, stichwort, person, entwurf]
 - Übt im Advent mit den Großen das Luciafest und näht die weißen Gewänder selbst
 - Fischerwiek
 - rund 100
-- Freie evangelische Gemeinde
 - Morgane O'Connor (33)
+- Freie evangelische Gemeinde
 
 ## Verbunden mit
 - [[Fischerwiek]] · [[Annette Coates]] · [[Bunte Reihe (Fischerwiek)]] · [[Morgane O'Connor]] · [[Luciafest in der Fischerwiek]]

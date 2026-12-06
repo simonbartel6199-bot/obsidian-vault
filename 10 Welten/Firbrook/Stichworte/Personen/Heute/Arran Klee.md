@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Kirchacker
 - rund 60
-- Stadt ·
+- Stadt
 - war selbst als Kind in der Kita, die er jetzt leitet
 
 ## Verbunden mit

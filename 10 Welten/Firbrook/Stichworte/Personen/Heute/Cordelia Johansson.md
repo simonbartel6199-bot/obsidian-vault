@@ -21,8 +21,8 @@ tags: [firbrook, stichwort, person, entwurf]
 - Erzieherin in der Kita der Gemeinde; lädt freitags zum Familienabend mit Liedern und Suppe, zu dem die Eltern genauso kommen wie die Kinder
 - Fischerwiek
 - rund 100
-- Freie evangelische Gemeinde
 - Morgane O'Connor (33)
+- Freie evangelische Gemeinde
 
 ## Verbunden mit
 - [[Fischerwiek]] · [[Morgane O'Connor]]

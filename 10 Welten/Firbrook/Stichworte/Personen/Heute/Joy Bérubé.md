@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Klosterbrunn
 - rund 90
-- Stadt ·
+- Stadt
 - öffnet schon um sechs, damit die Pflegekräfte aus dem Krankenhaus zur Frühschicht können
 
 ## Verbunden mit

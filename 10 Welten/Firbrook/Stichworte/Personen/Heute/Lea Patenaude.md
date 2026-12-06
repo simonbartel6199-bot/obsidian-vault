@@ -20,8 +20,8 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Kirchacker
 - rund 60
-- Stadt
 - Andréanne Pelletier (30), Erzieherin
+- Stadt
 - fährt einmal im Monat mit den Großen in der Straßenbahn zum Hauptplatz an Grahams Brunnen
 
 ## Verbunden mit

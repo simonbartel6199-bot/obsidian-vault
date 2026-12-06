@@ -22,8 +22,8 @@ tags: [firbrook, stichwort, person, entwurf]
 - Die Kinder nennen sie „die mit den Liedern“, weil sie für jeden Weg ein Lied hat
 - Gartenfeld
 - rund 90
-- Stadt
 - Asaf McMillan (35)
+- Stadt
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Finola MacLean]] · [[Wohngebiet am Rand (Gartenfeld)]] · [[Asaf McMillan]]

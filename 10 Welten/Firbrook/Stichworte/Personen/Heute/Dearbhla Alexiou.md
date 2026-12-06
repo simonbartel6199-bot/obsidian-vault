@@ -20,8 +20,8 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Klosterbrunn
 - rund 90
-- Stadt
 - Vicky Oldroyd (47), Erzieherin
+- Stadt
 - bringt den Kindern bei, die Glocken des Klosters am Klang zu unterscheiden
 
 ## Verbunden mit

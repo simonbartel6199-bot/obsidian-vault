@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Gartenfeld
 - rund 90
-- Stadt ·
+- Stadt
 - jüngste Leiterin in Gartenfeld; hat eine Bücherecke mit Bilderbüchern in allen Sprachen der Kinder eingerichtet
 
 ## Verbunden mit

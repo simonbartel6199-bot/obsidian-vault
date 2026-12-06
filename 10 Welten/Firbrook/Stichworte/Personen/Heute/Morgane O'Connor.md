@@ -20,8 +20,8 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Fischerwiek
 - rund 100
-- Freie evangelische Gemeinde
 - Nele Vasseur (35), Cordelia Johansson (34), Erzieherinnen
+- Freie evangelische Gemeinde
 - geht mit den Kindern zu den Fischerbooten und lässt sie die Netze anfassen
 
 ## Verbunden mit

@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Gartenfeld
 - rund 90
-- Stadt ·
+- Stadt
 - spricht vier Sprachen, weil im Bahnhofsviertel viele Familien neu ankommen; führt ein Begrüßungsbuch, in das jedes neue Kind sein Bild malt
 
 ## Verbunden mit

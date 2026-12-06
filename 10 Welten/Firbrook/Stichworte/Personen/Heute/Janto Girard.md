@@ -20,8 +20,8 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Unterstadt
 - rund 90
-- Stadt
 - Imke Rowlands (42), Erzieherin
+- Stadt
 - spielt jeden Mittag mit den Großen Fußball auf der Wiese hinter der Kita
 
 ## Verbunden mit

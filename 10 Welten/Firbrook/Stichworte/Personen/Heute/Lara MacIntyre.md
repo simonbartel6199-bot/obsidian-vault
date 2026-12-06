@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Fischerwiek
 - rund 100
-- Stadt ·
+- Stadt
 - leitet die Kita erst seit einem Jahr; hat zum ersten Mal alle Eltern zum Laternenbasteln eingeladen, und alle kamen
 
 ## Verbunden mit

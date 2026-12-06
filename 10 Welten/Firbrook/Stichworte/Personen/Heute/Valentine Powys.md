@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Unterstadt
 - rund 90
-- Stadt ·
+- Stadt
 - geht mit den Kindern zur Schmiede und lässt sie zusehen, wie Hufeisen entstehen
 
 ## Verbunden mit

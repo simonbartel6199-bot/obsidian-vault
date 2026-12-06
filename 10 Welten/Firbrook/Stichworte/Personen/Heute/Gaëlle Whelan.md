@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Gartenfeld
 - rund 90
-- Stadt ·
+- Stadt
 - hat den Hof der Kita in Beete geteilt, jedes Kind hat eines; im Herbst gibt es Suppe aus der eigenen Ernte
 
 ## Verbunden mit

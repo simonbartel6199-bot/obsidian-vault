@@ -20,8 +20,8 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Gartenfeld
 - rund 90
-- Stadt
 - Amara Traoré (24), Erzieherin
+- Stadt
 - geht mit den Großen an den Kanal und zählt die Enten; das Ergebnis hängt an der Tür
 
 ## Verbunden mit

@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Altstadt
 - rund 80
-- Stadt ·
+- Stadt
 - kennt jede Ladeninhaberin am Platz; im Advent hängen die Kinder ihre Sterne in die Schaufenster ringsum
 
 ## Verbunden mit

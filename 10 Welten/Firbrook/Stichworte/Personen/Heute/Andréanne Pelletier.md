@@ -21,8 +21,8 @@ tags: [firbrook, stichwort, person, entwurf]
 - leitet die Gruppe der Großen und geht mit ihnen jeden Freitag auf die Festwiese, bei jedem Wetter
 - Kirchacker
 - rund 60
-- Stadt
 - Lea Patenaude (28)
+- Stadt
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Ilka Vaughan]] · [[Marga Albrecht]] · [[Marion Bonnet]] · [[Atepomarosstraße]] · [[Lea Patenaude]]
