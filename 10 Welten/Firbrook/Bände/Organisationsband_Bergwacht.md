@@ -350,7 +350,7 @@ Von rund fünf neuen Anwärtern im Jahr werden drei bis vier Einsatzkräfte. Wer
 
 ---
 
-## 9 · Abläufe *(Entwurf)*
+## 9 · Abläufe
 
 > **Zuschnitt.** Notrufe gehen über die 112 bei der Leitstelle ein; sie alarmiert die Bergwacht über Funkmeldeempfänger. Im Winter ist die Bergwacht schon am Berg, wenn es passiert; im Sommer kommt sie von der Arbeit.
 
