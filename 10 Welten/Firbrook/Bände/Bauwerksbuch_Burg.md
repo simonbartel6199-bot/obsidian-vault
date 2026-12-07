@@ -426,7 +426,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 
 **Glockenstube, 13,5–16 m.** Ein Raum von **9,6 × 11,6 m** unter dem offenen Dachstuhl.
 - **Schallarkaden:** auf jeder Seite eine spitzbogige Öffnung mit hölzernen Schallläden.
-- **Glocke:** Ø **1,1 m**, aus Bronze, mit einem Fries aus Weinranken und der Inschrift „VIVOS VOCO · MORTUOS PLANGO · FULGURA FRANGO · RHIANNON ME FIERI FECIT“ (Die Lebenden rufe ich, die Toten beklage ich, die Blitze breche ich; Rhiannon ließ mich machen) *(Entwurf)*, in einem Glockenstuhl aus Eiche; sie schlägt die Stunden zur Uhr und läutet zu Hochzeiten.
+- **Glocke:** Ø **1,1 m**, aus Bronze, mit einem Fries aus Weinranken und der Inschrift „VIVOS VOCO · MORTUOS PLANGO · FULGURA FRANGO · RHIANNON ME FIERI FECIT“ (Die Lebenden rufe ich, die Toten beklage ich, die Blitze breche ich; Rhiannon ließ mich machen), in einem Glockenstuhl aus Eiche; sie schlägt die Stunden zur Uhr und läutet zu Hochzeiten.
 - Nur mit der Führung zu betreten.
 
 **Wege.** Besucher gehen durch die Durchfahrt in den Vorburghof. Die Führung steigt über die Wendeltreppe in Uhrstube und Türmerstube und über die Mauertreppe wieder hinab; beide Treppen führen in jedem Geschoss ins Freie.
@@ -435,7 +435,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 
 *Plan: `Burg_Detail_04_Burgschenke.svg`, **1 : 50**, Keller, Erdgeschoss, Obergeschoss, Dach. Die Längsachse läuft von Nordosten nach Südwesten; der Vorburghof liegt an der Langseite im Nordwesten, die innere Mauer im Südosten. Gaststube und Saal liegen im Nordosten zur Kernburg, Küche, Nebenräume und Terrasse im Südwesten zum Vorburgtor und zur Stadt. Im Plan liegt Nordnordost rechts und der Vorburghof oben.*
 
-**Das Haus.** **32 × 12 m**, Traufe **8 m**, First **ca. 15 m**. Ein spätgotisches Wirtshaus der Burg, unten aus Stein, oben aus Fachwerk. Das Erdgeschoss ist aus grauem Kalkstein mit Ecken, Gewänden und Gesimsen aus warmgelbem Sandstein. Das Obergeschoss kragt auf geschnitzten Knaggen um **ca. 0,4 m** vor, das Fachwerk aus Eiche ist ochsenblutrot mit weißen Gefachen: Mannfiguren an den Bundpfosten, Andreaskreuze und geschweifte Streben unter den Fenstern, Fächerrosetten in den Brüstungen, auf dem Schwellbalken zwischen Taubändern die geschnitzte Inschrift „Kehr ein, trink aus und find nach Haus“ *(Entwurf)*. Satteldach aus Schiefer in altdeutscher Deckung, **ca. 49°**, mit **sechs** Schleppgauben, auf beiden Giebeln ein Krüppelwalm und eine vergoldete Wetterfahne mit einem Krug.
+**Das Haus.** **32 × 12 m**, Traufe **8 m**, First **ca. 15 m**. Ein spätgotisches Wirtshaus der Burg, unten aus Stein, oben aus Fachwerk. Das Erdgeschoss ist aus grauem Kalkstein mit Ecken, Gewänden und Gesimsen aus warmgelbem Sandstein. Das Obergeschoss kragt auf geschnitzten Knaggen um **ca. 0,4 m** vor, das Fachwerk aus Eiche ist ochsenblutrot mit weißen Gefachen: Mannfiguren an den Bundpfosten, Andreaskreuze und geschweifte Streben unter den Fenstern, Fächerrosetten in den Brüstungen, auf dem Schwellbalken zwischen Taubändern die geschnitzte Inschrift „Kehr ein, trink aus und find nach Haus“. Satteldach aus Schiefer in altdeutscher Deckung, **ca. 49°**, mit **sechs** Schleppgauben, auf beiden Giebeln ein Krüppelwalm und eine vergoldete Wetterfahne mit einem Krug.
 
 **Zum Vorburghof.** Der Eingang sitzt in einem Spitzbogenportal mit **zwei** Kehlen, darüber ein Wirtshausschild an einem geschmiedeten Ausleger aus Rankenwerk mit vergoldetem Krug und Weinlaub. Die Tür aus Eiche ist zweiflügelig, mit Rautenaufdoppelung, Ziernägeln und einem Klopfring in einem Löwenmaul. Über dem Eingang tritt im Obergeschoss der Erker des Saals auf **zwei** Kragsteinen mit Fratzen vor. Neben der Tür eine steinerne Sitzbank und **zwei** Laternen an Wandarmen.
 
@@ -557,7 +557,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 - **Pfeiler:** **sechs** Pfeiler aus warmgelbem Sandstein mit Fialen und Krabben, dazwischen Spitzbögen. An **vier** Seiten Brüstungen mit Fischblasenmaßwerk, **zwei** Seiten gegenüber offen als Zugang.
 - **Gewölbe:** ein Sterngewölbe mit **sechs** Rippen, der Schlussstein mit dem Wappenlöwen, die Kappen mit Ranken bemalt.
 - **Haube:** sechseckiger Spitzhelm aus Schiefer bis **ca. 7,5 m**, Knauf und vergoldete Wetterfahne mit einem Eimer.
-- **Brunnenkranz:** Ø **2,4 m**, aus Sandstein, mit Wappen und dem eingehauenen Spruch „QUI BIBIT HINC MEMOR SIT FONTIS“ (Wer hier trinkt, denke an die Quelle) *(Entwurf)*; darüber ein geschmiedetes Gitter mit Ranken.
+- **Brunnenkranz:** Ø **2,4 m**, aus Sandstein, mit Wappen und dem eingehauenen Spruch „QUI BIBIT HINC MEMOR SIT FONTIS“ (Wer hier trinkt, denke an die Quelle); darüber ein geschmiedetes Gitter mit Ranken.
 - **Schacht:** Ø **1,6 m**, **ca. 90 m** in den Kalk geschlagen, mit Quadern ausgekleidet.
 - **Haspel:** aus Eiche quer über dem Schacht, mit einem Speichenrad von Ø **2,4 m**, eiserner Kette und **zwei** Eimern aus Eiche mit Eisenreifen.
 - **Licht:** eine Laterne an einer Kette, die die Führer in den Schacht hinablassen, damit man die Tiefe sieht.
@@ -619,7 +619,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 
 | Bauteil | Ausführung |
 |---|---|
-| Boden | Sandsteinplatten, in der Mitte das Angstloch unter einem Gitter aus Bronze, um das der Spruch „HIC DESCENDIT QUI FIDEM FREGIT“ (Hier steigt hinab, wer die Treue brach) läuft *(Entwurf)*; daneben eiserne Ringe im Stein |
+| Boden | Sandsteinplatten, in der Mitte das Angstloch unter einem Gitter aus Bronze, um das der Spruch „HIC DESCENDIT QUI FIDEM FREGIT“ (Hier steigt hinab, wer die Treue brach) läuft; daneben eiserne Ringe im Stein |
 | Wände | Kalkputz mit Gerichtsmalerei: an der Südwestwand das Jüngste Gericht mit Christus als Weltenrichter, an der Nordostwand die Gerechtigkeit mit Schwert und Waage und das Urteil Salomons, an den übrigen Wänden Rankenbänder und ein Spruchband in gotischen Buchstaben |
 | Decke | Balkendecke aus Eiche auf einem Unterzug und Kragsteinen mit Fratzen, die Balken schwarz und rot gefasst |
 | Einrichtung | Richtertisch aus Eiche mit Gerichtsstab, Richtschwert und Gerichtsbuch, dahinter die Richterbank; Pranger mit Halseisen, Halsgeige für **zwei**, Schandmasken, Schandmantel, Streckleiter; in Vitrinen aus Eiche Daumenschrauben, Spanischer Stiefel, Ketten, Fußfesseln und Urfehdebriefe; die Tafel zur „Eisernen Jungfrau“ |
@@ -698,7 +698,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 
 **Der Turm.** **14 × 12 m**, Stein bis **24 m**, darüber **zwei** Geschosse Fachwerk bis zur Traufe auf **30 m**, First **ca. 40,5 m**. Ein spätgotischer Wohnturm, das Haus des Osbern, mit dem Rittersaal als ihrem Festraum.
 - **Stein:** grauer Kalkbruchstein in Lagen, die Ecken aus Quadern mit Randschlag. Gewände, Gesimse und Kragsteine aus warmgelbem Sandstein, ocker und rot gefasst, die Fugen mit weißem Fugenstrich. Über dem Rittersaal läuft ein Gurtgesims mit Kehle.
-- **Fachwerk:** Eiche, ochsenblutrot mit weißen Gefachen. Jedes Geschoss kragt auf geschnitzten Knaggen mit Köpfen um **0,4 m** vor, an der Hofseite, der Ostsüdostseite und am Südsüdwestgiebel. Mannfiguren an den Eck- und Bundpfosten, Andreaskreuze und Feuerböcke in den Brüstungen, geschweifte Fußstreben. Auf den Schwellen Taustäbe und die geschnitzte Inschrift „Gefangen hab ich Treu geschworn und hab sie seither nie verlorn · Osbern 1253“ *(Entwurf)*.
+- **Fachwerk:** Eiche, ochsenblutrot mit weißen Gefachen. Jedes Geschoss kragt auf geschnitzten Knaggen mit Köpfen um **0,4 m** vor, an der Hofseite, der Ostsüdostseite und am Südsüdwestgiebel. Mannfiguren an den Eck- und Bundpfosten, Andreaskreuze und Feuerböcke in den Brüstungen, geschweifte Fußstreben. Auf den Schwellen Taustäbe und die geschnitzte Inschrift „Gefangen hab ich Treu geschworn und hab sie seither nie verlorn · Osbern 1253“.
 - **Treppengiebel (Nordnordost):** Die Giebelwand zur Kapelle bleibt Stein bis in die Spitze, als einzige Seite des Turms. **Sieben** Stufen je Seite mit Abdeckplatten aus Sandstein, auf jeder Stufe eine kleine Spitzbogenblende und eine Kugel. Auf der Spitze eine Kreuzblume. Im Giebeldreieck **zwei** gekuppelte Fenster und darüber ein Wappenstein der Familie *(offen)*.
 - **Südsüdwestgiebel:** ein Fachwerkgiebel mit Feuerböcken und einem geschnitzten Windbrett. Daneben steigt der Schornstein aus Sandstein über den First.
 - **Dach:** Satteldach aus Schiefer in altdeutscher Deckung, **ca. 59°**, je Seite **zwei** Schleppgauben mit Schieferhäubchen. Ein Firstkamm aus Blei und eine vergoldete Wetterfahne mit einem Ritterhelm.
@@ -795,14 +795,14 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 
 **Der Turm.** **13 × 11 m**, Stein bis **28 m**, darüber **zwei** Geschosse Fachwerk bis zur Traufe auf **34 m**, First **ca. 44 m**. Er ist der höchste und schlankste der Wohntürme, das Haus einer Familie mit Frauen- und Kinderräumen *(offen)*. Über dem Hof zeigt er drei Erker übereinander, dazu zwei bunte Fachwerkgiebel.
 - **Stein:** grauer Kalkbruchstein in Lagen mit Eckquadern, Gewände und Gesimse aus warmgelbem Sandstein, ocker und rot gefasst. Über jedem zweiten Geschoss ein Gurtgesims.
-- **Fachwerk:** Eiche, ochsenblutrot mit weißen Gefachen. Jedes Geschoss kragt auf allen **vier** Seiten auf geschnitzten Knaggen um **0,4 m** vor. Mannfiguren an den Ecken, Feuerböcke und Andreaskreuze in den Brüstungen, auf den Schwellen Taustäbe und die Inschrift „Die Brücke trägt den, der sie ehrt“ *(Entwurf)*.
+- **Fachwerk:** Eiche, ochsenblutrot mit weißen Gefachen. Jedes Geschoss kragt auf allen **vier** Seiten auf geschnitzten Knaggen um **0,4 m** vor. Mannfiguren an den Ecken, Feuerböcke und Andreaskreuze in den Brüstungen, auf den Schwellen Taustäbe und die Inschrift „Die Brücke trägt den, der sie ehrt“.
 - **Fachwerkgiebel:** Beide Giebel sind aus Fachwerk bis in die Spitze. Ihre Brüstungsfelder tragen geschnitzte Fächerrosetten in **drei** Reihen, farbig gefasst in Rot, Grün und Gold, mit Windbrettern und geschnitzten Giebelbalken. Am Südwestgiebel, zum Bergfried, sind sie am reichsten; der Nordostgiebel zur Kapelle trägt dazu Feuerböcke.
 - **Dach:** Satteldach aus Schiefer in altdeutscher Deckung, **ca. 60°**, je Seite **zwei** Schleppgauben mit Schieferhäubchen. Ein Firstkamm aus Blei und eine vergoldete Wetterfahne mit einem Storch. Der Schornstein aus Sandstein steigt an der Südostseite über das Dach.
 
 **Die drei Kastenerker (Nordwest, zum Hof).** Über der Mitte der Hofseite stehen von **12 bis 24 m** **drei** Kastenerker übereinander, einer je Geschoss.
 - **Maße:** je **4,0 m** breit und **1,0 m** tief.
 - **Bau:** Fachwerk aus Eiche, ochsenblutrot mit weißen Gefachen. Der unterste ruht auf **drei** Kragsteinen aus Sandstein mit Fratzen, die oberen auf geschnitzten Knaggen.
-- **Fenster:** in jedem Erker an der Front **drei** Fenster mit Butzenscheiben, an den Seiten je **eines**. Darunter Brüstungsfelder mit Fächerrosetten und Spruchbändern „PONS · PAX · PANIS“ (Brücke, Friede, Brot) *(Entwurf)*.
+- **Fenster:** in jedem Erker an der Front **drei** Fenster mit Butzenscheiben, an den Seiten je **eines**. Darunter Brüstungsfelder mit Fächerrosetten und Spruchbändern „PONS · PAX · PANIS“ (Brücke, Friede, Brot).
 - **Abschluss:** Der oberste trägt einen spitzen Schieferhelm mit vergoldetem Knauf bis **ca. 27,5 m**.
 
 **Erkertürmchen (Ostecke).** Ø **3,6 m**, vom **5. Geschoss** an (**16 m**) auf **drei** Ringen von Kragsteinen über der Ecke zum Zwinger und ins Tal. Bis **28 m** aus Sandstein, darüber Fachwerk, ein spitzer Schieferhelm bis **ca. 41 m**.
@@ -900,7 +900,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 
 **Der Turm.** **12 × 12 m**, Stein bis **26 m**, darüber **zwei** Geschosse Fachwerk bis zur Traufe auf **32 m**, First **ca. 41 m**. Hier wohnt der Kastellan, der Verwalter der Burg, mit seiner Familie: Conor MacQuarrie (*1981), ein Urenkel des Kastellans Gordon MacQuarrie, seine Frau Aisling (*1983), Lehrerin an der Grundschule Unterstadt, und ihre Kinder Orla (*2014) und Senan (*2017). Die Wohnung reicht über alle Geschosse. Die Räume sind historisch eingerichtet; die Küche hat den Stand um 1900, nur Bad und WC sind modern.
 - **Stein:** grauer Kalkbruchstein mit Eckquadern, Gewände und Gesimse aus warmgelbem Sandstein, ocker und rot gefasst.
-- **Fachwerk:** Eiche, ochsenblutrot mit weißen Gefachen. Jedes Geschoss kragt auf allen **vier** Seiten auf Knaggen um **0,4 m** vor. Andreaskreuze, Feuerböcke und Mannfiguren, auf den Schwellen Taustäbe und der Hausspruch „Dies Haus ist mein und doch nicht mein; wer nach mir kommt, zieht auch hier ein“, geschnitzt, als das Haus Ascelin 1420 ging *(Entwurf)*. Beide Giebel, nach Nordnordost und Südsüdwest, sind aus Fachwerk.
+- **Fachwerk:** Eiche, ochsenblutrot mit weißen Gefachen. Jedes Geschoss kragt auf allen **vier** Seiten auf Knaggen um **0,4 m** vor. Andreaskreuze, Feuerböcke und Mannfiguren, auf den Schwellen Taustäbe und der Hausspruch „Dies Haus ist mein und doch nicht mein; wer nach mir kommt, zieht auch hier ein“, geschnitzt, als das Haus Ascelin 1420 ging. Beide Giebel, nach Nordnordost und Südsüdwest, sind aus Fachwerk.
 - **Dach:** Satteldach aus Schiefer in altdeutscher Deckung, **ca. 55°**, **drei** Schleppgauben, Firstkamm aus Blei und ein vergoldeter Knauf. Der Schornstein steht am Nordnordostgiebel.
 - **Fenster:** Kreuzstockfenster mit Butzenscheiben und Sitznischen, innen Winterfenster aus Eiche, wie sie um 1900 eingebaut wurden.
 - **Erkertürmchen (Ostnordostecke):** Ø **3,6 m**, ab **13,5 m** auf **drei** Ringen von Kragsteinen über der Ecke zum Zwinger. Bis **26 m** aus Sandstein, darüber Fachwerk, ein spitzer Schieferhelm bis **ca. 39 m**.
@@ -975,7 +975,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 
 **Der Turm.** **14 × 11 m**, Stein bis **25 m**, darüber **zwei** Geschosse Fachwerk bis zur Traufe auf **31 m**, First **ca. 41,5 m**. Unten liegt die alte Burgküche, das Herz der Burg, darüber die Backstube und die Kochschule. Höher liegen **vier** Gästezimmer, ein Salon und unter dem Dach die Brautsuite, über den Gang nahe an Festsaal und Trauzimmer.
 - **Stein:** grauer Kalkbruchstein mit Eckquadern, Gewände und Gesimse aus warmgelbem Sandstein, ocker und rot gefasst. Am Westsüdwestgiebel tritt der breite Schornsteinzug der Küche als Mauervorlage aus Quadern bis über den First.
-- **Fachwerk:** Eiche, ochsenblutrot mit weißen Gefachen, auf allen **vier** Seiten **0,4 m** vorgekragt. Mannfiguren, Andreaskreuze und geschnitzte Brüstungen mit Brotlaiben, Brezeln und Ähren; auf den Schwellen der Tischspruch „Was Gott beschert, sei gut verzehrt“ *(Entwurf)*.
+- **Fachwerk:** Eiche, ochsenblutrot mit weißen Gefachen, auf allen **vier** Seiten **0,4 m** vorgekragt. Mannfiguren, Andreaskreuze und geschnitzte Brüstungen mit Brotlaiben, Brezeln und Ähren; auf den Schwellen der Tischspruch „Was Gott beschert, sei gut verzehrt“.
 - **Dach:** Satteldach aus Schiefer, **ca. 60°**, je Seite **zwei** Schleppgauben, Firstkamm aus Blei. Eine vergoldete Wetterfahne mit einer Brezel.
 - **Fenster:** Kreuzstockfenster mit Butzenscheiben und Sitznischen; in der Küche hohe Fenster mit eisernen Gittern.
 - **Erkertürmchen (Südsüdwestecke):** Ø **3,6 m**, ab **13 m** auf **drei** Ringen von Kragsteinen über der Ecke zum Hof. Bis **25 m** aus Sandstein, darüber Fachwerk, ein spitzer Schieferhelm bis **ca. 38 m**.
@@ -1075,7 +1075,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 - **Erker über Eck (Südecke, über dem Portal):** ein Erker aus Sandstein über **zwei** Geschosse, von **4,5 bis 13 m**, dreiseitig über die Ecke gestellt. Er ruht auf einer Konsole mit einem Löwen, der das Wappen hält *(offen)*. Seine Brüstungen tragen Maßwerk mit Fischblasen, in jeder Seite steht ein Kreuzstockfenster. Ein spitzer Schieferhelm mit Knauf reicht bis **ca. 16 m**.
 - **Ecktürmchen mit Rautenhelm (Ostecke, zum Hof):** quadratisch, **3,6 × 3,6 m**, ab **13 m** auf **drei** Stufen von Kragsteinen über der Ecke. Bis **22 m** aus Sandstein, darüber Fachwerk bis **28 m**. Darüber **vier** Giebel mit einem Rautenhelm aus Schiefer bis **ca. 33 m**, auf der Spitze eine vergoldete Wetterfahne mit einem aufgeschlagenen Buch.
 
-**Zugang vom Hof.** Eine Freitreppe aus Kalkstein, **2,6 m** breit, **6** Stufen von **16,7 cm** auf **30 cm**, unter dem Erker über Eck. Das Portal ist ein Vorhangbogen aus Sandstein mit **zwei** Kehlen, darüber eine Inschrifttafel „CLAVIS · FIDES · MEMORIA · INGELRAM MCCCCXX“ (Schlüssel, Treue, Gedächtnis) *(Entwurf)*. Die Tür aus Eiche ist mit Eisenbändern im Rautenmuster beschlagen und hat ein Schloss mit **drei** Riegeln.
+**Zugang vom Hof.** Eine Freitreppe aus Kalkstein, **2,6 m** breit, **6** Stufen von **16,7 cm** auf **30 cm**, unter dem Erker über Eck. Das Portal ist ein Vorhangbogen aus Sandstein mit **zwei** Kehlen, darüber eine Inschrifttafel „CLAVIS · FIDES · MEMORIA · INGELRAM MCCCCXX“ (Schlüssel, Treue, Gedächtnis). Die Tür aus Eiche ist mit Eisenbändern im Rautenmuster beschlagen und hat ein Schloss mit **drei** Riegeln.
 
 **Treppen.**
 - **Wendeltreppe:** in der Südecke, Ø **2,4 m**, aus Sandstein, vom Erdgeschoss bis unter das Dach, rund **140** Stufen von **20 cm**.
@@ -1148,7 +1148,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 
 **Der Turm.** **13 × 11 m**, Stein bis **21 m**, darüber **zwei** Geschosse Fachwerk bis zur Traufe auf **27 m**, First **ca. 37 m**. Er ist der Weihnachtsturm der Burg: In **fünf** Steingeschossen zeigt er Weihnacht auf der Burg, je Geschoss ein Thema. Ganz oben liegt ein Turmcafé mit Blick über die Stadt und auf den Bergfried.
 - **Stein:** grauer Kalkbruchstein mit Eckquadern, Gewände und Gesimse aus warmgelbem Sandstein, ocker und rot gefasst.
-- **Fachwerk:** Eiche, ochsenblutrot mit weißen Gefachen, auf allen **vier** Seiten **0,4 m** vorgekragt. Die Brüstungen tragen geschnitzte Sterne, Tannenzweige und Kerzen, die Schwellen den Weihnachtsspruch „Ein Stern auf diesem Turm soll sagen: Die Burg bleibt, an allen Tagen“ *(Entwurf)*. Im Café-Geschoss laufen lange Fensterbänder rings um den Turm.
+- **Fachwerk:** Eiche, ochsenblutrot mit weißen Gefachen, auf allen **vier** Seiten **0,4 m** vorgekragt. Die Brüstungen tragen geschnitzte Sterne, Tannenzweige und Kerzen, die Schwellen den Weihnachtsspruch „Ein Stern auf diesem Turm soll sagen: Die Burg bleibt, an allen Tagen“. Im Café-Geschoss laufen lange Fensterbänder rings um den Turm.
 - **Dach:** Satteldach aus Schiefer, **ca. 59°**, **vier** Schleppgauben, Firstkamm aus Blei. Auf dem First steht eine vergoldete Wetterfahne mit einem Stern, die abends von unten angestrahlt wird.
 - **Kapellenerker (Nordnordwest, zur Kernburg):** im **2. Obergeschoss** auf **drei** Ringen von Kragsteinen.
   - **Maße:** **3,1 m** breit, **1,5 m** vorspringend, mit **5/8**-Schluss.
