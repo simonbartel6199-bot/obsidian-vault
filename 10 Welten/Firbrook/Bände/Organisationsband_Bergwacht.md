@@ -485,7 +485,7 @@ Ein weißes Kreuz auf rotem Grund, in der Mitte eine Laterne; darunter in weiße
 | Was | Wer | Wie |
 |---|---|---|
 | **Rote Jacke** | jede Einsatzkraft nach den fünf Prüfungen | wetterfeste Jacke, rot, mit Zeichen auf dem Rücken und Reflexstreifen; Name auf der Brust |
-| **Anwärterjacke** | Anwärterinnen und Anwärter | dieselbe Jacke in Grau mit rotem Zeichen |
+| **Anwärterjacke** | Anwärterinnen und Anwärter | dieselbe Jacke in Gelb mit rotem Zeichen |
 | **Jugend** | Jugend | rote Fleecejacke mit kleinem Zeichen |
 | **Hose** | alle im Einsatz | schwarze Berghose; im Winter Skihose |
 
