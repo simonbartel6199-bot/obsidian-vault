@@ -30,6 +30,8 @@ Der Zunftaufstand: Die Zünfte fordern Sitze im Rat; Straßenkämpfe am Markt, v
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#Die Zünfte und der Aufstand (1458 und 1463)]]
+- [[Bauwerksbuch_Burg]]
+  - [[Bauwerksbuch_Burg#3.5 · Burgschenke]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-19 · Volkshochschule · C]]
 - [[Organisationsband_Polizei]]

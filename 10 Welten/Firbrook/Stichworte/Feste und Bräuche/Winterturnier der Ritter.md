@@ -35,6 +35,7 @@ Winterturnier der Ritter, seit 1290
   - [[Geschichtsbuch#Zeitleiste]]
 - [[Bauwerksbuch_Burg]]
   - [[Bauwerksbuch_Burg#3.7 · Marstall]]
+  - [[Bauwerksbuch_Burg#3.14 · Wohnturm 5 mit Schatzkammer, Archiv und Bibliothek]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Gälische Gesellschaft Firbrook]]
   - [[Buch_der_kleinen_Vereine#Ritterschaft vom Burghügel]]

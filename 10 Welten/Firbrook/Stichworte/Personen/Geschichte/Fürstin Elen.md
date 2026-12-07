@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00090
 welt: "[[Firbrook]]"
 aliases: ["Elen", "FB-P-00090"]
-zeit: "1632–1632 (Jahreszahlen in den Fundstellen)"
+zeit: "1632–1848 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Themenband_Bildung", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
@@ -17,6 +17,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 Fürstin Elen regiert für ihren minderjährigen Sohn.
 
 ## Stichworte
+- eine Garderobe aus Eiche, eine Truhenbank, ein Läufer aus Wolle; an den Wänden die Ahnengalerie mit Bildnissen der Familie: Fürstin Elen (1632), Fürst Rhydian, Fürst Gethin und Fürst Dewi, dazu Fotografien der Burgherren seit 1848 *(Entwurf)*
 - 1632 · Der Freikauf: Kastellanin Olwen öffnet für Fürstin Elen die Schatzkammer, zählt das Silber für den Freikauf der Stadt und schreibt jedes Stück auf; ihre Liste liegt im Archiv.
 - 1632 · Die Söldner: Hinter der Mauer wartet die Stadt, bis Fürstin Elen sie freikauft.
 - Fürstin Elen regiert für ihren minderjährigen Sohn.
@@ -26,9 +27,10 @@ Fürstin Elen regiert für ihren minderjährigen Sohn.
 - Elen von Eporedor (26), Lesesaal der Burg
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Tudwal]] · [[Elen von Eporedor]]
+- [[Polizeiinspektion]] · [[Fürst Rhydian]] · [[Fürst Gethin]] · [[Fürst Dewi]] · [[Tudwal]] · [[Elen von Eporedor]]
 
 ## Fundstellen
+- [[Bauwerksbuch_Burg#3.19 · Burgvogtei, Wohnhaus der Burgherren]]
 - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]
 - [[Gebaeudefuehrer#ST-10 · Stadtmauer mit vier Stadttoren · B]]
 - [[Gebaeudefuehrer#ST-34 · Burg · G]]

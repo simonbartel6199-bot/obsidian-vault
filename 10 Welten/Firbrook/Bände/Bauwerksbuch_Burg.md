@@ -462,7 +462,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 
 | Raum | Maße | Boden | Wände | Decke | Einrichtung und Licht |
 |---|---|---|---|---|---|
-| Gaststube | **19 × 10 m**, **4,2 m** | spätgotische Tonfliesen, rot und gelb im Rautenmuster, eingelegt Reliefplatten mit Lilien, Adlern, Hirschen und Rosetten | bis **ca. 1,5 m** Vertäfelung aus Eiche mit Faltwerkfüllungen und einer Sitzbank ringsum; darüber Kalkputz mit Wandmalerei: eine Jagd im Winterwald, Ranken, Wappen der Zünfte *(offen)* | Balkendecke aus Eiche auf einem Unterzug längs der Stube, der auf **zwei** geschnitzten Eichensäulen mit Kopfbändern ruht; die Balken rot, grün und ocker bemalt mit Ranken und Sternen, die Säulen mit Weinlaub und Maskenköpfen | **elf** Tafeln aus Eiche mit Bänken und Stühlen, **ca. 120** Plätze; am Nordostgiebel der Kamin aus Sandstein mit Wappen, Haube und Hirschgeweihen; längs der Flurwand die Schank mit Tresen aus Eiche, Faltwerk und Zinnkrügen auf Borden; **zwei** Lüsterweibchen aus Geweih über den Mitteltafeln, **zwei** Radleuchter, Kerzenleuchter an der Vertäfelung |
+| Gaststube | **19 × 10 m**, **4,2 m** | spätgotische Tonfliesen, rot und gelb im Rautenmuster, eingelegt Reliefplatten mit Lilien, Adlern, Hirschen und Rosetten | bis **ca. 1,5 m** Vertäfelung aus Eiche mit Faltwerkfüllungen und einer Sitzbank ringsum; darüber Kalkputz mit Wandmalerei: eine Jagd im Winterwald, Ranken und die Wappen der **acht** Zünfte von 1458, gemalt nach dem Zunftaufstand 1463: Säumer, Weber, Käser, Schmiede, Steinmetzen, Zimmerleute, Bäcker und Brauer *(Entwurf)* | Balkendecke aus Eiche auf einem Unterzug längs der Stube, der auf **zwei** geschnitzten Eichensäulen mit Kopfbändern ruht; die Balken rot, grün und ocker bemalt mit Ranken und Sternen, die Säulen mit Weinlaub und Maskenköpfen | **elf** Tafeln aus Eiche mit Bänken und Stühlen, **ca. 120** Plätze; am Nordostgiebel der Kamin aus Sandstein mit Wappen, Haube und Hirschgeweihen; längs der Flurwand die Schank mit Tresen aus Eiche, Faltwerk und Zinnkrügen auf Borden; **zwei** Lüsterweibchen aus Geweih über den Mitteltafeln, **zwei** Radleuchter, Kerzenleuchter an der Vertäfelung |
 | Flur und Treppe | **3,0 × 10,0 m** | Sandsteinplatten im Schachbrett aus Rot und Grau | Kalkputz, Rankenbänder | Balkendecke | Treppe aus Eiche ins Obergeschoss, darunter die Kellertreppe; Laterne an Wandarm; Garderobe |
 | Vorraum und Toiletten | Vorraum **ca. 7,2 × 1,3 m**; WC Damen **ca. 3,4 × 3,2 m**, WC Herren und barrierefrei **ca. 3,5 × 3,2 m**, beide zum Vorburghof | modern: Feinsteinzeug in Terrakotta | Fliesen bis **2 m** in Creme mit einem Fries aus Rautenkacheln, darüber Kalkputz | glatt verputzt | modern, mit Leuchten in Laternenform |
 | Küche | **ca. 7,2 × 5,0 m**, Seite zur Mauer | modern: rutschfeste Fliesen | Fliesen | glatt | moderne Großküche mit Herdblock, Spültheke, Abzug; Tür zur Lieferung am Südwestgiebel |
@@ -1100,7 +1100,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 | Boden | Sandsteinplatten im Schachbrett mit Basalt |
 | Wände | Kalkputz, dunkelrot gestrichen, mit goldenen Sternen und einem Fries aus Ranken |
 | Decke | Kreuzrippengewölbe, die Rippen aus Sandstein vergoldet, der Schlussstein mit einer Krone |
-| Einrichtung | Vitrinen aus Eiche mit Sicherheitsglas: Pokale und Doppelbecher aus vergoldetem Silber, Trinkhörner mit Silberbeschlag, ein Tafelaufsatz, Kannen und Schalen; in der Mitte eine Tischvitrine mit dem kostbarsten Pokal der Burg *(offen)* |
+| Einrichtung | Vitrinen aus Eiche mit Sicherheitsglas: Pokale und Doppelbecher aus vergoldetem Silber, Trinkhörner mit Silberbeschlag, ein Tafelaufsatz, Kannen und Schalen; in der Mitte eine Tischvitrine mit dem kostbarsten Pokal der Burg, dem **Becher des Landfriedens**: ein Doppelbecher aus vergoldetem Silber, auf dem Deckel ein Ritter zu Pferd, um die Wandung die Wappen der Kelten und Normannen, die 1290 den Landfrieden beschworen; einmal im Jahr wird er zum Winterturnier herausgeholt *(Entwurf)* |
 | Tür | eine Eisentür mit **drei** Bändern und einem Kastenschloss zum Vorraum |
 | Fenster | **zwei** kleine Fenster mit doppeltem Gitter |
 | Licht | Leuchten in Kerzenform in den Vitrinen und an den Wänden |
@@ -1298,7 +1298,12 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 
 *Plan: `Burg_Detail_16_Festsaal.svg`, **1 : 50**: Vorhalle, Saal, Musikantenempore, Dach. Der Festsaal steht im Nordnordosten auf der inneren Mauer. Die Langseiten liegen nach Norden (Tal) und Süden (Kernburg, Portal), die Giebel nach Westen (Empore, Gang von Wohnturm 4) und Osten (Kamin). Im Plan liegt Norden oben. Alle Höhen gelten ab dem Boden der Vorhalle. Station 14 der Ausstellung (4.1).*
 
-**Grundsatz.** Der Saal ist so erhalten, wie er gebaut wurde, ganz im spätgotischen Zustand und überall farbig: Boden, Wände, Fenster und Decke sind reich verziert. Das Licht kommt aus Kronleuchtern und Wandleuchtern; heute ist alles elektrisch, sieht aber aus wie damals. Was die Bilder, Wappen und Teppiche im Einzelnen zeigen, ist *(offen)*.
+**Grundsatz.** Der Saal ist so erhalten, wie er gebaut wurde, ganz im spätgotischen Zustand und überall farbig: Boden, Wände, Fenster und Decke sind reich verziert. Das Licht kommt aus Kronleuchtern und Wandleuchtern; heute ist alles elektrisch, sieht aber aus wie damals. Was die Bilder, Wappen und Teppiche zeigen *(Entwurf)*:
+- **Bildfelder zwischen den Fenstern:** die Geschichte der Burg bis zu ihrer Bauherrin: die Normannen kommen über den Salzpass (1049), die Schlacht auf den Totenmatten (1253), Osbern schwört auf den Knien, das Turnier des Landfriedens (1290), Rhiannon ruft die Burgmannen zusammen (1420).
+- **Wappenfries:** die Häuser Tancrède und Eporedorix im Wechsel.
+- **Wandteppiche:** eine Hirschjagd im Herbstwald und das Turnier des Landfriedens.
+- **Wappenscheiben:** die beiden Fürstenhäuser und die sechs Häuser der Burgmannen.
+- **Decke:** in den Bildfeldern der Tonne die zwölf Monate mit ihren Arbeiten im Tal.
 
 **Der Bau.** **22 × 13 m**, Traufe **13 m**, First **ca. 23 m**. Unten liegt die gewölbte Vorhalle, darüber der Saal, der durch **zwei** Geschosse reicht und sich in eine offene Holztonne bis **ca. 17 m** öffnet. Die Nordwand steht auf der inneren Ringmauer, die hier **2,5 m** stark ist.
 - **Mauerwerk:** grauer Kalkbruchstein mit Eckquadern, Gewände, Gesimse und Maßwerk aus warmgelbem Sandstein, ocker und rot gefasst.
@@ -1429,7 +1434,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 
 | Raum | Erhalten | Einrichtung (um 1996–2001) |
 |---|---|---|
-| Halle | Boden aus Kalkstein- und roten Sandsteinplatten, Balkendecke mit Rosetten; die zweiläufige Eichentreppe mit geschnitztem Geländer | eine Garderobe aus Eiche, eine Truhenbank, ein Läufer aus Wolle; an den Wänden die Ahnengalerie mit Bildnissen der Familie *(offen)* |
+| Halle | Boden aus Kalkstein- und roten Sandsteinplatten, Balkendecke mit Rosetten; die zweiläufige Eichentreppe mit geschnitztem Geländer | eine Garderobe aus Eiche, eine Truhenbank, ein Läufer aus Wolle; an den Wänden die Ahnengalerie mit Bildnissen der Familie: Fürstin Elen (1632), Fürst Rhydian, Fürst Gethin und Fürst Dewi, dazu Fotografien der Burgherren seit 1848 *(Entwurf)* |
 | Esszimmer | Kamin aus Sandstein mit Wappen, Vertäfelung bis **1,5 m**, bemalte Balkendecke | ein Esstisch aus Kirschbaum für **12** mit Polsterstühlen in Dunkelrot, eine Anrichte aus Kirschbaum, ein Teppich |
 | Küche | Tonfliesen in Rot und Ocker, die alte Feuerstelle als Nische | eine Landhausküche aus Eiche mit Kassettenfronten und Arbeitsplatten aus Granit, ein Gasherd, ein Kühlschrank im Schrank, ein Esstisch aus Eiche mit Eckbank |
 | WC | | modern |

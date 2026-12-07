@@ -24,10 +24,10 @@ Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten a
 - Unter ihr läuft ein Wappenfries mit den Schilden der Stadt und der Burgherren: auf jeder Seite in der Mitte das Stadtwappen, links Tancrède, rechts Eporedorix, zusammen zwölf Schilde; die Stadtwappen kamen später dazu.
 - Kalkputz mit Wandmalerei: ein Turnier vor der Burg, Ritter zu Pferd, Ranken und Spruchbänder; darüber Wandteppiche mit Jagd- und Ritterszenen an Eisenstangen; Wappenschilde der Häuser Tancrède und Eporedorix auf Konsolen. An der Nordnordostwand unter den gekuppelten Fenstern hängt statt eines Teppichs das Bildnis der Fürstin Rhiannon: Öl auf Leinwand, ca. 2,6 × 3,8 m, 1712 von Céleste gemalt, in einem Rahmen aus geschnitztem, vergoldetem Eichenholz mit Lorbeer, Lilien und einer Krone. Es zeigt sie überlebensgroß, mit etwa 25 Jahren, stehend vor der Burg im Ausbau mit Gerüsten am Zwinger; um sie die Burgmannen, die bleiben, und im Hintergrund die zwei, die gehen. Das Gesicht hat Céleste genau nach dem kleinen Bildnis von 1428 in der Schatzkammer übertragen: das ovale Gesicht mit den hohen Wangenknochen, die gerade, etwas lange Nase, der feste Mund, die graugrünen Augen, die Narbe über der linken Braue und das dunkelrote, offene Haar. Sie trägt Krone, roten Mantel mit Hermelin und den Schlüssel der Burg
 - Netzgewölbe aus Sandsteinrippen auf Konsolen mit Engeln, Kämpfer ca. 7 m, Scheitel ca. 10,5 m; die Schlusssteine bemalt mit den vier Evangelisten, dem Lamm Gottes und den Wappen der Burgherren, Tancrède über dem Westjoch, Eporedorix über dem Chor; die Kappen blau mit goldenen Sternen
+- Wappenfries: die Häuser Tancrède und Eporedorix im Wechsel.
 - am Ostgiebel, aus Sandstein über die ganze Höhe bis in die Tonne, mit einer Haube voller Wappen und Figuren: in der Mitte die Häuser Tancrède und Eporedorix, darum die sechs Häuser der Burgmannen, gehalten von Rittern und Löwen, farbig gefasst und vergoldet
 - um 1060: Tancrède le Roux verlässt die alte Halle und zieht in den Turm im Tal; die Kuppe bleibt fast hundert Jahre leer.
-- um 1150 · Die Steinburg: Fürst Onfroi, ein Urenkel des Tancrède, baut Bergfried, Ringmauer, Torbau, Palas und Kapelle.
-- … weitere 19 Stellen in den Fundstellen
+- … weitere 20 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Fürstin Rhiannon]] · [[Mahaut]] · [[Eporedorix]] · [[Céleste]] · [[Fürst Onfroi]] · [[Vorland]] · [[Totenmatten (Tal)]]

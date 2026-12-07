@@ -37,6 +37,7 @@ Felder zwischen Stadt und Vorland, Schlachtfeld von 1253
   - [[Geschichtsbuch#Anhang · Benannte Orte]]
 - [[Bauwerksbuch_Burg]]
   - [[Bauwerksbuch_Burg#Die Häuser der Burgmannen]]
+  - [[Bauwerksbuch_Burg#3.17 · Festsaal mit Vorhalle]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-54 · Roter Turm · A]]
   - [[Gebaeudefuehrer#ST-56 · Monument der Totenmatten · A]]

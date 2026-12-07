@@ -27,7 +27,7 @@ Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten a
 - Quader mit Steinmetzzeichen; an der Rückwand ein gemalter Wappenfries der Burgherren: in der Mitte Rhiannon mit dem Wappen Eporedorix, links und rechts die Fürsten ihres Hauses bis 1420 mit Namen und Schild und eine Tafel aus Bronze mit dem Plan der Burg
 - bis 1,8 m Vertäfelung aus Eiche mit Faltwerk, darüber Wandmalerei: die neun Guten Helden unter gemalten Baldachinen, darunter ein Fries mit den Wappen der Burgherren, der Häuser Tancrède und Eporedorix
 - Unter ihr läuft ein Wappenfries mit den Schilden der Stadt und der Burgherren: auf jeder Seite in der Mitte das Stadtwappen, links Tancrède, rechts Eporedorix, zusammen zwölf Schilde; die Stadtwappen kamen später dazu.
-- … weitere 45 Stellen in den Fundstellen
+- … weitere 46 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Polizeiinspektion]] · [[Fürstin Rhiannon]] · [[Herluin]] · [[Turold]] · [[Tasgetios]] · [[Tancrède]] · [[Osbern]] · [[Néel]] · [[Fürst Nertomaros]] · [[Fürst Merfyn]] · [[Fürst Idris]] · [[Iantumara]] · [[Fouque]] · [[Fürst Dewi]] · [[Céleste]] · [[Commios]] · [[Vorland]] · [[Totenmatten (Tal)]]

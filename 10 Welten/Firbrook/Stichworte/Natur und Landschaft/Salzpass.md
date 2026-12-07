@@ -34,6 +34,8 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - [[Natur-und-Klimaband#Sonderlagen]]
   - [[Natur-und-Klimaband#2.5 Schutzgebiete]]
   - [[Natur-und-Klimaband#3 · Was quer liegt]]
+- [[Bauwerksbuch_Burg]]
+  - [[Bauwerksbuch_Burg#3.17 · Festsaal mit Vorhalle]]
 - [[Bauwerksbuch_Rennstrecke]]
   - [[Bauwerksbuch_Rennstrecke#Kopf]]
   - [[Bauwerksbuch_Rennstrecke#Eingang und Clubhaus · Rundgang]]
