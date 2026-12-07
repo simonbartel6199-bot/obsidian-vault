@@ -23,7 +23,7 @@
 | **Personalstärke** | rund **110** Beschäftigte, davon zwei im Außenposten Candlewick (Kapitel 3) |
 | **Dienstform** | Wach- und Streifendienst rund um die Uhr in fünf Dienstgruppen im Wechselschichtdienst; Kriminalpolizei, Bezirksdienst und Verwaltung im Tagdienst mit Rufbereitschaft |
 | **Fahrzeuge** | Streifenwagen von Audi, Mannschaftswagen Ford Transit, kleine Fahrzeuge für die engen Gassen, Fahrzeuge der Verkehrspolizei (Kapitel 5) |
-| **Gründung** | **1848** als Stadtwache, seit **1891** im Amtshaus an der Ategnatastraße (Kapitel 2) |
+| **Gründung** | **1848** neu gegründet unter dem alten Namen der Wache des Rats, Stadtwache, seit **1891** im Amtshaus an der Ategnatastraße (Kapitel 2) |
 | **Leitung** | **Josée Harrison** (57), Erste Polizeihauptkommissarin, Leiterin der Inspektion; Vertretung mit Kapitel 3 |
 
 **Josée Harrison (57), Leiterin der Polizeiinspektion** — fährt einmal im Monat selbst eine Nachtschicht im Streifenwagen mit, damit sie weiß, wie das Tal nachts klingt.
@@ -74,7 +74,7 @@ Für Ordnung im Tal haben immer andere gesorgt: die Säumer auf dem Weg, der Fü
 
 **1724 · Der Zoll der Stadt.** Bürgermeister **Graham** kauft Fürst **Rhydian** den Zoll an beiden Pässen vollständig ab. Die Zöllner der Stadt unter dem Zolleinnehmer **Murdo** ziehen in die Ratswaage.
 
-**1817 · Der Brotaufstand.** Der Kornhändler **Baptiste Picot** hält sein Korn im Speicher am Mühlkanal zurück. Die Wäscherin **Ffion MacRory** zieht mit den Frauen von den Waschplätzen vor den Speicher, Bürger, Säumer und Dörfler folgen, und der Speicher brennt nieder. Wachtmeister **Wendel Gethin** sucht danach Zeugen gegen Ffion und findet keinen; sie wird freigesprochen.
+**1817 · Der Brotaufstand.** Der Kornhändler **Baptiste Picot** hält sein Korn im Speicher am Mühlkanal zurück. Die Wäscherin **Ffion MacRory** zieht mit den Frauen von den Waschplätzen vor den Speicher, Bürger, Säumer und Dörfler folgen, und der Speicher brennt nieder. Wachtmeister **Wendel Gethin**, ein Verwandter des Fürsten Gethin, sucht danach Zeugen gegen Ffion und findet keinen; sie wird freigesprochen.
 
 ### 1848 bis 1947 · Die Stadtwache
 
@@ -419,8 +419,8 @@ Einmal im Jahr öffnet die Inspektion das Amtshaus und den Hof für alle. Im Hof
 
 ### Vom Notruf zur Streife
 
-1. Der Notruf **110** geht an die Leitstelle außerhalb des Tals, die ihn an die Wache an der Ategnatastraße weitergibt; wer an der Wache klingelt oder anruft, landet direkt am Tresen.
-2. Die Wache gibt den Auftrag über Digitalfunk an die nächste Streife; geht es um Feuer oder Verletzte, alarmiert die Leitstelle zugleich Feuerwehr und Rettungsdienst.
+1. Der Notruf **110** geht direkt an die Wache an der Ategnatastraße; wer an der Wache klingelt oder anruft, landet direkt am Tresen.
+2. Die Wache gibt den Auftrag über Digitalfunk an die nächste Streife; geht es um Feuer oder Verletzte, gibt die Wache den Einsatz an die Leitstelle, die Feuerwehr und Rettungsdienst alarmiert.
 3. Die Streife fährt hin, schreibt vor Ort den Bericht und meldet sich zurück; was länger dauert, übernimmt am nächsten Morgen die Kriminalpolizei, die Verkehrspolizei oder der Bezirksdienst.
 4. Wer mitgenommen wird, kommt in den Gewahrsam im Hofflügel; Vorführungen und Transporte aus dem Tal fährt der Gefangenentransporter.
 

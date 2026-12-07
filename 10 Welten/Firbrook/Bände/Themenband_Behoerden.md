@@ -105,7 +105,7 @@
 | Straße | Wem sie gehört | Wer sie unterhält und räumt |
 |---|---|---|
 | **Bundesstraße** durch die Engstelle | dem Bund, verwaltet von der Straßenbehörde des Landes außerhalb des Tals | im Winter der Bauhof der Stadtwerke im Auftrag |
-| **Passstraße West** über den Salzpass und **Passstraße Ost** über den Pilgrims Pass | dem Land, verwaltet von der Straßenbehörde des Landes | der Bauhof im Auftrag, die Pässe zuletzt |
+| **Passstraße West** über den Salzpass und **Passstraße Ost** über den Pilgrims Pass | der Stadt | Amt 66 Tiefbau baut, der Bauhof räumt, die Pässe zuletzt |
 | **Straßen der Stadt** | der Stadt | Amt 66 Tiefbau baut, der Bauhof räumt (Organisationsband Stadtverwaltung, Organisationsband Stadtwerke) |
 | **Straßen der Dörfer** | den Ortsgemeinden | der Bauhof im Auftrag |
 

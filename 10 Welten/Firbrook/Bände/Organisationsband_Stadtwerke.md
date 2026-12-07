@@ -13,8 +13,8 @@
 | Feld | Angabe |
 |---|---|
 | **Träger** | **Stadtwerke Firbrook GmbH**, zu 100 % im Besitz der Stadt Firbrook; Organe sind Gesellschafterversammlung, Aufsichtsrat und Geschäftsführung |
-| **Aufgaben** | fünf Betriebsbereiche: **Netze** (Strom, Wärme, Wasser), **Erzeugung** (Heizkraftwerk, Wasserwerk), **Entsorgung** (Müllabfuhr, Wertstoffhof), **Abwasser** (Kanalnetz, Kläranlage), **Bauhof** (Winterdienst, Straßenunterhalt, Grünpflege) |
-| **Finanzierung** | **Entgelte** für Strom, Wärme und Wasser zu Tarifen, die die Stadtwerke festlegen; hier entsteht der Gewinn. **Gebühren** für Abfall und Abwasser nach der Gebührensatzung des Stadtrats, kostendeckend, abgerechnet im Auftrag der Stadt. **Konzessionsabgabe** an die Stadt für die Leitungen unter ihren Straßen. **Bauhof** nach einem Leistungsvertrag mit der Stadt und den drei Ortsgemeinden, abgerechnet nach Stunden und Einsätzen. **Investitionen** über Kredite und Fördermittel des Landes, genehmigt mit dem Wirtschaftsplan. Die städtischen Unternehmen finanzieren sich gegenseitig: Der Gewinn der Stadtwerke trägt den Nahverkehr der Firbrooker Verkehrsbetriebe mit. |
+| **Aufgaben** | fünf Betriebsbereiche: **Netze** (Strom, Wärme, Wasser, Glasfaser), **Erzeugung** (Heizkraftwerk, Wasserwerk), **Entsorgung** (Müllabfuhr, Wertstoffhof), **Abwasser** (Kanalnetz, Kläranlage), **Bauhof** (Winterdienst, Straßenunterhalt, Grünpflege) |
+| **Finanzierung** | **Entgelte** für Strom, Wärme, Wasser sowie Telefon und Internet über Glasfaser zu Tarifen, die die Stadtwerke festlegen; hier entsteht der Gewinn. **Gebühren** für Abfall und Abwasser nach der Gebührensatzung des Stadtrats, kostendeckend, abgerechnet im Auftrag der Stadt. **Konzessionsabgabe** an die Stadt für die Leitungen unter ihren Straßen. **Bauhof** nach einem Leistungsvertrag mit der Stadt und den drei Ortsgemeinden, abgerechnet nach Stunden und Einsätzen. **Investitionen** über Kredite und Fördermittel des Landes, genehmigt mit dem Wirtschaftsplan. Die städtischen Unternehmen finanzieren sich gegenseitig: Der Gewinn der Stadtwerke trägt den Nahverkehr der Firbrooker Verkehrsbetriebe mit. |
 | **Wer über Anschaffungen entscheidet** | die **Geschäftsführung** im Rahmen des Wirtschaftsplans; größere Anschaffungen nach Zustimmung des **Aufsichtsrats**; der Wirtschaftsplan wird vom Stadtrat als Gesellschafter festgestellt |
 | **Zuständigkeitsgebiet** | das ganze Tal: Stadt Firbrook und die Ortsgemeinden Glenhaven, Neelville und Candlewick, rund **39.360** Einwohner |
 | **Standorte** | **Betriebshof** an der Nordseite der Isabeaustraße im Außengebiet Ost · **Heizkraftwerk** (ST-45) · **Wasserwerk** am Hang · **Umspannwerk** · **Kläranlage** im Außengebiet Süd · **Wertstoffhof** an der Sveinssonstraße · **Splittlager** · der **Wasserturm** (ST-11) ist seit 1962 stillgelegt und bleibt im Besitz der Stadtwerke |
@@ -80,7 +80,7 @@ Unter der Geschäftsführung stehen der **kaufmännische Bereich** und fünf **t
 | Bereich | Gruppen |
 |---|---|
 | **Kaufmännischer Bereich** | Kundenservice, Abrechnung, Einkauf und Lager, IT, Personal |
-| **Netze** | Strom, Fernwärme, Wasser, Straßenbeleuchtung mit Weihnachtsbeleuchtung |
+| **Netze** | Strom, Fernwärme, Wasser, Glasfaser für Telefon und Internet, Straßenbeleuchtung mit Weihnachtsbeleuchtung |
 | **Erzeugung** | Heizkraftwerk mit der Netzleitstelle, Wasserwerk mit dem Wasserlabor, Wasserkraft am Mühlkanal |
 | **Entsorgung** | Müllabfuhr, Wertstoffhof |
 | **Abwasser** | Kläranlage, Kanalnetz |
@@ -197,7 +197,7 @@ Der Fuhrpark folgt den Aufgaben im Tal: Winterdienst auf Pass- und Hauptstraßen
 | **Fionn Byrne** | 21 | Netze | Auszubildender | Personenband Feuerwehr |
 | **Maëlle Le Bihan** | 26 | Netze | Elektrikerin | Personenband Feuerwehr |
 | **Damaris Desmarais** | 44 | Erzeugung | Leitung | Kap. 3 |
-| **Ruadhar Pierre** | 51 | Erzeugung | Schichtleiter im Heizkraftwerk | Buch der Menschen Firbrook |
+| **Ruadhar Pierre** | 51 | Erzeugung | Schichtleiter in der Netzleitstelle | Buch der Menschen Firbrook |
 | **Rhys Okafor** | 45 | Erzeugung | Schichtleiter in der Netzleitstelle | Personenband Feuerwehr |
 | **Kathleen Garrido** | 49 | Erzeugung | Chemikerin, Leitung des Wasserlabors | Organisationsband Feuerwehr |
 | **Hana Tanaka** | 30 | Erzeugung | Chemielaborantin im Wasserlabor | Personenband Feuerwehr |

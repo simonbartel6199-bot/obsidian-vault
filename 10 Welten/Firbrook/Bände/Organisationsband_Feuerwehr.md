@@ -175,7 +175,7 @@ Die Wehr ist **rein ehrenamtlich**, ohne Tagbereitschaft und ohne Wachbesetzung.
 
 **Fachgruppe Drohne:** sechs Drohnenpiloten mit dem Drohnenkoffer des ELW 1 (Kapitel 5); Leitung **Bao Tran**, Vertretung **Yusuf Aydın**, dazu Clémence Fournier, Takumi Suzuki, Yusuf Aydın, Mila Horvat und Ellie Thornton. Im Einsatz sind sie allein für die Drohne zuständig.
 
-**Von außen** kommen der **Leitende Notarzt (LNA)**, gestellt vom Krankenhaus, und der **Organisatorische Leiter Rettungsdienst (OrgL)**, eine Notfallsanitäterin oder ein Notfallsanitäter des Rettungsdienstes; dazu ohne eigene Kennzeichnung der Schornsteinfeger, die Bergwacht, ein Statiker des Kreises und die Notfallseelsorge (Kapitel 10). Kennzeichnung: Kapitel 12.
+**Von außen** kommen der **Leitende Notarzt (LNA)**, gestellt vom Krankenhaus, und der **Organisatorische Leiter Rettungsdienst (OrgL)**, eine Notfallsanitäterin oder ein Notfallsanitäter des Rettungsdienstes; dazu ohne eigene Kennzeichnung der Schornsteinfeger, die Bergwacht und die Notfallseelsorge (Kapitel 10). Kennzeichnung: Kapitel 12.
 
 ### Woraus sich die Stärke ergibt
 
@@ -443,11 +443,11 @@ Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der We
 |---|---|---|---|
 | **Eintritt als Anwärterin oder Anwärter** | ab 16 Jahren, aus der Jugendfeuerwehr oder als Quereinstieg | — | Aufnahme durch die Wehrleitung |
 | **Truppmann Teil 1** (Grundausbildung) | gleich nach dem Eintritt | mindestens **70 Stunden**, in **6–8 Wochen** an Abenden und Samstagen; danach **Truppmann 1** | an der Hauptwache, durch die eigenen Ausbilder unter Noa Petrović |
-| **Sprechfunk** | zeitnah nach Teil 1 | rund **16 Stunden** | Kreisausbildung, teils an der Hauptwache |
-| **Atemschutzgeräteträger** | zeitnah nach Teil 1, nach der arbeitsmedizinischen Untersuchung | rund **25 Stunden** | Kreisausbildung an der Atemschutzstrecke |
+| **Sprechfunk** | zeitnah nach Teil 1 | rund **16 Stunden** | Ausbildung der Stadt, teils an der Hauptwache |
+| **Atemschutzgeräteträger** | zeitnah nach Teil 1, nach der arbeitsmedizinischen Untersuchung | rund **25 Stunden** | Ausbildung der Stadt an der Atemschutzstrecke |
 | **Truppmann Teil 2** | innerhalb von **2 Jahren** | **80 Stunden** Übungsdienst und **Prüfung**; danach **Truppmann 2** | im Übungsdienst der Wehr, Prüfung durch die Wehrleitung |
-| **Truppführer** | frühestens nach **3–4 Jahren**, meist später | rund **35 Stunden** | Kreisausbildung |
-| **Maschinist für Löschfahrzeuge** | nach Truppmann 2, mit passendem Führerschein | rund **35–40 Stunden** | Kreisausbildung |
+| **Truppführer** | frühestens nach **3–4 Jahren**, meist später | rund **35 Stunden** | Ausbildung der Stadt |
+| **Maschinist für Löschfahrzeuge** | nach Truppmann 2, mit passendem Führerschein | rund **35–40 Stunden** | Ausbildung der Stadt |
 | **Gruppenführer** | nach mehreren Jahren als Truppführer | rund **70 Stunden** in zwei Wochen | Landesfeuerwehrakademie |
 | **Zugführer** | nach Bewährung als Gruppenführer | rund **70 Stunden** | Landesfeuerwehrakademie |
 | **Verbandsführer, Einführung in die Stabsarbeit** | für die Wehrleitung (B-Dienst) und ihre Stellvertretung | rund **35 Stunden** je Lehrgang | Landesfeuerwehrakademie |
@@ -456,16 +456,16 @@ Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der We
 
 | Ausbildung | Umfang | Wo | Wer sie hat |
 |---|---|---|---|
-| **Motorkettensäge** | rund **16 Stunden** in zwei Modulen | Kreisausbildung, praktischer Teil im Stadtwald | rund drei Viertel der Wehr |
-| **Maschinist Drehleiter** | rund **35 Stunden**, danach Einweisung auf die eigene Leiter | Kreisausbildung und Hersteller | 7 (Personenband, Abschnitt Sonderfahrzeuge) |
+| **Motorkettensäge** | rund **16 Stunden** in zwei Modulen | Ausbildung der Stadt, praktischer Teil im Stadtwald | rund drei Viertel der Wehr |
+| **Maschinist Drehleiter** | rund **35 Stunden**, danach Einweisung auf die eigene Leiter | Ausbildung der Stadt und Hersteller | 7 (Personenband, Abschnitt Sonderfahrzeuge) |
 | **Wechsellader** | Führerschein **CE** und Einweisung auf Hakenlift und Behälter | Fahrschule und eigene Einweisung | 7 |
 | **Ladekran** | Kranführerschein für Ladekrane, rund **16 Stunden** | externe Schulung | 3 |
-| **Bootsführer** | **40 Stunden** (Führer von Rettungsbooten), mit Bootsführerschein | Kreisausbildung, Praxis auf dem Kranichsee | 6 |
-| **Absturzsicherung** | rund **16 Stunden** | Kreisausbildung, Übung am Schlauchturm | einzelne |
+| **Bootsführer** | **40 Stunden** (Führer von Rettungsbooten), mit Bootsführerschein | Ausbildung der Stadt, Praxis auf dem Kranichsee | 6 |
+| **Absturzsicherung** | rund **16 Stunden** | Ausbildung der Stadt, Übung am Schlauchturm | einzelne |
 | **Sanitätsdienst** | Sanitätsausbildung, rund **48 Stunden** | Hilfsorganisation | einzelne |
-| **Gefahrstoffe** (CSA-Träger) | rund **18 Stunden** | Kreisausbildung | einzelne |
-| **Gerätewart**, auch Gerätewart Funk | rund **35 Stunden** | Kreisausbildung | 3 |
-| **Jugendfeuerwehrwart** | Jugendleiterausbildung | Kreisjugendfeuerwehr | 1 |
+| **Gefahrstoffe** (CSA-Träger) | rund **18 Stunden** | Ausbildung der Stadt | einzelne |
+| **Gerätewart**, auch Gerätewart Funk | rund **35 Stunden** | Ausbildung der Stadt | 3 |
+| **Jugendfeuerwehrwart** | Jugendleiterausbildung | Jugendfeuerwehr der Stadt | 1 |
 | **Drohnenpilot** | EU-Kompetenznachweis A1/A3 und Fernpilotenzeugnis A2 als Grundlage, dazu ein Lehrgang für Einsätze mit Flugpraxis und regelmäßige Übungsflüge | Online-Prüfung, Lehrgang mit Flugpraxis, Übung im Gelände | 6 |
 | **Einsatznachsorge** (Peer) | rund **40 Stunden** | Landesfeuerwehrakademie | 3 |
 
@@ -490,7 +490,7 @@ Befördert wird bei der Jahresversammlung (Kapitel 11).
 
 ### Fortbildung
 
-**Übungsabende** an der Hauptwache, auch für die Wache Nordwest; jährliche **Atemschutz-Belastungsübung** und Unterweisung; **Maschinisten** fahren einmal im Jahr jedes Fahrzeug, das sie fahren dürfen, auf dem Übungsgelände und im Gelände; **Drehleiter, Wechsellader und Boot** werden im Monat mindestens einmal bewegt. Führungskräfte besuchen Fortbildungen beim Kreis und an der Landesfeuerwehrakademie alle zwei Jahre.
+**Übungsabende** an der Hauptwache, auch für die Wache Nordwest; jährliche **Atemschutz-Belastungsübung** und Unterweisung; **Maschinisten** fahren einmal im Jahr jedes Fahrzeug, das sie fahren dürfen, auf dem Übungsgelände und im Gelände; **Drehleiter, Wechsellader und Boot** werden im Monat mindestens einmal bewegt. Führungskräfte besuchen Fortbildungen an der Landesfeuerwehrakademie alle zwei Jahre.
 
 ---
 
@@ -557,14 +557,14 @@ Die Wehr alarmiert nach **Einsatzstichworten** — B für Brand, TH für Technis
 | **TH Person im Wasser** | Fluss, Kanal, See | **GW-Boot**, HLF 20 | Rettungsdienst | C-Dienst |
 | **TH Unwetter** | Sturm, Schneelast | Fahrzeuge nach Lage, AB Bau/Unwetter | RW-K, Notstromanhänger, GW-L | B-Dienst bei Flächenlage |
 | **TH Hochwasser** | Überflutung | LF 20 KatS, GW-Boot, AB Hochwasser | WLF mit weiteren Behältern, GW-L | B-Dienst |
-| **TH U Chemie** | Gefahrgut, Austritt | HLF 20, AB Gefahrgut/Umwelt, AB Dekon | AB Atemschutz/Strahlenschutz, Messkräfte des Kreises | B-Dienst |
+| **TH U Chemie** | Gefahrgut, Austritt | HLF 20, AB Gefahrgut/Umwelt, AB Dekon | AB Atemschutz/Strahlenschutz, Messkräfte des Landes | B-Dienst |
 | **S MANV** | viele Verletzte | HLF 20, AB MANV/BHP 50, GW-L | Rettungsdienst, Hilfsorganisationen | B-Dienst mit Rettungsdienst |
 
 **Lange Einsätze** ergänzt die Einsatzleitung mit AB Atemschutz/Strahlenschutz, AB Hygiene, GW-L und Verpflegung. **Der A-Dienst** kommt bei Großlagen und wenn Verwaltung, Presse oder Stadt gefragt sind; abgeholt mit einem Pool-Kommandowagen. **Fährt nur ein Fahrzeug, führt der Gruppenführer**; ab mehr als zwei Fahrzeugen kommt der C-Dienst.
 
 ### Ergänzung von außen
 
-Die Stadtwehr ist so ausgestattet, dass sie auch große Lagen allein bewältigt. **Die Dorfwehren** (Kapitel 13) braucht sie selten — am ehesten ihre Tanklöschfahrzeuge bei Bränden im Wald oder Großbränden auf den Höfen; innerhalb der Stadt kaum. Kräfte des **Kreises** sind die **absolute Ausnahme**; über sie entscheidet der B-Dienst.
+Die Stadtwehr ist so ausgestattet, dass sie auch große Lagen allein bewältigt. **Die Dorfwehren** (Kapitel 13) braucht sie selten — am ehesten ihre Tanklöschfahrzeuge bei Bränden im Wald oder Großbränden auf den Höfen; innerhalb der Stadt kaum. Kräfte des **Landes** sind die **absolute Ausnahme**; über sie entscheidet der B-Dienst.
 
 ### Nachforderung
 
@@ -601,7 +601,7 @@ Die Stadtwehr ist so ausgestattet, dass sie auch große Lagen allein bewältigt.
 |---|---|
 | **Eigene Ansprechpartner** (Peers) | Mitglieder mit Ausbildung in der Einsatznachsorge: Morag MacLeod, Nadia Rahimi und für Nordwest Kenji Wolff; wer reden möchte, meldet sich bei ihnen, jederzeit |
 | **Notfallseelsorge der Kirche** | kommt auf Anforderung an die Einsatzstelle und an die Wache, für Einsatzkräfte wie für Betroffene; vermittelt bei Bedarf an Fachstellen *(Personen im Band der Kirche, offen)* |
-| **Nachsorgeteam des Kreises** | bei Großlagen und auf Wunsch der Wehrleitung |
+| **Nachsorgeteam des Landes** | bei Großlagen und auf Wunsch der Wehrleitung |
 
 ### Was üblich ist
 
@@ -797,7 +797,7 @@ Die Wehren von Glenhaven, Neelville und Candlewick sind **eigene Wehren** mit ei
 | Mit wem | Woran |
 |---|---|
 | **Leitstelle** | alarmiert Stadt und Dörfer nach Stichwort und Nachforderung (Kapitel 9) |
-| **Kreis** | Messkräfte, Führungsunterstützung und weitere Wechsellader — nur als Ausnahme |
+| **Land** | Messkräfte, Führungsunterstützung und weitere Wechsellader — nur als Ausnahme |
 | **Rettungsdienst** | Rettungswache am Krankenhaus in Klosterbrunn; die Wehr hilft bei Tragehilfe und Notfalltüröffnung, stellt mit dem AB MANV/BHP 50 den Behandlungsplatz; die **SEG-V** des Trägers versorgt die Einsatzkräfte (Kapitel 10) |
 | **Polizei** | Polizeiinspektion in der Unterstadt; die Verkehrssicherung ist Aufgabe der Polizei — bis sie eintrifft, sichert die Wehr die Einsatzstelle ab und stellt danach das Material, den Posten übernimmt die Polizei; die Wehr öffnet Türen auch für die Polizei |
 | **Bergwacht** | eigene Organisation *(Band offen)*; die Bergwacht rettet im Gelände, an der Seilbahn und auf den Pisten, die Wehr bringt Technik, Licht und Kräfte |

@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - trinkt jeden Morgen den Tee von Damaris Desmarais und gibt ihr dafür die Zahlen der Nacht von Hand geschrieben
-- Schichtleiter im Heizkraftwerk
+- Schichtleiter in der Netzleitstelle
 
 ## Verbunden mit
 - [[Stadtwerke]] · [[Carlotta Babineau]] · [[Floyd Wahl]] · [[Mona Berger]] · [[Damaris Desmarais]]

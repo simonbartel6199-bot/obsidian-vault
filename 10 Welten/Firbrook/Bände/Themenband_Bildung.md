@@ -248,6 +248,6 @@
 
 **Ins Schulzentrum.** Nach der vierten Klasse fahren die meisten mit der Straßenbahn: Harris Oldroyd mit der Linie 3 über den Kanal, Ivy Turner, die mit der Linie 1 noch zur Grundschule fährt, winkt jeden Morgen Hamish Drummond am Fenster zu. Die Kinder der Fischerwiek gehen zu Fuß oder fahren mit dem Rad. An der Haltestelle Schulzentrum steht ab sieben der Kiosk Strachan, und hinter dem Westtor die Schlange vor der Bäckerei Andersen.
 
-**Was lästig ist.** Morgens zwischen halb acht und acht sind die Bahnen an der Sveinssonstraße voll. Wenn der Pass zu ist, fährt der Passbus aus Candlewick nicht, und die Kinder lernen an diesen Tagen bei Eilidh Gunn in der Dorfschule mit.
+**Was lästig ist.** Morgens zwischen halb acht und acht sind die Bahnen an der Sveinssonstraße voll. Bei Lawinengefahr fährt der Passbus aus Candlewick nicht, und die Kinder lernen an diesen Tagen bei Eilidh Gunn in der Dorfschule mit.
 
 **Was schön ist.** Im Advent fahren die Kinder durch die beleuchtete Stadt nach Hause, und am letzten Schultag vor Weihnachten tragen sie den Lebkuchen aus der Mensa in der Bahn heim.

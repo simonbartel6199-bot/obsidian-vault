@@ -18,7 +18,7 @@
 | **Straßen und Brücken** | vier Hauptstraßen von den Toren der Altstadt zum Hauptplatz, der Aubry-Ring, die Achsen nach Ost und West; die Kanalbrücken der Hauptstraßen (ST-12) und die Brücke des Aubry-Rings über den Mühlkanal (ST-25); zwei Passstraßen aus dem Tal, über den Salzpass und den Pilgrims Pass |
 | **Güterverkehr** | Güterbahnhof Gartenfeld, Anschlussgleise zum Gewerbe an der Bahn und zum Heizkraftwerk |
 | **Telefon, Internet, Post** | Glasfaser der Stadtwerke in Stadt und Dörfern; Mobilfunk im Tal; Post an der Salzstraße (ST-16), in Candlewick im General Store |
-| **Träger** | Stadtwerke für Wasser, Strom, Fernwärme, Abwasser, Glasfaser und den Bauhof; Amt 66 Tiefbau für Straßen, Brücken und Durchlässe; Verkehrsbetriebe für Gleise und Güterverkehr |
+| **Träger** | Stadtwerke für Wasser, Strom, Fernwärme, Abwasser, Glasfaser und den Bauhof; Amt 66 Tiefbau für Straßen, Brücken und Durchlässe, der Bund für die Bundesstraße; Verkehrsbetriebe für Gleise und Güterverkehr |
 
 **Wer wofür zuständig ist.** Was durch Leitungen fließt, gehört den **Stadtwerken**: Sie erzeugen Strom und Wärme, fördern das Wasser, führen das Abwasser ab und legen die Glasfaser (Organisationsband Stadtwerke). Was befahren wird, gehört der **Stadt**: Amt 66 Tiefbau unter **Leif Petersen** plant und unterhält Straßen, Brücken und Durchlässe, der Bauhof der Stadtwerke räumt, streut und flickt in ihrem Auftrag (Organisationsband Stadtverwaltung). Die Gleise und den Güterverkehr betreiben die **Firbrooker Verkehrsbetriebe** (Themenband Nahverkehr). Die Post betreibt ihre Filialen selbst.
 
@@ -171,7 +171,7 @@ Dazu heizt das Heizkraftwerk den Bahnhof (Gebäudeführer ST-45).
 | **Zu den Dörfern** | Landstraße nach Glenhaven, Dorfstraße von Neelville zur Bundesstraße, Passstraße Ost nach Candlewick; Feldwege zu den Einzelhöfen |
 | **Brücken** | Kanalbrücken der Salz- und der Diviciacosstraße (ST-12), Brücke des Aubry-Rings über den Mühlkanal (ST-25), dazu Brücken und Stege an den Grachten und am Speicherufer |
 | **Schutz** | je eine Lawinengalerie an den Passstraßen West und Ost |
-| **Träger** | Stadt, Amt 66 Tiefbau unter **Leif Petersen**; Räumen, Streuen und Flicken durch den Bauhof der Stadtwerke |
+| **Träger** | Stadt, Amt 66 Tiefbau unter **Leif Petersen**, für alle Straßen im Tal außer der Bundesstraße, die dem Bund gehört; Räumen, Streuen und Flicken durch den Bauhof der Stadtwerke |
 
 **Das Netz.** In die Altstadt führen vier Hauptstraßen von den Toren zum Hauptplatz; Durchgangsverkehr fährt außen über den Rhiannonring. Weiter draußen läuft der Aubry-Ring durch alle fünf äußeren Stadtteile, kreuzt alle Achsen und zweimal den Mühlkanal. Von ihm gehen die großen Straßen ab: die Ategnatastraße nach Norden zu Stadtverwaltung, Wasserwerk und Passstraße Nord, die Isabeaustraße nach Osten zu Betriebshöfen und Heizkraftwerk, die Senovirastraße zu Umspannwerk, Stadion und weiter nach Glenhaven, die Sveinssonstraße nach Westen zur Passstraße West, die Herluinstraße nach Süden zu Bahnhof, Kläranlage und Bundesstraße. Die Gassen der Altstadt sind 2,5 bis 6 m breit und gepflastert; die Hauptstraßen 12 m.
 

@@ -26,7 +26,7 @@ Zweihundert Jahre nach dem Brand in der Christnacht ist das Innere der Kathedral
 
 ## Verbunden mit
 - Ereignisse: [[Die Stille Halde (1741)]] · [[Der Brand im Vorland (1755)]] · [[Die Durchzüge (1799–1801)]] · [[Ollersgrund (Gebirge)]] · [[Vorland]]
-- Personen: [[Abt Adrien]] · [[Bischof Aled]] · [[Céleste]] · [[Florent]] · [[Fürst Gethin]] · [[Fürst Rhydian]] · [[Graham]] · [[Isla]] · [[Malcolm]] · [[Niall]] · [[Nuala]] · [[Wendel Gethin]]
+- Personen: [[Abt Adrien]] · [[Bischof Aled]] · [[Céleste]] · [[Florent]] · [[Fürst Gethin]] · [[Fürst Rhydian]] · [[Graham]] · [[Isla]] · [[Malcolm]] · [[Niall]] · [[Nuala]]
 - davor und danach: [[Die frühe Neuzeit (Epoche)]] · [[Hunger, Aufstand und Aufbruch (Epoche)]]
 
 ## Fundstellen

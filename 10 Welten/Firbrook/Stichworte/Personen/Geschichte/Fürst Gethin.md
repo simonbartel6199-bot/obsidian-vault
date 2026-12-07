@@ -18,7 +18,7 @@ Fürst Gethin hat wenig mehr als die Burg und seinen Namen.
 
 ## Stichworte
 - Fürst Gethin hat wenig mehr als die Burg und seinen Namen.
-- Wachtmeister Wendel Gethin sucht danach Zeugen gegen Ffion und findet keinen; sie wird freigesprochen.
+- Wachtmeister Wendel Gethin, ein Verwandter des Fürsten Gethin, sucht danach Zeugen gegen Ffion und findet keinen; sie wird freigesprochen.
 - Als Fürst Gethin die Kommende aufhebt, übergibt der letzte Komtur Florent das Hospiz am Salzpass dem Kloster und die Kranken dem Spital der Nuala.
 
 ## Verbunden mit

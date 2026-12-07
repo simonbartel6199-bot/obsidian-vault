@@ -30,7 +30,7 @@ Das Spital der Nuala vor dem Untertor wird in Stein gebaut, mit Saal, Kapelle un
 - … weitere 18 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Herluin]] · [[Senovira]] · [[Mairi]] · [[Fürst Gethin]] · [[Florent]] · [[Fionnán]] · [[Bronwen Ó Ceallaigh]] · [[Wendel Gethin]] · [[Spital der Nuala (Neustadt)]] · [[Gwilym Bernhardt]]
+- [[Herluin]] · [[Senovira]] · [[Mairi]] · [[Fürst Gethin]] · [[Florent]] · [[Fionnán]] · [[Bronwen Ó Ceallaigh]] · [[Spital der Nuala (Neustadt)]] · [[Gwilym Bernhardt]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-65 · Spital der Nuala · A]]
