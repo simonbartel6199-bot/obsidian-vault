@@ -216,6 +216,8 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 **Niko Tin (35), Zeitungs- und Tabakladen im Grand Hôtel** — verkauft Pfeifentabak, Postkarten und Fahrkarten für die Straßenbahn und raucht selbst nicht, „wegen des Namens“. Hat sich mit Marit Berg die Zeitungen aufgeteilt: Sie verkauft die aus dem Land, er die aus der Welt.
 
+**Celia Woodward (35), Wirtin der Crooked Lantern** — hat mit achtzehn bei Peggy Dunbar abends gezapft, um ihre Ausbildung zur Hotelfachfrau zu bezahlen, und nach Jahren in den Kurhotels das Pub 2021 übernommen. Den Schlüssel zum Hinterzimmer hat ihr Peggy selbst gebracht; die schiefe Laterne über der Tür hat sie nicht gerade hängen lassen und hängt vor jedem Heimspiel einen rot-schwarzen Schal daran. Seit sie hinter dem Tresen steht, kommen auch die Lanternmen vor dem Spiel wieder öfter zum Essen und nicht nur zum Trinken.
+
 *Kleine Geschäfte ohne eigene Personen: Bäckerei, Reiseproviant und Andenken in den Arkaden der Kuppelhalle, Reisebüro und Confiserie im Grand Hôtel.*
 
 #### Leise Verbindungen
@@ -350,7 +352,7 @@ Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie
 
 ---
 
-**Verteilung Gartenfeld.** Je zehn Benannte in den fünf Teilgebieten: 50, davon 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood), 37 neu; 23 Frauen und 27 Männer. Alter von 8 bis 76, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß.
+**Verteilung Gartenfeld.** Je zehn Benannte in den fünf Teilgebieten, dazu Celia Woodward als Wirtin der Crooked Lantern: 51, davon 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood), 38 neu; 24 Frauen und 27 Männer. Alter von 8 bis 76, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß.
 
 
 ## Fischerwiek

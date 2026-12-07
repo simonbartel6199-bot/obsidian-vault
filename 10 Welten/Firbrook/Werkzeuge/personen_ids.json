@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1216,
+ "naechste": 1217,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -12163,6 +12163,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Jugend"
+  },
+  {
+   "id": "FB-P-01216",
+   "seit": "2026-12-07",
+   "name": "Celia Woodward",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Celia Woodward.md",
+   "geburtsjahr": 1991,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Wirtin der Crooked Lantern; Am Bahnhof"
   }
  ],
  "weltjahr": 2026,

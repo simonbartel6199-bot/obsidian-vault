@@ -180,7 +180,7 @@ Gebäudeführer ST-64, **Eisenbahnerweg 1**, vor dem Stadtrand nordwestlich der 
 
 ### Vereinsheim · The Crooked Lantern
 
-Ein Pub am Bahnhof, in dem der Verein am ersten Adventssonntag 1900 im Hinterzimmer gegründet wurde. Über der Tür hängt eine schiefe Laterne, nach der das Pub heißt. Seitdem ist es das Vereinsheim: Hier treffen sich Mitglieder und Fans vor und nach jedem Spiel, und im Hinterzimmer tagt bis heute der Vorstand. **Adresse:** Bahnhofsplatz 3, das Eckhaus an der Südwestecke des Bahnhofsplatzes neben dem Bahnhof (Viertelband Gartenfeld). Kein eigener Eintrag im Gebäudeführer.
+Ein Pub am Bahnhof, in dem der Verein am ersten Adventssonntag 1900 im Hinterzimmer gegründet wurde. Über der Tür hängt eine schiefe Laterne, nach der das Pub heißt. Seitdem ist es das Vereinsheim: Hier treffen sich Mitglieder und Fans vor und nach jedem Spiel, und im Hinterzimmer tagt bis heute der Vorstand. Wirtin ist seit 2021 Celia Woodward (35), die einst bei Peggy Dunbar gezapft hat. **Adresse:** Bahnhofsplatz 3, das Eckhaus an der Südwestecke des Bahnhofsplatzes neben dem Bahnhof (Viertelband Gartenfeld). Kein eigener Eintrag im Gebäudeführer.
 
 ## Kapitel 5 · Vereinsstruktur
 
