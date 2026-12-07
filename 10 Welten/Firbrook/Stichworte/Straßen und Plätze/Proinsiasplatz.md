@@ -33,6 +33,8 @@ der Kirchplatz vor der Kirche der Gärtner
   - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-24 · Kirche · C]]
+- [[Themenband_Bildung]]
+  - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Die Gärtnerkirche in Gartenfeld]]
 - [[Themenband_Kitas]]

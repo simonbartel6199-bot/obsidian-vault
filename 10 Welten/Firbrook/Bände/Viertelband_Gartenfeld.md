@@ -275,7 +275,7 @@ Wartehäuschen im Stil des Viertels: am Bahnhof aus Eisen und Glas wie die Halle
 | Bereich | Was es gibt | Wo |
 |---|---|---|
 | **Bahn und Bus** | Bahnhof mit Busbahnhof, Reisezentrum, Wartesaal, Restaurant und fünf Läden in der Kuppelhalle | Bahnhofsplatz (ST-23) |
-| **Grundschulen** | zwei: die große im Osten auf rund 1 ha, vierzügig, zugleich für einen Teil der Kinder aus der Neustadt; die kleinere im Westen auf rund 0,74 ha, dreizügig | Osten und Westen des Wohngebiets |
+| **Grundschulen** | drei *(Entwurf)*: die große im Osten auf rund 1 ha, vierzügig, zugleich für einen Teil der Kinder aus der Neustadt; die kleinere im Westen auf rund 0,74 ha, dreizügig; die jüngste im Norden auf rund 1,16 ha, vierzügig, in Fachwerk wie das Wohngebiet | Osten, Westen und Norden des Wohngebiets |
 | **Kinder** | sieben Kitas auf je rund 2.500 m² für je rund 90 Kinder, zusammen rund 630 Plätze; eine davon in Trägerschaft der evangelischen Gemeinde der Gärtnerkirche | über das Wohngebiet verteilt, fünf im Westen, zwei im Osten |
 | **Gesundheit** | Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte in den Erdgeschossen des Bahnhofsviertels; drei Apotheken | Bahnhofsplatz, Herluinstraße, Proinsiasplatz |
 | **Einkaufen** | Läden in jedem vierten Haus des Bahnhofsviertels; zwei inhabergeführte Lebensmittelmärkte im Erdgeschoss des Bahnhofsviertels; Bäcker, Metzger und Läden im Bahnhof; Gemüse aus der Gärtnerei | Bahnhofsviertel, Herluinstraße, Bahnhof |
@@ -374,6 +374,7 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 | Tankstelle Herluinstraße | Herluinstraße 109 |
 | Grundschule im Osten | Lupinenweg 32 |
 | Grundschule im Westen | Wirsingstraße 61 |
+| Grundschule im Norden *(Entwurf)* | FitzHamonstraße 65 |
 | Kita | Sonnenblumenstraße 54 |
 | Kita | Kartoffelstraße 36 |
 | Kita | Möhrenstraße 144 |
@@ -417,7 +418,7 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 | **Hotels und Pensionen** | Bahnhofsplatz und Bahnhofsviertel | rund **250** | Themenband Sehenswürdigkeiten und Tourismus |
 | **Praxen, Apotheken, Post, Bank** | Bahnhofsviertel, Herluinstraße | rund **250** | — |
 | **Büros** | Obergeschosse an Herluinstraße und Bahnhofsplatz | rund **250** | — |
-| **Schulen und Kitas** | zwei Grundschulen, sieben Kitas | rund **230** | Themenband Bildung, Themenband Kitas |
+| **Schulen und Kitas** | drei Grundschulen, sieben Kitas | rund **260** *(Entwurf)* | Themenband Bildung, Themenband Kitas |
 | **Gärtnerei und Gärtnerkirche** | Wohngebiet | rund **30** | — |
 
 **Kein großer Betrieb, aber ein großer Knoten.** Kein einzelnes Haus hat mehr als hundert Beschäftigte; was Gartenfeld prägt, ist der Takt des Bahnhofs. Zur vollen Stunde, wenn der RE kommt und geht, füllen sich Bahnhofsplatz und Herluinstraße; dazwischen ist es ruhig.
@@ -445,7 +446,7 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 - **Im Kanalviertel:** Paare und Alleinstehende in den Grachtenhäusern, Künstler und Handwerker über ihren Werkstätten im Souterrain.
 - **Im Wohngebiet am Rand:** Familien in den frei stehenden Häusern und den Gärtnerhöfen; hier wohnen die alten Gärtnerfamilien seit Generationen.
 
-**Altersbild.** Median rund **38 Jahre**, gegen rund 41 in der ganzen Stadt (Gesellschaftsstruktur Kap. 1). Viele Kinder: zwei Grundschulen und sieben Kitas sind voll. Die Älteren wohnen eher in den Gärtnerhöfen und am Kanal, die Jungen im Bahnhofsviertel.
+**Altersbild.** Median rund **38 Jahre**, gegen rund 41 in der ganzen Stadt (Gesellschaftsstruktur Kap. 1). Viele Kinder: drei Grundschulen und sieben Kitas sind voll. Die Älteren wohnen eher in den Gärtnerhöfen und am Kanal, die Jungen im Bahnhofsviertel.
 
 **Eigentum und Miete**. Das Bahnhofsviertel ist vor allem Miete: Viele Häuser gehören noch den Erben der Bauherren der Gründerzeit oder Genossenschaften. Am Kanal gehören die Häuser meist Familien, die oben selbst wohnen und unten vermieten. Im Wohngebiet wohnen die meisten im eigenen Haus. Wohnen ist günstiger als in der Neustadt und teurer als in der Fischerwiek.
 
@@ -544,6 +545,9 @@ Die Menschen Gartenfelds stehen im **Buch der Menschen Firbrooks**, Abschnitt Ga
 | Im Wohngebiet am Rand | Lachlan McLaren (27), Gärtner |
 | Im Wohngebiet am Rand | Benoît Gosselin (42), Pendler |
 | Im Wohngebiet am Rand | Saoirse Duffy (35), Grundschullehrerin |
+| Im Wohngebiet am Rand | Lucille Cloutier (50), Rektorin der Grundschule Gartenfeld Nord *(Entwurf)* |
+| Im Wohngebiet am Rand | Emmanuelle McBride (33), Lehrerin an der Grundschule Gartenfeld Nord *(Entwurf)* |
+| Im Wohngebiet am Rand | Rupert Whelan (56), Hausmeister der Grundschule Gartenfeld Nord *(Entwurf)* |
 | Im Wohngebiet am Rand | Mila Kowalski (8), Schülerin |
 | Im Wohngebiet am Rand | Peter Silie (33), Gärtnerhof |
 | Gewerbe an der Bahn und Güterbahnhof | Hagen Jenkins (29), Radwerkstatt Jenkins |

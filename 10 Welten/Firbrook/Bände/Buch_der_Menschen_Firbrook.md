@@ -306,7 +306,13 @@ Rees backt mit der Butter von Rine. Lorenzen wohnt über Russo und steht ihm Mod
 
 **Peter Silie (33), Gärtnerhof** — bewirtschaftet den Gemüsegarten hinter einem der alten Gärtnerhöfe und verkauft Kräuter im Hofladen der Gärtnerei MacLean. Hat den Witz über seinen Namen so oft gehört, dass er ihn auf die Bündel schreibt: „Silies Petersilie“.
 
-*Kleine Geschäfte ohne eigene Personen: Lebensmittelmarkt, zweite Grundschule, die übrigen Kitas und eine Apotheke im Wohngebiet.*
+**Lucille Cloutier (50), Rektorin der Grundschule Gartenfeld Nord** *(Entwurf)* — hat die neue Schule an der FitzHamonstraße vom ersten Tag an aufgebaut und jedes Fach selbst eingeräumt. Läutet morgens die alte Handglocke aus der Gärtnerkirche, die Lindsay Gray ihr geliehen hat, und hat jeder Klasse ein Beet am Proinsiasplatz besorgt. Wohnt in einem Fachwerkhaus am Tomatenweg und sitzt abends mit den Nachbarinnen auf der Bank vor der Bäckerei Fontaine.
+
+**Emmanuelle McBride (33), Grundschullehrerin** *(Entwurf)* — hat die erste Klasse an der Grundschule Gartenfeld Nord und bringt jedem Kind im ersten Advent bei, einen Stern aus Stroh zu binden; die Sterne hängen dann bis Lichtmess in den Fenstern zur FitzHamonstraße. Fährt mit dem Rad aus dem Kanalviertel zur Schule, auch im Schnee, mit Spikes. Singt samstags im Chor der Gärtnerkirche.
+
+**Rupert Whelan (56), Hausmeister der Grundschule Gartenfeld Nord** *(Entwurf)* — war dreißig Jahre Zimmermann und hält das Fachwerk der Schule selbst in Schuss; jeden Sommer streicht er ein Gefach neu, jedes Jahr in einer anderen Farbe, die die vierten Klassen wählen. Räumt im Winter den Schulhof vor sechs Uhr, damit die Kinder als Erste darauf rodeln. Tauscht mit Thilo Beck vom Lupinenweg Werkzeug und Ratschläge.
+
+*Kleine Geschäfte ohne eigene Personen: Lebensmittelmarkt, Grundschule Gartenfeld West, die übrigen Kitas und eine Apotheke im Wohngebiet.*
 
 #### Leise Verbindungen
 

@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1170,
+ "naechste": 1173,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -11703,6 +11703,36 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Angestellter, Fahrzeuge und Gerät"
+  },
+  {
+   "id": "FB-P-01170",
+   "seit": "2026-12-07",
+   "name": "Lucille Cloutier",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Lucille Cloutier.md",
+   "geburtsjahr": 1976,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Rektorin der Grundschule Gartenfeld Nord; Im Wohngebiet am Rand"
+  },
+  {
+   "id": "FB-P-01171",
+   "seit": "2026-12-07",
+   "name": "Emmanuelle McBride",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Emmanuelle McBride.md",
+   "geburtsjahr": 1993,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Grundschullehrerin; Grundschule Gartenfeld Nord *(Entwurf)*; Im Wohngebiet am Rand"
+  },
+  {
+   "id": "FB-P-01172",
+   "seit": "2026-12-07",
+   "name": "Rupert Whelan",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Rupert Whelan.md",
+   "geburtsjahr": 1970,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Hausmeister der Grundschule Gartenfeld Nord; Im Wohngebiet am Rand"
   }
  ],
  "weltjahr": 2026,

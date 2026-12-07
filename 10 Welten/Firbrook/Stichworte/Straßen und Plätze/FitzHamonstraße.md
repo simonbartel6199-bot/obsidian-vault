@@ -24,3 +24,11 @@ die Wohnstraße vom Kanalviertel durch das Wohngebiet zum Proinsiasplatz
 ## Fundstellen
 - [[Viertelband_Gartenfeld]]
   - [[Viertelband_Gartenfeld#Die Straßen]]
+  - [[Viertelband_Gartenfeld#Adressen]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]
+- [[Stadtband]]
+  - [[Stadtband#Einrichtungen in den Stadtteilen]]
+- [[Themenband_Bildung]]
+  - [[Themenband_Bildung#1 · Überblick]]
+  - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]

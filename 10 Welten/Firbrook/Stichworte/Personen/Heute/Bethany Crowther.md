@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - wohnt im Cottage ihres Urgroßvaters Wilfred, das 1927 bis zum Fensterbrett im Wasser stand, und zeigt jeder dritten Klasse die Marke an ihrer Hauswand
 - Hat dieselbe Marke an jedes Nachbarhaus nachgezogen, als die Farbe verblasste
 - Ignacestraße 10, Klosterbrunn
-- rund 120 Kinder in sechs Klassen
+- rund 160 Kinder in acht Klassen *(Entwurf)*
 - Klosterbrunn, ein Teil der Neustadt
 
 ## Verbunden mit

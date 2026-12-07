@@ -2715,6 +2715,51 @@
   "art": "prosa"
  },
  {
+  "name": "Lucille Cloutier",
+  "alter": 50,
+  "rolle": "Rektorin der Grundschule Gartenfeld Nord",
+  "text": "*(Entwurf)* — hat die neue Schule an der FitzHamonstraße vom ersten Tag an aufgebaut und jedes Fach selbst eingeräumt. Läutet morgens die alte Handglocke aus der Gärtnerkirche, die Lindsay Gray ihr geliehen hat, und hat jeder Klasse ein Beet am Proinsiasplatz besorgt. Wohnt in einem Fachwerkhaus am Tomatenweg und sitzt abends mit den Nachbarinnen auf der Bank vor der Bäckerei Fontaine.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Im Wohngebiet am Rand",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Gartenfeld",
+   "Im Wohngebiet am Rand"
+  ],
+  "zeile": 309,
+  "art": "prosa"
+ },
+ {
+  "name": "Emmanuelle McBride",
+  "alter": 33,
+  "rolle": "Grundschullehrerin",
+  "text": "*(Entwurf)* — hat die erste Klasse an der Grundschule Gartenfeld Nord und bringt jedem Kind im ersten Advent bei, einen Stern aus Stroh zu binden; die Sterne hängen dann bis Lichtmess in den Fenstern zur FitzHamonstraße. Fährt mit dem Rad aus dem Kanalviertel zur Schule, auch im Schnee, mit Spikes. Singt samstags im Chor der Gärtnerkirche.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Im Wohngebiet am Rand",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Gartenfeld",
+   "Im Wohngebiet am Rand"
+  ],
+  "zeile": 311,
+  "art": "prosa"
+ },
+ {
+  "name": "Rupert Whelan",
+  "alter": 56,
+  "rolle": "Hausmeister der Grundschule Gartenfeld Nord",
+  "text": "*(Entwurf)* — war dreißig Jahre Zimmermann und hält das Fachwerk der Schule selbst in Schuss; jeden Sommer streicht er ein Gefach neu, jedes Jahr in einer anderen Farbe, die die vierten Klassen wählen. Räumt im Winter den Schulhof vor sechs Uhr, damit die Kinder als Erste darauf rodeln. Tauscht mit Thilo Beck vom Lupinenweg Werkzeug und Ratschläge.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Im Wohngebiet am Rand",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Gartenfeld",
+   "Im Wohngebiet am Rand"
+  ],
+  "zeile": 313,
+  "art": "prosa"
+ },
+ {
   "name": "Hagen Jenkins",
   "alter": 29,
   "rolle": "Radwerkstatt Jenkins",
@@ -2726,7 +2771,7 @@
    "Gartenfeld",
    "Gewerbe an der Bahn und Güterbahnhof"
   ],
-  "zeile": 319,
+  "zeile": 325,
   "art": "prosa"
  },
  {
@@ -2741,7 +2786,7 @@
    "Gartenfeld",
    "Gewerbe an der Bahn und Güterbahnhof"
   ],
-  "zeile": 321,
+  "zeile": 327,
   "art": "prosa"
  },
  {
@@ -2756,7 +2801,7 @@
    "Gartenfeld",
    "Gewerbe an der Bahn und Güterbahnhof"
   ],
-  "zeile": 323,
+  "zeile": 329,
   "art": "prosa"
  },
  {
@@ -2771,7 +2816,7 @@
    "Gartenfeld",
    "Gewerbe an der Bahn und Güterbahnhof"
   ],
-  "zeile": 325,
+  "zeile": 331,
   "art": "prosa"
  },
  {
@@ -2786,7 +2831,7 @@
    "Gartenfeld",
    "Gewerbe an der Bahn und Güterbahnhof"
   ],
-  "zeile": 327,
+  "zeile": 333,
   "art": "prosa"
  },
  {
@@ -2801,7 +2846,7 @@
    "Gartenfeld",
    "Gewerbe an der Bahn und Güterbahnhof"
   ],
-  "zeile": 329,
+  "zeile": 335,
   "art": "prosa"
  },
  {
@@ -2816,7 +2861,7 @@
    "Gartenfeld",
    "Gewerbe an der Bahn und Güterbahnhof"
   ],
-  "zeile": 331,
+  "zeile": 337,
   "art": "prosa"
  },
  {
@@ -2831,7 +2876,7 @@
    "Gartenfeld",
    "Gewerbe an der Bahn und Güterbahnhof"
   ],
-  "zeile": 333,
+  "zeile": 339,
   "art": "prosa"
  },
  {
@@ -2846,7 +2891,7 @@
    "Gartenfeld",
    "Gewerbe an der Bahn und Güterbahnhof"
   ],
-  "zeile": 335,
+  "zeile": 341,
   "art": "prosa"
  },
  {
@@ -2861,7 +2906,7 @@
    "Gartenfeld",
    "Gewerbe an der Bahn und Güterbahnhof"
   ],
-  "zeile": 337,
+  "zeile": 343,
   "art": "prosa"
  },
  {
@@ -2876,7 +2921,7 @@
    "Fischerwiek",
    "Altwiek"
   ],
-  "zeile": 358,
+  "zeile": 364,
   "art": "prosa"
  },
  {
@@ -2891,7 +2936,7 @@
    "Fischerwiek",
    "Altwiek"
   ],
-  "zeile": 360,
+  "zeile": 366,
   "art": "prosa"
  },
  {
@@ -2906,7 +2951,7 @@
    "Fischerwiek",
    "Altwiek"
   ],
-  "zeile": 362,
+  "zeile": 368,
   "art": "prosa"
  },
  {
@@ -2921,7 +2966,7 @@
    "Fischerwiek",
    "Altwiek"
   ],
-  "zeile": 364,
+  "zeile": 370,
   "art": "prosa"
  },
  {
@@ -2936,7 +2981,7 @@
    "Fischerwiek",
    "Altwiek"
   ],
-  "zeile": 366,
+  "zeile": 372,
   "art": "prosa"
  },
  {
@@ -2951,7 +2996,7 @@
    "Fischerwiek",
    "Altwiek"
   ],
-  "zeile": 368,
+  "zeile": 374,
   "art": "prosa"
  },
  {
@@ -2966,7 +3011,7 @@
    "Fischerwiek",
    "Altwiek"
   ],
-  "zeile": 370,
+  "zeile": 376,
   "art": "prosa"
  },
  {
@@ -2981,7 +3026,7 @@
    "Fischerwiek",
    "Altwiek"
   ],
-  "zeile": 372,
+  "zeile": 378,
   "art": "prosa"
  },
  {
@@ -2996,7 +3041,7 @@
    "Fischerwiek",
    "Altwiek"
   ],
-  "zeile": 374,
+  "zeile": 380,
   "art": "prosa"
  },
  {
@@ -3011,7 +3056,7 @@
    "Fischerwiek",
    "Altwiek"
   ],
-  "zeile": 376,
+  "zeile": 382,
   "art": "prosa"
  },
  {
@@ -3026,7 +3071,7 @@
    "Fischerwiek",
    "Bunte Reihe"
   ],
-  "zeile": 388,
+  "zeile": 394,
   "art": "prosa"
  },
  {
@@ -3041,7 +3086,7 @@
    "Fischerwiek",
    "Bunte Reihe"
   ],
-  "zeile": 390,
+  "zeile": 396,
   "art": "prosa"
  },
  {
@@ -3056,7 +3101,7 @@
    "Fischerwiek",
    "Bunte Reihe"
   ],
-  "zeile": 392,
+  "zeile": 398,
   "art": "prosa"
  },
  {
@@ -3071,7 +3116,7 @@
    "Fischerwiek",
    "Bunte Reihe"
   ],
-  "zeile": 394,
+  "zeile": 400,
   "art": "prosa"
  },
  {
@@ -3086,7 +3131,7 @@
    "Fischerwiek",
    "Bunte Reihe"
   ],
-  "zeile": 396,
+  "zeile": 402,
   "art": "prosa"
  },
  {
@@ -3101,7 +3146,7 @@
    "Fischerwiek",
    "Bunte Reihe"
   ],
-  "zeile": 398,
+  "zeile": 404,
   "art": "prosa"
  },
  {
@@ -3116,7 +3161,7 @@
    "Fischerwiek",
    "Bunte Reihe"
   ],
-  "zeile": 400,
+  "zeile": 406,
   "art": "prosa"
  },
  {
@@ -3131,7 +3176,7 @@
    "Fischerwiek",
    "Bunte Reihe"
   ],
-  "zeile": 402,
+  "zeile": 408,
   "art": "prosa"
  },
  {
@@ -3146,7 +3191,7 @@
    "Fischerwiek",
    "Bunte Reihe"
   ],
-  "zeile": 404,
+  "zeile": 410,
   "art": "prosa"
  },
  {
@@ -3161,7 +3206,7 @@
    "Fischerwiek",
    "Bunte Reihe"
   ],
-  "zeile": 406,
+  "zeile": 412,
   "art": "prosa"
  },
  {
@@ -3176,7 +3221,7 @@
    "Fischerwiek",
    "Sveinssonstraße"
   ],
-  "zeile": 418,
+  "zeile": 424,
   "art": "prosa"
  },
  {
@@ -3191,7 +3236,7 @@
    "Fischerwiek",
    "Sveinssonstraße"
   ],
-  "zeile": 420,
+  "zeile": 426,
   "art": "prosa"
  },
  {
@@ -3206,7 +3251,7 @@
    "Fischerwiek",
    "Sveinssonstraße"
   ],
-  "zeile": 422,
+  "zeile": 428,
   "art": "prosa"
  },
  {
@@ -3221,7 +3266,7 @@
    "Fischerwiek",
    "Sveinssonstraße"
   ],
-  "zeile": 424,
+  "zeile": 430,
   "art": "prosa"
  },
  {
@@ -3236,7 +3281,7 @@
    "Fischerwiek",
    "Sveinssonstraße"
   ],
-  "zeile": 426,
+  "zeile": 432,
   "art": "prosa"
  },
  {
@@ -3251,7 +3296,7 @@
    "Fischerwiek",
    "Sveinssonstraße"
   ],
-  "zeile": 428,
+  "zeile": 434,
   "art": "prosa"
  },
  {
@@ -3266,7 +3311,7 @@
    "Fischerwiek",
    "Sveinssonstraße"
   ],
-  "zeile": 430,
+  "zeile": 436,
   "art": "prosa"
  },
  {
@@ -3281,7 +3326,7 @@
    "Fischerwiek",
    "Sveinssonstraße"
   ],
-  "zeile": 432,
+  "zeile": 438,
   "art": "prosa"
  },
  {
@@ -3296,7 +3341,7 @@
    "Fischerwiek",
    "Sveinssonstraße"
   ],
-  "zeile": 434,
+  "zeile": 440,
   "art": "prosa"
  },
  {
@@ -3311,7 +3356,7 @@
    "Fischerwiek",
    "Sveinssonstraße"
   ],
-  "zeile": 436,
+  "zeile": 442,
   "art": "prosa"
  },
  {
@@ -3326,7 +3371,7 @@
    "Fischerwiek",
    "Schulzentrum"
   ],
-  "zeile": 448,
+  "zeile": 454,
   "art": "prosa"
  },
  {
@@ -3341,7 +3386,7 @@
    "Fischerwiek",
    "Schulzentrum"
   ],
-  "zeile": 450,
+  "zeile": 456,
   "art": "prosa"
  },
  {
@@ -3356,7 +3401,7 @@
    "Fischerwiek",
    "Schulzentrum"
   ],
-  "zeile": 452,
+  "zeile": 458,
   "art": "prosa"
  },
  {
@@ -3371,7 +3416,7 @@
    "Fischerwiek",
    "Schulzentrum"
   ],
-  "zeile": 454,
+  "zeile": 460,
   "art": "prosa"
  },
  {
@@ -3386,7 +3431,7 @@
    "Fischerwiek",
    "Schulzentrum"
   ],
-  "zeile": 456,
+  "zeile": 462,
   "art": "prosa"
  },
  {
@@ -3401,7 +3446,7 @@
    "Fischerwiek",
    "Schulzentrum"
   ],
-  "zeile": 458,
+  "zeile": 464,
   "art": "prosa"
  },
  {
@@ -3416,7 +3461,7 @@
    "Fischerwiek",
    "Schulzentrum"
   ],
-  "zeile": 460,
+  "zeile": 466,
   "art": "prosa"
  },
  {
@@ -3431,7 +3476,7 @@
    "Fischerwiek",
    "Schulzentrum"
   ],
-  "zeile": 462,
+  "zeile": 468,
   "art": "prosa"
  },
  {
@@ -3446,7 +3491,7 @@
    "Fischerwiek",
    "Schulzentrum"
   ],
-  "zeile": 464,
+  "zeile": 470,
   "art": "prosa"
  },
  {
@@ -3461,7 +3506,7 @@
    "Fischerwiek",
    "Schulzentrum"
   ],
-  "zeile": 466,
+  "zeile": 472,
   "art": "prosa"
  },
  {
@@ -3476,7 +3521,7 @@
    "Fischerwiek",
    "Am Stadtrand"
   ],
-  "zeile": 478,
+  "zeile": 484,
   "art": "prosa"
  },
  {
@@ -3491,7 +3536,7 @@
    "Fischerwiek",
    "Am Stadtrand"
   ],
-  "zeile": 480,
+  "zeile": 486,
   "art": "prosa"
  },
  {
@@ -3506,7 +3551,7 @@
    "Fischerwiek",
    "Am Stadtrand"
   ],
-  "zeile": 482,
+  "zeile": 488,
   "art": "prosa"
  },
  {
@@ -3521,7 +3566,7 @@
    "Fischerwiek",
    "Am Stadtrand"
   ],
-  "zeile": 484,
+  "zeile": 490,
   "art": "prosa"
  },
  {
@@ -3536,7 +3581,7 @@
    "Fischerwiek",
    "Am Stadtrand"
   ],
-  "zeile": 486,
+  "zeile": 492,
   "art": "prosa"
  },
  {
@@ -3551,7 +3596,7 @@
    "Fischerwiek",
    "Am Stadtrand"
   ],
-  "zeile": 488,
+  "zeile": 494,
   "art": "prosa"
  },
  {
@@ -3566,7 +3611,7 @@
    "Fischerwiek",
    "Am Stadtrand"
   ],
-  "zeile": 490,
+  "zeile": 496,
   "art": "prosa"
  },
  {
@@ -3581,7 +3626,7 @@
    "Fischerwiek",
    "Am Stadtrand"
   ],
-  "zeile": 492,
+  "zeile": 498,
   "art": "prosa"
  },
  {
@@ -3596,7 +3641,7 @@
    "Fischerwiek",
    "Am Stadtrand"
   ],
-  "zeile": 494,
+  "zeile": 500,
   "art": "prosa"
  },
  {
@@ -3611,7 +3656,7 @@
    "Fischerwiek",
    "Am Stadtrand"
   ],
-  "zeile": 496,
+  "zeile": 502,
   "art": "prosa"
  },
  {
@@ -3625,7 +3670,7 @@
    "Buch der Menschen Firbrooks *(Entwurf)*",
    "Im Wald an der Passstraße West"
   ],
-  "zeile": 513,
+  "zeile": 519,
   "art": "prosa"
  },
  {
@@ -3639,7 +3684,7 @@
    "Buch der Menschen Firbrooks *(Entwurf)*",
    "Bei den Stadtwerken"
   ],
-  "zeile": 522,
+  "zeile": 528,
   "art": "prosa"
  },
  {
@@ -3653,7 +3698,7 @@
    "Buch der Menschen Firbrooks *(Entwurf)*",
    "Bei den Stadtwerken"
   ],
-  "zeile": 524,
+  "zeile": 530,
   "art": "prosa"
  },
  {
@@ -3667,7 +3712,7 @@
    "Buch der Menschen Firbrooks *(Entwurf)*",
    "Bei den Stadtwerken"
   ],
-  "zeile": 526,
+  "zeile": 532,
   "art": "prosa"
  },
  {
@@ -3681,7 +3726,7 @@
    "Buch der Menschen Firbrooks *(Entwurf)*",
    "Bei den Stadtwerken"
   ],
-  "zeile": 528,
+  "zeile": 534,
   "art": "prosa"
  },
  {
@@ -3695,7 +3740,7 @@
    "Buch der Menschen Firbrooks *(Entwurf)*",
    "Bei den Stadtwerken"
   ],
-  "zeile": 530,
+  "zeile": 536,
   "art": "prosa"
  },
  {
@@ -3709,7 +3754,7 @@
    "Buch der Menschen Firbrooks *(Entwurf)*",
    "Bei den Stadtwerken"
   ],
-  "zeile": 532,
+  "zeile": 538,
   "art": "prosa"
  },
  {
@@ -3723,7 +3768,7 @@
    "Buch der Menschen Firbrooks *(Entwurf)*",
    "Bei den Stadtwerken"
   ],
-  "zeile": 534,
+  "zeile": 540,
   "art": "prosa"
  },
  {
@@ -3737,7 +3782,7 @@
    "Buch der Menschen Firbrooks *(Entwurf)*",
    "Bei den Stadtwerken"
   ],
-  "zeile": 536,
+  "zeile": 542,
   "art": "prosa"
  },
  {
@@ -3751,7 +3796,7 @@
    "Buch der Menschen Firbrooks *(Entwurf)*",
    "Bei den Stadtwerken"
   ],
-  "zeile": 538,
+  "zeile": 544,
   "art": "prosa"
  },
  {
@@ -3765,7 +3810,7 @@
    "Buch der Menschen Firbrooks *(Entwurf)*",
    "Bei den Stadtwerken"
   ],
-  "zeile": 540,
+  "zeile": 546,
   "art": "prosa"
  },
  {
@@ -3779,7 +3824,7 @@
    "Buch der Menschen Firbrooks *(Entwurf)*",
    "Bei den Stadtwerken"
   ],
-  "zeile": 542,
+  "zeile": 548,
   "art": "prosa"
  },
  {
@@ -3793,7 +3838,7 @@
    "Buch der Menschen Firbrooks *(Entwurf)*",
    "Bei den Stadtwerken"
   ],
-  "zeile": 544,
+  "zeile": 550,
   "art": "prosa"
  },
  {
@@ -3807,7 +3852,7 @@
    "Buch der Menschen Firbrooks *(Entwurf)*",
    "Bei den Stadtwerken"
   ],
-  "zeile": 546,
+  "zeile": 552,
   "art": "prosa"
  },
  {
@@ -3821,7 +3866,7 @@
    "Buch der Menschen Firbrooks *(Entwurf)*",
    "Bei den Stadtwerken"
   ],
-  "zeile": 548,
+  "zeile": 554,
   "art": "prosa"
  },
  {
@@ -3835,7 +3880,7 @@
    "Buch der Menschen Firbrooks *(Entwurf)*",
    "Bei den Stadtwerken"
   ],
-  "zeile": 550,
+  "zeile": 556,
   "art": "prosa"
  },
  {
@@ -3850,7 +3895,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 566,
+  "zeile": 572,
   "art": "prosa"
  },
  {
@@ -3865,7 +3910,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 568,
+  "zeile": 574,
   "art": "prosa"
  },
  {
@@ -3880,7 +3925,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 570,
+  "zeile": 576,
   "art": "prosa"
  },
  {
@@ -3895,7 +3940,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 572,
+  "zeile": 578,
   "art": "prosa"
  },
  {
@@ -3910,7 +3955,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 574,
+  "zeile": 580,
   "art": "prosa"
  },
  {
@@ -3925,7 +3970,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 576,
+  "zeile": 582,
   "art": "prosa"
  },
  {
@@ -3940,7 +3985,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 578,
+  "zeile": 584,
   "art": "prosa"
  },
  {
@@ -3955,7 +4000,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 580,
+  "zeile": 586,
   "art": "prosa"
  },
  {
@@ -3970,7 +4015,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 582,
+  "zeile": 588,
   "art": "prosa"
  },
  {
@@ -3985,7 +4030,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 584,
+  "zeile": 590,
   "art": "prosa"
  },
  {
@@ -4000,7 +4045,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 596,
+  "zeile": 602,
   "art": "prosa"
  },
  {
@@ -4015,7 +4060,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 598,
+  "zeile": 604,
   "art": "prosa"
  },
  {
@@ -4030,7 +4075,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 600,
+  "zeile": 606,
   "art": "prosa"
  },
  {
@@ -4045,7 +4090,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 602,
+  "zeile": 608,
   "art": "prosa"
  },
  {
@@ -4060,7 +4105,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 604,
+  "zeile": 610,
   "art": "prosa"
  },
  {
@@ -4075,7 +4120,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 606,
+  "zeile": 612,
   "art": "prosa"
  },
  {
@@ -4090,7 +4135,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 608,
+  "zeile": 614,
   "art": "prosa"
  },
  {
@@ -4105,7 +4150,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 610,
+  "zeile": 616,
   "art": "prosa"
  },
  {
@@ -4120,7 +4165,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 612,
+  "zeile": 618,
   "art": "prosa"
  },
  {
@@ -4135,7 +4180,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 614,
+  "zeile": 620,
   "art": "prosa"
  },
  {
@@ -4150,7 +4195,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 626,
+  "zeile": 632,
   "art": "prosa"
  },
  {
@@ -4165,7 +4210,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 628,
+  "zeile": 634,
   "art": "prosa"
  },
  {
@@ -4180,7 +4225,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 630,
+  "zeile": 636,
   "art": "prosa"
  },
  {
@@ -4195,7 +4240,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 632,
+  "zeile": 638,
   "art": "prosa"
  },
  {
@@ -4210,7 +4255,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 634,
+  "zeile": 640,
   "art": "prosa"
  },
  {
@@ -4225,7 +4270,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 636,
+  "zeile": 642,
   "art": "prosa"
  },
  {
@@ -4240,7 +4285,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 638,
+  "zeile": 644,
   "art": "prosa"
  },
  {
@@ -4255,7 +4300,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 640,
+  "zeile": 646,
   "art": "prosa"
  },
  {
@@ -4270,7 +4315,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 642,
+  "zeile": 648,
   "art": "prosa"
  },
  {
@@ -4285,7 +4330,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 644,
+  "zeile": 650,
   "art": "prosa"
  },
  {
@@ -4300,7 +4345,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 656,
+  "zeile": 662,
   "art": "prosa"
  },
  {
@@ -4315,7 +4360,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 658,
+  "zeile": 664,
   "art": "prosa"
  },
  {
@@ -4330,7 +4375,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 660,
+  "zeile": 666,
   "art": "prosa"
  },
  {
@@ -4345,7 +4390,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 662,
+  "zeile": 668,
   "art": "prosa"
  },
  {
@@ -4360,7 +4405,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 664,
+  "zeile": 670,
   "art": "prosa"
  },
  {
@@ -4375,7 +4420,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 666,
+  "zeile": 672,
   "art": "prosa"
  },
  {
@@ -4390,7 +4435,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 668,
+  "zeile": 674,
   "art": "prosa"
  },
  {
@@ -4405,7 +4450,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 670,
+  "zeile": 676,
   "art": "prosa"
  },
  {
@@ -4420,7 +4465,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 672,
+  "zeile": 678,
   "art": "prosa"
  },
  {
@@ -4435,7 +4480,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 674,
+  "zeile": 680,
   "art": "prosa"
  },
  {
@@ -4450,7 +4495,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 686,
+  "zeile": 692,
   "art": "prosa"
  },
  {
@@ -4465,7 +4510,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 688,
+  "zeile": 694,
   "art": "prosa"
  },
  {
@@ -4480,7 +4525,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 690,
+  "zeile": 696,
   "art": "prosa"
  },
  {
@@ -4495,7 +4540,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 692,
+  "zeile": 698,
   "art": "prosa"
  },
  {
@@ -4510,7 +4555,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 694,
+  "zeile": 700,
   "art": "prosa"
  },
  {
@@ -4525,7 +4570,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 696,
+  "zeile": 702,
   "art": "prosa"
  },
  {
@@ -4540,7 +4585,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 698,
+  "zeile": 704,
   "art": "prosa"
  },
  {
@@ -4555,7 +4600,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 700,
+  "zeile": 706,
   "art": "prosa"
  },
  {
@@ -4570,7 +4615,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 702,
+  "zeile": 708,
   "art": "prosa"
  },
  {
@@ -4585,7 +4630,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 704,
+  "zeile": 710,
   "art": "prosa"
  },
  {
@@ -4600,7 +4645,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 724,
+  "zeile": 730,
   "art": "prosa"
  },
  {
@@ -4615,7 +4660,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 726,
+  "zeile": 732,
   "art": "prosa"
  },
  {
@@ -4630,7 +4675,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 728,
+  "zeile": 734,
   "art": "prosa"
  },
  {
@@ -4645,7 +4690,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 730,
+  "zeile": 736,
   "art": "prosa"
  },
  {
@@ -4660,7 +4705,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 732,
+  "zeile": 738,
   "art": "prosa"
  },
  {
@@ -4675,7 +4720,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 734,
+  "zeile": 740,
   "art": "prosa"
  },
  {
@@ -4690,7 +4735,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 736,
+  "zeile": 742,
   "art": "prosa"
  },
  {
@@ -4705,7 +4750,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 738,
+  "zeile": 744,
   "art": "prosa",
   "titel": "Pfarrer"
  },
@@ -4721,7 +4766,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 740,
+  "zeile": 746,
   "art": "prosa"
  },
  {
@@ -4736,7 +4781,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 742,
+  "zeile": 748,
   "art": "prosa"
  },
  {
@@ -4751,7 +4796,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 754,
+  "zeile": 760,
   "art": "prosa"
  },
  {
@@ -4766,7 +4811,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 756,
+  "zeile": 762,
   "art": "prosa"
  },
  {
@@ -4781,7 +4826,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 758,
+  "zeile": 764,
   "art": "prosa"
  },
  {
@@ -4796,7 +4841,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 760,
+  "zeile": 766,
   "art": "prosa"
  },
  {
@@ -4811,7 +4856,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 762,
+  "zeile": 768,
   "art": "prosa"
  },
  {
@@ -4826,7 +4871,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 764,
+  "zeile": 770,
   "art": "prosa"
  },
  {
@@ -4841,7 +4886,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 766,
+  "zeile": 772,
   "art": "prosa"
  },
  {
@@ -4856,7 +4901,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 768,
+  "zeile": 774,
   "art": "prosa"
  },
  {
@@ -4871,7 +4916,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 770,
+  "zeile": 776,
   "art": "prosa"
  },
  {
@@ -4886,7 +4931,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 772,
+  "zeile": 778,
   "art": "prosa"
  },
  {
@@ -4901,7 +4946,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 784,
+  "zeile": 790,
   "art": "prosa"
  },
  {
@@ -4916,7 +4961,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 786,
+  "zeile": 792,
   "art": "prosa"
  },
  {
@@ -4931,7 +4976,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 788,
+  "zeile": 794,
   "art": "prosa"
  },
  {
@@ -4946,7 +4991,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 790,
+  "zeile": 796,
   "art": "prosa"
  },
  {
@@ -4961,7 +5006,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 792,
+  "zeile": 798,
   "art": "prosa"
  },
  {
@@ -4976,7 +5021,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 794,
+  "zeile": 800,
   "art": "prosa"
  },
  {
@@ -4991,7 +5036,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 796,
+  "zeile": 802,
   "art": "prosa"
  },
  {
@@ -5006,7 +5051,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 798,
+  "zeile": 804,
   "art": "prosa"
  },
  {
@@ -5021,7 +5066,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 800,
+  "zeile": 806,
   "art": "prosa"
  },
  {
@@ -5036,7 +5081,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 802,
+  "zeile": 808,
   "art": "prosa"
  },
  {
@@ -5051,7 +5096,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 814,
+  "zeile": 820,
   "art": "prosa"
  },
  {
@@ -5066,7 +5111,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 816,
+  "zeile": 822,
   "art": "prosa"
  },
  {
@@ -5081,7 +5126,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 818,
+  "zeile": 824,
   "art": "prosa"
  },
  {
@@ -5096,7 +5141,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 820,
+  "zeile": 826,
   "art": "prosa"
  },
  {
@@ -5111,7 +5156,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 822,
+  "zeile": 828,
   "art": "prosa"
  },
  {
@@ -5126,7 +5171,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 824,
+  "zeile": 830,
   "art": "prosa"
  },
  {
@@ -5141,7 +5186,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 826,
+  "zeile": 832,
   "art": "prosa"
  },
  {
@@ -5156,7 +5201,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 828,
+  "zeile": 834,
   "art": "prosa"
  },
  {
@@ -5171,7 +5216,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 830,
+  "zeile": 836,
   "art": "prosa"
  },
  {
@@ -5186,7 +5231,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 832,
+  "zeile": 838,
   "art": "prosa"
  },
  {
@@ -5201,7 +5246,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 844,
+  "zeile": 850,
   "art": "prosa"
  },
  {
@@ -5216,7 +5261,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 846,
+  "zeile": 852,
   "art": "prosa"
  },
  {
@@ -5231,7 +5276,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 848,
+  "zeile": 854,
   "art": "prosa"
  },
  {
@@ -5246,7 +5291,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 850,
+  "zeile": 856,
   "art": "prosa"
  },
  {
@@ -5261,7 +5306,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 852,
+  "zeile": 858,
   "art": "prosa"
  },
  {
@@ -5276,7 +5321,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 854,
+  "zeile": 860,
   "art": "prosa"
  },
  {
@@ -5291,7 +5336,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 856,
+  "zeile": 862,
   "art": "prosa"
  },
  {
@@ -5306,7 +5351,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 858,
+  "zeile": 864,
   "art": "prosa"
  },
  {
@@ -5321,7 +5366,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 860,
+  "zeile": 866,
   "art": "prosa"
  },
  {
@@ -5336,7 +5381,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 862,
+  "zeile": 868,
   "art": "prosa"
  },
  {
@@ -5351,7 +5396,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 874,
+  "zeile": 880,
   "art": "prosa"
  },
  {
@@ -5366,7 +5411,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 876,
+  "zeile": 882,
   "art": "prosa"
  },
  {
@@ -5381,7 +5426,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 878,
+  "zeile": 884,
   "art": "prosa"
  },
  {
@@ -5396,7 +5441,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 880,
+  "zeile": 886,
   "art": "prosa"
  },
  {
@@ -5411,7 +5456,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 882,
+  "zeile": 888,
   "art": "prosa"
  },
  {
@@ -5426,7 +5471,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 902,
+  "zeile": 908,
   "art": "prosa"
  },
  {
@@ -5441,7 +5486,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 904,
+  "zeile": 910,
   "art": "prosa"
  },
  {
@@ -5456,7 +5501,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 906,
+  "zeile": 912,
   "art": "prosa"
  },
  {
@@ -5471,7 +5516,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 908,
+  "zeile": 914,
   "art": "prosa"
  },
  {
@@ -5486,7 +5531,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 910,
+  "zeile": 916,
   "art": "prosa"
  },
  {
@@ -5501,7 +5546,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 912,
+  "zeile": 918,
   "art": "prosa"
  },
  {
@@ -5516,7 +5561,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 914,
+  "zeile": 920,
   "art": "prosa"
  },
  {
@@ -5531,7 +5576,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 916,
+  "zeile": 922,
   "art": "prosa",
   "titel": "Pfarrerin"
  },
@@ -5547,7 +5592,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 918,
+  "zeile": 924,
   "art": "prosa"
  },
  {
@@ -5562,7 +5607,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 920,
+  "zeile": 926,
   "art": "prosa"
  },
  {
@@ -5577,7 +5622,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 930,
+  "zeile": 936,
   "art": "prosa"
  },
  {
@@ -5592,7 +5637,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 932,
+  "zeile": 938,
   "art": "prosa"
  },
  {
@@ -5607,7 +5652,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 934,
+  "zeile": 940,
   "art": "prosa"
  },
  {
@@ -5622,7 +5667,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 936,
+  "zeile": 942,
   "art": "prosa"
  },
  {
@@ -5637,7 +5682,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 938,
+  "zeile": 944,
   "art": "prosa"
  },
  {
@@ -5652,7 +5697,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 940,
+  "zeile": 946,
   "art": "prosa"
  },
  {
@@ -5667,7 +5712,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 942,
+  "zeile": 948,
   "art": "prosa"
  },
  {
@@ -5682,7 +5727,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 944,
+  "zeile": 950,
   "art": "prosa"
  },
  {
@@ -5697,7 +5742,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 946,
+  "zeile": 952,
   "art": "prosa"
  },
  {
@@ -5712,7 +5757,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 948,
+  "zeile": 954,
   "art": "prosa"
  },
  {
@@ -5727,7 +5772,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 958,
+  "zeile": 964,
   "art": "prosa"
  },
  {
@@ -5742,7 +5787,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 960,
+  "zeile": 966,
   "art": "prosa"
  },
  {
@@ -5757,7 +5802,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 962,
+  "zeile": 968,
   "art": "prosa"
  },
  {
@@ -5772,7 +5817,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 964,
+  "zeile": 970,
   "art": "prosa"
  },
  {
@@ -5787,7 +5832,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 966,
+  "zeile": 972,
   "art": "prosa"
  },
  {
@@ -5802,7 +5847,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 968,
+  "zeile": 974,
   "art": "prosa"
  },
  {
@@ -5817,7 +5862,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 970,
+  "zeile": 976,
   "art": "prosa"
  },
  {
@@ -5832,7 +5877,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 972,
+  "zeile": 978,
   "art": "prosa"
  },
  {
@@ -5847,7 +5892,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 974,
+  "zeile": 980,
   "art": "prosa"
  },
  {
@@ -5862,7 +5907,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 976,
+  "zeile": 982,
   "art": "prosa"
  },
  {
@@ -5877,7 +5922,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 986,
+  "zeile": 992,
   "art": "prosa"
  },
  {
@@ -5892,7 +5937,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 988,
+  "zeile": 994,
   "art": "prosa"
  },
  {
@@ -5907,7 +5952,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 990,
+  "zeile": 996,
   "art": "prosa"
  },
  {
@@ -5922,7 +5967,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 992,
+  "zeile": 998,
   "art": "prosa"
  },
  {
@@ -5937,7 +5982,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 994,
+  "zeile": 1000,
   "art": "prosa"
  },
  {
@@ -5952,7 +5997,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 996,
+  "zeile": 1002,
   "art": "prosa"
  },
  {
@@ -5967,7 +6012,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 998,
+  "zeile": 1004,
   "art": "prosa"
  },
  {
@@ -5982,7 +6027,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1000,
+  "zeile": 1006,
   "art": "prosa"
  },
  {
@@ -5997,7 +6042,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1002,
+  "zeile": 1008,
   "art": "prosa"
  },
  {
@@ -6012,7 +6057,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1004,
+  "zeile": 1010,
   "art": "prosa"
  },
  {
@@ -6027,7 +6072,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1014,
+  "zeile": 1020,
   "art": "prosa"
  },
  {
@@ -6042,7 +6087,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1016,
+  "zeile": 1022,
   "art": "prosa"
  },
  {
@@ -6057,7 +6102,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1018,
+  "zeile": 1024,
   "art": "prosa"
  },
  {
@@ -6072,7 +6117,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1020,
+  "zeile": 1026,
   "art": "prosa"
  },
  {
@@ -6087,7 +6132,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1022,
+  "zeile": 1028,
   "art": "prosa"
  },
  {
@@ -6102,7 +6147,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1024,
+  "zeile": 1030,
   "art": "prosa"
  },
  {
@@ -6117,7 +6162,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1026,
+  "zeile": 1032,
   "art": "prosa"
  },
  {
@@ -6132,7 +6177,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1028,
+  "zeile": 1034,
   "art": "prosa"
  },
  {
@@ -6147,7 +6192,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1030,
+  "zeile": 1036,
   "art": "prosa"
  },
  {
@@ -6162,7 +6207,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1032,
+  "zeile": 1038,
   "art": "prosa"
  },
  {
@@ -14630,10 +14675,10 @@
   "art": "zelle"
  },
  {
-  "name": "Caitlin Hayes",
-  "alter": 28,
-  "rolle": "Grundschule Fischerwiek",
-  "text": "im Schulzentrum, Sveinssonstraße 7 (GF ST-27) · rund 200 Kinder · Fischerwiek, Glenhaven",
+  "name": "Emmanuelle McBride",
+  "alter": 33,
+  "rolle": "Grundschule Gartenfeld Nord *(Entwurf)*",
+  "text": "FitzHamonstraße 65, Gartenfeld · rund 1,16 ha, der ganze Block zwischen FitzHamonstraße und Tomatenweg, vierzügig · Gartenfeld um den Proinsiasplatz, ein Teil der Neustadt",
   "band": "Themenband_Bildung",
   "abschnitt": "2 · Grundschulen und Dorfschule",
   "kopf": [
@@ -14644,10 +14689,10 @@
   "art": "zelle"
  },
  {
-  "name": "Bethany Crowther",
-  "alter": 46,
-  "rolle": "Grundschule Klosterbrunn",
-  "text": "Ignacestraße 10, Klosterbrunn · rund 120 Kinder in sechs Klassen · Klosterbrunn, ein Teil der Neustadt",
+  "name": "Caitlin Hayes",
+  "alter": 28,
+  "rolle": "Grundschule Fischerwiek",
+  "text": "im Schulzentrum, Sveinssonstraße 7 (GF ST-27) · rund 240 Kinder in zwölf Klassen *(Entwurf)* · Fischerwiek, Glenhaven",
   "band": "Themenband_Bildung",
   "abschnitt": "2 · Grundschulen und Dorfschule",
   "kopf": [
@@ -14658,10 +14703,10 @@
   "art": "zelle"
  },
  {
-  "name": "Clodagh Brunel",
-  "alter": 47,
-  "rolle": "Grundschule Unterstadt",
-  "text": "Nualastraße 7, Unterstadt · rund 230 Kinder in zwölf Klassen · Unterstadt, ein Teil der Neustadt",
+  "name": "Bethany Crowther",
+  "alter": 46,
+  "rolle": "Grundschule Klosterbrunn",
+  "text": "Ignacestraße 10, Klosterbrunn · rund 160 Kinder in acht Klassen *(Entwurf)* · Klosterbrunn, ein Teil der Neustadt",
   "band": "Themenband_Bildung",
   "abschnitt": "2 · Grundschulen und Dorfschule",
   "kopf": [
@@ -14669,6 +14714,20 @@
    "2 · Grundschulen und Dorfschule"
   ],
   "zeile": 43,
+  "art": "zelle"
+ },
+ {
+  "name": "Clodagh Brunel",
+  "alter": 47,
+  "rolle": "Grundschule Unterstadt",
+  "text": "Nualastraße 7, Unterstadt · rund 240 Kinder in zwölf Klassen *(Entwurf)* · Unterstadt, ein Teil der Neustadt",
+  "band": "Themenband_Bildung",
+  "abschnitt": "2 · Grundschulen und Dorfschule",
+  "kopf": [
+   "Themenband Bildung",
+   "2 · Grundschulen und Dorfschule"
+  ],
+  "zeile": 44,
   "art": "zelle"
  },
  {
@@ -14682,7 +14741,7 @@
    "Themenband Bildung",
    "2 · Grundschulen und Dorfschule"
   ],
-  "zeile": 44,
+  "zeile": 45,
   "art": "zelle"
  },
  {
@@ -14696,7 +14755,7 @@
    "Themenband Bildung",
    "2 · Grundschulen und Dorfschule"
   ],
-  "zeile": 45,
+  "zeile": 46,
   "art": "zelle"
  },
  {
@@ -14710,7 +14769,7 @@
    "Themenband Bildung",
    "2 · Grundschulen und Dorfschule"
   ],
-  "zeile": 48,
+  "zeile": 49,
   "art": "prosa"
  },
  {
@@ -14724,7 +14783,21 @@
    "Themenband Bildung",
    "2 · Grundschulen und Dorfschule"
   ],
-  "zeile": 49,
+  "zeile": 50,
+  "art": "prosa"
+ },
+ {
+  "name": "Lucille Cloutier",
+  "alter": 50,
+  "rolle": "Rektorin der Grundschule Gartenfeld Nord",
+  "text": "*(Entwurf)* — hat die neue Schule vom ersten Tag an aufgebaut und jedes Fach selbst eingeräumt. Läutet morgens die alte Handglocke aus der Gärtnerkirche, die Lindsay Gray ihr geliehen hat, und hat jeder Klasse ein Beet am Proinsiasplatz besorgt. Wohnt in einem Fachwerkhaus am Tomatenweg und sitzt abends mit den Nachbarinnen auf der Bank vor der Bäckerei Fontaine.",
+  "band": "Themenband_Bildung",
+  "abschnitt": "2 · Grundschulen und Dorfschule",
+  "kopf": [
+   "Themenband Bildung",
+   "2 · Grundschulen und Dorfschule"
+  ],
+  "zeile": 51,
   "art": "prosa"
  },
  {
@@ -14738,7 +14811,7 @@
    "Themenband Bildung",
    "2 · Grundschulen und Dorfschule"
   ],
-  "zeile": 50,
+  "zeile": 52,
   "art": "prosa"
  },
  {
@@ -14752,7 +14825,7 @@
    "Themenband Bildung",
    "2 · Grundschulen und Dorfschule"
   ],
-  "zeile": 51,
+  "zeile": 53,
   "art": "prosa"
  },
  {
@@ -14766,7 +14839,7 @@
    "Themenband Bildung",
    "2 · Grundschulen und Dorfschule"
   ],
-  "zeile": 52,
+  "zeile": 54,
   "art": "prosa"
  },
  {
@@ -14780,7 +14853,7 @@
    "Themenband Bildung",
    "2 · Grundschulen und Dorfschule"
   ],
-  "zeile": 53,
+  "zeile": 55,
   "art": "prosa"
  },
  {
@@ -14794,7 +14867,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 84,
+  "zeile": 86,
   "art": "prosa"
  },
  {
@@ -14808,7 +14881,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 85,
+  "zeile": 87,
   "art": "prosa"
  },
  {
@@ -14822,7 +14895,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 94,
+  "zeile": 96,
   "art": "prosa"
  },
  {
@@ -14836,7 +14909,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 95,
+  "zeile": 97,
   "art": "prosa"
  },
  {
@@ -14850,7 +14923,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 96,
+  "zeile": 98,
   "art": "prosa"
  },
  {
@@ -14864,7 +14937,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 97,
+  "zeile": 99,
   "art": "prosa"
  },
  {
@@ -14878,7 +14951,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 98,
+  "zeile": 100,
   "art": "prosa"
  },
  {
@@ -14892,7 +14965,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 99,
+  "zeile": 101,
   "art": "prosa"
  },
  {
@@ -14906,7 +14979,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 100,
+  "zeile": 102,
   "art": "prosa"
  },
  {
@@ -14920,7 +14993,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 101,
+  "zeile": 103,
   "art": "prosa"
  },
  {
@@ -14934,7 +15007,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 102,
+  "zeile": 104,
   "art": "prosa"
  },
  {
@@ -14948,7 +15021,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 103,
+  "zeile": 105,
   "art": "prosa"
  },
  {
@@ -14962,7 +15035,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 104,
+  "zeile": 106,
   "art": "prosa"
  },
  {
@@ -14976,7 +15049,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 105,
+  "zeile": 107,
   "art": "prosa"
  },
  {
@@ -14990,7 +15063,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 106,
+  "zeile": 108,
   "art": "prosa"
  },
  {
@@ -15004,7 +15077,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 107,
+  "zeile": 109,
   "art": "prosa"
  },
  {
@@ -15018,7 +15091,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 108,
+  "zeile": 110,
   "art": "prosa"
  },
  {
@@ -15032,7 +15105,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 109,
+  "zeile": 111,
   "art": "prosa"
  },
  {
@@ -15046,7 +15119,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 110,
+  "zeile": 112,
   "art": "prosa"
  },
  {
@@ -15060,7 +15133,7 @@
    "Themenband Bildung",
    "4 · Berufliche Bildung"
   ],
-  "zeile": 128,
+  "zeile": 130,
   "art": "prosa"
  },
  {
@@ -15074,7 +15147,7 @@
    "Themenband Bildung",
    "4 · Berufliche Bildung"
   ],
-  "zeile": 129,
+  "zeile": 131,
   "art": "prosa"
  },
  {
@@ -15088,7 +15161,7 @@
    "Themenband Bildung",
    "4 · Berufliche Bildung"
   ],
-  "zeile": 130,
+  "zeile": 132,
   "art": "prosa"
  },
  {
@@ -15102,7 +15175,7 @@
    "Themenband Bildung",
    "4 · Berufliche Bildung"
   ],
-  "zeile": 131,
+  "zeile": 133,
   "art": "prosa"
  },
  {
@@ -15116,7 +15189,7 @@
    "Themenband Bildung",
    "4 · Berufliche Bildung"
   ],
-  "zeile": 132,
+  "zeile": 134,
   "art": "prosa"
  },
  {
@@ -15130,7 +15203,7 @@
    "Themenband Bildung",
    "4 · Berufliche Bildung"
   ],
-  "zeile": 139,
+  "zeile": 141,
   "art": "prosa"
  },
  {
@@ -15144,7 +15217,7 @@
    "Themenband Bildung",
    "4 · Berufliche Bildung"
   ],
-  "zeile": 140,
+  "zeile": 142,
   "art": "prosa"
  },
  {
@@ -15158,7 +15231,7 @@
    "Themenband Bildung",
    "4 · Berufliche Bildung"
   ],
-  "zeile": 141,
+  "zeile": 143,
   "art": "prosa"
  },
  {
@@ -15172,7 +15245,7 @@
    "Themenband Bildung",
    "4 · Berufliche Bildung"
   ],
-  "zeile": 142,
+  "zeile": 144,
   "art": "prosa"
  },
  {
@@ -15186,7 +15259,7 @@
    "Themenband Bildung",
    "4 · Berufliche Bildung"
   ],
-  "zeile": 143,
+  "zeile": 145,
   "art": "prosa"
  },
  {
@@ -15200,7 +15273,7 @@
    "Themenband Bildung",
    "5 · Isla-Hochschule"
   ],
-  "zeile": 161,
+  "zeile": 163,
   "art": "prosa"
  },
  {
@@ -15214,7 +15287,7 @@
    "Themenband Bildung",
    "5 · Isla-Hochschule"
   ],
-  "zeile": 162,
+  "zeile": 164,
   "art": "prosa"
  },
  {
@@ -15228,7 +15301,7 @@
    "Themenband Bildung",
    "5 · Isla-Hochschule"
   ],
-  "zeile": 169,
+  "zeile": 171,
   "art": "prosa"
  },
  {
@@ -15242,7 +15315,7 @@
    "Themenband Bildung",
    "5 · Isla-Hochschule"
   ],
-  "zeile": 170,
+  "zeile": 172,
   "art": "prosa"
  },
  {
@@ -15256,7 +15329,7 @@
    "Themenband Bildung",
    "5 · Isla-Hochschule"
   ],
-  "zeile": 171,
+  "zeile": 173,
   "art": "prosa"
  },
  {
@@ -15270,7 +15343,7 @@
    "Themenband Bildung",
    "6 · Volkshochschule"
   ],
-  "zeile": 188,
+  "zeile": 190,
   "art": "prosa"
  },
  {
@@ -15284,7 +15357,7 @@
    "Themenband Bildung",
    "6 · Volkshochschule"
   ],
-  "zeile": 189,
+  "zeile": 191,
   "art": "prosa"
  },
  {
@@ -15298,7 +15371,7 @@
    "Themenband Bildung",
    "7 · Musikschule"
   ],
-  "zeile": 214,
+  "zeile": 216,
   "art": "prosa"
  },
  {
@@ -15312,7 +15385,7 @@
    "Themenband Bildung",
    "7 · Musikschule"
   ],
-  "zeile": 215,
+  "zeile": 217,
   "art": "prosa"
  },
  {
@@ -15326,7 +15399,7 @@
    "Themenband Bildung",
    "7 · Musikschule"
   ],
-  "zeile": 216,
+  "zeile": 218,
   "art": "prosa"
  },
  {
@@ -20150,7 +20223,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 509,
+  "zeile": 510,
   "art": "zelle"
  },
  {
@@ -20164,7 +20237,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 510,
+  "zeile": 511,
   "art": "zelle"
  },
  {
@@ -20178,7 +20251,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 511,
+  "zeile": 512,
   "art": "zelle"
  },
  {
@@ -20192,7 +20265,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 512,
+  "zeile": 513,
   "art": "zelle"
  },
  {
@@ -20206,7 +20279,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 513,
+  "zeile": 514,
   "art": "zelle"
  },
  {
@@ -20220,7 +20293,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 514,
+  "zeile": 515,
   "art": "zelle"
  },
  {
@@ -20234,7 +20307,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 515,
+  "zeile": 516,
   "art": "zelle"
  },
  {
@@ -20248,7 +20321,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 516,
+  "zeile": 517,
   "art": "zelle"
  },
  {
@@ -20262,7 +20335,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 517,
+  "zeile": 518,
   "art": "zelle"
  },
  {
@@ -20276,7 +20349,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 518,
+  "zeile": 519,
   "art": "zelle"
  },
  {
@@ -20290,7 +20363,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 519,
+  "zeile": 520,
   "art": "zelle"
  },
  {
@@ -20304,7 +20377,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 520,
+  "zeile": 521,
   "art": "zelle"
  },
  {
@@ -20318,7 +20391,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 521,
+  "zeile": 522,
   "art": "zelle"
  },
  {
@@ -20332,7 +20405,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 522,
+  "zeile": 523,
   "art": "zelle"
  },
  {
@@ -20346,7 +20419,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 523,
+  "zeile": 524,
   "art": "zelle"
  },
  {
@@ -20360,7 +20433,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 524,
+  "zeile": 525,
   "art": "zelle"
  },
  {
@@ -20374,7 +20447,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 525,
+  "zeile": 526,
   "art": "zelle"
  },
  {
@@ -20388,7 +20461,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 526,
+  "zeile": 527,
   "art": "zelle"
  },
  {
@@ -20402,7 +20475,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 527,
+  "zeile": 528,
   "art": "zelle"
  },
  {
@@ -20416,7 +20489,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 528,
+  "zeile": 529,
   "art": "zelle"
  },
  {
@@ -20430,7 +20503,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 529,
+  "zeile": 530,
   "art": "zelle"
  },
  {
@@ -20444,7 +20517,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 530,
+  "zeile": 531,
   "art": "zelle"
  },
  {
@@ -20458,7 +20531,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 531,
+  "zeile": 532,
   "art": "zelle"
  },
  {
@@ -20472,7 +20545,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 532,
+  "zeile": 533,
   "art": "zelle"
  },
  {
@@ -20486,7 +20559,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 533,
+  "zeile": 534,
   "art": "zelle"
  },
  {
@@ -20500,7 +20573,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 534,
+  "zeile": 535,
   "art": "zelle"
  },
  {
@@ -20514,7 +20587,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 535,
+  "zeile": 536,
   "art": "zelle"
  },
  {
@@ -20528,7 +20601,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 536,
+  "zeile": 537,
   "art": "zelle"
  },
  {
@@ -20542,7 +20615,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 537,
+  "zeile": 538,
   "art": "zelle"
  },
  {
@@ -20556,7 +20629,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 538,
+  "zeile": 539,
   "art": "zelle"
  },
  {
@@ -20570,7 +20643,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 539,
+  "zeile": 540,
   "art": "zelle"
  },
  {
@@ -20584,7 +20657,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 540,
+  "zeile": 541,
   "art": "zelle"
  },
  {
@@ -20598,7 +20671,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 541,
+  "zeile": 542,
   "art": "zelle"
  },
  {
@@ -20612,7 +20685,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 542,
+  "zeile": 543,
   "art": "zelle"
  },
  {
@@ -20626,7 +20699,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 543,
+  "zeile": 544,
   "art": "zelle"
  },
  {
@@ -20640,7 +20713,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 544,
+  "zeile": 545,
   "art": "zelle"
  },
  {
@@ -20654,7 +20727,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 545,
+  "zeile": 546,
   "art": "zelle"
  },
  {
@@ -20668,7 +20741,49 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 546,
+  "zeile": 547,
+  "art": "zelle"
+ },
+ {
+  "name": "Lucille Cloutier",
+  "alter": 50,
+  "rolle": "Im Wohngebiet am Rand",
+  "text": "",
+  "band": "Viertelband_Gartenfeld",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Gartenfeld (Süd)",
+   "13 · Menschen"
+  ],
+  "zeile": 548,
+  "art": "zelle"
+ },
+ {
+  "name": "Emmanuelle McBride",
+  "alter": 33,
+  "rolle": "Im Wohngebiet am Rand",
+  "text": "",
+  "band": "Viertelband_Gartenfeld",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Gartenfeld (Süd)",
+   "13 · Menschen"
+  ],
+  "zeile": 549,
+  "art": "zelle"
+ },
+ {
+  "name": "Rupert Whelan",
+  "alter": 56,
+  "rolle": "Im Wohngebiet am Rand",
+  "text": "",
+  "band": "Viertelband_Gartenfeld",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Gartenfeld (Süd)",
+   "13 · Menschen"
+  ],
+  "zeile": 550,
   "art": "zelle"
  },
  {
@@ -20682,7 +20797,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 547,
+  "zeile": 551,
   "art": "zelle"
  },
  {
@@ -20696,7 +20811,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 548,
+  "zeile": 552,
   "art": "zelle"
  },
  {
@@ -20710,7 +20825,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 549,
+  "zeile": 553,
   "art": "zelle"
  },
  {
@@ -20724,7 +20839,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 550,
+  "zeile": 554,
   "art": "zelle"
  },
  {
@@ -20738,7 +20853,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 551,
+  "zeile": 555,
   "art": "zelle"
  },
  {
@@ -20752,7 +20867,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 552,
+  "zeile": 556,
   "art": "zelle"
  },
  {
@@ -20766,7 +20881,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 553,
+  "zeile": 557,
   "art": "zelle"
  },
  {
@@ -20780,7 +20895,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 554,
+  "zeile": 558,
   "art": "zelle"
  },
  {
@@ -20794,7 +20909,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 555,
+  "zeile": 559,
   "art": "zelle"
  },
  {
@@ -20808,7 +20923,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 556,
+  "zeile": 560,
   "art": "zelle"
  },
  {
@@ -20822,7 +20937,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 557,
+  "zeile": 561,
   "art": "zelle"
  },
  {
@@ -20836,7 +20951,7 @@
    "Viertelband Gartenfeld (Süd)",
    "13 · Menschen"
   ],
-  "zeile": 558,
+  "zeile": 562,
   "art": "zelle"
  },
  {
