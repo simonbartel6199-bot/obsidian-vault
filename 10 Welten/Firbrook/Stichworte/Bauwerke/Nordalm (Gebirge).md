@@ -26,5 +26,7 @@ Almhütte mit Stall · Norden, ca. 2.026 m
   - [[Ortsnamenregister#6 · Hütten]]
 - [[Organisationsband_Bergbahnen]]
   - [[Organisationsband_Bergbahnen#1 · Überblick, Träger und Finanzierung]]
+  - [[Organisationsband_Bergbahnen#Die Lifte (1949–1983)]]
+  - [[Organisationsband_Bergbahnen#Die Bergbahnen (seit 1997)]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#Der Hausberg]]

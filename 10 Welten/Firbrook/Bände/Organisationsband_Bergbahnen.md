@@ -30,3 +30,47 @@
 **Fleur Owen (44), Betriebsleiterin der Lifte** — kennt jede Stütze der Seilbahn mit Nummer und ist Stellvertreterin der Bergwacht (Organisationsband Bergwacht).
 
 > **Was das bedeutet:** Wer im Tal auf den Berg will, fährt mit der Stadt hinauf, im Sommer zum Wandern, im Winter zum Skifahren, und die Leute an Kasse, Kabine und Lift sind Nachbarn.
+
+---
+
+## 2 · Geschichte
+
+> **Zuschnitt.** Erst kam die Bahn, dann der Schnee unter ihr. Die Seilbahn brachte ab 1938 die Gäste auf den Gipfel; Lifte, Pisten und Raupen kamen in den Jahrzehnten danach dazu, bis 1984 der Nationalpark die Grenzen zog. Seit 1994 trägt der Betrieb ein Unglück mit, das niemand vergisst. Die große Geschichte des Tals steht im Geschichtsbuch.
+
+### Die Bahn (1938–1948)
+
+**1938 · Die Seilbahn.** Der Ingenieur **Friedrich Lindemann** baut die Pendelbahn auf den Hausberg mit so wenigen Stützen wie möglich und fährt die erste Gondel selbst (Geschichtsbuch, GF ST-46). Im ersten Winter fahren die Leute mit den Ski hinauf und den Hang hinunter, wo es eben geht; eine Piste gibt es noch nicht.
+
+### Die Lifte (1949–1983)
+
+**1949 · Der erste Lift.** An der Talstation spannt **Raymond McQueen** ein Seil mit Holzbügeln über den Übungshang und treibt es mit dem Motor eines alten Traktors an.
+
+**Raymond McQueen (1908–1979), Liftwart** — Schmied aus der Unterstadt, der nach dem Krieg an der Seilbahn als Maschinist anfing. Baute den Übungslift an drei Wochenenden aus Teilen, die er auf den Höfen zusammensuchte, und stand dreißig Winter lang selbst an der Talstation; wer im Tal Skifahren gelernt hat, hat es an seinem Seil gelernt.
+
+**1962 · Pistendienst und Raupe.** Die Bergwacht übernimmt unter Glynn Watkins den Pistendienst (Organisationsband Bergwacht). Im selben Winter kauft die Stadt die erste Pistenraupe; bis dahin traten die Leute die Hänge mit den Ski fest.
+
+**Glen Jacobs (1934–2015), erster Raupenfahrer** — Holzfäller aus dem Wald unter der Mittelstation, der die Raupe fuhr, weil er als Einziger keine Angst vor dem Hang hatte. Fuhr nachts, damit morgens alles glatt war, und schrieb jede Fahrt mit Schnee, Wetter und Stunden in ein Heft; vierzig solcher Hefte liegen bis heute in der Garage.
+
+**1966 · Schlepplift Mittelstation.** Der zweite Lift erschließt die Hänge um die Mittelstation.
+
+**1972 · Sessellift Nordalm.** Ein Einsessellift führt von der Mittelstation über die Nordalm hinauf; **1978** folgt der Sessellift Südalm.
+
+**Isabel McNeil (1931–2019), Ingenieurin** — die erste Frau im technischen Dienst der Stadt. Plante beide Sessellifte, setzte sie so, dass kein Baum für die Trasse fallen musste, der nicht ohnehin fallen sollte, und stieg bei der Abnahme jeder Stütze selbst hinauf. Sagte über die Lifte: „Sie sollen aussehen, als hätte der Berg sie sich gewünscht.“
+
+### Die Grenze (1984–1993)
+
+**1984 · Der Nationalpark.** Das Gebirge wird Nationalpark; das Skigebiet am Hausberg bleibt ausgenommen, darf aber nicht mehr wachsen (Natur- und Klimaband). Seither gibt es keine neuen Lifte und keine Beschneiung: Gefahren wird, wenn Schnee liegt.
+
+### Das Unglück (1994–1996)
+
+**1994 · Der 16. Januar.** Ein Sonntag mit Sturm. Am Nachmittag reißt im ersten Abschnitt ein Tragseil aus der Verankerung, eine Gondel stürzt ab, sechs Menschen sterben, unter ihnen der Begleiter **Colm Ó Maolagáin**, der seit dreißig Jahren mit der Bahn fuhr. Die zweite Gondel hängt mit vierzehn Gästen über dem Wald. Der junge Techniker **Fiachra McEwan** steigt nachts über das Seil zu ihr und hält die Leute ruhig, bis die Bergwacht sie am Morgen abseilt (Geschichtsbuch; Organisationsband Bergwacht). Am nächsten Tag kommen die Leute von der Bahn in die Talstation, obwohl nichts fährt, und sitzen zusammen.
+
+**1994–1996 · Stillstand und Erneuerung.** Die Bahn steht zwei Jahre still und wird nach den neuesten Regeln erneuert; Stationen und Stützen behalten ihre alte Form (GF ST-46). Die vier neuen Kabinen werden größer, aber in der alten Form gebaut, und bekommen ihre Namen: **Friedrich**, **Colm**, **Steinbock** und **Edelweiß** (Themenband Nahverkehr). Seit der Wiedereröffnung 1996 steht die Bahn bei Sturm still, ohne Ausnahme.
+
+### Die Bergbahnen (seit 1997)
+
+**2008 · Ein neuer Sessellift.** Der Sessellift Nordalm wird durch einen Vierersessel auf derselben Trasse ersetzt.
+
+**2019 · Ein Betrieb.** Die Verkehrsbetriebe legen Seilbahn, Lifte und Pisten zum Zweig **Bergbahnen** zusammen; **Orlaith Noonan** übernimmt die Leitung.
+
+> **Was das bedeutet:** Jede Zeit hat den Bergbahnen etwas gelassen: Lindemann die Bahn, McQueen das erste Seil, Jacobs die Hefte, McNeil die Lifte, der Nationalpark die Grenze und 1994 die Regel, dass bei Sturm nichts fährt.

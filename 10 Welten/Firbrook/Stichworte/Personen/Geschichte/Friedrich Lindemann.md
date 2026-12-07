@@ -21,6 +21,7 @@ Im Jahr 1938 baut der Ingenieur Friedrich Lindemann eine Seilbahn auf den breite
 - Im Jahr 1938 baut der Ingenieur Friedrich Lindemann eine Seilbahn auf den breitesten Gipfel über der Stadt, mit möglichst wenigen Stützen, damit der Berg so bleibt, wie er ist.
 - 1938 mit der Seilbahn von Friedrich Lindemann; die Lifte kamen später dazu (Kapitel 2)
 - Orlaith Noonan (38), Betriebsleiterin der Bergbahnen — fährt jeden Morgen die erste Kabine selbst, wie einst Friedrich Lindemann (Themenband Nahverkehr).
+- 1938 · Die Seilbahn. Der Ingenieur Friedrich Lindemann baut die Pendelbahn auf den Hausberg mit so wenigen Stützen wie möglich und fährt die erste Gondel selbst (Geschichtsbuch, GF ST-46).
 - Orlaith Noonan (38), Betriebsleiterin Bergbahnen *(Entwurf)* — fährt jeden Morgen die erste Kabine selbst, wie einst Friedrich Lindemann.
 - Die Bahn. Pendelbahn in zwei Abschnitten mit Tal-, Mittel- und Bergstation, erbaut 1938 von Friedrich Lindemann, nach dem Unglück von 1994 bis 1996 erneuert; Stationen, Stützen und Kabinen stehen im Gebäudeführer (ST-46).
 - Friedrich Lindemann, der die Bahn baute und die erste Gondel selbst fuhr
@@ -32,5 +33,6 @@ Im Jahr 1938 baut der Ingenieur Friedrich Lindemann eine Seilbahn auf den breite
 - [[Gebaeudefuehrer#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]
 - [[Geschichtsbuch#Die Seilbahn (1938)]]
 - [[Organisationsband_Bergbahnen#1 · Überblick, Träger und Finanzierung]]
+- [[Organisationsband_Bergbahnen#Die Bahn (1938–1948)]]
 - [[Themenband_Nahverkehr#2 · Die Verkehrsbetriebe]]
 - [[Themenband_Nahverkehr#6 · Die Seilbahn]]
