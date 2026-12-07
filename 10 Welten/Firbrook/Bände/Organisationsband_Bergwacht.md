@@ -425,4 +425,4 @@ Im Gelände übergibt die Bergwacht die Patienten am nächsten befahrbaren Punkt
 
 ### Die Glocke
 
-Im Vorraum der Wache hängt eine kleine Glocke aus dem Hospiz am Salzpass, 1952 bei den Trümmern gefunden. Wer von einem Einsatz kommt, bei dem jemand gestorben ist, läutet sie einmal, bevor er die Halle betritt. Nach einer Lawine mit Toten läutet die Bergwacht sie eine Nacht lang, im Wechsel, wie die Brüder damals.
+Im Vorraum der Wache hängt eine kleine Glocke aus dem Hospiz am Salzpass, 1952 vom Kloster der Bergwacht geschenkt, als sie die Hütten baute. Wer von einem Einsatz kommt, bei dem jemand gestorben ist, läutet sie einmal, bevor er die Halle betritt. Nach einer Lawine mit Toten läutet die Bergwacht sie eine Nacht lang, im Wechsel, wie die Brüder damals.
