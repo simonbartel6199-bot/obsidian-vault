@@ -45,6 +45,8 @@ Ritterorden, der um 1170 Hospiz und Kommende im Tal gründete und 1811 das Tal v
   - [[Geschichtsbuch#Die Hexenprozesse (1591–1597)]]
   - [[Geschichtsbuch#Das Ende der Kommende (1811)]]
   - … und 1 weitere Abschnitte
+- [[Bauwerksbuch_Burg]]
+  - [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]
 - [[Bauwerksbuch_Kloster]]
   - [[Bauwerksbuch_Kloster#Der Bau in Etappen]]
 - [[Gebaeudefuehrer]]

@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00186"]
 zeit: "1253–1388 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Geschichtsbuch", "Ortsband_Neelville"]
+quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Turold
@@ -17,6 +17,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 Turold aus dem Haus des Néel hat nicht vergessen, dass seine Familie einmal nach der Burg greifen wollte.
 
 ## Stichworte
+- mit dem Eintrag über Turold aus dem Haus des Néel, 1388 auf der Burg enthauptet
 - Turold aus dem Haus des Néel hat nicht vergessen, dass seine Familie einmal nach der Burg greifen wollte.
 - Der soll den Pass besetzen, Turold soll ihm das Vorland öffnen, und gemeinsam wollen sie das Haus des Eporedorix stürzen.
 - Turold wird auf der Burg enthauptet.
@@ -27,6 +28,7 @@ Turold aus dem Haus des Néel hat nicht vergessen, dass seine Familie einmal nac
 - [[Néel]] · [[Eporedorix]] · [[Vorland]]
 
 ## Fundstellen
+- [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]
 - [[Geschichtsbuch#Der Verrat am Salzpass (1388)]]
 - [[Ortsband_Neelville#1253 und 1388 — Niederlage und Verrat]]
 - [[Ortsband_Neelville#3 · Struktur]]

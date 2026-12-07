@@ -28,6 +28,8 @@ Das Haus des Néel führt das Vorland durch die Fehden bis zum Landfrieden 1290;
   - [[Ortsband_Neelville#Um 1150 — Das Lehen des Néel]]
   - [[Ortsband_Neelville#3 · Struktur]]
   - [[Ortsband_Neelville#Die Gäste]]
+- [[Bauwerksbuch_Burg]]
+  - [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]
 - [[Buch_der_Menschen_Doerfer]]
   - [[Buch_der_Menschen_Doerfer#Neelville]]
   - [[Buch_der_Menschen_Doerfer#Anger]]

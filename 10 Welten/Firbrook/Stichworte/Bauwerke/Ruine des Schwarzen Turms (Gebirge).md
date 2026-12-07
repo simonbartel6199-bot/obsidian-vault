@@ -30,6 +30,8 @@ Turm des Raubritters Drogo le Noir am Salzpass, 1261 geschleift
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#Drogo le Noir (1261)]]
   - [[Geschichtsbuch#Anhang · Benannte Orte]]
+- [[Bauwerksbuch_Burg]]
+  - [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#1049 bis 1290 · Burgmannen und Ordensritter]]
 - [[Ortsnamenregister]]

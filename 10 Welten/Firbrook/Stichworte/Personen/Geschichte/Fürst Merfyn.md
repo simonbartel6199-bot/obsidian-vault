@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Merfyn", "FB-P-00083"]
 zeit: "1353–1353 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Ortsnamenregister", "Viertelband_Ost"]
+quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Ortsnamenregister", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Fürst Merfyn
@@ -17,6 +17,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 Fürst Merfyn lässt zum hundertsten Jahrestag der Schlacht das Monument der Totenmatten auf der Wiese vor der Stadt errichten
 
 ## Stichworte
+- das Modell aus Lindenholz, nach dem Fürst Merfyn das Monument der Totenmatten bauen ließ
 - 1353 · Die Weihe: Fürst Merfyn lässt das Monument zum hundertsten Jahrestag der Schlacht bauen, Baumeister ist Cadoc.
 - Fürst Merfyn ließ es 1353, zum hundertsten Jahrestag, auf der Wiese errichten, auf der Eporedorix nach der Schlacht seine Männer sammelte und zum Fürsten ausgerufen wurde.
 - Wappen: an jeder Seite des Sockels das Wappen des Hauses des Eporedorix, der silberne Pferdekopf unter drei goldenen Sternen auf Rot (Bauwerksbuch Burg, Kapitel 1), dazu an der Westseite das Wappen des Merfyn.
@@ -31,6 +32,7 @@ Fürst Merfyn lässt zum hundertsten Jahrestag der Schlacht das Monument der Tot
 - [[Eporedorix]] · [[Monument der Totenmatten (Kirchacker)]] · [[Totenmatten (Tal)]]
 
 ## Fundstellen
+- [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]
 - [[Gebaeudefuehrer#ST-56 · Monument der Totenmatten · A]]
 - [[Geschichtsbuch#Zeitleiste]]
 - [[Geschichtsbuch#Das Monument (1353)]]

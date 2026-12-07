@@ -31,6 +31,7 @@ Säumerkrieg: Aufstand der Säumer und Bürger gegen den Fürsten und seine Ritt
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#Der Säumerkrieg (1312–1316)]]
 - [[Bauwerksbuch_Burg]]
+  - [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]
   - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-34 · Burg · G]]

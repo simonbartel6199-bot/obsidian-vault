@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00010"]
 zeit:
 organisation: []
-quelle: ["Geschichtsbuch"]
+quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Aelis
@@ -17,6 +17,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 Aelis, die Tochter des Waleran aus dem Haus des Néel, wird mit Segovesos verheiratet, einem Ritter aus dem Kessel.
 
 ## Stichworte
+- Brauttruhe der Aelis
 - Aelis, die Tochter des Waleran aus dem Haus des Néel, wird mit Segovesos verheiratet, einem Ritter aus dem Kessel.
 - Aelis und Segovesos leben vierzig Jahre zusammen, und sie sollen bis zuletzt nie Käse gegessen haben.
 
@@ -24,4 +25,5 @@ Aelis, die Tochter des Waleran aus dem Haus des Néel, wird mit Segovesos verhei
 - [[Waleran]] · [[Segovesos]] · [[Néel]]
 
 ## Fundstellen
+- [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]
 - [[Geschichtsbuch#Die Hochzeit (1236)]]

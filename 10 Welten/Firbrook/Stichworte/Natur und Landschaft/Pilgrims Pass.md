@@ -37,6 +37,8 @@ Pass, Passstraße Ost über Glenhaven · Osten, ca. 2.260 m
   - [[Natur-und-Klimaband#Sonderlagen]]
   - [[Natur-und-Klimaband#2.3 Gebirge]]
   - [[Natur-und-Klimaband#3 · Was quer liegt]]
+- [[Bauwerksbuch_Burg]]
+  - [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]
 - [[Buch_der_Menschen_Doerfer]]
   - [[Buch_der_Menschen_Doerfer#Glenhaven]]
   - [[Buch_der_Menschen_Doerfer#Hang]]

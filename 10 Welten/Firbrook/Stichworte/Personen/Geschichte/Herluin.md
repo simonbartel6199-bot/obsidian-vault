@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00111"]
 zeit: "1170–1261 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Viertelband_Gartenfeld"]
+quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Herluin
@@ -17,6 +17,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 Zum ersten Mal ziehen Ritter aus allen drei Lagern gemeinsam aus: Kesselritter, Ritter aus dem Haus des Néel, Burgmannen der Stadt und die Ordensbrüder unter ihrem Komtur Herluin.
 
 ## Stichworte
+- der Schild des Drogo le Noir, den Komtur Herluin 1261 nach dem Fall des Schwarzen Turms auf die Burg brachte
 - Darin stehen acht Figuren von ca. 1,8 m: Christus als Weltenrichter nach Westen, daneben Maria und Nikolaus und die Gestalten des Tals: Ategnata, die Gründerin, Senovira, die Hirtin, Fionnán, der erste Christ im Tal, Komtur Herluin, der nach der Schlacht den Frieden stiftete, und die Heilerin Nuala.
 - Zum ersten Mal ziehen Ritter aus allen drei Lagern gemeinsam aus: Kesselritter, Ritter aus dem Haus des Néel, Burgmannen der Stadt und die Ordensbrüder unter ihrem Komtur Herluin.
 - Da reitet Komtur Herluin mit den Ordensrittern zwischen sie und das Vorland, ohne Waffen in der Hand, die weißen Kreuze auf rotem Grund vor der Brust.
@@ -30,6 +31,7 @@ Zum ersten Mal ziehen Ritter aus allen drei Lagern gemeinsam aus: Kesselritter, 
 - [[Polizeiinspektion]] · [[Senovira]] · [[Osbern]] · [[Néel]] · [[Nuala]] · [[Lucterios]] · [[Fionnán]] · [[Eporedorix]] · [[Drogo]] · [[Bruder Baudri]] · [[Vorland]] · [[Salzpass]] · [[Pilgrims Pass]]
 
 ## Fundstellen
+- [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]
 - [[Gebaeudefuehrer#ST-56 · Monument der Totenmatten · A]]
 - [[Geschichtsbuch#Das Kreuz (1245–1250)]]
 - [[Geschichtsbuch#Die Totenmatten (1253)]]

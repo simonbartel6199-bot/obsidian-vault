@@ -18,6 +18,7 @@ Fürstin Elen regiert für ihren minderjährigen Sohn.
 
 ## Stichworte
 - eine Garderobe aus Eiche, eine Truhenbank, ein Läufer aus Wolle; an den Wänden die Ahnengalerie mit Bildnissen der Familie: Fürstin Elen (1632), Fürst Rhydian, Fürst Gethin und Fürst Dewi, dazu Fotografien der Burgherren seit 1848
+- die Liste der Kastellanin über jedes Silberstück, mit dem Fürstin Elen die Stadt von den Söldnern freikaufte; daneben die leere Silbertruhe
 - 1632 · Der Freikauf: Kastellanin Olwen öffnet für Fürstin Elen die Schatzkammer, zählt das Silber für den Freikauf der Stadt und schreibt jedes Stück auf; ihre Liste liegt im Archiv.
 - 1632 · Die Söldner: Hinter der Mauer wartet die Stadt, bis Fürstin Elen sie freikauft.
 - Fürstin Elen regiert für ihren minderjährigen Sohn.
@@ -31,6 +32,7 @@ Fürstin Elen regiert für ihren minderjährigen Sohn.
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#3.19 · Burgvogtei, Wohnhaus der Burgherren]]
+- [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]
 - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]
 - [[Gebaeudefuehrer#ST-10 · Stadtmauer mit vier Stadttoren · B]]
 - [[Gebaeudefuehrer#ST-34 · Burg · G]]

@@ -26,8 +26,8 @@ Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten a
 - Netzgewölbe aus Sandsteinrippen auf Konsolen mit Engeln, Kämpfer ca. 7 m, Scheitel ca. 10,5 m; die Schlusssteine bemalt mit den vier Evangelisten, dem Lamm Gottes und den Wappen der Burgherren, Tancrède über dem Westjoch, Eporedorix über dem Chor; die Kappen blau mit goldenen Sternen
 - Wappenfries: die Häuser Tancrède und Eporedorix im Wechsel.
 - am Ostgiebel, aus Sandstein über die ganze Höhe bis in die Tonne, mit einer Haube voller Wappen und Figuren: in der Mitte die Häuser Tancrède und Eporedorix, darum die sechs Häuser der Burgmannen, gehalten von Rittern und Löwen, farbig gefasst und vergoldet
-- um 1060: Tancrède le Roux verlässt die alte Halle und zieht in den Turm im Tal; die Kuppe bleibt fast hundert Jahre leer.
-- … weitere 20 Stellen in den Fundstellen
+- aus der Halle des Hauses Vindoros, die vor Tancrède auf dem Burghügel stand
+- … weitere 21 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Fürstin Rhiannon]] · [[Mahaut]] · [[Eporedorix]] · [[Céleste]] · [[Fürst Onfroi]] · [[Vorland]] · [[Totenmatten (Tal)]]
@@ -40,6 +40,7 @@ Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten a
 - [[Bauwerksbuch_Burg#3.10 · Wohnturm 1 mit Laubengang und Rittersaal]]
 - [[Bauwerksbuch_Burg#3.16 · Kapelle mit Chorturm]]
 - [[Bauwerksbuch_Burg#3.17 · Festsaal mit Vorhalle]]
+- [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]
 - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]
 - [[Bauwerksbuch_Burg#Fuerstenwappen.svg]]
 - [[Gebaeudefuehrer#ST-54 · Roter Turm · A]]

@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Drogo le Noir", "FB-P-00062"]
 zeit: "1170–1261 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
-quelle: ["Geschichtsbuch", "Organisationsband_Polizei", "Ortsnamenregister"]
+quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch", "Organisationsband_Polizei", "Ortsnamenregister"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Drogo
@@ -17,6 +17,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 Der Raubritter vom Salzpass: Der Raubritter Drogo le Noir überfällt vom Schwarzen Turm am Salzpass aus Reisende und erschlägt fünf Pilger; die Ordensritter stürmen den Turm, neun fallen; nach einem Winter Belagerung wird er ausgeliefert und enthauptet, der Turm geschleift
 
 ## Stichworte
+- der Schild des Drogo le Noir, den Komtur Herluin 1261 nach dem Fall des Schwarzen Turms auf die Burg brachte
 - Der Raubritter vom Salzpass: Der Raubritter Drogo le Noir überfällt vom Schwarzen Turm am Salzpass aus Reisende und erschlägt fünf Pilger; die Ordensritter stürmen den Turm, neun fallen; nach einem Winter Belagerung wird er ausgeliefert und enthauptet, der Turm geschleift
 - Der schlimmste Raubritter des Tals ist Drogo, den man le Noir nennt, den Schwarzen.
 - Drogo le Noir wird vor dem Turm enthauptet, der Turm geschleift.
@@ -28,6 +29,7 @@ Der Raubritter vom Salzpass: Der Raubritter Drogo le Noir überfällt vom Schwar
 - [[Polizeiinspektion]] · [[Herluin]] · [[Lucterios]] · [[Bruder Baudri]] · [[Salzpass]] · [[Pilgrims Pass]]
 
 ## Fundstellen
+- [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]
 - [[Geschichtsbuch#Zeitleiste]]
 - [[Geschichtsbuch#Drogo le Noir (1261)]]
 - [[Geschichtsbuch#Anhang · Benannte Orte]]

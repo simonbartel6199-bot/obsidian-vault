@@ -33,6 +33,7 @@ Der Landfrieden: Der Fürst lässt Kelten und Normannen einen Frieden beschwöre
 - [[Bauwerksbuch_Burg]]
   - [[Bauwerksbuch_Burg#3.14 · Wohnturm 5 mit Schatzkammer, Archiv und Bibliothek]]
   - [[Bauwerksbuch_Burg#3.17 · Festsaal mit Vorhalle]]
+  - [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]
   - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Ritterschaft vom Burghügel]]

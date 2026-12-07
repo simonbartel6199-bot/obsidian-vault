@@ -1648,7 +1648,7 @@ Der Burgweg (**ca. 8 %**) und die Rampen (**ca. 1 %**) sind befahrbar. Ohne Stuf
 
 ### 4.1 · Das Museum: Ausstellung
 
-*Grundsatz: Die Räume bleiben eingerichtet, wie sie genutzt wurden; die Stücke stehen an ihrem Platz in den Räumen, nicht in einer Museumshalle. Vitrinen nur aus Eiche im Stil der Räume. Einzelstücke, Namen und Herkunft folgen mit der Geschichte (offen).*
+*Grundsatz: Die Räume bleiben eingerichtet, wie sie genutzt wurden; die Stücke stehen an ihrem Platz in den Räumen, nicht in einer Museumshalle. Vitrinen nur aus Eiche im Stil der Räume. Die Einzelstücke erzählen die Geschichte der Burgherren und des Tals.*
 
 | Station | Ort | Thema | Ausstellungsstücke |
 |---|---|---|---|
@@ -1666,6 +1666,31 @@ Der Burgweg (**ca. 8 %**) und die Rampen (**ca. 1 %**) sind befahrbar. Ohne Stuf
 | 12 | Wohnturm 6 (3.15) | Weihnacht auf der Burg | Krippen aus mehreren Jahrhunderten, alter Christbaumschmuck, Lichterstuben, Gebäckmodel und Weihnachtsbräuche der Burg und der Stadt |
 | 13 | Kapelle (3.16) | Kirchenschatz | Flügelaltar am Platz im Chor; auf der Herrschaftsempore Vitrinen mit Messgewändern, Kelchen, Monstranz, Reliquiar und Leuchtern |
 | 14 | Festsaal (3.17) | Feste der Burg | Holztonne und Empore, Wandteppiche, Musikinstrumente der Spielleute auf der Empore; im Betrieb für Hochzeiten und Feste |
+
+**Einzelstücke mit Geschichte** *(Entwurf)*
+
+| Station | Stück | Geschichte |
+|---|---|---|
+| 1 Torhaus | **Steinkugel von 1315**, in die Torwand eingemauert | Säumer und Bürger belagern im Säumerkrieg die Burg; die Kugel blieb in der Mauer stecken und wurde nie entfernt |
+| 2 Zwingertor | **Hakenbüchse von der Passhöhe** und ein Armbrustbolzen | aus den Schanzen der Branwen im Krieg am Pilgrims Pass (1499–1501); ein Bolzen dieser Art tötete Fürst Emrys |
+| 3 Vorburgtor | **Türmerbuch** | die Einträge des Türmers vom Hungerwinter 1689: Schnee im Oktober, kein Säumer bis Juni |
+| 5 Marstall | **Hochzeitsschlitten des Fürsten Rhydian** | vergoldet, mit Pelz und Schellen; Rhydian liebte Feste und Schlitten, bis die Burg 1724 den Zoll verkaufen musste |
+| 6 Bergfried, Fundkammer | **Scherben und Pfostenreste der keltischen Halle** | aus der Halle des Hauses Vindoros, die vor Tancrède auf dem Burghügel stand |
+| 6 Bergfried, Fundkammer | **eiserne Axtklinge nordischer Art** | aus dem Boden unter dem Sockel; nach der Überlieferung aus der Zeit des Raben (842–858) |
+| 6 Bergfried, Fundkammer | **der Fürstenschlüssel** | einer der drei Schlüssel zu Litumaras Kornspeicher von 540; die anderen beiden gehörten Vorland und Kessel |
+| 7 Strafe und Gericht | **Richtschwert und Gerichtsbuch** | mit dem Eintrag über Turold aus dem Haus des Néel, 1388 auf der Burg enthauptet |
+| 8 Harnischkammer | **schwarzer Schild mit roten Streifen** | der Schild des Drogo le Noir, den Komtur Herluin 1261 nach dem Fall des Schwarzen Turms auf die Burg brachte |
+| 8 Rittersaal | **Banner des Eporedorix** | zerschlissen, rot mit dem Pferdekopf; unter ihm ritt er 1253 auf den Totenmatten den Hang hinab |
+| 8 Rittersaal | **Wappenstein aus *Caisteal Nèill*** | aus der verfallenen Burg des Hauses Néel bei Neelville; daneben die Urkunde über das Sühnegeld von 1253 |
+| 8 Schreibstube | **Urkunde des Landfriedens 1290** | mit den Siegeln der Ritter aus Vorland und Kessel und der Burgmannen |
+| 8 Schreibstube | **Urkunden der Fürsten** | die Abschrift des Stadtrechts von 1203 (Fürst Eudes), das Privileg für den Ölsieder Alun (1446, Siegel der Rhiannon), der Kaufbrief des Zolls an die Stadt (1724), der Verkauf der Kommende (1811) |
+| 8 Schreibstube | **Bittschrift von 1848** | geschrieben von Seren Ó Riain, mit sechshundert Unterschriften aus Stadt, Unterstadt, Kessel und Vorland; daneben die Abdankung des Fürsten Dewi; eine Tafel nennt die sieben Toten vor dem Tor |
+| 9 Wohnturm 2 | **Brauttruhe der Aelis** | sie brachte sie 1236 aus dem Vorland zur Hochzeit mit Segovesos auf die Burg, die mit zwölf Toten endete |
+| 10 Burgküche | **Brotmaß von 1689** | nach dem Speicherbrauch bekam die Burg im Hungerwinter dieselbe Ration wie jedes Haus |
+| 11 Schatzkammer | **Olwens Liste von 1632** | die Liste der Kastellanin über jedes Silberstück, mit dem Fürstin Elen die Stadt von den Söldnern freikaufte; daneben die leere Silbertruhe |
+| 11 Schatzkammer | **Modell des Monuments von 1353** | das Modell aus Lindenholz, nach dem Fürst Merfyn das Monument der Totenmatten bauen ließ |
+| 13 Kapelle | **das Reliquiar des Landfriedens** | auf dieses Reliquiar schworen 1290 Kelten und Normannen den Landfrieden |
+| 13 Kapelle | **Pilgerkreuz aus der Fremde** | das kleine Kreuz, das Eporedorix 1250 vom Kreuzzug mitbrachte |
 
 **Sonderausstellung im Advent:** wechselnd in der Führerstube oder im Festsaal (4.5).
 

@@ -18,6 +18,8 @@ Fürst Rhydian liebt Feste, Jagden und neue Säle.
 
 ## Stichworte
 - eine Garderobe aus Eiche, eine Truhenbank, ein Läufer aus Wolle; an den Wänden die Ahnengalerie mit Bildnissen der Familie: Fürstin Elen (1632), Fürst Rhydian, Fürst Gethin und Fürst Dewi, dazu Fotografien der Burgherren seit 1848
+- Hochzeitsschlitten des Fürsten Rhydian
+- vergoldet, mit Pelz und Schellen; Rhydian liebte Feste und Schlitten, bis die Burg 1724 den Zoll verkaufen musste
 - Fürst Rhydian liebt Feste, Jagden und neue Säle.
 - 1724 · Der Zoll der Stadt. Bürgermeister Graham kauft Fürst Rhydian den Zoll an beiden Pässen vollständig ab.
 
@@ -26,5 +28,6 @@ Fürst Rhydian liebt Feste, Jagden und neue Säle.
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#3.19 · Burgvogtei, Wohnhaus der Burgherren]]
+- [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]
 - [[Geschichtsbuch#Der Zoll geht an die Stadt (1724)]]
 - [[Organisationsband_Polizei#1290 bis 1848 · Die Wache des Rats]]
