@@ -500,6 +500,6 @@ Wenn Amt 32 nach der Entscheidung der Lawinenkommission einen Pass sperrt, sperr
 
 ### Der Weg zur Burg
 
-Nach einem schweren Einsatz bleibt die Dienstgruppe nach dem Schichtende zusammen und geht im Morgengrauen gemeinsam den Burgweg hinauf, ohne Uniform und ohne Funk. Oben stehen sie an der Mauer und sehen über das Tal, bis die Sonne über die Grate kommt. Niemand muss etwas sagen. Danach frühstückt die Dienstgruppe zusammen in der Unterstadt und geht schlafen. Ailsa Kowalczyk, die den Burgweg nach jeder Nachtschicht läuft, geht dann vorn.
+Nach einem schweren Einsatz bleibt die Dienstgruppe nach dem Schichtende zusammen und geht im Morgengrauen gemeinsam den Burgweg hinauf, ohne Uniform und ohne Funk. Oben stehen sie vor dem Torhaus und sehen über das Tal, bis die Sonne über die Grate kommt. Niemand muss etwas sagen. Danach frühstückt die Dienstgruppe zusammen in der Unterstadt und geht schlafen. Ailsa Kowalczyk, die den Burgweg nach jeder Nachtschicht läuft, geht dann vorn.
 
 > **Was das bedeutet:** Die Polizei im Tal trägt mit, was sie sieht, weil sie die Menschen kennt. Deshalb trägt sie es nicht allein: Sie geht nach den schweren Nächten gemeinsam den Burgweg hinauf.
