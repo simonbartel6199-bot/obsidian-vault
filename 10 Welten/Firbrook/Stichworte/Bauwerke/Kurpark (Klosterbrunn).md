@@ -40,6 +40,8 @@ Baujahre 1834 (Badegarten), 1894–1898 (Park) · Kurpark der Belle Époque, vor
   - [[Stadtbuch#Sicherheit und Gesundheit]]
 - [[Terminregister]]
   - [[Terminregister#Sommer]]
+- [[Themenband_Gesundheitsversorgung]]
+  - [[Themenband_Gesundheitsversorgung#8 · Die Kur an der Quelle]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#Firbrook Curling Club]]
   - [[Themenband_Vereine_und_Sport#Das Eis]]

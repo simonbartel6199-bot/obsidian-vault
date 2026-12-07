@@ -4,9 +4,9 @@ dokumentart: abgeleitet
 id: FB-P-00149
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00149"]
-zeit: "1597–1597 (Jahreszahlen in den Fundstellen)"
+zeit: "1597–1909 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
-quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Ortsband_Glenhaven", "Viertelband_Nordwest"]
+quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Ortsband_Glenhaven", "Themenband_Gesundheitsversorgung", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Morven
@@ -23,11 +23,13 @@ Die Zwölfte ist Morven, eine Hebamme aus dem Kessel, die halb Vorland und Kesse
 - Als die Hebamme Morven im Winter 1597 in den Kerker kommt, zieht Abt Ignace mit seinen Mönchen und den Ordensbrüdern vor das Gericht.
 - Morven kommt frei, und der Rat stellt sich hinter den Abt.
 - Morven, der Hebamme aus dem Kessel, 1597 vor dem Scheiterhaufen gerettet
+- Die Geschichte dahinter. Die Hebamme Morven aus dem Kessel, die 1597 vor dem Scheiterhaufen gerettet wurde, gibt der Morvengasse in Glenhaven und der Morvenstraße in Klosterbrunn den Namen.
+- Geschichte. Das Spital der Nuala vor dem Untertor (GF ST-65) ist seit 1909 Stadtarchiv und Museum der Heilkunde; im Spitalsaal erzählt das Museum von Nuala, Mairi, Morven und Bronwen Ó Ceallaigh.
 - Dreißig Jahre später, im Winter 1597, liegt die Hebamme Morven als Zwölfte im Kerker; Abt Ignace zieht mit seinen Mönchen und den Ordensbrüdern vor das Gericht, erklärt die Geständnisse für erfoltert, und Morven kommt frei.
 - der Hebamme Morven, die 1597 freikam
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Abt Ignace]] · [[Bruder Colmán]] · [[Bruder Colmán der Jüngere]] · [[Vorland]]
+- [[Polizeiinspektion]] · [[Nuala]] · [[Mairi]] · [[Abt Ignace]] · [[Bruder Colmán]] · [[Bruder Colmán der Jüngere]] · [[Bronwen Ó Ceallaigh]] · [[Vorland]] · [[Morvengasse]] · [[Glenhaven]] · [[Morvenstraße]] · [[Klosterbrunn]] · [[Spital der Nuala (Neustadt)]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Kloster#Der Bau in Etappen]]
@@ -35,5 +37,7 @@ Die Zwölfte ist Morven, eine Hebamme aus dem Kessel, die halb Vorland und Kesse
 - [[Geschichtsbuch#Die Hexenprozesse (1591–1597)]]
 - [[Organisationsband_Polizei#1290 bis 1848 · Die Wache des Rats]]
 - [[Ortsband_Glenhaven#3 · Struktur]]
+- [[Themenband_Gesundheitsversorgung#7 · Hebammen und Geburt]]
+- [[Themenband_Gesundheitsversorgung#11 · Was quer liegt]]
 - [[Viertelband_Nordwest#1566 und 1591–1597 · Pest und Hexenprozesse]]
 - [[Viertelband_Nordwest#Die Straßen]]

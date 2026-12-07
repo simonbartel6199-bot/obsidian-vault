@@ -54,7 +54,7 @@ tags: [welt, firbrook]
 | `Stichworte/Feste und Bräuche` | 56 | [[Feste und Bräuche.base]] |
 | `Stichworte/Natur und Landschaft` | 63 |  |
 | `Stichworte/Organisationen` | 15 |  |
-| `Stichworte/Personen` | 1204 | [[Personen.base]] |
+| `Stichworte/Personen` | 1208 | [[Personen.base]] |
 | `Stichworte/Stadtteile und Orte` | 23 |  |
 | `Stichworte/Straßen und Plätze` | 135 | [[Straßen und Plätze.base]] |
 | `Stichworte/Vereine und Ligen` | 5 |  |
@@ -68,7 +68,7 @@ tags: [welt, firbrook]
 - **Vereine:** [[Vereinsbuch_Fussball]] · [[Vereinsbuch_Handball]] · [[Ligenband]]
 - **Geschichte und Natur:** [[Geschichtsbuch]] · [[Natur-und-Klimaband]]
 - **Register:** [[Namensregister_neutral]] · [[Ortsnamenregister]] · [[Zahlenregister]] · [[Terminregister]] · [[Ausnahmenregister]]
-- **Weitere:** [[Buch_der_kleinen_Vereine]] · [[Themenband_Kirchen_und_Glaube]] · [[Themenband_Vereine_und_Sport]] · [[Vereinsbuch_Eishockey]]
+- **Weitere:** [[Buch_der_kleinen_Vereine]] · [[Themenband_Gesundheitsversorgung]] · [[Themenband_Kirchen_und_Glaube]] · [[Themenband_Vereine_und_Sport]] · [[Vereinsbuch_Eishockey]]
 
 ## Pläne
 - [[10 Welten/Firbrook/Plaene/Gesteinskarte.svg|Gesteinskarte]]

@@ -23,3 +23,6 @@ tags: [firbrook, stichwort, straße, entwurf]
 ## Fundstellen
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#Die Straßen]]
+- [[Themenband_Gesundheitsversorgung]]
+  - [[Themenband_Gesundheitsversorgung#7 · Hebammen und Geburt]]
+  - [[Themenband_Gesundheitsversorgung#11 · Was quer liegt]]

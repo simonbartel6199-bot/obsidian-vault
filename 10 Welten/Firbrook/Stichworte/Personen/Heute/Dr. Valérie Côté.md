@@ -7,7 +7,7 @@ aliases: ["Valérie Côté", "FB-P-00354"]
 alter: 48
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Dr. Valérie Côté
@@ -21,9 +21,11 @@ tags: [firbrook, stichwort, person, entwurf]
 - die erste Praxis links im Versorgungszentrum; macht donnerstags die Visite im Pflegeheim
 - Hat vormittags ihre Praxis im Versorgungszentrum offen und fährt an jedem Werktag nachmittags mit ihrer eigenen Rollenden Praxis in eines der Dörfer
 - Hat die meisten Älteren von Kirchacker schon lange als Patienten und redet mit ihnen mehr über ihre Enkel als über ihre Werte
+- die erste Praxis links im Versorgungszentrum; macht donnerstags die Visite im Pflegeheim am Eannaplatz, hat vormittags Sprechstunde und fährt an jedem Werktag nachmittags mit ihrer Rollenden Praxis in eines der Dörfer (Kapitel 6)
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Isabelle Bertrand]] · [[Kayleigh O'Brien]]
+- [[Kirchacker]] · [[Isabelle Bertrand]] · [[Kayleigh O'Brien]] · [[Eannaplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]
+- [[Themenband_Gesundheitsversorgung#3 · Das Medizinische Versorgungszentrum]]

@@ -7,7 +7,7 @@ aliases: ["FB-P-00951"]
 alter: 26
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
+quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Yuki Sato
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-26 Jahre · Hauptfeuerwehrfrau · . Seit 2019 dabei, 7 Jahre, mit 19 nach dem Umzug für die Ausbildung, AL·EX 019 · Hauptfeuerwehrfrau, Truppführerin, Motorkettensäge · Freiwillige Feuerwehr der Stadt
+26 Jahre · Hauptfeuerwehrfrau · . Seit 2019 dabei, 7 Jahre, mit 19 nach dem Umzug für die Ausbildung, AL·EX 019 · Hauptfeuerwehrfrau, Truppführerin, Motorkettensäge · Klosterbrunn · Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - Truppführerin
@@ -23,10 +23,13 @@ tags: [firbrook, stichwort, person, entwurf]
 - Mittelgroß und sportlich, ovales Gesicht mit runder Brille, schwarzes Haar zum kurzen Bob
 - Physiotherapeutin mit eigener Praxis im Viertel, lebt mit ihrer Partnerin im Viertel
 - Macht vor jeder Übung ein Aufwärmprogramm, an dem inzwischen sogar die Wachleitung teilnimmt
+- das Krankenhaus; Ärztinnen und Ärzte mit Praxis im Erdgeschoss ihrer Cottages; Physiotherapie
+- Apotheke am Park, Ó-Ceallaigh-Straße 32
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Klosterbrunn]] · [[Ó-Ceallaigh-Straße]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Wache Nordwest · harter Kern]]
 - [[Personenband_Feuerwehr#Harter Kern]]
+- [[Themenband_Gesundheitsversorgung#4 · Praxen und Apotheken in den Vierteln]]

@@ -4,9 +4,9 @@ dokumentart: abgeleitet
 id: FB-P-00136
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00136"]
-zeit: "1566–1566 (Jahreszahlen in den Fundstellen)"
+zeit: "1566–1909 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nordwest"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Gesundheitsversorgung", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Mairi
@@ -21,14 +21,16 @@ Mairi, die Meisterin des Spitals der Nuala, holt die alten Regeln der Nuala aus 
 - Die Kapelle. Ein Netzgewölbe mit gemalten Schlusssteinen: Nuala, Mairi, die heilige Elisabeth und das Stadtwappen.
 - Mairi, die Meisterin des Spitals der Nuala, holt die alten Regeln der Nuala aus der Truhe: Kranke vor die Mauer, Bettzeug ins Feuer, Rauch in die Häuser.
 - Ohne Mairi wären es mehr gewesen, sagt man in der Stadt.
+- Geschichte. Das Spital der Nuala vor dem Untertor (GF ST-65) ist seit 1909 Stadtarchiv und Museum der Heilkunde; im Spitalsaal erzählt das Museum von Nuala, Mairi, Morven und Bronwen Ó Ceallaigh.
 - Als die Pest zurückkehrt, holt Mairi, die Meisterin des Spitals der Nuala, die alten Regeln der Nuala hervor; wer im Spital keinen Platz mehr findet, wird von den Mönchen im Kloster gepflegt.
 - Mairi, der Meisterin des Spitals der Nuala in der Pest von 1566
 
 ## Verbunden mit
-- [[Nuala]] · [[Deirdre O'Sullivan]]
+- [[Nuala]] · [[Morven]] · [[Bronwen Ó Ceallaigh]] · [[Spital der Nuala (Neustadt)]] · [[Deirdre O'Sullivan]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-65 · Spital der Nuala · A]]
 - [[Geschichtsbuch#Die zweite Pest (1566)]]
+- [[Themenband_Gesundheitsversorgung#11 · Was quer liegt]]
 - [[Viertelband_Nordwest#1566 und 1591–1597 · Pest und Hexenprozesse]]
 - [[Viertelband_Nordwest#Die Straßen]]

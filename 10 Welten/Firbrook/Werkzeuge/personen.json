@@ -15836,6 +15836,260 @@
   "art": "prosa"
  },
  {
+  "name": "Yasmin Duncan",
+  "alter": 54,
+  "rolle": "Geschäftsführerin der Klinikum Firbrook gGmbH",
+  "text": "im Tal geboren, hat draußen Betriebswirtschaft studiert und ein Haus in der großen Stadt saniert. Kam vor zwölf Jahren zurück, als der Rat über einen privaten Käufer für das Krankenhaus stritt, überzeugte ihn, das Haus städtisch zu lassen, und rechnet seitdem jedes Jahr vor, dass es sich trägt. Hat ihr Büro im Sitzungssaal mit der Vertäfelung und geht jeden Freitag einmal durch alle Pavillons, um auf jeder Station zu fragen, was fehlt.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "2 · Das Krankenhaus",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "2 · Das Krankenhaus"
+  ],
+  "zeile": 67,
+  "art": "prosa"
+ },
+ {
+  "name": "Dr. Patrice McNamara",
+  "alter": 57,
+  "rolle": "Ärztlicher Direktor, Chefarzt der Inneren Medizin",
+  "text": "Sohn einer Hebamme des Hauses und selbst auf der Station Nuala geboren; seit dreißig Jahren im Krankenhaus, seit zehn Ärztlicher Direktor. Macht einmal in der Woche die Chefvisite und die Visiten seiner Privatpatienten und kennt die Hälfte der Patienten von früher. Fragt jeden neuen Assistenzarzt wie Julian Farley als Erstes, ob er schon auf dem Salzpass war. Hat das alte Stethoskop von Bronwen Ó Ceallaigh als Leihgabe aus dem Museum der Heilkunde in seinem Zimmer hängen.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "2 · Das Krankenhaus",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "2 · Das Krankenhaus"
+  ],
+  "zeile": 69,
+  "art": "prosa"
+ },
+ {
+  "name": "Sian Gautier",
+  "alter": 50,
+  "rolle": "Pflegedirektorin",
+  "text": "hat an der Pflegeschule im Haus gelernt und ist von der Station über die Intensivstation in die Pflegedirektion gekommen. Hat durchgesetzt, dass die Loggien Tagesräume bleiben und nie Lager werden. Erzählt jedem neuen Kurs der Pflegeschule von Shona MacPhail und arbeitet eng mit Megan Bramwell auf der Station Nuala und Muira Richard an der Pflegeschule.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "2 · Das Krankenhaus",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "2 · Das Krankenhaus"
+  ],
+  "zeile": 71,
+  "art": "prosa"
+ },
+ {
+  "name": "Dr. Valérie Côté",
+  "alter": 48,
+  "rolle": "Hausärztin",
+  "text": "die erste Praxis links im Versorgungszentrum; macht donnerstags die Visite im Pflegeheim am Eannaplatz, hat vormittags Sprechstunde und fährt an jedem Werktag nachmittags mit ihrer Rollenden Praxis in eines der Dörfer (Kapitel 6).",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "3 · Das Medizinische Versorgungszentrum",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "3 · Das Medizinische Versorgungszentrum"
+  ],
+  "zeile": 95,
+  "art": "prosa"
+ },
+ {
+  "name": "Natalie Winter",
+  "alter": 49,
+  "rolle": "Neustadt",
+  "text": "Hausarztpraxis Dr. Bradshaw, Diviciacosstraße 28; Physiotherapie im Hinterhaus; weitere Praxen in den Obergeschossen der Hauptstraßen · Apotheke Diviciacosstraße 26",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "4 · Praxen und Apotheken in den Vierteln"
+  ],
+  "zeile": 109,
+  "art": "zelle"
+ },
+ {
+  "name": "Lauren Sandford",
+  "alter": 44,
+  "rolle": "Neustadt",
+  "text": "Hausarztpraxis Dr. Bradshaw, Diviciacosstraße 28; Physiotherapie im Hinterhaus; weitere Praxen in den Obergeschossen der Hauptstraßen · Apotheke Diviciacosstraße 26",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "4 · Praxen und Apotheken in den Vierteln"
+  ],
+  "zeile": 109,
+  "art": "zelle"
+ },
+ {
+  "name": "Priya Kennedy",
+  "alter": 38,
+  "rolle": "Gartenfeld",
+  "text": "Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie · drei: am Bahnhofsplatz 1, am Proinsiasplatz 3, an der Herluinstraße 116",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "4 · Praxen und Apotheken in den Vierteln"
+  ],
+  "zeile": 110,
+  "art": "zelle"
+ },
+ {
+  "name": "Solène Mercier",
+  "alter": 35,
+  "rolle": "Gartenfeld",
+  "text": "Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie · drei: am Bahnhofsplatz 1, am Proinsiasplatz 3, an der Herluinstraße 116",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "4 · Praxen und Apotheken in den Vierteln"
+  ],
+  "zeile": 110,
+  "art": "zelle"
+ },
+ {
+  "name": "Aurélie Chevalier-Brandt",
+  "alter": 44,
+  "rolle": "Gartenfeld",
+  "text": "Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie · drei: am Bahnhofsplatz 1, am Proinsiasplatz 3, an der Herluinstraße 116",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "4 · Praxen und Apotheken in den Vierteln"
+  ],
+  "zeile": 110,
+  "art": "zelle"
+ },
+ {
+  "name": "Teodora Vasileiou",
+  "alter": 41,
+  "rolle": "Gartenfeld",
+  "text": "Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie · drei: am Bahnhofsplatz 1, am Proinsiasplatz 3, an der Herluinstraße 116",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "4 · Praxen und Apotheken in den Vierteln"
+  ],
+  "zeile": 110,
+  "art": "zelle"
+ },
+ {
+  "name": "Hannah Sutherland",
+  "alter": 36,
+  "rolle": "Klosterbrunn",
+  "text": "das Krankenhaus; Ärztinnen und Ärzte mit Praxis im Erdgeschoss ihrer Cottages; Physiotherapie · Apotheke am Park, Ó-Ceallaigh-Straße 32",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "4 · Praxen und Apotheken in den Vierteln"
+  ],
+  "zeile": 112,
+  "art": "zelle"
+ },
+ {
+  "name": "Virginie Archambault",
+  "alter": 43,
+  "rolle": "Klosterbrunn",
+  "text": "das Krankenhaus; Ärztinnen und Ärzte mit Praxis im Erdgeschoss ihrer Cottages; Physiotherapie · Apotheke am Park, Ó-Ceallaigh-Straße 32",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "4 · Praxen und Apotheken in den Vierteln"
+  ],
+  "zeile": 112,
+  "art": "zelle"
+ },
+ {
+  "name": "Yuki Sato",
+  "alter": 26,
+  "rolle": "Klosterbrunn",
+  "text": "das Krankenhaus; Ärztinnen und Ärzte mit Praxis im Erdgeschoss ihrer Cottages; Physiotherapie · Apotheke am Park, Ó-Ceallaigh-Straße 32",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "4 · Praxen und Apotheken in den Vierteln"
+  ],
+  "zeile": 112,
+  "art": "zelle"
+ },
+ {
+  "name": "Arjun Gupta",
+  "alter": 35,
+  "rolle": "Unterstadt",
+  "text": "Praxen an der Hauptstraße · Apotheke in der Unterstadt",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "4 · Praxen und Apotheken in den Vierteln"
+  ],
+  "zeile": 113,
+  "art": "zelle"
+ },
+ {
+  "name": "Faustine Lennox",
+  "alter": 46,
+  "rolle": "Leiterin des Hauses MacPhail",
+  "text": "war Altenpflegerin in Kanada und kam mit ihrem Mann ins Tal, der an der Hochschule lehrt; führt das Haus seit sechs Jahren. Hat einen Gang zum Krankenhauspark öffnen lassen, damit die Bewohner im Sommer unter den Linden sitzen können. Telefoniert jede Woche mit Pascale Robichaud; die beiden tauschen Betten und Personal, wenn es eng wird.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "Haus MacPhail am Krankenhaus",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "5 · Die Pflegeheime",
+   "Haus MacPhail am Krankenhaus"
+  ],
+  "zeile": 135,
+  "art": "prosa"
+ },
+ {
+  "name": "Pascale Robichaud",
+  "alter": 51,
+  "rolle": "Leiterin des Hauses am Eannaplatz",
+  "text": "führt das Haus und kennt jeden Bewohner beim Vornamen; hat durchgesetzt, dass der Garten zum Aubry-Ring offen bleibt, damit die Bewohner sehen, was draußen geschieht.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "Haus am Eannaplatz in Kirchacker",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "5 · Die Pflegeheime",
+   "Haus am Eannaplatz in Kirchacker"
+  ],
+  "zeile": 147,
+  "art": "prosa"
+ },
+ {
+  "name": "Saga Rushworth",
+  "alter": 32,
+  "rolle": "Hebamme",
+  "text": "hat in fünf Jahren rund fünfhundert Kinder des Tals auf die Welt geholt und schreibt jedem einen Zettel mit Datum, Uhrzeit und Wetter; wohnt über der Apotheke am Park und hört nachts das Telefon schon im Schlaf.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "7 · Hebammen und Geburt",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "7 · Hebammen und Geburt"
+  ],
+  "zeile": 177,
+  "art": "prosa"
+ },
+ {
+  "name": "Eryn Douglas",
+  "alter": 33,
+  "rolle": "Hebamme",
+  "text": "fährt zu den Familien in der Stadt und in den Dörfern und hat die halbe Kita auf die Welt geholfen.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "7 · Hebammen und Geburt",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "7 · Hebammen und Geburt"
+  ],
+  "zeile": 179,
+  "art": "prosa"
+ },
+ {
   "name": "Anatolius O'Donnell",
   "alter": 63,
   "rolle": "Dompropst",

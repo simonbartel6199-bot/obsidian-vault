@@ -245,8 +245,8 @@ Was für die ganze Stadt und meist für das ganze Tal da ist. Gebäude im Gebäu
 | Rettungswache | Klosterbrunn, am Krankenhaus | ST-55 | Gwendolyn Harcourt | Organisationsband Rettungsdienst |
 | Luftrettungsstation | Westrand von Klosterbrunn | — | im Band | Organisationsband Rettungsdienst |
 | Standort Katastrophen- und Zivilschutz | östlich des Bauhofs | — | Kofi Lindqvist | Organisationsband Stadtverwaltung |
-| Krankenhaus | Klosterbrunn, am Kanal | ST-31 | im Band | Themenband Gesundheitsversorgung *(vorgemerkt)* |
-| Medizinisches Versorgungszentrum, Pflegeheime | Kirchacker und Klosterbrunn | — | im Band | Themenband Gesundheitsversorgung *(vorgemerkt)* |
+| Krankenhaus | Klosterbrunn, am Kanal | ST-31 | im Band | Themenband Gesundheitsversorgung |
+| Medizinisches Versorgungszentrum, Pflegeheime | Kirchacker und Klosterbrunn | — | im Band | Themenband Gesundheitsversorgung |
 | Kurpark, Kuranlage, Kurhotel | Klosterbrunn | ST-58, ST-59, ST-60 | im Band | Themenband Sehenswürdigkeiten und Tourismus *(vorgemerkt)* |
 
 ### Bildung und Kultur
@@ -501,7 +501,7 @@ Was für die ganze Stadt da ist, steht in Kapitel 3b *(vorgemerkt)* und in den T
 | Bereich | Was die Stadt hat | Wo es steht |
 |---|---|---|
 | **Bildung** | Schulzentrum mit Grundschule, Realschule und Gymnasium; Grundschulen in Gartenfeld, Kirchacker, Klosterbrunn und Unterstadt; Kitas in allen Stadtteilen; Isla-Hochschule; Bibliothek, Musikschule, Volkshochschule | Themenband Bildung, Themenband Kitas |
-| **Gesundheit** | Krankenhaus der Grundversorgung mit rund 220 bis 250 Betten, Rettungswache, Luftrettungsstation, Medizinisches Versorgungszentrum, zwei Pflegeheime, Kuranlage an der Quelle | Themenband Gesundheitsversorgung *(vorgemerkt)*, Organisationsband Rettungsdienst |
+| **Gesundheit** | Krankenhaus der Grundversorgung mit rund 220 bis 250 Betten, Rettungswache, Luftrettungsstation, Medizinisches Versorgungszentrum, zwei Pflegeheime, Kuranlage an der Quelle | Themenband Gesundheitsversorgung, Organisationsband Rettungsdienst |
 | **Handel** | Läden in allen Erdgeschossen der Altstadt, Wochenmarkt auf dem Hauptplatz, der Wiekmarkt an der Sveinssonstraße, Hofläden der Höfe | Themenband Wirtschaft und Handel *(vorgemerkt)* |
 | **Verwaltung** | Rathaus, Bürgerbüro, Stadtverwaltung; Post an der Salzstraße | Organisationsband Stadtverwaltung |
 
