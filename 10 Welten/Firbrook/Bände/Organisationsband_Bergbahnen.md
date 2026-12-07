@@ -237,3 +237,50 @@
 **Wie man auf die Bergbahnen kommt.** Ein Aushang an der Talstation, ein Stand beim Infoabend der Bergwacht und das Gespräch am Lift: Fleur Owen fragt jeden, der zum dritten Mal an ihrem Lift steht, ob er nicht auch hier stehen will.
 
 > **Was das bedeutet:** Die Bergbahnen müssen kaum suchen; schwer wird es nur bei den Maschinisten, weil die Ausbildung lange dauert und die Kurse weit weg sind.
+
+---
+
+## 9 · Abläufe
+
+> **Zuschnitt.** Der Tag an den Bergbahnen beginnt in der Nacht mit den Raupen und endet am Abend mit der letzten Kabine, die leer herunterkommt.
+
+**Ein Wintertag.**
+
+| Zeit | Was geschieht |
+|---|---|
+| **ab 22 Uhr bis 6 Uhr** | die Raupen präparieren die Pisten, die steilen Stücke an der Winde |
+| **6 Uhr** | Fabricio McGill spricht mit dem Lawinendienst; welche Pisten aufgehen |
+| **7 Uhr** | Werkstatt und Maschinisten prüfen Bahn und Lifte, Probefahrt leer |
+| **7:30 Uhr** | Morgenrunde in der Talstation; der technische Betriebsleiter gibt frei und unterschreibt das Betriebsbuch |
+| **8:30 Uhr** | erste Kabine, Kassen und Lifte öffnen |
+| **tagsüber** | Pistendienst der Bergwacht an der Bergstation; Liftpersonal und Schichtführung über Funk |
+| **16:30 Uhr** | letzte Bergfahrt; danach fahren Pistendienst und Liftpersonal die Pisten ab, ob niemand mehr oben ist |
+| **bis 17:30 Uhr** | letzte Talfahrt, Kassen schließen, Betriebsbuch |
+
+**Im Sommer.** Die Bahn fährt für Wanderer bis 17:30 Uhr, die Lifte stehen; Werkstatt und Pistenleute pflegen Stützen, Lifte und Pisten, mähen und richten die Wege.
+
+**Im Advent.** Freitags und samstags fährt die Bahn bis 21 Uhr zur Sternfahrt; die Spätschicht übernimmt Yolanda Bergeron, die Raupen fahren danach.
+
+**Wenn etwas ist.**
+
+| Lage | Was geschieht |
+|---|---|
+| **Unfall auf der Piste** | Liftpersonal oder Gäste melden über Funk oder an der Bergstation; die Bergwacht rückt aus (Organisationsband Bergwacht) |
+| **Störung an der Bahn** | die Kabine hält, der Begleiter spricht mit der Talstation; Werkstatt sucht den Fehler, die Bahn fährt mit dem Notantrieb in die Station |
+| **Bahn kann nicht weiter** | Bergung aus der Kabine mit der Bergwacht, Leitung Marc Michalski |
+| **Sturm** | die Bahn hält, ohne Ausnahme; Gäste fahren mit der letzten Kabine hinunter, Lifte stehen |
+| **Lawinengefahr** | der Lawinendienst sperrt, Pisten bleiben zu; die Bahn fährt nur, wenn ihre Trasse frei ist |
+
+**Über das Jahr.**
+
+| Wann | Was |
+|---|---|
+| **Mitte Dezember** | Saisonbeginn, wenn Schnee liegt; Unterweisung aller Saisonkräfte vorher |
+| **Advent** | Sternfahrt freitags und samstags |
+| **Ostern** | Saisonende Winter; Talabfahrt meist schon ab Mitte März zu |
+| **April** | Revision, zwei Wochen Stillstand |
+| **Mai bis Oktober** | Sommerbetrieb |
+| **September** | Bergungsübung mit der Bergwacht |
+| **Anfang November** | Revision, zwei Wochen Stillstand |
+
+> **Was das bedeutet:** Der Rhythmus der Bergbahnen ist der Rhythmus des Schnees: Er bestimmt, wann die Raupen fahren, wann die Lifte aufgehen und wann alle Ferien haben.
