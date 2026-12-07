@@ -274,3 +274,38 @@ Digitalfunk in allen Fahrzeugen und Handfunkgeräte für jede Einsatzkraft. Lawi
 | **Virginie Archambault** | 43 | Ärztin | Allgemeinärztin mit eigener Praxis; macht den Wachdienst an Winterwochenenden |
 | **Mackenzie Ekholm** | 18 | Anwärter | Lehrling an der Seilbahn; kam aus der Jugend |
 | **Rebecca Leblanc** | 17 | Jugend | Gruppensprecherin; will Luftretterin werden |
+
+---
+
+## 7 · Qualifikationen und Ausbildungswege *(Entwurf)*
+
+> **Zuschnitt.** Wer zur Bergwacht will, muss schon am Berg sicher sein. Danach dauert es zwei bis drei Jahre bis zur Einsatzkraft. Ausgebildet wird im Tal; geprüft wird vor einer Kommission mit Prüfern des Landes.
+
+### Weg zur Einsatzkraft
+
+| Schritt | Inhalt | Dauer |
+|---|---|---|
+| **Eingangstest** | Klettern im dritten Grad, Abfahrt im freien Gelände auf Ski, Gehen mit Gepäck am Berg; Gespräch mit Tristram Chisholm und Fearghas Bach | ein Wochenende im Herbst |
+| **Anwärterzeit** | Dienstabende, Wachdienst mit erfahrenen Einsatzkräften, Mitfahrt bei Einsätzen ohne eigene Aufgabe | zwei bis drei Jahre |
+| **Notfallmedizin** | Grundkurs mit Francisca Hamilton: Verletzungen, internistische Notfälle, Unterkühlung, Lawinenverschüttete; Prüfung an Fallbeispielen | ein Winter |
+| **Sommerrettung** | Seil- und Bergetechnik, Gebirgstrage, Rettung aus Wand und Steilgelände | zwei Sommer |
+| **Winterrettung** | Lawinenkunde, Suche mit Gerät und Sonde, Akja, Pistendienst | zwei Winter |
+| **Luftrettung** | Einweisung am Hubschrauber, Ein- und Aussteigen, Lasten | ein Lehrgang |
+| **Naturschutz** | Nationalpark, Wege, Wild, Hüttenordnung; mit den Rangern | ein Lehrgang |
+| **Prüfungen** | je eine Prüfung in Sommer-, Winter- und Luftrettung, Notfallmedizin und Naturschutz | über die Anwärterzeit verteilt |
+
+Wer alle fünf Prüfungen besteht, wird Einsatzkraft und bekommt die rote Jacke (Kapitel 12).
+
+### Weiterbildung
+
+| Qualifikation | Wer | Weg |
+|---|---|---|
+| **Einsatzleiter** | erfahrene Einsatzkräfte nach fünf Jahren | Lehrgang Führung und Funk, dann Hospitation bei einem Einsatzleiter |
+| **Luftretter an der Winde** | nach Auswahl durch die Fachgruppe | Lehrgang mit der Luftrettung, jährliches Training an der Winde |
+| **Hundeführer** | mit eigenem Hund | Ausbildung zum Lawinen- und Flächensuchhund über zwei bis drei Jahre, jährliche Prüfung |
+| **Drohnenpilot** | aus der Fachgruppe Drohne | Fernpilotenzeugnis, Einweisung in Nachtflug und Wärmebild |
+| **Ausbilder** | Einsatzkräfte mit Erfahrung | Lehrberechtigung je Bereich |
+
+### Fortbildung
+
+Jede Einsatzkraft frischt jedes Jahr Notfallmedizin und Winterrettung auf. Dazu kommt im Dezember die Lawinenübung mit der Polizei. Wer zwei Jahre keinen Dienst macht, legt die Winterprüfung neu ab.
