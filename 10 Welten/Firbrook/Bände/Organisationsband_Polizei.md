@@ -413,7 +413,7 @@ Einmal im Jahr öffnet die Inspektion das Amtshaus und den Hof für alle. Im Hof
 
 ---
 
-## 9 · Abläufe *(Entwurf)*
+## 9 · Abläufe
 
 > **Zuschnitt.** Rund um die Uhr ist eine Dienstgruppe im Dienst: Die Wache an der Ategnatastraße nimmt an, was kommt, und schickt die Streifen. Für die großen Tage plant die Führungsgruppe vor, im Winter bestimmen die Pässe den Tag.
 
