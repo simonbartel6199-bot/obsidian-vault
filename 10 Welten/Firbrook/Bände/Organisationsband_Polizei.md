@@ -506,7 +506,7 @@ Nach einem schweren Einsatz bleibt die Dienstgruppe nach dem Schichtende zusamme
 
 ---
 
-## 11 · Kultur und Traditionen *(Entwurf)*
+## 11 · Kultur und Traditionen
 
 > **Zuschnitt.** Die Polizei im Tal ist jünger als ihr Haus und älter als ihr Name. Ihre Traditionen hängen an der blauen Laterne, am Wachbuch und an der Nachtschicht.
 

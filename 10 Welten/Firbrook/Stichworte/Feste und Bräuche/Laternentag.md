@@ -12,7 +12,7 @@ tags: [firbrook, stichwort, fest, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Laternentag der Polizeiinspektion: die blaue Laterne wird geputzt und wieder aufgehängt 
+Laternentag der Polizeiinspektion: die blaue Laterne wird geputzt und wieder aufgehängt
 
 ## Stichworte
 - Rahmen: Samstag nach Ostern

@@ -254,7 +254,7 @@
 | Tag der offenen Tür der Feuerwehr | 1. Sonntag im Oktober, 10:00–17:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 11 |
 | Tag der offenen Tür im Heizkraftwerk *(Entwurf)* | *(offen)* | Heizkraftwerk, Isabeaustraße 31 | Stadtwerke | OB SW 1, 8 |
 | Tag der offenen Tür der Polizeiinspektion | *(Termin offen)* | Polizeiinspektion, Ategnatastraße 2 | Polizeiinspektion | OB Pol 8 |
-| Laternentag der Polizeiinspektion: die blaue Laterne wird geputzt und wieder aufgehängt *(Entwurf)* | Samstag nach Ostern | Polizeiinspektion, Ategnatastraße 2 | Polizeiinspektion | OB Pol 11 |
+| Laternentag der Polizeiinspektion: die blaue Laterne wird geputzt und wieder aufgehängt | Samstag nach Ostern | Polizeiinspektion, Ategnatastraße 2 | Polizeiinspektion | OB Pol 11 |
 | Martinsfeuer und Martinsumzug | 11. November ab 17:00 | jährlich wechselnd Stadtplatz und Burg | Stadt; abgesichert von der Feuerwehr | OB Fw 11 |
 | Lichter an den Pestgräbern von 1566 | Allerseelen, 2. November, abends | Kirchacker, Kirchhof der Feldkirche | Leute von Kirchacker | Viertelband Kirchacker 2 |
 | NFL-Draft | nach dem Finale der Playoffs | *(Ort offen)* | National Football League | Ligenband 1 |
