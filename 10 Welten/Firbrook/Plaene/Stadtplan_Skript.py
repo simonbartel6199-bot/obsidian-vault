@@ -4,7 +4,7 @@
 Aufruf: python3 Stadtplan_Skript.py  ->  schreibt Stadtplan.svg in denselben Ordner wie das Skript.
 Benötigt: Python 3, numpy, scipy, matplotlib. Keine weiteren Eingabedateien.
 Deterministisch (fester Zufallsstartwert 20261115): Jeder Lauf erzeugt dieselbe Karte, Byte für Byte."""
-import numpy as np, json, math
+import numpy as np, json, math, re
 from scipy import ndimage
 import matplotlib
 matplotlib.use("Agg")
@@ -484,7 +484,13 @@ P = dict(gruen="#5f8a4a", hgruen="#8fa87a", wasser="#2f6b9e", kontur="#2a2622", 
          schrift2="#5a584f", schrift3="#7a766a", papier="#f4f1ea", weg="#cbbfa2", bau="#5c5442",
          rot="#8a1216", ziegel_h="#c07a52", acker="#d6cc9c", fels="#a9a396", firn="#e9eff1")
 out = []
-def w(s): out.append(s)
+# Entwurfsvermerk nur für noch offene Gegenstände (Simon, 07.12.2026: Bestätigtes trägt keinen Entwurfsvermerk)
+_ENTWURF_OFFEN = (lambda k: "Grundschule Gartenfeld Nord" in k or ("ST-27" in k and "Grundschule" in k))
+def _ohne_entwurf(m):
+    k = m.group(0)
+    if _ENTWURF_OFFEN(k): return k
+    return k.replace(" (Entwurf)", "").replace(", Entwurf)", ")").replace("(Entwurf, ", "(").replace(" *(Entwurf)*", "")
+def w(s): out.append(re.sub(r"<!--.*?-->", _ohne_entwurf, s))
 def path_from_segs(segs, close=True):
     d = []
     for s in segs:
