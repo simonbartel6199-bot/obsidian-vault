@@ -494,7 +494,7 @@ Nach dem Schema des Landes: **„Johannes Firbrook [Standort]/[Fahrzeugkennzahl]
 | **Krankenhaus** | stellt Notärztinnen und Notärzte für NEF, MIC und RTH, den Telenotarzt und die Ärztin oder den Arzt auf dem ITW; Notaufnahme gegenüber der Wache, Landestelle im Park |
 | **Feuerwehr** | Tragehilfe und Notfalltüröffnung; bei MANV Einsatzleitung und Behandlungsplatz mit dem AB MANV/BHP 50; die Betreuung der Schnelleinsatzgruppen versorgt bei langen Einsätzen auch die Einsatzkräfte; Kräfte in beiden Organisationen |
 | **DRF** | betreibt die Luftrettungsstation; der Rettungshubschrauber fliegt mit Notärzten des Krankenhauses |
-| **Bergwacht** | eigene Organisation *(Band offen)*; rettet im Gelände, an der Seilbahn und auf den Pisten und übergibt an den Rettungsdienst (Kapitel 9) |
+| **Bergwacht** | eigene Organisation (Organisationsband Bergwacht); rettet im Gelände, an der Seilbahn und auf den Pisten und übergibt an den Rettungsdienst (Kapitel 9) |
 | **Polizei** | Polizeiinspektion in der Unterstadt; sichert Einsatzstellen und begleitet Einsätze mit Gefahr für die Besatzung |
 | **Pflegeheime** | häufigste Ziele im Krankentransport; Quereinstieg aus der Pflege (Kapitel 8) |
 | **Kirche** | Notfallseelsorge (Kapitel 10); Gottesdienst zur Johannifeier (Kapitel 11) |

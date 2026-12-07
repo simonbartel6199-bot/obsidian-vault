@@ -21,6 +21,7 @@ Der Bergführer Rory MacAskill zieht mit Freiwilligen, Sonden und Schaufeln von 
 - Der Bergführer Rory MacAskill zieht mit Freiwilligen, Sonden und Schaufeln von Hang zu Hang und holt in diesem Winter dreiundzwanzig Menschen lebend aus dem Schnee.
 - Zuschnitt. Die Bergwacht ist ein eigener Verein, 1951 im Lawinenwinter von Rory MacAskill gegründet, und vom Land mit dem Bergrettungsdienst im Tal beauftragt.
 - 1951, im Lawinenwinter, durch den Bergführer Rory MacAskill
+- Der Bergführer Rory MacAskill zieht mit Freiwilligen von Hang zu Hang und holt dreiundzwanzig Menschen lebend aus dem Schnee.
 
 ## Verbunden mit
 - [[Bergwacht]] · [[Sturmkappenhütte (Gebirge)]] · [[Morgenfeuerhütte (Gebirge)]]
@@ -29,3 +30,4 @@ Der Bergführer Rory MacAskill zieht mit Freiwilligen, Sonden und Schaufeln von 
 - [[Gebaeudefuehrer#ST-52 · Schutzhütten · E]]
 - [[Geschichtsbuch#Der Lawinenwinter (1951)]]
 - [[Organisationsband_Bergwacht#1 · Überblick, Träger und Finanzierung]]
+- [[Organisationsband_Bergwacht#2 · Geschichte]]

@@ -49,6 +49,7 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Gebaeudefuehrer#ST-52 · Schutzhütten · E]]
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#1 · Überblick, Träger und Finanzierung]]
+  - [[Organisationsband_Bergwacht#2 · Geschichte]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#2013 · Die Mure im Kessel]]
   - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]

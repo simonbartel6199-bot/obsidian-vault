@@ -800,7 +800,7 @@ Die Wehren von Glenhaven, Neelville und Candlewick sind **eigene Wehren** mit ei
 | **Land** | Messkräfte, Führungsunterstützung und weitere Wechsellader — nur als Ausnahme |
 | **Rettungsdienst** | Rettungswache am Krankenhaus in Klosterbrunn; die Wehr hilft bei Tragehilfe und Notfalltüröffnung, stellt mit dem AB MANV/BHP 50 den Behandlungsplatz; die **SEG-V** des Trägers versorgt die Einsatzkräfte (Kapitel 10) |
 | **Polizei** | Polizeiinspektion in der Unterstadt; die Verkehrssicherung ist Aufgabe der Polizei — bis sie eintrifft, sichert die Wehr die Einsatzstelle ab und stellt danach das Material, den Posten übernimmt die Polizei; die Wehr öffnet Türen auch für die Polizei |
-| **Bergwacht** | eigene Organisation *(Band offen)*; die Bergwacht rettet im Gelände, an der Seilbahn und auf den Pisten, die Wehr bringt Technik, Licht und Kräfte |
+| **Bergwacht** | eigene Organisation (Organisationsband Bergwacht); die Bergwacht rettet im Gelände, an der Seilbahn und auf den Pisten, die Wehr bringt Technik, Licht und Kräfte |
 | **Stadtwerke, Bauhof, Forst** | viele Mitglieder arbeiten dort — kurzer Draht bei Unwetter, Wasser, Strom und Bäumen |
 | **Kirche** | Notfallseelsorge (Kapitel 10) |
 | **Förderverein** | Familien, Feste, Jugendfeuerwehr (Kapitel 10 und 11) |

@@ -217,7 +217,7 @@ Glenhaven liegt am Ende des Kessels, ringsum Bergwald, darüber die Passstraße,
 | **NEF und RTW** | von der Rettungswache am Krankenhaus, 6,3 km | rund 9 Minuten |
 | **Stadtwehr** | Hauptwache in Kirchacker, mit Kräften, Material und Sonderfahrzeugen, 4,6 km | rund 11 Minuten |
 | **Rettungshubschrauber** | Luftrettungsstation Klosterbrunn, 7,3 km Luftlinie | rund 6 Minuten |
-| **Bergwacht** | im Gelände, an den Hängen und am Pass | *(offen)* |
+| **Bergwacht** | im Gelände, an den Hängen und am Pass; aus der Bergrettungswache an der Talstation, 9,3 km (Organisationsband Bergwacht) | rund 17 Minuten |
 
 ### Das Feuerwehrhaus
 

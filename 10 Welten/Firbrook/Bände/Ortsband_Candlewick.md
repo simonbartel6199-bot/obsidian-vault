@@ -215,7 +215,7 @@ Das TLF rückt mit **1/2** aus, mehr passt nicht in die Kabine. Die übrigen Akt
 | **NEF und RTW** | Rettungswache am Krankenhaus, 11,3 km | ca. 14 Minuten |
 | **Stadtwehr** | Hauptwache in Kirchacker, 9,6 km | ca. 16 Minuten |
 | **Rettungshubschrauber** | Luftrettungsstation Klosterbrunn, 10,9 km Luftlinie | ca. 7 Minuten |
-| **Bergwacht** | *(offen, bis die Bergwacht einen Standort hat)* | |
+| **Bergwacht** | Bergrettungswache an der Talstation, 14,2 km; im Gelände mit dem Hubschrauber (Organisationsband Bergwacht) | rund 25 Minuten |
 
 ---
 

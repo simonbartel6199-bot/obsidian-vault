@@ -30,6 +30,8 @@ Lawinenwinter; Glenhaven ist zwei Wochen von der Stadt abgeschnitten
   - [[Ausnahmenregister#1 · Namen]]
 - [[Ligenband]]
   - [[Ligenband#Geschichte und Titel]]
+- [[Organisationsband_Bergwacht]]
+  - [[Organisationsband_Bergwacht#2 · Geschichte]]
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#1999 und 2013 — Lawine und Mure]]
   - [[Ortsband_Glenhaven#Wofür man in die Stadt fährt]]

@@ -35,6 +35,7 @@ Lawinenwinter; Gründung der Bergwacht; Bau der Lawinengalerien an den Pässen
   - [[Gebaeudefuehrer#ST-47 · Lawinengalerien an den Passstraßen West und Ost · C]]
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#1 · Überblick, Träger und Finanzierung]]
+  - [[Organisationsband_Bergwacht#2 · Geschichte]]
 - [[Stadtbuch]]
   - [[Stadtbuch#1938 bis heute · Berge, Sport und Winter]]
   - [[Stadtbuch#5 · Gefahrenabwehr]]

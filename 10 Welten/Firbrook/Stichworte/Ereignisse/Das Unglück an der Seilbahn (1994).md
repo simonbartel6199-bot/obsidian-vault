@@ -29,6 +29,8 @@ Unglück an der Seilbahn: Eine Gondel stürzt ab, sechs Tote
   - [[Geschichtsbuch#Das Unglück an der Seilbahn (1994)]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]
+- [[Organisationsband_Bergwacht]]
+  - [[Organisationsband_Bergwacht#2 · Geschichte]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#1947 bis heute · Die Polizeiinspektion]]
   - [[Organisationsband_Polizei#Tagdienst]]

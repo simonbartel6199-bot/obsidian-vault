@@ -27,6 +27,8 @@ Nach Starkregen verschüttet eine Mure Teile von Glenhaven; drei Tote
   - [[Geschichtsbuch#Die Mure (2013)]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#DK-01 · Das Bergdorf mit seinen Bauernhöfen · E]]
+- [[Organisationsband_Bergwacht]]
+  - [[Organisationsband_Bergwacht#2 · Geschichte]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#2013 · Die Mure im Kessel]]
 - [[Organisationsband_Rettungsdienst]]

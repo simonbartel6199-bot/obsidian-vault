@@ -531,7 +531,7 @@ Innere Struktur, Personal und Abläufe stehen in den Organisationsbänden; hier 
 | **Luftrettung** | Luftrettungsstation am Westrand von Klosterbrunn, mit Landeplatz und Hangar | *(offen)* | Organisationsband Rettungsdienst |
 | **Katastrophenschutz** | Amt 37 der Stadtverwaltung, Verwaltungsstab, Standort östlich des Bauhofs mit den Fahrzeugen der Schnelleinsatzgruppen | Brandoberinspektor **Kofi Lindqvist** | Organisationsband Stadtverwaltung |
 | **Polizei** | Polizeiinspektion an der Ategnatastraße, gegenüber der Stadtverwaltung, mit Außenposten in Candlewick; rund **110** Beschäftigte, **30** Fahrzeuge | Erste Polizeihauptkommissarin **Josée Harrison** | Organisationsband Polizei |
-| **Bergwacht** | seit dem Lawinenwinter 1951; Rettung im Gebirge, auf Almen, Pisten und an den Pässen | *(offen)* | Organisationsband Bergwacht *(vorgemerkt)* |
+| **Bergwacht** | seit dem Lawinenwinter 1951; Rettung im Gebirge, auf Almen, Pisten und an den Pässen | Tristram Chisholm | Organisationsband Bergwacht |
 | **Wehren der Ortsgemeinden** | eigene Wehren in Glenhaven, Neelville und Candlewick | in ihren Ortsbänden | Ortsbände *(vorgemerkt)* |
 
 **Wie schnell.** Mit Hauptwache und Wache Nordwest liegen rund 92 % der bebauten Stadt innerhalb von 2 km Luftlinie zu einer Wache, die ganze bebaute Stadt innerhalb von 2,5 km. Der Rettungsdienst erreicht jeden Ort in Stadt und Dörfern in der Hilfsfrist, im Gebirge kommen Bergwacht und Luftrettung; in den Dörfern überbrückt der Notfallkrankenwagen, bis der RTW da ist.
