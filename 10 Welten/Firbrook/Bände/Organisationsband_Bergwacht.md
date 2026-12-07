@@ -502,3 +502,29 @@ Helm mit Stirnlampe, Klettergurt mit Karabinern, Lawinenverschütteten-Suchgerä
 | **Luftretter** | Helm mit Funk und Windengurt |
 | **Hundeführer** | Hund mit roter Kenndecke und Laterne |
 | **Drohnenpilot** | orange Weste mit DROHNE |
+
+---
+
+## 13 · Verhältnis zu anderen Organisationen *(Entwurf)*
+
+> **Zuschnitt.** Die Bergwacht ist klein und arbeitet fast nie allein. Unten übergibt sie an den Rettungsdienst, oben arbeitet sie mit der Seilbahn, im Park mit den Rangern.
+
+### Zusammenarbeit
+
+| Organisation | Zusammenarbeit | Überschneidung und Reibung |
+|---|---|---|
+| **Rettungsdienst** | Übergabe am nächsten befahrbaren Punkt; Leitstelle alarmiert; Rettungshubschrauber mit dem Luftretter der Bergwacht an der Winde | Wer fährt bis wohin? Der Rettungswagen will nicht auf den Forstweg, die Bergwacht nicht mit der Trage auf die Straße. |
+| **Feuerwehr** | Technik, Licht und Kräfte bei großen Lagen; Bergung aus der Seilbahn mit Drehleiter und Seil; Übung jeden September | Viele Mitglieder kennen sich; bei der Mure 2013 gruben alle zusammen. |
+| **Polizei** | Vermisste im Gebirge, Lawinen an den Pässen; Lawinenübung im Dezember | Die Polizei ermittelt bei Unfällen am Berg; die Bergwacht will erst den Patienten, dann die Fragen. |
+| **Firbrooker Verkehrsbetriebe (Seilbahn)** | Vertrag über den Pistendienst; Raum in der Bergstation; Bergung aus der Bahn; Marc Michalski und Fleur Owen sind in beiden | Fährt die Bahn bei Sturm noch? Die Bergwacht sagt früher nein als der Betrieb. |
+| **Lawinenkommission der Stadt** | Tristram Chisholm berät die Kommission mit; die Bergwacht meldet Abgänge und Schneedecke | Sperren kostet das Skigebiet Geld. |
+| **Nationalpark (Ranger)** | Wege und Hütten, Naturschutzausbildung, Hüttenrunde im Herbst; Malia Wallace ist Försterin im Park | Drohnenflüge und Hunde im Schutzgebiet nur im Einsatz. |
+| **Bergsteigerverein Firbrook** | Karseehütte mit Funkgerät und Trage; viele Kletterer kommen von dort zur Bergwacht | — |
+| **Kloster** | die Glocke aus dem Hospiz (Kapitel 10) | — |
+| **Krankenhaus** | Bereitschaftsärztin Francisca Hamilton; Psychologin für die Nachsorge | — |
+| **Stadt** | Grundstück der Wache, jährlicher Zuschuss | — |
+
+### Aushilfe
+
+- **Die Bergwacht hilft:** der Feuerwehr bei Bränden im steilen Wald, dem Rettungsdienst bei Patienten an Böschungen und im Wald, der Polizei bei jeder Suche im Gebirge.
+- **Ihr wird geholfen:** von der Feuerwehr mit Licht und Kräften, vom Bauhof mit dem Räumen der Zufahrt zur Wache, von der Seilbahn mit Sonderfahrten in der Nacht.

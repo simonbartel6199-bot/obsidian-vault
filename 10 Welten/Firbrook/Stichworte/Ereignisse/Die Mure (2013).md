@@ -30,6 +30,7 @@ Nach Starkregen verschüttet eine Mure Teile von Glenhaven; drei Tote
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#1984 bis heute · Die Bergwacht im Nationalpark]]
   - [[Organisationsband_Bergwacht#Benannte Personen]]
+  - [[Organisationsband_Bergwacht#Zusammenarbeit]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#2013 · Die Mure im Kessel]]
 - [[Organisationsband_Rettungsdienst]]
