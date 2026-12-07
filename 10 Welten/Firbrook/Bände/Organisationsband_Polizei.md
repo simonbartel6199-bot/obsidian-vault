@@ -217,7 +217,7 @@ Die Streifenwagen fahren im Winter mit Winterreifen und haben Schneeketten an Bo
 
 | Gerät | Wo | Wozu |
 |---|---|---|
-| Digitalfunk | in jedem Fahrzeug und als Handfunkgerät für jede Streife | Verbindung mit der Wache und der Leitstelle außerhalb des Tals |
+| Digitalfunk | in jedem Fahrzeug und als Handfunkgerät für jede Streife | Verbindung mit der Wache und dem Präsidium außerhalb des Tals |
 | Funkplatz der Wache | Erdgeschoss des Amtshauses | Führung der Streifen im Tal |
 | Videosystem | in den Streifenwagen | Aufzeichnung bei Kontrollen |
 | Körperkameras | je Streife | Aufzeichnung im Einsatz |
@@ -551,7 +551,7 @@ Man duzt sich in der Inspektion, vom Kommissar bis zur Leiterin; im Dienst vor B
 
 ---
 
-## 12 · Kennzeichnung und Erscheinungsbild *(Entwurf)*
+## 12 · Kennzeichnung und Erscheinungsbild
 
 > **Zuschnitt.** Die Polizei im Tal trägt die Farben des Landes: Blau und Silber. Die Fahrzeuge stellt das Land, die Kleidung auch; was die Inspektion selbst hinzufügt, ist der Rufname „Stadtwache“ im Funk.
 
