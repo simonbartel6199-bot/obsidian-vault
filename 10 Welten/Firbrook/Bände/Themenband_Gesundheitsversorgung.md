@@ -267,3 +267,21 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 **Geschichte.** Das Spital der Nuala vor dem Untertor (GF ST-65) ist seit 1909 Stadtarchiv und Museum der Heilkunde; im Spitalsaal erzählt das Museum von Nuala, Mairi, Morven und Bronwen Ó Ceallaigh. Straßen in Klosterbrunn tragen die Namen derer, die das Tal gepflegt haben: Ó-Ceallaigh-Straße, MacPhailstraße, Mairistraße, Morvenstraße, Ogilvystraße.
 
 **Überschneidungen mit anderen Bänden.** Rettungsdienst, Bergwacht, Feuerwehr und Gesundheitsamt in ihren Bänden; die Pflegeschule im Themenband Bildung; die Kur auch im Themenband Sehenswürdigkeiten und Tourismus *(vorgemerkt)*; Gebäude im Gebäudeführer.
+
+## 12 · Wenn man krank wird
+
+**Der Schnupfen.** Man ruft morgens bei der Hausärztin im Viertel an, kommt am selben Tag dran und holt das Rezept in der Apotheke um die Ecke. In Gartenfeld schickt Solène Mercier die, die keinen Arzt brauchen, mit einem Tee nach Hause.
+
+**Der Facharzt.** Mit der Überweisung fährt man mit der Linie 3 bis zur Hauptwache ins Versorgungszentrum oder bis zum Mühlkanal in die Ambulanzen des Krankenhauses. Wartezeiten sind kurz; wer aus den Dörfern kommt, nimmt sich den halben Tag.
+
+**Der Unfall.** Im Winter ist es der Schlitten, das Eis oder die Piste, im Sommer das Knie am Berg. Der Rettungswagen kommt von der Wache am Krankenhaus, aus dem Gebirge die Bergwacht oder der Hubschrauber; in der Notaufnahme wartet man an Spieltagen und beim ersten Schnee länger. Gegipst wird in der Notaufnahme oder bei Armin Gips im Versorgungszentrum, und die Röntgenbilder der schönsten Brüche hängen dort ohne Namen im Flur.
+
+**Die Geburt.** Vorsorge bei der Frauenärztin und der Hebamme, Geburt auf der Station Nuala, danach kommt die Hebamme nach Hause, in die Gassen der Neustadt wie in die Höfe am Hang. Saga Rushworth schreibt jedem Kind seinen Zettel mit dem Wetter.
+
+**Die Nacht im Krankenhaus.** Um zweiundzwanzig Uhr wechselt die Schicht, die Linie 3 bringt die Nachtdienste; um sechs gehen sie über den Kanal ins Café am Park, wo Harriet Moorhouse die Scones schon fertig hat, und Anna Mnese schläft zwei Stunden auf dem Sofa, bevor sie heimfährt.
+
+**Das Alter.** Die meisten bleiben in ihrem Haus, solange es geht, und bekommen Hilfe von der Familie, der Hausärztin und dem ambulanten Dienst; wer nicht mehr kann, zieht ins Heim im eigenen Viertel, ins Haus MacPhail oder ins Haus am Eannaplatz, und sitzt im Sommer unter den Linden oder auf der Bank vor dem Bäcker.
+
+**Was lästig ist.** Der Weg aus den Dörfern, die Notaufnahme an Spieltagen, im Winter die verschneite Straße; und dass man im Wartezimmer immer jemanden trifft, der fragt, was man hat.
+
+**Was schön ist.** Dass man die Ärztin beim Vornamen kennt, die Apothekerin weiß, was man verträgt, und im Krankenhaus jemand aus dem eigenen Viertel am Bett steht.

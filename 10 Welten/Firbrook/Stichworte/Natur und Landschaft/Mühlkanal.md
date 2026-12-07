@@ -99,6 +99,7 @@ Kanal, 8 m, Seitenarm der Firwater · durch den inneren Teil der Stadt
   - [[Terminregister#Frühling]]
 - [[Themenband_Gesundheitsversorgung]]
   - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]
+  - [[Themenband_Gesundheitsversorgung#12 · Wenn man krank wird]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#1 · Überblick]]
   - [[Themenband_Infrastruktur#2 · Wasser]]

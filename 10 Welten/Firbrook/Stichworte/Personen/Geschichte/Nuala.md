@@ -27,7 +27,7 @@ Das Spital der Nuala vor dem Untertor wird in Stein gebaut, mit Saal, Kapelle un
 - Darin stehen acht Figuren von ca. 1,8 m: Christus als Weltenrichter nach Westen, daneben Maria und Nikolaus und die Gestalten des Tals: Ategnata, die Gründerin, Senovira, die Hirtin, Fionnán, der erste Christ im Tal, Komtur Herluin, der nach der Schlacht den Frieden stiftete, und die Heilerin Nuala.
 - Spital der Nuala
 - Das Spital der Nuala vor dem Untertor wird in Stein gebaut, mit Saal, Kapelle und Kreuzgang
-- … weitere 24 Stellen in den Fundstellen
+- … weitere 25 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Herluin]] · [[Senovira]] · [[Morven]] · [[Mairi]] · [[Fürst Gethin]] · [[Florent]] · [[Fionnán]] · [[Bronwen Ó Ceallaigh]] · [[Spital der Nuala (Neustadt)]] · [[Gwilym Bernhardt]]
@@ -46,6 +46,7 @@ Das Spital der Nuala vor dem Untertor wird in Stein gebaut, mit Saal, Kapelle un
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]
 - [[Themenband_Gesundheitsversorgung#7 · Hebammen und Geburt]]
 - [[Themenband_Gesundheitsversorgung#11 · Was quer liegt]]
+- [[Themenband_Gesundheitsversorgung#12 · Wenn man krank wird]]
 - [[Viertelband_Altstadt#5 · Grün und Freiflächen]]
 - [[Viertelband_Nord#1349 und 1372 · Pest und Hochwasser]]
 - [[Viertelband_Nord#Die Straßen]]
