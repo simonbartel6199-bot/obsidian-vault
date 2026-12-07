@@ -468,3 +468,38 @@ Wenn Amt 32 nach der Entscheidung der Lawinenkommission einen Pass sperrt, sperr
 | **21. bis 31. Dezember** | Sonnenfeuer, Heilige Nacht an der Kathedrale, Silvester |
 
 > **Was das bedeutet:** Der Tag der Polizei im Tal richtet sich nach den Schichten, das Jahr nach den Festen, den Spielen und dem Schnee. Wenn ein Pass zu ist, steht der erste Streifenwagen an der Sperre.
+
+---
+
+## 10 · Belastung und Nachsorge *(Entwurf)*
+
+> **Zuschnitt.** Die Polizei im Tal kennt die Menschen, zu denen sie fährt. Das macht vieles leichter und manches schwerer. Wer etwas Schweres erlebt hat, bleibt damit nicht allein: zuerst die eigene Dienstgruppe, dann die Kollegen, die dafür ausgebildet sind, die Notfallseelsorge im Tal und die Dienste beim Präsidium.
+
+### Was schwer ist
+
+| Belastung | Was dahintersteht |
+|---|---|
+| **Nachtschicht und Wechsel** | zwölf Stunden in der Nacht, besonders im Winter, wenn es um halb fünf dunkel wird und erst um acht wieder hell |
+| **Man kennt sich** | im Tal ist der Unfallfahrer der Nachbar, die Tote die Lehrerin der eigenen Kinder, der Festgenommene der Schulfreund |
+| **Die Pässe** | schwere Unfälle in den Kehren, Verschüttete an den Lawinengalerien, Einsätze bei Schnee und Dunkelheit weit weg von der nächsten Streife |
+| **Todesnachrichten** | die Nachricht an der Haustür überbringt im Tal oft jemand, den die Familie kennt |
+| **Große Tage** | Derby, Silvester und Weihnachtsmarkt mit vielen Stunden auf den Beinen und Streit, der aus dem Feiern kommt |
+| **Allein im Dorf** | im Außenposten Candlewick sind zwei Beamte für ein ganzes Dorf da, im Winter manchmal abgeschnitten |
+
+### Was hilft
+
+| Hilfe | Wer | Wie |
+|---|---|---|
+| **Die Dienstgruppe** | die eigene Dienstgruppe und ihre Leitung | nach jedem schweren Einsatz ein Gespräch bei der Übergabe; niemand fährt nach so einem Einsatz allein nach Hause |
+| **Kollegiale Ansprechpartner** | vier ausgebildete Kolleginnen und Kollegen der Inspektion, darunter Mara Kennedy und Edwige Lougher | ansprechbar rund um die Uhr, auch für die, die nichts sagen wollen |
+| **Notfallseelsorge** | der ökumenische Kreis von Diakon **Barnabas Maguire** | kommt auf Anforderung der Dienstgruppenleitung an die Einsatzstelle und an die Ategnatastraße, für Betroffene und für die Beamten; begleitet bei Todesnachrichten |
+| **Polizeiseelsorge und Psychologischer Dienst** | beim Präsidium außerhalb des Tals | Nachsorge nach besonders schweren Ereignissen, Gespräche auch über längere Zeit |
+| **Polizeiärztlicher Dienst** | beim Präsidium außerhalb des Tals | Untersuchungen, Schichtdiensttauglichkeit, Hilfe bei Erschöpfung |
+| **Der Ruheraum** | Dachgeschoss des Amtshauses | für die Nachtschicht und für alle, die nach einem Einsatz einen Moment brauchen |
+| **Sport** | Sportraum im Dachgeschoss, Laufgruppe der Inspektion | zweimal die Woche nach dem Tagdienst, im Sommer den Burgweg hinauf |
+
+### Der Weg zur Burg
+
+Nach einem schweren Einsatz bleibt die Dienstgruppe nach dem Schichtende zusammen und geht im Morgengrauen gemeinsam den Burgweg hinauf, ohne Uniform und ohne Funk. Oben stehen sie an der Mauer und sehen über das Tal, bis die Sonne über die Grate kommt. Niemand muss etwas sagen. Danach frühstückt die Dienstgruppe zusammen in der Unterstadt und geht schlafen. Ailsa Kowalczyk, die den Burgweg nach jeder Nachtschicht läuft, geht dann vorn.
+
+> **Was das bedeutet:** Die Polizei im Tal trägt mit, was sie sieht, weil sie die Menschen kennt. Deshalb trägt sie es nicht allein: Sie geht nach den schweren Nächten gemeinsam den Burgweg hinauf.

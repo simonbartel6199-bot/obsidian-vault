@@ -57,6 +57,7 @@ Weihnachtsmarkt der Stadt
   - [[Organisationsband_Polizei#Führungsgruppe]]
   - [[Organisationsband_Polizei#Die großen Tage]]
   - [[Organisationsband_Polizei#Jahreslauf]]
+  - [[Organisationsband_Polizei#Was schwer ist]]
 - [[Organisationsband_Rettungsdienst]]
   - [[Organisationsband_Rettungsdienst#Profile]]
   - [[Organisationsband_Rettungsdienst#Sonderfälle]]
