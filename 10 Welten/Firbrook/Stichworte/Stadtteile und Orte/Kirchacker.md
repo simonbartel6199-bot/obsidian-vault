@@ -63,6 +63,8 @@ Die Felder der Unterstadt um die kleine Feldkirche sind geblieben, als Wiesen, W
 - [[Stadtband]]
   - [[Stadtband#Kirchacker — Bebauung]]
   - [[Stadtband#Kirchacker]]
+- [[Themenband_Gesundheitsversorgung]]
+  - [[Themenband_Gesundheitsversorgung#Haus am Eannaplatz in Kirchacker]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Die Feldkirche in Kirchacker]]
 - [[Viertelband_Altstadt]]

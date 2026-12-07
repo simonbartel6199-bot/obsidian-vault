@@ -2350,7 +2350,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Arjun Gupta.md",
    "geburtsjahr": 1991,
    "zeit": null,
-   "rolle": "Löschmeister; seit 2017, 9 Jahre, AL·EX 015, Löschmeister, Truppführer, Gefahrstoffe",
+   "rolle": "Löschmeister; seit 2017, 9 Jahre, AL·EX 015, Löschmeister, Truppführer, Gefahrstoffe; Unterstadt",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -2410,7 +2410,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Aurélie Chevalier-Brandt.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "rolle": "Löschmeisterin; seit 2011, 15 Jahre, AL·EX 019, Löschmeisterin, Truppführerin, Sanitätsdienst, Motorkettensäge",
+   "rolle": "Löschmeisterin; seit 2011, 15 Jahre, AL·EX 019, Löschmeisterin, Truppführerin, Sanitätsdienst, Motorkettensäge; Gartenfe",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -4820,7 +4820,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Hannah Sutherland.md",
    "geburtsjahr": 1990,
    "zeit": null,
-   "rolle": "Apotheke am Park; Krankenhaus und Mönchsufer",
+   "rolle": "Apotheke am Park; Klosterbrunn; Krankenhaus und Mönchsufer",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -6100,7 +6100,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Lauren Sandford.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "rolle": "Physiotherapeutin; Diviciacosstraße und Pilgerstraße",
+   "rolle": "Physiotherapeutin; Neustadt; Diviciacosstraße und Pilgerstraße",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -6952,7 +6952,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Megan Bramwell.md",
    "geburtsjahr": 1987,
    "zeit": null,
-   "rolle": "Bereichsleitung Frauenheilkunde und Geburtshilfe; Stationsleiterin im Bettenhaus; Krankenhaus und Mönchsufer",
+   "rolle": "Bereichsleitung Frauenheilkunde und Geburtshilfe; Stationsleiterin im Bettenhaus; Frauenheilkunde und Geburtshilfe; Kran",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -7252,7 +7252,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Natalie Winter.md",
    "geburtsjahr": 1977,
    "zeit": null,
-   "rolle": "Apothekerin; Diviciacosstraße und Pilgerstraße",
+   "rolle": "Apothekerin; Neustadt; Diviciacosstraße und Pilgerstraße",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -7682,7 +7682,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Pascale Robichaud.md",
    "geburtsjahr": 1975,
    "zeit": null,
-   "rolle": "Leiterin des Pflegeheims; Versorgungszentrum und Pflegeheim",
+   "rolle": "Leiterin des Pflegeheims; Leiterin des Hauses am Eannaplatz; Versorgungszentrum und Pflegeheim",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -7822,7 +7822,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Priya Kennedy.md",
    "geburtsjahr": 1988,
    "zeit": null,
-   "rolle": "Hausärztin; Herluinstraße und Bahnhofsviertel",
+   "rolle": "Hausärztin; Gartenfeld; Herluinstraße und Bahnhofsviertel",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -8582,7 +8582,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Solène Mercier.md",
    "geburtsjahr": 1991,
    "zeit": null,
-   "rolle": "Apothekerin an der Herluinstraße; Herluinstraße und Bahnhofsviertel",
+   "rolle": "Apothekerin an der Herluinstraße; Gartenfeld; Herluinstraße und Bahnhofsviertel",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -8892,7 +8892,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Teodora Vasileiou.md",
    "geburtsjahr": 1985,
    "zeit": null,
-   "rolle": "Mitglied im Förderverein",
+   "rolle": "Mitglied im Förderverein; Gartenfeld",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -12181,9 +12181,8 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Yasmin Duncan.md",
    "geburtsjahr": 1972,
    "zeit": null,
-   "status": "verwaist",
-   "rolle": "Geschäftsführerin der Klinikum Firbrook gGmbH",
-   "verwaist_seit": "2026-12-07"
+   "status": "aktiv",
+   "rolle": "Geschäftsführerin der Klinikum Firbrook gGmbH"
   },
   {
    "id": "FB-P-01218",
@@ -12192,9 +12191,8 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Dr. Patrice McNamara.md",
    "geburtsjahr": 1969,
    "zeit": null,
-   "status": "verwaist",
-   "rolle": "Ärztlicher Direktor, Chefarzt der Inneren Medizin",
-   "verwaist_seit": "2026-12-07"
+   "status": "aktiv",
+   "rolle": "Ärztlicher Direktor, Chefarzt der Inneren Medizin"
   },
   {
    "id": "FB-P-01219",
@@ -12203,9 +12201,8 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Sian Gautier.md",
    "geburtsjahr": 1976,
    "zeit": null,
-   "status": "verwaist",
-   "rolle": "Pflegedirektorin",
-   "verwaist_seit": "2026-12-07"
+   "status": "aktiv",
+   "rolle": "Pflegedirektorin"
   },
   {
    "id": "FB-P-01220",
@@ -12214,9 +12211,8 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Faustine Lennox.md",
    "geburtsjahr": 1980,
    "zeit": null,
-   "status": "verwaist",
-   "rolle": "Leiterin des Hauses MacPhail",
-   "verwaist_seit": "2026-12-07"
+   "status": "aktiv",
+   "rolle": "Leiterin des Hauses MacPhail"
   },
   {
    "id": "FB-P-01221",
@@ -12236,9 +12232,8 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gabriela McAllister.md",
    "geburtsjahr": 1984,
    "zeit": null,
-   "status": "verwaist",
-   "rolle": "Innere Medizin",
-   "verwaist_seit": "2026-12-07"
+   "status": "aktiv",
+   "rolle": "Innere Medizin"
   },
   {
    "id": "FB-P-01223",
@@ -12247,9 +12242,8 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Cailan Flanagan.md",
    "geburtsjahr": 1983,
    "zeit": null,
-   "status": "verwaist",
-   "rolle": "Allgemein- und Unfallchirurgie",
-   "verwaist_seit": "2026-12-07"
+   "status": "aktiv",
+   "rolle": "Allgemein- und Unfallchirurgie"
   },
   {
    "id": "FB-P-01224",
@@ -12258,9 +12252,8 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Kim Johnstone.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "status": "verwaist",
-   "rolle": "Anästhesie und Intensivmedizin",
-   "verwaist_seit": "2026-12-07"
+   "status": "aktiv",
+   "rolle": "Anästhesie und Intensivmedizin"
   },
   {
    "id": "FB-P-01225",
@@ -12269,9 +12262,8 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Maria Llewellyn.md",
    "geburtsjahr": 1986,
    "zeit": null,
-   "status": "verwaist",
-   "rolle": "Kinder- und Jugendmedizin",
-   "verwaist_seit": "2026-12-07"
+   "status": "aktiv",
+   "rolle": "Kinder- und Jugendmedizin"
   },
   {
    "id": "FB-P-01226",
@@ -12280,9 +12272,8 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Wade Giesbrecht.md",
    "geburtsjahr": 1987,
    "zeit": null,
-   "status": "verwaist",
-   "rolle": "Geriatrie",
-   "verwaist_seit": "2026-12-07"
+   "status": "aktiv",
+   "rolle": "Geriatrie"
   },
   {
    "id": "FB-P-01227",
@@ -12291,9 +12282,8 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Léanne Townsend.md",
    "geburtsjahr": 1988,
    "zeit": null,
-   "status": "verwaist",
-   "rolle": "Zentrale Notaufnahme",
-   "verwaist_seit": "2026-12-07"
+   "status": "aktiv",
+   "rolle": "Zentrale Notaufnahme"
   }
  ],
  "weltjahr": 2026,

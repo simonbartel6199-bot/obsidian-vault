@@ -613,7 +613,7 @@ Kirkby kocht mittags bei Lennox und studiert bei Gelium, die im Klostercafé ihr
 
 **Harriet Moorhouse (34), Café am Park** — backt Scones und Kuchen ab fünf Uhr, damit um sieben, wenn der Nachtdienst endet, alles da ist. Kennt die Schichten des Krankenhauses besser als den Kalender.
 
-**Saga Rushworth (32), Hebamme** — hat in fünf Jahren rund fünfhundert Kinder des Tals auf die Welt geholt und schreibt jedem einen Zettel mit Datum, Uhrzeit und Wetter. Wohnt zur Miete über der Apotheke und hört nachts das Telefon schon im Schlaf.
+**Saga Rushworth (32), Hebamme** — hat in fünf Jahren rund dreihundert Kinder des Tals auf die Welt geholt und schreibt jedem einen Zettel mit Datum, Uhrzeit und Wetter. Wohnt zur Miete über der Apotheke und hört nachts das Telefon schon im Schlaf.
 
 **Julian Farley (31), Assistenzarzt in der Inneren** — kam vor zwei Jahren für ein halbes Jahr ins Tal und ist geblieben, weil er im ersten Winter mit der Luftrettung auf dem Salzpass war. Joggt nach dem Dienst am Mönchsufer und kennt jede der sechs Brücken am Klang.
 
