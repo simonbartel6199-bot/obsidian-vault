@@ -1667,7 +1667,7 @@ Der Burgweg (**ca. 8 %**) und die Rampen (**ca. 1 %**) sind befahrbar. Ohne Stuf
 | 13 | Kapelle (3.16) | Kirchenschatz | Flügelaltar am Platz im Chor; auf der Herrschaftsempore Vitrinen mit Messgewändern, Kelchen, Monstranz, Reliquiar und Leuchtern |
 | 14 | Festsaal (3.17) | Feste der Burg | Holztonne und Empore, Wandteppiche, Musikinstrumente der Spielleute auf der Empore; im Betrieb für Hochzeiten und Feste |
 
-**Einzelstücke mit Geschichte** *(Entwurf)*
+**Einzelstücke mit Geschichte**
 
 | Station | Stück | Geschichte |
 |---|---|---|
