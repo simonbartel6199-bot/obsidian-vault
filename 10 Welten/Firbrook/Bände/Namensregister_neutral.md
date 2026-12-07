@@ -482,7 +482,7 @@ Agricola, Faber **(2)**, Fabricius, Mercator, Sartorius **(1)**, Textor, Molitor
 **Bildung:** altfranzösische und normannische Rufnamen des 11. und 12. Jahrhunderts, viele fränkischen oder nordischen Ursprungs; dazu der Herkunftsname (*Néel de …*), der Vatersname (*fitz Osbern*, Sohn des Osbern) oder ein Beiname (*le Roux*, *Sans-Pitié*).
 
 *weiblich:* Aelis **(1)**, Adelize, Albrède, Ameline, Amice, Aubrée, Avice, Basilie, Ermengarde, Ermentrude, Gerberge, Gundrade, Gunnor, Havise, Herleve, Hodierne, Isabeau **(1)**, Juliote, Lesceline, Mahaut **(1)**, Melisende, Muriel, Odeline, Papie, Pétronille, Richeut, Rohais, Sibille, Sprota, Ysabel
-*männlich:* Anquetil **(1)**, Ansfroi, Baudri **(1)**, Bérenger **(1)**, Drogo **(1)**, Enguerrand, Eudes **(1)**, Fouque **(1)**, Geoffroi **(1)**, Giffard, Guérin **(1)**, Hamon **(1)**, Herluin **(1)**, Hugues **(1)**, Ilbert **(1)**, Josce **(1)**, Mauger, Néel **(1)**, Onfroi **(1)**, Osbern **(1)**, Osmond **(1)**, Ranulf **(1)**, Richer **(1)**, Rotrou **(1)**, Rou, Serlo **(1)**, Tancrède **(1)**, Turold **(1)**, Turstin **(1)**, Waleran **(1)**, Étienne **(1)**
+*männlich:* Anquetil **(1)**, Ansfroi, Ascelin **(1)**, Baudri **(1)**, Bérenger **(1)**, Drogo **(1)**, Enguerrand, Étienne **(1)**, Eudes **(1)**, Fouque **(1)**, Geoffroi **(1)**, Giffard, Guérin **(1)**, Hamon **(1)**, Herluin **(1)**, Hugues **(1)**, Ilbert **(1)**, Ingelram **(1)**, Josce **(1)**, Mauger, Néel **(1)**, Onfroi **(1)**, Osbern **(1)**, Osmond **(1)**, Rainald **(1)**, Ranulf **(1)**, Richer **(1)**, Richier **(1)**, Rotrou **(1)**, Rou, Serlo **(1)**, Tancrède **(1)**, Turold **(1)**, Turstin **(1)**, Waleran **(1)**
 
 ### Schotten, Iren, Briten und Frankokanadier
 

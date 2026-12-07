@@ -19,8 +19,8 @@ Osbern, der Hauptmann der Burgmannen, beruft sich darauf, dass er die Burg ohneh
 ## Stichworte
 - Haus des Osbern
 - Osbern führt 1253 die Burgmannen auf die Totenmatten und wird gefangen. Eporedorix lässt ihn gegen seinen Eid frei; seitdem hält das Haus den Rittersaal für den Fürsten.
-- Ein spätgotischer Wohnturm, das Haus des Osbern *(Entwurf)*, mit dem Rittersaal als ihrem Festraum.
-- spätgotisches Portal mit überkreuzten Stäben aus Sandstein, darüber der Wappenstein des Hauses Osbern *(Entwurf)*; die Tür aus Eiche mit Rautenaufdoppelung und Klopfring
+- Ein spätgotischer Wohnturm, das Haus des Osbern, mit dem Rittersaal als ihrem Festraum.
+- spätgotisches Portal mit überkreuzten Stäben aus Sandstein, darüber der Wappenstein des Hauses Osbern; die Tür aus Eiche mit Rautenaufdoppelung und Klopfring
 - 1253 · An das Haus des Eporedorix: Nach der Schlacht auf den Totenmatten, in der Osbern, der Hauptmann der Burgmannen, unterliegt, nimmt der neue Fürst den Turm an sich und gibt ihn den Burgmannen nicht zurück.
 - Osbern kommt mit den Burgmannen und Bürgern aus der Stadt;
 - Fouque fällt unter seinem Banner, Osbern wird vom Pferd geholt;
