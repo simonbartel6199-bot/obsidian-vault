@@ -545,6 +545,6 @@ Wer neu an die Ategnatastraße kommt, ob nach dem Studium oder durch Versetzung,
 
 ### Umgangston
 
-Man duzt sich in der Inspektion, vom Kommissar bis zur Leiterin; im Dienst vor Bürgern siezt man sich. Die Dienstgruppen nennen sich nach ihren Buchstaben, „die A“ oder „die E“. Wer zu spät zur Übergabe kommt, kocht den Tee um drei. In Candlewick heißt Gustav McAllister nur „der Sheriff“, an der Ategnatastraße auch.
+Man duzt sich in der Inspektion, vom Kommissar bis zur Leiterin; im Dienst vor Bürgern siezt man sich. Die Dienstgruppen nennen sich nach ihren Buchstaben, „die A“ oder „die E“. Wer zu spät zur Übergabe kommt, bringt zum nächsten Dienst Kuchen mit. In Candlewick heißt Gustav McAllister nur „der Sheriff“, an der Ategnatastraße auch.
 
 > **Was das bedeutet:** Die Polizei im Tal schreibt sich selbst in ihre Geschichte: in das Buch der Wache, unter Clermont Mostyn. Wer seinen Namen dort stehen hat, gehört zur Laterne.
