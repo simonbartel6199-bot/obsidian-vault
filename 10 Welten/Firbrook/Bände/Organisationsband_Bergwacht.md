@@ -20,7 +20,7 @@
 | **Zuständigkeitsgebiet** | das ganze Gebirge um das Tal: Nationalpark, Almen, Gletscher und Hütten, das Skigebiet am Hausberg mit Pisten, Liften und Rodelweg, die Seilbahn und die Passstraßen außerhalb der Dörfer |
 | **Standorte** | **Bergrettungswache** an der Talstation der Seilbahn (GF ST-46); **Stützpunkt** in der Bergstation; die Schutzhütten im Gebirge als Unterstand (Kapitel 4) |
 | **Personalstärke** | rund **70** aktive Einsatzkräfte, rund **15** Anwärterinnen und Anwärter, rund **20** in der Jugend; dazu rund **800** Fördermitglieder |
-| **Fahrzeugzahl** | 6 Fahrzeuge, dazu Schneemobile, Quad und Anhänger (Kapitel 5) *(Entwurf)* |
+| **Fahrzeugzahl** | 6 Fahrzeuge, dazu Schneemobile, Quad und Anhänger (Kapitel 5) |
 | **Gründung** | **1951**, im Lawinenwinter, durch den Bergführer Rory MacAskill |
 | **Leitung** | **Tristram Chisholm (48)**, Bereitschaftsleiter |
 | **Alarmierung** | über die Leitstelle außerhalb des Tals, Notruf 112 |
@@ -196,7 +196,7 @@ Im Erdgeschoss der Bergstation (GF ST-46) hat die Bergwacht einen Raum mit Tor z
 
 ---
 
-## 5 · Ausstattung *(Entwurf)*
+## 5 · Ausstattung
 
 > **Zuschnitt.** Sechs Fahrzeuge in vier Toren, gemischt aus dem, was im Gelände hält. Was nicht auf die Straße passt, steht auf dem Vorplatz oder oben an der Bergstation.
 
