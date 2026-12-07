@@ -4553,6 +4553,11 @@ txt(_bw[0], _bw[1] + 3, "Bergwacht", 6, P["schrift"])
 _u, _v = _station(_sb[1], _sb[2] - _sb[1], 30, 15, "Mittelstation", "30 x 15 m, wie die Talstation, kleiner", P["fels"])
 _m0 = _sb[1]
 _GG(np.array([_m0 + _u * -17 + _v * -9.5, _m0 + _u * 17 + _v * -9.5, _m0 + _u * 17 + _v * 9.5, _m0 + _u * -17 + _v * 9.5]), P["acker"], "ST-46 umlaufende Veranda auf Rundholzstützen, 2 m (Dach)", 0.0, 0.5, "1.5 1")
+# Garage der Pistenraupen der Bergbahnen neben der Mittelstation: 32 x 16 m, Feldstein und Rundholz, vier Stellplätze, Raupenwerkstatt, Dieseltankstelle, Lager (Organisationsband Bergbahnen Kap. 4)
+_rg = _m0 - _u * 10 + _v * 75
+_GG(np.array([_rg + _u * a_ + _v * b_ for a_, b_ in ((-16, 8), (16, 8), (16, 26), (-16, 26))]), P["weg"], "Garage der Pistenraupen: Vorplatz 32 x 18 m mit Dieseltankstelle", 0.8, 0.3)
+_GG(np.array([_rg + _u * a_ + _v * b_ for a_, b_ in ((-16, -8), (16, -8), (16, 8), (-16, 8))]), P["fels"], "Garage der Pistenraupen 32 x 16 m: vier Stellplätze mit Toren zum Vorplatz, Raupenwerkstatt, Lager für Pistenstangen und Netze; Erdgeschoss aus Feldstein, Dach aus Rundholz mit Zedernschindeln", 1.0, 0.6)
+txt(_rg[0], _rg[1] + 3, "Raupengarage", 5, P["schrift"])
 _u, _v = _station(_sb[2], _sb[2] - _sb[1], 30, 15, "Bergstation", "30 x 15 m, ganz aus Feldstein, Dach 30° mit Schneefang", P["fels"])
 _t0 = _sb[2] - _u * 15
 _GG(np.array([_t0 + _v * -12, _t0 + _v * 12, _t0 - _u * 12 + _v * 12, _t0 - _u * 12 + _v * -12]), P["weg"], "ST-46 Aussichtsterrasse mit Brüstung aus Feldstein", 0.95, 0.3)

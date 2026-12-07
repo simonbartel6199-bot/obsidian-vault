@@ -102,3 +102,19 @@
 **Wie entschieden wird.** Ob gefahren wird, entscheidet allein der technische Betriebsleiter oder sein Stellvertreter; ob eine Piste aufgeht, der Pistenchef nach dem Lawinendienst; alles Übrige die Betriebsleitung. Jeden Morgen um halb acht stehen Michalski, Owen, McGill und die Schichtführung der Seilbahn in der Talstation zusammen, im Winter auch jemand von der Bergwacht.
 
 > **Was das bedeutet:** Über das Fahren entscheidet an den Bergbahnen nicht, wer das Geld rechnet, sondern wer das Seil kennt.
+
+---
+
+## 4 · Standorte
+
+> **Zuschnitt.** Die Bergbahnen arbeiten an drei Stationen und auf dem Berg dazwischen. Gebaut sind die Stationen im Gebäudeführer (ST-46); hier steht, was die Bergbahnen darin und daneben nutzen.
+
+| Ort | Was dort ist |
+|---|---|
+| **Talstation**, Ategnatastraße 37 (GF ST-46) | **Eingangshalle** mit der Hauptkasse und der Tafel für die sechs Toten von 1994; im **ersten Stock** über dem Eingang Betriebsleitung, Verwaltung, Aufenthaltsraum und Umkleiden; in der **Seilhalle** neben dem Antrieb die Werkstatt und das Seillager; im Erdgeschoss Vereinsraum und Skikeller des SC Firbrook; Skischule und Verleih der Pächter. Nebenan die Bergrettungswache (Organisationsband Bergwacht) |
+| **Mittelstation** (GF ST-46) | Umstieg zwischen den Abschnitten; zweite Kasse; Talstation von Schlepplift Mittelstation und Sesselliften; Start des Rodelwegs |
+| **Garage der Pistenraupen** an der Mittelstation | eigenes Haus, **32 × 16 m**, Erdgeschoss aus Feldstein, Dach aus Rundholz mit Zedernschindeln wie die Stationen; **vier** Stellplätze hinter Toren zum Vorplatz, Raupenwerkstatt, Lager für Pistenstangen und Netze; davor ein Vorplatz mit Dieseltankstelle; in der Garage die Hefte von Glen Jacobs |
+| **Bergstation** (GF ST-46) | Ausstieg am Gipfel, Aussichtsterrasse; im Erdgeschoss der Stützpunkt der Bergwacht |
+| **Liftstationen** | an jedem Lift eine kleine Tal- und Bergstation mit einem Liftwärterhäuschen aus Rundholz, Fenster zur Spur, Ofen und Telefon zur Talstation |
+
+> **Was das bedeutet:** Wer an den Bergbahnen arbeitet, beginnt den Tag unten in der Talstation und verbringt ihn oben auf dem Berg; nur die Raupen schlafen oben.
