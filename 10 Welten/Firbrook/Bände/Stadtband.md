@@ -230,14 +230,14 @@
 
 ### Wohngebiete
 
-Die Einfamilienhaus-Wohngebiete der Stadt greifen historische Bauformen auf, jedes nach einem eigenen Vorbild. Sechs Viertel; welches Viertel in welchem Stadtteil liegt, richtet sich nach der Bebauung der inneren Gebiete *(Entwurf)*:
+Die Einfamilienhaus-Wohngebiete der Stadt greifen historische Bauformen auf, jedes nach einem eigenen Vorbild. Sechs Viertel; welches Viertel in welchem Stadtteil liegt, richtet sich nach der Bebauung der inneren Gebiete:
 
-1. nach Corfe Castle (Dorset) und Castleton (Derbyshire): Unterstadt *(Entwurf)*
-2. nach Monreal (Eifel): Kirchacker innerhalb des Aubry-Rings *(Entwurf)*
-3. nach Bibury (Cotswolds): Klosterbrunn mit den Häusern am Kanal *(Entwurf)*
-4. nach Colmar (Elsass): Wohngebiet am Rand in Gartenfeld *(Entwurf)*
-5. nach Undredal (Aurlandsfjord, Norwegen): Kirchacker außerhalb des Aubry-Rings *(Entwurf)*
-6. nach Trelleborg (Schonen, Schweden): die bunten Häuser in Fischerwiek *(Entwurf)*
+1. nach Corfe Castle (Dorset) und Castleton (Derbyshire): Unterstadt
+2. nach Monreal (Eifel): Kirchacker innerhalb des Aubry-Rings
+3. nach Bibury (Cotswolds): Klosterbrunn mit den Häusern am Kanal
+4. nach Colmar (Elsass): Wohngebiet am Rand in Gartenfeld
+5. nach Undredal (Aurlandsfjord, Norwegen): Kirchacker außerhalb des Aubry-Rings
+6. nach Trelleborg (Schonen, Schweden): die bunten Häuser in Fischerwiek
 
 **Dichte und Grün**: Die Stadt ist insgesamt locker bebaut; viele Blöcke bleiben ohne Wohnhäuser und werden zu Parks, Wiesen, Gärtnereien, Kleingärten oder Gewerbe. Die Viertel nach Corfe Castle und Castleton (Unterstadt), nach Bibury (Klosterbrunn) und nach Monreal (Kirchacker innerhalb des Aubry-Rings) haben ausschließlich freistehende Einfamilienhäuser auf großen Grundstücken mit Vorgarten, Garten hinter dem Haus und Abstand zu beiden Nachbarn; dazwischen viel natürliches Grün mit Wiesen und Bäumen. Grund in der Geschichte: Diese Viertel waren einst eigene Dörfer mit freistehenden Häusern vor der Stadtmauer, die im Lauf der Zeit an die Altstadt herangewachsen sind. Auch die übrigen Viertel werden locker: nach Undredal (Kirchacker außerhalb des Aubry-Rings) sehr locker mit verstreuten Häusern, nach Trelleborg (Fischerwiek) aufgelockert, nach Colmar (Süd) im äußeren Teil vor allem freistehende Einfamilienhäuser. Am lockersten sind die Unterstadt (Corfe Castle und Castleton) und Kirchacker innen (Monreal): Zwischen den Häusern liegen rund 30–40 m, und viele ganze Blöcke sind Wiesen, Wald oder Weiden. Deshalb wohnen in der Stadt trotz ihrer Fläche nur rund 38.000 Menschen. Grundstücksgröße und Hausmaße stehen in den Viertelbänden.
 
@@ -247,7 +247,7 @@ Die Einfamilienhaus-Wohngebiete der Stadt greifen historische Bauformen auf, jed
 
 **Was zum Ort gehört, ohne in ihm zu liegen.**
 
-- **Rennstrecke:** liegt im Talkessel, im Südosten zwischen bebauter Stadt und Bergfuß; ein Teil der Anlage liegt im Stadtgebiet. Streckenlänge 5 bis 7 km, kompakte Anlage. Fläche ca. 2,5 km² innerhalb der Geländegrenze (Stadtplan) *(Entwurf)*.
+- **Rennstrecke:** liegt im Talkessel, im Südosten zwischen bebauter Stadt und Bergfuß; ein Teil der Anlage liegt im Stadtgebiet. Streckenlänge 5 bis 7 km, kompakte Anlage. Fläche ca. 2,5 km² innerhalb der Geländegrenze (Stadtplan).
 - **Hochgebirge, die Silverpeaks:** rahmt die Stadt und reicht bis an den Stadtrand, Gipfel 2.500 bis 3.000 m. Nur seine Ausläufer reichen in die unbebauten Flächen des Stadtgebiets.
 - **Kranichsee:** im Nordwesten des Kessels, außerhalb des Stadtgebiets, im Nationalpark; ca. 2,2 km², Spiegel bei 996 m, natürliches Ufer.
 - **Blauer Karsee:** im Hochgebirge nordwestlich des Kessels, im Nationalpark; ca. 0,3 km², Spiegel bei 1.900 m.
