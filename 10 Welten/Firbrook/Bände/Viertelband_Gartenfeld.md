@@ -335,7 +335,7 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 - **Markt Lemieux**, Lebensmittel mit Theke für Käse und Wurst aus dem Tal, im Erdgeschoss eines Eckhauses an der Herluinstraße; **Nadine Lemieux**, 48, führt ihn in zweiter Generation. Montag bis Samstag 7 bis 20 Uhr, samstags ab mittags voll.
 - **Frischemarkt Yılmaz** an der Thibodeaustraße, Obst, Gemüse, Gewürze und ein Backofen für Fladenbrot; **Kaan Yılmaz**, 33, hat ihn vom Vater übernommen und liefert mit dem Lastenrad bis ins Kanalviertel. Auch sonntags vormittags offen.
 - **Eisdiele Costa** an der Herluinstraße unter den Linden; **Cristina Costa**, 44, macht das Eis selbst, im Winter heiße Schokolade und Waffeln. Von März bis Oktober bis 22 Uhr.
-- **The Crooked Lantern**, ein Pub im Eckhaus an der Südwestecke des Bahnhofsplatzes, mit der schiefen Laterne über der Tür; hier wurde am ersten Adventssonntag 1900 im Hinterzimmer der Fußballverein gegründet, und seitdem ist es sein Vereinsheim (Vereinsbuch Fußball). Vor und nach jedem Spiel voll; Wirt ist Ross Fabbri (52) *(Entwurf)*.
+- **The Crooked Lantern**, ein Pub im Eckhaus an der Südwestecke des Bahnhofsplatzes, mit der schiefen Laterne über der Tür; hier wurde am ersten Adventssonntag 1900 im Hinterzimmer der Fußballverein gegründet, und seitdem ist es sein Vereinsheim (Vereinsbuch Fußball). Vor und nach jedem Spiel voll; Wirtin ist Celia Woodward (35) *(Entwurf)*.
 - Drogerie, Bank, Post, drei Apotheken, Praxen und Läden aller Art in jedem vierten Haus.
 
 ### Hotels und Pensionen
