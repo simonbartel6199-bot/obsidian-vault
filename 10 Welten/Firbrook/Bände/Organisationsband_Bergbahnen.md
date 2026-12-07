@@ -219,3 +219,21 @@
 **Aufstieg.** Vom Kabinenbegleiter zur Schichtführung, vom Maschinisten über den Betriebsleiterkurs zum Stellvertreter; Yolanda Bergeron und Fiachra McEwan sind so gegangen.
 
 > **Was das bedeutet:** Wer an der Bahn arbeitet, hat das Seil nicht in der Schule gelernt, sondern an der Bahn selbst, von den Leuten, die vor ihm da waren.
+
+---
+
+## 8 · Nachwuchs
+
+> **Zuschnitt.** Die Bergbahnen finden ihre Leute am Berg: Wer als Kind am Übungslift stand, steht als Jugendlicher an der Kasse und später an der Bahn.
+
+| Weg | Wie |
+|---|---|
+| **Schülerpraktikum** | zwei Wochen in Werkstatt, Kasse oder Seilhalle; meist aus den Agatha-MacCorquodale-Schulen |
+| **Ferienjob ab 16** | an der Kasse, am Rodelweg und beim Aufstellen der Pistenstangen; an Lifte und Bahn erst ab 18 |
+| **Ausbildung** | Mechatroniker oder Elektroniker bei der FVB mit einem Jahr in der Seilhalle; **ein bis zwei** im Jahr wollen danach an die Bergbahnen (Kapitel 7) |
+| **Saisonkräfte** | rund **zwei Drittel** kommen im nächsten Winter wieder; wer drei Winter da war, wird gefragt, ob er ganz bleiben will |
+| **Quereinsteiger** | Handwerker, Bergführer, Skilehrer, die das Jahr über eine feste Stelle wollen |
+
+**Wie man auf die Bergbahnen kommt.** Ein Aushang an der Talstation, ein Stand beim Infoabend der Bergwacht und das Gespräch am Lift: Fleur Owen fragt jeden, der zum dritten Mal an ihrem Lift steht, ob er nicht auch hier stehen will.
+
+> **Was das bedeutet:** Die Bergbahnen müssen kaum suchen; schwer wird es nur bei den Maschinisten, weil die Ausbildung lange dauert und die Kurse weit weg sind.
