@@ -471,7 +471,7 @@ Wenn Amt 32 nach der Entscheidung der Lawinenkommission einen Pass sperrt, sperr
 
 ---
 
-## 10 · Belastung und Nachsorge *(Entwurf)*
+## 10 · Belastung und Nachsorge
 
 > **Zuschnitt.** Die Polizei im Tal kennt die Menschen, zu denen sie fährt. Das macht vieles leichter und manches schwerer. Wer etwas Schweres erlebt hat, bleibt damit nicht allein: zuerst die eigene Dienstgruppe, dann die Kollegen, die dafür ausgebildet sind, die Notfallseelsorge im Tal und die Dienste beim Präsidium.
 
