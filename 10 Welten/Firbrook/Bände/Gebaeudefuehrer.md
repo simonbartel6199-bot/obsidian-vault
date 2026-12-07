@@ -2771,7 +2771,7 @@ Ein Rundtempel von Ø **8 m** auf **drei** Stufen, mit **acht** ionischen Säule
 
 ### ST-34 · Burg · **G**
 
-*Bauwerksbuch: `Bauwerksbuch_Burg.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt ST-34, 1 Einheit = 1 m; Lageplan `Plaene/Burg/Burg_Lageplan.svg`; Detailpläne (offen)*
+*Bauwerksbuch: `Bauwerksbuch_Burg.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt ST-34, 1 Einheit = 1 m; Lageplan `Plaene/Burg/Plaene/Burg_Lageplan.svg`; Detailpläne `Plaene/Burg/Plaene/Burg_Detail_01` bis `_21` (21 Pläne, 1 : 50)* *(Entwurf)*
 
 **Adresse:** Burgweg 2
 
@@ -3632,7 +3632,7 @@ Fahrzeuge, Rufnamen und Abrollbehälter stehen im Fuhrparkdokument und im Organi
 
 ### ST-44 · Rennstrecke mit ihren Bauten · **G**
 
-*Bauwerksbuch: `Bauwerksbuch_Rennstrecke.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt ST-44, 1 Einheit = 1 m; Detailpläne (offen)*
+*Bauwerksbuch: `Bauwerksbuch_Rennstrecke.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt ST-44, 1 Einheit = 1 m; Detailpläne `Plaene/Rennstrecke/Plaene/Rennstrecke_Detail_01` bis `_06` (6 Pläne)* *(Entwurf)*
 
 **Adresse:** Isabeaustraße 58
 
