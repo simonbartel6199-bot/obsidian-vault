@@ -548,3 +548,75 @@ Wer neu an die Ategnatastraße kommt, ob nach dem Studium oder durch Versetzung,
 Man duzt sich in der Inspektion, vom Kommissar bis zur Leiterin; im Dienst vor Bürgern siezt man sich. Die Dienstgruppen nennen sich nach ihren Buchstaben, „die A“ oder „die E“. Wer zu spät zur Übergabe kommt, bringt zum nächsten Dienst Kuchen mit. In Candlewick heißt Gustav McAllister nur „der Sheriff“, an der Ategnatastraße auch.
 
 > **Was das bedeutet:** Die Polizei im Tal schreibt sich selbst in ihre Geschichte: in das Buch der Wache, unter Clermont Mostyn. Wer seinen Namen dort stehen hat, gehört zur Laterne.
+
+---
+
+## 12 · Kennzeichnung und Erscheinungsbild *(Entwurf)*
+
+> **Zuschnitt.** Die Polizei im Tal trägt die Farben des Landes: Blau und Silber. Die Fahrzeuge stellt das Land, die Kleidung auch; was die Inspektion selbst hinzufügt, ist der Rufname „Stadtwache“ im Funk.
+
+### Fahrzeuge
+
+| Was | Wie |
+|---|---|
+| **Streifenwagen** (A6, Q5, Q4 e-tron) | silbern lackiert, mit blauer Folie an Seiten, Hauben und Türen; der Schriftzug **POLIZEI** auf Motorhaube, Seiten und Heck, reflektierend; auf der Heckklappe die **110**; vorn und hinten Konturmarkierung in Blau und Silber |
+| **Dachkennung** | die Nummer des Rufnamens groß auf dem Dach, damit der Hubschrauber den Wagen findet |
+| **Warneinrichtungen** | Blaulichtbalken auf dem Dach mit Laufschrift **STOP POLIZEI** und **BITTE FOLGEN** nach vorn und hinten; Frontblitzer im Kühlergrill; Martinshorn |
+| **Mannschaftswagen und Gefangenentransport** (Transit) | wie die Streifenwagen beklebt; die Fenster des Gefangenentransports hinten vergittert und getönt |
+| **Motorräder** (R 1250 RT) | silbern mit blauen Flächen an Verkleidung und Koffern, **POLIZEI** auf den Koffern; Blaulicht am Heckträger, Frontblitzer in der Verkleidung |
+| **Kontrollstellenfahrzeug** (Iveco Daily) | wie die Streifenwagen; dazu ein Lichtmast und auf dem Heck eine Leuchtschrift für die Kontrolle vor den Lawinengalerien |
+| **Zivilfahrzeuge** (A4, Kleinwagen, A6 der Leitung) | ohne Kennzeichnung; Blaulicht als Magnetleuchte für das Dach, Frontblitzer hinter dem Kühlergrill, Anhaltesignal in der Heckscheibe |
+| **Schneemobil** | blau, mit **POLIZEI** an beiden Seiten und einer Kennleuchte am Heck |
+| **Pedelecs** | blauer Rahmen, **POLIZEI** am Gepäckträger |
+
+### Rufnamen
+
+Im Funk heißt die Inspektion **Stadtwache**, wie über dem Portal. Die Nummer gehört zum Fahrzeug, nicht zur Person:
+
+| Nummer | Fahrzeug oder Funktion |
+|---|---|
+| **Stadtwache 1** | Leitung |
+| **Stadtwache 2** | Führungsgruppe |
+| **Stadtwache 10** | Funkplatz der Wache |
+| **Stadtwache 11 bis 18** | Streifenwagen A6 |
+| **Stadtwache 21 bis 23** | Streifenwagen Q5 |
+| **Stadtwache 31 und 32** | Streifenwagen Q4 e-tron in der Altstadt |
+| **Stadtwache 41 bis 45** | Verkehrspolizei, mit den Motorrädern |
+| **Stadtwache 51 bis 54** | Kriminalpolizei |
+| **Stadtwache 61 bis 68** | Bezirksdienst, je Bezirksbeamtin oder -beamter |
+| **Stadtwache 70** | Außenposten Candlewick |
+
+Die Mannschaftswagen bekommen ihre Nummer am Einsatztag.
+
+### Schutzausrüstung
+
+| Was | Wer | Wann |
+|---|---|---|
+| **Schutzweste** unter dem Hemd, bei Bedarf darüber, dunkelblau mit **POLIZEI** in Silber auf Brust und Rücken | jede Streife | im Dienst immer |
+| **Warnweste** gelb und silbern mit **POLIZEI** | jede Streife | an Unfallstellen, Sperrungen und Kontrollen |
+| **Einsatzhelm** mit Visier, Schutzausstattung für Arme und Beine | die Besatzungen der Mannschaftswagen | an den großen Tagen, wenn die Lage es verlangt |
+| **Lawinenausrüstung**: Verschüttetensuchgerät, Schaufel, Sonde | die Besatzungen der Q5 und des Außenpostens | im Winter auf den Passstraßen |
+
+### Dienst- und Einsatzkleidung
+
+| Anlass | Kleidung |
+|---|---|
+| **Streifendienst** | dunkelblaue Hose und Hemd oder Poloshirt, Softshelljacke, im Winter Parka und Strickmütze; Einsatzstiefel; Dienstmütze mit blauem Mützenband |
+| **Feierlich** | dunkelblauer Uniformrock mit Mütze und weißem Hemd, beim Aufnahmeritual, beim Laternentag und bei Beerdigungen |
+| **Kriminalpolizei** | zivil; Dienstausweis und Kriminaldienstmarke, im Einsatz eine blaue Weste mit **POLIZEI** |
+| **Bezirksdienst** | Uniform wie die Streife, auf dem Pedelec mit Helm und Radhose in Blau |
+
+Seit 2009 trägt die Polizei im Tal Blau; davor fuhr sie in Grün und Beige. Auf der Brust trägt jede Beamtin und jeder Beamte im Streifendienst ein Namensschild.
+
+### Woran man Funktionen erkennt
+
+| Woran | Was es bedeutet |
+|---|---|
+| **Blaue Sterne** auf den Schulterstücken: zwei, drei, vier | mittlerer Dienst: Polizeimeister, Polizeiobermeister, Polizeihauptmeister — etwa Kevin Logan und Gustav McAllister mit vier |
+| **Silberne Sterne**: einer bis vier | gehobener Dienst: Polizeikommissar, Polizeioberkommissar, Polizeihauptkommissar, Erster Polizeihauptkommissar — die Dienstgruppenleitungen tragen drei, Josée Harrison vier |
+| **Goldene Sterne** | höherer Dienst, im Tal nur beim Besuch aus dem Präsidium |
+| **Weste „Polizeiführer“** in Blau und Silber | wer an den großen Tagen die Polizei führt, meist die Leiterin oder Giles Coady |
+| **Weste „Einsatzabschnitt“** mit Nummer | die Führerin oder der Führer eines Abschnitts, etwa am Weihnachtsmarkt oder an der Arena |
+| **Die erste Streife am Ort** | führt an einer Unfallstelle, bis die Dienstgruppenleitung kommt |
+
+> **Was das bedeutet:** Wer im Tal einen Streifenwagen sieht, sieht Silber und Blau und hört im Funk die Stadtwache. Wer wissen will, wer führt, schaut auf die Schultern: drei silberne Sterne sind die Dienstgruppe, vier sind die Leiterin.
