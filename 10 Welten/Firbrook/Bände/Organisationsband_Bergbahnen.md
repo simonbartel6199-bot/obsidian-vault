@@ -360,3 +360,27 @@
 | **Technischer Betriebsleiter** | Weste mit „Betriebsleitung“ bei Störungen und Bergungen |
 
 > **Was das bedeutet:** Rot am Berg heißt Bergwacht, Grün heißt Bergbahnen, und wer eine cremefarbene Mütze trägt, fährt mit der Kabine.
+
+---
+
+## 13 · Verhältnis zu anderen Organisationen
+
+> **Zuschnitt.** Die Bergbahnen gehören den Verkehrsbetrieben, arbeiten aber jeden Tag mit der Bergwacht, dem Bauhof und dem Skiclub. Am Berg ist niemand allein.
+
+| Mit wem | Wobei | Wo es reibt |
+|---|---|---|
+| **Firbrooker Verkehrsbetriebe** | Träger; Werkstätten, Ausbildung, Abrechnung, Fahrkarten; Linie 1 und Skibus zur Talstation (Themenband Nahverkehr) | Die Bergbahnen kosten mehr, als sie einbringen; jede neue Raupe muss die Stadt mittragen. |
+| **Bergwacht** | Vertrag über den Pistendienst; Stützpunkt in der Bergstation; Bergung aus der Bahn; Sonderfahrten in der Nacht; Michalski und Owen sind in beiden (Organisationsband Bergwacht) | Bei Sturm sagt die Bergwacht früher nein als der Betrieb. |
+| **Lawinendienst des Bauhofs und Lawinenkommission** | Lagebericht jeden Morgen um sechs; Sprengung und Sperren der Pisten | Sperren kostet die Bergbahnen Geld; sie sperren trotzdem. |
+| **Feuerwehr** | Bergung aus der Bahn mit Drehleiter und Seil; Übung jeden September; Brandschutz der Stationen | – |
+| **Rettungsdienst und Luftrettung** | übernehmen Verletzte an der Talstation; der Hubschrauber landet bei Bedarf an der Mittelstation | – |
+| **SC Firbrook** | Vereinsraum und Skikeller in der Talstation; Vereinsmeisterschaft im Februar, Nachtrodeln im Januar, Skibörse im November (Themenband Vereine und Sport) | Am Tag der Vereinsmeisterschaft ist eine Piste für Gäste zu. |
+| **Pächter von Skischule und Verleih** | in der Talstation; die Bergbahnen verkaufen Kurs und Skipass zusammen | – |
+| **Berggasthaus an der Bergstation** | Gäste kommen mit der Bahn; die letzte Talfahrt richtet sich nicht nach dem Gasthaus (GF ST-49) | Wer zu lange sitzt, läuft. |
+| **Nationalpark** | Das Skigebiet grenzt überall an den Park; die Pisten enden an seiner Grenze (Natur- und Klimaband) | Keine neuen Lifte, keine Beschneiung, seit 1984. |
+| **Polizei** | Verkehr und Parken an der Talstation an vollen Tagen | Die Ategnatastraße steht an Wochenenden im Februar voll. |
+| **Aufsicht beim Landesbetrieb Mobilität** | bestätigt den technischen Betriebsleiter, prüft die Bahn | – |
+
+**Aushilfe.** Die Bergbahnen fahren für Bergwacht und Feuerwehr auch nachts und stellen bei Bedarf eine Raupe mit Fahrer; die Bergwacht hilft im Winter beim Liftpersonal aus, wenn Saisonkräfte krank sind.
+
+> **Was das bedeutet:** Am Hausberg kennt jeder jeden: Wer heute am Lift steht, gräbt morgen mit der Bergwacht, und wer die Bahn fährt, sitzt im Skiclub neben dem, der die Pisten sperrt.

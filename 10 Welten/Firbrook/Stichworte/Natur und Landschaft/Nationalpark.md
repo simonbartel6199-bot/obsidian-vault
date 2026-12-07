@@ -47,6 +47,7 @@ Der Nationalpark umfasst ca. 407 km², das ganze Gebirge außerhalb der Gemeinde
   - [[Organisationsband_Bergbahnen#2 · Geschichte]]
   - [[Organisationsband_Bergbahnen#Die Grenze (1984–1993)]]
   - [[Organisationsband_Bergbahnen#Die Bergbahnen (seit 1997)]]
+  - [[Organisationsband_Bergbahnen#13 · Verhältnis zu anderen Organisationen]]
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Bergwacht#1984 bis heute · Die Bergwacht im Nationalpark]]

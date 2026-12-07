@@ -65,6 +65,7 @@ Grenze zur Unterstadt, vom Nordtor an Stadtverwaltung, Friedhof und Stadion vorb
   - [[Gebaeudefuehrer#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]
 - [[Organisationsband_Bergbahnen]]
   - [[Organisationsband_Bergbahnen#4 · Standorte]]
+  - [[Organisationsband_Bergbahnen#13 · Verhältnis zu anderen Organisationen]]
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#Bergrettungswache, Ategnatastraße 39]]
 - [[Organisationsband_Polizei]]

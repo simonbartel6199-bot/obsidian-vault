@@ -35,3 +35,5 @@ Baujahre 1932 (Berggasthaus Salzpass), 1936 (Pilgerhaus), 1938 (Berggasthaus Ede
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-49 · Berggasthäuser · E]]
+- [[Organisationsband_Bergbahnen]]
+  - [[Organisationsband_Bergbahnen#13 · Verhältnis zu anderen Organisationen]]
