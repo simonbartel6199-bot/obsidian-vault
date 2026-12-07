@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00096"]
 zeit: "1906–1906 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Gesundheitsversorgung"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Gillian Talbot
@@ -21,14 +21,12 @@ Die Kurdirektorin Gillian Talbot erkennt das als Erste.
 - 1960er · Die Kurverwaltung: Gillian Talbot richtet hier die Kurverwaltung ein.
 - 1960er · Die Kurdirektion: Gillian Talbot holt neben den Kurgästen auch die Wintergäste ins Tal.
 - Die Kurdirektorin Gillian Talbot erkennt das als Erste.
-- Mirren Hargreaves (47), Kurdirektorin — in Klosterbrunn aufgewachsen; ihre Großmutter hat unter Gillian Talbot in der Trinkhalle das Wasser ausgeschenkt.
 
 ## Verbunden mit
-- [[Mavis Talbot]] · [[Mirren Hargreaves]] · [[Klosterbrunn]]
+- [[Mavis Talbot]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-13 · Stege über den Mühlkanal · B]]
 - [[Gebaeudefuehrer#ST-15 · Tourist-Information · B]]
 - [[Gebaeudefuehrer#ST-59 · Kuranlage · A]]
 - [[Geschichtsbuch#Das Winterwunderland (1960er)]]
-- [[Themenband_Gesundheitsversorgung#8 · Die Kur an der Quelle]]

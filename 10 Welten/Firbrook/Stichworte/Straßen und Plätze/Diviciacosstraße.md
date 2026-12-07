@@ -46,8 +46,6 @@ vom Südtor über die Diviciacosbrücke an die Südostecke
   - [[Stadtband#Straßenbahn]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Ein Tag im Advent · die Verkäuferin vom Markt]]
-- [[Themenband_Gesundheitsversorgung]]
-  - [[Themenband_Gesundheitsversorgung#4 · Praxen und Apotheken in den Vierteln]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#6 · Straßen, Brücken und Pässe]]
 - [[Themenband_Nahverkehr]]

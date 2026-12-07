@@ -146,8 +146,6 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
   - [[Themenband_Behoerden#1 · Überblick]]
   - [[Themenband_Behoerden#2 · Die Leitstelle]]
   - [[Themenband_Behoerden#10 · Was quer liegt]]
-- [[Themenband_Gesundheitsversorgung]]
-  - [[Themenband_Gesundheitsversorgung#6 · Die Dörfer und die Rollende Praxis]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#4 · Fernwärme]]
 - [[Viertelband_Altstadt]]

@@ -53,8 +53,6 @@ das Nordtor der Stadtmauer, Tor zur Unterstadt
 - [[Stadtbuch]]
   - [[Stadtbuch#Wie man hinkommt]]
   - [[Stadtbuch#Verwaltung und Ordnung]]
-- [[Themenband_Gesundheitsversorgung]]
-  - [[Themenband_Gesundheitsversorgung#11 · Was quer liegt]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
   - [[Themenband_Nahverkehr#Linie 1 an einem Adventsabend]]

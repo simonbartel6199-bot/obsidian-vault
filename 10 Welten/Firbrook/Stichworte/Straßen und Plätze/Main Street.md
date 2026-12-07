@@ -55,8 +55,6 @@ Hauptstraße am Nordufer, 8 m
   - [[Stadtband#Umland]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
-- [[Themenband_Gesundheitsversorgung]]
-  - [[Themenband_Gesundheitsversorgung#6 · Die Dörfer und die Rollende Praxis]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Die Holzkirche in Candlewick]]
 - [[Vereinsbuch_Eishockey]]

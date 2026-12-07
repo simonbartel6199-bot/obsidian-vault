@@ -40,7 +40,5 @@ Baujahre 1450–1462, Umbau zum Archiv 1907–1909 · spätgotische Spitalanlage
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-65 · Spital der Nuala · A]]
-- [[Themenband_Gesundheitsversorgung]]
-  - [[Themenband_Gesundheitsversorgung#11 · Was quer liegt]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#5 · Grün und Freiflächen]]

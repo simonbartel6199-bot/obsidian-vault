@@ -18,7 +18,6 @@ Kurkonzert im Musikpavillon
 - Rahmen: im Sommer jeden Sonntag
 - Ort: Kurpark
 - Ausrichter: Kurverwaltung
-- Hat die Kurkonzerte wieder an jedem Sonntag eingeführt und trinkt jeden Morgen als Erste ein Glas aus dem Brunnen im Brunnenhaus, „damit ich weiß, wovon ich rede“.
 - Sonntags das Hochamt im Kloster, danach das Klostercafé; nachmittags Kurkonzert im Musikpavillon, Spaziergang am Mönchsufer oder hinauf zur Quelle.
 - Zur Messe und zum Quellbock ins Kloster, sonntags zum Kurkonzert, zum Lauf an die Quelle, aufs Amt, ins Krankenhaus, zum Abschied auf den Friedhof.
 
@@ -28,8 +27,6 @@ Kurkonzert im Musikpavillon
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Sommer]]
-- [[Themenband_Gesundheitsversorgung]]
-  - [[Themenband_Gesundheitsversorgung#8 · Die Kur an der Quelle]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#Die Treffpunkte]]
   - [[Viertelband_Nordwest#Am Wochenende]]
