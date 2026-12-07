@@ -243,3 +243,7 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 **Luftrettung.** Die Station am Westrand von Klosterbrunn besteht seit **1975**, betrieben von der **DRF**; der Hubschrauber „Christoph Silverpeak“ fliegt mit Notärzten des Krankenhauses und landet am Krankenhaus auf der Landestelle an der Liegewiese am Kanal (Organisationsband Rettungsdienst, Viertelband Nordwest).
 
 **Bergwacht.** Eigener Verein mit Bergrettungswache an der Talstation, rund **70** Aktive, Leitung Tristram Chisholm; ihre vier Ärztinnen und Ärzte kommen aus dem Krankenhaus (Organisationsband Bergwacht).
+
+## 10 · Gesundheitsamt
+
+**Amt 53 Gesundheitsamt** der Stadt im Nordflügel der Stadtverwaltung an der Ategnatastraße (ST-62), rund **16** Stellen, Leitung Amtsärztin **Dr. Sirona Antoniou** (54), zuständig für die Stadt und die drei Dörfer. Es überwacht Infektionsschutz und Hygiene in Krankenhaus, Pflegeheimen, Kitas, Schulen und Bädern und die Qualität des Trinkwassers, berät mit dem Sozialpsychiatrischen Dienst Menschen in seelischen Krisen und erstellt die amtsärztlichen Gutachten (Themenband Behörden, Kapitel 8; Organisationsband Stadtverwaltung).
