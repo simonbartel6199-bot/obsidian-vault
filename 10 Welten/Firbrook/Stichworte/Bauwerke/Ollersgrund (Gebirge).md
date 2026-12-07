@@ -34,6 +34,8 @@ verschütteter Weiler am Osthang, Bergsturz von 1741
   - [[Gebaeudefuehrer#ST-51 · Teehäuser · E]]
 - [[Natur-und-Klimaband]]
   - [[Natur-und-Klimaband#3 · Was quer liegt]]
+- [[Organisationsband_Bergwacht]]
+  - [[Organisationsband_Bergwacht#Um 1170 bis 1811 · Das Hospiz]]
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#6 · Hütten]]
   - [[Ortsnamenregister#7 · Historische Orte]]

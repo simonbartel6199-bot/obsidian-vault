@@ -20,11 +20,11 @@ Bruder Brendan gräbt die ganze Nacht und holt elf Menschen lebend heraus.
 - Bruder Brendan gräbt die ganze Nacht und holt elf Menschen lebend heraus.
 - Das Hospiz wird ein Stück tiefer am Hang wieder aufgebaut, und in seiner Kapelle brennt seitdem eine Lampe für Brendan.
 - 1478 · Bruder Brendan. Eine Lawine verschüttet das Hospiz.
-- Bruder Brendan gräbt die ganze Nacht und holt elf Menschen lebend heraus; die zweite Lawine am Morgen begräbt ihn.
+- Bruder Brendan gräbt die ganze Nacht und holt elf Menschen lebend heraus, als Erste die Säumerin Ríona, die danach an seiner Seite weitergräbt.
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
 - [[Geschichtsbuch#Die Lawine am Hospiz (1478)]]
-- [[Organisationsband_Bergwacht#2 · Geschichte]]
+- [[Organisationsband_Bergwacht#Um 1170 bis 1811 · Das Hospiz]]

@@ -63,6 +63,8 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - … und 3 weitere Abschnitte
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#2 · Geschichte]]
+  - [[Organisationsband_Bergwacht#Um 1170 bis 1811 · Das Hospiz]]
+  - [[Organisationsband_Bergwacht#1984 bis heute · Die Bergwacht im Nationalpark]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Um 250 v. Chr. bis 1049 · Säumer, Fürsten und Wergeld]]
   - [[Organisationsband_Polizei#1049 bis 1290 · Burgmannen und Ordensritter]]

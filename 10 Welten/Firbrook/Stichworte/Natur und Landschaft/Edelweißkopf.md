@@ -33,5 +33,7 @@ Gipfel, mit der Bergstation der Seilbahn · Nordosten, ca. 2.767 m
   - [[Bauwerksbuch_Burg#3.18 · Jugendherberge]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-49 · Berggasthäuser · E]]
+- [[Organisationsband_Bergwacht]]
+  - [[Organisationsband_Bergwacht#Um 1170 bis 1811 · Das Hospiz]]
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#Von wo man alles überblickt]]

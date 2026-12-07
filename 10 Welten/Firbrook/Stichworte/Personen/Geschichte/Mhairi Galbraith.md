@@ -19,13 +19,13 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 ## Stichworte
 - 1934, von Mhairi Galbraith und den Freunden, mit denen sie die Karseehütte baute
 - 1934 · Die Hütte: Die Bergführerin Mhairi Galbraith baut sie mit Freunden am Ufer, als Unterkunft für Bergsteiger.
-- Mhairi Galbraith baut die Hütte am Karsee und führt Gäste auf den Gletscher; wer im Gebirge verunglückt, wird von den Bergführern geholt, ohne Verein und ohne Lohn.
+- Mhairi Galbraith baut mit Rian Edwards und Freunden die Hütte am Karsee und führt Gäste auf den Gletscher.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Karseehütte (Gebirge)]]
+- [[Karseehütte (Gebirge)]]
 
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine#Bergsteigerverein Firbrook]]
 - [[Gebaeudefuehrer#ST-50 · Karseehütte · E]]
-- [[Organisationsband_Bergwacht#2 · Geschichte]]
+- [[Organisationsband_Bergwacht#1870 bis 1950 · Die Bergführer]]
 - [[Themenband_Vereine_und_Sport#Bergsteigerverein Firbrook]]

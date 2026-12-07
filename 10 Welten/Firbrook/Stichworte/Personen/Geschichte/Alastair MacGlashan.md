@@ -25,4 +25,4 @@ Alastair MacGlashan, der Leiter der Bergwacht, versorgt es mit seinen Leuten zu 
 
 ## Fundstellen
 - [[Geschichtsbuch#Der Lawinenwinter (1999)]]
-- [[Organisationsband_Bergwacht#2 · Geschichte]]
+- [[Organisationsband_Bergwacht#1984 bis heute · Die Bergwacht im Nationalpark]]

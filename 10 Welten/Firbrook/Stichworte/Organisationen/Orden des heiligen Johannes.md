@@ -52,7 +52,7 @@ Ritterorden, der um 1170 Hospiz und Kommende im Tal gründete und 1811 das Tal v
   - [[Gebaeudefuehrer#ST-30 · Kloster · G]]
   - [[Gebaeudefuehrer#ST-56 · Monument der Totenmatten · A]]
 - [[Organisationsband_Bergwacht]]
-  - [[Organisationsband_Bergwacht#2 · Geschichte]]
+  - [[Organisationsband_Bergwacht#Um 1170 bis 1811 · Das Hospiz]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#2 · Geschichte]]
   - [[Organisationsband_Polizei#1049 bis 1290 · Burgmannen und Ordensritter]]

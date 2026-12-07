@@ -52,6 +52,8 @@ Karsee, ca. 7,3 ha · Osten, mit Candlewick am Nordufer
   - [[Geschichtsbuch#Das Schaubergwerk (späte 1980er)]]
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#Die Rückkehrer]]
+- [[Organisationsband_Bergwacht]]
+  - [[Organisationsband_Bergwacht#1870 bis 1950 · Die Bergführer]]
 - [[Ortsband_Candlewick]]
   - [[Ortsband_Candlewick#1 · Überblick]]
   - [[Ortsband_Candlewick#1870er — Die Rückkehr]]

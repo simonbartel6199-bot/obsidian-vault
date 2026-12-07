@@ -33,41 +33,74 @@
 
 ## 2 · Geschichte *(Entwurf)*
 
-> **Zuschnitt.** Die Bergwacht ist 1951 gegründet worden, aber gerettet wurde im Gebirge schon, seit Menschen über die Pässe gehen. Ihre Vorgänger sind die Brüder des Hospizes am Salzpass und die Bergführer des Tals.
+> **Zuschnitt.** Die Bergwacht ist 1951 gegründet worden, aber gerettet wurde im Gebirge schon, seit Menschen über die Pässe gehen. Ihre Vorgänger sind die Brüder des Hospizes am Salzpass, die Säumer, die Hirten und die Bergführer des Tals.
 
-**Um 1170 · Das Hospiz.** Bruder Baudri gründet am Salzpass das Hospiz des Ordens. Die Brüder gehen bei Sturm mit Laternen den Pass hinunter und holen Pilger und Säumer aus dem Schnee.
+### Um 1170 bis 1811 · Das Hospiz
 
-**1478 · Bruder Brendan.** Eine Lawine verschüttet das Hospiz. Bruder Brendan gräbt die ganze Nacht und holt elf Menschen lebend heraus; die zweite Lawine am Morgen begräbt ihn.
+**Um 1170 · Die Laternen.** Bruder Baudri gründet am Salzpass das Hospiz des Ordens. Bei Sturm gehen die Brüder mit Laternen den Pass hinunter, an einem Seil hintereinander, und holen Pilger und Säumer aus dem Schnee. Am Hospiz läutet die ganze Nacht eine Glocke, damit die Verirrten den Weg finden.
+
+**1478 · Bruder Brendan.** Eine Lawine verschüttet das Hospiz. Bruder Brendan gräbt die ganze Nacht und holt elf Menschen lebend heraus, als Erste die Säumerin **Ríona**, die danach an seiner Seite weitergräbt. Die zweite Lawine am Morgen begräbt ihn; Ríona überlebt sie, weil sie oben steht und ruft.
 
 > **Was das bedeutet:** Die erste Regel der Bergwacht stammt aus dieser Nacht: Wer gräbt, hat einen, der nach oben schaut.
 
-**1811 · Die Hunde des Klosters.** Mit der Kommende geht das Hospiz an das Kloster. **Bruder Diarmuid** hält dort zwei große Hunde, die Verschüttete im Schnee finden. Er geht mit ihnen jeden Wintermorgen den Pass ab, dreißig Winter lang. Die Hunde des Klosters bleiben, bis 1932 die Passstraße und das Berggasthaus kommen.
+**1499–1501 · Der Krieg am Pilgrims Pass.** An der Passhöhe sterben über sechzig Männer. **Bruder Daithí** geht mit zwei Maultieren zwischen den Fronten hinauf und trägt die Verwundeten beider Seiten ins Hospiz, ohne nach der Farbe zu fragen.
 
-**1934 · Die Bergführer.** Mit dem Passbus und den Gasthäusern kommen Bergsteiger ins Tal. **Mhairi Galbraith** baut die Hütte am Karsee und führt Gäste auf den Gletscher; wer im Gebirge verunglückt, wird von den Bergführern geholt, ohne Verein und ohne Lohn.
+**1689 · Der Hungerwinter.** Die Pässe bleiben bis Juni zu. Der Säumer **Naoise Fitzgerald** und seine Schwester **Méabh** bringen im März Korn auf Schneeschuhen über den Salzpass, mit Säcken auf dem Rücken, viermal in zwei Wochen. Beim fünften Mal kommt Naoise nicht zurück; Méabh findet ihn mit den Hunden des Hospizes in einer Wächte, lebend.
 
-**1951 · Der Lawinenwinter.** Drei Wochen Schnee, Lawinen an allen Hängen, ein Postbus am Pass verschüttet. Der Bergführer **Rory MacAskill** zieht mit Freiwilligen von Hang zu Hang und holt dreiundzwanzig Menschen lebend aus dem Schnee. Bei ihm sind **Donalda Murray**, Bäuerin aus dem Kessel, die mit der Sonde jeden Hang ihres Hofs kennt, und **Ian Gordon**, Holzfäller, der den Postbus freischaufelt und die Fahrgäste einzeln herauszieht. Spieler des Fußball- und des Eishockeyvereins graben mit. Im Frühjahr gründen MacAskill und seine Leute die Bergwacht in der Gaststube der Talstation.
+**1741 · Die Stille Halde.** Am Osthang geht ein Bergsturz nieder und verschüttet den Weiler Ollersgrund. Die Hirtin **Laoise** hört am Abend das Knacken im Fels und treibt Kinder und Vieh auf die Gegenseite; der Köhler **Rian** gräbt drei Tage nach den Übrigen und findet niemanden mehr. Die Stelle heißt seitdem die Stille Halde.
 
-**1952–1953 · Die Hütten.** Die Bergwacht baut die Sturmkappenhütte und die Morgenfeuerhütte aus Stein, mit Winterraum, der nie abgeschlossen wird.
+**1811 · Die Hunde des Klosters.** Mit der Kommende geht das Hospiz an das Kloster. **Bruder Diarmuid** hält dort zwei große Hunde, Barra und Cù, die Verschüttete im Schnee finden. Er geht mit ihnen jeden Wintermorgen den Pass ab, dreißig Winter lang.
+
+**1816 · Schnee im Juli.** Im Jahr ohne Sommer fällt im Juli Schnee auf den Almen. Zwei Hirtenjungen aus dem Kessel bleiben mit der Herde oben; Bruder Diarmuid holt sie mit den Hunden nach zwei Nächten aus einer Felshöhle unter dem Edelweißkopf.
+
+> **Was das bedeutet:** Sechshundert Jahre lang rettet im Gebirge, wer gerade oben ist: ein Bruder, ein Säumer, eine Hirtin. Niemand ist dafür bestellt, aber jeder weiß, wo die Glocke hängt.
+
+### 1870 bis 1950 · Die Bergführer
+
+**1870er · Die Rückkehrer.** Mit den Rückkehrern aus Übersee wird Candlewick am Miner's Lake gegründet, und der Weg über den Pilgrims Pass wird wieder begangen. Die Hunde des Klosters bleiben, bis 1932 Passstraße und Berggasthaus kommen.
+
+**1909 · Das Bergrennen.** Beim Bergrennen auf der Passstraße stürzt ein Wagen in die Schlucht unter der obersten Kehre. Der Bergführer **Setanta Howell** seilt sich mit zwei Säumern ab und zieht den Fahrer an einem Pferdegeschirr herauf. Der Automobilclub schenkt ihm danach das erste Seil aus Hanf und Draht, das im Tal zu kaufen ist.
+
+**1934 · Die Hütte am Karsee.** Mit dem Passbus und den Gasthäusern kommen Bergsteiger ins Tal. **Mhairi Galbraith** baut mit **Rian Edwards** und Freunden die Hütte am Karsee und führt Gäste auf den Gletscher. Wer im Gebirge verunglückt, wird von den Bergführern geholt, ohne Verein und ohne Lohn; Mhairi hängt dafür in der Hütte eine Tafel auf, an der steht, wer gerade oben ist.
+
+**1938 · Die Seilbahn.** Die Seilbahn bringt die Gäste bis auf den Gipfel. In den ersten Wintern holen die Bergführer jede Woche jemanden von der Gipfelabfahrt, die noch keine Piste ist.
+
+### 1951 bis 1983 · Die Gründung
+
+**1951 · Der Lawinenwinter.** Drei Wochen Schnee, Lawinen an allen Hängen, ein Postbus am Pass verschüttet. Der Bergführer **Rory MacAskill** zieht mit Freiwilligen von Hang zu Hang und holt dreiundzwanzig Menschen lebend aus dem Schnee. Bei ihm sind **Donalda Murray**, Bäuerin aus dem Kessel, die mit der Sonde jeden Hang ihres Hofs kennt, und **Ian Gordon**, Holzfäller, der den Postbus freischaufelt und die Fahrgäste einzeln herauszieht, zuletzt den Fahrer **Myrddin Lewis**, der seine Gäste nicht vor sich aussteigen lassen wollte. Spieler des Fußball- und des Eishockeyvereins graben mit. Im Frühjahr gründen MacAskill und seine Leute die Bergwacht in der Gaststube der Talstation; Myrddin Lewis tritt als Erster bei.
+
+**1952–1953 · Die Hütten.** Die Bergwacht baut die Sturmkappenhütte und die Morgenfeuerhütte aus Stein, mit Winterraum, der nie abgeschlossen wird. Den Stein setzt der Maurer **Caelan Powell**, der jeden Sack Kalk selbst hinaufträgt.
 
 > **Was das bedeutet:** Die Bergwacht ist aus Nachbarn entstanden, die geblieben sind, als die Gefahr vorbei war. Daher kommt der Satz, mit dem bis heute jede Versammlung beginnt: „Wer ist noch draußen?“
 
-**1962 · Der Pistendienst.** Mit dem Winterwunderland füllen sich die Pisten am Hausberg. **Glynn Watkins**, Skilehrer an der Talstation, richtet den ersten Pistendienst ein: zwei Mann mit einem Akja an der Bergstation, jeden Tag der Saison.
+**1962 · Der Pistendienst.** Mit dem Winterwunderland füllen sich die Pisten am Hausberg. **Glynn Watkins**, Skilehrer an der Talstation, richtet mit **Alister Scott** den ersten Pistendienst ein: zwei Mann mit einem Akja an der Bergstation, jeden Tag der Saison.
 
-**1984 · Der Nationalpark.** Das Gebirge wird Nationalpark. Die Bergwacht bekommt den Auftrag, mit den Rangern die Wege und Hütten im Blick zu behalten, und die Schutzhütten bleiben, wie sie sind.
+**1968 · Der Funk.** Die Bergwacht bekommt ihre ersten Funkgeräte. **Bruce Anderson**, Fernmelder bei der Post, baut auf der Bergstation einen Umsetzer, damit man vom Gletscher aus die Wache erreicht. Vorher liefen die Nachrichten zu Fuß oder mit Leuchtkugeln.
+
+**1975 · Die erste Bergführerin der Bergwacht.** **Allison Gwilliam** legt als erste Frau im Tal die Prüfung als Bergführerin ab und führt danach die Ausbildung im Fels. Die Anwärter nennen den Klettergarten unter der Mittelstation seitdem „Allisons Wand“.
+
+### 1984 bis heute · Die Bergwacht im Nationalpark
+
+**1984 · Der Nationalpark.** Keith Ulfsson setzt den Nationalpark durch. Die Bergwacht bekommt den Auftrag, mit den Rangern die Wege und Hütten im Blick zu behalten; der erste Ranger, **Taran Humphreys**, und der Hüttenwart der Bergwacht, **Connor O'Reilly**, gehen jeden Herbst gemeinsam alle Hütten ab.
 
 **1988 · Die erste Leiterin.** **Olwyn Meredith**, Krankenschwester im Krankenhaus und seit zwanzig Jahren dabei, wird die erste Frau an der Spitze der Bergwacht. Sie führt die Ausbildung in Erster Hilfe am Berg ein, die bis heute jede Anwärterin und jeder Anwärter macht.
 
-**1994 · Das Unglück an der Seilbahn.** Bei Sturm reißt ein Tragseil, eine Gondel stürzt ab, sechs Menschen sterben. Die zweite Gondel hängt mit vierzehn Gästen über dem Wald. **Fiachra McEwan** steigt nachts über das Seil zu ihr hinaus und seilt die Gäste einzeln ab, bis zum Morgen. Seitdem übt die Bergwacht die Bergung aus der Bahn jedes Jahr vor der Wintersaison.
+**1994 · Das Unglück an der Seilbahn.** Bei Sturm reißt ein Tragseil, eine Gondel stürzt ab, sechs Menschen sterben, unter ihnen der Gondelbegleiter Colm Ó Maolagáin. Die zweite Gondel hängt mit vierzehn Gästen über dem Wald. **Fiachra McEwan** steigt nachts über das Seil zu ihr hinaus und seilt die Gäste einzeln ab; unten nimmt **Owyn Phillips** jeden in Empfang und bringt ihn zur Straße, bis zum Morgen. Seitdem übt die Bergwacht die Bergung aus der Bahn jedes Jahr vor der Wintersaison.
 
 > **Was das bedeutet:** Die Bergwacht trägt seit 1994 die Toten der Seilbahn mit. Die Tafel an der Talstation hängt neben ihrer Wache.
 
-**1999 · Der Kessel.** Lawinen schneiden Glenhaven zwei Wochen lang von der Stadt ab. **Alastair MacGlashan**, Leiter der Bergwacht, versorgt das Dorf zu Fuß und mit dem Hubschrauber mit Brot, Medikamenten und Heizöl. Niemand stirbt.
+**1999 · Der Kessel.** Lawinen schneiden Glenhaven zwei Wochen lang von der Stadt ab. **Alastair MacGlashan**, Leiter der Bergwacht, versorgt das Dorf zu Fuß und mit dem Hubschrauber mit Brot, Medikamenten und Heizöl. Der Pilot **Jamie Walters** fliegt jeden Tag, an dem der Nebel es zulässt, elfmal in zwei Wochen. Niemand stirbt.
 
-**Um 2000 · Der Hubschrauber.** Mit den Maltesern und der Luftrettung kommt der Rettungshubschrauber ins Tal. Die Bergwacht bildet die ersten Luftretter aus, die mit der Winde zu den Verletzten hinuntergelassen werden.
+**2003 · Die Luftretter.** Mit den Maltesern und der Luftrettung ist der Rettungshubschrauber im Tal. **Aidan Preece** ist der erste Luftretter der Bergwacht, der mit der Winde zu den Verletzten hinuntergelassen wird; sein erster Einsatz ist ein Kletterer in der Nordwand des Edelweißkopfs.
 
-**2013 · Die Mure.** Über dem Kessel verschüttet eine Mure Teile von Glenhaven; drei Menschen sterben. Die Bergwacht gräbt drei Tage lang mit Feuerwehr und Rettungsdienst. **Caitriona Keith** findet mit ihrer Hündin Molly zwei Verschüttete lebend; danach baut sie die Hundestaffel der Bergwacht auf.
+**2013 · Die Mure.** Über dem Kessel verschüttet eine Mure Teile von Glenhaven; drei Menschen sterben. Die Bergwacht gräbt drei Tage lang mit Feuerwehr und Rettungsdienst. **Caitriona Keith** findet mit ihrer Hündin Molly zwei Verschüttete lebend, **Fynn O'Neill** holt mit der Feuerwehr einen Mann aus einem Keller unter dem Schlamm. Danach baut Caitriona Keith die Hundestaffel der Bergwacht auf.
 
-**Heute.** Tristram Chisholm leitet die Bergwacht seit 2016. Die Wache steht an der Talstation, wo MacAskill sie gegründet hat.
+**2016 · Der Wechsel.** Tristram Chisholm übernimmt die Leitung.
 
-> **Was das bedeutet:** Jede Zeit hat der Bergwacht etwas gegeben, das bleibt: das Hospiz die Regel, der Lawinenwinter die Hütten, die Seilbahn die Bergung, die Mure die Hunde.
+**2019 · Neben der Piste.** Drei Skifahrer fahren bei Lawinenwarnstufe vier neben der Gipfelabfahrt in den Hang. Einer wird verschüttet. **Cedric John** ortet ihn mit dem Suchgerät nach zwölf Minuten; er lebt. Seitdem hängt an der Bergstation eine Tafel mit der Warnstufe des Tages.
 
+**2022 · Die Drohne.** Die Bergwacht bekommt eine Drohne mit Wärmebildkamera. **Eira Roberts** fliegt sie und findet im ersten Winter einen vermissten Wanderer in der Nacht am Salzpass, bevor er erfriert.
+
+**Heute.** Die Wache steht an der Talstation, wo MacAskill die Bergwacht gegründet hat.
+
+> **Was das bedeutet:** Jede Zeit hat der Bergwacht etwas gegeben, das bleibt: das Hospiz die Regel, die Bergführer die Tafel, der Lawinenwinter die Hütten, die Seilbahn die Bergung, die Mure die Hunde.

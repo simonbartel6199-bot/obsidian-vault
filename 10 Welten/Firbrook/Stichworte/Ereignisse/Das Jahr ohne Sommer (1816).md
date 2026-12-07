@@ -31,6 +31,8 @@ Das Jahr ohne Sommer: Nach dem Ausbruch des Tambora im Jahr zuvor fällt im Juli
   - [[Geschichtsbuch#Einwohnerentwicklung]]
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#Die Rückkehrer]]
+- [[Organisationsband_Bergwacht]]
+  - [[Organisationsband_Bergwacht#Um 1170 bis 1811 · Das Hospiz]]
 - [[Ortsband_Candlewick]]
   - [[Ortsband_Candlewick#1817 — Die Familien gehen]]
 - [[Ortsband_Glenhaven]]

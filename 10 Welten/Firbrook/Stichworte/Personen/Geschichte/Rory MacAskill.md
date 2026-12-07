@@ -30,4 +30,4 @@ Der Bergführer Rory MacAskill zieht mit Freiwilligen, Sonden und Schaufeln von 
 - [[Gebaeudefuehrer#ST-52 · Schutzhütten · E]]
 - [[Geschichtsbuch#Der Lawinenwinter (1951)]]
 - [[Organisationsband_Bergwacht#1 · Überblick, Träger und Finanzierung]]
-- [[Organisationsband_Bergwacht#2 · Geschichte]]
+- [[Organisationsband_Bergwacht#1951 bis 1983 · Die Gründung]]

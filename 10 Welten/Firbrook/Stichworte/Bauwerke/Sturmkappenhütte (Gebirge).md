@@ -28,4 +28,4 @@ Schutzhütte (Kategorie I) · Südwesten am Blattrand, unter der Sturmkappe, ca.
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-52 · Schutzhütten · E]]
 - [[Organisationsband_Bergwacht]]
-  - [[Organisationsband_Bergwacht#2 · Geschichte]]
+  - [[Organisationsband_Bergwacht#1951 bis 1983 · Die Gründung]]

@@ -56,6 +56,9 @@ Pass, Passstraße Ost über Glenhaven · Osten, ca. 2.260 m
   - [[Geschichtsbuch#Der Säumerkrieg (1312–1316)]]
   - [[Geschichtsbuch#Der Krieg am Pilgrims Pass (1499–1501)]]
   - … und 1 weitere Abschnitte
+- [[Organisationsband_Bergwacht]]
+  - [[Organisationsband_Bergwacht#Um 1170 bis 1811 · Das Hospiz]]
+  - [[Organisationsband_Bergwacht#1870 bis 1950 · Die Bergführer]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#1049 bis 1290 · Burgmannen und Ordensritter]]
 - [[Organisationsband_Rettungsdienst]]
