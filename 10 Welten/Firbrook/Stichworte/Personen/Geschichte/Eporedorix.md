@@ -22,11 +22,11 @@ Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten a
 - Osbern führt 1253 die Burgmannen auf die Totenmatten und wird gefangen. Eporedorix lässt ihn gegen seinen Eid frei; seitdem hält das Haus den Rittersaal für den Fürsten.
 - Haus Eporedorix
 - Wappenstein: über der Tür zum Zwinger, mit dem Wappen des Hauses Eporedorix in Rot, Weiß und Gold.
-- Oben: ein Fries aus Kragsteinen und eine Wetterfahne auf dem Dach: an allen sieben Schalentürmen ein Fähnchen aus Eisen mit den drei Sternen des Hauses Eporedorix *(Entwurf)*.
+- Oben: ein Fries aus Kragsteinen und eine Wetterfahne auf dem Dach: an allen sieben Schalentürmen ein Fähnchen aus Eisen mit den drei Sternen des Hauses Eporedorix.
 - Außenseite zu den Rampen. Ein Spitzbogen von 4 m in einer Rahmung mit zwei Kehlen und einem Rundstab, darüber ein Wappenstein mit dem Stadtwappen und zwei Wappen der früheren Burgherren, des Hauses Tancrède und des Hauses Eporedorix, gefasst in Rot, Weiß und Gold.
-- Quader mit Steinmetzzeichen; an der Rückwand ein gemalter Wappenfries der Burgherren: in der Mitte Rhiannon mit dem Wappen Eporedorix, links und rechts die Fürsten ihres Hauses bis 1420 mit Namen und Schild *(Entwurf)* und eine Tafel aus Bronze mit dem Plan der Burg
+- Quader mit Steinmetzzeichen; an der Rückwand ein gemalter Wappenfries der Burgherren: in der Mitte Rhiannon mit dem Wappen Eporedorix, links und rechts die Fürsten ihres Hauses bis 1420 mit Namen und Schild und eine Tafel aus Bronze mit dem Plan der Burg
 - bis 1,8 m Vertäfelung aus Eiche mit Faltwerk, darüber Wandmalerei: die neun Guten Helden unter gemalten Baldachinen, darunter ein Fries mit den Wappen der Burgherren, der Häuser Tancrède und Eporedorix
-- Unter ihr läuft ein Wappenfries mit den Schilden der Stadt und der Burgherren: auf jeder Seite in der Mitte das Stadtwappen, links Tancrède, rechts Eporedorix, zusammen zwölf Schilde *(Entwurf)*.
+- Unter ihr läuft ein Wappenfries mit den Schilden der Stadt und der Burgherren: auf jeder Seite in der Mitte das Stadtwappen, links Tancrède, rechts Eporedorix, zusammen zwölf Schilde; die Stadtwappen kamen später dazu.
 - … weitere 45 Stellen in den Fundstellen
 
 ## Verbunden mit
