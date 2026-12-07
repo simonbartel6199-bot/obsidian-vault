@@ -1,4 +1,4 @@
-# Themenband Gesundheitsversorgung *(Entwurf)*
+# Themenband Gesundheitsversorgung
 
 **Zweck:** der Band über die Gesundheitsversorgung des Tals: das Krankenhaus, das Medizinische Versorgungszentrum, die Praxen und Apotheken in den Vierteln, die Pflegeheime, die Versorgung der Dörfer, die Hebammen und die Kur an der Quelle. Der Rettungsdienst steht im Organisationsband Rettungsdienst, die Bergwacht im Organisationsband Bergwacht, das Gesundheitsamt im Themenband Behörden und im Organisationsband Stadtverwaltung; hier stehen sie nur als Kurzeintrag.
 
