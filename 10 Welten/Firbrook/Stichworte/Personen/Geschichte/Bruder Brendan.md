@@ -21,6 +21,7 @@ Bruder Brendan gräbt die ganze Nacht und holt elf Menschen lebend heraus.
 - Das Hospiz wird ein Stück tiefer am Hang wieder aufgebaut, und in seiner Kapelle brennt seitdem eine Lampe für Brendan.
 - 1478 · Bruder Brendan. Eine Lawine verschüttet das Hospiz.
 - Bruder Brendan gräbt die ganze Nacht und holt elf Menschen lebend heraus, als Erste die Säumerin Ríona, die danach an seiner Seite weitergräbt.
+- „Wer gräbt, hat einen, der nach oben schaut.“ Die Regel aus der Nacht von Bruder Brendan 1478 steht über dem Tor der Fahrzeughalle.
 
 ## Verbunden mit
 - [[Bergwacht]] · [[Säumerin Ríona]]
@@ -28,3 +29,4 @@ Bruder Brendan gräbt die ganze Nacht und holt elf Menschen lebend heraus.
 ## Fundstellen
 - [[Geschichtsbuch#Die Lawine am Hospiz (1478)]]
 - [[Organisationsband_Bergwacht#Um 1170 bis 1811 · Das Hospiz]]
+- [[Organisationsband_Bergwacht#Die Regel]]

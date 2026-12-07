@@ -6,7 +6,7 @@
 
 **Felder je Eintrag:** Termin · Rahmen (ungefähr, wenn es schon einen gibt) · Ort · Ausrichter · Fundstelle. **Daten werden noch nicht gesetzt**; Terminart (formelbasiert, fest, beweglich, lose) und Formel folgen mit dem Terminkalender.
 
-**Kennzeichnung:** *(offen)* = noch kein Rahmen oder kein Ausrichter. **Abkürzungen der Fundstellen:** GF = Gebäudeführer · BWB = Bauwerksbuch · SB = Stadtband · NK = Natur-und-Klimaband · GK = Gestaltungskatalog · SL = Sammelliste · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · OB SW = Organisationsband Stadtwerke · OB Pol = Organisationsband Polizei.
+**Kennzeichnung:** *(offen)* = noch kein Rahmen oder kein Ausrichter. **Abkürzungen der Fundstellen:** GF = Gebäudeführer · BWB = Bauwerksbuch · SB = Stadtband · NK = Natur-und-Klimaband · GK = Gestaltungskatalog · SL = Sammelliste · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · OB SW = Organisationsband Stadtwerke · OB Pol = Organisationsband Polizei · OB BW = Organisationsband Bergwacht.
 
 **Beschreibungen stehen nicht hier**, sondern in der Fundstelle (Leitfaden Register und Chroniken, Abschnitt 2 und 5).
 
@@ -191,8 +191,9 @@
 ### Frühling
 
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle |
-| Laternentag der Polizeiinspektion: die blaue Laterne wird geputzt und wieder aufgehängt | Samstag nach Ostern | Polizeiinspektion, Ategnatastraße 2 | Polizeiinspektion | OB Pol 11 |
 |---|---|---|---|---|
+| Laternentag der Polizeiinspektion: die blaue Laterne wird geputzt und wieder aufgehängt | Samstag nach Ostern | Polizeiinspektion, Ategnatastraße 2 | Polizeiinspektion | OB Pol 11 |
+| Fackelabfahrt der Bergwacht zum Ende der Skisaison *(Entwurf)* | letzter Samstag im März, abends | Gipfelabfahrt bis zur Talstation (ST-46) | Bergwacht | OB BW 11 |
 | Museum Burg, Sommerzeit | April bis Oktober | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
 | Gedenken an die Sieben von 1848: Blumen am Gedenkstein am Burgweg | im April *(Tag offen)* | Unterstadt, Burgweg | Leute der Unterstadt | Viertelband Unterstadt 2 |
 | Grundsteintag der Kathedrale, die Iantumaraglocke läutet allein | 9. Mai, 12 Uhr | Kathedrale | Kathedrale | BWB Kathedrale |

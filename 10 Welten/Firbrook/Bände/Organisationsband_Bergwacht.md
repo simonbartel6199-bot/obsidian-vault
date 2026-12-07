@@ -426,3 +426,37 @@ Im Gelände übergibt die Bergwacht die Patienten am nächsten befahrbaren Punkt
 ### Die Glocke
 
 Im Vorraum der Wache hängt eine kleine Glocke aus dem Hospiz am Salzpass, 1952 vom Kloster der Bergwacht geschenkt, als sie die Hütten baute. Wer von einem Einsatz kommt, bei dem jemand gestorben ist, läutet sie einmal, bevor er die Halle betritt. Nach einer Lawine mit Toten läutet die Bergwacht sie eine Nacht lang, im Wechsel, wie die Brüder damals.
+
+---
+
+## 11 · Kultur und Traditionen *(Entwurf)*
+
+> **Zuschnitt.** Die Bergwacht lebt von dem, was die Älteren weitergeben: die Regel aus dem Hospiz, die Glocke, die Namen auf der Tafel. Nach außen zeigt sie sich einmal im Jahr mit Feuer am Berg.
+
+### Die Regel
+
+„Wer gräbt, hat einen, der nach oben schaut.“ Die Regel aus der Nacht von Bruder Brendan 1478 steht über dem Tor der Fahrzeughalle. Bei jeder Suche im Lawinenkegel ruft der Einsatzleiter sie aus, bevor die Ersten graben.
+
+### Aufnahme
+
+Wer alle fünf Prüfungen bestanden hat, wird bei der Jahresversammlung im November aufgerufen. Tristram Chisholm gibt die rote Jacke. Dann fragt der Älteste im Saal, heute Connor O'Reilly: „Wer gräbt?“ Die neue Einsatzkraft antwortet: „Und einer schaut nach oben.“ Am nächsten Morgen fährt sie mit der ersten Bahn hinauf und macht ihren ersten Pistendienst in der roten Jacke, mit dem, der sie ausgebildet hat.
+
+### Gedenken
+
+| Wann | Was |
+|---|---|
+| **Letzter Sonntag im Januar** | Gedenken an den Lawinenwinter 1951 an der Tafel in der Wache; die Namen der Toten werden vorgelesen, danach geht die Bergwacht zur Sturmkappenhütte |
+| **Jahrestag 1994** | Die Bergwacht steht mit den Angehörigen und der Seilbahn an der Tafel an der Talstation; die Seilbahn fährt an diesem Tag erst nach der Stille |
+| **Nach einem Tod im Einsatzgebiet** | die Glocke (Kapitel 10) |
+
+### Weihnachtsfeier
+
+Am Samstag vor dem vierten Advent, nach dem letzten Pistendienst des Tages, in der Fahrzeughalle. Die Fahrzeuge stehen auf dem Vorplatz, die Jugend schmückt die Halle, es gibt Eintopf aus dem großen Topf von der Hütte. Wer Dienst hat, kommt in der Jacke und geht, wenn der Melder geht.
+
+### Fackelabfahrt
+
+Am letzten Samstag im März fährt die Bergwacht zum Ende der Skisaison nach der letzten Bahn mit Fackeln die Gipfelabfahrt hinunter, in einer Reihe, langsam, bis zur Talstation. Die Stadt schaut von der Seilbahnwiese zu. Vorne fährt Tristram Chisholm, hinten der Akja mit den Jüngsten aus der Jugend. Unten gibt es Tee und Suppe gegen Spende; es ist der größte Spendenabend des Jahres.
+
+### Umgangston
+
+Man duzt sich vom ersten Tag an. Am Funk heißt jeder nach seinem Rufnamen, in der Wache nach seinem Vornamen. Wer zum ersten Mal einen Patienten allein versorgt hat, bekommt von der Mannschaft einen Becher mit seinem Namen; er hängt in der Küche der Wache.

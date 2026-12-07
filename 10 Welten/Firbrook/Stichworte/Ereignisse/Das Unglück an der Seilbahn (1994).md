@@ -34,6 +34,7 @@ Unglück an der Seilbahn: Eine Gondel stürzt ab, sechs Tote
   - [[Organisationsband_Bergwacht#Bergrettungswache, Ategnatastraße 39]]
   - [[Organisationsband_Bergwacht#Benannte Personen]]
   - [[Organisationsband_Bergwacht#Was belastet]]
+  - [[Organisationsband_Bergwacht#Gedenken]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#1947 bis heute · Die Polizeiinspektion]]
   - [[Organisationsband_Polizei#Tagdienst]]

@@ -89,7 +89,7 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Organisationsband_Bergwacht#Stützpunkt Bergstation]]
   - [[Organisationsband_Bergwacht#Hütten im Gebirge]]
   - [[Organisationsband_Bergwacht#Fahrzeuge]]
-  - … und 9 weitere Abschnitte
+  - … und 12 weitere Abschnitte
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#2013 · Die Mure im Kessel]]
   - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]
@@ -106,6 +106,8 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Ortsband_Glenhaven#1999 und 2013 — Lawine und Mure]]
   - [[Ortsband_Glenhaven#Wofür man in die Stadt fährt]]
   - [[Ortsband_Glenhaven#Wer von auswärts kommt]]
+- [[Terminregister]]
+  - [[Terminregister#Frühling]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#2 · Das Bistum und die Kathedrale]]
 - [[Themenband_Vereine_und_Sport]]
