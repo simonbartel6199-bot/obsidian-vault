@@ -20,7 +20,7 @@ Im Jahr 1203 braucht Fürst Eudes Geld, und die Händler am Markt haben welches.
 - die Abschrift des Stadtrechts von 1203 (Fürst Eudes), das Privileg für den Ölsieder Alun (1446, Siegel der Rhiannon), der Kaufbrief des Zolls an die Stadt (1724), der Verkauf der Kommende (1811)
 - Im Jahr 1203 braucht Fürst Eudes Geld, und die Händler am Markt haben welches.
 - 1203 · Rat und Siegel. Fürst Eudes verkauft den Händlern am Markt das Stadtrecht: einen eigenen Rat, ein Siegel, ein Gericht für Händel unter Bürgern und das Recht auf eine Mauer.
-- um 550 v. Chr. durch Ategnata und die Überlebenden des Salzpasses am Wall; Stadtrecht 1203 unter Fürst Eudes *(Entwurf)*
+- um 550 v. Chr. durch Ategnata und die Überlebenden des Salzpasses am Wall; Stadtrecht 1203 unter Fürst Eudes
 
 ## Verbunden mit
 - [[Stadtverwaltung Firbrook]] · [[Fürstin Rhiannon]] · [[Alun]]
