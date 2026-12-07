@@ -336,3 +336,27 @@
 **Wie man miteinander redet.** Man duzt sich, vom Lehrling bis zur Betriebsleiterin; über Funk heißt die Bahn nur „die Bahn“, die Kabinen bei ihrem Namen.
 
 > **Was das bedeutet:** Wer an den Bergbahnen arbeitet, gehört zu einer kleinen Familie, die jeden Tag dasselbe tut und es nie für selbstverständlich hält.
+
+---
+
+## 12 · Kennzeichnung und Erscheinungsbild
+
+> **Zuschnitt.** Die Bergbahnen tragen die Farben ihrer Kabinen: Rot mit cremefarbenem Band. Damit man sie am Berg nicht mit der Bergwacht verwechselt, ist ihre Kleidung dunkelgrün wie die Stützen.
+
+**Das Zeichen.** Eine zwölfeckige Kabine in Rot mit cremefarbenem Band vor einem weißen Gipfel, darunter in Schreibschrift „Bergbahnen Firbrook“; daneben steht, wie an allen Fahrzeugen der Verkehrsbetriebe, das Stadtwappen.
+
+**Stationen.** Die Schriftbänder aus geschnitzten Holzbuchstaben tragen die Namen: „Talstation“, „Mittelstation“, „Bergstation“ (GF ST-46); an den Liftstationen hängen kleine Holzschilder mit dem Namen des Lifts.
+
+**Fahrzeuge.** Raupen rot mit cremefarbenem Band, auf der Kabine das Zeichen; Schneemobile, Quad und Dienstwagen dunkelgrün mit dem Zeichen auf den Türen.
+
+**Kleidung.**
+
+| Wer | Was |
+|---|---|
+| **Alle** | dunkelgrüne Jacke mit rotem Band über der Brust und dem Zeichen auf dem Ärmel, Namensschild; im Winter Mütze in Grün |
+| **Kabinenbegleiter** | dazu eine cremefarbene Mütze mit rotem Band, wie die Kabine |
+| **Liftpersonal** | dazu eine Warnweste mit „Lift“ |
+| **Raupenfahrer** | dazu Overall und Helm für den Windenbetrieb |
+| **Technischer Betriebsleiter** | Weste mit „Betriebsleitung“ bei Störungen und Bergungen |
+
+> **Was das bedeutet:** Rot am Berg heißt Bergwacht, Grün heißt Bergbahnen, und wer eine cremefarbene Mütze trägt, fährt mit der Kabine.

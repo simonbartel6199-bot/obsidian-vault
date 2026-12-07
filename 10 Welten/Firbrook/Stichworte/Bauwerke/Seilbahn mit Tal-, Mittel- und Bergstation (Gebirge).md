@@ -45,6 +45,7 @@ Baujahre 1938, erneuert 1994–1996 · Pendelbahn mit Stationen im Rustikalstil 
   - [[Organisationsband_Bergbahnen#Das Unglück (1994–1996)]]
   - [[Organisationsband_Bergbahnen#4 · Standorte]]
   - [[Organisationsband_Bergbahnen#5 · Ausstattung]]
+  - [[Organisationsband_Bergbahnen#12 · Kennzeichnung und Erscheinungsbild]]
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Bergwacht#Bergrettungswache, Ategnatastraße 39]]
