@@ -164,7 +164,7 @@ Eine Wintersaison hat rund 120 Tage. Der Pistendienst braucht an jedem Tag 3 Ein
 
 ---
 
-## 4 · Standorte *(Entwurf)*
+## 4 · Standorte
 
 > **Zuschnitt.** Die Bergwacht hat ein Haus im Tal und einen Raum auf dem Berg. Dazwischen liegen die Seilbahn und die Hütten, in denen sie im Gebirge unterkommt.
 
