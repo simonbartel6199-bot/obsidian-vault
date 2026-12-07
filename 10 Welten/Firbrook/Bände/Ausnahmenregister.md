@@ -15,6 +15,8 @@
 | Element | Dokument | verletzte Regel | Grund | Datum |
 |---|---|---|---|---|
 | Echte Namen von Pflanzensorten und Tierrassen, auch mit realen Orten im Namen (z. B. Galloway, Hochlandrind) | alle Kanondokumente, zuerst `Stadtband.md` (Einzelhöfe) | Kanon ohne reale Orte | Sorten und Rassen sind fachlich nur unter ihrem echten Namen eindeutig | 23.11.2026 |
+| Stadt **Firbrook** und Bach **Fir Brook**, beide gälisch *Allt a' Ghiuthais* *(Entwurf)* | `Ortsnamenregister.md`; Stichwortnotizen Firbrook und Fir Brook | ein Name je Gegenstand | die Stadt heißt nach dem Bach; als Alias führt die Stadt den gälischen Namen, der Bach „Allt a' Ghiuthais (Bach)“; **kein Befund** | 07.12.2026 |
+| Gleichartige Ereignisse mit gleichem Namen, getrennt durch das Jahr: **Das Hochwasser (1372)** und **(1927)**, **Der Lawinenwinter (1951)** und **(1999)** *(Entwurf)* | `Geschichtsbuch.md`; Stichwortnotizen Ereignisse | Notiznamen, die sich nur in der Schreibweise unterscheiden | es sind verschiedene Ereignisse; das Jahr im Notiznamen unterscheidet sie; **kein Befund** | 07.12.2026 |
 
 ## 2 · Pläne
 
@@ -38,6 +40,7 @@
 | Regel des heiligen Benedikt und Benediktiner im Kloster | `Bauwerksbuch_Kloster.md`, `Gebaeudefuehrer.md` ST-30 | außer Nikolaus, Jesus und Maria keine Heiligen | die Ordensregel gehört zum Kloster | 27.11.2026 |
 | „Nutzung heute“ länger als 60 Zeilen bei Anlagen aus vielen Gebäuden | `Bauwerksbuch_Burg.md`, `Bauwerksbuch_Kathedrale.md` | Umfang 25 bis 60 Zeilen (`Leitfaden Bauwerksbuch.md`, Abschnitt 7) | der Leitfaden sah keine Anlage aus mehreren Gebäuden vor | 27.11.2026 |
 | Geschichte mit prägenden Personen und „Heute“ in jedem Eintrag | `Gebaeudefuehrer.md`, alle Einträge | Geschichte über die Baudaten hinaus, Bewohner und Nutzung gehören nicht in den Gebäudeführer (`Leitfaden Gebaeudefuehrer.md`, Abschnitte 5 und 7) | jedes Bauwerk soll mit seinen Menschen und seiner heutigen Rolle an einer Stelle lesbar sein | 27.11.2026 |
+| Organisationen tragen die Gebäudenummer ihres Hauses; mehrere Organisationen in einem Haus führen dieselbe Nummer: **ST-37** Polizeiinspektion, **ST-27** Agatha-MacCorquodale-Schulen, **ST-30** Abtei St. Johannes und Isla-Hochschule *(Entwurf)* | `Gebaeudefuehrer.md`; Stichwortnotizen Organisationen und Bauwerke | eine Nummer je Notiz | die Nummer bezeichnet das Gebäude, die Organisation sitzt darin; **kein Befund** | 07.12.2026 |
 
 ## 5 · Organisationen
 

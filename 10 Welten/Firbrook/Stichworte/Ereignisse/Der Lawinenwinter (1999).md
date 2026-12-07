@@ -26,6 +26,8 @@ Lawinenwinter; Glenhaven ist zwei Wochen von der Stadt abgeschnitten
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#Der Lawinenwinter (1999)]]
+- [[Ausnahmenregister]]
+  - [[Ausnahmenregister#1 · Namen]]
 - [[Ligenband]]
   - [[Ligenband#Geschichte und Titel]]
 - [[Ortsband_Glenhaven]]

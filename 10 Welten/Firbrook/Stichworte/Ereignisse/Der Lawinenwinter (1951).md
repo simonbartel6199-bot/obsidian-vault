@@ -29,6 +29,8 @@ Lawinenwinter; Gründung der Bergwacht; Bau der Lawinengalerien an den Pässen
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#Der Lawinenwinter (1951)]]
+- [[Ausnahmenregister]]
+  - [[Ausnahmenregister#1 · Namen]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-47 · Lawinengalerien an den Passstraßen West und Ost · C]]
 - [[Stadtbuch]]

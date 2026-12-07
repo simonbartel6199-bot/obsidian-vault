@@ -2,7 +2,7 @@
 typ: gewässer
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
-aliases: ["Allt a' Ghiuthais"]
+aliases: ["Allt a' Ghiuthais (Bach)"]
 liegt_in: ["[[Gebirge]]", "[[Tal]]"]
 quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
 tags: [firbrook, stichwort, gewässer, entwurf]
@@ -27,6 +27,8 @@ Bach, 4 m; Namensgeber der Stadt · vom Nordhang in den Froschweiher
 ## Fundstellen
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#4 · Gewässer]]
+- [[Ausnahmenregister]]
+  - [[Ausnahmenregister#1 · Namen]]
 - [[Stadtband]]
   - [[Stadtband#Umland]]
 - [[Stadtbuch]]

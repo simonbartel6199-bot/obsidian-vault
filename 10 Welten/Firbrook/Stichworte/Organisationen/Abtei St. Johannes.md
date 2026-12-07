@@ -64,6 +64,8 @@ Benediktinerabtei in Klosterbrunn mit rund 60 Mönchen; Bau und Gelände stehen 
   - [[Geschichtsbuch#Die Klosterschule (1763)]]
   - [[Geschichtsbuch#Die Klosterstube und der Erntewagen (1817)]]
   - [[Geschichtsbuch#Die Hochschule (1923)]]
+- [[Ausnahmenregister]]
+  - [[Ausnahmenregister#4 · Bauwerke]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]
 - [[Buch_der_kleinen_Vereine]]

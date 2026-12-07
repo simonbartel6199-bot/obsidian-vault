@@ -91,6 +91,8 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
   - [[Stadtbuch#5 · Gefahrenabwehr]]
   - [[Stadtbuch#Die öffentliche Hand]]
   - [[Stadtbuch#7 · Menschen]]
+- [[Ausnahmenregister]]
+  - [[Ausnahmenregister#4 · Bauwerke]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Unterstadt]]
   - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

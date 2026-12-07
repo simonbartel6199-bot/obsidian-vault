@@ -125,6 +125,7 @@ def main():
         typ = 'wiese' if 'iese' in art.split(',')[0] else 'wald' if re.search(r'[Ww]ald|Wäldchen', art.split(';')[0]) else 'gipfel' if art.startswith('Gipfel') else 'pass' if art.startswith('Pass') else 'gebirge' if art == 'Gebirge' else 'gewässer'
         fund = fundstellen(alle, rx)
         alias = [gael.strip('*')] if gael.strip('*') != name else []
+        if name == 'Fir Brook': alias = [x + ' (Bach)' for x in alias]   # der gälische Name gehört als Alias der Stadt; Ausnahmenregister 07.12.2026
         verb = [' · '.join(f'[[{o}]]' for o in liegt)]
         if name == 'Silverpeaks': verb.append('Gipfel: ' + ' · '.join(f'[[{g}]]' for g in gipfel))
         schreibe(name, typ, alias, liegt, ['Ortsnamenregister', NK], f'{art} · {lage}', stw, verb, fund, ['Ortsnamenregister', NK]); n += 1

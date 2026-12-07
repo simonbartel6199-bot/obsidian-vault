@@ -49,6 +49,8 @@ Hochschule für Theologie der Abtei St. Johannes in Klosterbrunn.
   - [[Viertelband_Nordwest#Wer hier arbeitet]]
   - [[Viertelband_Nordwest#11 · Wer hier wohnt]]
   - [[Viertelband_Nordwest#13 · Menschen]]
+- [[Ausnahmenregister]]
+  - [[Ausnahmenregister#4 · Bauwerke]]
 - [[Buch_der_Menschen_Doerfer]]
   - [[Buch_der_Menschen_Doerfer#Hang]]
 - [[Buch_der_Menschen_Firbrook]]
