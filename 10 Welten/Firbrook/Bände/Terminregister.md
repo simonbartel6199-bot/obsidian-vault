@@ -367,3 +367,10 @@
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
 |---|---|---|---|---|---|---|
 | Kurkonzerte | jeden Morgen | *(offen)* | *(offen)* | Themenband Gesundheitsversorgung 8 | Zeitangabe · Konzert | Hat die Kurkonzerte wieder an jedem Sonntag eingeführt und trinkt jeden Morgen als Erste ein Glas aus dem Brunnen im Brunnenhaus, „damit ich weiß, wovon ich rede“. |
+
+### Aus Organisationsband Bergbahnen · 2026-12-07
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Bergungsübung | Jedes Jahr; September; April | *(offen)* | *(offen)* | Organisationsband Bergbahnen 7 | Zeitangabe · Übung | Jedes Jahr. Unterweisung aller vor der Wintersaison; Erste Hilfe alle zwei Jahre; Bergungsübung mit der Bergwacht im September; die Revisionen im April und November sind für die We… |
+| Weihnachtsfeier | Weihnachten | *(offen)* | *(offen)* | Organisationsband Bergbahnen 11 | Zeitangabe · Fest | Die Weihnachtsfeier. Am letzten Sternfahrtabend vor Weihnachten fährt nach Betriebsschluss eine Kabine mit allen Bergbahnern zur Mittelstation; dort gibt es Glühwein auf der Verand… |
