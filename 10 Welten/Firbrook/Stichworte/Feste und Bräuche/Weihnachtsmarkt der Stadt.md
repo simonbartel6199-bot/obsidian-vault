@@ -24,7 +24,7 @@ Weihnachtsmarkt der Stadt
 - Am ersten Adventssonntag 1900 legt er auf dem Markt den Hebel um, und über dem Weihnachtsmarkt gehen die ersten elektrischen Lampen des Tals an.
 - Seitdem beginnt der Weihnachtsmarkt mit dem Einschalten der Lichter.
 - In den 1970er-Jahren baut die Stadt im Norden eine Mehrzweckhalle mit Eisfläche, für den Eishockeyverein, für Bälle, Konzerte und den Weihnachtsmarkt bei schlechtem Wetter.
-- Vitrinen: Lebkuchenherzen, Adventskalender und Adventskränze aus alter Zeit, Bräuche der Burg und der Stadt: der alte Stern des Hauses Rainald aus Eisen und Glas, der jeden Advent auf Wohnturm 6 leuchtete, bevor ein neuer kam; Schellen des ersten Schlittenzugs; Kranzbinden mit Stechpalme; die ersten Plakate des Weihnachtsmarkts .
+- Vitrinen: Lebkuchenherzen, Adventskalender und Adventskränze aus alter Zeit, Bräuche der Burg und der Stadt: der alte Stern des Hauses Rainald aus Eisen und Glas, der jeden Advent auf Wohnturm 6 leuchtete, bevor ein neuer kam; Schellen des ersten Schlittenzugs; Kranzbinden mit Stechpalme; die ersten Plakate des Weihnachtsmarkts.
 
 ## Verbunden mit
 - [[Hauptplatz]] · [[Isobelgasse]] · [[Litumaraplatz]] · [[Zunftgasse]] · [[Philippa Stewart]] · [[Aliza Le Meur]] · [[Gwyneth Morrison]]

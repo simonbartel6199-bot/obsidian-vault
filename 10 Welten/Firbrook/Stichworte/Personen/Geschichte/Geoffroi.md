@@ -20,7 +20,7 @@ Im Jahr 1188 beschließt der Burgmann Geoffroi, dass auch Ritter künftig Brück
 - Haus des Geoffroi
 - Geoffroi führt 1188 den Brückenzoll für Ritter ein. Das Recht hat das Haus nie aufgegeben, nur nie mehr eingefordert.
 - Haus Geoffroi
-- Er ist der höchste und schlankste der Wohntürme, das Haus des Geoffroi mit Frauen- und Kinderräumen *(Entwurf)*.
+- Er ist der höchste und schlankste der Wohntürme, das Haus des Geoffroi mit Frauen- und Kinderräumen.
 - um 1200 · Das Steinhaus: Der Burgmann Geoffroi baut sich ein Haus aus Stein, eines der ersten der Stadt.
 - Im Jahr 1188 beschließt der Burgmann Geoffroi, dass auch Ritter künftig Brückenzoll zahlen, und zwar für jedes Pferd.
 - Geoffroi lässt sie an beiden Enden sperren.

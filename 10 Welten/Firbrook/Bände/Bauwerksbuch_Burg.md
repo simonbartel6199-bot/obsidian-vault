@@ -537,7 +537,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 | Raum | Maße | Boden | Wände | Decke | Einrichtung und Licht |
 |---|---|---|---|---|---|
 | Stall | **14 × 9 m**, **4,5 m** im Scheitel | Kopfsteinpflaster aus Kalkstein, in den Gassen Granitplatten, eine Rinne aus Sandstein längs der Boxen | Bruchstein, gekalkt, unter den Gewölben ein gemalter Fries mit Pferden, Hufeisen und Ranken in Ocker und Rot | Kreuzgewölbe in **sechs** Jochen von **ca. 4,7 × 4,5 m** auf **zwei** Säulen aus Sandstein; die Kapitelle mit Pferdeköpfen und Laubwerk, die Schlusssteine mit Hufeisen, Steigbügel, Sporn, Hirsch, Wappenlöwe und Stern | der Prunkschlitten, rot und golden bemalt, mit Schwanenhals, Schellengeläut und Pelzdecken; ein Reisewagen aus Eiche mit Lederverdeck; an den Wänden Laternen und Fackelhalter für Winterfahrten; Laternen an den Säulen |
-| Boxen 1–3 | je **3,5 × 3,5 m** | Eichenbohlen auf Lehm | unten Eichenbohlen, oben geschmiedete Gitter mit Kugelspitzen | Gewölbe | Krippen aus Sandstein, Raufen aus Eiche; in Box 3 ein lebensgroßes Holzpferd im Prunkgeschirr; Namenstafeln aus Eiche über den Türen: **Bran**, **Brigid** und am Holzpferd **Cadarn** („der Starke“) *(Entwurf)* |
+| Boxen 1–3 | je **3,5 × 3,5 m** | Eichenbohlen auf Lehm | unten Eichenbohlen, oben geschmiedete Gitter mit Kugelspitzen | Gewölbe | Krippen aus Sandstein, Raufen aus Eiche; in Box 3 ein lebensgroßes Holzpferd im Prunkgeschirr; Namenstafeln aus Eiche über den Türen: **Bran**, **Brigid** und am Holzpferd **Cadarn** („der Starke“) |
 | Sattel- und Geschirrkammer | **3,4 × 3,5 m** | Eichendielen | Vertäfelung aus Eiche mit Sattelböcken und Haken | Gewölbe | Sättel, Zaumzeug, Kumte, Schabracken mit Wappen, Sporen und Steigbügel; Stiege zum Heuboden; Kerzenleuchter |
 | Tränke | **0,7 × 2,2 m** am Westnordwestgiebel | | | | Trog aus Sandstein mit einem Wasserspeier als Löwenkopf |
 
@@ -546,7 +546,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 **Heuboden, 4,8–7,0 m, Kniestock, Dach bis 13 m.** Ein Raum von **14,4 × 9,4 m**.
 - **Boden:** breite Eichendielen.
 - **Dachstuhl:** aus Eiche mit Kehlbalken und **drei** Stuhlsäulen, die Kopfbänder geschnitzt.
-- **Einrichtung:** Stroh und Heu, Geschirr und Schmuck für die Schlittenzüge im Advent: rotes Lederzeug mit silbernen Beschlägen in den Farben der Burgherren, Schellenkränze, Federbüsche und Tannenkränze für die Pferdehälse *(Entwurf)*.
+- **Einrichtung:** Stroh und Heu, Geschirr und Schmuck für die Schlittenzüge im Advent: rotes Lederzeug mit silbernen Beschlägen in den Farben der Burgherren, Schellenkränze, Federbüsche und Tannenkränze für die Pferdehälse.
 - **Aufzugsluke:** zum Vorburghof unter dem Kranbalken.
 - Nicht öffentlich; Stiege aus der Sattelkammer.
 
@@ -802,7 +802,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 
 *Plan: `Burg_Detail_09_Wohnturm_2.svg`, **1 : 50**, zehn Ebenen. Der Turm steht im Osten der Kernburg zwischen Wohnturm 1 und Wohnturm 3, vor der inneren Mauer. Die Langseiten liegen nach Nordwest (Hof) und Südost (innere Mauer), die Giebel nach Nordost (zur Kapelle) und Südwest (zu Wohnturm 1). Im Plan liegt die Hofseite oben und der Nordostgiebel rechts. Station 9 der Ausstellung (4.1).*
 
-**Der Turm.** **13 × 11 m**, Stein bis **28 m**, darüber **zwei** Geschosse Fachwerk bis zur Traufe auf **34 m**, First **ca. 44 m**. Er ist der höchste und schlankste der Wohntürme, das Haus des Geoffroi mit Frauen- und Kinderräumen *(Entwurf)*. Über dem Hof zeigt er drei Erker übereinander, dazu zwei bunte Fachwerkgiebel.
+**Der Turm.** **13 × 11 m**, Stein bis **28 m**, darüber **zwei** Geschosse Fachwerk bis zur Traufe auf **34 m**, First **ca. 44 m**. Er ist der höchste und schlankste der Wohntürme, das Haus des Geoffroi mit Frauen- und Kinderräumen. Über dem Hof zeigt er drei Erker übereinander, dazu zwei bunte Fachwerkgiebel.
 - **Stein:** grauer Kalkbruchstein in Lagen mit Eckquadern, Gewände und Gesimse aus warmgelbem Sandstein, ocker und rot gefasst. Über jedem zweiten Geschoss ein Gurtgesims.
 - **Fachwerk:** Eiche, ochsenblutrot mit weißen Gefachen. Jedes Geschoss kragt auf allen **vier** Seiten auf geschnitzten Knaggen um **0,4 m** vor. Mannfiguren an den Ecken, Feuerböcke und Andreaskreuze in den Brüstungen, auf den Schwellen Taustäbe und die Inschrift „Die Brücke trägt den, der sie ehrt“.
 - **Fachwerkgiebel:** Beide Giebel sind aus Fachwerk bis in die Spitze. Ihre Brüstungsfelder tragen geschnitzte Fächerrosetten in **drei** Reihen, farbig gefasst in Rot, Grün und Gold, mit Windbrettern und geschnitzten Giebelbalken. Am Südwestgiebel, zum Bergfried, sind sie am reichsten; der Nordostgiebel zur Kapelle trägt dazu Feuerböcke.
@@ -1147,7 +1147,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 
 **Dach, 28–37 m.** Dachstuhl aus Eiche, Speicher. Nicht öffentlich.
 
-**Wege.** Die Führung kommt vom Hof über die Freitreppe in den Vorraum. Sie geht durch die Eisentür in Schatzkammer I, über die Wendeltreppe in Schatzkammer II und über die Eichentreppe zurück. Der Lesesaal ist dienstags bis freitags von **10 bis 16 Uhr** offen, Forscher melden sich beim Kastellan an *(Entwurf)*; man erreicht ihn über die Wendeltreppe. Zweite Rettungswege in jedem Geschoss: Wendeltreppe und Eichentreppe.
+**Wege.** Die Führung kommt vom Hof über die Freitreppe in den Vorraum. Sie geht durch die Eisentür in Schatzkammer I, über die Wendeltreppe in Schatzkammer II und über die Eichentreppe zurück. Der Lesesaal ist dienstags bis freitags von **10 bis 16 Uhr** offen, Forscher melden sich beim Kastellan an; man erreicht ihn über die Wendeltreppe. Zweite Rettungswege in jedem Geschoss: Wendeltreppe und Eichentreppe.
 
 **Im Advent.** In der Schatzkammer liegt in einer eigenen Vitrine der alte Christbaumschmuck aus Silber und Glas, im Lesesaal steht ein kleiner Weihnachtsbaum.
 
@@ -1165,7 +1165,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
   - **Helm:** ein spitzer Schieferhelm mit Kreuz bis **ca. 17 m**.
 - **Erkertürmchen (Westnordwestecke):** Ø **3,6 m**, ab **14 m** auf **drei** Ringen von Kragsteinen über der Ecke zur Stadt. Bis **21 m** aus Sandstein, darüber Fachwerk, ein spitzer Schieferhelm bis **ca. 34 m**. Im Café ist es die beste Nische, mit Blick über die Stadt und auf Raphael und Tobias.
 
-**Zugang.** Ein Portal an der Südsüdostseite über **zwei** Stufen, daneben eine Rampe aus Kalkstein von **5 m** mit **6 %**; ein Vorhangbogen aus Sandstein mit einem Stern im Bogenfeld; die Tür aus Eiche mit Klopfring. Daneben ein Schild in Schmiedeeisen mit Weihnachtsstern für das Turmcafé **Zum Stern**, nach dem Stern des Hauses Rainald *(Entwurf)*.
+**Zugang.** Ein Portal an der Südsüdostseite über **zwei** Stufen, daneben eine Rampe aus Kalkstein von **5 m** mit **6 %**; ein Vorhangbogen aus Sandstein mit einem Stern im Bogenfeld; die Tür aus Eiche mit Klopfring. Daneben ein Schild in Schmiedeeisen mit Weihnachtsstern für das Turmcafé **Zum Stern**, nach dem Stern des Hauses Rainald.
 
 **Treppen und Aufzug.**
 - **Wendeltreppe:** in der Südsüdwestecke, Ø **2,4 m**, aus Sandstein, vom Erdgeschoss bis unter das Dach, rund **135** Stufen von **20 cm**. An jedem Podest eine Tür in die Ausstellung, die außerhalb der Öffnungszeiten geschlossen ist. So erreichen Cafégäste das Café auch ohne Eintrittskarte.
@@ -1212,7 +1212,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 
 **4. Obergeschoss, 17,5–21 m · Gebäck und Bräuche.** Station 12.
 - **Gebäckmodel:** an den Wänden Model für Spekulatius, Springerle und Lebkuchen.
-- **Vitrinen:** Lebkuchenherzen, Adventskalender und Adventskränze aus alter Zeit, Bräuche der Burg und der Stadt: der alte Stern des Hauses Rainald aus Eisen und Glas, der jeden Advent auf Wohnturm 6 leuchtete, bevor ein neuer kam; Schellen des ersten Schlittenzugs; Kranzbinden mit Stechpalme; die ersten Plakate des Weihnachtsmarkts *(Entwurf)*.
+- **Vitrinen:** Lebkuchenherzen, Adventskalender und Adventskränze aus alter Zeit, Bräuche der Burg und der Stadt: der alte Stern des Hauses Rainald aus Eisen und Glas, der jeden Advent auf Wohnturm 6 leuchtete, bevor ein neuer kam; Schellen des ersten Schlittenzugs; Kranzbinden mit Stechpalme; die ersten Plakate des Weihnachtsmarkts.
 - **Backtisch:** In der Mitte ein Backtisch, an dem Kinder im Advent Plätzchen ausstechen.
 - **Fenster:** **vier** Kreuzstockfenster.
 
@@ -1453,7 +1453,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 | Raum | Erhalten | Einrichtung (um 1996–2001) |
 |---|---|---|
 | Schlafzimmer der Burgherren | Dachstuhl aus Eiche, Dielen | ein Doppelbett aus Eiche mit hohem Kopfteil, ein Kleiderschrank, eine Kommode, ein Sessel; ein Bad (modern) |
-| **zwei** Zimmer | Dachstuhl, Dielen | Betten, Schränke und Schreibtische, eines für Bethan, eines für Ieuan und Gäste der Familie *(Entwurf)* |
+| **zwei** Zimmer | Dachstuhl, Dielen | Betten, Schränke und Schreibtische, eines für Bethan, eines für Ieuan und Gäste der Familie |
 | Bad | | modern |
 | Gang | Tür aus Eiche am Nordnordostgiebel | Gang zu Wohnturm 6, mit Schlüssel verschlossen |
 

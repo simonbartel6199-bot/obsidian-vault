@@ -18,7 +18,7 @@ Schlittenzug (ohne Schnee Kutsche)
 - Rahmen: an den Adventssonntagen nachmittags
 - Ort: Burg, Burgweg
 - Ausrichter: Stiftung der Burgherren
-- Vitrinen: Lebkuchenherzen, Adventskalender und Adventskränze aus alter Zeit, Bräuche der Burg und der Stadt: der alte Stern des Hauses Rainald aus Eisen und Glas, der jeden Advent auf Wohnturm 6 leuchtete, bevor ein neuer kam; Schellen des ersten Schlittenzugs; Kranzbinden mit Stechpalme; die ersten Plakate des Weihnachtsmarkts .
+- Vitrinen: Lebkuchenherzen, Adventskalender und Adventskränze aus alter Zeit, Bräuche der Burg und der Stadt: der alte Stern des Hauses Rainald aus Eisen und Glas, der jeden Advent auf Wohnturm 6 leuchtete, bevor ein neuer kam; Schellen des ersten Schlittenzugs; Kranzbinden mit Stechpalme; die ersten Plakate des Weihnachtsmarkts.
 - Pferdepfleger Ruaridh Munro versorgt sie und fährt an den Adventssonntagen den Schlittenzug.
 - An den vier Adventssonntagen fährt nachmittags ein Schlittenzug mit Schellengeläut, Fackeln und Pelzdecken vom Vorburghof den Burgweg hinab und wieder hinauf; liegt kein Schnee, fährt die Kutsche mit Fackeln und Pelzdecken.
 - Schlittenzug: an den Adventssonntagen (4.4).
