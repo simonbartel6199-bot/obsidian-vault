@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, ereignis, entwurf]
 Unglück an der Seilbahn: Eine Gondel stürzt ab, sechs Tote
 
 ## Stichworte
-- Januar 1994 , reißt an der Seilbahn bei Sturm ein Tragseil aus seiner Verankerung.
+- Januar 1994, reißt an der Seilbahn bei Sturm ein Tragseil aus seiner Verankerung.
 - Sechs Menschen sterben, unter ihnen der Gondelbegleiter Colm Ó Maolagáin, der seit dreißig Jahren mit der Bahn fuhr.
 - Die Seilbahn steht zwei Jahre still und wird danach nach den neuesten Regeln erneuert.
 

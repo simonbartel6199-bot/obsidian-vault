@@ -85,7 +85,7 @@
 
 **1988 · Die erste Leiterin.** **Olwyn Meredith**, Krankenschwester im Krankenhaus und seit zwanzig Jahren dabei, wird die erste Frau an der Spitze der Bergwacht. Sie führt die Ausbildung in Erster Hilfe am Berg ein, die bis heute jede Anwärterin und jeder Anwärter macht.
 
-**1994 · Das Unglück an der Seilbahn.** Am Sonntag, dem 16. Januar *(Entwurf)*, reißt bei Sturm ein Tragseil, eine Gondel stürzt ab, sechs Menschen sterben, unter ihnen der Gondelbegleiter Colm Ó Maolagáin. Die zweite Gondel hängt mit vierzehn Gästen über dem Wald. **Fiachra McEwan** steigt nachts über das Seil zu ihr hinaus und seilt die Gäste einzeln ab; unten nimmt **Owyn Phillips** jeden in Empfang und bringt ihn zur Straße, bis zum Morgen. Seitdem übt die Bergwacht die Bergung aus der Bahn jedes Jahr vor der Wintersaison.
+**1994 · Das Unglück an der Seilbahn.** Am Sonntag, dem 16. Januar, reißt bei Sturm ein Tragseil, eine Gondel stürzt ab, sechs Menschen sterben, unter ihnen der Gondelbegleiter Colm Ó Maolagáin. Die zweite Gondel hängt mit vierzehn Gästen über dem Wald. **Fiachra McEwan** steigt nachts über das Seil zu ihr hinaus und seilt die Gäste einzeln ab; unten nimmt **Owyn Phillips** jeden in Empfang und bringt ihn zur Straße, bis zum Morgen. Seitdem übt die Bergwacht die Bergung aus der Bahn jedes Jahr vor der Wintersaison.
 
 > **Was das bedeutet:** Die Bergwacht trägt seit 1994 die Toten der Seilbahn mit. Die Tafel an der Talstation hängt neben ihrer Wache.
 
@@ -446,7 +446,7 @@ Wer alle fünf Prüfungen bestanden hat, wird bei der Jahresversammlung im Novem
 | Wann | Was |
 |---|---|
 | **Letzter Sonntag im Januar** | Gedenken an den Lawinenwinter 1951 in der Wache; die Namen der Retter von 1951 werden vorgelesen, danach geht die Bergwacht zur Sturmkappenhütte |
-| **16. Januar** *(Entwurf)* | Die Bergwacht steht mit den Angehörigen und der Seilbahn an der Tafel an der Talstation; die Seilbahn fährt an diesem Tag erst nach der Stille |
+| **16. Januar** | Die Bergwacht steht mit den Angehörigen und der Seilbahn an der Tafel an der Talstation; die Seilbahn fährt an diesem Tag erst nach der Stille |
 | **Nach einem Tod im Einsatzgebiet** | die Glocke (Kapitel 10) |
 
 ### Weihnachtsfeier

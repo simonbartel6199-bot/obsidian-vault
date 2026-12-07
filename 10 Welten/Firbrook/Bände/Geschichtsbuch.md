@@ -753,7 +753,7 @@ Siebzig Jahre lang hat sich in der Stadt kaum jemand an das Bergwerk über dem M
 
 ### Das Unglück an der Seilbahn (1994)
 
-Am Sonntag, dem 16. Januar 1994 *(Entwurf)*, reißt an der Seilbahn bei Sturm ein Tragseil aus seiner Verankerung. Eine Gondel stürzt ab. Sechs Menschen sterben, unter ihnen der Gondelbegleiter **Colm Ó Maolagáin**, der seit dreißig Jahren mit der Bahn fuhr. Die Seilbahn steht zwei Jahre still und wird danach nach den neuesten Regeln erneuert.
+Am Sonntag, dem 16. Januar 1994, reißt an der Seilbahn bei Sturm ein Tragseil aus seiner Verankerung. Eine Gondel stürzt ab. Sechs Menschen sterben, unter ihnen der Gondelbegleiter **Colm Ó Maolagáin**, der seit dreißig Jahren mit der Bahn fuhr. Die Seilbahn steht zwei Jahre still und wird danach nach den neuesten Regeln erneuert.
 
 ### Der Lawinenwinter (1999)
 
