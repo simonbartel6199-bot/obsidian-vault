@@ -201,7 +201,7 @@ Vier Hauptstraßen führen von den Stadttoren auf den Platz: die Untertorstraße
 | Zeit | Wer |
 |---|---|
 | **früh am Morgen** | an den Markttagen die Händler, die ab dem Morgengrauen rund um den Brunnen aufbauen; sonst die Straßenbahn, Lieferanten der Läden; sonntags die ersten Kirchgänger zum Gottesdienst |
-| **vormittags** | Markt mittwochs und samstags *(Entwurf)*; an den übrigen Tagen die Leute mit Wegen zum Bürgerbüro, zur Post an der Salzstraße und in die Läden, Gäste von der Tourist-Information |
+| **vormittags** | Markt an zwei Tagen der Woche *(Tage offen)*; an den übrigen Tagen die Leute mit Wegen zum Bürgerbüro, zur Post an der Salzstraße und in die Läden, Gäste von der Tourist-Information |
 | **mittags** | die Verwaltung aus Rathaus und Bürgerbüro, Schüler auf dem Heimweg; im Sommer sitzen alle auf dem Beckenrand |
 | **nachmittags** | Gäste, Stadtführungen, Hochzeitsgesellschaften vor dem Rathaus, Kinder am Brunnen |
 | **abends** | die Gasthäuser in den Giebelhäusern mit Tischen vor der Tür; nach dem Angelus der Kathedrale um 18 Uhr die Spaziergänger |

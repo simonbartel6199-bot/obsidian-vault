@@ -304,7 +304,7 @@
 
 - **Weihnachtsbaum auf dem Hauptplatz und Obelisk:** folgt später.
 - **Weihnachtsmärkte:** weitere Märkte folgen.
-- **Wochenmarkt auf dem Hauptplatz:** mittwochs und samstags rund um Grahams Brunnen (GF ST-09), ab 7 Uhr bis mittags *(Entwurf)*.
+- **Wochenmarkt auf dem Hauptplatz:** zweimal die Woche rund um Grahams Brunnen (GF ST-09); Tage und Zeiten fehlen.
 
 ---
 
