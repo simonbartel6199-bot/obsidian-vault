@@ -814,80 +814,80 @@ Die Wehren von Glenhaven, Neelville und Candlewick sind **eigene Wehren** mit ei
 
 ## 14 · Übungskalender
 
-**Zweck:** die Übungsdienste der Hauptwache und die gemeinsamen Dienste beider Wachen vom 7. Dezember 2026 bis 31. Dezember 2027, nach den Formeln in Kapitel 11. An Feiertagen ist keine Übung. Was geübt wird, steht in der Spalte Übung *(Entwurf)*. Wer die Übung leitet, ergibt sich aus dem Inhalt: wo es Fachleute gibt, leiten sie; sonst die Wehrleitung oder jemand mit Gruppenführerausbildung *(Entwurf)*.
+**Zweck:** die Übungsdienste der Hauptwache und die gemeinsamen Dienste beider Wachen vom 7. Dezember 2026 bis 31. Dezember 2027, nach den Formeln in Kapitel 11. An Feiertagen ist keine Übung. Was geübt wird, steht in der Spalte Übung. Wer die Übung leitet, ergibt sich aus dem Inhalt: wo es Fachleute gibt, leiten sie; sonst die Wehrleitung oder jemand mit Gruppenführerausbildung.
 
 | Datum | Tag | Dienst | Zeit | Ort | Übung |
 |---|---|---|---|---|---|
-| 08.12.2026 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Fahrzeugkunde 1: HLF 20 *(Entwurf)* |
-| 09.12.2026 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | Altstadt | Begehung Kathedrale, Rathaus, Bibliothek *(Entwurf)* |
-| 15.12.2026 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Theorie Gefahren der Einsatzstelle *(Entwurf)* |
-| 22.12.2026 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Gerätepflege und Jahresabschluss *(Entwurf)* |
-| 29.12.2026 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Fahrzeugkunde 2: DLK 23/12 *(Entwurf)* |
-| 05.01.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Jährliche Unterweisung und Übungsplan *(Entwurf)* |
-| 12.01.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Theorie Mehrgasmessgerät *(Entwurf)* |
-| 13.01.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | Passstraße, Lawinengalerie | Lawinen, mit Bergwacht und Fachberater Lawinen *(Entwurf)* |
-| 19.01.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | stehendes Gewässer im Tal | Eisrettung, mit Fachberater Eis und Wasserrettung *(Entwurf)* |
-| 26.01.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Fahrzeugkunde 3: RW-K *(Entwurf)* |
-| 02.02.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Atemschutzstrecke | Übungsgehen Atemschutzgeräteträger *(Entwurf)* |
-| 09.02.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Atemschutznotfall *(Entwurf)* |
-| 10.02.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | Schulzentrum | FwDV 3 und 10, Übung 1 *(Entwurf)* |
-| 16.02.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Theorie Schonender Patiententransport *(Entwurf)* |
-| 23.02.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Einsatzstellenhygiene *(Entwurf)* |
-| 02.03.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Fahrzeugkunde 4: WLF, WLF-Kran und Abrollbehälter *(Entwurf)* |
-| 09.03.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Gelände im Tal | Bewegungsfahrt 1 *(Entwurf)* |
-| 10.03.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | wechselnd | Begehung Krankenhaus, beide Pflegeheime, MVZ *(Entwurf)* |
-| 16.03.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Theorie TH Straßenbahnunfall, mit Fachberater Straßenbahn *(Entwurf)* |
-| 23.03.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Einsatztaktik Belüftung *(Entwurf)* |
-| 30.03.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Funk nach DV 810 *(Entwurf)* |
-| 06.04.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | TH Alternative Antriebe, mit Fachberaterin Alternative Antriebe *(Entwurf)* |
-| 13.04.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Absichern der Einsatzstelle *(Entwurf)* |
-| 14.04.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | Betriebshof der Straßenbahn | Praxis TH Straßenbahnunfall *(Entwurf)* |
-| 20.04.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Praxis TH VU 1 *(Entwurf)* |
-| 27.04.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | TH Überflutung (Schneeschmelze) *(Entwurf)* |
-| 04.05.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | FwDV 3 und 10, Übung 2 *(Entwurf)* |
-| 11.05.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | an der Firwater | Wasserentnahme aus offenem Gewässer *(Entwurf)* |
-| 12.05.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | wechselnd | Wasserversorgung über lange Wegstrecken *(Entwurf)* |
-| 18.05.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Schleifkorbtrage *(Entwurf)* |
-| 25.05.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Theorie TH Zugunglück, mit Fachberater Bahn *(Entwurf)* |
-| 01.06.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | an der Firwater | Wasserrettung *(Entwurf)* |
-| 08.06.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Gelände im Tal | Bewegungsfahrt 2 *(Entwurf)* |
-| 09.06.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | Bahnhof | Praxis TH Zugunglück *(Entwurf)* |
-| 15.06.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Waldrand | Vegetationsbrand, mit Fachberater Forst und Wald *(Entwurf)* |
-| 22.06.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Schlauchturm | TH Höhen- und Tiefenrettung *(Entwurf)* |
-| 29.06.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Drehleiter *(Entwurf)* |
-| 06.07.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Praxis TH VU 2 *(Entwurf)* |
-| 13.07.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Rennstrecke | Begehung Rennstrecke: Hotel, Clubhaus, Boxen *(Entwurf)* |
-| 14.07.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | Heizkraftwerk | Begehung Heizkraftwerk *(Entwurf)* |
-| 20.07.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | FwDV 3 Schaum *(Entwurf)* |
-| 27.07.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Erste Hilfe und Reanimation *(Entwurf)* |
-| 03.08.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Brandbekämpfung *(Entwurf)* |
-| 10.08.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Atemschutzstrecke | Atemschutz-Belastungsübung *(Entwurf)* |
-| 11.08.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | Burg | FwDV 3 und 10, Übung 3 *(Entwurf)* |
-| 17.08.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | TH Rüstwagen Kran *(Entwurf)* |
-| 24.08.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | wechselnd | Begehung Arena, Stadion, Hallenbad *(Entwurf)* |
-| 31.08.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Spezielle Einsatztaktik *(Entwurf)* |
-| 07.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | GAMS und Grundlagen Gefahrstoffeinsatz *(Entwurf)* |
-| 08.09.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | wechselnd | Begehung Kloster mit Hochschule, Roter Turm, Schulzentrum *(Entwurf)* |
-| 14.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Vorbereitung Jahreshauptübung *(Entwurf)* |
+| 08.12.2026 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Fahrzeugkunde 1: HLF 20 |
+| 09.12.2026 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | Altstadt | Begehung Kathedrale, Rathaus, Bibliothek |
+| 15.12.2026 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Theorie Gefahren der Einsatzstelle |
+| 22.12.2026 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Gerätepflege und Jahresabschluss |
+| 29.12.2026 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Fahrzeugkunde 2: DLK 23/12 |
+| 05.01.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Jährliche Unterweisung und Übungsplan |
+| 12.01.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Theorie Mehrgasmessgerät |
+| 13.01.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | Passstraße, Lawinengalerie | Lawinen, mit Bergwacht und Fachberater Lawinen |
+| 19.01.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | stehendes Gewässer im Tal | Eisrettung, mit Fachberater Eis und Wasserrettung |
+| 26.01.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Fahrzeugkunde 3: RW-K |
+| 02.02.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Atemschutzstrecke | Übungsgehen Atemschutzgeräteträger |
+| 09.02.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Atemschutznotfall |
+| 10.02.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | Schulzentrum | FwDV 3 und 10, Übung 1 |
+| 16.02.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Theorie Schonender Patiententransport |
+| 23.02.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Einsatzstellenhygiene |
+| 02.03.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Fahrzeugkunde 4: WLF, WLF-Kran und Abrollbehälter |
+| 09.03.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Gelände im Tal | Bewegungsfahrt 1 |
+| 10.03.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | wechselnd | Begehung Krankenhaus, beide Pflegeheime, MVZ |
+| 16.03.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Theorie TH Straßenbahnunfall, mit Fachberater Straßenbahn |
+| 23.03.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Einsatztaktik Belüftung |
+| 30.03.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Funk nach DV 810 |
+| 06.04.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | TH Alternative Antriebe, mit Fachberaterin Alternative Antriebe |
+| 13.04.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Absichern der Einsatzstelle |
+| 14.04.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | Betriebshof der Straßenbahn | Praxis TH Straßenbahnunfall |
+| 20.04.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Praxis TH VU 1 |
+| 27.04.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | TH Überflutung (Schneeschmelze) |
+| 04.05.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | FwDV 3 und 10, Übung 2 |
+| 11.05.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | an der Firwater | Wasserentnahme aus offenem Gewässer |
+| 12.05.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | wechselnd | Wasserversorgung über lange Wegstrecken |
+| 18.05.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Schleifkorbtrage |
+| 25.05.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Theorie TH Zugunglück, mit Fachberater Bahn |
+| 01.06.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | an der Firwater | Wasserrettung |
+| 08.06.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Gelände im Tal | Bewegungsfahrt 2 |
+| 09.06.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | Bahnhof | Praxis TH Zugunglück |
+| 15.06.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Waldrand | Vegetationsbrand, mit Fachberater Forst und Wald |
+| 22.06.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Schlauchturm | TH Höhen- und Tiefenrettung |
+| 29.06.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Drehleiter |
+| 06.07.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Praxis TH VU 2 |
+| 13.07.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Rennstrecke | Begehung Rennstrecke: Hotel, Clubhaus, Boxen |
+| 14.07.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | Heizkraftwerk | Begehung Heizkraftwerk |
+| 20.07.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | FwDV 3 Schaum |
+| 27.07.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Erste Hilfe und Reanimation |
+| 03.08.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Brandbekämpfung |
+| 10.08.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Atemschutzstrecke | Atemschutz-Belastungsübung |
+| 11.08.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | Burg | FwDV 3 und 10, Übung 3 |
+| 17.08.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | TH Rüstwagen Kran |
+| 24.08.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | wechselnd | Begehung Arena, Stadion, Hallenbad |
+| 31.08.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Spezielle Einsatztaktik |
+| 07.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | GAMS und Grundlagen Gefahrstoffeinsatz |
+| 08.09.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | wechselnd | Begehung Kloster mit Hochschule, Roter Turm, Schulzentrum |
+| 14.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Vorbereitung Jahreshauptübung |
 | 18.09.2027 | Samstag | Jahreshauptübung | 14:00 | wechselndes Objekt | *(offen)* |
-| 21.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Nachbesprechung Jahreshauptübung *(Entwurf)* |
-| 28.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Fahrzeugkunde 5: GW-L und GW-Boot *(Entwurf)* |
-| 05.10.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Gelände im Tal | Bewegungsfahrt 3 *(Entwurf)* |
-| 12.10.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Solaranlagen und Batteriespeicher, mit Fachberater *(Entwurf)* |
-| 13.10.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | Fachwerkgassen | FwDV 3 und 10, Übung 4 *(Entwurf)* |
-| 19.10.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Schornsteinbrand und Brand im Fachwerk *(Entwurf)* |
-| 26.10.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | wechselnd | Begehung Hotels der Altstadt, Grand Hôtel, Kurhotel *(Entwurf)* |
-| 02.11.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Ausleuchten der Einsatzstelle *(Entwurf)* |
-| 09.11.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Fahren im Winter: Schneeketten, Steigungen *(Entwurf)* |
-| 10.11.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | wechselnd | Begehung Weihnachtsmarkt im Aufbau, Talstation Seilbahn, Bahnhof *(Entwurf)* |
-| 16.11.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Fahrzeugkunde 6: TLF 20/40 und LF 20 KatS *(Entwurf)* |
-| 23.11.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Gelände im Tal | Bewegungsfahrt 4 *(Entwurf)* |
-| 30.11.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Brandmeldeanlage, Feuerwehr-Informationszentrale und Schlüsseldepot *(Entwurf)* |
-| 07.12.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Kulturgutrettung, mit Fachberater Denkmal und Kulturgut *(Entwurf)* |
-| 08.12.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | Candlewick | Begehung Candlewick: Hotel mit Saloon-Bar, Altes Bergwerk *(Entwurf)* |
-| 14.12.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Knoten, Stiche und Leinen *(Entwurf)* |
-| 21.12.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Gerätepflege und Jahresabschluss *(Entwurf)* |
-| 28.12.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Wiederholung nach Wunsch der Mannschaft *(Entwurf)* |
+| 21.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Nachbesprechung Jahreshauptübung |
+| 28.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Fahrzeugkunde 5: GW-L und GW-Boot |
+| 05.10.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Gelände im Tal | Bewegungsfahrt 3 |
+| 12.10.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Solaranlagen und Batteriespeicher, mit Fachberater |
+| 13.10.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | Fachwerkgassen | FwDV 3 und 10, Übung 4 |
+| 19.10.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Schornsteinbrand und Brand im Fachwerk |
+| 26.10.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | wechselnd | Begehung Hotels der Altstadt, Grand Hôtel, Kurhotel |
+| 02.11.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Ausleuchten der Einsatzstelle |
+| 09.11.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Fahren im Winter: Schneeketten, Steigungen |
+| 10.11.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | wechselnd | Begehung Weihnachtsmarkt im Aufbau, Talstation Seilbahn, Bahnhof |
+| 16.11.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Fahrzeugkunde 6: TLF 20/40 und LF 20 KatS |
+| 23.11.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Gelände im Tal | Bewegungsfahrt 4 |
+| 30.11.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Brandmeldeanlage, Feuerwehr-Informationszentrale und Schlüsseldepot |
+| 07.12.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Kulturgutrettung, mit Fachberater Denkmal und Kulturgut |
+| 08.12.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | Candlewick | Begehung Candlewick: Hotel mit Saloon-Bar, Altes Bergwerk |
+| 14.12.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Knoten, Stiche und Leinen |
+| 21.12.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Gerätepflege und Jahresabschluss |
+| 28.12.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Wiederholung nach Wunsch der Mannschaft |
 
 ## Anhang · Grafikquellen
 
