@@ -1,4 +1,4 @@
-# Organisationsband Bergwacht Firbrook *(Entwurf)*
+# Organisationsband Bergwacht Firbrook
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -505,7 +505,7 @@ Helm mit Stirnlampe, Klettergurt mit Karabinern, Lawinenverschütteten-Suchgerä
 
 ---
 
-## 13 · Verhältnis zu anderen Organisationen *(Entwurf)*
+## 13 · Verhältnis zu anderen Organisationen
 
 > **Zuschnitt.** Die Bergwacht ist klein und arbeitet fast nie allein. Unten übergibt sie an den Rettungsdienst, oben arbeitet sie mit der Seilbahn, im Park mit den Rangern.
 
