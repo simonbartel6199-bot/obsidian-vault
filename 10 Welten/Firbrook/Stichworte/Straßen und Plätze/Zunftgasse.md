@@ -30,7 +30,7 @@ von der Südwestecke des Platzes nach Südwesten, ca. 400 m
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#In den Gassen]]
 - [[Organisationsband_Feuerwehr]]
-  - [[Organisationsband_Feuerwehr#Abnahme des Weihnachtsmarkts]]
+  - [[Organisationsband_Feuerwehr#Abnahme des Weihnachtsmarkts (Entwurf: Begleitung durch Gruppenführer)]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Im Jahreslauf]]
 - [[Terminregister]]

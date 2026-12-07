@@ -581,13 +581,13 @@ Die Stadtwehr ist so ausgestattet, dass sie auch große Lagen allein bewältigt.
 | Bereich | Objekte |
 |---|---|
 | Gesundheit | Krankenhaus · beide Pflegeheime · Medizinisches Versorgungszentrum |
-| Kirche und Kultur | Kathedrale · Kloster mit Hochschule · Burg · Roter Turm *(Entwurf)* · Bibliothek · Feldkirche im Osten · Kirche im Norden *(Entwurf)* |
+| Kirche und Kultur | Kathedrale · Kloster mit Hochschule · Burg · Roter Turm · Bibliothek · Feldkirche im Osten · Kirche im Norden |
 | Versammlung | Arena · Stadion · Hallenbad · Rathaus |
-| Kur und Verwaltung *(Entwurf)* | Kurhaus · Kurhotel · Stadtverwaltung mit dem Archiv der Stadt |
-| Verkehr und Technik | Bahnhof mit Kuppelhalle *(Entwurf)* · Heizkraftwerk · Talstation der Seilbahn |
+| Kur und Verwaltung | Kurhaus · Kurhotel · Stadtverwaltung mit dem Archiv der Stadt |
+| Verkehr und Technik | Bahnhof mit Kuppelhalle · Heizkraftwerk · Talstation der Seilbahn |
 | Rennstrecke | Hotel · Clubhaus · Boxen |
 | Bildung | Schulzentrum |
-| Beherbergung | Hotels der Altstadt, vor allem die Hotels am Markt *(Entwurf)* · Hotel in Candlewick |
+| Beherbergung | Hotels der Altstadt, vor allem die Hotels am Markt · Hotel in Candlewick |
 
 ---
 
@@ -811,7 +811,7 @@ Die Wehren von Glenhaven, Neelville und Candlewick sind **eigene Wehren** mit ei
 
 **Alle Brandsicherheitswachen stellt die Wehr** — an Rennstrecke, Arena, Stadion, Heizkraftwerk und bei Veranstaltungen in der Stadt; eine eigene Werk- oder Betriebsfeuerwehr gibt es nicht.
 
-### Abnahme des Weihnachtsmarkts *(Entwurf)*
+### Abnahme des Weihnachtsmarkts *(Entwurf: Begleitung durch Gruppenführer)*
 
 **Der Weihnachtsmarkt bekommt keine Brandsicherheitswache, sondern eine Abnahme.** Am Tag vor der Eröffnung gehen die Wehrleitung, ein Gruppenführer mit der Ausbildung im vorbeugenden Brandschutz (Kapitel 7) und Amt 32 mit dem Veranstalter (Amt 80) über den Markt auf dem Hauptplatz, in Zunftgasse und Isobelgasse bis zum Litumaraplatz, danach über den Markt im Fahrerlager der Rennstrecke. Geprüft wird:
 
