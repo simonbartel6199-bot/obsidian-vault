@@ -39,6 +39,8 @@ Baujahre 1938, erneuert 1994–1996 · Pendelbahn mit Stationen im Rustikalstil 
   - [[Gebaeudefuehrer#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#SC Firbrook]]
+- [[Organisationsband_Bergwacht]]
+  - [[Organisationsband_Bergwacht#1 · Überblick, Träger und Finanzierung]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Sport und Freizeit]]
   - [[Stadtbuch#Im Gebirge]]

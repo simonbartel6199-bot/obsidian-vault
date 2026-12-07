@@ -43,6 +43,8 @@ Der Nationalpark umfasst ca. 407 km², das ganze Gebirge außerhalb der Gemeinde
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#Der Nationalpark (1984)]]
+- [[Organisationsband_Bergwacht]]
+  - [[Organisationsband_Bergwacht#1 · Überblick, Träger und Finanzierung]]
 - [[Organisationsband_Stadtverwaltung]]
   - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Stadtverwaltung#Gliederung]]

@@ -125,6 +125,8 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - [[Buch_der_Menschen_Doerfer]]
   - [[Buch_der_Menschen_Doerfer#Hintergassen]]
   - [[Buch_der_Menschen_Doerfer#Gassen]]
+- [[Organisationsband_Bergwacht]]
+  - [[Organisationsband_Bergwacht#1 · Überblick, Träger und Finanzierung]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]
   - [[Organisationsband_Feuerwehr#Quereinstieg]]

@@ -4,9 +4,9 @@ dokumentart: abgeleitet
 id: FB-P-00170
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00170"]
-zeit: "1952–1953 (Jahreszahlen in den Fundstellen)"
+zeit: "1951–1953 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Rory MacAskill
@@ -19,6 +19,8 @@ Der Bergführer Rory MacAskill zieht mit Freiwilligen, Sonden und Schaufeln von 
 ## Stichworte
 - 1952–1953 · Nach dem Lawinenwinter: Rory MacAskill und die neue Bergwacht bauen zwei Schutzhütten aus Stein mit Winterraum, damit niemand mehr im Sturm draußen bleiben muss: die Sturmkappenhütte im Westen und die Morgenfeuerhütte im Osten.
 - Der Bergführer Rory MacAskill zieht mit Freiwilligen, Sonden und Schaufeln von Hang zu Hang und holt in diesem Winter dreiundzwanzig Menschen lebend aus dem Schnee.
+- Zuschnitt. Die Bergwacht ist ein eigener Verein, 1951 im Lawinenwinter von Rory MacAskill gegründet, und vom Land mit dem Bergrettungsdienst im Tal beauftragt.
+- 1951, im Lawinenwinter, durch den Bergführer Rory MacAskill
 
 ## Verbunden mit
 - [[Bergwacht]] · [[Sturmkappenhütte (Gebirge)]] · [[Morgenfeuerhütte (Gebirge)]]
@@ -26,3 +28,4 @@ Der Bergführer Rory MacAskill zieht mit Freiwilligen, Sonden und Schaufeln von 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-52 · Schutzhütten · E]]
 - [[Geschichtsbuch#Der Lawinenwinter (1951)]]
+- [[Organisationsband_Bergwacht#1 · Überblick, Träger und Finanzierung]]

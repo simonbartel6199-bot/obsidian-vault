@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1173,
+ "naechste": 1174,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -1699,7 +1699,7 @@
    "name": "Rory MacAskill",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Rory MacAskill.md",
    "geburtsjahr": null,
-   "zeit": "1952–1953 (Jahreszahlen in den Fundstellen)",
+   "zeit": "1951–1953 (Jahreszahlen in den Fundstellen)",
    "rolle": "Der Bergführer Rory MacAskill zieht mit Freiwilligen, Sonden und Schaufeln von Hang zu Hang und holt in diesem Winter dr",
    "status": "aktiv",
    "seit": "2026-12-03"
@@ -11733,6 +11733,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Hausmeister der Grundschule Gartenfeld Nord; Im Wohngebiet am Rand"
+  },
+  {
+   "id": "FB-P-01173",
+   "seit": "2026-12-07",
+   "name": "Tristram Chisholm",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Tristram Chisholm.md",
+   "geburtsjahr": 1978,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Leitung; Bereitschaftsleiter"
   }
  ],
  "weltjahr": 2026,

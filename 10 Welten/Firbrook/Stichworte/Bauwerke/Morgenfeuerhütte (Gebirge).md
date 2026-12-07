@@ -28,3 +28,5 @@ Schutzhütte (Kategorie I) · Südosten am Blattrand, unter *Teine na Camhanaich
   - [[Ortsnamenregister#6 · Hütten]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-52 · Schutzhütten · E]]
+- [[Organisationsband_Bergwacht]]
+  - [[Organisationsband_Bergwacht#1 · Überblick, Träger und Finanzierung]]

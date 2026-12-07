@@ -134,6 +134,7 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
 - [[Terminregister]]
   - [[Terminregister#Frühling]]
   - [[Terminregister#3 · Ohne Rahmen]]
+  - [[Terminregister#Aus Organisationsband Polizei · 2026-12-07]]
 - [[Themenband_Behoerden]]
   - [[Themenband_Behoerden#1 · Überblick]]
   - [[Themenband_Behoerden#2 · Die Leitstelle]]
