@@ -24,7 +24,7 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
 - Alastair MacGlashan, der Leiter der Bergwacht, versorgt es mit seinen Leuten zu Fuß und mit dem Hubschrauber mit Brot, Medikamenten und Heizöl
 
 ## Verbunden mit
-- [[Rory MacAskill]] · [[Alastair MacGlashan]] · [[Rettungsdienst der Stadt]] · [[Freiwillige Feuerwehr der Stadt]] · [[Glenhaven]] · [[Gebirge]] · [[Seumas Gunn]] · [[Martial Champagne]] · [[Tristram Chisholm]] · [[Sturmkappenhütte (Gebirge)]] · [[Morgenfeuerhütte (Gebirge)]]
+- [[Rory MacAskill]] · [[Alastair MacGlashan]] · [[Rettungsdienst der Stadt]] · [[Freiwillige Feuerwehr der Stadt]] · [[Glenhaven]] · [[Gebirge]] · [[Seumas Gunn]] · [[Olwyn Meredith]] · [[Allison Gwilliam]] · [[Martial Champagne]] · [[Tristram Chisholm]] · [[Sturmkappenhütte (Gebirge)]] · [[Morgenfeuerhütte (Gebirge)]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

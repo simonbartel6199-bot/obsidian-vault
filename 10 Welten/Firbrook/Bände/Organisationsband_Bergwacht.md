@@ -31,7 +31,7 @@
 
 ---
 
-## 2 · Geschichte *(Entwurf)*
+## 2 · Geschichte
 
 > **Zuschnitt.** Die Bergwacht ist 1951 gegründet worden, aber gerettet wurde im Gebirge schon, seit Menschen über die Pässe gehen. Ihre Vorgänger sind die Brüder des Hospizes am Salzpass, die Säumer, die Hirten und die Bergführer des Tals.
 

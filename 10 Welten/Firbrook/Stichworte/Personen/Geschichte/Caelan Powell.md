@@ -1,0 +1,26 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01185
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01185"]
+zeit:
+organisation: []
+quelle: ["Organisationsband_Bergwacht"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Caelan Powell
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Den Stein setzt der Maurer Caelan Powell, der jeden Sack Kalk selbst hinaufträgt.
+
+## Stichworte
+- Den Stein setzt der Maurer Caelan Powell, der jeden Sack Kalk selbst hinaufträgt.
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Organisationsband_Bergwacht#1951 bis 1983 · Die Gründung]]

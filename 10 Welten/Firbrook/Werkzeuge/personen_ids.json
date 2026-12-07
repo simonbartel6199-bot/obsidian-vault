@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1174,
+ "naechste": 1191,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -11743,6 +11743,176 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Leitung; Bereitschaftsleiter"
+  },
+  {
+   "id": "FB-P-01174",
+   "seit": "2026-12-07",
+   "name": "Säumerin Ríona",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Säumerin Ríona.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bruder Brendan gräbt die ganze Nacht und holt elf Menschen lebend heraus, als Erste die Säumerin Ríona, die danach an se"
+  },
+  {
+   "id": "FB-P-01175",
+   "seit": "2026-12-07",
+   "name": "Bruder Daithí",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Bruder Daithí.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bruder Daithí geht mit zwei Maultieren zwischen den Fronten hinauf und trägt die Verwundeten beider Seiten ins Hospiz, o"
+  },
+  {
+   "id": "FB-P-01176",
+   "seit": "2026-12-07",
+   "name": "Naoise Fitzgerald",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Naoise Fitzgerald.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Der Säumer Naoise Fitzgerald und seine Schwester Méabh bringen im März Korn auf Schneeschuhen über den Salzpass, mit Säc"
+  },
+  {
+   "id": "FB-P-01177",
+   "seit": "2026-12-07",
+   "name": "Hirtin Laoise",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Hirtin Laoise.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Die Hirtin Laoise hört am Abend das Knacken im Fels und treibt Kinder und Vieh auf die Gegenseite; der Köhler Rian gräbt"
+  },
+  {
+   "id": "FB-P-01178",
+   "seit": "2026-12-07",
+   "name": "Köhler Rian",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Köhler Rian.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Die Hirtin Laoise hört am Abend das Knacken im Fels und treibt Kinder und Vieh auf die Gegenseite; der Köhler Rian gräbt"
+  },
+  {
+   "id": "FB-P-01179",
+   "seit": "2026-12-07",
+   "name": "Bruder Diarmuid",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Bruder Diarmuid.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bruder Diarmuid hält dort zwei große Hunde, Barra und Cù, die Verschüttete im Schnee finden."
+  },
+  {
+   "id": "FB-P-01180",
+   "seit": "2026-12-07",
+   "name": "Setanta Howell",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Setanta Howell.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Der Bergführer Setanta Howell seilt sich mit zwei Säumern ab und zieht den Fahrer an einem Pferdegeschirr herauf."
+  },
+  {
+   "id": "FB-P-01181",
+   "seit": "2026-12-07",
+   "name": "Rian Edwards",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Rian Edwards.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Mhairi Galbraith baut mit Rian Edwards und Freunden die Hütte am Karsee und führt Gäste auf den Gletscher."
+  },
+  {
+   "id": "FB-P-01182",
+   "seit": "2026-12-07",
+   "name": "Donalda Murray",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Donalda Murray.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bei ihm sind Donalda Murray, Bäuerin aus dem Kessel, die mit der Sonde jeden Hang ihres Hofs kennt, und Ian Gordon, Holz"
+  },
+  {
+   "id": "FB-P-01183",
+   "seit": "2026-12-07",
+   "name": "Ian Gordon",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Ian Gordon.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bei ihm sind Donalda Murray, Bäuerin aus dem Kessel, die mit der Sonde jeden Hang ihres Hofs kennt, und Ian Gordon, Holz"
+  },
+  {
+   "id": "FB-P-01184",
+   "seit": "2026-12-07",
+   "name": "Myrddin Lewis",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Myrddin Lewis.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bei ihm sind Donalda Murray, Bäuerin aus dem Kessel, die mit der Sonde jeden Hang ihres Hofs kennt, und Ian Gordon, Holz"
+  },
+  {
+   "id": "FB-P-01185",
+   "seit": "2026-12-07",
+   "name": "Caelan Powell",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Caelan Powell.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Den Stein setzt der Maurer Caelan Powell, der jeden Sack Kalk selbst hinaufträgt."
+  },
+  {
+   "id": "FB-P-01186",
+   "seit": "2026-12-07",
+   "name": "Glynn Watkins",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Glynn Watkins.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Glynn Watkins, Skilehrer an der Talstation, richtet mit Alister Scott den ersten Pistendienst ein: zwei Mann mit einem A"
+  },
+  {
+   "id": "FB-P-01187",
+   "seit": "2026-12-07",
+   "name": "Alister Scott",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Alister Scott.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Glynn Watkins, Skilehrer an der Talstation, richtet mit Alister Scott den ersten Pistendienst ein: zwei Mann mit einem A"
+  },
+  {
+   "id": "FB-P-01188",
+   "seit": "2026-12-07",
+   "name": "Bruce Anderson",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Bruce Anderson.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bruce Anderson, Fernmelder bei der Post, baut auf der Bergstation einen Umsetzer, damit man vom Gletscher aus die Wache "
+  },
+  {
+   "id": "FB-P-01189",
+   "seit": "2026-12-07",
+   "name": "Allison Gwilliam",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Allison Gwilliam.md",
+   "geburtsjahr": null,
+   "zeit": "1975–1975 (Jahreszahlen in den Fundstellen)",
+   "status": "aktiv",
+   "rolle": "1975 · Die erste Bergführerin der Bergwacht. Allison Gwilliam legt als erste Frau im Tal die Prüfung als Bergführerin ab"
+  },
+  {
+   "id": "FB-P-01190",
+   "seit": "2026-12-07",
+   "name": "Olwyn Meredith",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Olwyn Meredith.md",
+   "geburtsjahr": null,
+   "zeit": "1988–1988 (Jahreszahlen in den Fundstellen)",
+   "status": "aktiv",
+   "rolle": "1988 · Die erste Leiterin. Olwyn Meredith, Krankenschwester im Krankenhaus und seit zwanzig Jahren dabei, wird die erste"
   }
  ],
  "weltjahr": 2026,

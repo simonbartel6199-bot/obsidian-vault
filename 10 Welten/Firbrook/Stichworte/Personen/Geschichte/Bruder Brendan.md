@@ -23,7 +23,7 @@ Bruder Brendan gräbt die ganze Nacht und holt elf Menschen lebend heraus.
 - Bruder Brendan gräbt die ganze Nacht und holt elf Menschen lebend heraus, als Erste die Säumerin Ríona, die danach an seiner Seite weitergräbt.
 
 ## Verbunden mit
-- 
+- [[Säumerin Ríona]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Die Lawine am Hospiz (1478)]]

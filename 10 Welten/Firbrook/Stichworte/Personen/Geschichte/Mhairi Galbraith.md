@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - Mhairi Galbraith baut mit Rian Edwards und Freunden die Hütte am Karsee und führt Gäste auf den Gletscher.
 
 ## Verbunden mit
-- [[Karseehütte (Gebirge)]]
+- [[Rian Edwards]] · [[Karseehütte (Gebirge)]]
 
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine#Bergsteigerverein Firbrook]]

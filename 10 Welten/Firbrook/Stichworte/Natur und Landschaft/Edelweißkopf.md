@@ -20,7 +20,7 @@ Gipfel, mit der Bergstation der Seilbahn · Nordosten, ca. 2.767 m
 - Lage: Nordosten, ca. 2.767 m
 
 ## Verbunden mit
-- [[Gebirge]] · [[Edelweißalm (Gebirge)]]
+- [[Gebirge]] · [[Bruder Diarmuid]] · [[Edelweißalm (Gebirge)]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
