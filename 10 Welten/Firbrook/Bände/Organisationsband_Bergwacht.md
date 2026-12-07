@@ -395,3 +395,34 @@ Im Gelände übergibt die Bergwacht die Patienten am nächsten befahrbaren Punkt
 | **September** | Übung Bergung aus der Seilbahn mit Feuerwehr und Rettungsdienst |
 | **Oktober** | große Übung im Gelände mit allen Fachgruppen; Eingangstest und Infoabend; Hüttenrunde mit Taran Humphreys |
 | **November** | Winterausbildung, Gerät prüfen, Jahresversammlung |
+
+---
+
+## 10 · Belastung und Nachsorge *(Entwurf)*
+
+> **Zuschnitt.** Die Bergwacht kommt oft spät: zu Verschütteten, zu Abgestürzten, zu Vermissten, die man erst im Frühjahr findet. Sie trägt das ehrenamtlich und geht am nächsten Morgen wieder zur Arbeit.
+
+### Was belastet
+
+| Belastung | Wie |
+|---|---|
+| **Tote am Berg** | Abgestürzte, Lawinenopfer; der Weg hinunter mit der Trage dauert Stunden |
+| **Suche ohne Fund** | Vermisste, die man nachts nicht findet; manche erst nach der Schneeschmelze |
+| **Kinder** | Pistenunfälle und verirrte Kinder im Nationalpark |
+| **Man kennt sich** | Patienten sind Nachbarn, Gäste der Pension, Kollegen von der Seilbahn |
+| **Die Erinnerung** | 1994 und 2013 sitzen bei den Älteren; Fiachra McEwan spricht nicht über die Nacht am Seil |
+| **Zwei Leben** | Einsatz in der Nacht, Arbeit am Morgen; Familie, die wartet |
+
+### Wer hilft
+
+| Hilfe | Wer | Wie |
+|---|---|---|
+| **Die Mannschaft** | alle, die dabei waren | Nachbesprechung in der Wache nach jedem schweren Einsatz, mit Tee und ohne Zeitdruck |
+| **Kollegiale Ansprechpartner** | Owyn Phillips und Virginie Archambault | rufen am Tag danach jeden an, der dabei war |
+| **Notfallseelsorge** | der Kreis von Diakon Barnabas Maguire | kommt zur Wache, auch zu den Angehörigen der Einsatzkräfte |
+| **Fachleute** | über das Krankenhaus | Gespräche bei einer Psychologin, wenn es nicht vergeht; der Verein zahlt |
+| **Pause** | Tristram Chisholm | wer es braucht, nimmt sich einen Winter vom Pistendienst; niemand fragt nach |
+
+### Die Glocke
+
+Im Vorraum der Wache hängt eine kleine Glocke aus dem Hospiz am Salzpass, 1952 bei den Trümmern gefunden. Wer von einem Einsatz kommt, bei dem jemand gestorben ist, läutet sie einmal, bevor er die Halle betritt. Nach einer Lawine mit Toten läutet die Bergwacht sie eine Nacht lang, im Wechsel, wie die Brüder damals.
