@@ -389,7 +389,7 @@ Die **Wache Nordwest** liegt mitten in Klosterbrunn am Aubry-Ring; sie erreicht 
 
 ### Gegenüber dem Krankenhaus
 
-- **Apotheke am Park** an der Ó-Ceallaigh-Straße, gemeinsam geführt von **Hannah Sutherland** und **Kiana Saleh**, 33, aus der Wehr; Hannah Sutherland, 36, hat die Nachtdienste von halb Klosterbrunn im Kopf und mischt noch Salben mit Steinöl. Werktags, nachts Notdienst im Wechsel.
+- **Apotheke am Park** an der Ó-Ceallaigh-Straße, gemeinsam geführt von **Hannah Sutherland** und **Kiana Saleh**, 33, aus der Wehr *(Entwurf)*; Hannah Sutherland, 36, hat die Nachtdienste von halb Klosterbrunn im Kopf und mischt noch Salben mit Steinöl. Werktags, nachts Notdienst im Wechsel.
 - **Blumen Pendleton**; **Kira Pendleton**, 29, bindet die Sträuße für die Besucher im Krankenhaus und die Kränze für den Friedhof, im Advent die Adventskränze für die Stationen. Ab 8 Uhr, sonntags vormittags.
 - **Café am Park**; **Harriet Moorhouse**, 34, backt Scones und Kuchen für Besucher, Pflegekräfte nach dem Nachtdienst und Studierende; im Fenster sieht man die Pavillons. Ab 7 Uhr, weil der Nachtdienst um sieben endet.
 
