@@ -620,3 +620,46 @@ Seit 2009 trägt die Polizei im Tal Blau; davor fuhr sie in Grün und Beige. Auf
 | **Die erste Streife am Ort** | führt an einer Unfallstelle, bis die Dienstgruppenleitung kommt |
 
 > **Was das bedeutet:** Wer im Tal einen Streifenwagen sieht, sieht Silber und Blau und hört im Funk die Stadtwache. Wer wissen will, wer führt, schaut auf die Schultern: drei silberne Sterne sind die Dienstgruppe, vier sind die Leiterin.
+
+---
+
+## 13 · Verhältnis zu anderen Organisationen *(Entwurf)*
+
+> **Zuschnitt.** Die Polizei ist die einzige Behörde des Landes mit eigenem Haus im Tal. Sie arbeitet mit allen, die im Tal Dienst tun, und braucht für fast jeden Schritt nach außen das Präsidium, das Gericht oder die Staatsanwaltschaft jenseits der Pässe.
+
+### Zusammenarbeit
+
+| Mit wem | Woran | Wie |
+|---|---|---|
+| **Präsidium** außerhalb des Tals | Personal, Fahrzeuge, Werkstatt, Lehrgänge, Gewahrsam, Hubschrauber, Bereitschaftspolizei für die großen Tage | täglich über Funk und Telefon; Josée Harrison fährt einmal im Monat zur Besprechung der Leitungen |
+| **Staatsanwaltschaft und Amtsgericht** außerhalb des Tals | Haftbefehle, Durchsuchungen, Vorführungen | die Kriminalpolizei fährt mit dem Gefangenentransport über die Bundesstraße |
+| **Stadtverwaltung, Amt 32** gegenüber an der Ategnatastraße | Ordnung und Verkehr: tags der Vollzugsdienst, nachts die Polizei; Sperrungen an den Pässen; Genehmigungen für Feste und Umzüge | über die Straße zu Fuß; Ross Buchanan war früher selbst Polizist |
+| **Jugendamt** | Kinderschutz, Hausbesuche, die zu zweit gemacht werden | Rufbereitschaft auf beiden Seiten |
+| **Feuerwehr** | Verkehrssicherung an Einsatzstellen: bis die Polizei kommt, sichert die Wehr ab, danach übernimmt die Streife den Posten | an der Einsatzstelle |
+| **Rettungsdienst** | Begleitung bei Einsätzen mit Gefahr für die Besatzung; Unfälle mit Verletzten | an der Einsatzstelle |
+| **Bergwacht** | vermisste Personen im Gebirge, Lawinen an den Pässen; die Lawinenausbildung der Q5-Besatzungen und des Außenpostens | gemeinsame Übung im Winter am Pass |
+| **Lawinenkommission** | Sperrung der Pässe; die Polizei sperrt an der Talseite mit | nach jeder Sitzung ein Anruf an die Wache |
+| **Stadtwerke, Bauhof** | Sperrungen bei Rohrbrüchen und Lawinen; die Zufahrt zur Ategnatastraße wird im Winter mit Krankenhaus und Wachen zuerst geräumt | über die Bereitschaft der Stadtwerke |
+| **Verkehrsbetriebe** | Unfälle mit der Straßenbahn, Sperrungen der Linien an Spieltagen und beim Weihnachtsmarkt | Absprache vor jedem großen Tag |
+| **Vereine der Arena und Veranstalter** | Heimspiele, Derby der Pässe, Rennwochenenden, Weihnachtsmarkt, Sonnenfeuer | Sicherheitsbesprechung vor jedem großen Tag im Saal der Wache |
+| **Notfallseelsorge** | Todesnachrichten, Nachsorge | Barnabas Maguire geht mit, wenn die Streife an eine Tür klopfen muss |
+
+### Überschneidungen
+
+**Amt 32 und Polizei** teilen sich den Verkehr: Falschparker und Lärm am Tag gehören dem Vollzugsdienst, in der Nacht der Polizei. Um Mitternacht nach einem Heimspiel stehen beide vor der Arena.
+
+**Feuerwehr und Polizei** sperren an derselben Stelle. Die Regel ist klar: Die Wehr sichert zuerst, die Streife übernimmt, und das Material holt die Wehr danach ab.
+
+### Wer wem aushilft
+
+- **Die Polizei hilft dem Tal:** mit Streifen an jedem großen Tag und mit den Q5 an den Pässen, wenn der Bauhof nicht hinaufkommt.
+- **Das Präsidium hilft der Polizei:** an den großen Tagen mit Bereitschaftspolizei, rund zweimal im Jahr; bei schweren Taten mit der Mordkommission.
+- **Die Bergwacht hilft der Polizei:** bei jeder Suche im Gebirge.
+
+### Reibung
+
+**Das Haus.** Das Amtshaus gehört der Stadt, das Land nutzt es. Die Stadt zahlt das Dach, das Land die Räume; die Uhr im Giebel und die blaue Laterne sind seit Jahren strittig. Die Stadt sagt, die Laterne gehöre zur Polizei; das Land sagt, die Uhr gehöre zur Stadt. Gerichtet werden beide von der Wache selbst: Die Laterne putzt sie am Laternentag, die Uhr zieht der Hausmeister der Stadtverwaltung auf, über die Straße.
+
+**Die Abschleppwagen.** Nach den Heimspielen in der Arena ruft der Vollzugsdienst bis Mitternacht den Abschleppdienst, danach die Polizei. Wer die Rechnung bekommt, wenn der Wagen um fünf vor zwölf bestellt und um fünf nach zwölf geladen wird, klären Amt 32 und die Führungsgruppe jede Saison neu.
+
+> **Was das bedeutet:** Die Polizei im Tal kommt mit allen aus, weil man sich über die Straße sieht. Gestritten wird über Geld und über Minuten, nie über den Einsatz.

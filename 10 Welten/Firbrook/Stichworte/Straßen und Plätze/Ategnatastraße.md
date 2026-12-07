@@ -74,7 +74,7 @@ Grenze zur Unterstadt, vom Nordtor an Stadtverwaltung, Friedhof und Stadion vorb
   - [[Organisationsband_Polizei#Der Weg zur Polizei]]
   - [[Organisationsband_Polizei#Die Jungen]]
   - [[Organisationsband_Polizei#Tag der offenen Tür der Polizeiinspektion]]
-  - … und 7 weitere Abschnitte
+  - … und 8 weitere Abschnitte
 - [[Organisationsband_Stadtverwaltung]]
   - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Stadtverwaltung#Stadtverwaltung (ST-62)]]

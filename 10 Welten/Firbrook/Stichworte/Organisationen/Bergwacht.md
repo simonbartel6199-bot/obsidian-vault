@@ -55,6 +55,8 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Organisationsband_Polizei#Wer was darf]]
   - [[Organisationsband_Polizei#Ausbildungswege]]
   - [[Organisationsband_Polizei#Vom Notruf zur Streife]]
+  - [[Organisationsband_Polizei#Zusammenarbeit]]
+  - [[Organisationsband_Polizei#Wer wem aushilft]]
 - [[Ortsband_Candlewick]]
   - [[Ortsband_Candlewick#Wer von auswärts kommt]]
 - [[Ortsband_Glenhaven]]
