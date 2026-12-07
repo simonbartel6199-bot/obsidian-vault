@@ -118,3 +118,36 @@
 | **Liftstationen** | an jedem Lift eine kleine Tal- und Bergstation mit einem Liftwärterhäuschen aus Rundholz, Fenster zur Spur, Ofen und Telefon zur Talstation |
 
 > **Was das bedeutet:** Wer an den Bergbahnen arbeitet, beginnt den Tag unten in der Talstation und verbringt ihn oben auf dem Berg; nur die Raupen schlafen oben.
+
+---
+
+## 5 · Ausstattung
+
+> **Zuschnitt.** Bahn, Kabinen und Stationen stehen im Themenband Nahverkehr (Kapitel 6) und im Gebäudeführer (ST-46). Hier steht, was die Bergbahnen sonst fahren und brauchen: Raupen für die Pisten, Schneemobile für den Berg und Wagen für den Weg dazwischen.
+
+**Pistenraupen.** Alle vier von Kässbohrer, rot lackiert mit cremefarbenem Band wie die Kabinen; sie stehen in der Garage an der Mittelstation (Kapitel 4).
+
+| Fahrzeug | Baujahr | Wofür |
+|---|---|---|
+| PistenBully 600 W, mit Seilwinde | 2021 | Gipfelabfahrt; die steilen Stücke nur an der Winde |
+| PistenBully 600 W, mit Seilwinde | 2016 | Talabfahrt, Reserve für die Gipfelabfahrt |
+| PistenBully 400 | 2023 | Pisten auf der Nord- und Südalm |
+| PistenBully 100 | 2012 | Übungshang, Rodelweg, Wege zwischen den Liften; im Sommer Transporte auf den Almen |
+
+**Schneemobile und Kleinfahrzeuge.**
+
+| Fahrzeug | Anzahl | Wofür |
+|---|---|---|
+| Schneemobil Ski-Doo Skandic | **3** | Liftpersonal und Werkstatt zwischen den Stationen, Störungen an den Liften |
+| Quad mit Raupenantrieb | **1** | im Frühjahr und Herbst, wenn für die Raupe zu wenig und für das Auto zu viel Schnee liegt |
+
+**Dienstfahrzeuge.**
+
+| Fahrzeug | Anzahl | Wofür |
+|---|---|---|
+| Toyota Hilux | **2** | Werkstatt und Pisten, über den Wirtschaftsweg zur Mittelstation |
+| VW Crafter 4Motion, Werkstattwagen | **1** | Revisionen und große Reparaturen an Stützen und Liften |
+
+**Funk und Technik.** Betriebsfunk zwischen Kabinen, Stationen, Liften und Raupen; die Leitwarte im Antriebsraum der Talstation sieht jede Kabine und jeden Lift. Wetterstationen mit Windmessern an Mittel- und Bergstation; ab einer festen Windstärke hält die Bahn, ohne Ausnahme (Kapitel 2). Für die Bergung aus der Kabine hält die Bergwacht das Gerät bereit (Organisationsband Bergwacht).
+
+> **Was das bedeutet:** Nachts, wenn die Stadt schläft, sieht man von unten nur die Lichter der Raupen am Berg; morgens ist der Berg glatt.

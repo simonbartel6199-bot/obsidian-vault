@@ -82,6 +82,7 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Organisationsband_Bergbahnen#Das Unglück (1994–1996)]]
   - [[Organisationsband_Bergbahnen#3 · Struktur]]
   - [[Organisationsband_Bergbahnen#4 · Standorte]]
+  - [[Organisationsband_Bergbahnen#5 · Ausstattung]]
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Bergwacht#2 · Geschichte]]
