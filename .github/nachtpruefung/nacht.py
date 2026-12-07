@@ -10,6 +10,9 @@ Werkzeuge (Kopien aus den Plugins, im Repo unter .github/nachtpruefung/werkzeuge
   konsistenz.py, verlinkung.py (Weltenpflege) · namen.py (Namenswerk) · fuhrpark/ (Fuhrparkprüfung) · kanon.py (Kanonstatus)
 Eigene Prüfungen: Summen im Zahlenregister, doppelte Termine im Terminregister, doppelte Personen im ID-Register,
 wörtlich doppelte Sätze in verschiedenen Bänden.
+Liest das Ausnahmenregister jeder Welt mit: Befunde, deren Kennzeichen (Funkrufname, Nummer, Name, Alias, typ,
+Satzanfang) oder Prüfungstitel dort in der Spalte Element steht – bei passendem Band in der Dokumentspalte –, gelten als
+gedeckt; sie stehen im Bericht in einem eigenen Abschnitt und zählen nicht als offen.
 Liest den Vault; schreibt nur den Bericht und .github/nachtpruefung/stand.json.
 """
 import argparse, collections, datetime as dt, hashlib, json, os, re, subprocess, sys, tempfile
@@ -156,16 +159,87 @@ def saetze_doppelt(baende):
     return [{'satz': s[:140] + '…', 'baende': sorted(b)} for s, b in sitz.items() if len(b) > 1]
 
 
+# ---------- Ausnahmenregister
+def ausnahmen(wp):
+    """Zeilen aller Ausnahmenregister einer Welt (Backup und Vorbildband ausgenommen)."""
+    rows = []
+    for root, dirs, files in os.walk(wp):
+        dirs[:] = [d for d in dirs if d != 'Backup' and not d.startswith('.')]
+        for f in sorted(files):
+            if not (f.startswith('Ausnahmenregister') and f.endswith('.md')):
+                continue
+            for z in lesen(os.path.join(root, f)).splitlines():
+                if not z.startswith('|') or re.match(r'^\|\s*:?-', z):
+                    continue
+                c = [x.strip() for x in z.strip().strip('|').split('|')]
+                if len(c) < 2 or c[0].lower() == 'element':
+                    continue
+                rows.append({'element': c[0], 'dokument': c[1], 'datum': c[-1] if len(c) > 4 else '',
+                             'docs': [norm(d) for d in re.findall(r'`([^`]+?)(?:\.md)?`', c[1])],
+                             'text': norm(c[0])})
+    return rows
+
+
+def norm(s):
+    s = str(s).lower().replace('.md', '')
+    s = re.sub(r'[*`„“"‚‘’\']', '', s)
+    return re.sub(r'\s+', ' ', s).strip()
+
+
+SCHLUESSEL = ('fahrzeug', 'funk', 'nummer', 'name', 'alias', 'typ', 'notiz', 'termin')
+
+
+def gedeckt_durch(item, titel, rows):
+    """Die Zeile des Ausnahmenregisters, die diesen Befund deckt, sonst None.
+    Gedeckt ist ein Befund, wenn das Element sein Kennzeichen (Funkrufname, Nummer,
+    Name, Alias, typ, Satzanfang) als ganzes Wort nennt oder den Titel der Prüfung, und die Dokumentspalte
+    (in Backticks) alle betroffenen Bände nennt bzw. gar keinen Band nennt. Steht beim Namen (vor) oder (nach),
+    muss auch die Art passen."""
+    if not rows:
+        return None
+    keys, docs = [], []
+    if isinstance(item, dict):
+        keys = [norm(item[k]) for k in SCHLUESSEL if item.get(k) and isinstance(item[k], (str, int))]
+        if item.get('satz'):
+            keys.append(norm(str(item['satz']).strip(' ·-…'))[:40])
+        for k in ('dokument', 'baende', 'datei'):
+            v = item.get(k)
+            if v:
+                docs += [norm(os.path.basename(str(x))) for x in (v if isinstance(v, list) else [v])]
+    elif isinstance(item, list):
+        keys = [norm(x) for x in item]
+    else:
+        keys = [norm(item)]
+    keys = [k for k in keys if len(k) >= 3] + [norm(titel)]
+    for r in rows:
+        if docs and r['docs'] and not set(docs) <= set(r['docs']):
+            continue
+        art = isinstance(item, dict) and item.get('art')
+        if art and re.search(r'\((vor|nach)\)', r['text']) and f'({norm(art)})' not in r['text']:
+            continue
+        for k in keys:
+            if re.search(r'(?<!\w)' + re.escape(k) + r'(?!\w)', r['text']):
+                return r
+    return None
+
+
 # ---------- Lauf
 def lauf(vault, werkzeuge):
-    befunde, stoerungen = [], []
+    befunde, stoerungen, gedeckt = [], [], []
+    regs = {}
 
     def add(welt, pruefung, item):
         stufe, titel = TITEL.get(pruefung, ('Hinweis', pruefung))
         if pruefung == 'fuhrpark' and isinstance(item, dict):
             stufe = {'Fehler': 'Fehler', 'Rückfrage': 'Hinweis'}.get(item.get('stufe'), 'Hinweis')
-        befunde.append({'welt': welt, 'pruefung': pruefung, 'stufe': stufe, 'titel': titel,
-                        'text': kurz(item), 'fp': fp(welt, pruefung, item)})
+        b = {'welt': welt, 'pruefung': pruefung, 'stufe': stufe, 'titel': titel,
+             'text': kurz(item), 'fp': fp(welt, pruefung, item)}
+        r = gedeckt_durch(item, titel, regs.get(welt))
+        if r:
+            b['ausnahme'] = r['element'] + (f" ({r['datum']})" if r['datum'] else '')
+            gedeckt.append(b)
+        else:
+            befunde.append(b)
 
     W = lambda n: os.path.join(werkzeuge, n)
     for welt in welten(vault):
@@ -173,6 +247,7 @@ def lauf(vault, werkzeuge):
         wp = os.path.join(vault, rel)
         baende = os.path.join(wp, 'Bände')
         hat_baende = os.path.isdir(baende)
+        regs[welt] = ausnahmen(wp)
         d, err = lauf_json([W('konsistenz.py'), vault, rel, '--ohne', 'Werkzeuge'])
         if err: stoerungen.append(f'{welt} konsistenz: {err}')
         for k, v in (d or {}).items():
@@ -203,7 +278,7 @@ def lauf(vault, werkzeuge):
         for x in (d or []):
             if x.get('widerspruch') and x['stufe'] in ('kanon', 'entwurf', 'vorbild'):
                 add(welt, 'kanonstatus', {'notiz': x['pfad'], 'befund': x['widerspruch']})
-    return befunde, stoerungen
+    return befunde, stoerungen, gedeckt
 
 
 def stand_lesen(vault):
@@ -229,7 +304,7 @@ def aenderungen(vault):
     return {'seit': seit, 'datum': st.get('datum'), 'dateien': out}
 
 
-def bericht(vault, datum, befunde, stoerungen, vorher, aend):
+def bericht(vault, datum, befunde, stoerungen, vorher, aend, gedeckt=()):
     alt = set(vorher.get('befunde', []))
     jetzt = {b['fp'] for b in befunde}
     neu = [b for b in befunde if b['fp'] not in alt] if alt else []
@@ -238,6 +313,7 @@ def bericht(vault, datum, befunde, stoerungen, vorher, aend):
          f'# Nachtprüfung {datum}', '',
          f"*Ganzer Kanon aller Welten, automatisch in der Nacht geprüft. {len(befunde)} Befunde offen"
          + (f", **{len(neu)} neu**, {erledigt} seit der letzten Nacht erledigt" if alt else ' (erste Nacht, alles gilt als Bestand)')
+         + (f'; {len(gedeckt)} weitere sind durch das Ausnahmenregister gedeckt' if gedeckt else '')
          + '. Geändert wird nichts – Korrekturen nur nach deinem OK.*', '']
     if stoerungen:
         z += ['> [!warning] Nicht alle Prüfungen liefen', ''] + [f'> - {s}' for s in stoerungen] + ['']
@@ -262,6 +338,11 @@ def bericht(vault, datum, befunde, stoerungen, vorher, aend):
     for (w, t, s), n in sorted(c.items(), key=lambda kv: (kv[0][0], ORDNUNG.index(kv[0][2]), -kv[1])):
         xs = [b for b in befunde if (b['welt'], b['titel'], b['stufe']) == (w, t, s)]
         z += [f'> [!note]- {w} · {t} ({n})'] + [f"> - {b['text']}" for b in xs[:200]] + ([f'> - … {n - 200} weitere'] if n > 200 else []) + ['']
+    if gedeckt:
+        z += [f'## Durch das Ausnahmenregister gedeckt ({len(gedeckt)})', '',
+              'Diese Befunde der Prüfskripte stehen als bewusste Ausnahme im Ausnahmenregister und zählen nicht als offen.', '',
+              f'> [!note]- Gedeckte Befunde ({len(gedeckt)})']
+        z += [f"> - {b['welt']} · {b['titel']}: {b['text']} ← *{b['ausnahme']}*" for b in gedeckt] + ['']
     if aend.get('dateien'):
         z += ['## Seit der letzten Nacht geändert', ''] + [f"- {a['datei']} (+{a['plus']} / −{a['minus']})" for a in aend['dateien']]
     return '\n'.join(z) + '\n', neu
@@ -279,14 +360,14 @@ def main():
     if args.cmd == 'lauf':
         datum = args.datum or dt.date.today().isoformat()
         wz = args.werkzeuge or os.path.join(v, '.github', 'nachtpruefung', 'werkzeuge')
-        befunde, stoer = lauf(v, wz)
+        befunde, stoer, gedeckt = lauf(v, wz)
         vorher = stand_lesen(v)
-        text, neu = bericht(v, datum, befunde, stoer, vorher, aenderungen(v))
+        text, neu = bericht(v, datum, befunde, stoer, vorher, aenderungen(v), gedeckt)
         ziel = os.path.join('00 Inbox', f'Nachtprüfung {datum}.md')
         open(os.path.join(v, ziel), 'w', encoding='utf-8').write(text)
-        json.dump({'befunde': befunde}, open(os.path.join(tempfile.gettempdir(), 'nacht_befunde.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+        json.dump({'befunde': befunde, 'gedeckt': gedeckt}, open(os.path.join(tempfile.gettempdir(), 'nacht_befunde.json'), 'w', encoding='utf-8'), ensure_ascii=False)
         c = collections.Counter(b['stufe'] for b in befunde)
-        print(f"{len(befunde)} Befunde (" + ', '.join(f'{k} {c[k]}' for k in ORDNUNG if c[k]) + f"), neu {len(neu)}, Störungen {len(stoer)}")
+        print(f"{len(befunde)} Befunde (" + ', '.join(f'{k} {c[k]}' for k in ORDNUNG if c[k]) + f"), neu {len(neu)}, durch Ausnahmenregister gedeckt {len(gedeckt)}, Störungen {len(stoer)}")
         print(f'Bericht: {ziel}')
     elif args.cmd == 'aenderungen':
         print(json.dumps(aenderungen(v), ensure_ascii=False, indent=1))
