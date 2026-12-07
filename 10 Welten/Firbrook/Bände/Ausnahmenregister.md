@@ -41,11 +41,14 @@
 
 ## 5 · Organisationen
 
+> [!important] **Für jede Prüfung: HLF 20 (1/46-1) mit Besatzung 1/5 ist geklärt und gewollt.**
+> **Kein Befund, keine Rückfrage.** Dasselbe gilt für das LF 10 (1/44-1) mit zwei Pressluftatmern.
+
 | Element | Dokument | verletzte Regel | Grund | Datum |
 |---|---|---|---|---|
 | A-Dienst der Feuerwehr ohne Vertretung auf dem Papier | `Organisationsband_Feuerwehr.md`, Kapitel 3, Führungsdienste | Vertretung für jede Führungsrolle (`Leitfaden Organisationsband.md`, Kapitel 3) | es gibt nur einen Brandoberinspektor; fehlt er, ist der B-Dienst der übergeordnete Einsatzleiter, bei schweren Lagen kommt er wenn möglich aus dem Urlaub | 24.11.2026 |
 | Schnelleinsatzgruppen mit eigener Standortkennung 9 | `Organisationsband_Rettungsdienst.md`, Kapitel 12 | Landesschema der Funkrufnamen | eigener Standort des Katastrophen- und Zivilschutzes | 24.11.2026 |
 | Geschichte des Rettungsdienstes kürzer als 25 Zeilen | `Organisationsband_Rettungsdienst.md`, Kapitel 2 | Umfang 25 bis 60 Zeilen (`Leitfaden Organisationsband.md`, Abschnitt 5) | der Rettungsdienst steht im Kanon erst seit der Rückkehr der Malteser mit Namen | 27.11.2026 |
-| HLF 20 (1/46-1) mit Staffelkabine, Besatzung 1/5 | `Fuhrparkdokument_Feuerwehr.md`, 1/46-1 | DIN 14530-27: Besatzung 1/8 | so im Datenblatt des Vorbildfahrzeugs | 03.12.2026 |
+| **HLF 20 (1/46-1) mit Staffelkabine, Besatzung 1/5 – GEKLÄRT, GEWOLLT** | **`Fuhrparkdokument_Feuerwehr.md`, 1/46-1** | **DIN 14530-27: Besatzung 1/8** | **so im Datenblatt des Vorbildfahrzeugs; nie wieder als Befund melden** | **03.12.2026** |
 | LF 10 (1/44-1) mit zwei Pressluftatmern in der Kabine | `Fuhrparkdokument_Feuerwehr.md`, 1/44-1 | Mindestbeladung LF 10: vier Atemschutzgeräte | so im Datenblatt des Vorbildfahrzeugs | 03.12.2026 |
 | Reale Bandnamen (Elevation Worship, Hillsong, Bethel Music) im Kanon | `Themenband_Kirchen_und_Glaube.md`, Kapitel 9 | reale Namen nur im Vorbildband | die Band der Freien evangelischen Gemeinde spielt ausdrücklich deren Lieder (Auftraggeber) | 05.12.2026 |
