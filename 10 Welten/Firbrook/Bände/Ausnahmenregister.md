@@ -17,6 +17,7 @@
 | Echte Namen von Pflanzensorten und Tierrassen, auch mit realen Orten im Namen (z. B. Galloway, Hochlandrind) | alle Kanondokumente, zuerst `Stadtband.md` (Einzelhöfe) | Kanon ohne reale Orte | Sorten und Rassen sind fachlich nur unter ihrem echten Namen eindeutig | 23.11.2026 |
 | Stadt **Firbrook** und Bach **Fir Brook**, beide gälisch *Allt a' Ghiuthais* *(Entwurf)* | `Ortsnamenregister.md`; Stichwortnotizen Firbrook und Fir Brook | ein Name je Gegenstand | die Stadt heißt nach dem Bach; als Alias führt die Stadt den gälischen Namen, der Bach „Allt a' Ghiuthais (Bach)“; **kein Befund** | 07.12.2026 |
 | Gleichartige Ereignisse mit gleichem Namen, getrennt durch das Jahr: **Das Hochwasser (1372)** und **(1927)**, **Der Lawinenwinter (1951)** und **(1999)** *(Entwurf)* | `Geschichtsbuch.md`; Stichwortnotizen Ereignisse | Notiznamen, die sich nur in der Schreibweise unterscheiden | es sind verschiedene Ereignisse; das Jahr im Notiznamen unterscheidet sie; **kein Befund** | 07.12.2026 |
+| Namensregister: Scherznamen (Abschnitt 8), Beinamen, alte Familiennamen (Abschnitt 7) und Berufe vor Namen („Glockengießer Madoc“) *(Entwurf)* | `Namensregister_neutral.md`; Prüfskript Namen | Zähler gleich der gezählten Vergabe; jeder vergebene Name mit Registereintrag | das Prüfskript liest Abschnitt 7 als Vornamen und Abschnitt 8 gar nicht und zählt Personen der Geschichte ohne eigene Notiz nicht mit; maßgeblich ist der Zähler im Register; **kein Befund** | 07.12.2026 |
 
 ## 2 · Pläne
 
