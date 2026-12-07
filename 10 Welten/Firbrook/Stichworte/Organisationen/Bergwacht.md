@@ -53,6 +53,8 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Organisationsband_Bergwacht#Um 1170 bis 1811 · Das Hospiz]]
   - [[Organisationsband_Bergwacht#1951 bis 1983 · Die Gründung]]
   - [[Organisationsband_Bergwacht#1984 bis heute · Die Bergwacht im Nationalpark]]
+  - [[Organisationsband_Bergwacht#3 · Struktur]]
+  - [[Organisationsband_Bergwacht#Woraus sich die Stärke ergibt]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#2013 · Die Mure im Kessel]]
   - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]

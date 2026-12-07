@@ -104,3 +104,60 @@
 **Heute.** Die Wache steht an der Talstation, wo MacAskill die Bergwacht gegründet hat.
 
 > **Was das bedeutet:** Jede Zeit hat der Bergwacht etwas gegeben, das bleibt: das Hospiz die Regel, die Bergführer die Tafel, der Lawinenwinter die Hütten, die Seilbahn die Bergung, die Mure die Hunde.
+
+---
+
+## 3 · Struktur *(Entwurf)*
+
+> **Zuschnitt.** Die Bergwacht hat zwei Köpfe: den **Verein**, der Geld, Haus und Mitglieder verwaltet, und die **Bereitschaft**, die rettet. Der Vorstand entscheidet über Anschaffungen, die Bereitschaftsleitung über alles im Einsatz.
+
+### Gliederung
+
+| Ebene | Wer | Aufgabe |
+|---|---|---|
+| **Mitgliederversammlung** | alle Mitglieder, einmal im Jahr im Herbst | wählt den Vorstand alle drei Jahre, beschließt den Haushalt |
+| **Vorstand** | Vorsitzende **Jacqueline Lyons**, Schatzmeister **Conall Riou**, die Schriftführerin, der Bereitschaftsleiter | Geld, Verträge mit Land, Seilbahn und Stadt, Spenden, Fördermitglieder |
+| **Bereitschaftsleitung** | Bereitschaftsleiter **Tristram Chisholm**, Stellvertreterin **Fleur Owen** | Einsatz, Dienstplan, Ausbildung, Aufnahme neuer Anwärter |
+| **Fachbereiche** | Ausbildung **Fearghas Bach** · Medizin, Bereitschaftsärztin **Francisca Hamilton** · Jugend **Rosie Meunier** · Gerät **Julian Jarvis** · Hütten **Connor O'Reilly** | je ein Bereich unter der Bereitschaftsleitung |
+| **Fachgruppen** | Luftrettung **Aidan Preece** · Hundestaffel **Caitriona Keith** · Drohne **Eira Roberts** | Spezialisten, die zu jedem Einsatz mit ihrem Können dazukommen |
+| **Einsatzkräfte** | rund 70 Aktive | Pistendienst, Wachdienst, Einsätze |
+
+### Fachgruppen
+
+| Gruppe | Stärke | Was sie können |
+|---|---|---|
+| **Luftrettung** | 8 Luftretter | mit der Winde des Rettungshubschraubers zum Verletzten, Einsatz in Wand und Rinne |
+| **Hundestaffel** | 4 Teams aus Hundeführerin oder Hundeführer und Hund | Lawinensuche, Flächensuche nach Vermissten, Trümmersuche |
+| **Drohne** | 3 Pilotinnen und Piloten | Suche mit Wärmebild bei Nacht und im Wald |
+| **Einsatzleitung** | 6 Einsatzleiterinnen und Einsatzleiter | Führung am Einsatzort, Verbindung zur Leitstelle und zum Hubschrauber |
+| **Ärztinnen und Ärzte** | 4, alle aus dem Krankenhaus | Notfallmedizin am Berg, Ausbildung in Erster Hilfe |
+
+### Dienstformen
+
+| Dienst | Wann | Wer und wie viele |
+|---|---|---|
+| **Pistendienst** | jeden Tag der Wintersaison, von der ersten Bahn bis Liftschluss | 3 Einsatzkräfte an der Bergstation, einer davon mit Einsatzleiter-Ausbildung |
+| **Wachdienst** | an Winterwochenenden und in den Ferien | 4 Einsatzkräfte in der Wache an der Talstation, mit Fahrzeug |
+| **Sommerdienst** | an Sommerwochenenden | 2 Einsatzkräfte in der Wache, einer an der Bergstation |
+| **Bereitschaft** | rund um die Uhr, das ganze Jahr | alle Aktiven mit Pieper und Funkmeldeempfänger; die Leitstelle alarmiert über sie |
+
+### Führungsdienste
+
+| Rolle | Wer | Vertretung |
+|---|---|---|
+| **Einsatzleiter vom Dienst** | einer der 6 Einsatzleiter, je eine Woche von Montag bis Montag | der nächste in der Liste |
+| **Bereitschaftsleiter** | Tristram Chisholm | Fleur Owen |
+| **Ausbildungsleiter** | Fearghas Bach | Fleur Owen |
+| **Bereitschaftsärztin** | Francisca Hamilton | die drei anderen Ärztinnen und Ärzte im Wechsel |
+| **Leitung Luftrettung** | Aidan Preece | der dienstälteste Luftretter |
+| **Leitung Hundestaffel** | Caitriona Keith | die dienstälteste Hundeführerin |
+| **Leitung Drohne** | Eira Roberts | Cedric John |
+| **Jugendleiterin** | Rosie Meunier | eine Einsatzkraft aus der Jugendarbeit |
+| **Gerätewart** | Julian Jarvis | Fynn O'Neill |
+| **Hüttenwart** | Connor O'Reilly | Fiachra McEwan |
+
+### Woraus sich die Stärke ergibt
+
+Eine Wintersaison hat rund 120 Tage. Der Pistendienst braucht an jedem Tag 3 Einsatzkräfte, zusammen rund **360 Dienste**; der Wachdienst an rund 40 Wochenend- und Ferientagen je 4, rund **160 Dienste**; der Sommerdienst an rund 30 Tagen je 3, rund **90 Dienste**. Das sind rund **610 Dienste** im Jahr, bei 70 Aktiven rund **9 je Kopf**, dazu Einsätze, Ausbildung und Übungen. Wer Familie und Beruf hat, kann das tragen; mit weniger als 60 Aktiven nicht mehr. Die rund 15 Anwärter decken, wer jedes Jahr aufhört.
+
+> **Was das bedeutet:** Wer im Tal in der Bergwacht ist, steht im Winter etwa jedes zweite Wochenende einen Tag an der Bergstation. Der Rest des Jahres gehört dem Pieper.
