@@ -196,3 +196,26 @@
 **Suki Deschênes (54), Kassiererin an der Mittelstation** — sitzt seit fünfundzwanzig Jahren in derselben Kasse und kennt das Wetter, bevor es die Windmesser melden, weil sie die Wolken am Gipfel liest. Hat für jedes Kind, das zum ersten Mal hinauffährt, ein Bonbon in einer Dose.
 
 > **Was das bedeutet:** An den Bergbahnen arbeitet man mit Leuten, die man vom Berg, von der Bergwacht oder aus der Schule kennt; wer neu kommt, wird im ersten Winter gefragt, ob er mit in die Bergwacht will.
+
+---
+
+## 7 · Qualifikationen und Ausbildungswege
+
+> **Zuschnitt.** Einen Lehrberuf für Seilbahnen gibt es in Deutschland nicht. Wer an die Bahn will, lernt einen technischen Beruf und das Seil danach, im Betrieb und in Kursen in Österreich.
+
+| Aufgabe | Was man braucht | Wo man es lernt |
+|---|---|---|
+| **Technischer Betriebsleiter und Stellvertreter** | technischer Beruf, Jahre an der Bahn, Betriebsleiterkurs; Bestätigung durch die Aufsicht | Betriebsleiterkurs der Seilbahnakademie in Österreich; danach Einweisung an der eigenen Anlage |
+| **Maschinist** | Mechatroniker, Elektriker oder Schlosser; Maschinistenkurs | Ausbildung bei der FVB oder anderswo; Maschinistenkurs in Österreich, Grund- und Zusatzmodul |
+| **Kabinenbegleiter** | Einweisung an der Bahn, Erste Hilfe, Bergung aus der Kabine | im Betrieb; jedes Jahr die Übung mit der Bergwacht im September (Organisationsband Bergwacht) |
+| **Liftpersonal** | Einweisung am Lift, Erste Hilfe, Grundkurs Lawinenkunde | vor jeder Saison im Betrieb, Lawinenkunde mit dem Lawinendienst des Bauhofs |
+| **Raupenfahrer** | Führerschein, ein Winter auf dem Beifahrersitz, Herstellerschulung; Windenbetrieb erst nach Freigabe durch den Pistenchef | im Betrieb bei Fabricio McGill, Schulung bei Kässbohrer |
+| **Kasse** | kaufmännischer Beruf oder Einarbeitung | im Betrieb bei Dalia Skene |
+
+**Ausbildung im Haus.** Die Verkehrsbetriebe bilden in ihren Werkstätten Mechatroniker und Elektroniker aus; wer an die Bergbahnen will, verbringt dabei ein Jahr in der Seilhalle. So kam Mackenzie Ekholm an die Bahn.
+
+**Jedes Jahr.** Unterweisung aller vor der Wintersaison; Erste Hilfe alle zwei Jahre; Bergungsübung mit der Bergwacht im September; die Revisionen im April und November sind für die Werkstatt zugleich Schule.
+
+**Aufstieg.** Vom Kabinenbegleiter zur Schichtführung, vom Maschinisten über den Betriebsleiterkurs zum Stellvertreter; Yolanda Bergeron und Fiachra McEwan sind so gegangen.
+
+> **Was das bedeutet:** Wer an der Bahn arbeitet, hat das Seil nicht in der Schule gelernt, sondern an der Bahn selbst, von den Leuten, die vor ihm da waren.

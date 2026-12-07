@@ -52,7 +52,7 @@
 | Fahrdienst Bus | **ca. 50** |
 | Fahrdienst Bahn | **ca. 37**: **ca. 23** Triebfahrzeugführerinnen und -führer, **ca. 14** Zugbegleiter im RE |
 | Bergbahnen | **ca. 35**, davon **ca. 20** an der Seilbahn (Kabinenbegleiter, Maschinisten, Kasse); im Winter **ca. 25** Saisonkräfte dazu (Organisationsband Bergbahnen) *(Entwurf)* |
-| Werkstätten | **ca. 50**: Straßenbahn, Bus, Bahn, Gleis- und Fahrleitungsbau |
+| Werkstätten | **ca. 50**: Straßenbahn, Bus, Bahn, Gleis- und Fahrleitungsbau; bilden Mechatroniker und Elektroniker aus *(Entwurf)* |
 | Leitstelle und Verkehrsaufsicht | **ca. 15** |
 | Kundencenter, Fahrkarten, Verwaltung | **ca. 35** |
 
