@@ -99,6 +99,8 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
   - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]
 - [[Fuhrparkdokument_Rettungsdienst]]
   - [[Fuhrparkdokument_Rettungsdienst#MIC · 1 Fahrzeug · 1/82-4 · 2024 · Rettungswache]]
+- [[Organisationsband_Bergwacht]]
+  - [[Organisationsband_Bergwacht#Fortbildung]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#Zusammenarbeit]]
 - [[Organisationsband_Polizei]]

@@ -277,7 +277,7 @@ Digitalfunk in allen Fahrzeugen und Handfunkgeräte für jede Einsatzkraft. Lawi
 
 ---
 
-## 7 · Qualifikationen und Ausbildungswege *(Entwurf)*
+## 7 · Qualifikationen und Ausbildungswege
 
 > **Zuschnitt.** Wer zur Bergwacht will, muss schon am Berg sicher sein. Danach dauert es zwei bis drei Jahre bis zur Einsatzkraft. Ausgebildet wird im Tal; geprüft wird vor einer Kommission mit Prüfern des Landes.
 
