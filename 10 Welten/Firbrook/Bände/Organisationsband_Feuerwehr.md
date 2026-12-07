@@ -330,15 +330,15 @@ Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der We
 | Noa Petrović | 37 | Oberbrandmeisterin | Zugführerin | Motorkettensäge |  |  |
 | Linus Haddad | 34 | Oberbrandmeister | Zugführer | Maschinist, Motorkettensäge, Drehleiter | ja |  |
 | Céline Marchand | 46 | Oberbrandmeisterin | Zugführerin | Motorkettensäge |  |  |
-| Simon Bartel | 27 | Brandmeister | Gruppenführer · Truppführer | Maschinist | *(offen)* | |
+| Simon Bartel | 27 | Brandmeister | Gruppenführer · Truppführer | Maschinist, Vorbeugender Brandschutz *(Entwurf)* | *(offen)* | |
 | Aoife Murphy | 34 | Brandmeisterin | Gruppenführerin | Motorkettensäge | ja |  |
 | Tomás Herrera | 31 | Brandmeister | Gruppenführer | Maschinist, Motorkettensäge, Bootsführer |  | Lokführer, Wechselschicht |
 | Freya Nilsson | 28 | Brandmeisterin | Gruppenführerin | Motorkettensäge | ja |  |
 | Kwame Mensah | 38 | Brandmeister | Gruppenführer |  |  |  |
-| Maëlle Le Bihan | 26 | Brandmeisterin | Gruppenführerin | Motorkettensäge | ja |  |
+| Maëlle Le Bihan | 26 | Brandmeisterin | Gruppenführerin | Motorkettensäge, Vorbeugender Brandschutz *(Entwurf)* | ja |  |
 | Ruairi O'Sullivan | 41 | Brandmeister | Gruppenführer | Maschinist, Motorkettensäge |  |  |
 | Hana Tanaka | 30 | Brandmeisterin | Gruppenführerin |  | ja |  |
-| Henrik Jacobsen | 27 | Brandmeister | Gruppenführer | Maschinist, Motorkettensäge, Drehleiter | ja |  |
+| Henrik Jacobsen | 27 | Brandmeister | Gruppenführer | Maschinist, Motorkettensäge, Drehleiter, Vorbeugender Brandschutz *(Entwurf)* | ja |  |
 | Lucía Navarro | 33 | Brandmeisterin | Gruppenführerin | Motorkettensäge | ja |  |
 | Ilan Cohen | 44 | Hauptlöschmeister | Gerätewart · Truppführer | Maschinist, Motorkettensäge, Drehleiter | ja |  |
 | Svea Johansson-Berg | 36 | Oberlöschmeisterin | Gerätewartin · Truppführerin | Maschinistin, Motorkettensäge, Bootsführerin | ja |  |
@@ -414,7 +414,7 @@ Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der We
 | Marisol Ferreira-Costa | 38 | Brandmeisterin | Gruppenführerin | Maschinistin, Motorkettensäge |  |  |
 | Fergus MacGregor | 29 | Brandmeister | Gruppenführer | Motorkettensäge |  |  |
 | Kiana Saleh | 33 | Brandmeisterin | Gruppenführerin | Motorkettensäge |  |  |
-| Jannis Brodersen | 35 | Brandmeister | Gruppenführer | Maschinist, Motorkettensäge |  |  |
+| Jannis Brodersen | 35 | Brandmeister | Gruppenführer | Maschinist, Motorkettensäge, Vorbeugender Brandschutz *(Entwurf)* |  |  |
 | Yuki Sato | 26 | Hauptfeuerwehrfrau | Truppführerin | Motorkettensäge |  |  |
 
 ### Wache Nordwest · erweiterter Kern
@@ -467,6 +467,7 @@ Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der We
 | **Gerätewart**, auch Gerätewart Funk | rund **35 Stunden** | Ausbildung der Stadt | 3 |
 | **Jugendfeuerwehrwart** | Jugendleiterausbildung | Jugendfeuerwehr der Stadt | 1 |
 | **Drohnenpilot** | EU-Kompetenznachweis A1/A3 und Fernpilotenzeugnis A2 als Grundlage, dazu ein Lehrgang für Einsätze mit Flugpraxis und regelmäßige Übungsflüge | Online-Prüfung, Lehrgang mit Flugpraxis, Übung im Gelände | 6 |
+| **Vorbeugender Brandschutz** *(Entwurf)* | Lehrgang für Gruppenführer, danach Fortbildung alle zwei Jahre | Landesfeuerwehrakademie | 4: Simon Bartel, Henrik Jacobsen, Maëlle Le Bihan, Jannis Brodersen; sie gehen bei der Abnahme des Weihnachtsmarkts mit und bilden Brandschutzhelfer in den Betrieben des Tals aus |
 | **Einsatznachsorge** (Peer) | rund **40 Stunden** | Landesfeuerwehrakademie | 3 |
 
 ### Beförderungsregel der Wehr
@@ -812,7 +813,7 @@ Die Wehren von Glenhaven, Neelville und Candlewick sind **eigene Wehren** mit ei
 
 ### Abnahme des Weihnachtsmarkts *(Entwurf)*
 
-**Der Weihnachtsmarkt bekommt keine Brandsicherheitswache, sondern eine Abnahme.** Am Tag vor der Eröffnung gehen die Wehrleitung und Amt 32 mit dem Veranstalter (Amt 80) über den Markt auf dem Hauptplatz, in Zunftgasse und Isobelgasse bis zum Litumaraplatz, danach über den Markt im Fahrerlager der Rennstrecke. Geprüft wird:
+**Der Weihnachtsmarkt bekommt keine Brandsicherheitswache, sondern eine Abnahme.** Am Tag vor der Eröffnung gehen die Wehrleitung, ein Gruppenführer mit der Ausbildung im vorbeugenden Brandschutz (Kapitel 7) und Amt 32 mit dem Veranstalter (Amt 80) über den Markt auf dem Hauptplatz, in Zunftgasse und Isobelgasse bis zum Litumaraplatz, danach über den Markt im Fahrerlager der Rennstrecke. Geprüft wird:
 
 - **Zufahrten und Aufstellflächen:** Die Wege für HLF 20 und Drehleiter sind frei, die Aufstellflächen aus den Objektplänen von Kathedrale, Rathaus und den Hotels am Markt bleiben ohne Buden.
 - **Rettungswege:** Die Gassen zwischen den Buden haben die vorgeschriebene Breite, Notausgänge der Häuser am Platz sind nicht verstellt.

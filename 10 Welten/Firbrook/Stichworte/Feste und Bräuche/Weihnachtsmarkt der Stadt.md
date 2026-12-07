@@ -53,6 +53,7 @@ Weihnachtsmarkt der Stadt
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#Wie man sie findet]]
 - [[Organisationsband_Feuerwehr]]
+  - [[Organisationsband_Feuerwehr#Zusatzausbildungen]]
   - [[Organisationsband_Feuerwehr#Wiederkehrende Termine]]
   - [[Organisationsband_Feuerwehr#Abnahme des Weihnachtsmarkts]]
   - [[Organisationsband_Feuerwehr#14 · Übungskalender]]

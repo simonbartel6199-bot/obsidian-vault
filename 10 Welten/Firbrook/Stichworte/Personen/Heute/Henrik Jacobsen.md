@@ -15,11 +15,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-27 Jahre · Brandmeister · Gruppenführer. Seit 2011 dabei, 15 Jahre, Stufe 1, AL·EX 015 · Brandmeister, Maschinist, Motorkettensäge, Drehleiter · Freiwillige Feuerwehr der Stadt
+27 Jahre · Brandmeister · Gruppenführer. Seit 2011 dabei, 15 Jahre, Stufe 1, AL·EX 015 · Brandmeister, Maschinist, Motorkettensäge, Drehleiter, Vorbeugender Brandschutz *(Entwurf)* · Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - Gruppenführer
-- Maschinist, Motorkettensäge, Drehleiter
+- Maschinist, Motorkettensäge, Drehleiter, Vorbeugender Brandschutz *(Entwurf)*
 - ja
 - Mittelgroß und sehnig, offenes Gesicht mit hellen Augen, blonde Locken und ein kurzer, etwas rötlicher Bart
 - Zimmerer bei einem Betrieb in Kirchacker, lebt mit seiner Partnerin in Kirchacker
