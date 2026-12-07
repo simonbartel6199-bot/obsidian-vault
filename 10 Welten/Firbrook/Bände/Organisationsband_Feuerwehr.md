@@ -580,12 +580,13 @@ Die Stadtwehr ist so ausgestattet, dass sie auch große Lagen allein bewältigt.
 | Bereich | Objekte |
 |---|---|
 | Gesundheit | Krankenhaus · beide Pflegeheime · Medizinisches Versorgungszentrum |
-| Kirche und Kultur | Kathedrale · Kloster mit Hochschule · Burg · Romanischer Turm · Bibliothek |
+| Kirche und Kultur | Kathedrale · Kloster mit Hochschule · Burg · Roter Turm *(Entwurf)* · Bibliothek · Feldkirche im Osten · Kirche im Norden *(Entwurf)* |
 | Versammlung | Arena · Stadion · Hallenbad · Rathaus |
-| Verkehr und Technik | Bahnhof · Heizkraftwerk · Talstation der Seilbahn |
+| Kur und Verwaltung *(Entwurf)* | Kurhaus · Kurhotel · Stadtverwaltung mit dem Archiv der Stadt |
+| Verkehr und Technik | Bahnhof mit Kuppelhalle *(Entwurf)* · Heizkraftwerk · Talstation der Seilbahn |
 | Rennstrecke | Hotel · Clubhaus · Boxen |
 | Bildung | Schulzentrum |
-| Beherbergung | Hotels der Altstadt · Hotel in Candlewick |
+| Beherbergung | Hotels der Altstadt, vor allem die Hotels am Markt *(Entwurf)* · Hotel in Candlewick |
 
 ---
 
@@ -808,6 +809,18 @@ Die Wehren von Glenhaven, Neelville und Candlewick sind **eigene Wehren** mit ei
 ### Brandsicherheitswachen
 
 **Alle Brandsicherheitswachen stellt die Wehr** — an Rennstrecke, Arena, Stadion, Heizkraftwerk und bei Veranstaltungen in der Stadt; eine eigene Werk- oder Betriebsfeuerwehr gibt es nicht.
+
+### Abnahme des Weihnachtsmarkts *(Entwurf)*
+
+**Der Weihnachtsmarkt bekommt keine Brandsicherheitswache, sondern eine Abnahme.** Am Tag vor der Eröffnung gehen die Wehrleitung und Amt 32 mit dem Veranstalter (Amt 80) über den Markt auf dem Hauptplatz, in Zunftgasse und Isobelgasse bis zum Litumaraplatz, danach über den Markt im Fahrerlager der Rennstrecke. Geprüft wird:
+
+- **Zufahrten und Aufstellflächen:** Die Wege für HLF 20 und Drehleiter sind frei, die Aufstellflächen aus den Objektplänen von Kathedrale, Rathaus und den Hotels am Markt bleiben ohne Buden.
+- **Rettungswege:** Die Gassen zwischen den Buden haben die vorgeschriebene Breite, Notausgänge der Häuser am Platz sind nicht verstellt.
+- **Hydranten:** Alle Hydranten am Platz und in den Gassen sind frei, sichtbar und im Schnee freigeschaufelt.
+- **Feuer und Gas:** An jeder Bude mit Feuer, Grill oder Fritteuse steht ein Feuerlöscher, an Fettbränden eine Löschdecke; Flüssiggasanlagen haben ihre Prüfbescheinigung, Flaschen stehen gesichert und nicht unter der Theke.
+- **Strom und Schmuck:** Kabel liegen geschützt, Heizstrahler stehen mit Abstand; Tannengrün, Stroh und Stoffe an Buden und Bühne sind schwer entflammbar.
+
+Was fehlt, wird bis zur Eröffnung behoben; die Wehrleitung geht am Eröffnungstag noch einmal über den Markt. Im Advent kennt jede Gruppe die Wege über den Markt aus der Begehung im November (Kapitel 14).
 
 ---
 

@@ -29,6 +29,8 @@ von der Südwestecke des Platzes nach Südwesten, ca. 400 m
   - [[Viertelband_Altstadt#Adressen]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#In den Gassen]]
+- [[Organisationsband_Feuerwehr]]
+  - [[Organisationsband_Feuerwehr#Abnahme des Weihnachtsmarkts]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Im Jahreslauf]]
 - [[Terminregister]]

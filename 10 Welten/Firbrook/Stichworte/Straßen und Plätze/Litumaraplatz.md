@@ -32,6 +32,8 @@ einer der kleinen Plätze im Nordosten, zum Burghügel hin, nach Fürstin Lituma
   - [[Buch_der_Menschen_Firbrook#In den Gassen]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-19 · Volkshochschule · C]]
+- [[Organisationsband_Feuerwehr]]
+  - [[Organisationsband_Feuerwehr#Abnahme des Weihnachtsmarkts]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Im Jahreslauf]]
 - [[Terminregister]]

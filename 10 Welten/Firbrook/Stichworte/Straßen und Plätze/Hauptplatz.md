@@ -43,6 +43,8 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
   - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]
 - [[Natur-und-Klimaband]]
   - [[Natur-und-Klimaband#Sonderlagen]]
+- [[Organisationsband_Feuerwehr]]
+  - [[Organisationsband_Feuerwehr#Abnahme des Weihnachtsmarkts]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Die fünf Dienstgruppen]]
   - [[Organisationsband_Polizei#Wach- und Streifendienst]]
