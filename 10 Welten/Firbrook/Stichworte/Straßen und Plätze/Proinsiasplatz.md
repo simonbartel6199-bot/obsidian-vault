@@ -35,6 +35,8 @@ der Kirchplatz vor der Kirche der Gärtner
   - [[Gebaeudefuehrer#ST-24 · Kirche · C]]
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]
+- [[Themenband_Gesundheitsversorgung]]
+  - [[Themenband_Gesundheitsversorgung#4 · Praxen und Apotheken in den Vierteln]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Die Gärtnerkirche in Gartenfeld]]
 - [[Themenband_Kitas]]

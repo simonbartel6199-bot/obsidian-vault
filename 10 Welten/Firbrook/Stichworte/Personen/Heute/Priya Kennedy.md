@@ -7,7 +7,7 @@ aliases: ["FB-P-00782"]
 alter: 38
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Priya Kennedy
@@ -15,15 +15,18 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-38 Jahre · Hausärztin · Herluinstraße und Bahnhofsviertel · Gartenfeld
+38 Jahre · Hausärztin · Gartenfeld · Herluinstraße und Bahnhofsviertel · Gartenfeld
 
 ## Stichworte
 - Praxis im Erdgeschoss eines Hauses an der Thibodeaustraße, zu Fuß zum Bahnhof und zu den Schulen
 - Fährt Hausbesuche mit dem Rad und hat im Korb immer Pflaster und Gummibärchen, für beides gleich viele Abnehmer
+- Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie
+- drei: am Bahnhofsplatz 1, am Proinsiasplatz 3, an der Herluinstraße 116
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Nadine Lemieux]] · [[Solène Mercier]] · [[Herluinstraße]] · [[Thibodeaustraße]]
+- [[Gartenfeld]] · [[Nadine Lemieux]] · [[Solène Mercier]] · [[Herluinstraße]] · [[Thibodeaustraße]] · [[Proinsiasplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]
+- [[Themenband_Gesundheitsversorgung#4 · Praxen und Apotheken in den Vierteln]]
 - [[Viertelband_Gartenfeld#13 · Menschen]]

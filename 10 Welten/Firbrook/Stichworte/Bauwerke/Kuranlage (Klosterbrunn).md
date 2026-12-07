@@ -45,8 +45,6 @@ Baujahre 1834 (Badehaus), 1892–1895 (Trinkhalle mit Wandelhalle), 1895 (Brunne
 - [[Stadtbuch]]
   - [[Stadtbuch#Sicherheit und Gesundheit]]
   - [[Stadtbuch#Gäste: Kur, Winter und Weihnachten]]
-- [[Themenband_Gesundheitsversorgung]]
-  - [[Themenband_Gesundheitsversorgung#1 · Überblick]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#1834 · Das Badehaus]]
   - [[Viertelband_Nordwest#Das Brunnenhaus an der Quelle]]
