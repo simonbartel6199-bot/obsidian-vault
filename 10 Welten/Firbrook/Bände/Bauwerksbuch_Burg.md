@@ -1671,7 +1671,7 @@ Der Burgweg (**ca. 8 %**) und die Rampen (**ca. 1 %**) sind befahrbar. Ohne Stuf
 
 | Station | Stück | Geschichte |
 |---|---|---|
-| 1 Torhaus | **Steinkugel von 1315**, in die Torwand eingemauert | Säumer und Bürger belagern im Säumerkrieg die Burg; die Kugel blieb in der Mauer stecken und wurde nie entfernt |
+| 1 Torhaus | **Steinkugel von 1315**, in die Torwand eingemauert | Säumer und Bürger belagern im Säumerkrieg die Burg und werfen mit einer Blide; die Kugel blieb in der Mauer stecken und wurde nie entfernt |
 | 2 Zwingertor | **Hakenbüchse von der Passhöhe** und ein Armbrustbolzen | aus den Schanzen der Branwen im Krieg am Pilgrims Pass (1499–1501); ein Bolzen dieser Art tötete Fürst Emrys |
 | 3 Vorburgtor | **Türmerbuch** | die Einträge des Türmers vom Hungerwinter 1689: Schnee im Oktober, kein Säumer bis Juni |
 | 5 Marstall | **Hochzeitsschlitten des Fürsten Rhydian** | vergoldet, mit Pelz und Schellen; Rhydian liebte Feste und Schlitten, bis die Burg 1724 den Zoll verkaufen musste |
