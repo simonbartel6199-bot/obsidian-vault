@@ -20,7 +20,7 @@ Dieses Buch führt die Hauptwache der Freiwilligen Feuerwehr von innen: wie man 
 
 | Feld | Angabe |
 |---|---|
-| **Lage** | Kirchacker, mitten im Stadtteil an der Ostseite des Aubry-Rings; Grundstück **130 × 90 m**, Ausfahrt direkt auf den Aubry-Ring; Adresse Aubry-Ring 337 (GF ST-42) *(Entwurf)* |
+| **Lage** | Kirchacker, mitten im Stadtteil an der Ostseite des Aubry-Rings; Grundstück **130 × 90 m**, Ausfahrt direkt auf den Aubry-Ring; Adresse Aubry-Ring 337 (GF ST-42) |
 | **Baujahr** | Nordflügel und Schlauchturm um **1885** · Haupthaus mit Uhrenturm um **1904** · Südflügel um **1928** · Abrollbehälterhalle um **1965**, ab den 1980er-Jahren für Abrollbehälter umgenutzt |
 | **Gebäudeteile** | Fahrzeughalle mit Obergeschoss **60 × 18 m** · Uhrenturm **7 × 7 m** · zwei Treppenhäuser je **ca. 4 × 12 m** · Nordflügel **16 × 38 m** · Schlauchturm **6 × 6 m** · Abrollbehälterhalle **60 × 18 m** · Südflügel **16 × 44 m** · Tankstelle **16 × 8 m** · Übungshof **60 × 34 m** · Grillplatz **19 × 38 m** |
 | **Wer hier Dienst tut** | Freiwillige Feuerwehr, Hauptwache, rund **100** Aktive, die Jugendfeuerwehr und die Kinderfeuerwehr; hier übt und schult auch die Wache Nordwest (Organisationsband Feuerwehr) |
@@ -373,7 +373,7 @@ Außen im Stil des Südflügels (Gebäudeführer ST-42); ein Dach auf **vier** S
 
 **Wo Fahrzeuge draußen stehen.** Nur kurz: beim Tanken, beim Aufnehmen und Absetzen der Abrollbehälter vor ihrer Halle und zum Üben. Über Nacht steht nichts im Hof.
 
-**Wo geübt wird.** Auf der ganzen Fläche; am Schlauchturm mit Leitern, Abseilen und Retten aus den Übungsöffnungen auf **5,6** und **10 m**; vor der Abrollbehälterhalle Platz für Leistungsprüfungen und Wettkämpfe. Ein Unterflurhydrant in der Südostecke vor der Abrollbehälterhalle und ein Überflurhydrant am Nordflügel neben dem Schlauchturm für die Wasserentnahme *(Entwurf)*.
+**Wo geübt wird.** Auf der ganzen Fläche; am Schlauchturm mit Leitern, Abseilen und Retten aus den Übungsöffnungen auf **5,6** und **10 m**; vor der Abrollbehälterhalle Platz für Leistungsprüfungen und Wettkämpfe. Ein Unterflurhydrant in der Südostecke vor der Abrollbehälterhalle und ein Überflurhydrant am Nordflügel neben dem Schlauchturm für die Wasserentnahme.
 
 **Wo gewaschen und getankt wird.** Gewaschen wird in der Waschhalle des Nordflügels, getankt an der Tankstelle vor dem Südflügel.
 

@@ -31,7 +31,7 @@
 | **Name** | Abtei St. Johannes im Tal, nach ihrem Patron Johannes dem Täufer |
 | **Baujahr** | um 990 das erste Kloster am Hang · 1096–1130 Neubau im Tal, romanisch · Refektorium um 1230, frühgotisch · 1480–1530 großer Neubau in englischer Spätgotik und Tudor · Klosterschule 1763 · Isla-Hochschule 1923 · Besucherzentrum 1986 |
 | **Stil** | englische Spätgotik und Tudor aus honigfarbenem Kalkstein; romanisch: Torbau, Kapitelsaal, Kerne von Ostflügel und Abtshaus; frühgotisch: Refektorium |
-| **Standort** | Klosterbrunn, am Mühlkanal westlich des Aubry-Rings; der ganze Block gehört dem Kloster; Adresse Islastraße 1 (GF ST-30) *(Entwurf)* |
+| **Standort** | Klosterbrunn, am Mühlkanal westlich des Aubry-Rings; der ganze Block gehört dem Kloster; Adresse Islastraße 1 (GF ST-30) |
 | **Träger** | Benediktinerabtei St. Johannes im Tal |
 | **Wappen** | auf Blau ein goldener Steinbock, der aus einer goldenen Quelle trinkt, die aus einem Felsen springt; hinter dem Schild der Abtsstab. Die Quelle ist die am Hang, an der Fionnán um 990 das erste Kloster baute, und zugleich das Wasser der Taufe; der Steinbock ist das Tier des Tals, nach dem Psalm „Wie der Hirsch lechzt nach frischem Wasser“ |
 | **Nutzung** | Kloster eines Konvents von rund 60 Mönchen; Kirche zugleich Kirche von Klosterbrunn; Isla-Hochschule für Theologie; Gästehaus; Besucherzentrum mit Laden und Café |
