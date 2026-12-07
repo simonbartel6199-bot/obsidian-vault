@@ -509,7 +509,7 @@ Was für die ganze Stadt da ist, steht in Kapitel 3b *(vorgemerkt)* und in den T
 
 - **Wasser:** Das Wasserwerk an der Ategnatastraße speist das Netz aus einem Tiefbehälter mit Druckerhöhung; in der Altstadt steht der historische Wasserturm. Das Wasser kommt aus Quellen und Brunnen im Kalk am Hangfuß, gefiltert durch den Berg.
 - **Strom:** Den Großteil erzeugt die Stadt selbst, im Heizkraftwerk an der Isabeaustraße und mit Wasserkraft am Mühlkanal und an den Bächen; das Umspannwerk an der Senovirastraße verbindet mit dem Netz außerhalb des Tals und gleicht aus.
-- **Wärme:** Fernwärme aus dem Heizkraftwerk *(Umfang offen)*.
+- **Wärme:** Fernwärme aus dem Heizkraftwerk; wer angeschlossen ist, steht im Themenband Infrastruktur, Kapitel 4.
 - **Abwasser:** Kläranlage im Außengebiet Süd, flussabwärts der Stadt zwischen Herluinstraße und Firwater, ca. 200 × 150 m.
 - **Abfall:** Müllabfuhr der Stadtwerke, Wertstoffhof an der Sveinssonstraße.
 - **Winterdienst:** Bauhof mit Splittlager an der Isabeaustraße; gestreut wird in der ganzen Stadt Splitt, kein Salz.
