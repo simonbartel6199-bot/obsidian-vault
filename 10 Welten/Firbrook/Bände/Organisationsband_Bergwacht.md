@@ -463,7 +463,7 @@ Man duzt sich vom ersten Tag an. Am Funk heißt jeder nach seinem Rufnamen, in d
 
 ---
 
-## 12 · Kennzeichnung und Erscheinungsbild *(Entwurf)*
+## 12 · Kennzeichnung und Erscheinungsbild
 
 > **Zuschnitt.** Rot ist die Farbe der Bergwacht: am Berg sieht man es im Schnee und im Wald. Das Zeichen ist die Laterne der Brüder vom Hospiz.
 
