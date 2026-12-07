@@ -33,6 +33,7 @@ Unglück an der Seilbahn: Eine Gondel stürzt ab, sechs Tote
   - [[Organisationsband_Bergwacht#1984 bis heute · Die Bergwacht im Nationalpark]]
   - [[Organisationsband_Bergwacht#Bergrettungswache, Ategnatastraße 39]]
   - [[Organisationsband_Bergwacht#Benannte Personen]]
+  - [[Organisationsband_Bergwacht#Was belastet]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#1947 bis heute · Die Polizeiinspektion]]
   - [[Organisationsband_Polizei#Tagdienst]]

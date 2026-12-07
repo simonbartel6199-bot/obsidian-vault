@@ -398,7 +398,7 @@ Im Gelände übergibt die Bergwacht die Patienten am nächsten befahrbaren Punkt
 
 ---
 
-## 10 · Belastung und Nachsorge *(Entwurf)*
+## 10 · Belastung und Nachsorge
 
 > **Zuschnitt.** Die Bergwacht kommt oft spät: zu Verschütteten, zu Abgestürzten, zu Vermissten, die man erst im Frühjahr findet. Sie trägt das ehrenamtlich und geht am nächsten Morgen wieder zur Arbeit.
 
