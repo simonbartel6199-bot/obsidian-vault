@@ -20,7 +20,7 @@
 | **Standorte** | **Betriebshof** an der Nordseite der Isabeaustraße im Außengebiet Ost · **Heizkraftwerk** (ST-45) · **Wasserwerk** am Hang · **Umspannwerk** · **Kläranlage** im Außengebiet Süd · **Wertstoffhof** an der Sveinssonstraße · **Splittlager** · der **Wasserturm** (ST-11) ist seit 1962 stillgelegt und bleibt im Besitz der Stadtwerke |
 | **Personalstärke** | **223 Stellen** in sechs Bereichen, dazu **15 bis 17 Auszubildende** (Kapitel 3) |
 | **Dienstform** | Tagdienst Montag bis Freitag; Bereitschaft rund um die Uhr; im Winter Schichtdienst |
-| **Fahrzeugzahl** | **52** Fahrzeuge (Kapitel 5) |
+| **Fahrzeugzahl** | **53** Fahrzeuge (Kapitel 5) *(Entwurf)* |
 | **Gründung** | **1868** mit dem Wasserturm und dem Pumpwerk am Fluss von Glenys Paynel; 1899 kommt das Kraftwerk von Euan MacNicol hinzu, 1962 das Wasserwerk, 1968 der Umbau zum Heizkraftwerk durch Gwladys Penry (Kapitel 2) |
 | **Leitung** | **Gwenaëlle McCarthy** (54), Geschäftsführerin, Ingenieurin für Energietechnik, seit 2011 bei den Stadtwerken, seit 2019 an der Spitze; Vertretung mit Kapitel 3 |
 
@@ -153,7 +153,7 @@ Alle Anlagen liegen außerhalb der bebauten Stadt, bis auf den Wasserturm in der
 
 ### Fahrzeuge
 
-Die Stadtwerke haben **52 Fahrzeuge**, dazu Anbaugeräte. Einzelheiten zu jedem Fahrzeug stehen im Fuhrparkdokument Stadtwerke.
+Die Stadtwerke haben **53 Fahrzeuge** *(Entwurf)*, dazu Anbaugeräte. Einzelheiten zu jedem Fahrzeug stehen im Fuhrparkdokument Stadtwerke.
 
 | Bereich | Fahrzeuge | Stück |
 |---|---|---|
@@ -161,10 +161,10 @@ Die Stadtwerke haben **52 Fahrzeuge**, dazu Anbaugeräte. Einzelheiten zu jedem 
 | **Bauhof · Winter** | 5 × Scania mit Pflug und Splittstreuer, 2 × Mercedes-Benz Unimog U 423, 2 × Unimog U 219, 3 × Multicar M31, 2 × Multicar Tremo T | 14 |
 | **Bauhof · Grün** | Bobcat-Kompaktlader mit Schlegelmäher, 4 × Alke ATX | 5 |
 | **Bauhof · Kehren** | Scania G 410 XT mit Straßenkehrmaschine, Schmidt Themis, Dulevo DT7, Dulevo 6000 CNG, Kärcher MCM 600, Kärcher MC 250 Electric, Kärcher MC 80 | 7 |
-| **Abwasser** | Scania mit Schmidt-Kanalreinigungsaufbau, Schmidt Poseidon | 2 |
+| **Abwasser** | Scania mit Schmidt-Kanalreinigungsaufbau, Schmidt Poseidon, MAN-Abrollkipper für Klärschlamm *(Entwurf)* | 3 |
 | **Netze und alle Bereiche** | 12 × Mercedes-Benz Sprinter Pritsche, Lkw-Hubsteiger mit Arbeitsbühne, rund 20 m Arbeitshöhe | 13 |
 | **Tradition** | Müllwagen von 1952 | 1 |
-| **Summe** | | **52** |
+| **Summe** | | **53** |
 
 **Anbaugeräte:** Pflüge und Splittstreuer für alle Winterdienstfahrzeuge, Schneefräsen für die Unimog U 423, Schlegelmäher für Bobcat und Unimog.
 

@@ -420,7 +420,7 @@ Einmal im Jahr öffnet die Inspektion das Amtshaus und den Hof für alle. Im Hof
 ### Vom Notruf zur Streife
 
 1. Der Notruf **110** geht direkt an die Wache an der Ategnatastraße; wer an der Wache klingelt oder anruft, landet direkt am Tresen.
-2. Die Wache gibt den Auftrag über Digitalfunk an die nächste Streife; geht es um Feuer oder Verletzte, gibt die Wache den Einsatz an die Leitstelle, die Feuerwehr und Rettungsdienst alarmiert.
+2. Die Wache gibt den Auftrag über Digitalfunk an die nächste Streife.
 3. Die Streife fährt hin, schreibt vor Ort den Bericht und meldet sich zurück; was länger dauert, übernimmt am nächsten Morgen die Kriminalpolizei, die Verkehrspolizei oder der Bezirksdienst.
 4. Wer mitgenommen wird, kommt in den Gewahrsam im Hofflügel; Vorführungen und Transporte aus dem Tal fährt der Gefangenentransporter.
 

@@ -222,7 +222,7 @@ ORGS = [
  dict(name='Stadtwerke', art='Unternehmen', ordner='Organisationen',
   aliases=['Bauhof', 'Müllabfuhr', 'Stadtwerke mit Bauhof'], baende=['Organisationsband_Stadtwerke', 'Fuhrparkdokument_Stadtwerke', 'Stadtbuch', 'Viertelband_Ost', 'Buch_der_Menschen_Firbrook'], zeit='',
   kurz='Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfall, Abwasser und Bauhof für das ganze Tal, gegründet 1868.',
-  stichworte=[('Organisationsband_Stadtwerke', 'Stadtwerke Firbrook GmbH'), ('Organisationsband_Stadtwerke', 'Gwenaëlle McCarthy'), ('Organisationsband_Stadtwerke', '223 Stellen'), ('Organisationsband_Stadtwerke', '52 Fahrzeuge'), ('Organisationsband_Stadtwerke', 'Lawinendienst des Bauhofs'), ('Organisationsband_Stadtwerke', 'Netzleitstelle im Heizkraftwerk'), ('Stadtbuch', 'Stadtwerke mit Wasser, Strom und Fernwärme (Themenband Infrastruktur, vorgemerkt)'),
+  stichworte=[('Organisationsband_Stadtwerke', 'Stadtwerke Firbrook GmbH'), ('Organisationsband_Stadtwerke', 'Gwenaëlle McCarthy'), ('Organisationsband_Stadtwerke', '223 Stellen'), ('Organisationsband_Stadtwerke', '53 Fahrzeuge'), ('Organisationsband_Stadtwerke', 'Lawinendienst des Bauhofs'), ('Organisationsband_Stadtwerke', 'Netzleitstelle im Heizkraftwerk'), ('Stadtbuch', 'Stadtwerke mit Wasser, Strom und Fernwärme (Themenband Infrastruktur, vorgemerkt)'),
    ('Stadtbuch', 'Träger von allem sind die Stadtwerke'),
    ('Stadtbuch', 'Müllabfuhr der Stadtwerke, Wertstoffhof an der Sveinssonstraße'),
    ('Viertelband_Ost', 'deren Betriebshof vor dem Stadtrand an der Isabeaustraße liegt'),

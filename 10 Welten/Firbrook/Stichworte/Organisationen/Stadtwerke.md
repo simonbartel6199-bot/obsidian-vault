@@ -18,7 +18,7 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - Stadtwerke Firbrook GmbH
 - Gwenaëlle McCarthy
 - 223 Stellen
-- 52 Fahrzeuge
+- 53 Fahrzeuge
 - Lawinendienst des Bauhofs
 - Netzleitstelle im Heizkraftwerk
 - Stadtwerke mit Wasser, Strom und Fernwärme (Themenband Infrastruktur, vorgemerkt)

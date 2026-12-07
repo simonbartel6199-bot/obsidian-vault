@@ -79,7 +79,7 @@
 | **Kessel 2**, Kohlekessel | Steinkohle, dazu Hackschnitzel beigemischt | Mittellast im Winter |
 | **Kessel 3**, Gaskessel | Erdgas aus der Leitung von außerhalb des Tals | Spitzenlast an den kältesten Tagen, Reserve bei Revisionen |
 
-Der Dampf treibt im Maschinenhaus die Turbine; neben ihr steht, grün gestrichen, die Dampfmaschine von 1899. Kohle und Hackschnitzel kommen mit dem Zug über das Anschlussgleis entlang der Isabeaustraße, der Müll und der Klärschlamm mit den Fahrzeugen der Stadtwerke. Die Hackschnitzel stammen aus Waldpflege und Sägewerken im Tal und im Vorland.
+Der Dampf treibt im Maschinenhaus die Turbine; neben ihr steht, grün gestrichen, die Dampfmaschine von 1899. Kohle und Hackschnitzel kommen mit dem Zug über das Anschlussgleis entlang der Isabeaustraße, der Müll mit den Müllfahrzeugen, der Klärschlamm mit dem Abrollkipper der Stadtwerke. Die Hackschnitzel stammen aus Waldpflege und Sägewerken im Tal und im Vorland.
 
 **Der Kohleausstieg.** Der Kohlekessel steht auf Zeit: Bis spätestens 2038 muss er vom Netz. Die Stadtwerke wollen ihn bis dahin ganz auf Holz umstellen, doch Holz aus dem Tal gibt es wegen der Schutzgebiete nur wenig, und was aus dem Vorland kommt, kostet. Im Stadtrat wird darüber gestritten, wie viel Holz von außen das Tal kaufen will und ob eine größere Geothermie sich lohnt.
 
