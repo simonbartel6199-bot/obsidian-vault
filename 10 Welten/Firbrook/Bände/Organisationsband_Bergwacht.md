@@ -107,7 +107,7 @@
 
 ---
 
-## 3 · Struktur *(Entwurf)*
+## 3 · Struktur
 
 > **Zuschnitt.** Die Bergwacht hat zwei Köpfe: den **Verein**, der Geld, Haus und Mitglieder verwaltet, und die **Bereitschaft**, die rettet. Der Vorstand entscheidet über Anschaffungen, die Bereitschaftsleitung über alles im Einsatz.
 
