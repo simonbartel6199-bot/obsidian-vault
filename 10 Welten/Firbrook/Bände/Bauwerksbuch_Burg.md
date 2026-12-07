@@ -1282,7 +1282,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 - **Fenster:** **drei** kleine Fenster.
 - **Zugang:** Nicht öffentlich.
 
-**Glockenstube, 16–22 m.** **Vier** Schallarkaden mit hölzernen Schallläden, ein Glockenstuhl aus Eiche mit **zwei** Glocken *(Entwurf)*: die große, Ø **0,8 m**, gegossen unter Rhiannon, mit „AVE MARIA GRATIA PLENA · RHIANNON MCCCCXL“ (Gegrüßet seist du, Maria, voll der Gnade; Rhiannon 1440); die kleine, Ø **0,5 m**, mit „VIGILATE ET ORATE“ (Wachet und betet), sie läutet in der längsten Nacht zur Wache der Anwärter. Sie läuten zu Gottesdiensten und Trauungen und im Advent zum Abend. Nicht öffentlich.
+**Glockenstube, 16–22 m.** **Vier** Schallarkaden mit hölzernen Schallläden, ein Glockenstuhl aus Eiche mit **zwei** Glocken: die große, Ø **0,8 m**, gegossen unter Rhiannon, mit „AVE MARIA GRATIA PLENA · RHIANNON MCCCCXL“ (Gegrüßet seist du, Maria, voll der Gnade; Rhiannon 1440); die kleine, Ø **0,5 m**, mit „VIGILATE ET ORATE“ (Wachet und betet), sie läutet in der längsten Nacht zur Wache der Anwärter. Sie läuten zu Gottesdiensten und Trauungen und im Advent zum Abend. Nicht öffentlich.
 
 **Wege.**
 - **Führung:** Sie kommt durch das Südportal, geht zum Chor und zum Altar und über die Wendelstiege auf die Empore zum Kirchenschatz.
