@@ -17,7 +17,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 Fürstin Elen regiert für ihren minderjährigen Sohn.
 
 ## Stichworte
-- eine Garderobe aus Eiche, eine Truhenbank, ein Läufer aus Wolle; an den Wänden die Ahnengalerie mit Bildnissen der Familie: Fürstin Elen (1632), Fürst Rhydian, Fürst Gethin und Fürst Dewi, dazu Fotografien der Burgherren seit 1848 *(Entwurf)*
+- eine Garderobe aus Eiche, eine Truhenbank, ein Läufer aus Wolle; an den Wänden die Ahnengalerie mit Bildnissen der Familie: Fürstin Elen (1632), Fürst Rhydian, Fürst Gethin und Fürst Dewi, dazu Fotografien der Burgherren seit 1848
 - 1632 · Der Freikauf: Kastellanin Olwen öffnet für Fürstin Elen die Schatzkammer, zählt das Silber für den Freikauf der Stadt und schreibt jedes Stück auf; ihre Liste liegt im Archiv.
 - 1632 · Die Söldner: Hinter der Mauer wartet die Stadt, bis Fürstin Elen sie freikauft.
 - Fürstin Elen regiert für ihren minderjährigen Sohn.

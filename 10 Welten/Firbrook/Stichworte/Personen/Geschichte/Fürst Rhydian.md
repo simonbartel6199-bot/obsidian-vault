@@ -17,7 +17,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 Fürst Rhydian liebt Feste, Jagden und neue Säle.
 
 ## Stichworte
-- eine Garderobe aus Eiche, eine Truhenbank, ein Läufer aus Wolle; an den Wänden die Ahnengalerie mit Bildnissen der Familie: Fürstin Elen (1632), Fürst Rhydian, Fürst Gethin und Fürst Dewi, dazu Fotografien der Burgherren seit 1848 *(Entwurf)*
+- eine Garderobe aus Eiche, eine Truhenbank, ein Läufer aus Wolle; an den Wänden die Ahnengalerie mit Bildnissen der Familie: Fürstin Elen (1632), Fürst Rhydian, Fürst Gethin und Fürst Dewi, dazu Fotografien der Burgherren seit 1848
 - Fürst Rhydian liebt Feste, Jagden und neue Säle.
 - 1724 · Der Zoll der Stadt. Bürgermeister Graham kauft Fürst Rhydian den Zoll an beiden Pässen vollständig ab.
 

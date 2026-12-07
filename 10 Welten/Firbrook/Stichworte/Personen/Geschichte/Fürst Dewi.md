@@ -17,7 +17,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 Im Frühjahr 1848 sitzt auf der Burg Fürst Dewi aus dem Haus des Eporedorix.
 
 ## Stichworte
-- eine Garderobe aus Eiche, eine Truhenbank, ein Läufer aus Wolle; an den Wänden die Ahnengalerie mit Bildnissen der Familie: Fürstin Elen (1632), Fürst Rhydian, Fürst Gethin und Fürst Dewi, dazu Fotografien der Burgherren seit 1848 *(Entwurf)*
+- eine Garderobe aus Eiche, eine Truhenbank, ein Läufer aus Wolle; an den Wänden die Ahnengalerie mit Bildnissen der Familie: Fürstin Elen (1632), Fürst Rhydian, Fürst Gethin und Fürst Dewi, dazu Fotografien der Burgherren seit 1848
 - Unter den Grabplatten an der Kapellenwand liegen Fürst Dewi, der letzte Fürst († 1871), und Kastellanin Olwen von 1632, deren Platte ihr Siegel trägt; auf dem Rasen das Grab von Kastellan Gordon MacQuarrie († 1968), dem Gründer des Museums.
 - Im Frühjahr 1848 sitzt auf der Burg Fürst Dewi aus dem Haus des Eporedorix.
 - Dewi lässt die Burgwache vor dem Tor aufstellen, und als die Menge nicht weicht, wird geschossen.
