@@ -107,7 +107,7 @@ Altbau-Bild mit moderner Technik: außen Beaux-Arts, innen Fliesen, Backstein un
 
 **Ausstattung.** Auf der Beifahrerseite jedes Stellplatzes eine mitfahrende Abgasabsaugung an einer Deckenschiene mit rotem Schlauch, die sich am Tor selbst löst; auf der Fahrerseite ein Kabelaufroller für Ladeerhaltung und Druckluft mit Magnetstecker, der beim Anfahren abfällt. Am Pfeiler links von jedem Tor der Tortaster, der zugleich die Rundumleuchte über dem Tor schaltet. Unten an den Rutschstangen Fallschutzmatten. An beiden Seitenwänden im hinteren Teil je ein Alarmdisplay (**ca. 3,4 × 1,9 m**): in Ruhe Uhrzeit und „keine Einsätze“, bei Alarm oben in Rot das Stichwort mit Uhrzeit, darunter Klartext, Einsatzort und Meldung und unten alle Fahrzeuge der Wache, die alarmierten rot mit „ALARM“ (Stichworte: Organisationsband Feuerwehr, Kapitel 9).
 
-**Wanddeko.** Bis **2,2 m** weiß glasierte Fliesen mit einem ochsenblutroten Fries, darüber Sichtbackstein. Zwischen den Toren emaillierte Schilder mit den Rufnamen über jedem Stellplatz, über der Durchfahrt innen das Wappen der Wehr *(Wappen offen)*. An den beiden Seitenwänden zum Treppenhaus hängen um die Tür und das Alarmdisplay viele gerahmte Bilder in schwarzen Rahmen mit Passepartout: die Wache aus der Bauzeit mit Pferdegespannen vor den Toren, die Mannschaften jedes Jahrzehnts in Reihen vor der Halle, große Einsätze in der Stadt und im Tal, die Einweihung des Haupthauses um 1904 und des Südflügels um 1928, die Motorspritze von 1926 bei der Ankunft in Klosterbrunn, Feste auf dem Hof und Bilder der Jugendfeuerwehr; dazu alte Helme auf Konsolen, eine Ehrentafel aus Messing für verdiente Kameradinnen und Kameraden und eine alte Karte des Tals mit den Hydranten von damals *(Inhalte der Bilder offen, Chronik)*.
+**Wanddeko.** Bis **2,2 m** weiß glasierte Fliesen mit einem ochsenblutroten Fries, darüber Sichtbackstein. Zwischen den Toren emaillierte Schilder mit den Rufnamen über jedem Stellplatz, über der Durchfahrt innen das Wappen der Wehr. An den beiden Seitenwänden zum Treppenhaus hängen um die Tür und das Alarmdisplay viele gerahmte Bilder in schwarzen Rahmen mit Passepartout: die Wache aus der Bauzeit mit Pferdegespannen vor den Toren, die Mannschaften jedes Jahrzehnts in Reihen vor der Halle, große Einsätze in der Stadt und im Tal, die Einweihung des Haupthauses um 1904 und des Südflügels um 1928, die Motorspritze von 1926 bei der Ankunft in Klosterbrunn, Feste auf dem Hof und Bilder der Jugendfeuerwehr; dazu alte Helme auf Konsolen, eine Ehrentafel aus Messing für verdiente Kameradinnen und Kameraden und eine alte Karte des Tals mit den Hydranten von damals *(Inhalte der Bilder offen, Chronik)*.
 
 **Tore.**
 
@@ -191,7 +191,7 @@ Innen überwiegend Backsteingotik, außen bleibt die Fassade Beaux-Arts. Ein Mit
 **Türen.** Eichentür unter Spitzbogen zum Flur, Verbindungstür zur Besprechung.
 **Fenster.** Drei Fenster nach Westen.
 **Ausstattung.** Zwei Schreibtische für Wehrleiterin und stellvertretenden Wehrleiter, Aktenschränke, ein kleiner Besprechungstisch.
-**Wanddeko.** Ernennungsurkunden, Bilder der früheren Wehrleiter, das Wappen der Wehr *(Wappen offen)*.
+**Wanddeko.** Ernennungsurkunden, Bilder der früheren Wehrleiter, das Wappen der Wehr.
 
 #### Funk- und Führungsraum (vorn Süd, ca. 6 × 8,5 m)
 
@@ -229,7 +229,7 @@ Wie die Herrenumkleide, mit **ca. 30** Spinden je Seite und einer Rutschstange.
 
 Beide gleich, spiegelbildlich, im Stil der Beaux-Arts wie ihre Portale; sie sind der Eingang der Einsatzkräfte und der Weg in die Umkleiden.
 
-**Böden.** Terrazzo, im Erdgeschoss mit einer Intarsie für das Wappen der Wehr *(Wappen offen)*; Stufen aus Terrazzo mit dunklen, rutschhemmenden Kantenprofilen.
+**Böden.** Terrazzo, im Erdgeschoss mit einer Intarsie für das Wappen der Wehr; Stufen aus Terrazzo mit dunklen, rutschhemmenden Kantenprofilen.
 **Decken.** Oben eine Kassettendecke; Laternen aus Messing an Pendeln.
 **Stützen.** Keine; die Treppe trägt sich an den Wänden.
 **Türen.** Im Erdgeschoss die Tür zur Straße unter dem Portal und die Hoftür, beide mit Transponderleser; die Feuerschutztür (T30) in die Fahrzeughalle, daneben eine Infotafel. Oben die Tür in den Mittelflur. Über allen Türen Fluchtwegzeichen. Vom oberen Podest eine Bodentreppe zum Dachboden.
