@@ -41,6 +41,8 @@ Baujahre 1614–1618 · eigener Mischstil aus Weserrenaissance und neoflämische
   - [[Gebaeudefuehrer#ST-15 · Tourist-Information · B]]
 - [[Organisationsband_Stadtverwaltung]]
   - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
+- [[Stadtband]]
+  - [[Stadtband#Neustadt (Altstadt)]]
 - [[Stadtbuch]]
   - [[Stadtbuch#3a · Das Zentrum]]
   - [[Stadtbuch#Verkehr und Versorgung]]

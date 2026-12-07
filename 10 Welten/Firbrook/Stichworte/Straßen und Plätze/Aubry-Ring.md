@@ -115,6 +115,7 @@ durch Kanal- und Bahnhofsviertel über die vorhandenen Straßen, über die Ringb
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Außenposten Candlewick]]
 - [[Stadtband]]
+  - [[Stadtband#Steckbrief]]
   - [[Stadtband#Aubry-Ring]]
   - [[Stadtband#Klosterbrunn]]
   - [[Stadtband#Kirchacker]]

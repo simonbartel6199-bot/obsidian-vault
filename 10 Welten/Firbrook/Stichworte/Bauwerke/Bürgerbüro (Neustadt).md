@@ -41,6 +41,8 @@ Baujahre 1596–1601 · Weserrenaissance, Kalkstein mit Zier aus Sandstein · Ne
 - [[Organisationsband_Stadtverwaltung]]
   - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Stadtverwaltung#Bürgerbüro (ST-14)]]
+- [[Stadtband]]
+  - [[Stadtband#Neustadt (Altstadt)]]
 - [[Stadtbuch]]
   - [[Stadtbuch#3a · Das Zentrum]]
   - [[Stadtbuch#Verwaltung und Ordnung]]

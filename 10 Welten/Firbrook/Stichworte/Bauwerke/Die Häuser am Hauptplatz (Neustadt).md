@@ -39,6 +39,8 @@ Baujahre 1590–1640 · Weserrenaissance und neoflämische Renaissance · Neusta
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-02 · Die Häuser am Hauptplatz · E]]
+- [[Stadtband]]
+  - [[Stadtband#Neustadt (Altstadt)]]
 - [[Stadtbuch]]
   - [[Stadtbuch#3a · Das Zentrum]]
 - [[Viertelband_Altstadt]]

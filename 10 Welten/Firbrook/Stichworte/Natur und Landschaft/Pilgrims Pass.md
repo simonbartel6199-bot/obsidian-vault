@@ -23,9 +23,10 @@ Pass, Passstraße Ost über Glenhaven · Osten, ca. 2.260 m
 - Nach den Hängen heißt er Sonnenwald, Schattenwald, Lärchenwald, Rabenwald, Sturmwald, Ulfsholz und Mönchswald am Pilgrims Pass (Ortsnamenregister, Abschnitt 8).
 - Passbus Pilgrims Pass: Busbahnhof – Herluinstraße – Aubry-Ring – Senovirastraße – Glenhaven – Passstraße Ost über den Pilgrims Pass (ca. 2.260 m) – aus dem Tal; alle 2 Stunden.
 - Einrichtungen: Feuerwehrhaus für ein Fahrzeug, General Store mit Post und Café, Hotel mit Saloon-Bar, kleine Holzkirche, Platz mit Weihnachtsbaum, Haltestelle des Passbusses Pilgrims Pass; östlich der Passstraße das altes Bergwerk, heute Schaubergwerk mit Förderturm, Zechenhaus und Museum (ca. 1.700 m), erreichbar über einen Bergwerksweg (4 m).
+- Entfernung und Rolle: Glenhaven rund 5,3 km, das letzte Dorf vor dem Pilgrims Pass; Neelville rund 11,5 km, das Bauerndorf im Vorland (Ortsbände) .
 
 ## Verbunden mit
-- [[Gebirge]] · [[Glenhaven]] · [[Salzpass]] · [[Sonnenwald]] · [[Schattenwald]] · [[Lärchenwald]] · [[Rabenwald]] · [[Sturmwald]] · [[Ulfsholz]] · [[Mönchswald am Pilgrims Pass]] · [[Herluinstraße]] · [[Aubry-Ring]] · [[Senovirastraße]] · [[Hotel mit Saloon-Bar (Candlewick)]] · [[Pilgerhaus (Gebirge)]]
+- [[Gebirge]] · [[Glenhaven]] · [[Salzpass]] · [[Sonnenwald]] · [[Schattenwald]] · [[Lärchenwald]] · [[Rabenwald]] · [[Sturmwald]] · [[Ulfsholz]] · [[Mönchswald am Pilgrims Pass]] · [[Herluinstraße]] · [[Aubry-Ring]] · [[Senovirastraße]] · [[Hotel mit Saloon-Bar (Candlewick)]] · [[Neelville]] · [[Vorland]] · [[Pilgerhaus (Gebirge)]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
