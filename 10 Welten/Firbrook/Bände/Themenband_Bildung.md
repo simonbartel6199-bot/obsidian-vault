@@ -13,7 +13,7 @@
 | Feld | Angabe |
 |---|---|
 | **Träger der Schulen** | die Stadt, Amt 40 Schule, Kultur und Sport (Organisationsband Stadtverwaltung); Anmeldung zur Schule im Bürgerbüro |
-| **Grundschulen in der Stadt** | sieben *(Entwurf)*: Gartenfeld Ost (Lupinenweg 32, vierzügig), Gartenfeld West (Wirsingstraße 61, dreizügig), Gartenfeld Nord (FitzHamonstraße 65, vierzügig), Fischerwiek (im Schulzentrum, Sveinssonstraße 7, rund 240 Kinder in zwölf Klassen), Klosterbrunn (Ignacestraße 10, rund 160 Kinder in acht Klassen), Unterstadt (Nualastraße 7, rund 240 Kinder in zwölf Klassen), Kirchacker (Atepomarosstraße 21, rund 170 Kinder in acht Klassen) |
+| **Grundschulen in der Stadt** | sieben: Gartenfeld Ost (Lupinenweg 32, vierzügig), Gartenfeld West (Wirsingstraße 61, dreizügig), Gartenfeld Nord (FitzHamonstraße 65, vierzügig), Fischerwiek (im Schulzentrum, Sveinssonstraße 7, rund 240 Kinder in zwölf Klassen), Klosterbrunn (Ignacestraße 10, rund 160 Kinder in acht Klassen), Unterstadt (Nualastraße 7, rund 240 Kinder in zwölf Klassen), Kirchacker (Atepomarosstraße 21, rund 170 Kinder in acht Klassen) |
 | **Dorfschule** | eine: Candlewick, eine Klasse für alle Grundschuljahre, Lehrerin Eilidh Gunn |
 | **Weiterführende Schulen** | die Agatha-MacCorquodale-Schulen (GF ST-27): MacCorquodale-Gymnasium mit Platz für rund 1.700 und MacCorquodale-Realschule mit Platz für rund 950 Schülerinnen und Schüler, für die ganze Stadt und die Dörfer |
 | **Berufliche Bildung** | Ausbildung in den Betrieben des Tals; die Berufsschule liegt außerhalb des Tals |
@@ -38,17 +38,17 @@
 |---|---|---|---|---|
 | **Grundschule Gartenfeld Ost** | Lupinenweg 32, Gartenfeld | rund 1 ha, vierzügig | Gartenfeld, ein Teil der Neustadt, Neelville | Saoirse Duffy (35), Lehrerin der dritten Klasse; Thilo Beck (42), Hausmeister |
 | **Grundschule Gartenfeld West** | Wirsingstraße 61, Gartenfeld | rund 0,74 ha, dreizügig | Gartenfeld | |
-| **Grundschule Gartenfeld Nord** *(Entwurf)* | FitzHamonstraße 65, Gartenfeld | rund 1,16 ha, der ganze Block zwischen FitzHamonstraße und Tomatenweg, vierzügig | Gartenfeld um den Proinsiasplatz, ein Teil der Neustadt | Emmanuelle McBride (33), Lehrerin der ersten Klasse; Rupert Whelan (56), Hausmeister |
-| **Grundschule Fischerwiek** | im Schulzentrum, Sveinssonstraße 7 (GF ST-27) | rund 240 Kinder in zwölf Klassen *(Entwurf)* | Fischerwiek, Glenhaven | Caitlin Hayes (28), Lehrerin der ersten Klasse |
-| **Grundschule Klosterbrunn** | Ignacestraße 10, Klosterbrunn | rund 160 Kinder in acht Klassen *(Entwurf)* | Klosterbrunn, ein Teil der Neustadt | Bethany Crowther (46), Lehrerin |
-| **Grundschule Unterstadt** | Nualastraße 7, Unterstadt | rund 240 Kinder in zwölf Klassen *(Entwurf)* | Unterstadt, ein Teil der Neustadt | Clodagh Brunel (47), Lehrerin der dritten und vierten Klasse |
+| **Grundschule Gartenfeld Nord** | FitzHamonstraße 65, Gartenfeld | rund 1,16 ha, der ganze Block zwischen FitzHamonstraße und Tomatenweg, vierzügig | Gartenfeld um den Proinsiasplatz, ein Teil der Neustadt | Emmanuelle McBride (33), Lehrerin der ersten Klasse; Rupert Whelan (56), Hausmeister |
+| **Grundschule Fischerwiek** | im Schulzentrum, Sveinssonstraße 7 (GF ST-27) | rund 240 Kinder in zwölf Klassen | Fischerwiek, Glenhaven | Caitlin Hayes (28), Lehrerin der ersten Klasse |
+| **Grundschule Klosterbrunn** | Ignacestraße 10, Klosterbrunn | rund 160 Kinder in acht Klassen | Klosterbrunn, ein Teil der Neustadt | Bethany Crowther (46), Lehrerin |
+| **Grundschule Unterstadt** | Nualastraße 7, Unterstadt | rund 240 Kinder in zwölf Klassen | Unterstadt, ein Teil der Neustadt | Clodagh Brunel (47), Lehrerin der dritten und vierten Klasse |
 | **Grundschule Kirchacker** | Atepomarosstraße 21, Kirchacker | rund 170 Kinder in acht Klassen | Kirchacker, ein Teil der Neustadt | Ilka Vaughan (46), Lehrerin der dritten und vierten Klasse; Jeff Trainer (51), Hausmeister |
 | **Dorfschule Candlewick** | Backsteinhaus am Platz, Candlewick (GF BS-01) | eine Klasse für alle Grundschuljahre | Candlewick | Eilidh Gunn (36), Lehrerin |
 
 **Leitung:**
 - **Ines Iglesias (54), Rektorin der Grundschule Gartenfeld Ost** — kennt jedes der rund 320 Kinder beim Vornamen und steht jeden Morgen am Tor zum Lupinenweg. Hat auf dem Schulhof Hochbeete anlegen lassen, und jede Klasse zieht dort ihr eigenes Gemüse wie die Gärtner im Viertel.
 - **Patrick Carroll (58), Rektor der Grundschule Gartenfeld West** — spielt Fiedel und eröffnet jede Schulfeier mit einem irischen Reel. Spielt statt der Schulglocke auf dem Flur eine Melodie, wenn die Pause zu Ende ist.
-- **Lucille Cloutier (50), Rektorin der Grundschule Gartenfeld Nord** *(Entwurf)* — hat die neue Schule vom ersten Tag an aufgebaut und jedes Fach selbst eingeräumt. Läutet morgens die alte Handglocke aus der Gärtnerkirche, die Lindsay Gray ihr geliehen hat, und hat jeder Klasse ein Beet am Proinsiasplatz besorgt. Wohnt in einem Fachwerkhaus am Tomatenweg und sitzt abends mit den Nachbarinnen auf der Bank vor der Bäckerei Fontaine.
+- **Lucille Cloutier (50), Rektorin der Grundschule Gartenfeld Nord** — hat die neue Schule vom ersten Tag an aufgebaut und jedes Fach selbst eingeräumt. Läutet morgens die alte Handglocke aus der Gärtnerkirche, die Lindsay Gray ihr geliehen hat, und hat jeder Klasse ein Beet am Proinsiasplatz besorgt. Wohnt in einem Fachwerkhaus am Tomatenweg und sitzt abends mit den Nachbarinnen auf der Bank vor der Bäckerei Fontaine.
 - **Perdita Solberg (47), Rektorin der Grundschule Fischerwiek** — Enkelin einer Fischerfamilie aus der Altwiek. In der Pausenhalle hängt das Netz ihres Großvaters, und zu jedem alten Foto der Fischer im Flur kennt sie die Geschichte und erzählt sie jeder neuen Klasse.
 - **Vika Doucette (60), Rektorin der Grundschule Klosterbrunn** — hat das Klassenzimmer im Freien im kleinen Stadtwald durchgesetzt und unterrichtet dort bei jedem Wetter außer Gewitter. Kennt jeden Baum im Wald beim Namen und lässt jede neue erste Klasse einen pflanzen.
 - **Frederik Dumas (51), Rektor der Grundschule Unterstadt** — kam vor zwanzig Jahren als Lehrer aus dem Vorland und ist geblieben. Liest jeder vierten Klasse ein Kapitel aus Gérard Fontaines Chronik der Unterstadt vor und lässt die Kinder dann den Ort suchen, um den es geht.

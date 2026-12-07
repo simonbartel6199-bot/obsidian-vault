@@ -2718,7 +2718,7 @@
   "name": "Lucille Cloutier",
   "alter": 50,
   "rolle": "Rektorin der Grundschule Gartenfeld Nord",
-  "text": "*(Entwurf)* — hat die neue Schule an der FitzHamonstraße vom ersten Tag an aufgebaut und jedes Fach selbst eingeräumt. Läutet morgens die alte Handglocke aus der Gärtnerkirche, die Lindsay Gray ihr geliehen hat, und hat jeder Klasse ein Beet am Proinsiasplatz besorgt. Wohnt in einem Fachwerkhaus am Tomatenweg und sitzt abends mit den Nachbarinnen auf der Bank vor der Bäckerei Fontaine.",
+  "text": "hat die neue Schule an der FitzHamonstraße vom ersten Tag an aufgebaut und jedes Fach selbst eingeräumt. Läutet morgens die alte Handglocke aus der Gärtnerkirche, die Lindsay Gray ihr geliehen hat, und hat jeder Klasse ein Beet am Proinsiasplatz besorgt. Wohnt in einem Fachwerkhaus am Tomatenweg und sitzt abends mit den Nachbarinnen auf der Bank vor der Bäckerei Fontaine.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Im Wohngebiet am Rand",
   "kopf": [
@@ -2733,7 +2733,7 @@
   "name": "Emmanuelle McBride",
   "alter": 33,
   "rolle": "Grundschullehrerin",
-  "text": "*(Entwurf)* — hat die erste Klasse an der Grundschule Gartenfeld Nord und bringt jedem Kind im ersten Advent bei, einen Stern aus Stroh zu binden; die Sterne hängen dann bis Lichtmess in den Fenstern zur FitzHamonstraße. Fährt mit dem Rad aus dem Kanalviertel zur Schule, auch im Schnee, mit Spikes. Singt samstags im Chor der Gärtnerkirche.",
+  "text": "hat die erste Klasse an der Grundschule Gartenfeld Nord und bringt jedem Kind im ersten Advent bei, einen Stern aus Stroh zu binden; die Sterne hängen dann bis Lichtmess in den Fenstern zur FitzHamonstraße. Fährt mit dem Rad aus dem Kanalviertel zur Schule, auch im Schnee, mit Spikes. Singt samstags im Chor der Gärtnerkirche.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Im Wohngebiet am Rand",
   "kopf": [
@@ -2748,7 +2748,7 @@
   "name": "Rupert Whelan",
   "alter": 56,
   "rolle": "Hausmeister der Grundschule Gartenfeld Nord",
-  "text": "*(Entwurf)* — war dreißig Jahre Zimmermann und hält das Fachwerk der Schule selbst in Schuss; jeden Sommer streicht er ein Gefach neu, jedes Jahr in einer anderen Farbe, die die vierten Klassen wählen. Räumt im Winter den Schulhof vor sechs Uhr, damit die Kinder als Erste darauf rodeln. Tauscht mit Thilo Beck vom Lupinenweg Werkzeug und Ratschläge.",
+  "text": "war dreißig Jahre Zimmermann und hält das Fachwerk der Schule selbst in Schuss; jeden Sommer streicht er ein Gefach neu, jedes Jahr in einer anderen Farbe, die die vierten Klassen wählen. Räumt im Winter den Schulhof vor sechs Uhr, damit die Kinder als Erste darauf rodeln. Tauscht mit Thilo Beck vom Lupinenweg Werkzeug und Ratschläge.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Im Wohngebiet am Rand",
   "kopf": [
@@ -15095,7 +15095,7 @@
  {
   "name": "Emmanuelle McBride",
   "alter": 33,
-  "rolle": "Grundschule Gartenfeld Nord *(Entwurf)*",
+  "rolle": "Grundschule Gartenfeld Nord",
   "text": "FitzHamonstraße 65, Gartenfeld · rund 1,16 ha, der ganze Block zwischen FitzHamonstraße und Tomatenweg, vierzügig · Gartenfeld um den Proinsiasplatz, ein Teil der Neustadt",
   "band": "Themenband_Bildung",
   "abschnitt": "2 · Grundschulen und Dorfschule",
@@ -15110,7 +15110,7 @@
   "name": "Caitlin Hayes",
   "alter": 28,
   "rolle": "Grundschule Fischerwiek",
-  "text": "im Schulzentrum, Sveinssonstraße 7 (GF ST-27) · rund 240 Kinder in zwölf Klassen *(Entwurf)* · Fischerwiek, Glenhaven",
+  "text": "im Schulzentrum, Sveinssonstraße 7 (GF ST-27) · rund 240 Kinder in zwölf Klassen · Fischerwiek, Glenhaven",
   "band": "Themenband_Bildung",
   "abschnitt": "2 · Grundschulen und Dorfschule",
   "kopf": [
@@ -15124,7 +15124,7 @@
   "name": "Bethany Crowther",
   "alter": 46,
   "rolle": "Grundschule Klosterbrunn",
-  "text": "Ignacestraße 10, Klosterbrunn · rund 160 Kinder in acht Klassen *(Entwurf)* · Klosterbrunn, ein Teil der Neustadt",
+  "text": "Ignacestraße 10, Klosterbrunn · rund 160 Kinder in acht Klassen · Klosterbrunn, ein Teil der Neustadt",
   "band": "Themenband_Bildung",
   "abschnitt": "2 · Grundschulen und Dorfschule",
   "kopf": [
@@ -15138,7 +15138,7 @@
   "name": "Clodagh Brunel",
   "alter": 47,
   "rolle": "Grundschule Unterstadt",
-  "text": "Nualastraße 7, Unterstadt · rund 240 Kinder in zwölf Klassen *(Entwurf)* · Unterstadt, ein Teil der Neustadt",
+  "text": "Nualastraße 7, Unterstadt · rund 240 Kinder in zwölf Klassen · Unterstadt, ein Teil der Neustadt",
   "band": "Themenband_Bildung",
   "abschnitt": "2 · Grundschulen und Dorfschule",
   "kopf": [
@@ -15208,7 +15208,7 @@
   "name": "Lucille Cloutier",
   "alter": 50,
   "rolle": "Rektorin der Grundschule Gartenfeld Nord",
-  "text": "*(Entwurf)* — hat die neue Schule vom ersten Tag an aufgebaut und jedes Fach selbst eingeräumt. Läutet morgens die alte Handglocke aus der Gärtnerkirche, die Lindsay Gray ihr geliehen hat, und hat jeder Klasse ein Beet am Proinsiasplatz besorgt. Wohnt in einem Fachwerkhaus am Tomatenweg und sitzt abends mit den Nachbarinnen auf der Bank vor der Bäckerei Fontaine.",
+  "text": "hat die neue Schule vom ersten Tag an aufgebaut und jedes Fach selbst eingeräumt. Läutet morgens die alte Handglocke aus der Gärtnerkirche, die Lindsay Gray ihr geliehen hat, und hat jeder Klasse ein Beet am Proinsiasplatz besorgt. Wohnt in einem Fachwerkhaus am Tomatenweg und sitzt abends mit den Nachbarinnen auf der Bank vor der Bäckerei Fontaine.",
   "band": "Themenband_Bildung",
   "abschnitt": "2 · Grundschulen und Dorfschule",
   "kopf": [

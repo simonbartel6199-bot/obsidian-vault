@@ -15,10 +15,10 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-33 Jahre · Grundschullehrerin · Grundschule Gartenfeld Nord *(Entwurf)* · Im Wohngebiet am Rand · Gartenfeld
+33 Jahre · Grundschullehrerin · Grundschule Gartenfeld Nord · Im Wohngebiet am Rand · Gartenfeld
 
 ## Stichworte
-- *(Entwurf)* — hat die erste Klasse an der Grundschule Gartenfeld Nord und bringt jedem Kind im ersten Advent bei, einen Stern aus Stroh zu binden; die Sterne hängen dann bis Lichtmess in den Fenstern zur FitzHamonstraße
+- hat die erste Klasse an der Grundschule Gartenfeld Nord und bringt jedem Kind im ersten Advent bei, einen Stern aus Stroh zu binden; die Sterne hängen dann bis Lichtmess in den Fenstern zur FitzHamonstraße
 - Fährt mit dem Rad aus dem Kanalviertel zur Schule, auch im Schnee, mit Spikes
 - Singt samstags im Chor der Gärtnerkirche
 - FitzHamonstraße 65, Gartenfeld

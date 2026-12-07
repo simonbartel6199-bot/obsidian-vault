@@ -18,10 +18,10 @@ tags: [firbrook, stichwort, person, entwurf]
 50 Jahre · Rektorin der Grundschule Gartenfeld Nord · Im Wohngebiet am Rand · Gartenfeld
 
 ## Stichworte
-- *(Entwurf)* — hat die neue Schule an der FitzHamonstraße vom ersten Tag an aufgebaut und jedes Fach selbst eingeräumt
+- hat die neue Schule an der FitzHamonstraße vom ersten Tag an aufgebaut und jedes Fach selbst eingeräumt
 - Läutet morgens die alte Handglocke aus der Gärtnerkirche, die Lindsay Gray ihr geliehen hat, und hat jeder Klasse ein Beet am Proinsiasplatz besorgt
 - Wohnt in einem Fachwerkhaus am Tomatenweg und sitzt abends mit den Nachbarinnen auf der Bank vor der Bäckerei Fontaine
-- *(Entwurf)* — hat die neue Schule vom ersten Tag an aufgebaut und jedes Fach selbst eingeräumt
+- hat die neue Schule vom ersten Tag an aufgebaut und jedes Fach selbst eingeräumt
 - Läutet morgens die alte Handglocke aus der Gärtnerkirche, die Lindsay Gray ihr geliehen hat, und hat jeder Klasse ein Beet am Proinsiasplatz besorgt
 - Wohnt in einem Fachwerkhaus am Tomatenweg und sitzt abends mit den Nachbarinnen auf der Bank vor der Bäckerei Fontaine
 

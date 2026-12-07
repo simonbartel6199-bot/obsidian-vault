@@ -485,7 +485,7 @@ P = dict(gruen="#5f8a4a", hgruen="#8fa87a", wasser="#2f6b9e", kontur="#2a2622", 
          rot="#8a1216", ziegel_h="#c07a52", acker="#d6cc9c", fels="#a9a396", firn="#e9eff1")
 out = []
 # Entwurfsvermerk nur für noch offene Gegenstände (Simon, 07.12.2026: Bestätigtes trägt keinen Entwurfsvermerk)
-_ENTWURF_OFFEN = (lambda k: "Grundschule Gartenfeld Nord" in k or ("ST-27" in k and "Grundschule" in k))
+_ENTWURF_OFFEN = (lambda k: False)   # derzeit nichts offen; offene Gegenstände hier eintragen
 def _ohne_entwurf(m):
     k = m.group(0)
     if _ENTWURF_OFFEN(k): return k

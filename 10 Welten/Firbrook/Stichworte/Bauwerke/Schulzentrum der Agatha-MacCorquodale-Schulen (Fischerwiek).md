@@ -23,7 +23,7 @@ Baujahre 1908–1912 (Gymnasium und Realschule), 1928 (Grundschule), 1974 (Dreif
 - 1928 · Die Grundschule: Für die Kinder der Fischerwiek kommt die Grundschule mit der Pausenhalle dazu.
 - 1962–1966 · Die Erweiterung: Mit den geburtenstarken Jahrgängen reichen die Räume nicht mehr.
 - 1974 · Die Halle: Eine Dreifeldhalle in derselben Backsteinart ersetzt die alte Turnhalle.
-- Plätze: Geschossfläche rund 15.500 m² im Gymnasium und rund 8.600 m² in der Realschule, genug für rund 1.700 und rund 950 Schülerinnen und Schüler bei etwa 9 m² je Kopf; dazu rund 240 Kinder in der Grundschule .
+- Plätze: Geschossfläche rund 15.500 m² im Gymnasium und rund 8.600 m² in der Realschule, genug für rund 1.700 und rund 950 Schülerinnen und Schüler bei etwa 9 m² je Kopf; dazu rund 240 Kinder in der Grundschule.
 - Heute: die Agatha-MacCorquodale-Schulen, nach ihrer ersten Direktorin: MacCorquodale-Gymnasium, MacCorquodale-Realschule und Grundschule Fischerwiek, mit gemeinsamem Sportplatz; im Alltag „die MacCorquodale“.
 - Anlage: Gelände 320 × 230 m mit vier Bauten und Sportplatz; vorn an der Sveinssonstraße Gymnasium und Realschule, dahinter Sportplatz, Dreifeldhalle und Grundschule.
 - Gymnasium: vierflügelig um einen Innenhof, Hauptbau 80 × 16 m zur Achse, zwei Flügel je 60 × 16 m nach hinten (bis 1912 je 30 m, 1962–1966 verlängert) und ein Rückflügel 80 × 14 m von 1962–1966; der Innenhof 48 × 60 m mit Rasen, Linden und Bänken; hohes …
@@ -31,7 +31,7 @@ Baujahre 1908–1912 (Gymnasium und Realschule), 1928 (Grundschule), 1974 (Dreif
 - Wand: rotes Backsteinmauerwerk mit Bändern und Fensterrahmungen aus grün und braun glasierten Ziegeln, Friesen aus Rundbögen unter der Traufe, Mustermauerwerk in den Brüstungen und Ankern in Zierform; das Hauptportal in Haustein mit Wappenfeld.
 - Fenster: hohe Sprossenfenster, eng gereiht, weiß gestrichen, im Erdgeschoss unter Rundbögen.
 - Realschule: vierflügelig, Hauptbau 60 × 16 m zur Achse, 1962–1966 zwei Seitenflügel je 40 × 16 m und ein Rückflügel 60 × 14 m um einen Innenhof 28 × 40 m mit Rasen und Obstbäumen; zwei Geschosse und Mansarddach, Traufhöhe ca. 9,5 m, Firsthöhe ca. 15 m; gelber …
-- Grundschule: 50 × 14 m, drei Geschosse , Traufhöhe ca. 12,5 m, Dach 45°, Firsthöhe ca. 19,5 m, Geschossfläche rund 2.100 m²; roter Backstein, Dachreiter mit Schulglocke, zum Hof eine offene Pausenhalle auf Holzstützen, 20 × 6 m.
+- Grundschule: 50 × 14 m, drei Geschosse, Traufhöhe ca. 12,5 m, Dach 45°, Firsthöhe ca. 19,5 m, Geschossfläche rund 2.100 m²; roter Backstein, Dachreiter mit Schulglocke, zum Hof eine offene Pausenhalle auf Holzstützen, 20 × 6 m.
 - Dreifeldhalle: 36 × 50 m, Traufhöhe ca. 10 m, flaches Satteldach mit Lüftungsreiter über die ganze Länge; an den Längsseiten hohe Rundbogenfenster in Reihen.
 
 ## Verbunden mit

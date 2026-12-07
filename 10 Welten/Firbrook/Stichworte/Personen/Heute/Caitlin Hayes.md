@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hat die erste Klasse und führt im Dezember mit Nele Vasseur das Luciafest; sie stellt die Lichterkronen, Vasseur die Gewänder
 - Fährt jeden Morgen mit der Linie 2 aus der Neustadt und kommt immer mit einer Zimtschnecke von Andersen an
 - im Schulzentrum, Sveinssonstraße 7 (GF ST-27)
-- rund 240 Kinder in zwölf Klassen *(Entwurf)*
+- rund 240 Kinder in zwölf Klassen
 - Fischerwiek, Glenhaven
 
 ## Verbunden mit

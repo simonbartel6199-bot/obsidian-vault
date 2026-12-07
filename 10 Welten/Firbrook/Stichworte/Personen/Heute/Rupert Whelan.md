@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 56 Jahre · Hausmeister der Grundschule Gartenfeld Nord · Im Wohngebiet am Rand · Gartenfeld
 
 ## Stichworte
-- *(Entwurf)* — war dreißig Jahre Zimmermann und hält das Fachwerk der Schule selbst in Schuss; jeden Sommer streicht er ein Gefach neu, jedes Jahr in einer anderen Farbe, die die vierten Klassen wählen
+- war dreißig Jahre Zimmermann und hält das Fachwerk der Schule selbst in Schuss; jeden Sommer streicht er ein Gefach neu, jedes Jahr in einer anderen Farbe, die die vierten Klassen wählen
 - Räumt im Winter den Schulhof vor sechs Uhr, damit die Kinder als Erste darauf rodeln
 - Tauscht mit Thilo Beck vom Lupinenweg Werkzeug und Ratschläge
 
