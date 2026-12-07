@@ -309,3 +309,41 @@ Wer alle fünf Prüfungen besteht, wird Einsatzkraft und bekommt die rote Jacke 
 ### Fortbildung
 
 Jede Einsatzkraft frischt jedes Jahr Notfallmedizin und Winterrettung auf. Dazu kommt im Dezember die Lawinenübung mit der Polizei. Wer zwei Jahre keinen Dienst macht, legt die Winterprüfung neu ab.
+
+---
+
+## 8 · Nachwuchs *(Entwurf)*
+
+> **Zuschnitt.** Die meisten Einsatzkräfte kommen aus der eigenen Jugend oder von der Seilbahn. Wer im Tal am Berg aufwächst, kennt die Bergwacht, bevor er sie braucht.
+
+### Jugend
+
+| Was | Wie |
+|---|---|
+| **Wer** | rund 20 Kinder und Jugendliche von 12 bis 17 Jahren; Leitung Rosie Meunier, Gruppensprecherin Rebecca Leblanc |
+| **Gruppenstunde** | jeden zweiten Freitag in der Wache: Knoten, Erste Hilfe, Karte und Kompass, Wetter |
+| **Draußen** | einmal im Monat am Berg: Klettern am Fels, Wandern im Nationalpark, im Winter Skitour und Suche mit dem Gerät |
+| **Hüttenwochenende** | im Sommer drei Tage auf der Sturmkappenhütte mit Connor O'Reilly |
+| **Mitmachen** | bei der großen Übung im Herbst als Verletzte, mit Schminke |
+
+Mit 16 dürfen Jugendliche beim Pistendienst mitfahren, ohne eigene Aufgabe. Mit 17 können sie zum Eingangstest; Anwärter werden sie mit 18.
+
+### Wege in die Bergwacht
+
+| Weg | Wer |
+|---|---|
+| **Aus der Jugend** | rund die Hälfte der Anwärter, zuletzt Mackenzie Ekholm |
+| **Von der Seilbahn und dem Skigebiet** | Liftpersonal, Skilehrer, Pistendienst; sie kennen die Bergwacht aus dem Alltag |
+| **Quereinsteiger** | Kletterer, Bergsteiger, Pflegekräfte und Leute aus dem Rettungsdienst, die am Berg helfen wollen |
+| **Zugezogene** | wer in Glenhaven oder an der Talstation wohnt und Ski fährt |
+
+### Wie man sie findet
+
+- **Infoabend** jeden Herbst vor dem Eingangstest in der Wache.
+- **Stand am Weihnachtsmarkt** mit Akja, Suchgerät und Spendendose; die Jugend verkauft Tee.
+- **Schulen:** Rosie Meunier besucht die fünften Klassen mit einem Lawinensuchgerät und einem Hund der Hundestaffel.
+- **Seilbahn:** Fleur Owen spricht neue Liftleute in ihrem ersten Winter an.
+
+### Bleiben
+
+Von rund fünf neuen Anwärtern im Jahr werden drei bis vier Einsatzkräfte. Wer geht, geht meist zum Studium aus dem Tal; viele kommen zurück.
