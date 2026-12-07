@@ -32,11 +32,6 @@
 | Hochamt mit Chor und Orgel, Hauptgeläut ohne Nikolausglocke | sonntags; währenddessen keine Führungen | Kathedrale | Bistum Allt a' Ghiuthais | BWB Kathedrale |
 | Ruhetag des Burgmuseums | montags, außer im Advent | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
 | Jugendfeuerwehr | montags 17:30–19:30, außer in den Schulferien | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 8, 11 |
-| Übungsabend Hauptwache | dienstags ab 19:30 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 11 |
-| Übungsabend Wache Nordwest | donnerstags ab 19:30 | Wache Nordwest | Feuerwehr | OB Fw 11 |
-| Übungsabend Dorfwehr Glenhaven | jeden zweiten Mittwoch ab 19:30 | Feuerwehrhaus Glenhaven | Dorfwehr Glenhaven | Ortsband Glenhaven 5 |
-| Übungsabend Dorfwehr Neelville | jeden zweiten Montag ab 19:30 | Feuerwehrhaus Neelville | Dorfwehr Neelville | Ortsband Neelville 5 |
-| Übungsabend Dorfwehr Candlewick | jeden zweiten Donnerstag ab 19:30 | Feuerwehrhaus Candlewick | Dorfwehr Candlewick | Ortsband Candlewick 5 |
 | Probe Blaskapelle Neelville | *(offen)* | Probenraum über der Schreinerei Tator am Anger | Blaskapelle Neelville | Buch der Menschen der Dörfer, Buch der kleinen Vereine |
 | Rollende Praxis | montags und donnerstags Glenhaven, dienstags und freitags Neelville, mittwochs Candlewick, nachmittags | Dörfer | Dr. Valérie Côté, Hausärztin im Versorgungszentrum Kirchacker | Ortsband Glenhaven 4, Buch der Menschen (Kirchacker) |
 | Führung durchs Brauhaus des Klosters | samstags | Kloster, Brauhaus | Abtei St. Johannes | Viertelband Klosterbrunn 9 |
@@ -46,7 +41,6 @@
 | Curling | zwei Abende in der Woche *(Tage offen)* | Trainingshalle Eishockey an der Arena (ST-35) | Firbrook Curling Club | Buch der kleinen Vereine |
 | Spielabend des Schachclubs | donnerstags ab 19:00 | Lesesaal der Stadtbibliothek (ST-17) | Schachclub Firbrook | Buch der kleinen Vereine |
 | Stammtisch der Fischerfamilien | freitags abends | Gasthaus Zum Netz, Steinarplatz | Stammtisch der Fischerfamilien | Viertelband West, Buch der kleinen Vereine |
-| Stammtisch der Feuerwehrleute | dienstags nach dem Übungsabend | Wirtshaus am Eannaplatz, Ost | Stammtisch der Feuerwehrleute | Viertelband Ost, Buch der kleinen Vereine |
 
 ### Monatlich und vierteljährlich
 
@@ -55,11 +49,9 @@
 | Kinderfeuerwehr | 1. und 3. Freitag im Monat, 15:30–17:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 8, 11 |
 | Treffen der Ehrenabteilung der Feuerwehr | 1. Montag im Monat, 15:00 | Hauptwache, Küche | Feuerwehr | OB Fw 11 |
 | Motorspritze von 1926 polieren | 1. Sonntag im Monat, vormittags | Wache Nordwest | Feuerwehr | OB Fw 11 |
-| Gemeinsame Übung beider Feuerwachen | 2. Mittwoch im Monat ab 19:30 | wechselnd | Feuerwehr | OB Fw 11 |
 | Turmführung auf den Vierungsturm des Klosters | einmal im Monat *(Tag offen)* | Kloster, Vierungsturm | Abtei St. Johannes | Viertelband Klosterbrunn 4 |
 | Sprechstunde der Stadt in Candlewick | einmal im Monat *(Tag offen)* | Candlewick, Rathaus im Obergeschoss des General Store | Stadt | Ortsband Candlewick 4 |
 | Berufsfeuerwehrtag der Jugendfeuerwehr | 2. Samstag im Februar, Mai, September und November, 24 Stunden ab 10:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 8, 11 |
-| Dienstabend der Schnelleinsatzgruppen | 1. und 3. Mittwoch im Monat ab 19:30 | Standort des Katastrophenschutzes | Malteser | OB RD 11 |
 | Ceilidh | am ersten Samstag im Monat, im Winterhalbjahr | Saal der Stadtpfeifer, Musikschule (ST-18) | Gälische Gesellschaft Firbrook | Buch der kleinen Vereine |
 | Ordenskapitel der Ritterschaft | am ersten Freitag im Monat | Rittersaal der Burg | Ritterschaft vom Burghügel | Buch der kleinen Vereine, BWB Burg |
 | Stammtisch der Ehemaligen | jeden ersten Donnerstag im Monat | Gasthaus an der Salzbrücke, Altstadt | Stammtisch der Ehemaligen | Organisationsband Stadtverwaltung, Buch der kleinen Vereine |
@@ -111,8 +103,6 @@
 | Zeit des Weihnachtsschmucks in der Stadt | Advent | ganze Stadt | Stadt | GK |
 | Weihnachtsmarkt der Stadt | Advent | Hauptplatz, Zunftgasse, Isobelgasse, Litumaraplatz | Stadt, Amt 80 Wirtschaft und Tourismus | Stadtbuch 3a, Viertelband Neustadt 8 |
 | Großer Weihnachtsbaum der Stadt im Brunnen | Advent *(Aufstellen und Abbau offen)* | Hauptplatz, vor der Kathedrale | Stadt | GF ST-07, ST-09 |
-| Weihnachtsessen der Stadtwerke *(Entwurf)* | Advent *(Tag offen)* | Fahrzeughalle des Betriebshofs, Am Betriebshof 4 | Stadtwerke | OB SW 11 |
-| Weihnachtsfeier der Polizeiinspektion *(Entwurf)* | Advent *(Tag offen)* | Fahrzeughalle der Polizeiinspektion, Ategnatastraße 2 | Polizeiinspektion | OB Pol 11 |
 | Advent an der Kathedrale: Girlanden, Sterne in den Tambourfenstern | Advent | Kathedrale | Kathedrale | GF ST-07, BWB Kathedrale |
 | Glockenspiel mit Weihnachtsliedern, zum Schluss das Lied der Säumer | im Advent jeden Abend um 18 Uhr, etwa 15 Minuten | Kathedrale | Kathedrale | GF ST-07, BWB Kathedrale |
 | Adventskranz unter der Kuppel | Advent | Kathedrale, Vierung | Kathedrale | GF ST-07 |
@@ -148,7 +138,6 @@
 | Weihnachtsbahn: ein ET12 mit Glühwein und Musik einmal um den Aubry-Ring | Adventssonntage | Linie 3 | Verkehrsbetriebe | Themenband Nahverkehr |
 | Weihnachtsbäume, Girlanden, Kränze | Advent | Rathaus, Bibliothek, Bahnhof, Krankenhaus, Glenhaven | jeweilige Häuser | GF, GK |
 | Glühweinstand der Feuerwehr | an den vier Adventswochenenden ab 15:00 | Weihnachtsmarkt | Feuerwehr | OB Fw 11 |
-| Silvesterbereitschaft der Feuerwehr | 31. Dezember 18:00 bis 1. Januar 06:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 11 |
 | Neujahrsgeläut, ganzes Hauptgeläut | Neujahr, Mitternacht | Kathedrale | Kathedrale | BWB Kathedrale |
 | Lawinenglocke mit 14 Schlägen für die Brüder von 1094 | Christnacht, vor der Mette | Kloster, Vierungsturm | Abtei St. Johannes | BWB Kloster |
 | Christmette, danach die Torglocken | Heilige Nacht, Mitternacht | Kloster | Abtei St. Johannes | BWB Kloster |
@@ -162,7 +151,6 @@
 | Lichterzug mit Grubenlampen über den Bergwerksweg zum Mundloch | am Abend der Mettenschicht | Candlewick, Main Street – Mundloch | Grubenverein, Dorfschule | GF BS-01, Ortsband Candlewick 2 |
 | Laterne auf dem Steg des Hotels | erster Advent bis Dreikönig | Candlewick, Hotel | Hotel | Buch der Menschen der Dörfer (Candlewick) |
 | Nikolausaktion der Malteser | 6. Dezember nachmittags | Krankenhaus und Pflegeheime | Malteser | OB RD 11 |
-| Weihnachtsessen auf der Rettungswache | 24. Dezember, Tag- und Nachtdienst | Rettungswache | Malteser | OB RD 11 |
 | Weihnachtsspiel: Heimspiel im Christmas Jersey, Kurve aus Kerzenlicht | letztes Heimspiel vor Weihnachten | Stadion | Firbrook Athletic 1900 | Vereinsbuch Fußball 3, 10 |
 | Lucia-Spiel: Heimspiel im Lucia-Trikot | das Heimspiel, das dem 13. Dezember am nächsten liegt; geht dem Nordlicht-Spiel vor, wenn beide auf dasselbe Spiel fallen | Arena | Firbrook HK | Vereinsbuch Handball 3 |
 | Nordlicht-Spiel: Heimspiel im Nordlicht-Trikot zur längsten Nacht | das Heimspiel, das dem 21. Dezember am nächsten liegt | Arena | Firbrook HK | Vereinsbuch Handball 3 |
@@ -213,7 +201,6 @@
 | Schauturnen | im Frühjahr *(Tag offen)* | Dreifeldhalle der MacCorquodale-Schulen (ST-27) | TV Firbrook 1848 | Buch der kleinen Vereine |
 | Anrudern | im Mai, wenn das Schmelzwasser abgeflossen ist *(Tag offen)* | Bootshaus an der Firwater | Ruderclub Firwater | Buch der kleinen Vereine |
 | Premiere des Lustspiels der Laienbühne | im Frühjahr *(Tag offen)* | Festsaal der Burg | Laienbühne Firbrook | Buch der kleinen Vereine |
-| Mitgliederversammlung des Turmvereins | im Frühjahr *(Tag offen)* | Saal im Roten Turm (ST-54) | Turmverein | Buch der kleinen Vereine |
 | Saisonbeginn der Führungen im Schaubergwerk | im Frühjahr *(Tag offen)* | Candlewick, Altes Bergwerk (BS-02) | Grubenverein Candlewick | Buch der kleinen Vereine |
 | Saatgutbörse | im März *(Tag offen)* | Vereinsheim der Kleingärten, Gartenfeld | Kleingartenverein Firbrook | Buch der kleinen Vereine |
 | Anfischen | im April *(Tag offen)* | Firwater und Mühlkanal | Angelverein Firwater | Buch der kleinen Vereine |
@@ -264,15 +251,12 @@
 | Obelisk des Brunnens abgehoben und eingelagert | Herbst *(Rückkehr offen)* | Hauptplatz | Stadt | GF ST-09 |
 | Käsepreis: Bergkäse aus dem Vorland und aus dem Kessel, Jury aus der Stadt | Herbstmarkt *(Tag offen)* | Herbstmarkt *(Ort offen)* | Ehrbare Käsergilde vom Tal; Jury aus der Stadt | Geschichtsbuch 8, Stadtbuch, Buch der kleinen Vereine |
 | Erntewagenfest: der erste Erntewagen wird bekränzt durch die Stadt gefahren, seit 1817 | Herbst *(Tag offen)* | Stadt | *(offen)* | Geschichtsbuch 13, Stadtbuch, Themenband Nahverkehr 9 |
-| Jahreshauptübung der Feuerwehr | 3. Samstag im September, 14:00 | wechselndes Objekt | Feuerwehr | OB Fw 11 |
 | Tag der offenen Tür der Feuerwehr | 1. Sonntag im Oktober, 10:00–17:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 11 |
 | Tag der offenen Tür im Heizkraftwerk *(Entwurf)* | *(offen)* | Heizkraftwerk, Isabeaustraße 31 | Stadtwerke | OB SW 1, 8 |
 | Tag der offenen Tür der Polizeiinspektion | *(Termin offen)* | Polizeiinspektion, Ategnatastraße 2 | Polizeiinspektion | OB Pol 8 |
-| Laternentag der Polizeiinspektion: die blaue Laterne wird geputzt und wieder aufgehängt *(Entwurf)* | Frühling *(Tag offen)* | Polizeiinspektion, Ategnatastraße 2 | Polizeiinspektion | OB Pol 11 |
+| Laternentag der Polizeiinspektion: die blaue Laterne wird geputzt und wieder aufgehängt *(Entwurf)* | Samstag nach Ostern | Polizeiinspektion, Ategnatastraße 2 | Polizeiinspektion | OB Pol 11 |
 | Martinsfeuer und Martinsumzug | 11. November ab 17:00 | jährlich wechselnd Stadtplatz und Burg | Stadt; abgesichert von der Feuerwehr | OB Fw 11 |
 | Lichter an den Pestgräbern von 1566 | Allerseelen, 2. November, abends | Kirchacker, Kirchhof der Feldkirche | Leute von Kirchacker | Viertelband Kirchacker 2 |
-| Jahreshauptversammlung der Feuerwehr | 4. Freitag im November, 19:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 11 |
-| Mitgliederversammlung Firbrook Athletic 1900 e. V., danach Hauptversammlung der AG | Herbst *(Tag offen)* | *(Ort offen)* | Firbrook Athletic 1900 | Vereinsbuch Fußball 5 |
 | NFL-Draft | nach dem Finale der Playoffs | *(Ort offen)* | National Football League | Ligenband 1 |
 | Skibörse | im November *(Tag offen)* | Talstation der Seilbahn (ST-46) | SC Firbrook | Buch der kleinen Vereine |
 | Abrudern mit Bootstaufe | im Oktober *(Tag offen)* | Bootshaus an der Firwater | Ruderclub Firwater | Buch der kleinen Vereine |
@@ -294,7 +278,6 @@
 | Volksfeste | Festwiese | *(offen)* | SL |
 | Märkte | Festwiese | *(offen)* | SL |
 | Zirkus | Festwiese | *(offen)* | SL |
-| Gemeinsame Übung Vegetationsbrand der Stadt- und Dorfwehren, jährlich | *(offen)* | Feuerwehr und Dorfwehren | OB Fw 2 |
 | Gottesdienste an den hohen Festen (Ostern, Pfingsten, Weihnachten) mit dem ganzen Hauptgeläut | Kathedrale | Kathedrale | BWB Kathedrale |
 | Burgfest mit Markt und Ritterspielen *(Termin offen)* | Burghof der Ruine *Caisteal Nèill*, Neelville | Nadège Roussel und Amaury Fitz-Néel | Ortsband Neelville 6, Buch der Menschen der Dörfer |
 | Auftritte der Blaskapelle Neelville | bei jedem Fest auf dem Anger | Anger, Neelville | Blaskapelle Neelville | Ortsband Neelville 6, Buch der kleinen Vereine |

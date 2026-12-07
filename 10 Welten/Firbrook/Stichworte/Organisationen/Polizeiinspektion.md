@@ -130,7 +130,6 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
 - [[Stadtband]]
   - [[Stadtband#Unterstadt]]
 - [[Terminregister]]
-  - [[Terminregister#Advent und Weihnachten]]
   - [[Terminregister#Herbst]]
 - [[Themenband_Behoerden]]
   - [[Themenband_Behoerden#1 · Überblick]]

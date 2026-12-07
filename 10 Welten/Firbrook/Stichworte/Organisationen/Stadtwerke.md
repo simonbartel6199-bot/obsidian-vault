@@ -149,7 +149,6 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - [[Stadtband]]
   - [[Stadtband#Kirchacker]]
 - [[Terminregister]]
-  - [[Terminregister#Advent und Weihnachten]]
   - [[Terminregister#Herbst]]
 - [[Themenband_Behoerden]]
   - [[Themenband_Behoerden#2 · Die Leitstelle]]

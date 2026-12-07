@@ -530,8 +530,8 @@ Wer neu an die Ategnatastraße kommt, ob nach dem Studium oder durch Versetzung,
 
 | Anlass | Wann | Wie |
 |---|---|---|
-| **Laternentag** | einmal im Jahr im Frühling *(Tag offen)* | die blaue Laterne wird abgenommen, das Glas geputzt, das Eisen gestrichen; die oder der Älteste und die oder der Jüngste der Inspektion hängen sie gemeinsam wieder auf. Danach Kaffee und Kuchen im Hof, auch für die Nachbarn an der Mostynstraße |
-| **Weihnachtsfeier der Polizeiinspektion** | im Advent *(Tag offen)* | in der ausgeräumten Fahrzeughalle, mit Tannenbaum zwischen den Toren; die Dienstgruppe im Dienst kommt in zwei Hälften für eine Stunde dazu. Josée Harrison liest die Namen derer vor, die im Jahr aufgenommen wurden und in den Ruhestand gehen. Virginie Lévesques Zimtsterne stehen auf jedem Tisch |
+| **Laternentag** | Samstag nach Ostern | die blaue Laterne wird abgenommen, das Glas geputzt, das Eisen gestrichen; die oder der Älteste und die oder der Jüngste der Inspektion hängen sie gemeinsam wieder auf. Danach Kaffee und Kuchen im Hof, auch für die Nachbarn an der Mostynstraße |
+| **Weihnachtsfeier der Polizeiinspektion** | Freitag vor dem 3. Advent, abends | in der ausgeräumten Fahrzeughalle, mit Tannenbaum zwischen den Toren; die Dienstgruppe im Dienst kommt in zwei Hälften für eine Stunde dazu. Josée Harrison liest die Namen derer vor, die im Jahr aufgenommen wurden und in den Ruhestand gehen. Virginie Lévesques Zimtsterne stehen auf jedem Tisch |
 | **Silvester** | 31. Dezember | Thorne Johnstone und die Dienstgruppe im Dienst auf dem Hauptplatz mit Kinderpunsch |
 | **Tag der offenen Tür der Polizeiinspektion** | *(Termin offen)* | Kapitel 8 |
 

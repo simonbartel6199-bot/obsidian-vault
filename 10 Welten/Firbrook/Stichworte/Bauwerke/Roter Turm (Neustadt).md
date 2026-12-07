@@ -49,7 +49,6 @@ Baujahre um 1060, Ausschmückung bis um 1150 · romanischer Hausturm, der erste 
 - [[Terminregister]]
   - [[Terminregister#Ganzjährig, Rhythmus offen]]
   - [[Terminregister#Advent und Weihnachten]]
-  - [[Terminregister#Frühling]]
 - [[Themenband_Behoerden]]
   - [[Themenband_Behoerden#3 · Gericht und Justiz]]
 - [[Viertelband_Altstadt]]

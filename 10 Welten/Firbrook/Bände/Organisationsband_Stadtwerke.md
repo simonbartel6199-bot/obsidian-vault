@@ -356,7 +356,7 @@ Zuständig ist die jeweilige **Bereichsleitung**, im Bauhof also **Brian Power**
 | Wann | Was |
 |---|---|
 | **November** | Lars Krismes hängt die Lichterketten in der Altstadt auf und legt am ersten Advent den großen Schalter um. |
-| **Advent** | Weihnachtsessen aller Bereiche in der Fahrzeughalle des Betriebshofs; die Fahrzeuge stehen solange draußen, die Ehrungen des Jahres werden dort ausgesprochen. |
+| **Advent** | Weihnachtsessen aller Bereiche am Freitag vor dem 2. Advent *(Entwurf)* in der Fahrzeughalle des Betriebshofs; die Fahrzeuge stehen solange draußen, die Ehrungen des Jahres werden dort ausgesprochen. |
 | **Heiligabend** | Abel Carpentier fährt die letzte Tour mit und hängt an jede Tonne einen Strohstern. |
 | **Tag der offenen Tür im Heizkraftwerk** | Gwenaëlle McCarthy führt durch die Hallen, jedes Kind zieht einmal den Dampfpfeifenzug von 1899; die Auszubildenden erklären die Anlagen. |
 | **Umzüge** | Der Müllwagen von 1952 fährt mit, gefahren von den Ältesten der Müllabfuhr. |

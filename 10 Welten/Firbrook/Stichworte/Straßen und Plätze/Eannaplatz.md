@@ -45,8 +45,6 @@ der Platz vor der Feldkirche
   - [[Gebaeudefuehrer#ST-43 · Kirche mit Kirchhof · C]]
 - [[Personenband_Feuerwehr]]
   - [[Personenband_Feuerwehr#Weitere im harten Kern]]
-- [[Terminregister]]
-  - [[Terminregister#Wöchentlich]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Die Feldkirche in Kirchacker]]
 - [[Viertelband_Nord]]

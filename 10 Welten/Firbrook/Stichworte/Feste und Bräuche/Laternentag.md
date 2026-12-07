@@ -3,7 +3,7 @@ typ: fest
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-wann: "Frühling *(Tag offen)*"
+wann: "Samstag nach Ostern"
 quelle: ["Terminregister"]
 tags: [firbrook, stichwort, fest, entwurf]
 ---
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, fest, entwurf]
 Laternentag der Polizeiinspektion: die blaue Laterne wird geputzt und wieder aufgehängt 
 
 ## Stichworte
-- Rahmen: Frühling *(Tag offen)*
+- Rahmen: Samstag nach Ostern
 - Ort: Polizeiinspektion, Ategnatastraße 2
 - Ausrichter: Polizeiinspektion
 
