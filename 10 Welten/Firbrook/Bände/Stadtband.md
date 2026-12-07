@@ -217,7 +217,7 @@
 ### Einrichtungen in den Stadtteilen
 
 - **Grundschulen:** in Gartenfeld, Kirchacker und Klosterbrunn je ca. 125 × 80 m (1 ha) im Wohngebiet, mit Schulgebäude, Sporthalle und Schulhof mit Grün, ohne Sportplatz; die Grundschule der Unterstadt ebenso gegliedert.
-- **Kitas:** je zwei in Gartenfeld, Fischerwiek, Klosterbrunn, Unterstadt und Kirchacker, je ca. 50 × 50 m, mit kleinem grünem Hof abwechselnd an der Straße oder als Hinterhof; eine in der Altstadt, ca. 30 × 34 m, am Kleinplatz, der am weitesten vom Hauptplatz entfernt liegt.
+- **Kitas:** sieben in Gartenfeld, je zwei in Fischerwiek, Klosterbrunn, Unterstadt und Kirchacker, je ca. 50 × 50 m, mit kleinem grünem Hof abwechselnd an der Straße oder als Hinterhof; eine in der Altstadt, ca. 30 × 34 m, am Kleinplatz, der am weitesten vom Hauptplatz entfernt liegt; zusammen 16.
 - **Kirchen:** je eine in Gartenfeld, Fischerwiek, Klosterbrunn, Unterstadt und Kirchacker im Stil der Umgebung; in der Unterstadt und Ost mit kleinem Kirchhof.
 - **Hauptfriedhof:** in Klosterbrunn an der Innenseite des Aubry-Rings, ca. 260 × 210 m (ca. 5,5 ha), mit Friedhofskapelle, ringsum eine Straße (8 m).
 - **Freibad:** in der Unterstadt östlich neben dem Hallenbad, ca. 170 × 120 m (ca. 2 ha) mit 50-m-Becken; die Straße um Arenapark und Hallenbad schließt es ein.

@@ -3,7 +3,7 @@ typ: fest
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-quelle: ["Geschichtsbuch"]
+quelle: ["Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, fest, entwurf]
 ---
 # Weihnachtsessen der Stadtwerke

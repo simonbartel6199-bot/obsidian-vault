@@ -123,7 +123,7 @@ Für Ordnung im Tal haben immer andere gesorgt: die Säumer auf dem Weg, der Fü
 
 ### Die fünf Dienstgruppen
 
-Die Dienstgruppen A bis E wechseln im Schichtdienst; jede hat eine Dienstgruppenleitung im Rang einer Polizeihauptkommissarin oder eines Polizeihauptkommissars und dreizehn Beamtinnen und Beamte.
+Die Dienstgruppen A bis E wechseln im Schichtdienst; jede hat eine Dienstgruppenleitung im Rang einer Polizeihauptkommissarin oder eines Polizeihauptkommissars und zwölf weitere Beamtinnen und Beamte, zusammen dreizehn.
 
 **Mara Kennedy (48), Dienstgruppenleiterin A** — führt die Dienstgruppe seit acht Jahren und teilt jede Schicht selbst ein, damit niemand zwei Feste hintereinander auf der Straße steht. Kocht in jeder Nachtschicht um drei Uhr eine große Kanne schwarzen Tee mit Milch für die Wache und alle, die gerade hereinkommen, auch für die Besatzung des Rettungswagens. Singt Alt in einem Chor und tauscht dafür ihre Sonntagsdienste.
 
@@ -516,7 +516,7 @@ Nach einem schweren Einsatz bleibt die Dienstgruppe nach dem Schichtende zusamme
 |---|---|---|
 | **Die blaue Laterne** | über dem Portal an der Ategnatastraße | brennt seit 1891 jede Nacht; wer im Tal „unter der Laterne“ sagt, meint die Polizei |
 | **Die Aufschrift „Stadtwache“** | über dem Portal | ist nie geändert worden, auch nicht 1947 |
-| **Das Buch der Wache** | Archiv im Dachgeschoss, bei Aufnahmen auf dem Tresen der Wache | in Leder gebunden, darin jede und jeder, die je an der Ategnatastraße Dienst getan haben, beginnend mit Clermont Mostyn 1848 |
+| **Das Buch der Wache** | Archiv im Dachgeschoss, bei Aufnahmen auf dem Tresen der Wache | in Leder gebunden, darin jede und jeder, die je in der Stadtwache und der Polizeiinspektion Dienst getan haben, beginnend mit Clermont Mostyn 1848 |
 | **Das Archiv** | Dachgeschoss | die Akten der Stadtwache seit 1848, geführt von Uta Brandt |
 | **Die Pinnwand** | Raum der Führungsgruppe | die Einsatzpläne der großen Tage, die alten unter den neuen |
 | **Der Tee um drei** | Wache, Nachtschicht | eine Kanne für alle, die gerade da sind, seit Mara Kennedy ihn eingeführt hat |

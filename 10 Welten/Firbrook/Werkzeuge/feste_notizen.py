@@ -132,7 +132,7 @@ def main():
             for h, _ in treffer:
                 if h not in fund[TR]: fund[TR].insert(0, h)
         NN.ZIEL = ZIEL
-        NN.schreibe(name, art, alias, [], [TR] if treffer else ['Geschichtsbuch'], kurz, stw,
+        NN.schreibe(name, art, alias, [], [TR] if treffer else ([k for k in fund if k != TR][:3] or ['Geschichtsbuch']), kurz, stw,
                     [' · '.join(f'[[{v}]]' for v in verb)] if verb else [], fund, [TR, 'Geschichtsbuch'])
         p = os.path.join(ZIEL, name + '.md'); t = open(p, encoding='utf-8').read()
         zeit = '; '.join(plain(r.get('Rahmen', '')) for _, r in treffer if r.get('Rahmen'))

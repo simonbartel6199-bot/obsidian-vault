@@ -442,7 +442,7 @@ Was mehr als ein bis zwei Fahrzeuge braucht, holt die Hauptwache dazu. Der **Ret
 
 | Arbeitgeber | Wo | Beschäftigte | Woher die Zahl |
 |---|---|---|---|
-| **Polizeiinspektion** | Ategnatastraße (ST-37) | rund **110** | Wach- und Streifendienst rund um die Uhr in fünf Schichten, dazu Kriminalpolizei und Verwaltung; zuständig für Stadt und Dörfer mit zusammen über 40.000 Einwohnern und vielen Gästen |
+| **Polizeiinspektion** | Ategnatastraße (ST-37) | rund **110** | Wach- und Streifendienst rund um die Uhr in fünf Dienstgruppen, dazu Kriminalpolizei und Verwaltung; zuständig für Stadt und Dörfer mit zusammen rund 39.360 Einwohnern und vielen Gästen |
 | **Arena** | Arenapark (ST-35) | rund **80** fest, an Spieltagen dazu rund **250** Aushilfen | Betrieb, Technik, Eismeister, Gastronomie, Verwaltung und die Geschäftsstellen beider Vereine |
 | **Burg** | Burghügel (ST-34) | rund **45** | Stiftung, Museum und Führungen, Burgschenke, Turmcafé, Kochschule, Gästezimmer, Hausmeister und Gärtner |
 | **Grundschule und Kitas** | Nualastraße, Wohngebiet | rund **60** | rund 230 Grundschulkinder in zwölf Klassen, mit den Kindern aus der Neustadt, zwei Kitas mit je rund 15 Kräften |

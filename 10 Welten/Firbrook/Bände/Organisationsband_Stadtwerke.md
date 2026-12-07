@@ -2,7 +2,7 @@
 
 **Kennzeichnung:** bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-*Regeln: `Leitfaden Organisationsband.md` · Träger: Organisationsband Stadtverwaltung · Gebäude: Gebäudeführer ST-11 (Wasserturm), ST-45 (Heizkraftwerk) · Fahrzeuge: Fuhrparkdokument Stadtwerke · Netze und Anlagen: Themenband Infrastruktur (vorgemerkt)*
+*Regeln: `Leitfaden Organisationsband.md` · Träger: Organisationsband Stadtverwaltung · Gebäude: Gebäudeführer ST-11 (Wasserturm), ST-45 (Heizkraftwerk) · Fahrzeuge: Fuhrparkdokument Stadtwerke · Netze und Anlagen: Themenband Infrastruktur*
 
 ---
 
@@ -18,7 +18,7 @@
 | **Wer über Anschaffungen entscheidet** | die **Geschäftsführung** im Rahmen des Wirtschaftsplans; größere Anschaffungen nach Zustimmung des **Aufsichtsrats**; der Wirtschaftsplan wird vom Stadtrat als Gesellschafter festgestellt |
 | **Zuständigkeitsgebiet** | das ganze Tal: Stadt Firbrook und die Ortsgemeinden Glenhaven, Neelville und Candlewick, rund **39.360** Einwohner |
 | **Standorte** | **Betriebshof** an der Nordseite der Isabeaustraße im Außengebiet Ost · **Heizkraftwerk** (ST-45) · **Wasserwerk** am Hang · **Umspannwerk** · **Kläranlage** im Außengebiet Süd · **Wertstoffhof** an der Sveinssonstraße · **Splittlager** · der **Wasserturm** (ST-11) ist seit 1962 stillgelegt und bleibt im Besitz der Stadtwerke |
-| **Personalstärke** | **223 Stellen** in sechs Bereichen, dazu rund **15 Auszubildende** (Kapitel 3) |
+| **Personalstärke** | **223 Stellen** in sechs Bereichen, dazu **15 bis 17 Auszubildende** (Kapitel 3) |
 | **Dienstform** | Tagdienst Montag bis Freitag; Bereitschaft rund um die Uhr; im Winter Schichtdienst |
 | **Fahrzeugzahl** | **52** Fahrzeuge (Kapitel 5) |
 | **Gründung** | **1868** mit dem Wasserturm und dem Pumpwerk am Fluss von Glenys Paynel; 1899 kommt das Kraftwerk von Euan MacNicol hinzu, 1962 das Wasserwerk, 1968 der Umbau zum Heizkraftwerk durch Gwladys Penry (Kapitel 2) |
@@ -129,7 +129,7 @@ Unter der Geschäftsführung stehen der **kaufmännische Bereich** und fünf **t
 | Bauhof | 60 |
 | **Summe** | **223** |
 
-Dazu kommen rund **15 Auszubildende**. Der Bauhof ist mit gut 1,5 Stellen je 1.000 Einwohner des Tals stärker besetzt als im Flachland, weil Winterdienst und Gebirge es verlangen.
+Dazu kommen **15 bis 17 Auszubildende**. Der Bauhof ist mit gut 1,5 Stellen je 1.000 Einwohner des Tals stärker besetzt als im Flachland, weil Winterdienst und Gebirge es verlangen.
 
 
 ## 4 · Standorte
@@ -181,7 +181,7 @@ Der Fuhrpark folgt den Aufgaben im Tal: Winterdienst auf Pass- und Hauptstraßen
 
 ## 6 · Personal
 
-**223 Stellen** und rund **15 Auszubildende** (Kapitel 3). Benannt sind:
+**223 Stellen** und **15 bis 17 Auszubildende** (Kapitel 3). Benannt sind:
 
 | Name | Alter | Bereich | Funktion | Profil |
 |---|---|---|---|---|
@@ -242,7 +242,7 @@ Die Profile der Leitung stehen in Kapitel 3, die der übrigen in den genannten B
 | **Abwasser** | Kläranlage | Fachkraft für Abwassertechnik; Leitung mit Abwassermeister |
 | | Einstieg in Kanäle und Schächte | Unterweisung für Arbeiten in engen Räumen, Gaswarngerät, immer mit Sicherungsposten |
 | **Bauhof** | Winterdienst auf Lkw und Unimog | Führerschein C bzw. CE, Berufskraftfahrerqualifikation |
-| | Multicar, Kehrmaschinen, Kompaktlader | Führerschein C1 oder T und Einweisung |
+| | Multicar, Kehrmaschinen, Kompaktlader | Führerschein C und Einweisung |
 | | Grünpflege mit Motorsäge | Motorsägenlehrgang; Baumpflege nur mit Seilklettertechnik |
 | | Straßen | Straßenwärterin oder Straßenwärter |
 | | Lawinendienst | Befähigungsschein für Sprengarbeiten, Ausbildung in Lawinenkunde |
@@ -250,7 +250,7 @@ Die Profile der Leitung stehen in Kapitel 3, die der übrigen in den genannten B
 
 ### Wie man dahin kommt
 
-Die Stadtwerke bilden selbst aus, rund **15 Auszubildende** in sechs Berufen:
+Die Stadtwerke bilden selbst aus, **15 bis 17 Auszubildende** in sechs Berufen:
 
 | Beruf | Bereich | Dauer |
 |---|---|---|

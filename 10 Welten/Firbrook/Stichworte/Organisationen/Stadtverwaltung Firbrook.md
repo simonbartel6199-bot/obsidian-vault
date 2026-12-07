@@ -20,7 +20,7 @@ Verwaltung der eigenständigen Stadt, über der kein Kreis steht; führt auch di
 - Organe sind der Stadtrat und die hauptamtliche Bürgermeisterin
 - Rathaus am Nordbogen des Hauptplatzes (ST-08)
 - Bürgerbüro daneben, durch den gedeckten Gang verbunden (ST-14)
-- 313 Stellen in der Kernverwaltung
+- 344 Stellen in der Kernverwaltung
 - Gästebeitrag (Kurtaxe)
 - 1203 Stadtrecht mit eigenem Rat und Siegel
 - Davina Ó Néill (*1982), Bürgermeisterin

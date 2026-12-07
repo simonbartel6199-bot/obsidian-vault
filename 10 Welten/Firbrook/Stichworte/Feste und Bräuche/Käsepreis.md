@@ -3,7 +3,7 @@ typ: brauch
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-quelle: ["Geschichtsbuch"]
+quelle: ["Buch_der_Menschen_Doerfer", "Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine"]
 tags: [firbrook, stichwort, brauch, entwurf]
 ---
 # Käsepreis

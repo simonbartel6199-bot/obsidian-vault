@@ -3,7 +3,7 @@ typ: brauch
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-quelle: ["Geschichtsbuch"]
+quelle: ["Organisationsband_Rettungsdienst", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, brauch, entwurf]
 ---
 # Weihnachtsessen auf der Rettungswache

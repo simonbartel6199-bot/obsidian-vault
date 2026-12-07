@@ -22,9 +22,9 @@
 
 **Wer wofür zuständig ist.** Was durch Leitungen fließt, gehört den **Stadtwerken**: Sie erzeugen Strom und Wärme, fördern das Wasser, führen das Abwasser ab und legen die Glasfaser (Organisationsband Stadtwerke). Was befahren wird, gehört der **Stadt**: Amt 66 Tiefbau unter **Leif Petersen** plant und unterhält Straßen, Brücken und Durchlässe, der Bauhof der Stadtwerke räumt, streut und flickt in ihrem Auftrag (Organisationsband Stadtverwaltung). Die Gleise und den Güterverkehr betreiben die **Firbrooker Verkehrsbetriebe** (Themenband Nahverkehr). Die Post betreibt ihre Filialen selbst.
 
-**Was hier besonders ist.** Das Tal versorgt sich zum größten Teil selbst. Das Wasser kommt aus dem eigenen Berg, der Strom zum Großteil aus dem eigenen Heizkraftwerk und vom Wasser, die Wärme aus demselben Kraftwerk; von außen kommt nur, was das Umspannwerk ausgleicht. Gestreut wird mit Splitt, nicht mit Salz. Die Leitungen liegen in einer alten Stadt mit Mauerring, Grachten und Kanälen, unter Gassen, die kein Bagger erreicht, und an Hängen, die im Winter unter Lawinen liegen können.
+**Was hier besonders ist.** Das Tal versorgt sich zum größten Teil selbst. Das Wasser kommt aus dem eigenen Berg, der Strom zum Großteil aus dem eigenen Heizkraftwerk und vom Wasser, die Wärme aus demselben Kraftwerk; von außen kommen nur, was das Umspannwerk ausgleicht, und Erdgas, Kohle und Hackschnitzel für das Kraftwerk. Gestreut wird mit Splitt, nicht mit Salz. Die Leitungen liegen in einer alten Stadt mit Mauerring, Grachten und Kanälen, unter Gassen, die kein Bagger erreicht, und an Hängen, die im Winter unter Lawinen liegen können.
 
-**Welche Ebene es trägt.** Fast alles trägt die Stadt selbst, über ihre Ämter und ihre Unternehmen; die Ortsgemeinden hängen an den Netzen der Stadt. Von außen kommen nur der Ausgleich im Stromnetz, die Fernstraßen jenseits der Pässe und die Bahn über die Talgrenze.
+**Welche Ebene es trägt.** Fast alles trägt die Stadt selbst, über ihre Ämter und ihre Unternehmen; die Ortsgemeinden hängen an den Netzen der Stadt. Von außen kommen nur der Ausgleich im Stromnetz, Erdgas, Kohle und Hackschnitzel für das Heizkraftwerk, die Fernstraßen jenseits der Pässe und die Bahn über die Talgrenze.
 
 **Was das bedeutet:** Für den Alltag braucht das Tal nichts von außen (Stadtbuch, Kapitel 4). Wenn im Winter die Pässe zu sind, laufen Wasser, Licht und Wärme trotzdem weiter, und die Leute wissen das.
 
@@ -173,7 +173,7 @@ Dazu heizt das Heizkraftwerk den Bahnhof (Gebäudeführer ST-45).
 | **Schutz** | je eine Lawinengalerie an den Passstraßen West und Ost |
 | **Träger** | Stadt, Amt 66 Tiefbau unter **Leif Petersen**; Räumen, Streuen und Flicken durch den Bauhof der Stadtwerke |
 
-**Das Netz.** In die Altstadt führen vier Hauptstraßen von den Toren zum Hauptplatz; Durchgangsverkehr fährt außen über den Rhiannonring. Weiter draußen läuft der Aubry-Ring durch alle fünf äußeren Stadtteile, kreuzt alle Achsen und zweimal den Mühlkanal. Von ihm gehen die großen Straßen ab: die Ategnatastraße nach Norden zu Stadtverwaltung, Wasserwerk und Passstraße Nord, die Isabeaustraße nach Osten zu Betriebshöfen und Heizkraftwerk, die Senovirastraße zu Umspannwerk, Stadion und weiter nach Glenhaven, die Sveinssonstraße nach Westen zur Passstraße West, die Herluinstraße nach Süden zu Bahnhof, Kläranlage und Bundesstraße. Die Gassen der Altstadt sind 2 bis 6 m breit und gepflastert; die Hauptstraßen 12 m.
+**Das Netz.** In die Altstadt führen vier Hauptstraßen von den Toren zum Hauptplatz; Durchgangsverkehr fährt außen über den Rhiannonring. Weiter draußen läuft der Aubry-Ring durch alle fünf äußeren Stadtteile, kreuzt alle Achsen und zweimal den Mühlkanal. Von ihm gehen die großen Straßen ab: die Ategnatastraße nach Norden zu Stadtverwaltung, Wasserwerk und Passstraße Nord, die Isabeaustraße nach Osten zu Betriebshöfen und Heizkraftwerk, die Senovirastraße zu Umspannwerk, Stadion und weiter nach Glenhaven, die Sveinssonstraße nach Westen zur Passstraße West, die Herluinstraße nach Süden zu Bahnhof, Kläranlage und Bundesstraße. Die Gassen der Altstadt sind 2,5 bis 6 m breit und gepflastert; die Hauptstraßen 12 m.
 
 **Die Brücken.** Die älteste Brücke der Altstadt ist die Salzbrücke, 1558 bis 1560 von Brückenmeister Emlyn als schiefe Bogenbrücke aus Kalkstein über den Mühlkanal gebaut; die Diviciacosbrücke daneben baute Cyril Marmion 1889 neu in Backstein und Haustein. Beide hielten das Hochwasser von 1927 und tragen heute Straßenbahn und Verkehr (Gebäudeführer ST-12). Der Aubry-Ring quert den Mühlkanal auf der Ringbrücke aus dunkelrotem Backstein (ST-25). An den Grachten und am Speicherufer führen kleine Brücken und Stege über das Wasser, auf denen gusseiserne Kandelaber stehen. Amt 66 prüft alle Brücken und Durchlässe regelmäßig; Leif Petersen kennt jede von ihnen.
 
@@ -264,7 +264,7 @@ Dienstag, 15. Dezember. In der Nacht sind zwanzig Zentimeter Neuschnee gefallen.
 
 **2 Uhr · Netzleitstelle.** Im Heizkraftwerk sieht Schichtleiter **Rhys Okafor** die Fernwärme steigen: Die Stadt wird kalt, der Rücklauf kommt kühler zurück. Er lässt den Gaskessel zuschalten (Kapitel 4).
 
-**4 Uhr · Bauhof.** Die Pflüge rücken aus, zuerst zu Krankenhaus, Wachen und Schulen. **Brian Power** steht in der Disposition und schickt Multicar und Unimog in die Gassen, sobald die Hauptstraßen frei sind (Kapitel 6).
+**4 Uhr · Bauhof.** Die Pflüge rücken aus, zuerst zu Krankenhaus, Wachen und Schulen. **Brian Power** fährt selbst den ersten Pflug; **Ivy Cormier** steht in der Disposition und schickt Multicar und Unimog in die Gassen, sobald die Hauptstraßen frei sind (Kapitel 6).
 
 **5 Uhr · Engstelle.** Das Krokodil holt am Übergabebahnhof im Vorland die Wagen ab: Hackschnitzel für das Heizkraftwerk, Salz für Läden, Käsereien und Küchen, Paletten für den Weihnachtsmarkt. Die Gleise haben die Verkehrsbetriebe in der Nacht geräumt (Kapitel 7).
 
@@ -280,7 +280,7 @@ Dienstag, 15. Dezember. In der Nacht sind zwanzig Zentimeter Neuschnee gefallen.
 
 **11 Uhr · Kläranlage.** **Mona Berger** fährt ihre Runde. Das Schmelzwasser von den geräumten Straßen kommt durch die Kanäle an (Kapitel 5).
 
-**14 Uhr · Pass.** Die Lawinenkommission entscheidet, ob die Passstraßen heute geräumt werden. Wer über die Berge will, fragt vorher (Kapitel 6).
+**14 Uhr · Pass.** Die Lawinenkommission entscheidet, ob die Passstraßen heute gesperrt werden. Wer über die Berge will, fragt vorher (Kapitel 6).
 
 **16:30 Uhr · Dämmerung.** Seit kurz nach zwei liegt der Hauptplatz im Schatten der Grate; um 16:25 Uhr geht die Sonne unter, gegen 17 Uhr ist es dunkel (Natur- und Klimaband). In der Altstadt gehen die Lichterketten an, die **Lars Krismes** im November aufgehängt hat. Der Weihnachtsmarkt zieht Strom, die Netzleitstelle sieht die Last steigen (Kapitel 3).
 

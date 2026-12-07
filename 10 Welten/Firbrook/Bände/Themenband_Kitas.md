@@ -20,7 +20,7 @@
 | **Recht** | Rechtsanspruch auf einen Platz ab dem ersten Geburtstag, sieben Stunden am Stück mit Mittagessen; ab dem zweiten Geburtstag beitragsfrei |
 | **Inklusion** | alle Kinder gehen gemeinsam in die Kita ihres Viertels |
 
-**Jedes Viertel hat seine Kitas.** Die Kinder gehen zu Fuß. Die Neustadt hat keine eigene Kita; ihre Kinder gehen durch die Tore in die Kitas der Nachbarviertel.
+**Jedes Viertel hat seine Kitas.** Die Kinder gehen zu Fuß. Die Neustadt hat eine Kita, am kleinen Platz, der am weitesten vom Hauptplatz entfernt liegt.
 
 **Was das bedeutet:** Fast jedes Kind im Tal geht ab drei in die Kita, viele schon ab eins. Wer in Gartenfeld wohnt, hat sieben zur Auswahl, wer in Candlewick wohnt, fährt nach Glenhaven.
 
@@ -55,7 +55,7 @@
 
 **Eoghan Friedrich (35), Leiter der Kita der Gärtnerkirche** — einer der wenigen Männer in einer Kita; baut mit den Großen jedes Frühjahr Seifenkisten.
 
-**Eshe Graham (30), Leiterin der Kita Rhabarberweg** — jüngste Leiterin in Gartenfeld; hat eine Bücherecke mit Bilderbüchern in allen Sprachen der Kinder eingerichtet.
+**Eshe Graham (30), Leiterin der Kita Rhabarberweg** — hat eine Bücherecke mit Bilderbüchern in allen Sprachen der Kinder eingerichtet.
 
 **Hope Maddox (30), Leiterin der Kita Spargelstraße** — beginnt jeden Morgenkreis mit der Gitarre; die Eltern kennen die Lieder auswendig.
 

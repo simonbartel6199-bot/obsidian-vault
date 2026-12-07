@@ -839,7 +839,7 @@ Urquhart lehrt Finlay Hamilton das Treiben, Morag Hamilton verkauft die Wolle an
 
 ### An der Ategnatastraße
 
-*die Ein- und Zweifamilienhäuser an der Ategnatastraße, die Polizeiinspektion an der Mostynstraße, gegenüber die Stadtverwaltung*
+*die Ein- und Zweifamilienhäuser an der Ategnatastraße, die Polizeiinspektion an der Ecke zur Mostynstraße, gegenüber die Stadtverwaltung*
 
 **Shona Pugh (61), Taxifahrerin** — fährt seit dreißig Jahren Taxi und steht an Spieltagen als Erste vor dem Nordtor der Arena. Kennt jeden Schleichweg der Unterstadt, aber den Burgweg fährt sie nicht hinauf.
 

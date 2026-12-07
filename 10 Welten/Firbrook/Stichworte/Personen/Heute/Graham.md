@@ -21,7 +21,7 @@ Im Jahr 1724 kauft ihm Bürgermeister Graham im Namen der Stadt den Zoll an beid
 - Im Jahr 1724 kauft ihm Bürgermeister Graham im Namen der Stadt den Zoll an beiden Pässen vollständig ab.
 - 1724 · Der Zoll gehört der Stadt. Bürgermeister Graham kauft dem Fürsten den Zoll an beiden Pässen ab; die Zollverwaltung zieht in die Ratswaage.
 - Eshe Graham (30)
-- Eshe Graham (30), Leiterin der Kita Rhabarberweg — jüngste Leiterin in Gartenfeld; hat eine Bücherecke mit Bilderbüchern in allen Sprachen der Kinder eingerichtet.
+- Eshe Graham (30), Leiterin der Kita Rhabarberweg — hat eine Bücherecke mit Bilderbüchern in allen Sprachen der Kinder eingerichtet.
 
 ## Verbunden mit
 - [[Stadtverwaltung Firbrook]] · [[Eshe Graham]] · [[Gartenfeld]]

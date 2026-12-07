@@ -22,9 +22,9 @@
 | **Inklusion** | alle Kinder lernen gemeinsam an den Schulen ihres Viertels und im Schulzentrum |
 | **Schuljahr** | nach dem Ferienkalender des Landes (Terminregister) |
 
-**Wer was trägt.** Die Schulgebäude, die Hausmeister und die Schulwege gehören der Stadt: Amt 40 plant, Amt 66 baut und unterhält, die Verkehrsbetriebe fahren die Schüler. Die Lehrkräfte stellt das Land, genug, dass der Unterricht praktisch nie ausfällt; die Klassen sind klein, mit rund 20 Kindern. Die Isla-Hochschule trägt das Kloster.
+**Wer was trägt.** Die Schulgebäude, die Hausmeister und die Schulwege gehören der Stadt: Amt 40 plant, Amt 65 baut und unterhält, die Verkehrsbetriebe fahren die Schüler. Die Lehrkräfte stellt das Land, genug, dass der Unterricht praktisch nie ausfällt; die Klassen sind klein, mit rund 20 Kindern. Die Isla-Hochschule trägt das Kloster.
 
-**Jedes Viertel hat seine Grundschule.** Die Kinder gehen zu Fuß. Wo ein Viertel keine eigene hat, gehen sie ins nächste: die Neustadt nach Kirchacker und Gartenfeld, Glenhaven und Neelville mit der Bahn in die Stadt. Nur Candlewick, oben am Hang, hat seine eigene kleine Schule.
+**Jedes Viertel hat seine Grundschule.** Die Kinder gehen zu Fuß. Wo ein Viertel keine eigene hat, gehen sie ins nächste: die Neustadt in die Unterstadt, nach Klosterbrunn, Gartenfeld und Kirchacker, Glenhaven und Neelville mit der Bahn in die Stadt. Nur Candlewick, oben am Hang, hat seine eigene kleine Schule.
 
 **Nach der Grundschule kommen alle an denselben Ort.** Das Schulzentrum hinter dem Westtor nimmt jedes Kind der Stadt und der Dörfer auf; im Alltag heißt es „die MacCorquodale“. Wer dort war, kennt den Uhrenturm des Gymnasiums ein Leben lang.
 
@@ -111,7 +111,7 @@
 
 **Was dazugehört.** Die Schulen teilen sich Sportplatz, Dreifeldhalle und Mensa. Am Schulzentrum stellen rund 15 Schülerinnen und Schüler den Schulsanitätsdienst, ausgebildet von den Maltesern (Organisationsband Rettungsdienst). Gegenüber an der MacCorquodalestraße liegt das Jugendzentrum der Stadt, schräg gegenüber die Buchhandlung Hammond mit den Schulbüchern für die ganze Stadt, an der Haltestelle der Kiosk Strachan. Nachmittags und am Wochenende gehören Sportplatz und Innenhof den Vereinen und Läufern der Wiek.
 
-**Im Jahr.** Einmal im Jahr, am Tag der offenen Tür, darf jeder auf den Uhrenturm. Einmal im Jahr übt die Wache Nordwest mit den Schulen die Räumung (Organisationsband Feuerwehr). Im August ist die Buchhandlung Hammond bis auf die Straße voll.
+**Im Jahr.** Einmal im Jahr, am Tag der offenen Tür, darf jeder auf den Uhrenturm. Einmal im Jahr übt die Wache Nordwest mit den Schulen die Räumung. Im August ist die Buchhandlung Hammond bis auf die Straße voll.
 
 **Wann es voll ist.** Morgens zwischen halb acht und acht, wenn die Linien 2 und 3 und die RB ankommen, und mittags an der Haltestelle. In der großen Pause steht die Schlange am Kiosk Strachan.
 
@@ -246,7 +246,7 @@
 
 **Mit der Bahn aus den Dörfern.** Aus Glenhaven fahren die Kinder mit der Linie 2 bis vor das Schulzentrum. Cillian Hiscock steigt immer in den ersten Wagen, „damit ich zuerst da bin“, und Gabrielle Pittman, Lehrerin an einer Grundschule in der Stadt, sitzt vorn mit Blick auf alle und liest auf der Rückfahrt die Hefte. Aus Neelville kommen sie mit der RB zum Bahnhof; Idun Paulsen winkt jedem Dampfzug am Haltepunkt, und Clémence Brion fährt im selben Zug zur Arbeit. Aus Candlewick fährt Lachlan Weir jeden Morgen mit dem Passbus hinunter und kommt als Letzter wieder hinauf.
 
-**Ins Schulzentrum.** Nach der vierten Klasse fahren die meisten mit der Straßenbahn: Harris Oldroyd mit der Linie 3 über den Kanal, Ivy Turner mit der Linie 1, an Hamish Drummond vorbei, der ihr jeden Morgen vom Fenster zuwinkt. Die Kinder der Fischerwiek gehen zu Fuß oder fahren mit dem Rad. An der Haltestelle Schulzentrum steht ab sieben der Kiosk Strachan, und hinter dem Westtor die Schlange vor der Bäckerei Andersen.
+**Ins Schulzentrum.** Nach der vierten Klasse fahren die meisten mit der Straßenbahn: Harris Oldroyd mit der Linie 3 über den Kanal, Ivy Turner, die mit der Linie 1 noch zur Grundschule fährt, winkt jeden Morgen Hamish Drummond am Fenster zu. Die Kinder der Fischerwiek gehen zu Fuß oder fahren mit dem Rad. An der Haltestelle Schulzentrum steht ab sieben der Kiosk Strachan, und hinter dem Westtor die Schlange vor der Bäckerei Andersen.
 
 **Was lästig ist.** Morgens zwischen halb acht und acht sind die Bahnen an der Sveinssonstraße voll. Wenn der Pass zu ist, fährt der Passbus aus Candlewick nicht, und die Kinder lernen an diesen Tagen bei Eilidh Gunn in der Dorfschule mit.
 

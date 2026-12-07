@@ -3,7 +3,6 @@ typ: fest
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-wann: "*(Termin offen)*"
 quelle: ["Terminregister"]
 tags: [firbrook, stichwort, fest, entwurf]
 ---
@@ -12,10 +11,9 @@ tags: [firbrook, stichwort, fest, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Tag der offenen Tür der Polizeiinspektion
+Tag der offenen Tür der Polizeiinspektion *(Termin offen)*
 
 ## Stichworte
-- Rahmen: *(Termin offen)*
 - Ort: Polizeiinspektion, Ategnatastraße 2
 - Ausrichter: Polizeiinspektion
 
@@ -24,7 +22,7 @@ Tag der offenen Tür der Polizeiinspektion
 
 ## Fundstellen
 - [[Terminregister]]
-  - [[Terminregister#Herbst]]
+  - [[Terminregister#3 · Ohne Rahmen]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Tag der offenen Tür der Polizeiinspektion]]
   - [[Organisationsband_Polizei#Feste und Jahrestage]]

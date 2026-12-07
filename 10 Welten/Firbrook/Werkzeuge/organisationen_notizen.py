@@ -54,7 +54,7 @@ ORGS = [
   stichworte=['Firbrook ist eine eigenständige Stadt; über ihr steht kein Kreis',
    'Organe sind der Stadtrat und die hauptamtliche Bürgermeisterin',
    'Rathaus am Nordbogen des Hauptplatzes (ST-08)', 'Bürgerbüro daneben, durch den gedeckten Gang verbunden (ST-14)',
-   '313 Stellen in der Kernverwaltung', 'Gästebeitrag (Kurtaxe)',
+   '344 Stellen in der Kernverwaltung', 'Gästebeitrag (Kurtaxe)',
    '1203 Stadtrecht mit eigenem Rat und Siegel', 'Davina Ó Néill (*1982), Bürgermeisterin'],
   verbunden=['Neustadt', 'Glenhaven', 'Neelville', 'Candlewick', 'Freiwillige Feuerwehr der Stadt', 'Firbrooker Verkehrsbetriebe', 'Davina Ó Néill']),
  dict(name='Firbrooker Verkehrsbetriebe', typ='organisation', art='Unternehmen',

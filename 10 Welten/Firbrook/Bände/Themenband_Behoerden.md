@@ -13,7 +13,7 @@
 | Feld | Angabe |
 |---|---|
 | **Die Stadt** | eigenständige Stadt ohne Kreis; sie trägt die Aufgaben eines Kreises selbst, darunter Jugendamt, Sozialamt, Gesundheitsamt, Bauaufsicht, Zulassung und Ausländerbehörde (Organisationsband Stadtverwaltung) |
-| **Im Tal** | die Stadtverwaltung mit ihren Ämtern, die Polizeiinspektion, das Forstrevier des Landes mit seinem Förster |
+| **Im Tal** | die Stadtverwaltung mit ihren Ämtern, die Polizeiinspektion, die Forstreviere des Landes mit ihren Förstern |
 | **Außerhalb des Tals** | Leitstelle, Amtsgericht mit Grundbuchamt, Finanzamt, Agentur für Arbeit und Jobcenter, Vermessungs- und Katasteramt, Landwirtschaftsbehörde, Straßenbehörde des Landes, Bundespolizei, Wetterdienst und Lawinenwarndienst |
 
 **Was außerhalb sitzt, bleibt ohne Ort.** Die Behörden außerhalb des Tals werden nur mit ihrer Aufgabe genannt. Vieles geht per Post oder online.
@@ -39,7 +39,7 @@
 | Notfall | alarmiert das nächste freie, geeignete Rettungsmittel, das MIC nach eigenem Indikationskatalog, den Rettungshubschrauber, wenn er schneller ist; nachts die Rufbereitschaft der Dörfer per Meldeempfänger | Organisationsband Rettungsdienst Kap. 9 |
 | viele Verletzte | löst die Alarmstufe MANV aus | Organisationsband Rettungsdienst Kap. 9 |
 | Krankentransport | nimmt die Anmeldung mit ärztlicher Verordnung an und plant die Fahrten | Organisationsband Rettungsdienst Kap. 9 |
-| Fachberater | ruft sie auf Anforderung der Einsatzleitung: die Fachberater der Wehr, die in ihrem Beruf bei den Stadtwerken, der Bahn, der Seilbahn, im Forst und auf den Höfen arbeiten | Organisationsband Feuerwehr Kap. 3 |
+| Fachberater | ruft sie auf Anforderung der Einsatzleitung: Fachberater von außerhalb der Wehr, die in ihrem Beruf bei den Stadtwerken, der Bahn, der Seilbahn, im Forst und auf den Höfen arbeiten | Organisationsband Feuerwehr Kap. 3 |
 
 **Was das bedeutet:** Die Stimme am Notruf sitzt nicht im Tal. Wer dort anruft, wird nach Straße, Viertel und Dorf gefragt, und alarmiert wird, was in Firbrook steht.
 
@@ -89,7 +89,7 @@
 | Wald | Wem er gehört | Wer ihn betreut |
 |---|---|---|
 | **Stadtwald und Talwald** | der Stadt | Revier Stadtwald des Landes, Försterin Wiebke Hansen-Feddersen |
-| **Bergwald und Schutzwald** über den Pässen, außerhalb des Nationalparks | dem Land | Revier Bergwald des Landes, Revierförster Aedd Lutz |
+| **Bergwald und Schutzwald** über den Pässen, im Nationalpark | dem Land | Revier Bergwald des Landes, Revierförster Aedd Lutz |
 | **Nationalpark** im Gebirge, seit 1984 | dem Tal | Amt 69 Nationalpark der Stadt, Leiterin Kerensa Gravel (Organisationsband Stadtverwaltung) |
 
 **Das Forsthaus.** Beide Reviere sitzen im Forsthaus an der Ategnatastraße 22 im Außengebiet Nord, am Waldrand gleich hinter dem Wasserwerk. Das Land betreut auch den Wald der Stadt.

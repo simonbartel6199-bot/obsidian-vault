@@ -24,6 +24,6 @@ Laternentag der Polizeiinspektion: die blaue Laterne wird geputzt und wieder auf
 
 ## Fundstellen
 - [[Terminregister]]
-  - [[Terminregister#Herbst]]
+  - [[Terminregister#Frühling]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Feste und Jahrestage]]

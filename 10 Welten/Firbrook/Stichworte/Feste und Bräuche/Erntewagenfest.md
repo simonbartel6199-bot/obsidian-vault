@@ -3,7 +3,7 @@ typ: fest
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Erntewagen"]
-quelle: ["Geschichtsbuch"]
+quelle: ["Geschichtsbuch", "Ortsband_Glenhaven", "Stadtbuch"]
 tags: [firbrook, stichwort, fest, entwurf]
 ---
 # Erntewagenfest
