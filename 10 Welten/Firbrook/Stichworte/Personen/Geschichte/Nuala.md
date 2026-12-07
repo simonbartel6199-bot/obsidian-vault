@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00154
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00154"]
-zeit: "1349–1908 (Jahreszahlen in den Fundstellen)"
+zeit: "1349–1909 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Bildung", "Themenband_Gesundheitsversorgung", "Viertelband_Altstadt", "Viertelband_Nord", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
@@ -27,10 +27,10 @@ Das Spital der Nuala vor dem Untertor wird in Stein gebaut, mit Saal, Kapelle un
 - Darin stehen acht Figuren von ca. 1,8 m: Christus als Weltenrichter nach Westen, daneben Maria und Nikolaus und die Gestalten des Tals: Ategnata, die Gründerin, Senovira, die Hirtin, Fionnán, der erste Christ im Tal, Komtur Herluin, der nach der Schlacht den Frieden stiftete, und die Heilerin Nuala.
 - Spital der Nuala
 - Das Spital der Nuala vor dem Untertor wird in Stein gebaut, mit Saal, Kapelle und Kreuzgang
-- … weitere 23 Stellen in den Fundstellen
+- … weitere 24 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Herluin]] · [[Senovira]] · [[Mairi]] · [[Fürst Gethin]] · [[Florent]] · [[Fionnán]] · [[Bronwen Ó Ceallaigh]] · [[Spital der Nuala (Neustadt)]] · [[Gwilym Bernhardt]]
+- [[Herluin]] · [[Senovira]] · [[Morven]] · [[Mairi]] · [[Fürst Gethin]] · [[Florent]] · [[Fionnán]] · [[Bronwen Ó Ceallaigh]] · [[Spital der Nuala (Neustadt)]] · [[Gwilym Bernhardt]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-65 · Spital der Nuala · A]]
@@ -45,6 +45,7 @@ Das Spital der Nuala vor dem Untertor wird in Stein gebaut, mit Saal, Kapelle un
 - [[Themenband_Bildung#4 · Berufliche Bildung]]
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]
 - [[Themenband_Gesundheitsversorgung#7 · Hebammen und Geburt]]
+- [[Themenband_Gesundheitsversorgung#11 · Was quer liegt]]
 - [[Viertelband_Altstadt#5 · Grün und Freiflächen]]
 - [[Viertelband_Nord#1349 und 1372 · Pest und Hochwasser]]
 - [[Viertelband_Nord#Die Straßen]]

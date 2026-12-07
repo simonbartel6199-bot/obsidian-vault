@@ -116,6 +116,7 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Themenband_Gesundheitsversorgung#1 · Überblick]]
   - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]
   - [[Themenband_Gesundheitsversorgung#9 · Rettungsdienst, Luftrettung und Bergwacht]]
+  - [[Themenband_Gesundheitsversorgung#11 · Was quer liegt]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#2 · Das Bistum und die Kathedrale]]
 - [[Themenband_Vereine_und_Sport]]

@@ -247,3 +247,23 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 ## 10 · Gesundheitsamt
 
 **Amt 53 Gesundheitsamt** der Stadt im Nordflügel der Stadtverwaltung an der Ategnatastraße (ST-62), rund **16** Stellen, Leitung Amtsärztin **Dr. Sirona Antoniou** (54), zuständig für die Stadt und die drei Dörfer. Es überwacht Infektionsschutz und Hygiene in Krankenhaus, Pflegeheimen, Kitas, Schulen und Bädern und die Qualität des Trinkwassers, berät mit dem Sozialpsychiatrischen Dienst Menschen in seelischen Krisen und erstellt die amtsärztlichen Gutachten (Themenband Behörden, Kapitel 8; Organisationsband Stadtverwaltung).
+
+## 11 · Was quer liegt
+
+**Ein Träger für Krankenhaus, Heime und Versorgungszentrum.** Weil alles zur Klinikum Firbrook gGmbH gehört, laufen Befunde, Betten und Personal zwischen den Häusern ohne Umweg. Die Geriatrie entlässt ins Haus MacPhail, das Versorgungszentrum schickt in die Ambulanzen, die Pflegeschule bildet für alle drei aus.
+
+**Das Krankenhaus und der Rettungsdienst.** Tür an Tür: Die Notaufnahme liegt gegenüber der Wache, die Notärzte auf NEF, MIC und Hubschrauber kommen aus der Anästhesie und der Notaufnahme, der Leitende Notarzt aus dem Haus (Organisationsband Rettungsdienst). Die Pflegeschule übt jedes Jahr mit der Wache.
+
+**Dieselben Leute in zwei Rollen.** Francisca Hamilton ist Oberärztin der Anästhesie und Bereitschaftsärztin der Bergwacht; Tobias Ahmadi Leitender Oberarzt der Unfallchirurgie und Leitender Notarzt; Kaja Nyström Physiotherapeutin und Wachleiterin Nordwest der Feuerwehr; Arjun Gupta Apotheker und Fachmann der Wehr für Gefahrstoffe; Aurélie Chevalier-Brandt Hausärztin und im Sanitätsdienst der Wehr; Kenji Wolff Rettungssanitäter und stellvertretender Wachleiter Nordwest.
+
+**Die Kirchen.** Seelsorge im Krankenhaus mit Pfarrerin Annette Leduc, Pfarrerinnen und Pfarrer in den Pflegeheimen, ökumenische Notfallseelsorge (Themenband Kirchen und Glaube, Kapitel 8).
+
+**Stadtwerke und Winter.** Der Bauhof räumt zuerst die Zufahrten zu Krankenhaus, Wachen und Schulen; Brian Power fährt beim ersten Schnee um vier Uhr morgens selbst den ersten Pflug zum Krankenhaus (Organisationsband Stadtwerke). Das Krankenhaus hängt an der Fernwärme des Heizkraftwerks und hat eigenen Notstrom.
+
+**Die Kitas.** Die Kita im Westen in Klosterbrunn öffnet um sechs, damit die Pflegekräfte zur Frühschicht können (Themenband Kitas).
+
+**Konkurrenz um dieselben Leute.** Krankenhaus, Pflegeheime und Rettungsdienst suchen dieselben Pflegekräfte; der Rettungsdienst wirbt mit verkürzter Ausbildung aus der Pflege (Organisationsband Rettungsdienst, Kapitel 8). Dass das Klinikum trotzdem genug Leute hat, liegt an der eigenen Pflegeschule und daran, dass viele, die zum Studium gehen, zurückkommen.
+
+**Geschichte.** Das Spital der Nuala vor dem Untertor (GF ST-65) ist seit 1909 Stadtarchiv und Museum der Heilkunde; im Spitalsaal erzählt das Museum von Nuala, Mairi, Morven und Bronwen Ó Ceallaigh. Straßen in Klosterbrunn tragen die Namen derer, die das Tal gepflegt haben: Ó-Ceallaigh-Straße, MacPhailstraße, Mairistraße, Morvenstraße, Ogilvystraße.
+
+**Überschneidungen mit anderen Bänden.** Rettungsdienst, Bergwacht, Feuerwehr und Gesundheitsamt in ihren Bänden; die Pflegeschule im Themenband Bildung; die Kur auch im Themenband Sehenswürdigkeiten und Tourismus *(vorgemerkt)*; Gebäude im Gebäudeführer.
