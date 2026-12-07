@@ -161,3 +161,35 @@
 Eine Wintersaison hat rund 120 Tage. Der Pistendienst braucht an jedem Tag 3 Einsatzkräfte, zusammen rund **360 Dienste**; der Wachdienst an rund 40 Wochenend- und Ferientagen je 4, rund **160 Dienste**; der Sommerdienst an rund 30 Tagen je 3, rund **90 Dienste**. Das sind rund **610 Dienste** im Jahr, bei 70 Aktiven rund **9 je Kopf**, dazu Einsätze, Ausbildung und Übungen. Wer Familie und Beruf hat, kann das tragen; mit weniger als 60 Aktiven nicht mehr. Die rund 15 Anwärter decken, wer jedes Jahr aufhört.
 
 > **Was das bedeutet:** Wer im Tal in der Bergwacht ist, steht im Winter etwa jedes zweite Wochenende einen Tag an der Bergstation. Der Rest des Jahres gehört dem Pieper.
+
+---
+
+## 4 · Standorte *(Entwurf)*
+
+> **Zuschnitt.** Die Bergwacht hat ein Haus im Tal und einen Raum auf dem Berg. Dazwischen liegen die Seilbahn und die Hütten, in denen sie im Gebirge unterkommt.
+
+### Bergrettungswache, Ategnatastraße 39
+
+Das eigene Haus der Bergwacht steht neben der Talstation (GF ST-46), am Ende der Ategnatastraße, vor dem Weiher Nordost. Gebaut im Stil der Talstation: Erdgeschoss aus Feldstein, Obergeschoss aus Rundholz, steiles Satteldach mit Zedernschindeln. Das Grundstück gehört der Stadt, das Haus dem Verein.
+
+| Geschoss | Räume |
+|---|---|
+| **Erdgeschoss** | Fahrzeughalle mit vier Toren zum Vorplatz; Werkstatt und Gerätelager; Trockenraum für Seile und Kleidung; Zwinger für die Hunde der Hundestaffel mit Auslauf hinter dem Haus |
+| **Obergeschoss** | Einsatzzentrale mit Funk und Lagekarte; Schulungsraum für 40 Personen, zugleich Saal der Versammlungen; Küche; Ruheraum mit vier Betten für den Wachdienst |
+| **Vorplatz** | Abstellfläche für Anhänger und Pistenfahrzeug, Zufahrt von der Ategnatastraße |
+
+**Maße:** rund **30 × 14 m**, Vorplatz rund **32 × 16 m**. An der Wand zur Talstation hängt die Tafel für die Toten von 1994.
+
+### Stützpunkt Bergstation
+
+Im Erdgeschoss der Bergstation (GF ST-46) hat die Bergwacht einen Raum mit Tor zur Piste: Sanitätsraum mit zwei Liegen, Funk, Akja-Lager und Gerät für den Pistendienst. Von hier fährt der Pistendienst jeden Morgen mit der ersten Bahn.
+
+### Hütten im Gebirge
+
+| Hütte | Lage | Was die Bergwacht dort hat |
+|---|---|---|
+| **Sturmkappenhütte** | im Westen, ca. 2.310 m (GF) | Winterraum, Notfallkiste mit Decken, Verbandszeug und Funkgerät |
+| **Morgenfeuerhütte** | im Osten, ca. 2.380 m (GF) | wie Sturmkappenhütte |
+| **Karseehütte** | am Karsee (GF), Bergsteigerverein | Funkgerät und Trage; die Hüttenwirtin ruft die Bergwacht |
+
+> **Was das bedeutet:** Wer an der Talstation in die Seilbahn steigt, kommt an der Bergwacht vorbei. Wer oben aus der Bahn steigt, auch.

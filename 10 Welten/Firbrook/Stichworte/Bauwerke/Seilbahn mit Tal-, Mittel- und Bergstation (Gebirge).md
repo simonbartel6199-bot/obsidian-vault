@@ -41,6 +41,8 @@ Baujahre 1938, erneuert 1994–1996 · Pendelbahn mit Stationen im Rustikalstil 
   - [[Buch_der_kleinen_Vereine#SC Firbrook]]
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#1 · Überblick, Träger und Finanzierung]]
+  - [[Organisationsband_Bergwacht#Bergrettungswache, Ategnatastraße 39]]
+  - [[Organisationsband_Bergwacht#Stützpunkt Bergstation]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Sport und Freizeit]]
   - [[Stadtbuch#Im Gebirge]]

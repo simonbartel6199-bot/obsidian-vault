@@ -3935,7 +3935,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 - **Kabinen:** rot lackiert mit cremefarbenem Band, große Fenster ringsum, Dach mit Laufbühne.
 - **Talstation:** **40 × 18 m**, Sockel und Erdgeschoss aus Feldstein, darüber die Seilhalle aus Rundholz unter steilem Satteldach (**45°**) mit Zedernschindeln, Firsthöhe **ca. 16 m**; zur Stadt eine Halle auf Rundholzstützen als Eingang, ein Kamin aus Feldstein über den First; im Erdgeschoss der Vereinsraum und der Skikeller des SC Firbrook.
 - **Mittelstation:** **30 × 15 m**, wie die Talstation, kleiner, mit umlaufender Veranda auf Rundholzstützen; bergseitig der Stützverbau gegen Lawinen.
-- **Bergstation:** **30 × 15 m**, ganz aus Feldstein bis unter das Dach, Seilhalle mit Holzbindern, flacheres Dach (**30°**) mit Schneefang; davor eine Aussichtsterrasse mit Brüstung aus Feldstein, **ca. 60 m** vom Berggasthaus (ST-49).
+- **Bergstation:** **30 × 15 m**, ganz aus Feldstein bis unter das Dach, Seilhalle mit Holzbindern, flacheres Dach (**30°**) mit Schneefang; davor eine Aussichtsterrasse mit Brüstung aus Feldstein, **ca. 60 m** vom Berggasthaus (ST-49). Im Erdgeschoss der Stützpunkt der Bergwacht: Sanitätsraum mit zwei Liegen und Akja-Lager mit Tor zur Piste *(Entwurf)*.
 - **Zierrat:** an allen Stationen Schriftbänder in geschnitzten Holzlettern, Laternen an den Stützen der Hallen.
 
 
