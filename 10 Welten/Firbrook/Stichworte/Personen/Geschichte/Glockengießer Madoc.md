@@ -14,10 +14,10 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Namensregister: Scherznamen (Abschnitt 8), Beinamen, alte Familiennamen (Abschnitt 7) und Berufe vor Namen („Glockengießer Madoc“) *(Entwurf)*
+Namensregister: Scherznamen (Abschnitt 8), Beinamen, alte Familiennamen (Abschnitt 7) und Berufe vor Namen („Glockengießer Madoc“)
 
 ## Stichworte
-- Namensregister: Scherznamen (Abschnitt 8), Beinamen, alte Familiennamen (Abschnitt 7) und Berufe vor Namen („Glockengießer Madoc“) *(Entwurf)*
+- Namensregister: Scherznamen (Abschnitt 8), Beinamen, alte Familiennamen (Abschnitt 7) und Berufe vor Namen („Glockengießer Madoc“)
 - Das Hauptgeläut goss Glockengießer Madoc 1520 im Hof hinter dem Chor aus dem Erz der geschmolzenen Glocken; die Inschriften stehen in lateinischen Großbuchstaben am Hals.
 - 1520 · Das neue Geläut: Glockengießer Madoc gießt im Hof hinter dem Chor aus dem geschmolzenen Erz das neue Geläut, darunter die Nikolausglocke.
 - Glocken. Acht Glocken: sechs im Vierungsturm, gegossen 1528 von Glockengießer Madoc in seiner Gießhütte zur Vollendung des Neubaus — derselbe Gießer, der 1520 das Geläut der Kathedrale goss, sodass beide Geläute aus einer Hand stammen —, und die beiden Torglocken im Glockengiebel aus romanischer Zeit, die ältesten Glocken im Tal.

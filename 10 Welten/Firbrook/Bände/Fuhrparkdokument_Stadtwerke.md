@@ -65,7 +65,7 @@ Dieses Dokument führt die Technik aller Fahrzeuge der Stadtwerke Firbrook: Fahr
 |---|---|---|---|---|---|---|---|
 | SW 37 | 1 | Kanalreinigungsfahrzeug | Scania G 450 B6x4 | Schmidt Saug-Druck | — | 26.000 kg | Betriebshof, Fahrzeughalle |
 | SW 38 | 1 | Saugfahrzeug | Mercedes-Benz Arocs 2640, 6×4 | Schmidt Poseidon 15 | — | 26.000 kg | Betriebshof, Fahrzeughalle |
-| SW 53 *(Entwurf)* | 1 | Abrollkipper für Klärschlamm | MAN TGS 26.430, 6×2-4 BL | Meiller Abrollkipper, zwei abgedeckte Schlammmulden | — | 26.000 kg | Betriebshof, Fahrzeughalle |
+| SW 53 | 1 | Abrollkipper für Klärschlamm | MAN TGS 26.430, 6×2-4 BL | Meiller Abrollkipper, zwei abgedeckte Schlammmulden | — | 26.000 kg | Betriebshof, Fahrzeughalle |
 
 ### Netze und alle Bereiche
 
@@ -80,7 +80,7 @@ Dieses Dokument führt die Technik aller Fahrzeuge der Stadtwerke Firbrook: Fahr
 |---|---|---|---|---|---|---|---|
 | SW 52 | 1 | Müllwagen, Baujahr 1952 | Mercedes-Benz L 3500 | Kuka, Drehtrommel | — | — | Betriebshof |
 
-**Zusammen: 53 Fahrzeuge** *(Entwurf)* (Entsorgung 10 + Bauhof Winter 14 + Grün 5 + Kehren 7 + Abwasser 3 + Netze und alle Bereiche 13 + Tradition 1), wie im Organisationsband, Kapitel 5.
+**Zusammen: 53 Fahrzeuge** (Entsorgung 10 + Bauhof Winter 14 + Grün 5 + Kehren 7 + Abwasser 3 + Netze und alle Bereiche 13 + Tradition 1), wie im Organisationsband, Kapitel 5.
 
 ---
 
@@ -434,7 +434,7 @@ Dieses Dokument führt die Technik aller Fahrzeuge der Stadtwerke Firbrook: Fahr
 
 **Besonderheiten.** Leert Schächte, Gruben und Sandfänge.
 
-### SW 53 · Abrollkipper für Klärschlamm · Betriebshof, Fahrzeughalle *(Entwurf)*
+### SW 53 · Abrollkipper für Klärschlamm · Betriebshof, Fahrzeughalle
 
 **Fahrgestell und Motor.** **MAN TGS 26.430**, dreiachsig 6×2-4 BL mit gelenkter Nachlaufachse.
 
