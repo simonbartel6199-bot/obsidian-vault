@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - Sohn einer Hebamme des Hauses und selbst auf der Station Nuala geboren; seit dreißig Jahren im Krankenhaus, seit zehn Ärztlicher Direktor
-- Macht einmal in der Woche die Chefvisite und die Visiten seiner Privatpatienten und kennt die Hälfte der Patienten von früher
+- Kennt die Hälfte der Patienten von früher
 - Fragt jeden neuen Assistenzarzt wie Julian Farley als Erstes, ob er schon auf dem Salzpass war
 - Hat das alte Stethoskop von Bronwen Ó Ceallaigh als Leihgabe aus dem Museum der Heilkunde in seinem Zimmer hängen
 

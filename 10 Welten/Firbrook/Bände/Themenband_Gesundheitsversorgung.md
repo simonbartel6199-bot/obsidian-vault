@@ -6,8 +6,6 @@
 
 **Gliederung:** 1 Überblick · 2 Das Krankenhaus · 3 Das Medizinische Versorgungszentrum · 4 Praxen und Apotheken in den Vierteln · 5 Die Pflegeheime · 6 Die Dörfer und die Rollende Praxis · 7 Hebammen und Geburt · 8 Die Kur an der Quelle · 9 Rettungsdienst, Luftrettung und Bergwacht · 10 Gesundheitsamt · 11 Was quer liegt · 12 Wenn man krank wird
 
-**Grundsatz für diesen Band (Simon):** Das Klinikum ist bewusst besser aufgestellt als in der Wirklichkeit, personell wie menschlich. Es hat seine Abteilungen behalten, genug Leute auf den Stationen und Zeit für die Patienten. Fachlich bleibt alles richtig: Versorgungsstufe, Abteilungen, Dienste und Wege folgen dem, wie es wirklich funktioniert.
-
 ---
 
 ## 1 · Überblick
@@ -66,7 +64,7 @@
 
 **Yasmin Duncan (54), Geschäftsführerin der Klinikum Firbrook gGmbH** — im Tal geboren, hat draußen Betriebswirtschaft studiert und ein Haus in der großen Stadt saniert. Kam vor zwölf Jahren zurück, als der Rat über einen privaten Käufer für das Krankenhaus stritt, überzeugte ihn, das Haus städtisch zu lassen, und rechnet seitdem jedes Jahr vor, dass es sich trägt. Hat ihr Büro im Sitzungssaal mit der Vertäfelung und geht jeden Freitag einmal durch alle Pavillons, um auf jeder Station zu fragen, was fehlt.
 
-**Dr. Patrice McNamara (57), Ärztlicher Direktor, Chefarzt der Inneren Medizin** — Sohn einer Hebamme des Hauses und selbst auf der Station Nuala geboren; seit dreißig Jahren im Krankenhaus, seit zehn Ärztlicher Direktor. Macht einmal in der Woche die Chefvisite und die Visiten seiner Privatpatienten und kennt die Hälfte der Patienten von früher. Fragt jeden neuen Assistenzarzt wie Julian Farley als Erstes, ob er schon auf dem Salzpass war. Hat das alte Stethoskop von Bronwen Ó Ceallaigh als Leihgabe aus dem Museum der Heilkunde in seinem Zimmer hängen.
+**Dr. Patrice McNamara (57), Ärztlicher Direktor, Chefarzt der Inneren Medizin** — Sohn einer Hebamme des Hauses und selbst auf der Station Nuala geboren; seit dreißig Jahren im Krankenhaus, seit zehn Ärztlicher Direktor. Kennt die Hälfte der Patienten von früher. Fragt jeden neuen Assistenzarzt wie Julian Farley als Erstes, ob er schon auf dem Salzpass war. Hat das alte Stethoskop von Bronwen Ó Ceallaigh als Leihgabe aus dem Museum der Heilkunde in seinem Zimmer hängen.
 
 **Sian Gautier (50), Pflegedirektorin** — hat an der Pflegeschule im Haus gelernt und ist von der Station über die Intensivstation in die Pflegedirektion gekommen. Hat durchgesetzt, dass die Loggien Tagesräume bleiben und nie Lager werden. Erzählt jedem neuen Kurs der Pflegeschule von Shona MacPhail und arbeitet eng mit Megan Bramwell auf der Station Nuala und Muira Richard an der Pflegeschule.
 
@@ -109,7 +107,7 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 | **Neustadt** | Hausarztpraxis Dr. Bradshaw, Diviciacosstraße 28; Physiotherapie im Hinterhaus; weitere Praxen in den Obergeschossen der Hauptstraßen | Apotheke Diviciacosstraße 26 | Dr. Claire Bradshaw (52), Natalie Winter (49), Lauren Sandford (44) |
 | **Gartenfeld** | Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie | **drei**: am Bahnhofsplatz 1, am Proinsiasplatz 3, an der Herluinstraße 116 | Priya Kennedy (38), Solène Mercier (35), Aurélie Chevalier-Brandt (44), Teodora Vasileiou (41) |
 | **Fischerwiek** | Hausarzt Sveinssonstraße 24, Kinderarztpraxis Dr. Bancroft Sveinssonstraße 28, Zahnarzt Sveinssonstraße 22 | Sveinssonstraße 26 | Dr. Kelly Bancroft (44) |
-| **Klosterbrunn** | das Krankenhaus; Ärztinnen und Ärzte mit Praxis im Erdgeschoss ihrer Cottages; Physiotherapie | **Apotheke am Park**, Ó-Ceallaigh-Straße 32 | Hannah Sutherland (36), Virginie Archambault (43), Yuki Sato (26) |
+| **Klosterbrunn** | das Krankenhaus; Ärztinnen und Ärzte mit Praxis im Erdgeschoss ihrer Cottages; Physiotherapie | **Apotheke am Park**, Ó-Ceallaigh-Straße 32 | Hannah Sutherland (36) und Kiana Saleh (33), die die Apotheke gemeinsam führen *(Entwurf)*; Virginie Archambault (43), Yuki Sato (26) |
 | **Unterstadt** | Praxen an der Hauptstraße | Apotheke in der Unterstadt | Arjun Gupta (35) |
 | **Kirchacker** | das Versorgungszentrum (Kapitel 3) | im Versorgungszentrum | Kapitel 3 |
 

@@ -15846,21 +15846,21 @@
    "Themenband Gesundheitsversorgung *(Entwurf)*",
    "2 · Das Krankenhaus"
   ],
-  "zeile": 67,
+  "zeile": 65,
   "art": "prosa"
  },
  {
   "name": "Dr. Patrice McNamara",
   "alter": 57,
   "rolle": "Ärztlicher Direktor, Chefarzt der Inneren Medizin",
-  "text": "Sohn einer Hebamme des Hauses und selbst auf der Station Nuala geboren; seit dreißig Jahren im Krankenhaus, seit zehn Ärztlicher Direktor. Macht einmal in der Woche die Chefvisite und die Visiten seiner Privatpatienten und kennt die Hälfte der Patienten von früher. Fragt jeden neuen Assistenzarzt wie Julian Farley als Erstes, ob er schon auf dem Salzpass war. Hat das alte Stethoskop von Bronwen Ó Ceallaigh als Leihgabe aus dem Museum der Heilkunde in seinem Zimmer hängen.",
+  "text": "Sohn einer Hebamme des Hauses und selbst auf der Station Nuala geboren; seit dreißig Jahren im Krankenhaus, seit zehn Ärztlicher Direktor. Kennt die Hälfte der Patienten von früher. Fragt jeden neuen Assistenzarzt wie Julian Farley als Erstes, ob er schon auf dem Salzpass war. Hat das alte Stethoskop von Bronwen Ó Ceallaigh als Leihgabe aus dem Museum der Heilkunde in seinem Zimmer hängen.",
   "band": "Themenband_Gesundheitsversorgung",
   "abschnitt": "2 · Das Krankenhaus",
   "kopf": [
    "Themenband Gesundheitsversorgung *(Entwurf)*",
    "2 · Das Krankenhaus"
   ],
-  "zeile": 69,
+  "zeile": 67,
   "art": "prosa"
  },
  {
@@ -15874,7 +15874,7 @@
    "Themenband Gesundheitsversorgung *(Entwurf)*",
    "2 · Das Krankenhaus"
   ],
-  "zeile": 71,
+  "zeile": 69,
   "art": "prosa"
  },
  {
@@ -15888,7 +15888,7 @@
    "Themenband Gesundheitsversorgung *(Entwurf)*",
    "3 · Das Medizinische Versorgungszentrum"
   ],
-  "zeile": 95,
+  "zeile": 93,
   "art": "prosa"
  },
  {
@@ -15902,7 +15902,7 @@
    "Themenband Gesundheitsversorgung *(Entwurf)*",
    "4 · Praxen und Apotheken in den Vierteln"
   ],
-  "zeile": 109,
+  "zeile": 107,
   "art": "zelle"
  },
  {
@@ -15916,7 +15916,7 @@
    "Themenband Gesundheitsversorgung *(Entwurf)*",
    "4 · Praxen und Apotheken in den Vierteln"
   ],
-  "zeile": 109,
+  "zeile": 107,
   "art": "zelle"
  },
  {
@@ -15930,7 +15930,7 @@
    "Themenband Gesundheitsversorgung *(Entwurf)*",
    "4 · Praxen und Apotheken in den Vierteln"
   ],
-  "zeile": 110,
+  "zeile": 108,
   "art": "zelle"
  },
  {
@@ -15944,7 +15944,7 @@
    "Themenband Gesundheitsversorgung *(Entwurf)*",
    "4 · Praxen und Apotheken in den Vierteln"
   ],
-  "zeile": 110,
+  "zeile": 108,
   "art": "zelle"
  },
  {
@@ -15958,7 +15958,7 @@
    "Themenband Gesundheitsversorgung *(Entwurf)*",
    "4 · Praxen und Apotheken in den Vierteln"
   ],
-  "zeile": 110,
+  "zeile": 108,
   "art": "zelle"
  },
  {
@@ -15972,7 +15972,7 @@
    "Themenband Gesundheitsversorgung *(Entwurf)*",
    "4 · Praxen und Apotheken in den Vierteln"
   ],
-  "zeile": 110,
+  "zeile": 108,
   "art": "zelle"
  },
  {
@@ -15986,21 +15986,7 @@
    "Themenband Gesundheitsversorgung *(Entwurf)*",
    "4 · Praxen und Apotheken in den Vierteln"
   ],
-  "zeile": 112,
-  "art": "zelle"
- },
- {
-  "name": "Virginie Archambault",
-  "alter": 43,
-  "rolle": "Klosterbrunn",
-  "text": "das Krankenhaus; Ärztinnen und Ärzte mit Praxis im Erdgeschoss ihrer Cottages; Physiotherapie · Apotheke am Park, Ó-Ceallaigh-Straße 32",
-  "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
-  "kopf": [
-   "Themenband Gesundheitsversorgung *(Entwurf)*",
-   "4 · Praxen und Apotheken in den Vierteln"
-  ],
-  "zeile": 112,
+  "zeile": 110,
   "art": "zelle"
  },
  {
@@ -16014,7 +16000,7 @@
    "Themenband Gesundheitsversorgung *(Entwurf)*",
    "4 · Praxen und Apotheken in den Vierteln"
   ],
-  "zeile": 112,
+  "zeile": 110,
   "art": "zelle"
  },
  {
@@ -16028,7 +16014,7 @@
    "Themenband Gesundheitsversorgung *(Entwurf)*",
    "4 · Praxen und Apotheken in den Vierteln"
   ],
-  "zeile": 113,
+  "zeile": 111,
   "art": "zelle"
  },
  {
@@ -16043,7 +16029,7 @@
    "5 · Die Pflegeheime",
    "Haus MacPhail am Krankenhaus"
   ],
-  "zeile": 135,
+  "zeile": 133,
   "art": "prosa"
  },
  {
@@ -16058,7 +16044,7 @@
    "5 · Die Pflegeheime",
    "Haus am Eannaplatz in Kirchacker"
   ],
-  "zeile": 147,
+  "zeile": 145,
   "art": "prosa"
  },
  {
@@ -16072,7 +16058,7 @@
    "Themenband Gesundheitsversorgung *(Entwurf)*",
    "7 · Hebammen und Geburt"
   ],
-  "zeile": 177,
+  "zeile": 175,
   "art": "prosa"
  },
  {
@@ -16086,7 +16072,7 @@
    "Themenband Gesundheitsversorgung *(Entwurf)*",
    "7 · Hebammen und Geburt"
   ],
-  "zeile": 179,
+  "zeile": 177,
   "art": "prosa"
  },
  {
