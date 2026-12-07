@@ -226,3 +226,51 @@ Im Erdgeschoss der Bergstation (GF ST-46) hat die Bergwacht einen Raum mit Tor z
 ### Funk und Technik
 
 Digitalfunk in allen Fahrzeugen und Handfunkgeräte für jede Einsatzkraft. Lawinenverschütteten-Suchgeräte, Sonden und Schaufeln für jeden im Winter. GPS-Ortung der Trupps in der Einsatzzentrale. Eine Drohne mit Wärmebildkamera.
+
+---
+
+## 6 · Personal *(Entwurf)*
+
+> **Zuschnitt.** Rund 70 Aktive, 15 Anwärter und 20 in der Jugend, alle ehrenamtlich. Viele arbeiten an der Seilbahn oder im Skigebiet; der Rest kommt aus der ganzen Stadt. Wer in der Bergwacht ist, ist es meist lange.
+
+### Zahlen
+
+| Gruppe | Zahl | Anmerkung |
+|---|---|---|
+| **Aktive Einsatzkräfte** | rund 70 | davon rund 22 Frauen |
+| **Anwärter** | rund 15 | zwei bis drei Jahre bis zur Prüfung |
+| **Jugend** | rund 20 | 12 bis 17 Jahre |
+| **Fördermitglieder** | rund 800 | |
+| **Alter der Aktiven** | unter 30: rund 15 · 30–49: rund 35 · ab 50: rund 20 | |
+| **Berufe** | Seilbahn und Skigebiet rund ein Viertel (Liftpersonal, Pistendienst, Skilehrer, Bergführer); Pflege und Rettungsdienst; Handwerk, Forst, Verwaltung, Lehrer, Studierende | |
+
+### Benannte Personen
+
+| Person | Alter | Aufgabe | Beruf und Aufhänger |
+|---|---|---|---|
+| **Tristram Chisholm** | 48 | Bereitschaftsleiter | Bergführer und Skilehrer an der Talstation, seit seinem siebzehnten Lebensjahr dabei |
+| **Fleur Owen** | 44 | Stellvertreterin | Liftbetriebsleiterin am Skigebiet; kennt jede Stütze der Seilbahn mit Nummer |
+| **Jacqueline Lyons** | 61 | Vorsitzende des Vereins | Notarin; ist nie einen Einsatz gelaufen und hat die Wache trotzdem gebaut, mit Spenden, Brief für Brief |
+| **Conall Riou** | 54 | Schatzmeister | Steuerberater; zählt jedes Seil, bevor es gekauft wird |
+| **Fearghas Bach** | 52 | Ausbildung | Bergführer; lässt jeden Anwärter einmal im Winter eine Nacht im Schneeloch schlafen |
+| **Francisca Hamilton** | 46 | Bereitschaftsärztin | Anästhesistin am Krankenhaus (ST-31), fährt dort auch Notarzt; steigt mit, wenn der Hubschrauber nicht fliegt |
+| **Rosie Meunier** | 34 | Jugend | Grundschullehrerin; selbst mit zwölf in die Jugend gekommen |
+| **Julian Jarvis** | 39 | Gerät | Kfz-Mechatroniker; hält den Defender von 2016 am Laufen und will ihn nicht hergeben |
+| **Connor O'Reilly** | 67 | Hütten | seit 1984 Hüttenwart, geht jeden Herbst mit Taran Humphreys alle Hütten ab |
+| **Taran Humphreys** | 66 | Fördermitglied | erster Ranger des Nationalparks, im Ruhestand; geht trotzdem jeden Herbst mit |
+| **Fiachra McEwan** | 57 | Einsatzkraft | Seilbahntechniker; 1994 nachts über das Seil zur Kabine; spricht nicht darüber |
+| **Owyn Phillips** | 61 | Einsatzkraft | Busfahrer; nahm 1994 unten jeden Gast in Empfang |
+| **Jamie Walters** | 58 | Verbindung zur Luftrettung | Pilot, fliegt seit über 25 Jahren im Tal; kommt jedes Jahr zur Jahresversammlung |
+| **Aidan Preece** | 50 | Luftrettung | Zimmerer; der erste Luftretter der Bergwacht an der Winde |
+| **Yolande Regan** | 36 | Luftrettung | Skilehrerin; die zweite an der Winde, seit 2020 |
+| **Caitriona Keith** | 43 | Hundestaffel | Tierärztin; nach Molly nun mit Hündin Isla |
+| **Malia Wallace** | 48 | Hundestaffel | Försterin im Nationalpark; mit Rüde Tam |
+| **Eira Roberts** | 29 | Drohne | studiert Vermessung; fliegt nachts lieber als am Tag |
+| **Efraim Chiasson** | 41 | Drohne | Pistenraupenfahrer der Seilbahn; kennt das Skigebiet bei jedem Licht |
+| **Cedric John** | 38 | Einsatzkraft | Elektriker; fand 2019 den Verschütteten nach zwölf Minuten |
+| **Fynn O'Neill** | 41 | Einsatzkraft | Feuerwehrmann der Hauptwache; in beiden Organisationen |
+| **Marc Michalski** | 54 | Einsatzleiter | technischer Leiter der Seilbahn; führt bei der Bergung aus der Bahn |
+| **Bernardo Sutherland** | 60 | Einsatzleiter | betreibt die Skischule an der Talstation; der ruhigste Funk im Tal |
+| **Virginie Archambault** | 43 | Ärztin | Allgemeinärztin mit eigener Praxis; macht den Wachdienst an Winterwochenenden |
+| **Mackenzie Ekholm** | 18 | Anwärter | Lehrling an der Seilbahn; kam aus der Jugend |
+| **Rebecca Leblanc** | 17 | Jugend | Gruppensprecherin; will Luftretterin werden |
