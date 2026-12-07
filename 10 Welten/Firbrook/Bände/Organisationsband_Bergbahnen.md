@@ -284,3 +284,33 @@
 | **Anfang November** | Revision, zwei Wochen Stillstand |
 
 > **Was das bedeutet:** Der Rhythmus der Bergbahnen ist der Rhythmus des Schnees: Er bestimmt, wann die Raupen fahren, wann die Lifte aufgehen und wann alle Ferien haben.
+
+---
+
+## 10 · Belastung und Nachsorge
+
+> **Zuschnitt.** Die Arbeit an den Bergbahnen ist meist ruhig und schön. Schwer wird sie in der Nacht, im Sturm und an einem Tag im Januar.
+
+**Was belastet.**
+
+| Belastung | Was dahinter steht |
+|---|---|
+| **Die Nacht allein** | Raupenfahrer sind nachts allein am Berg, an steilen Hängen an der Winde, bei Schneefall ohne Sicht |
+| **Die Entscheidung bei Wind** | Wer die Bahn anhält, hat volle Kabinen und wütende Gäste vor sich; wer sie fahren lässt, trägt 1994 im Kopf |
+| **Kälte und Wochenenden** | Liftpersonal steht den ganzen Tag draußen; im Winter gibt es kaum ein freies Wochenende |
+| **Unfälle auf der Piste** | Liftleute und Pistenpfleger sind oft zuerst bei Verletzten, bevor die Bergwacht kommt |
+| **1994** | Die Älteren haben es erlebt, die Jüngeren hören jeden Januar davon; die Kabine Colm fährt jeden Tag |
+
+**Was hilft.**
+
+| Hilfe | Wie |
+|---|---|
+| **Funk in der Nacht** | Raupenfahrer melden sich jede halbe Stunde bei der Leitwarte oder beim zweiten Fahrer; wer sich nicht meldet, wird gesucht |
+| **Rückendeckung** | Wer die Bahn wegen Wind anhält, hat immer recht; Noonan sagt das jedem neuen Maschinisten am ersten Tag |
+| **Nachbesprechung** | nach jedem Unfall und jeder Bergung mit allen, die dabei waren, oft zusammen mit der Bergwacht |
+| **Ansprechpartner** | die kollegialen Ansprechpartner der Bergwacht stehen auch den Bergbahnen offen (Organisationsband Bergwacht) |
+| **Notfallseelsorge** | Barnabas Maguire, gerufen über die Leitstelle |
+| **Betriebsarzt** | der Betriebsarzt der Verkehrsbetriebe; bei Bedarf Vermittlung an die Psychologin über das Krankenhaus |
+| **Der Aufenthaltsraum** | im ersten Stock der Talstation, mit Ofen, Tee und dem Fenster zum Berg |
+
+> **Was das bedeutet:** An den Bergbahnen muss niemand den Wind allein verantworten: Wer stoppt, wird nicht gefragt warum.
