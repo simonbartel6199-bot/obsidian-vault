@@ -1,0 +1,31 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01240
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01240"]
+alter: 43
+viertel: []
+organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
+quelle: ["Organisationsband_Bergbahnen"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Yolanda Bergeron
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+43 Jahre · Seilbahn · Schichtführerin der Seilbahn · Firbrooker Verkehrsbetriebe
+
+## Stichworte
+- Schichtführerin
+- aus einer Familie aus Québec, die mit der Rennstrecke ins Tal kam
+- Fing mit zwanzig als Kabinenbegleiterin an und führt seit 2015 die Frühschicht
+- Beginnt jede Morgenrunde mit „Wer hat heute die Colm?“; die Kabine fährt nur mit jemandem, der sich dafür meldet
+
+## Verbunden mit
+- [[Firbrooker Verkehrsbetriebe]]
+
+## Fundstellen
+- [[Organisationsband_Bergbahnen#6 · Personal]]
+- [[Organisationsband_Bergbahnen#6 · Personal]]

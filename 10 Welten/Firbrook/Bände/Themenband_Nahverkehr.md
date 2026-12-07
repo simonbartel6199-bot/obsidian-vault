@@ -293,7 +293,7 @@ Bei Sturm steht die Bahn still; seit 1994 gilt das ohne Ausnahme.
 
 **Leitung.** Orlaith Noonan (Kapitel 2); an der Bahn arbeiten **ca. 20** Beschäftigte: Kabinenbegleiter, Maschinisten, Kasse und Technik. Lifte und Pisten: Organisationsband Bergbahnen *(Entwurf)*.
 
-**Im Advent.** An den Abenden fährt die **Sternfahrt**: Die Kabinen sind innen nur von Kerzen in Laternen beleuchtet, außen hängt an jeder ein Stern. Oben warten das Berggasthaus und der Blick auf die beleuchtete Stadt.
+**Im Advent.** An den Abenden fährt die **Sternfahrt**: Die Kabinen sind innen nur von LED-Kerzen in Laternen *(Entwurf)* beleuchtet, außen hängt an jeder ein Stern. Oben warten das Berggasthaus und der Blick auf die beleuchtete Stadt.
 
 ## 7 · Bahnhof und Busbahnhof
 

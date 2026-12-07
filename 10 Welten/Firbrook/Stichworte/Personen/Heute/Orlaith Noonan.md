@@ -15,10 +15,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-38 Jahre · Leitung · Betriebsleiterin der Bergbahnen · Seilbahn · Betriebsleiterin Bergbahnen · Firbrooker Verkehrsbetriebe
+38 Jahre · Leitung · Betriebsleiterin der Bergbahnen · Betriebsleitung · Seilbahn · Betriebsleiterin Bergbahnen · Firbrooker Verkehrsbetriebe
 
 ## Stichworte
 - fährt jeden Morgen die erste Kabine selbst, wie einst Friedrich Lindemann (Themenband Nahverkehr)
+- Betriebsleiterin der Bergbahnen
 - Betriebsleiterin Seilbahn
 - Störung und Bergung an der Seilbahn
 - *(Entwurf)* — fährt jeden Morgen die erste Kabine selbst, wie einst Friedrich Lindemann
@@ -29,5 +30,6 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Organisationsband_Bergbahnen#1 · Überblick, Träger und Finanzierung]]
 - [[Organisationsband_Bergbahnen#1 · Überblick, Träger und Finanzierung]]
+- [[Organisationsband_Bergbahnen#6 · Personal]]
 - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]
 - [[Themenband_Nahverkehr#2 · Die Verkehrsbetriebe]]

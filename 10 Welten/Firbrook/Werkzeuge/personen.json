@@ -6790,6 +6790,258 @@
   "art": "prosa"
  },
  {
+  "name": "Orlaith Noonan",
+  "alter": 38,
+  "rolle": "Betriebsleitung",
+  "text": "Betriebsleiterin der Bergbahnen",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "6 · Personal"
+  ],
+  "zeile": 174,
+  "art": "tabelle"
+ },
+ {
+  "name": "Marc Michalski",
+  "alter": 54,
+  "rolle": "Technik",
+  "text": "technischer Betriebsleiter",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "6 · Personal"
+  ],
+  "zeile": 175,
+  "art": "tabelle"
+ },
+ {
+  "name": "Fiachra McEwan",
+  "alter": 57,
+  "rolle": "Technik",
+  "text": "Stellvertreter, Seilbahntechniker",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "6 · Personal"
+  ],
+  "zeile": 176,
+  "art": "tabelle"
+ },
+ {
+  "name": "Yolanda Bergeron",
+  "alter": 43,
+  "rolle": "Seilbahn",
+  "text": "Schichtführerin",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "6 · Personal"
+  ],
+  "zeile": 177,
+  "art": "tabelle"
+ },
+ {
+  "name": "Bedwyr Rolland",
+  "alter": 62,
+  "rolle": "Seilbahn",
+  "text": "Kabinenbegleiter",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "6 · Personal"
+  ],
+  "zeile": 178,
+  "art": "tabelle"
+ },
+ {
+  "name": "Fleur Owen",
+  "alter": 44,
+  "rolle": "Lifte",
+  "text": "Betriebsleiterin der Lifte",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "6 · Personal"
+  ],
+  "zeile": 179,
+  "art": "tabelle"
+ },
+ {
+  "name": "Maelis Thomson",
+  "alter": 22,
+  "rolle": "Lifte",
+  "text": "Saisonkraft am Sessellift Nordalm",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "6 · Personal"
+  ],
+  "zeile": 180,
+  "art": "tabelle"
+ },
+ {
+  "name": "Fabricio McGill",
+  "alter": 52,
+  "rolle": "Pisten",
+  "text": "Pistenchef",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "6 · Personal"
+  ],
+  "zeile": 181,
+  "art": "tabelle"
+ },
+ {
+  "name": "Efraim Chiasson",
+  "alter": 41,
+  "rolle": "Pisten",
+  "text": "Raupenfahrer",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "6 · Personal"
+  ],
+  "zeile": 182,
+  "art": "tabelle"
+ },
+ {
+  "name": "Connor Mohr",
+  "alter": 36,
+  "rolle": "Werkstatt",
+  "text": "Elektriker",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "6 · Personal"
+  ],
+  "zeile": 183,
+  "art": "tabelle"
+ },
+ {
+  "name": "Mackenzie Ekholm",
+  "alter": 18,
+  "rolle": "Werkstatt",
+  "text": "Lehrling",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "6 · Personal"
+  ],
+  "zeile": 184,
+  "art": "tabelle"
+ },
+ {
+  "name": "Dalia Skene",
+  "alter": 45,
+  "rolle": "Kasse",
+  "text": "Leiterin Kasse und Verwaltung",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "6 · Personal"
+  ],
+  "zeile": 185,
+  "art": "tabelle"
+ },
+ {
+  "name": "Suki Deschênes",
+  "alter": 54,
+  "rolle": "Kasse",
+  "text": "Kassiererin an der Mittelstation",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "6 · Personal"
+  ],
+  "zeile": 186,
+  "art": "tabelle"
+ },
+ {
+  "name": "Yolanda Bergeron",
+  "alter": 43,
+  "rolle": "Schichtführerin der Seilbahn",
+  "text": "aus einer Familie aus Québec, die mit der Rennstrecke ins Tal kam. Fing mit zwanzig als Kabinenbegleiterin an und führt seit 2015 die Frühschicht. Beginnt jede Morgenrunde mit „Wer hat heute die Colm?“; die Kabine fährt nur mit jemandem, der sich dafür meldet.",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "6 · Personal"
+  ],
+  "zeile": 188,
+  "art": "prosa"
+ },
+ {
+  "name": "Bedwyr Rolland",
+  "alter": 62,
+  "rolle": "Kabinenbegleiter",
+  "text": "der Letzte, der noch mit Colm Ó Maolagáin gefahren ist; am 16. Januar 1994 hatte er frei. Begleitet seit der Wiedereröffnung 1996 die Kabine Friedrich, zeigt den Kindern den Weiher und die Stützen und erzählt, wie Lindemann die erste Gondel selbst fuhr. Geht in zwei Jahren in Rente.",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "6 · Personal"
+  ],
+  "zeile": 190,
+  "art": "prosa"
+ },
+ {
+  "name": "Maelis Thomson",
+  "alter": 22,
+  "rolle": "Saisonkraft am Sessellift Nordalm",
+  "text": "studiert Sport auf Lehramt und kommt jeden Winter heim, um am Lift zu stehen. Fleur Owen hat sie im ersten Winter für die Bergwacht angesprochen; sie überlegt, Anwärterin zu werden.",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "6 · Personal"
+  ],
+  "zeile": 192,
+  "art": "prosa"
+ },
+ {
+  "name": "Connor Mohr",
+  "alter": 36,
+  "rolle": "Elektriker",
+  "text": "kam von den Stadtwerken und kümmert sich um die Steuerung der Bahn und die Leitwarte. Steht bei den Revisionen im April und November jeden Tag in den Stützen und hat für die Sternfahrt die Laternen mit LED-Kerzen für jede Station gebaut.",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "6 · Personal"
+  ],
+  "zeile": 194,
+  "art": "prosa"
+ },
+ {
+  "name": "Suki Deschênes",
+  "alter": 54,
+  "rolle": "Kassiererin an der Mittelstation",
+  "text": "sitzt seit fünfundzwanzig Jahren in derselben Kasse und kennt das Wetter, bevor es die Windmesser melden, weil sie die Wolken am Gipfel liest. Hat für jedes Kind, das zum ersten Mal hinauffährt, ein Bonbon in einer Dose.",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "6 · Personal",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "6 · Personal"
+  ],
+  "zeile": 196,
+  "art": "prosa"
+ },
+ {
   "name": "Tristram Chisholm",
   "alter": 48,
   "rolle": "Leitung",

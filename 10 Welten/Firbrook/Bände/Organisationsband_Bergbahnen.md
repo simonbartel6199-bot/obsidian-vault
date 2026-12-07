@@ -151,3 +151,48 @@
 **Funk und Technik.** Betriebsfunk zwischen Kabinen, Stationen, Liften und Raupen; die Leitwarte im Antriebsraum der Talstation sieht jede Kabine und jeden Lift. Wetterstationen mit Windmessern an Mittel- und Bergstation; ab einer festen Windstärke hält die Bahn, ohne Ausnahme (Kapitel 2). Für die Bergung aus der Kabine hält die Bergwacht das Gerät bereit (Organisationsband Bergwacht).
 
 > **Was das bedeutet:** Nachts, wenn die Stadt schläft, sieht man von unten nur die Lichter der Raupen am Berg; morgens ist der Berg glatt.
+
+---
+
+## 6 · Personal
+
+> **Zuschnitt.** Rund **35** Menschen arbeiten das ganze Jahr an den Bergbahnen, im Winter kommen rund **25** dazu. Die meisten sind aus dem Tal; viele sind zugleich in der Bergwacht, und wer einmal an der Bahn war, bleibt meist lange.
+
+| Feld | Angabe |
+|---|---|
+| **Ganzjährig** | rund **35**: Seilbahn **20**, Lifte **4**, Pisten **3**, Werkstatt **4**, Kasse und Verwaltung **4** (Kapitel 3) |
+| **Saisonkräfte im Winter** | rund **25**: Lifte **12**, Pisten **5**, Kasse **8** |
+| **Frauen** | rund **40 %** der Ganzjährigen, unter den Saisonkräften rund die Hälfte |
+| **Alter der Ganzjährigen** | unter 30 rund **6**, 30 bis 49 rund **16**, 50 und älter rund **13** |
+| **Woher die Saisonkräfte kommen** | Studierende aus dem Tal, die im Winter heimkommen; Skilehrer und Bergführer zwischen ihren Kursen; einige von außerhalb, die in Pensionen wohnen |
+| **In der Bergwacht** | rund ein Viertel der Ganzjährigen (Organisationsband Bergwacht) |
+
+**Wer benannt ist.**
+
+| Name | Alter | Bereich | Aufgabe |
+|---|---|---|---|
+| **Orlaith Noonan** | 38 | Betriebsleitung | Betriebsleiterin der Bergbahnen |
+| **Marc Michalski** | 54 | Technik | technischer Betriebsleiter |
+| **Fiachra McEwan** | 57 | Technik | Stellvertreter, Seilbahntechniker |
+| **Yolanda Bergeron** | 43 | Seilbahn | Schichtführerin |
+| **Bedwyr Rolland** | 62 | Seilbahn | Kabinenbegleiter |
+| **Fleur Owen** | 44 | Lifte | Betriebsleiterin der Lifte |
+| **Maelis Thomson** | 22 | Lifte | Saisonkraft am Sessellift Nordalm |
+| **Fabricio McGill** | 52 | Pisten | Pistenchef |
+| **Efraim Chiasson** | 41 | Pisten | Raupenfahrer |
+| **Connor Mohr** | 36 | Werkstatt | Elektriker |
+| **Mackenzie Ekholm** | 18 | Werkstatt | Lehrling |
+| **Dalia Skene** | 45 | Kasse | Leiterin Kasse und Verwaltung |
+| **Suki Deschênes** | 54 | Kasse | Kassiererin an der Mittelstation |
+
+**Yolanda Bergeron (43), Schichtführerin der Seilbahn** — aus einer Familie aus Québec, die mit der Rennstrecke ins Tal kam. Fing mit zwanzig als Kabinenbegleiterin an und führt seit 2015 die Frühschicht. Beginnt jede Morgenrunde mit „Wer hat heute die Colm?“; die Kabine fährt nur mit jemandem, der sich dafür meldet.
+
+**Bedwyr Rolland (62), Kabinenbegleiter** — der Letzte, der noch mit Colm Ó Maolagáin gefahren ist; am 16. Januar 1994 hatte er frei. Begleitet seit der Wiedereröffnung 1996 die Kabine Friedrich, zeigt den Kindern den Weiher und die Stützen und erzählt, wie Lindemann die erste Gondel selbst fuhr. Geht in zwei Jahren in Rente.
+
+**Maelis Thomson (22), Saisonkraft am Sessellift Nordalm** — studiert Sport auf Lehramt und kommt jeden Winter heim, um am Lift zu stehen. Fleur Owen hat sie im ersten Winter für die Bergwacht angesprochen; sie überlegt, Anwärterin zu werden.
+
+**Connor Mohr (36), Elektriker** — kam von den Stadtwerken und kümmert sich um die Steuerung der Bahn und die Leitwarte. Steht bei den Revisionen im April und November jeden Tag in den Stützen und hat für die Sternfahrt die Laternen mit LED-Kerzen für jede Station gebaut.
+
+**Suki Deschênes (54), Kassiererin an der Mittelstation** — sitzt seit fünfundzwanzig Jahren in derselben Kasse und kennt das Wetter, bevor es die Windmesser melden, weil sie die Wolken am Gipfel liest. Hat für jedes Kind, das zum ersten Mal hinauffährt, ein Bonbon in einer Dose.
+
+> **Was das bedeutet:** An den Bergbahnen arbeitet man mit Leuten, die man vom Berg, von der Bergwacht oder aus der Schule kennt; wer neu kommt, wird im ersten Winter gefragt, ob er mit in die Bergwacht will.

@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1240,
+ "naechste": 1245,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -7582,7 +7582,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Orlaith Noonan.md",
    "geburtsjahr": 1988,
    "zeit": null,
-   "rolle": "Leitung; Betriebsleiterin der Bergbahnen; Seilbahn; Betriebsleiterin Bergbahnen",
+   "rolle": "Leitung; Betriebsleiterin der Bergbahnen; Betriebsleitung; Seilbahn; Betriebsleiterin Bergbahnen",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -11923,7 +11923,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Betriebsleiterin der Lifte; Stellvertreterin"
+   "rolle": "Betriebsleiterin der Lifte; Lifte; Stellvertreterin"
   },
   {
    "id": "FB-P-01192",
@@ -12013,7 +12013,7 @@
    "geburtsjahr": 1969,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Stellvertreter des technischen Betriebsleiters; Einsatzkraft"
+   "rolle": "Stellvertreter des technischen Betriebsleiters; Technik; Einsatzkraft"
   },
   {
    "id": "FB-P-01201",
@@ -12093,7 +12093,7 @@
    "geburtsjahr": 1985,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Drohne"
+   "rolle": "Pisten; Drohne"
   },
   {
    "id": "FB-P-01209",
@@ -12123,7 +12123,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "technischer Betriebsleiter; Einsatzleiter"
+   "rolle": "technischer Betriebsleiter; Technik; Einsatzleiter"
   },
   {
    "id": "FB-P-01212",
@@ -12153,7 +12153,7 @@
    "geburtsjahr": 2008,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Anwärter"
+   "rolle": "Werkstatt; Anwärter"
   },
   {
    "id": "FB-P-01215",
@@ -12393,7 +12393,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pistenchef"
+   "rolle": "Pistenchef; Pisten"
   },
   {
    "id": "FB-P-01239",
@@ -12403,7 +12403,57 @@
    "geburtsjahr": 1981,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Leiterin Kasse und Verwaltung"
+   "rolle": "Leiterin Kasse und Verwaltung; Kasse"
+  },
+  {
+   "id": "FB-P-01240",
+   "seit": "2026-12-07",
+   "name": "Yolanda Bergeron",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Yolanda Bergeron.md",
+   "geburtsjahr": 1983,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Seilbahn; Schichtführerin der Seilbahn"
+  },
+  {
+   "id": "FB-P-01241",
+   "seit": "2026-12-07",
+   "name": "Bedwyr Rolland",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Bedwyr Rolland.md",
+   "geburtsjahr": 1964,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Seilbahn; Kabinenbegleiter"
+  },
+  {
+   "id": "FB-P-01242",
+   "seit": "2026-12-07",
+   "name": "Maelis Thomson",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Maelis Thomson.md",
+   "geburtsjahr": 2004,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Lifte; Saisonkraft am Sessellift Nordalm"
+  },
+  {
+   "id": "FB-P-01243",
+   "seit": "2026-12-07",
+   "name": "Connor Mohr",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Connor Mohr.md",
+   "geburtsjahr": 1990,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Werkstatt; Elektriker"
+  },
+  {
+   "id": "FB-P-01244",
+   "seit": "2026-12-07",
+   "name": "Suki Deschênes",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Suki Deschênes.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kasse; Kassiererin an der Mittelstation"
   }
  ],
  "weltjahr": 2026,

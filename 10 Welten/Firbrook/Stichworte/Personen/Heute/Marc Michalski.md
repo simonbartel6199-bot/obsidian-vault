@@ -15,11 +15,12 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-54 Jahre · technischer Betriebsleiter · Einsatzleiter · Firbrooker Verkehrsbetriebe, Bergwacht
+54 Jahre · technischer Betriebsleiter · Technik · Einsatzleiter · Firbrooker Verkehrsbetriebe, Bergwacht
 
 ## Stichworte
 - leitet als Einsatzleiter der Bergwacht auch die Bergung aus der Bahn (Organisationsband Bergwacht)
 - Unterschreibt jeden Morgen das Betriebsbuch, bevor die erste Kabine fährt
+- technischer Betriebsleiter
 - technischer Betriebsleiter der Bergbahnen *(Entwurf)*; führt bei der Bergung aus der Bahn
 
 ## Verbunden mit
@@ -27,4 +28,5 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Organisationsband_Bergbahnen#3 · Struktur]]
+- [[Organisationsband_Bergbahnen#6 · Personal]]
 - [[Organisationsband_Bergwacht#Benannte Personen]]

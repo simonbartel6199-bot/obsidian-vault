@@ -25,8 +25,12 @@ Stadteigenes Unternehmen für Straßenbahn, Bus, Bahn und Seilbahn.
 ## Verbunden mit
 - [[Stadtverwaltung Firbrook]] · [[Seonaid Whitaker]] · [[Isabeaustraße]] · [[Sternfahrt der Seilbahn]] · [[Weihnachtsbahn]] · [[Raymond McQueen]] · [[Isabel McNeil]]
 
-## Personen (17)
+## Personen (24)
+- [[Yolanda Bergeron]] (43) · Seilbahn
 - [[Ioan Bowen]] (36) · Lokführer
+- [[Efraim Chiasson]] (41) · Pisten
+- [[Suki Deschênes]] (54) · Kasse
+- [[Mackenzie Ekholm]] (18) · Werkstatt
 - [[Kenneth Fairweather]] (66) · Betriebsleiter Bahn
 - [[Elodie Garside]] (33) · Heizerin
 - [[Wilf Greenwood]] (76) · Lokführer im Ehrenamt
@@ -37,10 +41,13 @@ Stadteigenes Unternehmen für Straßenbahn, Bus, Bahn und Seilbahn.
 - [[Fabricio McGill]] (52) · Pistenchef
 - [[Marc Michalski]] (54) · technischer Betriebsleiter
 - [[Grant Moffat]] (47) · Heizer
+- [[Connor Mohr]] (36) · Werkstatt
 - [[Orlaith Noonan]] (38) · Leitung
 - [[Fleur Owen]] (44) · Betriebsleiterin der Lifte
+- [[Bedwyr Rolland]] (62) · Seilbahn
 - [[Gérard Rousseau]] (60) · Werkstattmeister Straßenbahn
 - [[Dalia Skene]] (45) · Leiterin Kasse und Verwaltung
+- [[Maelis Thomson]] (22) · Lifte
 - [[Lowena Tregear]] (23) · Heizerin in Ausbildung
 - [[Seonaid Whitaker]] (52) · Geschäftsführerin
 

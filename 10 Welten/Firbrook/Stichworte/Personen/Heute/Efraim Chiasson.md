@@ -6,8 +6,8 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01208"]
 alter: 41
 viertel: []
-organisation: ["[[Bergwacht]]"]
-quelle: ["Organisationsband_Bergwacht"]
+organisation: ["[[Firbrooker Verkehrsbetriebe]]", "[[Bergwacht]]"]
+quelle: ["Organisationsband_Bergbahnen", "Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Efraim Chiasson
@@ -15,13 +15,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-41 Jahre · Drohne · Bergwacht
+41 Jahre · Pisten · Drohne · Firbrooker Verkehrsbetriebe, Bergwacht
 
 ## Stichworte
+- Raupenfahrer
 - Pistenraupenfahrer der Seilbahn; kennt das Skigebiet bei jedem Licht
 
 ## Verbunden mit
-- [[Bergwacht]]
+- [[Firbrooker Verkehrsbetriebe]] · [[Bergwacht]]
 
 ## Fundstellen
+- [[Organisationsband_Bergbahnen#6 · Personal]]
 - [[Organisationsband_Bergwacht#Benannte Personen]]
