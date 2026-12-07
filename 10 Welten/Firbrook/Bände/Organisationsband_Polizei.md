@@ -503,3 +503,48 @@ Wenn Amt 32 nach der Entscheidung der Lawinenkommission einen Pass sperrt, sperr
 Nach einem schweren Einsatz bleibt die Dienstgruppe nach dem Schichtende zusammen und geht im Morgengrauen gemeinsam den Burgweg hinauf, ohne Uniform und ohne Funk. Oben stehen sie vor dem Torhaus und sehen über das Tal, bis die Sonne über die Grate kommt. Niemand muss etwas sagen. Danach frühstückt die Dienstgruppe zusammen in der Unterstadt und geht schlafen. Ailsa Kowalczyk, die den Burgweg nach jeder Nachtschicht läuft, geht dann vorn.
 
 > **Was das bedeutet:** Die Polizei im Tal trägt mit, was sie sieht, weil sie die Menschen kennt. Deshalb trägt sie es nicht allein: Sie geht nach den schweren Nächten gemeinsam den Burgweg hinauf.
+
+---
+
+## 11 · Kultur und Traditionen *(Entwurf)*
+
+> **Zuschnitt.** Die Polizei im Tal ist jünger als ihr Haus und älter als ihr Name. Ihre Traditionen hängen an der blauen Laterne, am Wachbuch und an der Nachtschicht.
+
+### Was im Haus bleibt
+
+| Was | Wo | Was es bedeutet |
+|---|---|---|
+| **Die blaue Laterne** | über dem Portal an der Ategnatastraße | brennt seit 1891 jede Nacht; wer im Tal „unter der Laterne“ sagt, meint die Polizei |
+| **Die Aufschrift „Stadtwache“** | über dem Portal | ist nie geändert worden, auch nicht 1947 |
+| **Das Buch der Wache** | Archiv im Dachgeschoss, bei Aufnahmen auf dem Tresen der Wache | in Leder gebunden, darin jede und jeder, die je an der Ategnatastraße Dienst getan haben, beginnend mit Clermont Mostyn 1848 |
+| **Das Archiv** | Dachgeschoss | die Akten der Stadtwache seit 1848, geführt von Uta Brandt |
+| **Die Pinnwand** | Raum der Führungsgruppe | die Einsatzpläne der großen Tage, die alten unter den neuen |
+| **Der Tee um drei** | Wache, Nachtschicht | eine Kanne für alle, die gerade da sind, seit Mara Kennedy ihn eingeführt hat |
+| **Die Postkarte** | Flur der Wache | jedes Jahr dieselbe, von Yonit Farrell aus dem Urlaub, daneben die Ansichtskarten der Altstadt von Jérôme Plante |
+
+### Das Aufnahmeritual
+
+Wer neu an die Ategnatastraße kommt, ob nach dem Studium oder durch Versetzung, wird nach den ersten drei Monaten aufgenommen. Am Ende einer Nachtschicht, wenn die Tagschicht schon da ist, legt die Dienstgruppenleitung das **Buch der Wache** auf den Tresen. Die oder der Neue schreibt mit dem Füller der Wache den eigenen Namen, das Datum und die Dienstgruppe unter die letzte Zeile, unter alle Namen seit Clermont Mostyn. Die Älteste oder der Älteste der Dienstgruppe liest den ersten Namen im Buch vor und dann den neuen. Danach gehen alle hinaus vor das Portal, und die Neue oder der Neue löscht zum ersten Mal die blaue Laterne für den Tag. Wer aus dem Tal stammt, bekommt dazu von der Dienstgruppe einen Becher mit dem eigenen Namen für den Tee um drei.
+
+### Feste und Jahrestage
+
+| Anlass | Wann | Wie |
+|---|---|---|
+| **Laternentag** | einmal im Jahr im Frühling *(Tag offen)* | die blaue Laterne wird abgenommen, das Glas geputzt, das Eisen gestrichen; die oder der Älteste und die oder der Jüngste der Inspektion hängen sie gemeinsam wieder auf. Danach Kaffee und Kuchen im Hof, auch für die Nachbarn an der Mostynstraße |
+| **Weihnachtsfeier der Polizeiinspektion** | im Advent *(Tag offen)* | in der ausgeräumten Fahrzeughalle, mit Tannenbaum zwischen den Toren; die Dienstgruppe im Dienst kommt in zwei Hälften für eine Stunde dazu. Josée Harrison liest die Namen derer vor, die im Jahr aufgenommen wurden und in den Ruhestand gehen. Virginie Lévesques Zimtsterne stehen auf jedem Tisch |
+| **Silvester** | 31. Dezember | Thorne Johnstone und die Dienstgruppe im Dienst auf dem Hauptplatz mit Kinderpunsch |
+| **Tag der offenen Tür der Polizeiinspektion** | *(Termin offen)* | Kapitel 8 |
+
+### Ehrungen
+
+| Anlass | Wie |
+|---|---|
+| **Dienstjubiläum 25 und 40 Jahre** | Urkunde des Präsidiums, Feier im Raum der Dienstgruppe; bei 40 Jahren schreibt die Leitung den Namen ein zweites Mal ins Buch der Wache, mit dem Wort „vierzig“ |
+| **Ruhestand** | das Kissen von Vicky Brady mit den Dienstjahren; der letzte Dienst endet mit dem Löschen der Laterne am Morgen |
+| **Besondere Einsätze** | Dank der Leitung vor der versammelten Dienstgruppe, Eintrag ins Wachbuch |
+
+### Umgangston
+
+Man duzt sich in der Inspektion, vom Kommissar bis zur Leiterin; im Dienst vor Bürgern siezt man sich. Die Dienstgruppen nennen sich nach ihren Buchstaben, „die A“ oder „die E“. Wer zu spät zur Übergabe kommt, kocht den Tee um drei. In Candlewick heißt Gustav McAllister nur „der Sheriff“, an der Ategnatastraße auch.
+
+> **Was das bedeutet:** Die Polizei im Tal schreibt sich selbst in ihre Geschichte: in das Buch der Wache, unter Clermont Mostyn. Wer seinen Namen dort stehen hat, gehört zur Laterne.

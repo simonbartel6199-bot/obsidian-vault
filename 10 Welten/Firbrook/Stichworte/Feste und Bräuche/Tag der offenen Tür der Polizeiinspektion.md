@@ -27,3 +27,4 @@ Tag der offenen Tür der Polizeiinspektion
   - [[Terminregister#Herbst]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Tag der offenen Tür der Polizeiinspektion]]
+  - [[Organisationsband_Polizei#Feste und Jahrestage]]

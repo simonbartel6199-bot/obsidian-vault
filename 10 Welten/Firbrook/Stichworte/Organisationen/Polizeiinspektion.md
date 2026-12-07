@@ -26,7 +26,7 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
 - nachts übernimmt die Polizei, was tags der Vollzugsdienst tut
 
 ## Verbunden mit
-- [[Polizeiinspektion (Unterstadt)]] · [[Unterstadt]] · [[Stadtverwaltung Firbrook]] · [[Clermont Mostyn]] · [[Ategnatastraße]] · [[Tag der offenen Tür der Polizeiinspektion]] · [[Talvan Skene]] · [[Vaughan Davis]] · [[Murdo]] · [[Aymeric]]
+- [[Polizeiinspektion (Unterstadt)]] · [[Unterstadt]] · [[Stadtverwaltung Firbrook]] · [[Clermont Mostyn]] · [[Ategnatastraße]] · [[Tag der offenen Tür der Polizeiinspektion]] · [[Laternentag]] · [[Weihnachtsfeier der Polizeiinspektion]] · [[Talvan Skene]] · [[Vaughan Davis]] · [[Murdo]] · [[Aymeric]]
 
 ## Personen (34)
 - [[Kirrily Boyd]] (46) · Dienstgruppenleiterin E
@@ -112,7 +112,7 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
   - [[Organisationsband_Polizei#Funk und Technik]]
   - [[Organisationsband_Polizei#6 · Personal]]
   - [[Organisationsband_Polizei#Zahlen]]
-  - … und 17 weitere Abschnitte
+  - … und 21 weitere Abschnitte
 - [[Organisationsband_Rettungsdienst]]
   - [[Organisationsband_Rettungsdienst#13 · Verhältnis zu anderen Organisationen]]
 - [[Organisationsband_Stadtverwaltung]]
@@ -130,6 +130,7 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
 - [[Stadtband]]
   - [[Stadtband#Unterstadt]]
 - [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]
   - [[Terminregister#Herbst]]
 - [[Themenband_Behoerden]]
   - [[Themenband_Behoerden#1 · Überblick]]

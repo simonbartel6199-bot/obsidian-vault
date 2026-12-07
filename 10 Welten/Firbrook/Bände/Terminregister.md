@@ -112,6 +112,7 @@
 | Weihnachtsmarkt der Stadt | Advent | Hauptplatz, Zunftgasse, Isobelgasse, Litumaraplatz | Stadt, Amt 80 Wirtschaft und Tourismus | Stadtbuch 3a, Viertelband Neustadt 8 |
 | Großer Weihnachtsbaum der Stadt im Brunnen | Advent *(Aufstellen und Abbau offen)* | Hauptplatz, vor der Kathedrale | Stadt | GF ST-07, ST-09 |
 | Weihnachtsessen der Stadtwerke *(Entwurf)* | Advent *(Tag offen)* | Fahrzeughalle des Betriebshofs, Am Betriebshof 4 | Stadtwerke | OB SW 11 |
+| Weihnachtsfeier der Polizeiinspektion *(Entwurf)* | Advent *(Tag offen)* | Fahrzeughalle der Polizeiinspektion, Ategnatastraße 2 | Polizeiinspektion | OB Pol 11 |
 | Advent an der Kathedrale: Girlanden, Sterne in den Tambourfenstern | Advent | Kathedrale | Kathedrale | GF ST-07, BWB Kathedrale |
 | Glockenspiel mit Weihnachtsliedern, zum Schluss das Lied der Säumer | im Advent jeden Abend um 18 Uhr, etwa 15 Minuten | Kathedrale | Kathedrale | GF ST-07, BWB Kathedrale |
 | Adventskranz unter der Kuppel | Advent | Kathedrale, Vierung | Kathedrale | GF ST-07 |
@@ -267,6 +268,7 @@
 | Tag der offenen Tür der Feuerwehr | 1. Sonntag im Oktober, 10:00–17:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 11 |
 | Tag der offenen Tür im Heizkraftwerk *(Entwurf)* | *(offen)* | Heizkraftwerk, Isabeaustraße 31 | Stadtwerke | OB SW 1, 8 |
 | Tag der offenen Tür der Polizeiinspektion | *(Termin offen)* | Polizeiinspektion, Ategnatastraße 2 | Polizeiinspektion | OB Pol 8 |
+| Laternentag der Polizeiinspektion: die blaue Laterne wird geputzt und wieder aufgehängt *(Entwurf)* | Frühling *(Tag offen)* | Polizeiinspektion, Ategnatastraße 2 | Polizeiinspektion | OB Pol 11 |
 | Martinsfeuer und Martinsumzug | 11. November ab 17:00 | jährlich wechselnd Stadtplatz und Burg | Stadt; abgesichert von der Feuerwehr | OB Fw 11 |
 | Lichter an den Pestgräbern von 1566 | Allerseelen, 2. November, abends | Kirchacker, Kirchhof der Feldkirche | Leute von Kirchacker | Viertelband Kirchacker 2 |
 | Jahreshauptversammlung der Feuerwehr | 4. Freitag im November, 19:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 11 |
