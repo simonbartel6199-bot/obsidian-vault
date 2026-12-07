@@ -3396,7 +3396,7 @@ Die kleine Halle hat ein Becken von **12,5 × 8 m** mit wärmerem Wasser, ein fl
 
 ### ST-42 · Feuerwache · **G**
 
-*Dienstgebäudebuch: `Bände/Dienstgebaeudebuch_Feuerwache.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt Ost, 1 Einheit = 1 m; die Räume sind im Dienstgebäudebuch beschrieben, Detailpläne nicht nötig* *(Entwurf)*
+*Dienstgebäudebuch: `Bände/Dienstgebaeudebuch_Feuerwache.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt Ost, 1 Einheit = 1 m; die Räume sind im Dienstgebäudebuch beschrieben, Detailpläne nicht nötig*
 
 **Adresse:** Aubry-Ring 337
 
@@ -4467,7 +4467,7 @@ An der Main Street ist etwa die Hälfte Holzhäuser, meist die schmaleren; die b
 
 *Plausibilität: Ein Holzhaus von 7,5 m bei 35° hat einen Giebel von ca. 2,6 m, die Scheinfassade muss also mindestens 2,6 m über die Traufe reichen; bei 10 m Breite sind es ca. 3,5 m. Wegen des Schnees auf rund 1.530 m tragen alle Dächer Schneefanggitter, und die Rinnen hinter den Scheinfassaden sind beheizt.*
 
-**Holzhäuser.** Stülpschalung aus Holz, kräftig gestrichen in Himbeerrot, Türkis, Senfgelb, Lavendel, Moosgrün, Himmelblau oder Lachsrosa. Ecken, Fenster und Gesimse sind abgesetzt, meist in Weiß oder Creme. Die Scheinfassade verdeckt den Giebel und endet in einem Gesims auf geschnitzten Konsolen, oft mit Giebelaufsatz, Rundbogen oder Stufen; darin in großen Lettern der Name des Hauses und das Gründungsjahr *(Entwurf)*:
+**Holzhäuser.** Stülpschalung aus Holz, kräftig gestrichen in Himbeerrot, Türkis, Senfgelb, Lavendel, Moosgrün, Himmelblau oder Lachsrosa. Ecken, Fenster und Gesimse sind abgesetzt, meist in Weiß oder Creme. Die Scheinfassade verdeckt den Giebel und endet in einem Gesims auf geschnitzten Konsolen, oft mit Giebelaufsatz, Rundbogen oder Stufen; darin in großen Lettern der Name des Hauses und das Gründungsjahr:
 
 | Name an der Scheinfassade | Heute |
 |---|---|
