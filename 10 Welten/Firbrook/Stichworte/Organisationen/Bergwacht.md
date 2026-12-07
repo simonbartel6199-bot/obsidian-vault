@@ -89,7 +89,7 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Organisationsband_Bergwacht#Stützpunkt Bergstation]]
   - [[Organisationsband_Bergwacht#Hütten im Gebirge]]
   - [[Organisationsband_Bergwacht#Fahrzeuge]]
-  - … und 3 weitere Abschnitte
+  - … und 5 weitere Abschnitte
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#2013 · Die Mure im Kessel]]
   - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]

@@ -48,6 +48,8 @@ Weihnachtsmarkt der Stadt
   - [[Buch_der_kleinen_Vereine#Landfrauen Firbrook und Tal]]
 - [[Fuhrparkdokument_Stadtwerke]]
   - [[Fuhrparkdokument_Stadtwerke#SW 35 · Saugkehrmaschine, elektrisch · Bauhof]]
+- [[Organisationsband_Bergwacht]]
+  - [[Organisationsband_Bergwacht#Wie man sie findet]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#Wiederkehrende Termine]]
 - [[Organisationsband_Polizei]]

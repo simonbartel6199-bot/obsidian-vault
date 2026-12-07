@@ -312,7 +312,7 @@ Jede Einsatzkraft frischt jedes Jahr Notfallmedizin und Winterrettung auf. Dazu 
 
 ---
 
-## 8 · Nachwuchs *(Entwurf)*
+## 8 · Nachwuchs
 
 > **Zuschnitt.** Die meisten Einsatzkräfte kommen aus der eigenen Jugend oder von der Seilbahn. Wer im Tal am Berg aufwächst, kennt die Bergwacht, bevor er sie braucht.
 
