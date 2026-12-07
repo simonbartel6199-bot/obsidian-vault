@@ -59,8 +59,6 @@ Dahinter die Cottages bis an den Stadtrand mit Wiesen und Wäldchen.
   - [[Stadtband#Klosterbrunn]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Bebauung]]
-- [[Themenband_Gesundheitsversorgung]]
-  - [[Themenband_Gesundheitsversorgung#4 · Praxen und Apotheken in den Vierteln]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#4 · Fernwärme]]
 - [[Viertelband_West]]

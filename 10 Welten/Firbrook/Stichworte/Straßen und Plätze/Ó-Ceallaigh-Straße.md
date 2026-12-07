@@ -41,4 +41,4 @@ die Straße an der Nord- und Westseite des Krankenhauses
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#4 · Berufliche Bildung]]
 - [[Themenband_Gesundheitsversorgung]]
-  - [[Themenband_Gesundheitsversorgung#4 · Praxen und Apotheken in den Vierteln]]
+  - [[Themenband_Gesundheitsversorgung#Haus MacPhail am Krankenhaus]]

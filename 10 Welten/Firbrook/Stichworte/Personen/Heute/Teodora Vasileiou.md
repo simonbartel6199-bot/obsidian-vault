@@ -7,7 +7,7 @@ aliases: ["FB-P-00889"]
 alter: 41
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Personenband_Feuerwehr", "Themenband_Gesundheitsversorgung"]
+quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Teodora Vasileiou
@@ -15,16 +15,13 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-41 Jahre · Mitglied im Förderverein · Gartenfeld · Freiwillige Feuerwehr der Stadt
+41 Jahre · Mitglied im Förderverein · Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - mittelgroß, rundes Gesicht, dunkle Locken mit Haarreif; Ergotherapeutin mit Praxis in Gartenfeld, Mutter eines Sohnes in der Kinderfeuerwehr; kam eigentlich nur zum Abholen und hat nach drei Wochen die Bastelkiste übernommen
-- Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie
-- drei: am Bahnhofsplatz 1, am Proinsiasplatz 3, an der Herluinstraße 116
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Gartenfeld]] · [[Herluinstraße]] · [[Proinsiasplatz]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Gartenfeld]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#Kinderfeuerwehr]]
-- [[Themenband_Gesundheitsversorgung#4 · Praxen und Apotheken in den Vierteln]]

@@ -1,20 +1,34 @@
 
 
-## 4 · Praxen und Apotheken in den Vierteln
+## 5 · Die Pflegeheime
 
-**Jedes Viertel hat seinen Hausarzt und seine Apotheke**, meist im Erdgeschoss oder ersten Stock an der Hauptstraße. Wer eine Fachärztin braucht, geht ins Versorgungszentrum oder in die Ambulanzen des Krankenhauses.
+**Beide Heime gehören zum Klinikum** und liegen mitten im Viertel, damit die Alten nicht aus ihrem Viertel wegmüssen (Gesellschaftsstruktur).
 
-| Viertel | Praxen | Apotheken | Benannt |
-|---|---|---|---|
-| **Neustadt** | Hausarztpraxis Dr. Bradshaw, Diviciacosstraße 28; Physiotherapie im Hinterhaus; weitere Praxen in den Obergeschossen der Hauptstraßen | Apotheke Diviciacosstraße 26 | Dr. Claire Bradshaw (52), Natalie Winter (49), Lauren Sandford (44) |
-| **Gartenfeld** | Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie | **drei**: am Bahnhofsplatz 1, am Proinsiasplatz 3, an der Herluinstraße 116 | Priya Kennedy (38), Solène Mercier (35), Aurélie Chevalier-Brandt (44), Teodora Vasileiou (41) |
-| **Fischerwiek** | Hausarzt Sveinssonstraße 24, Kinderarztpraxis Dr. Bancroft Sveinssonstraße 28, Zahnarzt Sveinssonstraße 22 | Sveinssonstraße 26 | Dr. Kelly Bancroft (44) |
-| **Klosterbrunn** | das Krankenhaus; Ärztinnen und Ärzte mit Praxis im Erdgeschoss ihrer Cottages; Physiotherapie | **Apotheke am Park**, Ó-Ceallaigh-Straße 32 | Hannah Sutherland (36) und Kiana Saleh (33), die die Apotheke gemeinsam führen; Virginie Archambault (43), Yuki Sato (26) |
-| **Unterstadt** | Praxen an der Hauptstraße | Apotheke in der Unterstadt | Arjun Gupta (35) |
-| **Kirchacker** | das Versorgungszentrum (Kapitel 3) | im Versorgungszentrum | Kapitel 3 |
+### Haus MacPhail am Krankenhaus
 
-**Die Apotheken.** Die Apotheken teilen sich die Nacht- und Wochenenddienste im Wechsel; Hannah Sutherland hat den Plan von halb Klosterbrunn im Kopf und reicht nachts durch die Klappe, wenn nötig, auch eine Tasse Tee. Natalie Winter in der Neustadt und Hannah Sutherland am Park mischen noch Salben mit **Steinöl** nach einem alten Rezept aus dem Tal; im Winter verkaufen sie mehr davon als Hustensaft.
+| Feld | Angabe |
+|---|---|
+| **Träger** | Klinikum Firbrook gGmbH |
+| **Name** | nach Oberschwester **Shona MacPhail**, die das Krankenhaus durch die Grippewinter 1918–1920 brachte |
+| **Größe** | rund **80** Plätze, rund **70** Beschäftigte (Viertelband Nordwest) |
+| **Liegenschaft** | Klosterbrunn, Ó-Ceallaigh-Straße 5, nördlich der Rettungswache am Krankenhaus |
 
-**Hausbesuche.** In die Gassen der Neustadt kommt kein Auto; Dr. Bradshaw geht zu Fuß und kennt jedes Treppenhaus. Priya Kennedy fährt in Gartenfeld mit dem Rad, mit Pflaster und Gummibärchen im Korb.
+**Faustine Lennox (46), Leiterin des Hauses MacPhail** — war Altenpflegerin in Kanada und kam mit ihrem Mann ins Tal, der an der Hochschule lehrt; führt das Haus seit sechs Jahren. Hat einen Gang zum Krankenhauspark öffnen lassen, damit die Bewohner im Sommer unter den Linden sitzen können. Telefoniert jede Woche mit Pascale Robichaud; die beiden tauschen Betten und Personal, wenn es eng wird.
 
-**Wie man zusammenarbeitet.** Die Hausärzte schicken ihre Patienten mit dem Rezept zur Apotheke um die Ecke und mit der Überweisung ins Versorgungszentrum oder ans Krankenhaus; die Physiotherapie bekommt ihre Patienten von den Hausärzten und aus der Unfallchirurgie.
+**Was es besonders macht.** Das Haus liegt gleich neben dem Krankenhaus; wer aus der Geriatrie entlassen wird und nicht mehr allein wohnen kann, zieht oft hierher, und die Ärztinnen und Ärzte des Hauses kommen zu Fuß. Die Rettungswache gegenüber bringt und holt die Bewohner zu Untersuchungen.
+
+### Haus am Eannaplatz in Kirchacker
+
+| Feld | Angabe |
+|---|---|
+| **Träger** | Klinikum Firbrook gGmbH |
+| **Größe** | rund **80** Plätze, rund **65** Beschäftigte, viele in Teilzeit (Viertelband Ost) |
+| **Liegenschaft** | Kirchacker, Feldrainweg 27a, Fachwerk mit Garten zum Aubry-Ring |
+
+**Pascale Robichaud (51), Leiterin des Hauses am Eannaplatz** — führt das Haus und kennt jeden Bewohner beim Vornamen; hat durchgesetzt, dass der Garten zum Aubry-Ring offen bleibt, damit die Bewohner sehen, was draußen geschieht.
+
+**Was es besonders macht.** Die Bewohner kommen meist aus Kirchacker selbst und sitzen nachmittags auf den Bänken am Eannaplatz; Hedwig MacKay (89) zählt dort die Fahrzeuge, wenn die Hauptwache ausrückt, und Lukas Wiśniewski bringt sie jeden Nachmittag hin. Der Bäcker hält im Café einen Tisch für die Älteren frei, der Friseur kommt einmal in der Woche ins Haus, Dr. Côté macht donnerstags Visite.
+
+**Für beide Häuser.** Pflege in drei Schichten, Küche, Hauswirtschaft und Haustechnik im Haus. Die Auszubildenden der Pflegeschule lernen in beiden Heimen; Muira Richard fährt mit dem Rad zwischen Krankenhaus und Heimen. Im Brandfall wird waagerecht in den nächsten Brandabschnitt geräumt (Organisationsband Feuerwehr); die Malteser kommen am 6. Dezember als Nikolaus.
+
+**Wo es reibt.** Die Plätze sind fast immer belegt; wer im Winter nach einem Sturz nicht heimkann, wartet manchmal in der Geriatrie, bis ein Zimmer frei wird. Deshalb die Telefonate zwischen Lennox und Robichaud.

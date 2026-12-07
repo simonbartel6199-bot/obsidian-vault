@@ -7,7 +7,7 @@ aliases: ["FB-P-00858"]
 alter: 35
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung", "Viertelband_Gartenfeld"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Solène Mercier
@@ -15,18 +15,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-35 Jahre · Apothekerin an der Herluinstraße · Gartenfeld · Herluinstraße und Bahnhofsviertel · Gartenfeld
+35 Jahre · Apothekerin an der Herluinstraße · Herluinstraße und Bahnhofsviertel · Gartenfeld
 
 ## Stichworte
 - kennt die Hälfte des Viertels mit Vornamen und alle Kinder mit Hustensaftsorte
 - Verteilt im Advent Lakritz an die Pendler, die morgens an ihrer Tür vorbei zum RE laufen
-- Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie
-- drei: am Bahnhofsplatz 1, am Proinsiasplatz 3, an der Herluinstraße 116
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Eamon Nolan]] · [[Frank Reich]] · [[Nadine Lemieux]] · [[Priya Kennedy]] · [[Tobias Seidel]] · [[Herluinstraße]] · [[Proinsiasplatz]]
+- [[Gartenfeld]] · [[Eamon Nolan]] · [[Frank Reich]] · [[Nadine Lemieux]] · [[Priya Kennedy]] · [[Tobias Seidel]] · [[Herluinstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]
-- [[Themenband_Gesundheitsversorgung#4 · Praxen und Apotheken in den Vierteln]]
 - [[Viertelband_Gartenfeld#13 · Menschen]]

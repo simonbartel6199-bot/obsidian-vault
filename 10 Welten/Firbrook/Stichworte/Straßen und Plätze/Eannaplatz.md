@@ -45,6 +45,8 @@ der Platz vor der Feldkirche
   - [[Gebaeudefuehrer#ST-43 · Kirche mit Kirchhof · C]]
 - [[Personenband_Feuerwehr]]
   - [[Personenband_Feuerwehr#Weitere im harten Kern]]
+- [[Themenband_Gesundheitsversorgung]]
+  - [[Themenband_Gesundheitsversorgung#Haus am Eannaplatz in Kirchacker]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Die Feldkirche in Kirchacker]]
 - [[Viertelband_Nord]]

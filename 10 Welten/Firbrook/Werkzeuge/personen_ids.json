@@ -2350,7 +2350,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Arjun Gupta.md",
    "geburtsjahr": 1991,
    "zeit": null,
-   "rolle": "Löschmeister; seit 2017, 9 Jahre, AL·EX 015, Löschmeister, Truppführer, Gefahrstoffe; Unterstadt",
+   "rolle": "Löschmeister; seit 2017, 9 Jahre, AL·EX 015, Löschmeister, Truppführer, Gefahrstoffe",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -2410,7 +2410,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Aurélie Chevalier-Brandt.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "rolle": "Löschmeisterin; seit 2011, 15 Jahre, AL·EX 019, Löschmeisterin, Truppführerin, Sanitätsdienst, Motorkettensäge; Gartenfe",
+   "rolle": "Löschmeisterin; seit 2011, 15 Jahre, AL·EX 019, Löschmeisterin, Truppführerin, Sanitätsdienst, Motorkettensäge",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -4820,7 +4820,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Hannah Sutherland.md",
    "geburtsjahr": 1990,
    "zeit": null,
-   "rolle": "Apotheke am Park; Klosterbrunn; Krankenhaus und Mönchsufer",
+   "rolle": "Apotheke am Park; Krankenhaus und Mönchsufer",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -6100,7 +6100,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Lauren Sandford.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "rolle": "Physiotherapeutin; Neustadt; Diviciacosstraße und Pilgerstraße",
+   "rolle": "Physiotherapeutin; Diviciacosstraße und Pilgerstraße",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -7252,7 +7252,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Natalie Winter.md",
    "geburtsjahr": 1977,
    "zeit": null,
-   "rolle": "Apothekerin; Neustadt; Diviciacosstraße und Pilgerstraße",
+   "rolle": "Apothekerin; Diviciacosstraße und Pilgerstraße",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -7682,7 +7682,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Pascale Robichaud.md",
    "geburtsjahr": 1975,
    "zeit": null,
-   "rolle": "Leiterin des Pflegeheims; Versorgungszentrum und Pflegeheim",
+   "rolle": "Leiterin des Pflegeheims; Leiterin des Hauses am Eannaplatz; Versorgungszentrum und Pflegeheim",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -7822,7 +7822,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Priya Kennedy.md",
    "geburtsjahr": 1988,
    "zeit": null,
-   "rolle": "Hausärztin; Gartenfeld; Herluinstraße und Bahnhofsviertel",
+   "rolle": "Hausärztin; Herluinstraße und Bahnhofsviertel",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -8582,7 +8582,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Solène Mercier.md",
    "geburtsjahr": 1991,
    "zeit": null,
-   "rolle": "Apothekerin an der Herluinstraße; Gartenfeld; Herluinstraße und Bahnhofsviertel",
+   "rolle": "Apothekerin an der Herluinstraße; Herluinstraße und Bahnhofsviertel",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -8892,7 +8892,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Teodora Vasileiou.md",
    "geburtsjahr": 1985,
    "zeit": null,
-   "rolle": "Mitglied im Förderverein; Gartenfeld",
+   "rolle": "Mitglied im Förderverein",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -12214,9 +12214,8 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Faustine Lennox.md",
    "geburtsjahr": 1980,
    "zeit": null,
-   "status": "verwaist",
-   "rolle": "Leiterin des Hauses MacPhail",
-   "verwaist_seit": "2026-12-07"
+   "status": "aktiv",
+   "rolle": "Leiterin des Hauses MacPhail"
   },
   {
    "id": "FB-P-01221",

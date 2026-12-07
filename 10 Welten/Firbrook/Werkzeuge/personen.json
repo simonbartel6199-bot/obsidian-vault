@@ -15836,121 +15836,32 @@
   "art": "prosa"
  },
  {
-  "name": "Natalie Winter",
-  "alter": 49,
-  "rolle": "Neustadt",
-  "text": "Hausarztpraxis Dr. Bradshaw, Diviciacosstraße 28; Physiotherapie im Hinterhaus; weitere Praxen in den Obergeschossen der Hauptstraßen · Apotheke Diviciacosstraße 26",
+  "name": "Faustine Lennox",
+  "alter": 46,
+  "rolle": "Leiterin des Hauses MacPhail",
+  "text": "war Altenpflegerin in Kanada und kam mit ihrem Mann ins Tal, der an der Hochschule lehrt; führt das Haus seit sechs Jahren. Hat einen Gang zum Krankenhauspark öffnen lassen, damit die Bewohner im Sommer unter den Linden sitzen können. Telefoniert jede Woche mit Pascale Robichaud; die beiden tauschen Betten und Personal, wenn es eng wird.",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
+  "abschnitt": "Haus MacPhail am Krankenhaus",
   "kopf": [
-   "4 · Praxen und Apotheken in den Vierteln"
+   "5 · Die Pflegeheime",
+   "Haus MacPhail am Krankenhaus"
   ],
-  "zeile": 9,
-  "art": "zelle"
+  "zeile": 16,
+  "art": "prosa"
  },
  {
-  "name": "Lauren Sandford",
-  "alter": 44,
-  "rolle": "Neustadt",
-  "text": "Hausarztpraxis Dr. Bradshaw, Diviciacosstraße 28; Physiotherapie im Hinterhaus; weitere Praxen in den Obergeschossen der Hauptstraßen · Apotheke Diviciacosstraße 26",
+  "name": "Pascale Robichaud",
+  "alter": 51,
+  "rolle": "Leiterin des Hauses am Eannaplatz",
+  "text": "führt das Haus und kennt jeden Bewohner beim Vornamen; hat durchgesetzt, dass der Garten zum Aubry-Ring offen bleibt, damit die Bewohner sehen, was draußen geschieht.",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
+  "abschnitt": "Haus am Eannaplatz in Kirchacker",
   "kopf": [
-   "4 · Praxen und Apotheken in den Vierteln"
+   "5 · Die Pflegeheime",
+   "Haus am Eannaplatz in Kirchacker"
   ],
-  "zeile": 9,
-  "art": "zelle"
- },
- {
-  "name": "Priya Kennedy",
-  "alter": 38,
-  "rolle": "Gartenfeld",
-  "text": "Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie · drei: am Bahnhofsplatz 1, am Proinsiasplatz 3, an der Herluinstraße 116",
-  "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
-  "kopf": [
-   "4 · Praxen und Apotheken in den Vierteln"
-  ],
-  "zeile": 10,
-  "art": "zelle"
- },
- {
-  "name": "Solène Mercier",
-  "alter": 35,
-  "rolle": "Gartenfeld",
-  "text": "Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie · drei: am Bahnhofsplatz 1, am Proinsiasplatz 3, an der Herluinstraße 116",
-  "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
-  "kopf": [
-   "4 · Praxen und Apotheken in den Vierteln"
-  ],
-  "zeile": 10,
-  "art": "zelle"
- },
- {
-  "name": "Aurélie Chevalier-Brandt",
-  "alter": 44,
-  "rolle": "Gartenfeld",
-  "text": "Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie · drei: am Bahnhofsplatz 1, am Proinsiasplatz 3, an der Herluinstraße 116",
-  "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
-  "kopf": [
-   "4 · Praxen und Apotheken in den Vierteln"
-  ],
-  "zeile": 10,
-  "art": "zelle"
- },
- {
-  "name": "Teodora Vasileiou",
-  "alter": 41,
-  "rolle": "Gartenfeld",
-  "text": "Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie · drei: am Bahnhofsplatz 1, am Proinsiasplatz 3, an der Herluinstraße 116",
-  "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
-  "kopf": [
-   "4 · Praxen und Apotheken in den Vierteln"
-  ],
-  "zeile": 10,
-  "art": "zelle"
- },
- {
-  "name": "Hannah Sutherland",
-  "alter": 36,
-  "rolle": "Klosterbrunn",
-  "text": "das Krankenhaus; Ärztinnen und Ärzte mit Praxis im Erdgeschoss ihrer Cottages; Physiotherapie · Apotheke am Park, Ó-Ceallaigh-Straße 32",
-  "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
-  "kopf": [
-   "4 · Praxen und Apotheken in den Vierteln"
-  ],
-  "zeile": 12,
-  "art": "zelle"
- },
- {
-  "name": "Yuki Sato",
-  "alter": 26,
-  "rolle": "Klosterbrunn",
-  "text": "das Krankenhaus; Ärztinnen und Ärzte mit Praxis im Erdgeschoss ihrer Cottages; Physiotherapie · Apotheke am Park, Ó-Ceallaigh-Straße 32",
-  "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
-  "kopf": [
-   "4 · Praxen und Apotheken in den Vierteln"
-  ],
-  "zeile": 12,
-  "art": "zelle"
- },
- {
-  "name": "Arjun Gupta",
-  "alter": 35,
-  "rolle": "Unterstadt",
-  "text": "Praxen an der Hauptstraße · Apotheke in der Unterstadt",
-  "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
-  "kopf": [
-   "4 · Praxen und Apotheken in den Vierteln"
-  ],
-  "zeile": 13,
-  "art": "zelle"
+  "zeile": 28,
+  "art": "prosa"
  },
  {
   "name": "Anatolius O'Donnell",
