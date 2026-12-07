@@ -47,6 +47,7 @@ der Platz vor der Feldkirche
   - [[Personenband_Feuerwehr#Weitere im harten Kern]]
 - [[Themenband_Gesundheitsversorgung]]
   - [[Themenband_Gesundheitsversorgung#1 · Überblick]]
+  - [[Themenband_Gesundheitsversorgung#3 · Das Medizinische Versorgungszentrum]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Die Feldkirche in Kirchacker]]
 - [[Viertelband_Nord]]

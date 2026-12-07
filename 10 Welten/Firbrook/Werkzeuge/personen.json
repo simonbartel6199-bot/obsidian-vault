@@ -15976,6 +15976,20 @@
   "art": "zelle"
  },
  {
+  "name": "Dr. Valérie Côté",
+  "alter": 48,
+  "rolle": "Hausärztin",
+  "text": "die erste Praxis links im Versorgungszentrum; macht donnerstags die Visite im Haus am Eannaplatz, hat vormittags Sprechstunde und fährt an jedem Werktag nachmittags mit ihrer Rollenden Praxis in eines der Dörfer (Kapitel 6).",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "3 · Das Medizinische Versorgungszentrum",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "3 · Das Medizinische Versorgungszentrum"
+  ],
+  "zeile": 134,
+  "art": "prosa"
+ },
+ {
   "name": "Anatolius O'Donnell",
   "alter": 63,
   "rolle": "Dompropst",

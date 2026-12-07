@@ -118,3 +118,23 @@
 **Wann es offen ist.** Notaufnahme, Kreißsaal und Radiologie rund um die Uhr; Ambulanzen werktags; Besuch nachmittags und abends, auf der Kinderstation und der Station Nuala für Eltern immer.
 
 **Die Pflegeschule.** Sie liegt im zweiten Obergeschoss des Ambulanzpavillons. Die generalistische Pflegeausbildung dauert drei Jahre, ein Kurs je Jahr mit rund **25** Plätzen, Beginn am 1. April. Es unterrichten Gwilym Bernhardt und Muira Richard (Themenband Bildung, Kapitel 4).
+
+## 3 · Das Medizinische Versorgungszentrum
+
+| Feld | Angabe |
+|---|---|
+| **Träger** | Klinikum Firbrook gGmbH |
+| **Größe** | rund **55** Beschäftigte, davon rund **6** in der Apotheke (Viertelband Ost) |
+| **Praxen** | Hausärzte, Kinderarzt, Zahnarzt und Fachpraxen; dazu Unfallchirurgie |
+| **Liegenschaft** | Kirchacker, Aubry-Ring 304, Fachwerk nach Art des Viertels, gegenüber die Haltestelle Hauptwache |
+| **Offen** | werktags ab 8 Uhr; bis zum Nachmittag kommen Patienten aus der ganzen Stadt |
+
+**Wer dort arbeitet.**
+
+**Dr. Valérie Côté (48), Hausärztin** — die erste Praxis links im Versorgungszentrum; macht donnerstags die Visite im Haus am Eannaplatz, hat vormittags Sprechstunde und fährt an jedem Werktag nachmittags mit ihrer Rollenden Praxis in eines der Dörfer (Kapitel 6).
+
+Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspielzeug; Dr. Meera Nair (35), Zahnärztin im Obergeschoss; Armin Gips (53), Unfallchirurg, der richtet, was beim Schlittenfahren bricht; Kayleigh O'Brien (29) am Empfang; Isabelle Bertrand (50) in der Apotheke im Erdgeschoss, die die Praxen, das Pflegeheim und die halbe Stadt versorgt (Buch der Menschen, Kirchacker).
+
+**Was es besonders macht.** Das Versorgungszentrum ist die Praxis der ganzen Stadt: Wer im Viertel keinen Facharzt hat, kommt hierher, mit der Linie 3 bis zur Hauptwache. Weil es zum Klinikum gehört, gehen Befunde und Röntgenbilder ohne Umweg ins Krankenhaus und zurück; Armin Gips gipst, was die Notaufnahme am Wochenende geschient hat.
+
+**Wo es reibt.** Im Winter ist das Wartezimmer der Unfallchirurgie voll, und die Kinderarztpraxis hat zwischen November und März mehr Schnupfen als Termine.
