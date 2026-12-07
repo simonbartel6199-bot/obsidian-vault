@@ -5,7 +5,7 @@ id: FB-P-00015
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00015"]
 zeit:
-organisation: []
+organisation: ["[[Bergwacht]]"]
 quelle: ["Geschichtsbuch", "Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

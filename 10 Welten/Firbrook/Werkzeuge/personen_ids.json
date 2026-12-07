@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1191,
+ "naechste": 1216,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -11913,6 +11913,256 @@
    "zeit": "1988–1988 (Jahreszahlen in den Fundstellen)",
    "status": "aktiv",
    "rolle": "1988 · Die erste Leiterin. Olwyn Meredith, Krankenschwester im Krankenhaus und seit zwanzig Jahren dabei, wird die erste"
+  },
+  {
+   "id": "FB-P-01191",
+   "seit": "2026-12-07",
+   "name": "Fleur Owen",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Fleur Owen.md",
+   "geburtsjahr": 1982,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Stellvertreterin"
+  },
+  {
+   "id": "FB-P-01192",
+   "seit": "2026-12-07",
+   "name": "Jacqueline Lyons",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Jacqueline Lyons.md",
+   "geburtsjahr": 1965,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vorsitzende des Vereins"
+  },
+  {
+   "id": "FB-P-01193",
+   "seit": "2026-12-07",
+   "name": "Conall Riou",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Conall Riou.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Schatzmeister"
+  },
+  {
+   "id": "FB-P-01194",
+   "seit": "2026-12-07",
+   "name": "Fearghas Bach",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Fearghas Bach.md",
+   "geburtsjahr": 1974,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Ausbildung"
+  },
+  {
+   "id": "FB-P-01195",
+   "seit": "2026-12-07",
+   "name": "Francisca Hamilton",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Francisca Hamilton.md",
+   "geburtsjahr": 1980,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bereitschaftsärztin"
+  },
+  {
+   "id": "FB-P-01196",
+   "seit": "2026-12-07",
+   "name": "Rosie Meunier",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Rosie Meunier.md",
+   "geburtsjahr": 1992,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Jugend"
+  },
+  {
+   "id": "FB-P-01197",
+   "seit": "2026-12-07",
+   "name": "Julian Jarvis",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Julian Jarvis.md",
+   "geburtsjahr": 1987,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Gerät"
+  },
+  {
+   "id": "FB-P-01198",
+   "seit": "2026-12-07",
+   "name": "Connor O'Reilly",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Connor O'Reilly.md",
+   "geburtsjahr": 1959,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Hütten"
+  },
+  {
+   "id": "FB-P-01199",
+   "seit": "2026-12-07",
+   "name": "Taran Humphreys",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Taran Humphreys.md",
+   "geburtsjahr": 1960,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fördermitglied"
+  },
+  {
+   "id": "FB-P-01200",
+   "seit": "2026-12-07",
+   "name": "Fiachra McEwan",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Fiachra McEwan.md",
+   "geburtsjahr": 1969,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Einsatzkraft"
+  },
+  {
+   "id": "FB-P-01201",
+   "seit": "2026-12-07",
+   "name": "Owyn Phillips",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Owyn Phillips.md",
+   "geburtsjahr": 1965,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Einsatzkraft"
+  },
+  {
+   "id": "FB-P-01202",
+   "seit": "2026-12-07",
+   "name": "Jamie Walters",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Jamie Walters.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Verbindung zur Luftrettung"
+  },
+  {
+   "id": "FB-P-01203",
+   "seit": "2026-12-07",
+   "name": "Aidan Preece",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Aidan Preece.md",
+   "geburtsjahr": 1976,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Luftrettung"
+  },
+  {
+   "id": "FB-P-01204",
+   "seit": "2026-12-07",
+   "name": "Yolande Regan",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Yolande Regan.md",
+   "geburtsjahr": 1990,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Luftrettung"
+  },
+  {
+   "id": "FB-P-01205",
+   "seit": "2026-12-07",
+   "name": "Caitriona Keith",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Caitriona Keith.md",
+   "geburtsjahr": 1983,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Hundestaffel"
+  },
+  {
+   "id": "FB-P-01206",
+   "seit": "2026-12-07",
+   "name": "Malia Wallace",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Malia Wallace.md",
+   "geburtsjahr": 1978,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Hundestaffel"
+  },
+  {
+   "id": "FB-P-01207",
+   "seit": "2026-12-07",
+   "name": "Eira Roberts",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Eira Roberts.md",
+   "geburtsjahr": 1997,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Drohne"
+  },
+  {
+   "id": "FB-P-01208",
+   "seit": "2026-12-07",
+   "name": "Efraim Chiasson",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Efraim Chiasson.md",
+   "geburtsjahr": 1985,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Drohne"
+  },
+  {
+   "id": "FB-P-01209",
+   "seit": "2026-12-07",
+   "name": "Cedric John",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Cedric John.md",
+   "geburtsjahr": 1988,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Einsatzkraft"
+  },
+  {
+   "id": "FB-P-01210",
+   "seit": "2026-12-07",
+   "name": "Fynn O'Neill",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Fynn O'Neill.md",
+   "geburtsjahr": 1985,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Einsatzkraft"
+  },
+  {
+   "id": "FB-P-01211",
+   "seit": "2026-12-07",
+   "name": "Marc Michalski",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Marc Michalski.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Einsatzleiter"
+  },
+  {
+   "id": "FB-P-01212",
+   "seit": "2026-12-07",
+   "name": "Bernardo Sutherland",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Bernardo Sutherland.md",
+   "geburtsjahr": 1966,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Einsatzleiter"
+  },
+  {
+   "id": "FB-P-01213",
+   "seit": "2026-12-07",
+   "name": "Virginie Archambault",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Virginie Archambault.md",
+   "geburtsjahr": 1983,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Ärztin"
+  },
+  {
+   "id": "FB-P-01214",
+   "seit": "2026-12-07",
+   "name": "Mackenzie Ekholm",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Mackenzie Ekholm.md",
+   "geburtsjahr": 2008,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Anwärter"
+  },
+  {
+   "id": "FB-P-01215",
+   "seit": "2026-12-07",
+   "name": "Rebecca Leblanc",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Rebecca Leblanc.md",
+   "geburtsjahr": 2009,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Jugend"
   }
  ],
  "weltjahr": 2026,

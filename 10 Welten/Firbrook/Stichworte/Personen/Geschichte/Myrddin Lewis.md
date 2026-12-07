@@ -5,7 +5,7 @@ id: FB-P-01184
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01184"]
 zeit:
-organisation: []
+organisation: ["[[Bergwacht]]"]
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -21,7 +21,7 @@ Bei ihm sind Donalda Murray, Bäuerin aus dem Kessel, die mit der Sonde jeden Ha
 - Im Frühjahr gründen MacAskill und seine Leute die Bergwacht in der Gaststube der Talstation; Myrddin Lewis tritt als Erster bei.
 
 ## Verbunden mit
-- [[Donalda Murray]] · [[Ian Gordon]] · [[Bergwacht]]
+- [[Bergwacht]] · [[Donalda Murray]] · [[Ian Gordon]]
 
 ## Fundstellen
 - [[Organisationsband_Bergwacht#1951 bis 1983 · Die Gründung]]

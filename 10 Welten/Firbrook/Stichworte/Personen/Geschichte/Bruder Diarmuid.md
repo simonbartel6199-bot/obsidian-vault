@@ -5,7 +5,7 @@ id: FB-P-01179
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01179"]
 zeit:
-organisation: []
+organisation: ["[[Bergwacht]]"]
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -21,7 +21,7 @@ Bruder Diarmuid hält dort zwei große Hunde, Barra und Cù, die Verschüttete i
 - Zwei Hirtenjungen aus dem Kessel bleiben mit der Herde oben; Bruder Diarmuid holt sie mit den Hunden nach zwei Nächten aus einer Felshöhle unter dem Edelweißkopf.
 
 ## Verbunden mit
-- [[Edelweißkopf]]
+- [[Bergwacht]] · [[Edelweißkopf]]
 
 ## Fundstellen
 - [[Organisationsband_Bergwacht#Um 1170 bis 1811 · Das Hospiz]]

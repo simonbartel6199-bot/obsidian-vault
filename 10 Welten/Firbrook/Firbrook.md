@@ -54,7 +54,7 @@ tags: [welt, firbrook]
 | `Stichworte/Feste und Bräuche` | 56 | [[Feste und Bräuche.base]] |
 | `Stichworte/Natur und Landschaft` | 63 |  |
 | `Stichworte/Organisationen` | 15 |  |
-| `Stichworte/Personen` | 1178 | [[Personen.base]] |
+| `Stichworte/Personen` | 1203 | [[Personen.base]] |
 | `Stichworte/Stadtteile und Orte` | 23 |  |
 | `Stichworte/Straßen und Plätze` | 135 | [[Straßen und Plätze.base]] |
 | `Stichworte/Vereine und Ligen` | 5 |  |
@@ -64,11 +64,11 @@ tags: [welt, firbrook]
 - **Viertel und Dörfer:** [[Viertelband_Altstadt]] · [[Viertelband_Nord]] · [[Viertelband_Ost]] · [[Viertelband_Gartenfeld]] · [[Viertelband_West]] · [[Viertelband_Nordwest]] · [[Ortsband_Glenhaven]] · [[Ortsband_Neelville]] · [[Ortsband_Candlewick]]
 - **Menschen:** [[Buch_der_Menschen_Firbrook]] · [[Buch_der_Menschen_Doerfer]] · [[Personenband_Feuerwehr]]
 - **Bauwerke:** [[Gebaeudefuehrer]] · [[Bauwerksbuch_Kathedrale]] · [[Bauwerksbuch_Burg]] · [[Bauwerksbuch_Kloster]] · [[Bauwerksbuch_Rennstrecke]] · [[Dienstgebaeudebuch_Feuerwache]]
-- **Organisationen und Themen:** [[Organisationsband_Stadtverwaltung]] · [[Organisationsband_Feuerwehr]] · [[Organisationsband_Rettungsdienst]] · [[Fuhrparkdokument_Feuerwehr]] · [[Fuhrparkdokument_Rettungsdienst]] · [[Organisationsband_Stadtwerke]] · [[Fuhrparkdokument_Stadtwerke]] · [[Themenband_Nahverkehr]] · [[Themenband_Infrastruktur]] · [[Themenband_Bildung]] · [[Themenband_Kitas]] · [[Themenband_Behoerden]] · [[Organisationsband_Polizei]]
+- **Organisationen und Themen:** [[Organisationsband_Stadtverwaltung]] · [[Organisationsband_Feuerwehr]] · [[Organisationsband_Rettungsdienst]] · [[Fuhrparkdokument_Feuerwehr]] · [[Fuhrparkdokument_Rettungsdienst]] · [[Organisationsband_Stadtwerke]] · [[Fuhrparkdokument_Stadtwerke]] · [[Themenband_Nahverkehr]] · [[Themenband_Infrastruktur]] · [[Themenband_Bildung]] · [[Themenband_Kitas]] · [[Themenband_Behoerden]] · [[Organisationsband_Polizei]] · [[Organisationsband_Bergwacht]]
 - **Vereine:** [[Vereinsbuch_Fussball]] · [[Vereinsbuch_Handball]] · [[Ligenband]]
 - **Geschichte und Natur:** [[Geschichtsbuch]] · [[Natur-und-Klimaband]]
 - **Register:** [[Namensregister_neutral]] · [[Ortsnamenregister]] · [[Zahlenregister]] · [[Terminregister]] · [[Ausnahmenregister]]
-- **Weitere:** [[Buch_der_kleinen_Vereine]] · [[Organisationsband_Bergwacht]] · [[Themenband_Kirchen_und_Glaube]] · [[Themenband_Vereine_und_Sport]] · [[Vereinsbuch_Eishockey]]
+- **Weitere:** [[Buch_der_kleinen_Vereine]] · [[Themenband_Kirchen_und_Glaube]] · [[Themenband_Vereine_und_Sport]] · [[Vereinsbuch_Eishockey]]
 
 ## Pläne
 - [[10 Welten/Firbrook/Plaene/Gesteinskarte.svg|Gesteinskarte]]

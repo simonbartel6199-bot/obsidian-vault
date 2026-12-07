@@ -5,7 +5,7 @@ id: FB-P-00170
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00170"]
 zeit: "1951–1953 (Jahreszahlen in den Fundstellen)"
-organisation: []
+organisation: ["[[Bergwacht]]"]
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

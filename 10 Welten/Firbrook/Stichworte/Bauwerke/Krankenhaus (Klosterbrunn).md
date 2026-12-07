@@ -40,6 +40,8 @@ Baujahre 1902–1908 (ältere Pavillons), 1912–1930 (jüngere Pavillons) · Ju
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-31 · Krankenhaus · A]]
+- [[Organisationsband_Bergwacht]]
+  - [[Organisationsband_Bergwacht#Benannte Personen]]
 - [[Organisationsband_Rettungsdienst]]
   - [[Organisationsband_Rettungsdienst#Rettungswache am Krankenhaus]]
 - [[Stadtbuch]]

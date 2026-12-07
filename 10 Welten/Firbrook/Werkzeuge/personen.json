@@ -6705,6 +6705,396 @@
   "art": "prosa"
  },
  {
+  "name": "Tristram Chisholm",
+  "alter": 48,
+  "rolle": "Bereitschaftsleiter",
+  "text": "Bergführer und Skilehrer an der Talstation, seit seinem siebzehnten Lebensjahr dabei",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 251,
+  "art": "tabelle"
+ },
+ {
+  "name": "Fleur Owen",
+  "alter": 44,
+  "rolle": "Stellvertreterin",
+  "text": "Liftbetriebsleiterin am Skigebiet; kennt jede Stütze der Seilbahn mit Nummer",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 252,
+  "art": "tabelle"
+ },
+ {
+  "name": "Jacqueline Lyons",
+  "alter": 61,
+  "rolle": "Vorsitzende des Vereins",
+  "text": "Notarin; ist nie einen Einsatz gelaufen und hat die Wache trotzdem gebaut, mit Spenden, Brief für Brief",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 253,
+  "art": "tabelle"
+ },
+ {
+  "name": "Conall Riou",
+  "alter": 54,
+  "rolle": "Schatzmeister",
+  "text": "Steuerberater; zählt jedes Seil, bevor es gekauft wird",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 254,
+  "art": "tabelle"
+ },
+ {
+  "name": "Fearghas Bach",
+  "alter": 52,
+  "rolle": "Ausbildung",
+  "text": "Bergführer; lässt jeden Anwärter einmal im Winter eine Nacht im Schneeloch schlafen",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 255,
+  "art": "tabelle"
+ },
+ {
+  "name": "Francisca Hamilton",
+  "alter": 46,
+  "rolle": "Bereitschaftsärztin",
+  "text": "Anästhesistin am Krankenhaus (ST-31), fährt dort auch Notarzt; steigt mit, wenn der Hubschrauber nicht fliegt",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 256,
+  "art": "tabelle"
+ },
+ {
+  "name": "Rosie Meunier",
+  "alter": 34,
+  "rolle": "Jugend",
+  "text": "Grundschullehrerin; selbst mit zwölf in die Jugend gekommen",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 257,
+  "art": "tabelle"
+ },
+ {
+  "name": "Julian Jarvis",
+  "alter": 39,
+  "rolle": "Gerät",
+  "text": "Kfz-Mechatroniker; hält den Defender von 2016 am Laufen und will ihn nicht hergeben",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 258,
+  "art": "tabelle"
+ },
+ {
+  "name": "Connor O'Reilly",
+  "alter": 67,
+  "rolle": "Hütten",
+  "text": "seit 1984 Hüttenwart, geht jeden Herbst mit Taran Humphreys alle Hütten ab",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 259,
+  "art": "tabelle"
+ },
+ {
+  "name": "Taran Humphreys",
+  "alter": 66,
+  "rolle": "Fördermitglied",
+  "text": "erster Ranger des Nationalparks, im Ruhestand; geht trotzdem jeden Herbst mit",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 260,
+  "art": "tabelle"
+ },
+ {
+  "name": "Fiachra McEwan",
+  "alter": 57,
+  "rolle": "Einsatzkraft",
+  "text": "Seilbahntechniker; 1994 nachts über das Seil zur Kabine; spricht nicht darüber",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 261,
+  "art": "tabelle"
+ },
+ {
+  "name": "Owyn Phillips",
+  "alter": 61,
+  "rolle": "Einsatzkraft",
+  "text": "Busfahrer; nahm 1994 unten jeden Gast in Empfang",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 262,
+  "art": "tabelle"
+ },
+ {
+  "name": "Jamie Walters",
+  "alter": 58,
+  "rolle": "Verbindung zur Luftrettung",
+  "text": "Pilot, fliegt seit über 25 Jahren im Tal; kommt jedes Jahr zur Jahresversammlung",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 263,
+  "art": "tabelle"
+ },
+ {
+  "name": "Aidan Preece",
+  "alter": 50,
+  "rolle": "Luftrettung",
+  "text": "Zimmerer; der erste Luftretter der Bergwacht an der Winde",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 264,
+  "art": "tabelle"
+ },
+ {
+  "name": "Yolande Regan",
+  "alter": 36,
+  "rolle": "Luftrettung",
+  "text": "Skilehrerin; die zweite an der Winde, seit 2020",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 265,
+  "art": "tabelle"
+ },
+ {
+  "name": "Caitriona Keith",
+  "alter": 43,
+  "rolle": "Hundestaffel",
+  "text": "Tierärztin; nach Molly nun mit Hündin Isla",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 266,
+  "art": "tabelle"
+ },
+ {
+  "name": "Malia Wallace",
+  "alter": 48,
+  "rolle": "Hundestaffel",
+  "text": "Försterin im Nationalpark; mit Rüde Tam",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 267,
+  "art": "tabelle"
+ },
+ {
+  "name": "Eira Roberts",
+  "alter": 29,
+  "rolle": "Drohne",
+  "text": "studiert Vermessung; fliegt nachts lieber als am Tag",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 268,
+  "art": "tabelle"
+ },
+ {
+  "name": "Efraim Chiasson",
+  "alter": 41,
+  "rolle": "Drohne",
+  "text": "Pistenraupenfahrer der Seilbahn; kennt das Skigebiet bei jedem Licht",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 269,
+  "art": "tabelle"
+ },
+ {
+  "name": "Cedric John",
+  "alter": 38,
+  "rolle": "Einsatzkraft",
+  "text": "Elektriker; fand 2019 den Verschütteten nach zwölf Minuten",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 270,
+  "art": "tabelle"
+ },
+ {
+  "name": "Fynn O'Neill",
+  "alter": 41,
+  "rolle": "Einsatzkraft",
+  "text": "Maurer aus Glenhaven; seit der Mure 2013 geht er bei jedem Einsatz im Kessel als Erster mit",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 271,
+  "art": "tabelle"
+ },
+ {
+  "name": "Marc Michalski",
+  "alter": 54,
+  "rolle": "Einsatzleiter",
+  "text": "technischer Leiter der Seilbahn; führt bei der Bergung aus der Bahn",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 272,
+  "art": "tabelle"
+ },
+ {
+  "name": "Bernardo Sutherland",
+  "alter": 60,
+  "rolle": "Einsatzleiter",
+  "text": "betreibt die Skischule an der Talstation; der ruhigste Funk im Tal",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 273,
+  "art": "tabelle"
+ },
+ {
+  "name": "Virginie Archambault",
+  "alter": 43,
+  "rolle": "Ärztin",
+  "text": "Allgemeinärztin mit eigener Praxis; macht den Wachdienst an Winterwochenenden",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 274,
+  "art": "tabelle"
+ },
+ {
+  "name": "Mackenzie Ekholm",
+  "alter": 18,
+  "rolle": "Anwärter",
+  "text": "Lehrling an der Seilbahn; kam aus der Jugend",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 275,
+  "art": "tabelle"
+ },
+ {
+  "name": "Rebecca Leblanc",
+  "alter": 17,
+  "rolle": "Jugend",
+  "text": "Gruppensprecherin; will Luftretterin werden",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 276,
+  "art": "tabelle"
+ },
+ {
   "name": "Kathleen Garrido",
   "alter": 49,
   "rolle": "Chemie und Gefahrstoffe",

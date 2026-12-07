@@ -5,7 +5,7 @@ id: FB-P-01186
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01186"]
 zeit:
-organisation: []
+organisation: ["[[Bergwacht]]"]
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -20,7 +20,7 @@ Glynn Watkins, Skilehrer an der Talstation, richtet mit Alister Scott den ersten
 - Glynn Watkins, Skilehrer an der Talstation, richtet mit Alister Scott den ersten Pistendienst ein: zwei Mann mit einem Akja an der Bergstation, jeden Tag der Saison.
 
 ## Verbunden mit
-- [[Alister Scott]]
+- [[Bergwacht]] · [[Alister Scott]]
 
 ## Fundstellen
 - [[Organisationsband_Bergwacht#1951 bis 1983 · Die Gründung]]

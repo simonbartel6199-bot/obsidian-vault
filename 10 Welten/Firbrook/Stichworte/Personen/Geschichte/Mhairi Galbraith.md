@@ -5,7 +5,7 @@ id: FB-P-00967
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00967"]
 zeit: "1934–1934 (Jahreszahlen in den Fundstellen)"
-organisation: []
+organisation: ["[[Bergwacht]]"]
 quelle: ["Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Organisationsband_Bergwacht", "Themenband_Vereine_und_Sport"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - Mhairi Galbraith baut mit Rian Edwards und Freunden die Hütte am Karsee und führt Gäste auf den Gletscher.
 
 ## Verbunden mit
-- [[Rian Edwards]] · [[Karseehütte (Gebirge)]]
+- [[Bergwacht]] · [[Rian Edwards]] · [[Karseehütte (Gebirge)]]
 
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine#Bergsteigerverein Firbrook]]

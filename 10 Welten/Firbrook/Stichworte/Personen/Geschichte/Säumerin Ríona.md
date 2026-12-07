@@ -5,7 +5,7 @@ id: FB-P-01174
 welt: "[[Firbrook]]"
 aliases: ["Ríona", "FB-P-01174"]
 zeit:
-organisation: []
+organisation: ["[[Bergwacht]]"]
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -21,7 +21,7 @@ Bruder Brendan gräbt die ganze Nacht und holt elf Menschen lebend heraus, als E
 - Die zweite Lawine am Morgen begräbt ihn; Ríona überlebt sie, weil sie oben steht und ruft.
 
 ## Verbunden mit
-- [[Bruder Brendan]]
+- [[Bergwacht]] · [[Bruder Brendan]]
 
 ## Fundstellen
 - [[Organisationsband_Bergwacht#Um 1170 bis 1811 · Das Hospiz]]

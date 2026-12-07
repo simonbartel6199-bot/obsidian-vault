@@ -24,7 +24,35 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
 - Alastair MacGlashan, der Leiter der Bergwacht, versorgt es mit seinen Leuten zu Fuß und mit dem Hubschrauber mit Brot, Medikamenten und Heizöl
 
 ## Verbunden mit
-- [[Rory MacAskill]] · [[Alastair MacGlashan]] · [[Rettungsdienst der Stadt]] · [[Freiwillige Feuerwehr der Stadt]] · [[Glenhaven]] · [[Gebirge]] · [[Seumas Gunn]] · [[Olwyn Meredith]] · [[Allison Gwilliam]] · [[Martial Champagne]] · [[Tristram Chisholm]] · [[Sturmkappenhütte (Gebirge)]] · [[Morgenfeuerhütte (Gebirge)]]
+- [[Rory MacAskill]] · [[Alastair MacGlashan]] · [[Rettungsdienst der Stadt]] · [[Freiwillige Feuerwehr der Stadt]] · [[Glenhaven]] · [[Gebirge]] · [[Setanta Howell]] · [[Naoise Fitzgerald]] · [[Bruce Anderson]] · [[Seumas Gunn]] · [[Bruder Diarmuid]] · [[Caelan Powell]] · [[Bruder Daithí]] · [[Olwyn Meredith]] · [[Allison Gwilliam]] · [[Martial Champagne]] · [[Sturmkappenhütte (Gebirge)]] · [[Morgenfeuerhütte (Gebirge)]]
+
+## Personen (26)
+- [[Virginie Archambault]] (43) · Ärztin
+- [[Fearghas Bach]] (52) · Ausbildung
+- [[Efraim Chiasson]] (41) · Drohne
+- [[Tristram Chisholm]] (48) · Leitung
+- [[Mackenzie Ekholm]] (18) · Anwärter
+- [[Francisca Hamilton]] (46) · Bereitschaftsärztin
+- [[Taran Humphreys]] (66) · Fördermitglied
+- [[Julian Jarvis]] (39) · Gerät
+- [[Cedric John]] (38) · Einsatzkraft
+- [[Caitriona Keith]] (43) · Hundestaffel
+- [[Rebecca Leblanc]] (17) · Jugend
+- [[Jacqueline Lyons]] (61) · Vorsitzende des Vereins
+- [[Fiachra McEwan]] (57) · Einsatzkraft
+- [[Rosie Meunier]] (34) · Jugend
+- [[Marc Michalski]] (54) · Einsatzleiter
+- [[Fynn O'Neill]] (41) · Einsatzkraft
+- [[Connor O'Reilly]] (67) · Hütten
+- [[Fleur Owen]] (44) · Stellvertreterin
+- [[Owyn Phillips]] (61) · Einsatzkraft
+- [[Aidan Preece]] (50) · Luftrettung
+- [[Yolande Regan]] (36) · Luftrettung
+- [[Conall Riou]] (54) · Schatzmeister
+- [[Eira Roberts]] (29) · Drohne
+- [[Bernardo Sutherland]] (60) · Einsatzleiter
+- [[Malia Wallace]] (48) · Hundestaffel
+- [[Jamie Walters]] (58) · Verbindung zur Luftrettung
 
 ## Fundstellen
 - [[Geschichtsbuch]]
@@ -61,6 +89,7 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Organisationsband_Bergwacht#Stützpunkt Bergstation]]
   - [[Organisationsband_Bergwacht#Hütten im Gebirge]]
   - [[Organisationsband_Bergwacht#Fahrzeuge]]
+  - … und 2 weitere Abschnitte
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#2013 · Die Mure im Kessel]]
   - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]

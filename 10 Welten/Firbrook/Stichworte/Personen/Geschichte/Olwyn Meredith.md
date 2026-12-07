@@ -5,7 +5,7 @@ id: FB-P-01190
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01190"]
 zeit: "1988–1988 (Jahreszahlen in den Fundstellen)"
-organisation: []
+organisation: ["[[Bergwacht]]"]
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

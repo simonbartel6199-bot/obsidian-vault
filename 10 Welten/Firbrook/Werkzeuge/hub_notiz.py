@@ -21,7 +21,7 @@ GRUPPEN = [
     ('Bauwerke', ['Gebaeudefuehrer', 'Bauwerksbuch_Kathedrale', 'Bauwerksbuch_Burg', 'Bauwerksbuch_Kloster', 'Bauwerksbuch_Rennstrecke',
                   'Dienstgebaeudebuch_Feuerwache']),
     ('Organisationen und Themen', ['Organisationsband_Stadtverwaltung', 'Organisationsband_Feuerwehr', 'Organisationsband_Rettungsdienst',
-                                   'Fuhrparkdokument_Feuerwehr', 'Fuhrparkdokument_Rettungsdienst', 'Organisationsband_Stadtwerke', 'Fuhrparkdokument_Stadtwerke', 'Themenband_Nahverkehr', 'Themenband_Infrastruktur', 'Themenband_Bildung', 'Themenband_Kitas', 'Themenband_Behoerden', 'Organisationsband_Polizei']),
+                                   'Fuhrparkdokument_Feuerwehr', 'Fuhrparkdokument_Rettungsdienst', 'Organisationsband_Stadtwerke', 'Fuhrparkdokument_Stadtwerke', 'Themenband_Nahverkehr', 'Themenband_Infrastruktur', 'Themenband_Bildung', 'Themenband_Kitas', 'Themenband_Behoerden', 'Organisationsband_Polizei', 'Organisationsband_Bergwacht']),
     ('Vereine', ['Vereinsbuch_Fussball', 'Vereinsbuch_Handball', 'Ligenband']),
     ('Geschichte und Natur', ['Geschichtsbuch', 'Natur-und-Klimaband']),
     ('Register', ['Namensregister_neutral', 'Ortsnamenregister', 'Zahlenregister', 'Terminregister', 'Ausnahmenregister']),

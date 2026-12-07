@@ -5,7 +5,7 @@ id: FB-P-01185
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01185"]
 zeit:
-organisation: []
+organisation: ["[[Bergwacht]]"]
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -20,7 +20,7 @@ Den Stein setzt der Maurer Caelan Powell, der jeden Sack Kalk selbst hinaufträg
 - Den Stein setzt der Maurer Caelan Powell, der jeden Sack Kalk selbst hinaufträgt.
 
 ## Verbunden mit
-- 
+- [[Bergwacht]]
 
 ## Fundstellen
 - [[Organisationsband_Bergwacht#1951 bis 1983 · Die Gründung]]

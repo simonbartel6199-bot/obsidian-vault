@@ -5,8 +5,8 @@ id: FB-P-00121
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00121"]
 zeit: "1763–1923 (Jahreszahlen in den Fundstellen)"
-organisation: []
-quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Bildung", "Viertelband_Nord", "Viertelband_Nordwest"]
+organisation: ["[[Bergwacht]]"]
+quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Bergwacht", "Themenband_Bildung", "Viertelband_Nord", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Isla
@@ -27,10 +27,10 @@ Isla, die Tochter eines Tuchhändlers, hat bei einem Mönch heimlich lesen geler
 - *Was das bedeutet:* Die Hochschule ist im Stil des Klosters gebaut, aber jünger; das Standbild in der Torhalle erinnert an Isla.
 - 1763 · Die Klosterschule: Abt Adrien gründet sie; Isla unterrichtet dort und öffnet sie den Mädchen.
 - Die Hochschule trägt den Namen der Isla, die 1763 an der Klosterschule unterrichtete und sie den Mädchen öffnete.
-- … weitere 13 Stellen in den Fundstellen
+- … weitere 14 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Seren Ó Riain]] · [[Roderick Lamont]] · [[René Gaillard]] · [[Martha Dunne]] · [[Gregor Urquhart]] · [[Colin Sweeney]] · [[Bridget Maxwell]] · [[Abt Aodh]] · [[Agnes McQueen]] · [[Abt Adrien]] · [[Isla-Hochschule]]
+- [[Bergwacht]] · [[Seren Ó Riain]] · [[Roderick Lamont]] · [[René Gaillard]] · [[Martha Dunne]] · [[Gregor Urquhart]] · [[Colin Sweeney]] · [[Bridget Maxwell]] · [[Abt Aodh]] · [[Agnes McQueen]] · [[Abt Adrien]] · [[Isla-Hochschule]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Kloster#9 · Hochschule]]
@@ -40,6 +40,7 @@ Isla, die Tochter eines Tuchhändlers, hat bei einem Mönch heimlich lesen geler
 - [[Geschichtsbuch#Die Klosterschule (1763)]]
 - [[Geschichtsbuch#Der Bürgeraufstand (1848)]]
 - [[Geschichtsbuch#Die Hochschule (1923)]]
+- [[Organisationsband_Bergwacht#Benannte Personen]]
 - [[Themenband_Bildung#5 · Isla-Hochschule]]
 - [[Viertelband_Nord#1848 · Vor dem Burgtor]]
 - [[Viertelband_Nordwest#1763 · Die Klosterschule]]

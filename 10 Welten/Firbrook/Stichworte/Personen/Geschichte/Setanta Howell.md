@@ -5,7 +5,7 @@ id: FB-P-01180
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01180"]
 zeit:
-organisation: []
+organisation: ["[[Bergwacht]]"]
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -20,7 +20,7 @@ Der Bergführer Setanta Howell seilt sich mit zwei Säumern ab und zieht den Fah
 - Der Bergführer Setanta Howell seilt sich mit zwei Säumern ab und zieht den Fahrer an einem Pferdegeschirr herauf.
 
 ## Verbunden mit
-- 
+- [[Bergwacht]]
 
 ## Fundstellen
 - [[Organisationsband_Bergwacht#1870 bis 1950 · Die Bergführer]]

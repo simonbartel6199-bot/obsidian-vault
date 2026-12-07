@@ -229,7 +229,7 @@ Digitalfunk in allen Fahrzeugen und Handfunkgeräte für jede Einsatzkraft. Lawi
 
 ---
 
-## 6 · Personal *(Entwurf)*
+## 6 · Personal
 
 > **Zuschnitt.** Rund 70 Aktive, 15 Anwärter und 20 in der Jugend, alle ehrenamtlich. Viele arbeiten an der Seilbahn oder im Skigebiet; der Rest kommt aus der ganzen Stadt. Wer in der Bergwacht ist, ist es meist lange.
 
@@ -246,7 +246,7 @@ Digitalfunk in allen Fahrzeugen und Handfunkgeräte für jede Einsatzkraft. Lawi
 
 ### Benannte Personen
 
-| Person | Alter | Aufgabe | Beruf und Aufhänger |
+| Name | Alter | Aufgabe | Beruf und Aufhänger |
 |---|---|---|---|
 | **Tristram Chisholm** | 48 | Bereitschaftsleiter | Bergführer und Skilehrer an der Talstation, seit seinem siebzehnten Lebensjahr dabei |
 | **Fleur Owen** | 44 | Stellvertreterin | Liftbetriebsleiterin am Skigebiet; kennt jede Stütze der Seilbahn mit Nummer |
@@ -268,7 +268,7 @@ Digitalfunk in allen Fahrzeugen und Handfunkgeräte für jede Einsatzkraft. Lawi
 | **Eira Roberts** | 29 | Drohne | studiert Vermessung; fliegt nachts lieber als am Tag |
 | **Efraim Chiasson** | 41 | Drohne | Pistenraupenfahrer der Seilbahn; kennt das Skigebiet bei jedem Licht |
 | **Cedric John** | 38 | Einsatzkraft | Elektriker; fand 2019 den Verschütteten nach zwölf Minuten |
-| **Fynn O'Neill** | 41 | Einsatzkraft | Feuerwehrmann der Hauptwache; in beiden Organisationen |
+| **Fynn O'Neill** | 41 | Einsatzkraft | Maurer aus Glenhaven; seit der Mure 2013 geht er bei jedem Einsatz im Kessel als Erster mit |
 | **Marc Michalski** | 54 | Einsatzleiter | technischer Leiter der Seilbahn; führt bei der Bergung aus der Bahn |
 | **Bernardo Sutherland** | 60 | Einsatzleiter | betreibt die Skischule an der Talstation; der ruhigste Funk im Tal |
 | **Virginie Archambault** | 43 | Ärztin | Allgemeinärztin mit eigener Praxis; macht den Wachdienst an Winterwochenenden |

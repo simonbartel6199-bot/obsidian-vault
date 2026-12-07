@@ -5,7 +5,7 @@ id: FB-P-01175
 welt: "[[Firbrook]]"
 aliases: ["Daithí", "FB-P-01175"]
 zeit:
-organisation: []
+organisation: ["[[Bergwacht]]"]
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -20,7 +20,7 @@ Bruder Daithí geht mit zwei Maultieren zwischen den Fronten hinauf und trägt d
 - Bruder Daithí geht mit zwei Maultieren zwischen den Fronten hinauf und trägt die Verwundeten beider Seiten ins Hospiz, ohne nach der Farbe zu fragen.
 
 ## Verbunden mit
-- 
+- [[Bergwacht]]
 
 ## Fundstellen
 - [[Organisationsband_Bergwacht#Um 1170 bis 1811 · Das Hospiz]]

@@ -5,7 +5,7 @@ id: FB-P-00036
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00036"]
 zeit: "1478–1478 (Jahreszahlen in den Fundstellen)"
-organisation: []
+organisation: ["[[Bergwacht]]"]
 quelle: ["Geschichtsbuch", "Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -23,7 +23,7 @@ Bruder Brendan gräbt die ganze Nacht und holt elf Menschen lebend heraus.
 - Bruder Brendan gräbt die ganze Nacht und holt elf Menschen lebend heraus, als Erste die Säumerin Ríona, die danach an seiner Seite weitergräbt.
 
 ## Verbunden mit
-- [[Säumerin Ríona]]
+- [[Bergwacht]] · [[Säumerin Ríona]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Die Lawine am Hospiz (1478)]]

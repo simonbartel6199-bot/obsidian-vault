@@ -5,7 +5,7 @@ id: FB-P-01182
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01182"]
 zeit:
-organisation: []
+organisation: ["[[Bergwacht]]"]
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -20,7 +20,7 @@ Bei ihm sind Donalda Murray, Bäuerin aus dem Kessel, die mit der Sonde jeden Ha
 - Bei ihm sind Donalda Murray, Bäuerin aus dem Kessel, die mit der Sonde jeden Hang ihres Hofs kennt, und Ian Gordon, Holzfäller, der den Postbus freischaufelt und die Fahrgäste einzeln herauszieht, zuletzt den Fahrer Myrddin Lewis, der seine Gäste nicht vor sich aussteigen lassen wollte.
 
 ## Verbunden mit
-- [[Ian Gordon]] · [[Myrddin Lewis]]
+- [[Bergwacht]] · [[Ian Gordon]] · [[Myrddin Lewis]]
 
 ## Fundstellen
 - [[Organisationsband_Bergwacht#1951 bis 1983 · Die Gründung]]

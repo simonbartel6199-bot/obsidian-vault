@@ -1,0 +1,27 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01196
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01196"]
+alter: 34
+viertel: []
+organisation: ["[[Bergwacht]]"]
+quelle: ["Organisationsband_Bergwacht"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Rosie Meunier
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+34 Jahre · Jugend · Bergwacht
+
+## Stichworte
+- Grundschullehrerin; selbst mit zwölf in die Jugend gekommen
+
+## Verbunden mit
+- [[Bergwacht]]
+
+## Fundstellen
+- [[Organisationsband_Bergwacht#Benannte Personen]]
