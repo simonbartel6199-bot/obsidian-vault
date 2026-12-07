@@ -361,3 +361,9 @@
 | Mitgliederversammlung | einmal im Jahr; im Herbst | *(offen)* | *(offen)* | OB BW 3 | Zeitangabe · Versammlung | / Mitgliederversammlung / alle Mitglieder, einmal im Jahr im Herbst / wählt den Vorstand alle drei Jahre, beschließt den Haushalt / |
 | Lawinenübung | Dezember | *(offen)* | *(offen)* | OB BW 7 | Zeitangabe · Übung | Dazu kommt im Dezember die Lawinenübung mit der Polizei. |
 | Jahresversammlung im November | November | *(offen)* | *(offen)* | OB BW 11 | Zeitangabe · Versammlung | Wer alle fünf Prüfungen bestanden hat, wird bei der Jahresversammlung im November aufgerufen. |
+
+### Aus Themenband Gesundheitsversorgung · 2026-12-07
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Kurkonzerte | jeden Morgen | *(offen)* | *(offen)* | Themenband Gesundheitsversorgung 8 | Zeitangabe · Konzert | Hat die Kurkonzerte wieder an jedem Sonntag eingeführt und trinkt jeden Morgen als Erste ein Glas aus dem Brunnen im Brunnenhaus, „damit ich weiß, wovon ich rede“. |
