@@ -89,6 +89,22 @@ Am Ende des Wegs öffnet ein zweites Tor mit Uhr und Glocke den Vorburghof mit d
 - Wo an der Burg nur „das Wappen der Burgherren“ steht, ist das Wappen des Hauses Eporedorix gemeint.
 - **Grafik:** `Fuerstenwappen.svg`, Quelltext im Anhang „Grafikquellen“.
 
+### Die Häuser der Burgmannen *(Entwurf)*
+
+Die sechs Wohntürme waren die Häuser der Burgmannen, normannischer Abstammung wie die ersten Fürsten. Jedes Haus hielt einen Turm als Lehen. **1420** gaben zwei Häuser ihr Lehen an Rhiannon zurück und gingen; ihre Türme wurden Amtstürme der Burg.
+
+| Wohnturm | Haus | Wappen | Geschichte |
+|---|---|---|---|
+| **1** mit Rittersaal | **Haus des Osbern** | in Blau ein silberner Zinnenturm; Helmzier der Turm | Osbern führt 1253 die Burgmannen auf die Totenmatten und wird gefangen. Eporedorix lässt ihn gegen seinen Eid frei; seitdem hält das Haus den Rittersaal für den Fürsten. |
+| **2** mit Kastenerkern | **Haus des Geoffroi** | in Grün eine silberne Bogenbrücke über Wellen; Helmzier zwei gekreuzte Zollstäbe | Geoffroi führt 1188 den Brückenzoll für Ritter ein. Das Recht hat das Haus nie aufgegeben, nur nie mehr eingefordert. |
+| **3**, heute Kastellan | **Haus des Ascelin** | in Schwarz drei goldene Ähren | Das Haus verwaltet die Kornspeicher der Burg und den Zehnt aus dem Kessel. 1420 hält es zum Vetter aus dem Kessel, gibt das Lehen zurück und geht in den Kessel; der Turm wird Sitz des Kastellans. |
+| **4**, heute Burgküche | **Haus des Richier** | in Silber ein roter Eber | Die Jäger der Burg. 1420 geht das Haus ins Vorland zum Haus des Néel; der Turm wird Küche und Vorratshaus. |
+| **5** mit Schatzkammer | **Haus des Ingelram** | in Rot ein goldener Schlüssel, schräg gestellt; Helmzier der Schlüssel | Ingelram schwört Rhiannon 1420 als Erster und bekommt dafür die Schlüssel zur Schatzkammer. Seitdem hütet das Haus Schatz und Archiv. |
+| **6** mit Weihnacht | **Haus des Rainald** | in Blau ein goldener Stern über silbernem Berg; Helmzier der Stern | Im ersten Winter Rhiannons stellt Rainald einen Stern auf seinen Turm, damit das Tal sieht, dass die Burg bleibt. Seitdem leuchtet der Stern jeden Advent. |
+
+- **Ausführung:** wie die Fürstenwappen: normannischer Langschild, damaszierter Grund, Topfhelm, Helmdecke in den Schildfarben und Helmzier.
+- Ob es von den Häusern heute noch Nachfahren gibt, ist nicht festgelegt.
+
 ## 2 · Grundriss und Maße
 
 **Bautyp.** Eine Höhenburg auf einer Bergkuppe, eine Gipfelburg. Zum Typ gehören der Bergfried an der höchsten Stelle, die Ringmauer um den Gipfel, die Vorburg zur Seite des Zugangs und der Zwinger als zweiter, tiefer liegender Mauerring des 15. Jahrhunderts mit Rondellen und Schalentürmen. Eigen sind die **sechs** frei stehenden Wohntürme um einen engen Hof, wie in einer Burg, die mehrere Familien zugleich bewohnten, und die Bauten im Zwinger, die mit überdachten Gängen an die Kernburg angeschlossen sind.
@@ -535,7 +551,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 - **Pflaster:** Kalkstein im Fischgrät, eingefasst von einem Band aus Granitplatten von **0,6 m**. Längs der Mitte läuft eine Rinne aus Längssteinen mit Gefälle nach Westsüdwest zu einem Einlauf am Hofrand, vom Brunnen weg.
 - **Im Pflaster:** vor dem Brunnenhaus ein Stern aus rotem Sandstein und Basalt mit dem Stadtwappen in der Mitte.
 - **Licht:** an den **vier** Ecken Laternen aus Schmiedeeisen auf Pfosten, an den Portalen der Türme Laternen an Konsolen.
-- **Bänke:** Bänke aus Eiche an den Längsseiten, an den Turmwänden Wappentafeln der früheren Familien *(offen)*.
+- **Bänke:** Bänke aus Eiche an den Längsseiten, an den Turmwänden Wappentafeln der sechs Häuser der Burgmannen *(Entwurf)*.
 
 **Das Brunnenhaus.** Im ostnordöstlichen Teil des Hofs. Ein Sechseck mit Seiten von **3 m**, über Eck **6 m**.
 - **Pfeiler:** **sechs** Pfeiler aus warmgelbem Sandstein mit Fialen und Krabben, dazwischen Spitzbögen. An **vier** Seiten Brüstungen mit Fischblasenmaßwerk, **zwei** Seiten gegenüber offen als Zugang.
@@ -680,7 +696,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 
 *Plan: `Burg_Detail_08_Wohnturm_1.svg`, **1 : 50**, acht Ebenen. Der Turm steht östlich des Bergfrieds; seine Nordecke zeigt auf den Hof. Die Langseiten liegen nach Westnordwest (Hof, Laubengang) und Ostsüdost (innere Mauer, Gang zur Jugendherberge), die Schmalseiten nach Nordnordost (Treppengiebel zur Kapelle) und Südsüdwest. Im Plan liegt die Hofseite oben und der Treppengiebel rechts. Station 8 der Ausstellung (4.1).*
 
-**Der Turm.** **14 × 12 m**, Stein bis **24 m**, darüber **zwei** Geschosse Fachwerk bis zur Traufe auf **30 m**, First **ca. 40,5 m**. Ein spätgotischer Wohnturm, das Haus einer der Familien der Burg *(offen)*, mit dem Rittersaal als ihrem Festraum.
+**Der Turm.** **14 × 12 m**, Stein bis **24 m**, darüber **zwei** Geschosse Fachwerk bis zur Traufe auf **30 m**, First **ca. 40,5 m**. Ein spätgotischer Wohnturm, das Haus des Osbern *(Entwurf)*, mit dem Rittersaal als ihrem Festraum.
 - **Stein:** grauer Kalkbruchstein in Lagen, die Ecken aus Quadern mit Randschlag. Gewände, Gesimse und Kragsteine aus warmgelbem Sandstein, ocker und rot gefasst, die Fugen mit weißem Fugenstrich. Über dem Rittersaal läuft ein Gurtgesims mit Kehle.
 - **Fachwerk:** Eiche, ochsenblutrot mit weißen Gefachen. Jedes Geschoss kragt auf geschnitzten Knaggen mit Köpfen um **0,4 m** vor, an der Hofseite, der Ostsüdostseite und am Südsüdwestgiebel. Mannfiguren an den Eck- und Bundpfosten, Andreaskreuze und Feuerböcke in den Brüstungen, geschweifte Fußstreben. Auf den Schwellen Taustäbe und eine geschnitzte Inschrift *(offen)*.
 - **Treppengiebel (Nordnordost):** Die Giebelwand zur Kapelle bleibt Stein bis in die Spitze, als einzige Seite des Turms. **Sieben** Stufen je Seite mit Abdeckplatten aus Sandstein, auf jeder Stufe eine kleine Spitzbogenblende und eine Kugel. Auf der Spitze eine Kreuzblume. Im Giebeldreieck **zwei** gekuppelte Fenster und darüber ein Wappenstein der Familie *(offen)*.
@@ -717,7 +733,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 
 | Bauteil | Ausführung |
 |---|---|
-| Portal | spätgotisches Portal mit überkreuzten Stäben aus Sandstein, darüber ein Wappenstein; die Tür aus Eiche mit Rautenaufdoppelung und Klopfring |
+| Portal | spätgotisches Portal mit überkreuzten Stäben aus Sandstein, darüber der Wappenstein des Hauses Osbern *(Entwurf)*; die Tür aus Eiche mit Rautenaufdoppelung und Klopfring |
 | Boden | Kalksteinplatten im Schachbrett mit rotem Sandstein, unter jedem Schlussstein eine Rosette aus Basalt |
 | Wände | Kalkputz mit Wandmalerei: ein Turnier vor der Burg, Ritter zu Pferd, Ranken und Spruchbänder; darüber Wandteppiche mit Jagd- und Ritterszenen an Eisenstangen; Wappenschilde der Häuser Tancrède und Eporedorix auf Konsolen. An der Nordnordostwand unter den gekuppelten Fenstern hängt statt eines Teppichs das **Bildnis der Fürstin Rhiannon**: Öl auf Leinwand, **ca. 2,6 × 3,8 m**, 1712 von Céleste gemalt, in einem Rahmen aus geschnitztem, vergoldetem Eichenholz mit Lorbeer, Lilien und einer Krone. Es zeigt sie überlebensgroß, mit etwa **25** Jahren, stehend vor der Burg im Ausbau mit Gerüsten am Zwinger; um sie die Burgmannen, die bleiben, und im Hintergrund die zwei, die gehen. Das Gesicht hat Céleste genau nach dem kleinen Bildnis von 1428 in der Schatzkammer übertragen: das ovale Gesicht mit den hohen Wangenknochen, die gerade, etwas lange Nase, der feste Mund, die graugrünen Augen, die Narbe über der linken Braue und das dunkelrote, offene Haar. Sie trägt Krone, roten Mantel mit Hermelin und den Schlüssel der Burg |
 | Decke | Netzgewölbe aus Sandsteinrippen auf Konsolen mit Köpfen, Kämpfer auf **ca. 4,5 m**, Scheitel **7 m**; **drei** Schlusssteine in der Achse mit dem Wappen des Hauses Eporedorix, die Rippen rot und ocker gefasst, die Kappen mit Ranken und Sternen |
@@ -893,7 +909,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 - **Bau:** achteckig, **4,4 m** über die Flächen, aus Quadern mit Ecken aus Sandstein, vor der Mitte der Hofseite. Er reicht vom Keller bis **ca. 34 m**, über die Traufe hinaus.
 - **Helm:** ein achteckiger Spitzhelm aus Schiefer bis **ca. 42 m**, mit Knauf und vergoldeter Wetterfahne in Form eines Schlüssels, dem Zeichen des Kastellans.
 - **Fenster:** Schmale Fenster steigen mit der Treppe auf.
-- **Portal:** ein Vorhangbogen aus Sandstein mit einem Wappenstein darüber *(offen)*; die Tür aus Eiche mit Rautenaufdoppelung, Klopfring und Klingelzug aus Messing.
+- **Portal:** ein Vorhangbogen aus Sandstein mit dem Wappenstein des Hauses Ascelin darüber *(Entwurf)*; die Tür aus Eiche mit Rautenaufdoppelung, Klopfring und Klingelzug aus Messing.
 - **Freitreppe:** davor, aus Kalkstein, **1,6 m** breit, **5** Stufen von **18 cm** auf **30 cm**. An ihrem Fuß ein Tor aus Schmiedeeisen mit Ranken, das die Wohnung vom Hof trennt; daneben eine Laterne und ein Briefkasten aus Messing.
 - **Wendeltreppe:** darin, Ø **3,0 m**, aus Sandstein, Laufbreite **ca. 1,3 m**, vom Keller bis unter das Dach, rund **185** Stufen von **19 cm**. Ein Handlauf aus Eiche an der Außenwand, Leuchten in Kerzenform in Nischen.
 
@@ -965,7 +981,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 - **Erkertürmchen (Südsüdwestecke):** Ø **3,6 m**, ab **13 m** auf **drei** Ringen von Kragsteinen über der Ecke zum Hof. Bis **25 m** aus Sandstein, darüber Fachwerk, ein spitzer Schieferhelm bis **ca. 38 m**.
 
 **Zugang vom Hof.** Eine Freitreppe aus Kalkstein, **5,2 m** breit, **6** Stufen von **16,7 cm** auf **30 cm**, führt auf ein Podest. Es hat **zwei** Türen:
-- **Portal der Burgküche:** ein Spitzbogen mit Kehle, darüber ein Wappenstein mit gekreuzten Kochlöffeln und einem Kessel *(offen)*.
+- **Portal der Burgküche:** ein Spitzbogen mit Kehle, darüber ein Wappenstein mit gekreuzten Kochlöffeln und einem Kessel, nach 1420 an die Stelle des Ebers des Hauses Richier gesetzt *(Entwurf)*.
 - **Pforte zur Wendeltreppe:** für Kochschule und Gäste.
 - **Ausstattung:** Laternen an beiden Türen, eine Bank aus Sandstein am Podest.
 
@@ -1280,7 +1296,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 - **Fenster des Saals:** je Langseite **vier** hohe zweibahnige Maßwerkfenster, **2,2 m** breit, von **6,5 bis 12,5 m**. Zum Tal, nach Norden, haben sie das reichste Maßwerk; zur Kernburg, nach Süden, sind sie etwas schlichter. In der Vorhalle sitzen kleine Kreuzstockfenster.
 - **Giebel:** an beiden Enden ein Treppengiebel aus Sandstein mit **sechs** Stufen je Seite, auf jeder Stufe eine Fiale; am Ostgiebel steigt der Schornstein des Kamins über das Dach.
 - **Dach:** Satteldach aus Schiefer, **ca. 57°**, mit Firstkamm aus Blei. In der Mitte sitzt ein Dachreiter mit Laterne und vergoldeter Wetterfahne *(Motiv offen)*.
-- **Portal:** an der Südseite, ein Spitzbogen mit **drei** Kehlen und einem Wappenstein darüber *(offen)*; die zweiflügelige Tür aus Eiche mit Rautenaufdoppelung und **zwei** Klopfringen.
+- **Portal:** an der Südseite, ein Spitzbogen mit **drei** Kehlen und dem Wappenstein des Hauses Eporedorix darüber *(Entwurf)*; die zweiflügelige Tür aus Eiche mit Rautenaufdoppelung und **zwei** Klopfringen.
 
 **Vorhalle, 0–5 m.** **19,2 × 9,1 m**.
 
@@ -1302,7 +1318,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 | Wände | unten ein gemalter Vorhang in Rot und Grün mit goldenen Mustern, darüber Bildfelder zwischen den Fenstern und ein Fries mit Wappen; an den Wänden große Wandteppiche |
 | Fenster | Maßwerkfenster mit farbigem Glas und Wappenscheiben, in den Nischen Sitzbänke aus Sandstein mit Kissen |
 | Decke | eine offene, bemalte Holztonne aus Eiche: Ranken, Sterne und Bildfelder auf blauem Grund, die Rippen rot und gold; die Zuganker enden in geschnitzten Köpfen |
-| Kamin | am Ostgiebel, aus Sandstein über die ganze Höhe bis in die Tonne, mit einer Haube voller Wappen und Figuren *(offen)*, farbig gefasst und vergoldet |
+| Kamin | am Ostgiebel, aus Sandstein über die ganze Höhe bis in die Tonne, mit einer Haube voller Wappen und Figuren: in der Mitte die Häuser Tancrède und Eporedorix, darum die sechs Häuser der Burgmannen, gehalten von Rittern und Löwen *(Entwurf)*, farbig gefasst und vergoldet |
 | Musikantenempore | am Westgiebel auf **ca. 9 m**, **3,5 m** tief, aus Eiche, mit bemalter Maßwerkbrüstung; dort kommt der Gang von Wohnturm 4 an, eine Stiege führt in den Saal hinab |
 | Einrichtung | zu Festen eine Brauttafel und runde Tische aus Eiche; der Speiseaufzug steht hinter einer Vertäfelung |
 | Licht | **drei** große Kronleuchter aus Messing mit je **24** Leuchten in Kerzenform, an den Wänden **acht** Wandleuchter zwischen den Fenstern |
@@ -1329,7 +1345,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 - **Fenster:** original, Kreuzstockfenster mit Butzenscheiben in Blei; innen sitzt seit der Sanierung eine zweite, schmale Verglasung, die von außen nicht zu sehen ist.
 - **Dach:** Satteldach aus Schiefer, **ca. 59°**, je Seite **zwei** Schleppgauben; eine vergoldete Wetterfahne mit einem Wanderer.
 - **Erkertürmchen (Nordostecke):** Ø **3,6 m**, ab **12 m** auf **drei** Ringen von Kragsteinen über der Ecke zum Tal und zur Kapelle; Schieferhelm bis **ca. 33 m**.
-- **Portal:** an der Westseite, ein Spitzbogen aus Sandstein mit einem Wappenstein *(offen)*. Daneben ein Schild in Schmiedeeisen „Jugendherberge“ und ein Fahrradständer unter einem kleinen Schieferdach.
+- **Portal:** an der Westseite, ein Spitzbogen aus Sandstein mit dem Wappenstein des Hauses Eporedorix *(Entwurf)*. Daneben ein Schild in Schmiedeeisen „Jugendherberge“ und ein Fahrradständer unter einem kleinen Schieferdach.
 
 **Treppen und Aufzug.**
 - **Wendeltreppe:** in der Nordwestecke, Ø **2,4 m**, aus Sandstein, vom Erdgeschoss bis unter das Dach, rund **130** Stufen.
@@ -1397,7 +1413,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 - **Fachwerkgiebel:** an beiden Enden, Eiche, ochsenblutrot mit weißen Gefachen; Andreaskreuze, Feuerböcke und Mannfiguren, ein geschnitztes Windbrett. Im Nordnordostgiebel kommt der Gang von Wohnturm 6 an.
 - **Fenster:** Kreuzstockfenster mit Butzenscheiben und Sitznischen, rot und weiß geflammte Klappläden.
 - **Dach:** Satteldach aus Schiefer, **ca. 55°**, je Seite **zwei** Schleppgauben, **zwei** Schornsteine aus Sandstein. Die vergoldete Wetterfahne zeigt das Wappen des Hauses Eporedorix.
-- **Laube:** an der Ostsüdostseite, **10 × 2,6 m**, **drei** Spitzbögen auf **vier** Säulen aus Sandstein, innen ein Kreuzrippengewölbe; darin das Portal mit einem Wappenstein *(offen)* und einer Tür aus Eiche mit Klopfring. Auf der Laube liegt ein Altan mit Maßwerkbrüstung, den man aus dem Salon betritt.
+- **Laube:** an der Ostsüdostseite, **10 × 2,6 m**, **drei** Spitzbögen auf **vier** Säulen aus Sandstein, innen ein Kreuzrippengewölbe; darin das Portal mit dem Wappenstein des Hauses Eporedorix *(Entwurf)* und einer Tür aus Eiche mit Klopfring. Auf der Laube liegt ein Altan mit Maßwerkbrüstung, den man aus dem Salon betritt.
 - **Kräutergarten:** vor der Laube hinter einer Mauer aus Bruchstein von **1 m**, **fünf** Beete mit Buchs eingefasst: Lavendel, Salbei, Thymian, Rosmarin, Liebstöckel und Rosen. Eine Bank an der Laube.
 
 **Erdgeschoss, 0–4,5 m.**

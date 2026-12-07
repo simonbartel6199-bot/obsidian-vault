@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00159"]
 zeit: "1253–1253 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei"]
+quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Osbern
@@ -17,21 +17,24 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 Osbern, der Hauptmann der Burgmannen, beruft sich darauf, dass er die Burg ohnehin hält.
 
 ## Stichworte
+- Haus des Osbern
+- Osbern führt 1253 die Burgmannen auf die Totenmatten und wird gefangen. Eporedorix lässt ihn gegen seinen Eid frei; seitdem hält das Haus den Rittersaal für den Fürsten.
+- Ein spätgotischer Wohnturm, das Haus des Osbern *(Entwurf)*, mit dem Rittersaal als ihrem Festraum.
+- spätgotisches Portal mit überkreuzten Stäben aus Sandstein, darüber der Wappenstein des Hauses Osbern *(Entwurf)*; die Tür aus Eiche mit Rautenaufdoppelung und Klopfring
 - 1253 · An das Haus des Eporedorix: Nach der Schlacht auf den Totenmatten, in der Osbern, der Hauptmann der Burgmannen, unterliegt, nimmt der neue Fürst den Turm an sich und gibt ihn den Burgmannen nicht zurück.
 - Osbern kommt mit den Burgmannen und Bürgern aus der Stadt;
 - Fouque fällt unter seinem Banner, Osbern wird vom Pferd geholt;
 - Osbern, der Hauptmann der Burgmannen, beruft sich darauf, dass er die Burg ohnehin hält.
 - Fouque kommt mit den Rittern des Vorlands von Süden, Osbern mit den Burgmannen und den Bürgern, die zur Burg halten, aus der Stadt, Eporedorix mit den Kesselrittern und den Hirten von den Hängen.
 - Fouque und Osbern greifen einander zuerst an, denn jeder hält den anderen für den gefährlicheren.
-- Osbern wird vom Pferd geholt und gefangen genommen.
-- Herluin handelt den Frieden aus: Der Sieg des Eporedorix bleibt unangetastet, und Osbern kommt frei, wenn er ihm die Treue schwört.
-- Osbern muss ihm als Erster die Treue schwören, auf den Knien, vor den Burgmannen.
-- 1253 · Das Ende der Burgmannen. Im Thronstreit führt Osbern, der Hauptmann der Burgmannen, seine Männer und die Bürger, die zur Burg halten, auf die Totenmatten.
+- … weitere 4 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Polizeiinspektion]] · [[Herluin]] · [[Fouque]] · [[Eporedorix]]
 
 ## Fundstellen
+- [[Bauwerksbuch_Burg#Die Häuser der Burgmannen]]
+- [[Bauwerksbuch_Burg#3.10 · Wohnturm 1 mit Laubengang und Rittersaal]]
 - [[Gebaeudefuehrer#ST-54 · Roter Turm · A]]
 - [[Gebaeudefuehrer#ST-56 · Monument der Totenmatten · A]]
 - [[Geschichtsbuch#Die Totenmatten (1253)]]

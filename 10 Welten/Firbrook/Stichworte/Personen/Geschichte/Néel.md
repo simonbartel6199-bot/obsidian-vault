@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Ritter Néel", "FB-P-00155"]
 zeit: "1150–1906 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Ortsband_Neelville", "Ortsnamenregister", "Terminregister"]
+quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Ortsband_Neelville", "Ortsnamenregister", "Terminregister"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Néel
@@ -17,6 +17,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 Der erste und bekannteste von ihnen ist Néel, der ein Lehen im Vorland erhält und dort einen festen Hof baut.
 
 ## Stichworte
+- Die Jäger der Burg. 1420 geht das Haus ins Vorland zum Haus des Néel; der Turm wird Küche und Vorratshaus.
 - 1903–1906 · Das Grandhotel: Hugues Fitz-Néel, Erbe des alten Hauses Néel, baut am Kurpark das größte der Kurhotels.
 - Der erste und bekannteste von ihnen ist Néel, der ein Lehen im Vorland erhält und dort einen festen Hof baut.
 - Drei Parteien stehen sich gegenüber: das Haus des Néel im Vorland, die Ritter mit Lehen im Kessel, die von keltischen Familien abstammen, und die Burgmannen, die in der Stadt unter der Burg sitzen und dem Fürsten dienen.
@@ -26,13 +27,13 @@ Der erste und bekannteste von ihnen ist Néel, der ein Lehen im Vorland erhält 
 - Aelis, die Tochter des Waleran aus dem Haus des Néel, wird mit Segovesos verheiratet, einem Ritter aus dem Kessel.
 - Zum ersten Mal ziehen Ritter aus allen drei Lagern gemeinsam aus: Kesselritter, Ritter aus dem Haus des Néel, Burgmannen der Stadt und die Ordensbrüder unter ihrem Komtur Herluin.
 - Fouque aus dem Haus des Néel beruft sich auf das Blut der Eroberer.
-- Sie wollen die Höfe des Hauses Néel plündern, für die Käsefehde, für die Galgenalm und für zweihundert Jahre unter den Eroberern.
-- … weitere 17 Stellen in den Fundstellen
+- … weitere 18 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Herluin]] · [[Waleran]] · [[Turold]] · [[Segovesos]] · [[Josce]] · [[Hugues Fitz-Néel]] · [[Hamon]] · [[Fouque]] · [[Eporedorix]] · [[Aelis]] · [[Vorland]]
 
 ## Fundstellen
+- [[Bauwerksbuch_Burg#Die Häuser der Burgmannen]]
 - [[Gebaeudefuehrer#ST-60 · Kurhotel · A]]
 - [[Geschichtsbuch#Burg, Lehen und Ritter]]
 - [[Geschichtsbuch#8 · Die Ritterfehden]]
