@@ -2,7 +2,7 @@
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-*Nachbarorganisation: `Bände/Organisationsband_Feuerwehr.md` · Fahrzeugtechnik: Fuhrparkdokument Rettungsdienst *(offen)* · Gebäude: `Bände/Gebaeudefuehrer.md`, ST-55 Rettungswache und ST-31 Krankenhaus · Namen: `Bände/Namensregister_neutral.md` · Zahlen: `Bände/Zahlenregister.md`*
+*Nachbarorganisation: `Bände/Organisationsband_Feuerwehr.md` · Fahrzeugtechnik: Fuhrparkdokument Rettungsdienst · Gebäude: `Bände/Gebaeudefuehrer.md`, ST-55 Rettungswache und ST-31 Krankenhaus · Namen: `Bände/Namensregister_neutral.md` · Zahlen: `Bände/Zahlenregister.md`*
 
 **Zieht mit:** `Bände/Organisationsband_Feuerwehr.md`, Kapitel 3 (LNA, OrgL), 9 (S MANV), 10 (SEG-V) und 13 · `Bände/Zahlenregister.md` · `Bände/Namensregister_neutral.md`.
 
@@ -119,7 +119,7 @@ Die Fahrzeuge der Schnelleinsatzgruppen stehen nicht an der Rettungswache, sonde
 
 ### Regelrettungsdienst
 
-**Lesart.** Gleiche Fahrzeuge stehen in einer Zeile. **Besatzung** ist die vorgeschriebene Besetzung (Kapitel 3). **Typische Beladung** nach Norm und Baubeschreibung, **Besonderheiten** nennt, was darüber hinausgeht. Maße, Motor und Aufbau im Einzelnen stehen im Fuhrparkdokument Rettungsdienst *(offen)*.
+**Lesart.** Gleiche Fahrzeuge stehen in einer Zeile. **Besatzung** ist die vorgeschriebene Besetzung (Kapitel 3). **Typische Beladung** nach Norm und Baubeschreibung, **Besonderheiten** nennt, was darüber hinausgeht. Maße, Motor und Aufbau im Einzelnen stehen im Fuhrparkdokument Rettungsdienst.
 
 | Typ | Anzahl | Baujahr | Fahrgestell · Aufbau | Besatzung | Schwerpunkt | Typische Beladung | Besonderheiten |
 |---|---|---|---|---|---|---|---|
@@ -438,7 +438,7 @@ Alle duzen sich, auch mit der Leitung. Mit der Feuerwehr ist man über die Kräf
 
 ### Fahrzeuge
 
-Alle Fahrzeuge der Malteser tragen deren **Erscheinungsbild**: weißer Grundton mit Beklebung in Malteser Rot, das Malteserkreuz und der Schriftzug der Malteser. Die Fahrzeuge des Zivilschutzes, die der Bund stellt, behalten ihr eigenes Erscheinungsbild. Folierung im Einzelnen im Fuhrparkdokument Rettungsdienst *(offen)*.
+Alle Fahrzeuge der Malteser tragen deren **Erscheinungsbild**: weißer Grundton mit Beklebung in Malteser Rot, das Malteserkreuz und der Schriftzug der Malteser. Die Fahrzeuge des Zivilschutzes, die der Bund stellt, behalten ihr eigenes Erscheinungsbild. Folierung im Einzelnen im Fuhrparkdokument Rettungsdienst.
 
 ### Funkrufnamen
 

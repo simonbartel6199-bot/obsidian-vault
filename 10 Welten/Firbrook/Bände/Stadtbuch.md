@@ -253,7 +253,7 @@ Was für die ganze Stadt und meist für das ganze Tal da ist. Gebäude im Gebäu
 
 | Einrichtung | Stadtteil | Gebäude | Leitung | Band |
 |---|---|---|---|---|
-| Schulzentrum mit Realschule und Gymnasium | Fischerwiek, an der Sveinssonstraße | ST-27 | im Band | Themenband Bildung *(vorgemerkt)* |
+| Schulzentrum mit Realschule und Gymnasium | Fischerwiek, an der Sveinssonstraße | ST-27 | im Band | Themenband Bildung |
 | Isla-Hochschule | Klosterbrunn | ST-30 | im Band | Themenband Bildung, Bauwerksbuch Kloster |
 | Bibliothek | Altstadt | ST-17 | im Band | Themenband Bildung |
 | Musikschule, Volkshochschule | Altstadt | ST-18, ST-19 | im Band | Themenband Bildung |
@@ -265,7 +265,7 @@ Was für die ganze Stadt und meist für das ganze Tal da ist. Gebäude im Gebäu
 
 | Einrichtung | Stadtteil | Gebäude | Leitung | Band |
 |---|---|---|---|---|
-| Kathedrale St. Nikolaus | Altstadt, Hauptplatz | ST-07 | im Band | Bauwerksbuch Kathedrale, Themenband Kirchen und Glaube *(vorgemerkt)* |
+| Kathedrale St. Nikolaus | Altstadt, Hauptplatz | ST-07 | im Band | Bauwerksbuch Kathedrale, Themenband Kirchen und Glaube |
 | Kloster mit Abtei St. Johannes | Klosterbrunn | ST-30 | im Band | Bauwerksbuch Kloster |
 | Hauptfriedhof mit Friedhofskapelle | Klosterbrunn | ST-32 | Amt 67, Iona Gunn | Organisationsband Stadtverwaltung |
 
@@ -275,7 +275,7 @@ Was für die ganze Stadt und meist für das ganze Tal da ist. Gebäude im Gebäu
 
 | Einrichtung | Stadtteil | Gebäude | Leitung | Band |
 |---|---|---|---|---|
-| Stadion mit Festwiese | Kirchacker | ST-41 | im Band | Themenband Vereine und Sport *(vorgemerkt)* |
+| Stadion mit Festwiese | Kirchacker | ST-41 | im Band | Themenband Vereine und Sport |
 | Arena im Arenapark | Unterstadt | ST-35 | im Band | Themenband Vereine und Sport |
 | Hallenbad und Freibad | Unterstadt | ST-36 | im Band | Themenband Vereine und Sport |
 | Leichtathletik- und Breitensportstadion | Klosterbrunn | — | im Band | Themenband Vereine und Sport |
@@ -288,11 +288,11 @@ Was für die ganze Stadt und meist für das ganze Tal da ist. Gebäude im Gebäu
 |---|---|---|---|---|
 | Bahnhof mit Busbahnhof und Lokschuppen | Gartenfeld | ST-23, ST-61 | Verkehrsbetriebe | Themenband Nahverkehr |
 | Betriebshöfe von Straßenbahn und Bus | Außengebiet Ost, Isabeaustraße | — | Verkehrsbetriebe | Themenband Nahverkehr |
-| Stadtwerke mit Bauhof | Außengebiet Ost, Isabeaustraße | — | im Band | Themenband Infrastruktur *(vorgemerkt)* |
+| Stadtwerke mit Bauhof | Außengebiet Ost, Isabeaustraße | — | im Band | Themenband Infrastruktur |
 | Heizkraftwerk | an der Isabeaustraße | ST-45 | Stadtwerke | Themenband Infrastruktur |
 | Wasserwerk, Wasserturm | Außengebiet Nord, Altstadt | ST-11 | Stadtwerke | Themenband Infrastruktur |
 | Umspannwerk, Kläranlage, Wertstoffhof | Außengebiete Ost, Süd, West | — | Stadtwerke | Themenband Infrastruktur |
-| Tierheim | Außengebiet West, an der Sveinssonstraße | — | im Band | Themenband Infrastruktur *(vorgemerkt)* |
+| Tierheim | Außengebiet West, an der Sveinssonstraße | — | im Band | Themenband Infrastruktur |
 | Tankstellen | an den Ausfallstraßen vor dem Stadtrand: Herluinstraße hinter dem Güterbahnhof, Sveinssonstraße am Ulfsring, Ategnatastraße hinter dem Wasserwerk; dazu eine in Neelville an der Bundesstraße und eine kleine auf dem Salzpass; alle mit Ladesäulen | — | *(offen)* | Themenband Wirtschaft und Handel *(vorgemerkt)* |
 | Tourist-Information | Altstadt, Hauptplatz | ST-15 | im Band | Themenband Sehenswürdigkeiten und Tourismus |
 
@@ -344,7 +344,7 @@ Das ganze Hochgebirge außerhalb der Gemeindegebiete ist seit 1984 Nationalpark,
 
 ### Die Ortsgemeinden
 
-**Glenhaven** im Osten des Kessels (rund 480 Einwohner), **Neelville** im Vorland vor der Engstelle (rund 560) und **Candlewick** hoch am Miner's Lake (rund 100); Beziehungen in Kapitel 8, alles Weitere in den Ortsbänden *(vorgemerkt)*.
+**Glenhaven** im Osten des Kessels (rund 480 Einwohner), **Neelville** im Vorland vor der Engstelle (rund 560) und **Candlewick** hoch am Miner's Lake (rund 100); Beziehungen in Kapitel 8, alles Weitere in den Ortsbänden.
 
 ---
 
@@ -410,7 +410,7 @@ Das ganze Hochgebirge außerhalb der Gemeindegebiete ist seit 1984 Nationalpark,
 
 ## 3e · Gesellschaftsebenen
 
-**Wer wozu gehört, und wer mit wem nicht redet.** Zahlen und Schichtung im Einzelnen in der Gesellschaftsstruktur *(vorgemerkt)*. Die Stadt ist nicht nach Geld geteilt, sondern nach Herkunft, Alter der Familie und Stadtteil; die Grenzen sind weich, und fast jeder gehört zu mehreren Kreisen.
+**Wer wozu gehört, und wer mit wem nicht redet.** Zahlen und Schichtung im Einzelnen in der Gesellschaftsstruktur. Die Stadt ist nicht nach Geld geteilt, sondern nach Herkunft, Alter der Familie und Stadtteil; die Grenzen sind weich, und fast jeder gehört zu mehreren Kreisen.
 
 ### Die alten Familien
 
@@ -514,7 +514,7 @@ Was für die ganze Stadt da ist, steht in Kapitel 3b *(vorgemerkt)* und in den T
 - **Abfall:** Müllabfuhr der Stadtwerke, Wertstoffhof an der Sveinssonstraße.
 - **Winterdienst:** Bauhof mit Splittlager an der Isabeaustraße; gestreut wird in der ganzen Stadt Splitt, kein Salz.
 
-Träger von allem sind die Stadtwerke; Einzelheiten im Themenband Infrastruktur *(vorgemerkt)*.
+Träger von allem sind die Stadtwerke; Einzelheiten im Themenband Infrastruktur.
 
 **Was das bedeutet:** Für den Alltag braucht das Tal nichts von außen. Nach draußen fährt man für eine Großklinik, ein Studium außerhalb der Isla-Hochschule, große Einkäufe und den Fernverkehr; das ist eine Zugstunde entfernt.
 
@@ -532,7 +532,7 @@ Innere Struktur, Personal und Abläufe stehen in den Organisationsbänden; hier 
 | **Katastrophenschutz** | Amt 37 der Stadtverwaltung, Verwaltungsstab, Standort östlich des Bauhofs mit den Fahrzeugen der Schnelleinsatzgruppen | Brandoberinspektor **Kofi Lindqvist** | Organisationsband Stadtverwaltung |
 | **Polizei** | Polizeiinspektion an der Ategnatastraße, gegenüber der Stadtverwaltung, mit Außenposten in Candlewick; rund **110** Beschäftigte, **30** Fahrzeuge | Erste Polizeihauptkommissarin **Josée Harrison** | Organisationsband Polizei |
 | **Bergwacht** | seit dem Lawinenwinter 1951; Rettung im Gebirge, auf Almen, Pisten und an den Pässen | Tristram Chisholm | Organisationsband Bergwacht |
-| **Wehren der Ortsgemeinden** | eigene Wehren in Glenhaven, Neelville und Candlewick | in ihren Ortsbänden | Ortsbände *(vorgemerkt)* |
+| **Wehren der Ortsgemeinden** | eigene Wehren in Glenhaven, Neelville und Candlewick | in ihren Ortsbänden | Ortsbände |
 
 **Wie schnell.** Mit Hauptwache und Wache Nordwest liegen rund 92 % der bebauten Stadt innerhalb von 2 km Luftlinie zu einer Wache, die ganze bebaute Stadt innerhalb von 2,5 km. Der Rettungsdienst erreicht jeden Ort in Stadt und Dörfern in der Hilfsfrist, im Gebirge kommen Bergwacht und Luftrettung; in den Dörfern überbrückt der Notfallkrankenwagen, bis der RTW da ist.
 
@@ -600,7 +600,7 @@ Die Leitungen von Krankenhaus, Schulen, Polizei, Bergwacht, Stadtwerken, Verkehr
 
 ## 8 · Beziehungen zu den Ortsgemeinden und nach außen
 
-Über der Stadt steht keine Ebene; die Beziehungen laufen zu den drei Ortsgemeinden, deren Verwaltung sie führt, und nach außerhalb des Tals. Die Ortsgemeinden selbst in ihren Ortsbänden *(vorgemerkt)*.
+Über der Stadt steht keine Ebene; die Beziehungen laufen zu den drei Ortsgemeinden, deren Verwaltung sie führt, und nach außerhalb des Tals. Die Ortsgemeinden selbst in ihren Ortsbänden.
 
 ### Zu Glenhaven: am engsten
 

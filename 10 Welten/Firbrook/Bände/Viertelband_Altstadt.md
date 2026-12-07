@@ -425,7 +425,7 @@ Hausnummern wechselseitig, links ungerade, rechts gerade, vom Ende zur Altstadtm
 
 ## 11 · Wer hier wohnt
 
-Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der Gesellschaftsstruktur *(vorgemerkt)*; hier steht, was davon die Neustadt ausmacht.
+Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der Gesellschaftsstruktur; hier steht, was davon die Neustadt ausmacht.
 
 **Früher** wohnten hier die Bürger der Stadt: Kaufleute am Platz und an den Hauptstraßen, Handwerker in den Gassen über ihren Werkstätten, Säumer und Speicherleute am Kanal. Wer in der Mauer wohnte, war Bürger; wer draußen wohnte, nicht.
 
