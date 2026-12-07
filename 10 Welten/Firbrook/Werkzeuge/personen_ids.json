@@ -7682,7 +7682,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Pascale Robichaud.md",
    "geburtsjahr": 1975,
    "zeit": null,
-   "rolle": "Leiterin des Pflegeheims; Leiterin des Hauses am Eannaplatz; Versorgungszentrum und Pflegeheim",
+   "rolle": "Leiterin des Pflegeheims; Versorgungszentrum und Pflegeheim",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -12214,8 +12214,9 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Faustine Lennox.md",
    "geburtsjahr": 1980,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Leiterin des Hauses MacPhail"
+   "status": "verwaist",
+   "rolle": "Leiterin des Hauses MacPhail",
+   "verwaist_seit": "2026-12-07"
   },
   {
    "id": "FB-P-01221",

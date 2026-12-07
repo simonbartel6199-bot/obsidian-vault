@@ -15836,34 +15836,6 @@
   "art": "prosa"
  },
  {
-  "name": "Faustine Lennox",
-  "alter": 46,
-  "rolle": "Leiterin des Hauses MacPhail",
-  "text": "war Altenpflegerin in Kanada und kam mit ihrem Mann ins Tal, der an der Hochschule lehrt; führt das Haus seit sechs Jahren. Hat einen Gang zum Krankenhauspark öffnen lassen, damit die Bewohner im Sommer unter den Linden sitzen können. Telefoniert jede Woche mit Pascale Robichaud; die beiden tauschen Betten und Personal, wenn es eng wird.",
-  "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "Haus MacPhail am Krankenhaus",
-  "kopf": [
-   "5 · Die Pflegeheime",
-   "Haus MacPhail am Krankenhaus"
-  ],
-  "zeile": 16,
-  "art": "prosa"
- },
- {
-  "name": "Pascale Robichaud",
-  "alter": 51,
-  "rolle": "Leiterin des Hauses am Eannaplatz",
-  "text": "führt das Haus und kennt jeden Bewohner beim Vornamen; hat durchgesetzt, dass der Garten zum Aubry-Ring offen bleibt, damit die Bewohner sehen, was draußen geschieht.",
-  "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "Haus am Eannaplatz in Kirchacker",
-  "kopf": [
-   "5 · Die Pflegeheime",
-   "Haus am Eannaplatz in Kirchacker"
-  ],
-  "zeile": 28,
-  "art": "prosa"
- },
- {
   "name": "Anatolius O'Donnell",
   "alter": 63,
   "rolle": "Dompropst",

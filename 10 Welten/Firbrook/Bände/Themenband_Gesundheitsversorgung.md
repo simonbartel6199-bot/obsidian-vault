@@ -1,34 +1,15 @@
 
 
-## 5 · Die Pflegeheime
+## 6 · Die Dörfer und die Rollende Praxis
 
-**Beide Heime gehören zum Klinikum** und liegen mitten im Viertel, damit die Alten nicht aus ihrem Viertel wegmüssen (Gesellschaftsstruktur).
+**Keines der drei Dörfer hat eine eigene Praxis.** Dafür fährt die Ärztin zu ihnen.
 
-### Haus MacPhail am Krankenhaus
+| Dorf | Rollende Praxis | Weg zum Krankenhaus | Rettungsdienst |
+|---|---|---|---|
+| **Glenhaven** | montags und donnerstags nachmittags | Straßenbahn Linie 2, rund 5,3 km | NKTW im Dorf; NEF und RTW von der Wache, 6,3 km, rund 9 Minuten |
+| **Neelville** | dienstags und freitags nachmittags | Regionalbus oder Bahn, rund 10,6 km | NKTW im Feuerwehrhaus; NEF und RTW 13,1 km, rund 15 Minuten |
+| **Candlewick** | mittwochs nachmittags | Passbus, rund 11,9 km | NKTW am Ostende der Main Street; NEF und RTW 11,3 km, rund 14 Minuten |
 
-| Feld | Angabe |
-|---|---|
-| **Träger** | Klinikum Firbrook gGmbH |
-| **Name** | nach Oberschwester **Shona MacPhail**, die das Krankenhaus durch die Grippewinter 1918–1920 brachte |
-| **Größe** | rund **80** Plätze, rund **70** Beschäftigte (Viertelband Nordwest) |
-| **Liegenschaft** | Klosterbrunn, Ó-Ceallaigh-Straße 5, nördlich der Rettungswache am Krankenhaus |
+**Die Rollende Praxis.** Ein Fahrzeug mit Sprechzimmer, Liege, Labor für das Nötigste und Kühlschrank, das **Dr. Valérie Côté** selbst besitzt und selbst fährt. Sie hält auf dem Dorfplatz, die Leute kommen mit dem Termin oder ohne. Rezepte schickt sie an die Apotheke im Versorgungszentrum; wer Medikamente nicht abholen kann, bekommt sie mit dem Bus, in Candlewick im Winter auch mit dem Schneemobil von Amaury Dunbar, dem Polizisten im Außenposten (Organisationsband Polizei).
 
-**Faustine Lennox (46), Leiterin des Hauses MacPhail** — war Altenpflegerin in Kanada und kam mit ihrem Mann ins Tal, der an der Hochschule lehrt; führt das Haus seit sechs Jahren. Hat einen Gang zum Krankenhauspark öffnen lassen, damit die Bewohner im Sommer unter den Linden sitzen können. Telefoniert jede Woche mit Pascale Robichaud; die beiden tauschen Betten und Personal, wenn es eng wird.
-
-**Was es besonders macht.** Das Haus liegt gleich neben dem Krankenhaus; wer aus der Geriatrie entlassen wird und nicht mehr allein wohnen kann, zieht oft hierher, und die Ärztinnen und Ärzte des Hauses kommen zu Fuß. Die Rettungswache gegenüber bringt und holt die Bewohner zu Untersuchungen.
-
-### Haus am Eannaplatz in Kirchacker
-
-| Feld | Angabe |
-|---|---|
-| **Träger** | Klinikum Firbrook gGmbH |
-| **Größe** | rund **80** Plätze, rund **65** Beschäftigte, viele in Teilzeit (Viertelband Ost) |
-| **Liegenschaft** | Kirchacker, Feldrainweg 27a, Fachwerk mit Garten zum Aubry-Ring |
-
-**Pascale Robichaud (51), Leiterin des Hauses am Eannaplatz** — führt das Haus und kennt jeden Bewohner beim Vornamen; hat durchgesetzt, dass der Garten zum Aubry-Ring offen bleibt, damit die Bewohner sehen, was draußen geschieht.
-
-**Was es besonders macht.** Die Bewohner kommen meist aus Kirchacker selbst und sitzen nachmittags auf den Bänken am Eannaplatz; Hedwig MacKay (89) zählt dort die Fahrzeuge, wenn die Hauptwache ausrückt, und Lukas Wiśniewski bringt sie jeden Nachmittag hin. Der Bäcker hält im Café einen Tisch für die Älteren frei, der Friseur kommt einmal in der Woche ins Haus, Dr. Côté macht donnerstags Visite.
-
-**Für beide Häuser.** Pflege in drei Schichten, Küche, Hauswirtschaft und Haustechnik im Haus. Die Auszubildenden der Pflegeschule lernen in beiden Heimen; Muira Richard fährt mit dem Rad zwischen Krankenhaus und Heimen. Im Brandfall wird waagerecht in den nächsten Brandabschnitt geräumt (Organisationsband Feuerwehr); die Malteser kommen am 6. Dezember als Nikolaus.
-
-**Wo es reibt.** Die Plätze sind fast immer belegt; wer im Winter nach einem Sturz nicht heimkann, wartet manchmal in der Geriatrie, bis ein Zimmer frei wird. Deshalb die Telefonate zwischen Lennox und Robichaud.
+**Was daraus folgt.** Für alles außer der Sprechstunde fahren die Dörfer in die Stadt: zum Facharzt, zur Apotheke, ins Krankenhaus. Im Notfall kommt der NKTW aus dem Dorf selbst als erstes Fahrzeug (Organisationsband Rettungsdienst, Kapitel 9). Die Pflegekräfte aus den Dörfern fahren zur Schicht ins Krankenhaus, Niamh Snook mit der Linie 2, Bente Martens mit der RB, Sinéad Kearney mit dem ersten Passbus; im Winter schläft Sinéad Kearney manchmal im Bereitschaftszimmer.
