@@ -20,7 +20,7 @@
 | **Zuständigkeitsgebiet** | das ganze Gebirge um das Tal: Nationalpark, Almen, Gletscher und Hütten, das Skigebiet am Hausberg mit Pisten, Liften und Rodelweg, die Seilbahn und die Passstraßen außerhalb der Dörfer |
 | **Standorte** | **Bergrettungswache** an der Talstation der Seilbahn (GF ST-46); **Stützpunkt** in der Bergstation; die Schutzhütten im Gebirge als Unterstand (Kapitel 4) |
 | **Personalstärke** | rund **70** aktive Einsatzkräfte, rund **15** Anwärterinnen und Anwärter, rund **20** in der Jugend; dazu rund **800** Fördermitglieder |
-| **Fahrzeugzahl** | *(offen, Kapitel 5)* |
+| **Fahrzeugzahl** | 6 Fahrzeuge, dazu Schneemobile, Quad und Anhänger (Kapitel 5) *(Entwurf)* |
 | **Gründung** | **1951**, im Lawinenwinter, durch den Bergführer Rory MacAskill |
 | **Leitung** | **Tristram Chisholm (48)**, Bereitschaftsleiter |
 | **Alarmierung** | über die Leitstelle außerhalb des Tals, Notruf 112 |
@@ -193,3 +193,36 @@ Im Erdgeschoss der Bergstation (GF ST-46) hat die Bergwacht einen Raum mit Tor z
 | **Karseehütte** | am Karsee (GF), Bergsteigerverein | Funkgerät und Trage; die Hüttenwirtin ruft die Bergwacht |
 
 > **Was das bedeutet:** Wer an der Talstation in die Seilbahn steigt, kommt an der Bergwacht vorbei. Wer oben aus der Bahn steigt, auch.
+
+---
+
+## 5 · Ausstattung *(Entwurf)*
+
+> **Zuschnitt.** Sechs Fahrzeuge in vier Toren, gemischt aus dem, was im Gelände hält. Was nicht auf die Straße passt, steht auf dem Vorplatz oder oben an der Bergstation.
+
+### Fahrzeuge
+
+| Rufname | Fahrzeug | Baujahr | Tor | Aufgabe |
+|---|---|---|---|---|
+| **Bergwacht 1** | Toyota Land Cruiser, Einsatzleitwagen | 2021 | 1 vorn | Einsatzleiter, Funk, Lagekarte, Drohne |
+| **Bergwacht 2** | Mercedes-Benz Sprinter 4x4, Mannschaftswagen | 2019 | 2 | 8 Einsatzkräfte und Trage, Gerät für die Bergung |
+| **Bergwacht 3** | VW Crafter 4Motion, Gerätewagen Bergrettung | 2023 | 3 | Seil- und Bergegerät, Gebirgstrage, Vakuummatratze, Lawinengerät, Licht |
+| **Bergwacht 4** | Land Rover Defender 110 | 2016 | 4 vorn | Forstwege und Almen, Zugfahrzeug für den Anhänger |
+| **Bergwacht 5** | VW Amarok, Pick-up | 2022 | 4 hinten | Quad oder Schneemobil auf der Ladefläche |
+| **Bergwacht 6** | Toyota Hilux, Hundestaffel | 2020 | 1 hinten | zwei Hundeboxen, Suchgerät |
+
+**Stellplätze:** In Tor 1 und Tor 4 stehen je zwei kurze Fahrzeuge hintereinander (zusammen rund 10 m bei 14 m Hallentiefe). Sprinter und Crafter haben je ein Tor.
+
+### Sondergeräte
+
+| Gerät | Wo | Aufgabe |
+|---|---|---|
+| **2 Schneemobile** (Ski-Doo) | eines in der Halle, eines an der Bergstation | Pisten und Winterwege, mit Akja |
+| **Quad mit Raupen** (Can-Am) | Halle | Sommer und Winter im Gelände |
+| **Anhänger** | Vorplatz | Quad, Schneemobil oder Material |
+| **Pistenfahrzeug** | Seilbahn | wird bei Bedarf mit Fahrer gestellt |
+| **Akjas** | Bergstation und Hütten | Abtransport im Schnee |
+
+### Funk und Technik
+
+Digitalfunk in allen Fahrzeugen und Handfunkgeräte für jede Einsatzkraft. Lawinenverschütteten-Suchgeräte, Sonden und Schaufeln für jeden im Winter. GPS-Ortung der Trupps in der Einsatzzentrale. Eine Drohne mit Wärmebildkamera.

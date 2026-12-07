@@ -60,6 +60,7 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Organisationsband_Bergwacht#Bergrettungswache, Ategnatastraße 39]]
   - [[Organisationsband_Bergwacht#Stützpunkt Bergstation]]
   - [[Organisationsband_Bergwacht#Hütten im Gebirge]]
+  - [[Organisationsband_Bergwacht#Fahrzeuge]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#2013 · Die Mure im Kessel]]
   - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]
