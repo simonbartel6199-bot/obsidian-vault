@@ -353,3 +353,11 @@
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
 |---|---|---|---|---|---|---|
 | Schießtraining | zweimal im Jahr | *(offen)* | *(offen)* | OB Pol 7 | Zeitangabe · Übung | Fortbildung. Lehrgänge laufen beim Präsidium und an der Hochschule außerhalb des Tals; das Schießtraining und das Einsatztraining finden zweimal im Jahr statt. |
+
+### Aus Organisationsband Bergwacht · 2026-12-07
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Mitgliederversammlung | einmal im Jahr; im Herbst | *(offen)* | *(offen)* | OB BW 3 | Zeitangabe · Versammlung | / Mitgliederversammlung / alle Mitglieder, einmal im Jahr im Herbst / wählt den Vorstand alle drei Jahre, beschließt den Haushalt / |
+| Lawinenübung | Dezember | *(offen)* | *(offen)* | OB BW 7 | Zeitangabe · Übung | Dazu kommt im Dezember die Lawinenübung mit der Polizei. |
+| Jahresversammlung im November | November | *(offen)* | *(offen)* | OB BW 11 | Zeitangabe · Versammlung | Wer alle fünf Prüfungen bestanden hat, wird bei der Jahresversammlung im November aufgerufen. |
