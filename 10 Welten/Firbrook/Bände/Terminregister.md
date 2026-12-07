@@ -346,3 +346,9 @@
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
 |---|---|---|---|---|---|---|
 | Fußball auf der Wiese | jeden Mittag | *(offen)* | *(offen)* | Themenband Kitas 2 | Zeitangabe · Fest | Janto Girard (31), Leiter der Kita im Osten — spielt jeden Mittag mit den Großen Fußball auf der Wiese hinter der Kita. |
+
+### Aus Organisationsband Polizei · 2026-12-07
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Schießtraining | zweimal im Jahr | *(offen)* | *(offen)* | OB Pol 7 | Zeitangabe · Übung | Fortbildung. Lehrgänge laufen beim Präsidium und an der Hochschule außerhalb des Tals; das Schießtraining und das Einsatztraining finden zweimal im Jahr statt. |
