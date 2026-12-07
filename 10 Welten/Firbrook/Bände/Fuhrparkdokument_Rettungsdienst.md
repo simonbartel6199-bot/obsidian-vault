@@ -394,7 +394,7 @@ Dieses Dokument führt die Technik aller Fahrzeuge des Rettungsdienstes der Stad
 |---|---|---|---|---|
 | „Christoph Silverpeak“ | RTH | 1 | Airbus H145 mit Fünfblattrotor | DRF |
 
-### RTH · Airbus H145 · 1 Hubschrauber · Luftrettungsstation
+### RTH · „Christoph Silverpeak“ · Airbus H145 · 1 Hubschrauber · Luftrettungsstation
 
 **Besatzung.** Pilot, HEMS-TC und Notärztin oder Notarzt des Krankenhauses; nachts ein zweiter Pilot.
 

@@ -224,7 +224,7 @@ Zwischen 5 und 6 die Durchfahrt unter dem Uhrenturm, ohne Stellplatz. Drehleiter
 
 **Wer hier Dienst tut.** **18** Aktive mit eigener Wachleitung und eigenen Gruppenführern; geübt und geschult wird an der Hauptwache.
 
-**Stellplatzbelegung.** Halle, aus der Halle zum Aubry-Ring gesehen: links das LF 16/12 (Baujahr 1984), das primär ausrückt, rechts das TLF-WB auf Unimog. Im Vorgarten die Motorspritze von 1926.
+**Stellplatzbelegung.** Halle, aus der Halle zum Aubry-Ring gesehen: links das LF 16 (Baujahr 1984), das primär ausrückt, rechts das TLF-WB auf Unimog. Im Vorgarten die Motorspritze von 1926.
 
 **Gebäudebuch und Pläne:** Gebäudeführer ST-53 · Lageplan in `Plaene/Stadtplan_Skript.py`, Abschnitt Nordwest (Feuerwache Nordwest), gezeichnet in `Plaene/Stadtplan.svg`.
 
@@ -294,7 +294,7 @@ Zwischen 5 und 6 die Durchfahrt unter dem Uhrenturm, ohne Stellplatz. Drehleiter
 
 | Platz | Typ | Baujahr | Fahrgestell · Aufbau | Besatzung | Schwerpunkt | Typische Beladung | Besonderheiten |
 |---|---|---|---|---|---|---|---|
-| links | **LF 16/12** | 1984 | MB 1625 (NG 80) · Metz | 1/8 | Erstangriff im Westen und Nordwesten | Normbeladung LF 16/12 nach dem Stand von 1984, mit Geräten von heute | ältestes Fahrzeug im Einsatzdienst, gepflegt wie am ersten Tag |
+| links | **LF 16** | 1984 | MB 1625 (NG 80) · Metz | 1/8 | Erstangriff im Westen und Nordwesten | Normbeladung LF 16 nach dem Stand von 1984, mit Geräten von heute | ältestes Fahrzeug im Einsatzdienst, gepflegt wie am ersten Tag |
 | rechts | **TLF-WB** | 2023 | Unimog U5023 · Rosenbauer | 1/5 | Wald- und Vegetationsbrand im Gelände, Wasser ohne Hydrant | Baubeschreibung TLF-WB: 2.700 l Wasser, 100 l Schaum, Waldbrandgerät | geländegängig; Selbstschutzanlage mit eigenem Tank; Schnellangriff; Atemluftversorgung in der Kabine vorbereitet; Umkippwarnung |
 
 ### Warum diese Ausstattung
@@ -702,7 +702,7 @@ Rund **30** Mitglieder; sie treffen sich einmal im Monat in der Küche der Haupt
 
 ### Fahrzeuge
 
-**Farbe:** alle Fahrzeuge in **Tagesleuchtrot** — im Gebirge muss man gesehen werden. Die älteren Fahrzeuge, das LF 16/12 von 1984 in Klosterbrunn und das LF 16-TS in Neelville, tragen noch das klassische Feuerrot ihrer Zeit.
+**Farbe:** alle Fahrzeuge in **Tagesleuchtrot** — im Gebirge muss man gesehen werden. Die älteren Fahrzeuge, das LF 16 von 1984 in Klosterbrunn und das LF 16-TS in Neelville, tragen noch das klassische Feuerrot ihrer Zeit.
 
 **Folierung**, an beiden Wachen gleich:
 - **zentral auf dem Aufbau** — auf dem mittleren Geräteraum, beim TLF 20/40 auf der Fläche zwischen den beiden Geräteräumen — das **Stadtwappen**;
@@ -735,7 +735,7 @@ Am HLF 20 gilt das Muster für alle: Die Bergsilhouette beginnt an der Tür der 
 | TLF 20/40 | 1/24-1 | | GW-L | 1/73-1 |
 | DLK 23/12 | 1/34-1 | | | |
 | LF 10 Magirus | 1/44-1 | | **Wache Nordwest:** | |
-| LF 10 Ziegler | 1/44-2 | | LF 16/12 | 2/49-1 |
+| LF 10 Ziegler | 1/44-2 | | LF 16 | 2/49-1 |
 | HLF 20 | 1/46-1 | | TLF-WB | 2/29-1 |
 | LF 20 KatS Magirus | 1/48-1 | | | |
 | LF 20 KatS Ziegler | 1/48-2 | | | |

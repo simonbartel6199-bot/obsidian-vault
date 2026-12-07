@@ -355,7 +355,7 @@ Wartehäuschen aus Kalkbruchstein mit Steinplattendach, wie die Cottages.
 
 ## 8 · Gefahrenabwehr
 
-Die **Wache Nordwest** liegt mitten in Klosterbrunn am Aubry-Ring; sie erreicht jeden Punkt des Viertels auf höchstens rund 1,6 km in etwa 3 Minuten, die Hälfte innerhalb von 0,8 km, mit dem LF 16/12 und dem TLF-WB. Werden mehr als ein bis zwei Fahrzeuge gebraucht, kommt die Hauptwache in Kirchacker (Kapitel 1, Organisationsband Feuerwehr). Der **Rettungsdienst** steht mit Rettungswache, Notaufnahme und Luftrettung im Viertel selbst. Was hier besonders ist:
+Die **Wache Nordwest** liegt mitten in Klosterbrunn am Aubry-Ring; sie erreicht jeden Punkt des Viertels auf höchstens rund 1,6 km in etwa 3 Minuten, die Hälfte innerhalb von 0,8 km, mit dem LF 16 und dem TLF-WB. Werden mehr als ein bis zwei Fahrzeuge gebraucht, kommt die Hauptwache in Kirchacker (Kapitel 1, Organisationsband Feuerwehr). Der **Rettungsdienst** steht mit Rettungswache, Notaufnahme und Luftrettung im Viertel selbst. Was hier besonders ist:
 
 **Das Krankenhaus und das Pflegeheim.** Rund 220–250 Betten in Pavillons, dazu Intensivstation und Operationssäle, nebenan das Pflegeheim: viele Menschen, die nicht allein hinauskommen. Beide haben eine Brandmeldeanlage zur Leitstelle und einen Objektplan; geräumt wird waagerecht in den nächsten Brandabschnitt, nicht ins Freie. Die Wache übt einmal im Jahr mit dem Krankenhaus.
 
@@ -367,7 +367,7 @@ Die **Wache Nordwest** liegt mitten in Klosterbrunn am Aubry-Ring; sie erreicht 
 
 **Die Cottages.** Steinhäuser mit schweren Steinplattendächern auf Holz; brennt der Dachstuhl, kann das Dach einbrechen. In fast jedem Haus ein Holz- oder Kachelofen, im Winter Schornsteinbrände. Die Grundstücke sind breit, die Abstände groß; ein Feuer greift selten über.
 
-**Die Luftrettung.** Am Westrand die Station mit Hangar und Tankstelle für Kerosin; der Hubschrauber landet auch auf der Liegewiese am Krankenhaus. Bei jeder Landung dort steht die Rettungswache bereit; ist die Landung rechtzeitig angekündigt, schickt die Wache Nordwest dazu ihr LF 16/12 zur Absicherung, sie liegt keine 700 m entfernt.
+**Die Luftrettung.** Am Westrand die Station mit Hangar und Tankstelle für Kerosin; der Hubschrauber landet auch auf der Liegewiese am Krankenhaus. Bei jeder Landung dort steht die Rettungswache bereit; ist die Landung rechtzeitig angekündigt, schickt die Wache Nordwest dazu ihr LF 16 zur Absicherung, sie liegt keine 700 m entfernt.
 
 **Das Leichtathletikstadion und der Friedhof.** Wettkämpfe und Schulsportfeste mit vielen Kindern; große Beerdigungen an der Haworthstraße. Beides eher Sache des Sanitätsdienstes als der Feuerwehr.
 
