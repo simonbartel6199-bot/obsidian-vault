@@ -1634,7 +1634,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 - **1928 · Die Grundschule:** Für die Kinder der Fischerwiek kommt die Grundschule mit der Pausenhalle dazu.
 - **1962–1966 · Die Erweiterung:** Mit den geburtenstarken Jahrgängen reichen die Räume nicht mehr. Die Stadt baut Gymnasium und Realschule nach hinten weiter, nicht in die Höhe: in demselben Backstein, mit denselben glasierten Bändern und Fenstern, nach den alten Plänen, sodass man die Fuge kaum sieht. Beide Bauten schließen sich dabei um je einen grünen Innenhof.
 - **1974 · Die Halle:** Eine Dreifeldhalle in derselben Backsteinart ersetzt die alte Turnhalle.
-- **Plätze:** Geschossfläche rund **15.500 m²** im Gymnasium und rund **8.600 m²** in der Realschule, genug für rund **1.700** und rund **950** Schülerinnen und Schüler bei etwa 9 m² je Kopf; dazu rund **200** Kinder in der Grundschule.
+- **Plätze:** Geschossfläche rund **15.500 m²** im Gymnasium und rund **8.600 m²** in der Realschule, genug für rund **1.700** und rund **950** Schülerinnen und Schüler bei etwa 9 m² je Kopf; dazu rund **240** Kinder in der Grundschule *(Entwurf)*.
 - **Heute:** die Agatha-MacCorquodale-Schulen, nach ihrer ersten Direktorin: MacCorquodale-Gymnasium, MacCorquodale-Realschule und Grundschule Fischerwiek, mit gemeinsamem Sportplatz; im Alltag „die MacCorquodale“.
 
 - **Anlage:** Gelände **320 × 230 m** mit vier Bauten und Sportplatz; vorn an der Sveinssonstraße Gymnasium und Realschule, dahinter Sportplatz, Dreifeldhalle und Grundschule. Alle Bauten aus Backstein mit Sockel aus grauem Granit und Dächern aus Tonziegeln.
@@ -1643,7 +1643,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 - **Wand:** rotes Backsteinmauerwerk mit Bändern und Fensterrahmungen aus grün und braun glasierten Ziegeln, Friesen aus Rundbögen unter der Traufe, Mustermauerwerk in den Brüstungen und Ankern in Zierform; das Hauptportal in Haustein mit Wappenfeld.
 - **Fenster:** hohe Sprossenfenster, eng gereiht, weiß gestrichen, im Erdgeschoss unter Rundbögen.
 - **Realschule:** vierflügelig, Hauptbau **60 × 16 m** zur Achse, 1962–1966 zwei Seitenflügel je **40 × 16 m** und ein Rückflügel **60 × 14 m** um einen Innenhof **28 × 40 m** mit Rasen und Obstbäumen; zwei Geschosse und Mansarddach, Traufhöhe **ca. 9,5 m**, Firsthöhe **ca. 15 m**; gelber Backstein mit Bändern aus rotem Formziegel und Mittelrisalit mit Schweifgiebel, **12 m** breit.
-- **Grundschule:** **50 × 14 m**, zwei Geschosse, Traufhöhe **ca. 9 m**, Dach **45°**, Firsthöhe **ca. 16 m**; roter Backstein, Dachreiter mit Schulglocke, zum Hof eine offene Pausenhalle auf Holzstützen, **20 × 6 m**.
+- **Grundschule:** **50 × 14 m**, drei Geschosse *(Entwurf)*, Traufhöhe **ca. 12,5 m**, Dach **45°**, Firsthöhe **ca. 19,5 m**, Geschossfläche rund **2.100 m²**; roter Backstein, Dachreiter mit Schulglocke, zum Hof eine offene Pausenhalle auf Holzstützen, **20 × 6 m**.
 - **Dreifeldhalle:** **36 × 50 m**, Traufhöhe **ca. 10 m**, flaches Satteldach mit Lüftungsreiter über die ganze Länge; an den Längsseiten hohe Rundbogenfenster in Reihen.
 - **Dächer:** Gymnasium mit dunkelgrün glasierten Falzziegeln, die übrigen Bauten mit roten Tonpfannen.
 - **Sportplatz:** **400-m-Bahn** mit **sechs** Bahnen um ein Rasenfeld, an der Geraden eine überdachte Holztribüne von **60 × 8 m**.
