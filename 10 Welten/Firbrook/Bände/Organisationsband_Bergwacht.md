@@ -460,3 +460,45 @@ Am letzten Samstag im März fährt die Bergwacht zum Ende der Skisaison nach der
 ### Umgangston
 
 Man duzt sich vom ersten Tag an. Am Funk heißt jeder nach seinem Rufnamen, in der Wache nach seinem Vornamen. Wer zum ersten Mal einen Patienten allein versorgt hat, bekommt von der Mannschaft einen Karabiner mit seinem Namen; er trägt ihn von da an am Gurt.
+
+---
+
+## 12 · Kennzeichnung und Erscheinungsbild *(Entwurf)*
+
+> **Zuschnitt.** Rot ist die Farbe der Bergwacht: am Berg sieht man es im Schnee und im Wald. Das Zeichen ist die Laterne der Brüder vom Hospiz.
+
+### Zeichen
+
+Ein weißes Kreuz auf rotem Grund, in der Mitte eine Laterne; darunter in weißer Schrift **BERGWACHT FIRBROOK**. Es steht auf Fahrzeugen, Jacken, Helmen und über dem Tor der Wache.
+
+### Fahrzeuge
+
+| Was | Wie |
+|---|---|
+| **Farbe** | rot, mit einem weißen reflektierenden Streifen an der Seite |
+| **Schrift** | BERGWACHT an den Seiten und auf der Motorhaube, Rufname (Bergwacht 1 bis 6) auf dem Dach |
+| **Warneinrichtungen** | blaue Kennleuchten und Martinshorn; Suchscheinwerfer auf dem Dach von Bergwacht 1 und 3 |
+| **Sondergeräte** | Schneemobile und Quad rot mit BERGWACHT; der Akja rot mit Laterne |
+
+### Kleidung
+
+| Was | Wer | Wie |
+|---|---|---|
+| **Rote Jacke** | jede Einsatzkraft nach den fünf Prüfungen | wetterfeste Jacke, rot, mit Zeichen auf dem Rücken und Reflexstreifen; Name auf der Brust |
+| **Anwärterjacke** | Anwärterinnen und Anwärter | dieselbe Jacke in Grau mit rotem Zeichen |
+| **Jugend** | Jugend | rote Fleecejacke mit kleinem Zeichen |
+| **Hose** | alle im Einsatz | schwarze Berghose; im Winter Skihose |
+
+### Schutzausrüstung
+
+Helm mit Stirnlampe, Klettergurt mit Karabinern, Lawinenverschütteten-Suchgerät, Sonde und Schaufel im Winter, Handschuhe, Steigeisen und Pickel für das Gelände. Der Helm ist rot; Einsatzleiter tragen einen weißen Helm.
+
+### Funktionen erkennen
+
+| Funktion | Erkennbar an |
+|---|---|
+| **Einsatzleiter** | weißer Helm, gelbe Weste mit EINSATZLEITER |
+| **Ärztin, Arzt** | weiße Weste mit ARZT |
+| **Luftretter** | Helm mit Funk und Windengurt |
+| **Hundeführer** | Hund mit roter Kenndecke und Laterne |
+| **Drohnenpilot** | orange Weste mit DROHNE |
