@@ -275,6 +275,6 @@ Die Menschen von Candlewick stehen im **Buch der Menschen der Dörfer**, Abschni
 
 **Zu Glenhaven: Verwandtschaft.** Die Rückkehrer der 1870er sind die Enkel derer, die 1817 aus dem Kessel gingen; viele Familien beider Dörfer sind verwandt, und man erkennt es an den Namen. Glenhaven ist für Candlewick das Tor ins Tal: Kita, Straßenbahn, Laden, Bier, und die Wehr, die mit dem StLF heraufkommt. Zur Mettenschicht geht halb Glenhaven mit Grubenlampen zum Mundloch hinauf.
 
-**Zu Neelville: das andere Ende des Tals.** Die beiden Dörfer liegen so weit auseinander wie nur möglich und sehen sich selten. Man achtet sich: Beide halten etwas fest, was die Stadt vergessen hat, Neelville seine Burg und sein Recht, Candlewick sein Bergwerk und seine Toten.
+**Zu Neelville: das andere Ende des Tals.** Die beiden Dörfer liegen so weit auseinander wie nur möglich und sehen sich selten. Wie sie zueinander stehen, steht im Ortsband Neelville, Zu Candlewick.
 
 **Was das bedeutet.** Candlewick ist das kleinste Dorf und das jüngste, aber im Tal das, über das man am freundlichsten spricht.

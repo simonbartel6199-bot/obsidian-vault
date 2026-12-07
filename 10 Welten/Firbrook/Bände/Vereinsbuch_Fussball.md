@@ -337,12 +337,8 @@ U19 → zweite Mannschaft (Amateure im e. V.) → Trainingsgast bei den Profis �
 
 ### Der Draft der NFL
 
-Nach dem Vorbild des SuperDraft und der Homegrown-Regel der Major League Soccer.
+Die Regeln des Drafts stehen im Ligenband, Kapitel 1, Draft.
 
-- **Wann:** einmal im Jahr, nach dem Finale der Playoffs.
-- **Wer gezogen werden kann:** Spieler zwischen 18 und 22, die bei keinem NFL-Verein unter Vertrag stehen und keinem NFL-Nachwuchszentrum angehören, etwa aus Amateurvereinen, Schulen und Hochschulen oder aus dem Ausland.
-- **Reihenfolge:** umgekehrt zur Tabelle. Zuerst wählen die Vereine ohne Playoffs, der Schwächste zuerst, danach die Playoff-Teilnehmer nach ihrem Abschneiden; der Meister wählt zuletzt.
-- **Runden:** drei Runden, jeder Verein wählt in jeder Runde einen Spieler. Wahlrechte dürfen getauscht werden.
 - **Eigengewächse:** Wer mindestens zwei Jahre im eigenen Nachwuchszentrum gespielt hat, darf vom Verein ohne Draft unter Vertrag genommen werden (Homegrown-Regel). Die anderen Vereine können ihn nicht ziehen.
 - **Beispiel aus dem Kader:** Femi Adebayo kam über den Draft; die vier Spieler aus dem eigenen Nachwuchszentrum über die Homegrown-Regel.
 

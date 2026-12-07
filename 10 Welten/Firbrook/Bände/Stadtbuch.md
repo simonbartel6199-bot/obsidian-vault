@@ -426,7 +426,7 @@ Wer in der Unterstadt, Klosterbrunn oder Kirchacker aufgewachsen ist, sagt bis h
 
 ### Die Neuen
 
-**Zugezogene** kommen vor allem als Fachkräfte von außerhalb des Tals: in Krankenhaus, Verwaltung, Schulen, Hochschule und Rettungsdienst. **Rückkehrer**, die zum Studium fortgingen und mit Familie zurückkommen, sind die größte Gruppe. Wer zuzieht, gilt die ersten Jahre als neu und nach dem ersten Winter als von hier; wer einen Lawinenwinter mitgemacht hat, für immer.
+**Zugezogene** kommen vor allem als Fachkräfte von außerhalb des Tals: in Krankenhaus, Verwaltung, Schulen, Hochschule und Rettungsdienst. **Rückkehrer**, die zum Studium fortgingen und mit Familie zurückkommen, sind die größte Gruppe. Wann man als von hier gilt, steht in der Gesellschaftsstruktur.
 
 ### Die Gäste
 
