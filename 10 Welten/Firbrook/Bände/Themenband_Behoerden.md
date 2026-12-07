@@ -1,6 +1,6 @@
 # Themenband Behörden
 
-**Zweck:** der Band über die Behörden, die für das Tal zuständig sind — die Leitstelle, Gericht, Finanzamt, Arbeit und Soziales, Land und Wald, Straßen und Pässe, Gesundheitsamt und Bund. Er regelt, welche Behörde im Tal sitzt und welche von außerhalb zuständig ist. Die Ämter der Stadt stehen im Organisationsband Stadtverwaltung, die Polizeiinspektion im Organisationsband Polizei *(vorgemerkt)*.
+**Zweck:** der Band über die Behörden, die für das Tal zuständig sind — die Leitstelle, Gericht, Finanzamt, Arbeit und Soziales, Land und Wald, Straßen und Pässe, Gesundheitsamt und Bund. Er regelt, welche Behörde im Tal sitzt und welche von außerhalb zuständig ist. Die Ämter der Stadt stehen im Organisationsband Stadtverwaltung, die Polizeiinspektion im Organisationsband Polizei.
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -151,4 +151,4 @@
 
 **Dieselben Leute in zwei Rollen.** Brian Power leitet den Bauhof und sitzt in der Lawinenkommission; Ina James, Aline Pothier und Damaris Desmarais führen ihre Bereiche bei den Stadtwerken und beraten die Feuerwehr; Wiebke Hansen-Feddersen betreut den Stadtwald und übt mit der Wehr den Waldbrand.
 
-**Überschneidungen mit anderen Bänden.** Die Ämter der Stadt stehen im Organisationsband Stadtverwaltung, die Polizeiinspektion im Organisationsband Polizei *(vorgemerkt)*, Feuerwehr und Rettungsdienst in ihren Organisationsbänden, Straßen und Winterdienst im Themenband Infrastruktur und im Organisationsband Stadtwerke, der Nationalpark auch im Natur- und Klimaband und im Geschichtsbuch.
+**Überschneidungen mit anderen Bänden.** Die Ämter der Stadt stehen im Organisationsband Stadtverwaltung, die Polizeiinspektion im Organisationsband Polizei, Feuerwehr und Rettungsdienst in ihren Organisationsbänden, Straßen und Winterdienst im Themenband Infrastruktur und im Organisationsband Stadtwerke, der Nationalpark auch im Natur- und Klimaband und im Geschichtsbuch.

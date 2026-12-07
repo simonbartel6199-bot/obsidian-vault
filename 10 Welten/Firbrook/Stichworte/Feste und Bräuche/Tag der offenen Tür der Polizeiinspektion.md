@@ -12,7 +12,7 @@ tags: [firbrook, stichwort, fest, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Tag der offenen Tür der Polizeiinspektion 
+Tag der offenen Tür der Polizeiinspektion
 
 ## Stichworte
 - Rahmen: *(Termin offen)*

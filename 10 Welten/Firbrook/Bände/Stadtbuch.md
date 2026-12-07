@@ -233,7 +233,7 @@ Was für die ganze Stadt und meist für das ganze Tal da ist. Gebäude im Gebäu
 | Rathaus | Altstadt, Hauptplatz | ST-08 | Bürgermeisterin Davina Ó Néill | Organisationsband Stadtverwaltung |
 | Bürgerbüro | Altstadt, Hauptplatz | ST-14 | Kirstie Napier | Organisationsband Stadtverwaltung |
 | Stadtverwaltung | vor dem Untertor | ST-62 | Stadtvorstand | Organisationsband Stadtverwaltung |
-| Polizeiinspektion | Unterstadt, an der Ategnatastraße | ST-37 | im Band | Organisationsband Polizei *(vorgemerkt)* |
+| Polizeiinspektion | Unterstadt, an der Ategnatastraße | ST-37 | im Band | Organisationsband Polizei |
 | Post | Altstadt, Salzstraße | ST-16 | im Band | Themenband Wirtschaft und Handel *(vorgemerkt)* |
 
 ### Sicherheit und Gesundheit
@@ -530,7 +530,7 @@ Innere Struktur, Personal und Abläufe stehen in den Organisationsbänden; hier 
 | **Rettungsdienst** | im Auftrag der Stadt von den Maltesern: Rettungswache am Krankenhaus, Notarzt mit NEF, Medical Intervention Car, Notfallkrankenwagen in jedem der drei Dörfer, Schnelleinsatzgruppen; rund **95** Stellen und **18** Ehrenamtliche, **31** Fahrzeuge; Hilfsfrist **15 Minuten** | Leitung Rettungsdienst **Gwendolyn Harcourt**, Ärztliche Leitung **Dr. Corinne Lafrance** | Organisationsband Rettungsdienst |
 | **Luftrettung** | Luftrettungsstation am Westrand von Klosterbrunn, mit Landeplatz und Hangar | *(offen)* | Organisationsband Rettungsdienst |
 | **Katastrophenschutz** | Amt 37 der Stadtverwaltung, Verwaltungsstab, Standort östlich des Bauhofs mit den Fahrzeugen der Schnelleinsatzgruppen | Brandoberinspektor **Kofi Lindqvist** | Organisationsband Stadtverwaltung |
-| **Polizei** | Polizeiinspektion an der Ategnatastraße, gegenüber der Stadtverwaltung | *(offen)* | Organisationsband Polizei *(vorgemerkt)* |
+| **Polizei** | Polizeiinspektion an der Ategnatastraße, gegenüber der Stadtverwaltung, mit Außenposten in Candlewick; rund **110** Beschäftigte, **30** Fahrzeuge | Erste Polizeihauptkommissarin **Josée Harrison** *(Entwurf)* | Organisationsband Polizei |
 | **Bergwacht** | seit dem Lawinenwinter 1951; Rettung im Gebirge, auf Almen, Pisten und an den Pässen | *(offen)* | Organisationsband Bergwacht *(vorgemerkt)* |
 | **Wehren der Ortsgemeinden** | eigene Wehren in Glenhaven, Neelville und Candlewick | in ihren Ortsbänden | Ortsbände *(vorgemerkt)* |
 

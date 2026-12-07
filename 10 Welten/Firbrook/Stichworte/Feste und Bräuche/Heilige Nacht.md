@@ -59,6 +59,8 @@ Heilige Nacht: Gottesdienst, alle 16 Glocken zehn Minuten um Mitternacht, danach
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
   - [[Gebaeudefuehrer#ST-30 · Kloster · G]]
+- [[Organisationsband_Polizei]]
+  - [[Organisationsband_Polizei#Jahreslauf]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#2 · Das Bistum und die Kathedrale]]
   - [[Themenband_Kirchen_und_Glaube#3 · Das Kloster]]

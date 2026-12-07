@@ -385,7 +385,7 @@ Die Streifenwagen fahren im Winter mit Winterreifen und haben Schneeketten an Bo
 
 ---
 
-## 8 · Nachwuchs *(Entwurf)*
+## 8 · Nachwuchs
 
 > **Zuschnitt.** Die Polizei holt ihren Nachwuchs aus dem Tal: aus den Agatha-MacCorquodale-Schulen, aus den Vereinen und von den Spieltagen. Wer studiert, geht für drei Jahre fort; die meisten kommen zurück.
 
@@ -410,3 +410,61 @@ Mit jährlich zwei bis vier Rückkehrern hält die Inspektion ihre Stärke von 1
 Einmal im Jahr öffnet die Inspektion das Amtshaus und den Hof für alle. Im Hof stehen die Streifenwagen, die Q4 und das Schneemobil aus Candlewick, das Gustav McAllister dafür herunterbringt; Iker Evans setzt Kinder auf die BMW. Arthur Palmieri nimmt im Spurenraum Fingerabdrücke von Kindern und gibt sie ihnen als Karte mit. Ronnie Morrison baut im Hof den Fahrradparcours auf. Uta Brandt öffnet das Archiv und zeigt die ältesten Akten der Stadtwache von 1848. Wer will, darf einmal in die Zelle und die Tür hinter sich zumachen lassen.
 
 > **Was das bedeutet:** Die Polizei des Tals wächst aus dem Tal. Wer als Kind im Hof an der Ategnatastraße auf dem Motorrad saß, steht später manchmal selbst unter der blauen Laterne.
+
+---
+
+## 9 · Abläufe *(Entwurf)*
+
+> **Zuschnitt.** Rund um die Uhr ist eine Dienstgruppe im Dienst: Die Wache an der Ategnatastraße nimmt an, was kommt, und schickt die Streifen. Für die großen Tage plant die Führungsgruppe vor, im Winter bestimmen die Pässe den Tag.
+
+### Vom Notruf zur Streife
+
+1. Der Notruf **110** geht an die Leitstelle außerhalb des Tals, die ihn an die Wache an der Ategnatastraße weitergibt; wer an der Wache klingelt oder anruft, landet direkt am Tresen.
+2. Die Wache gibt den Auftrag über Digitalfunk an die nächste Streife; geht es um Feuer oder Verletzte, alarmiert die Leitstelle zugleich Feuerwehr und Rettungsdienst.
+3. Die Streife fährt hin, schreibt vor Ort den Bericht und meldet sich zurück; was länger dauert, übernimmt am nächsten Morgen die Kriminalpolizei, die Verkehrspolizei oder der Bezirksdienst.
+4. Wer mitgenommen wird, kommt in den Gewahrsam im Hofflügel; Vorführungen und Transporte aus dem Tal fährt der Gefangenentransporter.
+
+| Anlass | Wer fährt |
+|---|---|
+| Einbruch, Streit, Ruhestörung | Streife der Dienstgruppe |
+| Verkehrsunfall | Streife; bei Verletzten oder an den Pässen die Verkehrspolizei |
+| Tod ohne klare Ursache, schwere Gewalt | Streife sichert, Kriminalpolizei mit Spurensicherung |
+| Vermisste Person | Streife, Führungsgruppe; im Gebirge mit Bergwacht und Feuerwehr |
+| Einsatz in Candlewick oder an der Passstraße Ost | Außenposten Candlewick, dazu ein Q5 aus der Stadt |
+| Großes Unglück | Dienstgruppe, Leitung, Führungsgruppe, Nachalarmierung der Dienstfreien; Unterstützung durch das Präsidium |
+
+### Schicht und Übergabe
+
+Die fünf Dienstgruppen wechseln im Schichtdienst: Tagdienst von 6 bis 18 Uhr, Nachtdienst von 18 bis 6 Uhr, danach frei. Zum Wechsel sitzen beide Dienstgruppen eine Viertelstunde im Raum der Dienstgruppe im Erdgeschoss: was offen ist, wer im Gewahrsam sitzt, welche Pässe gesperrt sind. Die Dienstgruppenleitung schreibt das Wichtigste ins Wachbuch. Kriminalpolizei, Verkehrspolizei, Bezirksdienst, Führungsgruppe und Verwaltung arbeiten im Tagdienst; nachts hat eine Kriminalbeamtin oder ein Kriminalbeamter Rufbereitschaft.
+
+### Die großen Tage
+
+| Anlass | Was die Inspektion macht |
+|---|---|
+| **Derby der Pässe** | alle Mannschaftswagen und zwei Dienstgruppen im Dienst; Trennung der Fans auf den Wegen vom Bahnhof zum Stadion; die Bundespolizei kommt an den Bahnhof |
+| **Heimspiele in der Arena** | Streife am Parkplatz an der Arena und auf der Ategnatastraße, meist Dienstgruppe E |
+| **Weihnachtsmarkt** | Fußstreifen und Pedelecs auf dem Markt, Jérôme Plante den ganzen Tag dort; Absperrung der Zufahrten mit den Mannschaftswagen |
+| **Sonnenfeuer am 21. Dezember** | Sperrung des Burgwegs für Autos, Streifen beim Laternenzug von der Unterstadt hinauf |
+| **Silvester** | zwei Dienstgruppen, Hauptplatz und Fachwerkgassen, Thorne Johnstone um Mitternacht auf dem Hauptplatz |
+| **Rennen an der Rennstrecke** | Verkehrspolizei auf den Zufahrten, Motorräder, Parken im Kessel |
+| **Bergrennen am Salzpass** | Sperrung der Passstraße West mit der Verkehrspolizei |
+
+Für jeden dieser Tage schreibt die Führungsgruppe einen Einsatzplan: Olivier Hay rechnet die Kräfte, und Giles Coady hängt den Plan an die Pinnwand.
+
+### Winter an den Pässen
+
+Wenn Amt 32 nach der Entscheidung der Lawinenkommission einen Pass sperrt, sperrt die Polizei an der Talseite mit einem Streifenwagen mit. Auf offenen Pässen fahren die Q5 zweimal in der Schicht bis zu den Lawinengalerien; liegen Lastwagen quer, kommt die Verkehrspolizei mit dem Iveco Daily. In Candlewick hält Gustav McAllister bei gesperrter Straße mit dem Schneemobil den Kontakt zu den Höfen.
+
+### Jahreslauf
+
+| Zeit | Was ansteht |
+|---|---|
+| **Januar bis März** | Winter an den Pässen, Eis- und Schneerennen an der Rennstrecke, Heimspiele in der Arena |
+| **April** | Motorräder aus der Halle, Reifenwechsel |
+| **Mai bis September** | Rennen an der Rennstrecke, Bergrennen am Salzpass, Radgruppen über die Pässe, Fahrradprüfung der vierten Klassen |
+| **Erster Schultag** | Johannes Doucet und Ronnie Morrison am Zebrastreifen vor der Grundschule Unterstadt |
+| **Oktober und November** | Reifenwechsel im Hof, Motorräder in die Halle, Martinsumzug am 11. November |
+| **Advent** | Weihnachtsmarkt, die meisten Betrugsanzeigen des Jahres |
+| **21. bis 31. Dezember** | Sonnenfeuer, Heilige Nacht an der Kathedrale, Silvester |
+
+> **Was das bedeutet:** Der Tag der Polizei im Tal richtet sich nach den Schichten, das Jahr nach den Festen, den Spielen und dem Schnee. Wenn ein Pass zu ist, steht der erste Streifenwagen an der Sperre.

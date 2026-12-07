@@ -112,7 +112,7 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
   - [[Organisationsband_Polizei#Funk und Technik]]
   - [[Organisationsband_Polizei#6 · Personal]]
   - [[Organisationsband_Polizei#Zahlen]]
-  - … und 12 weitere Abschnitte
+  - … und 14 weitere Abschnitte
 - [[Organisationsband_Rettungsdienst]]
   - [[Organisationsband_Rettungsdienst#13 · Verhältnis zu anderen Organisationen]]
 - [[Organisationsband_Stadtverwaltung]]

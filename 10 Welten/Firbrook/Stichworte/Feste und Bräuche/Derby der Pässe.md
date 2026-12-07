@@ -39,6 +39,7 @@ Derby der Pässe gegen die Kilbrannan Rovers; zum Auswärtsspiel der Sonderzug �
   - [[Organisationsband_Polizei#Die fünf Dienstgruppen]]
   - [[Organisationsband_Polizei#Fahrzeuge]]
   - [[Organisationsband_Polizei#Führungsgruppe]]
+  - [[Organisationsband_Polizei#Die großen Tage]]
 - [[Themenband_Behoerden]]
   - [[Themenband_Behoerden#9 · Bund]]
 - [[Themenband_Vereine_und_Sport]]
