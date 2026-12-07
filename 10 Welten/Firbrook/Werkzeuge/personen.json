@@ -10498,6 +10498,21 @@
   "art": "zelle"
  },
  {
+  "name": "Dr. Sirona Antoniou",
+  "alter": 54,
+  "rolle": "53 Gesundheitsamt",
+  "text": "",
+  "band": "Organisationsband_Stadtverwaltung",
+  "abschnitt": "Führung",
+  "kopf": [
+   "Organisationsband Stadtverwaltung Firbrook",
+   "3 · Struktur",
+   "Führung"
+  ],
+  "zeile": 103,
+  "art": "zelle"
+ },
+ {
   "name": "Anouk Vermeulen",
   "alter": 44,
   "rolle": "61 Stadtplanung",
@@ -15920,6 +15935,20 @@
   "art": "prosa"
  },
  {
+  "name": "Dr. Patrice McNamara",
+  "alter": 57,
+  "rolle": "Innere Medizin",
+  "text": "Gabriela McAllister (42)",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "2 · Das Krankenhaus",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "2 · Das Krankenhaus"
+  ],
+  "zeile": 75,
+  "art": "zelle"
+ },
+ {
   "name": "Gabriela McAllister",
   "alter": 42,
   "rolle": "Innere Medizin",
@@ -15931,6 +15960,20 @@
    "2 · Das Krankenhaus"
   ],
   "zeile": 75,
+  "art": "zelle"
+ },
+ {
+  "name": "Carlos MacGregor",
+  "alter": 57,
+  "rolle": "Allgemein- und Unfallchirurgie",
+  "text": "Cailan Flanagan (43)",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "2 · Das Krankenhaus",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "2 · Das Krankenhaus"
+  ],
+  "zeile": 76,
   "art": "zelle"
  },
  {
@@ -15948,6 +15991,20 @@
   "art": "zelle"
  },
  {
+  "name": "Priscilla McCulloch",
+  "alter": 60,
+  "rolle": "Anästhesie und Intensivmedizin",
+  "text": "Kim Johnstone (44)",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "2 · Das Krankenhaus",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "2 · Das Krankenhaus"
+  ],
+  "zeile": 77,
+  "art": "zelle"
+ },
+ {
   "name": "Kim Johnstone",
   "alter": 44,
   "rolle": "Anästhesie und Intensivmedizin",
@@ -15959,6 +16016,20 @@
    "2 · Das Krankenhaus"
   ],
   "zeile": 77,
+  "art": "zelle"
+ },
+ {
+  "name": "Felicitas Pryce",
+  "alter": 62,
+  "rolle": "Frauenheilkunde und Geburtshilfe",
+  "text": "Megan Bramwell (39)",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "2 · Das Krankenhaus",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "2 · Das Krankenhaus"
+  ],
+  "zeile": 78,
   "art": "zelle"
  },
  {
@@ -15976,6 +16047,20 @@
   "art": "zelle"
  },
  {
+  "name": "Timothy Beaton",
+  "alter": 49,
+  "rolle": "Kinder- und Jugendmedizin",
+  "text": "Maria Llewellyn (40)",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "2 · Das Krankenhaus",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "2 · Das Krankenhaus"
+  ],
+  "zeile": 79,
+  "art": "zelle"
+ },
+ {
   "name": "Maria Llewellyn",
   "alter": 40,
   "rolle": "Kinder- und Jugendmedizin",
@@ -15990,6 +16075,20 @@
   "art": "zelle"
  },
  {
+  "name": "Clemens Williams",
+  "alter": 58,
+  "rolle": "Geriatrie",
+  "text": "Wade Giesbrecht (39)",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "2 · Das Krankenhaus",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "2 · Das Krankenhaus"
+  ],
+  "zeile": 80,
+  "art": "zelle"
+ },
+ {
   "name": "Wade Giesbrecht",
   "alter": 39,
   "rolle": "Geriatrie",
@@ -16001,6 +16100,34 @@
    "2 · Das Krankenhaus"
   ],
   "zeile": 80,
+  "art": "zelle"
+ },
+ {
+  "name": "Nicolás Hébert",
+  "alter": 53,
+  "rolle": "Radiologie",
+  "text": "—",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "2 · Das Krankenhaus",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "2 · Das Krankenhaus"
+  ],
+  "zeile": 81,
+  "art": "zelle"
+ },
+ {
+  "name": "Véronique Boyd",
+  "alter": 52,
+  "rolle": "Zentrale Notaufnahme",
+  "text": "Léanne Townsend (38)",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "2 · Das Krankenhaus",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "2 · Das Krankenhaus"
+  ],
+  "zeile": 82,
   "art": "zelle"
  },
  {
@@ -16030,6 +16157,20 @@
   ],
   "zeile": 134,
   "art": "prosa"
+ },
+ {
+  "name": "Dr. Claire Bradshaw",
+  "alter": 52,
+  "rolle": "Neustadt",
+  "text": "Hausarztpraxis Dr. Bradshaw, Diviciacosstraße 28; Physiotherapie im Hinterhaus; weitere Praxen in den Obergeschossen der Hauptstraßen · Apotheke Diviciacosstraße 26",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "4 · Praxen und Apotheken in den Vierteln"
+  ],
+  "zeile": 148,
+  "art": "zelle"
  },
  {
   "name": "Natalie Winter",
@@ -16113,6 +16254,20 @@
    "4 · Praxen und Apotheken in den Vierteln"
   ],
   "zeile": 149,
+  "art": "zelle"
+ },
+ {
+  "name": "Dr. Kelly Bancroft",
+  "alter": 44,
+  "rolle": "Fischerwiek",
+  "text": "Hausarzt Sveinssonstraße 24, Kinderarztpraxis Dr. Bancroft Sveinssonstraße 28, Zahnarzt Sveinssonstraße 22 · Sveinssonstraße 26",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "4 · Praxen und Apotheken in den Vierteln"
+  ],
+  "zeile": 150,
   "art": "zelle"
  },
  {
@@ -20634,6 +20789,20 @@
   "art": "zelle"
  },
  {
+  "name": "Dr. Claire Bradshaw",
+  "alter": 52,
+  "rolle": "Diviciacosstraße und Pilgerstraße",
+  "text": "",
+  "band": "Viertelband_Altstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt (Altstadt)",
+   "13 · Menschen"
+  ],
+  "zeile": 511,
+  "art": "zelle"
+ },
+ {
   "name": "Natalie Winter",
   "alter": 49,
   "rolle": "Diviciacosstraße und Pilgerstraße",
@@ -23406,6 +23575,48 @@
   "art": "zelle"
  },
  {
+  "name": "Dr. Valérie Côté",
+  "alter": 48,
+  "rolle": "Versorgungszentrum und Pflegeheim",
+  "text": "",
+  "band": "Viertelband_Ost",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Kirchacker (Ost)",
+   "13 · Menschen"
+  ],
+  "zeile": 551,
+  "art": "zelle"
+ },
+ {
+  "name": "Dr. Marcus Ehrhardt",
+  "alter": 44,
+  "rolle": "Versorgungszentrum und Pflegeheim",
+  "text": "",
+  "band": "Viertelband_Ost",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Kirchacker (Ost)",
+   "13 · Menschen"
+  ],
+  "zeile": 552,
+  "art": "zelle"
+ },
+ {
+  "name": "Dr. Meera Nair",
+  "alter": 35,
+  "rolle": "Versorgungszentrum und Pflegeheim",
+  "text": "",
+  "band": "Viertelband_Ost",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Kirchacker (Ost)",
+   "13 · Menschen"
+  ],
+  "zeile": 553,
+  "art": "zelle"
+ },
+ {
   "name": "Lukas Wiśniewski",
   "alter": 31,
   "rolle": "Versorgungszentrum und Pflegeheim",
@@ -24229,6 +24440,20 @@
    "13 · Menschen"
   ],
   "zeile": 491,
+  "art": "zelle"
+ },
+ {
+  "name": "Dr. Kelly Bancroft",
+  "alter": 44,
+  "rolle": "Sveinssonstraße",
+  "text": "",
+  "band": "Viertelband_West",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek (West)",
+   "13 · Menschen"
+  ],
+  "zeile": 492,
   "art": "zelle"
  },
  {

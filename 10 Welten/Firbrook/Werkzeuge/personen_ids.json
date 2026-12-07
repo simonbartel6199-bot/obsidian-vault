@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1228,
+ "naechste": 1238,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -3470,7 +3470,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Dr. Claire Bradshaw.md",
    "geburtsjahr": 1974,
    "zeit": null,
-   "rolle": "Hausärztin",
+   "rolle": "Hausärztin; Neustadt; Diviciacosstraße und Pilgerstraße",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -3500,7 +3500,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Dr. Kelly Bancroft.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "rolle": "Kinderärztin",
+   "rolle": "Kinderärztin; Fischerwiek; Sveinssonstraße",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -3510,7 +3510,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Dr. Marcus Ehrhardt.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "rolle": "Kinderarzt",
+   "rolle": "Kinderarzt; Versorgungszentrum und Pflegeheim",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -3520,7 +3520,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Dr. Meera Nair.md",
    "geburtsjahr": 1991,
    "zeit": null,
-   "rolle": "Zahnärztin",
+   "rolle": "Zahnärztin; Versorgungszentrum und Pflegeheim",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -3540,7 +3540,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Dr. Valérie Côté.md",
    "geburtsjahr": 1978,
    "zeit": null,
-   "rolle": "Hausärztin",
+   "rolle": "Hausärztin; Versorgungszentrum und Pflegeheim",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -11263,7 +11263,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "53 Gesundheitsamt, Amtsärztin"
+   "rolle": "53 Gesundheitsamt; 53 Gesundheitsamt, Amtsärztin"
   },
   {
    "id": "FB-P-01126",
@@ -12193,7 +12193,7 @@
    "geburtsjahr": 1969,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Ärztlicher Direktor, Chefarzt der Inneren Medizin"
+   "rolle": "Ärztlicher Direktor, Chefarzt der Inneren Medizin; Innere Medizin"
   },
   {
    "id": "FB-P-01219",
@@ -12281,6 +12281,106 @@
    "name": "Léanne Townsend",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Léanne Townsend.md",
    "geburtsjahr": 1988,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Zentrale Notaufnahme"
+  },
+  {
+   "id": "FB-P-01228",
+   "seit": "2026-12-07",
+   "name": "Raymond McQueen",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Raymond McQueen.md",
+   "geburtsjahr": null,
+   "zeit": "1908–1979 (Jahreszahlen in den Fundstellen)",
+   "status": "aktiv",
+   "rolle": "1949 · Der erste Lift. An der Talstation spannt Raymond McQueen ein Seil mit Holzbügeln über den Übungshang und treibt e"
+  },
+  {
+   "id": "FB-P-01229",
+   "seit": "2026-12-07",
+   "name": "Glen Jacobs",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Glen Jacobs.md",
+   "geburtsjahr": null,
+   "zeit": "1934–2015 (Jahreszahlen in den Fundstellen)",
+   "status": "aktiv",
+   "rolle": "Glen Jacobs (1934–2015), erster Raupenfahrer — Holzfäller aus dem Wald unter der Mittelstation, der die Raupe fuhr, weil"
+  },
+  {
+   "id": "FB-P-01230",
+   "seit": "2026-12-07",
+   "name": "Isabel McNeil",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Isabel McNeil.md",
+   "geburtsjahr": null,
+   "zeit": "1931–2019 (Jahreszahlen in den Fundstellen)",
+   "status": "aktiv",
+   "rolle": "Isabel McNeil (1931–2019), Ingenieurin — die erste Frau im technischen Dienst der Stadt."
+  },
+  {
+   "id": "FB-P-01231",
+   "seit": "2026-12-07",
+   "name": "Carlos MacGregor",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Carlos MacGregor.md",
+   "geburtsjahr": 1969,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Allgemein- und Unfallchirurgie"
+  },
+  {
+   "id": "FB-P-01232",
+   "seit": "2026-12-07",
+   "name": "Priscilla McCulloch",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Priscilla McCulloch.md",
+   "geburtsjahr": 1966,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Anästhesie und Intensivmedizin"
+  },
+  {
+   "id": "FB-P-01233",
+   "seit": "2026-12-07",
+   "name": "Felicitas Pryce",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Felicitas Pryce.md",
+   "geburtsjahr": 1964,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Frauenheilkunde und Geburtshilfe"
+  },
+  {
+   "id": "FB-P-01234",
+   "seit": "2026-12-07",
+   "name": "Timothy Beaton",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Timothy Beaton.md",
+   "geburtsjahr": 1977,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kinder- und Jugendmedizin"
+  },
+  {
+   "id": "FB-P-01235",
+   "seit": "2026-12-07",
+   "name": "Clemens Williams",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Clemens Williams.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Geriatrie"
+  },
+  {
+   "id": "FB-P-01236",
+   "seit": "2026-12-07",
+   "name": "Nicolás Hébert",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Nicolás Hébert.md",
+   "geburtsjahr": 1973,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Radiologie"
+  },
+  {
+   "id": "FB-P-01237",
+   "seit": "2026-12-07",
+   "name": "Véronique Boyd",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Véronique Boyd.md",
+   "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
    "rolle": "Zentrale Notaufnahme"

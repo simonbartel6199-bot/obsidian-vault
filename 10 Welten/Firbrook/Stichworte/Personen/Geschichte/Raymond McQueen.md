@@ -1,0 +1,27 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01228
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01228"]
+zeit: "1908–1979 (Jahreszahlen in den Fundstellen)"
+organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
+quelle: ["Organisationsband_Bergbahnen"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Raymond McQueen
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+1949 · Der erste Lift. An der Talstation spannt Raymond McQueen ein Seil mit Holzbügeln über den Übungshang und treibt es mit dem Motor eines alten Traktors an.
+
+## Stichworte
+- 1949 · Der erste Lift. An der Talstation spannt Raymond McQueen ein Seil mit Holzbügeln über den Übungshang und treibt es mit dem Motor eines alten Traktors an.
+- Raymond McQueen (1908–1979), Liftwart — Schmied aus der Unterstadt, der nach dem Krieg an der Seilbahn als Maschinist anfing.
+
+## Verbunden mit
+- [[Firbrooker Verkehrsbetriebe]] · [[Unterstadt]]
+
+## Fundstellen
+- [[Organisationsband_Bergbahnen#Die Lifte (1949–1983)]]

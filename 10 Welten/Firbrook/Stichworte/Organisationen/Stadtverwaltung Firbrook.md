@@ -29,7 +29,7 @@ Verwaltung der eigenständigen Stadt, über der kein Kreis steht; führt auch di
 - [[Neustadt]] · [[Glenhaven]] · [[Neelville]] · [[Candlewick]] · [[Freiwillige Feuerwehr der Stadt]] · [[Firbrooker Verkehrsbetriebe]] · [[Davina Ó Néill]]
 
 ## Personen (22)
-- [[Dr. Sirona Antoniou]] (54) · 53 Gesundheitsamt, Amtsärztin
+- [[Dr. Sirona Antoniou]] (54) · 53 Gesundheitsamt
 - [[Ross Buchanan]] (52) · 32 Ordnungsamt
 - [[Hélène Dupuis]] (53) · 40 Schule, Kultur und Sport
 - [[Karen Fairfax]] (59) · 10 Hauptamt

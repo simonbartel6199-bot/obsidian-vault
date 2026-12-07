@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Clemens Williams (58)
 
 ## Verbunden mit
-- 
+- [[Clemens Williams]]
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

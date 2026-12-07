@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-54 Jahre · 53 Gesundheitsamt, Amtsärztin · Stadtverwaltung Firbrook
+54 Jahre · 53 Gesundheitsamt · 53 Gesundheitsamt, Amtsärztin · Stadtverwaltung Firbrook
 
 ## Stichworte
 - kommt jedes Quartal unangemeldet ins Wasserlabor der Stadtwerke und lässt sich von Hana Tanaka die Proben zeigen
@@ -24,4 +24,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Stadtverwaltung Firbrook]] · [[Stadtwerke]] · [[Hana Tanaka]]
 
 ## Fundstellen
+- [[Organisationsband_Stadtverwaltung#Führung]]
 - [[Organisationsband_Stadtverwaltung#6 · Personal]]

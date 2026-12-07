@@ -18,6 +18,7 @@ ORG_BAND = {
     'Themenband_Nahverkehr': 'Firbrooker Verkehrsbetriebe',
     'Organisationsband_Polizei': 'Polizeiinspektion',
     'Organisationsband_Bergwacht': 'Bergwacht',
+    'Organisationsband_Bergbahnen': 'Firbrooker Verkehrsbetriebe',
 }
 
 # Abschnitt eines Bandes (Kapitelüberschrift beginnt mit ...) -> Organisation

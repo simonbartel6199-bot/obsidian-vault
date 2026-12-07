@@ -5,7 +5,7 @@ id: FB-P-00051
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00051"]
 zeit: "1994–1994 (Jahreszahlen in den Fundstellen)"
-organisation: ["[[Bergwacht]]", "[[Polizeiinspektion]]", "[[Firbrooker Verkehrsbetriebe]]"]
+organisation: ["[[Firbrooker Verkehrsbetriebe]]", "[[Bergwacht]]", "[[Polizeiinspektion]]"]
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Bergbahnen", "Organisationsband_Bergwacht", "Organisationsband_Polizei", "Themenband_Nahverkehr"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -25,7 +25,7 @@ Sechs Menschen sterben, unter ihnen der Gondelbegleiter Colm Ó Maolagáin, der 
 - Colm Ó Maolagáin, der Gondelbegleiter, der 1994 ums Leben kam
 
 ## Verbunden mit
-- [[Bergwacht]] · [[Polizeiinspektion]] · [[Firbrooker Verkehrsbetriebe]]
+- [[Firbrooker Verkehrsbetriebe]] · [[Bergwacht]] · [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]

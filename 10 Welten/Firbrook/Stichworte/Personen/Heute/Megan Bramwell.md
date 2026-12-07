@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Felicitas Pryce (62)
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Mönchsufer]] · [[Nuala]]
+- [[Klosterbrunn]] · [[Mönchsufer]] · [[Nuala]] · [[Felicitas Pryce]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

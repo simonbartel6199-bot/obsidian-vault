@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Timothy Beaton (49)
 
 ## Verbunden mit
-- 
+- [[Timothy Beaton]]
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

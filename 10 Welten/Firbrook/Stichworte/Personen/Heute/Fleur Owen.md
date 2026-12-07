@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01191"]
 alter: 44
 viertel: []
-organisation: ["[[Bergwacht]]"]
+organisation: ["[[Firbrooker Verkehrsbetriebe]]", "[[Bergwacht]]"]
 quelle: ["Organisationsband_Bergbahnen", "Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -15,14 +15,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre · Betriebsleiterin der Lifte · Stellvertreterin · Bergwacht
+44 Jahre · Betriebsleiterin der Lifte · Stellvertreterin · Firbrooker Verkehrsbetriebe, Bergwacht
 
 ## Stichworte
 - kennt jede Stütze der Seilbahn mit Nummer und ist Stellvertreterin der Bergwacht (Organisationsband Bergwacht)
 - Liftbetriebsleiterin am Skigebiet; kennt jede Stütze der Seilbahn mit Nummer
 
 ## Verbunden mit
-- [[Bergwacht]]
+- [[Firbrooker Verkehrsbetriebe]] · [[Bergwacht]]
 
 ## Fundstellen
 - [[Organisationsband_Bergbahnen#1 · Überblick, Träger und Finanzierung]]

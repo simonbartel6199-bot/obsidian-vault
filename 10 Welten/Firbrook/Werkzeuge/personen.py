@@ -7,7 +7,7 @@ pros2=re.compile(r"^\s*- \*\*([A-ZÄÖÜÁÉÍÓÚ][\w'’.-]+(?: [\w'’.-]+){1
 pros=re.compile(r"^\s*(?:> |- )?\*\*([A-ZÄÖÜÁÉÍÓÚ][\w'’.-]+(?: [\w'’.-]+){1,4}) \((\d{1,3})\)(.*?)\*\*\s*[—.]?\s*(.*)$")
 out=[]
 ROLLEN=r'(?:Ortsbürgermeister(?:in)?|Pfarrer(?:in)?|Pastor(?:in)?|Lehrer(?:in)?|Wehrführer(?:in)?|Stellvertreter(?:in)?|Gerätewart(?:in)?|Vorsitzende[r]?)'
-ZELLE=re.compile(r"(?:^|, )("+ROLLEN+r" )?([A-ZÄÖÜÁÉÍÓÚ][\w'’-]+(?: (?:Ó |Ní |Mac|de |la )?[A-ZÄÖÜÁÉÍÓÚ][\w'’-]+){1,2}) \((\d{1,3})\)")
+ZELLE=re.compile(r"(?:^|, )("+ROLLEN+r" )?(?:Dr\. )?([A-ZÄÖÜÁÉÍÓÚ][\w'’-]+(?: (?:Ó |Ní |Mac|de |la )?[A-ZÄÖÜÁÉÍÓÚ][\w'’-]+){1,2}) \((\d{1,3})\)")
 PAAR=re.compile(r"^\*\*([A-ZÄÖÜ][\w'’-]+) \((\d{1,3})\) und ([A-ZÄÖÜ][\w'’-]+) ([A-ZÄÖÜ][\w'’-]+) \((\d{1,3})\),\s*(.*?)\*\*\s*—\s*(.*)$")
 for fn in sorted(os.listdir(D)):
     if not fn.endswith('.md'): continue

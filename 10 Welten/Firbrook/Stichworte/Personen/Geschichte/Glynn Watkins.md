@@ -5,7 +5,7 @@ id: FB-P-01186
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01186"]
 zeit: "1962–1962 (Jahreszahlen in den Fundstellen)"
-organisation: ["[[Bergwacht]]"]
+organisation: ["[[Firbrooker Verkehrsbetriebe]]", "[[Bergwacht]]"]
 quelle: ["Organisationsband_Bergbahnen", "Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - Glynn Watkins, Skilehrer an der Talstation, richtet mit Alister Scott den ersten Pistendienst ein: zwei Mann mit einem Akja an der Bergstation, jeden Tag der Saison.
 
 ## Verbunden mit
-- [[Bergwacht]] · [[Alister Scott]]
+- [[Firbrooker Verkehrsbetriebe]] · [[Bergwacht]] · [[Alister Scott]]
 
 ## Fundstellen
 - [[Organisationsband_Bergbahnen#Die Lifte (1949–1983)]]

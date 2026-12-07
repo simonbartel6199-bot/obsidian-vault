@@ -15,16 +15,18 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-57 Jahre · Ärztlicher Direktor, Chefarzt der Inneren Medizin
+57 Jahre · Ärztlicher Direktor, Chefarzt der Inneren Medizin · Innere Medizin
 
 ## Stichworte
 - : Er ist der Sohn einer Hebamme des Hauses und selbst auf der Station Nuala geboren
 - Seit dreißig Jahren arbeitet er im Krankenhaus, seit zehn als Ärztlicher Direktor, und die Hälfte der Patienten kennt er von früher
 - Jeden neuen Assistenzarzt wie Julian Farley fragt er als Erstes, ob er schon auf dem Salzpass war
 - In seinem Zimmer hängt das alte Stethoskop von Bronwen Ó Ceallaigh, als Leihgabe aus dem Museum der Heilkunde
+- Gabriela McAllister (42)
 
 ## Verbunden mit
 - [[Nuala]] · [[Julian Farley]] · [[Salzpass]] · [[Bronwen Ó Ceallaigh]] · [[Gabriela McAllister]]
 
 ## Fundstellen
+- [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

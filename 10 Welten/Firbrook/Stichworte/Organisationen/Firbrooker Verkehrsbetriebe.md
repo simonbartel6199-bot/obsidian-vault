@@ -23,9 +23,9 @@ Stadteigenes Unternehmen für Straßenbahn, Bus, Bahn und Seilbahn.
 - Ersatzteile für die DÜWAG-Wagen werden zum Teil selbst gefertigt
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook]] · [[Seonaid Whitaker]] · [[Isabeaustraße]] · [[Sternfahrt der Seilbahn]] · [[Weihnachtsbahn]]
+- [[Stadtverwaltung Firbrook]] · [[Seonaid Whitaker]] · [[Isabeaustraße]] · [[Sternfahrt der Seilbahn]] · [[Weihnachtsbahn]] · [[Raymond McQueen]] · [[Isabel McNeil]] · [[Glen Jacobs]]
 
-## Personen (12)
+## Personen (13)
 - [[Ioan Bowen]] (36) · Lokführer
 - [[Kenneth Fairweather]] (66) · Betriebsleiter Bahn
 - [[Elodie Garside]] (33) · Heizerin
@@ -34,7 +34,8 @@ Stadteigenes Unternehmen für Straßenbahn, Bus, Bahn und Seilbahn.
 - [[Ciara Hadley]] (29) · Lokführerin
 - [[Gaétan Lapointe]] (64) · Betriebsleiter Straßenbahn
 - [[Grant Moffat]] (47) · Heizer
-- [[Orlaith Noonan]] (38) · Betriebsleiterin Bergbahnen
+- [[Orlaith Noonan]] (38) · Leitung
+- [[Fleur Owen]] (44) · Betriebsleiterin der Lifte
 - [[Gérard Rousseau]] (60) · Werkstattmeister Straßenbahn
 - [[Lowena Tregear]] (23) · Heizerin in Ausbildung
 - [[Seonaid Whitaker]] (52) · Geschäftsführerin

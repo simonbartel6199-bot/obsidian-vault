@@ -7,7 +7,7 @@ aliases: ["Meera Nair", "FB-P-00352"]
 alter: 35
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Dr. Meera Nair
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-35 Jahre · Zahnärztin · Kirchacker
+35 Jahre · Zahnärztin · Versorgungszentrum und Pflegeheim · Kirchacker
 
 ## Stichworte
 - hat die Praxis im Obergeschoss übernommen und den Bohrer gegen Musik aus dem Radio getauscht
@@ -26,3 +26,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]
+- [[Viertelband_Ost#13 · Menschen]]
