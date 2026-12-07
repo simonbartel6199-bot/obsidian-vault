@@ -9684,8 +9684,9 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Mirren Hargreaves.md",
    "geburtsjahr": null,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Heute: Trinkkuren, Bäder und Konzerte; Kurdirektorin ist Mirren Hargreaves."
+   "status": "verwaist",
+   "rolle": "Heute: Trinkkuren, Bäder und Konzerte; Kurdirektorin ist Mirren Hargreaves.",
+   "verwaist_seit": "2026-12-07"
   },
   {
    "id": "FB-P-00969",
@@ -12221,9 +12222,8 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Mirren Hargreaves.md",
    "geburtsjahr": 1979,
    "zeit": null,
-   "status": "verwaist",
-   "rolle": "Kurdirektorin",
-   "verwaist_seit": "2026-12-07"
+   "status": "aktiv",
+   "rolle": "Kurdirektorin"
   },
   {
    "id": "FB-P-01222",

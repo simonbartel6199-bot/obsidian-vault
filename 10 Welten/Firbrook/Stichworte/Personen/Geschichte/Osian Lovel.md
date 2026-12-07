@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00160"]
 zeit: "1834–1834 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nordwest"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Gesundheitsversorgung", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Osian Lovel
@@ -20,6 +20,7 @@ Im Jahr 1834 baut der Badearzt Osian Lovel an der Quelle das erste Badehaus mit 
 - 1834 · Der Badegarten: Der Badearzt Osian Lovel legt am Badehaus einen kleinen Garten an.
 - 1834 · Das Badehaus: Der Badearzt Osian Lovel baut am Fuß des Hangs das erste Badehaus mit Wannen, Trinkhalle und Garten.
 - Im Jahr 1834 baut der Badearzt Osian Lovel an der Quelle das erste Badehaus mit Wannen, Trinkhalle und einem Garten.
+- Was sie ist. Seit keltischer Zeit gilt das Wasser der Quelle als heilsam; 1834 baute der Badearzt Osian Lovel das erste Badehaus, und die Stadt wurde Kurort (Geschichtsbuch).
 - Am Weg vom Kloster zur Quelle entsteht das erste Badehaus, und die Stadt wird Kurort; der Badearzt Osian Lovel legt daneben einen kleinen Badegarten an.
 - Osian Lovel, dem Badearzt
 
@@ -30,5 +31,6 @@ Im Jahr 1834 baut der Badearzt Osian Lovel an der Quelle das erste Badehaus mit 
 - [[Gebaeudefuehrer#ST-58 · Kurpark · B]]
 - [[Gebaeudefuehrer#ST-59 · Kuranlage · A]]
 - [[Geschichtsbuch#Die Kurstadt (1834)]]
+- [[Themenband_Gesundheitsversorgung#8 · Die Kur an der Quelle]]
 - [[Viertelband_Nordwest#1834 · Das Badehaus]]
 - [[Viertelband_Nordwest#Die Straßen]]
