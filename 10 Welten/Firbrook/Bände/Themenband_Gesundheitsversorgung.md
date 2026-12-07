@@ -189,6 +189,8 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 | **Liegenschaft** | Kuranlage im Kurpark mit Badehaus, Trinkhalle mit Wandelhalle und Kurhaus, das Brunnenhaus oben an der Quelle; Klosterbrunn, Kurstraße 3 (GF ST-58, ST-59); das Kurhotel gegenüber (ST-60) |
 | **Angebot** | Trinkkuren und Bäder mit dem Wasser der heiligen Quelle, Konzerte im Kurhaus |
 
+**Mirren Hargreaves (47), Kurdirektorin** — in Klosterbrunn aufgewachsen; ihre Großmutter hat unter Gillian Talbot in der Trinkhalle das Wasser ausgeschenkt. Hat draußen Tourismus studiert, in einem Kurort am Meer gearbeitet und leitet die Kur seit acht Jahren. Hat die Kurkonzerte wieder an jedem Sonntag eingeführt und trinkt jeden Morgen als Erste ein Glas aus dem Brunnen im Brunnenhaus, „damit ich weiß, wovon ich rede“.
+
 **Was sie ist.** Seit keltischer Zeit gilt das Wasser der Quelle als heilsam; 1834 baute der Badearzt Osian Lovel das erste Badehaus, und die Stadt wurde Kurort (Geschichtsbuch). Heute kommen Gäste zur Trinkkur und zu den Bädern, viele nach einer Operation oder im Alter, und bleiben mehrere Wochen im Kurhotel oder in den Pensionen.
 
 **Wie sie mit der Versorgung zusammenhängt.** Die Kur ist kein Krankenhaus, aber ein Teil der Gesundheit im Tal: Die Physiotherapeutinnen aus Krankenhaus und Praxen behandeln auch Kurgäste, und wer im Kurhotel krank wird, kommt ins Krankenhaus.

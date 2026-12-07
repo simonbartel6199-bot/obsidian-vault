@@ -16076,6 +16076,20 @@
   "art": "prosa"
  },
  {
+  "name": "Mirren Hargreaves",
+  "alter": 47,
+  "rolle": "Kurdirektorin",
+  "text": "in Klosterbrunn aufgewachsen; ihre Großmutter hat unter Gillian Talbot in der Trinkhalle das Wasser ausgeschenkt. Hat draußen Tourismus studiert, in einem Kurort am Meer gearbeitet und leitet die Kur seit acht Jahren. Hat die Kurkonzerte wieder an jedem Sonntag eingeführt und trinkt jeden Morgen als Erste ein Glas aus dem Brunnen im Brunnenhaus, „damit ich weiß, wovon ich rede“.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "8 · Die Kur an der Quelle",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "8 · Die Kur an der Quelle"
+  ],
+  "zeile": 192,
+  "art": "prosa"
+ },
+ {
   "name": "Anatolius O'Donnell",
   "alter": 63,
   "rolle": "Dompropst",

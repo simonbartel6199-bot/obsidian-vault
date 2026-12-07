@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1221,
+ "naechste": 1222,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -9684,8 +9684,9 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Mirren Hargreaves.md",
    "geburtsjahr": null,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Heute: Trinkkuren, Bäder und Konzerte; Kurdirektorin ist Mirren Hargreaves."
+   "status": "verwaist",
+   "rolle": "Heute: Trinkkuren, Bäder und Konzerte; Kurdirektorin ist Mirren Hargreaves.",
+   "verwaist_seit": "2026-12-07"
   },
   {
    "id": "FB-P-00969",
@@ -12213,6 +12214,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Leiterin des Hauses MacPhail"
+  },
+  {
+   "id": "FB-P-01221",
+   "seit": "2026-12-07",
+   "name": "Mirren Hargreaves",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Mirren Hargreaves.md",
+   "geburtsjahr": 1979,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kurdirektorin"
   }
  ],
  "weltjahr": 2026,
