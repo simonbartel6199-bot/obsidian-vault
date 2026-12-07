@@ -15,11 +15,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-26 Jahre · Brandmeisterin · Netze · Gruppenführerin. Seit 2016 dabei, 10 Jahre, mit 16 nach einem Tag der offenen Tür, Stufe 1, AL·EX 015 · Brandmeisterin, Motorkettensäge, Vorbeugender Brandschutz *(Entwurf)* · Kirchacker, Freiwillige Feuerwehr der Stadt, Stadtwerke
+26 Jahre · Brandmeisterin · Netze · Gruppenführerin. Seit 2016 dabei, 10 Jahre, mit 16 nach einem Tag der offenen Tür, Stufe 1, AL·EX 015 · Brandmeisterin, Motorkettensäge, Vorbeugender Brandschutz · Kirchacker, Freiwillige Feuerwehr der Stadt, Stadtwerke
 
 ## Stichworte
 - Gruppenführerin
-- Motorkettensäge, Vorbeugender Brandschutz *(Entwurf)*
+- Motorkettensäge, Vorbeugender Brandschutz
 - ja
 - Elektrikerin
 - Sehr groß und schlank, kantiges Gesicht mit hohen Wangenknochen, dunkelblonde Haare kurz geschnitten, an den Händen kleine Brandflecken vom Löten

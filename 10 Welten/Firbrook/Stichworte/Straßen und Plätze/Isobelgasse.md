@@ -30,7 +30,7 @@ hinter dem Rathaus von der Untertorstraße nach Westen, ca. 490 m
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#In den Gassen]]
 - [[Organisationsband_Feuerwehr]]
-  - [[Organisationsband_Feuerwehr#Abnahme des Weihnachtsmarkts (Entwurf: Begleitung durch Gruppenführer)]]
+  - [[Organisationsband_Feuerwehr#Abnahme des Weihnachtsmarkts]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Im Jahreslauf]]
 - [[Terminregister]]

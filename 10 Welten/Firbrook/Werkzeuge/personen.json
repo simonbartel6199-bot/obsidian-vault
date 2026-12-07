@@ -7608,7 +7608,7 @@
   "name": "Simon Bartel",
   "alter": 27,
   "rolle": "Brandmeister",
-  "text": "Gruppenführer · Truppführer · Maschinist, Vorbeugender Brandschutz *(Entwurf)* · *(offen)*",
+  "text": "Gruppenführer · Truppführer · Maschinist, Vorbeugender Brandschutz · *(offen)*",
   "band": "Organisationsband_Feuerwehr",
   "abschnitt": "Hauptwache · harter Kern",
   "kopf": [
@@ -7683,7 +7683,7 @@
   "name": "Maëlle Le Bihan",
   "alter": 26,
   "rolle": "Brandmeisterin",
-  "text": "Gruppenführerin · Motorkettensäge, Vorbeugender Brandschutz *(Entwurf)* · ja",
+  "text": "Gruppenführerin · Motorkettensäge, Vorbeugender Brandschutz · ja",
   "band": "Organisationsband_Feuerwehr",
   "abschnitt": "Hauptwache · harter Kern",
   "kopf": [
@@ -7728,7 +7728,7 @@
   "name": "Henrik Jacobsen",
   "alter": 27,
   "rolle": "Brandmeister",
-  "text": "Gruppenführer · Maschinist, Motorkettensäge, Drehleiter, Vorbeugender Brandschutz *(Entwurf)* · ja",
+  "text": "Gruppenführer · Maschinist, Motorkettensäge, Drehleiter, Vorbeugender Brandschutz · ja",
   "band": "Organisationsband_Feuerwehr",
   "abschnitt": "Hauptwache · harter Kern",
   "kopf": [
@@ -8718,7 +8718,7 @@
   "name": "Jannis Brodersen",
   "alter": 35,
   "rolle": "Brandmeister",
-  "text": "Gruppenführer · Maschinist, Motorkettensäge, Vorbeugender Brandschutz *(Entwurf)*",
+  "text": "Gruppenführer · Maschinist, Motorkettensäge, Vorbeugender Brandschutz",
   "band": "Organisationsband_Feuerwehr",
   "abschnitt": "Wache Nordwest · harter Kern",
   "kopf": [
@@ -13224,7 +13224,7 @@
  {
   "name": "Simon Bartel",
   "alter": 27,
-  "rolle": "Gruppenführer; Brandmeister, Truppführer, Maschinist, Vorbeugender Brandschutz *(Entwurf)*.",
+  "rolle": "Gruppenführer; Brandmeister, Truppführer, Maschinist, Vorbeugender Brandschutz.",
   "text": "Aussehen, Beruf, Wohnort, seit wann dabei, Stufe, Helm und Eigenheit *(offen)*.",
   "band": "Personenband_Feuerwehr",
   "abschnitt": "Gruppenführerinnen und Gruppenführer",
@@ -13299,7 +13299,7 @@
  {
   "name": "Maëlle Le Bihan",
   "alter": 26,
-  "rolle": "Gruppenführerin. Seit 2016 dabei, 10 Jahre, mit 16 nach einem Tag der offenen Tür, Stufe 1, AL·EX 015; Brandmeisterin, Motorkettensäge, Vorbeugender Brandschutz *(Entwurf)*.",
+  "rolle": "Gruppenführerin. Seit 2016 dabei, 10 Jahre, mit 16 nach einem Tag der offenen Tür, Stufe 1, AL·EX 015; Brandmeisterin, Motorkettensäge, Vorbeugender Brandschutz.",
   "text": "Sehr groß und schlank, kantiges Gesicht mit hohen Wangenknochen, dunkelblonde Haare kurz geschnitten, an den Händen kleine Brandflecken vom Löten. Elektrikerin bei den Stadtwerken, ledig, wohnt in Kirchacker. Hat beim Gruppenführerlehrgang jede Prüfung bestanden und sich auf dem Heimweg verfahren. Expertin der Wehr für Strom und Energie; leitet im Jahreslauf die Übungen an Leitungen und elektrischen Anlagen.",
   "band": "Personenband_Feuerwehr",
   "abschnitt": "Gruppenführerinnen und Gruppenführer",
@@ -13344,7 +13344,7 @@
  {
   "name": "Henrik Jacobsen",
   "alter": 27,
-  "rolle": "Gruppenführer. Seit 2011 dabei, 15 Jahre, Stufe 1, AL·EX 015; Brandmeister, Maschinist, Motorkettensäge, Drehleiter, Vorbeugender Brandschutz *(Entwurf)*.",
+  "rolle": "Gruppenführer. Seit 2011 dabei, 15 Jahre, Stufe 1, AL·EX 015; Brandmeister, Maschinist, Motorkettensäge, Drehleiter, Vorbeugender Brandschutz.",
   "text": "Mittelgroß und sehnig, offenes Gesicht mit hellen Augen, blonde Locken und ein kurzer, etwas rötlicher Bart. Zimmerer bei einem Betrieb in Kirchacker, lebt mit seiner Partnerin in Kirchacker. Pfeift bei der Arbeit, auch unter Atemschutz, wo es nur er selbst hört.",
   "band": "Personenband_Feuerwehr",
   "abschnitt": "Gruppenführerinnen und Gruppenführer",
@@ -14590,7 +14590,7 @@
  {
   "name": "Jannis Brodersen",
   "alter": 35,
-  "rolle": "Gruppenführer. Seit 2005 dabei, 21 Jahre, über die Jugendfeuerwehr, AL·EX 015; Brandmeister, Maschinist, Motorkettensäge, Vorbeugender Brandschutz *(Entwurf)*.",
+  "rolle": "Gruppenführer. Seit 2005 dabei, 21 Jahre, über die Jugendfeuerwehr, AL·EX 015; Brandmeister, Maschinist, Motorkettensäge, Vorbeugender Brandschutz.",
   "text": "Mittelgroß und breit, kantiges Gesicht mit Dreitagebart, dunkelblonde Haare kurz an den Seiten. Hausmeister des Pflegeheims in Klosterbrunn, verheiratet, drei Kinder, der älteste Sohn Fiete in der Jugendfeuerwehr, wohnt zwei Straßen vom Spritzenhaus. Fährt das LF von 1984 wie ein Familienauto und kennt jede Macke im Getriebe beim Namen.",
   "band": "Personenband_Feuerwehr",
   "abschnitt": "Harter Kern",

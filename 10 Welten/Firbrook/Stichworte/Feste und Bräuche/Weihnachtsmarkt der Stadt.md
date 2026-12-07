@@ -55,7 +55,7 @@ Weihnachtsmarkt der Stadt
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#Zusatzausbildungen]]
   - [[Organisationsband_Feuerwehr#Wiederkehrende Termine]]
-  - [[Organisationsband_Feuerwehr#Abnahme des Weihnachtsmarkts (Entwurf: Begleitung durch Gruppenführer)]]
+  - [[Organisationsband_Feuerwehr#Abnahme des Weihnachtsmarkts]]
   - [[Organisationsband_Feuerwehr#14 · Übungskalender]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Leitung]]

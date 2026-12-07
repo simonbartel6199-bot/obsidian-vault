@@ -33,7 +33,7 @@ einer der kleinen Plätze im Nordosten, zum Burghügel hin, nach Fürstin Lituma
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-19 · Volkshochschule · C]]
 - [[Organisationsband_Feuerwehr]]
-  - [[Organisationsband_Feuerwehr#Abnahme des Weihnachtsmarkts (Entwurf: Begleitung durch Gruppenführer)]]
+  - [[Organisationsband_Feuerwehr#Abnahme des Weihnachtsmarkts]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Im Jahreslauf]]
 - [[Terminregister]]

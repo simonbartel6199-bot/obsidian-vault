@@ -330,15 +330,15 @@ Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der We
 | Noa Petrović | 37 | Oberbrandmeisterin | Zugführerin | Motorkettensäge |  |  |
 | Linus Haddad | 34 | Oberbrandmeister | Zugführer | Maschinist, Motorkettensäge, Drehleiter | ja |  |
 | Céline Marchand | 46 | Oberbrandmeisterin | Zugführerin | Motorkettensäge |  |  |
-| Simon Bartel | 27 | Brandmeister | Gruppenführer · Truppführer | Maschinist, Vorbeugender Brandschutz *(Entwurf)* | *(offen)* | |
+| Simon Bartel | 27 | Brandmeister | Gruppenführer · Truppführer | Maschinist, Vorbeugender Brandschutz | *(offen)* | |
 | Aoife Murphy | 34 | Brandmeisterin | Gruppenführerin | Motorkettensäge | ja |  |
 | Tomás Herrera | 31 | Brandmeister | Gruppenführer | Maschinist, Motorkettensäge, Bootsführer |  | Lokführer, Wechselschicht |
 | Freya Nilsson | 28 | Brandmeisterin | Gruppenführerin | Motorkettensäge | ja |  |
 | Kwame Mensah | 38 | Brandmeister | Gruppenführer |  |  |  |
-| Maëlle Le Bihan | 26 | Brandmeisterin | Gruppenführerin | Motorkettensäge, Vorbeugender Brandschutz *(Entwurf)* | ja |  |
+| Maëlle Le Bihan | 26 | Brandmeisterin | Gruppenführerin | Motorkettensäge, Vorbeugender Brandschutz | ja |  |
 | Ruairi O'Sullivan | 41 | Brandmeister | Gruppenführer | Maschinist, Motorkettensäge |  |  |
 | Hana Tanaka | 30 | Brandmeisterin | Gruppenführerin |  | ja |  |
-| Henrik Jacobsen | 27 | Brandmeister | Gruppenführer | Maschinist, Motorkettensäge, Drehleiter, Vorbeugender Brandschutz *(Entwurf)* | ja |  |
+| Henrik Jacobsen | 27 | Brandmeister | Gruppenführer | Maschinist, Motorkettensäge, Drehleiter, Vorbeugender Brandschutz | ja |  |
 | Lucía Navarro | 33 | Brandmeisterin | Gruppenführerin | Motorkettensäge | ja |  |
 | Ilan Cohen | 44 | Hauptlöschmeister | Gerätewart · Truppführer | Maschinist, Motorkettensäge, Drehleiter | ja |  |
 | Svea Johansson-Berg | 36 | Oberlöschmeisterin | Gerätewartin · Truppführerin | Maschinistin, Motorkettensäge, Bootsführerin | ja |  |
@@ -414,7 +414,7 @@ Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der We
 | Marisol Ferreira-Costa | 38 | Brandmeisterin | Gruppenführerin | Maschinistin, Motorkettensäge |  |  |
 | Fergus MacGregor | 29 | Brandmeister | Gruppenführer | Motorkettensäge |  |  |
 | Kiana Saleh | 33 | Brandmeisterin | Gruppenführerin | Motorkettensäge |  |  |
-| Jannis Brodersen | 35 | Brandmeister | Gruppenführer | Maschinist, Motorkettensäge, Vorbeugender Brandschutz *(Entwurf)* |  |  |
+| Jannis Brodersen | 35 | Brandmeister | Gruppenführer | Maschinist, Motorkettensäge, Vorbeugender Brandschutz |  |  |
 | Yuki Sato | 26 | Hauptfeuerwehrfrau | Truppführerin | Motorkettensäge |  |  |
 
 ### Wache Nordwest · erweiterter Kern
@@ -811,7 +811,7 @@ Die Wehren von Glenhaven, Neelville und Candlewick sind **eigene Wehren** mit ei
 
 **Alle Brandsicherheitswachen stellt die Wehr** — an Rennstrecke, Arena, Stadion, Heizkraftwerk und bei Veranstaltungen in der Stadt; eine eigene Werk- oder Betriebsfeuerwehr gibt es nicht.
 
-### Abnahme des Weihnachtsmarkts *(Entwurf: Begleitung durch Gruppenführer)*
+### Abnahme des Weihnachtsmarkts
 
 **Der Weihnachtsmarkt bekommt keine Brandsicherheitswache, sondern eine Abnahme.** Am Tag vor der Eröffnung gehen die Wehrleitung, ein Gruppenführer mit der Ausbildung im vorbeugenden Brandschutz (Kapitel 7) und Amt 32 mit dem Veranstalter (Amt 80) über den Markt auf dem Hauptplatz, in Zunftgasse und Isobelgasse bis zum Litumaraplatz, danach über den Markt im Fahrerlager der Rennstrecke. Geprüft wird:
 
