@@ -4539,10 +4539,10 @@ _u, _v = _station(_sb[0], _sb[1] - _sb[0], 40, 18, "Talstation", "40 x 18 m, Erd
 _p0 = _sb[0] - _u * 20
 _GG(np.array([_p0 + _v * -6, _p0 + _v * 6, _p0 - _u * 8 + _v * 6, _p0 - _u * 8 + _v * -6]), P["acker"], "ST-46 Halle auf Rundholzstützen als Eingang zur Stadt (Dach)", 0.6, 0.4, "1.5 1")
 _GG(np.array([_sb[0] + _u * 5 + _v * 9, _sb[0] + _u * 8 + _v * 9, _sb[0] + _u * 8 + _v * 10.5, _sb[0] + _u * 5 + _v * 10.5]), P["fels"], "ST-46 Kamin aus Feldstein", 1.0, 0.3)
-# Bergrettungswache der Bergwacht neben der Talstation, Ategnatastraße 39 (Entwurf): 30 x 14 m, Feldstein und Rundholz wie die Talstation, Vorplatz zur Zufahrt
+# Bergrettungswache der Bergwacht neben der Talstation, Ategnatastraße 39: 30 x 14 m, Feldstein und Rundholz wie die Talstation, Vorplatz zur Zufahrt
 _bw = _sb[0] - _u * 30 + _v * 32
 _GG(np.array([_sb[0] + _u * a_ + _v * b_ for a_, b_ in ((-46, 9), (-14, 9), (-14, 25), (-46, 25))]), P["weg"], "Bergrettungswache: Vorplatz und Zufahrt (32 x 16 m)", 0.8, 0.3)
-_GG(np.array([_bw + _u * a_ + _v * b_ for a_, b_ in ((-15, -7), (15, -7), (15, 7), (-15, 7))]), P["fels"], "Bergrettungswache 30 x 14 m: Fahrzeughalle mit vier Toren zum Vorplatz, Erdgeschoss aus Feldstein, Obergeschoss aus Rundholz, Satteldach 45 Grad mit Zedernschindeln (Entwurf)", 1.0, 0.6)
+_GG(np.array([_bw + _u * a_ + _v * b_ for a_, b_ in ((-15, -7), (15, -7), (15, 7), (-15, 7))]), P["fels"], "Bergrettungswache 30 x 14 m: Fahrzeughalle mit vier Toren zum Vorplatz, Erdgeschoss aus Feldstein, Obergeschoss aus Rundholz, Satteldach 45 Grad mit Zedernschindeln", 1.0, 0.6)
 txt(_bw[0], _bw[1] + 3, "Bergwacht", 6, P["schrift"])
 _u, _v = _station(_sb[1], _sb[2] - _sb[1], 30, 15, "Mittelstation", "30 x 15 m, wie die Talstation, kleiner", P["fels"])
 _m0 = _sb[1]
