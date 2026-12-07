@@ -429,7 +429,7 @@ Im Vorraum der Wache hängt eine kleine Glocke aus dem Hospiz am Salzpass, 1952 
 
 ---
 
-## 11 · Kultur und Traditionen *(Entwurf)*
+## 11 · Kultur und Traditionen
 
 > **Zuschnitt.** Die Bergwacht lebt von dem, was die Älteren weitergeben: die Regel aus dem Hospiz, die Glocke, die Namen auf der Tafel. Nach außen zeigt sie sich einmal im Jahr mit Feuer am Berg.
 
@@ -445,7 +445,7 @@ Wer alle fünf Prüfungen bestanden hat, wird bei der Jahresversammlung im Novem
 
 | Wann | Was |
 |---|---|
-| **Letzter Sonntag im Januar** | Gedenken an den Lawinenwinter 1951 an der Tafel in der Wache; die Namen der Toten werden vorgelesen, danach geht die Bergwacht zur Sturmkappenhütte |
+| **Letzter Sonntag im Januar** | Gedenken an den Lawinenwinter 1951 in der Wache; die Namen der Retter von 1951 werden vorgelesen, danach geht die Bergwacht zur Sturmkappenhütte |
 | **Jahrestag 1994** | Die Bergwacht steht mit den Angehörigen und der Seilbahn an der Tafel an der Talstation; die Seilbahn fährt an diesem Tag erst nach der Stille |
 | **Nach einem Tod im Einsatzgebiet** | die Glocke (Kapitel 10) |
 
@@ -459,4 +459,4 @@ Am letzten Samstag im März fährt die Bergwacht zum Ende der Skisaison nach der
 
 ### Umgangston
 
-Man duzt sich vom ersten Tag an. Am Funk heißt jeder nach seinem Rufnamen, in der Wache nach seinem Vornamen. Wer zum ersten Mal einen Patienten allein versorgt hat, bekommt von der Mannschaft einen Becher mit seinem Namen; er hängt in der Küche der Wache.
+Man duzt sich vom ersten Tag an. Am Funk heißt jeder nach seinem Rufnamen, in der Wache nach seinem Vornamen. Wer zum ersten Mal einen Patienten allein versorgt hat, bekommt von der Mannschaft einen Karabiner mit seinem Namen; er trägt ihn von da an am Gurt.
