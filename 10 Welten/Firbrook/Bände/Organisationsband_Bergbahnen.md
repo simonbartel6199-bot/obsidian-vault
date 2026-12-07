@@ -314,3 +314,25 @@
 | **Der Aufenthaltsraum** | im ersten Stock der Talstation, mit Ofen, Tee und dem Fenster zum Berg |
 
 > **Was das bedeutet:** An den Bergbahnen muss niemand den Wind allein verantworten: Wer stoppt, wird nicht gefragt warum.
+
+---
+
+## 11 · Kultur und Traditionen
+
+> **Zuschnitt.** Die Bergbahnen haben wenige Bräuche, aber jeder hängt an der Bahn selbst: an der ersten Kabine, am ersten Schnee und an einem Tag im Januar.
+
+**Die erste Kabine.** Jeden Morgen fährt Orlaith Noonan die erste Kabine selbst, wie Friedrich Lindemann 1938 (Themenband Nahverkehr). Wer neu als Kabinenbegleiter anfängt, fährt seine erste Fahrt mit Bedwyr Rolland in der Kabine Friedrich.
+
+**Der 16. Januar.** Um neun stehen alle, die Dienst haben, mit der Bergwacht und den Angehörigen an der Tafel in der Talstation. Nach der Stille fährt die Kabine Colm als erste, leer und mit Licht, bis zur Mittelstation und zurück; erst dann fahren Gäste (Organisationsband Bergwacht).
+
+**Der erste Schnee.** Wenn im Winter zum ersten Mal genug Schnee liegt, fährt der Pistenchef die erste Raupe selbst und schreibt die erste Zeile des Winters in ein Heft, wie Glen Jacobs; das Heft kommt im Frühjahr zu den anderen in die Garage.
+
+**Die Weihnachtsfeier.** Am letzten Sternfahrtabend vor Weihnachten fährt nach Betriebsschluss eine Kabine mit allen Bergbahnern zur Mittelstation; dort gibt es Glühwein auf der Veranda, und die Saisonkräfte bekommen ihren Anstecker.
+
+**Der Anstecker.** Wer einen Winter an den Bergbahnen war, bekommt einen Anstecker in Form einer Kabine, rot mit cremefarbenem Band; nach drei Wintern einen mit dem eigenen Namen auf der Rückseite.
+
+**Das Saisonende.** Am Ostermontag fahren nach der letzten Talfahrt alle, die Dienst hatten, gemeinsam mit der letzten Kabine hinunter; unten schreibt Noonan die Zahl der Fahrten des Winters an die Tafel im Aufenthaltsraum.
+
+**Wie man miteinander redet.** Man duzt sich, vom Lehrling bis zur Betriebsleiterin; über Funk heißt die Bahn nur „die Bahn“, die Kabinen bei ihrem Namen.
+
+> **Was das bedeutet:** Wer an den Bergbahnen arbeitet, gehört zu einer kleinen Familie, die jeden Tag dasselbe tut und es nie für selbstverständlich hält.

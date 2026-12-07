@@ -20,6 +20,7 @@ Sternfahrt der Seilbahn: Kabinen mit Kerzenlicht und Stern, abends bis 21 Uhr
 - Ausrichter: Verkehrsbetriebe
 - Steht bei den Revisionen im April und November jeden Tag in den Stützen und hat für die Sternfahrt die Laternen mit LED-Kerzen für jede Station gebaut.
 - Freitags und samstags fährt die Bahn bis 21 Uhr zur Sternfahrt; die Spätschicht übernimmt Yolanda Bergeron, die Raupen fahren danach.
+- Am letzten Sternfahrtabend vor Weihnachten fährt nach Betriebsschluss eine Kabine mit allen Bergbahnern zur Mittelstation; dort gibt es Glühwein auf der Veranda, und die Saisonkräfte bekommen ihren Anstecker.
 - An den Abenden fährt die Sternfahrt: Die Kabinen sind innen nur von LED-Kerzen in Laternen  beleuchtet, außen hängt an jeder ein Stern.
 
 ## Verbunden mit
@@ -31,5 +32,6 @@ Sternfahrt der Seilbahn: Kabinen mit Kerzenlicht und Stern, abends bis 21 Uhr
 - [[Organisationsband_Bergbahnen]]
   - [[Organisationsband_Bergbahnen#6 · Personal]]
   - [[Organisationsband_Bergbahnen#9 · Abläufe]]
+  - [[Organisationsband_Bergbahnen#11 · Kultur und Traditionen]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#6 · Die Seilbahn]]

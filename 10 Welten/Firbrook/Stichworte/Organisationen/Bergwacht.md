@@ -88,6 +88,7 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Organisationsband_Bergbahnen#8 · Nachwuchs]]
   - [[Organisationsband_Bergbahnen#9 · Abläufe]]
   - [[Organisationsband_Bergbahnen#10 · Belastung und Nachsorge]]
+  - [[Organisationsband_Bergbahnen#11 · Kultur und Traditionen]]
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Bergwacht#2 · Geschichte]]

@@ -446,7 +446,7 @@ Wer alle fünf Prüfungen bestanden hat, wird bei der Jahresversammlung im Novem
 | Wann | Was |
 |---|---|
 | **Letzter Sonntag im Januar** | Gedenken an den Lawinenwinter 1951 in der Wache; die Namen der Retter von 1951 werden vorgelesen, danach geht die Bergwacht zur Sturmkappenhütte |
-| **16. Januar** | Die Bergwacht steht mit den Angehörigen und der Seilbahn an der Tafel an der Talstation; die Seilbahn fährt an diesem Tag erst nach der Stille |
+| **16. Januar** | Die Bergwacht steht mit den Angehörigen und der Seilbahn an der Tafel an der Talstation; die Seilbahn fährt an diesem Tag erst nach der Stille, zuerst die Kabine Colm leer bis zur Mittelstation und zurück *(Entwurf)* |
 | **Nach einem Tod im Einsatzgebiet** | die Glocke (Kapitel 10) |
 
 ### Weihnachtsfeier
