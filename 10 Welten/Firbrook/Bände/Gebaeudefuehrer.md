@@ -2771,7 +2771,7 @@ Ein Rundtempel von Ø **8 m** auf **drei** Stufen, mit **acht** ionischen Säule
 
 ### ST-34 · Burg · **G**
 
-*Bauwerksbuch: `Bauwerksbuch_Burg.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt ST-34, 1 Einheit = 1 m; Lageplan `Plaene/Burg/Plaene/Burg_Lageplan.svg`; Detailpläne `Plaene/Burg/Plaene/Burg_Detail_01` bis `_21` (21 Pläne, 1 : 50)* *(Entwurf)*
+*Bauwerksbuch: `Bauwerksbuch_Burg.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt ST-34, 1 Einheit = 1 m; Lageplan `Plaene/Burg/Plaene/Burg_Lageplan.svg`; Detailpläne `Plaene/Burg/Plaene/Burg_Detail_01` bis `_21` (21 Pläne, 1 : 50)*
 
 **Adresse:** Burgweg 2
 
@@ -3396,7 +3396,7 @@ Die kleine Halle hat ein Becken von **12,5 × 8 m** mit wärmerem Wasser, ein fl
 
 ### ST-42 · Feuerwache · **G**
 
-*Dienstgebäudebuch: `Bände/Dienstgebaeudebuch_Feuerwache.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt Ost, 1 Einheit = 1 m; Detailpläne (offen)*
+*Dienstgebäudebuch: `Bände/Dienstgebaeudebuch_Feuerwache.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt Ost, 1 Einheit = 1 m; die Räume sind im Dienstgebäudebuch beschrieben, Detailpläne nicht nötig* *(Entwurf)*
 
 **Adresse:** Aubry-Ring 337
 
@@ -3632,7 +3632,7 @@ Fahrzeuge, Rufnamen und Abrollbehälter stehen im Fuhrparkdokument und im Organi
 
 ### ST-44 · Rennstrecke mit ihren Bauten · **G**
 
-*Bauwerksbuch: `Bauwerksbuch_Rennstrecke.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt ST-44, 1 Einheit = 1 m; Detailpläne `Plaene/Rennstrecke/Plaene/Rennstrecke_Detail_01` bis `_06` (6 Pläne)* *(Entwurf)*
+*Bauwerksbuch: `Bauwerksbuch_Rennstrecke.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt ST-44, 1 Einheit = 1 m; Detailpläne `Plaene/Rennstrecke/Plaene/Rennstrecke_Detail_01` bis `_06` (6 Pläne)*
 
 **Adresse:** Isabeaustraße 58
 
@@ -4467,7 +4467,23 @@ An der Main Street ist etwa die Hälfte Holzhäuser, meist die schmaleren; die b
 
 *Plausibilität: Ein Holzhaus von 7,5 m bei 35° hat einen Giebel von ca. 2,6 m, die Scheinfassade muss also mindestens 2,6 m über die Traufe reichen; bei 10 m Breite sind es ca. 3,5 m. Wegen des Schnees auf rund 1.530 m tragen alle Dächer Schneefanggitter, und die Rinnen hinter den Scheinfassaden sind beheizt.*
 
-**Holzhäuser.** Stülpschalung aus Holz, kräftig gestrichen in Himbeerrot, Türkis, Senfgelb, Lavendel, Moosgrün, Himmelblau oder Lachsrosa. Ecken, Fenster und Gesimse sind abgesetzt, meist in Weiß oder Creme. Die Scheinfassade verdeckt den Giebel und endet in einem Gesims auf geschnitzten Konsolen, oft mit Giebelaufsatz, Rundbogen oder Stufen; darin in großen Lettern der Name des Hauses und das Gründungsjahr *(offen)*. Im Obergeschoss Erkerfenster mit drei Seiten, an Giebeln und Vordächern Laubsägearbeiten mit Sternen, Rauten und Tannenbäumen. Zwischen den Holzhäusern Brandwände aus Backstein, über das Dach hinausgeführt.
+**Holzhäuser.** Stülpschalung aus Holz, kräftig gestrichen in Himbeerrot, Türkis, Senfgelb, Lavendel, Moosgrün, Himmelblau oder Lachsrosa. Ecken, Fenster und Gesimse sind abgesetzt, meist in Weiß oder Creme. Die Scheinfassade verdeckt den Giebel und endet in einem Gesims auf geschnitzten Konsolen, oft mit Giebelaufsatz, Rundbogen oder Stufen; darin in großen Lettern der Name des Hauses und das Gründungsjahr *(Entwurf)*:
+
+| Name an der Scheinfassade | Heute |
+|---|---|
+| MACEACHERN BROS. 1878 | Schreinerei Rowlands |
+| SILVER LODE 1879 | Mineralienladen |
+| ASSAY OFFICE 1880 | Wohnhaus |
+| LANTERN HALL 1881 | Gemeindesaal |
+| MINER'S REST 1882 | Wohnhaus mit Ferienwohnung |
+| McNAB & SONS 1883 | Schmiede Strachan |
+| THE CANDLE SHOP 1884 | Schnitzerei Pugh |
+| BARBER & BATH 1885 | Wohnhaus |
+| LAKE VIEW 1886 | Ferienwohnungen |
+| GOLDEN PICK 1888 | Wohnhaus |
+| HARDWARE & FEED 1890 | Lager des General Store |
+| BLUEBELL 1892 | Wohnhaus |
+| LAST LIGHT 1895 | Wohnhaus am Ende der Main Street | Im Obergeschoss Erkerfenster mit drei Seiten, an Giebeln und Vordächern Laubsägearbeiten mit Sternen, Rauten und Tannenbäumen. Zwischen den Holzhäusern Brandwände aus Backstein, über das Dach hinausgeführt.
 
 **Backsteinhäuser.** Roter, gelber und ockerfarbener Backstein, ein Teil gestrichen in Cremeweiß, Salbeigrün oder Terrakotta. Pilaster, Friese aus vorkragenden Ziegeln, Zahnschnitt und Rautenmuster unter dem Gesims; Fensterbänke und Ecksteine aus hellem Kalkstein. Hohe Schiebefenster mit einer großen Scheibe oben und unten, unter Segmentbögen oder Verdachungen auf Konsolen. In der Attika eine Tafel mit Namen und Jahr, an manchen Häusern ein gusseiserner Aufsatz mit Kugeln.
 
