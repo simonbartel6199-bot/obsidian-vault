@@ -1,4 +1,4 @@
-# Organisationsband Polizeiinspektion Firbrook *(Entwurf)*
+# Organisationsband Polizeiinspektion Firbrook
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -623,7 +623,7 @@ Seit 2009 trägt die Polizei im Tal Blau; davor fuhr sie in Grün und Beige. Auf
 
 ---
 
-## 13 · Verhältnis zu anderen Organisationen *(Entwurf)*
+## 13 · Verhältnis zu anderen Organisationen
 
 > **Zuschnitt.** Die Polizei ist die einzige Behörde des Landes mit eigenem Haus im Tal. Sie arbeitet mit allen, die im Tal Dienst tun, und braucht für fast jeden Schritt nach außen das Präsidium, das Gericht oder die Staatsanwaltschaft jenseits der Pässe.
 
