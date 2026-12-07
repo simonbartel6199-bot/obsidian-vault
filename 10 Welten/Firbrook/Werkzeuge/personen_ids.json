@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1238,
+ "naechste": 1240,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -12013,7 +12013,7 @@
    "geburtsjahr": 1969,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Einsatzkraft"
+   "rolle": "Stellvertreter des technischen Betriebsleiters; Einsatzkraft"
   },
   {
    "id": "FB-P-01201",
@@ -12123,7 +12123,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Einsatzleiter"
+   "rolle": "technischer Betriebsleiter; Einsatzleiter"
   },
   {
    "id": "FB-P-01212",
@@ -12384,6 +12384,26 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Zentrale Notaufnahme"
+  },
+  {
+   "id": "FB-P-01238",
+   "seit": "2026-12-07",
+   "name": "Fabricio McGill",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Fabricio McGill.md",
+   "geburtsjahr": 1974,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Pistenchef"
+  },
+  {
+   "id": "FB-P-01239",
+   "seit": "2026-12-07",
+   "name": "Dalia Skene",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Dalia Skene.md",
+   "geburtsjahr": 1981,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Leiterin Kasse und Verwaltung"
   }
  ],
  "weltjahr": 2026,

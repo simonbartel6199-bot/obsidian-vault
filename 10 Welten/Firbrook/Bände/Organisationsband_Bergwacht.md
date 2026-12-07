@@ -269,7 +269,7 @@ Digitalfunk in allen Fahrzeugen und Handfunkgeräte für jede Einsatzkraft. Lawi
 | **Efraim Chiasson** | 41 | Drohne | Pistenraupenfahrer der Seilbahn; kennt das Skigebiet bei jedem Licht |
 | **Cedric John** | 38 | Einsatzkraft | Elektriker; fand 2019 den Verschütteten nach zwölf Minuten |
 | **Fynn O'Neill** | 41 | Einsatzkraft | Maurer aus Glenhaven; seit der Mure 2013 geht er bei jedem Einsatz im Kessel als Erster mit |
-| **Marc Michalski** | 54 | Einsatzleiter | technischer Leiter der Seilbahn; führt bei der Bergung aus der Bahn |
+| **Marc Michalski** | 54 | Einsatzleiter | technischer Betriebsleiter der Bergbahnen *(Entwurf)*; führt bei der Bergung aus der Bahn |
 | **Bernardo Sutherland** | 60 | Einsatzleiter | betreibt die Skischule an der Talstation; der ruhigste Funk im Tal |
 | **Virginie Archambault** | 43 | Ärztin | Allgemeinärztin mit eigener Praxis; macht den Wachdienst an Winterwochenenden |
 | **Mackenzie Ekholm** | 18 | Anwärter | Lehrling an der Seilbahn; kam aus der Jugend |

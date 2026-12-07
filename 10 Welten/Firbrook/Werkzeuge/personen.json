@@ -6734,6 +6734,62 @@
   "art": "prosa"
  },
  {
+  "name": "Marc Michalski",
+  "alter": 54,
+  "rolle": "technischer Betriebsleiter",
+  "text": "leitet als Einsatzleiter der Bergwacht auch die Bergung aus der Bahn (Organisationsband Bergwacht). Unterschreibt jeden Morgen das Betriebsbuch, bevor die erste Kabine fährt.",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "3 · Struktur",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "3 · Struktur"
+  ],
+  "zeile": 94,
+  "art": "prosa"
+ },
+ {
+  "name": "Fiachra McEwan",
+  "alter": 57,
+  "rolle": "Stellvertreter des technischen Betriebsleiters",
+  "text": "Seilbahntechniker, der 1994 nachts über das Seil zur Kabine stieg (Kapitel 2). Spricht nicht darüber; prüft jedes Seil selbst.",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "3 · Struktur",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "3 · Struktur"
+  ],
+  "zeile": 96,
+  "art": "prosa"
+ },
+ {
+  "name": "Fabricio McGill",
+  "alter": 52,
+  "rolle": "Pistenchef",
+  "text": "Sohn eines Italieners, der in den 1960er-Jahren zum Tunnelbau ins Tal kam und blieb, und einer Mutter aus Neelville. Fing mit 19 als Raupenfahrer unter Glen Jacobs an und führt dessen Hefte weiter, heute am Tablet, ein Heft legt er trotzdem jeden Winter in die Garage. Spricht sich jeden Morgen um sechs mit dem Lawinendienst ab, bevor eine Piste aufgeht. „Ich mache den Berg glatt, und er macht ihn mir in der Nacht wieder krumm.“",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "3 · Struktur",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "3 · Struktur"
+  ],
+  "zeile": 98,
+  "art": "prosa"
+ },
+ {
+  "name": "Dalia Skene",
+  "alter": 45,
+  "rolle": "Leiterin Kasse und Verwaltung",
+  "text": "aus Glenhaven, gelernte Bankkauffrau, seit 2012 bei den Verkehrsbetrieben. Sitzt im Winter selbst an der Kasse der Talstation, wenn die Schlange bis auf die Straße reicht, und kennt die Saisonkarteninhaber am Gesicht. Plant die Saisonkräfte so, dass Studierende aus dem Tal zuerst drankommen.",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "3 · Struktur",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "3 · Struktur"
+  ],
+  "zeile": 100,
+  "art": "prosa"
+ },
+ {
   "name": "Tristram Chisholm",
   "alter": 48,
   "rolle": "Leitung",
@@ -7080,7 +7136,7 @@
   "name": "Marc Michalski",
   "alter": 54,
   "rolle": "Einsatzleiter",
-  "text": "technischer Leiter der Seilbahn; führt bei der Bergung aus der Bahn",
+  "text": "technischer Betriebsleiter der Bergbahnen *(Entwurf)*; führt bei der Bergung aus der Bahn",
   "band": "Organisationsband_Bergwacht",
   "abschnitt": "Benannte Personen",
   "kopf": [

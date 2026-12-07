@@ -74,3 +74,31 @@
 **2019 · Ein Betrieb.** Die Verkehrsbetriebe legen Seilbahn, Lifte und Pisten zum Zweig **Bergbahnen** zusammen; **Orlaith Noonan** übernimmt die Leitung.
 
 > **Was das bedeutet:** Jede Zeit hat den Bergbahnen etwas gelassen: Lindemann die Bahn, McQueen das erste Seil, Jacobs die Hefte, McNeil die Lifte, der Nationalpark die Grenze und 1994 die Regel, dass bei Sturm nichts fährt.
+
+---
+
+## 3 · Struktur
+
+> **Zuschnitt.** Die Bergbahnen sind klein genug, dass jeder jeden kennt, aber sie fahren Menschen über Abgründe: Deshalb gibt es neben der Leitung des Zweigs einen technischen Betriebsleiter, den das Gesetz verlangt und die Aufsicht bestätigt. Darunter stehen fünf Bereiche.
+
+| Bereich | Leitung | Aufgaben | Leute |
+|---|---|---|---|
+| **Betriebsleitung** | **Orlaith Noonan** | führt die Bergbahnen; Haushalt, Saisonplanung, Verträge; gegenüber Geschäftsführung der FVB und Stadt | – |
+| **Technischer Betriebsleiter** | **Marc Michalski**; Stellvertreter **Fiachra McEwan** | nach dem Landesseilbahngesetz bestellt und von der Aufsicht beim Landesbetrieb Mobilität bestätigt; verantwortlich für die Sicherheit von Bahn und Liften; gibt jeden Morgen frei, entscheidet bei Sturm, führt die Revisionen | – |
+| **Seilbahn** | Noonan; im Alltag eine Schichtführung je Tag | Kabinenbegleiter, Maschinisten, Tal-, Mittel- und Bergstation | rund **20** |
+| **Lifte** | **Fleur Owen** | Sessellifte Nordalm und Südalm, Schlepplift Mittelstation, Übungslift; Liftpersonal | rund **4**, im Winter **12** mehr |
+| **Pisten** | **Fabricio McGill** | Pistenraupen, Pistenpflege, Markierung, Rodelweg; Absprache mit dem Lawinendienst des Bauhofs und mit der Bergwacht | rund **3**, im Winter **5** mehr |
+| **Werkstatt** | unter Michalski | Mechanik, Elektrik, Seil, Raupen und Fahrzeuge | rund **4** |
+| **Kasse und Verwaltung** | **Dalia Skene** | Kassen an Tal- und Mittelstation, Skipässe, Saisonkarten, Personal und Abrechnung mit der FVB | rund **4**, im Winter **8** mehr |
+
+**Marc Michalski (54), technischer Betriebsleiter** — leitet als Einsatzleiter der Bergwacht auch die Bergung aus der Bahn (Organisationsband Bergwacht). Unterschreibt jeden Morgen das Betriebsbuch, bevor die erste Kabine fährt.
+
+**Fiachra McEwan (57), Stellvertreter des technischen Betriebsleiters** — Seilbahntechniker, der 1994 nachts über das Seil zur Kabine stieg (Kapitel 2). Spricht nicht darüber; prüft jedes Seil selbst.
+
+**Fabricio McGill (52), Pistenchef** — Sohn eines Italieners, der in den 1960er-Jahren zum Tunnelbau ins Tal kam und blieb, und einer Mutter aus Neelville. Fing mit 19 als Raupenfahrer unter Glen Jacobs an und führt dessen Hefte weiter, heute am Tablet, ein Heft legt er trotzdem jeden Winter in die Garage. Spricht sich jeden Morgen um sechs mit dem Lawinendienst ab, bevor eine Piste aufgeht. „Ich mache den Berg glatt, und er macht ihn mir in der Nacht wieder krumm.“
+
+**Dalia Skene (45), Leiterin Kasse und Verwaltung** — aus Glenhaven, gelernte Bankkauffrau, seit 2012 bei den Verkehrsbetrieben. Sitzt im Winter selbst an der Kasse der Talstation, wenn die Schlange bis auf die Straße reicht, und kennt die Saisonkarteninhaber am Gesicht. Plant die Saisonkräfte so, dass Studierende aus dem Tal zuerst drankommen.
+
+**Wie entschieden wird.** Ob gefahren wird, entscheidet allein der technische Betriebsleiter oder sein Stellvertreter; ob eine Piste aufgeht, der Pistenchef nach dem Lawinendienst; alles Übrige die Betriebsleitung. Jeden Morgen um halb acht stehen Michalski, Owen, McGill und die Schichtführung der Seilbahn in der Talstation zusammen, im Winter auch jemand von der Bergwacht.
+
+> **Was das bedeutet:** Über das Fahren entscheidet an den Bergbahnen nicht, wer das Geld rechnet, sondern wer das Seil kennt.

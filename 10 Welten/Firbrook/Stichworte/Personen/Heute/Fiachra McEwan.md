@@ -6,8 +6,8 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01200"]
 alter: 57
 viertel: []
-organisation: ["[[Bergwacht]]"]
-quelle: ["Organisationsband_Bergwacht"]
+organisation: ["[[Firbrooker Verkehrsbetriebe]]", "[[Bergwacht]]"]
+quelle: ["Organisationsband_Bergbahnen", "Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Fiachra McEwan
@@ -15,13 +15,16 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-57 Jahre · Einsatzkraft · Bergwacht
+57 Jahre · Stellvertreter des technischen Betriebsleiters · Einsatzkraft · Firbrooker Verkehrsbetriebe, Bergwacht
 
 ## Stichworte
+- Seilbahntechniker, der 1994 nachts über das Seil zur Kabine stieg (Kapitel 2)
+- Spricht nicht darüber; prüft jedes Seil selbst
 - Seilbahntechniker; 1994 nachts über das Seil zur Kabine; spricht nicht darüber
 
 ## Verbunden mit
-- [[Bergwacht]]
+- [[Firbrooker Verkehrsbetriebe]] · [[Bergwacht]]
 
 ## Fundstellen
+- [[Organisationsband_Bergbahnen#3 · Struktur]]
 - [[Organisationsband_Bergwacht#Benannte Personen]]

@@ -6,8 +6,8 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01211"]
 alter: 54
 viertel: []
-organisation: ["[[Bergwacht]]"]
-quelle: ["Organisationsband_Bergwacht"]
+organisation: ["[[Firbrooker Verkehrsbetriebe]]", "[[Bergwacht]]"]
+quelle: ["Organisationsband_Bergbahnen", "Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Marc Michalski
@@ -15,13 +15,16 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-54 Jahre · Einsatzleiter · Bergwacht
+54 Jahre · technischer Betriebsleiter · Einsatzleiter · Firbrooker Verkehrsbetriebe, Bergwacht
 
 ## Stichworte
-- technischer Leiter der Seilbahn; führt bei der Bergung aus der Bahn
+- leitet als Einsatzleiter der Bergwacht auch die Bergung aus der Bahn (Organisationsband Bergwacht)
+- Unterschreibt jeden Morgen das Betriebsbuch, bevor die erste Kabine fährt
+- technischer Betriebsleiter der Bergbahnen *(Entwurf)*; führt bei der Bergung aus der Bahn
 
 ## Verbunden mit
-- [[Bergwacht]]
+- [[Firbrooker Verkehrsbetriebe]] · [[Bergwacht]]
 
 ## Fundstellen
+- [[Organisationsband_Bergbahnen#3 · Struktur]]
 - [[Organisationsband_Bergwacht#Benannte Personen]]

@@ -1,0 +1,29 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01239
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01239"]
+alter: 45
+viertel: []
+organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
+quelle: ["Organisationsband_Bergbahnen"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Dalia Skene
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+45 Jahre · Leiterin Kasse und Verwaltung · Firbrooker Verkehrsbetriebe
+
+## Stichworte
+- aus Glenhaven, gelernte Bankkauffrau, seit 2012 bei den Verkehrsbetrieben
+- Sitzt im Winter selbst an der Kasse der Talstation, wenn die Schlange bis auf die Straße reicht, und kennt die Saisonkarteninhaber am Gesicht
+- Plant die Saisonkräfte so, dass Studierende aus dem Tal zuerst drankommen
+
+## Verbunden mit
+- [[Firbrooker Verkehrsbetriebe]] · [[Glenhaven]]
+
+## Fundstellen
+- [[Organisationsband_Bergbahnen#3 · Struktur]]

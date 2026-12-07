@@ -80,6 +80,7 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Organisationsband_Bergbahnen#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Bergbahnen#Die Lifte (1949–1983)]]
   - [[Organisationsband_Bergbahnen#Das Unglück (1994–1996)]]
+  - [[Organisationsband_Bergbahnen#3 · Struktur]]
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Bergwacht#2 · Geschichte]]
