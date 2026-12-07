@@ -42,3 +42,4 @@ die Straße an der Nord- und Westseite des Krankenhauses
   - [[Themenband_Bildung#4 · Berufliche Bildung]]
 - [[Themenband_Gesundheitsversorgung]]
   - [[Themenband_Gesundheitsversorgung#1 · Überblick]]
+  - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

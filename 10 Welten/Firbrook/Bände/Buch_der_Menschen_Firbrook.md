@@ -605,7 +605,7 @@ Kirkby kocht mittags bei Lennox und studiert bei Gelium, die im Klostercafé ihr
 
 **Bethany Crowther (46), Lehrerin an der Grundschule Klosterbrunn** — wohnt im Cottage ihres Urgroßvaters Wilfred, das 1927 bis zum Fensterbrett im Wasser stand, und zeigt jeder dritten Klasse die Marke an ihrer Hauswand. Hat dieselbe Marke an jedes Nachbarhaus nachgezogen, als die Farbe verblasste.
 
-**Megan Bramwell (39), Stationsleiterin im Bettenhaus** — führt die Station, die den Namen der Nuala trägt, und kennt die Geschichte von der Pest so gut, dass sie sie den neuen Schülerinnen jedes Jahr erzählt. Wohnt mit ihrer Tochter in einem Cottage gleich hinter dem Krankenhaus.
+**Megan Bramwell (39), Bereichsleitung Frauenheilkunde und Geburtshilfe** — führt die Station, die den Namen der Nuala trägt, und kennt die Geschichte von der Pest so gut, dass sie sie den neuen Schülerinnen jedes Jahr erzählt. Wohnt mit ihrer Tochter in einem Cottage gleich hinter dem Krankenhaus.
 
 **Hannah Sutherland (36), Apotheke am Park** — hat die Nachtdienste von halb Klosterbrunn im Kopf und mischt noch Salben mit Steinöl nach einem Rezept aus der Neustadt. Gibt nachts durch die Klappe nicht nur Tabletten heraus, sondern auch, wenn nötig, eine Tasse Tee.
 

@@ -4081,7 +4081,7 @@
  {
   "name": "Megan Bramwell",
   "alter": 39,
-  "rolle": "Stationsleiterin im Bettenhaus",
+  "rolle": "Bereichsleitung Frauenheilkunde und Geburtshilfe",
   "text": "führt die Station, die den Namen der Nuala trägt, und kennt die Geschichte von der Pest so gut, dass sie sie den neuen Schülerinnen jedes Jahr erzählt. Wohnt mit ihrer Tochter in einem Cottage gleich hinter dem Krankenhaus.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Krankenhaus und Mönchsufer",
@@ -15834,6 +15834,146 @@
   ],
   "zeile": 218,
   "art": "prosa"
+ },
+ {
+  "name": "Yasmin Duncan",
+  "alter": 54,
+  "rolle": "Geschäftsführerin der Klinikum Firbrook gGmbH",
+  "text": ": Sie ist im Tal geboren, hat draußen Betriebswirtschaft studiert und ein Haus in der großen Stadt saniert. Vor zwölf Jahren kam sie zurück, als der Rat über einen privaten Käufer für das Krankenhaus stritt. Sie überzeugte ihn, das Haus städtisch zu lassen, und rechnet seitdem jedes Jahr vor, dass es sich trägt. Ihr Büro hat sie im Sitzungssaal mit der Vertäfelung. Jeden Freitag geht sie einmal durch alle Pavillons und fragt auf jeder Station, was fehlt.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "2 · Das Krankenhaus",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "2 · Das Krankenhaus"
+  ],
+  "zeile": 65,
+  "art": "prosa"
+ },
+ {
+  "name": "Dr. Patrice McNamara",
+  "alter": 57,
+  "rolle": "Ärztlicher Direktor, Chefarzt der Inneren Medizin",
+  "text": ": Er ist der Sohn einer Hebamme des Hauses und selbst auf der Station Nuala geboren. Seit dreißig Jahren arbeitet er im Krankenhaus, seit zehn als Ärztlicher Direktor, und die Hälfte der Patienten kennt er von früher. Jeden neuen Assistenzarzt wie Julian Farley fragt er als Erstes, ob er schon auf dem Salzpass war. In seinem Zimmer hängt das alte Stethoskop von Bronwen Ó Ceallaigh, als Leihgabe aus dem Museum der Heilkunde.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "2 · Das Krankenhaus",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "2 · Das Krankenhaus"
+  ],
+  "zeile": 67,
+  "art": "prosa"
+ },
+ {
+  "name": "Sian Gautier",
+  "alter": 50,
+  "rolle": "Pflegedirektorin",
+  "text": ": Sie hat an der Pflegeschule im Haus gelernt und ist von der Station über die Intensivstation in die Pflegedirektion gekommen. Sie hat durchgesetzt, dass die Loggien Tagesräume bleiben und nie Lager werden. Jedem neuen Kurs der Pflegeschule erzählt sie von Shona MacPhail. Eng arbeitet sie mit Megan Bramwell und mit Muira Richard an der Pflegeschule.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "2 · Das Krankenhaus",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "2 · Das Krankenhaus"
+  ],
+  "zeile": 69,
+  "art": "prosa"
+ },
+ {
+  "name": "Gabriela McAllister",
+  "alter": 42,
+  "rolle": "Innere Medizin",
+  "text": "Dr. Patrice McNamara (57)",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "2 · Das Krankenhaus",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "2 · Das Krankenhaus"
+  ],
+  "zeile": 75,
+  "art": "zelle"
+ },
+ {
+  "name": "Cailan Flanagan",
+  "alter": 43,
+  "rolle": "Allgemein- und Unfallchirurgie",
+  "text": "Dr. Carlos MacGregor (57)",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "2 · Das Krankenhaus",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "2 · Das Krankenhaus"
+  ],
+  "zeile": 76,
+  "art": "zelle"
+ },
+ {
+  "name": "Kim Johnstone",
+  "alter": 44,
+  "rolle": "Anästhesie und Intensivmedizin",
+  "text": "Dr. Priscilla McCulloch (60)",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "2 · Das Krankenhaus",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "2 · Das Krankenhaus"
+  ],
+  "zeile": 77,
+  "art": "zelle"
+ },
+ {
+  "name": "Megan Bramwell",
+  "alter": 39,
+  "rolle": "Frauenheilkunde und Geburtshilfe",
+  "text": "Dr. Felicitas Pryce (62)",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "2 · Das Krankenhaus",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "2 · Das Krankenhaus"
+  ],
+  "zeile": 78,
+  "art": "zelle"
+ },
+ {
+  "name": "Maria Llewellyn",
+  "alter": 40,
+  "rolle": "Kinder- und Jugendmedizin",
+  "text": "Dr. Timothy Beaton (49)",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "2 · Das Krankenhaus",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "2 · Das Krankenhaus"
+  ],
+  "zeile": 79,
+  "art": "zelle"
+ },
+ {
+  "name": "Wade Giesbrecht",
+  "alter": 39,
+  "rolle": "Geriatrie",
+  "text": "Dr. Clemens Williams (58)",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "2 · Das Krankenhaus",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "2 · Das Krankenhaus"
+  ],
+  "zeile": 80,
+  "art": "zelle"
+ },
+ {
+  "name": "Léanne Townsend",
+  "alter": 38,
+  "rolle": "Zentrale Notaufnahme",
+  "text": "Dr. Véronique Boyd (52)",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "2 · Das Krankenhaus",
+  "kopf": [
+   "Themenband Gesundheitsversorgung *(Entwurf)*",
+   "2 · Das Krankenhaus"
+  ],
+  "zeile": 82,
+  "art": "zelle"
  },
  {
   "name": "Anatolius O'Donnell",

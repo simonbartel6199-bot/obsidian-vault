@@ -50,6 +50,7 @@ Baujahre 1902–1908 (ältere Pavillons), 1912–1930 (jüngere Pavillons) · Ju
   - [[Themenband_Bildung#4 · Berufliche Bildung]]
 - [[Themenband_Gesundheitsversorgung]]
   - [[Themenband_Gesundheitsversorgung#1 · Überblick]]
+  - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#8 · Seelsorge]]
 - [[Viertelband_Nordwest]]

@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1222,
+ "naechste": 1228,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -6952,7 +6952,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Megan Bramwell.md",
    "geburtsjahr": 1987,
    "zeit": null,
-   "rolle": "Stationsleiterin im Bettenhaus; Krankenhaus und Mönchsufer",
+   "rolle": "Bereichsleitung Frauenheilkunde und Geburtshilfe; Stationsleiterin im Bettenhaus; Frauenheilkunde und Geburtshilfe; Kran",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -12181,9 +12181,8 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Yasmin Duncan.md",
    "geburtsjahr": 1972,
    "zeit": null,
-   "status": "verwaist",
-   "rolle": "Geschäftsführerin der Klinikum Firbrook gGmbH",
-   "verwaist_seit": "2026-12-07"
+   "status": "aktiv",
+   "rolle": "Geschäftsführerin der Klinikum Firbrook gGmbH"
   },
   {
    "id": "FB-P-01218",
@@ -12192,9 +12191,8 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Dr. Patrice McNamara.md",
    "geburtsjahr": 1969,
    "zeit": null,
-   "status": "verwaist",
-   "rolle": "Ärztlicher Direktor, Chefarzt der Inneren Medizin",
-   "verwaist_seit": "2026-12-07"
+   "status": "aktiv",
+   "rolle": "Ärztlicher Direktor, Chefarzt der Inneren Medizin"
   },
   {
    "id": "FB-P-01219",
@@ -12203,9 +12201,8 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Sian Gautier.md",
    "geburtsjahr": 1976,
    "zeit": null,
-   "status": "verwaist",
-   "rolle": "Pflegedirektorin",
-   "verwaist_seit": "2026-12-07"
+   "status": "aktiv",
+   "rolle": "Pflegedirektorin"
   },
   {
    "id": "FB-P-01220",
@@ -12228,6 +12225,66 @@
    "status": "verwaist",
    "rolle": "Kurdirektorin",
    "verwaist_seit": "2026-12-07"
+  },
+  {
+   "id": "FB-P-01222",
+   "seit": "2026-12-07",
+   "name": "Gabriela McAllister",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gabriela McAllister.md",
+   "geburtsjahr": 1984,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Innere Medizin"
+  },
+  {
+   "id": "FB-P-01223",
+   "seit": "2026-12-07",
+   "name": "Cailan Flanagan",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Cailan Flanagan.md",
+   "geburtsjahr": 1983,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Allgemein- und Unfallchirurgie"
+  },
+  {
+   "id": "FB-P-01224",
+   "seit": "2026-12-07",
+   "name": "Kim Johnstone",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Kim Johnstone.md",
+   "geburtsjahr": 1982,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Anästhesie und Intensivmedizin"
+  },
+  {
+   "id": "FB-P-01225",
+   "seit": "2026-12-07",
+   "name": "Maria Llewellyn",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Maria Llewellyn.md",
+   "geburtsjahr": 1986,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kinder- und Jugendmedizin"
+  },
+  {
+   "id": "FB-P-01226",
+   "seit": "2026-12-07",
+   "name": "Wade Giesbrecht",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Wade Giesbrecht.md",
+   "geburtsjahr": 1987,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Geriatrie"
+  },
+  {
+   "id": "FB-P-01227",
+   "seit": "2026-12-07",
+   "name": "Léanne Townsend",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Léanne Townsend.md",
+   "geburtsjahr": 1988,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Zentrale Notaufnahme"
   }
  ],
  "weltjahr": 2026,
