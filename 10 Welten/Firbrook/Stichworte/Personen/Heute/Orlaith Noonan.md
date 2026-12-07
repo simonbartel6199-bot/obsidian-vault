@@ -7,7 +7,7 @@ aliases: ["FB-P-00758"]
 alter: 38
 viertel: []
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
-quelle: ["Organisationsband_Feuerwehr", "Themenband_Nahverkehr"]
+quelle: ["Organisationsband_Bergbahnen", "Organisationsband_Feuerwehr", "Themenband_Nahverkehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Orlaith Noonan
@@ -15,16 +15,19 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-38 Jahre · Seilbahn · Betriebsleiterin Seilbahn · Firbrooker Verkehrsbetriebe
+38 Jahre · Leitung · Betriebsleiterin der Bergbahnen · Seilbahn · Betriebsleiterin Bergbahnen · Firbrooker Verkehrsbetriebe
 
 ## Stichworte
+- fährt jeden Morgen die erste Kabine selbst, wie einst Friedrich Lindemann (Themenband Nahverkehr)
 - Betriebsleiterin Seilbahn
 - Störung und Bergung an der Seilbahn
-- fährt jeden Morgen die erste Kabine selbst, wie einst Friedrich Lindemann
+- *(Entwurf)* — fährt jeden Morgen die erste Kabine selbst, wie einst Friedrich Lindemann
 
 ## Verbunden mit
 - [[Firbrooker Verkehrsbetriebe]] · [[Friedrich Lindemann]]
 
 ## Fundstellen
+- [[Organisationsband_Bergbahnen#1 · Überblick, Träger und Finanzierung]]
+- [[Organisationsband_Bergbahnen#1 · Überblick, Träger und Finanzierung]]
 - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]
 - [[Themenband_Nahverkehr#2 · Die Verkehrsbetriebe]]

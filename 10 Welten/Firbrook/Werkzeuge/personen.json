@@ -6692,6 +6692,48 @@
   "art": "zelle"
  },
  {
+  "name": "Orlaith Noonan",
+  "alter": 38,
+  "rolle": "Leitung",
+  "text": "",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "1 · Überblick, Träger und Finanzierung",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "1 · Überblick, Träger und Finanzierung"
+  ],
+  "zeile": 26,
+  "art": "zelle"
+ },
+ {
+  "name": "Orlaith Noonan",
+  "alter": 38,
+  "rolle": "Betriebsleiterin der Bergbahnen",
+  "text": "fährt jeden Morgen die erste Kabine selbst, wie einst Friedrich Lindemann (Themenband Nahverkehr).",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "1 · Überblick, Träger und Finanzierung",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "1 · Überblick, Träger und Finanzierung"
+  ],
+  "zeile": 28,
+  "art": "prosa"
+ },
+ {
+  "name": "Fleur Owen",
+  "alter": 44,
+  "rolle": "Betriebsleiterin der Lifte",
+  "text": "kennt jede Stütze der Seilbahn mit Nummer und ist Stellvertreterin der Bergwacht (Organisationsband Bergwacht).",
+  "band": "Organisationsband_Bergbahnen",
+  "abschnitt": "1 · Überblick, Träger und Finanzierung",
+  "kopf": [
+   "Organisationsband Bergbahnen Firbrook *(Entwurf)*",
+   "1 · Überblick, Träger und Finanzierung"
+  ],
+  "zeile": 30,
+  "art": "prosa"
+ },
+ {
   "name": "Tristram Chisholm",
   "alter": 48,
   "rolle": "Leitung",
@@ -17681,8 +17723,8 @@
  {
   "name": "Orlaith Noonan",
   "alter": 38,
-  "rolle": "Betriebsleiterin Seilbahn",
-  "text": "fährt jeden Morgen die erste Kabine selbst, wie einst Friedrich Lindemann.",
+  "rolle": "Betriebsleiterin Bergbahnen",
+  "text": "*(Entwurf)* — fährt jeden Morgen die erste Kabine selbst, wie einst Friedrich Lindemann.",
   "band": "Themenband_Nahverkehr",
   "abschnitt": "2 · Die Verkehrsbetriebe",
   "kopf": [

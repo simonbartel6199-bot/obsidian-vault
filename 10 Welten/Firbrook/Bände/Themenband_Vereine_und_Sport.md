@@ -326,7 +326,7 @@ Das Sportjahr nach Jahreszeiten, nur mit Terminen aus dem Terminregister. Tage u
 | **Ligenband** | Ligen und Saisonrahmen |
 | **Buch der kleinen Vereine** | die kleinen Vereine im Einzelnen |
 | **Gebäudeführer, Bauwerksbuch Rennstrecke** | Bau und Maße der Sportstätten |
-| **Organisationsband Seilbahn** | Betrieb der Seilbahn |
+| **Organisationsband Bergbahnen** | Betrieb von Seilbahn, Liften und Pisten *(Entwurf)* |
 | **Organisationsband Bergwacht** | Rettung am Berg und im Skigebiet |
 | **Organisationsband Stadtwerke** | Lawinendienst des Bauhofs (Kapitel 9) |
 | **Terminregister** | alle Termine des Sportjahrs |

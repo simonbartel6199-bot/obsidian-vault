@@ -13,7 +13,7 @@
 | | |
 |---|---|
 | **Träger** | **Firbrooker Verkehrsbetriebe (FVB)**, städtisch |
-| **Betriebszweige** | Straßenbahn · Bus · Bahn · Seilbahn |
+| **Betriebszweige** | Straßenbahn · Bus · Bahn · Bergbahnen (Seilbahn, Lifte, Pisten) *(Entwurf)* |
 | **Straßenbahn** | Meterspur, **4** Linien (1, 2, 3, E), Strecke **ca. 31 km**, Linien zusammen **ca. 33 km**, **67** Haltestellen |
 | **Straßenbahnwagen** | **16** DÜWAG GT8 (Zweirichtung) · **10** DÜWAG ET12 „Tatzelwurm“ (Einrichtung) |
 | **Bus** | **8** Linien: Regionalbus Vorland, Passbus Salzpass, Passbus Pilgrims Pass, Wanderbus Nord und Süd (Sommer), Skibus (Winter), Shuttle Arena und Shuttle Stadion (Spieltage) |
@@ -23,7 +23,7 @@
 | **Seilbahn** | Pendelbahn in **2** Abschnitten, Tal-, Mittel- und Bergstation, **4** Kabinen für je **ca. 60** Personen |
 | **Knoten** | Bahnhofsplatz: Bahn, Busbahnhof, Linien 1, 3 und E |
 | **Betriebsanlagen** | Straßenbahn-Betriebshof und Busdepot an der Isabeaustraße |
-| **Beschäftigte** | **ca. 300** |
+| **Beschäftigte** | **ca. 315**, dazu im Winter **ca. 25** Saisonkräfte der Bergbahnen *(Entwurf)* |
 | **Leitung** | Geschäftsführerin Seonaid Whitaker |
 
 **Was es gibt.** Die Stadt fährt ihren ganzen Nahverkehr selbst. Ein einziger stadteigener Betrieb betreibt alle vier Zweige: die Straßenbahn, die das Rückgrat in der Stadt bildet, die Busse, die die Stadt mit dem Vorland, den Pässen und den Zielen am Berg verbinden, die Bahn hinaus aus dem Tal und die Seilbahn auf den Gipfel. Es gibt keinen fremden Betreiber, keine ausgeschriebenen Lose und keinen Flickenteppich aus Unternehmen; wer im Tal fährt, fährt mit den Verkehrsbetrieben.
@@ -44,14 +44,14 @@
 
 **Träger und Form.** Die **Firbrooker Verkehrsbetriebe (FVB)** sind ein städtisches Unternehmen. Die städtischen Unternehmen finanzieren sich gegenseitig: Was Fahrkarten nicht decken, trägt der Gewinn der Stadtwerke mit. Sie fahren Straßenbahn, Bus, Bahn und Seilbahn, als eigenen Zweig mit dem Krokodil (Ce 6/8) auch den Güterverkehr vom Güterbahnhof Gartenfeld (Themenband Infrastruktur, Kapitel 7), unterhalten die Fahrzeuge in eigenen Werkstätten und verkaufen die Fahrkarten. Sie arbeiten eng mit den Stadtwerken zusammen, von denen sie den Strom für Bahnen, Busse und Seilbahn beziehen. Für die Straßenbahn wandeln eigene Gleichrichterwerke der Verkehrsbetriebe den Strom aus dem Netz der Stadtwerke in Fahrstrom.
 
-**Größe.** **Ca. 300** Beschäftigte. Gerechnet ist mit **21** Straßenbahnen und **ca. 11** Bussen im regelmäßigen Einsatz, Straßenbahn von 5 bis 24 Uhr, Bus von 6 bis 21 Uhr, an allen Tagen, und **ca. 27** Stunden Fahrzeit je Fahrerin und Woche nach Urlaub, Krankheit und Pausen:
+**Größe.** **Ca. 315** Beschäftigte *(Entwurf)*. Gerechnet ist mit **21** Straßenbahnen und **ca. 11** Bussen im regelmäßigen Einsatz, Straßenbahn von 5 bis 24 Uhr, Bus von 6 bis 21 Uhr, an allen Tagen, und **ca. 27** Stunden Fahrzeit je Fahrerin und Woche nach Urlaub, Krankheit und Pausen:
 
 | Bereich | Beschäftigte |
 |---|---|
 | Fahrdienst Straßenbahn | **ca. 95** Fahrerinnen und Fahrer |
 | Fahrdienst Bus | **ca. 50** |
 | Fahrdienst Bahn | **ca. 37**: **ca. 23** Triebfahrzeugführerinnen und -führer, **ca. 14** Zugbegleiter im RE |
-| Seilbahn | **ca. 20**, Kabinenbegleiter, Maschinisten, Kasse |
+| Bergbahnen | **ca. 35**, davon **ca. 20** an der Seilbahn (Kabinenbegleiter, Maschinisten, Kasse); im Winter **ca. 25** Saisonkräfte dazu (Organisationsband Bergbahnen) *(Entwurf)* |
 | Werkstätten | **ca. 50**: Straßenbahn, Bus, Bahn, Gleis- und Fahrleitungsbau |
 | Leitstelle und Verkehrsaufsicht | **ca. 15** |
 | Kundencenter, Fahrkarten, Verwaltung | **ca. 35** |
@@ -66,7 +66,7 @@
 
 > **Kenneth Fairweather (66), Betriebsleiter Bahn** — war Lokführer und fährt zu Weihnachten noch selbst einen Zug.
 
-> **Orlaith Noonan (38), Betriebsleiterin Seilbahn** — fährt jeden Morgen die erste Kabine selbst, wie einst Friedrich Lindemann.
+> **Orlaith Noonan (38), Betriebsleiterin Bergbahnen** *(Entwurf)* — fährt jeden Morgen die erste Kabine selbst, wie einst Friedrich Lindemann.
 
 > **Gérard Rousseau (60), Werkstattmeister Straßenbahn** — fertigt die Ersatzteile für die alten Wagen auf eigenen Maschinen.
 
@@ -291,7 +291,7 @@ Mit Ein- und Aussteigen fährt je Abschnitt etwa alle **10 Minuten** eine Kabine
 
 Bei Sturm steht die Bahn still; seit 1994 gilt das ohne Ausnahme.
 
-**Leitung.** Orlaith Noonan (Kapitel 2) mit **ca. 20** Beschäftigten: Kabinenbegleiter, Maschinisten, Kasse und Technik.
+**Leitung.** Orlaith Noonan (Kapitel 2); an der Bahn arbeiten **ca. 20** Beschäftigte: Kabinenbegleiter, Maschinisten, Kasse und Technik. Lifte und Pisten: Organisationsband Bergbahnen *(Entwurf)*.
 
 **Im Advent.** An den Abenden fährt die **Sternfahrt**: Die Kabinen sind innen nur von Kerzen in Laternen beleuchtet, außen hängt an jeder ein Stern. Oben warten das Berggasthaus und der Blick auf die beleuchtete Stadt.
 

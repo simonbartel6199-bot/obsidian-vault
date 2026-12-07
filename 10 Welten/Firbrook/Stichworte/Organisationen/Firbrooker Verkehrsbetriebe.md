@@ -34,7 +34,7 @@ Stadteigenes Unternehmen für Straßenbahn, Bus, Bahn und Seilbahn.
 - [[Ciara Hadley]] (29) · Lokführerin
 - [[Gaétan Lapointe]] (64) · Betriebsleiter Straßenbahn
 - [[Grant Moffat]] (47) · Heizer
-- [[Orlaith Noonan]] (38) · Betriebsleiterin Seilbahn
+- [[Orlaith Noonan]] (38) · Betriebsleiterin Bergbahnen
 - [[Gérard Rousseau]] (60) · Werkstattmeister Straßenbahn
 - [[Lowena Tregear]] (23) · Heizerin in Ausbildung
 - [[Seonaid Whitaker]] (52) · Geschäftsführerin
