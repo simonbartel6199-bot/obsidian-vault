@@ -87,6 +87,8 @@ Benediktinerabtei in Klosterbrunn mit rund 60 Mönchen; Bau und Gelände stehen 
   - [[Terminregister#Sommer]]
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#5 · Isla-Hochschule]]
+- [[Themenband_Gesundheitsversorgung]]
+  - [[Themenband_Gesundheitsversorgung#1 · Überblick]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
   - [[Themenband_Kirchen_und_Glaube#3 · Das Kloster]]
