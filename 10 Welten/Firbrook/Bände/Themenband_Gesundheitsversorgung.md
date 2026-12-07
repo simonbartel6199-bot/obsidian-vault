@@ -235,3 +235,11 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 **Wie sie mit der Versorgung zusammenhängt.** Die Kur ist kein Krankenhaus, aber ein Teil der Gesundheit im Tal: Die Physiotherapeutinnen aus Krankenhaus und Praxen behandeln auch Kurgäste, und wer im Kurhotel krank wird, kommt ins Krankenhaus.
 
 **Über das Jahr.** Im Sommer fährt der Pferdeomnibus zum Kurpark, sonntags spielt die Kurkapelle; im Winter kommen die Wintergäste dazu. Gästezahlen und Kurtaxe sind noch offen (Themenband Sehenswürdigkeiten und Tourismus *(vorgemerkt)*).
+
+## 9 · Rettungsdienst, Luftrettung und Bergwacht
+
+**Rettungsdienst.** Im Auftrag der Stadt von den **Maltesern**, mit der Rettungswache am Krankenhaus (GF ST-55), NEF und MIC, einem NKTW in jedem Dorf und den Schnelleinsatzgruppen; rund **95** Stellen, Leitung Gwendolyn Harcourt, Ärztliche Leitung Dr. Corinne Lafrance. Die Notärztinnen und Notärzte stellt das Krankenhaus (Organisationsband Rettungsdienst).
+
+**Luftrettung.** Die Station am Westrand von Klosterbrunn besteht seit **1975**, betrieben von der **DRF**; der Hubschrauber „Christoph Silverpeak“ fliegt mit Notärzten des Krankenhauses und landet am Krankenhaus auf der Landestelle an der Liegewiese am Kanal (Organisationsband Rettungsdienst, Viertelband Nordwest).
+
+**Bergwacht.** Eigener Verein mit Bergrettungswache an der Talstation, rund **70** Aktive, Leitung Tristram Chisholm; ihre vier Ärztinnen und Ärzte kommen aus dem Krankenhaus (Organisationsband Bergwacht).
