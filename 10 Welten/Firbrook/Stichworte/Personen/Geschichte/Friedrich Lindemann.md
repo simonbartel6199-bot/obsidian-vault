@@ -23,7 +23,7 @@ Im Jahr 1938 baut der Ingenieur Friedrich Lindemann eine Seilbahn auf den breite
 - Orlaith Noonan (38), Betriebsleiterin der Bergbahnen — fährt jeden Morgen die erste Kabine selbst, wie einst Friedrich Lindemann (Themenband Nahverkehr).
 - 1938 · Die Seilbahn. Der Ingenieur Friedrich Lindemann baut die Pendelbahn auf den Hausberg mit so wenigen Stützen wie möglich und fährt die erste Gondel selbst (Geschichtsbuch, GF ST-46).
 - Die erste Kabine. Jeden Morgen fährt Orlaith Noonan die erste Kabine selbst, wie Friedrich Lindemann 1938 (Themenband Nahverkehr).
-- Orlaith Noonan (38), Betriebsleiterin Bergbahnen *(Entwurf)* — fährt jeden Morgen die erste Kabine selbst, wie einst Friedrich Lindemann.
+- Orlaith Noonan (38), Betriebsleiterin Bergbahnen — fährt jeden Morgen die erste Kabine selbst, wie einst Friedrich Lindemann.
 - Die Bahn. Pendelbahn in zwei Abschnitten mit Tal-, Mittel- und Bergstation, erbaut 1938 von Friedrich Lindemann, nach dem Unglück von 1994 bis 1996 erneuert; Stationen, Stützen und Kabinen stehen im Gebäudeführer (ST-46).
 - Friedrich Lindemann, der die Bahn baute und die erste Gondel selbst fuhr
 

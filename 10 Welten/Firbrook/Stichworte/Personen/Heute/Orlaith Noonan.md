@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Betriebsleiterin der Bergbahnen
 - Betriebsleiterin Seilbahn
 - Störung und Bergung an der Seilbahn
-- *(Entwurf)* — fährt jeden Morgen die erste Kabine selbst, wie einst Friedrich Lindemann
+- fährt jeden Morgen die erste Kabine selbst, wie einst Friedrich Lindemann
 
 ## Verbunden mit
 - [[Firbrooker Verkehrsbetriebe]] · [[Friedrich Lindemann]]

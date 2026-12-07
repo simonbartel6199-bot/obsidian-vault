@@ -1,4 +1,4 @@
-# Organisationsband Bergbahnen Firbrook *(Entwurf)*
+# Organisationsband Bergbahnen Firbrook
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 

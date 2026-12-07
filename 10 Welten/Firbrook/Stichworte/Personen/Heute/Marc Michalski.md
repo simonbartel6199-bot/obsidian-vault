@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - leitet als Einsatzleiter der Bergwacht auch die Bergung aus der Bahn (Organisationsband Bergwacht)
 - Unterschreibt jeden Morgen das Betriebsbuch, bevor die erste Kabine fährt
 - technischer Betriebsleiter
-- technischer Betriebsleiter der Bergbahnen *(Entwurf)*; führt bei der Bergung aus der Bahn
+- technischer Betriebsleiter der Bergbahnen; führt bei der Bergung aus der Bahn
 
 ## Verbunden mit
 - [[Firbrooker Verkehrsbetriebe]] · [[Bergwacht]]

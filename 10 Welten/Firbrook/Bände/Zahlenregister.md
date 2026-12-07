@@ -120,7 +120,7 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt *
 | Züge (Desiro HC 3 + Talent 2 3) | 6 | Züge | TB NV 1 |
 | Plätze im Dampfzug | 200 | Plätze | TB NV 8 |
 | Kabinen der Seilbahn | 4 | Kabinen, je ca. 60 Personen | TB NV 1 |
-| Beschäftigte der Verkehrsbetriebe | ca. 315 *(Entwurf)* | Personen | TB NV 1 |
+| Beschäftigte der Verkehrsbetriebe | ca. 315 | Personen | TB NV 1 |
 | Einzelfahrt, 90 Minuten | 2,00 | € | TB NV 8 |
 | Tageskarte | 4,50 | € | TB NV 8 |
 | Monatskarte | 29 | € | TB NV 8 |

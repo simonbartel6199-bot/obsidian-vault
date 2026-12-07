@@ -280,7 +280,7 @@ Was für die ganze Stadt und meist für das ganze Tal da ist. Gebäude im Gebäu
 | Hallenbad und Freibad | Unterstadt | ST-36 | im Band | Themenband Vereine und Sport |
 | Leichtathletik- und Breitensportstadion | Klosterbrunn | — | im Band | Themenband Vereine und Sport |
 | Rennstrecke | Außengebiet Ost | ST-44 | im Band | Bauwerksbuch Rennstrecke, Organisationsband Rennstrecke *(vorgemerkt)* |
-| Seilbahn | Nordostrand des Stadtgebiets | ST-46 | Verkehrsbetriebe | Themenband Nahverkehr, Organisationsband Bergbahnen *(Entwurf)* |
+| Seilbahn | Nordostrand des Stadtgebiets | ST-46 | Verkehrsbetriebe | Themenband Nahverkehr, Organisationsband Bergbahnen |
 
 ### Verkehr und Versorgung
 

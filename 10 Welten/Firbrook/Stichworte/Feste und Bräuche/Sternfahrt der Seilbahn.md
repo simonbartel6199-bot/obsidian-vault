@@ -21,7 +21,7 @@ Sternfahrt der Seilbahn: Kabinen mit Kerzenlicht und Stern, abends bis 21 Uhr
 - Steht bei den Revisionen im April und November jeden Tag in den Stützen und hat für die Sternfahrt die Laternen mit LED-Kerzen für jede Station gebaut.
 - Freitags und samstags fährt die Bahn bis 21 Uhr zur Sternfahrt; die Spätschicht übernimmt Yolanda Bergeron, die Raupen fahren danach.
 - Am letzten Sternfahrtabend vor Weihnachten fährt nach Betriebsschluss eine Kabine mit allen Bergbahnern zur Mittelstation; dort gibt es Glühwein auf der Veranda, und die Saisonkräfte bekommen ihren Anstecker.
-- An den Abenden fährt die Sternfahrt: Die Kabinen sind innen nur von LED-Kerzen in Laternen  beleuchtet, außen hängt an jeder ein Stern.
+- An den Abenden fährt die Sternfahrt: Die Kabinen sind innen nur von LED-Kerzen in Laternen beleuchtet, außen hängt an jeder ein Stern.
 
 ## Verbunden mit
 - [[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]] · [[Firbrooker Verkehrsbetriebe]] · [[Yolanda Bergeron]]

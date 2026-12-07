@@ -269,7 +269,7 @@ Digitalfunk in allen Fahrzeugen und Handfunkgeräte für jede Einsatzkraft. Lawi
 | **Efraim Chiasson** | 41 | Drohne | Pistenraupenfahrer der Seilbahn; kennt das Skigebiet bei jedem Licht |
 | **Cedric John** | 38 | Einsatzkraft | Elektriker; fand 2019 den Verschütteten nach zwölf Minuten |
 | **Fynn O'Neill** | 41 | Einsatzkraft | Maurer aus Glenhaven; seit der Mure 2013 geht er bei jedem Einsatz im Kessel als Erster mit |
-| **Marc Michalski** | 54 | Einsatzleiter | technischer Betriebsleiter der Bergbahnen *(Entwurf)*; führt bei der Bergung aus der Bahn |
+| **Marc Michalski** | 54 | Einsatzleiter | technischer Betriebsleiter der Bergbahnen; führt bei der Bergung aus der Bahn |
 | **Bernardo Sutherland** | 60 | Einsatzleiter | betreibt die Skischule an der Talstation; der ruhigste Funk im Tal |
 | **Virginie Archambault** | 43 | Ärztin | Allgemeinärztin mit eigener Praxis; macht den Wachdienst an Winterwochenenden |
 | **Mackenzie Ekholm** | 18 | Anwärter | Lehrling an der Seilbahn; kam aus der Jugend |
@@ -446,7 +446,7 @@ Wer alle fünf Prüfungen bestanden hat, wird bei der Jahresversammlung im Novem
 | Wann | Was |
 |---|---|
 | **Letzter Sonntag im Januar** | Gedenken an den Lawinenwinter 1951 in der Wache; die Namen der Retter von 1951 werden vorgelesen, danach geht die Bergwacht zur Sturmkappenhütte |
-| **16. Januar** | Die Bergwacht steht mit den Angehörigen und der Seilbahn an der Tafel an der Talstation; die Seilbahn fährt an diesem Tag erst nach der Stille, zuerst die Kabine Colm leer bis zur Mittelstation und zurück *(Entwurf)* |
+| **16. Januar** | Die Bergwacht steht mit den Angehörigen und der Seilbahn an der Tafel an der Talstation; die Seilbahn fährt an diesem Tag erst nach der Stille, zuerst die Kabine Colm leer bis zur Mittelstation und zurück |
 | **Nach einem Tod im Einsatzgebiet** | die Glocke (Kapitel 10) |
 
 ### Weihnachtsfeier
