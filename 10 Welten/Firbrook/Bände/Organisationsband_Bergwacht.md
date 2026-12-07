@@ -347,3 +347,51 @@ Mit 16 dürfen Jugendliche beim Pistendienst mitfahren, ohne eigene Aufgabe. Mit
 ### Bleiben
 
 Von rund fünf neuen Anwärtern im Jahr werden drei bis vier Einsatzkräfte. Wer geht, geht meist zum Studium aus dem Tal; viele kommen zurück.
+
+---
+
+## 9 · Abläufe *(Entwurf)*
+
+> **Zuschnitt.** Notrufe gehen über die 112 bei der Leitstelle ein; sie alarmiert die Bergwacht über Funkmeldeempfänger. Im Winter ist die Bergwacht schon am Berg, wenn es passiert; im Sommer kommt sie von der Arbeit.
+
+### Alarmierung
+
+| Wer | Wann | Wie |
+|---|---|---|
+| **Pistendienst** | Unfall auf der Piste | direkt über Funk der Seilbahn oder Anruf an der Bergstation; die Leitstelle wird mitinformiert |
+| **Bereitschaft** | Einsatz im Gelände | Leitstelle alarmiert über Funkmeldeempfänger und App; die Einsatzkräfte fahren zur Wache, der Einsatzleiter mit Bergwacht 1 |
+| **Hundestaffel, Drohne, Luftrettung** | Vermisste, Lawine, Winde | Leitstelle alarmiert die Fachgruppe dazu; der Luftretter fährt zum Landeplatz des Hubschraubers |
+| **Großalarm** | Lawine mit Verschütteten, Seilbahn steht, viele Verletzte | alle Kräfte; Feuerwehr, Rettungsdienst und Polizei kommen dazu |
+
+Im Gelände übergibt die Bergwacht die Patienten am nächsten befahrbaren Punkt an den Rettungsdienst.
+
+### Einsätze im Jahr
+
+| Art | Zahl | Anmerkung |
+|---|---|---|
+| **Pistenunfälle** | rund 260 | Knie, Schulter, Zusammenstöße; Abtransport mit Akja zur Bergstation |
+| **Gelände im Sommer** | rund 60 | Wanderer mit verletztem Fuß, Kletterer, Erschöpfte, Gewitter |
+| **Gelände im Winter** | rund 25 | Skitouren, Schneeschuhgeher, Abfahrt neben der Piste |
+| **Vermisste** | rund 15 | oft am Salzpass und im Nationalpark, meist nachts |
+| **Lawinen** | 2–3 | mit Verschütteten selten, alle paar Jahre |
+| **Seilbahn** | 0–1 | Bergung aus der Bahn wird jedes Jahr geübt |
+| **Zusammen** | rund **360** | dazu rund 30 Hilfen für Feuerwehr und Rettungsdienst |
+
+### Ein Einsatz im Gelände
+
+1. Alarm, die Einsatzkräfte kommen zur Wache, nach rund zehn Minuten fährt das erste Fahrzeug.
+2. Einsatzleiter klärt mit der Leitstelle: Hubschrauber, Hunde, Drohne?
+3. Anfahrt bis zum letzten Weg, dann zu Fuß mit Gebirgstrage und Gerät.
+4. Versorgung am Patienten, Abtransport mit Trage, Seil oder Winde.
+5. Übergabe an den Rettungsdienst, zurück zur Wache, Gerät auffüllen, kurze Nachbesprechung.
+
+### Jahreslauf
+
+| Zeit | Was |
+|---|---|
+| **Dezember bis April** | Pistendienst jeden Tag; Wachdienst an Wochenenden und in den Ferien; Lawinenübung mit der Polizei im Dezember |
+| **Mai und Juni** | Sommerausbildung, Hütten öffnen mit Connor O'Reilly |
+| **Juli und August** | Sommerdienst an Wochenenden an der Bergstation; Hüttenwochenende der Jugend |
+| **September** | Übung Bergung aus der Seilbahn mit Feuerwehr und Rettungsdienst |
+| **Oktober** | große Übung im Gelände mit allen Fachgruppen; Eingangstest und Infoabend; Hüttenrunde mit Taran Humphreys |
+| **November** | Winterausbildung, Gerät prüfen, Jahresversammlung |
