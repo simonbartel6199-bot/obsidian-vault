@@ -54,6 +54,8 @@ Eis- und Schneerennen
   - [[Organisationsband_Rennstrecke#13 · Verhältnis zu anderen Organisationen]]
 - [[Organisationsband_Rettungsdienst]]
   - [[Organisationsband_Rettungsdienst#Sonderfälle]]
+- [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
+  - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#8 · Der Ring]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#Das Eis]]
   - [[Themenband_Vereine_und_Sport#Automobilclub Salzpass]]

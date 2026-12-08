@@ -73,6 +73,8 @@ Betreibt die Rennstrecke mit Strecke, Veranstaltungen, Hotel und Restaurant im C
   - [[Terminregister#Sommer]]
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#4 · Berufliche Bildung]]
+- [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
+  - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#8 · Der Ring]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#1 · Überblick]]
   - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]

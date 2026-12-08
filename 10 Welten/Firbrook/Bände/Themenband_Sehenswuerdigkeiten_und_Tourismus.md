@@ -137,3 +137,21 @@ Im Advent kommt der Park zu einem zweiten Leben. Dann fährt der Omnibus mit Dec
 **Im Sommer.** Dann gehört das Gebirge den Wanderern. Man wandert zu den Almhütten, wo es Käse und Buttermilch gibt, zur Karseehütte am Bergsee und zu den Teehäusern am Edelweißsee und an der Stillen Halde. Mit dem Passbus geht es auf die Pässe zum Pilgerhaus und zum Berggasthaus Salzpass. Wer Glück hat, sieht einen Bartgeier über dem Grat.
 
 **Der schwarze Reiter.** Am Salzpass liegt die Ruine des Schwarzen Turms, den die Ordensritter 1261 nach der Belagerung schleiften. Im Tal erzählt man, dass in Winternächten, wenn der Pass zu ist, ein Reiter in schwarzer Rüstung und rotem Mantel über die Passhöhe reitet und vor dem Pilgerhaus anhält, als suche er die fünf Pilger, die er erschlug. Wer ihn sieht, geht nicht weiter, sondern kehrt um, und so heißt es im Tal bis heute: „Wenn der Reiter umgeht, bleib unten.“ Die Wirtsleute im Berggasthaus Salzpass erzählen die Sage gern und zeigen den Gästen den Weg zur Ruine. Den Schild des Drogo sieht man in der Harnischkammer der Burg (Kapitel 3). *(Die Sage wird später ausgebaut.)*
+
+---
+
+## 8 · Der Ring
+
+| Feld | Angabe |
+|---|---|
+| **Was man sieht** | die Runde von 5,8 km mit 13 Kurven über die Hügel zwischen Vorland und Kessel; Zielturm und Boxen, vier Tribünen und der Zuschauerhang; das Hotel Le Phare wie ein Leuchtturm über der Schleife; am Tor die beiden Bergungswagen von 1972 |
+| **Im Jahr** | im Sommer die Rennen des Clubs und die Läufe der großen Serien, Ende Juli das Festival; im Winter Eis- und Schneerennen, die Eisbahn im Innenfeld und im Advent der Weihnachtsmarkt im Fahrerlager |
+| **Eintritt** | Rennen des Clubs: Tageskarte **25 €**, Tribüne **40 €**, Kinder bis 14 frei; große Serien: nach Serie, Wochenende ab rund **90 €**; Führung **12 €**, mit Gästekarte **10 €**; Eisbahn **5 €**; Weihnachtsmarkt frei |
+| **Besucher** | rund **45.000** an einem Wochenende der großen Serien, rund **8.000** bei einem Rennen des Clubs; zusammen mit Festival, Weihnachtsmarkt, Führungen und Eisbahn rund **400.000** im Jahr |
+| **Träger** | Glenhaven Ring GmbH (Organisationsband Rennstrecke); Karten und Führungen bei Veranstaltungen und Verkauf unter Élise Evans, Kasse im Sockel des Hotels |
+
+Der Ring liegt draußen auf den Wiesen vor Glenhaven, und an den Wochenenden der großen Serien ist das ganze Tal voll. Dann sind die Hotels bis Neelville ausgebucht, auf dem Campingplatz steht Zelt an Zelt, und vom Bahnhof fahren Busse zum Tor. Bei den Rennen des Clubs ist es ruhiger: Familien sitzen am Zuschauerhang auf Decken, die Kinder am Fangzaun. Beim historischen Rennen fährt Brynn Duval die Ehrenrunde in Isabeaus Siegerwagen.
+
+**Führung.** Außerhalb der Rennen führt die Gesellschaft durch die Anlage: in eine Box und auf den Balkon des Zielturms, wo die Fahne von 1934 hängt, und zur Startbrücke mit den Lichtpaneelen. Die Führung dauert anderthalb Stunden und endet im Clubhaus.
+
+**Im Winter.** Auf der Eisbahn im Innenfeld laufen tagsüber die Familien Schlittschuh. Im Advent wird die Abnahmehalle zur Markthalle des zweiten Weihnachtsmarkts im Tal, mit Blick auf die verschneite Strecke.
