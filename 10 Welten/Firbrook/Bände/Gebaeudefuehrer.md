@@ -1518,9 +1518,9 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 
 ### ST-67 · Lichtspielhaus · **A**
 
-*Baujahre 1926–1927, Seitenflügel 1956 · Art déco, Fassaden aus glasierter Terrakotta in Bordeauxrot über einem Sockel aus schwarz poliertem Granit, Gliederung in Elfenbein, Bänder aus jadegrüner Fayence, Zier vergoldet, Tonnendach aus Kupfer · Gartenfeld, Nordseite des Bahnhofsplatzes an der Ostecke der De-la-Haye-Straße, gegenüber dem Grand Hôtel de la Gare · Bahnhofsplatz 6*
+*Baujahre 1926–1927, Seitenflügel 1956 · Art déco, Fassaden aus glasierter Terrakotta in Bordeauxrot über einem Sockel aus schwarz poliertem Granit, Gliederung in Elfenbein, Bänder aus jadegrüner Fayence, Zier vergoldet, Tonnendach aus Kupfer · Gartenfeld, Nordseite des Bahnhofsplatzes an der Ostecke der De-la-Haye-Straße, gegenüber dem Grand Hôtel de la Gare · Bahnhofsplatz 1*
 
-**Adresse:** Bahnhofsplatz 6
+**Adresse:** Bahnhofsplatz 1
 
 *3D-Modell: Artefakt „Lichtspielhaus Firbrook · 3D-Entwurf“, Fassung 7*
 

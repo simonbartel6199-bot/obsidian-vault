@@ -5243,6 +5243,8 @@ def _gs3_nah(x_, y_):
     d_ = min(np.hypot(*(q_ - (a_ + np.clip(np.dot(q_ - a_, b_ - a_) / max(np.dot(b_ - a_, b_ - a_), 1e-9), 0, 1) * (b_ - a_)))) for a_, b_ in zip(h_[:-1], h_[1:]))
     return _gs3_poly.contains_point((x_, y_)) or d_ < 18.0
 _HN = [e_ for e_ in _HN if not _gs3_nah(float(e_.split(",")[0]), float(e_.split(",")[1]))]   # Block der dritten Grundschule Gartenfeld ohne Wohnhäuser (Entwurf)
+_kino_p = _MP(KINO)
+_HN = [e_ for e_ in _HN if not (_kino_p.contains_point((float(e_.split(",")[0]), float(e_.split(",")[1]))) and e_.split(",")[2] != "1")]   # ST-67 Lichtspielhaus = Bahnhofsplatz 1; De-la-Haye-Straße 15 und 17 entfallen
 for _e in _HN:
     _x, _y, _n = _e.split(",")
     w(f'<text x="{_x}" y="{int(_y) + 1}" font-size="3.2" fill="{P["schrift"]}" font-family="sans-serif" text-anchor="middle" opacity="0.85">{_n}</text>')

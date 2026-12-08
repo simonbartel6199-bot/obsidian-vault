@@ -7,7 +7,7 @@ liegt_in: "[[Gartenfeld]]"
 nummer: ST-67
 stufe: A
 zeit: "1926–1927, Seitenflügel 1956"
-adresse: "Bahnhofsplatz 6"
+adresse: "Bahnhofsplatz 1"
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1926–1927, Seitenflügel 1956 · Art déco, Fassaden aus glasierter Terrakotta in Bordeauxrot über einem Sockel aus schwarz poliertem Granit, Gliederung in Elfenbein, Bänder aus jadegrüner Fayence, Zier vergoldet, Tonnendach aus Kupfer · Gartenfeld, Nordseite des Bahnhofsplatzes an der Ostecke der De-la-Haye-Straße, gegenüber dem Grand Hôtel de la Gare · Bahnhofsplatz 6
+Baujahre 1926–1927, Seitenflügel 1956 · Art déco, Fassaden aus glasierter Terrakotta in Bordeauxrot über einem Sockel aus schwarz poliertem Granit, Gliederung in Elfenbein, Bänder aus jadegrüner Fayence, Zier vergoldet, Tonnendach aus Kupfer · Gartenfeld, Nordseite des Bahnhofsplatzes an der Ostecke der De-la-Haye-Straße, gegenüber dem Grand Hôtel de la Gare · Bahnhofsplatz 1
 
 ## Stichworte
 - 1926–1927 · Das Lichtspielhaus: Héctor Chauvin, Kaufmann aus dem Bahnhofsviertel, sieht in der Hauptstadt seinen ersten Film und kommt mit dem Plan für ein Kino zurück.

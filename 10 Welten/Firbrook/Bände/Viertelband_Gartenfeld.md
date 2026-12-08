@@ -375,7 +375,7 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 |---|---|
 | Bahnhof mit Laden, Restaurant und Reisezentrum (ST-23) | Bahnhofsplatz 2 |
 | Grand Hôtel de la Gare (ST-63) | Bahnhofsplatz 4 |
-| Lichtspielhaus (ST-67) | Bahnhofsplatz 6 |
+| Lichtspielhaus (ST-67) | Bahnhofsplatz 1 |
 | Lokschuppen (ST-61) | Straße am Bahnhof 50 |
 | Gärtnerkirche (ST-24) | Proinsiasplatz 1 |
 | Gärtnerei MacLean | Schifferstraße 19 |
@@ -390,7 +390,7 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 | Kita | Spargelstraße 7 |
 | Kita | Erdbeerstraße 135 |
 | Kita | Kartoffelstraße 86 |
-| Apotheke am Bahnhofsplatz | Bahnhofsplatz 1 |
+| Apotheke am Bahnhofsplatz | De-la-Haye-Straße 13, am Bahnhofsplatz |
 | The Crooked Lantern, Pub und Vereinsheim von Firbrook Athletic | Bahnhofsplatz 3 |
 | Bäckerei Fontaine | Proinsiasplatz 2 |
 | Apotheke am Proinsiasplatz | Proinsiasplatz 3 |
