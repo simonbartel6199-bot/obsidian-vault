@@ -101,9 +101,9 @@ S.at(0,0); head(46,77.5,'Block 4 · Rangebene · 1 : 100','24 Reihen von 0,8 m, 
 S.at(0,0); head(70,77.5,'Halle unter Block 1 und 2 · 1 : 100','Museum der Strecke'); museum(70,64)
 S.at(0,0); head(70,55.5,'Querschnitt Haupttribüne E · 1 : 100','Reihen 1,5 → 10,7 m, Kragdach 18 m, Treppenturm 22 m'); schnitt(76,36,0.5,24,2.5,4.0,1.5,0.4,18,'Haupttribüne E','12.000 Plätze',stair=True)
 S.at(0,0); head(4,30,'Querschnitte · 1 : 200','Tribünen F, J, K und Zuschauerhang L')
-schnitt(6,14,0.25,23,2.5,4.0,1.2,0.4,14,'Tribüne F','6.000 Plätze')
-schnitt(30,14,0.25,26,2.5,4.0,1.2,0.4,0,'Tribüne J','6.000 Plätze, ohne Dach')
-schnitt(56,14,0.25,23,2.5,4.0,1.2,0.4,0,'Tribüne K','5.000 Plätze, ohne Dach')
+schnitt(6,14,0.25,23,2.5,1.5,1.2,0.4,14,'Tribüne F','6.000 Plätze')
+schnitt(30,14,0.25,26,2.5,1.5,1.2,0.4,0,'Tribüne J','6.000 Plätze, ohne Dach')
+schnitt(56,14,0.25,23,2.5,1.5,1.2,0.4,0,'Tribüne K','5.000 Plätze, ohne Dach')
 S.at(82,14); f=0.25
 S.poly([(0,0),(2.5*f,0)]+[((2.5+k*1.6)*f,(0.8+k*0.55)*f) for k in range(40)]+[(66.5*f,22.3*f),(66.5*f,0)],C['gruen'],lw=0.5)
 for k in range(0,40,6): S.line([((2.5+k*1.6)*f,(0.8+k*0.55)*f),((2.5+k*1.6)*f,(1.9+k*0.55)*f)],lw=0.8)

@@ -93,7 +93,7 @@ Alles ist hell: cremeweiß und elfenbein, mit dunkelgrünen Fenstern, Messing, C
 | Rennleitung mit Zielturm | in der Reihe der Boxen nach Box 11 | Unterbau **14 × 18 m** bis **14 m**, Staffeln bis **33 m**, Uhr Ø **6,4 m** |
 | Boxengasse | zwischen Boxenmauer und Boxen | **ca. 400 m** lang, **12 m** breit |
 | Haupttribüne E | östlich gegenüber den Boxen | **300 × 26 m**, **12.000** Plätze, Dach **18 m** |
-| Tribünen F, J und K | an Kurve 13, Kurve 1/2 und am Busstop | **150 × 22**, **ca. 133 × 24** und **ca. 128 × 22 m**, zusammen **17.000** Plätze |
+| Tribünen F, J und K | an Kurve 13, Kurve 1/2 und am Busstop | **150 × 22**, **ca. 133 × 25** *(Entwurf)* und **ca. 128 × 22 m**, zusammen **17.000** Plätze |
 | Zuschauerhang L | an den S-Kurven und an Kurve 5 | **ca. 3,5 ha**, **16.000** Stehplätze |
 | Eingangstor H | am Nordrand an der Zufahrt | **30 × 30 m**, Pylonen **18 m** |
 | Clubhaus G | am Eingang | **61 × 40 m**, **9 m** |
@@ -354,6 +354,55 @@ Türen gehen vom Flur in jeden Raum; das Fensterband liegt an der Gassenseite be
 
 *Plan: `Rennstrecke_Detail_03_Tribuenen.svg`: Haupttribüne E, Block 4 mit Halle **1 : 50** und Rangebene **1 : 100**, Halle unter Block 1 und 2 mit dem Museum **1 : 100**, Querschnitt der Haupttribüne **1 : 100**, Querschnitte der Tribünen F, J, K und des Zuschauerhangs L **1 : 200**. In den Grundrissen liegt die Strecke unten.*
 
+### Grundriss mit Koordinaten · Tribünen *(Entwurf)*
+
+**Haupttribüne E.** x entlang der Tribüne vom Nordende von Block 1 (**0**) bis zum Südende von Block 8 (**300**), y quer dazu von der Leitplanke (**0**) bis zur Rückwand (**25,7**). Block *k* liegt bei x **37,5 · (k − 1)** bis **37,5 · k**.
+
+| Teil | y |
+|---|---|
+| vorderer Umgang | **0–2,5** |
+| **24** Reihen, je **0,8 m**; Reihen 9–16 rennrot | **2,5–21,7** |
+| hinterer Umgang | **21,7–25,7** |
+| Halle unter dem Rang, **4,5 m** hoch (davor Erdreich und Stützmauer) | **7,5–25,7** |
+| Treppentürme **6 × 6 m** hinter Block 2, 4, 5 und 7, je x **15,5–21,5** ab Blockanfang | **25,7–31,7** |
+
+Die Treppengänge liegen in jedem Block bei x **1,5** und **26,5** ab Blockanfang.
+
+**Halle unter Block 4**, x ab Blockanfang:
+
+| Raum | x | y |
+|---|---|---|
+| Sanitätsstation, **drei** Liegen, Arztraum; Tür zum Weg mit Zufahrt bei x **4–5,6** | **0,3–10** | **7,8–25,4** |
+| WC Damen | **10,2–15** | **7,8–17** |
+| WC Herren | **15–20** | **7,8–17** |
+| Vorraum der WC, Tür zum Weg bei x **14–15,8** | **10,2–20** | **17,2–25,4** |
+| Kiosk mit Küche, Theke an der Rückwand | **20–28** | **7,8–25,4** |
+| Fanartikel, Theke an der Rückwand | **28–36,7** | **7,8–25,4** |
+
+Die Stützen unter dem Rang stehen alle **7,4 m** bei y **14**.
+
+**Halle unter Block 1 und 2, das Museum**, x ab Nordende:
+
+| Teil | x | y |
+|---|---|---|
+| Museum, Eingang vom Weg bei x **30** | **0–62** | **7,5–25,7** |
+| Modell der Strecke **1 : 500** | **10–50** | **8,5–10,5** |
+| **sechs** Rennwagen auf Podesten, je **4,4 × 1,8 m**, alle **9,5 m** ab x **4** | **4–53,4** | **15,5–17,3** |
+| **acht** Vitrinen an der Rückwand, je **5 m** | **3–56** | **23,8–24,8** |
+| WC und Kiosk | **62–74** | **7,5–25,7** |
+
+**Querschnitte.** Jede Reihe steigt **0,4 m**, Reihen **0,8 m** tief; vorderer Umgang **2,5 m**.
+
+| Tribüne | erste Reihe | letzte Reihe | hinterer Umgang | Tiefe |
+|---|---|---|---|---|
+| E | **1,5 m** | **10,7 m** | **4 m** | **25,7 m** |
+| F | **1,2 m** | **10,0 m** | **1,5 m** | **22,4 m** |
+| J | **1,2 m** | **11,2 m** | **1,5 m** | **24,8 m** |
+| K | **1,2 m** | **10,0 m** | **1,5 m** | **22,4 m** |
+| L Zuschauerhang | **0,8 m** | **40** Terrassen von **1,6 m**, je **0,55 m** höher, bis **ca. 22 m** | | **ca. 66 m** |
+
+Am Zuschauerhang steht auf jeder sechsten Terrasse ein Wellenbrecher, alle **ca. 9,6 m**.
+
 **Vom Tor zu den Plätzen.** Hinter dem Eingangstor führt ein breiter Weg aus Granitpflaster an der Rückseite der Haupttribüne entlang, gesäumt von Mastleuchten aus Messing und Opalglas. Von dort gehen die Treppentürme hinauf zum hinteren Umgang; zur Tribüne F geht man weiter nach Norden, zur Tribüne J nach Süden. Ins Innenfeld und zum Campingplatz führen die Fußgängerbrücken und der Tunnel T2, ins Fahrerlager die Brücke an der Startlinie und der Tunnel T.
 
 **Plätze.**
@@ -366,7 +415,7 @@ Türen gehen vom Flur in jeden Raum; das Fensterband liegt an der Gassenseite be
 | K | am Busstop | **5.000** | **23** | ohne |
 | L Zuschauerhang | an den S-Kurven und an Kurve 5 | **16.000** Stehplätze | Rasenterrassen | ohne |
 
-**Die Ränge, für alle Tribünen gleich.** Reihen von **0,8 m**, jede **0,4 m** höher als die vordere, die erste auf **1,2–1,5 m** über der Strecke; Sitze von **0,55 m** aus dunkelgrün lackiertem Holz auf Stahl, Treppengänge alle **25 m**. Vorn ein Umgang von **2,5 m** hinter der Leitplanke mit Fangzaun, hinten ein Umgang von **4 m** an der Rückwand. Geländer schwarz mit Sonnenstrahlen, Handläufe aus Chrom.
+**Die Ränge, für alle Tribünen gleich.** Reihen von **0,8 m**, jede **0,4 m** höher als die vordere, die erste auf **1,2–1,5 m** über der Strecke; Sitze von **0,55 m** aus dunkelgrün lackiertem Holz auf Stahl, Treppengänge alle **25 m**. Vorn ein Umgang von **2,5 m** hinter der Leitplanke mit Fangzaun, hinten ein Umgang von **4 m** an der Rückwand, an F, J und K von **1,5 m** *(Entwurf)*. Geländer schwarz mit Sonnenstrahlen, Handläufe aus Chrom.
 
 #### Haupttribüne E
 
@@ -393,7 +442,7 @@ An der Kehre 13, **150 × 22 m**, **vier** Blöcke, **23** Reihen. Sie blickt au
 
 #### Tribünen J und K
 
-**J** an Kurve 1 und der Schikane, **ca. 133 × 24 m**, **26** Reihen bis **13 m**; man sitzt direkt über dem Bremspunkt und sieht, wie sich das Feld in der Schikane sortiert. **K** am Busstop, **ca. 128 × 22 m**, **23** Reihen bis **12 m**. Beide ohne Dach; an der Rückwand gestufte Pylonen in Elfenbein mit Flaggenmasten aus Chrom, darunter Kiosk und WC.
+**J** an Kurve 1 und der Schikane, **ca. 133 × 25 m** *(Entwurf)*, **26** Reihen bis **11,2 m** *(Entwurf)*; man sitzt direkt über dem Bremspunkt und sieht, wie sich das Feld in der Schikane sortiert. **K** am Busstop, **ca. 128 × 22 m**, **23** Reihen bis **10,0 m** *(Entwurf)*. Beide ohne Dach; an der Rückwand gestufte Pylonen in Elfenbein mit Flaggenmasten aus Chrom, darunter Kiosk und WC.
 
 #### Zuschauerhang L
 

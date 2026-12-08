@@ -3794,8 +3794,8 @@ Fahrzeuge, Rufnamen und Abrollbehälter stehen im Fuhrparkdokument und im Organi
 |---|---|---|---|---|---|
 | E Haupttribüne | östlich der Start-Ziel-Geraden, gegenüber den Boxen | **300 × 26 m** | **12.000** | **24** | Dach **18 m** |
 | F | an Kurve 13 | **150 × 22 m** | **6.000** | **23** | Dach **14 m** |
-| J | an Kurve 1/2 | **ca. 133 × 24 m** | **6.000** | **26** | **13 m** |
-| K | am Busstop | **ca. 128 × 22 m** | **5.000** | **23** | **12 m** |
+| J | an Kurve 1/2 | **ca. 133 × 25 m** *(Entwurf)* | **6.000** | **26** | Reihen bis **11,2 m** *(Entwurf)* |
+| K | am Busstop | **ca. 128 × 22 m** | **5.000** | **23** | Reihen bis **10,0 m** *(Entwurf)* |
 | L Zuschauerhang | an den S-Kurven und an Kurve 5 | **ca. 3,5 ha** | **16.000** Stehplätze | Erdterrassen im natürlichen Hang | — |
 
 **Gemeinsam.** Reihentiefe **0,8 m**, Sitzbreite **0,55 m**, Treppengänge alle **ca. 25 m**; vorn ein Umgang von **2,5 m**, hinten von **4 m**. Sitze in Dunkelgrün, in den Blöcken der Haupttribüne Reihen in Rennrot; Geländer schwarz, Handläufe aus Chrom. Unter den Rängen Hallen mit Kiosken und Toiletten.

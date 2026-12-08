@@ -36,7 +36,7 @@ Eis- und Schneerennen
 - [[Bauwerksbuch_Rennstrecke]]
   - [[Bauwerksbuch_Rennstrecke#Kopf]]
   - [[Bauwerksbuch_Rennstrecke#Die Strecke · Sicherheit, Posten, Brücken und Tunnel]]
-  - [[Bauwerksbuch_Rennstrecke#Die Tribünen und der Besucherweg]]
+  - [[Bauwerksbuch_Rennstrecke#Grundriss mit Koordinaten · Tribünen]]
   - [[Bauwerksbuch_Rennstrecke#Im Winter]]
   - [[Bauwerksbuch_Rennstrecke#Nutzung heute]]
 - [[Buch_der_kleinen_Vereine]]
