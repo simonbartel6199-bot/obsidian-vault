@@ -554,7 +554,7 @@ Die Menschen von Klosterbrunn stehen im **Buch der Menschen Firbrooks**, Abschni
 | Kloster und Hochschule | Wren Halliwell (21), Studentin der Kirchenmusik |
 | Krankenhaus und Mönchsufer | Cecil Wolstenholme (79), Chirurg im Ruhestand |
 | Krankenhaus und Mönchsufer | Bethany Crowther (46), Lehrerin an der Grundschule Klosterbrunn |
-| Krankenhaus und Mönchsufer | Megan Bramwell (39), Bereichsleitung Frauenheilkunde und Geburtshilfe *(Entwurf)* |
+| Krankenhaus und Mönchsufer | Megan Bramwell (39), Bereichsleitung Frauenheilkunde und Geburtshilfe |
 | Krankenhaus und Mönchsufer | Hannah Sutherland (36), Apotheke am Park |
 | Krankenhaus und Mönchsufer | Anna Mnese (35), Ärztin in der Notaufnahme |
 | Krankenhaus und Mönchsufer | Harriet Moorhouse (34), Café am Park |

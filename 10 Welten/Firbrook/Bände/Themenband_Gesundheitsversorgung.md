@@ -101,7 +101,7 @@
 
 **Kim Johnstone**: Sie ist Fachpflegerin für Intensivpflege und hat unter Sian Gautier gearbeitet. Als Gautier Pflegedirektorin wurde, übernahm sie deren Stelle. Bei Großschadenslagen weiß sie als Erste, wie viele Betten frei sind.
 
-**Megan Bramwell**: Als Bereichsleitung Frauenheilkunde und Geburtshilfe *(Entwurf)* führt sie auch die Station Nuala und erzählt jedem neuen Kurs die Geschichte der Nuala.
+**Megan Bramwell**: Als Bereichsleitung Frauenheilkunde und Geburtshilfe führt sie auch die Station Nuala und erzählt jedem neuen Kurs die Geschichte der Nuala.
 
 **Maria Llewellyn**: Sie ist Kinderkrankenpflegerin und hat durchgesetzt, dass Eltern auf der Station übernachten können. Im Advent liest sie mit Dr. Beaton auf der Station vor.
 
@@ -149,7 +149,7 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 | **Gartenfeld** | Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie | **drei**: am Bahnhofsplatz 1, am Proinsiasplatz 3, an der Herluinstraße 116 | Priya Kennedy (38), Solène Mercier (35), Aurélie Chevalier-Brandt (44), Teodora Vasileiou (41) |
 | **Fischerwiek** | Hausarzt Sveinssonstraße 24, Kinderarztpraxis Dr. Bancroft Sveinssonstraße 28, Zahnarzt Sveinssonstraße 22 | Sveinssonstraße 26 | Dr. Kelly Bancroft (44) |
 | **Klosterbrunn** | das Krankenhaus; Ärztinnen und Ärzte mit Praxis im Erdgeschoss ihrer Cottages; Physiotherapie | **Apotheke am Park**, Ó-Ceallaigh-Straße 32 | Hannah Sutherland (36) und Kiana Saleh (33), die die Apotheke gemeinsam führen; Virginie Archambault (43), Yuki Sato (26) |
-| **Unterstadt** | zwei Hausarztpraxen am Aubry-Ring *(Entwurf)* | **Apotheke am Dónalsplatz**, Dónalsplatz 4 *(Entwurf)* | Arjun Gupta (35) |
+| **Unterstadt** | zwei Hausarztpraxen am Aubry-Ring | **Apotheke am Dónalsplatz**, Dónalsplatz 4 | Arjun Gupta (35) |
 | **Kirchacker** | das Versorgungszentrum (Kapitel 3) | im Versorgungszentrum | Kapitel 3 |
 
 **Die Apotheken.** Die Apotheken teilen sich die Nacht- und Wochenenddienste im Wechsel; Hannah Sutherland hat den Plan von halb Klosterbrunn im Kopf und reicht nachts durch die Klappe, wenn nötig, auch eine Tasse Tee. Natalie Winter in der Neustadt und Hannah Sutherland am Park mischen noch Salben mit **Steinöl** nach einem alten Rezept aus dem Tal; im Winter verkaufen sie mehr davon als Hustensaft.
@@ -197,9 +197,9 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 
 | Dorf | Rollende Praxis | Weg zum Krankenhaus | Rettungsdienst |
 |---|---|---|---|
-| **Glenhaven** | montags und donnerstags nachmittags | Straßenbahn Linie 2, rund 6,3 km *(Entwurf)* | NKTW im Dorf; NEF und RTW von der Wache, 6,3 km, rund 9 Minuten |
-| **Neelville** | dienstags und freitags nachmittags | Regionalbus oder Bahn, rund 13,1 km *(Entwurf)* | NKTW im Feuerwehrhaus; NEF und RTW 13,1 km, rund 15 Minuten |
-| **Candlewick** | mittwochs nachmittags | Passbus, rund 11,3 km *(Entwurf)* | NKTW am Ostende der Main Street; NEF und RTW 11,3 km, rund 14 Minuten |
+| **Glenhaven** | montags und donnerstags nachmittags | Straßenbahn Linie 2, rund 6,3 km | NKTW im Dorf; NEF und RTW von der Wache, 6,3 km, rund 9 Minuten |
+| **Neelville** | dienstags und freitags nachmittags | Regionalbus oder Bahn, rund 13,1 km | NKTW im Feuerwehrhaus; NEF und RTW 13,1 km, rund 15 Minuten |
+| **Candlewick** | mittwochs nachmittags | Passbus, rund 11,3 km | NKTW am Ostende der Main Street; NEF und RTW 11,3 km, rund 14 Minuten |
 
 **Die Rollende Praxis.** Ein Fahrzeug mit Sprechzimmer, Liege, Labor für das Nötigste und Kühlschrank, das **Dr. Valérie Côté** selbst besitzt und selbst fährt. Sie hält auf dem Dorfplatz, die Leute kommen mit dem Termin oder ohne. Rezepte schickt sie an die Apotheke im Versorgungszentrum; wer Medikamente nicht abholen kann, bekommt sie mit dem Bus, in Candlewick im Winter auch mit dem Schneemobil von Amaury Dunbar, dem Polizisten im Außenposten (Organisationsband Polizei).
 
@@ -242,7 +242,7 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 
 **Luftrettung.** Die Station am Westrand von Klosterbrunn besteht seit **1975**, betrieben von der **DRF**; der Hubschrauber „Christoph Silverpeak“ fliegt mit Notärzten des Krankenhauses und landet am Krankenhaus auf der Landestelle an der Liegewiese am Kanal (Organisationsband Rettungsdienst, Viertelband Nordwest).
 
-**Bergwacht.** Eigener Verein mit Bergrettungswache an der Talstation, rund **70** Aktive, Leitung Tristram Chisholm; von ihren vier Ärztinnen und Ärzten kommen drei aus dem Krankenhaus, Virginie Archambault hat eine eigene Praxis (Organisationsband Bergwacht). *(Entwurf)*
+**Bergwacht.** Eigener Verein mit Bergrettungswache an der Talstation, rund **70** Aktive, Leitung Tristram Chisholm; von ihren vier Ärztinnen und Ärzten kommen drei aus dem Krankenhaus, Virginie Archambault hat eine eigene Praxis (Organisationsband Bergwacht).
 
 ## 10 · Gesundheitsamt
 

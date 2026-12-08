@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - fährt jeden Morgen die erste Kabine selbst, wie einst Friedrich Lindemann (Themenband Nahverkehr)
 - Betriebsleiterin der Bergbahnen
-- Betriebsleiterin der Bergbahnen *(Entwurf)*
+- Betriebsleiterin der Bergbahnen
 - Störung und Bergung an der Seilbahn
 - fährt jeden Morgen die erste Kabine selbst, wie einst Friedrich Lindemann
 

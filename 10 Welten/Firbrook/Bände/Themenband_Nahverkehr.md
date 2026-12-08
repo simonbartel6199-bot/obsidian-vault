@@ -13,7 +13,7 @@
 | | |
 |---|---|
 | **Träger** | **Firbrooker Verkehrsbetriebe (FVB)**, städtisch |
-| **Betriebszweige** | Straßenbahn · Bus · Bahn · Güterverkehr · Bergbahnen (Seilbahn, Lifte, Pisten) *(Entwurf)* |
+| **Betriebszweige** | Straßenbahn · Bus · Bahn · Güterverkehr · Bergbahnen (Seilbahn, Lifte, Pisten) |
 | **Straßenbahn** | Meterspur, **4** Linien (1, 2, 3, E), Strecke **ca. 31 km**, Linien zusammen **ca. 33 km**, **67** Haltestellen |
 | **Straßenbahnwagen** | **16** DÜWAG GT8 (Zweirichtung) · **10** DÜWAG ET12 „Tatzelwurm“ (Einrichtung) |
 | **Bus** | **8** Linien: Regionalbus Vorland, Passbus Salzpass, Passbus Pilgrims Pass, Wanderbus Nord und Süd (Sommer), Skibus (Winter), Shuttle Arena und Shuttle Stadion (Spieltage) |
@@ -26,7 +26,7 @@
 | **Beschäftigte** | **ca. 315**, dazu im Winter **ca. 25** Saisonkräfte der Bergbahnen |
 | **Leitung** | Geschäftsführerin Seonaid Whitaker |
 
-**Was es gibt.** Die Stadt fährt ihren ganzen Nahverkehr selbst. Ein einziger stadteigener Betrieb betreibt alle fünf Zweige: die Straßenbahn, die das Rückgrat in der Stadt bildet, die Busse, die die Stadt mit dem Vorland, den Pässen und den Zielen am Berg verbinden, die Bahn hinaus aus dem Tal, den Güterverkehr ins Tal und die Seilbahn auf den Gipfel *(Entwurf)*. Es gibt keinen fremden Betreiber, keine ausgeschriebenen Lose und keinen Flickenteppich aus Unternehmen; wer im Tal fährt, fährt mit den Verkehrsbetrieben.
+**Was es gibt.** Die Stadt fährt ihren ganzen Nahverkehr selbst. Ein einziger stadteigener Betrieb betreibt alle fünf Zweige: die Straßenbahn, die das Rückgrat in der Stadt bildet, die Busse, die die Stadt mit dem Vorland, den Pässen und den Zielen am Berg verbinden, die Bahn hinaus aus dem Tal, den Güterverkehr ins Tal und die Seilbahn auf den Gipfel. Es gibt keinen fremden Betreiber, keine ausgeschriebenen Lose und keinen Flickenteppich aus Unternehmen; wer im Tal fährt, fährt mit den Verkehrsbetrieben.
 
 **Wie es zusammenhängt.** In der bebauten Stadt fährt die Straßenbahn, im 10-Minuten-Takt auf allen Linien. Die Busse fahren über die Hauptachsen hinaus und halten in der Stadt nur an Straßenbahnhaltestellen, damit sich beide nicht Konkurrenz machen. Alles trifft sich am Bahnhofsplatz, wo Züge, Busse und drei Straßenbahnlinien Bahnsteig an Bahnsteig halten; die Linie 2 kreuzt die Linie 1 am Hauptplatz und den Aubry-Ring an der Sveinsson- und an der Senovirastraße.
 
@@ -51,7 +51,7 @@
 | Fahrdienst Straßenbahn | **ca. 95** Fahrerinnen und Fahrer |
 | Fahrdienst Bus | **ca. 50** |
 | Fahrdienst Bahn | **ca. 37**: **ca. 23** Triebfahrzeugführerinnen und -führer, **ca. 14** Zugbegleiter im RE |
-| Bergbahnen | **ca. 35**, davon **ca. 20** an der Seilbahn (Kabinenbegleiter und Maschinisten), dazu Kasse, Werkstatt und Verwaltung *(Entwurf)*; im Winter **ca. 25** Saisonkräfte dazu (Organisationsband Bergbahnen) |
+| Bergbahnen | **ca. 35**, davon **ca. 20** an der Seilbahn (Kabinenbegleiter und Maschinisten), dazu Kasse, Werkstatt und Verwaltung; im Winter **ca. 25** Saisonkräfte dazu (Organisationsband Bergbahnen) |
 | Werkstätten | **ca. 50**: Straßenbahn, Bus, Bahn, Gleis- und Fahrleitungsbau; bilden Mechatroniker und Elektroniker aus |
 | Leitstelle und Verkehrsaufsicht | **ca. 15** |
 | Kundencenter, Fahrkarten, Verwaltung | **ca. 35** |
@@ -291,7 +291,7 @@ Mit Ein- und Aussteigen fährt je Abschnitt etwa alle **10 Minuten** eine Kabine
 
 Bei Sturm steht die Bahn still; seit 1994 gilt das ohne Ausnahme.
 
-**Leitung.** Orlaith Noonan (Kapitel 2); an der Bahn arbeiten **ca. 20** Beschäftigte: Kabinenbegleiter und Maschinisten; Kasse, Werkstatt und Verwaltung zählt der Organisationsband Bergbahnen *(Entwurf)*. Lifte und Pisten: Organisationsband Bergbahnen.
+**Leitung.** Orlaith Noonan (Kapitel 2); an der Bahn arbeiten **ca. 20** Beschäftigte: Kabinenbegleiter und Maschinisten; Kasse, Werkstatt und Verwaltung zählt der Organisationsband Bergbahnen. Lifte und Pisten: Organisationsband Bergbahnen.
 
 **Im Advent.** An den Abenden fährt die **Sternfahrt**: Die Kabinen sind innen nur von LED-Kerzen in Laternen beleuchtet, außen hängt an jeder ein Stern. Oben warten das Berggasthaus und der Blick auf die beleuchtete Stadt.
 

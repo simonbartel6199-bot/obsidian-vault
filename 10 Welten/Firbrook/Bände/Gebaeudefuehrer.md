@@ -3939,7 +3939,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 - **Zierrat:** an allen Stationen Schriftbänder in geschnitzten Holzlettern, Laternen an den Stützen der Hallen.
 
 
-### ST-66 · Bergrettungswache · **C** *(Entwurf)*
+### ST-66 · Bergrettungswache · **C**
 
 *Baujahr 2006 · Rustikalstil der Nationalparkbauten wie die Talstation; Feldstein, Rundholz und Zedernschindeln · außerhalb der Ortslage, neben der Talstation der Seilbahn · Ategnatastraße 39*
 
@@ -4709,7 +4709,7 @@ Stufe C: 4 · Stufe E: 1 · zusammen 5 Einträge.
 | ST-63 | Grand Hôtel de la Gare | B | Stadt, Gartenfeld |
 | ST-64 | Trainingszentrum Firbrook Athletic | B | Stadt, Unterstadt |
 | ST-65 | Spital der Nuala | A | Stadt, Neustadt |
-| ST-66 | Bergrettungswache *(Entwurf)* | C | Stadt, außerhalb der Ortslage |
+| ST-66 | Bergrettungswache | C | Stadt, außerhalb der Ortslage |
 | DK-01 | Das Bergdorf mit seinen Bauernhöfen | E | Glenhaven, Ortslage |
 | DK-02 | Kirche mit Kirchhof | C | Glenhaven, Ortslage |
 | DK-03 | Rathaus | C | Glenhaven, Ortslage |

@@ -240,7 +240,7 @@ Berg und Tin teilen sich die Zeitungen. Hadley isst bei Ferguson, Greenwood sitz
 
 **Hamish Drummond (73), Bewohner** — fuhr vierzig Jahre Straßenbahn auf der Linie 1 und wohnt im dritten Stock über der Allee. Sitzt morgens am Fenster und hält die Uhr, wann die Bahn vorbeikommt; ist sie eine Minute zu spät, sagt er es am Abend dem Fahrer.
 
-**Priya Kennedy (38), Hausärztin** — Praxis im Erdgeschoss eines Hauses an der Herluinstraße 118 *(Entwurf)*, zu Fuß zum Bahnhof und zu den Schulen. Fährt Hausbesuche mit dem Rad und hat im Korb immer Pflaster und Gummibärchen, für beides gleich viele Abnehmer.
+**Priya Kennedy (38), Hausärztin** — Praxis im Erdgeschoss eines Hauses an der Herluinstraße 118, zu Fuß zum Bahnhof und zu den Schulen. Fährt Hausbesuche mit dem Rad und hat im Korb immer Pflaster und Gummibärchen, für beides gleich viele Abnehmer.
 
 **Tobias Seidel (42), Briefträger** — trägt die Post im Bahnhofsviertel aus, Haus für Haus und Geschoss für Geschoss. Weiß, wer verliebt ist, weil die Briefe wieder mehr werden, und erzählt es niemandem außer dem Hund im zweiten Hof.
 
@@ -352,7 +352,7 @@ Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie
 
 ---
 
-**Verteilung Gartenfeld.** Je zehn Benannte in vier Teilgebieten und dreizehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern: 54, davon 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood), 41 neu; 26 Frauen und 28 Männer *(Entwurf)*. Alter von 8 bis 76, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß.
+**Verteilung Gartenfeld.** Je zehn Benannte in vier Teilgebieten und dreizehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern: 54, davon 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood), 41 neu; 26 Frauen und 28 Männer. Alter von 8 bis 76, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß.
 
 
 ## Fischerwiek
@@ -601,7 +601,7 @@ Kirkby kocht mittags bei Lennox und studiert bei Gelium, die im Klostercafé ihr
 
 *die Pavillons im Park, Rettungswache, Apotheke, Blumen und Café gegenüber und die alten Cottages am Kanal*
 
-**Cecil Wolstenholme (79), Chirurg im Ruhestand** — hat vierzig Jahre im Krankenhaus operiert und wohnt im Cottage seiner Großeltern am Mönchsufer, gegenüber dem Park. Geht jeden Morgen kurz nach sechs *(Entwurf)* über die Brücke ins Café am Park, um zu hören, was in der Nacht los war, und sagt dazu nichts.
+**Cecil Wolstenholme (79), Chirurg im Ruhestand** — hat vierzig Jahre im Krankenhaus operiert und wohnt im Cottage seiner Großeltern am Mönchsufer, gegenüber dem Park. Geht jeden Morgen kurz nach sechs über die Brücke ins Café am Park, um zu hören, was in der Nacht los war, und sagt dazu nichts.
 
 **Bethany Crowther (46), Lehrerin an der Grundschule Klosterbrunn** — wohnt im Cottage ihres Urgroßvaters Wilfred, das 1927 bis zum Fensterbrett im Wasser stand, und zeigt jeder dritten Klasse die Marke an ihrer Hauswand. Hat dieselbe Marke an jedes Nachbarhaus nachgezogen, als die Farbe verblasste.
 
@@ -611,7 +611,7 @@ Kirkby kocht mittags bei Lennox und studiert bei Gelium, die im Klostercafé ihr
 
 **Anna Mnese (35), Ärztin in der Notaufnahme** — hat sich den Witz über ihren Namen in jeder Übergabe angehört und fragt inzwischen selbst als Erstes: „Was ist passiert?“ Schläft nach dem Nachtdienst zwei Stunden auf dem Sofa im Café am Park, bevor sie heimfährt.
 
-**Harriet Moorhouse (34), Café am Park** — backt Scones und Kuchen ab fünf Uhr, damit um sechs, wenn der Nachtdienst endet *(Entwurf)*, alles da ist. Kennt die Schichten des Krankenhauses besser als den Kalender.
+**Harriet Moorhouse (34), Café am Park** — backt Scones und Kuchen ab fünf Uhr, damit um sechs, wenn der Nachtdienst endet, alles da ist. Kennt die Schichten des Krankenhauses besser als den Kalender.
 
 **Saga Rushworth (32), Hebamme** — hat in fünf Jahren rund dreihundert Kinder des Tals auf die Welt geholt und schreibt jedem einen Zettel mit Datum, Uhrzeit und Wetter. Wohnt zur Miete über der Apotheke und hört nachts das Telefon schon im Schlaf.
 

@@ -148,7 +148,7 @@ Die Wehr ist **rein ehrenamtlich**, ohne Tagbereitschaft und ohne Wachbesetzung.
 | **Strom und Energie** | Matthieu Leroux (33) | Ingenieur für das Stromnetz der Stadtwerke | Leitungen, Umspannwerk |
 | **Bahn** | Kenneth Fairweather (66) | Betriebsleiter Bahn | Bahnhof, Gleise, Oberleitung |
 | **Straßenbahn** | Gaétan Lapointe (64) | Betriebsleiter Straßenbahn | Unfälle mit der Straßenbahn, Fahrleitung, Bergung von Wagen |
-| **Seilbahn** | Orlaith Noonan (38) | Betriebsleiterin der Bergbahnen *(Entwurf)* | Störung und Bergung an der Seilbahn |
+| **Seilbahn** | Orlaith Noonan (38) | Betriebsleiterin der Bergbahnen | Störung und Bergung an der Seilbahn |
 | **Abwasser und Kanal** | Aline Pothier (41) | Leitung Abwasser der Stadtwerke | Kanäle, Pumpwerke, Kläranlage, Stoffe im Abwasser |
 | **Fernwärme und Heizkraftwerk** | Damaris Desmarais (44) | Leitung Erzeugung der Stadtwerke | Heizkraftwerk, Fernwärmeleitungen, Übergabestationen |
 | **Lawinen** | Brian Power (54) | Leitung Bauhof, Mitglied der Lawinenkommission | Lawinen an Pässen, Seilbahn und Pisten |

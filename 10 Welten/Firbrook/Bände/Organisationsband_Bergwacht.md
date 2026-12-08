@@ -18,7 +18,7 @@
 | **Finanzierung** | **Land:** Zuschüsse für Fahrzeuge, Funk und Ausrüstung. **Krankenkassen:** eine Pauschale je Einsatz mit Patient. **Seilbahn:** ein Vertrag über den Pistendienst im Skigebiet und die Bergung aus der Bahn. **Stadt:** das Grundstück der Wache und ein jährlicher Zuschuss. **Spenden und Fördermitglieder** für alles Übrige |
 | **Wer über Anschaffungen entscheidet** | der Vorstand des Vereins mit der Bereitschaftsleitung; Fahrzeuge mit Zuschuss des Landes nach dessen Zusage |
 | **Zuständigkeitsgebiet** | das ganze Gebirge um das Tal: Nationalpark, Almen, Gletscher und Hütten, das Skigebiet am Hausberg mit Pisten, Liften und Rodelweg, die Seilbahn und die Passstraßen außerhalb der Dörfer |
-| **Standorte** | **Bergrettungswache** an der Talstation der Seilbahn (GF ST-66 *(Entwurf)*, ST-46); **Stützpunkt** in der Bergstation; die Schutzhütten im Gebirge als Unterstand (Kapitel 4) |
+| **Standorte** | **Bergrettungswache** an der Talstation der Seilbahn (GF ST-66, ST-46); **Stützpunkt** in der Bergstation; die Schutzhütten im Gebirge als Unterstand (Kapitel 4) |
 | **Personalstärke** | rund **70** aktive Einsatzkräfte, rund **15** Anwärterinnen und Anwärter, rund **20** in der Jugend; dazu rund **800** Fördermitglieder |
 | **Fahrzeugzahl** | 6 Fahrzeuge, dazu Schneemobile, Quad und Anhänger (Kapitel 5) |
 | **Gründung** | **1951**, im Lawinenwinter, durch den Bergführer Rory MacAskill |
@@ -45,9 +45,9 @@
 
 **1499–1501 · Der Krieg am Pilgrims Pass.** An der Passhöhe sterben über sechzig Männer. **Bruder Daithí** geht mit zwei Maultieren zwischen den Fronten hinauf und trägt die Verwundeten beider Seiten ins Hospiz, ohne nach der Farbe zu fragen.
 
-**1689 · Der Hungerwinter.** Die Pässe bleiben bis in den Juni zu, kein Säumer kommt mit Korn ins Tal. Der Säumer **Naoise Fitzgerald** versucht es im März auf Schneeschuhen über den Salzpass und kommt nicht zurück; seine Schwester **Méabh** findet ihn mit den Hunden des Hospizes in einer Wächte, lebend. *(Entwurf)*
+**1689 · Der Hungerwinter.** Die Pässe bleiben bis in den Juni zu, kein Säumer kommt mit Korn ins Tal. Der Säumer **Naoise Fitzgerald** versucht es im März auf Schneeschuhen über den Salzpass und kommt nicht zurück; seine Schwester **Méabh** findet ihn mit den Hunden des Hospizes in einer Wächte, lebend.
 
-**1741 · Die Stille Halde.** Am Osthang geht in der Nacht ein Bergsturz nieder und begräbt den Weiler Ollersgrund mit allen, die darin schlafen. Niemand gräbt sie aus. Die Stelle heißt seitdem die Stille Halde. *(Entwurf)*
+**1741 · Die Stille Halde.** Am Osthang geht in der Nacht ein Bergsturz nieder und begräbt den Weiler Ollersgrund mit allen, die darin schlafen. Niemand gräbt sie aus. Die Stelle heißt seitdem die Stille Halde.
 
 **1811 · Die Hunde des Klosters.** Mit der Kommende geht das Hospiz an das Kloster. **Bruder Diarmuid** hält dort zwei große Hunde, Barra und Cù, die Verschüttete im Schnee finden. Er geht mit ihnen jeden Wintermorgen den Pass ab, dreißig Winter lang.
 
@@ -57,7 +57,7 @@
 
 ### 1870 bis 1950 · Die Bergführer
 
-**1870er · Die Rückkehrer.** Mit den Rückkehrern aus Übersee wird Candlewick am Miner's Lake gegründet, und der Weg über den Pilgrims Pass wird wieder begangen. Die Hunde des Klosters bleiben, bis 1932 Passbus und Berggasthaus kommen. *(Entwurf)*
+**1870er · Die Rückkehrer.** Mit den Rückkehrern aus Übersee wird Candlewick am Miner's Lake gegründet, und der Weg über den Pilgrims Pass wird wieder begangen. Die Hunde des Klosters bleiben, bis 1932 Passbus und Berggasthaus kommen.
 
 **1909 · Das Bergrennen.** Beim Bergrennen auf der Passstraße stürzt ein Wagen in die Schlucht unter der obersten Kehre. Der Bergführer **Setanta Howell** seilt sich mit zwei Säumern ab und zieht den Fahrer an einem Pferdegeschirr herauf. Der Automobilclub schenkt ihm danach das erste Seil aus Hanf und Draht, das im Tal zu kaufen ist.
 
@@ -81,17 +81,17 @@
 
 ### 1984 bis heute · Die Bergwacht im Nationalpark
 
-**1984 · Der Nationalpark.** Keith Ulfsson setzt den Nationalpark durch. Die Bergwacht bekommt den Auftrag, mit den Rangern die Wege und das Rettungsgerät in den Hütten des Bergsteigervereins im Blick zu behalten; *(Entwurf)* der erste Ranger, **Taran Humphreys**, und der Hüttenwart der Bergwacht, **Connor O'Reilly**, gehen jeden Herbst gemeinsam alle Hütten ab.
+**1984 · Der Nationalpark.** Keith Ulfsson setzt den Nationalpark durch. Die Bergwacht bekommt den Auftrag, mit den Rangern die Wege und das Rettungsgerät in den Hütten des Bergsteigervereins im Blick zu behalten; der erste Ranger, **Taran Humphreys**, und der Hüttenwart der Bergwacht, **Connor O'Reilly**, gehen jeden Herbst gemeinsam alle Hütten ab.
 
 **1988 · Die erste Leiterin.** **Olwyn Meredith**, Krankenschwester im Krankenhaus und seit zwanzig Jahren dabei, wird die erste Frau an der Spitze der Bergwacht. Sie führt die Ausbildung in Erster Hilfe am Berg ein, die bis heute jede Anwärterin und jeder Anwärter macht.
 
-**1994 · Das Unglück an der Seilbahn.** Am Sonntag, dem 16. Januar, reißt bei Sturm ein Tragseil, eine Gondel stürzt ab, sechs Menschen sterben, unter ihnen der Gondelbegleiter Colm Ó Maolagáin. Die zweite Gondel hängt mit vierzehn Gästen über dem Wald. Der junge Techniker der Bahn, **Fiachra McEwan**, steigt nachts über das Seil zu ihr hinaus und hält die Gäste ruhig; die Bergwacht seilt sie in der Nacht einzeln ab, unten nimmt **Owyn Phillips** jeden in Empfang und bringt ihn zur Straße, bis zum Morgen. *(Entwurf)* Seitdem übt die Bergwacht die Bergung aus der Bahn jedes Jahr vor der Wintersaison.
+**1994 · Das Unglück an der Seilbahn.** Am Sonntag, dem 16. Januar, reißt bei Sturm ein Tragseil, eine Gondel stürzt ab, sechs Menschen sterben, unter ihnen der Gondelbegleiter Colm Ó Maolagáin. Die zweite Gondel hängt mit vierzehn Gästen über dem Wald. Der junge Techniker der Bahn, **Fiachra McEwan**, steigt nachts über das Seil zu ihr hinaus und hält die Gäste ruhig; die Bergwacht seilt sie in der Nacht einzeln ab, unten nimmt **Owyn Phillips** jeden in Empfang und bringt ihn zur Straße, bis zum Morgen. Seitdem übt die Bergwacht die Bergung aus der Bahn jedes Jahr vor der Wintersaison.
 
 > **Was das bedeutet:** Die Bergwacht trägt seit 1994 die Toten der Seilbahn mit. Die Tafel an der Talstation hängt neben ihrer Wache.
 
 **1999 · Der Kessel.** Lawinen schneiden Glenhaven zwei Wochen lang von der Stadt ab. **Alastair MacGlashan**, Leiter der Bergwacht, versorgt das Dorf zu Fuß und mit dem Hubschrauber mit Brot, Medikamenten und Heizöl. Der Pilot **Jamie Walters** fliegt jeden Tag, an dem der Nebel es zulässt, elfmal in zwei Wochen. Niemand stirbt.
 
-**2003 · Die Luftretter.** **Aidan Preece** ist der erste Luftretter der Bergwacht, der mit der Winde vom Rettungshubschrauber zu den Verletzten hinuntergelassen wird; sein erster Einsatz ist ein Kletterer in der Nordwand des Edelweißkopfs. *(Entwurf)*
+**2003 · Die Luftretter.** **Aidan Preece** ist der erste Luftretter der Bergwacht, der mit der Winde vom Rettungshubschrauber zu den Verletzten hinuntergelassen wird; sein erster Einsatz ist ein Kletterer in der Nordwand des Edelweißkopfs.
 
 **2013 · Die Mure.** Über dem Kessel verschüttet eine Mure Teile von Glenhaven; drei Menschen sterben. Die Bergwacht gräbt drei Tage lang mit Feuerwehr und Rettungsdienst. **Caitriona Keith** findet mit ihrer Hündin Molly zwei Verschüttete lebend, **Fynn O'Neill** holt mit der Feuerwehr einen Mann aus einem Keller unter dem Schlamm. Danach baut Caitriona Keith die Hundestaffel der Bergwacht auf.
 
@@ -130,7 +130,7 @@
 | **Hundestaffel** | 4 Teams aus Hundeführerin oder Hundeführer und Hund | Lawinensuche, Flächensuche nach Vermissten, Trümmersuche |
 | **Drohne** | 3 Pilotinnen und Piloten | Suche mit Wärmebild bei Nacht und im Wald |
 | **Einsatzleitung** | 6 Einsatzleiterinnen und Einsatzleiter | Führung am Einsatzort, Verbindung zur Leitstelle und zum Hubschrauber |
-| **Ärztinnen und Ärzte** | 4, drei aus dem Krankenhaus, eine mit eigener Praxis *(Entwurf)* | Notfallmedizin am Berg, Ausbildung in Erster Hilfe |
+| **Ärztinnen und Ärzte** | 4, drei aus dem Krankenhaus, eine mit eigener Praxis | Notfallmedizin am Berg, Ausbildung in Erster Hilfe |
 
 ### Dienstformen
 
@@ -170,7 +170,7 @@ Eine Wintersaison hat rund 120 Tage. Der Pistendienst braucht an jedem Tag 3 Ein
 
 ### Bergrettungswache, Ategnatastraße 39
 
-Das eigene Haus der Bergwacht (GF ST-66 *(Entwurf)*) steht neben der Talstation (GF ST-46), am Ende der Ategnatastraße, vor dem Weiher Nordost. Gebaut im Stil der Talstation: Erdgeschoss aus Feldstein, Obergeschoss aus Rundholz, steiles Satteldach mit Zedernschindeln. Das Grundstück gehört der Stadt, das Haus dem Verein.
+Das eigene Haus der Bergwacht (GF ST-66) steht neben der Talstation (GF ST-46), am Ende der Ategnatastraße, vor dem Weiher Nordost. Gebaut im Stil der Talstation: Erdgeschoss aus Feldstein, Obergeschoss aus Rundholz, steiles Satteldach mit Zedernschindeln. Das Grundstück gehört der Stadt, das Haus dem Verein.
 
 | Geschoss | Räume |
 |---|---|
@@ -455,7 +455,7 @@ Am Samstag vor dem vierten Advent, nach dem letzten Pistendienst des Tages, in d
 
 ### Fackelabfahrt
 
-Am Samstag vor Ostern fährt die Bergwacht zum Ende der Skisaison nach der letzten Bahn mit Fackeln die Gipfelabfahrt hinunter, in einer Reihe, langsam, bis zur Mittelstation *(Entwurf)*. Die Stadt schaut von der Seilbahnwiese zu. Vorne fährt Tristram Chisholm, hinten der Akja mit den Jüngsten aus der Jugend. Unten gibt es Tee und Suppe gegen Spende; es ist der größte Spendenabend des Jahres.
+Am Samstag vor Ostern fährt die Bergwacht zum Ende der Skisaison nach der letzten Bahn mit Fackeln die Gipfelabfahrt hinunter, in einer Reihe, langsam, bis zur Mittelstation. Die Stadt schaut von der Seilbahnwiese zu. Vorne fährt Tristram Chisholm, hinten der Akja mit den Jüngsten aus der Jugend. Unten gibt es Tee und Suppe gegen Spende; es ist der größte Spendenabend des Jahres.
 
 ### Umgangston
 

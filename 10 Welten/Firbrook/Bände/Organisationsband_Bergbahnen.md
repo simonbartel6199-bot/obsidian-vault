@@ -18,7 +18,7 @@
 | **Finanzierung** | Fahrkarten der Seilbahn und Skipässe; was sie nicht decken, trägt wie bei der ganzen FVB der Gewinn der Stadtwerke mit (Themenband Nahverkehr) |
 | **Wer über Anschaffungen entscheidet** | die Betriebsleitung mit der Geschäftsführung der FVB; große Anschaffungen wie Kabinen oder Pistenraupen die Stadt |
 | **Was dazugehört** | Pendelbahn in zwei Abschnitten; Sessellift Nordalm, Sessellift Südalm, Schlepplift Mittelstation, Übungslift Talstation; rund **16 km** Pisten; Rodelweg von der Mittel- zur Talstation; Pistenpräparierung |
-| **Was nicht dazugehört** | Skischule und Verleih an der Talstation sind an Bernardo Sutherland verpachtet *(Entwurf)*; das Berggasthaus an der Bergstation; Lawinensprengung und Sperren (Lawinendienst des Bauhofs); Pistenrettung (Bergwacht) |
+| **Was nicht dazugehört** | Skischule und Verleih an der Talstation sind an Bernardo Sutherland verpachtet; das Berggasthaus an der Bergstation; Lawinensprengung und Sperren (Lawinendienst des Bauhofs); Pistenrettung (Bergwacht) |
 | **Standorte** | Tal-, Mittel- und Bergstation (GF ST-46), die Liftstationen auf den Almen, die Garage der Pistenraupen (Kapitel 4) |
 | **Personalstärke** | rund **35** das ganze Jahr, davon rund **20** an der Pendelbahn; im Winter rund **25** Saisonkräfte dazu, zusammen rund **60** |
 | **Fahrzeuge** | rund **4** Pistenraupen, dazu Schneemobile und Dienstfahrzeuge (Kapitel 5) |
@@ -53,7 +53,7 @@
 
 **1966 · Schlepplift Mittelstation.** Der zweite Lift erschließt die Hänge um die Mittelstation.
 
-**1972 · Sessellift Nordalm.** Ein Einsessellift führt von oberhalb der Mittelstation über die Nordalm hinauf; **1978** folgt der Sessellift Südalm, dessen Talstation unterhalb der Mittelstation liegt. *(Entwurf)*
+**1972 · Sessellift Nordalm.** Ein Einsessellift führt von oberhalb der Mittelstation über die Nordalm hinauf; **1978** folgt der Sessellift Südalm, dessen Talstation unterhalb der Mittelstation liegt.
 
 **Isabel McNeil (1931–2019), Ingenieurin** — die erste Frau im technischen Dienst der Stadt. Plante beide Sessellifte, setzte sie so, dass kein Baum für die Trasse fallen musste, der nicht ohnehin fallen sollte, und stieg bei der Abnahme jeder Stütze selbst hinauf. Sagte über die Lifte: „Sie sollen aussehen, als hätte der Berg sie sich gewünscht.“
 
@@ -63,7 +63,7 @@
 
 ### Das Unglück (1994–1996)
 
-**1994 · Der 16. Januar.** Ein Sonntag mit Sturm. Am Nachmittag reißt im ersten Abschnitt ein Tragseil aus der Verankerung, eine Gondel stürzt ab, sechs Menschen sterben, unter ihnen der Begleiter **Colm Ó Maolagáin**, der seit dreißig Jahren mit der Bahn fuhr. Die zweite Gondel hängt mit vierzehn Gästen über dem Wald. Der junge Techniker **Fiachra McEwan** steigt nachts über das Seil zu ihr und hält die Leute ruhig, bis die Bergwacht sie in der Nacht abseilt (Geschichtsbuch; Organisationsband Bergwacht). Am nächsten Tag kommen die Leute von der Bahn in die Talstation, obwohl nichts fährt, und sitzen zusammen. *(Entwurf)*
+**1994 · Der 16. Januar.** Ein Sonntag mit Sturm. Am Nachmittag reißt im ersten Abschnitt ein Tragseil aus der Verankerung, eine Gondel stürzt ab, sechs Menschen sterben, unter ihnen der Begleiter **Colm Ó Maolagáin**, der seit dreißig Jahren mit der Bahn fuhr. Die zweite Gondel hängt mit vierzehn Gästen über dem Wald. Der junge Techniker **Fiachra McEwan** steigt nachts über das Seil zu ihr und hält die Leute ruhig, bis die Bergwacht sie in der Nacht abseilt (Geschichtsbuch; Organisationsband Bergwacht). Am nächsten Tag kommen die Leute von der Bahn in die Talstation, obwohl nichts fährt, und sitzen zusammen.
 
 **1994–1996 · Stillstand und Erneuerung.** Die Bahn steht zwei Jahre still und wird nach den neuesten Regeln erneuert; Stationen und Stützen behalten ihre alte Form (GF ST-46). Die vier neuen Kabinen werden größer, aber in der alten Form gebaut, und bekommen ihre Namen: **Friedrich**, **Colm**, **Steinbock** und **Edelweiß** (Themenband Nahverkehr). Seit der Wiedereröffnung 1996 steht die Bahn bei Sturm still, ohne Ausnahme.
 
@@ -111,8 +111,8 @@
 
 | Ort | Was dort ist |
 |---|---|
-| **Talstation**, Ategnatastraße 37 (GF ST-46) | **Eingangshalle** mit der Hauptkasse; an der Außenwand zur Bergrettungswache die Tafel für die sechs Toten von 1994 *(Entwurf)*; im **ersten Stock** über dem Eingang Betriebsleitung, Verwaltung, Aufenthaltsraum und Umkleiden; in der **Seilhalle** neben dem Antrieb die Werkstatt und das Seillager; im Erdgeschoss Vereinsraum und Skikeller des SC Firbrook; Skischule und Verleih der Pächter. Nebenan die Bergrettungswache (Organisationsband Bergwacht) |
-| **Mittelstation** (GF ST-46) | Umstieg zwischen den Abschnitten; zweite Kasse; Talstation des Schlepplifts Mittelstation, die Talstationen der Sessellifte nahebei *(Entwurf)*; Start des Rodelwegs |
+| **Talstation**, Ategnatastraße 37 (GF ST-46) | **Eingangshalle** mit der Hauptkasse; an der Außenwand zur Bergrettungswache die Tafel für die sechs Toten von 1994; im **ersten Stock** über dem Eingang Betriebsleitung, Verwaltung, Aufenthaltsraum und Umkleiden; in der **Seilhalle** neben dem Antrieb die Werkstatt und das Seillager; im Erdgeschoss Vereinsraum und Skikeller des SC Firbrook; Skischule und Verleih der Pächter. Nebenan die Bergrettungswache (Organisationsband Bergwacht) |
+| **Mittelstation** (GF ST-46) | Umstieg zwischen den Abschnitten; zweite Kasse; Talstation des Schlepplifts Mittelstation, die Talstationen der Sessellifte nahebei; Start des Rodelwegs |
 | **Garage der Pistenraupen** an der Mittelstation | eigenes Haus, **32 × 16 m**, Erdgeschoss aus Feldstein, Dach aus Rundholz mit Zedernschindeln wie die Stationen; **vier** Stellplätze hinter Toren zum Vorplatz, Raupenwerkstatt, Lager für Pistenstangen und Netze; davor ein Vorplatz mit Dieseltankstelle; in der Garage die Hefte von Glen Jacobs |
 | **Bergstation** (GF ST-46) | Ausstieg am Gipfel, Aussichtsterrasse; im Erdgeschoss der Stützpunkt der Bergwacht |
 | **Liftstationen** | an jedem Lift eine kleine Tal- und Bergstation mit einem Liftwärterhäuschen aus Rundholz, Fenster zur Spur, Ofen und Telefon zur Talstation |
@@ -323,7 +323,7 @@
 
 **Die erste Kabine.** Jeden Morgen fährt Orlaith Noonan die erste Kabine selbst, wie Friedrich Lindemann 1938 (Themenband Nahverkehr). Wer neu als Kabinenbegleiter anfängt, fährt seine erste Fahrt mit Bedwyr Rolland in der Kabine Friedrich.
 
-**Der 16. Januar.** Um neun stehen alle, die Dienst haben, mit der Bergwacht und den Angehörigen an der Tafel an der Talstation. *(Entwurf)* Nach der Stille fährt die Kabine Colm als erste, leer und mit Licht, bis zur Mittelstation und zurück; erst dann fahren Gäste (Organisationsband Bergwacht).
+**Der 16. Januar.** Um neun stehen alle, die Dienst haben, mit der Bergwacht und den Angehörigen an der Tafel an der Talstation. Nach der Stille fährt die Kabine Colm als erste, leer und mit Licht, bis zur Mittelstation und zurück; erst dann fahren Gäste (Organisationsband Bergwacht).
 
 **Der erste Schnee.** Wenn im Winter zum ersten Mal genug Schnee liegt, fährt der Pistenchef die erste Raupe selbst und schreibt die erste Zeile des Winters in ein Heft, wie Glen Jacobs; das Heft kommt im Frühjahr zu den anderen in die Garage.
 

@@ -1149,7 +1149,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 
 **Dach, 28–37 m.** Dachstuhl aus Eiche, Speicher. Nicht öffentlich.
 
-**Wege.** Die Führung kommt vom Hof über die Freitreppe in den Vorraum. Sie geht durch die Eisentür in Schatzkammer I, über die Wendeltreppe in Schatzkammer II und über die Eichentreppe zurück. Der Lesesaal ist dienstags bis freitags von **10 bis 16 Uhr** offen, Forscher melden sich beim Archiv an *(Entwurf)*; man erreicht ihn über die Wendeltreppe. Zweite Rettungswege in jedem Geschoss: Wendeltreppe und Eichentreppe.
+**Wege.** Die Führung kommt vom Hof über die Freitreppe in den Vorraum. Sie geht durch die Eisentür in Schatzkammer I, über die Wendeltreppe in Schatzkammer II und über die Eichentreppe zurück. Der Lesesaal ist dienstags bis freitags von **10 bis 16 Uhr** offen, Forscher melden sich beim Archiv an; man erreicht ihn über die Wendeltreppe. Zweite Rettungswege in jedem Geschoss: Wendeltreppe und Eichentreppe.
 
 **Im Advent.** In der Schatzkammer liegt in einer eigenen Vitrine der alte Christbaumschmuck aus Silber und Glas, im Lesesaal steht ein kleiner Weihnachtsbaum.
 
@@ -1311,7 +1311,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 - **Mauerwerk:** grauer Kalkbruchstein mit Eckquadern, Gewände, Gesimse und Maßwerk aus warmgelbem Sandstein, ocker und rot gefasst.
 - **Fenster des Saals:** je Langseite **vier** hohe zweibahnige Maßwerkfenster, **2,2 m** breit, von **6,5 bis 12,5 m**. Zum Tal, nach Norden, haben sie das reichste Maßwerk; zur Kernburg, nach Süden, sind sie etwas schlichter. In der Vorhalle sitzen kleine Kreuzstockfenster.
 - **Giebel:** an beiden Enden ein Treppengiebel aus Sandstein mit **sechs** Stufen je Seite, auf jeder Stufe eine Fiale; am Ostgiebel steigt der Schornstein des Kamins über das Dach.
-- **Dach:** Satteldach aus Schiefer, **ca. 57°**, mit Firstkamm aus Blei. In der Mitte sitzt ein Dachreiter mit Laterne und vergoldeter Wetterfahne: ein Pferdekopf unter drei Sternen aus dem Wappen der Burgherren. *(Entwurf)*
+- **Dach:** Satteldach aus Schiefer, **ca. 57°**, mit Firstkamm aus Blei. In der Mitte sitzt ein Dachreiter mit Laterne und vergoldeter Wetterfahne: ein Pferdekopf unter drei Sternen aus dem Wappen der Burgherren.
 - **Portal:** an der Südseite, ein Spitzbogen mit **drei** Kehlen und dem Wappenstein des Hauses Eporedorix darüber; die zweiflügelige Tür aus Eiche mit Rautenaufdoppelung und **zwei** Klopfringen.
 
 **Vorhalle, 0–5 m.** **19,2 × 9,1 m**.

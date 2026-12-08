@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 38 Jahre · Hausärztin · Gartenfeld · Herluinstraße und Bahnhofsviertel · Gartenfeld
 
 ## Stichworte
-- Praxis im Erdgeschoss eines Hauses an der Herluinstraße 118 *(Entwurf)*, zu Fuß zum Bahnhof und zu den Schulen
+- Praxis im Erdgeschoss eines Hauses an der Herluinstraße 118, zu Fuß zum Bahnhof und zu den Schulen
 - Fährt Hausbesuche mit dem Rad und hat im Korb immer Pflaster und Gummibärchen, für beides gleich viele Abnehmer
 - Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie
 - drei: am Bahnhofsplatz 1, am Proinsiasplatz 3, an der Herluinstraße 116
