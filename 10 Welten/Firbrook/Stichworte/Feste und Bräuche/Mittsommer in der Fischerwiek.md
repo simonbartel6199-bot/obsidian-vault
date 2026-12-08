@@ -35,6 +35,8 @@ Mittsommer in der Fischerwiek: Maibäume nach nordischer Art auf den drei Grünp
   - [[Buch_der_kleinen_Vereine#Norden-Verein Wiek]]
 - [[Themenband_Kitas]]
   - [[Themenband_Kitas#6 · Alltag und Jahreslauf]]
+- [[Themenband_Kultur_und_Medien]]
+  - [[Themenband_Kultur_und_Medien#8 · Die übrigen kleinen Vereine der Kultur]]
 - [[Viertelband_West]]
   - [[Viertelband_West#5 · Grün und Freiflächen]]
   - [[Viertelband_West#In der Altwiek]]

@@ -19155,6 +19155,118 @@
   "art": "prosa"
  },
  {
+  "name": "Faustine Ricci",
+  "alter": 42,
+  "rolle": "Laienbühne Firbrook",
+  "text": "rund 80 · das Theater der Stadt: Lustspiel im Frühjahr, ernstes Stück im Herbst, Krippenspiel im Advent; im Festsaal der Burg, oft in Mundart",
+  "band": "Themenband_Kultur_und_Medien",
+  "abschnitt": "8 · Die übrigen kleinen Vereine der Kultur",
+  "kopf": [
+   "Teil I · Kultur",
+   "8 · Die übrigen kleinen Vereine der Kultur"
+  ],
+  "zeile": 167,
+  "art": "zelle"
+ },
+ {
+  "name": "Russell MacKay",
+  "alter": 56,
+  "rolle": "Gälische Gesellschaft Firbrook",
+  "text": "rund 300 · Gälischkurse, Liederabende, Ceilidh; pflegt Ortsnamen, Sagen und Lieder des Tals",
+  "band": "Themenband_Kultur_und_Medien",
+  "abschnitt": "8 · Die übrigen kleinen Vereine der Kultur",
+  "kopf": [
+   "Teil I · Kultur",
+   "8 · Die übrigen kleinen Vereine der Kultur"
+  ],
+  "zeile": 168,
+  "art": "zelle"
+ },
+ {
+  "name": "Morag Tait",
+  "alter": 54,
+  "rolle": "Firbrook Pipe Band",
+  "text": "rund 25 · Abteilung der Gälischen Gesellschaft (Kapitel 5)",
+  "band": "Themenband_Kultur_und_Medien",
+  "abschnitt": "8 · Die übrigen kleinen Vereine der Kultur",
+  "kopf": [
+   "Teil I · Kultur",
+   "8 · Die übrigen kleinen Vereine der Kultur"
+  ],
+  "zeile": 169,
+  "art": "zelle"
+ },
+ {
+  "name": "Svantje Lorenzen",
+  "alter": 51,
+  "rolle": "Norden-Verein Wiek",
+  "text": "rund 400 · Mittsommer, Luciafest, Volkstanz, Sprachkurse an der Volkshochschule",
+  "band": "Themenband_Kultur_und_Medien",
+  "abschnitt": "8 · Die übrigen kleinen Vereine der Kultur",
+  "kopf": [
+   "Teil I · Kultur",
+   "8 · Die übrigen kleinen Vereine der Kultur"
+  ],
+  "zeile": 170,
+  "art": "zelle"
+ },
+ {
+  "name": "Gildas Praetorius",
+  "alter": 64,
+  "rolle": "Turmverein",
+  "text": "rund 250 · Führungen im Museum im Roten Turm, Spenden für den Turm (Kapitel 2)",
+  "band": "Themenband_Kultur_und_Medien",
+  "abschnitt": "8 · Die übrigen kleinen Vereine der Kultur",
+  "kopf": [
+   "Teil I · Kultur",
+   "8 · Die übrigen kleinen Vereine der Kultur"
+  ],
+  "zeile": 171,
+  "art": "zelle"
+ },
+ {
+  "name": "Tristan Lacroix",
+  "alter": 44,
+  "rolle": "Ritterschaft vom Burghügel",
+  "text": "rund 150 · Winterturnier, Darstellung nach Quellen um 1290",
+  "band": "Themenband_Kultur_und_Medien",
+  "abschnitt": "8 · Die übrigen kleinen Vereine der Kultur",
+  "kopf": [
+   "Teil I · Kultur",
+   "8 · Die übrigen kleinen Vereine der Kultur"
+  ],
+  "zeile": 172,
+  "art": "zelle"
+ },
+ {
+  "name": "Ruth MacEachern",
+  "alter": 68,
+  "rolle": "Grubenverein Candlewick",
+  "text": "rund 120 · Schaubergwerk und Museum im Zechenhaus",
+  "band": "Themenband_Kultur_und_Medien",
+  "abschnitt": "8 · Die übrigen kleinen Vereine der Kultur",
+  "kopf": [
+   "Teil I · Kultur",
+   "8 · Die übrigen kleinen Vereine der Kultur"
+  ],
+  "zeile": 173,
+  "art": "zelle"
+ },
+ {
+  "name": "Ciara Hadley",
+  "alter": 29,
+  "rolle": "Eisenbahnfreunde Firbrook",
+  "text": "rund 120 · Dampfzug und Edelweiß-Express",
+  "band": "Themenband_Kultur_und_Medien",
+  "abschnitt": "8 · Die übrigen kleinen Vereine der Kultur",
+  "kopf": [
+   "Teil I · Kultur",
+   "8 · Die übrigen kleinen Vereine der Kultur"
+  ],
+  "zeile": 174,
+  "art": "zelle"
+ },
+ {
   "name": "Seonaid Whitaker",
   "alter": 52,
   "rolle": "Geschäftsführerin",

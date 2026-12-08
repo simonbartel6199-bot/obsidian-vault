@@ -7,7 +7,7 @@ aliases: ["FB-P-00995"]
 alter: 51
 viertel: []
 organisation: []
-quelle: ["Buch_der_kleinen_Vereine"]
+quelle: ["Buch_der_kleinen_Vereine", "Themenband_Kultur_und_Medien"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Svantje Lorenzen
@@ -15,12 +15,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-51 Jahre · Vorsitz
+51 Jahre · Vorsitz · Norden-Verein Wiek
 
 ## Stichworte
+- rund 400
+- Mittsommer, Luciafest, Volkstanz, Sprachkurse an der Volkshochschule
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine#Norden-Verein Wiek]]
+- [[Themenband_Kultur_und_Medien#8 · Die übrigen kleinen Vereine der Kultur]]

@@ -3020,7 +3020,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ciara Hadley.md",
    "geburtsjahr": 1997,
    "zeit": null,
-   "rolle": "Lokführerin und Leiterin der Dampfmannschaft, Vorsitzende der Eisenbahnfreunde; Vorsitz; Lokführerin; Am Bahnhof",
+   "rolle": "Lokführerin und Leiterin der Dampfmannschaft, Vorsitzende der Eisenbahnfreunde; Vorsitz; Eisenbahnfreunde Firbrook; Lokf",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -8222,7 +8222,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ruth MacEachern.md",
    "geburtsjahr": 1958,
    "zeit": null,
-   "rolle": "Vorsitzende des Grubenvereins; Vorsitz; Bergwerk",
+   "rolle": "Vorsitzende des Grubenvereins; Vorsitz; Bergwerk; Grubenverein Candlewick",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -9957,7 +9957,7 @@
    "geburtsjahr": 1975,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Vorsitz"
+   "rolle": "Vorsitz; Norden-Verein Wiek"
   },
   {
    "id": "FB-P-00996",
@@ -9967,7 +9967,7 @@
    "geburtsjahr": 1970,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Vorsitz"
+   "rolle": "Vorsitz; Gälische Gesellschaft Firbrook"
   },
   {
    "id": "FB-P-00997",
@@ -9977,7 +9977,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Leitung; Musiklehrerin und Pipe Major der Firbrook Pipe Band"
+   "rolle": "Leitung; Musiklehrerin und Pipe Major der Firbrook Pipe Band; Firbrook Pipe Band"
   },
   {
    "id": "FB-P-00998",
@@ -9987,7 +9987,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Vorsitz"
+   "rolle": "Vorsitz; Ritterschaft vom Burghügel"
   },
   {
    "id": "FB-P-00999",
@@ -9997,7 +9997,7 @@
    "geburtsjahr": 1984,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Vorsitz"
+   "rolle": "Vorsitz; Laienbühne Firbrook"
   },
   {
    "id": "FB-P-01000",
@@ -10007,7 +10007,7 @@
    "geburtsjahr": 1962,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Vorsitz"
+   "rolle": "Vorsitz; Turmverein"
   },
   {
    "id": "FB-P-01001",

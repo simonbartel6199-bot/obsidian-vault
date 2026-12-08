@@ -164,6 +164,7 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Stadtbibliothek: Ausweise / Ausleihen | rund 4.500 / rund 120.000 | im Jahr | TB KuM 6 |
 | Ausweis Stadtbibliothek (Erwachsene) | 15 | € im Jahr | TB KuM 6 |
 | Geld der Stadt: Bibliothek / Musikschule / Volkshochschule | rund 0,6 / 0,6 / 0,3 | Mio. € im Jahr | TB KuM 6 |
+| Mitglieder der acht Kulturvereine | rund 1.450 | Personen | TB KuM 8 |
 | Herkunft der Gäste: eigenes Land / Ausland | rund zwei Drittel / ein Drittel | – | TB ST 11 |
 | Eintritt Schaubergwerk / Führung Caisteal Nèill | 8 (Gästekarte 7, Kinder 4) / 4 (Gästekarte 3) | € | TB ST 10 |
 | Gäste mit Anreise per Bahn | rund ein Drittel (Advent fast die Hälfte), rund 100.000 | im Jahr | TB ST 9 |

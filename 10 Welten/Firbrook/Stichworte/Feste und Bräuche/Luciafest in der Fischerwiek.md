@@ -43,6 +43,8 @@ Luciafest in der Fischerwiek: Kinder der Grundschule Fischerwiek mit Lichterkron
 - [[Themenband_Kitas]]
   - [[Themenband_Kitas#4 · Die kirchlichen Kitas]]
   - [[Themenband_Kitas#6 · Alltag und Jahreslauf]]
+- [[Themenband_Kultur_und_Medien]]
+  - [[Themenband_Kultur_und_Medien#8 · Die übrigen kleinen Vereine der Kultur]]
 - [[Vereinsbuch_Handball]]
   - [[Vereinsbuch_Handball#Trikots]]
 - [[Viertelband_West]]

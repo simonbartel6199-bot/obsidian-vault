@@ -157,3 +157,22 @@ Die drei Häuser liegen an drei kleinen Plätzen im Gassenviertel, keine fünf M
 | **Kunst am Bau** | Standbild der Fürstin Rhiannon, Brunnen am Hauptplatz von 1730, die Bildhauerei an Kathedrale und Häusern (Gebäudeführer, Bauwerksbücher); Denkmalschutz bei Amt 63, der Unterhalt der städtischen Stücke bei Amt 65, an der Kathedrale die Dombauhütte |
 
 Firbrook hat kein Kunstmuseum und keinen Kunstverein, aber in jedem zweiten Speicher ein Atelier. Die Maler malen, was sie aus dem Fenster sehen: die Dächer, die Ringbrücke, die Altwiek. Gekauft werden die Bilder von Leuten, die genau dieses Fenster kennen. Das Kunsthandwerk lebt von den Gästen und vom Advent: Kugeln aus der Glasbläserei Faber, Krippenfiguren von Sartorius, Sterne aus Zirbe aus Candlewick. Den Rest des Jahres arbeiten die Werkstätten für die Leute aus dem Tal: Ringe, Geschirr, Läufer. Nur am ersten Oktoberwochenende, bei den Offenen Speichern, gehen die Leute aus der Stadt einmal selbst von Tür zu Tür.
+
+---
+
+## 8 · Die übrigen kleinen Vereine der Kultur
+
+| Verein | Mitglieder | Vorsitz oder Leitung | Was er für die Kultur tut |
+|---|---|---|---|
+| **Laienbühne Firbrook** | rund 80 | Faustine Ricci (42) | das Theater der Stadt: Lustspiel im Frühjahr, ernstes Stück im Herbst, Krippenspiel im Advent; im Festsaal der Burg, oft in Mundart |
+| **Gälische Gesellschaft Firbrook** | rund 300 | Russell MacKay (56) | Gälischkurse, Liederabende, Ceilidh; pflegt Ortsnamen, Sagen und Lieder des Tals |
+| **Firbrook Pipe Band** | rund 25 | Morag Tait (54) | Abteilung der Gälischen Gesellschaft (Kapitel 5) |
+| **Norden-Verein Wiek** | rund 400 | Svantje Lorenzen (51) | Mittsommer, Luciafest, Volkstanz, Sprachkurse an der Volkshochschule |
+| **Turmverein** | rund 250 | Gildas Praetorius (64) | Führungen im Museum im Roten Turm, Spenden für den Turm (Kapitel 2) |
+| **Ritterschaft vom Burghügel** | rund 150 | Tristan Lacroix (44) | Winterturnier, Darstellung nach Quellen um 1290 |
+| **Grubenverein Candlewick** | rund 120 | Ruth MacEachern (68) | Schaubergwerk und Museum im Zechenhaus |
+| **Eisenbahnfreunde Firbrook** | rund 120 | Ciara Hadley (29) | Dampfzug und Edelweiß-Express |
+
+Die Chöre und die Blaskapelle stehen in Kapitel 5, die Einzelheiten zu allen Vereinen im Buch der kleinen Vereine.
+
+Ein Theater hat Firbrook nicht, aber eine Laienbühne, die in einem Burgsaal spielt. Ein Heimatmuseum hat die Stadt, und drei Vereine pflegen, was nicht im Museum steht: die gälische Sprache, die Lieder aus dem Norden und die Rüstungen von 1290. Fast alles, was in Firbrook an Kultur gemacht wird, machen Leute in ihrer freien Zeit; die Stadt gibt die Säle, ein paar Zuschüsse und an Turm und Dampflok die Reparaturen.
