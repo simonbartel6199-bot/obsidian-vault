@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - früher Lehrer, seit zwölf Jahren im Amt; hat noch jeden Heckenstreit mit einem Händedruck am Zaun beendet
+- Schlichtet werktags um 15 Uhr auch vor der Kamera, in „Über den Zaun“ auf Kanal 9
 
 ## Verbunden mit
 - 

@@ -147,7 +147,7 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Personal Tourist-Information | rund 8, im Advent rund 14 | Personen | TB ST 12 |
 | Ruhe am Ring | sonntags ab 18 | Uhr | TB ST 13, OB Rennstrecke |
 | Kulturhaushalt der Stadt | rund 3 Mio. (rund 80 je Einwohner) | € im Jahr | TB KuM 1 |
-| Arbeitsplätze Kultur und Medien (davon Medien) | rund 190 (80) | Arbeitsplätze | TB KuM 1 |
+| Arbeitsplätze Kultur und Medien (davon Medien) | rund 220 (110) | Arbeitsplätze | TB KuM 1 |
 | Ehrenamt in der Kultur | rund 1.500 | Personen | TB KuM 1 |
 | Besucher Roter Turm / Spital der Nuala / Wasserturm | rund 25.000 / 20.000 / 8.000 | im Jahr | TB KuM 2 |
 | Museumskarte | 9 (Gästekarte 7) | € | TB KuM 2, TB ST 2 |
@@ -172,6 +172,8 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Firbrook Woche: Beschäftigte / Austräger | rund 6 / rund 80 | Personen | TB KuM 10 |
 | Antenne Firwater: Beschäftigte | rund 25 | Personen | TB KuM 11 |
 | Antenne Firwater: Hörer am Werktag | rund 12.000 | Personen | TB KuM 11 |
+| Kanal 9: Beschäftigte | rund 45 | Personen | TB KuM 12 |
+| Kanal 9: Zuschauer der Abendschau | rund 6.000 | Personen | TB KuM 12 |
 | Herkunft der Gäste: eigenes Land / Ausland | rund zwei Drittel / ein Drittel | – | TB ST 11 |
 | Eintritt Schaubergwerk / Führung Caisteal Nèill | 8 (Gästekarte 7, Kinder 4) / 4 (Gästekarte 3) | € | TB ST 10 |
 | Gäste mit Anreise per Bahn | rund ein Drittel (Advent fast die Hälfte), rund 100.000 | im Jahr | TB ST 9 |

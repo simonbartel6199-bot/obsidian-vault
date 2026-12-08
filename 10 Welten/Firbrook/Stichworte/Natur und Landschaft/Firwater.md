@@ -103,6 +103,7 @@ Fluss, *die* Firwater, 28 m · aus dem Kranichsee durch die Außengebiete im Wes
   - [[Themenband_Kultur_und_Medien#11 · Das Lokalradio]]
   - [[Themenband_Kultur_und_Medien#Das Programm]]
   - [[Themenband_Kultur_und_Medien#Sport live]]
+  - [[Themenband_Kultur_und_Medien#Montag bis Freitag]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#1 · Überblick]]
   - [[Themenband_Vereine_und_Sport#Ruderclub Firwater]]

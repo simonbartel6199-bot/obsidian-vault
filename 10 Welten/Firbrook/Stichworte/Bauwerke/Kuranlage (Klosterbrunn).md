@@ -45,6 +45,8 @@ Baujahre 1834 (Badehaus), 1892–1895 (Trinkhalle mit Wandelhalle), 1895 (Brunne
 - [[Stadtbuch]]
   - [[Stadtbuch#Sicherheit und Gesundheit]]
   - [[Stadtbuch#Gäste: Kur, Winter und Weihnachten]]
+- [[Terminregister]]
+  - [[Terminregister#Monatlich und vierteljährlich]]
 - [[Themenband_Gesundheitsversorgung]]
   - [[Themenband_Gesundheitsversorgung#1 · Überblick]]
   - [[Themenband_Gesundheitsversorgung#8 · Die Kur an der Quelle]]

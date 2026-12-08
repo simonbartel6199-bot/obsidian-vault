@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1308,
+ "naechste": 1321,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -13088,6 +13088,136 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Leitung"
+  },
+  {
+   "id": "FB-P-01308",
+   "seit": "2026-12-08",
+   "name": "Fionnuala Arsenault",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Fionnuala Arsenault.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Geschäftsführerin und Programmchefin von Kanal 9; Gewerbe an der Bahn und Güterbahnhof"
+  },
+  {
+   "id": "FB-P-01309",
+   "seit": "2026-12-08",
+   "name": "Ffion Landry",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ffion Landry.md",
+   "geburtsjahr": 1994,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Moderatorin der Frühschicht; 6–9 Uhr; Gewerbe an der Bahn und Güterbahnhof"
+  },
+  {
+   "id": "FB-P-01310",
+   "seit": "2026-12-08",
+   "name": "Étienne Menzies",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Étienne Menzies.md",
+   "geburtsjahr": 1979,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Moderator der Frühschicht; 6–9 Uhr; Gewerbe an der Bahn und Güterbahnhof"
+  },
+  {
+   "id": "FB-P-01311",
+   "seit": "2026-12-08",
+   "name": "Bronwen Lachance",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Bronwen Lachance.md",
+   "geburtsjahr": 1987,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Sprecherin der Mittagspost; 12–12:30 Uhr; Gewerbe an der Bahn und Güterbahnhof"
+  },
+  {
+   "id": "FB-P-01312",
+   "seit": "2026-12-08",
+   "name": "Gwilym Thériault",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gwilym Thériault.md",
+   "geburtsjahr": 1977,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Sprecher von Abendschau und Nachtausgabe; 18–18:30 Uhr; Gewerbe an der Bahn und Güterbahnhof"
+  },
+  {
+   "id": "FB-P-01313",
+   "seit": "2026-12-08",
+   "name": "Delphine Urquhart",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Delphine Urquhart.md",
+   "geburtsjahr": 1966,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Sprecherin von Abendschau und Nachtausgabe; Gewerbe an der Bahn und Güterbahnhof"
+  },
+  {
+   "id": "FB-P-01314",
+   "seit": "2026-12-08",
+   "name": "Gaston Mackenzie",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gaston Mackenzie.md",
+   "geburtsjahr": 1958,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Moderator von Herzlich gratuliert! und Erzähl mal!; 12:30–14 Uhr; Gewerbe an der Bahn und Güterbahnhof"
+  },
+  {
+   "id": "FB-P-01315",
+   "seit": "2026-12-08",
+   "name": "Mairead Boudreau",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Mairead Boudreau.md",
+   "geburtsjahr": 1985,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Moderatorin von Über den Zaun; 15–16 Uhr; Gewerbe an der Bahn und Güterbahnhof"
+  },
+  {
+   "id": "FB-P-01316",
+   "seit": "2026-12-08",
+   "name": "Morwenna Paradis",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Morwenna Paradis.md",
+   "geburtsjahr": 1980,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Quizmeisterin von Kanal 9; 16–17 Uhr; Gewerbe an der Bahn und Güterbahnhof"
+  },
+  {
+   "id": "FB-P-01317",
+   "seit": "2026-12-08",
+   "name": "Cormac Beaulieu",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Cormac Beaulieu.md",
+   "geburtsjahr": 1992,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Puppenspieler der Bärenbande; 14–15 Uhr; Gewerbe an der Bahn und Güterbahnhof"
+  },
+  {
+   "id": "FB-P-01318",
+   "seit": "2026-12-08",
+   "name": "Amélie Galbraith",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Amélie Galbraith.md",
+   "geburtsjahr": 1989,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Meteorologin, Gipfelwetter; 19:45–20:15 Uhr; Gewerbe an der Bahn und Güterbahnhof"
+  },
+  {
+   "id": "FB-P-01319",
+   "seit": "2026-12-08",
+   "name": "Lachlan Thibodeau",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Lachlan Thibodeau.md",
+   "geburtsjahr": 1975,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Sportreporter, Moderator des Stammtischs; 18:30–19 Uhr; Gewerbe an der Bahn und Güterbahnhof"
+  },
+  {
+   "id": "FB-P-01320",
+   "seit": "2026-12-08",
+   "name": "Ciarán Doucet",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ciarán Doucet.md",
+   "geburtsjahr": 1996,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Sportreporter am Spielfeldrand; Freitag; Gewerbe an der Bahn und Güterbahnhof"
   }
  ],
  "weltjahr": 2026,

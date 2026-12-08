@@ -68,6 +68,8 @@ Heilige Nacht: Gottesdienst, alle 16 Glocken zehn Minuten um Mitternacht, danach
   - [[Themenband_Kirchen_und_Glaube#Das Kirchenjahr in der Stadt]]
   - [[Themenband_Kirchen_und_Glaube#10 · Was quer liegt]]
   - [[Themenband_Kirchen_und_Glaube#11 · Wenn die Glocken läuten]]
+- [[Themenband_Kultur_und_Medien]]
+  - [[Themenband_Kultur_und_Medien#Samstag und Sonntag]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#9 · Was quer liegt]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]

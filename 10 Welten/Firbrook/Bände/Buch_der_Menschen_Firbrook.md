@@ -392,6 +392,32 @@ McLaren arbeitet bei MacLean, Silie verkauft in ihrem Hofladen. Traoré bringt i
 
 **Axel Schweiß (31), Schweißer in der Wartungshalle** — schweißt Rahmen, Kupplungen und Geländer und hat über den Namen nur einen Satz: „Funken lügen nicht.“ Hat für Noah Kamp das Geländer des Baumhauses geschweißt, mit einem Zug darin. Sein Bruder arbeitet in einer Parfümerie; bei Familienfesten heißt es, die beiden glichen sich aus.
 
+**Fionnuala Arsenault (58), Geschäftsführerin und Programmchefin von Kanal 9** — gründete den Sender 2003 mit zwei Kameras und einem gebrauchten Schnittplatz. Schaut jede Sendung des Tages abends noch einmal an und hängt am nächsten Morgen genau einen Zettel ans Schwarze Brett.
+
+**Ffion Landry (32), Moderatorin der Frühschicht** — redet schnell und lacht über ihre eigenen Versprecher, und die Zuschauer schreiben ihr, welcher ihnen am besten gefallen hat.
+
+**Étienne Menzies (47), Moderator der Frühschicht** — ist mit einer Försterin verheiratet und erklärt bei jedem Kamerabild vom Pass, welcher Baum gerade Schnee trägt, weil er es zu Hause jeden Abend hört.
+
+**Bronwen Lachance (39), Sprecherin der Mittagspost** — liest die Nachrichten im Stehen und hat in zehn Jahren keinen Satz zweimal angefangen.
+
+**Gwilym Thériault (49), Sprecher von Abendschau und Nachtausgabe** — hält bei jeder Abendschau dieselbe Brille in der Hand und setzt sie nie auf.
+
+**Delphine Urquhart (60), Sprecherin von Abendschau und Nachtausgabe** — kam nach zwanzig Jahren beim Herald zu Kanal 9 und schreibt ihre Texte bis heute zuerst mit dem Bleistift.
+
+**Gaston Mackenzie (68), Moderator von Herzlich gratuliert! und Erzähl mal!** — war dreißig Jahre Lokalreporter für die Dörfer und kennt die Hälfte der Leute, denen er gratuliert, aus seinen alten Artikeln. Bei Erzähl mal! sagt er fast nichts und lässt die Pausen stehen.
+
+**Mairead Boudreau (41), Moderatorin von Über den Zaun** — stellt die Fälle vor, die Schiedsmann Ardal Frey schlichtet, und zählt die Sekunden bis zum Händedruck; der Rekord hängt im Studio.
+
+**Morwenna Paradis (46), Quizmeisterin von Kanal 9** — moderiert Was war gestern?, den Pokalabend und Samstag im Kurhaus. Ruft jeden Morgen um sieben in der Rathauskantine an und hat die Belege für jede Antwort in Ordnern seit 2011.
+
+**Cormac Beaulieu (34), Puppenspieler der Bärenbande** — spricht und spielt alle fünf Bären selbst. Hat einmal bei einem Ausfall die Mittagspost mit einem Bären auf der Hand angekündigt; seitdem ist das verboten, aber unvergessen.
+
+**Amélie Galbraith (37), Meteorologin, Gipfelwetter** — steht jeden Abend auf der Terrasse der Bergstation, auch bei Sturm, mit einer Mütze aus dem Fundbüro, und sagt nie „Wetter“, wenn sie „Lage“ sagen kann.
+
+**Lachlan Thibodeau (51), Sportreporter, Moderator des Stammtischs** — kommentiert Breitensport mit dem Ernst eines Pokalfinales und sitzt sonntags mit am Stammtisch, ohne Pult und ohne Karten.
+
+**Ciarán Doucet (30), Sportreporter am Spielfeldrand** — stand selbst lange im Tor einer Kreisligamannschaft und kennt die Rückennummern aller Mannschaften im Tal.
+
 *Kleine Geschäfte ohne eigene Personen: Lagerhäuser, weitere Speditionen und kleine Betriebe ohne Laden.*
 
 #### Leise Verbindungen
@@ -400,7 +426,7 @@ Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie
 
 ---
 
-**Verteilung Gartenfeld.** Je zehn Benannte in vier Teilgebieten und dreizehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses und dreizehn von Antenne Firwater an der Herluinstraße: 69, davon 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood), 56 neu; 35 Frauen und 34 Männer. Alter von 8 bis 76, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß.
+**Verteilung Gartenfeld.** Je zehn Benannte in vier Teilgebieten und dreizehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses dreizehn von Antenne Firwater an der Herluinstraße und dreizehn von Kanal 9 an der Lagerhausstraße: 82, davon 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood), 69 neu; 42 Frauen und 40 Männer. Alter von 8 bis 76, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß.
 
 
 ## Fischerwiek

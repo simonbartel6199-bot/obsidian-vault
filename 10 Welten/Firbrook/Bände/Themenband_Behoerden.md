@@ -54,7 +54,7 @@
 
 **Die Schiedsperson.** Streit unter Nachbarn um Hecken, Lärm und Beleidigungen kommt zuerst vor die Schiedsperson, ein Ehrenamt der Stadt. Sie hält ihre Sprechstunde im Rathaus.
 
-**Ardal Frey (69), Schiedsmann** — früher Lehrer, seit zwölf Jahren im Amt; hat noch jeden Heckenstreit mit einem Händedruck am Zaun beendet.
+**Ardal Frey (69), Schiedsmann** — früher Lehrer, seit zwölf Jahren im Amt; hat noch jeden Heckenstreit mit einem Händedruck am Zaun beendet. Schlichtet werktags um 15 Uhr auch vor der Kamera, in „Über den Zaun“ auf Kanal 9.
 
 **Früher.** Ab 1290 sprach der Richter des Fürsten im Saal des Roten Turms Recht, bis das Rathaus fertig war (GF ST-54); mit dem Stadtrecht von 1203 bekam die Stadt ein eigenes Gericht für Händel unter Bürgern (Organisationsband Stadtverwaltung Kap. 2).
 

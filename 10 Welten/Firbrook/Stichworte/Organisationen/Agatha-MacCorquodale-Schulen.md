@@ -134,6 +134,7 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
   - [[Themenband_Kultur_und_Medien#3 · Säle und Bühnen]]
   - [[Themenband_Kultur_und_Medien#5 · Musik]]
   - [[Themenband_Kultur_und_Medien#Die Stadtbibliothek]]
+  - [[Themenband_Kultur_und_Medien#Montag bis Freitag]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
   - [[Themenband_Nahverkehr#Linie 2 an einem Sommermorgen]]

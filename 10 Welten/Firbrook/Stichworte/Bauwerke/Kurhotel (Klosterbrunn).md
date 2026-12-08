@@ -43,6 +43,8 @@ Baujahre 1903–1906 · Grandhotel der Belle Époque, heller Kalkstein über Gra
 - [[Stadtbuch]]
   - [[Stadtbuch#Sicherheit und Gesundheit]]
   - [[Stadtbuch#Gäste: Kur, Winter und Weihnachten]]
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]
 - [[Themenband_Gesundheitsversorgung]]
   - [[Themenband_Gesundheitsversorgung#8 · Die Kur an der Quelle]]
 - [[Themenband_Kultur_und_Medien]]

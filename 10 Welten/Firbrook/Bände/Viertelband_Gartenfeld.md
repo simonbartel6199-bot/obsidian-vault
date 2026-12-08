@@ -410,6 +410,7 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 | Zimmerei Moreau | Am Güterbahnhof 22 |
 | Spedition Lavoie | Am Güterbahnhof 8 |
 | Christbaumschmuck-Manufaktur Halvorsen | Lagerhausstraße 10 |
+| Kanal 9, Studios und Redaktion | Lagerhausstraße 16 |
 
 **Was lange bleibt und was wechselt.** Die Läden der Familien, die Gärtnerei und die Kneipe am Kanal bleiben; wechseln tun die Läden im Bahnhof und die Filialen an der Herluinstraße.
 
@@ -587,6 +588,19 @@ Die Menschen Gartenfelds stehen im **Buch der Menschen Firbrooks**, Abschnitt Ga
 | Gewerbe an der Bahn und Güterbahnhof | Noah Kamp (28), Zimmerergeselle bei Moreau |
 | Gewerbe an der Bahn und Güterbahnhof | Tamsin Polglase (40), Mechanikerin in der Wartungshalle |
 | Gewerbe an der Bahn und Güterbahnhof | Axel Schweiß (31), Schweißer in der Wartungshalle |
+| Gewerbe an der Bahn und Güterbahnhof | Fionnuala Arsenault (58), Geschäftsführerin und Programmchefin von Kanal 9 |
+| Gewerbe an der Bahn und Güterbahnhof | Ffion Landry (32), Moderatorin der Frühschicht |
+| Gewerbe an der Bahn und Güterbahnhof | Étienne Menzies (47), Moderator der Frühschicht |
+| Gewerbe an der Bahn und Güterbahnhof | Bronwen Lachance (39), Sprecherin der Mittagspost |
+| Gewerbe an der Bahn und Güterbahnhof | Gwilym Thériault (49), Sprecher von Abendschau und Nachtausgabe |
+| Gewerbe an der Bahn und Güterbahnhof | Delphine Urquhart (60), Sprecherin von Abendschau und Nachtausgabe |
+| Gewerbe an der Bahn und Güterbahnhof | Gaston Mackenzie (68), Moderator von Herzlich gratuliert! und Erzähl mal! |
+| Gewerbe an der Bahn und Güterbahnhof | Mairead Boudreau (41), Moderatorin von Über den Zaun |
+| Gewerbe an der Bahn und Güterbahnhof | Morwenna Paradis (46), Quizmeisterin von Kanal 9 |
+| Gewerbe an der Bahn und Güterbahnhof | Cormac Beaulieu (34), Puppenspieler der Bärenbande |
+| Gewerbe an der Bahn und Güterbahnhof | Amélie Galbraith (37), Meteorologin, Gipfelwetter |
+| Gewerbe an der Bahn und Güterbahnhof | Lachlan Thibodeau (51), Sportreporter, Moderator des Stammtischs |
+| Gewerbe an der Bahn und Güterbahnhof | Ciarán Doucet (30), Sportreporter am Spielfeldrand |
 
 ---
 

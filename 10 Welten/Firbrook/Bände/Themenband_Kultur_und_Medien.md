@@ -17,7 +17,7 @@
 | **Was dazugehört** | Museen, Säle und Bühnen, das Kino, Musik, Bibliothek, Musikschule und Volkshochschule, bildende Kunst und Kunsthandwerk, die Vereine der Kultur; Tageszeitung, Wochenblatt, Lokalradio und Lokalfernsehen |
 | **Zuständig** | Amt 40 Schule, Kultur und Sport, Leitung Hélène Dupuis (53); die Medien sind private Häuser |
 | **Kulturhaushalt der Stadt** | rund **3 Mio. €** im Jahr, rund **80 €** je Einwohner; davon gut die Hälfte für Bibliothek, Musikschule und Volkshochschule |
-| **Arbeitsplätze** | rund **190** in Kultur und Medien, davon rund 80 bei den Medien |
+| **Arbeitsplätze** | rund **220** in Kultur und Medien, davon rund 110 bei den Medien |
 | **Ehrenamt** | rund **1.500** in den Vereinen der Kultur, Chören, Kapellen und Bühnen |
 | **Was es nicht gibt** | kein Theater mit eigenem Haus und Ensemble; Gastspiele kommen in die Arena und ins Kurhaus |
 
@@ -283,3 +283,93 @@ Das Radio läuft in den Werkstätten, in den Küchen der Gasthäuser, in den Bus
 **Muireann Lafrance (25), Kommentatorin Handball** — stand in der Jugend von Firbrook HK im Tor. Erkennt am Anlauf, wohin geworfen wird, und sagt es eine halbe Sekunde vorher an; meistens stimmt es.
 
 **Seren Comeau (22), Kommentatorin Handball** — macht die Zahlen: Wurfquoten, Paraden, Zeitstrafen. Hat für jede Spielerin ein eigenes Blatt und liest im Notfall daraus Geburtstage vor.
+
+---
+
+## 12 · Das Lokalfernsehen
+
+| Feld | Angabe |
+|---|---|
+| **Name** | **Kanal 9** |
+| **Träger** | eigene kleine GmbH, die sich aus Werbung trägt |
+| **Seit** | 2003 |
+| **Leitung** | Geschäftsführerin und Programmchefin **Fionnuala Arsenault** (58) |
+| **Studio** | frühere Lagerhalle an der Lagerhausstraße 16 im Gewerbe an der Bahn, mit zwei Studios und der Regie im alten Büro des Lagermeisters |
+| **Empfang** | über das Glasfasernetz der Stadtwerke in jedem Haus im Tal; dazu Livestream und Mediathek im Netz |
+| **Sendezeit** | täglich 6 bis 22:30 Uhr, danach Glockenspiel und Testbild |
+| **Beschäftigte** | rund **45**: Leitung, 13 vor der Kamera, 8 in der Redaktion, 12 an Kamera und Schnitt, 6 in Technik und Regie, 4 bei Werbung und Verkauf, dazu Volontärinnen und Volontäre; bei Sportübertragungen freie Mitarbeiter |
+| **Zuschauer** | die Abendschau sehen rund **6.000** |
+
+### Montag bis Freitag
+
+| Zeit | Sendung | Moderation | Was drin ist |
+|---|---|---|---|
+| **6–9 Uhr** | **Frühschicht** | **Ffion Landry** (32), **Étienne Menzies** (47) | Frühstücksfernsehen: Kamerabilder von Bergstation, Pass und Hauptplatz, Verkehr, Gäste auf dem Sofa; um halb acht Gymnastik mit einer Vorturnerin des TV Firbrook 1848 |
+| **9–10 Uhr** | **Schraubstock & Schürze** | wechselnd | Ratgeber: Holz, Schnee, Einkochen, das Werkzeug der Woche |
+| **10–11 Uhr** | **Topfgucker** | wechselnd | eine Wirtin oder ein Wirt aus dem Tal kocht im Studio, am Ende essen alle zusammen |
+| **11–12 Uhr** | **Über die Theke** | wechselnd | Läden aus dem Tal zeigen live, was man anrufen und reservieren kann; abholen muss man selbst |
+| **12–12:30 Uhr** | **Mittagspost** | **Bronwen Lachance** (39) | Nachrichten |
+| **12:30–14 Uhr** | **Herzlich gratuliert!** | **Gaston Mackenzie** (68) | Wunschkonzert mit Grüßen zu Geburtstagen, Hochzeiten und Jubiläen, Lieder von Chören und Kapellen aus dem Archiv |
+| **14–15 Uhr** | **Die Bärenbande** | **Cormac Beaulieu** (34) | Kindersendung mit fünf Bären als Handpuppen |
+| **15–16 Uhr** | **Über den Zaun** | **Mairead Boudreau** (41) mit Schiedsmann **Ardal Frey** (69) | Nachbarschaftssachen vor der Kamera: der Ast über dem Zaun, die Katze im Beet; jede endet mit einem Händedruck |
+| **16–17 Uhr** | **Was war gestern?** | **Morwenna Paradis** (46) | Quiz mit drei Kandidaten aus dem Tal, nur über den Vortag: das Tagesgericht der Rathauskantine, der Pegel der Firwater um zwölf, welcher Zug Verspätung hatte, welches Lied Antenne Firwater um 9:15 Uhr spielte. Jede Antwort wird mit Beleg aufgelöst, mit Speiseplan, Pegelprotokoll, Fahrplanauskunft und Sendeprotokoll; wer gewinnt, kommt am nächsten Tag wieder, der Rekord liegt bei elf Tagen |
+| **17–18 Uhr** | **Große Pause** | Schülerinnen und Schüler der MacCorquodale-Schulen | Schulnachrichten, Musik, Sport |
+| **18–18:30 Uhr** | **Abendschau** | **Gwilym Thériault** (49) oder **Delphine Urquhart** (60) | die Hauptnachrichten des Tages |
+| **18:30–19 Uhr** | **Abpfiff** | **Lachlan Thibodeau** (51) | Sport des Tages |
+| **19–19:45 Uhr** | **Hinter der Haustür** | wechselnd | ein Hof, eine Werkstatt, ein Mensch |
+| **19:45–20:15 Uhr** | **Gipfelwetter** | **Amélie Galbraith** (37) | eine halbe Stunde Wetter, live von der Terrasse der Bergstation, bei jedem Wetter |
+| **20:15–22 Uhr** | Abendprogramm | | siehe unten |
+| **22–22:30 Uhr** | **Nachtausgabe** | Thériault oder Urquhart | Nachrichten, dann Sendeschluss |
+
+**Das Abendprogramm**
+
+| Tag | Sendung | Moderation | Was drin ist |
+|---|---|---|---|
+| **Montag** | **Erzähl mal!** | Gaston Mackenzie | Ältere aus dem Tal erzählen, Enkel oder Schüler fragen; Fotoalben auf dem Tisch |
+| **Dienstag** | **Pokalabend** | Morwenna Paradis | Quiz Verein gegen Verein, der Sieger kommt eine Runde weiter, das Finale ist im Advent |
+| **Mittwoch** | **Ratssaal live** | wechselnd | die Sitzung des Stadtrats, live und ungeschnitten; die Nachtausgabe verschiebt sich, notfalls bis Mitternacht |
+| **Donnerstag** | **Unser Verein** | wechselnd | ein Verein bekommt den ganzen Abend, mit seinen Mitgliedern als Publikum |
+| **Freitag** | **Flutlicht** | Lachlan Thibodeau, **Ciarán Doucet** (30) am Spielfeldrand | Breitensport live: Kreisliga, Curling auf dem Kurparkteich, Volleyball und Basketball in der Dreifeldhalle |
+
+### Samstag und Sonntag
+
+| Zeit | Samstag | Sonntag |
+|---|---|---|
+| **6–9 Uhr** | Frühschicht, Wochenendausgabe | Frühschicht, Wochenendausgabe |
+| **9–11 Uhr** | Die Bärenbande am Wochenende | 9:30–11 Uhr **Gottesdienst**, reihum aus Kathedrale, Kloster und Dorfkirchen |
+| **11–13 Uhr** | **Anpfiff Samstag**: Breitensport live bis 18 Uhr, mit Jugendfußball, Handball der Männer in der Dreifeldhalle, Laufclub Wiek, Skirennen der Jugend | **Der Stammtisch**: Talk aus einem Gasthaus, jede Woche in einem anderen, mit Lachlan Thibodeau |
+| **13–18 Uhr** | Anpfiff Samstag | **Anpfiff Sonntag**: Breitensport live und Zusammenfassungen |
+| **18–18:30 Uhr** | Abendschau am Wochenende | 18–19 Uhr Rückblick auf die Woche |
+| **19–20:15 Uhr** | Hinter der Haustür, Gipfelwetter | Hinter der Haustür, Sonderausgabe |
+| **20:15–22 Uhr** | einmal im Monat **Samstag im Kurhaus**, live aus dem großen Saal: Spielshow, in der Vereine, Dörfer und Straßen gegeneinander antreten, mit Morwenna Paradis; sonst ein Heimatfilm aus dem Archiv | **Weißt du noch?**: alte Aufnahmen aus dem Tal |
+| **22–22:30 Uhr** | Nachtausgabe | Nachtausgabe |
+
+**Am 24. Dezember** läuft ab 16 Uhr das **Kaminfeuer** aus dem Kurhotel, ohne Ton außer Knistern, unterbrochen nur von der Christmette aus der Kathedrale; es ist die meistgesehene Sendung des Jahres. Die großen Feste überträgt Kanal 9 live.
+
+Kanal 9 ist das jüngste der vier Medien im Tal und das, über das am meisten geredet wird. Die Ratssitzung schaut kaum jemand ganz, aber alle wissen am nächsten Morgen, wer wann gegähnt hat.
+
+**Fionnuala Arsenault (58), Geschäftsführerin und Programmchefin von Kanal 9** — gründete den Sender 2003 mit zwei Kameras und einem gebrauchten Schnittplatz. Schaut jede Sendung des Tages abends noch einmal an und hängt am nächsten Morgen genau einen Zettel ans Schwarze Brett.
+
+**Ffion Landry (32), Moderatorin der Frühschicht** — redet schnell und lacht über ihre eigenen Versprecher, und die Zuschauer schreiben ihr, welcher ihnen am besten gefallen hat.
+
+**Étienne Menzies (47), Moderator der Frühschicht** — ist mit einer Försterin verheiratet und erklärt bei jedem Kamerabild vom Pass, welcher Baum gerade Schnee trägt, weil er es zu Hause jeden Abend hört.
+
+**Bronwen Lachance (39), Sprecherin der Mittagspost** — liest die Nachrichten im Stehen und hat in zehn Jahren keinen Satz zweimal angefangen.
+
+**Gwilym Thériault (49), Sprecher von Abendschau und Nachtausgabe** — hält bei jeder Abendschau dieselbe Brille in der Hand und setzt sie nie auf.
+
+**Delphine Urquhart (60), Sprecherin von Abendschau und Nachtausgabe** — kam nach zwanzig Jahren beim Herald zu Kanal 9 und schreibt ihre Texte bis heute zuerst mit dem Bleistift.
+
+**Gaston Mackenzie (68), Moderator von Herzlich gratuliert! und Erzähl mal!** — war dreißig Jahre Lokalreporter für die Dörfer und kennt die Hälfte der Leute, denen er gratuliert, aus seinen alten Artikeln. Bei Erzähl mal! sagt er fast nichts und lässt die Pausen stehen.
+
+**Mairead Boudreau (41), Moderatorin von Über den Zaun** — stellt die Fälle vor, die Schiedsmann Ardal Frey schlichtet, und zählt die Sekunden bis zum Händedruck; der Rekord hängt im Studio.
+
+**Morwenna Paradis (46), Quizmeisterin von Kanal 9** — moderiert Was war gestern?, den Pokalabend und Samstag im Kurhaus. Ruft jeden Morgen um sieben in der Rathauskantine an und hat die Belege für jede Antwort in Ordnern seit 2011.
+
+**Cormac Beaulieu (34), Puppenspieler der Bärenbande** — spricht und spielt alle fünf Bären selbst. Hat einmal bei einem Ausfall die Mittagspost mit einem Bären auf der Hand angekündigt; seitdem ist das verboten, aber unvergessen.
+
+**Amélie Galbraith (37), Meteorologin, Gipfelwetter** — steht jeden Abend auf der Terrasse der Bergstation, auch bei Sturm, mit einer Mütze aus dem Fundbüro, und sagt nie „Wetter“, wenn sie „Lage“ sagen kann.
+
+**Lachlan Thibodeau (51), Sportreporter, Moderator des Stammtischs** — kommentiert Breitensport mit dem Ernst eines Pokalfinales und sitzt sonntags mit am Stammtisch, ohne Pult und ohne Karten.
+
+**Ciarán Doucet (30), Sportreporter am Spielfeldrand** — stand selbst lange im Tor einer Kreisligamannschaft und kennt die Rückennummern aller Mannschaften im Tal.
