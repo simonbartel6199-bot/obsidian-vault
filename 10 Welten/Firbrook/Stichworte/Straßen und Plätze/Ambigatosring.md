@@ -37,5 +37,7 @@ die Randstraße rings um die Unterstadt am Stadtrand
   - … und 2 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#5 · Unterstadt]]
 - [[Viertelband_Ost]]
   - [[Viertelband_Ost#6 · Verkehr im Viertel]]

@@ -400,9 +400,9 @@ Was mehr als ein bis zwei Fahrzeuge braucht, holt die Hauptwache dazu. Der **Ret
 
 ### Auf der Burg
 
-- **Burgschenke** in der Vorburg; Wirtin **Sandrine Collet**, 44, führt die Schenke mit rund 120 Plätzen, Hirschgeweihen und Kamin, kocht für Hochzeiten aus dem Trauzimmer und schenkt in der längsten Nacht beim Sonnenfeuer Würzwein aus.
-- **Turmcafé** in Wohnturm 6; **Iona Palmer**, 29, backt Kuchen und Scones und hat die Fensterplätze mit Blick über das Tal; im Winter die erste Adresse nach der Führung.
-- **Kochschule** in Wohnturm 4; **Maude Gingras**, 35, kocht mit Gästen am offenen Herd der alten Burgküche, nach Rezepten aus dem Archiv der Burg und mit Käse, Lamm und Brot aus der Unterstadt.
+- **Burgschenke** in der Vorburg; Wirtin **Sandrine Collet**, 44, führt die Schenke in Pacht der Burgherren mit rund 120 Plätzen, Hirschgeweihen und Kamin, kocht für Hochzeiten aus dem Trauzimmer und schenkt in der längsten Nacht beim Sonnenfeuer Würzwein aus.
+- **Turmcafé** in Wohnturm 6, von den Burgherren verpachtet; **Iona Palmer**, 29, backt Kuchen und Scones und hat die Fensterplätze mit Blick über das Tal; im Winter die erste Adresse nach der Führung.
+- **Kochschule** in Wohnturm 4, von den Burgherren verpachtet; **Maude Gingras**, 35, kocht mit Gästen am offenen Herd der alten Burgküche, nach Rezepten aus dem Archiv der Burg und mit Käse, Lamm und Brot aus der Unterstadt.
 
 ### An der Arena
 

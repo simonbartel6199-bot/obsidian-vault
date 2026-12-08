@@ -114,3 +114,26 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 **Wann offen, wann voll.** Das Viertel richtet sich nach der Schule: Um halb acht stehen die Schüler bei Bäcker und Kiosk an, im August ist die Buchhandlung bis auf die Straße voll, in den Ferien ist die Wiek still wie ein Dorf. Der Wiekmarkt hat montags bis samstags von 7 bis 20 Uhr offen, die Räucherei nur donnerstags bis samstags.
 
 **Was sich bewegt.** Bäckerei, Metzgerei, Räucherei, Gärtnerei und Gasthaus sind seit Generationen da; neu sind das Café und die Radwerkstatt, und an der Sveinssonstraße wechseln ab und zu Friseur und Blumenladen.
+
+---
+
+## 5 · Unterstadt
+
+| Feld | Angabe |
+|---|---|
+| **Arbeitsplätze** | rund **400**; die meisten in Polizeiinspektion, Arena, Burg, Bädern und Schule (in ihren Bänden) |
+| **Betriebe** | Bäckerei, Dorfladen, Wirtshaus, Schmiede und Apotheke mit rund 30 Beschäftigten; rund ein Dutzend Gehöfte mit rund 30; auf der Burg Schenke, Turmcafé und Kochschule |
+| **An Spieltagen** | die Arena mit rund 80 Festen und rund 250 Aushilfen, viele aus dem Viertel |
+| **Einzelheiten und Adressen** | Viertelband Nord, Kapitel 9 und 10 |
+
+**Am Speicherplatz und am Dónalsplatz.** In der Unterstadt kauft man Brot, Eier und Wolle, nicht den Wocheneinkauf. In der **Bäckerei im Speicher** backt Christophe Lacroix (47) im Holzofen des alten Kornspeichers und hält Gráinnes Brauch von 1689: Wer einmal in der Woche Holz bringt, bekommt am Samstag ein Brot umsonst. Den **Dorfladen am Dónalsplatz** mit dem Nötigsten, Post und Zeitung führt Margarete Hartwig (62); er hat seit 1950 nur zweimal den Besitzer gewechselt. Im **Wirtshaus am Dónalsplatz** zapft Fergal Daly (48) das Bier der Klosterbrauerei. Dazu die **Apotheke am Dónalsplatz 4** von Arjun Gupta und am Aubry-Ring die beiden Hausarztpraxen des Viertels.
+
+**Handwerk.** Die **Schmiede am Ambigatosring** von Leif Ketelsen (58) beschlägt die Pferde der Gehöfte und des Pferdeomnibus und schmiedet Tore, Gitter und die Laternen für den Burgweg. In manchen Steinhäusern haben Schreiner, Steinmetze und ein Sattler ihre Werkstatt in der Scheune; Strickerinnen verarbeiten die Wolle von den Weiden.
+
+**Hofläden.** Rund ein Dutzend Gehöfte halten Vieh, viele verkaufen ab Hof. Im **Hofladen Hamilton** verkauft Morag Hamilton (63) Lammfleisch, Wolle, Strickzeug und Eier in einer Scheune mit einer Kasse des Vertrauens; im **Hofladen Wiegand** macht Lorenz Wiegand (34) Käse in der alten Milchkammer, darunter einen Bergkäse, der zwei Winter reift. Die Höfe selbst stehen im Themenband Landwirtschaft und Almwirtschaft.
+
+**Auf der Burg und an der Arena.** Die Burgherren verpachten drei Betriebe: die **Burgschenke** von Sandrine Collet (44) mit rund 120 Plätzen, das **Turmcafé** von Iona Palmer (29) und die **Kochschule** von Maude Gingras (35) in der alten Burgküche. Die Stiftung und ihr Personal stehen im Bauwerksbuch Burg. Vor der Arena verkauft Finn Holmes (24) am **Vereinsstand** Trikots, Schals und Karten.
+
+**Wann offen, wann voll.** Morgens um sechs backt der Bäcker, um sieben fahren die meisten mit Linie 1 und 3 zur Arbeit; tagsüber arbeiten nur die Gehöfte und die Burg. An Spieltagen kehrt sich das um: Am Abend kommen Tausende, und die Arena braucht jede helfende Hand aus der Unterstadt. Das Wirtshaus hat montags Ruhetag.
+
+**Was sich bewegt.** Bäckerei, Schmiede, Wirtshaus und Hofläden sind seit Generationen in denselben Familien; Turmcafé, Kochschule und Vereinsstand sind jung und hängen an Burg und Arena.

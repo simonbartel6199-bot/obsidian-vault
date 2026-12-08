@@ -71,6 +71,8 @@ Hier lag der Ort, bevor es die Stadt gab, und die Familien sind geblieben; wer h
   - [[Stadtbuch#Ein Wintertag · der Junge aus der Unterstadt]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Die Kirche der Unterstadt]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#5 · Unterstadt]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#Zur Unterstadt: am ältesten verbunden]]
 - [[Viertelband_Nordwest]]

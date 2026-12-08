@@ -53,6 +53,8 @@ der Platz vor der Kirche
   - [[Themenband_Kirchen_und_Glaube#Die Kirche der Unterstadt]]
   - [[Themenband_Kirchen_und_Glaube#7 · Friedhöfe und Kirchhöfe]]
   - [[Themenband_Kirchen_und_Glaube#11 · Wenn die Glocken läuten]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#5 · Unterstadt]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#Zur Unterstadt: über die Ategnatastraße]]
 - [[Viertelband_Ost]]

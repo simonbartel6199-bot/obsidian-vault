@@ -66,7 +66,7 @@
 | Stil | mittelalterliche Höhenburg, durchgehend erhalten |
 | Standort | Unterstadt, Kuppe des Burghügels, Gipfel **ca. 1.086 m** |
 | Träger | Stiftung der Burgherren (4.2) |
-| Nutzung | Museum mit Führungen, Burgschenke, Festsaal für Hochzeiten und Feste, Trauzimmer im Bergfried, Jugendherberge, bewohnte Teile (Wohnturm 3, Burgvogtei) |
+| Nutzung | Museum mit Führungen, Burgschenke, Festsaal für Hochzeiten und Feste, Trauzimmer im Bergfried, Jugendherberge, bewohnte Teile (Wohnturm 3, Burgvogtei); Burgschenke, Turmcafé und Kochschule von den Burgherren verpachtet |
 
 ---
 
