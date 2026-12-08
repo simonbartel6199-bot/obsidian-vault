@@ -21,7 +21,7 @@ Baujahre 1903–1906 · Grandhotel der Belle Époque, heller Kalkstein über Gra
 ## Stichworte
 - 1903–1906 · Das Grandhotel: Hugues Fitz-Néel, Erbe des alten Hauses Néel, baut am Kurpark das größte der Kurhotels.
 - 1930er · Die Rennstrecke: Das Hotel gibt Geld für die Strecke seiner Tochter Isabeau, und die Rennfahrer wohnen hier.
-- Heute: ganzjährig geöffnet, noch im Besitz der Familie Fitz-Néel; Direktorin ist Amber Prescott.
+- Heute: ganzjährig geöffnet, noch im Besitz der Familie; es führt Bérénice Fitz-Néel.
 - Lage und Grundriss: Ein Grundstück von 120 × 60 m.
 - Wand: Heller Kalkstein über einem Sockel aus grauem Granit.
 - Die Front zum Park (Süden): 23 Achsen von 4,2 m.
@@ -35,7 +35,7 @@ Baujahre 1903–1906 · Grandhotel der Belle Époque, heller Kalkstein über Gra
 - Erker: beiderseits des Risalits je ein Erker über zwei Geschosse mit Kupferhaube.
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Amber Prescott]] · [[Hugues Fitz-Néel]] · [[Isabeau Fitz-Néel]] · [[Néel]] · [[Kurstraße]] · [[Adventsball im Kurhotel]]
+- [[Klosterbrunn]] · [[Bérénice Fitz-Néel]] · [[Hugues Fitz-Néel]] · [[Isabeau Fitz-Néel]] · [[Néel]] · [[Kurstraße]] · [[Adventsball im Kurhotel]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]
