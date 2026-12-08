@@ -499,4 +499,4 @@ Nach dem Schema des Landes: **„Johannes Firbrook [Standort]/[Fahrzeugkennzahl]
 | **Pflegeheime** | häufigste Ziele im Krankentransport; Quereinstieg aus der Pflege (Kapitel 8) |
 | **Kirche** | Notfallseelsorge (Kapitel 10); Gottesdienst zur Johannifeier (Kapitel 11) |
 | **Schulzentrum** | Schulsanitätsdienst (Kapitel 8) |
-| **Veranstalter** | Sanitätsdienst an Rennstrecke, Stadion, Arena und Weihnachtsmarkt; Medical Car des Veranstalters an der Rennstrecke (Kapitel 9) |
+| **Veranstalter** | Sanitätsdienst an Rennstrecke, Stadion, Arena und Weihnachtsmarkt; Medical Car der Glenhaven Ring GmbH an der Rennstrecke, mit Notarzt des Rettungsdienstes; die großen Serien bringen ihr eigenes mit *(Entwurf)* (Kapitel 9) |

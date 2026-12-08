@@ -89,7 +89,7 @@ Alles ist hell: cremeweiß und elfenbein, mit dunkelgrünen Fenstern, Messing, C
 
 | Bau | Lage | Maß |
 |---|---|---|
-| Boxengebäude A | westlich der Start-Ziel-Geraden an der Boxengasse | **280 × 15 m**, **40** Boxen, mit dem Zielturm **294 m** |
+| Boxengebäude A | westlich der Start-Ziel-Geraden an der Boxengasse | **280 × 15 m**, **40** Boxen, mit dem Zielturm **294 m**; Box 12 neben dem Zielturm für Safety Cars und Medical Car der Glenhaven Ring GmbH *(Entwurf)* |
 | Rennleitung mit Zielturm | in der Reihe der Boxen nach Box 11 | Unterbau **14 × 18 m** bis **14 m**, Staffeln bis **33 m**, Uhr Ø **6,4 m** |
 | Boxengasse | zwischen Boxenmauer und Boxen | **ca. 400 m** lang, **12 m** breit |
 | Haupttribüne E | östlich gegenüber den Boxen | **300 × 26 m**, **12.000** Plätze, Dach **18 m** |

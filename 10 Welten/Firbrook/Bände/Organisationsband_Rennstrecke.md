@@ -144,3 +144,30 @@ Mit einem Zehntel Reserve **rund 300** bei einem Rennen des Clubs; bei den groß
 **Streckenposten 1 bis 18.** Am Renntag die Ehrenamtlichen des Clubs. Die Hütten pflegt die Gesellschaft; Flaggen und Funkgeräte gibt Kendra Penney am Morgen in der Abnahmehalle aus.
 
 **Abnahmehalle · Fahrerlager.** Vom Freitag eines Rennwochenendes an arbeiten hier die Technischen Kommissare des Clubs; im Advent ist sie die Markthalle des Weihnachtsmarkts, den Veranstaltungen und Verkauf betreibt (Bauwerksbuch, Das Fahrerlager).
+
+---
+
+## 5 · Ausstattung
+
+| Kennung | Typ | Baujahr | Besatzung | Schwerpunkt | Typische Beladung |
+|---|---|---|---|---|---|
+| **Safety Car 1** | BMW M240i Coupé | 2022 | 1 Fahrer, 1 Beifahrer | führt das Feld bei Gefahr, bei den Rennen des Clubs | Lichtbalken, Funk zur Rennleitung, Bildschirm mit Zeiten |
+| **Safety Car 2** | BMW M240i Coupé | 2019 | 1 Fahrer, 1 Beifahrer | Ersatz, Startrunden, Trackdays | wie Safety Car 1 |
+| **Medical Car** | Škoda Octavia RS Combi | 2021 | Fahrer, Notarzt des Rettungsdienstes | erste Runde hinter dem Feld, schnell an jeder Unfallstelle | Notfallrucksack, Sauerstoff, Defibrillator, Schneidwerkzeug für Gurte und Helmriemen |
+| **Strecke 1 bis 5** | Toyota Hilux | 2018–2023 | 2 | Ölbinder, Reinigung, Bergung kleiner Teile | Ölbinder, Besen, Schaufeln, Feuerlöscher, Abschleppseil, Pylonen |
+| **Bergung 1 bis 3** | Abschleppwagen mit Plateau und Brille | 2015–2021 | 2 | liegen gebliebene Wagen von der Strecke | Brille, Plateau, Winde, Gurte, Radroller |
+| **Kran 1 und 2** | Lkw mit Ladekran | 2014, 2020 | 2 | Wagen aus Kiesbett und Barriere heben | Ladekran, Hebegeschirr, Ketten |
+| **Kehrmaschine** | Kompaktkehrmaschine | 2019 | 1 | Fahrbahn vor dem Start, nach Ölspuren | Kehrbesen, Saugschacht, Wassertank |
+| **Unimog 1 und 2** | Mercedes-Benz Unimog | 2010, 2017 | 1 | Schnee, Mähen der Grünstreifen, Kies nachfüllen | im Winter Schneepflug und Walze für die festgewalzte Schneedecke, im Sommer Mähwerk und Kiesmulde |
+| **Eisbahn** | Kompakttraktor mit Eishobel und Sprengtank | 2016 | 1 | Natureis der Eisbahn | Hobel, Wassertank, Schneefräse vorn |
+| **Transporter 1 und 2** | VW Crafter | 2020, 2022 | 2 | Material, Flaggen und Funk zu den Posten | Flaggensätze, Funkgeräte, Feuerlöscher zum Tausch, Werkzeug |
+
+**Summe: 20 Fahrzeuge.** Dazu die beiden Bergungsfahrzeuge von 1972 am Tor, restauriert und zugelassen; beim historischen Rennen fahren sie vorneweg. An Renntagen kommen **2 Abschleppwagen** und **3 Kranwagen** von Abschleppbetrieben aus dem Tal mit Fahrern dazu, damit alle fünf Bergestationen besetzt sind.
+
+**Die großen Serien** wie IMSA, IGTC, GTWC und andere dieser Größe bringen ihre eigenen Safety Cars und Medical Cars mit; die Wagen der Gesellschaft stehen dann als Ersatz in der Box.
+
+**Geräte an der Strecke.** Lichtpaneele nach FIA an allen 18 Posten, Zeitnahme mit Schleifen im Asphalt, Startbrücke mit LED-Anzeige, Funk aller Posten zur Rennleitung; an jedem Posten zwei Feuerlöscher und ein Flaggensatz.
+
+**Belegung.** Im Lager W: Werkstatt mit Bergungs- und Kranwagen; Halle vorn Strecke 1 bis 5, Transporter und Kehrmaschine; Halle hinten Unimogs und das Gerät der Eisbahn. Safety Cars und Medical Car stehen in **Box 12**, gleich neben dem Zielturm, damit sie in die Boxengasse kommen, ohne über die Strecke zu fahren.
+
+**Warum diese Ausstattung.** Eine Runde von 5,8 km mit fünf Bergestationen muss in jedem Abschnitt schnell frei werden: daher eigene Bergung, Kräne und fünf Streckenfahrzeuge, eines je Station. Der Winter mit Schneerennen auf festgewalzter Decke und einer Natureisbahn braucht eigenes Gerät. Für die Rennen des Clubs genügt ein sportliches, sparsames Safety Car; was die großen Serien verlangen, bringen sie selbst.
