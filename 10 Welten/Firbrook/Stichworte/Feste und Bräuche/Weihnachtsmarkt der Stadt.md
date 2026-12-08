@@ -40,7 +40,7 @@ Weihnachtsmarkt der Stadt
   - [[Bauwerksbuch_Burg#3.15 · Wohnturm 6 mit Weihnacht auf der Burg und Turmcafé]]
 - [[Bauwerksbuch_Rennstrecke]]
   - [[Bauwerksbuch_Rennstrecke#Kopf]]
-  - [[Bauwerksbuch_Rennstrecke#Das Fahrerlager]]
+  - [[Bauwerksbuch_Rennstrecke#Grundriss mit Koordinaten · Fahrerlager]]
   - [[Bauwerksbuch_Rennstrecke#Im Winter]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

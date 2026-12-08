@@ -545,6 +545,67 @@ Rasenterrassen im natürlichen Hang an den S-Kurven und an Kurve 5, **ca. 3,5 ha
 
 *Plan: `Rennstrecke_Detail_04_Fahrerlager.svg`: Übersicht **1 : 1000** aus der Karte (Norden oben), eingerichteter Hospitality-Pavillon EG und OG **1 : 50**, leerer Pavillon, Fan-Pavillons, Abnahmehalle mit Parc fermé **1 : 100**, Sanitätszentrum **1 : 50**.*
 
+### Grundriss mit Koordinaten · Fahrerlager *(Entwurf)*
+
+**Lage im Fahrerlager**, Mitte in Koordinaten der Gesamtkarte (Meter, x nach Osten, y nach Süden):
+
+| Teil | Mitte |
+|---|---|
+| Fahrerlager, Ausdehnung **ca. 520 × 680 m** | **15.072 / 13.885** |
+| Besucherplatz P5 mit den **zwei** Fan-Pavillons | **15.058 / 13.545** und **15.067 / 13.572** |
+| Hospitality am Zielturm, **drei**, eingerichtet | **15.052–15.063 / 13.622–13.654** |
+| Hospitality Mitte, **drei**, leer | **15.091–15.103 / 13.728–13.760** |
+| Hospitality vor der Abnahme, **drei**, leer | **15.130–15.145 / 13.822–13.852** |
+| Hospitality im Westen, **zwei**, eingerichtet | **14.841 / 13.869** und **14.871 / 13.934** |
+| Hospitality im Süden, **zwei**, leer | **15.106 / 14.010** und **15.111 / 14.026** |
+| Rahmenserien P3, Zelte mit Truck daneben, in Reihen | **ca. 14.860–15.140 / 13.700–14.040** |
+| Parc fermé | **15.151 / 13.886** |
+| Abnahmehalle P6 | **15.168 / 13.922** |
+| Sanitätszentrum D | **15.181 / 13.961** |
+| LKW-Aufstellfläche P4, **30** Plätze in **sechs** Reihen | **ca. 15.160–15.320 / 14.030–14.180** |
+| Tunnel T, Portal im Fahrerlager | **15.277 / 13.871** |
+| Hubschrauberlandeplatz jenseits der Geraden | **15.328 / 13.841** |
+
+**Hospitality-Pavillon, 15 × 22 m.** x quer (**0–15**), y von der Rückseite (**0**) zur Hauptstraße (**22**).
+
+| Raum | x | y | Geschoss |
+|---|---|---|---|
+| Küche (EG) bzw. Besprechung (OG) | **0,3–9** | **0,3–6** | EG / OG |
+| Treppe, zweiläufig, bis aufs Dach | **10–12,7** | **0,6–5** | alle |
+| WC | **13–14,4** | **0,6–2,8** | alle |
+| Hintertür | **9,2–10,2** | **0** | EG |
+| Gastraum für **ca. 80** (EG), Lounge (OG) | **0,3–14,7** | **6,2–21,7** | EG / OG |
+| Theke aus Nussbaum (EG), Bar (OG) | **1–13,5** | **7–7,9** (EG), **18,5–19,1** (OG) | |
+| Eingang unter dem Vordach | **6,5–8,5** | **22** | EG |
+
+Die leeren Pavillons haben dieselbe Treppe und dasselbe WC, sonst nichts. Die Fan-Pavillons messen ebenfalls **15 × 22 m**: im einen die Bühne bei y **16–21**, im anderen das Café mit der Glasfront zu den Boxen.
+
+**Abnahmehalle P6, 50 × 30 m**, x entlang der Halle, y quer:
+
+| Teil | x | y |
+|---|---|---|
+| **vier** Prüfplätze, je **8 × 5 m** | ab **3**, alle **11 m** | **16–21** |
+| Fahrzeugwaage | **3–13** | **4–10** |
+| Büro der Kommissare und Raum für Proben | **36–48** | **2–11** |
+| Tore | **15–23** an der Seite y **0**; **30–38** an der Seite y **30** | |
+| Parc fermé, **24 × 26 m**, **18** Plätze in **drei** Reihen | **0–24** | **32–58** |
+
+**Sanitätszentrum D, 36 × 26 m.** x längs, y von der Einfahrt (**0**) nach hinten.
+
+| Raum | x | y |
+|---|---|---|
+| Einfahrt unter dem Vordach, Doppeltür | **16–20** | **0** |
+| Reanimation 1 | **0,35–12** | **0,35–13** |
+| Röntgen | **12–24** | **0,35–10** |
+| Flur | **13–23** | **10–12,8** |
+| Reanimation 2 | **24–35,65** | **0,35–13** |
+| Behandlung, **vier** Plätze | **0,35–12** | **13,2–25,65** |
+| Verbrennungen | **12–20** | **13,2–25,65** |
+| Ärzte | **20–28** | **13,2–25,65** |
+| Lager, unreiner Raum | **28–35,65** | **13,2–25,65** |
+
+Vor der Einfahrt liegen die Stellplätze der Rettungswagen.
+
 **Die Fläche.** **ca. 16 ha** hinter den Boxen, durchgehend asphaltiert, die Wege für Besucher in Granitpflaster. Die Hauptstraße läuft parallel zur Boxenreihe, von ihr gehen Gassen zwischen den Zelten der Rahmenserien ab. An Masten aus Messing hängen Leuchten aus Opalglas, alle **ca. 40 m** stehen Anschlusssäulen in Elfenbein für Strom, Wasser, Abwasser und Daten.
 
 **Hinter den Boxen (P2).** Direkt an der Rückseite der Boxen stehen die **40** Trucks der Teams mit dem Heck am Tor, dazwischen **20** Vorzelte von **14 × 4 m**.
