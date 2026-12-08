@@ -2250,6 +2250,26 @@ for l_ in ANL_STR: strasse(l_, 8, P["papier"], kommentar="Zufahrt 8 m")
 for nm, poly, lab in (("Wertstoffhof", WERTSTOFFHOF, "Wertstoffhof"), ("Umspannwerk 110/20 kV", UMSPANNWERK, "Umspannwerk"), ("Heizkraftwerk mit Fernwärme (Entwurf)", HEIZKRAFTWERK, "Heizkraftwerk"), ("Wasserwerk (Entwurf)", WASSERWERK, "Wasserwerk"), ("Tierheim (Entwurf)", TIERHEIM, "Tierheim"), ("Kläranlage (Entwurf)", KLAERANLAGE, "Kläranlage")):
     w(f'<path d="{poly_d(poly)}" fill="{P["bau"]}" fill-opacity="{0.0 if lab == "Heizkraftwerk" else 0.35}" stroke="{P["kontur"]}" stroke-width="2" stroke-dasharray="8 5"/><!-- {nm}, ca. {area(poly):.0f} m² (vorgehaltene Fläche) -->')
     c_ = poly.mean(0); txt(c_[0], c_[1] + 6, lab, 16, P["schrift"])
+# ---- Gewerbegebiet an der Isabeaustraße (Themenband Wirtschaft und Handel Kap. 1, 08.12.2026): Außengebiet Ost, Südseite der Isabeaustraße gegenüber den Betriebshöfen,
+#      zwischen Anschlussgleis Heizkraftwerk, Linie E und der Grenze zum Außengebiet Süd; rund 40 Betriebe, rund 2.500 Beschäftigte, holzverschalte Hallen ----
+GEWERBEGEBIET = np.array([(14380, 12580), (14650, 12545), (14700, 12630), (14760, 12790), (14600, 12790), (14480, 12718), (14380, 12635)], float)
+GEWERBE_STR = [_dicht(np.array([(14522, 12530), (14522, 12735)], float), 4.0)]   # Erschließungsstraße 8 m mit Wendeplatz, von der Isabeaustraße über das Anschlussgleis
+GEWERBE_BETRIEBE = [
+    ("Sägewerk mit Holzlagerplatz", np.array([(14395, 12592), (14505, 12580), (14505, 12665), (14395, 12642)], float)),
+    ("Bau und Zimmerei", np.array([(14425, 12672), (14505, 12672), (14505, 12728), (14488, 12728)], float)),
+    ("Molkerei der Höfe", np.array([(14540, 12575), (14640, 12562), (14660, 12620), (14540, 12630)], float)),
+    ("Getränkehandel", np.array([(14540, 12640), (14665, 12635), (14685, 12690), (14540, 12690)], float)),
+    ("Baustoffhandel", np.array([(14540, 12700), (14690, 12700), (14705, 12740), (14540, 12740)], float)),
+    ("Kfz-Werkstätten und Abschleppdienst", np.array([(14565, 12748), (14725, 12748), (14738, 12785), (14598, 12785), (14565, 12765)], float)),
+]
+w(f'<path d="{poly_d(GEWERBEGEBIET)}" fill="{P["bau"]}" fill-opacity="0.25" stroke="{P["kontur"]}" stroke-width="2" stroke-dasharray="8 5"/><!-- Gewerbegebiet an der Isabeaustraße, ca. {area(GEWERBEGEBIET):.0f} m², rund 40 Betriebe, rund 2.500 Beschäftigte -->')
+for l_ in GEWERBE_STR: strasse(l_, 8, P["papier"], kommentar="Erschließungsstraße 8 m (Gewerbegebiet Isabeaustraße)")
+w(f'<circle cx="14522" cy="12738" r="12" fill="{P["papier"]}" stroke="{P["kontur"]}" stroke-width="1"/><!-- Wendeplatz Gewerbegebiet, Durchmesser 24 m -->')
+for nm, poly in GEWERBE_BETRIEBE:
+    w(f'<path d="{poly_d(poly)}" fill="{P["bau"]}" fill-opacity="0.45" stroke="{P["kontur"]}" stroke-width="1"/><!-- Gewerbegebiet Isabeaustraße: {nm}, ca. {area(poly):.0f} m² -->')
+    c_ = poly.mean(0); txt(c_[0], c_[1] + 4, nm, 9, P["schrift"])
+_c_ = GEWERBEGEBIET.mean(0); txt(14420, 12770, "Gewerbegebiet Isabeaustraße", 16, P["schrift"], italic=True)
+print("GEWERBEGEBIET", round(area(GEWERBEGEBIET)), {n: round(area(q)) for n, q in GEWERBE_BETRIEBE})
 # ---- Parkwiesen (temporär) für Stadion und Feste: sonst Mähwiese bzw. Schafweide ----
 PARKWIESEN = {"Parkwiese A (Schafweide)": np.array([(14900, 10680), (15140, 10680), (15140, 10880), (14900, 10880)], float),
               "Parkwiese B (Mähwiese)": np.array([(14960, 11200), (15200, 11200), (15200, 11440), (14960, 11440)], float),
@@ -4402,7 +4422,7 @@ for _k, (_a, _p, _b, _t, _z) in enumerate(HUETTEN): _lobj(f"Hütte {_k + 1}: {_a
 _lobj("Stadt", ndimage.binary_dilation(poly_mask(CITY), iterations=1)); _lobj("Dorf im Kessel", ndimage.binary_dilation(poly_mask(DORF_O), iterations=1))
 _lobj("Dorf im Vorland", ndimage.binary_dilation(poly_mask(DORF_V), iterations=1)); _lobj("Rennstrecke", poly_mask(RENN))
 _anl = np.zeros_like(hs, bool)
-for _p in [WERTSTOFFHOF, UMSPANNWERK, HEIZKRAFTWERK, WASSERWERK, FORSTHAUS] + list(BETRIEB.values()): _anl |= poly_mask(_p)
+for _p in [WERTSTOFFHOF, UMSPANNWERK, HEIZKRAFTWERK, WASSERWERK, FORSTHAUS, GEWERBEGEBIET] + list(BETRIEB.values()): _anl |= poly_mask(_p)
 _lobj("Anlagen am Stadtrand", ndimage.binary_dilation(_anl, iterations=1))
 # nur gezählt, ohne Schutzbauten (im Winter gesperrt bzw. nicht festgelegt)
 L_NUR = {"Ringstraße": rasterize_line(RING, 50), "Passstraße Nord": rasterize_line(PASS_N, 50), "Passstraße Süd": rasterize_line(PASS_S, 50)}
@@ -5555,7 +5575,7 @@ for _k in range(3):
 ZONEN = {n: _Z == k for k, n in enumerate(_ZN)}
 # Klassen in der Reihenfolge der Karte
 _sied = poly_mask(CITY) | poly_mask(DORF_O) | poly_mask(DORF_V) | poly_mask(RENN)
-for _p in [WERTSTOFFHOF, UMSPANNWERK, HEIZKRAFTWERK, WASSERWERK, FORSTHAUS] + list(BETRIEB.values()): _sied |= poly_mask(_p)
+for _p in [WERTSTOFFHOF, UMSPANNWERK, HEIZKRAFTWERK, WASSERWERK, FORSTHAUS, GEWERBEGEBIET] + list(BETRIEB.values()): _sied |= poly_mask(_p)
 _steh = lake_t | lake_b
 for _v in KS.values(): _steh |= poly_mask(_v)
 _KL = [("Siedlung", _sied), ("stehende Gewässer", _steh), ("Talwald und Gehölze", talwald >= 0.95), ("Felder", m_felder),

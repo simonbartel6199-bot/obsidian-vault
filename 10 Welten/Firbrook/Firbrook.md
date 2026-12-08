@@ -68,7 +68,7 @@ tags: [welt, firbrook]
 - **Vereine:** [[Vereinsbuch_Fussball]] · [[Vereinsbuch_Handball]] · [[Ligenband]]
 - **Geschichte und Natur:** [[Geschichtsbuch]] · [[Natur-und-Klimaband]]
 - **Register:** [[Namensregister_neutral]] · [[Ortsnamenregister]] · [[Zahlenregister]] · [[Terminregister]] · [[Ausnahmenregister]]
-- **Weitere:** [[Buch_der_kleinen_Vereine]] · [[Themenband_Gesundheitsversorgung]] · [[Themenband_Kirchen_und_Glaube]] · [[Themenband_Vereine_und_Sport]] · [[Vereinsbuch_Eishockey]]
+- **Weitere:** [[Buch_der_kleinen_Vereine]] · [[Themenband_Gesundheitsversorgung]] · [[Themenband_Kirchen_und_Glaube]] · [[Themenband_Vereine_und_Sport]] · [[Themenband_Wirtschaft_und_Handel]] · [[Vereinsbuch_Eishockey]]
 
 ## Pläne
 - [[10 Welten/Firbrook/Plaene/Gesteinskarte.svg|Gesteinskarte]]

@@ -2,7 +2,7 @@
 
 **Zweck:** die Zahlenseite der Bevölkerung von Stadt und Tal: Einwohner, Alter, Haushalte, Pendeln, und später, wer wo wohnt, wovon man lebt, Herkunft, Wohnen und Generationen.
 
-**Er regelt nicht:** die einzelnen Menschen (Buch der Menschen, Personenbände der Organisationen), die Wirtschaft als Branche (Themenband Wirtschaft und Handel, vorgemerkt) und die Beschreibung der Viertel (Viertelbände).
+**Er regelt nicht:** die einzelnen Menschen (Buch der Menschen, Personenbände der Organisationen), die Wirtschaft als Branche (Themenband Wirtschaft und Handel) und die Beschreibung der Viertel (Viertelbände).
 
 **Dieser Band führt die Sozialstruktur.** Zahlen, Altersaufbau, Haushalte, Eigentum und Mieten stehen hier und nur hier; Stadtbuch und Viertelbände verweisen darauf.
 
@@ -78,9 +78,9 @@ Aus dem Zahlenregister und dem Stadtbuch; die Summe ist gerechnet.
 | | Personen | Woher / wohin |
 |---|---|---|
 | **Erwerbstätige mit Wohnsitz in der Stadt** | rund **18.800** | rund 79 % der 23.880 Einwohner von 18 bis 64 |
-| **davon Auspendler** | rund **1.900** | ein Zehntel (Stadtbuch 6); mit dem RE in rund 40 Minuten in die nächste große Stadt |
+| **davon Auspendler** | rund **2.600** | rund ein Siebtel (Stadtbuch 6); mit dem RE in rund 40 Minuten in die nächste große Stadt |
 | **Einpendler** | rund **700** | rund 300 aus den drei Ortsgemeinden, rund 400 von außerhalb des Tals |
-| **Arbeitsplätze in der Stadt** | rund **17.600** | 18.800 − 1.900 + 700 |
+| **Arbeitsplätze in der Stadt** | rund **16.900** | 18.800 − 2.600 + 700; davon rund 4.260 ohne festen Ort (Themenband Wirtschaft und Handel, Kapitel 1) |
 
 ### Sondertabellen
 
@@ -97,8 +97,8 @@ Aus dem Zahlenregister und dem Stadtbuch; die Summe ist gerechnet.
 | Einwohner je Teilgebiet, Stadt, Tal | Zahlenregister, Stadtbuch 1 und 3, Viertelbände Kap. 1 |
 | Durchschnittsalter 41 | Stadtbuch 1 |
 | Median je Teilgebiet | Buch der Menschen Firbrook (Kopfzeilen), Viertelbände Kap. 11 |
-| Auspendler ein Zehntel | Stadtbuch 6 |
-| Arbeitsplätze in der Stadt | Themenband Wirtschaft und Handel *(vorgemerkt)*, Kapitel 3 dieses Bandes |
+| Auspendler rund ein Siebtel | Stadtbuch 6 |
+| Arbeitsplätze in der Stadt | Themenband Wirtschaft und Handel Kapitel 1, Kapitel 3 dieses Bandes |
 
 ---
 

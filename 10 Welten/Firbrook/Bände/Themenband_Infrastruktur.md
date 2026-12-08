@@ -256,7 +256,7 @@ Dazu heizt das Heizkraftwerk den Bahnhof (Gebäudeführer ST-45).
 
 **Wenn die Pässe zu sind.** Im Winter hängen Post, Güter und Brennstoff an der Bahn durch die Engstelle und an der Bundesstraße daneben. Die Bundesstraße hält der Bauhof frei, die Gleise die Verkehrsbetriebe, so lange es geht.
 
-**Überschneidungen mit anderen Bänden.** Straßenbahn, Busse und Fahrstrom stehen im Themenband Nahverkehr, die Stadtwerke als Unternehmen im Organisationsband Stadtwerke, Amt 66 und die Lawinenkommission im Organisationsband Stadtverwaltung, Quellen, Schutzgebiete und Hochwasser im Natur- und Klimaband. Die Spedition, die Läden mit Post und das Gewerbe an der Bahn gehören in den Themenband Wirtschaft und Handel *(vorgemerkt)*.
+**Überschneidungen mit anderen Bänden.** Straßenbahn, Busse und Fahrstrom stehen im Themenband Nahverkehr, die Stadtwerke als Unternehmen im Organisationsband Stadtwerke, Amt 66 und die Lawinenkommission im Organisationsband Stadtverwaltung, Quellen, Schutzgebiete und Hochwasser im Natur- und Klimaband. Die Spedition, die Läden mit Post und das Gewerbe an der Bahn gehören in den Themenband Wirtschaft und Handel.
 
 ## 10 · Ein Tag im Tal
 

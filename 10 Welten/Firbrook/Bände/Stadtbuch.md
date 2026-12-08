@@ -234,7 +234,7 @@ Was für die ganze Stadt und meist für das ganze Tal da ist. Gebäude im Gebäu
 | Bürgerbüro | Altstadt, Hauptplatz | ST-14 | Kirstie Napier | Organisationsband Stadtverwaltung |
 | Stadtverwaltung | vor dem Untertor | ST-62 | Stadtvorstand | Organisationsband Stadtverwaltung |
 | Polizeiinspektion | Unterstadt, an der Ategnatastraße | ST-37 | im Band | Organisationsband Polizei |
-| Post | Altstadt, Salzstraße | ST-16 | im Band | Themenband Wirtschaft und Handel *(vorgemerkt)* |
+| Post | Altstadt, Salzstraße | ST-16 | im Band | Themenband Wirtschaft und Handel |
 
 ### Sicherheit und Gesundheit
 
@@ -289,11 +289,12 @@ Was für die ganze Stadt und meist für das ganze Tal da ist. Gebäude im Gebäu
 | Bahnhof mit Busbahnhof und Lokschuppen | Gartenfeld | ST-23, ST-61 | Verkehrsbetriebe | Themenband Nahverkehr |
 | Betriebshöfe von Straßenbahn und Bus | Außengebiet Ost, Isabeaustraße | — | Verkehrsbetriebe | Themenband Nahverkehr |
 | Stadtwerke mit Bauhof | Außengebiet Ost, Isabeaustraße | — | im Band | Themenband Infrastruktur |
+| Gewerbegebiet an der Isabeaustraße | Außengebiet Ost, Südseite der Isabeaustraße | — | die Inhaber | Themenband Wirtschaft und Handel |
 | Heizkraftwerk | an der Isabeaustraße | ST-45 | Stadtwerke | Themenband Infrastruktur |
 | Wasserwerk, Wasserturm | Außengebiet Nord, Altstadt | ST-11 | Stadtwerke | Themenband Infrastruktur |
 | Umspannwerk, Kläranlage, Wertstoffhof | Außengebiete Ost, Süd, West | — | Stadtwerke | Themenband Infrastruktur |
 | Tierheim | Außengebiet West, an der Sveinssonstraße | — | im Band | Themenband Infrastruktur |
-| Tankstellen | an den Ausfallstraßen vor dem Stadtrand: Herluinstraße hinter dem Güterbahnhof, Sveinssonstraße am Ulfsring, Ategnatastraße hinter dem Wasserwerk; dazu eine in Neelville an der Bundesstraße und eine kleine auf dem Salzpass; alle mit Ladesäulen | — | *(offen)* | Themenband Wirtschaft und Handel *(vorgemerkt)* |
+| Tankstellen | an den Ausfallstraßen vor dem Stadtrand: Herluinstraße hinter dem Güterbahnhof, Sveinssonstraße am Ulfsring, Ategnatastraße hinter dem Wasserwerk; dazu eine in Neelville an der Bundesstraße und eine kleine auf dem Salzpass; alle mit Ladesäulen | — | *(offen)* | Themenband Wirtschaft und Handel |
 | Tourist-Information | Altstadt, Hauptplatz | ST-15 | im Band | Themenband Sehenswürdigkeiten und Tourismus |
 
 ---
@@ -502,7 +503,7 @@ Was für die ganze Stadt da ist, steht in Kapitel 3b *(vorgemerkt)* und in den T
 |---|---|---|
 | **Bildung** | Schulzentrum mit Grundschule, Realschule und Gymnasium; Grundschulen in Gartenfeld, Kirchacker, Klosterbrunn und Unterstadt; Kitas in allen Stadtteilen; Isla-Hochschule; Bibliothek, Musikschule, Volkshochschule | Themenband Bildung, Themenband Kitas |
 | **Gesundheit** | Krankenhaus der Grundversorgung mit rund 220 bis 250 Betten, Rettungswache, Luftrettungsstation, Medizinisches Versorgungszentrum, zwei Pflegeheime, Kuranlage an der Quelle | Themenband Gesundheitsversorgung, Organisationsband Rettungsdienst |
-| **Handel** | Läden in allen Erdgeschossen der Altstadt, Wochenmarkt auf dem Hauptplatz, der Wiekmarkt an der Sveinssonstraße, Hofläden der Höfe | Themenband Wirtschaft und Handel *(vorgemerkt)* |
+| **Handel** | Läden in allen Erdgeschossen der Altstadt, Wochenmarkt auf dem Hauptplatz, der Wiekmarkt an der Sveinssonstraße, Hofläden der Höfe | Themenband Wirtschaft und Handel |
 | **Verwaltung** | Rathaus, Bürgerbüro, Stadtverwaltung; Post an der Salzstraße | Organisationsband Stadtverwaltung |
 
 ### Ver- und Entsorgung
@@ -546,7 +547,7 @@ Die Aufgaben sind zwischen den Wachen und Organisationen geteilt: Die **Hauptwac
 
 ## 6 · Wovon man lebt
 
-Betriebe, Läden und Gastgewerbe im Einzelnen mit ihren Leitungen im Themenband Wirtschaft und Handel *(vorgemerkt)*, was in welchem Stadtteil sitzt, in den Viertelbänden; Zahlen im Zahlenregister.
+Betriebe, Läden und Gastgewerbe im Einzelnen mit ihren Leitungen im Themenband Wirtschaft und Handel, was in welchem Stadtteil sitzt, in den Viertelbänden; Zahlen im Zahlenregister.
 
 ### Gäste: Kur, Winter und Weihnachten
 
@@ -558,7 +559,7 @@ Zweitgrößter Arbeitgeber ist die Stadt selbst mit allem, was sie trägt: Stadt
 
 ### Handwerk und Manufakturen
 
-In den Gassen der Altstadt hat etwa jedes fünfte Haus einen Betrieb im Erdgeschoss, an Hauptstraßen und Hauptplatz jedes: Handwerk, Manufakturen, Läden, Cafés. Viele sind über Generationen in derselben Familie. Am bekanntesten ist die kleine **Steinöl-Manufaktur**, die weiterführt, was das Tal seit über zweitausend Jahren gewinnt. Östlich des Bahnhofs liegen Lagerhäuser, Werkstätten und kleine Betriebe. Ein Erwerbszweig, den jeder kennt, ist der Weihnachtsschmuck: Kerzen, Sterne, Schnitzwerk und Glas aus den Werkstätten der Altstadt.
+In den Gassen der Altstadt hat etwa jedes fünfte Haus einen Betrieb im Erdgeschoss, an Hauptstraßen und Hauptplatz jedes: Handwerk, Manufakturen, Läden, Cafés. Viele sind über Generationen in derselben Familie. Am bekanntesten ist die kleine **Steinöl-Manufaktur**, die weiterführt, was das Tal seit über zweitausend Jahren gewinnt. Östlich des Bahnhofs liegen Lagerhäuser, Werkstätten und kleine Betriebe. Was das Tal sonst von draußen holen müsste, steht im **Gewerbegebiet an der Isabeaustraße** im Außengebiet Ost, gegenüber den Betriebshöfen: Bau und Zimmerei, Sägewerk, Molkerei, Getränke- und Baustoffhandel, Kfz-Werkstätten und Abschleppbetriebe, rund 40 Betriebe mit rund 2.500 Beschäftigten auf rund 6 ha, in holzverschalten Hallen. Ein Erwerbszweig, den jeder kennt, ist der Weihnachtsschmuck: Kerzen, Sterne, Schnitzwerk und Glas aus den Werkstätten der Altstadt.
 
 ### Land und Wald
 
@@ -566,7 +567,7 @@ Vier Einzelhöfe wirtschaften biologisch mit alten Rassen und Sorten: Käse und 
 
 ### Wer pendelt
 
-Die meisten arbeiten im Tal. Aus den drei Ortsgemeinden fahren viele mit Straßenbahn, Bahn und Bus in die Stadt; nach draußen pendelt nur ein kleiner Teil, rund **ein Zehntel** der Beschäftigten, mit dem RE in rund 40 Minuten. Tagsüber ist die Stadt deshalb nicht leer, sondern voller.
+Die meisten arbeiten im Tal. Aus den drei Ortsgemeinden fahren viele mit Straßenbahn, Bahn und Bus in die Stadt; nach draußen pendelt nur ein kleiner Teil, rund **ein Siebtel** der Beschäftigten, mit dem RE in rund 40 Minuten. Tagsüber ist die Stadt deshalb nicht leer, sondern voller.
 
 **Nebenstandbeine.** Ferienwohnungen und Zimmer im eigenen Haus, Saisonarbeit im Winter auf der Piste und im Advent auf dem Markt, Werkstätten am Haus, Arbeit von zu Hause.
 

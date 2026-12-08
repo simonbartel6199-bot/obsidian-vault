@@ -8,7 +8,7 @@
 
 **Gliederung:** nach Sachgebiet.
 
-**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes. **Abkürzungen der Fundstellen:** SB = Stadtband · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · FP Fw = Fuhrparkdokument Feuerwehr · TB NV = Themenband Nahverkehr · PB Fw = Personenband Feuerwehr · ZR = dieses Register (führt selbst).
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes. **Abkürzungen der Fundstellen:** SB = Stadtband · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · FP Fw = Fuhrparkdokument Feuerwehr · TB NV = Themenband Nahverkehr · TB WuH = Themenband Wirtschaft und Handel · PB Fw = Personenband Feuerwehr · ZR = dieses Register (führt selbst).
 
 *Eintragsregeln: `Leitfaden Register und Chroniken.md`, Abschnitt 2 · `Leitfaden Worldbuilding.md`, Abschnitt 6 und 7.*
 
@@ -121,6 +121,10 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt *
 | Plätze im Dampfzug | 200 | Plätze | TB NV 8 |
 | Kabinen der Seilbahn | 4 | Kabinen, je ca. 60 Personen | TB NV 1 |
 | Beschäftigte der Verkehrsbetriebe | ca. 315 | Personen | TB NV 1 |
+| Arbeitsplätze in der Stadt | rund 16.900 | Arbeitsplätze | TB WuH 1, Gesellschaftsstruktur 1 |
+| davon ohne festen Ort | rund 4.260 | Arbeitsplätze | TB WuH 1 |
+| Gewerbegebiet Isabeaustraße | rund 40 / rund 2.500 / rund 6 | Betriebe / Beschäftigte / ha | TB WuH 1, 8 |
+| Auspendler aus der Stadt | rund 2.600 | Personen | Gesellschaftsstruktur 1, SB 6 |
 | Einzelfahrt, 90 Minuten | 2,00 | € | TB NV 8 |
 | Tageskarte | 4,50 | € | TB NV 8 |
 | Monatskarte | 29 | € | TB NV 8 |
