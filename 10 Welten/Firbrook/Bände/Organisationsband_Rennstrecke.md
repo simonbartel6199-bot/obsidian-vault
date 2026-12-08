@@ -258,3 +258,17 @@ Mit einem Zehntel Reserve **rund 300** bei einem Rennen des Clubs; bei den groß
 **Der Weg in die Gesellschaft, angestellt.** Die Gesellschaft bildet jedes Jahr eine Kfz-Mechatronikerin oder einen Kfz-Mechatroniker aus, bei Ménard; das zweite Lehrjahr gehört zur Hälfte dem Streckendienst. Das Hotel bildet jedes Jahr drei Hotelfachleute und Köche aus, das Clubhaus einen Koch. Viele kommen über das Ehrenamt: Wer drei Jahre an der Strecke stand, wird bei freien Stellen zuerst gefragt.
 
 **Safety Car fahren.** Nur mit Rennlizenz und dem Lehrgang zum Safety-Car-Fahrer bei einer der großen Serien, die hier fahren; weil beide Safety Cars elektrisch sind, gehört die Hochvolt-Unterweisung dazu.
+
+---
+
+## 8 · Nachwuchs
+
+**Die Jugend des Clubs.** Der Club hat eine Jugendgruppe ab 12 mit rund **30** Mitgliedern. Sie trifft sich jeden zweiten Freitag im Clubhaus; im Sommer fahren sie Kart auf der Kartbahn im Fahrerlager, im Winter helfen sie auf der Eisbahn. Ab 16 dürfen sie in die Zeitnahme, zu Eugénie Young in den Turm. Betreut wird die Gruppe von Cederic Paulsen und zwei Eltern aus Glenhaven.
+
+**Anwärter.** Jedes Jahr fangen rund **25** Anwärter an, etwa die Hälfte aus der Jugendgruppe, die anderen Quereinsteiger aus Stadt und Vorland. Wer bei der Führung oder am Zaun fragt, bekommt von Kendra Penney einen Zettel mit dem Termin des Einführungsabends. Nach drei Jahren stehen noch rund zwei Drittel an der Strecke.
+
+**Schule und Praktikum.** Die Schulen des Tals kommen einmal im Jahr zu einer Führung mit Blick in die Boxen und auf die Lichtpaneele. Aus den Abschlussklassen machen jedes Jahr einige ein Praktikum von zwei Wochen, in Werkstatt, Hotelküche oder Verwaltung.
+
+**Ferienjobs.** Ab 16 am Weihnachtsmarkt, beim Festival, auf der Eisbahn und an der Kasse. Viele Streckenposten von heute haben so angefangen.
+
+**Der Übergang.** Aus Anwärtern werden Sportwarte, aus Sportwarten Postenleiter. Wer das Ehrenamt mit einem Beruf verbinden will, findet ihn oft am Ring: Drei der fünf Streckenfahrer haben als Streckenposten angefangen. Knapp sind Abschnittsleiter, die jedes Rennen stehen und ihren Abschnitt über Jahre kennen müssen; deshalb nimmt jeder Abschnittsleiter einen Postenleiter mit, der ihn später vertreten soll.

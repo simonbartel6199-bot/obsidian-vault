@@ -237,7 +237,7 @@ Vier Vereine treiben ihren Sport draußen, an den Bergen, auf dem Fluss und an d
 | **Mitglieder** | rund 1.200, davon etwa 350 aktiv als Fahrer, Sportwarte und Streckenposten |
 | **Vorsitz** | **Brynn Duval** (54), Präsidentin |
 | **Ort** | Clubhaus G an der Rennstrecke, Isabeaustraße 58 (GF ST-44, Bauwerksbuch Rennstrecke) |
-| **Was er tut** | trägt die Rennstrecke; Rennen im Sommer, Trackdays, Eis- und Schneerennen im Winter; Jugend mit Kartbahn im Fahrerlager |
+| **Was er tut** | trägt die Rennstrecke; Rennen im Sommer, Trackdays, Eis- und Schneerennen im Winter; Jugend mit Kartbahn im Fahrerlager, Jugendgruppe ab 12 mit rund 30 (Organisationsband Rennstrecke) *(Entwurf)* |
 | **Im Jahreslauf** | Rennen im Sommer, Trackdays, Eis- und Schneerennen, Clubabende und Ball (Terminregister) |
 
 Der Bergsteigerverein ist nach dem TV Firbrook 1848 und dem Automobilclub einer der größten Vereine der Stadt. Ruderclub und Angelverein teilen sich die Firwater: Die einen sind morgens im Nebel auf dem Wasser, die anderen sitzen am Ufer.

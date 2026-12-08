@@ -73,6 +73,7 @@ Weihnachtsmarkt der Stadt
   - [[Organisationsband_Rennstrecke#Gliederung]]
   - [[Organisationsband_Rennstrecke#Woraus sich die Stärke ergibt]]
   - [[Organisationsband_Rennstrecke#4 · Standorte]]
+  - [[Organisationsband_Rennstrecke#8 · Nachwuchs]]
 - [[Organisationsband_Rettungsdienst]]
   - [[Organisationsband_Rettungsdienst#Profile]]
   - [[Organisationsband_Rettungsdienst#Sonderfälle]]
