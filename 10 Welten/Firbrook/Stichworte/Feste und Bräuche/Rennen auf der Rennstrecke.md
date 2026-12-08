@@ -35,7 +35,7 @@ Eis- und Schneerennen
   - [[Terminregister#Sommer]]
 - [[Bauwerksbuch_Rennstrecke]]
   - [[Bauwerksbuch_Rennstrecke#Kopf]]
-  - [[Bauwerksbuch_Rennstrecke#Die Strecke · Sicherheit, Posten, Brücken und Tunnel]]
+  - [[Bauwerksbuch_Rennstrecke#Lage auf der Runde]]
   - [[Bauwerksbuch_Rennstrecke#Grundriss mit Koordinaten · Tribünen]]
   - [[Bauwerksbuch_Rennstrecke#Im Winter]]
   - [[Bauwerksbuch_Rennstrecke#Nutzung heute]]

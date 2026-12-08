@@ -138,6 +138,71 @@ Alles ist hell: cremeweiß und elfenbein, mit dunkelgrünen Fenstern, Messing, C
 
 *Plan: `Rennstrecke_Detail_06_Strecke.svg`: Rundenplan **1 : 5000** aus der Karte (Norden oben) mit Kurven, Posten, Brücken, Bögen, Tunneln, Bergestationen, Lager, Eisbahn und Sanitärhäusern; dazu die Regelbauten: Streckenposten **1 : 50**, Bogen und Tunnelportal als Ansicht **1 : 100**, Bergestation und Lager W **1 : 200**, Sanitärhaus **1 : 100**, Auslauf einer Kurve **1 : 200**.*
 
+### Lage auf der Runde *(Entwurf)*
+
+Mitte in Koordinaten der Gesamtkarte (Meter, x nach Osten, y nach Süden).
+
+**Kurven**, Scheitelpunkt:
+
+| Kurve | Lage | Kurve | Lage |
+|---|---|---|---|
+| 1 | **15.322 / 14.012** | 8 | **15.696 / 14.593** |
+| 2a/2b | **15.494 / 13.931** | 9 | **15.418 / 14.514** |
+| 3 | **16.079 / 13.715** | 10a–d | **15.068 / 14.232** |
+| 4 | **16.364 / 13.740** | 11 | **14.725 / 13.986** |
+| 5 | **16.462 / 14.774** | 12 | **14.936 / 13.692** |
+| 6 | **15.988 / 14.653** | 13 | **15.017 / 13.288** |
+| 7 | **15.840 / 14.696** | | |
+
+**Streckenposten**, je **4 × 3 m**, benannt nach der Kurve, hinter der sie stehen:
+
+| Posten | Lage | Posten | Lage |
+|---|---|---|---|
+| MP0.5 (Boxenmauer) | **15.247 / 13.841** | MP5.9 | **16.000 / 14.643** |
+| MP1.3 | **15.426 / 14.033** | MP7.9 | **15.767 / 14.555** |
+| MP2.3 | **15.706 / 13.873** | MP8.9 | **15.407 / 14.547** |
+| MP2.8 | **16.009 / 13.773** | MP9.7 | **15.147 / 14.333** |
+| MP3.8 | **16.319 / 13.773** | MP10.4 | **14.942 / 14.176** |
+| MP4.2 | **16.566 / 13.961** | MP11.1 | **14.762 / 13.931** |
+| MP4.5 | **16.580 / 14.278** | MP11.9 | **14.941 / 13.741** |
+| MP4.8 | **16.518 / 14.598** | MP12.7 | **15.014 / 13.424** |
+| MP5.3 | **16.300 / 14.739** | MP13.5 | **15.078 / 13.488** |
+
+**Brücken, Bögen und Tunnel.**
+
+| Bau | Lage |
+|---|---|
+| Startbrücke | **15.152 / 13.654** |
+| Fußgängerbrücke an Start und Ziel, **ca. 100 m** | **15.090 / 13.511** |
+| Fußgängerbrücke vom Hotel, **ca. 70 m**, zwischen Kurve 12 und 13 | **15.012 / 13.644** |
+| Fußgängerbrücke zum Innenfeld, **ca. 120 m** | **15.867 / 13.804** |
+| Fußgängerbrücke an der Kuppe, **ca. 62 m** | **16.465 / 14.717** |
+| Bogen am Fuß der Bergauf-Geraden | **16.549 / 13.958** |
+| Bogen zwischen Kurve 5 und 6 | **16.190 / 14.680** |
+| Bogen zwischen Kurve 9 und 10 | **15.261 / 14.371** |
+| Bogen über der Boxenausfahrt | **15.238 / 13.895** |
+| Tunnel T, Portale | **15.277 / 13.871** und **15.223 / 13.897** |
+| Tunnel T2, Portale | **15.985 / 13.796** und **15.968 / 13.738** |
+
+**Bremspunkttafeln, Bergestationen, Lager und Campingplatz.**
+
+| Teil | Lage |
+|---|---|
+| Tafeln vor Kurve 1 (300 / 200 / 100 m) | **15.148 / 13.677** · **15.185 / 13.771** · **15.228 / 13.861** |
+| Tafeln vor Kurve 5 | **16.551 / 14.415** · **16.532 / 14.514** · **16.510 / 14.612** |
+| Tafeln vor Kurve 10 | **15.359 / 14.466** · **15.280 / 14.402** · **15.206 / 14.335** |
+| Tafeln vor Kurve 13 | **14.995 / 13.648** · **15.010 / 13.555** · **14.994 / 13.457** |
+| Bergestation Kurve 1/2 | **15.454 / 14.045** |
+| Bergestation Kurve 5 | **16.369 / 14.812** |
+| Bergestation Kurve 8/9 | **15.580 / 14.472** |
+| Bergestation Kurve 10/11 | **14.930 / 14.123** |
+| Bergestation Kurve 13 | **15.027 / 13.443** |
+| Lager W, Halle | **15.415 / 14.109** |
+| Lager W, Freilager | **15.387 / 14.119** |
+| Hubschrauberlandeplatz | **15.328 / 13.841** |
+| Campingplatz, **ca. 24 ha** | **15.970 / 14.094** |
+| **sechs** Sanitärhäuser | **15.831 / 14.046** · **16.002 / 13.952** · **16.169 / 14.036** · **15.821 / 14.259** · **15.997 / 14.216** · **16.186 / 14.214** |
+
 **Fahrbahn und Auslauf.** Die Fahrbahn ist **12 m** breit, an Start und Ziel **15 m**, aus Asphalt mit rot-weißen Randsteinen von **1,5 m** innen am Scheitel und außen am Ausgang jeder Kurve. An den Geraden liegt ein Grünstreifen von **ca. 5 m** bis zur Leitplanke. In den Kurven folgen außen **3 m** Gras, das Kiesbett aus hellem Rundkies, bis **ca. 70 m** tief, wieder **5 m** Gras, die Reifenstapel mit Förderband davor und die doppelte Leitplanke, an den Zuschauerbereichen mit Fangzaun. An Kurve 5, 6 und 12 stehen statt der Reifen SAFER-Barrieren: Stahlrohre vor Schaumstoffblöcken vor einer Wand, die cremeweiß verputzt ist. Dahinter läuft, wo Platz ist, ein Serviceweg aus Schotter von **4 m**.
 
 **Streckenposten.** **18** Posten, im Mittel alle **ca. 320 m**, so dass jeder den nächsten sieht. Jeder ist eine Hütte von **4 × 3 m** hinter der Leitplanke: Putz in Cremeweiß, Dach mit gestufter Attika, zur Strecke ein Fensterband. Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, Feuerlöscher und eine Heizung für die Schneerennen. Vor der Hütte an der Leitplanke eine überdachte Plattform mit dem Lichtpaneel nach FIA, von der die Streckenposten die Flaggen zeigen. Die Posten tragen ihre Lage auf der Runde im Namen, von MP0.5 auf der Boxenmauer bis MP13.5 vor der Kehre.
