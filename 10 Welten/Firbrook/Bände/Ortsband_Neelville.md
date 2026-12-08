@@ -180,7 +180,7 @@ Hausnummern wechselseitig, links ungerade, rechts gerade, vom Dorfplatz aus aufs
 | Kirche (DV-02) | Matugenaplatz 12 |
 | Feuerwehrhaus (DV-04) | Matugenaplatz 18 |
 | Kita | Néelring 11 |
-| Bauernhöfe mit Hofladen | Rabengasse 11 und Eyvindgasse 16 |
+| Bauernhöfe mit Hofladen (Marit Ek; Florent Masson) | Rabengasse 11; Eyvindgasse 16 |
 | Bauernhöfe | Burggasse 11, Schneisenweg 54, Sigríðgasse 12 |
 
 ---
@@ -234,7 +234,7 @@ Ein Haus von 1897 am Anger in der Art der Höfe ringsum: gemauertes, weiß verpu
 
 ### Die Höfe
 
-Die fünf Bauernhöfe am Ortsrand halten Milchkühe, Rinder, Schafe und Hühner auf der besten Weide des Tals und machen Käse; zwei haben einen Hofladen (GF DV-01). Sie liefern dem Dorf fast alles, was es braucht, und stehen mit ihren Ständen auf dem Wochenmarkt in der Stadt. Der Käse aus dem Vorland ist seit der Käsefehde von 1219 der berühmteste und umstrittenste des Tals.
+Die fünf Bauernhöfe am Ortsrand halten Milchkühe, Rinder, Schafe und Hühner auf der besten Weide des Tals und machen Käse; zwei haben einen Hofladen (GF DV-01). Sie liefern dem Dorf fast alles, was es braucht, geben die Milch, die sie nicht verkäsen, an die Molkerei der Höfe in der Stadt und stehen mit ihren Ständen auf dem Wochenmarkt in der Stadt. Der Käse aus dem Vorland ist seit der Käsefehde von 1219 der berühmteste und umstrittenste des Tals.
 
 ### Die Stadt
 

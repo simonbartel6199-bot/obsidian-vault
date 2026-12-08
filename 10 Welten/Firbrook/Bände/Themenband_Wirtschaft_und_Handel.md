@@ -239,3 +239,26 @@ An Renntagen stellt Rioux die zwei Abschleppwagen für den Ring, die drei Kranwa
 **Wann offen, wann voll.** Tagsüber ist das Dorf ruhig, bis am späten Nachmittag die Linie 2 die Pendler zurückbringt. An Rennwochenenden ist es umgekehrt: Dann sind Lodges, Café und Laden voll, und wer kann, arbeitet am Ring.
 
 **Was sich bewegt.** Glenhaven lebt von drei Seiten, von der Stadt, vom Ring und von den Gästen; fällt eine davon aus, tragen die anderen beiden.
+
+---
+
+## 10 · Neelville
+
+| Feld | Angabe |
+|---|---|
+| **Einwohner** | rund **560** |
+| **Wovon man lebt** | zuerst von den fünf Höfen; nur rund ein Viertel der Erwerbstätigen pendelt mit RB und Regionalbus in die Stadt; an den Wochenenden von den Gästen |
+| **Betriebe im Dorf** | Café und Restaurant am Anger, zwei Hofläden, die Tankstelle an der Bundesstraße, eine Zimmerei, eine Landmaschinenwerkstatt, ein Lüftlmaler, ein Hufschmied |
+| **Einzelheiten und Adressen** | Ortsband Neelville, Kapitel 4 und 6 |
+
+**Die Höfe.** Neelville hat die beste Weide des Tals. Die fünf Höfe halten Milchkühe, Rinder, Schafe und Hühner und machen ihren Käse selbst, den Käse aus dem Vorland; was sie an Milch nicht verkäsen, geht an die Molkerei der Höfe in der Stadt. Zwei Höfe haben einen **Hofladen**, Marit Ek (48) in der Rabengasse und Florent Masson (41) in der Eyvindgasse, mit Käse, Milch, Eiern, Fleisch und Obst. Auf dem Wochenmarkt in der Stadt stehen alle fünf mit ihren Ständen; die Höfe selbst stehen im Themenband Landwirtschaft und Almwirtschaft.
+
+**Am Anger und an der Bundesstraße.** Das **Café und Restaurant mit Gastgarten** am Anger führt Mireille Vidal (60). An der Bundesstraße östlich des Dorfs steht die **Tankstelle** von Ben Zin (47) mit Ladesäulen und kleinem Laden; einen eigenen Dorfladen braucht Neelville nicht, was die Höfe nicht haben, holt man an der Tankstelle oder in der Stadt.
+
+**Handwerk für die Höfe.** Die **Zimmerei** von Leif Ohrt (58), zugleich Wehrführer, pflegt die Blockbau-Obergeschosse; in seiner Scheune repariert Lars Detlefsen (47) in der **Landmaschinenwerkstatt** die Traktoren der Höfe. Ein **Lüftlmaler** erneuert die Wandmalereien, ein **Hufschmied** beschlägt die Pferde.
+
+**Die Gäste.** Der Dampfzug bringt im Sommer sonntags und im Advent an allen Wochenenden Ausflügler an den Haltepunkt; sie gehen über den Anger ins Café, kaufen in den Hofläden ein und laufen zu *Caisteal Nèill* hinauf. Zum Burgfest kommt das halbe Tal.
+
+**Wann offen, wann voll.** Der Tag beginnt mit dem Melken; unter der Woche ist das Dorf bei der Arbeit auf den Höfen. Am Wochenende, wenn der Dampfzug kommt, sind Café und Hofläden voll.
+
+**Was sich bewegt.** Weil die Höfe das meiste selbst erzeugen, hängt Neelville weniger an der Stadt als die anderen Dörfer. Der alte Spott über den Käse der anderen geht weiter; entschieden wird er auf dem Herbstmarkt vor einer Jury aus der Stadt.

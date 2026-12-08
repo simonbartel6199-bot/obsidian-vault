@@ -40,5 +40,7 @@ Das Haus des Néel führt das Vorland durch die Fehden bis zum Landfrieden 1290;
   - [[Ortsnamenregister#7 · Historische Orte]]
 - [[Terminregister]]
   - [[Terminregister#3 · Ohne Rahmen]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#10 · Neelville]]
 - [[Vorbildband]]
   - [[Vorbildband#4 · Bauwerke]]

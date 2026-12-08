@@ -58,3 +58,5 @@ Neelville liegt auf der besten Weide des Tals, gerodet von einer Familie, die de
   - [[Stadtbuch#Zu Neelville: freundlich, mit altem Spott]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Die Kirche am Anger in Neelville]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#10 · Neelville]]
