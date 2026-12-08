@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1288,
+ "naechste": 1289,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -12887,6 +12887,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Betrieb"
+  },
+  {
+   "id": "FB-P-01288",
+   "seit": "2026-12-08",
+   "name": "Lola Caron",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Lola Caron.md",
+   "geburtsjahr": 1993,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Organistin im Lichtspielhaus; Am Bahnhof"
   }
  ],
  "weltjahr": 2026,

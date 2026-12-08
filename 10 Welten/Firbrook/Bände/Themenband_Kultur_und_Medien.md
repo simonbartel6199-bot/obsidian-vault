@@ -85,6 +85,8 @@ Ein Theater mit eigenem Haus hat die Stadt nie gebaut, weil sie das Kurhaus hatt
 | **Besucher** | rund **140.000** im Jahr |
 | **Besonderes** | einmal im Monat ein Stummfilm mit der Kinoorgel; im Studio Filmkunst und Filme der Vereine; am Heiligen Abend nachmittags ein Weihnachtsfilm für Kinder bei freiem Eintritt; Premieren mit Gästen im Rangfoyer |
 
-Das Lichtspielhaus ist das Kino des ganzen Tals. Die Leute aus Glenhaven, Neelville und Candlewick kommen mit Bus und Bahn. Am Dienstag ist es voll mit Schülern und Rentnern, am Freitag mit Paaren, die danach in die Sternbar gehen. Einmal im Monat setzt sich der Organist an die alte Orgel und spielt zu einem Stummfilm von 1927, und dann sind auch die Plätze auf dem Rang ausverkauft.
+Das Lichtspielhaus ist das Kino des ganzen Tals. Die Leute aus Glenhaven, Neelville und Candlewick kommen mit Bus und Bahn. Am Dienstag ist es voll mit Schülern und Rentnern, am Freitag mit Paaren, die danach in die Sternbar gehen. Einmal im Monat setzt sich Lola Caron an die alte Orgel und spielt zu einem Stummfilm von 1927, und dann sind auch die Plätze auf dem Rang ausverkauft.
 
 **Islay Sonntag (51), Pächter** — pachtet das Haus seit 2014, hat Fassade und Schild restaurieren lassen und die Orgel wieder zum Klingen gebracht. Sitzt bei jeder Premiere in der letzten Reihe des Rangs, um zu hören, wo gelacht wird.
+
+**Lola Caron (33), Organistin im Lichtspielhaus** — lernte an der Musikschule Klavier und durfte 2014 als Schülerin als Erste auf der wieder spielbaren Kinoorgel üben; spielt jeden Monat zum Stummfilm und sieht sich den Film vorher nie an, sondern spielt, was sie auf der Leinwand sieht.

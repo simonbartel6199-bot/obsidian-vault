@@ -529,6 +529,7 @@ Die Menschen Gartenfelds stehen im **Buch der Menschen Firbrooks**, Abschnitt Ga
 | Am Bahnhof | Niko Tin (35), Zeitungs- und Tabakladen im Grand Hôtel |
 | Am Bahnhof | Celia Woodward (35), Wirtin der Crooked Lantern |
 | Am Bahnhof | Islay Sonntag (51), Pächter des Lichtspielhauses |
+| Am Bahnhof | Lola Caron (33), Organistin im Lichtspielhaus |
 | Herluinstraße und Bahnhofsviertel | Nadine Lemieux (48), Markt Lemieux |
 | Herluinstraße und Bahnhofsviertel | Kaan Yılmaz (33), Frischemarkt Yılmaz |
 | Herluinstraße und Bahnhofsviertel | Cristina Costa (44), Eisdiele Costa |
