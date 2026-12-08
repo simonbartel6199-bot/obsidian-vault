@@ -102,6 +102,8 @@ Dixon kauft bei Hinrichs, deren Sohn das Brot in die Gassen fährt. Lister legt 
 
 **Eugen Allard (76), Stadtführer** — pensionierter Geschichtslehrer, führt samstags ehrenamtlich durch die Neustadt und beginnt jede Führung am Untertor mit dem Satz, die Neustadt sei die älteste Stadt der Stadt. Wohnt seit fünfzig Jahren in der Pilgerstraße und hat noch nie eine Führung unter zwei Stunden geschafft.
 
+**Mafalda Goldschmidt (49), Verlegerin des Firbrook Herald** — fünfte Generation der Verlegerfamilie; fing als Fotografin im eigenen Haus an. Verkauft samstags früh selbst am Kiosk am Untertor, um zu hören, was die Leute über die Titelseite sagen.
+
 *Kleine Geschäfte ohne eigene Personen: die Filialen an der Diviciacosstraße mit Mode, Drogerie, Schuhen und Telefonladen, eine Bank, Andenkenläden an der Pilgerstraße.*
 
 #### Leise Verbindungen
@@ -200,7 +202,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 ---
 
-**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, am Hauptplatz mit dem Leiter der Tourist-Information an der Untertorstraße mit der Museumsleiterin und dem Leiter der Stadtbibliothek zwölf, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 59, davon 29 Frauen und 30 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
+**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, am Hauptplatz mit dem Leiter der Tourist-Information elf, an der Untertorstraße mit der Museumsleiterin und dem Leiter der Stadtbibliothek zwölf, an der Diviciacosstraße mit der Verlegerin des Herald elf, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 60, davon 30 Frauen und 30 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
 
 ---
 

@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1290,
+ "naechste": 1292,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -12907,6 +12907,26 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Leiter der Stadtbibliothek; Leitung; Untertorstraße und Salzstraße"
+  },
+  {
+   "id": "FB-P-01290",
+   "seit": "2026-12-08",
+   "name": "Mafalda Goldschmidt",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Mafalda Goldschmidt.md",
+   "geburtsjahr": 1977,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Verlegerin des Firbrook Herald; Diviciacosstraße und Pilgerstraße"
+  },
+  {
+   "id": "FB-P-01291",
+   "seit": "2026-12-08",
+   "name": "Lazarus Goldschmidt",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Lazarus Goldschmidt.md",
+   "geburtsjahr": null,
+   "zeit": "1815–1889 (Jahreszahlen in den Fundstellen)",
+   "status": "aktiv",
+   "rolle": "Geschichte. 1848 druckte der Buchdrucker Lazarus Goldschmidt (1815–1889) heimlich die Bittschrift, mit der die Bürger zu"
   }
  ],
  "weltjahr": 2026,

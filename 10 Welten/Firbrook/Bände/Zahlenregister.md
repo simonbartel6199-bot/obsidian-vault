@@ -165,6 +165,9 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Ausweis Stadtbibliothek (Erwachsene) | 15 | € im Jahr | TB KuM 6 |
 | Geld der Stadt: Bibliothek / Musikschule / Volkshochschule | rund 0,6 / 0,6 / 0,3 | Mio. € im Jahr | TB KuM 6 |
 | Mitglieder der acht Kulturvereine | rund 1.450 | Personen | TB KuM 8 |
+| Firbrook Herald: gedruckt / Abos im Netz | rund 9.000 / rund 3.000 | Exemplare | TB KuM 9 |
+| Firbrook Herald: Beschäftigte | rund 35 | Personen | TB KuM 9 |
+| Firbrook Herald: Kiosk / Samstag / Abo | 2,20 / 2,80 / rund 38 | € (Abo im Monat) | TB KuM 9 |
 | Herkunft der Gäste: eigenes Land / Ausland | rund zwei Drittel / ein Drittel | – | TB ST 11 |
 | Eintritt Schaubergwerk / Führung Caisteal Nèill | 8 (Gästekarte 7, Kinder 4) / 4 (Gästekarte 3) | € | TB ST 10 |
 | Gäste mit Anreise per Bahn | rund ein Drittel (Advent fast die Hälfte), rund 100.000 | im Jahr | TB ST 9 |

@@ -37,6 +37,8 @@ Baujahre 1886–1902 · neoflämische Renaissance · Neustadt, Diviciacosstraße
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-04 · Diviciacosstraße · E]]
+- [[Themenband_Kultur_und_Medien]]
+  - [[Themenband_Kultur_und_Medien#9 · Die Tageszeitung]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#1880er–1902 · Läden und Diviciacosstraße]]
   - [[Viertelband_Altstadt#Die Bebauung]]

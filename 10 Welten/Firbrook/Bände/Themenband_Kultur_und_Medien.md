@@ -176,3 +176,27 @@ Firbrook hat kein Kunstmuseum und keinen Kunstverein, aber in jedem zweiten Spei
 Die Chöre und die Blaskapelle stehen in Kapitel 5, die Einzelheiten zu allen Vereinen im Buch der kleinen Vereine.
 
 Ein Theater hat Firbrook nicht, aber eine Laienbühne, die in einem Burgsaal spielt. Ein Heimatmuseum hat die Stadt, und drei Vereine pflegen, was nicht im Museum steht: die gälische Sprache, die Lieder aus dem Norden und die Rüstungen von 1290. Fast alles, was in Firbrook an Kultur gemacht wird, machen Leute in ihrer freien Zeit; die Stadt gibt die Säle, ein paar Zuschüsse und an Turm und Dampflok die Reparaturen.
+
+---
+
+# Teil II · Medien
+
+## 9 · Die Tageszeitung
+
+| Feld | Angabe |
+|---|---|
+| **Name** | **Firbrook Herald** |
+| **Verlag** | Eigenverlag der Familie Goldschmidt seit 1849; Verlegerin **Mafalda Goldschmidt** (49) |
+| **Haus** | Geschäftshaus an der Diviciacosstraße 14 (GF ST-04): unten die Anzeigenannahme mit dem Schaukasten, in dem jeden Morgen die Titelseite hängt, oben die Redaktion |
+| **Erscheint** | montags bis samstags, morgens um fünf an Kiosk und Bahnhof; dazu die Ausgabe im Netz, die den Tag über fortgeschrieben wird |
+| **Verbreitung** | rund **9.000** gedruckte Exemplare, rund **3.000** Abos im Netz; das ganze Tal, Stadt, Glenhaven, Neelville und Candlewick |
+| **Beschäftigte** | rund **35**: Lokalredaktion, Sport, Fotografen, Anzeigen, Vertrieb; dazu freie Mitarbeiter in den Dörfern |
+| **Druck** | außerhalb des Tals; die Zeitung kommt nachts mit dem Lkw über die Bundesstraße |
+| **Teile** | Lokales aus Stadt und Dörfern, Sport (FC, Eishockey, Ring), Kultur, Todesanzeigen, Veranstaltungen; die Seiten zu Land und Welt kommen von außen |
+| **Preis** | **2,20 €** am Kiosk, Samstag **2,80 €**; Abo rund **38 €** im Monat |
+
+**Geschichte.** 1848 druckte der Buchdrucker **Lazarus Goldschmidt** (1815–1889) heimlich die Bittschrift, mit der die Bürger zum Fürsten zogen. Ein Jahr nach den Schüssen vor dem Burgtor gab er 1849 den ersten Herald heraus, vier Seiten, einmal die Woche. Seit 1874, seit der Bahn, erscheint er täglich, und seither führt die Familie das Blatt ohne Unterbrechung.
+
+Die Zeitung ist das Gedächtnis der Stadt und ihr Schwarzes Brett. Gelesen wird sie von hinten nach vorn: erst die Todesanzeigen, dann der Sport, dann der Rat. Im Advent hat sie jeden Tag eine Seite „Unser Advent“ mit den Terminen aus allen Vierteln.
+
+**Mafalda Goldschmidt (49), Verlegerin des Firbrook Herald** — fünfte Generation der Verlegerfamilie; fing als Fotografin im eigenen Haus an. Verkauft samstags früh selbst am Kiosk am Untertor, um zu hören, was die Leute über die Titelseite sagen.

@@ -326,7 +326,7 @@ Die Streifenwagen fahren im Winter mit Winterreifen und haben Schneeketten an Bo
 
 **Olivier Hay (41), Polizeihauptkommissar, Einsatzplanung** — rechnet für Giles Coady aus, wie viele Kräfte das Derby der Pässe, der Weihnachtsmarkt mit der Sperrung der Neustadt für Autos an den Adventswochenenden und das Sonnenfeuer brauchen, und fordert beim Präsidium an, was das Tal nicht selbst hat. Kennt die Laufwege vom Stadion zum Bahnhof auf den Meter. Singt im Advent mit seinen Kindern die Lieder des Luciafests mit, obwohl er den Text nie ganz kann.
 
-**Jeanne Gagnon (35), Polizeioberkommissarin, Lage und Pressearbeit** — schreibt die Lagebilder für die Leitung und die Meldungen für die Zeitung und das Netz, knapp und ohne Ausrufezeichen. Ist die Stimme der Inspektion, wenn ein Pass gesperrt ist oder ein Kind vermisst wird. Läuft im Sommer die Bergläufe und im Winter die Loipe am Ulfsring.
+**Jeanne Gagnon (35), Polizeioberkommissarin, Lage und Pressearbeit** — schreibt die Lagebilder für die Leitung und die Meldungen für den Firbrook Herald und das Netz, knapp und ohne Ausrufezeichen. Ist die Stimme der Inspektion, wenn ein Pass gesperrt ist oder ein Kind vermisst wird. Läuft im Sommer die Bergläufe und im Winter die Loipe am Ulfsring.
 
 **Maximilien Wynn (47), Polizeihauptkommissar, Technik und Funk** — hält den Digitalfunk, die Kameras und die Rechner der Inspektion am Laufen und kennt die Funklöcher im Tal besser als jede Karte. Ist mit Maschinen geduldiger als mit Menschen und mit Kindern geduldiger als mit beiden. Baut zu Hause eine Modelleisenbahn des Tals mit der Bahnschleife und dem Bahnhof.
 

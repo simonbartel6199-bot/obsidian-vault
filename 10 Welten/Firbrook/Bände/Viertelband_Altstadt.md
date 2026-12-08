@@ -378,6 +378,7 @@ Hausnummern wechselseitig, links ungerade, rechts gerade, vom Ende zur Altstadtm
 | Friseur Brandt | Diviciacosstraße 22 |
 | Apotheke | Diviciacosstraße 26 |
 | Hausarztpraxis Dr. Bradshaw | Diviciacosstraße 28 |
+| Firbrook Herald, Verlag und Redaktion | Diviciacosstraße 14 |
 | Schnitzerei Sartorius | Pilgerstraße 30 |
 | Steinöl-Manufaktur Morrison | Ölsiedergasse 27 |
 | Kerzenzieherei Aubert | Zunftgasse 36 |
@@ -527,6 +528,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Diviciacosstraße und Pilgerstraße | Markus (45) und Stéphanie Morgenstern (43), Andenkenladen mit zwei Kindern |
 | Diviciacosstraße und Pilgerstraße | Timothy Blackwood (46), Organist an der Kathedrale |
 | Diviciacosstraße und Pilgerstraße | Eugen Allard (76), Stadtführer im Ehrenamt, samstags |
+| Diviciacosstraße und Pilgerstraße | Mafalda Goldschmidt (49), Verlegerin des Firbrook Herald |
 | In den Gassen | Calum Morrison (41), Steinöl-Manufaktur Morrison |
 | In den Gassen | Amélie Aubert (39), Kerzenzieherei Aubert |
 | In den Gassen | Kaspar Faber (39), Glasbläserei Faber |
