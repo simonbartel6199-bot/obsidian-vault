@@ -97,6 +97,8 @@ Pass, Passstraße Ost über Glenhaven · Osten, ca. 2.260 m
   - [[Themenband_Nahverkehr#1 · Überblick]]
   - [[Themenband_Nahverkehr#4 · Der Bus]]
   - [[Themenband_Nahverkehr#7 · Bahnhof und Busbahnhof]]
+- [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
+  - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#10 · Die Dörfer]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#9 · Glenhaven]]
   - [[Themenband_Wirtschaft_und_Handel#11 · Candlewick]]

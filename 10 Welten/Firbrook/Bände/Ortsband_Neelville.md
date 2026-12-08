@@ -267,7 +267,7 @@ Die Menschen von Neelville stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Anger | Idun Paulsen (9), Schülerin |
 | Anger | Solveig Iversen (69), Witwe |
 | Anger | Laure Marchand (39), Busfahrerin |
-| Anger | Nadège Roussel (45), Führerin an der Burgruine |
+| Anger | Nadège Roussel (45), Führerin an der Burgruine im Auftrag der Ortsgemeinde |
 | Gassen | Dirk Tator (55), Dirigent der Blaskapelle |
 | Gassen | Aurélie Dupuis (44), Lüftlmalerin |
 | Gassen | Eirik Hansen (50), Hufschmied |

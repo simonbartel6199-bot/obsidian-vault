@@ -62,6 +62,8 @@ Mettenschicht im Stollen: Andacht an der Stelle des Wassereinbruchs von 1897, el
   - [[Themenband_Kirchen_und_Glaube#Die Holzkirche in Candlewick]]
   - [[Themenband_Kirchen_und_Glaube#Das Kirchenjahr in der Stadt]]
   - [[Themenband_Kirchen_und_Glaube#10 · Was quer liegt]]
+- [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
+  - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#10 · Die Dörfer]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#11 · Candlewick]]
 - [[Vereinsbuch_Eishockey]]

@@ -17,6 +17,7 @@ Burgfest mit Markt und Ritterspielen *(Termin offen)*
 - Ort: Burghof der Ruine *Caisteal Nèill*, Neelville
 - Ausrichter: Nadège Roussel und Amaury Fitz-Néel
 - Zum Burgfest mit Markt und Ritterspielen im Burghof, das Nadège Roussel und Amaury Fitz-Néel vor zehn Jahren wieder ins Leben gerufen haben, kommt das ganze Tal.
+- Einmal im Jahr ist das Burgfest in der Ruine.
 - Zum Burgfest kommt das halbe Tal.
 
 ## Verbunden mit
@@ -30,5 +31,7 @@ Burgfest mit Markt und Ritterspielen *(Termin offen)*
   - [[Buch_der_Menschen_Doerfer#Höfe]]
 - [[Ortsband_Neelville]]
   - [[Ortsband_Neelville#Die Gäste]]
+- [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
+  - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#10 · Die Dörfer]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#10 · Neelville]]

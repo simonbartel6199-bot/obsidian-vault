@@ -170,3 +170,21 @@ Der Ring liegt draußen auf den Wiesen vor Glenhaven, und an den Wochenenden der
 Wer mit dem Zug kommt, sieht das Tal zuerst von oben. Hinter dem Talrand senkt sich die Strecke ins Vorland, die Burg kommt in Sicht, dann die Türme der Kathedrale, und zuletzt fährt der Zug unter die Kuppelhalle. Vor dem Bahnhof warten die Straßenbahn und die Busse. Die Gästekarte gilt vom ersten Tag an.
 
 **Der Dampfzug.** Im Sommer sonntags und im Advent an jedem Wochenende steht an Gleis 4 der tannengrüne Zug unter Dampf. Er fährt über die Bahnschleife hinaus nach Neelville, wo die Lok am Haltepunkt umsetzt, und mit dem Tender voraus zurück. Am Bahnhof wird sie auf der Drehscheibe vor dem Lokschuppen gewendet, und die Kinder stehen am Zaun und sehen zu. Am Nikolaustag fährt der Nikolaus mit und verteilt in jedem Wagen Äpfel und Nüsse.
+
+---
+
+## 10 · Die Dörfer
+
+| Feld | Angabe |
+|---|---|
+| **Neelville** | Anger mit Linden und alpinen Bauernhäusern; Haltepunkt des Dampfzugs; Hofläden; Burgruine *Caisteal Nèill* im Norden, frei zugänglich, Führung im Sommer **4 €**, mit Gästekarte **3 €** |
+| **Glenhaven** | das Passdorf vor dem Pilgrims Pass; drei Gasthäuser und das Café am Dorfplatz; Ausgangspunkt für Wanderungen zum Pilgerhaus; nah am Ring |
+| **Candlewick** | Main Street mit bunten Holzhäusern am Miner's Lake; Hotel mit Saloon-Bar; Schaubergwerk mit Museum: Führung durch den Stollen **8 €**, mit Gästekarte **7 €**, Kinder **4 €**; rund **30.000** Besucher im Jahr |
+| **Anreise** | Neelville mit RB und Dampfzug; Glenhaven und Candlewick mit dem Passbus, mit der Gästekarte kostenlos |
+| **Träger** | Schaubergwerk beim Grubenverein Candlewick; Führungen an der Ruine bei Nadège Roussel im Auftrag der Ortsgemeinde Neelville |
+
+**Neelville.** Wer mit dem Dampfzug kommt, steigt am Dorfrand aus und geht unter den Linden auf den Anger. Im Sommer wartet Nadège Roussel am Haltepunkt und führt hinauf zu *Caisteal Nèill*, der Burg des Hauses Néel, und erzählt von Isabeau und vom Sühnegeld von 1253. Auf dem Rückweg kauft man Käse und Honig in den Hofläden. Einmal im Jahr ist das Burgfest in der Ruine.
+
+**Glenhaven.** Das Dorf liegt dort, wo die Straße zum Pilgrims Pass ansteigt. Wanderer rasten im Café am Dorfplatz, bevor sie zum Pilgerhaus aufbrechen, und an den Rennwochenenden ist jedes Zimmer belegt.
+
+**Candlewick.** Hoch oben am Miner's Lake steht das Dorf wie aus einem anderen Land, mit Holzhäusern, Scheinfassaden und Gehwegen aus Brettern. Im Schaubergwerk führen die Leute vom Grubenverein durch den Stollen und nennen die elf Namen der Bergleute, die nicht zurückkamen. Im Advent kommen die Gäste aus dem ganzen Tal zur Mettenschicht.

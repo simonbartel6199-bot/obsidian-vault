@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Ritter Néel", "FB-P-00155"]
 zeit: "1150–1906 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Ortsband_Neelville", "Ortsnamenregister", "Terminregister"]
+quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Ortsband_Neelville", "Ortsnamenregister", "Terminregister", "Themenband_Sehenswuerdigkeiten_und_Tourismus"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Néel
@@ -27,10 +27,10 @@ Der erste und bekannteste von ihnen ist Néel, der ein Lehen im Vorland erhält 
 - Hamon, der Sohn des Néel, besitzt den größten Stier im Tal, ein schwarzes Tier, das man bis zum Kessel brüllen hört.
 - Josce aus dem Haus des Néel antwortet, im Kessel könne man Käse und Ziegen ohnehin nicht unterscheiden.
 - Aelis, die Tochter des Waleran aus dem Haus des Néel, wird mit Segovesos verheiratet, einem Ritter aus dem Kessel.
-- … weitere 20 Stellen in den Fundstellen
+- … weitere 21 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Herluin]] · [[Waleran]] · [[Turold]] · [[Segovesos]] · [[Josce]] · [[Hugues Fitz-Néel]] · [[Hamon]] · [[Fouque]] · [[Eporedorix]] · [[Aelis]] · [[Vorland]] · [[Neelville]]
+- [[Herluin]] · [[Waleran]] · [[Turold]] · [[Segovesos]] · [[Josce]] · [[Isabeau Fitz-Néel]] · [[Hugues Fitz-Néel]] · [[Hamon]] · [[Fouque]] · [[Eporedorix]] · [[Aelis]] · [[Vorland]] · [[Neelville]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#Die Häuser der Burgmannen]]
@@ -55,3 +55,4 @@ Der erste und bekannteste von ihnen ist Néel, der ein Lehen im Vorland erhält 
 - [[Ortsnamenregister#1 · Siedlungen]]
 - [[Ortsnamenregister#7 · Historische Orte]]
 - [[Terminregister#Aus Geschichtsbuch · 2026-12-03]]
+- [[Themenband_Sehenswuerdigkeiten_und_Tourismus#10 · Die Dörfer]]

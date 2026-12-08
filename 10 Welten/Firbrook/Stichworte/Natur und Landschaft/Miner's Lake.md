@@ -70,6 +70,8 @@ Karsee, ca. 7,3 ha · Osten, mit Candlewick am Nordufer
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#2 · Wasser]]
   - [[Themenband_Infrastruktur#5 · Abwasser]]
+- [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
+  - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#10 · Die Dörfer]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#1 · Überblick]]
   - [[Themenband_Vereine_und_Sport#Candlewick HC]]

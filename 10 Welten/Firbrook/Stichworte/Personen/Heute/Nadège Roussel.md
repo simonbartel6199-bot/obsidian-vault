@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 45 Jahre · Führerin an der Burgruine · Anger · Neelville
 
 ## Stichworte
-- führt im Sommer die Gäste vom Dampfzug zu *Caisteal Nèill* hinauf und erzählt dabei die Geschichte des Hauses Néel, mit allen Niederlagen
+- im Auftrag der Ortsgemeinde; führt im Sommer (4 €, mit Gästekarte 3 €) die Gäste vom Dampfzug zu *Caisteal Nèill* hinauf und erzählt dabei die Geschichte des Hauses Néel, mit allen Niederlagen
 - Hat das Burgfest vor zehn Jahren mit Amaury Fitz-Néel wieder ins Leben gerufen
 
 ## Verbunden mit

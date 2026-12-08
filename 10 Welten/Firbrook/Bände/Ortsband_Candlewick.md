@@ -140,7 +140,7 @@ Ruth MacEachern, Lehrerin an der kleinen Schule des Orts, räumt mit ein paar al
 | evangelische Kirche | Terrassenstraße (GF BS-03) | Pastorin Rhian Prosser (44) |
 | General Store mit Post und Café | Main Street, Platz (GF BS-01) | Tegan Hynes (39) |
 | Hotel mit Saloon-Bar und Zimmern | Main Street, Platz am Seeufer (GF BS-04) | Megan Sutherland (51) |
-| Schaubergwerk mit Museum | Bergwerk (GF BS-02) | Grubenverein, Vorsitzende Ruth MacEachern |
+| Schaubergwerk mit Museum; Führung 8 €, mit Gästekarte 7 €, Kinder 4 €; rund 30.000 Besucher im Jahr | Bergwerk (GF BS-02) | Grubenverein, Vorsitzende Ruth MacEachern |
 | Dorfschule mit einer Klasse für alle Grundschuljahre | Backsteinhaus am Platz neben dem General Store (GF BS-01) | Lehrerin Eilidh Gunn (36) |
 | Handwerk: Schnitzer, Schmied, Mineralienladen | Main Street | Kapitel 7 |
 | Rollende Praxis von Dr. Valérie Côté | mittwochs nachmittags | Dr. Valérie Côté |

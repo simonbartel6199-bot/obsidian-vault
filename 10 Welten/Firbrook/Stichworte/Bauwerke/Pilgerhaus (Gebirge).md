@@ -36,3 +36,4 @@ Berggasthaus (Kategorie III); hier fand Gunnhild um 960 den halb erfrorenen Fion
   - [[Ortsband_Glenhaven#1 · Überblick]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#7 · Bergbahnen und Gebirge]]
+  - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#10 · Die Dörfer]]
