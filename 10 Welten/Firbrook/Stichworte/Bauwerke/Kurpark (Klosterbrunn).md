@@ -18,6 +18,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 Baujahre 1834 (Badegarten), 1894–1898 (Park) · Kurpark der Belle Époque, vorne regelmäßig, hinten frei wie eine Landschaft · Klosterbrunn, vor dem Westrand der Stadt, ca. x 9.700–9.875 · y 9.480–9.740 · Kurstraße 2
 
 ## Stichworte
+- Lage mit Koordinaten: Nach dem Lageplan, in Metern: x nach Osten von der Westkante des Parks (0), y nach Süden von der Nordkante (0).
 - 1834 · Der Badegarten: Der Badearzt Osian Lovel legt am Badehaus einen kleinen Garten an.
 - 1894–1898 · Der Park: Für die neue Trinkhalle und das Kurhaus gestaltet Gärtnermeister Struan Kincaid den ganzen Park neu: vorne ein Parterre, in der Mitte die Lindenallee, hinten ein Landschaftsteil mit Teich.
 - Heute: frei zugänglich; im Sommer spielt jeden Sonntag eine Kapelle im Musikpavillon.
@@ -31,7 +32,7 @@ Baujahre 1834 (Badegarten), 1894–1898 (Park) · Kurpark der Belle Époque, vor
 - Licht: Abends warmweiß an Allee, Parterre und Pavillon; im Winter Lichterketten in den Linden.
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Osian Lovel]] · [[Struan Kincaid]] · [[Kuranlage (Klosterbrunn)]] · [[Kurhotel (Klosterbrunn)]] · [[Kurstraße]] · [[Kurkonzert]]
+- [[Klosterbrunn]] · [[Osian Lovel]] · [[Struan Kincaid]] · [[Kurhotel (Klosterbrunn)]] · [[Kuranlage (Klosterbrunn)]] · [[Kurstraße]] · [[Kurkonzert]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

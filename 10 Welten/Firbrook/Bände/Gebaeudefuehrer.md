@@ -2287,6 +2287,32 @@ Adresse: Islastraße 1.
 
 *Lageplan: `Lageplan_Kurpark.svg`, Erzeugungsskript im Anhang „Grafikquellen“ · 3D-Modell: Artefakt „Kuranlage im Kurpark“*
 
+**Lage mit Koordinaten.** Nach dem Lageplan, in Metern: x nach Osten von der Westkante des Parks (**0**), y nach Süden von der Nordkante (**0**).
+
+| Teil | x | y |
+|---|---|---|
+| Kurpark | **0–175** | **0–260** |
+| Mittelallee mit Linden zu beiden Seiten | **81,5–93,5** | **0–260** |
+| Nordtor · Osttor · Südtor | **87,5** · **175** · **87,5** | **0** · **110** · **260** |
+| Grundstück des Kurhotels (ST-60) | **27,5–147,5** | **−75 bis −15** |
+| Kurhotel, Hauptbau | **37,5–137,5** | **−45 bis −27** |
+| Kurhotel, Flügel | **37,5–51,5** und **123,5–137,5** | **−69 bis −45** |
+| Kurhotel, Ecktürme | **32,5–42,5** und **132,5–142,5** | **−37 bis −27** |
+| Kurhotel, Wintergarten | **16,5–32,5** | **−42 bis −30** |
+| Kurhotel, Terrasse | **37,5–137,5** | **−27 bis −17** |
+| Kurhotel, Vorfahrt mit Rondell | **77,5–97,5** | **−59 bis −45** |
+| Teich mit Steg | **ca. 92–154**, Steg **126–132** | **ca. 22–62**, Steg **40–43** |
+| Musikpavillon, achteckig, Ø **12 m** | Mitte **40** | Mitte **70** |
+| Trinkhalle mit Wandelhalle (ST-59) | **6–16** | **70–190** |
+| Brunnenpavillon der Trinkhalle, Quelle in der Mitte | **2–22** | **120–140** |
+| Badehaus (ST-59), Kuppel um **158 / 110** | **149–167** | **90–130** |
+| Anbau des Badehauses zum Osttor | **167–171** | **103–117** |
+| Parterre mit **acht** Rosenbeeten und Brunnen bei **87,5 / 185,5** | **57,5–117,5** | **163–208** |
+| Terrasse vor dem Kurhaus | **53,5–121,5** | **208–218** |
+| Portikus des Kurhauses | **76,5–98,5** | **218–222** |
+| Kurhaus (ST-59), Mittelbau **77,5–97,5**, Kuppel um **87,5 / 236** | **55,5–119,5** | **222–250** |
+| Vorfahrt des Kurhauses | **57,5–117,5** | **252–260** |
+
 **Geschichte**
 - **1834 · Der Badegarten:** Der Badearzt Osian Lovel legt am Badehaus einen kleinen Garten an.
 - **1894–1898 · Der Park:** Für die neue Trinkhalle und das Kurhaus gestaltet Gärtnermeister Struan Kincaid den ganzen Park neu: vorne ein Parterre, in der Mitte die Lindenallee, hinten ein Landschaftsteil mit Teich.
