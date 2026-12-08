@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1251,
+ "naechste": 1261,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -2010,7 +2010,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Aisling Lapointe.md",
    "geburtsjahr": 1977,
    "zeit": null,
-   "rolle": "Verwaltung; Ortsbürgermeisterin",
+   "rolle": "Verwaltung; Leiterin; Ortsbürgermeisterin",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -5790,7 +5790,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Kendra Penney.md",
    "geburtsjahr": 1993,
    "zeit": null,
-   "rolle": "Stellvertreterin",
+   "rolle": "Koordination der Streckenposten; Stellvertreterin",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -11333,7 +11333,7 @@
    "geburtsjahr": 1975,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Motorsport; Rennleiter bei den Rennen des Clubs am Glenhaven Ring"
+   "rolle": "Motorsport; Rennleiter bei den Rennen des Clubs am Glenhaven Ring; Rennleiter bei den Rennen des Clubs, sonst Streckenve"
   },
   {
    "id": "FB-P-01133",
@@ -12485,7 +12485,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Strecke und Technik; Leiter Strecke und Technik"
+   "rolle": "Strecke und Technik; Leiter Strecke und Technik; Leiter, Prokurist"
   },
   {
    "id": "FB-P-01248",
@@ -12495,7 +12495,7 @@
    "geburtsjahr": 1984,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Veranstaltungen und Verkauf; Leiterin Veranstaltungen und Verkauf"
+   "rolle": "Veranstaltungen und Verkauf; Leiterin Veranstaltungen und Verkauf; Leiterin"
   },
   {
    "id": "FB-P-01249",
@@ -12505,7 +12505,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Hotel; Direktor des Hotels"
+   "rolle": "Hotel; Direktor des Hotels; Direktor"
   },
   {
    "id": "FB-P-01250",
@@ -12515,7 +12515,107 @@
    "geburtsjahr": 1980,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Clubhaus; Küchenchefin im Clubhaus"
+   "rolle": "Clubhaus; Küchenchefin im Clubhaus; Küchenchefin"
+  },
+  {
+   "id": "FB-P-01251",
+   "seit": "2026-12-08",
+   "name": "Floyd Ménard",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Floyd Ménard.md",
+   "geburtsjahr": 1970,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Werkstattmeister, Vertreter Lachance; Werkstattmeister"
+  },
+  {
+   "id": "FB-P-01252",
+   "seit": "2026-12-08",
+   "name": "Eugénie Young",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Eugénie Young.md",
+   "geburtsjahr": 1988,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Elektrik und Zeitnahme"
+  },
+  {
+   "id": "FB-P-01253",
+   "seit": "2026-12-08",
+   "name": "Sadwyn Avril",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Sadwyn Avril.md",
+   "geburtsjahr": 1981,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Streckendienst, Fahrer Safety Car 1; Streckendienst und Safety Car"
+  },
+  {
+   "id": "FB-P-01254",
+   "seit": "2026-12-08",
+   "name": "Alexanne Lindahl",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Alexanne Lindahl.md",
+   "geburtsjahr": 1985,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Buchhaltung, Vertreterin Lapointe; Buchhaltung"
+  },
+  {
+   "id": "FB-P-01255",
+   "seit": "2026-12-08",
+   "name": "Sabrina Dubé",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Sabrina Dubé.md",
+   "geburtsjahr": 1978,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Empfangschefin, Vertreterin MacLean; Empfangschefin"
+  },
+  {
+   "id": "FB-P-01256",
+   "seit": "2026-12-08",
+   "name": "Théodore Larouche",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Théodore Larouche.md",
+   "geburtsjahr": 1991,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Sous-Chef, Vertreter Shaw; Sous-Chef"
+  },
+  {
+   "id": "FB-P-01257",
+   "seit": "2026-12-08",
+   "name": "Jennifer Bradshaw",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Jennifer Bradshaw.md",
+   "geburtsjahr": 1975,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "stellvertretende Rennleiterin"
+  },
+  {
+   "id": "FB-P-01258",
+   "seit": "2026-12-08",
+   "name": "Devin Khoury",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Devin Khoury.md",
+   "geburtsjahr": 1966,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Abschnittsleiter 1, Kurve 1 bis 5; Abschnittsleiter 1"
+  },
+  {
+   "id": "FB-P-01259",
+   "seit": "2026-12-08",
+   "name": "Hayley Langlois",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Hayley Langlois.md",
+   "geburtsjahr": 1983,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Abschnittsleiterin 2, Kurve 6 bis 9; Abschnittsleiterin 2"
+  },
+  {
+   "id": "FB-P-01260",
+   "seit": "2026-12-08",
+   "name": "Cederic Paulsen",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Cederic Paulsen.md",
+   "geburtsjahr": 1996,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Abschnittsleiter 3, Kurve 10 bis 13 mit Start und Ziel; Abschnittsleiter 3"
   }
  ],
  "weltjahr": 2026,

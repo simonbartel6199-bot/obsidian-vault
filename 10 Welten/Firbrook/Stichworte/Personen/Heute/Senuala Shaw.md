@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-46 Jahre · Clubhaus · Küchenchefin im Clubhaus · Glenhaven Ring GmbH
+46 Jahre · Clubhaus · Küchenchefin im Clubhaus · Küchenchefin · Glenhaven Ring GmbH
 
 ## Stichworte
 - rund 10
@@ -23,6 +23,9 @@ tags: [firbrook, stichwort, person, entwurf]
 - aus Glenhaven, Tochter einer der Familien von 1971
 - Hat in der Küche eines Kurhotels gelernt und kocht seit 2012 im Clubhaus
 - Ihr Eintopf am Sonntagabend nach dem Rennen ist für die Streckenposten umsonst
+- Clubhaus
+- Köchin
+- –
 
 ## Verbunden mit
 - [[Glenhaven Ring GmbH]] · [[Glenhaven]]
@@ -30,3 +33,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Organisationsband_Rennstrecke#Gliederung]]
 - [[Organisationsband_Rennstrecke#Woraus sich die Stärke ergibt]]
+- [[Organisationsband_Rennstrecke#Aufstellung]]

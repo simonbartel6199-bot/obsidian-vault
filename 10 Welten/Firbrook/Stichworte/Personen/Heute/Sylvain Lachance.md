@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-54 Jahre · Strecke und Technik · Leiter Strecke und Technik · Glenhaven Ring GmbH
+54 Jahre · Strecke und Technik · Leiter Strecke und Technik · Leiter, Prokurist · Glenhaven Ring GmbH
 
 ## Stichworte
 - rund 35
@@ -24,6 +24,9 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat als Junge im Kiesbett Steine gesammelt und ist mit 17 in die Werkstatt gegangen
 - Hat Prokura und vertritt die Geschäftsführerin
 - Kennt jede der 18 Hütten am Geräusch ihrer Tür
+- Strecke und Technik
+- Kfz-Meister
+- –
 
 ## Verbunden mit
 - [[Glenhaven Ring GmbH]]
@@ -31,3 +34,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Organisationsband_Rennstrecke#Gliederung]]
 - [[Organisationsband_Rennstrecke#Woraus sich die Stärke ergibt]]
+- [[Organisationsband_Rennstrecke#Aufstellung]]

@@ -171,3 +171,59 @@ Mit einem Zehntel Reserve **rund 300** bei einem Rennen des Clubs; bei den groß
 **Belegung.** Im Lager W: Werkstatt mit Bergungs- und Kranwagen; Halle vorn Strecke 1 bis 5, Transporter und Kehrmaschine; Halle hinten Unimogs und das Gerät der Eisbahn. Safety Cars und Medical Car stehen in **Box 12**, gleich neben dem Zielturm, damit sie in die Boxengasse kommen, ohne über die Strecke zu fahren.
 
 **Warum diese Ausstattung.** Eine Runde von 5,8 km mit fünf Bergestationen muss in jedem Abschnitt schnell frei werden: daher eigene Bergung, Kräne und fünf Streckenfahrzeuge, eines je Station. Der Winter mit Schneerennen auf festgewalzter Decke und einer Natureisbahn braucht eigenes Gerät. Für die Rennen des Clubs genügen die zwei Safety Cars der Gesellschaft; was die großen Serien verlangen, bringen sie selbst.
+
+---
+
+## 6 · Personal
+
+**Wer hier arbeitet.** Rund ein Drittel der Festangestellten kommt aus Glenhaven, die übrigen aus der Stadt und dem Vorland. Frauen sind knapp die Hälfte, in der Werkstatt ein Viertel. Unter 30 sind rund 25, zwischen 30 und 49 rund 50, ab 50 rund 35. Einige Familien arbeiten in der zweiten und dritten Generation am Ring, vor allem die aus Québec von 1972 und die Höfe des Kessels. Von den 350 Aktiven des Clubs stehen jedes Jahr rund 300 mindestens einmal an der Strecke; ein Viertel davon arbeitet auch bei der Gesellschaft.
+
+### Aufstellung
+
+| Name | Alter | Rolle | Bereich | Zusatzqualifikation | Verfügbarkeit |
+|---|---|---|---|---|---|
+| **Jenna Maddox** | 49 | Geschäftsführerin | Geschäftsführung | frühere Fahrerin, Teammanagerin | auf Reisen zu den Serien |
+| **Sylvain Lachance** | 54 | Leiter, Prokurist | Strecke und Technik | Kfz-Meister | – |
+| **Floyd Ménard** | 56 | Werkstattmeister, Vertreter Lachance | Strecke und Technik | Kfz-Meister, Kranführer | – |
+| **Eugénie Young** | 38 | Elektrik und Zeitnahme | Strecke und Technik | Elektronikerin | – |
+| **Sadwyn Avril** | 45 | Streckendienst, Fahrer Safety Car 1 | Strecke und Technik | Rennlizenz | – |
+| **Élise Evans** | 42 | Leiterin | Veranstaltungen und Verkauf | Veranstaltungskauffrau | – |
+| **Kendra Penney** | 33 | Koordination der Streckenposten | Veranstaltungen und Verkauf | Sportwartin | – |
+| **Aisling Lapointe** | 49 | Leiterin | Verwaltung | Bilanzbuchhalterin | – |
+| **Alexanne Lindahl** | 41 | Buchhaltung, Vertreterin Lapointe | Verwaltung | – | Teilzeit, nachmittags nicht |
+| **Matthias MacLean** | 58 | Direktor | Hotel | Hotelbetriebswirt | – |
+| **Sabrina Dubé** | 48 | Empfangschefin, Vertreterin MacLean | Hotel | – | – |
+| **Senuala Shaw** | 46 | Küchenchefin | Clubhaus | Köchin | – |
+| **Théodore Larouche** | 35 | Sous-Chef, Vertreter Shaw | Clubhaus | Koch | – |
+
+**Ehrenamtlich, Automobilclub Salzpass**
+
+| Name | Alter | Rolle | Verfügbarkeit |
+|---|---|---|---|
+| **Vito McGrath** | 51 | Rennleiter bei den Rennen des Clubs, sonst Streckenverantwortlicher | – |
+| **Jennifer Bradshaw** | 51 | stellvertretende Rennleiterin | Ärztin in der Stadt, an Renntagen frei |
+| **Devin Khoury** | 60 | Abschnittsleiter 1, Kurve 1 bis 5 | – |
+| **Hayley Langlois** | 43 | Abschnittsleiterin 2, Kurve 6 bis 9 | – |
+| **Cederic Paulsen** | 30 | Abschnittsleiter 3, Kurve 10 bis 13 mit Start und Ziel | – |
+
+### Profile
+
+**Floyd Ménard (56), Werkstattmeister** — kam 1990 als Geselle aus einer Werkstatt im Vorland. Kennt jeden Abschleppwagen am Klang des Motors und hat die beiden Bergungsfahrzeuge von 1972 restauriert, Schraube für Schraube in drei Wintern. Spricht wenig; wenn er „Nein“ sagt, fragt keiner zweimal.
+
+**Eugénie Young (38), Elektrik und Zeitnahme** — hat 2014 die Lichtpaneele an allen 18 Posten eingebaut und kennt jedes Kabel unter der Strecke. Am Renntag sitzt sie im Turm neben der Zeitnahme, einen Schraubendreher hinter dem Ohr.
+
+**Sadwyn Avril (45), Streckendienst und Safety Car** — fuhr selbst Tourenwagen im Club, bis das Geld ausging. Heute fährt er das Safety Car bei den Clubrennen und unter der Woche einen Hilux mit Ölbinder. Kennt die Strecke auch nachts ohne Licht.
+
+**Alexanne Lindahl (41), Buchhaltung** — Tochter einer Familie aus Québec, die 1972 mit dem Ausbau kam. Arbeitet vormittags, nachmittags holt sie die Kinder aus der Schule; vertritt Lapointe in allem außer der Bilanz.
+
+**Sabrina Dubé (48), Empfangschefin** — seit 2004 im Hotel, unter drei Direktoren. Wer an einem Rennwochenende noch ein Zimmer will, muss an ihr vorbei, und sie findet fast immer eines.
+
+**Théodore Larouche (35), Sous-Chef** — hat bei Senuala Shaw gelernt und ist geblieben. Kocht den Eintopf am Sonntagabend, wenn sie selbst an der Strecke steht.
+
+**Jennifer Bradshaw (51), stellvertretende Rennleiterin** — Ärztin in der Stadt, seit zwanzig Jahren im Club, erst als Streckenärztin, dann in der Rennleitung. Leitet die Rennen, wenn McGrath ausfällt oder bei den großen Serien als Streckenverantwortlicher im Turm sitzt.
+
+**Devin Khoury (60), Abschnittsleiter 1** — seit vierzig Jahren an Kurve 1; hat jeden Unfall dort im Kopf, mit Jahr und Wagen.
+
+**Hayley Langlois (43), Abschnittsleiterin 2** — aus Glenhaven, ihre Mutter stand schon an Kurve 7. Ihr Abschnitt hat die Bergauf-Gerade, im Winter die schwierigste Stelle.
+
+**Cederic Paulsen (30), Abschnittsleiter 3** — der jüngste Abschnittsleiter, seit 2022 dabei. Hat Start und Ziel und die Boxengasse und plant die Besetzung der Posten am Tablet statt auf Papier.

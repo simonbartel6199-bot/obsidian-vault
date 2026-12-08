@@ -21,9 +21,13 @@ tags: [firbrook, stichwort, person, entwurf]
 - fuhr in ihren Zwanzigern Tourenwagen und Langstrecke und stand zweimal auf dem Podium am Ring
 - Nach einem Unfall 2005 wechselte sie an den Kommandostand und war zehn Jahre Teammanagerin eines Langstreckenteams, mit dem sie zu den großen Serien reiste, auch zu den Läufen hier. 2016 holte sie der Club als Leiterin der Veranstaltungen, seit 2019 führt sie die Gesellschaft
 - Steht bei jedem großen Rennen in der Boxengasse statt im Büro und kennt die Teamchefs der Serien noch aus ihrer eigenen Zeit; dass die großen Läufe ins Tal kommen, liegt auch daran
+- Geschäftsführung
+- frühere Fahrerin, Teammanagerin
+- auf Reisen zu den Serien
 
 ## Verbunden mit
 - [[Glenhaven Ring GmbH]]
 
 ## Fundstellen
 - [[Organisationsband_Rennstrecke#1 · Überblick, Träger und Finanzierung]]
+- [[Organisationsband_Rennstrecke#Aufstellung]]

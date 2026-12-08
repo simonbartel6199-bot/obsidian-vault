@@ -15,15 +15,19 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Verwaltung · Ortsbürgermeisterin · Glenhaven, Glenhaven Ring GmbH
+49 Jahre · Verwaltung · Leiterin · Ortsbürgermeisterin · Glenhaven, Glenhaven Ring GmbH
 
 ## Stichworte
 - rund 10
 - Buchhaltung, Personal, Einkauf, IT
+- Verwaltung
+- Bilanzbuchhalterin
+- –
 
 ## Verbunden mit
 - [[Glenhaven]] · [[Glenhaven Ring GmbH]]
 
 ## Fundstellen
 - [[Organisationsband_Rennstrecke#Gliederung]]
+- [[Organisationsband_Rennstrecke#Aufstellung]]
 - [[Ortsband_Glenhaven#Was das Dorf selbst hat]]

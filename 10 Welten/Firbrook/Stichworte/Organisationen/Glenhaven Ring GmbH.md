@@ -22,14 +22,26 @@ Betreibt die Rennstrecke mit Strecke, Veranstaltungen, Hotel und Restaurant im C
 ## Verbunden mit
 - [[Rennstrecke mit ihren Bauten (Tal)]] · [[Glenhaven]] · [[Jenna Maddox]] · [[Vito McGrath]] · [[Salzpass]] · [[Weihnachtsmarkt im Fahrerlager]] · [[Rennen auf der Rennstrecke]]
 
-## Personen (7)
+## Personen (19)
+- [[Sadwyn Avril]] (45) · Streckendienst, Fahrer Safety Car 1
+- [[Jennifer Bradshaw]] (51) · stellvertretende Rennleiterin
+- [[Sabrina Dubé]] (48) · Empfangschefin, Vertreterin MacLean
 - [[Élise Evans]] (42) · Veranstaltungen und Verkauf
+- [[Devin Khoury]] (60) · Abschnittsleiter 1, Kurve 1 bis 5
 - [[Sylvain Lachance]] (54) · Strecke und Technik
+- [[Hayley Langlois]] (43) · Abschnittsleiterin 2, Kurve 6 bis 9
 - [[Aisling Lapointe]] (49) · Verwaltung
+- [[Théodore Larouche]] (35) · Sous-Chef, Vertreter Shaw
+- [[Alexanne Lindahl]] (41) · Buchhaltung, Vertreterin Lapointe
 - [[Matthias MacLean]] (58) · Hotel
 - [[Geschäftsführerin Jenna Maddox]] (49) · Leitung
 - [[Jenna Maddox]] (49) · Geschäftsführerin
+- [[Vito McGrath]] (51) · Rennleiter bei den Rennen des Clubs, sonst Streckenverantwortlicher
+- [[Floyd Ménard]] (56) · Werkstattmeister, Vertreter Lachance
+- [[Cederic Paulsen]] (30) · Abschnittsleiter 3, Kurve 10 bis 13 mit Start und Ziel
+- [[Kendra Penney]] (33) · Koordination der Streckenposten
 - [[Senuala Shaw]] (46) · Clubhaus
+- [[Eugénie Young]] (38) · Elektrik und Zeitnahme
 
 ## Fundstellen
 - [[Organisationsband_Rennstrecke]]

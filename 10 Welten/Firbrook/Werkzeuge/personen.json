@@ -9886,6 +9886,426 @@
   "art": "prosa"
  },
  {
+  "name": "Jenna Maddox",
+  "alter": 49,
+  "rolle": "Geschäftsführerin",
+  "text": "Geschäftsführung · frühere Fahrerin, Teammanagerin · auf Reisen zu den Serien",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 185,
+  "art": "tabelle"
+ },
+ {
+  "name": "Sylvain Lachance",
+  "alter": 54,
+  "rolle": "Leiter, Prokurist",
+  "text": "Strecke und Technik · Kfz-Meister · –",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 186,
+  "art": "tabelle"
+ },
+ {
+  "name": "Floyd Ménard",
+  "alter": 56,
+  "rolle": "Werkstattmeister, Vertreter Lachance",
+  "text": "Strecke und Technik · Kfz-Meister, Kranführer · –",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 187,
+  "art": "tabelle"
+ },
+ {
+  "name": "Eugénie Young",
+  "alter": 38,
+  "rolle": "Elektrik und Zeitnahme",
+  "text": "Strecke und Technik · Elektronikerin · –",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 188,
+  "art": "tabelle"
+ },
+ {
+  "name": "Sadwyn Avril",
+  "alter": 45,
+  "rolle": "Streckendienst, Fahrer Safety Car 1",
+  "text": "Strecke und Technik · Rennlizenz · –",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 189,
+  "art": "tabelle"
+ },
+ {
+  "name": "Élise Evans",
+  "alter": 42,
+  "rolle": "Leiterin",
+  "text": "Veranstaltungen und Verkauf · Veranstaltungskauffrau · –",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 190,
+  "art": "tabelle"
+ },
+ {
+  "name": "Kendra Penney",
+  "alter": 33,
+  "rolle": "Koordination der Streckenposten",
+  "text": "Veranstaltungen und Verkauf · Sportwartin · –",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 191,
+  "art": "tabelle"
+ },
+ {
+  "name": "Aisling Lapointe",
+  "alter": 49,
+  "rolle": "Leiterin",
+  "text": "Verwaltung · Bilanzbuchhalterin · –",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 192,
+  "art": "tabelle"
+ },
+ {
+  "name": "Alexanne Lindahl",
+  "alter": 41,
+  "rolle": "Buchhaltung, Vertreterin Lapointe",
+  "text": "Verwaltung · – · Teilzeit, nachmittags nicht",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 193,
+  "art": "tabelle"
+ },
+ {
+  "name": "Matthias MacLean",
+  "alter": 58,
+  "rolle": "Direktor",
+  "text": "Hotel · Hotelbetriebswirt · –",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 194,
+  "art": "tabelle"
+ },
+ {
+  "name": "Sabrina Dubé",
+  "alter": 48,
+  "rolle": "Empfangschefin, Vertreterin MacLean",
+  "text": "Hotel · – · –",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 195,
+  "art": "tabelle"
+ },
+ {
+  "name": "Senuala Shaw",
+  "alter": 46,
+  "rolle": "Küchenchefin",
+  "text": "Clubhaus · Köchin · –",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 196,
+  "art": "tabelle"
+ },
+ {
+  "name": "Théodore Larouche",
+  "alter": 35,
+  "rolle": "Sous-Chef, Vertreter Shaw",
+  "text": "Clubhaus · Koch · –",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 197,
+  "art": "tabelle"
+ },
+ {
+  "name": "Vito McGrath",
+  "alter": 51,
+  "rolle": "Rennleiter bei den Rennen des Clubs, sonst Streckenverantwortlicher",
+  "text": "–",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 203,
+  "art": "tabelle"
+ },
+ {
+  "name": "Jennifer Bradshaw",
+  "alter": 51,
+  "rolle": "stellvertretende Rennleiterin",
+  "text": "Ärztin in der Stadt, an Renntagen frei",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 204,
+  "art": "tabelle"
+ },
+ {
+  "name": "Devin Khoury",
+  "alter": 60,
+  "rolle": "Abschnittsleiter 1, Kurve 1 bis 5",
+  "text": "–",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 205,
+  "art": "tabelle"
+ },
+ {
+  "name": "Hayley Langlois",
+  "alter": 43,
+  "rolle": "Abschnittsleiterin 2, Kurve 6 bis 9",
+  "text": "–",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 206,
+  "art": "tabelle"
+ },
+ {
+  "name": "Cederic Paulsen",
+  "alter": 30,
+  "rolle": "Abschnittsleiter 3, Kurve 10 bis 13 mit Start und Ziel",
+  "text": "–",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 207,
+  "art": "tabelle"
+ },
+ {
+  "name": "Floyd Ménard",
+  "alter": 56,
+  "rolle": "Werkstattmeister",
+  "text": "kam 1990 als Geselle aus einer Werkstatt im Vorland. Kennt jeden Abschleppwagen am Klang des Motors und hat die beiden Bergungsfahrzeuge von 1972 restauriert, Schraube für Schraube in drei Wintern. Spricht wenig; wenn er „Nein“ sagt, fragt keiner zweimal.",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Profile",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Profile"
+  ],
+  "zeile": 211,
+  "art": "prosa"
+ },
+ {
+  "name": "Eugénie Young",
+  "alter": 38,
+  "rolle": "Elektrik und Zeitnahme",
+  "text": "hat 2014 die Lichtpaneele an allen 18 Posten eingebaut und kennt jedes Kabel unter der Strecke. Am Renntag sitzt sie im Turm neben der Zeitnahme, einen Schraubendreher hinter dem Ohr.",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Profile",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Profile"
+  ],
+  "zeile": 213,
+  "art": "prosa"
+ },
+ {
+  "name": "Sadwyn Avril",
+  "alter": 45,
+  "rolle": "Streckendienst und Safety Car",
+  "text": "fuhr selbst Tourenwagen im Club, bis das Geld ausging. Heute fährt er das Safety Car bei den Clubrennen und unter der Woche einen Hilux mit Ölbinder. Kennt die Strecke auch nachts ohne Licht.",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Profile",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Profile"
+  ],
+  "zeile": 215,
+  "art": "prosa"
+ },
+ {
+  "name": "Alexanne Lindahl",
+  "alter": 41,
+  "rolle": "Buchhaltung",
+  "text": "Tochter einer Familie aus Québec, die 1972 mit dem Ausbau kam. Arbeitet vormittags, nachmittags holt sie die Kinder aus der Schule; vertritt Lapointe in allem außer der Bilanz.",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Profile",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Profile"
+  ],
+  "zeile": 217,
+  "art": "prosa"
+ },
+ {
+  "name": "Sabrina Dubé",
+  "alter": 48,
+  "rolle": "Empfangschefin",
+  "text": "seit 2004 im Hotel, unter drei Direktoren. Wer an einem Rennwochenende noch ein Zimmer will, muss an ihr vorbei, und sie findet fast immer eines.",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Profile",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Profile"
+  ],
+  "zeile": 219,
+  "art": "prosa"
+ },
+ {
+  "name": "Théodore Larouche",
+  "alter": 35,
+  "rolle": "Sous-Chef",
+  "text": "hat bei Senuala Shaw gelernt und ist geblieben. Kocht den Eintopf am Sonntagabend, wenn sie selbst an der Strecke steht.",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Profile",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Profile"
+  ],
+  "zeile": 221,
+  "art": "prosa"
+ },
+ {
+  "name": "Jennifer Bradshaw",
+  "alter": 51,
+  "rolle": "stellvertretende Rennleiterin",
+  "text": "Ärztin in der Stadt, seit zwanzig Jahren im Club, erst als Streckenärztin, dann in der Rennleitung. Leitet die Rennen, wenn McGrath ausfällt oder bei den großen Serien als Streckenverantwortlicher im Turm sitzt.",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Profile",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Profile"
+  ],
+  "zeile": 223,
+  "art": "prosa"
+ },
+ {
+  "name": "Devin Khoury",
+  "alter": 60,
+  "rolle": "Abschnittsleiter 1",
+  "text": "seit vierzig Jahren an Kurve 1; hat jeden Unfall dort im Kopf, mit Jahr und Wagen.",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Profile",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Profile"
+  ],
+  "zeile": 225,
+  "art": "prosa"
+ },
+ {
+  "name": "Hayley Langlois",
+  "alter": 43,
+  "rolle": "Abschnittsleiterin 2",
+  "text": "aus Glenhaven, ihre Mutter stand schon an Kurve 7. Ihr Abschnitt hat die Bergauf-Gerade, im Winter die schwierigste Stelle.",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Profile",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Profile"
+  ],
+  "zeile": 227,
+  "art": "prosa"
+ },
+ {
+  "name": "Cederic Paulsen",
+  "alter": 30,
+  "rolle": "Abschnittsleiter 3",
+  "text": "der jüngste Abschnittsleiter, seit 2022 dabei. Hat Start und Ziel und die Boxengasse und plant die Besetzung der Posten am Tablet statt auf Papier.",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Profile",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "6 · Personal",
+   "Profile"
+  ],
+  "zeile": 229,
+  "art": "prosa"
+ },
+ {
   "name": "Gwendolyn Harcourt",
   "alter": 52,
   "rolle": "Leitung Rettungsdienst",
