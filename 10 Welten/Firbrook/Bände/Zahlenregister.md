@@ -133,6 +133,7 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Gäste (Ankünfte) | rund 290.000 | im Jahr | TB ST 1 |
 | Tagesgäste | rund 1,5 Mio. | im Jahr | TB ST 1 |
 | Gästebeitrag | 3,00 | € je Nacht ab 16 Jahren | TB ST 1, OB SV |
+| Besucher Burg / Kathedrale (Kirche) / Kathedrale (Turm) / Kloster | rund 220.000 / 900.000 / 120.000 / 150.000 | im Jahr | TB ST 3–5 |
 | Einzelfahrt, 90 Minuten | 2,00 | € | TB NV 8 |
 | Tageskarte | 4,50 | € | TB NV 8 |
 | Monatskarte | 29 | € | TB NV 8 |

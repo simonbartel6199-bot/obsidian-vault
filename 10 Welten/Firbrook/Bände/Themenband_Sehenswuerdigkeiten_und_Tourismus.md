@@ -53,3 +53,51 @@ Die Stadt trägt den Tourismus selbst. Amt 80 wirbt, plant und hält die Verbind
 **Fürstin Rhiannon.** Die erste große Frau der Stadt begegnet den Gästen überall: im Standbild um 1465 auf dem **Rhiannonplatz** mit dem dunkelrot gefassten Haar unter der Krone mit Lilien (ST-57), im **Rhiannonring** um die Altstadt, in ihren Bildnissen von 1428 und um 1720 in der Burg (Kapitel 3) und in ihrem Grabmal im Langhaus der Kathedrale (Kapitel 4). Die Stadtführung endet an ihrem Standbild.
 
 **Wann voll.** Im Advent sind Hauptplatz und Hauptstraßen am Nachmittag so dicht, dass die Stadtführungen in die Gassen ausweichen. Im Sommer ist die Altstadt morgens leer und abends voll, wenn die Tagesgäste fort sind und die Übernachtungsgäste herauskommen. Am stillsten ist sie im Januar.
+
+---
+
+## 3 · Die Burg
+
+| Feld | Angabe |
+|---|---|
+| **Was man sieht** | Museum mit **14** Stationen in eingerichteten Räumen, Wehrgänge und Rondelle, Zwinger, Hof und Kapelle; im Advent Laternenführung, Schlittenzug und Sonderausstellung |
+| **Öffnung** | April bis Oktober 10–18 Uhr, November bis März 10–16 Uhr, im Advent 10–20 Uhr; montags zu außer im Advent; 24. und 25. Dezember geschlossen |
+| **Eintritt** | 9 €, mit Gästekarte 7 €, Kinder bis 15 frei; Zwinger, Hof und Kapelle frei |
+| **Besucher** | rund **220.000** im Jahr |
+| **Träger** | Stiftung der Burgherren (Familie von Eporedor); Einzelheiten im Bauwerksbuch Burg, Kapitel 4 |
+
+Die Burg auf dem Hügel über der Unterstadt sieht man vom ganzen Tal aus, und fast jeder Gast steigt einmal hinauf. Die große Führung beginnt zu jeder vollen Stunde an der Laube im Vorburghof, geht durch Torhaus und Bergfried, Rittersaal und Burgküche und endet in der Schatzkammer. Viele kommen wegen einzelner Stücke: der Steinkugel von 1315 in der Torwand, dem Banner des Eporedorix von 1253, Olwens Liste und der leeren Silbertruhe von 1632, den Bildnissen der Fürstin Rhiannon.
+
+Im Advent ist die Burg am längsten offen. Abends führt die Laternenführung mit Fackeln durch Zwinger und Kernburg und endet mit Glühwein auf der Terrasse der Schenke; an den Adventssonntagen fährt der Schlittenzug mit Bran und Brigid. Mittags essen viele in der Burgschenke, nachmittags gibt es Kuchen im Turmcafé. Wer bleiben will, schläft in der Jugendherberge oder, zur Hochzeit, in der Brautsuite.
+
+---
+
+## 4 · Die Kathedrale
+
+| Feld | Angabe |
+|---|---|
+| **Was man sieht** | Westbau mit drei Türmen, Langhaus und Kuppel, Chor mit Kapellenkranz, Krypta, Grabmal der Fürstin Rhiannon, Bibelgarten; vom Turm der Blick über das Tal |
+| **Öffnung** | Kirche, Krypta und Garten Tag und Nacht; Turm und Tambourgalerie nach den Zeiten im Bauwerksbuch |
+| **Eintritt** | Kirche frei; Turm 5 €, mit Gästekarte 4 €; Schatzkammer nur mit Führung, 6 € |
+| **Besucher** | rund **900.000** im Jahr in der Kirche, rund **120.000** auf dem Turm |
+| **Träger** | Bistum Allt a' Ghiuthais, Domkapitel; Einzelheiten im Bauwerksbuch Kathedrale |
+
+Die Kathedrale am Hauptplatz ist das, was die meisten zuerst sehen und zuletzt verlassen. Hinein kommt man immer, auch nachts. Wer auf den Mittelturm will, steigt 510 Stufen bis zur Galerie auf 92 m und sieht unterwegs durch Fenster die Glocken; für alle, die nicht steigen können, fährt ein kleiner Aufzug.
+
+Zur vollen Stunde spielt das Glockenspiel, im Advent jeden Abend; im Sommer gibt es eine Orgelreihe, im Advent Konzerte an jedem Wochenende. Führungen gehen durch die Kirche, an die Portale, zu Orgel und Glocken, in die Schatzkammer und im Advent zu Baum und Krippe. In der Heiligen Nacht stehen die Menschen bis auf den Platz, wo der Gottesdienst auf eine Leinwand übertragen wird.
+
+---
+
+## 5 · Das Kloster
+
+| Feld | Angabe |
+|---|---|
+| **Was man sieht** | Klosterkirche, Kreuzgang, Gärten, Besucherzentrum mit Klosterladen und Café, das Brauhaus |
+| **Öffnung** | Kirche außerhalb der Gottesdienste; Besucherzentrum ab 9 Uhr, sonntags nach dem Hochamt |
+| **Eintritt** | Kirche, Vorhof und Laden frei; Führung durch Kreuzgang und Gärten 5 €; Brauhausführung samstags 8 € mit einem Glas Quellbock |
+| **Besucher** | rund **150.000** im Jahr |
+| **Träger** | die Abtei mit rund 60 Mönchen; Einzelheiten im Bauwerksbuch Kloster |
+
+Das Kloster liegt am Kanal in Klosterbrunn; man kommt mit der Straßenbahn oder zu Fuß über die Brücke aus der Wiek. Am Empfang im Torhaus erfährt man, was gerade offen ist, und schließt sich einer Führung an; durch die Torfahrt geht es in den Vorhof zur Kirche und zum Café.
+
+Kreuzgang und Gärten sieht man nur mit Führung, weil die Mönche dort leben. Viele kommen wegen des Biers: samstags zur Führung durchs Brauhaus, am Morgen nach der Christnacht zum ersten Quellbock, wenn die Schlange bis auf die Islastraße reicht. Mittags gibt es in der Klosterstube Suppe und Brot für alle, und wer ein paar Tage Stille sucht, wohnt im Gästehaus mit seinen 44 Einzelzimmern.

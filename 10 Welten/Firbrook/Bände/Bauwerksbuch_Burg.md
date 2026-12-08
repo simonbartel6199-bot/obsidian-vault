@@ -2288,6 +2288,7 @@ Der Burgweg (**ca. 8 %**) und die Rampen (**ca. 1 %**) sind befahrbar. Ohne Stuf
 | Advent | **10–20 Uhr**, abends Laternenführung |
 | Ruhetag | Montag, außer im Advent |
 | Geschlossen | **24.** und **25. Dezember** |
+| Eintritt | **9 €**, mit Gästekarte **7 €**, Kinder bis 15 frei; Zwinger, Hof und Kapelle frei |
 
 Burgschenke und Turmcafé haben eigene Zeiten; Zwinger, Hof und Kapelle sind tagsüber frei zugänglich (3.22).
 

@@ -517,7 +517,7 @@ Zusammen **110** Register und **ca. 8.000** Pfeifen, dazu der Zimbelstern. Die C
 | Advent | 10–20 Uhr, abends mit Blick auf Baum und Lichter | geschlossen |
 | immer | nicht während des Hochamts, nicht bei Gewitter oder Sturm | ebenso |
 
-Letzter Einlass **45 Minuten** vor Schluss; der Aufstieg über **510** Stufen dauert **ca. 20–25 Minuten**.
+Eintritt: Kirche frei, Turm **5 €**, mit Gästekarte **4 €**; Schatzkammer nur mit Führung, **6 €**. Letzter Einlass **45 Minuten** vor Schluss; der Aufstieg über **510** Stufen dauert **ca. 20–25 Minuten**.
 
 **Führungen.** Rundgang durch die Kirche, Figurenführung an den Portalen, Führung zu Orgel und Glocken, Turmführung, Führung durch die Schatzkammer, im Advent Führungen zu Baum und Krippe.
 

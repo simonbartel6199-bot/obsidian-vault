@@ -22,9 +22,10 @@ Schlittenzug (ohne Schnee Kutsche)
 - Pferdepfleger Ruaridh Munro versorgt sie und fährt an den Adventssonntagen den Schlittenzug.
 - An den vier Adventssonntagen fährt nachmittags ein Schlittenzug mit Schellengeläut, Fackeln und Pelzdecken vom Vorburghof den Burgweg hinab und wieder hinauf; liegt kein Schnee, fährt die Kutsche mit Fackeln und Pelzdecken.
 - Schlittenzug: an den Adventssonntagen (4.4).
+- Abends führt die Laternenführung mit Fackeln durch Zwinger und Kernburg und endet mit Glühwein auf der Terrasse der Schenke; an den Adventssonntagen fährt der Schlittenzug mit Bran und Brigid.
 
 ## Verbunden mit
-- [[Burgweg]] · [[Ruaridh Munro]]
+- [[Burgweg]] · [[Ruaridh Munro]] · [[Laternenführung auf der Burg]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -33,5 +34,7 @@ Schlittenzug (ohne Schnee Kutsche)
   - [[Bauwerksbuch_Burg#3.15 · Wohnturm 6 mit Weihnacht auf der Burg und Turmcafé]]
   - [[Bauwerksbuch_Burg#4.4 · Pferde und Schlitten]]
   - [[Bauwerksbuch_Burg#4.5 · Die Burg im Advent]]
+- [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
+  - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#3 · Die Burg]]
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#6 · Verkehr im Viertel]]

@@ -20,10 +20,11 @@ Laternenführung mit Fackeln, Ende mit Glühwein
 - Ausrichter: Stiftung der Burgherren
 - Abends führt eine Laternenführung mit Fackeln durch Zwinger und Kernburg und endet mit Glühwein auf der Terrasse der Schenke.
 - Laternenführung: abends mit Fackeln durch Zwinger und Kernburg, Ende mit Glühwein auf der Terrasse der Schenke.
+- Abends führt die Laternenführung mit Fackeln durch Zwinger und Kernburg und endet mit Glühwein auf der Terrasse der Schenke; an den Adventssonntagen fährt der Schlittenzug mit Bran und Brigid.
 - Im Advent leuchtet die Unterstadt dann von oben: Die Burg ist bis in die Nacht offen, mit Laternenführungen und Fackeln, und die Laternen am Burgweg brennen jeden Abend.
 
 ## Verbunden mit
-- [[Burg (Unterstadt)]] · [[Bela Gerung]] · [[Unterstadt]] · [[Burgweg]]
+- [[Burg (Unterstadt)]] · [[Bela Gerung]] · [[Schlittenzug]] · [[Unterstadt]] · [[Burgweg]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -34,5 +35,7 @@ Laternenführung mit Fackeln, Ende mit Glühwein
   - [[Bauwerksbuch_Burg#4.5 · Die Burg im Advent]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
+- [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
+  - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#3 · Die Burg]]
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#Im Advent]]

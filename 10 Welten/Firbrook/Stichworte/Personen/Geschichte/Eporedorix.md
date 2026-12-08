@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00067"]
 zeit: "1000–2000 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
-quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Ortsband_Neelville", "Ortsnamenregister", "Viertelband_Ost"]
+quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Ortsband_Neelville", "Ortsnamenregister", "Themenband_Sehenswuerdigkeiten_und_Tourismus", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Eporedorix
@@ -27,7 +27,7 @@ Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten a
 - Quader mit Steinmetzzeichen; an der Rückwand ein gemalter Wappenfries der Burgherren: in der Mitte Rhiannon mit dem Wappen Eporedorix, links und rechts die Fürsten ihres Hauses bis 1420 mit Namen und Schild und eine Tafel aus Bronze mit dem Plan der Burg
 - bis 1,8 m Vertäfelung aus Eiche mit Faltwerk, darüber Wandmalerei: die neun Guten Helden unter gemalten Baldachinen, darunter ein Fries mit den Wappen der Burgherren, der Häuser Tancrède und Eporedorix
 - Unter ihr läuft ein Wappenfries mit den Schilden der Stadt und der Burgherren: auf jeder Seite in der Mitte das Stadtwappen, links Tancrède, rechts Eporedorix, zusammen zwölf Schilde; die Stadtwappen kamen später dazu.
-- … weitere 48 Stellen in den Fundstellen
+- … weitere 49 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Polizeiinspektion]] · [[Fürstin Rhiannon]] · [[Herluin]] · [[Turold]] · [[Tasgetios]] · [[Tancrède]] · [[Osbern]] · [[Néel]] · [[Fürst Nertomaros]] · [[Fürst Merfyn]] · [[Fürst Idris]] · [[Iantumara]] · [[Fouque]] · [[Fürst Dewi]] · [[Céleste]] · [[Commios]] · [[Vorland]] · [[Totenmatten (Tal)]]
@@ -56,6 +56,7 @@ Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten a
 - [[Organisationsband_Polizei#1049 bis 1290 · Burgmannen und Ordensritter]]
 - [[Ortsband_Neelville#1253 und 1388 — Niederlage und Verrat]]
 - [[Ortsnamenregister#7 · Historische Orte]]
+- [[Themenband_Sehenswuerdigkeiten_und_Tourismus#3 · Die Burg]]
 - [[Viertelband_Ost#1253 und 1353 · Die Wiese des Reiters]]
 - [[Viertelband_Ost#Die Straßen]]
 - [[Viertelband_Ost#Das Monument auf der Festwiese]]

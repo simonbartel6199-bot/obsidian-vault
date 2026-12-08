@@ -22,6 +22,7 @@ Orgelreihe
 - Die Kirchen sind in der Stadt mehr als Konfession: Advent, Weihnachten, Martinsfeuer und Orgelreihe feiert die ganze Stadt, gleich wer wohin gehört (Themenband Kirchen und Glaube, vorgemerkt).
 - Advent, Weihnachten, Martinsfeuer und Orgelreihe feiert die ganze Stadt, gleich wer wohin gehört; in den Dörfern ist die Kirche neben Rathaus, Laden und Café einer der wenigen gemeinsamen Räume.
 - Die Orgelreihe in der Kathedrale.
+- Zur vollen Stunde spielt das Glockenspiel, im Advent jeden Abend; im Sommer gibt es eine Orgelreihe, im Advent Konzerte an jedem Wochenende.
 
 ## Verbunden mit
 - [[Kathedrale St. Nikolaus (Neustadt)]] · [[Martinsfeuer und Martinsumzug]]
@@ -37,3 +38,5 @@ Orgelreihe
   - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
   - [[Themenband_Kirchen_und_Glaube#Das Kirchenjahr in der Stadt]]
   - [[Themenband_Kirchen_und_Glaube#10 · Was quer liegt]]
+- [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
+  - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#4 · Die Kathedrale]]
