@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1278,
+ "naechste": 1279,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -3890,7 +3890,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Eugen Allard.md",
    "geburtsjahr": 1950,
    "zeit": null,
-   "rolle": "Stadtführer; Diviciacosstraße und Pilgerstraße",
+   "rolle": "Stadtführer; Ehrenamtliche Führung; Diviciacosstraße und Pilgerstraße",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -12786,6 +12786,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Zuständig"
+  },
+  {
+   "id": "FB-P-01278",
+   "seit": "2026-12-08",
+   "name": "Renaud Konstantinou",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Renaud Konstantinou.md",
+   "geburtsjahr": 1975,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Leiter der Tourist-Information; Am Hauptplatz"
   }
  ],
  "weltjahr": 2026,

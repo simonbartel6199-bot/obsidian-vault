@@ -32,6 +32,8 @@ Ausgelagertes Buch zum *Stadtbuch Firbrook* und zu den Viertelbänden.
 
 **Udo Hagedorn (64), Hausmeister des Rathauses** — hat die Schlüssel zu Ratskeller, Diele und Ehrenhof und stellt vor jeder Ratssitzung die Stühle selbst, nach Fraktionen. Füttert im Winter die Tauben im Ratshof, obwohl ein Schild es verbietet, das er selbst aufgehängt hat.
 
+**Renaud Konstantinou (51), Leiter der Tourist-Information** — Sohn eines Konditors aus der Altstadt; fing mit 16 als Laufbursche in der Kurverwaltung an und hat das Haus der Säumer seitdem nicht mehr verlassen. Sammelt alte Kurprospekte (Themenband Sehenswürdigkeiten und Tourismus).
+
 **Philippa Stewart (33), Tourist-Information** — sitzt hinter der Laube im Haus der Säumer und beantwortet am Tag hundertmal, wo der Weihnachtsmarkt ist, meistens mit Blick aus dem Fenster auf den Weihnachtsmarkt. Erzählt bei den Kinderführungen die Geschichte vom Säumer in der Giebelnische jedes Mal ein bisschen anders.
 
 **Adelheid Pelletier (78), Bewohnerin** — wohnt seit 1971 im dritten Geschoss eines Giebelhauses am Nordbogen und sieht vom Fenster über den ganzen Platz. Weiß, wann der Christbaum am Brunnen aufgestellt wird, bevor es im Rathaus feststeht, und winkt jeden Morgen dem Küster.
@@ -94,7 +96,7 @@ Dixon kauft bei Hinrichs, deren Sohn das Brot in die Gassen fährt. Lister legt 
 
 **Timothy Blackwood (46), Organist an der Kathedrale** — wohnt in einem Fachwerkhaus an der Pilgerstraße mit Blick auf das Querhaus. Übt abends, wenn die Kathedrale zu ist; wer in der Pilgerstraße das Fenster offen hat, hört ihn, und die Nachbarn erkennen an der Lautstärke, wie sein Tag war.
 
-**Eugen Allard (76), Stadtführer** — pensionierter Geschichtslehrer, führt ehrenamtlich durch die Neustadt und beginnt jede Führung am Untertor mit dem Satz, die Neustadt sei die älteste Stadt der Stadt. Wohnt seit fünfzig Jahren in der Pilgerstraße und hat noch nie eine Führung unter zwei Stunden geschafft.
+**Eugen Allard (76), Stadtführer** — pensionierter Geschichtslehrer, führt samstags ehrenamtlich durch die Neustadt und beginnt jede Führung am Untertor mit dem Satz, die Neustadt sei die älteste Stadt der Stadt. Wohnt seit fünfzig Jahren in der Pilgerstraße und hat noch nie eine Führung unter zwei Stunden geschafft.
 
 *Kleine Geschäfte ohne eigene Personen: die Filialen an der Diviciacosstraße mit Mode, Drogerie, Schuhen und Telefonladen, eine Bank, Andenkenläden an der Pilgerstraße.*
 
@@ -194,7 +196,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 ---
 
-**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 56, davon 28 Frauen und 28 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
+**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, am Hauptplatz mit dem Leiter der Tourist-Information elf, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 57, davon 28 Frauen und 29 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
 
 ---
 

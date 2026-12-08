@@ -40,6 +40,7 @@ Baujahr des Standbilds um 1465 · spätgotisches Standbild aus Kalkstein, farbig
   - [[Stadtbuch#1312 bis 1506 · Das späte Mittelalter]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#2 · Die Altstadt]]
+  - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#12 · Tourist-Information und Führungen]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#Der Rhiannonplatz]]
   - [[Viertelband_Altstadt#5 · Grün und Freiflächen]]

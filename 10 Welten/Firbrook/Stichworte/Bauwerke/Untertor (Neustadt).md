@@ -61,6 +61,7 @@ das Nordtor der Stadtmauer, Tor zur Unterstadt
   - [[Themenband_Nahverkehr#Linie 1 an einem Adventsabend]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#2 · Die Altstadt]]
+  - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#12 · Tourist-Information und Führungen]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#2 · Neustadt]]
 - [[Viertelband_Altstadt]]

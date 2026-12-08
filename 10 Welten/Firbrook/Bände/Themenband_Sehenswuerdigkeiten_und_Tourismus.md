@@ -36,7 +36,7 @@ Die Stadt trägt den Tourismus selbst. Amt 80 wirbt, plant und hält die Verbind
 |---|---|
 | **Was man sieht** | Hauptplatz mit Rathaus und Grahams Brunnen, Stadtmauer mit vier Toren und Wehrgang, Fachwerkgassen, Häuser am Wasser mit den Stegen, Roter Turm, Wasserturm, Rhiannonplatz, Spital der Nuala; die Kathedrale in Kapitel 4 |
 | **Museen** | Museum der frühen Stadtgeschichte im Roten Turm (ST-54), Museum der Heilkunde im Spital der Nuala (ST-65), Ausstellung zur Wasserversorgung im Wasserturm (ST-11) |
-| **Führungen** | Stadtführung ab der Tourist-Information täglich um 11 Uhr, im Advent auch um 15 Uhr; Roter Turm nur mit Führung; Wasserturm samstags und sonntags |
+| **Führungen** | Stadtführung ab der Tourist-Information täglich um 11 Uhr, im Advent auch um 15 Uhr, 8 €, mit Gästekarte 6 €; ehrenamtliche Führung samstags ab dem Untertor (Kapitel 12); Roter Turm nur mit Führung; Wasserturm samstags und sonntags |
 | **Eintritt** | Altstadt, Plätze, Wehrgang und Stege frei; Museen 4 €, mit Gästekarte 3 € |
 | **Leitung** | Museen der Stadt bei Amt 40 Schule, Kultur und Sport; Roter Turm mit dem Turmverein; Stadtführungen bei der Tourist-Information |
 
@@ -205,3 +205,21 @@ Wer mit dem Zug kommt, sieht das Tal zuerst von oben. Hinter dem Talrand senkt s
 Wer im Advent kommen will, bucht ein Jahr vorher. Dann sind die Hotels der Neustadt voll, die Privatzimmer in Gartenfeld und der Wiek vermietet, und wer kein Bett findet, schläft im Vorland oder fährt abends mit dem RE zurück. Im Sommer ist es leichter: Dann kommen die Stammgäste, die seit Jahren dasselbe Zimmer haben, und die Wanderer, die von Hütte zu Hütte gehen.
 
 Die meisten Betten stehen nicht in Hotels, sondern in Wohnungen und Zimmern der Leute aus dem Tal. Für viele Familien ist die Vermietung im Advent ein zweites Einkommen.
+
+---
+
+## 12 · Tourist-Information und Führungen
+
+| Feld | Angabe |
+|---|---|
+| **Tourist-Information** | Haus der Säumer, Hauptplatz 7 (ST-15); Mo–Sa 9–18 Uhr, So 10–16 Uhr, im Advent täglich 9–20 Uhr |
+| **Personal** | rund **8** bei Amt 80, im Advent rund **14** mit Saisonkräften; Leitung **Renaud Konstantinou** (51), am Schalter Philippa Stewart (33) |
+| **Was sie tut** | Beratung, Gästekarten, Zimmervermittlung, Karten für Führungen und Veranstaltungen, Fundbüro für Gäste |
+| **Stadtführung** | täglich 11 Uhr, im Advent auch 15 Uhr, ab der Tourist-Information bis zum Rhiannonplatz, 1,5 Stunden; **8 €**, mit Gästekarte **6 €**, Kinder frei |
+| **Weitere Führungen der Stadt** | Kinderführung „Der Säumer“ mittwochs mit Philippa Stewart; Nachtwächterführung im Advent; Roter Turm mit dem Turmverein; Wasserturm samstags und sonntags |
+| **Ehrenamtliche Führung** | Eugen Allard (76) samstags ab dem Untertor durch die Neustadt, ohne Anmeldung, „mindestens zwei Stunden“, gegen eine Spende |
+| **Führungen anderer** | Burg, Kathedrale, Kloster, Kurpark, Ring, Schaubergwerk, *Caisteal Nèill* (Kapitel 3 bis 10); Karten auch in der Tourist-Information |
+
+Unter dem Säumer in der Giebelnische beginnen die meisten Besuche. Hinter der Laube liegen Prospekte, Wanderkarten und die Gästekarten, und im Advent steht die Schlange bis auf den Platz. Wer kein Zimmer mehr gefunden hat, kommt hierher, und Philippa Stewart hat meistens doch noch eines.
+
+**Renaud Konstantinou (51), Leiter der Tourist-Information** — Sohn eines Konditors aus der Altstadt; fing mit 16 als Laufbursche in der Kurverwaltung an und hat das Haus der Säumer seitdem nicht mehr verlassen. Sammelt alte Kurprospekte.

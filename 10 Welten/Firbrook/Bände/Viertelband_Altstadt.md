@@ -502,6 +502,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Am Hauptplatz | Gerald Ashworth (62), Küster der Kathedrale |
 | Am Hauptplatz | Ralph Cartwright (60), Uhrmacher |
 | Am Hauptplatz | Udo Hagedorn (64), Hausmeister des Rathauses |
+| Am Hauptplatz | Renaud Konstantinou (51), Leiter der Tourist-Information |
 | Am Hauptplatz | Philippa Stewart (33), Tourist-Information |
 | Am Hauptplatz | Adelheid Pelletier (78), Bewohnerin |
 | Am Hauptplatz | Finn Marsden (16), Schüler |
@@ -523,7 +524,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Diviciacosstraße und Pilgerstraße | Matteo Sartorius (35), Schnitzerei Sartorius |
 | Diviciacosstraße und Pilgerstraße | Markus (45) und Stéphanie Morgenstern (43), Andenkenladen mit zwei Kindern |
 | Diviciacosstraße und Pilgerstraße | Timothy Blackwood (46), Organist an der Kathedrale |
-| Diviciacosstraße und Pilgerstraße | Eugen Allard (76), Stadtführer |
+| Diviciacosstraße und Pilgerstraße | Eugen Allard (76), Stadtführer im Ehrenamt, samstags |
 | In den Gassen | Calum Morrison (41), Steinöl-Manufaktur Morrison |
 | In den Gassen | Amélie Aubert (39), Kerzenzieherei Aubert |
 | In den Gassen | Kaspar Faber (39), Glasbläserei Faber |

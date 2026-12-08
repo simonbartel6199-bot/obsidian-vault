@@ -143,6 +143,8 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Besucher Schaubergwerk Candlewick | rund 30.000 | im Jahr | TB ST 10 |
 | Übernachtungen Advent / Winter / Sommer / übrige Wochen | rund 150.000 / 300.000 / 450.000 / 100.000 | im Jahr | TB ST 11 |
 | Auslastung der Betten | gut 55 | % im Mittel | TB ST 11 |
+| Stadtführung | 8 (Gästekarte 6, Kinder frei) | € | TB ST 2, 12 |
+| Personal Tourist-Information | rund 8, im Advent rund 14 | Personen | TB ST 12 |
 | Herkunft der Gäste: eigenes Land / Ausland | rund zwei Drittel / ein Drittel | – | TB ST 11 |
 | Eintritt Schaubergwerk / Führung Caisteal Nèill | 8 (Gästekarte 7, Kinder 4) / 4 (Gästekarte 3) | € | TB ST 10 |
 | Gäste mit Anreise per Bahn | rund ein Drittel (Advent fast die Hälfte), rund 100.000 | im Jahr | TB ST 9 |
