@@ -34,8 +34,7 @@ Osbern, der Hauptmann der Burgmannen, beruft sich darauf, dass er die Burg ohneh
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#Die Häuser der Burgmannen]]
-- [[Bauwerksbuch_Burg#3.10 · Wohnturm 1 mit Laubengang und Rittersaal]]
-- [[Bauwerksbuch_Burg#3.17 · Festsaal mit Vorhalle]]
+- [[Bauwerksbuch_Burg#Grundriss mit Koordinaten]]
 - [[Gebaeudefuehrer#ST-54 · Roter Turm · A]]
 - [[Gebaeudefuehrer#ST-56 · Monument der Totenmatten · A]]
 - [[Geschichtsbuch#Die Totenmatten (1253)]]

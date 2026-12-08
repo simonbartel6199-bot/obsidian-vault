@@ -32,8 +32,7 @@ Im Jahr 1188 beschließt der Burgmann Geoffroi, dass auch Ritter künftig Brück
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#Die Häuser der Burgmannen]]
-- [[Bauwerksbuch_Burg#3.3 · Mauern, Rondelle, Schalentürme und Wehrgänge]]
-- [[Bauwerksbuch_Burg#3.11 · Wohnturm 2 mit Kastenerkern]]
+- [[Bauwerksbuch_Burg#Grundriss mit Koordinaten]]
 - [[Gebaeudefuehrer#ST-17 · Bibliothek · A]]
 - [[Geschichtsbuch#Der Brückenkrieg (1188)]]
 - [[Organisationsband_Polizei#1049 bis 1290 · Burgmannen und Ordensritter]]

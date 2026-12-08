@@ -26,7 +26,7 @@ Fürst Gethin hat wenig mehr als die Burg und seinen Namen.
 - [[Polizeiinspektion]] · [[Fürst Rhydian]] · [[Nuala]] · [[Florent]] · [[Fürstin Elen]] · [[Fürst Dewi]] · [[Wendel Gethin]] · [[Salzpass]] · [[Spital der Nuala (Neustadt)]]
 
 ## Fundstellen
-- [[Bauwerksbuch_Burg#3.19 · Burgvogtei, Wohnhaus der Burgherren]]
+- [[Bauwerksbuch_Burg#Grundriss mit Koordinaten]]
 - [[Geschichtsbuch#Das Ende der Kommende (1811)]]
 - [[Organisationsband_Polizei#1290 bis 1848 · Die Wache des Rats]]
 - [[Viertelband_Nordwest#1811–1817 · Krankenpflege und Klosterstube]]

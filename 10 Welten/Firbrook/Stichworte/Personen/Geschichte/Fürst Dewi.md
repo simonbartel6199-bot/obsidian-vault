@@ -29,7 +29,7 @@ Im Frühjahr 1848 sitzt auf der Burg Fürst Dewi aus dem Haus des Eporedorix.
 - [[Polizeiinspektion]] · [[Seren Ó Riain]] · [[Fürst Rhydian]] · [[Fürst Gethin]] · [[Eporedorix]] · [[Fürstin Elen]] · [[Gordon MacQuarrie]] · [[Unterstadt]] · [[Vorland]]
 
 ## Fundstellen
-- [[Bauwerksbuch_Burg#3.19 · Burgvogtei, Wohnhaus der Burgherren]]
+- [[Bauwerksbuch_Burg#Grundriss mit Koordinaten]]
 - [[Bauwerksbuch_Burg#3.21 · Bäume und Gärten]]
 - [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]
 - [[Geschichtsbuch#Der Bürgeraufstand (1848)]]

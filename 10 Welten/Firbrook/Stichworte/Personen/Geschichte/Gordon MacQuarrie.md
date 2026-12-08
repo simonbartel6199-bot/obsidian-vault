@@ -26,7 +26,7 @@ Hier wohnt der Kastellan, der Verwalter der Burg, mit seiner Familie: Conor MacQ
 - [[Fürst Dewi]] · [[Conor MacQuarrie]] · [[Unterstadt]]
 
 ## Fundstellen
-- [[Bauwerksbuch_Burg#3.12 · Wohnturm 3, Wohnung des Kastellans]]
+- [[Bauwerksbuch_Burg#Grundriss mit Koordinaten]]
 - [[Bauwerksbuch_Burg#3.21 · Bäume und Gärten]]
 - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

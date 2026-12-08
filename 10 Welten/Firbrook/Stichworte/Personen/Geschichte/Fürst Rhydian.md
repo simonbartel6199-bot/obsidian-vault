@@ -27,7 +27,7 @@ Fürst Rhydian liebt Feste, Jagden und neue Säle.
 - [[Polizeiinspektion]] · [[Graham]] · [[Fürst Gethin]] · [[Fürstin Elen]] · [[Fürst Dewi]]
 
 ## Fundstellen
-- [[Bauwerksbuch_Burg#3.19 · Burgvogtei, Wohnhaus der Burgherren]]
+- [[Bauwerksbuch_Burg#Grundriss mit Koordinaten]]
 - [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]
 - [[Geschichtsbuch#Der Zoll geht an die Stadt (1724)]]
 - [[Organisationsband_Polizei#1290 bis 1848 · Die Wache des Rats]]

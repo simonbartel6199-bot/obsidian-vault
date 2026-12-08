@@ -31,7 +31,7 @@ Fürstin Elen regiert für ihren minderjährigen Sohn.
 - [[Polizeiinspektion]] · [[Fürst Rhydian]] · [[Fürst Gethin]] · [[Fürst Dewi]] · [[Tudwal]] · [[Elen von Eporedor]]
 
 ## Fundstellen
-- [[Bauwerksbuch_Burg#3.19 · Burgvogtei, Wohnhaus der Burgherren]]
+- [[Bauwerksbuch_Burg#Grundriss mit Koordinaten]]
 - [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]
 - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]
 - [[Gebaeudefuehrer#ST-10 · Stadtmauer mit vier Stadttoren · B]]

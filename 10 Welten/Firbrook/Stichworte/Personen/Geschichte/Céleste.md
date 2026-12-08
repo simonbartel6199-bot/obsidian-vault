@@ -33,7 +33,7 @@ Die Fresken malt Céleste, die Tochter eines Vergolders aus einer alten Familie 
 - [[Fürstin Rhiannon]] · [[Tancrède]] · [[Eporedorix]] · [[Bischof Aled]] · [[Mutter Hortense]] · [[Évrard]]
 
 ## Fundstellen
-- [[Bauwerksbuch_Burg#3.10 · Wohnturm 1 mit Laubengang und Rittersaal]]
+- [[Bauwerksbuch_Burg#Grundriss mit Koordinaten]]
 - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]
 - [[Bauwerksbuch_Kathedrale#Innenraum als Rundgang]]
 - [[Bauwerksbuch_Kathedrale#Ausstattung]]
