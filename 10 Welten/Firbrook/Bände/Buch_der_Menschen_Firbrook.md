@@ -481,7 +481,7 @@ Larsen wohnt über Boysen und lässt sich die Haare bei Barbier schneiden. Hende
 
 **Anna Lüse (41), Lehrerin für Mathematik am Gymnasium** — unterrichtet die Oberstufe und macht den Witz über ihren Namen in der ersten Stunde jedes Jahrgangs selbst, bevor ihn jemand anders machen kann. Malt Kurven an die Tafel, die nach dem Wiekenahorn aussehen.
 
-**Findlay Gibson (38), Betreuer im Jugendzentrum** — schließt nachmittags Werkstatt und Proberaum auf, flickt Mopeds und Verstärker und macht freitags das Café bis spät. Spielt selbst Schlagzeug und lässt sich von jeder neuen Band zeigen, was sie kann.
+**Findlay Gibson (38), Betreuer im Jugendzentrum** — schließt nachmittags Werkstatt und Proberaum auf, flickt Mopeds und Verstärker und macht freitags das Café bis spät. Spielt selbst Schlagzeug und lässt sich von jeder neuen Band zeigen, was sie kann. Richtet jedes Jahr den Bandabend auf der Festwiese aus.
 
 **Ebba Sander (37), Schulsozialarbeiterin** — hat ihr Zimmer im Erdgeschoss der Realschule mit Tür zum Innenhof, damit niemand durch den Flur muss, um zu ihr zu kommen. Sitzt in der großen Pause auf der Bank im Hof und hört zu.
 

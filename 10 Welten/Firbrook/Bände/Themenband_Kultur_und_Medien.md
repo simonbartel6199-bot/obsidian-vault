@@ -104,7 +104,8 @@ Das Lichtspielhaus ist das Kino des ganzen Tals. Die Leute aus Glenhaven, Neelvi
 | **Vereine** | Firbrook Pipe Band, Blaskapelle Neelville, Kirchenchöre der Unterstadt und von Neelville (Buch der kleinen Vereine) |
 | **Konzerte** | rund **250** im Jahr ohne die Arena, davon gut die Hälfte in Kathedrale und Kloster; Besucher stehen in Kapitel 3 |
 | **Ohne Bühne** | Ceilidh im Saal der Stadtpfeifer; Bands im Proberaum des Jugendzentrums; Straßenmusik auf der Ringbrücke und im Advent am Hauptplatz |
+| **Bandabend** | am letzten Samstag vor den Sommerferien auf der Festwiese, 17 bis 23 Uhr; es spielen die Bands aus dem Proberaum des Jugendzentrums und Schulbands der MacCorquodale-Schulen; ausgerichtet vom Jugendzentrum, Eintritt frei |
 
 Firbrook ist eine Stadt, in der man Musik eher hört als besucht. Zur vollen Stunde spielt das Glockenspiel, sonntags im Sommer das Kurorchester im Park, und dienstags hört der Dónalsplatz der Orgel beim Üben zu. Die großen Konzerte gehören den Kirchen und der Arena. Das Kurorchester spielt seit 1834 für die Gäste, und seit auch die Leute aus der Stadt im Pavillon sitzen, spielt es für beide.
 
-Wer ein Instrument lernt, lernt es an der Musikschule. Wer danach weiterspielen will, findet im Tal fast immer jemanden: Die Pipe Band marschiert auf der Festwiese, die Blaskapelle spielt auf dem Anger, die Chöre singen in ihren Kirchen, und die Jugendlichen spielen im Proberaum gegenüber den Schulen.
+Wer ein Instrument lernt, lernt es an der Musikschule. Wer danach weiterspielen will, findet im Tal fast immer jemanden: Die Pipe Band marschiert auf der Festwiese, die Blaskapelle spielt auf dem Anger, die Chöre singen in ihren Kirchen, und die Jugendlichen spielen im Proberaum gegenüber den Schulen. Einmal im Jahr, am letzten Samstag vor den Sommerferien, gehört die Festwiese den Bands aus dem Proberaum; Findlay Gibson schleppt dafür die Verstärker hinüber, die er das Jahr über geflickt hat.

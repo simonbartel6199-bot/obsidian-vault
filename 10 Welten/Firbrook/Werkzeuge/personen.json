@@ -3588,7 +3588,7 @@
   "name": "Findlay Gibson",
   "alter": 38,
   "rolle": "Betreuer im Jugendzentrum",
-  "text": "schließt nachmittags Werkstatt und Proberaum auf, flickt Mopeds und Verstärker und macht freitags das Café bis spät. Spielt selbst Schlagzeug und lässt sich von jeder neuen Band zeigen, was sie kann.",
+  "text": "schließt nachmittags Werkstatt und Proberaum auf, flickt Mopeds und Verstärker und macht freitags das Café bis spät. Spielt selbst Schlagzeug und lässt sich von jeder neuen Band zeigen, was sie kann. Richtet jedes Jahr den Bandabend auf der Festwiese aus.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Schulzentrum",
   "kopf": [
@@ -16324,7 +16324,7 @@
    "6 · Neu gesammelt *(ungeprüft)*",
    "Aus Themenband Bildung · 2026-12-06"
   ],
-  "zeile": 343,
+  "zeile": 344,
   "art": "zelle"
  },
  {
@@ -16339,7 +16339,7 @@
    "6 · Neu gesammelt *(ungeprüft)*",
    "Aus Themenband Kitas · 2026-12-06"
   ],
-  "zeile": 349,
+  "zeile": 350,
   "art": "zelle"
  },
  {

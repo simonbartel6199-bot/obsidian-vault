@@ -243,6 +243,7 @@
 | Krebsfest | im August *(Tag offen)* | Gasthaus Zum Netz, Steinarplatz | Norden-Verein Wiek | Buch der kleinen Vereine |
 | Gartenfest mit Rosenschau | im August *(Tag offen)* | Kleingärten in Gartenfeld | Kleingartenverein Firbrook | Buch der kleinen Vereine |
 | Sommerlager der Pfadfinder | in den Sommerferien | Wiese am Karsee unterhalb der Karseehütte (ST-50) | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
+| Bandabend der Bands aus dem Jugendzentrum | letzter Samstag vor den Sommerferien, 17–23 Uhr | Festwiese | Jugendzentrum | TB KuM 5 |
 
 ### Herbst
 

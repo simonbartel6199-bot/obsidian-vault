@@ -40,6 +40,7 @@ Am Ostrand Stadion und Festwiese mit dem Monument der Totenmatten.
   - [[Viertelband_Ost#5 · Grün und Freiflächen]]
   - … und 8 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Schulzentrum]]
   - [[Buch_der_Menschen_Firbrook#Kirchacker]]
   - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]
   - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]
@@ -71,6 +72,7 @@ Am Ostrand Stadion und Festwiese mit dem Monument der Totenmatten.
 - [[Terminregister]]
   - [[Terminregister#An Spieltagen und Veranstaltungstagen]]
   - [[Terminregister#Advent und Weihnachten]]
+  - [[Terminregister#Sommer]]
   - [[Terminregister#3 · Ohne Rahmen]]
   - [[Terminregister#Aus Geschichtsbuch · 2026-12-03]]
 - [[Themenband_Kitas]]
