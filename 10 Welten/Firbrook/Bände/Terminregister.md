@@ -387,3 +387,13 @@
 |---|---|---|---|---|---|---|
 | Pflanzenmarkt im Hof | im Frühjahr; im Winter | *(offen)* | *(offen)* | Themenband Wirtschaft und Handel 4 | Zeitangabe · Markt | In der Bunten Reihe. Die Gärtnerei Blanchard (Theresa Blanchard, 33, vierte Generation) zieht die Kränze für den Advent und hält im Frühjahr Pflanzenmarkt im Hof; die Radwerkstatt … |
 | Markt Lemieux | *(offen)* | *(offen)* | *(offen)* | Themenband Wirtschaft und Handel 3 | Name · Markt | An der Herluinstraße steht der Markt Lemieux mit Käse und Wurst aus dem Tal, in zweiter Generation; an der Thibodeaustraße liefert der Frischemarkt Yılmaz mit dem Lastenrad bis ins… |
+
+### Aus Themenband Sehenswuerdigkeiten und Tourismus · 2026-12-08
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Weihnachtsmarkt im Themenband | Weihnachten | *(offen)* | *(offen)* | Themenband Sehenswuerdigkeiten und Tourismus | Zeitangabe · Markt | Hotels und Gasthäuser als Betriebe mit ihren Beschäftigten stehen im Themenband Wirtschaft und Handel, der Weihnachtsmarkt im Themenband Weihnachten und Advent. |
+| Stadtführungen | Im Advent | *(offen)* | *(offen)* | Themenband Sehenswuerdigkeiten und Tourismus 2 | Zeitangabe · Führung | Wann voll. Im Advent sind Hauptplatz und Hauptstraßen am Nachmittag so dicht, dass die Stadtführungen in die Gassen ausweichen. |
+| Stadtführung | täglich; 11 Uhr; im Advent | *(offen)* | *(offen)* | Themenband Sehenswuerdigkeiten und Tourismus 12 | Zeitangabe · Führung | / Stadtführung / täglich 11 Uhr, im Advent auch 15 Uhr, ab der Tourist-Information bis zum Rhiannonplatz, 1,5 Stunden; 8 €, mit Gästekarte 6 €, Kinder frei / |
+| Weitere Führungen der Stadt | mittwochs; im Advent; samstags | *(offen)* | *(offen)* | Themenband Sehenswuerdigkeiten und Tourismus 12 | Zeitangabe · Führung | / Weitere Führungen der Stadt / Kinderführung „Der Säumer“ mittwochs mit Philippa Stewart; Nachtwächterführung im Advent; Roter Turm mit dem Turmverein; Wasserturm samstags und son… |
+| Ehrenamtliche Führung | samstags | *(offen)* | *(offen)* | Themenband Sehenswuerdigkeiten und Tourismus 12 | Zeitangabe · Führung | / Ehrenamtliche Führung / Eugen Allard (76) samstags ab dem Untertor durch die Neustadt, ohne Anmeldung, „mindestens zwei Stunden“, gegen eine Spende / |
