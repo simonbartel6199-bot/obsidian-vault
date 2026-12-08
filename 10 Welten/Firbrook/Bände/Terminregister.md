@@ -170,6 +170,7 @@
 | Christmette mit dem Kirchenchor der Unterstadt | Heiligabend *(Uhrzeit offen)* | Kirche mit Kirchhof (ST-38), Dónalsplatz | Kirchenchor St. Dónal der Unterstadt | Buch der kleinen Vereine |
 | Adventssingen des Kirchenchors der Unterstadt | im Advent *(Tag offen)* | Kirche mit Kirchhof (ST-38), Dónalsplatz | Kirchenchor St. Dónal der Unterstadt | Buch der kleinen Vereine |
 | Gottesdienst an Heiligabend mit dem Kirchenchor Neelville | 24. Dezember *(Uhrzeit offen)* | Kirche am Anger, Neelville | Kirchenchor Neelville | Buch der kleinen Vereine |
+| „Der Adventskalender“ mit einem Gast aus dem Tal | täglich im Advent | Antenne Firwater | Antenne Firwater | TB KuM 11 |
 
 ### Winter
 

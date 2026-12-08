@@ -170,6 +170,8 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Firbrook Herald: Kiosk / Samstag / Abo | 2,20 / 2,80 / rund 38 | € (Abo im Monat) | TB KuM 9 |
 | Firbrook Woche: Auflage | rund 19.500 | Exemplare je Woche | TB KuM 10 |
 | Firbrook Woche: Beschäftigte / Austräger | rund 6 / rund 80 | Personen | TB KuM 10 |
+| Antenne Firwater: Beschäftigte | rund 15 | Personen | TB KuM 11 |
+| Antenne Firwater: Hörer am Werktag | rund 12.000 | Personen | TB KuM 11 |
 | Herkunft der Gäste: eigenes Land / Ausland | rund zwei Drittel / ein Drittel | – | TB ST 11 |
 | Eintritt Schaubergwerk / Führung Caisteal Nèill | 8 (Gästekarte 7, Kinder 4) / 4 (Gästekarte 3) | € | TB ST 10 |
 | Gäste mit Anreise per Bahn | rund ein Drittel (Advent fast die Hälfte), rund 100.000 | im Jahr | TB ST 9 |

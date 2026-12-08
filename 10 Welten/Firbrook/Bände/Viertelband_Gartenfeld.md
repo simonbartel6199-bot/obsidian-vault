@@ -395,6 +395,7 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 | Bäckerei Fontaine | Proinsiasplatz 2 |
 | Apotheke am Proinsiasplatz | Proinsiasplatz 3 |
 | Hotel Portal | De-la-Haye-Straße 4 |
+| Antenne Firwater, Studio und Redaktion | De-la-Haye-Straße 9 |
 | Markt Lemieux | Herluinstraße 52 |
 | Eisdiele Costa | Herluinstraße 84 |
 | Apotheke an der Herluinstraße | Herluinstraße 116 |

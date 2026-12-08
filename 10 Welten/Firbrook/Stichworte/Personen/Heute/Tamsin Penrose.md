@@ -19,10 +19,10 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - Truppmann 2
-- mittelgroß, schmales Gesicht, kupferrote Haare zum Knoten; Radiomoderatorin beim Lokalsender, darf über Einsätze nicht berichten und leidet still
+- mittelgroß, schmales Gesicht, kupferrote Haare zum Knoten; Radiomoderatorin bei Antenne Firwater, darf über Einsätze nicht berichten und leidet still
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Firwater]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]

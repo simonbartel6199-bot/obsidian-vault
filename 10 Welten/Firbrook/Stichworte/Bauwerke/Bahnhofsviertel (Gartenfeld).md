@@ -37,6 +37,8 @@ Baujahre 1874–1905 · neoflämische Renaissance der Gründerzeit, Läden im Ha
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-20 · Bahnhofsviertel · E]]
+- [[Themenband_Kultur_und_Medien]]
+  - [[Themenband_Kultur_und_Medien#11 · Das Lokalradio]]
 - [[Viertelband_Gartenfeld]]
   - [[Viertelband_Gartenfeld#1874–1905 · Bahn und Bahnhofsviertel]]
   - [[Viertelband_Gartenfeld#3 · Straßen und Bebauung]]

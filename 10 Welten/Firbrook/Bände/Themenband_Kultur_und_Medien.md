@@ -217,3 +217,20 @@ Die Zeitung ist das Gedächtnis der Stadt und ihr Schwarzes Brett. Gelesen wird 
 | **Druck** | zusammen mit dem Herald außerhalb des Tals |
 
 Die Firbrook Woche liest, wer keine Zeitung hat. Mittwochs liegt sie neben dem Herald auf dem Küchentisch, und fast jeder schlägt zuerst die Kleinanzeigen auf. Für die Vereine ist sie der einfachste Weg, ihre Termine bekannt zu machen, für die Stadt der Ort ihrer amtlichen Bekanntmachungen.
+
+---
+
+## 11 · Das Lokalradio
+
+| Feld | Angabe |
+|---|---|
+| **Name** | **Antenne Firwater** |
+| **Träger** | eigene kleine GmbH, die sich aus Werbezeiten trägt; ohne Verlag und ohne Stadt |
+| **Studio** | Geschäftshaus im Bahnhofsviertel, De-la-Haye-Straße 9 (GF ST-20), Studio im Erdgeschoss mit Fenster zur Straße |
+| **Empfang** | UKW für das ganze Tal, Sender an der Bergstation der Seilbahn (GF ST-46); dazu DAB+ und im Netz |
+| **Programm** | rund um die Uhr; live von 6 bis 20 Uhr, nachts Musik; zur halben Stunde Nachrichten aus dem Tal, zur vollen die Nachrichten von außen |
+| **Besonderes** | jeden Morgen um halb sieben Pass- und Straßenlage, im Winter mit Lawinenbericht; Durchsagen der Stadt bei Sperrungen und Unwetter; im Advent täglich „Der Adventskalender“ mit einem Gast aus dem Tal; Spieltage von FC und Eishockey live |
+| **Beschäftigte** | rund **15**: Moderation, Redaktion, Technik, Werbezeiten; darunter **Tamsin Penrose** (29) in der Morgensendung |
+| **Hörer** | an einem Werktag rund **12.000** im Tal |
+
+Das Radio läuft in den Werkstätten, in den Küchen der Gasthäuser, in den Bussen und auf den Höfen. Im Winter entscheidet es mit: Wer morgens hört, dass der Salzpass zu ist, fährt gar nicht erst los. Die Sperrungen sagt Tamsin Penrose an; nur über die Einsätze, bei denen sie selbst mitgefahren ist, darf sie kein Wort sagen.

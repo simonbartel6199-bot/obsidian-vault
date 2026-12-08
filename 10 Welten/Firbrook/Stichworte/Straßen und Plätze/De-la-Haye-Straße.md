@@ -35,3 +35,5 @@ vom Bahnhofsplatz in der Achse des Portals nach Norden ins Bahnhofsviertel
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-63 · Grand Hôtel de la Gare · B]]
   - [[Gebaeudefuehrer#ST-67 · Lichtspielhaus · A]]
+- [[Themenband_Kultur_und_Medien]]
+  - [[Themenband_Kultur_und_Medien#11 · Das Lokalradio]]
