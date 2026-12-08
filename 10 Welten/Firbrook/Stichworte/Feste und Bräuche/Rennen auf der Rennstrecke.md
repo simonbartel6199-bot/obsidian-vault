@@ -48,6 +48,7 @@ Eis- und Schneerennen
 - [[Organisationsband_Rennstrecke]]
   - [[Organisationsband_Rennstrecke#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Rennstrecke#Gliederung]]
+  - [[Organisationsband_Rennstrecke#4 · Standorte]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#Das Eis]]
   - [[Themenband_Vereine_und_Sport#Automobilclub Salzpass]]

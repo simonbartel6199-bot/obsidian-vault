@@ -454,7 +454,7 @@ Zum Hubschrauberlandeplatz (**40 × 40 m**, Aufsetzkreis Ø **20 m**) jenseits d
 | Raum | Ausführung |
 |---|---|
 | Ballsaal | für **400** Gäste, Spiegelwände, **drei** Kronleuchter aus gestuftem Glas, Parkett in Rauten |
-| Konferenz | **drei** Räume, zusammenlegbar |
+| Konferenz | **zwei** Räume, zusammenlegbar; der dritte ist das Büro der Glenhaven Ring GmbH *(Entwurf)* |
 | Spa | Pool mit Mosaik in Dunkelgrün und Gold, Sauna, Ruheraum mit Blick auf die Berge |
 | Luftraum | über der Lobby, mit Galerie |
 | Dachterrasse | ringsum auf dem Sockel, um den Schaft |

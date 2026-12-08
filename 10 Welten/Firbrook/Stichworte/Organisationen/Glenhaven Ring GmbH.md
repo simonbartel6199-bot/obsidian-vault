@@ -37,6 +37,7 @@ Betreibt die Rennstrecke mit Strecke, Veranstaltungen, Hotel und Restaurant im C
   - [[Organisationsband_Rennstrecke#2 · Geschichte]]
 - [[Bauwerksbuch_Rennstrecke]]
   - [[Bauwerksbuch_Rennstrecke#Kopf]]
+  - [[Bauwerksbuch_Rennstrecke#Das Hotel · Rundgang]]
   - [[Bauwerksbuch_Rennstrecke#Nutzung heute]]
   - [[Bauwerksbuch_Rennstrecke#Der Bau in Etappen]]
 - [[Ortsband_Glenhaven]]

@@ -18,7 +18,7 @@
 | **Träger** | **Glenhaven Ring GmbH**; Gesellschafter: **Automobilclub Salzpass 51 %**, **Stadt 20 %**, **Ortsgemeinde Glenhaven 20 %**, **Höfe des Kessels 9 %** (1971 an die Familien, die unterschrieben haben, erblich) |
 | **Finanzierung** | Streckenmiete der Rennserien; Eintritt bei den eigenen Rennen des Clubs; Trackdays und Fahrertrainings; Hotel und Restaurant im Clubhaus; Weihnachtsmarkt, Musikfestival, Führungen und Eisbahn; Vermietung von Terrasse, Saal und Ballsaal. Gewinne bleiben zum größten Teil in der Anlage. Was über eine Saison hinausreicht, beschließt die Gesellschafterversammlung, große Bauten nur mit den Stimmen von Stadt und Glenhaven |
 | **Zuständigkeitsgebiet** | die Anlage mit rund **2,5 km²**: Runde von **5,8 km**, Boxen, Fahrerlager, Tribünen, Hotel, Clubhaus, Eisbahn, Camping und Parken; zum Teil in der Gemarkung von Glenhaven |
-| **Standorte** | Verwaltung im Obergeschoss des Clubhauses; Rennleitung und Zielturm an Start und Ziel; Streckenwerkstatt am Fahrerlager; Hotel; alle im Bauwerksbuch Rennstrecke und im Gebäudeführer ST-44 (Kapitel 4) |
+| **Standorte** | Verwaltung im Obergeschoss des Hotelsockels; Clubhaus; Rennleitung im Zielturm; Streckenwerkstatt im Lager W; alle im Bauwerksbuch Rennstrecke und im Gebäudeführer ST-44 (Kapitel 4) |
 | **Personal** | rund **110** Festangestellte (Strecke und Technik rund 35, Veranstaltungen und Verkauf rund 15, Verwaltung rund 10, Hotel rund 45, Clubhaus rund 10); an Renntagen **250 bis 400** Sportwarte und Streckenposten des Clubs, bei den großen Läufen Kräfte von außerhalb dazu (Kapitel 3 und 6) |
 | **Fahrzeuge** | rund **20**: Safety Car, Medical Car, Bergefahrzeuge, Kehrmaschine, Eisbearbeitung, Kleinfahrzeuge (Kapitel 5) |
 | **Gründung** | Strecke in den 1930er-Jahren durch den Club (Jahr *(offen)*); Gesellschaft **1971** mit dem Vergleich zwischen Stadt, Club und Dorf |
@@ -126,3 +126,21 @@ Mit einem Zehntel Reserve **rund 300** bei einem Rennen des Clubs; bei den groß
 **Matthias MacLean (58), Direktor des Hotels** — Hotelier in dritter Generation, die Großeltern führten ein Kurhotel in Klosterbrunn. Leitet das Hochhaus seit 2009, wohnt im obersten Geschoss unter der Krone und schaltet abends selbst das Licht ein.
 
 **Senuala Shaw (46), Küchenchefin im Clubhaus** — aus Glenhaven, Tochter einer der Familien von 1971. Hat in der Küche eines Kurhotels gelernt und kocht seit 2012 im Clubhaus. Ihr Eintopf am Sonntagabend nach dem Rennen ist für die Streckenposten umsonst.
+
+---
+
+## 4 · Standorte
+
+**Hotel · Verwaltung der Gesellschaft.** Im Obergeschoss des Sockels, neben den Konferenzräumen, liegen die Büros von Geschäftsführung, Verwaltung und Veranstaltungen und Verkauf, die Kasse für Karten und Trackdays und der Raum, in dem die Gesellschafterversammlung tagt. Das Hotel selbst ist der Standort des Hotelbereichs: Empfang, Küche, Zimmer, Ballsaal, Haustechnik, mit Blick auf Kurve 12 und 13 (Bauwerksbuch Rennstrecke, Das Hotel).
+
+**Clubhaus G · Isabeaustraße 58.** Standort des Bereichs Clubhaus: Restaurant und Küche im Erdgeschoss, der Saal im Obergeschoss. Im selben Haus hat der Club sein Büro, das Archiv und die Bibliothek; die Gesellschaft nutzt sie nicht (Bauwerksbuch, Eingang und Clubhaus).
+
+**Zielturm · Start und Ziel.** Am Renntag sitzen im 1. Obergeschoss Rennleitung, Funkzentrale und Zeitnahme, im 2. Obergeschoss die Sportkommissare. Bei den Rennen des Clubs führt McGrath von hier, bei den großen Serien deren Rennleitung, McGrath als Streckenverantwortlicher daneben. Zwischen den Rennen pflegt die Elektrik der Gesellschaft hier Zeitnahme, Lichtpaneele und Startbrücke (Bauwerksbuch, Start und Ziel mit der Boxenanlage).
+
+**Lager W · Innenfeld.** Standort von Strecke und Technik: in der Halle die Werkstatt, die Streckenfahrzeuge und das Gerät für den Winter, im Freilager Reifenstapel, Leitplanken, Barrieren und Kies, dazu der Raum der Rufbereitschaft mit Liege und Funk. Welches Fahrzeug wo steht, steht in Kapitel 5 (Bauwerksbuch, Die Strecke).
+
+**Bergestationen · Kurve 1/2, 5, 8/9, 10/11 und 13.** Am Renntag an jeder Station eine Mannschaft der Gesellschaft mit Abschleppwagen, Kranwagen und Streckenfahrzeug; zwischen den Rennen leer.
+
+**Streckenposten 1 bis 18.** Am Renntag die Ehrenamtlichen des Clubs. Die Hütten pflegt die Gesellschaft; Flaggen und Funkgeräte gibt Kendra Penney am Morgen in der Abnahmehalle aus.
+
+**Abnahmehalle · Fahrerlager.** Vom Freitag eines Rennwochenendes an arbeiten hier die Technischen Kommissare des Clubs; im Advent ist sie die Markthalle des Weihnachtsmarkts, den Veranstaltungen und Verkauf betreibt (Bauwerksbuch, Das Fahrerlager).
