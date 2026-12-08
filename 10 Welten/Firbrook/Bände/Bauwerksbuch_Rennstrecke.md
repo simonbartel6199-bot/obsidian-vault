@@ -411,9 +411,42 @@ Rasenterrassen im natürlichen Hang an den S-Kurven und an Kurve 5, **ca. 3,5 ha
 
 *Plan: `Rennstrecke_Detail_02_Eingang_Clubhaus.svg`: Übersicht **1 : 500** aus der Karte, Eingangstor H **1 : 50**, Clubhaus G Erdgeschoss und Obergeschoss **1 : 50**, Dach **1 : 100**. Die Längsachse des Clubhauses liegt waagerecht, Nordnordwest (zum Tor) links, Westsüdwest (Tribüne F und Strecke) unten.*
 
+### Grundriss mit Koordinaten · Eingang und Clubhaus *(Entwurf)*
+
+**Eingangstor H.** x in Gehrichtung von der Linie E (**0**) zur Strecke (**30**), y quer dazu vom Westrand (**0**) zum Ostrand (**30**).
+
+| Teil | x | y |
+|---|---|---|
+| Pylon West, Erste Hilfe und Ordnungsdienst | **12–18** | **0–6** |
+| Pylon Ost, Information und Fundbüro | **12–18** | **24–30** |
+| Leiter im Pylon | **12,6–13,8** | in der Ecke zum Durchgang |
+| Vordach | **9–21** | **6–24** |
+| **8** Kassenhäuschen, je **2,2 × 1,5 m** | **4,5–6,9** | **7,0–24,2** |
+| **24** Drehkreuze | **19,6–20,2** | **6,0–22,8** |
+| Breittor **1,2 m** | **19,6–20,2** | **22,8–24,0** |
+
+**Clubhaus G.** x entlang der Längsachse vom Giebel zum Tor (Nordnordwest, **0**) zum Giebel nach Südsüdost (**61**), y von der Seite zur Strecke (Westsüdwest, **0**) zur Seite des Eingangs (Ostnordost, **40**). Die gerundete Glasecke mit **10 m** Halbmesser liegt bei x **51–61**, y **0–10**.
+
+| Raum | x | y | Erdgeschoss | Obergeschoss |
+|---|---|---|---|---|
+| West, vorn | **0,4–14** | **0,4–20** | Clubraum | Büro des Clubs |
+| West, hinten | **0,4–14** | **20–39,6** | Kaminzimmer, Kamin an der Außenwand bei x **3–11** | Bibliothek und Archiv |
+| Nebentreppenhaus | **14–22** | **0,4–14** | Treppe x **15–20,5**, y **1–3,7**; Aufzug x **15–16,6**, y **4,8–6,7**; Lager; Ausgang nach Westsüdwest bei x **18–19,4** | Treppe, Aufzug, Lager |
+| Flur | **14–22** | **14–22** | Tür zur Halle bei x **18–19,2**; zu Clubraum, WC und Nebentreppenhaus | dasselbe, zum Foyer |
+| Mitte | **14–30** | **22–39,6** | Halle; Drehtür bei x **19,5–24,5** an der Ostseite; geschwungene Treppe um x **26,5**, y **26,5** | Foyer |
+| Mitte, vorn | **22–30** | **8–22** | WC Damen und Herren | WC |
+| Mitte, ganz vorn | **22–30** | **0,4–8** | Garderobe | Stuhllager |
+| Ost, vorn | **30–61** | **0–24** | Restaurant, Tür aus der Halle bei y **12** | Saal, Bühne bei x **30,4–34,4**, y **4–18** |
+| Ost, hinten | **30–44** | **24–39,6** | Bar, Tür aus der Halle bei y **33** | Salon |
+| Ost, ganz hinten | **44–61** | **24–39,6** | Küche, Tür zum Restaurant bei x **46**; Lieferung am Südsüdostgiebel bei y **36–37,6** | Anrichte mit Speiseaufzug |
+
+**Außen.** Die Terrasse des Restaurants reicht vor der Glasfront bis y **−5**, um die runde Ecke herum und am Giebel bis x **66**.
+
+**Dach, 9 m.** Terrasse über dem Saal, x **30–60,4**, y **0,6–24**; Aufbauten über dem Nebentreppenhaus und über der Haupttreppe.
+
 **Ankunft.** Die Linie E endet am Vorplatz vor dem Tor, daneben der Busparkplatz. Man geht nach Süden auf die beiden Pylonen zu; hinter dem Tor liegt rechts das Clubhaus, weiter rechts hinter den Bäumen die Rückseiten von Tribüne F und Haupttribüne.
 
-**Das Eingangstor H.** **30 × 30 m**. Zwei Pylonen von **6 × 6 m** und **18 m** Höhe, in Stufen wie eine Zikkurat, Putz in Elfenbein über einem Sockel aus Travertin, an den Kanten kannelierte Lisenen; oben je ein Flaggenmast aus Chrom mit Kugel aus Messing. Zwischen ihnen ein Durchgang von **18 m** unter einem Vordach aus Messing und Glas, **12 × 18 m**, **12 m** hoch; an seiner Stirn der Name der Strecke *(offen)* in Messinglettern mit rennroter Leuchtschrift, darunter ein Gitter aus Sonnenstrahlen.
+**Das Eingangstor H.** **30 × 30 m**. Zwei Pylonen von **6 × 6 m** und **18 m** Höhe, in Stufen wie eine Zikkurat, Putz in Elfenbein über einem Sockel aus Travertin, an den Kanten kannelierte Lisenen; oben je ein Flaggenmast aus Chrom mit Kugel aus Messing. Zwischen ihnen ein Durchgang von **18 m** unter einem Vordach aus Messing und Glas, **12 × 18 m**, **12 m** hoch; an seiner Stirn GLENHAVEN RING – CIRCUIT ISABEAU FITZ-NÉEL *(Entwurf)* in Messinglettern mit rennroter Leuchtschrift, darunter ein Gitter aus Sonnenstrahlen.
 
 | Teil | Ausführung |
 |---|---|
@@ -436,7 +469,7 @@ Rasenterrassen im natürlichen Hang an den S-Kurven und an Kurve 5, **ca. 3,5 ha
 | Clubraum | **ca. 14 × 20 m** | Bilder und Pokale der ersten Rennen in Vitrinen aus Nussbaum, ein Billardtisch, Spieltische; Fenster nach Westsüdwest |
 | Bar | **ca. 14 × 16 m** | Tresen mit Front aus Chrom und Platte aus schwarzem Marmor, Hocker mit grünem Leder, Spiegelwand mit Flaschenborden aus Messing |
 | Restaurant | **ca. 31 × 24 m**, **ca. 140** Plätze | rund verglast nach Südwesten; Sitzbänke aus grünem Leder, Tische mit Platten aus schwarzem Marmor, Stühle aus Stahlrohr; Boden Parkett in Fischgrät, an der Decke Leuchten aus Opalglas in Stufen; davor die Terrasse unter Markisen |
-| Küche | **ca. 17 × 16 m** | modern, mit Kühlräumen; Lieferung von Nordnordosten |
+| Küche | **ca. 17 × 16 m** | modern, mit Kühlräumen; Lieferung von Südsüdosten *(Entwurf)* |
 | WC, Garderobe, Lager | | modern; das Nebentreppenhaus mit Aufzug und Ausgang nach Westsüdwest |
 
 **Obergeschoss, 4,5–9 m.**

@@ -38,7 +38,7 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - [[Bauwerksbuch_Burg#3.17 · Festsaal mit Vorhalle]]
 - [[Bauwerksbuch_Rennstrecke]]
   - [[Bauwerksbuch_Rennstrecke#Kopf]]
-  - [[Bauwerksbuch_Rennstrecke#Eingang und Clubhaus · Rundgang]]
+  - [[Bauwerksbuch_Rennstrecke#Grundriss mit Koordinaten · Eingang und Clubhaus]]
   - [[Bauwerksbuch_Rennstrecke#Der Bau in Etappen]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
