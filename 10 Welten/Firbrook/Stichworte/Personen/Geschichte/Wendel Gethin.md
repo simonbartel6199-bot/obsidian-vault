@@ -14,10 +14,10 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Wachtmeister Wendel Gethin, ein Verwandter des Fürsten Gethin, sucht danach Zeugen gegen Ffion und findet keinen; sie wird freigesprochen.
+Wachtmeister Wendel Gethin sucht danach Zeugen gegen Ffion und findet keinen; sie wird freigesprochen.
 
 ## Stichworte
-- Wachtmeister Wendel Gethin, ein Verwandter des Fürsten Gethin, sucht danach Zeugen gegen Ffion und findet keinen; sie wird freigesprochen.
+- Wachtmeister Wendel Gethin sucht danach Zeugen gegen Ffion und findet keinen; sie wird freigesprochen.
 
 ## Verbunden mit
 - [[Polizeiinspektion]] · [[Fürst Gethin]]

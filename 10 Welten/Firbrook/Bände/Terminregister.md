@@ -193,7 +193,7 @@
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle |
 |---|---|---|---|---|
 | Laternentag der Polizeiinspektion: die blaue Laterne wird geputzt und wieder aufgehängt | Samstag nach Ostern | Polizeiinspektion, Ategnatastraße 2 | Polizeiinspektion | OB Pol 11 |
-| Fackelabfahrt der Bergwacht zum Ende der Skisaison | letzter Samstag im März, abends | Gipfelabfahrt bis zur Talstation (ST-46) | Bergwacht | OB BW 11 |
+| Fackelabfahrt der Bergwacht zum Ende der Skisaison | Samstag vor Ostern, abends *(Entwurf)* | Gipfelabfahrt bis zur Mittelstation (ST-46) *(Entwurf)* | Bergwacht | OB BW 11 |
 | Museum Burg, Sommerzeit | April bis Oktober | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
 | Gedenken an die Sieben von 1848: Blumen am Gedenkstein am Burgweg | im April *(Tag offen)* | Unterstadt, Burgweg | Leute der Unterstadt | Viertelband Unterstadt 2 |
 | Grundsteintag der Kathedrale, die Iantumaraglocke läutet allein | 9. Mai, 12 Uhr | Kathedrale | Kathedrale | BWB Kathedrale |

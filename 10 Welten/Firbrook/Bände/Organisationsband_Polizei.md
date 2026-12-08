@@ -74,7 +74,7 @@ Für Ordnung im Tal haben immer andere gesorgt: die Säumer auf dem Weg, der Fü
 
 **1724 · Der Zoll der Stadt.** Bürgermeister **Graham** kauft Fürst **Rhydian** den Zoll an beiden Pässen vollständig ab. Die Zöllner der Stadt unter dem Zolleinnehmer **Murdo** ziehen in die Ratswaage.
 
-**1817 · Der Brotaufstand.** Der Kornhändler **Baptiste Picot** hält sein Korn im Speicher am Mühlkanal zurück. Die Wäscherin **Ffion MacRory** zieht mit den Frauen von den Waschplätzen vor den Speicher, Bürger, Säumer und Dörfler folgen, und der Speicher brennt nieder. Wachtmeister **Wendel Gethin**, ein Verwandter des Fürsten Gethin, sucht danach Zeugen gegen Ffion und findet keinen; sie wird freigesprochen.
+**1817 · Der Brotaufstand.** Der Kornhändler **Baptiste Picot** hält sein Korn im Speicher am Mühlkanal zurück. Die Wäscherin **Ffion MacRory** zieht mit den Frauen von den Waschplätzen vor den Speicher, Bürger, Säumer und Dörfler folgen, und der Speicher brennt nieder. Wachtmeister **Wendel Gethin** sucht danach Zeugen gegen Ffion und findet keinen; sie wird freigesprochen.
 
 ### 1848 bis 1947 · Die Stadtwache
 

@@ -455,7 +455,7 @@ Am Samstag vor dem vierten Advent, nach dem letzten Pistendienst des Tages, in d
 
 ### Fackelabfahrt
 
-Am letzten Samstag im März fährt die Bergwacht zum Ende der Skisaison nach der letzten Bahn mit Fackeln die Gipfelabfahrt hinunter, in einer Reihe, langsam, bis zur Talstation. Die Stadt schaut von der Seilbahnwiese zu. Vorne fährt Tristram Chisholm, hinten der Akja mit den Jüngsten aus der Jugend. Unten gibt es Tee und Suppe gegen Spende; es ist der größte Spendenabend des Jahres.
+Am Samstag vor Ostern fährt die Bergwacht zum Ende der Skisaison nach der letzten Bahn mit Fackeln die Gipfelabfahrt hinunter, in einer Reihe, langsam, bis zur Mittelstation *(Entwurf)*. Die Stadt schaut von der Seilbahnwiese zu. Vorne fährt Tristram Chisholm, hinten der Akja mit den Jüngsten aus der Jugend. Unten gibt es Tee und Suppe gegen Spende; es ist der größte Spendenabend des Jahres.
 
 ### Umgangston
 

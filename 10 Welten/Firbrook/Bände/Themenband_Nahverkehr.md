@@ -13,7 +13,7 @@
 | | |
 |---|---|
 | **Träger** | **Firbrooker Verkehrsbetriebe (FVB)**, städtisch |
-| **Betriebszweige** | Straßenbahn · Bus · Bahn · Bergbahnen (Seilbahn, Lifte, Pisten) |
+| **Betriebszweige** | Straßenbahn · Bus · Bahn · Güterverkehr · Bergbahnen (Seilbahn, Lifte, Pisten) *(Entwurf)* |
 | **Straßenbahn** | Meterspur, **4** Linien (1, 2, 3, E), Strecke **ca. 31 km**, Linien zusammen **ca. 33 km**, **67** Haltestellen |
 | **Straßenbahnwagen** | **16** DÜWAG GT8 (Zweirichtung) · **10** DÜWAG ET12 „Tatzelwurm“ (Einrichtung) |
 | **Bus** | **8** Linien: Regionalbus Vorland, Passbus Salzpass, Passbus Pilgrims Pass, Wanderbus Nord und Süd (Sommer), Skibus (Winter), Shuttle Arena und Shuttle Stadion (Spieltage) |
@@ -26,7 +26,7 @@
 | **Beschäftigte** | **ca. 315**, dazu im Winter **ca. 25** Saisonkräfte der Bergbahnen |
 | **Leitung** | Geschäftsführerin Seonaid Whitaker |
 
-**Was es gibt.** Die Stadt fährt ihren ganzen Nahverkehr selbst. Ein einziger stadteigener Betrieb betreibt alle vier Zweige: die Straßenbahn, die das Rückgrat in der Stadt bildet, die Busse, die die Stadt mit dem Vorland, den Pässen und den Zielen am Berg verbinden, die Bahn hinaus aus dem Tal und die Seilbahn auf den Gipfel. Es gibt keinen fremden Betreiber, keine ausgeschriebenen Lose und keinen Flickenteppich aus Unternehmen; wer im Tal fährt, fährt mit den Verkehrsbetrieben.
+**Was es gibt.** Die Stadt fährt ihren ganzen Nahverkehr selbst. Ein einziger stadteigener Betrieb betreibt alle fünf Zweige: die Straßenbahn, die das Rückgrat in der Stadt bildet, die Busse, die die Stadt mit dem Vorland, den Pässen und den Zielen am Berg verbinden, die Bahn hinaus aus dem Tal, den Güterverkehr ins Tal und die Seilbahn auf den Gipfel *(Entwurf)*. Es gibt keinen fremden Betreiber, keine ausgeschriebenen Lose und keinen Flickenteppich aus Unternehmen; wer im Tal fährt, fährt mit den Verkehrsbetrieben.
 
 **Wie es zusammenhängt.** In der bebauten Stadt fährt die Straßenbahn, im 10-Minuten-Takt auf allen Linien. Die Busse fahren über die Hauptachsen hinaus und halten in der Stadt nur an Straßenbahnhaltestellen, damit sich beide nicht Konkurrenz machen. Alles trifft sich am Bahnhofsplatz, wo Züge, Busse und drei Straßenbahnlinien Bahnsteig an Bahnsteig halten; die Linie 2 kreuzt die Linie 1 am Hauptplatz und den Aubry-Ring an der Sveinsson- und an der Senovirastraße.
 
