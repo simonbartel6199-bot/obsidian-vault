@@ -262,3 +262,24 @@ An Renntagen stellt Rioux die zwei Abschleppwagen für den Ring, die drei Kranwa
 **Wann offen, wann voll.** Der Tag beginnt mit dem Melken; unter der Woche ist das Dorf bei der Arbeit auf den Höfen. Am Wochenende, wenn der Dampfzug kommt, sind Café und Hofläden voll.
 
 **Was sich bewegt.** Weil die Höfe das meiste selbst erzeugen, hängt Neelville weniger an der Stadt als die anderen Dörfer. Der alte Spott über den Käse der anderen geht weiter; entschieden wird er auf dem Herbstmarkt vor einer Jury aus der Stadt.
+
+---
+
+## 11 · Candlewick
+
+| Feld | Angabe |
+|---|---|
+| **Einwohner** | rund **100** |
+| **Wovon man lebt** | von den Gästen: Schaubergwerk, Hotel, Wanderer über den Pilgrims Pass; etwa ein Drittel pendelt mit Passbus und Straßenbahn über Glenhaven in die Stadt |
+| **Betriebe im Dorf** | General Store mit Post, Café und Backstube; Hotel mit Saloon-Bar; Schnitzerei, Schmiede, Mineralienladen, Schreinerei |
+| **Einzelheiten und Adressen** | Ortsband Candlewick, Kapitel 4 und 6 |
+
+**Am Fenwick Square.** Den **General Store** mit Post und Café, Fenwick Square 5, führt Tegan Hynes (39); im Obergeschoss tagt der Rat, und was der Store nicht hat, bestellt man bei ihr. Briefträger Dale Hogan (49) trägt die Post den Hang hinauf, auch wenn der Schnee hüfthoch liegt. In der **Backstube** hinter dem Store backt Christa Stollen (57) Brot für das Dorf und Kuchen für das Café, im Advent auch Stollen. Das **Hotel mit Saloon-Bar** am Seeufer, Fenwick Square 3, gehört Megan Sutherland (51); Owain Hughes (29) kocht Forelle aus dem Miner's Lake, Kirsty Rankin (34) schenkt im Saloon das Passbier aus Glenhaven aus. Zur Mettenschicht ist das Haus Wochen vorher ausgebucht.
+
+**An der Main Street.** In der **Schnitzerei** schnitzt Emrys Pugh (63) Grubenlampen, Bergleute und Sterne aus Zirbe, die im Advent bis in die Stadt verkauft werden; im **Mineralienladen** verkauft Nerys Bevan (46) Steine aus der alten Halde und Bergkristall aus dem Gebirge. Die **Schmiede** führt Callum Strachan (52), zugleich Wehrführer, die **Schreinerei** Gethin Rowlands (58), zugleich Ortsbürgermeister, der die Galerien und Scheinfassaden im Ort repariert.
+
+**Das Schaubergwerk.** Schaubergwerk und Museum am Glück-auf-Weg 1 führt der Grubenverein unter Ruth MacEachern; es ist ein Verein, kein Betrieb, Einzelheiten im Ortsband.
+
+**Wann offen, wann voll.** Im Sommer kommen Wanderer und Tagesgäste mit dem Passbus, im Advent das ganze Tal zur Mettenschicht und zum Lichterzug; Candlewick ist das einzige Dorf im Tal, das im Advent mehr Gäste hat als im Sommer. Im Winter, wenn der Pass zu ist, fährt der Bus nur bis ins Dorf, und wer unten arbeitet, bleibt manchmal über Nacht.
+
+**Was sich bewegt.** Candlewick lebt wieder vom Bergwerk, nur nicht mehr vom Silber, sondern von der Geschichte.

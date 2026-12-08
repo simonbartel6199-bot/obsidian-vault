@@ -59,5 +59,7 @@ Hauptstraße am Nordufer, 8 m
   - [[Themenband_Gesundheitsversorgung#6 · Die Dörfer und die Rollende Praxis]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Die Holzkirche in Candlewick]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#11 · Candlewick]]
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Stimmung bei Heimspielen]]

@@ -74,6 +74,8 @@ Karsee, ca. 7,3 ha · Osten, mit Candlewick am Nordufer
   - [[Themenband_Vereine_und_Sport#1 · Überblick]]
   - [[Themenband_Vereine_und_Sport#Candlewick HC]]
   - [[Themenband_Vereine_und_Sport#Angelverein Firwater]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#11 · Candlewick]]
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Kapitel 1 · Steckbrief]]
   - [[Vereinsbuch_Eishockey#Kapitel 2 · Geschichte]]

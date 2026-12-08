@@ -30,3 +30,5 @@ Platz in der Mitte der Main Street
   - [[Gebaeudefuehrer#BS-05 · Feuerwehrhaus · C]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Der Außenposten an der Main Street]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#11 · Candlewick]]
