@@ -218,6 +218,8 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 **Wilf Greenwood (76), Lokführer im Ehrenamt, Ehrenvorsitzender der Eisenbahnfreunde** — sitzt an Fahrtagen auf der Bank neben der Drehscheibe und sieht zu, wie Ciara die Lok dreht (Themenband Nahverkehr). Erklärt jedem Kind, das stehen bleibt, warum eine Dampflok nicht rückwärts fahren mag, und jedem Erwachsenen, warum die Elektrifizierung ein Fehler war.
 
+**Islay Sonntag (51), Pächter des Lichtspielhauses** — pachtet das Kino am Bahnhofsplatz seit 2014; ließ Fassade und Leuchtschild restaurieren und die Kinoorgel wieder spielbar machen. Sitzt bei jeder Premiere in der letzten Reihe des Rangs, um zu hören, wo gelacht wird (Themenband Kultur und Medien).
+
 **Odile Charbonneau (58), Empfangschefin im Grand Hôtel de la Gare** — steht seit dreißig Jahren hinter dem Empfang aus Mahagoni unter den vier Uhren mit den Zeiten der großen Städte. Hat in all den Jahren keine einzige davon nachgestellt, denn „die Gäste sollen sehen, dass anderswo die Zeit anders geht“.
 
 **Rhys Parry (31), Portier des Grand Hôtel** — steht unter der Marquise, trägt Koffer, ruft Taxis und weiß, welcher Gast welchen Zug nimmt. Hat sich eine Pfeife wie die des Dampfzugs gebaut und pfeift damit, wenn ein Taxi kommt; Odile hat es ihm verboten, er tut es trotzdem, nur leiser.
@@ -366,7 +368,7 @@ Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie
 
 ---
 
-**Verteilung Gartenfeld.** Je zehn Benannte in vier Teilgebieten und dreizehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern: 54, davon 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood), 41 neu; 26 Frauen und 28 Männer. Alter von 8 bis 76, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß.
+**Verteilung Gartenfeld.** Je zehn Benannte in vier Teilgebieten und dreizehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern und Islay Sonntag als Pächter des Lichtspielhauses: 55, davon 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood), 42 neu; 26 Frauen und 29 Männer. Alter von 8 bis 76, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß.
 
 
 ## Fischerwiek

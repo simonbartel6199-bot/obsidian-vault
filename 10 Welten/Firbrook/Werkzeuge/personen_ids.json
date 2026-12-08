@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1282,
+ "naechste": 1287,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -12827,6 +12827,56 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Eigentümerin des Kurhotels; Kurviertel"
+  },
+  {
+   "id": "FB-P-01282",
+   "seit": "2026-12-08",
+   "name": "Islay Sonntag",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Islay Sonntag.md",
+   "geburtsjahr": 1975,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Pächter des Lichtspielhauses; Am Bahnhof"
+  },
+  {
+   "id": "FB-P-01283",
+   "seit": "2026-12-08",
+   "name": "Héctor Chauvin",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Héctor Chauvin.md",
+   "geburtsjahr": null,
+   "zeit": "1926–1927 (Jahreszahlen in den Fundstellen)",
+   "status": "aktiv",
+   "rolle": "1926–1927 · Das Lichtspielhaus: Héctor Chauvin, Kaufmann aus dem Bahnhofsviertel, sieht in der Hauptstadt seinen ersten "
+  },
+  {
+   "id": "FB-P-01284",
+   "seit": "2026-12-08",
+   "name": "Dione De Smet",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Dione De Smet.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Architektin ist Dione De Smet aus dem Norden, die zuvor Kinos in großen Städten gebaut hat; von ihr stammen Turm, Fächer"
+  },
+  {
+   "id": "FB-P-01285",
+   "seit": "2026-12-08",
+   "name": "Beli Panagiotou",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Beli Panagiotou.md",
+   "geburtsjahr": null,
+   "zeit": "1927–1958 (Jahreszahlen in den Fundstellen)",
+   "status": "aktiv",
+   "rolle": "1927–1958 · Die Organistin: Beli Panagiotou spielt die Kinoorgel zu jedem Stummfilm, nach 1930 in den Pausen, bis 1958."
+  },
+  {
+   "id": "FB-P-01286",
+   "seit": "2026-12-08",
+   "name": "Augusta Powell",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Augusta Powell.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Die Lehrerin Augusta Powell sammelt vor dem Kino 6.000 Unterschriften, bis die Stadt das Haus unter Denkmalschutz stellt"
   }
  ],
  "weltjahr": 2026,

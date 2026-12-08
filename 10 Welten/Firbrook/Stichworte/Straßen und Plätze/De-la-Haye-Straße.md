@@ -25,6 +25,7 @@ vom Bahnhofsplatz in der Achse des Portals nach Norden ins Bahnhofsviertel
 ## Fundstellen
 - [[Viertelband_Gartenfeld]]
   - [[Viertelband_Gartenfeld#Die Straßen]]
+  - [[Viertelband_Gartenfeld#Das Lichtspielhaus]]
   - [[Viertelband_Gartenfeld#6 · Verkehr im Viertel]]
   - [[Viertelband_Gartenfeld#Hotels und Pensionen]]
   - [[Viertelband_Gartenfeld#Adressen]]
@@ -33,3 +34,4 @@ vom Bahnhofsplatz in der Achse des Portals nach Norden ins Bahnhofsviertel
   - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-63 · Grand Hôtel de la Gare · B]]
+  - [[Gebaeudefuehrer#ST-67 · Lichtspielhaus · A]]

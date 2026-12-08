@@ -155,6 +155,7 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Plätze großer Saal Kurhaus / Ballsaal Kurhotel / Aula MacCorquodale | rund 600 / 300 / 350 | Plätze | TB KuM 3, GF ST-59, ST-60, ST-27 |
 | Theatergastspiele im Kurhaus | rund 12 | im Jahr | TB KuM 3 |
 | Besucher Säle und Bühnen ohne Arena / Arena | rund 150.000 / 200.000 | im Jahr | TB KuM 3 |
+| Plätze Lichtspielhaus: Saal 1 / Jadesaal / Studio | 280 / 96 / 48 (zusammen 424) | Plätze | GF ST-67 |
 | Herkunft der Gäste: eigenes Land / Ausland | rund zwei Drittel / ein Drittel | – | TB ST 11 |
 | Eintritt Schaubergwerk / Führung Caisteal Nèill | 8 (Gästekarte 7, Kinder 4) / 4 (Gästekarte 3) | € | TB ST 10 |
 | Gäste mit Anreise per Bahn | rund ein Drittel (Advent fast die Hälfte), rund 100.000 | im Jahr | TB ST 9 |

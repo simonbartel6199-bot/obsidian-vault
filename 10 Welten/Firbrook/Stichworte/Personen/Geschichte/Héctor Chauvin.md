@@ -1,0 +1,26 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01283
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01283"]
+zeit: "1926–1927 (Jahreszahlen in den Fundstellen)"
+organisation: []
+quelle: ["Gebaeudefuehrer"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Héctor Chauvin
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+1926–1927 · Das Lichtspielhaus: Héctor Chauvin, Kaufmann aus dem Bahnhofsviertel, sieht in der Hauptstadt seinen ersten Film und kommt mit dem Plan für ein Kino zurück.
+
+## Stichworte
+- 1926–1927 · Das Lichtspielhaus: Héctor Chauvin, Kaufmann aus dem Bahnhofsviertel, sieht in der Hauptstadt seinen ersten Film und kommt mit dem Plan für ein Kino zurück.
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Gebaeudefuehrer#ST-67 · Lichtspielhaus · A]]

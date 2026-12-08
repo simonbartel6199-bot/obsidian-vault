@@ -169,6 +169,11 @@ Warmweiß, wie in der ganzen Stadt. An Herluinstraße und im Bahnhofsviertel gus
 Die Kuppel aus grünem Kupfer mit vergoldeten Rippen steht rund **50 m** hoch über dem Bahnhofsplatz, flankiert von zwei Uhrentürmen; nachts leuchtet die Uhr aus Opaleszenzglas über dem großen Bogen. Wer mit dem Zug kommt, steht zuerst unter dem gemalten Himmel der Kuppelhalle, und wer in Gartenfeld wohnt, sagt „am Bahnhof“ und meint den Mittelpunkt des Viertels.
 → Gebäudeführer ST-23 (Stufe A)
 
+### Das Lichtspielhaus
+
+An der Ostecke der De-la-Haye-Straße, gegenüber dem Grand Hôtel: die runde Ecke in Bordeaux und Jade mit dem gestuften Turm, das Leuchtschild mit dem Stern und abends das Lauflicht am Vordach. Wer aus dem Bahnhof kommt, sieht es als Erstes.
+→ Gebäudeführer ST-67 (Stufe A)
+
 ### Die Gärtnerkirche
 
 Der Turm aus rosa Sandstein mit seinem Spitzhelm ist mit rund **52 m** das Höchste in Gartenfeld, noch etwas höher als die Bahnhofskuppel; die bunten Dachziegel leuchten über dem Fachwerk. Wer sich im Wohngebiet zwischen den geschwungenen Straßen verläuft, sucht den Turm.
@@ -370,6 +375,7 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 |---|---|
 | Bahnhof mit Laden, Restaurant und Reisezentrum (ST-23) | Bahnhofsplatz 2 |
 | Grand Hôtel de la Gare (ST-63) | Bahnhofsplatz 4 |
+| Lichtspielhaus (ST-67) | Bahnhofsplatz 6 |
 | Lokschuppen (ST-61) | Straße am Bahnhof 50 |
 | Gärtnerkirche (ST-24) | Proinsiasplatz 1 |
 | Gärtnerei MacLean | Schifferstraße 19 |
@@ -522,6 +528,7 @@ Die Menschen Gartenfelds stehen im **Buch der Menschen Firbrooks**, Abschnitt Ga
 | Am Bahnhof | Jekaterina Mazur (42), Blumenladen im Grand Hôtel |
 | Am Bahnhof | Niko Tin (35), Zeitungs- und Tabakladen im Grand Hôtel |
 | Am Bahnhof | Celia Woodward (35), Wirtin der Crooked Lantern |
+| Am Bahnhof | Islay Sonntag (51), Pächter des Lichtspielhauses |
 | Herluinstraße und Bahnhofsviertel | Nadine Lemieux (48), Markt Lemieux |
 | Herluinstraße und Bahnhofsviertel | Kaan Yılmaz (33), Frischemarkt Yılmaz |
 | Herluinstraße und Bahnhofsviertel | Cristina Costa (44), Eisdiele Costa |

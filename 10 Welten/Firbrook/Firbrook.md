@@ -49,12 +49,12 @@ tags: [welt, firbrook]
 ## Stichwortnotizen
 | Ordner | Notizen | Übersicht |
 |---|---|---|
-| `Stichworte/Bauwerke` | 116 | [[Bauwerke.base]] |
+| `Stichworte/Bauwerke` | 117 | [[Bauwerke.base]] |
 | `Stichworte/Ereignisse` | 80 | [[Ereignisse.base]] |
 | `Stichworte/Feste und Bräuche` | 56 | [[Feste und Bräuche.base]] |
 | `Stichworte/Natur und Landschaft` | 63 |  |
 | `Stichworte/Organisationen` | 16 |  |
-| `Stichworte/Personen` | 1266 | [[Personen.base]] |
+| `Stichworte/Personen` | 1270 | [[Personen.base]] |
 | `Stichworte/Stadtteile und Orte` | 23 |  |
 | `Stichworte/Straßen und Plätze` | 135 | [[Straßen und Plätze.base]] |
 | `Stichworte/Vereine und Ligen` | 5 |  |

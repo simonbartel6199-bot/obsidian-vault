@@ -1516,6 +1516,112 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 
 **Im Advent.** An jedem Balkon Tannengirlanden mit roten Schleifen, in jedem Fenster des Platzes ein Lichterbogen, auf der Marquise ein Schlitten mit Paketen, in der Halle ein Baum von **8 m** unter dem Oberlicht.
 
+### ST-67 · Lichtspielhaus · **A**
+
+*Baujahre 1926–1927, Seitenflügel 1956 · Art déco, Fassaden aus glasierter Terrakotta in Bordeauxrot über einem Sockel aus schwarz poliertem Granit, Gliederung in Elfenbein, Bänder aus jadegrüner Fayence, Zier vergoldet, Tonnendach aus Kupfer · Gartenfeld, Nordseite des Bahnhofsplatzes an der Ostecke der De-la-Haye-Straße, gegenüber dem Grand Hôtel de la Gare · Bahnhofsplatz 6*
+
+**Adresse:** Bahnhofsplatz 6
+
+*3D-Modell: Artefakt „Lichtspielhaus Firbrook · 3D-Entwurf“, Fassung 7*
+
+**Geschichte**
+- **1926–1927 · Das Lichtspielhaus:** Héctor Chauvin, Kaufmann aus dem Bahnhofsviertel, sieht in der Hauptstadt seinen ersten Film und kommt mit dem Plan für ein Kino zurück. Er kauft die zwei Bürgerhäuser an der Ecke gegenüber dem Grand Hôtel, dem Haus seines Nachbarn Théophile Guillot. Architektin ist Dione De Smet aus dem Norden, die zuvor Kinos in großen Städten gebaut hat; von ihr stammen Turm, Fächer und Leuchtschild, und die Kinoorgel sucht sie selbst aus. Chauvin nennt sein Haus „das Lichtspielhaus“, weil er keinen Namen findet, der groß genug ist. Am Eröffnungsabend im Dezember 1927 steht die Schlange vom Kartenhäuschen bis zum Bahnhof.
+- **1927–1958 · Die Organistin:** Beli Panagiotou spielt die Kinoorgel zu jedem Stummfilm, nach 1930 in den Pausen, bis 1958.
+- **1930 · Der Ton:** Der Tonfilm kommt; das Orchester wird entlassen, die Orgel bleibt.
+- **1956 · Der Seitenflügel:** Am Rand zur De-la-Haye-Straße entsteht ein Flügel mit zwei kleinen Sälen und einem Gang aus dem Foyer.
+- **1984 · Fast verloren:** Die Besucher bleiben aus, und das Haus soll einem Kaufhaus weichen. Die Lehrerin Augusta Powell sammelt vor dem Kino 6.000 Unterschriften, bis die Stadt das Haus unter Denkmalschutz stellt; eine Messingtafel im Foyer erinnert an sie.
+- **seit 2014 · Die Erneuerung:** Islay Sonntag pachtet das Haus, lässt Fassade und Leuchtschild restaurieren, die Projektoren digital erneuern und die Kinoorgel wieder spielbar machen.
+- **Heute:** drei Säle mit rund **424** Plätzen, täglich Vorstellungen, im Advent Kinderkino am Vormittag; Betrieb im Themenband Kultur und Medien.
+
+**Lage und Grundriss.** Ein Eckgrundstück von **30 × 50 m**, mit der Schmalseite von **30 m** zum Bahnhofsplatz (Süden) und der Langseite von **50 m** an der De-la-Haye-Straße (Westen). Die Ecke ist als Viertelkreis mit **7 m** Halbmesser gerundet. Das Vorderhaus liegt zum Platz und zur Straße, dahinter Saal 1 und an der Straße der Seitenflügel.
+
+| Bauteil | Grundfläche | Geschosse |
+|---|---|---|
+| Vorderhaus zum Bahnhofsplatz | **30 × 14 m** mit runder Ecke | Sockel, Erdgeschoss, **zwei** Obergeschosse |
+| Vorderhaus an der Straße | **12 × 10 m** | wie oben |
+| Eckturm über der Rundung | Viertelkreis, Halbmesser **7 m**, nach oben gestuft | **vier** Ringe, Laterne, Spitze |
+| Offene Vorhalle | **11 × 5 m**, **4,5 m** hoch | in der Mitte der Front, unter den Obergeschossen |
+| Saal 1 | **18 × 30 m** | Saal mit Rang, Tonnendach |
+| Seitenflügel (1956) | **12 × 26 m** | Saal 2, Saal 3, Gang |
+| Vordach (Marquise) | **17 m** zum Platz, **12 m** zur Straße, um die Ecke gezogen, **4 m** tief | auf **5,2 m** |
+| Leuchtschild | **13 × 2,6 m**, **0,8 m** stark | an der Rundung, **1,6 m** vor der Wand |
+
+**Höhen.**
+
+| Bauteil | Höhe |
+|---|---|
+| Sockel aus schwarzem Granit mit Goldband | **1,2 m** |
+| Erdgeschoss | **5,5 m** |
+| 1. und 2. Obergeschoss | je **4 m**, Traufe **ca. 15 m** |
+| Attika über der Vorhalle, gestuft | bis **ca. 20 m** |
+| Eckturm: Ringe / Laterne / Spitze / Stern | **15–27,7 m** / **ca. 29,5 m** / **ca. 33 m** / **ca. 34 m** |
+| Leuchtschild | **9–22 m** |
+| Saal 1: Wand / Scheitel des Tonnendachs | **13,7 m** / **ca. 17,3 m** |
+| Seitenflügel | **ca. 10,8 m** |
+
+**Wand.** Glasierte Terrakotta in tiefem Bordeauxrot, Platten von **60 × 40 cm**, glänzend wie Fayence. Pfeiler, Rahmen und Brüstungen in Elfenbein, die Bänder unter dem Kranzgesims und an den Turmringen in jadegrüner Fayence. Der Sockel aus schwarz poliertem Granit trägt oben ein Goldband. Saalbauten und Seitenflügel schlichter, in Elfenbein mit bordeauxroten Lisenen.
+
+**Zier.**
+- **Pfeiler:** vor der Front **vier** schlanke Pfeiler in Elfenbein, jeder mit einem Kapitell aus jadegrüner Fayence und einer senkrechten Neonröhre in Türkis.
+- **Rippen der Rundung:** **sieben** senkrechte Rippen aus jadegrüner Fayence, an der Kante je eine Neonröhre in Rosa; die mittlere beginnt erst über dem Vordach.
+- **Zickzackfries:** unter der Traufe ein vergoldeter Zickzackfries über die ganze Front.
+- **Sonnenfächer:** über dem Eingang ein Fächer aus **13** vergoldeten Strahlen zwischen den Fenstern.
+- **Gestufte Attika:** über der Vorhalle in drei Stufen, Elfenbein, Bordeaux und Jade, mit Goldkanten.
+- **Eckturm:** **vier** Ringe, nach oben zurückgestuft, an jedem ein Band aus Jade und eine türkise Neonlinie; darüber eine gläserne Laterne, ein vergoldeter Ring, eine goldene Spitze und ein leuchtender Stern.
+- **Glasbausteine:** über dem Vordach in der Rundung **vier** Fensterbänder aus Glasbausteinen, abends warm hinterleuchtet.
+- **Schriften:** in den Lettern der Zeit, Gold auf Schwarz oder Schwarz auf Weiß.
+
+**Die Front zum Bahnhofsplatz (Süden).**
+- **Vorhalle:** offen, **11 × 5 m**, unter den Obergeschossen. Boden aus Terrazzo in Rot und Creme mit einem fünfstrahligen Stern aus Messing, der bis unter das Vordach reicht; Seitenwände jadegrün gefliest mit Spiegeln und je einem hinterleuchteten Plakatkasten; Decke dunkel gespiegelt mit **32** Glühbirnen.
+- **Kartenhäuschen:** in der Mitte der Vorhalle frei stehend, sechseckig, auf einem Sockel aus jadegrüner Fayence, Pfosten aus Messing, Scheiben geschliffen; darüber eine vergoldete Kuppel mit leuchtendem Stern, an drei Seiten das Schild **KASSE**.
+- **Kioske:** an der Rückwand links und rechts je ein kleiner Wandkiosk mit Messingrahmen, für **Vorverkauf** und **Abendkasse**.
+- **Türen:** an der Rückwand **vier** Flügeltüren aus Messing und Glas ins Foyer.
+- **Obergeschosse:** je **zwei** Fenster mit vergoldeten Stürzen, dazwischen der Sonnenfächer.
+- **Westlich der Vorhalle:** ein Plakatkasten, dann die Rundung.
+
+**Die runde Ecke.**
+- **Augenhöhe:** in der Mitte das Schaufenster des **Süßwarenladens** in einem Rahmen aus Messing, warm beleuchtet, mit Gläsern voller Pralinen und Bonbons; darüber eine Tafel **SÜSSWAREN · Popcorn · Eis**. Links und rechts je **zwei** hinterleuchtete Plakatkästen zwischen den Rippen; vor der Rundung ein Handlauf aus Messing.
+- **Darüber:** das Vordach, die Glasbausteine und der Turm.
+
+**Das Vordach (Marquise).** Schwarz lackierter Stahl, **0,7 m** stark, um die Ecke gezogen.
+- **Programmtafeln:** weiß hinterleuchtet mit schwarzen Steckbuchstaben, gerahmt in Gold: zum Platz eine Tafel von **16,6 × 2 m** mit allen drei Sälen und den Spielzeiten; zur Straße eine Tafel von **11,6 × 2 m** mit „HEUTE“ und dem Film in Saal 1; an der Rundung der Name **★ LICHTSPIELHAUS ★**.
+- **Lauflicht:** an Ober- und Unterkante je eine Reihe Glühbirnen, die abends nacheinander aufleuchten.
+- **Unterseite:** ein Sternenhimmel aus Birnen.
+
+**Das Leuchtschild.** An der Rundung, quer zur Wand, **13 m** hoch, in Bordeauxrot lackiert, mit Kappen aus Gold und einer Kontur aus rosa Neon; zwei Ausleger aus Messing halten es an der Wand. Auf beiden Seiten von oben nach unten die Buchstaben **LICHTSPIELHAUS** in Creme, darüber ein leuchtender Stern. Man sieht es vom Bahnhofsportal und aus der ganzen De-la-Haye-Straße.
+
+**Die Front zur De-la-Haye-Straße (Westen).** Am Vorderhaus Pfeiler mit türkisem Neon und **zwei** Plakatkästen. Der Seitenflügel von 1956 schlichter, mit **vier** Lisenen und Neonlinien; über dem Ausgang der kleinen Säle eine Laterne.
+
+**Die Hofseiten.** Elfenbeinfarbener Putz, Fluchttüren aus Stahl, die Lüftung von Saal 1 auf dem Dach.
+
+**Räume innen**
+
+| Raum | Lage | Maße | Höhe | Ausstattung |
+|---|---|---|---|---|
+| **Vorhalle** | Front, offen | **11 × 5 m** | **4,5 m** | siehe oben |
+| **Foyer** | Erdgeschoss, hinter der Vorhalle | **22 × 9 m** | **5,5 m** | Boden aus Terrazzo mit Sternen, Wände mit Spiegeln zwischen Pilastern aus Jade; **zwei** geschwungene Treppen mit Geländern aus Messing zum Rang; **drei** Leuchter aus geätztem Glas; Bar aus Nussbaum mit Spiegelwand; Garderobe; die Messingtafel für Augusta Powell |
+| **Süßwarenladen** | in der Rundung | Viertelkreis, **7 m** | **5,5 m** | Theke aus Nussbaum und Messing, Regale mit Bonbongläsern, Popcornmaschine im Messinggehäuse, Eistruhe; Tür ins Foyer und zur Straße |
+| **Rangfoyer und Sternbar** | 1. Obergeschoss | **22 × 9 m** | **4 m** | Teppich in Bordeaux mit goldenen Sternen, kleine Tische, Bar unter einer Decke mit Sternenhimmel; Fenster zum Platz |
+| **Turmzimmer** | in den Ringen des Turms | rund, Ø bis **12 m** | je **3–4 m** | Büro der Leitung, Archiv mit Plakaten seit 1927, ganz oben die Laterne |
+| **Vorführraum Saal 1** | 1. und 2. Obergeschoss, hinter dem Rang | **8 × 4 m** | **3 m** | digitaler Projektor; daneben der Projektor von 1930, noch betriebsbereit |
+| **Saal 1 · Der große Saal** | hinter dem Vorderhaus | **18 × 30 m** | bis **ca. 16 m** | siehe unten |
+| **Gang zu Saal 2 und 3** | Seitenflügel, Innenseite | **1,8 × 26 m** | **3,5 m** | roter Teppich, Wandleuchten aus Messing, Fotos der Filmpremieren im Tal; Türen mit Messingrahmen und Saalschildern |
+| **Saal 2 · Jadesaal** | Seitenflügel, hinten | **9 × 12 m** | **7,8 m** | siehe unten |
+| **Saal 3 · Studio** | Seitenflügel, vorn | **9 × 12 m** | **7,8 m** | siehe unten |
+| **Toiletten und Garderoben** | Untergeschoss | | | über die Treppen im Foyer |
+
+**Saal 1 · Der große Saal.** **280** Plätze, 208 im Parkett (16 Reihen zu 13) und 72 auf dem Rang (6 Reihen zu 12); Sessel mit rotem Samt, Armlehnen aus Nussbaum.
+- **Bühne und Leinwand:** eine Bühne von **16 × 3,5 m** mit rotem Samtvorhang; davor eine Leinwand von **13 × 6 m**, die man für Lesungen und Konzerte hochzieht.
+- **Proszenium:** ein goldener Fächer um die Bühne, beiderseits Säulen aus Jade.
+- **Kinoorgel:** links vor der Bühne der Spieltisch der Orgel von 1927, cremeweiß und golden lackiert, auf einem Hubpodium, das aus dem Boden fährt; die Pfeifen in zwei Kammern hinter Gittern beiderseits der Bühne.
+- **Decke:** gewölbt, dunkelblau, mit kleinen Lichtern als Sternenhimmel.
+- **Wände:** Bespannung aus bordeauxrotem Stoff mit goldenen Leisten, dazwischen Wandleuchten in Muschelform.
+- **Rang:** Brüstung vergoldet, in der Mitte in Gold das Jahr **1927**.
+
+**Saal 2 · Der Jadesaal.** **96** Plätze, 12 Reihen zu 8; Wände jadegrün bespannt, Sessel grün, die Leiste der Leinwand golden.
+
+**Saal 3 · Das Studio.** **48** Plätze, 6 Reihen zu 8; Wände mit Holz verkleidet, Sessel bordeauxrot; für Filmkunst, Kinderkino und Vereine.
+
 ### ST-24 · Kirche · **C**
 
 *Baujahre 1452–1470 · gotische Saalkirche aus rosa Sandstein mit Westturm, passend zum elsässischen Fachwerk ringsum · Gartenfeld, im Wohngebiet am Rand · Proinsiasplatz 1*
@@ -4210,7 +4316,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 
 ## Abschluss Teil 1
 
-Stufe G: 5 · Stufe A: 15 · Stufe B: 14 · Stufe C: 12 · Stufe E: 19 · zusammen 65 Einträge.
+Stufe G: 5 · Stufe A: 16 · Stufe B: 14 · Stufe C: 12 · Stufe E: 19 · zusammen 66 Einträge.
 
 # Teil 2 · Glenhaven (Arbeitskürzel DK)
 
@@ -4738,6 +4844,7 @@ Stufe C: 4 · Stufe E: 1 · zusammen 5 Einträge.
 | ST-64 | Trainingszentrum Firbrook Athletic | B | Stadt, Unterstadt |
 | ST-65 | Spital der Nuala | A | Stadt, Neustadt |
 | ST-66 | Bergrettungswache | C | Stadt, außerhalb der Ortslage |
+| ST-67 | Lichtspielhaus | A | Stadt, Gartenfeld |
 | DK-01 | Das Bergdorf mit seinen Bauernhöfen | E | Glenhaven, Ortslage |
 | DK-02 | Kirche mit Kirchhof | C | Glenhaven, Ortslage |
 | DK-03 | Rathaus | C | Glenhaven, Ortslage |
