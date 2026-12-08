@@ -122,7 +122,7 @@
 | Feld | Angabe |
 |---|---|
 | **Nach der Schule** | rund die Hälfte eines Jahrgangs bleibt im Tal, in einer Ausbildung oder im Studium an der Isla-Hochschule; die andere Hälfte geht zum Studium oder zur Ausbildung hinaus (Gesellschaftsstruktur) |
-| **Ausbildung im Tal** | in den Betrieben: Krankenhaus und Pflegeheime, Stadtverwaltung, Stadtwerke, Verkehrsbetriebe, Rettungsdienst, Handwerk, Hotels und Gastgewerbe, Höfe; am Glenhaven Ring Kfz-Mechatronik, Hotelfach und Küche (Organisationsband Rennstrecke) *(Entwurf)* |
+| **Ausbildung im Tal** | in den Betrieben: Krankenhaus und Pflegeheime, Stadtverwaltung, Stadtwerke, Verkehrsbetriebe, Rettungsdienst, Handwerk, Hotels und Gastgewerbe, Höfe; am Glenhaven Ring Kfz-Mechatronik, Hotelfach und Küche (Organisationsband Rennstrecke) |
 | **Schulischer Teil** | die Berufsschule außerhalb des Tals; für die Pflege die Pflegeschule am Krankenhaus |
 | **Pflegeschule** | Krankenhaus, Ambulanzpavillon, 2. OG, Ó-Ceallaigh-Straße 7 (GF ST-31); rund 75 Auszubildende |
 

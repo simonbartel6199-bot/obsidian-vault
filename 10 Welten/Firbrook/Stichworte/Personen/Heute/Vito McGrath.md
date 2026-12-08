@@ -18,9 +18,9 @@ tags: [firbrook, stichwort, person, entwurf]
 51 Jahre · Motorsport · Rennleiter bei den Rennen des Clubs am Glenhaven Ring · Rennleiter bei den Rennen des Clubs, sonst Streckenverantwortlicher · Glenhaven Ring GmbH
 
 ## Stichworte
-- Rennleiter bei den Rennen des Clubs, sonst Streckenverantwortlicher am Glenhaven Ring *(Entwurf)*
+- Rennleiter bei den Rennen des Clubs, sonst Streckenverantwortlicher am Glenhaven Ring
 - Unfälle und Brände an der Rennstrecke, Rennkraftstoffe
-- *(Entwurf)* — steht bei jedem Rennen auf dem Turm und kennt jede Kurve, in der es schon gebrannt hat
+- steht bei jedem Rennen auf dem Turm und kennt jede Kurve, in der es schon gebrannt hat
 - –
 
 ## Verbunden mit

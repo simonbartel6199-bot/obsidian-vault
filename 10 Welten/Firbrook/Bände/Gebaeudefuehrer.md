@@ -3632,7 +3632,7 @@ Fahrzeuge, Rufnamen und Abrollbehälter stehen im Fuhrparkdokument und im Organi
 
 ### ST-44 · Rennstrecke mit ihren Bauten · **G**
 
-**Name:** Glenhaven Ring – Circuit Isabeau Fitz-Néel *(Entwurf)*
+**Name:** Glenhaven Ring – Circuit Isabeau Fitz-Néel
 
 *Bauwerksbuch: `Bauwerksbuch_Rennstrecke.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt ST-44, 1 Einheit = 1 m; Detailpläne `Plaene/Rennstrecke/Plaene/Rennstrecke_Detail_01` bis `_06` (6 Pläne)*
 

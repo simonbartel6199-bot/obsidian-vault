@@ -1,6 +1,6 @@
-# Organisationsband Rennstrecke Firbrook *(Entwurf)*
+# Organisationsband Rennstrecke Firbrook
 
-**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
+**Kennzeichnung:** bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
 *Regeln: `Leitfaden Organisationsband.md` · Bauwerk: Bauwerksbuch Rennstrecke, Gebäudeführer ST-44 · Träger und Ausrichter der Rennen: Automobilclub Salzpass im Buch der kleinen Vereine · Brandsicherheitswachen: Organisationsband Feuerwehr · Sanitätsdienst: Organisationsband Rettungsdienst · Termine: Terminregister*
 
@@ -332,7 +332,7 @@ An allen 18 Posten zeigen die Lichtpaneele dieselben Signale; die Flaggen bleibe
 
 ---
 
-## 10 · Belastung und Nachsorge *(Entwurf)*
+## 10 · Belastung und Nachsorge
 
 > **Zuschnitt.** Die meisten Renntage bringen Dreher, Ausritte ins Kiesbett und verbeulte Wagen, die abgeschleppt werden. Belastend sind vor allem die langen Tage. Ein schwerer Unfall kommt selten vor, kaum einmal im Jahr. Dann sind aber die Streckenposten als Erste am Wagen, und die meisten von ihnen sind Ehrenamtliche.
 
@@ -359,7 +359,7 @@ An allen 18 Posten zeigen die Lichtpaneele dieselben Signale; die Flaggen bleibe
 
 ---
 
-## 11 · Kultur und Traditionen *(Entwurf)*
+## 11 · Kultur und Traditionen
 
 > **Zuschnitt.** Am Ring treffen sich Gesellschaft, Club und Dorf. Die meisten Bräuche kommen aus dem Club und von den Posten aus Glenhaven.
 
@@ -376,7 +376,7 @@ An allen 18 Posten zeigen die Lichtpaneele dieselben Signale; die Flaggen bleibe
 
 ---
 
-## 12 · Kennzeichnung und Erscheinungsbild *(Entwurf)*
+## 12 · Kennzeichnung und Erscheinungsbild
 
 **Das Zeichen.** Ein stilisierter Wagen in Seitenansicht mit drei Geschwindigkeitslinien, in Messing auf Dunkelgrün. Darunter steht in Art-déco-Schrift „Glenhaven Ring“. Das Zeichen hängt an allen Bauten der Gesellschaft, im Hotel klein über dem Empfang.
 
@@ -404,7 +404,7 @@ An allen 18 Posten zeigen die Lichtpaneele dieselben Signale; die Flaggen bleibe
 
 ---
 
-## 13 · Verhältnis zu anderen Organisationen *(Entwurf)*
+## 13 · Verhältnis zu anderen Organisationen
 
 | Mit wem | Wie |
 |---|---|

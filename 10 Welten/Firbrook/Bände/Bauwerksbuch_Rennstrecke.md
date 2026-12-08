@@ -2,7 +2,7 @@
 
 **Zweck:** das Buch über die Rennstrecke mit ihren Bauten. Es greift die baulichen Fakten aus dem Gebäudeführer (ST-44) auf und vertieft sie: wie die Anlage wirkt, wie man sie erlebt, wie sie genutzt wird und wie sie entstanden ist. Maße stehen im Gebäudeführer; weicht dieses Buch davon ab, ist es ein Fehler. Bei Widerspruch zwischen Text und Plan gilt der Plan.
 
-**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
+**Kennzeichnung:** bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
 ---
 
@@ -50,11 +50,11 @@
 
 | | |
 |---|---|
-| Baujahr | 1934, Hotel 1937 *(Entwurf)* |
+| Baujahr | 1934, Hotel 1937 |
 | Stil | Art déco mit Formen der Stromlinie |
 | Standort | außerhalb der Ortslage, im Südosten am Ende der Südostachse |
-| Name | **Glenhaven Ring – Circuit Isabeau Fitz-Néel**, im Tal „der Ring“ *(Entwurf)* |
-| Träger | Automobilclub Salzpass, mit der Glenhaven Ring GmbH als Betreiberin *(Entwurf)* |
+| Name | **Glenhaven Ring – Circuit Isabeau Fitz-Néel**, im Tal „der Ring“ |
+| Träger | Automobilclub Salzpass, mit der Glenhaven Ring GmbH als Betreiberin |
 | Nutzung | Motorsport im Sommer und Winter, Trackdays, Musikfestival, Weihnachtsmarkt |
 | Fassungsvermögen | **45.000** Zuschauer |
 
@@ -62,7 +62,7 @@
 
 ## Gesamteindruck
 
-Wer mit der Linie E herauskommt, sieht zuerst nichts von der Strecke, nur zwei helle Türme, die in Stufen aufsteigen, und zwischen ihnen ein Tor. Auf den Türmen sitzen Messingkugeln, an der Wand dazwischen leuchten große rote Buchstaben: GLENHAVEN RING – CIRCUIT ISABEAU FITZ-NÉEL *(Entwurf)*. Rechts hinter dem Tor liegt das Clubhaus, flach und lang, mit runden Ecken und Fensterbändern wie an einem alten Ozeandampfer.
+Wer mit der Linie E herauskommt, sieht zuerst nichts von der Strecke, nur zwei helle Türme, die in Stufen aufsteigen, und zwischen ihnen ein Tor. Auf den Türmen sitzen Messingkugeln, an der Wand dazwischen leuchten große rote Buchstaben: GLENHAVEN RING – CIRCUIT ISABEAU FITZ-NÉEL. Rechts hinter dem Tor liegt das Clubhaus, flach und lang, mit runden Ecken und Fensterbändern wie an einem alten Ozeandampfer.
 
 Durch das Tor öffnet sich der Blick. Rechts zieht die Haupttribüne entlang, dreihundert Meter lang, darüber schwingt ihr Dach in einer einzigen Welle. Gegenüber stehen die Boxen in einer langen, hellen Reihe, an der Startlinie der Zielturm mit der großen Uhr. Über die Strecke spannt sich die Startbrücke.
 
@@ -89,7 +89,7 @@ Alles ist hell: cremeweiß und elfenbein, mit dunkelgrünen Fenstern, Messing, C
 
 | Bau | Lage | Maß |
 |---|---|---|
-| Boxengebäude A | westlich der Start-Ziel-Geraden an der Boxengasse | **280 × 15 m**, **40** Boxen, mit dem Zielturm **294 m**; Box 12 neben dem Zielturm für Safety Cars und Medical Car der Glenhaven Ring GmbH *(Entwurf)* |
+| Boxengebäude A | westlich der Start-Ziel-Geraden an der Boxengasse | **280 × 15 m**, **40** Boxen, mit dem Zielturm **294 m**; Box 12 neben dem Zielturm für Safety Cars und Medical Car der Glenhaven Ring GmbH |
 | Rennleitung mit Zielturm | in der Reihe der Boxen nach Box 11 | Unterbau **14 × 18 m** bis **14 m**, Staffeln bis **33 m**, Uhr Ø **6,4 m** |
 | Boxengasse | zwischen Boxenmauer und Boxen | **ca. 400 m** lang, **12 m** breit |
 | Haupttribüne E | östlich gegenüber den Boxen | **300 × 26 m**, **12.000** Plätze, Dach **18 m** |
@@ -454,7 +454,7 @@ Zum Hubschrauberlandeplatz (**40 × 40 m**, Aufsetzkreis Ø **20 m**) jenseits d
 | Raum | Ausführung |
 |---|---|
 | Ballsaal | für **400** Gäste, Spiegelwände, **drei** Kronleuchter aus gestuftem Glas, Parkett in Rauten |
-| Konferenz | **zwei** Räume, zusammenlegbar; der dritte ist das Büro der Glenhaven Ring GmbH *(Entwurf)* |
+| Konferenz | **zwei** Räume, zusammenlegbar; der dritte ist das Büro der Glenhaven Ring GmbH |
 | Spa | Pool mit Mosaik in Dunkelgrün und Gold, Sauna, Ruheraum mit Blick auf die Berge |
 | Luftraum | über der Lobby, mit Galerie |
 | Dachterrasse | ringsum auf dem Sockel, um den Schaft |
@@ -527,17 +527,17 @@ Zum Hubschrauberlandeplatz (**40 × 40 m**, Aufsetzkreis Ø **20 m**) jenseits d
 
  Fahrerlager und Boxen sind bei Rennen nur mit Karte zugänglich, der Besucherplatz für alle.
 
-**Betreiber und Personal.** Glenhaven Ring GmbH, Organisationsband Rennstrecke *(Entwurf)*
+**Betreiber und Personal.** Glenhaven Ring GmbH, Organisationsband Rennstrecke
 
 ---
 
 ## Der Bau in Etappen
 
-**1934 · Die Strecke.** *(Entwurf)* Nach mehreren schweren Unfällen verbietet die Stadt die Bergrennen auf den Passstraßen. **Isabeau Fitz-Néel**, die Tochter des Hugues, selbst zweifache Siegerin am Salzpass und die erste Frau an der Spitze des Automobilclubs, setzt durch, dass der Club eine feste Rennstrecke baut, auf den hügeligen Wiesen zwischen Vorland und Kessel. Das Geld kommt von den Mitgliedern, von den Kurhotels und aus ihrer Familie. Die Bauern im Kessel wehren sich und verlieren; Isabeau zahlt gut und vergisst es keinem. Gebaut werden die Runde, Boxen, Rennleitung und Zielturm, Haupttribüne, Clubhaus und Eingangstor. Jahr der Eröffnung *(offen)*.
+**1934 · Die Strecke.** Nach mehreren schweren Unfällen verbietet die Stadt die Bergrennen auf den Passstraßen. **Isabeau Fitz-Néel**, die Tochter des Hugues, selbst zweifache Siegerin am Salzpass und die erste Frau an der Spitze des Automobilclubs, setzt durch, dass der Club eine feste Rennstrecke baut, auf den hügeligen Wiesen zwischen Vorland und Kessel. Das Geld kommt von den Mitgliedern, von den Kurhotels und aus ihrer Familie. Die Bauern im Kessel wehren sich und verlieren; Isabeau zahlt gut und vergisst es keinem. Gebaut werden die Runde, Boxen, Rennleitung und Zielturm, Haupttribüne, Clubhaus und Eingangstor. Jahr der Eröffnung *(offen)*.
 
 *Was das bedeutet:* Alle Bauten an Start und Ziel und am Eingang sind Art déco aus dieser Zeit: Putz in Cremeweiß, gerundete Ecken, Messing und Chrom.
 
-**1937 · Das Hotel.** Am Rand der Schleife entsteht das Hotel als Hochhaus im selben Stil, ein Leuchtturm über der Strecke *(Entwurf)*.
+**1937 · Das Hotel.** Am Rand der Schleife entsteht das Hotel als Hochhaus im selben Stil, ein Leuchtturm über der Strecke.
 
 *Was das bedeutet:* Das Hotel trägt die späteren Formen der 1930er, die Stromlinie ist dort stärker als an den Boxen.
 
@@ -549,8 +549,8 @@ Zum Hubschrauberlandeplatz (**40 × 40 m**, Aufsetzkreis Ø **20 m**) jenseits d
 
 *Was das bedeutet:* Auch die Bauten dieser Jahre folgen den alten Formen. Dass Glenhaven Anteile hält und viele Streckenposten und Helfer aus dem Kessel kommen, geht auf diesen Vergleich zurück.
 
-**2012 bis 2016 · Sicherheit und Technik.** Sicherheitsanlagen nach heutigem Stand, SAFER-Barrieren, Lichtpaneele, die Startbrücke mit LED-Anzeige und der Hubschrauberlandeplatz, 2012 bis 2016 *(Entwurf)*.
+**2012 bis 2016 · Sicherheit und Technik.** Sicherheitsanlagen nach heutigem Stand, SAFER-Barrieren, Lichtpaneele, die Startbrücke mit LED-Anzeige und der Hubschrauberlandeplatz, 2012 bis 2016.
 
 *Was das bedeutet:* Die neuen Anlagen sind in die alten Formen eingepasst: Stützen in Elfenbein, Chromlinien, Messing.
 
-**Heute.** Der Automobilclub Salzpass trägt die Strecke; Betreiberin ist die Glenhaven Ring GmbH (Organisationsband Rennstrecke) *(Entwurf)*.
+**Heute.** Der Automobilclub Salzpass trägt die Strecke; Betreiberin ist die Glenhaven Ring GmbH (Organisationsband Rennstrecke).

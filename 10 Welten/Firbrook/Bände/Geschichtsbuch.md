@@ -134,7 +134,7 @@
 | **1925** | Bürger erneuern das eingeschlafene Winterturnier unter der Burg |
 | **1924** | Brand in den Fachwerkgassen, der Wasserturm hält den Druck |
 | **1927** | Großes Hochwasser; die Dampflok 24 001 kommt ins Tal |
-| **1934** | Eröffnung der Rennstrecke durch den Automobilclub; 1937 das Hotel *(Entwurf)* |
+| **1934** | Eröffnung der Rennstrecke durch den Automobilclub; 1937 das Hotel |
 | **1931** | Die letzte große Steinölbrennerei schließt; das Steinöl wird nur noch in einer kleinen Manufaktur gewonnen |
 | **1938** | Seilbahn auf den Berg |
 | **1951** | Lawinenwinter; Gründung der Bergwacht; Bau der Lawinengalerien an den Pässen |
@@ -711,7 +711,7 @@ Im Sommer 1927 regnet es eine Woche lang auf die Schneefelder. Firwater und Müh
 
 ### Die Rennstrecke (1930er)
 
-Die Bergrennen auf den Passstraßen werden schneller und gefährlicher. Nach mehreren schweren Unfällen verbietet die Stadt sie. **Isabeau Fitz-Néel**, die Tochter des Hugues, fährt selbst Rennen, hat schon zwei Bergrennen gewonnen und ist die erste Frau an der Spitze des Clubs. Sie setzt durch, dass der Club eine feste **Rennstrecke** baut, auf den hügeligen Wiesen zwischen Vorland und Kessel, mit Geld der Mitglieder, der Kurhotels und ihrer Familie. Die Bauern im Kessel wehren sich, verlieren aber; Isabeau zahlt gut und vergisst es keinem. Im Jahr 1934 wird die Strecke eröffnet *(Entwurf)*, mit Boxen, Zielturm, Haupttribüne, Clubhaus und Eingangstor, alles hell, mit gerundeten Ecken, Messing und Chrom. 1937 kommt das Hotel dazu *(Entwurf)*, ein Hochhaus wie ein Leuchtturm am Rand der Schleife.
+Die Bergrennen auf den Passstraßen werden schneller und gefährlicher. Nach mehreren schweren Unfällen verbietet die Stadt sie. **Isabeau Fitz-Néel**, die Tochter des Hugues, fährt selbst Rennen, hat schon zwei Bergrennen gewonnen und ist die erste Frau an der Spitze des Clubs. Sie setzt durch, dass der Club eine feste **Rennstrecke** baut, auf den hügeligen Wiesen zwischen Vorland und Kessel, mit Geld der Mitglieder, der Kurhotels und ihrer Familie. Die Bauern im Kessel wehren sich, verlieren aber; Isabeau zahlt gut und vergisst es keinem. Im Jahr 1934 wird die Strecke eröffnet, mit Boxen, Zielturm, Haupttribüne, Clubhaus und Eingangstor, alles hell, mit gerundeten Ecken, Messing und Chrom. 1937 kommt das Hotel dazu, ein Hochhaus wie ein Leuchtturm am Rand der Schleife.
 
 ### Das Ende des Steinöls (1931)
 

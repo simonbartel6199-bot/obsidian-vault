@@ -32,7 +32,7 @@
 | **Ligen** | NFL (Fußball), NHL (Handball), MLH (Eishockey); die kleinen Vereine spielen in den Ligen des Vorlands |
 | **Tragende Ebene** | die Vereine selbst; die Profiabteilungen als Gesellschaften der Vereine (Vereinsbücher Kap. 5) |
 
-**Wer wofür zuständig ist.** Den Spitzensport tragen die drei Profivereine, jeder mit eigener Gesellschaft für den Spielbetrieb; Firbrook Athletic spielt im Firwaterstadion am Ostrand von Kirchacker, Handball und Eishockey teilen sich die Rosalie-Bouchard-Arena in der Unterstadt. Den Breitensport trägt vor allem der TV Firbrook 1848 mit seinen Abteilungen in den Schulhallen, dem Hallen- und Freibad und dem Leichtathletik- und Breitensportstadion. Wintersport, Berg und Wasser haben je ihren Verein: der SC Firbrook an der Talstation, der Curlingclub in der Arena und auf dem Kurparkteich, der Bergsteigerverein mit seiner Hütte am Karsee, der Ruderclub an der Firwater. Die Rennstrecke, den Glenhaven Ring, trägt der Automobilclub Salzpass; betrieben wird sie von der Glenhaven Ring GmbH (Organisationsband Rennstrecke) *(Entwurf)*.
+**Wer wofür zuständig ist.** Den Spitzensport tragen die drei Profivereine, jeder mit eigener Gesellschaft für den Spielbetrieb; Firbrook Athletic spielt im Firwaterstadion am Ostrand von Kirchacker, Handball und Eishockey teilen sich die Rosalie-Bouchard-Arena in der Unterstadt. Den Breitensport trägt vor allem der TV Firbrook 1848 mit seinen Abteilungen in den Schulhallen, dem Hallen- und Freibad und dem Leichtathletik- und Breitensportstadion. Wintersport, Berg und Wasser haben je ihren Verein: der SC Firbrook an der Talstation, der Curlingclub in der Arena und auf dem Kurparkteich, der Bergsteigerverein mit seiner Hütte am Karsee, der Ruderclub an der Firwater. Die Rennstrecke, den Glenhaven Ring, trägt der Automobilclub Salzpass; betrieben wird sie von der Glenhaven Ring GmbH (Organisationsband Rennstrecke).
 
 **Was hier besonders ist.** Eine Stadt von 38.000 Einwohnern hat drei Vereine in den höchsten Ligen. Der Fußballverein entstand 1900 bei der Eisenbahn, der Handball 1931 in einem Gasthaus der Fischerwiek, das Eishockey 1913 bei früheren Bergleuten aus Candlewick, die schon seit 1889 auf dem Eis des Miner's Lake spielten. Dazu kommen eine Rennstrecke für die großen Serien, ein Skigebiet mit Seilbahn direkt über der Stadt und ein Ruderclub auf einem Gebirgsfluss. Kaum ein Verein klagt über fehlenden Nachwuchs.
 
@@ -237,7 +237,7 @@ Vier Vereine treiben ihren Sport draußen, an den Bergen, auf dem Fluss und an d
 | **Mitglieder** | rund 1.200, davon etwa 350 aktiv als Fahrer, Sportwarte und Streckenposten |
 | **Vorsitz** | **Brynn Duval** (54), Präsidentin |
 | **Ort** | Clubhaus G an der Rennstrecke, Isabeaustraße 58 (GF ST-44, Bauwerksbuch Rennstrecke) |
-| **Was er tut** | trägt die Rennstrecke; Rennen im Sommer, Trackdays, Eis- und Schneerennen im Winter; Jugend mit Kartbahn im Fahrerlager, Jugendgruppe ab 12 mit rund 30 (Organisationsband Rennstrecke) *(Entwurf)* |
+| **Was er tut** | trägt die Rennstrecke; Rennen im Sommer, Trackdays, Eis- und Schneerennen im Winter; Jugend mit Kartbahn im Fahrerlager, Jugendgruppe ab 12 mit rund 30 (Organisationsband Rennstrecke) |
 | **Im Jahreslauf** | Rennen im Sommer, Trackdays, Eis- und Schneerennen, Clubabende und Ball (Terminregister) |
 
 Der Bergsteigerverein ist nach dem TV Firbrook 1848 und dem Automobilclub einer der größten Vereine der Stadt. Ruderclub und Angelverein teilen sich die Firwater: Die einen sind morgens im Nebel auf dem Wasser, die anderen sitzen am Ufer.
@@ -274,7 +274,7 @@ Das Sportjahr nach Jahreszeiten, nur mit Terminen aus dem Terminregister. Tage u
 |---|---|---|
 | **Winter** | | |
 | erstes Heimspiel im Winter | Schweigeminute für die Toten des Seilbahnunglücks von 1994 | Firbrook Athletic |
-| Dezember bis Februar | Eislaufen für alle an der Rennstrecke | Glenhaven Ring GmbH *(Entwurf)* |
+| Dezember bis Februar | Eislaufen für alle an der Rennstrecke | Glenhaven Ring GmbH |
 | Winter | Eis- und Schneerennen | Rennstrecke |
 | Winter | Stadtmeisterschaft im Schach | Schachclub Firbrook |
 | erstes Heimspiel im Januar | Whiteout Game | Firbrook Athletic, Fanabteilung |
