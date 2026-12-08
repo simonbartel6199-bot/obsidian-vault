@@ -184,7 +184,7 @@ def rl_1(ox,oy):
 def rl_2(ox,oy):
     tower_base(ox,oy,2)
     S.wall(0.4,8.0,13.2,0.15); S.door(5.0,8.15,1.2,90,1); S.wall(9.6,-2.6,0.15,10.6)
-    gap(0,-2.0,0.4,1.2); gap(13.6,-2.0,0.4,1.2); S.txt(-0.8,-1.4,'Terrasse',5,rot=90); S.txt(14.8,-1.4,'Terrasse',5,rot=90)
+    gap(0,0.5,0.4,1.2); gap(13.6,0.5,0.4,1.2); S.txt(-0.8,1.1,'Terrasse',5,rot=90); S.txt(14.8,1.1,'Terrasse',5,rot=90)  # Türen auf die Terrasse über den Boxen (08.12.2026)
     S.txt(11.7,1.5,'Presse',8,bold=True); S.txt(11.7,0.8,'und Siegerzimmer',6,C['t2'])
     S.rect(0.6,-2.4,1.0,1.2,'#e8eef0',z=4); S.txt(1.1,-0.9,'WC',6)
     S.window(0.8,14.6,12.4,0.4)

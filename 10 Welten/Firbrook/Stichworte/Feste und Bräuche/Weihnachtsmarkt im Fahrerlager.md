@@ -30,7 +30,7 @@ Weihnachtsmarkt im Fahrerlager, Abnahmehalle als Markthalle
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
 - [[Bauwerksbuch_Rennstrecke]]
-  - [[Bauwerksbuch_Rennstrecke#Start und Ziel mit der Boxenanlage · Rundgang]]
+  - [[Bauwerksbuch_Rennstrecke#Grundriss mit Koordinaten · Start und Ziel]]
   - [[Bauwerksbuch_Rennstrecke#Nutzung heute]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-44 · Rennstrecke mit ihren Bauten · G]]

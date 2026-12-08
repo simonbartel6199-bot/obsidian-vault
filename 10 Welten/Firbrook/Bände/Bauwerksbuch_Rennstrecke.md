@@ -166,6 +166,78 @@ Alles ist hell: cremeweiß und elfenbein, mit dunkelgrünen Fenstern, Messing, C
 
 *Plan: `Rennstrecke_Detail_01_Start_Ziel.svg`: Übersicht **1 : 500** aus der Karte, Querschnitt Boxen–Strecke–Haupttribüne **1 : 200**, Regelachse der Boxen (Boxen 20 und 21) und Rennleitung mit Zielturm in allen Ebenen **1 : 50**. In allen Feldern liegt die Start-Ziel-Gerade waagerecht, das Nordende mit Box 1 links, die Strecke oben, das Fahrerlager unten.*
 
+### Grundriss mit Koordinaten · Start und Ziel *(Entwurf)*
+
+**Koordinaten in Metern.** x läuft entlang der Boxenreihe von der Nordwand von Box 1 (**0**) nach Südsüdost bis zur Südwand von Box 40 (**294**). y läuft quer dazu von der Rückwand der Boxen zum Fahrerlager (**0**) zur Strecke hin, ins Fahrerlager negativ.
+
+**Bauteile im Querschnitt.**
+
+| Bauteil | y von–bis | Höhe |
+|---|---|---|
+| Boxengebäude A | **0–15** | EG **0–5,5 m**, OG **5,5–9,5 m**, Terrasse **9,5 m**, Kragdach bis **12 m** |
+| Boxengasse | **15–27** | |
+| Boxenmauer mit Fangzaun | **27–29** | Mauer **1,2 m**, Zaun bis **ca. 5 m** |
+| Strecke | **29–44** | |
+| Grünstreifen, Leitplanke | **44–49** | |
+| Haupttribüne E | **49–ca. 75** | **24** Reihen, Dach **18 m** |
+| Startbrücke | **ca. 27,4–49,8** | Unterkante **6 m**, Träger bis **7,4 m** |
+
+**Die Reihe.**
+
+| Teil | x von–bis |
+|---|---|
+| Box *n* (1–11) | **7 · (n − 1)** bis **7 · n**, also Box 1 **0–7** bis Box 11 **70–77** |
+| Rennleitung mit Zielturm B | **77–91**, y **−3 bis 15** (springt **3 m** ins Fahrerlager vor) |
+| Box *n* (12–40) | **7 · (n − 1) + 14** bis **7 · n + 14**, also Box 12 **91–98** bis Box 40 **287–294** |
+
+**Box mit Treppenhaus** (Box 1, 21, 31 und 40), x ab ihrer Nordwand:
+
+| Raum | x | y |
+|---|---|---|
+| Treppenhaus | **0,15–6,85** | **0,3–5,8** |
+| Treppe, zweiläufig | **1,5–5,55** | **0,4–3,1** |
+| Aufzug | **5,55–6,8** | **0,4–3,1** |
+| WC | **2,2–4,2** | **3,4–5,6** |
+| Werkstatt | **0–7** | **6,0–15** (**9 m** tief) |
+| Tür zum Fahrerlager | **0,3–1,3** | **0** |
+
+**Team-Einheit im Obergeschoss** (über zwei Boxen, x ab der Nordwand der ersten Box):
+
+| Raum | x | y |
+|---|---|---|
+| Fahrerraum | **0,3–4,5** | **0,3–5,8** |
+| Dusche und WC | **4,5–6,9** | **0,3–5,8** |
+| Treppenhaus (nur in Einheiten mit Box 21 oder 31) | **7,15–13,85** | **0,3–5,8** |
+| Flur, durch die ganze Reihe | **0–14** | **5,8–8,0** |
+| Besprechung | **0,3–8,0** | **8,1–14,7** |
+| Ingenieure | **8,0–13,7** | **8,1–14,7** |
+
+Türen gehen vom Flur in jeden Raum; das Fensterband liegt an der Gassenseite bei **y 14,7**.
+
+**Terrasse.** Kante des Kragdachs bei **y 8,2**, Dach bis **y 15**; die Aufbauten über den Treppenhäusern liegen hinten.
+
+**Rennleitung mit Zielturm B**, x ab der Nordwand des Turms (**x 77**):
+
+| Geschoss | Raum | x | y |
+|---|---|---|---|
+| alle | Haupttreppe | **1,9–5,95** | **1,9–4,6** |
+| alle | Aufzug (bis **19 m**) | **7,6–9,2** | **1,9–3,8** |
+| alle | Wendeltreppe, Ø **1,9 m** | Mitte **9,1** | Mitte **9,0** |
+| EG | Portal mit Vordach | **5,5–8,5** (Vordach **4,5–9,5**) | **−3** (Vordach bis **−4,6**) |
+| EG | Halle | **0,4–13,6** | **−2,6 bis 7,9** |
+| EG | Fahrerbesprechung, Tür zur Gasse bei x **11,5–12,7** | **0,4–13,6** | **8,1–14,6** |
+| 1. OG | Funkzentrale und Zeitnahme der Serien | **0,4–9,6** | **−2,6 bis 5,65** |
+| 1. OG | Rennleiter | **9,6–13,6** | **−2,6 bis 5,65** |
+| 1. OG | Flur, an beiden Enden in den Flur der Boxen | **0–14** | **5,8–8,0** |
+| 1. OG | Saal der Rennleitung | **0,4–13,6** | **8,15–14,6** |
+| 2. OG | WC | **0,6–1,6** | **−2,4 bis −1,2** |
+| 2. OG | Türen auf die Terrasse, an beiden Seiten | **0** und **14** | **0,5–1,7** |
+| 2. OG | Presse und Siegerzimmer | **9,6–13,6** | **−2,6 bis 8,0** |
+| 2. OG | Sportkommissare | **0,4–13,6** | **8,15–14,6** |
+| 2. OG | Siegerbalkon, Tür bei x **6,0–8,0** | **1–13** | **15–18** |
+| erste Staffel | Zeitnahme und Kommentar | **1,5–12,5** | **1,5–12,5** |
+| zweite Staffel | Uhrenstube, Zifferblatt zur Strecke | **3,5–10,5** | **2,5–10,5** |
+
 **Die Reihe.** Vom Nordende der Boxengasse bis zur Ausfahrt stehen **40** Boxen in einer Reihe, **11** vor dem Zielturm, **29** dahinter. Mit dem Turm von **14 m** ist die Reihe **294 m** lang: **40 × 7 m** Boxen und der Turm. Gezählt wird in Fahrtrichtung, Box 1 liegt an der Einfahrt im Norden, Box 40 vor der Ausfahrt. Der Turm steht nicht in der Mitte, sondern an der Startlinie, **ca. 77 m** vom Nordende.
 
 **Die Fassade zur Gasse.** Eine einzige lange, helle Wand in Cremeweiß, gegliedert von **41** kannelierten Lisenen in Elfenbein, die über beide Geschosse laufen und in der Attika in einer kleinen gestuften Krone enden. Unten die Falttore der Boxen, oben das Fensterband mit **drei** Chromlinien darüber, ganz oben das schmale Kragdach der Terrasse mit dem Zickzackfries an der Stirn. Über jedem Tor die Boxennummer aus Messing auf einem rennroten Emailschild, darüber das Schild des Teams in einem Rahmen aus Messing.
@@ -217,7 +289,7 @@ Alles ist hell: cremeweiß und elfenbein, mit dunkelgrünen Fenstern, Messing, C
 
 #### Rennleitung mit Zielturm B
 
-**Der Turm.** Am Fuß **14 × 18 m**; er tritt **3 m** über die Boxen ins Fahrerlager vor. Darüber zwei Staffeln und der Mast. Er ist das Wahrzeichen der Strecke: Von der Haupttribüne sieht man die große Uhr, darunter in rennroten Lettern mit Messingrand den Namen der Strecke *(offen)*.
+**Der Turm.** Am Fuß **14 × 18 m**; er tritt **3 m** über die Boxen ins Fahrerlager vor. Darüber zwei Staffeln und der Mast. Er ist das Wahrzeichen der Strecke: Von der Haupttribüne sieht man die große Uhr, darunter in rennroten Lettern mit Messingrand GLENHAVEN RING *(Entwurf)*.
 
 | Abschnitt | Höhe | Maße | Inhalt |
 |---|---|---|---|
@@ -268,7 +340,7 @@ Alles ist hell: cremeweiß und elfenbein, mit dunkelgrünen Fenstern, Messing, C
 
 **Zweite Staffel, 24–33 m · Uhrenstube.** Ein hoher Raum von **7 × 8 m** hinter dem Zifferblatt. In der Mitte das Uhrwerk in einem Gehäuse aus Stahl und Glas, die Welle führt zum Zeigerwerk; durch das Opalglas fällt das Licht gefiltert herein. Nur über die Wendeltreppe zu erreichen, für Führungen geöffnet.
 
-**Die Startbrücke.** Über der Linie, von einer Stütze hinter der Leitplanke an der Tribünenseite bis auf die Boxenmauer, **ca. 21 m**, Unterkante **ca. 6 m**. Die Stützen sind gestufte Pylonen in Elfenbein mit Chromlinien und je einer Kugel aus Messing. Am Träger die LED-Anzeige als Startampel, die auch Grafiken zeigt, zum Beispiel die Startnummern der ersten Reihe oder die Flagge einer Serie; an beiden Stützen hängen Wiederholer.
+**Die Startbrücke.** Über der Linie, von einer Stütze hinter der Leitplanke an der Tribünenseite bis auf die Boxenmauer, **ca. 22 m** *(Entwurf)*, Unterkante **ca. 6 m**. Die Stützen sind gestufte Pylonen in Elfenbein mit Chromlinien und je einer Kugel aus Messing. Am Träger die LED-Anzeige als Startampel, die auch Grafiken zeigt, zum Beispiel die Startnummern der ersten Reihe oder die Flagge einer Serie; an beiden Stützen hängen Wiederholer.
 
 **Die Boxengasse.** **12 m** breit, **ca. 400 m** lang. Von der Strecke trennt sie die Boxenmauer, **2 m** breit, cremeweiß verputzt, mit dem Fangzaun darüber; auf ihr der Posten MP0.5 und die Plätze der Zeitnehmer der Teams. Am Ende der Gasse die Boxenampel, die Stellplätze für Safety-Car und Medical-Car und der Bogen mit der digitalen Uhr.
 
