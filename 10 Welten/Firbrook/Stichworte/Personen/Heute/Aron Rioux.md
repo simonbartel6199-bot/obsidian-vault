@@ -5,7 +5,7 @@ id: FB-P-01271
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01271"]
 alter: 39
-viertel: ["[[Außengebiete]]"]
+viertel: []
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Wirtschaft_und_Handel"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-39 Jahre · Autohaus Rioux · Autohaus Rioux mit Werkstatt und Abschleppdienst rund um die Uhr · Außengebiete
+39 Jahre · Autohaus Rioux · Autohaus Rioux mit Werkstatt und Abschleppdienst rund um die Uhr
 
 ## Stichworte
 - Werkstatt und Abschleppdienst rund um die Uhr; an Renntagen stehen seine zwei Abschleppwagen an den Bergestationen des Rings
@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - rund 35
 
 ## Verbunden mit
-- [[Außengebiete]]
+- 
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]

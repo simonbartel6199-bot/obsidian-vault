@@ -5,7 +5,7 @@ id: FB-P-01274
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01274"]
 alter: 49
-viertel: ["[[Außengebiete]]"]
+viertel: []
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,13 +15,13 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Tankstelle Ategnatastraße · Außengebiete
+49 Jahre · Tankstelle Ategnatastraße
 
 ## Stichworte
 - hinter dem Wasserwerk, auf dem Weg zur Seilbahn und zum Salzpass
 
 ## Verbunden mit
-- [[Außengebiete]] · [[Ategnatastraße]] · [[Salzpass]]
+- [[Ategnatastraße]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]

@@ -5,7 +5,7 @@ id: FB-P-01267
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01267"]
 alter: 60
-viertel: ["[[Außengebiete]]"]
+viertel: []
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Wirtschaft_und_Handel"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-60 Jahre · Sägewerk Le Goff · Sägewerk Le Goff mit Holzlagerplatz am Anschlussgleis, Holz aus dem Talwald · Außengebiete
+60 Jahre · Sägewerk Le Goff · Sägewerk Le Goff mit Holzlagerplatz am Anschlussgleis, Holz aus dem Talwald
 
 ## Stichworte
 - sägt das Holz aus dem Talwald am Anschlussgleis; das Werk stand früher am Mühlkanal
@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - rund 45
 
 ## Verbunden mit
-- [[Außengebiete]] · [[Mühlkanal]]
+- [[Mühlkanal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]
