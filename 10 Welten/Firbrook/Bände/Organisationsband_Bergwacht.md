@@ -45,9 +45,9 @@
 
 **1499–1501 · Der Krieg am Pilgrims Pass.** An der Passhöhe sterben über sechzig Männer. **Bruder Daithí** geht mit zwei Maultieren zwischen den Fronten hinauf und trägt die Verwundeten beider Seiten ins Hospiz, ohne nach der Farbe zu fragen.
 
-**1689 · Der Hungerwinter.** Die Pässe bleiben bis Juni zu. Der Säumer **Naoise Fitzgerald** und seine Schwester **Méabh** bringen im März Korn auf Schneeschuhen über den Salzpass, mit Säcken auf dem Rücken, viermal in zwei Wochen. Beim fünften Mal kommt Naoise nicht zurück; Méabh findet ihn mit den Hunden des Hospizes in einer Wächte, lebend.
+**1689 · Der Hungerwinter.** Die Pässe bleiben bis in den Juni zu, kein Säumer kommt mit Korn ins Tal. Der Säumer **Naoise Fitzgerald** versucht es im März auf Schneeschuhen über den Salzpass und kommt nicht zurück; seine Schwester **Méabh** findet ihn mit den Hunden des Hospizes in einer Wächte, lebend. *(Entwurf)*
 
-**1741 · Die Stille Halde.** Am Osthang geht ein Bergsturz nieder und verschüttet den Weiler Ollersgrund. Die Hirtin **Laoise** hört am Abend das Knacken im Fels und treibt Kinder und Vieh auf die Gegenseite; der Köhler **Rian** gräbt drei Tage nach den Übrigen und findet niemanden mehr. Die Stelle heißt seitdem die Stille Halde.
+**1741 · Die Stille Halde.** Am Osthang geht in der Nacht ein Bergsturz nieder und begräbt den Weiler Ollersgrund mit allen, die darin schlafen. Niemand gräbt sie aus. Die Stelle heißt seitdem die Stille Halde. *(Entwurf)*
 
 **1811 · Die Hunde des Klosters.** Mit der Kommende geht das Hospiz an das Kloster. **Bruder Diarmuid** hält dort zwei große Hunde, Barra und Cù, die Verschüttete im Schnee finden. Er geht mit ihnen jeden Wintermorgen den Pass ab, dreißig Winter lang.
 
@@ -57,7 +57,7 @@
 
 ### 1870 bis 1950 · Die Bergführer
 
-**1870er · Die Rückkehrer.** Mit den Rückkehrern aus Übersee wird Candlewick am Miner's Lake gegründet, und der Weg über den Pilgrims Pass wird wieder begangen. Die Hunde des Klosters bleiben, bis 1932 Passstraße und Berggasthaus kommen.
+**1870er · Die Rückkehrer.** Mit den Rückkehrern aus Übersee wird Candlewick am Miner's Lake gegründet, und der Weg über den Pilgrims Pass wird wieder begangen. Die Hunde des Klosters bleiben, bis 1932 Passbus und Berggasthaus kommen. *(Entwurf)*
 
 **1909 · Das Bergrennen.** Beim Bergrennen auf der Passstraße stürzt ein Wagen in die Schlucht unter der obersten Kehre. Der Bergführer **Setanta Howell** seilt sich mit zwei Säumern ab und zieht den Fahrer an einem Pferdegeschirr herauf. Der Automobilclub schenkt ihm danach das erste Seil aus Hanf und Draht, das im Tal zu kaufen ist.
 
@@ -81,17 +81,17 @@
 
 ### 1984 bis heute · Die Bergwacht im Nationalpark
 
-**1984 · Der Nationalpark.** Keith Ulfsson setzt den Nationalpark durch. Die Bergwacht bekommt den Auftrag, mit den Rangern die Wege und Hütten im Blick zu behalten; der erste Ranger, **Taran Humphreys**, und der Hüttenwart der Bergwacht, **Connor O'Reilly**, gehen jeden Herbst gemeinsam alle Hütten ab.
+**1984 · Der Nationalpark.** Keith Ulfsson setzt den Nationalpark durch. Die Bergwacht bekommt den Auftrag, mit den Rangern die Wege und das Rettungsgerät in den Hütten des Bergsteigervereins im Blick zu behalten; *(Entwurf)* der erste Ranger, **Taran Humphreys**, und der Hüttenwart der Bergwacht, **Connor O'Reilly**, gehen jeden Herbst gemeinsam alle Hütten ab.
 
 **1988 · Die erste Leiterin.** **Olwyn Meredith**, Krankenschwester im Krankenhaus und seit zwanzig Jahren dabei, wird die erste Frau an der Spitze der Bergwacht. Sie führt die Ausbildung in Erster Hilfe am Berg ein, die bis heute jede Anwärterin und jeder Anwärter macht.
 
-**1994 · Das Unglück an der Seilbahn.** Am Sonntag, dem 16. Januar, reißt bei Sturm ein Tragseil, eine Gondel stürzt ab, sechs Menschen sterben, unter ihnen der Gondelbegleiter Colm Ó Maolagáin. Die zweite Gondel hängt mit vierzehn Gästen über dem Wald. **Fiachra McEwan** steigt nachts über das Seil zu ihr hinaus und seilt die Gäste einzeln ab; unten nimmt **Owyn Phillips** jeden in Empfang und bringt ihn zur Straße, bis zum Morgen. Seitdem übt die Bergwacht die Bergung aus der Bahn jedes Jahr vor der Wintersaison.
+**1994 · Das Unglück an der Seilbahn.** Am Sonntag, dem 16. Januar, reißt bei Sturm ein Tragseil, eine Gondel stürzt ab, sechs Menschen sterben, unter ihnen der Gondelbegleiter Colm Ó Maolagáin. Die zweite Gondel hängt mit vierzehn Gästen über dem Wald. Der junge Techniker der Bahn, **Fiachra McEwan**, steigt nachts über das Seil zu ihr hinaus und hält die Gäste ruhig; die Bergwacht seilt sie in der Nacht einzeln ab, unten nimmt **Owyn Phillips** jeden in Empfang und bringt ihn zur Straße, bis zum Morgen. *(Entwurf)* Seitdem übt die Bergwacht die Bergung aus der Bahn jedes Jahr vor der Wintersaison.
 
 > **Was das bedeutet:** Die Bergwacht trägt seit 1994 die Toten der Seilbahn mit. Die Tafel an der Talstation hängt neben ihrer Wache.
 
 **1999 · Der Kessel.** Lawinen schneiden Glenhaven zwei Wochen lang von der Stadt ab. **Alastair MacGlashan**, Leiter der Bergwacht, versorgt das Dorf zu Fuß und mit dem Hubschrauber mit Brot, Medikamenten und Heizöl. Der Pilot **Jamie Walters** fliegt jeden Tag, an dem der Nebel es zulässt, elfmal in zwei Wochen. Niemand stirbt.
 
-**2003 · Die Luftretter.** Mit den Maltesern und der Luftrettung ist der Rettungshubschrauber im Tal. **Aidan Preece** ist der erste Luftretter der Bergwacht, der mit der Winde zu den Verletzten hinuntergelassen wird; sein erster Einsatz ist ein Kletterer in der Nordwand des Edelweißkopfs.
+**2003 · Die Luftretter.** **Aidan Preece** ist der erste Luftretter der Bergwacht, der mit der Winde vom Rettungshubschrauber zu den Verletzten hinuntergelassen wird; sein erster Einsatz ist ein Kletterer in der Nordwand des Edelweißkopfs. *(Entwurf)*
 
 **2013 · Die Mure.** Über dem Kessel verschüttet eine Mure Teile von Glenhaven; drei Menschen sterben. Die Bergwacht gräbt drei Tage lang mit Feuerwehr und Rettungsdienst. **Caitriona Keith** findet mit ihrer Hündin Molly zwei Verschüttete lebend, **Fynn O'Neill** holt mit der Feuerwehr einen Mann aus einem Keller unter dem Schlamm. Danach baut Caitriona Keith die Hundestaffel der Bergwacht auf.
 
@@ -130,7 +130,7 @@
 | **Hundestaffel** | 4 Teams aus Hundeführerin oder Hundeführer und Hund | Lawinensuche, Flächensuche nach Vermissten, Trümmersuche |
 | **Drohne** | 3 Pilotinnen und Piloten | Suche mit Wärmebild bei Nacht und im Wald |
 | **Einsatzleitung** | 6 Einsatzleiterinnen und Einsatzleiter | Führung am Einsatzort, Verbindung zur Leitstelle und zum Hubschrauber |
-| **Ärztinnen und Ärzte** | 4, alle aus dem Krankenhaus | Notfallmedizin am Berg, Ausbildung in Erster Hilfe |
+| **Ärztinnen und Ärzte** | 4, drei aus dem Krankenhaus, eine mit eigener Praxis *(Entwurf)* | Notfallmedizin am Berg, Ausbildung in Erster Hilfe |
 
 ### Dienstformen
 

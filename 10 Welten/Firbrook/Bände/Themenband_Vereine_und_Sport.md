@@ -168,7 +168,7 @@ Der Winter im Tal ist lang und schneesicher, und die Berge beginnen am Stadtrand
 
 ### Der Hausberg
 
-**Was es ist.** Die Seilbahn (GF ST-46) fährt seit 1938 vom Nordostrand der Stadt in zwei Sektionen auf den Gipfel: von der Talstation (ca. 1.025 m) zur Mittelstation (ca. 1.880 m) und weiter zur Bergstation (ca. 2.720 m). Sie bringt im Winter die Skifahrer auf die Pisten am Hausberg und im Sommer die Wanderer. Den Betrieb beschreibt der Organisationsband Seilbahn.
+**Was es ist.** Die Seilbahn (GF ST-46) fährt seit 1938 vom Nordostrand der Stadt in zwei Sektionen auf den Gipfel: von der Talstation (ca. 1.025 m) zur Mittelstation (ca. 1.880 m) und weiter zur Bergstation (ca. 2.720 m). Sie bringt im Winter die Skifahrer auf die Pisten am Hausberg und im Sommer die Wanderer. Den Betrieb beschreibt der Organisationsband Bergbahnen. *(Entwurf)*
 
 **Was dazugehört.**
 - **Skigebiet am Hausberg**: eigener Bereich um Seilbahn, Lifte und Pisten, ca. 19 km², aus dem Nationalpark ausgenommen. Hier fährt der SC seine Vereinsmeisterschaft.

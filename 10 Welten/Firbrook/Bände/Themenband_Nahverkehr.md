@@ -51,7 +51,7 @@
 | Fahrdienst Straßenbahn | **ca. 95** Fahrerinnen und Fahrer |
 | Fahrdienst Bus | **ca. 50** |
 | Fahrdienst Bahn | **ca. 37**: **ca. 23** Triebfahrzeugführerinnen und -führer, **ca. 14** Zugbegleiter im RE |
-| Bergbahnen | **ca. 35**, davon **ca. 20** an der Seilbahn (Kabinenbegleiter, Maschinisten, Kasse); im Winter **ca. 25** Saisonkräfte dazu (Organisationsband Bergbahnen) |
+| Bergbahnen | **ca. 35**, davon **ca. 20** an der Seilbahn (Kabinenbegleiter und Maschinisten), dazu Kasse, Werkstatt und Verwaltung *(Entwurf)*; im Winter **ca. 25** Saisonkräfte dazu (Organisationsband Bergbahnen) |
 | Werkstätten | **ca. 50**: Straßenbahn, Bus, Bahn, Gleis- und Fahrleitungsbau; bilden Mechatroniker und Elektroniker aus |
 | Leitstelle und Verkehrsaufsicht | **ca. 15** |
 | Kundencenter, Fahrkarten, Verwaltung | **ca. 35** |
@@ -291,7 +291,7 @@ Mit Ein- und Aussteigen fährt je Abschnitt etwa alle **10 Minuten** eine Kabine
 
 Bei Sturm steht die Bahn still; seit 1994 gilt das ohne Ausnahme.
 
-**Leitung.** Orlaith Noonan (Kapitel 2); an der Bahn arbeiten **ca. 20** Beschäftigte: Kabinenbegleiter, Maschinisten, Kasse und Technik. Lifte und Pisten: Organisationsband Bergbahnen.
+**Leitung.** Orlaith Noonan (Kapitel 2); an der Bahn arbeiten **ca. 20** Beschäftigte: Kabinenbegleiter und Maschinisten; Kasse, Werkstatt und Verwaltung zählt der Organisationsband Bergbahnen *(Entwurf)*. Lifte und Pisten: Organisationsband Bergbahnen.
 
 **Im Advent.** An den Abenden fährt die **Sternfahrt**: Die Kabinen sind innen nur von LED-Kerzen in Laternen beleuchtet, außen hängt an jeder ein Stern. Oben warten das Berggasthaus und der Blick auf die beleuchtete Stadt.
 

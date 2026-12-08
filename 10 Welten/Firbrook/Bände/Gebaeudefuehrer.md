@@ -4483,7 +4483,9 @@ An der Main Street ist etwa die Hälfte Holzhäuser, meist die schmaleren; die b
 | GOLDEN PICK 1888 | Wohnhaus |
 | HARDWARE & FEED 1890 | Lager des General Store |
 | BLUEBELL 1892 | Wohnhaus |
-| LAST LIGHT 1895 | Wohnhaus am Ende der Main Street | Im Obergeschoss Erkerfenster mit drei Seiten, an Giebeln und Vordächern Laubsägearbeiten mit Sternen, Rauten und Tannenbäumen. Zwischen den Holzhäusern Brandwände aus Backstein, über das Dach hinausgeführt.
+| LAST LIGHT 1895 | Wohnhaus am Ende der Main Street |
+
+Im Obergeschoss Erkerfenster mit drei Seiten, an Giebeln und Vordächern Laubsägearbeiten mit Sternen, Rauten und Tannenbäumen. Zwischen den Holzhäusern Brandwände aus Backstein, über das Dach hinausgeführt.
 
 **Backsteinhäuser.** Roter, gelber und ockerfarbener Backstein, ein Teil gestrichen in Cremeweiß, Salbeigrün oder Terrakotta. Pilaster, Friese aus vorkragenden Ziegeln, Zahnschnitt und Rautenmuster unter dem Gesims; Fensterbänke und Ecksteine aus hellem Kalkstein. Hohe Schiebefenster mit einer großen Scheibe oben und unten, unter Segmentbögen oder Verdachungen auf Konsolen. In der Attika eine Tafel mit Namen und Jahr, an manchen Häusern ein gusseiserner Aufsatz mit Kugeln.
 

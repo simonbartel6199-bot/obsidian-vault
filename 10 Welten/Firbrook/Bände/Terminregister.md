@@ -274,8 +274,8 @@
 ## 3 · Ohne Rahmen
 
 | Termin | Ort | Ausrichter | Fundstelle |
-| Tag der offenen Tür der Polizeiinspektion *(Termin offen)* | Polizeiinspektion, Ategnatastraße 2 | Polizeiinspektion | OB Pol 8 |
 |---|---|---|---|
+| Tag der offenen Tür der Polizeiinspektion *(Termin offen)* | Polizeiinspektion, Ategnatastraße 2 | Polizeiinspektion | OB Pol 8 |
 | Volksfeste | Festwiese | *(offen)* | SL |
 | Märkte | Festwiese | *(offen)* | SL |
 | Zirkus | Festwiese | *(offen)* | SL |

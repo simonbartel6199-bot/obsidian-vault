@@ -284,7 +284,7 @@ Sikahirsch und Biber bleiben dem Tal vorbehalten.
 
 ### 2.5 Schutzgebiete
 
-**Es gilt das Bundesnaturschutzgesetz, und geschützt ist so viel wie möglich.** Fast das ganze Kartenblatt steht unter Schutz: ca. 554 von 576 km², rund 96 %. Ausgenommen sind nur die bebaute Stadt, die beiden Dörfer mit ihren Hofstellen, die Rennstrecke und die technischen Anlagen am Stadtrand (Betriebshöfe, Umspannwerk, Wertstoffhof, Heizkraftwerk, Wasserwerk), jeweils mit einem Umkreis von rund 100 m. Die Flächen stammen aus der Schutzebene des Stadtplans (`Plaene/Stadtplan_Skript.py`, Ausgabe `Schutzgebietskarte.svg`, Raster 50 m). Namen, Verordnungen und Zuständigkeiten der Gebiete gehören in die Verwaltungsbände.
+**Es gilt das Bundesnaturschutzgesetz, und geschützt ist so viel wie möglich.** Fast das ganze Kartenblatt steht unter Schutz: ca. 554 von 576 km², rund 96 %. Ausgenommen sind nur die bebaute Stadt, die beiden Dörfer mit ihren Hofstellen, die Rennstrecke, das Skigebiet am Hausberg *(Entwurf)* und die technischen Anlagen am Stadtrand (Betriebshöfe, Umspannwerk, Wertstoffhof, Heizkraftwerk, Wasserwerk), jeweils mit einem Umkreis von rund 100 m. Die Flächen stammen aus der Schutzebene des Stadtplans (`Plaene/Stadtplan_Skript.py`, Ausgabe `Schutzgebietskarte.svg`, Raster 50 m). Namen, Verordnungen und Zuständigkeiten der Gebiete gehören in die Verwaltungsbände.
 
 | Zone | Schutzgebiet | Fläche | Wo |
 |---|---|---|---|

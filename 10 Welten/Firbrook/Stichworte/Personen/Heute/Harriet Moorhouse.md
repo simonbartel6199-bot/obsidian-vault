@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 34 Jahre · Café am Park · Krankenhaus und Mönchsufer · Klosterbrunn
 
 ## Stichworte
-- backt Scones und Kuchen ab fünf Uhr, damit um sieben, wenn der Nachtdienst endet, alles da ist
+- backt Scones und Kuchen ab fünf Uhr, damit um sechs, wenn der Nachtdienst endet *(Entwurf)*, alles da ist
 - Kennt die Schichten des Krankenhauses besser als den Kalender
 
 ## Verbunden mit

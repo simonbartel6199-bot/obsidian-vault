@@ -14,10 +14,10 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Der Säumer Naoise Fitzgerald und seine Schwester Méabh bringen im März Korn auf Schneeschuhen über den Salzpass, mit Säcken auf dem Rücken, viermal in zwei Wochen.
+Der Säumer Naoise Fitzgerald versucht es im März auf Schneeschuhen über den Salzpass und kommt nicht zurück; seine Schwester Méabh findet ihn mit den Hunden des Hospizes in einer Wächte, lebend.
 
 ## Stichworte
-- Der Säumer Naoise Fitzgerald und seine Schwester Méabh bringen im März Korn auf Schneeschuhen über den Salzpass, mit Säcken auf dem Rücken, viermal in zwei Wochen.
+- Der Säumer Naoise Fitzgerald versucht es im März auf Schneeschuhen über den Salzpass und kommt nicht zurück; seine Schwester Méabh findet ihn mit den Hunden des Hospizes in einer Wächte, lebend.
 
 ## Verbunden mit
 - [[Bergwacht]] · [[Salzpass]]

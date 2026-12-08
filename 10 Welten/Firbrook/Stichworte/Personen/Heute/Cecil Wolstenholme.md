@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - hat vierzig Jahre im Krankenhaus operiert und wohnt im Cottage seiner Großeltern am Mönchsufer, gegenüber dem Park
-- Geht jeden Morgen um sieben über die Brücke ins Café am Park, um zu hören, was in der Nacht los war, und sagt dazu nichts
+- Geht jeden Morgen kurz nach sechs *(Entwurf)* über die Brücke ins Café am Park, um zu hören, was in der Nacht los war, und sagt dazu nichts
 
 ## Verbunden mit
 - [[Klosterbrunn]] · [[Anna Mnese]] · [[Harriet Moorhouse]] · [[Mönchsufer]]

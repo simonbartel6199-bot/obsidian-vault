@@ -11773,7 +11773,7 @@
    "geburtsjahr": null,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Der Säumer Naoise Fitzgerald und seine Schwester Méabh bringen im März Korn auf Schneeschuhen über den Salzpass, mit Säc"
+   "rolle": "Der Säumer Naoise Fitzgerald versucht es im März auf Schneeschuhen über den Salzpass und kommt nicht zurück; seine Schwe"
   },
   {
    "id": "FB-P-01177",
@@ -11782,8 +11782,9 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Hirtin Laoise.md",
    "geburtsjahr": null,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Die Hirtin Laoise hört am Abend das Knacken im Fels und treibt Kinder und Vieh auf die Gegenseite; der Köhler Rian gräbt"
+   "status": "verwaist",
+   "rolle": "Die Hirtin Laoise hört am Abend das Knacken im Fels und treibt Kinder und Vieh auf die Gegenseite; der Köhler Rian gräbt",
+   "verwaist_seit": "2026-12-08"
   },
   {
    "id": "FB-P-01178",
@@ -11792,8 +11793,9 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Köhler Rian.md",
    "geburtsjahr": null,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Die Hirtin Laoise hört am Abend das Knacken im Fels und treibt Kinder und Vieh auf die Gegenseite; der Köhler Rian gräbt"
+   "status": "verwaist",
+   "rolle": "Die Hirtin Laoise hört am Abend das Knacken im Fels und treibt Kinder und Vieh auf die Gegenseite; der Köhler Rian gräbt",
+   "verwaist_seit": "2026-12-08"
   },
   {
    "id": "FB-P-01179",
@@ -12457,5 +12459,5 @@
   }
  ],
  "weltjahr": 2026,
- "stand": "2026-12-07"
+ "stand": "2026-12-08"
 }

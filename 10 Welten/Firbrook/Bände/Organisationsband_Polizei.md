@@ -583,7 +583,7 @@ Im Funk heißt die Inspektion **Stadtwache**, wie über dem Portal. Die Nummer g
 | **Stadtwache 31 und 32** | Streifenwagen Q4 e-tron in der Altstadt |
 | **Stadtwache 41 bis 45** | Verkehrspolizei, mit den Motorrädern |
 | **Stadtwache 51 bis 54** | Kriminalpolizei |
-| **Stadtwache 61 bis 68** | Bezirksdienst, je Bezirksbeamtin oder -beamter |
+| **Stadtwache 61 und 62** | Bezirksdienst, die beiden Kleinwagen *(Entwurf)* |
 | **Stadtwache 70** | Außenposten Candlewick |
 
 Die Mannschaftswagen bekommen ihre Nummer am Einsatztag.
@@ -625,7 +625,7 @@ Seit 2009 trägt die Polizei im Tal Blau; davor fuhr sie in Grün und Beige. Auf
 
 ## 13 · Verhältnis zu anderen Organisationen
 
-> **Zuschnitt.** Die Polizei ist die einzige Behörde des Landes mit eigenem Haus im Tal. Sie arbeitet mit allen, die im Tal Dienst tun, und braucht für fast jeden Schritt nach außen das Präsidium, das Gericht oder die Staatsanwaltschaft jenseits der Pässe.
+> **Zuschnitt.** Die Polizei arbeitet mit allen, die im Tal Dienst tun, und braucht für fast jeden Schritt nach außen das Präsidium, das Gericht oder die Staatsanwaltschaft. *(Entwurf)*
 
 ### Zusammenarbeit
 
@@ -646,7 +646,7 @@ Seit 2009 trägt die Polizei im Tal Blau; davor fuhr sie in Grün und Beige. Auf
 
 ### Überschneidungen
 
-**Amt 32 und Polizei** teilen sich den Verkehr: Falschparker und Lärm am Tag gehören dem Vollzugsdienst, in der Nacht der Polizei. Um Mitternacht nach einem Heimspiel stehen beide vor der Arena.
+**Amt 32 und Polizei** teilen sich den Verkehr: Falschparker und Lärm am Tag gehören dem Vollzugsdienst, in der Nacht der Polizei. Um zehn nach einem Heimspiel stehen beide vor der Arena. *(Entwurf)*
 
 **Feuerwehr und Polizei** sperren an derselben Stelle. Die Regel ist klar: Die Wehr sichert zuerst, die Streife übernimmt, und das Material holt die Wehr danach ab.
 
@@ -660,6 +660,6 @@ Seit 2009 trägt die Polizei im Tal Blau; davor fuhr sie in Grün und Beige. Auf
 
 **Das Haus.** Das Amtshaus gehört der Stadt, das Land nutzt es. Die Stadt zahlt das Dach, das Land die Räume; die Uhr im Giebel und die blaue Laterne sind seit Jahren strittig. Die Stadt sagt, die Laterne gehöre zur Polizei; das Land sagt, die Uhr gehöre zur Stadt. Gerichtet werden beide von der Wache selbst: Die Laterne putzt sie am Laternentag, die Uhr zieht der Hausmeister der Stadtverwaltung auf, über die Straße.
 
-**Die Abschleppwagen.** Nach den Heimspielen in der Arena ruft der Vollzugsdienst bis Mitternacht den Abschleppdienst, danach die Polizei. Wer die Rechnung bekommt, wenn der Wagen um fünf vor zwölf bestellt und um fünf nach zwölf geladen wird, klären Amt 32 und die Führungsgruppe jede Saison neu.
+**Die Abschleppwagen.** Nach den Heimspielen in der Arena ruft der Vollzugsdienst bis 22 Uhr den Abschleppdienst, danach die Polizei. Wer die Rechnung bekommt, wenn der Wagen um fünf vor zehn bestellt und um fünf nach zehn geladen wird, *(Entwurf)* klären Amt 32 und die Führungsgruppe jede Saison neu.
 
 > **Was das bedeutet:** Die Polizei im Tal kommt mit allen aus, weil man sich über die Straße sieht. Gestritten wird über Geld und über Minuten, nie über den Einsatz.

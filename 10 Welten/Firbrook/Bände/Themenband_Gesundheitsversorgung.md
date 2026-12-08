@@ -101,7 +101,7 @@
 
 **Kim Johnstone**: Sie ist Fachpflegerin für Intensivpflege und hat unter Sian Gautier gearbeitet. Als Gautier Pflegedirektorin wurde, übernahm sie deren Stelle. Bei Großschadenslagen weiß sie als Erste, wie viele Betten frei sind.
 
-**Megan Bramwell**: Sie leitet die Station Nuala und erzählt jedem neuen Kurs die Geschichte der Nuala.
+**Megan Bramwell**: Als Bereichsleitung Frauenheilkunde und Geburtshilfe *(Entwurf)* führt sie auch die Station Nuala und erzählt jedem neuen Kurs die Geschichte der Nuala.
 
 **Maria Llewellyn**: Sie ist Kinderkrankenpflegerin und hat durchgesetzt, dass Eltern auf der Station übernachten können. Im Advent liest sie mit Dr. Beaton auf der Station vor.
 
@@ -197,9 +197,9 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 
 | Dorf | Rollende Praxis | Weg zum Krankenhaus | Rettungsdienst |
 |---|---|---|---|
-| **Glenhaven** | montags und donnerstags nachmittags | Straßenbahn Linie 2, rund 5,3 km | NKTW im Dorf; NEF und RTW von der Wache, 6,3 km, rund 9 Minuten |
-| **Neelville** | dienstags und freitags nachmittags | Regionalbus oder Bahn, rund 10,6 km | NKTW im Feuerwehrhaus; NEF und RTW 13,1 km, rund 15 Minuten |
-| **Candlewick** | mittwochs nachmittags | Passbus, rund 11,9 km | NKTW am Ostende der Main Street; NEF und RTW 11,3 km, rund 14 Minuten |
+| **Glenhaven** | montags und donnerstags nachmittags | Straßenbahn Linie 2, rund 6,3 km *(Entwurf)* | NKTW im Dorf; NEF und RTW von der Wache, 6,3 km, rund 9 Minuten |
+| **Neelville** | dienstags und freitags nachmittags | Regionalbus oder Bahn, rund 13,1 km *(Entwurf)* | NKTW im Feuerwehrhaus; NEF und RTW 13,1 km, rund 15 Minuten |
+| **Candlewick** | mittwochs nachmittags | Passbus, rund 11,3 km *(Entwurf)* | NKTW am Ostende der Main Street; NEF und RTW 11,3 km, rund 14 Minuten |
 
 **Die Rollende Praxis.** Ein Fahrzeug mit Sprechzimmer, Liege, Labor für das Nötigste und Kühlschrank, das **Dr. Valérie Côté** selbst besitzt und selbst fährt. Sie hält auf dem Dorfplatz, die Leute kommen mit dem Termin oder ohne. Rezepte schickt sie an die Apotheke im Versorgungszentrum; wer Medikamente nicht abholen kann, bekommt sie mit dem Bus, in Candlewick im Winter auch mit dem Schneemobil von Amaury Dunbar, dem Polizisten im Außenposten (Organisationsband Polizei).
 
@@ -242,7 +242,7 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 
 **Luftrettung.** Die Station am Westrand von Klosterbrunn besteht seit **1975**, betrieben von der **DRF**; der Hubschrauber „Christoph Silverpeak“ fliegt mit Notärzten des Krankenhauses und landet am Krankenhaus auf der Landestelle an der Liegewiese am Kanal (Organisationsband Rettungsdienst, Viertelband Nordwest).
 
-**Bergwacht.** Eigener Verein mit Bergrettungswache an der Talstation, rund **70** Aktive, Leitung Tristram Chisholm; ihre vier Ärztinnen und Ärzte kommen aus dem Krankenhaus (Organisationsband Bergwacht).
+**Bergwacht.** Eigener Verein mit Bergrettungswache an der Talstation, rund **70** Aktive, Leitung Tristram Chisholm; von ihren vier Ärztinnen und Ärzten kommen drei aus dem Krankenhaus, Virginie Archambault hat eine eigene Praxis (Organisationsband Bergwacht). *(Entwurf)*
 
 ## 10 · Gesundheitsamt
 
