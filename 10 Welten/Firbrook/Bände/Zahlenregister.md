@@ -149,6 +149,9 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Kulturhaushalt der Stadt | rund 3 Mio. (rund 80 je Einwohner) | € im Jahr | TB KuM 1 |
 | Arbeitsplätze Kultur und Medien (davon Medien) | rund 180 (70) | Arbeitsplätze | TB KuM 1 |
 | Ehrenamt in der Kultur | rund 1.500 | Personen | TB KuM 1 |
+| Besucher Roter Turm / Spital der Nuala / Wasserturm | rund 25.000 / 20.000 / 8.000 | im Jahr | TB KuM 2 |
+| Museumskarte | 9 (Gästekarte 7) | € | TB KuM 2, TB ST 2 |
+| Personal städtische Museen (Ehrenamt) | rund 10 (30) | Personen | TB KuM 2 |
 | Herkunft der Gäste: eigenes Land / Ausland | rund zwei Drittel / ein Drittel | – | TB ST 11 |
 | Eintritt Schaubergwerk / Führung Caisteal Nèill | 8 (Gästekarte 7, Kinder 4) / 4 (Gästekarte 3) | € | TB ST 10 |
 | Gäste mit Anreise per Bahn | rund ein Drittel (Advent fast die Hälfte), rund 100.000 | im Jahr | TB ST 9 |

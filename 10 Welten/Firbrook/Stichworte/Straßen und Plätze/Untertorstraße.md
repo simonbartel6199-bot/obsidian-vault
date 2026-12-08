@@ -34,6 +34,7 @@ vom Untertor im Norden an die Nordecke des Platzes, zwischen Rathaus und Kathedr
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
   - [[Buch_der_Menschen_Firbrook#In den Gassen]]
+  - [[Buch_der_Menschen_Firbrook#Die Lichter in der Stadt]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-03 · Salz- und Untertorstraße · E]]
   - [[Gebaeudefuehrer#ST-09 · Hauptplatz mit barockem Brunnen · B]]

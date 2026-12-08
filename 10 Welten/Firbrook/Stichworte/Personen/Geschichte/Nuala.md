@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00154"]
 zeit: "1349–1909 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtverwaltung Firbrook]]"]
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Themenband_Bildung", "Themenband_Gesundheitsversorgung", "Themenband_Sehenswuerdigkeiten_und_Tourismus", "Viertelband_Altstadt", "Viertelband_Nord", "Viertelband_Nordwest"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Themenband_Bildung", "Themenband_Gesundheitsversorgung", "Themenband_Kultur_und_Medien", "Themenband_Sehenswuerdigkeiten_und_Tourismus", "Viertelband_Altstadt", "Viertelband_Nord", "Viertelband_Nordwest", "Zahlenregister"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Nuala
@@ -27,7 +27,7 @@ Das Spital der Nuala vor dem Untertor wird in Stein gebaut, mit Saal, Kapelle un
 - Darin stehen acht Figuren von ca. 1,8 m: Christus als Weltenrichter nach Westen, daneben Maria und Nikolaus und die Gestalten des Tals: Ategnata, die Gründerin, Senovira, die Hirtin, Fionnán, der erste Christ im Tal, Komtur Herluin, der nach der Schlacht den Frieden stiftete, und die Heilerin Nuala.
 - Spital der Nuala
 - Das Spital der Nuala vor dem Untertor wird in Stein gebaut, mit Saal, Kapelle und Kreuzgang
-- … weitere 29 Stellen in den Fundstellen
+- … weitere 32 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Stadtverwaltung Firbrook]] · [[Herluin]] · [[Senovira]] · [[Morven]] · [[Mairi]] · [[Fürst Gethin]] · [[Florent]] · [[Fionnán]] · [[Bronwen Ó Ceallaigh]] · [[Spital der Nuala (Neustadt)]] · [[Gwilym Bernhardt]]
@@ -48,6 +48,7 @@ Das Spital der Nuala vor dem Untertor wird in Stein gebaut, mit Saal, Kapelle un
 - [[Themenband_Gesundheitsversorgung#7 · Hebammen und Geburt]]
 - [[Themenband_Gesundheitsversorgung#11 · Was quer liegt]]
 - [[Themenband_Gesundheitsversorgung#12 · Wenn man krank wird]]
+- [[Themenband_Kultur_und_Medien#2 · Museen]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#2 · Die Altstadt]]
 - [[Viertelband_Altstadt#5 · Grün und Freiflächen]]
 - [[Viertelband_Nord#1349 und 1372 · Pest und Hochwasser]]
@@ -55,3 +56,4 @@ Das Spital der Nuala vor dem Untertor wird in Stein gebaut, mit Saal, Kapelle un
 - [[Viertelband_Nordwest#1566 und 1591–1597 · Pest und Hexenprozesse]]
 - [[Viertelband_Nordwest#1811–1817 · Krankenpflege und Klosterstube]]
 - [[Viertelband_Nordwest#Die Straßen]]
+- [[Zahlenregister#4 · Nahverkehr]]

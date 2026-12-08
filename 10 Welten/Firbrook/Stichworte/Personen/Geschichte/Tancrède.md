@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Tancrède le Roux", "FB-P-00182"]
 zeit: "1000–2000 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Gesellschaftsstruktur", "Viertelband_Nord"]
+quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Gesellschaftsstruktur", "Themenband_Kultur_und_Medien", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Tancrède
@@ -27,7 +27,7 @@ Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten a
 - Wappenfries: die Häuser Tancrède und Eporedorix im Wechsel.
 - am Ostgiebel, aus Sandstein über die ganze Höhe bis in die Tonne, mit einer Haube voller Wappen und Figuren: in der Mitte die Häuser Tancrède und Eporedorix, darum die sechs Häuser der Burgmannen, gehalten von Rittern und Löwen, farbig gefasst und vergoldet
 - aus der Halle des Hauses Vindoros, die vor Tancrède auf dem Burghügel stand
-- … weitere 21 Stellen in den Fundstellen
+- … weitere 22 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Fürstin Rhiannon]] · [[Mahaut]] · [[Eporedorix]] · [[Céleste]] · [[Fürst Onfroi]] · [[Vorland]] · [[Totenmatten (Tal)]]
@@ -49,4 +49,5 @@ Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten a
 - [[Geschichtsbuch#Das Kloster der Normannen]]
 - [[Geschichtsbuch#Der Krieg am Pilgrims Pass (1499–1501)]]
 - [[Gesellschaftsstruktur#Die normannischen Familien]]
+- [[Themenband_Kultur_und_Medien#2 · Museen]]
 - [[Viertelband_Nord#Um 1150 · Die Burg]]

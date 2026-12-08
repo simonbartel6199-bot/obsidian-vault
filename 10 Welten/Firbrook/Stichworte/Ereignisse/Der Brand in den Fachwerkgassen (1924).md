@@ -31,6 +31,8 @@ Brand in den Fachwerkgassen, der Wasserturm hält den Druck
   - [[Gebaeudefuehrer#ST-22 · Wohngebiet am Rand · E]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#1924 · Der Brand in den Fachwerkgassen]]
+- [[Themenband_Kultur_und_Medien]]
+  - [[Themenband_Kultur_und_Medien#2 · Museen]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#1924 und 1927 · Brand und Hochwasser]]
   - [[Viertelband_Altstadt#8 · Gefahrenabwehr]]

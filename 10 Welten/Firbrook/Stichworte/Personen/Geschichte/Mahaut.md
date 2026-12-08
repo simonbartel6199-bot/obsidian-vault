@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00135"]
 zeit: "1150–1150 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Kultur_und_Medien"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Mahaut
@@ -20,6 +20,7 @@ Tancrède nimmt Mahaut, die mit ihm über den Pass gekommen ist, zur Frau und ne
 - bis um 1150 · Ausschmückung: Seine Nachfahren lassen ihn reicher schmücken: das Tympanon mit Tancrède und Mahaut, die Würfelkapitelle mit Flechtwerk, den Schachbrettfries, die Malereien in Saal und Hauskapelle.
 - Aus der Zeit der Ausschmückung: Zickzack- und Diamantband in den Archivolten und ein Tympanon, vergoldet und farbig gefasst: Tancrède und seine Frau Mahaut als Stifter, einander zugewandt.
 - Tancrède nimmt Mahaut, die mit ihm über den Pass gekommen ist, zur Frau und nennt sich Fürst.
+- Saal und Hauskapelle mit Malereien, Funde aus der Zeit der ersten Fürsten, das Tympanon mit Tancrède und Mahaut
 
 ## Verbunden mit
 - [[Tancrède]]
@@ -27,3 +28,4 @@ Tancrède nimmt Mahaut, die mit ihm über den Pass gekommen ist, zur Frau und ne
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-54 · Roter Turm · A]]
 - [[Geschichtsbuch#Die Eroberung]]
+- [[Themenband_Kultur_und_Medien#2 · Museen]]

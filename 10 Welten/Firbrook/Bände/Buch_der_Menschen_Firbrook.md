@@ -68,6 +68,8 @@ Ashworth und Pelletier grüßen sich jeden Morgen über den Platz. Cartwright st
 
 **Kieran Falk (48), Bergsportladen beim Roten Turm** — verkauft Seile, Steigeisen und Wanderkarten und weiß, welcher Weg am Salzpass gerade gesperrt ist. War zwanzig Jahre Bergführer und erzählt das jedem, der nach dem Wetter fragt, und manchem, der nicht fragt.
 
+**Victorine Monti (46), Museumsleiterin bei Amt 40** — Historikerin; hat den Roten Turm in ihrer Doktorarbeit vermessen und streitet mit dem Turmverein freundlich darüber, wer ihn besser kennt (Themenband Kultur und Medien).
+
 **Sylvie Gagnon (67), Führerin im Museum im Roten Turm** — ehrenamtlich, pensionierte Lehrerin. Führt die kleinen Gruppen die einzige Wendeltreppe hinauf und hält oben an jedem Fenster an, „wegen der Aussicht“, damit die Älteren Luft holen können, ohne dass es auffällt.
 
 *Kleine Geschäfte ohne eigene Personen: Optiker, Haushaltswaren, Kleidung und Schuhe an der Untertorstraße, eine Pension in einem Steinhaus an der Salzstraße.*
@@ -196,7 +198,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 ---
 
-**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, am Hauptplatz mit dem Leiter der Tourist-Information elf, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 57, davon 28 Frauen und 29 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
+**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, am Hauptplatz mit dem Leiter der Tourist-Information und an der Untertorstraße mit der Museumsleiterin je elf, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 58, davon 29 Frauen und 29 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
 
 ---
 

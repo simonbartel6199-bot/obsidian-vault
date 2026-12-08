@@ -515,6 +515,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Untertorstraße und Salzstraße | Róisín Doyle (38), Gasthaus an der Salzbrücke |
 | Untertorstraße und Salzstraße | Karsten Bier (52), Zapfer im Gasthaus an der Salzbrücke |
 | Untertorstraße und Salzstraße | Kieran Falk (48), Bergsportladen beim Roten Turm |
+| Untertorstraße und Salzstraße | Victorine Monti (46), Museumsleiterin |
 | Untertorstraße und Salzstraße | Sylvie Gagnon (67), Führerin im Museum im Roten Turm |
 | Diviciacosstraße und Pilgerstraße | Lorenz Brandt (36), Friseur Brandt |
 | Diviciacosstraße und Pilgerstraße | Kurt C. Hose (61), Herrenausstatter |
