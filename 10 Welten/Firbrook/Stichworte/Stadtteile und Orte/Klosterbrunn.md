@@ -65,6 +65,8 @@ Wer im Tal krank wird, geboren wird oder zur Kur kommt, kommt nach Klosterbrunn;
   - [[Stadtband#Klosterbrunn]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#FC Klosterbrunn]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#6 · Klosterbrunn]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#Zu Klosterbrunn: Krankenhaus und Kloster]]
 - [[Viertelband_Nord]]

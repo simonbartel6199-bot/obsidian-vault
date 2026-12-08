@@ -133,6 +133,8 @@ Grenze zur Unterstadt, vom Nordtor an Stadtverwaltung, Friedhof und Stadion vorb
   - [[Themenband_Vereine_und_Sport#FC Klosterbrunn]]
   - [[Themenband_Vereine_und_Sport#Schachclub Firbrook]]
   - [[Themenband_Vereine_und_Sport#6 · Sportstätten]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#6 · Klosterbrunn]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Altstadt#Wer hier arbeitet]]

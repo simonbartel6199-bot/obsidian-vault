@@ -38,3 +38,5 @@ die Straße an Kloster, Hochschule und Leichtathletikstadion
   - [[Gebaeudefuehrer#ST-30 · Kloster · G]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#3 · Das Kloster]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#6 · Klosterbrunn]]

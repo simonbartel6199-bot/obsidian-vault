@@ -70,6 +70,8 @@ Heilige Nacht: Gottesdienst, alle 16 Glocken zehn Minuten um Mitternacht, danach
   - [[Themenband_Kirchen_und_Glaube#11 · Wenn die Glocken läuten]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#9 · Was quer liegt]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#6 · Klosterbrunn]]
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#Im Advent]]
 - [[Viertelband_Nordwest]]

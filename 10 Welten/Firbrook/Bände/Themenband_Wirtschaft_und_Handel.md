@@ -137,3 +137,28 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 **Wann offen, wann voll.** Morgens um sechs backt der Bäcker, um sieben fahren die meisten mit Linie 1 und 3 zur Arbeit; tagsüber arbeiten nur die Gehöfte und die Burg. An Spieltagen kehrt sich das um: Am Abend kommen Tausende, und die Arena braucht jede helfende Hand aus der Unterstadt. Das Wirtshaus hat montags Ruhetag.
 
 **Was sich bewegt.** Bäckerei, Schmiede, Wirtshaus und Hofläden sind seit Generationen in denselben Familien; Turmcafé, Kochschule und Vereinsstand sind jung und hängen an Burg und Arena.
+
+---
+
+## 6 · Klosterbrunn
+
+| Feld | Angabe |
+|---|---|
+| **Arbeitsplätze** | rund **1.400**, davon rund 850 von außen; fast alle in wenigen großen Häusern |
+| **Öffentliche Arbeitgeber** | Krankenhaus rund 650 (Themenband Gesundheitsversorgung), Stadtverwaltung rund 280 (Organisationsband Stadtverwaltung), Rettungswache rund 125 (Organisationsband Rettungsdienst), Pflegeheim rund 70, Isla-Hochschule rund 40 |
+| **Kur** | Kurhotel, Kurhaus, Badehaus und Trinkhalle mit rund 120 Beschäftigten |
+| **Kloster** | rund 60 Mönche und rund 30 weltliche Kräfte in Laden, Brauerei, Klosterstube und Gästehaus |
+| **Läden und Handwerk** | Apotheke, Blumen, Café, Friedhofsgärtnerei und Steinmetz mit rund 30 |
+| **Einzelheiten und Adressen** | Viertelband Nordwest, Kapitel 9 und 10 |
+
+**Das Kloster als Betrieb.** Was die Mönche herstellen, kauft das ganze Tal. In der **Klosterbrauerei** an der Südmauer braut Bruder Dominic (48) Quellbock und Fionnáns Halbgefrorenes mit dem Wasser der Quelle, samstags mit Führungen; das Bier fließt in den Wirtshäusern der Stadt, vom Dónalsplatz bis zur Salzbrücke. Im **Klosterladen** verkauft Bruder Gregory (62) Bücher, Kräuter, Tees, Honig, Likör und Kerzen, am Morgen nach der Christnacht den ersten Quellbock, und die Schlange reicht bis auf die Islastraße. In der **Klosterstube** kocht Rosemary Lennox (64) jeden Mittag Suppe und Brot für alle, die kommen. Die Gemeinschaft selbst steht im Bauwerksbuch Kloster und im Themenband Kirchen und Glaube.
+
+**Die Kur.** Das **Kurhotel** mit den Kuppelhauben führt Direktorin Amber Prescott (45), mit Ballsaal und Kurgästen, die Wochen bleiben; Kurhaus, Badehaus und Trinkhalle leitet die Kurdirektorin Mirren Hargreaves (Themenband Gesundheitsversorgung). Im Sommer fährt Roy Crabtree (66) mit dem **Pferdeomnibus** vom Nordtor zum Kurpark, im Advent mit Decken und Laternen.
+
+**Gegenüber dem Krankenhaus.** Die Läden leben von Besuchern, Pflegekräften und Studierenden: die **Apotheke am Park** von Hannah Sutherland und Kiana Saleh mit Notdienst im Wechsel, **Blumen Pendleton** (Kira Pendleton, 29) mit den Sträußen für die Besucher und den Adventskränzen für die Stationen, und das **Café am Park** (Harriet Moorhouse, 34), das um sieben öffnet, weil dann der Nachtdienst endet.
+
+**Am Friedhof.** Die **Friedhofsgärtnerei Radcliffe** (Neil Radcliffe, 51) legt im Advent auf jedes Grab, das sie pflegt, ein Tannengesteck; der **Steinmetz Haworth** (Toby Haworth, 33) haut Grabsteine aus dem Kalkstein des Tals und bessert die Fenstergewände der Cottages aus. In manchen Cottages arbeiten Ärzte mit eigener Praxis, Übersetzer und Lektorinnen der Hochschule; einige vermieten Ferienzimmer.
+
+**Wann offen, wann voll.** Der Tag läuft nach den Schichten des Krankenhauses, um sechs, um vierzehn und um zweiundzwanzig Uhr; dann ist die Linie 3 voll und im Café am Park kein Platz frei. Die Stadtverwaltung bringt um halb acht die Ategnatastraße in Gang. Die Kurgäste kommen heute vor allem im Advent, im Sommer zum Pferdeomnibus und zur Kurkapelle.
+
+**Was sich bewegt.** Kloster, Brauerei, Klosterstube, Steinmetz und Friedhofsgärtnerei sind seit Generationen da; das Café und der Blumenladen sind jünger, die Apotheke hat in zwanzig Jahren dreimal den Inhaber gewechselt.

@@ -400,7 +400,7 @@ Die **Wache Nordwest** liegt mitten in Klosterbrunn am Aubry-Ring; sie erreicht 
 
 ### Am Kurpark
 
-- **Kurhotel**; Direktorin **Amber Prescott**, 45, führt das Haus mit den Kuppelhauben gegenüber dem Nordtor des Parks, den Ballsaal und die Kurgäste, die Wochen bleiben; im Advent der Ball im großen Saal.
+- **Kurhotel**; Direktorin **Amber Prescott**, 45, führt das Haus mit den Kuppelhauben gegenüber dem Nordtor des Parks, den Ballsaal und die Kurgäste, die Wochen bleiben; im Advent der Ball im großen Saal. Kurhaus, Badehaus und Trinkhalle leitet die Kurdirektorin Mirren Hargreaves.
 - **Pferdeomnibus**; Kutscher **Roy Crabtree**, 66, fährt von Mai bis September mit seinen zwei Kaltblütern vom Nordtor zum Kurpark und im Advent mit Decken und Laternen; die Pferde stehen in einer Scheune am Fionnánring.
 
 ### Adressen
