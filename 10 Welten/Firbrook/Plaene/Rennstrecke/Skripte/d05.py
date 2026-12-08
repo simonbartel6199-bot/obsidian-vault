@@ -65,6 +65,7 @@ def sockel_og(ox,oy):
     lab(55*f,8*f,'Konferenz',6); sub(55*f,6*f,'3 Räume',5); iw(50*f,0.2,0.15,15*f); iw(50*f,5*f,10*f-0.2,0.15); iw(50*f,10*f,10*f-0.2,0.15)
     lab(5*f,24*f,'Spa',7); S.rect(1*f,8*f,8*f,12*f,'#9cc6d6',z=4); sub(5*f,14*f,'Pool',5); S.rect(1*f,30*f,8*f,4*f,'#c9a27a',z=4); sub(5*f,32*f,'Sauna',5)
     sub(30*f,-1.2,'Dachterrasse des Sockels ringsum',5)
+    lab(55*f,26*f,'Verwaltung',6); sub(55*f,24*f,'Hotel',5)   # 08.12.2026
 S.at(0,0); head(34,59.5,'Sockel · Erdgeschoss 0–5 m · 1 : 100'); sockel_eg(34,37)
 S.at(0,0); head(68,59.5,'Sockel · Obergeschoss 5–10 m · 1 : 100'); sockel_og(68,37)
 

@@ -648,6 +648,78 @@ Zum Hubschrauberlandeplatz (**40 × 40 m**, Aufsetzkreis Ø **20 m**) jenseits d
 
 *Plan: `Rennstrecke_Detail_05_Hotel.svg`: Ansicht zur Strecke **1 : 500**, Sockel Erd- und Obergeschoss **1 : 100**, Regelgeschoss des Schafts **1 : 50**, erste und zweite Staffel und Krone **1 : 100**. In den Grundrissen liegt Nordnordost rechts, die Vorfahrt (Westnordwest) oben, die Strecke (Ostsüdost) unten.*
 
+### Grundriss mit Koordinaten · Hotel *(Entwurf)*
+
+**Koordinaten in Metern.** x entlang der Längsachse vom Südsüdwestende des Sockels (**0**) bis zum Nordnordostende (**60**), y von der Streckenseite (Ostsüdost, **0**) bis zur Vorfahrt (Westnordwest, **36**); alle Geschosse in diesem System.
+
+| Baukörper | x | y | Höhe |
+|---|---|---|---|
+| Sockel | **0–60** | **0–36** | **0–10 m** |
+| Schaft | **10–50** | **6–30** | **10–48 m** |
+| erste Staffel | **13,5–46,5** | **8,5–27,5** | **48–57 m** |
+| zweite Staffel | **18–42** | **11,5–24,5** | **57–63 m** |
+| Krone, Lichtbänder | **23–37** | **14–22** | **63–66 m**, Mast bis **ca. 80 m** |
+
+**Mittelkern**, durch alle Geschosse, x **16–44**, y **16,1–19,9**:
+
+| Teil | x |
+|---|---|
+| Sicherheitstreppe 1 | **16,2–21,8** |
+| **vier** Gästeaufzüge, je **2,1 m** | **22,3–31,7** |
+| Lastenaufzug | **32,1–35,1** |
+| Feuerwehraufzug | **35,3–37,7** |
+| Sicherheitstreppe 2 | **38,2–43,8** |
+
+**Sockel, Erdgeschoss.**
+
+| Raum | x | y |
+|---|---|---|
+| Küche | **0–10** | **0–18** |
+| Bar | **0–10** | **18–36** |
+| Ballsaal-Foyer mit Treppe, Fensterband zur Strecke | **10–50** | **0–16** |
+| Lobby, über zwei Geschosse | **10–50** | **20–36** |
+| Rezeption | **22–38** | **32,5–34,1** |
+| Portal zur Vorfahrt | **26–34** | **36** |
+| Restaurant, zur Strecke | **50–60** | **0–36** |
+
+**Sockel, Obergeschoss.**
+
+| Raum | x | y |
+|---|---|---|
+| Spa; Pool bei y **8–20**, Sauna bei y **30–34** | **0–10** | **0–36** |
+| Ballsaal für **400** | **10–42** | **0–15** |
+| Anrichte des Ballsaals | **42–50** | **0–15** |
+| Konferenz 1 und 2, zusammenlegbar | **50–60** | **0–10** |
+| Büro der Glenhaven Ring GmbH | **50–60** | **10–15** |
+| Verwaltung des Hotels: Direktor, Buchhaltung, Personal | **50–60** | **15–36** |
+| Luftraum der Lobby, mit Galerie | **16–44** | **21–34** |
+
+Die Dachterrasse läuft ringsum auf dem Sockel, außerhalb des Schafts.
+
+**Schaft, Regelgeschoss 10–48 m.** Zimmer **5,7 × 8 m**, das Bad am Flur. Die Zimmernummer im Haus ist Geschoss und Zimmer, etwa 507.
+
+| Zimmer | x | y |
+|---|---|---|
+| 1–7, zur Strecke, ab Südsüdwest | **10 + 5,7 · (n − 1)** bis **10 + 5,7 · n** | **6,35–14,35** |
+| 8–14, zur Vorfahrt, ab Südsüdwest | wie 1–7 | **21,65–29,65** |
+| 15, Stirnseite Südsüdwest | **10,35–16** | **14,35–21,65** |
+| 16, Stirnseite Nordnordost | **44–49,65** | **14,35–21,65** |
+| Flur, ringsum um den Kern | **16–44** | **14,35–21,65** |
+
+**Erste Staffel, Suiten 48–57 m.** Je **drei** Suiten zur Strecke (1–3) und zur Vorfahrt (4–6), jede **11 m** breit:
+
+| Suiten | x | y |
+|---|---|---|
+| 1 / 4 | **13,5–24,5** | **8,7–15,9** / **20,2–27,3** |
+| 2 / 5 | **24,5–35,5** | wie oben |
+| 3 / 6 | **35,5–46,5** | wie oben |
+
+In der Staffel fahren zwei Gästeaufzüge und der Feuerwehraufzug weiter. Terrassen auf dem Rücksprung: **3,5 m** an den Stirnseiten, **2,5 m** an den Langseiten.
+
+**Zweite Staffel 57–63 m.** Restaurant auf **57 m**, Bar auf **60 m**, ringsum verglast; Aufzüge und Treppe bei x **23–37**, y **17–19**.
+
+**Krone 63–66 m.** Die Aussichtsplattform läuft um die Krone auf dem Dach der zweiten Staffel.
+
 **Der Bau.** Ein Hochhaus der späten 1930er, gestuft wie ein Leuchtturm: Sockel **60 × 36 m** und **10 m**, darüber der Schaft **40 × 24 m** mit **zwölf** Geschossen bis **48 m**, die erste Staffel **33 × 19 m** bis **57 m**, die zweite Staffel **24 × 13 m** bis **63 m**, die Krone bis **66 m** und der Mast bis **ca. 80 m**. Am Schaft laufen kannelierte Lisenen in Elfenbein alle **4 m** über die ganze Höhe, dazwischen die dunkelgrünen Fenster in Stahlrahmen; jede Staffel schließt mit einem Zickzackfries und Sonnenstrahlen aus vergoldetem Kunststein. Abends leuchten die Krone in gestuften Lichtbändern und der Mast mit der Messingkugel und dem roten Flugwarnlicht; man sieht sie von der ganzen Strecke.
 
 **Vorfahrt und Portal.** Die Stichstraße endet in der Vorfahrt aus Granitpflaster, **50 × 30 m**, mit einem runden Beet und Fahnenmasten. Über dem Portal ein Vordach aus Messing und Glas, darauf in Messinglettern HOTEL LE PHARE; im Tal „der Phare“. Die Rampe zur Tiefgarage (**zwei** Ebenen) liegt seitlich an der Vorfahrt.
@@ -670,6 +742,7 @@ Zum Hubschrauberlandeplatz (**40 × 40 m**, Aufsetzkreis Ø **20 m**) jenseits d
 |---|---|
 | Ballsaal | für **400** Gäste, Spiegelwände, **drei** Kronleuchter aus gestuftem Glas, Parkett in Rauten |
 | Konferenz | **zwei** Räume, zusammenlegbar; der dritte ist das Büro der Glenhaven Ring GmbH |
+| Verwaltung des Hotels | Büro des Direktors, Buchhaltung und Personal *(Entwurf)* |
 | Spa | Pool mit Mosaik in Dunkelgrün und Gold, Sauna, Ruheraum mit Blick auf die Berge |
 | Luftraum | über der Lobby, mit Galerie |
 | Dachterrasse | ringsum auf dem Sockel, um den Schaft |
