@@ -713,6 +713,8 @@ Hepworth wohnt bei Redfern und lernt bei Metcalfe. Die Oldroyds und die Midgleys
 
 **Tracey Marlow (50), Bademeisterin im Badehaus** — führt die Gäste durch die Wannen und Becken unter der Flachkuppel und erklärt jedem, warum das Wasser aus dem Berg so warm ist. Ist es nicht, sagt sie dann, aber man glaubt es.
 
+**Bérénice Fitz-Néel (34), Eigentümerin des Kurhotels** — Architektin; hat das Haus mit dreißig von ihrer Großtante geerbt und den Betrieb Amber Prescott gelassen, weil sie lieber die Kuppelhauben restauriert. Steht öfter auf dem Gerüst als im Büro.
+
 **Amber Prescott (45), Direktorin des Kurhotels** — führt das Haus mit den Kuppelhauben gegenüber dem Nordtor des Parks, kennt die Stammgäste seit Jahrzehnten und gibt den Adventsball, zu dem die halbe Stadt kommt. Lässt Janet Townsend ihr Zimmer jedes Jahr frei halten, auch wenn andere mehr zahlen würden.
 
 **Al Arm (41), Techniker an der Luftrettungsstation** — betankt den Hubschrauber, wartet Winde und Hangar und ist nachts als Erster am Tor, wenn der Melder geht; über seinen Namen sagt er nur: „Ich bin der, der schon wach ist.“ Wohnt in einem Cottage am Fionnánring und hört den Hubschrauber, bevor der Alarm kommt.
@@ -761,7 +763,7 @@ Radcliffe, Haworth und Barker arbeiten am Friedhof, den Bentley verwaltet; Dento
 
 ---
 
-**Verteilung Klosterbrunn.** Je zehn Benannte in den fünf Teilgebieten: 50, davon 10 Inhaber aus Kapitel 9, Kenji Wolff aus dem Personenband Feuerwehr und 39 neu. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
+**Verteilung Klosterbrunn.** Je zehn Benannte in den fünf Teilgebieten, im Kurviertel mit der Eigentümerin des Kurhotels elf: 51, davon 10 Inhaber aus Kapitel 9, Kenji Wolff aus dem Personenband Feuerwehr und 40 neu. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
 
 ## Unterstadt
 

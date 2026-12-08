@@ -2542,7 +2542,7 @@ Ein Rundtempel von Ø **8 m** auf **drei** Stufen, mit **acht** ionischen Säule
 **Geschichte**
 - **1903–1906 · Das Grandhotel:** Hugues Fitz-Néel, Erbe des alten Hauses Néel, baut am Kurpark das größte der Kurhotels.
 - **1930er · Die Rennstrecke:** Das Hotel gibt Geld für die Strecke seiner Tochter Isabeau, und die Rennfahrer wohnen hier.
-- **Heute:** ganzjährig geöffnet, im Besitz der Familie Fitz-Néel, Eigentümerin Bérénice Fitz-Néel; Direktorin ist Amber Prescott. Ballsaal für rund **300**.
+- **Heute:** ganzjährig geöffnet, im Besitz der Familie Fitz-Néel, Eigentümerin Bérénice Fitz-Néel (34), Architektin, die selbst an den Kuppelhauben restauriert; Direktorin ist Amber Prescott. Ballsaal für rund **300**.
 
 **Lage und Grundriss.** Ein Grundstück von **120 × 60 m**. Der Hauptbau kehrt seine Langseite nach Süden zum Park, im Norden umfassen **zwei** Flügel die Vorfahrt.
 

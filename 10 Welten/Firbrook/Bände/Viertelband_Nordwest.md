@@ -400,7 +400,7 @@ Die **Wache Nordwest** liegt mitten in Klosterbrunn am Aubry-Ring; sie erreicht 
 
 ### Am Kurpark
 
-- **Kurhotel**; Direktorin **Amber Prescott**, 45, führt das Haus mit den Kuppelhauben gegenüber dem Nordtor des Parks, den Ballsaal und die Kurgäste, die Wochen bleiben; im Advent der Ball im großen Saal. Kurhaus, Badehaus und Trinkhalle leitet die Kurdirektorin Mirren Hargreaves.
+- **Kurhotel**, im Besitz der Familie Fitz-Néel, Eigentümerin **Bérénice Fitz-Néel**, 34, Architektin; Direktorin **Amber Prescott**, 45, führt das Haus mit den Kuppelhauben gegenüber dem Nordtor des Parks, den Ballsaal und die Kurgäste, die Wochen bleiben; im Advent der Ball im großen Saal. Kurhaus, Badehaus und Trinkhalle leitet die Kurdirektorin Mirren Hargreaves.
 - **Pferdeomnibus**; Kutscher **Roy Crabtree**, 66, fährt von Mai bis September mit seinen zwei Kaltblütern vom Nordtor zum Kurpark und im Advent mit Decken und Laternen; die Pferde stehen in einer Scheune am Fionnánring.
 
 ### Adressen
@@ -577,6 +577,7 @@ Die Menschen von Klosterbrunn stehen im **Buch der Menschen Firbrooks**, Abschni
 | Kurviertel | Terence Pickering (63), Kapellmeister des Kurorchesters |
 | Kurviertel | Gary Langley (54), Gärtner im Kurpark |
 | Kurviertel | Tracey Marlow (50), Bademeisterin im Badehaus |
+| Kurviertel | Bérénice Fitz-Néel (34), Eigentümerin des Kurhotels |
 | Kurviertel | Amber Prescott (45), Direktorin des Kurhotels |
 | Kurviertel | Al Arm (41), Techniker an der Luftrettungsstation |
 | Kurviertel | Pippa Worthington (37), Pilotin des Rettungshubschraubers |

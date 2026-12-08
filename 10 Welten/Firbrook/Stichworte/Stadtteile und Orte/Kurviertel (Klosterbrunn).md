@@ -25,5 +25,6 @@ Vor dem Westrand das Kurviertel mit Kurpark, Kuranlage und Kurhotel.
   - [[Viertelband_Nordwest#13 · Menschen]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Kurviertel]]
+  - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#1 · Siedlungen]]
