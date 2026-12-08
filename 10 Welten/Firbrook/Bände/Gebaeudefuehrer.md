@@ -1419,7 +1419,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 
 **Adresse:** Bahnhofsplatz 4
 
-*Lageplan: Stadtplan, Ausschnitt Bahnhofsplatz · 3D-Modell: Artefakt „Grand Hôtel de la Gare“*
+*Lageplan: Stadtplan, Ausschnitt Bahnhofsplatz*
 
 **Geschichte**
 - **1899–1902 · Das Hotel am neuen Bahnhof:** Gleichzeitig mit dem Kopfbahnhof entsteht an der Nordseite des Bahnhofsplatzes ein Grandhotel für die Kurgäste, die nun mit dem Zug kommen. Bauherr ist der Hotelier Théophile Guillot, Architektin Ségolène Lombardi.
@@ -2285,7 +2285,7 @@ Adresse: Islastraße 1.
 
 *Baujahre 1834 (Badegarten), 1894–1898 (Park) · Kurpark der Belle Époque, vorne regelmäßig, hinten frei wie eine Landschaft · Klosterbrunn, vor dem Westrand der Stadt, ca. x 9.700–9.875 · y 9.480–9.740 · Kurstraße 2*
 
-*Lageplan: `Lageplan_Kurpark.svg`, Erzeugungsskript im Anhang „Grafikquellen“ · 3D-Modell: Artefakt „Kuranlage im Kurpark“*
+*Lageplan: `Lageplan_Kurpark.svg`, Erzeugungsskript im Anhang „Grafikquellen“*
 
 **Lage mit Koordinaten.** Nach dem Lageplan, in Metern: x nach Osten von der Westkante des Parks (**0**), y nach Süden von der Nordkante (**0**).
 
@@ -2360,7 +2360,7 @@ Innen Notenpulte aus Gusseisen und eine Holzdecke in Blau mit goldenen Sternen.
 
 **Adresse:** Kurstraße 3
 
-*Lageplan: `Lageplan_Kurpark.svg`, Erzeugungsskript im Anhang „Grafikquellen“ · 3D-Modell: Artefakt „Kuranlage im Kurpark“*
+*Lageplan: `Lageplan_Kurpark.svg`, Erzeugungsskript im Anhang „Grafikquellen“*
 
 **Geschichte**
 - **1834 · Das Badehaus:** Der Badearzt Osian Lovel baut am Fuß des Hangs das erste Badehaus mit Wannen, Trinkhalle und Garten. Eine Leitung bringt das Wasser von der Quelle herab, und die Stadt wird Kurort.
@@ -2537,7 +2537,7 @@ Ein Rundtempel von Ø **8 m** auf **drei** Stufen, mit **acht** ionischen Säule
 
 **Adresse:** Kurstraße 1
 
-*Lageplan: `Lageplan_Kurpark.svg`, Erzeugungsskript im Anhang „Grafikquellen“ · 3D-Modell: Artefakt „Kurhotel am Kurpark“*
+*Lageplan: `Lageplan_Kurpark.svg`, Erzeugungsskript im Anhang „Grafikquellen“*
 
 **Geschichte**
 - **1903–1906 · Das Grandhotel:** Hugues Fitz-Néel, Erbe des alten Hauses Néel, baut am Kurpark das größte der Kurhotels.

@@ -47,7 +47,7 @@ S.rect(27.6,Y(1079.6),3.5,13,C['stein'],a=0.6,lw=0.4,z=2); S.txt(29.35,Y(1086),'
 S.rect(27.6,Y(1084.6)-0.3,1.0,0.3,C['holzd'],z=4); S.txt(29.0,Y(1084.6)-0.8,'Empore 5 m',5)
 # innere Mauer mit Wehrgang auf der Kernburgseite
 S.rect(10.05,Y(1081.5),2.5,11,C['wand'],z=3); S.txt(11.3,Y(1086.5),'innere\nMauer',5,C['papier'])
-S.rect(8.25,Y(1090.9)-0.2,1.8,0.2,C['holz'],z=4); S.txt(8.0,Y(1090.9)+0.7,'Wehrgang 1.090,9',5)
+S.rect(8.25,Y(1090.1)-0.2,1.8,0.2,C['holz'],z=4); S.txt(8.0,Y(1090.1)+0.7,'Wehrgang 1.090,1',5)   # nach D21 und 3.3 (08.12.2026)
 # Gangboden
 P=[(0,1095.9),(1.0,1095.9),(3.25,1094.02),(13.0,1094.02),(18.75,1089.51),(19.95,1089.51),(26.2,1084.62),(27.6,1084.62)]
 S.line([(x,Y(z)) for x,z in P],c=C['holzd'],lw=1.6,z=6)
