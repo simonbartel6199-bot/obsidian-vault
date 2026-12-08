@@ -14,13 +14,13 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Heute: ganzjährig geöffnet, noch im Besitz der Familie; es führt Bérénice Fitz-Néel.
+Heute: ganzjährig geöffnet, im Besitz der Familie Fitz-Néel, Eigentümerin Bérénice Fitz-Néel; Direktorin ist Amber Prescott.
 
 ## Stichworte
-- Heute: ganzjährig geöffnet, noch im Besitz der Familie; es führt Bérénice Fitz-Néel.
+- Heute: ganzjährig geöffnet, im Besitz der Familie Fitz-Néel, Eigentümerin Bérénice Fitz-Néel; Direktorin ist Amber Prescott.
 
 ## Verbunden mit
-- 
+- [[Amber Prescott]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-60 · Kurhotel · A]]
