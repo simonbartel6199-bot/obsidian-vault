@@ -356,3 +356,20 @@ An allen 18 Posten zeigen die Lichtpaneele dieselben Signale; die Flaggen bleibe
 | **Notfallseelsorge** | Kreis von Diakon Barnabas Maguire | Kommt auf Anforderung an die Strecke. |
 | **Fachleute** | über das Krankenhaus | Gespräche, wenn es nicht vergeht. Die Gesellschaft zahlt, auch für die Ehrenamtlichen. |
 | **Pause und Versorgung** | Abschnittsleiter, Clubhaus | Ablösung an heißen und kalten Tagen; Essen und Getränke bringt das Clubhaus an die Posten. Wer aussetzen will, setzt aus. |
+
+---
+
+## 11 · Kultur und Traditionen *(Entwurf)*
+
+> **Zuschnitt.** Am Ring treffen sich Gesellschaft, Club und Dorf. Die meisten Bräuche kommen aus dem Club und von den Posten aus Glenhaven.
+
+| Brauch | Wann | Wie |
+|---|---|---|
+| **Die Ehrenrunde** | beim historischen Rennen | Brynn Duval fährt Isabeaus Siegerwagen, die Bergungsfahrzeuge von 1972 fahren vorneweg. Die Posten stehen dabei an der Strecke und winken. |
+| **Die erste Flagge** | erster Einsatz nach dem Lehrgang | Wer allein an der Flagge besteht, bekommt am Abend vom Abschnittsleiter einen Anstecker in Form der gelben Flagge. |
+| **Der Eintopf** | Sonntagabend nach dem Rennen | Im Clubhaus essen Posten, Rennleitung und die Leute der Gesellschaft an einem Tisch. Die Abschnittsleiter sagen ein paar Worte zum Wochenende. |
+| **Das Abwinken der Saison** | letztes Rennen im Herbst | Die Fahne von 1934 kommt aus dem Zielturm, und Jenna Maddox winkt damit die letzte Runde des Jahres ab. |
+| **Das Eisrennen** | Winter | Die Startnummer 1 bekommt der Titelverteidiger. |
+| **Die Weihnachtsfeier** | nach dem letzten Markttag | Die Gesellschaft feiert in der Abnahmehalle, wenn die Buden zu sind. Die Ehrenamtlichen des Clubs sind eingeladen. |
+| **Die Dankesfeier** | im November | Der Club ehrt im Saal des Clubhauses die Posten für 10, 25 und 40 Jahre. |
+| **Du** | immer | An der Strecke duzt man sich, auch mit der Geschäftsführerin. |
