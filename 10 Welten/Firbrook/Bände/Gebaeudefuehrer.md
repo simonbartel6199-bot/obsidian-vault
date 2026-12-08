@@ -2422,7 +2422,7 @@ Adresse: Islastraße 1.
 **Geschichte**
 - **1834 · Der Badegarten:** Der Badearzt Osian Lovel legt am Badehaus einen kleinen Garten an.
 - **1894–1898 · Der Park:** Für die neue Trinkhalle und das Kurhaus gestaltet Gärtnermeister Struan Kincaid den ganzen Park neu: vorne ein Parterre, in der Mitte die Lindenallee, hinten ein Landschaftsteil mit Teich.
-- **Heute:** frei zugänglich; im Sommer spielt jeden Sonntag eine Kapelle im Musikpavillon.
+- **Heute:** frei zugänglich; im Sommer spielt jeden Sonntag das Kurorchester im Musikpavillon.
 
 **Lage und Grundriss.** Ein Rechteck von **175 × 260 m** (**ca. 4,5 ha**), die Langseiten in Nord-Süd-Richtung. Im Süden steht das Kurhaus, im Westen die Trinkhalle mit Wandelhalle, im Osten das Badehaus (alle ST-59), **15 m** nördlich des Parks das Kurhotel (ST-60), dahinter die Kurstraße.
 

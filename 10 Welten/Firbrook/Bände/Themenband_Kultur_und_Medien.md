@@ -90,3 +90,21 @@ Das Lichtspielhaus ist das Kino des ganzen Tals. Die Leute aus Glenhaven, Neelvi
 **Islay Sonntag (51), Pächter** — pachtet das Haus seit 2014, hat Fassade und Schild restaurieren lassen und die Orgel wieder zum Klingen gebracht. Sitzt bei jeder Premiere in der letzten Reihe des Rangs, um zu hören, wo gelacht wird.
 
 **Lola Caron (33), Organistin im Lichtspielhaus** — lernte an der Musikschule Klavier und durfte 2014 als Schülerin als Erste auf der wieder spielbaren Kinoorgel üben; spielt jeden Monat zum Stummfilm und sieht sich den Film vorher nie an, sondern spielt, was sie auf der Leinwand sieht.
+
+---
+
+## 5 · Musik
+
+| Feld | Angabe |
+|---|---|
+| **Was dazugehört** | Kirchenmusik, Kurorchester, Musikschule (Kapitel 6), die Vereine der Musik, Ceilidh, Bands und Straßenmusik |
+| **Kurorchester** | Träger ist die Kurdirektion; Kapellmeister **Terence Pickering** (63); rund **10** Musikerinnen und Musiker in Teilzeit, die meisten unterrichten auch an der Musikschule |
+| **Kurkonzerte** | Mai bis September jeden Sonntag um 15 Uhr im Musikpavillon, bei Regen in der Wandelhalle; im Winter einmal im Monat im Kurhaus; im Advent spielt es zum Ball im Kurhotel |
+| **Kirchenmusik** | Kathedrale und Kloster (Themenband Kirchen und Glaube, Bauwerksbücher); sie tragen die meisten Konzerte im Tal |
+| **Vereine** | Firbrook Pipe Band, Blaskapelle Neelville, Kirchenchöre der Unterstadt und von Neelville (Buch der kleinen Vereine) |
+| **Konzerte** | rund **250** im Jahr ohne die Arena, davon gut die Hälfte in Kathedrale und Kloster; Besucher stehen in Kapitel 3 |
+| **Ohne Bühne** | Ceilidh im Saal der Stadtpfeifer; Bands im Proberaum des Jugendzentrums; Straßenmusik auf der Ringbrücke und im Advent am Hauptplatz |
+
+Firbrook ist eine Stadt, in der man Musik eher hört als besucht. Zur vollen Stunde spielt das Glockenspiel, sonntags im Sommer das Kurorchester im Park, und dienstags hört der Dónalsplatz der Orgel beim Üben zu. Die großen Konzerte gehören den Kirchen und der Arena. Das Kurorchester spielt seit 1834 für die Gäste, und seit auch die Leute aus der Stadt im Pavillon sitzen, spielt es für beide.
+
+Wer ein Instrument lernt, lernt es an der Musikschule. Wer danach weiterspielen will, findet im Tal fast immer jemanden: Die Pipe Band marschiert auf der Festwiese, die Blaskapelle spielt auf dem Anger, die Chöre singen in ihren Kirchen, und die Jugendlichen spielen im Proberaum gegenüber den Schulen.

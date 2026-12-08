@@ -109,7 +109,7 @@ Kreuzgang und Gärten sieht man nur mit Führung, weil die Mönche dort leben. V
 | Feld | Angabe |
 |---|---|
 | **Was man sieht** | Kurpark mit Allee, Teich und Pavillon; Badehaus von 1834, Trinkhalle mit Wandelhalle und Kurhaus aus der Belle Époque; das Brunnenhaus über der Quelle; gegenüber das Kurhotel |
-| **Angebot** | Trinkkuren und Bäder mit dem Wasser der heiligen Quelle, Konzerte im Kurhaus, sonntags die Kurkapelle im Pavillon |
+| **Angebot** | Trinkkuren und Bäder mit dem Wasser der heiligen Quelle, Konzerte im Kurhaus, sonntags das Kurorchester im Pavillon |
 | **Eintritt** | Park und Wandelhalle frei; ein Glas aus der Quelle in der Trinkhalle frei mit Gästekarte; Bad ab **12 €** |
 | **Kurgäste** | rund **25.000** im Jahr, die meisten zwei bis drei Wochen; rund **150.000** Übernachtungen |
 | **Träger** | die Stadt, Kurdirektion unter Mirren Hargreaves (Themenband Gesundheitsversorgung, Kapitel 8); das Kurhotel unter Amber Prescott |

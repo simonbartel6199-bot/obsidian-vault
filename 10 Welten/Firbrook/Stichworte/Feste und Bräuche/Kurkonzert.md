@@ -32,6 +32,8 @@ Kurkonzert im Musikpavillon
   - [[Terminregister#Aus Themenband Gesundheitsversorgung · 2026-12-07]]
 - [[Themenband_Gesundheitsversorgung]]
   - [[Themenband_Gesundheitsversorgung#8 · Die Kur an der Quelle]]
+- [[Themenband_Kultur_und_Medien]]
+  - [[Themenband_Kultur_und_Medien#5 · Musik]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#Die Treffpunkte]]
   - [[Viertelband_Nordwest#Am Wochenende]]

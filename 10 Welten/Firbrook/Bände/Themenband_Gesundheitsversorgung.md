@@ -234,7 +234,7 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 
 **Wie sie mit der Versorgung zusammenhängt.** Die Kur ist kein Krankenhaus, aber ein Teil der Gesundheit im Tal: Die Physiotherapeutinnen aus Krankenhaus und Praxen behandeln auch Kurgäste, und wer im Kurhotel krank wird, kommt ins Krankenhaus.
 
-**Über das Jahr.** Im Sommer fährt der Pferdeomnibus zum Kurpark, sonntags spielt die Kurkapelle; im Winter kommen die Wintergäste dazu. Rund **25.000** Kurgäste kommen im Jahr; der Gästebeitrag beträgt 3,00 € je Nacht (Themenband Sehenswürdigkeiten und Tourismus, Kapitel 6).
+**Über das Jahr.** Im Sommer fährt der Pferdeomnibus zum Kurpark, sonntags spielt das Kurorchester; im Winter kommen die Wintergäste dazu. Rund **25.000** Kurgäste kommen im Jahr; der Gästebeitrag beträgt 3,00 € je Nacht (Themenband Sehenswürdigkeiten und Tourismus, Kapitel 6).
 
 ## 9 · Rettungsdienst, Luftrettung und Bergwacht
 
