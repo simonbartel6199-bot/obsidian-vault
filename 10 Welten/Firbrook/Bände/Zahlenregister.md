@@ -139,6 +139,8 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Kurgäste / Übernachtungen der Kurgäste | rund 25.000 / 150.000 | im Jahr | TB ST 6 |
 | Fahrgäste Seilbahn | rund 350.000 | im Jahr | TB ST 7, OB Bergbahnen |
 | Skipass Tageskarte | 38 / Kinder 19 | € | TB ST 7, TB Nahverkehr |
+| Fahrgäste Dampfzug | rund 12.000 | im Jahr | TB ST 9 |
+| Gäste mit Anreise per Bahn | rund ein Drittel (Advent fast die Hälfte), rund 100.000 | im Jahr | TB ST 9 |
 | Zuschauer Ring: große Serien / Rennen des Clubs / Besucher im Jahr | rund 45.000 / 8.000 / 400.000 | je Wochenende bzw. im Jahr | TB ST 8, GF ST-44 |
 | Eintritt Ring Club: Tageskarte / Tribüne; Führung; Eisbahn | 25 / 40; 12 (Gästekarte 10); 5 | € | TB ST 8 |
 | Einzelfahrt, 90 Minuten | 2,00 | € | TB NV 8 |

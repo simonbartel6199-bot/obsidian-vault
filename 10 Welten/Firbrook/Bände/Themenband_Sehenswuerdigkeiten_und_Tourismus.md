@@ -155,3 +155,18 @@ Der Ring liegt draußen auf den Wiesen vor Glenhaven, und an den Wochenenden der
 **Führung.** Außerhalb der Rennen führt die Gesellschaft durch die Anlage: in eine Box und auf den Balkon des Zielturms, wo die Fahne von 1934 hängt, und zur Startbrücke mit den Lichtpaneelen. Die Führung dauert anderthalb Stunden und endet im Clubhaus.
 
 **Im Winter.** Auf der Eisbahn im Innenfeld laufen tagsüber die Familien Schlittschuh. Im Advent wird die Abnahmehalle zur Markthalle des zweiten Weihnachtsmarkts im Tal, mit Blick auf die verschneite Strecke.
+
+---
+
+## 9 · Mit der Bahn ins Tal
+
+| Feld | Angabe |
+|---|---|
+| **Anreise** | stündlich mit dem RE aus der nächsten großen Stadt in rund 40 Minuten; rund **ein Drittel** der Gäste kommt mit der Bahn, im Advent fast die Hälfte |
+| **Bahnhof** | Kopfbahnhof am Südrand der Stadt mit Kuppelhalle, Reisezentrum und Lokschuppen; vom Bahnhofsplatz fahren Straßenbahn und Busse in alle Viertel, mit der Gästekarte kostenlos |
+| **Dampfzug** | Lok 24 001 von 1926 mit 5 Wagen, 200 Plätze; Stadt – Bahnschleife – Neelville in rund 20 Minuten; im Sommer sonntags, im Advent an allen Wochenenden und am Nikolaustag; hin und zurück 12 €, Kinder 6 €; rund **12.000** Fahrgäste im Jahr |
+| **Träger** | Strecke im Tal bei der Stadt; der Dampfzug gehört der Stadt und wird von den Eisenbahnfreunden Firbrook gefahren (Themenband Nahverkehr, Buch der kleinen Vereine) |
+
+Wer mit dem Zug kommt, sieht das Tal zuerst von oben. Hinter dem Talrand senkt sich die Strecke ins Vorland, die Burg kommt in Sicht, dann die Türme der Kathedrale, und zuletzt fährt der Zug unter die Kuppelhalle. Vor dem Bahnhof warten die Straßenbahn und die Busse. Die Gästekarte gilt vom ersten Tag an.
+
+**Der Dampfzug.** Im Sommer sonntags und im Advent an jedem Wochenende steht an Gleis 4 der tannengrüne Zug unter Dampf. Er fährt über die Bahnschleife hinaus nach Neelville, wo die Lok am Haltepunkt umsetzt, und mit dem Tender voraus zurück. Am Bahnhof wird sie auf der Drehscheibe vor dem Lokschuppen gewendet, und die Kinder stehen am Zaun und sehen zu. Am Nikolaustag fährt der Nikolaus mit und verteilt in jedem Wagen Äpfel und Nüsse.

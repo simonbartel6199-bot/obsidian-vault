@@ -240,7 +240,7 @@ Die Talent 2 fahren in Tannengrün mit Fensterband in Elfenbein und Goldstreifen
 | **Fahrten** | zwei Hin- und Rückfahrten am Tag |
 | **Geschichte** | **1927** neu ins Tal; zog über vierzig Jahre die Personenzüge. **1967**, bei der Elektrifizierung, sollte sie verkauft werden; die Leute vom Schuppen gaben sie nicht her, und die Stadt behielt sie mit den alten Wagen, offiziell als „Reserve bei Schnee“. Im selben Jahr gründeten die Leute vom Schuppen die Eisenbahnfreunde. Sie ist nie weg gewesen. |
 
-In Neelville setzt die Lok über ein Umsetzgleis am Haltepunkt um und fährt mit dem Tender voraus zurück. In der Stadt wird sie auf der **Drehscheibe** am **Lokschuppen** am Bahnhof gewendet; dort steht der ganze Zug das ganze Jahr (Gebäudeführer ST-61). Im Advent fährt der Zug mit Tannengrün an den Wagen, Sternen in den Fenstern und Glühwein im Gepäckwagen; am Nikolaustag fährt der Nikolaus mit.
+In Neelville setzt die Lok über ein Umsetzgleis am Haltepunkt um und fährt mit dem Tender voraus zurück. In der Stadt wird sie auf der **Drehscheibe** am **Lokschuppen** am Bahnhof gewendet; dort steht der ganze Zug das ganze Jahr (Gebäudeführer ST-61). Im Advent fährt der Zug mit Tannengrün an den Wagen, Sternen in den Fenstern und Glühwein im Gepäckwagen; am Nikolaustag fährt der Nikolaus mit und verteilt Äpfel und Nüsse. Fahrgäste und Anreise der Gäste mit der Bahn: Themenband Sehenswürdigkeiten und Tourismus, Kapitel 9.
 
 **Die Dampfmannschaft.** Die Mannschaft der Eisenbahnfreunde: zwei Mannschaften aus Lokführer und Heizer, dazu Reserve, alle im Ehrenamt. Wer beruflich bei den Verkehrsbetrieben fährt, wird an den Fahrtagen freigestellt.
 
