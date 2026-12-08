@@ -89,11 +89,11 @@ Alles ist hell: cremeweiß und elfenbein, mit dunkelgrünen Fenstern, Messing, C
 
 | Bau | Lage | Maß |
 |---|---|---|
-| Boxengebäude A | westlich der Start-Ziel-Geraden an der Boxengasse | **280 × 15 m**, **40** Boxen, mit dem Zielturm **294 m**; Box 11 neben dem Zielturm *(Entwurf)* für Safety Cars und Medical Car der Glenhaven Ring GmbH |
+| Boxengebäude A | westlich der Start-Ziel-Geraden an der Boxengasse | **280 × 15 m**, **40** Boxen, mit dem Zielturm **294 m**; Box 11 neben dem Zielturm für Safety Cars und Medical Car der Glenhaven Ring GmbH |
 | Rennleitung mit Zielturm | in der Reihe der Boxen nach Box 11 | Unterbau **14 × 18 m** bis **14 m**, Staffeln bis **33 m**, Uhr Ø **6,4 m** |
 | Boxengasse | zwischen Boxenmauer und Boxen | **ca. 400 m** lang, **12 m** breit |
 | Haupttribüne E | östlich gegenüber den Boxen | **300 × 26 m**, **12.000** Plätze, Dach **18 m** |
-| Tribünen F, J und K | an Kurve 13, Kurve 1/2 und am Busstop | **150 × 22**, **ca. 133 × 25** *(Entwurf)* und **ca. 128 × 22 m**, zusammen **17.000** Plätze |
+| Tribünen F, J und K | an Kurve 13, Kurve 1/2 und am Busstop | **150 × 22**, **ca. 133 × 25** und **ca. 128 × 22 m**, zusammen **17.000** Plätze |
 | Zuschauerhang L | an den S-Kurven und an Kurve 5 | **ca. 3,5 ha**, **16.000** Stehplätze |
 | Eingangstor H | am Nordrand an der Zufahrt | **30 × 30 m**, Pylonen **18 m** |
 | Clubhaus G | am Eingang | **61 × 40 m**, **9 m** |
@@ -138,7 +138,7 @@ Alles ist hell: cremeweiß und elfenbein, mit dunkelgrünen Fenstern, Messing, C
 
 *Plan: `Rennstrecke_Detail_06_Strecke.svg`: Rundenplan **1 : 5000** aus der Karte (Norden oben) mit Kurven, Posten, Brücken, Bögen, Tunneln, Bergestationen, Lager, Eisbahn und Sanitärhäusern; dazu die Regelbauten: Streckenposten **1 : 50**, Bogen und Tunnelportal als Ansicht **1 : 100**, Bergestation und Lager W **1 : 200**, Sanitärhaus **1 : 100**, Auslauf einer Kurve **1 : 200**.*
 
-### Lage auf der Runde *(Entwurf)*
+### Lage auf der Runde
 
 Mitte in Koordinaten der Gesamtkarte (Meter, x nach Osten, y nach Süden).
 
@@ -231,7 +231,7 @@ Mitte in Koordinaten der Gesamtkarte (Meter, x nach Osten, y nach Süden).
 
 *Plan: `Rennstrecke_Detail_01_Start_Ziel.svg`: Übersicht **1 : 500** aus der Karte, Querschnitt Boxen–Strecke–Haupttribüne **1 : 200**, Regelachse der Boxen (Boxen 20 und 21) und Rennleitung mit Zielturm in allen Ebenen **1 : 50**. In allen Feldern liegt die Start-Ziel-Gerade waagerecht, das Nordende mit Box 1 links, die Strecke oben, das Fahrerlager unten.*
 
-### Grundriss mit Koordinaten · Start und Ziel *(Entwurf)*
+### Grundriss mit Koordinaten · Start und Ziel
 
 **Koordinaten in Metern.** x läuft entlang der Boxenreihe von der Nordwand von Box 1 (**0**) nach Südsüdost bis zur Südwand von Box 40 (**294**). y läuft quer dazu von der Rückwand der Boxen zum Fahrerlager (**0**) zur Strecke hin, ins Fahrerlager negativ.
 
@@ -314,8 +314,8 @@ Türen gehen vom Flur in jeden Raum; das Fensterband liegt an der Gassenseite be
 | Teil | Boxen | Nutzung |
 |---|---|---|
 | **Team-Einheiten** | je **zwei** Boxen: 1–2 bis 9–10 und 12–13 bis 38–39 | **19** Einheiten für die Teams |
-| **Box 11** | einzeln, nördlich am Turm | Box der Safety Cars und des Medical Car *(Entwurf)* |
-| **Box 40** | einzeln, vor der Ausfahrt | Technische Kommissare der Serie, Reifenlager des Reifenpartners, Lager der Streckensicherung *(Entwurf)* |
+| **Box 11** | einzeln, nördlich am Turm | Box der Safety Cars und des Medical Car |
+| **Box 40** | einzeln, vor der Ausfahrt | Technische Kommissare der Serie, Reifenlager des Reifenpartners, Lager der Streckensicherung |
 | **Treppenhäuser** | in Box 1, 21, 31 und 40, dazu im Turm | alle **ca. 70 m**; in diesen Boxen ist die Werkstatt **9 m** tief |
 
 **Erdgeschoss, 0–5,5 m · die Boxen.** Jede Box **7 × 15 m**, Höhe **5,5 m**.
@@ -354,7 +354,7 @@ Türen gehen vom Flur in jeden Raum; das Fensterband liegt an der Gassenseite be
 
 #### Rennleitung mit Zielturm B
 
-**Der Turm.** Am Fuß **14 × 18 m**; er tritt **3 m** über die Boxen ins Fahrerlager vor. Darüber zwei Staffeln und der Mast. Er ist das Wahrzeichen der Strecke: Von der Haupttribüne sieht man die große Uhr, darunter in rennroten Lettern mit Messingrand GLENHAVEN RING *(Entwurf)*.
+**Der Turm.** Am Fuß **14 × 18 m**; er tritt **3 m** über die Boxen ins Fahrerlager vor. Darüber zwei Staffeln und der Mast. Er ist das Wahrzeichen der Strecke: Von der Haupttribüne sieht man die große Uhr, darunter in rennroten Lettern mit Messingrand GLENHAVEN RING.
 
 | Abschnitt | Höhe | Maße | Inhalt |
 |---|---|---|---|
@@ -405,9 +405,9 @@ Türen gehen vom Flur in jeden Raum; das Fensterband liegt an der Gassenseite be
 
 **Zweite Staffel, 24–33 m · Uhrenstube.** Ein hoher Raum von **7 × 8 m** hinter dem Zifferblatt. In der Mitte das Uhrwerk in einem Gehäuse aus Stahl und Glas, die Welle führt zum Zeigerwerk; durch das Opalglas fällt das Licht gefiltert herein. Nur über die Wendeltreppe zu erreichen, für Führungen geöffnet.
 
-**Die Startbrücke.** Über der Linie, von einer Stütze hinter der Leitplanke an der Tribünenseite bis auf die Boxenmauer, **ca. 22 m** *(Entwurf)*, Unterkante **ca. 6 m**. Die Stützen sind gestufte Pylonen in Elfenbein mit Chromlinien und je einer Kugel aus Messing. Am Träger die LED-Anzeige als Startampel, die auch Grafiken zeigt, zum Beispiel die Startnummern der ersten Reihe oder die Flagge einer Serie; an beiden Stützen hängen Wiederholer.
+**Die Startbrücke.** Über der Linie, von einer Stütze hinter der Leitplanke an der Tribünenseite bis auf die Boxenmauer, **ca. 22 m**, Unterkante **ca. 6 m**. Die Stützen sind gestufte Pylonen in Elfenbein mit Chromlinien und je einer Kugel aus Messing. Am Träger die LED-Anzeige als Startampel, die auch Grafiken zeigt, zum Beispiel die Startnummern der ersten Reihe oder die Flagge einer Serie; an beiden Stützen hängen Wiederholer.
 
-**Die Boxengasse.** **12 m** breit, **ca. 400 m** lang. Von der Strecke trennt sie die Boxenmauer, **2 m** breit, cremeweiß verputzt, mit dem Fangzaun darüber; auf ihr der Posten MP0.5 und die Plätze der Zeitnehmer der Teams. Am Ende der Gasse die Boxenampel, die Startplätze von Safety Car und Medical Car während des Rennens *(Entwurf)* und der Bogen mit der digitalen Uhr.
+**Die Boxengasse.** **12 m** breit, **ca. 400 m** lang. Von der Strecke trennt sie die Boxenmauer, **2 m** breit, cremeweiß verputzt, mit dem Fangzaun darüber; auf ihr der Posten MP0.5 und die Plätze der Zeitnehmer der Teams. Am Ende der Gasse die Boxenampel, die Startplätze von Safety Car und Medical Car während des Rennens und der Bogen mit der digitalen Uhr.
 
 **Rettungswege.** Jede Box hat ihre Tore zu Gasse und Fahrerlager. Das Obergeschoss erreicht aus jedem Punkt über den Flur in höchstens **ca. 37 m** ein Treppenhaus, nach beiden Richtungen; die Terrasse hat die **vier** Treppenhäuser und den Turm. Im Turm führen Haupttreppe und Wendeltreppe getrennt nach unten, dazu die Türen zu den Boxen.
 
@@ -419,7 +419,7 @@ Türen gehen vom Flur in jeden Raum; das Fensterband liegt an der Gassenseite be
 
 *Plan: `Rennstrecke_Detail_03_Tribuenen.svg`: Haupttribüne E, Block 4 mit Halle **1 : 50** und Rangebene **1 : 100**, Halle unter Block 1 und 2 mit dem Museum **1 : 100**, Querschnitt der Haupttribüne **1 : 100**, Querschnitte der Tribünen F, J, K und des Zuschauerhangs L **1 : 200**. In den Grundrissen liegt die Strecke unten.*
 
-### Grundriss mit Koordinaten · Tribünen *(Entwurf)*
+### Grundriss mit Koordinaten · Tribünen
 
 **Haupttribüne E.** x entlang der Tribüne vom Nordende von Block 1 (**0**) bis zum Südende von Block 8 (**300**), y quer dazu von der Leitplanke (**0**) bis zur Rückwand (**25,7**). Block *k* liegt bei x **37,5 · (k − 1)** bis **37,5 · k**.
 
@@ -480,7 +480,7 @@ Am Zuschauerhang steht auf jeder sechsten Terrasse ein Wellenbrecher, alle **ca.
 | K | am Busstop | **5.000** | **23** | ohne |
 | L Zuschauerhang | an den S-Kurven und an Kurve 5 | **16.000** Stehplätze | Rasenterrassen | ohne |
 
-**Die Ränge, für alle Tribünen gleich.** Reihen von **0,8 m**, jede **0,4 m** höher als die vordere, die erste auf **1,2–1,5 m** über der Strecke; Sitze von **0,55 m** aus dunkelgrün lackiertem Holz auf Stahl, Treppengänge alle **25 m**. Vorn ein Umgang von **2,5 m** hinter der Leitplanke mit Fangzaun, hinten ein Umgang von **4 m** an der Rückwand, an F, J und K von **1,5 m** *(Entwurf)*. Geländer schwarz mit Sonnenstrahlen, Handläufe aus Chrom.
+**Die Ränge, für alle Tribünen gleich.** Reihen von **0,8 m**, jede **0,4 m** höher als die vordere, die erste auf **1,2–1,5 m** über der Strecke; Sitze von **0,55 m** aus dunkelgrün lackiertem Holz auf Stahl, Treppengänge alle **25 m**. Vorn ein Umgang von **2,5 m** hinter der Leitplanke mit Fangzaun, hinten ein Umgang von **4 m** an der Rückwand, an F, J und K von **1,5 m**. Geländer schwarz mit Sonnenstrahlen, Handläufe aus Chrom.
 
 #### Haupttribüne E
 
@@ -507,7 +507,7 @@ An der Kehre 13, **150 × 22 m**, **vier** Blöcke, **23** Reihen. Sie blickt au
 
 #### Tribünen J und K
 
-**J** an Kurve 1 und der Schikane, **ca. 133 × 25 m** *(Entwurf)*, **26** Reihen bis **11,2 m** *(Entwurf)*; man sitzt direkt über dem Bremspunkt und sieht, wie sich das Feld in der Schikane sortiert. **K** am Busstop, **ca. 128 × 22 m**, **23** Reihen bis **10,0 m** *(Entwurf)*. Beide ohne Dach; an der Rückwand gestufte Pylonen in Elfenbein mit Flaggenmasten aus Chrom, darunter Kiosk und WC.
+**J** an Kurve 1 und der Schikane, **ca. 133 × 25 m**, **26** Reihen bis **11,2 m**; man sitzt direkt über dem Bremspunkt und sieht, wie sich das Feld in der Schikane sortiert. **K** am Busstop, **ca. 128 × 22 m**, **23** Reihen bis **10,0 m**. Beide ohne Dach; an der Rückwand gestufte Pylonen in Elfenbein mit Flaggenmasten aus Chrom, darunter Kiosk und WC.
 
 #### Zuschauerhang L
 
@@ -525,7 +525,7 @@ Rasenterrassen im natürlichen Hang an den S-Kurven und an Kurve 5, **ca. 3,5 ha
 
 *Plan: `Rennstrecke_Detail_02_Eingang_Clubhaus.svg`: Übersicht **1 : 500** aus der Karte, Eingangstor H **1 : 50**, Clubhaus G Erdgeschoss und Obergeschoss **1 : 50**, Dach **1 : 100**. Die Längsachse des Clubhauses liegt waagerecht, Nordnordwest (zum Tor) links, Westsüdwest (Tribüne F und Strecke) unten.*
 
-### Grundriss mit Koordinaten · Eingang und Clubhaus *(Entwurf)*
+### Grundriss mit Koordinaten · Eingang und Clubhaus
 
 **Eingangstor H.** x in Gehrichtung von der Linie E (**0**) zur Strecke (**30**), y quer dazu vom Westrand (**0**) zum Ostrand (**30**).
 
@@ -560,7 +560,7 @@ Rasenterrassen im natürlichen Hang an den S-Kurven und an Kurve 5, **ca. 3,5 ha
 
 **Ankunft.** Die Linie E endet am Vorplatz vor dem Tor, daneben der Busparkplatz. Man geht nach Süden auf die beiden Pylonen zu; hinter dem Tor liegt rechts das Clubhaus, weiter rechts hinter den Bäumen die Rückseiten von Tribüne F und Haupttribüne.
 
-**Das Eingangstor H.** **30 × 30 m**. Zwei Pylonen von **6 × 6 m** und **18 m** Höhe, in Stufen wie eine Zikkurat, Putz in Elfenbein über einem Sockel aus Travertin, an den Kanten kannelierte Lisenen; oben je ein Flaggenmast aus Chrom mit Kugel aus Messing. Zwischen ihnen ein Durchgang von **18 m** unter einem Vordach aus Messing und Glas, **12 × 18 m**, **12 m** hoch; an seiner Stirn GLENHAVEN RING – CIRCUIT ISABEAU FITZ-NÉEL *(Entwurf)* in Messinglettern mit rennroter Leuchtschrift, darunter ein Gitter aus Sonnenstrahlen.
+**Das Eingangstor H.** **30 × 30 m**. Zwei Pylonen von **6 × 6 m** und **18 m** Höhe, in Stufen wie eine Zikkurat, Putz in Elfenbein über einem Sockel aus Travertin, an den Kanten kannelierte Lisenen; oben je ein Flaggenmast aus Chrom mit Kugel aus Messing. Zwischen ihnen ein Durchgang von **18 m** unter einem Vordach aus Messing und Glas, **12 × 18 m**, **12 m** hoch; an seiner Stirn GLENHAVEN RING – CIRCUIT ISABEAU FITZ-NÉEL in Messinglettern mit rennroter Leuchtschrift, darunter ein Gitter aus Sonnenstrahlen.
 
 | Teil | Ausführung |
 |---|---|
@@ -583,7 +583,7 @@ Rasenterrassen im natürlichen Hang an den S-Kurven und an Kurve 5, **ca. 3,5 ha
 | Clubraum | **ca. 14 × 20 m** | Bilder und Pokale der ersten Rennen in Vitrinen aus Nussbaum, ein Billardtisch, Spieltische; Fenster nach Westsüdwest |
 | Bar | **ca. 14 × 16 m** | Tresen mit Front aus Chrom und Platte aus schwarzem Marmor, Hocker mit grünem Leder, Spiegelwand mit Flaschenborden aus Messing |
 | Restaurant | **ca. 31 × 24 m**, **ca. 140** Plätze | rund verglast nach Südwesten; Sitzbänke aus grünem Leder, Tische mit Platten aus schwarzem Marmor, Stühle aus Stahlrohr; Boden Parkett in Fischgrät, an der Decke Leuchten aus Opalglas in Stufen; davor die Terrasse unter Markisen |
-| Küche | **ca. 17 × 16 m** | modern, mit Kühlräumen; Lieferung von Südsüdosten *(Entwurf)* |
+| Küche | **ca. 17 × 16 m** | modern, mit Kühlräumen; Lieferung von Südsüdosten |
 | WC, Garderobe, Lager | | modern; das Nebentreppenhaus mit Aufzug und Ausgang nach Westsüdwest |
 
 **Obergeschoss, 4,5–9 m.**
@@ -610,7 +610,7 @@ Rasenterrassen im natürlichen Hang an den S-Kurven und an Kurve 5, **ca. 3,5 ha
 
 *Plan: `Rennstrecke_Detail_04_Fahrerlager.svg`: Übersicht **1 : 1000** aus der Karte (Norden oben), eingerichteter Hospitality-Pavillon EG und OG **1 : 50**, leerer Pavillon, Fan-Pavillons, Abnahmehalle mit Parc fermé **1 : 100**, Sanitätszentrum **1 : 50**.*
 
-### Grundriss mit Koordinaten · Fahrerlager *(Entwurf)*
+### Grundriss mit Koordinaten · Fahrerlager
 
 **Lage im Fahrerlager**, Mitte in Koordinaten der Gesamtkarte (Meter, x nach Osten, y nach Süden):
 
@@ -713,7 +713,7 @@ Zum Hubschrauberlandeplatz (**40 × 40 m**, Aufsetzkreis Ø **20 m**) jenseits d
 
 *Plan: `Rennstrecke_Detail_05_Hotel.svg`: Ansicht zur Strecke **1 : 500**, Sockel Erd- und Obergeschoss **1 : 100**, Regelgeschoss des Schafts **1 : 50**, erste und zweite Staffel und Krone **1 : 100**. In den Grundrissen liegt Nordnordost rechts, die Vorfahrt (Westnordwest) oben, die Strecke (Ostsüdost) unten.*
 
-### Grundriss mit Koordinaten · Hotel *(Entwurf)*
+### Grundriss mit Koordinaten · Hotel
 
 **Koordinaten in Metern.** x entlang der Längsachse vom Südsüdwestende des Sockels (**0**) bis zum Nordnordostende (**60**), y von der Streckenseite (Ostsüdost, **0**) bis zur Vorfahrt (Westnordwest, **36**); alle Geschosse in diesem System.
 
@@ -807,7 +807,7 @@ In der Staffel fahren zwei Gästeaufzüge und der Feuerwehraufzug weiter. Terras
 |---|---|
 | Ballsaal | für **400** Gäste, Spiegelwände, **drei** Kronleuchter aus gestuftem Glas, Parkett in Rauten |
 | Konferenz | **zwei** Räume, zusammenlegbar; der dritte ist das Büro der Glenhaven Ring GmbH |
-| Verwaltung des Hotels | Büro des Direktors, Buchhaltung und Personal *(Entwurf)* |
+| Verwaltung des Hotels | Büro des Direktors, Buchhaltung und Personal |
 | Spa | Pool mit Mosaik in Dunkelgrün und Gold, Sauna, Ruheraum mit Blick auf die Berge |
 | Luftraum | über der Lobby, mit Galerie |
 | Dachterrasse | ringsum auf dem Sockel, um den Schaft |
