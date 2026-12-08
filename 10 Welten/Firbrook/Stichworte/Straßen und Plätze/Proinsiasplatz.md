@@ -41,3 +41,5 @@ der Kirchplatz vor der Kirche der Gärtner
   - [[Themenband_Kirchen_und_Glaube#Die Gärtnerkirche in Gartenfeld]]
 - [[Themenband_Kitas]]
   - [[Themenband_Kitas#4 · Die kirchlichen Kitas]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#3 · Gartenfeld]]

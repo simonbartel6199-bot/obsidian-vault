@@ -30,3 +30,5 @@ die Querstraße vom Bahnhofsplatz an der Ostseite zur Herluinstraße
   - [[Viertelband_Gartenfeld#Adressen]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#3 · Gartenfeld]]

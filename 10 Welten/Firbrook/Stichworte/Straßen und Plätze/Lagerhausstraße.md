@@ -26,3 +26,5 @@ die Gewerbestraße zwischen den Lagerhäusern
 - [[Viertelband_Gartenfeld]]
   - [[Viertelband_Gartenfeld#Die Straßen]]
   - [[Viertelband_Gartenfeld#Adressen]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#3 · Gartenfeld]]

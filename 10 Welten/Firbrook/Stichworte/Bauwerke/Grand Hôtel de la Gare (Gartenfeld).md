@@ -40,6 +40,8 @@ Baujahre 1899–1902 · neoflämische Renaissance des Bahnhofsviertels in ihrer 
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-63 · Grand Hôtel de la Gare · B]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#3 · Gartenfeld]]
 - [[Viertelband_Gartenfeld]]
   - [[Viertelband_Gartenfeld#Hotels und Pensionen]]
   - [[Viertelband_Gartenfeld#Adressen]]

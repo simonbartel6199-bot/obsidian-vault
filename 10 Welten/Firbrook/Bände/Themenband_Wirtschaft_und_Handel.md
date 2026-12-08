@@ -64,3 +64,30 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 **Wann offen, wann voll.** Die Bäcker öffnen um sechs. Bis neun fährt der Lieferverkehr aus den Lagerhäusern östlich des Bahnhofs in die Gassen, danach gehören die Straßen den Fußgängern. Die Läden der Hauptstraßen öffnen um neun, die in den Gassen oft erst um zehn, mit einer Stunde Mittagspause; samstags ist um 18 Uhr Schluss, sonntags zu. Im Advent haben fast alle auch sonntags bis zum Abend offen; nach dem 6. Januar machen einige zwei Wochen Ferien.
 
 **Was sich bewegt.** Ab und zu zieht an der Diviciacosstraße eine Filiale aus und eine andere ein; die Familienbetriebe in den Gassen bleiben, weil ihnen die Häuser meist selbst gehören. Morgens stellen die Cafés ihre Tische erst hinaus, wenn der letzte Lieferwagen durch ist, und die Fahrer bekommen dafür ihren Kaffee umsonst.
+
+---
+
+## 3 · Gartenfeld
+
+| Feld | Angabe |
+|---|---|
+| **Arbeitsplätze** | rund **2.400**, davon rund 700 von außen |
+| **Betriebe** | rund **300** Läden, Gasthäuser, Cafés und Werkstätten mit rund 900 Beschäftigten; rund **25** Betriebe im Gewerbe an der Bahn mit rund 300 |
+| **Hotels** | drei Hotels und rund zehn Pensionen mit zusammen rund 250 Beschäftigten |
+| **Weitere** | Verkehrsbetriebe am Bahnhof rund 150 (Themenband Nahverkehr); Praxen, Apotheken, Post und Bank rund 250; Büros rund 250 |
+| **Größter privater Betrieb** | die Christbaumschmuck-Manufaktur Halvorsen mit rund 60 Beschäftigten, im Herbst mehr |
+| **Einzelheiten und Adressen** | Viertelband Gartenfeld, Kapitel 9 und 10 |
+
+**Handel.** In Gartenfeld kauft man für die Woche ein. Im Bahnhof liegen der Laden für Zeitungen und Bücher von Marit Berg (ab 5 Uhr, zum ersten Zug) und das Bahnhofsrestaurant von Cameron Ferguson (bis zum letzten Zug). An der Herluinstraße steht der **Markt Lemieux** mit Käse und Wurst aus dem Tal, in zweiter Generation; an der Thibodeaustraße liefert der **Frischemarkt Yılmaz** mit dem Lastenrad bis ins Kanalviertel. Dazu kommen die **Eisdiele Costa** unter den Linden, Drogerie, Bank, Post und drei Apotheken. Gemüse kauft man in der **Gärtnerei MacLean**, die Finola MacLean in vierter Generation führt, Brot in der **Bäckerei Fontaine** am Proinsiasplatz.
+
+**Gewerbe an der Bahn.** Zwischen Güterbahnhof und Lagerhausstraße liegen Lagerhäuser mit Anschlussgleis, Speditionen und Werkstätten. Hier kommt an, was die Stadt braucht, und von hier geht es jeden Morgen in die Viertel.
+- **Spedition Lavoie**, Am Güterbahnhof 8: Hélène Lavoie (43) lädt die Waggons auf Lastwagen und auf die schmalen Elektrotransporter für die Gassen um.
+- **Christbaumschmuck-Manufaktur Halvorsen**, Lagerhausstraße 10: Imogen Halvorsen (55) führt sie in dritter Generation. Hier werden gläserne Engel, Nikoläuse, Vögel und Tiere des Tals von Hand geblasen und bemalt und in alle Welt verschickt; im Advent hat die Manufaktur ein Schaufenster in der Altstadt. Sie hält Anteile am Eishockeyverein (Vereinsbuch Eishockey).
+- **Zimmerei Moreau**, Am Güterbahnhof 22: Scott Moreau (45), Fachwerk und Dachstühle, auf ein Jahr ausgebucht.
+- **Radwerkstatt Jenkins**, Lagerhausstraße 4: Hagen Jenkins (29) baut die Lastenräder der Läden und gibt jedem einen Namen.
+
+**Gastgewerbe.** Das **Grand Hôtel de la Gare** mit rund 120 Zimmern, Café und Bar im Eckturm (ST-63), das **Hotel Lindenhof** und das **Hotel Portal** mit je rund 60 Zimmern, rund zehn Pensionen (Namen mit den Gassennamen), **The Crooked Lantern** mit Celia Woodward (35) als Vereinsheim des Fußballvereins, das **Café an der Gracht** und die **Kneipe Zum Kran** an den Kais. Gäste und Betten stehen im Themenband Sehenswürdigkeiten und Tourismus.
+
+**Wann offen, wann voll.** Das Viertel läuft im Takt des Bahnhofs: Zur vollen Stunde, wenn der RE kommt und geht, füllen sich Bahnhofsplatz und Herluinstraße. Im Gewerbe an der Bahn beginnt der Tag um sechs, wenn die Güterwagen entladen werden. Der Markt Lemieux hat von 7 bis 20 Uhr offen, der Frischemarkt auch sonntags vormittags. Im Herbst arbeitet Halvorsen in zwei Schichten, damit die Figuren vor dem Advent in alle Welt gehen.
+
+**Was sich bewegt.** Die Läden im Bahnhof und die Filialen an der Herluinstraße wechseln ab und zu; die Familienläden, die Gärtnerei und die Kneipe am Kanal bleiben.

@@ -360,6 +360,8 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 
 - **Radwerkstatt Jenkins** in einem der Lagerhäuser; **Hagen Jenkins**, 29, repariert Räder und baut Lastenräder für die Läden der Stadt. Werktags, samstags bis mittags.
 - **Zimmerei Moreau**, Fachwerk und Dachstühle; **Scott Moreau**, 45, arbeitet an den Gärtnerhöfen und an den Häusern des Wohngebiets und ist auf ein Jahr ausgebucht.
+- **Spedition Lavoie** am Güterbahnhof; **Hélène Lavoie**, 43, lädt die Waggons auf Lastwagen und Elektrotransporter für die Gassen um.
+- **Christbaumschmuck-Manufaktur Halvorsen** mit Werkstatt und Lager; **Imogen Halvorsen**, 55, in dritter Generation; gläserne Figuren von Hand, rund 60 Beschäftigte, im Herbst in zwei Schichten.
 - Lagerhäuser, Speditionen und kleine Betriebe ohne Laden.
 
 ### Adressen
@@ -399,6 +401,8 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 | Kneipe Zum Kran | Idriskai 68 |
 | Radwerkstatt Jenkins | Lagerhausstraße 4 |
 | Zimmerei Moreau | Am Güterbahnhof 22 |
+| Spedition Lavoie | Am Güterbahnhof 8 |
+| Christbaumschmuck-Manufaktur Halvorsen | Lagerhausstraße 10 |
 
 **Was lange bleibt und was wechselt.** Die Läden der Familien, die Gärtnerei und die Kneipe am Kanal bleiben; wechseln tun die Läden im Bahnhof und die Filialen an der Herluinstraße.
 
