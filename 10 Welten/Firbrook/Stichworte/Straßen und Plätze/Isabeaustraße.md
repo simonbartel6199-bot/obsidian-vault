@@ -33,8 +33,8 @@ Grenze zu Gartenfeld, vom Bahnhof an den Betriebshöfen vorbei zur Rennstrecke, 
   - [[Viertelband_Ost#6 · Verkehr im Viertel]]
   - [[Viertelband_Ost#7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Ost#8 · Gefahrenabwehr]]
-  - [[Viertelband_Ost#Adressen]]
-  - … und 2 weitere Abschnitte
+  - [[Viertelband_Ost#Im Stadion]]
+  - … und 4 weitere Abschnitte
 - [[Buch_der_Menschen_Doerfer]]
   - [[Buch_der_Menschen_Doerfer#Hintergassen]]
 - [[Buch_der_Menschen_Firbrook]]
@@ -85,6 +85,7 @@ Grenze zu Gartenfeld, vom Bahnhof an den Betriebshöfen vorbei zur Rennstrecke, 
   - [[Themenband_Vereine_und_Sport#6 · Sportstätten]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#1 · Überblick]]
+  - [[Themenband_Wirtschaft_und_Handel#7 · Kirchacker]]
 - [[Viertelband_Gartenfeld]]
   - [[Viertelband_Gartenfeld#6 · Verkehr im Viertel]]
   - [[Viertelband_Gartenfeld#8 · Gefahrenabwehr]]

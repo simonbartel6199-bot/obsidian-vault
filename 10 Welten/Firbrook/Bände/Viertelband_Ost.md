@@ -304,7 +304,7 @@ Wartehäuschen im Fachwerkviertel in rot-weißem Fachwerk, an der Senovirastraß
 | **Sport und Feste** | das **Stadion** mit Vereinsheim, Fanladen und den Stadionführungen; die **Festwiese** mit dem Monument für Volksfeste, Märkte und Zirkus | am Ostrand (ST-41, ST-56) |
 | **Bildung** | die **Grundschule Kirchacker**; zwei **Kitas** | Wohngebiet |
 | **Einkaufen** | kein Supermarkt; ein **Bäcker** mit Café und ein **Metzger** im Fachwerk am Eannaplatz; ein großer **Dorfladen** mit breitem Sortiment: Brot, Obst und Gemüse, Milch, Käse und Wurst aus dem Tal, Getränke, Drogerie, Haushaltswaren und Schreibwaren, dazu Post, Zeitung und Lotto; ein **Blumenladen** am Kirchhof; ein **Friseur**; eine **Fahrradwerkstatt** am Bjarnasonweg; der **Fanladen** des Vereins am Stadion; **Hofläden** an den Höfen am Rand mit Ziegenkäse, Ziegenmilch, Eiern, Lammfleisch und Obst von den Streuobstwiesen | Eannaplatz, Kirchhof, Bjarnasonweg, Stadion, Gebhardtring |
-| **Gasthaus** | ein **Wirtshaus** am Eannaplatz; die **Stadiongaststätte** im Atrium von Malet, an Spieltagen voll, sonst Mittagstisch für die Praxen, das Pflegeheim und die Betriebshöfe | Eannaplatz, Cadocplatz |
+| **Gasthaus** | ein **Wirtshaus** am Eannaplatz; die **Stadiongaststätte** im Atrium von Malet, an Spieltagen voll, sonst Mittagstisch für die Praxen, das Pflegeheim, die Betriebshöfe und das Gewerbegebiet | Eannaplatz, Cadocplatz |
 
 **Was gleich vor der Tür liegt.** Durch das Osttor die **Neustadt** mit Hauptplatz, Rathaus und Läden; über die Senovirastraße die **Unterstadt** mit Dónalsplatz und Arena; draußen an der Isabeaustraße die **Betriebshöfe** der Stadtwerke, des Bauhofs und der Verkehrsbetriebe und der **Katastrophenschutz**.
 
@@ -393,7 +393,7 @@ Der **Rettungsdienst** kommt aus Klosterbrunn, der **Katastrophenschutz** mit de
 
 ### Im Stadion
 
-- **Stadiongaststätte** im Atrium von Malet; **Stefano Lang**, 46, kocht unter der Woche Mittagstisch für die Praxen, das Pflegeheim und die Betriebshöfe, an Spieltagen ist sie voll.
+- **Stadiongaststätte** im Atrium von Malet; **Stefano Lang**, 46, kocht unter der Woche Mittagstisch für die Praxen, das Pflegeheim, die Betriebshöfe und das Gewerbegebiet an der Isabeaustraße, an Spieltagen ist sie voll.
 
 ### Adressen
 
@@ -445,7 +445,7 @@ Der **Rettungsdienst** kommt aus Klosterbrunn, der **Katastrophenschutz** mit de
 | **Höfe** | Hofblöcke am Rand | rund **20** | rund zehn Höfe mit Ziegen, Schafen, Pferden und Kühen, einer mit Hofladen |
 | **Feldkirche** | Eannaplatz (ST-43) | rund **3** | Pfarrerin oder Pfarrer, Küster, Organist |
 
-**Der Takt des Viertels.** Um sechs backt der Bäcker, um sechs wechselt im Pflegeheim die Schicht; um sieben fahren die meisten mit der Linie 3 zur Arbeit oder laufen hinaus zu den Betriebshöfen. Ab acht füllt sich das Versorgungszentrum, und bis zum Nachmittag kommen Patienten aus der ganzen Stadt mit der Linie 3 an. Abends ist es still, bis die Tore der Hauptwache aufgehen. An Spieltagen kehrt sich das um: Ab Mittag rollen die Shuttles, und das Stadion braucht jede helfende Hand aus Kirchacker.
+**Der Takt des Viertels.** Um sechs backt der Bäcker, um sechs wechselt im Pflegeheim die Schicht; um sieben fahren die meisten mit der Linie 3 zur Arbeit oder laufen hinaus zu den Betriebshöfen und ins Gewerbegebiet an der Isabeaustraße. Ab acht füllt sich das Versorgungszentrum, und bis zum Nachmittag kommen Patienten aus der ganzen Stadt mit der Linie 3 an. Abends ist es still, bis die Tore der Hauptwache aufgehen. An Spieltagen kehrt sich das um: Ab Mittag rollen die Shuttles, und das Stadion braucht jede helfende Hand aus Kirchacker.
 
 **Wer im Haus arbeitet.** In manchen Holzhäusern Zimmerleute und Schreiner mit Werkstatt im Stall, die die Holzhäuser des Viertels pflegen; in den Fachwerkhäusern Leute, die von zu Hause aus für Firmen draußen arbeiten.
 
@@ -495,7 +495,7 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 | **Eannaplatz** | Nachbarn und Bewohner des Pflegeheims auf den Bänken unter den Vogelkirschen, Kinder | nachmittags und an Sommerabenden |
 | **Wirtshaus** am Eannaplatz | die alten Familien, Handwerker, Bauern; nach der Übung die Feuerwehrleute, nach dem Spiel die Fans | abends, dienstags nach dem Übungsabend, sonntags nach dem Gottesdienst |
 | **Hauptwache** | die Feuerwehr, Kinder, die vor den roten Toren stehen bleiben | dienstags ab 19:30, am Tag der offenen Tür im Oktober |
-| **Stadiongaststätte** im Atrium | Praxen, Pflegeheim und Betriebshöfe zum Mittagstisch, an Spieltagen die Fans | mittags, an Spieltagen ab Mittag |
+| **Stadiongaststätte** im Atrium | Praxen, Pflegeheim, Betriebshöfe und Gewerbegebiet zum Mittagstisch, an Spieltagen die Fans | mittags, an Spieltagen ab Mittag |
 | **Festwiese und Monument** | Familien, Hunde, Schlittenkinder; die ganze Stadt bei den Festen | an Sommerabenden, zu Volksfesten, Märkten und Zirkus |
 | **Stadion** | die halbe Stadt | an Spieltagen |
 | **Hofladen** am Gebhardtring | Nachbarn, die Ziegenkäse und Eier holen und bleiben; Kinder bei den Ziegen | am Wochenende |

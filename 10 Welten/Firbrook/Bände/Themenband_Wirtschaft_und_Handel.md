@@ -162,3 +162,27 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 **Wann offen, wann voll.** Der Tag läuft nach den Schichten des Krankenhauses, um sechs, um vierzehn und um zweiundzwanzig Uhr; dann ist die Linie 3 voll und im Café am Park kein Platz frei. Die Stadtverwaltung bringt um halb acht die Ategnatastraße in Gang. Die Kurgäste kommen heute vor allem im Advent, im Sommer zum Pferdeomnibus und zur Kurkapelle.
 
 **Was sich bewegt.** Kloster, Brauerei, Klosterstube, Steinmetz und Friedhofsgärtnerei sind seit Generationen da; das Café und der Blumenladen sind jünger, die Apotheke hat in zwanzig Jahren dreimal den Inhaber gewechselt.
+
+---
+
+## 7 · Kirchacker
+
+| Feld | Angabe |
+|---|---|
+| **Arbeitsplätze** | rund **280**; die meisten in Versorgungszentrum, Pflegeheim und Stadion (in ihren Bänden) |
+| **Betriebe** | Bäckerei mit Café, Metzgerei, Dorfladen, Wirtshaus, Friseur, Blumenladen und Fahrradwerkstatt mit rund 35 Beschäftigten; rund zehn Höfe mit rund 20, einer mit Hofladen |
+| **An Spieltagen** | das Stadion mit rund 60 Festen und rund 400 Aushilfen |
+| **Nachbarn** | gleich vor dem Viertel die Betriebshöfe und das Gewerbegebiet an der Isabeaustraße (Kapitel 8) |
+| **Einzelheiten und Adressen** | Viertelband Ost, Kapitel 9 und 10 |
+
+**Am Eannaplatz.** Kirchacker kauft fast alles für die Woche am eigenen Platz, nur nicht im Supermarkt. In der **Bäckerei mit Café** backt Falko Burkhardt (47) Roggenbrot und im Advent Stollen; morgens sitzen die Älteren aus dem Pflegeheim im Café. Die **Metzgerei** von Cédric Gagné (45) verkauft Fleisch von den Höfen am Rand und an Spieltagen die Bratwürste für die Stände vor dem Stadion. Im **Dorfladen** führt Rhian Llewellyn (52) das breiteste Sortiment des Viertels mit Post, Zeitung und Lotto und bestellt, was fehlt, bis zum nächsten Tag. Im **Wirtshaus** zapft Alistair Cameron (58) das Bier der Klosterbrauerei; am Stammtisch sitzen die Feuerwehrleute nach der Übung. Der **Friseur** Laurie Atkinson (33) geht einmal in der Woche ins Pflegeheim, und im **Blumenladen am Kirchhof** verkauft Sinéad Farrell (43) an Allerseelen die Lichter für die Pestgräber.
+
+**Am Aubry-Ring.** Die **Apotheke** im Versorgungszentrum (Isabelle Bertrand, 50) versorgt die Praxen, das Pflegeheim und die halbe Stadt; Versorgungszentrum und Pflegeheim stehen im Themenband Gesundheitsversorgung.
+
+**Draußen.** Die **Fahrradwerkstatt** am Bjarnasonweg (Nils Feddersen, 41) baut im Winter Spikes auf; der **Hofladen am Gebhardtring** (Delyth Robertson, 36) verkauft Ziegenkäse von den Weiden an Muirnes Trift, Ziegenmilch, Eier und Obst von den Streuobstwiesen. In manchen Holzhäusern haben Zimmerleute und Schreiner ihre Werkstatt im Stall und pflegen die Holzhäuser des Viertels.
+
+**Im Stadion.** Die **Stadiongaststätte** im Atrium von Malet (Stefano Lang, 46) kocht unter der Woche Mittagstisch für die Praxen, das Pflegeheim, die Betriebshöfe und das Gewerbegebiet; an Spieltagen ist sie voll. Stadion und Verein stehen im Vereinsbuch Fußball.
+
+**Wann offen, wann voll.** Um sechs backt der Bäcker, um sechs wechselt im Pflegeheim die Schicht; um sieben fahren die meisten mit der Linie 3 oder laufen hinaus zu den Betriebshöfen. Ab acht füllt sich das Versorgungszentrum, mittags kommen die Leute aus Betriebshöfen und Gewerbegebiet zum Essen ins Stadion. Das Wirtshaus hat montags Ruhetag.
+
+**Was sich bewegt.** Bäckerei, Metzgerei, Wirtshaus und die Hofläden sind seit Generationen in denselben Familien; Friseur, Fahrradwerkstatt und Blumenladen sind jünger.
