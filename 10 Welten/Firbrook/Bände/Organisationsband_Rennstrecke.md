@@ -21,7 +21,7 @@
 | **Standorte** | Verwaltung im Obergeschoss des Hotelsockels; Clubhaus; Rennleitung im Zielturm; Streckenwerkstatt im Lager W; alle im Bauwerksbuch Rennstrecke und im Gebäudeführer ST-44 (Kapitel 4) |
 | **Personal** | rund **110** Festangestellte (Strecke und Technik rund 35, Veranstaltungen und Verkauf rund 15, Verwaltung rund 10, Hotel rund 45, Clubhaus rund 10); an Renntagen **250 bis 400** Sportwarte und Streckenposten des Clubs, bei den großen Läufen Kräfte von außerhalb dazu (Kapitel 3 und 6) |
 | **Fahrzeuge** | **21**: Safety Car, Medical Car, Bergefahrzeuge, Kehrmaschine, Eisbearbeitung, Raupe, Kleinfahrzeuge (Kapitel 5) |
-| **Gründung** | Strecke in den 1930er-Jahren durch den Club (Jahr *(offen)*); Gesellschaft **1971** mit dem Vergleich zwischen Stadt, Club und Dorf |
+| **Gründung** | Strecke **1934** durch den Club; Gesellschaft **1971** mit dem Vergleich zwischen Stadt, Club und Dorf |
 | **Leitung** | Geschäftsführerin **Jenna Maddox** (49); **Vito McGrath** (51), Rennleiter bei den Rennen des Clubs (Formelserie, Tourenwagen, Cuprennen, historische Rennen, Eis- und Schneerennen); die großen Serien bringen ihre eigene Rennleitung mit, McGrath ist dann Streckenverantwortlicher im Turm; Buchhaltung **Aisling Lapointe** (49); Koordination der Streckenposten **Kendra Penney** (33) |
 
 **Jenna Maddox (49), Geschäftsführerin** — fuhr in ihren Zwanzigern Tourenwagen und Langstrecke und stand zweimal auf dem Podium am Ring. Nach einem Unfall 2005 wechselte sie an den Kommandostand und war zehn Jahre Teammanagerin eines Langstreckenteams, mit dem sie zu den großen Serien reiste, auch zu den Läufen hier. 2016 holte sie der Club als Leiterin der Veranstaltungen, seit 2019 führt sie die Gesellschaft. Steht bei jedem großen Rennen in der Boxengasse statt im Büro und kennt die Teamchefs der Serien noch aus ihrer eigenen Zeit; dass die großen Läufe ins Tal kommen, liegt auch daran.
@@ -329,3 +329,30 @@ Mit einem Zehntel Reserve **rund 300** bei einem Rennen des Clubs; bei den groß
 | **SC-Tafel** mit gelber Flagge | an allen Posten | das Safety Car ist auf der Strecke, nicht überholen |
 
 An allen 18 Posten zeigen die Lichtpaneele dieselben Signale; die Flaggen bleiben trotzdem an jedem Posten, falls ein Paneel ausfällt.
+
+---
+
+## 10 · Belastung und Nachsorge *(Entwurf)*
+
+> **Zuschnitt.** Die meisten Renntage bringen Dreher, Ausritte ins Kiesbett und verbeulte Wagen, die abgeschleppt werden. Belastend sind vor allem die langen Tage. Ein schwerer Unfall kommt selten vor, kaum einmal im Jahr. Dann sind aber die Streckenposten als Erste am Wagen, und die meisten von ihnen sind Ehrenamtliche.
+
+### Was belastet
+
+| Belastung | Wie |
+|---|---|
+| **Lange Tage** | Bei großen Serien drei Tage von sechs Uhr bis nach Sonnenuntergang; im Sommer Hitze, beim Eisrennen Kälte. |
+| **Wetter am Posten** | Stunden im Regen oder in der Sonne, mit wenig Schatten an den äußeren Kurven. |
+| **Druck bei der Flagge** | Wer bei einem Dreher zu spät oder zu früh flaggt, hört es von der Rennleitung und von den Teams. |
+| **Der seltene schwere Unfall** | Ein Überschlag oder ein Einschlag in die Barriere mit einem verletzten Fahrer. Der Posten ist zuerst da, und wie es dem Fahrer geht, erfährt er oft erst später. |
+| **Man kennt sich** | Bei den Club-Rennen fahren Nachbarn aus dem Tal, und die Posten kommen aus Glenhaven. |
+
+### Wer hilft
+
+| Hilfe | Wer | Wie |
+|---|---|---|
+| **Der Abschnitt** | Abschnittsleiter | Kurze Nachbesprechung nach dem Renntag; nach einem schweren Unfall ausführlicher, bevor alle heimfahren. |
+| **Die Rennleitung** | Isaac Penney bzw. Vito McGrath | Sagen den Posten, wie es dem Fahrer geht, sobald sie es wissen. |
+| **Kollegiale Ansprechpartnerin** | Jennifer Bradshaw | Meldet sich nach einem schweren Unfall bei denen, die dabei waren. |
+| **Notfallseelsorge** | Kreis von Diakon Barnabas Maguire | Kommt auf Anforderung an die Strecke. |
+| **Fachleute** | über das Krankenhaus | Gespräche, wenn es nicht vergeht. Die Gesellschaft zahlt, auch für die Ehrenamtlichen. |
+| **Pause und Versorgung** | Abschnittsleiter, Clubhaus | Ablösung an heißen und kalten Tagen; Essen und Getränke bringt das Clubhaus an die Posten. Wer aussetzen will, setzt aus. |
