@@ -51,6 +51,7 @@ Ringsum die Bunte Reihe, das Wohnviertel von 1895–1960.
   - [[Gesellschaftsstruktur#Die Familien der Bahn]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
+  - [[Terminregister#Aus Themenband Wirtschaft und Handel · 2026-12-08]]
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]
   - [[Themenband_Bildung#4 · Berufliche Bildung]]

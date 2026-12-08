@@ -398,14 +398,14 @@ Hausnummern wechselseitig, links ungerade, rechts gerade, vom Ende zur Altstadtm
 
 ## 10 · Arbeiten im Viertel
 
-**Morgens kommen mehr herein, als hinausgehen.** Von rund 7.000 Bewohnern arbeiten etwa 3.400; gut die Hälfte davon in der Neustadt selbst, in den Läden und Werkstätten im eigenen oder im Nachbarhaus. In der Neustadt arbeiten aber rund **4.500** Menschen, und an einem gewöhnlichen Werktag kommen rund **2.800** von außen durch die Tore: aus den Stadtteilen, aus den drei Ortsgemeinden, mit Straßenbahn und Bahn. Nach Feierabend leeren sich die Hauptstraßen, die Gassen bleiben belebt.
+**Morgens kommen mehr herein, als hinausgehen.** Von rund 7.000 Bewohnern arbeiten etwa 3.400; gut die Hälfte davon in der Neustadt selbst, in den Läden und Werkstätten im eigenen oder im Nachbarhaus. In der Neustadt arbeiten aber rund **4.300** Menschen, und an einem gewöhnlichen Werktag kommen rund **2.600** von außen durch die Tore: aus den Stadtteilen, aus den drei Ortsgemeinden, mit Straßenbahn und Bahn. Nach Feierabend leeren sich die Hauptstraßen, die Gassen bleiben belebt.
 
 ### Wer hier arbeitet
 
 | Arbeitgeber | Wo | Beschäftigte | Leitung |
 |---|---|---|---|
 | **Läden, Werkstätten, Gasthäuser und Cafés** | Erdgeschosse der Hauptstraßen und jedes fünfte Haus in den Gassen, rund 900 Betriebe | rund **2.600**, meist zwei bis vier je Betrieb | die Inhaberinnen und Inhaber; die großen in Kapitel 9 |
-| **Hotels und Pensionen** | Hauptplatz, Hauptstraßen | rund **600**, im Advent mehr | Themenband Sehenswürdigkeiten und Tourismus |
+| **Hotels und Pensionen** | Hauptplatz, Hauptstraßen: das Hotel am Markt und fünf bis sechs weitere Hotels mit zusammen rund 226 Zimmern | rund **400**, im Advent mehr | Themenband Sehenswürdigkeiten und Tourismus |
 | **Stadtverwaltung** | Rathaus (ST-08) und Bürgerbüro (ST-14) | rund **55** Stellen | Organisationsband Stadtverwaltung |
 | **Kathedrale** | ST-07 | rund **40**: Küster, Kirchenmusik, Dombauhütte, Führungen | Bauwerksbuch Kathedrale |
 | **Bildung und Kultur** | Bibliothek, Musikschule, Volkshochschule, Museum im Roten Turm, Tourist-Information | rund **90** | Themenband Bildung, Themenband Kultur und Medien *(vorgemerkt)*, Themenband Sehenswürdigkeiten und Tourismus *(vorgemerkt)* |
