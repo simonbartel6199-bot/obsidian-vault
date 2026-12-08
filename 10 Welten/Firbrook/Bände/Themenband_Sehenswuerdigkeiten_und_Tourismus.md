@@ -150,7 +150,7 @@ Im Advent kommt der Park zu einem zweiten Leben. Dann fährt der Omnibus mit Dec
 | **Besucher** | rund **45.000** an einem Wochenende der großen Serien, rund **8.000** bei einem Rennen des Clubs; zusammen mit Festival, Weihnachtsmarkt, Führungen und Eisbahn rund **400.000** im Jahr |
 | **Träger** | Glenhaven Ring GmbH (Organisationsband Rennstrecke); Karten und Führungen bei Veranstaltungen und Verkauf unter Élise Evans, Kasse im Sockel des Hotels |
 
-Der Ring liegt draußen auf den Wiesen vor Glenhaven, und an den Wochenenden der großen Serien ist das ganze Tal voll. Dann sind die Hotels bis Neelville ausgebucht, auf dem Campingplatz steht Zelt an Zelt, und vom Bahnhof fahren Busse zum Tor. Bei den Rennen des Clubs ist es ruhiger: Familien sitzen am Zuschauerhang auf Decken, die Kinder am Fangzaun. Beim historischen Rennen fährt Brynn Duval die Ehrenrunde in Isabeaus Siegerwagen.
+Der Ring liegt draußen auf den Wiesen vor Glenhaven, und an den Wochenenden der großen Serien ist das ganze Tal voll. Dann sind die Hotels bis Neelville ausgebucht, auf dem Campingplatz steht Zelt an Zelt, und vom Bahnhof fährt die Straßenbahnlinie E zum Tor. Bei den Rennen des Clubs ist es ruhiger: Familien sitzen am Zuschauerhang auf Decken, die Kinder am Fangzaun. Beim historischen Rennen fährt Brynn Duval die Ehrenrunde in Isabeaus Siegerwagen.
 
 **Führung.** Außerhalb der Rennen führt die Gesellschaft durch die Anlage: in eine Box und auf den Balkon des Zielturms, wo die Fahne von 1934 hängt, und zur Startbrücke mit den Lichtpaneelen. Die Führung dauert anderthalb Stunden und endet im Clubhaus.
 
