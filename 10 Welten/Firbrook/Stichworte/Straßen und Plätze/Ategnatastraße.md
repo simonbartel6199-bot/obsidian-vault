@@ -128,6 +128,8 @@ Grenze zur Unterstadt, vom Nordtor an Stadtverwaltung, Friedhof und Stadion vorb
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
   - [[Themenband_Nahverkehr#4 · Der Bus]]
   - [[Themenband_Nahverkehr#Linie 1 an einem Adventsabend]]
+- [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
+  - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#7 · Bergbahnen und Gebirge]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#1 · Überblick]]
   - [[Themenband_Vereine_und_Sport#TV Firbrook 1848]]

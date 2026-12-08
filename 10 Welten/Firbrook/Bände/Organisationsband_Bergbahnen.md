@@ -20,6 +20,7 @@
 | **Was dazugehört** | Pendelbahn in zwei Abschnitten; Sessellift Nordalm, Sessellift Südalm, Schlepplift Mittelstation, Übungslift Talstation; rund **16 km** Pisten; Rodelweg von der Mittel- zur Talstation; Pistenpräparierung |
 | **Was nicht dazugehört** | Skischule und Verleih an der Talstation sind an Bernardo Sutherland verpachtet; das Berggasthaus an der Bergstation; Lawinensprengung und Sperren (Lawinendienst des Bauhofs); Pistenrettung (Bergwacht) |
 | **Standorte** | Tal-, Mittel- und Bergstation (GF ST-46), die Liftstationen auf den Almen, die Garage der Pistenraupen (Kapitel 4) |
+| **Fahrgäste** | rund **350.000** im Jahr mit der Seilbahn (Themenband Sehenswürdigkeiten und Tourismus, Kapitel 7) |
 | **Personalstärke** | rund **35** das ganze Jahr, davon rund **20** an der Pendelbahn; im Winter rund **25** Saisonkräfte dazu, zusammen rund **60** |
 | **Fahrzeuge** | rund **4** Pistenraupen, dazu Schneemobile und Dienstfahrzeuge (Kapitel 5) |
 | **Gründung** | **1938** mit der Seilbahn von Friedrich Lindemann; die Lifte kamen später dazu (Kapitel 2) |

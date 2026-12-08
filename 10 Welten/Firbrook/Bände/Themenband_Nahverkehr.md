@@ -355,6 +355,7 @@ Bei Sturm steht die Bahn still; seit 1994 gilt das ohne Ausnahme.
 | Berg- und Talfahrt | **14 €**, Kinder **7 €** |
 | eine Fahrt | **8 €** |
 | Saisonkarte | **120 €** |
+| Skipass, Tageskarte | **38 €**, Kinder **19 €** (Themenband Sehenswürdigkeiten und Tourismus) |
 
 **Dampfzug.** Als touristische Sonderfahrt mit nur **200** Plätzen etwas teurer: Hin- und Rückfahrt **12 €**, Kinder **6 €**.
 

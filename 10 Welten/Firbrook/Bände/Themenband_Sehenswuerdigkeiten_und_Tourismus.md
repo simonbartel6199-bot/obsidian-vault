@@ -101,3 +101,39 @@ Zur vollen Stunde spielt das Glockenspiel, im Advent jeden Abend; im Sommer gibt
 Das Kloster liegt am Kanal in Klosterbrunn; man kommt mit der Straßenbahn oder zu Fuß über die Brücke aus der Wiek. Am Empfang im Torhaus erfährt man, was gerade offen ist, und schließt sich einer Führung an; durch die Torfahrt geht es in den Vorhof zur Kirche und zum Café.
 
 Kreuzgang und Gärten sieht man nur mit Führung, weil die Mönche dort leben. Viele kommen wegen des Biers: samstags zur Führung durchs Brauhaus, am Morgen nach der Christnacht zum ersten Quellbock, wenn die Schlange bis auf die Islastraße reicht. Mittags gibt es in der Klosterstube Suppe und Brot für alle, und wer ein paar Tage Stille sucht, wohnt im Gästehaus mit seinen 44 Einzelzimmern.
+
+---
+
+## 6 · Kur und Kurpark
+
+| Feld | Angabe |
+|---|---|
+| **Was man sieht** | Kurpark mit Allee, Teich und Pavillon; Badehaus von 1834, Trinkhalle mit Wandelhalle und Kurhaus aus der Belle Époque; das Brunnenhaus über der Quelle; gegenüber das Kurhotel |
+| **Angebot** | Trinkkuren und Bäder mit dem Wasser der heiligen Quelle, Konzerte im Kurhaus, sonntags die Kurkapelle im Pavillon |
+| **Eintritt** | Park und Wandelhalle frei; ein Glas aus der Quelle in der Trinkhalle frei mit Gästekarte; Bad ab **12 €** |
+| **Kurgäste** | rund **25.000** im Jahr, die meisten zwei bis drei Wochen; rund **150.000** Übernachtungen |
+| **Träger** | die Stadt, Kurdirektion unter Mirren Hargreaves (Themenband Gesundheitsversorgung, Kapitel 8); das Kurhotel unter Amber Prescott |
+
+Seit 1834 kommen die Gäste wegen des Wassers. Der Kurpark vor dem Westrand von Klosterbrunn ist der ruhigste Ort der Stadt. Morgens gehen die Kurgäste durch die Wandelhalle und trinken ihr Glas am Brunnenpavillon, mittags sitzen sie auf der Terrasse des Kurhotels. Im Sommer fährt Roy Crabtree mit dem Pferdeomnibus vom Nordtor zum Park. Sonntags spielt die Kurkapelle, und am Teich füttern die Kinder die Enten.
+
+Im Advent kommt der Park zu einem zweiten Leben. Dann fährt der Omnibus mit Decken und Laternen, und im großen Saal des Kurhotels ist der Ball.
+
+---
+
+## 7 · Bergbahnen und Gebirge
+
+| Feld | Angabe |
+|---|---|
+| **Seilbahn** | Pendelbahn in zwei Abschnitten bis zur Bergstation am Edelweißkopf (ca. 2.714 m); Berg- und Talfahrt 14 €, Kinder 7 € (Themenband Nahverkehr); rund **350.000** Fahrgäste im Jahr |
+| **Skigebiet** | Pisten am Hausberg mit Sesselliften Nordalm und Südalm, Talabfahrt, nur Naturschnee; Tageskarte **38 €**, Kinder **19 €**; Rodelweg 3,0 km von der Mittelstation, Loipe ab dem Ulfsring |
+| **Hütten** | **3** Berggasthäuser (Edelweißkopf, Pilgerhaus, Salzpass) mit je rund 16 Zimmern; Karseehütte; **2** Teehäuser; **8** Almhütten, im Sommer bewirtschaftet; **2** Schutzhütten und **2** Biwaks |
+| **Nationalpark** | das Gebirge außerhalb der Gemarkungen; Bartgeier, Wolf, Luchs und Bär |
+| **Träger** | Bergbahnen der FVB (Organisationsband Bergbahnen); Hütten beim Bergsteigerverein, die Berggasthäuser bei ihren Wirten; Nationalpark bei der Stadt |
+
+**Hinauf.** Von der Talstation an der Ategnatastraße fährt die Seilbahn in zwei Abschnitten über die Mittelstation zum Edelweißkopf. Oben stehen das Berggasthaus mit Sonnenterrasse und der Blick über das ganze Tal, die Burg, die Kathedrale und den Ring. Im Advent fährt abends die Sternfahrt mit LED-Kerzen in den Kabinen.
+
+**Im Winter.** Die Pisten am Hausberg sind klein und schön und nur mit Naturschnee. Familien fahren den Rodelweg von der Mittelstation hinab, im Januar beim Nachtrodeln mit Fackeln. Skischule und Verleih in der Talstation verkaufen Kurs und Skipass zusammen. Am Samstag vor Ostern ist die Fackelabfahrt der Bergwacht.
+
+**Im Sommer.** Dann gehört das Gebirge den Wanderern. Man wandert zu den Almhütten, wo es Käse und Buttermilch gibt, zur Karseehütte am Bergsee und zu den Teehäusern am Edelweißsee und an der Stillen Halde. Mit dem Passbus geht es auf die Pässe zum Pilgerhaus und zum Berggasthaus Salzpass. Wer Glück hat, sieht einen Bartgeier über dem Grat.
+
+**Der schwarze Reiter.** Am Salzpass liegt die Ruine des Schwarzen Turms, den die Ordensritter 1261 nach der Belagerung schleiften. Im Tal erzählt man, dass in Winternächten, wenn der Pass zu ist, ein Reiter in schwarzer Rüstung und rotem Mantel über die Passhöhe reitet und vor dem Pilgerhaus anhält, als suche er die fünf Pilger, die er erschlug. Wer ihn sieht, geht nicht weiter, sondern kehrt um, und so heißt es im Tal bis heute: „Wenn der Reiter umgeht, bleib unten.“ Die Wirtsleute im Berggasthaus Salzpass erzählen die Sage gern und zeigen den Gästen den Weg zur Ruine. Den Schild des Drogo sieht man in der Harnischkammer der Burg (Kapitel 3). *(Die Sage wird später ausgebaut.)*

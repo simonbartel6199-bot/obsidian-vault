@@ -35,5 +35,7 @@ Gipfel, mit der Bergstation der Seilbahn · Nordosten, ca. 2.767 m
   - [[Gebaeudefuehrer#ST-49 · Berggasthäuser · E]]
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#Um 1170 bis 1811 · Das Hospiz]]
+- [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
+  - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#7 · Bergbahnen und Gebirge]]
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#Von wo man alles überblickt]]

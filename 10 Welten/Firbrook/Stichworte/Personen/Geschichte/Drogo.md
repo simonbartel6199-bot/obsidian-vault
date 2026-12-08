@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Drogo le Noir", "FB-P-00062"]
 zeit: "1170–1261 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
-quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch", "Organisationsband_Polizei", "Ortsnamenregister"]
+quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch", "Organisationsband_Polizei", "Ortsnamenregister", "Themenband_Sehenswuerdigkeiten_und_Tourismus"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Drogo
@@ -24,6 +24,7 @@ Der Raubritter vom Salzpass: Der Raubritter Drogo le Noir überfällt vom Schwar
 - Turm des Raubritters Drogo le Noir am Salzpass, 1261 geschleift
 - Um 1170 bis 1261 · Die Ordensritter auf den Pässen. Bruder Baudri gründet am Salzpass das Hospiz des Ordens des heiligen Johannes, und seine Ritter schützen Reisende und Pilger. 1203–1205 stellen Burgmannen und Ordensritter gemeinsam Lucterios le Loup, den Raubritter vom Pilgrims Pass; er und vierzehn seiner Männer werden am Pass gehängt. 1261 stürmen die Ordensritter unter Komtur Herluin den Schwarzen Turm des Drogo le Noir am Salzpass und belagern ihn einen Winter lang, bis Drogos eigene Männer ihn ausliefern.
 - Turm des Drogo le Noir am Salzpass, 1261 geschleift
+- Den Schild des Drogo sieht man in der Harnischkammer der Burg (Kapitel 3).
 
 ## Verbunden mit
 - [[Polizeiinspektion]] · [[Herluin]] · [[Lucterios]] · [[Bruder Baudri]] · [[Salzpass]] · [[Pilgrims Pass]]
@@ -35,3 +36,4 @@ Der Raubritter vom Salzpass: Der Raubritter Drogo le Noir überfällt vom Schwar
 - [[Geschichtsbuch#Anhang · Benannte Orte]]
 - [[Organisationsband_Polizei#1049 bis 1290 · Burgmannen und Ordensritter]]
 - [[Ortsnamenregister#7 · Historische Orte]]
+- [[Themenband_Sehenswuerdigkeiten_und_Tourismus#7 · Bergbahnen und Gebirge]]

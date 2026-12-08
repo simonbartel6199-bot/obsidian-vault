@@ -49,6 +49,8 @@ die Randstraße rings um die Wiek am Stadtrand und am Kanal
   - [[Organisationsband_Polizei#Führungsgruppe]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Verkehr und Versorgung]]
+- [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
+  - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#7 · Bergbahnen und Gebirge]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#SC Firbrook]]
   - [[Themenband_Vereine_und_Sport#Der Hausberg]]
