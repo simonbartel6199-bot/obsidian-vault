@@ -142,7 +142,7 @@
 *zeitlos:* Wiebke **(1)**, Selma **(1)**, Greta **(1)**, Noa **(1)**
 
 ### Selten und ungewöhnlich
-*vor 1955:* Ilse, Anneliese, Annemarie, Rosemarie, Edith **(1)**, Christa **(1)**, Elvira, Gloria
+*vor 1955:* Ilse, Anneliese, Annemarie, Rosemarie, Edith **(1)**, Christa, Elvira, Gloria
 *1955–1970:* Ilona **(1)**
 *1970–1985:* Anouk **(1)**, Kim **(1)**
 *1985–2000:* Ebba **(1)**, Saga **(1)**, Kyla, Amy
@@ -512,7 +512,7 @@ Ab etwa 1300 verschmelzen keltische und normannische Namen im Tal. Die Namen kom
 
 ## 8 · Scherznamen
 
-Paul Lahner **(1)**, Gerold Steiner **(1)**, Gerd Nehr **(1)**, Jan G. Sund **(1)**, Ben Zin **(1)**, Petersson Findus **(1)**, Marga Rine **(1)**, Martin S. Horn **(1)**, Kurt C. Hose **(1)**, Melitta Mann **(1)**, Gregor Janisch **(1)**, Hugo Slawien, Matt B. Rötchen **(1)**, Franz Ohse **(1)**, Frank Reich **(1)**, Niko Tin **(1)**, Werner G. Fahr **(1)**, Axel Schweiß **(1)**, Claire Grube **(1)**, Nick Olaus **(1)**, Eva N. Gelium **(1)**, Claude Eckel **(1)**, Anna Mnese **(1)**, Günther Goloke, Anna Lüse **(1)**, Peter Silie **(1)**, Karsten Bier **(1)**, Roman Tisch **(1)**, Dirk Tator **(1)**, Sergej Fährlich **(1)**, Tim Buktu **(1)**, Armin Gips **(1)**, Al Arm **(1)**, Bela Gerung **(1)**, Chris Tus **(1)**, Jeff Trainer **(1)**, Mike Rhosoft, Kai Mauer **(1)**, Justus Richter, Peter Schulz, Bob Herrmann, Ali Gator, Christian Steifen **(1)**, Rico K. Bumm, Christa Stollen **(1)**, Rainer Zufall **(1)**, Steven Krapp **(1)**, Lars Krismes **(1)**, Misty Toe **(1)**
+Paul Lahner **(1)**, Gerold Steiner **(1)**, Gerd Nehr **(1)**, Jan G. Sund **(1)**, Ben Zin **(1)**, Petersson Findus **(1)**, Marga Rine **(1)**, Martin S. Horn **(1)**, Kurt C. Hose **(1)**, Melitta Mann **(1)**, Gregor Janisch **(1)**, Hugo Slawien, Matt B. Rötchen **(1)**, Franz Ohse **(1)**, Frank Reich **(1)**, Niko Tin **(1)**, Werner G. Fahr **(1)**, Axel Schweiß **(1)**, Claire Grube **(1)**, Nick Olaus **(1)**, Eva N. Gelium **(1)**, Claude Eckel **(1)**, Anna Mnese **(1)**, Günther Goloke, Anna Lüse **(1)**, Peter Silie **(1)**, Karsten Bier **(1)**, Roman Tisch **(1)**, Dirk Tator **(1)**, Sergej Fährlich **(1)**, Tim Buktu **(1)**, Armin Gips **(1)**, Al Arm **(1)**, Bela Gerung **(1)**, Chris Tus **(1)**, Jeff Trainer **(1)**, Mike Rhosoft, Kai Mauer **(1)**, Justus Richter, Peter Schulz, Bob Herrmann, Ali Gator, Christian Steifen **(1)**, Rico K. Bumm, Chris T. Stollen **(1)**, Rainer Zufall **(1)**, Steven Krapp **(1)**, Lars Krismes **(1)**, Misty Toe **(1)**
 
 **Zurückgehalten:** Justus Richter, Peter Schulz und Bob Herrmann gehören zusammen und werden nur gemeinsam vergeben, wenn sich im Menschenteil eine passende Rolle findet.
 

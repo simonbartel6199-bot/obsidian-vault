@@ -31,7 +31,7 @@ Candlewick wurde von den Enkeln der Ausgewanderten von 1817 gegründet, hoch obe
 - Bauwerke: [[Altes Bergwerk (Candlewick)]] · [[Candlewick am Miner's Lake]] · [[Feuerwehrhaus (Candlewick)]] · [[Hotel mit Saloon-Bar (Candlewick)]] · [[Kirche (Candlewick)]]
 
 ## Personen (29)
-[[Nerys Bevan]] · [[Morag Cameron]] · [[Wilf Coates]] · [[Angus Drummond]] · [[Archie Galbraith]] · [[Eilidh Gunn]] · [[Dale Hogan]] · [[Owain Hughes]] · [[Tegan Hynes]] · [[Ffion Jenkins]] · [[Sinéad Kearney]] · [[Ewan Kincaid]] · [[Glynis Lloyd]] · [[Mairi Lowther]] · [[Ruth MacEachern]] · [[Fraser Menzies]] · [[Garth Moffat]] · [[Isla Penry]] · [[Rhian Prosser]] · [[Emrys Pugh]] · [[Kirsty Rankin]] · [[Fia Rees]] · [[Alasdair Ross]] · [[Gethin Rowlands]] · [[Christa Stollen]] · [[Callum Strachan]] · [[Megan Sutherland]] · [[Lachlan Weir]] · [[Rainer Zufall]]
+[[Nerys Bevan]] · [[Morag Cameron]] · [[Wilf Coates]] · [[Angus Drummond]] · [[Archie Galbraith]] · [[Eilidh Gunn]] · [[Dale Hogan]] · [[Owain Hughes]] · [[Tegan Hynes]] · [[Ffion Jenkins]] · [[Sinéad Kearney]] · [[Ewan Kincaid]] · [[Glynis Lloyd]] · [[Mairi Lowther]] · [[Ruth MacEachern]] · [[Fraser Menzies]] · [[Garth Moffat]] · [[Isla Penry]] · [[Rhian Prosser]] · [[Emrys Pugh]] · [[Kirsty Rankin]] · [[Fia Rees]] · [[Alasdair Ross]] · [[Gethin Rowlands]] · [[Chris T. Stollen]] · [[Callum Strachan]] · [[Megan Sutherland]] · [[Lachlan Weir]] · [[Rainer Zufall]]
 
 ## Fundstellen
 - [[Ortsband_Candlewick]]

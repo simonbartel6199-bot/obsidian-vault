@@ -945,10 +945,10 @@
   "art": "prosa"
  },
  {
-  "name": "Christa Stollen",
+  "name": "Chris T. Stollen",
   "alter": 57,
-  "rolle": "Bäckerin",
-  "text": "backt in der Backstube hinter dem General Store Brot für das Dorf und Kuchen für das Café. Im Advent backt sie außerdem Stollen.",
+  "rolle": "Bäcker",
+  "text": "backt in der Backstube hinter dem General Store vor allem Stollen, Plätzchen und allerlei Weihnachtsgebäck, dazu Brot für das Dorf und Kuchen für das Café. Im Advent verkauft er sein Gebäck auch auf dem Weihnachtsmarkt in der Stadt.",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Main Street",
   "kopf": [
@@ -12928,20 +12928,6 @@
    "7 · Menschen"
   ],
   "zeile": 247,
-  "art": "zelle"
- },
- {
-  "name": "Christa Stollen",
-  "alter": 57,
-  "rolle": "Main Street",
-  "text": "",
-  "band": "Ortsband_Candlewick",
-  "abschnitt": "7 · Menschen",
-  "kopf": [
-   "Ortsband Candlewick",
-   "7 · Menschen"
-  ],
-  "zeile": 248,
   "art": "zelle"
  },
  {

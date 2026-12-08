@@ -27,7 +27,7 @@ Weihnachtsmarkt der Stadt
 - Vitrinen: Lebkuchenherzen, Adventskalender und Adventskränze aus alter Zeit, Bräuche der Burg und der Stadt: der alte Stern des Hauses Rainald aus Eisen und Glas, der jeden Advent auf Wohnturm 6 leuchtete, bevor ein neuer kam; Schellen des ersten Schlittenzugs; Kranzbinden mit Stechpalme; die ersten Plakate des Weihnachtsmarkts.
 
 ## Verbunden mit
-- [[Hauptplatz]] · [[Isobelgasse]] · [[Litumaraplatz]] · [[Zunftgasse]] · [[Philippa Stewart]] · [[Aliza Le Meur]] · [[Gwyneth Morrison]]
+- [[Hauptplatz]] · [[Isobelgasse]] · [[Litumaraplatz]] · [[Zunftgasse]] · [[Philippa Stewart]] · [[Aliza Le Meur]] · [[Gwyneth Morrison]] · [[Chris T. Stollen]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -43,6 +43,8 @@ Weihnachtsmarkt der Stadt
   - [[Bauwerksbuch_Rennstrecke#Kopf]]
   - [[Bauwerksbuch_Rennstrecke#Grundriss mit Koordinaten · Fahrerlager]]
   - [[Bauwerksbuch_Rennstrecke#Im Winter]]
+- [[Buch_der_Menschen_Doerfer]]
+  - [[Buch_der_Menschen_Doerfer#Main Street]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]
   - [[Buch_der_Menschen_Firbrook#Bei den Stadtwerken]]
@@ -112,6 +114,7 @@ Weihnachtsmarkt der Stadt
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#13 · Was quer liegt]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#14 · Ein Tag mit Gästen]]
 - [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#11 · Candlewick]]
   - [[Themenband_Wirtschaft_und_Handel#12 · Was quer liegt]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#1900 · Licht und Straßenbahn]]

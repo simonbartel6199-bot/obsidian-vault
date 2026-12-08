@@ -245,7 +245,7 @@ Die Menschen von Candlewick stehen im **Buch der Menschen der Dörfer**, Abschni
 |---|---|
 | Main Street | Tegan Hynes (39), General Store mit Post und Café |
 | Main Street | Megan Sutherland (51), Hotel mit Saloon-Bar |
-| Main Street | Christa Stollen (57), Bäckerin |
+| Main Street | Chris T. Stollen (57), Bäcker |
 | Main Street | Emrys Pugh (63), Schnitzer |
 | Main Street | Nerys Bevan (46), Mineralienladen |
 | Main Street | Owain Hughes (29), Koch im Hotel |

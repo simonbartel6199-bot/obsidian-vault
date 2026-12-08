@@ -205,7 +205,7 @@ Marit, Ole und Gunnar Ek sind drei Generationen auf einem Hof, Perrin macht dort
 
 **Megan Sutherland (51), Hotel mit Saloon-Bar** — führt das Hotel am Seeufer, das Hattie Fenwick 1880 eröffnete, und vermietet im Advent jedes Zimmer zweimal: einmal für die Mettenschicht, einmal für den Rest des Monats. Stellt auf den Steg jedes Jahr am ersten Advent eine Laterne und lässt sie brennen bis Dreikönig.
 
-**Christa Stollen (57), Bäckerin** — backt in der Backstube hinter dem General Store Brot für das Dorf und Kuchen für das Café. Im Advent backt sie außerdem Stollen.
+**Chris T. Stollen (57), Bäcker** — backt in der Backstube hinter dem General Store vor allem Stollen, Plätzchen und allerlei Weihnachtsgebäck, dazu Brot für das Dorf und Kuchen für das Café. Im Advent verkauft er sein Gebäck auch auf dem Weihnachtsmarkt in der Stadt.
 
 **Emrys Pugh (63), Schnitzer** — schnitzt in seiner Werkstatt an der Main Street Grubenlampen, Bergleute und Sterne aus Zirbe, die im Advent bis in die Stadt verkauft werden. Schnitzt jedes Jahr einen zwölften Bergmann für die Fensterbank des Museums und sagt, elf sei keine gute Zahl.
 
@@ -269,4 +269,4 @@ MacEachern führt den Verein, Galbraith hat mit ihr den Stollen geöffnet, Kinca
 
 ---
 
-**Verteilung Candlewick.** Zehn Benannte an der Main Street, zehn am Hang, drei am Bergwerk: 23, davon 20 neu, Ruth MacEachern aus dem Geschichtsbuch und die Inhaberinnen Tegan Hynes und Megan Sutherland aus Kapitel 4; 12 Frauen und 11 Männer. Alter von 8 bis 82, Median 49. **Scherznamen** an der Main Street und am Hang: Christa Stollen, Rainer Zufall. **Verwandtschaft:** keine festgehalten.
+**Verteilung Candlewick.** Zehn Benannte an der Main Street, zehn am Hang, drei am Bergwerk: 23, davon 20 neu, Ruth MacEachern aus dem Geschichtsbuch und die Inhaberinnen Tegan Hynes und Megan Sutherland aus Kapitel 4; 11 Frauen und 12 Männer. Alter von 8 bis 82, Median 49. **Scherznamen** an der Main Street und am Hang: Chris T. Stollen, Rainer Zufall. **Verwandtschaft:** keine festgehalten.

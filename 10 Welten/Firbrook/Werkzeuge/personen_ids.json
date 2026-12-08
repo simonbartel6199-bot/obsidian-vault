@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1292,
+ "naechste": 1293,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -2971,8 +2971,9 @@
    "geburtsjahr": 1969,
    "zeit": null,
    "rolle": "Bäckerin; Main Street",
-   "status": "aktiv",
-   "seit": "2026-12-03"
+   "status": "verwaist",
+   "seit": "2026-12-03",
+   "verwaist_seit": "2026-12-08"
   },
   {
    "id": "FB-P-00298",
@@ -12927,6 +12928,16 @@
    "zeit": "1815–1889 (Jahreszahlen in den Fundstellen)",
    "status": "aktiv",
    "rolle": "Geschichte. 1848 druckte der Buchdrucker Lazarus Goldschmidt (1815–1889) heimlich die Bittschrift, mit der die Bürger zu"
+  },
+  {
+   "id": "FB-P-01292",
+   "seit": "2026-12-08",
+   "name": "Chris T. Stollen",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Chris T. Stollen.md",
+   "geburtsjahr": 1969,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bäcker"
   }
  ],
  "weltjahr": 2026,
