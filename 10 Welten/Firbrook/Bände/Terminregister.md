@@ -61,7 +61,7 @@
 | Ordenskapitel der Ritterschaft | am ersten Freitag im Monat | Rittersaal der Burg | Ritterschaft vom Burghügel | Buch der kleinen Vereine, BWB Burg |
 | Stammtisch der Ehemaligen | jeden ersten Donnerstag im Monat | Gasthaus an der Salzbrücke, Altstadt | Stammtisch der Ehemaligen | Organisationsband Stadtverwaltung, Buch der kleinen Vereine |
 | Tausch der Bücherkisten | monatlich *(Tag offen)* | Rathaus Neelville, General Store Candlewick | Stadtbibliothek | TB KuM 6 |
-| Samstag im Kurhaus, Spielshow live | einmal im Monat samstags, 20:15 Uhr | großer Saal im Kurhaus (ST-59) | Kanal 9 | TB KuM 12 |
+| Samstag im Kurhaus, Spielshow live | einmal im Monat samstags, 20:15 Uhr, außer im Dezember | großer Saal im Kurhaus (ST-59) | Kanal 9 | TB KuM 12 |
 
 ### Ganzjährig, Rhythmus offen
 
@@ -176,7 +176,7 @@
 | Gottesdienst an Heiligabend mit dem Kirchenchor Neelville | 24. Dezember *(Uhrzeit offen)* | Kirche am Anger, Neelville | Kirchenchor Neelville | Buch der kleinen Vereine |
 | „Der Adventskalender“ mit einem Gast aus dem Tal | täglich im Advent | Antenne Firwater | Antenne Firwater | TB KuM 11 |
 | Kaminfeuer im Fernsehen | 24. Dezember ab 16 Uhr | Kurhotel (ST-60), Kanal 9 | Kanal 9 | TB KuM 12 |
-| Finale des Pokalabends | im Advent *(Tag offen)* | Kanal 9 | Kanal 9 | TB KuM 12 |
+| Finale des Pokalabends | im Advent *(Tag offen)* | Studio von Kanal 9, Lagerhausstraße 16 | Kanal 9 | TB KuM 12 |
 
 ### Winter
 

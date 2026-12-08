@@ -1,4 +1,4 @@
-# Themenband Kultur und Medien *(Entwurf)*
+# Themenband Kultur und Medien
 
 **Zweck:** der Band über Kultur und Medien im Tal: Museen, Säle und Bühnen, das Kino, Musik, Bibliothek, Musikschule und Volkshochschule, bildende Kunst und Kunsthandwerk, die übrigen kleinen Vereine der Kultur; Tageszeitung, Wochenblatt, Lokalradio und Lokalfernsehen. Eintritt und Führungen für Gäste stehen im Themenband Sehenswürdigkeiten und Tourismus, Schulen im Themenband Bildung, die großen Vereine im Themenband Vereine und Sport.
 
@@ -16,7 +16,7 @@
 |---|---|
 | **Was dazugehört** | Museen, Säle und Bühnen, das Kino, Musik, Bibliothek, Musikschule und Volkshochschule, bildende Kunst und Kunsthandwerk, die Vereine der Kultur; Tageszeitung, Wochenblatt, Lokalradio und Lokalfernsehen |
 | **Zuständig** | Amt 40 Schule, Kultur und Sport, Leitung Hélène Dupuis (53); die Medien sind private Häuser |
-| **Kulturhaushalt der Stadt** | rund **3 Mio. €** im Jahr, rund **80 €** je Einwohner; davon gut die Hälfte für Bibliothek, Musikschule und Volkshochschule |
+| **Kulturhaushalt der Stadt** | rund **3 Mio. €** im Jahr, rund **80 €** je Einwohner; davon rund die Hälfte für Bibliothek, Musikschule und Volkshochschule |
 | **Arbeitsplätze** | rund **220** in Kultur und Medien, davon rund 110 bei den Medien |
 | **Ehrenamt** | rund **1.500** in den Vereinen der Kultur, Chören, Kapellen und Bühnen |
 | **Was es nicht gibt** | kein Theater mit eigenem Haus und Ensemble; Gastspiele kommen in die Arena und ins Kurhaus |
@@ -373,3 +373,54 @@ Kanal 9 ist das jüngste der vier Medien im Tal und das, über das am meisten ge
 **Lachlan Thibodeau (51), Sportreporter, Moderator des Stammtischs** — kommentiert Breitensport mit dem Ernst eines Pokalfinales und sitzt sonntags mit am Stammtisch, ohne Pult und ohne Karten.
 
 **Ciarán Doucet (30), Sportreporter am Spielfeldrand** — stand selbst lange im Tor einer Kreisligamannschaft und kennt die Rückennummern aller Mannschaften im Tal.
+
+---
+
+# Teil III · Zusammen
+
+## 13 · Wer trägt und bezahlt
+
+| Träger | Was er trägt | Woher das Geld kommt |
+|---|---|---|
+| **Die Stadt, Amt 40** | drei Museen, Stadtbibliothek, Musikschule, Volkshochschule | Kulturhaushalt, Eintritte, Gebühren |
+| **Die Stadt als Eigentümerin** | das Lichtspielhaus, verpachtet an Islay Sonntag | Pacht; den Bau unterhält Amt 65 |
+| **Die Kurdirektion** | Kurhaus mit großem Saal, das Kurorchester, die Kurkonzerte | Haushalt der Kur und Gästebeitrag, nicht der Kulturhaushalt |
+| **Die Kirchen** | Kirchenmusik in Kathedrale, Kloster und den Dorfkirchen, ihre Konzertreihen | Bistum, Kloster, Kollekten, Eintritte |
+| **Die Vereine** | Laienbühne, Gälische Gesellschaft mit Pipe Band, Norden-Verein, Turmverein, Ritterschaft, Grubenverein, Eisenbahnfreunde, Chöre und Blaskapelle | Beiträge, Eintritte, Spenden, kleine Zuschüsse der Stadt |
+| **Private Häuser** | Arena (Betreibergesellschaft), Kurhotel und Le Phare mit ihren Sälen, die Burg mit dem Festsaal, Galerie und Werkstätten | eigene Einnahmen; die Stadt mietet, wenn sie einen Saal braucht |
+| **Die Medien** | Verlag Goldschmidt (Firbrook Herald, Firbrook Woche), Antenne Firwater GmbH, Kanal 9 GmbH | Verkauf, Abos, Werbung; von der Stadt nur die Anzeigen für die amtlichen Bekanntmachungen |
+
+**Der Kulturhaushalt der Stadt**
+
+| Posten | Betrag im Jahr |
+|---|---|
+| Stadtbibliothek, Musikschule, Volkshochschule | rund **1,5 Mio. €** |
+| drei Museen | rund **0,7 Mio. €** |
+| Zuschüsse an Vereine und Projekte | rund **0,3 Mio. €** |
+| Saalmieten und Veranstaltungen der Stadt, darunter der Neujahrsempfang | rund **0,3 Mio. €** |
+| Lichtspielhaus, Rücklage für Orgel und Schild | rund **0,2 Mio. €** |
+| **zusammen** | rund **3 Mio. €** |
+
+Was die Stadt bezahlt, ist das Gerüst: die Häuser, in denen gelernt, gelesen und ausgestellt wird. Alles, was darüber hinaus klingt und leuchtet, tragen andere, die Kur, die Kirchen, die Vereine und drei Medienhäuser, die von ihren Lesern, Hörern und Zuschauern leben.
+
+---
+
+## 14 · Was quer liegt
+
+- **Der große Saal im Advent.** Im Dezember gehört der große Saal im Kurhaus den Konzerten. Samstag im Kurhaus setzt im Dezember aus, und das Finale des Pokalabends wird im Studio von Kanal 9 ausgetragen.
+- **Zwei Heimspiele am selben Tag.** Dann geht der Fußball ins Radio und der Handball als Stream ins Netz; Kanal 9 zeigt beide in Abpfiff.
+- **Werbung in einem kleinen Tal.** Herald und Firbrook Woche, Antenne Firwater und Kanal 9 werben bei denselben Läden. Viele Geschäfte buchen alle drei, kleine wechseln im Jahr; darüber geredet wird freundlich, aber oft.
+- **Gälisch auf Sendung.** Die Gälische Gesellschaft wünscht sich mehr als die eine Stunde in Ceridwen Siegfrieds Abendlicht. Kanal 9 zeigt Liederabende und Ceilidh gelegentlich in Unser Verein.
+- **Der Bandabend.** Für die Festwiese gibt Amt 32 die Erlaubnis bis 23 Uhr. Um fünf vor elf spielt die letzte Band ihr letztes Lied, und um halb zwölf zieht das Jugendzentrum die Stecker.
+
+---
+
+## 15 · Ein Abend in der Stadt
+
+Ein erster Samstag im Februar. Um sechs liest Gwilym Thériault die Abendschau, die Brille in der Hand, und auf Antenne Firwater spielt Ceridwen Siegfried den Kirchenchor der Unterstadt, aufgenommen im Advent.
+
+Um sieben füllt sich der Saal der Stadtpfeifer: erster Samstag im Monat, Ceilidh. Russell MacKay ruft die Tänze, Romain Quinn spielt die Geige. Am Bahnhofsplatz brennt das Schild des Lichtspielhauses, es ist der Abend des Stummfilms, und Lola Caron setzt sich an die Orgel, ohne den Film zu kennen.
+
+Um Viertel nach acht geht im Kurhaus das Licht an: Samstag im Kurhaus, live auf Kanal 9. Die Fischerwiek tritt gegen Kirchacker an, Morwenna Paradis hält die Karten, und im Publikum sitzen die halben Straßen. Wer zu Hause bleibt, sieht zu oder hört Radio.
+
+Um halb elf kommt die Nachtausgabe, danach das Glockenspiel und das Testbild. Am nächsten Morgen steht im Herald, wer gewonnen hat, und am Mittwoch in der Firbrook Woche, wann die nächste Ceilidh ist.

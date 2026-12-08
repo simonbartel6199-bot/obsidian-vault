@@ -409,7 +409,7 @@ Hausnummern wechselseitig, links ungerade, rechts gerade, vom Ende zur Altstadtm
 | **Hotels und Pensionen** | Hauptplatz, Hauptstraßen: das Hotel am Markt und fünf bis sechs weitere Hotels mit zusammen rund 226 Zimmern | rund **400**, im Advent mehr | Themenband Sehenswürdigkeiten und Tourismus |
 | **Stadtverwaltung** | Rathaus (ST-08) und Bürgerbüro (ST-14) | rund **55** Stellen | Organisationsband Stadtverwaltung |
 | **Kathedrale** | ST-07 | rund **40**: Küster, Kirchenmusik, Dombauhütte, Führungen | Bauwerksbuch Kathedrale |
-| **Bildung und Kultur** | Bibliothek, Musikschule, Volkshochschule, Museum im Roten Turm, Tourist-Information | rund **90** | Themenband Bildung, Themenband Kultur und Medien *(vorgemerkt)*, Themenband Sehenswürdigkeiten und Tourismus |
+| **Bildung und Kultur** | Bibliothek, Musikschule, Volkshochschule, Museum im Roten Turm, Tourist-Information | rund **90** | Themenband Bildung, Themenband Kultur und Medien, Themenband Sehenswürdigkeiten und Tourismus |
 | **Post, Bank, Praxen, Apotheke** | Hauptstraßen | rund **150** | — |
 | **Büros** in den Obergeschossen | Hauptstraßen und Hauptplatz: Anwälte, Notar, Steuerberater, Architekten, Versicherungen | rund **350** | — |
 | **Kita** | am kleinen Platz | rund **15** | Themenband Kitas |

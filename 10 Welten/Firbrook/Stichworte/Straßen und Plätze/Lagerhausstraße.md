@@ -28,6 +28,8 @@ die Gewerbestraße zwischen den Lagerhäusern
   - [[Viertelband_Gartenfeld#Adressen]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]
 - [[Themenband_Kultur_und_Medien]]
   - [[Themenband_Kultur_und_Medien#12 · Das Lokalfernsehen]]
 - [[Themenband_Wirtschaft_und_Handel]]

@@ -39,3 +39,4 @@ Neujahrsgeläut, ganzes Hauptgeläut
   - [[Themenband_Kirchen_und_Glaube#10 · Was quer liegt]]
 - [[Themenband_Kultur_und_Medien]]
   - [[Themenband_Kultur_und_Medien#3 · Säle und Bühnen]]
+  - [[Themenband_Kultur_und_Medien#13 · Wer trägt und bezahlt]]

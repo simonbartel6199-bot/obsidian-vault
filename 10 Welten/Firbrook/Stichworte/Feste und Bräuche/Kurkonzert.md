@@ -34,6 +34,7 @@ Kurkonzert im Musikpavillon
   - [[Themenband_Gesundheitsversorgung#8 · Die Kur an der Quelle]]
 - [[Themenband_Kultur_und_Medien]]
   - [[Themenband_Kultur_und_Medien#5 · Musik]]
+  - [[Themenband_Kultur_und_Medien#13 · Wer trägt und bezahlt]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#Die Treffpunkte]]
   - [[Viertelband_Nordwest#Am Wochenende]]

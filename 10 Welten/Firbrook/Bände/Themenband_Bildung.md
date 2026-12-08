@@ -240,7 +240,7 @@
 
 **Wer das Tal verlässt.** Für die Berufsschule und jedes Studium außer an der Isla-Hochschule geht man aus dem Tal; rund die Hälfte eines Jahrgangs bleibt (Gesellschaftsstruktur).
 
-**Überschneidungen mit anderen Bänden.** Die Kitas stehen im Themenband Kitas, die Bibliothek im Themenband Kultur und Medien *(vorgemerkt)*, die Schulgebäude im Gebäudeführer, das Kloster im Bauwerksbuch Kloster, die Ämter im Organisationsband Stadtverwaltung, die Vereine an Schulen und Musikschule im Buch der kleinen Vereine.
+**Überschneidungen mit anderen Bänden.** Die Kitas stehen im Themenband Kitas, die Bibliothek im Themenband Kultur und Medien, die Schulgebäude im Gebäudeführer, das Kloster im Bauwerksbuch Kloster, die Ämter im Organisationsband Stadtverwaltung, die Vereine an Schulen und Musikschule im Buch der kleinen Vereine.
 
 ## 9 · Schulwege
 

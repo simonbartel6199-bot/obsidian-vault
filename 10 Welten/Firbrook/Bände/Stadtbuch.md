@@ -258,7 +258,7 @@ Was für die ganze Stadt und meist für das ganze Tal da ist. Gebäude im Gebäu
 | Bibliothek | Altstadt | ST-17 | im Band | Themenband Kultur und Medien |
 | Musikschule, Volkshochschule | Altstadt | ST-18, ST-19 | im Band | Themenband Bildung |
 | Jugendzentrum | Fischerwiek, am Schulzentrum | — | im Band | Themenband Bildung |
-| Roter Turm mit Museum | Altstadt | ST-54 | im Band | Themenband Kultur und Medien *(vorgemerkt)* |
+| Roter Turm mit Museum | Altstadt | ST-54 | im Band | Themenband Kultur und Medien |
 | Burg mit Burgmuseum | Unterstadt, Burghügel | ST-34 | Stiftung der Burgherren | Bauwerksbuch Burg |
 
 ### Glaube

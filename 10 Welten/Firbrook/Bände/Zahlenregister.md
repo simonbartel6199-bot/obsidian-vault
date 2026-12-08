@@ -174,6 +174,7 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Antenne Firwater: Hörer am Werktag | rund 12.000 | Personen | TB KuM 11 |
 | Kanal 9: Beschäftigte | rund 45 | Personen | TB KuM 12 |
 | Kanal 9: Zuschauer der Abendschau | rund 6.000 | Personen | TB KuM 12 |
+| Kulturhaushalt: drei Häuser / Museen / Zuschüsse / Veranstaltungen / Lichtspielhaus | rund 1,5 / 0,7 / 0,3 / 0,3 / 0,2 | Mio. € im Jahr | TB KuM 13 |
 | Herkunft der Gäste: eigenes Land / Ausland | rund zwei Drittel / ein Drittel | – | TB ST 11 |
 | Eintritt Schaubergwerk / Führung Caisteal Nèill | 8 (Gästekarte 7, Kinder 4) / 4 (Gästekarte 3) | € | TB ST 10 |
 | Gäste mit Anreise per Bahn | rund ein Drittel (Advent fast die Hälfte), rund 100.000 | im Jahr | TB ST 9 |
