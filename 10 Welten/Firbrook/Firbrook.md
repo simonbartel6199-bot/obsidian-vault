@@ -49,7 +49,7 @@ tags: [welt, firbrook]
 ## Stichwortnotizen
 | Ordner | Notizen | Übersicht |
 |---|---|---|
-| `Stichworte/Bauwerke` | 115 | [[Bauwerke.base]] |
+| `Stichworte/Bauwerke` | 116 | [[Bauwerke.base]] |
 | `Stichworte/Ereignisse` | 80 | [[Ereignisse.base]] |
 | `Stichworte/Feste und Bräuche` | 56 | [[Feste und Bräuche.base]] |
 | `Stichworte/Natur und Landschaft` | 63 |  |

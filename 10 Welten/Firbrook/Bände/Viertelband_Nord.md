@@ -323,6 +323,7 @@ Wartehäuschen aus grauem Bruchstein mit Steinplattendach, wie die Häuser der U
 | **Glaube** | die **Kirche der Unterstadt** mit Kirchhof, die Pfarrkirche der alten Familien | am Dónalsplatz (ST-38) |
 | **Sport und Baden** | die **Arena** für Eishockey, Handball, Konzerte und Messen; das **Hallenbad** von 1911 und das **Freibad** | im Arenapark (ST-35, ST-36) |
 | **Sicherheit** | die **Polizeiinspektion** der Stadt | an der Ategnatastraße hinter dem Rhiannonring (ST-37) |
+| **Gesundheit** | zwei **Hausarztpraxen** im Erdgeschoss alter Steinhäuser am Aubry-Ring; die **Apotheke am Dónalsplatz** von Arjun Gupta, gegenüber der Kirche *(Entwurf)* | Aubry-Ring, Dónalsplatz 4 |
 | **Bildung** | die **Grundschule Unterstadt** an der Nualastraße; zwei **Kitas** im Süden und Osten des Viertels | Wohngebiet |
 | **Einkaufen** | kein Supermarkt; der **Bäcker im Speicher** am Speicherplatz; ein **Dorfladen** am Dónalsplatz mit dem Nötigsten, Post und Zeitung; **Hofläden** an den Gehöften mit Eiern, Milch, Käse, Lammfleisch und Wolle; an der Arena die Läden der Vereine | Speicherplatz, Dónalsplatz, Ambigatosring |
 | **Gasthaus** | die **Burgschenke** oben; unten ein Wirtshaus am Dónalsplatz | Burg, Dónalsplatz |

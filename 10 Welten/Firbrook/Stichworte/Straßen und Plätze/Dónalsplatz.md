@@ -47,6 +47,8 @@ der Platz vor der Kirche
   - [[Terminregister#Frühling]]
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]
+- [[Themenband_Gesundheitsversorgung]]
+  - [[Themenband_Gesundheitsversorgung#4 · Praxen und Apotheken in den Vierteln]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Die Kirche der Unterstadt]]
   - [[Themenband_Kirchen_und_Glaube#7 · Friedhöfe und Kirchhöfe]]

@@ -37,6 +37,7 @@ Der Nationalpark umfasst ca. 407 km², das ganze Gebirge außerhalb der Gemeinde
   - [[Buch_der_kleinen_Vereine#Angelverein Firwater]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]
+  - [[Gebaeudefuehrer#ST-66 · Bergrettungswache · C]]
   - [[Gebaeudefuehrer#ST-49 · Berggasthäuser · E]]
   - [[Gebaeudefuehrer#ST-50 · Karseehütte · E]]
   - [[Gebaeudefuehrer#ST-51 · Teehäuser · E]]

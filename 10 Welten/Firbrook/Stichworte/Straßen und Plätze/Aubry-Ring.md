@@ -136,6 +136,7 @@ durch Kanal- und Bahnhofsviertel über die vorhandenen Straßen, über die Ringb
 - [[Themenband_Gesundheitsversorgung]]
   - [[Themenband_Gesundheitsversorgung#1 · Überblick]]
   - [[Themenband_Gesundheitsversorgung#3 · Das Medizinische Versorgungszentrum]]
+  - [[Themenband_Gesundheitsversorgung#4 · Praxen und Apotheken in den Vierteln]]
   - [[Themenband_Gesundheitsversorgung#Haus am Eannaplatz in Kirchacker]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#1 · Überblick]]

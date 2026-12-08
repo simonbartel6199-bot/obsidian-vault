@@ -22,11 +22,11 @@ tags: [firbrook, stichwort, person, entwurf]
 - Gefahrstoffe
 - Apotheke, Öffnungszeiten
 - schlank, schmales Gesicht, kurzer schwarzer Bart, Seitenscheitel; Apotheker in der Unterstadt, klärt nach jedem Gefahrguteinsatz, was wirklich giftig war; Experte der Wehr für Chemie und Gefahrstoffe, leitet im Jahreslauf die Gefahrgutübungen
-- Praxen an der Hauptstraße
-- Apotheke in der Unterstadt
+- zwei Hausarztpraxen am Aubry-Ring *(Entwurf)*
+- Apotheke am Dónalsplatz, Dónalsplatz 4 *(Entwurf)*
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Unterstadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Unterstadt]] · [[Aubry-Ring]] · [[Dónalsplatz]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]

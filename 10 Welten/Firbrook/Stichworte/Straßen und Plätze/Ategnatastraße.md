@@ -23,7 +23,7 @@ Grenze zur Unterstadt, vom Nordtor an Stadtverwaltung, Friedhof und Stadion vorb
 - Unterstadt: Name nach: Ategnata, der Gründerin, deren Dorf am Wall an dieser Straße lag
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Unterstadt]] · [[Polizeiinspektion (Unterstadt)]] · [[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]] · [[Stadtverwaltung (Klosterbrunn)]] · [[Polizeiinspektion]] · [[Tag der offenen Tür der Polizeiinspektion]] · [[Laternentag]]
+- [[Klosterbrunn]] · [[Unterstadt]] · [[Bergrettungswache (Firbrook)]] · [[Polizeiinspektion (Unterstadt)]] · [[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]] · [[Stadtverwaltung (Klosterbrunn)]] · [[Polizeiinspektion]] · [[Tag der offenen Tür der Polizeiinspektion]] · [[Laternentag]]
 
 ## Fundstellen
 - [[Viertelband_Nordwest]]
@@ -63,6 +63,7 @@ Grenze zur Unterstadt, vom Nordtor an Stadtverwaltung, Friedhof und Stadion vorb
   - [[Gebaeudefuehrer#ST-35 · Arena · A]]
   - [[Gebaeudefuehrer#ST-37 · Polizeiinspektion · C]]
   - [[Gebaeudefuehrer#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]
+  - [[Gebaeudefuehrer#ST-66 · Bergrettungswache · C]]
 - [[Organisationsband_Bergbahnen]]
   - [[Organisationsband_Bergbahnen#4 · Standorte]]
   - [[Organisationsband_Bergbahnen#13 · Verhältnis zu anderen Organisationen]]

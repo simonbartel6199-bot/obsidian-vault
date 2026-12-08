@@ -3939,6 +3939,59 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 - **Zierrat:** an allen Stationen Schriftbänder in geschnitzten Holzlettern, Laternen an den Stützen der Hallen.
 
 
+### ST-66 · Bergrettungswache · **C** *(Entwurf)*
+
+*Baujahr 2006 · Rustikalstil der Nationalparkbauten wie die Talstation; Feldstein, Rundholz und Zedernschindeln · außerhalb der Ortslage, neben der Talstation der Seilbahn · Ategnatastraße 39*
+
+**Adresse:** Ategnatastraße 39
+
+**Geschichte**
+- **1951 · In der Talstation:** Rory MacAskill gründet die Bergwacht an der Talstation; bis 2006 hat sie dort einen Raum im Erdgeschoss und einen Schuppen für das Gerät.
+- **2006 · Das eigene Haus:** Jacqueline Lyons sammelt das Geld mit Spenden, Brief für Brief; die Stadt gibt das Grundstück, gebaut wird im Stil der Talstation.
+- **Heute:** Wache und Einsatzzentrale der Bergwacht, Schulungsraum für Jugend und Ausbildung, Saal der Versammlungen. An der Wand zur Talstation hängt die Tafel für die Toten von 1994.
+
+**Lage und Grundriss.**
+
+| Bauteil | Grundfläche | Geschosse | Lage |
+|---|---|---|---|
+| Wache | **30 × 14 m** | EG, OG, Dachboden | traufständig zur Ategnatastraße, Giebel zur Talstation |
+| Vorplatz | **32 × 16 m** | – | vor den Toren, Zufahrt von der Ategnatastraße |
+| Auslauf der Hunde | ca. **14 × 8 m** | – | hinter dem Haus, zum Weiher |
+
+**Höhen.**
+
+| Bauteil | Traufe | First |
+|---|---|---|
+| Wache | **ca. 7,8 m** (Sockel **0,3 m**, EG **4,5 m**, OG **3,0 m**) | **ca. 14,8 m** (Satteldach **45°**) |
+| Kamin | – | **ca. 16 m**, Feldstein, am Giebel zur Talstation |
+
+**Wand.** Erdgeschoss aus grauem und ockerfarbenem Feldstein in Zyklopenmauerwerk, an den Ecken größere Steine, die Fugen tief zurückliegend. Obergeschoss aus geschältem Rundholz, dunkel lasiert, die Balkenköpfe an den Ecken vorstehend. Zwischen den Geschossen ein Gurt aus Rundholz mit Schnitzerei: Seil, Pickel und Edelweiß im Wechsel, über die ganze Länge.
+
+**Dach.** Steiles Satteldach mit **45°** aus Zedernschindeln mit drei Reihen Schneefanggittern; weiter Dachüberstand von **ca. 1,2 m** auf geschnitzten Pfetten; an jeder Langseite **drei** Schleppgauben; am Giebel zur Talstation der Kamin aus Feldstein über den First.
+
+**Fahrzeughalle.**
+- **Tore:** **vier** Tore zum Vorplatz, je **3,5 m** breit und **4,0 m** hoch, Sektionaltore in Holzoptik, dunkelgrün, mit einem Glasband in Augenhöhe.
+- **Pfeiler:** zwischen den Toren aus Feldstein, **1,2 m** breit.
+- **Licht:** über jedem Tor eine Laterne aus Schmiedeeisen wie an den Hallen der Seilbahn, darüber eine blaue Kennleuchte für den Alarm.
+- **Stellplätze:** **sechs**; in Tor 1 und Tor 4 je zwei kurze Fahrzeuge hintereinander, Sprinter und Crafter je ein Tor.
+
+**Eingang und Zeichen.** Am Giebel zur Ategnatastraße unter einem Vordach auf **zwei** Rundholzstützen; Tür aus Lärche mit einem Fenster in Kreuzform. Darüber ein Schriftband in geschnitzten Holzlettern „BERGWACHT FIRBROOK · 1951“, daneben das Zeichen der Bergwacht in Schmiedeeisen, **1,2 m** hoch.
+
+**Tafel von 1994.** An der Wand zur Talstation, in Augenhöhe auf dem Feldstein, eine Bronzetafel von **ca. 0,8 × 1,2 m** mit den Namen der sechs Toten, dem Datum und einer Kabine im Relief. Davor eine Steinbank; am 16. Januar stehen dort Kerzen.
+
+**Räume innen.**
+
+| Raum | Lage | Maße | Höhe | Ausführung |
+|---|---|---|---|---|
+| Fahrzeughalle | EG, Mitte und Süd | **ca. 20 × 13,5 m** | **4,5 m** | Beton mit Rinne; Abgasabsaugung; Ladeerhaltung; an der Rückwand Haken für Seile und Gurte |
+| Werkstatt und Gerätelager | EG, Nord | **ca. 5 × 13,5 m** | **4,5 m** | Werkbank, Regale bis unter die Decke, Prüfplatz für Seile |
+| Trockenraum | EG, Nord, an der Werkstatt | **ca. 4 × 6 m** | **4,5 m** | Seile von der Decke, Lüfter, Bänke für die Schuhe |
+| Zwinger | EG, Rückseite | **vier** Boxen je **ca. 2 × 3 m** | – | mit Tür zum Auslauf hinter dem Haus |
+| Einsatzzentrale | OG, über dem Eingang | **ca. 6 × 5 m** | **3,0 m** | Funk, Lagekarte des Tals an der Wand, Fenster zur Seilbahn |
+| Schulungsraum und Saal | OG, Mitte | **ca. 13 × 8 m** | **3,0 m** | für **40** Personen; offene Dachbalken, Dielen aus Lärche; an der Stirnwand die Fotos aller Einsatzleiter seit 1951 |
+| Küche | OG, am Saal | **ca. 5 × 5 m** | **3,0 m** | langer Tisch, großer Topf auf dem Herd |
+| Ruheraum | OG, Nord | **ca. 5 × 5 m** | **3,0 m** | **vier** Betten für den Wachdienst |
+
 ### ST-47 · Lawinengalerien an den Passstraßen West und Ost · **C**
 
 *Baujahre 1790–1820, verlängert und verstärkt nach 1951 · gewölbte Schutzgalerien aus Bruchstein nach Art der Passgalerien des 19. Jahrhunderts · außerhalb der Ortslage, Passstraße West auf ca. 1.740 m und Passstraße Ost auf ca. 1.260 m · an der Passstraße, ohne Hausnummer*
@@ -4656,6 +4709,7 @@ Stufe C: 4 · Stufe E: 1 · zusammen 5 Einträge.
 | ST-63 | Grand Hôtel de la Gare | B | Stadt, Gartenfeld |
 | ST-64 | Trainingszentrum Firbrook Athletic | B | Stadt, Unterstadt |
 | ST-65 | Spital der Nuala | A | Stadt, Neustadt |
+| ST-66 | Bergrettungswache *(Entwurf)* | C | Stadt, außerhalb der Ortslage |
 | DK-01 | Das Bergdorf mit seinen Bauernhöfen | E | Glenhaven, Ortslage |
 | DK-02 | Kirche mit Kirchhof | C | Glenhaven, Ortslage |
 | DK-03 | Rathaus | C | Glenhaven, Ortslage |

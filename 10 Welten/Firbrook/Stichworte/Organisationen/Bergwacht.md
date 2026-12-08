@@ -75,6 +75,7 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Buch_der_kleinen_Vereine#Bergsteigerverein Firbrook]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]
+  - [[Gebaeudefuehrer#ST-66 · Bergrettungswache · C]]
   - [[Gebaeudefuehrer#ST-52 · Schutzhütten · E]]
 - [[Organisationsband_Bergbahnen]]
   - [[Organisationsband_Bergbahnen#1 · Überblick, Träger und Finanzierung]]

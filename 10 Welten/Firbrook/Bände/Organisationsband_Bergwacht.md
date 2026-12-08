@@ -18,7 +18,7 @@
 | **Finanzierung** | **Land:** Zuschüsse für Fahrzeuge, Funk und Ausrüstung. **Krankenkassen:** eine Pauschale je Einsatz mit Patient. **Seilbahn:** ein Vertrag über den Pistendienst im Skigebiet und die Bergung aus der Bahn. **Stadt:** das Grundstück der Wache und ein jährlicher Zuschuss. **Spenden und Fördermitglieder** für alles Übrige |
 | **Wer über Anschaffungen entscheidet** | der Vorstand des Vereins mit der Bereitschaftsleitung; Fahrzeuge mit Zuschuss des Landes nach dessen Zusage |
 | **Zuständigkeitsgebiet** | das ganze Gebirge um das Tal: Nationalpark, Almen, Gletscher und Hütten, das Skigebiet am Hausberg mit Pisten, Liften und Rodelweg, die Seilbahn und die Passstraßen außerhalb der Dörfer |
-| **Standorte** | **Bergrettungswache** an der Talstation der Seilbahn (GF ST-46); **Stützpunkt** in der Bergstation; die Schutzhütten im Gebirge als Unterstand (Kapitel 4) |
+| **Standorte** | **Bergrettungswache** an der Talstation der Seilbahn (GF ST-66 *(Entwurf)*, ST-46); **Stützpunkt** in der Bergstation; die Schutzhütten im Gebirge als Unterstand (Kapitel 4) |
 | **Personalstärke** | rund **70** aktive Einsatzkräfte, rund **15** Anwärterinnen und Anwärter, rund **20** in der Jugend; dazu rund **800** Fördermitglieder |
 | **Fahrzeugzahl** | 6 Fahrzeuge, dazu Schneemobile, Quad und Anhänger (Kapitel 5) |
 | **Gründung** | **1951**, im Lawinenwinter, durch den Bergführer Rory MacAskill |
@@ -170,7 +170,7 @@ Eine Wintersaison hat rund 120 Tage. Der Pistendienst braucht an jedem Tag 3 Ein
 
 ### Bergrettungswache, Ategnatastraße 39
 
-Das eigene Haus der Bergwacht steht neben der Talstation (GF ST-46), am Ende der Ategnatastraße, vor dem Weiher Nordost. Gebaut im Stil der Talstation: Erdgeschoss aus Feldstein, Obergeschoss aus Rundholz, steiles Satteldach mit Zedernschindeln. Das Grundstück gehört der Stadt, das Haus dem Verein.
+Das eigene Haus der Bergwacht (GF ST-66 *(Entwurf)*) steht neben der Talstation (GF ST-46), am Ende der Ategnatastraße, vor dem Weiher Nordost. Gebaut im Stil der Talstation: Erdgeschoss aus Feldstein, Obergeschoss aus Rundholz, steiles Satteldach mit Zedernschindeln. Das Grundstück gehört der Stadt, das Haus dem Verein.
 
 | Geschoss | Räume |
 |---|---|

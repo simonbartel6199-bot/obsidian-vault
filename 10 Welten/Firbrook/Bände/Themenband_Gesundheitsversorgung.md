@@ -149,7 +149,7 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 | **Gartenfeld** | Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie | **drei**: am Bahnhofsplatz 1, am Proinsiasplatz 3, an der Herluinstraße 116 | Priya Kennedy (38), Solène Mercier (35), Aurélie Chevalier-Brandt (44), Teodora Vasileiou (41) |
 | **Fischerwiek** | Hausarzt Sveinssonstraße 24, Kinderarztpraxis Dr. Bancroft Sveinssonstraße 28, Zahnarzt Sveinssonstraße 22 | Sveinssonstraße 26 | Dr. Kelly Bancroft (44) |
 | **Klosterbrunn** | das Krankenhaus; Ärztinnen und Ärzte mit Praxis im Erdgeschoss ihrer Cottages; Physiotherapie | **Apotheke am Park**, Ó-Ceallaigh-Straße 32 | Hannah Sutherland (36) und Kiana Saleh (33), die die Apotheke gemeinsam führen; Virginie Archambault (43), Yuki Sato (26) |
-| **Unterstadt** | Praxen an der Hauptstraße | Apotheke in der Unterstadt | Arjun Gupta (35) |
+| **Unterstadt** | zwei Hausarztpraxen am Aubry-Ring *(Entwurf)* | **Apotheke am Dónalsplatz**, Dónalsplatz 4 *(Entwurf)* | Arjun Gupta (35) |
 | **Kirchacker** | das Versorgungszentrum (Kapitel 3) | im Versorgungszentrum | Kapitel 3 |
 
 **Die Apotheken.** Die Apotheken teilen sich die Nacht- und Wochenenddienste im Wechsel; Hannah Sutherland hat den Plan von halb Klosterbrunn im Kopf und reicht nachts durch die Klappe, wenn nötig, auch eine Tasse Tee. Natalie Winter in der Neustadt und Hannah Sutherland am Park mischen noch Salben mit **Steinöl** nach einem alten Rezept aus dem Tal; im Winter verkaufen sie mehr davon als Hustensaft.
