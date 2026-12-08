@@ -93,6 +93,7 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
   - [[Themenband_Kitas#6 · Alltag und Jahreslauf]]
 - [[Themenband_Kultur_und_Medien]]
   - [[Themenband_Kultur_und_Medien#5 · Musik]]
+  - [[Themenband_Kultur_und_Medien#7 · Bildende Kunst und Kunsthandwerk]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#1 · Überblick]]
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]

@@ -47,6 +47,8 @@ vom Osttor südlich an der Kathedrale vorbei an die Südostecke
   - [[Stadtband#Straßenbahn]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Wie man hinkommt]]
+- [[Themenband_Kultur_und_Medien]]
+  - [[Themenband_Kultur_und_Medien#7 · Bildende Kunst und Kunsthandwerk]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
   - [[Themenband_Nahverkehr#Linie 2 an einem Sommermorgen]]

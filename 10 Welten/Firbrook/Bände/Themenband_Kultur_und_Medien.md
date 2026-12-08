@@ -141,3 +141,19 @@ Der Lesesaal ist der schönste Raum, den die Stadt verleiht. Unter dem Oval sitz
 | **Geld** | Von den rund 1,5 Mio. € der Stadt für die drei Häuser gehen rund **0,6 Mio.** an die Bibliothek, rund **0,6 Mio.** an die Musikschule und rund **0,3 Mio.** an die Volkshochschule; den Rest decken Gebühren und Entgelte |
 
 Die drei Häuser liegen an drei kleinen Plätzen im Gassenviertel, keine fünf Minuten voneinander. Wer donnerstags zur Geige geht, holt sich danach ein Buch und sieht durchs Fenster der Volkshochschule die Leute beim Kränzebinden.
+
+---
+
+## 7 · Bildende Kunst und Kunsthandwerk
+
+| Feld | Angabe |
+|---|---|
+| **Wo** | Ateliers in den Speichern am Speicherufer und an der Ringbrücke; Werkstätten des Kunsthandwerks in den Gassen der Neustadt (Isobelgasse, Zunftgasse, Pilgerstraße); Maler und Weberin in der Fischerwiek; Lüftlmalerei in Neelville, Schnitzerei in Candlewick |
+| **Galerie** | eine: die **Galerie am Speicherufer** von Antoine Avril, im unteren Speicher; Ausstellungen der Maler aus dem Tal, nachmittags offen |
+| **Ausstellen** | dazu die Sonderausstellungen der Museen (Kapitel 2) und der Lesesaal der Bibliothek, in dem im Winter Fotografien hängen |
+| **Kunsthandwerk** | Glas, Gold, Ton, Holz, Weberei; fast alles wird in der Werkstatt verkauft, durchs Fenster sieht man zu |
+| **Verkauf** | das meiste im Advent, auf dem Weihnachtsmarkt und in den Werkstätten selbst |
+| **Offene Speicher** | am ersten Oktoberwochenende stehen alle Ateliers und Werkstätten der Stadt offen, Samstag und Sonntag |
+| **Kunst am Bau** | Standbild der Fürstin Rhiannon, Brunnen am Hauptplatz von 1730, die Bildhauerei an Kathedrale und Häusern (Gebäudeführer, Bauwerksbücher); Denkmalschutz bei Amt 63, der Unterhalt der städtischen Stücke bei Amt 65, an der Kathedrale die Dombauhütte |
+
+Firbrook hat kein Kunstmuseum und keinen Kunstverein, aber in jedem zweiten Speicher ein Atelier. Die Maler malen, was sie aus dem Fenster sehen: die Dächer, die Ringbrücke, die Altwiek. Gekauft werden die Bilder von Leuten, die genau dieses Fenster kennen. Das Kunsthandwerk lebt von den Gästen und vom Advent: Kugeln aus der Glasbläserei Faber, Krippenfiguren von Sartorius, Sterne aus Zirbe aus Candlewick. Den Rest des Jahres arbeiten die Werkstätten für die Leute aus dem Tal: Ringe, Geschirr, Läufer. Nur am ersten Oktoberwochenende, bei den Offenen Speichern, gehen die Leute aus der Stadt einmal selbst von Tür zu Tür.

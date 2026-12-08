@@ -35,5 +35,7 @@ hinter dem Rathaus von der Untertorstraße nach Westen, ca. 490 m
   - [[Stadtbuch#Im Jahreslauf]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
+- [[Themenband_Kultur_und_Medien]]
+  - [[Themenband_Kultur_und_Medien#7 · Bildende Kunst und Kunsthandwerk]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#2 · Neustadt]]

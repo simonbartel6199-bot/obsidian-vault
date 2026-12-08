@@ -102,6 +102,8 @@ Weihnachtsmarkt der Stadt
   - [[Themenband_Infrastruktur#10 · Ein Tag im Tal]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#11 · Wenn die Glocken läuten]]
+- [[Themenband_Kultur_und_Medien]]
+  - [[Themenband_Kultur_und_Medien#7 · Bildende Kunst und Kunsthandwerk]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#9 · Was quer liegt]]
   - [[Themenband_Nahverkehr#Linie 1 an einem Adventsabend]]
