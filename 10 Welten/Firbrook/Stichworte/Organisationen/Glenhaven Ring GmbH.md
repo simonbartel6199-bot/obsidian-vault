@@ -24,7 +24,7 @@ Betreibt die Rennstrecke mit Strecke, Veranstaltungen, Hotel und Restaurant im C
 
 ## Personen (19)
 - [[Sadwyn Avril]] (45) · Streckendienst, Fahrer Safety Car 1
-- [[Jennifer Bradshaw]] (51) · stellvertretende Rennleiterin
+- [[Jennifer Bradshaw]] (51) · stellvertretende Rennleiterin, Rennleiterin Stufe A
 - [[Sabrina Dubé]] (48) · Empfangschefin, Vertreterin MacLean
 - [[Élise Evans]] (42) · Veranstaltungen und Verkauf
 - [[Devin Khoury]] (60) · Abschnittsleiter 1, Kurve 1 bis 5
@@ -69,6 +69,8 @@ Betreibt die Rennstrecke mit Strecke, Veranstaltungen, Hotel und Restaurant im C
   - [[Terminregister#Advent und Weihnachten]]
   - [[Terminregister#Winter]]
   - [[Terminregister#Sommer]]
+- [[Themenband_Bildung]]
+  - [[Themenband_Bildung#4 · Berufliche Bildung]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#1 · Überblick]]
   - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]

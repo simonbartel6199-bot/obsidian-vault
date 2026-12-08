@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-51 Jahre · stellvertretende Rennleiterin · Glenhaven Ring GmbH
+51 Jahre · stellvertretende Rennleiterin, Rennleiterin Stufe A · stellvertretende Rennleiterin · Glenhaven Ring GmbH
 
 ## Stichworte
 - Ärztin in der Stadt, an Renntagen frei

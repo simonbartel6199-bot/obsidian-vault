@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - Veranstaltungen und Verkauf
-- Sportwartin
+- Sportwartin Stufe A
 - –
 
 ## Verbunden mit

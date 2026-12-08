@@ -188,7 +188,7 @@ Mit einem Zehntel Reserve **rund 300** bei einem Rennen des Clubs; bei den groß
 | **Eugénie Young** | 38 | Elektrik und Zeitnahme | Strecke und Technik | Elektronikerin | – |
 | **Sadwyn Avril** | 45 | Streckendienst, Fahrer Safety Car 1 | Strecke und Technik | Rennlizenz | – |
 | **Élise Evans** | 42 | Leiterin | Veranstaltungen und Verkauf | Veranstaltungskauffrau | – |
-| **Kendra Penney** | 33 | Koordination der Streckenposten | Veranstaltungen und Verkauf | Sportwartin | – |
+| **Kendra Penney** | 33 | Koordination der Streckenposten | Veranstaltungen und Verkauf | Sportwartin Stufe A | – |
 | **Aisling Lapointe** | 49 | Leiterin | Verwaltung | Bilanzbuchhalterin | – |
 | **Alexanne Lindahl** | 41 | Buchhaltung, Vertreterin Lapointe | Verwaltung | – | Teilzeit, nachmittags nicht |
 | **Matthias MacLean** | 58 | Direktor | Hotel | Hotelbetriebswirt | – |
@@ -201,7 +201,7 @@ Mit einem Zehntel Reserve **rund 300** bei einem Rennen des Clubs; bei den groß
 | Name | Alter | Rolle | Verfügbarkeit |
 |---|---|---|---|
 | **Vito McGrath** | 51 | Rennleiter bei den Rennen des Clubs, sonst Streckenverantwortlicher | – |
-| **Jennifer Bradshaw** | 51 | stellvertretende Rennleiterin | Ärztin in der Stadt, an Renntagen frei |
+| **Jennifer Bradshaw** | 51 | stellvertretende Rennleiterin, Rennleiterin Stufe A | Ärztin in der Stadt, an Renntagen frei |
 | **Devin Khoury** | 60 | Abschnittsleiter 1, Kurve 1 bis 5 | – |
 | **Hayley Langlois** | 43 | Abschnittsleiterin 2, Kurve 6 bis 9 | – |
 | **Cederic Paulsen** | 30 | Abschnittsleiter 3, Kurve 10 bis 13 mit Start und Ziel | – |
@@ -227,3 +227,34 @@ Mit einem Zehntel Reserve **rund 300** bei einem Rennen des Clubs; bei den groß
 **Hayley Langlois (43), Abschnittsleiterin 2** — aus Glenhaven, ihre Mutter stand schon an Kurve 7. Ihr Abschnitt hat die Bergauf-Gerade, im Winter die schwierigste Stelle.
 
 **Cederic Paulsen (30), Abschnittsleiter 3** — der jüngste Abschnittsleiter, seit 2022 dabei. Hat Start und Ziel und die Boxengasse und plant die Besetzung der Posten am Tablet statt auf Papier.
+
+---
+
+## 7 · Qualifikationen und Ausbildungswege
+
+**Grundqualifikation.** Jede Kraft in Strecke und Technik hat nach der Einarbeitung die Unterweisung für Bergung und Boxengasse und die Unterweisung für Hochvoltfahrzeuge, ausgenommen Neue in ihren ersten drei Monaten, die nur mit einem Erfahrenen an die Strecke gehen. Im Hotel und im Clubhaus gelten die Regeln ihres Fachs: Hygieneschulung, Ersthelfer in jeder Schicht, Brandschutzhelfer auf jeder Etage.
+
+**Zusatzqualifikationen.**
+
+| Person | Qualifikation | Zuordnung |
+|---|---|---|
+| Sylvain Lachance | Kfz-Meister, Fachkraft für Arbeitssicherheit | Strecke und Technik |
+| Floyd Ménard | Kfz-Meister, Kranführer, Ausbilder | Werkstatt |
+| Eugénie Young | Elektronikerin, Hochvolt-Fachkraft | Elektrik und Zeitnahme |
+| Sadwyn Avril | Rennlizenz, Lehrgang für Safety-Car-Fahrer | Streckendienst |
+| Kendra Penney | Sportwartin Stufe A, Ausbilderin der Anwärter | Streckenposten |
+| Vito McGrath | Rennleiter Stufe A | Club |
+| Jennifer Bradshaw | Ärztin, Rennleiterin Stufe A | Club |
+| Devin Khoury, Hayley Langlois, Cederic Paulsen | Abschnittsleiter | Club |
+
+**Der Weg an die Strecke, ehrenamtlich.**
+1. **Ab 16** in der Zeitnahme; an die Strecke erst ab 18.
+2. **Anwärter (Stufe D), ab 18:** ein Abend Einführung im Clubhaus, dann mindestens drei Einsätze an einem Posten neben einem erfahrenen Sportwart, den Kendra Penney einteilt, und ein Schulungstag im Frühjahr.
+3. **Sportwart Clubsport (Stufe C):** Lehrgang mit Prüfung im Clubhaus, jedes Jahr im März; danach steht man allein an der Flagge.
+4. **Stufe A und Postenleiter:** nach einigen Jahren und weiteren Lehrgängen.
+5. **Abschnittsleiter:** bestimmt der Club aus den erfahrenen Postenleitern.
+6. **Leiter der Streckensicherung, dann Rennleiter:** eigener Lehrgang mit Prüfung beim Verband; so sind McGrath und Bradshaw Rennleiter geworden.
+
+**Der Weg in die Gesellschaft, angestellt.** Die Gesellschaft bildet jedes Jahr eine Kfz-Mechatronikerin oder einen Kfz-Mechatroniker aus, bei Ménard; das zweite Lehrjahr gehört zur Hälfte dem Streckendienst. Das Hotel bildet jedes Jahr drei Hotelfachleute und Köche aus, das Clubhaus einen Koch. Viele kommen über das Ehrenamt: Wer drei Jahre an der Strecke stand, wird bei freien Stellen zuerst gefragt.
+
+**Safety Car fahren.** Nur mit Rennlizenz und dem Lehrgang zum Safety-Car-Fahrer bei einer der großen Serien, die hier fahren; weil beide Safety Cars elektrisch sind, gehört die Hochvolt-Unterweisung dazu.
