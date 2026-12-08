@@ -374,3 +374,9 @@
 |---|---|---|---|---|---|---|
 | Bergungsübung | Jedes Jahr; September; April | *(offen)* | *(offen)* | Organisationsband Bergbahnen 7 | Zeitangabe · Übung | Jedes Jahr. Unterweisung aller vor der Wintersaison; Erste Hilfe alle zwei Jahre; Bergungsübung mit der Bergwacht im September; die Revisionen im April und November sind für die We… |
 | Weihnachtsfeier | Weihnachten | *(offen)* | *(offen)* | Organisationsband Bergbahnen 11 | Zeitangabe · Fest | Die Weihnachtsfeier. Am letzten Sternfahrtabend vor Weihnachten fährt nach Betriebsschluss eine Kabine mit allen Bergbahnern zur Mittelstation; dort gibt es Glühwein auf der Verand… |
+
+### Aus Organisationsband Rennstrecke · 2026-12-08
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Die Dankesfeier | November | *(offen)* | *(offen)* | Organisationsband Rennstrecke 11 | Zeitangabe · Fest | / Die Dankesfeier / im November / Der Club ehrt im Saal des Clubhauses die Posten für 10, 25 und 40 Jahre. / |
