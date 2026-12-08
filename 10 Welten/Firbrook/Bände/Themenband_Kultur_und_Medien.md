@@ -109,3 +109,35 @@ Das Lichtspielhaus ist das Kino des ganzen Tals. Die Leute aus Glenhaven, Neelvi
 Firbrook ist eine Stadt, in der man Musik eher hört als besucht. Zur vollen Stunde spielt das Glockenspiel, sonntags im Sommer das Kurorchester im Park, und dienstags hört der Dónalsplatz der Orgel beim Üben zu. Die großen Konzerte gehören den Kirchen und der Arena. Das Kurorchester spielt seit 1834 für die Gäste, und seit auch die Leute aus der Stadt im Pavillon sitzen, spielt es für beide.
 
 Wer ein Instrument lernt, lernt es an der Musikschule. Wer danach weiterspielen will, findet im Tal fast immer jemanden: Die Pipe Band marschiert auf der Festwiese, die Blaskapelle spielt auf dem Anger, die Chöre singen in ihren Kirchen, und die Jugendlichen spielen im Proberaum gegenüber den Schulen. Einmal im Jahr, am letzten Samstag vor den Sommerferien, gehört die Festwiese den Bands aus dem Proberaum; Findlay Gibson schleppt dafür die Verstärker hinüber, die er das Jahr über geflickt hat.
+
+---
+
+## 6 · Bibliothek, Musikschule und Volkshochschule
+
+### Die Stadtbibliothek
+
+| Feld | Angabe |
+|---|---|
+| **Träger** | die Stadt, Amt 40 |
+| **Haus** | das Steinhaus an der Köhlergasse 10 (GF ST-17): Ausleihe und Kinderbibliothek in der Halle im Erdgeschoss, darüber der Lesesaal |
+| **Leitung** | **Leonard Fink** (60), dazu Bibliothekarin **Julie Voss** (25) |
+| **Personal** | rund **8**, zum Teil in Teilzeit |
+| **Bestand** | rund **45.000** Medien: Bücher, Zeitschriften, Hörbücher, Filme und Noten; dazu die alten Bestände aus der Bücherei von 1763 im Lesesaal |
+| **Nutzung** | rund **4.500** Leserinnen und Leser mit Ausweis, rund **120.000** Ausleihen im Jahr |
+| **Öffnungszeiten** | Dienstag bis Freitag 10 bis 18 Uhr, Samstag 10 bis 14 Uhr; der Lesesaal donnerstags bis 19 Uhr, danach spielt der Schachclub |
+| **Ausweis** | Erwachsene **15 €** im Jahr, Kinder, Schüler und Studierende frei; Gäste lesen im Lesesaal ohne Ausweis |
+| **Bücherkiste** | einmal im Monat tauscht die Bibliothek je eine Kiste mit Büchern im Rathaus von Neelville und im General Store von Candlewick |
+
+Der Lesesaal ist der schönste Raum, den die Stadt verleiht. Unter dem Oval sitzen nachmittags die Schüler an Hortenses Platz, vormittags lesen Rentner die Zeitung, und im Winter kommen Gäste, die einen warmen Ort suchen. Unten in der Halle ist es lauter: Ausleihe, Kinderecke und dienstags die Vorlesestunde.
+
+**Leonard Fink (60), Leiter der Stadtbibliothek** — war Lehrer für Deutsch und Geschichte an den MacCorquodale-Schulen und übernahm die Bibliothek mit fünfzig. Schreibt jeden Monat einen Zettel „Gelesen und für gut befunden“ an die Tür und führt eine Liste der Bücher, die seit 1894 nie ausgeliehen wurden.
+
+### Musikschule und Volkshochschule
+
+| Feld | Angabe |
+|---|---|
+| **Musikschule** | rund 900 Schülerinnen und Schüler, rund 35 Lehrkräfte; Haus der Stadtpfeifer (GF ST-18); Einzelheiten im Themenband Bildung, Kapitel 7 |
+| **Volkshochschule** | rund 400 Kurse, rund 5.000 Anmeldungen; altes Zunfthaus der Säumer (GF ST-19); Einzelheiten im Themenband Bildung, Kapitel 6 |
+| **Geld** | Von den rund 1,5 Mio. € der Stadt für die drei Häuser gehen rund **0,6 Mio.** an die Bibliothek, rund **0,6 Mio.** an die Musikschule und rund **0,3 Mio.** an die Volkshochschule; den Rest decken Gebühren und Entgelte |
+
+Die drei Häuser liegen an drei kleinen Plätzen im Gassenviertel, keine fünf Minuten voneinander. Wer donnerstags zur Geige geht, holt sich danach ein Buch und sieht durchs Fenster der Volkshochschule die Leute beim Kränzebinden.

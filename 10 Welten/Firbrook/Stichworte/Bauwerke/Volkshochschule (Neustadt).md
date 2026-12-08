@@ -42,6 +42,8 @@ Baujahre um 1460, Fachwerkgeschoss um 1590 · Steinhaus mit Fachwerkobergeschoss
   - [[Stadtbuch#Bildung und Kultur]]
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#6 · Volkshochschule]]
+- [[Themenband_Kultur_und_Medien]]
+  - [[Themenband_Kultur_und_Medien#Musikschule und Volkshochschule]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Altstadt#Adressen]]

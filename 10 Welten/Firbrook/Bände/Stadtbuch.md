@@ -255,7 +255,7 @@ Was für die ganze Stadt und meist für das ganze Tal da ist. Gebäude im Gebäu
 |---|---|---|---|---|
 | Schulzentrum mit Realschule und Gymnasium | Fischerwiek, an der Sveinssonstraße | ST-27 | im Band | Themenband Bildung |
 | Isla-Hochschule | Klosterbrunn | ST-30 | im Band | Themenband Bildung, Bauwerksbuch Kloster |
-| Bibliothek | Altstadt | ST-17 | im Band | Themenband Bildung |
+| Bibliothek | Altstadt | ST-17 | im Band | Themenband Kultur und Medien |
 | Musikschule, Volkshochschule | Altstadt | ST-18, ST-19 | im Band | Themenband Bildung |
 | Jugendzentrum | Fischerwiek, am Schulzentrum | — | im Band | Themenband Bildung |
 | Roter Turm mit Museum | Altstadt | ST-54 | im Band | Themenband Kultur und Medien *(vorgemerkt)* |

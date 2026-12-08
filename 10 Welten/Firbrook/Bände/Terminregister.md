@@ -41,6 +41,7 @@
 | Curling | zwei Abende in der Woche *(Tage offen)* | Trainingshalle Eishockey an der Arena (ST-35) | Firbrook Curling Club | Buch der kleinen Vereine |
 | Spielabend des Schachclubs | donnerstags ab 19:00 | Lesesaal der Stadtbibliothek (ST-17) | Schachclub Firbrook | Buch der kleinen Vereine |
 | Stammtisch der Fischerfamilien | freitags abends | Gasthaus Zum Netz, Steinarplatz | Stammtisch der Fischerfamilien | Viertelband West, Buch der kleinen Vereine |
+| Vorlesestunde für Kinder | dienstags | Stadtbibliothek (GF ST-17), Kinderecke | Stadtbibliothek | TB KuM 6 |
 
 ### Monatlich und vierteljährlich
 
@@ -55,6 +56,7 @@
 | Ceilidh | am ersten Samstag im Monat, im Winterhalbjahr | Saal der Stadtpfeifer, Musikschule (ST-18) | Gälische Gesellschaft Firbrook | Buch der kleinen Vereine |
 | Ordenskapitel der Ritterschaft | am ersten Freitag im Monat | Rittersaal der Burg | Ritterschaft vom Burghügel | Buch der kleinen Vereine, BWB Burg |
 | Stammtisch der Ehemaligen | jeden ersten Donnerstag im Monat | Gasthaus an der Salzbrücke, Altstadt | Stammtisch der Ehemaligen | Organisationsband Stadtverwaltung, Buch der kleinen Vereine |
+| Tausch der Bücherkisten | monatlich *(Tag offen)* | Rathaus Neelville, General Store Candlewick | Stadtbibliothek | TB KuM 6 |
 
 ### Ganzjährig, Rhythmus offen
 

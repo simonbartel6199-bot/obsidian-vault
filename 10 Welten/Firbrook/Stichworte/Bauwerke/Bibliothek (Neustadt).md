@@ -49,6 +49,8 @@ Baujahre um 1200 · Romanik in spätromanischen Formen des Rheinlands; warmgelbe
 - [[Terminregister]]
   - [[Terminregister#Wöchentlich]]
   - [[Terminregister#Winter]]
+- [[Themenband_Kultur_und_Medien]]
+  - [[Themenband_Kultur_und_Medien#Die Stadtbibliothek]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#Schachclub Firbrook]]
 - [[Viertelband_Altstadt]]

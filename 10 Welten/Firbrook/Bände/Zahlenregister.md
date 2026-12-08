@@ -160,6 +160,10 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Eintritt Kino: Saal 1 / kleine Säle / Kinder / Rang / Kinotag | 10 / 8 / 5 / +2 / 6 | € | TB KuM 4 |
 | Kurorchester | rund 10 | Musikerinnen und Musiker in Teilzeit | TB KuM 5 |
 | Konzerte ohne Arena | rund 250 | im Jahr | TB KuM 5 |
+| Stadtbibliothek: Personal / Bestand | rund 8 / rund 45.000 | Personen / Medien | TB KuM 6 |
+| Stadtbibliothek: Ausweise / Ausleihen | rund 4.500 / rund 120.000 | im Jahr | TB KuM 6 |
+| Ausweis Stadtbibliothek (Erwachsene) | 15 | € im Jahr | TB KuM 6 |
+| Geld der Stadt: Bibliothek / Musikschule / Volkshochschule | rund 0,6 / 0,6 / 0,3 | Mio. € im Jahr | TB KuM 6 |
 | Herkunft der Gäste: eigenes Land / Ausland | rund zwei Drittel / ein Drittel | – | TB ST 11 |
 | Eintritt Schaubergwerk / Führung Caisteal Nèill | 8 (Gästekarte 7, Kinder 4) / 4 (Gästekarte 3) | € | TB ST 10 |
 | Gäste mit Anreise per Bahn | rund ein Drittel (Advent fast die Hälfte), rund 100.000 | im Jahr | TB ST 9 |
