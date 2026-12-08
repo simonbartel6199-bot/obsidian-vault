@@ -400,4 +400,4 @@ An allen 18 Posten zeigen die Lichtpaneele dieselben Signale; die Flaggen bleibe
 | **Unimog, Kehrmaschine, Raupe, Traktor** | in der Werksfarbe; das Zeichen an der Tür |
 | **Transporter** | Cremeweiß mit dem Zeichen |
 
-**Die Fahrzeuge von 1972** tragen ihre alte Farbe und das alte Zeichen des Clubs *(offen)*.
+**Die Fahrzeuge von 1972** sind rot mit cremeweißem Dach. Auf den Türen steht das alte Zeichen des Clubs: eine Serpentine des Salzpasses in Weiß mit Lorbeerkranz, darunter „Automobilclub Salzpass“.

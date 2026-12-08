@@ -78,6 +78,7 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - [[Organisationsband_Rennstrecke#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Rennstrecke#2 · Geschichte]]
   - [[Organisationsband_Rennstrecke#Aufstellung]]
+  - [[Organisationsband_Rennstrecke#12 · Kennzeichnung und Erscheinungsbild]]
 - [[Organisationsband_Stadtwerke]]
   - [[Organisationsband_Stadtwerke#6 · Personal]]
 - [[Stadtband]]
