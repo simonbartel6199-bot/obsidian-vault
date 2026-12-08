@@ -541,6 +541,19 @@ Die Menschen Gartenfelds stehen im **Buch der Menschen Firbrooks**, Abschnitt Ga
 | Herluinstraße und Bahnhofsviertel | Tobias Seidel (42), Briefträger |
 | Herluinstraße und Bahnhofsviertel | Frank Reich (36), Hotel Portal |
 | Herluinstraße und Bahnhofsviertel | Ivy Turner (10), Schülerin |
+| Herluinstraße und Bahnhofsviertel | Aodhán Clément (52), Geschäftsführer von Antenne Firwater |
+| Herluinstraße und Bahnhofsviertel | Uri Correia (35), Moderator der Morgensendung |
+| Herluinstraße und Bahnhofsviertel | Wenna Fisher (47), Moderatorin am Vormittag |
+| Herluinstraße und Bahnhofsviertel | Nye Smith (66), Moderator am Mittag |
+| Herluinstraße und Bahnhofsviertel | Lenja Donner (25), Moderatorin am Nachmittag |
+| Herluinstraße und Bahnhofsviertel | Lucy Seefried (31), Moderatorin am Feierabend |
+| Herluinstraße und Bahnhofsviertel | Ceridwen Siegfried (62), Moderatorin am Abend |
+| Herluinstraße und Bahnhofsviertel | Valentin Nkosi (28), Reporter vom Spielfeldrand und Stimme des Vorprogramms im Stadion |
+| Herluinstraße und Bahnhofsviertel | Amos Rezaei (39), Kommentator Fußball |
+| Herluinstraße und Bahnhofsviertel | Naama Rosenberg (42), Kommentatorin Fußball |
+| Herluinstraße und Bahnhofsviertel | Sina Ellis (23), Reporterin vom Spielfeldrand beim Handball |
+| Herluinstraße und Bahnhofsviertel | Muireann Lafrance (25), Kommentatorin Handball |
+| Herluinstraße und Bahnhofsviertel | Seren Comeau (22), Kommentatorin Handball |
 | Im Kanalviertel | Ainsley Rees (31), Café an der Gracht |
 | Im Kanalviertel | Bertrand Desjardins (54), Kneipe Zum Kran |
 | Im Kanalviertel | Solveig Haas (60), Goldschmiedin |

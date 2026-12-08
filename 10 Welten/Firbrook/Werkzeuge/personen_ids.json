@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1293,
+ "naechste": 1308,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -8833,7 +8833,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Tamsin Penrose.md",
    "geburtsjahr": 1997,
    "zeit": null,
-   "rolle": "Oberfeuerwehrfrau; seit 2021, 5 Jahre, AL·EX 019, Oberfeuerwehrfrau, Truppmann 2",
+   "rolle": "Oberfeuerwehrfrau; seit 2021, 5 Jahre, AL·EX 019, Oberfeuerwehrfrau, Truppmann 2; 5–9 Uhr",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -12938,6 +12938,156 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Bäcker"
+  },
+  {
+   "id": "FB-P-01293",
+   "seit": "2026-12-08",
+   "name": "Aodhán Clément",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Aodhán Clément.md",
+   "geburtsjahr": 1974,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Geschäftsführer von Antenne Firwater; sonntags 10–13 Uhr; Herluinstraße und Bahnhofsviertel"
+  },
+  {
+   "id": "FB-P-01294",
+   "seit": "2026-12-08",
+   "name": "Uri Correia",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Uri Correia.md",
+   "geburtsjahr": 1991,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Moderator der Morgensendung; Herluinstraße und Bahnhofsviertel"
+  },
+  {
+   "id": "FB-P-01295",
+   "seit": "2026-12-08",
+   "name": "Wenna Fisher",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Wenna Fisher.md",
+   "geburtsjahr": 1979,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Moderatorin am Vormittag; 9–12 Uhr; Herluinstraße und Bahnhofsviertel"
+  },
+  {
+   "id": "FB-P-01296",
+   "seit": "2026-12-08",
+   "name": "Nye Smith",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Nye Smith.md",
+   "geburtsjahr": 1960,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Moderator am Mittag; 12–14 Uhr; Herluinstraße und Bahnhofsviertel"
+  },
+  {
+   "id": "FB-P-01297",
+   "seit": "2026-12-08",
+   "name": "Lenja Donner",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Lenja Donner.md",
+   "geburtsjahr": 2001,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Moderatorin am Nachmittag; 14–16 Uhr; Herluinstraße und Bahnhofsviertel"
+  },
+  {
+   "id": "FB-P-01298",
+   "seit": "2026-12-08",
+   "name": "Lucy Seefried",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Lucy Seefried.md",
+   "geburtsjahr": 1995,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Moderatorin am Feierabend; 16–18 Uhr; Herluinstraße und Bahnhofsviertel"
+  },
+  {
+   "id": "FB-P-01299",
+   "seit": "2026-12-08",
+   "name": "Ceridwen Siegfried",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ceridwen Siegfried.md",
+   "geburtsjahr": 1964,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Moderatorin am Abend; 18–21 Uhr; Herluinstraße und Bahnhofsviertel"
+  },
+  {
+   "id": "FB-P-01300",
+   "seit": "2026-12-08",
+   "name": "Valentin Nkosi",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Valentin Nkosi.md",
+   "geburtsjahr": 1998,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Reporter vom Spielfeldrand und Stimme des Vorprogramms im Stadion; Herluinstraße und Bahnhofsviertel"
+  },
+  {
+   "id": "FB-P-01301",
+   "seit": "2026-12-08",
+   "name": "Amos Rezaei",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Amos Rezaei.md",
+   "geburtsjahr": 1987,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kommentator Fußball; Herluinstraße und Bahnhofsviertel"
+  },
+  {
+   "id": "FB-P-01302",
+   "seit": "2026-12-08",
+   "name": "Naama Rosenberg",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Naama Rosenberg.md",
+   "geburtsjahr": 1984,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kommentatorin Fußball; Herluinstraße und Bahnhofsviertel"
+  },
+  {
+   "id": "FB-P-01303",
+   "seit": "2026-12-08",
+   "name": "Sina Ellis",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Sina Ellis.md",
+   "geburtsjahr": 2003,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Reporterin vom Spielfeldrand beim Handball; Herluinstraße und Bahnhofsviertel"
+  },
+  {
+   "id": "FB-P-01304",
+   "seit": "2026-12-08",
+   "name": "Muireann Lafrance",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Muireann Lafrance.md",
+   "geburtsjahr": 2001,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kommentatorin Handball; Herluinstraße und Bahnhofsviertel"
+  },
+  {
+   "id": "FB-P-01305",
+   "seit": "2026-12-08",
+   "name": "Seren Comeau",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Seren Comeau.md",
+   "geburtsjahr": 2004,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kommentatorin Handball; Herluinstraße und Bahnhofsviertel"
+  },
+  {
+   "id": "FB-P-01306",
+   "seit": "2026-12-08",
+   "name": "Airell Paquette",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Airell Paquette.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Stadionsprecher von Firbrook Athletic; Arena und Arenapark"
+  },
+  {
+   "id": "FB-P-01307",
+   "seit": "2026-12-08",
+   "name": "Geschäftsführer Aodhán Clément",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Geschäftsführer Aodhán Clément.md",
+   "geburtsjahr": 1974,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Leitung"
   }
  ],
  "weltjahr": 2026,

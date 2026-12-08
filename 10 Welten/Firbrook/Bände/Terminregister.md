@@ -43,6 +43,8 @@
 | Stammtisch der Fischerfamilien | freitags abends | Gasthaus Zum Netz, Steinarplatz | Stammtisch der Fischerfamilien | Viertelband West, Buch der kleinen Vereine |
 | Vorlesestunde für Kinder | dienstags | Stadtbibliothek (GF ST-17), Kinderecke | Stadtbibliothek | TB KuM 6 |
 | Firbrook Woche in den Briefkästen | mittwochs | alle Haushalte im Tal | Verlag Goldschmidt | TB KuM 10 |
+| Der Frühschoppen, Talk mit Leuten aus dem Tal | sonntags 10–13 Uhr | Antenne Firwater | Antenne Firwater | TB KuM 11 |
+| Heimspiele von Firbrook Athletic und Firbrook HK live im Radio | an Heimspieltagen | Stadion, Arena | Antenne Firwater | TB KuM 11 |
 
 ### Monatlich und vierteljährlich
 

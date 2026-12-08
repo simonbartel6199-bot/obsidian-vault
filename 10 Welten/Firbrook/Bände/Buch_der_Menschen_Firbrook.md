@@ -270,6 +270,32 @@ Berg und Tin teilen sich die Zeitungen. Hadley isst bei Ferguson, Greenwood sitz
 
 **Ivy Turner (10), Schülerin** — wohnt über der Eisdiele Costa und probiert jede neue Sorte als Erste, gegen eine ehrliche Meinung. Fährt mit der Linie 1 zur Grundschule und kennt Hamish Drummond, weil er ihr jeden Morgen vom Fenster zuwinkt.
 
+**Aodhán Clément (52), Geschäftsführer von Antenne Firwater** — kam 1996 als Volontär zum Sender und kaufte 2010 die Mehrheit der GmbH. Spricht die Werbespots der Geschäfte aus dem Tal bis heute selbst; wer ihn im Laden trifft, hört die Stimme aus dem Radio und kauft trotzdem. Moderiert sonntags den Frühschoppen.
+
+**Uri Correia (35), Moderator der Morgensendung** — war Bäcker, bevor er zum Radio kam, und steht deshalb um vier ohne Wecker auf. Bringt jeden Freitag Brötchen ins Studio und sagt nie, aus welcher Bäckerei, damit keine beleidigt ist.
+
+**Wenna Fisher (47), Moderatorin am Vormittag** — führt die Tauschbörse seit fünfzehn Jahren und weiß noch, wer 2014 den Kachelofen genommen hat. Vermittelt nebenbei Ehen, sagt sie; nachgewiesen ist eine.
+
+**Nye Smith (66), Moderator am Mittag** — dienstältester Sprecher, seit 1989 dabei. Hat nie ein Gasthaus schlecht gemacht und isst das Tagesgericht hinterher wirklich.
+
+**Lenja Donner (25), Moderatorin am Nachmittag** — hat außerhalb studiert und ist zurückgekommen. Geht mit einem Handrekorder auf jedes Vereinsfest und nimmt die Gäste für den Adventskalender selbst auf, am liebsten in deren Küche.
+
+**Lucy Seefried (31), Moderatorin am Feierabend** — fährt selbst jeden Tag mit dem Rad zum Studio und berichtet über einen Verkehr, den sie nie erlebt. Kennt die Kennzeichen der Traktoren auswendig.
+
+**Ceridwen Siegfried (62), Moderatorin am Abend** — moderiert Abendlicht mit Musik aus dem Tal. Hat mit fünfzig an der Volkshochschule bei Marc Cook Gälisch gelernt und spricht einmal die Woche eine Stunde auf Gälisch, die einzige Sendung im Tal in dieser Sprache.
+
+**Valentin Nkosi (28), Reporter vom Spielfeldrand und Stimme des Vorprogramms im Stadion** — hat als Kind beim Torwandschießen im Stadion nie getroffen und lässt jetzt andere schießen. Seine Stimme ist bei Heimspielen lauter als die Fankurve, behauptet zumindest die Kurve.
+
+**Amos Rezaei (39), Kommentator Fußball** — spielte in der Jugend Eishockey, bis ihm mit neunzehn das Knie kaputtging. Führt die Statistik seit 2008 in Heften aus Papier.
+
+**Naama Rosenberg (42), Kommentatorin Fußball** — kommentiert neben Amos die Heimspiele von Firbrook Athletic. Liest vor dem Spiel die Aufstellung des Gegners in dessen Aussprache vor, was keiner von ihr verlangt.
+
+**Sina Ellis (23), Reporterin vom Spielfeldrand beim Handball** — studiert außerhalb Sport und fährt zu jedem Heimspiel heim. Interviewt die Spielerinnen in der Halbzeit noch außer Atem und lässt sie ausreden, auch wenn es dauert.
+
+**Muireann Lafrance (25), Kommentatorin Handball** — stand in der Jugend von Firbrook HK im Tor. Erkennt am Anlauf, wohin geworfen wird, und sagt es eine halbe Sekunde vorher an; meistens stimmt es.
+
+**Seren Comeau (22), Kommentatorin Handball** — macht die Zahlen: Wurfquoten, Paraden, Zeitstrafen. Hat für jede Spielerin ein eigenes Blatt und liest im Notfall daraus Geburtstage vor.
+
 *Kleine Geschäfte ohne eigene Personen: Drogerie, Bank und Post an der Herluinstraße, zwei weitere Apotheken, Praxen und die Läden in jedem vierten Haus.*
 
 #### Leise Verbindungen
@@ -374,7 +400,7 @@ Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie
 
 ---
 
-**Verteilung Gartenfeld.** Je zehn Benannte in vier Teilgebieten und dreizehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter und Lola Caron als Organistin des Lichtspielhauses: 56, davon 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood), 43 neu; 27 Frauen und 29 Männer. Alter von 8 bis 76, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß.
+**Verteilung Gartenfeld.** Je zehn Benannte in vier Teilgebieten und dreizehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses und dreizehn von Antenne Firwater an der Herluinstraße: 69, davon 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood), 56 neu; 35 Frauen und 34 Männer. Alter von 8 bis 76, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß.
 
 
 ## Fischerwiek
@@ -941,6 +967,8 @@ Fahr, Morel, Kowalczyk und Brandt arbeiten in der Inspektion, Fahr sitzt mittwoc
 
 **Finn Holmes (24), Vereinsstand vor der Plattform West** — verkauft draußen vor dem Haupteingang Trikots, Schals und Karten für Eishockey und Handball, bei Schnee unter einem Schirm, und weiß vor allen anderen, wann ein Spiel ausverkauft ist. Lässt Jannis Lund an Spieltagen mitverkaufen.
 
+**Airell Paquette (54), Stadionsprecher von Firbrook Athletic** — spricht seit 1998 im Stadion, im Hauptberuf Fahrlehrer. Liest die Aufstellung mit so langen Pausen, dass die Kurve jeden Namen vor ihm ruft, und gibt nach dem Heimtor das Zeichen für die Dampflokpfeife.
+
 *Kleine Geschäfte ohne eigene Personen: die Kasse am Hallenbad, der Kiosk am Freibad.*
 
 #### Leise Verbindungen
@@ -949,7 +977,7 @@ Eriksson macht das Eis, Kavanagh sagt die Tore an, Leclerc und Ferreira kochen m
 
 ---
 
-**Verteilung Unterstadt.** 55 Benannte: je zehn in fünf Teilgebieten und fünf in der Arena, davon 10 Inhaber aus Kapitel 9 und 45 neu. Alter von 5 bis 81, Median rund 42. **Scherznamen** je einer in den fünf Teilgebieten: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
+**Verteilung Unterstadt.** 56 Benannte: je zehn in fünf Teilgebieten und sechs in der Arena, davon 10 Inhaber aus Kapitel 9 und 46 neu. Alter von 5 bis 81, Median rund 42. **Scherznamen** je einer in den fünf Teilgebieten: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
 
 ## Kirchacker
 

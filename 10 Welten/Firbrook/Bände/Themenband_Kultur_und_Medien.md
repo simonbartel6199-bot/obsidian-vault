@@ -17,7 +17,7 @@
 | **Was dazugehört** | Museen, Säle und Bühnen, das Kino, Musik, Bibliothek, Musikschule und Volkshochschule, bildende Kunst und Kunsthandwerk, die Vereine der Kultur; Tageszeitung, Wochenblatt, Lokalradio und Lokalfernsehen |
 | **Zuständig** | Amt 40 Schule, Kultur und Sport, Leitung Hélène Dupuis (53); die Medien sind private Häuser |
 | **Kulturhaushalt der Stadt** | rund **3 Mio. €** im Jahr, rund **80 €** je Einwohner; davon gut die Hälfte für Bibliothek, Musikschule und Volkshochschule |
-| **Arbeitsplätze** | rund **180** in Kultur und Medien, davon rund 70 bei den Medien |
+| **Arbeitsplätze** | rund **190** in Kultur und Medien, davon rund 80 bei den Medien |
 | **Ehrenamt** | rund **1.500** in den Vereinen der Kultur, Chören, Kapellen und Bühnen |
 | **Was es nicht gibt** | kein Theater mit eigenem Haus und Ensemble; Gastspiele kommen in die Arena und ins Kurhaus |
 
@@ -226,11 +226,60 @@ Die Firbrook Woche liest, wer keine Zeitung hat. Mittwochs liegt sie neben dem H
 |---|---|
 | **Name** | **Antenne Firwater** |
 | **Träger** | eigene kleine GmbH, die sich aus Werbezeiten trägt; ohne Verlag und ohne Stadt |
+| **Seit** | 1989 |
+| **Leitung** | Geschäftsführer **Aodhán Clément** (52) |
 | **Studio** | Geschäftshaus im Bahnhofsviertel, De-la-Haye-Straße 9 (GF ST-20), Studio im Erdgeschoss mit Fenster zur Straße |
 | **Empfang** | UKW für das ganze Tal, Sender an der Bergstation der Seilbahn (GF ST-46); dazu DAB+ und im Netz |
-| **Programm** | rund um die Uhr; live von 6 bis 20 Uhr, nachts Musik; zur halben Stunde Nachrichten aus dem Tal, zur vollen die Nachrichten von außen |
+| **Programm** | rund um die Uhr; live von 5 bis 21 Uhr, nachts Musik; zur halben Stunde Nachrichten aus dem Tal, zur vollen die Nachrichten von außen |
 | **Besonderes** | jeden Morgen um halb sieben Pass- und Straßenlage, im Winter mit Lawinenbericht; Durchsagen der Stadt bei Sperrungen und Unwetter; im Advent täglich „Der Adventskalender“ mit einem Gast aus dem Tal; Spieltage von FC und Eishockey live |
-| **Beschäftigte** | rund **15**: Moderation, Redaktion, Technik, Werbezeiten; darunter **Tamsin Penrose** (29) in der Morgensendung |
+| **Beschäftigte** | rund **25**: 14 in Moderation und Sport, der Geschäftsführer, 4 in der Redaktion, 3 in der Technik, 3 bei den Werbezeiten |
 | **Hörer** | an einem Werktag rund **12.000** im Tal |
 
 Das Radio läuft in den Werkstätten, in den Küchen der Gasthäuser, in den Bussen und auf den Höfen. Im Winter entscheidet es mit: Wer morgens hört, dass der Salzpass zu ist, fährt gar nicht erst los. Die Sperrungen sagt Tamsin Penrose an; nur über die Einsätze, bei denen sie selbst mitgefahren ist, darf sie kein Wort sagen.
+
+### Das Programm
+
+| Zeit | Sendung | Moderation | Was drin ist |
+|---|---|---|---|
+| **5–9 Uhr** | **Firwater am Morgen** | **Tamsin Penrose** (29) und **Uri Correia** (35) | um halb sieben Pass- und Straßenlage; die Blitzer, von denen es im Tal genau zwei gibt und die von den Hörern täglich gemeldet werden; Geburtstagsgrüße, vorgelesen mit Alter, ob es den Leuten passt oder nicht; „Das verbotene Wort“: Wer anruft, wenn einer der beiden „Schnee“ sagt, gewinnt, und im Winter fällt das Wort meist vor sechs |
+| **9–12 Uhr** | **Der Vormittag** | **Wenna Fisher** (47) | Wunschhits; „Die Tauschbörse“, in der Hörer am Telefon anbieten, was sie loswerden wollen, vom Kinderwagen bis zur halben Kuh; Fundsachen aus dem Bürgerbüro, jeden Tag ein verlorener Handschuh |
+| **12–14 Uhr** | **Mittag im Tal** | **Nye Smith** (66) | Gast im Studio, die Termine des Tages; „Was gibt's heute?“: Nye ruft jeden Tag ein Gasthaus an und lässt sich das Tagesgericht beschreiben, bis den Hörern der Magen knurrt |
+| **14–16 Uhr** | **Der Nachmittag** | **Lenja Donner** (25) | Hörer am Telefon zur Frage des Tages; Beiträge von den Vereinen; im Advent die Aufnahmen für den Adventskalender |
+| **16–18 Uhr** | **Feierabend** | **Lucy Seefried** (31) | die Heimfahrt mit Verkehr, wobei der Stau meistens ein Traktor auf der Bundesstraße ist; Tipps für den Abend, Kino und Konzerte |
+| **18–21 Uhr** | **Abendlicht** | **Ceridwen Siegfried** (62) | Musik aus dem Tal: Chöre, Pipe Band, Kurorchester; einmal die Woche eine Stunde auf Gälisch |
+| **21–5 Uhr** | Musik | ohne Moderation | Nachrichten zur vollen Stunde |
+| **sonntags 10–13 Uhr** | **Der Frühschoppen** | **Aodhán Clément** (52) | Talk mit Leuten aus dem Tal; jeder Gast bringt ein Lied und einen Kuchen mit, und über den Kuchen wird länger geredet als über das Lied |
+
+### Sport live
+
+| Anlass | Besetzung | Ablauf |
+|---|---|---|
+| **Heimspiele von Firbrook Athletic** im Stadion | vom Spielfeldrand **Valentin Nkosi** (28); auf der Tribüne **Amos Rezaei** (39) und **Naama Rosenberg** (42), oft mit einem verletzten oder gesperrten Spieler | Valentin macht im Stadion auch Vor- und Pausenprogramm über die Lautsprecher, mit Torwandschießen und Geburtstagen auf der Tribüne; Radio und Stadion hören dasselbe |
+| **Heimspiele der Frauen von Firbrook HK** in der Arena | eigene Crew: vom Spielfeldrand **Sina Ellis** (23); auf der Tribüne **Muireann Lafrance** (25) und **Seren Comeau** (22), oft mit einer verletzten oder gesperrten Spielerin | wie beim Fußball |
+| **Beide Spiele zur gleichen Zeit** | Fußball im Radio, Handball als Stream im Netz | der Fußball geht vor |
+
+**Aodhán Clément (52), Geschäftsführer von Antenne Firwater** — kam 1996 als Volontär zum Sender und kaufte 2010 die Mehrheit der GmbH. Spricht die Werbespots der Geschäfte aus dem Tal bis heute selbst; wer ihn im Laden trifft, hört die Stimme aus dem Radio und kauft trotzdem. Moderiert sonntags den Frühschoppen.
+
+**Uri Correia (35), Moderator der Morgensendung** — war Bäcker, bevor er zum Radio kam, und steht deshalb um vier ohne Wecker auf. Bringt jeden Freitag Brötchen ins Studio und sagt nie, aus welcher Bäckerei, damit keine beleidigt ist.
+
+**Wenna Fisher (47), Moderatorin am Vormittag** — führt die Tauschbörse seit fünfzehn Jahren und weiß noch, wer 2014 den Kachelofen genommen hat. Vermittelt nebenbei Ehen, sagt sie; nachgewiesen ist eine.
+
+**Nye Smith (66), Moderator am Mittag** — dienstältester Sprecher, seit 1989 dabei. Hat nie ein Gasthaus schlecht gemacht und isst das Tagesgericht hinterher wirklich.
+
+**Lenja Donner (25), Moderatorin am Nachmittag** — hat außerhalb studiert und ist zurückgekommen. Geht mit einem Handrekorder auf jedes Vereinsfest und nimmt die Gäste für den Adventskalender selbst auf, am liebsten in deren Küche.
+
+**Lucy Seefried (31), Moderatorin am Feierabend** — fährt selbst jeden Tag mit dem Rad zum Studio und berichtet über einen Verkehr, den sie nie erlebt. Kennt die Kennzeichen der Traktoren auswendig.
+
+**Ceridwen Siegfried (62), Moderatorin am Abend** — moderiert Abendlicht mit Musik aus dem Tal. Hat mit fünfzig an der Volkshochschule bei Marc Cook Gälisch gelernt und spricht einmal die Woche eine Stunde auf Gälisch, die einzige Sendung im Tal in dieser Sprache.
+
+**Valentin Nkosi (28), Reporter vom Spielfeldrand und Stimme des Vorprogramms im Stadion** — hat als Kind beim Torwandschießen im Stadion nie getroffen und lässt jetzt andere schießen. Seine Stimme ist bei Heimspielen lauter als die Fankurve, behauptet zumindest die Kurve.
+
+**Amos Rezaei (39), Kommentator Fußball** — spielte in der Jugend Eishockey, bis ihm mit neunzehn das Knie kaputtging. Führt die Statistik seit 2008 in Heften aus Papier.
+
+**Naama Rosenberg (42), Kommentatorin Fußball** — kommentiert neben Amos die Heimspiele von Firbrook Athletic. Liest vor dem Spiel die Aufstellung des Gegners in dessen Aussprache vor, was keiner von ihr verlangt.
+
+**Sina Ellis (23), Reporterin vom Spielfeldrand beim Handball** — studiert außerhalb Sport und fährt zu jedem Heimspiel heim. Interviewt die Spielerinnen in der Halbzeit noch außer Atem und lässt sie ausreden, auch wenn es dauert.
+
+**Muireann Lafrance (25), Kommentatorin Handball** — stand in der Jugend von Firbrook HK im Tor. Erkennt am Anlauf, wohin geworfen wird, und sagt es eine halbe Sekunde vorher an; meistens stimmt es.
+
+**Seren Comeau (22), Kommentatorin Handball** — macht die Zahlen: Wurfquoten, Paraden, Zeitstrafen. Hat für jede Spielerin ein eigenes Blatt und liest im Notfall daraus Geburtstage vor.

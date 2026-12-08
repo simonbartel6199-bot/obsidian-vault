@@ -595,11 +595,12 @@ Die Menschen der Unterstadt stehen im **Buch der Menschen Firbrooks**, Abschnitt
 | An der Ategnatastraße | Nora Fairfax (9), Schülerin an der Grundschule Unterstadt |
 | Arena und Arenapark | Bjorn Eriksson (51), Eismeister der Arena |
 | Arena und Arenapark | Rory Kavanagh (40), Hallensprecher |
+| Arena und Arenapark | Airell Paquette (54), Stadionsprecher von Firbrook Athletic |
 | Arena und Arenapark | Marit Leclerc (37), Restaurant in der Arena |
 | Arena und Arenapark | Tiago Ferreira (33), Imbissstand Käse und Lamm |
 | Arena und Arenapark | Finn Holmes (24), Vereinsstand vor der Plattform West |
 
-**Verteilung.** 55 Benannte, je zehn in fünf Teilgebieten und fünf in der Arena, davon 10 Inhaber aus Kapitel 9; Alter von 5 bis 81, Median rund 42. Scherznamen: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
+**Verteilung.** 56 Benannte, je zehn in fünf Teilgebieten und sechs in der Arena, davon 10 Inhaber aus Kapitel 9; Alter von 5 bis 81, Median rund 42. Scherznamen: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
 
 ---
 

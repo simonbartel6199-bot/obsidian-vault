@@ -376,7 +376,7 @@ Die Stehtribüne in der Ostkurve, innen hinter der gläsernen Ostfassade des Sta
   >
   > *Refrain*
 - **Einlaufritual:** Beim Einlaufen gehen Flutlicht und Dachbeleuchtung aus. Auf der Videowand in der Ostkurve leuchtet eine einzelne Laterne auf, die Ostkurve hebt rote Handlichter, Rang für Rang bis ins ganze Stadion; dann geht das Licht in Rot und Schwarz wieder an. Draußen leuchtet die Glasfront der Ostseite dazu rot.
-- **Torjubel:** Nach jedem Heimtor ertönt die Pfeife einer Dampflok über die Lautsprecher, dazu blitzt das Licht in Leuchtrot.
+- **Torjubel:** Nach jedem Heimtor gibt Stadionsprecher **Airell Paquette** das Zeichen, und die Pfeife einer Dampflok ertönt über die Lautsprecher, dazu blitzt das Licht in Leuchtrot.
 - **Schweigeminute:** beim ersten Heimspiel im Winter, für die Toten des Seilbahnunglücks von 1994 (siehe Kapitel 2).
 - **Whiteout Game:** siehe Kapitel 3 und Terminregister.
 

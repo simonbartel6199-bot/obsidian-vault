@@ -321,7 +321,7 @@ Die Ospreys ziehen fast immer weit hinten, weil sie in der Hauptrunde oben stehe
 
 **Vor dem ersten Bully.** Nach dem Einlauf mit dem Fischadler wird die Halle wieder hell. Die ganze Halle singt mit erhobenen Schals „Light the Lamps“. Beim letzten Ton bricht der Lärm los und hält an, bis der Puck fällt. Bei der Aufstellung nennt der Hallensprecher die Vornamen, die Halle brüllt die Nachnamen und ruft am Ende gemeinsam „Glück auf!“.
 
-**Tore.** Nach jedem Tor heult die Grubensirene, dann folgt das Torlied „Fire in the Hole“. Der Sprecher ruft Vornamen und Nummer des Torschützen, die Halle den Nachnamen. Wirft jemand drei Tore in einem Spiel, fliegen Mützen aufs Eis.
+**Tore.** Nach jedem Tor heult die Grubensirene, dann folgt das Torlied „Fire in the Hole“. Hallensprecher **Rory Kavanagh** ruft Vornamen und Nummer des Torschützen, die Halle den Nachnamen. Wirft jemand drei Tore in einem Spiel, fliegen Mützen aufs Eis.
 
 **Das Spiel.** Jeder harte Check wird mit Gebrüll begrüßt, jeder geblockte Schuss mit Beifall. Muss ein Gegner auf die Strafbank, verabschiedet ihn die Halle, und im Überzahlspiel singt die Kurve lauter. In Unterzahl wird jeder befreite Puck gefeiert. Bei einer Schlägerei steht die ganze Halle.
 

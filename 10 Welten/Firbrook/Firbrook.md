@@ -54,7 +54,7 @@ tags: [welt, firbrook]
 | `Stichworte/Feste und Bräuche` | 56 | [[Feste und Bräuche.base]] |
 | `Stichworte/Natur und Landschaft` | 63 |  |
 | `Stichworte/Organisationen` | 16 |  |
-| `Stichworte/Personen` | 1275 | [[Personen.base]] |
+| `Stichworte/Personen` | 1290 | [[Personen.base]] |
 | `Stichworte/Stadtteile und Orte` | 23 |  |
 | `Stichworte/Straßen und Plätze` | 135 | [[Straßen und Plätze.base]] |
 | `Stichworte/Vereine und Ligen` | 5 |  |

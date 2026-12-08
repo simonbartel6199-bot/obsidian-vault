@@ -289,7 +289,7 @@ Der Firbrook HK ist kleiner als Firbrook Athletic und schlanker gebaut: Die Prof
 
 **Vor dem Anwurf.** Beim Aufwärmen wird jede Spielerin einzeln gerufen. Nach dem Einlauf im Nordlicht hebt die ganze Halle die Schals und singt die erste Strophe von „Hol ein das Netz“, langsam und laut, bis das Licht in Blau angeht. Dann kommt der Anwurf.
 
-**Tore und Paraden.** Nach jedem Tor ruft der Hallensprecher den Vornamen der Torschützin, die Halle brüllt den Nachnamen, dreimal. Dann ruft er „Danke!“, und die Halle antwortet „Bitte!“. Jede Parade der eigenen Torhüterin bekommt einen eigenen Trommelwirbel und Jubel wie ein Tor. Ein Tempogegenstoß reißt die Halle schon beim Ballgewinn von den Sitzen.
+**Tore und Paraden.** Nach jedem Tor ruft Hallensprecher **Rory Kavanagh** den Vornamen der Torschützin, die Halle brüllt den Nachnamen, dreimal. Dann ruft er „Danke!“, und die Halle antwortet „Bitte!“. Jede Parade der eigenen Torhüterin bekommt einen eigenen Trommelwirbel und Jubel wie ein Tor. Ein Tempogegenstoß reißt die Halle schon beim Ballgewinn von den Sitzen.
 
 **Abwehr.** Steht der Gegner im Angriff, wird es nicht leiser, sondern dichter: Die Halle stampft im Takt der Trommeln, die Kurve ruft „Abwehr!“, und bei jedem Zeitspielzeichen der Schiedsrichter zählt sie mit. Ein herausgeholtes Stürmerfoul wird gefeiert wie ein Tor.
 
