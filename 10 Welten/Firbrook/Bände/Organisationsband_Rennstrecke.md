@@ -373,3 +373,31 @@ An allen 18 Posten zeigen die Lichtpaneele dieselben Signale; die Flaggen bleibe
 | **Die Weihnachtsfeier** | nach dem letzten Markttag | Die Gesellschaft feiert in der Abnahmehalle, wenn die Buden zu sind. Die Ehrenamtlichen des Clubs sind eingeladen. |
 | **Die Dankesfeier** | im November | Der Club ehrt im Saal des Clubhauses die Posten für 10, 25 und 40 Jahre. |
 | **Du** | immer | An der Strecke duzt man sich, auch mit der Geschäftsführerin. |
+
+---
+
+## 12 · Kennzeichnung und Erscheinungsbild *(Entwurf)*
+
+**Das Zeichen.** Ein stilisierter Wagen in Seitenansicht mit drei Geschwindigkeitslinien, in Messing auf Dunkelgrün. Darunter steht in Art-déco-Schrift „Glenhaven Ring“. Das Zeichen hängt an allen Bauten der Gesellschaft, im Hotel klein über dem Empfang.
+
+**Die Farben.** Dunkelgrün, Cremeweiß und Rot, wie die Bauten.
+
+| Wer | Kleidung |
+|---|---|
+| **Streckenposten** | orangefarbener Overall, am Rücken „Glenhaven Ring“ in Weiß, am Ärmel der Anstecker der Abschnitte; im Winter Jacke in Orange |
+| **Abschnittsleiter** | wie die Posten, dazu eine Weste in Gelb mit „Abschnitt 1“, „2“ oder „3“ |
+| **Rennleitung** | dunkelgrünes Hemd oder Polohemd mit dem Zeichen; Weste in Weiß mit „Rennleitung“ |
+| **Strecke und Technik** | dunkelgrüne Arbeitskleidung mit Warnstreifen; an Renntagen orangefarbener Overall wie die Posten |
+| **Hotel** | Cremeweiß und Dunkelgrün, mit Knöpfen aus Messing; Empfang und Pagen mit dem Zeichen |
+| **Clubhaus** | Küche in Weiß, Service mit dunkelgrüner Schürze |
+| **Verwaltung, Verkauf** | ohne Kleidung des Dienstes; an Renntagen ein dunkelgrünes Polohemd mit dem Zeichen |
+
+| Fahrzeug | Farbe und Aufschrift |
+|---|---|
+| **Safety Car 1 und 2** | dunkelgrün, mit einem cremeweißen Streifen; „SAFETY CAR“ auf den Seiten; Lichtbalken in Orange und Grün auf dem Dach |
+| **Medical Car** | dunkelgrün, mit rot-weißen Streifen; „MEDICAL CAR“ auf den Seiten; Lichtbalken in Blau und Orange |
+| **Hilux, Bergung, Kran** | Cremeweiß, mit dunkelgrünem Band und dem Zeichen; gelbe Rundumleuchten |
+| **Unimog, Kehrmaschine, Raupe, Traktor** | in der Werksfarbe; das Zeichen an der Tür |
+| **Transporter** | Cremeweiß mit dem Zeichen |
+
+**Die Fahrzeuge von 1972** tragen ihre alte Farbe und das alte Zeichen des Clubs *(offen)*.
