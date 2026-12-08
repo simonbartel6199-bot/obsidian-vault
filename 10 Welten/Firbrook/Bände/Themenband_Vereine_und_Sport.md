@@ -32,7 +32,7 @@
 | **Ligen** | NFL (Fußball), NHL (Handball), MLH (Eishockey); die kleinen Vereine spielen in den Ligen des Vorlands |
 | **Tragende Ebene** | die Vereine selbst; die Profiabteilungen als Gesellschaften der Vereine (Vereinsbücher Kap. 5) |
 
-**Wer wofür zuständig ist.** Den Spitzensport tragen die drei Profivereine, jeder mit eigener Gesellschaft für den Spielbetrieb; Firbrook Athletic spielt im Firwaterstadion am Ostrand von Kirchacker, Handball und Eishockey teilen sich die Rosalie-Bouchard-Arena in der Unterstadt. Den Breitensport trägt vor allem der TV Firbrook 1848 mit seinen Abteilungen in den Schulhallen, dem Hallen- und Freibad und dem Leichtathletik- und Breitensportstadion. Wintersport, Berg und Wasser haben je ihren Verein: der SC Firbrook an der Talstation, der Curlingclub in der Arena und auf dem Kurparkteich, der Bergsteigerverein mit seiner Hütte am Karsee, der Ruderclub an der Firwater. Die Rennstrecke trägt der Automobilclub Salzpass.
+**Wer wofür zuständig ist.** Den Spitzensport tragen die drei Profivereine, jeder mit eigener Gesellschaft für den Spielbetrieb; Firbrook Athletic spielt im Firwaterstadion am Ostrand von Kirchacker, Handball und Eishockey teilen sich die Rosalie-Bouchard-Arena in der Unterstadt. Den Breitensport trägt vor allem der TV Firbrook 1848 mit seinen Abteilungen in den Schulhallen, dem Hallen- und Freibad und dem Leichtathletik- und Breitensportstadion. Wintersport, Berg und Wasser haben je ihren Verein: der SC Firbrook an der Talstation, der Curlingclub in der Arena und auf dem Kurparkteich, der Bergsteigerverein mit seiner Hütte am Karsee, der Ruderclub an der Firwater. Die Rennstrecke, den Glenhaven Ring, trägt der Automobilclub Salzpass; betrieben wird sie von der Glenhaven Ring GmbH (Organisationsband Rennstrecke) *(Entwurf)*.
 
 **Was hier besonders ist.** Eine Stadt von 38.000 Einwohnern hat drei Vereine in den höchsten Ligen. Der Fußballverein entstand 1900 bei der Eisenbahn, der Handball 1931 in einem Gasthaus der Fischerwiek, das Eishockey 1913 bei früheren Bergleuten aus Candlewick, die schon seit 1889 auf dem Eis des Miner's Lake spielten. Dazu kommen eine Rennstrecke für die großen Serien, ein Skigebiet mit Seilbahn direkt über der Stadt und ein Ruderclub auf einem Gebirgsfluss. Kaum ein Verein klagt über fehlenden Nachwuchs.
 
@@ -274,7 +274,7 @@ Das Sportjahr nach Jahreszeiten, nur mit Terminen aus dem Terminregister. Tage u
 |---|---|---|
 | **Winter** | | |
 | erstes Heimspiel im Winter | Schweigeminute für die Toten des Seilbahnunglücks von 1994 | Firbrook Athletic |
-| Dezember bis Februar | Eislaufen für alle an der Rennstrecke | Betreiber der Rennstrecke |
+| Dezember bis Februar | Eislaufen für alle an der Rennstrecke | Glenhaven Ring GmbH *(Entwurf)* |
 | Winter | Eis- und Schneerennen | Rennstrecke |
 | Winter | Stadtmeisterschaft im Schach | Schachclub Firbrook |
 | erstes Heimspiel im Januar | Whiteout Game | Firbrook Athletic, Fanabteilung |

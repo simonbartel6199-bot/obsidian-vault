@@ -22,7 +22,7 @@ Pass, Passstraße West · Westen, ca. 2.170 m
 - Passbus Salzpass: Busbahnhof – Herluinstraße – Aubry-Ring – Sveinssonstraße – Passstraße West über den Salzpass (ca. 2.170 m) – aus dem Tal; alle 2 Stunden.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Pilgrims Pass]] · [[Herluinstraße]] · [[Aubry-Ring]] · [[Sveinssonstraße]] · [[Naoise Fitzgerald]]
+- [[Gebirge]] · [[Pilgrims Pass]] · [[Herluinstraße]] · [[Aubry-Ring]] · [[Sveinssonstraße]] · [[Rennen auf der Rennstrecke]] · [[Naoise Fitzgerald]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -74,6 +74,8 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - [[Organisationsband_Polizei#1049 bis 1290 · Burgmannen und Ordensritter]]
   - [[Organisationsband_Polizei#Die großen Tage]]
   - [[Organisationsband_Polizei#Jahreslauf]]
+- [[Organisationsband_Rennstrecke]]
+  - [[Organisationsband_Rennstrecke#1 · Überblick, Träger und Finanzierung]]
 - [[Organisationsband_Stadtwerke]]
   - [[Organisationsband_Stadtwerke#6 · Personal]]
 - [[Stadtband]]
@@ -89,6 +91,7 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - [[Stadtbuch#Verkehr]]
 - [[Terminregister]]
   - [[Terminregister#Täglich]]
+  - [[Terminregister#Sommer]]
   - [[Terminregister#Aus Geschichtsbuch · 2026-12-03]]
 - [[Themenband_Behoerden]]
   - [[Themenband_Behoerden#7 · Straßen und Pässe]]

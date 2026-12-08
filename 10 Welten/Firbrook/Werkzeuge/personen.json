@@ -7718,7 +7718,7 @@
   "name": "Vito McGrath",
   "alter": 51,
   "rolle": "Motorsport",
-  "text": "Rennleiter der Rennstrecke · Unfälle und Brände an der Rennstrecke, Rennkraftstoffe",
+  "text": "Rennleiter bei den Rennen des Clubs, sonst Streckenverantwortlicher am Glenhaven Ring *(Entwurf)* · Unfälle und Brände an der Rennstrecke, Rennkraftstoffe",
   "band": "Organisationsband_Feuerwehr",
   "abschnitt": "Fachberater und Fachgruppen",
   "kopf": [
@@ -7837,8 +7837,8 @@
  {
   "name": "Vito McGrath",
   "alter": 51,
-  "rolle": "Rennleiter der Rennstrecke",
-  "text": "steht bei jedem Rennen auf dem Turm und kennt jede Kurve, in der es schon gebrannt hat.",
+  "rolle": "Rennleiter bei den Rennen des Clubs am Glenhaven Ring",
+  "text": "*(Entwurf)* — steht bei jedem Rennen auf dem Turm und kennt jede Kurve, in der es schon gebrannt hat.",
   "band": "Organisationsband_Feuerwehr",
   "abschnitt": "Fachberater und Fachgruppen",
   "kopf": [
@@ -9720,6 +9720,34 @@
    "Die Jungen"
   ],
   "zeile": 406,
+  "art": "prosa"
+ },
+ {
+  "name": "Geschäftsführerin Jenna Maddox",
+  "alter": 49,
+  "rolle": "Leitung",
+  "text": "",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "1 · Überblick, Träger und Finanzierung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "1 · Überblick, Träger und Finanzierung"
+  ],
+  "zeile": 25,
+  "art": "zelle"
+ },
+ {
+  "name": "Jenna Maddox",
+  "alter": 49,
+  "rolle": "Geschäftsführerin",
+  "text": "fuhr in ihren Zwanzigern Tourenwagen und Langstrecke und stand zweimal auf dem Podium am Ring. Nach einem Unfall 2005 wechselte sie an den Kommandostand und war zehn Jahre Teammanagerin eines Langstreckenteams, mit dem sie zu den großen Serien reiste, auch zu den Läufen hier. 2016 holte sie der Club als Leiterin der Veranstaltungen, seit 2019 führt sie die Gesellschaft. Steht bei jedem großen Rennen in der Boxengasse statt im Büro und kennt die Teamchefs der Serien noch aus ihrer eigenen Zeit; dass die großen Läufe ins Tal kommen, liegt auch daran.",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "1 · Überblick, Träger und Finanzierung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "1 · Überblick, Träger und Finanzierung"
+  ],
+  "zeile": 27,
   "art": "prosa"
  },
  {

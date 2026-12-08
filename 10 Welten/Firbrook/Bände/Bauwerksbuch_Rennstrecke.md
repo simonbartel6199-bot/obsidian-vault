@@ -53,7 +53,8 @@
 | Baujahr | 1930er-Jahre, Jahr *(offen)* |
 | Stil | Art déco mit Formen der Stromlinie |
 | Standort | außerhalb der Ortslage, im Südosten am Ende der Südostachse |
-| Träger | Automobilclub Salzpass |
+| Name | **Glenhaven Ring – Circuit Isabeau Fitz-Néel**, im Tal „der Ring“ *(Entwurf)* |
+| Träger | Automobilclub Salzpass, mit der Glenhaven Ring GmbH als Betreiberin *(Entwurf)* |
 | Nutzung | Motorsport im Sommer und Winter, Trackdays, Musikfestival, Weihnachtsmarkt |
 | Fassungsvermögen | **45.000** Zuschauer |
 
@@ -61,7 +62,7 @@
 
 ## Gesamteindruck
 
-Wer mit der Linie E herauskommt, sieht zuerst nichts von der Strecke, nur zwei helle Türme, die in Stufen aufsteigen, und zwischen ihnen ein Tor. Auf den Türmen sitzen Messingkugeln, an der Wand dazwischen leuchten große rote Buchstaben. Rechts hinter dem Tor liegt das Clubhaus, flach und lang, mit runden Ecken und Fensterbändern wie an einem alten Ozeandampfer.
+Wer mit der Linie E herauskommt, sieht zuerst nichts von der Strecke, nur zwei helle Türme, die in Stufen aufsteigen, und zwischen ihnen ein Tor. Auf den Türmen sitzen Messingkugeln, an der Wand dazwischen leuchten große rote Buchstaben: GLENHAVEN RING – CIRCUIT ISABEAU FITZ-NÉEL *(Entwurf)*. Rechts hinter dem Tor liegt das Clubhaus, flach und lang, mit runden Ecken und Fensterbändern wie an einem alten Ozeandampfer.
 
 Durch das Tor öffnet sich der Blick. Rechts zieht die Haupttribüne entlang, dreihundert Meter lang, darüber schwingt ihr Dach in einer einzigen Welle. Gegenüber stehen die Boxen in einer langen, hellen Reihe, an der Startlinie der Zielturm mit der großen Uhr. Über die Strecke spannt sich die Startbrücke.
 
@@ -526,7 +527,7 @@ Zum Hubschrauberlandeplatz (**40 × 40 m**, Aufsetzkreis Ø **20 m**) jenseits d
 
  Fahrerlager und Boxen sind bei Rennen nur mit Karte zugänglich, der Besucherplatz für alle.
 
-**Betreiber und Personal.** *(offen)*
+**Betreiber und Personal.** Glenhaven Ring GmbH, Organisationsband Rennstrecke *(Entwurf)*
 
 ---
 
@@ -552,4 +553,4 @@ Zum Hubschrauberlandeplatz (**40 × 40 m**, Aufsetzkreis Ø **20 m**) jenseits d
 
 *Was das bedeutet:* Die neuen Anlagen sind in die alten Formen eingepasst: Stützen in Elfenbein, Chromlinien, Messing.
 
-**Heute.** Der Automobilclub Salzpass trägt die Strecke; Betreiber und Personal *(offen)*.
+**Heute.** Der Automobilclub Salzpass trägt die Strecke; Betreiberin ist die Glenhaven Ring GmbH (Organisationsband Rennstrecke) *(Entwurf)*.

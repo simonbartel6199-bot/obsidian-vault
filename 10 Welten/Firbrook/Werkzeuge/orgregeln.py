@@ -19,6 +19,7 @@ ORG_BAND = {
     'Organisationsband_Polizei': 'Polizeiinspektion',
     'Organisationsband_Bergwacht': 'Bergwacht',
     'Organisationsband_Bergbahnen': 'Firbrooker Verkehrsbetriebe',
+    'Organisationsband_Rennstrecke': 'Glenhaven Ring GmbH',
 }
 
 # Abschnitt eines Bandes (Kapitelüberschrift beginnt mit ...) -> Organisation

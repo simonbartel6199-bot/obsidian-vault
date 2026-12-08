@@ -5,8 +5,8 @@ id: FB-P-00120
 welt: "[[Firbrook]]"
 aliases: ["Isabeau", "FB-P-00120"]
 zeit:
-organisation: []
-quelle: ["Bauwerksbuch_Rennstrecke", "Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Ost"]
+organisation: ["[[Glenhaven Ring GmbH]]"]
+quelle: ["Bauwerksbuch_Rennstrecke", "Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Rennstrecke", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Isabeau Fitz-Néel
@@ -17,21 +17,27 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 Isabeau Fitz-Néel, die Tochter des Hugues, fährt selbst Rennen, hat schon zwei Bergrennen gewonnen und ist die erste Frau an der Spitze des Clubs.
 
 ## Stichworte
+- Glenhaven Ring – Circuit Isabeau Fitz-Néel, im Tal „der Ring“ *(Entwurf)*
 - Isabeau Fitz-Néel, die Tochter des Hugues, selbst zweifache Siegerin am Salzpass und die erste Frau an der Spitze des Automobilclubs, setzt durch, dass der Club eine feste Rennstrecke baut, auf den hügeligen Wiesen zwischen Vorland und Kessel.
 - Die Bauern im Kessel wehren sich und verlieren; Isabeau zahlt gut und vergisst es keinem.
 - Brynn Duval hat den Rennwagen restauriert, mit dem Isabeau Fitz-Néel am Salzpass gewann, und fährt ihn jedes Jahr beim historischen Rennen die Ehrenrunde.
 - 1930er · Die Rennstrecke: Das Hotel gibt Geld für die Strecke seiner Tochter Isabeau, und die Rennfahrer wohnen hier.
 - Theke und Rückwand aus Mahagoni mit Spiegeln und Messing, Lederbänke, Bilder der Bergrennen und der ersten Rennen der Strecke, ein Pokal aus Silber von Isabeau Fitz-Néel
+- Name: Glenhaven Ring – Circuit Isabeau Fitz-Néel *(Entwurf)*
 - Isabeau Fitz-Néel, die Tochter des Hugues, fährt selbst Rennen, hat schon zwei Bergrennen gewonnen und ist die erste Frau an der Spitze des Clubs.
 - Die Bauern im Kessel wehren sich, verlieren aber; Isabeau zahlt gut und vergisst es keinem.
-- Isabeau Fitz-Néel, die in den 1930ern die Rennstrecke bauen ließ, zu der die Straße führt
+- Glenhaven Ring – Circuit Isabeau Fitz-Néel, im Tal „der Ring“; der volle Name steht in roten Buchstaben über dem Tor
+- … weitere 1 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Salzpass]] · [[Vorland]] · [[Brynn Duval]]
+- [[Glenhaven Ring GmbH]] · [[Salzpass]] · [[Vorland]] · [[Brynn Duval]]
 
 ## Fundstellen
+- [[Bauwerksbuch_Rennstrecke#Kopf]]
 - [[Bauwerksbuch_Rennstrecke#Der Bau in Etappen]]
 - [[Buch_der_kleinen_Vereine#Automobilclub Salzpass]]
 - [[Gebaeudefuehrer#ST-60 · Kurhotel · A]]
+- [[Gebaeudefuehrer#ST-44 · Rennstrecke mit ihren Bauten · G]]
 - [[Geschichtsbuch#Die Rennstrecke (1930er)]]
+- [[Organisationsband_Rennstrecke#1 · Überblick, Träger und Finanzierung]]
 - [[Viertelband_Ost#Die Straßen]]

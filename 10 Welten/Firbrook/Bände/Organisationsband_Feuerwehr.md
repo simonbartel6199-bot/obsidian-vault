@@ -157,7 +157,7 @@ Die Wehr ist **rein ehrenamtlich**, ohne Tagbereitschaft und ohne Wachbesetzung.
 | **Solaranlagen und Batteriespeicher** | Jeremy Laberge (46) | Elektromeister mit eigenem Solarbetrieb | Brände an Dächern mit Solaranlagen, Speicher in Häusern |
 | **Bergbau und Stollen** | Ewan Kincaid (27) | Bergwerksführer im Schaubergwerk Candlewick | Unfälle und Eingeschlossene im Stollen |
 | **Fels, Hang und Steinschlag** | Murielle Bourque (42) | Geologin mit eigenem Büro | Steinschlag, Muren, Hangrutsch an Pässen und Hängen |
-| **Motorsport** | Vito McGrath (51) | Rennleiter der Rennstrecke | Unfälle und Brände an der Rennstrecke, Rennkraftstoffe |
+| **Motorsport** | Vito McGrath (51) | Rennleiter bei den Rennen des Clubs, sonst Streckenverantwortlicher am Glenhaven Ring *(Entwurf)* | Unfälle und Brände an der Rennstrecke, Rennkraftstoffe |
 | **Landwirtschaft** | Lorenz Wiegand (34) | Landwirt, Hofladen Wiegand | Silos, Güllegruben, Heubrände, große Tierbestände |
 | **Eis und Wasserrettung** | Gavin Hartley (46) | Schwimmmeister im Hallenbad | Einbruch ins Eis, Rettung aus Seen, Fluss und Kanal |
 
@@ -171,7 +171,7 @@ Die Wehr ist **rein ehrenamtlich**, ohne Tagbereitschaft und ohne Wachbesetzung.
 
 **Murielle Bourque (42), Geologin** — läuft jedes Frühjahr nach der Schneeschmelze die Hänge über den Passstraßen ab.
 
-**Vito McGrath (51), Rennleiter der Rennstrecke** — steht bei jedem Rennen auf dem Turm und kennt jede Kurve, in der es schon gebrannt hat.
+**Vito McGrath (51), Rennleiter bei den Rennen des Clubs am Glenhaven Ring** *(Entwurf)* — steht bei jedem Rennen auf dem Turm und kennt jede Kurve, in der es schon gebrannt hat.
 
 **Fachgruppe Drohne:** sechs Drohnenpiloten mit dem Drohnenkoffer des ELW 1 (Kapitel 5); Leitung **Bao Tran**, Vertretung **Yusuf Aydın**, dazu Clémence Fournier, Takumi Suzuki, Yusuf Aydın, Mila Horvat und Ellie Thornton. Im Einsatz sind sie allein für die Drohne zuständig.
 

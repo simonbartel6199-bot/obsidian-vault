@@ -133,7 +133,7 @@
 *1970–1985:* Yumi, Mai, Hoa, Linh, Juliana, Adriana, Raquel, Gwenola, Soazig **(1)**, Rozenn **(1)**, Katell, Annaig **(1)**
 *1985–2000:* Hana **(1)**, Mei **(1)**, Abena, Ayana **(1)**, Ngozi, Meera **(1)**, Priya **(1)**, Anika, Joana, Larissa, Thaís, Aline **(1)**, Nolwenn, Maïwenn, Leilani **(1)**
 *nach 2000:* Moana, Kalea, Lani, Nara, Yuna, Tiana, Kailani, Noelani, Mahina, Aanya, Diya, Riya, Minji, Seoyeon, Yui **(1)**, Rin, Haruka, Hikari, Emi, Aiko, Giovanna, Lívia, Heloísa, Enora, Azenor, Tifenn, Bleuenn, Klervi, Lowena **(1)**, Kensa, Talwyn, Aroha **(1)**, Anahera, Huia
-*zeitlos:* Aolani, Lonoa, Hoku, Kaela, Suki **(1)**, Sierra, Malia **(1)**, Iolana, Amani, Thandiwe, Naledi, Zola, Makena, Aminata, Eshe **(1)**, Sanaa, Zawadi, Lan, Ling, Jing, Hua, Francisca **(1)**, Margarida, Gwenaëlle **(1)**, Demelza, Jenna **(1)**, Kerensa **(1)**, Morwenna **(1)**, Wenna, Ataahua, Hine, Marama, Mihi, Sakura **(1)**, Ama **(2)**, Zuri **(1)**, Ngaio **(1)**
+*zeitlos:* Aolani, Lonoa, Hoku, Kaela, Suki **(1)**, Sierra, Malia **(1)**, Iolana, Amani, Thandiwe, Naledi, Zola, Makena, Aminata, Eshe **(1)**, Sanaa, Zawadi, Lan, Ling, Jing, Hua, Francisca **(1)**, Margarida, Gwenaëlle **(1)**, Demelza, Jenna **(2)**, Kerensa **(1)**, Morwenna **(1)**, Wenna, Ataahua, Hine, Marama, Mihi, Sakura **(1)**, Ama **(2)**, Zuri **(1)**, Ngaio **(1)**
 
 ### Kurz und modern
 *1970–1985:* Tina, Ina **(1)**, Petra, Mona **(1)**, Ilka **(1)**, Tanja **(1)**
@@ -294,7 +294,7 @@
 
 ## 3 · Vornamen unisex
 
-*Englisch und amerikanisch:* Maddox
+*Englisch und amerikanisch:* Maddox **(1)**
 *Britisch (englisch):* Ashley, Leslie, Bobbie, Hollis, Marlowe, Ellery, Jody, Kerry, Hilary
 *Kanadisch:* Laurence, Jordan **(1)**, Taylor, Dakota, Peyton, Reese, Emerson, Harley, Jessie
 *Schottisch:* Charlie, Acair, Alai, Baigh, Baxter, Greer, Lyel

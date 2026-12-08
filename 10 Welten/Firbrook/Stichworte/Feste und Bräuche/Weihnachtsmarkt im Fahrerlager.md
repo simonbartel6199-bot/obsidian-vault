@@ -17,13 +17,13 @@ Weihnachtsmarkt im Fahrerlager, Abnahmehalle als Markthalle
 ## Stichworte
 - Rahmen: im Advent täglich
 - Ort: Rennstrecke
-- Ausrichter: Betreiber
+- Ausrichter: Glenhaven Ring GmbH
 - Lichterketten an den Lisenen und am Kragdach, der Zielturm trägt einen Stern aus Lichtern am Mast; auf dem Siegerbalkon steht ein Weihnachtsbaum (Weihnachtsmarkt im Fahrerlager).
 - Eis- und Schneerennen, der Weihnachtsmarkt im Fahrerlager.
 - Ende Juli ist das Musikfestival, im Advent der Weihnachtsmarkt im Fahrerlager.
 
 ## Verbunden mit
-- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Musikfestival]]
+- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Glenhaven]] · [[Glenhaven Ring GmbH]] · [[Musikfestival]]
 
 ## Fundstellen
 - [[Terminregister]]

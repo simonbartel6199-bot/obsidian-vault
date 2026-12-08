@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1245,
+ "naechste": 1247,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -11333,7 +11333,7 @@
    "geburtsjahr": 1975,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Motorsport; Rennleiter der Rennstrecke"
+   "rolle": "Motorsport; Rennleiter bei den Rennen des Clubs am Glenhaven Ring"
   },
   {
    "id": "FB-P-01133",
@@ -12456,6 +12456,26 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Kasse; Kassiererin an der Mittelstation"
+  },
+  {
+   "id": "FB-P-01245",
+   "seit": "2026-12-08",
+   "name": "Geschäftsführerin Jenna Maddox",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Geschäftsführerin Jenna Maddox.md",
+   "geburtsjahr": 1977,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Leitung"
+  },
+  {
+   "id": "FB-P-01246",
+   "seit": "2026-12-08",
+   "name": "Jenna Maddox",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Jenna Maddox.md",
+   "geburtsjahr": 1977,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Geschäftsführerin"
   }
  ],
  "weltjahr": 2026,

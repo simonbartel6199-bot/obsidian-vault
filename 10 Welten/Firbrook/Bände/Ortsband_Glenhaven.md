@@ -233,7 +233,7 @@ Die meisten arbeiten in der Stadt (Stadtbuch). Rund zwei Drittel der Erwerbstät
 
 ### Die Rennstrecke
 
-Seit dem Vergleich von 1971 hält das Dorf Anteile an der Rennstrecke und bekommt Arbeit dort; ein Teil der Strecke liegt in der Gemarkung. Aus Glenhaven kommen Streckenposten, Leute in Fahrerlager, Campingplatz und Gastronomie, an Rennwochenenden auch viele Aushilfen. Der Anteil des Dorfs fließt in die Kasse der Ortsgemeinde.
+Seit dem Vergleich von 1971 hält das Dorf Anteile an der Rennstrecke, dem Glenhaven Ring (Organisationsband Rennstrecke) *(Entwurf)*, und bekommt Arbeit dort; ein Teil der Strecke liegt in der Gemarkung. Aus Glenhaven kommen Streckenposten, Leute in Fahrerlager, Campingplatz und Gastronomie, an Rennwochenenden auch viele Aushilfen. Der Anteil des Dorfs fließt in die Kasse der Ortsgemeinde.
 
 ### Die Gäste
 

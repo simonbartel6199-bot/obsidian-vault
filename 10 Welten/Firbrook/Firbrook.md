@@ -43,7 +43,7 @@ tags: [welt, firbrook]
 15. [[Die Gegenwart (Epoche)]]
 
 ## Organisationen und Vereine
-- **Organisationen:** [[Abtei St. Johannes]] · [[Agatha-MacCorquodale-Schulen]] · [[Bergwacht]] · [[Bistum Allt a' Ghiuthais]] · [[Firbrooker Verkehrsbetriebe]] · [[Freiwillige Feuerwehr Candlewick]] · [[Freiwillige Feuerwehr Glenhaven]] · [[Freiwillige Feuerwehr Neelville]] · [[Freiwillige Feuerwehr der Stadt]] · [[Isla-Hochschule]] · [[Orden des heiligen Johannes]] · [[Polizeiinspektion]] · [[Rettungsdienst der Stadt]] · [[Stadtverwaltung Firbrook]] · [[Stadtwerke]]
+- **Organisationen:** [[Abtei St. Johannes]] · [[Agatha-MacCorquodale-Schulen]] · [[Bergwacht]] · [[Bistum Allt a' Ghiuthais]] · [[Firbrooker Verkehrsbetriebe]] · [[Freiwillige Feuerwehr Candlewick]] · [[Freiwillige Feuerwehr Glenhaven]] · [[Freiwillige Feuerwehr Neelville]] · [[Freiwillige Feuerwehr der Stadt]] · [[Glenhaven Ring GmbH]] · [[Isla-Hochschule]] · [[Orden des heiligen Johannes]] · [[Polizeiinspektion]] · [[Rettungsdienst der Stadt]] · [[Stadtverwaltung Firbrook]] · [[Stadtwerke]]
 - **Vereine und Ligen:** [[Candlewick HC]] · [[Firbrook Athletic 1900]] · [[Firbrook HK]] · [[IK Skarvik]] · [[Kilbrannan Rovers]]
 
 ## Stichwortnotizen
@@ -53,8 +53,8 @@ tags: [welt, firbrook]
 | `Stichworte/Ereignisse` | 80 | [[Ereignisse.base]] |
 | `Stichworte/Feste und Bräuche` | 56 | [[Feste und Bräuche.base]] |
 | `Stichworte/Natur und Landschaft` | 63 |  |
-| `Stichworte/Organisationen` | 15 |  |
-| `Stichworte/Personen` | 1229 | [[Personen.base]] |
+| `Stichworte/Organisationen` | 16 |  |
+| `Stichworte/Personen` | 1231 | [[Personen.base]] |
 | `Stichworte/Stadtteile und Orte` | 23 |  |
 | `Stichworte/Straßen und Plätze` | 135 | [[Straßen und Plätze.base]] |
 | `Stichworte/Vereine und Ligen` | 5 |  |
@@ -64,7 +64,7 @@ tags: [welt, firbrook]
 - **Viertel und Dörfer:** [[Viertelband_Altstadt]] · [[Viertelband_Nord]] · [[Viertelband_Ost]] · [[Viertelband_Gartenfeld]] · [[Viertelband_West]] · [[Viertelband_Nordwest]] · [[Ortsband_Glenhaven]] · [[Ortsband_Neelville]] · [[Ortsband_Candlewick]]
 - **Menschen:** [[Buch_der_Menschen_Firbrook]] · [[Buch_der_Menschen_Doerfer]] · [[Personenband_Feuerwehr]]
 - **Bauwerke:** [[Gebaeudefuehrer]] · [[Bauwerksbuch_Kathedrale]] · [[Bauwerksbuch_Burg]] · [[Bauwerksbuch_Kloster]] · [[Bauwerksbuch_Rennstrecke]] · [[Dienstgebaeudebuch_Feuerwache]]
-- **Organisationen und Themen:** [[Organisationsband_Stadtverwaltung]] · [[Organisationsband_Feuerwehr]] · [[Organisationsband_Rettungsdienst]] · [[Fuhrparkdokument_Feuerwehr]] · [[Fuhrparkdokument_Rettungsdienst]] · [[Organisationsband_Stadtwerke]] · [[Fuhrparkdokument_Stadtwerke]] · [[Themenband_Nahverkehr]] · [[Themenband_Infrastruktur]] · [[Themenband_Bildung]] · [[Themenband_Kitas]] · [[Themenband_Behoerden]] · [[Organisationsband_Polizei]] · [[Organisationsband_Bergwacht]] · [[Organisationsband_Bergbahnen]]
+- **Organisationen und Themen:** [[Organisationsband_Stadtverwaltung]] · [[Organisationsband_Feuerwehr]] · [[Organisationsband_Rettungsdienst]] · [[Fuhrparkdokument_Feuerwehr]] · [[Fuhrparkdokument_Rettungsdienst]] · [[Organisationsband_Stadtwerke]] · [[Fuhrparkdokument_Stadtwerke]] · [[Themenband_Nahverkehr]] · [[Themenband_Infrastruktur]] · [[Themenband_Bildung]] · [[Themenband_Kitas]] · [[Themenband_Behoerden]] · [[Organisationsband_Polizei]] · [[Organisationsband_Bergwacht]] · [[Organisationsband_Bergbahnen]] · [[Organisationsband_Rennstrecke]]
 - **Vereine:** [[Vereinsbuch_Fussball]] · [[Vereinsbuch_Handball]] · [[Ligenband]]
 - **Geschichte und Natur:** [[Geschichtsbuch]] · [[Natur-und-Klimaband]]
 - **Register:** [[Namensregister_neutral]] · [[Ortsnamenregister]] · [[Zahlenregister]] · [[Terminregister]] · [[Ausnahmenregister]]

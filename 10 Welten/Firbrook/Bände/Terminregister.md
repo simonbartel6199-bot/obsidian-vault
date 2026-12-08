@@ -22,7 +22,7 @@
 | Angelus mit den Gebetsglocken | werktags 7, 12 und 18 Uhr | Kathedrale, Westturm Nord | Kathedrale | BWB Kathedrale |
 | Große Burgführung | stündlich zu den Öffnungszeiten, letzte 2,5 Stunden vor Schluss | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
 | Kurze Burgführung mit Aufzug | zweimal am Tag | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
-| Führung Boxen, Rennleitung, Zielturm | Dienstag bis Sonntag, zweimal am Tag, an Tagen ohne Veranstaltung | Rennstrecke | Betreiber *(offen)* | BWB Rennstrecke |
+| Führung Boxen, Rennleitung, Zielturm | Dienstag bis Sonntag, zweimal am Tag, an Tagen ohne Veranstaltung | Rennstrecke | Glenhaven Ring GmbH *(Entwurf)* | BWB Rennstrecke |
 | Clubhaus mit Restaurant | täglich | Rennstrecke | Automobilclub Salzpass | BWB Rennstrecke |
 
 ### Wöchentlich
@@ -70,8 +70,8 @@
 | Kochkurse | *(offen)* | Burg, Wohnturm 4 | Stiftung der Burgherren | BWB Burg 3.13 |
 | Lesesaal | *(Zeiten offen)* | Burg, Wohnturm 5 | Stiftung der Burgherren | BWB Burg 3.14 |
 | Clubabende, Bälle, Siegerfeiern, Hochzeiten | *(offen)* | Rennstrecke, Saal des Clubhauses | Automobilclub | BWB Rennstrecke |
-| Feste im Ballsaal | *(offen)* | Rennstrecke, Hotel | Hotel *(Name offen)* | BWB Rennstrecke |
-| Feiern auf der Terrasse der Boxen | zu mieten, an Tagen ohne Rennen | Rennstrecke | Betreiber *(offen)* | BWB Rennstrecke |
+| Feste im Ballsaal | *(offen)* | Rennstrecke, Hotel | Hotel der Glenhaven Ring GmbH, Name *(offen)* *(Entwurf)* | BWB Rennstrecke |
+| Feiern auf der Terrasse der Boxen | zu mieten, an Tagen ohne Rennen | Rennstrecke | Glenhaven Ring GmbH *(Entwurf)* | BWB Rennstrecke |
 | Führungen im Museum der frühen Stadtgeschichte | *(offen)* | Roter Turm (ST-54) | Turmverein | GF ST-54, Buch der kleinen Vereine |
 | Tag des offenen Turms | am Gründungstag der Stadt *(Tag offen)* | Roter Turm (ST-54) | Turmverein | GF ST-54, Buch der kleinen Vereine |
 
@@ -129,7 +129,7 @@
 | Adventszirkus | Advent *(Tage offen)* | Festwiese, Kirchacker | *(offen)* | Viertelband Kirchacker 12 |
 | Adventsball im Kurhotel | Advent *(Tag offen)* | Kurhotel, großer Saal | Kurhotel | Viertelband Klosterbrunn 9 |
 | Quellbock angestochen | Christnacht; ab dem Morgen danach im Klosterladen | Kloster | Abtei St. Johannes | Viertelband Klosterbrunn 7, 9 |
-| Weihnachtsmarkt im Fahrerlager, Abnahmehalle als Markthalle | im Advent täglich | Rennstrecke | Betreiber *(offen)* | BWB Rennstrecke |
+| Weihnachtsmarkt im Fahrerlager, Abnahmehalle als Markthalle | im Advent täglich | Rennstrecke | Glenhaven Ring GmbH *(Entwurf)* | BWB Rennstrecke |
 | Weihnachtsbäume und Advent-Licht | Advent | Arena, Stadion, Rennstrecke (Siegerbalkon, Besucherplatz, Clubhaus, Hotel) | jeweilige Häuser | GF Arena, ST-41, BWB Rennstrecke |
 | Sternfahrt der Seilbahn: Kabinen mit Kerzenlicht und Stern, abends bis 21 Uhr | Advent, freitags und samstags | Seilbahn, Berggasthaus | Verkehrsbetriebe | Themenband Nahverkehr |
 | Weihnachtszug mit der Dampflok 24 001 nach Neelville | an allen Adventswochenenden, zwei Fahrten am Tag | Bahnhof – Neelville | Verkehrsbetriebe | Themenband Nahverkehr |
@@ -174,8 +174,8 @@
 |---|---|---|---|---|
 | Skibus | Wintersaison | Busbahnhof – Talstation Seilbahn | Verkehrsbetriebe | SB |
 | Ringstraße gesperrt | Winter | Gebirge | *(offen)* | SB |
-| Eis- und Schneerennen | Winter | Rennstrecke, Eisbahn und Runde | Betreiber *(offen)* | BWB Rennstrecke |
-| Eislaufen für alle | Dezember bis Februar täglich | Rennstrecke, Eisbahn | Betreiber *(offen)* | BWB Rennstrecke |
+| Eis- und Schneerennen | Winter | Rennstrecke, Eisbahn und Runde | Glenhaven Ring GmbH *(Entwurf)* | BWB Rennstrecke |
+| Eislaufen für alle | Dezember bis Februar täglich | Rennstrecke, Eisbahn | Glenhaven Ring GmbH *(Entwurf)* | BWB Rennstrecke |
 | Eislaufen auf dem Kurparkteich | Winter, wenn das Eis trägt | Kurpark | Kurverwaltung *(offen)* | Viertelband Klosterbrunn 5 |
 | Museum Burg, Winterzeit | November bis März | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
 | Whiteout Game: ein Heimspiel, bei dem Mannschaft und ganzes Stadion in Weiß kommen; die Mannschaft spielt im Whiteout-Trikot | erstes Heimspiel im Januar | Stadion | Firbrook Athletic 1900, Fanabteilung | Vereinsbuch Fußball 3, 10 |
@@ -224,7 +224,7 @@
 | Lindenblüte im Burghof | Juni | Burg | — | BWB Burg 3.21 |
 | Almsommer, Käsen in den Almhütten | Sommer | Almen | Bauern *(offen)* | NK, GF ST-48 |
 | Orgelreihe | Sommer | Kathedrale | Kathedrale | BWB Kathedrale |
-| Rennen: lokale Formelserie, IMSA, WEC, GTWC, Tourenwagen, Cuprennen, historische Rennen | Sommer *(je Lauf offen)* | Rennstrecke | Serien und Betreiber *(offen)* | BWB Rennstrecke |
+| Rennen: lokale Formelserie, IMSA, WEC, GTWC, Tourenwagen, Cuprennen, historische Rennen | Sommer *(je Lauf offen)* | Rennstrecke | Serien, Automobilclub Salzpass und Glenhaven Ring GmbH *(Entwurf)* | BWB Rennstrecke |
 | Trackdays | Sommer *(offen)* | Rennstrecke | Betreiber, Clubs | BWB Rennstrecke |
 | Musikfestival | einmal im Jahr, Ende Juli, Freitag bis Sonntag | Rennstrecke, Besucherplatz und Innenfeld | *(offen)* | BWB Rennstrecke |
 | Feuerwehrfest | 2. Wochenende im Juli, Samstag und Sonntag ab 11:00 | Marktplatz | Feuerwehr | OB Fw 11 |

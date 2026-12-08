@@ -18,6 +18,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 Erbaut und eröffnet in den 1930er-Jahren, Jahr (offen); Startbrücke mit LED-Anzeige, SAFER-Barrieren, Lichtpaneele, Camping und Hubschrauberlandeplatz später ergänzt (offen) · Art déco der 1920er und 1930er Jahre, in den Bauten der 1930er mit Formen der Stromlinie; Putz in Cremeweiß und Elfenbein über Travertin und schwarzem Granit, Akzente in Dunkelgrün, Rennrot, Schwarz, Messing, Gold und Chrom · außerhalb der Ortslage, im Südosten am Ende der Isabeaustraße, zwischen der Passstraße Süd und den Wiesen des Vorlands · Isabeaustraße 33
 
 ## Stichworte
+- Name: Glenhaven Ring – Circuit Isabeau Fitz-Néel
 - Heute: Im Sommer fahren eine lokale Formelserie, Läufe von IMSA, WEC und GT World Challenge, Tourenwagen, Cuprennen und historische Rennen, dazu Trackdays; im Winter Eis- und Schneerennen.
 - Umfang: Eine Rennstrecke von 5,8 km im Uhrzeigersinn mit 13 Kurven, dazu Boxenanlage, Rennleitung mit Zielturm, vier Tribünen und ein Zuschauerhang für zusammen 45.000 Zuschauer, Clubhaus, Eingangstor, vier Fußgängerbrücken und drei Bögen über der Strecke, …
 - Konstruktion und Wand: Stahlbeton und Stahl, außen ganz verputzt oder mit Stein verkleidet; Sichtbeton kommt nicht vor.
@@ -31,10 +32,9 @@ Erbaut und eröffnet in den 1930er-Jahren, Jahr (offen); Startbrücke mit LED-An
 - Bogen über der Boxenausfahrt: Ein Bogen: ca. 14,5 m Spannweite, lichte Höhe ca. 5,5 m, Höhe ca. 9 m; die Stützen als gestufte Pylonen in Elfenbein.
 - Gemeinsam: Reihentiefe 0,8 m, Sitzbreite 0,55 m, Treppengänge alle ca. 25 m; vorn ein Umgang von 2,5 m, hinten von 4 m.
 - Haupttribüne E: Acht Blöcke von ca. 37 m.
-- Tribüne F: Vier Blöcke, Kragdach wie die Haupttribüne, kürzer.
 
 ## Verbunden mit
-- [[Tal]] · [[Isabeaustraße]] · [[Weihnachtsmarkt im Fahrerlager]] · [[Rennen auf der Rennstrecke]]
+- [[Tal]] · [[Isabeau Fitz-Néel]] · [[Néel]] · [[Isabeaustraße]] · [[Glenhaven Ring GmbH]] · [[Weihnachtsmarkt im Fahrerlager]] · [[Rennen auf der Rennstrecke]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]
@@ -44,6 +44,8 @@ Erbaut und eröffnet in den 1930er-Jahren, Jahr (offen); Startbrücke mit LED-An
   - [[Bauwerksbuch_Rennstrecke#Grundriss und Maße]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Automobilclub Salzpass]]
+- [[Organisationsband_Rennstrecke]]
+  - [[Organisationsband_Rennstrecke#1 · Überblick, Träger und Finanzierung]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Sport und Freizeit]]
 - [[Themenband_Vereine_und_Sport]]

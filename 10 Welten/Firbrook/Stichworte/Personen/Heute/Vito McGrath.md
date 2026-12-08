@@ -15,15 +15,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-51 Jahre · Motorsport · Rennleiter der Rennstrecke
+51 Jahre · Motorsport · Rennleiter bei den Rennen des Clubs am Glenhaven Ring
 
 ## Stichworte
-- Rennleiter der Rennstrecke
+- Rennleiter bei den Rennen des Clubs, sonst Streckenverantwortlicher am Glenhaven Ring *(Entwurf)*
 - Unfälle und Brände an der Rennstrecke, Rennkraftstoffe
-- steht bei jedem Rennen auf dem Turm und kennt jede Kurve, in der es schon gebrannt hat
+- *(Entwurf)* — steht bei jedem Rennen auf dem Turm und kennt jede Kurve, in der es schon gebrannt hat
 
 ## Verbunden mit
-- 
+- [[Glenhaven Ring GmbH]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]

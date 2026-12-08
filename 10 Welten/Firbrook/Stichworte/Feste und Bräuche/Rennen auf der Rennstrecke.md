@@ -17,17 +17,17 @@ Eis- und Schneerennen
 ## Stichworte
 - Eis- und Schneerennen · Rahmen: Winter
 - Eis- und Schneerennen · Ort: Rennstrecke, Eisbahn und Runde
-- Eis- und Schneerennen · Ausrichter: Betreiber
+- Eis- und Schneerennen · Ausrichter: Glenhaven Ring GmbH
 - Rennen: lokale Formelserie, IMSA, WEC, GTWC, Tourenwagen, Cuprennen, historische Rennen · Rahmen: Sommer *(je Lauf offen)*
 - Rennen: lokale Formelserie, IMSA, WEC, GTWC, Tourenwagen, Cuprennen, historische Rennen · Ort: Rennstrecke
-- Rennen: lokale Formelserie, IMSA, WEC, GTWC, Tourenwagen, Cuprennen, historische Rennen · Ausrichter: Serien und Betreiber
+- Rennen: lokale Formelserie, IMSA, WEC, GTWC, Tourenwagen, Cuprennen, historische Rennen · Ausrichter: Serien, Automobilclub Salzpass und Glenhaven Ring GmbH
 - Trackdays · Rahmen: Sommer
 - Trackdays · Ort: Rennstrecke
 - Trackdays · Ausrichter: Betreiber, Clubs
 - Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, Feuerlöscher und eine Heizung für die Schneerennen.
 
 ## Verbunden mit
-- [[Rennstrecke mit ihren Bauten (Tal)]]
+- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Glenhaven]] · [[Glenhaven Ring GmbH]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -45,6 +45,8 @@ Eis- und Schneerennen
   - [[Gebaeudefuehrer#ST-44 · Rennstrecke mit ihren Bauten · G]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Jahreslauf]]
+- [[Organisationsband_Rennstrecke]]
+  - [[Organisationsband_Rennstrecke#1 · Überblick, Träger und Finanzierung]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#Das Eis]]
   - [[Themenband_Vereine_und_Sport#Automobilclub Salzpass]]
