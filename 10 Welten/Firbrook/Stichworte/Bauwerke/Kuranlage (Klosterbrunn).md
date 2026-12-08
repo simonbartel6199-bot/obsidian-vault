@@ -22,7 +22,7 @@ Baujahre 1834 (Badehaus), 1892–1895 (Trinkhalle mit Wandelhalle), 1895 (Brunne
 - 1834 · Das Badehaus: Der Badearzt Osian Lovel baut am Fuß des Hangs das erste Badehaus mit Wannen, Trinkhalle und Garten.
 - 1892–1902 · Die Belle Époque: Kurdirektorin Henriette Gebhardt, die Tochter des Baumeisters Konrad Gebhardt, baut die Anlage aus: über der Quelle das Brunnenhaus, im Park die Trinkhalle mit Wandelhalle und zuletzt das Kurhaus.
 - 1960er · Die Kurdirektion: Gillian Talbot holt neben den Kurgästen auch die Wintergäste ins Tal.
-- Heute: Trinkkuren, Bäder und Konzerte; Kurdirektorin ist Mirren Hargreaves.
+- Heute: Trinkkuren, Bäder und Konzerte; im Kurhaus der große Saal mit rund 600 Plätzen in Parkett und Rang für Konzerte, Theatergastspiele und den Neujahrsempfang der Stadt; Kurdirektorin ist Mirren Hargreaves.
 - Lage: Die drei Bauten im Park stehen um die Mittelachse: das Kurhaus am Südende der Achse mit der Front nach Norden, die Trinkhalle an der Westseite, offen nach Osten, das Badehaus an der Ostseite am Osttor, mit dem Portikus nach Osten zur Stadt.
 - Wand: Heller Kalkstein über einem Sockel aus grauem Granit.
 - Die Front zum Park (Norden): Symmetrisch, von außen nach innen: Eckpavillon, Verbindungsflügel, Portikus.
@@ -48,7 +48,11 @@ Baujahre 1834 (Badehaus), 1892–1895 (Trinkhalle mit Wandelhalle), 1895 (Brunne
 - [[Themenband_Gesundheitsversorgung]]
   - [[Themenband_Gesundheitsversorgung#1 · Überblick]]
   - [[Themenband_Gesundheitsversorgung#8 · Die Kur an der Quelle]]
+- [[Themenband_Kultur_und_Medien]]
+  - [[Themenband_Kultur_und_Medien#3 · Säle und Bühnen]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#1834 · Das Badehaus]]
   - [[Viertelband_Nordwest#Das Brunnenhaus an der Quelle]]
   - [[Viertelband_Nordwest#Adressen]]
+- [[Zahlenregister]]
+  - [[Zahlenregister#4 · Nahverkehr]]

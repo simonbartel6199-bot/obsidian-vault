@@ -1635,7 +1635,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 - **1962–1966 · Die Erweiterung:** Mit den geburtenstarken Jahrgängen reichen die Räume nicht mehr. Die Stadt baut Gymnasium und Realschule nach hinten weiter, nicht in die Höhe: in demselben Backstein, mit denselben glasierten Bändern und Fenstern, nach den alten Plänen, sodass man die Fuge kaum sieht. Beide Bauten schließen sich dabei um je einen grünen Innenhof.
 - **1974 · Die Halle:** Eine Dreifeldhalle in derselben Backsteinart ersetzt die alte Turnhalle.
 - **Plätze:** Geschossfläche rund **15.500 m²** im Gymnasium und rund **8.600 m²** in der Realschule, genug für rund **1.700** und rund **950** Schülerinnen und Schüler bei etwa 9 m² je Kopf; dazu rund **240** Kinder in der Grundschule.
-- **Heute:** die Agatha-MacCorquodale-Schulen, nach ihrer ersten Direktorin: MacCorquodale-Gymnasium, MacCorquodale-Realschule und Grundschule Fischerwiek, mit gemeinsamem Sportplatz; im Alltag „die MacCorquodale“.
+- **Heute:** die Agatha-MacCorquodale-Schulen, nach ihrer ersten Direktorin: MacCorquodale-Gymnasium, MacCorquodale-Realschule und Grundschule Fischerwiek, mit gemeinsamem Sportplatz und gemeinsamer Aula für rund **350** (Schultheater, Abschlussfeiern, Konzerte der Musikschule); im Alltag „die MacCorquodale“.
 
 - **Anlage:** Gelände **320 × 230 m** mit vier Bauten und Sportplatz; vorn an der Sveinssonstraße Gymnasium und Realschule, dahinter Sportplatz, Dreifeldhalle und Grundschule. Alle Bauten aus Backstein mit Sockel aus grauem Granit und Dächern aus Tonziegeln.
 - **Gymnasium:** vierflügelig um einen Innenhof, Hauptbau **80 × 16 m** zur Achse, zwei Flügel je **60 × 16 m** nach hinten (bis 1912 je 30 m, 1962–1966 verlängert) und ein Rückflügel **80 × 14 m** von 1962–1966; der Innenhof **48 × 60 m** mit Rasen, Linden und Bänken; hohes Kellergeschoss **1,2 m**, drei Geschosse je **4,0 m**, Traufhöhe **ca. 13,2 m**, Dach **45°**, Firsthöhe **ca. 21 m**.
@@ -2366,7 +2366,7 @@ Innen Notenpulte aus Gusseisen und eine Holzdecke in Blau mit goldenen Sternen.
 - **1834 · Das Badehaus:** Der Badearzt Osian Lovel baut am Fuß des Hangs das erste Badehaus mit Wannen, Trinkhalle und Garten. Eine Leitung bringt das Wasser von der Quelle herab, und die Stadt wird Kurort.
 - **1892–1902 · Die Belle Époque:** Kurdirektorin Henriette Gebhardt, die Tochter des Baumeisters Konrad Gebhardt, baut die Anlage aus: über der Quelle das Brunnenhaus, im Park die Trinkhalle mit Wandelhalle und zuletzt das Kurhaus. Das alte Badehaus behält sie und lässt es nur reicher schmücken.
 - **1960er · Die Kurdirektion:** Gillian Talbot holt neben den Kurgästen auch die Wintergäste ins Tal.
-- **Heute:** Trinkkuren, Bäder und Konzerte; Kurdirektorin ist Mirren Hargreaves.
+- **Heute:** Trinkkuren, Bäder und Konzerte; im Kurhaus der große Saal mit rund **600** Plätzen in Parkett und Rang für Konzerte, Theatergastspiele und den Neujahrsempfang der Stadt; Kurdirektorin ist Mirren Hargreaves.
 
 **Lage.** Die drei Bauten im Park stehen um die Mittelachse: das Kurhaus am Südende der Achse mit der Front nach Norden, die Trinkhalle an der Westseite, offen nach Osten, das Badehaus an der Ostseite am Osttor, mit dem Portikus nach Osten zur Stadt. Das Brunnenhaus steht oben am Hang neben den Mauerresten des ersten Klosters.
 
@@ -2542,7 +2542,7 @@ Ein Rundtempel von Ø **8 m** auf **drei** Stufen, mit **acht** ionischen Säule
 **Geschichte**
 - **1903–1906 · Das Grandhotel:** Hugues Fitz-Néel, Erbe des alten Hauses Néel, baut am Kurpark das größte der Kurhotels.
 - **1930er · Die Rennstrecke:** Das Hotel gibt Geld für die Strecke seiner Tochter Isabeau, und die Rennfahrer wohnen hier.
-- **Heute:** ganzjährig geöffnet, noch im Besitz der Familie; es führt Bérénice Fitz-Néel.
+- **Heute:** ganzjährig geöffnet, noch im Besitz der Familie; es führt Bérénice Fitz-Néel. Ballsaal für rund **300**.
 
 **Lage und Grundriss.** Ein Grundstück von **120 × 60 m**. Der Hauptbau kehrt seine Langseite nach Süden zum Park, im Norden umfassen **zwei** Flügel die Vorfahrt.
 

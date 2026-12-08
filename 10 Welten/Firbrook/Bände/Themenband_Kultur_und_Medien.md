@@ -48,3 +48,25 @@ Was die Stadt selbst trägt, ist schlicht und solide: drei Museen, die Bibliothe
 Die Museen der Stadt sind klein und liegen nah beieinander: der Rote Turm in der Neustadt, das Spital vor dem Untertor, der Wasserturm in den Fachwerkgassen. Man schafft alle drei an einem Tag. Die großen Sammlungen liegen auf der Burg und in der Kathedrale, bei ihren eigenen Herren.
 
 **Victorine Monti (46), Museumsleiterin** — Historikerin; hat den Roten Turm in ihrer Doktorarbeit vermessen und streitet mit dem Turmverein freundlich darüber, wer ihn besser kennt.
+
+---
+
+## 3 · Säle und Bühnen
+
+| Saal | Plätze | Was dort stattfindet |
+|---|---|---|
+| **Arena** (Gebäudeführer) | bis rund **9.900** | große Konzerte, Gastspiele von Shows und Musicals, Messen |
+| **Großer Saal im Kurhaus** (ST-59) | rund **600** bestuhlt, Parkett und Rang | Konzerte, Theatergastspiele, Lesungen, der Neujahrsempfang der Stadt |
+| **Ballsaal im Kurhotel** (ST-60) | rund **300** | Bälle, der Adventsball, Kammerkonzerte |
+| **Ballsaal im Hotel Le Phare** | **400** | Bälle, Galas des Automobilclubs, Firmenfeiern |
+| **Festsaal der Burg** (3.17) | rund **120** | Laienbühne, Hochzeiten, Kammermusik auf der Empore |
+| **Kathedrale** (Bauwerksbuch Kathedrale) | rund **1.800** Sitzplätze | Orgelkonzerte, Oratorien zu Weihnachten und Ostern |
+| **Aula der MacCorquodale-Schulen** (ST-27) | rund **350** | Schultheater, Abschlussfeiern, Konzerte der Musikschule |
+
+| Feld | Angabe |
+|---|---|
+| **Gastspiele** | rund **12** Theatergastspiele im Jahr im Kurhaus, von reisenden Bühnen; Karten über die Tourist-Information |
+| **Träger** | Arena bei ihrer Betreibergesellschaft; Kurhaus bei der Kurdirektion; Hotels und Burg bei ihren Eigentümern; die Stadt mietet für ihre Veranstaltungen |
+| **Besucher** | rund **150.000** im Jahr in den Sälen und Bühnen ohne Arena; in der Arena rund **200.000** bei Konzerten und Shows |
+
+Ein Theater mit eigenem Haus hat die Stadt nie gebaut, weil sie das Kurhaus hatte. Seit 1902 spielen dort die reisenden Bühnen, und im großen Saal unter der Kuppel sitzen die Kurgäste neben den Leuten aus der Stadt. Wer Großes will, geht in die Arena. Und wer Theater aus dem Tal sehen will, steigt im Frühjahr und im Herbst zur Burg hinauf, wenn die Laienbühne spielt.

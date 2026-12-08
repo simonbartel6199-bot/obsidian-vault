@@ -28,5 +28,7 @@ Adventsball im Kurhotel
   - [[Terminregister#Advent und Weihnachten]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Kurviertel]]
+- [[Themenband_Kultur_und_Medien]]
+  - [[Themenband_Kultur_und_Medien#3 · Säle und Bühnen]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#Im Advent]]

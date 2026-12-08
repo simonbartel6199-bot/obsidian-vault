@@ -24,7 +24,7 @@ Baujahre 1908–1912 (Gymnasium und Realschule), 1928 (Grundschule), 1974 (Dreif
 - 1962–1966 · Die Erweiterung: Mit den geburtenstarken Jahrgängen reichen die Räume nicht mehr.
 - 1974 · Die Halle: Eine Dreifeldhalle in derselben Backsteinart ersetzt die alte Turnhalle.
 - Plätze: Geschossfläche rund 15.500 m² im Gymnasium und rund 8.600 m² in der Realschule, genug für rund 1.700 und rund 950 Schülerinnen und Schüler bei etwa 9 m² je Kopf; dazu rund 240 Kinder in der Grundschule.
-- Heute: die Agatha-MacCorquodale-Schulen, nach ihrer ersten Direktorin: MacCorquodale-Gymnasium, MacCorquodale-Realschule und Grundschule Fischerwiek, mit gemeinsamem Sportplatz; im Alltag „die MacCorquodale“.
+- Heute: die Agatha-MacCorquodale-Schulen, nach ihrer ersten Direktorin: MacCorquodale-Gymnasium, MacCorquodale-Realschule und Grundschule Fischerwiek, mit gemeinsamem Sportplatz und gemeinsamer Aula für rund 350 (Schultheater, Abschlussfeiern, Konzerte der …
 - Anlage: Gelände 320 × 230 m mit vier Bauten und Sportplatz; vorn an der Sveinssonstraße Gymnasium und Realschule, dahinter Sportplatz, Dreifeldhalle und Grundschule.
 - Gymnasium: vierflügelig um einen Innenhof, Hauptbau 80 × 16 m zur Achse, zwei Flügel je 60 × 16 m nach hinten (bis 1912 je 30 m, 1962–1966 verlängert) und ein Rückflügel 80 × 14 m von 1962–1966; der Innenhof 48 × 60 m mit Rasen, Linden und Bänken; hohes …
 - Turm des Gymnasiums: über dem Mittelrisalit (16 m breit, 2 m vor der Flucht) ein Treppenturm mit Uhr, 8 × 8 m, achteckiger Helm mit Laterne und Wetterfahne, ca. 34 m.
@@ -57,6 +57,8 @@ Baujahre 1908–1912 (Gymnasium und Realschule), 1928 (Grundschule), 1974 (Dreif
   - [[Themenband_Bildung#1 · Überblick]]
   - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]
   - [[Themenband_Bildung#3 · Die Agatha-MacCorquodale-Schulen]]
+- [[Themenband_Kultur_und_Medien]]
+  - [[Themenband_Kultur_und_Medien#3 · Säle und Bühnen]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#1 · Überblick]]
   - [[Themenband_Vereine_und_Sport#Firbrook HK]]
@@ -74,3 +76,5 @@ Baujahre 1908–1912 (Gymnasium und Realschule), 1928 (Grundschule), 1974 (Dreif
   - [[Viertelband_West#7 · Infrastruktur und Versorgung]]
   - [[Viertelband_West#8 · Gefahrenabwehr]]
   - [[Viertelband_West#Adressen]]
+- [[Zahlenregister]]
+  - [[Zahlenregister#4 · Nahverkehr]]
