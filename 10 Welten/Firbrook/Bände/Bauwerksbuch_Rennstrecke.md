@@ -89,7 +89,7 @@ Alles ist hell: cremeweiß und elfenbein, mit dunkelgrünen Fenstern, Messing, C
 
 | Bau | Lage | Maß |
 |---|---|---|
-| Boxengebäude A | westlich der Start-Ziel-Geraden an der Boxengasse | **280 × 15 m**, **40** Boxen, mit dem Zielturm **294 m**; Box 12 neben dem Zielturm für Safety Cars und Medical Car der Glenhaven Ring GmbH |
+| Boxengebäude A | westlich der Start-Ziel-Geraden an der Boxengasse | **280 × 15 m**, **40** Boxen, mit dem Zielturm **294 m**; Box 11 neben dem Zielturm *(Entwurf)* für Safety Cars und Medical Car der Glenhaven Ring GmbH |
 | Rennleitung mit Zielturm | in der Reihe der Boxen nach Box 11 | Unterbau **14 × 18 m** bis **14 m**, Staffeln bis **33 m**, Uhr Ø **6,4 m** |
 | Boxengasse | zwischen Boxenmauer und Boxen | **ca. 400 m** lang, **12 m** breit |
 | Haupttribüne E | östlich gegenüber den Boxen | **300 × 26 m**, **12.000** Plätze, Dach **18 m** |
@@ -249,8 +249,8 @@ Türen gehen vom Flur in jeden Raum; das Fensterband liegt an der Gassenseite be
 | Teil | Boxen | Nutzung |
 |---|---|---|
 | **Team-Einheiten** | je **zwei** Boxen: 1–2 bis 9–10 und 12–13 bis 38–39 | **19** Einheiten für die Teams |
-| **Box 11** | einzeln, nördlich am Turm | Technische Kommissare der Serie, Reifenlager des Reifenpartners |
-| **Box 40** | einzeln, vor der Ausfahrt | Box des Safety-Car und des Medical-Car, Lager der Streckensicherung |
+| **Box 11** | einzeln, nördlich am Turm | Box der Safety Cars und des Medical Car *(Entwurf)* |
+| **Box 40** | einzeln, vor der Ausfahrt | Technische Kommissare der Serie, Reifenlager des Reifenpartners, Lager der Streckensicherung *(Entwurf)* |
 | **Treppenhäuser** | in Box 1, 21, 31 und 40, dazu im Turm | alle **ca. 70 m**; in diesen Boxen ist die Werkstatt **9 m** tief |
 
 **Erdgeschoss, 0–5,5 m · die Boxen.** Jede Box **7 × 15 m**, Höhe **5,5 m**.
@@ -342,7 +342,7 @@ Türen gehen vom Flur in jeden Raum; das Fensterband liegt an der Gassenseite be
 
 **Die Startbrücke.** Über der Linie, von einer Stütze hinter der Leitplanke an der Tribünenseite bis auf die Boxenmauer, **ca. 22 m** *(Entwurf)*, Unterkante **ca. 6 m**. Die Stützen sind gestufte Pylonen in Elfenbein mit Chromlinien und je einer Kugel aus Messing. Am Träger die LED-Anzeige als Startampel, die auch Grafiken zeigt, zum Beispiel die Startnummern der ersten Reihe oder die Flagge einer Serie; an beiden Stützen hängen Wiederholer.
 
-**Die Boxengasse.** **12 m** breit, **ca. 400 m** lang. Von der Strecke trennt sie die Boxenmauer, **2 m** breit, cremeweiß verputzt, mit dem Fangzaun darüber; auf ihr der Posten MP0.5 und die Plätze der Zeitnehmer der Teams. Am Ende der Gasse die Boxenampel, die Stellplätze für Safety-Car und Medical-Car und der Bogen mit der digitalen Uhr.
+**Die Boxengasse.** **12 m** breit, **ca. 400 m** lang. Von der Strecke trennt sie die Boxenmauer, **2 m** breit, cremeweiß verputzt, mit dem Fangzaun darüber; auf ihr der Posten MP0.5 und die Plätze der Zeitnehmer der Teams. Am Ende der Gasse die Boxenampel, die Startplätze von Safety Car und Medical Car während des Rennens *(Entwurf)* und der Bogen mit der digitalen Uhr.
 
 **Rettungswege.** Jede Box hat ihre Tore zu Gasse und Fahrerlager. Das Obergeschoss erreicht aus jedem Punkt über den Flur in höchstens **ca. 37 m** ein Treppenhaus, nach beiden Richtungen; die Terrasse hat die **vier** Treppenhäuser und den Turm. Im Turm führen Haupttreppe und Wendeltreppe getrennt nach unten, dazu die Türen zu den Boxen.
 
