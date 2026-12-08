@@ -4240,7 +4240,7 @@ _N_pass, _ = _bis_nahe(_N_, PASS_N[_kn_])
 _N_arena, _ = _bis_nahe(_N_, ARENA.mean(0))
 _O_stadion, _ = _bis_nahe(_O_, STADION.mean(0))
 BUSLINIEN = {   # Name: (Linie, Art)
-    "Regionalbus Vorland": (np.concatenate([_strassenweg(BUSBAHNHOF, _sa_b[_ks_]), _sa_b[_ks_:], BUNDESSTR[::-1]]), "linie"),
+    "Regionalbus Warmes Land": (np.concatenate([_strassenweg(BUSBAHNHOF, _sa_b[_ks_]), _sa_b[_ks_:], BUNDESSTR[::-1]]), "linie"),
     "Passbus West": (np.concatenate([_W_, PASS_W]), "linie"),
     "Passbus Ost": (np.concatenate([_O_, PASS]), "linie"),
     "Wanderbus Nord (Sommer)": (np.concatenate([_N_pass, PASS_N[_kn_:]]), "saison"),
@@ -4784,6 +4784,13 @@ txt(7350, 5650, "Kranichsee", 200, P["wasser"], italic=True)
 txt(3900, 6450, "Blauer Karsee", 170, P["wasser"], italic=True)
 txt(6900, 10300, "Firwater", 170, P["wasser"], italic=True)
 txt(9000, 10050, "Mühlkanal", 140, P["wasser"], italic=True)
+# ---- Landschaften nach dem Ortsnamenregister, Abschnitt 0: Name, gälisch, deutsche Übersetzung ----
+for _x, _y, _n, _g, _s in ((12000, 480, "FIRGLEN", "Gleann a' Ghiuthais · Tannental", 420),
+                            (15300, 7600, "Sommerweiden", "Na h-Àirighean", 260),
+                            (12450, 18600, "Sonnenfenster", "Uinneag na Grèine", 200),
+                            (13300, 20900, "Warmes Land", "Am Fonn Blàth", 260)):
+    txt(_x, _y, _n, _s, P["schrift"], weight="bold" if _n == "FIRGLEN" else "normal")
+    txt(_x, _y + _s * 0.75, _g, int(_s * 0.5), P["schrift"], italic=True)
 txt(17150, 9700, "Glenhaven", 150)
 txt(13300, 22100, "Neelville", 150)
 txt(16100, 14250, "Rennstrecke", 150, P["schrift2"])
@@ -5774,7 +5781,7 @@ try:
     for _nm, _q in (("Rettungswache", RETTUNGSWACHE.mean(0)), ("Hauptwache", FEUERWACHE.mean(0)), ("Hauptplatz", PLATZ.mean(0)), ("Busbahnhof", BUSBAHNHOF), ("Bahnhof", BAHNHOF)):
         _qq = _T2.query(_q); print("WEG Matugenaplatz ->", _nm, "Snap", round(float(_qq[0])), "m", round(float(_D3[_qq[1]]) / 1000, 2), "km")
     print("LUFTLINIE Luftrettungsstation -> Matugenaplatz", round(float(np.hypot(*(np.asarray(_rth_, float).mean(0) - _cv))) / 1000, 2), "km")
-    _bl = _dicht(BUSLINIEN["Regionalbus Vorland"][0], 5.0); _cb = np.r_[0, np.cumsum(np.hypot(*np.diff(_bl, axis=0).T))]
+    _bl = _dicht(BUSLINIEN["Regionalbus Warmes Land"][0], 5.0); _cb = np.r_[0, np.cumsum(np.hypot(*np.diff(_bl, axis=0).T))]
     _ib2 = int(np.argmin(np.hypot(*(_bl - _bk).T))); print("BUS Busbahnhof -> Abzweig Dagodubnosstraße", round(_cb[_ib2] / 1000, 2), "km, Abstand", round(float(np.hypot(*(_bl[_ib2] - _bk)))), "m")
     _bb = _dicht(BAHN, 5.0); _cbb = np.r_[0, np.cumsum(np.hypot(*np.diff(_bb, axis=0).T))]
     _sl = _dicht(BAHN_SCHLEIFE, 5.0); _csl = np.r_[0, np.cumsum(np.hypot(*np.diff(_sl, axis=0).T))]

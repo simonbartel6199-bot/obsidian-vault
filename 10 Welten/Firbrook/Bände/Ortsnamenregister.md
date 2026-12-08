@@ -17,11 +17,21 @@
 - Candlewick hatte keinen früheren Namen; es wurde erst in den 1870ern gegründet.
 - Neelville hatte bis zum Lehen des Néel um 1150 keinen eigenen Namen; seitdem heißt es Neelville.
 - Die Haltestelle von Glenhaven heißt wie das Dorf.
+- Das Tal und seine Teile tragen gälische Namen aus der Zeit der Hirten und der ersten Siedler; amtlich steht der Name mit seiner deutschen Übersetzung, im Alltag sagt man das Tal, der Kessel, die Engstelle und das Vorland.
 - **Straßen, Gassen und Plätze** werden in drei Stufen benannt: Die **wichtigsten** (Hauptstraßen, prägende Gassen und Plätze) tragen Namen von Personen und Ereignissen aus der Geschichte des Tals; die **nächsten** Namen allgemeiner Personen und gegebenenfalls Ereignisse; **alle übrigen** Namen nach Pflanzen, Werkstoffen, Handwerken und dem, was dort war. Benannt wird je Viertel mit seinem Band; jede Straße der Karte kann einen Namen bekommen.
 
 *Eintragsregeln: `Leitfaden Register und Chroniken.md`, Abschnitt 2.*
 
 ---
+
+## 0 · Landschaften
+
+| Name | gälisch | deutsche Bedeutung | Art | Lage | Fundstelle |
+|---|---|---|---|---|---|
+| **Firglen** | *Gleann a' Ghiuthais* | Tannental | Tal; Name der ersten Siedler um 550 v. Chr., nach dem Wald an allen Hängen; Firwater, Fir Brook und die Stadt sind nach ihm benannt; englische Form seit etwa Mitte des 19. Jahrhunderts; im Alltag „das Tal“ | das ganze Gebiet innerhalb der Grate, mit dem Warmen Land | Geschichtsbuch 3 |
+| **Sommerweiden** | *Na h-Àirighean* | Sommerweiden | Talbecken; Name der Hirten vor der Gründung; im Alltag „der Kessel“ | alles im Becken außer der Stadt, mit Glenhaven und dem Kranichsee | Geschichtsbuch 2 |
+| **Sonnenfenster** | *Uinneag na Grèine* | Sonnenfenster | Talenge der Firwater; Name aus dem ersten Winter um 550 v. Chr.; im Alltag „die Engstelle“ | Süden, ca. 923 m, tiefster Punkt des Tals | Geschichtsbuch 3, NK 1 |
+| **Warmes Land** | *Am Fonn Blàth* | das warme Land | Hügelland vor der Enge; Name der Hirten vor der Gründung; im Alltag „das Vorland“ | Süden vor dem Sonnenfenster, mit Neelville | Geschichtsbuch 2, NK 2.2 |
 
 ## 1 · Siedlungen
 
@@ -65,7 +75,7 @@
 
 | Name | gälisch | deutsche Bedeutung | Art | Lage | Fundstelle |
 |---|---|---|---|---|---|
-| **Firwater** | *Uisge a' Ghiuthais* | Tannenwasser | Fluss, *die* Firwater, 28 m | aus dem Kranichsee durch die Außengebiete im Westen und Süden, durch die Engstelle ins Vorland | SB 3, NK 2.1, 4.4 |
+| **Firwater** | *Uisge a' Ghiuthais* | Tannenwasser | Fluss, *die* Firwater, 28 m; nach dem Tal benannt | aus dem Kranichsee durch die Außengebiete im Westen und Süden, durch die Engstelle ins Vorland | SB 3, NK 2.1, 4.4 |
 | **Mühlkanal** | *Clais a' Mhuilinn* | — | Kanal, 8 m, Seitenarm der Firwater | durch den inneren Teil der Stadt | SB 3, NK 4.4 |
 | **Kranichsee** | *Loch na Corra-mhonaidh* | — | See, ca. 2,2 km² | Nordwesten des Kessels, ca. 996 m | SB, NK 2.1, 4.4 |
 | **Blauer Karsee** | *Lochan Gorm* | — | Bergsee, ca. 0,3 km² | im Hochgebirge nordwestlich des Kessels, ca. 1.900 m | SB, NK 2.3, 4.4 |
@@ -79,7 +89,7 @@
 | **Fallbrook** | *Allt nan Eas* | Fallbach | Bach, 4 m, mit Wasserfällen | vom Edelweißsee in den Seerosenweiher | SB, NK 4.4 |
 | **Steinbach** | *Allt nan Clach* | — | Bach, 4 m | vom Nordosthang in den Seerosenweiher | SB, NK 4.4 |
 | **Teapot Brook** | *Allt na Poite-tì* | Teekannenbach | Bach, 4 m, an den Teehäusern vorbei | vom Miner's Lake in den Biberweiher | SB, NK 3, 4.4 |
-| **Fir Brook** | *Allt a' Ghiuthais* | Tannenbach | Bach, 4 m; Namensgeber der Stadt | vom Nordhang in den Froschweiher | SB, NK 4.4 |
+| **Fir Brook** | *Allt a' Ghiuthais* | Tannenbach | Bach, 4 m; Namensgeber der Stadt, selbst nach dem Tal benannt | vom Nordhang in den Froschweiher | SB, NK 4.4 |
 | **Glacierbrook** | *Allt na h-Eighe* | Gletscherbach | Bach, 4 m | vom Glaciertarn in die Firwater | SB, NK 4.4 |
 
 ## 5 · Höfe

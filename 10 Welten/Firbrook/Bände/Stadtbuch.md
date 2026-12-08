@@ -15,11 +15,11 @@
 | Feld | Angabe |
 |---|---|
 | **Name** | **Firbrook**, gälisch *Allt a' Ghiuthais* |
-| **Namensdeutung** | „Tannenbach“: nach den Bergbächen aus dem Tannenwald; der gälische Name ist der alte, den die Familien im Tal noch kennen |
-| **Einwohner** | rund **38.200**; das ganze Tal mit den drei Ortsgemeinden und den Einzelhöfen rund **39.360** |
+| **Namensdeutung** | „Tannenbach“: nach den Bergbächen aus dem Tannenwald, die wie Fluss und Stadt den Namen des Tals tragen, *Gleann a' Ghiuthais*, Firglen; der gälische Name ist der alte, den die Familien im Tal noch kennen |
+| **Einwohner** | rund **38.200**; ganz Firglen mit den drei Ortsgemeinden und den Einzelhöfen rund **39.360** |
 | **Fläche** | Stadtgebiet ca. **100 km²**; bebaute Stadt ca. 5,1 × 4,0 km (rund 16 km²); Altstadt im Mauerring ca. 0,83 km² |
-| **Lage** | im Talboden eines hoch gelegenen Talkessels, rundum vom Hochgebirge der Silverpeaks gefasst, das sich nur im Süden mit einer schmalen Engstelle zum Vorland öffnet; die Firwater fließt durch die Außengebiete, der Mühlkanal durch die Stadt |
-| **Grenzen** | Kerngemarkung und drei eingemeindete Gemarkungen; die Grenze folgt dem Bergfuß, über Feld und Wald zwischen Grenzsteinen; im Nordwesten um den Kranichsee herum, im Süden an der Engstelle, im Osten an der Gemarkung von Glenhaven; ringsum der Nationalpark |
+| **Lage** | im Talboden von **Firglen**, *Gleann a' Ghiuthais*, einem hoch gelegenen Talkessel, rundum vom Hochgebirge der Silverpeaks gefasst, das sich nur im Süden durch das **Sonnenfenster**, *Uinneag na Grèine*, zum **Warmen Land**, *Am Fonn Blàth*, öffnet; die Firwater fließt durch die Außengebiete, der Mühlkanal durch die Stadt |
+| **Grenzen** | Kerngemarkung und drei eingemeindete Gemarkungen; die Grenze folgt dem Bergfuß, über Feld und Wald zwischen Grenzsteinen; im Nordwesten um den Kranichsee herum, im Süden am Sonnenfenster, im Osten an der Gemarkung von Glenhaven; ringsum der Nationalpark |
 | **Höhe über dem Meer** | Altstadt ca. **1.010 m**, Talboden 980 bis 1.040 m; Gipfel ringsum 2.500 bis 3.000 m |
 | **Gründung** | um **550 v. Chr.** erstes Dorf am Fuß des Burghügels; **1203** Stadtrecht mit Rat und Siegel (Kapitel 2) |
 | **Bauzeit** | Altstadt im Mauerring vom Mittelalter bis ins 17. Jahrhundert; die Stadtteile vor der Mauer ab der Gründerzeit, aus alten Dörfern zusammengewachsen (Kapitel 2) |
@@ -486,7 +486,7 @@ Keine Fraktion hat die Mehrheit; beschlossen wird mit wechselnden Bündnissen. D
 |---|---|---|
 | **Straßenbahn**, Linien 1, 2 und 3 | Montag bis Samstag 5 bis 20 Uhr alle 10 Minuten, abends und sonntags alle 15 Minuten | Linie 1 ca. 31, Linie 2 ca. 26 Minuten; der Aubry-Ring (Linie 3) ca. 37 Minuten |
 | **Linie E** zur Rennstrecke | nur an Veranstaltungstagen, alle 5 Minuten | — |
-| **Regionalbus Vorland** | werktags in den Spitzen alle 30 Minuten, sonst stündlich, abends und sonntags alle 2 Stunden | bis Neelville und weiter ins Vorland |
+| **Regionalbus Warmes Land** | werktags in den Spitzen alle 30 Minuten, sonst stündlich, abends und sonntags alle 2 Stunden | bis Neelville und weiter ins Vorland |
 | **Passbusse** Salzpass und Pilgrims Pass | alle 2 Stunden, solange der Pass offen ist | über die Pässe aus dem Tal |
 | **Wanderbus, Skibus, Shuttles** | je nach Saison und Spieltag | zur Ringstraße, zur Seilbahn, zu Arena und Stadion |
 | **RE** | stündlich, 5 bis 23 Uhr | ca. 40 Minuten bis zur nächsten großen Stadt außerhalb des Tals |

@@ -12,7 +12,7 @@ tags: [firbrook, stichwort, ereignis, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Gründung: Kelten überwintern im Tal und bleiben; erstes Dorf am Fuß des Burghügels
+Gründung: Kelten überwintern im Tal und bleiben; erstes Dorf am Fuß des Burghügels; das Tal heißt *Gleann a' Ghiuthais*, die Enge Sonnenfenster
 
 ## Stichworte
 - Der letzte Zug des Jahres.

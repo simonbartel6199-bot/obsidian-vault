@@ -18,11 +18,11 @@ tags: [firbrook, stichwort, person, entwurf]
 39 Jahre · Busfahrerin · Anger · Neelville
 
 ## Stichworte
-- fährt den Regionalbus Vorland zwischen Stadt und Dorf und kennt jeden Fahrgast mit Namen
+- fährt den Regionalbus Warmes Land zwischen Stadt und Dorf und kennt jeden Fahrgast mit Namen
 - Hält im Advent mit den geschmückten alten Bussen am Anger und lässt die Kinder einmal hupen
 
 ## Verbunden mit
-- [[Neelville]] · [[Idun Paulsen]] · [[Vorland]]
+- [[Neelville]] · [[Idun Paulsen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Anger]]

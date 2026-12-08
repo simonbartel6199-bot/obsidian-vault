@@ -12,12 +12,12 @@ tags: [firbrook, stichwort, gewässer, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Fluss, *die* Firwater, 28 m · aus dem Kranichsee durch die Außengebiete im Westen und Süden, durch die Engstelle ins Vorland
+Fluss, *die* Firwater, 28 m; nach dem Tal benannt · aus dem Kranichsee durch die Außengebiete im Westen und Süden, durch die Engstelle ins Vorland
 
 ## Stichworte
 - gälisch: Uisge a' Ghiuthais
 - Bedeutung: Tannenwasser
-- Art: Fluss, *die* Firwater, 28 m
+- Art: Fluss, *die* Firwater, 28 m; nach dem Tal benannt
 - Lage: aus dem Kranichsee durch die Außengebiete im Westen und Süden, durch die Engstelle ins Vorland
 - Im Herbst steigt morgens Nebel vom Kranichsee und von der Firwater auf.
 - Benannt sind der Stadtwald Mönchsholz, die Wäldchen Haselhag, Krähenholz, Birkenhag, Hofholz, Ellernbusch und Schäfersholz sowie die Erlenau an der Firwater und die Weidenau am Mühlkanal (Ortsnamenregister, Abschnitt 8).
@@ -33,6 +33,7 @@ Fluss, *die* Firwater, 28 m · aus dem Kranichsee durch die Außengebiete im Wes
 
 ## Fundstellen
 - [[Ortsnamenregister]]
+  - [[Ortsnamenregister#0 · Landschaften]]
   - [[Ortsnamenregister#1 · Siedlungen]]
   - [[Ortsnamenregister#4 · Gewässer]]
   - [[Ortsnamenregister#5 · Höfe]]

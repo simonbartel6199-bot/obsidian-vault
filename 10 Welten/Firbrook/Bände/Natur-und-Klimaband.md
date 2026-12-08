@@ -1,13 +1,13 @@
 # Natur- und Klimaband
 
-**Gebiet:** das ganze Kartenblatt des Stadtplans, 24 × 24 km, mit Kessel, Graten, Nationalpark und Vorland. Stadtgebiet und Gemarkungen der Dörfer werden in Kapitel 4 als Teilflächen mitgezählt; was jenseits des Blattrands liegt, ist „außerhalb des Kartenblatts“.
+**Gebiet:** das ganze Kartenblatt des Stadtplans, 24 × 24 km, mit Firglen (*Gleann a' Ghiuthais*): Sommerweiden, Stadt, Graten, Nationalpark, Sonnenfenster und Warmem Land. Stadtgebiet und Gemarkungen der Dörfer werden in Kapitel 4 als Teilflächen mitgezählt; was jenseits des Blattrands liegt, ist „außerhalb des Kartenblatts“.
 
 **Zonen**, in jedem Kapitel in dieser Reihenfolge, von unten nach oben:
 
 | Zone | Was dazugehört |
 |---|---|
-| **Tal** | Talboden des Kessels mit Stadt, Feldern, Firwater, Kranichsee und Rennstrecke |
-| ↳ **Vorland** (Teilzone des Tals) | Land vor der Engstelle mit Neelville; gehört zum Tal, hat aber eigene Eigenschaften (tiefer, offener, eigene Zeile in den Tabellen) |
+| **Tal** | Talboden des Kessels (Sommerweiden) mit Stadt, Feldern, Firwater, Kranichsee und Rennstrecke |
+| ↳ **Vorland** (Teilzone des Tals) | Land vor der Engstelle (Sonnenfenster) mit Neelville, das Warme Land; gehört zum Tal, hat aber eigene Eigenschaften (tiefer, offener, eigene Zeile in den Tabellen) |
 | **Gebirge** | Waldstufe bis ca. 1.950 m, Almen, Fels und Eis; in den Tabellen mit eigenen Zeilen je Stufe |
 
 Die Grenzen zwischen den Zonen und ihre genaue Lage misst Kapitel 4 aus der Karte.

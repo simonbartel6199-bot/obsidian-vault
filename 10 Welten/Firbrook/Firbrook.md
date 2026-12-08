@@ -10,8 +10,8 @@ tags: [welt, firbrook]
 
 ## Steckbrief
 - **Name:** Firbrook, gälisch *Allt a' Ghiuthais*
-- **Einwohner:** rund 38.200; das ganze Tal mit den drei Ortsgemeinden und den Einzelhöfen rund 39.360
-- **Lage:** im Talboden eines hoch gelegenen Talkessels, rundum vom Hochgebirge der Silverpeaks gefasst, das sich nur im Süden mit einer schmalen Engstelle zum Vorland öffnet; die Firwater fließt durch die Außengebiete, der Mühlkanal durch die Stadt
+- **Einwohner:** rund 38.200; ganz Firglen mit den drei Ortsgemeinden und den Einzelhöfen rund 39.360
+- **Lage:** im Talboden von Firglen, *Gleann a' Ghiuthais*, einem hoch gelegenen Talkessel, rundum vom Hochgebirge der Silverpeaks gefasst, das sich nur im Süden durch das Sonnenfenster, *Uinneag na Grèine*, zum Warmen Land, *Am Fonn Blàth*, öffnet; die Firwater fließt durch die Außengebiete, der Mühlkanal durch die Stadt
 - **Höhe über dem Meer:** Altstadt ca. 1.010 m, Talboden 980 bis 1.040 m; Gipfel ringsum 2.500 bis 3.000 m
 - **Gründung:** um 550 v. Chr. erstes Dorf am Fuß des Burghügels; 1203 Stadtrecht mit Rat und Siegel (Kapitel 2)
 - **Gliederung:** Altstadt und fünf Stadtteile rings um sie: Unterstadt, Kirchacker, Gartenfeld, Fischerwiek, Klosterbrunn; dazu vier Außengebiete nach Himmelsrichtungen (Kapitel 3, Viertelbände)

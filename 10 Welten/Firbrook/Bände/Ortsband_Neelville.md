@@ -20,7 +20,7 @@
 | **Gründung** | um 50 v. Chr. durch Matugena, die Witwe des verbannten Cintugnatos, mit zwei Familien; Name seit dem Lehen des Néel um 1150 |
 | **Gliederung** | der Anger mit der Ringstraße als Kern, die Gassen nach außen und die Höfe am Rand, mit Burgruine, Haltepunkt und Tankstelle |
 | **Anlageform** | Haufendorf um einen Anger |
-| **Anbindung** | Regionalbus Vorland, werktags in den Spitzenzeiten alle 30 Minuten, sonst stündlich, abends und sonntags alle 2 Stunden · RB stündlich von 5 bis 24 Uhr über die Bahnschleife mit Halt am Haltepunkt · Dampfzug im Sommer sonntags und im Advent an allen Wochenenden · Bundesstraße |
+| **Anbindung** | Regionalbus Warmes Land, werktags in den Spitzenzeiten alle 30 Minuten, sonst stündlich, abends und sonntags alle 2 Stunden · RB stündlich von 5 bis 24 Uhr über die Bahnschleife mit Halt am Haltepunkt · Dampfzug im Sommer sonntags und im Advent an allen Wochenenden · Bundesstraße |
 | **Zuständigkeiten** | Verwaltung durch die Stadt · Feuerwehr: Dorfwehr Neelville im Feuerwehrhaus (GF DV-04) · Rettungsdienst durch die Malteser, NKTW im Feuerwehrhaus · Rollende Praxis von Dr. Valérie Côté dienstags und freitags nachmittags |
 
 **Entfernungen**
@@ -140,7 +140,7 @@ Im trockenen Sommer wandert ein Waldbrand vom Osthang auf das Dorf zu. Wehrleite
 | Verbindung | Takt | Fahrzeit |
 |---|---|---|
 | RB am Haltepunkt an der Bahnschleife | stündlich, 5 bis 24 Uhr | ca. 10 Minuten bis zum Bahnhof |
-| Regionalbus Vorland an der Dagodubnosstraße | werktags in den Spitzenzeiten alle 30 Minuten, sonst stündlich; abends und sonntags alle 2 Stunden | ca. 16 Minuten bis zum Busbahnhof |
+| Regionalbus Warmes Land an der Dagodubnosstraße | werktags in den Spitzenzeiten alle 30 Minuten, sonst stündlich; abends und sonntags alle 2 Stunden | ca. 16 Minuten bis zum Busbahnhof |
 | Dampfzug | im Sommer sonntags und im Advent an allen Wochenenden, je zwei Fahrten; am Nikolaustag | rund 20 Minuten |
 | Bundesstraße in die Stadt | — | — |
 

@@ -16,7 +16,7 @@
 | **Betriebszweige** | Straßenbahn · Bus · Bahn · Güterverkehr · Bergbahnen (Seilbahn, Lifte, Pisten) |
 | **Straßenbahn** | Meterspur, **4** Linien (1, 2, 3, E), Strecke **ca. 31 km**, Linien zusammen **ca. 33 km**, **67** Haltestellen |
 | **Straßenbahnwagen** | **16** DÜWAG GT8 (Zweirichtung) · **10** DÜWAG ET12 „Tatzelwurm“ (Einrichtung) |
-| **Bus** | **8** Linien: Regionalbus Vorland, Passbus Salzpass, Passbus Pilgrims Pass, Wanderbus Nord und Süd (Sommer), Skibus (Winter), Shuttle Arena und Shuttle Stadion (Spieltage) |
+| **Bus** | **8** Linien: Regionalbus Warmes Land, Passbus Salzpass, Passbus Pilgrims Pass, Wanderbus Nord und Süd (Sommer), Skibus (Winter), Shuttle Arena und Shuttle Stadion (Spieltage) |
 | **Busse** | **6** Ebusco 3.0, 12 m (Pässe) · **18** Solaris Urbino 12 electric (Tal) — alle elektrisch |
 | **Bahn** | Regionalexpress stündlich in die nächste große Stadt · Regionalbahn stündlich mit Halt in Neelville · Dampfzug nach Neelville im Sommer und im Advent · Edelweiß-Express für Sonderfahrten (beide Eisenbahnfreunde Firbrook) |
 | **Züge** | **3** Siemens Desiro HC (RE, Doppelstock) · **3** Talent 2 (RB) · Dampflok **24 001** mit **5** Wagen und Gepäckwagen · **Edelweiß-Express**, BR 103 mit **5** Wagen |
@@ -143,7 +143,7 @@ Zusammen fahren **9** Wagen in A, **9** in B und **8** in C.
 
 | Linie | Weg | Takt | Busse |
 |---|---|---|---|
-| **Regionalbus Vorland** | Herluinstraße – Bundesstraße – Engstelle – Neelville – Nachbargemeinden im Vorland | werktags in den Spitzenzeiten alle **30** Minuten, sonst stündlich; abends und sonntags alle **2** Stunden | Solaris |
+| **Regionalbus Warmes Land** | Herluinstraße – Bundesstraße – Engstelle – Neelville – Nachbargemeinden im Vorland | werktags in den Spitzenzeiten alle **30** Minuten, sonst stündlich; abends und sonntags alle **2** Stunden | Solaris |
 | **Passbus Salzpass** | Herluinstraße – Aubry-Ring – Sveinssonstraße – Passstraße West über den Salzpass (**ca. 2.170 m**) aus dem Tal | alle **2** Stunden, solange der Pass befahrbar ist | Ebusco |
 | **Passbus Pilgrims Pass** | Herluinstraße – Aubry-Ring – Senovirastraße – Glenhaven – Passstraße Ost über den Pilgrims Pass (**ca. 2.260 m**) aus dem Tal | alle **2** Stunden, solange der Pass befahrbar ist | Ebusco |
 | **Wanderbus Nord und Süd** | über die Passstraßen Nord und Süd bis zur Ringstraße | Juni bis Oktober stündlich | Solaris |
@@ -156,7 +156,7 @@ Zusammen fahren **9** Wagen in A, **9** in B und **8** in C.
 |---|---|---|---|
 | Ebusco 3.0, 12 m, Batterie **500 kWh** | **301–306** | **6** | Passbusse über die Pässe; Schneeketten und Anfahrhilfe am Berg |
 | Solaris Urbino 12 electric, Batterie **600 kWh** | **311–328** | **18** | alles im Tal und zu den Zielen an den Pässen, nicht darüber |
-| Mercedes-Benz O 307, 1986, **50** Sitzplätze, **240 PS** | **351–352** | **2** | historische Busse, im Advent geschmückt auf dem Regionalbus Vorland und dem Skibus |
+| Mercedes-Benz O 307, 1986, **50** Sitzplätze, **240 PS** | **351–352** | **2** | historische Busse, im Advent geschmückt auf dem Regionalbus Warmes Land und dem Skibus |
 
 Im regelmäßigen Einsatz sind **ca. 11** Busse; an Spieltagen fahren fast alle Solaris auf den Shuttles.
 
@@ -184,7 +184,7 @@ Die beiden O 307 tragen eigene Weihnachtslackierungen:
 
 **Haltestellen.** In der Stadt die Straßenbahnhaltestellen; draußen Wartehäuschen aus Holz im Stil der Dörfer, auf den Passhöhen an den Berggasthäusern.
 
-**Im Advent.** Die beiden O 307 fahren außen mit Lichterketten und Girlanden, innen mit Sternen, auf dem Regionalbus Vorland und dem Skibus neben den Solaris.
+**Im Advent.** Die beiden O 307 fahren außen mit Lichterketten und Girlanden, innen mit Sternen, auf dem Regionalbus Warmes Land und dem Skibus neben den Solaris.
 
 ## 5 · Die Bahn
 
@@ -327,13 +327,13 @@ Bei Sturm steht die Bahn still; seit 1994 gilt das ohne Ausnahme.
 
 | Steig | Linie |
 |---|---|
-| **A** | Regionalbus Vorland |
+| **A** | Regionalbus Warmes Land |
 | **B** | Passbus Salzpass |
 | **C** | Passbus Pilgrims Pass |
 | **D** | Skibus im Winter, Wanderbusse im Sommer |
 | **E** und **F** | Shuttles an Spieltagen; sonst Sonderfahrten und im Advent die O 307 |
 
-**Anschlüsse.** Alles ist auf den RE abgestimmt: Er kommt zur Minute **:50** an und fährt zur Minute **:08** ab. Regionalbus Vorland, Passbusse und Skibus fahren **8** Minuten nach der Ankunft des RE ab und warten bei Verspätung bis zu **5** Minuten. Die Straßenbahn fährt alle **10** Minuten und braucht keine Abstimmung.
+**Anschlüsse.** Alles ist auf den RE abgestimmt: Er kommt zur Minute **:50** an und fährt zur Minute **:08** ab. Regionalbus Warmes Land, Passbusse und Skibus fahren **8** Minuten nach der Ankunft des RE ab und warten bei Verspätung bis zu **5** Minuten. Die Straßenbahn fährt alle **10** Minuten und braucht keine Abstimmung.
 
 **Anzeigen.** Über dem Bogen zum Querbahnsteig rattert der historische Fallblattanzeiger mit den Zügen; daneben zeigt ein zweiter, kleinerer Fallblattanzeiger die Abfahrten der Busse und der Straßenbahn. Alles bleibt mechanisch.
 

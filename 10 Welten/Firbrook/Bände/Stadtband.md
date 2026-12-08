@@ -207,7 +207,7 @@
 ### Busnetz
 
 - **Ausgangspunkt:** alle Linien am Busbahnhof am Bahnhofsplatz (Knotenpunkt Bahnhof); Fahrzeuge im Busdepot an der Isabeaustraße. In der bebauten Stadt fährt die Straßenbahn; die Busse fahren über die Hauptachsen — Herluinstraße, Aubry-Ring und die Achse in ihre Richtung — und halten in der Stadt nur an Straßenbahnhaltestellen.
-- **Regionalbus Vorland:** Busbahnhof – Herluinstraße – Bundesstraße – Engstelle – Neelville – Nachbargemeinden im Vorland. Werktags in den Spitzenzeiten alle 30 Minuten, sonst stündlich; abends und sonntags alle 2 Stunden. Ca. 11,7 km im Blatt.
+- **Regionalbus Warmes Land:** Busbahnhof – Herluinstraße – Bundesstraße – Engstelle – Neelville – Nachbargemeinden im Vorland. Werktags in den Spitzenzeiten alle 30 Minuten, sonst stündlich; abends und sonntags alle 2 Stunden. Ca. 11,7 km im Blatt.
 - **Passbus Salzpass:** Busbahnhof – Herluinstraße – Aubry-Ring – Sveinssonstraße – Passstraße West über den Salzpass (ca. 2.170 m) – aus dem Tal; alle 2 Stunden. Ca. 17,2 km im Blatt.
 - **Passbus Pilgrims Pass:** Busbahnhof – Herluinstraße – Aubry-Ring – Senovirastraße – Glenhaven – Passstraße Ost über den Pilgrims Pass (ca. 2.260 m) – aus dem Tal; alle 2 Stunden. Ca. 17,4 km im Blatt.
 - **Pässe im Winter:** Ob die Passstraßen im Winter offen sind, wird nicht pauschal festgelegt; die Passbusse fahren, solange der Pass befahrbar ist.

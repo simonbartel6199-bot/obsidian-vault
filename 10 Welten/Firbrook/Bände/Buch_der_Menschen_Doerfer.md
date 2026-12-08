@@ -124,7 +124,7 @@ Deirdre, Colm und Áine Ó Laoghaire sind drei Generationen auf einer Ranch. Gor
 
 **Solveig Iversen (69), Witwe** — wohnt im Haus mit der Sonnenuhr am Anger und hat die meisten Geranien im Dorf, in jedem Kasten an jedem Balkon. Hält den Schlüssel zum Gedenkstein am Kirchhof und legt dort jeden Winter einen Tannenzweig ab.
 
-**Laure Marchand (39), Busfahrerin** — fährt den Regionalbus Vorland zwischen Stadt und Dorf und kennt jeden Fahrgast mit Namen. Hält im Advent mit den geschmückten alten Bussen am Anger und lässt die Kinder einmal hupen.
+**Laure Marchand (39), Busfahrerin** — fährt den Regionalbus Warmes Land zwischen Stadt und Dorf und kennt jeden Fahrgast mit Namen. Hält im Advent mit den geschmückten alten Bussen am Anger und lässt die Kinder einmal hupen.
 
 **Nadège Roussel (45), Führerin an der Burgruine** — im Auftrag der Ortsgemeinde; führt im Sommer (4 €, mit Gästekarte 3 €) die Gäste vom Dampfzug zu *Caisteal Nèill* hinauf und erzählt dabei die Geschichte des Hauses Néel, mit allen Niederlagen. Hat das Burgfest vor zehn Jahren mit Amaury Fitz-Néel wieder ins Leben gerufen.
 

@@ -31,6 +31,7 @@ See, ca. 2,2 km² · Nordwesten des Kessels, ca. 996 m
 
 ## Fundstellen
 - [[Ortsnamenregister]]
+  - [[Ortsnamenregister#0 · Landschaften]]
   - [[Ortsnamenregister#4 · Gewässer]]
   - [[Ortsnamenregister#8 · Wälder und Wiesen]]
 - [[Natur-und-Klimaband]]
