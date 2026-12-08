@@ -22,9 +22,14 @@ Betreibt die Rennstrecke mit Strecke, Veranstaltungen, Hotel und Restaurant im C
 ## Verbunden mit
 - [[Rennstrecke mit ihren Bauten (Tal)]] · [[Glenhaven]] · [[Jenna Maddox]] · [[Vito McGrath]] · [[Salzpass]] · [[Weihnachtsmarkt im Fahrerlager]] · [[Rennen auf der Rennstrecke]]
 
-## Personen (2)
+## Personen (7)
+- [[Élise Evans]] (42) · Veranstaltungen und Verkauf
+- [[Sylvain Lachance]] (54) · Strecke und Technik
+- [[Aisling Lapointe]] (49) · Verwaltung
+- [[Matthias MacLean]] (58) · Hotel
 - [[Geschäftsführerin Jenna Maddox]] (49) · Leitung
 - [[Jenna Maddox]] (49) · Geschäftsführerin
+- [[Senuala Shaw]] (46) · Clubhaus
 
 ## Fundstellen
 - [[Organisationsband_Rennstrecke]]

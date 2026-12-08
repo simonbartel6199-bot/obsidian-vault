@@ -6,8 +6,8 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00201"]
 alter: 49
 viertel: ["[[Glenhaven]]"]
-organisation: []
-quelle: ["Ortsband_Glenhaven"]
+organisation: ["[[Glenhaven Ring GmbH]]"]
+quelle: ["Organisationsband_Rennstrecke", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Aisling Lapointe
@@ -15,12 +15,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Ortsbürgermeisterin · Glenhaven
+49 Jahre · Verwaltung · Ortsbürgermeisterin · Glenhaven, Glenhaven Ring GmbH
 
 ## Stichworte
+- rund 10
+- Buchhaltung, Personal, Einkauf, IT
 
 ## Verbunden mit
-- [[Glenhaven]]
+- [[Glenhaven]] · [[Glenhaven Ring GmbH]]
 
 ## Fundstellen
+- [[Organisationsband_Rennstrecke#Gliederung]]
 - [[Ortsband_Glenhaven#Was das Dorf selbst hat]]

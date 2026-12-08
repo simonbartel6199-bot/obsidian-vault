@@ -57,3 +57,72 @@
 **2019 · Jenna Maddox.** Die frühere Fahrerin und Teammanagerin übernimmt die Geschäftsführung.
 
 **Was geblieben ist.** Isabeaus Siegerwagen vom Salzpass hat Brynn Duval restauriert; sie fährt ihn jedes Jahr beim historischen Rennen die Ehrenrunde. Im Zielturm hängt die Fahne, mit der 1934 die erste Runde abgewunken wurde. Am Tor stehen die beiden ersten Bergungsfahrzeuge von 1972, restauriert; beim historischen Rennen fahren sie vorneweg.
+
+---
+
+## 3 · Struktur
+
+> **Zuschnitt.** Die Gesellschaft hat fünf Bereiche unter der Geschäftsführerin. An Renntagen kommt die Mannschaft des Clubs dazu, die die Strecke sichert; sie untersteht dann dem Rennleiter, nicht der Gesellschaft.
+
+### Gliederung
+
+| Bereich | Leitung | Stärke | Aufgaben |
+|---|---|---|---|
+| **Geschäftsführung** | Jenna Maddox | 2 | Gesellschafter, Serien, Verträge, Presse |
+| **Strecke und Technik** | **Sylvain Lachance** (54) | rund 35 | Werkstatt im Lager W, Streckendienst mit Bergung und Pflege der Kiesbetten, Elektrik mit Lichtpaneelen, Zeitnahme und Startbrücke, Gebäude, Eisbahn und Winterdienst |
+| **Veranstaltungen und Verkauf** | **Élise Evans** (42) | rund 15 | Kalender, Trackdays, Karten, Führungen, Weihnachtsmarkt, Festival, Vermietung; dazu **Kendra Penney** als Verbindung zu den Streckenposten des Clubs |
+| **Verwaltung** | **Aisling Lapointe** (49) | rund 10 | Buchhaltung, Personal, Einkauf, IT |
+| **Hotel** | **Matthias MacLean** (58) | rund 45 | Empfang, Zimmer, Küche, Ballsaal, Haustechnik des Hotels |
+| **Clubhaus** | **Senuala Shaw** (46), Küchenchefin | rund 10 | Restaurant täglich 11 bis 23 Uhr, Saal, Siegerfeiern |
+
+**Am Renntag** stellt der Club bei seinen eigenen Rennen die Rennleitung, die Sportwarte und die Streckenposten und führt sie in **drei Abschnitten** (Kurve 1 bis 5, Kurve 6 bis 9, Kurve 10 bis 13 mit Start und Ziel), jeder mit einem **Abschnittsleiter**. Bei den großen Serien führt deren eigene Rennleitung; die Mannschaft des Clubs bleibt an ihren Posten, McGrath ist im Turm der Streckenverantwortliche.
+
+### Dienstformen
+
+| Form | Wer | Wann |
+|---|---|---|
+| **Tagdienst** | Verwaltung, Veranstaltungen, Werkstatt | Montag bis Freitag; an Renntagen alle |
+| **Schichtdienst** | Hotel, Clubhaus | Hotel rund um die Uhr, Clubhaus von 10 bis 24 Uhr |
+| **Rufbereitschaft** | Strecke und Technik | eine Person nachts und am Wochenende, im Winter zwei wegen Schnee und Eisbahn |
+| **Renntag** | Strecke und Technik an den Bergestationen und in der Werkstatt; die Ehrenamtlichen des Clubs | von der Abnahme am Freitag bis zum Abbau am Sonntagabend |
+
+### Führungsdienste
+
+| Rolle | Wer | Vertretung |
+|---|---|---|
+| Geschäftsführung | Jenna Maddox | Sylvain Lachance, mit Prokura |
+| Strecke und Technik | Sylvain Lachance | der Werkstattmeister (Kapitel 6) |
+| Veranstaltungen und Verkauf | Élise Evans | Kendra Penney |
+| Verwaltung | Aisling Lapointe | ihre Stellvertreterin in der Buchhaltung (Kapitel 6) |
+| Hotel | Matthias MacLean | die Empfangschefin (Kapitel 6) |
+| Clubhaus | Senuala Shaw | ihr Sous-Chef (Kapitel 6) |
+| Rennleitung bei den Rennen des Clubs | Vito McGrath | der stellvertretende Rennleiter des Clubs (Kapitel 6) |
+| Streckenposten | Kendra Penney | die drei Abschnittsleiter, in der Reihenfolge der Abschnitte |
+| Rufbereitschaft | wer im Plan steht | der Nächste im Plan |
+
+### Woraus sich die Stärke ergibt
+
+**Ganzjährig, 110.** Das Hotel ist das ganze Jahr offen und braucht über alle Schichten rund 38 je Tag für Empfang, Zimmer, Küche und Haustechnik; mit Reserve **45**. Strecke und Technik besetzt am Renntag fünf Bergestationen mit je drei (15), die Werkstatt mit sechs, Elektrik und Zeitnahme mit fünf und die Gebäude mit vier, zusammen 30; mit Reserve **35**, im Winter dieselbe Mannschaft für Eisbahn und Schnee. Veranstaltungen und Verkauf **15**, Verwaltung **10**, Clubhaus **10**, Geschäftsführung **2**, mit Reserve gerundet.
+
+**Renntag, ehrenamtlich, 250 bis 400.**
+
+| Einsatz | Personen |
+|---|---|
+| 18 Posten mit je 5 (Postenleiter, 2 an den Flaggen, 2 an der Streckensicherung) | 90 |
+| 3 Abschnittsleiter mit Melder | 6 |
+| Start und Ziel, Boxengasse | 30 |
+| Technische Abnahme und Fahrerlager | 25 |
+| Rennleitung des Clubs, Zeitnahme, Sekretariat | 15 |
+| Ordner an Tribünen und Besucherweg | 80 |
+| Parken und Camping | 30 |
+| **Summe** | **276** |
+
+Mit einem Zehntel Reserve **rund 300** bei einem Rennen des Clubs; bei den großen Serien **rund 400**, die Posten mit sechs besetzt und mehr Ordner; die Serien bringen ihre eigene Rennleitung und eigene Kräfte mit.
+
+**Sylvain Lachance (54), Leiter Strecke und Technik** — Sohn eines Monteurs aus Québec, der 1972 mit dem Ausbau ins Tal kam. Hat als Junge im Kiesbett Steine gesammelt und ist mit 17 in die Werkstatt gegangen. Hat Prokura und vertritt die Geschäftsführerin. Kennt jede der 18 Hütten am Geräusch ihrer Tür.
+
+**Élise Evans (42), Leiterin Veranstaltungen und Verkauf** — kam aus der Veranstaltungsabteilung einer Konzerthalle in der Stadt, übernahm 2014 das Festival und seit 2019 den ganzen Bereich. Führt den Kalender des Rings und schiebt die Termine aller Serien so lange, bis der Weihnachtsmarkt Platz hat.
+
+**Matthias MacLean (58), Direktor des Hotels** — Hotelier in dritter Generation, die Großeltern führten ein Kurhotel in Klosterbrunn. Leitet das Hochhaus seit 2009, wohnt im obersten Geschoss unter der Krone und schaltet abends selbst das Licht ein.
+
+**Senuala Shaw (46), Küchenchefin im Clubhaus** — aus Glenhaven, Tochter einer der Familien von 1971. Hat in der Küche eines Kurhotels gelernt und kocht seit 2012 im Clubhaus. Ihr Eintopf am Sonntagabend nach dem Rennen ist für die Streckenposten umsonst.

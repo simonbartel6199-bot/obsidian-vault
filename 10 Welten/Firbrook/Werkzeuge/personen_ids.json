@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1247,
+ "naechste": 1251,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -2010,7 +2010,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Aisling Lapointe.md",
    "geburtsjahr": 1977,
    "zeit": null,
-   "rolle": "Ortsbürgermeisterin",
+   "rolle": "Verwaltung; Ortsbürgermeisterin",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -12476,6 +12476,46 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Geschäftsführerin"
+  },
+  {
+   "id": "FB-P-01247",
+   "seit": "2026-12-08",
+   "name": "Sylvain Lachance",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Sylvain Lachance.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Strecke und Technik; Leiter Strecke und Technik"
+  },
+  {
+   "id": "FB-P-01248",
+   "seit": "2026-12-08",
+   "name": "Élise Evans",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Élise Evans.md",
+   "geburtsjahr": 1984,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Veranstaltungen und Verkauf; Leiterin Veranstaltungen und Verkauf"
+  },
+  {
+   "id": "FB-P-01249",
+   "seit": "2026-12-08",
+   "name": "Matthias MacLean",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Matthias MacLean.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Hotel; Direktor des Hotels"
+  },
+  {
+   "id": "FB-P-01250",
+   "seit": "2026-12-08",
+   "name": "Senuala Shaw",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Senuala Shaw.md",
+   "geburtsjahr": 1980,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Clubhaus; Küchenchefin im Clubhaus"
   }
  ],
  "weltjahr": 2026,

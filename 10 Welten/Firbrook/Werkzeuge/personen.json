@@ -9751,6 +9751,141 @@
   "art": "prosa"
  },
  {
+  "name": "Sylvain Lachance",
+  "alter": 54,
+  "rolle": "Strecke und Technik",
+  "text": "rund 35 · Werkstatt im Lager W, Streckendienst mit Bergung und Pflege der Kiesbetten, Elektrik mit Lichtpaneelen, Zeitnahme und Startbrücke, Gebäude, Eisbahn und Winterdienst",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Gliederung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "3 · Struktur",
+   "Gliederung"
+  ],
+  "zeile": 72,
+  "art": "zelle"
+ },
+ {
+  "name": "Élise Evans",
+  "alter": 42,
+  "rolle": "Veranstaltungen und Verkauf",
+  "text": "rund 15 · Kalender, Trackdays, Karten, Führungen, Weihnachtsmarkt, Festival, Vermietung; dazu Kendra Penney als Verbindung zu den Streckenposten des Clubs",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Gliederung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "3 · Struktur",
+   "Gliederung"
+  ],
+  "zeile": 73,
+  "art": "zelle"
+ },
+ {
+  "name": "Aisling Lapointe",
+  "alter": 49,
+  "rolle": "Verwaltung",
+  "text": "rund 10 · Buchhaltung, Personal, Einkauf, IT",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Gliederung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "3 · Struktur",
+   "Gliederung"
+  ],
+  "zeile": 74,
+  "art": "zelle"
+ },
+ {
+  "name": "Matthias MacLean",
+  "alter": 58,
+  "rolle": "Hotel",
+  "text": "rund 45 · Empfang, Zimmer, Küche, Ballsaal, Haustechnik des Hotels",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Gliederung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "3 · Struktur",
+   "Gliederung"
+  ],
+  "zeile": 75,
+  "art": "zelle"
+ },
+ {
+  "name": "Senuala Shaw",
+  "alter": 46,
+  "rolle": "Clubhaus",
+  "text": "rund 10 · Restaurant täglich 11 bis 23 Uhr, Saal, Siegerfeiern",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Gliederung",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "3 · Struktur",
+   "Gliederung"
+  ],
+  "zeile": 76,
+  "art": "zelle"
+ },
+ {
+  "name": "Sylvain Lachance",
+  "alter": 54,
+  "rolle": "Leiter Strecke und Technik",
+  "text": "Sohn eines Monteurs aus Québec, der 1972 mit dem Ausbau ins Tal kam. Hat als Junge im Kiesbett Steine gesammelt und ist mit 17 in die Werkstatt gegangen. Hat Prokura und vertritt die Geschäftsführerin. Kennt jede der 18 Hütten am Geräusch ihrer Tür.",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Woraus sich die Stärke ergibt",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "3 · Struktur",
+   "Woraus sich die Stärke ergibt"
+  ],
+  "zeile": 122,
+  "art": "prosa"
+ },
+ {
+  "name": "Élise Evans",
+  "alter": 42,
+  "rolle": "Leiterin Veranstaltungen und Verkauf",
+  "text": "kam aus der Veranstaltungsabteilung einer Konzerthalle in der Stadt, übernahm 2014 das Festival und seit 2019 den ganzen Bereich. Führt den Kalender des Rings und schiebt die Termine aller Serien so lange, bis der Weihnachtsmarkt Platz hat.",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Woraus sich die Stärke ergibt",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "3 · Struktur",
+   "Woraus sich die Stärke ergibt"
+  ],
+  "zeile": 124,
+  "art": "prosa"
+ },
+ {
+  "name": "Matthias MacLean",
+  "alter": 58,
+  "rolle": "Direktor des Hotels",
+  "text": "Hotelier in dritter Generation, die Großeltern führten ein Kurhotel in Klosterbrunn. Leitet das Hochhaus seit 2009, wohnt im obersten Geschoss unter der Krone und schaltet abends selbst das Licht ein.",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Woraus sich die Stärke ergibt",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "3 · Struktur",
+   "Woraus sich die Stärke ergibt"
+  ],
+  "zeile": 126,
+  "art": "prosa"
+ },
+ {
+  "name": "Senuala Shaw",
+  "alter": 46,
+  "rolle": "Küchenchefin im Clubhaus",
+  "text": "aus Glenhaven, Tochter einer der Familien von 1971. Hat in der Küche eines Kurhotels gelernt und kocht seit 2012 im Clubhaus. Ihr Eintopf am Sonntagabend nach dem Rennen ist für die Streckenposten umsonst.",
+  "band": "Organisationsband_Rennstrecke",
+  "abschnitt": "Woraus sich die Stärke ergibt",
+  "kopf": [
+   "Organisationsband Rennstrecke Firbrook *(Entwurf)*",
+   "3 · Struktur",
+   "Woraus sich die Stärke ergibt"
+  ],
+  "zeile": 128,
+  "art": "prosa"
+ },
+ {
   "name": "Gwendolyn Harcourt",
   "alter": 52,
   "rolle": "Leitung Rettungsdienst",
