@@ -163,7 +163,7 @@ Mit einem Zehntel Reserve **rund 300** bei einem Rennen des Clubs; bei den groß
 | **Transporter 1 und 2** | VW Crafter | 2020, 2022 | 2 | Material, Flaggen und Funk zu den Posten | Flaggensätze, Funkgeräte, Feuerlöscher zum Tausch, Werkzeug |
 | **Raupe** | PistenBully 100 mit Seilwinde, gebraucht von den Bergbahnen | 2008 | 1 | Bergung bei Schneerennen auf der Bergauf-Geraden | Seilwinde, Bergeschlitten, Gurte |
 
-**Summe: 21 Fahrzeuge.** Dazu die beiden Bergungsfahrzeuge von 1972 am Tor, restauriert und zugelassen; beim historischen Rennen fahren sie vorneweg. An Renntagen kommen **2 Abschleppwagen** und **3 Kranwagen** von Abschleppbetrieben aus dem Tal mit Fahrern dazu, damit alle fünf Bergestationen besetzt sind.
+**Summe: 21 Fahrzeuge.** Dazu die beiden Bergungsfahrzeuge von 1972 am Tor, restauriert und zugelassen; beim historischen Rennen fahren sie vorneweg. An Renntagen kommen **2 Abschleppwagen** und **3 Kranwagen** mit Fahrern dazu, die Abschleppwagen vom Autohaus Rioux, die Kranwagen von Baustoffe Ryan und Bauunternehmen Duffy aus dem Gewerbegebiet an der Isabeaustraße, damit alle fünf Bergestationen besetzt sind.
 
 **Die großen Serien** wie IMSA, IGTC, GTWC und andere dieser Größe bringen ihre eigenen Safety Cars und Medical Cars mit; die Wagen der Gesellschaft stehen dann als Ersatz in der Box.
 

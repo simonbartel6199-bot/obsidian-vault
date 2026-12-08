@@ -421,7 +421,7 @@ Was mehr als ein bis zwei Fahrzeuge braucht, holt die Hauptwache dazu. Der **Ret
 | Kita im Süden | Ó-Riain-Straße 4 |
 | Kita im Osten | Gobannitiosstraße 58 |
 | Wasserwerk | Ategnatastraße 20 |
-| Tankstelle Ategnatastraße | Ategnatastraße 35 |
+| Tankstelle Ategnatastraße (Linh Kenny) | Ategnatastraße 35 |
 | Talstation der Seilbahn (ST-46) | Ategnatastraße 37 |
 | Dorfladen am Dónalsplatz | Dónalsplatz 2 |
 | Wirtshaus am Dónalsplatz | Dónalsplatz 3 |

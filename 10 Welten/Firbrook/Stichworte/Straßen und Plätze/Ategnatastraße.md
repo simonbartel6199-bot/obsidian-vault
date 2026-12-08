@@ -23,7 +23,7 @@ Grenze zur Unterstadt, vom Nordtor an Stadtverwaltung, Friedhof und Stadion vorb
 - Unterstadt: Name nach: Ategnata, der Gründerin, deren Dorf am Wall an dieser Straße lag
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Unterstadt]] · [[Bergrettungswache (Firbrook)]] · [[Polizeiinspektion (Unterstadt)]] · [[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]] · [[Stadtverwaltung (Klosterbrunn)]] · [[Polizeiinspektion]] · [[Tag der offenen Tür der Polizeiinspektion]] · [[Laternentag]]
+- [[Klosterbrunn]] · [[Unterstadt]] · [[Bergrettungswache (Firbrook)]] · [[Polizeiinspektion (Unterstadt)]] · [[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]] · [[Stadtverwaltung (Klosterbrunn)]] · [[Polizeiinspektion]] · [[Tag der offenen Tür der Polizeiinspektion]] · [[Laternentag]] · [[Linh Kenny]]
 
 ## Fundstellen
 - [[Viertelband_Nordwest]]
@@ -51,6 +51,7 @@ Grenze zur Unterstadt, vom Nordtor an Stadtverwaltung, Friedhof und Stadion vorb
   - [[Viertelband_Nord#7 · Infrastruktur und Versorgung]]
   - … und 7 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]
   - [[Buch_der_Menschen_Firbrook#Cottages]]
   - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
   - [[Buch_der_Menschen_Firbrook#Unterstadt]]
@@ -135,6 +136,7 @@ Grenze zur Unterstadt, vom Nordtor an Stadtverwaltung, Friedhof und Stadion vorb
   - [[Themenband_Vereine_und_Sport#6 · Sportstätten]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#6 · Klosterbrunn]]
+  - [[Themenband_Wirtschaft_und_Handel#8 · Außengebiete]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Altstadt#Wer hier arbeitet]]

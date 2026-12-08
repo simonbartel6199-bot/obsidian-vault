@@ -20,7 +20,7 @@ vom Westtor bis an den Stadtrand und weiter als Passstraße zum Salzpass, auf de
 - Name nach: Solveig Sveinsson, die die Bunte Reihe baute
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Solveig Sveinsson]] · [[Schulzentrum der Agatha-MacCorquodale-Schulen (Fischerwiek)]] · [[Salzpass]] · [[Bunte Reihe (Fischerwiek)]]
+- [[Fischerwiek]] · [[Solveig Sveinsson]] · [[Schulzentrum der Agatha-MacCorquodale-Schulen (Fischerwiek)]] · [[Salzpass]] · [[Bunte Reihe (Fischerwiek)]] · [[Gero Connolly]]
 
 ## Fundstellen
 - [[Viertelband_West]]
@@ -39,6 +39,7 @@ vom Westtor bis an den Stadtrand und weiter als Passstraße zum Salzpass, auf de
   - [[Buch_der_Menschen_Firbrook#Altwiek]]
   - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
   - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]
+  - [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-26 · Wohngebiet Fischerwiek · E]]
   - [[Gebaeudefuehrer#ST-27 · Schulzentrum der Agatha-MacCorquodale-Schulen · C]]
@@ -79,6 +80,7 @@ vom Westtor bis an den Stadtrand und weiter als Passstraße zum Salzpass, auf de
   - [[Themenband_Vereine_und_Sport#6 · Sportstätten]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#4 · Fischerwiek]]
+  - [[Themenband_Wirtschaft_und_Handel#8 · Außengebiete]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Altstadt#9 · Was es hier gibt]]

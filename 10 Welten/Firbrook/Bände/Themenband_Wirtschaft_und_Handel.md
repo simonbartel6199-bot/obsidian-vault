@@ -186,3 +186,35 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 **Wann offen, wann voll.** Um sechs backt der Bäcker, um sechs wechselt im Pflegeheim die Schicht; um sieben fahren die meisten mit der Linie 3 oder laufen hinaus zu den Betriebshöfen. Ab acht füllt sich das Versorgungszentrum, mittags kommen die Leute aus Betriebshöfen und Gewerbegebiet zum Essen ins Stadion. Das Wirtshaus hat montags Ruhetag.
 
 **Was sich bewegt.** Bäckerei, Metzgerei, Wirtshaus und die Hofläden sind seit Generationen in denselben Familien; Friseur, Fahrradwerkstatt und Blumenladen sind jünger.
+
+---
+
+## 8 · Außengebiete
+
+| Feld | Angabe |
+|---|---|
+| **Arbeitsplätze** | rund **3.100**: Gewerbegebiet rund 2.500, Betriebe der Stadt und Anlagen rund 600 |
+| **Öffentliche Betriebe** | Stadtwerke mit Bauhof, Heizkraftwerk, Kläranlage und Umspannwerk, 223 Stellen (Organisationsband Stadtwerke); Betriebshöfe der Verkehrsbetriebe (Themenband Nahverkehr); Katastrophenschutz (Organisationsband Stadtverwaltung) |
+| **Eigene Bände** | Glenhaven Ring GmbH, rund 110 (Organisationsband Rennstrecke); Bergbahnen, rund 60 (Organisationsband Bergbahnen) |
+| **Gewerbegebiet** | an der Isabeaustraße, rund 6 ha, rund 40 Betriebe |
+| **Tankstellen** | drei an den Ausfallstraßen, eine kleine auf dem Salzpass, alle mit Ladesäulen und kleinem Laden |
+
+**Das Gewerbegebiet an der Isabeaustraße.** Es liegt auf der Südseite der Isabeaustraße, gegenüber den Betriebshöfen. Von der Isabeaustraße führt die Straße **Am Sägewerk** über das Anschlussgleis bis zu einem Wendeplatz. Die Hallen sind mit Lärche verschalt und haben flache Satteldächer; kein Bau ist höher als die Bäume am Rand.
+
+| Betrieb | Adresse | Beschäftigte | Inhaber oder Leitung |
+|---|---|---|---|
+| **Bauunternehmen Duffy**, Hoch- und Tiefbau, Winterdienst für die Pässe im Auftrag der Stadt | Am Sägewerk 2 | rund **150**, die meisten auf den Baustellen | **Tom Duffy** (52), dritte Generation |
+| **Sägewerk Le Goff** mit Holzlagerplatz am Anschlussgleis, Holz aus dem Talwald | Am Sägewerk 1 | rund **45** | **Domhnall Le Goff** (60) |
+| **Molkerei der Höfe**, Genossenschaft der Höfe von Kessel und Vorland: Milch, Butter, Käse | Am Sägewerk 3 | rund **60** | Käsermeisterin **Caryl Patterson** (57) |
+| **Getränkehandel Vachon**, Bier der Klosterbrauerei und Mineralwasser aus der Quelle, beliefert die Wirtshäuser | Am Sägewerk 5 | rund **25** | **Yumi Vachon** (42) |
+| **Baustoffe Ryan**, mit Kranwagen | Am Sägewerk 7 | rund **40** | **Nigel Ryan** (67) |
+| **Autohaus Rioux** mit Werkstatt und Abschleppdienst rund um die Uhr | Am Sägewerk 9 | rund **35** | **Aron Rioux** (39) |
+| rund 34 weitere Betriebe: Zimmereien, Elektro, Sanitär und Heizung, Maler, Dachdecker, Schlosser, Gerüstbau, eine Druckerei | Am Sägewerk 4–12 und in gemeinsamen Hallen | zusammen rund **2.145**, gut zwei Drittel davon unterwegs | — |
+
+An Renntagen stellt Rioux die zwei Abschleppwagen für den Ring, die drei Kranwagen kommen von Ryan und Duffy. Im Winter räumt Duffy mit den Stadtwerken die Passstraßen.
+
+**Tankstellen.** An der **Herluinstraße 109** hinter dem Güterbahnhof tanken alle, die durch die Engstelle ins Tal kommen oder hinausfahren; Inhaberin ist Leanne Goulet (46). An der **Sveinssonstraße 85** am Ulfsring steht Gero Connolly (39), an der **Ategnatastraße 35** hinter dem Wasserwerk, auf dem Weg zur Seilbahn und zum Salzpass, Linh Kenny (49). Die kleine Tankstelle mit Kiosk auf dem **Salzpass** ist nur von Mai bis Oktober offen, solange die Passstraße frei ist; sie gehört Eoin Rivière (67), der dort oben seit vierzig Sommern Schneeketten verkauft und Kaffee kocht. Die Tankstelle in Neelville führt Ben Zin (Kapitel 10).
+
+**Wann offen, wann voll.** Im Gewerbegebiet beginnt der Tag um halb sieben; um sieben fahren die Kolonnen der Bauleute hinaus, mittags essen viele in der Stadiongaststätte, um vier wird es ruhig. Im Winter ist Duffys Hof die ganze Nacht hell, wenn geräumt wird. Die Tankstellen in der Stadt haben von sechs bis zweiundzwanzig Uhr offen, an Renn- und Spieltagen länger.
+
+**Was sich bewegt.** Die Betriebe sind fast alle aus der Stadt herausgezogen, als die Gassen zu eng wurden: Duffy aus Gartenfeld, Le Goff vom Mühlkanal, Ryan vom Güterbahnhof. In den alten Werkstätten sitzen heute Ateliers und Läden.

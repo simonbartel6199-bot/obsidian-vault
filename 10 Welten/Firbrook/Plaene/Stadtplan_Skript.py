@@ -2255,15 +2255,16 @@ for nm, poly, lab in (("Wertstoffhof", WERTSTOFFHOF, "Wertstoffhof"), ("Umspannw
 GEWERBEGEBIET = np.array([(14380, 12580), (14650, 12545), (14700, 12630), (14760, 12790), (14600, 12790), (14480, 12718), (14380, 12635)], float)
 GEWERBE_STR = [_dicht(np.array([(14522, 12530), (14522, 12735)], float), 4.0)]   # Erschließungsstraße 8 m mit Wendeplatz, von der Isabeaustraße über das Anschlussgleis
 GEWERBE_BETRIEBE = [
-    ("Sägewerk mit Holzlagerplatz", np.array([(14395, 12592), (14505, 12580), (14505, 12665), (14395, 12642)], float)),
-    ("Bau und Zimmerei", np.array([(14425, 12672), (14505, 12672), (14505, 12728), (14488, 12728)], float)),
+    ("Sägewerk Le Goff", np.array([(14395, 12592), (14505, 12580), (14505, 12665), (14395, 12642)], float)),
+    ("Bau Duffy", np.array([(14425, 12672), (14505, 12672), (14505, 12728), (14488, 12728)], float)),
     ("Molkerei der Höfe", np.array([(14540, 12575), (14640, 12562), (14660, 12620), (14540, 12630)], float)),
-    ("Getränkehandel", np.array([(14540, 12640), (14665, 12635), (14685, 12690), (14540, 12690)], float)),
-    ("Baustoffhandel", np.array([(14540, 12700), (14690, 12700), (14705, 12740), (14540, 12740)], float)),
-    ("Kfz-Werkstätten und Abschleppdienst", np.array([(14565, 12748), (14725, 12748), (14738, 12785), (14598, 12785), (14565, 12765)], float)),
+    ("Getränke Vachon", np.array([(14540, 12640), (14665, 12635), (14685, 12690), (14540, 12690)], float)),
+    ("Baustoffe Ryan", np.array([(14540, 12700), (14690, 12700), (14705, 12740), (14540, 12740)], float)),
+    ("Autohaus Rioux", np.array([(14565, 12748), (14725, 12748), (14738, 12785), (14598, 12785), (14565, 12765)], float)),
 ]
 w(f'<path d="{poly_d(GEWERBEGEBIET)}" fill="{P["bau"]}" fill-opacity="0.25" stroke="{P["kontur"]}" stroke-width="2" stroke-dasharray="8 5"/><!-- Gewerbegebiet an der Isabeaustraße, ca. {area(GEWERBEGEBIET):.0f} m², rund 40 Betriebe, rund 2.500 Beschäftigte -->')
-for l_ in GEWERBE_STR: strasse(l_, 8, P["papier"], kommentar="Erschließungsstraße 8 m (Gewerbegebiet Isabeaustraße)")
+for l_ in GEWERBE_STR: strasse(l_, 8, P["papier"], kommentar="Am Sägewerk 8 m (Gewerbegebiet Isabeaustraße)")
+txt(14528, 12690, "Am Sägewerk", 10, P["schrift"], italic=True)
 w(f'<circle cx="14522" cy="12738" r="12" fill="{P["papier"]}" stroke="{P["kontur"]}" stroke-width="1"/><!-- Wendeplatz Gewerbegebiet, Durchmesser 24 m -->')
 for nm, poly in GEWERBE_BETRIEBE:
     w(f'<path d="{poly_d(poly)}" fill="{P["bau"]}" fill-opacity="0.45" stroke="{P["kontur"]}" stroke-width="1"/><!-- Gewerbegebiet Isabeaustraße: {nm}, ca. {area(poly):.0f} m² -->')

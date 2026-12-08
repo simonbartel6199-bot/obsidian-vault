@@ -1,0 +1,27 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01273
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01273"]
+alter: 39
+viertel: ["[[Außengebiete]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Gero Connolly
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+39 Jahre · Tankstelle Sveinssonstraße · Außengebiete
+
+## Stichworte
+- am Ulfsring vor dem Stadtrand
+
+## Verbunden mit
+- [[Außengebiete]] · [[Sveinssonstraße]] · [[Ulfsring]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]

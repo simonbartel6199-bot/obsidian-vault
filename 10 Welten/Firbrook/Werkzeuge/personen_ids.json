@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1266,
+ "naechste": 1277,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -12666,6 +12666,116 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Töpferei Laflamme"
+  },
+  {
+   "id": "FB-P-01266",
+   "seit": "2026-12-08",
+   "name": "Tom Duffy",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Tom Duffy.md",
+   "geburtsjahr": 1974,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bauunternehmen Duffy; Bauunternehmen Duffy, Hoch- und Tiefbau, Winterdienst für die Pässe im Auftrag der Stadt"
+  },
+  {
+   "id": "FB-P-01267",
+   "seit": "2026-12-08",
+   "name": "Domhnall Le Goff",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Domhnall Le Goff.md",
+   "geburtsjahr": 1966,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Sägewerk Le Goff; Sägewerk Le Goff mit Holzlagerplatz am Anschlussgleis, Holz aus dem Talwald"
+  },
+  {
+   "id": "FB-P-01268",
+   "seit": "2026-12-08",
+   "name": "Caryl Patterson",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Caryl Patterson.md",
+   "geburtsjahr": 1969,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Käsermeisterin der Molkerei der Höfe"
+  },
+  {
+   "id": "FB-P-01269",
+   "seit": "2026-12-08",
+   "name": "Yumi Vachon",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Yumi Vachon.md",
+   "geburtsjahr": 1984,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Getränkehandel Vachon; Getränkehandel Vachon, Bier der Klosterbrauerei und Mineralwasser aus der Quelle, beliefert die W"
+  },
+  {
+   "id": "FB-P-01270",
+   "seit": "2026-12-08",
+   "name": "Nigel Ryan",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Nigel Ryan.md",
+   "geburtsjahr": 1959,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Baustoffe Ryan; Baustoffe Ryan, mit Kranwagen"
+  },
+  {
+   "id": "FB-P-01271",
+   "seit": "2026-12-08",
+   "name": "Aron Rioux",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Aron Rioux.md",
+   "geburtsjahr": 1987,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Autohaus Rioux; Autohaus Rioux mit Werkstatt und Abschleppdienst rund um die Uhr"
+  },
+  {
+   "id": "FB-P-01272",
+   "seit": "2026-12-08",
+   "name": "Leanne Goulet",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Leanne Goulet.md",
+   "geburtsjahr": 1980,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Tankstelle Herluinstraße"
+  },
+  {
+   "id": "FB-P-01273",
+   "seit": "2026-12-08",
+   "name": "Gero Connolly",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gero Connolly.md",
+   "geburtsjahr": 1987,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Tankstelle Sveinssonstraße"
+  },
+  {
+   "id": "FB-P-01274",
+   "seit": "2026-12-08",
+   "name": "Linh Kenny",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Linh Kenny.md",
+   "geburtsjahr": 1977,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Tankstelle Ategnatastraße"
+  },
+  {
+   "id": "FB-P-01275",
+   "seit": "2026-12-08",
+   "name": "Eoin Rivière",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Eoin Rivière.md",
+   "geburtsjahr": 1959,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Tankstelle auf dem Salzpass"
+  },
+  {
+   "id": "FB-P-01276",
+   "seit": "2026-12-08",
+   "name": "Käsermeisterin Caryl Patterson",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Käsermeisterin Caryl Patterson.md",
+   "geburtsjahr": 1969,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Molkerei der Höfe, Genossenschaft der Höfe von Kessel und Vorland: Milch, Butter, Käse"
   }
  ],
  "weltjahr": 2026,

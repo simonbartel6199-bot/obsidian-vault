@@ -20,7 +20,7 @@ die Südachse vom Südtor bis an den Bahnhofsplatz, die Prachtstraße des Vierte
 - Name nach: Komtur Herluin, der 1253 nach der Schlacht auf den Totenmatten zwischen die Heere ritt und den Frieden aushandelte; auf diesem Weg zogen die Heere nach Süden
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Herluin]]
+- [[Gartenfeld]] · [[Herluin]] · [[Leanne Goulet]]
 
 ## Fundstellen
 - [[Viertelband_Gartenfeld]]
@@ -38,6 +38,7 @@ die Südachse vom Südtor bis an den Bahnhofsplatz, die Prachtstraße des Vierte
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]
   - [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]
+  - [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-23 · Bahnhof mit Bahnhofsplatz · A]]
 - [[Organisationsband_Stadtwerke]]
@@ -65,3 +66,4 @@ die Südachse vom Südtor bis an den Bahnhofsplatz, die Prachtstraße des Vierte
   - [[Themenband_Nahverkehr#Linie 1 an einem Adventsabend]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#3 · Gartenfeld]]
+  - [[Themenband_Wirtschaft_und_Handel#8 · Außengebiete]]

@@ -573,6 +573,34 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 ---
 
+## Außengebiete
+
+### Gewerbegebiet an der Isabeaustraße und Tankstellen
+
+*holzverschalte Hallen Am Sägewerk, Holzlager am Anschlussgleis, Tankstellen an den Ausfallstraßen und auf dem Salzpass*
+
+**Tom Duffy (52), Bauunternehmen Duffy** — führt in dritter Generation den größten privaten Betrieb des Tals, rund 150 Leute, Hoch- und Tiefbau; im Winter räumt er mit den Stadtwerken die Passstraßen, und dann brennt auf seinem Hof die ganze Nacht Licht.
+
+**Domhnall Le Goff (60), Sägewerk Le Goff** — sägt das Holz aus dem Talwald am Anschlussgleis; das Werk stand früher am Mühlkanal.
+
+**Caryl Patterson (57), Käsermeisterin der Molkerei der Höfe** — leitet die Molkerei der Genossenschaft der Höfe von Kessel und Vorland, Milch, Butter und Käse.
+
+**Yumi Vachon (42), Getränkehandel Vachon** — beliefert die Wirtshäuser mit dem Bier der Klosterbrauerei und dem Wasser aus der Quelle.
+
+**Nigel Ryan (67), Baustoffe Ryan** — handelt mit Baustoffen und stellt an Renntagen Kranwagen für den Ring; zog vom Güterbahnhof ins Gewerbegebiet.
+
+**Aron Rioux (39), Autohaus Rioux** — Werkstatt und Abschleppdienst rund um die Uhr; an Renntagen stehen seine zwei Abschleppwagen an den Bergestationen des Rings.
+
+**Leanne Goulet (46), Tankstelle Herluinstraße** — an der Ausfallstraße hinter dem Güterbahnhof, wo alle tanken, die durch die Engstelle kommen.
+
+**Gero Connolly (39), Tankstelle Sveinssonstraße** — am Ulfsring vor dem Stadtrand.
+
+**Linh Kenny (49), Tankstelle Ategnatastraße** — hinter dem Wasserwerk, auf dem Weg zur Seilbahn und zum Salzpass.
+
+**Eoin Rivière (67), Tankstelle auf dem Salzpass** — nur von Mai bis Oktober offen; verkauft dort oben seit vierzig Sommern Schneeketten und kocht Kaffee.
+
+---
+
 ## Klosterbrunn
 
 *Median 36 Jahre · Mönche und Studierende am Kloster, Krankenhaus und Stadtverwaltung, alte Familien in den Cottages, Kurgäste am Park*

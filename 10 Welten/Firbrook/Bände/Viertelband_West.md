@@ -337,7 +337,7 @@ In der Fischerwiek liegt keine Wache; sie wird von der **Wache Nordwest** gleich
 | Kita | Äschenweg 28 |
 | Wertstoffhof | Sveinssonstraße 87 |
 | Tierheim | Sveinssonstraße 116 |
-| Tankstelle Sveinssonstraße | Sveinssonstraße 85 |
+| Tankstelle Sveinssonstraße (Gero Connolly) | Sveinssonstraße 85 |
 | Bäckerei Andersen | Sveinssonstraße 6 |
 | Metzgerei Boysen | Sveinssonstraße 32 |
 | Buchhandlung Hammond | Sveinssonstraße 20 |

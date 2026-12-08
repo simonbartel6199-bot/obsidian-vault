@@ -1,0 +1,30 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01271
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01271"]
+alter: 39
+viertel: ["[[Außengebiete]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Wirtschaft_und_Handel"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Aron Rioux
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+39 Jahre · Autohaus Rioux · Autohaus Rioux mit Werkstatt und Abschleppdienst rund um die Uhr · Außengebiete
+
+## Stichworte
+- Werkstatt und Abschleppdienst rund um die Uhr; an Renntagen stehen seine zwei Abschleppwagen an den Bergestationen des Rings
+- Am Sägewerk 9
+- rund 35
+
+## Verbunden mit
+- [[Außengebiete]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]
+- [[Themenband_Wirtschaft_und_Handel#8 · Außengebiete]]

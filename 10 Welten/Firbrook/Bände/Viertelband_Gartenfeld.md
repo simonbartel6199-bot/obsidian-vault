@@ -373,7 +373,7 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 | Lokschuppen (ST-61) | Straße am Bahnhof 50 |
 | Gärtnerkirche (ST-24) | Proinsiasplatz 1 |
 | Gärtnerei MacLean | Schifferstraße 19 |
-| Tankstelle Herluinstraße | Herluinstraße 109 |
+| Tankstelle Herluinstraße (Leanne Goulet) | Herluinstraße 109 |
 | Grundschule im Osten | Lupinenweg 32 |
 | Grundschule im Westen | Wirsingstraße 61 |
 | Grundschule im Norden | FitzHamonstraße 65 |

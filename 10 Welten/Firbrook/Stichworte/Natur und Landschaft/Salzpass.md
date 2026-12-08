@@ -22,7 +22,7 @@ Pass, Passstraße West · Westen, ca. 2.170 m
 - Passbus Salzpass: Busbahnhof – Herluinstraße – Aubry-Ring – Sveinssonstraße – Passstraße West über den Salzpass (ca. 2.170 m) – aus dem Tal; alle 2 Stunden.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Pilgrims Pass]] · [[Herluinstraße]] · [[Aubry-Ring]] · [[Sveinssonstraße]] · [[Rennen auf der Rennstrecke]] · [[Naoise Fitzgerald]]
+- [[Gebirge]] · [[Pilgrims Pass]] · [[Herluinstraße]] · [[Aubry-Ring]] · [[Sveinssonstraße]] · [[Rennen auf der Rennstrecke]] · [[Naoise Fitzgerald]] · [[Linh Kenny]] · [[Eoin Rivière]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -43,6 +43,7 @@ Pass, Passstraße West · Westen, ca. 2.170 m
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
   - [[Buch_der_Menschen_Firbrook#Bei den Stadtwerken]]
+  - [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]
   - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]
   - [[Buch_der_Menschen_Firbrook#Kurviertel]]
 - [[Buch_der_kleinen_Vereine]]
@@ -112,6 +113,8 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - [[Themenband_Vereine_und_Sport#Automobilclub Salzpass]]
   - [[Themenband_Vereine_und_Sport#6 · Sportstätten]]
   - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#8 · Außengebiete]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#Um 1180 · Der Markt]]
   - [[Viertelband_Altstadt#Die Straßen]]

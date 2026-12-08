@@ -294,7 +294,7 @@ Was für die ganze Stadt und meist für das ganze Tal da ist. Gebäude im Gebäu
 | Wasserwerk, Wasserturm | Außengebiet Nord, Altstadt | ST-11 | Stadtwerke | Themenband Infrastruktur |
 | Umspannwerk, Kläranlage, Wertstoffhof | Außengebiete Ost, Süd, West | — | Stadtwerke | Themenband Infrastruktur |
 | Tierheim | Außengebiet West, an der Sveinssonstraße | — | im Band | Themenband Infrastruktur |
-| Tankstellen | an den Ausfallstraßen vor dem Stadtrand: Herluinstraße hinter dem Güterbahnhof, Sveinssonstraße am Ulfsring, Ategnatastraße hinter dem Wasserwerk; dazu eine in Neelville an der Bundesstraße und eine kleine auf dem Salzpass; alle mit Ladesäulen | — | *(offen)* | Themenband Wirtschaft und Handel |
+| Tankstellen | an den Ausfallstraßen vor dem Stadtrand: Herluinstraße hinter dem Güterbahnhof, Sveinssonstraße am Ulfsring, Ategnatastraße hinter dem Wasserwerk; dazu eine in Neelville an der Bundesstraße und eine kleine auf dem Salzpass; alle mit Ladesäulen | — | die Inhaber (Themenband Wirtschaft und Handel, Kapitel 8) | Themenband Wirtschaft und Handel |
 | Tourist-Information | Altstadt, Hauptplatz | ST-15 | im Band | Themenband Sehenswürdigkeiten und Tourismus |
 
 ---

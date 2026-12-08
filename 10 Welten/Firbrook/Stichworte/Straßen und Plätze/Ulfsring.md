@@ -20,7 +20,7 @@ die Randstraße rings um die Wiek am Stadtrand und am Kanal
 - Name nach: Ulf Breitschulter, mit dessen Leuten um 900 die Fischer ins Tal kamen
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Ulf Breitschulter]]
+- [[Fischerwiek]] · [[Ulf Breitschulter]] · [[Gero Connolly]]
 
 ## Fundstellen
 - [[Viertelband_West]]
@@ -38,6 +38,7 @@ die Randstraße rings um die Wiek am Stadtrand und am Kanal
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Schulzentrum]]
   - [[Buch_der_Menschen_Firbrook#Am Stadtrand]]
+  - [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#SC Firbrook]]
   - [[Buch_der_kleinen_Vereine#Ruderclub Firwater]]
@@ -51,3 +52,5 @@ die Randstraße rings um die Wiek am Stadtrand und am Kanal
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#SC Firbrook]]
   - [[Themenband_Vereine_und_Sport#Der Hausberg]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#8 · Außengebiete]]
