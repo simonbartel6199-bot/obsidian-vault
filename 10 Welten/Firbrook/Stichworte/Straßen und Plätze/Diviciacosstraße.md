@@ -53,6 +53,7 @@ vom Südtor über die Diviciacosbrücke an die Südostecke
   - [[Themenband_Infrastruktur#6 · Straßen, Brücken und Pässe]]
 - [[Themenband_Kultur_und_Medien]]
   - [[Themenband_Kultur_und_Medien#9 · Die Tageszeitung]]
+  - [[Themenband_Kultur_und_Medien#10 · Das Wochenblatt]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
   - [[Themenband_Nahverkehr#Linie 1 an einem Adventsabend]]

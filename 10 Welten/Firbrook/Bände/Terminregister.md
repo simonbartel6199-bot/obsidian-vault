@@ -42,6 +42,7 @@
 | Spielabend des Schachclubs | donnerstags ab 19:00 | Lesesaal der Stadtbibliothek (ST-17) | Schachclub Firbrook | Buch der kleinen Vereine |
 | Stammtisch der Fischerfamilien | freitags abends | Gasthaus Zum Netz, Steinarplatz | Stammtisch der Fischerfamilien | Viertelband West, Buch der kleinen Vereine |
 | Vorlesestunde für Kinder | dienstags | Stadtbibliothek (GF ST-17), Kinderecke | Stadtbibliothek | TB KuM 6 |
+| Firbrook Woche in den Briefkästen | mittwochs | alle Haushalte im Tal | Verlag Goldschmidt | TB KuM 10 |
 
 ### Monatlich und vierteljährlich
 

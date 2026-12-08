@@ -200,3 +200,20 @@ Ein Theater hat Firbrook nicht, aber eine Laienbühne, die in einem Burgsaal spi
 Die Zeitung ist das Gedächtnis der Stadt und ihr Schwarzes Brett. Gelesen wird sie von hinten nach vorn: erst die Todesanzeigen, dann der Sport, dann der Rat. Im Advent hat sie jeden Tag eine Seite „Unser Advent“ mit den Terminen aus allen Vierteln.
 
 **Mafalda Goldschmidt (49), Verlegerin des Firbrook Herald** — fünfte Generation der Verlegerfamilie; fing als Fotografin im eigenen Haus an. Verkauft samstags früh selbst am Kiosk am Untertor, um zu hören, was die Leute über die Titelseite sagen.
+
+---
+
+## 10 · Das Wochenblatt
+
+| Feld | Angabe |
+|---|---|
+| **Name** | **Firbrook Woche** |
+| **Art** | kostenloses Anzeigenblatt, einmal die Woche |
+| **Herausgeber** | der Verlag Goldschmidt, der auch den Firbrook Herald macht; Redaktion im selben Haus an der Diviciacosstraße 14 |
+| **Erscheint** | jeden Mittwoch, in jedem Briefkasten im Tal |
+| **Auflage** | rund **19.500**, eines je Haushalt |
+| **Inhalt** | Anzeigen der Geschäfte, Wochenangebote, Kleinanzeigen, die Termine der Woche, amtliche Bekanntmachungen der Stadt und der Ortsgemeinden, Vereinsnachrichten, Glückwünsche und Nachrufe |
+| **Beschäftigte** | rund **6**, dazu rund **80** Austrägerinnen und Austräger, viele Schüler und Rentner |
+| **Druck** | zusammen mit dem Herald außerhalb des Tals |
+
+Die Firbrook Woche liest, wer keine Zeitung hat. Mittwochs liegt sie neben dem Herald auf dem Küchentisch, und fast jeder schlägt zuerst die Kleinanzeigen auf. Für die Vereine ist sie der einfachste Weg, ihre Termine bekannt zu machen, für die Stadt der Ort ihrer amtlichen Bekanntmachungen.
