@@ -97,6 +97,8 @@ Pass, Passstraße Ost über Glenhaven · Osten, ca. 2.260 m
   - [[Themenband_Nahverkehr#1 · Überblick]]
   - [[Themenband_Nahverkehr#4 · Der Bus]]
   - [[Themenband_Nahverkehr#7 · Bahnhof und Busbahnhof]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#9 · Glenhaven]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#Die Straßen]]
 - [[Viertelband_Nord]]

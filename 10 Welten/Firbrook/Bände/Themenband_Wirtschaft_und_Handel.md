@@ -218,3 +218,24 @@ An Renntagen stellt Rioux die zwei Abschleppwagen für den Ring, die drei Kranwa
 **Wann offen, wann voll.** Im Gewerbegebiet beginnt der Tag um halb sieben; um sieben fahren die Kolonnen der Bauleute hinaus, mittags essen viele in der Stadiongaststätte, um vier wird es ruhig. Im Winter ist Duffys Hof die ganze Nacht hell, wenn geräumt wird. Die Tankstellen in der Stadt haben von sechs bis zweiundzwanzig Uhr offen, an Renn- und Spieltagen länger.
 
 **Was sich bewegt.** Die Betriebe sind fast alle aus der Stadt herausgezogen, als die Gassen zu eng wurden: Duffy aus Gartenfeld, Le Goff vom Mühlkanal, Ryan vom Güterbahnhof. In den alten Werkstätten sitzen heute Ateliers und Läden.
+
+---
+
+## 9 · Glenhaven
+
+| Feld | Angabe |
+|---|---|
+| **Einwohner** | rund **480** |
+| **Wovon man lebt** | von der Stadt, in die rund zwei Drittel der Erwerbstätigen pendeln; von der Rennstrecke, an der das Dorf 20 % hält; von den Gästen über den Pilgrims Pass |
+| **Betriebe im Dorf** | Tante-Emma-Laden, Café und Restaurant, drei Lodges mit Frühstückspension, Hausbrauerei, Werkstatt für Landmaschinen und Fahrzeuge, Handwerk am Haus, fünf Ranches |
+| **Einzelheiten und Adressen** | Ortsband Glenhaven, Kapitel 4 und 6 |
+
+**Am Dorfplatz und an der Blandovikastraße.** Den täglichen Bedarf hält Maeve Ó Donnchadha (51) im **Tante-Emma-Laden** vor; den großen Einkauf macht man im Wiekmarkt in der Stadt. Am Dorfplatz führt Gilles Arsenault (44) das **Café und Restaurant**. Die **drei Lodges** mit Frühstückspension, je mit Läden in einer Farbe, gehören Fiona Landry (48, dunkelgrün), Iain Doucet (60, ochsenblutrot) und Bryony Mercer (36, tannenblau); an Rennwochenenden sind alle drei ausgebucht. Hinter Doucets Lodge braut Paul Lahner (42) in der **Hausbrauerei** das Passbier für die Lodges und das Café, das einzige Bier im Tal, das nicht aus dem Kloster kommt.
+
+**Der Ring.** Seit dem Vergleich von 1971 hält Glenhaven 20 % an der Glenhaven Ring GmbH. Ein Drittel ihrer Festangestellten kommt aus dem Dorf, dazu Streckenposten, Leute in Fahrerlager, Campingplatz und Gastronomie und an Rennwochenenden viele Aushilfen; der Anteil des Dorfs fließt in die Kasse der Ortsgemeinde. Auch die Ortsbürgermeisterin Aisling Lapointe arbeitet im Hauptberuf in der Buchhaltung der Strecke.
+
+**Handwerk und Höfe.** Zimmerleute und Schreiner pflegen die Blockhäuser; ein Dachdecker und eine Werkstatt für Landmaschinen und Fahrzeuge arbeiten für Dorf und Ranches. Die fünf Ranches halten Vieh auf Weiden und Ostalmen, verkaufen auf dem Wochenmarkt in der Stadt und liefern Milch an die Molkerei der Höfe; die Höfe selbst stehen im Themenband Landwirtschaft und Almwirtschaft.
+
+**Wann offen, wann voll.** Tagsüber ist das Dorf ruhig, bis am späten Nachmittag die Linie 2 die Pendler zurückbringt. An Rennwochenenden ist es umgekehrt: Dann sind Lodges, Café und Laden voll, und wer kann, arbeitet am Ring.
+
+**Was sich bewegt.** Glenhaven lebt von drei Seiten, von der Stadt, vom Ring und von den Gästen; fällt eine davon aus, tragen die anderen beiden.

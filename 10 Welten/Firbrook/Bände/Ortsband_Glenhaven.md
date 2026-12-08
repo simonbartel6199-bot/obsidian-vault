@@ -241,7 +241,7 @@ Die drei Gasthäuser mit Frühstückspension (GF DK-07) und das Café am Dorfpla
 
 ### Die Ranches
 
-Fünf Ranches am Ortsrand halten Vieh auf den Weiden und Almen (GF DK-01); im Sommer gehen die Ostalmen direkt von Glenhaven aus, im September kommt das Vieh beim Almabtrieb zurück. Die Höfe stehen mit ihren Ständen auf dem Wochenmarkt in der Stadt.
+Fünf Ranches am Ortsrand halten Vieh auf den Weiden und Almen (GF DK-01); im Sommer gehen die Ostalmen direkt von Glenhaven aus, im September kommt das Vieh beim Almabtrieb zurück. Die Höfe stehen mit ihren Ständen auf dem Wochenmarkt in der Stadt und liefern Milch an die Molkerei der Höfe im Gewerbegebiet an der Isabeaustraße.
 
 ### Im Dorf selbst
 

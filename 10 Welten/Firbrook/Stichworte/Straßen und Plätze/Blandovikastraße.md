@@ -37,3 +37,5 @@ Hauptstraße, 8 m, von der Landstraße bis zur Passstraße
   - [[Gebaeudefuehrer#DK-07 · Gasthäuser mit Frühstückspension · C]]
 - [[Themenband_Kitas]]
   - [[Themenband_Kitas#3 · Die Kitas in den Dörfern]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#9 · Glenhaven]]
