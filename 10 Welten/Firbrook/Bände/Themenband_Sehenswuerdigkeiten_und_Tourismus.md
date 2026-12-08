@@ -188,3 +188,20 @@ Wer mit dem Zug kommt, sieht das Tal zuerst von oben. Hinter dem Talrand senkt s
 **Glenhaven.** Das Dorf liegt dort, wo die Straße zum Pilgrims Pass ansteigt. Wanderer rasten im Café am Dorfplatz, bevor sie zum Pilgerhaus aufbrechen, und an den Rennwochenenden ist jedes Zimmer belegt.
 
 **Candlewick.** Hoch oben am Miner's Lake steht das Dorf wie aus einem anderen Land, mit Holzhäusern, Scheinfassaden und Gehwegen aus Brettern. Im Schaubergwerk führen die Leute vom Grubenverein durch den Stollen und nennen die elf Namen der Bergleute, die nicht zurückkamen. Im Advent kommen die Gäste aus dem ganzen Tal zur Mettenschicht.
+
+---
+
+## 11 · Gäste und Betten
+
+| Feld | Angabe |
+|---|---|
+| **Die großen Häuser** | Grand Hôtel de la Gare (rund 120 Zimmer), Hotel Le Phare (210 Einheiten), Kurhotel, Hotel Lindenhof und Hotel Portal (je rund 60), Hotel am Markt (26), Hotel in Candlewick (18) |
+| **Kleine Häuser** | rund zehn Pensionen in Gartenfeld, die Gasthauszimmer der Altstadt, Lodges in Glenhaven, Gästehaus des Klosters, Jugendherberge, Gästezimmer der Burg, drei Berggasthäuser |
+| **Übernachtungen über das Jahr** | Advent rund **150.000**, Winter bis Ostern rund **300.000**, Sommer (Mai bis Oktober) rund **450.000**, übrige Wochen rund **100.000** |
+| **Auslastung** | im Mittel gut **55 %** der Betten; im Advent und an den Wochenenden der großen Serien voll |
+| **Woher** | rund zwei Drittel aus dem eigenen Land, ein Drittel aus dem Ausland; im Advent viele zum ersten Mal, im Sommer viele Stammgäste |
+| **Zimmervermittlung** | die Tourist-Information vermittelt Ferienwohnungen und Privatzimmer; im Advent führt sie eine Warteliste |
+
+Wer im Advent kommen will, bucht ein Jahr vorher. Dann sind die Hotels der Neustadt voll, die Privatzimmer in Gartenfeld und der Wiek vermietet, und wer kein Bett findet, schläft im Vorland oder fährt abends mit dem RE zurück. Im Sommer ist es leichter: Dann kommen die Stammgäste, die seit Jahren dasselbe Zimmer haben, und die Wanderer, die von Hütte zu Hütte gehen.
+
+Die meisten Betten stehen nicht in Hotels, sondern in Wohnungen und Zimmern der Leute aus dem Tal. Für viele Familien ist die Vermietung im Advent ein zweites Einkommen.

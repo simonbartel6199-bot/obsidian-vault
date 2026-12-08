@@ -141,6 +141,9 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Skipass Tageskarte | 38 / Kinder 19 | € | TB ST 7, TB Nahverkehr |
 | Fahrgäste Dampfzug | rund 12.000 | im Jahr | TB ST 9 |
 | Besucher Schaubergwerk Candlewick | rund 30.000 | im Jahr | TB ST 10 |
+| Übernachtungen Advent / Winter / Sommer / übrige Wochen | rund 150.000 / 300.000 / 450.000 / 100.000 | im Jahr | TB ST 11 |
+| Auslastung der Betten | gut 55 | % im Mittel | TB ST 11 |
+| Herkunft der Gäste: eigenes Land / Ausland | rund zwei Drittel / ein Drittel | – | TB ST 11 |
 | Eintritt Schaubergwerk / Führung Caisteal Nèill | 8 (Gästekarte 7, Kinder 4) / 4 (Gästekarte 3) | € | TB ST 10 |
 | Gäste mit Anreise per Bahn | rund ein Drittel (Advent fast die Hälfte), rund 100.000 | im Jahr | TB ST 9 |
 | Zuschauer Ring: große Serien / Rennen des Clubs / Besucher im Jahr | rund 45.000 / 8.000 / 400.000 | je Wochenende bzw. im Jahr | TB ST 8, GF ST-44 |
