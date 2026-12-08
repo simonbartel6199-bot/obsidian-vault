@@ -19104,6 +19104,20 @@
   "art": "prosa"
  },
  {
+  "name": "Leitung Nicolas Garnier",
+  "alter": 45,
+  "rolle": "Zuständig",
+  "text": "",
+  "band": "Themenband_Sehenswuerdigkeiten_und_Tourismus",
+  "abschnitt": "1 · Überblick",
+  "kopf": [
+   "Themenband Sehenswürdigkeiten und Tourismus *(Entwurf)*",
+   "1 · Überblick"
+  ],
+  "zeile": 19,
+  "art": "zelle"
+ },
+ {
   "name": "Morgane Gittins",
   "alter": 42,
   "rolle": "Vorsitz",

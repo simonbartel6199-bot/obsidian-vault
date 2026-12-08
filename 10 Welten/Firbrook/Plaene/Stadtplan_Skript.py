@@ -4288,10 +4288,10 @@ _halm = (almen > 0) & (hs >= 1950) & (hs <= 2200) & (_hd_ring >= 150) & (_hd_rin
 for p in _hverteilt(_halm, 8, 2500, score=_hneig): _hneu("Almhütte mit Stall", p, 18, 12)
 # 3 Kategorie III: Bergstation der Seilbahn, Passhöhen Ost und West
 _hb = np.array(BERG) + (np.array(PK[:2]) - np.array(BERG)) / np.hypot(*(np.array(PK[:2]) - np.array(BERG))) * 60
-_hneu("Berggasthaus an der Bergstation (Kategorie III)", _hb, 30, 20)
+_hneu("Berggasthaus an der Bergstation (Kategorie III), rund 16 Zimmer und 40 Betten", _hb, 30, 20)
 for _l, _z in ((PASS, pass_z), (PASS_W, pw_z)):
     _k = int(np.argmax(_z)); _t = _l[min(_k + 2, len(_l) - 1)] - _l[max(_k - 2, 0)]; _t = _t / np.hypot(*_t)
-    _hneu("Berggasthaus auf der Passhöhe (Kategorie III)", _l[_k] + np.array([-_t[1], _t[0]]) * 40, 30, 20)
+    _hneu("Berggasthaus auf der Passhöhe (Kategorie III), rund 16 Zimmer und 40 Betten", _l[_k] + np.array([-_t[1], _t[0]]) * 40, 30, 20)
 # 2 Kategorie II: am Ufer des Bergsees
 _bc = BERGSEE.mean(0); _hufer = BERGSEE[np.argmax(BERGSEE[:, 1])]       # Südufer
 _hneu("Hütte am Bergsee (Kategorie II)", _bc + (_hufer - _bc) * 1.25, 25, 15)

@@ -346,7 +346,7 @@ Bei Sturm steht die Bahn still; seit 1994 gilt das ohne Ausnahme.
 
 **Kostenloses Wochenende.** Samstags und sonntags von **7** bis **20** Uhr fahren alle Verbindungen innerhalb der Stadt kostenlos. Bahn und Busse über die Stadtgrenze hinaus, Seilbahn und Dampfzug sind ausgenommen.
 
-**Gästekarte.** Kur- und Hotelgäste fahren mit ihrer Gästekarte im ganzen Tal kostenlos. Die Kurtaxe, aus der das mitbezahlt wird, regelt die Verwaltung *(offen)*.
+**Gästekarte.** Kur- und Hotelgäste fahren mit ihrer Gästekarte im ganzen Tal kostenlos. Die Kurtaxe, aus der das mitbezahlt wird, beträgt 3,00 € je Nacht ab 16 Jahren (Themenband Sehenswürdigkeiten und Tourismus).
 
 **Seilbahn.**
 

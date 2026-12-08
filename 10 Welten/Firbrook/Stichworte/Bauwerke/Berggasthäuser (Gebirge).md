@@ -19,7 +19,7 @@ Baujahre 1932 (Berggasthaus Salzpass), 1936 (Pilgerhaus), 1938 (Berggasthaus Ede
 
 ## Stichworte
 - 1932–1938 · Die Gasthäuser: Mit dem Passbus und der Seilbahn kommen Gäste auf die Höhen.
-- Heute: ganzjährig bewirtschaftet, mit Zimmern und Sonnenterrasse.
+- Heute: ganzjährig bewirtschaftet, mit je rund 16 Zimmern und rund 40 Betten und Sonnenterrasse.
 - Umfang: 3 Berggasthäuser der Kategorie III, mit Seilbahn oder Passstraße erreichbar.
 - Grundriss und Maße: Grundfläche 30 × 20 m: ein Hauptbau mit zwei Geschossen und ausgebautem Dach, an der Rückseite ein eingeschossiger Flügel, an der Schauseite eine Veranda über die ganze Länge.
 - Wand: Geschälte Rundstämme aus Fichte, waagerecht gelegt, die Stammenden an den Ecken vorstehend, die Fugen mit hellem Kalkmörtel gefüllt; das Holz honigbraun, im Alter dunkler.

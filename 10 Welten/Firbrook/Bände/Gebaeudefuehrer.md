@@ -70,7 +70,7 @@
 
 **Geschichte**
 - **1590–1640 · Im Schatten des Rathauses:** Die reichen Kaufleute bauen mit dem Rathaus um die Wette. Die Witwe Ealasaid baut 1622 das höchste Haus am Platz, mit sieben Stufen am Giebel.
-- **Heute:** Läden, Gasthäuser und Kanzleien; Ealasaids Haus ist das Hotel am Markt.
+- **Heute:** Läden, Gasthäuser und Kanzleien; Ealasaids Haus ist das Hotel am Markt mit rund 26 Zimmern.
 
 **Umfang.** **7 Bürgerhäuser** am Bogen des Hauptplatzes, zwischen Rathaus, Bürgerbüro und Tourist-Information. Alle stehen giebelständig zum Platz, Wand an Wand, und bilden zusammen mit dem Rathaus die Kulisse gegenüber der Kathedrale.
 
@@ -4082,7 +4082,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 
 **Geschichte**
 - **1932–1938 · Die Gasthäuser:** Mit dem Passbus und der Seilbahn kommen Gäste auf die Höhen. Der Architekt Iain Ashby baut alle drei Häuser aus Rundholz auf Feldstein: das Berggasthaus Salzpass, das Pilgerhaus und zuletzt, zur Eröffnung der Seilbahn, das Berggasthaus Edelweißkopf.
-- **Heute:** ganzjährig bewirtschaftet, mit Zimmern und Sonnenterrasse.
+- **Heute:** ganzjährig bewirtschaftet, mit je rund 16 Zimmern und rund 40 Betten und Sonnenterrasse.
 
 **Umfang.** **3 Berggasthäuser der Kategorie III**, mit Seilbahn oder Passstraße erreichbar. Jedes ein großes Haus aus waagerecht gelegten Rundstämmen auf einem Sockel aus Feldstein, mit steilem Dach, vielen Gauben, einem mächtigen Kamin aus Naturstein und tiefen Veranden.
 
@@ -4365,7 +4365,7 @@ Stufe G: 5 · Stufe A: 15 · Stufe B: 14 · Stufe C: 12 · Stufe E: 19 · zusamm
 
 **Geschichte**
 - **1932–1938 · Mit der Rennstrecke:** Die Rennen bringen Gäste ins Dorf. Bürgermeisterin Malvina Ó Dubhghaill lässt Rathaus, Café und drei Lodges im Rustikalstil bauen.
-- **Heute:** drei Gasthäuser mit Frühstückspension, an Rennwochenenden ausgebucht.
+- **Heute:** drei Gasthäuser mit Frühstückspension, je rund 12 Zimmer im Obergeschoss und unter dem Dach, an Rennwochenenden ausgebucht.
 
 - **Umfang:** **drei** Häuser gleicher Bauart, je **25 × 18 m**, traufständig zur Hauptstraße.
 - **Form:** zwei Vollgeschosse und ein Dachgeschoss unter steilem Satteldach (**45°**); Traufe **7,5 m**, First **ca. 16,5 m**; zur Straße ein breiter Zwerchgiebel über dem Eingang, je Dachseite drei Giebelgauben.
@@ -4632,7 +4632,7 @@ Im Obergeschoss Erkerfenster mit drei Seiten, an Giebeln und Vordächern Laubsä
 
 **Geschichte**
 - **1880 · Das Hotel:** Die Wirtin Hattie Fenwick eröffnet es für Händler, Bergleute und die ersten Gäste über den Pass, mit Veranden zur Main Street und zum Miner's Lake.
-- **Heute:** Hotel mit Zimmern und Saloon-Bar, Treffpunkt der Siedlung.
+- **Heute:** Hotel mit rund 18 Zimmern in den beiden Obergeschossen und Saloon-Bar, Treffpunkt der Siedlung.
 
 - **Form:** **28 × 18 m**, drei Geschosse, Erdgeschoss **4,5 m**, Obergeschosse je **3,4 m**, flaches Satteldach **20°** mit dem First parallel zur Main Street, hinter einer Scheinfassade, die **ca. 3,5 m** über die Traufe reicht und den Giebel von **ca. 3,3 m** ganz verdeckt; Höhe bis zur Krone **ca. 15 m**.
 - **Wände:** Stülpschalung in Cremeweiß, Kanten, Gesimse und Fenster in Dunkelrot; die Scheinfassade mit Konsolgesims, einem Giebelaufsatz in der Mitte und dem Namen des Hotels in großen Goldlettern.

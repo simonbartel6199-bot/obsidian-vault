@@ -8,7 +8,7 @@
 
 **Gliederung:** nach Sachgebiet.
 
-**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes. **Abkürzungen der Fundstellen:** SB = Stadtband · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · FP Fw = Fuhrparkdokument Feuerwehr · TB NV = Themenband Nahverkehr · TB WuH = Themenband Wirtschaft und Handel · PB Fw = Personenband Feuerwehr · ZR = dieses Register (führt selbst).
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes. **Abkürzungen der Fundstellen:** SB = Stadtband · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · FP Fw = Fuhrparkdokument Feuerwehr · TB NV = Themenband Nahverkehr · TB WuH = Themenband Wirtschaft und Handel · TB ST = Themenband Sehenswürdigkeiten und Tourismus · PB Fw = Personenband Feuerwehr · ZR = dieses Register (führt selbst).
 
 *Eintragsregeln: `Leitfaden Register und Chroniken.md`, Abschnitt 2 · `Leitfaden Worldbuilding.md`, Abschnitt 6 und 7.*
 
@@ -93,7 +93,7 @@
 
 ### Einsätze im Jahr *(führt dieses Register)*
 
-Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt *(Gästezahlen offen)*.
+Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (rund 1 Mio. Übernachtungen und 1,5 Mio. Tagesgäste, TB ST 1).
 
 | Gegenstand | Wert | Einheit | Fundstelle |
 |---|---|---|---|
@@ -126,6 +126,13 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt *
 | Gewerbegebiet Isabeaustraße | rund 40 / rund 2.500 / rund 6 | Betriebe / Beschäftigte / ha | TB WuH 1, 8 |
 | Auspendler aus der Stadt | rund 2.600 | Personen | Gesellschaftsstruktur 1, SB 6 |
 | Saisonkräfte Advent / Winter / Sommer / Jahresmittel | rund 1.200 / 400 / 300 / 500 | Personen | TB WuH 12, Gesellschaftsstruktur 1 |
+| Gästebetten | rund 5.000 | Betten | TB ST 1 |
+| davon Hotels / Pensionen, Lodges, Gasthauszimmer / Gästehaus, Jugendherberge, Burg / Berggasthäuser / Ferienwohnungen und Privatzimmer | rund 1.535 / 305 / 112 / 120 / 2.930 | Betten | TB ST 1 |
+| Stellplätze Campingplatz am Ring | rund 600 | Stellplätze | TB ST 1 |
+| Übernachtungen | rund 1 Mio. | im Jahr | TB ST 1 |
+| Gäste (Ankünfte) | rund 290.000 | im Jahr | TB ST 1 |
+| Tagesgäste | rund 1,5 Mio. | im Jahr | TB ST 1 |
+| Gästebeitrag | 3,00 | € je Nacht ab 16 Jahren | TB ST 1, OB SV |
 | Einzelfahrt, 90 Minuten | 2,00 | € | TB NV 8 |
 | Tageskarte | 4,50 | € | TB NV 8 |
 | Monatskarte | 29 | € | TB NV 8 |

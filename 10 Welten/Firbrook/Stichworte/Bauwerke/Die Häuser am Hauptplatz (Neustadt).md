@@ -19,7 +19,7 @@ Baujahre 1590–1640 · Weserrenaissance und neoflämische Renaissance · Neusta
 
 ## Stichworte
 - 1590–1640 · Im Schatten des Rathauses: Die reichen Kaufleute bauen mit dem Rathaus um die Wette.
-- Heute: Läden, Gasthäuser und Kanzleien; Ealasaids Haus ist das Hotel am Markt.
+- Heute: Läden, Gasthäuser und Kanzleien; Ealasaids Haus ist das Hotel am Markt mit rund 26 Zimmern.
 - Umfang: 7 Bürgerhäuser am Bogen des Hauptplatzes, zwischen Rathaus, Bürgerbüro und Tourist-Information.
 - Verteilung der Stile: Zum Rathaus hin und am Westbogen Weserrenaissance, zur Südostecke und zur Diviciacosstraße hin neoflämische Renaissance, dazwischen wechseln beide Haus um Haus.
 - Gemeinsam: Jedes Haus hat im Erdgeschoss einen Laden oder ein Café hinter großen Bogenöffnungen in Steingewänden.

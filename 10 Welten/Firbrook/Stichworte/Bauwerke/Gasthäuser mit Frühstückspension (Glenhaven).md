@@ -20,7 +20,7 @@ Baujahre 1932–1938 · Lodges im Rustikalstil, Feldstein und Rundholz · Glenha
 
 ## Stichworte
 - 1932–1938 · Mit der Rennstrecke: Die Rennen bringen Gäste ins Dorf.
-- Heute: drei Gasthäuser mit Frühstückspension, an Rennwochenenden ausgebucht.
+- Heute: drei Gasthäuser mit Frühstückspension, je rund 12 Zimmer im Obergeschoss und unter dem Dach, an Rennwochenenden ausgebucht.
 - Umfang: drei Häuser gleicher Bauart, je 25 × 18 m, traufständig zur Hauptstraße.
 - Form: zwei Vollgeschosse und ein Dachgeschoss unter steilem Satteldach (45°); Traufe 7,5 m, First ca. 16,5 m; zur Straße ein breiter Zwerchgiebel über dem Eingang, je Dachseite drei Giebelgauben.
 - Wände: Erdgeschoss aus Feldstein, Obergeschoss aus waagerecht gelegten, honigbraun lasierten Rundstämmen mit vorstehenden Eckköpfen; Giebel mit senkrechter Bretterschalung und Zierschnitt.

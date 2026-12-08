@@ -20,7 +20,7 @@ Baujahr 1880 · Hotel der Bergbaustädte, Holzbau mit Scheinfassade und umlaufen
 
 ## Stichworte
 - 1880 · Das Hotel: Die Wirtin Hattie Fenwick eröffnet es für Händler, Bergleute und die ersten Gäste über den Pass, mit Veranden zur Main Street und zum Miner's Lake.
-- Heute: Hotel mit Zimmern und Saloon-Bar, Treffpunkt der Siedlung.
+- Heute: Hotel mit rund 18 Zimmern in den beiden Obergeschossen und Saloon-Bar, Treffpunkt der Siedlung.
 - Form: 28 × 18 m, drei Geschosse, Erdgeschoss 4,5 m, Obergeschosse je 3,4 m, flaches Satteldach 20° mit dem First parallel zur Main Street, hinter einer Scheinfassade, die ca. 3,5 m über die Traufe reicht und den Giebel von ca. 3,3 m ganz verdeckt; Höhe …
 - Wände: Stülpschalung in Cremeweiß, Kanten, Gesimse und Fenster in Dunkelrot; die Scheinfassade mit Konsolgesims, einem Giebelaufsatz in der Mitte und dem Namen des Hotels in großen Goldlettern.
 - Veranden: zur Main Street und zum See je eine Veranda über alle drei Geschosse auf schlanken Holzstützen, mit gedrechselten Geländern und Laubsägearbeiten an den Bügen; vom Seeufer aus ein Steg hinaus aufs Wasser.

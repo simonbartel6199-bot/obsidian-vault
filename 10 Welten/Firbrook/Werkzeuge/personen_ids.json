@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1277,
+ "naechste": 1278,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -12776,6 +12776,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Molkerei der Höfe, Genossenschaft der Höfe von Kessel und Vorland: Milch, Butter, Käse"
+  },
+  {
+   "id": "FB-P-01277",
+   "seit": "2026-12-08",
+   "name": "Leitung Nicolas Garnier",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Leitung Nicolas Garnier.md",
+   "geburtsjahr": 1981,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Zuständig"
   }
  ],
  "weltjahr": 2026,
