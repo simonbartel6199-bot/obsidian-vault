@@ -247,7 +247,7 @@ Was für die ganze Stadt und meist für das ganze Tal da ist. Gebäude im Gebäu
 | Standort Katastrophen- und Zivilschutz | östlich des Bauhofs | — | Kofi Lindqvist | Organisationsband Stadtverwaltung |
 | Krankenhaus | Klosterbrunn, am Kanal | ST-31 | im Band | Themenband Gesundheitsversorgung |
 | Medizinisches Versorgungszentrum, Pflegeheime | Kirchacker und Klosterbrunn | — | im Band | Themenband Gesundheitsversorgung |
-| Kurpark, Kuranlage, Kurhotel | Klosterbrunn | ST-58, ST-59, ST-60 | im Band | Themenband Sehenswürdigkeiten und Tourismus *(vorgemerkt)* |
+| Kurpark, Kuranlage, Kurhotel | Klosterbrunn | ST-58, ST-59, ST-60 | im Band | Themenband Sehenswürdigkeiten und Tourismus |
 
 ### Bildung und Kultur
 

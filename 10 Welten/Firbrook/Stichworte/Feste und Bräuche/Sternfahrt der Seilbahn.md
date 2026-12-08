@@ -23,6 +23,7 @@ Sternfahrt der Seilbahn: Kabinen mit Kerzenlicht und Stern, abends bis 21 Uhr
 - Am letzten Sternfahrtabend vor Weihnachten fährt nach Betriebsschluss eine Kabine mit allen Bergbahnern zur Mittelstation; dort gibt es Glühwein auf der Veranda, und die Saisonkräfte bekommen ihren Anstecker.
 - An den Abenden fährt die Sternfahrt: Die Kabinen sind innen nur von LED-Kerzen in Laternen beleuchtet, außen hängt an jeder ein Stern.
 - Im Advent fährt abends die Sternfahrt mit LED-Kerzen in den Kabinen.
+- Abends fährt die Seilbahn zur Sternfahrt hinauf.
 
 ## Verbunden mit
 - [[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]] · [[Firbrooker Verkehrsbetriebe]] · [[Yolanda Bergeron]]
@@ -39,3 +40,4 @@ Sternfahrt der Seilbahn: Kabinen mit Kerzenlicht und Stern, abends bis 21 Uhr
   - [[Themenband_Nahverkehr#6 · Die Seilbahn]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#7 · Bergbahnen und Gebirge]]
+  - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#14 · Ein Tag mit Gästen]]

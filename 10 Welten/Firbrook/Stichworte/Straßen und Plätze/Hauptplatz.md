@@ -100,6 +100,7 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#2 · Die Altstadt]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#4 · Die Kathedrale]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#12 · Tourist-Information und Führungen]]
+  - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#14 · Ein Tag mit Gästen]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#1 · Überblick]]
   - [[Themenband_Wirtschaft_und_Handel#2 · Neustadt]]

@@ -201,7 +201,7 @@ Die Verwaltung hat **14** Dienstwagen und **2** Lastenräder. Alle fahren elektr
 | **Carys Morgan** | 40 | 51 Jugendamt | jüngste Amtsleiterin, kam aus der Stadt draußen ins Tal und hat das Amt umgekrempelt |
 | **Dr. Sirona Antoniou** | 54 | 53 Gesundheitsamt, Amtsärztin | kommt jedes Quartal unangemeldet ins Wasserlabor der Stadtwerke und lässt sich von Hana Tanaka die Proben zeigen |
 | **Anouk Vermeulen** | 44 | 61 Stadtplanung | will die Stadt wachsen lassen, ohne dass man es sieht; Liebling der Denkmalpflege, Schrecken der Bauträger |
-| **Carwyn Price** | 55 | 63 Bauordnung und Denkmalschutz | streng nach Vorschrift, privat ein Sammler alter Ziegel und Türklinken |
+| **Carwyn Price** | 55 | 63 Bauordnung und Denkmalschutz; genehmigt Ferienwohnungen in der Altstadt nur in Häusern, in denen der Eigentümer selbst wohnt (Themenband Sehenswürdigkeiten und Tourismus, Kapitel 13) | streng nach Vorschrift, privat ein Sammler alter Ziegel und Türklinken |
 | **Julien Faure** | 42 | 65 Hochbau und Liegenschaften | kümmert sich um jedes städtische Haus wie um sein eigenes; ringt um Geld für die Kuppel der Stadtverwaltung |
 | **Leif Petersen** | 61 | 66 Tiefbau | kennt jede Brücke und jeden Durchlass im Tal; zählt die Jahre bis zur Rente und die Schlaglöcher bis dahin |
 | **Iona Gunn** | 38 | 67 Grünflächen und Friedhöfe | Gärtnerin aus Leidenschaft; verhandelt mit Kirchengemeinden und Kloster über jede Hecke |

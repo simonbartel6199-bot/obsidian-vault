@@ -106,6 +106,8 @@ Weihnachtsmarkt der Stadt
   - [[Themenband_Nahverkehr#Linie 1 an einem Adventsabend]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#8 · Der Ring]]
+  - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#13 · Was quer liegt]]
+  - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#14 · Ein Tag mit Gästen]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#12 · Was quer liegt]]
 - [[Viertelband_Altstadt]]

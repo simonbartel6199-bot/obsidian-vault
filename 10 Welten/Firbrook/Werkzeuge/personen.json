@@ -9876,7 +9876,7 @@
   "name": "Olivier Hay",
   "alter": 41,
   "rolle": "Polizeihauptkommissar, Einsatzplanung",
-  "text": "rechnet für Giles Coady aus, wie viele Kräfte das Derby der Pässe, der Weihnachtsmarkt und das Sonnenfeuer brauchen, und fordert beim Präsidium an, was das Tal nicht selbst hat. Kennt die Laufwege vom Stadion zum Bahnhof auf den Meter. Singt im Advent mit seinen Kindern die Lieder des Luciafests mit, obwohl er den Text nie ganz kann.",
+  "text": "rechnet für Giles Coady aus, wie viele Kräfte das Derby der Pässe, der Weihnachtsmarkt mit der Sperrung der Neustadt für Autos an den Adventswochenenden und das Sonnenfeuer brauchen, und fordert beim Präsidium an, was das Tal nicht selbst hat. Kennt die Laufwege vom Stadion zum Bahnhof auf den Meter. Singt im Advent mit seinen Kindern die Lieder des Luciafests mit, obwohl er den Text nie ganz kann.",
   "band": "Organisationsband_Polizei",
   "abschnitt": "Führungsgruppe",
   "kopf": [
@@ -11989,7 +11989,7 @@
  {
   "name": "Carwyn Price",
   "alter": 55,
-  "rolle": "63 Bauordnung und Denkmalschutz",
+  "rolle": "63 Bauordnung und Denkmalschutz; genehmigt Ferienwohnungen in der Altstadt nur in Häusern, in denen der Eigentümer selbst wohnt (Themenband Sehenswürdigkeiten und Tourismus, Kapitel 13)",
   "text": "streng nach Vorschrift, privat ein Sammler alter Ziegel und Türklinken",
   "band": "Organisationsband_Stadtverwaltung",
   "abschnitt": "6 · Personal",
@@ -19141,7 +19141,7 @@
   "band": "Themenband_Sehenswuerdigkeiten_und_Tourismus",
   "abschnitt": "1 · Überblick",
   "kopf": [
-   "Themenband Sehenswürdigkeiten und Tourismus *(Entwurf)*",
+   "Themenband Sehenswürdigkeiten und Tourismus",
    "1 · Überblick"
   ],
   "zeile": 19,
@@ -19155,7 +19155,7 @@
   "band": "Themenband_Sehenswuerdigkeiten_und_Tourismus",
   "abschnitt": "12 · Tourist-Information und Führungen",
   "kopf": [
-   "Themenband Sehenswürdigkeiten und Tourismus *(Entwurf)*",
+   "Themenband Sehenswürdigkeiten und Tourismus",
    "12 · Tourist-Information und Führungen"
   ],
   "zeile": 220,
@@ -19169,7 +19169,7 @@
   "band": "Themenband_Sehenswuerdigkeiten_und_Tourismus",
   "abschnitt": "12 · Tourist-Information und Führungen",
   "kopf": [
-   "Themenband Sehenswürdigkeiten und Tourismus *(Entwurf)*",
+   "Themenband Sehenswürdigkeiten und Tourismus",
    "12 · Tourist-Information und Führungen"
   ],
   "zeile": 225,

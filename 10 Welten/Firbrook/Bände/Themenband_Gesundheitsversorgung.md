@@ -266,7 +266,7 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 
 **Geschichte.** Das Spital der Nuala vor dem Untertor (GF ST-65) ist seit 1909 Stadtarchiv und Museum der Heilkunde; im Spitalsaal erzählt das Museum von Nuala, Mairi, Morven und Bronwen Ó Ceallaigh. Straßen in Klosterbrunn tragen die Namen derer, die das Tal gepflegt haben: Ó-Ceallaigh-Straße, MacPhailstraße, Mairistraße, Morvenstraße, Ogilvystraße.
 
-**Überschneidungen mit anderen Bänden.** Rettungsdienst, Bergwacht, Feuerwehr und Gesundheitsamt in ihren Bänden; die Pflegeschule im Themenband Bildung; die Kur auch im Themenband Sehenswürdigkeiten und Tourismus *(vorgemerkt)*; Gebäude im Gebäudeführer.
+**Überschneidungen mit anderen Bänden.** Rettungsdienst, Bergwacht, Feuerwehr und Gesundheitsamt in ihren Bänden; die Pflegeschule im Themenband Bildung; die Kur auch im Themenband Sehenswürdigkeiten und Tourismus; Gebäude im Gebäudeführer.
 
 ## 12 · Wenn man krank wird
 

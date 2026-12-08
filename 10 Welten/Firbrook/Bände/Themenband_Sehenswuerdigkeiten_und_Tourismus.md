@@ -1,4 +1,4 @@
-# Themenband Sehenswürdigkeiten und Tourismus *(Entwurf)*
+# Themenband Sehenswürdigkeiten und Tourismus
 
 **Zweck:** der Band über die Gäste im Tal und das, was sie sehen: die großen Sehenswürdigkeiten, Kur, Gebirge, Ring und Bahn, die Dörfer, Betten und Übernachtungen, Gästebeitrag und Gästekarte, Tourist-Information und Führungen. Hotels und Gasthäuser als Betriebe mit ihren Beschäftigten stehen im Themenband Wirtschaft und Handel, der Weihnachtsmarkt im Themenband Weihnachten und Advent.
 
@@ -223,3 +223,28 @@ Die meisten Betten stehen nicht in Hotels, sondern in Wohnungen und Zimmern der 
 Unter dem Säumer in der Giebelnische beginnen die meisten Besuche. Hinter der Laube liegen Prospekte, Wanderkarten und die Gästekarten, und im Advent steht die Schlange bis auf den Platz. Wer kein Zimmer mehr gefunden hat, kommt hierher, und Philippa Stewart hat meistens doch noch eines.
 
 **Renaud Konstantinou (51), Leiter der Tourist-Information** — Sohn eines Konditors aus der Altstadt; fing mit 16 als Laufbursche in der Kurverwaltung an und hat das Haus der Säumer seitdem nicht mehr verlassen. Sammelt alte Kurprospekte.
+
+---
+
+## 13 · Was quer liegt
+
+| Feld | Angabe |
+|---|---|
+| **Der Weihnachtsmarkt** | Amt 80 möchte ihn größer, die Altstadt lieber so, wie er ist; man einigt sich jedes Jahr neu im Rat |
+| **Zimmer und Wohnungen** | wenn im Advent jede zweite Wohnung in der Altstadt vermietet ist, wird es für junge Familien eng; die Stadt erlaubt Ferienwohnungen in der Altstadt nur in Häusern, in denen der Eigentümer selbst wohnt |
+| **Autos im Advent** | an den Adventswochenenden ist die Neustadt für Autos von Gästen gesperrt; man parkt am Ring und fährt mit der Linie E oder kommt mit der Bahn |
+| **Ruhe am Ring** | an Rennwochenenden ist es in Glenhaven laut; gefahren wird samstags und sonntags, Training freitags und bei manchen Serien schon donnerstags; sonntags ab 18 Uhr ist es wieder still |
+
+Die Stadt lebt mit ihren Gästen und nicht für sie. Darüber wird gestritten, aber meistens im Rat und am Stammtisch, und am Ende findet sich eine Regel, mit der alle leben können.
+
+---
+
+## 14 · Ein Tag mit Gästen
+
+*Ein Samstag im Advent.*
+
+Um sieben bringt der erste RE die ersten Tagesgäste unter die Kuppelhalle. In der Altstadt wird noch geräumt, und die Bäcker stellen die Stollen in die Fenster. Um neun schließt Renaud Konstantinou die Tür der Tourist-Information auf, und die Schlange steht schon am Brunnen. Um elf beginnt unter dem Säumer die Stadtführung. Am Untertor wartet Eugen Allard und weiß, dass er wieder nicht unter zwei Stunden bleiben wird.
+
+Mittags steigt der Rauch der 24 001 über dem Gleisfeld auf, und der Dampfzug fährt nach Neelville hinaus. Oben am Edelweißkopf stehen die Leute in der Sonne über dem Nebel. Im Kloster stehen sie an der Klosterstube nach Suppe an. Am Nachmittag gehen auf dem Hauptplatz die Lichter an. Im Kurpark fährt der Omnibus mit Decken und Laternen, und am Ring dreht sich die Markthalle des zweiten Weihnachtsmarkts in warmes Licht.
+
+Abends fährt die Seilbahn zur Sternfahrt hinauf. Im großen Saal des Kurhotels spielt das Orchester zum Ball. Und um elf fährt der letzte RE die Tagesgäste aus dem Tal, während die, die ein Zimmer gefunden haben, noch einmal über den Platz gehen.

@@ -37,5 +37,6 @@ Gipfel, mit der Bergstation der Seilbahn · Nordosten, ca. 2.767 m
   - [[Organisationsband_Bergwacht#Um 1170 bis 1811 · Das Hospiz]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#7 · Bergbahnen und Gebirge]]
+  - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#14 · Ein Tag mit Gästen]]
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#Von wo man alles überblickt]]

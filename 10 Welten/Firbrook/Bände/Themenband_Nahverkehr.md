@@ -94,7 +94,7 @@
 | **1** | Talstation der Seilbahn – Arena – Ategnatastraße – Untertor – Untertorstraße – Hauptplatz – Diviciacosstraße – Südtor – Herluinstraße – Bahnhof | **ca. 9,4 km** | GT8 |
 | **2** | Sveinssonstraße am Stadtrand (Wiekmarkt) – Schulzentrum – Westtor – Salzstraße – Hauptplatz – Pilgerstraße – Osttor – Senovirastraße – Stadion und Festwiese – Landstraße – Glenhaven | **ca. 7,7 km** | GT8 |
 | **3** | Ringlinie auf dem Aubry-Ring in beiden Richtungen, im Bahnhofsviertel über den Bahnhofsplatz | **ca. 11,1 km** | ET12 |
-| **E** | Bahnhof – Isabeaustraße – Betriebshof – Rennstrecke, nur zu Veranstaltungen; sonst Betriebsgleis | **ca. 4,5 km** | ET12 |
+| **E** | Bahnhof – Isabeaustraße – Betriebshof – Rennstrecke, nur zu Veranstaltungen und an den Adventswochenenden, wenn die Neustadt für Autos von Gästen gesperrt ist und man am Ring parkt (Themenband Sehenswürdigkeiten und Tourismus, Kapitel 13); sonst Betriebsgleis | **ca. 4,5 km** | ET12 |
 
 **Warum diese Wagen auf diesen Linien.** Die GT8 sind Zweirichtungswagen und wenden an den stumpfen Enden an der Seilbahn, am Bahnhof und in Glenhaven. Die ET12 sind Einrichtungswagen und fahren deshalb nur auf dem Aubry-Ring, wo nie gewendet wird, und auf der Linie E, die am Bahnhof und an der Rennstrecke in Schleifen endet; mit **38,5 m** und **118** Sitzplätzen nehmen sie die Menge nach einem Rennen am besten auf.
 

@@ -278,11 +278,12 @@ Mit einem Zehntel Reserve **rund 300** bei einem Rennen des Clubs; bei den groß
 
 ## 9 · Abläufe
 
-**Ein Renntag des Clubs.**
+**Ein Rennwochenende des Clubs.**
 
 | Zeit | Was |
 |---|---|
-| Freitag ab 14 Uhr | Technische Abnahme in der Abnahmehalle, Aufbau an den Posten |
+| Donnerstag | bei manchen großen Serien schon Training |
+| Freitag | Training; ab 14 Uhr Technische Abnahme in der Abnahmehalle, Aufbau an den Posten |
 | Samstag 6:30 | Penney gibt in der Abnahmehalle Flaggen und Funkgeräte aus |
 | 7:15 | Besprechung der Abschnittsleiter und Postenleiter im Turm |
 | 7:30 | Kehrmaschine und Streckenfahrzeuge fahren die Runde ab |
@@ -291,6 +292,7 @@ Mit einem Zehntel Reserve **rund 300** bei einem Rennen des Clubs; bei den groß
 | 8:30 | Freies Training, danach Qualifying |
 | ab 13 Uhr | Rennen |
 | nach dem letzten Rennen | Siegerehrung auf dem Balkon des Turms, Abbau an den Posten |
+| Sonntag | zweiter Renntag; ab 18 Uhr ist Ruhe an der Strecke |
 | Sonntagabend | Eintopf im Clubhaus für die Streckenposten |
 
 **Nach Anlass.**

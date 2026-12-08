@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-55 Jahre · Denkmal und Kulturgut · 63 Bauordnung und Denkmalschutz · Stadtverwaltung Firbrook
+55 Jahre · Denkmal und Kulturgut · 63 Bauordnung und Denkmalschutz · 63 Bauordnung und Denkmalschutz · genehmigt Ferienwohnungen in der Altstadt nur in Häusern, in denen der Eigentümer selbst wohnt (Themenband Sehenswürdigkeiten und Tourismus, Kapitel 13) · Stadtverwaltung Firbrook
 
 ## Stichworte
 - Leitung Amt 63 Bauordnung und Denkmalschutz

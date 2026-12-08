@@ -18,12 +18,12 @@ tags: [firbrook, stichwort, person, entwurf]
 41 Jahre · Polizeihauptkommissar, Einsatzplanung · Polizeiinspektion
 
 ## Stichworte
-- rechnet für Giles Coady aus, wie viele Kräfte das Derby der Pässe, der Weihnachtsmarkt und das Sonnenfeuer brauchen, und fordert beim Präsidium an, was das Tal nicht selbst hat
+- rechnet für Giles Coady aus, wie viele Kräfte das Derby der Pässe, der Weihnachtsmarkt mit der Sperrung der Neustadt für Autos an den Adventswochenenden und das Sonnenfeuer brauchen, und fordert beim Präsidium an, was das Tal nicht selbst hat
 - Kennt die Laufwege vom Stadion zum Bahnhof auf den Meter
 - Singt im Advent mit seinen Kindern die Lieder des Luciafests mit, obwohl er den Text nie ganz kann
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Giles Coady]] · [[Derby der Pässe]] · [[Sonnenfeuer]]
+- [[Polizeiinspektion]] · [[Giles Coady]] · [[Derby der Pässe]] · [[Neustadt]] · [[Sonnenfeuer]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Führungsgruppe]]
