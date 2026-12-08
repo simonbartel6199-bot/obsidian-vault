@@ -382,7 +382,7 @@ Bei vielen Verletzten löst die Leitstelle die Alarmstufe **MANV** aus: alle fre
 
 **Winter und Pässe.** Bei Schnee fahren alle Fahrzeuge mit Winterreifen und haben Schneeketten an Bord; auf jedem RTW liegt eine Schaufel. Ist eine Passstraße gesperrt oder kaum befahrbar, fährt der **KTW 4×4** oder es fliegt der RTH.
 
-**Rennstrecke.** An Renntagen stehen zusätzlich zum Regeldienst ein RTW und ein NEF an der Strecke; der RTH ist vorab informiert. Die Schnelleinsatzgruppen stellen den **Sanitätsdienst** an der Strecke und im Fahrerlager. Unfälle auf der Strecke versorgt zuerst das **Medical Car** des Veranstalters, dann übernimmt der Rettungsdienst.
+**Rennstrecke.** An Renntagen stehen zusätzlich zum Regeldienst ein RTW und ein NEF an der Strecke; der RTH ist vorab informiert. Bei Trackdays steht ein RTW an der Strecke *(Entwurf)*. Die Schnelleinsatzgruppen stellen den **Sanitätsdienst** an der Strecke und im Fahrerlager. Unfälle auf der Strecke versorgt zuerst das **Medical Car** der Glenhaven Ring GmbH *(Entwurf)*, dann übernimmt der Rettungsdienst.
 
 **Berge, Almen und Seilbahn.** Im Gelände abseits der Straße rettet die **Bergwacht** und übergibt die Patienten am nächsten mit dem Fahrzeug erreichbaren Punkt an den Rettungsdienst; wo es eilt oder kein Weg hinführt, holt der RTH sie mit der Winde. Steht die Seilbahn still, bergen Bergwacht und Feuerwehr die Fahrgäste; der Rettungsdienst versorgt sie an Tal- und Mittelstation.
 

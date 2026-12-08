@@ -20,7 +20,7 @@
 | **Zuständigkeitsgebiet** | die Anlage mit rund **2,5 km²**: Runde von **5,8 km**, Boxen, Fahrerlager, Tribünen, Hotel, Clubhaus, Eisbahn, Camping und Parken; zum Teil in der Gemarkung von Glenhaven |
 | **Standorte** | Verwaltung im Obergeschoss des Hotelsockels; Clubhaus; Rennleitung im Zielturm; Streckenwerkstatt im Lager W; alle im Bauwerksbuch Rennstrecke und im Gebäudeführer ST-44 (Kapitel 4) |
 | **Personal** | rund **110** Festangestellte (Strecke und Technik rund 35, Veranstaltungen und Verkauf rund 15, Verwaltung rund 10, Hotel rund 45, Clubhaus rund 10); an Renntagen **250 bis 400** Sportwarte und Streckenposten des Clubs, bei den großen Läufen Kräfte von außerhalb dazu (Kapitel 3 und 6) |
-| **Fahrzeuge** | rund **20**: Safety Car, Medical Car, Bergefahrzeuge, Kehrmaschine, Eisbearbeitung, Kleinfahrzeuge (Kapitel 5) |
+| **Fahrzeuge** | **21**: Safety Car, Medical Car, Bergefahrzeuge, Kehrmaschine, Eisbearbeitung, Raupe, Kleinfahrzeuge (Kapitel 5) |
 | **Gründung** | Strecke in den 1930er-Jahren durch den Club (Jahr *(offen)*); Gesellschaft **1971** mit dem Vergleich zwischen Stadt, Club und Dorf |
 | **Leitung** | Geschäftsführerin **Jenna Maddox** (49); **Vito McGrath** (51), Rennleiter bei den Rennen des Clubs (Formelserie, Tourenwagen, Cuprennen, historische Rennen, Eis- und Schneerennen); die großen Serien bringen ihre eigene Rennleitung mit, McGrath ist dann Streckenverantwortlicher im Turm; Buchhaltung **Aisling Lapointe** (49); Koordination der Streckenposten **Kendra Penney** (33) |
 
@@ -161,14 +161,15 @@ Mit einem Zehntel Reserve **rund 300** bei einem Rennen des Clubs; bei den groß
 | **Unimog 1 und 2** | Mercedes-Benz Unimog | 2010, 2017 | 1 | Schnee, Mähen der Grünstreifen, Kies nachfüllen | im Winter Schneepflug und Walze für die festgewalzte Schneedecke, im Sommer Mähwerk und Kiesmulde |
 | **Eisbahn** | Kompakttraktor mit Eishobel und Sprengtank | 2016 | 1 | Natureis der Eisbahn | Hobel, Wassertank, Schneefräse vorn |
 | **Transporter 1 und 2** | VW Crafter | 2020, 2022 | 2 | Material, Flaggen und Funk zu den Posten | Flaggensätze, Funkgeräte, Feuerlöscher zum Tausch, Werkzeug |
+| **Raupe** | PistenBully 100 mit Seilwinde, gebraucht von den Bergbahnen | 2008 | 1 | Bergung bei Schneerennen auf der Bergauf-Geraden | Seilwinde, Bergeschlitten, Gurte |
 
-**Summe: 20 Fahrzeuge.** Dazu die beiden Bergungsfahrzeuge von 1972 am Tor, restauriert und zugelassen; beim historischen Rennen fahren sie vorneweg. An Renntagen kommen **2 Abschleppwagen** und **3 Kranwagen** von Abschleppbetrieben aus dem Tal mit Fahrern dazu, damit alle fünf Bergestationen besetzt sind.
+**Summe: 21 Fahrzeuge.** Dazu die beiden Bergungsfahrzeuge von 1972 am Tor, restauriert und zugelassen; beim historischen Rennen fahren sie vorneweg. An Renntagen kommen **2 Abschleppwagen** und **3 Kranwagen** von Abschleppbetrieben aus dem Tal mit Fahrern dazu, damit alle fünf Bergestationen besetzt sind.
 
 **Die großen Serien** wie IMSA, IGTC, GTWC und andere dieser Größe bringen ihre eigenen Safety Cars und Medical Cars mit; die Wagen der Gesellschaft stehen dann als Ersatz in der Box.
 
 **Geräte an der Strecke.** Lichtpaneele nach FIA an allen 18 Posten, Zeitnahme mit Schleifen im Asphalt, Startbrücke mit LED-Anzeige, Funk aller Posten zur Rennleitung; an jedem Posten zwei Feuerlöscher und ein Flaggensatz.
 
-**Belegung.** Im Lager W: Werkstatt mit Bergungs- und Kranwagen; Halle vorn Strecke 1 bis 5, Transporter und Kehrmaschine; Halle hinten Unimogs und das Gerät der Eisbahn. Safety Cars und Medical Car stehen in **Box 12**, gleich neben dem Zielturm, damit sie in die Boxengasse kommen, ohne über die Strecke zu fahren.
+**Belegung.** Im Lager W: Werkstatt mit Bergungs- und Kranwagen; Halle vorn Strecke 1 bis 5, Transporter und Kehrmaschine; Halle hinten Unimogs, Raupe und das Gerät der Eisbahn. Safety Cars und Medical Car stehen in **Box 12**, gleich neben dem Zielturm, damit sie in die Boxengasse kommen, ohne über die Strecke zu fahren.
 
 **Warum diese Ausstattung.** Eine Runde von 5,8 km mit fünf Bergestationen muss in jedem Abschnitt schnell frei werden: daher eigene Bergung, Kräne und fünf Streckenfahrzeuge, eines je Station. Der Winter mit Schneerennen auf festgewalzter Decke und einer Natureisbahn braucht eigenes Gerät. Für die Rennen des Clubs genügen die zwei Safety Cars der Gesellschaft; was die großen Serien verlangen, bringen sie selbst.
 
@@ -272,3 +273,59 @@ Mit einem Zehntel Reserve **rund 300** bei einem Rennen des Clubs; bei den groß
 **Ferienjobs.** Ab 16 am Weihnachtsmarkt, beim Festival, auf der Eisbahn und an der Kasse. Viele Streckenposten von heute haben so angefangen.
 
 **Der Übergang.** Aus Anwärtern werden Sportwarte, aus Sportwarten Postenleiter. Wer das Ehrenamt mit einem Beruf verbinden will, findet ihn oft am Ring: Drei der fünf Streckenfahrer haben als Streckenposten angefangen. Knapp sind Abschnittsleiter, die jedes Rennen stehen und ihren Abschnitt über Jahre kennen müssen; deshalb nimmt jeder Abschnittsleiter einen Postenleiter mit, der ihn später vertreten soll.
+
+---
+
+## 9 · Abläufe
+
+**Ein Renntag des Clubs.**
+
+| Zeit | Was |
+|---|---|
+| Freitag ab 14 Uhr | Technische Abnahme in der Abnahmehalle, Aufbau an den Posten |
+| Samstag 6:30 | Penney gibt in der Abnahmehalle Flaggen und Funkgeräte aus |
+| 7:15 | Besprechung der Abschnittsleiter und Postenleiter im Turm |
+| 7:30 | Kehrmaschine und Streckenfahrzeuge fahren die Runde ab |
+| 7:45 | Safety Car fährt die Kontrollrunde, die Posten melden „klar“ |
+| 8:00 | Fahrerbesprechung im Erdgeschoss des Turms |
+| 8:30 | Freies Training, danach Qualifying |
+| ab 13 Uhr | Rennen |
+| nach dem letzten Rennen | Siegerehrung auf dem Balkon des Turms, Abbau an den Posten |
+| Sonntagabend | Eintopf im Clubhaus für die Streckenposten |
+
+**Nach Anlass.**
+
+| Anlass | Wer handelt | Reihenfolge |
+|---|---|---|
+| **Liegengebliebener Wagen** | Posten, Bergestation | gelbe Flagge am Posten davor; Bergung auf Anweisung der Rennleitung; Strecke frei, grüne Flagge |
+| **Unfall mit Verletzten** | Posten, Rennleitung, Medical Car, RTW und NEF | doppelt gelb; Rennleitung schickt das Safety Car oder unterbricht mit Rot; Medical Car fährt hinaus, RTW folgt; bei Schwerverletzten fordert der Notarzt den RTH an, Landung am Hubschrauberlandeplatz |
+| **Brand am Fahrzeug** | Posten, Brandsicherheitswache der Feuerwehr | Posten löscht mit den Handfeuerlöschern, die Brandsicherheitswache rückt nach; bei Hochvoltfahrzeugen nur die Wache, die Posten halten Abstand |
+| **Öl auf der Strecke** | Posten, Strecke 1–5 | gelb-rot gestreifte Flagge; Streckenfahrzeug streut Ölbinder; Kehrmaschine in der Pause |
+| **Großes Rennen einer Serie** | Rennleitung der Serie, Mannschaft des Clubs, Gesellschaft | die Serie führt; McGrath als Streckenverantwortlicher im Turm; Posten mit sechs besetzt; Polizei regelt die Zufahrt |
+| **Gewitter** | Rennleitung, Veranstaltungen | Rennen unterbrechen; Tribünen und Camping über Lautsprecher räumen lassen; die Posten bleiben in den Hütten |
+| **Trackday** | Strecke und Technik | ein Safety Car, zwei Bergestationen und vier Posten besetzt; ein RTW des Rettungsdienstes an der Strecke |
+| **Schneerennen** | Strecke und Technik, Club | Unimogs walzen nachts die Decke; Posten mit Heizung; Bergung mit der Raupe nur auf der Bergauf-Geraden |
+| **Eisbahn** | Strecke und Technik | Eis morgens hobeln und sprengen; Eislaufen für alle am Nachmittag, Eisrennen am Wochenende |
+| **Weihnachtsmarkt** | Veranstaltungen und Verkauf | Abnahme durch Feuerwehr und Amt 32 am Tag davor; täglich Kasse, Ordner und Reinigung |
+| **Nachts und am Wochenende** | Rufbereitschaft | Alarm über das Telefon des Hotels; die Rufbereitschaft holt Lachance, wenn etwas an der Strecke ist, MacLean, wenn es im Hotel ist |
+
+**Wer entscheidet.** Bei den Rennen des Clubs McGrath über Rot und Abbruch, bei den großen Serien deren Rennleitung; über die Öffnung der Strecke an anderen Tagen Lachance; über Absagen wegen Wetter Maddox und Evans zusammen.
+
+**Die Flaggen.** Am Ring gelten die Flaggen nach den Regeln der FIA. Jede wirkt ab dem Posten, an dem sie gezeigt wird.
+
+| Flagge | Gezeigt | Bedeutung |
+|---|---|---|
+| **Gelb** | geschwenkt | Gefahr neben oder auf der Strecke: langsamer fahren, nicht überholen, bereit sein, die Richtung zu ändern |
+| **Doppelt Gelb** | zwei geschwenkt | Strecke ganz oder teilweise blockiert: langsamer fahren, nicht überholen, bereit sein anzuhalten |
+| **Grün** | geschwenkt | Gefahr vorbei, freie Fahrt; zu Beginn von Training und Qualifying |
+| **Rot** | geschwenkt, an allen Posten | Abbruch oder Unterbrechung: langsam in die Box |
+| **Gelb-rot gestreift** | gehalten | rutschige Strecke durch Öl, Wasser oder Kies |
+| **Blau** | geschwenkt | ein schnellerer Wagen kommt; überholen lassen |
+| **Weiß** | geschwenkt | langsames Fahrzeug auf der Strecke, oft Bergung oder Medical Car |
+| **Schwarz** mit Startnummer | an Start und Ziel | der Fahrer muss in die Box und zur Rennleitung |
+| **Schwarz mit orangem Kreis** und Startnummer | an Start und Ziel | technischer Schaden: sofort in die Box |
+| **Schwarz-weiß geteilt** mit Startnummer | an Start und Ziel | Verwarnung wegen unsportlichen Verhaltens |
+| **Schwarz-weiß kariert** | an Start und Ziel | Ende von Training oder Rennen |
+| **SC-Tafel** mit gelber Flagge | an allen Posten | das Safety Car ist auf der Strecke, nicht überholen |
+
+An allen 18 Posten zeigen die Lichtpaneele dieselben Signale; die Flaggen bleiben trotzdem an jedem Posten, falls ein Paneel ausfällt.
