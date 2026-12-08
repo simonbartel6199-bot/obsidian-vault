@@ -272,9 +272,9 @@ Berg und Tin teilen sich die Zeitungen. Hadley isst bei Ferguson, Greenwood sitz
 
 **Aodhán Clément (52), Geschäftsführer von Antenne Firwater** — kam 1996 als Volontär zum Sender und kaufte 2010 die Mehrheit der GmbH. Spricht die Werbespots der Geschäfte aus dem Tal bis heute selbst; wer ihn im Laden trifft, hört die Stimme aus dem Radio und kauft trotzdem. Moderiert sonntags den Frühschoppen.
 
-**Uri Correia (35), Moderator der Morgensendung** — war Bäcker, bevor er zum Radio kam, und steht deshalb um vier ohne Wecker auf. Bringt jeden Freitag Brötchen ins Studio und sagt nie, aus welcher Bäckerei, damit keine beleidigt ist.
+**Ewan Gendron (35), Moderator der Morgensendung** — war Bäcker, bevor er zum Radio kam, und steht deshalb um vier ohne Wecker auf. Bringt jeden Freitag Brötchen ins Studio und sagt nie, aus welcher Bäckerei, damit keine beleidigt ist.
 
-**Wenna Fisher (47), Moderatorin am Vormittag** — führt die Tauschbörse seit fünfzehn Jahren und weiß noch, wer 2014 den Kachelofen genommen hat. Vermittelt nebenbei Ehen, sagt sie; nachgewiesen ist eine.
+**Wenna Robichaud (47), Moderatorin am Vormittag** — führt die Tauschbörse seit fünfzehn Jahren und weiß noch, wer 2014 den Kachelofen genommen hat. Vermittelt nebenbei Ehen, sagt sie; nachgewiesen ist eine.
 
 **Nye Smith (66), Moderator am Mittag** — dienstältester Sprecher, seit 1989 dabei. Hat nie ein Gasthaus schlecht gemacht und isst das Tagesgericht hinterher wirklich.
 
@@ -284,7 +284,7 @@ Berg und Tin teilen sich die Zeitungen. Hadley isst bei Ferguson, Greenwood sitz
 
 **Ceridwen Siegfried (62), Moderatorin am Abend** — moderiert Abendlicht mit Musik aus dem Tal. Hat mit fünfzig an der Volkshochschule bei Marc Cook Gälisch gelernt und spricht einmal die Woche eine Stunde auf Gälisch, die einzige Sendung im Tal in dieser Sprache.
 
-**Valentin Nkosi (28), Reporter vom Spielfeldrand und Stimme des Vorprogramms im Stadion** — hat als Kind beim Torwandschießen im Stadion nie getroffen und lässt jetzt andere schießen. Seine Stimme ist bei Heimspielen lauter als die Fankurve, behauptet zumindest die Kurve.
+**Gwion Lessard (28), Reporter vom Spielfeldrand und Stimme des Vorprogramms im Stadion** — hat als Kind beim Torwandschießen im Stadion nie getroffen und lässt jetzt andere schießen. Seine Stimme ist bei Heimspielen lauter als die Fankurve, behauptet zumindest die Kurve.
 
 **Amos Rezaei (39), Kommentator Fußball** — spielte in der Jugend Eishockey, bis ihm mit neunzehn das Knie kaputtging. Führt die Statistik seit 2008 in Heften aus Papier.
 

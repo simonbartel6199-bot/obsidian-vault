@@ -1,27 +1,27 @@
 ---
 typ: person
 dokumentart: abgeleitet
-id: FB-P-01294
+id: FB-P-01300
 welt: "[[Firbrook]]"
-aliases: ["FB-P-01294"]
-alter: 35
+aliases: ["FB-P-01300"]
+alter: 28
 viertel: ["[[Gartenfeld]]"]
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kultur_und_Medien", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
-# Uri Correia
+# Gwion Lessard
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-35 Jahre · Moderator der Morgensendung · Herluinstraße und Bahnhofsviertel · Gartenfeld
+28 Jahre · Reporter vom Spielfeldrand und Stimme des Vorprogramms im Stadion · Herluinstraße und Bahnhofsviertel · Gartenfeld
 
 ## Stichworte
-- war Bäcker, bevor er zum Radio kam, und steht deshalb um vier ohne Wecker auf
-- Bringt jeden Freitag Brötchen ins Studio und sagt nie, aus welcher Bäckerei, damit keine beleidigt ist
-- war Bäcker, bevor er zum Radio kam, und steht deshalb um vier ohne Wecker auf
-- Bringt jeden Freitag Brötchen ins Studio und sagt nie, aus welcher Bäckerei, damit keine beleidigt ist
+- hat als Kind beim Torwandschießen im Stadion nie getroffen und lässt jetzt andere schießen
+- Seine Stimme ist bei Heimspielen lauter als die Fankurve, behauptet zumindest die Kurve
+- hat als Kind beim Torwandschießen im Stadion nie getroffen und lässt jetzt andere schießen
+- Seine Stimme ist bei Heimspielen lauter als die Fankurve, behauptet zumindest die Kurve
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Herluinstraße]]

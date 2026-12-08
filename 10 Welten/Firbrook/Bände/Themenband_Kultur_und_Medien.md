@@ -241,8 +241,8 @@ Das Radio läuft in den Werkstätten, in den Küchen der Gasthäuser, in den Bus
 
 | Zeit | Sendung | Moderation | Was drin ist |
 |---|---|---|---|
-| **5–9 Uhr** | **Firwater am Morgen** | **Tamsin Penrose** (29) und **Uri Correia** (35) | um halb sieben Pass- und Straßenlage; die Blitzer, von denen es im Tal genau zwei gibt und die von den Hörern täglich gemeldet werden; Geburtstagsgrüße, vorgelesen mit Alter, ob es den Leuten passt oder nicht; „Das verbotene Wort“: Wer anruft, wenn einer der beiden „Schnee“ sagt, gewinnt, und im Winter fällt das Wort meist vor sechs |
-| **9–12 Uhr** | **Der Vormittag** | **Wenna Fisher** (47) | Wunschhits; „Die Tauschbörse“, in der Hörer am Telefon anbieten, was sie loswerden wollen, vom Kinderwagen bis zur halben Kuh; Fundsachen aus dem Bürgerbüro, jeden Tag ein verlorener Handschuh |
+| **5–9 Uhr** | **Firwater am Morgen** | **Tamsin Penrose** (29) und **Ewan Gendron** (35) | um halb sieben Pass- und Straßenlage; die Blitzer, von denen es im Tal genau zwei gibt und die von den Hörern täglich gemeldet werden; Geburtstagsgrüße, vorgelesen mit Alter, ob es den Leuten passt oder nicht; „Das verbotene Wort“: Wer anruft, wenn einer der beiden „Schnee“ sagt, gewinnt, und im Winter fällt das Wort meist vor sechs |
+| **9–12 Uhr** | **Der Vormittag** | **Wenna Robichaud** (47) | Wunschhits; „Die Tauschbörse“, in der Hörer am Telefon anbieten, was sie loswerden wollen, vom Kinderwagen bis zur halben Kuh; Fundsachen aus dem Bürgerbüro, jeden Tag ein verlorener Handschuh |
 | **12–14 Uhr** | **Mittag im Tal** | **Nye Smith** (66) | Gast im Studio, die Termine des Tages; „Was gibt's heute?“: Nye ruft jeden Tag ein Gasthaus an und lässt sich das Tagesgericht beschreiben, bis den Hörern der Magen knurrt |
 | **14–16 Uhr** | **Der Nachmittag** | **Lenja Donner** (25) | Hörer am Telefon zur Frage des Tages; Beiträge von den Vereinen; im Advent die Aufnahmen für den Adventskalender |
 | **16–18 Uhr** | **Feierabend** | **Lucy Seefried** (31) | die Heimfahrt mit Verkehr, wobei der Stau meistens ein Traktor auf der Bundesstraße ist; Tipps für den Abend, Kino und Konzerte |
@@ -254,15 +254,15 @@ Das Radio läuft in den Werkstätten, in den Küchen der Gasthäuser, in den Bus
 
 | Anlass | Besetzung | Ablauf |
 |---|---|---|
-| **Heimspiele von Firbrook Athletic** im Stadion | vom Spielfeldrand **Valentin Nkosi** (28); auf der Tribüne **Amos Rezaei** (39) und **Naama Rosenberg** (42), oft mit einem verletzten oder gesperrten Spieler | Valentin macht im Stadion auch Vor- und Pausenprogramm über die Lautsprecher, mit Torwandschießen und Geburtstagen auf der Tribüne; Radio und Stadion hören dasselbe |
+| **Heimspiele von Firbrook Athletic** im Stadion | vom Spielfeldrand **Gwion Lessard** (28); auf der Tribüne **Amos Rezaei** (39) und **Naama Rosenberg** (42), oft mit einem verletzten oder gesperrten Spieler | Gwion macht im Stadion auch Vor- und Pausenprogramm über die Lautsprecher, mit Torwandschießen und Geburtstagen auf der Tribüne; Radio und Stadion hören dasselbe |
 | **Heimspiele der Frauen von Firbrook HK** in der Arena | eigene Crew: vom Spielfeldrand **Sina Ellis** (23); auf der Tribüne **Muireann Lafrance** (25) und **Seren Comeau** (22), oft mit einer verletzten oder gesperrten Spielerin | wie beim Fußball |
 | **Beide Spiele zur gleichen Zeit** | Fußball im Radio, Handball als Stream im Netz | der Fußball geht vor |
 
 **Aodhán Clément (52), Geschäftsführer von Antenne Firwater** — kam 1996 als Volontär zum Sender und kaufte 2010 die Mehrheit der GmbH. Spricht die Werbespots der Geschäfte aus dem Tal bis heute selbst; wer ihn im Laden trifft, hört die Stimme aus dem Radio und kauft trotzdem. Moderiert sonntags den Frühschoppen.
 
-**Uri Correia (35), Moderator der Morgensendung** — war Bäcker, bevor er zum Radio kam, und steht deshalb um vier ohne Wecker auf. Bringt jeden Freitag Brötchen ins Studio und sagt nie, aus welcher Bäckerei, damit keine beleidigt ist.
+**Ewan Gendron (35), Moderator der Morgensendung** — war Bäcker, bevor er zum Radio kam, und steht deshalb um vier ohne Wecker auf. Bringt jeden Freitag Brötchen ins Studio und sagt nie, aus welcher Bäckerei, damit keine beleidigt ist.
 
-**Wenna Fisher (47), Moderatorin am Vormittag** — führt die Tauschbörse seit fünfzehn Jahren und weiß noch, wer 2014 den Kachelofen genommen hat. Vermittelt nebenbei Ehen, sagt sie; nachgewiesen ist eine.
+**Wenna Robichaud (47), Moderatorin am Vormittag** — führt die Tauschbörse seit fünfzehn Jahren und weiß noch, wer 2014 den Kachelofen genommen hat. Vermittelt nebenbei Ehen, sagt sie; nachgewiesen ist eine.
 
 **Nye Smith (66), Moderator am Mittag** — dienstältester Sprecher, seit 1989 dabei. Hat nie ein Gasthaus schlecht gemacht und isst das Tagesgericht hinterher wirklich.
 
@@ -272,7 +272,7 @@ Das Radio läuft in den Werkstätten, in den Küchen der Gasthäuser, in den Bus
 
 **Ceridwen Siegfried (62), Moderatorin am Abend** — moderiert Abendlicht mit Musik aus dem Tal. Hat mit fünfzig an der Volkshochschule bei Marc Cook Gälisch gelernt und spricht einmal die Woche eine Stunde auf Gälisch, die einzige Sendung im Tal in dieser Sprache.
 
-**Valentin Nkosi (28), Reporter vom Spielfeldrand und Stimme des Vorprogramms im Stadion** — hat als Kind beim Torwandschießen im Stadion nie getroffen und lässt jetzt andere schießen. Seine Stimme ist bei Heimspielen lauter als die Fankurve, behauptet zumindest die Kurve.
+**Gwion Lessard (28), Reporter vom Spielfeldrand und Stimme des Vorprogramms im Stadion** — hat als Kind beim Torwandschießen im Stadion nie getroffen und lässt jetzt andere schießen. Seine Stimme ist bei Heimspielen lauter als die Fankurve, behauptet zumindest die Kurve.
 
 **Amos Rezaei (39), Kommentator Fußball** — spielte in der Jugend Eishockey, bis ihm mit neunzehn das Knie kaputtging. Führt die Statistik seit 2008 in Heften aus Papier.
 
