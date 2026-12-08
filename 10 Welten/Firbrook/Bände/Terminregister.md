@@ -380,3 +380,10 @@
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
 |---|---|---|---|---|---|---|
 | Die Dankesfeier | November | *(offen)* | *(offen)* | Organisationsband Rennstrecke 11 | Zeitangabe · Fest | / Die Dankesfeier / im November / Der Club ehrt im Saal des Clubhauses die Posten für 10, 25 und 40 Jahre. / |
+
+### Aus Themenband Wirtschaft und Handel · 2026-12-08
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Pflanzenmarkt im Hof | im Frühjahr; im Winter | *(offen)* | *(offen)* | Themenband Wirtschaft und Handel 4 | Zeitangabe · Markt | In der Bunten Reihe. Die Gärtnerei Blanchard (Theresa Blanchard, 33, vierte Generation) zieht die Kränze für den Advent und hält im Frühjahr Pflanzenmarkt im Hof; die Radwerkstatt … |
+| Markt Lemieux | *(offen)* | *(offen)* | *(offen)* | Themenband Wirtschaft und Handel 3 | Name · Markt | An der Herluinstraße steht der Markt Lemieux mit Käse und Wurst aus dem Tal, in zweiter Generation; an der Thibodeaustraße liefert der Frischemarkt Yılmaz mit dem Lastenrad bis ins… |
