@@ -21,10 +21,10 @@ Einzelhof im Südwesten jenseits der Firwater, Weidehof
 - Grant holt sein Fleisch vom MacPherson-Hof, Hinrichs ihr Mehl vom Munro-Hof.
 - Marga Rine (39), Feinkost am Kai — verkauft Butter vom MacPherson-Hof, Öle, Käse und Eingelegtes in einem Laden im Souterrain.
 - Der MacPherson-Hof.
-- Metzgerei Boysen; Gunnar Boysen, 72, steht noch jeden Samstag hinter der Theke, unter der Woche sein Sohn; Weidefleisch vom MacPherson-Hof und eigene Würste.
+- Was man täglich braucht: die Bäckerei Andersen hinter dem Westtor (Ole Andersen, 60, dritte Generation), die Metzgerei Boysen mit Fleisch vom MacPherson-Hof, die Buchhandlung Hammond als Schulbuchhandlung der ganzen Stadt (Ilona Hammond, 60), der Kiosk Strachan an der Haltestelle Schulzentrum und das Café Karlsson mit Glasveranda; dazu Drogerie, Blumenladen, Apotheke, Praxen und ein Friseur.
 
 ## Verbunden mit
-- [[Tal]] · [[Firwater]] · [[Alison MacPherson]] · [[Finlay Grant]] · [[Munro-Hof]] · [[Marga Rine]] · [[Gunnar Boysen]]
+- [[Tal]] · [[Firwater]] · [[Alison MacPherson]] · [[Finlay Grant]] · [[Munro-Hof]] · [[Marga Rine]] · [[Ole Andersen]] · [[Ilona Hammond]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -37,5 +37,7 @@ Einzelhof im Südwesten jenseits der Firwater, Weidehof
   - [[Stadtbuch#Höfe]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#3 · Strom]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#4 · Fischerwiek]]
 - [[Viertelband_West]]
   - [[Viertelband_West#An der Sveinssonstraße]]

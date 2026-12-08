@@ -100,6 +100,8 @@ Fluss, *die* Firwater, 28 m · aus dem Kranichsee durch die Außengebiete im Wes
   - [[Themenband_Vereine_und_Sport#6 · Sportstätten]]
   - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]
   - [[Themenband_Vereine_und_Sport#8 · Was quer liegt]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#4 · Fischerwiek]]
 - [[Viertelband_Gartenfeld]]
   - [[Viertelband_Gartenfeld#1520–1560 · Der Kanal]]
   - [[Viertelband_Gartenfeld#1927 · Das Hochwasser]]

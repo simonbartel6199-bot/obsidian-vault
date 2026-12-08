@@ -143,6 +143,8 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
   - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]
   - [[Themenband_Vereine_und_Sport#8 · Was quer liegt]]
   - [[Themenband_Vereine_und_Sport#9 · Wenn das Flutlicht angeht]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#4 · Fischerwiek]]
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Kapitel 9 · Nachwuchs und Draft]]
 - [[Vereinsbuch_Fussball]]

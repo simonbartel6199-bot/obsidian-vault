@@ -51,6 +51,8 @@ Um die alte Kirche die Altwiek mit den Fischerhäusern ab um 1600.
   - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#4 · Fernwärme]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#4 · Fischerwiek]]
 - [[Vereinsbuch_Handball]]
   - [[Vereinsbuch_Handball#Kapitel 2 · Geschichte]]
   - [[Vereinsbuch_Handball#Kapitel 4 · Arena und Trainingshalle]]

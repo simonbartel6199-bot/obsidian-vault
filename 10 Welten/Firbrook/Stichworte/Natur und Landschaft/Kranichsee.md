@@ -67,5 +67,7 @@ See, ca. 2,2 km² · Nordwesten des Kessels, ca. 996 m
   - [[Stadtbuch#Ein Herbsttag · der Bauer vom Kartoffelhof]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#Ruderclub Firwater]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#4 · Fischerwiek]]
 - [[Viertelband_West]]
   - [[Viertelband_West#In der Altwiek]]

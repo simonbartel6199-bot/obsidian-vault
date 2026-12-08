@@ -312,7 +312,7 @@ In der Fischerwiek liegt keine Wache; sie wird von der **Wache Nordwest** gleich
 
 ### Am Stadtrand
 
-- **Wiekmarkt**, die Genossenschaft, der einzige Supermarkt der Stadt, im schwedischroten Holzbau; Marktleiterin **Gesa Thomsen**, 47, hält die Regale voller Waren aus dem Tal: Käse aus Vorland und Kessel, Mehl vom Getreidehof, Kartoffeln vom Kartoffelhof, Honig vom Christbaumhof; dazu die Postfiliale. Montag bis Samstag 7 bis 20 Uhr, samstags vormittags die ganze Stadt.
+- **Wiekmarkt**, die Genossenschaft, der einzige Supermarkt der Stadt, im schwedischroten Holzbau; Marktleiterin **Gesa Thomsen**, 47, hält die Regale voller Waren aus dem Tal: Käse aus Vorland und Kessel, Mehl vom Getreidehof, Kartoffeln vom Kartoffelhof, Honig vom Christbaumhof; dazu die Postfiliale; wer nicht mehr gut zu Fuß ist, bekommt den Einkauf mit dem Lastenrad gebracht. Montag bis Samstag 7 bis 20 Uhr, samstags vormittags die ganze Stadt.
 
 ### In der Altwiek
 

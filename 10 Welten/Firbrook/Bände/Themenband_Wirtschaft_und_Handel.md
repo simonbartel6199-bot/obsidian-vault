@@ -91,3 +91,26 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 **Wann offen, wann voll.** Das Viertel läuft im Takt des Bahnhofs: Zur vollen Stunde, wenn der RE kommt und geht, füllen sich Bahnhofsplatz und Herluinstraße. Im Gewerbe an der Bahn beginnt der Tag um sechs, wenn die Güterwagen entladen werden. Der Markt Lemieux hat von 7 bis 20 Uhr offen, der Frischemarkt auch sonntags vormittags. Im Herbst arbeitet Halvorsen in zwei Schichten, damit die Figuren vor dem Advent in alle Welt gehen.
 
 **Was sich bewegt.** Die Läden im Bahnhof und die Filialen an der Herluinstraße wechseln ab und zu; die Familienläden, die Gärtnerei und die Kneipe am Kanal bleiben.
+
+---
+
+## 4 · Fischerwiek
+
+| Feld | Angabe |
+|---|---|
+| **Arbeitsplätze** | rund **560**, davon rund 350 von außen; gut die Hälfte an den Schulen |
+| **Betriebe** | rund **30** Läden, Café, Gasthaus und Handwerk mit rund 120 Beschäftigten; der Wiekmarkt mit rund 50; die Gärtnerei Blanchard mit rund 15; rund 15 Werkstätten und Ateliers in den Nebenhäusern |
+| **Besonderheit** | der einzige Supermarkt der Stadt |
+| **Einzelheiten und Adressen** | Viertelband West, Kapitel 9 und 10 |
+
+**Der Wiekmarkt.** Am Stadtrand, Sveinssonstraße 73, steht der einzige Supermarkt der Stadt, ein schwedischroter Holzbau, der einer Genossenschaft gehört. Marktleiterin Gesa Thomsen (47) füllt die Regale, so weit es geht, mit Waren aus dem Tal: Käse aus Vorland und Kessel, Mehl vom Getreidehof, Kartoffeln vom Kartoffelhof, Honig vom Christbaumhof; dazu die Postfiliale. Hier macht die ganze Stadt ihren Wocheneinkauf, samstags vormittags am vollsten. Wer nicht mehr gut zu Fuß ist, bekommt den Einkauf mit dem Lastenrad gebracht.
+
+**An der Sveinssonstraße.** Was man täglich braucht: die **Bäckerei Andersen** hinter dem Westtor (Ole Andersen, 60, dritte Generation), die **Metzgerei Boysen** mit Fleisch vom MacPherson-Hof, die **Buchhandlung Hammond** als Schulbuchhandlung der ganzen Stadt (Ilona Hammond, 60), der **Kiosk Strachan** an der Haltestelle Schulzentrum und das **Café Karlsson** mit Glasveranda; dazu Drogerie, Blumenladen, Apotheke, Praxen und ein Friseur.
+
+**In der Altwiek.** Was von den Fischern geblieben ist, ist heute Handwerk: Die **Räucherei Eriksson** (Tjark Eriksson, 36) räuchert Forellen und Saiblinge aus Firwater und Kranichsee über Buchen- und Erlenholz, freitags ist früh ausverkauft. Der **Bootsbau Martensen** (Ubbo Martensen, 48) baut Holzboote, Kanus und im Winter Schlitten. Das **Gasthaus Zum Netz** (Ronja Tierney, 32) ist die einzige Gaststätte der Wiek.
+
+**In der Bunten Reihe.** Die **Gärtnerei Blanchard** (Theresa Blanchard, 33, vierte Generation) zieht die Kränze für den Advent und hält im Frühjahr Pflanzenmarkt im Hof; die **Radwerkstatt Weir** (Kalle Weir, 24) montiert im Winter Spikes an die Schulräder. In den Nebenhäusern arbeiten ein Schreiner, eine Weberin, ein Uhrmacher, Malerinnen und eine Schneiderin für sich.
+
+**Wann offen, wann voll.** Das Viertel richtet sich nach der Schule: Um halb acht stehen die Schüler bei Bäcker und Kiosk an, im August ist die Buchhandlung bis auf die Straße voll, in den Ferien ist die Wiek still wie ein Dorf. Der Wiekmarkt hat montags bis samstags von 7 bis 20 Uhr offen, die Räucherei nur donnerstags bis samstags.
+
+**Was sich bewegt.** Bäckerei, Metzgerei, Räucherei, Gärtnerei und Gasthaus sind seit Generationen da; neu sind das Café und die Radwerkstatt, und an der Sveinssonstraße wechseln ab und zu Friseur und Blumenladen.

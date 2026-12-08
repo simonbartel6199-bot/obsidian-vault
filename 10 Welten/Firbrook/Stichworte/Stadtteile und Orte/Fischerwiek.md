@@ -61,6 +61,8 @@ Wer in Firbrook zur Schule geht, geht in der Fischerwiek zur Schule, und wer hie
   - [[Gesellschaftsstruktur#Fischerwiek]]
 - [[Stadtband]]
   - [[Stadtband#Fischerwiek]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#4 · Fischerwiek]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#Zur Fischerwiek: Schule und Einkauf]]
 - [[Viertelband_Gartenfeld]]
