@@ -4,7 +4,7 @@
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-**Gliederung:** 1 Überblick · 2 Neustadt · 3 Gartenfeld · 4 Fischerwiek · 5 Unterstadt · 6 Klosterbrunn · 7 Kirchacker · 8 Außengebiete · 9 Glenhaven · 10 Neelville · 11 Candlewick · 12 Was quer liegt · 13 Alltagskapitel
+**Gliederung:** 1 Überblick · 2 Neustadt · 3 Gartenfeld · 4 Fischerwiek · 5 Unterstadt · 6 Klosterbrunn · 7 Kirchacker · 8 Außengebiete · 9 Glenhaven · 10 Neelville · 11 Candlewick · 12 Was quer liegt · 13 Vom Lieferwagen bis zum Ladenschluss
 
 ---
 
@@ -283,3 +283,41 @@ An Renntagen stellt Rioux die zwei Abschleppwagen für den Ring, die drei Kranwa
 **Wann offen, wann voll.** Im Sommer kommen Wanderer und Tagesgäste mit dem Passbus, im Advent das ganze Tal zur Mettenschicht und zum Lichterzug; Candlewick ist das einzige Dorf im Tal, das im Advent mehr Gäste hat als im Sommer. Im Winter, wenn der Pass zu ist, fährt der Bus nur bis ins Dorf, und wer unten arbeitet, bleibt manchmal über Nacht.
 
 **Was sich bewegt.** Candlewick lebt wieder vom Bergwerk, nur nicht mehr vom Silber, sondern von der Geschichte.
+
+---
+
+## 12 · Was quer liegt
+
+**Was die Betriebe verbindet.** Im Tal liefert einer dem anderen zu. Die Molkerei der Höfe nimmt die Milch von Kessel und Vorland ab; ihr Käse liegt im Markt Lemieux, im Wiekmarkt und in den Dorfläden. Das Klosterbier fährt Vachon in die Wirtshäuser, das Passbier aus Glenhaven geht in die Lodges und nach Candlewick. Die Spedition Lavoie bringt die Waren vom Güterbahnhof in die Viertel, in die Gassen mit den schmalen Elektrotransportern, dazu die Lastenräder von Jenkins. Holz aus dem Talwald geht ins Sägewerk Le Goff und von dort zu den Zimmereien Moreau, Ohrt und Duffy.
+
+**Der Weihnachtsschmuck.** Der Erwerbszweig, den jeder kennt, verteilt sich über das ganze Tal: Glas von Halvorsen in Gartenfeld und von Faber in der Neustadt, Kerzen von Aubert, Schnitzwerk von Sartorius in der Neustadt und von Pugh in Candlewick. Im Advent stehen alle mit Ständen auf dem Weihnachtsmarkt; was sie im Herbst fertigen, verkaufen sie in sechs Wochen, Halvorsen verschickt dazu in alle Welt. Der Markt im Einzelnen steht im Themenband Weihnachten und Advent.
+
+**Saisonkräfte.** Neben den Festangestellten arbeiten über das Jahr Saisonkräfte:
+
+| Zeit | Saisonkräfte | Wo |
+|---|---|---|
+| **Advent** | rund **1.200** | Weihnachtsmarkt, Hotels, Gasthäuser, Läden, Weihnachtsmarkt in der Abnahmehalle des Rings; Halvorsen schon im Herbst |
+| **Winter** (Januar bis März) | rund **400** | Bergbahnen mit Skischule und Verleih, Hotels, Hütten |
+| **Sommer** | rund **300** | Almen, Hütten, Campingplatz am Ring, Freibad, Kur, Pferdeomnibus |
+
+Die meisten kommen aus dem Tal selbst: Studierende der Hochschule, Schülerinnen und Schüler ab 16, Leute mit Nebenstandbein. Die übrigen kommen von außerhalb, wohnen in Pensionen und in den Dachgeschossen von Gartenfeld, und viele kommen jedes Jahr wieder. Im Jahresmittel sind es rund 500; sie stecken in der Arbeit ohne festen Ort (Kapitel 1).
+
+**Wer sich was teilt.** Rioux, Ryan und Duffy stellen an Renntagen ihre Abschlepp- und Kranwagen für den Ring; im Winter helfen sich Ring und Bergbahnen mit Gerät aus. Die Stadiongaststätte kocht Mittagstisch für Praxen, Pflegeheim, Betriebshöfe und Gewerbegebiet. Arena und Stadion holen sich ihre Aushilfen an Spieltagen aus Unterstadt und Kirchacker.
+
+**Überschneidungen mit anderen Bänden.** Gäste, Betten und Kurtaxe stehen im Themenband Sehenswürdigkeiten und Tourismus, Höfe und Almen im Themenband Landwirtschaft und Almwirtschaft, der Markt im Themenband Weihnachten und Advent, die Ausbildung in den Betrieben im Themenband Bildung, die öffentlichen Arbeitgeber in ihren Organisationsbänden.
+
+**Wo es reibt.** Im Advent suchen alle zur selben Zeit Leute; Hotels, Markt und Läden werben um dieselben Studierenden. Seit einigen Jahren hängt darum am ersten Montag im November ein Aushang im Bürgerbüro, auf dem alle Betriebe ihre Adventsstellen anschlagen. Wer zuerst hängt, bekommt die Besten.
+
+---
+
+## 13 · Vom Lieferwagen bis zum Ladenschluss
+
+**Wer es nutzt.** Alle, jeden Tag. Die Stadt kauft bei denen, die sie kennt.
+
+**Ein Werktag.** Um halb fünf brennt Licht in den Backstuben von Hinrichs, Andersen, Lacroix, Burkhardt und Stollen. Um sechs hebt am Güterbahnhof der Kran die ersten Paletten vom Zug, und auf der Tafel der Spedition Lavoie stehen die Lieferungen des Tages. Um halb sieben springen im Gewerbegebiet die Motoren an; um sieben fahren die Bauleute hinaus, die Elektrotransporter rollen in die Gassen, und die Bäcker haben ihre erste Schlange. Bis neun ist Lieferfenster in der Neustadt; erst wenn der letzte Wagen durch ist, stellen die Cafés ihre Tische hinaus, und der Fahrer bekommt seinen Kaffee. Um neun öffnen die Läden der Hauptstraßen, um zehn die Werkstätten in den Gassen; wer an Fabers Fenster vorbeigeht, sieht ihn eine Kugel blasen. Mittags essen die Leute aus Betriebshöfen und Gewerbegebiet im Stadion, und in der Neustadt schließen die kleinen Läden für eine Stunde. Am Nachmittag wird die Stadt ruhiger, nur im Wiekmarkt ist zu jeder Stunde jemand. Um sechs schließen die kleinen Läden, um acht Lemieux und der Wiekmarkt, um zehn die Tankstellen; danach ist nur noch das Bahnhofsrestaurant offen, bis zum letzten Zug.
+
+**Ein Samstag im Advent.** Die Läden haben auch sonntags offen. Die Schlange vor Hinrichs reicht um die Ecke, Halvorsen hat sein Schaufenster in der Altstadt, bei Aubert ziehen Kinder ihre erste Kerze, und keine ist gerade. Am Abend sind alle Gasthäuser voll, und wer im Tal arbeitet, arbeitet doppelt.
+
+**Was lästig ist.** Den großen Einkauf gibt es nur im Wiekmarkt, und samstags vormittags ist dort die ganze Stadt. Mittwochnachmittag hat Grant zu. Wer nach dem 6. Januar etwas braucht, steht vor manch geschlossener Tür, weil einige zwei Wochen Ferien machen.
+
+**Was schön ist.** Man kennt die Leute hinter der Theke, und sie kennen einen. Brot, Käse, Kerzen und Kugeln kommen aus dem Tal, und meistens weiß man, von wem.

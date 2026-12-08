@@ -125,6 +125,7 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt *
 | davon ohne festen Ort | rund 4.260 | Arbeitsplätze | TB WuH 1 |
 | Gewerbegebiet Isabeaustraße | rund 40 / rund 2.500 / rund 6 | Betriebe / Beschäftigte / ha | TB WuH 1, 8 |
 | Auspendler aus der Stadt | rund 2.600 | Personen | Gesellschaftsstruktur 1, SB 6 |
+| Saisonkräfte Advent / Winter / Sommer / Jahresmittel | rund 1.200 / 400 / 300 / 500 | Personen | TB WuH 12, Gesellschaftsstruktur 1 |
 | Einzelfahrt, 90 Minuten | 2,00 | € | TB NV 8 |
 | Tageskarte | 4,50 | € | TB NV 8 |
 | Monatskarte | 29 | € | TB NV 8 |

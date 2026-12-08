@@ -104,6 +104,8 @@ Weihnachtsmarkt der Stadt
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#9 · Was quer liegt]]
   - [[Themenband_Nahverkehr#Linie 1 an einem Adventsabend]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#12 · Was quer liegt]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#1900 · Licht und Straßenbahn]]
   - [[Viertelband_Altstadt#8 · Gefahrenabwehr]]

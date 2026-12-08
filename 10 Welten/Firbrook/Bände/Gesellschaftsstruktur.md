@@ -88,7 +88,7 @@ Aus dem Zahlenregister und dem Stadtbuch; die Summe ist gerechnet.
 |---|---|---|
 | Studierende der Isla-Hochschule | rund 350 | Themenband Bildung, Kapitel 5 |
 | Gäste: Betten, Übernachtungen, Tagesgäste | *(offen)* | mit dem Themenband Sehenswürdigkeiten und Tourismus |
-| Saisonkräfte | *(offen)* | mit dem Themenband Wirtschaft und Handel |
+| Saisonkräfte | Advent rund 1.200, Winter rund 400, Sommer rund 300; im Jahresmittel rund 500 | Themenband Wirtschaft und Handel, Kapitel 12 |
 
 ### Zieht mit
 
