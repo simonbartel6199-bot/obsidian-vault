@@ -1529,7 +1529,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 - **1927–1958 · Die Organistin:** Beli Panagiotou spielt die Kinoorgel zu jedem Stummfilm, nach 1930 in den Pausen, bis 1958.
 - **1930 · Der Ton:** Der Tonfilm kommt; das Orchester wird entlassen, die Orgel bleibt.
 - **1956 · Der Seitenflügel:** Am Rand zur De-la-Haye-Straße entsteht ein Flügel mit zwei kleinen Sälen und einem Gang aus dem Foyer.
-- **1984 · Fast verloren:** Die Besucher bleiben aus, und das Haus soll einem Kaufhaus weichen. Die Lehrerin Augusta Powell sammelt vor dem Kino 6.000 Unterschriften, bis die Stadt das Haus unter Denkmalschutz stellt; eine Messingtafel im Foyer erinnert an sie.
+- **1984 · Fast verloren:** Die Besucher bleiben aus, und das Haus soll einem Kaufhaus weichen. Die Lehrerin Augusta Powell sammelt vor dem Kino 6.000 Unterschriften, bis die Stadt das Haus unter Denkmalschutz stellt und kauft; eine Messingtafel im Foyer erinnert an sie.
 - **seit 2014 · Die Erneuerung:** Islay Sonntag pachtet das Haus, lässt Fassade und Leuchtschild restaurieren, die Projektoren digital erneuern und die Kinoorgel wieder spielbar machen.
 - **Heute:** drei Säle mit rund **424** Plätzen, täglich Vorstellungen, im Advent Kinderkino am Vormittag; Betrieb im Themenband Kultur und Medien.
 

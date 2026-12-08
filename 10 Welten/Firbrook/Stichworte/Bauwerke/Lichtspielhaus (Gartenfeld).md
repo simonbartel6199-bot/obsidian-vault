@@ -40,6 +40,10 @@ Baujahre 1926–1927, Seitenflügel 1956 · Art déco, Fassaden aus glasierter T
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-67 · Lichtspielhaus · A]]
+- [[Organisationsband_Stadtverwaltung]]
+  - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
+- [[Themenband_Kultur_und_Medien]]
+  - [[Themenband_Kultur_und_Medien#4 · Das Kino]]
 - [[Viertelband_Gartenfeld]]
   - [[Viertelband_Gartenfeld#Das Lichtspielhaus]]
   - [[Viertelband_Gartenfeld#Adressen]]

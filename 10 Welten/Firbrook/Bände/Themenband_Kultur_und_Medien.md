@@ -70,3 +70,21 @@ Die Museen der Stadt sind klein und liegen nah beieinander: der Rote Turm in der
 | **Besucher** | rund **150.000** im Jahr in den Sälen und Bühnen ohne Arena; in der Arena rund **200.000** bei Konzerten und Shows |
 
 Ein Theater mit eigenem Haus hat die Stadt nie gebaut, weil sie das Kurhaus hatte. Seit 1902 spielen dort die reisenden Bühnen, und im großen Saal unter der Kuppel sitzen die Kurgäste neben den Leuten aus der Stadt. Wer Großes will, geht in die Arena. Und wer Theater aus dem Tal sehen will, steigt im Frühjahr und im Herbst zur Burg hinauf, wenn die Laienbühne spielt.
+
+---
+
+## 4 · Das Kino
+
+| Feld | Angabe |
+|---|---|
+| **Haus** | Lichtspielhaus, Bahnhofsplatz 1 (Gebäudeführer ST-67); drei Säle mit 280, 96 und 48 Plätzen |
+| **Betrieb** | Pächter **Islay Sonntag** (51) seit 2014; Eigentümerin ist die Stadt, die das Haus nach dem Denkmalschutz von 1984 gekauft hat |
+| **Personal** | rund **14**: Kasse, Süßwarenladen und Sternbar, zwei Filmvorführer, Haustechnik; dazu Aushilfen an den Wochenenden |
+| **Vorstellungen** | täglich ab 14 Uhr, in Saal 1 drei Vorstellungen, in Jadesaal und Studio je vier; im Advent zusätzlich vormittags Kinderkino |
+| **Eintritt** | Saal 1 **10 €**, Jadesaal und Studio **8 €**, Kinder und Kinderkino **5 €**, Rang **+2 €**; dienstags Kinotag alle Säle **6 €** |
+| **Besucher** | rund **140.000** im Jahr |
+| **Besonderes** | einmal im Monat ein Stummfilm mit der Kinoorgel; im Studio Filmkunst und Filme der Vereine; am Heiligen Abend nachmittags ein Weihnachtsfilm für Kinder bei freiem Eintritt; Premieren mit Gästen im Rangfoyer |
+
+Das Lichtspielhaus ist das Kino des ganzen Tals. Die Leute aus Glenhaven, Neelville und Candlewick kommen mit Bus und Bahn. Am Dienstag ist es voll mit Schülern und Rentnern, am Freitag mit Paaren, die danach in die Sternbar gehen. Einmal im Monat setzt sich der Organist an die alte Orgel und spielt zu einem Stummfilm von 1927, und dann sind auch die Plätze auf dem Rang ausverkauft.
+
+**Islay Sonntag (51), Pächter** — pachtet das Haus seit 2014, hat Fassade und Schild restaurieren lassen und die Orgel wieder zum Klingen gebracht. Sitzt bei jeder Premiere in der letzten Reihe des Rangs, um zu hören, wo gelacht wird.

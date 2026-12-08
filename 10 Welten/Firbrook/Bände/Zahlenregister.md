@@ -156,6 +156,8 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Theatergastspiele im Kurhaus | rund 12 | im Jahr | TB KuM 3 |
 | Besucher Säle und Bühnen ohne Arena / Arena | rund 150.000 / 200.000 | im Jahr | TB KuM 3 |
 | Plätze Lichtspielhaus: Saal 1 / Jadesaal / Studio | 280 / 96 / 48 (zusammen 424) | Plätze | GF ST-67 |
+| Lichtspielhaus: Besucher / Personal | rund 140.000 / rund 14 | im Jahr / Personen | TB KuM 4 |
+| Eintritt Kino: Saal 1 / kleine Säle / Kinder / Rang / Kinotag | 10 / 8 / 5 / +2 / 6 | € | TB KuM 4 |
 | Herkunft der Gäste: eigenes Land / Ausland | rund zwei Drittel / ein Drittel | – | TB ST 11 |
 | Eintritt Schaubergwerk / Führung Caisteal Nèill | 8 (Gästekarte 7, Kinder 4) / 4 (Gästekarte 3) | € | TB ST 10 |
 | Gäste mit Anreise per Bahn | rund ein Drittel (Advent fast die Hälfte), rund 100.000 | im Jahr | TB ST 9 |

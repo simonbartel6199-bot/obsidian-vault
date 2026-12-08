@@ -19053,6 +19053,34 @@
   "art": "prosa"
  },
  {
+  "name": "Pächter Islay Sonntag",
+  "alter": 51,
+  "rolle": "Betrieb",
+  "text": "",
+  "band": "Themenband_Kultur_und_Medien",
+  "abschnitt": "4 · Das Kino",
+  "kopf": [
+   "Teil I · Kultur",
+   "4 · Das Kino"
+  ],
+  "zeile": 81,
+  "art": "zelle"
+ },
+ {
+  "name": "Islay Sonntag",
+  "alter": 51,
+  "rolle": "Pächter",
+  "text": "pachtet das Haus seit 2014, hat Fassade und Schild restaurieren lassen und die Orgel wieder zum Klingen gebracht. Sitzt bei jeder Premiere in der letzten Reihe des Rangs, um zu hören, wo gelacht wird.",
+  "band": "Themenband_Kultur_und_Medien",
+  "abschnitt": "4 · Das Kino",
+  "kopf": [
+   "Teil I · Kultur",
+   "4 · Das Kino"
+  ],
+  "zeile": 90,
+  "art": "prosa"
+ },
+ {
   "name": "Seonaid Whitaker",
   "alter": 52,
   "rolle": "Geschäftsführerin",
