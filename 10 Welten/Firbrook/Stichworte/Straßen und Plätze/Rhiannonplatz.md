@@ -38,6 +38,8 @@ Baujahr des Standbilds um 1465 · spätgotisches Standbild aus Kalkstein, farbig
   - [[Buch_der_Menschen_Firbrook#In den Gassen]]
 - [[Stadtbuch]]
   - [[Stadtbuch#1312 bis 1506 · Das späte Mittelalter]]
+- [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
+  - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#2 · Die Altstadt]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#Der Rhiannonplatz]]
   - [[Viertelband_Altstadt#5 · Grün und Freiflächen]]
