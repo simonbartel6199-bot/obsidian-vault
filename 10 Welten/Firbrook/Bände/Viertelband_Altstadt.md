@@ -342,7 +342,11 @@ Etwa jedes fünfte Haus hat einen Betrieb: Werkstätten, kleine Läden, Cafés. 
 - **Kerzenzieherei Aubert** in der Zunftgasse; **Amélie Aubert**, 39, zieht Bienenwachskerzen und Adventskerzen; im Advent hat sie Kinder an den Wachsbädern.
 - **Glasbläserei Faber** in der Isobelgasse; **Kaspar Faber**, 39, bläst Christbaumkugeln vor dem Ofen, wie schon sein Vater und sein Großvater; nachmittags zu, wenn er bläst.
 - **Kneipe Zum Säumer** am Litumaraplatz, klein und dunkel, Holztäfelung; **Cian Keane**, 41. Erst ab 17 Uhr, die Stammgäste aus den Gassen sitzen schon um sechs.
-- Dazu Goldschmiede, eine Schneiderin, Schuster, Uhrmacher und Töpfer *(offen)*.
+- **Goldschmiede Beaton** in der Zunftgasse; **Katell Beaton**, 54, arbeitet mit Bergkristall aus dem Tal und fertigt zu jeder Taufe in der Kathedrale einen Anhänger.
+- **Uhrmacher Wynn** in der Köhlergasse; **Geoffrey Wynn**, 65, wartet die Uhr am Rathaus und die Turmuhren der Stadt.
+- **Schneiderei Perrin** in der Pilgerstraße; **Neasa Perrin**, 38, näht Trachten und Festkleidung; vor dem Advent Wochen im Voraus ausgebucht.
+- **Schuhmacherei MacPhee** in der Untertorstraße; **Mats MacPhee**, 47, besohlt Bergschuhe und näht Stiefel nach Maß.
+- **Töpferei Laflamme** in der Isobelgasse; **Leah Laflamme**, 43, dreht Geschirr in den Farben des Tals.
 
 ### Am Speicherufer
 
@@ -378,6 +382,11 @@ Hausnummern wechselseitig, links ungerade, rechts gerade, vom Ende zur Altstadtm
 | Steinöl-Manufaktur Morrison | Ölsiedergasse 27 |
 | Kerzenzieherei Aubert | Zunftgasse 36 |
 | Glasbläserei Faber | Isobelgasse 38 |
+| Goldschmiede Beaton | Zunftgasse 22 |
+| Uhrmacher Wynn | Köhlergasse 15 |
+| Schneiderei Perrin | Pilgerstraße 24 |
+| Schuhmacherei MacPhee | Untertorstraße 29 |
+| Töpferei Laflamme | Isobelgasse 21 |
 | Kneipe Zum Säumer | Litumaraplatz 2 |
 | Café am Steg | Speicherufer 201 |
 

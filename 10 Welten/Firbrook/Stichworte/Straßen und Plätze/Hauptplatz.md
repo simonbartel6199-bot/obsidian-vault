@@ -96,6 +96,7 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
   - [[Themenband_Nahverkehr#Linie 2 an einem Sommermorgen]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#1 · Überblick]]
+  - [[Themenband_Wirtschaft_und_Handel#2 · Neustadt]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#1 · Überblick]]
   - [[Viertelband_Altstadt#Um 1180 · Der Markt]]

@@ -114,6 +114,16 @@ Winter arbeitet unter Bradshaws Praxis und bezieht ihr Steinöl bei Morrison. Sa
 
 **Gottfried Faber (72), Glasmaler** — sein Vater, bläst nicht mehr, bemalt aber jeden Vormittag die Kugeln seines Sohnes am Fenster zur Gasse. Wer vorbeigeht, bekommt einen Gruß mit dem Pinsel, und wer stehen bleibt, einen Rat, wie man die Kugeln richtig aufhängt.
 
+**Katell Beaton (54), Goldschmiede Beaton** — in der Zunftgasse, arbeitet mit Bergkristall aus dem Tal. Zu jeder Taufe in der Kathedrale fertigt sie einen kleinen Anhänger.
+
+**Geoffrey Wynn (65), Uhrmacher** — in der Köhlergasse, wartet die Uhr am Rathaus und die Turmuhren der Stadt und repariert alles, was tickt.
+
+**Neasa Perrin (38), Schneiderei Perrin** — in der Pilgerstraße, näht Trachten und Festkleidung; vor dem Advent ist sie Wochen im Voraus ausgebucht.
+
+**Mats MacPhee (47), Schuhmacherei MacPhee** — in der Untertorstraße, besohlt Bergschuhe und näht Stiefel nach Maß für Wanderer und Säumer-Darsteller.
+
+**Leah Laflamme (43), Töpferei Laflamme** — in der Isobelgasse, dreht Geschirr in den Farben des Tals, auch für das Gasthaus an der Salzbrücke und das Café am Steg.
+
 **Cian Keane (41), Kneipe Zum Säumer** — am Litumaraplatz, klein und dunkel, Holztäfelung. Hört mehr, als er erzählt, und schließt erst, wenn der Letzte gegangen ist; die Stammgäste aus den Gassen sitzen schon um sechs auf denselben Plätzen.
 
 **Sienna Moretti (25), Floristin** — Blumenladen in einer Gasse am Platz; bringt im Advent die Gestecke für die Wache (Personenband Feuerwehr). Bindet für jede Hochzeit im Rathaus den Strauß und weiß deshalb vor allen, wer heiratet, manchmal sogar vor dem Bräutigam.

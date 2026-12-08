@@ -61,6 +61,8 @@ vom Westtor an den Scheitel des Platzbogens, über die Salzbrücke
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
   - [[Themenband_Nahverkehr#Linie 2 an einem Sommermorgen]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#2 · Neustadt]]
 - [[Viertelband_West]]
   - [[Viertelband_West#1210–1260 · Vor dem Westtor]]
   - [[Viertelband_West#Die Bebauung]]

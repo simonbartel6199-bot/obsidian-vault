@@ -35,3 +35,5 @@ von der Südwestecke des Platzes nach Südwesten, ca. 400 m
   - [[Stadtbuch#Im Jahreslauf]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#2 · Neustadt]]

@@ -31,6 +31,7 @@ das Nordtor der Stadtmauer, Tor zur Unterstadt
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
   - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]
+  - [[Buch_der_Menschen_Firbrook#In den Gassen]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-03 · Salz- und Untertorstraße · E]]
   - [[Gebaeudefuehrer#ST-09 · Hauptplatz mit barockem Brunnen · B]]
@@ -58,6 +59,8 @@ das Nordtor der Stadtmauer, Tor zur Unterstadt
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
   - [[Themenband_Nahverkehr#Linie 1 an einem Adventsabend]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#2 · Neustadt]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#1 · Überblick]]
   - [[Viertelband_Altstadt#1210–1260 · Die Mauer]]
@@ -69,7 +72,7 @@ das Nordtor der Stadtmauer, Tor zur Unterstadt
   - [[Viertelband_Altstadt#Von wo man alles überblickt]]
   - [[Viertelband_Altstadt#5 · Grün und Freiflächen]]
   - [[Viertelband_Altstadt#6 · Verkehr im Viertel]]
-  - … und 5 weitere Abschnitte
+  - … und 6 weitere Abschnitte
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#1 · Überblick]]
   - [[Viertelband_Nord#1210–1274 · Draußen vor der Mauer]]

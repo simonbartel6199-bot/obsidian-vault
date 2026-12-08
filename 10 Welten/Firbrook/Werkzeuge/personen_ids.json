@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1261,
+ "naechste": 1266,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -12616,6 +12616,56 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Abschnittsleiter 3, Kurve 10 bis 13 mit Start und Ziel; Abschnittsleiter 3"
+  },
+  {
+   "id": "FB-P-01261",
+   "seit": "2026-12-08",
+   "name": "Katell Beaton",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Katell Beaton.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Goldschmiede Beaton"
+  },
+  {
+   "id": "FB-P-01262",
+   "seit": "2026-12-08",
+   "name": "Geoffrey Wynn",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Geoffrey Wynn.md",
+   "geburtsjahr": 1961,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Uhrmacher"
+  },
+  {
+   "id": "FB-P-01263",
+   "seit": "2026-12-08",
+   "name": "Neasa Perrin",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Neasa Perrin.md",
+   "geburtsjahr": 1988,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Schneiderei Perrin"
+  },
+  {
+   "id": "FB-P-01264",
+   "seit": "2026-12-08",
+   "name": "Mats MacPhee",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Mats MacPhee.md",
+   "geburtsjahr": 1979,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Schuhmacherei MacPhee"
+  },
+  {
+   "id": "FB-P-01265",
+   "seit": "2026-12-08",
+   "name": "Leah Laflamme",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Leah Laflamme.md",
+   "geburtsjahr": 1983,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Töpferei Laflamme"
   }
  ],
  "weltjahr": 2026,

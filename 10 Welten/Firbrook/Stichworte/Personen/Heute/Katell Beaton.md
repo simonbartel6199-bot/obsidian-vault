@@ -1,0 +1,28 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01261
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01261"]
+alter: 54
+viertel: ["[[Neustadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Katell Beaton
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+54 Jahre · Goldschmiede Beaton · Neustadt
+
+## Stichworte
+- in der Zunftgasse, arbeitet mit Bergkristall aus dem Tal
+- Zu jeder Taufe in der Kathedrale fertigt sie einen kleinen Anhänger
+
+## Verbunden mit
+- [[Neustadt]] · [[Zunftgasse]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#In den Gassen]]

@@ -33,3 +33,34 @@ Rund ein Viertel der Arbeit hat keinen festen Ort. Handwerker fahren zu ihren Ba
 Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Menschen im öffentlichen Dienst als in anderen Städten dieser Größe. Diese Einrichtungen stehen in ihren eigenen Bänden und erscheinen hier nur mit einem Kurzeintrag.
 
 **Was das bedeutet:** Das Tal versorgt sich selbst, aber es hängt an seinen Gästen. Ein schneearmer Winter oder ein verregneter Advent trifft nicht einen Betrieb, sondern die ganze Stadt. Gerade weil die Betriebe klein sind und Familien gehören, trägt sich das Tal durch solche Jahre; fast niemand muss schließen.
+
+---
+
+## 2 · Neustadt
+
+| Feld | Angabe |
+|---|---|
+| **Arbeitsplätze** | rund **4.500**, davon rund 2.800 von außen |
+| **Betriebe** | rund **900** Läden, Werkstätten, Gasthäuser und Cafés mit rund 2.600 Beschäftigten; dazu Hotels und Pensionen mit rund 600 |
+| **Büros und Dienste** | rund 350 in den Obergeschossen (Anwälte, Notar, Steuerberater, Architekten, Versicherungen); Post, Bank, Praxen und Apotheke rund 150 |
+| **Größter Betrieb** | keiner über rund 100 Beschäftigte; das Gastgewerbe als Ganzes ist der größte Arbeitgeber |
+| **Einzelheiten und Adressen** | Viertelband Altstadt, Kapitel 9 und 10 |
+
+**Handel.** Die Neustadt ist der Laden des Tals. Am Hauptplatz stehen die **Buchhandlung Davies** (seit 1871, Bronwyn Davies in vierter Generation) und der Wochenmarkt der Höfe. In der Untertorstraße liegt die **Bäckerei Hinrichs**, in der Salzstraße die **Metzgerei Grant** mit Fleisch der Einzelhöfe. Die Diviciacosstraße ist die einzige Straße mit Filialen: Mode, Drogerie, Schuhe, Telefonladen und die Bank. In der Pilgerstraße, auf dem Weg von der Kathedrale zum Platz, gibt es Andenken, Weihnachtsschmuck und Bleiglas.
+
+**Handwerk und Manufakturen.** Gewerbehöfe gibt es keine. Gearbeitet wird in den Höfen hinter den Häusern, im Erdgeschoss oder im Hinterhaus, und oft schaut man durchs Fenster zu.
+- **Steinöl-Manufaktur Morrison**, Ölsiedergasse 27: Calum Morrison (41) siedet und füllt ab; vormittags riecht die ganze Gasse danach.
+- **Kerzenzieherei Aubert**, Zunftgasse 36: Amélie Aubert (39), im Advent mit Kindern an den Wachsbädern.
+- **Glasbläserei Faber**, Isobelgasse 38: Kaspar Faber (39), in dritter Generation; nachmittags zu, wenn er bläst.
+- **Schnitzerei Sartorius**, Pilgerstraße 30: Matteo Sartorius (35) schnitzt Krippenfiguren, Sterne und Engel.
+- **Goldschmiede Beaton**, Zunftgasse 22: Katell Beaton (54) arbeitet mit Bergkristall aus dem Tal; zu jeder Taufe in der Kathedrale fertigt sie einen Anhänger.
+- **Uhrmacher Wynn**, Köhlergasse 15: Geoffrey Wynn (65) wartet die Uhr am Rathaus und die Turmuhren der Stadt und repariert alles, was tickt.
+- **Schneiderei Perrin**, Pilgerstraße 24: Neasa Perrin (38) näht Trachten und Festkleidung; vor dem Advent ist sie Wochen im Voraus ausgebucht.
+- **Schuhmacherei MacPhee**, Untertorstraße 29: Mats MacPhee (47) besohlt Bergschuhe und näht Stiefel nach Maß für Wanderer und Säumer-Darsteller.
+- **Töpferei Laflamme**, Isobelgasse 21: Leah Laflamme (43) dreht Geschirr in den Farben des Tals, auch für das Gasthaus an der Salzbrücke und das Café am Steg.
+
+**Gastgewerbe.** Das **Hotel am Markt** in Ealasaids Haus ist das erste Haus am Platz, mit Restaurant und Café unter den Utluchten. Dazu kommen das **Gasthaus an der Salzbrücke**, das älteste Wirtshaus der Neustadt (Róisín Doyle, 38), die **Kneipe Zum Säumer** (Cian Keane, 41) und das **Café am Steg** im Speicherhaus (Cerys Owen, 34). Hotels und Pensionen zählen hier als Betriebe; Gäste und Betten stehen im Themenband Sehenswürdigkeiten und Tourismus.
+
+**Wann offen, wann voll.** Die Bäcker öffnen um sechs. Bis neun fährt der Lieferverkehr aus den Lagerhäusern östlich des Bahnhofs in die Gassen, danach gehören die Straßen den Fußgängern. Die Läden der Hauptstraßen öffnen um neun, die in den Gassen oft erst um zehn, mit einer Stunde Mittagspause; samstags ist um 18 Uhr Schluss, sonntags zu. Im Advent haben fast alle auch sonntags bis zum Abend offen; nach dem 6. Januar machen einige zwei Wochen Ferien.
+
+**Was sich bewegt.** Ab und zu zieht an der Diviciacosstraße eine Filiale aus und eine andere ein; die Familienbetriebe in den Gassen bleiben, weil ihnen die Häuser meist selbst gehören. Morgens stellen die Cafés ihre Tische erst hinaus, wenn der letzte Lieferwagen durch ist, und die Fahrer bekommen dafür ihren Kaffee umsonst.

@@ -53,5 +53,7 @@ vom Südtor über die Diviciacosbrücke an die Südostecke
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
   - [[Themenband_Nahverkehr#Linie 1 an einem Adventsabend]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#2 · Neustadt]]
 - [[Viertelband_Gartenfeld]]
   - [[Viertelband_Gartenfeld#Zur Neustadt: der kleine, ältere Nachbar]]
