@@ -70,7 +70,7 @@
 | Kochkurse | *(offen)* | Burg, Wohnturm 4 | Stiftung der Burgherren | BWB Burg 3.13 |
 | Lesesaal | *(Zeiten offen)* | Burg, Wohnturm 5 | Stiftung der Burgherren | BWB Burg 3.14 |
 | Clubabende, Bälle, Siegerfeiern, Hochzeiten | *(offen)* | Rennstrecke, Saal des Clubhauses | Automobilclub | BWB Rennstrecke |
-| Feste im Ballsaal | *(offen)* | Rennstrecke, Hotel | Hotel der Glenhaven Ring GmbH, Name *(offen)* | BWB Rennstrecke |
+| Feste im Ballsaal | *(offen)* | Rennstrecke, Hotel | Hotel Le Phare der Glenhaven Ring GmbH | BWB Rennstrecke |
 | Feiern auf der Terrasse der Boxen | zu mieten, an Tagen ohne Rennen | Rennstrecke | Glenhaven Ring GmbH | BWB Rennstrecke |
 | Führungen im Museum der frühen Stadtgeschichte | *(offen)* | Roter Turm (ST-54) | Turmverein | GF ST-54, Buch der kleinen Vereine |
 | Tag des offenen Turms | am Gründungstag der Stadt *(Tag offen)* | Roter Turm (ST-54) | Turmverein | GF ST-54, Buch der kleinen Vereine |

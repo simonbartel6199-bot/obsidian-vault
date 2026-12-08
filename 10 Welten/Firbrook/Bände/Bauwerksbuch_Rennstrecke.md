@@ -435,7 +435,7 @@ Zum Hubschrauberlandeplatz (**40 × 40 m**, Aufsetzkreis Ø **20 m**) jenseits d
 
 **Der Bau.** Ein Hochhaus der späten 1930er, gestuft wie ein Leuchtturm: Sockel **60 × 36 m** und **10 m**, darüber der Schaft **40 × 24 m** mit **zwölf** Geschossen bis **48 m**, die erste Staffel **33 × 19 m** bis **57 m**, die zweite Staffel **24 × 13 m** bis **63 m**, die Krone bis **66 m** und der Mast bis **ca. 80 m**. Am Schaft laufen kannelierte Lisenen in Elfenbein alle **4 m** über die ganze Höhe, dazwischen die dunkelgrünen Fenster in Stahlrahmen; jede Staffel schließt mit einem Zickzackfries und Sonnenstrahlen aus vergoldetem Kunststein. Abends leuchten die Krone in gestuften Lichtbändern und der Mast mit der Messingkugel und dem roten Flugwarnlicht; man sieht sie von der ganzen Strecke.
 
-**Vorfahrt und Portal.** Die Stichstraße endet in der Vorfahrt aus Granitpflaster, **50 × 30 m**, mit einem runden Beet und Fahnenmasten. Über dem Portal ein Vordach aus Messing und Glas, darauf in Messinglettern der Name des Hotels *(offen)*. Die Rampe zur Tiefgarage (**zwei** Ebenen) liegt seitlich an der Vorfahrt.
+**Vorfahrt und Portal.** Die Stichstraße endet in der Vorfahrt aus Granitpflaster, **50 × 30 m**, mit einem runden Beet und Fahnenmasten. Über dem Portal ein Vordach aus Messing und Glas, darauf in Messinglettern HOTEL LE PHARE; im Tal „der Phare“. Die Rampe zur Tiefgarage (**zwei** Ebenen) liegt seitlich an der Vorfahrt.
 
 **Sockel, Erdgeschoss, 0–5 m.**
 

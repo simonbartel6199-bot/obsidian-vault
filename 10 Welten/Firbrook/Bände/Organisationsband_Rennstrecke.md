@@ -36,7 +36,7 @@
 
 **1934 · Die Strecke.** Isabeau Fitz-Néel, zweifache Siegerin am Salzpass und die erste Frau an der Spitze des Clubs, eröffnet die feste Runde auf den hügeligen Wiesen zwischen Vorland und Kessel: Boxen, Zielturm, Haupttribüne, Clubhaus und Tor, alles in Art déco. Das Geld kommt von den Mitgliedern, den Kurhotels und ihrer Familie. Die Bauern im Kessel verlieren ihren Streit; Isabeau zahlt gut und vergisst es keinem. Die erste Runde fährt sie selbst, in ihrem Siegerwagen vom Salzpass.
 
-**1937 · Das Hotel.** Am Rand der Schleife wird das Hotel eröffnet, ein gestuftes Hochhaus wie ein Leuchtturm über der Strecke. Es soll die Gäste der großen Rennen über Nacht im Tal halten statt in den Kurhotels.
+**1937 · Das Hotel.** Am Rand der Schleife wird das Hotel Le Phare eröffnet, ein gestuftes Hochhaus wie ein Leuchtturm über der Strecke. Es soll die Gäste der großen Rennen über Nacht im Tal halten statt in den Kurhotels.
 
 > **Was das bedeutet:** Seit 1937 lebt die Strecke nicht nur von den Rennen, sondern auch vom Hotel; daraus ist der Betrieb des ganzen Jahres geworden.
 
