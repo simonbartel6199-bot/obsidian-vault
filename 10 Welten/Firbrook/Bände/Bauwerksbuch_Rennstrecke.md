@@ -50,7 +50,7 @@
 
 | | |
 |---|---|
-| Baujahr | 1930er-Jahre, Jahr *(offen)* |
+| Baujahr | 1934, Hotel 1937 *(Entwurf)* |
 | Stil | Art déco mit Formen der Stromlinie |
 | Standort | außerhalb der Ortslage, im Südosten am Ende der Südostachse |
 | Name | **Glenhaven Ring – Circuit Isabeau Fitz-Néel**, im Tal „der Ring“ *(Entwurf)* |
@@ -533,11 +533,11 @@ Zum Hubschrauberlandeplatz (**40 × 40 m**, Aufsetzkreis Ø **20 m**) jenseits d
 
 ## Der Bau in Etappen
 
-**1930er · Die Strecke.** Nach mehreren schweren Unfällen verbietet die Stadt die Bergrennen auf den Passstraßen. **Isabeau Fitz-Néel**, die Tochter des Hugues, selbst zweifache Siegerin am Salzpass und die erste Frau an der Spitze des Automobilclubs, setzt durch, dass der Club eine feste Rennstrecke baut, auf den hügeligen Wiesen zwischen Vorland und Kessel. Das Geld kommt von den Mitgliedern, von den Kurhotels und aus ihrer Familie. Die Bauern im Kessel wehren sich und verlieren; Isabeau zahlt gut und vergisst es keinem. Gebaut werden die Runde, Boxen, Rennleitung und Zielturm, Haupttribüne, Clubhaus und Eingangstor. Jahr der Eröffnung *(offen)*.
+**1934 · Die Strecke.** *(Entwurf)* Nach mehreren schweren Unfällen verbietet die Stadt die Bergrennen auf den Passstraßen. **Isabeau Fitz-Néel**, die Tochter des Hugues, selbst zweifache Siegerin am Salzpass und die erste Frau an der Spitze des Automobilclubs, setzt durch, dass der Club eine feste Rennstrecke baut, auf den hügeligen Wiesen zwischen Vorland und Kessel. Das Geld kommt von den Mitgliedern, von den Kurhotels und aus ihrer Familie. Die Bauern im Kessel wehren sich und verlieren; Isabeau zahlt gut und vergisst es keinem. Gebaut werden die Runde, Boxen, Rennleitung und Zielturm, Haupttribüne, Clubhaus und Eingangstor. Jahr der Eröffnung *(offen)*.
 
 *Was das bedeutet:* Alle Bauten an Start und Ziel und am Eingang sind Art déco aus dieser Zeit: Putz in Cremeweiß, gerundete Ecken, Messing und Chrom.
 
-**Wenige Jahre später · Das Hotel.** Am Rand der Schleife entsteht das Hotel als Hochhaus im selben Stil, ein Leuchtturm über der Strecke. Jahr *(offen)*.
+**1937 · Das Hotel.** Am Rand der Schleife entsteht das Hotel als Hochhaus im selben Stil, ein Leuchtturm über der Strecke *(Entwurf)*.
 
 *Was das bedeutet:* Das Hotel trägt die späteren Formen der 1930er, die Stromlinie ist dort stärker als an den Boxen.
 
@@ -549,7 +549,7 @@ Zum Hubschrauberlandeplatz (**40 × 40 m**, Aufsetzkreis Ø **20 m**) jenseits d
 
 *Was das bedeutet:* Auch die Bauten dieser Jahre folgen den alten Formen. Dass Glenhaven Anteile hält und viele Streckenposten und Helfer aus dem Kessel kommen, geht auf diesen Vergleich zurück.
 
-**Gegenwart · Sicherheit und Technik.** Sicherheitsanlagen nach heutigem Stand, SAFER-Barrieren, Lichtpaneele, die Startbrücke mit LED-Anzeige und der Hubschrauberlandeplatz. Jahre *(offen)*.
+**2012 bis 2016 · Sicherheit und Technik.** Sicherheitsanlagen nach heutigem Stand, SAFER-Barrieren, Lichtpaneele, die Startbrücke mit LED-Anzeige und der Hubschrauberlandeplatz, 2012 bis 2016 *(Entwurf)*.
 
 *Was das bedeutet:* Die neuen Anlagen sind in die alten Formen eingepasst: Stützen in Elfenbein, Chromlinien, Messing.
 

@@ -21,6 +21,7 @@ Weihnachtsmarkt im Fahrerlager, Abnahmehalle als Markthalle
 - Lichterketten an den Lisenen und am Kragdach, der Zielturm trägt einen Stern aus Lichtern am Mast; auf dem Siegerbalkon steht ein Weihnachtsbaum (Weihnachtsmarkt im Fahrerlager).
 - Eis- und Schneerennen, der Weihnachtsmarkt im Fahrerlager.
 - Ende Juli ist das Musikfestival, im Advent der Weihnachtsmarkt im Fahrerlager.
+- Daraus wird der Weihnachtsmarkt im Fahrerlager, der zweite des Tals nach dem in der Altstadt.
 
 ## Verbunden mit
 - [[Rennstrecke mit ihren Bauten (Tal)]] · [[Glenhaven]] · [[Glenhaven Ring GmbH]] · [[Musikfestival]]
@@ -33,3 +34,5 @@ Weihnachtsmarkt im Fahrerlager, Abnahmehalle als Markthalle
   - [[Bauwerksbuch_Rennstrecke#Nutzung heute]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-44 · Rennstrecke mit ihren Bauten · G]]
+- [[Organisationsband_Rennstrecke]]
+  - [[Organisationsband_Rennstrecke#2 · Geschichte]]

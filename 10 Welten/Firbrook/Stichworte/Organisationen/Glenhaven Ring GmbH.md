@@ -29,6 +29,7 @@ Betreibt die Rennstrecke mit Strecke, Veranstaltungen, Hotel und Restaurant im C
 ## Fundstellen
 - [[Organisationsband_Rennstrecke]]
   - [[Organisationsband_Rennstrecke#1 · Überblick, Träger und Finanzierung]]
+  - [[Organisationsband_Rennstrecke#2 · Geschichte]]
 - [[Bauwerksbuch_Rennstrecke]]
   - [[Bauwerksbuch_Rennstrecke#Kopf]]
   - [[Bauwerksbuch_Rennstrecke#Nutzung heute]]

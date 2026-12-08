@@ -18,6 +18,7 @@ Musikfestival
 - Rahmen: einmal im Jahr, Ende Juli, Freitag bis Sonntag
 - Ort: Rennstrecke, Besucherplatz und Innenfeld
 - Ende Juli ist das Musikfestival, im Advent der Weihnachtsmarkt im Fahrerlager.
+- Ende Juli spielt zum ersten Mal das Musikfestival auf dem Besucherplatz und im Innenfeld, zwischen den Sommerrennen.
 
 ## Fundstellen
 - [[Terminregister]]
@@ -29,3 +30,4 @@ Musikfestival
   - [[Gebaeudefuehrer#ST-44 · Rennstrecke mit ihren Bauten · G]]
 - [[Organisationsband_Rennstrecke]]
   - [[Organisationsband_Rennstrecke#1 · Überblick, Träger und Finanzierung]]
+  - [[Organisationsband_Rennstrecke#2 · Geschichte]]

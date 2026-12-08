@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Erbaut und eröffnet in den 1930er-Jahren, Jahr (offen); Startbrücke mit LED-Anzeige, SAFER-Barrieren, Lichtpaneele, Camping und Hubschrauberlandeplatz später ergänzt (offen) · Art déco der 1920er und 1930er Jahre, in den Bauten der 1930er mit Formen der Stromlinie; Putz in Cremeweiß und Elfenbein über Travertin und schwarzem Granit, Akzente in Dunkelgrün, Rennrot, Schwarz, Messing, Gold und Chrom · außerhalb der Ortslage, im Südosten am Ende der Isabeaustraße, zwischen der Passstraße Süd und den Wiesen des Vorlands · Isabeaustraße 33
+Eröffnet 1934, Hotel 1937, Tribünen und Eisbahn 1950er, Fahrerlager und Camping 1972, Startbrücke mit LED-Anzeige, SAFER-Barrieren, Lichtpaneele und Hubschrauberlandeplatz 2012–2016 (Entwurf) · Art déco der 1920er und 1930er Jahre, in den Bauten der 1930er mit Formen der Stromlinie; Putz in Cremeweiß und Elfenbein über Travertin und schwarzem Granit, Akzente in Dunkelgrün, Rennrot, Schwarz, Messing, Gold und Chrom · außerhalb der Ortslage, im Südosten am Ende der Isabeaustraße, zwischen der Passstraße Süd und den Wiesen des Vorlands · Isabeaustraße 33
 
 ## Stichworte
 - Name: Glenhaven Ring – Circuit Isabeau Fitz-Néel

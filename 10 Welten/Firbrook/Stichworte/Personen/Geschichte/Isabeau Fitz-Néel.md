@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00120
 welt: "[[Firbrook]]"
 aliases: ["Isabeau", "FB-P-00120"]
-zeit:
+zeit: "1934–1934 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Glenhaven Ring GmbH]]"]
 quelle: ["Bauwerksbuch_Rennstrecke", "Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Rennstrecke", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
@@ -27,7 +27,7 @@ Isabeau Fitz-Néel, die Tochter des Hugues, fährt selbst Rennen, hat schon zwei
 - Isabeau Fitz-Néel, die Tochter des Hugues, fährt selbst Rennen, hat schon zwei Bergrennen gewonnen und ist die erste Frau an der Spitze des Clubs.
 - Die Bauern im Kessel wehren sich, verlieren aber; Isabeau zahlt gut und vergisst es keinem.
 - Glenhaven Ring – Circuit Isabeau Fitz-Néel, im Tal „der Ring“; der volle Name steht in roten Buchstaben über dem Tor
-- … weitere 1 Stellen in den Fundstellen
+- … weitere 3 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Glenhaven Ring GmbH]] · [[Salzpass]] · [[Vorland]] · [[Brynn Duval]]
@@ -40,4 +40,5 @@ Isabeau Fitz-Néel, die Tochter des Hugues, fährt selbst Rennen, hat schon zwei
 - [[Gebaeudefuehrer#ST-44 · Rennstrecke mit ihren Bauten · G]]
 - [[Geschichtsbuch#Die Rennstrecke (1930er)]]
 - [[Organisationsband_Rennstrecke#1 · Überblick, Träger und Finanzierung]]
+- [[Organisationsband_Rennstrecke#2 · Geschichte]]
 - [[Viertelband_Ost#Die Straßen]]
