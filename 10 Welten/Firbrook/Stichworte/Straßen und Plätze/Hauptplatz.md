@@ -77,6 +77,7 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
   - [[Terminregister#Advent und Weihnachten]]
   - [[Terminregister#Herbst]]
   - [[Terminregister#5 · Zur Klärung]]
+  - [[Terminregister#Aus Themenband Sehenswuerdigkeiten und Tourismus · 2026-12-08]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#1 · Überblick]]
   - [[Themenband_Infrastruktur#2 · Wasser]]

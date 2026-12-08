@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-53 Jahre · 40 Schule, Kultur und Sport · Stadtverwaltung Firbrook
+53 Jahre · 40 Schule, Kultur und Sport · 40 Schule, Kultur und Sport · Kulturhaushalt rund 3 Mio. € (Themenband Kultur und Medien) · Stadtverwaltung Firbrook
 
 ## Stichworte
 - kämpft um jede Turnhalle und jede Bühne; sitzt in mehr Vereinen, als sie zählen kann

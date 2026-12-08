@@ -54,6 +54,8 @@ das Nordtor der Stadtmauer, Tor zur Unterstadt
 - [[Stadtbuch]]
   - [[Stadtbuch#Wie man hinkommt]]
   - [[Stadtbuch#Verwaltung und Ordnung]]
+- [[Terminregister]]
+  - [[Terminregister#Aus Themenband Sehenswuerdigkeiten und Tourismus · 2026-12-08]]
 - [[Themenband_Gesundheitsversorgung]]
   - [[Themenband_Gesundheitsversorgung#11 · Was quer liegt]]
 - [[Themenband_Nahverkehr]]

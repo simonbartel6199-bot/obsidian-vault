@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1279,
+ "naechste": 1280,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -4990,7 +4990,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Hélène Dupuis.md",
    "geburtsjahr": 1973,
    "zeit": null,
-   "rolle": "40 Schule, Kultur und Sport",
+   "rolle": "40 Schule, Kultur und Sport; 40 Schule, Kultur und Sport; Kulturhaushalt rund 3 Mio. € (Themenband Kultur und Medien)",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -12796,6 +12796,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Leiter der Tourist-Information; Am Hauptplatz"
+  },
+  {
+   "id": "FB-P-01279",
+   "seit": "2026-12-08",
+   "name": "Leitung Hélène Dupuis",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Leitung Hélène Dupuis.md",
+   "geburtsjahr": 1973,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Zuständig"
   }
  ],
  "weltjahr": 2026,

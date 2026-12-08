@@ -8,7 +8,7 @@
 
 **Gliederung:** nach Sachgebiet.
 
-**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes. **Abkürzungen der Fundstellen:** SB = Stadtband · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · FP Fw = Fuhrparkdokument Feuerwehr · TB NV = Themenband Nahverkehr · TB WuH = Themenband Wirtschaft und Handel · TB ST = Themenband Sehenswürdigkeiten und Tourismus · BkV = Buch der kleinen Vereine · PB Fw = Personenband Feuerwehr · ZR = dieses Register (führt selbst).
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes. **Abkürzungen der Fundstellen:** SB = Stadtband · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · FP Fw = Fuhrparkdokument Feuerwehr · TB NV = Themenband Nahverkehr · TB WuH = Themenband Wirtschaft und Handel · TB ST = Themenband Sehenswürdigkeiten und Tourismus · TB KuM = Themenband Kultur und Medien · BkV = Buch der kleinen Vereine · PB Fw = Personenband Feuerwehr · ZR = dieses Register (führt selbst).
 
 *Eintragsregeln: `Leitfaden Register und Chroniken.md`, Abschnitt 2 · `Leitfaden Worldbuilding.md`, Abschnitt 6 und 7.*
 
@@ -146,6 +146,9 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Stadtführung | 8 (Gästekarte 6, Kinder frei) | € | TB ST 2, 12 |
 | Personal Tourist-Information | rund 8, im Advent rund 14 | Personen | TB ST 12 |
 | Ruhe am Ring | sonntags ab 18 | Uhr | TB ST 13, OB Rennstrecke |
+| Kulturhaushalt der Stadt | rund 3 Mio. (rund 80 je Einwohner) | € im Jahr | TB KuM 1 |
+| Arbeitsplätze Kultur und Medien (davon Medien) | rund 180 (70) | Arbeitsplätze | TB KuM 1 |
+| Ehrenamt in der Kultur | rund 1.500 | Personen | TB KuM 1 |
 | Herkunft der Gäste: eigenes Land / Ausland | rund zwei Drittel / ein Drittel | – | TB ST 11 |
 | Eintritt Schaubergwerk / Führung Caisteal Nèill | 8 (Gästekarte 7, Kinder 4) / 4 (Gästekarte 3) | € | TB ST 10 |
 | Gäste mit Anreise per Bahn | rund ein Drittel (Advent fast die Hälfte), rund 100.000 | im Jahr | TB ST 9 |

@@ -196,7 +196,7 @@ Die Verwaltung hat **14** Dienstwagen und **2** Lastenräder. Alle fahren elektr
 | **Kirstie Napier** | 57 | 33 Bürgerbüro und 34 Standesamt | hat die halbe Stadt getraut und erinnert sich an jedes Paar |
 | **Marco Ferraro** | 47 | 36 Straßenverkehr, Zulassung und Führerscheine | Autonarr und Mitglied im Automobilclub; muss die Bergrennen genehmigen, die er selbst gern fahren würde |
 | **Kofi Lindqvist** | 52 | 37 Brand- und Katastrophenschutz | der „Inspektor“ der Feuerwehr, einziger mit Büro im Rathaus (Personenband Feuerwehr) |
-| **Hélène Dupuis** | 53 | 40 Schule, Kultur und Sport | kämpft um jede Turnhalle und jede Bühne; sitzt in mehr Vereinen, als sie zählen kann |
+| **Hélène Dupuis** | 53 | 40 Schule, Kultur und Sport; Kulturhaushalt rund 3 Mio. € (Themenband Kultur und Medien) | kämpft um jede Turnhalle und jede Bühne; sitzt in mehr Vereinen, als sie zählen kann |
 | **Rebekka Stern** | 46 | 50 Sozialamt | ruhig, genau und unbestechlich; kennt die Armut hinter den hübschen Fassaden |
 | **Carys Morgan** | 40 | 51 Jugendamt | jüngste Amtsleiterin, kam aus der Stadt draußen ins Tal und hat das Amt umgekrempelt |
 | **Dr. Sirona Antoniou** | 54 | 53 Gesundheitsamt, Amtsärztin | kommt jedes Quartal unangemeldet ins Wasserlabor der Stadtwerke und lässt sich von Hana Tanaka die Proben zeigen |

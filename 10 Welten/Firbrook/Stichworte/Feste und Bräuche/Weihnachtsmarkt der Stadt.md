@@ -32,6 +32,7 @@ Weihnachtsmarkt der Stadt
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
+  - [[Terminregister#Aus Themenband Sehenswuerdigkeiten und Tourismus · 2026-12-08]]
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#Das Licht (1899–1900)]]
