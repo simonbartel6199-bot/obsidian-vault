@@ -8,7 +8,7 @@
 
 **Gliederung:** nach Sachgebiet.
 
-**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes. **Abkürzungen der Fundstellen:** SB = Stadtband · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · FP Fw = Fuhrparkdokument Feuerwehr · TB NV = Themenband Nahverkehr · TB WuH = Themenband Wirtschaft und Handel · TB ST = Themenband Sehenswürdigkeiten und Tourismus · PB Fw = Personenband Feuerwehr · ZR = dieses Register (führt selbst).
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes. **Abkürzungen der Fundstellen:** SB = Stadtband · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · FP Fw = Fuhrparkdokument Feuerwehr · TB NV = Themenband Nahverkehr · TB WuH = Themenband Wirtschaft und Handel · TB ST = Themenband Sehenswürdigkeiten und Tourismus · BkV = Buch der kleinen Vereine · PB Fw = Personenband Feuerwehr · ZR = dieses Register (führt selbst).
 
 *Eintragsregeln: `Leitfaden Register und Chroniken.md`, Abschnitt 2 · `Leitfaden Worldbuilding.md`, Abschnitt 6 und 7.*
 
@@ -119,6 +119,8 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Busse (Ebusco 6 + Solaris 18) | 24 | Busse | TB NV 1 |
 | Züge (Desiro HC 3 + Talent 2 3) | 6 | Züge | TB NV 1 |
 | Plätze im Dampfzug | 200 | Plätze | TB NV 8 |
+| Edelweiß-Express: Plätze / Länge / Wagen | rund 170 / rund 152 m / 5 | – | TB NV 8 |
+| Mitglieder Eisenbahnfreunde Firbrook (aktiv) | rund 120 (25) | Mitglieder | BkV 3 |
 | Kabinen der Seilbahn | 4 | Kabinen, je ca. 60 Personen | TB NV 1 |
 | Beschäftigte der Verkehrsbetriebe | ca. 315 | Personen | TB NV 1 |
 | Arbeitsplätze in der Stadt | rund 16.900 | Arbeitsplätze | TB WuH 1, Gesellschaftsstruktur 1 |

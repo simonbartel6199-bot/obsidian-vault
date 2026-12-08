@@ -18,8 +18,8 @@
 | **Straßenbahnwagen** | **16** DÜWAG GT8 (Zweirichtung) · **10** DÜWAG ET12 „Tatzelwurm“ (Einrichtung) |
 | **Bus** | **8** Linien: Regionalbus Vorland, Passbus Salzpass, Passbus Pilgrims Pass, Wanderbus Nord und Süd (Sommer), Skibus (Winter), Shuttle Arena und Shuttle Stadion (Spieltage) |
 | **Busse** | **6** Ebusco 3.0, 12 m (Pässe) · **18** Solaris Urbino 12 electric (Tal) — alle elektrisch |
-| **Bahn** | Regionalexpress stündlich in die nächste große Stadt · Regionalbahn stündlich mit Halt in Neelville · Dampfzug nach Neelville im Sommer und im Advent |
-| **Züge** | **3** Siemens Desiro HC (RE, Doppelstock) · **3** Talent 2 (RB) · Dampflok **24 001** mit **5** Wagen und Gepäckwagen |
+| **Bahn** | Regionalexpress stündlich in die nächste große Stadt · Regionalbahn stündlich mit Halt in Neelville · Dampfzug nach Neelville im Sommer und im Advent · Edelweiß-Express für Sonderfahrten (beide Eisenbahnfreunde Firbrook) |
+| **Züge** | **3** Siemens Desiro HC (RE, Doppelstock) · **3** Talent 2 (RB) · Dampflok **24 001** mit **5** Wagen und Gepäckwagen · **Edelweiß-Express**, BR 103 mit **5** Wagen |
 | **Seilbahn** | Pendelbahn in **2** Abschnitten, Tal-, Mittel- und Bergstation, **4** Kabinen für je **ca. 60** Personen |
 | **Knoten** | Bahnhofsplatz: Bahn, Busbahnhof, Linien 1, 3 und E |
 | **Betriebsanlagen** | Straßenbahn-Betriebshof und Busdepot an der Isabeaustraße |
@@ -228,7 +228,7 @@ Die beiden O 307 tragen eigene Weihnachtslackierungen:
 
 Die Talent 2 fahren in Tannengrün mit Fensterband in Elfenbein und Goldstreifen, an beiden Fronten eine **orangene Reflexkontur**.
 
-**Der Dampfzug.**
+**Der Dampfzug.** Die Lok und ihre Wagen gehören der Stadt; gefahren und gepflegt werden sie von den **Eisenbahnfreunden Firbrook e. V.** (Buch der kleinen Vereine), die den Zug im Auftrag der Stadt betreiben und dafür einen Zuschuss bekommen.
 
 | | |
 |---|---|
@@ -238,17 +238,29 @@ Die Talent 2 fahren in Tannengrün mit Fensterband in Elfenbein und Goldstreifen
 | **Plätze** | **200** |
 | **Farben** | Lok und Tender Tannengrün mit roten Akzenten: rote Räder, Kuppelstange, Pufferbohlen und Zierlinien, Kesselbänder in Gold. Wagen Tannengrün mit roten Zierlinien, Fensterrahmen und Konturen in Gold |
 | **Fahrten** | zwei Hin- und Rückfahrten am Tag |
-| **Geschichte** | **1927** neu ins Tal; zog über vierzig Jahre die Personenzüge. **1967**, bei der Elektrifizierung, sollte sie verkauft werden; die Leute vom Schuppen gaben sie nicht her, und die Stadt behielt sie mit den alten Wagen, offiziell als „Reserve bei Schnee“. Sie ist nie weg gewesen. |
+| **Geschichte** | **1927** neu ins Tal; zog über vierzig Jahre die Personenzüge. **1967**, bei der Elektrifizierung, sollte sie verkauft werden; die Leute vom Schuppen gaben sie nicht her, und die Stadt behielt sie mit den alten Wagen, offiziell als „Reserve bei Schnee“. Im selben Jahr gründeten die Leute vom Schuppen die Eisenbahnfreunde. Sie ist nie weg gewesen. |
 
 In Neelville setzt die Lok über ein Umsetzgleis am Haltepunkt um und fährt mit dem Tender voraus zurück. In der Stadt wird sie auf der **Drehscheibe** am **Lokschuppen** am Bahnhof gewendet; dort steht der ganze Zug das ganze Jahr (Gebäudeführer ST-61). Im Advent fährt der Zug mit Tannengrün an den Wagen, Sternen in den Fenstern und Glühwein im Gepäckwagen; am Nikolaustag fährt der Nikolaus mit.
 
-**Die Dampfmannschaft.** Zwei Mannschaften aus Lokführer und Heizer, dazu Reserve:
+**Die Dampfmannschaft.** Die Mannschaft der Eisenbahnfreunde: zwei Mannschaften aus Lokführer und Heizer, dazu Reserve, alle im Ehrenamt. Wer beruflich bei den Verkehrsbetrieben fährt, wird an den Fahrtagen freigestellt.
 
-> **Ciara Hadley (29), Lokführerin** — die jüngste Dampflokführerin, die das Tal je hatte; Prüfung auf der 24 001 mit Wilf daneben, seit letztem Jahr Leiterin der Dampfmannschaft.
+> **Ciara Hadley (29), Lokführerin** — die jüngste Dampflokführerin, die das Tal je hatte; Prüfung auf der 24 001 mit Wilf daneben, seit letztem Jahr Leiterin der Dampfmannschaft und Vorsitzende der Eisenbahnfreunde; beruflich fährt sie RE und RB der Verkehrsbetriebe.
 
-> **Wilf Greenwood (76), Lokführer im Ehrenamt** — fuhr die 24 001 schon vor 1967 als junger Heizer und hielt am Tag der Elektrifizierung die Tür des Schuppens zu.
+> **Wilf Greenwood (76), Lokführer im Ehrenamt** — fuhr die 24 001 schon vor 1967 als junger Heizer und hielt am Tag der Elektrifizierung die Tür des Schuppens zu; jüngstes Gründungsmitglied und Ehrenvorsitzender der Eisenbahnfreunde.
 
 > **Ioan Bowen (36), Lokführer** — hat bei Wilf gelernt und fährt sonst den RE.
+
+**Der Edelweiß-Express.**
+
+| | |
+|---|---|
+| **Lok** | **103 113**, Baureihe 103, elektrisch, **200 km/h**, in Creme und Purpurrot |
+| **Wagen** | **5** Wagen der 1960er: zwei Abteilwagen 1. Klasse, Speisewagen, Aussichtswagen mit Glaskuppel, Barwagen |
+| **Länge und Plätze** | rund **152 m** mit Lok, passt an die Bahnsteige von **160 m**; rund **170** Plätze |
+| **Eigentum** | Eisenbahnfreunde Firbrook; die Wagen in den **1990er** Jahren nach und nach gekauft und restauriert, die Lok **2015** |
+| **Abstellung** | Wagenhalle der Eisenbahnfreunde auf dem Gelände des Straßenbahn-Betriebshofs an der Isabeaustraße, **160 × 8 m**, Normalspur, von den Verkehrsbetrieben gemietet; Gleis vom Anschlussgleis Heizkraftwerk mit Bahnübergang über die Südostachse; zum Einsteigen fährt der Zug leer an den Bahnhof |
+| **Fahrten** | Ausflugsfahrten der Talbewohner, Vereinsfahrten, feste Fahrten im Jahr; man kann ihn für Anlässe mieten; keine Gästefahrten |
+| **Mannschaft** | die Lokführer der Eisenbahnfreunde, Zugbegleitung und Speisewagen im Ehrenamt |
 
 > **Grant Moffat (47), Heizer** — weiß genau, wie viel Kohle die Steigung zum Bahnhof braucht.
 

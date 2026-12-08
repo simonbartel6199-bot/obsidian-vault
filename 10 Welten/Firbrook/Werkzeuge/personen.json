@@ -2222,8 +2222,8 @@
  {
   "name": "Ciara Hadley",
   "alter": 29,
-  "rolle": "Lokführerin und Leiterin der Dampfmannschaft",
-  "text": "an den Fahrtagen vor Sonnenaufgang am Lokschuppen, um die 24 001 anzuheizen (Themenband Nahverkehr). Isst danach im Bahnhofsrestaurant immer dasselbe und behauptet, die Lok merke es, wenn sie etwas anderes bestellt.",
+  "rolle": "Lokführerin und Leiterin der Dampfmannschaft, Vorsitzende der Eisenbahnfreunde",
+  "text": "fährt beruflich RE und RB; an den Fahrtagen vor Sonnenaufgang am Lokschuppen, um die 24 001 anzuheizen (Themenband Nahverkehr). Isst danach im Bahnhofsrestaurant immer dasselbe und behauptet, die Lok merke es, wenn sie etwas anderes bestellt.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Am Bahnhof",
   "kopf": [
@@ -2237,7 +2237,7 @@
  {
   "name": "Wilf Greenwood",
   "alter": 76,
-  "rolle": "Lokführer im Ehrenamt",
+  "rolle": "Lokführer im Ehrenamt, Ehrenvorsitzender der Eisenbahnfreunde",
   "text": "sitzt an Fahrtagen auf der Bank neben der Drehscheibe und sieht zu, wie Ciara die Lok dreht (Themenband Nahverkehr). Erklärt jedem Kind, das stehen bleibt, warum eine Dampflok nicht rückwärts fahren mag, und jedem Erwachsenen, warum die Elektrifizierung ein Fehler war.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Am Bahnhof",
@@ -6462,7 +6462,7 @@
    "Kapitel 2 · Sport",
    "TV Firbrook 1848"
   ],
-  "zeile": 58,
+  "zeile": 59,
   "art": "zelle"
  },
  {
@@ -6477,7 +6477,7 @@
    "Kapitel 2 · Sport",
    "FC Klosterbrunn"
   ],
-  "zeile": 72,
+  "zeile": 73,
   "art": "zelle"
  },
  {
@@ -6492,7 +6492,7 @@
    "Kapitel 2 · Sport",
    "SC Firbrook"
   ],
-  "zeile": 102,
+  "zeile": 103,
   "art": "zelle"
  },
  {
@@ -6507,7 +6507,7 @@
    "Kapitel 2 · Sport",
    "Firbrook Curling Club"
   ],
-  "zeile": 117,
+  "zeile": 118,
   "art": "zelle"
  },
  {
@@ -6522,7 +6522,7 @@
    "Kapitel 2 · Sport",
    "Ruderclub Firwater"
   ],
-  "zeile": 131,
+  "zeile": 132,
   "art": "zelle"
  },
  {
@@ -6537,7 +6537,7 @@
    "Kapitel 2 · Sport",
    "Bergsteigerverein Firbrook"
   ],
-  "zeile": 145,
+  "zeile": 146,
   "art": "zelle"
  },
  {
@@ -6552,7 +6552,7 @@
    "Kapitel 2 · Sport",
    "Bergsteigerverein Firbrook"
   ],
-  "zeile": 146,
+  "zeile": 147,
   "art": "zelle"
  },
  {
@@ -6567,7 +6567,7 @@
    "Kapitel 2 · Sport",
    "Schachclub Firbrook"
   ],
-  "zeile": 160,
+  "zeile": 161,
   "art": "zelle"
  },
  {
@@ -6582,7 +6582,7 @@
    "Kapitel 2 · Sport",
    "Automobilclub Salzpass"
   ],
-  "zeile": 175,
+  "zeile": 176,
   "art": "zelle"
  },
  {
@@ -6597,7 +6597,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Norden-Verein Wiek"
   ],
-  "zeile": 191,
+  "zeile": 192,
   "art": "zelle"
  },
  {
@@ -6612,7 +6612,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Gälische Gesellschaft Firbrook"
   ],
-  "zeile": 205,
+  "zeile": 206,
   "art": "zelle"
  },
  {
@@ -6628,7 +6628,7 @@
    "Gälische Gesellschaft Firbrook",
    "Firbrook Pipe Band"
   ],
-  "zeile": 218,
+  "zeile": 219,
   "art": "zelle"
  },
  {
@@ -6643,7 +6643,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Ritterschaft vom Burghügel"
   ],
-  "zeile": 233,
+  "zeile": 234,
   "art": "zelle"
  },
  {
@@ -6658,7 +6658,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Laienbühne Firbrook"
   ],
-  "zeile": 255,
+  "zeile": 256,
   "art": "zelle"
  },
  {
@@ -6673,7 +6673,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Turmverein"
   ],
-  "zeile": 269,
+  "zeile": 270,
   "art": "zelle"
  },
  {
@@ -6688,7 +6688,22 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Grubenverein Candlewick"
   ],
-  "zeile": 283,
+  "zeile": 284,
+  "art": "zelle"
+ },
+ {
+  "name": "Ciara Hadley",
+  "alter": 29,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Eisenbahnfreunde Firbrook",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 3 · Kultur und Brauchtum",
+   "Eisenbahnfreunde Firbrook"
+  ],
+  "zeile": 298,
   "art": "zelle"
  },
  {
@@ -6703,7 +6718,7 @@
    "Kapitel 4 · Natur und Land",
    "Kleingartenverein Firbrook"
   ],
-  "zeile": 299,
+  "zeile": 314,
   "art": "zelle"
  },
  {
@@ -6718,7 +6733,7 @@
    "Kapitel 4 · Natur und Land",
    "Angelverein Firwater"
   ],
-  "zeile": 313,
+  "zeile": 328,
   "art": "zelle"
  },
  {
@@ -6733,7 +6748,7 @@
    "Kapitel 4 · Natur und Land",
    "Imkerverein Firbrook und Tal"
   ],
-  "zeile": 327,
+  "zeile": 342,
   "art": "zelle"
  },
  {
@@ -6748,7 +6763,7 @@
    "Kapitel 4 · Natur und Land",
    "Käsergilde vom Tal"
   ],
-  "zeile": 341,
+  "zeile": 356,
   "art": "zelle"
  },
  {
@@ -6763,7 +6778,7 @@
    "Kapitel 4 · Natur und Land",
    "Landfrauen Firbrook und Tal"
   ],
-  "zeile": 359,
+  "zeile": 374,
   "art": "zelle"
  },
  {
@@ -6778,7 +6793,7 @@
    "Kapitel 5 · Jugend",
    "Pfadfinderstamm Firbrook"
   ],
-  "zeile": 375,
+  "zeile": 390,
   "art": "zelle"
  },
  {
@@ -6793,7 +6808,7 @@
    "Kapitel 6 · Chöre und Musik",
    "Blaskapelle Neelville"
   ],
-  "zeile": 391,
+  "zeile": 406,
   "art": "zelle"
  },
  {
@@ -6808,7 +6823,7 @@
    "Kapitel 6 · Chöre und Musik",
    "Blaskapelle Neelville"
   ],
-  "zeile": 392,
+  "zeile": 407,
   "art": "zelle"
  },
  {
@@ -6823,7 +6838,7 @@
    "Kapitel 6 · Chöre und Musik",
    "Kirchenchor St. Dónal der Unterstadt"
   ],
-  "zeile": 406,
+  "zeile": 421,
   "art": "zelle"
  },
  {
@@ -6838,7 +6853,7 @@
    "Kapitel 6 · Chöre und Musik",
    "Kirchenchor St. Dónal der Unterstadt"
   ],
-  "zeile": 407,
+  "zeile": 422,
   "art": "zelle"
  },
  {
@@ -6853,7 +6868,7 @@
    "Kapitel 6 · Chöre und Musik",
    "Kirchenchor Neelville"
   ],
-  "zeile": 421,
+  "zeile": 436,
   "art": "zelle"
  },
  {
@@ -6868,7 +6883,7 @@
    "Kapitel 6 · Chöre und Musik",
    "Kirchenchor Neelville"
   ],
-  "zeile": 422,
+  "zeile": 437,
   "art": "zelle"
  },
  {
@@ -6883,7 +6898,7 @@
    "Kapitel 7 · Gruppen und Runden",
    "Stammtisch der Fischerfamilien"
   ],
-  "zeile": 438,
+  "zeile": 453,
   "art": "zelle"
  },
  {
@@ -6898,7 +6913,7 @@
    "Kapitel 7 · Gruppen und Runden",
    "Stammtisch der Ehemaligen"
   ],
-  "zeile": 451,
+  "zeile": 466,
   "art": "zelle"
  },
  {
@@ -6913,7 +6928,7 @@
    "Kapitel 7 · Gruppen und Runden",
    "Stammtisch der Feuerwehrleute"
   ],
-  "zeile": 464,
+  "zeile": 479,
   "art": "zelle"
  },
  {
@@ -19023,7 +19038,7 @@
   "name": "Ciara Hadley",
   "alter": 29,
   "rolle": "Lokführerin",
-  "text": "die jüngste Dampflokführerin, die das Tal je hatte; Prüfung auf der 24 001 mit Wilf daneben, seit letztem Jahr Leiterin der Dampfmannschaft.",
+  "text": "die jüngste Dampflokführerin, die das Tal je hatte; Prüfung auf der 24 001 mit Wilf daneben, seit letztem Jahr Leiterin der Dampfmannschaft und Vorsitzende der Eisenbahnfreunde; beruflich fährt sie RE und RB der Verkehrsbetriebe.",
   "band": "Themenband_Nahverkehr",
   "abschnitt": "5 · Die Bahn",
   "kopf": [
@@ -19037,7 +19052,7 @@
   "name": "Wilf Greenwood",
   "alter": 76,
   "rolle": "Lokführer im Ehrenamt",
-  "text": "fuhr die 24 001 schon vor 1967 als junger Heizer und hielt am Tag der Elektrifizierung die Tür des Schuppens zu.",
+  "text": "fuhr die 24 001 schon vor 1967 als junger Heizer und hielt am Tag der Elektrifizierung die Tür des Schuppens zu; jüngstes Gründungsmitglied und Ehrenvorsitzender der Eisenbahnfreunde.",
   "band": "Themenband_Nahverkehr",
   "abschnitt": "5 · Die Bahn",
   "kopf": [
@@ -19072,7 +19087,7 @@
    "Themenband Nahverkehr",
    "5 · Die Bahn"
   ],
-  "zeile": 253,
+  "zeile": 265,
   "art": "prosa"
  },
  {
@@ -19086,7 +19101,7 @@
    "Themenband Nahverkehr",
    "5 · Die Bahn"
   ],
-  "zeile": 255,
+  "zeile": 267,
   "art": "prosa"
  },
  {
@@ -19100,7 +19115,7 @@
    "Themenband Nahverkehr",
    "5 · Die Bahn"
   ],
-  "zeile": 257,
+  "zeile": 269,
   "art": "prosa"
  },
  {

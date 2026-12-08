@@ -210,9 +210,9 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 **Cameron Ferguson (49), Bahnhofsrestaurant** — kocht unter der Kassettendecke für Reisende und für das halbe Viertel, das mittags kommt. Kennt den Fahrplan auswendig und serviert so, dass jeder seinen Zug bekommt; wer trotzdem zu spät ist, bekommt einen Nachtisch auf Kosten des Hauses.
 
-**Ciara Hadley (29), Lokführerin und Leiterin der Dampfmannschaft** — an den Fahrtagen vor Sonnenaufgang am Lokschuppen, um die 24 001 anzuheizen (Themenband Nahverkehr). Isst danach im Bahnhofsrestaurant immer dasselbe und behauptet, die Lok merke es, wenn sie etwas anderes bestellt.
+**Ciara Hadley (29), Lokführerin und Leiterin der Dampfmannschaft, Vorsitzende der Eisenbahnfreunde** — fährt beruflich RE und RB; an den Fahrtagen vor Sonnenaufgang am Lokschuppen, um die 24 001 anzuheizen (Themenband Nahverkehr). Isst danach im Bahnhofsrestaurant immer dasselbe und behauptet, die Lok merke es, wenn sie etwas anderes bestellt.
 
-**Wilf Greenwood (76), Lokführer im Ehrenamt** — sitzt an Fahrtagen auf der Bank neben der Drehscheibe und sieht zu, wie Ciara die Lok dreht (Themenband Nahverkehr). Erklärt jedem Kind, das stehen bleibt, warum eine Dampflok nicht rückwärts fahren mag, und jedem Erwachsenen, warum die Elektrifizierung ein Fehler war.
+**Wilf Greenwood (76), Lokführer im Ehrenamt, Ehrenvorsitzender der Eisenbahnfreunde** — sitzt an Fahrtagen auf der Bank neben der Drehscheibe und sieht zu, wie Ciara die Lok dreht (Themenband Nahverkehr). Erklärt jedem Kind, das stehen bleibt, warum eine Dampflok nicht rückwärts fahren mag, und jedem Erwachsenen, warum die Elektrifizierung ein Fehler war.
 
 **Odile Charbonneau (58), Empfangschefin im Grand Hôtel de la Gare** — steht seit dreißig Jahren hinter dem Empfang aus Mahagoni unter den vier Uhren mit den Zeiten der großen Städte. Hat in all den Jahren keine einzige davon nachgestellt, denn „die Gäste sollen sehen, dass anderswo die Zeit anders geht“.
 

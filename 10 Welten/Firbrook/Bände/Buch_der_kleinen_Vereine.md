@@ -44,6 +44,7 @@
 | 26 | Stammtisch der Fischerfamilien | Gruppen und Runden | Fischerwiek, Gasthaus Zum Netz | Kapitel 7 |
 | 27 | Stammtisch der Ehemaligen | Gruppen und Runden | Altstadt, Gasthaus an der Salzbrücke | Kapitel 7 |
 | 28 | Stammtisch der Feuerwehrleute | Gruppen und Runden | Ost, Wirtshaus am Eannaplatz | Kapitel 7 |
+| 29 | Eisenbahnfreunde Firbrook | Kultur und Brauchtum; Dampfzug und Edelweiß-Express | Gartenfeld, Lokschuppen am Bahnhof | Kapitel 3 |
 
 ## Kapitel 2 · Sport
 
@@ -285,6 +286,20 @@ Ohne den Turmverein stünde der älteste Bau der Altstadt vielleicht nicht mehr.
 | **Feste Termine** | Mettenschicht und Lichterzug am dritten Advent; Saisonbeginn der Führungen im Frühjahr; Barbaratag am 4. Dezember mit dem Licht am Mundloch |
 
 Der Verein hat dem Dorf das Bergwerk zurückgegeben, diesmal ohne Silber. Wer in Candlewick aufwächst, führt irgendwann einmal eine Gruppe durch den Stollen, und fast jeder kann die elf Namen auswendig.
+
+### Eisenbahnfreunde Firbrook
+
+| | |
+|---|---|
+| **Name** | Eisenbahnfreunde Firbrook e. V. |
+| **Gegründet** | 1967, von den Leuten vom Schuppen, die die 24 001 bei der Elektrifizierung nicht hergaben; Wilf Greenwood als jüngstes Gründungsmitglied |
+| **Mitglieder** | rund 120, davon rund 25 aktiv in Dampfmannschaft, Zugbegleitung, Werkstatt und Speisewagen |
+| **Ort** | Lokschuppen mit Drehscheibe am Bahnhof (GF ST-61), Straße am Bahnhof 50; Wagenhalle für den Edelweiß-Express auf dem Gelände des Straßenbahn-Betriebshofs an der Isabeaustraße |
+| **Vorsitz** | **Ciara Hadley** (29), Lokführerin und Leiterin der Dampfmannschaft; **Wilf Greenwood** (76) Ehrenvorsitzender |
+| **Was er tut** | fährt und pflegt den Dampfzug der Stadt mit der 24 001 im Auftrag der Stadt; besitzt und fährt den Edelweiß-Express, eine BR 103 mit fünf Wagen der 1960er, für Ausflugsfahrten der Talbewohner, Vereinsfahrten, feste Fahrten im Jahr und Fahrten, die man für Anlässe mieten kann; bezahlt das aus Fahrkarten, Mieten, Beiträgen und dem Zuschuss der Stadt für die 24 001 |
+| **Feste Termine** | Fahrtage des Dampfzugs (Themenband Nahverkehr); feste Fahrten des Edelweiß-Express *(Tag offen)* |
+
+Was 1967 eine Tür war, die ein junger Heizer zuhielt, ist heute ein Verein mit zwei Zügen. Die Wagen des Edelweiß-Express haben die Mitglieder in den 1990er Jahren einzeln aufgespürt und in vielen Wintern restauriert; die Lok kam 2015 dazu.
 
 ## Kapitel 4 · Natur und Land
 

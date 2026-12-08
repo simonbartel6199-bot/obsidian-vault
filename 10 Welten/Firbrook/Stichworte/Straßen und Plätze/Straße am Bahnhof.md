@@ -26,6 +26,8 @@ vor der Front des Bahnhofs
 - [[Viertelband_Gartenfeld]]
   - [[Viertelband_Gartenfeld#Die Straßen]]
   - [[Viertelband_Gartenfeld#Adressen]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Eisenbahnfreunde Firbrook]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-23 · Bahnhof mit Bahnhofsplatz · A]]
   - [[Gebaeudefuehrer#ST-61 · Lokschuppen mit Drehscheibe am Bahnhof · B]]

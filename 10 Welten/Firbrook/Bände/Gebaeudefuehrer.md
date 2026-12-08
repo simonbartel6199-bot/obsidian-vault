@@ -1561,9 +1561,9 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 **Geschichte**
 - **1901 · Der Schuppen:** Mit dem neuen Bahnhof baut der Bahnbaumeister Octave Lemaire den Lokschuppen für die Dampfloks, die die Kurgäste ins Tal ziehen. Er hält sich an die Formen, die Hippolyte de la Haye am Bahnhof gesetzt hat, und lässt sich bei Eisen und Glas mehr Freiheit.
 - **1927 · Die 24 001:** Die Lok kommt neu ins Tal und zieht über vierzig Jahre die Personenzüge.
-- **1967 · Die Elektrifizierung:** Der erste elektrische Zug fährt; die 24 001 soll verkauft werden. Die Leute vom Schuppen geben sie nicht her, der junge Heizer Wilf Greenwood hält am letzten Tag die Tür des Schuppens zu. Die Stadt behält die Lok, offiziell als „Reserve bei Schnee“, dazu die alten Wagen der Strecke.
+- **1967 · Die Elektrifizierung:** Der erste elektrische Zug fährt; die 24 001 soll verkauft werden. Die Leute vom Schuppen geben sie nicht her, der junge Heizer Wilf Greenwood hält am letzten Tag die Tür des Schuppens zu. Die Stadt behält die Lok, offiziell als „Reserve bei Schnee“; im selben Jahr gründen die Leute vom Schuppen die Eisenbahnfreunde Firbrook, dazu die alten Wagen der Strecke.
 - **Seitdem:** Sie ist nie weg gewesen. Im Schuppen, in dem sie immer stand, wird sie gepflegt und fährt Sonderzüge im Sommer und im Advent.
-- **Heute:** Hier wohnt der Dampfzug der Verkehrsbetriebe; an Fahrtagen wird die Lok frühmorgens angeheizt, und man sieht den Rauch über dem Gleisfeld. Die Dampfmannschaft führt Lokführerin Ciara Hadley.
+- **Heute:** Hier wohnt der Dampfzug; die Lok gehört der Stadt, gefahren wird sie von den Eisenbahnfreunden Firbrook; an Fahrtagen wird die Lok frühmorgens angeheizt, und man sieht den Rauch über dem Gleisfeld. Die Dampfmannschaft führt Lokführerin Ciara Hadley.
 
 - **Halle:** **74 × 15 m**, zwei Stände nebeneinander, links für die Lok, rechts für den ganzen Wagenzug aus fünf Wagen und dem Gepäckwagen (**ca. 66 m**). Traufe **7,2 m**, First **ca. 11,5 m**.
 - **Wände:** heller Kalkstein über einem Sockel aus grauem Granit (**1 m**), zwei Bänder aus rosa Marmor, Pilaster mit Kapitellen im Abstand von **6,2 m**; unter der Traufe ein Gesims mit Zahnschnitt.

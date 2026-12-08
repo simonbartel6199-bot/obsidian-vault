@@ -4896,6 +4896,14 @@ _soa_d = _dicht(_soa, 10.0); _st = np.gradient(_soa_d, axis=0); _st /= np.hypot(
 _sn = np.where((_sn[:, 1] > 0)[:, None], _sn, -_sn)
 GLEIS_HKW = np.vstack([_gbp(20, 215)[None, :], _soa_d + _sn * 20, HEIZKRAFTWERK.mean(0)[None, :]])
 _gbl(GLEIS_HKW, P["kontur"], 1.2, "Anschlussgleis Heizkraftwerk entlang der Südostachse")
+# Wagenhalle der Eisenbahnfreunde: Normalspur, auf dem Gelände des Straßenbahn-Betriebshofs, 160 x 8 m, Gleis vom Anschlussgleis Heizkraftwerk über die Südostachse
+_wh = _rechteck(_bp, _bu, _bv, 30, 190, 92, 100)
+_gbg(_wh, P["bau"], "Wagenhalle der Eisenbahnfreunde Firbrook für den Edelweiß-Express, 160 x 8 m, Normalspur, von den Verkehrsbetrieben gemietet", 0.95, 0.5)
+_whe = _bp + _bu * 205 + _bv * 96
+_hk = _soa_d + _sn * 20; _hk0 = _hk[np.argmin(np.hypot(*(_hk - (_bp + _bu * 215)).T))]
+GLEIS_WAGENHALLE = np.array([_hk0, _bp + _bu * 210 + _bv * 40, _whe, _bp + _bu * 30 + _bv * 96])
+_gbl(GLEIS_WAGENHALLE, P["kontur"], 1.0, "Gleis zur Wagenhalle der Eisenbahnfreunde, Normalspur, mit Bahnübergang über die Südostachse")
+_c = (_bp + _bu * 110 + _bv * 96); txt(_c[0], _c[1] - 8, "Wagenhalle Eisenbahnfreunde", 10, P["schrift"], italic=True)
 _c = _gbp(240, 145); txt(_c[0] + 120, _c[1], "Güterbahnhof", 18, P["schrift"], italic=True, anchor="start")
 print("GUETERBAHNHOF", dict(ha=round(area(GUETERBAHNHOF) / 1e4, 2), gewerbe_m=round(float(np.sum(np.hypot(*np.diff(GLEIS_GEWERBE, axis=0).T)))), hkw_m=round(float(np.sum(np.hypot(*np.diff(GLEIS_HKW, axis=0).T))))))
 # Allee der Herluinstraße (Südachse in Gartenfeld): Linden beiderseits, Abstand 12 m
