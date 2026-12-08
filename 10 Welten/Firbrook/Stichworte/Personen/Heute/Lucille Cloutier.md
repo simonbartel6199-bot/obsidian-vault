@@ -21,9 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hat die neue Schule an der FitzHamonstraße vom ersten Tag an aufgebaut und jedes Fach selbst eingeräumt
 - Läutet morgens die alte Handglocke aus der Gärtnerkirche, die Lindsay Gray ihr geliehen hat, und hat jeder Klasse ein Beet am Proinsiasplatz besorgt
 - Wohnt in einem Fachwerkhaus am Tomatenweg und sitzt abends mit den Nachbarinnen auf der Bank vor der Bäckerei Fontaine
-- hat die neue Schule vom ersten Tag an aufgebaut und jedes Fach selbst eingeräumt
-- Läutet morgens die alte Handglocke aus der Gärtnerkirche, die Lindsay Gray ihr geliehen hat, und hat jeder Klasse ein Beet am Proinsiasplatz besorgt
-- Wohnt in einem Fachwerkhaus am Tomatenweg und sitzt abends mit den Nachbarinnen auf der Bank vor der Bäckerei Fontaine
+- hat die neue Schule vom ersten Tag an aufgebaut und jedes Fach selbst eingeräumt (Buch der Menschen, Gartenfeld)
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Wohngebiet am Rand (Gartenfeld)]] · [[FitzHamonstraße]] · [[Lindsay Gray]] · [[Proinsiasplatz]]

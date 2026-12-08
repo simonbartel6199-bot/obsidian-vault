@@ -213,7 +213,7 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 
 **Saga Rushworth (32), Hebamme** — hat in fünf Jahren rund dreihundert Kinder des Tals auf die Welt geholt und schreibt jedem einen Zettel mit Datum, Uhrzeit und Wetter; wohnt über der Apotheke am Park und hört nachts das Telefon schon im Schlaf.
 
-**Eryn Douglas (33), Hebamme** — fährt zu den Familien in der Stadt und in den Dörfern und hat die halbe Kita auf die Welt geholfen.
+**Eryn Douglas (33), Hebamme** — fährt zu den Familien in der Stadt und in den Dörfern (Buch der Menschen).
 
 **Nachwuchs.** Imani Okonkwo-Lang (27) studiert Hebammenkunde und ist in der Feuerwehr (Personenband Feuerwehr).
 

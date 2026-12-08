@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - fährt zu den Familien in der Stadt und in den Dörfern und hat die halbe Kita auf die Welt geholfen
 - Mutter von Fiadh Douglas
-- fährt zu den Familien in der Stadt und in den Dörfern und hat die halbe Kita auf die Welt geholfen
+- fährt zu den Familien in der Stadt und in den Dörfern (Buch der Menschen)
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Fiadh Douglas]]
