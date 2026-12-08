@@ -461,7 +461,7 @@ Wenn Amt 32 nach der Entscheidung der Lawinenkommission einen Pass sperrt, sperr
 |---|---|
 | **Januar bis März** | Winter an den Pässen, Eis- und Schneerennen an der Rennstrecke, Heimspiele in der Arena |
 | **April** | Motorräder aus der Halle, Reifenwechsel |
-| **Mai bis September** | Rennen an der Rennstrecke, Bergrennen am Salzpass, Radgruppen über die Pässe, Fahrradprüfung der vierten Klassen |
+| **Mai bis September** | Rennen an der Rennstrecke, historisches Rennen *(Entwurf)*, Radgruppen über die Pässe, Fahrradprüfung der vierten Klassen |
 | **Erster Schultag** | Johannes Doucet und Ronnie Morrison am Zebrastreifen vor der Grundschule Unterstadt |
 | **Oktober und November** | Reifenwechsel im Hof, Motorräder in die Halle, Martinsumzug am 11. November |
 | **Advent** | Weihnachtsmarkt, die meisten Betrugsanzeigen des Jahres |

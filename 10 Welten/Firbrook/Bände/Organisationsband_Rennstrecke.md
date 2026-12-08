@@ -401,3 +401,22 @@ An allen 18 Posten zeigen die Lichtpaneele dieselben Signale; die Flaggen bleibe
 | **Transporter** | Cremeweiß mit dem Zeichen |
 
 **Die Fahrzeuge von 1972** sind rot mit cremeweißem Dach. Auf den Türen steht das alte Zeichen des Clubs: eine Serpentine des Salzpasses in Weiß mit Lorbeerkranz, darunter „Automobilclub Salzpass“.
+
+---
+
+## 13 · Verhältnis zu anderen Organisationen *(Entwurf)*
+
+| Mit wem | Wie |
+|---|---|
+| **Automobilclub Salzpass** | Mehrheitsgesellschafter und Veranstalter der Rennen des Clubs; stellt die Ehrenamtlichen an der Strecke. Die Gesellschaft stellt Strecke, Technik und Fahrzeuge. |
+| **Stadt** | Gesellschafterin mit 20 %; genehmigt die Veranstaltungen und führt Großlagen als Katastrophenschutzbehörde. |
+| **Ortsgemeinde Glenhaven** | Gesellschafterin mit 20 %; ohne ihre Stimme gibt es keinen großen Bau. Ein Drittel der Festangestellten und viele Posten kommen von dort. |
+| **Höfe des Kessels** | halten 9 %; auf ihren Wiesen wird an Renntagen geparkt, wofür die Gesellschaft zahlt. |
+| **Feuerwehr** | stellt die Brandsicherheitswache an jedem Renntag; McGrath ist zugleich Leiter des Sachgebiets Motorsport. Die Ausrückordnung und die Objektpläne für Hotel, Clubhaus und Boxen hat die Feuerwehr; einmal im Jahr begeht sie die Anlage. Vor dem Weihnachtsmarkt nimmt sie die Abnahmehalle ab. |
+| **Rettungsdienst** | RTW und NEF an Renntagen, RTW bei Trackdays; Notarzt im Medical Car; RTH auf dem Landeplatz am Fahrerlager. |
+| **Polizei** | Verkehrspolizei auf den Zufahrten, Motorräder, Parken im Kessel. |
+| **Bergbahnen** | haben die Raupe gebraucht abgegeben; im Winter hilft man sich bei Schnee mit Gerät aus. |
+| **Abschleppbetriebe des Tals** | stellen an Renntagen 2 Abschleppwagen und 3 Kranwagen. |
+| **Serien** | bringen eigene Rennleiter und eigene Safety und Medical Cars; die Gesellschaft stellt Strecke, Posten und Technik. |
+| **Kirche** | Notfallseelsorge auf Anforderung. |
+| **Krankenhaus** | Fachgespräche für Posten und Personal nach schweren Unfällen. |
