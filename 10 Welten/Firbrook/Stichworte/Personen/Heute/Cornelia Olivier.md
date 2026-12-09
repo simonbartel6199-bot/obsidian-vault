@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01034
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01034"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stellt zum Erntedank die Lieder so zusammen, dass in jedem eine Pflanze vorkommt, die in Gartenfeld wächst
 
 ## Verbunden mit
-- [[Gartenfeld]]
+- 
 
 ## Fundstellen
 - [[Themenband_Kirchen_und_Glaube#Kirchenmusik]]

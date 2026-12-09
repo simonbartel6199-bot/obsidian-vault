@@ -1,9 +1,8 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-wann: "Samstag Mitte Juni, wenn die Almen schneefrei sind; Eaglerock-Alm gut zwei Wochen später"
+wann: "Samstag Mitte Juni, wenn die Almen schneefrei sind; Eaglerock-Alm gut zwei Wochen später; die Tiere der Stadt-Höfe ziehen früh um fünf durch Unterstadt und Kirchacker, Kreuzungen eine Stunde gesperrt"
 quelle: ["Terminregister"]
 tags: [firbrook, stichwort, brauch, entwurf]
 ---
@@ -15,14 +14,14 @@ tags: [firbrook, stichwort, brauch, entwurf]
 Almauftrieb
 
 ## Stichworte
-- Rahmen: Samstag Mitte Juni, wenn die Almen schneefrei sind; Eaglerock-Alm gut zwei Wochen später
+- Rahmen: Samstag Mitte Juni, wenn die Almen schneefrei sind; Eaglerock-Alm gut zwei Wochen später; die Tiere der Stadt-Höfe ziehen früh um fünf durch Unterstadt und Kirchacker, Kreuzungen eine Stunde gesperrt
 - Ort: Almen
 - Ausrichter: Almgenossenschaften Warmes Land und Sommerweiden
 - Daraus erklären sich die Baujahre, die Monatsbilder mit dem Almauftrieb am Grundsteintag, die Figur des Glöckners Huw, die Grablege der Gründerin unter ihrem Grundstein, die Namen der Glocken nach dem Brand und die Orgel des Barock.
 - Elouan Lambert (6), Kitakind — Sohn von Aideen und Torin Lambert; hat ein eigenes Pony und darf beim Almauftrieb vorne neben dem Leitpferd laufen.
 
 ## Verbunden mit
-- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Sommerweiden]] · [[Warmes Land]] · [[Elouan Lambert]] · [[Torin Lambert]] · [[Grundsteintag der Kathedrale]]
+- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Sommerweiden]] · [[Warmes Land]] · [[Elouan Lambert]]
 
 ## Fundstellen
 - [[Terminregister]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00083
 welt: "[[Firbrook]]"
 aliases: ["Merfyn", "FB-P-00083"]
@@ -29,7 +28,7 @@ Fürst Merfyn lässt zum hundertsten Jahrestag der Schlacht das Monument der Tot
 - Fürst Merfyn, der 1353 das Monument errichten ließ
 
 ## Verbunden mit
-- [[Eporedorix]] · [[Monument der Totenmatten (Kirchacker)]] · [[Totenmatten (Tal)]]
+- [[Eporedorix]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]

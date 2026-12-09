@@ -235,7 +235,7 @@
 |---|---|---|---|---|
 | Dampfzug nach Neelville | im Sommer sonntags, zwei Fahrten am Tag | Bahnhof – Neelville | Verkehrsbetriebe | Themenband Nahverkehr |
 | Wanderbus | Juni bis Oktober | Busbahnhof – Ringstraße | Verkehrsbetriebe | SB |
-| Almauftrieb | Samstag Mitte Juni, wenn die Almen schneefrei sind; Eaglerock-Alm gut zwei Wochen später | Almen | Almgenossenschaften Warmes Land und Sommerweiden | NK, TB LAF 1 |
+| Almauftrieb | Samstag Mitte Juni, wenn die Almen schneefrei sind; Eaglerock-Alm gut zwei Wochen später; die Tiere der Stadt-Höfe ziehen früh um fünf durch Unterstadt und Kirchacker, Kreuzungen eine Stunde gesperrt | Almen | Almgenossenschaften Warmes Land und Sommerweiden | NK, TB LAF 1 |
 | Lindenblüte im Burghof | Juni | Burg | — | BWB Burg 3.21 |
 | Almsommer, Käsen in den Almhütten | Sommer | Almen | Almgenossenschaften Warmes Land und Sommerweiden | NK, GF ST-48, TB LAF 1 |
 | Orgelreihe | Sommer | Kathedrale | Kathedrale | BWB Kathedrale |

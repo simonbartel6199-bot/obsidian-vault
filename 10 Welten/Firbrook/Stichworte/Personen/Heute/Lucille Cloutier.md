@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01170
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01170"]
@@ -24,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hat die neue Schule vom ersten Tag an aufgebaut und jedes Fach selbst eingeräumt (Buch der Menschen, Gartenfeld)
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Wohngebiet am Rand (Gartenfeld)]] · [[FitzHamonstraße]] · [[Lindsay Gray]] · [[Proinsiasplatz]]
+- [[Gartenfeld]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

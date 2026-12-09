@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00686
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00686"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bringt Kalle Weir die Zimtschnecken für sein Preisschild
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Ole Andersen]] · [[Kalle Weir]]
+- [[Fischerwiek]] · [[Ole Andersen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]

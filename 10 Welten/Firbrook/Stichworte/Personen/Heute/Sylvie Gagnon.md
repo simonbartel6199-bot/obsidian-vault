@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00878
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00878"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Führt die kleinen Gruppen die einzige Wendeltreppe hinauf und hält oben an jedem Fenster an, „wegen der Aussicht“, damit die Älteren Luft holen können, ohne dass es auffällt
 
 ## Verbunden mit
-- [[Neustadt]] · [[Kieran Falk]] · [[Untertorstraße]] · [[Salzstraße]]
+- [[Neustadt]] · [[Kieran Falk]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]

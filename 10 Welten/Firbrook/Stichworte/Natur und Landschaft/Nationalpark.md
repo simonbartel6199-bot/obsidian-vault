@@ -1,6 +1,5 @@
 ---
 typ: schutzgebiet
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Tal]]", "[[Vorland]]", "[[Gebirge]]"]
@@ -88,6 +87,7 @@ Der Nationalpark umfasst ca. 407 km², das ganze Gebirge außerhalb der Gemeinde
   - [[Themenband_Land_Alm_und_Forstwirtschaft#9 · Bergwald und Schutzwald]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#10 · Talwald, Holz und Jagd]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#14 · Wer trägt und bezahlt]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#15 · Was quer liegt]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#7 · Bergbahnen und Gebirge]]
 - [[Themenband_Vereine_und_Sport]]

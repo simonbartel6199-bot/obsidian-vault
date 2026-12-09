@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00214
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00214"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Grüßt die Stadt bei Festen auf der Burg mit einem Nicken, wie es sich für einen Vorländer gehört
 
 ## Verbunden mit
-- [[Neelville]] · [[Arvid Holm]] · [[Nadège Roussel]] · [[Néel]] · [[Caisteal Nèill (Neelville)]] · [[Burgfest in Caisteal Nèill]]
+- [[Neelville]] · [[Arvid Holm]] · [[Nadège Roussel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Anger]]

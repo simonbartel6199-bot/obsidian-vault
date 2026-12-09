@@ -1,6 +1,5 @@
 ---
 typ: fest
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["24. Juni"]
 wann: "24. Juni"
@@ -22,7 +21,7 @@ Johannistag, Fest des Patrons, volles Geläut
 - Die Johannifeier ist das Fest der Malteser zum Tag Johannes des Täufers, ihres Schutzpatrons: Gottesdienst, Segnung neuer Fahrzeuge, Ehrungen, danach Grillen an der Wache.
 
 ## Verbunden mit
-- [[Abtei St. Johannes]] · [[Johannifeier der Malteser]]
+- [[Abtei St. Johannes]]
 
 ## Fundstellen
 - [[Terminregister]]

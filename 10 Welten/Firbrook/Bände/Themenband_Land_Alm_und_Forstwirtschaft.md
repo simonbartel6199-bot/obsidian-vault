@@ -459,3 +459,19 @@ Wer studieren will, geht aus dem Tal, wie Gabin Boudreau, der Agrarwirtschaft st
 | **zusammen** | **rund 245** |
 
 Das Sägewerk und die Metzgereien zählen beim Gewerbe und Handel (Themenband Wirtschaft und Handel).
+
+## 15 · Was quer liegt
+
+**Vieh auf der Straße.** Beim Auftrieb und Abtrieb der Sommerweiden ziehen die Tiere der Höfe der Stadt früh um fünf durch Unterstadt und Kirchacker; die Polizei sperrt die Kreuzungen für eine Stunde, Amt 32 genehmigt. Im Warmen Land ist beim Abtrieb der Aubry-Ring einen Tag lang gesperrt. Viele stehen am Straßenrand und schauen zu.
+
+**Wanderer und Weidevieh.** Auf den Almen gehen Wanderwege durch die Weiden. An jedem Gatter hängt eine Tafel auf Deutsch, Englisch und Gälisch: Gatter schließen, Abstand zu Mutterkühen, Hunde an die Leine. Die Hirten zeigen den Weg um die Herde herum, und am Wochenende sind die Ranger von Amt 69 auf den Almen unterwegs. Unfälle mit Weidevieh sind selten; jede Hütte hat einen Erste-Hilfe-Kasten, und die Bergwacht ist über Funk erreichbar.
+
+**Bären, Wölfe und Herden.** Die großen Beutegreifer leben im Nationalpark, und die Almen liegen mittendrin. Die Schafe und Ziegen stehen nachts im Pferch an der Hütte, Hütehunde aus der Zucht von Iolo Asselin und Herdenschutzhunde passen auf. Ein Riss kommt in manchen Sommern ein- oder zweimal vor; Amt 69 ersetzt ihn dem Hof ohne Streit. Ein Bär, der sich an die Hütten gewöhnt, wird von den Rangern vergrämt, nicht geschossen (Kapitel 10). Die meisten Hirten haben in ihren Sommern noch nie einen Bären an der Herde gesehen.
+
+**Höfe mitten in der Stadt.** Die Höfe der Unterstadt und von Kirchacker stehen zwischen Wohnstraßen. Sie waren lange vor den Häusern da und dürfen bleiben; neue Ställe genehmigt Amt 63 nur auf den Hofblöcken. Mist wird im Winter auf gefrorenem Boden gefahren und nie am Sonntag. Wer in die Unterstadt zieht, weiß, dass dort der Hahn kräht, und die Kinder der Viertel kennen die Kühe mit Namen.
+
+**Biber im Auwald.** Biber stauen an Firwater und Mühlkanal die Gräben. Im Auwald dürfen die Dämme bleiben; läuft eine Wiese voll, setzt das Revier Stadtwald ein Rohr durch den Damm, damit das Wasser sinkt und der Biber bleiben kann, und die Stadt zahlt dem Hof die nasse Wiese.
+
+**Brand im Heustock.** Frisches Heu kann sich erhitzen. Die Höfe messen im Sommer die Temperatur im Stock mit der Heusonde; über 60 °C rufen sie die Feuerwehr, die nachmisst, den Stock gezielt abträgt und Wasser bereithält. Für Tiere in Not kommt Aoife Sheehan als Fachberaterin (Organisationsband Feuerwehr).
+
+**Gäste auf den Höfen.** Viele Höfe leben auch von Gästen: Pensionspferde und Reitplatz bei Larivière, Esel- und Maultierwanderungen bei Lavallée, Christbäume zum Selberschlagen bei Lindberg, Brotzeit auf den Almhütten, Ferienwohnungen auf einigen Höfen der Dörfer. Neu gebaut wird dafür nichts auf den Wiesen; das Landschaftsschutzgebiet erlaubt Bauten nur für Höfe und nur auf der Hofstelle.

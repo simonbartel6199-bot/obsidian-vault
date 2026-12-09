@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00566
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00566"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Arbeitet oft mit Toby Haworth zusammen
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Toby Haworth]]
+- [[Klosterbrunn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]

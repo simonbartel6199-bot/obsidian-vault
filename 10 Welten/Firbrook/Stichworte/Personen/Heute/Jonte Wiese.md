@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00559
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00559"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Talent, nervenstark
 
 ## Verbunden mit
-- [[Firbrook HK]] · [[Fischerwiek]]
+- [[Firbrook HK]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kader]]

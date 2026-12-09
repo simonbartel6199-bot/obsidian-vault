@@ -1,6 +1,5 @@
 ---
 typ: teilgebiet
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["alte Unterstadt"]
 liegt_in: "[[Unterstadt]]"
@@ -20,7 +19,7 @@ Am Fuß des Burghügels die alte Unterstadt mit Kirche und den Gassen von 1667, 
 - Median rund 42 Jahre, etwas über dem der Stadt mit rund 41 (Gesellschaftsstruktur Kap. 1): Die alten Familien halten ihre Kinder im Viertel, die Jungen übernehmen das Haus der Großeltern oder bauen vereinzelt die Scheune der Eltern aus; es gibt viele Kinder, aber auch viele Ältere in der alten Unterstadt.
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Speicherplatz]]
+- [[Unterstadt]]
 
 ## Fundstellen
 - [[Viertelband_Nord]]

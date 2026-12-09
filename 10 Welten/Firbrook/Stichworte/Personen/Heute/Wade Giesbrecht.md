@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01226
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01226"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Clemens Williams (58)
 
 ## Verbunden mit
-- [[Clemens Williams]]
+- 
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

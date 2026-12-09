@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00096
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00096"]
@@ -24,7 +23,7 @@ Die Kurdirektorin Gillian Talbot erkennt das als Erste.
 - Mirren Hargreaves (47), Kurdirektorin — in Klosterbrunn aufgewachsen; ihre Großmutter hat unter Gillian Talbot in der Trinkhalle das Wasser ausgeschenkt.
 
 ## Verbunden mit
-- [[Mavis Talbot]] · [[Mirren Hargreaves]] · [[Klosterbrunn]]
+- [[Mavis Talbot]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-13 · Stege über den Mühlkanal · B]]

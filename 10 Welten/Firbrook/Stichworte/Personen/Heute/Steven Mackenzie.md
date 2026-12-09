@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00867
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00867"]
@@ -24,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Viertelband Ost
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Stadtwerke]] · [[Isabeaustraße]] · [[Ella Mackenzie]]
+- [[Kirchacker]] · [[Stadtwerke]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]

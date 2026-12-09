@@ -1,6 +1,5 @@
 ---
 typ: teilgebiet
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Hofblöcke"]
 liegt_in: "[[Unterstadt]]"
@@ -20,7 +19,7 @@ Am Rand die Hofblöcke mit Weiden, Schafweiden und Streuobst.
 - hinter den Häusern der Hofblöcke, Apfel, Birne, Zwetschge
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Ategnatastraße]]
+- [[Unterstadt]]
 
 ## Fundstellen
 - [[Viertelband_Nord]]
@@ -35,6 +34,7 @@ Am Rand die Hofblöcke mit Weiden, Schafweiden und Streuobst.
   - [[Gebaeudefuehrer#ST-40 · Wohngebiet Kirchacker außen · E]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#2 · Die Höfe der Stadt]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#15 · Was quer liegt]]
 - [[Viertelband_Ost]]
   - [[Viertelband_Ost#Die Bebauung]]
   - [[Viertelband_Ost#Wer hier arbeitet]]

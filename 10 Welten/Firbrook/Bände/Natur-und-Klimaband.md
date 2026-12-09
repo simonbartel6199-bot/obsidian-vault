@@ -250,7 +250,7 @@ Sikahirsch und Biber bleiben dem Tal vorbehalten.
 - **Herbst (September bis Oktober):** Die Lärchen werden golden, Wapitis und Rothirsche röhren, die Häher verstecken ihre Samen, die Murmeltiere gehen in den Winterschlaf, auf den Hochlagen fällt der erste Schnee.
 - **Winter (November bis April):** Die Bären schlafen, Schneehühner und Schneehasen sind weiß, Gämsen stehen im Schutzwald, Steinböcke auf den abgewehten Graten; im November und Dezember ist Brunft bei Gämse, Dickhornschaf und Schneeziege, um die Jahreswende beim Steinbock.
 
-**Geschützt und zurückgekehrt.** Bartgeier, Wolf, Luchs und Bär sind zurück, das Gebirge außerhalb der Gemarkungen ist Nationalpark; Einzelheiten unter den Schutzgebieten.
+**Geschützt und zurückgekehrt.** Bartgeier, Wolf, Luchs und Bär sind zurück, das Gebirge außerhalb der Gemarkungen ist Nationalpark; Einzelheiten unter den Schutzgebieten. Auf den Almen schützen Nachtpferch, Hütehunde und Herdenschutzhunde die Herden; Risse ersetzt Amt 69 (Themenband Land-, Alm- und Forstwirtschaft 15).
 
 **Außerhalb des Kartenblatts.** Das Gebirge setzt sich nach allen Seiten fort: weitere Gipfel, Grate und Täler, ebenso im Nationalpark, hinter den Pässen im Westen und Osten.
 

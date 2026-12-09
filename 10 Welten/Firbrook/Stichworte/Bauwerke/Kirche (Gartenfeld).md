@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-24"]
 liegt_in: "[[Gartenfeld]]"
@@ -30,7 +29,7 @@ Baujahre 1452–1470 · gotische Saalkirche aus rosa Sandstein mit Westturm, pas
 - Kirchplatz: zur Straße ein kleiner Platz mit Kalksteinpflaster, 10 m tief, eine Sandsteinmauer mit Pforte um den Kirchgarten an den übrigen Seiten.
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Pfarrer Proinsias]] · [[Wohngebiet am Rand (Gartenfeld)]] · [[Proinsiasplatz]]
+- [[Gartenfeld]] · [[Pfarrer Proinsias]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

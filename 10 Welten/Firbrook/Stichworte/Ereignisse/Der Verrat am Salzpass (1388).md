@@ -1,6 +1,5 @@
 ---
 typ: ereignis
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "1388"
@@ -23,7 +22,7 @@ Ein Ritter vom Vorland verbündet sich mit dem Fürsten jenseits des Salzpasses 
 - Turold wird auf der Burg enthauptet.
 
 ## Verbunden mit
-- Epoche: [[Das späte Mittelalter (Epoche)]] · [[Vorland]]
+- Epoche: [[Das späte Mittelalter (Epoche)]]
 - Personen: [[Eporedorix]] · [[Néel]] · [[Turold]]
 
 ## Fundstellen

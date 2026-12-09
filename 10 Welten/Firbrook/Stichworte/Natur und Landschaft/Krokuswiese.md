@@ -1,6 +1,5 @@
 ---
 typ: wiese
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Lèana a' Chròch"]
 liegt_in: ["[[Tal]]", "[[Fischerwiek]]"]
@@ -22,7 +21,7 @@ Wiese, auf der die ersten Krokusse blühen · Fischerwiek
 - Benannte Wiesen: Kranichwiese, Krokuswiese, Sonnwendwiese, Hirtenwiese, Säumerwiese, Bleichwiese und Gärtnerwiese (Ortsnamenregister, Abschnitt 8).
 
 ## Verbunden mit
-- [[Tal]] · [[Fischerwiek]] · [[Kranichwiese]] · [[Sonnwendwiese]] · [[Hirtenwiese]] · [[Säumerwiese]] · [[Bleichwiese]] · [[Gärtnerwiese]]
+- [[Tal]] · [[Fischerwiek]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

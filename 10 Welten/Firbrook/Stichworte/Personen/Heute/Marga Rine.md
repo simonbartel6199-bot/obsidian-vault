@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00665
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00665"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat auf das Schild über der Tür groß „Nur echte Butter“ geschrieben und erklärt jedem, der lacht, dass das eine Haltung sei
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Ainsley Rees]] · [[MacPherson-Hof]]
+- [[Gartenfeld]] · [[Ainsley Rees]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Kanalviertel]]

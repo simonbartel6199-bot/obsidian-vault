@@ -1,6 +1,5 @@
 ---
 typ: organisation
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 art: Rettung
@@ -24,7 +23,7 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
 - Alastair MacGlashan, der Leiter der Bergwacht, versorgt es mit seinen Leuten zu Fuß und mit dem Hubschrauber mit Brot, Medikamenten und Heizöl
 
 ## Verbunden mit
-- [[Rory MacAskill]] · [[Alastair MacGlashan]] · [[Rettungsdienst der Stadt]] · [[Freiwillige Feuerwehr der Stadt]] · [[Glenhaven]] · [[Gebirge]] · [[Setanta Howell]] · [[Naoise Fitzgerald]] · [[Bruce Anderson]] · [[Seumas Gunn]] · [[Bruder Diarmuid]] · [[Caelan Powell]] · [[Bruder Daithí]] · [[Olwyn Meredith]] · [[Allison Gwilliam]] · [[Martial Champagne]] · [[Sturmkappenhütte (Gebirge)]] · [[Morgenfeuerhütte (Gebirge)]]
+- [[Rory MacAskill]] · [[Alastair MacGlashan]] · [[Rettungsdienst der Stadt]] · [[Freiwillige Feuerwehr der Stadt]] · [[Glenhaven]]
 
 ## Personen (26)
 - [[Virginie Archambault]] (43) · Ärztin
@@ -138,6 +137,7 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Themenband_Kirchen_und_Glaube#2 · Das Bistum und die Kathedrale]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#13 · Ausbildung, Hilfe und Maschinen]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#15 · Was quer liegt]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#7 · Bergbahnen und Gebirge]]
 - [[Themenband_Vereine_und_Sport]]

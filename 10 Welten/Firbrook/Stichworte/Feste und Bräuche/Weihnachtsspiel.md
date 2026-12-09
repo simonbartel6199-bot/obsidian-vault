@@ -1,6 +1,5 @@
 ---
 typ: vereinsbrauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Christmas Jersey"]
 wann: "letztes Heimspiel vor Weihnachten"

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00024
 welt: "[[Firbrook]]"
 aliases: ["Baudouin", "FB-P-00024"]

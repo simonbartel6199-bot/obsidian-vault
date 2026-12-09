@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00208
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00208"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Dienstags nach dem Übungsabend stellt er den Feuerwehrleuten den großen Tisch frei
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Tabea Reinhardt]] · [[Éamonn Kearney]] · [[Eannaplatz]]
+- [[Kirchacker]] · [[Tabea Reinhardt]] · [[Éamonn Kearney]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]

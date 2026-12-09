@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00022
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00022"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - Gründung des Fischerwiek Håndboldklub durch Astrid Momsen im Gasthaus Zum Netz
 
 ## Verbunden mit
-- [[Firbrook HK]] · [[Die Gründung (Epoche)]]
+- [[Firbrook HK]]
 
 ## Fundstellen
 - [[Themenband_Vereine_und_Sport#Firbrook HK]]

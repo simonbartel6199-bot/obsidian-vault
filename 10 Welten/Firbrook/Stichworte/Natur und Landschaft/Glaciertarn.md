@@ -1,6 +1,5 @@
 ---
 typ: gewässer
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Lochan na h-Eighe"]
 liegt_in: ["[[Gebirge]]"]
@@ -23,7 +22,7 @@ Karsee, ca. 10,3 ha · Südwesten, unter dem Glacierhorn
 - Fünf Bäche, ca. 4 m breit, mit Wasserfällen: Fallbrook vom Edelweißsee in den Seerosenweiher, Steinbach vom Nordosthang in den Seerosenweiher, Teapot Brook vom Miner's Lake in den Biberweiher (bei Glenhaven), Fir Brook vom Nordhang in den Froschweiher, Glacierbrook vom Glaciertarn in die Firwater.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Glacierhorn]] · [[Edelweißsee]] · [[Miner's Lake]] · [[Seerosenweiher]] · [[Biberweiher]] · [[Froschweiher]] · [[Fallbrook]] · [[Steinbach]] · [[Teapot Brook]] · [[Glenhaven]] · [[Fir Brook]] · [[Glacierbrook]] · [[Firwater]]
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

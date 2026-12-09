@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01101
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01101"]
@@ -25,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - beginnt jeden Morgenkreis mit der Gitarre; die Eltern kennen die Lieder auswendig
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Bracha Williams]]
+- 
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

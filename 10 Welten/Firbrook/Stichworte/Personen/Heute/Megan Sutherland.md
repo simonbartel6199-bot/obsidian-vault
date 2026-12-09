@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00697
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00697"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Main Street, Platz am Seeufer (GF BS-04)
 
 ## Verbunden mit
-- [[Candlewick]] · [[Angus Drummond]] · [[Kirsty Rankin]] · [[Owain Hughes]] · [[Hotel mit Saloon-Bar (Candlewick)]] · [[Main Street]] · [[Hattie Fenwick]] · [[Mettenschicht]]
+- [[Candlewick]] · [[Angus Drummond]] · [[Kirsty Rankin]] · [[Owain Hughes]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]

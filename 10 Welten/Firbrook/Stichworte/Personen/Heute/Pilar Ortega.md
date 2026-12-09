@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00777
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00777"]
@@ -26,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wird bei jeder Tierrettung gerufen, auch wenn es nur eine Katze im Baum ist
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Kirchacker]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

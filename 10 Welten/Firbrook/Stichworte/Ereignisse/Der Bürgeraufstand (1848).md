@@ -1,6 +1,5 @@
 ---
 typ: ereignis
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "1848"
@@ -23,7 +22,7 @@ Der Bürgeraufstand: Bürger, Zünfte und Dörfer verlangen eine Verfassung; der
 - Sechshundert Unterschriften stehen darunter, aus Stadt, Unterstadt, Kessel und Vorland, von Kelten und von Normannen.
 
 ## Verbunden mit
-- Epoche: [[Hunger, Aufstand und Aufbruch (Epoche)]] · [[Unterstadt]] · [[Vorland]] · [[Gedenken an die Sieben von 1848]]
+- Epoche: [[Hunger, Aufstand und Aufbruch (Epoche)]]
 - Personen: [[Agnes McQueen]] · [[Bridget Maxwell]] · [[Colin Sweeney]] · [[Eporedorix]] · [[Fürst Dewi]] · [[Gregor Urquhart]] · [[Isla]] · [[Lachlan MacAulay]] · [[Martha Dunne]] · [[René Gaillard]] · [[Roderick Lamont]] · [[Seren Ó Riain]]
 
 ## Fundstellen

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00023
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00023"]
@@ -21,7 +20,7 @@ Der Kornhändler Baptiste Picot hat seinen Speicher am Mühlkanal voll, aber er 
 - 1817 · Der Brotaufstand. Der Kornhändler Baptiste Picot hält sein Korn im Speicher am Mühlkanal zurück.
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Mühlkanal]]
+- [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Der Brotaufstand (1817)]]
