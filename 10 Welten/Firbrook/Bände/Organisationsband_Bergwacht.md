@@ -260,7 +260,7 @@ Digitalfunk in allen Fahrzeugen und Handfunkgeräte für jede Einsatzkraft. Lawi
 | **Taran Humphreys** | 66 | Fördermitglied | erster Ranger des Nationalparks, im Ruhestand; geht trotzdem jeden Herbst mit |
 | **Fiachra McEwan** | 57 | Einsatzkraft | Seilbahntechniker; 1994 nachts über das Seil zur Kabine; spricht nicht darüber |
 | **Owyn Phillips** | 61 | Einsatzkraft | Busfahrer; nahm 1994 unten jeden Gast in Empfang |
-| **Jamie Walters** | 58 | Verbindung zur Luftrettung | Pilot, fliegt seit über 25 Jahren im Tal; kommt jedes Jahr zur Jahresversammlung |
+| **Jamie Walters** | 58 | Verbindung zur Luftrettung | Pilot und Stationsleiter der Luftrettungsstation *(Entwurf)*, fliegt seit über 25 Jahren im Tal; kommt jedes Jahr zur Jahresversammlung |
 | **Aidan Preece** | 50 | Luftrettung | Zimmerer; der erste Luftretter der Bergwacht an der Winde |
 | **Yolande Regan** | 36 | Luftrettung | Skilehrerin; die zweite an der Winde, seit 2020 |
 | **Caitriona Keith** | 43 | Hundestaffel | Tierärztin; nach Molly nun mit Hündin Isla |

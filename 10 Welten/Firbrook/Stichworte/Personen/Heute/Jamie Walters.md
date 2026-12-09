@@ -5,9 +5,9 @@ id: FB-P-01202
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01202"]
 alter: 58
-viertel: []
+viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Bergwacht]]"]
-quelle: ["Organisationsband_Bergwacht"]
+quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Jamie Walters
@@ -15,13 +15,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Verbindung zur Luftrettung · Bergwacht
+58 Jahre · Pilot und Stationsleiter der Luftrettungsstation · Verbindung zur Luftrettung · Klosterbrunn, Bergwacht
 
 ## Stichworte
-- Pilot, fliegt seit über 25 Jahren im Tal; kommt jedes Jahr zur Jahresversammlung
+- *(Entwurf)* — fliegt seit über 25 Jahren den Rettungshubschrauber im Tal und wohnt in einem Cottage nahe der Station am Westrand; kommt jedes Jahr zur Jahresversammlung der Bergwacht
+- Pilot und Stationsleiter der Luftrettungsstation *(Entwurf)*, fliegt seit über 25 Jahren im Tal; kommt jedes Jahr zur Jahresversammlung
 
 ## Verbunden mit
-- [[Bergwacht]]
+- [[Klosterbrunn]] · [[Bergwacht]]
 
 ## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Cottages]]
 - [[Organisationsband_Bergwacht#Benannte Personen]]

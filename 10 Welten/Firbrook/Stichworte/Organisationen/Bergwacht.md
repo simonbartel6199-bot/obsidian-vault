@@ -70,6 +70,8 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Organisationsband_Rettungsdienst#2 · Geschichte]]
   - [[Organisationsband_Rettungsdienst#Sonderfälle]]
   - [[Organisationsband_Rettungsdienst#13 · Verhältnis zu anderen Organisationen]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Cottages]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#SC Firbrook]]
   - [[Buch_der_kleinen_Vereine#Bergsteigerverein Firbrook]]

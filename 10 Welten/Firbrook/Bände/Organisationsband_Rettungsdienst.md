@@ -107,7 +107,7 @@ Je ein **Notfallkrankenwagen (NKTW)**, Typ B nach DIN EN 1789, in **Glenhaven**,
 
 ### Luftrettungsstation
 
-Am Westrand von Klosterbrunn, nördlich des Mühlkanals, auf freiem Feld vor dem Stadtrand: Landeplatz, Hangar, Tankstelle und Gebäude für die Besatzung, seit **1975**. Betrieben von der **DRF**; die Notärztinnen und Notärzte kommen aus dem Krankenhaus.
+Am Westrand von Klosterbrunn, nördlich des Mühlkanals, auf freiem Feld vor dem Stadtrand: Landeplatz, Hangar, Tankstelle und Gebäude für die Besatzung, seit **1975**. Betrieben von der **DRF**; die Notärztinnen und Notärzte kommen aus dem Krankenhaus. Stationsleiter ist **Jamie Walters** (58), Pilot, der seit über 25 Jahren im Tal fliegt *(Entwurf)*.
 
 ### Schnelleinsatzgruppen
 

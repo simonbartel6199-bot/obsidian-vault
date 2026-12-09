@@ -382,6 +382,8 @@ Bei Sturm steht die Bahn still; seit 1994 gilt das ohne Ausnahme.
 
 **Verstärkerfahrten.** Zu großen Festen fahren Straßenbahn und Busse dichter, etwa zum Weihnachtsmarkt, zum Erntewagenfest und zum Turnier unter der Burg; in der Christnacht fahren die Bahnen zur Mette. Die Liste wächst mit den Festen der Stadt *(offen, Terminregister)*.
 
+**E-Scooter.** E-Scooter sind im ganzen Stadtgebiet verboten, auch zum Verleih; das Ordnungsamt setzt es durch (Organisationsband Stadtverwaltung). In Bahnen und Bussen fahren deshalb keine mit *(Entwurf)*.
+
 **Fahrräder und Ski.** Fahrräder fahren in der Bahn mit und in der Straßenbahn außerhalb der Spitzenzeiten; in die Busse kommen sie nicht, dafür sind sie zu groß. Ski nehmen der Skibus außen in Skihaltern und die Seilbahn mit.
 
 **Barrierefreiheit.** Die alten Straßenbahnwagen sind hochflurig. Sie halten deshalb an erhöhten Bahnsteigen, und an jeder Endhaltestelle liegt eine Klapprampe bereit. Busse und Züge sind barrierefrei.

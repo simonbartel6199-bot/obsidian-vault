@@ -793,6 +793,8 @@ Wolstenholme und Mnese sitzen morgens im Café von Moorhouse, er hört, sie schl
 
 **Mildred Redfern (77), Bewohnerin** — wohnt seit fünfzig Jahren im selben Cottage mit Glyzinie über der Tür und vermietet das Dachzimmer an Studierende, „damit oben jemand lacht“. Kennt jede Rosensorte der Straße und schneidet im März die Hecken der Nachbarn mit, ob sie wollen oder nicht.
 
+**Jamie Walters (58), Pilot und Stationsleiter der Luftrettungsstation** *(Entwurf)* — fliegt seit über 25 Jahren den Rettungshubschrauber im Tal und wohnt in einem Cottage nahe der Station am Westrand; kommt jedes Jahr zur Jahresversammlung der Bergwacht.
+
 **Glenn Heathcote (52), Bezirksschornsteinfeger** — kehrt die Kamine von Klosterbrunn, in fast jedem Haus einen Holz- oder Kachelofen, und klettert dafür über mehr Steinplattendächer als jeder andere in der Stadt. Bringt zum Neujahr jedem Haus ein kleines Kleeblatt aus Blech.
 
 **Darren Oldroyd (49), Sachbearbeiter in der Stadtverwaltung** — geht jeden Morgen zu Fuß zur Ategnatastraße und kommt abends über den Friedhof zurück, „weil es dort am ruhigsten ist“. Hat im Garten einen Teich angelegt, in dem mehr Frösche sitzen als bei allen Nachbarn zusammen.
