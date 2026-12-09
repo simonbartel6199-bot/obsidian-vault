@@ -204,8 +204,6 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#1 · Überblick]]
   - [[Themenband_Wirtschaft_und_Handel#8 · Außengebiete]]
-- [[Vereinsbuch_Eishockey]]
-  - [[Vereinsbuch_Eishockey#Kapitel 5 · Vereinsstruktur]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#1 · Überblick]]
   - [[Viertelband_Altstadt#7 · Infrastruktur und Versorgung]]

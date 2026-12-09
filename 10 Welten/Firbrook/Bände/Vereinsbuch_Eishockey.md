@@ -165,7 +165,7 @@ Der Verein folgt der **50+1-Regel** nach deutschem Vorbild: Die Profimannschaft 
 | **Aufsichtsrat der AG** | **6** Personen: **4** vom e. V., **1** vom Investor, **1** von den Mitgliederaktionären | bestellt und überwacht den Vorstand der AG |
 | **Vorstand der AG** | **2** Personen, hauptamtlich (Sport, Finanzen) | führt die AG; Geschäftsstelle in der Arena |
 
-**Beschäftigte des Spielbetriebs** *(Entwurf)*: rund **44** bei der AG – der Vorstand (2), der Trainerstab (7), der Kader (25), die Geschäftsstelle in der Arena mit Ticketing, Vermarktung und Buchhaltung (8) und zwei Zeugwarte. Das Eis in der Arena machen die Stadtwerke, nicht der Verein.
+**Beschäftigte des Spielbetriebs** *(Entwurf)*: rund **44** bei der AG – der Vorstand (2), der Trainerstab (7), der Kader (25), die Geschäftsstelle in der Arena mit Ticketing, Vermarktung und Buchhaltung (8) und zwei Zeugwarte.
 
 ## Kapitel 6 · Präsidium und Vorstand
 
