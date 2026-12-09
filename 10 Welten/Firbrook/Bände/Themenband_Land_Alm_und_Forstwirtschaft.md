@@ -83,7 +83,7 @@ Die Höfe der Stadt stehen mitten in der Unterstadt und am Rand von Kirchacker, 
 
 **Lorcan Brassard (31), Gemüsebauer** — hat den Hof der Großeltern von Kühen auf Gemüse umgestellt und zieht im Frühbeet Salat, wenn draußen noch Schnee liegt. Spricht mit den Wirten über die Karte, bevor er sät.
 
-**Elspeth Rochon (67), Bäuerin** — zieht Kälber für fünf andere Höfe auf und ist im Juni die Erste, die mit ihrer Herde am Fuß der Ostalmen steht. Schreibt seit vierzig Jahren für jedes Tier ein Heft und hat noch keines weggeworfen.
+**Elspeth Rochon (67), Bäuerin** — zieht Kälber für fünf andere Höfe auf und ist im Juni die Erste, die mit ihrer Herde am Fuß der Ostalmen steht. Schreibt seit vierzig Jahren für jedes Tier ein Heft und hat noch keines weggeworfen. Kassiererin der Almgenossenschaft Sommerweiden.
 
 **Benoît MacRae (45), Bauer** — hält seine Schweine auf der Weide und im Wäldchen und liefert an Finlay Grant und Cédric Gagné. War Koch in einem Hotel im Warmen Land und räuchert heute selbst.
 
@@ -200,3 +200,25 @@ Die fünf Höfe liegen am Ortsrand auf der besten Weide des Tals, die Matugena u
 **Nolwenn Brun (29), Obstbäuerin** — Frau von Ivar Brun; pflegt die Streuobstwiese und brennt aus den alten Sorten einen Obstbrand, den Mireille Vidal ausschenkt. Hält den Hof im Sommer allein, wenn Ivar auf der Alm ist.
 
 **Ragnhild Brun (82), Großmutter** — Großmutter von Ivar Brun; macht aus der Ziegenmilch Frischkäse für die Familie und erzählt den Kita-Kindern, wenn sie auf den Hof kommen, die Geschichte vom Raben.
+
+# Teil II · Almen
+
+## 6 · Almrecht und die zwei Genossenschaften
+
+| | **Almgenossenschaft Sommerweiden** | **Almgenossenschaft Warmes Land** |
+|---|---|---|
+| **Gebiet** | Kessel: Ranches Glenhaven, Höfe der Stadt | Vorland: Höfe Neelville und Nebenerwerb |
+| **Almen** | Edelweißalm, Lärchenalm, Ollersalm (Ostalmen) | Nordalm, Klosteralm, Schwarzturmalm, Eaglerock-Alm, Gletscheralm (Nord- und Westalmen) |
+| **Mitglieder** | 19 Höfe (5 Ranches, 14 Höfe der Stadt) | 9 (5 Höfe, 4 Nebenerwerbe) |
+| **Weiderechte** | rund **560 Kuhrechte** | rund **680 Kuhrechte** |
+| **Vorstand** | Obfrau Mylène Paradis; Alpmeister Colm Ó Laoghaire; Kassiererin Elspeth Rochon | Obfrau Marit Ek; Alpmeister Torin Lambert; Kassier Florent Masson |
+| **Versammlung** | im März im Rathaus Glenhaven | im März im Saal des Cafés von Mireille Vidal |
+| **eingetragen** | 1891 | 1891 |
+
+**Das Recht auf die Alm.** Auf die Alm darf nur, wer ein Weiderecht hat; das Recht hängt am Hof, nicht an der Person, und geht mit dem Hof über. Gerechnet wird in Kuhrechten: Ein Kuhrecht ist eine Kuh für einen Almsommer; ein Jungrind zählt halb bis zwei Drittel, ein Pferd ein ganzes Recht, sechs Schafe oder sechs Ziegen ein Recht. Wer mehr auftreiben will, als er Rechte hat, pachtet sie von einem Hof, der weniger auftreibt; das regelt der Alpmeister vor dem Auftrieb.
+
+**Die Ordnung.** Jede Genossenschaft hat ihre Satzung von 1891 und ein Almbuch, in dem jedes Tier, jedes Recht und jede Pacht steht. Im März versammeln sich die Mitglieder und legen das Alpgeld je Kuhrecht fest, rund 60 €, dazu den Lohn der Hirten und Senner und den Tag des Auftriebs. Der Alpmeister nimmt die Tiere an, verteilt sie auf die Almen, stellt Hirten und Senner ein und hat im Sommer oben das Sagen. Im Mai ist Gemeinwerk: Je zehn Kuhrechte stellt ein Hof einen Tag Arbeit, und es werden Zäune geflickt, Wege und Tränken gerichtet, Steine von der Weide gelesen und Erlen und Latschen geschwendet. Von den 21 Höfen der Stadt treiben 14 auf; die übrigen sieben halten nichts für die Alm.
+
+**Die Grenzsteine.** Die Steine, die Moritasgos um 700 setzte, stehen im Südosten bei der späteren Galgenalm, unterhalb der Quelle: Dort endet das Weiderecht der Vorländer. Seitdem treibt das Vorland nach Norden und Westen, der Kessel nach Osten. Wer einen Stein versetzt, stand früher vor dem Fürsten, heute vor der Versammlung beider Genossenschaften. Ein Teil der Steine steht noch. Alle sieben Jahre gehen beide Genossenschaften die Grenze gemeinsam ab, jede Seite mit ihrem Alpmeister, und zählen die Steine; danach essen sie zusammen, und jede Seite bringt ihren eigenen Käse.
+
+**Geschichte in Kürze.** Um 700 der Almstreit, in dem Moritasgos sich zwischen die Herden setzt und die Almen teilt. 1053 werden die Aufständischen an den alten Grenzsteinen gehängt; seitdem heißt die Stelle Galgenalm. 1219 die Käsefehde, seitdem richtet auf dem Herbstmarkt eine Jury aus der Stadt. 1891 werden beide Weidegemeinschaften am selben Tag als Genossenschaft eingetragen, weil keine der anderen den Vortritt lassen will.

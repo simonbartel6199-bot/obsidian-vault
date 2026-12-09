@@ -20,10 +20,11 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hält auf dem zweiten Hof Rinder und Hühner und verkauft Fleisch, Eier und Wurst im Hofladen im Wohnhaus
 - Liefert jeden Samstag an Mireille Vidal und an die Burgschenke in der Stadt
+- Kassier der Almgenossenschaft Warmes Land
 - an zwei der fünf Bauernhöfe (GF DV-01)
 
 ## Verbunden mit
-- [[Neelville]] · [[Mireille Vidal]] · [[Burgfest in Caisteal Nèill]]
+- [[Neelville]] · [[Mireille Vidal]] · [[Warmes Land]] · [[Burgfest in Caisteal Nèill]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

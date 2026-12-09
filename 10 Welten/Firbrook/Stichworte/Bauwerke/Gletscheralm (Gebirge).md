@@ -26,3 +26,4 @@ Almhütte mit Stall · Südwesten, unter dem Glacierhorn, ca. 2.003 m
   - [[Ortsnamenregister#6 · Hütten]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#1 · Überblick]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#6 · Almrecht und die zwei Genossenschaften]]

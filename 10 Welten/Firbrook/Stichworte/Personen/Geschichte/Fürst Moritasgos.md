@@ -4,9 +4,9 @@ dokumentart: abgeleitet
 id: FB-P-00084
 welt: "[[Firbrook]]"
 aliases: ["Moritasgos", "FB-P-00084"]
-zeit: "1053–1053 (Jahreszahlen in den Fundstellen)"
+zeit: "1053–1891 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Ortsnamenregister", "Themenband_Land_Alm_und_Forstwirtschaft"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Ortsnamenregister", "Terminregister", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Fürst Moritasgos
@@ -25,7 +25,9 @@ Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirte
 - Alm an den Grenzsteinen des Moritasgos, Richtstätte der Aufständischen von 1053
 - Fürst Moritasgos setzt sich allein zwischen die Herden und teilt die Almen mit Grenzsteinen.
 - Unterstand an der Ringstraße; an den Grenzsteinen des Moritasgos
+- Grenzbegang an den Grenzsteinen des Moritasgos, mit gemeinsamem Essen
 - Moritasgos teilte sie um 700 zwischen Kessel und Vorland mit Grenzsteinen, die zum Teil noch stehen.
+- … weitere 2 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Polizeiinspektion]] · [[Esunertos]] · [[Vorland]] · [[Grenzsteine des Moritasgos (Gebirge)]]
@@ -39,4 +41,6 @@ Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirte
 - [[Organisationsband_Polizei#Um 250 v. Chr. bis 1049 · Säumer, Fürsten und Wergeld]]
 - [[Ortsnamenregister#6 · Hütten]]
 - [[Ortsnamenregister#7 · Historische Orte]]
+- [[Terminregister#Sommer]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft#1 · Überblick]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#6 · Almrecht und die zwei Genossenschaften]]

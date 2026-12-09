@@ -20,10 +20,11 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - macht auf dem ersten Hof den Bergkäse, der seit Generationen auf dem Herbstmarkt antritt, und führt den Hofladen in der Scheune
 - Hat den Käsepreis dreimal gewonnen und sagt, der Kessel habe es jedes Mal schwer verkraftet
+- Obfrau der Almgenossenschaft Warmes Land
 - an zwei der fünf Bauernhöfe (GF DV-01)
 
 ## Verbunden mit
-- [[Neelville]] · [[Käsepreis]]
+- [[Neelville]] · [[Käsepreis]] · [[Warmes Land]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

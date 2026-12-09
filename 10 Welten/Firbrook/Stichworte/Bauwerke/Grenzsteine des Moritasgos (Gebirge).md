@@ -50,5 +50,8 @@ Grenzsteine auf den Almen zwischen Vorland und Kessel, zum Teil erhalten
 - [[Stadtbuch]]
   - [[Stadtbuch#Steckbrief]]
   - [[Stadtbuch#Die vier Außengebiete]]
+- [[Terminregister]]
+  - [[Terminregister#Sommer]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#1 · Überblick]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#6 · Almrecht und die zwei Genossenschaften]]

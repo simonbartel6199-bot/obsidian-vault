@@ -45,3 +45,4 @@ Die Käsefehde: Beim Käsepreis auf dem Herbstmarkt gewinnt das Vorland; ein Rit
   - [[Stadtbuch#Zu Neelville: freundlich, mit altem Spott]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#5 · Neelville]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#6 · Almrecht und die zwei Genossenschaften]]

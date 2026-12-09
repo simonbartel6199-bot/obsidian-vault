@@ -259,6 +259,7 @@
 | Sommerlager der Pfadfinder | in den Sommerferien | Wiese am Karsee unterhalb der Karseehütte (ST-50) | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
 | Bandabend der Bands aus dem Jugendzentrum | letzter Samstag vor den Sommerferien, 17–23 Uhr | Festwiese | Jugendzentrum | TB KuM 5 |
 | Almfest: Gottesdienst unter freiem Himmel, Hütewettbewerb mit Hunden, Käse von der Alm, Blaskapelle, am Nachmittag Tauziehen Kessel gegen Vorland | letzter Sonntag im August, ab 10 Uhr | in geraden Jahren Ollersalm, in ungeraden Nordalm | die ausrichtende Almgenossenschaft (Sommerweiden bzw. Warmes Land) | TB LAF 2 |
+| Grenzbegang an den Grenzsteinen des Moritasgos, mit gemeinsamem Essen | alle sieben Jahre im Sommer *(Tag offen)*, zuletzt 2020, nächster 2027 | Grenzsteine im Südosten bei der Galgenalm | beide Almgenossenschaften | TB LAF 6 |
 
 ### Herbst
 

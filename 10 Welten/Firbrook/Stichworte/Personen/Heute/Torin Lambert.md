@@ -20,9 +20,10 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hält auf dem vierten Hof Rinder und schwere Pferde und stellt die Pferde für die Ritterspiele beim Burgfest
 - Reitet selbst mit, in einer Rüstung, die er bei Eirik Hansen hat ausbessern lassen
+- Alpmeister der Almgenossenschaft Warmes Land
 
 ## Verbunden mit
-- [[Neelville]] · [[Eirik Hansen]] · [[Burgfest in Caisteal Nèill]]
+- [[Neelville]] · [[Eirik Hansen]] · [[Warmes Land]] · [[Burgfest in Caisteal Nèill]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

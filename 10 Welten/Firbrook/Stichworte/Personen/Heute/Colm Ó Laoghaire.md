@@ -20,11 +20,12 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - führt die Ranch seiner Mutter mit Rindern auf den Ostalmen und treibt sie im September beim Almabtrieb als Erster durchs Dorf
 - Hat den Anteil an der Rennstrecke geerbt und nutzt ihn vor allem, um im Club mitzureden
+- Alpmeister der Almgenossenschaft Sommerweiden
 - rund 120 Rinder (Aberdeen Angus; Mutterkühe mit Kälbern und Jungvieh), Reitpferde
 - Rinder auf die Ostalmen; Colm treibt beim Abtrieb als Erster durchs Dorf
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Almabtrieb]] · [[Angus]]
+- [[Glenhaven]] · [[Almabtrieb]] · [[Sommerweiden]] · [[Angus]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

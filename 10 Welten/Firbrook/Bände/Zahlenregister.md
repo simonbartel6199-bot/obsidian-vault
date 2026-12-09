@@ -222,3 +222,5 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Ostalmen (Sommerweiden) im Sommer: Rinder / Schafe / Ziegen | rund 380 / 1.200 / 250 | Tiere | TB LAF 4 |
 | Höfe Neelville: Ek / Masson / Roche / Lambert / Brun / Nebenerwerb | 80 Milchkühe, 60 Jungvieh / 220 Rinder / 200 Schafe / 260 Rinder, 20 Pferde / 150 Ziegen / rund 100 Rinder | Tiere | TB LAF 5 |
 | Nord- und Westalmen (Warmes Land) im Sommer: Rinder / Schafe / Ziegen | rund 720 / 200 / 150 | Tiere | TB LAF 5 |
+| Almgenossenschaften Sommerweiden / Warmes Land: Mitglieder; Kuhrechte | 19 / 9; rund 560 / 680 | Höfe; Kuhrechte | TB LAF 6 |
+| Alpgeld je Kuhrecht | rund 60 | € | TB LAF 6 |

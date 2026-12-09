@@ -74,13 +74,13 @@ Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hil
 
 **Deirdre Ó Laoghaire (82), Altbäuerin** — stellte sich 1969 mit ihren Kühen auf die Zufahrt zur Baustelle und unterschrieb 1971 den Vergleich als Letzte (Geschichtsbuch 15). Sitzt heute auf der Veranda ihrer Ranch und sieht an Renntagen den Rauch über der Strecke, ohne etwas dazu zu sagen. Mutter von Colm, Großmutter von Áine Ó Laoghaire.
 
-**Colm Ó Laoghaire (57), Rancher** — führt die Ranch seiner Mutter mit Rindern auf den Ostalmen und treibt sie im September beim Almabtrieb als Erster durchs Dorf. Hat den Anteil an der Rennstrecke geerbt und nutzt ihn vor allem, um im Club mitzureden.
+**Colm Ó Laoghaire (57), Rancher** — führt die Ranch seiner Mutter mit Rindern auf den Ostalmen und treibt sie im September beim Almabtrieb als Erster durchs Dorf. Hat den Anteil an der Rennstrecke geerbt und nutzt ihn vor allem, um im Club mitzureden. Alpmeister der Almgenossenschaft Sommerweiden.
 
 **Áine Ó Laoghaire (23), Reitlehrerin** — Enkelin von Deirdre; gibt auf der Ranch Reitstunden für Kinder aus Dorf und Stadt und will die Ranch einmal übernehmen. Reitet im Sommer bis zur Galgenalm und kommt erst bei Dunkelheit zurück.
 
 **Franz Ohse (36), Rancher** — hat die Ranch vor fünf Jahren mit seinem Geschäftspartner Konstantin Opel von einem älteren Ehepaar gekauft und krempelt sie seitdem um: Die Kühe geben Heumilch, aus der alten Scheune wird eine Käserei mit eigenem Keller, und den Käse verkauft er auf dem Wochenmarkt in der Stadt. Spricht kein Wort Französisch und hört den Witz über seinen Namen trotzdem jeden Markttag. Ist, ohne es zu wissen, der Zwillingsbruder von Frank Reich; die beiden wurden bei der Geburt getrennt und wuchsen bei verschiedenen Eltern auf.
 
-**Mylène Paradis (46), Rancherin** — hält Rinder und Pferde auf der Ranch am Biberweiher und führt im Herbst die Almabtriebe der kleineren Höfe zusammen. Mutter von Rowan Paradis.
+**Mylène Paradis (46), Rancherin** — hält Rinder und Pferde auf der Ranch am Biberweiher und führt im Herbst die Almabtriebe der kleineren Höfe zusammen. Mutter von Rowan Paradis. Obfrau der Almgenossenschaft Sommerweiden.
 
 **Gordon Lyons (73), Altbauer** — hat die Ranch an seinen Sohn Struan übergeben und repariert seitdem Zäune, auch die der Nachbarn. Weiß bei jedem Unwetter vorher, ob es hagelt, und meistens stimmt es.
 
@@ -172,13 +172,13 @@ Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen s
 
 *fünf Bauernhöfe am Ortsrand mit Wohnhaus, Scheune mit Hocheinfahrt und Stall um einen Hof mit Brunnentrog; die Tankstelle an der Bundesstraße*
 
-**Marit Ek (48), Hofladen Ek** — macht auf dem ersten Hof den Bergkäse, der seit Generationen auf dem Herbstmarkt antritt, und führt den Hofladen in der Scheune. Hat den Käsepreis dreimal gewonnen und sagt, der Kessel habe es jedes Mal schwer verkraftet.
+**Marit Ek (48), Hofladen Ek** — macht auf dem ersten Hof den Bergkäse, der seit Generationen auf dem Herbstmarkt antritt, und führt den Hofladen in der Scheune. Hat den Käsepreis dreimal gewonnen und sagt, der Kessel habe es jedes Mal schwer verkraftet. Obfrau der Almgenossenschaft Warmes Land.
 
 **Ole Ek (52), Bauer** — Mann von Marit Ek; hält die Milchkühe und fährt den Käse zum Wochenmarkt in der Stadt. Stellt seinen Stand bewusst weit weg von dem von Franz Ohse aus Glenhaven.
 
 **Gunnar Ek (79), Altbauer** — Vater von Ole Ek; hat den Hof übergeben und wendet im Keller noch jeden Morgen die Laibe. Sagt, ein Käse müsse zwei Winter schlafen, sonst sei er aus dem Kessel.
 
-**Florent Masson (41), Hofladen Masson** — hält auf dem zweiten Hof Rinder und Hühner und verkauft Fleisch, Eier und Wurst im Hofladen im Wohnhaus. Liefert jeden Samstag an Mireille Vidal und an die Burgschenke in der Stadt.
+**Florent Masson (41), Hofladen Masson** — hält auf dem zweiten Hof Rinder und Hühner und verkauft Fleisch, Eier und Wurst im Hofladen im Wohnhaus. Liefert jeden Samstag an Mireille Vidal und an die Burgschenke in der Stadt. Kassier der Almgenossenschaft Warmes Land.
 
 **Henri Masson (16), Schüler** — Sohn von Florent Masson; fährt mit der RB zum Gymnasium und am Nachmittag den Traktor. Will den Hof einmal übernehmen und hat schon einen Plan für den Hofladen.
 
@@ -188,7 +188,7 @@ Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen s
 
 **Estelle Roche (46), Bäuerin** — hält auf dem dritten Hof Schafe und spinnt die Wolle selbst; im Herbst treibt sie die Herde über die Weide an der Burgruine. Liefert die Wolle für die Socken von Marthe Lefebvre.
 
-**Torin Lambert (38), Bauer und Pferdezüchter** — hält auf dem vierten Hof Rinder und schwere Pferde und stellt die Pferde für die Ritterspiele beim Burgfest. Reitet selbst mit, in einer Rüstung, die er bei Eirik Hansen hat ausbessern lassen.
+**Torin Lambert (38), Bauer und Pferdezüchter** — hält auf dem vierten Hof Rinder und schwere Pferde und stellt die Pferde für die Ritterspiele beim Burgfest. Reitet selbst mit, in einer Rüstung, die er bei Eirik Hansen hat ausbessern lassen. Alpmeister der Almgenossenschaft Warmes Land.
 
 **Ivar Brun (31), Bauer** — führt den fünften Hof mit Ziegen und Obstbäumen und arbeitet im Sommer als Hirte auf den Almen. Ist der Einzige im Dorf, der gern nach Glenhaven fährt.
 

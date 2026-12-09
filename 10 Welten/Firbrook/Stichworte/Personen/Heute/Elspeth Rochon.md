@@ -20,13 +20,15 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - zieht Kälber für fünf andere Höfe auf und ist im Juni die Erste, die mit ihrer Herde am Fuß der Ostalmen steht
 - Schreibt seit vierzig Jahren für jedes Tier ein Heft und hat noch keines weggeworfen
+- Kassiererin der Almgenossenschaft Sommerweiden
 - Unterstadt
 - Jungvieh für andere Höfe
 - zieht Kälber für fünf andere Höfe auf und ist im Juni die Erste, die mit ihrer Herde am Fuß der Ostalmen steht
 - Schreibt seit vierzig Jahren für jedes Tier ein Heft und hat noch keines weggeworfen
+- Kassiererin der Almgenossenschaft Sommerweiden
 
 ## Verbunden mit
-- [[Unterstadt]]
+- [[Unterstadt]] · [[Sommerweiden]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]
