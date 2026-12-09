@@ -592,6 +592,14 @@ for _k_, _h in enumerate(EINZELHOEFE):
         _q = np.array([_c + _u * _a0 + _v * _b0, _c + _u * _a1 + _v * _b0, _c + _u * _a1 + _v * _b1, _c + _u * _a0 + _v * _b1])
         w(f'<path d="{poly_d(_q)}" fill="{P["acker"]}" stroke="{P["kontur"]}" stroke-width="1"/><!-- Einzelhof {_k_ + 1}: {_nm} (Entwurf) -->')
 print("EINZELHOEFE", json.dumps([dict(flur=_h["flur"] + 1, x=round(float(_h["c"][0])), y=round(float(_h["c"][1])), d_stadt=_h["d_stadt"], weg_m=_h["weg_m"], bruecken=_h["bruecken"]) for _h in EINZELHOEFE]))
+# Alte Wassermühle der Familie Munro am Steinbach, knapp 2 km vom Munro-Hof (TB LAF Kap. 3)
+_mp = np.array([15919.0, 5980.0]); _mu = np.array([8.0, 16.0]) / np.hypot(8, 16); _mv = np.array([_mu[1], -_mu[0]])
+_mc = _mp + _mv * 14
+_mq = np.array([_mc + _mu * a_ + _mv * b_ for a_, b_ in ((-7, -5), (7, -5), (7, 5), (-7, 5))])
+w(f'<path d="{poly_d(_mq)}" fill="{P["acker"]}" stroke="{P["kontur"]}" stroke-width="1"/><!-- Alte Wassermühle der Familie Munro, 14 x 10 m, am Steinbach; Mühlrad zum Bach -->')
+_mr = _mp + _mv * 6
+w(f'<circle cx="{_mr[0]:.0f}" cy="{_mr[1]:.0f}" r="4" fill="none" stroke="{P["kontur"]}" stroke-width="1.5"/><!-- Mühlrad der alten Wassermühle der Familie Munro -->')
+w(f'<text x="{_mc[0] - 30:.0f}" y="{_mc[1] + 8:.0f}" font-family="Georgia, serif" font-size="22" fill="{P["schrift"]}" text-anchor="end" font-style="italic" stroke="{P["papier"]}" stroke-width="3" paint-order="stroke">alte Mühle</text>')
 w('<!-- Talwald, lose verteilt -->')
 w(filled(talwald, 0.95, P["gruen"], 'opacity="0.85"'))
 w('<!-- Höhenlinien: 100 m, Zählkurven 500 m, im Tal zusätzlich 50 m -->')
