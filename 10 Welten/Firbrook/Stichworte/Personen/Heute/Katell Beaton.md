@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01261
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01261"]
@@ -20,9 +19,10 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - in der Zunftgasse, arbeitet mit Bergkristall aus dem Tal
 - Zu jeder Taufe in der Kathedrale fertigt sie einen kleinen Anhänger
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Neustadt]] · [[Zunftgasse]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]

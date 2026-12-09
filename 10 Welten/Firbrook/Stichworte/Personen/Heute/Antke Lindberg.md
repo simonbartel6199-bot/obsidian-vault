@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00230
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00230"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lindberg-Hof
 
 ## Verbunden mit
-- [[Neustadt]] · [[Lindberg-Hof]] · [[Clodagh Lindberg]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]

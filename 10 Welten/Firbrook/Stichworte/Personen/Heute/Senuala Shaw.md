@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01250
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01250"]
@@ -28,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - –
 
 ## Verbunden mit
-- [[Glenhaven Ring GmbH]] · [[Glenhaven]]
+- [[Glenhaven Ring GmbH]]
 
 ## Fundstellen
 - [[Organisationsband_Rennstrecke#Gliederung]]

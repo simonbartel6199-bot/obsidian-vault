@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00770
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00770"]
@@ -20,9 +19,10 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - braut in der alten Scheune hinter dem Gasthaus ein dunkles Passbier und im Advent einen Bock mit Tannenspitzen, ausgeschenkt in allen drei Lodges und im Café
 - An Rennwochenenden ist das Fass am Samstagabend leer, und er sagt, so sei es geplant
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Gilles Arsenault]] · [[Iain Doucet]] · [[Blandovikastraße]]
+- [[Glenhaven]] · [[Gilles Arsenault]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00846
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00846"]
@@ -20,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Blumenladen in einer Gasse am Platz; bringt im Advent die Gestecke für die Wache (Personenband Feuerwehr)
 - Bindet für jede Hochzeit im Rathaus den Strauß und weiß deshalb vor allen, wer heiratet, manchmal sogar vor dem Bräutigam
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt
 - Truppmann 2
 - klein, zierlich, dunkle Locken; Floristin in der Altstadt, bringt zum Adventsdienst Gestecke für die Halle
 

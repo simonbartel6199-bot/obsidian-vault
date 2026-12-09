@@ -4,7 +4,7 @@
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-**Gliederung:** Teil I Die Zeit: 1 Überblick · 2 Woher es kommt · Teil II Die Märkte: 3 Der Weihnachtsmarkt der Stadt · 4 Die Stände · 5 Der Weihnachtsmarkt am Ring · 6 Advent in den Dörfern · Teil III Die Stadt im Advent: 7 Wie die Stadt im Advent aussieht · 8 Lichter, Bäume und Schmuck · 9 Bräuche · 10 Musik und Kirche · 11 Essen und Trinken · 12 Heiligabend bis Dreikönig · Teil IV: 13 Wer trägt und bezahlt · 14 Was quer liegt · 15 Ein Adventsabend
+**Gliederung:** Teil I Die Zeit: 1 Überblick · 2 Woher es kommt · Teil II Die Märkte: 3 Der Weihnachtsmarkt der Stadt · 4 Die Stände · 5 Die anderen Märkte · 6 Advent in den Dörfern · Teil III Die Stadt im Advent: 7 Wie die Stadt im Advent aussieht · 8 Lichter, Bäume und Schmuck · 9 Bräuche · 10 Musik und Kirche · 11 Essen und Trinken · 12 Heiligabend bis Dreikönig · Teil IV: 13 Wer trägt und bezahlt · 14 Was quer liegt · 15 Ein Adventsabend
 
 ---
 
@@ -15,7 +15,7 @@
 | | |
 |---|---|
 | **Zeitraum** | vom Fällen der großen Bäume Ende November bis Dreikönig; der Markt der Stadt vom Samstag vor dem ersten Advent bis Heiligabend um 14 Uhr |
-| **Märkte** | **Weihnachtsmarkt der Stadt** auf Hauptplatz, Zunftgasse, Isobelgasse und Litumaraplatz mit rund **60 Ständen**; **Weihnachtsmarkt am Ring** im Fahrerlager und in der Abnahmehalle mit rund **25**; in den Dörfern kleine Märkte an den Adventswochenenden |
+| **Märkte** | **Weihnachtsmarkt der Stadt** auf Hauptplatz, Zunftgasse, Isobelgasse und Litumaraplatz mit rund **60 Ständen**; **Weihnachtsmarkt am Ring** im Fahrerlager und in der Abnahmehalle mit rund **25**; **Markt am Bahnhof** mit rund **15** Buden um den Brunnen; **Adventsmarkt auf der Festwiese** in Kirchacker mit Erzeugnissen aus dem Tal; in den Dörfern kleine Märkte an den Adventswochenenden |
 | **Gäste** | rund **150.000** Übernachtungen im Advent, fast jedes Bett belegt; rund **800.000** Tagesgäste, gut die Hälfte des Jahres |
 | **Saisonkräfte** | rund **1.200** in Hotels, Gasthäusern, Läden und an den Märkten |
 | **Licht** | seit dem ersten Advent 1900 von den Stadtwerken; das Einschalten der Lichter eröffnet den Markt |
@@ -76,3 +76,89 @@
 **Sicherheit und Verkehr.** Am Tag vor der Eröffnung nimmt die Feuerwehr den Markt ab; die Rettungswege bleiben frei, die Malteser haben eine Unfallhilfsstelle am Markt, Polizei und Ordnungsdienst gehen Streife, zu Fuß, mit Pedelec und Lastenrad. An den Adventswochenenden ist die Neustadt für Gäste-Autos gesperrt; man parkt am Ring und fährt mit der Linie E herein.
 
 **Strom und Licht.** Die Stadtwerke legen den Strom zu jedem Stand und hängen im November die Lichter über die Gassen, wie seit 1900.
+
+## 4 · Die Stände
+
+*Die Stände des Markts der Stadt nach Teil und Nummer. Wer im Tal wohnt, steht im Buch der Menschen; Stände von außerhalb sind Betriebe ohne Wohnsitz im Tal. Was zusammen auf einen Herd, in eine Pfanne oder in einen Kessel passt, steht an einem Stand; wer Glühwein ausschenkt, schenkt auch Kinderpunsch und heiße Schokolade aus.*
+
+**Hauptplatz (1–30)**
+
+| Nr. | Stand | Ware | Wer |
+|---|---|---|---|
+| 1 | **Glühweinhaus** in der Mitte, vor dem Brunnen | Glühwein rot und weiß, Kinderpunsch, heiße Schokolade; der größte Ausschank des Markts | Getränke Vachon (Yumi Vachon), Glühwein selbst angesetzt |
+| 2 | Glühwein der Feuerwehr | Glühwein, Kinderpunsch, heiße Schokolade; an den Adventswochenenden ab 15 Uhr | Freiwillige Feuerwehr |
+| 3 | Landfrauen | Plätzchen und Stollen | Landfrauen Firbrook und Tal |
+| 4 | Stollen aus Candlewick | Stollen, Plätzchen, Weihnachtsgebäck | Chris T. Stollen |
+| 5 | Bäckerei Hinrichs | Lebkuchen, Früchtebrot | Bäckerei Hinrichs, Neustadt |
+| 6 | Bäckerei Burkhardt | Stollen zum Mitnehmen | Falko Burkhardt, Kirchacker |
+| 7 | Glas Halvorsen | Engel, Nikoläuse, Vögel und Tiere des Tals aus Glas | Manufaktur Halvorsen |
+| 8 | Schnitzerei Sartorius | Krippenfiguren, Sterne, Engel; Namen auf Bestellung | Matteo Sartorius |
+| 9 | Schnitzerei Pugh | Grubenlampen, Bergleute, Sterne | Emrys Pugh, Candlewick |
+| 10 | Strickwaren | Pullover, Mützen, Socken aus Hamiltons Wolle | Gwyneth Morrison |
+| 11 | Spinnerei Charron | Garn, Mohair, Filz und Loden aus dem Tal | Màiri Charron |
+| 12 | Käse Wiegand | Bergkäse; **Käsespätzle** aus der großen Pfanne mit dem eigenen Bergkäse und Röstzwiebeln | Lorenz Wiegand, Solène Guérin |
+| 13 | Käse Ek | Bergkäse aus dem Warmen Land | Marit und Ole Ek, Neelville |
+| 14 | Käse Ohse | Heumilchkäse; so weit von Ek entfernt, wie der Platz es erlaubt | Franz Ohse, Konstantin Opel, Glenhaven |
+| 15 | Molkerei der Höfe | Firglener, Butter, heiße Milch mit Honig | Molkerei der Höfe |
+| 16 | MacPherson-Hof | Weidefleisch, Würste, Käse | Alison MacPherson |
+| 17 | Lindberg-Hof | Tannenhonig, Bienenwachskerzen | Clodagh Lindberg |
+| 18 | Metzgerei Gagné | **Bratwurst** vom Grill, im Brötchen | Cédric Gagné |
+| 19 | Metzgerei Grant | geräucherte Wurst, Wildschinken | Finlay Grant |
+| 20 | Räucherei Eriksson | Räucherforelle und Räuchersaibling, Flammlachs | Tjark Eriksson |
+| 21 | Klosterbrauerei | Bier und Glühbier aus dem Kloster, Kinderpunsch, heiße Schokolade | Kloster |
+| 22 | Passbier | Adventsbock mit Tannenspitzen | Paul Lahner, Glenhaven |
+| 23 | Weingut | Wein aus eigenem Anbau, Glühwein, Kinderpunsch, heiße Schokolade | Winzerfamilie von außerhalb |
+| 24 | Rösterei | **Maronen** aus dem Trommelofen, **gebrannte Mandeln** | Familienbetrieb von außerhalb |
+| 25 | Fettbackstand | **Schmalzgebäck**, Krapfen, **Lángos** mit Knoblauch, Schmand und Käse, alles aus einer Fritteuse | Familienbetrieb von außerhalb |
+| 26 | Crêperie | **Crêpes**, **Waffeln**, **Schokofrüchte**; die Schokolade für alle drei aus einem Topf | Familienbetrieb von außerhalb |
+| 27 | Pfannenstand | **Reibekuchen** mit Apfelmus, **gebratene Champignons** mit Kräutersoße, beides aus der großen Pfanne | Familienbetrieb von außerhalb |
+| 28 | Holzofen | **Flammkuchen** aus dem Holzofen | Bäckerei Andersen (Ole Andersen) |
+| 29 | Pfadfinder und Speicher | Friedenslicht zum Mitnehmen; Sammlung für die, die wenig haben | Pfadfinder, mit den Kirchen der Stadt |
+| 30 | Kettenkarussell | an der Südseite des Platzes | Schausteller von außerhalb |
+
+**Zunftgasse (31–42)**
+
+| Nr. | Stand | Ware | Wer |
+|---|---|---|---|
+| 31 | Kerzenzieherei Aubert | Bienenwachs- und Adventskerzen | Amélie Aubert |
+| 32 | Goldschmiede Beaton | Schmuck mit Bergkristall aus dem Tal | Katell Beaton |
+| 33 | Schmiede Ketelsen | geschmiedete Sterne, Kerzenständer | Leif Ketelsen |
+| 34 | Mistelzweige | Mistelzweige von den alten Obstbäumen am Kloster | Misty Toe |
+| 35 | Blumen Pendleton | Adventskränze, Gestecke | Kira Pendleton |
+| 36 | Blumen Moretti | Türkränze | Sienna Moretti |
+| 37 | Sattlerei Volkmann | Gürtel, Taschen, Glockenriemen | Benno Volkmann |
+| 38 | Steinöl Morrison | Steinöl und Salben | Manufaktur Morrison |
+| 39 | Filzerei | Hausschuhe und Mützen aus Filz | Filzerin von außerhalb |
+| 40 | Ziegenmilchseife | Seife aus der Milch der eigenen Ziegen | Gráinne Turcotte |
+| 41 | Ziegenhof Robertson | Ziegenkäse, Obst von den Streuobstwiesen | Delyth Robertson |
+| 42 | Töpferei | Becher, Schalen, Krippenställe | Töpferei von außerhalb |
+
+**Isobelgasse (43–52)**
+
+| Nr. | Stand | Ware | Wer |
+|---|---|---|---|
+| 43 | Glasbläserei Faber | Christbaumkugeln, vor dem eigenen Laden | Kaspar Faber |
+| 44 | Malerin | Bilder der Dächer der Neustadt | Blair Lindsay |
+| 45 | Maler der Altwiek | Bilder der Altwiek, jedes mit einem Liebespaar | Roman Tisch |
+| 46 | Buchhandlung Davies | Bücher über das Tal, Kalender | Bronwyn Davies |
+| 47 | Papier und Karten | handgeschöpftes Papier, Karten, Sterne aus Papier | Papiermacherin von außerhalb |
+| 48 | Scherenschnitt | Scherenschnitte nach Wunsch | Scherenschneider von außerhalb |
+| 49 | Mineralien | Bergkristall und Steine aus dem Tal | Nerys Bevan, Candlewick |
+| 50 | Drechslerei | Holzspielzeug, Löffel, Bretter, Schalen | Drechslerin von außerhalb |
+| 51 | Strohsterne | Sterne aus Stroh und Messing wie am großen Baum | Torin Ashby für die Burgherren |
+| 52 | Tee und Gewürze | eigene Kräutermischungen | Lorcan Brassard |
+
+**Litumaraplatz (53–60)**
+
+| Nr. | Stand | Ware | Wer |
+|---|---|---|---|
+| 53 | Karussell mit Handkurbel | für die Kleinsten | Schausteller von außerhalb |
+| 54 | Bratäpfel | **Bratäpfel** aus den Streuobstwiesen | Morag Hamilton |
+| 55 | Förderverein der Grundschule Unterstadt | Kinderpunsch, heiße Schokolade, Popcorn | Eltern der Grundschule Unterstadt |
+| 56 | Kerzenziehen für Kinder | Wachsbad | Kerzenzieherei Aubert |
+| 57 | Puppentheater | Vorstellungen am Nachmittag | Puppenspieler von außerhalb |
+| 58 | Lebkuchenherzen | Lebkuchenherzen mit Namen | Christophe Lacroix, Bäckerei im Speicher |
+| 59 | Zum Säumer | Glühwein, Kinderpunsch, heiße Schokolade; die Kneipe am Platz stellt den Stand vor die Tür | Cian Keane |
+| 60 | Krippe | Krippe zum Anschauen, an den Wochenenden mit Schafen aus Gartenfeld | Freie evangelische Gemeinde |
+
+Von den 60 Ständen kommen rund 40 aus dem Tal, 16 von außerhalb, vier gehören Vereinen und Kirchen.

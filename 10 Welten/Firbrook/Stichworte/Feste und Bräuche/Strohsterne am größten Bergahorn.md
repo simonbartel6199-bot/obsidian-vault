@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "erster Advent"
@@ -33,3 +32,5 @@ Strohsterne am größten Bergahorn
   - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#4 · Die Stände]]

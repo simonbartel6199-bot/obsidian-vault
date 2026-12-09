@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-12", "Kanalbrücken der Hauptstraßen"]
 liegt_in: "[[Neustadt]]"
@@ -32,7 +31,7 @@ Baujahre 1558–1560 (Salzstraße), 1889 (Diviciacosstraße) · zwei schiefe Seg
 - Hochwassermarke: An beiden Widerlagern ist der Stand von 1927 mit einer Kerbe und einem eisernen Pfeil bezeichnet, knapp unter dem Scheitel.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Cyril Marmion]] · [[Eporedorix]] · [[Fürst Idris]] · [[Salz- und Untertorstraße (Neustadt)]] · [[Diviciacosstraße (Neustadt)]] · [[Salzstraße]] · [[Diviciacosstraße]] · [[Mühlkanal]] · [[Hauptplatz]]
+- [[Neustadt]] · [[Cyril Marmion]] · [[Eporedorix]] · [[Fürst Idris]] · [[Salz- und Untertorstraße (Neustadt)]] · [[Diviciacosstraße (Neustadt)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

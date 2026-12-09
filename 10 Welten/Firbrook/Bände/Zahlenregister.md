@@ -250,3 +250,5 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Tagesgäste im Advent; Übernachtungen im Advent | rund 800.000; rund 150.000 | Gäste; Nächte | TB WuA 1, TB ST 11 |
 | Stände des Markts der Stadt: Hauptplatz / Zunftgasse / Isobelgasse / Litumaraplatz | 30 / 12 / 10 / 8 = 60 | Stände | TB WuA 3 |
 | Großer Weihnachtsbaum im Brunnen | rund 30 | m | GF ST-09, TB WuA 3 |
+| Stände des Markts der Stadt: aus dem Tal / von außerhalb / Vereine und Kirchen | rund 40 / 16 / 4 | Stände | TB WuA 4 |
+| Markt am Bahnhof | rund 15 | Buden | VB Gartenfeld, TB WuA 1 |

@@ -26,7 +26,7 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 
 **Eileen Cloutier (66), Küsterin der Blockkirche** — schließt morgens um sieben auf, staubt die Bleiglasfenster ab und hält den Kirchhof unter den Kiefern in Ordnung. Weiß, wer unter welchem Holzkreuz liegt, auch wo der Name längst verwittert ist.
 
-**Paul Lahner (42), Hausbrauerei hinter der Lodge von Iain Doucet** — braut in der alten Scheune hinter dem Gasthaus ein dunkles Passbier und im Advent einen Bock mit Tannenspitzen, ausgeschenkt in allen drei Lodges und im Café. An Rennwochenenden ist das Fass am Samstagabend leer, und er sagt, so sei es geplant.
+**Paul Lahner (42), Hausbrauerei hinter der Lodge von Iain Doucet** — braut in der alten Scheune hinter dem Gasthaus ein dunkles Passbier und im Advent einen Bock mit Tannenspitzen, ausgeschenkt in allen drei Lodges und im Café. An Rennwochenenden ist das Fass am Samstagabend leer, und er sagt, so sei es geplant. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
 
 **Sorcha Dawe (22), Kellnerin im Café** — studiert in der Stadt und bedient an den Wochenenden bei Arsenault. Trägt an Rennwochenenden sechs Teller auf einmal und behauptet, das habe sie beim Almabtrieb gelernt.
 
@@ -78,7 +78,7 @@ Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hil
 
 **Áine Ó Laoghaire (23), Reitlehrerin** — Enkelin von Deirdre; gibt auf der Ranch Reitstunden für Kinder aus Dorf und Stadt und will die Ranch einmal übernehmen. Reitet im Sommer bis zur Galgenalm und kommt erst bei Dunkelheit zurück.
 
-**Franz Ohse (36), Rancher** — hat die Ranch vor fünf Jahren mit seinem Geschäftspartner Konstantin Opel von einem älteren Ehepaar gekauft und krempelt sie seitdem um: Die Kühe geben Heumilch, aus der alten Scheune wird eine Käserei mit eigenem Keller, und den Käse verkauft er auf dem Wochenmarkt in der Stadt. Spricht kein Wort Französisch und hört den Witz über seinen Namen trotzdem jeden Markttag. Ist, ohne es zu wissen, der Zwillingsbruder von Frank Reich; die beiden wurden bei der Geburt getrennt und wuchsen bei verschiedenen Eltern auf.
+**Franz Ohse (36), Rancher** — hat die Ranch vor fünf Jahren mit seinem Geschäftspartner Konstantin Opel von einem älteren Ehepaar gekauft und krempelt sie seitdem um: Die Kühe geben Heumilch, aus der alten Scheune wird eine Käserei mit eigenem Keller, und den Käse verkauft er auf dem Wochenmarkt in der Stadt. Spricht kein Wort Französisch und hört den Witz über seinen Namen trotzdem jeden Markttag. Ist, ohne es zu wissen, der Zwillingsbruder von Frank Reich; die beiden wurden bei der Geburt getrennt und wuchsen bei verschiedenen Eltern auf. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
 
 **Mylène Paradis (46), Rancherin** — hält Rinder und Pferde auf der Ranch am Biberweiher und führt im Herbst die Almabtriebe der kleineren Höfe zusammen. Mutter von Rowan Paradis. Obfrau der Almgenossenschaft Sommerweiden.
 
@@ -172,7 +172,7 @@ Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen s
 
 *fünf Bauernhöfe am Ortsrand mit Wohnhaus, Scheune mit Hocheinfahrt und Stall um einen Hof mit Brunnentrog; die Tankstelle an der Bundesstraße*
 
-**Marit Ek (48), Hofladen Ek** — macht auf dem ersten Hof den Bergkäse, der seit Generationen auf dem Herbstmarkt antritt, und führt den Hofladen in der Scheune. Hat den Käsepreis dreimal gewonnen und sagt, der Kessel habe es jedes Mal schwer verkraftet. Obfrau der Almgenossenschaft Warmes Land.
+**Marit Ek (48), Hofladen Ek** — macht auf dem ersten Hof den Bergkäse, der seit Generationen auf dem Herbstmarkt antritt, und führt den Hofladen in der Scheune. Hat den Käsepreis dreimal gewonnen und sagt, der Kessel habe es jedes Mal schwer verkraftet. Obfrau der Almgenossenschaft Warmes Land. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
 
 **Ole Ek (52), Bauer** — Mann von Marit Ek; hält die Milchkühe und fährt den Käse zum Wochenmarkt in der Stadt. Stellt seinen Stand bewusst weit weg von dem von Franz Ohse aus Glenhaven.
 
@@ -231,7 +231,7 @@ Marit, Ole und Gunnar Ek sind drei Generationen auf einem Hof, Perrin macht dort
 
 **Emrys Pugh (63), Schnitzer** — schnitzt in seiner Werkstatt an der Main Street Grubenlampen, Bergleute und Sterne aus Zirbe, die im Advent bis in die Stadt verkauft werden. Schnitzt jedes Jahr einen zwölften Bergmann für die Fensterbank des Museums und sagt, elf sei keine gute Zahl.
 
-**Nerys Bevan (46), Mineralienladen** — verkauft Steine aus der alten Halde, Bergkristall aus dem Gebirge und Silberschmuck, der nicht von hier stammt, was sie jedem ehrlich sagt. Geht im Sommer mit Kindern auf die Halde und lässt sie selbst suchen.
+**Nerys Bevan (46), Mineralienladen** — verkauft Steine aus der alten Halde, Bergkristall aus dem Gebirge und Silberschmuck, der nicht von hier stammt, was sie jedem ehrlich sagt. Geht im Sommer mit Kindern auf die Halde und lässt sie selbst suchen. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
 
 **Owain Hughes (29), Koch im Hotel** — kocht Forelle aus dem Miner's Lake und an Mettenschicht-Abenden für zweihundert. Ist aus der Stadt heraufgekommen, um zwei Winter zu bleiben, und ist jetzt im fünften.
 

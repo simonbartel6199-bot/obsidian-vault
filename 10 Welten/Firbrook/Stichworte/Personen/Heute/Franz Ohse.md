@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00432
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00432"]
@@ -21,11 +20,12 @@ tags: [firbrook, stichwort, person, entwurf]
 - hat die Ranch vor fünf Jahren mit seinem Geschäftspartner Konstantin Opel von einem älteren Ehepaar gekauft und krempelt sie seitdem um: Die Kühe geben Heumilch, aus der alten Scheune wird eine Käserei mit eigenem Keller, und den Käse verkauft er auf dem Wochenmarkt in der Stadt
 - Spricht kein Wort Französisch und hört den Witz über seinen Namen trotzdem jeden Markttag
 - Ist, ohne es zu wissen, der Zwillingsbruder von Frank Reich; die beiden wurden bei der Geburt getrennt und wuchsen bei verschiedenen Eltern auf
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt
 - rund 35 Milchkühe (Original Braunvieh), Käserei in der Scheune
 - Kühe bleiben unten, das Jungvieh geht hinauf
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Konstantin Opel]] · [[Frank Reich]]
+- [[Glenhaven]] · [[Konstantin Opel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

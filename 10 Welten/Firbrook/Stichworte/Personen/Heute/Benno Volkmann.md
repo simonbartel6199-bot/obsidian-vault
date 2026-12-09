@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00252
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00252"]
@@ -20,9 +19,10 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hat seine Werkstatt in der Scheune hinter dem Haus und flickt Sättel, Zaumzeug, Taschen und die Lederriemen der Glocken im Zinnenturm
 - Arbeitet mit Leif Ketelsen am Pferdegeschirr des Pferdeomnibus
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Leif Ketelsen]]
+- [[Unterstadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]

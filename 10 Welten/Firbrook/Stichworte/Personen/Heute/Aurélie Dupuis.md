@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00242
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00242"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat das Wandbild am Feuerwehrhaus aufgefrischt und dafür von der Wehr ein Fass Bier bekommen
 
 ## Verbunden mit
-- [[Neelville]] · [[Eirik Hansen]] · [[Keno Johannsen]] · [[Brieuc Van de Velde]]
+- [[Neelville]] · [[Eirik Hansen]] · [[Keno Johannsen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Gassen]]

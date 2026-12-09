@@ -1,6 +1,5 @@
 ---
 typ: platz
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Unterstadt]]"]
@@ -19,7 +18,7 @@ der Platz vor der Kirche
 - Name nach: Pfarrer Dónal, der die Kirche baute
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Pfarrer Dónal]] · [[Kirche mit Kirchhof (Unterstadt)]] · [[Heilige Nacht]] · [[Weihnachtsbaum am Dónalsplatz]]
+- [[Unterstadt]] · [[Pfarrer Dónal]] · [[Kirche mit Kirchhof (Unterstadt)]]
 
 ## Fundstellen
 - [[Viertelband_Nord]]

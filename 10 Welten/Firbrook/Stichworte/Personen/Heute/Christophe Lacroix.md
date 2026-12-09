@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00299
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00299"]
@@ -20,9 +19,10 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - backt im Holzofen an der Stelle, an der Gráinne 1689 Brot für ihre Gasse buk, und hält ihren Brauch: Wer einmal in der Woche Holz bringt, bekommt am Samstag ein Brot umsonst
 - Seine Familie kam mit den Normannen ins Tal und backt seit drei Generationen in der Unterstadt
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Alte Unterstadt]]
+- [[Unterstadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]

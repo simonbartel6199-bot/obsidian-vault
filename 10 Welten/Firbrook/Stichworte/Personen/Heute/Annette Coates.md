@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00226
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00226"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Zeigt den Kindern der Kita einmal im Jahr den Webstuhl, und jedes Kind darf einen Faden einlegen
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Nele Vasseur]] · [[Bunte Reihe (Fischerwiek)]]
+- [[Fischerwiek]] · [[Nele Vasseur]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

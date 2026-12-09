@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00422
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00422"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lässt Jannis Lund an Spieltagen mitverkaufen
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Jannis Lund]]
+- [[Unterstadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Arena und Arenapark]]

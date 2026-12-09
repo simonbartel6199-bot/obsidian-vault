@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00165
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00165"]
@@ -23,7 +22,7 @@ Der Baumeister Reginald Pemberton baut zwischen Kloster und Mühlkanal Cottages 
 - Mit dem Badehaus kamen ab 1834 die Kurgäste, für die Reginald Pemberton die ersten Cottages zum Mieten baute; um sie herum siedelten sich Ärzte, Lehrer und Handwerker an, später die Schwestern und Ärzte des Krankenhauses und die Beamten der Stadtverwaltung.
 
 ## Verbunden mit
-- [[Mühlkanal]]
+- 
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-29 · Wohngebiet Klosterbrunn · E]]

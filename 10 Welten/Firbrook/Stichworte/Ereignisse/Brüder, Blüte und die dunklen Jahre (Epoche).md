@@ -1,6 +1,5 @@
 ---
 typ: epoche
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Brüder, Blüte und die dunklen Jahre"]
 kapitel: 5

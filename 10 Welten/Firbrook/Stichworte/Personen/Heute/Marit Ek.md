@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00675
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00675"]
@@ -21,10 +20,11 @@ tags: [firbrook, stichwort, person, entwurf]
 - macht auf dem ersten Hof den Bergkäse, der seit Generationen auf dem Herbstmarkt antritt, und führt den Hofladen in der Scheune
 - Hat den Käsepreis dreimal gewonnen und sagt, der Kessel habe es jedes Mal schwer verkraftet
 - Obfrau der Almgenossenschaft Warmes Land
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt
 - an zwei der fünf Bauernhöfe (GF DV-01)
 
 ## Verbunden mit
-- [[Neelville]] · [[Käsepreis]] · [[Warmes Land]]
+- [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

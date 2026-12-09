@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00397
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00397"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hält im Café den Tisch am Fenster für die Älteren aus dem Pflegeheim frei
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Cédric Gagné]] · [[Jonte Kühn]] · [[Eannaplatz]]
+- [[Kirchacker]] · [[Cédric Gagné]] · [[Jonte Kühn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]

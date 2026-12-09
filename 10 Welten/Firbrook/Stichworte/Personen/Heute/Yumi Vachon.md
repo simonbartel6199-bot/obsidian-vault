@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01269
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01269"]
@@ -19,6 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - beliefert die Wirtshäuser mit dem Bier der Klosterbrauerei und dem Wasser aus der Quelle
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt
 - Am Sägewerk 5
 - rund 25
 

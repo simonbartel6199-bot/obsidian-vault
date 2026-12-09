@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00320
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00320"]
@@ -20,9 +19,10 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - verkauft Fleisch und Wurst von den Höfen am Rand und an Spieltagen die Bratwürste für die Stände vor dem Stadion
 - Kauft seine Lämmer bei Stuart Paterson und seine Zicklein bei Delyth Robertson
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Falko Burkhardt]] · [[Jonte Kühn]] · [[Eannaplatz]] · [[Stuart Paterson]] · [[Delyth Robertson]]
+- [[Kirchacker]] · [[Falko Burkhardt]] · [[Jonte Kühn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]

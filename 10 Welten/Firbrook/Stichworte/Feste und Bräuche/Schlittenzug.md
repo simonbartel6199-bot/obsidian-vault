@@ -1,6 +1,5 @@
 ---
 typ: veranstaltung
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "an den Adventssonntagen nachmittags"
@@ -25,7 +24,7 @@ Schlittenzug (ohne Schnee Kutsche)
 - Abends führt die Laternenführung mit Fackeln durch Zwinger und Kernburg und endet mit Glühwein auf der Terrasse der Schenke; an den Adventssonntagen fährt der Schlittenzug mit Bran und Brigid.
 
 ## Verbunden mit
-- [[Burgweg]] · [[Ruaridh Munro]] · [[Laternenführung auf der Burg]]
+- [[Burgweg]]
 
 ## Fundstellen
 - [[Terminregister]]

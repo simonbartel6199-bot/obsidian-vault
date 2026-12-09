@@ -1,6 +1,5 @@
 ---
 typ: fest
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Weihnachtsmarkt"]
 wann: "Samstag vor dem ersten Advent bis Heiligabend 14 Uhr; Eröffnung um 17 Uhr mit dem Einschalten der Lichter; Mo–Do 11–21, Fr–Sa 11–22, So 11–20, Heiligabend 10–14 Uhr; während des Weihnachtsmarkts zu den Öffnungszeiten"
@@ -27,7 +26,7 @@ Weihnachtsmarkt der Stadt
 - Vitrinen: Lebkuchenherzen, Adventskalender und Adventskränze aus alter Zeit, Bräuche der Burg und der Stadt: der alte Stern des Hauses Rainald aus Eisen und Glas, der jeden Advent auf Wohnturm 6 leuchtete, bevor ein neuer kam; Schellen des ersten Schlittenzugs; Kranzbinden mit Stechpalme; die ersten Plakate des Weihnachtsmarkts.
 
 ## Verbunden mit
-- [[Hauptplatz]] · [[Isobelgasse]] · [[Litumaraplatz]] · [[Zunftgasse]] · [[Philippa Stewart]] · [[Aliza Le Meur]] · [[Gwyneth Morrison]] · [[Chris T. Stollen]]
+- [[Hauptplatz]] · [[Isobelgasse]] · [[Litumaraplatz]] · [[Zunftgasse]] · [[Bronwyn Davies]] · [[Philippa Stewart]] · [[Finlay Grant]] · [[Matteo Sartorius]] · [[Kaspar Faber]] · [[Katell Beaton]] · [[Cian Keane]] · [[Sienna Moretti]] · [[Blair Lindsay]] · [[Misty Toe]] · [[Tjark Eriksson]] · [[Roman Tisch]] · [[Ole Andersen]] · [[Aliza Le Meur]] · [[Yumi Vachon]] · [[Clodagh Lindberg]] · [[Kira Pendleton]] · [[Christophe Lacroix]] · [[Torin Ashby]] · [[Gwyneth Morrison]] · [[Leif Ketelsen]] · [[Benno Volkmann]] · [[Morag Hamilton]] · [[Lorenz Wiegand]] · [[Lorcan Brassard]] · [[Cédric Gagné]] · [[Gráinne Turcotte]] · [[Paul Lahner]] · [[Franz Ohse]] · [[Marit Ek]] · [[Chris T. Stollen]] · [[Nerys Bevan]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -44,11 +43,21 @@ Weihnachtsmarkt der Stadt
   - [[Bauwerksbuch_Rennstrecke#Grundriss mit Koordinaten · Fahrerlager]]
   - [[Bauwerksbuch_Rennstrecke#Im Winter]]
 - [[Buch_der_Menschen_Doerfer]]
+  - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
+  - [[Buch_der_Menschen_Doerfer#Höfe]]
   - [[Buch_der_Menschen_Doerfer#Main Street]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]
+  - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
+  - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]
+  - [[Buch_der_Menschen_Firbrook#In den Gassen]]
+  - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]
+  - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]
+  - [[Buch_der_Menschen_Firbrook#Altwiek]]
+  - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]
   - [[Buch_der_Menschen_Firbrook#Bei den Stadtwerken]]
-  - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
+  - [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]
+  - … und 8 weitere Abschnitte
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Gälische Gesellschaft Firbrook]]
   - [[Buch_der_kleinen_Vereine#Landfrauen Firbrook und Tal]]

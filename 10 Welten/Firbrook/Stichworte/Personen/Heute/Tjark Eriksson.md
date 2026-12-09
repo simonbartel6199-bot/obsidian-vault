@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00909
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00909"]
@@ -20,9 +19,10 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - steht donnerstags um vier am Ofen in seinem Netzschuppen an der Netzgasse und hat freitags um neun nichts mehr
 - Hat die Räucherei vom Onkel übernommen und das Rezept für die Buchen- und Erlenspäne nie aufgeschrieben
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Knud Ingwersen]] · [[Ronja Tierney]] · [[Netzgasse]]
+- [[Fischerwiek]] · [[Knud Ingwersen]] · [[Ronja Tierney]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Altwiek]]

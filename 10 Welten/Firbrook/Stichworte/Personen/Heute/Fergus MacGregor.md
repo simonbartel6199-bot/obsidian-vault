@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00408
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00408"]
@@ -25,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat die Motorspritze von 1926 einmal ohne Erlaubnis zur Hochzeit seiner Schwester gefahren und spricht nicht gern darüber
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Marisol Ferreira-Costa]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Wache Nordwest · harter Kern]]

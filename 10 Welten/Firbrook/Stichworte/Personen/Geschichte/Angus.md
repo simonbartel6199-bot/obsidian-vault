@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00019
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00019"]
@@ -23,7 +22,7 @@ Ihr Anführer ist Angus, ein Säumer mit vierzig Maultieren, der jeden Pfad zwis
 - rund 120 Rinder (Aberdeen Angus; Mutterkühe mit Kälbern und Jungvieh), Reitpferde
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Fürst Rhodri]] · [[Pilgrims Pass]] · [[Salzpass]]
+- [[Polizeiinspektion]] · [[Fürst Rhodri]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]

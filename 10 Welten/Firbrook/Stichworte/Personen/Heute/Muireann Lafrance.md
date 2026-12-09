@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01304
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01304"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Herluinstraße]] · [[Firbrook HK]]
+- [[Gartenfeld]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]

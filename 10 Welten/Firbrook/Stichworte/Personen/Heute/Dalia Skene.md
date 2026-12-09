@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01239
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01239"]
@@ -24,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Leiterin Kasse und Verwaltung
 
 ## Verbunden mit
-- [[Firbrooker Verkehrsbetriebe]] · [[Glenhaven]]
+- [[Firbrooker Verkehrsbetriebe]]
 
 ## Fundstellen
 - [[Organisationsband_Bergbahnen#3 · Struktur]]

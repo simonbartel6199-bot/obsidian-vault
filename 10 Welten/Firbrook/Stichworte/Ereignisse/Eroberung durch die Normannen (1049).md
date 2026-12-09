@@ -1,6 +1,5 @@
 ---
 typ: ereignis
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Die Eroberung"]
 zeit: "1049"
@@ -23,7 +22,7 @@ Eroberung durch die Normannen: Normannische Ritter kommen über den Salzpass, sc
 - Er sucht ein Land, das ihm gehört.
 
 ## Verbunden mit
-- Epoche: [[Die Normannen (Epoche)]] · [[Salzpass]]
+- Epoche: [[Die Normannen (Epoche)]]
 - Personen: [[Fürst Viridomaros]] · [[Mahaut]] · [[Tancrède]]
 
 ## Fundstellen

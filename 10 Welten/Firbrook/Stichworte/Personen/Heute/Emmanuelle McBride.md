@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01171
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01171"]
@@ -26,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Gartenfeld um den Proinsiasplatz, ein Teil der Neustadt
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Wohngebiet am Rand (Gartenfeld)]] · [[FitzHamonstraße]] · [[Proinsiasplatz]] · [[Neustadt]]
+- [[Gartenfeld]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00588
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00588"]
@@ -20,9 +19,10 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - bindet die Sträuße für die Besucher und die Kränze für den Friedhof und legt jedem Strauß für die Wochenstation ein Zweiglein aus dem Klostergarten bei
 - Im Advent bindet sie für jede Station einen Adventskranz, umsonst
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Mönchsufer]]
+- [[Klosterbrunn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00730
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00730"]
@@ -20,9 +19,10 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - verkauft Steine aus der alten Halde, Bergkristall aus dem Gebirge und Silberschmuck, der nicht von hier stammt, was sie jedem ehrlich sagt
 - Geht im Sommer mit Kindern auf die Halde und lässt sie selbst suchen
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Candlewick]] · [[Emrys Pugh]] · [[Isla Penry]] · [[Main Street]] · [[Gebirge]]
+- [[Candlewick]] · [[Emrys Pugh]] · [[Isla Penry]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]

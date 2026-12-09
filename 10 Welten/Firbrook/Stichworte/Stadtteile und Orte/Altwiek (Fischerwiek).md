@@ -1,6 +1,5 @@
 ---
 typ: teilgebiet
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Altwiek"]
 liegt_in: "[[Fischerwiek]]"
@@ -24,7 +23,7 @@ Um die alte Kirche die Altwiek mit den Fischerhäusern ab um 1600.
 - Rund 2.185 Häuser auf 2,33 km²: rund 1.830 Straßen- und Fischerhäuser in der Bunten Reihe, rund 137 alte Fischerhäuser in der Altwiek und rund 218 Zwei- und Dreifamilienhäuser an der Sveinssonstraße; zu fast jedem Haus gehört ein Nebenhaus im Garten, zusammen rund 1.720.
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Bunte Reihe (Fischerwiek)]] · [[Sveinssonstraße]] · [[Aubry-Ring]] · [[Neustadt]]
+- [[Fischerwiek]]
 
 ## Fundstellen
 - [[Viertelband_West]]
@@ -53,6 +52,8 @@ Um die alte Kirche die Altwiek mit den Fischerhäusern ab um 1600.
   - [[Themenband_Infrastruktur#4 · Fernwärme]]
 - [[Themenband_Kultur_und_Medien]]
   - [[Themenband_Kultur_und_Medien#7 · Bildende Kunst und Kunsthandwerk]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#4 · Die Stände]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#4 · Fischerwiek]]
 - [[Vereinsbuch_Handball]]

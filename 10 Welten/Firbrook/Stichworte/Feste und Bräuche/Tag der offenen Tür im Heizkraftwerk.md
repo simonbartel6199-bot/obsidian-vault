@@ -1,6 +1,5 @@
 ---
 typ: fest
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Terminregister"]
@@ -20,7 +19,7 @@ Tag der offenen Tür im Heizkraftwerk
 - Am Tag der offenen Tür im Heizkraftwerk stehen die Auszubildenden an den Stationen und erklären die Anlagen selbst.
 
 ## Verbunden mit
-- [[Stadtwerke]] · [[Heizkraftwerk (Tal)]] · [[Isabeaustraße]] · [[Gwenaëlle McCarthy]]
+- [[Stadtwerke]] · [[Heizkraftwerk (Tal)]] · [[Isabeaustraße]]
 
 ## Fundstellen
 - [[Terminregister]]

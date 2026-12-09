@@ -1,6 +1,5 @@
 ---
 typ: veranstaltung
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "im Advent abends"
@@ -24,7 +23,7 @@ Laternenführung mit Fackeln, Ende mit Glühwein
 - Im Advent leuchtet die Unterstadt dann von oben: Die Burg ist bis in die Nacht offen, mit Laternenführungen und Fackeln, und die Laternen am Burgweg brennen jeden Abend.
 
 ## Verbunden mit
-- [[Burg (Unterstadt)]] · [[Bela Gerung]] · [[Schlittenzug]] · [[Unterstadt]] · [[Burgweg]]
+- [[Burg (Unterstadt)]] · [[Bela Gerung]]
 
 ## Fundstellen
 - [[Terminregister]]

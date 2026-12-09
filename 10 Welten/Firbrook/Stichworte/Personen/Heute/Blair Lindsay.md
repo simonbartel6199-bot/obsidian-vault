@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00264
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00264"]
@@ -20,9 +19,10 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Atelier im obersten Geschoss eines Speichers, malt die Dächer der Neustadt vom Kranbalken aus
 - Verkauft nur im Advent, dann aber alles, und lebt den Rest des Jahres davon
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Neustadt]] · [[Antoine Avril]] · [[Dylan Griffiths]] · [[Speicherufer]]
+- [[Neustadt]] · [[Antoine Avril]] · [[Dylan Griffiths]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]

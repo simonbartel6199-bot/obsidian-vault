@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "dritter Adventssonntag, der Tag des Unglücks von 1897; am Abend der Mettenschicht"
@@ -27,7 +26,7 @@ Mettenschicht im Stollen: Andacht an der Stelle des Wassereinbruchs von 1897, el
 - Am Abend der Mettenschicht zieht der Lichterzug mit Grubenlampen über den Bergwerksweg hinauf zum Mundloch.
 
 ## Verbunden mit
-- [[Der Wassereinbruch im Bergwerk (1897)]] · [[Altes Bergwerk (Candlewick)]] · [[Candlewick]] · [[Main Street]] · [[Megan Sutherland]] · [[Owain Hughes]] · [[Morag Cameron]] · [[Luciafest in der Fischerwiek]]
+- [[Der Wassereinbruch im Bergwerk (1897)]] · [[Altes Bergwerk (Candlewick)]] · [[Candlewick]] · [[Main Street]] · [[Megan Sutherland]] · [[Owain Hughes]] · [[Morag Cameron]]
 
 ## Fundstellen
 - [[Terminregister]]

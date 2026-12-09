@@ -1,6 +1,5 @@
 ---
 typ: veranstaltung
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Adventsmarkt"]
 wann: "Advent *(Tage offen)*"
@@ -27,5 +26,7 @@ Adventsmarkt mit Erzeugnissen aus dem Tal: Lebensmittel und Handwerk
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]
   - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#1 · Überblick]]
 - [[Viertelband_Ost]]
   - [[Viertelband_Ost#Im Advent]]

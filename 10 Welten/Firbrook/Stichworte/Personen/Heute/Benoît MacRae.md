@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01332
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01332"]
@@ -26,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - War Koch in einem Hotel im Warmen Land und räuchert heute selbst
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Finlay Grant]] · [[Cédric Gagné]]
+- [[Unterstadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

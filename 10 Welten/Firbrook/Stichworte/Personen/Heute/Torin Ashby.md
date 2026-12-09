@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00917
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00917"]
@@ -20,9 +19,10 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - pflegt den Burggarten und den Hangwald, bindet im Advent die Kränze für Tore und Türen und hängt am ersten Advent die Strohsterne an den größten Bergahorn
 - Weiß, welcher Baum am Hang wackelt, bevor der Sturm es tut
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Bela Gerung]] · [[Conor MacQuarrie]] · [[Freya Sinclair]] · [[Iona Palmer]] · [[Burgweg]] · [[Strohsterne am größten Bergahorn]] · [[Mairead Pryce]]
+- [[Unterstadt]] · [[Bela Gerung]] · [[Conor MacQuarrie]] · [[Freya Sinclair]] · [[Iona Palmer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

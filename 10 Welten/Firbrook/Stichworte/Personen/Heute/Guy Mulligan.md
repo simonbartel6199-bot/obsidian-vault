@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01120
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01120"]
@@ -25,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - repariert jedes kaputte Spielzeug in seiner Werkstatt im Keller
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Lara MacIntyre]]
+- 
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

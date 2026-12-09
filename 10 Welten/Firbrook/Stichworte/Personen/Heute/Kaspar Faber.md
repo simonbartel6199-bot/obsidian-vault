@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00573
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00573"]
@@ -20,9 +19,10 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - in der Isobelgasse, bläst Christbaumkugeln vor dem Ofen, wie sein Vater und sein Großvater
 - Nachmittags zu, wenn er bläst; dann hängt ein Zettel an der Tür, auf den er eine kleine Kugel malt, jeden Tag eine andere
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Neustadt]] · [[Isobelgasse]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]

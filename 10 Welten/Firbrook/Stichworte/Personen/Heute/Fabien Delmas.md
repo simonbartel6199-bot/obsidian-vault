@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00396
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00396"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat für den Spielplatz an seiner Straße das hölzerne Fischerboot gebaut
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Bunte Reihe (Fischerwiek)]] · [[Solveig Sveinsson]] · [[Edith Hinrichsen]]
+- [[Fischerwiek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

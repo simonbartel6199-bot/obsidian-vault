@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01174
 welt: "[[Firbrook]]"
 aliases: ["Ríona", "FB-P-01174"]

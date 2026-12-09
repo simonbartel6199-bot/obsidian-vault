@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00616
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00616"]
@@ -20,10 +19,11 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - beschlägt die Pferde der Gehöfte und des Pferdeomnibus, schmiedet Tore, Gitter und die Laternen für den Burgweg
 - Seine Familie kam mit den Nordmännern aus dem Vorland; die Leute sagen, seine Werkstatt stehe, wo Ambigatos schmiedete, und er widerspricht nicht
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt
 - je eigene Schmiede
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Gerold Steiner]] · [[Ambigatosring]] · [[Burgweg]] · [[Vorland]]
+- [[Unterstadt]] · [[Gerold Steiner]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]

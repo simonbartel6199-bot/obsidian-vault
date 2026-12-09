@@ -1,6 +1,5 @@
 ---
 typ: teilgebiet
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Festwiese"]
 liegt_in: "[[Kirchacker]]"
@@ -24,7 +23,7 @@ Am Ostrand Stadion und Festwiese mit dem Monument der Totenmatten.
 - Die Hauptwache (ST-42) am Aubry-Ring, Beaux-Arts mit Backstein-Neugotik und Uhrenturm; das Stadion (ST-41) am Ostrand mit Kalksteinarkaden, Atrium aus rotem Sandstein, Glasfront und Tragmasten; das Monument (ST-56) auf der Festwiese, ein offener gotischer Turm mit Reiter; die Feldkirche (ST-43), romanisch und weiß verputzt.
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Monument der Totenmatten (Kirchacker)]] · [[Senovirastraße]] · [[Unterstadt]] · [[Isabeaustraße]] · [[Gartenfeld]] · [[Glenhaven]] · [[Aubry-Ring]] · [[Leopold Malet]]
+- [[Kirchacker]]
 
 ## Fundstellen
 - [[Viertelband_Ost]]
@@ -83,5 +82,7 @@ Am Ostrand Stadion und Festwiese mit dem Monument der Totenmatten.
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
   - [[Themenband_Nahverkehr#Linie 2 an einem Sommermorgen]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#1 · Überblick]]
 - [[Vereinsbuch_Fussball]]
   - [[Vereinsbuch_Fussball#Gründer und Anlass]]

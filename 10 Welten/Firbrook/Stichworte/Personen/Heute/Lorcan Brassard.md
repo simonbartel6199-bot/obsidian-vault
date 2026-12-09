@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01330
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01330"]
@@ -20,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hat den Hof der Großeltern von Kühen auf Gemüse umgestellt und zieht im Frühbeet Salat, wenn draußen noch Schnee liegt
 - Spricht mit den Wirten über die Karte, bevor er sät
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt
 - Unterstadt
 - Gemüse, Kräuter, Beerenobst
 - hat den Hof der Großeltern von Kühen auf Gemüse umgestellt und zieht im Frühbeet Salat, wenn draußen noch Schnee liegt

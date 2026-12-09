@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01339
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01339"]
@@ -20,13 +19,14 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - siedet aus der Milch ihrer Ziegen Seife und verkauft sie im Hofladen von Delyth Robertson
 - War früher Chemielaborantin im Heizkraftwerk und rechnet jedes Rezept auf das Gramm genau
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt
 - Kirchacker, an Muirnes Trift
 - Milchziegen, Seife und Ziegenmilch
 - siedet aus der Milch ihrer Ziegen Seife und verkauft sie im Hofladen von Delyth Robertson
 - War früher Chemielaborantin im Heizkraftwerk und rechnet jedes Rezept auf das Gramm genau
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Delyth Robertson]] · [[Muirnes Trift]]
+- [[Kirchacker]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

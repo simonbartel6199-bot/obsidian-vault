@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01232
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01232"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kim Johnstone (44)
 
 ## Verbunden mit
-- [[Kim Johnstone]]
+- 
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

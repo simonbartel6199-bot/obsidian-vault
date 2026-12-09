@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01334
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01334"]
@@ -26,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Strickt selbst nicht und sagt, das sei ihr zu langsam
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Muirnes Trift]] · [[Unterstadt]]
+- [[Kirchacker]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

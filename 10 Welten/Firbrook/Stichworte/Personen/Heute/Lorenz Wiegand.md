@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00632
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00632"]
@@ -20,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Gildenmeister der Ehrbaren Käsergilde vom Tal; hat den Hof der Eltern übernommen, melkt zwanzig Kühe und macht in der alten Milchkammer Käse, darunter einen harten Bergkäse, der zwei Winter im Keller reift
 - Liefert an die Burgschenke, das Wirtshaus und an den Käsestand in der Arena
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt
 - Landwirt, Hofladen Wiegand
 - Silos, Güllegruben, Heubrände, große Tierbestände
 - Unterstadt

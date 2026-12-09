@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00716
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00716"]
@@ -20,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hält Schafe auf den Weiden hinter dem Haus und verkauft Lammfleisch, Wolle, Strickzeug und Eier in einer Scheune mit einer Kasse des Vertrauens
 - Hat noch nie einen Fehlbetrag gezählt, sagt sie, und zählt deshalb nicht mehr
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt
 - Unterstadt
 - Schafe, Hühner, Hofladen
 

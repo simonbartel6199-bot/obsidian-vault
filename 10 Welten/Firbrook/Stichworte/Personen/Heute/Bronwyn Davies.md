@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00271
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00271"]
@@ -21,9 +20,10 @@ tags: [firbrook, stichwort, person, entwurf]
 - führt den Laden in einem Bürgerhaus am Westbogen in vierter Generation, seit 1871 im selben Haus
 - Sammelt hinter der Kasse alte Ansichtskarten der Stadt und verkauft keine davon, auch nicht für viel Geld
 - Weiß, wer im Tal was liest, und sagt es niemandem, außer man fragt freundlich
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Neustadt]] · [[Melitta Mann]] · [[Philippa Stewart]] · [[Hauptplatz]]
+- [[Neustadt]] · [[Melitta Mann]] · [[Philippa Stewart]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

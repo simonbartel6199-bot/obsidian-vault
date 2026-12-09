@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01224
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01224"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Priscilla McCulloch (60)
 
 ## Verbunden mit
-- [[Priscilla McCulloch]]
+- 
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00224
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00224"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stellt im Sommer Bienenstöcke unter die Mauern von *Caisteal Nèill*, weil dort am meisten blüht
 
 ## Verbunden mit
-- [[Neelville]] · [[Bente Martens]] · [[Caisteal Nèill (Neelville)]]
+- [[Neelville]] · [[Bente Martens]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Gassen]]

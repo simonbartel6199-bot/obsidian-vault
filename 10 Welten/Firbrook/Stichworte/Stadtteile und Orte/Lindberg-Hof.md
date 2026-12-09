@@ -1,6 +1,5 @@
 ---
 typ: hof
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Tal]]"]
@@ -24,7 +23,7 @@ Einzelhof im Südsüdwesten, Christbaumhof
 - Der Lindberg-Hof zieht seine Bäume selbst: Das Saatgut sammelt Antke Lindberg von alten Weißtannen am Hof, in einer kleinen Baumschule hinter dem Haus stehen die Sämlinge drei bis vier Jahre, dann kommen sie auf die Kultur und brauchen bis zum Schlagen noch acht bis zehn Jahre.
 
 ## Verbunden mit
-- [[Tal]] · [[Antke Lindberg]] · [[Munro-Hof]] · [[Boudreau-Hof]] · [[Glenhaven]]
+- [[Tal]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -44,5 +43,6 @@ Einzelhof im Südsüdwesten, Christbaumhof
   - [[Themenband_Land_Alm_und_Forstwirtschaft#12 · Fleisch, Wolle, Acker und Garten]]
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#1 · Überblick]]
+  - [[Themenband_Weihnachten_und_Advent#4 · Die Stände]]
 - [[Zahlenregister]]
   - [[Zahlenregister#8 · Land-, Alm- und Forstwirtschaft]]

@@ -1,6 +1,5 @@
 ---
 typ: hof
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Tal]]"]
@@ -24,7 +23,7 @@ Einzelhof im Südwesten jenseits der Firwater, Weidehof
 - Der MacPherson-Hof liefert das Weidefleisch an die Metzgereien Grant und Boysen und die Butter an die Feinkost am Kai.
 
 ## Verbunden mit
-- [[Tal]] · [[Firwater]] · [[Alison MacPherson]] · [[Finlay Grant]] · [[Munro-Hof]] · [[Marga Rine]]
+- [[Tal]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -41,6 +40,8 @@ Einzelhof im Südwesten jenseits der Firwater, Weidehof
   - [[Themenband_Land_Alm_und_Forstwirtschaft#3 · Die Einzelhöfe]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#11 · Milch und Käse]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#12 · Fleisch, Wolle, Acker und Garten]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#4 · Die Stände]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#4 · Fischerwiek]]
 - [[Viertelband_West]]

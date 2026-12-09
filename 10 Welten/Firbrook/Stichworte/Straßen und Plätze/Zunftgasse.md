@@ -1,6 +1,5 @@
 ---
 typ: straße
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Neustadt]]"]
@@ -19,7 +18,7 @@ von der Südwestecke des Platzes nach Südwesten, ca. 400 m
 - Name nach: dem Zunftaufstand von 1463, der am Markt ausgefochten wurde
 
 ## Verbunden mit
-- [[Neustadt]] · [[Weihnachtsmarkt der Stadt]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Viertelband_Altstadt]]
@@ -40,6 +39,7 @@ von der Südwestecke des Platzes nach Südwesten, ca. 400 m
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#1 · Überblick]]
   - [[Themenband_Weihnachten_und_Advent#3 · Der Weihnachtsmarkt der Stadt]]
+  - [[Themenband_Weihnachten_und_Advent#4 · Die Stände]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#2 · Neustadt]]
 - [[Zahlenregister]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01010
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01010"]
@@ -21,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - eigener Stand
 - verkauft Schnittblumen aus dem Tal und im Advent Mistelzweige, die sie selbst von den alten Obstbäumen am Kloster schneidet
 - Über ihrem Stand hängt ein Zweig; wer darunter stehen bleibt, kauft meistens zwei
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
 - [[Neustadt]]

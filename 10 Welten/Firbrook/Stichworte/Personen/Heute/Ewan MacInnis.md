@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00394
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00394"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - ruhig, kennt jede Schwäche des Vereins aus eigener Erfahrung
 
 ## Verbunden mit
-- [[Candlewick HC]] · [[Glenhaven]]
+- [[Candlewick HC]]
 
 ## Fundstellen
 - [[Vereinsbuch_Eishockey#Kapitel 7 · Trainerstab]]
