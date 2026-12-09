@@ -444,3 +444,12 @@
 |---|---|---|---|---|---|---|
 | Versammlung | März | *(offen)* | *(offen)* | Themenband Land Alm und Forstwirtschaft 6 | Zeitangabe · Versammlung | / Versammlung / im März im Rathaus Glenhaven / im März im Saal des Cafés von Mireille Vidal / |
 | Herbstmarkt | *(offen)* | *(offen)* | *(offen)* | Themenband Land Alm und Forstwirtschaft 6 | Veranstaltungswort · Markt | Geschichte in Kürze. Um 700 der Almstreit, in dem Moritasgos sich zwischen die Herden setzt und die Almen teilt. 1053 werden die Aufständischen an den alten Grenzsteinen gehängt; s… |
+
+### Aus Themenband Weihnachten und Advent · 2026-12-09
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Weihnachten, Hochamt | Weihnachten | *(offen)* | *(offen)* | Themenband Weihnachten und Advent 10 | Zeitangabe · Gottesdienst | / Weihnachten, Hochamt / das ganze Hauptgeläut / |
+| Konzerte im Kloster | im Advent; mittwochs; 19:30 Uhr | *(offen)* | *(offen)* | Themenband Weihnachten und Advent 10 | Zeitangabe · Konzert | / Konzerte im Kloster / Klosterkirche oder Great Hall / im Advent mittwochs, 19:30 Uhr / Abtei und Isla-Hochschule / |
+| Adventsfeier im Sitzungssaal | Heiligabend | *(offen)* | *(offen)* | Themenband Weihnachten und Advent 11 | Zeitangabe · Fest | Advent in der Fahrzeughalle, die Rettungswache an Heiligabend auf der Wache mit Tag- und Nachtdienst und die Stadtverwaltung bei der Adventsfeier im Sitzungssaal. |
+| Nach dem Fest | 6. Januar | *(offen)* | *(offen)* | Themenband Weihnachten und Advent 14 | Zeitangabe · Fest | / Nach dem Fest / Nach dem 6. Januar machen einige Läden zwei Wochen Ferien, und die Stadt wird so still wie im ganzen Jahr nicht. / |
