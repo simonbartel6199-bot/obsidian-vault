@@ -387,7 +387,8 @@ Kanal 9 ist das jüngste der vier Medien im Tal und das, über das am meisten ge
 | **Die Kurdirektion** | Kurhaus mit großem Saal, das Kurorchester, die Kurkonzerte | Haushalt der Kur und Gästebeitrag, nicht der Kulturhaushalt |
 | **Die Kirchen** | Kirchenmusik in Kathedrale, Kloster und den Dorfkirchen, ihre Konzertreihen | Bistum, Kloster, Kollekten, Eintritte |
 | **Die Vereine** | Laienbühne, Gälische Gesellschaft mit Pipe Band, Norden-Verein, Turmverein, Ritterschaft, Grubenverein, Eisenbahnfreunde, Chöre und Blaskapelle | Beiträge, Eintritte, Spenden, kleine Zuschüsse der Stadt |
-| **Private Häuser** | Arena (Arena GmbH von Stadt und Vereinen), Kurhotel und Le Phare mit ihren Sälen, die Burg mit dem Festsaal, Galerie und Werkstätten | eigene Einnahmen; die Stadt mietet, wenn sie einen Saal braucht |
+| **Die Arena GmbH** | Arena mit Konzerten, Gastspielen und Messen; gehört der Stadt und den beiden Vereinen | Mieten und Eintritte; Verluste tragen die Gesellschafter |
+| **Private Häuser** | Kurhotel und Le Phare mit ihren Sälen, die Burg mit dem Festsaal, Galerie und Werkstätten | eigene Einnahmen; die Stadt mietet, wenn sie einen Saal braucht |
 | **Die Medien** | Verlag Goldschmidt (Firbrook Herald, Firbrook Woche), Antenne Firwater GmbH, Kanal 9 GmbH | Verkauf, Abos, Werbung; von der Stadt nur die Anzeigen für die amtlichen Bekanntmachungen |
 
 **Der Kulturhaushalt der Stadt**
