@@ -7,7 +7,7 @@ aliases: ["FB-P-00494"]
 alter: 54
 viertel: ["[[Neelville]]"]
 organisation: []
-quelle: ["Ortsband_Neelville"]
+quelle: ["Ortsband_Neelville", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Henrik Brodersen
@@ -15,12 +15,16 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-54 Jahre · Ortsbürgermeister · Neelville
+54 Jahre · Ortsbürgermeister · *im Nebenerwerb* · Neelville
 
 ## Stichworte
+- am Anger und an den Gassen
+- zusammen rund 100 Rinder (Pustertaler Sprinzen)
+- hinauf mit der Genossenschaft
 
 ## Verbunden mit
 - [[Neelville]]
 
 ## Fundstellen
 - [[Ortsband_Neelville#Was das Dorf selbst hat]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#5 · Neelville]]

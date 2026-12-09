@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Anger (GF DV-05)
 
 ## Verbunden mit
-- [[Neelville]] · [[Émile Fournier]] · [[Glenhaven]]
+- [[Neelville]] · [[Émile Fournier]] · [[Glenhaven]] · [[Burgfest in Caisteal Nèill]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Anger]]

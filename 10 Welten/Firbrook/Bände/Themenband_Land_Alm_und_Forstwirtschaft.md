@@ -14,7 +14,7 @@
 
 | | |
 |---|---|
-| **Höfe** | rund **35**: Stadt 21 (Unterstadt 12, Kirchacker 9), Einzelhöfe 4, Glenhaven 5 Ranches, Neelville 5; dazu 2 Gärtnereien in Gartenfeld |
+| **Höfe** | rund **35**: Stadt 21 (Unterstadt 12, Kirchacker 9), Einzelhöfe 4, Glenhaven 5 Ranches, Neelville 5; dazu 2 Gärtnereien in Gartenfeld und einige Nebenerwerbe im Dorf Neelville |
 | **Flächen** | Wiesen und Weiden rund 76 km² im Kessel und 47 km² im Warmen Land · Felder rund 6 km² · Almen rund 101 km², davon 65 km² beweidet · Talwald rund 16 km² · Bergwald rund 117 km² |
 | **Vieh im Sommer auf den Almen** | rund **1.100** Rinder, **1.400** Schafe, **400** Ziegen |
 | **Almen** | 8, in zwei Genossenschaften: **Almgenossenschaft Warmes Land** (Nord-, Kloster-, Schwarzturm-, Eaglerock-, Gletscheralm) und **Almgenossenschaft Sommerweiden** (Edelweiß-, Lärchen-, Ollersalm), beide eingetragen seit **1891** |
@@ -167,3 +167,36 @@ Die fünf Ranches liegen am Ortsrand mit großen Scheunen, Stall und Koppeln, zu
 **Ysaline Cyr (15), Schülerin** — Tochter von Roxanne Leduc und Fearghal Cyr; will Tierärztin werden, fährt jeden Morgen mit der Linie 2 in die Stadt und lernt im Zug die lateinischen Namen der Knochen.
 
 **Odette Leduc (80), Großmutter** — Mutter von Roxanne Leduc; hat die Zucht der Kaltblüter angefangen und gibt bis heute jedem Fohlen den Namen.
+
+## 5 · Neelville
+
+| Hof | Adresse | Wer | Was er hält | Auf die Alm |
+|---|---|---|---|---|
+| **Hof Ek**, mit Hofladen | Rabengasse 11 | Marit (48), Ole (52) und Gunnar Ek (79); Käserin Agathe Perrin (23) | rund 80 Milchkühe (Tiroler Grauvieh) und 60 Jungvieh; Bergkäse, zwei Winter gereift | Kühe mit auf die Alm, gekäst wird oben |
+| **Hof Masson**, mit Hofladen | Eyvindgasse 16 | Florent (41) und Henri Masson (16) | rund 220 Rinder (Limousin), Hühner; Fleisch, Wurst, Eier | Rinder hinauf |
+| **Hof Roche** | Burggasse 11 | Estelle (46), Armand (74) und Margot Roche (19) | rund 200 Schafe (Walliser Schwarznasen); Wolle | Schafe hinauf, im Herbst über die Weide an der Burgruine zurück |
+| **Hof Lambert** | Schneisenweg 54 | Torin (38), Aideen (36) und Elouan Lambert (6) | rund 260 Rinder (Hinterwälder), 20 schwere Pferde (Noriker) für die Ritterspiele | Rinder und Jungpferde hinauf |
+| **Hof Brun** | Sigríðgasse 12 | Ivar (31), Nolwenn (29) und Ragnhild Brun (82) | rund 150 Ziegen (Bündner Strahlenziegen), Streuobst | Ziegen hinauf; Ivar hütet im Sommer selbst |
+| *im Nebenerwerb* | am Anger und an den Gassen | Henrik Brodersen (54); die Eltern von Freya Wiese | zusammen rund 100 Rinder (Pustertaler Sprinzen) | hinauf mit der Genossenschaft |
+
+Die fünf Höfe liegen am Ortsrand auf der besten Weide des Tals, die Matugena um 50 v. Chr. gerodet hat, ringsum ihre Weiden, Scheunen voller Heu und der Wald am Osthang. Daneben halten einige Familien im Dorf im Nebenerwerb ein paar Kühe im Stadel hinter dem Haus. Alle gehören zur Almgenossenschaft Warmes Land und treiben Mitte Juni über die Passstraße Nord auf die fünf Nord- und Westalmen: rund 720 Rinder, 200 Schafe und 150 Ziegen. Anders als im Kessel gehen hier auch die Milchkühe mit, und der Bergkäse wird in den Almhütten gemacht. Im September kommt der Almabtrieb über Passstraße Nord und Ategnatastraße durch die Stadt zurück; an diesem Tag ist der Aubry-Ring gesperrt.
+
+**Der Käse.** Der Bergkäse vom Hof Ek ist seit der Käsefehde von 1219 der berühmteste und umstrittenste des Tals. Marit Ek hat den Käsepreis dreimal gewonnen, Gunnar Ek wendet jeden Morgen die Laibe und sagt, ein Käse müsse zwei Winter schlafen, Agathe Perrin probiert Sorten mit Kräutern von der Burgruine, zum Ärger des Alten. Auf dem Wochenmarkt stellt Ole Ek seinen Stand so weit wie möglich von dem der Ranch Ohse weg.
+
+**Was die Höfe dem Dorf sind.** Neelville braucht keinen eigenen Laden: Die Hofläden Ek und Masson liefern Käse, Milch, Eier, Fleisch und Obst, und was die Höfe nicht verkäsen, geht an die Molkerei der Höfe in der Stadt. Florent Masson liefert jeden Samstag an Mireille Vidal und an die Burgschenke, Torin Lambert stellt die Pferde für die Ritterspiele beim Burgfest, Estelle Roche die Wolle für die Socken von Marthe Lefebvre, Nolwenn Brun den Obstbrand für das Café. Aideen Lambert ist die Tierärztin des Vorlands. Lars Detlefsen repariert in seiner Scheune die Traktoren, und Jonna Garnier geht mit den Kindern der Kita jede Woche auf einen der Höfe. Nur etwa ein Viertel der Erwerbstätigen pendelt in die Stadt.
+
+**Über das Jahr.** Im Mai geht das Vieh auf die Weiden ums Dorf, Mitte Juni über die Passstraße Nord hinauf. Im Sommer wird auf den Vorlandwiesen Heu gemacht und in den Almhütten gekäst; in ungeraden Jahren ist das Almfest auf der Nordalm. Im September kommt der Almabtrieb durch die Stadt, zu Erntedank der Gottesdienst im Gastgarten von Mireille Vidal, im Winter reifen die Laibe im Keller.
+
+#### Die Menschen
+
+**Armand Roche (74), Altbauer** — Vater von Estelle Roche; hat die Schwarznasen vor vierzig Jahren als Erster im Tal geholt und wurde dafür im Dorf ausgelacht. Zählt die Herde im Herbst noch selbst, auch wenn er dafür zweimal ansetzen muss.
+
+**Margot Roche (19), Auszubildende** — Tochter von Estelle Roche; lernt Tierwirtin, Fachrichtung Schäferei, und geht im Sommer mit Ivar Brun auf die Alm. Will einmal die Herde verdoppeln und hat das ihrem Großvater noch nicht gesagt.
+
+**Aideen Lambert (36), Tierärztin** — Frau von Torin Lambert; hat ihre Praxis im Stall und fährt zu allen Höfen im Vorland und auf die Almen. Reitet bei den Ritterspielen nicht mit, flickt aber hinterher die Ritter.
+
+**Elouan Lambert (6), Kitakind** — Sohn von Aideen und Torin Lambert; hat ein eigenes Pony und darf beim Almauftrieb vorne neben dem Leitpferd laufen.
+
+**Nolwenn Brun (29), Obstbäuerin** — Frau von Ivar Brun; pflegt die Streuobstwiese und brennt aus den alten Sorten einen Obstbrand, den Mireille Vidal ausschenkt. Hält den Hof im Sommer allein, wenn Ivar auf der Alm ist.
+
+**Ragnhild Brun (82), Großmutter** — Großmutter von Ivar Brun; macht aus der Ziegenmilch Frischkäse für die Familie und erzählt den Kita-Kindern, wenn sie auf den Hof kommen, die Geschichte vom Raben.

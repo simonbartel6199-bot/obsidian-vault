@@ -24,6 +24,7 @@ Almabtrieb
 - Mittags zieht der Almabtrieb über den Aubry-Ring, die Herden der Nord- und Westalmen auf dem Weg nach Neelville: die Kühe mit Kränzen und Glocken, die Hirten mit Stöcken, ein Lärm, der von den Häusern widerhallt.
 - Sie haben die meiste Weide im Kessel und den kürzesten Weg auf die Ostalmen: Das Vieh geht im Juni direkt vom Dorf hinauf und kommt im September beim Almabtrieb durchs Dorf zurück.
 - Im September kommt der Almabtrieb durchs Dorf, Rowan Paradis führt das Leittier, Colm Ó Laoghaire treibt als Erster.
+- Im September kommt der Almabtrieb über Passstraße Nord und Ategnatastraße durch die Stadt zurück; an diesem Tag ist der Aubry-Ring gesperrt.
 
 ## Verbunden mit
 - [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Glenhaven]] · [[Ategnatastraße]] · [[Aubry-Ring]] · [[Herluinstraße]] · [[Neelville]] · [[Sommerweiden]] · [[Warmes Land]] · [[Sorcha Dawe]] · [[Colm Ó Laoghaire]] · [[Mylène Paradis]] · [[Rowan Paradis]]
@@ -50,3 +51,4 @@ Almabtrieb
   - [[Stadtbuch#Ein Herbsttag · der Bauer vom Kartoffelhof]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#4 · Glenhaven]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#5 · Neelville]]

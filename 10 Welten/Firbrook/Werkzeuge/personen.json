@@ -975,6 +975,96 @@
   "art": "prosa"
  },
  {
+  "name": "Armand Roche",
+  "alter": 74,
+  "rolle": "Altbauer",
+  "text": "Vater von Estelle Roche; hat die Schwarznasen vor vierzig Jahren als Erster im Tal geholt und wurde dafür im Dorf ausgelacht. Zählt die Herde im Herbst noch selbst, auch wenn er dafür zweimal ansetzen muss.",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Höfe",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Neelville",
+   "Höfe"
+  ],
+  "zeile": 195,
+  "art": "prosa"
+ },
+ {
+  "name": "Margot Roche",
+  "alter": 19,
+  "rolle": "Auszubildende",
+  "text": "Tochter von Estelle Roche; lernt Tierwirtin, Fachrichtung Schäferei, und geht im Sommer mit Ivar Brun auf die Alm. Will einmal die Herde verdoppeln und hat das ihrem Großvater noch nicht gesagt.",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Höfe",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Neelville",
+   "Höfe"
+  ],
+  "zeile": 197,
+  "art": "prosa"
+ },
+ {
+  "name": "Aideen Lambert",
+  "alter": 36,
+  "rolle": "Tierärztin",
+  "text": "Frau von Torin Lambert; hat ihre Praxis im Stall und fährt zu allen Höfen im Vorland und auf die Almen. Reitet bei den Ritterspielen nicht mit, flickt aber hinterher die Ritter.",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Höfe",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Neelville",
+   "Höfe"
+  ],
+  "zeile": 199,
+  "art": "prosa"
+ },
+ {
+  "name": "Elouan Lambert",
+  "alter": 6,
+  "rolle": "Kitakind",
+  "text": "Sohn von Aideen und Torin Lambert; hat ein eigenes Pony und darf beim Almauftrieb vorne neben dem Leitpferd laufen.",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Höfe",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Neelville",
+   "Höfe"
+  ],
+  "zeile": 201,
+  "art": "prosa"
+ },
+ {
+  "name": "Nolwenn Brun",
+  "alter": 29,
+  "rolle": "Obstbäuerin",
+  "text": "Frau von Ivar Brun; pflegt die Streuobstwiese und brennt aus den alten Sorten einen Obstbrand, den Mireille Vidal ausschenkt. Hält den Hof im Sommer allein, wenn Ivar auf der Alm ist.",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Höfe",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Neelville",
+   "Höfe"
+  ],
+  "zeile": 203,
+  "art": "prosa"
+ },
+ {
+  "name": "Ragnhild Brun",
+  "alter": 82,
+  "rolle": "Großmutter",
+  "text": "Großmutter von Ivar Brun; macht aus der Ziegenmilch Frischkäse für die Familie und erzählt den Kita-Kindern, wenn sie auf den Hof kommen, die Geschichte vom Raben.",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Höfe",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Neelville",
+   "Höfe"
+  ],
+  "zeile": 205,
+  "art": "prosa"
+ },
+ {
   "name": "Tegan Hynes",
   "alter": 39,
   "rolle": "General Store mit Post und Café",
@@ -986,7 +1076,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 212,
+  "zeile": 224,
   "art": "prosa"
  },
  {
@@ -1001,7 +1091,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 214,
+  "zeile": 226,
   "art": "prosa"
  },
  {
@@ -1016,7 +1106,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 216,
+  "zeile": 228,
   "art": "prosa"
  },
  {
@@ -1031,7 +1121,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 218,
+  "zeile": 230,
   "art": "prosa"
  },
  {
@@ -1046,7 +1136,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 220,
+  "zeile": 232,
   "art": "prosa"
  },
  {
@@ -1061,7 +1151,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 222,
+  "zeile": 234,
   "art": "prosa"
  },
  {
@@ -1076,7 +1166,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 224,
+  "zeile": 236,
   "art": "prosa"
  },
  {
@@ -1091,7 +1181,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 226,
+  "zeile": 238,
   "art": "prosa"
  },
  {
@@ -1106,7 +1196,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 228,
+  "zeile": 240,
   "art": "prosa"
  },
  {
@@ -1121,7 +1211,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 230,
+  "zeile": 242,
   "art": "prosa"
  },
  {
@@ -1136,7 +1226,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 240,
+  "zeile": 252,
   "art": "prosa"
  },
  {
@@ -1151,7 +1241,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 242,
+  "zeile": 254,
   "art": "prosa"
  },
  {
@@ -1166,7 +1256,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 244,
+  "zeile": 256,
   "art": "prosa"
  },
  {
@@ -1181,7 +1271,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 246,
+  "zeile": 258,
   "art": "prosa"
  },
  {
@@ -1196,7 +1286,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 248,
+  "zeile": 260,
   "art": "prosa"
  },
  {
@@ -1211,7 +1301,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 250,
+  "zeile": 262,
   "art": "prosa"
  },
  {
@@ -1226,7 +1316,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 252,
+  "zeile": 264,
   "art": "prosa"
  },
  {
@@ -1241,7 +1331,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 254,
+  "zeile": 266,
   "art": "prosa"
  },
  {
@@ -1256,7 +1346,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 256,
+  "zeile": 268,
   "art": "prosa"
  },
  {
@@ -1271,7 +1361,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 258,
+  "zeile": 270,
   "art": "prosa"
  },
  {
@@ -1286,7 +1376,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 268,
+  "zeile": 280,
   "art": "prosa"
  },
  {
@@ -1301,7 +1391,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 270,
+  "zeile": 282,
   "art": "prosa"
  },
  {
@@ -1316,7 +1406,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 272,
+  "zeile": 284,
   "art": "prosa"
  },
  {
@@ -15307,6 +15397,90 @@
   "art": "zelle"
  },
  {
+  "name": "Armand Roche",
+  "alter": 74,
+  "rolle": "Höfe",
+  "text": "",
+  "band": "Ortsband_Neelville",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Neelville",
+   "7 · Menschen"
+  ],
+  "zeile": 291,
+  "art": "zelle"
+ },
+ {
+  "name": "Margot Roche",
+  "alter": 19,
+  "rolle": "Höfe",
+  "text": "",
+  "band": "Ortsband_Neelville",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Neelville",
+   "7 · Menschen"
+  ],
+  "zeile": 292,
+  "art": "zelle"
+ },
+ {
+  "name": "Aideen Lambert",
+  "alter": 36,
+  "rolle": "Höfe",
+  "text": "",
+  "band": "Ortsband_Neelville",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Neelville",
+   "7 · Menschen"
+  ],
+  "zeile": 293,
+  "art": "zelle"
+ },
+ {
+  "name": "Elouan Lambert",
+  "alter": 6,
+  "rolle": "Höfe",
+  "text": "",
+  "band": "Ortsband_Neelville",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Neelville",
+   "7 · Menschen"
+  ],
+  "zeile": 294,
+  "art": "zelle"
+ },
+ {
+  "name": "Nolwenn Brun",
+  "alter": 29,
+  "rolle": "Höfe",
+  "text": "",
+  "band": "Ortsband_Neelville",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Neelville",
+   "7 · Menschen"
+  ],
+  "zeile": 295,
+  "art": "zelle"
+ },
+ {
+  "name": "Ragnhild Brun",
+  "alter": 82,
+  "rolle": "Höfe",
+  "text": "",
+  "band": "Ortsband_Neelville",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Neelville",
+   "7 · Menschen"
+  ],
+  "zeile": 296,
+  "art": "zelle"
+ },
+ {
   "name": "Kofi Lindqvist",
   "alter": 52,
   "rolle": "Brandoberinspektor, A-Dienst.",
@@ -21919,6 +22093,110 @@
    "Die Menschen"
   ],
   "zeile": 169,
+  "art": "prosa"
+ },
+ {
+  "name": "Henrik Brodersen",
+  "alter": 54,
+  "rolle": "*im Nebenerwerb*",
+  "text": "am Anger und an den Gassen · zusammen rund 100 Rinder (Pustertaler Sprinzen) · hinauf mit der Genossenschaft",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "5 · Neelville",
+  "kopf": [
+   "Teil I · Höfe",
+   "5 · Neelville"
+  ],
+  "zeile": 180,
+  "art": "zelle"
+ },
+ {
+  "name": "Armand Roche",
+  "alter": 74,
+  "rolle": "Altbauer",
+  "text": "Vater von Estelle Roche; hat die Schwarznasen vor vierzig Jahren als Erster im Tal geholt und wurde dafür im Dorf ausgelacht. Zählt die Herde im Herbst noch selbst, auch wenn er dafür zweimal ansetzen muss.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "5 · Neelville",
+   "Die Menschen"
+  ],
+  "zeile": 192,
+  "art": "prosa"
+ },
+ {
+  "name": "Margot Roche",
+  "alter": 19,
+  "rolle": "Auszubildende",
+  "text": "Tochter von Estelle Roche; lernt Tierwirtin, Fachrichtung Schäferei, und geht im Sommer mit Ivar Brun auf die Alm. Will einmal die Herde verdoppeln und hat das ihrem Großvater noch nicht gesagt.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "5 · Neelville",
+   "Die Menschen"
+  ],
+  "zeile": 194,
+  "art": "prosa"
+ },
+ {
+  "name": "Aideen Lambert",
+  "alter": 36,
+  "rolle": "Tierärztin",
+  "text": "Frau von Torin Lambert; hat ihre Praxis im Stall und fährt zu allen Höfen im Vorland und auf die Almen. Reitet bei den Ritterspielen nicht mit, flickt aber hinterher die Ritter.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "5 · Neelville",
+   "Die Menschen"
+  ],
+  "zeile": 196,
+  "art": "prosa"
+ },
+ {
+  "name": "Elouan Lambert",
+  "alter": 6,
+  "rolle": "Kitakind",
+  "text": "Sohn von Aideen und Torin Lambert; hat ein eigenes Pony und darf beim Almauftrieb vorne neben dem Leitpferd laufen.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "5 · Neelville",
+   "Die Menschen"
+  ],
+  "zeile": 198,
+  "art": "prosa"
+ },
+ {
+  "name": "Nolwenn Brun",
+  "alter": 29,
+  "rolle": "Obstbäuerin",
+  "text": "Frau von Ivar Brun; pflegt die Streuobstwiese und brennt aus den alten Sorten einen Obstbrand, den Mireille Vidal ausschenkt. Hält den Hof im Sommer allein, wenn Ivar auf der Alm ist.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "5 · Neelville",
+   "Die Menschen"
+  ],
+  "zeile": 200,
+  "art": "prosa"
+ },
+ {
+  "name": "Ragnhild Brun",
+  "alter": 82,
+  "rolle": "Großmutter",
+  "text": "Großmutter von Ivar Brun; macht aus der Ziegenmilch Frischkäse für die Familie und erzählt den Kita-Kindern, wenn sie auf den Hof kommen, die Geschichte vom Raben.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "5 · Neelville",
+   "Die Menschen"
+  ],
+  "zeile": 202,
   "art": "prosa"
  },
  {

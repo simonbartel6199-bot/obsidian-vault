@@ -220,3 +220,5 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Bienenvölker Lindberg-Hof | rund 80 | Völker | TB LAF 3 |
 | Ranches Glenhaven: Ó Laoghaire / Ohse / Paradis / Lyons / Leduc | 120 Rinder / 35 Milchkühe / 80 Rinder, 15 Pferde / 60 Rinder, 300 Schafe / 40 Kaltblüter | Tiere | TB LAF 4 |
 | Ostalmen (Sommerweiden) im Sommer: Rinder / Schafe / Ziegen | rund 380 / 1.200 / 250 | Tiere | TB LAF 4 |
+| Höfe Neelville: Ek / Masson / Roche / Lambert / Brun / Nebenerwerb | 80 Milchkühe, 60 Jungvieh / 220 Rinder / 200 Schafe / 260 Rinder, 20 Pferde / 150 Ziegen / rund 100 Rinder | Tiere | TB LAF 5 |
+| Nord- und Westalmen (Warmes Land) im Sommer: Rinder / Schafe / Ziegen | rund 720 / 200 / 150 | Tiere | TB LAF 5 |

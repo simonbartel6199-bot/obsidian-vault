@@ -30,8 +30,8 @@ Neelville liegt auf der besten Weide des Tals, gerodet von einer Familie, die de
 - Organisationen: [[Freiwillige Feuerwehr Neelville]] · [[Rettungsdienst der Stadt]] · [[Stadtverwaltung Firbrook]] · [[Stadtwerke]]
 - Bauwerke: [[Café und Restaurant (Neelville)]] · [[Caisteal Nèill (Neelville)]] · [[Das Bauerndorf mit seinen Bauernhöfen und Hofläden (Neelville)]] · [[Feuerwehrhaus (Neelville)]] · [[Kirche mit Kirchhof (Neelville)]] · [[Rathaus (Neelville)]]
 
-## Personen (36)
-[[Clémence Brion]] · [[Henrik Brodersen]] · [[Ivar Brun]] · [[Lars Detlefsen]] · [[Aurélie Dupuis]] · [[Gunnar Ek]] · [[Marit Ek]] · [[Ole Ek]] · [[Céline Faure]] · [[Amaury Fitz-Néel]] · [[Annaig Le Floch]] · [[Émile Fournier]] · [[Jonna Garnier]] · [[Eirik Hansen]] · [[Arvid Holm]] · [[Solveig Iversen]] · [[Gregor Janisch]] · [[Keno Johannsen]] · [[Torin Lambert]] · [[Marthe Lefebvre]] · [[Matthieu Leroux]] · [[Laure Marchand]] · [[Bente Martens]] · [[Florent Masson]] · [[Henri Masson]] · [[Leif Ohrt]] · [[Idun Paulsen]] · [[Agathe Perrin]] · [[Estelle Roche]] · [[Ylva Rousseau]] · [[Nadège Roussel]] · [[Dirk Tator]] · [[Mireille Vidal]] · [[Freya Wiese]] · [[Tjorben Wiese]] · [[Ben Zin]]
+## Personen (42)
+[[Clémence Brion]] · [[Henrik Brodersen]] · [[Ivar Brun]] · [[Nolwenn Brun]] · [[Ragnhild Brun]] · [[Lars Detlefsen]] · [[Aurélie Dupuis]] · [[Gunnar Ek]] · [[Marit Ek]] · [[Ole Ek]] · [[Céline Faure]] · [[Amaury Fitz-Néel]] · [[Annaig Le Floch]] · [[Émile Fournier]] · [[Jonna Garnier]] · [[Eirik Hansen]] · [[Arvid Holm]] · [[Solveig Iversen]] · [[Gregor Janisch]] · [[Keno Johannsen]] · [[Aideen Lambert]] · [[Elouan Lambert]] · [[Torin Lambert]] · [[Marthe Lefebvre]] · [[Matthieu Leroux]] · [[Laure Marchand]] · [[Bente Martens]] · [[Florent Masson]] · [[Henri Masson]] · [[Leif Ohrt]] · [[Idun Paulsen]] · [[Agathe Perrin]] · [[Armand Roche]] · [[Estelle Roche]] · [[Margot Roche]] · [[Ylva Rousseau]] · [[Nadège Roussel]] · [[Dirk Tator]] · [[Mireille Vidal]] · [[Freya Wiese]] · [[Tjorben Wiese]] · [[Ben Zin]]
 
 ## Fundstellen
 - [[Ortsband_Neelville]]
@@ -58,5 +58,7 @@ Neelville liegt auf der besten Weide des Tals, gerodet von einer Familie, die de
   - [[Stadtbuch#Zu Neelville: freundlich, mit altem Spott]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Die Kirche am Anger in Neelville]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#5 · Neelville]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#10 · Neelville]]

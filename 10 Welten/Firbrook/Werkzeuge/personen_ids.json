@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1354,
+ "naechste": 1361,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -729,8 +729,9 @@
    "geburtsjahr": null,
    "zeit": null,
    "rolle": "Der letzte Komtur, Florent, übergibt vorher das Hospiz am Salzpass dem Kloster und die Kranken der Kommende dem Spital d",
-   "status": "aktiv",
-   "seit": "2026-12-03"
+   "status": "verwaist",
+   "seit": "2026-12-03",
+   "verwaist_seit": "2026-12-09"
   },
   {
    "id": "FB-P-00074",
@@ -4941,7 +4942,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Henrik Brodersen.md",
    "geburtsjahr": 1972,
    "zeit": null,
-   "rolle": "Ortsbürgermeister",
+   "rolle": "Ortsbürgermeister; *im Nebenerwerb*",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -13548,6 +13549,76 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Großmutter; Höfe; Ranch Leduc"
+  },
+  {
+   "id": "FB-P-01354",
+   "seit": "2026-12-09",
+   "name": "Armand Roche",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Armand Roche.md",
+   "geburtsjahr": 1952,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Altbauer; Höfe"
+  },
+  {
+   "id": "FB-P-01355",
+   "seit": "2026-12-09",
+   "name": "Margot Roche",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Margot Roche.md",
+   "geburtsjahr": 2007,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Auszubildende; Höfe"
+  },
+  {
+   "id": "FB-P-01356",
+   "seit": "2026-12-09",
+   "name": "Aideen Lambert",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Aideen Lambert.md",
+   "geburtsjahr": 1990,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Tierärztin; Höfe"
+  },
+  {
+   "id": "FB-P-01357",
+   "seit": "2026-12-09",
+   "name": "Elouan Lambert",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Elouan Lambert.md",
+   "geburtsjahr": 2020,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kitakind; Höfe"
+  },
+  {
+   "id": "FB-P-01358",
+   "seit": "2026-12-09",
+   "name": "Nolwenn Brun",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Nolwenn Brun.md",
+   "geburtsjahr": 1997,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Obstbäuerin; Höfe"
+  },
+  {
+   "id": "FB-P-01359",
+   "seit": "2026-12-09",
+   "name": "Ragnhild Brun",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ragnhild Brun.md",
+   "geburtsjahr": 1944,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Großmutter; Höfe"
+  },
+  {
+   "id": "FB-P-01360",
+   "seit": "2026-12-09",
+   "name": "Florent",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Florent.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Der letzte Komtur, Florent, übergibt vorher das Hospiz am Salzpass dem Kloster und die Kranken der Kommende dem Spital d"
   }
  ],
  "weltjahr": 2026,

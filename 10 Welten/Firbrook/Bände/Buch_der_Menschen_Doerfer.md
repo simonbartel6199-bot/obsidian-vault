@@ -192,13 +192,25 @@ Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen s
 
 **Ivar Brun (31), Bauer** — führt den fünften Hof mit Ziegen und Obstbäumen und arbeitet im Sommer als Hirte auf den Almen. Ist der Einzige im Dorf, der gern nach Glenhaven fährt.
 
+**Armand Roche (74), Altbauer** — Vater von Estelle Roche; hat die Schwarznasen vor vierzig Jahren als Erster im Tal geholt und wurde dafür im Dorf ausgelacht. Zählt die Herde im Herbst noch selbst, auch wenn er dafür zweimal ansetzen muss.
+
+**Margot Roche (19), Auszubildende** — Tochter von Estelle Roche; lernt Tierwirtin, Fachrichtung Schäferei, und geht im Sommer mit Ivar Brun auf die Alm. Will einmal die Herde verdoppeln und hat das ihrem Großvater noch nicht gesagt.
+
+**Aideen Lambert (36), Tierärztin** — Frau von Torin Lambert; hat ihre Praxis im Stall und fährt zu allen Höfen im Vorland und auf die Almen. Reitet bei den Ritterspielen nicht mit, flickt aber hinterher die Ritter.
+
+**Elouan Lambert (6), Kitakind** — Sohn von Aideen und Torin Lambert; hat ein eigenes Pony und darf beim Almauftrieb vorne neben dem Leitpferd laufen.
+
+**Nolwenn Brun (29), Obstbäuerin** — Frau von Ivar Brun; pflegt die Streuobstwiese und brennt aus den alten Sorten einen Obstbrand, den Mireille Vidal ausschenkt. Hält den Hof im Sommer allein, wenn Ivar auf der Alm ist.
+
+**Ragnhild Brun (82), Großmutter** — Großmutter von Ivar Brun; macht aus der Ziegenmilch Frischkäse für die Familie und erzählt den Kita-Kindern, wenn sie auf den Hof kommen, die Geschichte vom Raben.
+
 #### Leise Verbindungen
 
 Marit, Ole und Gunnar Ek sind drei Generationen auf einem Hof, Perrin macht dort den Käse. Florent und Henri Masson liefern an Vidal. Lambert stellt die Pferde, Hansen beschlägt sie. Roche liefert die Wolle an Lefebvre. Ben Zin verkauft an der Tankstelle, was die Höfe nicht haben, und die Höfe verkaufen bei ihm, was er nicht hat.
 
 ---
 
-**Verteilung Neelville.** Je zehn Benannte in den drei Teilgebieten: 30, alle neu; 14 Frauen und 16 Männer. Alter von 9 bis 84, Median 45. **Scherznamen** je einer in jedem Teilgebiet: Gregor Janisch, Dirk Tator, Ben Zin. **Verwandtschaft:** Marit, Ole und Gunnar Ek; Florent und Henri Masson; Tjorben Wiese ist Sohn von Freya Wiese (Ortsband Neelville 5); Amaury Fitz-Néel ist Nachfahre des Hauses Néel und Isabeau Fitz-Néels (Geschichtsbuch 14).
+**Verteilung Neelville.** Je zehn Benannte in den drei Teilgebieten, an den Höfen sechzehn: 36, alle neu; 18 Frauen und 18 Männer. Alter von 6 bis 84, Median 45. **Scherznamen** je einer in jedem Teilgebiet: Gregor Janisch, Dirk Tator, Ben Zin. **Verwandtschaft:** Marit, Ole und Gunnar Ek; Florent und Henri Masson; Armand, Estelle und Margot Roche; Torin, Aideen und Elouan Lambert; Ragnhild, Ivar und Nolwenn Brun; Tjorben Wiese ist Sohn von Freya Wiese (Ortsband Neelville 5); Amaury Fitz-Néel ist Nachfahre des Hauses Néel und Isabeau Fitz-Néels (Geschichtsbuch 14).
 
 
 ## Candlewick

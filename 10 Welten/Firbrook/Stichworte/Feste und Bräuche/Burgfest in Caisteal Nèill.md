@@ -17,11 +17,12 @@ Burgfest mit Markt und Ritterspielen *(Termin offen)*
 - Ort: Burghof der Ruine *Caisteal Nèill*, Neelville
 - Ausrichter: Nadège Roussel und Amaury Fitz-Néel
 - Zum Burgfest mit Markt und Ritterspielen im Burghof, das Nadège Roussel und Amaury Fitz-Néel vor zehn Jahren wieder ins Leben gerufen haben, kommt das ganze Tal.
+- Florent Masson liefert jeden Samstag an Mireille Vidal und an die Burgschenke, Torin Lambert stellt die Pferde für die Ritterspiele beim Burgfest, Estelle Roche die Wolle für die Socken von Marthe Lefebvre, Nolwenn Brun den Obstbrand für das Café.
 - Einmal im Jahr ist das Burgfest in der Ruine.
 - Zum Burgfest kommt das halbe Tal.
 
 ## Verbunden mit
-- [[Caisteal Nèill (Neelville)]] · [[Neelville]] · [[Amaury Fitz-Néel]] · [[Nadège Roussel]] · [[Idun Paulsen]] · [[Torin Lambert]]
+- [[Caisteal Nèill (Neelville)]] · [[Neelville]] · [[Amaury Fitz-Néel]] · [[Nadège Roussel]] · [[Idun Paulsen]] · [[Torin Lambert]] · [[Florent Masson]] · [[Mireille Vidal]] · [[Estelle Roche]] · [[Marthe Lefebvre]] · [[Nolwenn Brun]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -31,6 +32,8 @@ Burgfest mit Markt und Ritterspielen *(Termin offen)*
   - [[Buch_der_Menschen_Doerfer#Höfe]]
 - [[Ortsband_Neelville]]
   - [[Ortsband_Neelville#Die Gäste]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#5 · Neelville]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#10 · Die Dörfer]]
 - [[Themenband_Wirtschaft_und_Handel]]

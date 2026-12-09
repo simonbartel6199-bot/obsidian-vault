@@ -158,7 +158,7 @@ Im trockenen Sommer wandert ein Waldbrand vom Osthang auf das Dorf zu. Wehrleite
 
 ### Wer die Einrichtungen führt
 
-- **Henrik Brodersen**, 54, Ortsbürgermeister, fraktionslos; Milchbauer auf einem der Höfe am Anger. Leitet den Rat im Rathaus wie eine Versammlung in der Stube, mit Käse auf dem Tisch, und hat noch nie eine Sitzung länger als eine Stunde dauern lassen. Sagt über die Stadt: „Wir brauchen sie, aber sie braucht uns mehr.“
+- **Henrik Brodersen**, 54, Ortsbürgermeister, fraktionslos; Milchbauer im Nebenerwerb mit ein paar Kühen im Stadel hinter dem Haus am Anger. Leitet den Rat im Rathaus wie eine Versammlung in der Stube, mit Käse auf dem Tisch, und hat noch nie eine Sitzung länger als eine Stunde dauern lassen. Sagt über die Stadt: „Wir brauchen sie, aber sie braucht uns mehr.“
 - **Pfarrerin Ylva Rousseau**, 41, seit acht Jahren an der Kirche am Anger. Hält den Gottesdienst zum Erntedank im Gastgarten des Cafés, weil die Kirche zu klein ist, und liest beim Gedenken am Stein neben dem Kirchhoftor die Namen derer, die der Rabe mitnahm, soweit sie überliefert sind.
 - **Jonna Garnier**, 37, Leiterin der Kita. Geht mit den Kindern jede Woche auf einen der Höfe, zum Melken, zum Eiersammeln oder zum Käsewenden, und hat erreicht, dass jedes Kind im Dorf weiß, woher seine Milch kommt.
 
@@ -181,7 +181,7 @@ Hausnummern wechselseitig, links ungerade, rechts gerade, vom Dorfplatz aus aufs
 | Feuerwehrhaus (DV-04) | Matugenaplatz 18 |
 | Kita | Néelring 11 |
 | Bauernhöfe mit Hofladen (Marit Ek; Florent Masson) | Rabengasse 11; Eyvindgasse 16 |
-| Bauernhöfe | Burggasse 11, Schneisenweg 54, Sigríðgasse 12 |
+| Bauernhöfe (Estelle Roche; Torin Lambert; Ivar Brun) | Burggasse 11; Schneisenweg 54; Sigríðgasse 12 |
 
 ---
 
@@ -234,7 +234,7 @@ Ein Haus von 1897 am Anger in der Art der Höfe ringsum: gemauertes, weiß verpu
 
 ### Die Höfe
 
-Die fünf Bauernhöfe am Ortsrand halten Milchkühe, Rinder, Schafe und Hühner auf der besten Weide des Tals und machen Käse; zwei haben einen Hofladen (GF DV-01). Sie liefern dem Dorf fast alles, was es braucht, geben die Milch, die sie nicht verkäsen, an die Molkerei der Höfe in der Stadt und stehen mit ihren Ständen auf dem Wochenmarkt in der Stadt. Der Käse aus dem Vorland ist seit der Käsefehde von 1219 der berühmteste und umstrittenste des Tals.
+Die fünf Bauernhöfe am Ortsrand halten Milchkühe, Rinder, Schafe und Hühner auf der besten Weide des Tals und machen Käse; zwei haben einen Hofladen (GF DV-01). Alle gehören zur Almgenossenschaft Warmes Land; dazu halten einige Familien im Dorf im Nebenerwerb ein paar Kühe. Sie liefern dem Dorf fast alles, was es braucht, geben die Milch, die sie nicht verkäsen, an die Molkerei der Höfe in der Stadt und stehen mit ihren Ständen auf dem Wochenmarkt in der Stadt. Der Käse aus dem Vorland ist seit der Käsefehde von 1219 der berühmteste und umstrittenste des Tals.
 
 ### Die Stadt
 
@@ -288,6 +288,12 @@ Die Menschen von Neelville stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Höfe | Estelle Roche (46), Bäuerin |
 | Höfe | Torin Lambert (38), Bauer und Pferdezüchter |
 | Höfe | Ivar Brun (31), Bauer |
+| Höfe | Armand Roche (74), Altbauer |
+| Höfe | Margot Roche (19), Auszubildende |
+| Höfe | Aideen Lambert (36), Tierärztin |
+| Höfe | Elouan Lambert (6), Kitakind |
+| Höfe | Nolwenn Brun (29), Obstbäuerin |
+| Höfe | Ragnhild Brun (82), Großmutter |
 
 ---
 
