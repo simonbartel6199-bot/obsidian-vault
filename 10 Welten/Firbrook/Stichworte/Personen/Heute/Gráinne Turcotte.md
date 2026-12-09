@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - siedet aus der Milch ihrer Ziegen Seife und verkauft sie im Hofladen von Delyth Robertson
 - War früher Chemielaborantin im Heizkraftwerk und rechnet jedes Rezept auf das Gramm genau
-- Im Advent mit einem Stand auf dem Weihnachtsmarkt
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt und auf dem Adventsmarkt auf der Festwiese
 - Kirchacker, an Muirnes Trift
 - Milchziegen, Seife und Ziegenmilch
 - siedet aus der Milch ihrer Ziegen Seife und verkauft sie im Hofladen von Delyth Robertson

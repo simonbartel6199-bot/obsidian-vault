@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - baut Glasveranden, Zierbretter und Fensterläden nach den alten Mustern von Solveig Sveinsson, die er sich bei Edith Hinrichsen abgezeichnet hat
 - Hat für den Spielplatz an seiner Straße das hölzerne Fischerboot gebaut
+- Im Advent mit einem Stand auf dem Markt am Bahnhof
 
 ## Verbunden mit
 - [[Fischerwiek]]

@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - steht noch jeden Samstag hinter der Theke, unter der Woche sein Sohn
 - Schneidet Milan Larsen jeden Samstag dieselben zwei Scheiben Schinken ab und fragt nie, ob es mehr sein darf
+- Im Advent mit einem Stand auf dem Markt am Bahnhof
 
 ## Verbunden mit
 - [[Fischerwiek]] · [[Laurent Barbier]] · [[Milan Larsen]]

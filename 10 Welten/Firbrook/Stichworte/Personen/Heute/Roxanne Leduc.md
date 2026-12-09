@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - züchtet auf der fünften Ranch Kaltblüter für die Arbeit im Wald und für den Pferdeomnibus in Klosterbrunn
 - Hat Roy Crabtree seine beiden Pferde verkauft und besucht sie jeden Sommer
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring
 - rund 40 Kaltblüter (Ardenner) für Wald und Pferdeomnibus
 - Jungpferde hinauf, Stuten und Arbeitspferde bleiben unten
 

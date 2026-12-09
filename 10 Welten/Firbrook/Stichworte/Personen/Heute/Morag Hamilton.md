@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hält Schafe auf den Weiden hinter dem Haus und verkauft Lammfleisch, Wolle, Strickzeug und Eier in einer Scheune mit einer Kasse des Vertrauens
 - Hat noch nie einen Fehlbetrag gezählt, sagt sie, und zählt deshalb nicht mehr
-- Im Advent mit einem Stand auf dem Weihnachtsmarkt
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt und auf dem Adventsmarkt auf der Festwiese
 - Unterstadt
 - Schafe, Hühner, Hofladen
 

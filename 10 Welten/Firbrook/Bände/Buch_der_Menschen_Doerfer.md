@@ -16,7 +16,7 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 
 **Maeve Ó Donnchadha (51), Tante-Emma-Laden** — Urenkelin der Krämerin Minnie Ó Donnchadha, die den Laden 1879 eröffnete; führt ihn unter derselben Scheinfassade. Bestellt alles, was fehlt, bis zum nächsten Tag mit der Linie 2 und schreibt die Namen der Besteller mit Kreide an die Tafel, bis sie abgeholt haben.
 
-**Gilles Arsenault (44), Café und Restaurant am Dorfplatz** — kocht Wild aus dem Bergwald und Forelle aus dem Teapot Brook und schließt an Rennwochenenden erst, wenn der letzte Streckenposten gegessen hat. Hat im Wintergarten einen Tisch, an dem nie jemand sitzen darf, „falls Senovira vorbeikommt“.
+**Gilles Arsenault (44), Café und Restaurant am Dorfplatz** — kocht Wild aus dem Bergwald und Forelle aus dem Teapot Brook und schließt an Rennwochenenden erst, wenn der letzte Streckenposten gegessen hat. Hat im Wintergarten einen Tisch, an dem nie jemand sitzen darf, „falls Senovira vorbeikommt“. Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring.
 
 **Fiona Landry (48), Lodge mit den dunkelgrünen Läden** — führt das erste der drei Gasthäuser und kennt die Rennfahrer, die seit Jahren dasselbe Zimmer wollen. Lässt jedem Gast am Abreisetag ein Glas Tannenhonig vom Lindberg-Hof auf das Bett stellen.
 
@@ -74,27 +74,27 @@ Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hil
 
 **Deirdre Ó Laoghaire (82), Altbäuerin** — stellte sich 1969 mit ihren Kühen auf die Zufahrt zur Baustelle und unterschrieb 1971 den Vergleich als Letzte (Geschichtsbuch 15). Sitzt heute auf der Veranda ihrer Ranch und sieht an Renntagen den Rauch über der Strecke, ohne etwas dazu zu sagen. Mutter von Colm, Großmutter von Áine Ó Laoghaire.
 
-**Colm Ó Laoghaire (57), Rancher** — führt die Ranch seiner Mutter mit Rindern auf den Ostalmen und treibt sie im September beim Almabtrieb als Erster durchs Dorf. Hat den Anteil an der Rennstrecke geerbt und nutzt ihn vor allem, um im Club mitzureden. Alpmeister der Almgenossenschaft Sommerweiden.
+**Colm Ó Laoghaire (57), Rancher** — führt die Ranch seiner Mutter mit Rindern auf den Ostalmen und treibt sie im September beim Almabtrieb als Erster durchs Dorf. Hat den Anteil an der Rennstrecke geerbt und nutzt ihn vor allem, um im Club mitzureden. Alpmeister der Almgenossenschaft Sommerweiden. Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring.
 
 **Áine Ó Laoghaire (23), Reitlehrerin** — Enkelin von Deirdre; gibt auf der Ranch Reitstunden für Kinder aus Dorf und Stadt und will die Ranch einmal übernehmen. Reitet im Sommer bis zur Galgenalm und kommt erst bei Dunkelheit zurück.
 
 **Franz Ohse (36), Rancher** — hat die Ranch vor fünf Jahren mit seinem Geschäftspartner Konstantin Opel von einem älteren Ehepaar gekauft und krempelt sie seitdem um: Die Kühe geben Heumilch, aus der alten Scheune wird eine Käserei mit eigenem Keller, und den Käse verkauft er auf dem Wochenmarkt in der Stadt. Spricht kein Wort Französisch und hört den Witz über seinen Namen trotzdem jeden Markttag. Ist, ohne es zu wissen, der Zwillingsbruder von Frank Reich; die beiden wurden bei der Geburt getrennt und wuchsen bei verschiedenen Eltern auf. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
 
-**Mylène Paradis (46), Rancherin** — hält Rinder und Pferde auf der Ranch am Biberweiher und führt im Herbst die Almabtriebe der kleineren Höfe zusammen. Mutter von Rowan Paradis. Obfrau der Almgenossenschaft Sommerweiden.
+**Mylène Paradis (46), Rancherin** — hält Rinder und Pferde auf der Ranch am Biberweiher und führt im Herbst die Almabtriebe der kleineren Höfe zusammen. Mutter von Rowan Paradis. Obfrau der Almgenossenschaft Sommerweiden. Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring.
 
-**Gordon Lyons (73), Altbauer** — hat die Ranch an seinen Sohn Struan übergeben und repariert seitdem Zäune, auch die der Nachbarn. Weiß bei jedem Unwetter vorher, ob es hagelt, und meistens stimmt es.
+**Gordon Lyons (73), Altbauer** — hat die Ranch an seinen Sohn Struan übergeben und repariert seitdem Zäune, auch die der Nachbarn. Weiß bei jedem Unwetter vorher, ob es hagelt, und meistens stimmt es. Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring.
 
-**Struan Lyons (39), Rancher** — Sohn von Gordon Lyons; hält Schafe und Rinder und fährt im Winter mit dem Traktor den Schnee von den Hofwegen der Nachbarn. Fährt in der Dorfwehr als Maschinist das TLF.
+**Struan Lyons (39), Rancher** — Sohn von Gordon Lyons; hält Schafe und Rinder und fährt im Winter mit dem Traktor den Schnee von den Hofwegen der Nachbarn. Fährt in der Dorfwehr als Maschinist das TLF. Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring.
 
-**Roxanne Leduc (44), Pferdezüchterin** — züchtet auf der fünften Ranch Kaltblüter für die Arbeit im Wald und für den Pferdeomnibus in Klosterbrunn. Hat Roy Crabtree seine beiden Pferde verkauft und besucht sie jeden Sommer.
+**Roxanne Leduc (44), Pferdezüchterin** — züchtet auf der fünften Ranch Kaltblüter für die Arbeit im Wald und für den Pferdeomnibus in Klosterbrunn. Hat Roy Crabtree seine beiden Pferde verkauft und besucht sie jeden Sommer. Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring.
 
 **Kyle Giguère (28), Hirte** — arbeitet auf allen fünf Ranches, wo er gebraucht wird, und zieht im Sommer mit dem Vieh auf die Ostalmen. Wohnt im Sommer auf der Ollersalm und im Winter in der Kammer über Leducs Stall.
 
 **Rowan Paradis (12), Schülerin** — Tochter von Mylène Paradis; reitet bei Áine Ó Laoghaire und darf beim Almabtrieb das Leittier führen, seit sie zehn ist.
 
-**Konstantin Opel (35), Käser** — Geschäftspartner von Franz Ohse; hat das Käsen in einer Bergkäserei gelernt und baut die Käserei in der alten Scheune nach seinen eigenen Plänen aus. Steht mit Franz auf dem Wochenmarkt und rechnet abends die Bücher, weil Franz lieber im Stall steht.
+**Konstantin Opel (35), Käser** — Geschäftspartner von Franz Ohse; hat das Käsen in einer Bergkäserei gelernt und baut die Käserei in der alten Scheune nach seinen eigenen Plänen aus. Steht mit Franz auf dem Wochenmarkt und rechnet abends die Bücher, weil Franz lieber im Stall steht. Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring.
 
-**Fearghal Cyr (47), Hufschmied** — Partner von Roxanne Leduc; beschlägt die Pferde der Ranches und der Reitschule. Kam als Wandergeselle ins Tal und ist geblieben, weil ihm niemand die Esse ausreden konnte.
+**Fearghal Cyr (47), Hufschmied** — Partner von Roxanne Leduc; beschlägt die Pferde der Ranches und der Reitschule. Kam als Wandergeselle ins Tal und ist geblieben, weil ihm niemand die Esse ausreden konnte. Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring.
 
 **Ysaline Cyr (15), Schülerin** — Tochter von Roxanne Leduc und Fearghal Cyr; will Tierärztin werden, fährt jeden Morgen mit der Linie 2 in die Stadt und lernt im Zug die lateinischen Namen der Knochen.
 
@@ -156,7 +156,7 @@ Vidal kauft den Käse bei den Eks, Fournier bedient bei ihr. Janisch spielt in d
 
 **Matthieu Leroux (33), Ingenieur bei den Stadtwerken** — fährt jeden Morgen mit der RB in die Stadt und kümmert sich um das Stromnetz bis hinaus ins Vorland. Hat die Ladesäulen an der Tankstelle von Ben Zin geplant.
 
-**Annaig Le Floch (51), Imkerin** — hält Bienen an den Rändern der Weiden und verkauft den Honig in beiden Hofläden; Vorsitzende des Imkervereins Firbrook und Tal. Stellt im Sommer Bienenstöcke unter die Mauern von *Caisteal Nèill*, weil dort am meisten blüht.
+**Annaig Le Floch (51), Imkerin** — hält Bienen an den Rändern der Weiden und verkauft den Honig in beiden Hofläden; Vorsitzende des Imkervereins Firbrook und Tal. Stellt im Sommer Bienenstöcke unter die Mauern von *Caisteal Nèill*, weil dort am meisten blüht. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.
 
 **Marthe Lefebvre (84), die Älteste im Dorf** — hat den Brand von 1755 nicht erlebt, erzählt ihn aber so, als hätte ihre Urgroßmutter es ihr selbst erzählt. Strickt Socken für die ganze Feuerwehr.
 
@@ -178,7 +178,7 @@ Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen s
 
 **Gunnar Ek (79), Altbauer** — Vater von Ole Ek; hat den Hof übergeben und wendet im Keller noch jeden Morgen die Laibe. Sagt, ein Käse müsse zwei Winter schlafen, sonst sei er aus dem Kessel.
 
-**Florent Masson (41), Hofladen Masson** — hält auf dem zweiten Hof Rinder und Hühner und verkauft Fleisch, Eier und Wurst im Hofladen im Wohnhaus. Liefert jeden Samstag an Mireille Vidal und an die Burgschenke in der Stadt. Kassier der Almgenossenschaft Warmes Land.
+**Florent Masson (41), Hofladen Masson** — hält auf dem zweiten Hof Rinder und Hühner und verkauft Fleisch, Eier und Wurst im Hofladen im Wohnhaus. Liefert jeden Samstag an Mireille Vidal und an die Burgschenke in der Stadt. Kassier der Almgenossenschaft Warmes Land. Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring.
 
 **Henri Masson (16), Schüler** — Sohn von Florent Masson; fährt mit der RB zum Gymnasium und am Nachmittag den Traktor. Will den Hof einmal übernehmen und hat schon einen Plan für den Hofladen.
 

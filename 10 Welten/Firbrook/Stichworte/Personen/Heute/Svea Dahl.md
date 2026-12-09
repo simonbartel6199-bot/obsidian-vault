@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - kam als Saisonkraft für einen Advent und blieb, weil sie die Abfahrtstafel an der Wand so mochte
 - Malt jedem Gast einen kleinen Zug in den Milchschaum, und wer ihr Trinkgeld gibt, bekommt einen mit Waggon
+- Im Advent mit einem Stand auf dem Markt am Bahnhof
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Jekaterina Mazur]]

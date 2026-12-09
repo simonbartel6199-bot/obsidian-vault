@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - backt Roggenbrot und im Advent Stollen, den die halbe Stadt vorbestellt
 - Hält im Café den Tisch am Fenster für die Älteren aus dem Pflegeheim frei
+- Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Cédric Gagné]] · [[Jonte Kühn]]

@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hält auf dem zweiten Hof Rinder und Hühner und verkauft Fleisch, Eier und Wurst im Hofladen im Wohnhaus
 - Liefert jeden Samstag an Mireille Vidal und an die Burgschenke in der Stadt
 - Kassier der Almgenossenschaft Warmes Land
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring
 - an zwei der fünf Bauernhöfe (GF DV-01)
 
 ## Verbunden mit

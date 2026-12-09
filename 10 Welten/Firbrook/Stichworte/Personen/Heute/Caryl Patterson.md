@@ -18,6 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - leitet die Molkerei der Genossenschaft der Höfe von Kessel und Vorland, Milch, Butter und Käse
+- Im Advent mit einem Stand auf dem Markt am Bahnhof
 
 ## Verbunden mit
 - 

@@ -26,7 +26,7 @@ Weihnachtsmarkt der Stadt
 - Vitrinen: Lebkuchenherzen, Adventskalender und Adventskränze aus alter Zeit, Bräuche der Burg und der Stadt: der alte Stern des Hauses Rainald aus Eisen und Glas, der jeden Advent auf Wohnturm 6 leuchtete, bevor ein neuer kam; Schellen des ersten Schlittenzugs; Kranzbinden mit Stechpalme; die ersten Plakate des Weihnachtsmarkts.
 
 ## Verbunden mit
-- [[Hauptplatz]] · [[Isobelgasse]] · [[Litumaraplatz]] · [[Zunftgasse]] · [[Bronwyn Davies]] · [[Philippa Stewart]] · [[Finlay Grant]] · [[Matteo Sartorius]] · [[Kaspar Faber]] · [[Katell Beaton]] · [[Cian Keane]] · [[Sienna Moretti]] · [[Blair Lindsay]] · [[Misty Toe]] · [[Tjark Eriksson]] · [[Roman Tisch]] · [[Ole Andersen]] · [[Aliza Le Meur]] · [[Yumi Vachon]] · [[Clodagh Lindberg]] · [[Kira Pendleton]] · [[Christophe Lacroix]] · [[Torin Ashby]] · [[Gwyneth Morrison]] · [[Leif Ketelsen]] · [[Benno Volkmann]] · [[Morag Hamilton]] · [[Lorenz Wiegand]] · [[Lorcan Brassard]] · [[Cédric Gagné]] · [[Gráinne Turcotte]] · [[Paul Lahner]] · [[Franz Ohse]] · [[Marit Ek]] · [[Chris T. Stollen]] · [[Nerys Bevan]]
+- [[Hauptplatz]] · [[Isobelgasse]] · [[Litumaraplatz]] · [[Zunftgasse]] · [[Bronwyn Davies]] · [[Philippa Stewart]] · [[Finlay Grant]] · [[Matteo Sartorius]] · [[Kaspar Faber]] · [[Katell Beaton]] · [[Cian Keane]] · [[Sienna Moretti]] · [[Blair Lindsay]] · [[Misty Toe]] · [[Tjark Eriksson]] · [[Roman Tisch]] · [[Ole Andersen]] · [[Aliza Le Meur]] · [[Yumi Vachon]] · [[Clodagh Lindberg]] · [[Kira Pendleton]] · [[Christophe Lacroix]] · [[Torin Ashby]] · [[Gwyneth Morrison]] · [[Leif Ketelsen]] · [[Benno Volkmann]] · [[Morag Hamilton]] · [[Lorenz Wiegand]] · [[Lorcan Brassard]] · [[Cédric Gagné]] · [[Gráinne Turcotte]] · [[Gilles Arsenault]] · [[Paul Lahner]] · [[Colm Ó Laoghaire]] · [[Franz Ohse]] · [[Mylène Paradis]] · [[Gordon Lyons]] · [[Struan Lyons]] · [[Roxanne Leduc]] · [[Konstantin Opel]] · [[Fearghal Cyr]] · [[Marit Ek]] · [[Florent Masson]] · [[Chris T. Stollen]] · [[Nerys Bevan]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -129,6 +129,7 @@ Weihnachtsmarkt der Stadt
   - [[Themenband_Weihnachten_und_Advent#1 · Überblick]]
   - [[Themenband_Weihnachten_und_Advent#2 · Woher es kommt]]
   - [[Themenband_Weihnachten_und_Advent#3 · Der Weihnachtsmarkt der Stadt]]
+  - [[Themenband_Weihnachten_und_Advent#Der Weihnachtsmarkt am Ring]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#11 · Candlewick]]
   - [[Themenband_Wirtschaft_und_Handel#12 · Was quer liegt]]

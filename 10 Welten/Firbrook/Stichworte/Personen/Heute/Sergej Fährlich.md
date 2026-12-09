@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - pflegt die Holzhäuser des Viertels, deckt Grasdächer und fällt Bäume in den Wäldchen
 - Den Witz über seinen Namen nimmt er gelassen, aber vor seiner Kettensäge halten alle Abstand
+- Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Nils Feddersen]] · [[Riccardo Conti]] · [[Tanja Arndt]]

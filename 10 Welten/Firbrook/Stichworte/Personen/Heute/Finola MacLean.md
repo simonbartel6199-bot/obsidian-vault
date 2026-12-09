@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - führt die Gärtnerei als vierte Generation, mit Beeten, Gewächshäusern und Hofladen im Block nördlich des Bahnhofs
 - Redet mit den Pflanzen nur auf Gälisch, „weil sie das von der Urgroßmutter so gewohnt sind“
+- Im Advent mit einem Stand auf dem Markt am Bahnhof
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Amara Traoré]] · [[Lachlan McLaren]] · [[Peter Silie]]

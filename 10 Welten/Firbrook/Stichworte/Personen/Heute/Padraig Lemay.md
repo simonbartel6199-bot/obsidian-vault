@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - mäht die Wiesen in Kirchacker, kennt jeden Hang im Viertel und weiß, wann das Heu trocken genug ist, ohne es anzufassen
 - Bringt seiner Enkelin das Mähen mit der Sense bei
+- Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese
 - Kirchacker, Hof in der Wiese
 - Heu und Grummet für die Stadt
 - mäht die Wiesen in Kirchacker, kennt jeden Hang im Viertel und weiß, wann das Heu trocken genug ist, ohne es anzufassen

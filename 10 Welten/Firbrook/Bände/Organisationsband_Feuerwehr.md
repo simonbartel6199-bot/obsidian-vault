@@ -639,7 +639,7 @@ Bei langen und großen Einsätzen kümmert sich der **Förderverein** um die Ang
 | **Tag der offenen Tür** | formelbasiert | 1. Sonntag im Oktober | 10:00–17:00 | Hauptwache |
 | **Martinsfeuer und Martinsumzug** | fest | 11. November | ab 17:00 | jährlich wechselnd auf dem Stadtplatz und auf der Burg; abgesichert von der Wehr |
 | **Jahreshauptversammlung** | formelbasiert | 4. Freitag im November | 19:00 | Hauptwache |
-| **Glühweinstand** | beweglich | an den vier Adventswochenenden | ab 15:00 | Weihnachtsmarkt |
+| **Glühweinstand** | beweglich | an den vier Adventswochenenden; unter der Woche ab 17:00 (Themenband Weihnachten und Advent 4) | ab 15:00 | Weihnachtsmarkt |
 | **Silvesterbereitschaft** | fest | 31. Dezember | 18:00 bis 1. Januar 06:00 | Hauptwache |
 
 **Silvester** feiern ein C-Dienst und 10–12 Kameradinnen und Kameraden gemeinsam auf der Wache und besetzen den ELW 1 und ein Löschfahrzeug. **Das Feuerwehrfest** auf dem Marktplatz bringt Schauübungen, Essen und Trinken, eine Hüpfburg, Fahrten mit Drehleiter und Löschfahrzeugen, und die Jugendfeuerwehr zeigt ihr Können. **Der Tag der offenen Tür** ist eine Ausstellung an der Wache: Fahrzeuge und Geräte, die Wehr stellt sich vor, Fahrten für Kinder, Essen und Trinken. Im Advent ist die Hauptwache außen geschmückt.

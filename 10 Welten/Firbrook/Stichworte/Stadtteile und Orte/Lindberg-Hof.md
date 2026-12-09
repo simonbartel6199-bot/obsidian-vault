@@ -44,5 +44,6 @@ Einzelhof im Südsüdwesten, Christbaumhof
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#1 · Überblick]]
   - [[Themenband_Weihnachten_und_Advent#4 · Die Stände]]
+  - [[Themenband_Weihnachten_und_Advent#Der Weihnachtsmarkt am Ring]]
 - [[Zahlenregister]]
   - [[Zahlenregister#8 · Land-, Alm- und Forstwirtschaft]]

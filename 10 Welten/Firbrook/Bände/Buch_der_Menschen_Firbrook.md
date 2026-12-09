@@ -238,7 +238,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 **Rhys Parry (31), Portier des Grand Hôtel** — steht unter der Marquise, trägt Koffer, ruft Taxis und weiß, welcher Gast welchen Zug nimmt. Hat sich eine Pfeife wie die des Dampfzugs gebaut und pfeift damit, wenn ein Taxi kommt; Odile hat es ihm verboten, er tut es trotzdem, nur leiser.
 
-**Svea Dahl (27), Barista im Café de la Gare** — kam als Saisonkraft für einen Advent und blieb, weil sie die Abfahrtstafel an der Wand so mochte. Malt jedem Gast einen kleinen Zug in den Milchschaum, und wer ihr Trinkgeld gibt, bekommt einen mit Waggon.
+**Svea Dahl (27), Barista im Café de la Gare** — kam als Saisonkraft für einen Advent und blieb, weil sie die Abfahrtstafel an der Wand so mochte. Malt jedem Gast einen kleinen Zug in den Milchschaum, und wer ihr Trinkgeld gibt, bekommt einen mit Waggon. Im Advent mit einem Stand auf dem Markt am Bahnhof.
 
 **Mateo Ferreira (29), Taxifahrer am Bahnhofsplatz** — wartet mit seinem Elektrotaxi in der Reihe vor dem Grand Hôtel und kennt jede Adresse im Tal, auch die, die noch keine Hausnummer haben. Vorsitzender des Schachclubs Firbrook. Spielt in den Pausen Schach mit Rhys auf der Motorhaube und verliert absichtlich, wenn ein Gast zusieht.
 
@@ -246,7 +246,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 **Niko Tin (35), Zeitungs- und Tabakladen im Grand Hôtel** — verkauft Pfeifentabak, Postkarten und Fahrkarten für die Straßenbahn und raucht selbst nicht, „wegen des Namens“. Hat sich mit Marit Berg die Zeitungen aufgeteilt: Sie verkauft die aus dem Land, er die aus der Welt.
 
-**Celia Woodward (35), Wirtin der Crooked Lantern** — hat mit achtzehn bei Peggy Dunbar abends gezapft, um ihre Ausbildung zur Hotelfachfrau zu bezahlen, und nach Jahren in den Kurhotels das Pub 2021 übernommen. Den Schlüssel zum Hinterzimmer hat ihr Peggy selbst gebracht; die schiefe Laterne über der Tür hat sie nicht gerade hängen lassen und hängt vor jedem Heimspiel einen rot-schwarzen Schal daran. Seit sie hinter dem Tresen steht, kommen auch die Lanternmen vor dem Spiel wieder öfter zum Essen und nicht nur zum Trinken.
+**Celia Woodward (35), Wirtin der Crooked Lantern** — hat mit achtzehn bei Peggy Dunbar abends gezapft, um ihre Ausbildung zur Hotelfachfrau zu bezahlen, und nach Jahren in den Kurhotels das Pub 2021 übernommen. Den Schlüssel zum Hinterzimmer hat ihr Peggy selbst gebracht; die schiefe Laterne über der Tür hat sie nicht gerade hängen lassen und hängt vor jedem Heimspiel einen rot-schwarzen Schal daran. Seit sie hinter dem Tresen steht, kommen auch die Lanternmen vor dem Spiel wieder öfter zum Essen und nicht nur zum Trinken. Im Advent mit einem Stand auf dem Markt am Bahnhof.
 
 *Kleine Geschäfte ohne eigene Personen: Bäckerei, Reiseproviant und Andenken in den Arkaden der Kuppelhalle, Reisebüro und Confiserie im Grand Hôtel.*
 
@@ -314,13 +314,13 @@ Yılmaz fährt das Rad von Jenkins aus dem Gewerbe. Turner wohnt über Costa und
 
 *Gervaiskai und Idriskai, die Grachten, die Souterrains und die Ringbrücke*
 
-**Ainsley Rees (31), Café an der Gracht** — backt die Kuchen selbst und stellt im Sommer Liegestühle auf den Gervaiskai. Zählt im Frühling die Enten auf der Gracht und gibt jeder einen Namen; die Stammgäste wetten, welche zuerst Junge hat.
+**Ainsley Rees (31), Café an der Gracht** — backt die Kuchen selbst und stellt im Sommer Liegestühle auf den Gervaiskai. Zählt im Frühling die Enten auf der Gracht und gibt jeder einen Namen; die Stammgäste wetten, welche zuerst Junge hat. Im Advent mit einem Stand auf dem Markt am Bahnhof.
 
-**Bertrand Desjardins (54), Kneipe Zum Kran** — zapft unter dem alten Lastenbalken von 1662 und behauptet, der Balken habe früher Fässer gehoben und hebe heute die Stimmung. Wirft um zwei Uhr alle hinaus und geht dann selbst noch eine Runde am Kai spazieren.
+**Bertrand Desjardins (54), Kneipe Zum Kran** — zapft unter dem alten Lastenbalken von 1662 und behauptet, der Balken habe früher Fässer gehoben und hebe heute die Stimmung. Wirft um zwei Uhr alle hinaus und geht dann selbst noch eine Runde am Kai spazieren. Im Advent mit einem Stand auf dem Markt am Bahnhof.
 
 **Solveig Haas (60), Goldschmiedin** — Werkstatt im Souterrain unter einer Freitreppe am Idriskai, das Fenster auf Höhe der Füße der Spaziergänger. Erkennt die Leute am Schuhwerk, bevor sie hereinkommen, und hat für jeden schon einen Ring im Kopf.
 
-**Callum Baird (34), Tischler** — Werkstatt im Souterrain eines Grachtenhauses, darüber wohnt er mit seiner Frau und zwei Kindern. Baut Fensterläden und Türen für die alten Häuser nach und hat bei jedem Auftrag einen Satz: „Das Holz weiß, wie es war.“
+**Callum Baird (34), Tischler** — Werkstatt im Souterrain eines Grachtenhauses, darüber wohnt er mit seiner Frau und zwei Kindern. Baut Fensterläden und Türen für die alten Häuser nach und hat bei jedem Auftrag einen Satz: „Das Holz weiß, wie es war.“ Im Advent mit einem Stand auf dem Markt am Bahnhof.
 
 **Yvette Rioux (74), Bewohnerin** — wohnt seit 1979 im ersten Stock eines Grachtenhauses und hat die meisten Blumen am Fenster im ganzen Kanalviertel. Gießt sie vom Fenster aus mit einer Kanne an einem Stock, und manchmal trifft sie auch die Passanten.
 
@@ -344,9 +344,9 @@ Rees backt mit der Butter von Rine. Lorenzen wohnt über Russo und steht ihm Mod
 
 *Gärtnerkirche und Proinsiasplatz, Gärtnerhöfe, Gärtnergasse, Schulen und Kitas*
 
-**Finola MacLean (36), Gärtnerei MacLean** — führt die Gärtnerei als vierte Generation, mit Beeten, Gewächshäusern und Hofladen im Block nördlich des Bahnhofs. Redet mit den Pflanzen nur auf Gälisch, „weil sie das von der Urgroßmutter so gewohnt sind“.
+**Finola MacLean (36), Gärtnerei MacLean** — führt die Gärtnerei als vierte Generation, mit Beeten, Gewächshäusern und Hofladen im Block nördlich des Bahnhofs. Redet mit den Pflanzen nur auf Gälisch, „weil sie das von der Urgroßmutter so gewohnt sind“. Im Advent mit einem Stand auf dem Markt am Bahnhof.
 
-**Clément Fontaine (37), Bäckerei Fontaine** — backt am Proinsiasplatz gegenüber der Gärtnerkirche, und sonntags nach dem Gottesdienst steht die längste Schlange des Viertels vor seiner Tür. Hat ein Brot nach der Kirche benannt und backt es nur an Sonntagen.
+**Clément Fontaine (37), Bäckerei Fontaine** — backt am Proinsiasplatz gegenüber der Gärtnerkirche, und sonntags nach dem Gottesdienst steht die längste Schlange des Viertels vor seiner Tür. Hat ein Brot nach der Kirche benannt und backt es nur an Sonntagen. Im Advent mit einem Stand auf dem Markt am Bahnhof.
 
 **Lindsay Gray (62), Küsterin der Gärtnerkirche** — schließt die Kirche morgens auf und läutet mittags die Glocke. Kennt jede Familie der Gärtnerhöfe seit drei Generationen und weiß, wer bei welcher Taufe geweint hat.
 
@@ -362,7 +362,7 @@ Rees backt mit der Butter von Rine. Lorenzen wohnt über Russo und steht ihm Mod
 
 **Mila Kowalski (8), Schülerin** — geht in die Klasse von Saoirse Duffy und wohnt in einem der Gärtnerhöfe. Holt jeden Sonntag das Brot bei Fontaine und darf dafür das letzte Stück vom Kuchen essen, wenn noch eins da ist.
 
-**Peter Silie (33), Gärtnerhof** — bewirtschaftet den Gemüsegarten hinter einem der alten Gärtnerhöfe und verkauft Kräuter im Hofladen der Gärtnerei MacLean. Hat den Witz über seinen Namen so oft gehört, dass er ihn auf die Bündel schreibt: „Silies Petersilie“.
+**Peter Silie (33), Gärtnerhof** — bewirtschaftet den Gemüsegarten hinter einem der alten Gärtnerhöfe und verkauft Kräuter im Hofladen der Gärtnerei MacLean. Hat den Witz über seinen Namen so oft gehört, dass er ihn auf die Bündel schreibt: „Silies Petersilie“. Im Advent mit einem Stand auf dem Markt am Bahnhof.
 
 **Lucille Cloutier (50), Rektorin der Grundschule Gartenfeld Nord** — hat die neue Schule an der FitzHamonstraße vom ersten Tag an aufgebaut und jedes Fach selbst eingeräumt. Läutet morgens die alte Handglocke aus der Gärtnerkirche, die Lindsay Gray ihr geliehen hat, und hat jeder Klasse ein Beet am Proinsiasplatz besorgt. Wohnt in einem Fachwerkhaus am Tomatenweg und sitzt abends mit den Nachbarinnen auf der Bank vor der Bäckerei Fontaine.
 
@@ -382,7 +382,7 @@ McLaren arbeitet bei MacLean, Silie verkauft in ihrem Hofladen. Traoré bringt i
 
 **Hagen Jenkins (29), Radwerkstatt Jenkins** — repariert Räder und baut Lastenräder für die Läden der ganzen Stadt in einem der Lagerhäuser. Gibt jedem Lastenrad einen Namen und trägt ihn in ein Buch ein; Kaan Yılmaz fährt „Komet“.
 
-**Scott Moreau (45), Zimmerei Moreau** — baut Fachwerk und Dachstühle an den Gärtnerhöfen und ist auf ein Jahr ausgebucht. Nimmt trotzdem jeden kleinen Auftrag an, „wenn er gut riecht“, womit er Lärchenholz meint.
+**Scott Moreau (45), Zimmerei Moreau** — baut Fachwerk und Dachstühle an den Gärtnerhöfen und ist auf ein Jahr ausgebucht. Nimmt trotzdem jeden kleinen Auftrag an, „wenn er gut riecht“, womit er Lärchenholz meint. Im Advent mit einem Stand auf dem Markt am Bahnhof.
 
 **Duncan Ross (42), Wagenmeister am Güterbahnhof** — prüft jeden Güterwagen, der ins Tal kommt, auf Bremsen, Kupplungen und Ladung. Hat eine Taschenlampe, die älter ist als er, und behauptet, sie finde Fehler von allein.
 
@@ -483,7 +483,7 @@ Ingwersen bringt Eriksson die Saiblinge und sitzt abends bei Tierney unter dem R
 
 **Leanne McArthur (48), Pflegerin im Krankenhaus über dem Kanal** — fährt zu jedem Nachtdienst mit dem Rad über die Brücke am Aubry-Ring und kommt morgens heim, wenn die Schüler kommen. Schläft am Vormittag in der Glasveranda, weil es dort am stillsten ist, und die ganze Straße weiß das.
 
-**Fabien Delmas (45), Schreiner im Nebenhaus** — baut Glasveranden, Zierbretter und Fensterläden nach den alten Mustern von Solveig Sveinsson, die er sich bei Edith Hinrichsen abgezeichnet hat. Hat für den Spielplatz an seiner Straße das hölzerne Fischerboot gebaut.
+**Fabien Delmas (45), Schreiner im Nebenhaus** — baut Glasveranden, Zierbretter und Fensterläden nach den alten Mustern von Solveig Sveinsson, die er sich bei Edith Hinrichsen abgezeichnet hat. Hat für den Spielplatz an seiner Straße das hölzerne Fischerboot gebaut. Im Advent mit einem Stand auf dem Markt am Bahnhof.
 
 **Jan G. Sund (40), Lauftrainer** — läuft jeden Morgen um sechs den Bootsweg hinaus bis zum Wiekenahorn und zurück und nimmt jeden mit, der vor seiner Tür steht. Leitet donnerstags den Lauftreff auf dem Sportplatz und hat zu seinem Namen nur einen Satz: „Ich hab’ ihn mir nicht ausgesucht, aber ich halte mich dran.“
 
@@ -507,7 +507,7 @@ Delmas hat seine Muster bei Hinrichsen abgezeichnet und das Boot gebaut, auf dem
 
 **Milan Larsen (28), Bewohner über der Metzgerei** — ist aus dem Elternhaus in der Bunten Reihe in den zweiten Stock an der Sveinssonstraße gezogen, „wo was los ist“, und arbeitet von dort aus für eine Firma außerhalb des Tals. Sitzt morgens mit dem Laptop am Fenster, zählt nebenbei die Straßenbahnen und weiß, welcher Schüler zu spät ist.
 
-**Gunnar Boysen (72), Metzgerei Boysen** — steht noch jeden Samstag hinter der Theke, unter der Woche sein Sohn. Schneidet Milan Larsen jeden Samstag dieselben zwei Scheiben Schinken ab und fragt nie, ob es mehr sein darf.
+**Gunnar Boysen (72), Metzgerei Boysen** — steht noch jeden Samstag hinter der Theke, unter der Woche sein Sohn. Schneidet Milan Larsen jeden Samstag dieselben zwei Scheiben Schinken ab und fragt nie, ob es mehr sein darf. Im Advent mit einem Stand auf dem Markt am Bahnhof.
 
 **Ilona Hammond (60), Buchhandlung Hammond** — führt schräg gegenüber dem Schulzentrum die Schulbücher für die ganze Stadt und kennt jede Klassenliste auswendig. Legt im August vor Schulbeginn Kisten auf den Gehweg und lässt die Schüler selbst suchen.
 
@@ -655,7 +655,7 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 **Domhnall Le Goff (60), Sägewerk Le Goff** — sägt das Holz aus dem Talwald am Anschlussgleis; das Werk stand früher am Mühlkanal.
 
-**Caryl Patterson (57), Käsermeisterin der Molkerei der Höfe** — leitet die Molkerei der Genossenschaft der Höfe von Kessel und Vorland, Milch, Butter und Käse.
+**Caryl Patterson (57), Käsermeisterin der Molkerei der Höfe** — leitet die Molkerei der Genossenschaft der Höfe von Kessel und Vorland, Milch, Butter und Käse. Im Advent mit einem Stand auf dem Markt am Bahnhof.
 
 **Yumi Vachon (42), Getränkehandel Vachon** — beliefert die Wirtshäuser mit dem Bier der Klosterbrauerei und dem Wasser aus der Quelle. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
 
@@ -975,7 +975,7 @@ Ketelsen schmiedet, Volkmann näht das Leder dazu, Steiner bringt beiden samstag
 
 **Seumas Urquhart (77), Schäfer** — hält die älteste Herde der Unterstadt und ist ein Nachfahre von Gregor Urquhart, dem Säumer, der 1848 vor dem Burgtor starb. Treibt die Schafe im Herbst durch die Wohnstraßen auf die Winterweide und hält dabei den Verkehr auf, so lange er will.
 
-**Morag Hamilton (63), Hofladen Hamilton** — hält Schafe auf den Weiden hinter dem Haus und verkauft Lammfleisch, Wolle, Strickzeug und Eier in einer Scheune mit einer Kasse des Vertrauens. Hat noch nie einen Fehlbetrag gezählt, sagt sie, und zählt deshalb nicht mehr. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
+**Morag Hamilton (63), Hofladen Hamilton** — hält Schafe auf den Weiden hinter dem Haus und verkauft Lammfleisch, Wolle, Strickzeug und Eier in einer Scheune mit einer Kasse des Vertrauens. Hat noch nie einen Fehlbetrag gezählt, sagt sie, und zählt deshalb nicht mehr. Im Advent mit einem Stand auf dem Weihnachtsmarkt und auf dem Adventsmarkt auf der Festwiese.
 
 **Dorothea Wiegand (62), Bäuerin** — Mutter von Lorenz Wiegand; hat den Hof an ihn übergeben und macht seitdem, was sie will: Marmelade aus der Streuobstwiese, den Garten und sonntags Kuchen für die ganze Familie. Kam um 1985 aus dem Osten der Stadt und heiratete ein.
 
@@ -999,15 +999,15 @@ Ketelsen schmiedet, Volkmann näht das Leder dazu, Steiner bringt beiden samstag
 
 **Morven Ducharme (58), Bäuerin** — hält Hochlandrinder, die das ganze Jahr draußen stehen, und kennt jedes beim Namen, obwohl sie sie verkauft. Hat zwanzig Jahre als Buchhalterin in der Stadtverwaltung gearbeitet, bevor sie den Hof der Tante übernahm.
 
-**Hugues Dion (37), Geflügelhalter** — hält Hühner, Gänse und Enten auf der Streuobstwiese; die Bestellliste für die Weihnachtsgänse hängt schon im Sommer. Restauriert in der Scheune alte Holzschlitten.
+**Hugues Dion (37), Geflügelhalter** — hält Hühner, Gänse und Enten auf der Streuobstwiese; die Bestellliste für die Weihnachtsgänse hängt schon im Sommer. Restauriert in der Scheune alte Holzschlitten. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.
 
 **Noémie Gillis (41), Schäferin und Käserin** — melkt Schafe und macht daraus einen weichen Käse, der seit zwei Jahren beim Käsepreis antritt und dort schon zweimal Dritter wurde.
 
-**Lorcan Brassard (31), Gemüsebauer** — hat den Hof der Großeltern von Kühen auf Gemüse umgestellt und zieht im Frühbeet Salat, wenn draußen noch Schnee liegt. Spricht mit den Wirten über die Karte, bevor er sät. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
+**Lorcan Brassard (31), Gemüsebauer** — hat den Hof der Großeltern von Kühen auf Gemüse umgestellt und zieht im Frühbeet Salat, wenn draußen noch Schnee liegt. Spricht mit den Wirten über die Karte, bevor er sät. Im Advent mit einem Stand auf dem Weihnachtsmarkt und auf dem Adventsmarkt auf der Festwiese.
 
 **Elspeth Rochon (67), Bäuerin** — zieht Kälber für fünf andere Höfe auf und ist im Juni die Erste, die mit ihrer Herde am Fuß der Ostalmen steht. Schreibt seit vierzig Jahren für jedes Tier ein Heft und hat noch keines weggeworfen. Kassiererin der Almgenossenschaft Sommerweiden.
 
-**Benoît MacRae (45), Bauer** — hält seine Schweine auf der Weide und im Wäldchen und liefert an Finlay Grant und Cédric Gagné. War Koch in einem Hotel im Warmen Land und räuchert heute selbst.
+**Benoît MacRae (45), Bauer** — hält seine Schweine auf der Weide und im Wäldchen und liefert an Finlay Grant und Cédric Gagné. War Koch in einem Hotel im Warmen Land und räuchert heute selbst. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.
 
 **Maëlle Lavallée (26), Eselführerin** — geht mit Gästen und Eseln auf den Burghügel und im Sommer bis zu den Almen; die Esel tragen das Gepäck, die Kinder führen. Hat Agrarwirtschaft studiert und schreibt nebenbei an einem Buch über die Säumerwege.
 
@@ -1083,11 +1083,11 @@ Eriksson macht das Eis, Kavanagh sagt die Tore an, Leclerc und Ferreira kochen m
 
 **Nick Olaus (61), Rentner** — war Postbote, bis der Dorfladen die Post übernahm, und ist seitdem jeden Advent der Nikolaus am Eannaplatz, mit echtem Bart. Den Witz über seinen Namen kennt er; er sagt, er habe den Namen zuerst gehabt.
 
-**Alistair Cameron (58), Wirtshaus am Eannaplatz** — zapft das Bier der Klosterbrauerei, kocht Zicklein und Lamm von den Weiden des Viertels und vermietet die Zimmer über der Gaststube. Dienstags nach dem Übungsabend stellt er den Feuerwehrleuten den großen Tisch frei.
+**Alistair Cameron (58), Wirtshaus am Eannaplatz** — zapft das Bier der Klosterbrauerei, kocht Zicklein und Lamm von den Weiden des Viertels und vermietet die Zimmer über der Gaststube. Dienstags nach dem Übungsabend stellt er den Feuerwehrleuten den großen Tisch frei. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.
 
 **Rhian Llewellyn (52), Dorfladen** — führt den Laden mit dem breiten Sortiment, Post, Zeitung und Lotto, und bestellt, was fehlt, bis zum nächsten Tag. Weiß, wer im Pflegeheim Geburtstag hat, und schickt eine Karte hinüber.
 
-**Falko Burkhardt (47), Bäckerei mit Café** — backt Roggenbrot und im Advent Stollen, den die halbe Stadt vorbestellt. Hält im Café den Tisch am Fenster für die Älteren aus dem Pflegeheim frei.
+**Falko Burkhardt (47), Bäckerei mit Café** — backt Roggenbrot und im Advent Stollen, den die halbe Stadt vorbestellt. Hält im Café den Tisch am Fenster für die Älteren aus dem Pflegeheim frei. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.
 
 **Cédric Gagné (45), Metzgerei** — verkauft Fleisch und Wurst von den Höfen am Rand und an Spieltagen die Bratwürste für die Stände vor dem Stadion. Kauft seine Lämmer bei Stuart Paterson und seine Zicklein bei Delyth Robertson. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
 
@@ -1145,7 +1145,7 @@ Dr. Côté schreibt die Rezepte, Bertrand prüft sie, O'Brien ruft die Patienten
 
 **Steven Mackenzie (42), Elektriker bei den Stadtwerken** — läuft morgens hinaus zum Betriebshof an der Isabeaustraße und kümmert sich um die Laternen der Stadt, auch die alten im eigenen Viertel. Vater von Ella Mackenzie.
 
-**Gero Witt (41), Schreiner** — hat seine Werkstatt im Erdgeschoss eines Fachwerkhauses und macht Fenster, Türen und Klappläden nach den alten Mustern. Die roten Klappläden in der halben Straße sind von ihm.
+**Gero Witt (41), Schreiner** — hat seine Werkstatt im Erdgeschoss eines Fachwerkhauses und macht Fenster, Türen und Klappläden nach den alten Mustern. Die roten Klappläden in der halben Straße sind von ihm. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.
 
 **Andréanne Pelletier (30), Erzieherin in der Kita** — leitet die Gruppe der Großen und geht mit ihnen jeden Freitag auf die Festwiese, bei jedem Wetter.
 
@@ -1171,11 +1171,11 @@ Gebhardt hütet die Pläne, Mackenzie die Laternen, Witt die Klappläden, Eckel 
 
 **Nils Feddersen (41), Fahrradwerkstatt am Bjarnasonweg** — repariert Räder und baut im Winter Spikes auf; die Werkstatt ist ein rotes Holzhaus mit offenem Tor. Seine Familie kam vom Hang über dem Vorland.
 
-**Sergej Fährlich (39), Zimmermann** — pflegt die Holzhäuser des Viertels, deckt Grasdächer und fällt Bäume in den Wäldchen. Den Witz über seinen Namen nimmt er gelassen, aber vor seiner Kettensäge halten alle Abstand.
+**Sergej Fährlich (39), Zimmermann** — pflegt die Holzhäuser des Viertels, deckt Grasdächer und fällt Bäume in den Wäldchen. Den Witz über seinen Namen nimmt er gelassen, aber vor seiner Kettensäge halten alle Abstand. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.
 
 **Riccardo Conti (38), Mechaniker bei den Verkehrsbetrieben** — arbeitet im Betriebshof an der Isabeaustraße an den Straßenbahnen und hat sich hinter seinem blauen Holzhaus eine eigene kleine Werkstatt gebaut.
 
-**Delyth Robertson (36), Hofladen am Gebhardtring** — hält Ziegen auf den Weiden an Muirnes Trift und verkauft Ziegenkäse, Ziegenmilch, Eier und Obst von den Streuobstwiesen. Steht im Advent mit ihrem Käse auf dem Adventsmarkt.
+**Delyth Robertson (36), Hofladen am Gebhardtring** — hält Ziegen auf den Weiden an Muirnes Trift und verkauft Ziegenkäse, Ziegenmilch, Eier und Obst von den Streuobstwiesen. Steht im Advent mit ihrem Käse auf dem Adventsmarkt. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.
 
 **Kerr Paterson (34), Bauer** — Sohn von Stuart Paterson; übernimmt nach und nach den Hof und will die Pferde behalten, auch wenn der Vater rechnet.
 
@@ -1183,19 +1183,19 @@ Gebhardt hütet die Pläne, Mackenzie die Laternen, Witt die Klappläden, Eckel 
 
 **Fiadh Douglas (11), Schülerin** — Tochter von Eryn Douglas; hilft nach der Schule bei Delyth Robertson mit den Ziegen und hat jeder einen Namen gegeben.
 
-**Màiri Charron (55), Bäuerin** — hält Angoraziegen an Muirnes Trift und spinnt auf ihrem Hof die Wolle des ganzen Tals für die Strickerinnen der Unterstadt. Strickt selbst nicht und sagt, das sei ihr zu langsam.
+**Màiri Charron (55), Bäuerin** — hält Angoraziegen an Muirnes Trift und spinnt auf ihrem Hof die Wolle des ganzen Tals für die Strickerinnen der Unterstadt. Strickt selbst nicht und sagt, das sei ihr zu langsam. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.
 
-**Gaël Dumont (60), Schafhalter** — hat die größte Schafherde der Stadt und lässt Karine Ouellet sie hüten, weil er seit einem Sturz nicht mehr weit gehen kann. Führt die Buchhaltung beider Höfe am Küchentisch.
+**Gaël Dumont (60), Schafhalter** — hat die größte Schafherde der Stadt und lässt Karine Ouellet sie hüten, weil er seit einem Sturz nicht mehr weit gehen kann. Führt die Buchhaltung beider Höfe am Küchentisch. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.
 
-**Oonagh Bérubé (38), Holzrückerin** — rückt mit zwei Kaltblütern im Stadtwald für das Revier Stadtwald, wo Maschinen den Boden zerstören würden. Hat die Pferde aus dem Warmen Land geholt und auf Gälisch umgewöhnt.
+**Oonagh Bérubé (38), Holzrückerin** — rückt mit zwei Kaltblütern im Stadtwald für das Revier Stadtwald, wo Maschinen den Boden zerstören würden. Hat die Pferde aus dem Warmen Land geholt und auf Gälisch umgewöhnt. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.
 
-**Padraig Lemay (70), Bauer** — mäht die Wiesen in Kirchacker, kennt jeden Hang im Viertel und weiß, wann das Heu trocken genug ist, ohne es anzufassen. Bringt seiner Enkelin das Mähen mit der Sense bei.
+**Padraig Lemay (70), Bauer** — mäht die Wiesen in Kirchacker, kennt jeden Hang im Viertel und weiß, wann das Heu trocken genug ist, ohne es anzufassen. Bringt seiner Enkelin das Mähen mit der Sense bei. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.
 
 **Teàrlach Gauvin (33), Bauer** — hat den Hof seines Onkels übernommen und macht aus der Milch Joghurt und Quark in Gläsern mit Pfand, die er dienstags selbst in die Läden der Stadt fährt. Spielt im Winter Curling und ist im Club der Einzige, der morgens schon gemolken hat.
 
-**Gráinne Turcotte (58), Ziegenhalterin** — siedet aus der Milch ihrer Ziegen Seife und verkauft sie im Hofladen von Delyth Robertson. War früher Chemielaborantin im Heizkraftwerk und rechnet jedes Rezept auf das Gramm genau. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
+**Gráinne Turcotte (58), Ziegenhalterin** — siedet aus der Milch ihrer Ziegen Seife und verkauft sie im Hofladen von Delyth Robertson. War früher Chemielaborantin im Heizkraftwerk und rechnet jedes Rezept auf das Gramm genau. Im Advent mit einem Stand auf dem Weihnachtsmarkt und auf dem Adventsmarkt auf der Festwiese.
 
-**Iolo Asselin (57), Schäfer und Hundeführer** — bildet Hütehunde aus, für die Höfe der Stadt und für die Hirten auf den Almen, und hält dazu eine kleine Herde zum Üben. Gewinnt mit seinen Hunden jeden Sommer das Hüten auf dem Almfest und tut, als sei es ihm egal.
+**Iolo Asselin (57), Schäfer und Hundeführer** — bildet Hütehunde aus, für die Höfe der Stadt und für die Hirten auf den Almen, und hält dazu eine kleine Herde zum Üben. Gewinnt mit seinen Hunden jeden Sommer das Hüten auf dem Almfest und tut, als sei es ihm egal. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.
 
 **Eoghan Morin (44), Betriebshelfer der Genossenschaft der Höfe** — Landwirtschaftsmeister; hat den Hof seiner Eltern verpachtet, weil er lieber auf vielen Höfen arbeitet. Kann jede Kuh im Tal mit Namen rufen und macht im Winter die Klauenpflege.
 

@@ -34,3 +34,4 @@ Strohsterne am größten Bergahorn
   - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#4 · Die Stände]]
+  - [[Themenband_Weihnachten_und_Advent#Der Adventsmarkt auf der Festwiese]]

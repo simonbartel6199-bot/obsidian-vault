@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hat seine Werkstatt im Erdgeschoss eines Fachwerkhauses und macht Fenster, Türen und Klappläden nach den alten Mustern
 - Die roten Klappläden in der halben Straße sind von ihm
+- Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Claude Eckel]] · [[Ruprecht Gebhardt]]

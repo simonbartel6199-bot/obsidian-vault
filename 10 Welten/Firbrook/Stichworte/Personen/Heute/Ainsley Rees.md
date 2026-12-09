@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - backt die Kuchen selbst und stellt im Sommer Liegestühle auf den Gervaiskai
 - Zählt im Frühling die Enten auf der Gracht und gibt jeder einen Namen; die Stammgäste wetten, welche zuerst Junge hat
+- Im Advent mit einem Stand auf dem Markt am Bahnhof
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Marga Rine]]

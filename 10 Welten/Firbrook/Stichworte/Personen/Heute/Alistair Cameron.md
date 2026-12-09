@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - zapft das Bier der Klosterbrauerei, kocht Zicklein und Lamm von den Weiden des Viertels und vermietet die Zimmer über der Gaststube
 - Dienstags nach dem Übungsabend stellt er den Feuerwehrleuten den großen Tisch frei
+- Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Tabea Reinhardt]] · [[Éamonn Kearney]]

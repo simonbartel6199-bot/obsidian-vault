@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hat mit achtzehn bei Peggy Dunbar abends gezapft, um ihre Ausbildung zur Hotelfachfrau zu bezahlen, und nach Jahren in den Kurhotels das Pub 2021 übernommen
 - Den Schlüssel zum Hinterzimmer hat ihr Peggy selbst gebracht; die schiefe Laterne über der Tür hat sie nicht gerade hängen lassen und hängt vor jedem Heimspiel einen rot-schwarzen Schal daran
 - Seit sie hinter dem Tresen steht, kommen auch die Lanternmen vor dem Spiel wieder öfter zum Essen und nicht nur zum Trinken
+- Im Advent mit einem Stand auf dem Markt am Bahnhof
 
 ## Verbunden mit
 - [[Gartenfeld]]

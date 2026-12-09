@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hält seine Schweine auf der Weide und im Wäldchen und liefert an Finlay Grant und Cédric Gagné
 - War Koch in einem Hotel im Warmen Land und räuchert heute selbst
+- Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese
 - Unterstadt
 - Weideschweine
 - hält seine Schweine auf der Weide und im Wäldchen und liefert an Finlay Grant und Cédric Gagné

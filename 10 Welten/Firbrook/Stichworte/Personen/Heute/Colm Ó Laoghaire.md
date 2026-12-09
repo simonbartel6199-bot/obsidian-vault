@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - führt die Ranch seiner Mutter mit Rindern auf den Ostalmen und treibt sie im September beim Almabtrieb als Erster durchs Dorf
 - Hat den Anteil an der Rennstrecke geerbt und nutzt ihn vor allem, um im Club mitzureden
 - Alpmeister der Almgenossenschaft Sommerweiden
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring
 - rund 120 Rinder (Aberdeen Angus; Mutterkühe mit Kälbern und Jungvieh), Reitpferde
 - Rinder auf die Ostalmen; Colm treibt beim Abtrieb als Erster durchs Dorf
 

@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hält Rinder und Pferde auf der Ranch am Biberweiher und führt im Herbst die Almabtriebe der kleineren Höfe zusammen
 - Mutter von Rowan Paradis
 - Obfrau der Almgenossenschaft Sommerweiden
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring
 - rund 80 Rinder (Salers), 15 Pferde
 - Rinder mit Kyle Giguère hinauf; Mylène führt die Abtriebe der kleineren Höfe zusammen
 

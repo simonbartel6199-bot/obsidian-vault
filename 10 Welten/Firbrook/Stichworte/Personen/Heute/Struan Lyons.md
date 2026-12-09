@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Sohn von Gordon Lyons; hält Schafe und Rinder und fährt im Winter mit dem Traktor den Schnee von den Hofwegen der Nachbarn
 - Fährt in der Dorfwehr als Maschinist das TLF
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring
 - rund 60 Rinder (Welsh Black), 300 Schafe
 - alles hinauf
 

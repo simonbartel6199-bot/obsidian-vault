@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Werkstatt im Souterrain eines Grachtenhauses, darüber wohnt er mit seiner Frau und zwei Kindern
 - Baut Fensterläden und Türen für die alten Häuser nach und hat bei jedem Auftrag einen Satz: „Das Holz weiß, wie es war.“
+- Im Advent mit einem Stand auf dem Markt am Bahnhof
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Yvette Rioux]]

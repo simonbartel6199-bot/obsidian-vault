@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hat die Ranch an seinen Sohn Struan übergeben und repariert seitdem Zäune, auch die der Nachbarn
 - Weiß bei jedem Unwetter vorher, ob es hagelt, und meistens stimmt es
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring
 
 ## Verbunden mit
 - [[Glenhaven]]

@@ -35,3 +35,5 @@ Bach, 4 m, an den Teehäusern vorbei · vom Miner's Lake in den Biberweiher
   - [[Stadtband#Umland]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Wasser]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#Der Weihnachtsmarkt am Ring]]

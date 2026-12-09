@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - backt am Proinsiasplatz gegenüber der Gärtnerkirche, und sonntags nach dem Gottesdienst steht die längste Schlange des Viertels vor seiner Tür
 - Hat ein Brot nach der Kirche benannt und backt es nur an Sonntagen
+- Im Advent mit einem Stand auf dem Markt am Bahnhof
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Lindsay Gray]] · [[Mila Kowalski]] · [[Thilo Beck]]

@@ -137,11 +137,12 @@
 | Kapellenglocken am Abend | Advent | Burg | Burg | BWB Burg 3.16 |
 | Flügelaltar geöffnet | ab Heiligabend, im Advent geschlossen | Burgkapelle | Burg | BWB Burg 3.16 |
 | Burgmuseum geschlossen | Heiligabend und erster Weihnachtstag | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
-| Adventsmarkt mit Erzeugnissen aus dem Tal: Lebensmittel und Handwerk | Advent *(Tage offen)* | Festwiese, Kirchacker | *(offen)* | Viertelband Kirchacker 12 |
-| Adventszirkus | Advent *(Tage offen)* | Festwiese, Kirchacker | *(offen)* | Viertelband Kirchacker 12 |
+| Adventsmarkt mit Erzeugnissen aus dem Tal: Lebensmittel und Handwerk | Adventswochenenden, Sa und So 11–20 Uhr | Festwiese, Kirchacker | Höfe von Kirchacker und der Unterstadt | Viertelband Kirchacker 12 |
+| Adventszirkus | Adventswochenenden, mit dem Adventsmarkt | Festwiese, Kirchacker | Zirkus von außerhalb | Viertelband Kirchacker 12 |
 | Adventsball im Kurhotel | Advent *(Tag offen)* | Kurhotel, großer Saal | Kurhotel | Viertelband Klosterbrunn 9 |
 | Quellbock angestochen | Christnacht; ab dem Morgen danach im Klosterladen | Kloster | Abtei St. Johannes | Viertelband Klosterbrunn 7, 9 |
-| Weihnachtsmarkt im Fahrerlager, Abnahmehalle als Markthalle | im Advent täglich | Rennstrecke | Glenhaven Ring GmbH | BWB Rennstrecke |
+| Weihnachtsmarkt im Fahrerlager, Abnahmehalle als Markthalle | im Advent täglich 12–21 Uhr, Fr und Sa bis 22 Uhr | Rennstrecke | Glenhaven Ring GmbH | BWB Rennstrecke |
+| Markt am Bahnhof, rund 15 Buden | im Advent täglich 7–21 Uhr | Schmuckplatz vor dem Bahnhof | Stadt, Amt 80 | VB Gartenfeld, TB WuA 5 |
 | Weihnachtsbäume und Advent-Licht | Advent | Arena, Stadion, Rennstrecke (Siegerbalkon, Besucherplatz, Clubhaus, Hotel) | jeweilige Häuser | GF Arena, ST-41, BWB Rennstrecke |
 | Sternfahrt der Seilbahn: Kabinen mit Kerzenlicht und Stern, abends bis 21 Uhr | Advent, freitags und samstags | Seilbahn, Berggasthaus | Verkehrsbetriebe | Themenband Nahverkehr |
 | Weihnachtszug mit der Dampflok 24 001 nach Neelville | an allen Adventswochenenden, zwei Fahrten am Tag | Bahnhof – Neelville | Verkehrsbetriebe | Themenband Nahverkehr |

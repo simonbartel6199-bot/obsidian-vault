@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hält Ziegen auf den Weiden an Muirnes Trift und verkauft Ziegenkäse, Ziegenmilch, Eier und Obst von den Streuobstwiesen
 - Steht im Advent mit ihrem Käse auf dem Adventsmarkt
+- Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese
 - Kirchacker, Gebhardtring
 - Ziegen, Ziegenkäse, Hofladen
 

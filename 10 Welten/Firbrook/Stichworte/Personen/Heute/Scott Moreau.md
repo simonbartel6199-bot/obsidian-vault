@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - baut Fachwerk und Dachstühle an den Gärtnerhöfen und ist auf ein Jahr ausgebucht
 - Nimmt trotzdem jeden kleinen Auftrag an, „wenn er gut riecht“, womit er Lärchenholz meint
+- Im Advent mit einem Stand auf dem Markt am Bahnhof
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Axel Schweiß]] · [[Noah Kamp]]

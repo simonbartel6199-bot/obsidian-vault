@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - kocht Wild aus dem Bergwald und Forelle aus dem Teapot Brook und schließt an Rennwochenenden erst, wenn der letzte Streckenposten gegessen hat
 - Hat im Wintergarten einen Tisch, an dem nie jemand sitzen darf, „falls Senovira vorbeikommt“
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring
 - Dorfplatz (GF DK-05)
 
 ## Verbunden mit

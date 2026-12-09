@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - zapft unter dem alten Lastenbalken von 1662 und behauptet, der Balken habe früher Fässer gehoben und hebe heute die Stimmung
 - Wirft um zwei Uhr alle hinaus und geht dann selbst noch eine Runde am Kai spazieren
+- Im Advent mit einem Stand auf dem Markt am Bahnhof
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Théo Lambert]]

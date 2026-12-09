@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hat den Hof der Großeltern von Kühen auf Gemüse umgestellt und zieht im Frühbeet Salat, wenn draußen noch Schnee liegt
 - Spricht mit den Wirten über die Karte, bevor er sät
-- Im Advent mit einem Stand auf dem Weihnachtsmarkt
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt und auf dem Adventsmarkt auf der Festwiese
 - Unterstadt
 - Gemüse, Kräuter, Beerenobst
 - hat den Hof der Großeltern von Kühen auf Gemüse umgestellt und zieht im Frühbeet Salat, wenn draußen noch Schnee liegt

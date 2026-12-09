@@ -86,7 +86,7 @@
 | Nr. | Stand | Ware | Wer |
 |---|---|---|---|
 | 1 | **Glühweinhaus** in der Mitte, vor dem Brunnen | Glühwein rot und weiß, Kinderpunsch, heiße Schokolade; der größte Ausschank des Markts | Getränke Vachon (Yumi Vachon), Glühwein selbst angesetzt |
-| 2 | Glühwein der Feuerwehr | Glühwein, Kinderpunsch, heiße Schokolade; an den Adventswochenenden ab 15 Uhr | Freiwillige Feuerwehr |
+| 2 | Glühwein der Feuerwehr | Glühwein, Kinderpunsch, heiße Schokolade; unter der Woche ab 17 Uhr, an den Adventswochenenden ab 15 Uhr | Freiwillige Feuerwehr |
 | 3 | Landfrauen | Plätzchen und Stollen | Landfrauen Firbrook und Tal |
 | 4 | Stollen aus Candlewick | Stollen, Plätzchen, Weihnachtsgebäck | Chris T. Stollen |
 | 5 | Bäckerei Hinrichs | Lebkuchen, Früchtebrot | Bäckerei Hinrichs, Neustadt |
@@ -162,3 +162,86 @@
 | 60 | Krippe | Krippe zum Anschauen, an den Wochenenden mit Schafen aus Gartenfeld | Freie evangelische Gemeinde |
 
 Von den 60 Ständen kommen rund 40 aus dem Tal, 16 von außerhalb, vier gehören Vereinen und Kirchen.
+
+## 5 · Die anderen Märkte
+
+### Der Weihnachtsmarkt am Ring
+
+Im Advent wird das Fahrerlager des Glenhaven Rings zum zweiten großen Markt des Tals: Die Abnahmehalle (50 × 30 m) ist die Markthalle mit Blick auf die verschneite Strecke, zwischen den Pavillons stehen die Buden. Auf dem Besucherplatz steht der große Baum, auf dem Siegerbalkon ein zweiter, und der Zielturm trägt einen Stern aus Lichtern. Im Innenfeld läuft man Schlittschuh auf der Eisbahn (0,8 km, 5 €). Der Markt kostet keinen Eintritt, er ist täglich von 12 bis 21 Uhr offen, freitags und samstags bis 22 Uhr; herein kommt man mit der Linie E vom Bahnhof oder mit dem Auto auf die Parkplätze am Ring. Ausrichter ist die Glenhaven Ring GmbH. In der Halle stehen R1 bis R10, im Fahrerlager R11 bis R25.
+
+| Nr. | Stand | Ware | Wer |
+|---|---|---|---|
+| R1 | Glühwein Le Phare | Glühwein, Kinderpunsch, heiße Schokolade | Hotel Le Phare |
+| R2 | Clubhaus | Wildgulasch im Brotlaib | Clubhaus-Restaurant am Ring |
+| R3 | Ranch Ó Laoghaire | Burger vom Aberdeen Angus | Colm Ó Laoghaire |
+| R4 | Ranch Paradis | Raclette, Weidefleisch | Mylène Paradis |
+| R5 | Ranch Lyons | Lammwürste, Wolle | Gordon und Struan Lyons |
+| R6 | Café am Dorfplatz | Wild, Forelle aus dem Teapot Brook | Gilles Arsenault |
+| R7 | Clubladen | Christbaumkugeln mit Rennwagen aus Glas von Halvorsen | Glenhaven Ring GmbH |
+| R8 | Schmiede Cyr | Sterne und Kerzenhalter aus alten Hufeisen | Fearghal Cyr |
+| R9 | Hausbrauerei | Passbier und Adventsbock | Paul Lahner |
+| R10 | Zimmerei | Krippenställe und Schlitten aus Holz | Zimmerei aus Glenhaven |
+| R11 | Glühwein der Dorfwehr | Glühwein, Kinderpunsch, heiße Schokolade; an den Wochenenden | Feuerwehr Glenhaven |
+| R12 | Metzgerei Masson | Bratwurst, Rindswurst | Florent Masson |
+| R13 | Crêperie | Crêpes, Waffeln, Schokofrüchte | Familienbetrieb von außerhalb |
+| R14 | Rösterei | Maronen, gebrannte Mandeln | Familienbetrieb von außerhalb |
+| R15 | Pfannenstand | Reibekuchen, gebratene Champignons | Familienbetrieb von außerhalb |
+| R16 | Fettbackstand | Schmalzgebäck, Lángos | Familienbetrieb von außerhalb |
+| R17 | Holzofen | Flammkuchen | Familienbetrieb von außerhalb |
+| R18 | Ranch Ohse | Heumilchkäse, Käsespätzle | Konstantin Opel |
+| R19 | Lindberg-Hof | Honig, Kerzen | Antke Lindberg |
+| R20 | Spielzeug | Holzspielzeug, Rennwagen aus Holz | Drechsler von außerhalb |
+| R21 | Strickwaren | Mützen, Schals, Handschuhe | Strickerin von außerhalb |
+| R22 | Schlittschuhverleih | an der Eisbahn | Glenhaven Ring GmbH |
+| R23 | Pferdeschlitten | Fahrten mit den Ardennern um das Innenfeld | Roxanne Leduc |
+| R24 | Kinderkarussell |  | Schausteller von außerhalb |
+| R25 | Weihnachtsbäume | Bäume zum Mitnehmen | Lindberg-Hof |
+
+### Der Markt am Bahnhof
+
+Auf dem Schmuckplatz vor dem Bahnhof stehen im Advent rund 15 Holzbuden um den Brunnen, dahinter der große Weihnachtsbaum des Bahnhofs. Für die Gäste ist er der erste und der letzte Markt, den sie sehen; die Leute aus Gartenfeld trinken hier nach der Arbeit einen Glühwein, bevor sie heimgehen. Ausrichter ist wie beim Markt der Stadt Amt 80. Offen ist er täglich von 7 bis 21 Uhr, damit die Pendler am Morgen einen Kaffee mitnehmen.
+
+| Nr. | Stand | Ware | Wer |
+|---|---|---|---|
+| B1 | Crooked Lantern | Glühwein, Kinderpunsch, heiße Schokolade | Celia Woodward |
+| B2 | Café de la Gare | Kaffee am Morgen, abends Glühwein, Kinderpunsch, heiße Schokolade | Svea Dahl für das Café |
+| B3 | Rösterei | gebrannte Mandeln, Maronen | Familienbetrieb von außerhalb |
+| B4 | Bäckerei Fontaine | belegte Brote und Stollen in Scheiben für die Fahrt | Clément Fontaine |
+| B5 | Molkerei der Höfe | Firglener und Bergkäse im Stück, für die Reise verpackt | Caryl Patterson |
+| B6 | Glas Halvorsen | kleine Glasfiguren, Ansichtskarten | Manufaktur Halvorsen |
+| B7 | Metzgerei Boysen | Bratwurst | Gunnar Boysen |
+| B8 | Räucherei Eriksson | Forelle im Brötchen | Tjark Eriksson |
+| B9 | Kneipe Zum Kran | heißer Grog | Bertrand Desjardins |
+| B10 | Café an der Gracht | Kuchen und Plätzchen | Ainsley Rees |
+| B11 | Tischlerei | Sterne und Schlitten aus Holz | Callum Baird |
+| B12 | Schreinerei | Christbaumschmuck nach den Zierbrettern von Solveig Sveinsson | Fabien Delmas |
+| B13 | Zimmerei Moreau | Krippenställe | Scott Moreau und Noah Kamp |
+| B14 | Gärtnerei MacLean | Weihnachtssterne, Amaryllis, Barbarazweige | Finola MacLean |
+| B15 | Kräuter | Kräutersalz, Teemischungen | Peter Silie |
+
+### Der Adventsmarkt auf der Festwiese
+
+Das Gegenstück zum Markt in der Stadt: Auf der Festwiese in Kirchacker stehen rund 20 Buden mit dem, was im Tal wächst und gemacht wird. Der Reiter auf dem Monument trägt bei Schnee seine weiße Mütze, und das Stadion leuchtet im Advent-Licht. Neben dem Monument hat Lisette Bouvier ihren festen Platz, im Advent wohnt sie in ihrem Wagen am Rand der Wiese; am Rand steht auch das Zelt des Adventszirkus. Offen ist der Markt an den Adventswochenenden, samstags und sonntags von 11 bis 20 Uhr. Ausrichter sind die Höfe von Kirchacker und der Unterstadt; die Stadt stellt den Platz.
+
+| Nr. | Stand | Ware | Wer |
+|---|---|---|---|
+| F1 | Ziegenhof Robertson | Ziegenkäse, Äpfel und Most von den Streuobstwiesen | Delyth Robertson |
+| F2 | Ziegenhof Turcotte | Ziegenmilchseife, Ziegenmilch | Gráinne Turcotte |
+| F3 | Hof Hamilton | Lammfleisch, Eier | Morag Hamilton |
+| F4 | Schafe Dumont | Rohwolle, Lammfelle | Gaël Dumont mit Karine Ouellet |
+| F5 | Hütehunde | Wolle; samstags zeigen die Hunde, was sie können | Iolo Asselin |
+| F6 | Spinnerei Charron | Mohair, Garn | Màiri Charron |
+| F7 | Bäckerei Burkhardt | Brot, Stollen | Falko Burkhardt |
+| F8 | Imkerverein | Honig aus dem Tal | Annaig Le Floch |
+| F9 | Weideschweine | Schinken, Wurst | Benoît MacRae |
+| F10 | Geflügel Dion | Eier; Weihnachtsgänse zum Abholen | Hugues Dion |
+| F11 | Gemüse Brassard | Lagergemüse, Kräuter | Lorcan Brassard |
+| F12 | Zimmermann | Schlitten, Vogelhäuser | Sergej Fährlich |
+| F13 | Schreiner | Krippen, Kerzenständer aus Holz | Gero Witt |
+| F14 | Schmiede Ketelsen | Schmiedearbeiten | Leif Ketelsen |
+| F15 | Wirtshaus am Eannaplatz | Lammeintopf, Zicklein | Alistair Cameron |
+| F16 | Landfrauen | Kerzen und Plätzchen | Landfrauen Firbrook und Tal |
+| F17 | Heu und Stroh | Heu für die Krippen, Strohsterne | Padraig Lemay |
+| F18 | Kaltblüter | Fahrten mit dem Wagen um die Festwiese | Oonagh Bérubé |
+| F19 | Bouvier | Glühwein, Kinderpunsch, heiße Schokolade, gebrannte Mandeln, ein altes Karussell | Lisette Bouvier |
+| F20 | Adventszirkus | das Zelt am Rand der Wiese | Zirkus von außerhalb |

@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Partner von Roxanne Leduc; beschlägt die Pferde der Ranches und der Reitschule
 - Kam als Wandergeselle ins Tal und ist geblieben, weil ihm niemand die Esse ausreden konnte
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring
 - rund 40 Kaltblüter (Ardenner) für Wald und Pferdeomnibus
 - Jungpferde hinauf, Stuten und Arbeitspferde bleiben unten
 - Partner von Roxanne Leduc; beschlägt die Pferde der Ranches und der Reitschule

@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - bewirtschaftet den Gemüsegarten hinter einem der alten Gärtnerhöfe und verkauft Kräuter im Hofladen der Gärtnerei MacLean
 - Hat den Witz über seinen Namen so oft gehört, dass er ihn auf die Bündel schreibt: „Silies Petersilie“
+- Im Advent mit einem Stand auf dem Markt am Bahnhof
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Finola MacLean]] · [[Lachlan McLaren]]

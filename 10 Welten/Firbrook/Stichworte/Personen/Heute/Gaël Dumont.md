@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hat die größte Schafherde der Stadt und lässt Karine Ouellet sie hüten, weil er seit einem Sturz nicht mehr weit gehen kann
 - Führt die Buchhaltung beider Höfe am Küchentisch
+- Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese
 - Kirchacker, an Muirnes Trift
 - rund 300 Schafe; Karine Ouellet hütet sie
 - hat die größte Schafherde der Stadt und lässt Karine Ouellet sie hüten, weil er seit einem Sturz nicht mehr weit gehen kann
