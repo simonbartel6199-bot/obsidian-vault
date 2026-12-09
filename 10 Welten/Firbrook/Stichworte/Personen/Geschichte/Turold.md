@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00186
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00186"]
@@ -24,7 +25,7 @@ Turold aus dem Haus des Néel hat nicht vergessen, dass seine Familie einmal nac
 - Turold, verraten 1388
 
 ## Verbunden mit
-- [[Néel]] · [[Eporedorix]]
+- [[Néel]] · [[Eporedorix]] · [[Vorland]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00583
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00583"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - lernt, die Blockbohlen an den Ecken zu verkämmen
 
 ## Verbunden mit
-- [[Neelville]] · [[Aurélie Dupuis]] · [[Eirik Hansen]]
+- [[Neelville]] · [[Aurélie Dupuis]] · [[Eirik Hansen]] · [[Leif Ohrt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Gassen]]

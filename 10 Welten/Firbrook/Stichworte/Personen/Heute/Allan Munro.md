@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00209
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00209"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - führt den Munro-Hof mit Margaux; baut Roggen, Hafer, Dinkel und Braugerste an, mahlt in der Steinmühle das Mehl für die Bäckereien der Stadt und steht mit Mehl, Haferflocken und Brot auf dem Wochenmarkt
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[Munro-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]

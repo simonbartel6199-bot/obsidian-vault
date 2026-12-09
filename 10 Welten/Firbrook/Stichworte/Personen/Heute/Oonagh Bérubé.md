@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01336
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01336"]
@@ -26,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat die Pferde aus dem Warmen Land geholt und auf Gälisch umgewöhnt
 
 ## Verbunden mit
-- [[Kirchacker]]
+- [[Kirchacker]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00484
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00484"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt die Schichten des Krankenhauses besser als den Kalender
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Anna Mnese]] · [[Cecil Wolstenholme]]
+- [[Klosterbrunn]] · [[Anna Mnese]] · [[Cecil Wolstenholme]] · [[Mönchsufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00260
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00260"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Klosterbrunn, ein Teil der Neustadt
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Saga Rushworth]]
+- [[Klosterbrunn]] · [[Saga Rushworth]] · [[Mönchsufer]] · [[Ignacestraße]] · [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

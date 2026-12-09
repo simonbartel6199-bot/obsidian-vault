@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01353
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01353"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Mutter von Roxanne Leduc; hat die Zucht der Kaltblüter angefangen und gibt bis heute jedem Fohlen den Namen
 
 ## Verbunden mit
-- [[Glenhaven]]
+- [[Glenhaven]] · [[Roxanne Leduc]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

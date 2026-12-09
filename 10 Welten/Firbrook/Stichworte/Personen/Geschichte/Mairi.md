@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00136
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00136"]
@@ -25,7 +26,7 @@ Mairi, die Meisterin des Spitals der Nuala, holt die alten Regeln der Nuala aus 
 - Mairi, der Meisterin des Spitals der Nuala in der Pest von 1566
 
 ## Verbunden mit
-- [[Nuala]] · [[Morven]] · [[Bronwen Ó Ceallaigh]]
+- [[Nuala]] · [[Morven]] · [[Bronwen Ó Ceallaigh]] · [[Spital der Nuala (Neustadt)]] · [[Deirdre O'Sullivan]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-65 · Spital der Nuala · A]]

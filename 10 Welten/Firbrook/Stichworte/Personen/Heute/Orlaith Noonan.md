@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00758
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00758"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - fährt jeden Morgen die erste Kabine selbst, wie einst Friedrich Lindemann
 
 ## Verbunden mit
-- [[Firbrooker Verkehrsbetriebe]]
+- [[Firbrooker Verkehrsbetriebe]] · [[Friedrich Lindemann]]
 
 ## Fundstellen
 - [[Organisationsband_Bergbahnen#1 · Überblick, Träger und Finanzierung]]

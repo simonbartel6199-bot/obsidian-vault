@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00106
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00106"]
@@ -22,7 +23,7 @@ Die Ingenieurin Gwladys Penry baut die Anlage zum Heizkraftwerk mit Fernwärme f
 - Das Heizkraftwerk. Seit 1899 steht an der Isabeaustraße das Kraftwerk aus rotem Backstein; 1968 hat Gwladys Penry es zum Heizkraftwerk umgebaut, das Strom und Fernwärme zugleich liefert.
 
 ## Verbunden mit
-- [[Stadtwerke]] · [[Euan MacNicol]] · [[Glenys Paynel]] · [[Donald MacGillebride]]
+- [[Stadtwerke]] · [[Euan MacNicol]] · [[Glenys Paynel]] · [[Donald MacGillebride]] · [[Ategnatastraße]] · [[Isabeaustraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-45 · Heizkraftwerk · B]]

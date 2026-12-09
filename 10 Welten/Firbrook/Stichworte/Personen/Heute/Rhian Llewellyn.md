@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00793
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00793"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Weiß, wer im Pflegeheim Geburtstag hat, und schickt eine Karte hinüber
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Laurie Atkinson]] · [[Nick Olaus]] · [[Sinéad Farrell]]
+- [[Kirchacker]] · [[Laurie Atkinson]] · [[Nick Olaus]] · [[Sinéad Farrell]] · [[Eannaplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]

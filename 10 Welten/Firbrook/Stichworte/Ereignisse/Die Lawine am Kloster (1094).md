@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "1094"
@@ -22,7 +23,7 @@ Eine Lawine zerstört Teile des Klosters am Hang
 - Er erklärt, Gott habe gesprochen: Der Hang sei ein Ort für Einsiedler, nicht für ein Kloster.
 
 ## Verbunden mit
-- Epoche: [[Die Normannen (Epoche)]]
+- Epoche: [[Die Normannen (Epoche)]] · [[Heilige Nacht]]
 - Personen: [[Abt Ilbert]]
 
 ## Fundstellen

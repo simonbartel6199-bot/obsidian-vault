@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00539
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00539"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fährt das LF von 1984 wie ein Familienauto und kennt jede Macke im Getriebe beim Namen
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Klosterbrunn]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Wache Nordwest · harter Kern]]

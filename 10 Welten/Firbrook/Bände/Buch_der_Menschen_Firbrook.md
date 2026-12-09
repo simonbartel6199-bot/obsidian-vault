@@ -1007,7 +1007,7 @@ Ketelsen schmiedet, Volkmann näht das Leder dazu, Steiner bringt beiden samstag
 
 **Morven Ducharme (58), Bäuerin** — hält Hochlandrinder, die das ganze Jahr draußen stehen, und kennt jedes beim Namen, obwohl sie sie verkauft. Hat zwanzig Jahre als Buchhalterin in der Stadtverwaltung gearbeitet, bevor sie den Hof der Tante übernahm.
 
-**Hugues Dion (37), Geflügelhalter** — hält Hühner, Gänse und Enten auf der Streuobstwiese; die Bestellliste für die Weihnachtsgänse hängt schon im Sommer. Restauriert in der Scheune alte Holzschlitten. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.
+**Hugues Dion (37), Geflügelhalter** — hält Hühner, Gänse und Enten auf der Streuobstwiese; die Bestellliste für die rund 150 Weihnachtsgänse hängt schon im Sommer. Restauriert in der Scheune alte Holzschlitten. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.
 
 **Noémie Gillis (41), Schäferin und Käserin** — melkt Schafe und macht daraus einen weichen Käse, der seit zwei Jahren beim Käsepreis antritt und dort schon zweimal Dritter wurde.
 

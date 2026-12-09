@@ -1,5 +1,6 @@
 ---
 typ: veranstaltung
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "Adventswochenenden, mit dem Adventsmarkt"
@@ -20,7 +21,7 @@ Adventszirkus
 - Neben dem Monument hat Lisette Bouvier ihren festen Platz, im Advent wohnt sie in ihrem Wagen am Rand der Wiese; am Rand steht auch das Zelt des Adventszirkus.
 
 ## Verbunden mit
-- [[Kirchacker]]
+- [[Kirchacker]] · [[Lisette Bouvier]]
 
 ## Fundstellen
 - [[Terminregister]]

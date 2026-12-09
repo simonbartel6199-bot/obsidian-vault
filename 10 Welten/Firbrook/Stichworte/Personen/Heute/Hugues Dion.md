@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01328
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01328"]
@@ -17,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 37 Jahre · Geflügelhalter · Hof Dion · Gehöfte · Unterstadt
 
 ## Stichworte
-- hält Hühner, Gänse und Enten auf der Streuobstwiese; die Bestellliste für die Weihnachtsgänse hängt schon im Sommer
+- hält Hühner, Gänse und Enten auf der Streuobstwiese; die Bestellliste für die rund 150 Weihnachtsgänse hängt schon im Sommer
 - Restauriert in der Scheune alte Holzschlitten
 - Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese
 - Unterstadt
@@ -26,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Restauriert in der Scheune alte Holzschlitten
 
 ## Verbunden mit
-- [[Unterstadt]]
+- [[Unterstadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

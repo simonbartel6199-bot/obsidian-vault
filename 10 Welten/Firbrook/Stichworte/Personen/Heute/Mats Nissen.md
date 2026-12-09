@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00685
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00685"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - schnell im Eins-gegen-eins
 
 ## Verbunden mit
-- [[Firbrook HK]]
+- [[Firbrook HK]] · [[Fischerwiek]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kader]]

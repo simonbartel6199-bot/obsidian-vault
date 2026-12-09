@@ -1,5 +1,6 @@
 ---
 typ: platz
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Kirchacker]]"]
@@ -18,7 +19,7 @@ der Platz vor der Feldkirche
 - Name nach: Eanna, dem Feldpfarrer von 1566
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Kirche mit Kirchhof (Kirchacker)]]
+- [[Kirchacker]] · [[Kirche mit Kirchhof (Kirchacker)]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Viertelband_Ost]]
@@ -55,6 +56,7 @@ der Platz vor der Feldkirche
   - [[Themenband_Weihnachten_und_Advent#Der Adventsmarkt auf der Festwiese]]
   - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]
   - [[Themenband_Weihnachten_und_Advent#8 · Lichter, Bäume und Schmuck]]
+  - [[Themenband_Weihnachten_und_Advent#11 · Essen und Trinken]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#7 · Kirchacker]]
 - [[Viertelband_Nord]]

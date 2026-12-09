@@ -1,5 +1,6 @@
 ---
 typ: veranstaltung
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Nikolauszug"]
 wann: "an allen Adventswochenenden, zwei Fahrten am Tag; Nikolaustag"
@@ -26,7 +27,7 @@ Weihnachtszug mit der Dampflok 24 001 nach Neelville
 - Am Tag selbst feiert die Kathedrale ihren Patron mit dem ganzen Hauptgeläut (Kap. 10), der Nikolauszug fährt mit dem Nikolaus an Bord nach Neelville, und die Malteser besuchen nachmittags das Krankenhaus und die Pflegeheime.
 
 ## Verbunden mit
-- [[Firbrooker Verkehrsbetriebe]] · [[Neelville]]
+- [[Firbrooker Verkehrsbetriebe]] · [[Neelville]] · [[Nikolaustag]] · [[Lowena Tregear]]
 
 ## Fundstellen
 - [[Terminregister]]

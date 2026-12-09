@@ -419,3 +419,39 @@ Die Bäume kommen Ende November nach dem Fällen im Stadtwald in die Stadt. Alle
 **Weihnachten bis Dreikönig.** Am ersten und zweiten Feiertag sind Hochämter in den Pfarrkirchen mit ihren Chören; zu Neujahr läutet das Neujahrsgeläut der Kathedrale, ab Dreikönig zieht in der Krippe der Zug der drei Könige ein.
 
 **Auf der Straße.** Im Advent spielen Straßenmusiker am Hauptplatz, nie zugleich mit dem Glockenspiel. Die Pipe Band spielt zur Eröffnung, zum Sonnenfeuer und zum Winterturnier, das Kurorchester zum Ball im Kurhotel.
+
+## 11 · Essen und Trinken
+
+*Was auf den Märkten gegessen wird, steht in Kap. 4.*
+
+**Was im Advent gebacken wird.**
+
+| Was | Wer | Wo |
+|---|---|---|
+| **Stollen** | **Falko Burkhardt** mit dem Lehrling Jonte Kühn; die halbe Stadt bestellt vor | Bäckerei am Eannaplatz, Kirchacker |
+| **Stollen, Plätzchen, Weihnachtsgebäck** | **Chris T. Stollen** | Backstube hinter dem General Store, Candlewick, und sein Stand auf dem Markt |
+| **Lebkuchen und Bratäpfel** | die Klosterküche | Klosterladen; Klosterbrunn riecht im Advent danach |
+| **Plätzchen und Stollen** für einen guten Zweck | die Landfrauen | Stand auf dem Weihnachtsmarkt |
+| **Safranbrötchen** | Gasthaus Zum Netz | Fischerwiek, zum Luciafest |
+| **Shortbread** in runden Formen mit eingedrücktem Stern | die alten Familien, zu Hause | wird in Blechdosen verschenkt |
+
+Gebacken wird in fast jedem Haus: Butterplätzchen, Zimtsterne, Vanillekipferl. Die Kinder backen in den Kitas und im Museum bei Freya Sinclair.
+
+**Die Weihnachtsgänse.** **Hugues Dion** hält auf der Streuobstwiese in der Unterstadt Gänse; die Bestellliste hängt schon im Sommer, und es werden jedes Jahr rund 150. Wer keine bekommt, nimmt Ente vom selben Hof, Weidelamm oder Weiderind von den Höfen des Tals.
+
+**Heiligabend.** Am Heiligabend isst man im Tal, was man überall isst, und jede Familie hat ihr eigenes: Kartoffelsalat mit Würstchen von Grant oder Boysen, Forelle oder Saibling aus Fluss und See, Fondue oder Raclette mit Käse aus dem Tal, Gans oder Ente, Rinderbraten mit Rotkohl und Klößen, und in vielen Häusern zum Nachtisch Milchreis, Bratäpfel oder Plätzchen vom Teller.
+
+**Die Feiertage.** Am ersten Feiertag kommen Gans mit Rotkohl und Klößen, Lamm oder Rinderbraten auf den Tisch, dazu ein Stück Alpkäse mit Jahrgang, das Siegel der Käsergilde nach oben; zum Nachtisch Bratäpfel oder Pudding.
+
+**Was getrunken wird.**
+
+| Was | Woher | Wann |
+|---|---|---|
+| **Quellbock**, dunkles starkes Bockbier | Klosterbrauerei | gebraut am Johannistag, zur Christnacht angestochen, nur im Winter |
+| **Fionnáns Halbgefrorenes**, Eisbock | Klosterbrauerei | im Winter, wenn das Eis abgeschöpft ist |
+| **Bock mit Tannenspitzen** | Paul Lahner, Hausbrauerei in Glenhaven | im Advent, in den drei Lodges, im Café und am Stand |
+| **Glühwein** | an den Ständen (Kap. 4); im Rathaus der von Per Lund, dessen Rezept niemand kennt | im Advent |
+| **Kinderpunsch** | an jedem Glühweinausschank; an Silvester bei der Polizei auf dem Hauptplatz | im Advent und an Silvester |
+| **Wein** | von den Winzern, die mit dem eigenen Wein auf den Markt kommen | an den Festtagen |
+
+**In den Gasthäusern.** Die meisten Gasthäuser und Restaurants haben im Advent ein Weihnachtsmenü und sind an den Wochenenden ausgebucht; die Klosterstube gibt mittags weiter Suppe für jeden, der kommt. Ihr Weihnachtsessen feiern die Stadtwerke am Freitag vor dem 2. Advent in der Fahrzeughalle, die Rettungswache an Heiligabend auf der Wache mit Tag- und Nachtdienst und die Stadtverwaltung bei der Adventsfeier im Sitzungssaal.

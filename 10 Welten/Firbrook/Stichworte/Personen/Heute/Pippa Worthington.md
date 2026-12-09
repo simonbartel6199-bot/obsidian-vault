@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00781
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00781"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat am Salzpass schon an der Winde hängende Bergsteiger geholt, bei Nacht
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Al Arm]] · [[Flynn Stanley]] · [[Gary Langley]]
+- [[Klosterbrunn]] · [[Al Arm]] · [[Flynn Stanley]] · [[Gary Langley]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kurviertel]]

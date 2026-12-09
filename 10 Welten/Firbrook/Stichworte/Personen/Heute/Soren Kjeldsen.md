@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00864
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00864"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - schlank, schmales Gesicht, hellblonder Kurzhaarschnitt; Hotelier in der Altstadt, zur Hochsaison verschollen
 
 ## Verbunden mit
-- [[Neustadt]] · [[Freiwillige Feuerwehr der Stadt]] · [[Levke Jensen]]
+- [[Neustadt]] · [[Freiwillige Feuerwehr der Stadt]] · [[Levke Jensen]] · [[Hauptplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]
