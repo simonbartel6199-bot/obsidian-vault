@@ -93,6 +93,8 @@
 | **Wald um die Höfe** | den Höfen | die Höfe selbst; das Revier Stadtwald berät |
 | **Nationalpark** im Gebirge, seit 1984 | dem Tal | Amt 69 Nationalpark der Stadt, Leiterin Kerensa Gravel (Organisationsband Stadtverwaltung) |
 
+**Beschäftigte** *(Entwurf)*. Die Forstreviere sind die einzigen Landesbehörden mit Sitz im Tal: rund **11** Beschäftigte, nämlich im Revier Stadtwald die Försterin und drei Forstwirte, im Revier Bergwald der Revierförster und vier Forstwirte für Schutzwald, Wege und Seilkran, dazu eine Bürokraft im Forsthaus. Alle anderen Landesbehörden sitzen außerhalb des Tals und zählen hier nicht.
+
 **Das Forsthaus.** Beide Reviere sitzen im Forsthaus an der Ategnatastraße 22 im Außengebiet Nord, am Waldrand gleich hinter dem Wasserwerk. Das Land betreut auch den Wald der Stadt. Was im Schutzwald und am Talrand geschlagen wird, legt das Revier Bergwald jeden Oktober beim Waldbegang mit Amt 69 fest.
 
 **Der Nationalpark.** Die Stadt führt ihn selbst, mit Rangern wie Rainer Zufall und Waldarbeitern wie Alasdair Ross (Buch der Menschen der Dörfer). Angestoßen hat ihn der Förster Keith Ulfsson, der zehn Jahre lang dafür warb (Geschichtsbuch).
