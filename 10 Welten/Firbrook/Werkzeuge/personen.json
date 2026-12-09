@@ -5432,7 +5432,7 @@
   "name": "Jamie Walters",
   "alter": 58,
   "rolle": "Pilot und Stationsleiter der Luftrettungsstation",
-  "text": "*(Entwurf)* — fliegt seit über 25 Jahren den Rettungshubschrauber im Tal und wohnt in einem Cottage nahe der Station am Westrand; kommt jedes Jahr zur Jahresversammlung der Bergwacht.",
+  "text": "fliegt seit über 25 Jahren den Rettungshubschrauber im Tal und wohnt in einem Cottage nahe der Station am Westrand; kommt jedes Jahr zur Jahresversammlung der Bergwacht.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Cottages",
   "kopf": [
@@ -8783,7 +8783,7 @@
   "name": "Jamie Walters",
   "alter": 58,
   "rolle": "Verbindung zur Luftrettung",
-  "text": "Pilot und Stationsleiter der Luftrettungsstation *(Entwurf)*, fliegt seit über 25 Jahren im Tal; kommt jedes Jahr zur Jahresversammlung",
+  "text": "Pilot und Stationsleiter der Luftrettungsstation, fliegt seit über 25 Jahren im Tal; kommt jedes Jahr zur Jahresversammlung",
   "band": "Organisationsband_Bergwacht",
   "abschnitt": "Benannte Personen",
   "kopf": [

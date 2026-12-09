@@ -18,8 +18,8 @@ tags: [firbrook, stichwort, person, entwurf]
 58 Jahre · Pilot und Stationsleiter der Luftrettungsstation · Verbindung zur Luftrettung · Klosterbrunn, Bergwacht
 
 ## Stichworte
-- *(Entwurf)* — fliegt seit über 25 Jahren den Rettungshubschrauber im Tal und wohnt in einem Cottage nahe der Station am Westrand; kommt jedes Jahr zur Jahresversammlung der Bergwacht
-- Pilot und Stationsleiter der Luftrettungsstation *(Entwurf)*, fliegt seit über 25 Jahren im Tal; kommt jedes Jahr zur Jahresversammlung
+- fliegt seit über 25 Jahren den Rettungshubschrauber im Tal und wohnt in einem Cottage nahe der Station am Westrand; kommt jedes Jahr zur Jahresversammlung der Bergwacht
+- Pilot und Stationsleiter der Luftrettungsstation, fliegt seit über 25 Jahren im Tal; kommt jedes Jahr zur Jahresversammlung
 
 ## Verbunden mit
 - [[Klosterbrunn]] · [[Bergwacht]]
