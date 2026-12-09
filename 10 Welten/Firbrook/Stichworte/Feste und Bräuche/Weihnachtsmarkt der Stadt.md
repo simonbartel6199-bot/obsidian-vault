@@ -3,7 +3,7 @@ typ: fest
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Weihnachtsmarkt"]
-wann: "Samstag vor dem ersten Advent bis Heiligabend 14 Uhr; Eröffnung mit dem Einschalten der Lichter; während des Weihnachtsmarkts zu den Öffnungszeiten"
+wann: "Samstag vor dem ersten Advent bis Heiligabend 14 Uhr; Eröffnung um 17 Uhr mit dem Einschalten der Lichter; Mo–Do 11–21, Fr–Sa 11–22, So 11–20, Heiligabend 10–14 Uhr; während des Weihnachtsmarkts zu den Öffnungszeiten"
 quelle: ["Terminregister"]
 tags: [firbrook, stichwort, fest, entwurf]
 ---
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, fest, entwurf]
 Weihnachtsmarkt der Stadt
 
 ## Stichworte
-- Weihnachtsmarkt der Stadt · Rahmen: Samstag vor dem ersten Advent bis Heiligabend 14 Uhr; Eröffnung mit dem Einschalten der Lichter
+- Weihnachtsmarkt der Stadt · Rahmen: Samstag vor dem ersten Advent bis Heiligabend 14 Uhr; Eröffnung um 17 Uhr mit dem Einschalten der Lichter; Mo–Do 11–21, Fr–Sa 11–22, So 11–20, Heiligabend 10–14 Uhr
 - Weihnachtsmarkt der Stadt · Ort: Hauptplatz, Zunftgasse, Isobelgasse, Litumaraplatz
 - Weihnachtsmarkt der Stadt · Ausrichter: Stadt, Amt 80 Wirtschaft und Tourismus
 - Sanitätsdienst auf dem Weihnachtsmarkt · Rahmen: während des Weihnachtsmarkts zu den Öffnungszeiten
@@ -50,9 +50,12 @@ Weihnachtsmarkt der Stadt
   - [[Buch_der_Menschen_Firbrook#Bei den Stadtwerken]]
   - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
 - [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Gälische Gesellschaft Firbrook]]
   - [[Buch_der_kleinen_Vereine#Landfrauen Firbrook und Tal]]
 - [[Fuhrparkdokument_Stadtwerke]]
   - [[Fuhrparkdokument_Stadtwerke#SW 35 · Saugkehrmaschine, elektrisch · Bauhof]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-45 · Heizkraftwerk · B]]
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#Wie man sie findet]]
 - [[Organisationsband_Feuerwehr]]
@@ -116,6 +119,7 @@ Weihnachtsmarkt der Stadt
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#1 · Überblick]]
   - [[Themenband_Weihnachten_und_Advent#2 · Woher es kommt]]
+  - [[Themenband_Weihnachten_und_Advent#3 · Der Weihnachtsmarkt der Stadt]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#11 · Candlewick]]
   - [[Themenband_Wirtschaft_und_Handel#12 · Was quer liegt]]

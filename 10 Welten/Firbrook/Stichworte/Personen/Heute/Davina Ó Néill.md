@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - 14 Rechnungsprüfung
 - 20 Kämmerei mit Stadtkasse und Steueramt, einschließlich Kurtaxe
 - 80 Wirtschaft und Tourismus
-- antwortet auf jede Mail selbst, oft noch nach Mitternacht
+- antwortet auf jede Mail selbst, oft noch nach Mitternacht; eröffnet am Samstag vor dem ersten Advent den Weihnachtsmarkt am Brunnen
 
 ## Verbunden mit
 - [[Stadtverwaltung Firbrook]]

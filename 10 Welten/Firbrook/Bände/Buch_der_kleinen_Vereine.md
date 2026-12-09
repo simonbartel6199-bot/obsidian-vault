@@ -219,7 +219,7 @@ Die Gesellschaft ist der Grund, warum in Firbrook noch Gälisch klingt: auf dem 
 | **Leitung** | **Morag Tait** (54), Pipe Major, Musiklehrerin an der Musikschule; die erste Frau als Pipe Major der Band |
 | **Kleidung** | Kilt im eigenen Tartan der Band in Tannengrün, Rot und Lärchengold, den Stadtfarben; Federhaube nur zu großen Anlässen |
 | **Ort** | probt im Saal der Stadtpfeifer (GF ST-18); im Sommer marschiert sie auf der Festwiese |
-| **Auftritte** | Laternenzug zum Sonnenfeuer am 21. Dezember; Winterturnier der Ritter; Bonspiel des Curling Club auf dem Kurparkteich; Burns-Abend; Hochzeiten und Beerdigungen im Tal |
+| **Auftritte** | Eröffnung des Weihnachtsmarkts am Samstag vor dem ersten Advent; Laternenzug zum Sonnenfeuer am 21. Dezember; Winterturnier der Ritter; Bonspiel des Curling Club auf dem Kurparkteich; Burns-Abend; Hochzeiten und Beerdigungen im Tal |
 
 Wenn in Firbrook ein Dudelsack zu hören ist, gehört er meistens zur Band. Bei Beerdigungen spielt sie ohne Lohn, das ist ein Versprechen aus der Gründungszeit.
 

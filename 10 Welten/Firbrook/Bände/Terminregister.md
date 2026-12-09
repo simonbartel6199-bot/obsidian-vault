@@ -111,10 +111,10 @@
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle |
 |---|---|---|---|---|
 | Zeit des Weihnachtsschmucks in der Stadt | Advent | ganze Stadt | Stadt | GK |
-| Weihnachtsmarkt der Stadt | Samstag vor dem ersten Advent bis Heiligabend 14 Uhr; Eröffnung mit dem Einschalten der Lichter | Hauptplatz, Zunftgasse, Isobelgasse, Litumaraplatz | Stadt, Amt 80 Wirtschaft und Tourismus | Stadtbuch 3a, Viertelband Neustadt 8 |
-| Christbäume für die Stadt fällen | Ende November | Stadtwald; rund zehn große Tannen für Hauptplatz, Kathedrale und Weihnachtsmärkte | Revier Stadtwald | TB LAF 10 |
+| Weihnachtsmarkt der Stadt | Samstag vor dem ersten Advent bis Heiligabend 14 Uhr; Eröffnung um 17 Uhr mit dem Einschalten der Lichter; Mo–Do 11–21, Fr–Sa 11–22, So 11–20, Heiligabend 10–14 Uhr | Hauptplatz, Zunftgasse, Isobelgasse, Litumaraplatz | Stadt, Amt 80 Wirtschaft und Tourismus | Stadtbuch 3a, Viertelband Neustadt 8 |
+| Christbäume für die Stadt fällen | Ende November | Stadtwald; rund zehn große Tannen für Kathedrale, Weihnachtsmärkte und Plätze; der Baum im Brunnen aus dem Bergwald am Talrand | Revier Stadtwald | TB LAF 10 |
 | Christbäume selbst schlagen | Adventswochenenden | Lindberg-Hof (Südsüdwesten) | Lindberg-Hof | TB LAF 3 |
-| Großer Weihnachtsbaum der Stadt im Brunnen | Advent *(Aufstellen und Abbau offen)* | Hauptplatz, vor der Kathedrale | Stadt | GF ST-07, ST-09 |
+| Großer Weihnachtsbaum der Stadt im Brunnen | Advent; aufgestellt Ende November, abgebaut am 7. Januar | Hauptplatz, vor der Kathedrale | Stadt; Aufstellen und Abbau die Feuerwehr | GF ST-07, ST-09 |
 | Advent an der Kathedrale: Girlanden, Sterne in den Tambourfenstern | Advent | Kathedrale | Kathedrale | GF ST-07, BWB Kathedrale |
 | Glockenspiel mit Weihnachtsliedern, zum Schluss das Lied der Säumer | im Advent jeden Abend um 18 Uhr, etwa 15 Minuten | Kathedrale | Kathedrale | GF ST-07, BWB Kathedrale |
 | Adventskranz unter der Kuppel | Advent | Kathedrale, Vierung | Kathedrale | GF ST-07 |

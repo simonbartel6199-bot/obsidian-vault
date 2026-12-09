@@ -67,6 +67,7 @@ Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hina
   - [[Themenband_Kitas#6 · Alltag und Jahreslauf]]
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#2 · Woher es kommt]]
+  - [[Themenband_Weihnachten_und_Advent#3 · Der Weihnachtsmarkt der Stadt]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#Die Straßen]]
 - [[Viertelband_Nord]]

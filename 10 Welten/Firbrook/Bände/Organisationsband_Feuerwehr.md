@@ -813,7 +813,7 @@ Die Wehren von Glenhaven, Neelville und Candlewick sind **eigene Wehren** mit ei
 
 ### Abnahme des Weihnachtsmarkts
 
-**Der Weihnachtsmarkt bekommt keine Brandsicherheitswache, sondern eine Abnahme.** Am Tag vor der Eröffnung gehen die Wehrleitung, ein Gruppenführer mit der Ausbildung im vorbeugenden Brandschutz (Kapitel 7) und Amt 32 mit dem Veranstalter (Amt 80) über den Markt auf dem Hauptplatz, in Zunftgasse und Isobelgasse bis zum Litumaraplatz, danach über den Markt im Fahrerlager der Rennstrecke. Geprüft wird:
+Ende November stellt die Wehr den großen Weihnachtsbaum der Stadt in Grahams Brunnen, wie seit 1903, und holt ihn am 7. Januar wieder herunter. **Der Weihnachtsmarkt bekommt keine Brandsicherheitswache, sondern eine Abnahme.** Am Tag vor der Eröffnung gehen die Wehrleitung, ein Gruppenführer mit der Ausbildung im vorbeugenden Brandschutz (Kapitel 7) und Amt 32 mit dem Veranstalter (Amt 80) über den Markt auf dem Hauptplatz, in Zunftgasse und Isobelgasse bis zum Litumaraplatz, danach über den Markt im Fahrerlager der Rennstrecke. Geprüft wird:
 
 - **Zufahrten und Aufstellflächen:** Die Wege für HLF 20 und Drehleiter sind frei, die Aufstellflächen aus den Objektplänen von Kathedrale, Rathaus und den Hotels am Markt bleiben ohne Buden.
 - **Rettungswege:** Die Gassen zwischen den Buden haben die vorgeschriebene Breite, Notausgänge der Häuser am Platz sind nicht verstellt.

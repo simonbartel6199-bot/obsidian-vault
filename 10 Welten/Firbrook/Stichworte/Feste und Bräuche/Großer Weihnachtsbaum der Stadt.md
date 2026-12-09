@@ -3,7 +3,7 @@ typ: brauch
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Weihnachtsbaum im Brunnen"]
-wann: "Advent *(Aufstellen und Abbau offen)*; Herbst *(Rückkehr offen)*"
+wann: "Advent; aufgestellt Ende November, abgebaut am 7. Januar; Herbst *(Rückkehr offen)*"
 quelle: ["Terminregister"]
 tags: [firbrook, stichwort, brauch, entwurf]
 ---
@@ -15,9 +15,9 @@ tags: [firbrook, stichwort, brauch, entwurf]
 Großer Weihnachtsbaum der Stadt im Brunnen
 
 ## Stichworte
-- Großer Weihnachtsbaum der Stadt im Brunnen · Rahmen: Advent *(Aufstellen und Abbau offen)*
+- Großer Weihnachtsbaum der Stadt im Brunnen · Rahmen: Advent; aufgestellt Ende November, abgebaut am 7. Januar
 - Großer Weihnachtsbaum der Stadt im Brunnen · Ort: Hauptplatz, vor der Kathedrale
-- Großer Weihnachtsbaum der Stadt im Brunnen · Ausrichter: Stadt
+- Großer Weihnachtsbaum der Stadt im Brunnen · Ausrichter: Stadt; Aufstellen und Abbau die Feuerwehr
 - Obelisk des Brunnens abgehoben und eingelagert · Rahmen: Herbst *(Rückkehr offen)*
 - Obelisk des Brunnens abgehoben und eingelagert · Ort: Hauptplatz
 - Obelisk des Brunnens abgehoben und eingelagert · Ausrichter: Stadt
@@ -50,3 +50,6 @@ Großer Weihnachtsbaum der Stadt im Brunnen
   - [[Stadtbuch#Ein Herbsttag · der Bauer vom Kartoffelhof]]
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#1 · Überblick]]
+  - [[Themenband_Weihnachten_und_Advent#3 · Der Weihnachtsmarkt der Stadt]]
+- [[Zahlenregister]]
+  - [[Zahlenregister#9 · Weihnachten und Advent]]

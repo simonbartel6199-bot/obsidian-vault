@@ -4029,7 +4029,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 **Adresse:** Isabeaustraße 31
 
 **Geschichte**
-- **1899 · Das Kraftwerk:** Der Ingenieur Euan MacNicol baut das Kraftwerk in rotem Backstein mit hohem Schornstein; am ersten Adventssonntag 1900 legt er auf dem Markt den Hebel um.
+- **1899 · Das Kraftwerk:** Der Ingenieur Euan MacNicol baut das Kraftwerk in rotem Backstein mit hohem Schornstein; am ersten Adventssonntag 1900 legt er auf dem Markt den Hebel um. Der Hebel hängt bis heute im Kraftwerk und wird jedes Jahr zur Eröffnung des Weihnachtsmarkts auf den Hauptplatz getragen.
 - **1968 · Das Heizkraftwerk:** Seit 1968 liefert das Heizkraftwerk Strom und Fernwärme; das Umspannwerk verbindet mit dem Netz außerhalb des Tals. Die Ingenieurin Gwladys Penry baut die Anlage zum Heizkraftwerk mit Fernwärme für die Stadt um; Hallen und Schornstein bleiben stehen.
 - **Heute:** Es heizt Bahnhof, Krankenhaus und große Teile der Stadt; im Maschinenhaus steht noch eine Dampfmaschine von 1899.
 

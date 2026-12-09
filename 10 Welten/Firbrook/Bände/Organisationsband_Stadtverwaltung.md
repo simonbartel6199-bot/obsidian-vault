@@ -186,7 +186,7 @@ Die Verwaltung hat **14** Dienstwagen und **2** Lastenräder. Alle fahren elektr
 
 | Name | Alter | Amt | Aufhänger |
 |---|---|---|---|
-| **Davina Ó Néill** | 44 | Bürgermeisterin, Dezernat I | antwortet auf jede Mail selbst, oft noch nach Mitternacht |
+| **Davina Ó Néill** | 44 | Bürgermeisterin, Dezernat I | antwortet auf jede Mail selbst, oft noch nach Mitternacht; eröffnet am Samstag vor dem ersten Advent den Weihnachtsmarkt am Brunnen |
 | **Clive Holloway** | 60 | Erster Beigeordneter, Dezernat II | hat drei Bürgermeister kommen und gehen sehen und kennt jede Akte; gilt als der eigentliche Herr der Verwaltung |
 | **Sandrine Morel** | 48 | Beigeordnete, Dezernat III | kam aus der Sozialarbeit und hat nie aufgehört, Hausbesuche zu machen; verteidigt im Rat jeden Euro für Kinder |
 | **Iwan Lowther** | 49 | Beigeordneter, Dezernat IV | Bauingenieur, der lieber auf der Baustelle steht als im Ausschuss; streitet seit Jahren mit dem Denkmalschutz über Fenster |

@@ -355,7 +355,7 @@ Zuständig ist die jeweilige **Bereichsleitung**, im Bauhof also **Brian Power**
 
 | Wann | Was |
 |---|---|
-| **November** | Lars Krismes hängt die Lichterketten in der Altstadt auf und legt am ersten Advent den großen Schalter um. |
+| **November** | Lars Krismes hängt die Lichterketten in der Altstadt auf und bringt am Samstag vor dem ersten Advent den Hebel von 1900 aus dem Kraftwerk auf den Hauptplatz; dort legt ihn ein Kind aus der Unterstadt um, neben Gwenaëlle McCarthy und der Bürgermeisterin. |
 | **Advent** | Weihnachtsessen aller Bereiche am Freitag vor dem 2. Advent in der Fahrzeughalle des Betriebshofs; die Fahrzeuge stehen solange draußen, die Ehrungen des Jahres werden dort ausgesprochen. |
 | **Heiligabend** | Abel Carpentier fährt die letzte Tour mit und hängt an jede Tonne einen Strohstern. |
 | **Tag der offenen Tür im Heizkraftwerk** | Gwenaëlle McCarthy führt durch die Hallen, jedes Kind zieht einmal den Dampfpfeifenzug von 1899; die Auszubildenden erklären die Anlagen. |

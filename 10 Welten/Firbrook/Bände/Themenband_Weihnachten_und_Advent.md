@@ -44,3 +44,35 @@
 | **nach dem Lawinenwinter** | Wintergäste statt Kurgäste; der Advent wird die volle Zeit des Jahres | die Weihnachtsstadt mit ihren Gästen |
 
 **Was das bedeutet:** Die Weihnachtszeit im Tal ist älter als Weihnachten. Sie begann mit einem Feuer gegen die Dunkelheit, dann kamen der Heilige der Kathedrale, das Licht des Kraftwerks und die Lampen der Bergleute dazu. Darum brennt im Tal im Advent so viel Licht.
+
+# Teil II · Die Märkte
+
+## 3 · Der Weihnachtsmarkt der Stadt
+
+**Wo er steht.**
+
+| Teil | Wo | Stände | Was dort ist |
+|---|---|---|---|
+| **Hauptplatz** | das halbe Oval vor Rathaus und Kathedrale, um Grahams Brunnen | rund 30 | die Mitte des Marktes: im Brunnen der große Weihnachtsbaum, ringsum Essen, Glühwein und die großen Handwerksstände, an der Südseite ein altes Kettenkarussell, vor dem Westbau der Kathedrale die Bühne für Chöre und Musik |
+| **Zunftgasse** | von der Südwestecke des Platzes rund 150 m weit | rund 12 | die Gasse des Handwerks; die Läden der Gasse stellen ihre Stände vor die eigene Tür, Kerzen Aubert und Goldschmiede Beaton |
+| **Isobelgasse** | hinter dem Rathaus rund 150 m weit | rund 10 | Glas, Holz und Papier; Faber bläst die Kugeln im Laden, sein Stand steht davor |
+| **Litumaraplatz** | der kleine Platz zum Burghügel | rund 8 | der Platz für die Kleinsten: ein Karussell mit Handkurbel, Bratäpfel und Kinderpunsch; in der längsten Nacht sieht man von hier das Sonnenfeuer |
+
+**Der Baum im Brunnen.** Ende November hebt die Feuerwehr den Obelisken von Grahams Brunnen und stellt an seiner Stelle den großen Weihnachtsbaum der Stadt in die Stahlhülse im Sockel, wie seit 1903: eine Weißtanne von rund 30 m aus dem Bergwald am Talrand, mit warmweißen Lichtern und Sternen aus Stroh und Messing. Die vier Figuren der Jahreszeiten schauen unter den Zweigen hervor, auf dem Beckenrand stehen Laternen. Am 7. Januar holt die Feuerwehr den Baum wieder herunter.
+
+**Wann er offen ist.**
+
+| Tag | Zeit |
+|---|---|
+| Montag bis Donnerstag | 11 bis 21 Uhr |
+| Freitag und Samstag | 11 bis 22 Uhr |
+| Sonntag | 11 bis 20 Uhr |
+| Heiligabend | 10 bis 14 Uhr |
+
+**Die Eröffnung.** Am Samstag vor dem ersten Advent um fünf, wenn es dunkel ist, sind alle Lichter aus. Am Brunnen stehen Bürgermeisterin **Davina Ó Néill** und **Gwenaëlle McCarthy**, die Geschäftsführerin der Stadtwerke, und neben ihnen ein Kind aus der Unterstadt, weil Euan MacNicol ein Sohn der Unterstadt war. Das Kind legt den Hebel von 1900 um, den Lars Krismes von den Stadtwerken an diesem Abend aus dem Kraftwerk mitbringt, und der Platz wird hell. Dann spielt die Firbrook Pipe Band, und ab da ist Markt.
+
+**Die Ordnung.** Den Markt richtet Amt 80 Wirtschaft und Tourismus aus; die Stände vergibt jedes Jahr im Frühjahr ein Ausschuss aus Amt 80, der Altstadt und den Zünften. Verkaufen darf, wer selbst macht, was er verkauft, aus dem Tal oder von außerhalb: Winzer mit dem eigenen Wein, Handwerkerinnen und Handwerker, Bäckereien, Käsereien, Imker. Handelsware ohne eigene Arbeit kommt nicht auf den Markt. Musik aus Lautsprechern gibt es an keinem Stand, nur auf der Bühne und vom Glockenspiel. Glühwein gibt es im Pfandbecher mit dem Motiv des Jahres.
+
+**Sicherheit und Verkehr.** Am Tag vor der Eröffnung nimmt die Feuerwehr den Markt ab; die Rettungswege bleiben frei, die Malteser haben eine Unfallhilfsstelle am Markt, Polizei und Ordnungsdienst gehen Streife, zu Fuß, mit Pedelec und Lastenrad. An den Adventswochenenden ist die Neustadt für Gäste-Autos gesperrt; man parkt am Ring und fährt mit der Linie E herein.
+
+**Strom und Licht.** Die Stadtwerke legen den Strom zu jedem Stand und hängen im November die Lichter über die Gassen, wie seit 1900.
