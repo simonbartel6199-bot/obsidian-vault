@@ -118,6 +118,8 @@ Die vier Einzelhöfe liegen 2 bis 2,8 km vor der Stadt an den Fluren. Jeder hat 
 
 **Über das Jahr.** Im Frühjahr gehen bei Boudreau die Pflanzkartoffeln weg, bei Munro werden Hafer und Gerste gesät. Im Sommer bleiben die MacPhersons mit ihrem Vieh unten auf den eigenen Weiden; sie treiben nicht auf die Alm. Im Herbst mahlt bei Munro die Mühle das neue Korn. Ab Ende November wird auf dem Lindberg-Hof geschlagen, und an den Adventswochenenden kommen die Familien zum Selberschlagen. Im Winter steht das Vieh vom MacPherson-Hof im Stall; der Mist geht in die Biogasanlage, deren Wärme die Käserei heizt.
 
+**Die Christbäume.** Der Lindberg-Hof zieht seine Bäume selbst: Das Saatgut sammelt Antke Lindberg von alten Weißtannen am Hof, in einer kleinen Baumschule hinter dem Haus stehen die Sämlinge drei bis vier Jahre, dann kommen sie auf die Kultur und brauchen bis zum Schlagen noch acht bis zehn Jahre. Gespritzt wird nicht; zwischen den Reihen grasen Shropshire-Schafe. Im Jahr werden rund 7.000 Bäume bis 3 m geschlagen, für Stuben, Läden, Hotels und Wirtshäuser im ganzen Tal und an den Adventswochenenden zum Selberschlagen; für jeden geschlagenen Baum wird ein neuer gesetzt. Den übrigen Bedarf bringt die Bahn von außerhalb, und manche Haushalte, Ferienwohnungen und Hotels stellen keinen echten Baum auf.
+
 #### Die Menschen
 
 **Alison MacPherson (58), Bäuerin** — steht für den Hof auf dem Wochenmarkt; Mutter von Rhiannon und ihrem Bruder.
@@ -308,7 +310,7 @@ Alle acht Hütten sind gleich gebaut (GF ST-48): unten ein Stall aus Kalkbruchst
 
 **Wohin das Holz geht.** Mit dem Bergwald (Kapitel 9) kommen im Tal rund 11.000 Festmeter im Jahr zusammen. Rund 6.000 Festmeter Stammholz sägt das **Sägewerk Le Goff** am Anschlussgleis zu Bauholz, Brettern und Schindeln für das Tal; rund 4.000 Festmeter gehen als Brennholz ab Forsthaus an Höfe, Dörfer und die Kamine der Stadt; Ahorn geht an Schnitzer und Drechsler, Lärche an die Almhütten. Was das Tal darüber hinaus braucht, kommt mit der Bahn.
 
-**Christbäume.** Zum Selberschlagen gibt es sie an den Adventswochenenden auf den Kulturen des Lindberg-Hofs (Kapitel 3). Die Bäume für Hauptplatz, Kathedrale und die Weihnachtsmärkte sucht die Försterin im Sommer im Stadtwald aus; gefällt werden sie Ende November, jedes Jahr in einem anderen Viertel des Waldes.
+**Christbäume.** Fast alle Christbäume des Tals kommen vom Lindberg-Hof (Kapitel 3). Aus dem Stadtwald kommen nur die großen Bäume, die keine Kultur ziehen kann: rund zehn Tannen von 8 bis 18 m für Hauptplatz, Kathedrale und die Weihnachtsmärkte. Die Försterin sucht sie im Sommer aus; gefällt werden sie Ende November, jedes Jahr in einem anderen Teil des Waldes, und wo eine gefällt wird, ist die nächste schon nachgewachsen.
 
 **Die Jagd.** Gejagt wird so wenig wie möglich: nur so viel, dass der junge Wald nachwachsen kann und das Wild gesund bleibt. Zum Vergnügen jagt im Tal niemand, Trophäen gibt es nicht. Es jagen nur die Förster der beiden Reviere und die Ranger von Amt 69, nach Abschusszahlen, die Reviere und Amt jedes Frühjahr aus der Wildzählung festlegen. Auf Feldern, Wiesen und im Hofwald hat die Jagdgenossenschaft der Grundeigentümer die Jagd dem Revier Stadtwald überlassen.
 

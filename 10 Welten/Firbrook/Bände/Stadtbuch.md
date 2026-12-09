@@ -316,7 +316,7 @@ Weiler gibt es im Tal nicht. Vier **Einzelhöfe** liegen an den Fluren abseits d
 | **MacPherson-Hof**, Weidehof | Südwesten, jenseits der Firwater | Hochlandrinder und Galloways, alte Schaf- und Ziegenrassen; Käse, Weidefleisch, Wolle; eine kleine Biogasanlage für den Mist aus dem Winterstall, deren Wärme die Käserei heizt |
 | **Munro-Hof**, Getreidehof mit Steinmühle | Nordnordosten | Waldstaudenroggen, Fahnenhafer, Dinkel und Braugerste; Mehl, Haferflocken, Bauernbrot |
 | **Boudreau-Hof**, Kartoffelhof | Norden | alte Kartoffelsorten und Futterhafer; Pflanzkartoffeln |
-| **Lindberg-Hof**, Christbaumhof | Südsüdwesten | Weißtanne, Fichte und Nobilistanne, Bienen; Christbäume, Tannenhonig, Bienenwachskerzen |
+| **Lindberg-Hof**, Christbaumhof | Südsüdwesten | Weißtanne, Fichte und Nobilistanne aus eigener Zucht, Bienen; Christbäume, Tannenhonig, Bienenwachskerzen |
 
 Die Bauernhöfe der Ortsgemeinden, je fünf, gehören zu den Dörfern.
 

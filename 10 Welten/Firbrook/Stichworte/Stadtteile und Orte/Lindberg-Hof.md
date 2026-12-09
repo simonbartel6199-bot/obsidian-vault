@@ -21,7 +21,7 @@ Einzelhof im Südsüdwesten, Christbaumhof
 - Getreide baut nur der Munro-Hof an, Kartoffeln der Boudreau-Hof, Christbäume der Lindberg-Hof.
 - Die Christbäume vom Lindberg-Hof stehen im Advent in der halben Stadt, der Tannenhonig auf den Betten der Lodges in Glenhaven.
 - Ab Ende November wird auf dem Lindberg-Hof geschlagen, und an den Adventswochenenden kommen die Familien zum Selberschlagen.
-- Zum Selberschlagen gibt es sie an den Adventswochenenden auf den Kulturen des Lindberg-Hofs (Kapitel 3).
+- Der Lindberg-Hof zieht seine Bäume selbst: Das Saatgut sammelt Antke Lindberg von alten Weißtannen am Hof, in einer kleinen Baumschule hinter dem Haus stehen die Sämlinge drei bis vier Jahre, dann kommen sie auf die Kultur und brauchen bis zum Schlagen noch acht bis zehn Jahre.
 
 ## Verbunden mit
 - [[Tal]] · [[Antke Lindberg]] · [[Munro-Hof]] · [[Boudreau-Hof]] · [[Glenhaven]]
