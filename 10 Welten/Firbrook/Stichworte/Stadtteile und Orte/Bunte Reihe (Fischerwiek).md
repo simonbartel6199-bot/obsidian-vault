@@ -58,6 +58,8 @@ Ringsum die Bunte Reihe, das Wohnviertel von 1895–1960.
   - [[Themenband_Infrastruktur#4 · Fernwärme]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#6 · Die Freie evangelische Gemeinde]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#4 · Fischerwiek]]
 - [[Vereinsbuch_Handball]]

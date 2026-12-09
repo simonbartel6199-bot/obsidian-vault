@@ -66,6 +66,8 @@ die Südachse vom Südtor bis an den Bahnhofsplatz, die Prachtstraße des Vierte
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
   - [[Themenband_Nahverkehr#4 · Der Bus]]
   - [[Themenband_Nahverkehr#Linie 1 an einem Adventsabend]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#3 · Gartenfeld]]
   - [[Themenband_Wirtschaft_und_Handel#8 · Außengebiete]]

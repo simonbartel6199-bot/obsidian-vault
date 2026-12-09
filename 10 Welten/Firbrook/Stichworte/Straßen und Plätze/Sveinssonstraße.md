@@ -77,6 +77,8 @@ vom Westtor bis an den Stadtrand und weiter als Passstraße zum Salzpass, auf de
   - [[Themenband_Nahverkehr#4 · Der Bus]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#6 · Sportstätten]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#4 · Fischerwiek]]
   - [[Themenband_Wirtschaft_und_Handel#8 · Außengebiete]]

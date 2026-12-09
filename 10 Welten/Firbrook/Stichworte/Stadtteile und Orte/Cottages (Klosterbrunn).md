@@ -62,6 +62,8 @@ Dahinter die Cottages bis an den Stadtrand mit Wiesen und Wäldchen.
   - [[Themenband_Gesundheitsversorgung#4 · Praxen und Apotheken in den Vierteln]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#4 · Fernwärme]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#6 · Klosterbrunn]]
 - [[Viertelband_West]]

@@ -24,3 +24,5 @@ von der Untertorstraße nach Osten über den Litumaraplatz bis an die Mauer, ca.
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#Die Straßen]]
   - [[Viertelband_Altstadt#Was vom früheren Gewerbe bleibt]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]

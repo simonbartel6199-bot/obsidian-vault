@@ -17,6 +17,7 @@ Adventskonzerte
 - Rahmen: im Advent an jedem Wochenende
 - Ort: Kathedrale
 - Ausrichter: Kathedrale
+- Der Musikverein gibt ein Adventskonzert in der Kirche am Anger und spielt an Heiligabend das Turmblasen vom Kirchturm.
 
 ## Verbunden mit
 - [[Kathedrale St. Nikolaus (Neustadt)]]
@@ -28,3 +29,5 @@ Adventskonzerte
   - [[Buch_der_kleinen_Vereine#Blaskapelle Neelville]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Kirchenmusik]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#Neelville]]

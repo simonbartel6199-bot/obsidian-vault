@@ -40,5 +40,7 @@ der Kirchplatz vor der Kirche der Gärtner
   - [[Themenband_Kirchen_und_Glaube#Die Gärtnerkirche in Gartenfeld]]
 - [[Themenband_Kitas]]
   - [[Themenband_Kitas#4 · Die kirchlichen Kitas]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#3 · Gartenfeld]]

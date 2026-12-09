@@ -54,6 +54,7 @@ Um die alte Kirche die Altwiek mit den Fischerhäusern ab um 1600.
   - [[Themenband_Kultur_und_Medien#7 · Bildende Kunst und Kunsthandwerk]]
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#4 · Die Stände]]
+  - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#4 · Fischerwiek]]
 - [[Vereinsbuch_Handball]]

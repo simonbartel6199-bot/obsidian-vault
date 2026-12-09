@@ -53,6 +53,7 @@ der Platz vor der Feldkirche
   - [[Themenband_Kirchen_und_Glaube#Die Feldkirche in Kirchacker]]
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#Der Adventsmarkt auf der Festwiese]]
+  - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#7 · Kirchacker]]
 - [[Viertelband_Nord]]

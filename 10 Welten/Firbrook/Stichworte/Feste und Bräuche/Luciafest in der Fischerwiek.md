@@ -20,6 +20,7 @@ Luciafest in der Fischerwiek: Kinder der Grundschule Fischerwiek mit Lichterkron
 - Singt im Advent mit seinen Kindern die Lieder des Luciafests mit, obwohl er den Text nie ganz kann.
 - Im Kloster Rorate-Messen bei Kerzenlicht, in der Fischerwiek das Luciafest, in Candlewick am dritten Advent die Mettenschicht im Stollen, und die Pfadfinder holen das Friedenslicht in die Kathedrale.
 - Freitags lädt Cordelia Johansson zum Familienabend mit Liedern und Suppe, und im Advent übt Nele Vasseur mit den Großen das Luciafest.
+- Dezember ziehen die Kinder mit Lichterkronen zum Luciafest, danach gibt es im Gasthaus Zum Netz Safranbrötchen.
 - Dezember das Luciafest gefeiert wird.
 - Dezember ziehen die Kinder der Grundschule Fischerwiek mit Lichterkronen durch die Bunte Reihe zur weißen Kirche, zum Luciafest; danach gibt es im Gasthaus Zum Netz Safranbrötchen.
 
@@ -44,6 +45,8 @@ Luciafest in der Fischerwiek: Kinder der Grundschule Fischerwiek mit Lichterkron
   - [[Themenband_Kitas#6 · Alltag und Jahreslauf]]
 - [[Themenband_Kultur_und_Medien]]
   - [[Themenband_Kultur_und_Medien#8 · Die übrigen kleinen Vereine der Kultur]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]
 - [[Vereinsbuch_Handball]]
   - [[Vereinsbuch_Handball#Trikots]]
 - [[Viertelband_West]]

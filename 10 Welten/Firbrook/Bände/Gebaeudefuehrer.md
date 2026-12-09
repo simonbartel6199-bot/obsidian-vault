@@ -549,7 +549,7 @@ Jeder Giebel hat ein Ochsenauge oder eine kleine Figurennische, auf der Spitze e
 - **1584–1612 · Der Bau:** Bürgermeister Hector lässt das Rathaus bauen, damit man auch den Bürgern ansieht, was sie sind. Baumeister ist Baudouin, ein Meister aus dem Nordwesten, der die bunten Giebel und Voluten seiner Heimat mitbringt und mit dem Stil des Tals verschmilzt.
 - **1612 · Die Glocke:** Die Glocke im Uhrenturm gießt Meister Gwilyn in der Gießhütte des Madoc hinter dem Dom; sie läutet seitdem zu jeder Ratssitzung.
 - **1848 · Der Bürgeraufstand:** Vor dem Tor der Burg lässt der Fürst auf die Menge schießen, die mit der Bittschrift zu ihm zieht. Der neue, gewählte Rat lässt eine Tafel aus Bronze gießen, die an die sieben Toten erinnert: Seumas Ó Briain, Weber; Wallace MacConnachie, Zimmermann; Nesta Corbet, Wäscherin; Peadar Ó Ruairc, Säumer; Ronald Tirel, Lehrling; Blodwen MacOmish, Marktfrau; Gaston le Breton, Buchdrucker.
-- **Heute:** Bürgermeisterin ist Davina Ó Néill (*1982). Der Rat tagt im Ratssaal, die Glocke von 1612 schlägt die Stunden, und die Bronzetafel von 1848 hängt in der Eingangshalle.
+- **Heute:** Bürgermeisterin ist Davina Ó Néill (*1982). Der Rat tagt im Ratssaal, die Glocke von 1612 schlägt die Stunden, und die Bronzetafel von 1848 hängt in der Eingangshalle. Im Advent hängen unter den Utluchten Kränze.
 
 **Lage und Grundriss.** Das Rathaus steht auf einer Fläche von **55 × 30 m** am Nordbogen des Hauptplatzes, mit der Langseite von **55 m** zum Platz; zwischen Fassade und Platzkante liegt ein Vorfeld von **8 m**, vor der Arkade, die **4 m** vor die Fassade tritt, noch **4 m**. An der Westseite steht es Wand an Wand mit dem ersten Haus am Platz (ST-02), an der Ostseite trennt es eine schmale Gasse vom Bürgerbüro (ST-14), über die der gedeckte Gang führt. Der Bau hat die Form eines U: vorn der Vorderbau, nach hinten zwei Flügel, die einen Ehrenhof umschließen; in diesem Hof steht der Uhrenturm. Dahinter öffnet sich der Ratshof bis zur nächsten Gasse.
 
@@ -666,7 +666,7 @@ Jeder Giebel hat ein Ochsenauge oder eine kleine Figurennische, auf der Spitze e
 - **1274 · Die Brandnacht:** Als die Stadt brennt, hält die Torwächterin Cammia das Untertor die ganze Nacht offen, gegen den Befehl des Rats, damit die Leute aus der Stadt zu ihren Verwandten in die Unterstadt fliehen können.
 - **1632 · Die Söldner:** Hinter der Mauer wartet die Stadt, bis Fürstin Elen sie freikauft.
 - **1866 · Der Ring:** Der Rat legt außen den Ring an, den heutigen Rhiannonring, und ein Teil des Rats will die Mauer schleifen. Rhoslyn MacIain, Witwe eines Kaufmanns, sammelt Unterschriften und Geld, und die Mauer bleibt. Statt der Abrisse schlägt man zwei Durchbrüche für Straße und Bahn.
-- **Heute:** Der Wehrgang ist zwischen Untertor und Westturm begehbar. Die Tore und die beiden Durchbrüche von 1866 führen den Verkehr in die Altstadt.
+- **Heute:** Der Wehrgang ist zwischen Untertor und Westturm begehbar. Die Tore und die beiden Durchbrüche von 1866 führen den Verkehr in die Altstadt. Im Advent hängen am Wehrgang Laternen unter dem Ziegeldach.
 
 
 **Grundriss.** Die Mauer umschließt die ganze Altstadt in einem geschlossenen Ring von **ca. 3,3 km**. In den vier Himmelsrichtungen öffnet sie sich in je einem Stadttor, durch das die Hauptstraße in die Altstadt führt. Dazu kommen **36** Mauertürme in Abständen von rund **80 m** auf den Strecken zwischen den Toren und zwei Wassertore, wo der Mühlkanal die Mauer durchfließt.
@@ -2648,7 +2648,7 @@ Ein Rundtempel von Ø **8 m** auf **drei** Stufen, mit **acht** ionischen Säule
 **Geschichte**
 - **1903–1906 · Das Grandhotel:** Hugues Fitz-Néel, Erbe des alten Hauses Néel, baut am Kurpark das größte der Kurhotels.
 - **1930er · Die Rennstrecke:** Das Hotel gibt Geld für die Strecke seiner Tochter Isabeau, und die Rennfahrer wohnen hier.
-- **Heute:** ganzjährig geöffnet, im Besitz der Familie Fitz-Néel, Eigentümerin Bérénice Fitz-Néel (34), Architektin, die selbst an den Kuppelhauben restauriert; Direktorin ist Amber Prescott. Ballsaal für rund **300**.
+- **Heute:** ganzjährig geöffnet, im Besitz der Familie Fitz-Néel, Eigentümerin Bérénice Fitz-Néel (34), Architektin, die selbst an den Kuppelhauben restauriert; Direktorin ist Amber Prescott. Ballsaal für rund **300**. Im Advent tragen die Kuppelhauben Lichterkronen.
 
 **Lage und Grundriss.** Ein Grundstück von **132,5 × 60 m**. Der Hauptbau kehrt seine Langseite nach Süden zum Park, im Norden umfassen **zwei** Flügel die Vorfahrt.
 

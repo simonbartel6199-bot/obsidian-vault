@@ -331,7 +331,7 @@ In der Neustadt liegt keine Wache; sie wird von der Hauptwache in Kirchacker und
 
 ### Pilgerstraße
 
-- **Schnitzerei Sartorius** im Fachwerk unter vorkragenden Geschossen; **Matteo Sartorius**, 35, schnitzt Krippenfiguren, Sterne und Engel; man sieht ihm durchs Fenster zu. Im Advent auch sonntags offen.
+- **Schnitzerei Sartorius** im Fachwerk unter vorkragenden Geschossen; **Matteo Sartorius**, 35, schnitzt Krippenfiguren, Sterne und Engel; man sieht ihm durchs Fenster zu. Im Advent samstags bis zum Abend offen.
 - Andenken, Weihnachtsschmuck und Bleiglas für die Gäste auf dem Weg von der Kathedrale zum Platz.
 
 ### In den Gassen
@@ -393,7 +393,7 @@ Hausnummern wechselseitig, links ungerade, rechts gerade, vom Ende zur Altstadtm
 
 **Was lange bleibt und was wechselt.** Die Betriebe in den Gassen, am Platz und an Salz- und Pilgerstraße bleiben, oft über Generationen; wechseln tun die Filialen an der Diviciacosstraße und die Cafés der Gäste.
 
-**Im Advent** haben fast alle Läden auch sonntags offen, viele bis zum Abend; nach dem 6. Januar machen einige zwei Wochen Ferien.
+**Im Advent** haben die Läden samstags bis zum Abend offen; sonntags sind sie zu, offen sind der Weihnachtsmarkt, die Cafés und Restaurants und einzelne Handwerksläden in den Gassen, die nicht auf dem Markt stehen; nach dem 6. Januar machen einige zwei Wochen Ferien.
 
 ---
 
@@ -487,7 +487,7 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 
 ### Im Advent
 
-Dann trifft sich die ganze Stadt in der Neustadt: auf dem Weihnachtsmarkt am Hauptplatz und in den Gassen.
+Dann trifft sich die ganze Stadt in der Neustadt: auf dem Weihnachtsmarkt am Hauptplatz und in den Gassen. Hinter der Mauer bleibt es stiller: Kerzen in den Fenstern, Girlanden über den Türen, Laternen am Wehrgang, keine Lichterketten an den Fassaden (Themenband Weihnachten und Advent 7).
 
 ---
 
