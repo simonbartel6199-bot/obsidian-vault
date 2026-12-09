@@ -8467,6 +8467,20 @@
   "art": "zelle"
  },
  {
+  "name": "Glenhaven Ring GmbH",
+  "alter": 140,
+  "rolle": "Sport und Rennstrecke",
+  "text": "rund 300 · 2 %",
+  "band": "Gesellschaftsstruktur",
+  "abschnitt": "3 · Wovon man lebt *(Entwurf)*",
+  "kopf": [
+   "Gesellschaftsstruktur Firbrook *(Entwurf)*",
+   "3 · Wovon man lebt *(Entwurf)*"
+  ],
+  "zeile": 194,
+  "art": "zelle"
+ },
+ {
   "name": "Orlaith Noonan",
   "alter": 38,
   "rolle": "Leitung",
@@ -18065,7 +18079,7 @@
    "Themenband Bildung",
    "2 · Grundschulen und Dorfschule"
   ],
-  "zeile": 49,
+  "zeile": 64,
   "art": "prosa"
  },
  {
@@ -18079,7 +18093,7 @@
    "Themenband Bildung",
    "2 · Grundschulen und Dorfschule"
   ],
-  "zeile": 50,
+  "zeile": 65,
   "art": "prosa"
  },
  {
@@ -18093,7 +18107,7 @@
    "Themenband Bildung",
    "2 · Grundschulen und Dorfschule"
   ],
-  "zeile": 51,
+  "zeile": 66,
   "art": "prosa"
  },
  {
@@ -18107,7 +18121,7 @@
    "Themenband Bildung",
    "2 · Grundschulen und Dorfschule"
   ],
-  "zeile": 52,
+  "zeile": 67,
   "art": "prosa"
  },
  {
@@ -18121,7 +18135,7 @@
    "Themenband Bildung",
    "2 · Grundschulen und Dorfschule"
   ],
-  "zeile": 53,
+  "zeile": 68,
   "art": "prosa"
  },
  {
@@ -18135,7 +18149,7 @@
    "Themenband Bildung",
    "2 · Grundschulen und Dorfschule"
   ],
-  "zeile": 54,
+  "zeile": 69,
   "art": "prosa"
  },
  {
@@ -18149,7 +18163,7 @@
    "Themenband Bildung",
    "2 · Grundschulen und Dorfschule"
   ],
-  "zeile": 55,
+  "zeile": 70,
   "art": "prosa"
  },
  {
@@ -18163,7 +18177,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 86,
+  "zeile": 101,
   "art": "prosa"
  },
  {
@@ -18177,7 +18191,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 87,
+  "zeile": 102,
   "art": "prosa"
  },
  {
@@ -18191,7 +18205,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 96,
+  "zeile": 111,
   "art": "prosa"
  },
  {
@@ -18205,7 +18219,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 97,
+  "zeile": 112,
   "art": "prosa"
  },
  {
@@ -18219,7 +18233,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 98,
+  "zeile": 113,
   "art": "prosa"
  },
  {
@@ -18233,7 +18247,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 99,
+  "zeile": 114,
   "art": "prosa"
  },
  {
@@ -18247,7 +18261,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 100,
+  "zeile": 115,
   "art": "prosa"
  },
  {
@@ -18261,7 +18275,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 101,
+  "zeile": 116,
   "art": "prosa"
  },
  {
@@ -18275,7 +18289,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 102,
+  "zeile": 117,
   "art": "prosa"
  },
  {
@@ -18289,7 +18303,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 103,
+  "zeile": 118,
   "art": "prosa"
  },
  {
@@ -18303,7 +18317,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 104,
+  "zeile": 119,
   "art": "prosa"
  },
  {
@@ -18317,7 +18331,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 105,
+  "zeile": 120,
   "art": "prosa"
  },
  {
@@ -18331,7 +18345,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 106,
+  "zeile": 121,
   "art": "prosa"
  },
  {
@@ -18345,7 +18359,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 107,
+  "zeile": 122,
   "art": "prosa"
  },
  {
@@ -18359,7 +18373,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 108,
+  "zeile": 123,
   "art": "prosa"
  },
  {
@@ -18373,7 +18387,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 109,
+  "zeile": 124,
   "art": "prosa"
  },
  {
@@ -18387,7 +18401,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 110,
+  "zeile": 125,
   "art": "prosa"
  },
  {
@@ -18401,7 +18415,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 111,
+  "zeile": 126,
   "art": "prosa"
  },
  {
@@ -18415,7 +18429,7 @@
    "Themenband Bildung",
    "3 · Die Agatha-MacCorquodale-Schulen"
   ],
-  "zeile": 112,
+  "zeile": 127,
   "art": "prosa"
  },
  {
@@ -18429,7 +18443,7 @@
    "Themenband Bildung",
    "4 · Berufliche Bildung"
   ],
-  "zeile": 130,
+  "zeile": 145,
   "art": "prosa"
  },
  {
@@ -18443,7 +18457,7 @@
    "Themenband Bildung",
    "4 · Berufliche Bildung"
   ],
-  "zeile": 131,
+  "zeile": 146,
   "art": "prosa"
  },
  {
@@ -18457,7 +18471,7 @@
    "Themenband Bildung",
    "4 · Berufliche Bildung"
   ],
-  "zeile": 132,
+  "zeile": 147,
   "art": "prosa"
  },
  {
@@ -18471,7 +18485,7 @@
    "Themenband Bildung",
    "4 · Berufliche Bildung"
   ],
-  "zeile": 133,
+  "zeile": 148,
   "art": "prosa"
  },
  {
@@ -18485,7 +18499,7 @@
    "Themenband Bildung",
    "4 · Berufliche Bildung"
   ],
-  "zeile": 134,
+  "zeile": 149,
   "art": "prosa"
  },
  {
@@ -18499,7 +18513,7 @@
    "Themenband Bildung",
    "4 · Berufliche Bildung"
   ],
-  "zeile": 141,
+  "zeile": 156,
   "art": "prosa"
  },
  {
@@ -18513,7 +18527,7 @@
    "Themenband Bildung",
    "4 · Berufliche Bildung"
   ],
-  "zeile": 142,
+  "zeile": 157,
   "art": "prosa"
  },
  {
@@ -18527,7 +18541,7 @@
    "Themenband Bildung",
    "4 · Berufliche Bildung"
   ],
-  "zeile": 143,
+  "zeile": 158,
   "art": "prosa"
  },
  {
@@ -18541,7 +18555,7 @@
    "Themenband Bildung",
    "4 · Berufliche Bildung"
   ],
-  "zeile": 144,
+  "zeile": 159,
   "art": "prosa"
  },
  {
@@ -18555,7 +18569,7 @@
    "Themenband Bildung",
    "4 · Berufliche Bildung"
   ],
-  "zeile": 145,
+  "zeile": 160,
   "art": "prosa"
  },
  {
@@ -18569,7 +18583,7 @@
    "Themenband Bildung",
    "5 · Isla-Hochschule"
   ],
-  "zeile": 163,
+  "zeile": 178,
   "art": "prosa"
  },
  {
@@ -18583,7 +18597,7 @@
    "Themenband Bildung",
    "5 · Isla-Hochschule"
   ],
-  "zeile": 164,
+  "zeile": 179,
   "art": "prosa"
  },
  {
@@ -18597,7 +18611,7 @@
    "Themenband Bildung",
    "5 · Isla-Hochschule"
   ],
-  "zeile": 171,
+  "zeile": 186,
   "art": "prosa"
  },
  {
@@ -18611,7 +18625,7 @@
    "Themenband Bildung",
    "5 · Isla-Hochschule"
   ],
-  "zeile": 172,
+  "zeile": 187,
   "art": "prosa"
  },
  {
@@ -18625,7 +18639,7 @@
    "Themenband Bildung",
    "5 · Isla-Hochschule"
   ],
-  "zeile": 173,
+  "zeile": 188,
   "art": "prosa"
  },
  {
@@ -18639,7 +18653,7 @@
    "Themenband Bildung",
    "6 · Volkshochschule"
   ],
-  "zeile": 190,
+  "zeile": 205,
   "art": "prosa"
  },
  {
@@ -18653,7 +18667,7 @@
    "Themenband Bildung",
    "6 · Volkshochschule"
   ],
-  "zeile": 191,
+  "zeile": 206,
   "art": "prosa"
  },
  {
@@ -18667,7 +18681,7 @@
    "Themenband Bildung",
    "7 · Musikschule"
   ],
-  "zeile": 216,
+  "zeile": 231,
   "art": "prosa"
  },
  {
@@ -18681,7 +18695,7 @@
    "Themenband Bildung",
    "7 · Musikschule"
   ],
-  "zeile": 217,
+  "zeile": 232,
   "art": "prosa"
  },
  {
@@ -18695,7 +18709,7 @@
    "Themenband Bildung",
    "7 · Musikschule"
   ],
-  "zeile": 218,
+  "zeile": 233,
   "art": "prosa"
  },
  {
@@ -19130,7 +19144,7 @@
    "5 · Die Pflegeheime",
    "Haus MacPhail am Krankenhaus"
   ],
-  "zeile": 174,
+  "zeile": 176,
   "art": "prosa"
  },
  {
@@ -19145,7 +19159,7 @@
    "5 · Die Pflegeheime",
    "Haus am Eannaplatz in Kirchacker"
   ],
-  "zeile": 186,
+  "zeile": 188,
   "art": "prosa"
  },
  {
@@ -19159,7 +19173,7 @@
    "Themenband Gesundheitsversorgung",
    "6 · Ambulante Pflege"
   ],
-  "zeile": 200,
+  "zeile": 202,
   "art": "zelle"
  },
  {
@@ -19173,7 +19187,7 @@
    "Themenband Gesundheitsversorgung",
    "6 · Ambulante Pflege"
   ],
-  "zeile": 201,
+  "zeile": 203,
   "art": "zelle"
  },
  {
@@ -19187,7 +19201,7 @@
    "Themenband Gesundheitsversorgung",
    "6 · Ambulante Pflege"
   ],
-  "zeile": 202,
+  "zeile": 204,
   "art": "zelle"
  },
  {
@@ -19201,7 +19215,7 @@
    "Themenband Gesundheitsversorgung",
    "6 · Ambulante Pflege"
   ],
-  "zeile": 203,
+  "zeile": 205,
   "art": "zelle"
  },
  {
@@ -19215,7 +19229,7 @@
    "Themenband Gesundheitsversorgung",
    "6 · Ambulante Pflege"
   ],
-  "zeile": 226,
+  "zeile": 228,
   "art": "prosa"
  },
  {
@@ -19229,7 +19243,7 @@
    "Themenband Gesundheitsversorgung",
    "6 · Ambulante Pflege"
   ],
-  "zeile": 228,
+  "zeile": 230,
   "art": "prosa"
  },
  {
@@ -19243,7 +19257,7 @@
    "Themenband Gesundheitsversorgung",
    "6 · Ambulante Pflege"
   ],
-  "zeile": 230,
+  "zeile": 232,
   "art": "prosa"
  },
  {
@@ -19257,7 +19271,7 @@
    "Themenband Gesundheitsversorgung",
    "6 · Ambulante Pflege"
   ],
-  "zeile": 232,
+  "zeile": 234,
   "art": "prosa"
  },
  {
@@ -19271,7 +19285,7 @@
    "Themenband Gesundheitsversorgung",
    "6 · Ambulante Pflege"
   ],
-  "zeile": 236,
+  "zeile": 238,
   "art": "prosa"
  },
  {
@@ -19285,7 +19299,7 @@
    "Themenband Gesundheitsversorgung",
    "6 · Ambulante Pflege"
   ],
-  "zeile": 238,
+  "zeile": 240,
   "art": "prosa"
  },
  {
@@ -19299,7 +19313,7 @@
    "Themenband Gesundheitsversorgung",
    "6 · Ambulante Pflege"
   ],
-  "zeile": 240,
+  "zeile": 242,
   "art": "prosa"
  },
  {
@@ -19313,7 +19327,7 @@
    "Themenband Gesundheitsversorgung",
    "6 · Ambulante Pflege"
   ],
-  "zeile": 242,
+  "zeile": 244,
   "art": "prosa"
  },
  {
@@ -19327,7 +19341,7 @@
    "Themenband Gesundheitsversorgung",
    "6 · Ambulante Pflege"
   ],
-  "zeile": 246,
+  "zeile": 248,
   "art": "prosa"
  },
  {
@@ -19341,7 +19355,7 @@
    "Themenband Gesundheitsversorgung",
    "6 · Ambulante Pflege"
   ],
-  "zeile": 248,
+  "zeile": 250,
   "art": "prosa"
  },
  {
@@ -19355,7 +19369,7 @@
    "Themenband Gesundheitsversorgung",
    "6 · Ambulante Pflege"
   ],
-  "zeile": 250,
+  "zeile": 252,
   "art": "prosa"
  },
  {
@@ -19369,7 +19383,7 @@
    "Themenband Gesundheitsversorgung",
    "6 · Ambulante Pflege"
   ],
-  "zeile": 252,
+  "zeile": 254,
   "art": "prosa"
  },
  {
@@ -19383,7 +19397,7 @@
    "Themenband Gesundheitsversorgung",
    "6 · Ambulante Pflege"
   ],
-  "zeile": 256,
+  "zeile": 258,
   "art": "prosa"
  },
  {
@@ -19397,7 +19411,7 @@
    "Themenband Gesundheitsversorgung",
    "6 · Ambulante Pflege"
   ],
-  "zeile": 258,
+  "zeile": 260,
   "art": "prosa"
  },
  {
@@ -19411,7 +19425,7 @@
    "Themenband Gesundheitsversorgung",
    "6 · Ambulante Pflege"
   ],
-  "zeile": 260,
+  "zeile": 262,
   "art": "prosa"
  },
  {
@@ -19425,7 +19439,7 @@
    "Themenband Gesundheitsversorgung",
    "6 · Ambulante Pflege"
   ],
-  "zeile": 262,
+  "zeile": 264,
   "art": "prosa"
  },
  {
@@ -19439,7 +19453,7 @@
    "Themenband Gesundheitsversorgung",
    "8 · Hebammen und Geburt"
   ],
-  "zeile": 288,
+  "zeile": 290,
   "art": "prosa"
  },
  {
@@ -19453,7 +19467,7 @@
    "Themenband Gesundheitsversorgung",
    "8 · Hebammen und Geburt"
   ],
-  "zeile": 290,
+  "zeile": 292,
   "art": "prosa"
  },
  {
@@ -19467,7 +19481,7 @@
    "Themenband Gesundheitsversorgung",
    "9 · Die Kur an der Quelle"
   ],
-  "zeile": 305,
+  "zeile": 307,
   "art": "prosa"
  },
  {

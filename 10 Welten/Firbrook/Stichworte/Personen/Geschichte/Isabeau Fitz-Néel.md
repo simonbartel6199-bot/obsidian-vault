@@ -30,7 +30,7 @@ Isabeau Fitz-Néel, die Tochter des Hugues, fährt selbst Rennen, hat schon zwei
 - … weitere 4 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Glenhaven Ring GmbH]] · [[Néel]] · [[Salzpass]] · [[Vorland]] · [[Brynn Duval]]
+- [[Glenhaven Ring GmbH]] · [[Néel]] · [[Glenhaven]] · [[Salzpass]] · [[Vorland]] · [[Brynn Duval]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Rennstrecke#Kopf]]

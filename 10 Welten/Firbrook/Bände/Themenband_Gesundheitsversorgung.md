@@ -152,6 +152,8 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 | **Unterstadt** | zwei Hausarztpraxen am Aubry-Ring | **Apotheke am Dónalsplatz**, Dónalsplatz 4 | Arjun Gupta (35) |
 | **Kirchacker** | das Versorgungszentrum (Kapitel 3) | im Versorgungszentrum | Kapitel 3 |
 
+**Beschäftigte** *(Entwurf)*. Praxen, Physio- und Ergotherapie und Apotheken eines Viertels haben zusammen rund 20 Beschäftigte je 1.000 Einwohner: Neustadt rund **140**, Gartenfeld rund **310**, Fischerwiek rund **100**, Klosterbrunn rund **70**, Unterstadt rund **85**; in Kirchacker übernimmt das Versorgungszentrum mit seinen rund **55** (Kapitel 3). Ohne das Versorgungszentrum sind es rund **705**.
+
 **Die Apotheken.** Die Apotheken teilen sich die Nacht- und Wochenenddienste im Wechsel; Hannah Sutherland hat den Plan von halb Klosterbrunn im Kopf und reicht nachts durch die Klappe, wenn nötig, auch eine Tasse Tee. Natalie Winter in der Neustadt und Hannah Sutherland am Park mischen noch Salben mit **Steinöl** nach einem alten Rezept aus dem Tal; im Winter verkaufen sie mehr davon als Hustensaft.
 
 **Hausbesuche.** In die Gassen der Neustadt kommt kein Auto; Dr. Bradshaw geht zu Fuß und kennt jedes Treppenhaus. Priya Kennedy fährt in Gartenfeld mit dem Rad, mit Pflaster und Gummibärchen im Korb.

@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - –
 
 ## Verbunden mit
-- [[Glenhaven Ring GmbH]] · [[Glenhaven]]
+- [[Glenhaven Ring GmbH]] · [[Glenhaven]] · [[Théodore Larouche]]
 
 ## Fundstellen
 - [[Organisationsband_Rennstrecke#Gliederung]]

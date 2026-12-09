@@ -184,14 +184,14 @@ Alles andere ist kleinteilig: rund 13.850 Arbeitsplätze in Betrieben mit zwei b
 
 | Bereich | Arbeitsplätze | Anteil | woraus |
 |---|---|---|---|
-| Handel, Handwerk, Manufakturen, Dienstleistungen | rund 7.070 | 42 % | Läden und Werkstätten der Viertel und Dörfer (Themenband Wirtschaft und Handel), Rest der Summe |
+| Handel, Handwerk, Manufakturen, Dienstleistungen | rund 7.210 | 43 % | Läden und Werkstätten der Viertel und Dörfer (Themenband Wirtschaft und Handel), Rest der Summe |
 | Gastgewerbe und Tourismus | rund 2.800 | 17 % | „rund jeder sechste Arbeitsplatz hängt an den Gästen“ (Themenband Wirtschaft und Handel 1) |
 | Bau und Gewerbegebiet | rund 2.500 | 15 % | Gewerbegebiet an der Isabeaustraße (Themenband Wirtschaft und Handel 8) |
-| Gesundheit und Pflege | rund 1.900 | 11 % | Krankenhaus, Pflegeheime, Versorgungszentrum, Praxen (20 je 1.000 Einwohner), ambulante Pflege |
-| Bildung und Kinderbetreuung | rund 800 | 5 % | Schulzentrum, Grundschulen der Viertel (rund 100, aus den Schülerzahlen gerechnet), Kitas, Musikschule, Volkshochschule, Isla-Hochschule |
-| Verwaltung und Sicherheit | rund 600 | 4 % | Stadtverwaltung, Polizei, Rettungsdienst, Behörden des Landes im Tal |
+| Gesundheit und Pflege | rund 1.730 | 10 % | Krankenhaus (650), Pflegeheime (135), Versorgungszentrum (55), Praxen und Apotheken der Viertel (705, Themenband Gesundheitsversorgung 4), ambulante Pflege (185, Themenband Gesundheitsversorgung 6) |
+| Bildung und Kinderbetreuung | rund 820 | 5 % | Schulzentrum, Grundschulen der Viertel (122, Themenband Bildung 2), Kitas, Musikschule, Volkshochschule, Isla-Hochschule |
+| Verwaltung und Sicherheit | rund 600 | 3 % | Stadtverwaltung, Polizei, Rettungsdienst, Behörden des Landes im Tal |
 | Versorgung und Verkehr | rund 550 | 3 % | Stadtwerke, Verkehrsbetriebe |
-| Sport und Rennstrecke | rund 290 | 2 % | Glenhaven Ring GmbH, Geschäftsstellen der Profivereine |
+| Sport und Rennstrecke | rund 300 | 2 % | Glenhaven Ring GmbH (140), Spielbetrieb der drei Profivereine (rund 160, Vereinsbücher) |
 | Land-, Alm- und Forstwirtschaft | rund 245 | 1 % | Themenband Land-, Alm- und Forstwirtschaft 14 |
 | Medien und Kultur | rund 145 | 1 % | Herald, Woche, Antenne, Kanal 9, Lichtspielhaus, Museen, Bibliothek |
 | **zusammen** | **rund 16.900** | **100 %** | |

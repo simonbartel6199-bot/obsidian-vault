@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1385,
+ "naechste": 1386,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -13860,6 +13860,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Pflegefachmann der Malteser, Bereitschaft Hausnotruf; Pflegefachmann, Bereitschaft Hausnotruf"
+  },
+  {
+   "id": "FB-P-01385",
+   "seit": "2026-12-09",
+   "name": "Glenhaven Ring GmbH",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Glenhaven Ring GmbH.md",
+   "geburtsjahr": 1886,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Sport und Rennstrecke"
   }
  ],
  "weltjahr": 2026,

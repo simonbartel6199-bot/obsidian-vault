@@ -20,7 +20,7 @@ Betreibt die Rennstrecke mit Strecke, Veranstaltungen, Hotel und Restaurant im C
 - Geschäftsführerin **Jenna Maddox** (49)
 
 ## Verbunden mit
-- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Glenhaven]] · [[Jenna Maddox]] · [[Vito McGrath]] · [[Salzpass]] · [[Weihnachtsmarkt im Fahrerlager]] · [[Rennen auf der Rennstrecke]]
+- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Glenhaven]] · [[Jenna Maddox]] · [[Vito McGrath]]
 
 ## Personen (19)
 - [[Sadwyn Avril]] (45) · Streckendienst, Fahrer Safety Car 1

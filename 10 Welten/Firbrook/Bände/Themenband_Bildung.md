@@ -45,6 +45,21 @@
 | **Grundschule Kirchacker** | Atepomarosstraße 21, Kirchacker | rund 170 Kinder in acht Klassen | Kirchacker, ein Teil der Neustadt | Ilka Vaughan (46), Lehrerin der dritten und vierten Klasse; Jeff Trainer (51), Hausmeister |
 | **Dorfschule Candlewick** | Backsteinhaus am Platz, Candlewick (GF BS-01) | eine Klasse für alle Grundschuljahre | Candlewick | Eilidh Gunn (36), Lehrerin |
 
+**Beschäftigte** *(Entwurf)*. Gerechnet mit rund 1,25 Lehrkräften je Klasse (Unterricht, Förderstunden, Vertretung) und je Schule Sekretariat, Hausmeister und die Kräfte für Mittagessen und Betreuung:
+
+| Schule | Klassen | Lehrkräfte | weitere | zusammen |
+|---|---|---|---|---|
+| Gartenfeld Ost | 16 | 20 | 6 | 26 |
+| Gartenfeld West | 12 | 15 | 5 | 20 |
+| Gartenfeld Nord | 16 | 20 | 6 | 26 |
+| Klosterbrunn | 8 | 10 | 4 | 14 |
+| Unterstadt | 12 | 15 | 5 | 20 |
+| Kirchacker | 8 | 10 | 4 | 14 |
+| Dorfschule Candlewick | 1 | 1 | 1 | 2 |
+| **zusammen** | **73** | **91** | **31** | **122** |
+
+Die Grundschule Fischerwiek zählt beim Schulzentrum mit (Kapitel 3).
+
 **Leitung:**
 - **Ines Iglesias (54), Rektorin der Grundschule Gartenfeld Ost** — kennt jedes der rund 320 Kinder beim Vornamen und steht jeden Morgen am Tor zum Lupinenweg. Hat auf dem Schulhof Hochbeete anlegen lassen, und jede Klasse zieht dort ihr eigenes Gemüse wie die Gärtner im Viertel.
 - **Patrick Carroll (58), Rektor der Grundschule Gartenfeld West** — spielt Fiedel und eröffnet jede Schulfeier mit einem irischen Reel. Spielt statt der Schulglocke auf dem Flur eine Melodie, wenn die Pause zu Ende ist.
