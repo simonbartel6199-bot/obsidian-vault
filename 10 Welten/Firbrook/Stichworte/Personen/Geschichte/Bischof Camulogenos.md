@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00030
 welt: "[[Firbrook]]"
 aliases: ["Camulogenos", "FB-P-00030"]

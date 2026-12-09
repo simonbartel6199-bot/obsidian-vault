@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00905
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00905"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Linkshänder, im ersten Profijahr
 
 ## Verbunden mit
-- [[Firbrook HK]] · [[Klosterbrunn]]
+- [[Firbrook HK]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kader]]

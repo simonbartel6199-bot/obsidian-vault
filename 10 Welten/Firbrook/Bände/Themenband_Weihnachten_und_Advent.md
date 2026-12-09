@@ -332,7 +332,7 @@ An allen Adventswochenenden fährt der Weihnachtszug mit der Dampflok 24 001 vom
 | Ort | Baum | Woher | Wer stellt ihn auf |
 |---|---|---|---|
 | Grahams Brunnen, Hauptplatz | Weißtanne, rund 30 m | Bergwald am Talrand | Feuerwehr |
-| Kathedrale, Vierung | Weißtanne, rund 12 m | Stadtwald | Feuerwehr mit der Dombauhütte |
+| Kathedrale, im Chor | Tanne, ca. 15 m | Stadtwald | Feuerwehr |
 | Rathaus, Ratssaal | Weißtanne, rund 8 m | Stadtwald | Bauhof |
 | Bahnhofsplatz | Weißtanne, rund 18 m | Stadtwald | Bauhof |
 | Klostervorplatz | Weißtanne, rund 15 m | Stadtwald | Bauhof mit den Mönchen |
@@ -344,12 +344,30 @@ An allen Adventswochenenden fährt der Weihnachtszug mit der Dampflok 24 001 vom
 | Litumaraplatz | Weißtanne, rund 10 m | Stadtwald | Bauhof |
 | Dónalsplatz, Unterstadt | Fichte | Wäldchen der Bauern | die Nachbarn |
 
-Die Bäume kommen Ende November nach dem Fällen im Stadtwald in die Stadt. Alle tragen warmweiße Lichter, der Schmuck ist an jedem Ort anders: im Brunnen Sterne aus Stroh und Messing, in der Kathedrale Strohsterne und weiße Kerzen, die nur zur Mette brennen, sonst elektrische; im Ratssaal Glaskugeln von Faber, jedes Jahr eine neue mit dem Jahr und dem Namen der Bürgermeisterin oder des Bürgermeisters; am Bahnhof rote Schleifen; am Kloster Äpfel und Strohsterne. Die Bäume der Märkte schmücken die Betreiber.
+Die Bäume kommen Ende November nach dem Fällen im Stadtwald in die Stadt. Alle tragen warmweiße Lichter, der Schmuck ist an jedem Ort anders: im Brunnen Sterne aus Stroh und Messing, in der Kathedrale der reichste Schmuck der Stadt mit dem vergoldeten Stern, rund 3.000 Lichtern und 2.000 Kugeln (GF ST-07); im Ratssaal Glaskugeln von Faber, jedes Jahr eine neue mit dem Jahr und dem Namen der Bürgermeisterin oder des Bürgermeisters; am Bahnhof rote Schleifen; am Kloster Äpfel und Strohsterne. Die Bäume der Märkte schmücken die Betreiber.
 
 **Die Bäume in den Häusern.** Die meisten Christbäume im Tal kommen vom **Lindberg-Hof**, rund 7.000 im Jahr; man kauft sie am Hof oder schlägt sie an den Adventswochenenden selbst. Viele Familien stellen den Baum erst am Heiligabend auf und schmücken ihn am Vormittag, manche schon am dritten Advent, in der Fischerwiek oft schon ab Lucia. Echte Kerzen brennen am Baum nur noch in wenigen alten Häusern, und dann nur, wenn jemand dabei ist.
 
 **Schmuck aus dem Tal.** Fast aller Schmuck, der in der Stadt hängt, ist im Tal gemacht: Glaskugeln von **Faber** aus der Isobelgasse, im Laden geblasen; Kerzen von **Aubert** aus der Zunftgasse; Strohsterne aus dem Stroh der Höfe, die die Kinder im November in den Grundschulen basteln; Holzfiguren und Sterne aus den Werkstätten der Gassen; Kränze aus Tannengrün aus dem Stadtwald und Ilex aus den Gärten, gebunden in den Gärtnerhöfen von Gartenfeld. Gekaufte Plastiksterne sieht man an öffentlichen Plätzen nicht.
 
-**Der Adventskranz.** In fast jedem Haus liegt einer auf dem Tisch, mit vier Kerzen, rot in der Stadt und weiß in vielen Häusern der Altstadt. In der Kathedrale hängt ein großer Kranz an Ketten über dem Altar. Am Samstag vor dem ersten Advent binden die Gärtnerhöfe Kränze am Proinsiasplatz, und wer will, bindet dort seinen eigenen.
+**Der Adventskranz.** In fast jedem Haus liegt einer auf dem Tisch, mit vier Kerzen, rot in der Stadt und weiß in vielen Häusern der Altstadt. In der Kathedrale hängt in der Vierung unter dem Lüster der Kuppel ein Kranz von ca. 6 m mit vier großen Kerzen (GF ST-07). Am Samstag vor dem ersten Advent binden die Gärtnerhöfe Kränze am Proinsiasplatz, und wer will, bindet dort seinen eigenen.
 
 **Nach dem Fest.** Am Samstag nach Dreikönig sammelt die Jugendfeuerwehr die Christbäume in der ganzen Stadt ein, gegen eine Spende für die Jugendkasse. Ein Teil geht als Futter an die Ziegen der Höfe, der Rest in den Häcksler des Bauhofs; die Hackschnitzel kommen auf die Wege im Kurpark und auf die Beete der Stadt.
+
+## 9 · Bräuche
+
+**Der Speicherbrauch.** Er geht auf den Kornspeicher von 540 zurück, den Litumara mit drei Schlüsseln baute und aus dem im Winter gemeinsam ausgeteilt wurde (Kap. 2). Im Advent sammeln die Kirchen und Vereine der Stadt für die, die wenig haben: Lebensmittel, warme Kleidung und Geld. In jeder Kirche und in der Bürgerhalle des Rathauses steht dafür eine Holzkiste mit drei Schlössern. Am Samstag vor Heiligabend öffnen drei Leute die Kisten gemeinsam, einer von der Stadt, einer aus den Kirchen und einer aus den Vereinen; verteilt wird über die Kirchengemeinden, ohne Namen.
+
+**Der Barbaratag, 4. Dezember.** In Candlewick brennt das Licht am Mundloch (Kap. 6). In der Stadt schneiden viele an diesem Tag Zweige vom Kirschbaum oder von der Forsythie und stellen sie ins Wasser; blühen sie an Heiligabend, heißt es, wird das Jahr gut.
+
+**Der Nikolaustag, 6. Dezember.** Am Abend davor stellen die Kinder ihre Stiefel vor die Tür. Am Tag selbst feiert die Kathedrale ihren Patron mit dem ganzen Hauptgeläut (Kap. 10), der Nikolauszug fährt mit dem Nikolaus an Bord nach Neelville, und die Malteser besuchen nachmittags das Krankenhaus und die Pflegeheime.
+
+**Das Luciafest, 13. Dezember.** In der Fischerwiek ziehen die Kinder der Grundschule mit Lichterkronen durch die Bunte Reihe zur alten Kirche (GF ST-28); danach gibt es im Gasthaus Zum Netz Safranbrötchen. Der Nordische Verein richtet es mit der Grundschule Fischerwiek und der Freien evangelischen Gemeinde aus.
+
+**Das Sonnenfeuer, 21. Dezember.** In der längsten Nacht brennt auf der Burg das Feuer, wie seit 539. Bei Einbruch der Dunkelheit steigt die Unterstadt mit Laternen den Burgweg hinauf, vorneweg die Pipe Band; der Burgweg ist für Autos gesperrt. Viele tragen ein Scheit mit hinauf, weil 539 das ganze Tal Holz heraufgetragen hat; das Holz für das Feuer selbst kommt aus der Durchforstung im Stadtwald. Der Burgherr **Alwyn von Eporedor** zündet das Feuer an, und unten läuten die Glocken der Kirche der Unterstadt. Es brennt bis zum Morgen und gilt seit dem Frieden von 858 auch als Friedensfeuer. In derselben Nacht hält die Ritterschaft vom Burghügel in der Kapelle Nachtwache und schlägt ihre neuen Ritter. Aus der Stadt sieht man das Feuer am besten vom Litumaraplatz.
+
+**Das Winterturnier.** Die Ritterschaft vom Burghügel richtet es in den ersten Wintertagen aus: am Wochenende nach dem 21. Dezember, wenn Heiligabend nicht dazwischen fällt, sonst zwischen den Jahren. Zum Auftakt schwören die Ritter auf der Burg den Landfrieden; dann folgen auf den Wiesen am Burghügel Lanzenstechen am Ring, Schwertkampf und Bogenschießen, in Rüstungen und Gewändern nach Quellen um 1290, und die Pipe Band spielt (Buch der kleinen Vereine).
+
+**Der Adventsball.** Amber Prescott gibt ihn am Samstag vor dem dritten Advent im Ballsaal des Kurhotels, für rund 300 Gäste; um die Karten bewirbt sich die halbe Stadt.
+
+**Das Lied der Säumer.** Jeden Abend um sechs spielt das Glockenspiel der Kathedrale Weihnachtslieder über den Hauptplatz, zum Schluss das Lied der Säumer, und die Leute bleiben auf dem Markt stehen, bis es verklungen ist.

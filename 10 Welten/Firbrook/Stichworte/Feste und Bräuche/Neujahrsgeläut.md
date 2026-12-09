@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "Neujahr, Mitternacht"
@@ -23,7 +22,7 @@ Neujahrsgeläut, ganzes Hauptgeläut
 - Die Kathedrale ist Bischofskirche und Kirche der ganzen Stadt: Ihre Glocken läuten zu Neujahr, zum Grundsteintag und in der Heiligen Nacht für alle, ihr Baum steht auf dem Hauptplatz, und der Kranz der Landfrauen hängt dort zum Erntedank.
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Glenn Heathcote]] · [[Mirren Hargreaves]] · [[Hauptplatz]]
+- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Glenn Heathcote]]
 
 ## Fundstellen
 - [[Terminregister]]

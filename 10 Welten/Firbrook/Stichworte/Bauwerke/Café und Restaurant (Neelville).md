@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["DV-05"]
 liegt_in: "[[Neelville]]"
@@ -30,7 +29,7 @@ Baujahr 1761 · alpenländisches Gasthaus, gemauertes Erdgeschoss und Blockbau-O
 - Zierrat: schmiedeeiserner Wirtshausausleger mit vergoldetem Schild über dem Eingang, Laternen aus Schmiedeeisen, geschnitzte Pfettenköpfe, Lärchenschindeln auf dem Dach.
 
 ## Verbunden mit
-- [[Neelville]] · [[Matugenaplatz]]
+- [[Neelville]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

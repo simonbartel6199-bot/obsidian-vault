@@ -1,6 +1,5 @@
 ---
 typ: hof
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Tal]]"]
@@ -24,7 +23,7 @@ Einzelhof im Nordnordosten, Getreidehof mit Steinmühle
 - Die Mühle des Munro-Hofs mahlt das Mehl für die Bäckereien der Stadt, und die Braugerste geht an das Brauhaus im Kloster und an das Passbier.
 
 ## Verbunden mit
-- [[Tal]] · [[Allan Munro]] · [[Imke Hinrichs]] · [[MacPherson-Hof]] · [[Boudreau-Hof]] · [[Lindberg-Hof]] · [[Lachie Munro]] · [[Fenella Munro]]
+- [[Tal]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

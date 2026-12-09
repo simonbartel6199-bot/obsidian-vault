@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00709
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00709"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sitzt morgens mit dem Laptop am Fenster, zählt nebenbei die Straßenbahnen und weiß, welcher Schüler zu spät ist
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Gunnar Boysen]] · [[Laurent Barbier]] · [[Sveinssonstraße]]
+- [[Fischerwiek]] · [[Gunnar Boysen]] · [[Laurent Barbier]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]

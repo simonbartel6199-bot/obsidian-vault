@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-07", "Kathedrale St. Nikolaus"]
 liegt_in: "[[Neustadt]]"
@@ -35,7 +34,7 @@ Baujahre 1248–1486, Kuppel 1618–1626, barocke Ausstattung 1715–1748 · au�
 - 1887 · Der Mädchenchor: Eirlys MacGillivray, Lehrerin an der Klosterschule, gründet den Mädchenchor des Doms, den ersten im Tal.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Bistum Allt a' Ghiuthais]] · [[Baumeister Lorcan]] · [[Bischof Aled]] · [[Bischof Camulogenos]] · [[Bischof Cormac]] · [[Catriona Basset]] · [[Cattavo]] · [[Céleste]] · [[Dombaumeister Maredudd]] · [[Dombaumeister Tomos]] · [[Eirlys MacGillivray]] · [[Fürstin Rhiannon]] · [[Glockengießer Madoc]] · [[Iantumara]] · [[Meister Gwilyn]] · [[Meister Peredur]] · [[Orgelbauer Ivor]] · [[Uxela]] · [[Vepotalos]] · [[Évrard]] · [[Hauptplatz]] · [[Neujahrsgeläut]] · [[Adventskonzerte]] · [[Heilige Nacht]] · [[Nikolausruf]] · [[Grundsteintag der Kathedrale]]
+- [[Neustadt]] · [[Bistum Allt a' Ghiuthais]] · [[Baumeister Lorcan]] · [[Bischof Aled]] · [[Bischof Camulogenos]] · [[Bischof Cormac]] · [[Catriona Basset]] · [[Cattavo]] · [[Céleste]] · [[Dombaumeister Maredudd]] · [[Dombaumeister Tomos]] · [[Eirlys MacGillivray]] · [[Fürstin Rhiannon]] · [[Glockengießer Madoc]] · [[Iantumara]] · [[Meister Gwilyn]] · [[Meister Peredur]] · [[Orgelbauer Ivor]] · [[Uxela]] · [[Vepotalos]] · [[Évrard]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]
@@ -53,6 +52,8 @@ Baujahre 1248–1486, Kuppel 1618–1626, barocke Ausstattung 1715–1748 · au�
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
   - [[Themenband_Kirchen_und_Glaube#2 · Das Bistum und die Kathedrale]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#8 · Lichter, Bäume und Schmuck]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#Die Bebauung]]
   - [[Viertelband_Altstadt#Die Kathedrale St. Nikolaus · das Bauwerk der Neustadt]]

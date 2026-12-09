@@ -142,7 +142,9 @@
 | Burgmuseum geschlossen | Heiligabend und erster Weihnachtstag | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
 | Adventsmarkt mit Erzeugnissen aus dem Tal: Lebensmittel und Handwerk | Adventswochenenden, Sa und So 11–20 Uhr | Festwiese, Kirchacker | Höfe von Kirchacker und der Unterstadt | Viertelband Kirchacker 12 |
 | Adventszirkus | Adventswochenenden, mit dem Adventsmarkt | Festwiese, Kirchacker | Zirkus von außerhalb | Viertelband Kirchacker 12 |
-| Adventsball im Kurhotel | Advent *(Tag offen)* | Kurhotel, großer Saal | Kurhotel | Viertelband Klosterbrunn 9 |
+| Adventsball im Kurhotel | Samstag vor dem 3. Advent | Kurhotel, großer Saal | Kurhotel | Viertelband Klosterbrunn 9 |
+| Speicherkisten öffnen: Sammlung des Speicherbrauchs | Samstag vor Heiligabend | Kirchen und Rathaus | Stadt, Kirchen und Vereine | TB WuA 9 |
+| Barbarazweige schneiden | 4. Dezember | Häuser der Stadt | — | TB WuA 9 |
 | Quellbock angestochen | Christnacht; ab dem Morgen danach im Klosterladen | Kloster | Abtei St. Johannes | Viertelband Klosterbrunn 7, 9 |
 | Weihnachtsmarkt im Fahrerlager, Abnahmehalle als Markthalle | im Advent täglich 12–21 Uhr, Fr und Sa bis 22 Uhr | Rennstrecke | Glenhaven Ring GmbH | BWB Rennstrecke |
 | Markt am Bahnhof, rund 15 Buden | im Advent täglich 7–21 Uhr | Schmuckplatz vor dem Bahnhof | Stadt, Amt 80 | VB Gartenfeld, TB WuA 5 |
@@ -163,9 +165,9 @@
 | Sanitätsdienst auf dem Weihnachtsmarkt | während des Weihnachtsmarkts zu den Öffnungszeiten | Unfallhilfsstelle am Markt | Malteser | OB RD 9, 11 |
 | Luciafest in der Fischerwiek: Kinder der Grundschule Fischerwiek mit Lichterkronen durch die Bunte Reihe zur alten Kirche (ST-28), danach Safranbrötchen im Gasthaus Zum Netz | 13. Dezember | Fischerwiek, Bunte Reihe, Steinarplatz | Norden-Verein Wiek mit der Grundschule Fischerwiek und der Freien evangelischen Gemeinde | Viertelband Fischerwiek 12, Buch der kleinen Vereine |
 | Adventssingen der Grundschule Klosterbrunn auf den Stationen | Advent *(Tag offen)* | Krankenhaus | Grundschule Klosterbrunn | Viertelband Klosterbrunn 12 |
-| Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hinauf, beim Entzünden läuten die Glocken der Kirche | längste Nacht, 21. Dezember, abends | Unterstadt, Burgweg und Burg | Stadt, mit der Stiftung der Burgherren und der Kirche | Viertelband Unterstadt 12 |
+| Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hinauf, der Burgherr entzündet das Feuer, dabei läuten die Glocken der Kirche | längste Nacht, 21. Dezember, abends | Unterstadt, Burgweg und Burg | Stadt, mit der Stiftung der Burgherren und der Kirche | Viertelband Unterstadt 12 |
 | Weihnachtsbaum am Dónalsplatz aus dem Wäldchen der Bauern | Advent *(Tag offen)* | Unterstadt, Dónalsplatz | Bauern und Nachbarn der Unterstadt | Viertelband Unterstadt 12 |
-| Winterturnier der Ritter, seit 1290 | in den ersten Wintertagen *(Tag offen)* | Unterstadt, Wiesen am Burghügel | Ritterschaft vom Burghügel | Geschichtsbuch 8, Viertelband Unterstadt 12, Buch der kleinen Vereine |
+| Winterturnier der Ritter, seit 1290 | Wochenende nach dem 21. Dezember, fällt Heiligabend dazwischen, zwischen den Jahren | Unterstadt, Wiesen am Burghügel | Ritterschaft vom Burghügel | Geschichtsbuch 8, Viertelband Unterstadt 12, Buch der kleinen Vereine |
 | Mettenschicht im Stollen: Andacht an der Stelle des Wassereinbruchs von 1897, elf Grubenlampen, die Namen werden gelesen | dritter Adventssonntag, der Tag des Unglücks von 1897 | Candlewick, Stollen des alten Bergwerks | Grubenverein, Kirche Candlewick | Geschichtsbuch 14, Ortsband Candlewick 2 |
 | Lichterzug mit Grubenlampen über den Bergwerksweg zum Mundloch | am Abend der Mettenschicht | Candlewick, Main Street – Mundloch | Grubenverein, Dorfschule | GF BS-01, Ortsband Candlewick 2 |
 | Laterne auf dem Steg des Hotels | erster Advent bis Dreikönig | Candlewick, Hotel | Hotel | Buch der Menschen der Dörfer (Candlewick) |

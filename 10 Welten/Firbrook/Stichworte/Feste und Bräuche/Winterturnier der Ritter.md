@@ -1,9 +1,8 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Winterturnier"]
-wann: "in den ersten Wintertagen *(Tag offen)*"
+wann: "Wochenende nach dem 21. Dezember, fällt Heiligabend dazwischen, zwischen den Jahren"
 quelle: ["Terminregister"]
 tags: [firbrook, stichwort, brauch, entwurf]
 ---
@@ -15,7 +14,7 @@ tags: [firbrook, stichwort, brauch, entwurf]
 Winterturnier der Ritter, seit 1290
 
 ## Stichworte
-- Rahmen: in den ersten Wintertagen *(Tag offen)*
+- Rahmen: Wochenende nach dem 21. Dezember, fällt Heiligabend dazwischen, zwischen den Jahren
 - Ort: Unterstadt, Wiesen am Burghügel
 - Ausrichter: Ritterschaft vom Burghügel
 - Zum Winterturnier stehen die Pferde der Ritter in den Boxen; auf dem Dachboden hinter der Aufzugsgaube liegt die Rüstkammer des Ordens.
@@ -47,6 +46,8 @@ Winterturnier der Ritter, seit 1290
   - [[Stadtbuch#1049 · Die Normannen]]
 - [[Themenband_Kultur_und_Medien]]
   - [[Themenband_Kultur_und_Medien#8 · Die übrigen kleinen Vereine der Kultur]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#Die Treffpunkte]]
   - [[Viertelband_Nord#Im Advent]]

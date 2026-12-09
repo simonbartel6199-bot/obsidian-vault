@@ -1,6 +1,5 @@
 ---
 typ: ereignis
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "1290"
@@ -23,7 +22,7 @@ Der Landfrieden: Der Fürst lässt Kelten und Normannen einen Frieden beschwöre
 - Der Landfrieden hält, mit Unterbrechungen, und das Turnier wird zum größten Fest des Tals.
 
 ## Verbunden mit
-- Epoche: [[Die Ritterfehden (Epoche)]] · [[Winterturnier der Ritter]]
+- Epoche: [[Die Ritterfehden (Epoche)]]
 - Personen: [[Eporedorix]] · [[Fürst Nertomaros]] · [[Néel]]
 
 ## Fundstellen
@@ -50,5 +49,7 @@ Der Landfrieden: Der Fürst lässt Kelten und Normannen einen Frieden beschwöre
   - [[Stadtbuch#Was die Stadt über ihre Geschichte weiß]]
 - [[Terminregister]]
   - [[Terminregister#Winter]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
 - [[Viertelband_Ost]]
   - [[Viertelband_Ost#Die Straßen]]

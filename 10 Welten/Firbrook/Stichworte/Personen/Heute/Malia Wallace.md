@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01206
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01206"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Försterin im Nationalpark; mit Rüde Tam
 
 ## Verbunden mit
-- [[Bergwacht]] · [[Nationalpark]]
+- [[Bergwacht]]
 
 ## Fundstellen
 - [[Organisationsband_Bergwacht#Benannte Personen]]

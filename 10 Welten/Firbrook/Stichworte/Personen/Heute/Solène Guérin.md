@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00857
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00857"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wohnt in einem Zimmer über dem Hofladen
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Fiete Ahlers]] · [[Lorenz Wiegand]] · [[Käsepreis]]
+- [[Unterstadt]] · [[Fiete Ahlers]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

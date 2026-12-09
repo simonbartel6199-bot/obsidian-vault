@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01227
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01227"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Véronique Boyd (52)
 
 ## Verbunden mit
-- [[Véronique Boyd]]
+- 
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

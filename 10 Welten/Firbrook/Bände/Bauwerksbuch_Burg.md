@@ -2355,7 +2355,7 @@ Im Marstall stehen **zwei** lebende Pferde, Noriker, der Wallach **Bran** und di
 - **1927 · Stiftung und Museum:** Kastellan Gordon MacQuarrie bringt die Familie dazu, die Stiftung der Burgherren zu gründen, und richtet das Museum ein. Später zieht die Jugendherberge in den Zwinger.
   *Was das bedeutet:* Seitdem sind die Räume eingerichtet, wie sie genutzt wurden, und die Burg ist offen.
 - **2024–2025:** Die Jugendherberge wird innen saniert.
-- **Heute:** Burgherr ist Alwyn von Eporedor (*1962), Vorsitzender der Stiftung, mit seiner Frau Gwyneth (*1965), die die Geschäfte der Stiftung führt. Ihre Tochter Bethan (*1992) soll die Burg einmal übernehmen und lebt wieder in der Burgvogtei; ihr Sohn Ieuan (*1996) lebt in der Stadt.
+- **Heute:** Burgherr ist Alwyn von Eporedor (*1962), Vorsitzender der Stiftung, der in der längsten Nacht das Sonnenfeuer entzündet, mit seiner Frau Gwyneth (*1965), die die Geschäfte der Stiftung führt. Ihre Tochter Bethan (*1992) soll die Burg einmal übernehmen und lebt wieder in der Burgvogtei; ihr Sohn Ieuan (*1996) lebt in der Stadt.
 
 ---
 

@@ -1,6 +1,5 @@
 ---
 typ: straße
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Unterstadt]]"]
@@ -20,7 +19,7 @@ vom Fuß des Hügels in einem weiten Bogen durch das Torhaus bis zum Zwingertor
 - Name nach: bleibt
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Burg (Unterstadt)]] · [[Gedenken an die Sieben von 1848]] · [[Laternenführung auf der Burg]]
+- [[Unterstadt]] · [[Burg (Unterstadt)]]
 
 ## Fundstellen
 - [[Viertelband_Nord]]
@@ -67,5 +66,6 @@ vom Fuß des Hügels in einem weiten Bogen durch das Torhaus bis zum Zwingertor
   - [[Themenband_Land_Alm_und_Forstwirtschaft#2 · Die Höfe der Stadt]]
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]
+  - [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#5 · Unterstadt]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01359
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01359"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Großmutter von Ivar Brun; macht aus der Ziegenmilch Frischkäse für die Familie und erzählt den Kita-Kindern, wenn sie auf den Hof kommen, die Geschichte vom Raben
 
 ## Verbunden mit
-- [[Neelville]] · [[Ivar Brun]]
+- [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

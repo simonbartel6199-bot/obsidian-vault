@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-28"]
 liegt_in: "[[Fischerwiek]]"
@@ -31,7 +30,7 @@ Baujahre um 1170 · weiß gekalkte Landkirche mit Treppengiebeln, passend zu den
 - Kirchhof: ringsum eine niedrige, weiß gekalkte Mauer mit Ziegelabdeckung und zwei Pforten, innen eine Reihe Linden.
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Ulf Breitschulter]] · [[Steinarplatz]] · [[Firwater]]
+- [[Fischerwiek]] · [[Ulf Breitschulter]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]
@@ -46,6 +45,8 @@ Baujahre um 1170 · weiß gekalkte Landkirche mit Treppengiebeln, passend zu den
   - [[Themenband_Kirchen_und_Glaube#7 · Friedhöfe und Kirchhöfe]]
 - [[Themenband_Kitas]]
   - [[Themenband_Kitas#4 · Die kirchlichen Kitas]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
 - [[Viertelband_West]]
   - [[Viertelband_West#Um 1170 · Die Kirche der Fischer]]
   - [[Viertelband_West#3 · Straßen und Bebauung]]

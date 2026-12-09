@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00844
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00844"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Angelt am Biberweiher und bringt den Fang manchmal direkt in die Küche
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Iain Doucet]] · [[Biberweiher]]
+- [[Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hintergassen]]

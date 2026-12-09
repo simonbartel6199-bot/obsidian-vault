@@ -1,6 +1,5 @@
 ---
 typ: hof
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Tal]]"]
@@ -24,7 +23,7 @@ Einzelhof im Südwesten jenseits der Firwater, Weidehof
 - Der MacPherson-Hof.
 
 ## Verbunden mit
-- [[Tal]] · [[Firwater]] · [[Alison MacPherson]] · [[Finlay Grant]] · [[Munro-Hof]] · [[Marga Rine]]
+- [[Tal]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

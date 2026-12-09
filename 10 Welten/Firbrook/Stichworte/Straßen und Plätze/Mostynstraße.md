@@ -1,6 +1,5 @@
 ---
 typ: straße
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Unterstadt]]"]
@@ -20,7 +19,7 @@ die Straße an der Polizeiinspektion
 - Name nach: Clermont Mostyn, dem ersten Kommandanten der Stadtwache
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Clermont Mostyn]] · [[Polizeiinspektion]]
+- [[Unterstadt]] · [[Clermont Mostyn]]
 
 ## Fundstellen
 - [[Viertelband_Nord]]

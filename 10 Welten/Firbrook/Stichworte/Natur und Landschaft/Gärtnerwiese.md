@@ -1,6 +1,5 @@
 ---
 typ: wiese
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Lèana nan Gàirnealairean"]
 liegt_in: ["[[Tal]]", "[[Gartenfeld]]"]
@@ -22,7 +21,7 @@ Wiese am Wohngebiet der Gärtner · Gartenfeld
 - Benannte Wiesen: Kranichwiese, Krokuswiese, Sonnwendwiese, Hirtenwiese, Säumerwiese, Bleichwiese und Gärtnerwiese (Ortsnamenregister, Abschnitt 8).
 
 ## Verbunden mit
-- [[Tal]] · [[Gartenfeld]] · [[Kranichwiese]] · [[Krokuswiese]] · [[Sonnwendwiese]] · [[Hirtenwiese]] · [[Säumerwiese]] · [[Bleichwiese]]
+- [[Tal]] · [[Gartenfeld]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

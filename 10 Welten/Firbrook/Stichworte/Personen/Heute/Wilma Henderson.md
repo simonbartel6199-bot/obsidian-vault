@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00939
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00939"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Korrigiert noch immer die Rechtschreibung auf den Tafeln der Läden, mit Kreide und ohne zu fragen
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Ayla Strachan]] · [[Ilona Hammond]] · [[Laurent Barbier]] · [[Ole Andersen]] · [[Sveinssonstraße]]
+- [[Fischerwiek]] · [[Ayla Strachan]] · [[Ilona Hammond]] · [[Laurent Barbier]] · [[Ole Andersen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]

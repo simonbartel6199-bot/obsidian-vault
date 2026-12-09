@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00927
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00927"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - leitet die Verwaltung (Buch der Menschen Firbrook)
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Polizeiinspektion]] · [[Ailsa Kowalczyk]] · [[Stéphane Morel]] · [[Werner G. Fahr]] · [[Ategnatastraße]]
+- [[Unterstadt]] · [[Polizeiinspektion]] · [[Ailsa Kowalczyk]] · [[Stéphane Morel]] · [[Werner G. Fahr]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

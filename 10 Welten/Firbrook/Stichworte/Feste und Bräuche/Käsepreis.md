@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Buch_der_Menschen_Doerfer", "Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine"]
@@ -26,7 +25,7 @@ Auf dem Markt der Stadt ist es Brauch, im Herbst den besten Käse des Tals zu k�
 - Noémie Gillis (41), Schäferin und Käserin — melkt Schafe und macht daraus einen weichen Käse, der seit zwei Jahren beim Käsepreis antritt und dort schon zweimal Dritter wurde.
 
 ## Verbunden mit
-- [[Die Käsefehde (1219)]] · [[Neelville]] · [[Solène Guérin]] · [[Noémie Gillis]] · [[Marit Ek]] · [[Monument der Totenmatten (Kirchacker)]] · [[Ole Ek]] · [[Franz Ohse]] · [[Vorland]] · [[Totenmatten (Tal)]]
+- [[Die Käsefehde (1219)]] · [[Neelville]] · [[Solène Guérin]] · [[Noémie Gillis]] · [[Marit Ek]]
 
 ## Fundstellen
 - [[Terminregister]]

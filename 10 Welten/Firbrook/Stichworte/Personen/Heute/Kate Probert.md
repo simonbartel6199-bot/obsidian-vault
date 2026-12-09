@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01145
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01145"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Läuft im Winter mit Stirnlampe über die Loipe am Ulfsring, bevor die Frühschicht beginnt
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Ailsa Kowalczyk]] · [[Ulfsring]]
+- [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Die fünf Dienstgruppen]]
