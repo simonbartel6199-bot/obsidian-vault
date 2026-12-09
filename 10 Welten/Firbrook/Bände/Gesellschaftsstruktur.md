@@ -6,7 +6,7 @@
 
 **Dieser Band führt die Sozialstruktur.** Zahlen, Altersaufbau, Haushalte, Eigentum und Mieten stehen hier und nur hier; Stadtbuch und Viertelbände verweisen darauf.
 
-**Stand:** Kapitel 1 entsteht jetzt, damit das Buch der Menschen seine Altersmediane hat. Kapitel 3 folgt, wenn die Bände mit eigenen Beschäftigtenzahlen stehen *(offen)*.
+**Stand:** Kapitel 1 entsteht jetzt, damit das Buch der Menschen seine Altersmediane hat. Kapitel 3 steht als Entwurf.
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes, für Neues.
 
@@ -155,7 +155,48 @@ In allen drei Dörfern liegt der Median über dem der Stadt, aus verschiedenen G
 - **Die Alten bleiben im Viertel.** In Kirchacker und Klosterbrunn liegen die Pflegeheime mitten im Ort; in Unterstadt und Kirchacker wohnen drei Generationen auf den Höfen.
 
 
-## 3 · Wovon man lebt *(offen, bis die Bände mit eigenen Beschäftigtenzahlen stehen)*
+## 3 · Wovon man lebt *(Entwurf)*
+
+**Die größten Arbeitgeber.** Gezählt sind die Beschäftigten aus den Organisations- und Themenbänden; Auszubildende, Ehrenamtliche und Saisonkräfte stehen nicht darin.
+
+| Arbeitgeber | Beschäftigte | Fundstelle |
+|---|---|---|
+| Krankenhaus | rund 650 | Themenband Gesundheitsversorgung |
+| Stadtverwaltung, Kernverwaltung | 344 | Organisationsband Stadtverwaltung |
+| Verkehrsbetriebe mit Bergbahnen | rund 327 | Themenband Nahverkehr |
+| Agatha-MacCorquodale-Schulen | rund 300 | Themenband Bildung |
+| Kitas des Tals | rund 250 | Themenband Kitas |
+| Stadtwerke | 223 | Organisationsband Stadtwerke |
+| Bau Duffy | rund 150 | Themenband Wirtschaft und Handel |
+| Glenhaven Ring GmbH mit Hotel Le Phare | rund 140 | Organisationsband Rennstrecke |
+| zwei Pflegeheime | rund 135 | Themenband Gesundheitsversorgung |
+| Kur: Kurhotel, Kurhaus, Badehaus, Trinkhalle | rund 120 | Themenband Wirtschaft und Handel |
+| Polizeiinspektion | rund 110 | Organisationsband Polizei |
+| Rettungsdienst | rund 95 | Organisationsband Rettungsdienst |
+| Grand Hôtel de la Gare | rund 90 | Gebäudeführer |
+| Christbaumschmuck-Manufaktur Halvorsen | rund 60 | Themenband Wirtschaft und Handel |
+| Medizinisches Versorgungszentrum | rund 55 | Themenband Gesundheitsversorgung |
+| **zusammen** | **rund 3.050** | rund 18 % der 16.900 Arbeitsplätze |
+
+Alles andere ist kleinteilig: rund 13.850 Arbeitsplätze in Betrieben mit zwei bis vierzig Leuten, in Läden, Werkstätten, Gasthäusern, Praxen und auf den Höfen.
+
+**Verteilung nach Bereichen.**
+
+| Bereich | Arbeitsplätze | Anteil | woraus |
+|---|---|---|---|
+| Handel, Handwerk, Manufakturen, Dienstleistungen | rund 7.070 | 42 % | Läden und Werkstätten der Viertel und Dörfer (Themenband Wirtschaft und Handel), Rest der Summe |
+| Gastgewerbe und Tourismus | rund 2.800 | 17 % | „rund jeder sechste Arbeitsplatz hängt an den Gästen“ (Themenband Wirtschaft und Handel 1) |
+| Bau und Gewerbegebiet | rund 2.500 | 15 % | Gewerbegebiet an der Isabeaustraße (Themenband Wirtschaft und Handel 8) |
+| Gesundheit und Pflege | rund 1.900 | 11 % | Krankenhaus, Pflegeheime, Versorgungszentrum, Praxen (20 je 1.000 Einwohner), ambulante Pflege |
+| Bildung und Kinderbetreuung | rund 800 | 5 % | Schulzentrum, Grundschulen der Viertel (rund 100, aus den Schülerzahlen gerechnet), Kitas, Musikschule, Volkshochschule, Isla-Hochschule |
+| Verwaltung und Sicherheit | rund 600 | 4 % | Stadtverwaltung, Polizei, Rettungsdienst, Behörden des Landes im Tal |
+| Versorgung und Verkehr | rund 550 | 3 % | Stadtwerke, Verkehrsbetriebe |
+| Sport und Rennstrecke | rund 290 | 2 % | Glenhaven Ring GmbH, Geschäftsstellen der Profivereine |
+| Land-, Alm- und Forstwirtschaft | rund 245 | 1 % | Themenband Land-, Alm- und Forstwirtschaft 14 |
+| Medien und Kultur | rund 145 | 1 % | Herald, Woche, Antenne, Kanal 9, Lichtspielhaus, Museen, Bibliothek |
+| **zusammen** | **rund 16.900** | **100 %** | |
+
+**Was daraus folgt.** Kein Arbeitgeber trägt die Stadt allein; der größte, das Krankenhaus, hat weniger als jeden zwanzigsten Arbeitsplatz. Die öffentliche Hand mit Krankenhaus, Verwaltung, Schulen, Kitas, Stadtwerken und Verkehrsbetrieben ist zusammen der breiteste Pfeiler und hält auch in schlechten Wintern. Am meisten hängt an den Gästen: Ein verregneter Advent oder ein schneearmer Winter trifft Gasthäuser, Läden und Handwerk gemeinsam, und weil viele Familien ein zweites Standbein haben, fängt das Tal es meist selbst auf. Rund 2.600 pendeln aus dem Tal hinaus, rund 700 herein; wer bleibt, findet fast in jedem Beruf Arbeit, nur nicht in der Industrie.
 
 ## 4 · Herkunft und Zugehörigkeit
 

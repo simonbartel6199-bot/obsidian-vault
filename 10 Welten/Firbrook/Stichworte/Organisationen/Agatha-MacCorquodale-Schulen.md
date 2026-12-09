@@ -82,6 +82,7 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
   - [[Buch_der_kleinen_Vereine#Schachclub Firbrook]]
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#Einwohner nach Teilgebieten]]
+  - [[Gesellschaftsstruktur#3 · Wovon man lebt]]
   - [[Gesellschaftsstruktur#Was junge Familien hält]]
 - [[Ligenband]]
   - [[Ligenband#B · Handball (NHL)]]

@@ -60,6 +60,8 @@ Betreibt die Rennstrecke mit Strecke, Veranstaltungen, Hotel und Restaurant im C
   - [[Buch_der_kleinen_Vereine#Automobilclub Salzpass]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-44 · Rennstrecke mit ihren Bauten · G]]
+- [[Gesellschaftsstruktur]]
+  - [[Gesellschaftsstruktur#3 · Wovon man lebt]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]
 - [[Organisationsband_Rettungsdienst]]
