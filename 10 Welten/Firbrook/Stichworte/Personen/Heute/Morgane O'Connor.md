@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01104
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01104"]
@@ -26,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Eoghan Friedrich (35)
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Nele Vasseur]] · [[Cordelia Johansson]] · [[Eoghan Friedrich]]
+- 
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

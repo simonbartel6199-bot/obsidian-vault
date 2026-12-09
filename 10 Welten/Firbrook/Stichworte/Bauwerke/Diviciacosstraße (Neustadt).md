@@ -1,8 +1,7 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
-aliases: ["ST-04"]
+aliases: ["ST-04", "Diviciacosstraße"]
 liegt_in: "[[Neustadt]]"
 nummer: ST-04
 stufe: E (Ensemble)
@@ -32,7 +31,7 @@ Baujahre 1886–1902 · neoflämische Renaissance · Neustadt, Diviciacosstraße
 - Zum Hauptplatz hin: vier Geschosse; die Eckhäuser am Platz gehören zu ST-02.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Prosper Mauduit]] · [[Die Häuser am Hauptplatz (Neustadt)]] · [[Diviciacosstraße]] · [[Hauptplatz]]
+- [[Neustadt]] · [[Prosper Mauduit]] · [[Die Häuser am Hauptplatz (Neustadt)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

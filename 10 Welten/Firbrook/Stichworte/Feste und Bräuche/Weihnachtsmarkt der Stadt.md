@@ -1,6 +1,5 @@
 ---
 typ: fest
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Weihnachtsmarkt"]
 wann: "Samstag vor dem ersten Advent bis Heiligabend 14 Uhr; Eröffnung um 17 Uhr mit dem Einschalten der Lichter; Mo–Do 11–21, Fr–Sa 11–22, So 11–20, Heiligabend 10–14 Uhr; während des Weihnachtsmarkts zu den Öffnungszeiten"

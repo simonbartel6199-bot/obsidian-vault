@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00800
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00800"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat Harris Oldroyd erklärt, dass man über den Bannasteig nicht rennt, sondern geht, und ist dann selbst gerannt
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Jayden Birch]] · [[Ategnatastraße]] · [[Kurpark-Lauf]] · [[Harris Oldroyd]]
+- [[Klosterbrunn]] · [[Jayden Birch]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

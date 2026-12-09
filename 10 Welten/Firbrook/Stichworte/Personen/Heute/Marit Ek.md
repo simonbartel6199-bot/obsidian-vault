@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00675
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00675"]
@@ -25,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - an zwei der fünf Bauernhöfe (GF DV-01)
 
 ## Verbunden mit
-- [[Neelville]] · [[Käsepreis]] · [[Warmes Land]] · [[Weihnachtsmarkt der Stadt]]
+- [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

@@ -1,6 +1,5 @@
 ---
 typ: gewässer
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Lochan Gorm"]
 liegt_in: ["[[Gebirge]]"]
@@ -22,7 +21,7 @@ Bergsee, ca. 0,3 km² · im Hochgebirge nordwestlich des Kessels, ca. 1.900 m
 - Blauer Karsee: im Hochgebirge nordwestlich des Kessels, im Nationalpark; ca. 0,3 km², Spiegel bei 1.900 m.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Whiterush]] · [[Kranichsee]] · [[Firwater]] · [[Nationalpark]]
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

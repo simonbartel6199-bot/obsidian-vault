@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01156
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01156"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sammelt alte Ansichtskarten der Altstadt und hat sie im Flur der Wache aufgehängt
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Neustadt]] · [[Hauptplatz]] · [[Speicherufer]] · [[Mühlkanal]]
+- [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Bezirksdienst]]

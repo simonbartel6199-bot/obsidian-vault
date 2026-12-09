@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01357
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01357"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sohn von Aideen und Torin Lambert; hat ein eigenes Pony und darf beim Almauftrieb vorne neben dem Leitpferd laufen
 
 ## Verbunden mit
-- [[Neelville]] · [[Torin Lambert]] · [[Almauftrieb]]
+- [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

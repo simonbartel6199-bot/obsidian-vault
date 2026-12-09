@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00474
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00474"]
@@ -26,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Führt die Dienstwünsche aller Kräfte zusätzlich in einem karierten Heft, weil sie dem Dienstplanprogramm nicht ganz traut
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Rettungsdienst der Stadt]] · [[Mühlkanal]]
+- [[Klosterbrunn]] · [[Rettungsdienst der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Rettungsdienst#Aufstellung]]

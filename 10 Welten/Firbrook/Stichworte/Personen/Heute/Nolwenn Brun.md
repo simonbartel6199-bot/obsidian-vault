@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01358
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01358"]
@@ -25,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hält den Hof im Sommer allein, wenn Ivar auf der Alm ist
 
 ## Verbunden mit
-- [[Neelville]] · [[Ivar Brun]] · [[Mireille Vidal]] · [[Burgfest in Caisteal Nèill]]
+- [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

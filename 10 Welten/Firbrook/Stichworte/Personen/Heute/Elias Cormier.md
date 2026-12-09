@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00372
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00372"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - lang, schmal, Zahnspange; findet es furchtbar, dass seine Mutter die Wehr leitet, und ist trotzdem immer als Erster da
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Ivy Cormier]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#6 · Jugendfeuerwehr]]

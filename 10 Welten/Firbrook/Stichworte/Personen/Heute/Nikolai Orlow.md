@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00738
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00738"]
@@ -25,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fragt bei jedem Fahrzeug zuerst nach dem Motor
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Linus Haddad]] · [[Kirchacker]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

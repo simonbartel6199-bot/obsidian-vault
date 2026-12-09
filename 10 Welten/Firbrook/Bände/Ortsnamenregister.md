@@ -102,6 +102,10 @@ Einzelhöfe tragen den Namen der Familie, die sie bewirtschaftet, höchstens dre
 | **Munro-Hof** | Einzelhof im Nordnordosten, Getreidehof mit Steinmühle | SB, Umland |
 | **Boudreau-Hof** | Einzelhof im Norden, Kartoffelhof | SB, Umland |
 | **Lindberg-Hof** | Einzelhof im Südsüdwesten, Christbaumhof | SB, Umland |
+| **MacPherson-Hofweg** | Feldweg 4 m zum MacPherson-Hof, ca. 1,8 km | SB, Umland |
+| **Munro-Hofweg** | Feldweg 4 m zum Munro-Hof, ca. 0,5 km | SB, Umland |
+| **Boudreau-Hofweg** | Feldweg 4 m zum Boudreau-Hof, ca. 2,5 km bis zur Ategnatastraße | SB, Umland |
+| **Lindberg-Hofweg** | Feldweg 4 m zum Lindberg-Hof, ca. 1,7 km | SB, Umland |
 
 ## 6 · Hütten
 

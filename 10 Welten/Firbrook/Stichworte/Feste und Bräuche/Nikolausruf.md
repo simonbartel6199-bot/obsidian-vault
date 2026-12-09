@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Glockenspiel der Kathedrale"]
 wann: "zur vollen Stunde; 12 Uhr; im Advent jeden Abend um 18 Uhr, etwa 15 Minuten"

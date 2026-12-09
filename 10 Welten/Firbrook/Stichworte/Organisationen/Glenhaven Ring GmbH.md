@@ -1,6 +1,5 @@
 ---
 typ: organisation
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Glenhaven Ring", "Circuit Isabeau Fitz-Néel", "Glenhaven Ring – Circuit Isabeau Fitz-Néel"]
 art: Betrieb

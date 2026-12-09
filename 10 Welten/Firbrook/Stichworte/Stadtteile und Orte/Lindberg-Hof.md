@@ -1,6 +1,5 @@
 ---
 typ: hof
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Tal]]"]
@@ -18,13 +17,13 @@ Einzelhof im Südsüdwesten, Christbaumhof
 - Art: Einzelhof im Südsüdwesten, Christbaumhof
 - Tannenhonig, Bienenwachskerzen, im Advent Christbäume · Antke Lindberg (49)
 - Lässt jedem Gast am Abreisetag ein Glas Tannenhonig vom Lindberg-Hof auf das Bett stellen.
+- Jeder Hof erreicht über einen eigenen Feldweg (4 m) die nächste Straße außerhalb der Stadt: Südwest ca. 1,8 km (MacPherson-Hofweg), Nordnordost ca. 0,5 km (Munro-Hofweg), Nord ca. 2,5 km bis zur Ategnatastraße (Boudreau-Hofweg), Südsüdwest ca. 1,7 km (Lindberg-Hofweg).
 - Getreide baut nur der Munro-Hof an, Kartoffeln der Boudreau-Hof, Christbäume der Lindberg-Hof.
 - Die Christbäume vom Lindberg-Hof stehen im Advent in der halben Stadt, der Tannenhonig auf den Betten der Lodges in Glenhaven.
 - Ab Ende November wird auf dem Lindberg-Hof geschlagen, und an den Adventswochenenden kommen die Familien zum Selberschlagen.
-- Der Lindberg-Hof zieht seine Bäume selbst: Das Saatgut sammelt Antke Lindberg von alten Weißtannen am Hof, in einer kleinen Baumschule hinter dem Haus stehen die Sämlinge drei bis vier Jahre, dann kommen sie auf die Kultur und brauchen bis zum Schlagen noch acht bis zehn Jahre.
 
 ## Verbunden mit
-- [[Tal]] · [[Antke Lindberg]] · [[Munro-Hof]] · [[Boudreau-Hof]] · [[Glenhaven]]
+- [[Tal]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -33,6 +32,8 @@ Einzelhof im Südsüdwesten, Christbaumhof
   - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]
 - [[Buch_der_Menschen_Doerfer]]
   - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
+- [[Stadtband]]
+  - [[Stadtband#Umland]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Höfe]]
 - [[Terminregister]]

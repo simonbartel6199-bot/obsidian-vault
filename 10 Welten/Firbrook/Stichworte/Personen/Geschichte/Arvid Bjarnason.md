@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00021
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00021"]
@@ -24,7 +23,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - In den 1920ern kamen Arvid Bjarnason und die Familien vom Hang über dem Vorland mit ihren Holzhäusern, später die Feuerwehrleute, die nahe der Hauptwache wohnen wollten, und die Leute aus Pflegeheim und Versorgungszentrum.
 
 ## Verbunden mit
-- [[Aubry-Ring]] · [[Vorland]]
+- 
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-40 · Wohngebiet Kirchacker außen · E]]

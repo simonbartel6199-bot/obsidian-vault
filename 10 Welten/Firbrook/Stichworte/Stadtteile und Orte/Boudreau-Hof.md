@@ -1,6 +1,5 @@
 ---
 typ: hof
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Tal]]"]
@@ -17,17 +16,20 @@ Einzelhof im Norden, Kartoffelhof
 ## Stichworte
 - Art: Einzelhof im Norden, Kartoffelhof
 - Alte Kartoffelsorten · Johanne Boudreau (60)
+- Jeder Hof erreicht über einen eigenen Feldweg (4 m) die nächste Straße außerhalb der Stadt: Südwest ca. 1,8 km (MacPherson-Hofweg), Nordnordost ca. 0,5 km (Munro-Hofweg), Nord ca. 2,5 km bis zur Ategnatastraße (Boudreau-Hofweg), Südsüdwest ca. 1,7 km (Lindberg-Hofweg).
 - Getreide baut nur der Munro-Hof an, Kartoffeln der Boudreau-Hof, Christbäume der Lindberg-Hof.
 - Die Kartoffeln vom Boudreau-Hof reichen für das ganze Tal, und ohne seine Pflanzkartoffeln hätten die Kleingärten in Gartenfeld keine.
 
 ## Verbunden mit
-- [[Tal]] · [[Johanne Boudreau]] · [[Munro-Hof]] · [[Lindberg-Hof]] · [[Gartenfeld]] · [[Gabin Boudreau]]
+- [[Tal]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#5 · Höfe]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]
+- [[Stadtband]]
+  - [[Stadtband#Umland]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Höfe]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]

@@ -1,6 +1,5 @@
 ---
 typ: organisation
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Bistum", "Domkapitel", "Bischof"]
 art: Kirche
@@ -24,7 +23,7 @@ Bistum des Tals mit der Kathedrale St. Nikolaus als Bischofskirche.
 - Camulogenos, der erste Bischof, legt mit Iantumara den Grundstein
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Bischof Camulogenos]] · [[Abtei St. Johannes]] · [[Iantumara]] · [[Morag Gallagher]]
+- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Bischof Camulogenos]] · [[Abtei St. Johannes]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Kathedrale]]

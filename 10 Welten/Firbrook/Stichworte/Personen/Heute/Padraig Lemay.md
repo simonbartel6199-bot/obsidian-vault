@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01337
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01337"]
@@ -27,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bringt seiner Enkelin das Mähen mit der Sense bei
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
+- [[Kirchacker]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

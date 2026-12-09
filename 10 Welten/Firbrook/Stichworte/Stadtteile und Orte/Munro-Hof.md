@@ -1,6 +1,5 @@
 ---
 typ: hof
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Tal]]"]
@@ -20,11 +19,11 @@ Einzelhof im Nordnordosten, Getreidehof mit Steinmühle
 - Imke Hinrichs (47), Bäckerei Hinrichs — backt gleich innen am Untertor mit Mehl vom Munro-Hof.
 - Grant holt sein Fleisch vom MacPherson-Hof, Hinrichs ihr Mehl vom Munro-Hof.
 - Allan Munro (64), Bauer und Müller — führt den Munro-Hof mit Margaux; baut Roggen, Hafer, Dinkel und Braugerste an, mahlt in der Steinmühle das Mehl für die Bäckereien der Stadt und steht mit Mehl, Haferflocken und Brot auf dem Wochenmarkt.
+- Jeder Hof erreicht über einen eigenen Feldweg (4 m) die nächste Straße außerhalb der Stadt: Südwest ca. 1,8 km (MacPherson-Hofweg), Nordnordost ca. 0,5 km (Munro-Hofweg), Nord ca. 2,5 km bis zur Ategnatastraße (Boudreau-Hofweg), Südsüdwest ca. 1,7 km (Lindberg-Hofweg).
 - Getreide baut nur der Munro-Hof an, Kartoffeln der Boudreau-Hof, Christbäume der Lindberg-Hof.
-- Die Mühle des Munro-Hofs mahlt das Mehl für die Bäckereien der Stadt, und die Braugerste geht an das Brauhaus im Kloster und an das Passbier.
 
 ## Verbunden mit
-- [[Tal]] · [[Allan Munro]] · [[Imke Hinrichs]] · [[MacPherson-Hof]] · [[Boudreau-Hof]] · [[Lindberg-Hof]] · [[Lachie Munro]] · [[Fenella Munro]]
+- [[Tal]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -33,6 +32,8 @@ Einzelhof im Nordnordosten, Getreidehof mit Steinmühle
   - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
   - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]
   - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]
+- [[Stadtband]]
+  - [[Stadtband#Umland]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Höfe]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]

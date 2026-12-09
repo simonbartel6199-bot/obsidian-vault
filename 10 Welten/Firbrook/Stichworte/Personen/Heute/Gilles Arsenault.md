@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00457
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00457"]
@@ -24,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Dorfplatz (GF DK-05)
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Maeve Ó Donnchadha]] · [[Paul Lahner]] · [[Sorcha Dawe]] · [[Blandovikastraße]] · [[Teapot Brook]] · [[Senovira]] · [[Weihnachtsmarkt der Stadt]]
+- [[Glenhaven]] · [[Maeve Ó Donnchadha]] · [[Paul Lahner]] · [[Sorcha Dawe]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]

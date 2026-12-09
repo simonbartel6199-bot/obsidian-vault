@@ -126,6 +126,7 @@ Zusammen rund **46,6 km** in **238** Stücken, ohne lose Enden.
 | **Gebhardtring** | die Randstraße rings um Kirchacker am Stadtrand | 8 m, ca. 3,1 km | Konrad Gebhardt, der um 1885 die Straßen über die Felder legte |
 | **Maletstraße** | die Straße um Stadion und Festwiese | 10 m, ca. 1,9 km | Leopold Malet, dem Baumeister des Hufeisens |
 | **Ó-Floinn-Straße** | die Straßen an der Hauptwache | 8 m, ca. 0,4 km | Kenny Ó Floinn, der 1904 die Hauptwache durchsetzte |
+| **Wagnerstraße** | die Straße um die Betriebshöfe an der Isabeaustraße im Außengebiet, an der Nord- und Westseite; die Mittelstraße heißt Am Betriebshof | 8 m | den Wagnern, den Wagenbauern, für die hier Straßenbahn und Bus stehen |
 
 **Die prägenden Wege und Plätze**.
 

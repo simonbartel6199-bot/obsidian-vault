@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01167
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01167"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stickt jedem, der in den Ruhestand geht, die Jahre seines Dienstes auf ein Kissen
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Uta Brandt]]
+- [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Verwaltung]]

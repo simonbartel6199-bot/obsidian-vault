@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00579
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00579"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - –
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Glenhaven Ring GmbH]] · [[Freiwillige Feuerwehr Glenhaven]] · [[Élise Evans]]
+- [[Glenhaven]] · [[Glenhaven Ring GmbH]] · [[Freiwillige Feuerwehr Glenhaven]]
 
 ## Fundstellen
 - [[Organisationsband_Rennstrecke#Aufstellung]]

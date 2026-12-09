@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00308
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00308"]
@@ -25,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Unterstadt, ein Teil der Neustadt
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Dónalsplatz]] · [[Burgweg]] · [[Gérard Fontaine]] · [[Nualastraße]] · [[Neustadt]]
+- [[Unterstadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]

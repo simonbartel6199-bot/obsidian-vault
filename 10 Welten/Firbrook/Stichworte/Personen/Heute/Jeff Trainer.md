@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00547
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00547"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Isst mittags in der Stadiongaststätte immer dasselbe
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Federica Bianchi]] · [[Stacey Carlisle]] · [[Stefano Lang]] · [[Lichter an den Pestgräbern]]
+- [[Kirchacker]] · [[Federica Bianchi]] · [[Stacey Carlisle]] · [[Stefano Lang]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]

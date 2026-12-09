@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00376
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00376"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - klein, sommersprossig, lange rote Locken; Studentin an der Isla-Hochschule, wohnt in einer WG im Viertel
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Isla-Hochschule]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Wache Nordwest · erweiterter Kern]]

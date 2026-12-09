@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00853
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00853"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - groß, sommersprossig, rote Haare zum Pferdeschwanz; stimmt jedes Jahr gegen den Schnauzer ihres Vaters
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Ruairi O'Sullivan]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#6 · Jugendfeuerwehr]]

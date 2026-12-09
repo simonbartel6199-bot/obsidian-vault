@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00065
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00065"]
@@ -22,7 +21,7 @@ Erste Rektorin ist Professorin Eilidh MacFie, eine Nachfahrin aus Islas Familie.
 - Hat das Bild von Eilidh MacFie in ihr Arbeitszimmer gehängt, gegenüber dem Fenster zum Hof.
 
 ## Verbunden mit
-- [[Abt Aodh]] · [[Daireann Egan]]
+- [[Abt Aodh]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Kloster#Der Bau in Etappen]]

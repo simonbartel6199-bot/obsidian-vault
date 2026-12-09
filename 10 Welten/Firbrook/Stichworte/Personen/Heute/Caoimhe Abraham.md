@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01375
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01375"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - im ersten Jahr nach der Ausbildung an der Pflegeschule; schreibt jede Tour in ein kleines Heft, um die Geschichten nicht zu vergessen, die man ihr erzählt
 
 ## Verbunden mit
-- [[Gartenfeld]]
+- 
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Ambulante Pflege]]

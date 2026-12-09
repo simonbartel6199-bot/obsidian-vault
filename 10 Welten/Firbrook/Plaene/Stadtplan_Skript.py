@@ -5061,6 +5061,13 @@ for _hk, _neu, _frs in (("Ostachse (Altstadt – Stadion – Dorf Ost)", "Senovi
         _p = _ha[int(len(_ha) * _fr)]
         txt(float(_p[0]), float(_p[1]) - 16, _neu, 20, P["schrift"], italic=True)
         _kapos.setdefault(_neu, []).append([round(float(_p[0])), round(float(_p[1]))])
+# Namen der Feldwege zu den Einzelhöfen und der Betriebsstraße Ost (freigegeben 09.12.2026): Hofweg nach der Familie des Hofs
+for _hn, _fwn in zip(EINZELHOEFE, ("MacPherson-Hofweg", "Munro-Hofweg", "Boudreau-Hofweg", "Lindberg-Hofweg")):
+    _wd = _dicht(np.asarray(_hn["weg"], float), 5.0); _pw = _wd[len(_wd) // 2]
+    txt(float(_pw[0]), float(_pw[1]) - 10, _fwn, 15, P["schrift"], italic=True)
+for _bl in (np.asarray(BETRIEB_STR[3], float), np.asarray(BETRIEB_STR[0], float)):   # Nordseite und Westseite; die Mittelstraße heißt „Am Betriebshof“, die Südseite ist die Isabeaustraße
+    _bd = _dicht(_bl, 5.0); _pb = _bd[len(_bd) // 2]
+    txt(float(_pb[0]), float(_pb[1]) - 10, "Wagnerstraße", 14, P["schrift"], italic=True)
 _rr = _dicht(np.asarray(HAUPT["Rhiannonring"], float), 5.0)   # Beschriftung Rhiannonring (Entwurf)
 for _fr in (0.125, 0.375, 0.625, 0.875):
     _p = _rr[int(len(_rr) * _fr)]

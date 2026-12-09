@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00382
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00382"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square
 
 ## Verbunden mit
-- [[Candlewick]] · [[Isla Penry]] · [[Nerys Bevan]] · [[Main Street]] · [[Fenwick Square]]
+- [[Candlewick]] · [[Isla Penry]] · [[Nerys Bevan]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]
