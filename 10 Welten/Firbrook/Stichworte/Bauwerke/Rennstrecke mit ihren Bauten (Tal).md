@@ -26,7 +26,7 @@ Eröffnet 1934, Hotel 1937, Tribünen und Eisbahn 1950er, Fahrerlager und Campin
 - Gliederung: Im Westen liegt die Schleife mit der Start-Ziel-Geraden, an ihr die Boxenanlage, westlich davon das Fahrerlager, östlich die Haupttribüne.
 - Kurven: Gezählt ab der Startlinie; Lage des Scheitels in Metern ab der Linie, gemessen auf der Mittellinie der Karte.
 - Sektoren: S1 von der Startlinie bis zum Ende von Kurve 4, ca. 1,6 km · S2 Bergauf-Gerade bis Kurve 9, ca. 2,1 km · S3 von Kurve 9 bis zur Ziellinie, ca. 2,1 km.
-- Startbrücke: Über der Startlinie spannt eine Brücke ca. 21 m von einer Stütze hinter der Leitplanke an der Tribünenseite bis zu einer Stütze auf der Boxenmauer, Unterkante ca. 6 m über der Strecke.
+- Startbrücke: Über der Startlinie spannt eine Brücke ca. 22 m von einer Stütze hinter der Leitplanke an der Tribünenseite bis zu einer Stütze auf der Boxenmauer, Unterkante ca. 6 m über der Strecke.
 - Bögen: Drei Bögen überspannen die Strecke als Fußgängerbrücken, vor allem für die Streckenposten: am Fuß der Bergauf-Geraden, zwischen Kurve 5 und 6 und zwischen Kurve 9 und 10.
 - Rennleitung mit Zielturm B: Ein gestufter Turm in der Boxenreihe nach Box 11, an der Startlinie.
 - Bogen über der Boxenausfahrt: Ein Bogen: ca. 14,5 m Spannweite, lichte Höhe ca. 5,5 m, Höhe ca. 9 m; die Stützen als gestufte Pylonen in Elfenbein.

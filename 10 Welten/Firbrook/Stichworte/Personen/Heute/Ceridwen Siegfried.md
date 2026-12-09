@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - moderiert Abendlicht mit Musik aus dem Tal
-- Hat mit fünfzig an der Volkshochschule bei Marc Cook Gälisch gelernt und spricht einmal die Woche eine Stunde auf Gälisch, die einzige Sendung im Tal in dieser Sprache
+- Hat mit fünfzig an der Volkshochschule Gälisch gelernt, in dem Kurs, den Marc Cook in seinem ersten Winter selbst besucht hatte, und spricht einmal die Woche eine Stunde auf Gälisch, die einzige Sendung im Tal in dieser Sprache
 - Abendlicht
 - Musik aus dem Tal: Chöre, Pipe Band, Kurorchester; einmal die Woche eine Stunde auf Gälisch
 - Buch der Menschen Firbrooks, Gartenfeld

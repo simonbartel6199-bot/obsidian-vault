@@ -30,6 +30,7 @@ vom Südtor über die Diviciacosbrücke an die Südostecke
   - [[Viertelband_Altstadt#6 · Verkehr im Viertel]]
   - [[Viertelband_Altstadt#Diviciacosstraße]]
   - [[Viertelband_Altstadt#Adressen]]
+  - [[Viertelband_Altstadt#Wer hier arbeitet]]
   - [[Viertelband_Altstadt#13 · Menschen]]
   - [[Viertelband_Altstadt#Zu Gartenfeld: der große Nachbar]]
 - [[Buch_der_Menschen_Firbrook]]

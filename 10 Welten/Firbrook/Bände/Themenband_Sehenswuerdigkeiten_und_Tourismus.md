@@ -20,7 +20,7 @@
 | **Gästebeitrag** | 3,00 € je Nacht ab 16 Jahren; dafür die Gästekarte mit freier Fahrt in Bahn, Bus und Straßenbahn im Tal |
 | **Große Sehenswürdigkeiten** | Burg, Kathedrale, Kloster, Kurpark, Altstadt mit Rotem Turm, Seilbahn und Gebirge, der Ring, Dampfzug, Schaubergwerk Candlewick, *Caisteal Nèill* |
 
-Firbrook ist ein Ort, an den man reist, und das seit fast zweihundert Jahren. Zuerst kamen 1834 die Kurgäste, mit der Eisenbahn ab 1874 in großer Zahl, seit den 1960er-Jahren die Wintergäste. Heute kommt man das ganze Jahr. Im Advent ist das Tal die Weihnachtsstadt, dann ist jedes Bett belegt, und am Bahnhof steigen an einem Samstag mehr Menschen aus, als in der Neustadt wohnen. Im Winter kommen die Skifahrer und Rodler, im Sommer die Wanderer, Kurgäste und die Zuschauer von Rennen, Konzerten und Spielen.
+Firbrook ist ein Ort, an den man reist, und das seit fast zweihundert Jahren. Zuerst kamen 1834 die Kurgäste, mit der Eisenbahn ab 1874 in großer Zahl, seit den 1960er-Jahren die Wintergäste. Heute kommt man das ganze Jahr. Im Advent ist das Tal die Weihnachtsstadt, dann ist fast jedes Bett belegt, und am Bahnhof steigen an einem Samstag mehr Menschen aus, als in der Neustadt wohnen. Im Winter kommen die Skifahrer und Rodler, im Sommer die Wanderer, Kurgäste und die Zuschauer von Rennen, Konzerten und Spielen.
 
 Wer kommt, findet eine Stadt, die nicht für Gäste gebaut ist, sondern sie aushält. Die Burg ist bewohnt, die Kathedrale ist Pfarrkirche, im Kloster leben Mönche, und die Läden der Altstadt verkaufen ihren Nachbarn so gern wie den Gästen. Führungen gibt es überall, aber man muss keine buchen, um etwas zu sehen.
 

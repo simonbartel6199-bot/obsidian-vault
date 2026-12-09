@@ -97,7 +97,7 @@ Alles ist hell: cremeweiß und elfenbein, mit dunkelgrünen Fenstern, Messing, C
 | Zuschauerhang L | an den S-Kurven und an Kurve 5 | **ca. 3,5 ha**, **16.000** Stehplätze |
 | Eingangstor H | am Nordrand an der Zufahrt | **30 × 30 m**, Pylonen **18 m** |
 | Clubhaus G | am Eingang | **61 × 40 m**, **9 m** |
-| Fahrerlager | hinter den Boxen | Abnahmehalle **50 × 30 m**, **13** Pavillons je **15 × 22 m**, Sanitätszentrum **36 × 26 m** |
+| Fahrerlager | hinter den Boxen | Abnahmehalle **50 × 30 m**, **13** Pavillons je **15 × 22 m**, Sanitätszentrum **36 × 26 m**; an Kart-Tagen wird auf dem Asphalt eine Kartbahn mit Pylonen abgesteckt |
 | Hotel | am Rand der Schleife | Sockel **60 × 36 m**, Turm **40 × 24 m**, Krone bis **66 m**, **210** Zimmer und Suiten (192 Zimmer, 18 Suiten) |
 | Eisbahn M | im Innenfeld | **ca. 0,8 km**, **10 m** breit |
 | Brücken und Tunnel | über und unter der Strecke | **vier** Fußgängerbrücken von **8,5 m**, **zwei** Tunnel von **ca. 60 m** |

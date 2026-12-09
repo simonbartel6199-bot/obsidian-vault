@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 58 Jahre · Hotel · Direktor des Hotels · Direktor · Glenhaven Ring GmbH
 
 ## Stichworte
-- rund 45
+- rund 70
 - Empfang, Zimmer, Küche, Ballsaal, Haustechnik des Hotels
 - Hotelier in dritter Generation, die Großeltern führten ein Kurhotel in Klosterbrunn
 - Leitet das Hochhaus seit 2009, wohnt im obersten Geschoss unter der Krone und schaltet abends selbst das Licht ein

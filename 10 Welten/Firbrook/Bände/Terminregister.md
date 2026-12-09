@@ -75,7 +75,7 @@
 | Standesamtliche Trauungen | *(offen)* | Burg, Trauzimmer im Bergfried | Stiftung der Burgherren | BWB Burg 3.9, 4.3 |
 | Hochzeiten und Feste | *(offen)* | Burg, Festsaal und Saal der Burgschenke | Stiftung der Burgherren | BWB Burg 3.17, 3.22 |
 | Kochkurse | *(offen)* | Burg, Wohnturm 4 | Stiftung der Burgherren | BWB Burg 3.13 |
-| Lesesaal | *(Zeiten offen)* | Burg, Wohnturm 5 | Stiftung der Burgherren | BWB Burg 3.14 |
+| Lesesaal | Di–Fr 10–16 Uhr | Burg, Wohnturm 5 | Stiftung der Burgherren | BWB Burg 3.14 |
 | Clubabende, Bälle, Siegerfeiern, Hochzeiten | *(offen)* | Rennstrecke, Saal des Clubhauses | Automobilclub | BWB Rennstrecke |
 | Feste im Ballsaal | *(offen)* | Rennstrecke, Hotel | Hotel Le Phare der Glenhaven Ring GmbH | BWB Rennstrecke |
 | Feiern auf der Terrasse der Boxen | zu mieten, an Tagen ohne Rennen | Rennstrecke | Glenhaven Ring GmbH | BWB Rennstrecke |

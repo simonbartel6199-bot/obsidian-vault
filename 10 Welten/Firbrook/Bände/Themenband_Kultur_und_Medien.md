@@ -32,7 +32,7 @@ Was die Stadt selbst trägt, ist schlicht und solide: drei Museen, die Bibliothe
 | Museum | Träger | Was man sieht | Besucher im Jahr |
 |---|---|---|---|
 | **Museum der frühen Stadtgeschichte**, Roter Turm (ST-54) | Stadt, mit dem Turmverein | Saal und Hauskapelle mit Malereien, Funde aus der Zeit der ersten Fürsten, das Tympanon mit Tancrède und Mahaut | rund **25.000** |
-| **Museum der Heilkunde**, Spital der Nuala (ST-65) | Stadt | Spitalsaal, Kapelle, Kreuzgang; Nualas Regeln, die Pest von 1349 und 1566, Arzneien aus der Klosterapotheke | rund **20.000** |
+| **Museum der Heilkunde**, Spital der Nuala (ST-65) | Stadt | Spitalsaal (zugleich Lesesaal des Stadtarchivs), Kapelle, Kreuzgang; Nualas Regeln, die Pest von 1349 und 1566, Arzneien aus der Klosterapotheke | rund **20.000** |
 | **Ausstellung zur Wasserversorgung**, Wasserturm (ST-11) | Stadt | Behälter, Schieber, die Wärterwohnung der MacGillebrides, der Brand von 1924 | rund **8.000** |
 | **Burgmuseum** (Bauwerksbuch Burg) | Burgherren | 14 Stationen, Harnischkammer, Schatzkammern, Rittersaal | in den 220.000 der Burg |
 | **Schatzkammer der Kathedrale** | Domkapitel | Reliquiare, Gewänder, Gerät | in den 900.000 der Kathedrale |

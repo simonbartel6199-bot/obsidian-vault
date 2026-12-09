@@ -405,7 +405,7 @@ Hausnummern wechselseitig, links ungerade, rechts gerade, vom Ende zur Altstadtm
 
 | Arbeitgeber | Wo | Beschäftigte | Leitung |
 |---|---|---|---|
-| **Läden, Werkstätten, Gasthäuser und Cafés** | Erdgeschosse der Hauptstraßen und jedes fünfte Haus in den Gassen, rund 900 Betriebe | rund **2.600**, meist zwei bis vier je Betrieb | die Inhaberinnen und Inhaber; die großen in Kapitel 9 |
+| **Läden, Werkstätten, Gasthäuser und Cafés** | Erdgeschosse der Hauptstraßen und jedes fünfte Haus in den Gassen, rund 900 Betriebe | rund **3.150**, meist zwei bis vier je Betrieb | die Inhaberinnen und Inhaber; die großen in Kapitel 9 |
 | **Hotels und Pensionen** | Hauptplatz, Hauptstraßen: das Hotel am Markt und fünf bis sechs weitere Hotels mit zusammen rund 226 Zimmern | rund **400**, im Advent mehr | Themenband Sehenswürdigkeiten und Tourismus |
 | **Stadtverwaltung** | Rathaus (ST-08) und Bürgerbüro (ST-14) | rund **55** Stellen | Organisationsband Stadtverwaltung |
 | **Kathedrale** | ST-07 | rund **40**: Küster, Kirchenmusik, Dombauhütte, Führungen | Bauwerksbuch Kathedrale |
@@ -413,6 +413,7 @@ Hausnummern wechselseitig, links ungerade, rechts gerade, vom Ende zur Altstadtm
 | **Post, Bank, Praxen, Apotheke** | Hauptstraßen | rund **150** | — |
 | **Büros** in den Obergeschossen | Hauptstraßen und Hauptplatz: Anwälte, Notar, Steuerberater, Architekten, Versicherungen | rund **350** | — |
 | **Kita** | am kleinen Platz | rund **15** | Themenband Kitas |
+| **Verlag Goldschmidt** | Diviciacosstraße 14: Firbrook Herald und Firbrook Woche | rund **40** | Themenband Kultur und Medien |
 
 **Kein großer Betrieb.** Der größte Arbeitgeber innerhalb der Mauer ist das Gastgewerbe als Ganzes; kein einzelnes Haus hat mehr als rund hundert Beschäftigte. Darum gibt es keine Stoßzeit mit Schichtwechsel, sondern einen langen Morgen: zuerst die Bäcker um fünf, dann bis 9 Uhr der Lieferverkehr, dann die Büros und Läden.
 

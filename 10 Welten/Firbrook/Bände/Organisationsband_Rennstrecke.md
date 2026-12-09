@@ -19,7 +19,7 @@
 | **Finanzierung** | Streckenmiete der Rennserien; Eintritt bei den eigenen Rennen des Clubs; Trackdays und Fahrertrainings; Hotel und Restaurant im Clubhaus; Weihnachtsmarkt, Musikfestival, Führungen und Eisbahn; Vermietung von Terrasse, Saal und Ballsaal; Eintrittspreise im Themenband Sehenswürdigkeiten und Tourismus, Kapitel 8. Gewinne bleiben zum größten Teil in der Anlage. Was über eine Saison hinausreicht, beschließt die Gesellschafterversammlung, große Bauten nur mit den Stimmen von Stadt und Glenhaven |
 | **Zuständigkeitsgebiet** | die Anlage mit rund **2,5 km²**: Runde von **5,8 km**, Boxen, Fahrerlager, Tribünen, Hotel, Clubhaus, Eisbahn, Camping und Parken; zum Teil in der Gemarkung von Glenhaven |
 | **Standorte** | Verwaltung im Obergeschoss des Hotelsockels; Clubhaus; Rennleitung im Zielturm; Streckenwerkstatt im Lager W; alle im Bauwerksbuch Rennstrecke und im Gebäudeführer ST-44 (Kapitel 4) |
-| **Personal** | rund **110** Festangestellte (Strecke und Technik rund 35, Veranstaltungen und Verkauf rund 15, Verwaltung rund 10, Hotel rund 45, Clubhaus rund 10); an Renntagen **250 bis 400** Sportwarte und Streckenposten des Clubs, bei den großen Läufen Kräfte von außerhalb dazu (Kapitel 3 und 6) |
+| **Personal** | rund **140** Festangestellte (Strecke und Technik rund 35, Veranstaltungen und Verkauf rund 15, Verwaltung rund 10, Hotel rund 70, Clubhaus rund 10, Geschäftsführung 2); an Renntagen **250 bis 400** Sportwarte und Streckenposten des Clubs, bei den großen Läufen Kräfte von außerhalb dazu (Kapitel 3 und 6) |
 | **Fahrzeuge** | **20**: Safety Car, Medical Car, Bergefahrzeuge, Kehrmaschine, Eisbearbeitung, Raupe, Kleinfahrzeuge (Kapitel 5) |
 | **Gründung** | Strecke **1934** durch den Club; Gesellschaft **1971** mit dem Vergleich zwischen Stadt, Club und Dorf |
 | **Leitung** | Geschäftsführerin **Jenna Maddox** (49); **Vito McGrath** (51), Rennleiter bei den Rennen des Clubs (Formelserie, Tourenwagen, Cuprennen, historische Rennen, Eis- und Schneerennen); die großen Serien bringen ihre eigene Rennleitung mit, McGrath ist dann Streckenverantwortlicher im Turm; Buchhaltung **Aisling Lapointe** (49); Koordination der Streckenposten **Kendra Penney** (33) |
@@ -72,7 +72,7 @@
 | **Strecke und Technik** | **Sylvain Lachance** (54) | rund 35 | Werkstatt im Lager W, Streckendienst mit Bergung und Pflege der Kiesbetten, Elektrik mit Lichtpaneelen, Zeitnahme und Startbrücke, Gebäude, Eisbahn und Winterdienst |
 | **Veranstaltungen und Verkauf** | **Élise Evans** (42) | rund 15 | Kalender, Trackdays, Karten, Führungen, Weihnachtsmarkt, Festival, Vermietung; dazu **Kendra Penney** als Verbindung zu den Streckenposten des Clubs |
 | **Verwaltung** | **Aisling Lapointe** (49) | rund 10 | Buchhaltung, Personal, Einkauf, IT |
-| **Hotel** | **Matthias MacLean** (58) | rund 45 | Empfang, Zimmer, Küche, Ballsaal, Haustechnik des Hotels |
+| **Hotel** | **Matthias MacLean** (58) | rund 70 | Empfang, Zimmer, Küche, Ballsaal, Haustechnik des Hotels |
 | **Clubhaus** | **Senuala Shaw** (46), Küchenchefin | rund 10 | Restaurant täglich 11 bis 23 Uhr, Saal, Siegerfeiern |
 
 **Am Renntag** stellt der Club bei seinen eigenen Rennen die Rennleitung, die Sportwarte und die Streckenposten und führt sie in **drei Abschnitten** (Kurve 1 bis 5, Kurve 6 bis 9, Kurve 10 bis 13 mit Start und Ziel), jeder mit einem **Abschnittsleiter**. Bei den großen Serien führt deren eigene Rennleitung; die Mannschaft des Clubs bleibt an ihren Posten, McGrath ist im Turm der Streckenverantwortliche.
@@ -102,7 +102,7 @@
 
 ### Woraus sich die Stärke ergibt
 
-**Ganzjährig, 110.** Das Hotel ist das ganze Jahr offen und braucht über alle Schichten rund 38 je Tag für Empfang, Zimmer, Küche und Haustechnik; mit Reserve **45**. Strecke und Technik besetzt am Renntag fünf Bergestationen mit je drei (15), die Werkstatt mit sechs, Elektrik und Zeitnahme mit fünf und die Gebäude mit vier, zusammen 30; mit Reserve **35**, im Winter dieselbe Mannschaft für Eisbahn und Schnee. Veranstaltungen und Verkauf **15**, Verwaltung **10**, Clubhaus **10**, Geschäftsführung **2**, mit Reserve gerundet.
+**Ganzjährig, 140.** Das Hotel mit 210 Einheiten ist das ganze Jahr offen und braucht über alle Schichten rund 60 je Tag für Empfang, Zimmer, Küche, Ballsaal und Haustechnik; mit Reserve **70**. Strecke und Technik besetzt am Renntag fünf Bergestationen mit je drei (15), die Werkstatt mit sechs, Elektrik und Zeitnahme mit fünf und die Gebäude mit vier, zusammen 30; mit Reserve **35**, im Winter dieselbe Mannschaft für Eisbahn und Schnee. Veranstaltungen und Verkauf **15**, Verwaltung **10**, Clubhaus **10**, Geschäftsführung **2**, mit Reserve gerundet.
 
 **Renntag, ehrenamtlich, 250 bis 400.**
 

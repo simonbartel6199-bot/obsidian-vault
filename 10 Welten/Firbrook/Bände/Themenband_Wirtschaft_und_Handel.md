@@ -19,7 +19,7 @@
 | **Öffentliche Hand** | Stadtverwaltung, Stadtwerke, Verkehrsbetriebe, Krankenhaus, Schulen und Kitas; Kurzeinträge mit Verweis |
 | **Supermarkt** | einer: der Wiekmarkt in der Fischerwiek; sonst Dorfläden, Bäcker, Metzger, Hofläden, Wochenmarkt |
 | **Erwerbszweige mit eigenem Ruf** | Weihnachtsschmuck (Kerzen, Sterne, Schnitzwerk, Glas), Steinöl der Manufaktur Morrison, Käse und Räucherfisch |
-| **Arbeit ohne festen Ort** | rund **4.460**: Bau- und Ausbauhandwerk auf den Baustellen, ambulante Pflege und Haushaltshilfen, Fahrdienste und Lieferverkehr, Forst und Almen, Selbstständige und Arbeit von zu Hause, Saisonkräfte im Jahresmittel |
+| **Arbeit ohne festen Ort** | rund **4.460**: kleine Bau- und Ausbaubetriebe ohne Werkstatt, die auf den Baustellen arbeiten (die Firmen im Gewerbegebiet zählen dort), ambulante Pflege und Haushaltshilfen, Fahrdienste und Lieferverkehr, Forst und Almen, Selbstständige und Arbeit von zu Hause, Saisonkräfte im Jahresmittel |
 | **Gliederung** | nach Ort: die sechs Viertel, die Außengebiete, die drei Ortsgemeinden |
 
 Firbrook lebt von vielen kleinen Häusern, nicht von einem großen Werk. In der Neustadt hat an Hauptstraßen und Hauptplatz jedes Haus einen Betrieb im Erdgeschoss, in den Gassen etwa jedes fünfte. Meist arbeiten dort zwei bis vier Leute, oft dieselbe Familie in der dritten oder vierten Generation. Die Stadt kennt keinen Schichtwechsel einer Fabrik. Sie hat einen langen Morgen: zuerst die Bäcker um fünf, bis neun der Lieferverkehr aus den Lagerhäusern östlich des Bahnhofs, dann die Läden und Büros.
@@ -41,7 +41,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 | Feld | Angabe |
 |---|---|
 | **Arbeitsplätze** | rund **4.300**, davon rund 2.600 von außen |
-| **Betriebe** | rund **900** Läden, Werkstätten, Gasthäuser und Cafés mit rund 2.600 Beschäftigten; dazu Hotels und Pensionen mit rund 400 |
+| **Betriebe** | rund **900** Läden, Werkstätten, Gasthäuser und Cafés mit rund 3.150 Beschäftigten; dazu Hotels und Pensionen mit rund 400 |
 | **Büros und Dienste** | rund 350 in den Obergeschossen (Anwälte, Notar, Steuerberater, Architekten, Versicherungen); Post, Bank, Praxen und Apotheke rund 150 |
 | **Größter Betrieb** | keiner über rund 100 Beschäftigte; das Gastgewerbe als Ganzes ist der größte Arbeitgeber |
 | **Einzelheiten und Adressen** | Viertelband Altstadt, Kapitel 9 und 10 |
@@ -195,7 +195,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 |---|---|
 | **Arbeitsplätze** | rund **3.100**: Gewerbegebiet rund 2.500, Betriebe der Stadt und Anlagen rund 600 |
 | **Öffentliche Betriebe** | Stadtwerke mit Bauhof, Heizkraftwerk, Kläranlage und Umspannwerk, 223 Stellen (Organisationsband Stadtwerke); Betriebshöfe der Verkehrsbetriebe (Themenband Nahverkehr); Katastrophenschutz (Organisationsband Stadtverwaltung) |
-| **Eigene Bände** | Glenhaven Ring GmbH, rund 110 (Organisationsband Rennstrecke); Bergbahnen, rund 60 (Organisationsband Bergbahnen) |
+| **Eigene Bände** | Glenhaven Ring GmbH, rund 140 (Organisationsband Rennstrecke); Bergbahnen, rund 60 (Organisationsband Bergbahnen) |
 | **Gewerbegebiet** | an der Isabeaustraße, rund 6 ha, rund 40 Betriebe |
 | **Tankstellen** | drei an den Ausfallstraßen, eine kleine auf dem Salzpass, alle mit Ladesäulen und kleinem Laden |
 

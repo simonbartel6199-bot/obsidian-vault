@@ -120,6 +120,8 @@ Die Verwaltung ist nach dem Verwaltungsgliederungsplan in **vier Dezernate** mit
 | IV | Stadtplanung 9 · Bauordnung 12 · Hochbau und Liegenschaften 12 · Tiefbau 8 · Grünflächen und Friedhöfe 4 · Nationalpark 12 | **57** |
 | **zusammen** | | **304** |
 
+Ohne die Häuser der Ämter: Bibliothek, Museen, Musikschule, Volkshochschule und Tourist-Information haben eigenes Personal (Themenbände).
+
 **Ausfallreserve:** rund **12 %** für Urlaub, Krankheit und Fortbildung, also **36** Stellen. Daraus ergeben sich **340 Stellen**, mit Bürgermeisterin und Beigeordneten **344**. Dazu kommen rund **20 Auszubildende** und Studierende im dualen Studium, verteilt auf alle Dezernate. Das entspricht knapp **9 Stellen je 1.000 Einwohner** des Tals.
 
 ---

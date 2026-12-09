@@ -282,7 +282,7 @@ Berg und Tin teilen sich die Zeitungen. Hadley isst bei Ferguson, Greenwood sitz
 
 **Lucy Seefried (31), Moderatorin am Feierabend** — fährt selbst jeden Tag mit dem Rad zum Studio und berichtet über einen Verkehr, den sie nie erlebt. Kennt die Kennzeichen der Traktoren auswendig.
 
-**Ceridwen Siegfried (62), Moderatorin am Abend** — moderiert Abendlicht mit Musik aus dem Tal. Hat mit fünfzig an der Volkshochschule bei Marc Cook Gälisch gelernt und spricht einmal die Woche eine Stunde auf Gälisch, die einzige Sendung im Tal in dieser Sprache.
+**Ceridwen Siegfried (62), Moderatorin am Abend** — moderiert Abendlicht mit Musik aus dem Tal. Hat mit fünfzig an der Volkshochschule Gälisch gelernt, in dem Kurs, den Marc Cook in seinem ersten Winter selbst besucht hatte, und spricht einmal die Woche eine Stunde auf Gälisch, die einzige Sendung im Tal in dieser Sprache.
 
 **Gwion Lessard (28), Reporter vom Spielfeldrand und Stimme des Vorprogramms im Stadion** — hat als Kind beim Torwandschießen im Stadion nie getroffen und lässt jetzt andere schießen. Seine Stimme ist bei Heimspielen lauter als die Fankurve, behauptet zumindest die Kurve.
 

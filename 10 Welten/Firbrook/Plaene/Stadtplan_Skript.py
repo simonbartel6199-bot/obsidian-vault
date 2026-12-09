@@ -5123,7 +5123,7 @@ _kr(2, 120, 20, 20, "#cfe0e6", 1, "ST-59 Mittelpavillon der Trinkhalle 20 x 20 m
 _kr(149, 90, 18, 40, P["weg"], 0.95, "ST-59 Badehaus 1834, 40 x 18 m")
 w(f'<ellipse cx="{_kx + 122}" cy="{_ky + 45}" rx="30" ry="18" fill="#9ec3da" stroke="{P["kontur"]}" stroke-width="1"/><!-- Teich im Kurpark -->')
 w(f'<circle cx="{_kx + 40}" cy="{_ky + 70}" r="6" fill="{P["weg"]}" stroke="{P["kontur"]}" stroke-width="1"/><!-- Musikpavillon -->')
-_kr(27.5, -75, 120, 60, P["papier"], 0.7, "ST-60 Grundstück des Kurhotels 120 x 60 m")
+_kr(15, -75, 132.5, 60, P["papier"], 0.7, "ST-60 Grundstück des Kurhotels 132,5 x 60 m")
 _kr(37.5, -45, 100, 18, P["weg"], 0.95, "ST-60 Hauptbau 100 x 18 m")
 _kr(37.5, -69, 14, 24, P["weg"], 0.95, "ST-60 Westflügel 14 x 24 m"); _kr(123.5, -69, 14, 24, P["weg"], 0.95, "ST-60 Ostflügel 14 x 24 m")
 _kr(32.5, -37, 10, 10, P["weg"], 1, "ST-60 Westturm"); _kr(132.5, -37, 10, 10, P["weg"], 1, "ST-60 Ostturm")

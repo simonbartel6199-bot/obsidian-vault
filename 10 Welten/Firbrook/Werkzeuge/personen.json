@@ -2688,7 +2688,7 @@
   "name": "Ceridwen Siegfried",
   "alter": 62,
   "rolle": "Moderatorin am Abend",
-  "text": "moderiert Abendlicht mit Musik aus dem Tal. Hat mit fünfzig an der Volkshochschule bei Marc Cook Gälisch gelernt und spricht einmal die Woche eine Stunde auf Gälisch, die einzige Sendung im Tal in dieser Sprache.",
+  "text": "moderiert Abendlicht mit Musik aus dem Tal. Hat mit fünfzig an der Volkshochschule Gälisch gelernt, in dem Kurs, den Marc Cook in seinem ersten Winter selbst besucht hatte, und spricht einmal die Woche eine Stunde auf Gälisch, die einzige Sendung im Tal in dieser Sprache.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Herluinstraße und Bahnhofsviertel",
   "kopf": [
@@ -10549,7 +10549,7 @@
   "name": "Matthias MacLean",
   "alter": 58,
   "rolle": "Hotel",
-  "text": "rund 45 · Empfang, Zimmer, Küche, Ballsaal, Haustechnik des Hotels",
+  "text": "rund 70 · Empfang, Zimmer, Küche, Ballsaal, Haustechnik des Hotels",
   "band": "Organisationsband_Rennstrecke",
   "abschnitt": "Gliederung",
   "kopf": [
@@ -12254,7 +12254,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 187,
+  "zeile": 189,
   "art": "tabelle"
  },
  {
@@ -12268,7 +12268,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 188,
+  "zeile": 190,
   "art": "tabelle"
  },
  {
@@ -12282,7 +12282,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 189,
+  "zeile": 191,
   "art": "tabelle"
  },
  {
@@ -12296,7 +12296,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 190,
+  "zeile": 192,
   "art": "tabelle"
  },
  {
@@ -12310,7 +12310,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 191,
+  "zeile": 193,
   "art": "tabelle"
  },
  {
@@ -12324,7 +12324,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 192,
+  "zeile": 194,
   "art": "tabelle"
  },
  {
@@ -12338,7 +12338,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 193,
+  "zeile": 195,
   "art": "tabelle"
  },
  {
@@ -12352,7 +12352,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 194,
+  "zeile": 196,
   "art": "tabelle"
  },
  {
@@ -12366,7 +12366,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 195,
+  "zeile": 197,
   "art": "tabelle"
  },
  {
@@ -12380,7 +12380,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 196,
+  "zeile": 198,
   "art": "tabelle"
  },
  {
@@ -12394,7 +12394,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 197,
+  "zeile": 199,
   "art": "tabelle"
  },
  {
@@ -12408,7 +12408,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 198,
+  "zeile": 200,
   "art": "tabelle"
  },
  {
@@ -12422,7 +12422,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 199,
+  "zeile": 201,
   "art": "tabelle"
  },
  {
@@ -12436,7 +12436,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 200,
+  "zeile": 202,
   "art": "tabelle"
  },
  {
@@ -12450,7 +12450,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 201,
+  "zeile": 203,
   "art": "tabelle"
  },
  {
@@ -12464,7 +12464,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 202,
+  "zeile": 204,
   "art": "tabelle"
  },
  {
@@ -12478,7 +12478,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 203,
+  "zeile": 205,
   "art": "tabelle"
  },
  {
@@ -12492,7 +12492,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 204,
+  "zeile": 206,
   "art": "tabelle"
  },
  {
@@ -12506,7 +12506,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 205,
+  "zeile": 207,
   "art": "tabelle"
  },
  {
@@ -12520,7 +12520,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 206,
+  "zeile": 208,
   "art": "tabelle"
  },
  {
@@ -12534,7 +12534,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 207,
+  "zeile": 209,
   "art": "tabelle"
  },
  {
@@ -12548,7 +12548,7 @@
    "Organisationsband Stadtverwaltung Firbrook",
    "6 · Personal"
   ],
-  "zeile": 208,
+  "zeile": 210,
   "art": "tabelle"
  },
  {
@@ -20371,7 +20371,7 @@
    "Themenband Nahverkehr",
    "2 · Die Verkehrsbetriebe"
   ],
-  "zeile": 61,
+  "zeile": 62,
   "art": "prosa"
  },
  {
@@ -20385,7 +20385,7 @@
    "Themenband Nahverkehr",
    "2 · Die Verkehrsbetriebe"
   ],
-  "zeile": 63,
+  "zeile": 64,
   "art": "prosa"
  },
  {
@@ -20399,7 +20399,7 @@
    "Themenband Nahverkehr",
    "2 · Die Verkehrsbetriebe"
   ],
-  "zeile": 65,
+  "zeile": 66,
   "art": "prosa"
  },
  {
@@ -20413,7 +20413,7 @@
    "Themenband Nahverkehr",
    "2 · Die Verkehrsbetriebe"
   ],
-  "zeile": 67,
+  "zeile": 68,
   "art": "prosa"
  },
  {
@@ -20427,7 +20427,7 @@
    "Themenband Nahverkehr",
    "2 · Die Verkehrsbetriebe"
   ],
-  "zeile": 69,
+  "zeile": 70,
   "art": "prosa"
  },
  {
@@ -20441,7 +20441,7 @@
    "Themenband Nahverkehr",
    "2 · Die Verkehrsbetriebe"
   ],
-  "zeile": 71,
+  "zeile": 72,
   "art": "prosa"
  },
  {
@@ -20455,7 +20455,7 @@
    "Themenband Nahverkehr",
    "5 · Die Bahn"
   ],
-  "zeile": 247,
+  "zeile": 248,
   "art": "prosa"
  },
  {
@@ -20469,7 +20469,7 @@
    "Themenband Nahverkehr",
    "5 · Die Bahn"
   ],
-  "zeile": 249,
+  "zeile": 250,
   "art": "prosa"
  },
  {
@@ -20483,7 +20483,7 @@
    "Themenband Nahverkehr",
    "5 · Die Bahn"
   ],
-  "zeile": 251,
+  "zeile": 252,
   "art": "prosa"
  },
  {
@@ -20497,7 +20497,7 @@
    "Themenband Nahverkehr",
    "5 · Die Bahn"
   ],
-  "zeile": 265,
+  "zeile": 266,
   "art": "prosa"
  },
  {
@@ -20511,7 +20511,7 @@
    "Themenband Nahverkehr",
    "5 · Die Bahn"
   ],
-  "zeile": 267,
+  "zeile": 268,
   "art": "prosa"
  },
  {
@@ -20525,7 +20525,7 @@
    "Themenband Nahverkehr",
    "5 · Die Bahn"
   ],
-  "zeile": 269,
+  "zeile": 270,
   "art": "prosa"
  },
  {
@@ -23172,7 +23172,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 499,
+  "zeile": 500,
   "art": "zelle"
  },
  {
@@ -23186,7 +23186,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 500,
+  "zeile": 501,
   "art": "zelle"
  },
  {
@@ -23200,7 +23200,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 501,
+  "zeile": 502,
   "art": "zelle"
  },
  {
@@ -23214,7 +23214,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 502,
+  "zeile": 503,
   "art": "zelle"
  },
  {
@@ -23228,7 +23228,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 503,
+  "zeile": 504,
   "art": "zelle"
  },
  {
@@ -23242,7 +23242,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 504,
+  "zeile": 505,
   "art": "zelle"
  },
  {
@@ -23256,7 +23256,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 505,
+  "zeile": 506,
   "art": "zelle"
  },
  {
@@ -23270,7 +23270,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 506,
+  "zeile": 507,
   "art": "zelle"
  },
  {
@@ -23284,7 +23284,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 507,
+  "zeile": 508,
   "art": "zelle"
  },
  {
@@ -23298,7 +23298,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 508,
+  "zeile": 509,
   "art": "zelle"
  },
  {
@@ -23312,7 +23312,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 509,
+  "zeile": 510,
   "art": "zelle"
  },
  {
@@ -23326,7 +23326,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 510,
+  "zeile": 511,
   "art": "zelle"
  },
  {
@@ -23340,7 +23340,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 511,
+  "zeile": 512,
   "art": "zelle"
  },
  {
@@ -23354,7 +23354,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 512,
+  "zeile": 513,
   "art": "zelle"
  },
  {
@@ -23368,7 +23368,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 513,
+  "zeile": 514,
   "art": "zelle"
  },
  {
@@ -23382,7 +23382,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 514,
+  "zeile": 515,
   "art": "zelle"
  },
  {
@@ -23396,7 +23396,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 515,
+  "zeile": 516,
   "art": "zelle"
  },
  {
@@ -23410,7 +23410,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 516,
+  "zeile": 517,
   "art": "zelle"
  },
  {
@@ -23424,7 +23424,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 517,
+  "zeile": 518,
   "art": "zelle"
  },
  {
@@ -23438,7 +23438,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 518,
+  "zeile": 519,
   "art": "zelle"
  },
  {
@@ -23452,7 +23452,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 519,
+  "zeile": 520,
   "art": "zelle"
  },
  {
@@ -23466,7 +23466,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 520,
+  "zeile": 521,
   "art": "zelle"
  },
  {
@@ -23480,7 +23480,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 521,
+  "zeile": 522,
   "art": "zelle"
  },
  {
@@ -23494,7 +23494,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 522,
+  "zeile": 523,
   "art": "zelle"
  },
  {
@@ -23508,7 +23508,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 524,
+  "zeile": 525,
   "art": "zelle"
  },
  {
@@ -23522,7 +23522,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 525,
+  "zeile": 526,
   "art": "zelle"
  },
  {
@@ -23536,7 +23536,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 526,
+  "zeile": 527,
   "art": "zelle"
  },
  {
@@ -23550,7 +23550,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 527,
+  "zeile": 528,
   "art": "zelle"
  },
  {
@@ -23564,7 +23564,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 529,
+  "zeile": 530,
   "art": "zelle"
  },
  {
@@ -23578,7 +23578,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 530,
+  "zeile": 531,
   "art": "zelle"
  },
  {
@@ -23592,7 +23592,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 531,
+  "zeile": 532,
   "art": "zelle"
  },
  {
@@ -23606,7 +23606,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 532,
+  "zeile": 533,
   "art": "zelle"
  },
  {
@@ -23620,7 +23620,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 533,
+  "zeile": 534,
   "art": "zelle"
  },
  {
@@ -23634,7 +23634,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 534,
+  "zeile": 535,
   "art": "zelle"
  },
  {
@@ -23648,7 +23648,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 535,
+  "zeile": 536,
   "art": "zelle"
  },
  {
@@ -23662,7 +23662,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 536,
+  "zeile": 537,
   "art": "zelle"
  },
  {
@@ -23676,7 +23676,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 537,
+  "zeile": 538,
   "art": "zelle"
  },
  {
@@ -23690,7 +23690,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 538,
+  "zeile": 539,
   "art": "zelle"
  },
  {
@@ -23704,7 +23704,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 539,
+  "zeile": 540,
   "art": "zelle"
  },
  {
@@ -23718,7 +23718,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 540,
+  "zeile": 541,
   "art": "zelle"
  },
  {
@@ -23732,7 +23732,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 541,
+  "zeile": 542,
   "art": "zelle"
  },
  {
@@ -23746,7 +23746,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 542,
+  "zeile": 543,
   "art": "zelle"
  },
  {
@@ -23760,7 +23760,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 543,
+  "zeile": 544,
   "art": "zelle"
  },
  {
@@ -23774,7 +23774,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 544,
+  "zeile": 545,
   "art": "zelle"
  },
  {
@@ -23788,7 +23788,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 545,
+  "zeile": 546,
   "art": "zelle"
  },
  {
@@ -23802,7 +23802,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 546,
+  "zeile": 547,
   "art": "zelle"
  },
  {
@@ -23816,7 +23816,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 547,
+  "zeile": 548,
   "art": "zelle"
  },
  {
@@ -23830,7 +23830,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 548,
+  "zeile": 549,
   "art": "zelle"
  },
  {
@@ -23844,7 +23844,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 549,
+  "zeile": 550,
   "art": "zelle"
  },
  {
@@ -23858,7 +23858,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 550,
+  "zeile": 551,
   "art": "zelle"
  },
  {
@@ -23872,7 +23872,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 551,
+  "zeile": 552,
   "art": "zelle"
  },
  {
@@ -23886,7 +23886,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 552,
+  "zeile": 553,
   "art": "zelle"
  },
  {
@@ -23900,7 +23900,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 553,
+  "zeile": 554,
   "art": "zelle"
  },
  {
@@ -23914,7 +23914,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 554,
+  "zeile": 555,
   "art": "zelle"
  },
  {
@@ -23928,7 +23928,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 555,
+  "zeile": 556,
   "art": "zelle"
  },
  {

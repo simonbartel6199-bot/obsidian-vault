@@ -1602,7 +1602,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 | **Foyer** | Erdgeschoss, hinter der Vorhalle | **22 × 9 m** | **5,5 m** | Boden aus Terrazzo mit Sternen, Wände mit Spiegeln zwischen Pilastern aus Jade; **zwei** geschwungene Treppen mit Geländern aus Messing zum Rang; **drei** Leuchter aus geätztem Glas; Bar aus Nussbaum mit Spiegelwand; Garderobe; die Messingtafel für Augusta Powell |
 | **Süßwarenladen** | in der Rundung | Viertelkreis, **7 m** | **5,5 m** | Theke aus Nussbaum und Messing, Regale mit Bonbongläsern, Popcornmaschine im Messinggehäuse, Eistruhe; Tür ins Foyer und zur Straße |
 | **Rangfoyer und Sternbar** | 1. Obergeschoss | **22 × 9 m** | **4 m** | Teppich in Bordeaux mit goldenen Sternen, kleine Tische, Bar unter einer Decke mit Sternenhimmel; Fenster zum Platz |
-| **Turmzimmer** | in den Ringen des Turms | rund, Ø bis **12 m** | je **3–4 m** | Büro der Leitung, Archiv mit Plakaten seit 1927, ganz oben die Laterne |
+| **Turmzimmer** | in den Ringen des Turms | rund, Ø bis **6 m** | je **3–4 m** | Büro der Leitung, Archiv mit Plakaten seit 1927, ganz oben die Laterne |
 | **Vorführraum Saal 1** | 1. und 2. Obergeschoss, hinter dem Rang | **8 × 4 m** | **3 m** | digitaler Projektor; daneben der Projektor von 1930, noch betriebsbereit |
 | **Saal 1 · Der große Saal** | hinter dem Vorderhaus | **18 × 30 m** | bis **ca. 16 m** | siehe unten |
 | **Gang zu Saal 2 und 3** | Seitenflügel, Innenseite | **1,8 × 26 m** | **3,5 m** | roter Teppich, Wandleuchten aus Messing, Fotos der Filmpremieren im Tal; Türen mit Messingrahmen und Saalschildern |
@@ -2400,7 +2400,7 @@ Adresse: Islastraße 1.
 | Kurpark | **0–175** | **0–260** |
 | Mittelallee mit Linden zu beiden Seiten | **81,5–93,5** | **0–260** |
 | Nordtor · Osttor · Südtor | **87,5** · **175** · **87,5** | **0** · **110** · **260** |
-| Grundstück des Kurhotels (ST-60) | **27,5–147,5** | **−75 bis −15** |
+| Grundstück des Kurhotels (ST-60) | **15–147,5** | **−75 bis −15** |
 | Kurhotel, Hauptbau | **37,5–137,5** | **−45 bis −27** |
 | Kurhotel, Flügel | **37,5–51,5** und **123,5–137,5** | **−69 bis −45** |
 | Kurhotel, Ecktürme | **32,5–42,5** und **132,5–142,5** | **−37 bis −27** |
@@ -2650,7 +2650,7 @@ Ein Rundtempel von Ø **8 m** auf **drei** Stufen, mit **acht** ionischen Säule
 - **1930er · Die Rennstrecke:** Das Hotel gibt Geld für die Strecke seiner Tochter Isabeau, und die Rennfahrer wohnen hier.
 - **Heute:** ganzjährig geöffnet, im Besitz der Familie Fitz-Néel, Eigentümerin Bérénice Fitz-Néel (34), Architektin, die selbst an den Kuppelhauben restauriert; Direktorin ist Amber Prescott. Ballsaal für rund **300**.
 
-**Lage und Grundriss.** Ein Grundstück von **120 × 60 m**. Der Hauptbau kehrt seine Langseite nach Süden zum Park, im Norden umfassen **zwei** Flügel die Vorfahrt.
+**Lage und Grundriss.** Ein Grundstück von **132,5 × 60 m**. Der Hauptbau kehrt seine Langseite nach Süden zum Park, im Norden umfassen **zwei** Flügel die Vorfahrt.
 
 | Bauteil | Grundfläche | Geschosse |
 |---|---|---|
@@ -3871,7 +3871,7 @@ Fahrzeuge, Rufnamen und Abrollbehälter stehen im Fuhrparkdokument und im Organi
 | Bremspunkttafeln | **300 / 200 / 100 m** vor Kurve 1, 5, 10 und 13 | weiß mit schwarzen Ziffern, an der Außenseite |
 | Bergestationen | **5**, je **32 × 16 m**, an Kurve 1/2, 5, 8/9, 10/11 und 13 | Schotterplätze mit Abschleppwagen, Kranwagen und Streckenfahrzeug |
 
-**Startbrücke.** Über der Startlinie spannt eine Brücke **ca. 21 m** von einer Stütze hinter der Leitplanke an der Tribünenseite bis zu einer Stütze auf der Boxenmauer, Unterkante **ca. 6 m** über der Strecke. Die Stützen sind gestufte Pylonen aus Stahl, mit Putz in Elfenbein ummantelt, oben mit Chromlinien und je einer Kugel aus Messing. Der Brückenträger trägt zur Strecke hin eine LED-Anzeige, die als Startampel dient und auch Grafiken zeigen kann; an beiden Stützen hängen Wiederholer.
+**Startbrücke.** Über der Startlinie spannt eine Brücke **ca. 22 m** von einer Stütze hinter der Leitplanke an der Tribünenseite bis zu einer Stütze auf der Boxenmauer, Unterkante **ca. 6 m** über der Strecke. Die Stützen sind gestufte Pylonen aus Stahl, mit Putz in Elfenbein ummantelt, oben mit Chromlinien und je einer Kugel aus Messing. Der Brückenträger trägt zur Strecke hin eine LED-Anzeige, die als Startampel dient und auch Grafiken zeigen kann; an beiden Stützen hängen Wiederholer.
 
 **Bögen.** **Drei** Bögen überspannen die Strecke als Fußgängerbrücken, vor allem für die Streckenposten: am Fuß der Bergauf-Geraden, zwischen Kurve 5 und 6 und zwischen Kurve 9 und 10.
 
@@ -4006,7 +4006,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 
 | Bauteil | Maß | Ausführung |
 |---|---|---|
-| Lager W | Halle **60 × 30 m**, Freilager **80 × 100 m** | außen an Kurve 1, **ca. 160 m** von P4; Halle in Cremeweiß mit Oberlichtband und Fahrzeugtoren, Freilager Schotter |
+| Lager W | Halle **60 × 30 m**, Freilager **80 × 100 m** | im Innenfeld an Kurve 1; Halle in Cremeweiß mit Oberlichtband und Fahrzeugtoren, Freilager Schotter |
 | Bergestationen V | **5**, je **32 × 16 m** | siehe Sicherheitsanlagen |
 | Serviceweg | **4 m** | Schotter |
 
