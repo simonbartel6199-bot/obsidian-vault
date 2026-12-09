@@ -22,6 +22,7 @@ Adventskonzerte
 - Adventskonzerte im Kloster · Ort: Klosterkirche oder Great Hall
 - Adventskonzerte im Kloster · Ausrichter: Abtei
 - Der Musikverein gibt ein Adventskonzert in der Kirche am Anger und spielt an Heiligabend das Turmblasen vom Kirchturm.
+- Aus der Kirche klingt das Adventskonzert der Woche; er setzt sich hinten in die letzte Bank, bis die Orgel verklingt.
 
 ## Verbunden mit
 - [[Kathedrale St. Nikolaus (Neustadt)]]
@@ -36,3 +37,4 @@ Adventskonzerte
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#Neelville]]
   - [[Themenband_Weihnachten_und_Advent#10 · Musik und Kirche]]
+  - [[Themenband_Weihnachten_und_Advent#15 · Ein Adventsabend]]

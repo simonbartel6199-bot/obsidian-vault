@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01151
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01151"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stammt aus der Stadt und lernt seit drei Jahren von den Alten im Dorf, wie man Wetter am Grat liest
 
 ## Verbunden mit
-- [[Polizeiinspektion]]
+- [[Polizeiinspektion]] · [[Candlewick]] · [[Aubry-Ring]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Außenposten Candlewick]]

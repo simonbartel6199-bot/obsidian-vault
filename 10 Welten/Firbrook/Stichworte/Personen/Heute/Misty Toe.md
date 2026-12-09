@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01010
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01010"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[Weihnachtsmarkt der Stadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]

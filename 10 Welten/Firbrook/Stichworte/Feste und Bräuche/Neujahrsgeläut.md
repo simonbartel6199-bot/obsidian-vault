@@ -1,5 +1,6 @@
 ---
 typ: brauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "Neujahr, Mitternacht"
@@ -26,7 +27,7 @@ Neujahrsgeläut, ganzes Hauptgeläut
 - Der Neujahrsempfang steht im Kulturhaushalt, die Kurkonzerte im Haushalt der Kur.
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Glenn Heathcote]]
+- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Glenn Heathcote]] · [[Mirren Hargreaves]] · [[Hauptplatz]]
 
 ## Fundstellen
 - [[Terminregister]]

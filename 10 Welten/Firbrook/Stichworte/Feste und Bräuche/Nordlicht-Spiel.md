@@ -1,5 +1,6 @@
 ---
 typ: vereinsbrauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "erstes Heimspiel der Saison, Heimspiel im Nordduell gegen IK Skarvik, letztes Heimspiel der Saison (dazu das Nordlicht-Spiel zur längsten Nacht); das Heimspiel, das dem 21. Dezember am nächsten liegt"
@@ -23,7 +24,7 @@ Heimspiele im Nordlicht-Trikot
 - Dezember, der längsten Nacht des Jahres (Terminregister); darüber hinaus als drittes Heimtrikot beim ersten Heimspiel der Saison, beim Heimspiel im Nordduell gegen IK Skarvik und beim letzten Heimspiel der Saison mit der Verabschiedung der Spielerinnen und Spieler, die den Verein verlassen; damit vier Nordlicht-Spiele je Saison.
 
 ## Verbunden mit
-- [[Firbrook HK]] · [[Arena (Unterstadt)]]
+- [[Firbrook HK]] · [[Arena (Unterstadt)]] · [[IK Skarvik]] · [[Lucia-Spiel]]
 
 ## Fundstellen
 - [[Terminregister]]

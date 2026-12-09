@@ -1,5 +1,6 @@
 ---
 typ: vereinsbrauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "das Heimspiel, das dem 17. März am nächsten liegt"

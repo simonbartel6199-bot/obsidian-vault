@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "1188"
@@ -22,7 +23,7 @@ Der Brückenkrieg: Die Burgmannen verlangen an der Andekamsbrücke Zoll auch von
 - Über zwanzig Männer sterben, viele davon fallen in die Schlucht.
 
 ## Verbunden mit
-- Epoche: [[Die Ritterfehden (Epoche)]]
+- Epoche: [[Die Ritterfehden (Epoche)]] · [[Vorland]]
 - Personen: [[Geoffroi]] · [[Hamon]]
 
 ## Fundstellen

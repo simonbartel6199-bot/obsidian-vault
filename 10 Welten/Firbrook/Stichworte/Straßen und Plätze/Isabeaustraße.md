@@ -1,5 +1,6 @@
 ---
 typ: straße
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Südostachse"]
 liegt_in: ["[[Kirchacker]]"]
@@ -19,7 +20,7 @@ Grenze zu Gartenfeld, vom Bahnhof an den Betriebshöfen vorbei zur Rennstrecke, 
 - Name nach: Isabeau Fitz-Néel, die in den 1930ern die Rennstrecke bauen ließ, zu der die Straße führt
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Isabeau Fitz-Néel]] · [[Néel]] · [[Heizkraftwerk (Tal)]] · [[Rennstrecke mit ihren Bauten (Tal)]]
+- [[Kirchacker]] · [[Isabeau Fitz-Néel]] · [[Néel]] · [[Heizkraftwerk (Tal)]] · [[Rennstrecke mit ihren Bauten (Tal)]] · [[Gartenfeld]]
 
 ## Fundstellen
 - [[Viertelband_Ost]]
@@ -90,6 +91,8 @@ Grenze zu Gartenfeld, vom Bahnhof an den Betriebshöfen vorbei zur Rennstrecke, 
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#Automobilclub Salzpass]]
   - [[Themenband_Vereine_und_Sport#6 · Sportstätten]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#15 · Ein Adventsabend]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#1 · Überblick]]
   - [[Themenband_Wirtschaft_und_Handel#7 · Kirchacker]]

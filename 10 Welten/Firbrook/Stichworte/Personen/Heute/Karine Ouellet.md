@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00571
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00571"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schafalm; die Hunde von Iolo Asselin helfen beim Auf- und Abtrieb
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Delyth Robertson]]
+- [[Kirchacker]] · [[Delyth Robertson]] · [[Gaël Dumont]] · [[Lärchengipfel]] · [[Iolo Asselin]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

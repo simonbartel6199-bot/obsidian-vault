@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01352
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01352"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Tochter von Roxanne Leduc und Fearghal Cyr; will Tierärztin werden, fährt jeden Morgen mit der Linie 2 in die Stadt und lernt im Zug die lateinischen Namen der Knochen
 
 ## Verbunden mit
-- [[Glenhaven]]
+- [[Glenhaven]] · [[Roxanne Leduc]] · [[Fearghal Cyr]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

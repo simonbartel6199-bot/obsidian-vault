@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Ravenpeak-Biwak"]
 liegt_in: ["[[Gebirge]]"]

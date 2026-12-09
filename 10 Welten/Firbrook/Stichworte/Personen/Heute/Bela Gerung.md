@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00250
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00250"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Führt im Advent die Laternenführung mit Fackeln
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Conor MacQuarrie]] · [[Elen von Eporedor]] · [[Freya Sinclair]] · [[Iona Palmer]] · [[Torin Ashby]]
+- [[Unterstadt]] · [[Conor MacQuarrie]] · [[Elen von Eporedor]] · [[Freya Sinclair]] · [[Iona Palmer]] · [[Torin Ashby]] · [[Burgweg]] · [[Laternenführung auf der Burg]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

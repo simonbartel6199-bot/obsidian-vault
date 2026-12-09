@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "1236"
@@ -22,7 +23,7 @@ Die Hochzeit: Erste Ehe zwischen einem keltischen und einem normannischen Ritter
 - Seine Männer folgen ihm, nicht ohne zuvor die Tafel umzuwerfen.
 
 ## Verbunden mit
-- Epoche: [[Die Ritterfehden (Epoche)]]
+- Epoche: [[Die Ritterfehden (Epoche)]] · [[Vorland]]
 - Personen: [[Aelis]] · [[Néel]] · [[Segovesos]] · [[Waleran]]
 
 ## Fundstellen

@@ -556,3 +556,21 @@ Den Rest von rund 450.000 € zahlt die Stadt aus dem Gästebeitrag, der im Jahr
 | **Nach dem Fest** | Nach dem 6. Januar machen einige Läden zwei Wochen Ferien, und die Stadt wird so still wie im ganzen Jahr nicht. |
 
 Die Stadt lebt mit ihren Gästen und nicht für sie. Gestritten wird im Rat und am Stammtisch, und am Ende findet sich eine Regel, mit der alle leben können.
+
+## 15 · Ein Adventsabend *(Entwurf)*
+
+*Ein Mittwoch in der zweiten Adventswoche, mit Lars Krismes von den Stadtwerken.*
+
+**Halb vier.** Lars Krismes fährt mit dem Transporter der Stadtwerke vom Betriebshof an der Isabeaustraße in die Neustadt. Seit Mittag schneit es leise, auf den Dächern der Buden liegt eine dünne weiße Schicht. Am Litumaraplatz ist eine Kette in der Nacht ausgefallen; er tauscht zwei Stecker, prüft die Leitung und ist fertig, bevor es dämmert.
+
+**Halb fünf.** Um 16:25 geht die Sonne hinter den Graten unter. In der Zunftgasse gehen die Sterne an, in der Isobelgasse die Glocken, in der Diviciacosstraße die Schneeflocken, eine Gasse nach der anderen, wie er es im November eingestellt hat. Im Fenster der Glasbläserei hängen Kaspar Fabers Kugeln so dicht, dass das Licht der Gasse in ihnen hundertmal wiederkehrt; Gottfried Faber hebt hinter der Scheibe den Pinsel zum Gruß.
+
+**Fünf.** Am Hauptplatz ist es jetzt dunkel. Die Weißtanne im Brunnen leuchtet mit ihren Sternen aus Stroh und Messing, die Laternen auf dem Beckenrand brennen, und am Stand der Feuerwehr schenken die ersten aus, unter der Woche ab fünf. Lars holt sich einen Kinderpunsch, weil er noch fährt, und bleibt am Kettenkarussell stehen, wo die Kinder ihre Runden drehen. Es ist ein Werktag; man kommt gut durch, und an den Buden kennt man sich.
+
+**Sechs.** Das Glockenspiel der Kathedrale beginnt. Eine Viertelstunde lang klingen die alten Lieder über den Platz, „Macht hoch die Tür“, „Es ist ein Ros entsprungen“, „Kommet, ihr Hirten“, und zum Schluss das Lied der Säumer. Der Platz wird leise. Ein Kind fragt seine Mutter, warum alle stehen bleiben; sie sagt, das mache man so, seit die Säumer im Herbst heimkamen.
+
+**Sieben.** Lars fährt hinaus nach Klosterbrunn. Die Cottages haben Kerzen in den bleiverglasten Fenstern, über jedem Dach steigt Rauch, auf dem Vorplatz des Klosters steht der große Baum mit roten, goldenen und weißen Kugeln. Aus der Kirche klingt das Adventskonzert der Woche; er setzt sich hinten in die letzte Bank, bis die Orgel verklingt. Danach prüft er die Lichterkronen auf den Kuppelhauben des Kurhotels, von unten, mit dem Fernglas.
+
+**Neun.** Zurück in der Neustadt schließen die Buden. Eine halbe Stunde später ist Ausschankende, und Aliza Le Meur fährt mit der kleinen Kehrmaschine zwischen den leeren Buden hindurch. Lars und sie nicken sich zu, wie jeden Abend im Advent.
+
+**Elf.** Um 23 Uhr gehen die Lichter über den Gassen aus. Nur die Laternen brennen noch, der Baum im Brunnen und die Sterne im Tambour der Kathedrale. Oben auf der Burg leuchten zwischen den Zinnen die Laternen des Zwingers. Lars fährt nach Hause, und hinter ihm schneit es weiter auf den stillen Platz.

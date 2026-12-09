@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00542
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00542"]
@@ -20,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - kam auf Empfehlung von Torwarttrainer Piotr Wójcik; Ersatzmann ohne Murren, bester Kartenspieler im Mannschaftsbus
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]]
+- [[Firbrook Athletic 1900]] · [[Piotr Wójcik]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Kader der Saison]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01350
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01350"]
@@ -26,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Steht mit Franz auf dem Wochenmarkt und rechnet abends die Bücher, weil Franz lieber im Stall steht
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Franz Ohse]]
+- [[Glenhaven]] · [[Franz Ohse]] · [[Weihnachtsmarkt der Stadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

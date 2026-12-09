@@ -1,5 +1,6 @@
 ---
 typ: brauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Glockenspiel der Kathedrale"]
 wann: "zur vollen Stunde; 12 Uhr; im Advent jeden Abend um 18 Uhr, etwa 15 Minuten"
@@ -44,3 +45,4 @@ Glockenspiel: Nikolausruf, mittags ein Lied nach dem Kirchenjahr
   - [[Themenband_Weihnachten_und_Advent#2 · Woher es kommt]]
   - [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
   - [[Themenband_Weihnachten_und_Advent#10 · Musik und Kirche]]
+  - [[Themenband_Weihnachten_und_Advent#15 · Ein Adventsabend]]

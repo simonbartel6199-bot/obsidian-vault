@@ -1,5 +1,6 @@
 ---
 typ: epoche
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Die Normannen"]
 kapitel: 7
@@ -22,7 +23,7 @@ Im Spätsommer 1049 kommen Reiter über den Salzpass, wie das Tal sie nie gesehe
 - Abschnitt: Das Hospiz und der Orden
 
 ## Verbunden mit
-- Ereignisse: [[Eroberung durch die Normannen (1049)]] · [[Der Aufstand der Talleute (1051–1053)]] · [[Die Lawine am Kloster (1094)]] · [[Gründung der Burg (um 1150)]]
+- Ereignisse: [[Eroberung durch die Normannen (1049)]] · [[Der Aufstand der Talleute (1051–1053)]] · [[Die Lawine am Kloster (1094)]] · [[Gründung der Burg (um 1150)]] · [[Salzpass]]
 - Personen: [[Abt Ilbert]] · [[Bruder Baudri]] · [[Esunertos]] · [[Fürst Moritasgos]] · [[Fürst Viridomaros]] · [[Mahaut]] · [[Néel]] · [[Tancrède]]
 - davor und danach: [[Zoll, Blut und Nordmänner (Epoche)]] · [[Die Ritterfehden (Epoche)]]
 

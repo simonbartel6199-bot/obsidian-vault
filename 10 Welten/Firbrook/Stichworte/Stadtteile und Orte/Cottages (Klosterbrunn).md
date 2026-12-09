@@ -1,5 +1,6 @@
 ---
 typ: teilgebiet
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Cottages"]
 liegt_in: "[[Klosterbrunn]]"
@@ -23,7 +24,7 @@ Dahinter die Cottages bis an den Stadtrand mit Wiesen und Wäldchen.
 - Rund 1.820 freistehende Cottages auf 2,63 km², dazu rund 1.550 Nebengebäude aus demselben Stein im Garten; die Cottages zusammen bedecken nur rund 12,6 ha, der Rest ist Garten, Wiese und Wald.
 
 ## Verbunden mit
-- [[Klosterbrunn]]
+- [[Klosterbrunn]] · [[Isla-Hochschule]] · [[Reginald Pemberton]] · [[Fischerwiek]] · [[Firwater]] · [[Mühlkanal]] · [[Shona MacPhail]]
 
 ## Fundstellen
 - [[Viertelband_Nordwest]]
@@ -64,6 +65,7 @@ Dahinter die Cottages bis an den Stadtrand mit Wiesen und Wäldchen.
   - [[Themenband_Infrastruktur#4 · Fernwärme]]
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]
+  - [[Themenband_Weihnachten_und_Advent#15 · Ein Adventsabend]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#6 · Klosterbrunn]]
 - [[Viertelband_West]]

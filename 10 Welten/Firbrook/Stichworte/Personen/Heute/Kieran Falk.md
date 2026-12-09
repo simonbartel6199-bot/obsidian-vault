@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00587
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00587"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - War zwanzig Jahre Bergführer und erzählt das jedem, der nach dem Wetter fragt, und manchem, der nicht fragt
 
 ## Verbunden mit
-- [[Neustadt]] · [[Sylvie Gagnon]]
+- [[Neustadt]] · [[Sylvie Gagnon]] · [[Untertorstraße]] · [[Salzstraße]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
