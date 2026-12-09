@@ -238,3 +238,5 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Schafe; Wolle im Jahr | rund 1.600; rund 5 | Tiere; t | TB LAF 12 |
 | Acker: Getreide / Kartoffeln und Hafer / Gemüse / Christbäume / Kleegras / Brache | 380 / 120 / 35 / 30 / 30 / 5 = 600 | ha | TB LAF 12 |
 | Betriebshelfer der Genossenschaft; Ausbildungsberufe auf den Höfen | 2; 6 | Personen; Berufe | TB LAF 13 |
+| Alpgeld beider Almgenossenschaften im Jahr | rund 75.000 (1.240 Kuhrechte × 60) | € | TB LAF 14 |
+| Arbeitsplätze in Land-, Alm- und Forstwirtschaft; Anteil Förderung am Einkommen der Höfe | rund 245; gut ein Drittel | Arbeitsplätze; Anteil | TB LAF 14 |

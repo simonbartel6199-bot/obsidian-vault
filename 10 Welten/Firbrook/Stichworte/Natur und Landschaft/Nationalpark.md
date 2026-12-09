@@ -87,6 +87,7 @@ Der Nationalpark umfasst ca. 407 km², das ganze Gebirge außerhalb der Gemeinde
   - [[Themenband_Land_Alm_und_Forstwirtschaft#1 · Überblick]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#9 · Bergwald und Schutzwald]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#10 · Talwald, Holz und Jagd]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#14 · Wer trägt und bezahlt]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#7 · Bergbahnen und Gebirge]]
 - [[Themenband_Vereine_und_Sport]]

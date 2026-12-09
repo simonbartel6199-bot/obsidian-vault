@@ -428,3 +428,34 @@ Was erlegt wird, wird ganz verwertet: Das Fleisch geht an die Wirtshäuser, etwa
 Wer studieren will, geht aus dem Tal, wie Gabin Boudreau, der Agrarwirtschaft studiert hat; viele kommen danach zurück.
 
 **Beratung und Geld.** Die Landwirtschaftsbehörde sitzt außerhalb des Tals; ihr Berater hält einmal im Monat Sprechstunde in der Molkerei. Die Höfe bekommen die Ausgleichszulage für Berggebiete und Geld für die Almen, für alte Rassen und für den Biolandbau. Den Antrag macht jeder Hof selbst; wer nicht weiterkommt, fragt Elspeth Rochon, die die Kasse der Sommerweiden führt.
+
+## 14 · Wer trägt und bezahlt
+
+| Träger | Was ihm gehört oder was er trägt | Woher das Geld kommt |
+|---|---|---|
+| **Die Höfe**, Familien | Hof, Vieh, Weiden, Hofwald, eigene Maschinen, Hofläden und Käsereien | Verkauf von Milch, Käse, Fleisch, Wolle, Getreide, Kartoffeln und Christbäumen; Förderung |
+| **Die Genossenschaft der Höfe** | Molkerei, Maschinenhof, die zwei Betriebshelfer | Milch und Käse der Molkerei, Maschinenmiete, Beiträge der Mitglieder |
+| **Almgenossenschaft Sommerweiden** | Weiderecht auf den Ostalmen, die drei Hütten, Almbuch, Lohn von Hirten und Sennerinnen | Alpgeld (rund 560 Kuhrechte × 60 €), Alpkäse, Almförderung |
+| **Almgenossenschaft Warmes Land** | Weiderecht auf den Nord- und Westalmen, die fünf Hütten, Almbuch, Lohn von Hirten und Sennerinnen | Alpgeld (rund 680 Kuhrechte × 60 €), Alpkäse, Almförderung |
+| **Das Land** | Bergwald und Schutzwald, die beiden Reviere im Forsthaus | Landeshaushalt; Holz aus dem Bergwald |
+| **Die Stadt** | Stadtwald und Auwald; Amt 69 Nationalpark mit Rangern und Waldarbeitern | Stadthaushalt; Holz aus dem Stadtwald |
+| **Die Ehrbare Käsergilde vom Tal** | Siegel, Käsepreis, Gildengericht | Beiträge der rund 30 Mitgliedshöfe, Siegelgebühr je Laib |
+| **Außerhalb des Tals** | Landwirtschaftsbehörde, Berufsschule | Land |
+
+**Was die Höfe verdienen.** Reich wird im Tal keiner vom Hof. Die meisten Höfe leben von mehreren Dingen zugleich: Milch und Käse, Fleisch und Hofladen, Pensionspferde, Gäste auf dem Hof, ein Nebenerwerb. Gut ein Drittel des Einkommens kommt aus der Förderung für Berggebiet, Almen, alte Rassen und Biolandbau, wie bei Bergbauern üblich.
+
+**Was die Almen kosten.** Die beiden Genossenschaften nehmen im Jahr zusammen rund 75.000 € Alpgeld ein, dazu den Alpkäse und die Almförderung. Davon zahlen sie Hirten und Sennerinnen für gut 90 Tage und die Versorgungsfahrten. Die Hütten halten die Mitglieder im Gemeinwerk selbst instand; größere Arbeiten zahlt die Genossenschaft aus der Rücklage.
+
+**Arbeitsplätze.**
+
+| Wo | Arbeitsplätze, rund |
+|---|---|
+| Höfe der Stadt, Familien und Angestellte | 45 |
+| Einzelhöfe, Ranches, Höfe von Neelville und Nebenerwerbe | 85 |
+| Molkerei, Maschinenhof, Betriebshelfer | 60 |
+| Forst: beide Reviere, Holzfäller, Rückerin | 15 |
+| Almen im Sommer, Hirten und Sennerinnen | 10 |
+| Gärtnereien, Spinnerei, Tierärztinnen, Hufschmiede, Landmaschinen | 30 |
+| **zusammen** | **rund 245** |
+
+Das Sägewerk und die Metzgereien zählen beim Gewerbe und Handel (Themenband Wirtschaft und Handel).
