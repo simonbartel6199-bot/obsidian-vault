@@ -31,6 +31,6 @@ Mairi, die Meisterin des Spitals der Nuala, holt die alten Regeln der Nuala aus 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-65 · Spital der Nuala · A]]
 - [[Geschichtsbuch#Die zweite Pest (1566)]]
-- [[Themenband_Gesundheitsversorgung#11 · Was quer liegt]]
+- [[Themenband_Gesundheitsversorgung#12 · Was quer liegt]]
 - [[Viertelband_Nordwest#1566 und 1591–1597 · Pest und Hexenprozesse]]
 - [[Viertelband_Nordwest#Die Straßen]]

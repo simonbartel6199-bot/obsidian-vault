@@ -31,4 +31,4 @@ Die Kurdirektorin Gillian Talbot erkennt das als Erste.
 - [[Gebaeudefuehrer#ST-15 · Tourist-Information · B]]
 - [[Gebaeudefuehrer#ST-59 · Kuranlage · A]]
 - [[Geschichtsbuch#Das Winterwunderland (1960er)]]
-- [[Themenband_Gesundheitsversorgung#8 · Die Kur an der Quelle]]
+- [[Themenband_Gesundheitsversorgung#9 · Die Kur an der Quelle]]

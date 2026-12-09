@@ -32,7 +32,7 @@ durch Kanal- und Bahnhofsviertel über die vorhandenen Straßen, über die Ringb
 - Kirchacker: Name nach: bleibt
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Fischerwiek]] · [[Klosterbrunn]] · [[Unterstadt]] · [[Kirchacker]] · [[Feuerwache (Kirchacker)]] · [[Wache Nordwest (Klosterbrunn)]] · [[Ategnatastraße]] · [[Senovirastraße]] · [[Isabeaustraße]] · [[Weihnachtsbahn]]
+- [[Gartenfeld]] · [[Fischerwiek]] · [[Klosterbrunn]] · [[Unterstadt]] · [[Kirchacker]] · [[Feuerwache (Kirchacker)]] · [[Wache Nordwest (Klosterbrunn)]] · [[Ategnatastraße]] · [[Senovirastraße]] · [[Isabeaustraße]] · [[Weihnachtsbahn]] · [[Yannick Arsenault]]
 
 ## Fundstellen
 - [[Viertelband_Gartenfeld]]
@@ -139,6 +139,7 @@ durch Kanal- und Bahnhofsviertel über die vorhandenen Straßen, über die Ringb
   - [[Themenband_Gesundheitsversorgung#3 · Das Medizinische Versorgungszentrum]]
   - [[Themenband_Gesundheitsversorgung#4 · Praxen und Apotheken in den Vierteln]]
   - [[Themenband_Gesundheitsversorgung#Haus am Eannaplatz in Kirchacker]]
+  - [[Themenband_Gesundheitsversorgung#6 · Ambulante Pflege]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#1 · Überblick]]
   - [[Themenband_Infrastruktur#6 · Straßen, Brücken und Pässe]]

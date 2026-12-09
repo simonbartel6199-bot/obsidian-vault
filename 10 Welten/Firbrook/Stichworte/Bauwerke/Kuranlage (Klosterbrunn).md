@@ -50,7 +50,7 @@ Baujahre 1834 (Badehaus), 1892–1895 (Trinkhalle mit Wandelhalle), 1895 (Brunne
   - [[Terminregister#Advent und Weihnachten]]
 - [[Themenband_Gesundheitsversorgung]]
   - [[Themenband_Gesundheitsversorgung#1 · Überblick]]
-  - [[Themenband_Gesundheitsversorgung#8 · Die Kur an der Quelle]]
+  - [[Themenband_Gesundheitsversorgung#9 · Die Kur an der Quelle]]
 - [[Themenband_Kultur_und_Medien]]
   - [[Themenband_Kultur_und_Medien#3 · Säle und Bühnen]]
 - [[Viertelband_Nordwest]]

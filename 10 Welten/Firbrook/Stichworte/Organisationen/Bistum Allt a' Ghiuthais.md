@@ -24,7 +24,7 @@ Bistum des Tals mit der Kathedrale St. Nikolaus als Bischofskirche.
 - Camulogenos, der erste Bischof, legt mit Iantumara den Grundstein
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Bischof Camulogenos]] · [[Abtei St. Johannes]] · [[Iantumara]]
+- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Bischof Camulogenos]] · [[Abtei St. Johannes]] · [[Iantumara]] · [[Morag Gallagher]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Kathedrale]]
@@ -52,6 +52,8 @@ Bistum des Tals mit der Kathedrale St. Nikolaus als Bischofskirche.
   - [[Stadtbuch#Glaube]]
 - [[Terminregister]]
   - [[Terminregister#Wöchentlich]]
+- [[Themenband_Gesundheitsversorgung]]
+  - [[Themenband_Gesundheitsversorgung#6 · Ambulante Pflege]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
   - [[Themenband_Kirchen_und_Glaube#2 · Das Bistum und die Kathedrale]]

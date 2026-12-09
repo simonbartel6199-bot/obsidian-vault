@@ -32,7 +32,7 @@ Kurkonzert im Musikpavillon
   - [[Terminregister#Sommer]]
   - [[Terminregister#Aus Themenband Gesundheitsversorgung · 2026-12-07]]
 - [[Themenband_Gesundheitsversorgung]]
-  - [[Themenband_Gesundheitsversorgung#8 · Die Kur an der Quelle]]
+  - [[Themenband_Gesundheitsversorgung#9 · Die Kur an der Quelle]]
 - [[Themenband_Kultur_und_Medien]]
   - [[Themenband_Kultur_und_Medien#5 · Musik]]
   - [[Themenband_Kultur_und_Medien#13 · Wer trägt und bezahlt]]

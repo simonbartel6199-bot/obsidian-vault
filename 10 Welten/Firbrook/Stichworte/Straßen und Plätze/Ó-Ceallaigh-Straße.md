@@ -45,4 +45,4 @@ die Straße an der Nord- und Westseite des Krankenhauses
   - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]
   - [[Themenband_Gesundheitsversorgung#4 · Praxen und Apotheken in den Vierteln]]
   - [[Themenband_Gesundheitsversorgung#Haus MacPhail am Krankenhaus]]
-  - [[Themenband_Gesundheitsversorgung#11 · Was quer liegt]]
+  - [[Themenband_Gesundheitsversorgung#12 · Was quer liegt]]

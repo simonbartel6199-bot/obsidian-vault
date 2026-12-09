@@ -112,7 +112,7 @@ Süd- und Westgang des Kreuzgangs und die Gärten auf dem Rundweg sind tagsüber
 | **Angebot** | Trinkkuren und Bäder mit dem Wasser der heiligen Quelle, Konzerte im Kurhaus, sonntags das Kurorchester im Pavillon |
 | **Eintritt** | Park und Wandelhalle frei; ein Glas aus der Quelle in der Trinkhalle frei mit Gästekarte; Bad ab **12 €** |
 | **Kurgäste** | rund **25.000** im Jahr, die meisten eine Woche; rund **150.000** Übernachtungen |
-| **Träger** | die Stadt, Kurdirektion unter Mirren Hargreaves (Themenband Gesundheitsversorgung, Kapitel 8); das Kurhotel unter Amber Prescott |
+| **Träger** | die Stadt, Kurdirektion unter Mirren Hargreaves (Themenband Gesundheitsversorgung, Kapitel 9); das Kurhotel unter Amber Prescott |
 
 Seit 1834 kommen die Gäste wegen des Wassers. Der Kurpark vor dem Westrand von Klosterbrunn ist der ruhigste Ort der Stadt. Morgens gehen die Kurgäste durch die Wandelhalle und trinken ihr Glas am Brunnenpavillon, mittags sitzen sie auf der Terrasse des Kurhotels. Im Sommer fährt Roy Crabtree mit dem Pferdeomnibus vom Nordtor zum Park. Sonntags spielt die Kurkapelle, und am Teich füttern die Kinder die Enten.
 

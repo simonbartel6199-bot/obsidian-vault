@@ -49,7 +49,7 @@ Baujahre 1914 · später Jugendstil wie die jüngeren Pavillons des Krankenhause
 - [[Stadtbuch]]
   - [[Stadtbuch#Sicherheit und Gesundheit]]
 - [[Themenband_Gesundheitsversorgung]]
-  - [[Themenband_Gesundheitsversorgung#9 · Rettungsdienst, Luftrettung und Bergwacht]]
+  - [[Themenband_Gesundheitsversorgung#10 · Rettungsdienst, Luftrettung und Bergwacht]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#1902–1930 · Das Krankenhaus]]
   - [[Viertelband_Nordwest#3 · Straßen und Bebauung]]

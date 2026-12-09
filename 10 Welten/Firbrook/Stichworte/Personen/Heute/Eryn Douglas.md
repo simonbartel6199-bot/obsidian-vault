@@ -27,5 +27,5 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]
-- [[Themenband_Gesundheitsversorgung#7 · Hebammen und Geburt]]
+- [[Themenband_Gesundheitsversorgung#8 · Hebammen und Geburt]]
 - [[Viertelband_Ost#13 · Menschen]]

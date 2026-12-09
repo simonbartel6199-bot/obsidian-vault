@@ -31,6 +31,6 @@ Im Jahr 1834 baut der Badearzt Osian Lovel an der Quelle das erste Badehaus mit 
 - [[Gebaeudefuehrer#ST-58 · Kurpark · B]]
 - [[Gebaeudefuehrer#ST-59 · Kuranlage · A]]
 - [[Geschichtsbuch#Die Kurstadt (1834)]]
-- [[Themenband_Gesundheitsversorgung#8 · Die Kur an der Quelle]]
+- [[Themenband_Gesundheitsversorgung#9 · Die Kur an der Quelle]]
 - [[Viertelband_Nordwest#1834 · Das Badehaus]]
 - [[Viertelband_Nordwest#Die Straßen]]

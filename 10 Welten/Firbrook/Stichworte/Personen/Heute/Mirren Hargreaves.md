@@ -26,4 +26,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Klosterbrunn]] · [[Gillian Talbot]] · [[Neujahrsgeläut]]
 
 ## Fundstellen
-- [[Themenband_Gesundheitsversorgung#8 · Die Kur an der Quelle]]
+- [[Themenband_Gesundheitsversorgung#9 · Die Kur an der Quelle]]

@@ -120,7 +120,7 @@ Grenze zur Unterstadt, vom Nordtor an Stadtverwaltung, Friedhof und Stadion vorb
   - [[Themenband_Behoerden#8 · Gesundheitsamt]]
   - [[Themenband_Behoerden#10 · Was quer liegt]]
 - [[Themenband_Gesundheitsversorgung]]
-  - [[Themenband_Gesundheitsversorgung#10 · Gesundheitsamt]]
+  - [[Themenband_Gesundheitsversorgung#11 · Gesundheitsamt]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#1 · Überblick]]
   - [[Themenband_Infrastruktur#2 · Wasser]]

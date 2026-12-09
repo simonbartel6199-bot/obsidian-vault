@@ -49,7 +49,7 @@ der Platz vor der Feldkirche
   - [[Themenband_Gesundheitsversorgung#1 · Überblick]]
   - [[Themenband_Gesundheitsversorgung#3 · Das Medizinische Versorgungszentrum]]
   - [[Themenband_Gesundheitsversorgung#Haus am Eannaplatz in Kirchacker]]
-  - [[Themenband_Gesundheitsversorgung#12 · Wenn man krank wird]]
+  - [[Themenband_Gesundheitsversorgung#13 · Wenn man krank wird]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Die Feldkirche in Kirchacker]]
 - [[Themenband_Weihnachten_und_Advent]]

@@ -25,6 +25,6 @@ südliche Hintergasse, 5 m, mit Kita und Spielplatz
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#3 · Struktur]]
 - [[Themenband_Gesundheitsversorgung]]
-  - [[Themenband_Gesundheitsversorgung#7 · Hebammen und Geburt]]
+  - [[Themenband_Gesundheitsversorgung#8 · Hebammen und Geburt]]
 - [[Themenband_Kitas]]
   - [[Themenband_Kitas#3 · Die Kitas in den Dörfern]]

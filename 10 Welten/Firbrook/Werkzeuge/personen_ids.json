@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1369,
+ "naechste": 1373,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -13700,6 +13700,46 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Bürgermeister a. D"
+  },
+  {
+   "id": "FB-P-01369",
+   "seit": "2026-12-09",
+   "name": "Morag Gallagher",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Morag Gallagher.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Sozialstation St. Nikolaus; Leiterin der Sozialstation St. Nikolaus"
+  },
+  {
+   "id": "FB-P-01370",
+   "seit": "2026-12-09",
+   "name": "Benoît Lévesque",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Benoît Lévesque.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Diakoniestation im Tal; Leiter der Diakoniestation im Tal"
+  },
+  {
+   "id": "FB-P-01371",
+   "seit": "2026-12-09",
+   "name": "Yannick Arsenault",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Yannick Arsenault.md",
+   "geburtsjahr": 1981,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Pflegedienst Arsenault; Inhaber des Pflegedienstes Arsenault"
+  },
+  {
+   "id": "FB-P-01372",
+   "seit": "2026-12-09",
+   "name": "Gaëlle Tremblay",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gaëlle Tremblay.md",
+   "geburtsjahr": 1987,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Malteser Ambulante Pflege und Hausnotruf; Leiterin Ambulante Pflege und Hausnotruf der Malteser"
   }
  ],
  "weltjahr": 2026,

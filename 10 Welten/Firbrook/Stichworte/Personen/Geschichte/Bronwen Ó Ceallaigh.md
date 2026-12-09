@@ -33,6 +33,6 @@ Die Ärztin Bronwen Ó Ceallaigh, eine der ersten Frauen, die im Land ein Ärzte
 - [[Geschichtsbuch#Bahnhof, Straßenbahn und Krankenhaus (um 1900)]]
 - [[Themenband_Gesundheitsversorgung#1 · Überblick]]
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]
-- [[Themenband_Gesundheitsversorgung#11 · Was quer liegt]]
+- [[Themenband_Gesundheitsversorgung#12 · Was quer liegt]]
 - [[Viertelband_Nordwest#1902–1930 · Das Krankenhaus]]
 - [[Viertelband_Nordwest#Die Straßen]]

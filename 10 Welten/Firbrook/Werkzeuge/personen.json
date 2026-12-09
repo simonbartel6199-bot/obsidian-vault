@@ -18724,7 +18724,7 @@
   "name": "Dr. Valérie Côté",
   "alter": 48,
   "rolle": "Hausärztin",
-  "text": "die erste Praxis links im Versorgungszentrum; macht donnerstags die Visite im Haus am Eannaplatz, hat vormittags Sprechstunde und fährt an jedem Werktag nachmittags mit ihrer Rollenden Praxis in eines der Dörfer (Kapitel 6).",
+  "text": "die erste Praxis links im Versorgungszentrum; macht donnerstags die Visite im Haus am Eannaplatz, hat vormittags Sprechstunde und fährt an jedem Werktag nachmittags mit ihrer Rollenden Praxis in eines der Dörfer (Kapitel 7).",
   "band": "Themenband_Gesundheitsversorgung",
   "abschnitt": "3 · Das Medizinische Versorgungszentrum",
   "kopf": [
@@ -18919,17 +18919,129 @@
   "art": "prosa"
  },
  {
+  "name": "Morag Gallagher",
+  "alter": 58,
+  "rolle": "Sozialstation St. Nikolaus",
+  "text": "katholische Kirche, Bistum Allt a' Ghiuthais · Neustadt, Untertorstraße 12 · rund 90 · rund 230",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "6 · Ambulante Pflege *(Entwurf)*"
+  ],
+  "zeile": 200,
+  "art": "zelle"
+ },
+ {
+  "name": "Benoît Lévesque",
+  "alter": 54,
+  "rolle": "Diakoniestation im Tal",
+  "text": "die evangelischen Gemeinden · Gartenfeld, Herluinstraße 54 · rund 70 · rund 180",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "6 · Ambulante Pflege *(Entwurf)*"
+  ],
+  "zeile": 201,
+  "art": "zelle"
+ },
+ {
+  "name": "Yannick Arsenault",
+  "alter": 45,
+  "rolle": "Pflegedienst Arsenault",
+  "text": "privat, inhabergeführt · Kirchacker, Aubry-Ring 310 · rund 40 · rund 100",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "6 · Ambulante Pflege *(Entwurf)*"
+  ],
+  "zeile": 202,
+  "art": "zelle"
+ },
+ {
+  "name": "Gaëlle Tremblay",
+  "alter": 39,
+  "rolle": "Malteser Ambulante Pflege und Hausnotruf",
+  "text": "Malteser, wie der Rettungsdienst · am Standort des Katastrophenschutzes an der Isabeaustraße · rund 50 · rund 140, dazu der Hausnotruf",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "6 · Ambulante Pflege *(Entwurf)*"
+  ],
+  "zeile": 203,
+  "art": "zelle"
+ },
+ {
+  "name": "Morag Gallagher",
+  "alter": 58,
+  "rolle": "Leiterin der Sozialstation St. Nikolaus",
+  "text": "*(Entwurf)* — Krankenschwester, kam vom Krankenhaus zur Sozialstation, weil sie die Leute zu Hause sehen wollte; fährt selbst noch die Frühtour durch die Unterstadt und kennt jede Haustür, die klemmt.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "6 · Ambulante Pflege *(Entwurf)*"
+  ],
+  "zeile": 210,
+  "art": "prosa"
+ },
+ {
+  "name": "Benoît Lévesque",
+  "alter": 54,
+  "rolle": "Leiter der Diakoniestation im Tal",
+  "text": "*(Entwurf)* — Altenpfleger aus Neelville, singt beim Waschen leise mit, wenn das Radio läuft, und hat die Station von vier auf siebzig Leute gebracht.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "6 · Ambulante Pflege *(Entwurf)*"
+  ],
+  "zeile": 212,
+  "art": "prosa"
+ },
+ {
+  "name": "Yannick Arsenault",
+  "alter": 45,
+  "rolle": "Inhaber des Pflegedienstes Arsenault",
+  "text": "*(Entwurf)* — gelernter Krankenpfleger, hat den Dienst vor fünfzehn Jahren mit zwei Autos gegründet; macht die Dienstpläne nachts am Küchentisch und nimmt Touren nach Candlewick am liebsten selbst.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "6 · Ambulante Pflege *(Entwurf)*"
+  ],
+  "zeile": 214,
+  "art": "prosa"
+ },
+ {
+  "name": "Gaëlle Tremblay",
+  "alter": 39,
+  "rolle": "Leiterin Ambulante Pflege und Hausnotruf der Malteser",
+  "text": "*(Entwurf)* — Notfallsanitäterin, die nach zehn Jahren auf dem RTW in die Pflege wechselte; hat den Hausnotruf so eingerichtet, dass nachts dieselbe Leitstelle abnimmt wie für den Rettungsdienst.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "6 · Ambulante Pflege *(Entwurf)*"
+  ],
+  "zeile": 216,
+  "art": "prosa"
+ },
+ {
   "name": "Saga Rushworth",
   "alter": 32,
   "rolle": "Hebamme",
   "text": "hat in fünf Jahren rund dreihundert Kinder des Tals auf die Welt geholt und schreibt jedem einen Zettel mit Datum, Uhrzeit und Wetter; wohnt über der Apotheke am Park und hört nachts das Telefon schon im Schlaf.",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "7 · Hebammen und Geburt",
+  "abschnitt": "8 · Hebammen und Geburt",
   "kopf": [
    "Themenband Gesundheitsversorgung",
-   "7 · Hebammen und Geburt"
+   "8 · Hebammen und Geburt"
   ],
-  "zeile": 214,
+  "zeile": 242,
   "art": "prosa"
  },
  {
@@ -18938,12 +19050,12 @@
   "rolle": "Hebamme",
   "text": "fährt zu den Familien in der Stadt und in den Dörfern (Buch der Menschen).",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "7 · Hebammen und Geburt",
+  "abschnitt": "8 · Hebammen und Geburt",
   "kopf": [
    "Themenband Gesundheitsversorgung",
-   "7 · Hebammen und Geburt"
+   "8 · Hebammen und Geburt"
   ],
-  "zeile": 216,
+  "zeile": 244,
   "art": "prosa"
  },
  {
@@ -18952,12 +19064,12 @@
   "rolle": "Kurdirektorin",
   "text": "in Klosterbrunn aufgewachsen; ihre Großmutter hat unter Gillian Talbot in der Trinkhalle das Wasser ausgeschenkt. Hat draußen Tourismus studiert, in einem Kurort am Meer gearbeitet und leitet die Kur seit acht Jahren. Hat die Kurkonzerte wieder an jedem Sonntag eingeführt und trinkt jeden Morgen als Erste ein Glas aus dem Brunnen im Brunnenhaus, „damit ich weiß, wovon ich rede“.",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "8 · Die Kur an der Quelle",
+  "abschnitt": "9 · Die Kur an der Quelle",
   "kopf": [
    "Themenband Gesundheitsversorgung",
-   "8 · Die Kur an der Quelle"
+   "9 · Die Kur an der Quelle"
   ],
-  "zeile": 231,
+  "zeile": 259,
   "art": "prosa"
  },
  {

@@ -27,5 +27,5 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]
-- [[Themenband_Gesundheitsversorgung#7 · Hebammen und Geburt]]
+- [[Themenband_Gesundheitsversorgung#8 · Hebammen und Geburt]]
 - [[Viertelband_Nordwest#13 · Menschen]]

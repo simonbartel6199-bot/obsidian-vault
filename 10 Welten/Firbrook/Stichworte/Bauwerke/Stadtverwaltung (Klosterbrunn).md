@@ -49,7 +49,7 @@ Baujahre 1903–1906 · Belle Époque in ihrer prunkvollsten Form, an allen Seit
 - [[Themenband_Behoerden]]
   - [[Themenband_Behoerden#8 · Gesundheitsamt]]
 - [[Themenband_Gesundheitsversorgung]]
-  - [[Themenband_Gesundheitsversorgung#10 · Gesundheitsamt]]
+  - [[Themenband_Gesundheitsversorgung#11 · Gesundheitsamt]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#1892–1906 · Die Kur]]
   - [[Viertelband_Nordwest#3 · Straßen und Bebauung]]

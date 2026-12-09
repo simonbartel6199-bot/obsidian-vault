@@ -19,7 +19,7 @@ vom Untertor im Norden an die Nordecke des Platzes, zwischen Rathaus und Kathedr
 - Name nach: dem Untertor zur alten Unterstadt, um 1220
 
 ## Verbunden mit
-- [[Neustadt]] · [[Unterstadt]]
+- [[Neustadt]] · [[Unterstadt]] · [[Morag Gallagher]]
 
 ## Fundstellen
 - [[Viertelband_Altstadt]]
@@ -48,6 +48,8 @@ vom Untertor im Norden an die Nordecke des Platzes, zwischen Rathaus und Kathedr
   - [[Stadtband#Straßenbahn]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Wie man hinkommt]]
+- [[Themenband_Gesundheitsversorgung]]
+  - [[Themenband_Gesundheitsversorgung#6 · Ambulante Pflege]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
   - [[Themenband_Nahverkehr#Linie 1 an einem Adventsabend]]

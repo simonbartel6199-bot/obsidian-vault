@@ -4,7 +4,7 @@
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-**Gliederung:** 1 Überblick · 2 Das Krankenhaus · 3 Das Medizinische Versorgungszentrum · 4 Praxen und Apotheken in den Vierteln · 5 Die Pflegeheime · 6 Die Dörfer und die Rollende Praxis · 7 Hebammen und Geburt · 8 Die Kur an der Quelle · 9 Rettungsdienst, Luftrettung und Bergwacht · 10 Gesundheitsamt · 11 Was quer liegt · 12 Wenn man krank wird
+**Gliederung:** 1 Überblick · 2 Das Krankenhaus · 3 Das Medizinische Versorgungszentrum · 4 Praxen und Apotheken in den Vierteln · 5 Die Pflegeheime · 6 Ambulante Pflege *(Entwurf)* · 7 Die Dörfer und die Rollende Praxis · 8 Hebammen und Geburt · 9 Die Kur an der Quelle · 10 Rettungsdienst, Luftrettung und Bergwacht · 11 Gesundheitsamt · 12 Was quer liegt · 13 Wenn man krank wird
 
 ---
 
@@ -131,7 +131,7 @@
 
 **Wer dort arbeitet.**
 
-**Dr. Valérie Côté (48), Hausärztin** — die erste Praxis links im Versorgungszentrum; macht donnerstags die Visite im Haus am Eannaplatz, hat vormittags Sprechstunde und fährt an jedem Werktag nachmittags mit ihrer Rollenden Praxis in eines der Dörfer (Kapitel 6).
+**Dr. Valérie Côté (48), Hausärztin** — die erste Praxis links im Versorgungszentrum; macht donnerstags die Visite im Haus am Eannaplatz, hat vormittags Sprechstunde und fährt an jedem Werktag nachmittags mit ihrer Rollenden Praxis in eines der Dörfer (Kapitel 7).
 
 Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspielzeug; Dr. Meera Nair (35), Zahnärztin im Obergeschoss; Armin Gips (53), Unfallchirurg, der richtet, was beim Schlittenfahren bricht; Kayleigh O'Brien (29) am Empfang; Isabelle Bertrand (50) in der Apotheke im Erdgeschoss, die die Praxen, das Pflegeheim und die halbe Stadt versorgt (Buch der Menschen, Kirchacker).
 
@@ -191,7 +191,35 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 
 **Wo es reibt.** Die Plätze sind fast immer belegt; wer im Winter nach einem Sturz nicht heimkann, wartet manchmal in der Geriatrie, bis ein Zimmer frei wird. Deshalb die Telefonate zwischen Lennox und Robichaud.
 
-## 6 · Die Dörfer und die Rollende Praxis
+## 6 · Ambulante Pflege *(Entwurf)*
+
+**Die meisten Alten im Tal bleiben in ihrem Haus**, und vier Pflegedienste kommen zu ihnen: zwei kirchliche, ein privater und die Malteser. Zusammen pflegen sie rund **650** Menschen in der Stadt und in den drei Dörfern, mit rund **250** Beschäftigten. Die Dienste fahren überallhin, auch nach Glenhaven, Neelville und Candlewick.
+
+| Dienst | Träger | Sitz | Leitung | Beschäftigte | Gepflegte |
+|---|---|---|---|---|---|
+| **Sozialstation St. Nikolaus** | katholische Kirche, Bistum Allt a' Ghiuthais | Neustadt, Untertorstraße 12 | Morag Gallagher (58) | rund 90 | rund 230 |
+| **Diakoniestation im Tal** | die evangelischen Gemeinden | Gartenfeld, Herluinstraße 54 | Benoît Lévesque (54) | rund 70 | rund 180 |
+| **Pflegedienst Arsenault** | privat, inhabergeführt | Kirchacker, Aubry-Ring 310 | Yannick Arsenault (45) | rund 40 | rund 100 |
+| **Malteser Ambulante Pflege und Hausnotruf** | Malteser, wie der Rettungsdienst | am Standort des Katastrophenschutzes an der Isabeaustraße | Gaëlle Tremblay (39) | rund 50 | rund 140, dazu der Hausnotruf |
+| **zusammen** | | | | **rund 250** | **rund 650** |
+
+**Was sie tun.** Grundpflege am Morgen und am Abend, Spritzen, Verbände und Medikamente auf ärztliche Verordnung, Hilfe im Haushalt, Beratung der Familien und Pflege nach der Entlassung aus dem Krankenhaus. Die Malteser betreiben dazu den Hausnotruf: ein Knopf am Handgelenk, der rund um die Uhr in ihrer Zentrale ankommt.
+
+**Wie sie sich das Tal teilen.** Jeder Dienst fährt in jedes Viertel; wer gepflegt wird, wählt selbst. Die Sozialstation fährt vor allem in Neustadt, Unterstadt und Klosterbrunn, die Diakoniestation in Gartenfeld, Kirchacker und Neelville, Arsenault und die Malteser überall. In die Gassen der Neustadt geht man zu Fuß oder fährt mit dem Lastenrad; in die Dörfer und über die Pässe mit Allradautos, im Winter mit Schneeketten.
+
+**Morag Gallagher (58), Leiterin der Sozialstation St. Nikolaus** *(Entwurf)* — Krankenschwester, kam vom Krankenhaus zur Sozialstation, weil sie die Leute zu Hause sehen wollte; fährt selbst noch die Frühtour durch die Unterstadt und kennt jede Haustür, die klemmt.
+
+**Benoît Lévesque (54), Leiter der Diakoniestation im Tal** *(Entwurf)* — Altenpfleger aus Neelville, singt beim Waschen leise mit, wenn das Radio läuft, und hat die Station von vier auf siebzig Leute gebracht.
+
+**Yannick Arsenault (45), Inhaber des Pflegedienstes Arsenault** *(Entwurf)* — gelernter Krankenpfleger, hat den Dienst vor fünfzehn Jahren mit zwei Autos gegründet; macht die Dienstpläne nachts am Küchentisch und nimmt Touren nach Candlewick am liebsten selbst.
+
+**Gaëlle Tremblay (39), Leiterin Ambulante Pflege und Hausnotruf der Malteser** *(Entwurf)* — Notfallsanitäterin, die nach zehn Jahren auf dem RTW in die Pflege wechselte; hat den Hausnotruf so eingerichtet, dass nachts dieselbe Leitstelle abnimmt wie für den Rettungsdienst.
+
+**Wie man zusammenarbeitet.** Die Hausärztinnen und Hausärzte verordnen, die Dienste pflegen, das Krankenhaus meldet jede Entlassung schon am Vortag. Wird ein Platz im Heim frei, rufen die Dienste zuerst an.
+
+**Wo es reibt.** Im Winter dauern die Touren länger, und nach einem Wintereinbruch fahren die Dienste manchmal gemeinsam, damit niemand einen Besuch verpasst. Gute Leute sind gefragt; die Dienste bilden deshalb selbst aus, gemeinsam mit der Pflegeschule des Klinikums.
+
+## 7 · Die Dörfer und die Rollende Praxis
 
 **Keines der drei Dörfer hat eine eigene Praxis.** Dafür fährt die Ärztin zu ihnen.
 
@@ -205,7 +233,7 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 
 **Was daraus folgt.** Für alles außer der Sprechstunde fahren die Dörfer in die Stadt: zum Facharzt, zur Apotheke, ins Krankenhaus. Im Notfall kommt der NKTW aus dem Dorf selbst als erstes Fahrzeug (Organisationsband Rettungsdienst, Kapitel 9). Die Pflegekräfte aus den Dörfern fahren zur Schicht ins Krankenhaus, Niamh Snook mit der Linie 2, Bente Martens mit der RB, Sinéad Kearney mit dem ersten Passbus; im Winter schläft Sinéad Kearney manchmal im Bereitschaftszimmer.
 
-## 7 · Hebammen und Geburt
+## 8 · Hebammen und Geburt
 
 **Geboren wird im Krankenhaus**, auf der Station Nuala mit ihren Kreißsälen. Wer im Tal geboren ist, ist in Klosterbrunn geboren (Viertelband Nordwest).
 
@@ -219,7 +247,7 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 
 **Die Geschichte dahinter.** Die Hebamme **Morven** aus dem Kessel, die 1597 vor dem Scheiterhaufen gerettet wurde, gibt der Morvengasse in Glenhaven und der Morvenstraße in Klosterbrunn den Namen.
 
-## 8 · Die Kur an der Quelle
+## 9 · Die Kur an der Quelle
 
 | Feld | Angabe |
 |---|---|
@@ -236,7 +264,7 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 
 **Über das Jahr.** Im Sommer fährt der Pferdeomnibus zum Kurpark, sonntags spielt das Kurorchester; im Winter kommen die Wintergäste dazu. Rund **25.000** Kurgäste kommen im Jahr; der Gästebeitrag beträgt 3,00 € je Nacht (Themenband Sehenswürdigkeiten und Tourismus, Kapitel 6).
 
-## 9 · Rettungsdienst, Luftrettung und Bergwacht
+## 10 · Rettungsdienst, Luftrettung und Bergwacht
 
 **Rettungsdienst.** Im Auftrag der Stadt von den **Maltesern**, mit der Rettungswache am Krankenhaus (GF ST-55), NEF und MIC, einem NKTW in jedem Dorf und den Schnelleinsatzgruppen; rund **95** Stellen, Leitung Gwendolyn Harcourt, Ärztliche Leitung Dr. Corinne Lafrance. Die Notärztinnen und Notärzte stellt das Krankenhaus (Organisationsband Rettungsdienst).
 
@@ -244,11 +272,11 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 
 **Bergwacht.** Eigener Verein mit Bergrettungswache an der Talstation, rund **70** Aktive, Leitung Tristram Chisholm; von ihren vier Ärztinnen und Ärzten kommen drei aus dem Krankenhaus, Virginie Archambault hat eine eigene Praxis (Organisationsband Bergwacht).
 
-## 10 · Gesundheitsamt
+## 11 · Gesundheitsamt
 
 **Amt 53 Gesundheitsamt** der Stadt im Nordflügel der Stadtverwaltung an der Ategnatastraße (ST-62), rund **16** Stellen, Leitung Amtsärztin **Dr. Sirona Antoniou** (54), zuständig für die Stadt und die drei Dörfer. Es überwacht Infektionsschutz und Hygiene in Krankenhaus, Pflegeheimen, Kitas, Schulen und Bädern und die Qualität des Trinkwassers, berät mit dem Sozialpsychiatrischen Dienst Menschen in seelischen Krisen und erstellt die amtsärztlichen Gutachten (Themenband Behörden, Kapitel 8; Organisationsband Stadtverwaltung).
 
-## 11 · Was quer liegt
+## 12 · Was quer liegt
 
 **Ein Träger für Krankenhaus, Heime und Versorgungszentrum.** Weil alles zur Klinikum Firbrook gGmbH gehört, laufen Befunde, Betten und Personal zwischen den Häusern ohne Umweg. Die Geriatrie entlässt ins Haus MacPhail, das Versorgungszentrum schickt in die Ambulanzen, die Pflegeschule bildet für alle drei aus.
 
@@ -268,7 +296,7 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 
 **Überschneidungen mit anderen Bänden.** Rettungsdienst, Bergwacht, Feuerwehr und Gesundheitsamt in ihren Bänden; die Pflegeschule im Themenband Bildung; die Kur auch im Themenband Sehenswürdigkeiten und Tourismus; Gebäude im Gebäudeführer.
 
-## 12 · Wenn man krank wird
+## 13 · Wenn man krank wird
 
 **Der Schnupfen.** Man ruft morgens bei der Hausärztin im Viertel an, kommt am selben Tag dran und holt das Rezept in der Apotheke um die Ecke. In Gartenfeld schickt Solène Mercier die, die keinen Arzt brauchen, mit einem Tee nach Hause.
 

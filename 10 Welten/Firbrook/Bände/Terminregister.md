@@ -406,7 +406,7 @@
 
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
 |---|---|---|---|---|---|---|
-| Kurkonzerte | jeden Morgen | *(offen)* | *(offen)* | Themenband Gesundheitsversorgung 8 | Zeitangabe · Konzert | Hat die Kurkonzerte wieder an jedem Sonntag eingeführt und trinkt jeden Morgen als Erste ein Glas aus dem Brunnen im Brunnenhaus, „damit ich weiß, wovon ich rede“. |
+| Kurkonzerte | jeden Morgen | *(offen)* | *(offen)* | Themenband Gesundheitsversorgung 9 | Zeitangabe · Konzert | Hat die Kurkonzerte wieder an jedem Sonntag eingeführt und trinkt jeden Morgen als Erste ein Glas aus dem Brunnen im Brunnenhaus, „damit ich weiß, wovon ich rede“. |
 
 ### Aus Organisationsband Bergbahnen · 2026-12-07
 
