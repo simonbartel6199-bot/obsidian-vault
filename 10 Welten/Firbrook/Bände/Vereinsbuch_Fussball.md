@@ -195,7 +195,7 @@ Firbrook Athletic besteht aus zwei Teilen: dem **eingetragenen Verein**, dem Fir
 | **Verwaltungsrat** | **sieben** Mitglieder, gewählt für vier Jahre | überwacht das Präsidium, schlägt der Mitgliederversammlung die Kandidaten fürs Präsidium vor, entsendet Mitglieder in den Aufsichtsrat der AG |
 | **Ehrenrat** | **drei** langjährige Mitglieder | schlichtet Streit unter Mitgliedern, wacht über die Satzung |
 
-**Beschäftigte des Spielbetriebs** *(Entwurf)*: rund **60** – das hauptamtliche Präsidium des e. V. (3), bei der AG der Vorstand, der Trainerstab (7) mit zwei Physiotherapeuten und zwei Zeugwarten, der Kader (25), die Geschäftsstelle im Atrium mit Ticketing, Fanshop, Vereinsmuseum und Medien (15) und drei Platzwarte für Rasen und Trainingsplätze. Die zweite Mannschaft spielt als Amateure im e. V. und ist nicht mitgezählt.
+**Beschäftigte des Spielbetriebs**: rund **60** – das hauptamtliche Präsidium des e. V. (3), bei der AG der Vorstand, der Trainerstab (7) mit zwei Physiotherapeuten und zwei Zeugwarten, der Kader (25), die Geschäftsstelle im Atrium mit Ticketing, Fanshop, Vereinsmuseum und Medien (15) und drei Platzwarte für Rasen und Trainingsplätze. Die zweite Mannschaft spielt als Amateure im e. V. und ist nicht mitgezählt.
 
 **Abteilungen des Vereins:**
 - **Amateure:** zweite Mannschaft und drei Herrenmannschaften im Breitensport

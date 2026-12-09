@@ -45,7 +45,7 @@
 | **Grundschule Kirchacker** | Atepomarosstraße 21, Kirchacker | rund 170 Kinder in acht Klassen | Kirchacker, ein Teil der Neustadt | Ilka Vaughan (46), Lehrerin der dritten und vierten Klasse; Jeff Trainer (51), Hausmeister |
 | **Dorfschule Candlewick** | Backsteinhaus am Platz, Candlewick (GF BS-01) | eine Klasse für alle Grundschuljahre | Candlewick | Eilidh Gunn (36), Lehrerin |
 
-**Beschäftigte** *(Entwurf)*. Gerechnet mit rund 1,25 Lehrkräften je Klasse (Unterricht, Förderstunden, Vertretung) und je Schule Sekretariat, Hausmeister und die Kräfte für Mittagessen und Betreuung:
+**Beschäftigte**. Gerechnet mit rund 1,25 Lehrkräften je Klasse (Unterricht, Förderstunden, Vertretung) und je Schule Sekretariat, Hausmeister und die Kräfte für Mittagessen und Betreuung:
 
 | Schule | Klassen | Lehrkräfte | weitere | zusammen |
 |---|---|---|---|---|

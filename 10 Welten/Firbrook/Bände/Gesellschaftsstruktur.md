@@ -6,7 +6,7 @@
 
 **Dieser Band führt die Sozialstruktur.** Zahlen, Altersaufbau, Haushalte, Eigentum und Mieten stehen hier und nur hier; Stadtbuch und Viertelbände verweisen darauf.
 
-**Stand:** Kapitel 1 entsteht jetzt, damit das Buch der Menschen seine Altersmediane hat. Kapitel 3 steht als Entwurf.
+**Stand:** Kapitel 1 entsteht jetzt, damit das Buch der Menschen seine Altersmediane hat. Kapitel 3 ist freigegeben.
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes, für Neues.
 
@@ -155,7 +155,7 @@ In allen drei Dörfern liegt der Median über dem der Stadt, aus verschiedenen G
 - **Die Alten bleiben im Viertel.** In Kirchacker und Klosterbrunn liegen die Pflegeheime mitten im Ort; in Unterstadt und Kirchacker wohnen drei Generationen auf den Höfen.
 
 
-## 3 · Wovon man lebt *(Entwurf)*
+## 3 · Wovon man lebt
 
 **Die größten Arbeitgeber.** Gezählt sind die Beschäftigten aus den Organisations- und Themenbänden; Auszubildende, Ehrenamtliche und Saisonkräfte stehen nicht darin.
 

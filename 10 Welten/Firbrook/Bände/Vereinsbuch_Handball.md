@@ -160,7 +160,7 @@ Der Firbrook HK ist kleiner als Firbrook Athletic und schlanker gebaut: Die Prof
 | **Firbrook HK e. V.** | rund **2.500** Mitglieder; Mitgliederversammlung einmal im Jahr im Frühjahr; Vorstand aus drei Personen, gewählt für drei Jahre; Abteilungen: Jugend, zweite Mannschaften, Breitensport mit Freizeit- und Seniorenhandball, Fanabteilung |
 | **Firbrook HK Spielbetriebs-GmbH** | führt die Profimannschaften der Frauen und der Männer; Gesellschafter zu **100 %** der e. V.; eine Geschäftsführung; Beirat aus fünf Personen, drei davon vom Vorstand des e. V. entsandt |
 
-**Beschäftigte des Spielbetriebs** *(Entwurf)*: rund **55** bei der Spielbetriebs-GmbH – der Geschäftsführer, die Trainerstäbe der Frauen (6) und der Männer (4), die beiden Kader mit je 18 Spielerinnen und Spielern, eine Geschäftsstelle von sechs Leuten und ein Zeugwart. Der Vorstand des e. V. arbeitet ehrenamtlich.
+**Beschäftigte des Spielbetriebs**: rund **55** bei der Spielbetriebs-GmbH – der Geschäftsführer, die Trainerstäbe der Frauen (6) und der Männer (4), die beiden Kader mit je 18 Spielerinnen und Spielern, eine Geschäftsstelle von sechs Leuten und ein Zeugwart. Der Vorstand des e. V. arbeitet ehrenamtlich.
 
 ## Kapitel 6 · Vorstand und Geschäftsführung
 
