@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 35 Jahre · Polizeioberkommissarin, Lage und Pressearbeit · Polizeiinspektion
 
 ## Stichworte
-- schreibt die Lagebilder für die Leitung und die Meldungen für den Firbrook Herald und das Netz, knapp und ohne Ausrufezeichen
+- schreibt die Lagebilder für die Leitung und die Meldungen für den Firbrook Herald und das Netz, knapp und ohne Ausrufezeichen, und liest am Morgen, was die Redaktion daraus gemacht hat
 - Ist die Stimme der Inspektion, wenn ein Pass gesperrt ist oder ein Kind vermisst wird
 - Läuft im Sommer die Bergläufe und im Winter die Loipe am Ulfsring
 

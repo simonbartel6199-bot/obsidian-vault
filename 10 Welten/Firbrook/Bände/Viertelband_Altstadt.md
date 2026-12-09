@@ -530,6 +530,9 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Diviciacosstraße und Pilgerstraße | Timothy Blackwood (46), Organist an der Kathedrale |
 | Diviciacosstraße und Pilgerstraße | Eugen Allard (76), Stadtführer im Ehrenamt, samstags |
 | Diviciacosstraße und Pilgerstraße | Mafalda Goldschmidt (49), Verlegerin des Firbrook Herald |
+| Diviciacosstraße und Pilgerstraße | Cathal Gauthier (58), Chefredakteur des Firbrook Herald |
+| Diviciacosstraße und Pilgerstraße | Saoirse Dufresne (34), Lokalreporterin des Herald |
+| Diviciacosstraße und Pilgerstraße | Hamish Ouellet (81), Leserbriefschreiber |
 | In den Gassen | Calum Morrison (41), Steinöl-Manufaktur Morrison |
 | In den Gassen | Amélie Aubert (39), Kerzenzieherei Aubert |
 | In den Gassen | Kaspar Faber (39), Glasbläserei Faber |
@@ -555,7 +558,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Wochenmarkt | Johanne Boudreau (60), Stand Alte Kartoffelsorten |
 | Wochenmarkt | Antke Lindberg (49), Stand Tannenhonig, Bienenwachskerzen, im Advent Christbäume |
 
-**57 Benannte** in den fünf Teilgebieten und auf dem Wochenmarkt; 28 Frauen und 29 Männer, von 16 bis 85 Jahren (Viertelmedian 47, Gesellschaftsstruktur Kap. 1).
+**60 Benannte** in den fünf Teilgebieten und auf dem Wochenmarkt; 29 Frauen und 31 Männer, von 16 bis 85 Jahren (Viertelmedian 47, Gesellschaftsstruktur Kap. 1).
 
 ---
 

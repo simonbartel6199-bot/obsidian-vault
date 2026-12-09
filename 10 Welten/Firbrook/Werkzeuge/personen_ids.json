@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1321,
+ "naechste": 1324,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -13218,6 +13218,36 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Sportreporter am Spielfeldrand; Freitag; Gewerbe an der Bahn und Güterbahnhof"
+  },
+  {
+   "id": "FB-P-01321",
+   "seit": "2026-12-09",
+   "name": "Cathal Gauthier",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Cathal Gauthier.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Chefredakteur des Firbrook Herald; Chefredakteur; Diviciacosstraße und Pilgerstraße"
+  },
+  {
+   "id": "FB-P-01322",
+   "seit": "2026-12-09",
+   "name": "Saoirse Dufresne",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Saoirse Dufresne.md",
+   "geburtsjahr": 1992,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Lokalreporterin des Herald; Lokalreporterin; Diviciacosstraße und Pilgerstraße"
+  },
+  {
+   "id": "FB-P-01323",
+   "seit": "2026-12-09",
+   "name": "Hamish Ouellet",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Hamish Ouellet.md",
+   "geburtsjahr": 1945,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Leserbriefschreiber; Diviciacosstraße und Pilgerstraße"
   }
  ],
  "weltjahr": 2026,

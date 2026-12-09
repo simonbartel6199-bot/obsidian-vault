@@ -104,6 +104,12 @@ Dixon kauft bei Hinrichs, deren Sohn das Brot in die Gassen fährt. Lister legt 
 
 **Mafalda Goldschmidt (49), Verlegerin des Firbrook Herald** — fünfte Generation der Verlegerfamilie; fing als Fotografin im eigenen Haus an. Verkauft samstags früh selbst am Kiosk am Untertor, um zu hören, was die Leute über die Titelseite sagen.
 
+**Cathal Gauthier (58), Chefredakteur des Firbrook Herald** — schreibt seit 1998 jeden Aufmacher selbst und hält sich an die Regel seines Vorgängers: Ein Ausrufezeichen ist kostenlos. Steht morgens um fünf am Bahnhof, wenn der Lkw die Zeitung bringt, und liest die eigene Titelseite zum ersten Mal gedruckt.
+
+**Saoirse Dufresne (34), Lokalreporterin des Herald** — hat Journalismus studiert und im Herald volontiert; macht die Dörfer, den Pegel und die Fundsachen und fährt dafür mit dem Rad bis Candlewick und zurück.
+
+**Hamish Ouellet (81), Leserbriefschreiber** — hat seit 1971 keine Woche ohne einen Brief an den Herald ausgelassen, immer mit der Hand geschrieben und immer zur Titelseite. Die Redaktion antwortet ihm jedes Mal, höflich und in einer Zeile.
+
 *Kleine Geschäfte ohne eigene Personen: die Filialen an der Diviciacosstraße mit Mode, Drogerie, Schuhen und Telefonladen, eine Bank, Andenkenläden an der Pilgerstraße.*
 
 #### Leise Verbindungen
@@ -202,7 +208,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 ---
 
-**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, in den Gassen mit den fünf Handwerkern fünfzehn, am Hauptplatz mit dem Leiter der Tourist-Information elf, an der Untertorstraße mit der Museumsleiterin und dem Leiter der Stadtbibliothek zwölf, an der Diviciacosstraße mit der Verlegerin des Herald elf, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 65, davon 33 Frauen und 32 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
+**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, in den Gassen mit den fünf Handwerkern fünfzehn, am Hauptplatz mit dem Leiter der Tourist-Information elf, an der Untertorstraße mit der Museumsleiterin und dem Leiter der Stadtbibliothek zwölf, an der Diviciacosstraße mit der Verlegerin, dem Chefredakteur, der Lokalreporterin und dem Leserbriefschreiber des Herald vierzehn, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 68, davon 34 Frauen und 34 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
 
 ---
 

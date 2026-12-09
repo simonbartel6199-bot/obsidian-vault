@@ -31,6 +31,8 @@
 |---|---|---|---|---|
 | Hochamt mit Chor und Orgel, Hauptgeläut ohne Nikolausglocke | sonntags; währenddessen keine Führungen | Kathedrale | Bistum Allt a' Ghiuthais | BWB Kathedrale |
 | Ruhetag des Burgmuseums | montags, außer im Advent | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
+| Fundsachen im Firbrook Herald | montags | Firbrook Herald | Verlag Goldschmidt | TB KuM 9 |
+| Glosse „Was der Säumer sah“ im Firbrook Herald | samstags | Firbrook Herald | Verlag Goldschmidt | TB KuM 9 |
 | Jugendfeuerwehr | montags 17:30–19:30, außer in den Schulferien | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 8, 11 |
 | Probe Blaskapelle Neelville | *(offen)* | Probenraum über der Schreinerei Tator am Anger | Blaskapelle Neelville | Buch der Menschen der Dörfer, Buch der kleinen Vereine |
 | Rollende Praxis | montags und donnerstags Glenhaven, dienstags und freitags Neelville, mittwochs Candlewick, nachmittags | Dörfer | Dr. Valérie Côté, Hausärztin im Versorgungszentrum Kirchacker | Ortsband Glenhaven 4, Buch der Menschen (Kirchacker) |

@@ -199,7 +199,26 @@ Ein Theater hat Firbrook nicht, aber eine Laienbühne, die in einem Burgsaal spi
 
 Die Zeitung ist das Gedächtnis der Stadt und ihr Schwarzes Brett. Gelesen wird sie von hinten nach vorn: erst die Todesanzeigen, dann der Sport, dann der Rat. Im Advent hat sie jeden Tag eine Seite „Unser Advent“ mit den Terminen aus allen Vierteln.
 
+**Die Titelseite.** Den Aufmacher schreibt jeden Abend der Chefredakteur, und er schreibt ihn groß. Was die Polizei knapp meldet, steht am Morgen in fetten Lettern über dem Kopf der Zeitung. Wer den Herald kennt, liest die Überschrift, dann den ersten Satz, und weiß Bescheid; wer ihn nicht kennt, ruft bei der Polizei an. Die bekannteste Titelseite der Stadt hängt eingerahmt in der Anzeigenannahme: **„BRUCH AM UNTERTOR!“** Im Text stand, dass sich in der Durchfahrt ein Pflasterstein gelöst hatte und Amt 66 ihn am Dienstag neu setzt. Andere Morgen brachten **„Die Firwater steigt!“**, nach zwei Tagen Regen um vier Zentimeter an der Messlatte unter der Speicherbrücke, und **„Rätsel um die Glocke vom Rathaus“**: Sie schlug am Montagmittag nicht, weil Geoffrey Wynn das Werk zur Wartung angehalten hatte, schriftlich angekündigt beim Rat.
+
+| Rubrik | Wann | Was |
+|---|---|---|
+| **Der Pegel** | täglich, Kasten auf Seite 2 | Pegel der Firwater, Schneehöhe am Pass, Lawinenstufe, Sonnenaufgang; wird ernster gelesen als der Wetterbericht |
+| **Aus dem Dienstbuch** | täglich | die Meldungen der Polizei im Wortlaut von Jeanne Gagnon, mit Überschriften aus der Redaktion |
+| **Aus dem Ratssaal** | nach jeder Sitzung | die Beschlüsse des Rats, vollständig, mit Abstimmungsergebnis |
+| **Was der Säumer sah** | samstags | Glosse ohne Namen über das, was in der Woche in der Stadt auffiel; wer sie schreibt, verrät der Verlag nicht |
+| **Post an den Herald** | täglich, Seite 3 | Leserbriefe, auf jeden Brief eine Antwort der Redaktion in einer Zeile |
+| **Vor 50, 100 und 150 Jahren** | täglich | aus dem eigenen Archiv seit 1849 |
+| **Fundsachen** | montags | was im Fundbüro liegt, mit Fundort; ein einzelner Handschuh kommt so jede Woche aufs Blatt |
+| **Unser Advent** | im Advent täglich | Termine aus allen Vierteln |
+
 **Mafalda Goldschmidt (49), Verlegerin des Firbrook Herald** — Buch der Menschen Firbrooks, Neustadt.
+
+**Cathal Gauthier (58), Chefredakteur** — Buch der Menschen Firbrooks, Neustadt.
+
+**Saoirse Dufresne (34), Lokalreporterin** — Buch der Menschen Firbrooks, Neustadt.
+
+**Hamish Ouellet (81), Leserbriefschreiber** — Buch der Menschen Firbrooks, Neustadt.
 
 ---
 
