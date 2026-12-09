@@ -22,7 +22,7 @@ Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus Metallpaneelen in 
 - Name: Rosalie-Bouchard-Arena, nach Rosalie Bouchard, der Kapitänin der ersten Meistermannschaft des Firbrook HK
 - 1970er · Die alte Halle: An dieser Stelle steht die Mehrzweckhalle mit Eisfläche.
 - 2022–2025 · Die Arena: Stadt und Vereine bauen an ihrer Stelle die Arena, ohne große Reden, weil es nötig ist.
-- Heute: Spielstätte für Eishockey und Handball, dazu Konzerte, Theater und Messen.
+- Heute: Spielstätte für Eishockey und Handball, dazu Konzerte, Theater und Messen; betrieben von der Arena GmbH, die der Stadt und den beiden Vereinen gehört.
 - Lage und Grundriss: Die Arena steht in der Mitte einer Einlasszone von 300 × 240 m, die ihrerseits der Arenapark ringsum auf ca. 100 m Breite umschließt.
 - Außenhaut: Die Wand ist aus gebogenen Metallpaneelen, abwechselnd in Tannengrün, Rot (Kerzenrot #C8102E) und Lärchengold, in Bändern um das Oval gelegt.
 - Aufbau der Längsseiten: Unten, bis ca. 5 m, ist die LED-Fassade geschlossen; innen ist die Wand dort mit Lärchenholz aus dem Tal verkleidet, mit Sitznischen, warmem Licht und Vitrinen zur Geschichte beider Vereine, sodass der Umlauf auf Ebene 1 gemütlich ist.

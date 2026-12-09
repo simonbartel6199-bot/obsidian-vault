@@ -28,7 +28,7 @@ Baujahr 2006 · Rustikalstil der Nationalparkbauten wie die Talstation; Feldstei
 - Pfeiler: zwischen den Toren aus Feldstein, 1,2 m breit.
 - Licht: über jedem Tor eine Laterne aus Schmiedeeisen wie an den Hallen der Seilbahn, darüber eine blaue Kennleuchte für den Alarm.
 - Stellplätze: sechs; in Tor 1 und Tor 4 je zwei kurze Fahrzeuge hintereinander, Sprinter und Crafter je ein Tor.
-- Eingang und Zeichen: Am Giebel zur Ategnatastraße unter einem Vordach auf zwei Rundholzstützen; Tür aus Lärche mit einem Fenster in Kreuzform.
+- Eingang und Zeichen: An der Langseite zur Ategnatastraße, nördlich neben den Toren vor der Werkstatt, unter einem Vordach auf zwei Rundholzstützen; Tür aus Lärche mit einem Fenster in Kreuzform.
 - Tafel von 1994: An der Wand zur Talstation, in Augenhöhe auf dem Feldstein, eine Bronzetafel von ca. 0,8 × 1,2 m mit den Namen der sechs Toten, dem Datum und einer Kabine im Relief.
 
 ## Verbunden mit

@@ -93,7 +93,7 @@ Alles ist hell: cremeweiß und elfenbein, mit dunkelgrünen Fenstern, Messing, C
 | Rennleitung mit Zielturm | in der Reihe der Boxen nach Box 11 | Unterbau **14 × 18 m** bis **14 m**, Staffeln bis **33 m**, Uhr Ø **6,4 m** |
 | Boxengasse | zwischen Boxenmauer und Boxen | **ca. 400 m** lang, **12 m** breit |
 | Haupttribüne E | östlich gegenüber den Boxen | **300 × 26 m**, **12.000** Plätze, Dach **18 m** |
-| Tribünen F, J und K | an Kurve 13, Kurve 1/2 und am Busstop | **150 × 22**, **ca. 133 × 25** und **ca. 128 × 22 m**, zusammen **17.000** Plätze |
+| Tribünen F, J und K | an Kurve 13, Kurve 1/2 und am Busstop | **150 × 25**, **ca. 133 × 28** und **ca. 128 × 25 m**, zusammen **17.000** Plätze |
 | Zuschauerhang L | an den S-Kurven und an Kurve 5 | **ca. 3,5 ha**, **16.000** Stehplätze |
 | Eingangstor H | am Nordrand an der Zufahrt | **30 × 30 m**, Pylonen **18 m** |
 | Clubhaus G | am Eingang | **61 × 40 m**, **9 m** |
@@ -503,11 +503,11 @@ Am Zuschauerhang steht auf jeder sechsten Terrasse ein Wellenbrecher, alle **ca.
 
 #### Tribüne F
 
-An der Kehre 13, **150 × 22 m**, **vier** Blöcke, **23** Reihen. Sie blickt auf die Kehre, die Boxeneinfahrt und die Start-Ziel-Gerade. Kragdach wie an der Haupttribüne, kürzer, bis **14 m**. Unter den Rängen eine Halle mit Kiosk und WC.
+An der Kehre 13, **150 × 25 m**, **vier** Blöcke, **23** Reihen. Sie blickt auf die Kehre, die Boxeneinfahrt und die Start-Ziel-Gerade. Kragdach wie an der Haupttribüne, kürzer, bis **14 m**. Unter den Rängen eine Halle mit Kiosk und WC.
 
 #### Tribünen J und K
 
-**J** an Kurve 1 und der Schikane, **ca. 133 × 25 m**, **26** Reihen bis **11,2 m**; man sitzt direkt über dem Bremspunkt und sieht, wie sich das Feld in der Schikane sortiert. **K** am Busstop, **ca. 128 × 22 m**, **23** Reihen bis **10,0 m**. Beide ohne Dach; an der Rückwand gestufte Pylonen in Elfenbein mit Flaggenmasten aus Chrom, darunter Kiosk und WC.
+**J** an Kurve 1 und der Schikane, **ca. 133 × 28 m**, **26** Reihen bis **11,2 m**; man sitzt direkt über dem Bremspunkt und sieht, wie sich das Feld in der Schikane sortiert. **K** am Busstop, **ca. 128 × 25 m**, **23** Reihen bis **10,0 m**. Beide ohne Dach; an der Rückwand gestufte Pylonen in Elfenbein mit Flaggenmasten aus Chrom, darunter Kiosk und WC.
 
 #### Zuschauerhang L
 

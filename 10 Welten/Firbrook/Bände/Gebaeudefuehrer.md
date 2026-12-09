@@ -3090,7 +3090,7 @@ Zusammen stehen in Zwinger, Hof und Vorburg **ca. 60** Bäume.
 **Geschichte**
 - **1970er · Die alte Halle:** An dieser Stelle steht die Mehrzweckhalle mit Eisfläche.
 - **2022–2025 · Die Arena:** Stadt und Vereine bauen an ihrer Stelle die Arena, ohne große Reden, weil es nötig ist. Der Rat bringt die Vereine an einen Tisch, die Architektin Ailsa Ramsden plant die Schüssel im Boden; in den Vitrinen hinter der Holzwand steht die Geschichte beider Vereine.
-- **Heute:** Spielstätte für Eishockey und Handball, dazu Konzerte, Theater und Messen.
+- **Heute:** Spielstätte für Eishockey und Handball, dazu Konzerte, Theater und Messen; betrieben von der Arena GmbH, die der Stadt und den beiden Vereinen gehört.
 
 **Lage und Grundriss.** Die Arena steht in der Mitte einer Einlasszone von **300 × 240 m**, die ihrerseits der Arenapark ringsum auf **ca. 100 m** Breite umschließt. Sie ist ein rundes Oval von **ca. 124 × 104 m**, die Längsachse von West nach Ost; an beiden Rundungen stehen gebogene Glasfronten **ca. 2 m** vor, mit ihnen ist der Bau **ca. 128 m** lang. Die ganze Schüssel liegt im Boden: Der Innenraum liegt **ca. 15,5 m** unter dem Gelände, die oberste Reihe auf Geländehöhe. Man betritt die Arena ebenerdig durch die Glasfronten auf eine Plattform, die an die oberste Reihe anschließt, und steigt von dort zu den Plätzen hinab; im Westen ist es der Haupteingang zur Ategnatastraße, im Osten der Eingang zum Hallenbad. Die Ränge sitzen eng am Spielfeld: Der untere Rang folgt als abgerundetes Rechteck der Eisfläche, der obere Rang wird nach oben runder und nimmt die Form der Hülle auf. Zwischen den Rängen läuft ein umlaufender Logenrang. Zwischen der obersten Reihe und der Außenwand liegt ein geschlossener Umlauf auf **zwei** Ebenen. Unter der Einlasszone liegen die Trainingshallen für Eishockey und Handball und der Ladehof. Nach außen bleibt der Bau so niedrig und ruhig im Park. Über allem schwebt ein freistehendes Dach auf eigenen Stützen, getrennt vom Baukörper, das nach Westen **ca. 30 m** über die Glasfront hinausragt und dort einen Vorplatz überdeckt.
 
@@ -3925,9 +3925,9 @@ Fahrzeuge, Rufnamen und Abrollbehälter stehen im Fuhrparkdokument und im Organi
 | Tribüne | Lage | Maß | Plätze | Reihen | Höhe |
 |---|---|---|---|---|---|
 | E Haupttribüne | östlich der Start-Ziel-Geraden, gegenüber den Boxen | **300 × 26 m** | **12.000** | **24** | Dach **18 m** |
-| F | an Kurve 13 | **150 × 22 m** | **6.000** | **23** | Dach **14 m** |
-| J | an Kurve 1/2 | **ca. 133 × 25 m** | **6.000** | **26** | Reihen bis **11,2 m** |
-| K | am Busstop | **ca. 128 × 22 m** | **5.000** | **23** | Reihen bis **10,0 m** |
+| F | an Kurve 13 | **150 × 25 m** | **6.000** | **23** | Dach **14 m** |
+| J | an Kurve 1/2 | **ca. 133 × 28 m** | **6.000** | **26** | Reihen bis **11,2 m** |
+| K | am Busstop | **ca. 128 × 25 m** | **5.000** | **23** | Reihen bis **10,0 m** |
 | L Zuschauerhang | an den S-Kurven und an Kurve 5 | **ca. 3,5 ha** | **16.000** Stehplätze | Erdterrassen im natürlichen Hang | — |
 
 **Gemeinsam.** Reihentiefe **0,8 m**, Sitzbreite **0,55 m**, Treppengänge alle **ca. 25 m**; vorn ein Umgang von **2,5 m**, hinten von **4 m**. Sitze in Dunkelgrün, in den Blöcken der Haupttribüne Reihen in Rennrot; Geländer schwarz, Handläufe aus Chrom. Unter den Rängen Hallen mit Kiosken und Toiletten.
@@ -4109,7 +4109,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 - **Licht:** über jedem Tor eine Laterne aus Schmiedeeisen wie an den Hallen der Seilbahn, darüber eine blaue Kennleuchte für den Alarm.
 - **Stellplätze:** **sechs**; in Tor 1 und Tor 4 je zwei kurze Fahrzeuge hintereinander, Sprinter und Crafter je ein Tor.
 
-**Eingang und Zeichen.** Am Giebel zur Ategnatastraße unter einem Vordach auf **zwei** Rundholzstützen; Tür aus Lärche mit einem Fenster in Kreuzform. Darüber ein Schriftband in geschnitzten Holzlettern „BERGWACHT FIRBROOK · 1951“, daneben das Zeichen der Bergwacht in Schmiedeeisen, **1,2 m** hoch.
+**Eingang und Zeichen.** An der Langseite zur Ategnatastraße, nördlich neben den Toren vor der Werkstatt, unter einem Vordach auf **zwei** Rundholzstützen; Tür aus Lärche mit einem Fenster in Kreuzform. Darüber ein Schriftband in geschnitzten Holzlettern „BERGWACHT FIRBROOK · 1951“, daneben das Zeichen der Bergwacht in Schmiedeeisen, **1,2 m** hoch.
 
 **Tafel von 1994.** An der Wand zur Talstation, in Augenhöhe auf dem Feldstein, eine Bronzetafel von **ca. 0,8 × 1,2 m** mit den Namen der sechs Toten, dem Datum und einer Kabine im Relief. Davor eine Steinbank; am 16. Januar stehen dort Kerzen.
 
