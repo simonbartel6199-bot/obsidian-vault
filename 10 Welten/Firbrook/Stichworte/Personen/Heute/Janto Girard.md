@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01107
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01107"]
@@ -29,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - spielt jeden Mittag mit den Großen Fußball auf der Wiese hinter der Kita
 
 ## Verbunden mit
-- 
+- [[Gobannitiosstraße]] · [[Unterstadt]] · [[Imke Rowlands]]
 
 ## Fundstellen
 - [[Terminregister#Aus Themenband Kitas · 2026-12-06]]

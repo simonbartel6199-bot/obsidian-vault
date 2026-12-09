@@ -1,5 +1,6 @@
 ---
 typ: organisation
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Rettungsdienst", "Malteser", "Johannes Firbrook"]
 art: Rettungsdienst
@@ -27,7 +28,7 @@ tags: [firbrook, stichwort, organisation, entwurf]
 - „Johannes Firbrook“
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook]] · [[Freiwillige Feuerwehr der Stadt]] · [[Klosterbrunn]] · [[Glenhaven]] · [[Neelville]] · [[Candlewick]] · [[Gwendolyn Harcourt]] · [[Dr. Corinne Lafrance]]
+- [[Stadtverwaltung Firbrook]] · [[Freiwillige Feuerwehr der Stadt]] · [[Klosterbrunn]] · [[Glenhaven]] · [[Neelville]] · [[Candlewick]] · [[Gwendolyn Harcourt]] · [[Dr. Corinne Lafrance]] · [[Weihnachtsessen auf der Rettungswache]] · [[Nikolausaktion der Malteser]] · [[Johannifeier der Malteser]]
 
 ## Personen (42)
 - [[Emeka Adeyemi]] (39) · NotSan

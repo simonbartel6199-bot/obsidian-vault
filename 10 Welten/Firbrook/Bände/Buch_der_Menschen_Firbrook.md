@@ -693,6 +693,14 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 **Daire Lindberg (12), Schüler** — will Förster werden und hat jedem Baum auf dem Hof eine Nummer gegeben.
 
+### Forsthaus
+
+*Forsthaus der beiden Reviere des Landes an der Ategnatastraße 22, am Waldrand hinter dem Wasserwerk (TB Behörden 6, TB LAF 9 und 10)*
+
+**Wiebke Hansen-Feddersen (35), Försterin im Revier Stadtwald** — sucht im Sommer die Christbäume für Hauptplatz, Kathedrale und Weihnachtsmärkte aus; ist seit einem Waldbrand in ihrem Revier bei der Feuerwehr.
+
+**Aedd Lutz (51), Revierförster im Revier Bergwald** — zeichnet im Herbst die Bäume im Schutzwald selbst aus und berät die Lawinenkommission.
+
 ### Almen
 
 *acht Almhütten oberhalb der Ringstraße; wer hier steht, ist im Sommer oben und im Winter im Tal (TB LAF 7)*

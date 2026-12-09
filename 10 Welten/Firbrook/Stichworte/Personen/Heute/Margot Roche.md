@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01355
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01355"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will einmal die Herde verdoppeln und hat das ihrem Großvater noch nicht gesagt
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Estelle Roche]] · [[Ivar Brun]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

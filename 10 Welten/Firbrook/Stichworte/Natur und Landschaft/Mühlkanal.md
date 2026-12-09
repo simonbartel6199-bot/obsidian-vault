@@ -1,5 +1,6 @@
 ---
 typ: gewässer
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Clais a' Mhuilinn"]
 liegt_in: ["[[Tal]]", "[[Neustadt]]", "[[Gartenfeld]]", "[[Klosterbrunn]]", "[[Fischerwiek]]"]
@@ -25,7 +26,7 @@ Kanal, 8 m, Seitenarm der Firwater · durch den inneren Teil der Stadt
 - Sie kreuzt alle Achsen und zweimal den Mühlkanal.
 
 ## Verbunden mit
-- [[Tal]] · [[Neustadt]] · [[Gartenfeld]] · [[Klosterbrunn]] · [[Fischerwiek]]
+- [[Tal]] · [[Neustadt]] · [[Gartenfeld]] · [[Klosterbrunn]] · [[Fischerwiek]] · [[Firwater]] · [[Mönchsholz]] · [[Haselhag]] · [[Krähenholz]] · [[Birkenhag]] · [[Hofholz]] · [[Ellernbusch]] · [[Schäfersholz]] · [[Erlenau]] · [[Weidenau]] · [[Kranichsee]] · [[Hauptplatz]] · [[Domhnall Le Goff]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -108,6 +109,8 @@ Kanal, 8 m, Seitenarm der Firwater · durch den inneren Teil der Stadt
   - [[Themenband_Infrastruktur#5 · Abwasser]]
   - [[Themenband_Infrastruktur#6 · Straßen, Brücken und Pässe]]
   - [[Themenband_Infrastruktur#9 · Was quer liegt]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#10 · Talwald, Holz und Jagd]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#2 · Die Altstadt]]
 - [[Themenband_Vereine_und_Sport]]

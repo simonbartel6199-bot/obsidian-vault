@@ -1,5 +1,6 @@
 ---
 typ: organisation
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["FVB", "Verkehrsbetriebe"]
 art: Unternehmen
@@ -22,7 +23,7 @@ Stadteigenes Unternehmen für Straßenbahn, Bus, Bahn und Seilbahn.
 - Ersatzteile für die DÜWAG-Wagen werden zum Teil selbst gefertigt
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook]] · [[Seonaid Whitaker]]
+- [[Stadtverwaltung Firbrook]] · [[Seonaid Whitaker]] · [[Isabeaustraße]] · [[Sternfahrt der Seilbahn]] · [[Weihnachtsbahn]] · [[Raymond McQueen]] · [[Isabel McNeil]]
 
 ## Personen (24)
 - [[Yolanda Bergeron]] (43) · Seilbahn

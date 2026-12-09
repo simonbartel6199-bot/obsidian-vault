@@ -1,5 +1,6 @@
 ---
 typ: veranstaltung
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Nikolauszug"]
 wann: "an allen Adventswochenenden, zwei Fahrten am Tag; Nikolaustag"
@@ -24,7 +25,7 @@ Weihnachtszug mit der Dampflok 24 001 nach Neelville
 - Lowena Tregear (23), Heizerin in Ausbildung — hat sich nach ihrer ersten Fahrt im Weihnachtszug beworben.
 
 ## Verbunden mit
-- [[Firbrooker Verkehrsbetriebe]] · [[Neelville]]
+- [[Firbrooker Verkehrsbetriebe]] · [[Neelville]] · [[Nikolaustag]] · [[Lowena Tregear]]
 
 ## Fundstellen
 - [[Terminregister]]

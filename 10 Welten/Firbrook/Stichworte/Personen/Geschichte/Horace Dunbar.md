@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00113
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00113"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - Pastor Horace Dunbar baute sie 1881 mit den Bergleuten über der Main Street; die Glocke ist aus dem ersten Silber gegossen.
 
 ## Verbunden mit
-- [[Hattie Fenwick]]
+- [[Hattie Fenwick]] · [[Main Street]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#BS-03 · Kirche · C]]

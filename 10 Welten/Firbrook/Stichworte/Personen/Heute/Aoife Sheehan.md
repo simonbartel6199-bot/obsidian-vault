@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00233
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00233"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Tierrettung, Höfe, Almvieh
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Claire Grube]]
+- [[Unterstadt]] · [[Claire Grube]] · [[Orla Brunel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

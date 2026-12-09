@@ -1,5 +1,6 @@
 ---
 typ: veranstaltung
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "im Advent täglich"
@@ -23,7 +24,7 @@ Weihnachtsmarkt im Fahrerlager, Abnahmehalle als Markthalle
 - Daraus wird der Weihnachtsmarkt im Fahrerlager, der zweite des Tals nach dem in der Altstadt.
 
 ## Verbunden mit
-- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Glenhaven]] · [[Glenhaven Ring GmbH]]
+- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Glenhaven]] · [[Glenhaven Ring GmbH]] · [[Musikfestival]]
 
 ## Fundstellen
 - [[Terminregister]]

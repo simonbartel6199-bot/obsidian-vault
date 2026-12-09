@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01234
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01234"]
@@ -20,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Maria Llewellyn (40)
 
 ## Verbunden mit
-- 
+- [[Maria Llewellyn]]
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

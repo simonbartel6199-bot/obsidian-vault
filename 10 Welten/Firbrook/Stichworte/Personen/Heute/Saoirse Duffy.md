@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00833
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00833"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Gartenfeld, ein Teil der Neustadt, Neelville
 
 ## Verbunden mit
-- [[Gartenfeld]]
+- [[Gartenfeld]] · [[Wohngebiet am Rand (Gartenfeld)]] · [[Proinsiasplatz]] · [[Neustadt]] · [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

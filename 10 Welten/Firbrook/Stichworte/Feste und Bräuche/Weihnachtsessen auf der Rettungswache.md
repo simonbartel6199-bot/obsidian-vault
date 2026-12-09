@@ -1,5 +1,6 @@
 ---
 typ: brauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Organisationsband_Rettungsdienst", "Organisationsband_Stadtwerke"]

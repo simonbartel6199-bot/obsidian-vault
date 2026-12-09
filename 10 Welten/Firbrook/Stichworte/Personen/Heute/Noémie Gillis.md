@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01329
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01329"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - melkt Schafe und macht daraus einen weichen Käse, der seit zwei Jahren beim Käsepreis antritt und dort schon zweimal Dritter wurde
 
 ## Verbunden mit
-- [[Unterstadt]]
+- [[Unterstadt]] · [[Käsepreis]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

@@ -1,5 +1,6 @@
 ---
 typ: vereinsbrauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Lantern Express"]
 wann: "zweimal je Saison, ein Heim- und ein Auswärtsspiel"
@@ -26,7 +27,7 @@ Derby der Pässe gegen die Kilbrannan Rovers; zum Auswärtsspiel der Sonderzug �
 - Rituale: Zum Auswärtsspiel fährt die Ostkurve mit einem Sonderzug über die Bergstrecke, den „Lantern Express“.
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]] · [[Kilbrannan Rovers]]
+- [[Firbrook Athletic 1900]] · [[Kilbrannan Rovers]] · [[Giles Coady]] · [[Sonnenfeuer]] · [[Olivier Hay]] · [[Neustadt]] · [[Firbrook HK]] · [[Candlewick HC]]
 
 ## Fundstellen
 - [[Terminregister]]

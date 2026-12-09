@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00084
 welt: "[[Firbrook]]"
 aliases: ["Moritasgos", "FB-P-00084"]
@@ -29,7 +30,7 @@ Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirte
 - … weitere 2 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Esunertos]]
+- [[Polizeiinspektion]] · [[Esunertos]] · [[Vorland]] · [[Grenzsteine des Moritasgos (Gebirge)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-48 · Almhütten · E]]

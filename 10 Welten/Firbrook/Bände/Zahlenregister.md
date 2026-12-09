@@ -229,3 +229,5 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Almabtrieb Sommerweiden / Warmes Land | 2. / 3. Samstag im September | Tag | TB LAF 8 |
 | Bergwald: Kernzone / Waldstreifen am Talrand / Schutzwald | rund 97 / 17 / 2,7 | km² | TB LAF 9 |
 | Holz aus dem Bergwald im Jahr (Schutzwald / Talrand) | rund 3.000 (1.000 / 2.000) | Festmeter | TB LAF 9 |
+| Talwald: Stadtwald / Auwald / Hofwald; Gehölze Warmes Land | rund 11 / 2 / 3; 13 | km² | TB LAF 10 |
+| Holz im Tal im Jahr: Talwald / Hecken / Bergwald; Sägewerk / Brennholz | rund 7.000 / 1.000 / 3.000 = 11.000; 6.000 / 4.000 | Festmeter | TB LAF 10 |

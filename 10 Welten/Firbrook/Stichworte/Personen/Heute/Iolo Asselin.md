@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01340
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01340"]
@@ -25,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Gewinnt mit seinen Hunden jeden Sommer das Hüten auf dem Almfest und tut, als sei es ihm egal
 
 ## Verbunden mit
-- [[Kirchacker]]
+- [[Kirchacker]] · [[Muirnes Trift]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

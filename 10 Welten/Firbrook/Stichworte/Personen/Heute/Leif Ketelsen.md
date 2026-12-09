@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00616
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00616"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Seine Familie kam mit den Nordmännern aus dem Vorland; die Leute sagen, seine Werkstatt stehe, wo Ambigatos schmiedete, und er widerspricht nicht
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Gerold Steiner]]
+- [[Unterstadt]] · [[Gerold Steiner]] · [[Ambigatosring]] · [[Burgweg]] · [[Vorland]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]

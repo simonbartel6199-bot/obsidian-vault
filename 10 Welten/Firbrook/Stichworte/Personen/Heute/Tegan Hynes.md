@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00887
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00887"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Main Street, Platz (GF BS-01)
 
 ## Verbunden mit
-- [[Candlewick]] · [[Chris T. Stollen]] · [[Dale Hogan]]
+- [[Candlewick]] · [[Chris T. Stollen]] · [[Dale Hogan]] · [[Main Street]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]

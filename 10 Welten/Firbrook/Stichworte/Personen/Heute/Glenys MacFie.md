@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00461
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00461"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Backt sonntags Kuchen für die Nachbarn und schickt ihn mit Ailbhe Rowe von Haus zu Haus
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Christian Steifen]] · [[Lorna Tizzard]]
+- [[Glenhaven]] · [[Christian Steifen]] · [[Lorna Tizzard]] · [[Ailbhe Rowe]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hintergassen]]

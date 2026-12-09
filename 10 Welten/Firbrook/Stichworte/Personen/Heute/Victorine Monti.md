@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01280
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01280"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Historikerin; hat den Roten Turm in ihrer Doktorarbeit vermessen und streitet mit dem Turmverein freundlich darüber, wer ihn besser kennt
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[Untertorstraße]] · [[Salzstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]

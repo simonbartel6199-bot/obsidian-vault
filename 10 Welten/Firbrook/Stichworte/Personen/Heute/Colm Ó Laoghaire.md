@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00314
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00314"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Rinder auf die Ostalmen; Colm treibt beim Abtrieb als Erster durchs Dorf
 
 ## Verbunden mit
-- [[Glenhaven]]
+- [[Glenhaven]] · [[Almabtrieb]] · [[Sommerweiden]] · [[Angus]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01268
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01268"]
@@ -20,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - leitet die Molkerei der Genossenschaft der Höfe von Kessel und Vorland, Milch, Butter und Käse
 
 ## Verbunden mit
-- 
+- [[Vorland]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]

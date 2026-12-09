@@ -292,3 +292,30 @@ Alle acht Hütten sind gleich gebaut (GF ST-48): unten ein Stall aus Kalkbruchst
 **Lawinen und Wald.** Lawinen reißen an rund 29 km² offener Hänge über der Waldgrenze an; der Wald bremst sie. Nur die Lawinenstriche, zusammen rund 0,8 km², laufen bis hinab auf 1.000 m. Sie bleiben offen, mit Grünerle, Weiden und Vogelbeere, im Sommer die Speisekammer der Bären. Über der Mittelstation der Seilbahn hält ein Stützverbau von rund 1 ha die Schneedecke, bis der junge Wald darunter es selbst kann. Bei Lawinengefahr entscheidet die Lawinenkommission der Stadt; Aedd Lutz berät sie.
 
 **Waldbrand und Sturm.** Brennt es im Bergwald, rückt die Feuerwehr aus, Aedd Lutz kommt als Fachberater; Löschteiche liegen an der Ringstraße. Sturmholz bleibt in der Kernzone liegen. In der Pflegezone und über den Straßen wird es geräumt, im Schutzwald nur so weit, dass der Borkenkäfer keinen Halt findet.
+
+## 10 · Talwald, Holz und Jagd
+
+**Der Talwald.** Im Kessel stehen rund 16 km² Wald: Auwald aus Grauerle, Weiden und Pappeln an Firwater und Mühlkanal, gemischte Gehölze aus Weiß-Fichte, Douglasie, Drehkiefer und Ahorn im Talboden, und am Talrand geht er ohne Bruch in den Bergwald über. Im Warmen Land kommen rund 13 km² Hecken, Feldgehölze und Auwald dazu.
+
+| Wald | Fläche | Wem er gehört | Wer ihn betreut |
+|---|---|---|---|
+| **Stadtwald** mit Mönchsholz, Krähenholz, Schäfersholz und dem Wald am Talrand | rund 11 km² | der Stadt | Revier Stadtwald des Landes, Försterin **Wiebke Hansen-Feddersen (35)** |
+| **Auwald** an Firwater und Mühlkanal | rund 2 km² | der Stadt | bleibt weitgehend sich selbst überlassen; die Biber dürfen bauen |
+| **Hofwald** um die Höfe, darin das Hofholz | rund 3 km² | den Höfen | die Höfe selbst; das Revier berät |
+| **Gehölze im Warmen Land** | rund 13 km² | den Höfen und der Ortsgemeinde Neelville | die Höfe; Hecken werden alle 10 bis 15 Jahre auf den Stock gesetzt |
+
+**Wie gewirtschaftet wird.** Im Stadtwald gilt dieselbe Regel wie am Berg: nie mehr schlagen, als nachwächst. Geschlagen werden einzelne Bäume und kleine Gruppen, nie eine Fläche; der Wald bleibt gemischt und hat Bäume jeden Alters. Alte Bäume mit Höhlen bleiben als Habitatbäume stehen, rund zehn je Hektar. Geschlagen wird im Winter auf gefrorenem Boden; wo Maschinen den Boden zerstören würden, rückt **Oonagh Bérubé** mit zwei Kaltblütern, sonst arbeiten die Holzfäller des Reviers wie **Dominik Arsenault** mit Säge, Pferd und Seil. Im Jahr kommen aus dem Talwald rund 7.000 Festmeter, rund 5.500 aus dem Stadtwald und 1.500 aus dem Hofwald, bei einem Zuwachs von sieben bis acht je Hektar; dazu rund 1.000 Festmeter Heckenholz aus dem Warmen Land.
+
+**Wohin das Holz geht.** Mit dem Bergwald (Kapitel 9) kommen im Tal rund 11.000 Festmeter im Jahr zusammen. Rund 6.000 Festmeter Stammholz sägt das **Sägewerk Le Goff** am Anschlussgleis zu Bauholz, Brettern und Schindeln für das Tal; rund 4.000 Festmeter gehen als Brennholz ab Forsthaus an Höfe, Dörfer und die Kamine der Stadt; Ahorn geht an Schnitzer und Drechsler, Lärche an die Almhütten. Was das Tal darüber hinaus braucht, kommt mit der Bahn.
+
+**Christbäume.** Zum Selberschlagen gibt es sie an den Adventswochenenden auf den Kulturen des Lindberg-Hofs (Kapitel 3). Die Bäume für Hauptplatz, Kathedrale und die Weihnachtsmärkte sucht die Försterin im Sommer im Stadtwald aus; gefällt werden sie Ende November, jedes Jahr in einem anderen Viertel des Waldes.
+
+**Die Jagd.** Gejagt wird so wenig wie möglich: nur so viel, dass der junge Wald nachwachsen kann und das Wild gesund bleibt. Zum Vergnügen jagt im Tal niemand, Trophäen gibt es nicht. Es jagen nur die Förster der beiden Reviere und die Ranger von Amt 69, nach Abschusszahlen, die Reviere und Amt jedes Frühjahr aus der Wildzählung festlegen. Auf Feldern, Wiesen und im Hofwald hat die Jagdgenossenschaft der Grundeigentümer die Jagd dem Revier Stadtwald überlassen.
+
+| Wo | Wer | Was |
+|---|---|---|
+| **Stadtwald, Felder und Hofwald** | Revier Stadtwald | Reh und Sikahirsch, wo sie den jungen Wald verbeißen |
+| **Pflegezone des Nationalparks** | Ranger von Amt 69 mit dem Revier Bergwald | Gämse, Rothirsch und Wapiti am Schutzwald |
+| **Kernzone** | niemand | – |
+
+Was erlegt wird, wird ganz verwertet: Das Fleisch geht an die Wirtshäuser, etwa zu Gilles Arsenault in Glenhaven, und an die Hofläden. Bären, Wölfe, Luchse und Pumas werden nicht gejagt; kommt einer Höfen oder Dörfern zu nah, rücken die Ranger aus und vergrämen ihn.

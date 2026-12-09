@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00109
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00109"]
@@ -22,7 +23,7 @@ Megan Sutherland (51), Hotel mit Saloon-Bar — führt das Hotel am Seeufer, das
 - Hattie Fenwick, die 1880 das Hotel eröffnete
 
 ## Verbunden mit
-- [[Horace Dunbar]]
+- [[Horace Dunbar]] · [[Megan Sutherland]] · [[Hotel mit Saloon-Bar (Candlewick)]] · [[Mettenschicht]] · [[Main Street]] · [[Miner's Lake]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]

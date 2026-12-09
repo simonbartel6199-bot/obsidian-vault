@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00091
 welt: "[[Firbrook]]"
 aliases: ["Litumara", "FB-P-00091"]
@@ -29,7 +30,7 @@ Das Hagelkorn: Ein Sturm aus Hagel und Schnee knickt das letzte Korn; Fürstin L
 - … weitere 4 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Hamish]]
+- [[Hamish]] · [[Vorland]] · [[Sonnenfeuer]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]

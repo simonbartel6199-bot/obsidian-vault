@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1365,
+ "naechste": 1366,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -9355,7 +9355,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Wiebke Hansen-Feddersen.md",
    "geburtsjahr": 1991,
    "zeit": null,
-   "rolle": "Löschmeisterin; . Seit 2016 dabei, 10 Jahre, mit 25 nach einem Waldbrand in ihrem Revier, AL·EX 019; Löschmeisterin, Tru",
+   "rolle": "Försterin im Revier Stadtwald; Löschmeisterin; . Seit 2016 dabei, 10 Jahre, mit 25 nach einem Waldbrand in ihrem Revier,",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -11306,7 +11306,7 @@
    "geburtsjahr": 1975,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Forst und Wald; Revierförster des Landes"
+   "rolle": "Revierförster im Revier Bergwald; Forst und Wald; Revierförster des Landes"
   },
   {
    "id": "FB-P-01130",
@@ -13659,6 +13659,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Hirte auf der Eaglerock-Alm; Eaglerock-Alm; Hirte"
+  },
+  {
+   "id": "FB-P-01365",
+   "seit": "2026-12-09",
+   "name": "Försterin Wiebke Hansen-Feddersen",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Försterin Wiebke Hansen-Feddersen.md",
+   "geburtsjahr": 1991,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Stadtwald mit Mönchsholz, Krähenholz, Schäfersholz und dem Wald am Talrand"
   }
  ],
  "weltjahr": 2026,

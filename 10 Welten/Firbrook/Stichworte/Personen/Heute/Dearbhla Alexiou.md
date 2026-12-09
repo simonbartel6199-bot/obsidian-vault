@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01108
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01108"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - bringt den Kindern bei, die Glocken des Klosters am Klang zu unterscheiden
 
 ## Verbunden mit
-- 
+- [[Étiennestraße]] · [[Klosterbrunn]] · [[Vicky Oldroyd]]
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

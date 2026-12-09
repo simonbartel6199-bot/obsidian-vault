@@ -4949,6 +4949,36 @@
   "art": "prosa"
  },
  {
+  "name": "Wiebke Hansen-Feddersen",
+  "alter": 35,
+  "rolle": "Försterin im Revier Stadtwald",
+  "text": "sucht im Sommer die Christbäume für Hauptplatz, Kathedrale und Weihnachtsmärkte aus; ist seit einem Waldbrand in ihrem Revier bei der Feuerwehr.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Forsthaus",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Außengebiete",
+   "Forsthaus"
+  ],
+  "zeile": 700,
+  "art": "prosa"
+ },
+ {
+  "name": "Aedd Lutz",
+  "alter": 51,
+  "rolle": "Revierförster im Revier Bergwald",
+  "text": "zeichnet im Herbst die Bäume im Schutzwald selbst aus und berät die Lawinenkommission.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Forsthaus",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Außengebiete",
+   "Forsthaus"
+  ],
+  "zeile": 702,
+  "art": "prosa"
+ },
+ {
   "name": "Aoibhinn Larochelle",
   "alter": 27,
   "rolle": "Sennerin auf der Edelweißalm",
@@ -4960,7 +4990,7 @@
    "Außengebiete",
    "Almen"
   ],
-  "zeile": 700,
+  "zeile": 708,
   "art": "prosa"
  },
  {
@@ -4975,7 +5005,7 @@
    "Außengebiete",
    "Almen"
   ],
-  "zeile": 702,
+  "zeile": 710,
   "art": "prosa"
  },
  {
@@ -4990,7 +5020,7 @@
    "Außengebiete",
    "Almen"
   ],
-  "zeile": 704,
+  "zeile": 712,
   "art": "prosa"
  },
  {
@@ -5005,7 +5035,7 @@
    "Außengebiete",
    "Almen"
   ],
-  "zeile": 706,
+  "zeile": 714,
   "art": "prosa"
  },
  {
@@ -5020,7 +5050,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 718,
+  "zeile": 726,
   "art": "prosa"
  },
  {
@@ -5035,7 +5065,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 720,
+  "zeile": 728,
   "art": "prosa"
  },
  {
@@ -5050,7 +5080,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 722,
+  "zeile": 730,
   "art": "prosa"
  },
  {
@@ -5065,7 +5095,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 724,
+  "zeile": 732,
   "art": "prosa"
  },
  {
@@ -5080,7 +5110,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 726,
+  "zeile": 734,
   "art": "prosa"
  },
  {
@@ -5095,7 +5125,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 728,
+  "zeile": 736,
   "art": "prosa"
  },
  {
@@ -5110,7 +5140,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 730,
+  "zeile": 738,
   "art": "prosa"
  },
  {
@@ -5125,7 +5155,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 732,
+  "zeile": 740,
   "art": "prosa"
  },
  {
@@ -5140,7 +5170,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 734,
+  "zeile": 742,
   "art": "prosa"
  },
  {
@@ -5155,7 +5185,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 736,
+  "zeile": 744,
   "art": "prosa"
  },
  {
@@ -5170,7 +5200,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 748,
+  "zeile": 756,
   "art": "prosa"
  },
  {
@@ -5185,7 +5215,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 750,
+  "zeile": 758,
   "art": "prosa"
  },
  {
@@ -5200,7 +5230,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 752,
+  "zeile": 760,
   "art": "prosa"
  },
  {
@@ -5215,7 +5245,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 754,
+  "zeile": 762,
   "art": "prosa"
  },
  {
@@ -5230,7 +5260,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 756,
+  "zeile": 764,
   "art": "prosa"
  },
  {
@@ -5245,7 +5275,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 758,
+  "zeile": 766,
   "art": "prosa"
  },
  {
@@ -5260,7 +5290,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 760,
+  "zeile": 768,
   "art": "prosa"
  },
  {
@@ -5275,7 +5305,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 762,
+  "zeile": 770,
   "art": "prosa"
  },
  {
@@ -5290,7 +5320,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 764,
+  "zeile": 772,
   "art": "prosa"
  },
  {
@@ -5305,7 +5335,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 766,
+  "zeile": 774,
   "art": "prosa"
  },
  {
@@ -5320,7 +5350,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 778,
+  "zeile": 786,
   "art": "prosa"
  },
  {
@@ -5335,7 +5365,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 780,
+  "zeile": 788,
   "art": "prosa"
  },
  {
@@ -5350,7 +5380,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 782,
+  "zeile": 790,
   "art": "prosa"
  },
  {
@@ -5365,7 +5395,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 784,
+  "zeile": 792,
   "art": "prosa"
  },
  {
@@ -5380,7 +5410,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 786,
+  "zeile": 794,
   "art": "prosa"
  },
  {
@@ -5395,7 +5425,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 788,
+  "zeile": 796,
   "art": "prosa"
  },
  {
@@ -5410,7 +5440,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 790,
+  "zeile": 798,
   "art": "prosa"
  },
  {
@@ -5425,7 +5455,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 792,
+  "zeile": 800,
   "art": "prosa"
  },
  {
@@ -5440,7 +5470,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 794,
+  "zeile": 802,
   "art": "prosa"
  },
  {
@@ -5455,7 +5485,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 796,
+  "zeile": 804,
   "art": "prosa"
  },
  {
@@ -5470,7 +5500,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 808,
+  "zeile": 816,
   "art": "prosa"
  },
  {
@@ -5485,7 +5515,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 810,
+  "zeile": 818,
   "art": "prosa"
  },
  {
@@ -5500,7 +5530,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 812,
+  "zeile": 820,
   "art": "prosa"
  },
  {
@@ -5515,7 +5545,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 814,
+  "zeile": 822,
   "art": "prosa"
  },
  {
@@ -5530,7 +5560,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 816,
+  "zeile": 824,
   "art": "prosa"
  },
  {
@@ -5545,7 +5575,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 818,
+  "zeile": 826,
   "art": "prosa"
  },
  {
@@ -5560,7 +5590,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 820,
+  "zeile": 828,
   "art": "prosa"
  },
  {
@@ -5575,7 +5605,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 822,
+  "zeile": 830,
   "art": "prosa"
  },
  {
@@ -5590,7 +5620,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 824,
+  "zeile": 832,
   "art": "prosa"
  },
  {
@@ -5605,7 +5635,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 826,
+  "zeile": 834,
   "art": "prosa"
  },
  {
@@ -5620,7 +5650,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 828,
+  "zeile": 836,
   "art": "prosa"
  },
  {
@@ -5635,7 +5665,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 840,
+  "zeile": 848,
   "art": "prosa"
  },
  {
@@ -5650,7 +5680,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 842,
+  "zeile": 850,
   "art": "prosa"
  },
  {
@@ -5665,7 +5695,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 844,
+  "zeile": 852,
   "art": "prosa"
  },
  {
@@ -5680,7 +5710,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 846,
+  "zeile": 854,
   "art": "prosa"
  },
  {
@@ -5695,7 +5725,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 848,
+  "zeile": 856,
   "art": "prosa"
  },
  {
@@ -5710,7 +5740,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 850,
+  "zeile": 858,
   "art": "prosa"
  },
  {
@@ -5725,7 +5755,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 852,
+  "zeile": 860,
   "art": "prosa"
  },
  {
@@ -5740,7 +5770,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 854,
+  "zeile": 862,
   "art": "prosa"
  },
  {
@@ -5755,7 +5785,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 856,
+  "zeile": 864,
   "art": "prosa"
  },
  {
@@ -5770,7 +5800,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 858,
+  "zeile": 866,
   "art": "prosa"
  },
  {
@@ -5785,7 +5815,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 878,
+  "zeile": 886,
   "art": "prosa"
  },
  {
@@ -5800,7 +5830,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 880,
+  "zeile": 888,
   "art": "prosa"
  },
  {
@@ -5815,7 +5845,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 882,
+  "zeile": 890,
   "art": "prosa"
  },
  {
@@ -5830,7 +5860,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 884,
+  "zeile": 892,
   "art": "prosa"
  },
  {
@@ -5845,7 +5875,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 886,
+  "zeile": 894,
   "art": "prosa"
  },
  {
@@ -5860,7 +5890,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 888,
+  "zeile": 896,
   "art": "prosa"
  },
  {
@@ -5875,7 +5905,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 890,
+  "zeile": 898,
   "art": "prosa"
  },
  {
@@ -5890,7 +5920,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 892,
+  "zeile": 900,
   "art": "prosa",
   "titel": "Pfarrer"
  },
@@ -5906,7 +5936,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 894,
+  "zeile": 902,
   "art": "prosa"
  },
  {
@@ -5921,7 +5951,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 896,
+  "zeile": 904,
   "art": "prosa"
  },
  {
@@ -5936,7 +5966,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 908,
+  "zeile": 916,
   "art": "prosa"
  },
  {
@@ -5951,7 +5981,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 910,
+  "zeile": 918,
   "art": "prosa"
  },
  {
@@ -5966,7 +5996,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 912,
+  "zeile": 920,
   "art": "prosa"
  },
  {
@@ -5981,7 +6011,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 914,
+  "zeile": 922,
   "art": "prosa"
  },
  {
@@ -5996,7 +6026,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 916,
+  "zeile": 924,
   "art": "prosa"
  },
  {
@@ -6011,7 +6041,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 918,
+  "zeile": 926,
   "art": "prosa"
  },
  {
@@ -6026,7 +6056,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 920,
+  "zeile": 928,
   "art": "prosa"
  },
  {
@@ -6041,7 +6071,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 922,
+  "zeile": 930,
   "art": "prosa"
  },
  {
@@ -6056,7 +6086,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 924,
+  "zeile": 932,
   "art": "prosa"
  },
  {
@@ -6071,7 +6101,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 926,
+  "zeile": 934,
   "art": "prosa"
  },
  {
@@ -6086,7 +6116,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 938,
+  "zeile": 946,
   "art": "prosa"
  },
  {
@@ -6101,7 +6131,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 940,
+  "zeile": 948,
   "art": "prosa"
  },
  {
@@ -6116,7 +6146,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 942,
+  "zeile": 950,
   "art": "prosa"
  },
  {
@@ -6131,7 +6161,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 944,
+  "zeile": 952,
   "art": "prosa"
  },
  {
@@ -6146,7 +6176,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 946,
+  "zeile": 954,
   "art": "prosa"
  },
  {
@@ -6161,7 +6191,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 948,
+  "zeile": 956,
   "art": "prosa"
  },
  {
@@ -6176,7 +6206,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 950,
+  "zeile": 958,
   "art": "prosa"
  },
  {
@@ -6191,7 +6221,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 952,
+  "zeile": 960,
   "art": "prosa"
  },
  {
@@ -6206,7 +6236,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 954,
+  "zeile": 962,
   "art": "prosa"
  },
  {
@@ -6221,7 +6251,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 956,
+  "zeile": 964,
   "art": "prosa"
  },
  {
@@ -6236,7 +6266,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 968,
+  "zeile": 976,
   "art": "prosa"
  },
  {
@@ -6251,7 +6281,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 970,
+  "zeile": 978,
   "art": "prosa"
  },
  {
@@ -6266,7 +6296,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 972,
+  "zeile": 980,
   "art": "prosa"
  },
  {
@@ -6281,7 +6311,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 974,
+  "zeile": 982,
   "art": "prosa"
  },
  {
@@ -6296,7 +6326,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 976,
+  "zeile": 984,
   "art": "prosa"
  },
  {
@@ -6311,7 +6341,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 978,
+  "zeile": 986,
   "art": "prosa"
  },
  {
@@ -6326,7 +6356,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 980,
+  "zeile": 988,
   "art": "prosa"
  },
  {
@@ -6341,7 +6371,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 982,
+  "zeile": 990,
   "art": "prosa"
  },
  {
@@ -6356,7 +6386,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 984,
+  "zeile": 992,
   "art": "prosa"
  },
  {
@@ -6371,7 +6401,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 986,
+  "zeile": 994,
   "art": "prosa"
  },
  {
@@ -6386,7 +6416,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 988,
+  "zeile": 996,
   "art": "prosa"
  },
  {
@@ -6401,7 +6431,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 990,
+  "zeile": 998,
   "art": "prosa"
  },
  {
@@ -6416,7 +6446,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 992,
+  "zeile": 1000,
   "art": "prosa"
  },
  {
@@ -6431,7 +6461,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 994,
+  "zeile": 1002,
   "art": "prosa"
  },
  {
@@ -6446,7 +6476,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 996,
+  "zeile": 1004,
   "art": "prosa"
  },
  {
@@ -6461,7 +6491,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 998,
+  "zeile": 1006,
   "art": "prosa"
  },
  {
@@ -6476,7 +6506,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1000,
+  "zeile": 1008,
   "art": "prosa"
  },
  {
@@ -6491,7 +6521,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1002,
+  "zeile": 1010,
   "art": "prosa"
  },
  {
@@ -6506,7 +6536,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1004,
+  "zeile": 1012,
   "art": "prosa"
  },
  {
@@ -6521,7 +6551,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1016,
+  "zeile": 1024,
   "art": "prosa"
  },
  {
@@ -6536,7 +6566,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1018,
+  "zeile": 1026,
   "art": "prosa"
  },
  {
@@ -6551,7 +6581,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1020,
+  "zeile": 1028,
   "art": "prosa"
  },
  {
@@ -6566,7 +6596,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1022,
+  "zeile": 1030,
   "art": "prosa"
  },
  {
@@ -6581,7 +6611,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1024,
+  "zeile": 1032,
   "art": "prosa"
  },
  {
@@ -6596,7 +6626,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1026,
+  "zeile": 1034,
   "art": "prosa"
  },
  {
@@ -6611,7 +6641,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1028,
+  "zeile": 1036,
   "art": "prosa"
  },
  {
@@ -6626,7 +6656,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1030,
+  "zeile": 1038,
   "art": "prosa"
  },
  {
@@ -6641,7 +6671,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1032,
+  "zeile": 1040,
   "art": "prosa"
  },
  {
@@ -6656,7 +6686,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1034,
+  "zeile": 1042,
   "art": "prosa"
  },
  {
@@ -6671,7 +6701,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1046,
+  "zeile": 1054,
   "art": "prosa"
  },
  {
@@ -6686,7 +6716,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1048,
+  "zeile": 1056,
   "art": "prosa"
  },
  {
@@ -6701,7 +6731,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1050,
+  "zeile": 1058,
   "art": "prosa"
  },
  {
@@ -6716,7 +6746,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1052,
+  "zeile": 1060,
   "art": "prosa"
  },
  {
@@ -6731,7 +6761,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1054,
+  "zeile": 1062,
   "art": "prosa"
  },
  {
@@ -6746,7 +6776,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1074,
+  "zeile": 1082,
   "art": "prosa"
  },
  {
@@ -6761,7 +6791,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1076,
+  "zeile": 1084,
   "art": "prosa"
  },
  {
@@ -6776,7 +6806,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1078,
+  "zeile": 1086,
   "art": "prosa"
  },
  {
@@ -6791,7 +6821,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1080,
+  "zeile": 1088,
   "art": "prosa"
  },
  {
@@ -6806,7 +6836,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1082,
+  "zeile": 1090,
   "art": "prosa"
  },
  {
@@ -6821,7 +6851,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1084,
+  "zeile": 1092,
   "art": "prosa"
  },
  {
@@ -6836,7 +6866,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1086,
+  "zeile": 1094,
   "art": "prosa"
  },
  {
@@ -6851,7 +6881,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1088,
+  "zeile": 1096,
   "art": "prosa",
   "titel": "Pfarrerin"
  },
@@ -6867,7 +6897,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1090,
+  "zeile": 1098,
   "art": "prosa"
  },
  {
@@ -6882,7 +6912,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1092,
+  "zeile": 1100,
   "art": "prosa"
  },
  {
@@ -6897,7 +6927,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1102,
+  "zeile": 1110,
   "art": "prosa"
  },
  {
@@ -6912,7 +6942,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1104,
+  "zeile": 1112,
   "art": "prosa"
  },
  {
@@ -6927,7 +6957,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1106,
+  "zeile": 1114,
   "art": "prosa"
  },
  {
@@ -6942,7 +6972,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1108,
+  "zeile": 1116,
   "art": "prosa"
  },
  {
@@ -6957,7 +6987,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1110,
+  "zeile": 1118,
   "art": "prosa"
  },
  {
@@ -6972,7 +7002,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1112,
+  "zeile": 1120,
   "art": "prosa"
  },
  {
@@ -6987,7 +7017,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1114,
+  "zeile": 1122,
   "art": "prosa"
  },
  {
@@ -7002,7 +7032,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1116,
+  "zeile": 1124,
   "art": "prosa"
  },
  {
@@ -7017,7 +7047,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1118,
+  "zeile": 1126,
   "art": "prosa"
  },
  {
@@ -7032,7 +7062,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1120,
+  "zeile": 1128,
   "art": "prosa"
  },
  {
@@ -7047,7 +7077,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1130,
+  "zeile": 1138,
   "art": "prosa"
  },
  {
@@ -7062,7 +7092,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1132,
+  "zeile": 1140,
   "art": "prosa"
  },
  {
@@ -7077,7 +7107,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1134,
+  "zeile": 1142,
   "art": "prosa"
  },
  {
@@ -7092,7 +7122,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1136,
+  "zeile": 1144,
   "art": "prosa"
  },
  {
@@ -7107,7 +7137,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1138,
+  "zeile": 1146,
   "art": "prosa"
  },
  {
@@ -7122,7 +7152,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1140,
+  "zeile": 1148,
   "art": "prosa"
  },
  {
@@ -7137,7 +7167,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1142,
+  "zeile": 1150,
   "art": "prosa"
  },
  {
@@ -7152,7 +7182,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1144,
+  "zeile": 1152,
   "art": "prosa"
  },
  {
@@ -7167,7 +7197,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1146,
+  "zeile": 1154,
   "art": "prosa"
  },
  {
@@ -7182,7 +7212,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1148,
+  "zeile": 1156,
   "art": "prosa"
  },
  {
@@ -7197,7 +7227,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1158,
+  "zeile": 1166,
   "art": "prosa"
  },
  {
@@ -7212,7 +7242,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1160,
+  "zeile": 1168,
   "art": "prosa"
  },
  {
@@ -7227,7 +7257,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1162,
+  "zeile": 1170,
   "art": "prosa"
  },
  {
@@ -7242,7 +7272,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1164,
+  "zeile": 1172,
   "art": "prosa"
  },
  {
@@ -7257,7 +7287,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1166,
+  "zeile": 1174,
   "art": "prosa"
  },
  {
@@ -7272,7 +7302,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1168,
+  "zeile": 1176,
   "art": "prosa"
  },
  {
@@ -7287,7 +7317,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1170,
+  "zeile": 1178,
   "art": "prosa"
  },
  {
@@ -7302,7 +7332,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1172,
+  "zeile": 1180,
   "art": "prosa"
  },
  {
@@ -7317,7 +7347,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1174,
+  "zeile": 1182,
   "art": "prosa"
  },
  {
@@ -7332,7 +7362,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1176,
+  "zeile": 1184,
   "art": "prosa"
  },
  {
@@ -7347,7 +7377,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1178,
+  "zeile": 1186,
   "art": "prosa"
  },
  {
@@ -7362,7 +7392,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1180,
+  "zeile": 1188,
   "art": "prosa"
  },
  {
@@ -7377,7 +7407,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1182,
+  "zeile": 1190,
   "art": "prosa"
  },
  {
@@ -7392,7 +7422,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1184,
+  "zeile": 1192,
   "art": "prosa"
  },
  {
@@ -7407,7 +7437,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1186,
+  "zeile": 1194,
   "art": "prosa"
  },
  {
@@ -7422,7 +7452,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1188,
+  "zeile": 1196,
   "art": "prosa"
  },
  {
@@ -7437,7 +7467,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1190,
+  "zeile": 1198,
   "art": "prosa"
  },
  {
@@ -7452,7 +7482,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1200,
+  "zeile": 1208,
   "art": "prosa"
  },
  {
@@ -7467,7 +7497,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1202,
+  "zeile": 1210,
   "art": "prosa"
  },
  {
@@ -7482,7 +7512,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1204,
+  "zeile": 1212,
   "art": "prosa"
  },
  {
@@ -7497,7 +7527,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1206,
+  "zeile": 1214,
   "art": "prosa"
  },
  {
@@ -7512,7 +7542,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1208,
+  "zeile": 1216,
   "art": "prosa"
  },
  {
@@ -7527,7 +7557,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1210,
+  "zeile": 1218,
   "art": "prosa"
  },
  {
@@ -7542,7 +7572,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1212,
+  "zeile": 1220,
   "art": "prosa"
  },
  {
@@ -7557,7 +7587,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1214,
+  "zeile": 1222,
   "art": "prosa"
  },
  {
@@ -7572,7 +7602,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1216,
+  "zeile": 1224,
   "art": "prosa"
  },
  {
@@ -7587,7 +7617,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1218,
+  "zeile": 1226,
   "art": "prosa"
  },
  {
@@ -7602,7 +7632,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1220,
+  "zeile": 1228,
   "art": "prosa"
  },
  {
@@ -17530,7 +17560,7 @@
    "6 · Neu gesammelt *(ungeprüft)*",
    "Aus Themenband Bildung · 2026-12-06"
   ],
-  "zeile": 362,
+  "zeile": 363,
   "art": "zelle"
  },
  {
@@ -17545,7 +17575,7 @@
    "6 · Neu gesammelt *(ungeprüft)*",
    "Aus Themenband Kitas · 2026-12-06"
   ],
-  "zeile": 368,
+  "zeile": 369,
   "art": "zelle"
  },
  {
@@ -22430,6 +22460,20 @@
   ],
   "zeile": 258,
   "art": "prosa"
+ },
+ {
+  "name": "Försterin Wiebke Hansen-Feddersen",
+  "alter": 35,
+  "rolle": "Stadtwald mit Mönchsholz, Krähenholz, Schäfersholz und dem Wald am Talrand",
+  "text": "rund 11 km² · der Stadt",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "10 · Talwald, Holz und Jagd",
+  "kopf": [
+   "Teil II · Almen",
+   "10 · Talwald, Holz und Jagd"
+  ],
+  "zeile": 302,
+  "art": "zelle"
  },
  {
   "name": "Seonaid Whitaker",
