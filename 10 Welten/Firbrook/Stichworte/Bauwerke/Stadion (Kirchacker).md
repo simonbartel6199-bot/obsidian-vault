@@ -20,8 +20,9 @@ Baujahre 1920er, Ausbau 2000er · Bau in Form eines Rechtecks mit gerundeten Eck
 
 ## Stichworte
 - Name: Firwaterstadion, nach dem Fluss der Stadt
-- 1920er · das Hufeisen: Der Verein baut mit seinen Mitgliedern die Ränge als Hufeisen, zur Ostseite offen, mit den Arkaden aus Kalkstein, dem Atrium und der Pforte.
-- 2000er · der Ausbau: Nach dem Nachrücken in die National Football League wird das Hufeisen in der Ostkurve zur Schüssel geschlossen, mit der Stehtribüne und der Glasfront; dazu kommen Pressebau, Logen Nord, die vier Tragmasten und das Dach.
+- 1920er · Das Hufeisen: Baumeister Leopold Malet baut für den Fußballverein mit dem Geld seiner Anteilseigner und den Händen der Mitglieder die Ränge als Hufeisen, zur Ostseite offen, mit den Arkaden aus hellem Kalkstein, dem Atrium aus rotem Sandstein und der Pforte zur …
+- 2000er · Die Schüssel: Nach dem Nachrücken in die National Football League setzt Bürgermeister Albert Peverel den Ausbau durch: Das Hufeisen wird in der Ostkurve zur Schüssel geschlossen, mit der Stehtribüne und der Glasfront; dazu kommen Pressebau, Logen Nord, die vier …
+- Heute: Heimspielstätte von Firbrook Athletic mit rund 37.700 Plätzen.
 - Gelände: ca. 370 × 300 m, mit Einfriedung und innerem Umlauf; Vorplätze im Westen 50 m als Hauptvorplatz an der Festwiese, sonst 30 m.
 - Form: Der Stadionbau hat die Form eines Rechtecks mit gerundeten Ecken, ca. 240 × 190 m, mit Atrium und Pforte ca. 264 m lang.
 - Ränge: Vom Spielfeld steigt ringsum eine einzige steile Schüssel ohne Unterbrechung bis zum oberen Rand an; die erste Reihe liegt ca. 10 m hinter dem Rand der Rasenfläche.
@@ -32,10 +33,9 @@ Baujahre 1920er, Ausbau 2000er · Bau in Form eines Rechtecks mit gerundeten Eck
 - Ostseite: Die Schüssel in der Ostkurve ist bis zum Umgang eine Stehtribüne.
 - Dach: Über den Rängen schwebt ein Ring in der Form des Stadions aus durchsichtigen ETFE-Kissen, der an Seilen von den Spitzen der vier Tragmasten hängt und das Stadion sonst nirgends berührt.
 - Fassade: Ringsum läuft heller Kalkstein über dem Stahlbeton, in einer Reihe hoher Rundbogenarkaden über die ganze Höhe, die der Form des Stadions folgt.
-- Bögen: 60 Rundbögen von ca. 9,5 m Weite auf Pfeilern von ca. 2,6 m mit vorgelegten Doppelpilastern, im Abstand von ca. 12,1 m.
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Firbrook Athletic 1900]] · [[Maletstraße]] · [[St.-Patrick's-Spiel]] · [[Weihnachtsspiel]] · [[Whiteout Game]]
+- [[Kirchacker]] · [[Firbrook Athletic 1900]] · [[Alan Crawford]] · [[Albert Peverel]] · [[Leopold Malet]] · [[Maletstraße]] · [[St.-Patrick's-Spiel]] · [[Weihnachtsspiel]] · [[Whiteout Game]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

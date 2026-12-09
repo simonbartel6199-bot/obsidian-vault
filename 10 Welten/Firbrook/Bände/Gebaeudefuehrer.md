@@ -3415,9 +3415,10 @@ Die kleine Halle hat ein Becken von **12,5 × 8 m** mit wärmerem Wasser, ein fl
 
 **Name:** Firwaterstadion, nach dem Fluss der Stadt
 
-**Bauzeiten.**
-- **1920er · das Hufeisen:** Der Verein baut mit seinen Mitgliedern die Ränge als Hufeisen, zur Ostseite offen, mit den Arkaden aus Kalkstein, dem Atrium und der Pforte.
-- **2000er · der Ausbau:** Nach dem Nachrücken in die National Football League wird das Hufeisen in der Ostkurve zur Schüssel geschlossen, mit der Stehtribüne und der Glasfront; dazu kommen Pressebau, Logen Nord, die vier Tragmasten und das Dach. Seitdem fasst das Stadion **ca. 37.700** Zuschauer mit Stehtribüne, **ca. 32.100** nur mit Sitzplätzen.
+**Geschichte** *(Entwurf)*
+- **1920er · Das Hufeisen:** Baumeister **Leopold Malet** baut für den Fußballverein mit dem Geld seiner Anteilseigner und den Händen der Mitglieder die Ränge als Hufeisen, zur Ostseite offen, mit den Arkaden aus hellem Kalkstein, dem Atrium aus rotem Sandstein und der Pforte zur Festwiese; die Straße vor dem Stadion trägt seinen Namen. An Spieltagen fahren Sonderzüge.
+- **2000er · Die Schüssel:** Nach dem Nachrücken in die National Football League setzt Bürgermeister **Albert Peverel** den Ausbau durch: Das Hufeisen wird in der Ostkurve zur Schüssel geschlossen, mit der Stehtribüne und der Glasfront; dazu kommen Pressebau, Logen Nord, die vier Tragmasten und das Dach. Seitdem fasst das Stadion **ca. 37.700** Zuschauer mit Stehtribüne, **ca. 32.100** nur mit Sitzplätzen.
+- **Heute:** Heimspielstätte von Firbrook Athletic mit rund **37.700** Plätzen. Im Atrium liegen Fanshop, Vereinsmuseum mit dem Lederball von 1901, Restaurant und Geschäftsstelle; Alan Crawford führt die Gäste bis zum oberen Umgang. Im Februar spielen die Candlewick Ospreys hier ihr Freiluftspiel auf dem Eis.
 
 **Lage und Grundriss.**
 - **Gelände:** **ca. 370 × 300 m**, mit Einfriedung und innerem Umlauf; Vorplätze im Westen **50 m** als Hauptvorplatz an der Festwiese, sonst **30 m**.

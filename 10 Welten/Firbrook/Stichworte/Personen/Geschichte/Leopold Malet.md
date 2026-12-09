@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00129"]
 zeit:
 organisation: ["[[Firbrook Athletic 1900]]"]
-quelle: ["Geschichtsbuch", "Vereinsbuch_Fussball", "Viertelband_Ost"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Vereinsbuch_Fussball", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Leopold Malet
@@ -17,6 +17,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 In den 1920er-Jahren baut der Baumeister Leopold Malet, Sohn einer alten normannischen Familie und selbst Anteilseigner, im Osten der Stadt ein Stadion in Hufeisenform: Ränge aus Beton hinter einer Fassade aus hohen Rundbogenarkaden in hellem Kalkstein, als Eingang ein rundes Atrium aus rotem Sandstein mit Spitzbögen.
 
 ## Stichworte
+- 1920er · Das Hufeisen: Baumeister Leopold Malet baut für den Fußballverein mit dem Geld seiner Anteilseigner und den Händen der Mitglieder die Ränge als Hufeisen, zur Ostseite offen, mit den Arkaden aus hellem Kalkstein, dem Atrium aus rotem Sandstein und der Pforte zur Festwiese; die Straße vor dem Stadion trägt seinen Namen.
 - In den 1920er-Jahren baut der Baumeister Leopold Malet, Sohn einer alten normannischen Familie und selbst Anteilseigner, im Osten der Stadt ein Stadion in Hufeisenform: Ränge aus Beton hinter einer Fassade aus hohen Rundbogenarkaden in hellem Kalkstein, als Eingang ein rundes Atrium aus rotem Sandstein mit Spitzbögen.
 - Bürgermeister Albert Peverel setzt gegen viel Widerstand den Ausbau des alten Hufeisens durch: Die Ränge werden zu einer geschlossenen Schüssel für rund 38.000 Menschen, vier Masten tragen ein durchsichtiges Dach, und die Arkaden und das Atrium von Leopold Malet bleiben stehen.
 - 1920er · Das Hufeisen: Bau des Stadions durch Leopold Malet, Sonderzüge an Spieltagen.
@@ -28,6 +29,7 @@ In den 1920er-Jahren baut der Baumeister Leopold Malet, Sohn einer alten normann
 - [[Firbrook Athletic 1900]] · [[Albert Peverel]]
 
 ## Fundstellen
+- [[Gebaeudefuehrer#ST-41 · Stadion · A]]
 - [[Geschichtsbuch#Das Hufeisen (1920er)]]
 - [[Geschichtsbuch#Halle, Stadion und Arena (1970er bis 2020er)]]
 - [[Vereinsbuch_Fussball#Weitere Stationen]]
