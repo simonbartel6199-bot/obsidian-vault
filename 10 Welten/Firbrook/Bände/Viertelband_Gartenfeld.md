@@ -348,7 +348,7 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 - **Grand Hôtel de la Gare** an der Nordseite des Bahnhofsplatzes, Ecke De-la-Haye-Straße, rund **120** Zimmer, mit dem Café de la Gare und der Bar im Eckturm (Gebäudeführer ST-63). Im Erdgeschoss zur De-la-Haye-Straße ein Zeitungs- und Tabakladen, ein Reisebüro, ein Blumenladen und eine Confiserie.
 - **Hotel Lindenhof** an der Herluinstraße, rund **60** Zimmer, die Zimmer nach vorn mit Blick in die Linden.
 - **Hotel Portal** an der De-la-Haye-Straße, in der Achse des Bahnhofsportals, rund **60** Zimmer.
-- Rund **zehn** Pensionen mit je **8–15** Zimmern im Bahnhofsviertel und an den Kais, zusammen rund **100** Zimmer:
+- Rund **zehn** Pensionen mit je **8–15** Zimmern im Bahnhofsviertel und an den Kais, zusammen rund **100** Zimmer mit je zwei Betten, also rund **200** Betten:
   - **Pension Zur Schleuse**, Schleusengasse, 9 Zimmer
   - **Lotsenstube**, Lotsengasse, 8 Zimmer
   - **Gästehaus Gervaiskai**, Gervaiskai, 12 Zimmer
