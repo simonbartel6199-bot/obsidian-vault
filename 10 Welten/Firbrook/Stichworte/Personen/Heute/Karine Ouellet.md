@@ -18,11 +18,11 @@ tags: [firbrook, stichwort, person, entwurf]
 47 Jahre · Schäferin · Holzhäuser und Höfe · Kirchacker
 
 ## Stichworte
-- zieht mit der Herde über die Weiden am Rand und hilft bei den Höfen beim Scheren
+- zieht mit der Herde von Gaël Dumont über die Weiden am Rand und hilft bei den Höfen beim Scheren
 - Spinnt im Winter die Wolle selbst
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Delyth Robertson]]
+- [[Kirchacker]] · [[Delyth Robertson]] · [[Gaël Dumont]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1325,
+ "naechste": 1341,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -3361,7 +3361,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Delyth Robertson.md",
    "geburtsjahr": 1990,
    "zeit": null,
-   "rolle": "Hofladen am Gebhardtring; Holzhäuser und Höfe",
+   "rolle": "Hofladen am Gebhardtring; Hof Robertson; Holzhäuser und Höfe",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -5841,7 +5841,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Kerr Paterson.md",
    "geburtsjahr": 1992,
    "zeit": null,
-   "rolle": "Bauer; Holzhäuser und Höfe",
+   "rolle": "Bauer; Hof Paterson; Holzhäuser und Höfe",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -6321,7 +6321,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Lorenz Wiegand.md",
    "geburtsjahr": 1992,
    "zeit": null,
-   "rolle": "Hofladen Wiegand; Gildenmeister; Landwirtschaft; Gehöfte",
+   "rolle": "Hofladen Wiegand; Gildenmeister; Landwirtschaft; Hof Wiegand; Gehöfte",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -7163,7 +7163,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Morag Hamilton.md",
    "geburtsjahr": 1963,
    "zeit": null,
-   "rolle": "Hofladen Hamilton; Gehöfte",
+   "rolle": "Hofladen Hamilton; Hof Hamilton; Gehöfte",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -8423,7 +8423,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Seumas Urquhart.md",
    "geburtsjahr": 1949,
    "zeit": null,
-   "rolle": "Schäfer; Gehöfte",
+   "rolle": "Schäfer; Hof Urquhart; Gehöfte",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -8703,7 +8703,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Stuart Paterson.md",
    "geburtsjahr": 1963,
    "zeit": null,
-   "rolle": "Bauer; Holzhäuser und Höfe",
+   "rolle": "Bauer; Hof Paterson; Holzhäuser und Höfe",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -13258,6 +13258,166 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Reporterin des Herald, „Gefragt am Untertor“; Reporterin, Gefragt am Untertor; Diviciacosstraße und Pilgerstraße"
+  },
+  {
+   "id": "FB-P-01325",
+   "seit": "2026-12-09",
+   "name": "Tadhg Fournel",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Tadhg Fournel.md",
+   "geburtsjahr": 1974,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bauer; Hof Fournel; Gehöfte"
+  },
+  {
+   "id": "FB-P-01326",
+   "seit": "2026-12-09",
+   "name": "Isolde Larivière",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Isolde Larivière.md",
+   "geburtsjahr": 1997,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Pferdewirtin; Hof Larivière; Gehöfte"
+  },
+  {
+   "id": "FB-P-01327",
+   "seit": "2026-12-09",
+   "name": "Morven Ducharme",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Morven Ducharme.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bäuerin; Hof Ducharme; Gehöfte"
+  },
+  {
+   "id": "FB-P-01328",
+   "seit": "2026-12-09",
+   "name": "Hugues Dion",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Hugues Dion.md",
+   "geburtsjahr": 1989,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Geflügelhalter; Hof Dion; Gehöfte"
+  },
+  {
+   "id": "FB-P-01329",
+   "seit": "2026-12-09",
+   "name": "Noémie Gillis",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Noémie Gillis.md",
+   "geburtsjahr": 1985,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Schäferin und Käserin; Hof Gillis; Gehöfte"
+  },
+  {
+   "id": "FB-P-01330",
+   "seit": "2026-12-09",
+   "name": "Lorcan Brassard",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Lorcan Brassard.md",
+   "geburtsjahr": 1995,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Gemüsebauer; Hof Brassard; Gehöfte"
+  },
+  {
+   "id": "FB-P-01331",
+   "seit": "2026-12-09",
+   "name": "Elspeth Rochon",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Elspeth Rochon.md",
+   "geburtsjahr": 1959,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bäuerin; Hof Rochon; Gehöfte"
+  },
+  {
+   "id": "FB-P-01332",
+   "seit": "2026-12-09",
+   "name": "Benoît MacRae",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Benoît MacRae.md",
+   "geburtsjahr": 1981,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bauer; Hof MacRae; Gehöfte"
+  },
+  {
+   "id": "FB-P-01333",
+   "seit": "2026-12-09",
+   "name": "Maëlle Lavallée",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Maëlle Lavallée.md",
+   "geburtsjahr": 2000,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Eselführerin; Hof Lavallée; Gehöfte"
+  },
+  {
+   "id": "FB-P-01334",
+   "seit": "2026-12-09",
+   "name": "Màiri Charron",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Màiri Charron.md",
+   "geburtsjahr": 1971,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bäuerin; Hof Charron; Holzhäuser und Höfe"
+  },
+  {
+   "id": "FB-P-01335",
+   "seit": "2026-12-09",
+   "name": "Gaël Dumont",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gaël Dumont.md",
+   "geburtsjahr": 1966,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Schafhalter; Hof Dumont; Holzhäuser und Höfe"
+  },
+  {
+   "id": "FB-P-01336",
+   "seit": "2026-12-09",
+   "name": "Oonagh Bérubé",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Oonagh Bérubé.md",
+   "geburtsjahr": 1988,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Holzrückerin; Hof Bérubé; Holzhäuser und Höfe"
+  },
+  {
+   "id": "FB-P-01337",
+   "seit": "2026-12-09",
+   "name": "Padraig Lemay",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Padraig Lemay.md",
+   "geburtsjahr": 1956,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bauer; Hof Lemay; Holzhäuser und Höfe"
+  },
+  {
+   "id": "FB-P-01338",
+   "seit": "2026-12-09",
+   "name": "Teàrlach Gauvin",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Teàrlach Gauvin.md",
+   "geburtsjahr": 1993,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bauer; Hof Gauvin; Holzhäuser und Höfe"
+  },
+  {
+   "id": "FB-P-01339",
+   "seit": "2026-12-09",
+   "name": "Gráinne Turcotte",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gráinne Turcotte.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Ziegenhalterin; Hof Turcotte; Holzhäuser und Höfe"
+  },
+  {
+   "id": "FB-P-01340",
+   "seit": "2026-12-09",
+   "name": "Iolo Asselin",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Iolo Asselin.md",
+   "geburtsjahr": 1969,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Schäfer und Hundeführer; Hof Asselin; Holzhäuser und Höfe"
   }
  ],
  "weltjahr": 2026,

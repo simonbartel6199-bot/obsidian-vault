@@ -442,7 +442,7 @@ Der **Rettungsdienst** kommt aus Klosterbrunn, der **Katastrophenschutz** mit de
 | **Stadion und Verein** | Ostrand (ST-41) | rund **60** fest, an Spieltagen dazu rund **400** Aushilfen | Geschäftsstelle, Platzwart und Greenkeeper, Technik, Stadiongaststätte, Fanladen, Stadionführungen; an Spieltagen Ordner, Kassen und Stände |
 | **Grundschule und Kitas** | Wohngebiet | rund **45** | rund 170 Grundschulkinder in acht Klassen, mit den Kindern aus der Neustadt, zwei Kitas mit je rund 12 Kräften |
 | **Läden, Wirtshaus und Handwerk** | Eannaplatz, Kirchhof, Bjarnasonweg | rund **35** | Bäckerei mit Café, Metzgerei, Dorfladen, Wirtshaus, Friseur, Blumenladen, Fahrradwerkstatt (Kapitel 9) |
-| **Höfe** | Hofblöcke am Rand | rund **20** | rund zehn Höfe mit Ziegen, Schafen, Pferden und Kühen, einer mit Hofladen |
+| **Höfe** | Hofblöcke am Rand | rund **20** | neun Höfe mit Ziegen, Schafen, Pferden und Kühen, einer mit Hofladen |
 | **Feldkirche** | Eannaplatz (ST-43) | rund **3** | Pfarrerin oder Pfarrer, Küster, Organist |
 
 **Der Takt des Viertels.** Um sechs backt der Bäcker, um sechs wechselt im Pflegeheim die Schicht; um sieben fahren die meisten mit der Linie 3 zur Arbeit oder laufen hinaus zu den Betriebshöfen und ins Gewerbegebiet an der Isabeaustraße. Ab acht füllt sich das Versorgungszentrum, und bis zum Nachmittag kommen Patienten aus der ganzen Stadt mit der Linie 3 an. Abends ist es still, bis die Tore der Hauptwache aufgehen. An Spieltagen kehrt sich das um: Ab Mittag rollen die Shuttles, und das Stadion braucht jede helfende Hand aus Kirchacker.
@@ -574,6 +574,13 @@ Die Menschen von Kirchacker stehen im **Buch der Menschen Firbrooks**, Abschnitt
 | Holzhäuser und Höfe | Kerr Paterson (34), Bauer |
 | Holzhäuser und Höfe | Eryn Douglas (33), Hebamme |
 | Holzhäuser und Höfe | Fiadh Douglas (11), Schülerin |
+| Holzhäuser und Höfe | Màiri Charron (55), Bäuerin |
+| Holzhäuser und Höfe | Gaël Dumont (60), Schafhalter |
+| Holzhäuser und Höfe | Oonagh Bérubé (38), Holzrückerin |
+| Holzhäuser und Höfe | Padraig Lemay (70), Bauer |
+| Holzhäuser und Höfe | Teàrlach Gauvin (33), Bauer |
+| Holzhäuser und Höfe | Gráinne Turcotte (58), Ziegenhalterin |
+| Holzhäuser und Höfe | Iolo Asselin (57), Schäfer und Hundeführer |
 | Stadion und Festwiese | Alan Crawford (69), Stadionführer |
 | Stadion und Festwiese | Dale Gallant (60), Platzwart |
 | Stadion und Festwiese | Lisette Bouvier (58), Schaustellerin |

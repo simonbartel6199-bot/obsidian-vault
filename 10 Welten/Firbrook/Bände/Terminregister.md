@@ -257,6 +257,7 @@
 | Gartenfest mit Rosenschau | im August *(Tag offen)* | Kleingärten in Gartenfeld | Kleingartenverein Firbrook | Buch der kleinen Vereine |
 | Sommerlager der Pfadfinder | in den Sommerferien | Wiese am Karsee unterhalb der Karseehütte (ST-50) | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
 | Bandabend der Bands aus dem Jugendzentrum | letzter Samstag vor den Sommerferien, 17–23 Uhr | Festwiese | Jugendzentrum | TB KuM 5 |
+| Almfest: Gottesdienst unter freiem Himmel, Hütewettbewerb mit Hunden, Käse von der Alm, Blaskapelle, am Nachmittag Tauziehen Kessel gegen Vorland | letzter Sonntag im August, ab 10 Uhr | in geraden Jahren Ollersalm, in ungeraden Nordalm | die ausrichtende Almgenossenschaft (Sommerweiden bzw. Warmes Land) | TB LAF 2 |
 
 ### Herbst
 

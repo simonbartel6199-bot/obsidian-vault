@@ -951,6 +951,24 @@ Ketelsen schmiedet, Volkmann näht das Leder dazu, Steiner bringt beiden samstag
 
 **Lotta Wiegand (5), Kitakind** — Tochter von Lorenz Wiegand; hat jedem Kalb auf dem Hof einen Namen gegeben und hält die Namen besser auseinander als ihr Vater.
 
+**Tadhg Fournel (52), Bauer** — melkt 30 Kühe, die größte Herde der Stadt, und liefert alles an die Molkerei der Höfe. Spielt in der Pipe Band die Trommel und übt im Stall, weil die Kühe sich nicht beschweren.
+
+**Isolde Larivière (29), Pferdewirtin** — hat Pensionspferde aus der ganzen Stadt im Stall und gibt am Abend Reitstunden für Erwachsene, die es als Kind nie durften. Will eine überdachte Reithalle und spart dafür seit fünf Jahren.
+
+**Morven Ducharme (58), Bäuerin** — hält Hochlandrinder, die das ganze Jahr draußen stehen, und kennt jedes beim Namen, obwohl sie sie verkauft. Hat zwanzig Jahre als Buchhalterin in der Stadtverwaltung gearbeitet, bevor sie den Hof der Tante übernahm.
+
+**Hugues Dion (37), Geflügelhalter** — hält Hühner, Gänse und Enten auf der Streuobstwiese; die Bestellliste für die Weihnachtsgänse hängt schon im Sommer. Restauriert in der Scheune alte Holzschlitten.
+
+**Noémie Gillis (41), Schäferin und Käserin** — melkt Schafe und macht daraus einen weichen Käse, der seit zwei Jahren beim Käsepreis antritt und dort schon zweimal Dritter wurde.
+
+**Lorcan Brassard (31), Gemüsebauer** — hat den Hof der Großeltern von Kühen auf Gemüse umgestellt und zieht im Frühbeet Salat, wenn draußen noch Schnee liegt. Spricht mit den Wirten über die Karte, bevor er sät.
+
+**Elspeth Rochon (67), Bäuerin** — zieht Kälber für fünf andere Höfe auf und ist im Juni die Erste, die mit ihrer Herde am Fuß der Ostalmen steht. Schreibt seit vierzig Jahren für jedes Tier ein Heft und hat noch keines weggeworfen.
+
+**Benoît MacRae (45), Bauer** — hält seine Schweine auf der Weide und im Wäldchen und liefert an Finlay Grant und Cédric Gagné. War Koch in einem Hotel im Warmen Land und räuchert heute selbst.
+
+**Maëlle Lavallée (26), Eselführerin** — geht mit Gästen und Eseln auf den Burghügel und im Sommer bis zu den Almen; die Esel tragen das Gepäck, die Kinder führen. Hat Agrarwirtschaft studiert und schreibt nebenbei an einem Buch über die Säumerwege.
+
 *Kleine Geschäfte ohne eigene Personen: die Kasse des Vertrauens am Hofladen Hamilton, der Eierautomat am Hof Wiegand.*
 
 #### Leise Verbindungen
@@ -1009,7 +1027,7 @@ Eriksson macht das Eis, Kavanagh sagt die Tore an, Leclerc und Ferreira kochen m
 
 ---
 
-**Verteilung Unterstadt.** 55 Benannte: je zehn in fünf Teilgebieten und fünf in der Arena, davon 10 Inhaber aus Kapitel 9 und 45 neu. Alter von 5 bis 81, Median rund 42. **Scherznamen** je einer in den fünf Teilgebieten: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
+**Verteilung Unterstadt.** 64 Benannte: je zehn in vier Teilgebieten, neunzehn an den Gehöften und fünf in der Arena, davon 10 Inhaber aus Kapitel 9 und 54 neu. Alter von 5 bis 81, Median rund 42. **Scherznamen** je einer in den fünf Teilgebieten: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
 
 ## Kirchacker
 
@@ -1107,7 +1125,7 @@ Gebhardt hütet die Pläne, Mackenzie die Laternen, Witt die Klappläden, Eckel 
 
 **Tanja Arndt (52), Fahrerin beim Bauhof** — fährt im Winter den Räumer und streut Splitt, nie Salz, und kennt jede Straße im Viertel im Dunkeln. Wohnt in einem gelben Holzhaus am Bjarnasonweg.
 
-**Karine Ouellet (47), Schäferin** — zieht mit der Herde über die Weiden am Rand und hilft bei den Höfen beim Scheren. Spinnt im Winter die Wolle selbst.
+**Karine Ouellet (47), Schäferin** — zieht mit der Herde von Gaël Dumont über die Weiden am Rand und hilft bei den Höfen beim Scheren. Spinnt im Winter die Wolle selbst.
 
 **Nils Feddersen (41), Fahrradwerkstatt am Bjarnasonweg** — repariert Räder und baut im Winter Spikes auf; die Werkstatt ist ein rotes Holzhaus mit offenem Tor. Seine Familie kam vom Hang über dem Vorland.
 
@@ -1122,6 +1140,20 @@ Gebhardt hütet die Pläne, Mackenzie die Laternen, Witt die Klappläden, Eckel 
 **Eryn Douglas (33), Hebamme** — fährt zu den Familien in der Stadt und in den Dörfern und hat die halbe Kita auf die Welt geholfen. Mutter von Fiadh Douglas.
 
 **Fiadh Douglas (11), Schülerin** — Tochter von Eryn Douglas; hilft nach der Schule bei Delyth Robertson mit den Ziegen und hat jeder einen Namen gegeben.
+
+**Màiri Charron (55), Bäuerin** — hält Angoraziegen an Muirnes Trift und verkauft die Wolle an die Strickerinnen der Unterstadt. Strickt selbst nicht und sagt, das sei ihr zu langsam.
+
+**Gaël Dumont (60), Schafhalter** — hat die größte Schafherde der Stadt und lässt Karine Ouellet sie hüten, weil er seit einem Sturz nicht mehr weit gehen kann. Führt die Buchhaltung beider Höfe am Küchentisch.
+
+**Oonagh Bérubé (38), Holzrückerin** — rückt mit zwei Kaltblütern im Stadtwald für das Revier Stadtwald, wo Maschinen den Boden zerstören würden. Hat die Pferde aus dem Warmen Land geholt und auf Gälisch umgewöhnt.
+
+**Padraig Lemay (70), Bauer** — mäht die Wiesen in Kirchacker, kennt jeden Hang im Viertel und weiß, wann das Heu trocken genug ist, ohne es anzufassen. Bringt seiner Enkelin das Mähen mit der Sense bei.
+
+**Teàrlach Gauvin (33), Bauer** — hat den Hof seines Onkels übernommen und macht aus der Milch Joghurt und Quark in Gläsern mit Pfand, die er dienstags selbst in die Läden der Stadt fährt. Spielt im Winter Curling und ist im Club der Einzige, der morgens schon gemolken hat.
+
+**Gráinne Turcotte (58), Ziegenhalterin** — siedet aus der Milch ihrer Ziegen Seife und verkauft sie im Hofladen von Delyth Robertson. War früher Chemielaborantin im Heizkraftwerk und rechnet jedes Rezept auf das Gramm genau.
+
+**Iolo Asselin (57), Schäfer und Hundeführer** — bildet Hütehunde aus, für die Höfe der Stadt und für die Hirten auf den Almen, und hält dazu eine kleine Herde zum Üben. Gewinnt mit seinen Hunden jeden Sommer das Hüten auf dem Almfest und tut, als sei es ihm egal.
 
 #### Leise Verbindungen
 
@@ -1159,4 +1191,4 @@ Carlisle sagt an, Bianchi plant, Trainer holt die Jugend auf den Nebenplatz, und
 
 ---
 
-**Verteilung Kirchacker.** Je zehn Benannte in den fünf Teilgebieten, am Stadion mit dem Stadionsprecher elf: 51, davon 10 Inhaber aus Kapitel 9 und 41 neu. Alter von 9 bis 89, Median rund 43. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas.
+**Verteilung Kirchacker.** Je zehn Benannte in vier Teilgebieten, an den Holzhäusern und Höfen siebzehn, am Stadion mit dem Stadionsprecher elf: 58, davon 10 Inhaber aus Kapitel 9 und 48 neu. Alter von 9 bis 89, Median rund 43. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas.

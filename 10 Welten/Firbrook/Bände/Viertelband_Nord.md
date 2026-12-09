@@ -583,6 +583,15 @@ Die Menschen der Unterstadt stehen im **Buch der Menschen Firbrooks**, Abschnitt
 | Gehöfte | Finlay Hamilton (28), Schafscherer |
 | Gehöfte | Fiete Ahlers (18), Auszubildender in der Landwirtschaft |
 | Gehöfte | Lotta Wiegand (5), Kitakind |
+| Gehöfte | Tadhg Fournel (52), Bauer |
+| Gehöfte | Isolde Larivière (29), Pferdewirtin |
+| Gehöfte | Morven Ducharme (58), Bäuerin |
+| Gehöfte | Hugues Dion (37), Geflügelhalter |
+| Gehöfte | Noémie Gillis (41), Schäferin und Käserin |
+| Gehöfte | Lorcan Brassard (31), Gemüsebauer |
+| Gehöfte | Elspeth Rochon (67), Bäuerin |
+| Gehöfte | Benoît MacRae (45), Bauer |
+| Gehöfte | Maëlle Lavallée (26), Eselführerin |
 | An der Ategnatastraße | Shona Pugh (61), Taxifahrerin |
 | An der Ategnatastraße | Uta Brandt (59), Verwaltungsangestellte in der Polizeiinspektion |
 | An der Ategnatastraße | Werner G. Fahr (54), Bezirksbeamter der Polizeiinspektion |
@@ -599,7 +608,7 @@ Die Menschen der Unterstadt stehen im **Buch der Menschen Firbrooks**, Abschnitt
 | Arena und Arenapark | Tiago Ferreira (33), Imbissstand Käse und Lamm |
 | Arena und Arenapark | Finn Holmes (24), Vereinsstand vor der Plattform West |
 
-**Verteilung.** 55 Benannte, je zehn in fünf Teilgebieten und fünf in der Arena, davon 10 Inhaber aus Kapitel 9; Alter von 5 bis 81, Median rund 42. Scherznamen: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
+**Verteilung.** 64 Benannte, je zehn in vier Teilgebieten, neunzehn an den Gehöften und fünf in der Arena, davon 10 Inhaber aus Kapitel 9; Alter von 5 bis 81, Median rund 42. Scherznamen: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
 
 ---
 

@@ -23,9 +23,10 @@ Auf dem Markt der Stadt ist es Brauch, im Herbst den besten Käse des Tals zu k�
 - Am Stand der Jury aus der Stadt wird der Käsepreis vergeben, und die Leute aus Neelville und die aus dem Kessel stehen nebeneinander und spotten.
 - Vorland und Kessel: Spott über den Käse der anderen, seit 1219; beim Käsepreis richtet deshalb eine Jury aus der Stadt.
 - Hier lebt die alte Rivalität von Vorland und Kessel weiter, als Spott über den Käse der anderen; beim Käsepreis auf dem Herbstmarkt richtet seit der Käsefehde eine Jury aus der Stadt, damit keine der beiden Seiten über die andere urteilt.
+- Noémie Gillis (41), Schäferin und Käserin — melkt Schafe und macht daraus einen weichen Käse, der seit zwei Jahren beim Käsepreis antritt und dort schon zweimal Dritter wurde.
 
 ## Verbunden mit
-- [[Die Käsefehde (1219)]] · [[Neelville]] · [[Solène Guérin]] · [[Marit Ek]] · [[Monument der Totenmatten (Kirchacker)]] · [[Ole Ek]] · [[Franz Ohse]] · [[Vorland]] · [[Totenmatten (Tal)]]
+- [[Die Käsefehde (1219)]] · [[Neelville]] · [[Solène Guérin]] · [[Noémie Gillis]] · [[Marit Ek]] · [[Monument der Totenmatten (Kirchacker)]] · [[Ole Ek]] · [[Franz Ohse]] · [[Vorland]] · [[Totenmatten (Tal)]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -46,3 +47,5 @@ Auf dem Markt der Stadt ist es Brauch, im Herbst den besten Käse des Tals zu k�
   - [[Stadtbuch#Ein Herbsttag · der Bauer vom Kartoffelhof]]
   - [[Stadtbuch#Wer mit wem nicht redet]]
   - [[Stadtbuch#Zu Neelville: freundlich, mit altem Spott]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#2 · Die Höfe der Stadt]]
