@@ -48,8 +48,6 @@ vom Untertor im Norden an die Nordecke des Platzes, zwischen Rathaus und Kathedr
   - [[Stadtband#Straßenbahn]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Wie man hinkommt]]
-- [[Terminregister]]
-  - [[Terminregister#Herbst]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
   - [[Themenband_Nahverkehr#Linie 1 an einem Adventsabend]]

@@ -53,7 +53,5 @@ Almabtrieb der Ostalmen
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#4 · Glenhaven]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#5 · Neelville]]
-- [[Themenband_Nahverkehr]]
-  - [[Themenband_Nahverkehr#9 · Was quer liegt]]
 - [[Zahlenregister]]
   - [[Zahlenregister#8 · Land-, Alm- und Forstwirtschaft]]

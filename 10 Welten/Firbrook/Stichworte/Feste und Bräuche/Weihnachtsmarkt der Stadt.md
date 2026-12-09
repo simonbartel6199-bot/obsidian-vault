@@ -120,6 +120,7 @@ Weihnachtsmarkt der Stadt
 - [[Themenband_Kultur_und_Medien]]
   - [[Themenband_Kultur_und_Medien#7 · Bildende Kunst und Kunsthandwerk]]
 - [[Themenband_Nahverkehr]]
+  - [[Themenband_Nahverkehr#9 · Was quer liegt]]
   - [[Themenband_Nahverkehr#Linie 1 an einem Adventsabend]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#8 · Der Ring]]

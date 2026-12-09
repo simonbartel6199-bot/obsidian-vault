@@ -380,20 +380,7 @@ Bei Sturm steht die Bahn still; seit 1994 gilt das ohne Ausnahme.
 
 **Winter.** Der Schnee bestimmt den Fahrplan. Ist ein Pass gesperrt, fährt der Passbus nur bis zur letzten Haltestelle davor und wendet dort. Die Straßenbahn fährt mit Schneepflügen an den Fronten der ersten Wagen am Morgen, die Fahrleitung wird an den Weichen und in den Steigungen beheizt. In einem Lawinenwinter, wenn die Pässe zu sind, ist die Bahn die Lebensader des Tals.
 
-**Verstärkerfahrten.** Zu großen Festen fahren Straßenbahn und Busse dichter *(Entwurf)*:
-
-| Anlass | Was zusätzlich fährt |
-|---|---|
-| Adventswochenenden | Linie E vom Bahnhof zum Ring, weil die Neustadt für Autos von Gästen gesperrt ist; Linien 1 und 2 abends bis 23 Uhr dichter |
-| Mettenschicht in Candlewick, dritter Advent | zusätzliche Passbusse |
-| Sonnenfeuer, 21. Dezember | Linie 1 bis Untertor dichter, letzte Fahrt nach dem Feuer |
-| Christnacht | Linien 1 und 2 fahren zu den Metten und danach bis gegen halb zwei |
-| Winterturnier | Linie 1 dichter |
-| Silvester | Linien 1, 2 und 3 die ganze Nacht bis 2 Uhr, Linie E zum Ring |
-| Herbstmarkt und Erntewagenfest | Linien 1 und 2 am Samstag dichter; während des Umzugs fährt die Linie 1 über den Ring |
-| Almabtrieb in Glenhaven und Neelville | zusätzliche Regionalbusse |
-| Rennwochenenden | Linie E |
-| Heimspiele | Shuttles E und F |
+**Verstärkerfahrten.** Zu großen Festen fahren Straßenbahn und Busse dichter, etwa zum Weihnachtsmarkt, zum Erntewagenfest und zum Turnier unter der Burg; in der Christnacht fahren die Bahnen zur Mette. Die Liste wächst mit den Festen der Stadt *(offen, Terminregister)*.
 
 **Fahrräder und Ski.** Fahrräder fahren in der Bahn mit und in der Straßenbahn außerhalb der Spitzenzeiten; in die Busse kommen sie nicht, dafür sind sie zu groß. Ski nehmen der Skibus außen in Skihaltern und die Seilbahn mit.
 
