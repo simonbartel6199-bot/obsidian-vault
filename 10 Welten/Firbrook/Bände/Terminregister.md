@@ -233,9 +233,9 @@
 |---|---|---|---|---|
 | Dampfzug nach Neelville | im Sommer sonntags, zwei Fahrten am Tag | Bahnhof – Neelville | Verkehrsbetriebe | Themenband Nahverkehr |
 | Wanderbus | Juni bis Oktober | Busbahnhof – Ringstraße | Verkehrsbetriebe | SB |
-| Almauftrieb | Mitte Juni, wenn die Almen schneefrei sind | Almen | Bauern *(offen)* | NK |
+| Almauftrieb | Mitte Juni, wenn die Almen schneefrei sind | Almen | Almgenossenschaften Warmes Land und Sommerweiden | NK, TB LAF 1 |
 | Lindenblüte im Burghof | Juni | Burg | — | BWB Burg 3.21 |
-| Almsommer, Käsen in den Almhütten | Sommer | Almen | Bauern *(offen)* | NK, GF ST-48 |
+| Almsommer, Käsen in den Almhütten | Sommer | Almen | Almgenossenschaften Warmes Land und Sommerweiden | NK, GF ST-48, TB LAF 1 |
 | Orgelreihe | Sommer | Kathedrale | Kathedrale | BWB Kathedrale |
 | Rennen: lokale Formelserie, IMSA, WEC, GTWC, Tourenwagen, Cuprennen, historische Rennen | Sommer *(je Lauf offen)* | Rennstrecke | Serien, Automobilclub Salzpass und Glenhaven Ring GmbH | BWB Rennstrecke |
 | Trackdays | Sommer *(offen)* | Rennstrecke | Betreiber, Clubs | BWB Rennstrecke |
@@ -262,7 +262,7 @@
 
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle |
 |---|---|---|---|---|
-| Almabtrieb | September | Ostalmen direkt nach Glenhaven; Nord- und Westalmen über Passstraße Nord, Ategnatastraße, Aubry-Ring und Herluinstraße nach Neelville, der Aubry-Ring an diesem Tag gesperrt | Bauern *(offen)* | GF ST-07 (Monatsbild), Stadtbuch 3d |
+| Almabtrieb | September | Ostalmen direkt nach Glenhaven; Nord- und Westalmen über Passstraße Nord, Ategnatastraße, Aubry-Ring und Herluinstraße nach Neelville, der Aubry-Ring an diesem Tag gesperrt | Almgenossenschaften Sommerweiden (Ostalmen) und Warmes Land (Nord- und Westalmen) | GF ST-07 (Monatsbild), Stadtbuch 3d |
 | Obsternte mit Gästen und Schulklassen | Oktober | Burg, Streuobstwiese | Burggärtner, Jugendherberge | BWB Burg 3.21 |
 | Obelisk des Brunnens abgehoben und eingelagert | Herbst *(Rückkehr offen)* | Hauptplatz | Stadt | GF ST-09 |
 | Käsepreis: Bergkäse aus dem Vorland und aus dem Kessel, Jury aus der Stadt | Herbstmarkt *(Tag offen)* | Herbstmarkt *(Ort offen)* | Ehrbare Käsergilde vom Tal; Jury aus der Stadt | Geschichtsbuch 8, Stadtbuch, Buch der kleinen Vereine |

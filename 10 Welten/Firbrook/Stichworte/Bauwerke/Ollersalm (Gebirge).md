@@ -24,3 +24,5 @@ Almhütte mit Stall; über Ollersgrund · Osten, ca. 1.960 m
 ## Fundstellen
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#6 · Hütten]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#1 · Überblick]]

@@ -1,6 +1,6 @@
 # Themenband Wirtschaft und Handel
 
-**Zweck:** der Band über das Arbeiten, Herstellen und Verkaufen im Tal: Läden, Handwerk und Manufakturen, Gastgewerbe als Branche, Dienstleistungen, das Gewerbe an der Bahn und an der Isabeaustraße, die Hofläden und die Betriebe der drei Ortsgemeinden. Gäste, Betten und Angebote für Gäste stehen im Themenband Sehenswürdigkeiten und Tourismus, Höfe und Almen im Themenband Landwirtschaft und Almwirtschaft.
+**Zweck:** der Band über das Arbeiten, Herstellen und Verkaufen im Tal: Läden, Handwerk und Manufakturen, Gastgewerbe als Branche, Dienstleistungen, das Gewerbe an der Bahn und an der Isabeaustraße, die Hofläden und die Betriebe der drei Ortsgemeinden. Gäste, Betten und Angebote für Gäste stehen im Themenband Sehenswürdigkeiten und Tourismus, Höfe und Almen im Themenband Land-, Alm- und Forstwirtschaft.
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -130,7 +130,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 
 **Handwerk.** Die **Schmiede am Ambigatosring** von Leif Ketelsen (58) beschlägt die Pferde der Gehöfte und des Pferdeomnibus und schmiedet Tore, Gitter und die Laternen für den Burgweg. In manchen Steinhäusern haben Schreiner, Steinmetze und ein Sattler ihre Werkstatt in der Scheune; Strickerinnen verarbeiten die Wolle von den Weiden.
 
-**Hofläden.** Rund ein Dutzend Gehöfte halten Vieh, viele verkaufen ab Hof. Im **Hofladen Hamilton** verkauft Morag Hamilton (63) Lammfleisch, Wolle, Strickzeug und Eier in einer Scheune mit einer Kasse des Vertrauens; im **Hofladen Wiegand** macht Lorenz Wiegand (34) Käse in der alten Milchkammer, darunter einen Bergkäse, der zwei Winter reift. Die Höfe selbst stehen im Themenband Landwirtschaft und Almwirtschaft.
+**Hofläden.** Rund ein Dutzend Gehöfte halten Vieh, viele verkaufen ab Hof. Im **Hofladen Hamilton** verkauft Morag Hamilton (63) Lammfleisch, Wolle, Strickzeug und Eier in einer Scheune mit einer Kasse des Vertrauens; im **Hofladen Wiegand** macht Lorenz Wiegand (34) Käse in der alten Milchkammer, darunter einen Bergkäse, der zwei Winter reift. Die Höfe selbst stehen im Themenband Land-, Alm- und Forstwirtschaft.
 
 **Auf der Burg und an der Arena.** Die Burgherren verpachten die **Burgschenke** von Sandrine Collet (44) mit rund 120 Plätzen; das **Turmcafé** mit Iona Palmer (29) und die **Kochschule** mit Maude Gingras (35) in der alten Burgküche führt die Stiftung der Burgherren. Die Stiftung und ihr Personal stehen im Bauwerksbuch Burg. Vor der Arena verkauft Finn Holmes (24) am **Vereinsstand** Trikots, Schals und Karten.
 
@@ -234,7 +234,7 @@ An Renntagen stellt Rioux die zwei Abschleppwagen für den Ring, die drei Kranwa
 
 **Der Ring.** Seit dem Vergleich von 1971 hält Glenhaven 20 % an der Glenhaven Ring GmbH. Ein Drittel ihrer Festangestellten kommt aus dem Dorf, dazu Streckenposten, Leute in Fahrerlager, Campingplatz und Gastronomie und an Rennwochenenden viele Aushilfen; der Anteil des Dorfs fließt in die Kasse der Ortsgemeinde. Auch die Ortsbürgermeisterin Aisling Lapointe arbeitet im Hauptberuf in der Buchhaltung der Strecke.
 
-**Handwerk und Höfe.** Zimmerleute und Schreiner pflegen die Blockhäuser; ein Dachdecker und eine Werkstatt für Landmaschinen und Fahrzeuge arbeiten für Dorf und Ranches. Die fünf Ranches halten Vieh auf Weiden und Ostalmen, verkaufen auf dem Wochenmarkt in der Stadt und liefern Milch an die Molkerei der Höfe; die Höfe selbst stehen im Themenband Landwirtschaft und Almwirtschaft.
+**Handwerk und Höfe.** Zimmerleute und Schreiner pflegen die Blockhäuser; ein Dachdecker und eine Werkstatt für Landmaschinen und Fahrzeuge arbeiten für Dorf und Ranches. Die fünf Ranches halten Vieh auf Weiden und Ostalmen, verkaufen auf dem Wochenmarkt in der Stadt und liefern Milch an die Molkerei der Höfe; die Höfe selbst stehen im Themenband Land-, Alm- und Forstwirtschaft.
 
 **Wann offen, wann voll.** Tagsüber ist das Dorf ruhig, bis am späten Nachmittag die Linie 2 die Pendler zurückbringt. An Rennwochenenden ist es umgekehrt: Dann sind Lodges, Café und Laden voll, und wer kann, arbeitet am Ring.
 
@@ -251,7 +251,7 @@ An Renntagen stellt Rioux die zwei Abschleppwagen für den Ring, die drei Kranwa
 | **Betriebe im Dorf** | Café und Restaurant am Anger, zwei Hofläden, die Tankstelle an der Bundesstraße, eine Zimmerei, eine Landmaschinenwerkstatt, eine Lüftlmalerin, ein Hufschmied |
 | **Einzelheiten und Adressen** | Ortsband Neelville, Kapitel 4 und 6 |
 
-**Die Höfe.** Neelville hat die beste Weide des Tals. Die fünf Höfe halten Milchkühe, Rinder, Schafe und Hühner und machen ihren Käse selbst, den Käse aus dem Vorland; was sie an Milch nicht verkäsen, geht an die Molkerei der Höfe in der Stadt. Zwei Höfe haben einen **Hofladen**, Marit Ek (48) in der Rabengasse und Florent Masson (41) in der Eyvindgasse, mit Käse, Milch, Eiern, Fleisch und Obst. Auf dem Wochenmarkt in der Stadt stehen alle fünf mit ihren Ständen; die Höfe selbst stehen im Themenband Landwirtschaft und Almwirtschaft.
+**Die Höfe.** Neelville hat die beste Weide des Tals. Die fünf Höfe halten Milchkühe, Rinder, Schafe und Hühner und machen ihren Käse selbst, den Käse aus dem Vorland; was sie an Milch nicht verkäsen, geht an die Molkerei der Höfe in der Stadt. Zwei Höfe haben einen **Hofladen**, Marit Ek (48) in der Rabengasse und Florent Masson (41) in der Eyvindgasse, mit Käse, Milch, Eiern, Fleisch und Obst. Auf dem Wochenmarkt in der Stadt stehen alle fünf mit ihren Ständen; die Höfe selbst stehen im Themenband Land-, Alm- und Forstwirtschaft.
 
 **Am Anger und an der Bundesstraße.** Das **Café und Restaurant mit Gastgarten** am Anger führt Mireille Vidal (60). An der Bundesstraße östlich des Dorfs steht die **Tankstelle** von Ben Zin (47) mit Ladesäulen und kleinem Laden; einen eigenen Dorfladen braucht Neelville nicht, was die Höfe nicht haben, holt man an der Tankstelle oder in der Stadt.
 
@@ -304,7 +304,7 @@ Die meisten kommen aus dem Tal selbst: Studierende der Hochschule, Schülerinnen
 
 **Wer sich was teilt.** Rioux, Ryan und Duffy stellen an Renntagen ihre Abschlepp- und Kranwagen für den Ring; im Winter helfen sich Ring und Bergbahnen mit Gerät aus. Die Stadiongaststätte kocht Mittagstisch für Praxen, Pflegeheim, Betriebshöfe und Gewerbegebiet. Arena und Stadion holen sich ihre Aushilfen an Spieltagen aus Unterstadt und Kirchacker.
 
-**Überschneidungen mit anderen Bänden.** Gäste, Betten und Kurtaxe stehen im Themenband Sehenswürdigkeiten und Tourismus, Höfe und Almen im Themenband Landwirtschaft und Almwirtschaft, der Markt im Themenband Weihnachten und Advent, die Ausbildung in den Betrieben im Themenband Bildung, die öffentlichen Arbeitgeber in ihren Organisationsbänden.
+**Überschneidungen mit anderen Bänden.** Gäste, Betten und Kurtaxe stehen im Themenband Sehenswürdigkeiten und Tourismus, Höfe und Almen im Themenband Land-, Alm- und Forstwirtschaft, der Markt im Themenband Weihnachten und Advent, die Ausbildung in den Betrieben im Themenband Bildung, die öffentlichen Arbeitgeber in ihren Organisationsbänden.
 
 **Wo es reibt.** Im Advent suchen alle zur selben Zeit Leute; Hotels, Markt und Läden werben um dieselben Studierenden. Seit einigen Jahren hängt darum am ersten Montag im November ein Aushang im Bürgerbüro, auf dem alle Betriebe ihre Adventsstellen anschlagen. Wer zuerst hängt, bekommt die Besten.
 

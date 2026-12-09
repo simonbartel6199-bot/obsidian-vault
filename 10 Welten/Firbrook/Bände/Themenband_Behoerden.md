@@ -90,6 +90,7 @@
 |---|---|---|
 | **Stadtwald und Talwald** | der Stadt | Revier Stadtwald des Landes, Försterin Wiebke Hansen-Feddersen |
 | **Bergwald und Schutzwald** über den Pässen, im Nationalpark | dem Land | Revier Bergwald des Landes, Revierförster Aedd Lutz |
+| **Wald um die Höfe** | den Höfen | die Höfe selbst; das Revier Stadtwald berät |
 | **Nationalpark** im Gebirge, seit 1984 | dem Tal | Amt 69 Nationalpark der Stadt, Leiterin Kerensa Gravel (Organisationsband Stadtverwaltung) |
 
 **Das Forsthaus.** Beide Reviere sitzen im Forsthaus an der Ategnatastraße 22 im Außengebiet Nord, am Waldrand gleich hinter dem Wasserwerk. Das Land betreut auch den Wald der Stadt.

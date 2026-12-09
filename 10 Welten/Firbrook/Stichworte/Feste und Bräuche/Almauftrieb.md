@@ -17,11 +17,11 @@ Almauftrieb
 ## Stichworte
 - Rahmen: Mitte Juni, wenn die Almen schneefrei sind
 - Ort: Almen
-- Ausrichter: Bauern
+- Ausrichter: Almgenossenschaften Warmes Land und Sommerweiden
 - Daraus erklären sich die Baujahre, die Monatsbilder mit dem Almauftrieb am Grundsteintag, die Figur des Glöckners Huw, die Grablege der Gründerin unter ihrem Grundstein, die Namen der Glocken nach dem Brand und die Orgel des Barock.
 
 ## Verbunden mit
-- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Grundsteintag der Kathedrale]]
+- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Sommerweiden]] · [[Warmes Land]] · [[Grundsteintag der Kathedrale]]
 
 ## Fundstellen
 - [[Terminregister]]

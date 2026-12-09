@@ -8,7 +8,7 @@
 
 **Gliederung:** nach Sachgebiet.
 
-**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes. **Abkürzungen der Fundstellen:** SB = Stadtband · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · FP Fw = Fuhrparkdokument Feuerwehr · TB NV = Themenband Nahverkehr · TB WuH = Themenband Wirtschaft und Handel · TB ST = Themenband Sehenswürdigkeiten und Tourismus · TB KuM = Themenband Kultur und Medien · OB SV = Organisationsband Stadtverwaltung · GF = Gebäudeführer · BkV = Buch der kleinen Vereine · PB Fw = Personenband Feuerwehr · ZR = dieses Register (führt selbst).
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes. **Abkürzungen der Fundstellen:** SB = Stadtband · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · FP Fw = Fuhrparkdokument Feuerwehr · TB NV = Themenband Nahverkehr · TB WuH = Themenband Wirtschaft und Handel · TB ST = Themenband Sehenswürdigkeiten und Tourismus · TB KuM = Themenband Kultur und Medien · TB LAF = Themenband Land-, Alm- und Forstwirtschaft · OB SV = Organisationsband Stadtverwaltung · GF = Gebäudeführer · BkV = Buch der kleinen Vereine · PB Fw = Personenband Feuerwehr · ZR = dieses Register (führt selbst).
 
 *Eintragsregeln: `Leitfaden Register und Chroniken.md`, Abschnitt 2 · `Leitfaden Worldbuilding.md`, Abschnitt 6 und 7.*
 
@@ -205,3 +205,13 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Kanal 9: Beschäftigte | rund 45 | Personen | TB KuM 12 |
 | Kanal 9: Zuschauer der Abendschau | rund 6.000 | Personen | TB KuM 12 |
 | Kulturhaushalt: drei Häuser / Museen / Zuschüsse / Veranstaltungen / Lichtspielhaus | rund 1,5 / 0,7 / 0,3 / 0,3 / 0,2 | Mio. € im Jahr | TB KuM 13 |
+
+## 8 · Land-, Alm- und Forstwirtschaft
+
+| Gegenstand | Wert | Einheit | Fundstelle |
+|---|---|---|---|
+| Höfe: Stadt (Unterstadt / Kirchacker) / Einzelhöfe / Glenhaven / Neelville | rund 32: 18 (12 / 6) / 4 / 5 / 5 | Höfe | TB LAF 1 |
+| Almen: Warmes Land / Sommerweiden | 8: 5 / 3 | Almen | TB LAF 1 |
+| Almfläche, davon beweidet | rund 101 (65) | km² | NK, TB LAF 1 |
+| Vieh im Sommer auf den Almen: Rinder / Schafe / Ziegen | rund 1.100 / 1.400 / 400 | Tiere | TB LAF 1 |
+| Almgenossenschaften eingetragen | 1891 | Jahr | TB LAF 1 |
