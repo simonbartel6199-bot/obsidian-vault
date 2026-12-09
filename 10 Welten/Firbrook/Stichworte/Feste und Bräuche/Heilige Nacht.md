@@ -2,7 +2,7 @@
 typ: fest
 welt: "[[Firbrook]]"
 aliases: ["Christnacht", "Christmette"]
-wann: "Heilige Nacht; Christnacht; ab dem Morgen danach im Klosterladen; Christnacht, vor der Mette; Heilige Nacht, Mitternacht; Heiligabend *(Uhrzeit offen)*"
+wann: "Heiligabend, 22:30 Uhr; Heilige Nacht; Christnacht; ab dem Morgen danach im Klosterladen; Christnacht, vor der Mette; Heilige Nacht, Mitternacht; Heiligabend, 23 Uhr"
 quelle: ["Terminregister"]
 tags: [firbrook, stichwort, fest, entwurf]
 ---
@@ -11,9 +11,12 @@ tags: [firbrook, stichwort, fest, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Heilige Nacht: Gottesdienst, alle 16 Glocken zehn Minuten um Mitternacht, danach Glockenspiel, Übertragung auf den Platz
+Christmette der Kathedrale
 
 ## Stichworte
+- Christmette der Kathedrale · Rahmen: Heiligabend, 22:30 Uhr
+- Christmette der Kathedrale · Ort: Kathedrale, Leinwand am Baum
+- Christmette der Kathedrale · Ausrichter: Kathedrale
 - Heilige Nacht: Gottesdienst, alle 16 Glocken zehn Minuten um Mitternacht, danach Glockenspiel, Übertragung auf den Platz · Rahmen: Heilige Nacht
 - Heilige Nacht: Gottesdienst, alle 16 Glocken zehn Minuten um Mitternacht, danach Glockenspiel, Übertragung auf den Platz · Ort: Kathedrale, Hauptplatz
 - Heilige Nacht: Gottesdienst, alle 16 Glocken zehn Minuten um Mitternacht, danach Glockenspiel, Übertragung auf den Platz · Ausrichter: Kathedrale
@@ -26,7 +29,7 @@ Heilige Nacht: Gottesdienst, alle 16 Glocken zehn Minuten um Mitternacht, danach
 - Christmette, danach die Torglocken · Rahmen: Heilige Nacht, Mitternacht
 - Christmette, danach die Torglocken · Ort: Kloster
 - Christmette, danach die Torglocken · Ausrichter: Abtei St. Johannes
-- Christmette mit dem Kirchenchor der Unterstadt · Rahmen: Heiligabend *(Uhrzeit offen)*
+- Christmette mit dem Kirchenchor der Unterstadt · Rahmen: Heiligabend, 23 Uhr
 - Christmette mit dem Kirchenchor der Unterstadt · Ort: Kirche mit Kirchhof (ST-38), Dónalsplatz
 - Christmette mit dem Kirchenchor der Unterstadt · Ausrichter: Kirchenchor St. Dónal der Unterstadt
 
@@ -76,6 +79,7 @@ Heilige Nacht: Gottesdienst, alle 16 Glocken zehn Minuten um Mitternacht, danach
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#5 · Das Kloster]]
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#2 · Woher es kommt]]
+  - [[Themenband_Weihnachten_und_Advent#10 · Musik und Kirche]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#6 · Klosterbrunn]]
 - [[Viertelband_Nord]]

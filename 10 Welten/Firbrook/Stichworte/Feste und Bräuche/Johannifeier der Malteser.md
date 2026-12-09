@@ -1,6 +1,5 @@
 ---
 typ: fest
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "um den 24. Juni, Sonntag nach dem Gottesdienst"

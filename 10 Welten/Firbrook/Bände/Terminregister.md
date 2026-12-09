@@ -124,6 +124,12 @@
 | Zweiter Weihnachtsbaum der Stadt | Advent | Kathedrale, Chorhaupt | Kathedrale | GF ST-07 |
 | Krippe, Szenen Verkündigung und Herbergssuche | Advent | Kathedrale, nördliches Querhaus | Kathedrale | GF ST-07 |
 | Adventskonzerte | im Advent an jedem Wochenende | Kathedrale | Kathedrale | BWB Kathedrale |
+| Adventssingen unter der Kuppel | Adventssonntage, 17 Uhr | Kathedrale | Domkapellmeister, Domchor | TB WuA 10 |
+| Weihnachtsoratorium | Samstag vor dem 3. Advent, 19 Uhr | Kathedrale | Domchor | TB WuA 10 |
+| Adventskonzerte im Kloster | im Advent mittwochs, 19:30 Uhr | Klosterkirche oder Great Hall | Abtei | TB WuA 10 |
+| Rorate-Messen mit Frühstück | im Advent werktags, 6:30 Uhr | Marienkapelle, Klosterstube | Abtei | TB WuA 10 |
+| Christvesper | Heiligabend, 16 Uhr | evangelische Kirchen | Gemeinden | TB WuA 10 |
+| Christmette der Kathedrale | Heiligabend, 22:30 Uhr | Kathedrale, Leinwand am Baum | Kathedrale | TB WuA 10 |
 | Führungen zu Baum und Krippe | Advent | Kathedrale | Kathedrale | BWB Kathedrale |
 | Nikolaustag: Fest des Patrons, Gottesdienst, ganzes Hauptgeläut, Glockenspiel „Lasst uns froh und munter sein“ | Nikolaustag | Kathedrale | Kathedrale | GF ST-07, BWB Kathedrale |
 | Heilige Nacht: Gottesdienst, alle 16 Glocken zehn Minuten um Mitternacht, danach Glockenspiel, Übertragung auf den Platz | Heilige Nacht | Kathedrale, Hauptplatz | Kathedrale | GF ST-07, BWB Kathedrale |
@@ -182,11 +188,11 @@
 | Lichter in den Arkaden des Roten Turms, Turm geöffnet | im Advent *(Tage offen)* | Roter Turm (ST-54) | Turmverein | GF ST-54, Buch der kleinen Vereine |
 | Barbaratag mit dem Licht am Mundloch | 4. Dezember | Candlewick, Mundloch des Alten Bergwerks (BS-02) | Grubenverein Candlewick | Buch der kleinen Vereine |
 | Adventsstand mit Plätzchen und Stollen | im Advent | Weihnachtsmarkt | Landfrauen Firbrook und Tal | Buch der kleinen Vereine |
-| Friedenslicht | im Advent *(Tag offen)* | Kathedrale | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
-| Adventskonzert der Blaskapelle | im Advent *(Tag offen)* | Kirche am Anger, Neelville | Blaskapelle Neelville | Buch der kleinen Vereine |
-| Turmblasen der Blaskapelle | 24. Dezember | Turm der Kirche am Anger, Neelville | Blaskapelle Neelville | Buch der kleinen Vereine |
-| Christmette mit dem Kirchenchor der Unterstadt | Heiligabend *(Uhrzeit offen)* | Kirche mit Kirchhof (ST-38), Dónalsplatz | Kirchenchor St. Dónal der Unterstadt | Buch der kleinen Vereine |
-| Adventssingen des Kirchenchors der Unterstadt | im Advent *(Tag offen)* | Kirche mit Kirchhof (ST-38), Dónalsplatz | Kirchenchor St. Dónal der Unterstadt | Buch der kleinen Vereine |
+| Friedenslicht | Sonntag vor dem 3. Advent | Kathedrale | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
+| Adventskonzert der Blaskapelle | 3. Advent, 16 Uhr | Kirche am Anger, Neelville | Blaskapelle Neelville | Buch der kleinen Vereine |
+| Turmblasen der Blaskapelle | 24. Dezember, 17 Uhr | Turm der Kirche am Anger, Neelville | Blaskapelle Neelville | Buch der kleinen Vereine |
+| Christmette mit dem Kirchenchor der Unterstadt | Heiligabend, 23 Uhr | Kirche mit Kirchhof (ST-38), Dónalsplatz | Kirchenchor St. Dónal der Unterstadt | Buch der kleinen Vereine |
+| Adventssingen des Kirchenchors der Unterstadt | 2. Advent, 17 Uhr | Kirche mit Kirchhof (ST-38), Dónalsplatz | Kirchenchor St. Dónal der Unterstadt | Buch der kleinen Vereine |
 | Gottesdienst an Heiligabend mit dem Kirchenchor Neelville | 24. Dezember *(Uhrzeit offen)* | Kirche am Anger, Neelville | Kirchenchor Neelville | Buch der kleinen Vereine |
 | „Der Adventskalender“ mit einem Gast aus dem Tal | täglich im Advent | Antenne Firwater | Antenne Firwater | TB KuM 11 |
 | Kaminfeuer im Fernsehen | 24. Dezember ab 16 Uhr | Kurhotel (ST-60), Kanal 9 | Kanal 9 | TB KuM 12 |

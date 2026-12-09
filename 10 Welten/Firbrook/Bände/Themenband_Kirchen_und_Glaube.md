@@ -45,7 +45,7 @@ Bischöfe tragen keinen Familiennamen; alle bis auf den amtierenden liegen in de
 
 **Anatolius O'Donnell (63), Dompropst** — führt das Domkapitel seit elf Jahren, kennt jede Rechnung der Dombauhütte auswendig und streitet mit Catriona Basset um jeden Stein. Am Ende unterschreibt er immer, aber erst nach einem Rundgang auf dem Dach, das er mit 63 noch selbst hinaufsteigt.
 
-**Jakobus Bélanger (55), Domkapellmeister** — kam aus dem Ausland und gibt seine Ansagen an den Chor in drei Sprachen, je nachdem, wer gerade falsch singt. Hat das Adventssingen unter der Kuppel eingeführt, zu dem jedes Jahr mehr Leute kommen als in die Christmette.
+**Jakobus Bélanger (55), Domkapellmeister** — leitet den Domchor; kam aus dem Ausland und gibt seine Ansagen an den Chor in drei Sprachen, je nachdem, wer gerade falsch singt. Hat das Adventssingen unter der Kuppel eingeführt, zu dem jedes Jahr mehr Leute kommen als in die Christmette.
 
 **Martial Champagne (34), Kaplan an der Kathedrale** — wird wegen seines Namens bei jeder Hochzeit gefoppt und hat sich daran gewöhnt. Im Winter betreut er die Notfallseelsorge mit, weil er ehrenamtlich bei der Bergwacht ist.
 

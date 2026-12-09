@@ -43,3 +43,4 @@ Glockenspiel: Nikolausruf, mittags ein Lied nach dem Kirchenjahr
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#2 · Woher es kommt]]
   - [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
+  - [[Themenband_Weihnachten_und_Advent#10 · Musik und Kirche]]

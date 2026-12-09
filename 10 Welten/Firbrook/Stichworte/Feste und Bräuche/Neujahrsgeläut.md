@@ -20,6 +20,7 @@ Neujahrsgeläut, ganzes Hauptgeläut
 - Heute: Trinkkuren, Bäder und Konzerte; im Kurhaus der große Saal mit rund 600 Plätzen in Parkett und Rang für Konzerte, Theatergastspiele und den Neujahrsempfang der Stadt; Kurdirektorin ist Mirren Hargreaves.
 - Das Neujahrsgeläut der Kathedrale; ab Dreikönig die nächste Szene der Krippe.
 - Die Kathedrale ist Bischofskirche und Kirche der ganzen Stadt: Ihre Glocken läuten zu Neujahr, zum Grundsteintag und in der Heiligen Nacht für alle, ihr Baum steht auf dem Hauptplatz, und der Kranz der Landfrauen hängt dort zum Erntedank.
+- Am ersten und zweiten Feiertag sind Hochämter in den Pfarrkirchen mit ihren Chören; zu Neujahr läutet das Neujahrsgeläut der Kathedrale, ab Dreikönig zieht in der Krippe der Zug der drei Könige ein.
 
 ## Verbunden mit
 - [[Kathedrale St. Nikolaus (Neustadt)]] · [[Glenn Heathcote]]
@@ -39,3 +40,5 @@ Neujahrsgeläut, ganzes Hauptgeläut
 - [[Themenband_Kultur_und_Medien]]
   - [[Themenband_Kultur_und_Medien#3 · Säle und Bühnen]]
   - [[Themenband_Kultur_und_Medien#13 · Wer trägt und bezahlt]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#10 · Musik und Kirche]]

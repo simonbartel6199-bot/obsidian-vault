@@ -1,9 +1,8 @@
 ---
 typ: veranstaltung
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-wann: "im Advent an jedem Wochenende"
+wann: "im Advent an jedem Wochenende; im Advent mittwochs, 19:30 Uhr"
 quelle: ["Terminregister"]
 tags: [firbrook, stichwort, veranstaltung, entwurf]
 ---
@@ -15,9 +14,12 @@ tags: [firbrook, stichwort, veranstaltung, entwurf]
 Adventskonzerte
 
 ## Stichworte
-- Rahmen: im Advent an jedem Wochenende
-- Ort: Kathedrale
-- Ausrichter: Kathedrale
+- Adventskonzerte · Rahmen: im Advent an jedem Wochenende
+- Adventskonzerte · Ort: Kathedrale
+- Adventskonzerte · Ausrichter: Kathedrale
+- Adventskonzerte im Kloster · Rahmen: im Advent mittwochs, 19:30 Uhr
+- Adventskonzerte im Kloster · Ort: Klosterkirche oder Great Hall
+- Adventskonzerte im Kloster · Ausrichter: Abtei
 - Der Musikverein gibt ein Adventskonzert in der Kirche am Anger und spielt an Heiligabend das Turmblasen vom Kirchturm.
 
 ## Verbunden mit
@@ -32,3 +34,4 @@ Adventskonzerte
   - [[Themenband_Kirchen_und_Glaube#Kirchenmusik]]
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#Neelville]]
+  - [[Themenband_Weihnachten_und_Advent#10 · Musik und Kirche]]

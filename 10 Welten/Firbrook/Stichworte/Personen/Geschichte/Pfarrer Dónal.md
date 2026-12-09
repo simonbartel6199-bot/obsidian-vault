@@ -5,7 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["Dónal", "FB-P-00161"]
 zeit: "1372–1372 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Terminregister", "Themenband_Kirchen_und_Glaube", "Viertelband_Nord"]
+quelle: ["Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Terminregister", "Themenband_Kirchen_und_Glaube", "Themenband_Weihnachten_und_Advent", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Pfarrer Dónal
@@ -21,9 +21,12 @@ Kirchenchor St. Dónal der Unterstadt
 - Organistin Nerys Bowen; Kirchenchor St. Dónal der Unterstadt (Buch der kleinen Vereine)
 - Pfarrer Dónal baute die Kirche nach dem Hochwasser von 1372 weiter oben am Hang, mit einem Zinnenturm, den man im ganzen Tal sieht.
 - Organistin Nerys Bowen; Kirchenchor St. Dónal der Unterstadt
+- Kirche St. Dónal
+- Kirchenchor St. Dónal, Nerys Bowen
+- Christmette in St. Dónal mit dem Kirchenchor der Unterstadt
 - Pfarrer Dónal baut eine neue Kirche weiter oben am Hang, aus grauem Kalkstein, mit Zinnenturm, damit man sie vom ganzen Tal aus sieht.
 - Pfarrer Dónal, der die Kirche baute
-- Pfarrer Dónal baute ihn so hoch, damit man die Kirche vom ganzen Tal aus sieht; unter der Burg ist er das zweite Zeichen der Unterstadt.
+- … weitere 1 Stellen in den Fundstellen
 
 ## Verbunden mit
 - 
@@ -36,6 +39,7 @@ Kirchenchor St. Dónal der Unterstadt
 - [[Terminregister#Frühling]]
 - [[Themenband_Kirchen_und_Glaube#Die Kirche der Unterstadt]]
 - [[Themenband_Kirchen_und_Glaube#Kirchenmusik]]
+- [[Themenband_Weihnachten_und_Advent#10 · Musik und Kirche]]
 - [[Viertelband_Nord#1378–1412 · Die Kirche der Unterstadt]]
 - [[Viertelband_Nord#Die Straßen]]
 - [[Viertelband_Nord#Der Zinnenturm der Kirche]]

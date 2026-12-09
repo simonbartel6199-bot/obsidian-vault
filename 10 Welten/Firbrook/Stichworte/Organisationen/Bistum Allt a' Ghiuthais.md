@@ -63,3 +63,5 @@ Bistum des Tals mit der Kathedrale St. Nikolaus als Bischofskirche.
   - [[Themenband_Kultur_und_Medien#13 · Wer trägt und bezahlt]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#4 · Die Kathedrale]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#10 · Musik und Kirche]]

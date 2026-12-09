@@ -54,3 +54,4 @@ Nikolaustag: Fest des Patrons, Gottesdienst, ganzes Hauptgeläut, Glockenspiel �
   - [[Themenband_Weihnachten_und_Advent#2 · Woher es kommt]]
   - [[Themenband_Weihnachten_und_Advent#Neelville]]
   - [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
+  - [[Themenband_Weihnachten_und_Advent#10 · Musik und Kirche]]

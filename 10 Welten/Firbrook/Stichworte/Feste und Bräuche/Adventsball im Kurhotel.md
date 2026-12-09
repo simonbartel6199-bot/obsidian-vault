@@ -1,9 +1,8 @@
 ---
 typ: veranstaltung
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-wann: "Advent *(Tag offen)*"
+wann: "Samstag vor dem 3. Advent"
 quelle: ["Terminregister"]
 tags: [firbrook, stichwort, veranstaltung, entwurf]
 ---
@@ -15,7 +14,7 @@ tags: [firbrook, stichwort, veranstaltung, entwurf]
 Adventsball im Kurhotel
 
 ## Stichworte
-- Rahmen: Advent *(Tag offen)*
+- Rahmen: Samstag vor dem 3. Advent
 - Ort: Kurhotel, großer Saal
 - Ausrichter: Kurhotel
 - Der Pferdeomnibus fährt geschlossen, mit Decken und Laternen, zum Kurpark, wo der Teich Eisbahn ist; im Kurhotel ist der Adventsball.
@@ -33,5 +32,6 @@ Adventsball im Kurhotel
   - [[Themenband_Kultur_und_Medien#3 · Säle und Bühnen]]
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]
+  - [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#Im Advent]]

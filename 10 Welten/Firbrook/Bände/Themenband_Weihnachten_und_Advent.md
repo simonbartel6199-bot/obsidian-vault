@@ -371,3 +371,51 @@ Die Bäume kommen Ende November nach dem Fällen im Stadtwald in die Stadt. Alle
 **Der Adventsball.** Amber Prescott gibt ihn am Samstag vor dem dritten Advent im Ballsaal des Kurhotels, für rund 300 Gäste; um die Karten bewirbt sich die halbe Stadt.
 
 **Das Lied der Säumer.** Jeden Abend um sechs spielt das Glockenspiel der Kathedrale Weihnachtslieder über den Hauptplatz, zum Schluss das Lied der Säumer, und die Leute bleiben auf dem Markt stehen, bis es verklungen ist.
+
+## 10 · Musik und Kirche
+
+**Im Advent gehört die Stadt dem Dom.** In der Vierung der Kathedrale hängt unter dem Lüster der Kuppel der Kranz von ca. 6 m, im Chor steht der zweite Baum der Stadt, und im nördlichen Querhaus wechselt die Landschaftskrippe ihre Szenen: im Advent Verkündigung und Herbergssuche, ab Heiligabend die Geburt mit den Hirten, ab Dreikönig der Zug der drei Könige, zuletzt die Flucht nach Ägypten (Bauwerksbuch Kathedrale). An jedem Adventswochenende ist ein Konzert, und der Dom ist Tag und Nacht offen.
+
+**Das Glockenspiel.** Die 49 Glocken spielen im Advent jeden Abend um 18 Uhr rund 15 Minuten alte Weihnachtslieder, zum Schluss immer das Lied der Säumer; am Nikolaustag „Lasst uns froh und munter sein“, in der Heiligen Nacht nach dem Geläut „Stille Nacht“ und „O du fröhliche“.
+
+**Die Läuteordnung im Advent und zu Weihnachten.**
+
+| Wann | Was läutet |
+|---|---|
+| Nikolaustag | das ganze Hauptgeläut mit der Nikolausglocke |
+| Heilige Nacht, Mitternacht | alle 16 Glocken der Kathedrale, zehn Minuten lang; wer zu Hause ist, öffnet das Fenster |
+| Christnacht im Kloster, vor der Mette | die Lawinenglocke mit 14 Schlägen für die Brüder von 1094 |
+| Weihnachten, Hochamt | das ganze Hauptgeläut |
+| Neujahr, Mitternacht | das ganze Hauptgeläut |
+
+**Die Musik der Kirchen.**
+
+| Was | Wo | Wann | Wer |
+|---|---|---|---|
+| **Adventssingen unter der Kuppel** | Kathedrale | an den vier Adventssonntagen, 17 Uhr | Domkapellmeister **Jakobus Bélanger** mit dem Domchor; es kommen mehr Leute als zur Christmette |
+| **Weihnachtsoratorium** von Bach | Kathedrale | Samstag vor dem 3. Advent, 19 Uhr | Domchor mit Orchester |
+| **Konzerte im Kloster** | Klosterkirche oder Great Hall | im Advent mittwochs, 19:30 Uhr | Abtei und Isla-Hochschule |
+| **Rorate-Messen** | Marienkapelle des Klosters | im Advent werktags, 6:30 Uhr | nur bei Kerzenlicht; danach Frühstück in der Klosterstube |
+| **Adventssingen der Unterstadt** | Kirche St. Dónal | 2. Advent, 17 Uhr | Kirchenchor St. Dónal, Nerys Bowen |
+| **Adventskonzert** | Kirche am Anger, Neelville | 3. Advent, 16 Uhr | Blaskapelle Neelville |
+| **Singen auf den Stationen** | Krankenhaus | jeden Adventssonntag | Annette Leduc mit Kindern aus dem Kirchenchor; die Kranken wünschen sich die Lieder; dazu einmal die Grundschule Klosterbrunn |
+
+**Das Friedenslicht.** Am Sonntag vor dem dritten Advent bringen die Pfadfinder das Friedenslicht in die Stadt und senden es in der Kathedrale aus; von dort tragen es die Gemeinden in alle Kirchen des Tals, die Konfirmanden aus Neelville holen es mit Persis Geis.
+
+**Das Krippenspiel.** Die Laienbühne Firbrook spielt es an den Adventswochenenden im Festsaal der Burg, oft in Mundart. An Heiligabend spielen die Kinder in der Gärtnerkirche unter Wibke Regan, und jedes Jahr spielt ein Gartenfelder Schaf mit.
+
+**Heiligabend.**
+
+| Zeit | Was |
+|---|---|
+| 16 Uhr | Christvesper in den evangelischen Kirchen, in der Gärtnerkirche mit Krippenspiel |
+| 17 Uhr | Turmblasen der Blaskapelle vom Kirchturm in Neelville |
+| am Abend | Gottesdienste in allen Kirchen der Stadt und der Dörfer, in Neelville mit dem Kirchenchor |
+| 22:30 Uhr | Christmette in der Kathedrale mit dem Bischof und dem Domchor; draußen am Baum auf der Leinwand, live auf Kanal 9 |
+| 23 Uhr | Christmette in St. Dónal mit dem Kirchenchor der Unterstadt |
+| vor Mitternacht | im Kloster die Lawinenglocke, 14 Schläge |
+| Mitternacht | alle 16 Glocken der Kathedrale; im Kloster die Christmette, danach läuten auf dem Vorplatz die Torglocken |
+
+**Weihnachten bis Dreikönig.** Am ersten und zweiten Feiertag sind Hochämter in den Pfarrkirchen mit ihren Chören; zu Neujahr läutet das Neujahrsgeläut der Kathedrale, ab Dreikönig zieht in der Krippe der Zug der drei Könige ein.
+
+**Auf der Straße.** Im Advent spielen Straßenmusiker am Hauptplatz, nie zugleich mit dem Glockenspiel. Die Pipe Band spielt zur Eröffnung, zum Sonnenfeuer und zum Winterturnier, das Kurorchester zum Ball im Kurhotel.

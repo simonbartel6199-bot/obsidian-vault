@@ -389,7 +389,7 @@ Valerie Butler hat den Hof von ihrem Mann übernommen, als er lieber Lkw fahren 
 | **Ort** | Stammesheim in der alten Scheune hinter dem Steinhaus Bláthnaidgasse 68 in der alten Unterstadt, rund 8 × 4,5 m, für die Gruppenstunden der Stufen; größere Treffen finden woanders statt; Zeltplatz für das Sommerlager auf einer Wiese am Karsee unterhalb der Karseehütte (ST-50) |
 | **Vorsitz** | **Conán Gosselin** (26), Stammesvorsitzender, Student |
 | **Was sie tun** | Gruppenstunden; Wochenendfahrten und Sommerlager; Knotenkunde, Kartenlesen, Feuer machen; im Advent bringen sie das Friedenslicht in die Stadt und senden es in der Kathedrale aus |
-| **Feste Termine** | Friedenslicht im Advent; Sommerlager in den Ferien; Georgstag im April |
+| **Feste Termine** | Friedenslicht am Sonntag vor dem dritten Advent; Sommerlager in den Ferien; Georgstag im April |
 
 Conán Gosselin studiert und organisiert nebenher alles, vom Gruppenplan bis zum letzten Hering im Sommerlager. Seine Mutter fragt jedes Jahr, ob er nicht lieber für die Prüfungen lernen sollte.
 
@@ -406,7 +406,7 @@ Conán Gosselin studiert und organisiert nebenher alles, vom Gruppenplan bis zum
 | **Vorsitz** | **Glenna Li** (34), Grundschullehrerin in Neelville, Klarinette |
 | **Dirigent** | Dirk Tator (55) |
 | **Was sie tut** | Marschmusik bei Umzügen und beim Almabtrieb; Frühschoppen auf dem Anger; Adventskonzert; Turmblasen an Heiligabend; Ausbildung der Jugendkapelle |
-| **Feste Termine** | Frühjahrskonzert im Gastgarten des Cafés am Anger; Almabtrieb im September; Adventskonzert in der Kirche am Anger; Turmblasen an Heiligabend vom Kirchturm |
+| **Feste Termine** | Frühjahrskonzert im Gastgarten des Cafés am Anger; Almabtrieb im September; Adventskonzert am dritten Advent in der Kirche am Anger; Turmblasen an Heiligabend um 17 Uhr vom Kirchturm |
 
 Glenna Li hat die Jugendkapelle von sechs auf zwanzig Kinder gebracht, indem sie jedem Erstklässler ein Instrument in die Hand drückte, bevor die Eltern widersprechen konnten. Seit sie Vorsitzende ist, sitzt in jeder Probe mindestens ein Kind auf der Bank und wartet auf seinen Einsatz.
 
@@ -421,7 +421,7 @@ Glenna Li hat die Jugendkapelle von sechs auf zwanzig Kinder gebracht, indem sie
 | **Vorsitz** | **Owain Fairfax** (40), Sachbearbeiter in der Stadtverwaltung, Bass |
 | **Chorleiterin** | Nerys Bowen (50), Organistin |
 | **Was er tut** | singt in den Hochämtern an Ostern, Fronleichnam und Weihnachten; Adventssingen; die Christmette |
-| **Feste Termine** | Christmette an Heiligabend; Adventssingen; Hochamt zu Ostern |
+| **Feste Termine** | Christmette an Heiligabend um 23 Uhr; Adventssingen am zweiten Advent; Hochamt zu Ostern |
 
 Owain Fairfax führt die Chorkasse wie eine Akte mit Aktenzeichen und hat für jede Notenmappe eine Ausleihkarte angelegt. Nerys Bowen nennt ihn den einzigen Bass, der nie zu spät kommt, aber immer zu früh fertig ist.
 
