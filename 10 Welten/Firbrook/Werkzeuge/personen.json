@@ -7171,6 +7171,21 @@
   "art": "prosa"
  },
  {
+  "name": "Albert Peverel",
+  "alter": 76,
+  "rolle": "Bürgermeister a. D.",
+  "text": "*(Entwurf)* — war von 1998 bis 2014 Bürgermeister der Stadt und hat in den 2000ern den Ausbau des Stadions zur Schüssel durchgesetzt; vorher Mathematiklehrer am Gymnasium. Wohnt im Fachwerkhaus seiner Eltern, nimmt zu jedem Heimspiel die Treppe in die Stehkurve statt der Ehrenloge und rechnet in der Halbzeit vor, wie viele Zuschauer noch kommen müssten, damit sich das Dach bezahlt macht. Geht jeden Morgen einmal um den Aubry-Ring und hat versprochen, nie wieder eine Rede zu halten.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Fachwerkviertel",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Kirchacker",
+   "Fachwerkviertel"
+  ],
+  "zeile": 1150,
+  "art": "prosa"
+ },
+ {
   "name": "Ruprecht Gebhardt",
   "alter": 68,
   "rolle": "Rentner",
@@ -7182,7 +7197,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1150,
+  "zeile": 1152,
   "art": "prosa"
  },
  {
@@ -7197,7 +7212,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1152,
+  "zeile": 1154,
   "art": "prosa"
  },
  {
@@ -7212,7 +7227,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1154,
+  "zeile": 1156,
   "art": "prosa"
  },
  {
@@ -7227,7 +7242,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1156,
+  "zeile": 1158,
   "art": "prosa"
  },
  {
@@ -7242,7 +7257,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1158,
+  "zeile": 1160,
   "art": "prosa"
  },
  {
@@ -7257,7 +7272,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1160,
+  "zeile": 1162,
   "art": "prosa"
  },
  {
@@ -7272,7 +7287,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1162,
+  "zeile": 1164,
   "art": "prosa"
  },
  {
@@ -7287,7 +7302,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1164,
+  "zeile": 1166,
   "art": "prosa"
  },
  {
@@ -7302,7 +7317,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1166,
+  "zeile": 1168,
   "art": "prosa"
  },
  {
@@ -7317,7 +7332,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1176,
+  "zeile": 1178,
   "art": "prosa"
  },
  {
@@ -7332,7 +7347,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1178,
+  "zeile": 1180,
   "art": "prosa"
  },
  {
@@ -7347,7 +7362,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1180,
+  "zeile": 1182,
   "art": "prosa"
  },
  {
@@ -7362,7 +7377,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1182,
+  "zeile": 1184,
   "art": "prosa"
  },
  {
@@ -7377,7 +7392,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1184,
+  "zeile": 1186,
   "art": "prosa"
  },
  {
@@ -7392,7 +7407,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1186,
+  "zeile": 1188,
   "art": "prosa"
  },
  {
@@ -7407,7 +7422,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1188,
+  "zeile": 1190,
   "art": "prosa"
  },
  {
@@ -7422,7 +7437,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1190,
+  "zeile": 1192,
   "art": "prosa"
  },
  {
@@ -7437,7 +7452,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1192,
+  "zeile": 1194,
   "art": "prosa"
  },
  {
@@ -7452,7 +7467,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1194,
+  "zeile": 1196,
   "art": "prosa"
  },
  {
@@ -7467,7 +7482,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1196,
+  "zeile": 1198,
   "art": "prosa"
  },
  {
@@ -7482,7 +7497,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1198,
+  "zeile": 1200,
   "art": "prosa"
  },
  {
@@ -7497,7 +7512,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1200,
+  "zeile": 1202,
   "art": "prosa"
  },
  {
@@ -7512,7 +7527,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1202,
+  "zeile": 1204,
   "art": "prosa"
  },
  {
@@ -7527,7 +7542,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1204,
+  "zeile": 1206,
   "art": "prosa"
  },
  {
@@ -7542,7 +7557,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1206,
+  "zeile": 1208,
   "art": "prosa"
  },
  {
@@ -7557,7 +7572,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1208,
+  "zeile": 1210,
   "art": "prosa"
  },
  {
@@ -7572,7 +7587,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1210,
+  "zeile": 1212,
   "art": "prosa"
  },
  {
@@ -7587,7 +7602,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1220,
+  "zeile": 1222,
   "art": "prosa"
  },
  {
@@ -7602,7 +7617,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1222,
+  "zeile": 1224,
   "art": "prosa"
  },
  {
@@ -7617,7 +7632,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1224,
+  "zeile": 1226,
   "art": "prosa"
  },
  {
@@ -7632,7 +7647,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1226,
+  "zeile": 1228,
   "art": "prosa"
  },
  {
@@ -7647,7 +7662,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1228,
+  "zeile": 1230,
   "art": "prosa"
  },
  {
@@ -7662,7 +7677,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1230,
+  "zeile": 1232,
   "art": "prosa"
  },
  {
@@ -7677,7 +7692,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1232,
+  "zeile": 1234,
   "art": "prosa"
  },
  {
@@ -7692,7 +7707,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1234,
+  "zeile": 1236,
   "art": "prosa"
  },
  {
@@ -7707,7 +7722,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1236,
+  "zeile": 1238,
   "art": "prosa"
  },
  {
@@ -7722,7 +7737,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1238,
+  "zeile": 1240,
   "art": "prosa"
  },
  {
@@ -7737,7 +7752,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1240,
+  "zeile": 1242,
   "art": "prosa"
  },
  {

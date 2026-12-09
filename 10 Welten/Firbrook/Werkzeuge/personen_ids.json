@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1368,
+ "naechste": 1369,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -159,8 +159,9 @@
    "geburtsjahr": null,
    "zeit": null,
    "rolle": "Bürgermeister Albert Peverel setzt gegen viel Widerstand den Ausbau des alten Hufeisens durch: Die Ränge werden zu einer",
-   "status": "aktiv",
-   "seit": "2026-12-03"
+   "status": "verwaist",
+   "seit": "2026-12-03",
+   "verwaist_seit": "2026-12-09"
   },
   {
    "id": "FB-P-00017",
@@ -13689,6 +13690,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Betriebshelfer der Genossenschaft der Höfe; Betriebshelfer; Holzhäuser und Höfe"
+  },
+  {
+   "id": "FB-P-01368",
+   "seit": "2026-12-09",
+   "name": "Albert Peverel",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Albert Peverel.md",
+   "geburtsjahr": 1950,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bürgermeister a. D"
   }
  ],
  "weltjahr": 2026,

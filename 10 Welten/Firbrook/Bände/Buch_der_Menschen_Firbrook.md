@@ -1147,6 +1147,8 @@ Dr. Côté schreibt die Rezepte, Bertrand prüft sie, O'Brien ruft die Patienten
 
 **Marga Albrecht (78), Witwe** — wohnt in einem der ersten Fachwerkhäuser von 1886 und pflegt den Rosengarten, den ihre Schwiegermutter angelegt hat. Bringt ihrem Nachbarn Ruprecht Gebhardt jeden Sonntag ein Stück Kuchen.
 
+**Albert Peverel (76), Bürgermeister a. D.** *(Entwurf)* — war von 1998 bis 2014 Bürgermeister der Stadt und hat in den 2000ern den Ausbau des Stadions zur Schüssel durchgesetzt; vorher Mathematiklehrer am Gymnasium. Wohnt im Fachwerkhaus seiner Eltern, nimmt zu jedem Heimspiel die Treppe in die Stehkurve statt der Ehrenloge und rechnet in der Halbzeit vor, wie viele Zuschauer noch kommen müssten, damit sich das Dach bezahlt macht. Geht jeden Morgen einmal um den Aubry-Ring und hat versprochen, nie wieder eine Rede zu halten.
+
 **Ruprecht Gebhardt (68), Rentner** — Urenkel des Baumeisters Konrad Gebhardt; hat die alten Pläne seines Urgroßvaters im Dachboden gefunden und zeigt sie jedem, der Zeit hat. Kennt jede Laterne im Viertel und meldet der Stadt, wenn eine flackert.
 
 **Claude Eckel (49), Installateur** — repariert Bäder und Heizungen in den Fachwerkhäusern, in denen keine Wand gerade ist. Den Witz über seinen Namen hat er auf seinen Wagen schreiben lassen, weil man ihn sowieso nicht vergisst.
