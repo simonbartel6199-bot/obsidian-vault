@@ -51,6 +51,7 @@ Winterturnier der Ritter, seit 1290
   - [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
   - [[Themenband_Weihnachten_und_Advent#10 · Musik und Kirche]]
   - [[Themenband_Weihnachten_und_Advent#12 · Heiligabend bis Dreikönig]]
+  - [[Themenband_Weihnachten_und_Advent#13 · Wer trägt und bezahlt]]
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#Die Treffpunkte]]
   - [[Viertelband_Nord#Im Advent]]

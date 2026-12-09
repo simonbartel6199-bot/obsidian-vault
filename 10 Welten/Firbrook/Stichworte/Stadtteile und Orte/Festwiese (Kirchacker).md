@@ -93,6 +93,7 @@ Am Ostrand Stadion und Festwiese mit dem Monument der Totenmatten.
   - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]
   - [[Themenband_Weihnachten_und_Advent#8 · Lichter, Bäume und Schmuck]]
   - [[Themenband_Weihnachten_und_Advent#12 · Heiligabend bis Dreikönig]]
+  - [[Themenband_Weihnachten_und_Advent#13 · Wer trägt und bezahlt]]
 - [[Vereinsbuch_Fussball]]
   - [[Vereinsbuch_Fussball#Gründer und Anlass]]
 - [[Zahlenregister]]

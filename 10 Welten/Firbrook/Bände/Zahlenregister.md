@@ -256,5 +256,8 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Weihnachtsbäume der Stadt: aus dem Stadtwald / Bergwald / andere | 10 / 1 / 2 | Bäume | TB WuA 8 |
 | Silvester: Drohnenshow / Feuerwerk | rund 15 / 12 | Minuten | TB WuA 12 |
 | Flächen für privates Feuerwerk | 8 | Flächen | TB WuA 12 |
+| Advent der Stadt: Ausgaben / Einnahmen / Zuschuss aus dem Gästebeitrag | rund 650.000 / 200.000 / 450.000 | € im Jahr | TB WuA 13 |
+| Standgebühr Weihnachtsmarkt der Stadt, im Schnitt | 2.500 | € je Stand und Saison | TB WuA 13 |
+| Gästebeitrag, Ertrag | rund 2,5 | Mio. € im Jahr | TB WuA 13, OB SV |
 | Weihnachtsgänse vom Hof Dion | rund 150 | Gänse | TB WuA 11 |
 | Weihnachtsbeleuchtung: an bis | 23 Uhr (Heiligabend, Silvester ganze Nacht) | Uhrzeit | TB WuA 8 |

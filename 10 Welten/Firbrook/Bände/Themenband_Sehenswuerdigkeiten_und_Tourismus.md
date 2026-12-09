@@ -17,7 +17,7 @@
 | **Tagesgäste** | rund **1,5 Mio.** im Jahr, gut die Hälfte davon im Advent |
 | **Spitzen** | Advent (alles ausgebucht), Winter bis Ostern, Rennwochenenden, Sommer |
 | **Zuständig** | Amt 80 Wirtschaft und Tourismus, Leitung Nicolas Garnier (45); Tourist-Information im Haus der Säumer am Hauptplatz (ST-15) |
-| **Gästebeitrag** | 3,00 € je Nacht ab 16 Jahren; dafür die Gästekarte mit freier Fahrt in Bahn, Bus und Straßenbahn im Tal |
+| **Gästebeitrag** | 3,00 € je Nacht ab 16 Jahren, rund 2,5 Mio. € im Jahr, davon rund 0,45 Mio. € für den Advent; dafür die Gästekarte mit freier Fahrt in Bahn, Bus und Straßenbahn im Tal |
 | **Große Sehenswürdigkeiten** | Burg, Kathedrale, Kloster, Kurpark, Altstadt mit Rotem Turm, Seilbahn und Gebirge, der Ring, Dampfzug, Schaubergwerk Candlewick, *Caisteal Nèill* |
 
 Firbrook ist ein Ort, an den man reist, und das seit fast zweihundert Jahren. Zuerst kamen 1834 die Kurgäste, mit der Eisenbahn ab 1874 in großer Zahl, seit den 1960er-Jahren die Wintergäste. Heute kommt man das ganze Jahr. Im Advent ist das Tal die Weihnachtsstadt, dann ist fast jedes Bett belegt, und am Bahnhof steigen an einem Samstag mehr Menschen aus, als in der Neustadt wohnen. Im Winter kommen die Skifahrer und Rodler, im Sommer die Wanderer, Kurgäste und die Zuschauer von Rennen, Konzerten und Spielen.

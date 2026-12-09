@@ -1,6 +1,5 @@
 ---
 typ: dorf
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: "[[Firbrook]]"
@@ -26,7 +25,7 @@ Wer über den Pass will oder von ihm herunterkommt, kommt durch Glenhaven.
 - Anlageform: Straßendorf entlang der Hauptstraße
 
 ## Verbunden mit
-- Straßen und Plätze: [[Blandovikastraße]] · [[Esunertosplatz]] · [[Hirtengasse]] · [[MacIvergasse]] · [[Morvengasse]] · [[Niallgasse]] · [[Schindelgasse]] · [[Steinwallgasse]] · [[Pilgrims Pass]] · [[Biberweiher]] · [[Teapot Brook]] · [[Senovira]] · [[Weihnachtsmarkt im Fahrerlager]] · [[Rennen auf der Rennstrecke]] · [[Aoibhinn Larochelle]] · [[Bláithín Tessier]] · [[Lawinengalerien an den Passstraßen West und Ost (Gebirge)]]
+- Straßen und Plätze: [[Blandovikastraße]] · [[Esunertosplatz]] · [[Hirtengasse]] · [[MacIvergasse]] · [[Morvengasse]] · [[Niallgasse]] · [[Schindelgasse]] · [[Steinwallgasse]]
 - Organisationen: [[Bergwacht]] · [[Candlewick HC]] · [[Freiwillige Feuerwehr Glenhaven]] · [[Glenhaven Ring GmbH]] · [[Rettungsdienst der Stadt]] · [[Stadtverwaltung Firbrook]] · [[Stadtwerke]]
 - Bauwerke: [[Café und Restaurant (Glenhaven)]] · [[Das Bergdorf mit seinen Bauernhöfen (Glenhaven)]] · [[Feuerwehrhaus (Glenhaven)]] · [[Gasthäuser mit Frühstückspension (Glenhaven)]] · [[Kirche mit Kirchhof (Glenhaven)]] · [[Rathaus (Glenhaven)]] · [[Tante-Emma-Laden (Glenhaven)]]
 

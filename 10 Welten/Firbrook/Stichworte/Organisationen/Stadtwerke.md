@@ -196,6 +196,7 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
   - [[Themenband_Weihnachten_und_Advent#8 · Lichter, Bäume und Schmuck]]
   - [[Themenband_Weihnachten_und_Advent#11 · Essen und Trinken]]
   - [[Themenband_Weihnachten_und_Advent#12 · Heiligabend bis Dreikönig]]
+  - [[Themenband_Weihnachten_und_Advent#13 · Wer trägt und bezahlt]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#1 · Überblick]]
   - [[Themenband_Wirtschaft_und_Handel#8 · Außengebiete]]

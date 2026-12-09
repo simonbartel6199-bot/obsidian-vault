@@ -4,7 +4,7 @@
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-**Gliederung:** Teil I Die Zeit: 1 Überblick · 2 Woher es kommt · Teil II Die Märkte: 3 Der Weihnachtsmarkt der Stadt · 4 Die Stände · 5 Die anderen Märkte · 6 Advent in den Dörfern · Teil III Die Stadt im Advent: 7 Wie die Stadt im Advent aussieht · 8 Lichter, Bäume und Schmuck · 9 Bräuche · 10 Musik und Kirche · 11 Essen und Trinken · 12 Heiligabend bis Dreikönig · Teil IV: 13 Wer trägt und bezahlt · 14 Was quer liegt · 15 Ein Adventsabend
+**Gliederung:** Teil I Die Zeit: 1 Überblick · 2 Woher es kommt · Teil II Die Märkte: 3 Der Weihnachtsmarkt der Stadt · 4 Die Stände · 5 Die anderen Märkte · 6 Advent in den Dörfern · Teil III Die Stadt im Advent: 7 Wie die Stadt im Advent aussieht · 8 Lichter, Bäume und Schmuck · 9 Bräuche · 10 Musik und Kirche · 11 Essen und Trinken · 12 Heiligabend bis Dreikönig · Teil IV Wer trägt, was quer liegt: 13 Wer trägt und bezahlt · 14 Was quer liegt · 15 Ein Adventsabend
 
 ---
 
@@ -497,3 +497,46 @@ Außerhalb der Verbotszonen darf auch im eigenen Hinterhof gezündet werden, wo 
 **Dreikönig, 6. Januar.** Vom 2. bis 6. Januar gehen die Sternsinger der katholischen Gemeinden durch die Viertel, schreiben den Segen an die Türen und sammeln für Kinder in Not. In der Kathedrale zieht in der Krippe der Zug der drei Könige ein.
 
 **Danach.** Am 7. Januar holt die Feuerwehr den Baum aus dem Brunnen, ab dem 8. Januar nehmen die Stadtwerke die Lichter ab, und am Samstag nach Dreikönig sammelt die Jugendfeuerwehr die Christbäume ein. Dann ist die Weihnachtszeit im Tal vorbei.
+
+# Teil IV · Wer trägt, was quer liegt
+
+## 13 · Wer trägt und bezahlt
+
+**Wer was ausrichtet.**
+
+| Was | Wer trägt es | Wer arbeitet |
+|---|---|---|
+| Weihnachtsmarkt der Stadt | Stadt, Amt 80 | der Ausschuss aus Amt 80, Altstadt und Zünften vergibt die Stände; der Bauhof baut Bühne und Absperrungen |
+| Weihnachtsmarkt am Ring | Glenhaven Ring GmbH | eigene Leute |
+| Markt am Bahnhof | Stadt, Amt 80 | Gartenfelder Betreiber |
+| Adventsmarkt auf der Festwiese | Höfe von Kirchacker und Unterstadt | die Höfe selbst |
+| Märkte in Candlewick und Neelville | Ortsgemeinden | die Vereine des Dorfs |
+| Lichter und Strom | Stadtwerke | Lars Krismes, Lenny Gerlach |
+| Bäume der Stadt | Stadtwald, Bauhof, Feuerwehr | Förster, Bauhof, Feuerwehr |
+| Eröffnung und Bühne | Stadt, Amt 80 | Pipe Band, Chöre |
+| Sonnenfeuer | Stadt mit der Stiftung der Burgherren und der Kirche der Unterstadt | Bauhof, Burg, Polizei |
+| Winterturnier | Ritterschaft vom Burghügel | der Orden |
+| Konzerte, Gottesdienste, Krippen | die Kirchen und das Kloster | Chöre, Musiker, Küster |
+| Speicherbrauch | Kirchen, Vereine, Stadt | Ehrenamtliche |
+| Silvester, Drohnenshow, Feuerwerk | Stadt, Amt 80 | Fachfirma von außerhalb |
+| Allgemeinverfügung zum Feuerwerk | Stadt, Amt 32 | Vollzugsdienst und Polizei |
+| Sicherheit | Polizei, Ordnungsamt, Feuerwehr, Malteser | im Dienst und ehrenamtlich |
+
+**Was die Stadt im Advent ausgibt und einnimmt.** Beträge im Jahr, gerundet.
+
+| Posten | Ausgaben | Einnahmen |
+|---|---|---|
+| Weihnachtsmarkt der Stadt: Aufbau, Bühne, Reinigung, Strom, Bewachung | rund 260.000 € | Standgebühren rund 150.000 €, im Schnitt 2.500 € je Stand für die ganze Zeit; Vereine zahlen nichts |
+| Markt am Bahnhof | rund 40.000 € | Standgebühren rund 30.000 € |
+| Weihnachtsbeleuchtung der Stadtwerke: Strom, Arbeit, Ersatz | rund 120.000 € | — |
+| Bäume: Fällen, Fahren, Stellen | rund 25.000 € | — |
+| Silvester: Fest, Drohnenshow, Feuerwerk | rund 130.000 € | — |
+| Pfandbecher | rund 15.000 € | Becher, die nicht zurückkommen, rund 20.000 € |
+| Saisonkräfte bei Amt 80 | rund 60.000 € | — |
+| **zusammen** | **rund 650.000 €** | **rund 200.000 €** |
+
+Den Rest von rund 450.000 € zahlt die Stadt aus dem Gästebeitrag, der im Jahr rund 2,5 Mio. € bringt; dafür ist er da. Der Neujahrsempfang steht im Kulturhaushalt, die Kurkonzerte im Haushalt der Kur.
+
+**Was der Advent der Stadt bringt.** Verdient wird am Advent vor allem über die Gewerbesteuer der Hotels, Gasthäuser und Läden und über den Gästebeitrag. Die rund 800.000 Tagesgäste und 150.000 Übernachtungen im Advent tragen die Läden der Gassen über das Jahr; viele Handwerker machen im Advent mehr als ein Drittel ihres Jahresumsatzes.
+
+**Spenden und Ehrenamt.** Den Erlös ihres Glühweinstands teilt die Feuerwehr zwischen der Jugendfeuerwehr und ihrer eigenen Kasse; die Landfrauen geben ihren für einen guten Zweck, die Christbaumsammlung bringt der Jugendfeuerwehr Spenden, und der Speicherbrauch verteilt, was gesammelt wird, ohne Namen. Ohne die Ehrenamtlichen, Chöre, Pipe Band, Ritterschaft, Pfadfinder, Laienbühne, Landfrauen, Feuerwehr und Malteser, gäbe es den Advent im Tal nicht.

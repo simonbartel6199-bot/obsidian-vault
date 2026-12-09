@@ -38,5 +38,6 @@ Adventsmarkt mit Erzeugnissen aus dem Tal: Lebensmittel und Handwerk
   - [[Themenband_Weihnachten_und_Advent#Der Adventsmarkt auf der Festwiese]]
   - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]
   - [[Themenband_Weihnachten_und_Advent#8 · Lichter, Bäume und Schmuck]]
+  - [[Themenband_Weihnachten_und_Advent#13 · Wer trägt und bezahlt]]
 - [[Viertelband_Ost]]
   - [[Viertelband_Ost#Im Advent]]

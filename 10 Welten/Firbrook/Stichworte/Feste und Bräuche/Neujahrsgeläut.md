@@ -23,6 +23,7 @@ Neujahrsgeläut, ganzes Hauptgeläut
 - Am ersten und zweiten Feiertag sind Hochämter in den Pfarrkirchen mit ihren Chören; zu Neujahr läutet das Neujahrsgeläut der Kathedrale, ab Dreikönig zieht in der Krippe der Zug der drei Könige ein.
 - Viele Gäste bleiben bis Neujahr, und die Stadt ist voll: das Winterturnier, wenn es nicht schon vor Heiligabend war (Kap. 9), Eislaufen im Kurpark, Führungen auf der Burg, Kinderkino am Vormittag.
 - Am ersten Sonntag im Januar um 11 Uhr lädt die Stadt zum Neujahrsempfang in den großen Saal des Kurhauses, rund 600 Gäste; die Bürgermeisterin spricht, und die Ehrenamtlichen des Jahres werden geehrt.
+- Der Neujahrsempfang steht im Kulturhaushalt, die Kurkonzerte im Haushalt der Kur.
 
 ## Verbunden mit
 - [[Kathedrale St. Nikolaus (Neustadt)]] · [[Glenn Heathcote]]
@@ -45,3 +46,4 @@ Neujahrsgeläut, ganzes Hauptgeläut
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#10 · Musik und Kirche]]
   - [[Themenband_Weihnachten_und_Advent#12 · Heiligabend bis Dreikönig]]
+  - [[Themenband_Weihnachten_und_Advent#13 · Wer trägt und bezahlt]]

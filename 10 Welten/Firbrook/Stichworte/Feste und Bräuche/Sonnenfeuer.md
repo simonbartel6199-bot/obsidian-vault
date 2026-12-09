@@ -71,6 +71,7 @@ Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hina
   - [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
   - [[Themenband_Weihnachten_und_Advent#10 · Musik und Kirche]]
   - [[Themenband_Weihnachten_und_Advent#12 · Heiligabend bis Dreikönig]]
+  - [[Themenband_Weihnachten_und_Advent#13 · Wer trägt und bezahlt]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#Die Straßen]]
 - [[Viertelband_Nord]]

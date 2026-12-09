@@ -19,6 +19,7 @@ Kurkonzert im Musikpavillon
 - Kurkonzert im Musikpavillon · Ausrichter: Kurverwaltung
 - Kurkonzerte · Rahmen: jeden Morgen
 - Hat die Kurkonzerte wieder an jedem Sonntag eingeführt und trinkt jeden Morgen als Erste ein Glas aus dem Brunnen im Brunnenhaus, „damit ich weiß, wovon ich rede“.
+- Der Neujahrsempfang steht im Kulturhaushalt, die Kurkonzerte im Haushalt der Kur.
 - Sonntags das Hochamt im Kloster, danach das Klostercafé; nachmittags Kurkonzert im Musikpavillon, Spaziergang am Mönchsufer oder hinauf zur Quelle.
 - Zur Messe und zum Quellbock ins Kloster, sonntags zum Kurkonzert, zum Lauf an die Quelle, aufs Amt, ins Krankenhaus, zum Abschied auf den Friedhof.
 
@@ -34,6 +35,8 @@ Kurkonzert im Musikpavillon
 - [[Themenband_Kultur_und_Medien]]
   - [[Themenband_Kultur_und_Medien#5 · Musik]]
   - [[Themenband_Kultur_und_Medien#13 · Wer trägt und bezahlt]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#13 · Wer trägt und bezahlt]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#Die Treffpunkte]]
   - [[Viertelband_Nordwest#Am Wochenende]]
