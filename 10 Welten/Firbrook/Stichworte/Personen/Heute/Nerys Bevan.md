@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00730
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00730"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square
 
 ## Verbunden mit
-- [[Candlewick]] · [[Emrys Pugh]] · [[Isla Penry]]
+- [[Candlewick]] · [[Emrys Pugh]] · [[Isla Penry]] · [[Main Street]] · [[Gebirge]] · [[Fenwick Square]] · [[Weihnachtsmarkt der Stadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]

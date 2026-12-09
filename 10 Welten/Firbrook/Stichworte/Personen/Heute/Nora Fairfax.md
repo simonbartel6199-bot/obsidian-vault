@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00746
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00746"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fahr, der zurückwinkt
 
 ## Verbunden mit
-- [[Unterstadt]]
+- [[Unterstadt]] · [[Ategnatastraße]] · [[Owain Fairfax]] · [[Nualastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

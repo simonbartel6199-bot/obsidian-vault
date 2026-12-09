@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00424
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00424"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Markt am Bahnhof
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Amara Traoré]] · [[Lachlan McLaren]] · [[Peter Silie]]
+- [[Gartenfeld]] · [[Amara Traoré]] · [[Lachlan McLaren]] · [[Peter Silie]] · [[Wohngebiet am Rand (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

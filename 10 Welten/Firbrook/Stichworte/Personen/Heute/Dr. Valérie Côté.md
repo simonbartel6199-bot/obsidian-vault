@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00354
 welt: "[[Firbrook]]"
 aliases: ["Valérie Côté", "FB-P-00354"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - die erste Praxis links im Versorgungszentrum; macht donnerstags die Visite im Haus am Eannaplatz, hat vormittags Sprechstunde und fährt an jedem Werktag nachmittags mit ihrer Rollenden Praxis in eines der Dörfer (Kapitel 6)
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Isabelle Bertrand]] · [[Kayleigh O'Brien]]
+- [[Kirchacker]] · [[Isabelle Bertrand]] · [[Kayleigh O'Brien]] · [[Eannaplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]

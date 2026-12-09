@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00628
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00628"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Überwintert im Advent in ihrem Wagen am Rand der Wiese
 
 ## Verbunden mit
-- [[Kirchacker]]
+- [[Kirchacker]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]] · [[Adventszirkus]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]

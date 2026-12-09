@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00877
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00877"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - teilt sich Kraftraum und Laufstrecke im Trainingszentrum mit Duc Nguyen; die beiden liefern sich jeden Winter ein Wettrennen den Berg hinauf
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]]
+- [[Firbrook Athletic 1900]] · [[Duc Nguyen]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Trainerstab]]

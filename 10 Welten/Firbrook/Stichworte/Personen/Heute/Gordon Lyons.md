@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00466
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00466"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring
 
 ## Verbunden mit
-- [[Glenhaven]]
+- [[Glenhaven]] · [[Weihnachtsmarkt der Stadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

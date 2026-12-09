@@ -1,5 +1,6 @@
 ---
 typ: fest
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Mittsommer"]
 wann: "Mittsommer, um den 21. Juni *(Tag offen)*"
@@ -23,7 +24,7 @@ Mittsommer in der Fischerwiek: Maibäume nach nordischer Art auf den drei Grünp
 - Man neckt die Wiekleute mit dem Räucherfisch, den man angeblich an ihren Jacken riecht, und mit dem Maibaum, um den sie zu Mittsommer tanzen, als wäre es Weihnachten.
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Lenny Gerlach]]
+- [[Fischerwiek]] · [[Lenny Gerlach]] · [[Firwater]] · [[Wiekenahorn]]
 
 ## Fundstellen
 - [[Terminregister]]

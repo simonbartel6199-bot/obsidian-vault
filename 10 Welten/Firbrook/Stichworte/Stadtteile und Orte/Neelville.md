@@ -1,5 +1,6 @@
 ---
 typ: dorf
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: "[[Firbrook]]"
@@ -25,7 +26,7 @@ Neelville liegt auf der besten Weide des Tals, gerodet von einer Familie, die de
 - Anlageform: Haufendorf um einen Anger
 
 ## Verbunden mit
-- Straßen und Plätze: [[Bahnweg]] · [[Brandgasse]] · [[Burggasse]] · [[Dagodubnosstraße]] · [[Eyvindgasse]] · [[Käsergasse]] · [[Matugenaplatz]] · [[Néelring]] · [[Rabengasse]] · [[Schneisenweg]] · [[Sigríðgasse]] · [[Turoldgasse]]
+- Straßen und Plätze: [[Bahnweg]] · [[Brandgasse]] · [[Burggasse]] · [[Dagodubnosstraße]] · [[Eyvindgasse]] · [[Käsergasse]] · [[Matugenaplatz]] · [[Néelring]] · [[Rabengasse]] · [[Schneisenweg]] · [[Sigríðgasse]] · [[Turoldgasse]] · [[Vorland]] · [[Lichter an den Pestgräbern]] · [[Burgfest in Caisteal Nèill]]
 - Organisationen: [[Freiwillige Feuerwehr Neelville]] · [[Rettungsdienst der Stadt]] · [[Stadtverwaltung Firbrook]] · [[Stadtwerke]]
 - Bauwerke: [[Café und Restaurant (Neelville)]] · [[Caisteal Nèill (Neelville)]] · [[Das Bauerndorf mit seinen Bauernhöfen und Hofläden (Neelville)]] · [[Feuerwehrhaus (Neelville)]] · [[Kirche mit Kirchhof (Neelville)]] · [[Rathaus (Neelville)]]
 

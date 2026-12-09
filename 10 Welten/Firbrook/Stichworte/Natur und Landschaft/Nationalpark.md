@@ -1,5 +1,6 @@
 ---
 typ: schutzgebiet
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Tal]]", "[[Vorland]]", "[[Gebirge]]"]
@@ -99,5 +100,6 @@ Der Nationalpark umfasst ca. 407 km², das ganze Gebirge außerhalb der Gemeinde
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#Candlewick]]
   - [[Themenband_Weihnachten_und_Advent#12 · Heiligabend bis Dreikönig]]
+  - [[Themenband_Weihnachten_und_Advent#14 · Was quer liegt]]
 - [[Vorbildband]]
   - [[Vorbildband#1 · Die Stadt als Ganzes]]

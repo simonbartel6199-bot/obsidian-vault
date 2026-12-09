@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00228
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00228"]
@@ -20,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - zierlich, schwarze Strickjacke, silbernes Haar zum Dutt; führte vor Giulia die Kasse und prüft sie bis heute nach
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Giulia Rossi]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#7 · Ehrenabteilung]]

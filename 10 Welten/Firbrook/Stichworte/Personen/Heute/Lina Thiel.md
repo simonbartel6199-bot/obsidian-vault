@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00625
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00625"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - lernt im Pflegeheim und in der Pflegeschule am Krankenhaus
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Hedwig MacKay]] · [[Lukas Wiśniewski]] · [[Pascale Robichaud]]
+- [[Kirchacker]] · [[Hedwig MacKay]] · [[Lukas Wiśniewski]] · [[Pascale Robichaud]] · [[Rhian Llewellyn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]

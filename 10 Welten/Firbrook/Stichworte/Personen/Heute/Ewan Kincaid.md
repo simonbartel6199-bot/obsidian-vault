@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00393
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00393"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Unfälle und Eingeschlossene im Stollen
 
 ## Verbunden mit
-- [[Candlewick]] · [[Archie Galbraith]] · [[Ruth MacEachern]]
+- [[Candlewick]] · [[Archie Galbraith]] · [[Ruth MacEachern]] · [[Fenwick Square]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Bergwerk]]

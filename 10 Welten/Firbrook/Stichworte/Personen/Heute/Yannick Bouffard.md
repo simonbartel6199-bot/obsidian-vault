@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01364
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01364"]
@@ -25,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Führt sonntags Gäste von der Eaglerock-Alm zum Gipfel
 
 ## Verbunden mit
-- 
+- [[Eaglerock]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Almen]]

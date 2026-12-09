@@ -1,5 +1,6 @@
 ---
 typ: fest
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Luciafest"]
 wann: "13. Dezember"
@@ -25,7 +26,7 @@ Luciafest in der Fischerwiek: Kinder der Grundschule Fischerwiek mit Lichterkron
 - Dezember ziehen die Kinder der Grundschule Fischerwiek mit Lichterkronen durch die Bunte Reihe zur weißen Kirche, zum Luciafest; danach gibt es im Gasthaus Zum Netz Safranbrötchen.
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Bunte Reihe (Fischerwiek)]] · [[Steinarplatz]] · [[Nele Vasseur]] · [[Caitlin Hayes]]
+- [[Fischerwiek]] · [[Bunte Reihe (Fischerwiek)]] · [[Steinarplatz]] · [[Nele Vasseur]] · [[Caitlin Hayes]] · [[Agatha-MacCorquodale-Schulen]] · [[Candlewick]] · [[Mettenschicht]] · [[Cordelia Johansson]]
 
 ## Fundstellen
 - [[Terminregister]]

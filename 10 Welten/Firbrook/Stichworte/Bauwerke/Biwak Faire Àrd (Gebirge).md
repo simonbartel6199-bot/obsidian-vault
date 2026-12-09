@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Biwak Faire Àrd"]
 liegt_in: ["[[Gebirge]]"]

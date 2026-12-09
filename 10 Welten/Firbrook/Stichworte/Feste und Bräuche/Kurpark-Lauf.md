@@ -1,5 +1,6 @@
 ---
 typ: veranstaltung
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "einmal im Jahr im Sommer *(Tag offen)*"
@@ -21,7 +22,7 @@ Kurpark-Lauf durch den Kurpark und über den Bannasteig zur Quelle
 - Im Sommer spielt jeden Sonntag eine Kapelle im Musikpavillon des Kurparks, und einmal im Jahr läuft die halbe Stadt beim Kurpark-Lauf durch den Park und den Bannasteig hinauf zur Quelle; die Linden blühen, und auf den Wiesen blüht es, bis gemäht wird.
 
 ## Verbunden mit
-- [[Kurpark (Klosterbrunn)]] · [[Harris Oldroyd]] · [[Flynn Stanley]] · [[Jayden Birch]] · [[Robyn Dawes]]
+- [[Kurpark (Klosterbrunn)]] · [[Harris Oldroyd]] · [[Flynn Stanley]] · [[Jayden Birch]] · [[Robyn Dawes]] · [[Jory Douglas]]
 
 ## Fundstellen
 - [[Terminregister]]

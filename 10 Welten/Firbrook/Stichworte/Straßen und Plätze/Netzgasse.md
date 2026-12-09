@@ -1,5 +1,6 @@
 ---
 typ: straße
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Fischerwiek]]"]
@@ -18,7 +19,7 @@ die alte Gasse durch die Altwiek vom Steinarplatz nach Westen, zwischen den Netz
 - Name nach: den Netzen der Fischer, die hier zum Trocknen hingen
 
 ## Verbunden mit
-- [[Fischerwiek]]
+- [[Fischerwiek]] · [[Steinarplatz]]
 
 ## Fundstellen
 - [[Viertelband_West]]

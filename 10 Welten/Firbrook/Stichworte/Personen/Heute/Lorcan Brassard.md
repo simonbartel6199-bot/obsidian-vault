@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01330
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01330"]
@@ -26,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spricht mit den Wirten über die Karte, bevor er sät
 
 ## Verbunden mit
-- [[Unterstadt]]
+- [[Unterstadt]] · [[Weihnachtsmarkt der Stadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

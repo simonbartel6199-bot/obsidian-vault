@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00532
 welt: "[[Firbrook]]"
 aliases: ["Beigeordneter Iwan Lowther", "FB-P-00532"]
@@ -26,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bauingenieur, der lieber auf der Baustelle steht als im Ausschuss; streitet seit Jahren mit dem Denkmalschutz über Fenster
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook]]
+- [[Stadtverwaltung Firbrook]] · [[Nationalpark]]
 
 ## Fundstellen
 - [[Organisationsband_Stadtverwaltung#Gliederung]]

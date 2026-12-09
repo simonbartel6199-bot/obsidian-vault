@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["erstes Sonnenfeuer"]
 zeit: "539"
@@ -20,7 +21,7 @@ Das Sonnenfeuer: Litumara lässt auf dem Burghügel ein Feuer entzünden, das dr
 - Seitdem brennt in der längsten Nacht des Jahres ein Feuer auf dem Burghügel, das Sonnenfeuer.
 
 ## Verbunden mit
-- Epoche: [[Brüder, Blüte und die dunklen Jahre (Epoche)]]
+- Epoche: [[Brüder, Blüte und die dunklen Jahre (Epoche)]] · [[Sonnenfeuer]]
 - Personen: [[Cassicos]] · [[Fürstin Litumara]]
 
 ## Fundstellen
