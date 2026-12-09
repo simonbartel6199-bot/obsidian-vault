@@ -675,17 +675,25 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 *vier Höfe an den Fluren vor der Stadt, je mit Wohnhaus, Scheune und Stall und einem eigenen Feldweg*
 
+**Alison MacPherson (58), Bäuerin** — führt den MacPherson-Hof mit Hochlandrindern, Galloways, Schafen und Ziegen alter Rassen und steht mit Käse und Weidefleisch auf dem Wochenmarkt. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
+
+**Allan Munro (64), Bauer und Müller** — führt den Munro-Hof mit Margaux; baut Roggen, Hafer, Dinkel und Braugerste an, mahlt in der Steinmühle das Mehl für die Bäckereien der Stadt und steht mit Mehl, Haferflocken und Brot auf dem Wochenmarkt.
+
 **Margaux Munro (62), Bäuerin** — hat vor vierzig Jahren aus dem Warmen Land in die Mühle eingeheiratet und führt heute die Bücher und den Hofladen. Singt im Kirchenchor und hört dabei die Mühle nicht mehr, sagt sie.
 
 **Fenella Munro (36), Müllerin** — hat das Müllerhandwerk gelernt und mahlt seit fünf Jahren selbst. Will die alte Wassermühle der Familie am Bach, knapp zwei Kilometer vom Hof, wieder in Gang bringen.
 
 **Lachie Munro (7), Schüler** — Sohn von Fenella; sammelt die Steine, die beim Pflügen hochkommen, und legt sie in einer Reihe an den Feldweg.
 
+**Johanne Boudreau (60), Bäuerin** — Frau von Yves Boudreau und Tochter von Berthe Fréchette; verkauft die alten Kartoffelsorten des Hofs auf dem Wochenmarkt.
+
 **Yves Boudreau (63), Bauer** — fährt den Kartoffelroder und kennt jede der alten Sorten am Geschmack, auch roh. Repariert seine Maschinen selbst und hat noch nie eine weggegeben.
 
 **Gabin Boudreau (29), Landwirt** — Sohn; hat Agrarwirtschaft studiert und bringt die Pflanzkartoffeln jedes Frühjahr selbst in die Kleingärten. Spielt im Winter Eishockey in der zweiten Mannschaft.
 
 **Berthe Fréchette (87), Großmutter** — Mutter von Johanne Boudreau; schält jeden Abend die Kartoffeln für das Essen und sortiert dabei nach Sorte. Hat das Saatgut der ältesten Sorte im Krieg durch einen Winter gerettet und spricht nicht viel darüber.
+
+**Antke Lindberg (49), Bauer** — führt den Christbaumhof und zieht die Bäume aus dem Saatgut der alten Weißtannen am Hof; steht mit Tannenhonig, Bienenwachskerzen und im Advent mit Christbäumen auf dem Wochenmarkt. Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring.
 
 **Clodagh Lindberg (47), Imkerin** — Frau von Antke Lindberg; hält die Bienen und zieht die Kerzen. Sitzt im Imkerverein im Vorstand und streitet dort am liebsten über Königinnen. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
 

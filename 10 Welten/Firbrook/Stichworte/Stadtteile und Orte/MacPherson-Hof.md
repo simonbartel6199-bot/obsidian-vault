@@ -19,8 +19,8 @@ Einzelhof im Südwesten jenseits der Firwater, Weidehof
 - Finlay Grant (40), Metzgerei Grant — dritte Generation, verkauft Weidefleisch vom MacPherson-Hof und räuchert die Wurst in der Kammer im Hof.
 - Grant holt sein Fleisch vom MacPherson-Hof, Hinrichs ihr Mehl vom Munro-Hof.
 - Marga Rine (39), Feinkost am Kai — verkauft Butter vom MacPherson-Hof, Öle, Käse und Eingelegtes in einem Laden im Souterrain.
+- Alison MacPherson (58), Bäuerin — führt den MacPherson-Hof mit Hochlandrindern, Galloways, Schafen und Ziegen alter Rassen und steht mit Käse und Weidefleisch auf dem Wochenmarkt.
 - Der MacPherson-Hof.
-- Der MacPherson-Hof liefert das Weidefleisch an die Metzgereien Grant und Boysen und die Butter an die Feinkost am Kai.
 
 ## Verbunden mit
 - [[Tal]]
@@ -32,6 +32,7 @@ Einzelhof im Südwesten jenseits der Firwater, Weidehof
   - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
   - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]
   - [[Buch_der_Menschen_Firbrook#Im Kanalviertel]]
+  - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Höfe]]
 - [[Themenband_Infrastruktur]]

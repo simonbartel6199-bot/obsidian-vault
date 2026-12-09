@@ -14,14 +14,16 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-60 Jahre · Alte Kartoffelsorten · Wochenmarkt · Neustadt
+60 Jahre · Alte Kartoffelsorten · Bäuerin · Wochenmarkt · Neustadt
 
 ## Stichworte
 - Boudreau-Hof
+- Frau von Yves Boudreau und Tochter von Berthe Fréchette; verkauft die alten Kartoffelsorten des Hofs auf dem Wochenmarkt
 
 ## Verbunden mit
 - [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]
+- [[Buch_der_Menschen_Firbrook#Einzelhöfe]]
 - [[Viertelband_Altstadt#13 · Menschen]]

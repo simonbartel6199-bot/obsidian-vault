@@ -14,14 +14,17 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Tannenhonig, Bienenwachskerzen, im Advent Christbäume · Wochenmarkt · Neustadt
+49 Jahre · Tannenhonig, Bienenwachskerzen, im Advent Christbäume · Bauer · Wochenmarkt · Neustadt
 
 ## Stichworte
 - Lindberg-Hof
+- führt den Christbaumhof und zieht die Bäume aus dem Saatgut der alten Weißtannen am Hof; steht mit Tannenhonig, Bienenwachskerzen und im Advent mit Christbäumen auf dem Wochenmarkt
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring
 
 ## Verbunden mit
 - [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]
+- [[Buch_der_Menschen_Firbrook#Einzelhöfe]]
 - [[Viertelband_Altstadt#13 · Menschen]]

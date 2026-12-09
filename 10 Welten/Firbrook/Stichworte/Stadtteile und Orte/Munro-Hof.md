@@ -18,6 +18,7 @@ Einzelhof im Nordnordosten, Getreidehof mit Steinmühle
 - Mehl, Haferflocken und Brot · Allan Munro (64)
 - Imke Hinrichs (47), Bäckerei Hinrichs — backt gleich innen am Untertor mit Mehl vom Munro-Hof.
 - Grant holt sein Fleisch vom MacPherson-Hof, Hinrichs ihr Mehl vom Munro-Hof.
+- Allan Munro (64), Bauer und Müller — führt den Munro-Hof mit Margaux; baut Roggen, Hafer, Dinkel und Braugerste an, mahlt in der Steinmühle das Mehl für die Bäckereien der Stadt und steht mit Mehl, Haferflocken und Brot auf dem Wochenmarkt.
 - Getreide baut nur der Munro-Hof an, Kartoffeln der Boudreau-Hof, Christbäume der Lindberg-Hof.
 - Die Mühle des Munro-Hofs mahlt das Mehl für die Bäckereien der Stadt, und die Braugerste geht an das Brauhaus im Kloster und an das Passbier.
 
@@ -30,6 +31,7 @@ Einzelhof im Nordnordosten, Getreidehof mit Steinmühle
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
   - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]
+  - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Höfe]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
