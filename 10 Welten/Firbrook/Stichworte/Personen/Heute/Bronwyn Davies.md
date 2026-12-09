@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00271
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00271"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Weiß, wer im Tal was liest, und sagt es niemandem, außer man fragt freundlich
 
 ## Verbunden mit
-- [[Neustadt]] · [[Melitta Mann]] · [[Philippa Stewart]] · [[Hauptplatz]]
+- [[Neustadt]] · [[Melitta Mann]] · [[Philippa Stewart]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

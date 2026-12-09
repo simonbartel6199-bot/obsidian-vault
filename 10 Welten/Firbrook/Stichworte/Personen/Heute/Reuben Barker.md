@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00791
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00791"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hört bei der Arbeit Musik, aber nur, wenn keine Beerdigung ist
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Felicity Bentley]] · [[Georgina Denton]] · [[Neil Radcliffe]] · [[Toby Haworth]] · [[Ategnatastraße]]
+- [[Klosterbrunn]] · [[Felicity Bentley]] · [[Georgina Denton]] · [[Neil Radcliffe]] · [[Toby Haworth]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01155
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01155"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hält im Advent an jeder Kita der Dörfer eine Stunde Verkehrserziehung mit Rentier-Warnwesten
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Glenhaven]] · [[Neelville]] · [[Vorland]]
+- [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Bezirksdienst]]

@@ -1,6 +1,5 @@
 ---
 typ: schutzgebiet
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Tal]]", "[[Vorland]]", "[[Gebirge]]"]
@@ -19,7 +18,7 @@ Es umfasst ca. 130 km², alles offene Land in Tal und Vorland außerhalb von Nat
 - Bewirtschaftet wird sie weiter, gebaut wird außerhalb der Orte nicht, Hecken, Feldgehölze und Raine bleiben stehen.
 
 ## Verbunden mit
-- [[Tal]] · [[Vorland]] · [[Gebirge]] · [[Nationalpark]]
+- [[Tal]] · [[Vorland]] · [[Gebirge]]
 
 ## Fundstellen
 - [[Natur-und-Klimaband]]

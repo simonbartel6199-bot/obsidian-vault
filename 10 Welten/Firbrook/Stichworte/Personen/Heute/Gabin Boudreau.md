@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01345
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01345"]
@@ -27,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spielt im Winter Eishockey in der zweiten Mannschaft
 
 ## Verbunden mit
-- [[Boudreau-Hof]] · [[Ategnatastraße]]
+- 
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]

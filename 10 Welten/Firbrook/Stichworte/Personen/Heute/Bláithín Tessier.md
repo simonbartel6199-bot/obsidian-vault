@@ -1,0 +1,35 @@
+---
+typ: person
+id: FB-P-01363
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01363"]
+alter: 34
+viertel: []
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Bláithín Tessier
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+34 Jahre · Hirtin auf der Schwarzturmalm · Schwarzturmalm · Hirtin
+
+## Stichworte
+- Pferdewirtin; im Winter bei Roxanne Leduc in Glenhaven
+- Will einmal eigene Noriker züchten
+- Nordwesten, nach der Ruine des Schwarzen Turms, ca. 2.148 m
+- rund 260 Rinder und 20 Jungpferde vom Hof Lambert
+- Pferde und Rinder zusammen
+- ist Pferdewirtin und hütet auf der Schwarzturmalm Rinder und Jungpferde zugleich
+- Reitet die Weide jeden Morgen ab
+- Im Winter arbeitet sie bei Roxanne Leduc in Glenhaven und will einmal eigene Noriker züchten
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Almen]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#Die Menschen]]

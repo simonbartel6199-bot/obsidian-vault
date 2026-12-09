@@ -88,7 +88,7 @@ Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hil
 
 **Roxanne Leduc (44), Pferdezüchterin** — züchtet auf der fünften Ranch Kaltblüter für die Arbeit im Wald und für den Pferdeomnibus in Klosterbrunn. Hat Roy Crabtree seine beiden Pferde verkauft und besucht sie jeden Sommer.
 
-**Kyle Giguère (28), Hirte** — arbeitet auf allen fünf Ranches, wo er gebraucht wird, und zieht im Sommer mit dem Vieh auf die Ostalmen. Wohnt im Sommer in einer Almhütte und im Winter in der Kammer über Leducs Stall.
+**Kyle Giguère (28), Hirte** — arbeitet auf allen fünf Ranches, wo er gebraucht wird, und zieht im Sommer mit dem Vieh auf die Ostalmen. Wohnt im Sommer auf der Ollersalm und im Winter in der Kammer über Leducs Stall.
 
 **Rowan Paradis (12), Schülerin** — Tochter von Mylène Paradis; reitet bei Áine Ó Laoghaire und darf beim Almabtrieb das Leittier führen, seit sie zehn ist.
 
@@ -184,17 +184,17 @@ Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen s
 
 **Ben Zin (47), Tankstelle an der Bundesstraße** — führt die Tankstelle mit Ladesäulen und kleinem Laden östlich des Dorfs; bei ihm gibt es Brot, Zeitung und alles, was die Höfe nicht haben. Den Witz über seinen Namen hört er von jedem Durchreisenden und antwortet mit einem Lächeln: „Diesel ist auch da.“
 
-**Agathe Perrin (23), Käserin auf dem Hof Ek** — hat in der Stadt gelernt und ist für den Käse ins Vorland gezogen. Probiert neue Sorten mit Kräutern von der Burgruine aus, zum Ärger von Gunnar Ek.
+**Agathe Perrin (23), Käserin auf dem Hof Ek** — hat in der Stadt gelernt und ist für den Käse ins Vorland gezogen. Im Sommer Sennerin auf der Nordalm. Probiert neue Sorten mit Kräutern von der Burgruine aus, zum Ärger von Gunnar Ek.
 
 **Estelle Roche (46), Bäuerin** — hält auf dem dritten Hof Schafe und spinnt die Wolle selbst; im Herbst treibt sie die Herde über die Weide an der Burgruine. Liefert die Wolle für die Socken von Marthe Lefebvre.
 
 **Torin Lambert (38), Bauer und Pferdezüchter** — hält auf dem vierten Hof Rinder und schwere Pferde und stellt die Pferde für die Ritterspiele beim Burgfest. Reitet selbst mit, in einer Rüstung, die er bei Eirik Hansen hat ausbessern lassen. Alpmeister der Almgenossenschaft Warmes Land.
 
-**Ivar Brun (31), Bauer** — führt den fünften Hof mit Ziegen und Obstbäumen und arbeitet im Sommer als Hirte auf den Almen. Ist der Einzige im Dorf, der gern nach Glenhaven fährt.
+**Ivar Brun (31), Bauer** — führt den fünften Hof mit Ziegen und Obstbäumen und arbeitet im Sommer als Hirte auf der Gletscheralm. Ist der Einzige im Dorf, der gern nach Glenhaven fährt.
 
 **Armand Roche (74), Altbauer** — Vater von Estelle Roche; hat die Schwarznasen vor vierzig Jahren als Erster im Tal geholt und wurde dafür im Dorf ausgelacht. Zählt die Herde im Herbst noch selbst, auch wenn er dafür zweimal ansetzen muss.
 
-**Margot Roche (19), Auszubildende** — Tochter von Estelle Roche; lernt Tierwirtin, Fachrichtung Schäferei, und geht im Sommer mit Ivar Brun auf die Alm. Will einmal die Herde verdoppeln und hat das ihrem Großvater noch nicht gesagt.
+**Margot Roche (19), Auszubildende** — Tochter von Estelle Roche; lernt Tierwirtin, Fachrichtung Schäferei, und geht im Sommer mit Ivar Brun auf die Gletscheralm. Will einmal die Herde verdoppeln und hat das ihrem Großvater noch nicht gesagt.
 
 **Aideen Lambert (36), Tierärztin** — Frau von Torin Lambert; hat ihre Praxis im Stall und fährt zu allen Höfen im Vorland und auf die Almen. Reitet bei den Ritterspielen nicht mit, flickt aber hinterher die Ritter.
 

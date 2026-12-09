@@ -1,6 +1,5 @@
 ---
 typ: gipfel
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Binnean na Learaig"]
 liegt_in: ["[[Gebirge]]"]
@@ -20,7 +19,7 @@ Gipfel · Osten, ca. 2.793 m
 - Lage: Osten, ca. 2.793 m
 
 ## Verbunden mit
-- [[Gebirge]] · [[Lärchenalm (Gebirge)]]
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -31,3 +30,5 @@ Gipfel · Osten, ca. 2.793 m
   - [[Natur-und-Klimaband#4.1 Zonen und Höhen]]
 - [[Bauwerksbuch_Burg]]
   - [[Bauwerksbuch_Burg#3.18 · Jugendherberge]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]

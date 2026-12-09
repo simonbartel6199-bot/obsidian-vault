@@ -1,6 +1,5 @@
 ---
 typ: wald
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Coille nan Feannag"]
 liegt_in: ["[[Tal]]", "[[Unterstadt]]"]
@@ -22,7 +21,7 @@ Wäldchen; Schlafplatz der Krähen im Winter · Unterstadt, x 14.230 · y 11.090
 - Benannt sind der Stadtwald Mönchsholz, die Wäldchen Haselhag, Krähenholz, Birkenhag, Hofholz, Ellernbusch und Schäfersholz sowie die Erlenau an der Firwater und die Weidenau am Mühlkanal (Ortsnamenregister, Abschnitt 8).
 
 ## Verbunden mit
-- [[Tal]] · [[Unterstadt]] · [[Mönchsholz]] · [[Haselhag]] · [[Birkenhag]] · [[Hofholz]] · [[Ellernbusch]] · [[Schäfersholz]] · [[Erlenau]] · [[Firwater]] · [[Weidenau]] · [[Mühlkanal]]
+- [[Tal]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

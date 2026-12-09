@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01355
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01355"]
@@ -18,13 +17,13 @@ tags: [firbrook, stichwort, person, entwurf]
 19 Jahre · Auszubildende · Höfe · Neelville
 
 ## Stichworte
-- Tochter von Estelle Roche; lernt Tierwirtin, Fachrichtung Schäferei, und geht im Sommer mit Ivar Brun auf die Alm
+- Tochter von Estelle Roche; lernt Tierwirtin, Fachrichtung Schäferei, und geht im Sommer mit Ivar Brun auf die Gletscheralm
 - Will einmal die Herde verdoppeln und hat das ihrem Großvater noch nicht gesagt
 - Tochter von Estelle Roche; lernt Tierwirtin, Fachrichtung Schäferei, und geht im Sommer mit Ivar Brun auf die Alm
 - Will einmal die Herde verdoppeln und hat das ihrem Großvater noch nicht gesagt
 
 ## Verbunden mit
-- [[Neelville]] · [[Estelle Roche]] · [[Ivar Brun]]
+- [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Eaglerock-Alm"]
 liegt_in: ["[[Gebirge]]"]
@@ -24,5 +23,8 @@ Almhütte mit Stall · Westen, unter dem Eaglerock, ca. 2.197 m
 ## Fundstellen
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#6 · Hütten]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Almen]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#6 · Almrecht und die zwei Genossenschaften]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]

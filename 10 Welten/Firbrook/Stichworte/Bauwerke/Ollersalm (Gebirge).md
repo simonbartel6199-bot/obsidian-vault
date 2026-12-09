@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Ollersalm"]
 liegt_in: ["[[Gebirge]]"]
@@ -24,9 +23,12 @@ Almhütte mit Stall; über Ollersgrund · Osten, ca. 1.960 m
 ## Fundstellen
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#6 · Hütten]]
+- [[Buch_der_Menschen_Doerfer]]
+  - [[Buch_der_Menschen_Doerfer#Höfe]]
 - [[Terminregister]]
   - [[Terminregister#Sommer]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#1 · Überblick]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#4 · Glenhaven]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#6 · Almrecht und die zwei Genossenschaften]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]

@@ -1,6 +1,5 @@
 ---
 typ: hof
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Tal]]"]
@@ -23,7 +22,7 @@ Einzelhof im Südsüdwesten, Christbaumhof
 - Ab Ende November wird auf dem Lindberg-Hof geschlagen, und an den Adventswochenenden kommen die Familien zum Selberschlagen.
 
 ## Verbunden mit
-- [[Tal]] · [[Antke Lindberg]] · [[Munro-Hof]] · [[Boudreau-Hof]] · [[Glenhaven]]
+- [[Tal]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

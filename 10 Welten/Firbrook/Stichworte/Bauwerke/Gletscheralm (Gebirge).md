@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Gletscheralm"]
 liegt_in: ["[[Gebirge]]"]
@@ -24,6 +23,9 @@ Almhütte mit Stall · Südwesten, unter dem Glacierhorn, ca. 2.003 m
 ## Fundstellen
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#6 · Hütten]]
+- [[Buch_der_Menschen_Doerfer]]
+  - [[Buch_der_Menschen_Doerfer#Höfe]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#1 · Überblick]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#6 · Almrecht und die zwei Genossenschaften]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]

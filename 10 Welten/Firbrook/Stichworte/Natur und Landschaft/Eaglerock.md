@@ -1,6 +1,5 @@
 ---
 typ: gipfel
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Creag na h-Iolaire"]
 liegt_in: ["[[Gebirge]]"]
@@ -21,7 +20,7 @@ Gipfel · Westen, ca. 2.715 m
 - Lage: Westen, ca. 2.715 m
 
 ## Verbunden mit
-- [[Gebirge]] · [[Eaglerock-Alm (Gebirge)]] · [[Adlerfels-Unterstand (Gebirge)]]
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -31,6 +30,11 @@ Gipfel · Westen, ca. 2.715 m
   - [[Natur-und-Klimaband#4.1 Zonen und Höhen]]
 - [[Bauwerksbuch_Burg]]
   - [[Bauwerksbuch_Burg#3.18 · Jugendherberge]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Almen]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#1 · Überblick]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#6 · Almrecht und die zwei Genossenschaften]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]
+- [[Zahlenregister]]
+  - [[Zahlenregister#8 · Land-, Alm- und Forstwirtschaft]]

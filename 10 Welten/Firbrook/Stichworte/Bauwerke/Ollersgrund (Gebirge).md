@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Ollersgrund", "Stille Halde"]
 liegt_in: "[[Gebirge]]"
@@ -23,7 +22,7 @@ verschütteter Weiler am Osthang, Bergsturz von 1741
 - Ollersgrund / Stille Halde
 
 ## Verbunden mit
-- [[Gebirge]] · [[Die Stille Halde (1741)]] · [[Ollersalm (Gebirge)]]
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]
@@ -39,6 +38,8 @@ verschütteter Weiler am Osthang, Bergsturz von 1741
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#6 · Hütten]]
   - [[Ortsnamenregister#7 · Historische Orte]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#7 · Bergbahnen und Gebirge]]
 - [[Viertelband_Ost]]

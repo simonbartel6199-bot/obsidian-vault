@@ -222,3 +222,38 @@ Die fünf Höfe liegen am Ortsrand auf der besten Weide des Tals, die Matugena u
 **Die Grenzsteine.** Die Steine, die Moritasgos um 700 setzte, stehen im Südosten bei der späteren Galgenalm, unterhalb der Quelle: Dort endet das Weiderecht der Vorländer. Seitdem treibt das Vorland nach Norden und Westen, der Kessel nach Osten. Wer einen Stein versetzt, stand früher vor dem Fürsten, heute vor der Versammlung beider Genossenschaften. Ein Teil der Steine steht noch. Alle sieben Jahre gehen beide Genossenschaften die Grenze gemeinsam ab, jede Seite mit ihrem Alpmeister, und zählen die Steine; danach essen sie zusammen, und jede Seite bringt ihren eigenen Käse.
 
 **Geschichte in Kürze.** Um 700 der Almstreit, in dem Moritasgos sich zwischen die Herden setzt und die Almen teilt. 1053 werden die Aufständischen an den alten Grenzsteinen gehängt; seitdem heißt die Stelle Galgenalm. 1219 die Käsefehde, seitdem richtet auf dem Herbstmarkt eine Jury aus der Stadt. 1891 werden beide Weidegemeinschaften am selben Tag als Genossenschaft eingetragen, weil keine der anderen den Vortritt lassen will.
+
+## 7 · Die acht Almen
+
+Alle acht Hütten sind gleich gebaut (GF ST-48): unten ein Stall aus Kalkbruchstein, oben die Stube im Blockbau aus Lärche, ein Balkon zum Tal, ein Glockentürmchen auf dem First, dazu Brunnen und Kreuz. Gebaut wurden sie 1750 bis 1850 auf älteren Mauern. Sie stehen 150 bis 600 m oberhalb der Ringstraße und mindestens 2,5 km auseinander. Im Sommer gibt es in jeder Hütte Brotzeit und Käse für Wanderer.
+
+**Almgenossenschaft Sommerweiden · Ostalmen**
+
+| Alm | Lage, Höhe | Vieh im Sommer | Wer oben ist | Besonderes |
+|---|---|---|---|---|
+| **Ollersalm** | Osten, über Ollersgrund, ca. 1.960 m | rund 180 Rinder der Ranches | **Kyle Giguère (28)**, Hirte | niedrigste Alm, zuerst bestoßen; in geraden Jahren Almfest |
+| **Edelweißalm** | Nordnordost, unter dem Edelweißkopf, ca. 2.027 m | rund 200 Jungrinder aus Stadt und Glenhaven, 250 Ziegen | **Aoibhinn Larochelle (27)**, Sennerin | einzige Käserei der Ostalmen: Ziegenkäse |
+| **Lärchenalm** | Ostnordost, unter dem Lärchengipfel, ca. 2.168 m | rund 1.200 Schafe | **Karine Ouellet (47)**, Schäferin | Schafalm; die Hunde von Iolo Asselin helfen beim Auf- und Abtrieb |
+
+**Almgenossenschaft Warmes Land · Nord- und Westalmen**
+
+| Alm | Lage, Höhe | Vieh im Sommer | Wer oben ist | Besonderes |
+|---|---|---|---|---|
+| **Nordalm** | Norden, ca. 2.026 m | rund 80 Milchkühe vom Hof Ek und 100 Rinder aus dem Nebenerwerb | **Agathe Perrin (23)**, Sennerin | Sennerei für den Bergkäse vom Hof Ek; in ungeraden Jahren Almfest |
+| **Klosteralm** | Nordnordwest, über den Mauerresten des ersten Klosters, ca. 2.006 m | rund 220 Rinder vom Hof Masson | **Fintan Desrosiers (58)**, Hirte | die Mauerreste liegen mitten in der Weide |
+| **Schwarzturmalm** | Nordwesten, nach der Ruine des Schwarzen Turms, ca. 2.148 m | rund 260 Rinder und 20 Jungpferde vom Hof Lambert | **Bláithín Tessier (34)**, Hirtin | Pferde und Rinder zusammen |
+| **Eaglerock-Alm** | Westen, unter dem Eaglerock, ca. 2.197 m | rund 60 Jungrinder vom Hof Ek | **Yannick Bouffard (45)**, Hirte | höchste Alm; wird zuletzt bestoßen und zuerst geräumt |
+| **Gletscheralm** | Südwesten, unter dem Glacierhorn, ca. 2.003 m | rund 200 Schafe vom Hof Roche, 150 Ziegen vom Hof Brun | **Ivar Brun (31)**, Hirte, mit **Margot Roche (19)** | Ziegenkäse von Ivar; Margot lernt hier die Schäferei |
+
+**Der Sommer oben.** Der Almsommer dauert von Mitte Juni bis Mitte September, gut 90 Tage. Wer oben ist, wohnt in der Stube über dem Stall. Gemolken wird morgens und abends, gekäst wird in der Milchkammer. Einmal die Woche fährt ein Hof mit dem Geländewagen über die Ringstraße hinauf, bringt Lebensmittel und nimmt den Käse mit hinunter. Bei Gewitter kommt das Vieh in den Stall, bei Neuschnee im August wird es tiefer getrieben. Tierärztin Aideen Lambert fährt im Sommer jede Woche eine Runde über die Vorlandalmen.
+
+#### Die Menschen
+
+**Aoibhinn Larochelle (27), Sennerin** — hat in einer Bergkäserei gelernt und verbringt ihren sechsten Sommer auf der Edelweißalm. Im Winter arbeitet sie in der Molkerei der Höfe. Spielt abends auf dem Balkon Geige, und die Ziegen kommen näher.
+
+**Fintan Desrosiers (58), Hirte** — ist seit dreißig Sommern auf der Klosteralm und kennt jeden Stein der alten Klostermauern. Im Winter ist er Skilehrer am Hausberg. Hat in der Stube ein Regal mit allem, was er zwischen den Mauern gefunden hat, und gibt nichts davon her.
+
+**Bláithín Tessier (34), Hirtin** — ist Pferdewirtin und hütet auf der Schwarzturmalm Rinder und Jungpferde zugleich. Reitet die Weide jeden Morgen ab. Im Winter arbeitet sie bei Roxanne Leduc in Glenhaven und will einmal eigene Noriker züchten.
+
+**Yannick Bouffard (45), Hirte** — Bergführer, der im Sommer die höchste Alm übernimmt, weil dort oben, wie er sagt, niemand fragt. Führt sonntags Gäste von der Eaglerock-Alm zum Gipfel.
+

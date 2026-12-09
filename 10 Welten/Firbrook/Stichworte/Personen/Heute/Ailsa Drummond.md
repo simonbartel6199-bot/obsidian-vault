@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00198
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00198"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Enkelin eines Bergmanns; nie verletzt
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]] · [[Candlewick]]
+- [[Firbrook Athletic 1900]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Kader der Saison]]

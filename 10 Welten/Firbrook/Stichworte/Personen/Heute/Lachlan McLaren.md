@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00604
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00604"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat noch nie gewonnen und spricht mit den Kürbissen inzwischen auch auf Gälisch
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Finola MacLean]] · [[Peter Silie]] · [[Wohngebiet am Rand (Gartenfeld)]]
+- [[Gartenfeld]] · [[Finola MacLean]] · [[Peter Silie]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

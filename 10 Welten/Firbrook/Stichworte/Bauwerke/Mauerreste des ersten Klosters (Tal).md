@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Mauerreste des ersten Klosters", "erstes Kloster"]
 liegt_in: "[[Tal]]"
@@ -20,7 +19,7 @@ Reste des Klosters am Hang, nach der Lawine von 1094 aufgegeben
 - Mauerreste des ersten Klosters
 
 ## Verbunden mit
-- [[Tal]] · [[Klosteralm (Gebirge)]]
+- [[Tal]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]
@@ -30,6 +29,8 @@ Reste des Klosters am Hang, nach der Lawine von 1094 aufgegeben
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#6 · Hütten]]
   - [[Ortsnamenregister#7 · Historische Orte]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#Um 990 · Das Kloster am Hang]]
   - [[Viertelband_Nordwest#Nach Westen und Norden: das Außengebiet und die Quelle]]

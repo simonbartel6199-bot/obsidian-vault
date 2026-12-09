@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "Allerseelen, 2. November, abends"
@@ -27,7 +26,7 @@ Lichter an den Pestgräbern von 1566
 - An Allerseelen gehen Familien aus der Unterstadt an die Pestgräber an der Feldkirche.
 
 ## Verbunden mit
-- [[Die zweite Pest (1566)]] · [[Kirchacker]] · [[Sinéad Farrell]] · [[Ilka Vaughan]] · [[Jeff Trainer]] · [[Tabea Reinhardt]] · [[Neelville]] · [[Laurie Atkinson]] · [[Unterstadt]]
+- [[Die zweite Pest (1566)]] · [[Kirchacker]] · [[Sinéad Farrell]] · [[Ilka Vaughan]]
 
 ## Fundstellen
 - [[Terminregister]]

@@ -1,13 +1,12 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00571
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00571"]
 alter: 47
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Karine Ouellet
@@ -15,15 +14,19 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-47 Jahre · Schäferin · Holzhäuser und Höfe · Kirchacker
+47 Jahre · Schäferin · Lärchenalm · Holzhäuser und Höfe · Kirchacker
 
 ## Stichworte
-- zieht mit der Herde von Gaël Dumont über die Weiden am Rand und hilft bei den Höfen beim Scheren
+- zieht mit der Herde von Gaël Dumont über die Weiden am Rand, im Sommer mit den Schafen auf der Lärchenalm, und hilft bei den Höfen beim Scheren
 - Spinnt im Winter die Wolle selbst
+- Ostnordost, unter dem Lärchengipfel, ca. 2.168 m
+- rund 1.200 Schafe
+- Schafalm; die Hunde von Iolo Asselin helfen beim Auf- und Abtrieb
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Delyth Robertson]] · [[Gaël Dumont]]
+- [[Kirchacker]] · [[Delyth Robertson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]
 - [[Viertelband_Ost#13 · Menschen]]

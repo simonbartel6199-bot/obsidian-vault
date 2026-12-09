@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00664
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00664"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bringt ihrem Nachbarn Ruprecht Gebhardt jeden Sonntag ein Stück Kuchen
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Andréanne Pelletier]] · [[Ilka Vaughan]] · [[Marion Bonnet]] · [[Ruprecht Gebhardt]]
+- [[Kirchacker]] · [[Andréanne Pelletier]] · [[Ilka Vaughan]] · [[Marion Bonnet]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]

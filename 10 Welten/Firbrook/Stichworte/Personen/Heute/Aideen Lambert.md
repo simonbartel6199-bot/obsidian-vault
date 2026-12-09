@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01356
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01356"]
@@ -24,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Reitet bei den Ritterspielen nicht mit, flickt aber hinterher die Ritter
 
 ## Verbunden mit
-- [[Neelville]] · [[Torin Lambert]] · [[Vorland]]
+- [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

@@ -224,3 +224,5 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Nord- und Westalmen (Warmes Land) im Sommer: Rinder / Schafe / Ziegen | rund 720 / 200 / 150 | Tiere | TB LAF 5 |
 | Almgenossenschaften Sommerweiden / Warmes Land: Mitglieder; Kuhrechte | 19 / 9; rund 560 / 680 | Höfe; Kuhrechte | TB LAF 6 |
 | Alpgeld je Kuhrecht | rund 60 | € | TB LAF 6 |
+| Vieh je Alm: Ollers / Edelweiß / Lärchen / Nord / Kloster / Schwarzturm / Eaglerock / Gletscher | 180 R / 200 R, 250 Z / 1.200 S / 180 R / 220 R / 260 R, 20 P / 60 R / 200 S, 150 Z | Tiere | TB LAF 7 |
+| Almsommer | Mitte Juni bis Mitte September, gut 90 | Tage | TB LAF 7 |

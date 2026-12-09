@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Nordalm"]
 liegt_in: ["[[Gebirge]]"]
@@ -24,6 +23,8 @@ Almhütte mit Stall · Norden, ca. 2.026 m
 ## Fundstellen
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#6 · Hütten]]
+- [[Buch_der_Menschen_Doerfer]]
+  - [[Buch_der_Menschen_Doerfer#Höfe]]
 - [[Organisationsband_Bergbahnen]]
   - [[Organisationsband_Bergbahnen#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Bergbahnen#Die Lifte (1949–1983)]]
@@ -35,6 +36,7 @@ Almhütte mit Stall · Norden, ca. 2.026 m
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#5 · Neelville]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#6 · Almrecht und die zwei Genossenschaften]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#7 · Bergbahnen und Gebirge]]
 - [[Themenband_Vereine_und_Sport]]

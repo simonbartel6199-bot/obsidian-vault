@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00337
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00337"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - kennt die Bestzeit jedes Jahrgangs auf der 400-m-Bahn
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Craig Cunningham]] · [[Ulfsring]]
+- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Craig Cunningham]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]

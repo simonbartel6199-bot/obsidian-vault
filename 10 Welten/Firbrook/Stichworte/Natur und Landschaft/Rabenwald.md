@@ -1,6 +1,5 @@
 ---
 typ: wald
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Coille an Fhithich"]
 liegt_in: ["[[Gebirge]]"]
@@ -22,7 +21,7 @@ Bergwald unter dem Ravenpeak; Versteck Hrafns, des Raben · Gebirge, Nordwesthan
 - Nach den Hängen heißt er Sonnenwald, Schattenwald, Lärchenwald, Rabenwald, Sturmwald, Ulfsholz und Mönchswald am Pilgrims Pass (Ortsnamenregister, Abschnitt 8).
 
 ## Verbunden mit
-- [[Gebirge]] · [[Ravenpeak]] · [[Sonnenwald]] · [[Schattenwald]] · [[Lärchenwald]] · [[Sturmwald]] · [[Ulfsholz]] · [[Mönchswald am Pilgrims Pass]]
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

@@ -1,6 +1,5 @@
 ---
 typ: epoche
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Die Quelle, der Weg und der Zoll"]
 kapitel: 4

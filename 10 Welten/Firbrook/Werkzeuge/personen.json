@@ -438,7 +438,7 @@
   "name": "Kyle Giguère",
   "alter": 28,
   "rolle": "Hirte",
-  "text": "arbeitet auf allen fünf Ranches, wo er gebraucht wird, und zieht im Sommer mit dem Vieh auf die Ostalmen. Wohnt im Sommer in einer Almhütte und im Winter in der Kammer über Leducs Stall.",
+  "text": "arbeitet auf allen fünf Ranches, wo er gebraucht wird, und zieht im Sommer mit dem Vieh auf die Ostalmen. Wohnt im Sommer auf der Ollersalm und im Winter in der Kammer über Leducs Stall.",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Höfe",
   "kopf": [
@@ -918,7 +918,7 @@
   "name": "Agathe Perrin",
   "alter": 23,
   "rolle": "Käserin auf dem Hof Ek",
-  "text": "hat in der Stadt gelernt und ist für den Käse ins Vorland gezogen. Probiert neue Sorten mit Kräutern von der Burgruine aus, zum Ärger von Gunnar Ek.",
+  "text": "hat in der Stadt gelernt und ist für den Käse ins Vorland gezogen. Im Sommer Sennerin auf der Nordalm. Probiert neue Sorten mit Kräutern von der Burgruine aus, zum Ärger von Gunnar Ek.",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Höfe",
   "kopf": [
@@ -963,7 +963,7 @@
   "name": "Ivar Brun",
   "alter": 31,
   "rolle": "Bauer",
-  "text": "führt den fünften Hof mit Ziegen und Obstbäumen und arbeitet im Sommer als Hirte auf den Almen. Ist der Einzige im Dorf, der gern nach Glenhaven fährt.",
+  "text": "führt den fünften Hof mit Ziegen und Obstbäumen und arbeitet im Sommer als Hirte auf der Gletscheralm. Ist der Einzige im Dorf, der gern nach Glenhaven fährt.",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Höfe",
   "kopf": [
@@ -993,7 +993,7 @@
   "name": "Margot Roche",
   "alter": 19,
   "rolle": "Auszubildende",
-  "text": "Tochter von Estelle Roche; lernt Tierwirtin, Fachrichtung Schäferei, und geht im Sommer mit Ivar Brun auf die Alm. Will einmal die Herde verdoppeln und hat das ihrem Großvater noch nicht gesagt.",
+  "text": "Tochter von Estelle Roche; lernt Tierwirtin, Fachrichtung Schäferei, und geht im Sommer mit Ivar Brun auf die Gletscheralm. Will einmal die Herde verdoppeln und hat das ihrem Großvater noch nicht gesagt.",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Höfe",
   "kopf": [
@@ -4949,6 +4949,66 @@
   "art": "prosa"
  },
  {
+  "name": "Aoibhinn Larochelle",
+  "alter": 27,
+  "rolle": "Sennerin auf der Edelweißalm",
+  "text": "macht oben den Ziegenkäse; im Winter in der Molkerei der Höfe. Spielt abends auf dem Balkon Geige.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Almen",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Außengebiete",
+   "Almen"
+  ],
+  "zeile": 700,
+  "art": "prosa"
+ },
+ {
+  "name": "Fintan Desrosiers",
+  "alter": 58,
+  "rolle": "Hirte auf der Klosteralm",
+  "text": "seit dreißig Sommern oben; im Winter Skilehrer am Hausberg. Sammelt, was er zwischen den alten Klostermauern findet.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Almen",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Außengebiete",
+   "Almen"
+  ],
+  "zeile": 702,
+  "art": "prosa"
+ },
+ {
+  "name": "Bláithín Tessier",
+  "alter": 34,
+  "rolle": "Hirtin auf der Schwarzturmalm",
+  "text": "Pferdewirtin; im Winter bei Roxanne Leduc in Glenhaven. Will einmal eigene Noriker züchten.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Almen",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Außengebiete",
+   "Almen"
+  ],
+  "zeile": 704,
+  "art": "prosa"
+ },
+ {
+  "name": "Yannick Bouffard",
+  "alter": 45,
+  "rolle": "Hirte auf der Eaglerock-Alm",
+  "text": "Bergführer; führt sonntags Gäste von der Alm zum Gipfel.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Almen",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Außengebiete",
+   "Almen"
+  ],
+  "zeile": 706,
+  "art": "prosa"
+ },
+ {
   "name": "Rosemary Lennox",
   "alter": 64,
   "rolle": "Köchin der Klosterstube",
@@ -4960,7 +5020,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 706,
+  "zeile": 718,
   "art": "prosa"
  },
  {
@@ -4975,7 +5035,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 708,
+  "zeile": 720,
   "art": "prosa"
  },
  {
@@ -4990,7 +5050,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 710,
+  "zeile": 722,
   "art": "prosa"
  },
  {
@@ -5005,7 +5065,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 712,
+  "zeile": 724,
   "art": "prosa"
  },
  {
@@ -5020,7 +5080,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 714,
+  "zeile": 726,
   "art": "prosa"
  },
  {
@@ -5035,7 +5095,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 716,
+  "zeile": 728,
   "art": "prosa"
  },
  {
@@ -5050,7 +5110,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 718,
+  "zeile": 730,
   "art": "prosa"
  },
  {
@@ -5065,7 +5125,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 720,
+  "zeile": 732,
   "art": "prosa"
  },
  {
@@ -5080,7 +5140,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 722,
+  "zeile": 734,
   "art": "prosa"
  },
  {
@@ -5095,7 +5155,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 724,
+  "zeile": 736,
   "art": "prosa"
  },
  {
@@ -5110,7 +5170,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 736,
+  "zeile": 748,
   "art": "prosa"
  },
  {
@@ -5125,7 +5185,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 738,
+  "zeile": 750,
   "art": "prosa"
  },
  {
@@ -5140,7 +5200,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 740,
+  "zeile": 752,
   "art": "prosa"
  },
  {
@@ -5155,7 +5215,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 742,
+  "zeile": 754,
   "art": "prosa"
  },
  {
@@ -5170,7 +5230,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 744,
+  "zeile": 756,
   "art": "prosa"
  },
  {
@@ -5185,7 +5245,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 746,
+  "zeile": 758,
   "art": "prosa"
  },
  {
@@ -5200,7 +5260,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 748,
+  "zeile": 760,
   "art": "prosa"
  },
  {
@@ -5215,7 +5275,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 750,
+  "zeile": 762,
   "art": "prosa"
  },
  {
@@ -5230,7 +5290,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 752,
+  "zeile": 764,
   "art": "prosa"
  },
  {
@@ -5245,7 +5305,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 754,
+  "zeile": 766,
   "art": "prosa"
  },
  {
@@ -5260,7 +5320,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 766,
+  "zeile": 778,
   "art": "prosa"
  },
  {
@@ -5275,7 +5335,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 768,
+  "zeile": 780,
   "art": "prosa"
  },
  {
@@ -5290,7 +5350,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 770,
+  "zeile": 782,
   "art": "prosa"
  },
  {
@@ -5305,7 +5365,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 772,
+  "zeile": 784,
   "art": "prosa"
  },
  {
@@ -5320,7 +5380,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 774,
+  "zeile": 786,
   "art": "prosa"
  },
  {
@@ -5335,7 +5395,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 776,
+  "zeile": 788,
   "art": "prosa"
  },
  {
@@ -5350,7 +5410,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 778,
+  "zeile": 790,
   "art": "prosa"
  },
  {
@@ -5365,7 +5425,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 780,
+  "zeile": 792,
   "art": "prosa"
  },
  {
@@ -5380,7 +5440,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 782,
+  "zeile": 794,
   "art": "prosa"
  },
  {
@@ -5395,7 +5455,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 784,
+  "zeile": 796,
   "art": "prosa"
  },
  {
@@ -5410,7 +5470,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 796,
+  "zeile": 808,
   "art": "prosa"
  },
  {
@@ -5425,7 +5485,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 798,
+  "zeile": 810,
   "art": "prosa"
  },
  {
@@ -5440,7 +5500,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 800,
+  "zeile": 812,
   "art": "prosa"
  },
  {
@@ -5455,7 +5515,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 802,
+  "zeile": 814,
   "art": "prosa"
  },
  {
@@ -5470,7 +5530,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 804,
+  "zeile": 816,
   "art": "prosa"
  },
  {
@@ -5485,7 +5545,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 806,
+  "zeile": 818,
   "art": "prosa"
  },
  {
@@ -5500,7 +5560,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 808,
+  "zeile": 820,
   "art": "prosa"
  },
  {
@@ -5515,7 +5575,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 810,
+  "zeile": 822,
   "art": "prosa"
  },
  {
@@ -5530,7 +5590,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 812,
+  "zeile": 824,
   "art": "prosa"
  },
  {
@@ -5545,7 +5605,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 814,
+  "zeile": 826,
   "art": "prosa"
  },
  {
@@ -5560,7 +5620,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 816,
+  "zeile": 828,
   "art": "prosa"
  },
  {
@@ -5575,7 +5635,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 828,
+  "zeile": 840,
   "art": "prosa"
  },
  {
@@ -5590,7 +5650,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 830,
+  "zeile": 842,
   "art": "prosa"
  },
  {
@@ -5605,7 +5665,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 832,
+  "zeile": 844,
   "art": "prosa"
  },
  {
@@ -5620,7 +5680,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 834,
+  "zeile": 846,
   "art": "prosa"
  },
  {
@@ -5635,7 +5695,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 836,
+  "zeile": 848,
   "art": "prosa"
  },
  {
@@ -5650,7 +5710,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 838,
+  "zeile": 850,
   "art": "prosa"
  },
  {
@@ -5665,7 +5725,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 840,
+  "zeile": 852,
   "art": "prosa"
  },
  {
@@ -5680,7 +5740,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 842,
+  "zeile": 854,
   "art": "prosa"
  },
  {
@@ -5695,7 +5755,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 844,
+  "zeile": 856,
   "art": "prosa"
  },
  {
@@ -5710,7 +5770,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 846,
+  "zeile": 858,
   "art": "prosa"
  },
  {
@@ -5725,7 +5785,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 866,
+  "zeile": 878,
   "art": "prosa"
  },
  {
@@ -5740,7 +5800,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 868,
+  "zeile": 880,
   "art": "prosa"
  },
  {
@@ -5755,7 +5815,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 870,
+  "zeile": 882,
   "art": "prosa"
  },
  {
@@ -5770,7 +5830,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 872,
+  "zeile": 884,
   "art": "prosa"
  },
  {
@@ -5785,7 +5845,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 874,
+  "zeile": 886,
   "art": "prosa"
  },
  {
@@ -5800,7 +5860,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 876,
+  "zeile": 888,
   "art": "prosa"
  },
  {
@@ -5815,7 +5875,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 878,
+  "zeile": 890,
   "art": "prosa"
  },
  {
@@ -5830,7 +5890,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 880,
+  "zeile": 892,
   "art": "prosa",
   "titel": "Pfarrer"
  },
@@ -5846,7 +5906,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 882,
+  "zeile": 894,
   "art": "prosa"
  },
  {
@@ -5861,7 +5921,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 884,
+  "zeile": 896,
   "art": "prosa"
  },
  {
@@ -5876,7 +5936,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 896,
+  "zeile": 908,
   "art": "prosa"
  },
  {
@@ -5891,7 +5951,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 898,
+  "zeile": 910,
   "art": "prosa"
  },
  {
@@ -5906,7 +5966,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 900,
+  "zeile": 912,
   "art": "prosa"
  },
  {
@@ -5921,7 +5981,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 902,
+  "zeile": 914,
   "art": "prosa"
  },
  {
@@ -5936,7 +5996,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 904,
+  "zeile": 916,
   "art": "prosa"
  },
  {
@@ -5951,7 +6011,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 906,
+  "zeile": 918,
   "art": "prosa"
  },
  {
@@ -5966,7 +6026,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 908,
+  "zeile": 920,
   "art": "prosa"
  },
  {
@@ -5981,7 +6041,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 910,
+  "zeile": 922,
   "art": "prosa"
  },
  {
@@ -5996,7 +6056,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 912,
+  "zeile": 924,
   "art": "prosa"
  },
  {
@@ -6011,7 +6071,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 914,
+  "zeile": 926,
   "art": "prosa"
  },
  {
@@ -6026,7 +6086,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 926,
+  "zeile": 938,
   "art": "prosa"
  },
  {
@@ -6041,7 +6101,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 928,
+  "zeile": 940,
   "art": "prosa"
  },
  {
@@ -6056,7 +6116,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 930,
+  "zeile": 942,
   "art": "prosa"
  },
  {
@@ -6071,7 +6131,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 932,
+  "zeile": 944,
   "art": "prosa"
  },
  {
@@ -6086,7 +6146,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 934,
+  "zeile": 946,
   "art": "prosa"
  },
  {
@@ -6101,7 +6161,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 936,
+  "zeile": 948,
   "art": "prosa"
  },
  {
@@ -6116,7 +6176,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 938,
+  "zeile": 950,
   "art": "prosa"
  },
  {
@@ -6131,7 +6191,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 940,
+  "zeile": 952,
   "art": "prosa"
  },
  {
@@ -6146,7 +6206,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 942,
+  "zeile": 954,
   "art": "prosa"
  },
  {
@@ -6161,7 +6221,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 944,
+  "zeile": 956,
   "art": "prosa"
  },
  {
@@ -6176,7 +6236,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 956,
+  "zeile": 968,
   "art": "prosa"
  },
  {
@@ -6191,7 +6251,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 958,
+  "zeile": 970,
   "art": "prosa"
  },
  {
@@ -6206,7 +6266,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 960,
+  "zeile": 972,
   "art": "prosa"
  },
  {
@@ -6221,7 +6281,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 962,
+  "zeile": 974,
   "art": "prosa"
  },
  {
@@ -6236,7 +6296,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 964,
+  "zeile": 976,
   "art": "prosa"
  },
  {
@@ -6251,7 +6311,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 966,
+  "zeile": 978,
   "art": "prosa"
  },
  {
@@ -6266,7 +6326,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 968,
+  "zeile": 980,
   "art": "prosa"
  },
  {
@@ -6281,7 +6341,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 970,
+  "zeile": 982,
   "art": "prosa"
  },
  {
@@ -6296,7 +6356,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 972,
+  "zeile": 984,
   "art": "prosa"
  },
  {
@@ -6311,7 +6371,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 974,
+  "zeile": 986,
   "art": "prosa"
  },
  {
@@ -6326,7 +6386,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 976,
+  "zeile": 988,
   "art": "prosa"
  },
  {
@@ -6341,7 +6401,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 978,
+  "zeile": 990,
   "art": "prosa"
  },
  {
@@ -6356,7 +6416,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 980,
+  "zeile": 992,
   "art": "prosa"
  },
  {
@@ -6371,7 +6431,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 982,
+  "zeile": 994,
   "art": "prosa"
  },
  {
@@ -6386,7 +6446,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 984,
+  "zeile": 996,
   "art": "prosa"
  },
  {
@@ -6401,7 +6461,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 986,
+  "zeile": 998,
   "art": "prosa"
  },
  {
@@ -6416,7 +6476,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 988,
+  "zeile": 1000,
   "art": "prosa"
  },
  {
@@ -6431,7 +6491,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 990,
+  "zeile": 1002,
   "art": "prosa"
  },
  {
@@ -6446,7 +6506,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 992,
+  "zeile": 1004,
   "art": "prosa"
  },
  {
@@ -6461,7 +6521,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1004,
+  "zeile": 1016,
   "art": "prosa"
  },
  {
@@ -6476,7 +6536,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1006,
+  "zeile": 1018,
   "art": "prosa"
  },
  {
@@ -6491,7 +6551,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1008,
+  "zeile": 1020,
   "art": "prosa"
  },
  {
@@ -6506,7 +6566,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1010,
+  "zeile": 1022,
   "art": "prosa"
  },
  {
@@ -6521,7 +6581,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1012,
+  "zeile": 1024,
   "art": "prosa"
  },
  {
@@ -6536,7 +6596,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1014,
+  "zeile": 1026,
   "art": "prosa"
  },
  {
@@ -6551,7 +6611,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1016,
+  "zeile": 1028,
   "art": "prosa"
  },
  {
@@ -6566,7 +6626,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1018,
+  "zeile": 1030,
   "art": "prosa"
  },
  {
@@ -6581,7 +6641,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1020,
+  "zeile": 1032,
   "art": "prosa"
  },
  {
@@ -6596,7 +6656,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1022,
+  "zeile": 1034,
   "art": "prosa"
  },
  {
@@ -6611,7 +6671,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1034,
+  "zeile": 1046,
   "art": "prosa"
  },
  {
@@ -6626,7 +6686,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1036,
+  "zeile": 1048,
   "art": "prosa"
  },
  {
@@ -6641,7 +6701,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1038,
+  "zeile": 1050,
   "art": "prosa"
  },
  {
@@ -6656,7 +6716,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1040,
+  "zeile": 1052,
   "art": "prosa"
  },
  {
@@ -6671,7 +6731,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1042,
+  "zeile": 1054,
   "art": "prosa"
  },
  {
@@ -6686,7 +6746,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1062,
+  "zeile": 1074,
   "art": "prosa"
  },
  {
@@ -6701,7 +6761,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1064,
+  "zeile": 1076,
   "art": "prosa"
  },
  {
@@ -6716,7 +6776,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1066,
+  "zeile": 1078,
   "art": "prosa"
  },
  {
@@ -6731,7 +6791,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1068,
+  "zeile": 1080,
   "art": "prosa"
  },
  {
@@ -6746,7 +6806,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1070,
+  "zeile": 1082,
   "art": "prosa"
  },
  {
@@ -6761,7 +6821,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1072,
+  "zeile": 1084,
   "art": "prosa"
  },
  {
@@ -6776,7 +6836,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1074,
+  "zeile": 1086,
   "art": "prosa"
  },
  {
@@ -6791,7 +6851,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1076,
+  "zeile": 1088,
   "art": "prosa",
   "titel": "Pfarrerin"
  },
@@ -6807,7 +6867,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1078,
+  "zeile": 1090,
   "art": "prosa"
  },
  {
@@ -6822,7 +6882,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1080,
+  "zeile": 1092,
   "art": "prosa"
  },
  {
@@ -6837,7 +6897,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1090,
+  "zeile": 1102,
   "art": "prosa"
  },
  {
@@ -6852,7 +6912,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1092,
+  "zeile": 1104,
   "art": "prosa"
  },
  {
@@ -6867,7 +6927,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1094,
+  "zeile": 1106,
   "art": "prosa"
  },
  {
@@ -6882,7 +6942,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1096,
+  "zeile": 1108,
   "art": "prosa"
  },
  {
@@ -6897,7 +6957,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1098,
+  "zeile": 1110,
   "art": "prosa"
  },
  {
@@ -6912,7 +6972,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1100,
+  "zeile": 1112,
   "art": "prosa"
  },
  {
@@ -6927,7 +6987,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1102,
+  "zeile": 1114,
   "art": "prosa"
  },
  {
@@ -6942,7 +7002,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1104,
+  "zeile": 1116,
   "art": "prosa"
  },
  {
@@ -6957,7 +7017,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1106,
+  "zeile": 1118,
   "art": "prosa"
  },
  {
@@ -6972,7 +7032,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1108,
+  "zeile": 1120,
   "art": "prosa"
  },
  {
@@ -6987,7 +7047,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1118,
+  "zeile": 1130,
   "art": "prosa"
  },
  {
@@ -7002,7 +7062,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1120,
+  "zeile": 1132,
   "art": "prosa"
  },
  {
@@ -7017,7 +7077,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1122,
+  "zeile": 1134,
   "art": "prosa"
  },
  {
@@ -7032,7 +7092,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1124,
+  "zeile": 1136,
   "art": "prosa"
  },
  {
@@ -7047,7 +7107,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1126,
+  "zeile": 1138,
   "art": "prosa"
  },
  {
@@ -7062,7 +7122,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1128,
+  "zeile": 1140,
   "art": "prosa"
  },
  {
@@ -7077,7 +7137,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1130,
+  "zeile": 1142,
   "art": "prosa"
  },
  {
@@ -7092,7 +7152,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1132,
+  "zeile": 1144,
   "art": "prosa"
  },
  {
@@ -7107,7 +7167,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1134,
+  "zeile": 1146,
   "art": "prosa"
  },
  {
@@ -7122,7 +7182,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1136,
+  "zeile": 1148,
   "art": "prosa"
  },
  {
@@ -7137,7 +7197,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1146,
+  "zeile": 1158,
   "art": "prosa"
  },
  {
@@ -7152,14 +7212,14 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1148,
+  "zeile": 1160,
   "art": "prosa"
  },
  {
   "name": "Karine Ouellet",
   "alter": 47,
   "rolle": "Schäferin",
-  "text": "zieht mit der Herde von Gaël Dumont über die Weiden am Rand und hilft bei den Höfen beim Scheren. Spinnt im Winter die Wolle selbst.",
+  "text": "zieht mit der Herde von Gaël Dumont über die Weiden am Rand, im Sommer mit den Schafen auf der Lärchenalm, und hilft bei den Höfen beim Scheren. Spinnt im Winter die Wolle selbst.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Holzhäuser und Höfe",
   "kopf": [
@@ -7167,7 +7227,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1150,
+  "zeile": 1162,
   "art": "prosa"
  },
  {
@@ -7182,7 +7242,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1152,
+  "zeile": 1164,
   "art": "prosa"
  },
  {
@@ -7197,7 +7257,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1154,
+  "zeile": 1166,
   "art": "prosa"
  },
  {
@@ -7212,7 +7272,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1156,
+  "zeile": 1168,
   "art": "prosa"
  },
  {
@@ -7227,7 +7287,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1158,
+  "zeile": 1170,
   "art": "prosa"
  },
  {
@@ -7242,7 +7302,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1160,
+  "zeile": 1172,
   "art": "prosa"
  },
  {
@@ -7257,7 +7317,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1162,
+  "zeile": 1174,
   "art": "prosa"
  },
  {
@@ -7272,7 +7332,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1164,
+  "zeile": 1176,
   "art": "prosa"
  },
  {
@@ -7287,7 +7347,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1166,
+  "zeile": 1178,
   "art": "prosa"
  },
  {
@@ -7302,7 +7362,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1168,
+  "zeile": 1180,
   "art": "prosa"
  },
  {
@@ -7317,7 +7377,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1170,
+  "zeile": 1182,
   "art": "prosa"
  },
  {
@@ -7332,7 +7392,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1172,
+  "zeile": 1184,
   "art": "prosa"
  },
  {
@@ -7347,7 +7407,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1174,
+  "zeile": 1186,
   "art": "prosa"
  },
  {
@@ -7362,7 +7422,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1176,
+  "zeile": 1188,
   "art": "prosa"
  },
  {
@@ -7377,7 +7437,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1178,
+  "zeile": 1190,
   "art": "prosa"
  },
  {
@@ -7392,7 +7452,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1188,
+  "zeile": 1200,
   "art": "prosa"
  },
  {
@@ -7407,7 +7467,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1190,
+  "zeile": 1202,
   "art": "prosa"
  },
  {
@@ -7422,7 +7482,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1192,
+  "zeile": 1204,
   "art": "prosa"
  },
  {
@@ -7437,7 +7497,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1194,
+  "zeile": 1206,
   "art": "prosa"
  },
  {
@@ -7452,7 +7512,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1196,
+  "zeile": 1208,
   "art": "prosa"
  },
  {
@@ -7467,7 +7527,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1198,
+  "zeile": 1210,
   "art": "prosa"
  },
  {
@@ -7482,7 +7542,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1200,
+  "zeile": 1212,
   "art": "prosa"
  },
  {
@@ -7497,7 +7557,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1202,
+  "zeile": 1214,
   "art": "prosa"
  },
  {
@@ -7512,7 +7572,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1204,
+  "zeile": 1216,
   "art": "prosa"
  },
  {
@@ -7527,7 +7587,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1206,
+  "zeile": 1218,
   "art": "prosa"
  },
  {
@@ -7542,7 +7602,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1208,
+  "zeile": 1220,
   "art": "prosa"
  },
  {
@@ -22197,6 +22257,178 @@
    "Die Menschen"
   ],
   "zeile": 202,
+  "art": "prosa"
+ },
+ {
+  "name": "Kyle Giguère",
+  "alter": 28,
+  "rolle": "Ollersalm",
+  "text": "Osten, über Ollersgrund, ca. 1.960 m · rund 180 Rinder der Ranches · niedrigste Alm, zuerst bestoßen; in geraden Jahren Almfest",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "7 · Die acht Almen",
+  "kopf": [
+   "Teil II · Almen",
+   "7 · Die acht Almen"
+  ],
+  "zeile": 234,
+  "art": "zelle"
+ },
+ {
+  "name": "Aoibhinn Larochelle",
+  "alter": 27,
+  "rolle": "Edelweißalm",
+  "text": "Nordnordost, unter dem Edelweißkopf, ca. 2.027 m · rund 200 Jungrinder aus Stadt und Glenhaven, 250 Ziegen · einzige Käserei der Ostalmen: Ziegenkäse",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "7 · Die acht Almen",
+  "kopf": [
+   "Teil II · Almen",
+   "7 · Die acht Almen"
+  ],
+  "zeile": 235,
+  "art": "zelle"
+ },
+ {
+  "name": "Karine Ouellet",
+  "alter": 47,
+  "rolle": "Lärchenalm",
+  "text": "Ostnordost, unter dem Lärchengipfel, ca. 2.168 m · rund 1.200 Schafe · Schafalm; die Hunde von Iolo Asselin helfen beim Auf- und Abtrieb",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "7 · Die acht Almen",
+  "kopf": [
+   "Teil II · Almen",
+   "7 · Die acht Almen"
+  ],
+  "zeile": 236,
+  "art": "zelle"
+ },
+ {
+  "name": "Agathe Perrin",
+  "alter": 23,
+  "rolle": "Nordalm",
+  "text": "Norden, ca. 2.026 m · rund 80 Milchkühe vom Hof Ek und 100 Rinder aus dem Nebenerwerb · Sennerei für den Bergkäse vom Hof Ek; in ungeraden Jahren Almfest",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "7 · Die acht Almen",
+  "kopf": [
+   "Teil II · Almen",
+   "7 · Die acht Almen"
+  ],
+  "zeile": 242,
+  "art": "zelle"
+ },
+ {
+  "name": "Fintan Desrosiers",
+  "alter": 58,
+  "rolle": "Klosteralm",
+  "text": "Nordnordwest, über den Mauerresten des ersten Klosters, ca. 2.006 m · rund 220 Rinder vom Hof Masson · die Mauerreste liegen mitten in der Weide",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "7 · Die acht Almen",
+  "kopf": [
+   "Teil II · Almen",
+   "7 · Die acht Almen"
+  ],
+  "zeile": 243,
+  "art": "zelle"
+ },
+ {
+  "name": "Bláithín Tessier",
+  "alter": 34,
+  "rolle": "Schwarzturmalm",
+  "text": "Nordwesten, nach der Ruine des Schwarzen Turms, ca. 2.148 m · rund 260 Rinder und 20 Jungpferde vom Hof Lambert · Pferde und Rinder zusammen",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "7 · Die acht Almen",
+  "kopf": [
+   "Teil II · Almen",
+   "7 · Die acht Almen"
+  ],
+  "zeile": 244,
+  "art": "zelle"
+ },
+ {
+  "name": "Yannick Bouffard",
+  "alter": 45,
+  "rolle": "Eaglerock-Alm",
+  "text": "Westen, unter dem Eaglerock, ca. 2.197 m · rund 60 Jungrinder vom Hof Ek · höchste Alm; wird zuletzt bestoßen und zuerst geräumt",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "7 · Die acht Almen",
+  "kopf": [
+   "Teil II · Almen",
+   "7 · Die acht Almen"
+  ],
+  "zeile": 245,
+  "art": "zelle"
+ },
+ {
+  "name": "Ivar Brun",
+  "alter": 31,
+  "rolle": "Gletscheralm",
+  "text": "Südwesten, unter dem Glacierhorn, ca. 2.003 m · rund 200 Schafe vom Hof Roche, 150 Ziegen vom Hof Brun · Ziegenkäse von Ivar; Margot lernt hier die Schäferei",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "7 · Die acht Almen",
+  "kopf": [
+   "Teil II · Almen",
+   "7 · Die acht Almen"
+  ],
+  "zeile": 246,
+  "art": "zelle"
+ },
+ {
+  "name": "Aoibhinn Larochelle",
+  "alter": 27,
+  "rolle": "Sennerin",
+  "text": "hat in einer Bergkäserei gelernt und verbringt ihren sechsten Sommer auf der Edelweißalm. Im Winter arbeitet sie in der Molkerei der Höfe. Spielt abends auf dem Balkon Geige, und die Ziegen kommen näher.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil II · Almen",
+   "7 · Die acht Almen",
+   "Die Menschen"
+  ],
+  "zeile": 252,
+  "art": "prosa"
+ },
+ {
+  "name": "Fintan Desrosiers",
+  "alter": 58,
+  "rolle": "Hirte",
+  "text": "ist seit dreißig Sommern auf der Klosteralm und kennt jeden Stein der alten Klostermauern. Im Winter ist er Skilehrer am Hausberg. Hat in der Stube ein Regal mit allem, was er zwischen den Mauern gefunden hat, und gibt nichts davon her.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil II · Almen",
+   "7 · Die acht Almen",
+   "Die Menschen"
+  ],
+  "zeile": 254,
+  "art": "prosa"
+ },
+ {
+  "name": "Bláithín Tessier",
+  "alter": 34,
+  "rolle": "Hirtin",
+  "text": "ist Pferdewirtin und hütet auf der Schwarzturmalm Rinder und Jungpferde zugleich. Reitet die Weide jeden Morgen ab. Im Winter arbeitet sie bei Roxanne Leduc in Glenhaven und will einmal eigene Noriker züchten.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil II · Almen",
+   "7 · Die acht Almen",
+   "Die Menschen"
+  ],
+  "zeile": 256,
+  "art": "prosa"
+ },
+ {
+  "name": "Yannick Bouffard",
+  "alter": 45,
+  "rolle": "Hirte",
+  "text": "Bergführer, der im Sommer die höchste Alm übernimmt, weil dort oben, wie er sagt, niemand fragt. Führt sonntags Gäste von der Eaglerock-Alm zum Gipfel.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil II · Almen",
+   "7 · Die acht Almen",
+   "Die Menschen"
+  ],
+  "zeile": 258,
   "art": "prosa"
  },
  {

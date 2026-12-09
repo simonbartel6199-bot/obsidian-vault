@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00774
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00774"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat den Witz über seinen Namen so oft gehört, dass er ihn auf die Bündel schreibt: „Silies Petersilie“
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Finola MacLean]] · [[Lachlan McLaren]] · [[Wohngebiet am Rand (Gartenfeld)]]
+- [[Gartenfeld]] · [[Finola MacLean]] · [[Lachlan McLaren]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

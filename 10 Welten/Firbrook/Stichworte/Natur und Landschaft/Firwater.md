@@ -1,6 +1,5 @@
 ---
 typ: gewässer
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Uisge a' Ghiuthais"]
 liegt_in: ["[[Tal]]", "[[Vorland]]"]
@@ -29,7 +28,7 @@ Fluss, *die* Firwater, 28 m; nach dem Tal benannt · aus dem Kranichsee durch di
 - Speisung: Blauer Karsee → Whiterush → Kranichsee → Firwater.
 
 ## Verbunden mit
-- [[Tal]] · [[Vorland]] · [[Kranichsee]] · [[Mönchsholz]] · [[Haselhag]] · [[Krähenholz]] · [[Birkenhag]] · [[Hofholz]] · [[Ellernbusch]] · [[Schäfersholz]] · [[Erlenau]] · [[Weidenau]] · [[Mühlkanal]] · [[Neelville]] · [[Blauer Karsee]] · [[Whiterush]] · [[Mittsommer in der Fischerwiek]]
+- [[Tal]] · [[Vorland]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

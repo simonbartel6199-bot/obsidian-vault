@@ -1,13 +1,12 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00195
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00195"]
 alter: 23
 viertel: ["[[Neelville]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Agathe Perrin
@@ -15,15 +14,20 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-23 Jahre · Käserin auf dem Hof Ek · Höfe · Neelville
+23 Jahre · Käserin auf dem Hof Ek · Höfe · Nordalm · Neelville
 
 ## Stichworte
 - hat in der Stadt gelernt und ist für den Käse ins Vorland gezogen
+- Im Sommer Sennerin auf der Nordalm
 - Probiert neue Sorten mit Kräutern von der Burgruine aus, zum Ärger von Gunnar Ek
+- Norden, ca. 2.026 m
+- rund 80 Milchkühe vom Hof Ek und 100 Rinder aus dem Nebenerwerb
+- Sennerei für den Bergkäse vom Hof Ek; in ungeraden Jahren Almfest
 
 ## Verbunden mit
-- [[Neelville]] · [[Vorland]] · [[Gunnar Ek]]
+- [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]
 - [[Ortsband_Neelville#7 · Menschen]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]

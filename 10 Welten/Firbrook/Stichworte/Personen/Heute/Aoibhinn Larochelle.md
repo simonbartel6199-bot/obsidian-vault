@@ -1,0 +1,35 @@
+---
+typ: person
+id: FB-P-01361
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01361"]
+alter: 27
+viertel: []
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Aoibhinn Larochelle
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+27 Jahre · Sennerin auf der Edelweißalm · Edelweißalm · Sennerin
+
+## Stichworte
+- macht oben den Ziegenkäse; im Winter in der Molkerei der Höfe
+- Spielt abends auf dem Balkon Geige
+- Nordnordost, unter dem Edelweißkopf, ca. 2.027 m
+- rund 200 Jungrinder aus Stadt und Glenhaven, 250 Ziegen
+- einzige Käserei der Ostalmen: Ziegenkäse
+- hat in einer Bergkäserei gelernt und verbringt ihren sechsten Sommer auf der Edelweißalm
+- Im Winter arbeitet sie in der Molkerei der Höfe
+- Spielt abends auf dem Balkon Geige, und die Ziegen kommen näher
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Almen]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#Die Menschen]]

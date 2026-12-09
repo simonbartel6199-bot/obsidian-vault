@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1361,
+ "naechste": 1365,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -1951,7 +1951,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Agathe Perrin.md",
    "geburtsjahr": 2003,
    "zeit": null,
-   "rolle": "Käserin auf dem Hof Ek; Höfe",
+   "rolle": "Käserin auf dem Hof Ek; Höfe; Nordalm",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -5262,7 +5262,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ivar Brun.md",
    "geburtsjahr": 1995,
    "zeit": null,
-   "rolle": "Bauer; Höfe",
+   "rolle": "Bauer; Höfe; Gletscheralm",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -5712,7 +5712,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Karine Ouellet.md",
    "geburtsjahr": 1979,
    "zeit": null,
-   "rolle": "Schäferin; Holzhäuser und Höfe",
+   "rolle": "Schäferin; Lärchenalm; Holzhäuser und Höfe",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -6022,7 +6022,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Kyle Giguère.md",
    "geburtsjahr": 1998,
    "zeit": null,
-   "rolle": "Hirte; Höfe",
+   "rolle": "Hirte; Höfe; Ollersalm",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -13619,6 +13619,46 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Der letzte Komtur, Florent, übergibt vorher das Hospiz am Salzpass dem Kloster und die Kranken der Kommende dem Spital d"
+  },
+  {
+   "id": "FB-P-01361",
+   "seit": "2026-12-09",
+   "name": "Aoibhinn Larochelle",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Aoibhinn Larochelle.md",
+   "geburtsjahr": 1999,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Sennerin auf der Edelweißalm; Edelweißalm; Sennerin"
+  },
+  {
+   "id": "FB-P-01362",
+   "seit": "2026-12-09",
+   "name": "Fintan Desrosiers",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Fintan Desrosiers.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Hirte auf der Klosteralm; Klosteralm; Hirte"
+  },
+  {
+   "id": "FB-P-01363",
+   "seit": "2026-12-09",
+   "name": "Bláithín Tessier",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Bláithín Tessier.md",
+   "geburtsjahr": 1992,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Hirtin auf der Schwarzturmalm; Schwarzturmalm; Hirtin"
+  },
+  {
+   "id": "FB-P-01364",
+   "seit": "2026-12-09",
+   "name": "Yannick Bouffard",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Yannick Bouffard.md",
+   "geburtsjahr": 1981,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Hirte auf der Eaglerock-Alm; Eaglerock-Alm; Hirte"
   }
  ],
  "weltjahr": 2026,

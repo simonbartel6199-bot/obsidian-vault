@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-44", "Rennstrecke mit ihren Bauten"]
 liegt_in: "[[Tal]]"
@@ -34,7 +33,7 @@ Eröffnet 1934, Hotel 1937, Tribünen und Eisbahn 1950er, Fahrerlager und Campin
 - Haupttribüne E: Acht Blöcke von ca. 37 m.
 
 ## Verbunden mit
-- [[Tal]] · [[Isabeau Fitz-Néel]] · [[Néel]] · [[Isabeaustraße]] · [[Glenhaven Ring GmbH]] · [[Weihnachtsmarkt im Fahrerlager]] · [[Rennen auf der Rennstrecke]]
+- [[Tal]] · [[Isabeau Fitz-Néel]] · [[Néel]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

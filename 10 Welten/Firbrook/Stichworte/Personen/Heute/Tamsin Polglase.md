@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00884
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00884"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat ihr Werkzeug nach Farben sortiert und weiß sofort, wer sich etwas geliehen hat
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Gewerbe an der Bahn (Gartenfeld)]]
+- [[Gartenfeld]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]

@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Klosteralm"]
 liegt_in: ["[[Gebirge]]"]
@@ -24,8 +23,11 @@ Almhütte mit Stall; über den Mauerresten des ersten Klosters · Nordnordwest, 
 ## Fundstellen
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#6 · Hütten]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Almen]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#6 · Almrecht und die zwei Genossenschaften]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#Um 990 · Das Kloster am Hang]]
   - [[Viertelband_Nordwest#Nach Westen und Norden: das Außengebiet und die Quelle]]

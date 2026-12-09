@@ -1,6 +1,5 @@
 ---
 typ: ereignis
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "1219"
@@ -23,7 +22,7 @@ Die Käsefehde: Beim Käsepreis auf dem Herbstmarkt gewinnt das Vorland; ein Rit
 - Im Winter darauf brennen zwei im Kessel.
 
 ## Verbunden mit
-- Epoche: [[Die Ritterfehden (Epoche)]] · [[Käsepreis]] · [[Vorland]]
+- Epoche: [[Die Ritterfehden (Epoche)]]
 - Personen: [[Commios]] · [[Josce]] · [[Néel]]
 
 ## Fundstellen

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00090
 welt: "[[Firbrook]]"
 aliases: ["Elen", "FB-P-00090"]
@@ -28,7 +27,7 @@ Fürstin Elen regiert für ihren minderjährigen Sohn.
 - Elen von Eporedor (26), Lesesaal der Burg
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Fürst Rhydian]] · [[Fürst Gethin]] · [[Fürst Dewi]] · [[Tudwal]] · [[Elen von Eporedor]]
+- [[Polizeiinspektion]] · [[Fürst Rhydian]] · [[Fürst Gethin]] · [[Fürst Dewi]] · [[Tudwal]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#Grundriss mit Koordinaten]]

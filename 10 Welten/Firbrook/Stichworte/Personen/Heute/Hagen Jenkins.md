@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00479
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00479"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Gibt jedem Lastenrad einen Namen und trägt ihn in ein Buch ein; Kaan Yılmaz fährt „Komet“
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Gewerbe an der Bahn (Gartenfeld)]] · [[Kaan Yılmaz]]
+- [[Gartenfeld]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]

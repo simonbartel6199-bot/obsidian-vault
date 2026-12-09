@@ -1,6 +1,5 @@
 ---
 typ: gipfel
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Adharc na h-Eighe"]
 liegt_in: ["[[Gebirge]]"]
@@ -21,7 +20,7 @@ Gipfel · Südwesten, ca. 2.955 m
 - Lage: Südwesten, ca. 2.955 m
 
 ## Verbunden mit
-- [[Gebirge]] · [[Gletscheralm (Gebirge)]]
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -32,3 +31,5 @@ Gipfel · Südwesten, ca. 2.955 m
   - [[Natur-und-Klimaband#4.1 Zonen und Höhen]]
 - [[Bauwerksbuch_Burg]]
   - [[Bauwerksbuch_Burg#3.18 · Jugendherberge]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]

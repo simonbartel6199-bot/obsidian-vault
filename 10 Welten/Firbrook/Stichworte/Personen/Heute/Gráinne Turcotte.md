@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01339
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01339"]
@@ -26,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - War früher Chemielaborantin im Heizkraftwerk und rechnet jedes Rezept auf das Gramm genau
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Delyth Robertson]] · [[Muirnes Trift]]
+- [[Kirchacker]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00387
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00387"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Liefert die Wolle für die Socken von Marthe Lefebvre
 
 ## Verbunden mit
-- [[Neelville]] · [[Marthe Lefebvre]] · [[Burgfest in Caisteal Nèill]]
+- [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

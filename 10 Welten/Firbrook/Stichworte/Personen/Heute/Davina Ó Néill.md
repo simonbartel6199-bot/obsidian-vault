@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00332
 welt: "[[Firbrook]]"
 aliases: ["Bürgermeisterin Davina Ó Néill", "FB-P-00332"]

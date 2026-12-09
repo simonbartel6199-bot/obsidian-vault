@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00848
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00848"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Arbeitet bei offener Tür, auch im Winter, mit Handschuhen ohne Finger
 
 ## Verbunden mit
-- [[Neustadt]] · [[Sienna Moretti]] · [[Rhiannonplatz]]
+- [[Neustadt]] · [[Sienna Moretti]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]

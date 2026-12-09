@@ -693,6 +693,18 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 **Daire Lindberg (12), Schüler** — will Förster werden und hat jedem Baum auf dem Hof eine Nummer gegeben.
 
+### Almen
+
+*acht Almhütten oberhalb der Ringstraße; wer hier steht, ist im Sommer oben und im Winter im Tal (TB LAF 7)*
+
+**Aoibhinn Larochelle (27), Sennerin auf der Edelweißalm** — macht oben den Ziegenkäse; im Winter in der Molkerei der Höfe. Spielt abends auf dem Balkon Geige.
+
+**Fintan Desrosiers (58), Hirte auf der Klosteralm** — seit dreißig Sommern oben; im Winter Skilehrer am Hausberg. Sammelt, was er zwischen den alten Klostermauern findet.
+
+**Bláithín Tessier (34), Hirtin auf der Schwarzturmalm** — Pferdewirtin; im Winter bei Roxanne Leduc in Glenhaven. Will einmal eigene Noriker züchten.
+
+**Yannick Bouffard (45), Hirte auf der Eaglerock-Alm** — Bergführer; führt sonntags Gäste von der Alm zum Gipfel.
+
 ---
 
 ## Klosterbrunn
@@ -1147,7 +1159,7 @@ Gebhardt hütet die Pläne, Mackenzie die Laternen, Witt die Klappläden, Eckel 
 
 **Tanja Arndt (52), Fahrerin beim Bauhof** — fährt im Winter den Räumer und streut Splitt, nie Salz, und kennt jede Straße im Viertel im Dunkeln. Wohnt in einem gelben Holzhaus am Bjarnasonweg.
 
-**Karine Ouellet (47), Schäferin** — zieht mit der Herde von Gaël Dumont über die Weiden am Rand und hilft bei den Höfen beim Scheren. Spinnt im Winter die Wolle selbst.
+**Karine Ouellet (47), Schäferin** — zieht mit der Herde von Gaël Dumont über die Weiden am Rand, im Sommer mit den Schafen auf der Lärchenalm, und hilft bei den Höfen beim Scheren. Spinnt im Winter die Wolle selbst.
 
 **Nils Feddersen (41), Fahrradwerkstatt am Bjarnasonweg** — repariert Räder und baut im Winter Spikes auf; die Werkstatt ist ein rotes Holzhaus mit offenem Tor. Seine Familie kam vom Hang über dem Vorland.
 

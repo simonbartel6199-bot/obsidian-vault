@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00159
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00159"]
@@ -30,7 +29,7 @@ Osbern, der Hauptmann der Burgmannen, beruft sich darauf, dass er die Burg ohneh
 - … weitere 7 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Fürstin Rhiannon]] · [[Herluin]] · [[Fouque]] · [[Eporedorix]] · [[Salzpass]]
+- [[Polizeiinspektion]] · [[Fürstin Rhiannon]] · [[Herluin]] · [[Fouque]] · [[Eporedorix]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#Die Häuser der Burgmannen]]
