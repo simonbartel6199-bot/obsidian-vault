@@ -5,7 +5,7 @@ id: FB-P-01371
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01371"]
 alter: 45
-viertel: ["[[Ambulante Pflege]]", "[[Kirchacker]]"]
+viertel: ["[[Kirchacker]]"]
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-45 Jahre · Inhaber des Pflegedienstes Arsenault · Pflegedienst Arsenault · Inhaber · Ambulante Pflege, Kirchacker
+45 Jahre · Inhaber des Pflegedienstes Arsenault · Pflegedienst Arsenault · Inhaber · Kirchacker
 
 ## Stichworte
 - wohnt in Kirchacker über dem Büro am Aubry-Ring und macht die Dienstpläne nachts am Küchentisch
@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - gelernter Krankenpfleger, hat den Dienst vor fünfzehn Jahren mit zwei Autos gegründet; macht die Dienstpläne nachts am Küchentisch und nimmt Touren nach Candlewick am liebsten selbst
 
 ## Verbunden mit
-- [[Ambulante Pflege]] · [[Kirchacker]] · [[Aubry-Ring]] · [[Candlewick]]
+- [[Kirchacker]] · [[Aubry-Ring]] · [[Candlewick]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Ambulante Pflege]]

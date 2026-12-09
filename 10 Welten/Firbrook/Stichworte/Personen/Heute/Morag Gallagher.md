@@ -5,7 +5,7 @@ id: FB-P-01369
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01369"]
 alter: 58
-viertel: ["[[Ambulante Pflege]]"]
+viertel: []
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Leiterin der Sozialstation St. Nikolaus · Sozialstation St. Nikolaus · Leiterin der Sozialstation · Ambulante Pflege
+58 Jahre · Leiterin der Sozialstation St. Nikolaus · Sozialstation St. Nikolaus · Leiterin der Sozialstation
 
 ## Stichworte
 - Krankenschwester, fährt selbst noch die Frühtour durch die Unterstadt, wo sie wohnt, und kennt jede Haustür, die klemmt
@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Krankenschwester, kam vom Krankenhaus zur Sozialstation, weil sie die Leute zu Hause sehen wollte; fährt selbst noch die Frühtour durch die Unterstadt und kennt jede Haustür, die klemmt
 
 ## Verbunden mit
-- [[Ambulante Pflege]] · [[Unterstadt]] · [[Bistum Allt a' Ghiuthais]] · [[Neustadt]] · [[Untertorstraße]]
+- [[Unterstadt]] · [[Bistum Allt a' Ghiuthais]] · [[Neustadt]] · [[Untertorstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Ambulante Pflege]]

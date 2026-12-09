@@ -12,7 +12,7 @@ from personen_ids import Register, WELTJAHR
 REG=Register()
 BANDORT={'Ortsband_Glenhaven':'Glenhaven','Ortsband_Neelville':'Neelville','Ortsband_Candlewick':'Candlewick','Viertelband_Altstadt':'Neustadt','Viertelband_Gartenfeld':'Gartenfeld','Viertelband_Nord':'Unterstadt','Viertelband_Nordwest':'Klosterbrunn','Viertelband_Ost':'Kirchacker','Viertelband_West':'Fischerwiek'}
 ORTBAND={'Buch_der_Menschen_Firbrook','Buch_der_Menschen_Doerfer'}
-OHNE_VIERTEL={'Im Wald an der Passstraße West', 'Bei den Stadtwerken', 'Außengebiete'}   # Abschnitte, die für sich allein stehen und kein Viertel sind
+OHNE_VIERTEL={'Im Wald an der Passstraße West', 'Bei den Stadtwerken', 'Außengebiete', 'Ambulante Pflege'}   # Abschnitte, die für sich allein stehen und kein Viertel sind
 def clean(h): 
     h=re.sub(r'\s*\*\((?:Entwurf|offen)\)\*','',h); return h.replace('**','').replace('*','').strip()
 # Leise Verbindungen je Abschnitt

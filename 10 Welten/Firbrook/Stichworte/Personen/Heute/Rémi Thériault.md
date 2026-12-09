@@ -5,7 +5,7 @@ id: FB-P-01384
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01384"]
 alter: 37
-viertel: ["[[Ambulante Pflege]]", "[[Gartenfeld]]"]
+viertel: ["[[Gartenfeld]]"]
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,14 +15,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-37 Jahre · Pflegefachmann der Malteser, Bereitschaft Hausnotruf · Pflegefachmann, Bereitschaft Hausnotruf · Ambulante Pflege, Gartenfeld
+37 Jahre · Pflegefachmann der Malteser, Bereitschaft Hausnotruf · Pflegefachmann, Bereitschaft Hausnotruf · Gartenfeld
 
 ## Stichworte
 - wohnt in Gartenfeld und fährt nachts hinaus, wenn jemand Hilfe aus dem Sessel ins Bett braucht
 - fährt nachts hinaus, wenn jemand den Knopf drückt und keinen Notarzt braucht, sondern Hilfe aus dem Sessel ins Bett
 
 ## Verbunden mit
-- [[Ambulante Pflege]] · [[Gartenfeld]]
+- [[Gartenfeld]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Ambulante Pflege]]
