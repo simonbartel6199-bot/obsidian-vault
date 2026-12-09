@@ -247,7 +247,7 @@ Geladen wird über Nacht an den Sitzen der Dienste; die Allradautos stehen im Wi
 
 **Aoife Kearney (38), Pflegedienstleitung** — kam aus der Intensivpflege des Krankenhauses und versorgt Beatmete und Schwerkranke zu Hause; hat durchgesetzt, dass jeder im Dienst einen festen freien Tag in der Woche hat.
 
-**Émile Bergeron (25), Pflegefachmann** — aus Candlewick, fährt die Pass-Tour im T-Roc und ist im Winter manchmal der Einzige, der durchkommt; spielt in der Freizeit Eishockey in der zweiten Mannschaft der Ospreys.
+**Émile Bergeron (25), Pflegefachmann** — aus Candlewick, fährt die Pass-Tour im T-Roc und ist im Winter manchmal der Einzige, der durchkommt; spielt im Winter abends Eishockey auf dem Miner's Lake.
 
 **Anwyll Bonnel (60), Pflegehelfer** — war dreißig Jahre Maschinist an der Seilbahn und hat mit 55 umgeschult, weil er „Menschen statt Seile“ wollte; repariert nebenbei jeden Rollator, der wackelt.
 
