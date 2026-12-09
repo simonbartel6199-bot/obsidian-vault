@@ -129,6 +129,25 @@ def main():
         verb = [' · '.join(f'[[{o}]]' for o in liegt)]
         if name == 'Silverpeaks': verb.append('Gipfel: ' + ' · '.join(f'[[{g}]]' for g in gipfel))
         schreibe(name, typ, alias, liegt, ['Ortsnamenregister', NK], f'{art} · {lage}', stw, verb, fund, ['Ortsnamenregister', NK]); n += 1
+    # Landschaften (Ortsnamenregister, Abschnitt 0): das Tal und seine Teile
+    LAND_LAGE = {'Firglen': ['Firbrook'], 'Sommerweiden': ['Firglen', 'Tal'], 'Sonnenfenster': ['Firglen'], 'Warmes Land': ['Firglen', 'Vorland']}
+    land = []
+    for z in alle['Ortsnamenregister'].split('\n'):
+        m = re.match(r'^\| \*\*([^*|]+?)\*\* \| ([^|]*) \| ([^|]*) \| ([^|]*) \| ([^|]*) \| ([^|]*) \|$', z)
+        if m and clean(m.group(1)) in LAND_LAGE: land.append([clean(m.group(1))] + [plain(c).strip() for c in m.groups()[1:]])
+    for name, gael, bed, art, lage, fs in land:
+        rx = re.compile(r'(?<![\wÀ-ÿ])(' + re.escape(name) + '|' + re.escape(gael.strip('*')) + r')(?![\wÀ-ÿ])')
+        stw = [f'gälisch: {gael.strip("*")}', f'Bedeutung: {bed}', f'Art: {art}', f'Lage: {lage}']
+        for b in ('Geschichtsbuch', 'Stadtbuch', NK):
+            stw += [s for s in saetze(alle[b]) if rx.search(s) and len(s) < 350][:3]
+        stw = list(dict.fromkeys(stw))
+        liegt = LAND_LAGE[name]
+        for zn in liegt:
+            if zn in zonen_inhalt: zonen_inhalt[zn].append(name)
+        verb = [' · '.join(f'[[{o}]]' for o in liegt)]
+        if name == 'Firglen': verb.append('Teile: ' + ' · '.join(f'[[{x[0]}]]' for x in land if x[0] != 'Firglen'))
+        schreibe(name, 'landschaft', [gael.strip('*')], liegt, ['Ortsnamenregister', 'Geschichtsbuch'], f'{art.split(";")[0]} · {lage}',
+                 stw, verb, fundstellen(alle, rx), ['Ortsnamenregister', 'Geschichtsbuch']); n += 1
     # Zonen
     for name, titel, alias, ober in ZONEN:
         zeilen = abschnitt(alle[NK], titel)

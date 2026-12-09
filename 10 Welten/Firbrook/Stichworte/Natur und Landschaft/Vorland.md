@@ -25,7 +25,7 @@ Das Land vor der Engstelle, im Kartenblatt etwa zwischen x 1,5 und 21 km und von
 
 ## Verbunden mit
 - liegt in [[Tal]] · [[Käsermeisterin Caryl Patterson]] · [[Frederik Dumas]] · [[Caryl Patterson]] · [[Totenmatten (Tal)]]
-- Landschaft: [[Firwater]] · [[Erlenau]] · [[Ulfsholz]]
+- Landschaft: [[Firwater]] · [[Erlenau]] · [[Ulfsholz]] · [[Warmes Land]]
 - Schutz: [[Nationalpark]] · [[Naturschutzgebiete]] · [[Landschaftsschutzgebiet]] · [[Natura 2000]] · [[Biosphärenreservat]]
 
 ## Fundstellen

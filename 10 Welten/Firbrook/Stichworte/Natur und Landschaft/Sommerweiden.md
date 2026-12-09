@@ -1,0 +1,39 @@
+---
+typ: landschaft
+dokumentart: abgeleitet
+welt: "[[Firbrook]]"
+aliases: ["Na h-Àirighean"]
+liegt_in: ["[[Firglen]]", "[[Tal]]"]
+quelle: ["Ortsnamenregister", "Geschichtsbuch"]
+tags: [firbrook, stichwort, landschaft, entwurf]
+---
+# Sommerweiden
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Talbecken · alles im Becken außer der Stadt, mit Glenhaven und dem Kranichsee
+
+## Stichworte
+- gälisch: Na h-Àirighean
+- Bedeutung: Sommerweiden
+- Art: Talbecken; Name der Hirten vor der Gründung; im Alltag „der Kessel“
+- Lage: alles im Becken außer der Stadt, mit Glenhaven und dem Kranichsee
+- Das weite Grasland um den See, auf das sie jeden Sommer ziehen, heißt bei ihnen *Na h-Àirighean*, die Sommerweiden.
+- Die Namen der Hirten, die Sommerweiden und das warme Land, übernehmen sie.
+- Die Hirtin Senovira zieht mit drei Familien in den Kessel hinauf, wo die Sommerweiden liegen, und bleibt über den Winter.
+- Gebiet: das ganze Kartenblatt des Stadtplans, 24 × 24 km, mit Firglen (*Gleann a' Ghiuthais*): Sommerweiden, Stadt, Graten, Nationalpark, Sonnenfenster und Warmem Land.
+
+## Verbunden mit
+- [[Firglen]] · [[Tal]] · [[Glenhaven]] · [[Kranichsee]] · [[Senovira]] · [[Nationalpark]] · [[Sonnenfenster]]
+
+## Fundstellen
+- [[Ortsnamenregister]]
+  - [[Ortsnamenregister#0 · Landschaften]]
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Zeitleiste]]
+  - [[Geschichtsbuch#2 · Die Menschen vor der Siedlung]]
+  - [[Geschichtsbuch#3 · Die Gründung]]
+  - [[Geschichtsbuch#Die Blütezeit]]
+- [[Ortsband_Glenhaven]]
+  - [[Ortsband_Glenhaven#Um 280 — Senovira bleibt über den Winter]]
