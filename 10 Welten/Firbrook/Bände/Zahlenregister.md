@@ -8,7 +8,7 @@
 
 **Gliederung:** nach Sachgebiet.
 
-**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes. **Abkürzungen der Fundstellen:** SB = Stadtband · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · FP Fw = Fuhrparkdokument Feuerwehr · TB NV = Themenband Nahverkehr · TB WuH = Themenband Wirtschaft und Handel · TB ST = Themenband Sehenswürdigkeiten und Tourismus · TB KuM = Themenband Kultur und Medien · TB LAF = Themenband Land-, Alm- und Forstwirtschaft · OB SV = Organisationsband Stadtverwaltung · GF = Gebäudeführer · BkV = Buch der kleinen Vereine · PB Fw = Personenband Feuerwehr · ZR = dieses Register (führt selbst).
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes. **Abkürzungen der Fundstellen:** SB = Stadtband · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · FP Fw = Fuhrparkdokument Feuerwehr · TB NV = Themenband Nahverkehr · TB WuH = Themenband Wirtschaft und Handel · TB ST = Themenband Sehenswürdigkeiten und Tourismus · TB KuM = Themenband Kultur und Medien · TB LAF = Themenband Land-, Alm- und Forstwirtschaft · TB WuA = Themenband Weihnachten und Advent · OB SV = Organisationsband Stadtverwaltung · GF = Gebäudeführer · BkV = Buch der kleinen Vereine · PB Fw = Personenband Feuerwehr · ZR = dieses Register (führt selbst).
 
 *Eintragsregeln: `Leitfaden Register und Chroniken.md`, Abschnitt 2 · `Leitfaden Worldbuilding.md`, Abschnitt 6 und 7.*
 
@@ -241,3 +241,10 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Alpgeld beider Almgenossenschaften im Jahr | rund 75.000 (1.240 Kuhrechte × 60) | € | TB LAF 14 |
 | Arbeitsplätze in Land-, Alm- und Forstwirtschaft; Anteil Förderung am Einkommen der Höfe | rund 245; gut ein Drittel | Arbeitsplätze; Anteil | TB LAF 14 |
 | Laibe Bergkäse am Tag auf der Nordalm | 8 (je rund 12 kg) | Laibe | TB LAF 16 |
+
+## 9 · Weihnachten und Advent
+
+| Angabe | Wert | Einheit | Quelle |
+|---|---|---|---|
+| Stände: Weihnachtsmarkt der Stadt / am Ring | rund 60 / 25 | Stände | TB WuA 1 |
+| Tagesgäste im Advent; Übernachtungen im Advent | rund 800.000; rund 150.000 | Gäste; Nächte | TB WuA 1, TB ST 11 |

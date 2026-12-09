@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Weihnachtsbaum im Brunnen"]
 wann: "Advent *(Aufstellen und Abbau offen)*; Herbst *(Rückkehr offen)*"
@@ -48,3 +47,5 @@ Großer Weihnachtsbaum der Stadt im Brunnen
 - [[Stadtbuch]]
   - [[Stadtbuch#Im Jahreslauf]]
   - [[Stadtbuch#Ein Herbsttag · der Bauer vom Kartoffelhof]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#1 · Überblick]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01292
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01292"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent verkauft er sein Gebäck auch auf dem Weihnachtsmarkt in der Stadt
 
 ## Verbunden mit
-- [[Candlewick]] · [[Dale Hogan]] · [[Tegan Hynes]] · [[Weihnachtsmarkt der Stadt]]
+- [[Candlewick]] · [[Dale Hogan]] · [[Tegan Hynes]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]

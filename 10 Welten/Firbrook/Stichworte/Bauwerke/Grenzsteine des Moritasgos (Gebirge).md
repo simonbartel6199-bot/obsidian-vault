@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Grenzsteine des Moritasgos"]
 liegt_in: "[[Gebirge]]"
@@ -27,7 +26,7 @@ Grenzsteine auf den Almen zwischen Vorland und Kessel, zum Teil erhalten
 - Alm an den Grenzsteinen des Moritasgos, Richtstätte der Aufständischen von 1053
 
 ## Verbunden mit
-- [[Gebirge]] · [[Vorland]] · [[Fürst Moritasgos]] · [[Esunertos]] · [[Grenzstein-Unterstand (Gebirge)]]
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]
@@ -52,6 +51,7 @@ Grenzsteine auf den Almen zwischen Vorland und Kessel, zum Teil erhalten
   - [[Stadtbuch#Die vier Außengebiete]]
 - [[Terminregister]]
   - [[Terminregister#Sommer]]
+  - [[Terminregister#Aus Themenband Land Alm und Forstwirtschaft · 2026-12-09]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#1 · Überblick]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#6 · Almrecht und die zwei Genossenschaften]]

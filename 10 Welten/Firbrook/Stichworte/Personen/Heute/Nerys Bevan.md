@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00730
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00730"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Geht im Sommer mit Kindern auf die Halde und lässt sie selbst suchen
 
 ## Verbunden mit
-- [[Candlewick]] · [[Emrys Pugh]] · [[Isla Penry]] · [[Main Street]] · [[Gebirge]]
+- [[Candlewick]] · [[Emrys Pugh]] · [[Isla Penry]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]

@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["DK-02"]
 liegt_in: "[[Glenhaven]]"
@@ -30,7 +29,7 @@ Baujahr 1852 · Blockkirche mit Anklängen an die Neugotik, Rundholz auf Feldste
 - Kirchhof: Mauer aus Feldstein (1,2 m) mit Abdeckung aus Holz; zur Straße ein Tor mit Satteldach aus Schindeln auf Rundholzpfosten; Gräber in Reihen unter Kiefern, Holzkreuze und Steine aus Feldstein.
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Pfarrer Séamus]] · [[Blandovikastraße]]
+- [[Glenhaven]] · [[Pfarrer Séamus]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

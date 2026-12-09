@@ -1,6 +1,5 @@
 ---
 typ: organisation
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Firbrook Håndboldklub", "Fischerwiek Håndboldklub", "die Nordlichter", "FHK"]
 art: Verein
@@ -25,7 +24,7 @@ Handballverein aus der Fischerwiek; die Frauen sind ein Spitzenteam der obersten
 - Vorsitzende Bente Kjeldsen; Geschäftsführer der Spielbetriebs-GmbH Kjell Sandberg
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Astrid Momsen]] · [[Bente Kjeldsen]] · [[IK Skarvik]] · [[Lucia-Spiel]]
+- [[Fischerwiek]] · [[Astrid Momsen]] · [[Bente Kjeldsen]] · [[IK Skarvik]]
 
 ## Personen (51)
 - [[Sindre Bakken]] (29) · Rückraum links

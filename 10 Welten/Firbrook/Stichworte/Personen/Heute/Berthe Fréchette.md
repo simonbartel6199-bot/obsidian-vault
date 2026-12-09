@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01346
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01346"]
@@ -27,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat das Saatgut der ältesten Sorte im Krieg durch einen Winter gerettet und spricht nicht viel darüber
 
 ## Verbunden mit
-- [[Boudreau-Hof]] · [[Johanne Boudreau]] · [[Ategnatastraße]]
+- 
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]

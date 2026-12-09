@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00209
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00209"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Munro-Hof
 
 ## Verbunden mit
-- [[Neustadt]] · [[Munro-Hof]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00161
 welt: "[[Firbrook]]"
 aliases: ["Dónal", "FB-P-00161"]
@@ -27,7 +26,7 @@ Kirchenchor St. Dónal der Unterstadt
 - Pfarrer Dónal baute ihn so hoch, damit man die Kirche vom ganzen Tal aus sieht; unter der Burg ist er das zweite Zeichen der Unterstadt.
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Nerys Bowen]]
+- 
 
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine#Kapitel 1 · Übersicht]]

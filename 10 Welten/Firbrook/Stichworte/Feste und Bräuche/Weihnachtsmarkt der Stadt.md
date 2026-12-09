@@ -1,9 +1,8 @@
 ---
 typ: fest
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Weihnachtsmarkt"]
-wann: "Advent; während des Weihnachtsmarkts zu den Öffnungszeiten"
+wann: "Samstag vor dem ersten Advent bis Heiligabend 14 Uhr; Eröffnung mit dem Einschalten der Lichter; während des Weihnachtsmarkts zu den Öffnungszeiten"
 quelle: ["Terminregister"]
 tags: [firbrook, stichwort, fest, entwurf]
 ---
@@ -15,7 +14,7 @@ tags: [firbrook, stichwort, fest, entwurf]
 Weihnachtsmarkt der Stadt
 
 ## Stichworte
-- Weihnachtsmarkt der Stadt · Rahmen: Advent
+- Weihnachtsmarkt der Stadt · Rahmen: Samstag vor dem ersten Advent bis Heiligabend 14 Uhr; Eröffnung mit dem Einschalten der Lichter
 - Weihnachtsmarkt der Stadt · Ort: Hauptplatz, Zunftgasse, Isobelgasse, Litumaraplatz
 - Weihnachtsmarkt der Stadt · Ausrichter: Stadt, Amt 80 Wirtschaft und Tourismus
 - Sanitätsdienst auf dem Weihnachtsmarkt · Rahmen: während des Weihnachtsmarkts zu den Öffnungszeiten
@@ -113,6 +112,8 @@ Weihnachtsmarkt der Stadt
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#8 · Der Ring]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#13 · Was quer liegt]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#14 · Ein Tag mit Gästen]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#1 · Überblick]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#11 · Candlewick]]
   - [[Themenband_Wirtschaft_und_Handel#12 · Was quer liegt]]
@@ -128,3 +129,5 @@ Weihnachtsmarkt der Stadt
   - [[Viertelband_Ost#Im Advent]]
 - [[Viertelband_West]]
   - [[Viertelband_West#Zur Neustadt: durch das Westtor]]
+- [[Zahlenregister]]
+  - [[Zahlenregister#9 · Weihnachten und Advent]]

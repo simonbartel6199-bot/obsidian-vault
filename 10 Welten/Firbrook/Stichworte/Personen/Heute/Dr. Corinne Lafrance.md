@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00348
 welt: "[[Firbrook]]"
 aliases: ["Corinne Lafrance", "FB-P-00348"]

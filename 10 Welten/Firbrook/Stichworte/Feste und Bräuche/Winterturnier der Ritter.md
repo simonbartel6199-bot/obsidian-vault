@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Winterturnier"]
 wann: "in den ersten Wintertagen *(Tag offen)*"
@@ -22,6 +21,7 @@ Winterturnier der Ritter, seit 1290
 - Beim Winterturnier unter der Burg wird das bis heute ausgetragen, nach Regeln.
 - Beim Winterturnier unter der Burg wird der alte Gegensatz nach Regeln ausgetragen.
 - Was das bedeutet: Die Burg auf dem Hügel, das Monument auf der Festwiese, das Winterturnier unter der Burg und eine Stadt, in der keltische und normannische Namen nebeneinander stehen.
+- Gäste und Betten stehen im Themenband Sehenswürdigkeiten und Tourismus, Gottesdienste im Einzelnen im Themenband Kirchen und Glaube, das Winterturnier im Vereinsbuch.
 - Schon in den ersten Wintertagen kommt die Stadt zum Winterturnier auf die Wiesen am Burghügel, gestiftet 1290 und seit 1925 wieder jedes Jahr.
 
 ## Verbunden mit

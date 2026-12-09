@@ -1,6 +1,5 @@
 ---
 typ: organisation
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Bauhof", "Müllabfuhr", "Stadtwerke mit Bauhof"]
 art: Unternehmen
@@ -29,7 +28,7 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - von denen sie den Strom für Bahnen, Busse und Seilbahn beziehen
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook]] · [[Firbrooker Verkehrsbetriebe]] · [[Kirchacker]] · [[Gwenaëlle McCarthy]] · [[Lars Krismes]] · [[Barnabas Maguire]] · [[Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt]] · [[Polizeiinspektion]] · [[Glenhaven]] · [[Neelville]] · [[Candlewick]] · [[Sveinssonstraße]] · [[Isabeaustraße]] · [[Weihnachtsessen der Stadtwerke]] · [[Clarisse Parent]] · [[Maelwyn Vallée]]
+- [[Stadtverwaltung Firbrook]] · [[Firbrooker Verkehrsbetriebe]] · [[Kirchacker]] · [[Gwenaëlle McCarthy]] · [[Lars Krismes]] · [[Barnabas Maguire]] · [[Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt]] · [[Polizeiinspektion]] · [[Glenhaven]] · [[Neelville]] · [[Candlewick]]
 
 ## Personen (37)
 - [[Tanja Arndt]] (52) · Fahrerin beim Bauhof
@@ -190,6 +189,8 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#Der Hausberg]]
   - [[Themenband_Vereine_und_Sport#8 · Was quer liegt]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#1 · Überblick]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#1 · Überblick]]
   - [[Themenband_Wirtschaft_und_Handel#8 · Außengebiete]]

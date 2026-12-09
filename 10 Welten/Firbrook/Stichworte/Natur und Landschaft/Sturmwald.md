@@ -1,6 +1,5 @@
 ---
 typ: wald
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Coille na Stoirme"]
 liegt_in: ["[[Gebirge]]"]
@@ -22,7 +21,7 @@ Bergwald unter der Sturmkappe, mit Windwurf · Gebirge, Westhang
 - Nach den Hängen heißt er Sonnenwald, Schattenwald, Lärchenwald, Rabenwald, Sturmwald, Ulfsholz und Mönchswald am Pilgrims Pass (Ortsnamenregister, Abschnitt 8).
 
 ## Verbunden mit
-- [[Gebirge]] · [[Sturmkappe]] · [[Sonnenwald]] · [[Schattenwald]] · [[Lärchenwald]] · [[Rabenwald]] · [[Ulfsholz]] · [[Mönchswald am Pilgrims Pass]]
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

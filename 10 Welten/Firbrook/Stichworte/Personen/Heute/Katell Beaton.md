@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01261
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01261"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Zu jeder Taufe in der Kathedrale fertigt sie einen kleinen Anhänger
 
 ## Verbunden mit
-- [[Neustadt]] · [[Zunftgasse]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]

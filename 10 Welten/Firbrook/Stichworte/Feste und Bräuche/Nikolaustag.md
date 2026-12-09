@@ -1,6 +1,5 @@
 ---
 typ: fest
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["6. Dezember"]
 wann: "Nikolaustag"
@@ -27,7 +26,7 @@ Nikolaustag: Fest des Patrons, Gottesdienst, ganzes Hauptgeläut, Glockenspiel �
 - Im Krankenhaus hat die Seelsorge ein eigenes Zimmer; in die Pflegeheime gehen die Pfarrer und Pfarrerinnen ihrer Viertel, und am Nikolaustag kommen die Malteser mit ihrer Nikolausaktion.
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Bischof Cormac]] · [[Nikolausaktion der Malteser]]
+- [[Kathedrale St. Nikolaus (Neustadt)]]
 
 ## Fundstellen
 - [[Terminregister]]

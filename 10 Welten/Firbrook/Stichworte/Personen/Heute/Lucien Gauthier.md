@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00642
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00642"]
@@ -24,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - mittelgroß, breite Schultern, braune Haare zum Zopf; Straßenbahnmechaniker im Betriebshof, Kollege von Rangi Tamihana
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Rangi Tamihana]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]

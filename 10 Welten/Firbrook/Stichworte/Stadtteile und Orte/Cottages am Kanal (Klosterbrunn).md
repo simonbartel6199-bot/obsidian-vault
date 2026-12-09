@@ -1,6 +1,5 @@
 ---
 typ: teilgebiet
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Cottages am Kanal"]
 liegt_in: "[[Klosterbrunn]]"
@@ -19,7 +18,7 @@ Am Uferweg die Cottages am Kanal mit der Schauseite zum Wasser.
 - Bei großer Schmelze legt die Wache Sandsäcke an die Cottages am Kanal und an das Krankenhaus.
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Wilfred Crowther]]
+- [[Klosterbrunn]]
 
 ## Fundstellen
 - [[Viertelband_Nordwest]]

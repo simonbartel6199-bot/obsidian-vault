@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01259
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01259"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ihr Abschnitt hat die Bergauf-Gerade, im Winter die schwierigste Stelle
 
 ## Verbunden mit
-- [[Glenhaven Ring GmbH]] · [[Glenhaven]]
+- [[Glenhaven Ring GmbH]]
 
 ## Fundstellen
 - [[Organisationsband_Rennstrecke#Aufstellung]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01013
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01013"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Am Ende unterschreibt er immer, aber erst nach einem Rundgang auf dem Dach, das er mit 63 noch selbst hinaufsteigt
 
 ## Verbunden mit
-- [[Catriona Basset]]
+- 
 
 ## Fundstellen
 - [[Themenband_Kirchen_und_Glaube#2 · Das Bistum und die Kathedrale]]

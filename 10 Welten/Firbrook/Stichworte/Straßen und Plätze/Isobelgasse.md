@@ -1,6 +1,5 @@
 ---
 typ: straße
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Neustadt]]"]
@@ -19,7 +18,7 @@ hinter dem Rathaus von der Untertorstraße nach Westen, ca. 490 m
 - Name nach: Isobel, der ersten Frau im Rat, 1463
 
 ## Verbunden mit
-- [[Neustadt]] · [[Isobel]] · [[Untertorstraße]] · [[Weihnachtsmarkt der Stadt]]
+- [[Neustadt]] · [[Isobel]]
 
 ## Fundstellen
 - [[Viertelband_Altstadt]]
@@ -37,5 +36,7 @@ hinter dem Rathaus von der Untertorstraße nach Westen, ca. 490 m
   - [[Terminregister#Advent und Weihnachten]]
 - [[Themenband_Kultur_und_Medien]]
   - [[Themenband_Kultur_und_Medien#7 · Bildende Kunst und Kunsthandwerk]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#1 · Überblick]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#2 · Neustadt]]

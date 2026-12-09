@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00187
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00187"]
@@ -27,7 +26,7 @@ Um 900 kommt Ulf Breitschulter, einst einer von Hrafns Männern, ein letztes Mal
 - Ulf Breitschulter, mit dessen Leuten um 900 die Fischer ins Tal kamen
 
 ## Verbunden mit
-- [[Gunnhild]] · [[Firwater]] · [[Vorland]]
+- [[Gunnhild]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-28 · Kirche · C]]

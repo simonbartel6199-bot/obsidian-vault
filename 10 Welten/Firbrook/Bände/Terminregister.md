@@ -111,7 +111,7 @@
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle |
 |---|---|---|---|---|
 | Zeit des Weihnachtsschmucks in der Stadt | Advent | ganze Stadt | Stadt | GK |
-| Weihnachtsmarkt der Stadt | Advent | Hauptplatz, Zunftgasse, Isobelgasse, Litumaraplatz | Stadt, Amt 80 Wirtschaft und Tourismus | Stadtbuch 3a, Viertelband Neustadt 8 |
+| Weihnachtsmarkt der Stadt | Samstag vor dem ersten Advent bis Heiligabend 14 Uhr; Eröffnung mit dem Einschalten der Lichter | Hauptplatz, Zunftgasse, Isobelgasse, Litumaraplatz | Stadt, Amt 80 Wirtschaft und Tourismus | Stadtbuch 3a, Viertelband Neustadt 8 |
 | Christbäume für die Stadt fällen | Ende November | Stadtwald; rund zehn große Tannen für Hauptplatz, Kathedrale und Weihnachtsmärkte | Revier Stadtwald | TB LAF 10 |
 | Christbäume selbst schlagen | Adventswochenenden | Lindberg-Hof (Südsüdwesten) | Lindberg-Hof | TB LAF 3 |
 | Großer Weihnachtsbaum der Stadt im Brunnen | Advent *(Aufstellen und Abbau offen)* | Hauptplatz, vor der Kathedrale | Stadt | GF ST-07, ST-09 |

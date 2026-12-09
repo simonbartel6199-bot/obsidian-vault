@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00459
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00459"]
@@ -27,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Führt den Stammtisch der Feuerwehrleute im Wirtshaus am Eannaplatz
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Eannaplatz]]
+- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine#Stammtisch der Feuerwehrleute]]

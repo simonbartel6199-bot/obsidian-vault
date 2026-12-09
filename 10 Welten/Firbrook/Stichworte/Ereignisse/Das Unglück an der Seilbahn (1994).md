@@ -1,6 +1,5 @@
 ---
 typ: ereignis
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "1994"
@@ -20,7 +19,7 @@ Unglück an der Seilbahn: Eine Gondel stürzt ab, sechs Tote
 - Die Seilbahn steht zwei Jahre still und wird danach nach den neuesten Regeln erneuert.
 
 ## Verbunden mit
-- Epoche: [[Die Gegenwart (Epoche)]] · [[Schweigeminute für die Toten von 1994]]
+- Epoche: [[Die Gegenwart (Epoche)]]
 - Personen: [[Colm Ó Maolagáin]]
 
 ## Fundstellen

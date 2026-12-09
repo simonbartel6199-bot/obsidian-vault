@@ -1,6 +1,5 @@
 ---
 typ: platz
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Neustadt]]"]
@@ -18,7 +17,7 @@ einer der kleinen Plätze im Nordosten, zum Burghügel hin, nach Fürstin Lituma
 - Beschreibung: einer der kleinen Plätze im Nordosten, zum Burghügel hin, nach Fürstin Litumara, die 539 das erste Sonnenfeuer entzünden ließ; von hier sieht man das Feuer in der längsten Nacht.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Volkshochschule (Neustadt)]] · [[Fürstin Litumara]] · [[Sonnenfeuer]] · [[Weihnachtsmarkt der Stadt]]
+- [[Neustadt]] · [[Volkshochschule (Neustadt)]]
 
 ## Fundstellen
 - [[Viertelband_Altstadt]]
@@ -40,3 +39,5 @@ einer der kleinen Plätze im Nordosten, zum Burghügel hin, nach Fürstin Lituma
   - [[Terminregister#Advent und Weihnachten]]
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#6 · Volkshochschule]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#1 · Überblick]]

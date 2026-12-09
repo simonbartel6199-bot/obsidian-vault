@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00704
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00704"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Linkshänderin, wirft aus dem Stand
 
 ## Verbunden mit
-- [[Firbrook HK]] · [[Gartenfeld]]
+- [[Firbrook HK]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kapitel 8 · Die Frauen: Kader]]

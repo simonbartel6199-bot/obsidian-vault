@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00724
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00724"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat das Burgfest vor zehn Jahren mit Amaury Fitz-Néel wieder ins Leben gerufen
 
 ## Verbunden mit
-- [[Neelville]] · [[Amaury Fitz-Néel]] · [[Arvid Holm]] · [[Caisteal Nèill (Neelville)]] · [[Néel]] · [[Burgfest in Caisteal Nèill]]
+- [[Neelville]] · [[Amaury Fitz-Néel]] · [[Arvid Holm]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Anger]]

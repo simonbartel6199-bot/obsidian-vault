@@ -1,6 +1,5 @@
 ---
 typ: straße
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Ostachse"]
 liegt_in: ["[[Unterstadt]]", "[[Kirchacker]]"]
@@ -23,7 +22,7 @@ Grenze zu Kirchacker, vom Osttor hinaus nach Glenhaven, mit der Linie 2
 - Kirchacker: Name nach: Senovira, der Hirtin, die um 280 Glenhaven gründete, zu dem die Straße führt
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Kirchacker]] · [[Senovira]] · [[Glenhaven]]
+- [[Unterstadt]] · [[Kirchacker]] · [[Senovira]]
 
 ## Fundstellen
 - [[Viertelband_Nord]]

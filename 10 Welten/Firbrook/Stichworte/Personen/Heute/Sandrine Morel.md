@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00831
 welt: "[[Firbrook]]"
 aliases: ["Beigeordnete Sandrine Morel", "FB-P-00831"]

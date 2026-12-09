@@ -1,6 +1,5 @@
 ---
 typ: wald
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Coille nan Learag"]
 liegt_in: ["[[Gebirge]]"]
@@ -22,7 +21,7 @@ Bergwald unter dem Lärchengipfel, im Herbst golden · Gebirge, Osthang
 - Nach den Hängen heißt er Sonnenwald, Schattenwald, Lärchenwald, Rabenwald, Sturmwald, Ulfsholz und Mönchswald am Pilgrims Pass (Ortsnamenregister, Abschnitt 8).
 
 ## Verbunden mit
-- [[Gebirge]] · [[Lärchengipfel]] · [[Sonnenwald]] · [[Schattenwald]] · [[Rabenwald]] · [[Sturmwald]] · [[Ulfsholz]] · [[Mönchswald am Pilgrims Pass]]
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

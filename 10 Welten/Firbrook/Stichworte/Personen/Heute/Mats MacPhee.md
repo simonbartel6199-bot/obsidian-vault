@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01264
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01264"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - in der Untertorstraße, besohlt Bergschuhe und näht Stiefel nach Maß für Wanderer und Säumer-Darsteller
 
 ## Verbunden mit
-- [[Neustadt]] · [[Untertorstraße]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00020
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00020"]
@@ -23,7 +22,7 @@ Im Kanalviertel lässt er ihn auf den Uferstraßen der Grachten führen, statt H
 - Archibald Pantulf, der 1908 die Ringbrücke baute
 
 ## Verbunden mit
-- [[Edmond Aubry]] · [[Mühlkanal]] · [[Aubry-Ring]]
+- [[Edmond Aubry]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-25 · Brücke des Aubry-Rings über den Mühlkanal · C]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00386
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00386"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - fährt zu den Familien in der Stadt und in den Dörfern (Buch der Menschen)
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Fiadh Douglas]]
+- [[Kirchacker]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

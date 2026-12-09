@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01216
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01216"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Seit sie hinter dem Tresen steht, kommen auch die Lanternmen vor dem Spiel wieder öfter zum Essen und nicht nur zum Trinken
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Peggy Dunbar]]
+- [[Gartenfeld]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Bahnhof]]
