@@ -1,11 +1,12 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00091
 welt: "[[Firbrook]]"
 aliases: ["Litumara", "FB-P-00091"]
 zeit: "1049–1049 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Stadtbuch", "Viertelband_Altstadt", "Viertelband_Nord"]
+quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Stadtbuch", "Themenband_Weihnachten_und_Advent", "Viertelband_Altstadt", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Fürstin Litumara
@@ -26,10 +27,10 @@ Das Hagelkorn: Ein Sturm aus Hagel und Schnee knickt das letzte Korn; Fürstin L
 - Im Winter 539 lässt Litumara auf dem Burghügel ein großes Feuer entzünden, das drei Tage und Nächte brennt, damit die Sonne zurückfindet.
 - Im Jahr 540 lässt Litumara einen gemeinsamen Kornspeicher für alle drei Siedlungen bauen, aus Stein und mit drei Schlüsseln: einer für den Fürsten, einer für das Vorland und einer für den Kessel.
 - Litumara stirbt im zweiten Seuchenjahr, ihr Sohn überlebt.
-- … weitere 4 Stellen in den Fundstellen
+- … weitere 5 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Hamish]]
+- [[Hamish]] · [[Vorland]] · [[Sonnenfeuer]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]
@@ -38,5 +39,6 @@ Das Hagelkorn: Ein Sturm aus Hagel und Schnee knickt das letzte Korn; Fürstin L
 - [[Geschichtsbuch#Die dunklen Jahre]]
 - [[Geschichtsbuch#Der Hungerwinter (1689)]]
 - [[Stadtbuch#Um 100 v. Chr. bis 1049 · Fürsten, Zoll und Nordmänner]]
+- [[Themenband_Weihnachten_und_Advent#2 · Woher es kommt]]
 - [[Viertelband_Altstadt#Die Straßen]]
 - [[Viertelband_Nord#Um 100 v. Chr. bis 1049 · Unter dem Fürstensitz]]

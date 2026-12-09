@@ -1,5 +1,6 @@
 ---
 typ: gewässer
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Allt Geal"]
 liegt_in: ["[[Gebirge]]", "[[Tal]]"]
@@ -23,7 +24,7 @@ Gebirgsfluss, 10 m · vom Blauen Karsee in den Kranichsee
 - Whiterush: ca. 10 m breit, fließt vom Blauen Karsee in den Kranichsee.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Tal]]
+- [[Gebirge]] · [[Tal]] · [[Kranichsee]] · [[Blauer Karsee]] · [[Firwater]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

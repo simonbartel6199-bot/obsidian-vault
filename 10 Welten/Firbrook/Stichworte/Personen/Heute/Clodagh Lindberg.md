@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01347
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01347"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sitzt im Imkerverein im Vorstand und streitet dort am liebsten über Königinnen
 
 ## Verbunden mit
-- 
+- [[Antke Lindberg]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]

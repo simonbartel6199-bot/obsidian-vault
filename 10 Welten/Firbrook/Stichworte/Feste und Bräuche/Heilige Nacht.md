@@ -1,5 +1,6 @@
 ---
 typ: fest
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Christnacht", "Christmette"]
 wann: "Heilige Nacht; Christnacht; ab dem Morgen danach im Klosterladen; Christnacht, vor der Mette; Heilige Nacht, Mitternacht; Heiligabend *(Uhrzeit offen)*"
@@ -74,6 +75,8 @@ Heilige Nacht: Gottesdienst, alle 16 Glocken zehn Minuten um Mitternacht, danach
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#4 · Die Kathedrale]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#5 · Das Kloster]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#2 · Woher es kommt]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#6 · Klosterbrunn]]
 - [[Viertelband_Nord]]

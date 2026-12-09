@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00320
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00320"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kauft seine Lämmer bei Stuart Paterson und seine Zicklein bei Delyth Robertson
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Falko Burkhardt]] · [[Jonte Kühn]]
+- [[Kirchacker]] · [[Falko Burkhardt]] · [[Jonte Kühn]] · [[Eannaplatz]] · [[Stuart Paterson]] · [[Delyth Robertson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]

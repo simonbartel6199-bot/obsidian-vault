@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00638
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00638"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - durchlief alle Mädchenmannschaften des e. V
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]]
+- [[Firbrook Athletic 1900]] · [[Klosterbrunn]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Kader der Saison]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00002
 welt: "[[Firbrook]]"
 aliases: ["Aodh", "FB-P-00002"]
@@ -23,7 +24,7 @@ Im Jahr 1923 gründet Abt Aodh daraus am Kloster eine Hochschule mit eigenem Geb
 - 1923 von Abt Aodh aus der Klosterschule von 1763; erste Rektorin Professorin Eilidh MacFie
 
 ## Verbunden mit
-- [[Isla]] · [[Eilidh MacFie]]
+- [[Isla]] · [[Eilidh MacFie]] · [[Isla-Hochschule]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Kloster#9 · Hochschule]]

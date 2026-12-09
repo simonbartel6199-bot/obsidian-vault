@@ -1,5 +1,6 @@
 ---
 typ: fest
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Weihnachtsmarkt"]
 wann: "Samstag vor dem ersten Advent bis Heiligabend 14 Uhr; Eröffnung mit dem Einschalten der Lichter; während des Weihnachtsmarkts zu den Öffnungszeiten"
@@ -114,6 +115,7 @@ Weihnachtsmarkt der Stadt
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#14 · Ein Tag mit Gästen]]
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#1 · Überblick]]
+  - [[Themenband_Weihnachten_und_Advent#2 · Woher es kommt]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#11 · Candlewick]]
   - [[Themenband_Wirtschaft_und_Handel#12 · Was quer liegt]]

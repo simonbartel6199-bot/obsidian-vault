@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00616
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00616"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - je eigene Schmiede
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Gerold Steiner]]
+- [[Unterstadt]] · [[Gerold Steiner]] · [[Ambigatosring]] · [[Burgweg]] · [[Vorland]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]

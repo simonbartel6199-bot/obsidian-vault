@@ -26,3 +26,21 @@
 **Was die Weihnachtszeit dem Tal ist.** Firbrook ist im Advent eine Weihnachtsstadt, seit über hundert Jahren: Das Licht kam zuerst auf den Weihnachtsmarkt, die Gäste mit der Bahn, und der Schmuck und die Kerzen aus dem Tal gehen in alle Welt. In sechs Wochen verdienen Läden, Höfe und Handwerk einen großen Teil ihres Jahres. Für die Leute im Tal ist es zugleich ihre eigene Zeit: Die Kerzen in Kirchacker, der Lichterzug in Candlewick, das Glockenspiel um sechs und der Baum am Dónalsplatz gehören ihnen, nicht den Gästen.
 
 **Was das bedeutet:** Im Advent ist die Stadt am vollsten und am schönsten. Darum streitet man jedes Jahr im Rat, ob der Markt so klein bleiben soll, wie die Altstadt ihn will, oder größer werden soll, wie Wirtschaft und Tourismus ihn wollen; gegrüßt wird trotzdem.
+
+## 2 · Woher es kommt
+
+| Zeit | Was | Was davon geblieben ist |
+|---|---|---|
+| **Winter 539** | Litumara lässt auf dem Burghügel ein Feuer entzünden, das drei Tage brennt, damit die Sonne zurückfindet; das ganze Tal trägt Holz herauf | das **Sonnenfeuer** auf der Burg in der längsten Nacht |
+| **540** | der Kornspeicher mit drei Schlüsseln, aus dem im Winter gemeinsam ausgeteilt wird | der **Speicherbrauch**: Im Advent sammeln Kirchen und Vereine für die, die wenig haben |
+| **Wintersonnenwende 858** | Frieden der längsten Nacht beim Sonnenfeuer; Hrafn schwört beim Feuer und kehrt nie als Plünderer zurück | das Sonnenfeuer gilt seitdem auch als Friedensfeuer |
+| **Weihnachten 1094** | Eine Lawine zerstört Teile des Klosters am Hang; es zieht ins Tal | im Kloster vor der Mette der Heiligen Nacht die Lawinenglocke mit 14 Schlägen |
+| **1248 · 1336** | Grundstein der Kathedrale St. Nikolaus; Weihe des Chors am Nikolaustag | der Nikolaustag als erstes Fest des Advents, die Nikolausglocke |
+| **ab 1336** | Zur Chorweihe kommen Händler auf den Markt; daraus wird der Markt im Advent vor der Kathedrale | der **Weihnachtsmarkt** der Stadt |
+| **Säumerzeit** | Bevor im Spätherbst die Pässe zugehen, kommen die letzten Säumer mit den Maultieren heim und singen auf dem Markt ihr Lied | das **Lied der Säumer** zum Schluss des Glockenspiels um sechs |
+| **Advent 1897** | Wassereinbruch im Bergwerk von Candlewick, elf Bergleute sterben | die **Mettenschicht** und der Lichterzug zum Mundloch |
+| **1. Advent 1900** | Euan MacNicol legt auf dem Markt den Hebel um; die ersten elektrischen Lampen des Tals gehen über dem Weihnachtsmarkt an | der Markt wird mit dem Einschalten der Lichter eröffnet |
+| **1970er-Jahre** | Die Mehrzweckhalle im Norden, heute die Arena, nimmt den Markt bei schlechtem Wetter auf | heute bleibt der Markt bei jedem Wetter draußen |
+| **nach dem Lawinenwinter** | Wintergäste statt Kurgäste; der Advent wird die volle Zeit des Jahres | die Weihnachtsstadt mit ihren Gästen |
+
+**Was das bedeutet:** Die Weihnachtszeit im Tal ist älter als Weihnachten. Sie begann mit einem Feuer gegen die Dunkelheit, dann kamen der Heilige der Kathedrale, das Licht des Kraftwerks und die Lampen der Bergleute dazu. Darum brennt im Tal im Advent so viel Licht.

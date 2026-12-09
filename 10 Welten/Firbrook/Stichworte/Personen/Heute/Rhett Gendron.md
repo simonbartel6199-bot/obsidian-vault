@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00792
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00792"]
@@ -20,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - NKTW Glenhaven
 
 ## Verbunden mit
-- [[Rettungsdienst der Stadt]]
+- [[Rettungsdienst der Stadt]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Organisationsband_Rettungsdienst#Aufstellung]]

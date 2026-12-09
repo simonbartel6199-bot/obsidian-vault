@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00078
 welt: "[[Firbrook]]"
 aliases: ["Dumnorix", "FB-P-00078"]

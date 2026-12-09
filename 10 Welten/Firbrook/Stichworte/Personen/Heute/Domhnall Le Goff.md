@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01267
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01267"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - rund 45
 
 ## Verbunden mit
-- 
+- [[Mühlkanal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00174
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00174"]
@@ -22,7 +23,7 @@ Aelis, die Tochter des Waleran aus dem Haus des Néel, wird mit Segovesos verhei
 - Aelis und Segovesos leben vierzig Jahre zusammen, und sie sollen bis zuletzt nie Käse gegessen haben.
 
 ## Verbunden mit
-- [[Waleran]] · [[Néel]] · [[Aelis]]
+- [[Waleran]] · [[Néel]] · [[Aelis]] · [[Vorland]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]

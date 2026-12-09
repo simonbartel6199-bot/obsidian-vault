@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00731
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00731"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Leitet den Kirchenchor, in dem halb die Unterstadt singt
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Chris Tus]] · [[Ciarán Lebrun]] · [[Fergal Daly]]
+- [[Unterstadt]] · [[Chris Tus]] · [[Ciarán Lebrun]] · [[Fergal Daly]] · [[Alte Unterstadt]] · [[Dónalsplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]

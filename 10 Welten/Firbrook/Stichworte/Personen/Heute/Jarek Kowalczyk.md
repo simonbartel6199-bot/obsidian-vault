@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00541
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00541"]
@@ -26,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hebt allein, wofür andere zu zweit sind, und wird deshalb bei jeder Tragehilfe zuerst gerufen
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke]]
+- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke]] · [[Daniel Kowalczyk-Schmitt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00493
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00493"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will den Hof einmal übernehmen und hat schon einen Plan für den Hofladen
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Florent Masson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

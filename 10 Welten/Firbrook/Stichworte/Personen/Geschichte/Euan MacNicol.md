@@ -1,11 +1,12 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00069
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00069"]
 zeit: "1868–1968 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtwerke]]", "[[Firbrook Athletic 1900]]"]
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtwerke", "Vereinsbuch_Fussball", "Viertelband_Nord"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtwerke", "Themenband_Weihnachten_und_Advent", "Vereinsbuch_Fussball", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Euan MacNicol
@@ -21,11 +22,12 @@ Der Ingenieur Euan MacNicol, ein Sohn der Unterstadt, der in der Fremde studiert
 - Der Ingenieur Euan MacNicol, ein Sohn der Unterstadt, der in der Fremde studiert hat, verlegt die Leitungen bis in die Altstadt.
 - 1868 mit dem Wasserturm und dem Pumpwerk am Fluss von Glenys Paynel; 1899 kommt das Kraftwerk von Euan MacNicol hinzu, 1962 das Wasserwerk, 1968 der Umbau zum Heizkraftwerk durch Gwladys Penry (Kapitel 2)
 - Der Ingenieur Euan MacNicol verlegt die Leitungen bis in die Altstadt, und Wasserwerk und Kraftwerk werden zu den Städtischen Werken zusammengelegt.
+- Euan MacNicol legt auf dem Markt den Hebel um; die ersten elektrischen Lampen des Tals gehen über dem Weihnachtsmarkt an
 - Gründung am ersten Adventssonntag 1900 im Hinterzimmer des Pubs The Crooked Lantern am Bahnhof, am Abend, an dem Euan MacNicol die ersten elektrischen Lichter einschaltet: „Das Tal bekam an einem Abend Licht und einen Verein.“
 - Euan MacNicol, dem Sohn der Unterstadt, der 1900 das Licht brachte
 
 ## Verbunden mit
-- [[Stadtwerke]] · [[Firbrook Athletic 1900]] · [[Gwladys Penry]] · [[Glenys Paynel]]
+- [[Stadtwerke]] · [[Firbrook Athletic 1900]] · [[Gwladys Penry]] · [[Glenys Paynel]] · [[Unterstadt]] · [[Neustadt]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-11 · Wasserturm · B]]
@@ -33,5 +35,6 @@ Der Ingenieur Euan MacNicol, ein Sohn der Unterstadt, der in der Fremde studiert
 - [[Geschichtsbuch#Das Licht (1899–1900)]]
 - [[Organisationsband_Stadtwerke#1 · Überblick, Träger und Finanzierung]]
 - [[Organisationsband_Stadtwerke#1899–1900 · Das Licht]]
+- [[Themenband_Weihnachten_und_Advent#2 · Woher es kommt]]
 - [[Vereinsbuch_Fussball#Gründer und Anlass]]
 - [[Viertelband_Nord#Die Straßen]]

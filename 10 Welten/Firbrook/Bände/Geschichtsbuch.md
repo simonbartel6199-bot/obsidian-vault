@@ -68,7 +68,7 @@
 | **1274** | Großer Stadtbrand; Neubau der Altstadt in Stein und Fachwerk |
 | **1290** | **Der Landfrieden:** Der Fürst lässt Kelten und Normannen einen Frieden beschwören; wer eine Fehde beginnt, verliert sein Lehen; dazu stiftet er ein Turnier, das jedes Jahr in den ersten Wintertagen unter der Burg stattfindet, bis es im 19. Jahrhundert einschläft |
 | **1312–1316** | **Säumerkrieg:** Aufstand der Säumer und Bürger gegen den Fürsten und seine Ritter wegen des Zolls; Belagerung der Burg; die Ordensritter vermitteln den Frieden, der Zoll geht zur Hälfte an die Stadt |
-| **1336** | Weihe des Chors der Kathedrale am Nikolaustag |
+| **1336** | Weihe des Chors der Kathedrale am Nikolaustag; zur Weihe kommen Händler auf den Markt, daraus der Weihnachtsmarkt |
 | **1349** | Die Pest erreicht über die Pässe das Tal; Pesthaus vor den Mauern, daraus das erste Spital |
 | **1353** | Fürst Merfyn lässt zum hundertsten Jahrestag der Schlacht das Monument der Totenmatten auf der Wiese vor der Stadt errichten |
 | **1372** | Hochwasser zerstört die Brücken und die Unterstadt am Fluss |

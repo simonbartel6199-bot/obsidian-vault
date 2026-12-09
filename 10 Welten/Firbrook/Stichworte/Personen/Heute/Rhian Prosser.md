@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00794
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00794"]
@@ -20,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - liest jedes Jahr bei der Mettenschicht im Stollen die elf Namen, langsam, und lässt nach jedem Namen eine Lampe anzünden. *(Ortsband Candlewick)*
 
 ## Verbunden mit
-- [[Candlewick]]
+- [[Candlewick]] · [[Mettenschicht]]
 
 ## Fundstellen
 - [[Ortsband_Candlewick#Was das Dorf selbst hat]]

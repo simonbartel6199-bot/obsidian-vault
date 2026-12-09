@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00252
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00252"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Arbeitet mit Leif Ketelsen am Pferdegeschirr des Pferdeomnibus
 
 ## Verbunden mit
-- [[Unterstadt]]
+- [[Unterstadt]] · [[Leif Ketelsen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]

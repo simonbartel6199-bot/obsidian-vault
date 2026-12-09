@@ -1,5 +1,6 @@
 ---
 typ: brauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Weihnachtsbaum im Brunnen"]
 wann: "Advent *(Aufstellen und Abbau offen)*; Herbst *(Rückkehr offen)*"

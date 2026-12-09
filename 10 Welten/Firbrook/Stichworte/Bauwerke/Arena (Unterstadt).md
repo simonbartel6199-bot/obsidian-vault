@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-35", "Arena"]
 liegt_in: "[[Unterstadt]]"
@@ -34,7 +35,7 @@ Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus Metallpaneelen in 
 - Glasboden: Den Innenraum deckt fest ein Glasboden ASB LumiFlex, gehärtetes Sicherheitsglas über einer vollflächigen LED-Fläche.
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Firbrook HK]] · [[Ailsa Ramsden]] · [[Rosalie Bouchard]]
+- [[Unterstadt]] · [[Firbrook HK]] · [[Ailsa Ramsden]] · [[Rosalie Bouchard]] · [[MacIlwraithstraße]] · [[Lucia-Spiel]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

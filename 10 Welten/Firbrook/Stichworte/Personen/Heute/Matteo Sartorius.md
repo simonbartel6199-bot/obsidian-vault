@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00687
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00687"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent schnitzt er auf Bestellung Namen in Sterne und hat jedes Jahr mindestens einen Gast, der „Weihnachtsmann“ bestellt
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[Diviciacosstraße]] · [[Pilgerstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]

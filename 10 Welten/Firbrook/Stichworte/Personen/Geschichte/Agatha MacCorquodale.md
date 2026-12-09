@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00011
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00011"]
@@ -23,7 +24,7 @@ Direktorin Agatha MacCorquodale setzt im Rat ein Gymnasium und eine Realschule f
 - Agatha MacCorquodale, die das Schulzentrum durchsetzte und erste Direktorin war
 
 ## Verbunden mit
-- 
+- [[Hafren Goodwin]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-27 · Schulzentrum der Agatha-MacCorquodale-Schulen · C]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00280
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00280"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Pflegefachfrau im Krankenhaus, kommt oft direkt aus dem Frühdienst zum Training
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]]
+- [[Firbrook Athletic 1900]] · [[Kirchacker]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Kader der Saison]]
