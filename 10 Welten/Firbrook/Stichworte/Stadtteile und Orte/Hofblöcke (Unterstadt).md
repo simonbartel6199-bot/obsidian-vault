@@ -33,8 +33,6 @@ Am Rand die Hofblöcke mit Weiden, Schafweiden und Streuobst.
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-33 · Wohngebiet Unterstadt · E]]
   - [[Gebaeudefuehrer#ST-40 · Wohngebiet Kirchacker außen · E]]
-- [[Themenband_Land_Alm_und_Forstwirtschaft]]
-  - [[Themenband_Land_Alm_und_Forstwirtschaft#2 · Die Höfe der Stadt]]
 - [[Viertelband_Ost]]
   - [[Viertelband_Ost#Die Bebauung]]
   - [[Viertelband_Ost#Wer hier arbeitet]]

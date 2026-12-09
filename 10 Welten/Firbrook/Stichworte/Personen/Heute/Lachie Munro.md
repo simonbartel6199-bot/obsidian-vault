@@ -1,0 +1,33 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01343
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01343"]
+alter: 7
+viertel: []
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Lachie Munro
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+7 Jahre · Schüler · Munro-Hof, Getreidehof mit Steinmühle
+
+## Stichworte
+- Sohn von Fenella; sammelt die Steine, die beim Pflügen hochkommen, und legt sie in einer Reihe an den Feldweg
+- Nordnordosten, Feldweg 0,5 km
+- Waldstaudenroggen, Fahnenhafer, Dinkel und Braugerste; Mehl, Haferflocken, Bauernbrot; Mühle mit zwei Mahlgängen aus Stein
+- rund 380 ha Acker
+- Sohn von Fenella; sammelt die Steine, die beim Pflügen hochkommen, und legt sie in einer Reihe an den Feldweg
+
+## Verbunden mit
+- [[Munro-Hof]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Einzelhöfe]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#3 · Die Einzelhöfe]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#Die Menschen]]

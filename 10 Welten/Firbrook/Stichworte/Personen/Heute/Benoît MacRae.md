@@ -7,7 +7,7 @@ aliases: ["FB-P-01332"]
 alter: 45
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Nord"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Benoît MacRae
@@ -15,13 +15,9 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-45 Jahre · Bauer · Hof MacRae · Gehöfte · Unterstadt
+45 Jahre · Bauer · Gehöfte · Unterstadt
 
 ## Stichworte
-- hält seine Schweine auf der Weide und im Wäldchen und liefert an Finlay Grant und Cédric Gagné
-- War Koch in einem Hotel im Warmen Land und räuchert heute selbst
-- Unterstadt
-- Weideschweine
 - hält seine Schweine auf der Weide und im Wäldchen und liefert an Finlay Grant und Cédric Gagné
 - War Koch in einem Hotel im Warmen Land und räuchert heute selbst
 
@@ -30,6 +26,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]
-- [[Themenband_Land_Alm_und_Forstwirtschaft#2 · Die Höfe der Stadt]]
-- [[Themenband_Land_Alm_und_Forstwirtschaft#Die Menschen]]
 - [[Viertelband_Nord#13 · Menschen]]

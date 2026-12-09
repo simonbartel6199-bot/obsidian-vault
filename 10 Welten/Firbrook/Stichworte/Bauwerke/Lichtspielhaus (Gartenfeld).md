@@ -47,5 +47,3 @@ Baujahre 1926–1927, Seitenflügel 1956 · Art déco, Fassaden aus glasierter T
 - [[Viertelband_Gartenfeld]]
   - [[Viertelband_Gartenfeld#Das Lichtspielhaus]]
   - [[Viertelband_Gartenfeld#Adressen]]
-- [[Zahlenregister]]
-  - [[Zahlenregister#7 · Kultur und Medien]]

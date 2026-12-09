@@ -7,7 +7,7 @@ aliases: ["FB-P-01327"]
 alter: 58
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Nord"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Morven Ducharme
@@ -15,13 +15,9 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Bäuerin · Hof Ducharme · Gehöfte · Unterstadt
+58 Jahre · Bäuerin · Gehöfte · Unterstadt
 
 ## Stichworte
-- hält Hochlandrinder, die das ganze Jahr draußen stehen, und kennt jedes beim Namen, obwohl sie sie verkauft
-- Hat zwanzig Jahre als Buchhalterin in der Stadtverwaltung gearbeitet, bevor sie den Hof der Tante übernahm
-- Unterstadt
-- Hochlandrinder in Mutterkuhhaltung
 - hält Hochlandrinder, die das ganze Jahr draußen stehen, und kennt jedes beim Namen, obwohl sie sie verkauft
 - Hat zwanzig Jahre als Buchhalterin in der Stadtverwaltung gearbeitet, bevor sie den Hof der Tante übernahm
 
@@ -30,6 +26,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]
-- [[Themenband_Land_Alm_und_Forstwirtschaft#2 · Die Höfe der Stadt]]
-- [[Themenband_Land_Alm_und_Forstwirtschaft#Die Menschen]]
 - [[Viertelband_Nord#13 · Menschen]]

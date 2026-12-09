@@ -7,7 +7,7 @@ aliases: ["FB-P-00336"]
 alter: 36
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Ost"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Delyth Robertson
@@ -15,18 +15,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-36 Jahre · Hofladen am Gebhardtring · Hof Robertson · Holzhäuser und Höfe · Kirchacker
+36 Jahre · Hofladen am Gebhardtring · Holzhäuser und Höfe · Kirchacker
 
 ## Stichworte
 - hält Ziegen auf den Weiden an Muirnes Trift und verkauft Ziegenkäse, Ziegenmilch, Eier und Obst von den Streuobstwiesen
 - Steht im Advent mit ihrem Käse auf dem Adventsmarkt
-- Kirchacker, Gebhardtring
-- Ziegen, Ziegenkäse, Hofladen
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Karine Ouellet]] · [[Gebhardtring]] · [[Muirnes Trift]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]
-- [[Themenband_Land_Alm_und_Forstwirtschaft#2 · Die Höfe der Stadt]]
 - [[Viertelband_Ost#13 · Menschen]]

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Boudreau-Hof
 
 ## Verbunden mit
-- [[Neustadt]] · [[Boudreau-Hof]]
+- [[Neustadt]] · [[Boudreau-Hof]] · [[Berthe Fréchette]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]

@@ -99,5 +99,3 @@ Grenze zu Gartenfeld, vom Bahnhof an den Betriebshöfen vorbei zur Rennstrecke, 
   - [[Viertelband_Gartenfeld#Zu Kirchacker: die Feuerwehr und die Rennstrecke]]
 - [[Vorbildband]]
   - [[Vorbildband#4 · Bauwerke]]
-- [[Zahlenregister]]
-  - [[Zahlenregister#5 · Wirtschaft und Arbeit]]

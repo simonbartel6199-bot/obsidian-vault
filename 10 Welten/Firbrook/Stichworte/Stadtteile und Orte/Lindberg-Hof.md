@@ -18,10 +18,11 @@ Einzelhof im Südsüdwesten, Christbaumhof
 - Art: Einzelhof im Südsüdwesten, Christbaumhof
 - Tannenhonig, Bienenwachskerzen, im Advent Christbäume · Antke Lindberg (49)
 - Lässt jedem Gast am Abreisetag ein Glas Tannenhonig vom Lindberg-Hof auf das Bett stellen.
-- Getreide baut nur der Munro-Hof an, Kartoffeln der Boudreau-Hof, Christbäume der Lindberg-Hof.
+- Die Christbäume vom Lindberg-Hof stehen im Advent in der halben Stadt, der Tannenhonig auf den Betten der Lodges in Glenhaven.
+- Ab Ende November wird auf dem Lindberg-Hof geschlagen, und an den Adventswochenenden kommen die Familien zum Selberschlagen.
 
 ## Verbunden mit
-- [[Tal]] · [[Antke Lindberg]] · [[Munro-Hof]] · [[Boudreau-Hof]]
+- [[Tal]] · [[Antke Lindberg]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -32,5 +33,7 @@ Einzelhof im Südsüdwesten, Christbaumhof
   - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Höfe]]
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
-  - [[Themenband_Land_Alm_und_Forstwirtschaft#1 · Überblick]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#3 · Die Einzelhöfe]]

@@ -4664,6 +4664,141 @@
   "art": "prosa"
  },
  {
+  "name": "Margaux Munro",
+  "alter": 62,
+  "rolle": "Bäuerin",
+  "text": "hat vor vierzig Jahren aus dem Warmen Land in die Mühle eingeheiratet und führt heute die Bücher und den Hofladen. Singt im Kirchenchor und hört dabei die Mühle nicht mehr, sagt sie.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Einzelhöfe",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Außengebiete",
+   "Einzelhöfe"
+  ],
+  "zeile": 678,
+  "art": "prosa"
+ },
+ {
+  "name": "Fenella Munro",
+  "alter": 36,
+  "rolle": "Müllerin",
+  "text": "hat das Müllerhandwerk gelernt und mahlt seit fünf Jahren selbst. Will die alte Wassermühle wieder in Gang bringen.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Einzelhöfe",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Außengebiete",
+   "Einzelhöfe"
+  ],
+  "zeile": 680,
+  "art": "prosa"
+ },
+ {
+  "name": "Lachie Munro",
+  "alter": 7,
+  "rolle": "Schüler",
+  "text": "Sohn von Fenella; sammelt die Steine, die beim Pflügen hochkommen, und legt sie in einer Reihe an den Feldweg.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Einzelhöfe",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Außengebiete",
+   "Einzelhöfe"
+  ],
+  "zeile": 682,
+  "art": "prosa"
+ },
+ {
+  "name": "Yves Boudreau",
+  "alter": 63,
+  "rolle": "Bauer",
+  "text": "fährt den Kartoffelroder und kennt jede der alten Sorten am Geschmack, auch roh. Repariert seine Maschinen selbst und hat noch nie eine weggegeben.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Einzelhöfe",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Außengebiete",
+   "Einzelhöfe"
+  ],
+  "zeile": 684,
+  "art": "prosa"
+ },
+ {
+  "name": "Gabin Boudreau",
+  "alter": 29,
+  "rolle": "Landwirt",
+  "text": "Sohn; hat Agrarwirtschaft studiert und bringt die Pflanzkartoffeln jedes Frühjahr selbst in die Kleingärten. Spielt im Winter Eishockey in der zweiten Mannschaft.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Einzelhöfe",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Außengebiete",
+   "Einzelhöfe"
+  ],
+  "zeile": 686,
+  "art": "prosa"
+ },
+ {
+  "name": "Berthe Fréchette",
+  "alter": 87,
+  "rolle": "Großmutter",
+  "text": "Mutter von Johanne Boudreau; schält jeden Abend die Kartoffeln für das Essen und sortiert dabei nach Sorte. Hat das Saatgut der ältesten Sorte im Krieg durch einen Winter gerettet und spricht nicht viel darüber.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Einzelhöfe",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Außengebiete",
+   "Einzelhöfe"
+  ],
+  "zeile": 688,
+  "art": "prosa"
+ },
+ {
+  "name": "Clodagh Lindberg",
+  "alter": 47,
+  "rolle": "Imkerin",
+  "text": "Frau von Antke Lindberg; hält die Bienen und zieht die Kerzen. Sitzt im Imkerverein im Vorstand und streitet dort am liebsten über Königinnen.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Einzelhöfe",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Außengebiete",
+   "Einzelhöfe"
+  ],
+  "zeile": 690,
+  "art": "prosa"
+ },
+ {
+  "name": "Ailbhe Lindberg",
+  "alter": 16,
+  "rolle": "Schülerin",
+  "text": "hilft an den Adventswochenenden beim Selberschlagen und bindet die Bäume ins Netz, schneller als jeder Erwachsene.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Einzelhöfe",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Außengebiete",
+   "Einzelhöfe"
+  ],
+  "zeile": 692,
+  "art": "prosa"
+ },
+ {
+  "name": "Daire Lindberg",
+  "alter": 12,
+  "rolle": "Schüler",
+  "text": "will Förster werden und hat jedem Baum auf dem Hof eine Nummer gegeben.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Einzelhöfe",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Außengebiete",
+   "Einzelhöfe"
+  ],
+  "zeile": 694,
+  "art": "prosa"
+ },
+ {
   "name": "Rosemary Lennox",
   "alter": 64,
   "rolle": "Köchin der Klosterstube",
@@ -4675,7 +4810,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 684,
+  "zeile": 706,
   "art": "prosa"
  },
  {
@@ -4690,7 +4825,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 686,
+  "zeile": 708,
   "art": "prosa"
  },
  {
@@ -4705,7 +4840,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 688,
+  "zeile": 710,
   "art": "prosa"
  },
  {
@@ -4720,7 +4855,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 690,
+  "zeile": 712,
   "art": "prosa"
  },
  {
@@ -4735,7 +4870,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 692,
+  "zeile": 714,
   "art": "prosa"
  },
  {
@@ -4750,7 +4885,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 694,
+  "zeile": 716,
   "art": "prosa"
  },
  {
@@ -4765,7 +4900,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 696,
+  "zeile": 718,
   "art": "prosa"
  },
  {
@@ -4780,7 +4915,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 698,
+  "zeile": 720,
   "art": "prosa"
  },
  {
@@ -4795,7 +4930,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 700,
+  "zeile": 722,
   "art": "prosa"
  },
  {
@@ -4810,7 +4945,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 702,
+  "zeile": 724,
   "art": "prosa"
  },
  {
@@ -4825,7 +4960,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 714,
+  "zeile": 736,
   "art": "prosa"
  },
  {
@@ -4840,7 +4975,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 716,
+  "zeile": 738,
   "art": "prosa"
  },
  {
@@ -4855,7 +4990,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 718,
+  "zeile": 740,
   "art": "prosa"
  },
  {
@@ -4870,7 +5005,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 720,
+  "zeile": 742,
   "art": "prosa"
  },
  {
@@ -4885,7 +5020,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 722,
+  "zeile": 744,
   "art": "prosa"
  },
  {
@@ -4900,7 +5035,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 724,
+  "zeile": 746,
   "art": "prosa"
  },
  {
@@ -4915,7 +5050,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 726,
+  "zeile": 748,
   "art": "prosa"
  },
  {
@@ -4930,7 +5065,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 728,
+  "zeile": 750,
   "art": "prosa"
  },
  {
@@ -4945,7 +5080,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 730,
+  "zeile": 752,
   "art": "prosa"
  },
  {
@@ -4960,7 +5095,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 732,
+  "zeile": 754,
   "art": "prosa"
  },
  {
@@ -4975,7 +5110,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 744,
+  "zeile": 766,
   "art": "prosa"
  },
  {
@@ -4990,7 +5125,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 746,
+  "zeile": 768,
   "art": "prosa"
  },
  {
@@ -5005,7 +5140,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 748,
+  "zeile": 770,
   "art": "prosa"
  },
  {
@@ -5020,7 +5155,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 750,
+  "zeile": 772,
   "art": "prosa"
  },
  {
@@ -5035,7 +5170,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 752,
+  "zeile": 774,
   "art": "prosa"
  },
  {
@@ -5050,7 +5185,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 754,
+  "zeile": 776,
   "art": "prosa"
  },
  {
@@ -5065,7 +5200,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 756,
+  "zeile": 778,
   "art": "prosa"
  },
  {
@@ -5080,7 +5215,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 758,
+  "zeile": 780,
   "art": "prosa"
  },
  {
@@ -5095,7 +5230,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 760,
+  "zeile": 782,
   "art": "prosa"
  },
  {
@@ -5110,7 +5245,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 762,
+  "zeile": 784,
   "art": "prosa"
  },
  {
@@ -5125,7 +5260,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 774,
+  "zeile": 796,
   "art": "prosa"
  },
  {
@@ -5140,7 +5275,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 776,
+  "zeile": 798,
   "art": "prosa"
  },
  {
@@ -5155,7 +5290,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 778,
+  "zeile": 800,
   "art": "prosa"
  },
  {
@@ -5170,7 +5305,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 780,
+  "zeile": 802,
   "art": "prosa"
  },
  {
@@ -5185,7 +5320,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 782,
+  "zeile": 804,
   "art": "prosa"
  },
  {
@@ -5200,7 +5335,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 784,
+  "zeile": 806,
   "art": "prosa"
  },
  {
@@ -5215,7 +5350,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 786,
+  "zeile": 808,
   "art": "prosa"
  },
  {
@@ -5230,7 +5365,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 788,
+  "zeile": 810,
   "art": "prosa"
  },
  {
@@ -5245,7 +5380,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 790,
+  "zeile": 812,
   "art": "prosa"
  },
  {
@@ -5260,7 +5395,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 792,
+  "zeile": 814,
   "art": "prosa"
  },
  {
@@ -5275,7 +5410,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 794,
+  "zeile": 816,
   "art": "prosa"
  },
  {
@@ -5290,7 +5425,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 806,
+  "zeile": 828,
   "art": "prosa"
  },
  {
@@ -5305,7 +5440,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 808,
+  "zeile": 830,
   "art": "prosa"
  },
  {
@@ -5320,7 +5455,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 810,
+  "zeile": 832,
   "art": "prosa"
  },
  {
@@ -5335,7 +5470,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 812,
+  "zeile": 834,
   "art": "prosa"
  },
  {
@@ -5350,7 +5485,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 814,
+  "zeile": 836,
   "art": "prosa"
  },
  {
@@ -5365,7 +5500,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 816,
+  "zeile": 838,
   "art": "prosa"
  },
  {
@@ -5380,7 +5515,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 818,
+  "zeile": 840,
   "art": "prosa"
  },
  {
@@ -5395,7 +5530,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 820,
+  "zeile": 842,
   "art": "prosa"
  },
  {
@@ -5410,7 +5545,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 822,
+  "zeile": 844,
   "art": "prosa"
  },
  {
@@ -5425,7 +5560,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 824,
+  "zeile": 846,
   "art": "prosa"
  },
  {
@@ -5440,7 +5575,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 844,
+  "zeile": 866,
   "art": "prosa"
  },
  {
@@ -5455,7 +5590,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 846,
+  "zeile": 868,
   "art": "prosa"
  },
  {
@@ -5470,7 +5605,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 848,
+  "zeile": 870,
   "art": "prosa"
  },
  {
@@ -5485,7 +5620,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 850,
+  "zeile": 872,
   "art": "prosa"
  },
  {
@@ -5500,7 +5635,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 852,
+  "zeile": 874,
   "art": "prosa"
  },
  {
@@ -5515,7 +5650,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 854,
+  "zeile": 876,
   "art": "prosa"
  },
  {
@@ -5530,7 +5665,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 856,
+  "zeile": 878,
   "art": "prosa"
  },
  {
@@ -5545,7 +5680,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 858,
+  "zeile": 880,
   "art": "prosa",
   "titel": "Pfarrer"
  },
@@ -5561,7 +5696,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 860,
+  "zeile": 882,
   "art": "prosa"
  },
  {
@@ -5576,7 +5711,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 862,
+  "zeile": 884,
   "art": "prosa"
  },
  {
@@ -5591,7 +5726,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 874,
+  "zeile": 896,
   "art": "prosa"
  },
  {
@@ -5606,7 +5741,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 876,
+  "zeile": 898,
   "art": "prosa"
  },
  {
@@ -5621,7 +5756,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 878,
+  "zeile": 900,
   "art": "prosa"
  },
  {
@@ -5636,7 +5771,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 880,
+  "zeile": 902,
   "art": "prosa"
  },
  {
@@ -5651,7 +5786,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 882,
+  "zeile": 904,
   "art": "prosa"
  },
  {
@@ -5666,7 +5801,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 884,
+  "zeile": 906,
   "art": "prosa"
  },
  {
@@ -5681,7 +5816,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 886,
+  "zeile": 908,
   "art": "prosa"
  },
  {
@@ -5696,7 +5831,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 888,
+  "zeile": 910,
   "art": "prosa"
  },
  {
@@ -5711,7 +5846,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 890,
+  "zeile": 912,
   "art": "prosa"
  },
  {
@@ -5726,7 +5861,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 892,
+  "zeile": 914,
   "art": "prosa"
  },
  {
@@ -5741,7 +5876,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 904,
+  "zeile": 926,
   "art": "prosa"
  },
  {
@@ -5756,7 +5891,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 906,
+  "zeile": 928,
   "art": "prosa"
  },
  {
@@ -5771,7 +5906,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 908,
+  "zeile": 930,
   "art": "prosa"
  },
  {
@@ -5786,7 +5921,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 910,
+  "zeile": 932,
   "art": "prosa"
  },
  {
@@ -5801,7 +5936,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 912,
+  "zeile": 934,
   "art": "prosa"
  },
  {
@@ -5816,7 +5951,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 914,
+  "zeile": 936,
   "art": "prosa"
  },
  {
@@ -5831,7 +5966,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 916,
+  "zeile": 938,
   "art": "prosa"
  },
  {
@@ -5846,7 +5981,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 918,
+  "zeile": 940,
   "art": "prosa"
  },
  {
@@ -5861,7 +5996,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 920,
+  "zeile": 942,
   "art": "prosa"
  },
  {
@@ -5876,7 +6011,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 922,
+  "zeile": 944,
   "art": "prosa"
  },
  {
@@ -5891,7 +6026,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 934,
+  "zeile": 956,
   "art": "prosa"
  },
  {
@@ -5906,7 +6041,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 936,
+  "zeile": 958,
   "art": "prosa"
  },
  {
@@ -5921,7 +6056,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 938,
+  "zeile": 960,
   "art": "prosa"
  },
  {
@@ -5936,7 +6071,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 940,
+  "zeile": 962,
   "art": "prosa"
  },
  {
@@ -5951,7 +6086,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 942,
+  "zeile": 964,
   "art": "prosa"
  },
  {
@@ -5966,7 +6101,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 944,
+  "zeile": 966,
   "art": "prosa"
  },
  {
@@ -5981,7 +6116,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 946,
+  "zeile": 968,
   "art": "prosa"
  },
  {
@@ -5996,7 +6131,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 948,
+  "zeile": 970,
   "art": "prosa"
  },
  {
@@ -6011,7 +6146,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 950,
+  "zeile": 972,
   "art": "prosa"
  },
  {
@@ -6026,7 +6161,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 952,
+  "zeile": 974,
   "art": "prosa"
  },
  {
@@ -6041,7 +6176,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 954,
+  "zeile": 976,
   "art": "prosa"
  },
  {
@@ -6056,7 +6191,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 956,
+  "zeile": 978,
   "art": "prosa"
  },
  {
@@ -6071,7 +6206,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 958,
+  "zeile": 980,
   "art": "prosa"
  },
  {
@@ -6086,7 +6221,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 960,
+  "zeile": 982,
   "art": "prosa"
  },
  {
@@ -6101,7 +6236,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 962,
+  "zeile": 984,
   "art": "prosa"
  },
  {
@@ -6116,7 +6251,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 964,
+  "zeile": 986,
   "art": "prosa"
  },
  {
@@ -6131,7 +6266,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 966,
+  "zeile": 988,
   "art": "prosa"
  },
  {
@@ -6146,7 +6281,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 968,
+  "zeile": 990,
   "art": "prosa"
  },
  {
@@ -6161,7 +6296,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 970,
+  "zeile": 992,
   "art": "prosa"
  },
  {
@@ -6176,7 +6311,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 982,
+  "zeile": 1004,
   "art": "prosa"
  },
  {
@@ -6191,7 +6326,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 984,
+  "zeile": 1006,
   "art": "prosa"
  },
  {
@@ -6206,7 +6341,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 986,
+  "zeile": 1008,
   "art": "prosa"
  },
  {
@@ -6221,7 +6356,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 988,
+  "zeile": 1010,
   "art": "prosa"
  },
  {
@@ -6236,7 +6371,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 990,
+  "zeile": 1012,
   "art": "prosa"
  },
  {
@@ -6251,7 +6386,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 992,
+  "zeile": 1014,
   "art": "prosa"
  },
  {
@@ -6266,7 +6401,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 994,
+  "zeile": 1016,
   "art": "prosa"
  },
  {
@@ -6281,7 +6416,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 996,
+  "zeile": 1018,
   "art": "prosa"
  },
  {
@@ -6296,7 +6431,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 998,
+  "zeile": 1020,
   "art": "prosa"
  },
  {
@@ -6311,7 +6446,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1000,
+  "zeile": 1022,
   "art": "prosa"
  },
  {
@@ -6326,7 +6461,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1012,
+  "zeile": 1034,
   "art": "prosa"
  },
  {
@@ -6341,7 +6476,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1014,
+  "zeile": 1036,
   "art": "prosa"
  },
  {
@@ -6356,7 +6491,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1016,
+  "zeile": 1038,
   "art": "prosa"
  },
  {
@@ -6371,7 +6506,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1018,
+  "zeile": 1040,
   "art": "prosa"
  },
  {
@@ -6386,7 +6521,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1020,
+  "zeile": 1042,
   "art": "prosa"
  },
  {
@@ -6401,7 +6536,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1040,
+  "zeile": 1062,
   "art": "prosa"
  },
  {
@@ -6416,7 +6551,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1042,
+  "zeile": 1064,
   "art": "prosa"
  },
  {
@@ -6431,7 +6566,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1044,
+  "zeile": 1066,
   "art": "prosa"
  },
  {
@@ -6446,7 +6581,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1046,
+  "zeile": 1068,
   "art": "prosa"
  },
  {
@@ -6461,7 +6596,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1048,
+  "zeile": 1070,
   "art": "prosa"
  },
  {
@@ -6476,7 +6611,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1050,
+  "zeile": 1072,
   "art": "prosa"
  },
  {
@@ -6491,7 +6626,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1052,
+  "zeile": 1074,
   "art": "prosa"
  },
  {
@@ -6506,7 +6641,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1054,
+  "zeile": 1076,
   "art": "prosa",
   "titel": "Pfarrerin"
  },
@@ -6522,7 +6657,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1056,
+  "zeile": 1078,
   "art": "prosa"
  },
  {
@@ -6537,7 +6672,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1058,
+  "zeile": 1080,
   "art": "prosa"
  },
  {
@@ -6552,7 +6687,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1068,
+  "zeile": 1090,
   "art": "prosa"
  },
  {
@@ -6567,7 +6702,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1070,
+  "zeile": 1092,
   "art": "prosa"
  },
  {
@@ -6582,7 +6717,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1072,
+  "zeile": 1094,
   "art": "prosa"
  },
  {
@@ -6597,7 +6732,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1074,
+  "zeile": 1096,
   "art": "prosa"
  },
  {
@@ -6612,7 +6747,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1076,
+  "zeile": 1098,
   "art": "prosa"
  },
  {
@@ -6627,7 +6762,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1078,
+  "zeile": 1100,
   "art": "prosa"
  },
  {
@@ -6642,7 +6777,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1080,
+  "zeile": 1102,
   "art": "prosa"
  },
  {
@@ -6657,7 +6792,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1082,
+  "zeile": 1104,
   "art": "prosa"
  },
  {
@@ -6672,7 +6807,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1084,
+  "zeile": 1106,
   "art": "prosa"
  },
  {
@@ -6687,7 +6822,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1086,
+  "zeile": 1108,
   "art": "prosa"
  },
  {
@@ -6702,7 +6837,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1096,
+  "zeile": 1118,
   "art": "prosa"
  },
  {
@@ -6717,7 +6852,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1098,
+  "zeile": 1120,
   "art": "prosa"
  },
  {
@@ -6732,7 +6867,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1100,
+  "zeile": 1122,
   "art": "prosa"
  },
  {
@@ -6747,7 +6882,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1102,
+  "zeile": 1124,
   "art": "prosa"
  },
  {
@@ -6762,7 +6897,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1104,
+  "zeile": 1126,
   "art": "prosa"
  },
  {
@@ -6777,7 +6912,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1106,
+  "zeile": 1128,
   "art": "prosa"
  },
  {
@@ -6792,7 +6927,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1108,
+  "zeile": 1130,
   "art": "prosa"
  },
  {
@@ -6807,7 +6942,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1110,
+  "zeile": 1132,
   "art": "prosa"
  },
  {
@@ -6822,7 +6957,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1112,
+  "zeile": 1134,
   "art": "prosa"
  },
  {
@@ -6837,7 +6972,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1114,
+  "zeile": 1136,
   "art": "prosa"
  },
  {
@@ -6852,7 +6987,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1124,
+  "zeile": 1146,
   "art": "prosa"
  },
  {
@@ -6867,7 +7002,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1126,
+  "zeile": 1148,
   "art": "prosa"
  },
  {
@@ -6882,7 +7017,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1128,
+  "zeile": 1150,
   "art": "prosa"
  },
  {
@@ -6897,7 +7032,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1130,
+  "zeile": 1152,
   "art": "prosa"
  },
  {
@@ -6912,7 +7047,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1132,
+  "zeile": 1154,
   "art": "prosa"
  },
  {
@@ -6927,7 +7062,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1134,
+  "zeile": 1156,
   "art": "prosa"
  },
  {
@@ -6942,7 +7077,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1136,
+  "zeile": 1158,
   "art": "prosa"
  },
  {
@@ -6957,7 +7092,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1138,
+  "zeile": 1160,
   "art": "prosa"
  },
  {
@@ -6972,7 +7107,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1140,
+  "zeile": 1162,
   "art": "prosa"
  },
  {
@@ -6987,7 +7122,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1142,
+  "zeile": 1164,
   "art": "prosa"
  },
  {
@@ -7002,7 +7137,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1144,
+  "zeile": 1166,
   "art": "prosa"
  },
  {
@@ -7017,7 +7152,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1146,
+  "zeile": 1168,
   "art": "prosa"
  },
  {
@@ -7032,7 +7167,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1148,
+  "zeile": 1170,
   "art": "prosa"
  },
  {
@@ -7047,7 +7182,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1150,
+  "zeile": 1172,
   "art": "prosa"
  },
  {
@@ -7062,7 +7197,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1152,
+  "zeile": 1174,
   "art": "prosa"
  },
  {
@@ -7077,7 +7212,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1154,
+  "zeile": 1176,
   "art": "prosa"
  },
  {
@@ -7092,7 +7227,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1156,
+  "zeile": 1178,
   "art": "prosa"
  },
  {
@@ -7107,7 +7242,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1166,
+  "zeile": 1188,
   "art": "prosa"
  },
  {
@@ -7122,7 +7257,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1168,
+  "zeile": 1190,
   "art": "prosa"
  },
  {
@@ -7137,7 +7272,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1170,
+  "zeile": 1192,
   "art": "prosa"
  },
  {
@@ -7152,7 +7287,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1172,
+  "zeile": 1194,
   "art": "prosa"
  },
  {
@@ -7167,7 +7302,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1174,
+  "zeile": 1196,
   "art": "prosa"
  },
  {
@@ -7182,7 +7317,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1176,
+  "zeile": 1198,
   "art": "prosa"
  },
  {
@@ -7197,7 +7332,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1178,
+  "zeile": 1200,
   "art": "prosa"
  },
  {
@@ -7212,7 +7347,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1180,
+  "zeile": 1202,
   "art": "prosa"
  },
  {
@@ -7227,7 +7362,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1182,
+  "zeile": 1204,
   "art": "prosa"
  },
  {
@@ -7242,7 +7377,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1184,
+  "zeile": 1206,
   "art": "prosa"
  },
  {
@@ -7257,7 +7392,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1186,
+  "zeile": 1208,
   "art": "prosa"
  },
  {
@@ -17045,7 +17180,7 @@
    "6 · Neu gesammelt *(ungeprüft)*",
    "Aus Themenband Bildung · 2026-12-06"
   ],
-  "zeile": 359,
+  "zeile": 360,
   "art": "zelle"
  },
  {
@@ -17060,7 +17195,7 @@
    "6 · Neu gesammelt *(ungeprüft)*",
    "Aus Themenband Kitas · 2026-12-06"
   ],
-  "zeile": 365,
+  "zeile": 366,
   "art": "zelle"
  },
  {
@@ -20717,551 +20852,208 @@
   "art": "prosa"
  },
  {
-  "name": "Lorenz Wiegand",
-  "alter": 34,
-  "rolle": "Hof Wiegand",
-  "text": "Unterstadt · 20 Milchkühe, Käserei, Eierautomat",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "2 · Die Höfe der Stadt",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt"
-  ],
-  "zeile": 40,
-  "art": "zelle"
- },
- {
-  "name": "Morag Hamilton",
-  "alter": 63,
-  "rolle": "Hof Hamilton",
-  "text": "Unterstadt · Schafe, Hühner, Hofladen",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "2 · Die Höfe der Stadt",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt"
-  ],
-  "zeile": 41,
-  "art": "zelle"
- },
- {
-  "name": "Seumas Urquhart",
-  "alter": 77,
-  "rolle": "Hof Urquhart",
-  "text": "Unterstadt · die älteste Schafherde der Stadt",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "2 · Die Höfe der Stadt",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt"
-  ],
-  "zeile": 42,
-  "art": "zelle"
- },
- {
-  "name": "Tadhg Fournel",
-  "alter": 52,
-  "rolle": "Hof Fournel",
-  "text": "Unterstadt · 30 Milchkühe, Milch an die Molkerei",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "2 · Die Höfe der Stadt",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt"
-  ],
-  "zeile": 43,
-  "art": "zelle"
- },
- {
-  "name": "Isolde Larivière",
-  "alter": 29,
-  "rolle": "Hof Larivière",
-  "text": "Unterstadt · Pensionspferde, Reitplatz",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "2 · Die Höfe der Stadt",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt"
-  ],
-  "zeile": 44,
-  "art": "zelle"
- },
- {
-  "name": "Morven Ducharme",
+  "name": "Alison MacPherson",
   "alter": 58,
-  "rolle": "Hof Ducharme",
-  "text": "Unterstadt · Hochlandrinder in Mutterkuhhaltung",
+  "rolle": "MacPherson-Hof, Weidehof",
+  "text": "Südwesten, jenseits der Firwater, Feldweg 1,8 km · rund 60 Hochlandrinder und Galloways, 150 Schafe und 40 Ziegen alter Rassen; Käse, Butter, Weidefleisch, Wolle; Biogasanlage für den Mist aus dem Winterstall · rund 150 ha Weide und Wiese",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "2 · Die Höfe der Stadt",
+  "abschnitt": "3 · Die Einzelhöfe",
   "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt"
+   "3 · Die Einzelhöfe"
   ],
-  "zeile": 45,
+  "zeile": 7,
   "art": "zelle"
  },
  {
-  "name": "Hugues Dion",
-  "alter": 37,
-  "rolle": "Hof Dion",
-  "text": "Unterstadt · Hühner, Gänse und Enten",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "2 · Die Höfe der Stadt",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt"
-  ],
-  "zeile": 46,
-  "art": "zelle"
- },
- {
-  "name": "Noémie Gillis",
-  "alter": 41,
-  "rolle": "Hof Gillis",
-  "text": "Unterstadt · Milchschafe, Schafkäse",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "2 · Die Höfe der Stadt",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt"
-  ],
-  "zeile": 47,
-  "art": "zelle"
- },
- {
-  "name": "Lorcan Brassard",
-  "alter": 31,
-  "rolle": "Hof Brassard",
-  "text": "Unterstadt · Gemüse, Kräuter, Beerenobst",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "2 · Die Höfe der Stadt",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt"
-  ],
-  "zeile": 48,
-  "art": "zelle"
- },
- {
-  "name": "Elspeth Rochon",
-  "alter": 67,
-  "rolle": "Hof Rochon",
-  "text": "Unterstadt · Jungvieh für andere Höfe",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "2 · Die Höfe der Stadt",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt"
-  ],
-  "zeile": 49,
-  "art": "zelle"
- },
- {
-  "name": "Benoît MacRae",
-  "alter": 45,
-  "rolle": "Hof MacRae",
-  "text": "Unterstadt · Weideschweine",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "2 · Die Höfe der Stadt",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt"
-  ],
-  "zeile": 50,
-  "art": "zelle"
- },
- {
-  "name": "Maëlle Lavallée",
-  "alter": 26,
-  "rolle": "Hof Lavallée",
-  "text": "Unterstadt · Esel und Maultiere, Wanderungen mit Gästen",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "2 · Die Höfe der Stadt",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt"
-  ],
-  "zeile": 51,
-  "art": "zelle"
- },
- {
-  "name": "Stuart Paterson",
-  "alter": 63,
-  "rolle": "Hof Paterson",
-  "text": "Kirchacker, Gebhardtring · Kühe, Pferde, Schafe",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "2 · Die Höfe der Stadt",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt"
-  ],
-  "zeile": 52,
-  "art": "zelle"
- },
- {
-  "name": "Kerr Paterson",
-  "alter": 34,
-  "rolle": "Hof Paterson",
-  "text": "Kirchacker, Gebhardtring · Kühe, Pferde, Schafe",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "2 · Die Höfe der Stadt",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt"
-  ],
-  "zeile": 52,
-  "art": "zelle"
- },
- {
-  "name": "Delyth Robertson",
+  "name": "Fenella Munro",
   "alter": 36,
-  "rolle": "Hof Robertson",
-  "text": "Kirchacker, Gebhardtring · Ziegen, Ziegenkäse, Hofladen",
+  "rolle": "Munro-Hof, Getreidehof mit Steinmühle",
+  "text": "Nordnordosten, Feldweg 0,5 km · Waldstaudenroggen, Fahnenhafer, Dinkel und Braugerste; Mehl, Haferflocken, Bauernbrot; Mühle mit zwei Mahlgängen aus Stein · rund 380 ha Acker",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "2 · Die Höfe der Stadt",
+  "abschnitt": "3 · Die Einzelhöfe",
   "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt"
+   "3 · Die Einzelhöfe"
   ],
-  "zeile": 53,
+  "zeile": 8,
   "art": "zelle"
  },
  {
-  "name": "Màiri Charron",
-  "alter": 55,
-  "rolle": "Hof Charron",
-  "text": "Kirchacker, an Muirnes Trift · Angoraziegen, Mohair",
+  "name": "Lachie Munro",
+  "alter": 7,
+  "rolle": "Munro-Hof, Getreidehof mit Steinmühle",
+  "text": "Nordnordosten, Feldweg 0,5 km · Waldstaudenroggen, Fahnenhafer, Dinkel und Braugerste; Mehl, Haferflocken, Bauernbrot; Mühle mit zwei Mahlgängen aus Stein · rund 380 ha Acker",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "2 · Die Höfe der Stadt",
+  "abschnitt": "3 · Die Einzelhöfe",
   "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt"
+   "3 · Die Einzelhöfe"
   ],
-  "zeile": 54,
+  "zeile": 8,
   "art": "zelle"
  },
  {
-  "name": "Gaël Dumont",
-  "alter": 60,
-  "rolle": "Hof Dumont",
-  "text": "Kirchacker, an Muirnes Trift · rund 300 Schafe; Karine Ouellet hütet sie",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "2 · Die Höfe der Stadt",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt"
-  ],
-  "zeile": 55,
-  "art": "zelle"
- },
- {
-  "name": "Gráinne Turcotte",
-  "alter": 58,
-  "rolle": "Hof Turcotte",
-  "text": "Kirchacker, an Muirnes Trift · Milchziegen, Seife und Ziegenmilch",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "2 · Die Höfe der Stadt",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt"
-  ],
-  "zeile": 56,
-  "art": "zelle"
- },
- {
-  "name": "Iolo Asselin",
-  "alter": 57,
-  "rolle": "Hof Asselin",
-  "text": "Kirchacker, an Muirnes Trift · Schafe und Hütehunde",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "2 · Die Höfe der Stadt",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt"
-  ],
-  "zeile": 57,
-  "art": "zelle"
- },
- {
-  "name": "Oonagh Bérubé",
-  "alter": 38,
-  "rolle": "Hof Bérubé",
-  "text": "Kirchacker, Hof im Wäldchen · Kaltblüter zum Holzrücken",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "2 · Die Höfe der Stadt",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt"
-  ],
-  "zeile": 58,
-  "art": "zelle"
- },
- {
-  "name": "Padraig Lemay",
-  "alter": 70,
-  "rolle": "Hof Lemay",
-  "text": "Kirchacker, Hof in der Wiese · Heu und Grummet für die Stadt",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "2 · Die Höfe der Stadt",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt"
-  ],
-  "zeile": 59,
-  "art": "zelle"
- },
- {
-  "name": "Teàrlach Gauvin",
-  "alter": 33,
-  "rolle": "Hof Gauvin",
-  "text": "Kirchacker, Hof in der Wiese · 15 Milchkühe, Joghurt und Quark",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "2 · Die Höfe der Stadt",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt"
-  ],
-  "zeile": 60,
-  "art": "zelle"
- },
- {
-  "name": "Tadhg Fournel",
-  "alter": 52,
-  "rolle": "Bauer",
-  "text": "melkt 30 Kühe, die größte Herde der Stadt, und liefert alles an die Molkerei der Höfe. Spielt in der Pipe Band die Trommel und übt im Stall, weil die Kühe sich nicht beschweren.",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "Die Menschen",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt",
-   "Die Menschen"
-  ],
-  "zeile": 74,
-  "art": "prosa"
- },
- {
-  "name": "Isolde Larivière",
+  "name": "Gabin Boudreau",
   "alter": 29,
-  "rolle": "Pferdewirtin",
-  "text": "hat Pensionspferde aus der ganzen Stadt im Stall und gibt am Abend Reitstunden für Erwachsene, die es als Kind nie durften. Will eine überdachte Reithalle und spart dafür seit fünf Jahren.",
+  "rolle": "Boudreau-Hof, Kartoffelhof",
+  "text": "Norden, Feldweg 2,5 km zur Ategnatastraße · alte Kartoffelsorten auf rund 90 ha, Futterhafer für die Pferde der Stadt auf rund 30 ha; Pflanzkartoffeln für die Höfe und Gärten des Tals · rund 120 ha Acker",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "Die Menschen",
+  "abschnitt": "3 · Die Einzelhöfe",
   "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt",
-   "Die Menschen"
+   "3 · Die Einzelhöfe"
   ],
-  "zeile": 76,
-  "art": "prosa"
+  "zeile": 9,
+  "art": "zelle"
  },
  {
-  "name": "Morven Ducharme",
+  "name": "Berthe Fréchette",
+  "alter": 87,
+  "rolle": "Boudreau-Hof, Kartoffelhof",
+  "text": "Norden, Feldweg 2,5 km zur Ategnatastraße · alte Kartoffelsorten auf rund 90 ha, Futterhafer für die Pferde der Stadt auf rund 30 ha; Pflanzkartoffeln für die Höfe und Gärten des Tals · rund 120 ha Acker",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "3 · Die Einzelhöfe",
+  "kopf": [
+   "3 · Die Einzelhöfe"
+  ],
+  "zeile": 9,
+  "art": "zelle"
+ },
+ {
+  "name": "Alison MacPherson",
   "alter": 58,
   "rolle": "Bäuerin",
-  "text": "hält Hochlandrinder, die das ganze Jahr draußen stehen, und kennt jedes beim Namen, obwohl sie sie verkauft. Hat zwanzig Jahre als Buchhalterin in der Stadtverwaltung gearbeitet, bevor sie den Hof der Tante übernahm.",
+  "text": "steht für den Hof auf dem Wochenmarkt; Mutter von Rhiannon und ihrem Bruder.",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt",
+   "3 · Die Einzelhöfe",
    "Die Menschen"
   ],
-  "zeile": 78,
+  "zeile": 20,
   "art": "prosa"
  },
  {
-  "name": "Hugues Dion",
-  "alter": 37,
-  "rolle": "Geflügelhalter",
-  "text": "hält Hühner, Gänse und Enten auf der Streuobstwiese; die Bestellliste für die Weihnachtsgänse hängt schon im Sommer. Restauriert in der Scheune alte Holzschlitten.",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "Die Menschen",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt",
-   "Die Menschen"
-  ],
-  "zeile": 80,
-  "art": "prosa"
- },
- {
-  "name": "Noémie Gillis",
-  "alter": 41,
-  "rolle": "Schäferin und Käserin",
-  "text": "melkt Schafe und macht daraus einen weichen Käse, der seit zwei Jahren beim Käsepreis antritt und dort schon zweimal Dritter wurde.",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "Die Menschen",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt",
-   "Die Menschen"
-  ],
-  "zeile": 82,
-  "art": "prosa"
- },
- {
-  "name": "Lorcan Brassard",
-  "alter": 31,
-  "rolle": "Gemüsebauer",
-  "text": "hat den Hof der Großeltern von Kühen auf Gemüse umgestellt und zieht im Frühbeet Salat, wenn draußen noch Schnee liegt. Spricht mit den Wirten über die Karte, bevor er sät.",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "Die Menschen",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt",
-   "Die Menschen"
-  ],
-  "zeile": 84,
-  "art": "prosa"
- },
- {
-  "name": "Elspeth Rochon",
-  "alter": 67,
+  "name": "Margaux Munro",
+  "alter": 62,
   "rolle": "Bäuerin",
-  "text": "zieht Kälber für fünf andere Höfe auf und ist im Juni die Erste, die mit ihrer Herde am Fuß der Ostalmen steht. Schreibt seit vierzig Jahren für jedes Tier ein Heft und hat noch keines weggeworfen.",
+  "text": "hat vor vierzig Jahren aus dem Warmen Land in die Mühle eingeheiratet und führt heute die Bücher und den Hofladen. Singt im Kirchenchor und hört dabei die Mühle nicht mehr, sagt sie.",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt",
+   "3 · Die Einzelhöfe",
    "Die Menschen"
   ],
-  "zeile": 86,
+  "zeile": 22,
   "art": "prosa"
  },
  {
-  "name": "Benoît MacRae",
-  "alter": 45,
+  "name": "Fenella Munro",
+  "alter": 36,
+  "rolle": "Müllerin",
+  "text": "hat das Müllerhandwerk gelernt und mahlt seit fünf Jahren selbst. Will die alte Wassermühle wieder in Gang bringen.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "3 · Die Einzelhöfe",
+   "Die Menschen"
+  ],
+  "zeile": 24,
+  "art": "prosa"
+ },
+ {
+  "name": "Lachie Munro",
+  "alter": 7,
+  "rolle": "Schüler",
+  "text": "Sohn von Fenella; sammelt die Steine, die beim Pflügen hochkommen, und legt sie in einer Reihe an den Feldweg.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "3 · Die Einzelhöfe",
+   "Die Menschen"
+  ],
+  "zeile": 26,
+  "art": "prosa"
+ },
+ {
+  "name": "Yves Boudreau",
+  "alter": 63,
   "rolle": "Bauer",
-  "text": "hält seine Schweine auf der Weide und im Wäldchen und liefert an Finlay Grant und Cédric Gagné. War Koch in einem Hotel im Warmen Land und räuchert heute selbst.",
+  "text": "fährt den Kartoffelroder und kennt jede der alten Sorten am Geschmack, auch roh. Repariert seine Maschinen selbst und hat noch nie eine weggegeben.",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt",
+   "3 · Die Einzelhöfe",
    "Die Menschen"
   ],
-  "zeile": 88,
+  "zeile": 28,
   "art": "prosa"
  },
  {
-  "name": "Maëlle Lavallée",
-  "alter": 26,
-  "rolle": "Eselführerin",
-  "text": "geht mit Gästen und Eseln auf den Burghügel und im Sommer bis zu den Almen; die Esel tragen das Gepäck, die Kinder führen. Hat Agrarwirtschaft studiert und schreibt nebenbei an einem Buch über die Säumerwege.",
+  "name": "Gabin Boudreau",
+  "alter": 29,
+  "rolle": "Landwirt",
+  "text": "Sohn; hat Agrarwirtschaft studiert und bringt die Pflanzkartoffeln jedes Frühjahr selbst in die Kleingärten. Spielt im Winter Eishockey in der zweiten Mannschaft.",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt",
+   "3 · Die Einzelhöfe",
    "Die Menschen"
   ],
-  "zeile": 90,
+  "zeile": 30,
   "art": "prosa"
  },
  {
-  "name": "Màiri Charron",
-  "alter": 55,
-  "rolle": "Bäuerin",
-  "text": "hält Angoraziegen an Muirnes Trift und verkauft die Wolle an die Strickerinnen der Unterstadt. Strickt selbst nicht und sagt, das sei ihr zu langsam.",
+  "name": "Berthe Fréchette",
+  "alter": 87,
+  "rolle": "Großmutter",
+  "text": "Mutter von Johanne Boudreau; schält jeden Abend die Kartoffeln für das Essen und sortiert dabei nach Sorte. Hat das Saatgut der ältesten Sorte im Krieg durch einen Winter gerettet und spricht nicht viel darüber.",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt",
+   "3 · Die Einzelhöfe",
    "Die Menschen"
   ],
-  "zeile": 92,
+  "zeile": 32,
   "art": "prosa"
  },
  {
-  "name": "Gaël Dumont",
-  "alter": 60,
-  "rolle": "Schafhalter",
-  "text": "hat die größte Schafherde der Stadt und lässt Karine Ouellet sie hüten, weil er seit einem Sturz nicht mehr weit gehen kann. Führt die Buchhaltung beider Höfe am Küchentisch.",
+  "name": "Clodagh Lindberg",
+  "alter": 47,
+  "rolle": "Imkerin",
+  "text": "Frau von Antke Lindberg; hält die Bienen und zieht die Kerzen. Sitzt im Imkerverein im Vorstand und streitet dort am liebsten über Königinnen.",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt",
+   "3 · Die Einzelhöfe",
    "Die Menschen"
   ],
-  "zeile": 94,
+  "zeile": 34,
   "art": "prosa"
  },
  {
-  "name": "Oonagh Bérubé",
-  "alter": 38,
-  "rolle": "Holzrückerin",
-  "text": "rückt mit zwei Kaltblütern im Stadtwald für das Revier Stadtwald, wo Maschinen den Boden zerstören würden. Hat die Pferde aus dem Warmen Land geholt und auf Gälisch umgewöhnt.",
+  "name": "Ailbhe Lindberg",
+  "alter": 16,
+  "rolle": "Schülerin",
+  "text": "hilft an den Adventswochenenden beim Selberschlagen und bindet die Bäume ins Netz, schneller als jeder Erwachsene.",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt",
+   "3 · Die Einzelhöfe",
    "Die Menschen"
   ],
-  "zeile": 96,
+  "zeile": 36,
   "art": "prosa"
  },
  {
-  "name": "Padraig Lemay",
-  "alter": 70,
-  "rolle": "Bauer",
-  "text": "mäht die Wiesen in Kirchacker, kennt jeden Hang im Viertel und weiß, wann das Heu trocken genug ist, ohne es anzufassen. Bringt seiner Enkelin das Mähen mit der Sense bei.",
+  "name": "Daire Lindberg",
+  "alter": 12,
+  "rolle": "Schüler",
+  "text": "will Förster werden und hat jedem Baum auf dem Hof eine Nummer gegeben.",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt",
+   "3 · Die Einzelhöfe",
    "Die Menschen"
   ],
-  "zeile": 98,
-  "art": "prosa"
- },
- {
-  "name": "Teàrlach Gauvin",
-  "alter": 33,
-  "rolle": "Bauer",
-  "text": "hat den Hof seines Onkels übernommen und macht aus der Milch Joghurt und Quark in Gläsern mit Pfand, die er dienstags selbst in die Läden der Stadt fährt. Spielt im Winter Curling und ist im Club der Einzige, der morgens schon gemolken hat.",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "Die Menschen",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt",
-   "Die Menschen"
-  ],
-  "zeile": 100,
-  "art": "prosa"
- },
- {
-  "name": "Gráinne Turcotte",
-  "alter": 58,
-  "rolle": "Ziegenhalterin",
-  "text": "siedet aus der Milch ihrer Ziegen Seife und verkauft sie im Hofladen von Delyth Robertson. War früher Chemielaborantin im Heizkraftwerk und rechnet jedes Rezept auf das Gramm genau.",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "Die Menschen",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt",
-   "Die Menschen"
-  ],
-  "zeile": 102,
-  "art": "prosa"
- },
- {
-  "name": "Iolo Asselin",
-  "alter": 57,
-  "rolle": "Schäfer und Hundeführer",
-  "text": "bildet Hütehunde aus, für die Höfe der Stadt und für die Hirten auf den Almen, und hält dazu eine kleine Herde zum Üben. Gewinnt mit seinen Hunden jeden Sommer das Hüten auf dem Almfest und tut, als sei es ihm egal.",
-  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
-  "abschnitt": "Die Menschen",
-  "kopf": [
-   "Teil I · Höfe",
-   "2 · Die Höfe der Stadt",
-   "Die Menschen"
-  ],
-  "zeile": 104,
+  "zeile": 38,
   "art": "prosa"
  },
  {

@@ -671,6 +671,28 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 **Eoin Rivière (67), Tankstelle auf dem Salzpass** — nur von Mai bis Oktober offen; verkauft dort oben seit vierzig Sommern Schneeketten und kocht Kaffee.
 
+### Einzelhöfe
+
+*vier Höfe an den Fluren vor der Stadt, je mit Wohnhaus, Scheune und Stall und einem eigenen Feldweg*
+
+**Margaux Munro (62), Bäuerin** — hat vor vierzig Jahren aus dem Warmen Land in die Mühle eingeheiratet und führt heute die Bücher und den Hofladen. Singt im Kirchenchor und hört dabei die Mühle nicht mehr, sagt sie.
+
+**Fenella Munro (36), Müllerin** — hat das Müllerhandwerk gelernt und mahlt seit fünf Jahren selbst. Will die alte Wassermühle wieder in Gang bringen.
+
+**Lachie Munro (7), Schüler** — Sohn von Fenella; sammelt die Steine, die beim Pflügen hochkommen, und legt sie in einer Reihe an den Feldweg.
+
+**Yves Boudreau (63), Bauer** — fährt den Kartoffelroder und kennt jede der alten Sorten am Geschmack, auch roh. Repariert seine Maschinen selbst und hat noch nie eine weggegeben.
+
+**Gabin Boudreau (29), Landwirt** — Sohn; hat Agrarwirtschaft studiert und bringt die Pflanzkartoffeln jedes Frühjahr selbst in die Kleingärten. Spielt im Winter Eishockey in der zweiten Mannschaft.
+
+**Berthe Fréchette (87), Großmutter** — Mutter von Johanne Boudreau; schält jeden Abend die Kartoffeln für das Essen und sortiert dabei nach Sorte. Hat das Saatgut der ältesten Sorte im Krieg durch einen Winter gerettet und spricht nicht viel darüber.
+
+**Clodagh Lindberg (47), Imkerin** — Frau von Antke Lindberg; hält die Bienen und zieht die Kerzen. Sitzt im Imkerverein im Vorstand und streitet dort am liebsten über Königinnen.
+
+**Ailbhe Lindberg (16), Schülerin** — hilft an den Adventswochenenden beim Selberschlagen und bindet die Bäume ins Netz, schneller als jeder Erwachsene.
+
+**Daire Lindberg (12), Schüler** — will Förster werden und hat jedem Baum auf dem Hof eine Nummer gegeben.
+
 ---
 
 ## Klosterbrunn

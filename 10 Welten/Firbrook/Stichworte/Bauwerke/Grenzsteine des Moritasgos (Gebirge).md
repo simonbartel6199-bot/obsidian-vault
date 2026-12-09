@@ -50,5 +50,3 @@ Grenzsteine auf den Almen zwischen Vorland und Kessel, zum Teil erhalten
 - [[Stadtbuch]]
   - [[Stadtbuch#Steckbrief]]
   - [[Stadtbuch#Die vier Außengebiete]]
-- [[Themenband_Land_Alm_und_Forstwirtschaft]]
-  - [[Themenband_Land_Alm_und_Forstwirtschaft#1 · Überblick]]

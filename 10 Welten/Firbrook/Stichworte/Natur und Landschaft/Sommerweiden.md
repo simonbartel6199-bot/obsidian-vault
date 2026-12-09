@@ -40,8 +40,3 @@ Talbecken · alles im Becken außer der Stadt, mit Glenhaven und dem Kranichsee
 - [[Terminregister]]
   - [[Terminregister#Sommer]]
   - [[Terminregister#Herbst]]
-- [[Themenband_Land_Alm_und_Forstwirtschaft]]
-  - [[Themenband_Land_Alm_und_Forstwirtschaft#1 · Überblick]]
-  - [[Themenband_Land_Alm_und_Forstwirtschaft#2 · Die Höfe der Stadt]]
-- [[Zahlenregister]]
-  - [[Zahlenregister#8 · Land-, Alm- und Forstwirtschaft]]

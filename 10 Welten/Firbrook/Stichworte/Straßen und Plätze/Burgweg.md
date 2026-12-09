@@ -63,7 +63,5 @@ vom Fuß des Hügels in einem weiten Bogen durch das Torhaus bis zum Zwingertor
   - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#11 · Wenn die Glocken läuten]]
-- [[Themenband_Land_Alm_und_Forstwirtschaft]]
-  - [[Themenband_Land_Alm_und_Forstwirtschaft#2 · Die Höfe der Stadt]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#5 · Unterstadt]]

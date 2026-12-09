@@ -17,10 +17,10 @@ Einzelhof im Norden, Kartoffelhof
 ## Stichworte
 - Art: Einzelhof im Norden, Kartoffelhof
 - Alte Kartoffelsorten · Johanne Boudreau (60)
-- Getreide baut nur der Munro-Hof an, Kartoffeln der Boudreau-Hof, Christbäume der Lindberg-Hof.
+- Die Kartoffeln vom Boudreau-Hof reichen für das ganze Tal, und ohne seine Pflanzkartoffeln hätten die Kleingärten in Gartenfeld keine.
 
 ## Verbunden mit
-- [[Tal]] · [[Johanne Boudreau]] · [[Munro-Hof]] · [[Lindberg-Hof]]
+- [[Tal]] · [[Johanne Boudreau]] · [[Gartenfeld]] · [[Gabin Boudreau]] · [[Berthe Fréchette]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -30,4 +30,4 @@ Einzelhof im Norden, Kartoffelhof
 - [[Stadtbuch]]
   - [[Stadtbuch#Höfe]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
-  - [[Themenband_Land_Alm_und_Forstwirtschaft#1 · Überblick]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#3 · Die Einzelhöfe]]
