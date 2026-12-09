@@ -23,6 +23,7 @@ Seit die Kathedrale am Markt in den Himmel wächst, wirkt die romanische Kloster
 - Abschnitt: Das Rathaus (1584–1612)
 - Abschnitt: Die Hexenprozesse (1591–1597)
 - Abschnitt: Erdbeben und Kuppel (1601–1626)
+- Abschnitt: Der Fürst und die neue Lehre (1619)
 - Abschnitt: Die Söldner (1632)
 - Abschnitt: Der Brand in der Unterstadt (1667)
 - Abschnitt: Der Hungerwinter (1689)
@@ -43,5 +44,5 @@ Seit die Kathedrale am Markt in den Himmel wächst, wirkt die romanische Kloster
   - [[Geschichtsbuch#Das Rathaus (1584–1612)]]
   - [[Geschichtsbuch#Die Hexenprozesse (1591–1597)]]
   - [[Geschichtsbuch#Erdbeben und Kuppel (1601–1626)]]
-  - [[Geschichtsbuch#Die Söldner (1632)]]
-  - … und 2 weitere Abschnitte
+  - [[Geschichtsbuch#Der Fürst und die neue Lehre (1619)]]
+  - … und 3 weitere Abschnitte

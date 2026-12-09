@@ -23,6 +23,7 @@ der Kirchplatz vor der Kirche der Gärtner
 
 ## Fundstellen
 - [[Viertelband_Gartenfeld]]
+  - [[Viertelband_Gartenfeld#1619 · Die Gärtnerkirche wird evangelisch]]
   - [[Viertelband_Gartenfeld#Die Straßen]]
   - [[Viertelband_Gartenfeld#7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Gartenfeld#Im Wohngebiet]]

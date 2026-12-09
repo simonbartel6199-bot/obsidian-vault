@@ -65,7 +65,7 @@ der Platz vor der Kirche
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#Zur Unterstadt: über die Ategnatastraße]]
 - [[Viertelband_Ost]]
-  - [[Viertelband_Ost#17. Jahrhundert · Die Feldkirche wird evangelisch]]
+  - [[Viertelband_Ost#Um 1620 · Die Feldkirche wird evangelisch]]
   - [[Viertelband_Ost#6 · Verkehr im Viertel]]
   - [[Viertelband_Ost#7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Ost#Zur Unterstadt: die Felder der Alten]]

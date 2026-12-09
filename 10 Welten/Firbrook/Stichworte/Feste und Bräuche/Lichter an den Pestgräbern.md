@@ -18,20 +18,22 @@ Lichter an den Pestgräbern von 1566
 - Rahmen: Allerseelen, 2. November, abends
 - Ort: Kirchacker, Kirchhof der Feldkirche
 - Ausrichter: Leute von Kirchacker
+- Die Pestgräber im Kirchhof der Feldkirche liegen weiter, wo sie liegen, und an Allerseelen kommen die Familien beider Seiten.
 - Ilka Vaughan geht mit jeder Klasse einmal zur Hauptwache und einmal zu den Pestgräbern; Jeff Trainer, der Hausmeister, trainiert nachmittags die D-Jugend.
 - Im Kirchhof liegen die Pestgräber von 1566 und der Feldpfarrer Eanna.
 - Tabea Reinhardt (37), Pfarrerin der Feldkirche — kam vor sechs Jahren ins Tal; hält am Allerseelenabend die Andacht an den Pestgräbern und liest die Namen, die noch zu lesen sind. *(Buch der Menschen)*
 - November stellen die Leute von Kirchacker Lichter an die Pestgräber von 1566, und Pfarrerin Tabea Reinhardt liest die Namen, die noch zu lesen sind (Terminregister).
 - Bergmesse zum Hüttenschluss an der Karseehütte, Erntedank mit dem Kranz der Landfrauen in der Kathedrale und unter freiem Himmel im Gastgarten am Anger in Neelville, an Allerseelen die Lichter an den Pestgräbern.
 - Der Friseur Laurie Atkinson (33) geht einmal in der Woche ins Pflegeheim, und im Blumenladen am Kirchhof verkauft Sinéad Farrell (43) an Allerseelen die Lichter für die Pestgräber.
-- An Allerseelen gehen Familien aus der Unterstadt an die Pestgräber an der Feldkirche.
 
 ## Verbunden mit
-- [[Die zweite Pest (1566)]] · [[Kirchacker]] · [[Sinéad Farrell]] · [[Ilka Vaughan]] · [[Jeff Trainer]] · [[Tabea Reinhardt]] · [[Neelville]] · [[Laurie Atkinson]] · [[Unterstadt]]
+- [[Die zweite Pest (1566)]] · [[Kirchacker]] · [[Sinéad Farrell]] · [[Ilka Vaughan]] · [[Jeff Trainer]] · [[Tabea Reinhardt]] · [[Neelville]] · [[Laurie Atkinson]]
 
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Herbst]]
+- [[Geschichtsbuch]]
+  - [[Geschichtsbuch#Der Fürst und die neue Lehre (1619)]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]
   - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]

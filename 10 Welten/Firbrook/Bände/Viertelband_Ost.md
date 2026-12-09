@@ -52,9 +52,9 @@ Nach der Schlacht auf den Totenmatten sammelt Eporedorix seine Männer auf der g
 Als die Pest zurückkehrt und der Kirchhof der Unterstadt voll ist, begräbt der Feldpfarrer **Eanna** die Toten der Unterstadt im Kirchhof der Feldkirche, Reihe um Reihe, und läutet für jeden die kleine Glocke im Turm. Er selbst stirbt im Winter und liegt am Ende der letzten Reihe.
 > **Was das bedeutet:** Die ältesten Gräber im Kirchhof der Feldkirche sind die der Pest von 1566; am Allerseelentag stellen die Leute von Kirchacker dort Lichter auf.
 
-### 17. Jahrhundert · Die Feldkirche wird evangelisch
+### Um 1620 · Die Feldkirche wird evangelisch
 
-Im 17. Jahrhundert wenden sich die Bauern, die bei der Feldkirche ihre Äcker haben, dem neuen Glauben zu, und die Feldkirche wird evangelisch; die Kirche der Unterstadt am Dónalsplatz bleibt katholisch.
+Nachdem Fürst Hywel 1619 zur neuen Lehre übergetreten ist, wenden sich die Bauern, die bei der Feldkirche ihre Äcker haben, ihr zu, und die Feldkirche wird evangelisch; die Kirche der Unterstadt am Dónalsplatz bleibt katholisch *(Entwurf)*.
 > **Was das bedeutet:** Die Feldkirche ist bis heute die evangelische Pfarrkirche von Kirchacker.
 
 ### 1741 · Die Leute von Ollersgrund

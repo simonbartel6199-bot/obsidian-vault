@@ -91,6 +91,7 @@
 | **1591–1597** | **Die Hexenprozesse:** Nach Missernten und Viehsterben werden Frauen aus dem Vorland und dem Kessel angeklagt; elf werden hingerichtet, bis der Abt des Klosters und der Rat die Prozesse beenden |
 | **1601** | Erdbeben; Risse in der Vierung der Kathedrale |
 | **1618–1626** | Wiederaufbau der Vierung mit der Kuppel |
+| **1619** | **Der Fürst und die neue Lehre:** Fürst Hywel tritt zur neuen Lehre über, die Burgkapelle mit ihm; Gartenfeld, Neelville und die Feldkirche werden evangelisch, die Stadt bleibt beim Bischof *(Entwurf)* |
 | **1632** | Belagerung der Stadt durch Söldner von jenseits der Pässe; die Stadt kauft sich frei |
 | **1667** | Großbrand in der Unterstadt; zwei Gassen brennen nieder |
 | **1689** | Hungerwinter: Die Pässe bleiben bis Juni gesperrt |
@@ -550,6 +551,12 @@ Die Zwölfte ist **Morven**, eine Hebamme aus dem Kessel, die halb Vorland und K
 ### Erdbeben und Kuppel (1601–1626)
 
 Im Jahr 1601 bebt die Erde. In der Stadt stürzen Schornsteine, und in der Vierung der Kathedrale reißen die Pfeiler. Siebzehn Jahre lang stehen Gerüste in der Kirche. Ab 1618 ersetzt Baumeister **Lorcan** die gerissene Vierung durch etwas, das im Tal niemand je gesehen hat: eine **Kuppel**, rund und hoch über dem Kreuz der Kirche, mit einer Laterne obenauf. Als sie 1626 fertig ist, steht über der Kathedrale ein neues Zeichen, halb noch Gotik, halb schon etwas Neues.
+
+### Der Fürst und die neue Lehre (1619) *(Entwurf)*
+
+Fürst **Hywel** lernt die neue Lehre auf einer Reise jenseits der Pässe kennen und bringt sie mit nach Hause. Sie gefällt ihm aus einem Grund, den er nicht gern ausspricht: Ein Bischof unter seiner Burg hat ihm nie gefallen, und die neue Lehre braucht keinen. Im Jahr 1619 lässt er in der Burgkapelle zum ersten Mal evangelisch Gottesdienst halten. Die Gärtner vor der Stadt, die Höfe im Vorland und die Bauern bei der Feldkirche hören ihn, und innerhalb weniger Jahre werden Gartenfeld, Neelville und die Feldkirche evangelisch. Die Stadt bleibt beim Bischof, und das Kloster bleibt, was es war.
+
+Einen Krieg gibt es darüber nicht. Das Tal hat die Pest von 1566 und die Prozesse von 1597 nicht vergessen, und keiner will noch einmal Gräber nach einem Streit um Worte. Die Pestgräber im Kirchhof der Feldkirche liegen weiter, wo sie liegen, und an Allerseelen kommen die Familien beider Seiten. Spätere Fürsten kehren zum alten Glauben zurück; die Gemeinden bleiben evangelisch.
 
 ### Die Söldner (1632)
 

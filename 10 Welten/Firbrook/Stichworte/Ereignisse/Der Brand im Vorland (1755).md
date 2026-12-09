@@ -37,6 +37,7 @@ Großbrand in Neelville, ausgelöst durch einen Blitz in eine Scheune
   - [[Ortsband_Glenhaven#1491 — Der Brand]]
   - [[Ortsband_Glenhaven#Zu Neelville: Spott und Hilfe]]
 - [[Ortsband_Neelville]]
+  - [[Ortsband_Neelville#1619 — Die Kirche am Anger wird evangelisch]]
   - [[Ortsband_Neelville#1755 — Der Brand]]
   - [[Ortsband_Neelville#3 · Struktur]]
   - [[Ortsband_Neelville#Die Dorfwehr]]
