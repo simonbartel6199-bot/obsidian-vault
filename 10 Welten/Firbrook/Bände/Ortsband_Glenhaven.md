@@ -280,14 +280,14 @@ Die Menschen von Glenhaven stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Höfe | Deirdre Ó Laoghaire (82), Altbäuerin |
 | Höfe | Colm Ó Laoghaire (57), Rancher |
 | Höfe | Áine Ó Laoghaire (23), Reitlehrerin |
-| Höfe | Franz Ohse (55), Rancher |
+| Höfe | Franz Ohse (36), Rancher |
 | Höfe | Mylène Paradis (46), Rancherin |
 | Höfe | Gordon Lyons (73), Altbauer |
 | Höfe | Struan Lyons (39), Rancher |
 | Höfe | Roxanne Leduc (44), Pferdezüchterin |
 | Höfe | Kyle Giguère (28), Hirte |
 | Höfe | Rowan Paradis (12), Schülerin |
-| Höfe | Konstantin Opel (54), Käser |
+| Höfe | Konstantin Opel (35), Käser |
 | Höfe | Fearghal Cyr (47), Hufschmied |
 | Höfe | Ysaline Cyr (15), Schülerin |
 | Höfe | Odette Leduc (80), Großmutter |

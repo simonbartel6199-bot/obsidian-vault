@@ -145,12 +145,12 @@ Die vier Einzelhöfe liegen 2 bis 2,8 km vor der Stadt an den Fluren. Jeder hat 
 | Ranch | Wer | Was sie hält | Auf die Alm |
 |---|---|---|---|
 | **Ranch Ó Laoghaire** | Colm Ó Laoghaire (57); Deirdre Ó Laoghaire (82); Áine Ó Laoghaire (23) mit der Reitschule | rund 120 Rinder (Aberdeen Angus; Mutterkühe mit Kälbern und Jungvieh), Reitpferde | Rinder auf die Ostalmen; Colm treibt beim Abtrieb als Erster durchs Dorf |
-| **Ranch Ohse** | Franz Ohse (55), Konstantin Opel (54) | rund 35 Milchkühe (Original Braunvieh), Käserei in der Scheune | Kühe bleiben unten, das Jungvieh geht hinauf |
+| **Ranch Ohse** | Franz Ohse (36), Konstantin Opel (35) | rund 35 Milchkühe (Original Braunvieh), Käserei in der Scheune | Kühe bleiben unten, das Jungvieh geht hinauf |
 | **Ranch Paradis**, am Biberweiher | Mylène Paradis (46); Rowan Paradis (12) | rund 80 Rinder (Salers), 15 Pferde | Rinder mit Kyle Giguère hinauf; Mylène führt die Abtriebe der kleineren Höfe zusammen |
 | **Ranch Lyons** | Struan Lyons (39); Gordon Lyons (73) | rund 60 Rinder (Welsh Black), 300 Schafe | alles hinauf |
 | **Ranch Leduc** | Roxanne Leduc (44), Fearghal Cyr (47), Ysaline Cyr (15), Odette Leduc (80) | rund 40 Kaltblüter (Ardenner) für Wald und Pferdeomnibus | Jungpferde hinauf, Stuten und Arbeitspferde bleiben unten |
 
-Die fünf Ranches liegen am Ortsrand mit großen Scheunen, Stall und Koppeln, zum Ortsinneren gedreht. Sie haben die meiste Weide im Kessel und den kürzesten Weg auf die Ostalmen: Das Vieh geht im Juni direkt vom Dorf hinauf und kommt im September beim Almabtrieb durchs Dorf zurück. Alle fünf gehören zur Almgenossenschaft Sommerweiden; mit Jungvieh, Schafen und Ziegen aus der Stadt stehen dort im Sommer rund 380 Rinder, 1.200 Schafe und 250 Ziegen. Kyle Giguère hütet für alle fünf, im Sommer aus einer Almhütte, im Winter aus der Kammer über Leducs Stall.
+Die fünf Ranches liegen am Ortsrand mit großen Scheunen, Stall und Koppeln, zum Ortsinneren gedreht. Sie haben die meiste Weide im Kessel und den kürzesten Weg auf die Ostalmen: Das Vieh geht im Juni direkt vom Dorf hinauf und kommt im September beim Almabtrieb durchs Dorf zurück. Alle fünf gehören zur Almgenossenschaft Sommerweiden; mit Jungvieh, Schafen und Ziegen aus der Stadt stehen dort im Sommer rund 380 Rinder, 1.200 Schafe und 250 Ziegen. Kyle Giguère hütet für alle fünf, im Sommer aus einer Almhütte, im Winter aus der Kammer über Leducs Stall. Die Ranch Ohse haben Franz Ohse und Konstantin Opel vor fünf Jahren von einem älteren Ehepaar gekauft; seitdem stellen sie auf Heumilch um und bauen die Scheune zur Käserei aus.
 
 **Was die Ranches liefern.** Milch an die Molkerei der Höfe, Käse von der Ranch Ohse auf dem Wochenmarkt, Weidefleisch, Pferde für den Wald und den Pferdeomnibus in Klosterbrunn. Auf dem Wochenmarkt stehen die Ranches neben den Einzelhöfen.
 
@@ -160,7 +160,7 @@ Die fünf Ranches liegen am Ortsrand mit großen Scheunen, Stall und Koppeln, zu
 
 #### Die Menschen
 
-**Konstantin Opel (54), Käser** — Partner von Franz Ohse; macht mit ihm den Käse in der Scheune und steht mit ihm auf dem Wochenmarkt.
+**Konstantin Opel (35), Käser** — Geschäftspartner von Franz Ohse; hat das Käsen in einer Bergkäserei gelernt und baut die Käserei in der alten Scheune nach seinen eigenen Plänen aus. Steht mit Franz auf dem Wochenmarkt und rechnet abends die Bücher, weil Franz lieber im Stall steht.
 
 **Fearghal Cyr (47), Hufschmied** — Partner von Roxanne Leduc; beschlägt die Pferde der Ranches und der Reitschule. Kam als Wandergeselle ins Tal und ist geblieben, weil ihm niemand die Esse ausreden konnte.
 

@@ -20,9 +20,10 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - führt das Hotel in der Achse des Bahnhofsportals und hat seinen Namen nie als Problem gesehen, nur als Gesprächsanfang
 - Hängt im Sommer die Fahnen aller Länder heraus, aus denen Gäste kommen, und an manchen Tagen reicht die Fassade nicht
+- Ist, ohne es zu wissen, der Zwillingsbruder von Franz Ohse; die beiden wurden bei der Geburt getrennt und wuchsen bei verschiedenen Eltern auf
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Eamon Nolan]] · [[Solène Mercier]] · [[Tobias Seidel]] · [[Herluinstraße]]
+- [[Gartenfeld]] · [[Eamon Nolan]] · [[Solène Mercier]] · [[Tobias Seidel]] · [[Herluinstraße]] · [[Franz Ohse]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]

@@ -361,9 +361,9 @@
  },
  {
   "name": "Franz Ohse",
-  "alter": 55,
+  "alter": 36,
   "rolle": "Rancher",
-  "text": "hält mit seinem Partner Konstantin Opel Milchkühe und macht in der Scheune Käse, den er auf dem Wochenmarkt in der Stadt verkauft. Spricht kein Wort Französisch und hört den Witz über seinen Namen trotzdem jeden Markttag.",
+  "text": "hat die Ranch vor fünf Jahren mit seinem Geschäftspartner Konstantin Opel von einem älteren Ehepaar gekauft und krempelt sie seitdem um: Die Kühe geben Heumilch, aus der alten Scheune wird eine Käserei mit eigenem Keller, und den Käse verkauft er auf dem Wochenmarkt in der Stadt. Spricht kein Wort Französisch und hört den Witz über seinen Namen trotzdem jeden Markttag. Ist, ohne es zu wissen, der Zwillingsbruder von Frank Reich; die beiden wurden bei der Geburt getrennt und wuchsen bei verschiedenen Eltern auf.",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Höfe",
   "kopf": [
@@ -466,9 +466,9 @@
  },
  {
   "name": "Konstantin Opel",
-  "alter": 54,
+  "alter": 35,
   "rolle": "Käser",
-  "text": "Partner von Franz Ohse; macht mit ihm den Käse in der Scheune und steht mit ihm auf dem Wochenmarkt.",
+  "text": "Geschäftspartner von Franz Ohse; hat das Käsen in einer Bergkäserei gelernt und baut die Käserei in der alten Scheune nach seinen eigenen Plänen aus. Steht mit Franz auf dem Wochenmarkt und rechnet abends die Bücher, weil Franz lieber im Stall steht.",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Höfe",
   "kopf": [
@@ -2688,7 +2688,7 @@
   "name": "Frank Reich",
   "alter": 36,
   "rolle": "Hotel Portal",
-  "text": "führt das Hotel in der Achse des Bahnhofsportals und hat seinen Namen nie als Problem gesehen, nur als Gesprächsanfang. Hängt im Sommer die Fahnen aller Länder heraus, aus denen Gäste kommen, und an manchen Tagen reicht die Fassade nicht.",
+  "text": "führt das Hotel in der Achse des Bahnhofsportals und hat seinen Namen nie als Problem gesehen, nur als Gesprächsanfang. Hängt im Sommer die Fahnen aller Länder heraus, aus denen Gäste kommen, und an manchen Tagen reicht die Fassade nicht. Ist, ohne es zu wissen, der Zwillingsbruder von Franz Ohse; die beiden wurden bei der Geburt getrennt und wuchsen bei verschiedenen Eltern auf.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Herluinstraße und Bahnhofsviertel",
   "kopf": [
@@ -14599,7 +14599,7 @@
  },
  {
   "name": "Franz Ohse",
-  "alter": 55,
+  "alter": 36,
   "rolle": "Höfe",
   "text": "",
   "band": "Ortsband_Glenhaven",
@@ -14697,7 +14697,7 @@
  },
  {
   "name": "Konstantin Opel",
-  "alter": 54,
+  "alter": 35,
   "rolle": "Höfe",
   "text": "",
   "band": "Ortsband_Glenhaven",
@@ -21751,7 +21751,7 @@
  },
  {
   "name": "Franz Ohse",
-  "alter": 55,
+  "alter": 36,
   "rolle": "Ranch Ohse",
   "text": "rund 35 Milchkühe (Original Braunvieh), Käserei in der Scheune · Kühe bleiben unten, das Jungvieh geht hinauf",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
@@ -21765,7 +21765,7 @@
  },
  {
   "name": "Konstantin Opel",
-  "alter": 54,
+  "alter": 35,
   "rolle": "Ranch Ohse",
   "text": "rund 35 Milchkühe (Original Braunvieh), Käserei in der Scheune · Kühe bleiben unten, das Jungvieh geht hinauf",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
@@ -21863,9 +21863,9 @@
  },
  {
   "name": "Konstantin Opel",
-  "alter": 54,
+  "alter": 35,
   "rolle": "Käser",
-  "text": "Partner von Franz Ohse; macht mit ihm den Käse in der Scheune und steht mit ihm auf dem Wochenmarkt.",
+  "text": "Geschäftspartner von Franz Ohse; hat das Käsen in einer Bergkäserei gelernt und baut die Käserei in der alten Scheune nach seinen eigenen Plänen aus. Steht mit Franz auf dem Wochenmarkt und rechnet abends die Bücher, weil Franz lieber im Stall steht.",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [

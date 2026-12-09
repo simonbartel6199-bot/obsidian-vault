@@ -78,7 +78,7 @@ Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hil
 
 **Áine Ó Laoghaire (23), Reitlehrerin** — Enkelin von Deirdre; gibt auf der Ranch Reitstunden für Kinder aus Dorf und Stadt und will die Ranch einmal übernehmen. Reitet im Sommer bis zur Galgenalm und kommt erst bei Dunkelheit zurück.
 
-**Franz Ohse (55), Rancher** — hält mit seinem Partner Konstantin Opel Milchkühe und macht in der Scheune Käse, den er auf dem Wochenmarkt in der Stadt verkauft. Spricht kein Wort Französisch und hört den Witz über seinen Namen trotzdem jeden Markttag.
+**Franz Ohse (36), Rancher** — hat die Ranch vor fünf Jahren mit seinem Geschäftspartner Konstantin Opel von einem älteren Ehepaar gekauft und krempelt sie seitdem um: Die Kühe geben Heumilch, aus der alten Scheune wird eine Käserei mit eigenem Keller, und den Käse verkauft er auf dem Wochenmarkt in der Stadt. Spricht kein Wort Französisch und hört den Witz über seinen Namen trotzdem jeden Markttag. Ist, ohne es zu wissen, der Zwillingsbruder von Frank Reich; die beiden wurden bei der Geburt getrennt und wuchsen bei verschiedenen Eltern auf.
 
 **Mylène Paradis (46), Rancherin** — hält Rinder und Pferde auf der Ranch am Biberweiher und führt im Herbst die Almabtriebe der kleineren Höfe zusammen. Mutter von Rowan Paradis.
 
@@ -92,7 +92,7 @@ Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hil
 
 **Rowan Paradis (12), Schülerin** — Tochter von Mylène Paradis; reitet bei Áine Ó Laoghaire und darf beim Almabtrieb das Leittier führen, seit sie zehn ist.
 
-**Konstantin Opel (54), Käser** — Partner von Franz Ohse; macht mit ihm den Käse in der Scheune und steht mit ihm auf dem Wochenmarkt.
+**Konstantin Opel (35), Käser** — Geschäftspartner von Franz Ohse; hat das Käsen in einer Bergkäserei gelernt und baut die Käserei in der alten Scheune nach seinen eigenen Plänen aus. Steht mit Franz auf dem Wochenmarkt und rechnet abends die Bücher, weil Franz lieber im Stall steht.
 
 **Fearghal Cyr (47), Hufschmied** — Partner von Roxanne Leduc; beschlägt die Pferde der Ranches und der Reitschule. Kam als Wandergeselle ins Tal und ist geblieben, weil ihm niemand die Esse ausreden konnte.
 
@@ -106,7 +106,7 @@ Deirdre, Colm und Áine Ó Laoghaire sind drei Generationen auf einer Ranch. Gor
 
 ---
 
-**Verteilung Glenhaven.** Je zehn Benannte in den drei Teilgebieten, dazu Keith Ulfsson aus dem Geschichtsbuch: 35, davon 32 neu, Deirdre Ó Laoghaire aus dem Geschichtsbuch und Rurik Olsen aus dem Buch der Menschen Firbrook; 18 Frauen und 17 Männer. Alter von 8 bis 91, Median 44. **Scherznamen** je einer in jedem Teilgebiet: Paul Lahner, Christian Steifen, Franz Ohse, Konstantin Opel. **Verwandtschaft:** Deirdre, Colm und Áine Ó Laoghaire; Gordon und Struan Lyons; Brett und Ailbhe Rowe; Mylène und Rowan Paradis; Odette und Roxanne Leduc, Fearghal und Ysaline Cyr; Franz Ohse und Konstantin Opel; Maeve Ó Donnchadha ist Urenkelin von Minnie Ó Donnchadha (GF DK-06); Niamh Snook ist Cousine von Holly Brennan (Ortsband Glenhaven 4).
+**Verteilung Glenhaven.** Je zehn Benannte in den drei Teilgebieten, dazu Keith Ulfsson aus dem Geschichtsbuch: 35, davon 32 neu, Deirdre Ó Laoghaire aus dem Geschichtsbuch und Rurik Olsen aus dem Buch der Menschen Firbrook; 18 Frauen und 17 Männer. Alter von 8 bis 91, Median 44. **Scherznamen** je einer in jedem Teilgebiet: Paul Lahner, Christian Steifen, Franz Ohse, Konstantin Opel. **Verwandtschaft:** Deirdre, Colm und Áine Ó Laoghaire; Gordon und Struan Lyons; Brett und Ailbhe Rowe; Mylène und Rowan Paradis; Odette und Roxanne Leduc, Fearghal und Ysaline Cyr; Franz Ohse ist, ohne es zu wissen, Zwillingsbruder von Frank Reich (Buch der Menschen Firbrook); Maeve Ó Donnchadha ist Urenkelin von Minnie Ó Donnchadha (GF DK-06); Niamh Snook ist Cousine von Holly Brennan (Ortsband Glenhaven 4).
 
 ## Neelville
 

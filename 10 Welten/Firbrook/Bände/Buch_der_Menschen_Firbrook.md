@@ -274,7 +274,7 @@ Berg und Tin teilen sich die Zeitungen. Hadley isst bei Ferguson, Greenwood sitz
 
 **Tobias Seidel (42), Briefträger** — trägt die Post im Bahnhofsviertel aus, Haus für Haus und Geschoss für Geschoss. Weiß, wer verliebt ist, weil die Briefe wieder mehr werden, und erzählt es niemandem außer dem Hund im zweiten Hof.
 
-**Frank Reich (36), Hotel Portal** — führt das Hotel in der Achse des Bahnhofsportals und hat seinen Namen nie als Problem gesehen, nur als Gesprächsanfang. Hängt im Sommer die Fahnen aller Länder heraus, aus denen Gäste kommen, und an manchen Tagen reicht die Fassade nicht.
+**Frank Reich (36), Hotel Portal** — führt das Hotel in der Achse des Bahnhofsportals und hat seinen Namen nie als Problem gesehen, nur als Gesprächsanfang. Hängt im Sommer die Fahnen aller Länder heraus, aus denen Gäste kommen, und an manchen Tagen reicht die Fassade nicht. Ist, ohne es zu wissen, der Zwillingsbruder von Franz Ohse; die beiden wurden bei der Geburt getrennt und wuchsen bei verschiedenen Eltern auf.
 
 **Ivy Turner (10), Schülerin** — wohnt über der Eisdiele Costa und probiert jede neue Sorte als Erste, gegen eine ehrliche Meinung. Fährt mit der Linie 1 zur Grundschule und kennt Hamish Drummond, weil er ihr jeden Morgen vom Fenster zuwinkt.
 
@@ -434,7 +434,7 @@ Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie
 
 ---
 
-**Verteilung Gartenfeld.** Je zehn Benannte in vier Teilgebieten und dreizehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses dreizehn von Antenne Firwater an der De-la-Haye-Straße und dreizehn von Kanal 9 an der Lagerhausstraße: 82, davon 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood), 69 neu; 42 Frauen und 40 Männer. Alter von 8 bis 76, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß.
+**Verteilung Gartenfeld.** Je zehn Benannte in vier Teilgebieten und dreizehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses dreizehn von Antenne Firwater an der De-la-Haye-Straße und dreizehn von Kanal 9 an der Lagerhausstraße: 82, davon 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood), 69 neu; 42 Frauen und 40 Männer. Alter von 8 bis 76, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß. **Verwandtschaft:** Frank Reich ist, ohne es zu wissen, Zwillingsbruder von Franz Ohse (Buch der Menschen der Dörfer).
 
 
 ## Fischerwiek
