@@ -1,5 +1,6 @@
 ---
 typ: gewässer
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Loch na Corra-mhonaidh"]
 liegt_in: ["[[Tal]]"]
@@ -26,7 +27,7 @@ See, ca. 2,2 km² · Nordwesten des Kessels, ca. 996 m
 - Kranichsee: im Nordwesten des Kessels, außerhalb des Stadtgebiets, im Nationalpark; ca. 2,2 km², Spiegel bei 996 m, natürliches Ufer.
 
 ## Verbunden mit
-- [[Tal]]
+- [[Tal]] · [[Firwater]] · [[Blauer Karsee]] · [[Whiterush]] · [[Mühlkanal]] · [[Nationalpark]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01115
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01115"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - macht die Eingewöhnung und hat für jedes weinende Kind ein Kuscheltier in der Schublade
 
 ## Verbunden mit
-- 
+- [[Gartenfeld]] · [[Rivka Comeau]]
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

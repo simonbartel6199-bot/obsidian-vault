@@ -1,5 +1,6 @@
 ---
 typ: fest
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Martinsfeuer", "Martinsumzug"]
 wann: "11. November ab 17:00"
@@ -23,7 +24,7 @@ Martinsfeuer und Martinsumzug
 - Zwei Kitas tragen Gemeinden; die übrigen gehen zu den Festen des Kirchenjahrs, zum Martinsumzug, zum Krippenspiel und zur Burgkrippe (Themenband Kirchen und Glaube).
 
 ## Verbunden mit
-- [[Burg (Unterstadt)]] · [[Freiwillige Feuerwehr der Stadt]]
+- [[Burg (Unterstadt)]] · [[Freiwillige Feuerwehr der Stadt]] · [[Orgelreihe]]
 
 ## Fundstellen
 - [[Terminregister]]

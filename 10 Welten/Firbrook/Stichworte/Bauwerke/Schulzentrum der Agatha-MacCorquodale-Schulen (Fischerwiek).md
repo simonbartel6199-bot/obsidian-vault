@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-27", "Schulzentrum der Agatha-MacCorquodale-Schulen"]
 liegt_in: "[[Fischerwiek]]"
@@ -34,7 +35,7 @@ Baujahre 1908–1912 (Gymnasium und Realschule), 1928 (Grundschule), 1974 (Dreif
 - Dreifeldhalle: 36 × 50 m, Traufhöhe ca. 10 m, flaches Satteldach mit Lüftungsreiter über die ganze Länge; an den Längsseiten hohe Rundbogenfenster in Reihen.
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Agatha MacCorquodale]]
+- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Agatha MacCorquodale]] · [[Sveinssonstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

@@ -55,5 +55,7 @@ Wer über den Pass will oder von ihm herunterkommt, kommt durch Glenhaven.
   - [[Themenband_Kirchen_und_Glaube#Die Blockkirche in Glenhaven]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#4 · Glenhaven]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#Glenhaven]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#9 · Glenhaven]]

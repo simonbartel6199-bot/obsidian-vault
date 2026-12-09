@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00846
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00846"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - klein, zierlich, dunkle Locken; Floristin in der Altstadt, bringt zum Adventsdienst Gestecke für die Halle
 
 ## Verbunden mit
-- [[Neustadt]] · [[Freiwillige Feuerwehr der Stadt]] · [[Silvia Claes]]
+- [[Neustadt]] · [[Freiwillige Feuerwehr der Stadt]] · [[Silvia Claes]] · [[Weihnachtsmarkt der Stadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]

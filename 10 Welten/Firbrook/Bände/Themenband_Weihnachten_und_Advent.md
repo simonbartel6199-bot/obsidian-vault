@@ -313,3 +313,43 @@ An allen Adventswochenenden fährt der Weihnachtszug mit der Dampflok 24 001 vom
 **Die Burg, über allem.** An den Türen der Rondelle brennen Fackeln, der Wappenstein trägt einen Kranz aus Tannengrün, und auf den Wehrplatten stehen zwischen den Zinnen Laternen, sodass der Zwinger aus der Stadt aussieht, als wäre er mit Lichtern gesäumt. Am ersten Advent hängt Torin Ashby die Strohsterne an den größten Bergahorn. Die Burg ist bis in die Nacht offen, mit Laternenführungen; von oben sieht man die ganze Stadt im Licht und die Dörfer am Rand. In der längsten Nacht brennt hier das Sonnenfeuer.
 
 **Über allem der Schnee.** Weiße Weihnachten sind im Tal die Regel. Der Schnee liegt auf Dächern, Buden und dem Reiter, gestreut wird Splitt, nie Salz, und die Stadt klingt gedämpft.
+
+## 8 · Lichter, Bäume und Schmuck
+
+**Die Lichter der Stadt.** Die Weihnachtsbeleuchtung gehört den Stadtwerken, wie seit 1900. Im November hängt **Lars Krismes** drei Wochen lang vom Hubsteiger aus die Lichterketten auf: über die Gassen der Altstadt und der Neustadt, an die Kandelaber der Brücken und, mit Lenny Gerlach auf der zweiten Hebebühne, an die Mehlbeeren der Sveinssonstraße. Das Licht ist überall warmweiß; farbig sind nur die Häuser, die selbst schmücken. Jede Gasse hat ihr Motiv, das seit Jahrzehnten an derselben Stelle hängt: Sterne in der Zunftgasse, Glocken in der Isobelgasse, Schneeflocken in der Diviciacosstraße, über den übrigen Gassen schlichte Lichterbögen. Das Jahr über liegen die Ketten im Lager der Netze im Betriebshof.
+
+**Wann es hell ist.**
+
+| Zeit | Licht |
+|---|---|
+| Samstag vor dem 1. Advent, 17 Uhr | zum ersten Mal an, mit dem Hebel von 1900 (Kap. 3) |
+| jeden Abend | von der Dämmerung bis 23 Uhr |
+| Heiligabend und Silvester | die ganze Nacht |
+| 7. Januar | zum letzten Mal an; danach nehmen die Stadtwerke die Ketten ab |
+
+**Die Bäume der Stadt.**
+
+| Ort | Baum | Woher | Wer stellt ihn auf |
+|---|---|---|---|
+| Grahams Brunnen, Hauptplatz | Weißtanne, rund 30 m | Bergwald am Talrand | Feuerwehr |
+| Kathedrale, Vierung | Weißtanne, rund 12 m | Stadtwald | Feuerwehr mit der Dombauhütte |
+| Rathaus, Ratssaal | Weißtanne, rund 8 m | Stadtwald | Bauhof |
+| Bahnhofsplatz | Weißtanne, rund 18 m | Stadtwald | Bauhof |
+| Klostervorplatz | Weißtanne, rund 15 m | Stadtwald | Bauhof mit den Mönchen |
+| Kreuzganghof | kleine Tanne | Klostergarten | die Mönche |
+| Eannaplatz, Kirchacker | Weißtanne, rund 12 m | Stadtwald | Bauhof |
+| Proinsiasplatz, Gartenfeld | Weißtanne, rund 12 m | Stadtwald | Bauhof |
+| Weihnachtsmarkt am Ring | Weißtanne, rund 15 m | Stadtwald | Glenhaven Ring GmbH |
+| Adventsmarkt Festwiese | Weißtanne, rund 12 m | Stadtwald | Höfe von Kirchacker |
+| Litumaraplatz | Weißtanne, rund 10 m | Stadtwald | Bauhof |
+| Dónalsplatz, Unterstadt | Fichte | Wäldchen der Bauern | die Nachbarn |
+
+Die Bäume kommen Ende November nach dem Fällen im Stadtwald in die Stadt. Alle tragen warmweiße Lichter, der Schmuck ist an jedem Ort anders: im Brunnen Sterne aus Stroh und Messing, in der Kathedrale Strohsterne und weiße Kerzen, die nur zur Mette brennen, sonst elektrische; im Ratssaal Glaskugeln von Faber, jedes Jahr eine neue mit dem Jahr und dem Namen der Bürgermeisterin oder des Bürgermeisters; am Bahnhof rote Schleifen; am Kloster Äpfel und Strohsterne. Die Bäume der Märkte schmücken die Betreiber.
+
+**Die Bäume in den Häusern.** Die meisten Christbäume im Tal kommen vom **Lindberg-Hof**, rund 7.000 im Jahr; man kauft sie am Hof oder schlägt sie an den Adventswochenenden selbst. Viele Familien stellen den Baum erst am Heiligabend auf und schmücken ihn am Vormittag, manche schon am dritten Advent, in der Fischerwiek oft schon ab Lucia. Echte Kerzen brennen am Baum nur noch in wenigen alten Häusern, und dann nur, wenn jemand dabei ist.
+
+**Schmuck aus dem Tal.** Fast aller Schmuck, der in der Stadt hängt, ist im Tal gemacht: Glaskugeln von **Faber** aus der Isobelgasse, im Laden geblasen; Kerzen von **Aubert** aus der Zunftgasse; Strohsterne aus dem Stroh der Höfe, die die Kinder im November in den Grundschulen basteln; Holzfiguren und Sterne aus den Werkstätten der Gassen; Kränze aus Tannengrün aus dem Stadtwald und Ilex aus den Gärten, gebunden in den Gärtnerhöfen von Gartenfeld. Gekaufte Plastiksterne sieht man an öffentlichen Plätzen nicht.
+
+**Der Adventskranz.** In fast jedem Haus liegt einer auf dem Tisch, mit vier Kerzen, rot in der Stadt und weiß in vielen Häusern der Altstadt. In der Kathedrale hängt ein großer Kranz an Ketten über dem Altar. Am Samstag vor dem ersten Advent binden die Gärtnerhöfe Kränze am Proinsiasplatz, und wer will, bindet dort seinen eigenen.
+
+**Nach dem Fest.** Am Samstag nach Dreikönig sammelt die Jugendfeuerwehr die Christbäume in der ganzen Stadt ein, gegen eine Spende für die Jugendkasse. Ein Teil geht als Futter an die Ziegen der Höfe, der Rest in den Häcksler des Bauhofs; die Hackschnitzel kommen auf die Wege im Kurpark und auf die Beete der Stadt.

@@ -1,8 +1,9 @@
 ---
 typ: veranstaltung
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-wann: "im Advent täglich"
+wann: "im Advent täglich 12–21 Uhr, Fr und Sa bis 22 Uhr"
 quelle: ["Terminregister"]
 tags: [firbrook, stichwort, veranstaltung, entwurf]
 ---
@@ -14,7 +15,7 @@ tags: [firbrook, stichwort, veranstaltung, entwurf]
 Weihnachtsmarkt im Fahrerlager, Abnahmehalle als Markthalle
 
 ## Stichworte
-- Rahmen: im Advent täglich
+- Rahmen: im Advent täglich 12–21 Uhr, Fr und Sa bis 22 Uhr
 - Ort: Rennstrecke
 - Ausrichter: Glenhaven Ring GmbH
 - Lichterketten an den Lisenen und am Kragdach, der Zielturm trägt einen Stern aus Lichtern am Mast; auf dem Siegerbalkon steht ein Weihnachtsbaum (Weihnachtsmarkt im Fahrerlager).
@@ -23,7 +24,7 @@ Weihnachtsmarkt im Fahrerlager, Abnahmehalle als Markthalle
 - Daraus wird der Weihnachtsmarkt im Fahrerlager, der zweite des Tals nach dem in der Altstadt.
 
 ## Verbunden mit
-- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Glenhaven]] · [[Glenhaven Ring GmbH]]
+- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Glenhaven]] · [[Glenhaven Ring GmbH]] · [[Musikfestival]]
 
 ## Fundstellen
 - [[Terminregister]]

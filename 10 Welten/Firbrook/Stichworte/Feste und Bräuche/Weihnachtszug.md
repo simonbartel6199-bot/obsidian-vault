@@ -1,5 +1,6 @@
 ---
 typ: veranstaltung
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Nikolauszug"]
 wann: "an allen Adventswochenenden, zwei Fahrten am Tag; Nikolaustag"
@@ -22,9 +23,10 @@ Weihnachtszug mit der Dampflok 24 001 nach Neelville
 - Nikolauszug mit dem Nikolaus an Bord · Ausrichter: Verkehrsbetriebe
 - Neelville bringt der Stadt Hofläden, den Dampfzug am Wochenende und den Weihnachtszug im Advent.
 - Lowena Tregear (23), Heizerin in Ausbildung — hat sich nach ihrer ersten Fahrt im Weihnachtszug beworben.
+- An allen Adventswochenenden fährt der Weihnachtszug mit der Dampflok 24 001 vom Bahnhof nach Neelville, zweimal am Tag; am Nikolaustag bringt der Nikolaus Äpfel und Nüsse mit.
 
 ## Verbunden mit
-- [[Firbrooker Verkehrsbetriebe]] · [[Neelville]]
+- [[Firbrooker Verkehrsbetriebe]] · [[Neelville]] · [[Nikolaustag]] · [[Lowena Tregear]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -35,3 +37,5 @@ Weihnachtszug mit der Dampflok 24 001 nach Neelville
   - [[Themenband_Kitas#6 · Alltag und Jahreslauf]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#5 · Die Bahn]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#Neelville]]

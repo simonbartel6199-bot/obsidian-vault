@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00336
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00336"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ziegen, Ziegenkäse, Hofladen
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Karine Ouellet]]
+- [[Kirchacker]] · [[Karine Ouellet]] · [[Gebhardtring]] · [[Muirnes Trift]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

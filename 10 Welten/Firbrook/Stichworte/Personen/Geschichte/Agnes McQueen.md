@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00012
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00012"]
@@ -21,7 +22,7 @@ Sieben Menschen sterben vor dem Tor: der Schmied Roderick Lamont, die Weberin Br
 - der Wäscherin Agnes McQueen (einer der Sieben von 1848)
 
 ## Verbunden mit
-- [[Roderick Lamont]] · [[René Gaillard]] · [[Martha Dunne]] · [[Isla]] · [[Gregor Urquhart]] · [[Colin Sweeney]] · [[Bridget Maxwell]]
+- [[Roderick Lamont]] · [[René Gaillard]] · [[Martha Dunne]] · [[Isla]] · [[Gregor Urquhart]] · [[Colin Sweeney]] · [[Bridget Maxwell]] · [[Burgweg]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Der Bürgeraufstand (1848)]]

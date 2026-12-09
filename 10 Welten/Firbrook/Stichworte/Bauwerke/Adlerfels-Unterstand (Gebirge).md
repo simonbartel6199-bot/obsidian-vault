@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Adlerfels-Unterstand"]
 liegt_in: ["[[Gebirge]]"]

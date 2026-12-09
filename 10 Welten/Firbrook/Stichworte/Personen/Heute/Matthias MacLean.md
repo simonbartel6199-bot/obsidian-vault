@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01249
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01249"]
@@ -26,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - –
 
 ## Verbunden mit
-- [[Glenhaven Ring GmbH]]
+- [[Glenhaven Ring GmbH]] · [[Klosterbrunn]]
 
 ## Fundstellen
 - [[Organisationsband_Rennstrecke#Gliederung]]

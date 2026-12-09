@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00510
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00510"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kirchacker, ein Teil der Neustadt
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Andréanne Pelletier]] · [[Marga Albrecht]] · [[Marion Bonnet]]
+- [[Kirchacker]] · [[Andréanne Pelletier]] · [[Marga Albrecht]] · [[Marion Bonnet]] · [[Atepomarosstraße]] · [[Neustadt]] · [[Lichter an den Pestgräbern]] · [[Joschua Lloyd]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]

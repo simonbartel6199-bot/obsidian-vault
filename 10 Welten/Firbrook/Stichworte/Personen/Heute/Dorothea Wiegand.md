@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00345
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00345"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kam um 1985 aus dem Osten der Stadt und heiratete ein
 
 ## Verbunden mit
-- [[Unterstadt]]
+- [[Unterstadt]] · [[Lorenz Wiegand]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

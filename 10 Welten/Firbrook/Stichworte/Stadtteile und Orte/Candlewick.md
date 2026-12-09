@@ -65,6 +65,8 @@ Candlewick wurde von den Enkeln der Ausgewanderten von 1817 gegründet, hoch obe
   - [[Themenband_Kirchen_und_Glaube#Die Holzkirche in Candlewick]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#Candlewick HC]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#Candlewick]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#11 · Candlewick]]
 - [[Vereinsbuch_Eishockey]]

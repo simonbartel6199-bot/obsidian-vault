@@ -1,5 +1,6 @@
 ---
 typ: fest
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "1. Sonntag im Oktober, 10:00–17:00"
@@ -24,7 +25,7 @@ Tag der offenen Tür der Feuerwehr
 - Einmal im Jahr, am Tag der offenen Tür, darf jeder auf den Uhrenturm.
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Feuerwehrfest]]
 
 ## Fundstellen
 - [[Terminregister]]

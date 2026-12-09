@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00526
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00526"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ziegenkäse von Ivar; Margot lernt hier die Schäferei
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Glenhaven]] · [[Glacierhorn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

@@ -1,5 +1,6 @@
 ---
 typ: epoche
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Licht, Bahn und Berge"]
 kapitel: 14
@@ -35,7 +36,7 @@ Cathal und die anderen Rückkehrer haben in Übersee in den Minen gearbeitet.
 - Abschnitt: Der Lawinenwinter (1951)
 
 ## Verbunden mit
-- Ereignisse: [[Der Wassereinbruch im Bergwerk (1897)]] · [[Die Grippe (1918–1920)]] · [[Gründung der Hochschule (1923)]] · [[Der Brand in den Fachwerkgassen (1924)]] · [[Das Hochwasser (1927)]] · [[Der Lawinenwinter (1951)]]
+- Ereignisse: [[Der Wassereinbruch im Bergwerk (1897)]] · [[Die Grippe (1918–1920)]] · [[Gründung der Hochschule (1923)]] · [[Der Brand in den Fachwerkgassen (1924)]] · [[Das Hochwasser (1927)]] · [[Der Lawinenwinter (1951)]] · [[Miner's Lake]] · [[Mettenschicht]] · [[Aubry-Ring]]
 - Personen: [[Abt Aodh]] · [[Archibald Pantulf]] · [[Bronwen Ó Ceallaigh]] · [[Edmond Aubry]] · [[Euan MacNicol]] · [[Fernand Delattre]] · [[Friedrich Lindemann]] · [[Fürst Idris]] · [[Hugues Fitz-Néel]] · [[Isabeau Fitz-Néel]] · [[Isla]] · [[Konrad Gebhardt]] · [[Leopold Malet]] · [[Lewis Hrafnsson]] · [[Maud Rennie]] · [[Murray MacCrimmon]] · [[Nuala]] · [[Néel]] · [[Rory MacAskill]] · [[Ruairidh MacLachlan]] · [[Shona MacPhail]]
 - davor und danach: [[Hunger, Aufstand und Aufbruch (Epoche)]] · [[Die Gegenwart (Epoche)]]
 

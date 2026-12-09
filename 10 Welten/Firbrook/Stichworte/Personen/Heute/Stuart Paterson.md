@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00870
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00870"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kühe (Pinzgauer), Pferde, Schafe
 
 ## Verbunden mit
-- [[Kirchacker]]
+- [[Kirchacker]] · [[Gebhardtring]] · [[Kerr Paterson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

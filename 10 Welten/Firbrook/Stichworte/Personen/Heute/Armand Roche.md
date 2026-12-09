@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01354
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01354"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Zählt die Herde im Herbst noch selbst, auch wenn er dafür zweimal ansetzen muss
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Estelle Roche]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

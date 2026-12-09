@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01218
 welt: "[[Firbrook]]"
 aliases: ["Patrice McNamara", "FB-P-01218"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Gabriela McAllister (42)
 
 ## Verbunden mit
-- 
+- [[Nuala]] · [[Julian Farley]] · [[Salzpass]] · [[Bronwen Ó Ceallaigh]] · [[Gabriela McAllister]]
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

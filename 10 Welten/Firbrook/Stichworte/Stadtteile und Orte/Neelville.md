@@ -60,5 +60,7 @@ Neelville liegt auf der besten Weide des Tals, gerodet von einer Familie, die de
   - [[Themenband_Kirchen_und_Glaube#Die Kirche am Anger in Neelville]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#5 · Neelville]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#Neelville]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#10 · Neelville]]

@@ -1,5 +1,6 @@
 ---
 typ: brauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Laternenzug zum Sonnenfeuer"]
 wann: "längste Nacht, 21. Dezember, abends"
@@ -26,7 +27,7 @@ Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hina
 - Olivier Hay (41), Polizeihauptkommissar, Einsatzplanung — rechnet für Giles Coady aus, wie viele Kräfte das Derby der Pässe, der Weihnachtsmarkt mit der Sperrung der Neustadt für Autos an den Adventswochenenden und das Sonnenfeuer brauchen, und fordert beim Präsidium an, was das Tal nicht selbst hat.
 
 ## Verbunden mit
-- [[Das Sonnenfeuer (539)]] · [[Der Frieden der längsten Nacht (858)]] · [[Burg (Unterstadt)]] · [[Burgweg]] · [[Unterstadt]] · [[Käthe MacDonald]] · [[Chris Tus]] · [[Sandrine Collet]] · [[Mathis Barbier]]
+- [[Das Sonnenfeuer (539)]] · [[Der Frieden der längsten Nacht (858)]] · [[Burg (Unterstadt)]] · [[Burgweg]] · [[Unterstadt]] · [[Käthe MacDonald]] · [[Chris Tus]] · [[Sandrine Collet]] · [[Mathis Barbier]] · [[Litaviccos]] · [[Fürstin Litumara]] · [[Ketil]] · [[Giles Coady]] · [[Derby der Pässe]] · [[Olivier Hay]] · [[Neustadt]]
 
 ## Fundstellen
 - [[Terminregister]]

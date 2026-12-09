@@ -1,5 +1,6 @@
 ---
 typ: platz
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Gartenfeld]]"]
@@ -32,6 +33,8 @@ der Kirchplatz vor der Kirche der Gärtner
   - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-24 · Kirche · C]]
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]
 - [[Themenband_Gesundheitsversorgung]]
@@ -42,5 +45,6 @@ der Kirchplatz vor der Kirche der Gärtner
   - [[Themenband_Kitas#4 · Die kirchlichen Kitas]]
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]
+  - [[Themenband_Weihnachten_und_Advent#8 · Lichter, Bäume und Schmuck]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#3 · Gartenfeld]]

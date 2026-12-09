@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00182
 welt: "[[Firbrook]]"
 aliases: ["Tancrède le Roux", "FB-P-00182"]
@@ -29,7 +30,7 @@ Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten a
 - … weitere 22 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Fürstin Rhiannon]] · [[Mahaut]] · [[Eporedorix]] · [[Céleste]] · [[Fürst Onfroi]]
+- [[Fürstin Rhiannon]] · [[Mahaut]] · [[Eporedorix]] · [[Céleste]] · [[Fürst Onfroi]] · [[Vorland]] · [[Totenmatten (Tal)]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#Die Wappen der Burgherren]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01061
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01061"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kehrmaschinenfahrerin
 
 ## Verbunden mit
-- [[Stadtwerke]] · [[Aengus Hackett]] · [[Damhnait Spencer]] · [[Tiernan Emerson]]
+- [[Stadtwerke]] · [[Aengus Hackett]] · [[Damhnait Spencer]] · [[Tiernan Emerson]] · [[Weihnachtsmarkt der Stadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bei den Stadtwerken]]

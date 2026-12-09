@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00327
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00327"]
@@ -20,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lehramtsstudentin, wartet geduldig auf ihre Chance
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]]
+- [[Firbrook Athletic 1900]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Kader der Saison]]

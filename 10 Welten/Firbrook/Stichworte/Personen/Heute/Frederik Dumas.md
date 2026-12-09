@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01074
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01074"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Liest jeder vierten Klasse ein Kapitel aus Gérard Fontaines Chronik der Unterstadt vor und lässt die Kinder dann den Ort suchen, um den es geht
 
 ## Verbunden mit
-- 
+- [[Unterstadt]] · [[Vorland]]
 
 ## Fundstellen
 - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]

@@ -253,3 +253,5 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Stände des Markts der Stadt: aus dem Tal / von außerhalb / Vereine und Kirchen | rund 40 / 16 / 4 | Stände | TB WuA 4 |
 | Stände der anderen Märkte: Ring / Bahnhof / Festwiese | 25 / 15 / 20 | Stände | TB WuA 5 |
 | Buden der Dorfmärkte: Candlewick / Neelville | 10 / 8 | Buden | TB WuA 6 |
+| Weihnachtsbäume der Stadt: aus dem Stadtwald / Bergwald / andere | 10 / 1 / 2 | Bäume | TB WuA 8 |
+| Weihnachtsbeleuchtung: an bis | 23 Uhr (Heiligabend, Silvester ganze Nacht) | Uhrzeit | TB WuA 8 |

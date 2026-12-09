@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00271
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00271"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Neustadt]] · [[Melitta Mann]] · [[Philippa Stewart]]
+- [[Neustadt]] · [[Melitta Mann]] · [[Philippa Stewart]] · [[Hauptplatz]] · [[Weihnachtsmarkt der Stadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

@@ -113,6 +113,9 @@
 | Zeit des Weihnachtsschmucks in der Stadt | Advent | ganze Stadt | Stadt | GK |
 | Weihnachtsmarkt der Stadt | Samstag vor dem ersten Advent bis Heiligabend 14 Uhr; Eröffnung um 17 Uhr mit dem Einschalten der Lichter; Mo–Do 11–21, Fr–Sa 11–22, So 11–20, Heiligabend 10–14 Uhr | Hauptplatz, Zunftgasse, Isobelgasse, Litumaraplatz | Stadt, Amt 80 Wirtschaft und Tourismus | Stadtbuch 3a, Viertelband Neustadt 8 |
 | Christbäume für die Stadt fällen | Ende November | Stadtwald; rund zehn große Tannen für Kathedrale, Weihnachtsmärkte und Plätze; der Baum im Brunnen aus dem Bergwald am Talrand | Revier Stadtwald | TB LAF 10 |
+| Weihnachtsbeleuchtung | Samstag vor dem 1. Advent bis 7. Januar; täglich ab Dämmerung bis 23 Uhr, Heiligabend und Silvester die ganze Nacht | ganze Stadt | Stadtwerke | TB WuA 8 |
+| Kranzbinden der Gärtnerhöfe | Samstag vor dem 1. Advent | Proinsiasplatz | Gärtnerhöfe Gartenfeld | TB WuA 8 |
+| Christbaumsammlung | Samstag nach Dreikönig | ganze Stadt | Jugendfeuerwehr | TB WuA 8 |
 | Christbäume selbst schlagen | Adventswochenenden | Lindberg-Hof (Südsüdwesten) | Lindberg-Hof | TB LAF 3 |
 | Großer Weihnachtsbaum der Stadt im Brunnen | Advent; aufgestellt Ende November, abgebaut am 7. Januar | Hauptplatz, vor der Kathedrale | Stadt; Aufstellen und Abbau die Feuerwehr | GF ST-07, ST-09 |
 | Advent an der Kathedrale: Girlanden, Sterne in den Tambourfenstern | Advent | Kathedrale | Kathedrale | GF ST-07, BWB Kathedrale |

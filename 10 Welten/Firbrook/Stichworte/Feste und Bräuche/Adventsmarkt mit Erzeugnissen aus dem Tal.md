@@ -1,8 +1,9 @@
 ---
 typ: veranstaltung
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Adventsmarkt"]
-wann: "Advent *(Tage offen)*"
+wann: "Adventswochenenden, Sa und So 11–20 Uhr"
 quelle: ["Terminregister"]
 tags: [firbrook, stichwort, veranstaltung, entwurf]
 ---
@@ -14,19 +15,29 @@ tags: [firbrook, stichwort, veranstaltung, entwurf]
 Adventsmarkt mit Erzeugnissen aus dem Tal: Lebensmittel und Handwerk
 
 ## Stichworte
-- Rahmen: Advent *(Tage offen)*
+- Rahmen: Adventswochenenden, Sa und So 11–20 Uhr
 - Ort: Festwiese, Kirchacker
+- Ausrichter: Höfe von Kirchacker und der Unterstadt
+- Am Eannaplatz hat der Bäcker Schnee auf die Scheiben gemalt, der Blumenladen stellt Kränze vor die Tür, und hinten auf der Festwiese leuchten der Adventsmarkt und das Zelt des Zirkus; der Reiter auf dem Monument trägt bei Schnee seine weiße Mütze.
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Delyth Robertson]] · [[Lisette Bouvier]]
+- [[Kirchacker]] · [[Unterstadt]] · [[Morag Hamilton]] · [[Hugues Dion]] · [[Lorcan Brassard]] · [[Benoît MacRae]] · [[Alistair Cameron]] · [[Falko Burkhardt]] · [[Gero Witt]] · [[Sergej Fährlich]] · [[Delyth Robertson]] · [[Màiri Charron]] · [[Gaël Dumont]] · [[Oonagh Bérubé]] · [[Padraig Lemay]] · [[Gráinne Turcotte]] · [[Iolo Asselin]] · [[Lisette Bouvier]] · [[Annaig Le Floch]] · [[Eannaplatz]]
 
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
+- [[Buch_der_Menschen_Doerfer]]
+  - [[Buch_der_Menschen_Doerfer#Gassen]]
 - [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]
+  - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]
+  - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]
   - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]
   - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#1 · Überblick]]
+  - [[Themenband_Weihnachten_und_Advent#Der Adventsmarkt auf der Festwiese]]
+  - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]
+  - [[Themenband_Weihnachten_und_Advent#8 · Lichter, Bäume und Schmuck]]
 - [[Viertelband_Ost]]
   - [[Viertelband_Ost#Im Advent]]
