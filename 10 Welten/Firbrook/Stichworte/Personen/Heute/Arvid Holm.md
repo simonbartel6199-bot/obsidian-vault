@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00239
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00239"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Seine Familie stammt von den Nordmännern an den Hängen, und er sagt es jedem, der einen nordischen Namen hat
 
 ## Verbunden mit
-- [[Neelville]] · [[Amaury Fitz-Néel]] · [[Nadège Roussel]]
+- [[Neelville]] · [[Amaury Fitz-Néel]] · [[Nadège Roussel]] · [[Vorland]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Anger]]

@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Edelweißalm"]
 liegt_in: ["[[Gebirge]]"]
@@ -29,3 +30,4 @@ Almhütte mit Stall · Nordnordost, unter dem Edelweißkopf, ca. 2.027 m
   - [[Themenband_Land_Alm_und_Forstwirtschaft#6 · Almrecht und die zwei Genossenschaften]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#11 · Milch und Käse]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#16 · Ein Almtag]]

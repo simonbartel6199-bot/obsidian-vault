@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00058
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00058"]
@@ -21,7 +22,7 @@ Erster Schultheiß wird Diviciacos, ein Tuchhändler aus der Unterstadt, der mit
 - Diviciacos, dem ersten Schultheißen von 1203
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook]]
+- [[Stadtverwaltung Firbrook]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Das Stadtrecht]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00751
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00751"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - mittelgroß, sommersprossig, dunkelbraune Locken; Koch neben Seán Kavanagh im Gasthaus, darf in der Wachküche schälen, sonst nichts
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Seán Kavanagh]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]

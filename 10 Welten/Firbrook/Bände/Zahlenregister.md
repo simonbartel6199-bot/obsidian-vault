@@ -240,3 +240,4 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Betriebshelfer der Genossenschaft; Ausbildungsberufe auf den Höfen | 2; 6 | Personen; Berufe | TB LAF 13 |
 | Alpgeld beider Almgenossenschaften im Jahr | rund 75.000 (1.240 Kuhrechte × 60) | € | TB LAF 14 |
 | Arbeitsplätze in Land-, Alm- und Forstwirtschaft; Anteil Förderung am Einkommen der Höfe | rund 245; gut ein Drittel | Arbeitsplätze; Anteil | TB LAF 14 |
+| Laibe Bergkäse am Tag auf der Nordalm | 8 (je rund 12 kg) | Laibe | TB LAF 16 |

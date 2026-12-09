@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00615
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00615"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schläft am Vormittag in der Glasveranda, weil es dort am stillsten ist, und die ganze Straße weiß das
 
 ## Verbunden mit
-- [[Fischerwiek]]
+- [[Fischerwiek]] · [[Bunte Reihe (Fischerwiek)]] · [[Aubry-Ring]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00438
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00438"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - spricht mit der Cheftrainerin nur Französisch
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]]
+- [[Firbrook Athletic 1900]] · [[Neelville]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Kader der Saison]]

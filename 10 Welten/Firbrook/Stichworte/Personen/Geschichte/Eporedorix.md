@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00067
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00067"]
@@ -29,7 +30,7 @@ Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten a
 - … weitere 49 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Fürstin Rhiannon]] · [[Herluin]] · [[Turold]] · [[Tasgetios]] · [[Tancrède]] · [[Osbern]] · [[Néel]] · [[Fürst Nertomaros]] · [[Fürst Merfyn]] · [[Fürst Idris]] · [[Iantumara]] · [[Fouque]] · [[Fürst Dewi]] · [[Céleste]] · [[Commios]]
+- [[Polizeiinspektion]] · [[Fürstin Rhiannon]] · [[Herluin]] · [[Turold]] · [[Tasgetios]] · [[Tancrède]] · [[Osbern]] · [[Néel]] · [[Fürst Nertomaros]] · [[Fürst Merfyn]] · [[Fürst Idris]] · [[Iantumara]] · [[Fouque]] · [[Fürst Dewi]] · [[Céleste]] · [[Commios]] · [[Vorland]] · [[Totenmatten (Tal)]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#Die Wappen der Burgherren]]

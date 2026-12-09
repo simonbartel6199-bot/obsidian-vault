@@ -1,5 +1,6 @@
 ---
 typ: gipfel
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Ceann an Fhlùir Bhàin"]
 liegt_in: ["[[Gebirge]]"]
@@ -19,7 +20,7 @@ Gipfel, mit der Bergstation der Seilbahn · Nordosten, ca. 2.767 m
 - Lage: Nordosten, ca. 2.767 m
 
 ## Verbunden mit
-- [[Gebirge]]
+- [[Gebirge]] · [[Bruder Diarmuid]] · [[Aoibhinn Larochelle]] · [[Edelweißalm (Gebirge)]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -36,6 +37,7 @@ Gipfel, mit der Bergstation der Seilbahn · Nordosten, ca. 2.767 m
   - [[Organisationsband_Bergwacht#Um 1170 bis 1811 · Das Hospiz]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#16 · Ein Almtag]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#7 · Bergbahnen und Gebirge]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#14 · Ein Tag mit Gästen]]

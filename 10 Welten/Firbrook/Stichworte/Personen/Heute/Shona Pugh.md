@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00845
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00845"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt jeden Schleichweg der Unterstadt, aber den Burgweg fährt sie nicht hinauf
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Jannis Lund]] · [[Lucien Vasseur]]
+- [[Unterstadt]] · [[Jannis Lund]] · [[Lucien Vasseur]] · [[Ategnatastraße]] · [[Burgweg]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

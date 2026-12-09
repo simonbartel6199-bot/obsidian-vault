@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Großbrand in Glenhaven"]
 zeit: "1491"
@@ -20,7 +21,7 @@ Großbrand in Glenhaven; das Dorf brennt bis auf die Kirche nieder
 - Die Kesselleute bauen ihr Dorf wieder auf, aus Holz aus dem Bergwald wie seit jeher, und die Unterstadt schickt Holz, Brot und Männer.
 
 ## Verbunden mit
-- Epoche: [[Das späte Mittelalter (Epoche)]]
+- Epoche: [[Das späte Mittelalter (Epoche)]] · [[Glenhaven]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

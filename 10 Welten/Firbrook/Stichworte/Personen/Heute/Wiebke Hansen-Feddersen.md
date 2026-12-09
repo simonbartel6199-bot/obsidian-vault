@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00935
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00935"]
@@ -26,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Expertin der Wehr für Forst und Wald; leitet im Jahreslauf die Übungen zu Waldbrand und Sturmholz
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Freiwillige Feuerwehr der Stadt]]
+- [[Gartenfeld]] · [[Freiwillige Feuerwehr der Stadt]] · [[Hauptplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Forsthaus]]

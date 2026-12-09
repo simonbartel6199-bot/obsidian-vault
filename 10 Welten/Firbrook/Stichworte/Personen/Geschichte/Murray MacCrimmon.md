@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00150
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00150"]
@@ -20,7 +21,7 @@ Obersteiger Murray MacCrimmon geht noch einmal hinunter, um die Letzten zu holen
 - Obersteiger Murray MacCrimmon geht noch einmal hinunter, um die Letzten zu holen, und kommt nicht wieder.
 
 ## Verbunden mit
-- 
+- [[Mettenschicht]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#BS-02 · Altes Bergwerk · C]]

@@ -1,5 +1,6 @@
 ---
 typ: epoche
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Das späte Mittelalter"]
 kapitel: 10
@@ -29,7 +30,7 @@ Seit der Schlacht auf den Totenmatten regiert das Haus des Eporedorix das Tal.
 - Abschnitt: Der Ölfälscherprozess (1506)
 
 ## Verbunden mit
-- Ereignisse: [[Der Säumerkrieg (1312–1316)]] · [[Die Pest (1349)]] · [[Das Hochwasser (1372)]] · [[Der Verrat am Salzpass (1388)]] · [[Der Zunftaufstand (1463)]] · [[Die Lawine am Hospiz (1478)]] · [[Der Brand im Kessel (1491)]] · [[Der Krieg am Pilgrims Pass (1499–1501)]] · [[Der Ölfälscherprozess (1506)]]
+- Ereignisse: [[Der Säumerkrieg (1312–1316)]] · [[Die Pest (1349)]] · [[Das Hochwasser (1372)]] · [[Der Verrat am Salzpass (1388)]] · [[Der Zunftaufstand (1463)]] · [[Die Lawine am Hospiz (1478)]] · [[Der Brand im Kessel (1491)]] · [[Der Krieg am Pilgrims Pass (1499–1501)]] · [[Der Ölfälscherprozess (1506)]] · [[Salzpass]] · [[Pilgrims Pass]]
 - Personen: [[Alun]] · [[Ambroise]] · [[Angus]] · [[Bischof Cormac]] · [[Bruder Brendan]] · [[Bruder Colmán]] · [[Eporedorix]] · [[Fürst Emrys]] · [[Fürst Merfyn]] · [[Fürst Rhodri]] · [[Fürstin Rhiannon]] · [[Gautier]] · [[Guillaume]] · [[Iantumara]] · [[Isobel]] · [[Nuala]] · [[Néel]] · [[Schwester Branwen]] · [[Tancrède]] · [[Turold]]
 - davor und danach: [[Vom Markt zur Stadt (Epoche)]] · [[Die frühe Neuzeit (Epoche)]]
 

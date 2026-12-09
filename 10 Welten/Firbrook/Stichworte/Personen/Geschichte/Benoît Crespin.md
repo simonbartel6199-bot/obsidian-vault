@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00027
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00027"]
@@ -22,7 +23,7 @@ Ab 1868 baut der Ingenieur Benoît Crespin die Eisenbahn ins Tal, durch das Vorl
 - Benoît Crespin, der 1874 den ersten Bahnhof aus Holz baute
 
 ## Verbunden mit
-- 
+- [[Vorland]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-23 · Bahnhof mit Bahnhofsplatz · A]]

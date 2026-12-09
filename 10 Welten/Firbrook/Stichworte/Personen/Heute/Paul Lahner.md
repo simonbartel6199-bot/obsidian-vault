@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00770
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00770"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - An Rennwochenenden ist das Fass am Samstagabend leer, und er sagt, so sei es geplant
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Gilles Arsenault]]
+- [[Glenhaven]] · [[Gilles Arsenault]] · [[Iain Doucet]] · [[Blandovikastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]

@@ -1,4 +1,4 @@
-# Themenband Land-, Alm- und Forstwirtschaft *(Entwurf)*
+# Themenband Land-, Alm- und Forstwirtschaft
 
 **Zweck:** der Band über Höfe, Almen und Wald im Tal: die Höfe der Stadt, die Einzelhöfe, die Ranches von Glenhaven und die Höfe von Neelville; die acht Almen und ihre beiden Genossenschaften; Bergwald, Talwald, Holz und Jagd; Milch, Käse, Fleisch, Wolle, Acker und Garten. Hofläden und Läden stehen im Themenband Wirtschaft und Handel, Pflanzen, Tiere und Schutzgebiete im Natur- und Klimaband, die Forstreviere als Behörden im Themenband Behörden.
 
@@ -475,3 +475,21 @@ Das Sägewerk und die Metzgereien zählen beim Gewerbe und Handel (Themenband Wi
 **Brand im Heustock.** Frisches Heu kann sich erhitzen. Die Höfe messen im Sommer die Temperatur im Stock mit der Heusonde; über 60 °C rufen sie die Feuerwehr, die nachmisst, den Stock gezielt abträgt und Wasser bereithält. Für Tiere in Not kommt Aoife Sheehan als Fachberaterin (Organisationsband Feuerwehr).
 
 **Gäste auf den Höfen.** Viele Höfe leben auch von Gästen: Pensionspferde und Reitplatz bei Larivière, Esel- und Maultierwanderungen bei Lavallée, Christbäume zum Selberschlagen bei Lindberg, Brotzeit auf den Almhütten, Ferienwohnungen auf einigen Höfen der Dörfer. Neu gebaut wird dafür nichts auf den Wiesen; das Landschaftsschutzgebiet erlaubt Bauten nur für Höfe und nur auf der Hofstelle.
+
+## 16 · Ein Almtag
+
+*Ein Dienstag Mitte Juli auf der Nordalm, rund 2.026 m.*
+
+**Halb fünf.** Agathe Perrin steht auf, bevor es hell ist. Unten im Kessel liegt noch Nebel über der Firwater, oben ist der Himmel über dem Grat schon grün. Sie zieht die Stiefel an, geht hinaus und ruft die Kühe. Achtzig Tiroler Grauvieh vom Hof Ek kommen von der Weide, langsam, die Glocken voran; Ende Juli wird umgeschlagen, dann ist der Weg von der oberen Weide länger.
+
+**Fünf bis sieben.** Melken im Stall unter der Stube, zwei Melkmaschinen an der Leitung, die Milch läuft in die Kammer. Dann ist der Kessel dran: Die Milch vom Abend und vom Morgen kommt in den Kupferkessel, das Lab dazu. Während sie wartet, trinkt sie auf dem Balkon den ersten Kaffee und sieht, wie die Sonne den Edelweißkopf trifft und dann die Hütte.
+
+**Vormittag.** Bruch schneiden, rühren, wärmen, bis der Bruch zwischen den Fingern quietscht, dann mit dem Tuch herausheben und in die Formen pressen. Acht Laibe am Tag, jeder rund zwölf Kilo. Im Keller unter der Stube wendet sie die Laibe der letzten Tage und reibt sie mit Salzwasser ab. Am Donnerstag holt Ole Ek sie mit dem Geländewagen in den Keller des Hofs und bringt Brot, Post und eine Zeitung mit, die schon drei Tage alt ist.
+
+**Mittag.** Die ersten Wanderer kommen über den Weg von der Ringstraße. Auf dem Balkon gibt es Brotzeit: Bergkäse vom letzten Sommer, Brot aus dem Mehl der Munros, Butter, Buttermilch und Kräuter aus dem Garten an der Hüttenmauer. Ein Kind will wissen, ob die Kühe Namen haben. Agathe zählt zwölf auf, bevor sie aufhört.
+
+**Nachmittag.** Zäune abgehen. Bei der Quelle hat ein Rind den Draht heruntergedrückt; sie flickt ihn. Gegen drei ziehen über dem Westen Wolken auf. Sie schaut zum Himmel und bleibt draußen, weil der Wind sie nach Süden trägt. Aideen Lambert kommt diese Woche erst am Freitag.
+
+**Abend.** Um sechs wieder melken. Danach Feuer im Herd, Rösti mit einem Spiegelei und einem Stück Käse, das beim Wenden gebrochen ist. Über Funk meldet sich die Gletscheralm: Ivar Brun und Margot Roche haben drei Zicklein bekommen. Von der Edelweißalm drüben hört man bei Ostwind Aoibhinn Larochelles Geige.
+
+**Neun.** Die Glocken werden leiser, die Kühe liegen. Unten im Kessel gehen die Lichter der Stadt an, die Kathedrale zuerst. Agathe schreibt ins Almbuch: Milch, Laibe, Wetter, ein Zaun. Dann schläft sie, bevor es ganz dunkel ist.

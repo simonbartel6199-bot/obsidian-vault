@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01123
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01123"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - malt mit den Kindern die Fahrzeuge der Wehr nach und hängt die Bilder ins Gerätehaus
 
 ## Verbunden mit
-- 
+- [[Bjarnasonweg]] · [[Kirchacker]] · [[Arran Klee]]
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

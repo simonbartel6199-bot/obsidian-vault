@@ -1,5 +1,6 @@
 ---
 typ: fest
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Burgfest"]
 quelle: ["Terminregister"]
@@ -21,7 +22,7 @@ Burgfest mit Markt und Ritterspielen *(Termin offen)*
 - Zum Burgfest kommt das halbe Tal.
 
 ## Verbunden mit
-- [[Caisteal Nèill (Neelville)]] · [[Neelville]] · [[Amaury Fitz-Néel]] · [[Nadège Roussel]] · [[Idun Paulsen]] · [[Torin Lambert]]
+- [[Caisteal Nèill (Neelville)]] · [[Neelville]] · [[Amaury Fitz-Néel]] · [[Nadège Roussel]] · [[Idun Paulsen]] · [[Torin Lambert]] · [[Florent Masson]] · [[Mireille Vidal]] · [[Estelle Roche]] · [[Marthe Lefebvre]] · [[Nolwenn Brun]]
 
 ## Fundstellen
 - [[Terminregister]]

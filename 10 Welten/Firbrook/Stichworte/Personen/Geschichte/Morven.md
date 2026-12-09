@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00149
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00149"]
@@ -28,7 +29,7 @@ Die Zwölfte ist Morven, eine Hebamme aus dem Kessel, die halb Vorland und Kesse
 - der Hebamme Morven, die 1597 freikam
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Nuala]] · [[Mairi]] · [[Abt Ignace]] · [[Bruder Colmán]] · [[Bruder Colmán der Jüngere]] · [[Bronwen Ó Ceallaigh]]
+- [[Polizeiinspektion]] · [[Nuala]] · [[Mairi]] · [[Abt Ignace]] · [[Bruder Colmán]] · [[Bruder Colmán der Jüngere]] · [[Bronwen Ó Ceallaigh]] · [[Vorland]] · [[Morvengasse]] · [[Glenhaven]] · [[Morvenstraße]] · [[Klosterbrunn]] · [[Spital der Nuala (Neustadt)]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Kloster#Der Bau in Etappen]]
