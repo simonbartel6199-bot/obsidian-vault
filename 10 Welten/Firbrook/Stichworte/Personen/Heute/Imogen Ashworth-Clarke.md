@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00517
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00517"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - groß, ovales Gesicht, aschblonder Pony; Grundschullehrerin in der Fischerwiek, korrigiert am Funk niemanden, aber im Kopf alle; leitet die Kinderfeuerwehr
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Fischerwiek]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]

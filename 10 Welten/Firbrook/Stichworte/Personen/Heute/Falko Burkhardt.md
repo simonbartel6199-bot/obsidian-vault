@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00397
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00397"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Cédric Gagné]] · [[Jonte Kühn]] · [[Eannaplatz]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
+- [[Kirchacker]] · [[Cédric Gagné]] · [[Jonte Kühn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]

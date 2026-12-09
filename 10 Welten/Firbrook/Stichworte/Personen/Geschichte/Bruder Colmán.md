@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00038
 welt: "[[Firbrook]]"
 aliases: ["Colmán", "FB-P-00038"]

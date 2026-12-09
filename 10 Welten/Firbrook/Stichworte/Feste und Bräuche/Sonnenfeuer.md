@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Laternenzug zum Sonnenfeuer"]
 wann: "längste Nacht, 21. Dezember, abends"
@@ -27,7 +26,7 @@ Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hina
 - Giles Coady (53), Erster Polizeihauptkommissar, Stellvertreter und Leiter der Führungsgruppe — plant mit der Führungsgruppe jeden Einsatz, der mehr als eine Dienstgruppe braucht: das Derby der Pässe, den Weihnachtsmarkt, die Rennwochenenden und das Sonnenfeuer.
 
 ## Verbunden mit
-- [[Das Sonnenfeuer (539)]] · [[Der Frieden der längsten Nacht (858)]] · [[Burg (Unterstadt)]] · [[Burgweg]] · [[Unterstadt]] · [[Käthe MacDonald]] · [[Chris Tus]] · [[Sandrine Collet]] · [[Mathis Barbier]] · [[Litaviccos]] · [[Fürstin Litumara]] · [[Ketil]] · [[Giles Coady]] · [[Derby der Pässe]] · [[Winterturnier der Ritter]]
+- [[Das Sonnenfeuer (539)]] · [[Der Frieden der längsten Nacht (858)]] · [[Burg (Unterstadt)]] · [[Burgweg]] · [[Unterstadt]] · [[Käthe MacDonald]] · [[Chris Tus]] · [[Sandrine Collet]] · [[Mathis Barbier]]
 
 ## Fundstellen
 - [[Terminregister]]

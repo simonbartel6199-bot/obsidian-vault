@@ -93,7 +93,7 @@
 
 ### Einsätze im Jahr *(führt dieses Register)*
 
-Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (rund 1 Mio. Übernachtungen und 1,5 Mio. Tagesgäste, TB ST 1).
+Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (rund 650.000 Übernachtungen und 550.000 Tagesgäste, TB ST 1) *(Entwurf)*.
 
 | Gegenstand | Wert | Einheit | Fundstelle |
 |---|---|---|---|
@@ -142,18 +142,18 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | davon ohne festen Ort | rund 4.460 | Arbeitsplätze | TB WuH 1 |
 | Gewerbegebiet Isabeaustraße | rund 40 / rund 2.500 / rund 6 | Betriebe / Beschäftigte / ha | TB WuH 1, 8 |
 | Auspendler aus der Stadt | rund 2.600 | Personen | Gesellschaftsstruktur 1, SB 6 |
-| Saisonkräfte Advent / Winter / Sommer / Jahresmittel | rund 1.200 / 400 / 300 / 350 | Personen | TB WuH 12, Gesellschaftsstruktur 1 |
+| Saisonkräfte Advent / Winter / Sommer / Jahresmittel | rund 700 / 400 / 300 / 310 *(Entwurf)* | Personen | TB WuH 12, Gesellschaftsstruktur 1 |
 
 ## 6 · Gäste und Tourismus
 
 | Gegenstand | Wert | Einheit | Fundstelle |
 |---|---|---|---|
-| Gästebetten | rund 5.000 | Betten | TB ST 1 |
-| davon Hotels / Pensionen, Lodges, Gasthauszimmer / Gästehaus, Jugendherberge, Burg / Berggasthäuser / Ferienwohnungen und Privatzimmer | rund 1.535 / 305 / 112 / 120 / 2.930 | Betten | TB ST 1 |
+| Gästebetten | rund 3.000 *(Entwurf)* | Betten | TB ST 1 |
+| davon Hotels / Pensionen, Lodges, Gasthauszimmer / Gästehaus, Jugendherberge, Burg / Berggasthäuser / Ferienwohnungen und Privatzimmer | rund 1.535 / 305 / 112 / 120 / 900 *(Entwurf)* | Betten | TB ST 1 |
 | Stellplätze Campingplatz am Ring | rund 1.200 | Stellplätze | TB ST 1 |
-| Übernachtungen | rund 1 Mio. | im Jahr | TB ST 1 |
-| Gäste (Ankünfte) | rund 290.000 | im Jahr | TB ST 1 |
-| Tagesgäste | rund 1,5 Mio. | im Jahr | TB ST 1 |
+| Übernachtungen | rund 650.000 *(Entwurf)* | im Jahr | TB ST 1 |
+| Gäste (Ankünfte) | rund 185.000 *(Entwurf)* | im Jahr | TB ST 1 |
+| Tagesgäste | rund 550.000 *(Entwurf)* | im Jahr | TB ST 1 |
 | Gästebeitrag | 3,00 | € je Nacht ab 16 Jahren | TB ST 1, OB SV |
 | Besucher Burg / Kathedrale (Kirche) / Kathedrale (Turm) / Kloster | rund 220.000 / 900.000 / 120.000 / 150.000 | im Jahr | TB ST 3–5 |
 | Kurgäste / Übernachtungen der Kurgäste | rund 25.000 / 150.000 | im Jahr | TB ST 6 |
@@ -247,7 +247,7 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Angabe | Wert | Einheit | Quelle |
 |---|---|---|---|
 | Stände: Weihnachtsmarkt der Stadt / am Ring | rund 60 / 25 | Stände | TB WuA 1 |
-| Tagesgäste im Advent; Übernachtungen im Advent | rund 800.000; rund 150.000 | Gäste; Nächte | TB WuA 1, TB ST 11 |
+| Tagesgäste im Advent; Übernachtungen im Advent | rund 300.000; rund 90.000 *(Entwurf)* | Gäste; Nächte | TB WuA 1, TB ST 11 |
 | Stände des Markts der Stadt: Hauptplatz / Zunftgasse / Isobelgasse / Litumaraplatz | 30 / 12 / 10 / 8 = 60 | Stände | TB WuA 3 |
 | Großer Weihnachtsbaum im Brunnen | rund 30 | m | GF ST-09, TB WuA 3 |
 | Stände des Markts der Stadt: aus dem Tal / von außerhalb / Vereine und Kirchen | rund 40 / 16 / 4 | Stände | TB WuA 4 |
@@ -258,6 +258,6 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Flächen für privates Feuerwerk | 8 | Flächen | TB WuA 12 |
 | Advent der Stadt: Ausgaben / Einnahmen / Zuschuss aus dem Gästebeitrag | rund 650.000 / 200.000 / 450.000 | € im Jahr | TB WuA 13 |
 | Standgebühr Weihnachtsmarkt der Stadt, im Schnitt | 2.500 | € je Stand und Saison | TB WuA 13 |
-| Gästebeitrag, Ertrag | rund 2,5 | Mio. € im Jahr | TB WuA 13, OB SV |
+| Gästebeitrag, Ertrag | rund 1,6 *(Entwurf)* | Mio. € im Jahr | TB WuA 13, OB SV |
 | Weihnachtsgänse vom Hof Dion | rund 150 | Gänse | TB WuA 11 |
 | Weihnachtsbeleuchtung: an bis | 23 Uhr (Heiligabend, Silvester ganze Nacht) | Uhrzeit | TB WuA 8 |

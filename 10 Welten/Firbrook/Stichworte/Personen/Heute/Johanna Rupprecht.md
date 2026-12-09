@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00552
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00552"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - NKTW Neelville
 
 ## Verbunden mit
-- [[Rettungsdienst der Stadt]] · [[Neelville]]
+- [[Rettungsdienst der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Rettungsdienst#Aufstellung]]

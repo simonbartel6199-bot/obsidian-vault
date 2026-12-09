@@ -1,6 +1,5 @@
 ---
 typ: gebirge
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Na Binneanan Airgid"]
 liegt_in: ["[[Gebirge]]"]

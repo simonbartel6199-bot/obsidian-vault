@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00414
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00414"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - größtes Talent; die NFL Women hat schon angefragt
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]] · [[Fischerwiek]]
+- [[Firbrook Athletic 1900]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Kader der Saison]]

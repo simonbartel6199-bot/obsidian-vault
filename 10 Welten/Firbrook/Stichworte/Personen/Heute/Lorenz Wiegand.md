@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00632
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00632"]
@@ -27,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - 20 Milchkühe (Vorderwälder), Käserei, Eierautomat
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Weihnachtsmarkt der Stadt]]
+- [[Unterstadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

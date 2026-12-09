@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-03", "Salz- und Untertorstraße"]
 liegt_in: "[[Neustadt]]"
@@ -34,7 +33,7 @@ Baujahre 1280–1350 · schottische Altstadt-Bauweise mit hohen Steinhäusern, S
 - An der Einmündung in den Hauptplatz: die Eckhäuser gehören zu ST-02.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Steinmetz Cináed]] · [[Die Häuser am Hauptplatz (Neustadt)]] · [[Salzstraße]] · [[Hauptplatz]] · [[Untertorstraße]] · [[Unterstadt]]
+- [[Neustadt]] · [[Steinmetz Cináed]] · [[Die Häuser am Hauptplatz (Neustadt)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

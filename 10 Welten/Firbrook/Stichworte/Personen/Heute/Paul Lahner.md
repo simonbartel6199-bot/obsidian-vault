@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00770
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00770"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Gilles Arsenault]] · [[Iain Doucet]] · [[Blandovikastraße]] · [[Weihnachtsmarkt der Stadt]]
+- [[Glenhaven]] · [[Gilles Arsenault]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]

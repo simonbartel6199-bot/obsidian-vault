@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Ruine des Schwarzen Turms", "Schwarzer Turm"]
 liegt_in: "[[Gebirge]]"
@@ -23,7 +22,7 @@ Turm des Raubritters Drogo le Noir am Salzpass, 1261 geschleift
 - Ruine des Schwarzen Turms
 
 ## Verbunden mit
-- [[Gebirge]] · [[Drogo]] · [[Salzpass]] · [[Bláithín Tessier]] · [[Schwarzturmalm (Gebirge)]]
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

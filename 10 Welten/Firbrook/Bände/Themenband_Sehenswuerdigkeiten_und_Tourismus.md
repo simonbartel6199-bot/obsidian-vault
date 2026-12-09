@@ -12,12 +12,12 @@
 
 | Feld | Angabe |
 |---|---|
-| **Gästebetten** | rund **5.000**: rund 1.535 in Hotels, rund 305 in Pensionen, Lodges und Gasthauszimmern, rund 112 in Gästehaus, Jugendherberge und Burg, rund 120 in den Berggasthäusern, rund 2.930 in Ferienwohnungen und Privatzimmern; dazu rund 1.200 Stellplätze auf dem Campingplatz am Ring |
-| **Übernachtungen** | rund **1 Mio.** im Jahr, rund 290.000 Gäste, im Schnitt 3,5 Nächte |
-| **Tagesgäste** | rund **1,5 Mio.** im Jahr, gut die Hälfte davon im Advent |
+| **Gästebetten** | rund **3.000**: rund 1.535 in Hotels, rund 305 in Pensionen, Lodges und Gasthauszimmern, rund 112 in Gästehaus, Jugendherberge und Burg, rund 120 in den Berggasthäusern, rund 900 in Ferienwohnungen und Privatzimmern; *(Entwurf)* dazu rund 1.200 Stellplätze auf dem Campingplatz am Ring |
+| **Übernachtungen** | rund **650.000** im Jahr, rund 185.000 Gäste, im Schnitt 3,5 Nächte *(Entwurf)* |
+| **Tagesgäste** | rund **550.000** im Jahr, gut die Hälfte davon im Advent *(Entwurf)* |
 | **Spitzen** | Advent (alles ausgebucht), Winter bis Ostern, Rennwochenenden, Sommer |
 | **Zuständig** | Amt 80 Wirtschaft und Tourismus, Leitung Nicolas Garnier (45); Tourist-Information im Haus der Säumer am Hauptplatz (ST-15) |
-| **Gästebeitrag** | 3,00 € je Nacht ab 16 Jahren, rund 2,5 Mio. € im Jahr, davon rund 0,45 Mio. € für den Advent; dafür die Gästekarte mit freier Fahrt in Bahn, Bus und Straßenbahn im Tal |
+| **Gästebeitrag** | 3,00 € je Nacht ab 16 Jahren, rund 1,6 Mio. € im Jahr, davon rund 0,45 Mio. € für den Advent *(Entwurf)*; dafür die Gästekarte mit freier Fahrt in Bahn, Bus und Straßenbahn im Tal |
 | **Große Sehenswürdigkeiten** | Burg, Kathedrale, Kloster, Kurpark, Altstadt mit Rotem Turm, Seilbahn und Gebirge, der Ring, Dampfzug, Schaubergwerk Candlewick, *Caisteal Nèill* |
 
 Firbrook ist ein Ort, an den man reist, und das seit fast zweihundert Jahren. Zuerst kamen 1834 die Kurgäste, mit der Eisenbahn ab 1874 in großer Zahl, seit den 1960er-Jahren die Wintergäste. Heute kommt man das ganze Jahr. Im Advent ist das Tal die Weihnachtsstadt, dann ist fast jedes Bett belegt, und am Bahnhof steigen an einem Samstag mehr Menschen aus, als in der Neustadt wohnen. Im Winter kommen die Skifahrer und Rodler, im Sommer die Wanderer, Kurgäste und die Zuschauer von Rennen, Konzerten und Spielen.
@@ -52,7 +52,7 @@ Die Stadt trägt den Tourismus selbst. Amt 80 wirbt, plant und hält die Verbind
 
 **Fürstin Rhiannon.** Die erste große Frau der Stadt begegnet den Gästen überall: im Standbild um 1465 auf dem **Rhiannonplatz** mit dem dunkelrot gefassten Haar unter der Krone mit Lilien (ST-57), im **Rhiannonring** um die Altstadt, in ihren Bildnissen von 1428 und 1712 in der Burg (Kapitel 3) und in ihrem Grabmal im Langhaus der Kathedrale (Kapitel 4). Die Stadtführung endet an ihrem Standbild.
 
-**Wann voll.** Im Advent sind Hauptplatz und Hauptstraßen am Nachmittag so dicht, dass die Stadtführungen in die Gassen ausweichen. Im Sommer ist die Altstadt morgens leer und abends voll, wenn die Tagesgäste fort sind und die Übernachtungsgäste herauskommen. Am stillsten ist sie im Januar.
+**Wann voll.** Im Advent ist der Hauptplatz am Nachmittag belebt, und die Stadtführungen gehen gern durch die stilleren Gassen *(Entwurf)*. Im Sommer ist die Altstadt morgens leer und abends voll, wenn die Tagesgäste fort sind und die Übernachtungsgäste herauskommen. Am stillsten ist sie im Januar.
 
 ---
 
@@ -197,14 +197,14 @@ Wer mit dem Zug kommt, sieht das Tal zuerst von oben. Hinter dem Talrand senkt s
 |---|---|
 | **Die großen Häuser** | Grand Hôtel de la Gare (rund 120 Zimmer), Hotel Le Phare (210 Einheiten), Kurhotel, Hotel Lindenhof und Hotel Portal (je rund 60), Hotel am Markt (26), Hotel in Candlewick (18) |
 | **Kleine Häuser** | rund zehn Pensionen in Gartenfeld, die Gasthauszimmer der Altstadt, Lodges in Glenhaven, Gästehaus des Klosters, Jugendherberge, Gästezimmer der Burg, drei Berggasthäuser |
-| **Übernachtungen über das Jahr** | Advent rund **150.000**, Winter bis Ostern rund **300.000**, Sommer (Mai bis Oktober) rund **450.000**, übrige Wochen rund **100.000** |
-| **Auslastung** | im Mittel gut **55 %** der Betten; im Advent und an den Wochenenden der großen Serien voll |
+| **Übernachtungen über das Jahr** | Advent rund **90.000**, Winter bis Ostern rund **200.000**, Sommer (Mai bis Oktober) rund **290.000**, übrige Wochen rund **70.000** *(Entwurf)* |
+| **Auslastung** | im Mittel knapp **60 %** der Betten *(Entwurf)*; im Advent und an den Wochenenden der großen Serien voll |
 | **Woher** | rund zwei Drittel aus dem eigenen Land, ein Drittel aus dem Ausland; im Advent viele zum ersten Mal, im Sommer viele Stammgäste |
 | **Zimmervermittlung** | die Tourist-Information vermittelt Ferienwohnungen und Privatzimmer; im Advent führt sie eine Warteliste |
 
-Wer im Advent kommen will, bucht ein Jahr vorher. Dann sind die Hotels der Neustadt voll, die Privatzimmer in Gartenfeld und der Wiek vermietet, und wer kein Bett findet, schläft im Vorland oder fährt abends mit dem RE zurück. Im Sommer ist es leichter: Dann kommen die Stammgäste, die seit Jahren dasselbe Zimmer haben, und die Wanderer, die von Hütte zu Hütte gehen.
+Wer im Advent kommen will, bucht ein Jahr vorher. Dann sind die Hotels der Neustadt und die wenigen Privatzimmer belegt, und wer kein Bett findet, schläft im Vorland oder fährt abends mit dem RE zurück *(Entwurf)*. Im Sommer ist es leichter: Dann kommen die Stammgäste, die seit Jahren dasselbe Zimmer haben, und die Wanderer, die von Hütte zu Hütte gehen.
 
-Die meisten Betten stehen nicht in Hotels, sondern in Wohnungen und Zimmern der Leute aus dem Tal. Für viele Familien ist die Vermietung im Advent ein zweites Einkommen.
+Die meisten Betten stehen in Hotels, Pensionen und Gasthäusern; Ferienwohnungen und Privatzimmer gibt es wenige, damit der Wohnraum bei denen bleibt, die hier leben *(Entwurf)*.
 
 ---
 

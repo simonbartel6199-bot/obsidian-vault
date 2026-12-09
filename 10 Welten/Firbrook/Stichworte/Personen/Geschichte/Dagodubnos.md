@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00056
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00056"]
@@ -24,7 +23,7 @@ Dagodubnos, der Jüngere, hat die Hirten hinter sich, denn er ist mit ihnen jede
 - Dagodubnos, dem Fürstensohn
 
 ## Verbunden mit
-- [[Vorland]]
+- 
 
 ## Fundstellen
 - [[Geschichtsbuch#Der Erbstreit]]

@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Winterturnier"]
 wann: "Wochenende nach dem 21. Dezember, fällt Heiligabend dazwischen, zwischen den Jahren"
@@ -27,7 +26,7 @@ Winterturnier der Ritter, seit 1290
 - Viele Gäste bleiben bis Neujahr, und die Stadt ist voll: das Winterturnier, wenn es nicht schon vor Heiligabend war (Kap. 9), Eislaufen im Kurpark, Führungen auf der Burg, Kinderkino am Vormittag.
 
 ## Verbunden mit
-- [[Der Landfrieden (1290)]] · [[Burg (Unterstadt)]] · [[Unterstadt]] · [[Sonnenfeuer]]
+- [[Der Landfrieden (1290)]] · [[Burg (Unterstadt)]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Terminregister]]

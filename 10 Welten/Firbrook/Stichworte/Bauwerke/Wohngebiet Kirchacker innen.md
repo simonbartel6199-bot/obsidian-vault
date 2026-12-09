@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-39"]
 liegt_in: "[[Kirchacker]]"
@@ -31,7 +30,7 @@ Baujahre um 1885–1910 · rot-weißes Fachwerk über Bruchstein, Schieferdäche
 - Zum äußeren Wohngebiet (ST-40) hin: am Aubry-Ring entlang einzelne Häuser mit Obergeschoss aus Holz statt Fachwerk, als Übergang.
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Edmond Aubry]] · [[Konrad Gebhardt]] · [[Wohngebiet Kirchacker außen]] · [[Unterstadt]] · [[Aubry-Ring]]
+- [[Kirchacker]] · [[Edmond Aubry]] · [[Konrad Gebhardt]] · [[Wohngebiet Kirchacker außen]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

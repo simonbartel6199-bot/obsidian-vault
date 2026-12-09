@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01342
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01342"]
@@ -27,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will die alte Wassermühle der Familie am Bach, knapp zwei Kilometer vom Hof, wieder in Gang bringen
 
 ## Verbunden mit
-- [[Munro-Hof]]
+- 
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]

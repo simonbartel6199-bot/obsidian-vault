@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "erster Advent"
@@ -24,7 +23,7 @@ Strohsterne am größten Bergahorn
 - Am ersten Advent hängt Torin Ashby die Strohsterne an den größten Bergahorn.
 
 ## Verbunden mit
-- [[Burg (Unterstadt)]] · [[Torin Ashby]] · [[Dónalsplatz]]
+- [[Burg (Unterstadt)]] · [[Torin Ashby]]
 
 ## Fundstellen
 - [[Terminregister]]

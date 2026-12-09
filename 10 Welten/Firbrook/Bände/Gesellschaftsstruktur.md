@@ -87,8 +87,8 @@ Aus dem Zahlenregister und dem Stadtbuch; die Summe ist gerechnet.
 | Gruppe | Zahl | Stand |
 |---|---|---|
 | Studierende der Isla-Hochschule | rund 350 | Themenband Bildung, Kapitel 5 |
-| Gäste: Betten, Übernachtungen, Tagesgäste | rund 5.000 Betten, rund 1 Mio. Übernachtungen, rund 1,5 Mio. Tagesgäste | Themenband Sehenswürdigkeiten und Tourismus, Kapitel 1 |
-| Saisonkräfte | Advent rund 1.200, Winter rund 400, Sommer rund 300; im Jahresmittel rund 350 | Themenband Wirtschaft und Handel, Kapitel 12 |
+| Gäste: Betten, Übernachtungen, Tagesgäste | rund 3.000 Betten, rund 650.000 Übernachtungen, rund 550.000 Tagesgäste *(Entwurf)* | Themenband Sehenswürdigkeiten und Tourismus, Kapitel 1 |
+| Saisonkräfte | Advent rund 700, Winter rund 400, Sommer rund 300; im Jahresmittel rund 310 *(Entwurf)* | Themenband Wirtschaft und Handel, Kapitel 12 |
 
 ### Zieht mit
 

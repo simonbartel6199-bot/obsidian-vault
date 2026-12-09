@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00527
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00527"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sein Großvater zündete sie noch an; er putzt die Gläser und wechselt die Lampen, die Leif Ketelsen schmiedet
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Burgweg]] · [[Leif Ketelsen]]
+- [[Unterstadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

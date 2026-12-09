@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00556
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00556"]
@@ -26,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - geht mit den Kindern jede Woche auf einen der Höfe, zum Melken, zum Eiersammeln oder zum Käsewenden (Ortsband Neelville)
 
 ## Verbunden mit
-- [[Neelville]] · [[Néelring]] · [[Burggasse]] · [[Clíodhna Porter]]
+- [[Neelville]]
 
 ## Fundstellen
 - [[Ortsband_Neelville#Was das Dorf selbst hat]]

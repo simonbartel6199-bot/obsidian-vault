@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00721
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00721"]
@@ -30,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - mittelgroß, ovales Gesicht, dunkle Haare unter einem Kopftuch, das sie unter der Flammschutzhaube trägt; Notfallsanitäterin auf der Rettungswache, Kollegin von Ngaio Parata
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt]] · [[Ngaio Parata]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]

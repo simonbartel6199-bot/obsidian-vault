@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00803
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00803"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - dritter Torhüter; war als Kind bei der Mure 2013 einer der Evakuierten
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]] · [[Glenhaven]]
+- [[Firbrook Athletic 1900]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Kader der Saison]]

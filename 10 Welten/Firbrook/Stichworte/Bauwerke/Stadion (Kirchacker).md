@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-41", "Stadion"]
 liegt_in: "[[Kirchacker]]"
@@ -35,7 +34,7 @@ Baujahre 1920er, Ausbau 2000er · Bau in Form eines Rechtecks mit gerundeten Eck
 - Bögen: 60 Rundbögen von ca. 9,5 m Weite auf Pfeilern von ca. 2,6 m mit vorgelegten Doppelpilastern, im Abstand von ca. 12,1 m.
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Firbrook Athletic 1900]] · [[Maletstraße]] · [[St.-Patrick's-Spiel]] · [[Weihnachtsspiel]] · [[Whiteout Game]]
+- [[Kirchacker]] · [[Firbrook Athletic 1900]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

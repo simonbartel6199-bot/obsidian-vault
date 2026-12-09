@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00936
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00936"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square
 
 ## Verbunden mit
-- [[Candlewick]] · [[Ffion Jenkins]] · [[Glynis Lloyd]] · [[Morag Cameron]] · [[Fenwick Square]]
+- [[Candlewick]] · [[Ffion Jenkins]] · [[Glynis Lloyd]] · [[Morag Cameron]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hang]]

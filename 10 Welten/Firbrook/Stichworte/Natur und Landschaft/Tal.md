@@ -1,6 +1,5 @@
 ---
 typ: zone
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Talboden", "Kessel"]
 liegt_in: ["[[Firbrook]]"]
@@ -26,7 +25,7 @@ Der Talboden des Kessels, im Kartenblatt etwa zwischen x 5,5 und 18,7 km und y 4
 - Angrenzend: Am Talrand geht der Talwald ohne Bruch in den Bergwald des Gebirges über; im Süden führt die Engstelle ins Vorland.
 
 ## Verbunden mit
-- Teilzone: [[Vorland]] · [[Totenmatten (Tal)]] · [[Witwenbühl (Tal)]]
+- Teilzone: [[Vorland]]
 - Landschaft: [[Firwater]] · [[Mühlkanal]] · [[Kranichsee]] · [[Whiterush]] · [[Froschweiher]] · [[Seerosenweiher]] · [[Biberweiher]] · [[Fallbrook]] · [[Steinbach]] · [[Teapot Brook]] · [[Fir Brook]] · [[Glacierbrook]] · [[Mönchsholz]] · [[Haselhag]] · [[Krähenholz]] · [[Birkenhag]] · [[Hofholz]] · [[Ellernbusch]] · [[Schäfersholz]] · [[Erlenau]] · [[Weidenau]] · [[Kranichwiese]] · [[Krokuswiese]] · [[Sonnwendwiese]] · [[Hirtenwiese]] · [[Säumerwiese]] · [[Bleichwiese]] · [[Gärtnerwiese]] · [[Sommerweiden]]
 - Schutz: [[Nationalpark]] · [[Naturschutzgebiete]] · [[Landschaftsschutzgebiet]] · [[Natura 2000]] · [[Biosphärenreservat]]
 

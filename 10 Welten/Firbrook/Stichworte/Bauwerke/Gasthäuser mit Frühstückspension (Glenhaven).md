@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["DK-07", "Gasthäuser mit Frühstückspension"]
 liegt_in: "[[Glenhaven]]"

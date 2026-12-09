@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00763
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00763"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square
 
 ## Verbunden mit
-- [[Candlewick]] · [[Kirsty Rankin]] · [[Megan Sutherland]] · [[Main Street]] · [[Miner's Lake]] · [[Fenwick Square]]
+- [[Candlewick]] · [[Kirsty Rankin]] · [[Megan Sutherland]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]

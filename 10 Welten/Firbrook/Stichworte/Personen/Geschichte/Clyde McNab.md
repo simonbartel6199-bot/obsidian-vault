@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00049
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00049"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - Kommandant Clyde McNab setzt an der Main Street ein Feuerwehrhaus aus gelbem Backstein durch (GF BS-05).
 
 ## Verbunden mit
-- [[Main Street]]
+- 
 
 ## Fundstellen
 - [[Gebaeudefuehrer#BS-05 · Feuerwehrhaus · C]]

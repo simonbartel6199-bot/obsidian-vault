@@ -1,6 +1,5 @@
 ---
 typ: organisation
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Stadtverwaltung", "Stadt Firbrook", "Stadtrat", "Rathaus"]
 art: Verwaltung

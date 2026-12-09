@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01146
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01146"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Repariert in seiner Garage alte Motorräder und fährt im Sommer eine von 1962
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Hauptplatz]]
+- [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Die fünf Dienstgruppen]]
