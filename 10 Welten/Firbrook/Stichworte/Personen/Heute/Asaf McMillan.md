@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01103
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01103"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - geht mit den Großen an den Kanal und zählt die Enten; das Ergebnis hängt an der Tür
 
 ## Verbunden mit
-- 
+- [[Gartenfeld]] · [[Amara Traoré]]
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

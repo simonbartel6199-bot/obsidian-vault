@@ -1,5 +1,6 @@
 ---
 typ: gipfel
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Binnean an Fhithich"]
 liegt_in: ["[[Gebirge]]"]
@@ -20,7 +21,7 @@ Gipfel · Nordwesten, ca. 2.934 m
 - Lage: Nordwesten, ca. 2.934 m
 
 ## Verbunden mit
-- [[Gebirge]]
+- [[Gebirge]] · [[Raven-Unterstand (Gebirge)]] · [[Ravenpeak-Biwak (Gebirge)]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

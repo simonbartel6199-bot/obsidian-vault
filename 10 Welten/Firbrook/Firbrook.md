@@ -55,8 +55,8 @@ tags: [welt, firbrook]
 | `Stichworte/Natur und Landschaft` | 67 |  |
 | `Stichworte/Organisationen` | 16 |  |
 | `Stichworte/Personen` | 1366 | [[Personen.base]] |
-| `Stichworte/Stadtteile und Orte` | 23 |  |
-| `Stichworte/Straßen und Plätze` | 135 | [[Straßen und Plätze.base]] |
+| `Stichworte/Stadtteile und Orte` | 27 |  |
+| `Stichworte/Straßen und Plätze` | 136 | [[Straßen und Plätze.base]] |
 | `Stichworte/Vereine und Ligen` | 5 |  |
 
 ## Bände

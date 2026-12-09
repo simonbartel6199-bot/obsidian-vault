@@ -1,5 +1,6 @@
 ---
 typ: straße
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Neustadt]]"]
@@ -18,7 +19,7 @@ vom Westtor an den Scheitel des Platzbogens, über die Salzbrücke
 - Name nach: dem Salzpass und dem alten Säumerweg
 
 ## Verbunden mit
-- [[Neustadt]] · [[Post (Neustadt)]]
+- [[Neustadt]] · [[Post (Neustadt)]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Viertelband_Altstadt]]

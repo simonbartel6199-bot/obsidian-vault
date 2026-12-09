@@ -1,5 +1,6 @@
 ---
 typ: brauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "zweiter Samstag im September; dritter Samstag im September"

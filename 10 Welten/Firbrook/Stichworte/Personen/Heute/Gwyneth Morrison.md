@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00476
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00476"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat jedem Kind in ihrer Straße eine Mütze gestrickt, mit seinem Anfangsbuchstaben
 
 ## Verbunden mit
-- [[Unterstadt]]
+- [[Unterstadt]] · [[Weihnachtsmarkt der Stadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]

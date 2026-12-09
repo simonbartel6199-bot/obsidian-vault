@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01052
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01052"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lader
 
 ## Verbunden mit
-- [[Stadtwerke]] · [[Ciara Ramos]] · [[Coilín Wheeler]] · [[Giles Nicholas]] · [[Tali McInnes]]
+- [[Stadtwerke]] · [[Ciara Ramos]] · [[Coilín Wheeler]] · [[Giles Nicholas]] · [[Tali McInnes]] · [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bei den Stadtwerken]]

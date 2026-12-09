@@ -1,5 +1,6 @@
 ---
 typ: pass
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Bealach an Taistealaich"]
 liegt_in: ["[[Gebirge]]", "[[Glenhaven]]"]
@@ -25,7 +26,7 @@ Pass, Passstraße Ost über Glenhaven · Osten, ca. 2.260 m
 - Entfernung und Rolle: Glenhaven rund 5,3 km, das letzte Dorf vor dem Pilgrims Pass; Neelville rund 11,5 km, das Bauerndorf im Vorland (Ortsbände).
 
 ## Verbunden mit
-- [[Gebirge]] · [[Glenhaven]]
+- [[Gebirge]] · [[Glenhaven]] · [[Salzpass]] · [[Sonnenwald]] · [[Schattenwald]] · [[Lärchenwald]] · [[Rabenwald]] · [[Sturmwald]] · [[Ulfsholz]] · [[Mönchswald am Pilgrims Pass]] · [[Herluinstraße]] · [[Aubry-Ring]] · [[Senovirastraße]] · [[Hotel mit Saloon-Bar (Candlewick)]] · [[Neelville]] · [[Vorland]] · [[Pilgerhaus (Gebirge)]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

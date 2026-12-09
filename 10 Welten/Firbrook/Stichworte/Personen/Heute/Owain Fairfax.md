@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00762
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00762"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Singt Bass im Kirchenchor bei Nerys Bowen und ist dessen Vorsitzender
 
 ## Verbunden mit
-- [[Unterstadt]]
+- [[Unterstadt]] · [[Ategnatastraße]] · [[Gemma Fairfax]] · [[Nerys Bowen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01346
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01346"]
@@ -19,14 +20,14 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Mutter von Johanne Boudreau; schält jeden Abend die Kartoffeln für das Essen und sortiert dabei nach Sorte
 - Hat das Saatgut der ältesten Sorte im Krieg durch einen Winter gerettet und spricht nicht viel darüber
-- Norden, Feldweg 2,5 km zur Ategnatastraße
+- Norden, Feldweg 2,8 km zur Ategnatastraße
 - alte Kartoffelsorten auf rund 90 ha, Futterhafer für die Pferde der Stadt auf rund 30 ha; Pflanzkartoffeln für die Höfe und Gärten des Tals
 - rund 120 ha Acker
 - Mutter von Johanne Boudreau; schält jeden Abend die Kartoffeln für das Essen und sortiert dabei nach Sorte
 - Hat das Saatgut der ältesten Sorte im Krieg durch einen Winter gerettet und spricht nicht viel darüber
 
 ## Verbunden mit
-- 
+- [[Boudreau-Hof]] · [[Johanne Boudreau]] · [[Ategnatastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]

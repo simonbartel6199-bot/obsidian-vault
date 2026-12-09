@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01370
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01370"]
@@ -25,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Altenpfleger aus Neelville, singt beim Waschen leise mit, wenn das Radio läuft, und hat die Station von vier auf fünfzig Leute gebracht
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Gartenfeld]] · [[Herluinstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01343
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01343"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sohn von Fenella; sammelt die Steine, die beim Pflügen hochkommen, und legt sie in einer Reihe an den Feldweg
 
 ## Verbunden mit
-- 
+- [[Munro-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]

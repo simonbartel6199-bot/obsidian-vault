@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-58", "Kurpark"]
 liegt_in: "[[Klosterbrunn]]"
@@ -31,7 +32,7 @@ Baujahre 1834 (Badegarten), 1894–1898 (Park) · Kurpark der Belle Époque, vor
 - Licht: Abends warmweiß an Allee, Parterre und Pavillon; im Winter Lichterketten in den Linden.
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Osian Lovel]] · [[Struan Kincaid]] · [[Kurhotel (Klosterbrunn)]] · [[Kuranlage (Klosterbrunn)]]
+- [[Klosterbrunn]] · [[Osian Lovel]] · [[Struan Kincaid]] · [[Kurhotel (Klosterbrunn)]] · [[Kuranlage (Klosterbrunn)]] · [[Kurstraße]] · [[Kurkonzert]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

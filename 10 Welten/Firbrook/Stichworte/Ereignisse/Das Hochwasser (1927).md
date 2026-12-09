@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "1927"
@@ -20,7 +21,7 @@ Großes Hochwasser; die Dampflok 24 001 kommt ins Tal
 - Der Kanal von Idris fängt das Schlimmste ab; ohne ihn, sagen die Alten, wäre die halbe Stadt fortgespült worden.
 
 ## Verbunden mit
-- Epoche: [[Licht, Bahn und Berge (Epoche)]]
+- Epoche: [[Licht, Bahn und Berge (Epoche)]] · [[Firwater]] · [[Mühlkanal]]
 - Personen: [[Fürst Idris]]
 
 ## Fundstellen

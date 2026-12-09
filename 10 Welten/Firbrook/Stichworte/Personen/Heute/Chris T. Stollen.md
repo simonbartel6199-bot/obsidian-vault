@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01292
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01292"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square
 
 ## Verbunden mit
-- [[Candlewick]] · [[Dale Hogan]] · [[Tegan Hynes]]
+- [[Candlewick]] · [[Dale Hogan]] · [[Tegan Hynes]] · [[Fenwick Square]] · [[Weihnachtsmarkt der Stadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]
