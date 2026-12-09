@@ -19,12 +19,12 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - hat das Müllerhandwerk gelernt und mahlt seit fünf Jahren selbst
-- Will die alte Wassermühle wieder in Gang bringen
+- Will die alte Wassermühle der Familie am Bach, knapp zwei Kilometer vom Hof, wieder in Gang bringen
 - Nordnordosten, Feldweg 0,5 km
 - Waldstaudenroggen, Fahnenhafer, Dinkel und Braugerste; Mehl, Haferflocken, Bauernbrot; Mühle mit zwei Mahlgängen aus Stein
 - rund 380 ha Acker
 - hat das Müllerhandwerk gelernt und mahlt seit fünf Jahren selbst
-- Will die alte Wassermühle wieder in Gang bringen
+- Will die alte Wassermühle der Familie am Bach, knapp zwei Kilometer vom Hof, wieder in Gang bringen
 
 ## Verbunden mit
 - [[Munro-Hof]]
