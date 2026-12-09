@@ -29,6 +29,7 @@
 
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle |
 |---|---|---|---|---|
+| Wochenmarkt *(Entwurf)* | dienstags und freitags, 7 bis 13 Uhr; im Advent bis 11 Uhr vor dem Rathaus zwischen den Buden | Hauptplatz, rund um Grahams Brunnen | Stadt, Amt 80; die vier Einzelhöfe und die Höfe der Ortsgemeinden | VB Altstadt, BdM |
 | Hochamt mit Chor und Orgel, Hauptgeläut ohne Nikolausglocke | sonntags; währenddessen keine Führungen | Kathedrale | Bistum Allt a' Ghiuthais | BWB Kathedrale |
 | Ruhetag des Burgmuseums | montags, außer im Advent | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
 | Fundsachen im Firbrook Herald | montags | Firbrook Herald | Verlag Goldschmidt | TB KuM 9 |
@@ -289,9 +290,10 @@
 | Almabtrieb der Ostalmen | zweiter Samstag im September | Ostalmen direkt nach Glenhaven, Viehscheid am Esunertosplatz | Almgenossenschaft Sommerweiden | GF ST-07 (Monatsbild), Stadtbuch 3d, TB LAF 8 |
 | Almabtrieb der Nord- und Westalmen | dritter Samstag im September | über Passstraße Nord, Ategnatastraße, Aubry-Ring und Herluinstraße nach Neelville, der Aubry-Ring an diesem Tag gesperrt; Viehscheid am Matugenaplatz | Almgenossenschaft Warmes Land | GF ST-07 (Monatsbild), Stadtbuch 3d, TB LAF 8 |
 | Obsternte mit Gästen und Schulklassen | Oktober | Burg, Streuobstwiese | Burggärtner, Jugendherberge | BWB Burg 3.21 |
-| Obelisk des Brunnens abgehoben und eingelagert | Herbst *(Rückkehr offen)* | Hauptplatz | Stadt | GF ST-09 |
-| Käsepreis: Bergkäse aus dem Vorland und aus dem Kessel, Jury aus der Stadt | Herbstmarkt *(Tag offen)* | Herbstmarkt *(Ort offen)* | Ehrbare Käsergilde vom Tal; Jury aus der Stadt | Geschichtsbuch 8, Stadtbuch, Buch der kleinen Vereine |
-| Erntewagenfest: der erste Erntewagen wird bekränzt durch die Stadt gefahren, seit 1817 | Herbst *(Tag offen)* | Stadt | *(offen)* | Geschichtsbuch 13, Stadtbuch, Themenband Nahverkehr 9 |
+| Obelisk des Brunnens abgehoben und eingelagert *(Entwurf)* | Ende November; Rückkehr Ende Februar, wenn der Brunnen wieder läuft | Hauptplatz | Stadt, Feuerwehr | GF ST-09, TB WuA 3 |
+| Herbstmarkt *(Entwurf)* | zweites Wochenende im Oktober, Samstag und Sonntag, 9 bis 18 Uhr | Hauptplatz und Untertorstraße | Stadt, Amt 80, mit der Käsergilde und den Höfen | TB WuA, BkV |
+| Käsepreis: Bergkäse aus dem Vorland und aus dem Kessel, Jury aus der Stadt *(Entwurf)* | Herbstmarkt, Samstag 11 Uhr | Hauptplatz, vor dem Rathaus | Ehrbare Käsergilde vom Tal; Jury aus der Stadt | Geschichtsbuch 15, BkV |
+| Erntewagenfest: der erste Erntewagen wird bekränzt durch die Stadt gefahren, seit 1817 *(Entwurf)* | Herbstmarkt, Samstag 10 Uhr; eröffnet den Markt | vom Untertor über die Untertorstraße zum Hauptplatz | Höfe der Unterstadt und Kirchackers, Landfrauen | Geschichtsbuch 13, Stadtbuch, Themenband Nahverkehr 9 |
 | Tag der offenen Tür der Feuerwehr | 1. Sonntag im Oktober, 10:00–17:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 11 |
 | Tag der offenen Tür im Heizkraftwerk | *(offen)* | Heizkraftwerk, Isabeaustraße 31 | Stadtwerke | OB SW 1, 8 |
 | Martinsfeuer und Martinsumzug | 11. November ab 17:00 | jährlich wechselnd Stadtplatz und Burg | Stadt; abgesichert von der Feuerwehr | OB Fw 11 |
@@ -342,9 +344,7 @@
 
 ## 5 · Zur Klärung *(offen)*
 
-- **Weihnachtsbaum auf dem Hauptplatz und Obelisk:** folgt später.
 - **Weihnachtsmärkte:** weitere Märkte folgen.
-- **Wochenmarkt auf dem Hauptplatz:** zweimal die Woche rund um Grahams Brunnen (GF ST-09); Tage und Zeiten fehlen.
 
 ---
 

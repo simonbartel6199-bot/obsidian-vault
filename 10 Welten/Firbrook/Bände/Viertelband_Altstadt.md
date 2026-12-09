@@ -309,7 +309,7 @@ In der Neustadt liegt keine Wache; sie wird von der Hauptwache in Kirchacker und
 
 - **Hotel am Markt** in Ealasaids Haus (ST-02); unten Restaurant und Café mit Tischen unter den Utluchten, im Advent bis spät voll.
 - **Buchhandlung Davies**, in einem Bürgerhaus am Westbogen hinter Bogenöffnungen in Steingewänden, seit 1871; Inhaberin **Bronwyn Davies**, 54, führt sie in vierter Generation. Bücher über das Tal und die Pässe neben allem anderen; samstags bis 18 Uhr, sonntags zu.
-- **Wochenmarkt** zweimal die Woche *(Tage offen)*: die vier Einzelhöfe mit Käse, Fleisch, Brot, Kartoffeln und Tannenhonig, dazu die Höfe der Ortsgemeinden; morgens ab 7 Uhr, mittags vorbei.
+- **Wochenmarkt** dienstags und freitags *(Entwurf)*: die vier Einzelhöfe mit Käse, Fleisch, Brot, Kartoffeln und Tannenhonig, dazu die Höfe der Ortsgemeinden; morgens ab 7 Uhr, um 13 Uhr vorbei; im Advent steht er bis 11 Uhr vor dem Rathaus zwischen den Buden *(Entwurf)*.
 
 ### Untertorstraße
 

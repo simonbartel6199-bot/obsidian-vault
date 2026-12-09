@@ -48,6 +48,8 @@ Winterturnier der Ritter, seit 1290
   - [[Stadtbuch#1049 · Die Normannen]]
 - [[Themenband_Kultur_und_Medien]]
   - [[Themenband_Kultur_und_Medien#8 · Die übrigen kleinen Vereine der Kultur]]
+- [[Themenband_Nahverkehr]]
+  - [[Themenband_Nahverkehr#9 · Was quer liegt]]
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
   - [[Themenband_Weihnachten_und_Advent#10 · Musik und Kirche]]

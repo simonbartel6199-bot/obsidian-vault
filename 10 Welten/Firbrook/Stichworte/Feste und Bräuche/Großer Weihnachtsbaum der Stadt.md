@@ -3,7 +3,7 @@ typ: brauch
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Weihnachtsbaum im Brunnen"]
-wann: "Advent; aufgestellt Ende November, abgebaut am 7. Januar; Herbst *(Rückkehr offen)*"
+wann: "Advent; aufgestellt Ende November, abgebaut am 7. Januar; Ende November; Rückkehr Ende Februar, wenn der Brunnen wieder läuft"
 quelle: ["Terminregister"]
 tags: [firbrook, stichwort, brauch, entwurf]
 ---
@@ -18,13 +18,13 @@ Großer Weihnachtsbaum der Stadt im Brunnen
 - Großer Weihnachtsbaum der Stadt im Brunnen · Rahmen: Advent; aufgestellt Ende November, abgebaut am 7. Januar
 - Großer Weihnachtsbaum der Stadt im Brunnen · Ort: Hauptplatz, vor der Kathedrale
 - Großer Weihnachtsbaum der Stadt im Brunnen · Ausrichter: Stadt; Aufstellen und Abbau die Feuerwehr
-- Obelisk des Brunnens abgehoben und eingelagert · Rahmen: Herbst *(Rückkehr offen)*
-- Obelisk des Brunnens abgehoben und eingelagert · Ort: Hauptplatz
-- Obelisk des Brunnens abgehoben und eingelagert · Ausrichter: Stadt
-- Weihnachtsbaum auf dem Hauptplatz und Obelisk: folgt später.
+- Obelisk des Brunnens abgehoben und eingelagert  · Rahmen: Ende November; Rückkehr Ende Februar, wenn der Brunnen wieder läuft
+- Obelisk des Brunnens abgehoben und eingelagert  · Ort: Hauptplatz
+- Obelisk des Brunnens abgehoben und eingelagert  · Ausrichter: Stadt, Feuerwehr
 - Im Winter wird der Brunnen abgestellt, der Obelisk abgenommen, und mitten im Becken steht der große Weihnachtsbaum der Stadt.
 - Giebel: welscher Giebel mit halbrunden Aufsätzen und Voluten an den Stufen, Obelisken und Kugeln auf den Absätzen, Beschlagwerk in den Feldern.
 - Giebel: Treppengiebel mit Voluten in den Stufen, Figurennischen und einem Ochsenauge im obersten Feld, auf der Spitze ein Obelisk oder eine vergoldete Wetterfahne.
+- Jeder Giebel hat ein Ochsenauge oder eine kleine Figurennische, auf der Spitze einen Obelisken, eine Kugel oder eine vergoldete Wetterfahne.
 
 ## Verbunden mit
 - [[Hauptplatz]] · [[Kenny Ó Floinn]]
@@ -33,7 +33,6 @@ Großer Weihnachtsbaum der Stadt im Brunnen
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
   - [[Terminregister#Herbst]]
-  - [[Terminregister#5 · Zur Klärung]]
 - [[Bauwerksbuch_Kathedrale]]
   - [[Bauwerksbuch_Kathedrale#Außenanlagen]]
 - [[Gebaeudefuehrer]]
