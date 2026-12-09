@@ -50,3 +50,4 @@ Auf dem Markt der Stadt ist es Brauch, im Herbst den besten Käse des Tals zu k�
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#2 · Die Höfe der Stadt]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#5 · Neelville]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#11 · Milch und Käse]]

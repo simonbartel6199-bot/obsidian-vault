@@ -38,6 +38,7 @@ Almhütte mit Stall · Norden, ca. 2.026 m
   - [[Themenband_Land_Alm_und_Forstwirtschaft#5 · Neelville]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#6 · Almrecht und die zwei Genossenschaften]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#11 · Milch und Käse]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#7 · Bergbahnen und Gebirge]]
 - [[Themenband_Vereine_und_Sport]]

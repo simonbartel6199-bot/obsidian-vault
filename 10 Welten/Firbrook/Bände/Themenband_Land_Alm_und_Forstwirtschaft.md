@@ -321,3 +321,35 @@ Alle acht Hütten sind gleich gebaut (GF ST-48): unten ein Stall aus Kalkbruchst
 | **Kernzone** | niemand | – |
 
 Was erlegt wird, wird ganz verwertet: Das Fleisch geht an die Wirtshäuser, etwa zu Gilles Arsenault in Glenhaven, und an die Hofläden. Bären, Wölfe, Luchse und Pumas werden nicht gejagt; kommt einer Höfen oder Dörfern zu nah, rücken die Ranger aus und vergrämen ihn.
+
+## 11 · Milch und Käse
+
+**Die Milch des Tals.** Im Tal stehen rund 220 Milchkühe: rund 75 in der Stadt (Fournel, Wiegand, Gauvin, Paterson), 35 auf der Ranch Ohse, 80 auf dem Hof Ek und rund 30 in den Nebenerwerben von Neelville. Dazu kommen die Milchschafe von Noémie Gillis und die Milchziegen von Gráinne Turcotte, Delyth Robertson und vom Hof Brun. Weil sie im Sommer Gras und im Winter Heu fressen und kein Kraftfutter bekommen, geben die Kühe weniger als im Flachland, rund 5.500 kg im Jahr; zusammen sind das rund 1.200 t Kuhmilch und gut 40 t Schaf- und Ziegenmilch.
+
+**Wohin die Milch geht.**
+
+| Weg | Anteil | Wer |
+|---|---|---|
+| **In die eigene Käserei** | gut die Hälfte | Hof Ek, Ranch Ohse, Hof Wiegand, MacPherson-Hof; im Sommer die Almen |
+| **An die Molkerei der Höfe** | gut ein Drittel | Fournel, Paterson, die Nebenerwerbe und was die Käsereien nicht verkäsen |
+| **Selbst verarbeitet und verkauft** | der Rest | Gauvin (Joghurt und Quark im Pfandglas), Turcotte (Ziegenmilch), die Hofläden |
+
+**Die Molkerei der Höfe.** Sie steht im Gewerbegebiet an der Isabeaustraße und gehört als Genossenschaft den Höfen von Kessel und Warmem Land; es führt sie Käsermeisterin **Caryl Patterson (57)**. Jeden zweiten Morgen holt der Sammelwagen die Milch an den Höfen ab, im Winter auch über verschneite Feldwege. Die Molkerei macht Vollmilch in Glasflaschen, Butter, Sahne und den **Firglener**, einen milden Schnittkäse für jeden Tag, nach dem Tal benannt, weil er Kessel und Warmem Land gemeinsam gehört. Sie beliefert Wiekmarkt, Läden, Bäckereien, Hotels und Wirtshäuser; im Winter arbeitet dort auch Aoibhinn Larochelle von der Edelweißalm. Was das Tal darüber hinaus an Milch, Joghurt und Käse braucht, kommt mit der Bahn; was im Tal gemacht wird, steht im Laden mit dem Namen des Hofes.
+
+**Die Käsereien.**
+
+| Käserei | Käse | Wer |
+|---|---|---|
+| **Hof Ek**, Neelville | Bergkäse aus Rohmilch, zwei Winter gereift; im Sommer auf der Nordalm | Marit Ek, Agathe Perrin; Gunnar Ek wendet die Laibe |
+| **Ranch Ohse**, Glenhaven | Heumilchkäse aus der Käserei in der alten Scheune | Konstantin Opel |
+| **Hof Wiegand**, Unterstadt | Bergkäse, dazu der mit Kräutern von der Streuobstwiese | Lorenz Wiegand, Solène Guérin |
+| **MacPherson-Hof** | Käse und Butter vom Weidehof | Alison MacPherson |
+| **Hof Gillis**, Unterstadt | weicher Schafkäse | Noémie Gillis |
+| **Hof Robertson**, Kirchacker | Ziegenkäse | Delyth Robertson |
+| **Edelweißalm** und **Gletscheralm** | Ziegenkäse, nur im Sommer | Aoibhinn Larochelle, Ivar Brun |
+
+**Der Käse der Almen.** Er wird oben gemacht und reift unten: Einmal die Woche geht er über die Ringstraße hinunter in die Keller, für das Warme Land in den Keller des Hofs Ek, für die Sommerweiden in den Keller unter dem Rathaus von Glenhaven. Am Almfest wird er nach Kuhrechten verteilt (Kapitel 8); was übrig bleibt, verkaufen die Genossenschaften auf dem Wochenmarkt und im Herbst als Alpkäse mit Jahrgang.
+
+**Die Gilde und der Preis.** Jeder Laib, der als Bergkäse aus dem Tal verkauft wird, trägt das Siegel der **Ehrbaren Käsergilde vom Tal**, die ihn prüft und siegelt. Einmal im Jahr, beim **Käsepreis** auf dem Herbstmarkt, treten Bergkäse aus dem Warmen Land und aus dem Kessel gegeneinander an, vor einer Jury aus der Stadt, nach der Ordnung von 1220, ein Jahr nach der Käsefehde. Marit Ek hat dreimal gewonnen; Ole Ek und Franz Ohse stellen ihre Laibe so weit auseinander, wie die Gildenordnung es erlaubt.
+
+**Wo man ihn kauft.** In den Hofläden und auf dem Wochenmarkt, in der Stadt im Wiekmarkt, bei Markt Lemieux und in der Feinkost am Kai, geschmolzen auf Brot im Umlauf der Arena und als Käsekuchen bei Mireille Vidal in Neelville.

@@ -241,7 +241,7 @@ Die drei Gasthäuser mit Frühstückspension (GF DK-07) und das Café am Dorfpla
 
 ### Die Ranches
 
-Fünf Ranches am Ortsrand halten Vieh auf den Weiden und Almen (GF DK-01), alle in der Almgenossenschaft Sommerweiden; im Sommer gehen die Ostalmen direkt von Glenhaven aus, am zweiten Samstag im September kommt das Vieh beim Almabtrieb zurück und wird am Esunertosplatz geschieden. Die Höfe stehen mit ihren Ständen auf dem Wochenmarkt in der Stadt und liefern Milch an die Molkerei der Höfe im Gewerbegebiet an der Isabeaustraße.
+Fünf Ranches am Ortsrand halten Vieh auf den Weiden und Almen (GF DK-01), alle in der Almgenossenschaft Sommerweiden; im Sommer gehen die Ostalmen direkt von Glenhaven aus, am zweiten Samstag im September kommt das Vieh beim Almabtrieb zurück und wird am Esunertosplatz geschieden. Der Almkäse der Sommerweiden reift im Keller unter dem Rathaus. Die Höfe stehen mit ihren Ständen auf dem Wochenmarkt in der Stadt und liefern Milch an die Molkerei der Höfe im Gewerbegebiet an der Isabeaustraße.
 
 ### Im Dorf selbst
 
