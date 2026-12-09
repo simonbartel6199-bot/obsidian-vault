@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1366,
+ "naechste": 1368,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -2331,7 +2331,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Aoife Sheehan.md",
    "geburtsjahr": 1987,
    "zeit": null,
-   "rolle": "Tierärztin für Großvieh; Tiere; Gehöfte",
+   "rolle": "Tierärztin für Großvieh; Tiere; Tierärztin für Großvieh im Kessel; Gehöfte",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -6162,7 +6162,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Leif Ketelsen.md",
    "geburtsjahr": 1968,
    "zeit": null,
-   "rolle": "Schmiede am Ambigatosring; Steinhäuser",
+   "rolle": "Schmiede am Ambigatosring; Hufschmiede; Steinhäuser",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -7914,7 +7914,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Reuben Barker.md",
    "geburtsjahr": 2007,
    "zeit": null,
-   "rolle": "Lehrling in der Friedhofsgärtnerei; An der Ategnatastraße",
+   "rolle": "Lehrling in der Friedhofsgärtnerei; Gärtnerin / Gärtner; An der Ategnatastraße",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -9325,7 +9325,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Wade Coombs.md",
    "geburtsjahr": 1974,
    "zeit": null,
-   "rolle": "Gerätewart",
+   "rolle": "Gerätewart; Landmaschinen",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -12068,7 +12068,7 @@
    "geburtsjahr": 1983,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Hundestaffel"
+   "rolle": "Hundestaffel; Tierärztin für Hunde, auch die Hütehunde"
   },
   {
    "id": "FB-P-01206",
@@ -12778,7 +12778,7 @@
    "geburtsjahr": 1969,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Molkerei der Höfe, Genossenschaft der Höfe von Kessel und Vorland: Milch, Butter, Käse"
+   "rolle": "Molkerei der Höfe, Genossenschaft der Höfe von Kessel und Vorland: Milch, Butter, Käse; dazu der Maschinenhof der Genoss"
   },
   {
    "id": "FB-P-01277",
@@ -13568,7 +13568,7 @@
    "geburtsjahr": 2007,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Auszubildende; Höfe"
+   "rolle": "Auszubildende; Höfe; Tierwirtin, Fachrichtung Schäferei"
   },
   {
    "id": "FB-P-01356",
@@ -13578,7 +13578,7 @@
    "geburtsjahr": 1990,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Tierärztin; Höfe"
+   "rolle": "Tierärztin; Höfe; Tierärztin im Warmen Land und auf den Almen"
   },
   {
    "id": "FB-P-01357",
@@ -13669,6 +13669,26 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Stadtwald mit Mönchsholz, Krähenholz, Schäfersholz und dem Wald am Talrand"
+  },
+  {
+   "id": "FB-P-01366",
+   "seit": "2026-12-09",
+   "name": "Rhona Thibault",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Rhona Thibault.md",
+   "geburtsjahr": 1997,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Betriebshelferin der Genossenschaft der Höfe; Höfe; Betriebshelferin"
+  },
+  {
+   "id": "FB-P-01367",
+   "seit": "2026-12-09",
+   "name": "Eoghan Morin",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Eoghan Morin.md",
+   "geburtsjahr": 1982,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Betriebshelfer der Genossenschaft der Höfe; Betriebshelfer; Holzhäuser und Höfe"
   }
  ],
  "weltjahr": 2026,

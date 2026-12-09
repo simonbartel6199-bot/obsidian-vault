@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-57 Jahre · Molkerei der Höfe, Genossenschaft der Höfe von Kessel und Vorland: Milch, Butter, Käse
+57 Jahre · Molkerei der Höfe, Genossenschaft der Höfe von Kessel und Vorland: Milch, Butter, Käse · dazu der Maschinenhof der Genossenschaft
 
 ## Stichworte
 - Am Sägewerk 3

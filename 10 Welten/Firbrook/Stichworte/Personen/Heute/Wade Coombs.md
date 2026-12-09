@@ -7,7 +7,7 @@ aliases: ["FB-P-00932"]
 alter: 52
 viertel: ["[[Glenhaven]]"]
 organisation: ["[[Freiwillige Feuerwehr Glenhaven]]"]
-quelle: ["Ortsband_Glenhaven"]
+quelle: ["Ortsband_Glenhaven", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Wade Coombs
@@ -15,12 +15,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Gerätewart · Glenhaven, Freiwillige Feuerwehr Glenhaven
+52 Jahre · Gerätewart · Landmaschinen · Glenhaven, Freiwillige Feuerwehr Glenhaven
 
 ## Stichworte
+- beide zugleich Gerätewarte ihrer Wehr
 
 ## Verbunden mit
 - [[Glenhaven]] · [[Freiwillige Feuerwehr Glenhaven]]
 
 ## Fundstellen
 - [[Ortsband_Glenhaven#Die Dorfwehr]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#13 · Ausbildung, Hilfe und Maschinen]]

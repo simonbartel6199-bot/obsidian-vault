@@ -15,13 +15,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-36 Jahre · Tierärztin · Höfe · Neelville
+36 Jahre · Tierärztin · Höfe · Tierärztin im Warmen Land und auf den Almen · Neelville
 
 ## Stichworte
 - Frau von Torin Lambert; hat ihre Praxis im Stall und fährt zu allen Höfen im Vorland und auf die Almen
 - Reitet bei den Ritterspielen nicht mit, flickt aber hinterher die Ritter
 - Frau von Torin Lambert; hat ihre Praxis im Stall und fährt zu allen Höfen im Vorland und auf die Almen
 - Reitet bei den Ritterspielen nicht mit, flickt aber hinterher die Ritter
+- Praxis im Stall des Hofs Lambert, Neelville; im Sommer jede Woche eine Runde über die Vorlandalmen
 
 ## Verbunden mit
 - [[Neelville]] · [[Torin Lambert]] · [[Vorland]]
@@ -30,3 +31,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Buch_der_Menschen_Doerfer#Höfe]]
 - [[Ortsband_Neelville#7 · Menschen]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft#Die Menschen]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#13 · Ausbildung, Hilfe und Maschinen]]

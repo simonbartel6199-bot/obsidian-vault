@@ -15,13 +15,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-19 Jahre · Auszubildende · Höfe · Neelville
+19 Jahre · Auszubildende · Höfe · Tierwirtin, Fachrichtung Schäferei · Neelville
 
 ## Stichworte
 - Tochter von Estelle Roche; lernt Tierwirtin, Fachrichtung Schäferei, und geht im Sommer mit Ivar Brun auf die Gletscheralm
 - Will einmal die Herde verdoppeln und hat das ihrem Großvater noch nicht gesagt
 - Tochter von Estelle Roche; lernt Tierwirtin, Fachrichtung Schäferei, und geht im Sommer mit Ivar Brun auf die Alm
 - Will einmal die Herde verdoppeln und hat das ihrem Großvater noch nicht gesagt
+- 3 Jahre
+- Hof Roche mit der Gletscheralm
 
 ## Verbunden mit
 - [[Neelville]] · [[Estelle Roche]] · [[Ivar Brun]]
@@ -30,3 +32,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Buch_der_Menschen_Doerfer#Höfe]]
 - [[Ortsband_Neelville#7 · Menschen]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft#Die Menschen]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#13 · Ausbildung, Hilfe und Maschinen]]

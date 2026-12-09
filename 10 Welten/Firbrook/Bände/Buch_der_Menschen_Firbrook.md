@@ -1197,6 +1197,8 @@ Gebhardt hütet die Pläne, Mackenzie die Laternen, Witt die Klappläden, Eckel 
 
 **Iolo Asselin (57), Schäfer und Hundeführer** — bildet Hütehunde aus, für die Höfe der Stadt und für die Hirten auf den Almen, und hält dazu eine kleine Herde zum Üben. Gewinnt mit seinen Hunden jeden Sommer das Hüten auf dem Almfest und tut, als sei es ihm egal.
 
+**Eoghan Morin (44), Betriebshelfer der Genossenschaft der Höfe** — Landwirtschaftsmeister; hat den Hof seiner Eltern verpachtet, weil er lieber auf vielen Höfen arbeitet. Kann jede Kuh im Tal mit Namen rufen und macht im Winter die Klauenpflege.
+
 #### Leise Verbindungen
 
 Die Patersons halten das Vieh, Ouellet zieht mit den Schafen, Robertson mit den Ziegen, und Fiadh hilft ihr. Fährlich hält die Holzhäuser zusammen, Feddersen die Räder, Conti die Straßenbahnen, Arndt die Straßen frei. Douglas fährt zu den Familien.
@@ -1233,4 +1235,4 @@ Carlisle sagt an, Bianchi plant, Trainer holt die Jugend auf den Nebenplatz, und
 
 ---
 
-**Verteilung Kirchacker.** Je zehn Benannte in vier Teilgebieten, an den Holzhäusern und Höfen siebzehn, am Stadion mit dem Stadionsprecher elf: 58, davon 10 Inhaber aus Kapitel 9 und 48 neu. Alter von 9 bis 89, Median rund 43. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas.
+**Verteilung Kirchacker.** Je zehn Benannte in vier Teilgebieten, an den Holzhäusern und Höfen achtzehn, am Stadion mit dem Stadionsprecher elf: 59, davon 10 Inhaber aus Kapitel 9 und 49 neu. Alter von 9 bis 89, Median rund 43. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas.

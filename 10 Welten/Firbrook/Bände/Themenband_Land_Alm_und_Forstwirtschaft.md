@@ -393,3 +393,38 @@ Was erlegt wird, wird ganz verwertet: Das Fleisch geht an die Wirtshäuser, etwa
 | Käse | der meiste, den man im Tal isst | Sorten, die das Tal nicht macht |
 | Milch, Joghurt, Butter | rund ein Drittel | der Rest |
 | Gemüse | im Sommer fast alles, im Winter das Lagergemüse aus den Kellern von Munro und Boudreau | Südfrüchte und was hier nicht wächst |
+
+## 13 · Ausbildung, Hilfe und Maschinen
+
+**Wer den Höfen hilft.**
+
+| Was | Wer | Wo |
+|---|---|---|
+| **Tierärztin für Großvieh** im Kessel | **Aoife Sheehan (39)** | Stadt; fährt mit dem alten Geländewagen von Hof zu Hof |
+| **Tierärztin** im Warmen Land und auf den Almen | **Aideen Lambert (36)** | Praxis im Stall des Hofs Lambert, Neelville; im Sommer jede Woche eine Runde über die Vorlandalmen |
+| **Tierärztin** für Hunde, auch die Hütehunde | **Caitriona Keith (43)** | Stadt; zugleich Hundestaffel der Bergwacht |
+| **Hufschmiede** | **Leif Ketelsen (58)** am Ambigatosring für die Stadt und den Pferdeomnibus; **Fearghal Cyr (47)** in Glenhaven für die Ranches; **Eirik Hansen (50)** in Neelville für die Höfe und die Ritterspiele | je eigene Schmiede |
+| **Landmaschinen** | **Wade Coombs (52)**, Werkstatt am Ortsrand von Glenhaven; **Lars Detlefsen (47)**, Scheune in Neelville | beide zugleich Gerätewarte ihrer Wehr |
+
+**Die Maschinen.** Viele Höfe haben ihre eigenen Maschinen, die größeren oft mehr, als sie brauchen, und jeder verleiht gern: Wer zum Heuen ein zweites Mähwerk braucht, ruft beim Nachbarn an. Was nur wenige Tage im Jahr läuft und für einen Hof allein zu teuer wäre, gehört der **Genossenschaft der Höfe**, der auch die Molkerei gehört: der Mähdrescher für Munro, der Kartoffelroder für Boudreau, eine Rundballenpresse, ein Heukran für die Höfe der Stadt und ein Seilkran. Gebucht wird an der Tafel im Molkereihof; bei Heuwetter fährt ein Fahrer der Genossenschaft von Hof zu Hof. Gewartet wird alles bei Wade Coombs und Lars Detlefsen.
+
+**Wenn einer ausfällt.** Wird eine Bäuerin krank oder ein Bauer verletzt, springen zuerst die Nachbarn ein, wie seit den Hirten. Dauert es länger, schickt die Genossenschaft einen ihrer zwei **Betriebshelfer**, die melken, füttern und das Heu machen können, und die **Landfrauen Firbrook und Tal** kochen in solchen Wochen für die Familie.
+
+**Eoghan Morin (44), Betriebshelfer** — Landwirtschaftsmeister aus Kirchacker; hat den Hof seiner Eltern verpachtet, weil er lieber auf vielen Höfen arbeitet als auf einem. Kann jede Kuh im Tal mit Namen rufen, hat in jedem Stall einen eigenen Haken für seine Jacke und macht im Winter die Klauenpflege.
+
+**Rhona Thibault (29), Betriebshelferin** — Landwirtin aus Neelville; nach der Ausbildung im Tal geblieben, will einmal einen eigenen Hof und lernt bis dahin auf allen zugleich. Fährt Rundballenpresse und Heukran besser als die meisten Bauern und spielt sonntags Akkordeon bei den Landfrauen.
+
+**Ausbildung.** Gelernt wird auf den Höfen; die Berufsschule liegt außerhalb des Tals, im Block.
+
+| Beruf | Dauer | Wo im Tal gelernt wird | Gerade in der Ausbildung |
+|---|---|---|---|
+| Landwirtin / Landwirt | 3 Jahre | auf den Höfen der Stadt und der Dörfer, im Wechsel | – |
+| Tierwirtin, Fachrichtung Schäferei | 3 Jahre | Hof Roche mit der Gletscheralm | **Margot Roche (19)** |
+| Milchtechnologin / Käserin | 3 Jahre | Molkerei der Höfe, Hof Ek, Hof Wiegand | – |
+| Forstwirtin / Forstwirt | 3 Jahre | Revier Stadtwald im Forsthaus | – |
+| Gärtnerin / Gärtner | 3 Jahre | Gärtnereien MacLean und Blanchard, Friedhofsgärtnerei Radcliffe | **Reuben Barker (19)** bei Neil Radcliffe |
+| Pferdewirtin / Pferdewirt | 3 Jahre | Ranch Leduc, Hof Lambert | – |
+
+Wer studieren will, geht aus dem Tal, wie Gabin Boudreau, der Agrarwirtschaft studiert hat; viele kommen danach zurück.
+
+**Beratung und Geld.** Die Landwirtschaftsbehörde sitzt außerhalb des Tals; ihr Berater hält einmal im Monat Sprechstunde in der Molkerei. Die Höfe bekommen die Ausgleichszulage für Berggebiete und Geld für die Almen, für alte Rassen und für den Biolandbau. Den Antrag macht jeder Hof selbst; wer nicht weiterkommt, fragt Elspeth Rochon, die die Kasse der Sommerweiden führt.

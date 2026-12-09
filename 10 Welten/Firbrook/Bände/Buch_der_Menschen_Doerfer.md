@@ -204,13 +204,15 @@ Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen s
 
 **Ragnhild Brun (82), Großmutter** — Großmutter von Ivar Brun; macht aus der Ziegenmilch Frischkäse für die Familie und erzählt den Kita-Kindern, wenn sie auf den Hof kommen, die Geschichte vom Raben.
 
+**Rhona Thibault (29), Betriebshelferin der Genossenschaft der Höfe** — Landwirtin; ist nach der Ausbildung im Tal geblieben und will einmal einen eigenen Hof. Fährt Rundballenpresse und Heukran besser als die meisten Bauern und spielt sonntags Akkordeon bei den Landfrauen.
+
 #### Leise Verbindungen
 
 Marit, Ole und Gunnar Ek sind drei Generationen auf einem Hof, Perrin macht dort den Käse. Florent und Henri Masson liefern an Vidal. Lambert stellt die Pferde, Hansen beschlägt sie. Roche liefert die Wolle an Lefebvre. Ben Zin verkauft an der Tankstelle, was die Höfe nicht haben, und die Höfe verkaufen bei ihm, was er nicht hat.
 
 ---
 
-**Verteilung Neelville.** Je zehn Benannte in den drei Teilgebieten, an den Höfen sechzehn: 36, alle neu; 18 Frauen und 18 Männer. Alter von 6 bis 84, Median 45. **Scherznamen** je einer in jedem Teilgebiet: Gregor Janisch, Dirk Tator, Ben Zin. **Verwandtschaft:** Marit, Ole und Gunnar Ek; Florent und Henri Masson; Armand, Estelle und Margot Roche; Torin, Aideen und Elouan Lambert; Ragnhild, Ivar und Nolwenn Brun; Tjorben Wiese ist Sohn von Freya Wiese (Ortsband Neelville 5); Amaury Fitz-Néel ist Nachfahre des Hauses Néel und Isabeau Fitz-Néels (Geschichtsbuch 14).
+**Verteilung Neelville.** Je zehn Benannte in den drei Teilgebieten, an den Höfen siebzehn: 37, alle neu; 19 Frauen und 18 Männer. Alter von 6 bis 84, Median 45. **Scherznamen** je einer in jedem Teilgebiet: Gregor Janisch, Dirk Tator, Ben Zin. **Verwandtschaft:** Marit, Ole und Gunnar Ek; Florent und Henri Masson; Armand, Estelle und Margot Roche; Torin, Aideen und Elouan Lambert; Ragnhild, Ivar und Nolwenn Brun; Tjorben Wiese ist Sohn von Freya Wiese (Ortsband Neelville 5); Amaury Fitz-Néel ist Nachfahre des Hauses Néel und Isabeau Fitz-Néels (Geschichtsbuch 14).
 
 
 ## Candlewick

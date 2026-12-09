@@ -293,6 +293,7 @@ Die Menschen von Neelville stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Höfe | Aideen Lambert (36), Tierärztin |
 | Höfe | Elouan Lambert (6), Kitakind |
 | Höfe | Nolwenn Brun (29), Obstbäuerin |
+| Höfe | Rhona Thibault (29), Betriebshelferin |
 | Höfe | Ragnhild Brun (82), Großmutter |
 
 ---

@@ -52,5 +52,6 @@ Talbecken · alles im Becken außer der Stadt, mit Glenhaven und dem Kranichsee
   - [[Themenband_Land_Alm_und_Forstwirtschaft#6 · Almrecht und die zwei Genossenschaften]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#11 · Milch und Käse]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#13 · Ausbildung, Hilfe und Maschinen]]
 - [[Zahlenregister]]
   - [[Zahlenregister#8 · Land-, Alm- und Forstwirtschaft]]

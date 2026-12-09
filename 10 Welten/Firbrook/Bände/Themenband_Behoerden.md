@@ -97,7 +97,7 @@
 
 **Der Nationalpark.** Die Stadt führt ihn selbst, mit Rangern wie Rainer Zufall und Waldarbeitern wie Alasdair Ross (Buch der Menschen der Dörfer). Angestoßen hat ihn der Förster Keith Ulfsson, der zehn Jahre lang dafür warb (Geschichtsbuch).
 
-**Außerhalb des Tals.** Das Vermessungs- und Katasteramt und die Landwirtschaftsbehörde.
+**Außerhalb des Tals.** Das Vermessungs- und Katasteramt und die Landwirtschaftsbehörde; deren Berater hält einmal im Monat Sprechstunde in der Molkerei der Höfe.
 
 **Was das bedeutet:** Wer im Tal einen Baum fällen will, fragt im Forsthaus; wer im Nationalpark etwas will, fragt in der Stadtverwaltung.
 

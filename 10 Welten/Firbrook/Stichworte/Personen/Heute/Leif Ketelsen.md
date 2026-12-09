@@ -7,7 +7,7 @@ aliases: ["FB-P-00616"]
 alter: 58
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Leif Ketelsen
@@ -15,15 +15,17 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Schmiede am Ambigatosring · Steinhäuser · Unterstadt
+58 Jahre · Schmiede am Ambigatosring · Hufschmiede · Steinhäuser · Unterstadt
 
 ## Stichworte
 - beschlägt die Pferde der Gehöfte und des Pferdeomnibus, schmiedet Tore, Gitter und die Laternen für den Burgweg
 - Seine Familie kam mit den Nordmännern aus dem Vorland; die Leute sagen, seine Werkstatt stehe, wo Ambigatos schmiedete, und er widerspricht nicht
+- je eigene Schmiede
 
 ## Verbunden mit
 - [[Unterstadt]] · [[Gerold Steiner]] · [[Ambigatosring]] · [[Burgweg]] · [[Vorland]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#13 · Ausbildung, Hilfe und Maschinen]]
 - [[Viertelband_Nord#13 · Menschen]]

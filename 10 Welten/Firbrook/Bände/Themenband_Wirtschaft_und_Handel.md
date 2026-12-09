@@ -205,7 +205,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 |---|---|---|---|
 | **Bauunternehmen Duffy**, Hoch- und Tiefbau, Winterdienst für die Pässe im Auftrag der Stadt | Am Sägewerk 2 | rund **150**, die meisten auf den Baustellen | **Tom Duffy** (52), dritte Generation |
 | **Sägewerk Le Goff** mit Holzlagerplatz am Anschlussgleis, Holz aus dem Talwald | Am Sägewerk 1 | rund **45** | **Domhnall Le Goff** (60) |
-| **Molkerei der Höfe**, Genossenschaft der Höfe von Kessel und Vorland: Milch, Butter, Käse | Am Sägewerk 3 | rund **60** | Käsermeisterin **Caryl Patterson** (57) |
+| **Molkerei der Höfe**, Genossenschaft der Höfe von Kessel und Vorland: Milch, Butter, Käse; dazu der Maschinenhof der Genossenschaft | Am Sägewerk 3 | rund **60** | Käsermeisterin **Caryl Patterson** (57) |
 | **Getränkehandel Vachon**, Bier der Klosterbrauerei und Mineralwasser aus der Quelle, beliefert die Wirtshäuser | Am Sägewerk 5 | rund **25** | **Yumi Vachon** (42) |
 | **Baustoffe Ryan**, mit Kranwagen | Am Sägewerk 7 | rund **40** | **Nigel Ryan** (67) |
 | **Autohaus Rioux** mit Werkstatt und Abschleppdienst rund um die Uhr | Am Sägewerk 9 | rund **35** | **Aron Rioux** (39) |
