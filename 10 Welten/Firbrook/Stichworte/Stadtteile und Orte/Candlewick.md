@@ -26,12 +26,12 @@ Candlewick wurde von den Enkeln der Ausgewanderten von 1817 gegründet, hoch obe
 - Anlageform: Straßendorf an einer kurzen Main Street, dahinter Wohnhäuser am Hang
 
 ## Verbunden mit
-- Straßen und Plätze: [[Cathal Street]] · [[Fenwick Square]] · [[Glück-auf-Weg]] · [[Lakeshore Walk]] · [[Main Street]] · [[Miners' Step]] · [[Nationalpark]] · [[Glenhaven]] · [[Miner's Lake]] · [[Cathal MacEachern]] · [[Luciafest in der Fischerwiek]] · [[Erntewagenfest]] · [[Yannick Arsenault]] · [[Émile Bergeron]]
+- Straßen und Plätze: [[Cathal Street]] · [[Fenwick Square]] · [[Glück-auf-Weg]] · [[Lakeshore Walk]] · [[Main Street]] · [[Miners' Step]] · [[Nationalpark]] · [[Glenhaven]] · [[Miner's Lake]] · [[Cathal MacEachern]] · [[Luciafest in der Fischerwiek]] · [[Erntewagenfest]]
 - Organisationen: [[Candlewick HC]] · [[Freiwillige Feuerwehr Candlewick]] · [[Rettungsdienst der Stadt]] · [[Stadtverwaltung Firbrook]] · [[Stadtwerke]]
 - Bauwerke: [[Altes Bergwerk (Candlewick)]] · [[Candlewick am Miner's Lake]] · [[Feuerwehrhaus (Candlewick)]] · [[Hotel mit Saloon-Bar (Candlewick)]] · [[Kirche (Candlewick)]]
 
-## Personen (29)
-[[Nerys Bevan]] · [[Morag Cameron]] · [[Wilf Coates]] · [[Angus Drummond]] · [[Archie Galbraith]] · [[Eilidh Gunn]] · [[Dale Hogan]] · [[Owain Hughes]] · [[Tegan Hynes]] · [[Ffion Jenkins]] · [[Sinéad Kearney]] · [[Ewan Kincaid]] · [[Glynis Lloyd]] · [[Mairi Lowther]] · [[Ruth MacEachern]] · [[Fraser Menzies]] · [[Garth Moffat]] · [[Isla Penry]] · [[Rhian Prosser]] · [[Emrys Pugh]] · [[Kirsty Rankin]] · [[Fia Rees]] · [[Alasdair Ross]] · [[Gethin Rowlands]] · [[Chris T. Stollen]] · [[Callum Strachan]] · [[Megan Sutherland]] · [[Lachlan Weir]] · [[Rainer Zufall]]
+## Personen (30)
+[[Émile Bergeron]] · [[Nerys Bevan]] · [[Morag Cameron]] · [[Wilf Coates]] · [[Angus Drummond]] · [[Archie Galbraith]] · [[Eilidh Gunn]] · [[Dale Hogan]] · [[Owain Hughes]] · [[Tegan Hynes]] · [[Ffion Jenkins]] · [[Sinéad Kearney]] · [[Ewan Kincaid]] · [[Glynis Lloyd]] · [[Mairi Lowther]] · [[Ruth MacEachern]] · [[Fraser Menzies]] · [[Garth Moffat]] · [[Isla Penry]] · [[Rhian Prosser]] · [[Emrys Pugh]] · [[Kirsty Rankin]] · [[Fia Rees]] · [[Alasdair Ross]] · [[Gethin Rowlands]] · [[Chris T. Stollen]] · [[Callum Strachan]] · [[Megan Sutherland]] · [[Lachlan Weir]] · [[Rainer Zufall]]
 
 ## Fundstellen
 - [[Ortsband_Candlewick]]

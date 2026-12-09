@@ -13709,7 +13709,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Sozialstation St. Nikolaus; Leiterin der Sozialstation"
+   "rolle": "Leiterin der Sozialstation St. Nikolaus; Sozialstation St. Nikolaus; Leiterin der Sozialstation"
   },
   {
    "id": "FB-P-01370",
@@ -13719,7 +13719,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Diakoniestation im Tal; Leiter der Diakoniestation"
+   "rolle": "Leiter der Diakoniestation im Tal; Diakoniestation im Tal; Leiter der Diakoniestation"
   },
   {
    "id": "FB-P-01371",
@@ -13729,7 +13729,7 @@
    "geburtsjahr": 1981,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pflegedienst Arsenault; Inhaber"
+   "rolle": "Inhaber des Pflegedienstes Arsenault; Pflegedienst Arsenault; Inhaber"
   },
   {
    "id": "FB-P-01372",
@@ -13739,7 +13739,7 @@
    "geburtsjahr": 1987,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Malteser Ambulante Pflege und Hausnotruf; Leiterin Ambulante Pflege und Hausnotruf"
+   "rolle": "Leiterin Ambulante Pflege und Hausnotruf der Malteser; Malteser Ambulante Pflege und Hausnotruf; Leiterin Ambulante Pfle"
   },
   {
    "id": "FB-P-01373",
@@ -13749,7 +13749,7 @@
    "geburtsjahr": 1971,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "stellvertretende Leitung, Wundexpertin"
+   "rolle": "stellvertretende Leitung der Sozialstation, Wundexpertin; stellvertretende Leitung, Wundexpertin"
   },
   {
    "id": "FB-P-01374",
@@ -13759,7 +13759,7 @@
    "geburtsjahr": 1996,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Altenpfleger"
+   "rolle": "Altenpfleger der Sozialstation; Altenpfleger"
   },
   {
    "id": "FB-P-01375",
@@ -13769,7 +13769,7 @@
    "geburtsjahr": 2000,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pflegefachfrau"
+   "rolle": "Pflegefachfrau der Sozialstation; Pflegefachfrau"
   },
   {
    "id": "FB-P-01376",
@@ -13779,7 +13779,7 @@
    "geburtsjahr": 1970,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pflegedienstleitung"
+   "rolle": "Pflegedienstleitung der Diakoniestation; Pflegedienstleitung"
   },
   {
    "id": "FB-P-01377",
@@ -13789,7 +13789,7 @@
    "geburtsjahr": 1978,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pflegefachmann"
+   "rolle": "Pflegefachmann der Diakoniestation; Pflegefachmann"
   },
   {
    "id": "FB-P-01378",
@@ -13799,7 +13799,7 @@
    "geburtsjahr": 1991,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Betreuung und Hauswirtschaft"
+   "rolle": "Betreuung und Hauswirtschaft der Diakoniestation; Betreuung und Hauswirtschaft"
   },
   {
    "id": "FB-P-01379",
@@ -13809,7 +13809,7 @@
    "geburtsjahr": 1988,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pflegedienstleitung"
+   "rolle": "Pflegedienstleitung bei Arsenault; Pflegedienstleitung"
   },
   {
    "id": "FB-P-01380",
@@ -13819,7 +13819,7 @@
    "geburtsjahr": 2001,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pflegefachmann"
+   "rolle": "Pflegefachmann beim Pflegedienst Arsenault; Pflegefachmann"
   },
   {
    "id": "FB-P-01381",
@@ -13829,7 +13829,7 @@
    "geburtsjahr": 1966,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pflegehelfer"
+   "rolle": "Pflegehelfer bei Arsenault; Pflegehelfer"
   },
   {
    "id": "FB-P-01382",
@@ -13839,7 +13839,7 @@
    "geburtsjahr": 1984,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pflegedienstleitung"
+   "rolle": "Pflegedienstleitung der Malteser; Pflegedienstleitung"
   },
   {
    "id": "FB-P-01383",
@@ -13849,7 +13849,7 @@
    "geburtsjahr": 1980,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Hausnotruf"
+   "rolle": "Hausnotruf der Malteser; Hausnotruf"
   },
   {
    "id": "FB-P-01384",
@@ -13859,7 +13859,7 @@
    "geburtsjahr": 1989,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pflegefachmann, Bereitschaft Hausnotruf"
+   "rolle": "Pflegefachmann der Malteser, Bereitschaft Hausnotruf; Pflegefachmann, Bereitschaft Hausnotruf"
   }
  ],
  "weltjahr": 2026,

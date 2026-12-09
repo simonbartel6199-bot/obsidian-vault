@@ -259,5 +259,6 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Advent der Stadt: Ausgaben / Einnahmen / Zuschuss aus dem Gästebeitrag | rund 650.000 / 200.000 / 450.000 | € im Jahr | TB WuA 13 |
 | Standgebühr Weihnachtsmarkt der Stadt, im Schnitt | 2.500 | € je Stand und Saison | TB WuA 13 |
 | Gästebeitrag, Ertrag | rund 1,6 | Mio. € im Jahr | TB WuA 13, OB SV |
+| Ambulante Pflege: Dienste / Beschäftigte / Gepflegte / Fahrzeuge | 4 / rund 185 / rund 650 / 61 | Anzahl | TB GV 6 |
 | Weihnachtsgänse vom Hof Dion | rund 150 | Gänse | TB WuA 11 |
 | Weihnachtsbeleuchtung: an bis | 23 Uhr (Heiligabend, Silvester ganze Nacht) | Uhrzeit | TB WuA 8 |

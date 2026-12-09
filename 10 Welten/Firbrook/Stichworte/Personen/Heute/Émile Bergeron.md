@@ -5,9 +5,9 @@ id: FB-P-01380
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01380"]
 alter: 25
-viertel: []
+viertel: ["[[Candlewick]]"]
 organisation: []
-quelle: ["Themenband_Gesundheitsversorgung"]
+quelle: ["Buch_der_Menschen_Doerfer", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Émile Bergeron
@@ -15,13 +15,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-25 Jahre · Pflegefachmann
+25 Jahre · Pflegefachmann beim Pflegedienst Arsenault · Pflegefachmann · Candlewick
 
 ## Stichworte
-- aus Candlewick, fährt die Pass-Tour im T-Roc und ist im Winter manchmal der Einzige, der durchkommt; spielt in der Freizeit Eishockey in der zweiten Mannschaft der Ospreys
+- fährt die Pass-Tour und ist im Winter manchmal der Einzige, der durchkommt; spielt abends Eishockey auf dem Miner's Lake (Themenband Gesundheitsversorgung, Kapitel 6)
+- aus Candlewick, fährt die Pass-Tour im T-Roc und ist im Winter manchmal der Einzige, der durchkommt; spielt im Winter abends Eishockey auf dem Miner's Lake
 
 ## Verbunden mit
-- [[Candlewick]]
+- [[Candlewick]] · [[Miner's Lake]]
 
 ## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]
 - [[Themenband_Gesundheitsversorgung#6 · Ambulante Pflege]]

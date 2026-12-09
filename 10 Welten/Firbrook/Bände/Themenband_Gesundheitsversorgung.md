@@ -4,7 +4,7 @@
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-**Gliederung:** 1 Überblick · 2 Das Krankenhaus · 3 Das Medizinische Versorgungszentrum · 4 Praxen und Apotheken in den Vierteln · 5 Die Pflegeheime · 6 Ambulante Pflege *(Entwurf)* · 7 Die Dörfer und die Rollende Praxis · 8 Hebammen und Geburt · 9 Die Kur an der Quelle · 10 Rettungsdienst, Luftrettung und Bergwacht · 11 Gesundheitsamt · 12 Was quer liegt · 13 Wenn man krank wird
+**Gliederung:** 1 Überblick · 2 Das Krankenhaus · 3 Das Medizinische Versorgungszentrum · 4 Praxen und Apotheken in den Vierteln · 5 Die Pflegeheime · 6 Ambulante Pflege · 7 Die Dörfer und die Rollende Praxis · 8 Hebammen und Geburt · 9 Die Kur an der Quelle · 10 Rettungsdienst, Luftrettung und Bergwacht · 11 Gesundheitsamt · 12 Was quer liegt · 13 Wenn man krank wird
 
 ---
 
@@ -191,7 +191,7 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 
 **Wo es reibt.** Die Plätze sind fast immer belegt; wer im Winter nach einem Sturz nicht heimkann, wartet manchmal in der Geriatrie, bis ein Zimmer frei wird. Deshalb die Telefonate zwischen Lennox und Robichaud.
 
-## 6 · Ambulante Pflege *(Entwurf)*
+## 6 · Ambulante Pflege
 
 **Die meisten Alten im Tal bleiben in ihrem Haus**, und vier Pflegedienste kommen zu ihnen: zwei kirchliche, ein privater und die Malteser. Zusammen pflegen sie rund **650** Menschen in der Stadt und in den drei Dörfern, mit rund **185** Beschäftigten; auf eine Pflegekraft kommen drei bis vier Gepflegte. Die Dienste fahren überallhin, auch nach Glenhaven, Neelville und Candlewick.
 

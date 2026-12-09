@@ -165,6 +165,22 @@
   "art": "prosa"
  },
  {
+  "name": "Lucien Gagnon",
+  "alter": 42,
+  "rolle": "Pflegedienstleitung der Malteser",
+  "text": "plant die Touren der ambulanten Pflege in Glenhaven und am Ring und fährt bei Rennen Sanitätsdienst (Themenband Gesundheitsversorgung, Kapitel 6).",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Leise Verbindungen",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Glenhaven",
+   "Blandovikastraße",
+   "Leise Verbindungen"
+  ],
+  "zeile": 43,
+  "art": "prosa"
+ },
+ {
   "name": "Rurik Olsen",
   "alter": 17,
   "rolle": "Schüler am MacCorquodale-Gymnasium",
@@ -176,7 +192,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 47,
+  "zeile": 49,
   "art": "prosa"
  },
  {
@@ -191,7 +207,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 49,
+  "zeile": 51,
   "art": "prosa"
  },
  {
@@ -206,7 +222,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 51,
+  "zeile": 53,
   "art": "prosa"
  },
  {
@@ -221,7 +237,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 53,
+  "zeile": 55,
   "art": "prosa"
  },
  {
@@ -236,7 +252,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 55,
+  "zeile": 57,
   "art": "prosa"
  },
  {
@@ -251,7 +267,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 57,
+  "zeile": 59,
   "art": "prosa"
  },
  {
@@ -266,7 +282,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 59,
+  "zeile": 61,
   "art": "prosa"
  },
  {
@@ -281,7 +297,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 61,
+  "zeile": 63,
   "art": "prosa"
  },
  {
@@ -296,7 +312,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 63,
+  "zeile": 65,
   "art": "prosa"
  },
  {
@@ -311,7 +327,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 65,
+  "zeile": 67,
   "art": "prosa"
  },
  {
@@ -326,7 +342,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 75,
+  "zeile": 77,
   "art": "prosa"
  },
  {
@@ -341,7 +357,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 77,
+  "zeile": 79,
   "art": "prosa"
  },
  {
@@ -356,7 +372,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 79,
+  "zeile": 81,
   "art": "prosa"
  },
  {
@@ -371,7 +387,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 81,
+  "zeile": 83,
   "art": "prosa"
  },
  {
@@ -386,7 +402,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 83,
+  "zeile": 85,
   "art": "prosa"
  },
  {
@@ -401,7 +417,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 85,
+  "zeile": 87,
   "art": "prosa"
  },
  {
@@ -416,7 +432,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 87,
+  "zeile": 89,
   "art": "prosa"
  },
  {
@@ -431,7 +447,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 89,
+  "zeile": 91,
   "art": "prosa"
  },
  {
@@ -446,7 +462,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 91,
+  "zeile": 93,
   "art": "prosa"
  },
  {
@@ -461,7 +477,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 93,
+  "zeile": 95,
   "art": "prosa"
  },
  {
@@ -476,7 +492,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 95,
+  "zeile": 97,
   "art": "prosa"
  },
  {
@@ -491,7 +507,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 97,
+  "zeile": 99,
   "art": "prosa"
  },
  {
@@ -506,7 +522,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 99,
+  "zeile": 101,
   "art": "prosa"
  },
  {
@@ -521,7 +537,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 101,
+  "zeile": 103,
   "art": "prosa"
  },
  {
@@ -536,7 +552,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 119,
+  "zeile": 121,
   "art": "prosa"
  },
  {
@@ -551,7 +567,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 121,
+  "zeile": 123,
   "art": "prosa"
  },
  {
@@ -566,7 +582,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 123,
+  "zeile": 125,
   "art": "prosa"
  },
  {
@@ -581,7 +597,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 125,
+  "zeile": 127,
   "art": "prosa"
  },
  {
@@ -596,7 +612,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 127,
+  "zeile": 129,
   "art": "prosa"
  },
  {
@@ -611,7 +627,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 129,
+  "zeile": 131,
   "art": "prosa"
  },
  {
@@ -626,7 +642,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 131,
+  "zeile": 133,
   "art": "prosa"
  },
  {
@@ -641,7 +657,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 133,
+  "zeile": 135,
   "art": "prosa"
  },
  {
@@ -656,7 +672,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 135,
+  "zeile": 137,
   "art": "prosa"
  },
  {
@@ -671,7 +687,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 137,
+  "zeile": 139,
   "art": "prosa"
  },
  {
@@ -686,7 +702,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 147,
+  "zeile": 149,
   "art": "prosa"
  },
  {
@@ -701,7 +717,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 149,
+  "zeile": 151,
   "art": "prosa"
  },
  {
@@ -716,7 +732,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 151,
+  "zeile": 153,
   "art": "prosa"
  },
  {
@@ -731,7 +747,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 153,
+  "zeile": 155,
   "art": "prosa"
  },
  {
@@ -746,7 +762,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 155,
+  "zeile": 157,
   "art": "prosa"
  },
  {
@@ -761,7 +777,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 157,
+  "zeile": 159,
   "art": "prosa"
  },
  {
@@ -776,7 +792,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 159,
+  "zeile": 161,
   "art": "prosa"
  },
  {
@@ -791,7 +807,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 161,
+  "zeile": 163,
   "art": "prosa"
  },
  {
@@ -806,7 +822,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 163,
+  "zeile": 165,
   "art": "prosa"
  },
  {
@@ -821,7 +837,23 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 165,
+  "zeile": 167,
+  "art": "prosa"
+ },
+ {
+  "name": "Benoît Lévesque",
+  "alter": 54,
+  "rolle": "Leiter der Diakoniestation im Tal",
+  "text": "Altenpfleger aus Neelville, singt beim Waschen leise mit, wenn das Radio läuft, und hat die Station von vier auf fünfzig Leute gebracht (Themenband Gesundheitsversorgung, Kapitel 6).",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Leise Verbindungen",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Neelville",
+   "Gassen",
+   "Leise Verbindungen"
+  ],
+  "zeile": 173,
   "art": "prosa"
  },
  {
@@ -836,7 +868,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 175,
+  "zeile": 179,
   "art": "prosa"
  },
  {
@@ -851,7 +883,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 177,
+  "zeile": 181,
   "art": "prosa"
  },
  {
@@ -866,7 +898,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 179,
+  "zeile": 183,
   "art": "prosa"
  },
  {
@@ -881,7 +913,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 181,
+  "zeile": 185,
   "art": "prosa"
  },
  {
@@ -896,7 +928,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 183,
+  "zeile": 187,
   "art": "prosa"
  },
  {
@@ -911,7 +943,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 185,
+  "zeile": 189,
   "art": "prosa"
  },
  {
@@ -926,7 +958,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 187,
+  "zeile": 191,
   "art": "prosa"
  },
  {
@@ -941,7 +973,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 189,
+  "zeile": 193,
   "art": "prosa"
  },
  {
@@ -956,7 +988,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 191,
+  "zeile": 195,
   "art": "prosa"
  },
  {
@@ -971,7 +1003,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 193,
+  "zeile": 197,
   "art": "prosa"
  },
  {
@@ -986,7 +1018,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 195,
+  "zeile": 199,
   "art": "prosa"
  },
  {
@@ -1001,7 +1033,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 197,
+  "zeile": 201,
   "art": "prosa"
  },
  {
@@ -1016,7 +1048,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 199,
+  "zeile": 203,
   "art": "prosa"
  },
  {
@@ -1031,7 +1063,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 201,
+  "zeile": 205,
   "art": "prosa"
  },
  {
@@ -1046,7 +1078,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 203,
+  "zeile": 207,
   "art": "prosa"
  },
  {
@@ -1061,7 +1093,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 205,
+  "zeile": 209,
   "art": "prosa"
  },
  {
@@ -1076,7 +1108,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 207,
+  "zeile": 211,
   "art": "prosa"
  },
  {
@@ -1091,7 +1123,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 226,
+  "zeile": 230,
   "art": "prosa"
  },
  {
@@ -1106,7 +1138,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 228,
+  "zeile": 232,
   "art": "prosa"
  },
  {
@@ -1121,7 +1153,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 230,
+  "zeile": 234,
   "art": "prosa"
  },
  {
@@ -1136,7 +1168,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 232,
+  "zeile": 236,
   "art": "prosa"
  },
  {
@@ -1151,7 +1183,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 234,
+  "zeile": 238,
   "art": "prosa"
  },
  {
@@ -1166,7 +1198,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 236,
+  "zeile": 240,
   "art": "prosa"
  },
  {
@@ -1181,7 +1213,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 238,
+  "zeile": 242,
   "art": "prosa"
  },
  {
@@ -1196,7 +1228,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 240,
+  "zeile": 244,
   "art": "prosa"
  },
  {
@@ -1211,7 +1243,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 242,
+  "zeile": 246,
   "art": "prosa"
  },
  {
@@ -1226,7 +1258,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 244,
+  "zeile": 248,
   "art": "prosa"
  },
  {
@@ -1241,7 +1273,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 254,
+  "zeile": 258,
   "art": "prosa"
  },
  {
@@ -1256,7 +1288,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 256,
+  "zeile": 260,
   "art": "prosa"
  },
  {
@@ -1271,7 +1303,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 258,
+  "zeile": 262,
   "art": "prosa"
  },
  {
@@ -1286,7 +1318,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 260,
+  "zeile": 264,
   "art": "prosa"
  },
  {
@@ -1301,7 +1333,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 262,
+  "zeile": 266,
   "art": "prosa"
  },
  {
@@ -1316,7 +1348,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 264,
+  "zeile": 268,
   "art": "prosa"
  },
  {
@@ -1331,7 +1363,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 266,
+  "zeile": 270,
   "art": "prosa"
  },
  {
@@ -1346,7 +1378,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 268,
+  "zeile": 272,
   "art": "prosa"
  },
  {
@@ -1361,7 +1393,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 270,
+  "zeile": 274,
   "art": "prosa"
  },
  {
@@ -1376,7 +1408,23 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 272,
+  "zeile": 276,
+  "art": "prosa"
+ },
+ {
+  "name": "Émile Bergeron",
+  "alter": 25,
+  "rolle": "Pflegefachmann beim Pflegedienst Arsenault",
+  "text": "fährt die Pass-Tour und ist im Winter manchmal der Einzige, der durchkommt; spielt abends Eishockey auf dem Miner's Lake (Themenband Gesundheitsversorgung, Kapitel 6).",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Leise Verbindungen",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Candlewick",
+   "Hang",
+   "Leise Verbindungen"
+  ],
+  "zeile": 282,
   "art": "prosa"
  },
  {
@@ -1391,7 +1439,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 282,
+  "zeile": 288,
   "art": "prosa"
  },
  {
@@ -1406,7 +1454,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 284,
+  "zeile": 290,
   "art": "prosa"
  },
  {
@@ -1421,7 +1469,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 286,
+  "zeile": 292,
   "art": "prosa"
  },
  {
@@ -4679,6 +4727,188 @@
   "art": "prosa"
  },
  {
+  "name": "Morag Gallagher",
+  "alter": 58,
+  "rolle": "Leiterin der Sozialstation St. Nikolaus",
+  "text": "Krankenschwester, fährt selbst noch die Frühtour durch die Unterstadt, wo sie wohnt, und kennt jede Haustür, die klemmt.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Ambulante Pflege",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Ambulante Pflege"
+  ],
+  "zeile": 652,
+  "art": "prosa"
+ },
+ {
+  "name": "Hélène Paquette",
+  "alter": 55,
+  "rolle": "stellvertretende Leitung der Sozialstation, Wundexpertin",
+  "text": "wohnt in der Neustadt über einem Laden in der Salzstraße; wird gerufen, wenn eine Wunde nicht heilen will.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Ambulante Pflege",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Ambulante Pflege"
+  ],
+  "zeile": 654,
+  "art": "prosa"
+ },
+ {
+  "name": "Cato Arnaud",
+  "alter": 30,
+  "rolle": "Altenpfleger der Sozialstation",
+  "text": "wohnt in der Neustadt, fährt das Lastenrad durch die Gassen und spielt abends Akkordeon.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Ambulante Pflege",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Ambulante Pflege"
+  ],
+  "zeile": 656,
+  "art": "prosa"
+ },
+ {
+  "name": "Caoimhe Abraham",
+  "alter": 26,
+  "rolle": "Pflegefachfrau der Sozialstation",
+  "text": "wohnt in einer WG im Bahnhofsviertel von Gartenfeld und schreibt die Geschichten ihrer Leute in ein Heft.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Ambulante Pflege",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Ambulante Pflege"
+  ],
+  "zeile": 658,
+  "art": "prosa"
+ },
+ {
+  "name": "Gwenola Joly",
+  "alter": 56,
+  "rolle": "Pflegedienstleitung der Diakoniestation",
+  "text": "wohnt in Gartenfeld, plant die Touren auf Papier, damit jede Familie dieselben Gesichter sieht.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Ambulante Pflege",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Ambulante Pflege"
+  ],
+  "zeile": 660,
+  "art": "prosa"
+ },
+ {
+  "name": "Kamau Guillot",
+  "alter": 48,
+  "rolle": "Pflegefachmann der Diakoniestation",
+  "text": "wohnt in Kirchacker, fährt nach Neelville und auf die Höfe und kennt jeden Hofhund beim Namen.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Ambulante Pflege",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Ambulante Pflege"
+  ],
+  "zeile": 662,
+  "art": "prosa"
+ },
+ {
+  "name": "Maja Donnelly",
+  "alter": 35,
+  "rolle": "Betreuung und Hauswirtschaft der Diakoniestation",
+  "text": "wohnt in Gartenfeld, kocht mit den Leuten statt für sie und lädt einmal im Monat zum Kaffee ins Gemeindehaus der Gärtnerkirche.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Ambulante Pflege",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Ambulante Pflege"
+  ],
+  "zeile": 664,
+  "art": "prosa"
+ },
+ {
+  "name": "Yannick Arsenault",
+  "alter": 45,
+  "rolle": "Inhaber des Pflegedienstes Arsenault",
+  "text": "wohnt in Kirchacker über dem Büro am Aubry-Ring und macht die Dienstpläne nachts am Küchentisch.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Ambulante Pflege",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Ambulante Pflege"
+  ],
+  "zeile": 666,
+  "art": "prosa"
+ },
+ {
+  "name": "Aoife Kearney",
+  "alter": 38,
+  "rolle": "Pflegedienstleitung bei Arsenault",
+  "text": "wohnt in Klosterbrunn nahe dem Krankenhaus, aus dessen Intensivstation sie kam; versorgt Beatmete zu Hause.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Ambulante Pflege",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Ambulante Pflege"
+  ],
+  "zeile": 668,
+  "art": "prosa"
+ },
+ {
+  "name": "Anwyll Bonnel",
+  "alter": 60,
+  "rolle": "Pflegehelfer bei Arsenault",
+  "text": "wohnt in der Unterstadt, war dreißig Jahre Maschinist an der Seilbahn und repariert nebenbei jeden Rollator, der wackelt.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Ambulante Pflege",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Ambulante Pflege"
+  ],
+  "zeile": 670,
+  "art": "prosa"
+ },
+ {
+  "name": "Gaëlle Tremblay",
+  "alter": 39,
+  "rolle": "Leiterin Ambulante Pflege und Hausnotruf der Malteser",
+  "text": "wohnt in der Fischerwiek, war zehn Jahre Notfallsanitäterin auf dem RTW.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Ambulante Pflege",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Ambulante Pflege"
+  ],
+  "zeile": 672,
+  "art": "prosa"
+ },
+ {
+  "name": "Maëlle Dorn",
+  "alter": 46,
+  "rolle": "Hausnotruf der Malteser",
+  "text": "wohnt in Kirchacker, baut die Geräte ein und ruft alle Neuen in der ersten Woche jeden Abend an.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Ambulante Pflege",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Ambulante Pflege"
+  ],
+  "zeile": 674,
+  "art": "prosa"
+ },
+ {
+  "name": "Rémi Thériault",
+  "alter": 37,
+  "rolle": "Pflegefachmann der Malteser, Bereitschaft Hausnotruf",
+  "text": "wohnt in Gartenfeld und fährt nachts hinaus, wenn jemand Hilfe aus dem Sessel ins Bett braucht.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Ambulante Pflege",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Ambulante Pflege"
+  ],
+  "zeile": 676,
+  "art": "prosa"
+ },
+ {
   "name": "Tom Duffy",
   "alter": 52,
   "rolle": "Bauunternehmen Duffy",
@@ -4690,7 +4920,7 @@
    "Außengebiete",
    "Gewerbegebiet an der Isabeaustraße und Tankstellen"
   ],
-  "zeile": 654,
+  "zeile": 684,
   "art": "prosa"
  },
  {
@@ -4705,7 +4935,7 @@
    "Außengebiete",
    "Gewerbegebiet an der Isabeaustraße und Tankstellen"
   ],
-  "zeile": 656,
+  "zeile": 686,
   "art": "prosa"
  },
  {
@@ -4720,7 +4950,7 @@
    "Außengebiete",
    "Gewerbegebiet an der Isabeaustraße und Tankstellen"
   ],
-  "zeile": 658,
+  "zeile": 688,
   "art": "prosa"
  },
  {
@@ -4735,7 +4965,7 @@
    "Außengebiete",
    "Gewerbegebiet an der Isabeaustraße und Tankstellen"
   ],
-  "zeile": 660,
+  "zeile": 690,
   "art": "prosa"
  },
  {
@@ -4750,7 +4980,7 @@
    "Außengebiete",
    "Gewerbegebiet an der Isabeaustraße und Tankstellen"
   ],
-  "zeile": 662,
+  "zeile": 692,
   "art": "prosa"
  },
  {
@@ -4765,7 +4995,7 @@
    "Außengebiete",
    "Gewerbegebiet an der Isabeaustraße und Tankstellen"
   ],
-  "zeile": 664,
+  "zeile": 694,
   "art": "prosa"
  },
  {
@@ -4780,7 +5010,7 @@
    "Außengebiete",
    "Gewerbegebiet an der Isabeaustraße und Tankstellen"
   ],
-  "zeile": 666,
+  "zeile": 696,
   "art": "prosa"
  },
  {
@@ -4795,7 +5025,7 @@
    "Außengebiete",
    "Gewerbegebiet an der Isabeaustraße und Tankstellen"
   ],
-  "zeile": 668,
+  "zeile": 698,
   "art": "prosa"
  },
  {
@@ -4810,7 +5040,7 @@
    "Außengebiete",
    "Gewerbegebiet an der Isabeaustraße und Tankstellen"
   ],
-  "zeile": 670,
+  "zeile": 700,
   "art": "prosa"
  },
  {
@@ -4825,7 +5055,7 @@
    "Außengebiete",
    "Gewerbegebiet an der Isabeaustraße und Tankstellen"
   ],
-  "zeile": 672,
+  "zeile": 702,
   "art": "prosa"
  },
  {
@@ -4840,7 +5070,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 678,
+  "zeile": 708,
   "art": "prosa"
  },
  {
@@ -4855,7 +5085,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 680,
+  "zeile": 710,
   "art": "prosa"
  },
  {
@@ -4870,7 +5100,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 682,
+  "zeile": 712,
   "art": "prosa"
  },
  {
@@ -4885,7 +5115,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 684,
+  "zeile": 714,
   "art": "prosa"
  },
  {
@@ -4900,7 +5130,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 686,
+  "zeile": 716,
   "art": "prosa"
  },
  {
@@ -4915,7 +5145,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 688,
+  "zeile": 718,
   "art": "prosa"
  },
  {
@@ -4930,7 +5160,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 690,
+  "zeile": 720,
   "art": "prosa"
  },
  {
@@ -4945,7 +5175,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 692,
+  "zeile": 722,
   "art": "prosa"
  },
  {
@@ -4960,7 +5190,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 694,
+  "zeile": 724,
   "art": "prosa"
  },
  {
@@ -4975,7 +5205,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 696,
+  "zeile": 726,
   "art": "prosa"
  },
  {
@@ -4990,7 +5220,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 698,
+  "zeile": 728,
   "art": "prosa"
  },
  {
@@ -5005,7 +5235,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 700,
+  "zeile": 730,
   "art": "prosa"
  },
  {
@@ -5020,7 +5250,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 702,
+  "zeile": 732,
   "art": "prosa"
  },
  {
@@ -5035,7 +5265,7 @@
    "Außengebiete",
    "Forsthaus"
   ],
-  "zeile": 708,
+  "zeile": 738,
   "art": "prosa"
  },
  {
@@ -5050,7 +5280,7 @@
    "Außengebiete",
    "Forsthaus"
   ],
-  "zeile": 710,
+  "zeile": 740,
   "art": "prosa"
  },
  {
@@ -5065,7 +5295,7 @@
    "Außengebiete",
    "Almen"
   ],
-  "zeile": 716,
+  "zeile": 746,
   "art": "prosa"
  },
  {
@@ -5080,7 +5310,7 @@
    "Außengebiete",
    "Almen"
   ],
-  "zeile": 718,
+  "zeile": 748,
   "art": "prosa"
  },
  {
@@ -5095,7 +5325,7 @@
    "Außengebiete",
    "Almen"
   ],
-  "zeile": 720,
+  "zeile": 750,
   "art": "prosa"
  },
  {
@@ -5110,7 +5340,7 @@
    "Außengebiete",
    "Almen"
   ],
-  "zeile": 722,
+  "zeile": 752,
   "art": "prosa"
  },
  {
@@ -5125,7 +5355,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 734,
+  "zeile": 764,
   "art": "prosa"
  },
  {
@@ -5140,7 +5370,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 736,
+  "zeile": 766,
   "art": "prosa"
  },
  {
@@ -5155,7 +5385,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 738,
+  "zeile": 768,
   "art": "prosa"
  },
  {
@@ -5170,7 +5400,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 740,
+  "zeile": 770,
   "art": "prosa"
  },
  {
@@ -5185,7 +5415,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 742,
+  "zeile": 772,
   "art": "prosa"
  },
  {
@@ -5200,7 +5430,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 744,
+  "zeile": 774,
   "art": "prosa"
  },
  {
@@ -5215,7 +5445,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 746,
+  "zeile": 776,
   "art": "prosa"
  },
  {
@@ -5230,7 +5460,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 748,
+  "zeile": 778,
   "art": "prosa"
  },
  {
@@ -5245,7 +5475,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 750,
+  "zeile": 780,
   "art": "prosa"
  },
  {
@@ -5260,7 +5490,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 752,
+  "zeile": 782,
   "art": "prosa"
  },
  {
@@ -5275,7 +5505,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 764,
+  "zeile": 794,
   "art": "prosa"
  },
  {
@@ -5290,7 +5520,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 766,
+  "zeile": 796,
   "art": "prosa"
  },
  {
@@ -5305,7 +5535,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 768,
+  "zeile": 798,
   "art": "prosa"
  },
  {
@@ -5320,7 +5550,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 770,
+  "zeile": 800,
   "art": "prosa"
  },
  {
@@ -5335,7 +5565,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 772,
+  "zeile": 802,
   "art": "prosa"
  },
  {
@@ -5350,7 +5580,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 774,
+  "zeile": 804,
   "art": "prosa"
  },
  {
@@ -5365,7 +5595,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 776,
+  "zeile": 806,
   "art": "prosa"
  },
  {
@@ -5380,7 +5610,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 778,
+  "zeile": 808,
   "art": "prosa"
  },
  {
@@ -5395,7 +5625,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 780,
+  "zeile": 810,
   "art": "prosa"
  },
  {
@@ -5410,7 +5640,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 782,
+  "zeile": 812,
   "art": "prosa"
  },
  {
@@ -5425,7 +5655,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 794,
+  "zeile": 824,
   "art": "prosa"
  },
  {
@@ -5440,7 +5670,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 796,
+  "zeile": 826,
   "art": "prosa"
  },
  {
@@ -5455,7 +5685,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 798,
+  "zeile": 828,
   "art": "prosa"
  },
  {
@@ -5470,7 +5700,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 800,
+  "zeile": 830,
   "art": "prosa"
  },
  {
@@ -5485,7 +5715,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 802,
+  "zeile": 832,
   "art": "prosa"
  },
  {
@@ -5500,7 +5730,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 804,
+  "zeile": 834,
   "art": "prosa"
  },
  {
@@ -5515,7 +5745,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 806,
+  "zeile": 836,
   "art": "prosa"
  },
  {
@@ -5530,7 +5760,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 808,
+  "zeile": 838,
   "art": "prosa"
  },
  {
@@ -5545,7 +5775,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 810,
+  "zeile": 840,
   "art": "prosa"
  },
  {
@@ -5560,7 +5790,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 812,
+  "zeile": 842,
   "art": "prosa"
  },
  {
@@ -5575,7 +5805,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 814,
+  "zeile": 844,
   "art": "prosa"
  },
  {
@@ -5590,7 +5820,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 826,
+  "zeile": 856,
   "art": "prosa"
  },
  {
@@ -5605,7 +5835,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 828,
+  "zeile": 858,
   "art": "prosa"
  },
  {
@@ -5620,7 +5850,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 830,
+  "zeile": 860,
   "art": "prosa"
  },
  {
@@ -5635,7 +5865,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 832,
+  "zeile": 862,
   "art": "prosa"
  },
  {
@@ -5650,7 +5880,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 834,
+  "zeile": 864,
   "art": "prosa"
  },
  {
@@ -5665,7 +5895,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 836,
+  "zeile": 866,
   "art": "prosa"
  },
  {
@@ -5680,7 +5910,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 838,
+  "zeile": 868,
   "art": "prosa"
  },
  {
@@ -5695,7 +5925,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 840,
+  "zeile": 870,
   "art": "prosa"
  },
  {
@@ -5710,7 +5940,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 842,
+  "zeile": 872,
   "art": "prosa"
  },
  {
@@ -5725,7 +5955,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 844,
+  "zeile": 874,
   "art": "prosa"
  },
  {
@@ -5740,7 +5970,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 846,
+  "zeile": 876,
   "art": "prosa"
  },
  {
@@ -5755,7 +5985,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 858,
+  "zeile": 888,
   "art": "prosa"
  },
  {
@@ -5770,7 +6000,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 860,
+  "zeile": 890,
   "art": "prosa"
  },
  {
@@ -5785,7 +6015,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 862,
+  "zeile": 892,
   "art": "prosa"
  },
  {
@@ -5800,7 +6030,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 864,
+  "zeile": 894,
   "art": "prosa"
  },
  {
@@ -5815,7 +6045,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 866,
+  "zeile": 896,
   "art": "prosa"
  },
  {
@@ -5830,7 +6060,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 868,
+  "zeile": 898,
   "art": "prosa"
  },
  {
@@ -5845,7 +6075,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 870,
+  "zeile": 900,
   "art": "prosa"
  },
  {
@@ -5860,7 +6090,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 872,
+  "zeile": 902,
   "art": "prosa"
  },
  {
@@ -5875,7 +6105,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 874,
+  "zeile": 904,
   "art": "prosa"
  },
  {
@@ -5890,7 +6120,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 876,
+  "zeile": 906,
   "art": "prosa"
  },
  {
@@ -5905,7 +6135,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 896,
+  "zeile": 926,
   "art": "prosa"
  },
  {
@@ -5920,7 +6150,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 898,
+  "zeile": 928,
   "art": "prosa"
  },
  {
@@ -5935,7 +6165,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 900,
+  "zeile": 930,
   "art": "prosa"
  },
  {
@@ -5950,7 +6180,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 902,
+  "zeile": 932,
   "art": "prosa"
  },
  {
@@ -5965,7 +6195,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 904,
+  "zeile": 934,
   "art": "prosa"
  },
  {
@@ -5980,7 +6210,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 906,
+  "zeile": 936,
   "art": "prosa"
  },
  {
@@ -5995,7 +6225,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 908,
+  "zeile": 938,
   "art": "prosa"
  },
  {
@@ -6010,7 +6240,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 910,
+  "zeile": 940,
   "art": "prosa",
   "titel": "Pfarrer"
  },
@@ -6026,7 +6256,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 912,
+  "zeile": 942,
   "art": "prosa"
  },
  {
@@ -6041,7 +6271,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 914,
+  "zeile": 944,
   "art": "prosa"
  },
  {
@@ -6056,7 +6286,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 926,
+  "zeile": 956,
   "art": "prosa"
  },
  {
@@ -6071,7 +6301,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 928,
+  "zeile": 958,
   "art": "prosa"
  },
  {
@@ -6086,7 +6316,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 930,
+  "zeile": 960,
   "art": "prosa"
  },
  {
@@ -6101,7 +6331,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 932,
+  "zeile": 962,
   "art": "prosa"
  },
  {
@@ -6116,7 +6346,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 934,
+  "zeile": 964,
   "art": "prosa"
  },
  {
@@ -6131,7 +6361,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 936,
+  "zeile": 966,
   "art": "prosa"
  },
  {
@@ -6146,7 +6376,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 938,
+  "zeile": 968,
   "art": "prosa"
  },
  {
@@ -6161,7 +6391,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 940,
+  "zeile": 970,
   "art": "prosa"
  },
  {
@@ -6176,7 +6406,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 942,
+  "zeile": 972,
   "art": "prosa"
  },
  {
@@ -6191,7 +6421,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 944,
+  "zeile": 974,
   "art": "prosa"
  },
  {
@@ -6206,7 +6436,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 956,
+  "zeile": 986,
   "art": "prosa"
  },
  {
@@ -6221,7 +6451,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 958,
+  "zeile": 988,
   "art": "prosa"
  },
  {
@@ -6236,7 +6466,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 960,
+  "zeile": 990,
   "art": "prosa"
  },
  {
@@ -6251,7 +6481,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 962,
+  "zeile": 992,
   "art": "prosa"
  },
  {
@@ -6266,7 +6496,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 964,
+  "zeile": 994,
   "art": "prosa"
  },
  {
@@ -6281,7 +6511,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 966,
+  "zeile": 996,
   "art": "prosa"
  },
  {
@@ -6296,7 +6526,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 968,
+  "zeile": 998,
   "art": "prosa"
  },
  {
@@ -6311,7 +6541,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 970,
+  "zeile": 1000,
   "art": "prosa"
  },
  {
@@ -6326,7 +6556,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 972,
+  "zeile": 1002,
   "art": "prosa"
  },
  {
@@ -6341,7 +6571,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 974,
+  "zeile": 1004,
   "art": "prosa"
  },
  {
@@ -6356,7 +6586,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 986,
+  "zeile": 1016,
   "art": "prosa"
  },
  {
@@ -6371,7 +6601,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 988,
+  "zeile": 1018,
   "art": "prosa"
  },
  {
@@ -6386,7 +6616,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 990,
+  "zeile": 1020,
   "art": "prosa"
  },
  {
@@ -6401,7 +6631,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 992,
+  "zeile": 1022,
   "art": "prosa"
  },
  {
@@ -6416,7 +6646,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 994,
+  "zeile": 1024,
   "art": "prosa"
  },
  {
@@ -6431,7 +6661,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 996,
+  "zeile": 1026,
   "art": "prosa"
  },
  {
@@ -6446,7 +6676,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 998,
+  "zeile": 1028,
   "art": "prosa"
  },
  {
@@ -6461,7 +6691,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1000,
+  "zeile": 1030,
   "art": "prosa"
  },
  {
@@ -6476,7 +6706,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1002,
+  "zeile": 1032,
   "art": "prosa"
  },
  {
@@ -6491,7 +6721,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1004,
+  "zeile": 1034,
   "art": "prosa"
  },
  {
@@ -6506,7 +6736,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1006,
+  "zeile": 1036,
   "art": "prosa"
  },
  {
@@ -6521,7 +6751,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1008,
+  "zeile": 1038,
   "art": "prosa"
  },
  {
@@ -6536,7 +6766,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1010,
+  "zeile": 1040,
   "art": "prosa"
  },
  {
@@ -6551,7 +6781,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1012,
+  "zeile": 1042,
   "art": "prosa"
  },
  {
@@ -6566,7 +6796,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1014,
+  "zeile": 1044,
   "art": "prosa"
  },
  {
@@ -6581,7 +6811,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1016,
+  "zeile": 1046,
   "art": "prosa"
  },
  {
@@ -6596,7 +6826,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1018,
+  "zeile": 1048,
   "art": "prosa"
  },
  {
@@ -6611,7 +6841,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1020,
+  "zeile": 1050,
   "art": "prosa"
  },
  {
@@ -6626,7 +6856,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1022,
+  "zeile": 1052,
   "art": "prosa"
  },
  {
@@ -6641,7 +6871,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1034,
+  "zeile": 1064,
   "art": "prosa"
  },
  {
@@ -6656,7 +6886,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1036,
+  "zeile": 1066,
   "art": "prosa"
  },
  {
@@ -6671,7 +6901,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1038,
+  "zeile": 1068,
   "art": "prosa"
  },
  {
@@ -6686,7 +6916,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1040,
+  "zeile": 1070,
   "art": "prosa"
  },
  {
@@ -6701,7 +6931,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1042,
+  "zeile": 1072,
   "art": "prosa"
  },
  {
@@ -6716,7 +6946,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1044,
+  "zeile": 1074,
   "art": "prosa"
  },
  {
@@ -6731,7 +6961,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1046,
+  "zeile": 1076,
   "art": "prosa"
  },
  {
@@ -6746,7 +6976,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1048,
+  "zeile": 1078,
   "art": "prosa"
  },
  {
@@ -6761,7 +6991,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1050,
+  "zeile": 1080,
   "art": "prosa"
  },
  {
@@ -6776,7 +7006,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1052,
+  "zeile": 1082,
   "art": "prosa"
  },
  {
@@ -6791,7 +7021,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1064,
+  "zeile": 1094,
   "art": "prosa"
  },
  {
@@ -6806,7 +7036,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1066,
+  "zeile": 1096,
   "art": "prosa"
  },
  {
@@ -6821,7 +7051,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1068,
+  "zeile": 1098,
   "art": "prosa"
  },
  {
@@ -6836,7 +7066,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1070,
+  "zeile": 1100,
   "art": "prosa"
  },
  {
@@ -6851,7 +7081,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1072,
+  "zeile": 1102,
   "art": "prosa"
  },
  {
@@ -6866,7 +7096,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1092,
+  "zeile": 1122,
   "art": "prosa"
  },
  {
@@ -6881,7 +7111,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1094,
+  "zeile": 1124,
   "art": "prosa"
  },
  {
@@ -6896,7 +7126,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1096,
+  "zeile": 1126,
   "art": "prosa"
  },
  {
@@ -6911,7 +7141,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1098,
+  "zeile": 1128,
   "art": "prosa"
  },
  {
@@ -6926,7 +7156,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1100,
+  "zeile": 1130,
   "art": "prosa"
  },
  {
@@ -6941,7 +7171,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1102,
+  "zeile": 1132,
   "art": "prosa"
  },
  {
@@ -6956,7 +7186,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1104,
+  "zeile": 1134,
   "art": "prosa"
  },
  {
@@ -6971,7 +7201,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1106,
+  "zeile": 1136,
   "art": "prosa",
   "titel": "Pfarrerin"
  },
@@ -6987,7 +7217,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1108,
+  "zeile": 1138,
   "art": "prosa"
  },
  {
@@ -7002,7 +7232,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1110,
+  "zeile": 1140,
   "art": "prosa"
  },
  {
@@ -7017,7 +7247,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1120,
+  "zeile": 1150,
   "art": "prosa"
  },
  {
@@ -7032,7 +7262,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1122,
+  "zeile": 1152,
   "art": "prosa"
  },
  {
@@ -7047,7 +7277,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1124,
+  "zeile": 1154,
   "art": "prosa"
  },
  {
@@ -7062,7 +7292,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1126,
+  "zeile": 1156,
   "art": "prosa"
  },
  {
@@ -7077,7 +7307,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1128,
+  "zeile": 1158,
   "art": "prosa"
  },
  {
@@ -7092,7 +7322,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1130,
+  "zeile": 1160,
   "art": "prosa"
  },
  {
@@ -7107,7 +7337,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1132,
+  "zeile": 1162,
   "art": "prosa"
  },
  {
@@ -7122,7 +7352,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1134,
+  "zeile": 1164,
   "art": "prosa"
  },
  {
@@ -7137,7 +7367,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1136,
+  "zeile": 1166,
   "art": "prosa"
  },
  {
@@ -7152,7 +7382,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1138,
+  "zeile": 1168,
   "art": "prosa"
  },
  {
@@ -7167,7 +7397,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1148,
+  "zeile": 1178,
   "art": "prosa"
  },
  {
@@ -7182,7 +7412,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1150,
+  "zeile": 1180,
   "art": "prosa"
  },
  {
@@ -7197,7 +7427,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1152,
+  "zeile": 1182,
   "art": "prosa"
  },
  {
@@ -7212,7 +7442,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1154,
+  "zeile": 1184,
   "art": "prosa"
  },
  {
@@ -7227,7 +7457,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1156,
+  "zeile": 1186,
   "art": "prosa"
  },
  {
@@ -7242,7 +7472,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1158,
+  "zeile": 1188,
   "art": "prosa"
  },
  {
@@ -7257,7 +7487,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1160,
+  "zeile": 1190,
   "art": "prosa"
  },
  {
@@ -7272,7 +7502,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1162,
+  "zeile": 1192,
   "art": "prosa"
  },
  {
@@ -7287,7 +7517,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1164,
+  "zeile": 1194,
   "art": "prosa"
  },
  {
@@ -7302,7 +7532,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1166,
+  "zeile": 1196,
   "art": "prosa"
  },
  {
@@ -7317,7 +7547,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1168,
+  "zeile": 1198,
   "art": "prosa"
  },
  {
@@ -7332,7 +7562,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1178,
+  "zeile": 1208,
   "art": "prosa"
  },
  {
@@ -7347,7 +7577,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1180,
+  "zeile": 1210,
   "art": "prosa"
  },
  {
@@ -7362,7 +7592,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1182,
+  "zeile": 1212,
   "art": "prosa"
  },
  {
@@ -7377,7 +7607,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1184,
+  "zeile": 1214,
   "art": "prosa"
  },
  {
@@ -7392,7 +7622,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1186,
+  "zeile": 1216,
   "art": "prosa"
  },
  {
@@ -7407,7 +7637,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1188,
+  "zeile": 1218,
   "art": "prosa"
  },
  {
@@ -7422,7 +7652,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1190,
+  "zeile": 1220,
   "art": "prosa"
  },
  {
@@ -7437,7 +7667,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1192,
+  "zeile": 1222,
   "art": "prosa"
  },
  {
@@ -7452,7 +7682,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1194,
+  "zeile": 1224,
   "art": "prosa"
  },
  {
@@ -7467,7 +7697,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1196,
+  "zeile": 1226,
   "art": "prosa"
  },
  {
@@ -7482,7 +7712,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1198,
+  "zeile": 1228,
   "art": "prosa"
  },
  {
@@ -7497,7 +7727,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1200,
+  "zeile": 1230,
   "art": "prosa"
  },
  {
@@ -7512,7 +7742,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1202,
+  "zeile": 1232,
   "art": "prosa"
  },
  {
@@ -7527,7 +7757,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1204,
+  "zeile": 1234,
   "art": "prosa"
  },
  {
@@ -7542,7 +7772,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1206,
+  "zeile": 1236,
   "art": "prosa"
  },
  {
@@ -7557,7 +7787,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1208,
+  "zeile": 1238,
   "art": "prosa"
  },
  {
@@ -7572,7 +7802,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1210,
+  "zeile": 1240,
   "art": "prosa"
  },
  {
@@ -7587,7 +7817,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1212,
+  "zeile": 1242,
   "art": "prosa"
  },
  {
@@ -7602,7 +7832,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1222,
+  "zeile": 1252,
   "art": "prosa"
  },
  {
@@ -7617,7 +7847,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1224,
+  "zeile": 1254,
   "art": "prosa"
  },
  {
@@ -7632,7 +7862,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1226,
+  "zeile": 1256,
   "art": "prosa"
  },
  {
@@ -7647,7 +7877,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1228,
+  "zeile": 1258,
   "art": "prosa"
  },
  {
@@ -7662,7 +7892,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1230,
+  "zeile": 1260,
   "art": "prosa"
  },
  {
@@ -7677,7 +7907,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1232,
+  "zeile": 1262,
   "art": "prosa"
  },
  {
@@ -7692,7 +7922,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1234,
+  "zeile": 1264,
   "art": "prosa"
  },
  {
@@ -7707,7 +7937,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1236,
+  "zeile": 1266,
   "art": "prosa"
  },
  {
@@ -7722,7 +7952,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1238,
+  "zeile": 1268,
   "art": "prosa"
  },
  {
@@ -7737,7 +7967,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1240,
+  "zeile": 1270,
   "art": "prosa"
  },
  {
@@ -7752,7 +7982,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1242,
+  "zeile": 1272,
   "art": "prosa"
  },
  {
@@ -11862,7 +12092,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 189,
+  "zeile": 190,
   "art": "tabelle"
  },
  {
@@ -11877,7 +12107,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 190,
+  "zeile": 191,
   "art": "tabelle"
  },
  {
@@ -11892,7 +12122,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 191,
+  "zeile": 192,
   "art": "tabelle"
  },
  {
@@ -11907,7 +12137,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 192,
+  "zeile": 193,
   "art": "tabelle"
  },
  {
@@ -11922,7 +12152,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 193,
+  "zeile": 194,
   "art": "tabelle"
  },
  {
@@ -11937,7 +12167,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 194,
+  "zeile": 195,
   "art": "tabelle"
  },
  {
@@ -11952,7 +12182,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 195,
+  "zeile": 196,
   "art": "tabelle"
  },
  {
@@ -11967,7 +12197,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 196,
+  "zeile": 197,
   "art": "tabelle"
  },
  {
@@ -11982,7 +12212,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 197,
+  "zeile": 198,
   "art": "tabelle"
  },
  {
@@ -11997,7 +12227,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 198,
+  "zeile": 199,
   "art": "tabelle"
  },
  {
@@ -12012,7 +12242,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 199,
+  "zeile": 200,
   "art": "tabelle"
  },
  {
@@ -12027,7 +12257,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 200,
+  "zeile": 201,
   "art": "tabelle"
  },
  {
@@ -12042,7 +12272,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 206,
+  "zeile": 207,
   "art": "tabelle"
  },
  {
@@ -12057,7 +12287,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 207,
+  "zeile": 208,
   "art": "tabelle"
  },
  {
@@ -12072,7 +12302,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 208,
+  "zeile": 209,
   "art": "tabelle"
  },
  {
@@ -12087,7 +12317,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 209,
+  "zeile": 210,
   "art": "tabelle"
  },
  {
@@ -12102,7 +12332,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 210,
+  "zeile": 211,
   "art": "tabelle"
  },
  {
@@ -12117,7 +12347,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 211,
+  "zeile": 212,
   "art": "tabelle"
  },
  {
@@ -12132,7 +12362,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 212,
+  "zeile": 213,
   "art": "tabelle"
  },
  {
@@ -12147,7 +12377,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 213,
+  "zeile": 214,
   "art": "tabelle"
  },
  {
@@ -12162,7 +12392,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 214,
+  "zeile": 215,
   "art": "tabelle"
  },
  {
@@ -12177,7 +12407,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 215,
+  "zeile": 216,
   "art": "tabelle"
  },
  {
@@ -12192,7 +12422,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 216,
+  "zeile": 217,
   "art": "tabelle"
  },
  {
@@ -12207,7 +12437,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 217,
+  "zeile": 218,
   "art": "tabelle"
  },
  {
@@ -12222,7 +12452,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 218,
+  "zeile": 219,
   "art": "tabelle"
  },
  {
@@ -12237,7 +12467,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 219,
+  "zeile": 220,
   "art": "tabelle"
  },
  {
@@ -12252,7 +12482,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 220,
+  "zeile": 221,
   "art": "tabelle"
  },
  {
@@ -12267,7 +12497,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 221,
+  "zeile": 222,
   "art": "tabelle"
  },
  {
@@ -12282,7 +12512,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 222,
+  "zeile": 223,
   "art": "tabelle"
  },
  {
@@ -12297,7 +12527,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 223,
+  "zeile": 224,
   "art": "tabelle"
  },
  {
@@ -12312,7 +12542,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 224,
+  "zeile": 225,
   "art": "tabelle"
  },
  {
@@ -12327,7 +12557,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 225,
+  "zeile": 226,
   "art": "tabelle"
  },
  {
@@ -12342,7 +12572,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 226,
+  "zeile": 227,
   "art": "tabelle"
  },
  {
@@ -12357,7 +12587,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 227,
+  "zeile": 228,
   "art": "tabelle"
  },
  {
@@ -12372,7 +12602,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 228,
+  "zeile": 229,
   "art": "tabelle"
  },
  {
@@ -12387,7 +12617,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 229,
+  "zeile": 230,
   "art": "tabelle"
  },
  {
@@ -12402,7 +12632,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 230,
+  "zeile": 231,
   "art": "tabelle"
  },
  {
@@ -12417,7 +12647,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 231,
+  "zeile": 232,
   "art": "tabelle"
  },
  {
@@ -12432,7 +12662,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 232,
+  "zeile": 233,
   "art": "tabelle"
  },
  {
@@ -12447,7 +12677,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 233,
+  "zeile": 234,
   "art": "tabelle"
  },
  {
@@ -12462,7 +12692,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 234,
+  "zeile": 235,
   "art": "tabelle"
  },
  {
@@ -12477,7 +12707,7 @@
    "6 · Personal",
    "Aufstellung"
   ],
-  "zeile": 235,
+  "zeile": 236,
   "art": "tabelle"
  },
  {
@@ -12492,7 +12722,7 @@
    "6 · Personal",
    "Profile"
   ],
-  "zeile": 239,
+  "zeile": 240,
   "art": "prosa"
  },
  {
@@ -12507,7 +12737,7 @@
    "6 · Personal",
    "Profile"
   ],
-  "zeile": 241,
+  "zeile": 242,
   "art": "prosa"
  },
  {
@@ -12522,7 +12752,7 @@
    "6 · Personal",
    "Profile"
   ],
-  "zeile": 243,
+  "zeile": 244,
   "art": "prosa"
  },
  {
@@ -12537,7 +12767,7 @@
    "6 · Personal",
    "Profile"
   ],
-  "zeile": 245,
+  "zeile": 246,
   "art": "prosa"
  },
  {
@@ -12552,7 +12782,7 @@
    "6 · Personal",
    "Profile"
   ],
-  "zeile": 247,
+  "zeile": 248,
   "art": "prosa"
  },
  {
@@ -12567,7 +12797,7 @@
    "6 · Personal",
    "Profile"
   ],
-  "zeile": 249,
+  "zeile": 250,
   "art": "prosa"
  },
  {
@@ -12582,7 +12812,7 @@
    "6 · Personal",
    "Profile"
   ],
-  "zeile": 251,
+  "zeile": 252,
   "art": "prosa"
  },
  {
@@ -12597,7 +12827,7 @@
    "6 · Personal",
    "Profile"
   ],
-  "zeile": 253,
+  "zeile": 254,
   "art": "prosa"
  },
  {
@@ -12612,7 +12842,7 @@
    "6 · Personal",
    "Profile"
   ],
-  "zeile": 255,
+  "zeile": 256,
   "art": "prosa"
  },
  {
@@ -12627,7 +12857,7 @@
    "6 · Personal",
    "Profile"
   ],
-  "zeile": 257,
+  "zeile": 258,
   "art": "prosa"
  },
  {
@@ -12642,7 +12872,7 @@
    "6 · Personal",
    "Profile"
   ],
-  "zeile": 259,
+  "zeile": 260,
   "art": "prosa"
  },
  {
@@ -12657,7 +12887,7 @@
    "6 · Personal",
    "Profile"
   ],
-  "zeile": 261,
+  "zeile": 262,
   "art": "prosa"
  },
  {
@@ -18924,10 +19154,10 @@
   "rolle": "Sozialstation St. Nikolaus",
   "text": "katholische Kirche, Bistum Allt a' Ghiuthais · Neustadt, Untertorstraße 12 · rund 65 · rund 230",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "abschnitt": "6 · Ambulante Pflege",
   "kopf": [
    "Themenband Gesundheitsversorgung",
-   "6 · Ambulante Pflege *(Entwurf)*"
+   "6 · Ambulante Pflege"
   ],
   "zeile": 200,
   "art": "zelle"
@@ -18938,10 +19168,10 @@
   "rolle": "Diakoniestation im Tal",
   "text": "die evangelischen Gemeinden · Gartenfeld, Herluinstraße 54 · rund 50 · rund 180",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "abschnitt": "6 · Ambulante Pflege",
   "kopf": [
    "Themenband Gesundheitsversorgung",
-   "6 · Ambulante Pflege *(Entwurf)*"
+   "6 · Ambulante Pflege"
   ],
   "zeile": 201,
   "art": "zelle"
@@ -18952,10 +19182,10 @@
   "rolle": "Pflegedienst Arsenault",
   "text": "privat, inhabergeführt · Kirchacker, Aubry-Ring 310 · rund 30 · rund 100",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "abschnitt": "6 · Ambulante Pflege",
   "kopf": [
    "Themenband Gesundheitsversorgung",
-   "6 · Ambulante Pflege *(Entwurf)*"
+   "6 · Ambulante Pflege"
   ],
   "zeile": 202,
   "art": "zelle"
@@ -18966,10 +19196,10 @@
   "rolle": "Malteser Ambulante Pflege und Hausnotruf",
   "text": "Malteser, wie der Rettungsdienst · am Standort des Katastrophenschutzes an der Isabeaustraße · rund 40 · rund 140, dazu der Hausnotruf",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "abschnitt": "6 · Ambulante Pflege",
   "kopf": [
    "Themenband Gesundheitsversorgung",
-   "6 · Ambulante Pflege *(Entwurf)*"
+   "6 · Ambulante Pflege"
   ],
   "zeile": 203,
   "art": "zelle"
@@ -18980,10 +19210,10 @@
   "rolle": "Leiterin der Sozialstation",
   "text": "Krankenschwester, kam vom Krankenhaus zur Sozialstation, weil sie die Leute zu Hause sehen wollte; fährt selbst noch die Frühtour durch die Unterstadt und kennt jede Haustür, die klemmt.",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "abschnitt": "6 · Ambulante Pflege",
   "kopf": [
    "Themenband Gesundheitsversorgung",
-   "6 · Ambulante Pflege *(Entwurf)*"
+   "6 · Ambulante Pflege"
   ],
   "zeile": 226,
   "art": "prosa"
@@ -18994,10 +19224,10 @@
   "rolle": "stellvertretende Leitung, Wundexpertin",
   "text": "wird von den Hausärzten gerufen, wenn eine Wunde nicht heilen will; hat im Kofferraum ihres Duster mehr Verbandsmaterial als manche Praxis.",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "abschnitt": "6 · Ambulante Pflege",
   "kopf": [
    "Themenband Gesundheitsversorgung",
-   "6 · Ambulante Pflege *(Entwurf)*"
+   "6 · Ambulante Pflege"
   ],
   "zeile": 228,
   "art": "prosa"
@@ -19008,10 +19238,10 @@
   "rolle": "Altenpfleger",
   "text": "fährt das Lastenrad durch die Gassen der Neustadt, bei jedem Wetter; spielt abends Akkordeon und manchmal, wenn man ihn bittet, auch bei seinen Leuten.",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "abschnitt": "6 · Ambulante Pflege",
   "kopf": [
    "Themenband Gesundheitsversorgung",
-   "6 · Ambulante Pflege *(Entwurf)*"
+   "6 · Ambulante Pflege"
   ],
   "zeile": 230,
   "art": "prosa"
@@ -19022,10 +19252,10 @@
   "rolle": "Pflegefachfrau",
   "text": "im ersten Jahr nach der Ausbildung an der Pflegeschule; schreibt jede Tour in ein kleines Heft, um die Geschichten nicht zu vergessen, die man ihr erzählt.",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "abschnitt": "6 · Ambulante Pflege",
   "kopf": [
    "Themenband Gesundheitsversorgung",
-   "6 · Ambulante Pflege *(Entwurf)*"
+   "6 · Ambulante Pflege"
   ],
   "zeile": 232,
   "art": "prosa"
@@ -19036,10 +19266,10 @@
   "rolle": "Leiter der Diakoniestation",
   "text": "Altenpfleger aus Neelville, singt beim Waschen leise mit, wenn das Radio läuft, und hat die Station von vier auf fünfzig Leute gebracht.",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "abschnitt": "6 · Ambulante Pflege",
   "kopf": [
    "Themenband Gesundheitsversorgung",
-   "6 · Ambulante Pflege *(Entwurf)*"
+   "6 · Ambulante Pflege"
   ],
   "zeile": 236,
   "art": "prosa"
@@ -19050,10 +19280,10 @@
   "rolle": "Pflegedienstleitung",
   "text": "plant die Touren so, dass jede Familie möglichst immer dieselben Gesichter sieht; hält den Dienstplan auf Papier, weil das Programm „zu wenig Ahnung von Menschen“ habe.",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "abschnitt": "6 · Ambulante Pflege",
   "kopf": [
    "Themenband Gesundheitsversorgung",
-   "6 · Ambulante Pflege *(Entwurf)*"
+   "6 · Ambulante Pflege"
   ],
   "zeile": 238,
   "art": "prosa"
@@ -19064,10 +19294,10 @@
   "rolle": "Pflegefachmann",
   "text": "fährt die Touren nach Neelville und auf die Höfe des Vorlands; kennt jeden Hofhund mit Namen und hat für jeden ein Leckerli in der Jackentasche.",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "abschnitt": "6 · Ambulante Pflege",
   "kopf": [
    "Themenband Gesundheitsversorgung",
-   "6 · Ambulante Pflege *(Entwurf)*"
+   "6 · Ambulante Pflege"
   ],
   "zeile": 240,
   "art": "prosa"
@@ -19078,10 +19308,10 @@
   "rolle": "Betreuung und Hauswirtschaft",
   "text": "kocht mit den Leuten statt für sie, geht mit ihnen einkaufen und spazieren und organisiert einmal im Monat einen Kaffee im Gemeindehaus der Gärtnerkirche.",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "abschnitt": "6 · Ambulante Pflege",
   "kopf": [
    "Themenband Gesundheitsversorgung",
-   "6 · Ambulante Pflege *(Entwurf)*"
+   "6 · Ambulante Pflege"
   ],
   "zeile": 242,
   "art": "prosa"
@@ -19092,10 +19322,10 @@
   "rolle": "Inhaber",
   "text": "gelernter Krankenpfleger, hat den Dienst vor fünfzehn Jahren mit zwei Autos gegründet; macht die Dienstpläne nachts am Küchentisch und nimmt Touren nach Candlewick am liebsten selbst.",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "abschnitt": "6 · Ambulante Pflege",
   "kopf": [
    "Themenband Gesundheitsversorgung",
-   "6 · Ambulante Pflege *(Entwurf)*"
+   "6 · Ambulante Pflege"
   ],
   "zeile": 246,
   "art": "prosa"
@@ -19106,10 +19336,10 @@
   "rolle": "Pflegedienstleitung",
   "text": "kam aus der Intensivpflege des Krankenhauses und versorgt Beatmete und Schwerkranke zu Hause; hat durchgesetzt, dass jeder im Dienst einen festen freien Tag in der Woche hat.",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "abschnitt": "6 · Ambulante Pflege",
   "kopf": [
    "Themenband Gesundheitsversorgung",
-   "6 · Ambulante Pflege *(Entwurf)*"
+   "6 · Ambulante Pflege"
   ],
   "zeile": 248,
   "art": "prosa"
@@ -19118,12 +19348,12 @@
   "name": "Émile Bergeron",
   "alter": 25,
   "rolle": "Pflegefachmann",
-  "text": "aus Candlewick, fährt die Pass-Tour im T-Roc und ist im Winter manchmal der Einzige, der durchkommt; spielt in der Freizeit Eishockey in der zweiten Mannschaft der Ospreys.",
+  "text": "aus Candlewick, fährt die Pass-Tour im T-Roc und ist im Winter manchmal der Einzige, der durchkommt; spielt im Winter abends Eishockey auf dem Miner's Lake.",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "abschnitt": "6 · Ambulante Pflege",
   "kopf": [
    "Themenband Gesundheitsversorgung",
-   "6 · Ambulante Pflege *(Entwurf)*"
+   "6 · Ambulante Pflege"
   ],
   "zeile": 250,
   "art": "prosa"
@@ -19134,10 +19364,10 @@
   "rolle": "Pflegehelfer",
   "text": "war dreißig Jahre Maschinist an der Seilbahn und hat mit 55 umgeschult, weil er „Menschen statt Seile“ wollte; repariert nebenbei jeden Rollator, der wackelt.",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "abschnitt": "6 · Ambulante Pflege",
   "kopf": [
    "Themenband Gesundheitsversorgung",
-   "6 · Ambulante Pflege *(Entwurf)*"
+   "6 · Ambulante Pflege"
   ],
   "zeile": 252,
   "art": "prosa"
@@ -19148,10 +19378,10 @@
   "rolle": "Leiterin Ambulante Pflege und Hausnotruf",
   "text": "Notfallsanitäterin, die nach zehn Jahren auf dem RTW in die Pflege wechselte; hat den Hausnotruf so eingerichtet, dass nachts dieselbe Leitstelle abnimmt wie für den Rettungsdienst.",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "abschnitt": "6 · Ambulante Pflege",
   "kopf": [
    "Themenband Gesundheitsversorgung",
-   "6 · Ambulante Pflege *(Entwurf)*"
+   "6 · Ambulante Pflege"
   ],
   "zeile": 256,
   "art": "prosa"
@@ -19162,10 +19392,10 @@
   "rolle": "Pflegedienstleitung",
   "text": "Pflegefachmann aus Glenhaven, plant die Touren in Glenhaven und am Ring und fährt bei Rennen Sanitätsdienst.",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "abschnitt": "6 · Ambulante Pflege",
   "kopf": [
    "Themenband Gesundheitsversorgung",
-   "6 · Ambulante Pflege *(Entwurf)*"
+   "6 · Ambulante Pflege"
   ],
   "zeile": 258,
   "art": "prosa"
@@ -19176,10 +19406,10 @@
   "rolle": "Hausnotruf",
   "text": "baut die Geräte ein, erklärt sie so oft, bis jeder sie versteht, und ruft alle Neuen in der ersten Woche jeden Abend einmal an.",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "abschnitt": "6 · Ambulante Pflege",
   "kopf": [
    "Themenband Gesundheitsversorgung",
-   "6 · Ambulante Pflege *(Entwurf)*"
+   "6 · Ambulante Pflege"
   ],
   "zeile": 260,
   "art": "prosa"
@@ -19190,10 +19420,10 @@
   "rolle": "Pflegefachmann, Bereitschaft Hausnotruf",
   "text": "fährt nachts hinaus, wenn jemand den Knopf drückt und keinen Notarzt braucht, sondern Hilfe aus dem Sessel ins Bett.",
   "band": "Themenband_Gesundheitsversorgung",
-  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "abschnitt": "6 · Ambulante Pflege",
   "kopf": [
    "Themenband Gesundheitsversorgung",
-   "6 · Ambulante Pflege *(Entwurf)*"
+   "6 · Ambulante Pflege"
   ],
   "zeile": 262,
   "art": "prosa"
@@ -19251,7 +19481,7 @@
    "Themenband Kirchen und Glaube *(Entwurf)*",
    "2 · Das Bistum und die Kathedrale"
   ],
-  "zeile": 46,
+  "zeile": 47,
   "art": "prosa"
  },
  {
@@ -19265,7 +19495,7 @@
    "Themenband Kirchen und Glaube *(Entwurf)*",
    "2 · Das Bistum und die Kathedrale"
   ],
-  "zeile": 48,
+  "zeile": 49,
   "art": "prosa"
  },
  {
@@ -19279,7 +19509,7 @@
    "Themenband Kirchen und Glaube *(Entwurf)*",
    "2 · Das Bistum und die Kathedrale"
   ],
-  "zeile": 50,
+  "zeile": 51,
   "art": "prosa"
  },
  {
@@ -19294,7 +19524,7 @@
    "4 · Die katholischen Pfarreien",
    "Die Kirche der Unterstadt"
   ],
-  "zeile": 82,
+  "zeile": 83,
   "art": "prosa"
  },
  {
@@ -19309,7 +19539,7 @@
    "4 · Die katholischen Pfarreien",
    "Die Blockkirche in Glenhaven"
   ],
-  "zeile": 95,
+  "zeile": 96,
   "art": "prosa"
  },
  {
@@ -19324,7 +19554,7 @@
    "5 · Die evangelischen Gemeinden",
    "Die Gärtnerkirche in Gartenfeld"
   ],
-  "zeile": 111,
+  "zeile": 112,
   "art": "prosa"
  },
  {
@@ -19339,7 +19569,7 @@
    "5 · Die evangelischen Gemeinden",
    "Die Gärtnerkirche in Gartenfeld"
   ],
-  "zeile": 113,
+  "zeile": 114,
   "art": "prosa"
  },
  {
@@ -19354,7 +19584,7 @@
    "5 · Die evangelischen Gemeinden",
    "Die Gärtnerkirche in Gartenfeld"
   ],
-  "zeile": 115,
+  "zeile": 116,
   "art": "prosa"
  },
  {
@@ -19369,7 +19599,7 @@
    "5 · Die evangelischen Gemeinden",
    "Die Gärtnerkirche in Gartenfeld"
   ],
-  "zeile": 117,
+  "zeile": 118,
   "art": "prosa"
  },
  {
@@ -19384,7 +19614,7 @@
    "5 · Die evangelischen Gemeinden",
    "Die Feldkirche in Kirchacker"
   ],
-  "zeile": 129,
+  "zeile": 130,
   "art": "prosa"
  },
  {
@@ -19399,7 +19629,7 @@
    "5 · Die evangelischen Gemeinden",
    "Die Feldkirche in Kirchacker"
   ],
-  "zeile": 131,
+  "zeile": 132,
   "art": "prosa"
  },
  {
@@ -19414,7 +19644,7 @@
    "5 · Die evangelischen Gemeinden",
    "Die Feldkirche in Kirchacker"
   ],
-  "zeile": 133,
+  "zeile": 134,
   "art": "prosa"
  },
  {
@@ -19429,7 +19659,7 @@
    "5 · Die evangelischen Gemeinden",
    "Die Feldkirche in Kirchacker"
   ],
-  "zeile": 135,
+  "zeile": 136,
   "art": "prosa"
  },
  {
@@ -19444,7 +19674,7 @@
    "5 · Die evangelischen Gemeinden",
    "Die Kirche am Anger in Neelville"
   ],
-  "zeile": 147,
+  "zeile": 148,
   "art": "prosa"
  },
  {
@@ -19459,7 +19689,7 @@
    "5 · Die evangelischen Gemeinden",
    "Die Kirche am Anger in Neelville"
   ],
-  "zeile": 149,
+  "zeile": 150,
   "art": "prosa"
  },
  {
@@ -19474,7 +19704,7 @@
    "5 · Die evangelischen Gemeinden",
    "Die Kirche am Anger in Neelville"
   ],
-  "zeile": 151,
+  "zeile": 152,
   "art": "prosa"
  },
  {
@@ -19489,7 +19719,7 @@
    "5 · Die evangelischen Gemeinden",
    "Die Kirche am Anger in Neelville"
   ],
-  "zeile": 153,
+  "zeile": 154,
   "art": "prosa"
  },
  {
@@ -19504,7 +19734,7 @@
    "5 · Die evangelischen Gemeinden",
    "Die Holzkirche in Candlewick"
   ],
-  "zeile": 165,
+  "zeile": 166,
   "art": "prosa"
  },
  {
@@ -19519,7 +19749,7 @@
    "5 · Die evangelischen Gemeinden",
    "Die Holzkirche in Candlewick"
   ],
-  "zeile": 167,
+  "zeile": 168,
   "art": "prosa"
  },
  {
@@ -19534,7 +19764,7 @@
    "5 · Die evangelischen Gemeinden",
    "Die Holzkirche in Candlewick"
   ],
-  "zeile": 169,
+  "zeile": 170,
   "art": "prosa"
  },
  {
@@ -19549,7 +19779,7 @@
    "5 · Die evangelischen Gemeinden",
    "Die Holzkirche in Candlewick"
   ],
-  "zeile": 171,
+  "zeile": 172,
   "art": "prosa"
  },
  {
@@ -19563,7 +19793,7 @@
    "Themenband Kirchen und Glaube *(Entwurf)*",
    "6 · Die Freie evangelische Gemeinde"
   ],
-  "zeile": 188,
+  "zeile": 189,
   "art": "prosa"
  },
  {
@@ -19577,7 +19807,7 @@
    "Themenband Kirchen und Glaube *(Entwurf)*",
    "6 · Die Freie evangelische Gemeinde"
   ],
-  "zeile": 190,
+  "zeile": 191,
   "art": "prosa"
  },
  {
@@ -19591,7 +19821,7 @@
    "Themenband Kirchen und Glaube *(Entwurf)*",
    "6 · Die Freie evangelische Gemeinde"
   ],
-  "zeile": 192,
+  "zeile": 193,
   "art": "prosa"
  },
  {
@@ -19605,7 +19835,7 @@
    "Themenband Kirchen und Glaube *(Entwurf)*",
    "6 · Die Freie evangelische Gemeinde"
   ],
-  "zeile": 194,
+  "zeile": 195,
   "art": "prosa"
  },
  {
@@ -19619,7 +19849,7 @@
    "Themenband Kirchen und Glaube *(Entwurf)*",
    "8 · Seelsorge"
   ],
-  "zeile": 222,
+  "zeile": 223,
   "art": "prosa"
  },
  {
@@ -19633,7 +19863,7 @@
    "Themenband Kirchen und Glaube *(Entwurf)*",
    "8 · Seelsorge"
   ],
-  "zeile": 224,
+  "zeile": 225,
   "art": "prosa"
  },
  {
@@ -19648,7 +19878,7 @@
    "9 · Kirchenmusik und Kirchenjahr",
    "Kirchenmusik"
   ],
-  "zeile": 243,
+  "zeile": 244,
   "art": "prosa"
  },
  {
@@ -19663,7 +19893,7 @@
    "9 · Kirchenmusik und Kirchenjahr",
    "Kirchenmusik"
   ],
-  "zeile": 245,
+  "zeile": 246,
   "art": "prosa"
  },
  {
@@ -19678,7 +19908,7 @@
    "9 · Kirchenmusik und Kirchenjahr",
    "Kirchenmusik"
   ],
-  "zeile": 247,
+  "zeile": 248,
   "art": "prosa"
  },
  {

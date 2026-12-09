@@ -64,6 +64,8 @@ das Nordtor der Stadtmauer, Tor zur Unterstadt
 - [[Themenband_Gesundheitsversorgung]]
   - [[Themenband_Gesundheitsversorgung#6 · Ambulante Pflege]]
   - [[Themenband_Gesundheitsversorgung#12 · Was quer liegt]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
 - [[Themenband_Kultur_und_Medien]]
   - [[Themenband_Kultur_und_Medien#2 · Museen]]
   - [[Themenband_Kultur_und_Medien#9 · Die Tageszeitung]]

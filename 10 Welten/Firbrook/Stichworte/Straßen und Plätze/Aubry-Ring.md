@@ -32,7 +32,7 @@ durch Kanal- und Bahnhofsviertel über die vorhandenen Straßen, über die Ringb
 - Kirchacker: Name nach: bleibt
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Fischerwiek]] · [[Klosterbrunn]] · [[Unterstadt]] · [[Kirchacker]] · [[Feuerwache (Kirchacker)]] · [[Wache Nordwest (Klosterbrunn)]] · [[Ategnatastraße]] · [[Senovirastraße]] · [[Isabeaustraße]] · [[Weihnachtsbahn]] · [[Yannick Arsenault]]
+- [[Gartenfeld]] · [[Fischerwiek]] · [[Klosterbrunn]] · [[Unterstadt]] · [[Kirchacker]] · [[Feuerwache (Kirchacker)]] · [[Wache Nordwest (Klosterbrunn)]] · [[Ategnatastraße]] · [[Senovirastraße]] · [[Isabeaustraße]] · [[Weihnachtsbahn]]
 
 ## Fundstellen
 - [[Viertelband_Gartenfeld]]
@@ -92,6 +92,7 @@ durch Kanal- und Bahnhofsviertel über die vorhandenen Straßen, über die Ringb
   - … und 6 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
+  - [[Buch_der_Menschen_Firbrook#Ambulante Pflege]]
   - [[Buch_der_Menschen_Firbrook#Kirchacker]]
   - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]
   - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]

@@ -35,6 +35,7 @@ vom Westtor an den Scheitel des Platzbogens, über die Salzbrücke
   - [[Viertelband_Altstadt#Zur Fischerwiek: Schule und Einkauf]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
+  - [[Buch_der_Menschen_Firbrook#Ambulante Pflege]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Stammtisch der Ehemaligen]]
 - [[Gebaeudefuehrer]]

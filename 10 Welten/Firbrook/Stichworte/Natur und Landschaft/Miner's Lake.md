@@ -67,6 +67,8 @@ Karsee, ca. 7,3 ha · Osten, mit Candlewick am Nordufer
   - [[Stadtbuch#Wasser]]
   - [[Stadtbuch#Die Ortsgemeinden]]
   - [[Stadtbuch#Zu Candlewick: klein und geliebt]]
+- [[Themenband_Gesundheitsversorgung]]
+  - [[Themenband_Gesundheitsversorgung#6 · Ambulante Pflege]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#2 · Wasser]]
   - [[Themenband_Infrastruktur#5 · Abwasser]]

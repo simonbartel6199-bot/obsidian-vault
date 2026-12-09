@@ -645,6 +645,36 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 ---
 
+## Ambulante Pflege
+
+*die vier Pflegedienste des Tals (Themenband Gesundheitsversorgung, Kapitel 6); die Leitung der Diakoniestation, ein Pfleger der Malteser und ein Pfleger von Arsenault wohnen in den Dörfern (Buch der Menschen der Dörfer)*
+
+**Morag Gallagher (58), Leiterin der Sozialstation St. Nikolaus** — Krankenschwester, fährt selbst noch die Frühtour durch die Unterstadt, wo sie wohnt, und kennt jede Haustür, die klemmt.
+
+**Hélène Paquette (55), stellvertretende Leitung der Sozialstation, Wundexpertin** — wohnt in der Neustadt über einem Laden in der Salzstraße; wird gerufen, wenn eine Wunde nicht heilen will.
+
+**Cato Arnaud (30), Altenpfleger der Sozialstation** — wohnt in der Neustadt, fährt das Lastenrad durch die Gassen und spielt abends Akkordeon.
+
+**Caoimhe Abraham (26), Pflegefachfrau der Sozialstation** — wohnt in einer WG im Bahnhofsviertel von Gartenfeld und schreibt die Geschichten ihrer Leute in ein Heft.
+
+**Gwenola Joly (56), Pflegedienstleitung der Diakoniestation** — wohnt in Gartenfeld, plant die Touren auf Papier, damit jede Familie dieselben Gesichter sieht.
+
+**Kamau Guillot (48), Pflegefachmann der Diakoniestation** — wohnt in Kirchacker, fährt nach Neelville und auf die Höfe und kennt jeden Hofhund beim Namen.
+
+**Maja Donnelly (35), Betreuung und Hauswirtschaft der Diakoniestation** — wohnt in Gartenfeld, kocht mit den Leuten statt für sie und lädt einmal im Monat zum Kaffee ins Gemeindehaus der Gärtnerkirche.
+
+**Yannick Arsenault (45), Inhaber des Pflegedienstes Arsenault** — wohnt in Kirchacker über dem Büro am Aubry-Ring und macht die Dienstpläne nachts am Küchentisch.
+
+**Aoife Kearney (38), Pflegedienstleitung bei Arsenault** — wohnt in Klosterbrunn nahe dem Krankenhaus, aus dessen Intensivstation sie kam; versorgt Beatmete zu Hause.
+
+**Anwyll Bonnel (60), Pflegehelfer bei Arsenault** — wohnt in der Unterstadt, war dreißig Jahre Maschinist an der Seilbahn und repariert nebenbei jeden Rollator, der wackelt.
+
+**Gaëlle Tremblay (39), Leiterin Ambulante Pflege und Hausnotruf der Malteser** — wohnt in der Fischerwiek, war zehn Jahre Notfallsanitäterin auf dem RTW.
+
+**Maëlle Dorn (46), Hausnotruf der Malteser** — wohnt in Kirchacker, baut die Geräte ein und ruft alle Neuen in der ersten Woche jeden Abend an.
+
+**Rémi Thériault (37), Pflegefachmann der Malteser, Bereitschaft Hausnotruf** — wohnt in Gartenfeld und fährt nachts hinaus, wenn jemand Hilfe aus dem Sessel ins Bett braucht.
+
 ## Außengebiete
 
 ### Gewerbegebiet an der Isabeaustraße und Tankstellen

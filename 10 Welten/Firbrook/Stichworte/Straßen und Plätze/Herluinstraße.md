@@ -20,7 +20,7 @@ die Südachse vom Südtor bis an den Bahnhofsplatz, die Prachtstraße des Vierte
 - Name nach: Komtur Herluin, der 1253 nach der Schlacht auf den Totenmatten zwischen die Heere ritt und den Frieden aushandelte; auf diesem Weg zogen die Heere nach Süden
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Herluin]] · [[Benoît Lévesque]] · [[Leanne Goulet]]
+- [[Gartenfeld]] · [[Herluin]] · [[Leanne Goulet]]
 
 ## Fundstellen
 - [[Viertelband_Gartenfeld]]
@@ -62,6 +62,8 @@ die Südachse vom Südtor bis an den Bahnhofsplatz, die Prachtstraße des Vierte
   - [[Themenband_Infrastruktur#6 · Straßen, Brücken und Pässe]]
   - [[Themenband_Infrastruktur#7 · Güterverkehr]]
   - [[Themenband_Infrastruktur#8 · Telefon, Internet und Post]]
+- [[Themenband_Kirchen_und_Glaube]]
+  - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#8 · Vom Auftrieb bis zum Abtrieb]]
 - [[Themenband_Nahverkehr]]

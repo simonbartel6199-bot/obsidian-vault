@@ -40,6 +40,8 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 
 Ó Donnchadha bestellt für Arsenault, was ihm in der Küche fehlt; Dawe bedient bei ihm. Landry, Doucet und Mercer schicken sich an vollen Wochenenden die Gäste gegenseitig. Lahner braut hinter Doucets Lodge das Bier, das alle drei Lodges und Arsenault ausschenken. Cloutier schließt die Kirche auf, deren Glocke Parsons seit achtzig Jahren hört. Hiscock wartet morgens an der Haltestelle unter Parsons’ Veranda, und sie winkt.
 
+**Lucien Gagnon (42), Pflegedienstleitung der Malteser** — plant die Touren der ambulanten Pflege in Glenhaven und am Ring und fährt bei Rennen Sanitätsdienst (Themenband Gesundheitsversorgung, Kapitel 6).
+
 ### Hintergassen
 
 *Wohnhäuser in Gärten zwischen Fichten und Zitterpappeln, Schuppen dahinter, Kita und Spielplatz*
@@ -168,6 +170,8 @@ Vidal kauft den Käse bei den Eks, Fournier bedient bei ihr. Janisch spielt in d
 
 Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen schmiedet die Gitter davor, Johannsen baut die Bänke am Anger bei Leif Ohrt. Martens hilft bei den Eks, Le Floch verkauft dort ihren Honig. Leroux plante die Ladesäulen bei Ben Zin. Lefebvre strickt die Socken, die Tjorben Wiese zur Übung trägt.
 
+**Benoît Lévesque (54), Leiter der Diakoniestation im Tal** — Altenpfleger aus Neelville, singt beim Waschen leise mit, wenn das Radio läuft, und hat die Station von vier auf fünfzig Leute gebracht (Themenband Gesundheitsversorgung, Kapitel 6).
+
 ### Höfe
 
 *fünf Bauernhöfe am Ortsrand mit Wohnhaus, Scheune mit Hocheinfahrt und Stall um einen Hof mit Brunnentrog; die Tankstelle an der Bundesstraße*
@@ -274,6 +278,8 @@ Hynes nimmt die Bestellungen an, Hogan trägt sie den Hang hinauf, Stollen backt
 #### Leise Verbindungen
 
 Cameron hält den Schlüssel der Kirche, in der Lloyd spielt; Coates hackt ihr das Holz. Zufall und Ross arbeiten beide im Bergwald. Menzies hält die Lichter am Bergwerk an. Weir und Rees fahren zusammen im Passbus, Kearney sitzt morgens schon darin. Jenkins fragt die Alten aus, Coates und Cameron zuerst.
+
+**Émile Bergeron (25), Pflegefachmann beim Pflegedienst Arsenault** — fährt die Pass-Tour und ist im Winter manchmal der Einzige, der durchkommt; spielt abends Eishockey auf dem Miner's Lake (Themenband Gesundheitsversorgung, Kapitel 6).
 
 ### Bergwerk
 
