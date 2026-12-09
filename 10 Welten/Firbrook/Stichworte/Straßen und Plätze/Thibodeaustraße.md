@@ -27,6 +27,7 @@ die Querstraße vom Bahnhofsplatz an der Ostseite zur Herluinstraße
   - [[Viertelband_Gartenfeld#Die Straßen]]
   - [[Viertelband_Gartenfeld#6 · Verkehr im Viertel]]
   - [[Viertelband_Gartenfeld#Herluinstraße und Bahnhofsviertel]]
+  - [[Viertelband_Gartenfeld#Hotels und Pensionen]]
   - [[Viertelband_Gartenfeld#Adressen]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]

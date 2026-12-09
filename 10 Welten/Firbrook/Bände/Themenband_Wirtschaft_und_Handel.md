@@ -86,7 +86,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 - **Zimmerei Moreau**, Am Güterbahnhof 22: Scott Moreau (45), Fachwerk und Dachstühle, auf ein Jahr ausgebucht.
 - **Radwerkstatt Jenkins**, Lagerhausstraße 4: Hagen Jenkins (29) baut die Lastenräder der Läden und gibt jedem einen Namen.
 
-**Gastgewerbe.** Das **Grand Hôtel de la Gare** mit rund 120 Zimmern, Café und Bar im Eckturm (ST-63), das **Hotel Lindenhof** und das **Hotel Portal** mit je rund 60 Zimmern, rund zehn Pensionen (Namen mit den Gassennamen), **The Crooked Lantern** mit Celia Woodward (35) als Vereinsheim des Fußballvereins, das **Café an der Gracht** und die **Kneipe Zum Kran** an den Kais. Gäste und Betten stehen im Themenband Sehenswürdigkeiten und Tourismus.
+**Gastgewerbe.** Das **Grand Hôtel de la Gare** mit rund 120 Zimmern, Café und Bar im Eckturm (ST-63), das **Hotel Lindenhof** und das **Hotel Portal** mit je rund 60 Zimmern, rund zehn Pensionen (Namen im Viertelband Gartenfeld), **The Crooked Lantern** mit Celia Woodward (35) als Vereinsheim des Fußballvereins, das **Café an der Gracht** und die **Kneipe Zum Kran** an den Kais. Gäste und Betten stehen im Themenband Sehenswürdigkeiten und Tourismus.
 
 **Wann offen, wann voll.** Das Viertel läuft im Takt des Bahnhofs: Zur vollen Stunde, wenn der RE kommt und geht, füllen sich Bahnhofsplatz und Herluinstraße. Im Gewerbe an der Bahn beginnt der Tag um sechs, wenn die Güterwagen entladen werden. Der Markt Lemieux hat von 7 bis 20 Uhr offen, der Frischemarkt auch sonntags vormittags. Im Herbst arbeitet Halvorsen in zwei Schichten, damit die Figuren vor dem Advent in alle Welt gehen.
 

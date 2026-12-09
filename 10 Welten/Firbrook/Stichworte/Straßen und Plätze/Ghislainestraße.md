@@ -23,3 +23,4 @@ tags: [firbrook, stichwort, straße, entwurf]
 ## Fundstellen
 - [[Viertelband_Gartenfeld]]
   - [[Viertelband_Gartenfeld#Die Straßen]]
+  - [[Viertelband_Gartenfeld#Hotels und Pensionen]]
