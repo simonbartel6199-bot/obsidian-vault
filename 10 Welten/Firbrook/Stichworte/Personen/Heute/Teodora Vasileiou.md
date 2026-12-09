@@ -20,10 +20,10 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - mittelgroß, rundes Gesicht, dunkle Locken mit Haarreif; Ergotherapeutin mit Praxis in Gartenfeld, Mutter eines Sohnes in der Kinderfeuerwehr; kam eigentlich nur zum Abholen und hat nach drei Wochen die Bastelkiste übernommen
 - Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie
-- drei: am Bahnhofsplatz 1, am Proinsiasplatz 3, an der Herluinstraße 116
+- drei: an der De-la-Haye-Straße 13, am Proinsiasplatz 3, an der Herluinstraße 116
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Gartenfeld]] · [[Herluinstraße]] · [[Proinsiasplatz]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Gartenfeld]] · [[Herluinstraße]] · [[De-la-Haye-Straße]] · [[Proinsiasplatz]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#Kinderfeuerwehr]]

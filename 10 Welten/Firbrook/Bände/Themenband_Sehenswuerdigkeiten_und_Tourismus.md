@@ -12,7 +12,7 @@
 
 | Feld | Angabe |
 |---|---|
-| **Gästebetten** | rund **5.000**: rund 1.535 in Hotels, rund 305 in Pensionen, Lodges und Gasthauszimmern, rund 112 in Gästehaus, Jugendherberge und Burg, rund 120 in den Berggasthäusern, rund 2.930 in Ferienwohnungen und Privatzimmern; dazu rund 600 Stellplätze auf dem Campingplatz am Ring |
+| **Gästebetten** | rund **5.000**: rund 1.535 in Hotels, rund 305 in Pensionen, Lodges und Gasthauszimmern, rund 112 in Gästehaus, Jugendherberge und Burg, rund 120 in den Berggasthäusern, rund 2.930 in Ferienwohnungen und Privatzimmern; dazu rund 1.200 Stellplätze auf dem Campingplatz am Ring |
 | **Übernachtungen** | rund **1 Mio.** im Jahr, rund 290.000 Gäste, im Schnitt 3,5 Nächte |
 | **Tagesgäste** | rund **1,5 Mio.** im Jahr, gut die Hälfte davon im Advent |
 | **Spitzen** | Advent (alles ausgebucht), Winter bis Ostern, Rennwochenenden, Sommer |
@@ -50,7 +50,7 @@ Die Stadt trägt den Tourismus selbst. Amt 80 wirbt, plant und hält die Verbind
 
 **Der Wasserturm.** Im neugotischen Turm von 1868 an der Metzgergasse zeigt eine Ausstellung im Behältergeschoss die Wasserversorgung des Tals; darüber liegt die Aussichtsplattform im Zinnenkranz, und in der Wärterwohnung sind Stube und Küche der MacGillebrides eingerichtet.
 
-**Fürstin Rhiannon.** Die erste große Frau der Stadt begegnet den Gästen überall: im Standbild um 1465 auf dem **Rhiannonplatz** mit dem dunkelrot gefassten Haar unter der Krone mit Lilien (ST-57), im **Rhiannonring** um die Altstadt, in ihren Bildnissen von 1428 und um 1720 in der Burg (Kapitel 3) und in ihrem Grabmal im Langhaus der Kathedrale (Kapitel 4). Die Stadtführung endet an ihrem Standbild.
+**Fürstin Rhiannon.** Die erste große Frau der Stadt begegnet den Gästen überall: im Standbild um 1465 auf dem **Rhiannonplatz** mit dem dunkelrot gefassten Haar unter der Krone mit Lilien (ST-57), im **Rhiannonring** um die Altstadt, in ihren Bildnissen von 1428 und 1712 in der Burg (Kapitel 3) und in ihrem Grabmal im Langhaus der Kathedrale (Kapitel 4). Die Stadtführung endet an ihrem Standbild.
 
 **Wann voll.** Im Advent sind Hauptplatz und Hauptstraßen am Nachmittag so dicht, dass die Stadtführungen in die Gassen ausweichen. Im Sommer ist die Altstadt morgens leer und abends voll, wenn die Tagesgäste fort sind und die Übernachtungsgäste herauskommen. Am stillsten ist sie im Januar.
 
@@ -100,7 +100,7 @@ Zur vollen Stunde spielt das Glockenspiel, im Advent jeden Abend; im Sommer gibt
 
 Das Kloster liegt am Kanal in Klosterbrunn; man kommt mit der Straßenbahn oder zu Fuß über die Brücke aus der Wiek. Am Empfang im Torhaus erfährt man, was gerade offen ist, und schließt sich einer Führung an; durch die Torfahrt geht es in den Vorhof zur Kirche und zum Café.
 
-Kreuzgang und Gärten sieht man nur mit Führung, weil die Mönche dort leben. Viele kommen wegen des Biers: samstags zur Führung durchs Brauhaus, am Morgen nach der Christnacht zum ersten Quellbock, wenn die Schlange bis auf die Islastraße reicht. Mittags gibt es in der Klosterstube Suppe und Brot für alle, und wer ein paar Tage Stille sucht, wohnt im Gästehaus mit seinen 44 Einzelzimmern.
+Süd- und Westgang des Kreuzgangs und die Gärten auf dem Rundweg sind tagsüber frei, den übrigen Kreuzgang sieht man nur mit Führung, weil die Mönche dort leben. Viele kommen wegen des Biers: samstags zur Führung durchs Brauhaus, am Morgen nach der Christnacht zum ersten Quellbock, wenn die Schlange bis auf die Islastraße reicht. Mittags gibt es in der Klosterstube Suppe und Brot für alle, und wer ein paar Tage Stille sucht, wohnt im Gästehaus mit seinen 44 Einzelzimmern.
 
 ---
 
@@ -111,7 +111,7 @@ Kreuzgang und Gärten sieht man nur mit Führung, weil die Mönche dort leben. V
 | **Was man sieht** | Kurpark mit Allee, Teich und Pavillon; Badehaus von 1834, Trinkhalle mit Wandelhalle und Kurhaus aus der Belle Époque; das Brunnenhaus über der Quelle; gegenüber das Kurhotel |
 | **Angebot** | Trinkkuren und Bäder mit dem Wasser der heiligen Quelle, Konzerte im Kurhaus, sonntags das Kurorchester im Pavillon |
 | **Eintritt** | Park und Wandelhalle frei; ein Glas aus der Quelle in der Trinkhalle frei mit Gästekarte; Bad ab **12 €** |
-| **Kurgäste** | rund **25.000** im Jahr, die meisten zwei bis drei Wochen; rund **150.000** Übernachtungen |
+| **Kurgäste** | rund **25.000** im Jahr, die meisten eine Woche; rund **150.000** Übernachtungen |
 | **Träger** | die Stadt, Kurdirektion unter Mirren Hargreaves (Themenband Gesundheitsversorgung, Kapitel 8); das Kurhotel unter Amber Prescott |
 
 Seit 1834 kommen die Gäste wegen des Wassers. Der Kurpark vor dem Westrand von Klosterbrunn ist der ruhigste Ort der Stadt. Morgens gehen die Kurgäste durch die Wandelhalle und trinken ihr Glas am Brunnenpavillon, mittags sitzen sie auf der Terrasse des Kurhotels. Im Sommer fährt Roy Crabtree mit dem Pferdeomnibus vom Nordtor zum Park. Sonntags spielt die Kurkapelle, und am Teich füttern die Kinder die Enten.
@@ -136,7 +136,7 @@ Im Advent kommt der Park zu einem zweiten Leben. Dann fährt der Omnibus mit Dec
 
 **Im Sommer.** Dann gehört das Gebirge den Wanderern. Man wandert zu den Almhütten, wo es Käse und Buttermilch gibt, zur Karseehütte am Bergsee und zu den Teehäusern am Edelweißsee und an der Stillen Halde. Mit dem Passbus geht es auf die Pässe zum Pilgerhaus und zum Berggasthaus Salzpass. Wer Glück hat, sieht einen Bartgeier über dem Grat.
 
-**Der schwarze Reiter.** Am Salzpass liegt die Ruine des Schwarzen Turms, den die Ordensritter 1261 nach der Belagerung schleiften. Im Tal erzählt man, dass in Winternächten, wenn der Pass zu ist, ein Reiter in schwarzer Rüstung und rotem Mantel über die Passhöhe reitet und vor dem Pilgerhaus anhält, als suche er die fünf Pilger, die er erschlug. Wer ihn sieht, geht nicht weiter, sondern kehrt um, und so heißt es im Tal bis heute: „Wenn der Reiter umgeht, bleib unten.“ Die Wirtsleute im Berggasthaus Salzpass erzählen die Sage gern und zeigen den Gästen den Weg zur Ruine. Den Schild des Drogo sieht man in der Harnischkammer der Burg (Kapitel 3). *(Die Sage wird später ausgebaut.)*
+**Der schwarze Reiter.** Am Salzpass liegt die Ruine des Schwarzen Turms, den die Ordensritter 1261 nach der Belagerung schleiften. Im Tal erzählt man, dass in Winternächten, wenn der Pass zu ist, ein Reiter in schwarzer Rüstung und rotem Mantel über die Passhöhe reitet und vor dem Berggasthaus Salzpass anhält, als suche er die fünf Pilger, die er erschlug. Wer ihn sieht, geht nicht weiter, sondern kehrt um, und so heißt es im Tal bis heute: „Wenn der Reiter umgeht, bleib unten.“ Die Wirtsleute im Berggasthaus Salzpass erzählen die Sage gern und zeigen den Gästen den Weg zur Ruine. Den Schild des Drogo sieht man in der Harnischkammer der Burg (Kapitel 3). *(Die Sage wird später ausgebaut.)*
 
 ---
 
@@ -222,7 +222,7 @@ Die meisten Betten stehen nicht in Hotels, sondern in Wohnungen und Zimmern der 
 
 Unter dem Säumer in der Giebelnische beginnen die meisten Besuche. Hinter der Laube liegen Prospekte, Wanderkarten und die Gästekarten, und im Advent steht die Schlange bis auf den Platz. Wer kein Zimmer mehr gefunden hat, kommt hierher, und Philippa Stewart hat meistens doch noch eines.
 
-**Renaud Konstantinou (51), Leiter der Tourist-Information** — Sohn eines Konditors aus der Altstadt; fing mit 16 als Laufbursche in der Kurverwaltung an und hat das Haus der Säumer seitdem nicht mehr verlassen. Sammelt alte Kurprospekte.
+**Renaud Konstantinou (51), Leiter der Tourist-Information** — Buch der Menschen Firbrooks, Neustadt.
 
 ---
 

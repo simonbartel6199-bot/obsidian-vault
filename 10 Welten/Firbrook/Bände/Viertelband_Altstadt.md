@@ -343,7 +343,7 @@ Etwa jedes fünfte Haus hat einen Betrieb: Werkstätten, kleine Läden, Cafés. 
 - **Glasbläserei Faber** in der Isobelgasse; **Kaspar Faber**, 39, bläst Christbaumkugeln vor dem Ofen, wie schon sein Vater und sein Großvater; nachmittags zu, wenn er bläst.
 - **Kneipe Zum Säumer** am Litumaraplatz, klein und dunkel, Holztäfelung; **Cian Keane**, 41. Erst ab 17 Uhr, die Stammgäste aus den Gassen sitzen schon um sechs.
 - **Goldschmiede Beaton** in der Zunftgasse; **Katell Beaton**, 54, arbeitet mit Bergkristall aus dem Tal und fertigt zu jeder Taufe in der Kathedrale einen Anhänger.
-- **Uhrmacher Wynn** in der Köhlergasse; **Geoffrey Wynn**, 65, wartet die Uhr am Rathaus und die Turmuhren der Stadt.
+- **Uhrmacher Wynn** in der Köhlergasse; **Geoffrey Wynn**, 65, wartet und repariert das Uhrwerk am Rathaus, das Ralph Cartwright aufzieht, und die Turmuhren der Stadt.
 - **Schneiderei Perrin** in der Pilgerstraße; **Neasa Perrin**, 38, näht Trachten und Festkleidung; vor dem Advent Wochen im Voraus ausgebucht.
 - **Schuhmacherei MacPhee** in der Untertorstraße; **Mats MacPhee**, 47, besohlt Bergschuhe und näht Stiefel nach Maß.
 - **Töpferei Laflamme** in der Isobelgasse; **Leah Laflamme**, 43, dreht Geschirr in den Farben des Tals.
@@ -554,7 +554,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Wochenmarkt | Johanne Boudreau (60), Stand Alte Kartoffelsorten |
 | Wochenmarkt | Antke Lindberg (49), Stand Tannenhonig, Bienenwachskerzen, im Advent Christbäume |
 
-**54 Benannte**, je zehn in den fünf Teilgebieten und vier auf dem Wochenmarkt; 27 Frauen und 27 Männer, von 16 bis 85 Jahren (Viertelmedian 47, Gesellschaftsstruktur Kap. 1).
+**57 Benannte** in den fünf Teilgebieten und auf dem Wochenmarkt; 28 Frauen und 29 Männer, von 16 bis 85 Jahren (Viertelmedian 47, Gesellschaftsstruktur Kap. 1).
 
 ---
 

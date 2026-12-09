@@ -194,7 +194,7 @@ Die Verwaltung hat **14** Dienstwagen und **2** Lastenräder. Alle fahren elektr
 | **Nicolas Garnier** | 45 | 80 Wirtschaft und Tourismus | Netzwerker mit Kontakten zu jedem Hotel im Tal; will den Weihnachtsmarkt größer, die Altstadt will ihn kleiner |
 | **Ross Buchanan** | 52 | 32 Ordnungsamt | früher Polizist, verteilt lieber Ermahnungen als Knöllchen; hat das Verbot der E-Scooter durchgesetzt |
 | **Kirstie Napier** | 57 | 33 Bürgerbüro und 34 Standesamt | hat die halbe Stadt getraut und erinnert sich an jedes Paar |
-| **Marco Ferraro** | 47 | 36 Straßenverkehr, Zulassung und Führerscheine | Autonarr und Mitglied im Automobilclub; muss die Bergrennen genehmigen, die er selbst gern fahren würde |
+| **Marco Ferraro** | 47 | 36 Straßenverkehr, Zulassung und Führerscheine | Autonarr und Mitglied im Automobilclub; muss die Sperrungen für die Rennwochenenden am Ring genehmigen und würde selbst gern mitfahren |
 | **Kofi Lindqvist** | 52 | 37 Brand- und Katastrophenschutz | der „Inspektor“ der Feuerwehr, einziger mit Büro im Rathaus (Personenband Feuerwehr) |
 | **Hélène Dupuis** | 53 | 40 Schule, Kultur und Sport; Kulturhaushalt rund 3 Mio. € (Themenband Kultur und Medien) | kämpft um jede Turnhalle und jede Bühne; sitzt in mehr Vereinen, als sie zählen kann |
 | **Rebekka Stern** | 46 | 50 Sozialamt | ruhig, genau und unbestechlich; kennt die Armut hinter den hübschen Fassaden |
@@ -274,7 +274,7 @@ Die Verwaltung hat **14** Dienstwagen und **2** Lastenräder. Alle fahren elektr
 | **Ratssitzung** | Ratsbüro lädt ein und macht Tagesordnung und Satzungen in der Firbrook Woche bekannt, Ämter schreiben die Vorlagen | Stadtvorstand berät sie vor | Stadtrat; in seinen Grenzen der Ausschuss |
 | **Bauantrag** | Amt 63 prüft, holt Stellungnahmen ein (61 Planung, Denkmalschutz, Feuerwehr über Amt 37) | Bauausschuss bei Abweichungen | Amt 63; bei Denkmälern mit der Denkmalpflege |
 | **Meldung zum Kinderschutz** | Jugendamt, Rufbereitschaft rund um die Uhr | Hausbesuch noch am selben Tag zu zweit; Polizei, wenn nötig | Jugendamt, bei Gefahr sofort |
-| **Feste und Märkte** (Weihnachtsmarkt, Festwiese, Bergrennen) | Amt 32 nimmt den Antrag an, Amt 80 berät die Veranstalter | Amt 36 für Sperrungen, Amt 37 und Feuerwehr für Sicherheit | Amt 32 mit Auflagen |
+| **Feste und Märkte** (Weihnachtsmarkt, Festwiese, Rennwochenenden am Ring) | Amt 32 nimmt den Antrag an, Amt 80 berät die Veranstalter | Amt 36 für Sperrungen, Amt 37 und Feuerwehr für Sicherheit | Amt 32 mit Auflagen |
 | **Wintersperre der Pässe und Lawinengefahr** | Amt 66 mit Bauhof und Stadtwerken | Amt 32 sperrt; bei Wintersperre dreht der Passbus in Candlewick, bei Lawinengefahr stellen die Verkehrsbetriebe ihn ein | Erster Beigeordneter als Vorsitzender der Lawinenkommission; der Bereitschaftsleiter der Bergwacht, Tristram Chisholm, berät mit |
 | **Wahl** | Hauptamt mit Wahlamt, Wahlvorstände aus der ganzen Verwaltung | alle Ämter stellen Helfende | Wahlleiterin ist die Bürgermeisterin |
 | **Gewerbe und Gaststätten** (Anmeldung, Gaststättenerlaubnis, Tische vor dem Lokal) | Amt 32 | Amt 80 berät, Amt 66 bei Sondernutzung der Straße | Amt 32 |

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - kommentiert Breitensport mit dem Ernst eines Pokalfinales und sitzt sonntags mit am Stammtisch, ohne Pult und ohne Karten
 - Abpfiff
 - Sport des Tages
-- kommentiert Breitensport mit dem Ernst eines Pokalfinales und sitzt sonntags mit am Stammtisch, ohne Pult und ohne Karten
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Gewerbe an der Bahn (Gartenfeld)]]

@@ -22,8 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat mit fünfzig an der Volkshochschule bei Marc Cook Gälisch gelernt und spricht einmal die Woche eine Stunde auf Gälisch, die einzige Sendung im Tal in dieser Sprache
 - Abendlicht
 - Musik aus dem Tal: Chöre, Pipe Band, Kurorchester; einmal die Woche eine Stunde auf Gälisch
-- moderiert Abendlicht mit Musik aus dem Tal
-- Hat mit fünfzig an der Volkshochschule bei Marc Cook Gälisch gelernt und spricht einmal die Woche eine Stunde auf Gälisch, die einzige Sendung im Tal in dieser Sprache
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Herluinstraße]] · [[Marc Cook]]

@@ -24,7 +24,7 @@
 
 Firbrook lebt von vielen kleinen Häusern, nicht von einem großen Werk. In der Neustadt hat an Hauptstraßen und Hauptplatz jedes Haus einen Betrieb im Erdgeschoss, in den Gassen etwa jedes fünfte. Meist arbeiten dort zwei bis vier Leute, oft dieselbe Familie in der dritten oder vierten Generation. Die Stadt kennt keinen Schichtwechsel einer Fabrik. Sie hat einen langen Morgen: zuerst die Bäcker um fünf, bis neun der Lieferverkehr aus den Lagerhäusern östlich des Bahnhofs, dann die Läden und Büros.
 
-Die meiste Arbeit hängt an den Gästen. Hotels, Pensionen, Gasthäuser und Cafés beschäftigen mehr Menschen als jede andere Branche, und im Advent und im Winter kommen Saisonkräfte dazu. Was die Gäste kaufen, kommt zu einem guten Teil aus dem Tal selbst: Schmuck aus den Werkstätten der Altstadt und vom Bahnhof, Käse von den Höfen, Fisch aus der Räucherei, Bier aus dem Klosterbrauhaus.
+Rund jeder sechste Arbeitsplatz hängt an den Gästen. Hotels, Pensionen, Gasthäuser und Cafés beschäftigen mehr Menschen als jede andere Branche, und im Advent und im Winter kommen Saisonkräfte dazu. Was die Gäste kaufen, kommt zu einem guten Teil aus dem Tal selbst: Schmuck aus den Werkstätten der Altstadt und vom Bahnhof, Käse von den Höfen, Fisch aus der Räucherei, Bier aus dem Klosterbrauhaus.
 
 Was ein Tal dieser Größe sonst von draußen holt, steht im **Gewerbegebiet an der Isabeaustraße**, im Außengebiet Ost gegenüber den Betriebshöfen, auf rund 6 ha zwischen Isabeaustraße und Grenze zum Außengebiet Süd: Bauunternehmen und Zimmereien, das Sägewerk, die Molkerei der Höfe, Getränke- und Baustoffhandel, Kfz-Werkstätten und Abschleppbetriebe. Kein Bau dort ist höher als die Bäume am Rand, und die Hallen sind mit Holz verschalt.
 
@@ -54,7 +54,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 - **Glasbläserei Faber**, Isobelgasse 38: Kaspar Faber (39), in dritter Generation; nachmittags zu, wenn er bläst.
 - **Schnitzerei Sartorius**, Pilgerstraße 30: Matteo Sartorius (35) schnitzt Krippenfiguren, Sterne und Engel.
 - **Goldschmiede Beaton**, Zunftgasse 22: Katell Beaton (54) arbeitet mit Bergkristall aus dem Tal; zu jeder Taufe in der Kathedrale fertigt sie einen Anhänger.
-- **Uhrmacher Wynn**, Köhlergasse 15: Geoffrey Wynn (65) wartet die Uhr am Rathaus und die Turmuhren der Stadt und repariert alles, was tickt.
+- **Uhrmacher Wynn**, Köhlergasse 15: Geoffrey Wynn (65) wartet und repariert das Uhrwerk am Rathaus, das Ralph Cartwright aufzieht, dazu die Turmuhren der Stadt und alles, was tickt.
 - **Schneiderei Perrin**, Pilgerstraße 24: Neasa Perrin (38) näht Trachten und Festkleidung; vor dem Advent ist sie Wochen im Voraus ausgebucht.
 - **Schuhmacherei MacPhee**, Untertorstraße 29: Mats MacPhee (47) besohlt Bergschuhe und näht Stiefel nach Maß für Wanderer und Säumer-Darsteller.
 - **Töpferei Laflamme**, Isobelgasse 21: Leah Laflamme (43) dreht Geschirr in den Farben des Tals, auch für das Gasthaus an der Salzbrücke und das Café am Steg.
@@ -132,7 +132,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 
 **Hofläden.** Rund ein Dutzend Gehöfte halten Vieh, viele verkaufen ab Hof. Im **Hofladen Hamilton** verkauft Morag Hamilton (63) Lammfleisch, Wolle, Strickzeug und Eier in einer Scheune mit einer Kasse des Vertrauens; im **Hofladen Wiegand** macht Lorenz Wiegand (34) Käse in der alten Milchkammer, darunter einen Bergkäse, der zwei Winter reift. Die Höfe selbst stehen im Themenband Landwirtschaft und Almwirtschaft.
 
-**Auf der Burg und an der Arena.** Die Burgherren verpachten drei Betriebe: die **Burgschenke** von Sandrine Collet (44) mit rund 120 Plätzen, das **Turmcafé** von Iona Palmer (29) und die **Kochschule** von Maude Gingras (35) in der alten Burgküche. Die Stiftung und ihr Personal stehen im Bauwerksbuch Burg. Vor der Arena verkauft Finn Holmes (24) am **Vereinsstand** Trikots, Schals und Karten.
+**Auf der Burg und an der Arena.** Die Burgherren verpachten die **Burgschenke** von Sandrine Collet (44) mit rund 120 Plätzen; das **Turmcafé** mit Iona Palmer (29) und die **Kochschule** mit Maude Gingras (35) in der alten Burgküche führt die Stiftung der Burgherren. Die Stiftung und ihr Personal stehen im Bauwerksbuch Burg. Vor der Arena verkauft Finn Holmes (24) am **Vereinsstand** Trikots, Schals und Karten.
 
 **Wann offen, wann voll.** Morgens um sechs backt der Bäcker, um sieben fahren die meisten mit Linie 1 und 3 zur Arbeit; tagsüber arbeiten nur die Gehöfte und die Burg. An Spieltagen kehrt sich das um: Am Abend kommen Tausende, und die Arena braucht jede helfende Hand aus der Unterstadt. Das Wirtshaus hat montags Ruhetag.
 

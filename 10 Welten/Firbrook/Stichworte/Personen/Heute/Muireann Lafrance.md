@@ -20,8 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - stand in der Jugend von Firbrook HK im Tor
 - Erkennt am Anlauf, wohin geworfen wird, und sagt es eine halbe Sekunde vorher an; meistens stimmt es
-- stand in der Jugend von Firbrook HK im Tor
-- Erkennt am Anlauf, wohin geworfen wird, und sagt es eine halbe Sekunde vorher an; meistens stimmt es
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Herluinstraße]] · [[Firbrook HK]]

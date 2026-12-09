@@ -22,8 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat nie ein Gasthaus schlecht gemacht und isst das Tagesgericht hinterher wirklich
 - Mittag im Tal
 - Gast im Studio, die Termine des Tages; „Was gibt's heute?“: Nye ruft jeden Tag ein Gasthaus an und lässt sich das Tagesgericht beschreiben, bis den Hörern der Magen knurrt
-- dienstältester Sprecher, seit 1989 dabei
-- Hat nie ein Gasthaus schlecht gemacht und isst das Tagesgericht hinterher wirklich
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Herluinstraße]]

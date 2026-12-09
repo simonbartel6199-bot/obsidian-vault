@@ -22,8 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bei Erzähl mal! sagt er fast nichts und lässt die Pausen stehen
 - Herzlich gratuliert!
 - Wunschkonzert mit Grüßen zu Geburtstagen, Hochzeiten und Jubiläen, Lieder von Chören und Kapellen aus dem Archiv
-- war dreißig Jahre Lokalreporter für die Dörfer und kennt die Hälfte der Leute, denen er gratuliert, aus seinen alten Artikeln
-- Bei Erzähl mal! sagt er fast nichts und lässt die Pausen stehen
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Gewerbe an der Bahn (Gartenfeld)]]

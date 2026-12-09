@@ -22,8 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt die Kennzeichen der Traktoren auswendig
 - Feierabend
 - die Heimfahrt mit Verkehr, wobei der Stau meistens ein Traktor auf der Bundesstraße ist; Tipps für den Abend, Kino und Konzerte
-- fährt selbst jeden Tag mit dem Rad zum Studio und berichtet über einen Verkehr, den sie nie erlebt
-- Kennt die Kennzeichen der Traktoren auswendig
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Herluinstraße]]

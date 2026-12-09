@@ -22,8 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Vermittelt nebenbei Ehen, sagt sie; nachgewiesen ist eine
 - Der Vormittag
 - Wunschhits; „Die Tauschbörse“, in der Hörer am Telefon anbieten, was sie loswerden wollen, vom Kinderwagen bis zur halben Kuh; Fundsachen aus dem Bürgerbüro, jeden Tag ein verlorener Handschuh
-- führt die Tauschbörse seit fünfzehn Jahren und weiß noch, wer 2014 den Kachelofen genommen hat
-- Vermittelt nebenbei Ehen, sagt sie; nachgewiesen ist eine
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Herluinstraße]]

@@ -28,7 +28,7 @@
 
 | Name | gälisch | deutsche Bedeutung | Art | Lage | Fundstelle |
 |---|---|---|---|---|---|
-| **Firglen** | *Gleann a' Ghiuthais* | Tannental | Tal; Name der ersten Siedler um 550 v. Chr., nach dem Wald an allen Hängen; Firwater, Fir Brook und die Stadt sind nach ihm benannt; englische Form seit etwa Mitte des 19. Jahrhunderts; im Alltag „das Tal“ | das ganze Gebiet innerhalb der Grate, mit dem Warmen Land | Geschichtsbuch 3 |
+| **Firglen** | *Gleann a' Ghiuthais* | Tannental | Tal; Name der ersten Siedler um 550 v. Chr., nach dem Wald an allen Hängen; Firwater, Fir Brook und die Stadt sind nach ihm benannt; im Alltag „das Tal“ | das ganze Gebiet innerhalb der Grate, mit dem Warmen Land | Geschichtsbuch 3 |
 | **Sommerweiden** | *Na h-Àirighean* | Sommerweiden | Talbecken; Name der Hirten vor der Gründung; im Alltag „der Kessel“ | alles im Becken außer der Stadt, mit Glenhaven und dem Kranichsee | Geschichtsbuch 2 |
 | **Sonnenfenster** | *Uinneag na Grèine* | Sonnenfenster | Talenge der Firwater; Name aus dem ersten Winter um 550 v. Chr.; im Alltag „die Engstelle“ | Süden, ca. 923 m, tiefster Punkt des Tals | Geschichtsbuch 3, NK 1 |
 | **Warmes Land** | *Am Fonn Blàth* | das warme Land | Hügelland vor der Enge; Name der Hirten vor der Gründung; im Alltag „das Vorland“ | Süden vor dem Sonnenfenster, mit Neelville | Geschichtsbuch 2, NK 2.2 |

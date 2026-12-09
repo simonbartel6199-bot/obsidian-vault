@@ -172,7 +172,7 @@ Ein Verein, der fast verschwunden wäre, bis zwei junge Männer unter der Marqui
 | **Gegründet** | 1905 von Hugues Fitz-Néel und Kurgästen, für die Bergrennen am Salzpass (Geschichtsbuch) |
 | **Mitglieder** | rund 1.200, davon etwa 350 aktiv als Fahrer, Sportwarte und Streckenposten |
 | **Abteilungen** | Rennsport; historische Fahrzeuge; Jugend mit Kartbahn im Fahrerlager; Sportwarte und Streckenposten, viele aus Glenhaven |
-| **Ort** | Clubhaus G an der Rennstrecke, Isabeaustraße 58 (GF ST-44, Bauwerksbuch Rennstrecke); der Club trägt die Strecke, den Glenhaven Ring, und hält 51 % der Glenhaven Ring GmbH |
+| **Ort** | Clubhaus G an der Rennstrecke, Isabeaustraße 33 (GF ST-44, Bauwerksbuch Rennstrecke); der Club trägt die Strecke, den Glenhaven Ring, und hält 51 % der Glenhaven Ring GmbH |
 | **Vorsitz** | **Brynn Duval** (54), Präsidentin |
 | **Was er tut** | trägt die Rennstrecke; richtet die Rennen im Sommer, die Trackdays und die Eis- und Schneerennen im Winter aus; Clubabende, Bälle und Siegerfeiern im Clubhaus |
 | **Feste Termine** | Rennen im Sommer; Trackdays; Eis- und Schneerennen im Winter; Clubabende und Ball (Terminregister) |

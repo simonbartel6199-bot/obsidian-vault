@@ -20,8 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - war Lehrer für Deutsch und Geschichte an den MacCorquodale-Schulen und übernahm die Bibliothek mit fünfzig
 - Schreibt jeden Monat einen Zettel „Gelesen und für gut befunden“ an die Tür und führt eine Liste der Bücher, die seit 1894 nie ausgeliehen wurden
-- war Lehrer für Deutsch und Geschichte an den MacCorquodale-Schulen und übernahm die Bibliothek mit fünfzig
-- Schreibt jeden Monat einen Zettel „Gelesen und für gut befunden“ an die Tür und führt eine Liste der Bücher, die seit 1894 nie ausgeliehen wurden
+- Buch der Menschen Firbrooks, Neustadt
 
 ## Verbunden mit
 - [[Neustadt]] · [[Untertorstraße]] · [[Salzstraße]]

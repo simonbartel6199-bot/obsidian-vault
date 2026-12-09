@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - stellt die Fälle vor, die Schiedsmann Ardal Frey schlichtet, und zählt die Sekunden bis zum Händedruck; der Rekord hängt im Studio
 - Über den Zaun
 - Nachbarschaftssachen vor der Kamera: der Ast über dem Zaun, die Katze im Beet; jede endet mit einem Händedruck
-- stellt die Fälle vor, die Schiedsmann Ardal Frey schlichtet, und zählt die Sekunden bis zum Händedruck; der Rekord hängt im Studio
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Gewerbe an der Bahn (Gartenfeld)]] · [[Ardal Frey]]

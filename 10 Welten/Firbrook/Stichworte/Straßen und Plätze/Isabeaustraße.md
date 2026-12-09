@@ -100,4 +100,4 @@ Grenze zu Gartenfeld, vom Bahnhof an den Betriebshöfen vorbei zur Rennstrecke, 
 - [[Vorbildband]]
   - [[Vorbildband#4 · Bauwerke]]
 - [[Zahlenregister]]
-  - [[Zahlenregister#4 · Nahverkehr]]
+  - [[Zahlenregister#5 · Wirtschaft und Arbeit]]

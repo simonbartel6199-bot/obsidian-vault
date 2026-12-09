@@ -3768,7 +3768,7 @@ Fahrzeuge, Rufnamen und Abrollbehälter stehen im Fuhrparkdokument und im Organi
 
 *Bauwerksbuch: `Bauwerksbuch_Rennstrecke.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt ST-44, 1 Einheit = 1 m; Detailpläne `Plaene/Rennstrecke/Plaene/Rennstrecke_Detail_01` bis `_06` (6 Pläne)*
 
-**Adresse:** Isabeaustraße 58
+**Adresse:** Isabeaustraße 33
 
 *Eröffnet 1934, Hotel 1937, Tribünen und Eisbahn 1950er, Fahrerlager und Camping 1972, Startbrücke mit LED-Anzeige, SAFER-Barrieren, Lichtpaneele und Hubschrauberlandeplatz 2012–2016 (Entwurf) · Art déco der 1920er und 1930er Jahre, in den Bauten der 1930er mit Formen der Stromlinie; Putz in Cremeweiß und Elfenbein über Travertin und schwarzem Granit, Akzente in Dunkelgrün, Rennrot, Schwarz, Messing, Gold und Chrom · außerhalb der Ortslage, im Südosten am Ende der Isabeaustraße, zwischen der Passstraße Süd und den Wiesen des Vorlands · Isabeaustraße 33*
 
@@ -3988,7 +3988,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 | Vorfahrt | **50 × 30 m** | | Pflaster aus Granit, Stichstraße **6 m**, **ca. 0,7 km** |
 | Fußweg zur Strecke | **4 m**, **ca. 65 m** | | zur Fußgängerbrücke über die Strecke zwischen Kurve 12 und 13 |
 
-**Wand.** Über die ganze Höhe des Schafts kannelierte Lisenen in Elfenbein, zwischen ihnen Fensterachsen mit Brüstungsfeldern in Dunkelgrün mit Chevronrelief; jede Staffel endet in einer gestuften Attika mit vergoldeten Sonnenstrahlen. **Zimmer:** **ca. 200**, davon etwa **14** je Geschoss im Schaft und **12** in der ersten Staffel.
+**Wand.** Über die ganze Höhe des Schafts kannelierte Lisenen in Elfenbein, zwischen ihnen Fensterachsen mit Brüstungsfeldern in Dunkelgrün mit Chevronrelief; jede Staffel endet in einer gestuften Attika mit vergoldeten Sonnenstrahlen. **Zimmer:** **210** Einheiten, **192** Zimmer und **18** Suiten, **16** je Geschoss.
 
 ---
 
@@ -4316,7 +4316,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 
 ## Abschluss Teil 1
 
-Stufe G: 5 · Stufe A: 16 · Stufe B: 14 · Stufe C: 12 · Stufe E: 19 · zusammen 66 Einträge.
+Stufe G: 5 · Stufe A: 16 · Stufe B: 14 · Stufe C: 13 · Stufe E: 19 · zusammen 67 Einträge.
 
 # Teil 2 · Glenhaven (Arbeitskürzel DK)
 

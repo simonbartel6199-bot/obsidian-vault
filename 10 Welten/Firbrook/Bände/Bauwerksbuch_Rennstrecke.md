@@ -886,7 +886,7 @@ In der Staffel fahren zwei Gästeaufzüge und der Feuerwehraufzug weiter. Terras
 
 ## Der Bau in Etappen
 
-**1934 · Die Strecke.** Nach mehreren schweren Unfällen verbietet die Stadt die Bergrennen auf den Passstraßen. **Isabeau Fitz-Néel**, die Tochter des Hugues, selbst zweifache Siegerin am Salzpass und die erste Frau an der Spitze des Automobilclubs, setzt durch, dass der Club eine feste Rennstrecke baut, auf den hügeligen Wiesen zwischen Vorland und Kessel. Das Geld kommt von den Mitgliedern, von den Kurhotels und aus ihrer Familie. Die Bauern im Kessel wehren sich und verlieren; Isabeau zahlt gut und vergisst es keinem. Gebaut werden die Runde, Boxen, Rennleitung und Zielturm, Haupttribüne, Clubhaus und Eingangstor. Jahr der Eröffnung *(offen)*.
+**1934 · Die Strecke.** Nach mehreren schweren Unfällen verbietet die Stadt die Bergrennen auf den Passstraßen. **Isabeau Fitz-Néel**, die Tochter des Hugues, selbst zweifache Siegerin am Salzpass und die erste Frau an der Spitze des Automobilclubs, setzt durch, dass der Club eine feste Rennstrecke baut, auf den hügeligen Wiesen zwischen Vorland und Kessel. Das Geld kommt von den Mitgliedern, von den Kurhotels und aus ihrer Familie. Die Bauern im Kessel wehren sich und verlieren; Isabeau zahlt gut und vergisst es keinem. Gebaut werden die Runde, Boxen, Rennleitung und Zielturm, Haupttribüne, Clubhaus und Eingangstor; eröffnet wird im selben Jahr.
 
 *Was das bedeutet:* Alle Bauten an Start und Ziel und am Eingang sind Art déco aus dieser Zeit: Putz in Cremeweiß, gerundete Ecken, Messing und Chrom.
 

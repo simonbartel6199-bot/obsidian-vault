@@ -66,7 +66,7 @@
 | Stil | mittelalterliche Höhenburg, durchgehend erhalten |
 | Standort | Unterstadt, Kuppe des Burghügels, Gipfel **ca. 1.086 m** |
 | Träger | Stiftung der Burgherren (4.2) |
-| Nutzung | Museum mit Führungen, Burgschenke, Festsaal für Hochzeiten und Feste, Trauzimmer im Bergfried, Jugendherberge, bewohnte Teile (Wohnturm 3, Burgvogtei); Burgschenke, Turmcafé und Kochschule von den Burgherren verpachtet |
+| Nutzung | Museum mit Führungen, Burgschenke, Festsaal für Hochzeiten und Feste, Trauzimmer im Bergfried, Jugendherberge, bewohnte Teile (Wohnturm 3, Burgvogtei); die Burgschenke ist verpachtet, Turmcafé und Kochschule führt die Stiftung der Burgherren |
 
 ---
 
@@ -202,11 +202,10 @@ Von außen nach innen, jedes Gebäude Geschoss für Geschoss als Rundgang mit Fe
 | Erdgeschoss (0,0–6,0 m · Durchfahrt und Torwächterstube) | Zugbrücke 8 × 4 m, Eichenbohlen | Mitte **−4** | Mitte **14,3** |
 | Erdgeschoss (0,0–6,0 m · Durchfahrt und Torwächterstube) | Durchfahrt 4,0 × 12,0 m Kreuzrippengewölbe, Großpflaster | **0–12** | **9,6–13,6** |
 | Erdgeschoss (0,0–6,0 m · Durchfahrt und Torwächterstube) | Fallgitter | Mitte **1,1** | Mitte **14,3** |
-| Erdgeschoss (0,0–6,0 m · Durchfahrt und Torwächterstube) | Torwächterstube 8,4 × 7,0 m | **0–12** | **9,6–13,6** |
+| Erdgeschoss (0,0–6,0 m · Durchfahrt und Torwächterstube) | Torwächterstube 8,4 × 7,0 m | **1,8–10,2** | **1,4–8,4** |
 | Erdgeschoss (0,0–6,0 m · Durchfahrt und Torwächterstube) | Wendeltreppe Ø 2,6 | Mitte **8,9** | Mitte **4,4** |
 | Erdgeschoss (0,0–6,0 m · Durchfahrt und Torwächterstube) | Mauertreppe 0,8 m, zweiter Rettungsweg | Mitte **6,4** | Mitte **15,6** |
 | Erdgeschoss (0,0–6,0 m · Durchfahrt und Torwächterstube) | Treppe, 28 Stufen | **2,6–10** | **14,4–15,2** |
-| Erdgeschoss (0,0–6,0 m · Durchfahrt und Torwächterstube) | Wendeltreppe Ø **2,6 m** | Mitte **8,9** | Mitte **2,7** |
 | Erdgeschoss (0,0–6,0 m · Durchfahrt und Torwächterstube) | Türen (Angel, Breite) | 1,85/9,6 (2) · 1,85/13,6 (2) · 6,4/9,6 (1) · 2/13,6 (0,8) | |
 | 1. Obergeschoss (6,0–10,5 m · Windenstube) | Windenstube 8,4 × 12,2 m | **1,8–10,2** | **1,4–13,6** |
 | 1. Obergeschoss (6,0–10,5 m · Windenstube) | Haspel der Zugbrücke | Mitte **4,9** | Mitte **11,6** |
@@ -513,11 +512,10 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 |---|---|---|---|
 | Erdgeschoss (0–5,5 m · Durchfahrt und Torschreiberstube) | Durchfahrt 4,0 × 12,0 m Kreuzrippengewölbe | **0–12** | **7,8–11,8** |
 | Erdgeschoss (0–5,5 m · Durchfahrt und Torschreiberstube) | Fallgitter | Mitte **1,1** | Mitte **12,4** |
-| Erdgeschoss (0–5,5 m · Durchfahrt und Torschreiberstube) | Torschreiberstube 8,4 × 5,0 m | **0–12** | **7,8–11,8** |
+| Erdgeschoss (0–5,5 m · Durchfahrt und Torschreiberstube) | Torschreiberstube 8,4 × 5,0 m | **1,8–10,2** | **1,6–6,6** |
 | Erdgeschoss (0–5,5 m · Durchfahrt und Torschreiberstube) | Wendeltreppe Ø 2,4 | Mitte **8,9** | Mitte **4,5** |
 | Erdgeschoss (0–5,5 m · Durchfahrt und Torschreiberstube) | Mauertreppe, zweiter Rettungsweg | Mitte **6,4** | Mitte **13,5** |
 | Erdgeschoss (0–5,5 m · Durchfahrt und Torschreiberstube) | Treppe, 26 Stufen | **2,6–10** | **12,5–13,3** |
-| Erdgeschoss (0–5,5 m · Durchfahrt und Torschreiberstube) | Wendeltreppe Ø **2,4 m** | Mitte **8,9** | Mitte **2,9** |
 | Erdgeschoss (0–5,5 m · Durchfahrt und Torschreiberstube) | Türen (Angel, Breite) | 1,85/7,8 (2) · 1,85/11,8 (2) · 5,6/7,8 (1) · 2/11,8 (0,8) | |
 | 1. Obergeschoss (5,5–9,5 m · Uhrstube) | Uhrstube 8,4 × 10,2 m | **1,8–10,2** | **1,6–11,8** |
 | 1. Obergeschoss (5,5–9,5 m · Uhrstube) | Uhrwerk im Eisengestell | Mitte **6** | Mitte **6,8** |

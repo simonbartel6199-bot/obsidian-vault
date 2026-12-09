@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hält bei jeder Abendschau dieselbe Brille in der Hand und setzt sie nie auf
 - Abendschau
 - die Hauptnachrichten des Tages
-- hält bei jeder Abendschau dieselbe Brille in der Hand und setzt sie nie auf
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Gewerbe an der Bahn (Gartenfeld)]]

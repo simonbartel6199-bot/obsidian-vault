@@ -58,4 +58,4 @@ Baujahre 1903–1906 · Grandhotel der Belle Époque, heller Kalkstein über Gra
   - [[Viertelband_Nordwest#Adressen]]
   - [[Viertelband_Nordwest#Wer hier arbeitet]]
 - [[Zahlenregister]]
-  - [[Zahlenregister#4 · Nahverkehr]]
+  - [[Zahlenregister#7 · Kultur und Medien]]

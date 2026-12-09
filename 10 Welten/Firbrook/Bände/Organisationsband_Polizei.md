@@ -447,7 +447,6 @@ Die fünf Dienstgruppen wechseln im Schichtdienst: Tagdienst von 6 bis 18 Uhr, N
 | **Sonnenfeuer am 21. Dezember** | Sperrung des Burgwegs für Autos, Streifen beim Laternenzug von der Unterstadt hinauf |
 | **Silvester** | zwei Dienstgruppen, Hauptplatz und Fachwerkgassen, Thorne Johnstone um Mitternacht auf dem Hauptplatz |
 | **Rennen an der Rennstrecke** | Verkehrspolizei auf den Zufahrten, Motorräder, Parken im Kessel |
-| **Bergrennen am Salzpass** | Sperrung der Passstraße West mit der Verkehrspolizei |
 
 Für jeden dieser Tage schreibt die Führungsgruppe einen Einsatzplan: Olivier Hay rechnet die Kräfte, und Giles Coady hängt den Plan an die Pinnwand.
 

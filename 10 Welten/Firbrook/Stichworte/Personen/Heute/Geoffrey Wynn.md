@@ -18,10 +18,10 @@ tags: [firbrook, stichwort, person, entwurf]
 65 Jahre · Uhrmacher · Neustadt
 
 ## Stichworte
-- in der Köhlergasse, wartet die Uhr am Rathaus und die Turmuhren der Stadt und repariert alles, was tickt
+- in der Köhlergasse, wartet und repariert das Uhrwerk am Rathaus, das Ralph Cartwright jeden Montag aufzieht, dazu die Turmuhren der Stadt und alles, was tickt
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[Ralph Cartwright]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]

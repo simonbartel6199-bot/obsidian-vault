@@ -22,8 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ruft jeden Morgen um sieben in der Rathauskantine an und hat die Belege für jede Antwort in Ordnern seit 2011
 - Was war gestern?
 - Quiz mit drei Kandidaten aus dem Tal, nur über den Vortag: das Tagesgericht der Rathauskantine, der Pegel der Firwater um zwölf, welcher Zug Verspätung hatte, welches Lied Antenne Firwater um 9:15 Uhr spielte. Jede Antwort wird mit Beleg aufgelöst, mit Speiseplan, Pegelprotokoll, Fahrplanauskunft und Sendeprotokoll; wer gewinnt, kommt am nächsten Tag wieder, der Rekord liegt bei elf Tagen
-- moderiert Was war gestern?, den Pokalabend und Samstag im Kurhaus
-- Ruft jeden Morgen um sieben in der Rathauskantine an und hat die Belege für jede Antwort in Ordnern seit 2011
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Gewerbe an der Bahn (Gartenfeld)]] · [[Firwater]]

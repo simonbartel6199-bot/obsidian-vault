@@ -19,9 +19,8 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - Sohn eines Konditors aus der Altstadt; fing mit 16 als Laufbursche in der Kurverwaltung an und hat das Haus der Säumer seitdem nicht mehr verlassen
-- Sammelt alte Kurprospekte (Themenband Sehenswürdigkeiten und Tourismus)
-- Sohn eines Konditors aus der Altstadt; fing mit 16 als Laufbursche in der Kurverwaltung an und hat das Haus der Säumer seitdem nicht mehr verlassen
 - Sammelt alte Kurprospekte
+- Buch der Menschen Firbrooks, Neustadt
 
 ## Verbunden mit
 - [[Neustadt]] · [[Hauptplatz]]

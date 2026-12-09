@@ -28,11 +28,11 @@ Ausgelagertes Buch zum *Stadtbuch Firbrook* und zu den Viertelbänden.
 
 **Gerald Ashworth (62), Küster der Kathedrale** — schließt morgens um sechs die Dreiturmfront auf und abends um acht wieder zu. Läutet mittags das Angelus, kennt jede Glocke am Ton und sitzt nach dem Aufschließen eine Viertelstunde allein im Langhaus, „damit die Kathedrale weiß, dass jemand da ist“.
 
-**Ralph Cartwright (60), Uhrmacher** — Werkstatt in einer Gasse gleich hinter dem Rathaus; zieht jeden Montag das Uhrwerk im Uhrenturm auf, wie sein Vater es tat. Wenn die Glocke von 1612 eine Minute zu spät schlägt, rufen die Leute ihn an, nicht das Rathaus, und er ist meistens schon unterwegs.
+**Ralph Cartwright (60), Uhrmacher** — Werkstatt in einer Gasse gleich hinter dem Rathaus; zieht jeden Montag das Uhrwerk im Uhrenturm auf, wie sein Vater es tat. Wenn die Glocke von 1612 eine Minute zu spät schlägt, rufen die Leute ihn an, nicht das Rathaus, und er ist meistens schon unterwegs. Ist am Werk etwas gebrochen, holt er Geoffrey Wynn aus der Köhlergasse.
 
 **Udo Hagedorn (64), Hausmeister des Rathauses** — hat die Schlüssel zu Ratskeller, Diele und Ehrenhof und stellt vor jeder Ratssitzung die Stühle selbst, nach Fraktionen. Füttert im Winter die Tauben im Ratshof, obwohl ein Schild es verbietet, das er selbst aufgehängt hat.
 
-**Renaud Konstantinou (51), Leiter der Tourist-Information** — Sohn eines Konditors aus der Altstadt; fing mit 16 als Laufbursche in der Kurverwaltung an und hat das Haus der Säumer seitdem nicht mehr verlassen. Sammelt alte Kurprospekte (Themenband Sehenswürdigkeiten und Tourismus).
+**Renaud Konstantinou (51), Leiter der Tourist-Information** — Sohn eines Konditors aus der Altstadt; fing mit 16 als Laufbursche in der Kurverwaltung an und hat das Haus der Säumer seitdem nicht mehr verlassen. Sammelt alte Kurprospekte.
 
 **Philippa Stewart (33), Tourist-Information** — sitzt hinter der Laube im Haus der Säumer und beantwortet am Tag hundertmal, wo der Weihnachtsmarkt ist, meistens mit Blick aus dem Fenster auf den Weihnachtsmarkt. Erzählt bei den Kinderführungen die Geschichte vom Säumer in der Giebelnische jedes Mal ein bisschen anders.
 
@@ -124,7 +124,7 @@ Winter arbeitet unter Bradshaws Praxis und bezieht ihr Steinöl bei Morrison. Sa
 
 **Katell Beaton (54), Goldschmiede Beaton** — in der Zunftgasse, arbeitet mit Bergkristall aus dem Tal. Zu jeder Taufe in der Kathedrale fertigt sie einen kleinen Anhänger.
 
-**Geoffrey Wynn (65), Uhrmacher** — in der Köhlergasse, wartet die Uhr am Rathaus und die Turmuhren der Stadt und repariert alles, was tickt.
+**Geoffrey Wynn (65), Uhrmacher** — in der Köhlergasse, wartet und repariert das Uhrwerk am Rathaus, das Ralph Cartwright jeden Montag aufzieht, dazu die Turmuhren der Stadt und alles, was tickt.
 
 **Neasa Perrin (38), Schneiderei Perrin** — in der Pilgerstraße, näht Trachten und Festkleidung; vor dem Advent ist sie Wochen im Voraus ausgebucht.
 
@@ -144,7 +144,7 @@ Winter arbeitet unter Bradshaws Praxis und bezieht ihr Steinöl bei Morrison. Sa
 
 **Käthe MacDonald (85), Bewohnerin** — sitzt an jedem warmen Nachmittag auf der Bank unter den Linden am Litumaraplatz. Kennt jede Geschichte über jedes Haus der Gasse und erzählt sie jedem, der sich dazusetzt, die guten zweimal; in der längsten Nacht schaut sie vom Platz das Sonnenfeuer an, seit achtzig Jahren.
 
-*Kleine Geschäfte ohne eigene Personen: Schreiner, Schuster, Schneiderin, Töpferei, Uhren- und Antikläden, kleine Cafés an den Plätzen, eine Pension in einem Fachwerkhaus am Rhiannonplatz.*
+*Kleine Geschäfte ohne eigene Personen: Schreiner, Antikläden, kleine Cafés an den Plätzen, eine Pension in einem Fachwerkhaus am Rhiannonplatz.*
 
 #### Leise Verbindungen
 
@@ -202,7 +202,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 ---
 
-**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, am Hauptplatz mit dem Leiter der Tourist-Information elf, an der Untertorstraße mit der Museumsleiterin und dem Leiter der Stadtbibliothek zwölf, an der Diviciacosstraße mit der Verlegerin des Herald elf, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 60, davon 30 Frauen und 30 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
+**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, in den Gassen mit den fünf Handwerkern fünfzehn, am Hauptplatz mit dem Leiter der Tourist-Information elf, an der Untertorstraße mit der Museumsleiterin und dem Leiter der Stadtbibliothek zwölf, an der Diviciacosstraße mit der Verlegerin des Herald elf, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 65, davon 33 Frauen und 32 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
 
 ---
 
@@ -426,7 +426,7 @@ Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie
 
 ---
 
-**Verteilung Gartenfeld.** Je zehn Benannte in vier Teilgebieten und dreizehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses dreizehn von Antenne Firwater an der Herluinstraße und dreizehn von Kanal 9 an der Lagerhausstraße: 82, davon 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood), 69 neu; 42 Frauen und 40 Männer. Alter von 8 bis 76, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß.
+**Verteilung Gartenfeld.** Je zehn Benannte in vier Teilgebieten und dreizehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses dreizehn von Antenne Firwater an der De-la-Haye-Straße und dreizehn von Kanal 9 an der Lagerhausstraße: 82, davon 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood), 69 neu; 42 Frauen und 40 Männer. Alter von 8 bis 76, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß.
 
 
 ## Fischerwiek
@@ -985,15 +985,13 @@ Fahr, Morel, Kowalczyk und Brandt arbeiten in der Inspektion, Fahr sitzt mittwoc
 
 **Bjorn Eriksson (51), Eismeister der Arena** — macht das Eis für Eishockey und Schlittschuhlaufen, fährt die Eismaschine in den Pausen und weiß an jedem Tag, wie warm es draußen ist, ohne hinauszusehen. Die Zuschauer klatschen, wenn er nach dem zweiten Drittel vom Eis fährt.
 
-**Rory Kavanagh (40), Hallensprecher** — sagt bei Eishockey und Handball die Tore an, mit einer Stimme, die man bis zur Burg hört, und hat für jeden Spieler der Heimmannschaft einen eigenen Ruf. Hat als Junge in der alten Halle der 1970er auf den Rängen gestanden und die Tore mitgerufen, bis man ihm das Mikrofon gab.
+**Rory Kavanagh (40), Hallensprecher beim Eishockey** — sagt bei den Heimspielen der Eishockeymannschaft die Tore an, mit einer Stimme, die man bis zur Burg hört, und hat für jeden Spieler der Heimmannschaft einen eigenen Ruf. Hat als Junge in der alten Halle der 1970er auf den Rängen gestanden und die Tore mitgerufen, bis man ihm das Mikrofon gab.
 
 **Marit Leclerc (37), Restaurant in der Arena** — führt das Restaurant mit Blick auf die Eisfläche hinter Glas, kocht mit Käse von Lorenz Wiegand und Lamm von Morag Hamilton und hat an Spieltagen die Tische zwei Monate im Voraus vergeben.
 
 **Tiago Ferreira (33), Imbissstand Käse und Lamm** — verkauft an seinem Stand im Umlauf etwas, das es sonst in keiner Arena gibt: geschmolzenen Bergkäse von Lorenz Wiegand auf Brot von Christophe Lacroix und Lammspieße von Morag Hamilton mit Kräutern von der Streuobstwiese. Die Schlange ist in der Drittelpause länger als vor den Toiletten.
 
 **Finn Holmes (24), Vereinsstand vor der Plattform West** — verkauft draußen vor dem Haupteingang Trikots, Schals und Karten für Eishockey und Handball, bei Schnee unter einem Schirm, und weiß vor allen anderen, wann ein Spiel ausverkauft ist. Lässt Jannis Lund an Spieltagen mitverkaufen.
-
-**Airell Paquette (54), Stadionsprecher von Firbrook Athletic** — spricht seit 1998 im Stadion, im Hauptberuf Fahrlehrer. Liest die Aufstellung mit so langen Pausen, dass die Kurve jeden Namen vor ihm ruft, und gibt nach dem Heimtor das Zeichen für die Dampflokpfeife.
 
 *Kleine Geschäfte ohne eigene Personen: die Kasse am Hallenbad, der Kiosk am Freibad.*
 
@@ -1003,7 +1001,7 @@ Eriksson macht das Eis, Kavanagh sagt die Tore an, Leclerc und Ferreira kochen m
 
 ---
 
-**Verteilung Unterstadt.** 56 Benannte: je zehn in fünf Teilgebieten und sechs in der Arena, davon 10 Inhaber aus Kapitel 9 und 46 neu. Alter von 5 bis 81, Median rund 42. **Scherznamen** je einer in den fünf Teilgebieten: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
+**Verteilung Unterstadt.** 55 Benannte: je zehn in fünf Teilgebieten und fünf in der Arena, davon 10 Inhaber aus Kapitel 9 und 45 neu. Alter von 5 bis 81, Median rund 42. **Scherznamen** je einer in den fünf Teilgebieten: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
 
 ## Kirchacker
 
@@ -1135,7 +1133,9 @@ Die Patersons halten das Vieh, Ouellet zieht mit den Schafen, Robertson mit den 
 
 **Stefano Lang (46), Stadiongaststätte im Atrium** — kocht unter der Woche Mittagstisch für die Praxen, das Pflegeheim und die Betriebshöfe; an Spieltagen ist die Gaststätte voll. Weiß, was Jeff Trainer bestellt, bevor er sich setzt.
 
-**Stacey Carlisle (43), Stadionsprecherin** — sagt an Spieltagen die Aufstellung und die Tore an und arbeitet unter der Woche bei der Stadtverwaltung. Ihre Stimme erkennt die ganze Stadt.
+**Stacey Carlisle (43), Hallensprecherin beim Handball** — sagt bei den Heimspielen der Handballfrauen von Firbrook HK in der Arena die Tore an und arbeitet unter der Woche bei der Stadtverwaltung. Ihre Stimme erkennt die ganze Stadt.
+
+**Airell Paquette (54), Stadionsprecher von Firbrook Athletic** — spricht seit 1998 im Stadion, im Hauptberuf Fahrlehrer. Liest die Aufstellung mit so langen Pausen, dass die Kurve jeden Namen vor ihm ruft, und gibt nach dem Heimtor das Zeichen für die Dampflokpfeife.
 
 **Federica Bianchi (39), Leiterin der Geschäftsstelle** — führt die Geschäftsstelle des Vereins im Stadion, plant die Spieltage mit den Verkehrsbetrieben und weiß, wie viele Karten verkauft sind.
 
@@ -1151,4 +1151,4 @@ Carlisle sagt an, Bianchi plant, Trainer holt die Jugend auf den Nebenplatz, und
 
 ---
 
-**Verteilung Kirchacker.** Je zehn Benannte in den fünf Teilgebieten: 50, davon 10 Inhaber aus Kapitel 9 und 40 neu. Alter von 9 bis 89, Median rund 43. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas.
+**Verteilung Kirchacker.** Je zehn Benannte in den fünf Teilgebieten, am Stadion mit dem Stadionsprecher elf: 51, davon 10 Inhaber aus Kapitel 9 und 41 neu. Alter von 9 bis 89, Median rund 43. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas.

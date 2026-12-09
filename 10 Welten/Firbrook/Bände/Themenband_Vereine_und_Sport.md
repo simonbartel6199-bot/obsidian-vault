@@ -236,7 +236,7 @@ Vier Vereine treiben ihren Sport draußen, an den Bergen, auf dem Fluss und an d
 | **Gegründet** | 1905 von Hugues Fitz-Néel und Kurgästen, für die Bergrennen am Salzpass |
 | **Mitglieder** | rund 1.200, davon etwa 350 aktiv als Fahrer, Sportwarte und Streckenposten |
 | **Vorsitz** | **Brynn Duval** (54), Präsidentin |
-| **Ort** | Clubhaus G an der Rennstrecke, Isabeaustraße 58 (GF ST-44, Bauwerksbuch Rennstrecke) |
+| **Ort** | Clubhaus G an der Rennstrecke, Isabeaustraße 33 (GF ST-44, Bauwerksbuch Rennstrecke) |
 | **Was er tut** | trägt die Rennstrecke; Rennen im Sommer, Trackdays, Eis- und Schneerennen im Winter; Jugend mit Kartbahn im Fahrerlager, Jugendgruppe ab 12 mit rund 30 (Organisationsband Rennstrecke) |
 | **Im Jahreslauf** | Rennen im Sommer, Trackdays, Eis- und Schneerennen, Clubabende und Ball (Terminregister) |
 
@@ -256,7 +256,7 @@ Die Sportstätten stehen mit Bau und Maßen im Gebäudeführer oder im Stadtband
 | **Leichtathletik- und Breitensportstadion** | Ategnatastraße 31, gegenüber dem Arenapark | FC Klosterbrunn; Leichtathletik und Sportabzeichentag des TV Firbrook 1848 | Stadtband |
 | **Dreifeldhalle und Sportplatz der MacCorquodale-Schulen** | Sveinssonstraße 7, Fischerwiek | Schulsport; TV Firbrook 1848; Männer und Jugend des Firbrook HK; Wurftraining von Rosalie Bouchard dienstags; Ergometer des Ruderclubs im Winter | GF ST-27 |
 | **Hallenbad und Freibad** | MacIlwraithstraße 3, Unterstadt | Schwimmen des TV Firbrook 1848, öffentlicher Badebetrieb | GF ST-36 |
-| **Rennstrecke** | Isabeaustraße 58, außerhalb der Ortslage | Automobilclub Salzpass; im Winter Eisbahn für alle | GF ST-44, Bauwerksbuch Rennstrecke |
+| **Rennstrecke** | Isabeaustraße 33, außerhalb der Ortslage | Automobilclub Salzpass; im Winter Eisbahn für alle | GF ST-44, Bauwerksbuch Rennstrecke |
 | **Seilbahn und Skigebiet am Hausberg** | Talstation am Nordostrand der Stadt | SC Firbrook, Skischule, Gäste | GF ST-46, Kap. 4 |
 | **Karseehütte** | am Blauen Karsee | Bergsteigerverein Firbrook | GF ST-50 |
 | **Bootshaus des Ruderclubs** | Ostufer der Firwater, westlich der Fischerwiek | Ruderclub Firwater | Stadtplan |

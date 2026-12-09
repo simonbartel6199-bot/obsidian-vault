@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - ist mit einer Försterin verheiratet und erklärt bei jedem Kamerabild vom Pass, welcher Baum gerade Schnee trägt, weil er es zu Hause jeden Abend hört
 - Frühschicht
 - Frühstücksfernsehen: Kamerabilder von Bergstation, Pass und Hauptplatz, Verkehr, Gäste auf dem Sofa; um halb acht Gymnastik mit einer Vorturnerin des TV Firbrook 1848
-- ist mit einer Försterin verheiratet und erklärt bei jedem Kamerabild vom Pass, welcher Baum gerade Schnee trägt, weil er es zu Hause jeden Abend hört
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Gewerbe an der Bahn (Gartenfeld)]] · [[Hauptplatz]]

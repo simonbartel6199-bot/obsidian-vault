@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - liest die Nachrichten im Stehen und hat in zehn Jahren keinen Satz zweimal angefangen
 - Mittagspost
 - Nachrichten
-- liest die Nachrichten im Stehen und hat in zehn Jahren keinen Satz zweimal angefangen
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Gewerbe an der Bahn (Gartenfeld)]]

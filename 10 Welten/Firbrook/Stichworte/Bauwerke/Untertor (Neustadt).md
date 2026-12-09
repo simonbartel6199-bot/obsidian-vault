@@ -61,7 +61,6 @@ das Nordtor der Stadtmauer, Tor zur Unterstadt
   - [[Themenband_Gesundheitsversorgung#11 · Was quer liegt]]
 - [[Themenband_Kultur_und_Medien]]
   - [[Themenband_Kultur_und_Medien#2 · Museen]]
-  - [[Themenband_Kultur_und_Medien#9 · Die Tageszeitung]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]
   - [[Themenband_Nahverkehr#Linie 1 an einem Adventsabend]]

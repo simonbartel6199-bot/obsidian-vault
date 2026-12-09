@@ -20,8 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - kommentiert neben Amos die Heimspiele von Firbrook Athletic
 - Liest vor dem Spiel die Aufstellung des Gegners in dessen Aussprache vor, was keiner von ihr verlangt
-- kommentiert neben Amos die Heimspiele von Firbrook Athletic
-- Liest vor dem Spiel die Aufstellung des Gegners in dessen Aussprache vor, was keiner von ihr verlangt
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Herluinstraße]] · [[Firbrook Athletic 1900]]

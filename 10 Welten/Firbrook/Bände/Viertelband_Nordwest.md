@@ -594,7 +594,7 @@ Die Menschen von Klosterbrunn stehen im **Buch der Menschen Firbrooks**, Abschni
 | An der Ategnatastraße | Robyn Dawes (30), Leichtathletiktrainerin |
 | An der Ategnatastraße | Reuben Barker (19), Lehrling in der Friedhofsgärtnerei |
 
-**Verteilung.** 50 Benannte, je zehn in den fünf Teilgebieten, davon 10 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr; Alter von 4 bis 79, Median rund 38. Scherznamen: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
+**Verteilung.** 51 Benannte, je zehn in den fünf Teilgebieten, davon 10 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr; Alter von 4 bis 79, Median rund 38. Scherznamen: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
 
 ---
 

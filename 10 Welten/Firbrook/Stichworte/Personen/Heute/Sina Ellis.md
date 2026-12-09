@@ -20,8 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - studiert außerhalb Sport und fährt zu jedem Heimspiel heim
 - Interviewt die Spielerinnen in der Halbzeit noch außer Atem und lässt sie ausreden, auch wenn es dauert
-- studiert außerhalb Sport und fährt zu jedem Heimspiel heim
-- Interviewt die Spielerinnen in der Halbzeit noch außer Atem und lässt sie ausreden, auch wenn es dauert
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Herluinstraße]]

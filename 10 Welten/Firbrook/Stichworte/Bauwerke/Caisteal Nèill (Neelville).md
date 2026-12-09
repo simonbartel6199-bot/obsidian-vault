@@ -49,4 +49,4 @@ Das Haus des Néel führt das Vorland durch die Fehden bis zum Landfrieden 1290;
 - [[Vorbildband]]
   - [[Vorbildband#4 · Bauwerke]]
 - [[Zahlenregister]]
-  - [[Zahlenregister#4 · Nahverkehr]]
+  - [[Zahlenregister#6 · Gäste und Tourismus]]

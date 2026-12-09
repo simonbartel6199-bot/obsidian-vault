@@ -20,8 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - spielte in der Jugend Eishockey, bis ihm mit neunzehn das Knie kaputtging
 - Führt die Statistik seit 2008 in Heften aus Papier
-- spielte in der Jugend Eishockey, bis ihm mit neunzehn das Knie kaputtging
-- Führt die Statistik seit 2008 in Heften aus Papier
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Herluinstraße]]

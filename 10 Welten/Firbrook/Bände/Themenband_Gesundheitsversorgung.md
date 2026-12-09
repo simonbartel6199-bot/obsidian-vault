@@ -146,7 +146,7 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 | Viertel | Praxen | Apotheken | Benannt |
 |---|---|---|---|
 | **Neustadt** | Hausarztpraxis Dr. Bradshaw, Diviciacosstraße 28; Physiotherapie im Hinterhaus; weitere Praxen in den Obergeschossen der Hauptstraßen | Apotheke Diviciacosstraße 26 | Dr. Claire Bradshaw (52), Natalie Winter (49), Lauren Sandford (44) |
-| **Gartenfeld** | Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie | **drei**: am Bahnhofsplatz 1, am Proinsiasplatz 3, an der Herluinstraße 116 | Priya Kennedy (38), Solène Mercier (35), Aurélie Chevalier-Brandt (44), Teodora Vasileiou (41) |
+| **Gartenfeld** | Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie | **drei**: an der De-la-Haye-Straße 13, am Proinsiasplatz 3, an der Herluinstraße 116 | Priya Kennedy (38), Solène Mercier (35), Aurélie Chevalier-Brandt (44), Teodora Vasileiou (41) |
 | **Fischerwiek** | Hausarzt Sveinssonstraße 24, Kinderarztpraxis Dr. Bancroft Sveinssonstraße 28, Zahnarzt Sveinssonstraße 22 | Sveinssonstraße 26 | Dr. Kelly Bancroft (44) |
 | **Klosterbrunn** | das Krankenhaus; Ärztinnen und Ärzte mit Praxis im Erdgeschoss ihrer Cottages; Physiotherapie | **Apotheke am Park**, Ó-Ceallaigh-Straße 32 | Hannah Sutherland (36) und Kiana Saleh (33), die die Apotheke gemeinsam führen; Virginie Archambault (43), Yuki Sato (26) |
 | **Unterstadt** | zwei Hausarztpraxen am Aubry-Ring | **Apotheke am Dónalsplatz**, Dónalsplatz 4 | Arjun Gupta (35) |
@@ -230,7 +230,7 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 
 **Mirren Hargreaves (47), Kurdirektorin** — in Klosterbrunn aufgewachsen; ihre Großmutter hat unter Gillian Talbot in der Trinkhalle das Wasser ausgeschenkt. Hat draußen Tourismus studiert, in einem Kurort am Meer gearbeitet und leitet die Kur seit acht Jahren. Hat die Kurkonzerte wieder an jedem Sonntag eingeführt und trinkt jeden Morgen als Erste ein Glas aus dem Brunnen im Brunnenhaus, „damit ich weiß, wovon ich rede“.
 
-**Was sie ist.** Seit keltischer Zeit gilt das Wasser der Quelle als heilsam; 1834 baute der Badearzt Osian Lovel das erste Badehaus, und die Stadt wurde Kurort (Geschichtsbuch). Heute kommen Gäste zur Trinkkur und zu den Bädern, viele nach einer Operation oder im Alter, und bleiben mehrere Wochen im Kurhotel oder in den Pensionen.
+**Was sie ist.** Seit keltischer Zeit gilt das Wasser der Quelle als heilsam; 1834 baute der Badearzt Osian Lovel das erste Badehaus, und die Stadt wurde Kurort (Geschichtsbuch). Heute kommen Gäste zur Trinkkur und zu den Bädern, viele nach einer Operation oder im Alter, und bleiben meist eine Woche im Kurhotel oder in den Pensionen.
 
 **Wie sie mit der Versorgung zusammenhängt.** Die Kur ist kein Krankenhaus, aber ein Teil der Gesundheit im Tal: Die Physiotherapeutinnen aus Krankenhaus und Praxen behandeln auch Kurgäste, und wer im Kurhotel krank wird, kommt ins Krankenhaus.
 

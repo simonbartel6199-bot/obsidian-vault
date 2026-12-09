@@ -14,7 +14,7 @@
 
 | Feld | Angabe |
 |---|---|
-| **Träger** | Firbrooker Verkehrsbetriebe (FVB), städtisches Unternehmen; die Bergbahnen sind einer ihrer vier Betriebszweige |
+| **Träger** | Firbrooker Verkehrsbetriebe (FVB), städtisches Unternehmen; die Bergbahnen sind einer ihrer fünf Betriebszweige |
 | **Finanzierung** | Fahrkarten der Seilbahn und Skipässe; was sie nicht decken, trägt wie bei der ganzen FVB der Gewinn der Stadtwerke mit (Themenband Nahverkehr) |
 | **Wer über Anschaffungen entscheidet** | die Betriebsleitung mit der Geschäftsführung der FVB; große Anschaffungen wie Kabinen oder Pistenraupen die Stadt |
 | **Was dazugehört** | Pendelbahn in zwei Abschnitten; Sessellift Nordalm, Sessellift Südalm, Schlepplift Mittelstation, Übungslift Talstation; rund **16 km** Pisten; Rodelweg von der Mittel- zur Talstation; Pistenpräparierung |

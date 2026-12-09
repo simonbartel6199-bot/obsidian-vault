@@ -22,8 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Geht mit einem Handrekorder auf jedes Vereinsfest und nimmt die Gäste für den Adventskalender selbst auf, am liebsten in deren Küche
 - Der Nachmittag
 - Hörer am Telefon zur Frage des Tages; Beiträge von den Vereinen; im Advent die Aufnahmen für den Adventskalender
-- hat außerhalb studiert und ist zurückgekommen
-- Geht mit einem Handrekorder auf jedes Vereinsfest und nimmt die Gäste für den Adventskalender selbst auf, am liebsten in deren Küche
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Herluinstraße]]

@@ -579,7 +579,8 @@ Die Menschen von Kirchacker stehen im **Buch der Menschen Firbrooks**, Abschnitt
 | Stadion und Festwiese | Lisette Bouvier (58), Schaustellerin |
 | Stadion und Festwiese | Jeff Trainer (51), Jugendtrainer |
 | Stadion und Festwiese | Stefano Lang (46), Stadiongaststätte im Atrium |
-| Stadion und Festwiese | Stacey Carlisle (43), Stadionsprecherin |
+| Stadion und Festwiese | Stacey Carlisle (43), Hallensprecherin beim Handball |
+| Stadion und Festwiese | Airell Paquette (54), Stadionsprecher von Firbrook Athletic |
 | Stadion und Festwiese | Federica Bianchi (39), Leiterin der Geschäftsstelle |
 | Stadion und Festwiese | Jake Ellison (28), Fanladen |
 | Stadion und Festwiese | Maja Thomson (26), Aushilfe und Studentin |

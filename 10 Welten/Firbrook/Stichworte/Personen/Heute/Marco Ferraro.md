@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 47 Jahre · 36 Straßenverkehr, Zulassung und Führerscheine · Stadtverwaltung Firbrook
 
 ## Stichworte
-- Autonarr und Mitglied im Automobilclub; muss die Bergrennen genehmigen, die er selbst gern fahren würde
+- Autonarr und Mitglied im Automobilclub; muss die Sperrungen für die Rennwochenenden am Ring genehmigen und würde selbst gern mitfahren
 
 ## Verbunden mit
 - [[Stadtverwaltung Firbrook]]

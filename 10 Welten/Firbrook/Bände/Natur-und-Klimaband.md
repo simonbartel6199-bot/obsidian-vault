@@ -6,7 +6,7 @@
 
 | Zone | Was dazugehört |
 |---|---|
-| **Tal** | Talboden des Kessels (Sommerweiden) mit Stadt, Feldern, Firwater, Kranichsee und Rennstrecke |
+| **Tal** | Talboden des Kessels: Sommerweiden und Stadt, mit Feldern, Firwater, Kranichsee und Rennstrecke |
 | ↳ **Vorland** (Teilzone des Tals) | Land vor der Engstelle (Sonnenfenster) mit Neelville, das Warme Land; gehört zum Tal, hat aber eigene Eigenschaften (tiefer, offener, eigene Zeile in den Tabellen) |
 | **Gebirge** | Waldstufe bis ca. 1.950 m, Almen, Fels und Eis; in den Tabellen mit eigenen Zeilen je Stufe |
 

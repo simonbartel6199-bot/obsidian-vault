@@ -6,7 +6,7 @@ aliases: ["ST-44", "Rennstrecke mit ihren Bauten"]
 liegt_in: "[[Tal]]"
 nummer: ST-44
 stufe: G (eigenes Buch)
-adresse: "Isabeaustraße 58"
+adresse: "Isabeaustraße 33"
 quelle: ["Gebaeudefuehrer", "Bauwerksbuch_Rennstrecke"]
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
@@ -56,4 +56,4 @@ Eröffnet 1934, Hotel 1937, Tribünen und Eisbahn 1950er, Fahrerlager und Campin
 - [[Viertelband_Ost]]
   - [[Viertelband_Ost#Adressen]]
 - [[Zahlenregister]]
-  - [[Zahlenregister#4 · Nahverkehr]]
+  - [[Zahlenregister#6 · Gäste und Tourismus]]

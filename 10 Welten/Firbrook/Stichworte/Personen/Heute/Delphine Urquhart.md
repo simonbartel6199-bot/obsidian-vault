@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - kam nach zwanzig Jahren beim Herald zu Kanal 9 und schreibt ihre Texte bis heute zuerst mit dem Bleistift
-- kam nach zwanzig Jahren beim Herald zu Kanal 9 und schreibt ihre Texte bis heute zuerst mit dem Bleistift
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Gewerbe an der Bahn (Gartenfeld)]]

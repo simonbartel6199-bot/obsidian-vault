@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-39 Jahre · Bereichsleitung Frauenheilkunde und Geburtshilfe · Stationsleiterin im Bettenhaus · Frauenheilkunde und Geburtshilfe · Krankenhaus und Mönchsufer · Klosterbrunn
+39 Jahre · Bereichsleitung Frauenheilkunde und Geburtshilfe · Frauenheilkunde und Geburtshilfe · Krankenhaus und Mönchsufer · Klosterbrunn
 
 ## Stichworte
 - führt die Station, die den Namen der Nuala trägt, und kennt die Geschichte von der Pest so gut, dass sie sie den neuen Schülerinnen jedes Jahr erzählt

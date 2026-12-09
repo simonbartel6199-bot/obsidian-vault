@@ -89,7 +89,7 @@ Das Lichtspielhaus ist das Kino des ganzen Tals. Die Leute aus Glenhaven, Neelvi
 
 **Islay Sonntag (51), Pächter** — pachtet das Haus seit 2014, hat Fassade und Schild restaurieren lassen und die Orgel wieder zum Klingen gebracht. Sitzt bei jeder Premiere in der letzten Reihe des Rangs, um zu hören, wo gelacht wird.
 
-**Lola Caron (33), Organistin im Lichtspielhaus** — lernte an der Musikschule Klavier und durfte 2014 als Schülerin als Erste auf der wieder spielbaren Kinoorgel üben; spielt jeden Monat zum Stummfilm und sieht sich den Film vorher nie an, sondern spielt, was sie auf der Leinwand sieht.
+**Lola Caron (33), Organistin im Lichtspielhaus** — Buch der Menschen Firbrooks, Gartenfeld.
 
 ---
 
@@ -130,7 +130,7 @@ Wer ein Instrument lernt, lernt es an der Musikschule. Wer danach weiterspielen 
 
 Der Lesesaal ist der schönste Raum, den die Stadt verleiht. Unter dem Oval sitzen nachmittags die Schüler an Hortenses Platz, vormittags lesen Rentner die Zeitung, und im Winter kommen Gäste, die einen warmen Ort suchen. Unten in der Halle ist es lauter: Ausleihe, Kinderecke und dienstags die Vorlesestunde.
 
-**Leonard Fink (60), Leiter der Stadtbibliothek** — war Lehrer für Deutsch und Geschichte an den MacCorquodale-Schulen und übernahm die Bibliothek mit fünfzig. Schreibt jeden Monat einen Zettel „Gelesen und für gut befunden“ an die Tür und führt eine Liste der Bücher, die seit 1894 nie ausgeliehen wurden.
+**Leonard Fink (60), Leiter der Stadtbibliothek** — Buch der Menschen Firbrooks, Neustadt.
 
 ### Musikschule und Volkshochschule
 
@@ -192,14 +192,14 @@ Ein Theater hat Firbrook nicht, aber eine Laienbühne, die in einem Burgsaal spi
 | **Verbreitung** | rund **9.000** gedruckte Exemplare, rund **3.000** Abos im Netz; das ganze Tal, Stadt, Glenhaven, Neelville und Candlewick |
 | **Beschäftigte** | rund **35**: Lokalredaktion, Sport, Fotografen, Anzeigen, Vertrieb; dazu freie Mitarbeiter in den Dörfern |
 | **Druck** | außerhalb des Tals; die Zeitung kommt nachts mit dem Lkw über die Bundesstraße |
-| **Teile** | Lokales aus Stadt und Dörfern, Sport (FC, Eishockey, Ring), Kultur, Todesanzeigen, Veranstaltungen; die Seiten zu Land und Welt kommen von außen |
+| **Teile** | Lokales aus Stadt und Dörfern, Sport (Fußball, Handball, Eishockey, Ring), Kultur, Todesanzeigen, Veranstaltungen; die Seiten zu Land und Welt kommen von außen |
 | **Preis** | **2,20 €** am Kiosk, Samstag **2,80 €**; Abo rund **38 €** im Monat |
 
 **Geschichte.** 1848 druckte der Buchdrucker **Lazarus Goldschmidt** (1815–1889) heimlich die Bittschrift, mit der die Bürger zum Fürsten zogen. Ein Jahr nach den Schüssen vor dem Burgtor gab er 1849 den ersten Herald heraus, vier Seiten, einmal die Woche. Seit 1874, seit der Bahn, erscheint er täglich, und seither führt die Familie das Blatt ohne Unterbrechung.
 
 Die Zeitung ist das Gedächtnis der Stadt und ihr Schwarzes Brett. Gelesen wird sie von hinten nach vorn: erst die Todesanzeigen, dann der Sport, dann der Rat. Im Advent hat sie jeden Tag eine Seite „Unser Advent“ mit den Terminen aus allen Vierteln.
 
-**Mafalda Goldschmidt (49), Verlegerin des Firbrook Herald** — fünfte Generation der Verlegerfamilie; fing als Fotografin im eigenen Haus an. Verkauft samstags früh selbst am Kiosk am Untertor, um zu hören, was die Leute über die Titelseite sagen.
+**Mafalda Goldschmidt (49), Verlegerin des Firbrook Herald** — Buch der Menschen Firbrooks, Neustadt.
 
 ---
 
@@ -211,7 +211,7 @@ Die Zeitung ist das Gedächtnis der Stadt und ihr Schwarzes Brett. Gelesen wird 
 | **Art** | kostenloses Anzeigenblatt, einmal die Woche |
 | **Herausgeber** | der Verlag Goldschmidt, der auch den Firbrook Herald macht; Redaktion im selben Haus an der Diviciacosstraße 14 |
 | **Erscheint** | jeden Mittwoch, in jedem Briefkasten im Tal |
-| **Auflage** | rund **19.500**, eines je Haushalt |
+| **Auflage** | rund **17.500**, eines je Haushalt im Tal |
 | **Inhalt** | Anzeigen der Geschäfte, Wochenangebote, Kleinanzeigen, die Termine der Woche, amtliche Bekanntmachungen der Stadt und der Ortsgemeinden, Vereinsnachrichten, Glückwünsche und Nachrufe |
 | **Beschäftigte** | rund **6**, dazu rund **80** Austrägerinnen und Austräger, viele Schüler und Rentner |
 | **Druck** | zusammen mit dem Herald außerhalb des Tals |
@@ -231,7 +231,7 @@ Die Firbrook Woche liest, wer keine Zeitung hat. Mittwochs liegt sie neben dem H
 | **Studio** | Geschäftshaus im Bahnhofsviertel, De-la-Haye-Straße 9 (GF ST-20), Studio im Erdgeschoss mit Fenster zur Straße |
 | **Empfang** | UKW für das ganze Tal, Sender an der Bergstation der Seilbahn (GF ST-46); dazu DAB+ und im Netz |
 | **Programm** | rund um die Uhr; live von 5 bis 21 Uhr, nachts Musik; zur halben Stunde Nachrichten aus dem Tal, zur vollen die Nachrichten von außen |
-| **Besonderes** | jeden Morgen um halb sieben Pass- und Straßenlage, im Winter mit Lawinenbericht; Durchsagen der Stadt bei Sperrungen und Unwetter; im Advent täglich „Der Adventskalender“ mit einem Gast aus dem Tal; Spieltage von FC und Eishockey live |
+| **Besonderes** | jeden Morgen um halb sieben Pass- und Straßenlage, im Winter mit Lawinenbericht; Durchsagen der Stadt bei Sperrungen und Unwetter; im Advent täglich „Der Adventskalender“ mit einem Gast aus dem Tal; Heimspiele von Firbrook Athletic und den Handballfrauen von Firbrook HK live |
 | **Beschäftigte** | rund **25**: 14 in Moderation und Sport, der Geschäftsführer, 4 in der Redaktion, 3 in der Technik, 3 bei den Werbezeiten |
 | **Hörer** | an einem Werktag rund **12.000** im Tal |
 
@@ -258,31 +258,31 @@ Das Radio läuft in den Werkstätten, in den Küchen der Gasthäuser, in den Bus
 | **Heimspiele der Frauen von Firbrook HK** in der Arena | eigene Crew: vom Spielfeldrand **Sina Ellis** (23); auf der Tribüne **Muireann Lafrance** (25) und **Seren Comeau** (22), oft mit einer verletzten oder gesperrten Spielerin | wie beim Fußball |
 | **Beide Spiele zur gleichen Zeit** | Fußball im Radio, Handball als Stream im Netz | der Fußball geht vor |
 
-**Aodhán Clément (52), Geschäftsführer von Antenne Firwater** — kam 1996 als Volontär zum Sender und kaufte 2010 die Mehrheit der GmbH. Spricht die Werbespots der Geschäfte aus dem Tal bis heute selbst; wer ihn im Laden trifft, hört die Stimme aus dem Radio und kauft trotzdem. Moderiert sonntags den Frühschoppen.
+**Aodhán Clément (52), Geschäftsführer von Antenne Firwater** — Buch der Menschen Firbrooks, Gartenfeld.
 
-**Ewan Gendron (35), Moderator der Morgensendung** — war Bäcker, bevor er zum Radio kam, und steht deshalb um vier ohne Wecker auf. Bringt jeden Freitag Brötchen ins Studio und sagt nie, aus welcher Bäckerei, damit keine beleidigt ist.
+**Ewan Gendron (35), Moderator der Morgensendung** — Buch der Menschen Firbrooks, Gartenfeld.
 
-**Wenna Robichaud (47), Moderatorin am Vormittag** — führt die Tauschbörse seit fünfzehn Jahren und weiß noch, wer 2014 den Kachelofen genommen hat. Vermittelt nebenbei Ehen, sagt sie; nachgewiesen ist eine.
+**Wenna Robichaud (47), Moderatorin am Vormittag** — Buch der Menschen Firbrooks, Gartenfeld.
 
-**Nye Smith (66), Moderator am Mittag** — dienstältester Sprecher, seit 1989 dabei. Hat nie ein Gasthaus schlecht gemacht und isst das Tagesgericht hinterher wirklich.
+**Nye Smith (66), Moderator am Mittag** — Buch der Menschen Firbrooks, Gartenfeld.
 
-**Lenja Donner (25), Moderatorin am Nachmittag** — hat außerhalb studiert und ist zurückgekommen. Geht mit einem Handrekorder auf jedes Vereinsfest und nimmt die Gäste für den Adventskalender selbst auf, am liebsten in deren Küche.
+**Lenja Donner (25), Moderatorin am Nachmittag** — Buch der Menschen Firbrooks, Gartenfeld.
 
-**Lucy Seefried (31), Moderatorin am Feierabend** — fährt selbst jeden Tag mit dem Rad zum Studio und berichtet über einen Verkehr, den sie nie erlebt. Kennt die Kennzeichen der Traktoren auswendig.
+**Lucy Seefried (31), Moderatorin am Feierabend** — Buch der Menschen Firbrooks, Gartenfeld.
 
-**Ceridwen Siegfried (62), Moderatorin am Abend** — moderiert Abendlicht mit Musik aus dem Tal. Hat mit fünfzig an der Volkshochschule bei Marc Cook Gälisch gelernt und spricht einmal die Woche eine Stunde auf Gälisch, die einzige Sendung im Tal in dieser Sprache.
+**Ceridwen Siegfried (62), Moderatorin am Abend** — Buch der Menschen Firbrooks, Gartenfeld.
 
-**Gwion Lessard (28), Reporter vom Spielfeldrand und Stimme des Vorprogramms im Stadion** — hat als Kind beim Torwandschießen im Stadion nie getroffen und lässt jetzt andere schießen. Seine Stimme ist bei Heimspielen lauter als die Fankurve, behauptet zumindest die Kurve.
+**Gwion Lessard (28), Reporter vom Spielfeldrand und Stimme des Vorprogramms im Stadion** — Buch der Menschen Firbrooks, Gartenfeld.
 
-**Amos Rezaei (39), Kommentator Fußball** — spielte in der Jugend Eishockey, bis ihm mit neunzehn das Knie kaputtging. Führt die Statistik seit 2008 in Heften aus Papier.
+**Amos Rezaei (39), Kommentator Fußball** — Buch der Menschen Firbrooks, Gartenfeld.
 
-**Naama Rosenberg (42), Kommentatorin Fußball** — kommentiert neben Amos die Heimspiele von Firbrook Athletic. Liest vor dem Spiel die Aufstellung des Gegners in dessen Aussprache vor, was keiner von ihr verlangt.
+**Naama Rosenberg (42), Kommentatorin Fußball** — Buch der Menschen Firbrooks, Gartenfeld.
 
-**Sina Ellis (23), Reporterin vom Spielfeldrand beim Handball** — studiert außerhalb Sport und fährt zu jedem Heimspiel heim. Interviewt die Spielerinnen in der Halbzeit noch außer Atem und lässt sie ausreden, auch wenn es dauert.
+**Sina Ellis (23), Reporterin vom Spielfeldrand beim Handball** — Buch der Menschen Firbrooks, Gartenfeld.
 
-**Muireann Lafrance (25), Kommentatorin Handball** — stand in der Jugend von Firbrook HK im Tor. Erkennt am Anlauf, wohin geworfen wird, und sagt es eine halbe Sekunde vorher an; meistens stimmt es.
+**Muireann Lafrance (25), Kommentatorin Handball** — Buch der Menschen Firbrooks, Gartenfeld.
 
-**Seren Comeau (22), Kommentatorin Handball** — macht die Zahlen: Wurfquoten, Paraden, Zeitstrafen. Hat für jede Spielerin ein eigenes Blatt und liest im Notfall daraus Geburtstage vor.
+**Seren Comeau (22), Kommentatorin Handball** — Buch der Menschen Firbrooks, Gartenfeld.
 
 ---
 
@@ -336,10 +336,10 @@ Das Radio läuft in den Werkstätten, in den Küchen der Gasthäuser, in den Bus
 | Zeit | Samstag | Sonntag |
 |---|---|---|
 | **6–9 Uhr** | Frühschicht, Wochenendausgabe | Frühschicht, Wochenendausgabe |
-| **9–11 Uhr** | Die Bärenbande am Wochenende | 9:30–11 Uhr **Gottesdienst**, reihum aus Kathedrale, Kloster und Dorfkirchen |
-| **11–13 Uhr** | **Anpfiff Samstag**: Breitensport live bis 18 Uhr, mit Jugendfußball, Handball der Männer in der Dreifeldhalle, Laufclub Wiek, Skirennen der Jugend | **Der Stammtisch**: Talk aus einem Gasthaus, jede Woche in einem anderen, mit Lachlan Thibodeau |
+| **9–11 Uhr** | Die Bärenbande am Wochenende | 9–9:30 Uhr **Morgenandacht** aus der Klosterkirche; 9:30–11 Uhr **Gottesdienst**, reihum aus Kathedrale, Kloster und Dorfkirchen |
+| **11–13 Uhr** | **Anpfiff Samstag**: Breitensport live bis 18 Uhr, mit Jugendfußball, Handball der Kreisliga in der Dreifeldhalle, Laufclub Wiek, Skirennen der Jugend | **Der Stammtisch**: Talk aus einem Gasthaus, jede Woche in einem anderen, mit Lachlan Thibodeau |
 | **13–18 Uhr** | Anpfiff Samstag | **Anpfiff Sonntag**: Breitensport live und Zusammenfassungen |
-| **18–18:30 Uhr** | Abendschau am Wochenende | 18–19 Uhr Rückblick auf die Woche |
+| **18–19 Uhr** | Abendschau am Wochenende, mit den Ergebnissen des Tages | 18–19 Uhr Rückblick auf die Woche |
 | **19–20:15 Uhr** | Hinter der Haustür, Gipfelwetter | Hinter der Haustür, Sonderausgabe |
 | **20:15–22 Uhr** | einmal im Monat **Samstag im Kurhaus**, live aus dem großen Saal: Spielshow, in der Vereine, Dörfer und Straßen gegeneinander antreten, mit Morwenna Paradis; sonst ein Heimatfilm aus dem Archiv | **Weißt du noch?**: alte Aufnahmen aus dem Tal |
 | **22–22:30 Uhr** | Nachtausgabe | Nachtausgabe |
@@ -348,31 +348,31 @@ Das Radio läuft in den Werkstätten, in den Küchen der Gasthäuser, in den Bus
 
 Kanal 9 ist das jüngste der vier Medien im Tal und das, über das am meisten geredet wird. Die Ratssitzung schaut kaum jemand ganz, aber alle wissen am nächsten Morgen, wer wann gegähnt hat.
 
-**Fionnuala Arsenault (58), Geschäftsführerin und Programmchefin von Kanal 9** — gründete den Sender 2003 mit zwei Kameras und einem gebrauchten Schnittplatz. Schaut jede Sendung des Tages abends noch einmal an und hängt am nächsten Morgen genau einen Zettel ans Schwarze Brett.
+**Fionnuala Arsenault (58), Geschäftsführerin und Programmchefin von Kanal 9** — Buch der Menschen Firbrooks, Gartenfeld.
 
-**Ffion Landry (32), Moderatorin der Frühschicht** — redet schnell und lacht über ihre eigenen Versprecher, und die Zuschauer schreiben ihr, welcher ihnen am besten gefallen hat.
+**Ffion Landry (32), Moderatorin der Frühschicht** — Buch der Menschen Firbrooks, Gartenfeld.
 
-**Étienne Menzies (47), Moderator der Frühschicht** — ist mit einer Försterin verheiratet und erklärt bei jedem Kamerabild vom Pass, welcher Baum gerade Schnee trägt, weil er es zu Hause jeden Abend hört.
+**Étienne Menzies (47), Moderator der Frühschicht** — Buch der Menschen Firbrooks, Gartenfeld.
 
-**Bronwen Lachance (39), Sprecherin der Mittagspost** — liest die Nachrichten im Stehen und hat in zehn Jahren keinen Satz zweimal angefangen.
+**Bronwen Lachance (39), Sprecherin der Mittagspost** — Buch der Menschen Firbrooks, Gartenfeld.
 
-**Gwilym Thériault (49), Sprecher von Abendschau und Nachtausgabe** — hält bei jeder Abendschau dieselbe Brille in der Hand und setzt sie nie auf.
+**Gwilym Thériault (49), Sprecher von Abendschau und Nachtausgabe** — Buch der Menschen Firbrooks, Gartenfeld.
 
-**Delphine Urquhart (60), Sprecherin von Abendschau und Nachtausgabe** — kam nach zwanzig Jahren beim Herald zu Kanal 9 und schreibt ihre Texte bis heute zuerst mit dem Bleistift.
+**Delphine Urquhart (60), Sprecherin von Abendschau und Nachtausgabe** — Buch der Menschen Firbrooks, Gartenfeld.
 
-**Gaston Mackenzie (68), Moderator von Herzlich gratuliert! und Erzähl mal!** — war dreißig Jahre Lokalreporter für die Dörfer und kennt die Hälfte der Leute, denen er gratuliert, aus seinen alten Artikeln. Bei Erzähl mal! sagt er fast nichts und lässt die Pausen stehen.
+**Gaston Mackenzie (68), Moderator von Herzlich gratuliert! und Erzähl mal!** — Buch der Menschen Firbrooks, Gartenfeld.
 
-**Mairead Boudreau (41), Moderatorin von Über den Zaun** — stellt die Fälle vor, die Schiedsmann Ardal Frey schlichtet, und zählt die Sekunden bis zum Händedruck; der Rekord hängt im Studio.
+**Mairead Boudreau (41), Moderatorin von Über den Zaun** — Buch der Menschen Firbrooks, Gartenfeld.
 
-**Morwenna Paradis (46), Quizmeisterin von Kanal 9** — moderiert Was war gestern?, den Pokalabend und Samstag im Kurhaus. Ruft jeden Morgen um sieben in der Rathauskantine an und hat die Belege für jede Antwort in Ordnern seit 2011.
+**Morwenna Paradis (46), Quizmeisterin von Kanal 9** — Buch der Menschen Firbrooks, Gartenfeld.
 
-**Cormac Beaulieu (34), Puppenspieler der Bärenbande** — spricht und spielt alle fünf Bären selbst. Hat einmal bei einem Ausfall die Mittagspost mit einem Bären auf der Hand angekündigt; seitdem ist das verboten, aber unvergessen.
+**Cormac Beaulieu (34), Puppenspieler der Bärenbande** — Buch der Menschen Firbrooks, Gartenfeld.
 
-**Amélie Galbraith (37), Meteorologin, Gipfelwetter** — steht jeden Abend auf der Terrasse der Bergstation, auch bei Sturm, mit einer Mütze aus dem Fundbüro, und sagt nie „Wetter“, wenn sie „Lage“ sagen kann.
+**Amélie Galbraith (37), Meteorologin, Gipfelwetter** — Buch der Menschen Firbrooks, Gartenfeld.
 
-**Lachlan Thibodeau (51), Sportreporter, Moderator des Stammtischs** — kommentiert Breitensport mit dem Ernst eines Pokalfinales und sitzt sonntags mit am Stammtisch, ohne Pult und ohne Karten.
+**Lachlan Thibodeau (51), Sportreporter, Moderator des Stammtischs** — Buch der Menschen Firbrooks, Gartenfeld.
 
-**Ciarán Doucet (30), Sportreporter am Spielfeldrand** — stand selbst lange im Tor einer Kreisligamannschaft und kennt die Rückennummern aller Mannschaften im Tal.
+**Ciarán Doucet (30), Sportreporter am Spielfeldrand** — Buch der Menschen Firbrooks, Gartenfeld.
 
 ---
 
@@ -423,4 +423,4 @@ Um sieben füllt sich der Saal der Stadtpfeifer: erster Samstag im Monat, Ceilid
 
 Um Viertel nach acht geht im Kurhaus das Licht an: Samstag im Kurhaus, live auf Kanal 9. Die Fischerwiek tritt gegen Kirchacker an, Morwenna Paradis hält die Karten, und im Publikum sitzen die halben Straßen. Wer zu Hause bleibt, sieht zu oder hört Radio.
 
-Um halb elf kommt die Nachtausgabe, danach das Glockenspiel und das Testbild. Am nächsten Morgen steht im Herald, wer gewonnen hat, und am Mittwoch in der Firbrook Woche, wann die nächste Ceilidh ist.
+Um zehn kommt die Nachtausgabe, um halb elf das Glockenspiel und das Testbild. Am nächsten Morgen steht im Herald, wer gewonnen hat, und am Mittwoch in der Firbrook Woche, wann die nächste Ceilidh ist.

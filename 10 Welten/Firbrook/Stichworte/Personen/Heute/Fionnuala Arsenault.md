@@ -20,8 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - gründete den Sender 2003 mit zwei Kameras und einem gebrauchten Schnittplatz
 - Schaut jede Sendung des Tages abends noch einmal an und hängt am nächsten Morgen genau einen Zettel ans Schwarze Brett
-- gründete den Sender 2003 mit zwei Kameras und einem gebrauchten Schnittplatz
-- Schaut jede Sendung des Tages abends noch einmal an und hängt am nächsten Morgen genau einen Zettel ans Schwarze Brett
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Gewerbe an der Bahn (Gartenfeld)]]

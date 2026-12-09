@@ -23,10 +23,10 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hausarztpraxis, Sprechstunde
 - mittelgroß, schmales Gesicht, kurze silbergraue Haare; Hausärztin in Gartenfeld, kommt meist dann, wenn es schon vorbei ist, und hilft trotzdem
 - Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie
-- drei: am Bahnhofsplatz 1, am Proinsiasplatz 3, an der Herluinstraße 116
+- drei: an der De-la-Haye-Straße 13, am Proinsiasplatz 3, an der Herluinstraße 116
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Gartenfeld]] · [[Herluinstraße]] · [[Proinsiasplatz]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Gartenfeld]] · [[Herluinstraße]] · [[De-la-Haye-Straße]] · [[Proinsiasplatz]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]

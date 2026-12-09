@@ -23,9 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Moderiert sonntags den Frühschoppen
 - Der Frühschoppen
 - Talk mit Leuten aus dem Tal; jeder Gast bringt ein Lied und einen Kuchen mit, und über den Kuchen wird länger geredet als über das Lied
-- kam 1996 als Volontär zum Sender und kaufte 2010 die Mehrheit der GmbH
-- Spricht die Werbespots der Geschäfte aus dem Tal bis heute selbst; wer ihn im Laden trifft, hört die Stimme aus dem Radio und kauft trotzdem
-- Moderiert sonntags den Frühschoppen
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Firwater]] · [[Herluinstraße]]

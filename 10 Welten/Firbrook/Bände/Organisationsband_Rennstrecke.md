@@ -20,7 +20,7 @@
 | **Zuständigkeitsgebiet** | die Anlage mit rund **2,5 km²**: Runde von **5,8 km**, Boxen, Fahrerlager, Tribünen, Hotel, Clubhaus, Eisbahn, Camping und Parken; zum Teil in der Gemarkung von Glenhaven |
 | **Standorte** | Verwaltung im Obergeschoss des Hotelsockels; Clubhaus; Rennleitung im Zielturm; Streckenwerkstatt im Lager W; alle im Bauwerksbuch Rennstrecke und im Gebäudeführer ST-44 (Kapitel 4) |
 | **Personal** | rund **110** Festangestellte (Strecke und Technik rund 35, Veranstaltungen und Verkauf rund 15, Verwaltung rund 10, Hotel rund 45, Clubhaus rund 10); an Renntagen **250 bis 400** Sportwarte und Streckenposten des Clubs, bei den großen Läufen Kräfte von außerhalb dazu (Kapitel 3 und 6) |
-| **Fahrzeuge** | **21**: Safety Car, Medical Car, Bergefahrzeuge, Kehrmaschine, Eisbearbeitung, Raupe, Kleinfahrzeuge (Kapitel 5) |
+| **Fahrzeuge** | **20**: Safety Car, Medical Car, Bergefahrzeuge, Kehrmaschine, Eisbearbeitung, Raupe, Kleinfahrzeuge (Kapitel 5) |
 | **Gründung** | Strecke **1934** durch den Club; Gesellschaft **1971** mit dem Vergleich zwischen Stadt, Club und Dorf |
 | **Leitung** | Geschäftsführerin **Jenna Maddox** (49); **Vito McGrath** (51), Rennleiter bei den Rennen des Clubs (Formelserie, Tourenwagen, Cuprennen, historische Rennen, Eis- und Schneerennen); die großen Serien bringen ihre eigene Rennleitung mit, McGrath ist dann Streckenverantwortlicher im Turm; Buchhaltung **Aisling Lapointe** (49); Koordination der Streckenposten **Kendra Penney** (33) |
 
@@ -133,7 +133,7 @@ Mit einem Zehntel Reserve **rund 300** bei einem Rennen des Clubs; bei den groß
 
 **Hotel · Verwaltung der Gesellschaft.** Im Obergeschoss des Sockels, neben den Konferenzräumen, liegen die Büros von Geschäftsführung, Verwaltung und Veranstaltungen und Verkauf, die Kasse für Karten und Trackdays und der Raum, in dem die Gesellschafterversammlung tagt. Das Hotel selbst ist der Standort des Hotelbereichs: Empfang, Küche, Zimmer, Ballsaal, Haustechnik, mit Blick auf Kurve 12 und 13 (Bauwerksbuch Rennstrecke, Das Hotel).
 
-**Clubhaus G · Isabeaustraße 58.** Standort des Bereichs Clubhaus: Restaurant und Küche im Erdgeschoss, der Saal im Obergeschoss. Im selben Haus hat der Club sein Büro, das Archiv und die Bibliothek; die Gesellschaft nutzt sie nicht (Bauwerksbuch, Eingang und Clubhaus).
+**Clubhaus G · Isabeaustraße 33.** Standort des Bereichs Clubhaus: Restaurant und Küche im Erdgeschoss, der Saal im Obergeschoss. Im selben Haus hat der Club sein Büro, das Archiv und die Bibliothek; die Gesellschaft nutzt sie nicht (Bauwerksbuch, Eingang und Clubhaus).
 
 **Zielturm · Start und Ziel.** Am Renntag sitzen im 1. Obergeschoss Rennleitung, Funkzentrale und Zeitnahme, im 2. Obergeschoss die Sportkommissare. Bei den Rennen des Clubs führt McGrath von hier, bei den großen Serien deren Rennleitung, McGrath als Streckenverantwortlicher daneben. Zwischen den Rennen pflegt die Elektrik der Gesellschaft hier Zeitnahme, Lichtpaneele und Startbrücke (Bauwerksbuch, Start und Ziel mit der Boxenanlage).
 
@@ -163,7 +163,7 @@ Mit einem Zehntel Reserve **rund 300** bei einem Rennen des Clubs; bei den groß
 | **Transporter 1 und 2** | VW Crafter | 2020, 2022 | 2 | Material, Flaggen und Funk zu den Posten | Flaggensätze, Funkgeräte, Feuerlöscher zum Tausch, Werkzeug |
 | **Raupe** | PistenBully 100 mit Seilwinde, gebraucht von den Bergbahnen | 2008 | 1 | Bergung bei Schneerennen auf der Bergauf-Geraden | Seilwinde, Bergeschlitten, Gurte |
 
-**Summe: 21 Fahrzeuge.** Dazu die beiden Bergungsfahrzeuge von 1972 am Tor, restauriert und zugelassen; beim historischen Rennen fahren sie vorneweg. An Renntagen kommen **2 Abschleppwagen** und **3 Kranwagen** mit Fahrern dazu, die Abschleppwagen vom Autohaus Rioux, die Kranwagen von Baustoffe Ryan und Bauunternehmen Duffy aus dem Gewerbegebiet an der Isabeaustraße, damit alle fünf Bergestationen besetzt sind.
+**Summe: 20 Fahrzeuge.** Dazu die beiden Bergungsfahrzeuge von 1972 am Tor, restauriert und zugelassen; beim historischen Rennen fahren sie vorneweg. An Renntagen kommen **2 Abschleppwagen** und **3 Kranwagen** mit Fahrern dazu, die Abschleppwagen vom Autohaus Rioux, die Kranwagen von Baustoffe Ryan und Bauunternehmen Duffy aus dem Gewerbegebiet an der Isabeaustraße, damit alle fünf Bergestationen besetzt sind.
 
 **Die großen Serien** wie IMSA, IGTC, GTWC und andere dieser Größe bringen ihre eigenen Safety Cars und Medical Cars mit; die Wagen der Gesellschaft stehen dann als Ersatz in der Box.
 
@@ -353,7 +353,7 @@ An allen 18 Posten zeigen die Lichtpaneele dieselben Signale; die Flaggen bleibe
 | Hilfe | Wer | Wie |
 |---|---|---|
 | **Der Abschnitt** | Abschnittsleiter | Kurze Nachbesprechung nach dem Renntag; nach einem schweren Unfall ausführlicher, bevor alle heimfahren. |
-| **Die Rennleitung** | Isaac Penney bzw. Vito McGrath | Sagen den Posten, wie es dem Fahrer geht, sobald sie es wissen. |
+| **Die Rennleitung** | Vito McGrath bzw. Jennifer Bradshaw | Sagen den Posten, wie es dem Fahrer geht, sobald sie es wissen. |
 | **Kollegiale Ansprechpartnerin** | Jennifer Bradshaw | Meldet sich nach einem schweren Unfall bei denen, die dabei waren. |
 | **Notfallseelsorge** | Kreis von Diakon Barnabas Maguire | Kommt auf Anforderung an die Strecke. |
 | **Fachleute** | über das Krankenhaus | Gespräche, wenn es nicht vergeht. Die Gesellschaft zahlt, auch für die Ehrenamtlichen. |

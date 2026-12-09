@@ -56,4 +56,4 @@ Das Spital der Nuala vor dem Untertor wird in Stein gebaut, mit Saal, Kapelle un
 - [[Viertelband_Nordwest#1566 und 1591–1597 · Pest und Hexenprozesse]]
 - [[Viertelband_Nordwest#1811–1817 · Krankenpflege und Klosterstube]]
 - [[Viertelband_Nordwest#Die Straßen]]
-- [[Zahlenregister#4 · Nahverkehr]]
+- [[Zahlenregister#7 · Kultur und Medien]]

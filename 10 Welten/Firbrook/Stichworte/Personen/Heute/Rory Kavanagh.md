@@ -15,10 +15,10 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-40 Jahre · Hallensprecher · Arena und Arenapark · Unterstadt
+40 Jahre · Hallensprecher beim Eishockey · Arena und Arenapark · Unterstadt
 
 ## Stichworte
-- sagt bei Eishockey und Handball die Tore an, mit einer Stimme, die man bis zur Burg hört, und hat für jeden Spieler der Heimmannschaft einen eigenen Ruf
+- sagt bei den Heimspielen der Eishockeymannschaft die Tore an, mit einer Stimme, die man bis zur Burg hört, und hat für jeden Spieler der Heimmannschaft einen eigenen Ruf
 - Hat als Junge in der alten Halle der 1970er auf den Rängen gestanden und die Tore mitgerufen, bis man ihm das Mikrofon gab
 
 ## Verbunden mit

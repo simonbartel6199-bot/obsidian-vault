@@ -1338,7 +1338,7 @@
   "name": "Ralph Cartwright",
   "alter": 60,
   "rolle": "Uhrmacher",
-  "text": "Werkstatt in einer Gasse gleich hinter dem Rathaus; zieht jeden Montag das Uhrwerk im Uhrenturm auf, wie sein Vater es tat. Wenn die Glocke von 1612 eine Minute zu spät schlägt, rufen die Leute ihn an, nicht das Rathaus, und er ist meistens schon unterwegs.",
+  "text": "Werkstatt in einer Gasse gleich hinter dem Rathaus; zieht jeden Montag das Uhrwerk im Uhrenturm auf, wie sein Vater es tat. Wenn die Glocke von 1612 eine Minute zu spät schlägt, rufen die Leute ihn an, nicht das Rathaus, und er ist meistens schon unterwegs. Ist am Werk etwas gebrochen, holt er Geoffrey Wynn aus der Köhlergasse.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Am Hauptplatz",
   "kopf": [
@@ -1368,7 +1368,7 @@
   "name": "Renaud Konstantinou",
   "alter": 51,
   "rolle": "Leiter der Tourist-Information",
-  "text": "Sohn eines Konditors aus der Altstadt; fing mit 16 als Laufbursche in der Kurverwaltung an und hat das Haus der Säumer seitdem nicht mehr verlassen. Sammelt alte Kurprospekte (Themenband Sehenswürdigkeiten und Tourismus).",
+  "text": "Sohn eines Konditors aus der Altstadt; fing mit 16 als Laufbursche in der Kurverwaltung an und hat das Haus der Säumer seitdem nicht mehr verlassen. Sammelt alte Kurprospekte.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Am Hauptplatz",
   "kopf": [
@@ -1848,7 +1848,7 @@
   "name": "Geoffrey Wynn",
   "alter": 65,
   "rolle": "Uhrmacher",
-  "text": "in der Köhlergasse, wartet die Uhr am Rathaus und die Turmuhren der Stadt und repariert alles, was tickt.",
+  "text": "in der Köhlergasse, wartet und repariert das Uhrwerk am Rathaus, das Ralph Cartwright jeden Montag aufzieht, dazu die Turmuhren der Stadt und alles, was tickt.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "In den Gassen",
   "kopf": [
@@ -6137,8 +6137,8 @@
  {
   "name": "Rory Kavanagh",
   "alter": 40,
-  "rolle": "Hallensprecher",
-  "text": "sagt bei Eishockey und Handball die Tore an, mit einer Stimme, die man bis zur Burg hört, und hat für jeden Spieler der Heimmannschaft einen eigenen Ruf. Hat als Junge in der alten Halle der 1970er auf den Rängen gestanden und die Tore mitgerufen, bis man ihm das Mikrofon gab.",
+  "rolle": "Hallensprecher beim Eishockey",
+  "text": "sagt bei den Heimspielen der Eishockeymannschaft die Tore an, mit einer Stimme, die man bis zur Burg hört, und hat für jeden Spieler der Heimmannschaft einen eigenen Ruf. Hat als Junge in der alten Halle der 1970er auf den Rängen gestanden und die Tore mitgerufen, bis man ihm das Mikrofon gab.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Arena und Arenapark",
   "kopf": [
@@ -6195,21 +6195,6 @@
   "art": "prosa"
  },
  {
-  "name": "Airell Paquette",
-  "alter": 54,
-  "rolle": "Stadionsprecher von Firbrook Athletic",
-  "text": "spricht seit 1998 im Stadion, im Hauptberuf Fahrlehrer. Liest die Aufstellung mit so langen Pausen, dass die Kurve jeden Namen vor ihm ruft, und gibt nach dem Heimtor das Zeichen für die Dampflokpfeife.",
-  "band": "Buch_der_Menschen_Firbrook",
-  "abschnitt": "Arena und Arenapark",
-  "kopf": [
-   "Buch der Menschen Firbrooks *(Entwurf)*",
-   "Unterstadt",
-   "Arena und Arenapark"
-  ],
-  "zeile": 996,
-  "art": "prosa"
- },
- {
   "name": "Éamonn Kearney",
   "alter": 64,
   "rolle": "Küster der Feldkirche",
@@ -6221,7 +6206,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1016,
+  "zeile": 1014,
   "art": "prosa"
  },
  {
@@ -6236,7 +6221,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1018,
+  "zeile": 1016,
   "art": "prosa"
  },
  {
@@ -6251,7 +6236,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1020,
+  "zeile": 1018,
   "art": "prosa"
  },
  {
@@ -6266,7 +6251,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1022,
+  "zeile": 1020,
   "art": "prosa"
  },
  {
@@ -6281,7 +6266,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1024,
+  "zeile": 1022,
   "art": "prosa"
  },
  {
@@ -6296,7 +6281,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1026,
+  "zeile": 1024,
   "art": "prosa"
  },
  {
@@ -6311,7 +6296,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1028,
+  "zeile": 1026,
   "art": "prosa"
  },
  {
@@ -6326,7 +6311,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1030,
+  "zeile": 1028,
   "art": "prosa",
   "titel": "Pfarrerin"
  },
@@ -6342,7 +6327,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1032,
+  "zeile": 1030,
   "art": "prosa"
  },
  {
@@ -6357,7 +6342,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1034,
+  "zeile": 1032,
   "art": "prosa"
  },
  {
@@ -6372,7 +6357,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1044,
+  "zeile": 1042,
   "art": "prosa"
  },
  {
@@ -6387,7 +6372,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1046,
+  "zeile": 1044,
   "art": "prosa"
  },
  {
@@ -6402,7 +6387,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1048,
+  "zeile": 1046,
   "art": "prosa"
  },
  {
@@ -6417,7 +6402,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1050,
+  "zeile": 1048,
   "art": "prosa"
  },
  {
@@ -6432,7 +6417,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1052,
+  "zeile": 1050,
   "art": "prosa"
  },
  {
@@ -6447,7 +6432,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1054,
+  "zeile": 1052,
   "art": "prosa"
  },
  {
@@ -6462,7 +6447,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1056,
+  "zeile": 1054,
   "art": "prosa"
  },
  {
@@ -6477,7 +6462,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1058,
+  "zeile": 1056,
   "art": "prosa"
  },
  {
@@ -6492,7 +6477,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1060,
+  "zeile": 1058,
   "art": "prosa"
  },
  {
@@ -6507,7 +6492,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1062,
+  "zeile": 1060,
   "art": "prosa"
  },
  {
@@ -6522,7 +6507,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1072,
+  "zeile": 1070,
   "art": "prosa"
  },
  {
@@ -6537,7 +6522,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1074,
+  "zeile": 1072,
   "art": "prosa"
  },
  {
@@ -6552,7 +6537,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1076,
+  "zeile": 1074,
   "art": "prosa"
  },
  {
@@ -6567,7 +6552,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1078,
+  "zeile": 1076,
   "art": "prosa"
  },
  {
@@ -6582,7 +6567,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1080,
+  "zeile": 1078,
   "art": "prosa"
  },
  {
@@ -6597,7 +6582,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1082,
+  "zeile": 1080,
   "art": "prosa"
  },
  {
@@ -6612,7 +6597,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1084,
+  "zeile": 1082,
   "art": "prosa"
  },
  {
@@ -6627,7 +6612,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1086,
+  "zeile": 1084,
   "art": "prosa"
  },
  {
@@ -6642,7 +6627,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1088,
+  "zeile": 1086,
   "art": "prosa"
  },
  {
@@ -6657,7 +6642,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1090,
+  "zeile": 1088,
   "art": "prosa"
  },
  {
@@ -6672,7 +6657,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1100,
+  "zeile": 1098,
   "art": "prosa"
  },
  {
@@ -6687,7 +6672,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1102,
+  "zeile": 1100,
   "art": "prosa"
  },
  {
@@ -6702,7 +6687,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1104,
+  "zeile": 1102,
   "art": "prosa"
  },
  {
@@ -6717,7 +6702,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1106,
+  "zeile": 1104,
   "art": "prosa"
  },
  {
@@ -6732,7 +6717,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1108,
+  "zeile": 1106,
   "art": "prosa"
  },
  {
@@ -6747,7 +6732,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1110,
+  "zeile": 1108,
   "art": "prosa"
  },
  {
@@ -6762,7 +6747,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1112,
+  "zeile": 1110,
   "art": "prosa"
  },
  {
@@ -6777,7 +6762,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1114,
+  "zeile": 1112,
   "art": "prosa"
  },
  {
@@ -6792,7 +6777,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1116,
+  "zeile": 1114,
   "art": "prosa"
  },
  {
@@ -6807,7 +6792,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1118,
+  "zeile": 1116,
   "art": "prosa"
  },
  {
@@ -6822,7 +6807,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1128,
+  "zeile": 1126,
   "art": "prosa"
  },
  {
@@ -6837,7 +6822,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1130,
+  "zeile": 1128,
   "art": "prosa"
  },
  {
@@ -6852,7 +6837,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1132,
+  "zeile": 1130,
   "art": "prosa"
  },
  {
@@ -6867,7 +6852,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1134,
+  "zeile": 1132,
   "art": "prosa"
  },
  {
@@ -6882,14 +6867,29 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1136,
+  "zeile": 1134,
   "art": "prosa"
  },
  {
   "name": "Stacey Carlisle",
   "alter": 43,
-  "rolle": "Stadionsprecherin",
-  "text": "sagt an Spieltagen die Aufstellung und die Tore an und arbeitet unter der Woche bei der Stadtverwaltung. Ihre Stimme erkennt die ganze Stadt.",
+  "rolle": "Hallensprecherin beim Handball",
+  "text": "sagt bei den Heimspielen der Handballfrauen von Firbrook HK in der Arena die Tore an und arbeitet unter der Woche bei der Stadtverwaltung. Ihre Stimme erkennt die ganze Stadt.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Stadion und Festwiese",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Kirchacker",
+   "Stadion und Festwiese"
+  ],
+  "zeile": 1136,
+  "art": "prosa"
+ },
+ {
+  "name": "Airell Paquette",
+  "alter": 54,
+  "rolle": "Stadionsprecher von Firbrook Athletic",
+  "text": "spricht seit 1998 im Stadion, im Hauptberuf Fahrlehrer. Liest die Aufstellung mit so langen Pausen, dass die Kurve jeden Namen vor ihm ruft, und gibt nach dem Heimtor das Zeichen für die Dampflokpfeife.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Stadion und Festwiese",
   "kopf": [
@@ -12387,7 +12387,7 @@
   "name": "Marco Ferraro",
   "alter": 47,
   "rolle": "36 Straßenverkehr, Zulassung und Führerscheine",
-  "text": "Autonarr und Mitglied im Automobilclub; muss die Bergrennen genehmigen, die er selbst gern fahren würde",
+  "text": "Autonarr und Mitglied im Automobilclub; muss die Sperrungen für die Rennwochenenden am Ring genehmigen und würde selbst gern mitfahren",
   "band": "Organisationsband_Stadtverwaltung",
   "abschnitt": "6 · Personal",
   "kopf": [
@@ -17354,7 +17354,7 @@
  {
   "name": "Megan Bramwell",
   "alter": 39,
-  "rolle": "Stationsleiterin im Bettenhaus",
+  "rolle": "Bereichsleitung Frauenheilkunde und Geburtshilfe",
   "text": "erzählt den neuen Schülerinnen jedes Jahr die Geschichte von der Pest und von Nuala, deren Namen ihre Station trägt.",
   "band": "Themenband_Bildung",
   "abschnitt": "4 · Berufliche Bildung",
@@ -17831,7 +17831,7 @@
   "name": "Priya Kennedy",
   "alter": 38,
   "rolle": "Gartenfeld",
-  "text": "Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie · drei: am Bahnhofsplatz 1, am Proinsiasplatz 3, an der Herluinstraße 116",
+  "text": "Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie · drei: an der De-la-Haye-Straße 13, am Proinsiasplatz 3, an der Herluinstraße 116",
   "band": "Themenband_Gesundheitsversorgung",
   "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
   "kopf": [
@@ -17845,7 +17845,7 @@
   "name": "Solène Mercier",
   "alter": 35,
   "rolle": "Gartenfeld",
-  "text": "Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie · drei: am Bahnhofsplatz 1, am Proinsiasplatz 3, an der Herluinstraße 116",
+  "text": "Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie · drei: an der De-la-Haye-Straße 13, am Proinsiasplatz 3, an der Herluinstraße 116",
   "band": "Themenband_Gesundheitsversorgung",
   "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
   "kopf": [
@@ -17859,7 +17859,7 @@
   "name": "Aurélie Chevalier-Brandt",
   "alter": 44,
   "rolle": "Gartenfeld",
-  "text": "Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie · drei: am Bahnhofsplatz 1, am Proinsiasplatz 3, an der Herluinstraße 116",
+  "text": "Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie · drei: an der De-la-Haye-Straße 13, am Proinsiasplatz 3, an der Herluinstraße 116",
   "band": "Themenband_Gesundheitsversorgung",
   "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
   "kopf": [
@@ -17873,7 +17873,7 @@
   "name": "Teodora Vasileiou",
   "alter": 41,
   "rolle": "Gartenfeld",
-  "text": "Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie · drei: am Bahnhofsplatz 1, am Proinsiasplatz 3, an der Herluinstraße 116",
+  "text": "Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie · drei: an der De-la-Haye-Straße 13, am Proinsiasplatz 3, an der Herluinstraße 116",
   "band": "Themenband_Gesundheitsversorgung",
   "abschnitt": "4 · Praxen und Apotheken in den Vierteln",
   "kopf": [
@@ -19520,7 +19520,7 @@
   "name": "Lola Caron",
   "alter": 33,
   "rolle": "Organistin im Lichtspielhaus",
-  "text": "lernte an der Musikschule Klavier und durfte 2014 als Schülerin als Erste auf der wieder spielbaren Kinoorgel üben; spielt jeden Monat zum Stummfilm und sieht sich den Film vorher nie an, sondern spielt, was sie auf der Leinwand sieht.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "4 · Das Kino",
   "kopf": [
@@ -19549,7 +19549,7 @@
   "name": "Leonard Fink",
   "alter": 60,
   "rolle": "Leiter der Stadtbibliothek",
-  "text": "war Lehrer für Deutsch und Geschichte an den MacCorquodale-Schulen und übernahm die Bibliothek mit fünfzig. Schreibt jeden Monat einen Zettel „Gelesen und für gut befunden“ an die Tür und führt eine Liste der Bücher, die seit 1894 nie ausgeliehen wurden.",
+  "text": "Buch der Menschen Firbrooks, Neustadt.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Die Stadtbibliothek",
   "kopf": [
@@ -19676,7 +19676,7 @@
   "name": "Mafalda Goldschmidt",
   "alter": 49,
   "rolle": "Verlegerin des Firbrook Herald",
-  "text": "fünfte Generation der Verlegerfamilie; fing als Fotografin im eigenen Haus an. Verkauft samstags früh selbst am Kiosk am Untertor, um zu hören, was die Leute über die Titelseite sagen.",
+  "text": "Buch der Menschen Firbrooks, Neustadt.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "9 · Die Tageszeitung",
   "kopf": [
@@ -19809,7 +19809,7 @@
   "name": "Aodhán Clément",
   "alter": 52,
   "rolle": "Geschäftsführer von Antenne Firwater",
-  "text": "kam 1996 als Volontär zum Sender und kaufte 2010 die Mehrheit der GmbH. Spricht die Werbespots der Geschäfte aus dem Tal bis heute selbst; wer ihn im Laden trifft, hört die Stimme aus dem Radio und kauft trotzdem. Moderiert sonntags den Frühschoppen.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Sport live",
   "kopf": [
@@ -19824,7 +19824,7 @@
   "name": "Ewan Gendron",
   "alter": 35,
   "rolle": "Moderator der Morgensendung",
-  "text": "war Bäcker, bevor er zum Radio kam, und steht deshalb um vier ohne Wecker auf. Bringt jeden Freitag Brötchen ins Studio und sagt nie, aus welcher Bäckerei, damit keine beleidigt ist.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Sport live",
   "kopf": [
@@ -19839,7 +19839,7 @@
   "name": "Wenna Robichaud",
   "alter": 47,
   "rolle": "Moderatorin am Vormittag",
-  "text": "führt die Tauschbörse seit fünfzehn Jahren und weiß noch, wer 2014 den Kachelofen genommen hat. Vermittelt nebenbei Ehen, sagt sie; nachgewiesen ist eine.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Sport live",
   "kopf": [
@@ -19854,7 +19854,7 @@
   "name": "Nye Smith",
   "alter": 66,
   "rolle": "Moderator am Mittag",
-  "text": "dienstältester Sprecher, seit 1989 dabei. Hat nie ein Gasthaus schlecht gemacht und isst das Tagesgericht hinterher wirklich.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Sport live",
   "kopf": [
@@ -19869,7 +19869,7 @@
   "name": "Lenja Donner",
   "alter": 25,
   "rolle": "Moderatorin am Nachmittag",
-  "text": "hat außerhalb studiert und ist zurückgekommen. Geht mit einem Handrekorder auf jedes Vereinsfest und nimmt die Gäste für den Adventskalender selbst auf, am liebsten in deren Küche.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Sport live",
   "kopf": [
@@ -19884,7 +19884,7 @@
   "name": "Lucy Seefried",
   "alter": 31,
   "rolle": "Moderatorin am Feierabend",
-  "text": "fährt selbst jeden Tag mit dem Rad zum Studio und berichtet über einen Verkehr, den sie nie erlebt. Kennt die Kennzeichen der Traktoren auswendig.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Sport live",
   "kopf": [
@@ -19899,7 +19899,7 @@
   "name": "Ceridwen Siegfried",
   "alter": 62,
   "rolle": "Moderatorin am Abend",
-  "text": "moderiert Abendlicht mit Musik aus dem Tal. Hat mit fünfzig an der Volkshochschule bei Marc Cook Gälisch gelernt und spricht einmal die Woche eine Stunde auf Gälisch, die einzige Sendung im Tal in dieser Sprache.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Sport live",
   "kopf": [
@@ -19914,7 +19914,7 @@
   "name": "Gwion Lessard",
   "alter": 28,
   "rolle": "Reporter vom Spielfeldrand und Stimme des Vorprogramms im Stadion",
-  "text": "hat als Kind beim Torwandschießen im Stadion nie getroffen und lässt jetzt andere schießen. Seine Stimme ist bei Heimspielen lauter als die Fankurve, behauptet zumindest die Kurve.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Sport live",
   "kopf": [
@@ -19929,7 +19929,7 @@
   "name": "Amos Rezaei",
   "alter": 39,
   "rolle": "Kommentator Fußball",
-  "text": "spielte in der Jugend Eishockey, bis ihm mit neunzehn das Knie kaputtging. Führt die Statistik seit 2008 in Heften aus Papier.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Sport live",
   "kopf": [
@@ -19944,7 +19944,7 @@
   "name": "Naama Rosenberg",
   "alter": 42,
   "rolle": "Kommentatorin Fußball",
-  "text": "kommentiert neben Amos die Heimspiele von Firbrook Athletic. Liest vor dem Spiel die Aufstellung des Gegners in dessen Aussprache vor, was keiner von ihr verlangt.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Sport live",
   "kopf": [
@@ -19959,7 +19959,7 @@
   "name": "Sina Ellis",
   "alter": 23,
   "rolle": "Reporterin vom Spielfeldrand beim Handball",
-  "text": "studiert außerhalb Sport und fährt zu jedem Heimspiel heim. Interviewt die Spielerinnen in der Halbzeit noch außer Atem und lässt sie ausreden, auch wenn es dauert.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Sport live",
   "kopf": [
@@ -19974,7 +19974,7 @@
   "name": "Muireann Lafrance",
   "alter": 25,
   "rolle": "Kommentatorin Handball",
-  "text": "stand in der Jugend von Firbrook HK im Tor. Erkennt am Anlauf, wohin geworfen wird, und sagt es eine halbe Sekunde vorher an; meistens stimmt es.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Sport live",
   "kopf": [
@@ -19989,7 +19989,7 @@
   "name": "Seren Comeau",
   "alter": 22,
   "rolle": "Kommentatorin Handball",
-  "text": "macht die Zahlen: Wurfquoten, Paraden, Zeitstrafen. Hat für jede Spielerin ein eigenes Blatt und liest im Notfall daraus Geburtstage vor.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Sport live",
   "kopf": [
@@ -20169,7 +20169,7 @@
   "name": "Fionnuala Arsenault",
   "alter": 58,
   "rolle": "Geschäftsführerin und Programmchefin von Kanal 9",
-  "text": "gründete den Sender 2003 mit zwei Kameras und einem gebrauchten Schnittplatz. Schaut jede Sendung des Tages abends noch einmal an und hängt am nächsten Morgen genau einen Zettel ans Schwarze Brett.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Samstag und Sonntag",
   "kopf": [
@@ -20184,7 +20184,7 @@
   "name": "Ffion Landry",
   "alter": 32,
   "rolle": "Moderatorin der Frühschicht",
-  "text": "redet schnell und lacht über ihre eigenen Versprecher, und die Zuschauer schreiben ihr, welcher ihnen am besten gefallen hat.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Samstag und Sonntag",
   "kopf": [
@@ -20199,7 +20199,7 @@
   "name": "Étienne Menzies",
   "alter": 47,
   "rolle": "Moderator der Frühschicht",
-  "text": "ist mit einer Försterin verheiratet und erklärt bei jedem Kamerabild vom Pass, welcher Baum gerade Schnee trägt, weil er es zu Hause jeden Abend hört.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Samstag und Sonntag",
   "kopf": [
@@ -20214,7 +20214,7 @@
   "name": "Bronwen Lachance",
   "alter": 39,
   "rolle": "Sprecherin der Mittagspost",
-  "text": "liest die Nachrichten im Stehen und hat in zehn Jahren keinen Satz zweimal angefangen.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Samstag und Sonntag",
   "kopf": [
@@ -20229,7 +20229,7 @@
   "name": "Gwilym Thériault",
   "alter": 49,
   "rolle": "Sprecher von Abendschau und Nachtausgabe",
-  "text": "hält bei jeder Abendschau dieselbe Brille in der Hand und setzt sie nie auf.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Samstag und Sonntag",
   "kopf": [
@@ -20244,7 +20244,7 @@
   "name": "Delphine Urquhart",
   "alter": 60,
   "rolle": "Sprecherin von Abendschau und Nachtausgabe",
-  "text": "kam nach zwanzig Jahren beim Herald zu Kanal 9 und schreibt ihre Texte bis heute zuerst mit dem Bleistift.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Samstag und Sonntag",
   "kopf": [
@@ -20259,7 +20259,7 @@
   "name": "Gaston Mackenzie",
   "alter": 68,
   "rolle": "Moderator von Herzlich gratuliert! und Erzähl mal!",
-  "text": "war dreißig Jahre Lokalreporter für die Dörfer und kennt die Hälfte der Leute, denen er gratuliert, aus seinen alten Artikeln. Bei Erzähl mal! sagt er fast nichts und lässt die Pausen stehen.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Samstag und Sonntag",
   "kopf": [
@@ -20274,7 +20274,7 @@
   "name": "Mairead Boudreau",
   "alter": 41,
   "rolle": "Moderatorin von Über den Zaun",
-  "text": "stellt die Fälle vor, die Schiedsmann Ardal Frey schlichtet, und zählt die Sekunden bis zum Händedruck; der Rekord hängt im Studio.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Samstag und Sonntag",
   "kopf": [
@@ -20289,7 +20289,7 @@
   "name": "Morwenna Paradis",
   "alter": 46,
   "rolle": "Quizmeisterin von Kanal 9",
-  "text": "moderiert Was war gestern?, den Pokalabend und Samstag im Kurhaus. Ruft jeden Morgen um sieben in der Rathauskantine an und hat die Belege für jede Antwort in Ordnern seit 2011.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Samstag und Sonntag",
   "kopf": [
@@ -20304,7 +20304,7 @@
   "name": "Cormac Beaulieu",
   "alter": 34,
   "rolle": "Puppenspieler der Bärenbande",
-  "text": "spricht und spielt alle fünf Bären selbst. Hat einmal bei einem Ausfall die Mittagspost mit einem Bären auf der Hand angekündigt; seitdem ist das verboten, aber unvergessen.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Samstag und Sonntag",
   "kopf": [
@@ -20319,7 +20319,7 @@
   "name": "Amélie Galbraith",
   "alter": 37,
   "rolle": "Meteorologin, Gipfelwetter",
-  "text": "steht jeden Abend auf der Terrasse der Bergstation, auch bei Sturm, mit einer Mütze aus dem Fundbüro, und sagt nie „Wetter“, wenn sie „Lage“ sagen kann.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Samstag und Sonntag",
   "kopf": [
@@ -20334,7 +20334,7 @@
   "name": "Lachlan Thibodeau",
   "alter": 51,
   "rolle": "Sportreporter, Moderator des Stammtischs",
-  "text": "kommentiert Breitensport mit dem Ernst eines Pokalfinales und sitzt sonntags mit am Stammtisch, ohne Pult und ohne Karten.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Samstag und Sonntag",
   "kopf": [
@@ -20349,7 +20349,7 @@
   "name": "Ciarán Doucet",
   "alter": 30,
   "rolle": "Sportreporter am Spielfeldrand",
-  "text": "stand selbst lange im Tor einer Kreisligamannschaft und kennt die Rückennummern aller Mannschaften im Tal.",
+  "text": "Buch der Menschen Firbrooks, Gartenfeld.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "Samstag und Sonntag",
   "kopf": [
@@ -20560,7 +20560,7 @@
   "name": "Renaud Konstantinou",
   "alter": 51,
   "rolle": "Leiter der Tourist-Information",
-  "text": "Sohn eines Konditors aus der Altstadt; fing mit 16 als Laufbursche in der Kurverwaltung an und hat das Haus der Säumer seitdem nicht mehr verlassen. Sammelt alte Kurprospekte.",
+  "text": "Buch der Menschen Firbrooks, Neustadt.",
   "band": "Themenband_Sehenswuerdigkeiten_und_Tourismus",
   "abschnitt": "12 · Tourist-Information und Führungen",
   "kopf": [
@@ -25780,20 +25780,6 @@
   "art": "zelle"
  },
  {
-  "name": "Airell Paquette",
-  "alter": 54,
-  "rolle": "Arena und Arenapark",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 598,
-  "art": "zelle"
- },
- {
   "name": "Marit Leclerc",
   "alter": 37,
   "rolle": "Arena und Arenapark",
@@ -25804,7 +25790,7 @@
    "Viertelband Unterstadt (Nord)",
    "13 · Menschen"
   ],
-  "zeile": 599,
+  "zeile": 598,
   "art": "zelle"
  },
  {
@@ -25818,7 +25804,7 @@
    "Viertelband Unterstadt (Nord)",
    "13 · Menschen"
   ],
-  "zeile": 600,
+  "zeile": 599,
   "art": "zelle"
  },
  {
@@ -25832,7 +25818,7 @@
    "Viertelband Unterstadt (Nord)",
    "13 · Menschen"
   ],
-  "zeile": 601,
+  "zeile": 600,
   "art": "zelle"
  },
  {
@@ -27166,6 +27152,20 @@
   "art": "zelle"
  },
  {
+  "name": "Airell Paquette",
+  "alter": 54,
+  "rolle": "Stadion und Festwiese",
+  "text": "",
+  "band": "Viertelband_Ost",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Kirchacker (Ost)",
+   "13 · Menschen"
+  ],
+  "zeile": 583,
+  "art": "zelle"
+ },
+ {
   "name": "Federica Bianchi",
   "alter": 39,
   "rolle": "Stadion und Festwiese",
@@ -27176,7 +27176,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 583,
+  "zeile": 584,
   "art": "zelle"
  },
  {
@@ -27190,7 +27190,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 584,
+  "zeile": 585,
   "art": "zelle"
  },
  {
@@ -27204,7 +27204,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 585,
+  "zeile": 586,
   "art": "zelle"
  },
  {
@@ -27218,7 +27218,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 586,
+  "zeile": 587,
   "art": "zelle"
  },
  {

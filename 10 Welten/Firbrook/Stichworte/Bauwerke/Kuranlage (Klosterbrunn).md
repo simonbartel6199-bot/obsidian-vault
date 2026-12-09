@@ -57,4 +57,4 @@ Baujahre 1834 (Badehaus), 1892–1895 (Trinkhalle mit Wandelhalle), 1895 (Brunne
   - [[Viertelband_Nordwest#Das Brunnenhaus an der Quelle]]
   - [[Viertelband_Nordwest#Adressen]]
 - [[Zahlenregister]]
-  - [[Zahlenregister#4 · Nahverkehr]]
+  - [[Zahlenregister#7 · Kultur und Medien]]

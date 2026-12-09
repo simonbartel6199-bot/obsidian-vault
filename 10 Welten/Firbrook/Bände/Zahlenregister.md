@@ -8,7 +8,7 @@
 
 **Gliederung:** nach Sachgebiet.
 
-**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes. **Abkürzungen der Fundstellen:** SB = Stadtband · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · FP Fw = Fuhrparkdokument Feuerwehr · TB NV = Themenband Nahverkehr · TB WuH = Themenband Wirtschaft und Handel · TB ST = Themenband Sehenswürdigkeiten und Tourismus · TB KuM = Themenband Kultur und Medien · BkV = Buch der kleinen Vereine · PB Fw = Personenband Feuerwehr · ZR = dieses Register (führt selbst).
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes. **Abkürzungen der Fundstellen:** SB = Stadtband · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · FP Fw = Fuhrparkdokument Feuerwehr · TB NV = Themenband Nahverkehr · TB WuH = Themenband Wirtschaft und Handel · TB ST = Themenband Sehenswürdigkeiten und Tourismus · TB KuM = Themenband Kultur und Medien · OB SV = Organisationsband Stadtverwaltung · GF = Gebäudeführer · BkV = Buch der kleinen Vereine · PB Fw = Personenband Feuerwehr · ZR = dieses Register (führt selbst).
 
 *Eintragsregeln: `Leitfaden Register und Chroniken.md`, Abschnitt 2 · `Leitfaden Worldbuilding.md`, Abschnitt 6 und 7.*
 
@@ -123,14 +123,34 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Mitglieder Eisenbahnfreunde Firbrook (aktiv) | rund 120 (25) | Mitglieder | BkV 3 |
 | Kabinen der Seilbahn | 4 | Kabinen, je ca. 60 Personen | TB NV 1 |
 | Beschäftigte der Verkehrsbetriebe | ca. 315 | Personen | TB NV 1 |
+| Einzelfahrt, 90 Minuten | 2,00 | € | TB NV 8 |
+| Tageskarte | 4,50 | € | TB NV 8 |
+| Monatskarte | 29 | € | TB NV 8 |
+| Jahreskarte | 290 | € | TB NV 8 |
+| Schülerkarte | 15 | € je Monat | TB NV 8 |
+| Sozialticket | 12 | € je Monat | TB NV 8 |
+| Seilbahn, Berg- und Talfahrt | 14 | €, Kinder 7 € | TB NV 8 |
+| Seilbahn, einfache Fahrt | 8 | € | TB NV 8 |
+| Seilbahn, Saisonkarte | 120 | € | TB NV 8 |
+| Dampfzug | 12 | €, Kinder 6 € | TB NV 8 |
+
+## 5 · Wirtschaft und Arbeit
+
+| Gegenstand | Wert | Einheit | Fundstelle |
+|---|---|---|---|
 | Arbeitsplätze in der Stadt | rund 16.900 | Arbeitsplätze | TB WuH 1, Gesellschaftsstruktur 1 |
 | davon ohne festen Ort | rund 4.460 | Arbeitsplätze | TB WuH 1 |
 | Gewerbegebiet Isabeaustraße | rund 40 / rund 2.500 / rund 6 | Betriebe / Beschäftigte / ha | TB WuH 1, 8 |
 | Auspendler aus der Stadt | rund 2.600 | Personen | Gesellschaftsstruktur 1, SB 6 |
 | Saisonkräfte Advent / Winter / Sommer / Jahresmittel | rund 1.200 / 400 / 300 / 500 | Personen | TB WuH 12, Gesellschaftsstruktur 1 |
+
+## 6 · Gäste und Tourismus
+
+| Gegenstand | Wert | Einheit | Fundstelle |
+|---|---|---|---|
 | Gästebetten | rund 5.000 | Betten | TB ST 1 |
 | davon Hotels / Pensionen, Lodges, Gasthauszimmer / Gästehaus, Jugendherberge, Burg / Berggasthäuser / Ferienwohnungen und Privatzimmer | rund 1.535 / 305 / 112 / 120 / 2.930 | Betten | TB ST 1 |
-| Stellplätze Campingplatz am Ring | rund 600 | Stellplätze | TB ST 1 |
+| Stellplätze Campingplatz am Ring | rund 1.200 | Stellplätze | TB ST 1 |
 | Übernachtungen | rund 1 Mio. | im Jahr | TB ST 1 |
 | Gäste (Ankünfte) | rund 290.000 | im Jahr | TB ST 1 |
 | Tagesgäste | rund 1,5 Mio. | im Jahr | TB ST 1 |
@@ -142,10 +162,20 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Fahrgäste Dampfzug | rund 12.000 | im Jahr | TB ST 9 |
 | Besucher Schaubergwerk Candlewick | rund 30.000 | im Jahr | TB ST 10 |
 | Übernachtungen Advent / Winter / Sommer / übrige Wochen | rund 150.000 / 300.000 / 450.000 / 100.000 | im Jahr | TB ST 11 |
-| Auslastung der Betten | gut 55 | % im Mittel | TB ST 11 |
+| Auslastung der Betten | knapp 55 | % im Mittel | TB ST 11 |
 | Stadtführung | 8 (Gästekarte 6, Kinder frei) | € | TB ST 2, 12 |
 | Personal Tourist-Information | rund 8, im Advent rund 14 | Personen | TB ST 12 |
 | Ruhe am Ring | sonntags ab 18 | Uhr | TB ST 13, OB Rennstrecke |
+| Herkunft der Gäste: eigenes Land / Ausland | rund zwei Drittel / ein Drittel | – | TB ST 11 |
+| Eintritt Schaubergwerk / Führung Caisteal Nèill | 8 (Gästekarte 7, Kinder 4) / 4 (Gästekarte 3) | € | TB ST 10 |
+| Gäste mit Anreise per Bahn | rund ein Drittel (Advent fast die Hälfte), rund 100.000 | im Jahr | TB ST 9 |
+| Zuschauer Ring: große Serien / Rennen des Clubs / Besucher im Jahr | rund 45.000 / 8.000 / 400.000 | je Wochenende bzw. im Jahr | TB ST 8, GF ST-44 |
+| Eintritt Ring Club: Tageskarte / Tribüne; Führung; Eisbahn | 25 / 40; 12 (Gästekarte 10); 5 | € | TB ST 8 |
+
+## 7 · Kultur und Medien
+
+| Gegenstand | Wert | Einheit | Fundstelle |
+|---|---|---|---|
 | Kulturhaushalt der Stadt | rund 3 Mio. (rund 80 je Einwohner) | € im Jahr | TB KuM 1 |
 | Arbeitsplätze Kultur und Medien (davon Medien) | rund 220 (110) | Arbeitsplätze | TB KuM 1 |
 | Ehrenamt in der Kultur | rund 1.500 | Personen | TB KuM 1 |
@@ -168,25 +198,10 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Firbrook Herald: gedruckt / Abos im Netz | rund 9.000 / rund 3.000 | Exemplare | TB KuM 9 |
 | Firbrook Herald: Beschäftigte | rund 35 | Personen | TB KuM 9 |
 | Firbrook Herald: Kiosk / Samstag / Abo | 2,20 / 2,80 / rund 38 | € (Abo im Monat) | TB KuM 9 |
-| Firbrook Woche: Auflage | rund 19.500 | Exemplare je Woche | TB KuM 10 |
+| Firbrook Woche: Auflage | rund 17.500 | Exemplare je Woche | TB KuM 10 |
 | Firbrook Woche: Beschäftigte / Austräger | rund 6 / rund 80 | Personen | TB KuM 10 |
 | Antenne Firwater: Beschäftigte | rund 25 | Personen | TB KuM 11 |
 | Antenne Firwater: Hörer am Werktag | rund 12.000 | Personen | TB KuM 11 |
 | Kanal 9: Beschäftigte | rund 45 | Personen | TB KuM 12 |
 | Kanal 9: Zuschauer der Abendschau | rund 6.000 | Personen | TB KuM 12 |
 | Kulturhaushalt: drei Häuser / Museen / Zuschüsse / Veranstaltungen / Lichtspielhaus | rund 1,5 / 0,7 / 0,3 / 0,3 / 0,2 | Mio. € im Jahr | TB KuM 13 |
-| Herkunft der Gäste: eigenes Land / Ausland | rund zwei Drittel / ein Drittel | – | TB ST 11 |
-| Eintritt Schaubergwerk / Führung Caisteal Nèill | 8 (Gästekarte 7, Kinder 4) / 4 (Gästekarte 3) | € | TB ST 10 |
-| Gäste mit Anreise per Bahn | rund ein Drittel (Advent fast die Hälfte), rund 100.000 | im Jahr | TB ST 9 |
-| Zuschauer Ring: große Serien / Rennen des Clubs / Besucher im Jahr | rund 45.000 / 8.000 / 400.000 | je Wochenende bzw. im Jahr | TB ST 8, GF ST-44 |
-| Eintritt Ring Club: Tageskarte / Tribüne; Führung; Eisbahn | 25 / 40; 12 (Gästekarte 10); 5 | € | TB ST 8 |
-| Einzelfahrt, 90 Minuten | 2,00 | € | TB NV 8 |
-| Tageskarte | 4,50 | € | TB NV 8 |
-| Monatskarte | 29 | € | TB NV 8 |
-| Jahreskarte | 290 | € | TB NV 8 |
-| Schülerkarte | 15 | € je Monat | TB NV 8 |
-| Sozialticket | 12 | € je Monat | TB NV 8 |
-| Seilbahn, Berg- und Talfahrt | 14 | €, Kinder 7 € | TB NV 8 |
-| Seilbahn, einfache Fahrt | 8 | € | TB NV 8 |
-| Seilbahn, Saisonkarte | 120 | € | TB NV 8 |
-| Dampfzug | 12 | €, Kinder 6 € | TB NV 8 |

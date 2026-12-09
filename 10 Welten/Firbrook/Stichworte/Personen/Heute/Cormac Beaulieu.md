@@ -22,8 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat einmal bei einem Ausfall die Mittagspost mit einem Bären auf der Hand angekündigt; seitdem ist das verboten, aber unvergessen
 - Die Bärenbande
 - Kindersendung mit fünf Bären als Handpuppen
-- spricht und spielt alle fünf Bären selbst
-- Hat einmal bei einem Ausfall die Mittagspost mit einem Bären auf der Hand angekündigt; seitdem ist das verboten, aber unvergessen
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Gewerbe an der Bahn (Gartenfeld)]]

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - steht jeden Abend auf der Terrasse der Bergstation, auch bei Sturm, mit einer Mütze aus dem Fundbüro, und sagt nie „Wetter“, wenn sie „Lage“ sagen kann
 - Gipfelwetter
 - eine halbe Stunde Wetter, live von der Terrasse der Bergstation, bei jedem Wetter
-- steht jeden Abend auf der Terrasse der Bergstation, auch bei Sturm, mit einer Mütze aus dem Fundbüro, und sagt nie „Wetter“, wenn sie „Lage“ sagen kann
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Gewerbe an der Bahn (Gartenfeld)]]

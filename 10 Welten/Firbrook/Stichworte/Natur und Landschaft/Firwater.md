@@ -141,4 +141,4 @@ Fluss, *die* Firwater, 28 m; nach dem Tal benannt · aus dem Kranichsee durch di
   - [[Viertelband_West#In der Altwiek]]
   - … und 3 weitere Abschnitte
 - [[Zahlenregister]]
-  - [[Zahlenregister#4 · Nahverkehr]]
+  - [[Zahlenregister#7 · Kultur und Medien]]

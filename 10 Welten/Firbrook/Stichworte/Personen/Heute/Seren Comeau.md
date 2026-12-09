@@ -20,8 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - macht die Zahlen: Wurfquoten, Paraden, Zeitstrafen
 - Hat für jede Spielerin ein eigenes Blatt und liest im Notfall daraus Geburtstage vor
-- macht die Zahlen: Wurfquoten, Paraden, Zeitstrafen
-- Hat für jede Spielerin ein eigenes Blatt und liest im Notfall daraus Geburtstage vor
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Herluinstraße]]

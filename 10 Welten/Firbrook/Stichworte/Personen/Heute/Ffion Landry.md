@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - redet schnell und lacht über ihre eigenen Versprecher, und die Zuschauer schreiben ihr, welcher ihnen am besten gefallen hat
 - Frühschicht
 - Frühstücksfernsehen: Kamerabilder von Bergstation, Pass und Hauptplatz, Verkehr, Gäste auf dem Sofa; um halb acht Gymnastik mit einer Vorturnerin des TV Firbrook 1848
-- redet schnell und lacht über ihre eigenen Versprecher, und die Zuschauer schreiben ihr, welcher ihnen am besten gefallen hat
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Gewerbe an der Bahn (Gartenfeld)]] · [[Hauptplatz]]

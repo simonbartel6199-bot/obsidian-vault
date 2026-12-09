@@ -141,7 +141,7 @@
 - **Isolde Trelawny (52), Leiterin der Pflegeschule** — war zwanzig Jahre Pflegerin auf der Intensivstation und hat danach Pflegepädagogik studiert. Begrüßt jeden neuen Kurs in der Rotunde unter den Kränzen und gibt jedem eine Schere mit seinem Namen.
 - **Gwilym Bernhardt (41), Pflegepädagoge** — unterrichtet Anatomie und Notfälle und übt mit jedem Kurs einmal im Jahr mit der Rettungswache. Hat das Skelett im Übungszimmer „Nuala“ getauft.
 - **Muira Richard (34), Pflegepädagogin** — betreut die Auszubildenden in den Pflegeheimen und fährt dafür mit dem Rad zwischen Krankenhaus und Heimen hin und her.
-- **Megan Bramwell (39), Stationsleiterin im Bettenhaus** — erzählt den neuen Schülerinnen jedes Jahr die Geschichte von der Pest und von Nuala, deren Namen ihre Station trägt.
+- **Megan Bramwell (39), Bereichsleitung Frauenheilkunde und Geburtshilfe** — erzählt den neuen Schülerinnen jedes Jahr die Geschichte von der Pest und von Nuala, deren Namen ihre Station trägt.
 - **Lina Thiel (20), Auszubildende in der Pflege** — lernt im Pflegeheim und in der Pflegeschule am Krankenhaus.
 
 **Der Rettungsdienst.** Rettungshelfer und Rettungssanitäter lernen an der Rettungsdienstschule und auf der Wache. Notfallsanitäterinnen und Notfallsanitäter lernen drei Jahre an einer Berufsfachschule außerhalb des Tals, auf der Rettungswache am Krankenhaus als Lehrrettungswache und im Krankenhaus (Organisationsband Rettungsdienst). Catrin Lockwood leitet die Auszubildenden auf der Wache an, darunter Ngaio Parata im letzten Ausbildungsjahr.

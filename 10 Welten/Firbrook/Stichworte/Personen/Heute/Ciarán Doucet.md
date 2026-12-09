@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - stand selbst lange im Tor einer Kreisligamannschaft und kennt die Rückennummern aller Mannschaften im Tal
 - Flutlicht
 - Breitensport live: Kreisliga, Curling auf dem Kurparkteich, Volleyball und Basketball in der Dreifeldhalle
-- stand selbst lange im Tor einer Kreisligamannschaft und kennt die Rückennummern aller Mannschaften im Tal
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Gewerbe an der Bahn (Gartenfeld)]]

@@ -20,8 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hat als Kind beim Torwandschießen im Stadion nie getroffen und lässt jetzt andere schießen
 - Seine Stimme ist bei Heimspielen lauter als die Fankurve, behauptet zumindest die Kurve
-- hat als Kind beim Torwandschießen im Stadion nie getroffen und lässt jetzt andere schießen
-- Seine Stimme ist bei Heimspielen lauter als die Fankurve, behauptet zumindest die Kurve
+- Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Herluinstraße]]

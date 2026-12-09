@@ -15,14 +15,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-43 Jahre · Stadionsprecherin · Stadion und Festwiese · Kirchacker
+43 Jahre · Hallensprecherin beim Handball · Stadion und Festwiese · Kirchacker
 
 ## Stichworte
-- sagt an Spieltagen die Aufstellung und die Tore an und arbeitet unter der Woche bei der Stadtverwaltung
+- sagt bei den Heimspielen der Handballfrauen von Firbrook HK in der Arena die Tore an und arbeitet unter der Woche bei der Stadtverwaltung
 - Ihre Stimme erkennt die ganze Stadt
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Federica Bianchi]] · [[Jeff Trainer]] · [[Stefano Lang]]
+- [[Kirchacker]] · [[Federica Bianchi]] · [[Jeff Trainer]] · [[Stefano Lang]] · [[Firbrook HK]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]

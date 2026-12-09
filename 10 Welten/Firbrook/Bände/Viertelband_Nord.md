@@ -401,8 +401,8 @@ Was mehr als ein bis zwei Fahrzeuge braucht, holt die Hauptwache dazu. Der **Ret
 ### Auf der Burg
 
 - **Burgschenke** in der Vorburg; Wirtin **Sandrine Collet**, 44, führt die Schenke in Pacht der Burgherren mit rund 120 Plätzen, Hirschgeweihen und Kamin, kocht für Hochzeiten aus dem Trauzimmer und schenkt in der längsten Nacht beim Sonnenfeuer Würzwein aus.
-- **Turmcafé** in Wohnturm 6, von den Burgherren verpachtet; **Iona Palmer**, 29, backt Kuchen und Scones und hat die Fensterplätze mit Blick über das Tal; im Winter die erste Adresse nach der Führung.
-- **Kochschule** in Wohnturm 4, von den Burgherren verpachtet; **Maude Gingras**, 35, kocht mit Gästen am offenen Herd der alten Burgküche, nach Rezepten aus dem Archiv der Burg und mit Käse, Lamm und Brot aus der Unterstadt.
+- **Turmcafé** in Wohnturm 6, von der Stiftung der Burgherren geführt; **Iona Palmer**, 29, backt Kuchen und Scones und hat die Fensterplätze mit Blick über das Tal; im Winter die erste Adresse nach der Führung.
+- **Kochschule** in Wohnturm 4, von der Stiftung der Burgherren geführt; **Maude Gingras**, 35, kocht mit Gästen am offenen Herd der alten Burgküche, nach Rezepten aus dem Archiv der Burg und mit Käse, Lamm und Brot aus der Unterstadt.
 
 ### An der Arena
 
@@ -594,13 +594,12 @@ Die Menschen der Unterstadt stehen im **Buch der Menschen Firbrooks**, Abschnitt
 | An der Ategnatastraße | Jannis Lund (26), Student an der Isla-Hochschule |
 | An der Ategnatastraße | Nora Fairfax (9), Schülerin an der Grundschule Unterstadt |
 | Arena und Arenapark | Bjorn Eriksson (51), Eismeister der Arena |
-| Arena und Arenapark | Rory Kavanagh (40), Hallensprecher |
-| Arena und Arenapark | Airell Paquette (54), Stadionsprecher von Firbrook Athletic |
+| Arena und Arenapark | Rory Kavanagh (40), Hallensprecher beim Eishockey |
 | Arena und Arenapark | Marit Leclerc (37), Restaurant in der Arena |
 | Arena und Arenapark | Tiago Ferreira (33), Imbissstand Käse und Lamm |
 | Arena und Arenapark | Finn Holmes (24), Vereinsstand vor der Plattform West |
 
-**Verteilung.** 56 Benannte, je zehn in fünf Teilgebieten und sechs in der Arena, davon 10 Inhaber aus Kapitel 9; Alter von 5 bis 81, Median rund 42. Scherznamen: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
+**Verteilung.** 55 Benannte, je zehn in fünf Teilgebieten und fünf in der Arena, davon 10 Inhaber aus Kapitel 9; Alter von 5 bis 81, Median rund 42. Scherznamen: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
 
 ---
 

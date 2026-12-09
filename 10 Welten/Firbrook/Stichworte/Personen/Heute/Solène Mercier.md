@@ -21,10 +21,10 @@ tags: [firbrook, stichwort, person, entwurf]
 - kennt die Hälfte des Viertels mit Vornamen und alle Kinder mit Hustensaftsorte
 - Verteilt im Advent Lakritz an die Pendler, die morgens an ihrer Tür vorbei zum RE laufen
 - Hausarztpraxen, eine Kinderarztpraxis und Zahnärzte im Bahnhofsviertel; Hausarztpraxis Dr. Kennedy, Herluinstraße 118; Ergotherapie
-- drei: am Bahnhofsplatz 1, am Proinsiasplatz 3, an der Herluinstraße 116
+- drei: an der De-la-Haye-Straße 13, am Proinsiasplatz 3, an der Herluinstraße 116
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Eamon Nolan]] · [[Frank Reich]] · [[Nadine Lemieux]] · [[Priya Kennedy]] · [[Tobias Seidel]] · [[Herluinstraße]] · [[Proinsiasplatz]]
+- [[Gartenfeld]] · [[Eamon Nolan]] · [[Frank Reich]] · [[Nadine Lemieux]] · [[Priya Kennedy]] · [[Tobias Seidel]] · [[Herluinstraße]] · [[De-la-Haye-Straße]] · [[Proinsiasplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]

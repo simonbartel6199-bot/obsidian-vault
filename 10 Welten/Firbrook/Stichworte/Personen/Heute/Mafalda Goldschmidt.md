@@ -20,8 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - fünfte Generation der Verlegerfamilie; fing als Fotografin im eigenen Haus an
 - Verkauft samstags früh selbst am Kiosk am Untertor, um zu hören, was die Leute über die Titelseite sagen
-- fünfte Generation der Verlegerfamilie; fing als Fotografin im eigenen Haus an
-- Verkauft samstags früh selbst am Kiosk am Untertor, um zu hören, was die Leute über die Titelseite sagen
+- Buch der Menschen Firbrooks, Neustadt
 
 ## Verbunden mit
 - [[Neustadt]] · [[Diviciacosstraße]] · [[Pilgerstraße]]
