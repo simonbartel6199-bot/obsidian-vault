@@ -212,7 +212,7 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 |---|---|---|---|
 | Höfe: Stadt (Unterstadt / Kirchacker) / Einzelhöfe / Glenhaven / Neelville | rund 35: 21 (12 / 9) / 4 / 5 / 5 | Höfe | TB LAF 1, 2 |
 | Almen: Warmes Land / Sommerweiden | 8: 5 / 3 | Almen | TB LAF 1 |
-| Almfläche, davon beweidet | rund 101 (65) | km² | NK, TB LAF 1 |
+| Almfläche, davon beweidet | rund 101 (48) | km² | NK, TB LAF 1 |
 | Vieh im Sommer auf den Almen: Rinder / Schafe / Ziegen | rund 1.100 / 1.400 / 400 | Tiere | TB LAF 1 |
 | Almgenossenschaften eingetragen | 1891 | Jahr | TB LAF 1 |
 | Einzelhöfe Acker: Munro / Boudreau / Lindberg (Kultur) | rund 380 / 120 / 30 | ha | TB LAF 3 |
@@ -227,3 +227,5 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Vieh je Alm: Ollers / Edelweiß / Lärchen / Nord / Kloster / Schwarzturm / Eaglerock / Gletscher | 180 R / 200 R, 250 Z / 1.200 S / 180 R / 220 R / 260 R, 20 P / 60 R / 200 S, 150 Z | Tiere | TB LAF 7 |
 | Almsommer | Mitte Juni bis Mitte September, gut 90 | Tage | TB LAF 7 |
 | Almabtrieb Sommerweiden / Warmes Land | 2. / 3. Samstag im September | Tag | TB LAF 8 |
+| Bergwald: Kernzone / Waldstreifen am Talrand / Schutzwald | rund 97 / 17 / 2,7 | km² | TB LAF 9 |
+| Holz aus dem Bergwald im Jahr (Schutzwald / Talrand) | rund 3.000 (1.000 / 2.000) | Festmeter | TB LAF 9 |

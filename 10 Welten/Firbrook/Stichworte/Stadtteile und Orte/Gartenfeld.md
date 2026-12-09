@@ -1,6 +1,5 @@
 ---
 typ: viertel
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Achadh nan Gàrradh", "Süd"]
 liegt_in: "[[Firbrook]]"
@@ -27,7 +26,7 @@ Wer mit dem Zug ins Tal kommt, betritt die Stadt in Gartenfeld, und wer hier woh
 - Gliederung: am Mühlkanal das Kanalviertel mit den Grachten, an der Herluinstraße das Bahnhofsviertel bis zum Bahnhofsplatz, östlich des Bahnhofs das Gewerbe an der Bahn, außen das Wohngebiet am Rand um die alte Kirche der Gärtner
 
 ## Verbunden mit
-- angrenzend: [[Neustadt]] · [[Fischerwiek]] · [[Kirchacker]] · [[Mühlkanal]] · [[Ines Iglesias]] · [[Soazig McFarlane]] · [[Patrick Carroll]] · [[Cécile Wilkinson]] · [[Cornelia Olivier]]
+- angrenzend: [[Neustadt]] · [[Fischerwiek]] · [[Kirchacker]]
 - Teilgebiete: [[Gewerbe an der Bahn (Gartenfeld)]] · [[Bahnhofsviertel (Gartenfeld)]] · [[Kanalviertel (Gartenfeld)]] · [[Wohngebiet am Rand (Gartenfeld)]]
 - Straßen und Plätze: [[Am Güterbahnhof]] · [[Aubry-Ring]] · [[Crespinstraße]] · [[De-la-Haye-Straße]] · [[FitzHamonstraße]] · [[Gervaiskai und Idriskai]] · [[Ghislainestraße]] · [[Greenwoodstraße]] · [[Gärtnergasse]] · [[Gärtnerring]] · [[Herluinstraße]] · [[Lagerhausstraße]] · [[Lemairestraße]] · [[Pantulfstraße]] · [[Proinsiasplatz]] · [[Straße am Bahnhof]] · [[Thibodeaustraße]]
 - Bauwerke: [[Bahnhof mit Bahnhofsplatz (Gartenfeld)]] · [[Bahnhofsviertel (Gartenfeld)]] · [[Brücke des Aubry-Rings über den Mühlkanal (Gartenfeld)]] · [[Grand Hôtel de la Gare (Gartenfeld)]] · [[Kanalviertel (Gartenfeld)]] · [[Kirche (Gartenfeld)]] · [[Lichtspielhaus (Gartenfeld)]] · [[Lokschuppen mit Drehscheibe am Bahnhof (Gartenfeld)]] · [[Wohngebiet am Rand (Gartenfeld)]]

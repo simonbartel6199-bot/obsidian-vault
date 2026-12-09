@@ -28,3 +28,5 @@ Bergwald am Nordhang des Kessels, nach Süden offen · Gebirge, Nordhang
   - [[Ortsnamenregister#8 · Wälder und Wiesen]]
 - [[Natur-und-Klimaband]]
   - [[Natur-und-Klimaband#2.3 Gebirge]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#9 · Bergwald und Schutzwald]]

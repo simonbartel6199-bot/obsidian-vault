@@ -15,7 +15,7 @@
 | | |
 |---|---|
 | **Höfe** | rund **35**: Stadt 21 (Unterstadt 12, Kirchacker 9), Einzelhöfe 4, Glenhaven 5 Ranches, Neelville 5; dazu 2 Gärtnereien in Gartenfeld und einige Nebenerwerbe im Dorf Neelville |
-| **Flächen** | Wiesen und Weiden rund 76 km² im Kessel und 47 km² im Warmen Land · Felder rund 6 km² · Almen rund 101 km², davon 65 km² beweidet · Talwald rund 16 km² · Bergwald rund 117 km² |
+| **Flächen** | Wiesen und Weiden rund 76 km² im Kessel und 47 km² im Warmen Land · Felder rund 6 km² · Almen rund 101 km², davon rund 48 km² beweidet · Talwald rund 16 km² · Bergwald rund 117 km² |
 | **Vieh im Sommer auf den Almen** | rund **1.100** Rinder, **1.400** Schafe, **400** Ziegen |
 | **Almen** | 8, in zwei Genossenschaften: **Almgenossenschaft Warmes Land** (Nord-, Kloster-, Schwarzturm-, Eaglerock-, Gletscheralm) und **Almgenossenschaft Sommerweiden** (Edelweiß-, Lärchen-, Ollersalm), beide eingetragen seit **1891** |
 | **Wald** | Stadtwald und Talwald der Stadt, Wald um die Höfe den Höfen, Berg- und Schutzwald dem Land, Nationalpark von Amt 69 |
@@ -268,3 +268,27 @@ Alle acht Hütten sind gleich gebaut (GF ST-48): unten ein Stall aus Kalkbruchst
 **Der Abtrieb.** Die Ostalmen kommen am zweiten Samstag im September direkt nach Glenhaven herunter. Am Esunertosplatz werden die Tiere geschieden, jeder Hof holt seine nach den Ohrmarken; die Tiere der Höfe der Stadt gehen am Sonntag weiter in die Stadt. Die Nord- und Westalmen kommen am dritten Samstag im September nach Neelville, auf dem Weg des Auftriebs; der Aubry-Ring ist an diesem Tag gesperrt. Geschieden wird auf dem Matugenaplatz. Die Leitkuh jeder Alm trägt beim Abtrieb einen Kranz aus Latschen, Silberdisteln und Papierrosen, gebunden am Abend vorher in der Hütte. Nach dem Scheiden treiben die Höfe ihre Tiere heim.
 
 **Nach dem Abtrieb.** Das Vieh steht bis zum ersten Schnee auf den Herbstweiden um die Höfe. Im Oktober rechnet die Genossenschaft ab: Alpgeld, Käse, Lohn der Hirten. Die Hütten werden geschlossen, das Wasser abgelassen, die Glocken eingesammelt.
+
+## 9 · Bergwald und Schutzwald
+
+**Der Wald am Berg.** Der Bergwald bedeckt rund 117 km², an allen Hängen vom Talrand auf rund 1.000 m bis zur Waldgrenze bei rund 1.950 m. Unten Mischwald aus Douglasie, Weißtanne und Ahorn, darüber dunkler Wald aus Drehkiefer, Engelmann-Fichte und Felsengebirgs-Tanne, an der Waldgrenze der goldene Lärchengürtel. Nach den Hängen heißt er Sonnenwald, Schattenwald, Lärchenwald, Rabenwald, Sturmwald, Ulfsholz und Mönchswald (Ortsnamenregister 8). Er gehört dem Land und liegt fast ganz im Nationalpark.
+
+**Drei Arten Wald, drei Regeln.**
+
+| Teil | Fläche | Zone | Was dort geschieht |
+|---|---|---|---|
+| **Wilder Bergwald** | rund 97 km² | Kernzone | nichts wird geschlagen; Lawinen, Windwurf und Borkenkäfer dürfen wirken, liegendes Holz bleibt liegen |
+| **Waldstreifen am Talrand** | rund 17 km² | Pflegezone, ca. 250 m breit | gepflegt, Wild reguliert; von hier kommt das wenige Holz aus dem Bergwald: Brennholz, Zaunpfähle, Lärche für die Almhütten |
+| **Schutzwald** | rund 2,7 km² | Pflegezone, 1.520–1.960 m | über Passstraßen, Seilbahn und Hütten; ohne ihn liefen die Lawinen bis dorthin |
+
+**Wer zuständig ist.** Eigentümer ist das Land: das Revier Bergwald im Forsthaus an der Ategnatastraße 22 mit Revierförster **Aedd Lutz (51)**, der im Herbst die Bäume im Schutzwald selbst auszeichnet. Den Nationalpark führt die Stadt: Amt 69 unter **Kerensa Gravel (47)**, mit den Rangern um **Rainer Zufall** und Waldarbeitern wie **Alasdair Ross**. Was im Schutzwald und am Talrand geschlagen wird, legen Revier und Amt 69 jeden Oktober beim Waldbegang gemeinsam fest.
+
+**Nachhaltig.** Es wird nie mehr geschlagen, als nachwächst, und im Bergwald deutlich weniger: rund 3.000 Festmeter im Jahr, knapp 1,5 Festmeter je Hektar gepflegten Walds bei einem Zuwachs von drei bis vier. Was übrig bleibt, macht den Wald dichter und älter, und das schützt besser als jeder Verbau.
+
+**Die Arbeit im Schutzwald.** Ziel ist ein Wald mit Bäumen jeden Alters, der nie auf einmal fällt. Geschlagen wird in kleinen Löchern und Schlitzen, nie in großen Flächen; die Stämme bleiben schräg im Hang liegen und bremsen den Schnee. Gepflanzt wird nur, wo nichts von selbst kommt: Lärche, Fichte und Tanne, mit Zaun gegen das Wild. Gerückt wird mit dem Seilkran an den steilen Stellen und mit den Ardennern der Ranch Leduc an den flacheren. Von den rund 3.000 Festmetern kommen rund 1.000 aus dem Schutzwald und rund 2.000 aus dem Streifen am Talrand. Das Holz geht an das Sägewerk Le Goff und als Brennholz an Höfe und Dörfer; das meiste Holz des Tals kommt aus dem Talwald (Kapitel 10).
+
+**Wild.** Im Winter stehen Gämsen und Hirsche im Schutzwald und verbeißen die jungen Bäume. Darum wird in der Pflegezone gejagt, nach Abschusszahlen, die Revier und Amt 69 gemeinsam festlegen (Jagd: Kapitel 10).
+
+**Lawinen und Wald.** Lawinen reißen an rund 29 km² offener Hänge über der Waldgrenze an; der Wald bremst sie. Nur die Lawinenstriche, zusammen rund 0,8 km², laufen bis hinab auf 1.000 m. Sie bleiben offen, mit Grünerle, Weiden und Vogelbeere, im Sommer die Speisekammer der Bären. Über der Mittelstation der Seilbahn hält ein Stützverbau von rund 1 ha die Schneedecke, bis der junge Wald darunter es selbst kann. Bei Lawinengefahr entscheidet die Lawinenkommission der Stadt; Aedd Lutz berät sie.
+
+**Waldbrand und Sturm.** Brennt es im Bergwald, rückt die Feuerwehr aus, Aedd Lutz kommt als Fachberater; Löschteiche liegen an der Ringstraße. Sturmholz bleibt in der Kernzone liegen. In der Pflegezone und über den Straßen wird es geräumt, im Schutzwald nur so weit, dass der Borkenkäfer keinen Halt findet.

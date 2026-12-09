@@ -361,7 +361,7 @@ Weil die Entwicklungszone eines Biosphärenreservats mindestens die Hälfte sein
 
 **Was in andere Sachgebiete gehört.**
 - **Forstwirtschaft:** Bergwald ca. 117 km², davon nur der Schutzwald am Talrand und in der Pflegezone gepflegt; Talwald und Gehölze ca. 16 km² im Tal und ca. 13 km² im Vorland.
-- **Landwirtschaft:** Wiesen, Weiden und Brachen ca. 76 km² im Tal und ca. 47 km² im Vorland, Felder ca. 5 km² und ca. 1 km², Almen ca. 101 km², davon ca. 65 km² als Pflegezone beweidet; Streuobst an den Dörfern.
+- **Landwirtschaft:** Wiesen, Weiden und Brachen ca. 76 km² im Tal und ca. 47 km² im Vorland, Felder ca. 5 km² und ca. 1 km², Almen ca. 101 km², davon ca. 48 km² beweidet (Pflegezone, mit dem Waldstreifen am Talrand ca. 65 km²); Streuobst an den Dörfern.
 - **Wasserbau:** Fluss ca. 16 km im Tal und ca. 5 km im Vorland, Kanal ca. 9,5 km, See ca. 2,2 km², Auen ca. 12 km², die überfluten dürfen.
 - **Verkehr und Gefahrenabwehr:** Schnee ca. 140 Tage im Tal und bis ca. 260 Tage im Hochgebirge, Ringstraße mit Wintersperre, Lawinen an den Steilhängen bis an den Bergfuß, Nebel im Kaltluftsee, Hochwasser in Auen und Engstelle.
 
