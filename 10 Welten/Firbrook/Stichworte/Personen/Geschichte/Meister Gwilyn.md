@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00144
 welt: "[[Firbrook]]"
 aliases: ["Gwilyn", "FB-P-00144"]

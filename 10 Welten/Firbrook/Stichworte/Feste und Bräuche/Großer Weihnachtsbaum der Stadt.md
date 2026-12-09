@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Weihnachtsbaum im Brunnen"]
 wann: "Advent; aufgestellt Ende November, abgebaut am 7. Januar; Herbst *(Rückkehr offen)*"

@@ -343,6 +343,7 @@ Die Verwaltung hat **14** Dienstwagen und **2** Lastenräder. Alle fahren elektr
 | Juni | Betriebsausflug, jedes Jahr in eine andere Ecke des Tals, abwechselnd zu Fuß und mit der Seilbahn |
 | erster Advent | **Die Laterne:** Am Abend schaltet die oder der jüngste Auszubildende die Laterne auf der Kuppel ein, wie 1906; die Verwaltung steht im Hof, die Stadt auf der Ategnatastraße |
 | Advent | Adventsfeier im Sitzungssaal; Per Lund schenkt seinen Glühwein aus, das Rezept verrät er nicht |
+| Silvester | Amt 80 gibt Drohnenshow und Feuerwerk von der Burg in Auftrag; Amt 32 erlässt die Allgemeinverfügung zum privaten Feuerwerk (Themenband Weihnachten und Advent 12) |
 | Dezember | Ehrung der Jubilare mit 25 und 40 Dienstjahren im Ratssaal, mit Urkunde und einem Abguss der alten Waage von 1596 im Kleinen |
 
 **Wie man miteinander redet.** In den Ämtern duzen sich fast alle, auch über die Hierarchie hinweg; Amtsleitungen werden geduzt, wenn sie es anbieten, und die meisten bieten es am ersten Tag an. Die Bürgermeisterin duzt die Amtsleitungen, siezt aber im Rat jeden, auch die, mit denen sie zur Schule ging. Gegenüber Bürgern gilt das Sie, außer in den Dörfern, wo es niemand durchhält.

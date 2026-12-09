@@ -1,6 +1,5 @@
 ---
 typ: veranstaltung
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "Samstag vor dem 3. Advent"

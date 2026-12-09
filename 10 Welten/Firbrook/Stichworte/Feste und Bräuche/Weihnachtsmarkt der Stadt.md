@@ -1,6 +1,5 @@
 ---
 typ: fest
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Weihnachtsmarkt"]
 wann: "Samstag vor dem ersten Advent bis Heiligabend 14 Uhr; Eröffnung um 17 Uhr mit dem Einschalten der Lichter; Mo–Do 11–21, Fr–Sa 11–22, So 11–20, Heiligabend 10–14 Uhr; während des Weihnachtsmarkts zu den Öffnungszeiten"
@@ -135,6 +134,7 @@ Weihnachtsmarkt der Stadt
   - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]
   - [[Themenband_Weihnachten_und_Advent#8 · Lichter, Bäume und Schmuck]]
   - [[Themenband_Weihnachten_und_Advent#11 · Essen und Trinken]]
+  - [[Themenband_Weihnachten_und_Advent#12 · Heiligabend bis Dreikönig]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#11 · Candlewick]]
   - [[Themenband_Wirtschaft_und_Handel#12 · Was quer liegt]]

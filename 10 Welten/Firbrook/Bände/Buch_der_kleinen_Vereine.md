@@ -88,7 +88,7 @@ Der kleine Verein der Stadt, gegründet von Arbeitern, die bei Athletic nicht un
 | **Ort** | Sportplatz der MacCorquodale-Schulen (GF ST-27); Strecke über den Bootsweg bis zum Wiekenahorn und zurück |
 | **Leitung** | **Jan G. Sund** (40), Lauftrainer |
 | **Was er tut** | Lauftreff donnerstags auf dem Sportplatz; jeden Morgen um sechs der Lauf von Sunds Haustür aus, für alle, die mitwollen; einmal im Jahr gemeinsam beim Kurpark-Lauf |
-| **Feste Termine** | Lauftreff donnerstags; Silvesterlauf auf dem Bootsweg |
+| **Feste Termine** | Lauftreff donnerstags; Silvesterlauf auf dem Bootsweg am 31. Dezember um 14 Uhr |
 
 Hier läuft, wer nicht schnell sein will: Rentner, Mütter mit Laufwagen, Lehrer nach der Konferenz. Wer zu schnell wird, den schickt Sund zum Turnverein.
 

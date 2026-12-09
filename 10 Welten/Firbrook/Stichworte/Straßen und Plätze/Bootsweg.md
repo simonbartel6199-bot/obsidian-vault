@@ -1,6 +1,5 @@
 ---
 typ: straße
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Fischerwiek]]"]
@@ -19,7 +18,7 @@ der Weg von der Altwiek nach Westen, erst als Wohnstraße durch die Bunte Reihe 
 - Name nach: dem Weg der Fischer zu ihren Booten
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Bunte Reihe (Fischerwiek)]] · [[Firwater]]
+- [[Fischerwiek]]
 
 ## Fundstellen
 - [[Viertelband_West]]
@@ -44,3 +43,5 @@ der Weg von der Altwiek nach Westen, erst als Wohnstraße durch die Bunte Reihe 
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#Laufclub Wiek]]
   - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#12 · Heiligabend bis Dreikönig]]

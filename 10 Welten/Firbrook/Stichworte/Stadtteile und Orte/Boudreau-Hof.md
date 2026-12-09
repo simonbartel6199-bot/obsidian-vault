@@ -1,6 +1,5 @@
 ---
 typ: hof
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Tal]]"]
@@ -21,7 +20,7 @@ Einzelhof im Norden, Kartoffelhof
 - Die Kartoffeln vom Boudreau-Hof reichen für das ganze Tal, und ohne seine Pflanzkartoffeln hätten die Kleingärten in Gartenfeld keine.
 
 ## Verbunden mit
-- [[Tal]] · [[Johanne Boudreau]] · [[Munro-Hof]] · [[Lindberg-Hof]] · [[Gartenfeld]] · [[Gabin Boudreau]]
+- [[Tal]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

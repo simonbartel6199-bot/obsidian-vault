@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00714
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00714"]
@@ -26,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Busfahrerin im selben Depot wie Mateo Gallagher, mit dem sie sich die Mittagspausen und die Einsatzgeschichten teilt; geschieden, eine Tochter, wohnt in Kirchacker
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Mateo Gallagher]]
+- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

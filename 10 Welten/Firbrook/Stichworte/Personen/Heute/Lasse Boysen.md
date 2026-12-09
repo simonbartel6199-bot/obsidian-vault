@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00608
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00608"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - beweglich, fängt jeden Ball
 
 ## Verbunden mit
-- [[Firbrook HK]] · [[Neelville]]
+- [[Firbrook HK]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kader]]

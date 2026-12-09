@@ -182,7 +182,12 @@
 | Lucia-Spiel: Heimspiel im Lucia-Trikot | das Heimspiel, das dem 13. Dezember am nächsten liegt; geht dem Nordlicht-Spiel vor, wenn beide auf dasselbe Spiel fallen | Arena | Firbrook HK | Vereinsbuch Handball 3 |
 | Nordlicht-Spiel: Heimspiel im Nordlicht-Trikot zur längsten Nacht | das Heimspiel, das dem 21. Dezember am nächsten liegt | Arena | Firbrook HK | Vereinsbuch Handball 3 |
 | Weihnachtsturnen der Kinder | im Advent *(Tag offen)* | Dreifeldhalle der MacCorquodale-Schulen (ST-27) | TV Firbrook 1848 | Buch der kleinen Vereine |
-| Silvesterlauf auf dem Bootsweg | 31. Dezember *(Uhrzeit offen)* | Fischerwiek, Bootsweg | Laufclub Wiek | Buch der kleinen Vereine |
+| Silvesterlauf auf dem Bootsweg | 31. Dezember, 14 Uhr | Fischerwiek, Bootsweg | Laufclub Wiek | Buch der kleinen Vereine |
+| Silvesterfest auf dem Hauptplatz | 31. Dezember ab 22 Uhr | Hauptplatz | Stadt | TB WuA 12 |
+| Drohnenshow | 31. Dezember, 23:40 Uhr | über dem Burghügel | Stadt, Amt 80 | TB WuA 12 |
+| Feuerwerk der Stadt | Neujahr, Mitternacht | Burg, Wehrplatten | Stadt, Amt 80 | TB WuA 12 |
+| Neujahrsempfang der Stadt | erster Sonntag im Januar, 11 Uhr | Kurhaus, großer Saal | Stadt | TB WuA 12, GF ST-59 |
+| Sternsinger | 2. bis 6. Januar | alle Viertel | katholische Gemeinden | TB WuA 12 |
 | Nachtwache und Ritterschlag | längste Nacht, 21. Dezember | Kapelle der Burg | Ritterschaft vom Burghügel | Buch der kleinen Vereine, BWB Burg |
 | Krippenspiel der Laienbühne | an den Adventswochenenden | Festsaal der Burg | Laienbühne Firbrook | Buch der kleinen Vereine |
 | Lichter in den Arkaden des Roten Turms, Turm geöffnet | im Advent *(Tage offen)* | Roter Turm (ST-54) | Turmverein | GF ST-54, Buch der kleinen Vereine |

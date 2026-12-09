@@ -254,5 +254,7 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Stände der anderen Märkte: Ring / Bahnhof / Festwiese | 25 / 15 / 20 | Stände | TB WuA 5 |
 | Buden der Dorfmärkte: Candlewick / Neelville | 10 / 8 | Buden | TB WuA 6 |
 | Weihnachtsbäume der Stadt: aus dem Stadtwald / Bergwald / andere | 10 / 1 / 2 | Bäume | TB WuA 8 |
+| Silvester: Drohnenshow / Feuerwerk | rund 15 / 12 | Minuten | TB WuA 12 |
+| Flächen für privates Feuerwerk | 8 | Flächen | TB WuA 12 |
 | Weihnachtsgänse vom Hof Dion | rund 150 | Gänse | TB WuA 11 |
 | Weihnachtsbeleuchtung: an bis | 23 Uhr (Heiligabend, Silvester ganze Nacht) | Uhrzeit | TB WuA 8 |

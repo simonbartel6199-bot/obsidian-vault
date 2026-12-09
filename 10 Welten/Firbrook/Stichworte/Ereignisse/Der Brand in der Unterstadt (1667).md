@@ -1,6 +1,5 @@
 ---
 typ: ereignis
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "1667"
@@ -20,7 +19,7 @@ Großbrand in der Unterstadt; zwei Gassen brennen nieder
 - Die Häuser aus Stein bleiben stehen, nur ihre Dächer nicht.
 
 ## Verbunden mit
-- Epoche: [[Die frühe Neuzeit (Epoche)]] · [[Unterstadt]]
+- Epoche: [[Die frühe Neuzeit (Epoche)]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

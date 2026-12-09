@@ -1,6 +1,5 @@
 ---
 typ: fest
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Christnacht", "Christmette"]
 wann: "Heiligabend, 22:30 Uhr; Heilige Nacht; Christnacht; ab dem Morgen danach im Klosterladen; Christnacht, vor der Mette; Heilige Nacht, Mitternacht; Heiligabend, 23 Uhr"
@@ -82,6 +81,7 @@ Christmette der Kathedrale
   - [[Themenband_Weihnachten_und_Advent#2 · Woher es kommt]]
   - [[Themenband_Weihnachten_und_Advent#10 · Musik und Kirche]]
   - [[Themenband_Weihnachten_und_Advent#11 · Essen und Trinken]]
+  - [[Themenband_Weihnachten_und_Advent#12 · Heiligabend bis Dreikönig]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#6 · Klosterbrunn]]
 - [[Viertelband_Nord]]

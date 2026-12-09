@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Winterturnier"]
 wann: "Wochenende nach dem 21. Dezember, fällt Heiligabend dazwischen, zwischen den Jahren"
@@ -24,10 +23,10 @@ Winterturnier der Ritter, seit 1290
 - Was das bedeutet: Die Burg auf dem Hügel, das Monument auf der Festwiese, das Winterturnier unter der Burg und eine Stadt, in der keltische und normannische Namen nebeneinander stehen.
 - Gäste und Betten stehen im Themenband Sehenswürdigkeiten und Tourismus, Gottesdienste im Einzelnen im Themenband Kirchen und Glaube, das Winterturnier im Vereinsbuch.
 - Die Pipe Band spielt zur Eröffnung, zum Sonnenfeuer und zum Winterturnier, das Kurorchester zum Ball im Kurhotel.
-- Schon in den ersten Wintertagen kommt die Stadt zum Winterturnier auf die Wiesen am Burghügel, gestiftet 1290 und seit 1925 wieder jedes Jahr.
+- Viele Gäste bleiben bis Neujahr, und die Stadt ist voll: das Winterturnier, wenn es nicht schon vor Heiligabend war (Kap. 9), Eislaufen im Kurpark, Führungen auf der Burg, Kinderkino am Vormittag.
 
 ## Verbunden mit
-- [[Der Landfrieden (1290)]] · [[Burg (Unterstadt)]] · [[Unterstadt]] · [[Sonnenfeuer]]
+- [[Der Landfrieden (1290)]] · [[Burg (Unterstadt)]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -51,6 +50,7 @@ Winterturnier der Ritter, seit 1290
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
   - [[Themenband_Weihnachten_und_Advent#10 · Musik und Kirche]]
+  - [[Themenband_Weihnachten_und_Advent#12 · Heiligabend bis Dreikönig]]
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#Die Treffpunkte]]
   - [[Viertelband_Nord#Im Advent]]

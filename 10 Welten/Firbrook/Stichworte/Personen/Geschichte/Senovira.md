@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00175
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00175"]
@@ -30,7 +29,7 @@ Gründung von *Caladh a' Ghlinne*, dem heutigen Glenhaven: Die Hirtin Senovira �
 - … weitere 5 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Herluin]] · [[Nuala]] · [[Ludwig Hartmann]] · [[Fionnán]] · [[Glenhaven]] · [[Sommerweiden]] · [[Die Gründung (Epoche)]] · [[Pilgrims Pass]]
+- [[Herluin]] · [[Nuala]] · [[Ludwig Hartmann]] · [[Fionnán]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-56 · Monument der Totenmatten · A]]

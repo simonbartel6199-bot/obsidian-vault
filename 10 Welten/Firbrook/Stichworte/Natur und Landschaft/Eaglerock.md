@@ -1,6 +1,5 @@
 ---
 typ: gipfel
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Creag na h-Iolaire"]
 liegt_in: ["[[Gebirge]]"]
@@ -21,7 +20,7 @@ Gipfel · Westen, ca. 2.715 m
 - Lage: Westen, ca. 2.715 m
 
 ## Verbunden mit
-- [[Gebirge]] · [[Yannick Bouffard]] · [[Eaglerock-Alm (Gebirge)]] · [[Adlerfels-Unterstand (Gebirge)]]
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

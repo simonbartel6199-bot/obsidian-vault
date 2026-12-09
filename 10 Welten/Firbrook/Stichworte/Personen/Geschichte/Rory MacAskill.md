@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00170
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00170"]
@@ -25,7 +24,7 @@ Der Bergführer Rory MacAskill zieht mit Freiwilligen, Sonden und Schaufeln von 
 - Der Bergführer Rory MacAskill zieht mit Freiwilligen von Hang zu Hang und holt dreiundzwanzig Menschen lebend aus dem Schnee.
 
 ## Verbunden mit
-- [[Bergwacht]] · [[Sturmkappenhütte (Gebirge)]] · [[Morgenfeuerhütte (Gebirge)]]
+- [[Bergwacht]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-66 · Bergrettungswache · C]]

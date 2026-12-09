@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00007
 welt: "[[Firbrook]]"
 aliases: ["Serlo", "FB-P-00007"]

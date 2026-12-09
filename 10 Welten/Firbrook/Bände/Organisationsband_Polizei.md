@@ -445,7 +445,7 @@ Die fünf Dienstgruppen wechseln im Schichtdienst: Tagdienst von 6 bis 18 Uhr, N
 | **Heimspiele in der Arena** | Streife am Parkplatz an der Arena und auf der Ategnatastraße, meist Dienstgruppe E |
 | **Weihnachtsmarkt** | Fußstreifen und Pedelecs auf dem Markt, Jérôme Plante den ganzen Tag dort; Absperrung der Zufahrten mit den Mannschaftswagen |
 | **Sonnenfeuer am 21. Dezember** | Sperrung des Burgwegs für Autos, Streifen beim Laternenzug von der Unterstadt hinauf |
-| **Silvester** | zwei Dienstgruppen, Hauptplatz und Fachwerkgassen, Thorne Johnstone um Mitternacht auf dem Hauptplatz |
+| **Silvester** | zwei Dienstgruppen, Hauptplatz und Fachwerkgassen, Überwachung der Allgemeinverfügung zum Feuerwerk (Themenband Weihnachten und Advent 12), Thorne Johnstone um Mitternacht auf dem Hauptplatz |
 | **Rennen an der Rennstrecke** | Verkehrspolizei auf den Zufahrten, Motorräder, Parken im Kessel |
 
 Für jeden dieser Tage schreibt die Führungsgruppe einen Einsatzplan: Olivier Hay rechnet die Kräfte, und Giles Coady hängt den Plan an die Pinnwand.

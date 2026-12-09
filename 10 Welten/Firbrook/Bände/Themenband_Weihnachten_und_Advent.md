@@ -455,3 +455,45 @@ Gebacken wird in fast jedem Haus: Butterplätzchen, Zimtsterne, Vanillekipferl. 
 | **Wein** | von den Winzern, die mit dem eigenen Wein auf den Markt kommen | an den Festtagen |
 
 **In den Gasthäusern.** Die meisten Gasthäuser und Restaurants haben im Advent ein Weihnachtsmenü und sind an den Wochenenden ausgebucht; die Klosterstube gibt mittags weiter Suppe für jeden, der kommt. Ihr Weihnachtsessen feiern die Stadtwerke am Freitag vor dem 2. Advent in der Fahrzeughalle, die Rettungswache an Heiligabend auf der Wache mit Tag- und Nachtdienst und die Stadtverwaltung bei der Adventsfeier im Sitzungssaal.
+
+## 12 · Heiligabend bis Dreikönig
+
+**Heiligabend.** Um 14 Uhr schließt der Weihnachtsmarkt (Kap. 3). Am Nachmittag zeigt das Lichtspielhaus einen Weihnachtsfilm für Kinder bei freiem Eintritt, und ab 16 Uhr läuft auf Kanal 9 das Kaminfeuer aus dem Kurhotel, nur mit Knistern, unterbrochen von der Christmette aus der Kathedrale. Gottesdienste stehen in Kap. 10, das Essen in Kap. 11; die Rettungswache isst gemeinsam auf der Wache. Die Lichter der Stadt brennen die ganze Nacht.
+
+**Die Feiertage.** Die Stadt ist still. Die Läden sind zu; offen haben die Cafés, Restaurants und Gasthäuser, die Burg und das Kloster. Morgens sind die Hochämter, am Nachmittag gehen die Familien spazieren, im Kurpark zur Eisbahn auf dem Teich oder hinauf zur Burg.
+
+**Zwischen den Jahren.** Ab dem 27. Dezember haben die Läden wieder offen. Viele Gäste bleiben bis Neujahr, und die Stadt ist voll: das Winterturnier, wenn es nicht schon vor Heiligabend war (Kap. 9), Eislaufen im Kurpark, Führungen auf der Burg, Kinderkino am Vormittag.
+
+**Silvester.**
+
+| Zeit | Was |
+|---|---|
+| 14 Uhr | Silvesterlauf des Laufclubs Wiek auf dem Bootsweg |
+| 18 Uhr | die Feuerwehr bezieht die Silvesterbereitschaft auf der Hauptwache |
+| ab 22 Uhr | Fest auf dem Hauptplatz mit Musik von der Bühne vor der Kathedrale; die Polizei mit Thorne Johnstone schenkt Kinderpunsch aus |
+| 23:40 Uhr | **Drohnenshow** über dem Burghügel, rund 15 Minuten, mit Bildern aus dem Tal: das Sonnenfeuer, die Säumer mit den Maultieren, die Kathedrale, der Hebel von 1900 |
+| Mitternacht | das Neujahrsgeläut der Kathedrale, und von der Burg steigt das **Feuerwerk** der Stadt, rund 12 Minuten |
+| 0:30 Uhr | die Stadt wird leiser; die Lichter brennen bis zum Morgen |
+
+Drohnenshow und Feuerwerk gibt die Stadt über Amt 80 Wirtschaft und Tourismus in Auftrag und bezahlt sie; eine Fachfirma von außerhalb mit geprüften Feuerwerkern zündet von den Wehrplatten der Burg. Am besten sieht man es vom Hauptplatz, vom Litumaraplatz und von der Festwiese.
+
+**Privates Feuerwerk.** Es ist in Firbrook streng geregelt; die Regeln stehen in einer Allgemeinverfügung der Stadt, die das Ordnungsamt jedes Jahr erlässt. Verboten ist es innerhalb der Stadtmauer, in Kirchacker, in der Unterstadt, in Klosterbrunn, an den Gärtnerhöfen von Gartenfeld, in der Nähe aller Kirchen, des Krankenhauses, der Pflegeheime und der Ställe, und im Wald. Erlaubt ist es von 0 bis 1 Uhr auf diesen Flächen:
+
+| Ort | Fläche |
+|---|---|
+| Stadt | Festwiese |
+| Stadt | Parkplatz am Ring |
+| Stadt | Ufer der Fischerwiek an der Bucht |
+| Stadt | Parkplatz an der Arena |
+| Stadt | Leichtathletik- und Breitensportstadion, nur auf der Laufbahn |
+| Glenhaven | eine Fläche, die der Ortsbeirat festlegt |
+| Neelville | eine Fläche, die der Ortsbeirat festlegt |
+| Candlewick | Seeufer am Miner's Lake |
+
+Außerhalb der Verbotszonen darf auch im eigenen Hinterhof gezündet werden, wo viel Platz ist. Verkauft wird nur in wenigen Läden, die die Stadt zulässt. Viele im Tal zünden gar nichts mehr selbst und gehen zum Feuerwerk der Stadt; die Tiere auf den Höfen und im Nationalpark danken es.
+
+**Neujahr.** Glenn Heathcote, der Bezirksschornsteinfeger, bringt jedem Haus in Klosterbrunn einen Glücksbringer. Am ersten Sonntag im Januar um 11 Uhr lädt die Stadt zum Neujahrsempfang in den großen Saal des Kurhauses, rund 600 Gäste; die Bürgermeisterin spricht, und die Ehrenamtlichen des Jahres werden geehrt.
+
+**Dreikönig, 6. Januar.** Vom 2. bis 6. Januar gehen die Sternsinger der katholischen Gemeinden durch die Viertel, schreiben den Segen an die Türen und sammeln für Kinder in Not. In der Kathedrale zieht in der Krippe der Zug der drei Könige ein.
+
+**Danach.** Am 7. Januar holt die Feuerwehr den Baum aus dem Brunnen, ab dem 8. Januar nehmen die Stadtwerke die Lichter ab, und am Samstag nach Dreikönig sammelt die Jugendfeuerwehr die Christbäume ein. Dann ist die Weihnachtszeit im Tal vorbei.

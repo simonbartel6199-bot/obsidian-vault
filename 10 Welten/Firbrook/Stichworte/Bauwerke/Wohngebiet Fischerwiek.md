@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-26"]
 liegt_in: "[[Fischerwiek]]"
@@ -32,7 +31,7 @@ Baujahre um 1600 bis 1960 · südschwedische Straßen- und Fischerhäuser · Fis
 - An Parks, Miniwäldern und Wiesen: die Glasveranda zur Grünfläche.
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Solveig Sveinsson]] · [[Salz- und Untertorstraße (Neustadt)]] · [[Sveinssonstraße]] · [[Salzstraße]]
+- [[Fischerwiek]] · [[Solveig Sveinsson]] · [[Salz- und Untertorstraße (Neustadt)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

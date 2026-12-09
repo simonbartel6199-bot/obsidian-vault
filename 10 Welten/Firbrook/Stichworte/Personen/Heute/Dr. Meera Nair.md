@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00352
 welt: "[[Firbrook]]"
 aliases: ["Meera Nair", "FB-P-00352"]

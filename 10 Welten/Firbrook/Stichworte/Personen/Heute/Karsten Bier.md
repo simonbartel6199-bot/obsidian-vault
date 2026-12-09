@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00572
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00572"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Zapft das beste Bier der Neustadt und trinkt selbst nur Tee
 
 ## Verbunden mit
-- [[Neustadt]] · [[Finlay Grant]] · [[Róisín Doyle]] · [[Untertorstraße]] · [[Salzstraße]]
+- [[Neustadt]] · [[Finlay Grant]] · [[Róisín Doyle]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
