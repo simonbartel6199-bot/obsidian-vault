@@ -7369,7 +7369,7 @@
   "name": "Màiri Charron",
   "alter": 55,
   "rolle": "Bäuerin",
-  "text": "hält Angoraziegen an Muirnes Trift und verkauft die Wolle an die Strickerinnen der Unterstadt. Strickt selbst nicht und sagt, das sei ihr zu langsam.",
+  "text": "hält Angoraziegen an Muirnes Trift und spinnt auf ihrem Hof die Wolle des ganzen Tals für die Strickerinnen der Unterstadt. Strickt selbst nicht und sagt, das sei ihr zu langsam.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Holzhäuser und Höfe",
   "kopf": [
@@ -21445,7 +21445,7 @@
   "name": "Màiri Charron",
   "alter": 55,
   "rolle": "Hof Charron",
-  "text": "Kirchacker, an Muirnes Trift · Angoraziegen, Mohair",
+  "text": "Kirchacker, an Muirnes Trift · Angoraziegen, Mohair, die Spinnerei des Tals",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "2 · Die Höfe der Stadt",
   "kopf": [
@@ -21678,7 +21678,7 @@
   "name": "Màiri Charron",
   "alter": 55,
   "rolle": "Bäuerin",
-  "text": "hält Angoraziegen an Muirnes Trift und verkauft die Wolle an die Strickerinnen der Unterstadt. Strickt selbst nicht und sagt, das sei ihr zu langsam.",
+  "text": "hält Angoraziegen an Muirnes Trift und spinnt auf ihrem Hof die Wolle des ganzen Tals für die Strickerinnen der Unterstadt. Strickt selbst nicht und sagt, das sei ihr zu langsam.",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [

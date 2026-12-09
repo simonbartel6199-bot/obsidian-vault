@@ -41,5 +41,6 @@ Einzelhof im Südsüdwesten, Christbaumhof
   - [[Themenband_Land_Alm_und_Forstwirtschaft#1 · Überblick]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#3 · Die Einzelhöfe]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#10 · Talwald, Holz und Jagd]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#12 · Fleisch, Wolle, Acker und Garten]]
 - [[Zahlenregister]]
   - [[Zahlenregister#8 · Land-, Alm- und Forstwirtschaft]]

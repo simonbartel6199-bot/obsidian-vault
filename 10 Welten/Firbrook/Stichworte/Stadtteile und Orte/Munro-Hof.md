@@ -36,3 +36,4 @@ Einzelhof im Nordnordosten, Getreidehof mit Steinmühle
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#1 · Überblick]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#3 · Die Einzelhöfe]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#12 · Fleisch, Wolle, Acker und Garten]]

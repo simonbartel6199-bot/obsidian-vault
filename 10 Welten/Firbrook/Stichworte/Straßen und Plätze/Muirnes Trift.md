@@ -37,5 +37,6 @@ der Weg hinaus zu den Ziegenweiden am Stadtrand
   - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#2 · Die Höfe der Stadt]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#12 · Fleisch, Wolle, Acker und Garten]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#7 · Kirchacker]]

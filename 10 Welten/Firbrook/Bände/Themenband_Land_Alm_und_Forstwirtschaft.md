@@ -51,7 +51,7 @@ Der Wald gehört zum größten Teil der Stadt und dem Land. Die Höfe haben Wald
 | **Hof Lavallée** | Unterstadt | Esel und Maultiere, Wanderungen mit Gästen | Maëlle Lavallée (26) |
 | **Hof Paterson** | Kirchacker, Gebhardtring | Kühe (Pinzgauer), Pferde, Schafe | Stuart Paterson (63), Kerr Paterson (34) |
 | **Hof Robertson** | Kirchacker, Gebhardtring | Ziegen, Ziegenkäse, Hofladen | Delyth Robertson (36) |
-| **Hof Charron** | Kirchacker, an Muirnes Trift | Angoraziegen, Mohair | Màiri Charron (55) |
+| **Hof Charron** | Kirchacker, an Muirnes Trift | Angoraziegen, Mohair, die Spinnerei des Tals | Màiri Charron (55) |
 | **Hof Dumont** | Kirchacker, an Muirnes Trift | rund 300 Schafe; Karine Ouellet hütet sie | Gaël Dumont (60) |
 | **Hof Turcotte** | Kirchacker, an Muirnes Trift | Milchziegen, Seife und Ziegenmilch | Gráinne Turcotte (58) |
 | **Hof Asselin** | Kirchacker, an Muirnes Trift | Schafe und Hütehunde | Iolo Asselin (57) |
@@ -89,7 +89,7 @@ Die Höfe der Stadt stehen mitten in der Unterstadt und am Rand von Kirchacker, 
 
 **Maëlle Lavallée (26), Eselführerin** — geht mit Gästen und Eseln auf den Burghügel und im Sommer bis zu den Almen; die Esel tragen das Gepäck, die Kinder führen. Hat Agrarwirtschaft studiert und schreibt nebenbei an einem Buch über die Säumerwege.
 
-**Màiri Charron (55), Bäuerin** — hält Angoraziegen an Muirnes Trift und verkauft die Wolle an die Strickerinnen der Unterstadt. Strickt selbst nicht und sagt, das sei ihr zu langsam.
+**Màiri Charron (55), Bäuerin** — hält Angoraziegen an Muirnes Trift und spinnt auf ihrem Hof die Wolle des ganzen Tals für die Strickerinnen der Unterstadt. Strickt selbst nicht und sagt, das sei ihr zu langsam.
 
 **Gaël Dumont (60), Schafhalter** — hat die größte Schafherde der Stadt und lässt Karine Ouellet sie hüten, weil er seit einem Sturz nicht mehr weit gehen kann. Führt die Buchhaltung beider Höfe am Küchentisch.
 
@@ -353,3 +353,43 @@ Was erlegt wird, wird ganz verwertet: Das Fleisch geht an die Wirtshäuser, etwa
 **Die Gilde und der Preis.** Jeder Laib, der als Bergkäse aus dem Tal verkauft wird, trägt das Siegel der **Ehrbaren Käsergilde vom Tal**, die ihn prüft und siegelt. Einmal im Jahr, beim **Käsepreis** auf dem Herbstmarkt, treten Bergkäse aus dem Warmen Land und aus dem Kessel gegeneinander an, vor einer Jury aus der Stadt, nach der Ordnung von 1220, ein Jahr nach der Käsefehde. Marit Ek hat dreimal gewonnen; Ole Ek und Franz Ohse stellen ihre Laibe so weit auseinander, wie die Gildenordnung es erlaubt.
 
 **Wo man ihn kauft.** In den Hofläden und auf dem Wochenmarkt, in der Stadt im Wiekmarkt, bei Markt Lemieux und in der Feinkost am Kai, geschmolzen auf Brot im Umlauf der Arena und als Käsekuchen bei Mireille Vidal in Neelville.
+
+## 12 · Fleisch, Wolle, Acker und Garten
+
+**Fleisch.** Das meiste Vieh im Tal ist Fleischvieh: die Rinder der Ranches, der Höfe Masson und Lambert und des MacPherson-Hofs, dazu Schafe, Ziegen, Weideschweine und Geflügel. Alle Tiere stehen draußen, im Sommer auf den Almen, im Winter im Laufstall. Geschlachtet wird nur, was im Tal gegessen wird, im Jahr ungefähr:
+
+| Tiere | Anzahl im Jahr | Von wo |
+|---|---|---|
+| Rinder und Jungrinder | rund 600 | Ranches, Masson, Lambert, MacPherson, Ducharme, Rochon |
+| Lämmer und Zicklein | rund 1.200 | Dumont, Urquhart, Hamilton, Paterson, Lyons, Roche, Robertson, Brun |
+| Weideschweine | rund 250 | MacRae, die Höfe für sich selbst |
+| Gänse, Enten, Hühner | einige tausend | Dion und die Höfe |
+
+**Schlachten.** Einen Schlachthof hat das Tal nicht; es schlachten die Höfe und die Metzgereien selbst. Grant, Boysen und Gagné haben je einen kleinen Schlachtraum hinter dem Laden, in den die Höfe ihre Tiere am Schlachttag selbst bringen; keine Fahrt dauert länger als eine Viertelstunde. Die Höfe mit Hofladen, Masson, Hamilton, Robertson und MacPherson, schlachten auf dem eigenen Hof für den eigenen Laden. Die Hochlandrinder von Ducharme und MacPherson werden auf der Weide geschossen, in der eigenen Herde, mit dem Tierarzt dabei. Alles wird verwertet: die Häute an den Sattler, die Knochen an die Wirtshausküchen, die Lammfelle an die Spinnerei.
+
+**Wo man es kauft.** In den Metzgereien Grant in der Altstadt, Boysen in der Fischerwiek und Gagné in Kirchacker, im Hofladen Masson in Neelville, in den Hofläden Hamilton, Robertson und MacPherson und in den Wirtshäusern. Die Weihnachtsgänse bestellt man im Sommer bei Hugues Dion.
+
+**Wolle.** Rund 1.600 Schafe geben im Jahr rund 5 t Wolle. Geschoren wird im Mai vor dem Auftrieb, auf den Höfen; Karine Ouellet und Iolo Asselin helfen reihum. Gesponnen wird im Tal, in der Spinnerei auf dem **Hof Charron** an Muirnes Trift: Màiri Charron wäscht, kardiert, spinnt und färbt mit Pflanzen aus dem Tal, dazu ihr eigenes Mohair, und macht Filz und Loden. Das Garn geht an Gwyneth Morrison und die Strickerinnen der Unterstadt, auf den Wochenmarkt und im Advent auf die Märkte. Karine Ouellet spinnt im Winter weiter selbst. Was die Spinnerei nicht schafft, bleibt als Rohwolle für Dämmung und Filz im Tal.
+
+**Acker.** Gepflügt wird im Tal wenig, rund 600 ha:
+
+| Was | Fläche | Wer |
+|---|---|---|
+| Getreide | rund 380 ha | Munro-Hof (Kapitel 3) |
+| Kartoffeln und Futterhafer | rund 120 ha | Boudreau-Hof |
+| Gemüse | rund 35 ha | Feldgemüse in der Fruchtfolge bei Munro und Boudreau (Kohl, Möhren, Lauch, Rote Bete, Zwiebeln) rund 20 ha; Hof Brassard und die Gärtnereien rund 10 ha; die Höfe für sich rund 5 ha |
+| Christbaumkultur | rund 30 ha | Lindberg-Hof |
+| Kleegras in der Fruchtfolge | rund 30 ha | Munro und Boudreau |
+| Brache und Blühstreifen | rund 5 ha | an den Feldrändern |
+
+**Gemüse und Blumen.** Lorcan Brassard baut auf einem ganzen Block Gemüse an, zieht im Frühbeet Salat, wenn draußen noch Schnee liegt, und liefert an Wirtshaus, Burgschenke und Turmcafé. Die Gärtnerei MacLean in Gartenfeld hat Gemüse, Kräuter und Tomaten aus dem Gewächshaus und einen Hofladen, in dem Peter Silie die Kräuter verkauft; die Gärtnerei Blanchard in der Fischerwiek zieht Blumen und die Kränze für die Gräber. In die Kleingärten bringt Gabin Boudreau jedes Frühjahr die Pflanzkartoffeln. Obst wächst auf den Streuobstwiesen an Höfen und Dörfern und wird zu Most, Kuchen und dem Obstbrand von Nolwenn Brun.
+
+**Was das Tal selbst hat.**
+
+| | aus dem Tal | von außen |
+|---|---|---|
+| Brot und Mehl, Kartoffeln, Bier | fast alles | – |
+| Fleisch | rund die Hälfte | der Rest, vor allem für Hotels und Gäste |
+| Käse | der meiste, den man im Tal isst | Sorten, die das Tal nicht macht |
+| Milch, Joghurt, Butter | rund ein Drittel | der Rest |
+| Gemüse | im Sommer fast alles, im Winter das Lagergemüse aus den Kellern von Munro und Boudreau | Südfrüchte und was hier nicht wächst |

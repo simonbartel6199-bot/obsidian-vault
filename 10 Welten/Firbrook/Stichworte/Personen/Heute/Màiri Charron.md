@@ -18,11 +18,11 @@ tags: [firbrook, stichwort, person, entwurf]
 55 Jahre · Bäuerin · Hof Charron · Holzhäuser und Höfe · Kirchacker
 
 ## Stichworte
-- hält Angoraziegen an Muirnes Trift und verkauft die Wolle an die Strickerinnen der Unterstadt
+- hält Angoraziegen an Muirnes Trift und spinnt auf ihrem Hof die Wolle des ganzen Tals für die Strickerinnen der Unterstadt
 - Strickt selbst nicht und sagt, das sei ihr zu langsam
 - Kirchacker, an Muirnes Trift
-- Angoraziegen, Mohair
-- hält Angoraziegen an Muirnes Trift und verkauft die Wolle an die Strickerinnen der Unterstadt
+- Angoraziegen, Mohair, die Spinnerei des Tals
+- hält Angoraziegen an Muirnes Trift und spinnt auf ihrem Hof die Wolle des ganzen Tals für die Strickerinnen der Unterstadt
 - Strickt selbst nicht und sagt, das sei ihr zu langsam
 
 ## Verbunden mit

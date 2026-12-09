@@ -1183,7 +1183,7 @@ Gebhardt hütet die Pläne, Mackenzie die Laternen, Witt die Klappläden, Eckel 
 
 **Fiadh Douglas (11), Schülerin** — Tochter von Eryn Douglas; hilft nach der Schule bei Delyth Robertson mit den Ziegen und hat jeder einen Namen gegeben.
 
-**Màiri Charron (55), Bäuerin** — hält Angoraziegen an Muirnes Trift und verkauft die Wolle an die Strickerinnen der Unterstadt. Strickt selbst nicht und sagt, das sei ihr zu langsam.
+**Màiri Charron (55), Bäuerin** — hält Angoraziegen an Muirnes Trift und spinnt auf ihrem Hof die Wolle des ganzen Tals für die Strickerinnen der Unterstadt. Strickt selbst nicht und sagt, das sei ihr zu langsam.
 
 **Gaël Dumont (60), Schafhalter** — hat die größte Schafherde der Stadt und lässt Karine Ouellet sie hüten, weil er seit einem Sturz nicht mehr weit gehen kann. Führt die Buchhaltung beider Höfe am Küchentisch.
 

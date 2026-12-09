@@ -234,3 +234,6 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Christbäume im Jahr: Lindberg-Hof / Stadtwald | rund 7.000 (bis 3 m) / rund 10 (8–18 m) | Bäume | TB LAF 3, 10 |
 | Milchkühe im Tal; Milch Kuh / Schaf und Ziege | rund 220; rund 1.200 / gut 40 | Tiere; t im Jahr | TB LAF 11 |
 | Milch: Hofkäsereien / Molkerei / selbst verarbeitet | gut die Hälfte / gut ein Drittel / Rest | Anteil | TB LAF 11 |
+| Schlachtungen im Jahr: Rinder / Lämmer und Zicklein / Schweine | rund 600 / 1.200 / 250 | Tiere | TB LAF 12 |
+| Schafe; Wolle im Jahr | rund 1.600; rund 5 | Tiere; t | TB LAF 12 |
+| Acker: Getreide / Kartoffeln und Hafer / Gemüse / Christbäume / Kleegras / Brache | 380 / 120 / 35 / 30 / 30 / 5 = 600 | ha | TB LAF 12 |
