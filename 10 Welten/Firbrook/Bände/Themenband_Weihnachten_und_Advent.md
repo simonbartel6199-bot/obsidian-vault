@@ -246,8 +246,6 @@ Das Gegenstück zum Markt in der Stadt: Auf der Festwiese in Kirchacker stehen r
 | F19 | Bouvier | Glühwein, Kinderpunsch, heiße Schokolade, gebrannte Mandeln, ein altes Karussell | Lisette Bouvier |
 | F20 | Adventszirkus | das Zelt am Rand der Wiese | Zirkus von außerhalb |
 
-# Teil III · Die Stadt im Advent
-
 ## 6 · Advent in den Dörfern
 
 ### Candlewick
