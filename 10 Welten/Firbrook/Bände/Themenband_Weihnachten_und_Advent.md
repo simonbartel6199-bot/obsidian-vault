@@ -16,8 +16,8 @@
 |---|---|
 | **Zeitraum** | vom Fällen der großen Bäume Ende November bis Dreikönig; der Markt der Stadt vom Samstag vor dem ersten Advent bis Heiligabend um 14 Uhr |
 | **Märkte** | **Weihnachtsmarkt der Stadt** auf Hauptplatz, Zunftgasse, Isobelgasse und Litumaraplatz mit rund **60 Ständen**; **Weihnachtsmarkt am Ring** im Fahrerlager und in der Abnahmehalle mit rund **25**; **Markt am Bahnhof** mit rund **15** Buden um den Brunnen; **Adventsmarkt auf der Festwiese** in Kirchacker mit Erzeugnissen aus dem Tal; in den Dörfern kleine Märkte an den Adventswochenenden |
-| **Gäste** | rund **90.000** Übernachtungen im Advent, fast jedes Bett belegt; rund **300.000** Tagesgäste, gut die Hälfte des Jahres *(Entwurf)* |
-| **Saisonkräfte** | rund **700** in Hotels, Gasthäusern, Läden und an den Märkten *(Entwurf)* |
+| **Gäste** | rund **90.000** Übernachtungen im Advent, fast jedes Bett belegt; rund **300.000** Tagesgäste, gut die Hälfte des Jahres |
+| **Saisonkräfte** | rund **700** in Hotels, Gasthäusern, Läden und an den Märkten |
 | **Licht** | seit dem ersten Advent 1900 von den Stadtwerken; das Einschalten der Lichter eröffnet den Markt |
 | **Bäume** | rund zehn große Tannen aus dem Stadtwald; die Bäume in Stuben, Läden und Hotels vom Lindberg-Hof |
 | **Wer sie trägt** | die Stadt mit Amt 80 Wirtschaft und Tourismus (Markt der Stadt), die Glenhaven Ring GmbH (Markt am Ring), die Ortsgemeinden und der Grubenverein (Dörfer), Kathedrale, Kloster und Gemeinden (Kirche), die Stadtwerke (Licht) |
@@ -535,13 +535,13 @@ Außerhalb der Verbotszonen darf auch im eigenen Hinterhof gezündet werden, wo 
 | Saisonkräfte bei Amt 80 | rund 60.000 € | — |
 | **zusammen** | **rund 650.000 €** | **rund 200.000 €** |
 
-Den Rest von rund 450.000 € zahlt die Stadt aus dem Gästebeitrag, der im Jahr rund 1,6 Mio. € bringt *(Entwurf)*; dafür ist er da. Der Neujahrsempfang steht im Kulturhaushalt, die Kurkonzerte im Haushalt der Kur.
+Den Rest von rund 450.000 € zahlt die Stadt aus dem Gästebeitrag, der im Jahr rund 1,6 Mio. € bringt; dafür ist er da. Der Neujahrsempfang steht im Kulturhaushalt, die Kurkonzerte im Haushalt der Kur.
 
-**Was der Advent der Stadt bringt.** Verdient wird am Advent vor allem über die Gewerbesteuer der Hotels, Gasthäuser und Läden und über den Gästebeitrag. Die rund 300.000 Tagesgäste und 90.000 Übernachtungen im Advent *(Entwurf)* tragen die Läden der Gassen über das Jahr; viele Handwerker machen im Advent mehr als ein Drittel ihres Jahresumsatzes.
+**Was der Advent der Stadt bringt.** Verdient wird am Advent vor allem über die Gewerbesteuer der Hotels, Gasthäuser und Läden und über den Gästebeitrag. Die rund 300.000 Tagesgäste und 90.000 Übernachtungen im Advent tragen die Läden der Gassen über das Jahr; viele Handwerker machen im Advent mehr als ein Drittel ihres Jahresumsatzes.
 
 **Spenden und Ehrenamt.** Den Erlös ihres Glühweinstands teilt die Feuerwehr zwischen der Jugendfeuerwehr und ihrer eigenen Kasse; die Landfrauen geben ihren für einen guten Zweck, die Christbaumsammlung bringt der Jugendfeuerwehr Spenden, und der Speicherbrauch verteilt, was gesammelt wird, ohne Namen. Ohne die Ehrenamtlichen, Chöre, Pipe Band, Ritterschaft, Pfadfinder, Laienbühne, Landfrauen, Feuerwehr und Malteser, gäbe es den Advent im Tal nicht.
 
-## 14 · Was quer liegt *(Entwurf)*
+## 14 · Was quer liegt
 
 | Feld | Angabe |
 |---|---|

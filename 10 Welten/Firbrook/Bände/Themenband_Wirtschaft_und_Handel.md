@@ -296,7 +296,7 @@ An Renntagen stellt Rioux die zwei Abschleppwagen für den Ring, die drei Kranwa
 
 | Zeit | Saisonkräfte | Wo |
 |---|---|---|
-| **Advent** | rund **700** *(Entwurf)* | Weihnachtsmarkt, Hotels, Gasthäuser, Läden, Weihnachtsmarkt in der Abnahmehalle des Rings; Halvorsen schon im Herbst |
+| **Advent** | rund **700** | Weihnachtsmarkt, Hotels, Gasthäuser, Läden, Weihnachtsmarkt in der Abnahmehalle des Rings; Halvorsen schon im Herbst |
 | **Winter** (Januar bis März) | rund **400** | Bergbahnen mit Skischule und Verleih, Hotels, Hütten |
 | **Sommer** | rund **300** | Almen, Hütten, Campingplatz am Ring, Freibad, Kur, Pferdeomnibus |
 
