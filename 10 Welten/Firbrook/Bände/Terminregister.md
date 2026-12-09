@@ -234,7 +234,7 @@
 |---|---|---|---|---|
 | Dampfzug nach Neelville | im Sommer sonntags, zwei Fahrten am Tag | Bahnhof – Neelville | Verkehrsbetriebe | Themenband Nahverkehr |
 | Wanderbus | Juni bis Oktober | Busbahnhof – Ringstraße | Verkehrsbetriebe | SB |
-| Almauftrieb | Mitte Juni, wenn die Almen schneefrei sind | Almen | Almgenossenschaften Warmes Land und Sommerweiden | NK, TB LAF 1 |
+| Almauftrieb | Samstag Mitte Juni, wenn die Almen schneefrei sind; Eaglerock-Alm gut zwei Wochen später | Almen | Almgenossenschaften Warmes Land und Sommerweiden | NK, TB LAF 1 |
 | Lindenblüte im Burghof | Juni | Burg | — | BWB Burg 3.21 |
 | Almsommer, Käsen in den Almhütten | Sommer | Almen | Almgenossenschaften Warmes Land und Sommerweiden | NK, GF ST-48, TB LAF 1 |
 | Orgelreihe | Sommer | Kathedrale | Kathedrale | BWB Kathedrale |
@@ -265,7 +265,8 @@
 
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle |
 |---|---|---|---|---|
-| Almabtrieb | September | Ostalmen direkt nach Glenhaven; Nord- und Westalmen über Passstraße Nord, Ategnatastraße, Aubry-Ring und Herluinstraße nach Neelville, der Aubry-Ring an diesem Tag gesperrt | Almgenossenschaften Sommerweiden (Ostalmen) und Warmes Land (Nord- und Westalmen) | GF ST-07 (Monatsbild), Stadtbuch 3d |
+| Almabtrieb der Ostalmen | zweiter Samstag im September | Ostalmen direkt nach Glenhaven, Viehscheid am Esunertosplatz | Almgenossenschaft Sommerweiden | GF ST-07 (Monatsbild), Stadtbuch 3d, TB LAF 8 |
+| Almabtrieb der Nord- und Westalmen | dritter Samstag im September | über Passstraße Nord, Ategnatastraße, Aubry-Ring und Herluinstraße nach Neelville, der Aubry-Ring an diesem Tag gesperrt; Viehscheid am Matugenaplatz | Almgenossenschaft Warmes Land | GF ST-07 (Monatsbild), Stadtbuch 3d, TB LAF 8 |
 | Obsternte mit Gästen und Schulklassen | Oktober | Burg, Streuobstwiese | Burggärtner, Jugendherberge | BWB Burg 3.21 |
 | Obelisk des Brunnens abgehoben und eingelagert | Herbst *(Rückkehr offen)* | Hauptplatz | Stadt | GF ST-09 |
 | Käsepreis: Bergkäse aus dem Vorland und aus dem Kessel, Jury aus der Stadt | Herbstmarkt *(Tag offen)* | Herbstmarkt *(Ort offen)* | Ehrbare Käsergilde vom Tal; Jury aus der Stadt | Geschichtsbuch 8, Stadtbuch, Buch der kleinen Vereine |

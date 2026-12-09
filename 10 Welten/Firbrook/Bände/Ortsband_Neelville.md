@@ -234,7 +234,7 @@ Ein Haus von 1897 am Anger in der Art der Höfe ringsum: gemauertes, weiß verpu
 
 ### Die Höfe
 
-Die fünf Bauernhöfe am Ortsrand halten Milchkühe, Rinder, Schafe und Hühner auf der besten Weide des Tals und machen Käse; zwei haben einen Hofladen (GF DV-01). Alle gehören zur Almgenossenschaft Warmes Land; dazu halten einige Familien im Dorf im Nebenerwerb ein paar Kühe. Sie liefern dem Dorf fast alles, was es braucht, geben die Milch, die sie nicht verkäsen, an die Molkerei der Höfe in der Stadt und stehen mit ihren Ständen auf dem Wochenmarkt in der Stadt. Der Käse aus dem Vorland ist seit der Käsefehde von 1219 der berühmteste und umstrittenste des Tals.
+Die fünf Bauernhöfe am Ortsrand halten Milchkühe, Rinder, Schafe und Hühner auf der besten Weide des Tals und machen Käse; zwei haben einen Hofladen (GF DV-01). Alle gehören zur Almgenossenschaft Warmes Land, und am dritten Samstag im September wird das Vieh nach dem Almabtrieb auf dem Matugenaplatz geschieden; dazu halten einige Familien im Dorf im Nebenerwerb ein paar Kühe. Sie liefern dem Dorf fast alles, was es braucht, geben die Milch, die sie nicht verkäsen, an die Molkerei der Höfe in der Stadt und stehen mit ihren Ständen auf dem Wochenmarkt in der Stadt. Der Käse aus dem Vorland ist seit der Käsefehde von 1219 der berühmteste und umstrittenste des Tals.
 
 ### Die Stadt
 

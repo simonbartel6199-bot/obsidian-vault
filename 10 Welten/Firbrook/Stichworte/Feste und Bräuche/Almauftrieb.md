@@ -2,7 +2,7 @@
 typ: brauch
 welt: "[[Firbrook]]"
 aliases: []
-wann: "Mitte Juni, wenn die Almen schneefrei sind"
+wann: "Samstag Mitte Juni, wenn die Almen schneefrei sind; Eaglerock-Alm gut zwei Wochen später"
 quelle: ["Terminregister"]
 tags: [firbrook, stichwort, brauch, entwurf]
 ---
@@ -14,7 +14,7 @@ tags: [firbrook, stichwort, brauch, entwurf]
 Almauftrieb
 
 ## Stichworte
-- Rahmen: Mitte Juni, wenn die Almen schneefrei sind
+- Rahmen: Samstag Mitte Juni, wenn die Almen schneefrei sind; Eaglerock-Alm gut zwei Wochen später
 - Ort: Almen
 - Ausrichter: Almgenossenschaften Warmes Land und Sommerweiden
 - Daraus erklären sich die Baujahre, die Monatsbilder mit dem Almauftrieb am Grundsteintag, die Figur des Glöckners Huw, die Grablege der Gründerin unter ihrem Grundstein, die Namen der Glocken nach dem Brand und die Orgel des Barock.

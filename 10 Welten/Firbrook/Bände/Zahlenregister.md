@@ -226,3 +226,4 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Alpgeld je Kuhrecht | rund 60 | € | TB LAF 6 |
 | Vieh je Alm: Ollers / Edelweiß / Lärchen / Nord / Kloster / Schwarzturm / Eaglerock / Gletscher | 180 R / 200 R, 250 Z / 1.200 S / 180 R / 220 R / 260 R, 20 P / 60 R / 200 S, 150 Z | Tiere | TB LAF 7 |
 | Almsommer | Mitte Juni bis Mitte September, gut 90 | Tage | TB LAF 7 |
+| Almabtrieb Sommerweiden / Warmes Land | 2. / 3. Samstag im September | Tag | TB LAF 8 |

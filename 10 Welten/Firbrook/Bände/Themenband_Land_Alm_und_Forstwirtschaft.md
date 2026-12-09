@@ -257,3 +257,14 @@ Alle acht Hütten sind gleich gebaut (GF ST-48): unten ein Stall aus Kalkbruchst
 
 **Yannick Bouffard (45), Hirte** — Bergführer, der im Sommer die höchste Alm übernimmt, weil dort oben, wie er sagt, niemand fragt. Führt sonntags Gäste von der Eaglerock-Alm zum Gipfel.
 
+## 8 · Vom Auftrieb bis zum Abtrieb
+
+**Vor dem Auftrieb.** Im Mai ist Gemeinwerk: Zäune flicken, Wege und Tränken richten, Steine von den Weiden lesen. Anfang Juni geht der Alpmeister jeder Genossenschaft hinauf und meldet, wann die Almen schneefrei sind. Davon hängt der Tag des Auftriebs ab. Der Tierarzt sieht vorher jedes Tier an, und jedes bekommt seine Ohrmarke und eine Glocke.
+
+**Der Auftrieb.** Mitte Juni an einem Samstag. Die Höfe der Stadt treiben früh um fünf durch Unterstadt und Kirchacker hinaus, bevor Verkehr ist; in Glenhaven stoßen die Ranches dazu. Die Ollersalm wird zuerst bestoßen, eine Woche später die Edelweiß- und die Lärchenalm. Im Warmen Land geht der Auftrieb von Neelville über Herluinstraße, Aubry-Ring, Ategnatastraße und Passstraße Nord; die Eaglerock-Alm folgt als letzte gut zwei Wochen später. Der Auftrieb ist leise: keine Kränze, kein Fest, nur Glocken. Die Hirten sind am Abend oben.
+
+**Der Sommer.** Ende Juli wird umgeschlagen: Das Vieh zieht von der unteren auf die obere Weide jeder Alm, und die untere wächst nach für den Herbst. Mitte August geht der Alpmeister jede Alm ab und zählt. Am letzten Sonntag im August ist Almfest; dort gibt es Musik und den Käse des Sommers, verteilt nach Kuhrechten.
+
+**Der Abtrieb.** Die Ostalmen kommen am zweiten Samstag im September direkt nach Glenhaven herunter. Am Esunertosplatz werden die Tiere geschieden, jeder Hof holt seine nach den Ohrmarken; die Tiere der Höfe der Stadt gehen am Sonntag weiter in die Stadt. Die Nord- und Westalmen kommen am dritten Samstag im September nach Neelville, auf dem Weg des Auftriebs; der Aubry-Ring ist an diesem Tag gesperrt. Geschieden wird auf dem Matugenaplatz. Die Leitkuh jeder Alm trägt beim Abtrieb einen Kranz aus Latschen, Silberdisteln und Papierrosen, gebunden am Abend vorher in der Hütte. Nach dem Scheiden treiben die Höfe ihre Tiere heim.
+
+**Nach dem Abtrieb.** Das Vieh steht bis zum ersten Schnee auf den Herbstweiden um die Höfe. Im Oktober rechnet die Genossenschaft ab: Alpgeld, Käse, Lohn der Hirten. Die Hütten werden geschlossen, das Wasser abgelassen, die Glocken eingesammelt.
