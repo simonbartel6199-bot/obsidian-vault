@@ -18922,7 +18922,7 @@
   "name": "Morag Gallagher",
   "alter": 58,
   "rolle": "Sozialstation St. Nikolaus",
-  "text": "katholische Kirche, Bistum Allt a' Ghiuthais · Neustadt, Untertorstraße 12 · rund 90 · rund 230",
+  "text": "katholische Kirche, Bistum Allt a' Ghiuthais · Neustadt, Untertorstraße 12 · rund 65 · rund 230",
   "band": "Themenband_Gesundheitsversorgung",
   "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
   "kopf": [
@@ -18936,7 +18936,7 @@
   "name": "Benoît Lévesque",
   "alter": 54,
   "rolle": "Diakoniestation im Tal",
-  "text": "die evangelischen Gemeinden · Gartenfeld, Herluinstraße 54 · rund 70 · rund 180",
+  "text": "die evangelischen Gemeinden · Gartenfeld, Herluinstraße 54 · rund 50 · rund 180",
   "band": "Themenband_Gesundheitsversorgung",
   "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
   "kopf": [
@@ -18950,7 +18950,7 @@
   "name": "Yannick Arsenault",
   "alter": 45,
   "rolle": "Pflegedienst Arsenault",
-  "text": "privat, inhabergeführt · Kirchacker, Aubry-Ring 310 · rund 40 · rund 100",
+  "text": "privat, inhabergeführt · Kirchacker, Aubry-Ring 310 · rund 30 · rund 100",
   "band": "Themenband_Gesundheitsversorgung",
   "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
   "kopf": [
@@ -18964,7 +18964,7 @@
   "name": "Gaëlle Tremblay",
   "alter": 39,
   "rolle": "Malteser Ambulante Pflege und Hausnotruf",
-  "text": "Malteser, wie der Rettungsdienst · am Standort des Katastrophenschutzes an der Isabeaustraße · rund 50 · rund 140, dazu der Hausnotruf",
+  "text": "Malteser, wie der Rettungsdienst · am Standort des Katastrophenschutzes an der Isabeaustraße · rund 40 · rund 140, dazu der Hausnotruf",
   "band": "Themenband_Gesundheitsversorgung",
   "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
   "kopf": [
@@ -18977,57 +18977,225 @@
  {
   "name": "Morag Gallagher",
   "alter": 58,
-  "rolle": "Leiterin der Sozialstation St. Nikolaus",
-  "text": "*(Entwurf)* — Krankenschwester, kam vom Krankenhaus zur Sozialstation, weil sie die Leute zu Hause sehen wollte; fährt selbst noch die Frühtour durch die Unterstadt und kennt jede Haustür, die klemmt.",
+  "rolle": "Leiterin der Sozialstation",
+  "text": "Krankenschwester, kam vom Krankenhaus zur Sozialstation, weil sie die Leute zu Hause sehen wollte; fährt selbst noch die Frühtour durch die Unterstadt und kennt jede Haustür, die klemmt.",
   "band": "Themenband_Gesundheitsversorgung",
   "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
   "kopf": [
    "Themenband Gesundheitsversorgung",
    "6 · Ambulante Pflege *(Entwurf)*"
   ],
-  "zeile": 210,
+  "zeile": 226,
+  "art": "prosa"
+ },
+ {
+  "name": "Hélène Paquette",
+  "alter": 55,
+  "rolle": "stellvertretende Leitung, Wundexpertin",
+  "text": "wird von den Hausärzten gerufen, wenn eine Wunde nicht heilen will; hat im Kofferraum ihres Duster mehr Verbandsmaterial als manche Praxis.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "6 · Ambulante Pflege *(Entwurf)*"
+  ],
+  "zeile": 228,
+  "art": "prosa"
+ },
+ {
+  "name": "Cato Arnaud",
+  "alter": 30,
+  "rolle": "Altenpfleger",
+  "text": "fährt das Lastenrad durch die Gassen der Neustadt, bei jedem Wetter; spielt abends Akkordeon und manchmal, wenn man ihn bittet, auch bei seinen Leuten.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "6 · Ambulante Pflege *(Entwurf)*"
+  ],
+  "zeile": 230,
+  "art": "prosa"
+ },
+ {
+  "name": "Caoimhe Abraham",
+  "alter": 26,
+  "rolle": "Pflegefachfrau",
+  "text": "im ersten Jahr nach der Ausbildung an der Pflegeschule; schreibt jede Tour in ein kleines Heft, um die Geschichten nicht zu vergessen, die man ihr erzählt.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "6 · Ambulante Pflege *(Entwurf)*"
+  ],
+  "zeile": 232,
   "art": "prosa"
  },
  {
   "name": "Benoît Lévesque",
   "alter": 54,
-  "rolle": "Leiter der Diakoniestation im Tal",
-  "text": "*(Entwurf)* — Altenpfleger aus Neelville, singt beim Waschen leise mit, wenn das Radio läuft, und hat die Station von vier auf siebzig Leute gebracht.",
+  "rolle": "Leiter der Diakoniestation",
+  "text": "Altenpfleger aus Neelville, singt beim Waschen leise mit, wenn das Radio läuft, und hat die Station von vier auf fünfzig Leute gebracht.",
   "band": "Themenband_Gesundheitsversorgung",
   "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
   "kopf": [
    "Themenband Gesundheitsversorgung",
    "6 · Ambulante Pflege *(Entwurf)*"
   ],
-  "zeile": 212,
+  "zeile": 236,
+  "art": "prosa"
+ },
+ {
+  "name": "Gwenola Joly",
+  "alter": 56,
+  "rolle": "Pflegedienstleitung",
+  "text": "plant die Touren so, dass jede Familie möglichst immer dieselben Gesichter sieht; hält den Dienstplan auf Papier, weil das Programm „zu wenig Ahnung von Menschen“ habe.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "6 · Ambulante Pflege *(Entwurf)*"
+  ],
+  "zeile": 238,
+  "art": "prosa"
+ },
+ {
+  "name": "Kamau Guillot",
+  "alter": 48,
+  "rolle": "Pflegefachmann",
+  "text": "fährt die Touren nach Neelville und auf die Höfe des Vorlands; kennt jeden Hofhund mit Namen und hat für jeden ein Leckerli in der Jackentasche.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "6 · Ambulante Pflege *(Entwurf)*"
+  ],
+  "zeile": 240,
+  "art": "prosa"
+ },
+ {
+  "name": "Maja Donnelly",
+  "alter": 35,
+  "rolle": "Betreuung und Hauswirtschaft",
+  "text": "kocht mit den Leuten statt für sie, geht mit ihnen einkaufen und spazieren und organisiert einmal im Monat einen Kaffee im Gemeindehaus der Gärtnerkirche.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "6 · Ambulante Pflege *(Entwurf)*"
+  ],
+  "zeile": 242,
   "art": "prosa"
  },
  {
   "name": "Yannick Arsenault",
   "alter": 45,
-  "rolle": "Inhaber des Pflegedienstes Arsenault",
-  "text": "*(Entwurf)* — gelernter Krankenpfleger, hat den Dienst vor fünfzehn Jahren mit zwei Autos gegründet; macht die Dienstpläne nachts am Küchentisch und nimmt Touren nach Candlewick am liebsten selbst.",
+  "rolle": "Inhaber",
+  "text": "gelernter Krankenpfleger, hat den Dienst vor fünfzehn Jahren mit zwei Autos gegründet; macht die Dienstpläne nachts am Küchentisch und nimmt Touren nach Candlewick am liebsten selbst.",
   "band": "Themenband_Gesundheitsversorgung",
   "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
   "kopf": [
    "Themenband Gesundheitsversorgung",
    "6 · Ambulante Pflege *(Entwurf)*"
   ],
-  "zeile": 214,
+  "zeile": 246,
+  "art": "prosa"
+ },
+ {
+  "name": "Aoife Kearney",
+  "alter": 38,
+  "rolle": "Pflegedienstleitung",
+  "text": "kam aus der Intensivpflege des Krankenhauses und versorgt Beatmete und Schwerkranke zu Hause; hat durchgesetzt, dass jeder im Dienst einen festen freien Tag in der Woche hat.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "6 · Ambulante Pflege *(Entwurf)*"
+  ],
+  "zeile": 248,
+  "art": "prosa"
+ },
+ {
+  "name": "Émile Bergeron",
+  "alter": 25,
+  "rolle": "Pflegefachmann",
+  "text": "aus Candlewick, fährt die Pass-Tour im T-Roc und ist im Winter manchmal der Einzige, der durchkommt; spielt in der Freizeit Eishockey in der zweiten Mannschaft der Ospreys.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "6 · Ambulante Pflege *(Entwurf)*"
+  ],
+  "zeile": 250,
+  "art": "prosa"
+ },
+ {
+  "name": "Anwyll Bonnel",
+  "alter": 60,
+  "rolle": "Pflegehelfer",
+  "text": "war dreißig Jahre Maschinist an der Seilbahn und hat mit 55 umgeschult, weil er „Menschen statt Seile“ wollte; repariert nebenbei jeden Rollator, der wackelt.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "6 · Ambulante Pflege *(Entwurf)*"
+  ],
+  "zeile": 252,
   "art": "prosa"
  },
  {
   "name": "Gaëlle Tremblay",
   "alter": 39,
-  "rolle": "Leiterin Ambulante Pflege und Hausnotruf der Malteser",
-  "text": "*(Entwurf)* — Notfallsanitäterin, die nach zehn Jahren auf dem RTW in die Pflege wechselte; hat den Hausnotruf so eingerichtet, dass nachts dieselbe Leitstelle abnimmt wie für den Rettungsdienst.",
+  "rolle": "Leiterin Ambulante Pflege und Hausnotruf",
+  "text": "Notfallsanitäterin, die nach zehn Jahren auf dem RTW in die Pflege wechselte; hat den Hausnotruf so eingerichtet, dass nachts dieselbe Leitstelle abnimmt wie für den Rettungsdienst.",
   "band": "Themenband_Gesundheitsversorgung",
   "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
   "kopf": [
    "Themenband Gesundheitsversorgung",
    "6 · Ambulante Pflege *(Entwurf)*"
   ],
-  "zeile": 216,
+  "zeile": 256,
+  "art": "prosa"
+ },
+ {
+  "name": "Lucien Gagnon",
+  "alter": 42,
+  "rolle": "Pflegedienstleitung",
+  "text": "Pflegefachmann aus Glenhaven, plant die Touren in Glenhaven und am Ring und fährt bei Rennen Sanitätsdienst.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "6 · Ambulante Pflege *(Entwurf)*"
+  ],
+  "zeile": 258,
+  "art": "prosa"
+ },
+ {
+  "name": "Maëlle Dorn",
+  "alter": 46,
+  "rolle": "Hausnotruf",
+  "text": "baut die Geräte ein, erklärt sie so oft, bis jeder sie versteht, und ruft alle Neuen in der ersten Woche jeden Abend einmal an.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "6 · Ambulante Pflege *(Entwurf)*"
+  ],
+  "zeile": 260,
+  "art": "prosa"
+ },
+ {
+  "name": "Rémi Thériault",
+  "alter": 37,
+  "rolle": "Pflegefachmann, Bereitschaft Hausnotruf",
+  "text": "fährt nachts hinaus, wenn jemand den Knopf drückt und keinen Notarzt braucht, sondern Hilfe aus dem Sessel ins Bett.",
+  "band": "Themenband_Gesundheitsversorgung",
+  "abschnitt": "6 · Ambulante Pflege *(Entwurf)*",
+  "kopf": [
+   "Themenband Gesundheitsversorgung",
+   "6 · Ambulante Pflege *(Entwurf)*"
+  ],
+  "zeile": 262,
   "art": "prosa"
  },
  {
@@ -19041,7 +19209,7 @@
    "Themenband Gesundheitsversorgung",
    "8 · Hebammen und Geburt"
   ],
-  "zeile": 242,
+  "zeile": 288,
   "art": "prosa"
  },
  {
@@ -19055,7 +19223,7 @@
    "Themenband Gesundheitsversorgung",
    "8 · Hebammen und Geburt"
   ],
-  "zeile": 244,
+  "zeile": 290,
   "art": "prosa"
  },
  {
@@ -19069,7 +19237,7 @@
    "Themenband Gesundheitsversorgung",
    "9 · Die Kur an der Quelle"
   ],
-  "zeile": 259,
+  "zeile": 305,
   "art": "prosa"
  },
  {

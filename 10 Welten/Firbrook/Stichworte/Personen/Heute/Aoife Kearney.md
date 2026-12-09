@@ -1,0 +1,27 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01379
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01379"]
+alter: 38
+viertel: []
+organisation: []
+quelle: ["Themenband_Gesundheitsversorgung"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Aoife Kearney
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+38 Jahre · Pflegedienstleitung
+
+## Stichworte
+- kam aus der Intensivpflege des Krankenhauses und versorgt Beatmete und Schwerkranke zu Hause; hat durchgesetzt, dass jeder im Dienst einen festen freien Tag in der Woche hat
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Themenband_Gesundheitsversorgung#6 · Ambulante Pflege]]

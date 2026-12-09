@@ -15,14 +15,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-45 Jahre · Pflegedienst Arsenault · Inhaber des Pflegedienstes Arsenault
+45 Jahre · Pflegedienst Arsenault · Inhaber
 
 ## Stichworte
 - privat, inhabergeführt
 - Kirchacker, Aubry-Ring 310
-- rund 40
+- rund 30
 - rund 100
-- *(Entwurf)* — gelernter Krankenpfleger, hat den Dienst vor fünfzehn Jahren mit zwei Autos gegründet; macht die Dienstpläne nachts am Küchentisch und nimmt Touren nach Candlewick am liebsten selbst
+- gelernter Krankenpfleger, hat den Dienst vor fünfzehn Jahren mit zwei Autos gegründet; macht die Dienstpläne nachts am Küchentisch und nimmt Touren nach Candlewick am liebsten selbst
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Aubry-Ring]] · [[Candlewick]]

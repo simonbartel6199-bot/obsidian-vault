@@ -15,14 +15,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Sozialstation St. Nikolaus · Leiterin der Sozialstation St. Nikolaus
+58 Jahre · Sozialstation St. Nikolaus · Leiterin der Sozialstation
 
 ## Stichworte
 - katholische Kirche, Bistum Allt a' Ghiuthais
 - Neustadt, Untertorstraße 12
-- rund 90
+- rund 65
 - rund 230
-- *(Entwurf)* — Krankenschwester, kam vom Krankenhaus zur Sozialstation, weil sie die Leute zu Hause sehen wollte; fährt selbst noch die Frühtour durch die Unterstadt und kennt jede Haustür, die klemmt
+- Krankenschwester, kam vom Krankenhaus zur Sozialstation, weil sie die Leute zu Hause sehen wollte; fährt selbst noch die Frühtour durch die Unterstadt und kennt jede Haustür, die klemmt
 
 ## Verbunden mit
 - [[Bistum Allt a' Ghiuthais]] · [[Neustadt]] · [[Untertorstraße]] · [[Unterstadt]]

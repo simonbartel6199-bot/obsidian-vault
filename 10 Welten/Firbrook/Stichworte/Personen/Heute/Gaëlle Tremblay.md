@@ -15,14 +15,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-39 Jahre · Malteser Ambulante Pflege und Hausnotruf · Leiterin Ambulante Pflege und Hausnotruf der Malteser
+39 Jahre · Malteser Ambulante Pflege und Hausnotruf · Leiterin Ambulante Pflege und Hausnotruf
 
 ## Stichworte
 - Malteser, wie der Rettungsdienst
 - am Standort des Katastrophenschutzes an der Isabeaustraße
-- rund 50
+- rund 40
 - rund 140, dazu der Hausnotruf
-- *(Entwurf)* — Notfallsanitäterin, die nach zehn Jahren auf dem RTW in die Pflege wechselte; hat den Hausnotruf so eingerichtet, dass nachts dieselbe Leitstelle abnimmt wie für den Rettungsdienst
+- Notfallsanitäterin, die nach zehn Jahren auf dem RTW in die Pflege wechselte; hat den Hausnotruf so eingerichtet, dass nachts dieselbe Leitstelle abnimmt wie für den Rettungsdienst
 
 ## Verbunden mit
 - [[Isabeaustraße]]

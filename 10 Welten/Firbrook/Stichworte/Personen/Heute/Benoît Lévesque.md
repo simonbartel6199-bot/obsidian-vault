@@ -15,14 +15,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-54 Jahre · Diakoniestation im Tal · Leiter der Diakoniestation im Tal
+54 Jahre · Diakoniestation im Tal · Leiter der Diakoniestation
 
 ## Stichworte
 - die evangelischen Gemeinden
 - Gartenfeld, Herluinstraße 54
-- rund 70
+- rund 50
 - rund 180
-- *(Entwurf)* — Altenpfleger aus Neelville, singt beim Waschen leise mit, wenn das Radio läuft, und hat die Station von vier auf siebzig Leute gebracht
+- Altenpfleger aus Neelville, singt beim Waschen leise mit, wenn das Radio läuft, und hat die Station von vier auf fünfzig Leute gebracht
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Herluinstraße]] · [[Neelville]]

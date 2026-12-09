@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1373,
+ "naechste": 1385,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -13709,7 +13709,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Sozialstation St. Nikolaus; Leiterin der Sozialstation St. Nikolaus"
+   "rolle": "Sozialstation St. Nikolaus; Leiterin der Sozialstation"
   },
   {
    "id": "FB-P-01370",
@@ -13719,7 +13719,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Diakoniestation im Tal; Leiter der Diakoniestation im Tal"
+   "rolle": "Diakoniestation im Tal; Leiter der Diakoniestation"
   },
   {
    "id": "FB-P-01371",
@@ -13729,7 +13729,7 @@
    "geburtsjahr": 1981,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pflegedienst Arsenault; Inhaber des Pflegedienstes Arsenault"
+   "rolle": "Pflegedienst Arsenault; Inhaber"
   },
   {
    "id": "FB-P-01372",
@@ -13739,7 +13739,127 @@
    "geburtsjahr": 1987,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Malteser Ambulante Pflege und Hausnotruf; Leiterin Ambulante Pflege und Hausnotruf der Malteser"
+   "rolle": "Malteser Ambulante Pflege und Hausnotruf; Leiterin Ambulante Pflege und Hausnotruf"
+  },
+  {
+   "id": "FB-P-01373",
+   "seit": "2026-12-09",
+   "name": "Hélène Paquette",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Hélène Paquette.md",
+   "geburtsjahr": 1971,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "stellvertretende Leitung, Wundexpertin"
+  },
+  {
+   "id": "FB-P-01374",
+   "seit": "2026-12-09",
+   "name": "Cato Arnaud",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Cato Arnaud.md",
+   "geburtsjahr": 1996,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Altenpfleger"
+  },
+  {
+   "id": "FB-P-01375",
+   "seit": "2026-12-09",
+   "name": "Caoimhe Abraham",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Caoimhe Abraham.md",
+   "geburtsjahr": 2000,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Pflegefachfrau"
+  },
+  {
+   "id": "FB-P-01376",
+   "seit": "2026-12-09",
+   "name": "Gwenola Joly",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gwenola Joly.md",
+   "geburtsjahr": 1970,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Pflegedienstleitung"
+  },
+  {
+   "id": "FB-P-01377",
+   "seit": "2026-12-09",
+   "name": "Kamau Guillot",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Kamau Guillot.md",
+   "geburtsjahr": 1978,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Pflegefachmann"
+  },
+  {
+   "id": "FB-P-01378",
+   "seit": "2026-12-09",
+   "name": "Maja Donnelly",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Maja Donnelly.md",
+   "geburtsjahr": 1991,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Betreuung und Hauswirtschaft"
+  },
+  {
+   "id": "FB-P-01379",
+   "seit": "2026-12-09",
+   "name": "Aoife Kearney",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Aoife Kearney.md",
+   "geburtsjahr": 1988,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Pflegedienstleitung"
+  },
+  {
+   "id": "FB-P-01380",
+   "seit": "2026-12-09",
+   "name": "Émile Bergeron",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Émile Bergeron.md",
+   "geburtsjahr": 2001,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Pflegefachmann"
+  },
+  {
+   "id": "FB-P-01381",
+   "seit": "2026-12-09",
+   "name": "Anwyll Bonnel",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Anwyll Bonnel.md",
+   "geburtsjahr": 1966,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Pflegehelfer"
+  },
+  {
+   "id": "FB-P-01382",
+   "seit": "2026-12-09",
+   "name": "Lucien Gagnon",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Lucien Gagnon.md",
+   "geburtsjahr": 1984,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Pflegedienstleitung"
+  },
+  {
+   "id": "FB-P-01383",
+   "seit": "2026-12-09",
+   "name": "Maëlle Dorn",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Maëlle Dorn.md",
+   "geburtsjahr": 1980,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Hausnotruf"
+  },
+  {
+   "id": "FB-P-01384",
+   "seit": "2026-12-09",
+   "name": "Rémi Thériault",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Rémi Thériault.md",
+   "geburtsjahr": 1989,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Pflegefachmann, Bereitschaft Hausnotruf"
   }
  ],
  "weltjahr": 2026,

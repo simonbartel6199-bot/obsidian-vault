@@ -193,27 +193,73 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 
 ## 6 · Ambulante Pflege *(Entwurf)*
 
-**Die meisten Alten im Tal bleiben in ihrem Haus**, und vier Pflegedienste kommen zu ihnen: zwei kirchliche, ein privater und die Malteser. Zusammen pflegen sie rund **650** Menschen in der Stadt und in den drei Dörfern, mit rund **250** Beschäftigten. Die Dienste fahren überallhin, auch nach Glenhaven, Neelville und Candlewick.
+**Die meisten Alten im Tal bleiben in ihrem Haus**, und vier Pflegedienste kommen zu ihnen: zwei kirchliche, ein privater und die Malteser. Zusammen pflegen sie rund **650** Menschen in der Stadt und in den drei Dörfern, mit rund **185** Beschäftigten; auf eine Pflegekraft kommen drei bis vier Gepflegte. Die Dienste fahren überallhin, auch nach Glenhaven, Neelville und Candlewick.
 
 | Dienst | Träger | Sitz | Leitung | Beschäftigte | Gepflegte |
 |---|---|---|---|---|---|
-| **Sozialstation St. Nikolaus** | katholische Kirche, Bistum Allt a' Ghiuthais | Neustadt, Untertorstraße 12 | Morag Gallagher (58) | rund 90 | rund 230 |
-| **Diakoniestation im Tal** | die evangelischen Gemeinden | Gartenfeld, Herluinstraße 54 | Benoît Lévesque (54) | rund 70 | rund 180 |
-| **Pflegedienst Arsenault** | privat, inhabergeführt | Kirchacker, Aubry-Ring 310 | Yannick Arsenault (45) | rund 40 | rund 100 |
-| **Malteser Ambulante Pflege und Hausnotruf** | Malteser, wie der Rettungsdienst | am Standort des Katastrophenschutzes an der Isabeaustraße | Gaëlle Tremblay (39) | rund 50 | rund 140, dazu der Hausnotruf |
-| **zusammen** | | | | **rund 250** | **rund 650** |
+| **Sozialstation St. Nikolaus** | katholische Kirche, Bistum Allt a' Ghiuthais | Neustadt, Untertorstraße 12 | Morag Gallagher (58) | rund 65 | rund 230 |
+| **Diakoniestation im Tal** | die evangelischen Gemeinden | Gartenfeld, Herluinstraße 54 | Benoît Lévesque (54) | rund 50 | rund 180 |
+| **Pflegedienst Arsenault** | privat, inhabergeführt | Kirchacker, Aubry-Ring 310 | Yannick Arsenault (45) | rund 30 | rund 100 |
+| **Malteser Ambulante Pflege und Hausnotruf** | Malteser, wie der Rettungsdienst | am Standort des Katastrophenschutzes an der Isabeaustraße | Gaëlle Tremblay (39) | rund 40 | rund 140, dazu der Hausnotruf |
+| **zusammen** | | | | **rund 185** | **rund 650** |
 
 **Was sie tun.** Grundpflege am Morgen und am Abend, Spritzen, Verbände und Medikamente auf ärztliche Verordnung, Hilfe im Haushalt, Beratung der Familien und Pflege nach der Entlassung aus dem Krankenhaus. Die Malteser betreiben dazu den Hausnotruf: ein Knopf am Handgelenk, der rund um die Uhr in ihrer Zentrale ankommt.
 
 **Wie sie sich das Tal teilen.** Jeder Dienst fährt in jedes Viertel; wer gepflegt wird, wählt selbst. Die Sozialstation fährt vor allem in Neustadt, Unterstadt und Klosterbrunn, die Diakoniestation in Gartenfeld, Kirchacker und Neelville, Arsenault und die Malteser überall. In die Gassen der Neustadt geht man zu Fuß oder fährt mit dem Lastenrad; in die Dörfer und über die Pässe mit Allradautos, im Winter mit Schneeketten.
 
-**Morag Gallagher (58), Leiterin der Sozialstation St. Nikolaus** *(Entwurf)* — Krankenschwester, kam vom Krankenhaus zur Sozialstation, weil sie die Leute zu Hause sehen wollte; fährt selbst noch die Frühtour durch die Unterstadt und kennt jede Haustür, die klemmt.
+**Die Fahrzeuge.** Kleine Autos, die in die engen Straßen passen und vor jeder Tür halten können; für die Dörfer und den Winter Allrad. Alle tragen das Zeichen ihres Dienstes auf den Türen.
 
-**Benoît Lévesque (54), Leiter der Diakoniestation im Tal** *(Entwurf)* — Altenpfleger aus Neelville, singt beim Waschen leise mit, wenn das Radio läuft, und hat die Station von vier auf siebzig Leute gebracht.
+| Dienst | Fahrzeuge | Zusammen |
+|---|---|---|
+| Sozialstation St. Nikolaus | 18 Renault Zoe, elektrisch, weiß mit blauem Kreuz; 3 Dacia Duster 4×4 für Unterstadt-Höhen und Klosterbrunn im Schnee; 2 Lastenräder für die Gassen der Neustadt | **23** |
+| Diakoniestation im Tal | 13 Opel Corsa Electric, weiß mit violettem Kronenkreuz; 3 Škoda Octavia Combi 4×4 für Neelville und den Winter | **16** |
+| Pflegedienst Arsenault | 7 VW Polo, dunkelgrün mit dem Namen in Gold; 2 VW T-Roc 4MOTION für Candlewick und den Pass | **9** |
+| Malteser | 10 Fiat 500e, weiß mit dem Malteserkreuz; 2 Toyota RAV4 Hybrid mit Allrad; 1 VW Caddy für Einbau und Wartung der Hausnotrufgeräte | **13** |
+| **zusammen** | | **61** |
 
-**Yannick Arsenault (45), Inhaber des Pflegedienstes Arsenault** *(Entwurf)* — gelernter Krankenpfleger, hat den Dienst vor fünfzehn Jahren mit zwei Autos gegründet; macht die Dienstpläne nachts am Küchentisch und nimmt Touren nach Candlewick am liebsten selbst.
+Geladen wird über Nacht an den Sitzen der Dienste; die Allradautos stehen im Winter mit aufgezogenen Schneeketten bereit.
 
-**Gaëlle Tremblay (39), Leiterin Ambulante Pflege und Hausnotruf der Malteser** *(Entwurf)* — Notfallsanitäterin, die nach zehn Jahren auf dem RTW in die Pflege wechselte; hat den Hausnotruf so eingerichtet, dass nachts dieselbe Leitstelle abnimmt wie für den Rettungsdienst.
+**Die Menschen.**
+
+*Sozialstation St. Nikolaus*
+
+**Morag Gallagher (58), Leiterin der Sozialstation** — Krankenschwester, kam vom Krankenhaus zur Sozialstation, weil sie die Leute zu Hause sehen wollte; fährt selbst noch die Frühtour durch die Unterstadt und kennt jede Haustür, die klemmt.
+
+**Hélène Paquette (55), stellvertretende Leitung, Wundexpertin** — wird von den Hausärzten gerufen, wenn eine Wunde nicht heilen will; hat im Kofferraum ihres Duster mehr Verbandsmaterial als manche Praxis.
+
+**Cato Arnaud (30), Altenpfleger** — fährt das Lastenrad durch die Gassen der Neustadt, bei jedem Wetter; spielt abends Akkordeon und manchmal, wenn man ihn bittet, auch bei seinen Leuten.
+
+**Caoimhe Abraham (26), Pflegefachfrau** — im ersten Jahr nach der Ausbildung an der Pflegeschule; schreibt jede Tour in ein kleines Heft, um die Geschichten nicht zu vergessen, die man ihr erzählt.
+
+*Diakoniestation im Tal*
+
+**Benoît Lévesque (54), Leiter der Diakoniestation** — Altenpfleger aus Neelville, singt beim Waschen leise mit, wenn das Radio läuft, und hat die Station von vier auf fünfzig Leute gebracht.
+
+**Gwenola Joly (56), Pflegedienstleitung** — plant die Touren so, dass jede Familie möglichst immer dieselben Gesichter sieht; hält den Dienstplan auf Papier, weil das Programm „zu wenig Ahnung von Menschen“ habe.
+
+**Kamau Guillot (48), Pflegefachmann** — fährt die Touren nach Neelville und auf die Höfe des Vorlands; kennt jeden Hofhund mit Namen und hat für jeden ein Leckerli in der Jackentasche.
+
+**Maja Donnelly (35), Betreuung und Hauswirtschaft** — kocht mit den Leuten statt für sie, geht mit ihnen einkaufen und spazieren und organisiert einmal im Monat einen Kaffee im Gemeindehaus der Gärtnerkirche.
+
+*Pflegedienst Arsenault*
+
+**Yannick Arsenault (45), Inhaber** — gelernter Krankenpfleger, hat den Dienst vor fünfzehn Jahren mit zwei Autos gegründet; macht die Dienstpläne nachts am Küchentisch und nimmt Touren nach Candlewick am liebsten selbst.
+
+**Aoife Kearney (38), Pflegedienstleitung** — kam aus der Intensivpflege des Krankenhauses und versorgt Beatmete und Schwerkranke zu Hause; hat durchgesetzt, dass jeder im Dienst einen festen freien Tag in der Woche hat.
+
+**Émile Bergeron (25), Pflegefachmann** — aus Candlewick, fährt die Pass-Tour im T-Roc und ist im Winter manchmal der Einzige, der durchkommt; spielt in der Freizeit Eishockey in der zweiten Mannschaft der Ospreys.
+
+**Anwyll Bonnel (60), Pflegehelfer** — war dreißig Jahre Maschinist an der Seilbahn und hat mit 55 umgeschult, weil er „Menschen statt Seile“ wollte; repariert nebenbei jeden Rollator, der wackelt.
+
+*Malteser*
+
+**Gaëlle Tremblay (39), Leiterin Ambulante Pflege und Hausnotruf** — Notfallsanitäterin, die nach zehn Jahren auf dem RTW in die Pflege wechselte; hat den Hausnotruf so eingerichtet, dass nachts dieselbe Leitstelle abnimmt wie für den Rettungsdienst.
+
+**Lucien Gagnon (42), Pflegedienstleitung** — Pflegefachmann aus Glenhaven, plant die Touren in Glenhaven und am Ring und fährt bei Rennen Sanitätsdienst.
+
+**Maëlle Dorn (46), Hausnotruf** — baut die Geräte ein, erklärt sie so oft, bis jeder sie versteht, und ruft alle Neuen in der ersten Woche jeden Abend einmal an.
+
+**Rémi Thériault (37), Pflegefachmann, Bereitschaft Hausnotruf** — fährt nachts hinaus, wenn jemand den Knopf drückt und keinen Notarzt braucht, sondern Hilfe aus dem Sessel ins Bett.
 
 **Wie man zusammenarbeitet.** Die Hausärztinnen und Hausärzte verordnen, die Dienste pflegen, das Krankenhaus meldet jede Entlassung schon am Vortag. Wird ein Platz im Heim frei, rufen die Dienste zuerst an.
 
