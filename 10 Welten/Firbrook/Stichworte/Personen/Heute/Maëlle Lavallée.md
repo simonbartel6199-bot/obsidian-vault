@@ -7,7 +7,7 @@ aliases: ["FB-P-01333"]
 alter: 26
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Maëlle Lavallée
@@ -15,9 +15,13 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-26 Jahre · Eselführerin · Gehöfte · Unterstadt
+26 Jahre · Eselführerin · Hof Lavallée · Gehöfte · Unterstadt
 
 ## Stichworte
+- geht mit Gästen und Eseln auf den Burghügel und im Sommer bis zu den Almen; die Esel tragen das Gepäck, die Kinder führen
+- Hat Agrarwirtschaft studiert und schreibt nebenbei an einem Buch über die Säumerwege
+- Unterstadt
+- Esel und Maultiere, Wanderungen mit Gästen
 - geht mit Gästen und Eseln auf den Burghügel und im Sommer bis zu den Almen; die Esel tragen das Gepäck, die Kinder führen
 - Hat Agrarwirtschaft studiert und schreibt nebenbei an einem Buch über die Säumerwege
 
@@ -26,4 +30,6 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#2 · Die Höfe der Stadt]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#Die Menschen]]
 - [[Viertelband_Nord#13 · Menschen]]

@@ -363,7 +363,7 @@
   "name": "Franz Ohse",
   "alter": 55,
   "rolle": "Rancher",
-  "text": "hält Milchkühe und macht in der Scheune Käse, den er auf dem Wochenmarkt in der Stadt verkauft. Spricht kein Wort Französisch und hört den Witz über seinen Namen trotzdem jeden Markttag.",
+  "text": "hält mit seinem Partner Konstantin Opel Milchkühe und macht in der Scheune Käse, den er auf dem Wochenmarkt in der Stadt verkauft. Spricht kein Wort Französisch und hört den Witz über seinen Namen trotzdem jeden Markttag.",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Höfe",
   "kopf": [
@@ -465,6 +465,66 @@
   "art": "prosa"
  },
  {
+  "name": "Konstantin Opel",
+  "alter": 54,
+  "rolle": "Käser",
+  "text": "Partner von Franz Ohse; macht mit ihm den Käse in der Scheune und steht mit ihm auf dem Wochenmarkt.",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Höfe",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Glenhaven",
+   "Höfe"
+  ],
+  "zeile": 95,
+  "art": "prosa"
+ },
+ {
+  "name": "Fearghal Cyr",
+  "alter": 47,
+  "rolle": "Hufschmied",
+  "text": "Partner von Roxanne Leduc; beschlägt die Pferde der Ranches und der Reitschule. Kam als Wandergeselle ins Tal und ist geblieben, weil ihm niemand die Esse ausreden konnte.",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Höfe",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Glenhaven",
+   "Höfe"
+  ],
+  "zeile": 97,
+  "art": "prosa"
+ },
+ {
+  "name": "Ysaline Cyr",
+  "alter": 15,
+  "rolle": "Schülerin",
+  "text": "Tochter von Roxanne Leduc und Fearghal Cyr; will Tierärztin werden, fährt jeden Morgen mit der Linie 2 in die Stadt und lernt im Zug die lateinischen Namen der Knochen.",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Höfe",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Glenhaven",
+   "Höfe"
+  ],
+  "zeile": 99,
+  "art": "prosa"
+ },
+ {
+  "name": "Odette Leduc",
+  "alter": 80,
+  "rolle": "Großmutter",
+  "text": "Mutter von Roxanne Leduc; hat die Zucht der Kaltblüter angefangen und gibt bis heute jedem Fohlen den Namen.",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Höfe",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Glenhaven",
+   "Höfe"
+  ],
+  "zeile": 101,
+  "art": "prosa"
+ },
+ {
   "name": "Mireille Vidal",
   "alter": 60,
   "rolle": "Café und Restaurant am Anger",
@@ -476,7 +536,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 111,
+  "zeile": 119,
   "art": "prosa"
  },
  {
@@ -491,7 +551,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 113,
+  "zeile": 121,
   "art": "prosa"
  },
  {
@@ -506,7 +566,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 115,
+  "zeile": 123,
   "art": "prosa"
  },
  {
@@ -521,7 +581,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 117,
+  "zeile": 125,
   "art": "prosa"
  },
  {
@@ -536,7 +596,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 119,
+  "zeile": 127,
   "art": "prosa"
  },
  {
@@ -551,7 +611,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 121,
+  "zeile": 129,
   "art": "prosa"
  },
  {
@@ -566,7 +626,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 123,
+  "zeile": 131,
   "art": "prosa"
  },
  {
@@ -581,7 +641,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 125,
+  "zeile": 133,
   "art": "prosa"
  },
  {
@@ -596,7 +656,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 127,
+  "zeile": 135,
   "art": "prosa"
  },
  {
@@ -611,7 +671,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 129,
+  "zeile": 137,
   "art": "prosa"
  },
  {
@@ -626,7 +686,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 139,
+  "zeile": 147,
   "art": "prosa"
  },
  {
@@ -641,7 +701,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 141,
+  "zeile": 149,
   "art": "prosa"
  },
  {
@@ -656,7 +716,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 143,
+  "zeile": 151,
   "art": "prosa"
  },
  {
@@ -671,7 +731,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 145,
+  "zeile": 153,
   "art": "prosa"
  },
  {
@@ -686,7 +746,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 147,
+  "zeile": 155,
   "art": "prosa"
  },
  {
@@ -701,7 +761,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 149,
+  "zeile": 157,
   "art": "prosa"
  },
  {
@@ -716,7 +776,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 151,
+  "zeile": 159,
   "art": "prosa"
  },
  {
@@ -731,7 +791,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 153,
+  "zeile": 161,
   "art": "prosa"
  },
  {
@@ -746,7 +806,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 155,
+  "zeile": 163,
   "art": "prosa"
  },
  {
@@ -761,7 +821,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 157,
+  "zeile": 165,
   "art": "prosa"
  },
  {
@@ -776,7 +836,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 167,
+  "zeile": 175,
   "art": "prosa"
  },
  {
@@ -791,7 +851,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 169,
+  "zeile": 177,
   "art": "prosa"
  },
  {
@@ -806,7 +866,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 171,
+  "zeile": 179,
   "art": "prosa"
  },
  {
@@ -821,7 +881,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 173,
+  "zeile": 181,
   "art": "prosa"
  },
  {
@@ -836,7 +896,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 175,
+  "zeile": 183,
   "art": "prosa"
  },
  {
@@ -851,7 +911,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 177,
+  "zeile": 185,
   "art": "prosa"
  },
  {
@@ -866,7 +926,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 179,
+  "zeile": 187,
   "art": "prosa"
  },
  {
@@ -881,7 +941,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 181,
+  "zeile": 189,
   "art": "prosa"
  },
  {
@@ -896,7 +956,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 183,
+  "zeile": 191,
   "art": "prosa"
  },
  {
@@ -911,7 +971,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 185,
+  "zeile": 193,
   "art": "prosa"
  },
  {
@@ -926,7 +986,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 204,
+  "zeile": 212,
   "art": "prosa"
  },
  {
@@ -941,7 +1001,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 206,
+  "zeile": 214,
   "art": "prosa"
  },
  {
@@ -956,7 +1016,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 208,
+  "zeile": 216,
   "art": "prosa"
  },
  {
@@ -971,7 +1031,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 210,
+  "zeile": 218,
   "art": "prosa"
  },
  {
@@ -986,7 +1046,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 212,
+  "zeile": 220,
   "art": "prosa"
  },
  {
@@ -1001,7 +1061,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 214,
+  "zeile": 222,
   "art": "prosa"
  },
  {
@@ -1016,7 +1076,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 216,
+  "zeile": 224,
   "art": "prosa"
  },
  {
@@ -1031,7 +1091,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 218,
+  "zeile": 226,
   "art": "prosa"
  },
  {
@@ -1046,7 +1106,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 220,
+  "zeile": 228,
   "art": "prosa"
  },
  {
@@ -1061,7 +1121,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 222,
+  "zeile": 230,
   "art": "prosa"
  },
  {
@@ -1076,7 +1136,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 232,
+  "zeile": 240,
   "art": "prosa"
  },
  {
@@ -1091,7 +1151,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 234,
+  "zeile": 242,
   "art": "prosa"
  },
  {
@@ -1106,7 +1166,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 236,
+  "zeile": 244,
   "art": "prosa"
  },
  {
@@ -1121,7 +1181,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 238,
+  "zeile": 246,
   "art": "prosa"
  },
  {
@@ -1136,7 +1196,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 240,
+  "zeile": 248,
   "art": "prosa"
  },
  {
@@ -1151,7 +1211,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 242,
+  "zeile": 250,
   "art": "prosa"
  },
  {
@@ -1166,7 +1226,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 244,
+  "zeile": 252,
   "art": "prosa"
  },
  {
@@ -1181,7 +1241,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 246,
+  "zeile": 254,
   "art": "prosa"
  },
  {
@@ -1196,7 +1256,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 248,
+  "zeile": 256,
   "art": "prosa"
  },
  {
@@ -1211,7 +1271,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 250,
+  "zeile": 258,
   "art": "prosa"
  },
  {
@@ -1226,7 +1286,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 260,
+  "zeile": 268,
   "art": "prosa"
  },
  {
@@ -1241,7 +1301,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 262,
+  "zeile": 270,
   "art": "prosa"
  },
  {
@@ -1256,7 +1316,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 264,
+  "zeile": 272,
   "art": "prosa"
  },
  {
@@ -14636,6 +14696,62 @@
   "art": "zelle"
  },
  {
+  "name": "Konstantin Opel",
+  "alter": 54,
+  "rolle": "Höfe",
+  "text": "",
+  "band": "Ortsband_Glenhaven",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Glenhaven",
+   "7 · Menschen"
+  ],
+  "zeile": 290,
+  "art": "zelle"
+ },
+ {
+  "name": "Fearghal Cyr",
+  "alter": 47,
+  "rolle": "Höfe",
+  "text": "",
+  "band": "Ortsband_Glenhaven",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Glenhaven",
+   "7 · Menschen"
+  ],
+  "zeile": 291,
+  "art": "zelle"
+ },
+ {
+  "name": "Ysaline Cyr",
+  "alter": 15,
+  "rolle": "Höfe",
+  "text": "",
+  "band": "Ortsband_Glenhaven",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Glenhaven",
+   "7 · Menschen"
+  ],
+  "zeile": 292,
+  "art": "zelle"
+ },
+ {
+  "name": "Odette Leduc",
+  "alter": 80,
+  "rolle": "Höfe",
+  "text": "",
+  "band": "Ortsband_Glenhaven",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Glenhaven",
+   "7 · Menschen"
+  ],
+  "zeile": 293,
+  "art": "zelle"
+ },
+ {
   "name": "Henrik Brodersen",
   "alter": 54,
   "rolle": "Ortsbürgermeister",
@@ -20852,6 +20968,554 @@
   "art": "prosa"
  },
  {
+  "name": "Lorenz Wiegand",
+  "alter": 34,
+  "rolle": "Hof Wiegand",
+  "text": "Unterstadt · 20 Milchkühe (Vorderwälder), Käserei, Eierautomat",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "2 · Die Höfe der Stadt",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt"
+  ],
+  "zeile": 40,
+  "art": "zelle"
+ },
+ {
+  "name": "Morag Hamilton",
+  "alter": 63,
+  "rolle": "Hof Hamilton",
+  "text": "Unterstadt · Schafe, Hühner, Hofladen",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "2 · Die Höfe der Stadt",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt"
+  ],
+  "zeile": 41,
+  "art": "zelle"
+ },
+ {
+  "name": "Seumas Urquhart",
+  "alter": 77,
+  "rolle": "Hof Urquhart",
+  "text": "Unterstadt · die älteste Schafherde der Stadt",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "2 · Die Höfe der Stadt",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt"
+  ],
+  "zeile": 42,
+  "art": "zelle"
+ },
+ {
+  "name": "Tadhg Fournel",
+  "alter": 52,
+  "rolle": "Hof Fournel",
+  "text": "Unterstadt · 30 Milchkühe (Montbéliarde), Milch an die Molkerei",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "2 · Die Höfe der Stadt",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt"
+  ],
+  "zeile": 43,
+  "art": "zelle"
+ },
+ {
+  "name": "Isolde Larivière",
+  "alter": 29,
+  "rolle": "Hof Larivière",
+  "text": "Unterstadt · Pensionspferde, Reitplatz",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "2 · Die Höfe der Stadt",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt"
+  ],
+  "zeile": 44,
+  "art": "zelle"
+ },
+ {
+  "name": "Morven Ducharme",
+  "alter": 58,
+  "rolle": "Hof Ducharme",
+  "text": "Unterstadt · Hochlandrinder in Mutterkuhhaltung",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "2 · Die Höfe der Stadt",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt"
+  ],
+  "zeile": 45,
+  "art": "zelle"
+ },
+ {
+  "name": "Hugues Dion",
+  "alter": 37,
+  "rolle": "Hof Dion",
+  "text": "Unterstadt · Hühner, Gänse und Enten",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "2 · Die Höfe der Stadt",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt"
+  ],
+  "zeile": 46,
+  "art": "zelle"
+ },
+ {
+  "name": "Noémie Gillis",
+  "alter": 41,
+  "rolle": "Hof Gillis",
+  "text": "Unterstadt · Milchschafe, Schafkäse",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "2 · Die Höfe der Stadt",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt"
+  ],
+  "zeile": 47,
+  "art": "zelle"
+ },
+ {
+  "name": "Lorcan Brassard",
+  "alter": 31,
+  "rolle": "Hof Brassard",
+  "text": "Unterstadt · Gemüse, Kräuter, Beerenobst",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "2 · Die Höfe der Stadt",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt"
+  ],
+  "zeile": 48,
+  "art": "zelle"
+ },
+ {
+  "name": "Elspeth Rochon",
+  "alter": 67,
+  "rolle": "Hof Rochon",
+  "text": "Unterstadt · Jungvieh für andere Höfe",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "2 · Die Höfe der Stadt",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt"
+  ],
+  "zeile": 49,
+  "art": "zelle"
+ },
+ {
+  "name": "Benoît MacRae",
+  "alter": 45,
+  "rolle": "Hof MacRae",
+  "text": "Unterstadt · Weideschweine",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "2 · Die Höfe der Stadt",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt"
+  ],
+  "zeile": 50,
+  "art": "zelle"
+ },
+ {
+  "name": "Maëlle Lavallée",
+  "alter": 26,
+  "rolle": "Hof Lavallée",
+  "text": "Unterstadt · Esel und Maultiere, Wanderungen mit Gästen",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "2 · Die Höfe der Stadt",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt"
+  ],
+  "zeile": 51,
+  "art": "zelle"
+ },
+ {
+  "name": "Stuart Paterson",
+  "alter": 63,
+  "rolle": "Hof Paterson",
+  "text": "Kirchacker, Gebhardtring · Kühe (Pinzgauer), Pferde, Schafe",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "2 · Die Höfe der Stadt",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt"
+  ],
+  "zeile": 52,
+  "art": "zelle"
+ },
+ {
+  "name": "Kerr Paterson",
+  "alter": 34,
+  "rolle": "Hof Paterson",
+  "text": "Kirchacker, Gebhardtring · Kühe (Pinzgauer), Pferde, Schafe",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "2 · Die Höfe der Stadt",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt"
+  ],
+  "zeile": 52,
+  "art": "zelle"
+ },
+ {
+  "name": "Delyth Robertson",
+  "alter": 36,
+  "rolle": "Hof Robertson",
+  "text": "Kirchacker, Gebhardtring · Ziegen, Ziegenkäse, Hofladen",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "2 · Die Höfe der Stadt",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt"
+  ],
+  "zeile": 53,
+  "art": "zelle"
+ },
+ {
+  "name": "Màiri Charron",
+  "alter": 55,
+  "rolle": "Hof Charron",
+  "text": "Kirchacker, an Muirnes Trift · Angoraziegen, Mohair",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "2 · Die Höfe der Stadt",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt"
+  ],
+  "zeile": 54,
+  "art": "zelle"
+ },
+ {
+  "name": "Gaël Dumont",
+  "alter": 60,
+  "rolle": "Hof Dumont",
+  "text": "Kirchacker, an Muirnes Trift · rund 300 Schafe; Karine Ouellet hütet sie",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "2 · Die Höfe der Stadt",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt"
+  ],
+  "zeile": 55,
+  "art": "zelle"
+ },
+ {
+  "name": "Gráinne Turcotte",
+  "alter": 58,
+  "rolle": "Hof Turcotte",
+  "text": "Kirchacker, an Muirnes Trift · Milchziegen, Seife und Ziegenmilch",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "2 · Die Höfe der Stadt",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt"
+  ],
+  "zeile": 56,
+  "art": "zelle"
+ },
+ {
+  "name": "Iolo Asselin",
+  "alter": 57,
+  "rolle": "Hof Asselin",
+  "text": "Kirchacker, an Muirnes Trift · Schafe und Hütehunde",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "2 · Die Höfe der Stadt",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt"
+  ],
+  "zeile": 57,
+  "art": "zelle"
+ },
+ {
+  "name": "Oonagh Bérubé",
+  "alter": 38,
+  "rolle": "Hof Bérubé",
+  "text": "Kirchacker, Hof im Wäldchen · Kaltblüter zum Holzrücken",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "2 · Die Höfe der Stadt",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt"
+  ],
+  "zeile": 58,
+  "art": "zelle"
+ },
+ {
+  "name": "Padraig Lemay",
+  "alter": 70,
+  "rolle": "Hof Lemay",
+  "text": "Kirchacker, Hof in der Wiese · Heu und Grummet für die Stadt",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "2 · Die Höfe der Stadt",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt"
+  ],
+  "zeile": 59,
+  "art": "zelle"
+ },
+ {
+  "name": "Teàrlach Gauvin",
+  "alter": 33,
+  "rolle": "Hof Gauvin",
+  "text": "Kirchacker, Hof in der Wiese · 15 Milchkühe (Jersey), Joghurt und Quark",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "2 · Die Höfe der Stadt",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt"
+  ],
+  "zeile": 60,
+  "art": "zelle"
+ },
+ {
+  "name": "Tadhg Fournel",
+  "alter": 52,
+  "rolle": "Bauer",
+  "text": "melkt 30 Kühe, die größte Herde der Stadt, und liefert alles an die Molkerei der Höfe. Spielt in der Pipe Band die Trommel und übt im Stall, weil die Kühe sich nicht beschweren.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt",
+   "Die Menschen"
+  ],
+  "zeile": 74,
+  "art": "prosa"
+ },
+ {
+  "name": "Isolde Larivière",
+  "alter": 29,
+  "rolle": "Pferdewirtin",
+  "text": "hat Pensionspferde aus der ganzen Stadt im Stall und gibt am Abend Reitstunden für Erwachsene, die es als Kind nie durften. Will eine überdachte Reithalle und spart dafür seit fünf Jahren.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt",
+   "Die Menschen"
+  ],
+  "zeile": 76,
+  "art": "prosa"
+ },
+ {
+  "name": "Morven Ducharme",
+  "alter": 58,
+  "rolle": "Bäuerin",
+  "text": "hält Hochlandrinder, die das ganze Jahr draußen stehen, und kennt jedes beim Namen, obwohl sie sie verkauft. Hat zwanzig Jahre als Buchhalterin in der Stadtverwaltung gearbeitet, bevor sie den Hof der Tante übernahm.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt",
+   "Die Menschen"
+  ],
+  "zeile": 78,
+  "art": "prosa"
+ },
+ {
+  "name": "Hugues Dion",
+  "alter": 37,
+  "rolle": "Geflügelhalter",
+  "text": "hält Hühner, Gänse und Enten auf der Streuobstwiese; die Bestellliste für die Weihnachtsgänse hängt schon im Sommer. Restauriert in der Scheune alte Holzschlitten.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt",
+   "Die Menschen"
+  ],
+  "zeile": 80,
+  "art": "prosa"
+ },
+ {
+  "name": "Noémie Gillis",
+  "alter": 41,
+  "rolle": "Schäferin und Käserin",
+  "text": "melkt Schafe und macht daraus einen weichen Käse, der seit zwei Jahren beim Käsepreis antritt und dort schon zweimal Dritter wurde.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt",
+   "Die Menschen"
+  ],
+  "zeile": 82,
+  "art": "prosa"
+ },
+ {
+  "name": "Lorcan Brassard",
+  "alter": 31,
+  "rolle": "Gemüsebauer",
+  "text": "hat den Hof der Großeltern von Kühen auf Gemüse umgestellt und zieht im Frühbeet Salat, wenn draußen noch Schnee liegt. Spricht mit den Wirten über die Karte, bevor er sät.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt",
+   "Die Menschen"
+  ],
+  "zeile": 84,
+  "art": "prosa"
+ },
+ {
+  "name": "Elspeth Rochon",
+  "alter": 67,
+  "rolle": "Bäuerin",
+  "text": "zieht Kälber für fünf andere Höfe auf und ist im Juni die Erste, die mit ihrer Herde am Fuß der Ostalmen steht. Schreibt seit vierzig Jahren für jedes Tier ein Heft und hat noch keines weggeworfen.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt",
+   "Die Menschen"
+  ],
+  "zeile": 86,
+  "art": "prosa"
+ },
+ {
+  "name": "Benoît MacRae",
+  "alter": 45,
+  "rolle": "Bauer",
+  "text": "hält seine Schweine auf der Weide und im Wäldchen und liefert an Finlay Grant und Cédric Gagné. War Koch in einem Hotel im Warmen Land und räuchert heute selbst.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt",
+   "Die Menschen"
+  ],
+  "zeile": 88,
+  "art": "prosa"
+ },
+ {
+  "name": "Maëlle Lavallée",
+  "alter": 26,
+  "rolle": "Eselführerin",
+  "text": "geht mit Gästen und Eseln auf den Burghügel und im Sommer bis zu den Almen; die Esel tragen das Gepäck, die Kinder führen. Hat Agrarwirtschaft studiert und schreibt nebenbei an einem Buch über die Säumerwege.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt",
+   "Die Menschen"
+  ],
+  "zeile": 90,
+  "art": "prosa"
+ },
+ {
+  "name": "Màiri Charron",
+  "alter": 55,
+  "rolle": "Bäuerin",
+  "text": "hält Angoraziegen an Muirnes Trift und verkauft die Wolle an die Strickerinnen der Unterstadt. Strickt selbst nicht und sagt, das sei ihr zu langsam.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt",
+   "Die Menschen"
+  ],
+  "zeile": 92,
+  "art": "prosa"
+ },
+ {
+  "name": "Gaël Dumont",
+  "alter": 60,
+  "rolle": "Schafhalter",
+  "text": "hat die größte Schafherde der Stadt und lässt Karine Ouellet sie hüten, weil er seit einem Sturz nicht mehr weit gehen kann. Führt die Buchhaltung beider Höfe am Küchentisch.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt",
+   "Die Menschen"
+  ],
+  "zeile": 94,
+  "art": "prosa"
+ },
+ {
+  "name": "Oonagh Bérubé",
+  "alter": 38,
+  "rolle": "Holzrückerin",
+  "text": "rückt mit zwei Kaltblütern im Stadtwald für das Revier Stadtwald, wo Maschinen den Boden zerstören würden. Hat die Pferde aus dem Warmen Land geholt und auf Gälisch umgewöhnt.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt",
+   "Die Menschen"
+  ],
+  "zeile": 96,
+  "art": "prosa"
+ },
+ {
+  "name": "Padraig Lemay",
+  "alter": 70,
+  "rolle": "Bauer",
+  "text": "mäht die Wiesen in Kirchacker, kennt jeden Hang im Viertel und weiß, wann das Heu trocken genug ist, ohne es anzufassen. Bringt seiner Enkelin das Mähen mit der Sense bei.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt",
+   "Die Menschen"
+  ],
+  "zeile": 98,
+  "art": "prosa"
+ },
+ {
+  "name": "Teàrlach Gauvin",
+  "alter": 33,
+  "rolle": "Bauer",
+  "text": "hat den Hof seines Onkels übernommen und macht aus der Milch Joghurt und Quark in Gläsern mit Pfand, die er dienstags selbst in die Läden der Stadt fährt. Spielt im Winter Curling und ist im Club der Einzige, der morgens schon gemolken hat.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt",
+   "Die Menschen"
+  ],
+  "zeile": 100,
+  "art": "prosa"
+ },
+ {
+  "name": "Gráinne Turcotte",
+  "alter": 58,
+  "rolle": "Ziegenhalterin",
+  "text": "siedet aus der Milch ihrer Ziegen Seife und verkauft sie im Hofladen von Delyth Robertson. War früher Chemielaborantin im Heizkraftwerk und rechnet jedes Rezept auf das Gramm genau.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt",
+   "Die Menschen"
+  ],
+  "zeile": 102,
+  "art": "prosa"
+ },
+ {
+  "name": "Iolo Asselin",
+  "alter": 57,
+  "rolle": "Schäfer und Hundeführer",
+  "text": "bildet Hütehunde aus, für die Höfe der Stadt und für die Hirten auf den Almen, und hält dazu eine kleine Herde zum Üben. Gewinnt mit seinen Hunden jeden Sommer das Hüten auf dem Almfest und tut, als sei es ihm egal.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt",
+   "Die Menschen"
+  ],
+  "zeile": 104,
+  "art": "prosa"
+ },
+ {
   "name": "Alison MacPherson",
   "alter": 58,
   "rolle": "MacPherson-Hof, Weidehof",
@@ -20859,9 +21523,10 @@
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "3 · Die Einzelhöfe",
   "kopf": [
+   "Teil I · Höfe",
    "3 · Die Einzelhöfe"
   ],
-  "zeile": 7,
+  "zeile": 110,
   "art": "zelle"
  },
  {
@@ -20872,9 +21537,10 @@
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "3 · Die Einzelhöfe",
   "kopf": [
+   "Teil I · Höfe",
    "3 · Die Einzelhöfe"
   ],
-  "zeile": 8,
+  "zeile": 111,
   "art": "zelle"
  },
  {
@@ -20885,9 +21551,10 @@
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "3 · Die Einzelhöfe",
   "kopf": [
+   "Teil I · Höfe",
    "3 · Die Einzelhöfe"
   ],
-  "zeile": 8,
+  "zeile": 111,
   "art": "zelle"
  },
  {
@@ -20898,9 +21565,10 @@
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "3 · Die Einzelhöfe",
   "kopf": [
+   "Teil I · Höfe",
    "3 · Die Einzelhöfe"
   ],
-  "zeile": 9,
+  "zeile": 112,
   "art": "zelle"
  },
  {
@@ -20911,9 +21579,10 @@
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "3 · Die Einzelhöfe",
   "kopf": [
+   "Teil I · Höfe",
    "3 · Die Einzelhöfe"
   ],
-  "zeile": 9,
+  "zeile": 112,
   "art": "zelle"
  },
  {
@@ -20924,10 +21593,11 @@
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
+   "Teil I · Höfe",
    "3 · Die Einzelhöfe",
    "Die Menschen"
   ],
-  "zeile": 20,
+  "zeile": 123,
   "art": "prosa"
  },
  {
@@ -20938,10 +21608,11 @@
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
+   "Teil I · Höfe",
    "3 · Die Einzelhöfe",
    "Die Menschen"
   ],
-  "zeile": 22,
+  "zeile": 125,
   "art": "prosa"
  },
  {
@@ -20952,10 +21623,11 @@
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
+   "Teil I · Höfe",
    "3 · Die Einzelhöfe",
    "Die Menschen"
   ],
-  "zeile": 24,
+  "zeile": 127,
   "art": "prosa"
  },
  {
@@ -20966,10 +21638,11 @@
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
+   "Teil I · Höfe",
    "3 · Die Einzelhöfe",
    "Die Menschen"
   ],
-  "zeile": 26,
+  "zeile": 129,
   "art": "prosa"
  },
  {
@@ -20980,10 +21653,11 @@
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
+   "Teil I · Höfe",
    "3 · Die Einzelhöfe",
    "Die Menschen"
   ],
-  "zeile": 28,
+  "zeile": 131,
   "art": "prosa"
  },
  {
@@ -20994,10 +21668,11 @@
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
+   "Teil I · Höfe",
    "3 · Die Einzelhöfe",
    "Die Menschen"
   ],
-  "zeile": 30,
+  "zeile": 133,
   "art": "prosa"
  },
  {
@@ -21008,10 +21683,11 @@
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
+   "Teil I · Höfe",
    "3 · Die Einzelhöfe",
    "Die Menschen"
   ],
-  "zeile": 32,
+  "zeile": 135,
   "art": "prosa"
  },
  {
@@ -21022,10 +21698,11 @@
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
+   "Teil I · Höfe",
    "3 · Die Einzelhöfe",
    "Die Menschen"
   ],
-  "zeile": 34,
+  "zeile": 137,
   "art": "prosa"
  },
  {
@@ -21036,10 +21713,11 @@
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
+   "Teil I · Höfe",
    "3 · Die Einzelhöfe",
    "Die Menschen"
   ],
-  "zeile": 36,
+  "zeile": 139,
   "art": "prosa"
  },
  {
@@ -21050,10 +21728,197 @@
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
+   "Teil I · Höfe",
    "3 · Die Einzelhöfe",
    "Die Menschen"
   ],
-  "zeile": 38,
+  "zeile": 141,
+  "art": "prosa"
+ },
+ {
+  "name": "Colm Ó Laoghaire",
+  "alter": 57,
+  "rolle": "Ranch Ó Laoghaire",
+  "text": "rund 120 Rinder (Aberdeen Angus; Mutterkühe mit Kälbern und Jungvieh), Reitpferde · Rinder auf die Ostalmen; Colm treibt beim Abtrieb als Erster durchs Dorf",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "4 · Glenhaven",
+  "kopf": [
+   "Teil I · Höfe",
+   "4 · Glenhaven"
+  ],
+  "zeile": 147,
+  "art": "zelle"
+ },
+ {
+  "name": "Franz Ohse",
+  "alter": 55,
+  "rolle": "Ranch Ohse",
+  "text": "rund 35 Milchkühe (Original Braunvieh), Käserei in der Scheune · Kühe bleiben unten, das Jungvieh geht hinauf",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "4 · Glenhaven",
+  "kopf": [
+   "Teil I · Höfe",
+   "4 · Glenhaven"
+  ],
+  "zeile": 148,
+  "art": "zelle"
+ },
+ {
+  "name": "Konstantin Opel",
+  "alter": 54,
+  "rolle": "Ranch Ohse",
+  "text": "rund 35 Milchkühe (Original Braunvieh), Käserei in der Scheune · Kühe bleiben unten, das Jungvieh geht hinauf",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "4 · Glenhaven",
+  "kopf": [
+   "Teil I · Höfe",
+   "4 · Glenhaven"
+  ],
+  "zeile": 148,
+  "art": "zelle"
+ },
+ {
+  "name": "Mylène Paradis",
+  "alter": 46,
+  "rolle": "Ranch Paradis, am Biberweiher",
+  "text": "rund 80 Rinder (Salers), 15 Pferde · Rinder mit Kyle Giguère hinauf; Mylène führt die Abtriebe der kleineren Höfe zusammen",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "4 · Glenhaven",
+  "kopf": [
+   "Teil I · Höfe",
+   "4 · Glenhaven"
+  ],
+  "zeile": 149,
+  "art": "zelle"
+ },
+ {
+  "name": "Struan Lyons",
+  "alter": 39,
+  "rolle": "Ranch Lyons",
+  "text": "rund 60 Rinder (Welsh Black), 300 Schafe · alles hinauf",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "4 · Glenhaven",
+  "kopf": [
+   "Teil I · Höfe",
+   "4 · Glenhaven"
+  ],
+  "zeile": 150,
+  "art": "zelle"
+ },
+ {
+  "name": "Roxanne Leduc",
+  "alter": 44,
+  "rolle": "Ranch Leduc",
+  "text": "rund 40 Kaltblüter (Ardenner) für Wald und Pferdeomnibus · Jungpferde hinauf, Stuten und Arbeitspferde bleiben unten",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "4 · Glenhaven",
+  "kopf": [
+   "Teil I · Höfe",
+   "4 · Glenhaven"
+  ],
+  "zeile": 151,
+  "art": "zelle"
+ },
+ {
+  "name": "Fearghal Cyr",
+  "alter": 47,
+  "rolle": "Ranch Leduc",
+  "text": "rund 40 Kaltblüter (Ardenner) für Wald und Pferdeomnibus · Jungpferde hinauf, Stuten und Arbeitspferde bleiben unten",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "4 · Glenhaven",
+  "kopf": [
+   "Teil I · Höfe",
+   "4 · Glenhaven"
+  ],
+  "zeile": 151,
+  "art": "zelle"
+ },
+ {
+  "name": "Ysaline Cyr",
+  "alter": 15,
+  "rolle": "Ranch Leduc",
+  "text": "rund 40 Kaltblüter (Ardenner) für Wald und Pferdeomnibus · Jungpferde hinauf, Stuten und Arbeitspferde bleiben unten",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "4 · Glenhaven",
+  "kopf": [
+   "Teil I · Höfe",
+   "4 · Glenhaven"
+  ],
+  "zeile": 151,
+  "art": "zelle"
+ },
+ {
+  "name": "Odette Leduc",
+  "alter": 80,
+  "rolle": "Ranch Leduc",
+  "text": "rund 40 Kaltblüter (Ardenner) für Wald und Pferdeomnibus · Jungpferde hinauf, Stuten und Arbeitspferde bleiben unten",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "4 · Glenhaven",
+  "kopf": [
+   "Teil I · Höfe",
+   "4 · Glenhaven"
+  ],
+  "zeile": 151,
+  "art": "zelle"
+ },
+ {
+  "name": "Konstantin Opel",
+  "alter": 54,
+  "rolle": "Käser",
+  "text": "Partner von Franz Ohse; macht mit ihm den Käse in der Scheune und steht mit ihm auf dem Wochenmarkt.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "4 · Glenhaven",
+   "Die Menschen"
+  ],
+  "zeile": 163,
+  "art": "prosa"
+ },
+ {
+  "name": "Fearghal Cyr",
+  "alter": 47,
+  "rolle": "Hufschmied",
+  "text": "Partner von Roxanne Leduc; beschlägt die Pferde der Ranches und der Reitschule. Kam als Wandergeselle ins Tal und ist geblieben, weil ihm niemand die Esse ausreden konnte.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "4 · Glenhaven",
+   "Die Menschen"
+  ],
+  "zeile": 165,
+  "art": "prosa"
+ },
+ {
+  "name": "Ysaline Cyr",
+  "alter": 15,
+  "rolle": "Schülerin",
+  "text": "Tochter von Roxanne Leduc und Fearghal Cyr; will Tierärztin werden, fährt jeden Morgen mit der Linie 2 in die Stadt und lernt im Zug die lateinischen Namen der Knochen.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "4 · Glenhaven",
+   "Die Menschen"
+  ],
+  "zeile": 167,
+  "art": "prosa"
+ },
+ {
+  "name": "Odette Leduc",
+  "alter": 80,
+  "rolle": "Großmutter",
+  "text": "Mutter von Roxanne Leduc; hat die Zucht der Kaltblüter angefangen und gibt bis heute jedem Fohlen den Namen.",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "Die Menschen",
+  "kopf": [
+   "Teil I · Höfe",
+   "4 · Glenhaven",
+   "Die Menschen"
+  ],
+  "zeile": 169,
   "art": "prosa"
  },
  {

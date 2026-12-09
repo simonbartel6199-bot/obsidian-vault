@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00019"]
 zeit: "1312–1316 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
-quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei"]
+quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Angus
@@ -20,6 +20,7 @@ Ihr Anführer ist Angus, ein Säumer mit vierzig Maultieren, der jeden Pfad zwis
 - 1312–1316 · Der Säumerkrieg: Kastellan Turlough hält die Burg vier Winter lang gegen Angus und die Säumer, ohne dass Blut auf den Mauern fließt; abends lässt er die Belagerer am Tor Wasser holen.
 - Ihr Anführer ist Angus, ein Säumer mit vierzig Maultieren, der jeden Pfad zwischen Pilgrims Pass und Salzpass kennt.
 - 1312–1316 · Der Säumerkrieg. Fürst Rhodri verdoppelt den Zoll, und die Säumer unter Angus tragen vier Jahre lang nichts mehr über die Pässe.
+- rund 120 Rinder (Aberdeen Angus; Mutterkühe mit Kälbern und Jungvieh), Reitpferde
 
 ## Verbunden mit
 - [[Polizeiinspektion]] · [[Fürst Rhodri]] · [[Pilgrims Pass]] · [[Salzpass]]
@@ -29,3 +30,4 @@ Ihr Anführer ist Angus, ein Säumer mit vierzig Maultieren, der jeden Pfad zwis
 - [[Gebaeudefuehrer#ST-34 · Burg · G]]
 - [[Geschichtsbuch#Der Säumerkrieg (1312–1316)]]
 - [[Organisationsband_Polizei#1290 bis 1848 · Die Wache des Rats]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#4 · Glenhaven]]

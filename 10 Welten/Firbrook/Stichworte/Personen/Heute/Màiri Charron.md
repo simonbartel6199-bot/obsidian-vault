@@ -7,7 +7,7 @@ aliases: ["FB-P-01334"]
 alter: 55
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Màiri Charron
@@ -15,9 +15,13 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-55 Jahre · Bäuerin · Holzhäuser und Höfe · Kirchacker
+55 Jahre · Bäuerin · Hof Charron · Holzhäuser und Höfe · Kirchacker
 
 ## Stichworte
+- hält Angoraziegen an Muirnes Trift und verkauft die Wolle an die Strickerinnen der Unterstadt
+- Strickt selbst nicht und sagt, das sei ihr zu langsam
+- Kirchacker, an Muirnes Trift
+- Angoraziegen, Mohair
 - hält Angoraziegen an Muirnes Trift und verkauft die Wolle an die Strickerinnen der Unterstadt
 - Strickt selbst nicht und sagt, das sei ihr zu langsam
 
@@ -26,4 +30,6 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#2 · Die Höfe der Stadt]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#Die Menschen]]
 - [[Viertelband_Ost#13 · Menschen]]

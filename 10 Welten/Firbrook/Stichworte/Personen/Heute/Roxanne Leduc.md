@@ -7,7 +7,7 @@ aliases: ["FB-P-00814"]
 alter: 44
 viertel: ["[[Glenhaven]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Roxanne Leduc
@@ -15,15 +15,18 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre · Pferdezüchterin · Höfe · Glenhaven
+44 Jahre · Pferdezüchterin · Höfe · Ranch Leduc · Glenhaven
 
 ## Stichworte
 - züchtet auf der fünften Ranch Kaltblüter für die Arbeit im Wald und für den Pferdeomnibus in Klosterbrunn
 - Hat Roy Crabtree seine beiden Pferde verkauft und besucht sie jeden Sommer
+- rund 40 Kaltblüter (Ardenner) für Wald und Pferdeomnibus
+- Jungpferde hinauf, Stuten und Arbeitspferde bleiben unten
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Kyle Giguère]] · [[Klosterbrunn]] · [[Roy Crabtree]]
+- [[Glenhaven]] · [[Klosterbrunn]] · [[Roy Crabtree]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]
 - [[Ortsband_Glenhaven#7 · Menschen]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#4 · Glenhaven]]

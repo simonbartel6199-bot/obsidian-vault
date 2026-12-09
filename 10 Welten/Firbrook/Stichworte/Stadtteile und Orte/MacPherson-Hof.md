@@ -43,3 +43,5 @@ Einzelhof im Südwesten jenseits der Firwater, Weidehof
   - [[Themenband_Wirtschaft_und_Handel#4 · Fischerwiek]]
 - [[Viertelband_West]]
   - [[Viertelband_West#An der Sveinssonstraße]]
+- [[Zahlenregister]]
+  - [[Zahlenregister#8 · Land-, Alm- und Forstwirtschaft]]

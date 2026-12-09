@@ -241,7 +241,7 @@ Die drei Gasthäuser mit Frühstückspension (GF DK-07) und das Café am Dorfpla
 
 ### Die Ranches
 
-Fünf Ranches am Ortsrand halten Vieh auf den Weiden und Almen (GF DK-01); im Sommer gehen die Ostalmen direkt von Glenhaven aus, im September kommt das Vieh beim Almabtrieb zurück. Die Höfe stehen mit ihren Ständen auf dem Wochenmarkt in der Stadt und liefern Milch an die Molkerei der Höfe im Gewerbegebiet an der Isabeaustraße.
+Fünf Ranches am Ortsrand halten Vieh auf den Weiden und Almen (GF DK-01), alle in der Almgenossenschaft Sommerweiden; im Sommer gehen die Ostalmen direkt von Glenhaven aus, im September kommt das Vieh beim Almabtrieb zurück. Die Höfe stehen mit ihren Ständen auf dem Wochenmarkt in der Stadt und liefern Milch an die Molkerei der Höfe im Gewerbegebiet an der Isabeaustraße.
 
 ### Im Dorf selbst
 
@@ -287,6 +287,10 @@ Die Menschen von Glenhaven stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Höfe | Roxanne Leduc (44), Pferdezüchterin |
 | Höfe | Kyle Giguère (28), Hirte |
 | Höfe | Rowan Paradis (12), Schülerin |
+| Höfe | Konstantin Opel (54), Käser |
+| Höfe | Fearghal Cyr (47), Hufschmied |
+| Höfe | Ysaline Cyr (15), Schülerin |
+| Höfe | Odette Leduc (80), Großmutter |
 
 ---
 

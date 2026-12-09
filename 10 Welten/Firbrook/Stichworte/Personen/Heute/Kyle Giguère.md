@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wohnt im Sommer in einer Almhütte und im Winter in der Kammer über Leducs Stall
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Roxanne Leduc]]
+- [[Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

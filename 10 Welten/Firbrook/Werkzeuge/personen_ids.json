@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1350,
+ "naechste": 1354,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -3141,7 +3141,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Colm Ó Laoghaire.md",
    "geburtsjahr": 1969,
    "zeit": null,
-   "rolle": "Rancher; Höfe",
+   "rolle": "Rancher; Höfe; Ranch Ó Laoghaire",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -3361,7 +3361,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Delyth Robertson.md",
    "geburtsjahr": 1990,
    "zeit": null,
-   "rolle": "Hofladen am Gebhardtring; Holzhäuser und Höfe",
+   "rolle": "Hofladen am Gebhardtring; Hof Robertson; Holzhäuser und Höfe",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -4321,7 +4321,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Franz Ohse.md",
    "geburtsjahr": 1971,
    "zeit": null,
-   "rolle": "Rancher; Höfe",
+   "rolle": "Rancher; Höfe; Ranch Ohse",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -5841,7 +5841,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Kerr Paterson.md",
    "geburtsjahr": 1992,
    "zeit": null,
-   "rolle": "Bauer; Holzhäuser und Höfe",
+   "rolle": "Bauer; Hof Paterson; Holzhäuser und Höfe",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -6321,7 +6321,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Lorenz Wiegand.md",
    "geburtsjahr": 1992,
    "zeit": null,
-   "rolle": "Hofladen Wiegand; Gildenmeister; Landwirtschaft; Gehöfte",
+   "rolle": "Hofladen Wiegand; Gildenmeister; Landwirtschaft; Hof Wiegand; Gehöfte",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -7163,7 +7163,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Morag Hamilton.md",
    "geburtsjahr": 1963,
    "zeit": null,
-   "rolle": "Hofladen Hamilton; Gehöfte",
+   "rolle": "Hofladen Hamilton; Hof Hamilton; Gehöfte",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -7193,7 +7193,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Mylène Paradis.md",
    "geburtsjahr": 1980,
    "zeit": null,
-   "rolle": "Rancherin; Höfe",
+   "rolle": "Rancherin; Höfe; Ranch Paradis, am Biberweiher",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -8143,7 +8143,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Roxanne Leduc.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "rolle": "Pferdezüchterin; Höfe",
+   "rolle": "Pferdezüchterin; Höfe; Ranch Leduc",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -8423,7 +8423,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Seumas Urquhart.md",
    "geburtsjahr": 1949,
    "zeit": null,
-   "rolle": "Schäfer; Gehöfte",
+   "rolle": "Schäfer; Hof Urquhart; Gehöfte",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -8683,7 +8683,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Struan Lyons.md",
    "geburtsjahr": 1987,
    "zeit": null,
-   "rolle": "Rancher; Höfe",
+   "rolle": "Rancher; Höfe; Ranch Lyons",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -8703,7 +8703,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Stuart Paterson.md",
    "geburtsjahr": 1963,
    "zeit": null,
-   "rolle": "Bauer; Holzhäuser und Höfe",
+   "rolle": "Bauer; Hof Paterson; Holzhäuser und Höfe",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -13267,7 +13267,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bauer; Gehöfte"
+   "rolle": "Bauer; Hof Fournel; Gehöfte"
   },
   {
    "id": "FB-P-01326",
@@ -13277,7 +13277,7 @@
    "geburtsjahr": 1997,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pferdewirtin; Gehöfte"
+   "rolle": "Pferdewirtin; Hof Larivière; Gehöfte"
   },
   {
    "id": "FB-P-01327",
@@ -13287,7 +13287,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bäuerin; Gehöfte"
+   "rolle": "Bäuerin; Hof Ducharme; Gehöfte"
   },
   {
    "id": "FB-P-01328",
@@ -13297,7 +13297,7 @@
    "geburtsjahr": 1989,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Geflügelhalter; Gehöfte"
+   "rolle": "Geflügelhalter; Hof Dion; Gehöfte"
   },
   {
    "id": "FB-P-01329",
@@ -13307,7 +13307,7 @@
    "geburtsjahr": 1985,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Schäferin und Käserin; Gehöfte"
+   "rolle": "Schäferin und Käserin; Hof Gillis; Gehöfte"
   },
   {
    "id": "FB-P-01330",
@@ -13317,7 +13317,7 @@
    "geburtsjahr": 1995,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Gemüsebauer; Gehöfte"
+   "rolle": "Gemüsebauer; Hof Brassard; Gehöfte"
   },
   {
    "id": "FB-P-01331",
@@ -13327,7 +13327,7 @@
    "geburtsjahr": 1959,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bäuerin; Gehöfte"
+   "rolle": "Bäuerin; Hof Rochon; Gehöfte"
   },
   {
    "id": "FB-P-01332",
@@ -13337,7 +13337,7 @@
    "geburtsjahr": 1981,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bauer; Gehöfte"
+   "rolle": "Bauer; Hof MacRae; Gehöfte"
   },
   {
    "id": "FB-P-01333",
@@ -13347,7 +13347,7 @@
    "geburtsjahr": 2000,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Eselführerin; Gehöfte"
+   "rolle": "Eselführerin; Hof Lavallée; Gehöfte"
   },
   {
    "id": "FB-P-01334",
@@ -13357,7 +13357,7 @@
    "geburtsjahr": 1971,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bäuerin; Holzhäuser und Höfe"
+   "rolle": "Bäuerin; Hof Charron; Holzhäuser und Höfe"
   },
   {
    "id": "FB-P-01335",
@@ -13367,7 +13367,7 @@
    "geburtsjahr": 1966,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Schafhalter; Holzhäuser und Höfe"
+   "rolle": "Schafhalter; Hof Dumont; Holzhäuser und Höfe"
   },
   {
    "id": "FB-P-01336",
@@ -13377,7 +13377,7 @@
    "geburtsjahr": 1988,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Holzrückerin; Holzhäuser und Höfe"
+   "rolle": "Holzrückerin; Hof Bérubé; Holzhäuser und Höfe"
   },
   {
    "id": "FB-P-01337",
@@ -13387,7 +13387,7 @@
    "geburtsjahr": 1956,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bauer; Holzhäuser und Höfe"
+   "rolle": "Bauer; Hof Lemay; Holzhäuser und Höfe"
   },
   {
    "id": "FB-P-01338",
@@ -13397,7 +13397,7 @@
    "geburtsjahr": 1993,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bauer; Holzhäuser und Höfe"
+   "rolle": "Bauer; Hof Gauvin; Holzhäuser und Höfe"
   },
   {
    "id": "FB-P-01339",
@@ -13407,7 +13407,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Ziegenhalterin; Holzhäuser und Höfe"
+   "rolle": "Ziegenhalterin; Hof Turcotte; Holzhäuser und Höfe"
   },
   {
    "id": "FB-P-01340",
@@ -13417,7 +13417,7 @@
    "geburtsjahr": 1969,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Schäfer und Hundeführer; Holzhäuser und Höfe"
+   "rolle": "Schäfer und Hundeführer; Hof Asselin; Holzhäuser und Höfe"
   },
   {
    "id": "FB-P-01341",
@@ -13508,6 +13508,46 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Schüler"
+  },
+  {
+   "id": "FB-P-01350",
+   "seit": "2026-12-09",
+   "name": "Konstantin Opel",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Konstantin Opel.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Käser; Höfe; Ranch Ohse"
+  },
+  {
+   "id": "FB-P-01351",
+   "seit": "2026-12-09",
+   "name": "Fearghal Cyr",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Fearghal Cyr.md",
+   "geburtsjahr": 1979,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Hufschmied; Höfe; Ranch Leduc"
+  },
+  {
+   "id": "FB-P-01352",
+   "seit": "2026-12-09",
+   "name": "Ysaline Cyr",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ysaline Cyr.md",
+   "geburtsjahr": 2011,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Schülerin; Höfe; Ranch Leduc"
+  },
+  {
+   "id": "FB-P-01353",
+   "seit": "2026-12-09",
+   "name": "Odette Leduc",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Odette Leduc.md",
+   "geburtsjahr": 1946,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Großmutter; Höfe; Ranch Leduc"
   }
  ],
  "weltjahr": 2026,

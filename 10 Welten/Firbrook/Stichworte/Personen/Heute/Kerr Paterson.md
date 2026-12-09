@@ -7,7 +7,7 @@ aliases: ["FB-P-00584"]
 alter: 34
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Kerr Paterson
@@ -15,14 +15,17 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-34 Jahre · Bauer · Holzhäuser und Höfe · Kirchacker
+34 Jahre · Bauer · Hof Paterson · Holzhäuser und Höfe · Kirchacker
 
 ## Stichworte
 - Sohn von Stuart Paterson; übernimmt nach und nach den Hof und will die Pferde behalten, auch wenn der Vater rechnet
+- Kirchacker, Gebhardtring
+- Kühe (Pinzgauer), Pferde, Schafe
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Stuart Paterson]]
+- [[Kirchacker]] · [[Stuart Paterson]] · [[Gebhardtring]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#2 · Die Höfe der Stadt]]
 - [[Viertelband_Ost#13 · Menschen]]

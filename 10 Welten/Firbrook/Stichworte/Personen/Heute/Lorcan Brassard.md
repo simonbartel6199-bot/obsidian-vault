@@ -7,7 +7,7 @@ aliases: ["FB-P-01330"]
 alter: 31
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Lorcan Brassard
@@ -15,9 +15,13 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-31 Jahre · Gemüsebauer · Gehöfte · Unterstadt
+31 Jahre · Gemüsebauer · Hof Brassard · Gehöfte · Unterstadt
 
 ## Stichworte
+- hat den Hof der Großeltern von Kühen auf Gemüse umgestellt und zieht im Frühbeet Salat, wenn draußen noch Schnee liegt
+- Spricht mit den Wirten über die Karte, bevor er sät
+- Unterstadt
+- Gemüse, Kräuter, Beerenobst
 - hat den Hof der Großeltern von Kühen auf Gemüse umgestellt und zieht im Frühbeet Salat, wenn draußen noch Schnee liegt
 - Spricht mit den Wirten über die Karte, bevor er sät
 
@@ -26,4 +30,6 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#2 · Die Höfe der Stadt]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#Die Menschen]]
 - [[Viertelband_Nord#13 · Menschen]]

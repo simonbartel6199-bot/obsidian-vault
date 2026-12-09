@@ -18,11 +18,11 @@ Maeve Ó Donnchadha (51), Tante-Emma-Laden — Urenkelin der Krämerin Minnie Ó
 
 ## Stichworte
 - Maeve Ó Donnchadha (51), Tante-Emma-Laden — Urenkelin der Krämerin Minnie Ó Donnchadha, die den Laden 1879 eröffnete; führt ihn unter derselben Scheinfassade.
-- Verwandtschaft: Deirdre, Colm und Áine Ó Laoghaire; Gordon und Struan Lyons; Brett und Ailbhe Rowe; Mylène und Rowan Paradis; Maeve Ó Donnchadha ist Urenkelin von Minnie Ó Donnchadha (GF DK-06); Niamh Snook ist Cousine von Holly Brennan (Ortsband Glenhaven 4).
+- Verwandtschaft: Deirdre, Colm und Áine Ó Laoghaire; Gordon und Struan Lyons; Brett und Ailbhe Rowe; Mylène und Rowan Paradis; Odette und Roxanne Leduc, Fearghal und Ysaline Cyr; Franz Ohse und Konstantin Opel; Maeve Ó Donnchadha ist Urenkelin von Minnie Ó Donnchadha (GF DK-06); Niamh Snook ist Cousine von Holly Brennan (Ortsband Glenhaven 4).
 - 1879 · Der Laden: Die Krämerin Minnie Ó Donnchadha eröffnet ihn mit hoher Scheinfassade, damit man ihn von der Straße aus sieht.
 
 ## Verbunden mit
-- [[Maeve Ó Donnchadha]] · [[Áine Ó Laoghaire]] · [[Struan Lyons]] · [[Ailbhe Rowe]] · [[Rowan Paradis]] · [[Niamh Snook]] · [[Holly Brennan]] · [[Glenhaven]]
+- [[Maeve Ó Donnchadha]] · [[Áine Ó Laoghaire]] · [[Struan Lyons]] · [[Ailbhe Rowe]] · [[Rowan Paradis]] · [[Roxanne Leduc]] · [[Ysaline Cyr]] · [[Franz Ohse]] · [[Konstantin Opel]] · [[Niamh Snook]] · [[Holly Brennan]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]

@@ -19,9 +19,11 @@ Almabtrieb
 - Ort: Ostalmen direkt nach Glenhaven; Nord- und Westalmen über Passstraße Nord, Ategnatastraße, Aubry-Ring und Herluinstraße nach Neelville, der Aubry-Ring an diesem Tag gesperrt
 - Ausrichter: Almgenossenschaften Sommerweiden (Ostalmen) und Warmes Land (Nord- und Westalmen)
 - Die Hauptstraße ist asphaltiert, weil Straßenbahn, Passbus und Almabtrieb über sie fahren; die Gehwege davor sind aus Steinplatten, vor dem Laden aus Holzbohlen.
-- Fünf Ranches am Ortsrand halten Vieh auf den Weiden und Almen (GF DK-01); im Sommer gehen die Ostalmen direkt von Glenhaven aus, im September kommt das Vieh beim Almabtrieb zurück.
+- Fünf Ranches am Ortsrand halten Vieh auf den Weiden und Almen (GF DK-01), alle in der Almgenossenschaft Sommerweiden; im Sommer gehen die Ostalmen direkt von Glenhaven aus, im September kommt das Vieh beim Almabtrieb zurück.
 - Die beiden Dörfer liegen an entgegengesetzten Enden des Tals und haben wenig miteinander zu tun, außer beim Almabtrieb und auf dem Wochenmarkt, wo Ek und Ohse so weit auseinander stehen wie möglich.
 - Mittags zieht der Almabtrieb über den Aubry-Ring, die Herden der Nord- und Westalmen auf dem Weg nach Neelville: die Kühe mit Kränzen und Glocken, die Hirten mit Stöcken, ein Lärm, der von den Häusern widerhallt.
+- Sie haben die meiste Weide im Kessel und den kürzesten Weg auf die Ostalmen: Das Vieh geht im Juni direkt vom Dorf hinauf und kommt im September beim Almabtrieb durchs Dorf zurück.
+- Im September kommt der Almabtrieb durchs Dorf, Rowan Paradis führt das Leittier, Colm Ó Laoghaire treibt als Erster.
 
 ## Verbunden mit
 - [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Glenhaven]] · [[Ategnatastraße]] · [[Aubry-Ring]] · [[Herluinstraße]] · [[Neelville]] · [[Sommerweiden]] · [[Warmes Land]] · [[Sorcha Dawe]] · [[Colm Ó Laoghaire]] · [[Mylène Paradis]] · [[Rowan Paradis]]
@@ -46,3 +48,5 @@ Almabtrieb
   - [[Ortsband_Neelville#8 · Beziehungen]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Ein Herbsttag · der Bauer vom Kartoffelhof]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#4 · Glenhaven]]

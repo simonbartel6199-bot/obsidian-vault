@@ -39,5 +39,7 @@ Weiher, ca. 4,2 ha · Osten am Talrand, bei Glenhaven
   - [[Stadtband#Umland]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Wasser]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft#4 · Glenhaven]]
 - [[Viertelband_Ost]]
   - [[Viertelband_Ost#Nach Osten: das Außengebiet]]

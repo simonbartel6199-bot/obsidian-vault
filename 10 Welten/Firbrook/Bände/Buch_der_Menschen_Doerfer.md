@@ -78,7 +78,7 @@ Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hil
 
 **Áine Ó Laoghaire (23), Reitlehrerin** — Enkelin von Deirdre; gibt auf der Ranch Reitstunden für Kinder aus Dorf und Stadt und will die Ranch einmal übernehmen. Reitet im Sommer bis zur Galgenalm und kommt erst bei Dunkelheit zurück.
 
-**Franz Ohse (55), Rancher** — hält Milchkühe und macht in der Scheune Käse, den er auf dem Wochenmarkt in der Stadt verkauft. Spricht kein Wort Französisch und hört den Witz über seinen Namen trotzdem jeden Markttag.
+**Franz Ohse (55), Rancher** — hält mit seinem Partner Konstantin Opel Milchkühe und macht in der Scheune Käse, den er auf dem Wochenmarkt in der Stadt verkauft. Spricht kein Wort Französisch und hört den Witz über seinen Namen trotzdem jeden Markttag.
 
 **Mylène Paradis (46), Rancherin** — hält Rinder und Pferde auf der Ranch am Biberweiher und führt im Herbst die Almabtriebe der kleineren Höfe zusammen. Mutter von Rowan Paradis.
 
@@ -92,13 +92,21 @@ Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hil
 
 **Rowan Paradis (12), Schülerin** — Tochter von Mylène Paradis; reitet bei Áine Ó Laoghaire und darf beim Almabtrieb das Leittier führen, seit sie zehn ist.
 
+**Konstantin Opel (54), Käser** — Partner von Franz Ohse; macht mit ihm den Käse in der Scheune und steht mit ihm auf dem Wochenmarkt.
+
+**Fearghal Cyr (47), Hufschmied** — Partner von Roxanne Leduc; beschlägt die Pferde der Ranches und der Reitschule. Kam als Wandergeselle ins Tal und ist geblieben, weil ihm niemand die Esse ausreden konnte.
+
+**Ysaline Cyr (15), Schülerin** — Tochter von Roxanne Leduc und Fearghal Cyr; will Tierärztin werden, fährt jeden Morgen mit der Linie 2 in die Stadt und lernt im Zug die lateinischen Namen der Knochen.
+
+**Odette Leduc (80), Großmutter** — Mutter von Roxanne Leduc; hat die Zucht der Kaltblüter angefangen und gibt bis heute jedem Fohlen den Namen.
+
 #### Leise Verbindungen
 
 Deirdre, Colm und Áine Ó Laoghaire sind drei Generationen auf einer Ranch. Gordon und Struan Lyons zwei auf der nächsten. Giguère hilft allen, wohnt bei Leduc und zieht mit Paradis’ Vieh auf die Alm. Rowan Paradis reitet bei Áine. Ohse verkauft seinen Käse auf dem Wochenmarkt neben den Einzelhöfen.
 
 ---
 
-**Verteilung Glenhaven.** Je zehn Benannte in den drei Teilgebieten, dazu Keith Ulfsson aus dem Geschichtsbuch: 31, davon 28 neu, Deirdre Ó Laoghaire aus dem Geschichtsbuch und Rurik Olsen aus dem Buch der Menschen Firbrook; 16 Frauen und 15 Männer. Alter von 8 bis 91, Median 44. **Scherznamen** je einer in jedem Teilgebiet: Paul Lahner, Christian Steifen, Franz Ohse. **Verwandtschaft:** Deirdre, Colm und Áine Ó Laoghaire; Gordon und Struan Lyons; Brett und Ailbhe Rowe; Mylène und Rowan Paradis; Maeve Ó Donnchadha ist Urenkelin von Minnie Ó Donnchadha (GF DK-06); Niamh Snook ist Cousine von Holly Brennan (Ortsband Glenhaven 4).
+**Verteilung Glenhaven.** Je zehn Benannte in den drei Teilgebieten, dazu Keith Ulfsson aus dem Geschichtsbuch: 35, davon 32 neu, Deirdre Ó Laoghaire aus dem Geschichtsbuch und Rurik Olsen aus dem Buch der Menschen Firbrook; 18 Frauen und 17 Männer. Alter von 8 bis 91, Median 44. **Scherznamen** je einer in jedem Teilgebiet: Paul Lahner, Christian Steifen, Franz Ohse, Konstantin Opel. **Verwandtschaft:** Deirdre, Colm und Áine Ó Laoghaire; Gordon und Struan Lyons; Brett und Ailbhe Rowe; Mylène und Rowan Paradis; Odette und Roxanne Leduc, Fearghal und Ysaline Cyr; Franz Ohse und Konstantin Opel; Maeve Ó Donnchadha ist Urenkelin von Minnie Ó Donnchadha (GF DK-06); Niamh Snook ist Cousine von Holly Brennan (Ortsband Glenhaven 4).
 
 ## Neelville
 
