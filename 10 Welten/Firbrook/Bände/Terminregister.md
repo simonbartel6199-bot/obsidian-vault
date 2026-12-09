@@ -417,3 +417,10 @@
 | Stadtführung | täglich; 11 Uhr; im Advent | *(offen)* | *(offen)* | Themenband Sehenswuerdigkeiten und Tourismus 12 | Zeitangabe · Führung | / Stadtführung / täglich 11 Uhr, im Advent auch 15 Uhr, ab der Tourist-Information bis zum Rhiannonplatz, 1,5 Stunden; 8 €, mit Gästekarte 6 €, Kinder frei / |
 | Weitere Führungen der Stadt | mittwochs; im Advent; samstags | *(offen)* | *(offen)* | Themenband Sehenswuerdigkeiten und Tourismus 12 | Zeitangabe · Führung | / Weitere Führungen der Stadt / Kinderführung „Der Säumer“ mittwochs mit Philippa Stewart; Nachtwächterführung im Advent; Roter Turm mit dem Turmverein; Wasserturm samstags und son… |
 | Ehrenamtliche Führung | samstags | *(offen)* | *(offen)* | Themenband Sehenswuerdigkeiten und Tourismus 12 | Zeitangabe · Führung | / Ehrenamtliche Führung / Eugen Allard (76) samstags ab dem Untertor durch die Neustadt, ohne Anmeldung, „mindestens zwei Stunden“, gegen eine Spende / |
+
+### Aus Themenband Land Alm und Forstwirtschaft · 2026-12-09
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Versammlung | März | *(offen)* | *(offen)* | Themenband Land Alm und Forstwirtschaft 6 | Zeitangabe · Versammlung | / Versammlung / im März im Rathaus Glenhaven / im März im Saal des Cafés von Mireille Vidal / |
+| Herbstmarkt | *(offen)* | *(offen)* | *(offen)* | Themenband Land Alm und Forstwirtschaft 6 | Veranstaltungswort · Markt | Geschichte in Kürze. Um 700 der Almstreit, in dem Moritasgos sich zwischen die Herden setzt und die Almen teilt. 1053 werden die Aufständischen an den alten Grenzsteinen gehängt; s… |
