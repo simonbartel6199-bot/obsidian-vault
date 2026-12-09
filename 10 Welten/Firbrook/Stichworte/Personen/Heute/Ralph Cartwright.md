@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Werkstatt in einer Gasse gleich hinter dem Rathaus; zieht jeden Montag das Uhrwerk im Uhrenturm auf, wie sein Vater es tat
 - Wenn die Glocke von 1612 eine Minute zu spät schlägt, rufen die Leute ihn an, nicht das Rathaus, und er ist meistens schon unterwegs
+- Steht in „Gefragt am Untertor“ mit der Antwort „Seit 1612.“ auf die Frage, ob es die Zeit wirklich gibt
 - Ist am Werk etwas gebrochen, holt er Geoffrey Wynn aus der Köhlergasse
 
 ## Verbunden mit

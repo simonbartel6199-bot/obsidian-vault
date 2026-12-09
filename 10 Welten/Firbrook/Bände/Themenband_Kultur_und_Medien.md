@@ -211,6 +211,9 @@ Die Zeitung ist das Gedächtnis der Stadt und ihr Schwarzes Brett. Gelesen wird 
 | **Vor 50, 100 und 150 Jahren** | täglich | aus dem eigenen Archiv seit 1849 |
 | **Fundsachen** | montags | was im Fundbüro liegt, mit Fundort; ein einzelner Handschuh kommt so jede Woche aufs Blatt |
 | **Unser Advent** | im Advent täglich | Termine aus allen Vierteln |
+| **Gefragt am Untertor** | donnerstags, Seite 4 | eine Frage der Woche an Leute auf der Straße; unter dem Foto der Befragten Zitat, Name, Alter und Viertel |
+
+**Gefragt am Untertor.** Donnerstags steht Alisa Pelletier mit Block und Fotografin unter dem Untertor und stellt Fragen: „Was ist ein Berg?“, „Ist Schnee nur Wasser, das sich verkleidet?“, „Gibt es Firbrook auch im Sommer?“. Sie fragt mit vollem Ernst, hört bis zum Ende zu und stellt jedem mehrere Fragen. Gedruckt wird eine Antwort, wörtlich richtig, unter einer der anderen Fragen. Amélie Galbraith erklärte ihr fünf Minuten lang, wie Eiskristalle in der Wolke wachsen; danach fragte Alisa, ob das ihre echte Haarfarbe sei. Unter der Frage nach dem Schnee stand: „Ja, eigentlich schon.“ Ralph Cartwright sollte sagen, ob es die Zeit wirklich gibt; vorher hatte er erzählt, seit wann die Uhr am Rathaus schlägt. Gedruckt: „Seit 1612.“ Freya Sinclair wurde gefragt, wer heute in der Burg wohnt, und davor, was die Kinder bei den Führungen am liebsten anfassen: „Die Rüstung im Rittersaal.“ Am Ende zieht Alisa in einem Satz ihr Fazit: „Schnee ist also auch keine Lösung.“ – „Vor 1612 hatte Firbrook also keine Zeit.“ Wer in der Rubrik stand, schreibt am Montag an „Post an den Herald“, und der Herald druckt den Brief mit einer Zeile darunter: „Wir haben Sie richtig zitiert.“ Das stimmt jedes Mal. Gefragt werden will trotzdem jeder.
 
 **Mafalda Goldschmidt (49), Verlegerin des Firbrook Herald** — Buch der Menschen Firbrooks, Neustadt.
 
@@ -219,6 +222,8 @@ Die Zeitung ist das Gedächtnis der Stadt und ihr Schwarzes Brett. Gelesen wird 
 **Saoirse Dufresne (34), Lokalreporterin** — Buch der Menschen Firbrooks, Neustadt.
 
 **Hamish Ouellet (81), Leserbriefschreiber** — Buch der Menschen Firbrooks, Neustadt.
+
+**Alisa Pelletier (30), Reporterin, Gefragt am Untertor** — Buch der Menschen Firbrooks, Neustadt.
 
 ---
 

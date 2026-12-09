@@ -533,6 +533,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Diviciacosstraße und Pilgerstraße | Cathal Gauthier (58), Chefredakteur des Firbrook Herald |
 | Diviciacosstraße und Pilgerstraße | Saoirse Dufresne (34), Lokalreporterin des Herald |
 | Diviciacosstraße und Pilgerstraße | Hamish Ouellet (81), Leserbriefschreiber |
+| Diviciacosstraße und Pilgerstraße | Alisa Pelletier (30), Reporterin des Herald |
 | In den Gassen | Calum Morrison (41), Steinöl-Manufaktur Morrison |
 | In den Gassen | Amélie Aubert (39), Kerzenzieherei Aubert |
 | In den Gassen | Kaspar Faber (39), Glasbläserei Faber |
@@ -558,7 +559,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Wochenmarkt | Johanne Boudreau (60), Stand Alte Kartoffelsorten |
 | Wochenmarkt | Antke Lindberg (49), Stand Tannenhonig, Bienenwachskerzen, im Advent Christbäume |
 
-**60 Benannte** in den fünf Teilgebieten und auf dem Wochenmarkt; 29 Frauen und 31 Männer, von 16 bis 85 Jahren (Viertelmedian 47, Gesellschaftsstruktur Kap. 1).
+**61 Benannte** in den fünf Teilgebieten und auf dem Wochenmarkt; 30 Frauen und 31 Männer, von 16 bis 85 Jahren (Viertelmedian 47, Gesellschaftsstruktur Kap. 1).
 
 ---
 

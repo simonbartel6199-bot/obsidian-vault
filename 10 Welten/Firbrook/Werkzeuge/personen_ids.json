@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1324,
+ "naechste": 1325,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -13248,6 +13248,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Leserbriefschreiber; Diviciacosstraße und Pilgerstraße"
+  },
+  {
+   "id": "FB-P-01324",
+   "seit": "2026-12-09",
+   "name": "Alisa Pelletier",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Alisa Pelletier.md",
+   "geburtsjahr": 1996,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Reporterin des Herald, „Gefragt am Untertor“; Reporterin, Gefragt am Untertor; Diviciacosstraße und Pilgerstraße"
   }
  ],
  "weltjahr": 2026,

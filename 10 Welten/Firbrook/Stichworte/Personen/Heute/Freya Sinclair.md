@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - macht Kinderführungen und Plätzchenbacken im Advent und hat das Museum mit vierzehn Stationen so umgebaut, dass Kinder an jeder etwas anfassen dürfen
 - Schickt jede Schulklasse am Ende zu Iona Palmer zum Kakao
+- Antwortete in „Gefragt am Untertor“ auf die Frage, wer heute in der Burg wohnt: „Die Rüstung im Rittersaal.“
 
 ## Verbunden mit
 - [[Unterstadt]] · [[Bela Gerung]] · [[Conor MacQuarrie]] · [[Iona Palmer]] · [[Torin Ashby]] · [[Burgweg]]

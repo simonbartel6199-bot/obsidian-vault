@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - steht jeden Abend auf der Terrasse der Bergstation, auch bei Sturm, mit einer Mütze aus dem Fundbüro, und sagt nie „Wetter“, wenn sie „Lage“ sagen kann
+- Stand in „Gefragt am Untertor“ unter der Frage, ob Schnee nur Wasser sei, das sich verkleidet, mit „Ja, eigentlich schon.“
 - Gipfelwetter
 - eine halbe Stunde Wetter, live von der Terrasse der Bergstation, bei jedem Wetter
 - Buch der Menschen Firbrooks, Gartenfeld

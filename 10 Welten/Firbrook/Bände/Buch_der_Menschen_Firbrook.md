@@ -28,7 +28,7 @@ Ausgelagertes Buch zum *Stadtbuch Firbrook* und zu den Viertelbänden.
 
 **Gerald Ashworth (62), Küster der Kathedrale** — schließt morgens um sechs die Dreiturmfront auf und abends um acht wieder zu. Läutet mittags das Angelus, kennt jede Glocke am Ton und sitzt nach dem Aufschließen eine Viertelstunde allein im Langhaus, „damit die Kathedrale weiß, dass jemand da ist“.
 
-**Ralph Cartwright (60), Uhrmacher** — Werkstatt in einer Gasse gleich hinter dem Rathaus; zieht jeden Montag das Uhrwerk im Uhrenturm auf, wie sein Vater es tat. Wenn die Glocke von 1612 eine Minute zu spät schlägt, rufen die Leute ihn an, nicht das Rathaus, und er ist meistens schon unterwegs. Ist am Werk etwas gebrochen, holt er Geoffrey Wynn aus der Köhlergasse.
+**Ralph Cartwright (60), Uhrmacher** — Werkstatt in einer Gasse gleich hinter dem Rathaus; zieht jeden Montag das Uhrwerk im Uhrenturm auf, wie sein Vater es tat. Wenn die Glocke von 1612 eine Minute zu spät schlägt, rufen die Leute ihn an, nicht das Rathaus, und er ist meistens schon unterwegs. Steht in „Gefragt am Untertor“ mit der Antwort „Seit 1612.“ auf die Frage, ob es die Zeit wirklich gibt. Ist am Werk etwas gebrochen, holt er Geoffrey Wynn aus der Köhlergasse.
 
 **Udo Hagedorn (64), Hausmeister des Rathauses** — hat die Schlüssel zu Ratskeller, Diele und Ehrenhof und stellt vor jeder Ratssitzung die Stühle selbst, nach Fraktionen. Füttert im Winter die Tauben im Ratshof, obwohl ein Schild es verbietet, das er selbst aufgehängt hat.
 
@@ -109,6 +109,8 @@ Dixon kauft bei Hinrichs, deren Sohn das Brot in die Gassen fährt. Lister legt 
 **Saoirse Dufresne (34), Lokalreporterin des Herald** — hat Journalismus studiert und im Herald volontiert; macht die Dörfer, den Pegel und die Fundsachen und fährt dafür mit dem Rad bis Candlewick und zurück.
 
 **Hamish Ouellet (81), Leserbriefschreiber** — hat seit 1971 keine Woche ohne einen Brief an den Herald ausgelassen, immer mit der Hand geschrieben und immer zur Titelseite. Die Redaktion antwortet ihm jedes Mal, höflich und in einer Zeile.
+
+**Alisa Pelletier (30), Reporterin des Herald, „Gefragt am Untertor“** — hat Germanistik und Journalismus studiert und kam über ein Volontariat zum Herald. Stellt jede Frage mit demselben ruhigen Gesicht und schreibt die Antworten vollständig in Kurzschrift mit; gedruckt wird eine davon, unter einer anderen Frage.
 
 *Kleine Geschäfte ohne eigene Personen: die Filialen an der Diviciacosstraße mit Mode, Drogerie, Schuhen und Telefonladen, eine Bank, Andenkenläden an der Pilgerstraße.*
 
@@ -208,7 +210,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 ---
 
-**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, in den Gassen mit den fünf Handwerkern fünfzehn, am Hauptplatz mit dem Leiter der Tourist-Information elf, an der Untertorstraße mit der Museumsleiterin und dem Leiter der Stadtbibliothek zwölf, an der Diviciacosstraße mit der Verlegerin, dem Chefredakteur, der Lokalreporterin und dem Leserbriefschreiber des Herald vierzehn, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 68, davon 34 Frauen und 34 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
+**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, in den Gassen mit den fünf Handwerkern fünfzehn, am Hauptplatz mit dem Leiter der Tourist-Information elf, an der Untertorstraße mit der Museumsleiterin und dem Leiter der Stadtbibliothek zwölf, an der Diviciacosstraße mit der Verlegerin, dem Chefredakteur, der Lokalreporterin dem Leserbriefschreiber und der Reporterin des Herald fünfzehn, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 69, davon 35 Frauen und 34 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
 
 ---
 
@@ -418,7 +420,7 @@ McLaren arbeitet bei MacLean, Silie verkauft in ihrem Hofladen. Traoré bringt i
 
 **Cormac Beaulieu (34), Puppenspieler der Bärenbande** — spricht und spielt alle fünf Bären selbst. Hat einmal bei einem Ausfall die Mittagspost mit einem Bären auf der Hand angekündigt; seitdem ist das verboten, aber unvergessen.
 
-**Amélie Galbraith (37), Meteorologin, Gipfelwetter** — steht jeden Abend auf der Terrasse der Bergstation, auch bei Sturm, mit einer Mütze aus dem Fundbüro, und sagt nie „Wetter“, wenn sie „Lage“ sagen kann.
+**Amélie Galbraith (37), Meteorologin, Gipfelwetter** — steht jeden Abend auf der Terrasse der Bergstation, auch bei Sturm, mit einer Mütze aus dem Fundbüro, und sagt nie „Wetter“, wenn sie „Lage“ sagen kann. Stand in „Gefragt am Untertor“ unter der Frage, ob Schnee nur Wasser sei, das sich verkleidet, mit „Ja, eigentlich schon.“
 
 **Lachlan Thibodeau (51), Sportreporter, Moderator des Stammtischs** — kommentiert Breitensport mit dem Ernst eines Pokalfinales und sitzt sonntags mit am Stammtisch, ohne Pult und ohne Karten.
 
@@ -881,7 +883,7 @@ Fontaine schreibt seine Chronik im Laden von Hartwig, und MacIain erzählt ihm, 
 
 **Maude Gingras (35), Kochschule** — kocht mit Gästen am offenen Herd der alten Burgküche in Wohnturm 4, nach Rezepten aus dem Archiv der Burg. Ihre Urgroßeltern kamen aus Übersee nach Candlewick; sie kam vor fünf Jahren hinunter in die Unterstadt und blieb wegen der Küche.
 
-**Freya Sinclair (30), Museumspädagogin** — macht Kinderführungen und Plätzchenbacken im Advent und hat das Museum mit vierzehn Stationen so umgebaut, dass Kinder an jeder etwas anfassen dürfen. Schickt jede Schulklasse am Ende zu Iona Palmer zum Kakao.
+**Freya Sinclair (30), Museumspädagogin** — macht Kinderführungen und Plätzchenbacken im Advent und hat das Museum mit vierzehn Stationen so umgebaut, dass Kinder an jeder etwas anfassen dürfen. Schickt jede Schulklasse am Ende zu Iona Palmer zum Kakao. Antwortete in „Gefragt am Untertor“ auf die Frage, wer heute in der Burg wohnt: „Die Rüstung im Rittersaal.“
 
 **Iona Palmer (29), Turmcafé** — backt Kuchen und Scones in Wohnturm 6 und hat die Fensterplätze mit Blick über das Tal; im Winter die erste Adresse nach der Führung. Läuft jeden Morgen den Burgweg hinauf, auch bei Schnee.
 
