@@ -86,6 +86,7 @@ Benediktinerabtei in Klosterbrunn mit rund 60 Mönchen; Bau und Gelände stehen 
   - [[Terminregister#Monatlich und vierteljährlich]]
   - [[Terminregister#Advent und Weihnachten]]
   - [[Terminregister#Sommer]]
+  - [[Terminregister#Aus Themenband Weihnachten und Advent · 2026-12-09]]
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#5 · Isla-Hochschule]]
 - [[Themenband_Gesundheitsversorgung]]

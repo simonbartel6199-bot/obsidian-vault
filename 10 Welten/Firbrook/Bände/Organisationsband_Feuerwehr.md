@@ -884,7 +884,7 @@ Was fehlt, wird bis zur Eröffnung behoben; die Wehrleitung geht am Eröffnungst
 | 07.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | GAMS und Grundlagen Gefahrstoffeinsatz |
 | 08.09.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | wechselnd | Begehung Kloster mit Hochschule, Roter Turm, Schulzentrum |
 | 14.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Vorbereitung Jahreshauptübung |
-| 18.09.2027 | Samstag | Jahreshauptübung | 14:00 | wechselndes Objekt | *(offen)* |
+| 18.09.2027 | Samstag | Jahreshauptübung | 14:00 | wechselndes Objekt | Objekt wird in der Geschichte festgelegt |
 | 21.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Nachbesprechung Jahreshauptübung |
 | 28.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Fahrzeugkunde 5: GW-L und GW-Boot |
 | 05.10.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Gelände im Tal | Bewegungsfahrt 3 |
