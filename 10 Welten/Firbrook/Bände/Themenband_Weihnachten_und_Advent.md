@@ -546,13 +546,11 @@ Den Rest von rund 450.000 € zahlt die Stadt aus dem Gästebeitrag, der im Jahr
 | Feld | Angabe |
 |---|---|
 | **Die Größe des Markts** | Amt 80 möchte ihn größer, die Altstadt lieber so, wie er ist; man einigt sich jedes Jahr neu im Rat, und seit Jahren bleibt es bei 60 Ständen. |
-| **Wohnen im Advent** | Viele Familien vermieten im Advent ein Geschoss oder ein Zimmer; ganze Häuser für Gäste gibt es kaum. Ferienwohnungen in der Altstadt sind nur erlaubt, wo der Eigentümer selbst im Haus wohnt. Für junge Familien bleibt es trotzdem eng. |
+| **Wohnen im Advent** | Ferienwohnungen gibt es wenige; in der Altstadt sind sie nur erlaubt, wo der Eigentümer selbst im Haus wohnt, damit der Wohnraum bei denen bleibt, die hier leben. Die Gäste wohnen in den Hotels, Pensionen und Gasthäusern. |
 | **Wo die Saisonkräfte wohnen** | Die rund 1.200 Saisonkräfte wohnen in Zimmern bei Familien, in den Pensionen der Herluinstraße und im Gästehaus des Klosters, das dafür im Advent einen Flur frei hält. |
 | **Autos und Lieferverkehr** | An den Adventswochenenden ist die Neustadt für Autos von Gästen gesperrt; Bewohner fahren mit Anwohnerausweis herein, Lieferwagen bis 11 Uhr. Man parkt am Ring und fährt mit der Linie E. |
-| **Volle Bahnen und Busse** | An den Adventssamstagen fährt die Linie E im dichteren Takt, und trotzdem stehen die Leute. Wer im Tal wohnt, fährt samstags lieber nicht in die Stadt. |
-| **Volle Gassen** | An den Adventssamstagen gilt in der Zunftgasse und der Isobelgasse von 14 bis 19 Uhr eine Gehrichtung, die Ordner mit roten Mützen zeigen. |
 | **Ruhe für die, die über dem Markt wohnen** | Der Markt hat keine Lautsprecher; eine halbe Stunde nach Schluss ist Ausschankende, danach kehrt Aliza Le Meur die leeren Buden. |
-| **Die Einheimischen** | Viele aus dem Tal gehen unter der Woche auf den Markt, am liebsten montags nach sieben, wenn die Busse der Gäste weg sind. |
+| **Die Einheimischen** | Viele aus dem Tal gehen am liebsten unter der Woche am Abend auf den Markt, wenn es ruhiger ist und man an der Bude die Nachbarn trifft. |
 | **Schnee und Glätte** | Der Winterdienst räumt den Hauptplatz nachts, bevor die Buden öffnen; gestreut wird Splitt, nie Salz. |
 | **Feuerwerk** | Wer in den Verbotszonen zündet, bekommt Besuch vom Vollzugsdienst; die Höfe und der Nationalpark sind froh über die Regeln. |
 | **Nach dem Fest** | Nach dem 6. Januar machen einige Läden zwei Wochen Ferien, und die Stadt wird so still wie im ganzen Jahr nicht. |

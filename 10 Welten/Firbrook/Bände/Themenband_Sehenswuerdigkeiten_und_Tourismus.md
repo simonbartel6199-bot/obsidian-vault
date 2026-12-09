@@ -231,7 +231,7 @@ Unter dem Säumer in der Giebelnische beginnen die meisten Besuche. Hinter der L
 | Feld | Angabe |
 |---|---|
 | **Der Weihnachtsmarkt** | Amt 80 möchte ihn größer, die Altstadt lieber so, wie er ist; man einigt sich jedes Jahr neu im Rat |
-| **Zimmer und Wohnungen** | wenn im Advent jede zweite Wohnung in der Altstadt vermietet ist, wird es für junge Familien eng; die Stadt erlaubt Ferienwohnungen in der Altstadt nur in Häusern, in denen der Eigentümer selbst wohnt |
+| **Zimmer und Wohnungen** | Ferienwohnungen gibt es wenige; die Stadt erlaubt sie in der Altstadt nur in Häusern, in denen der Eigentümer selbst wohnt, damit der Wohnraum bei denen bleibt, die hier leben *(Entwurf)* |
 | **Autos im Advent** | an den Adventswochenenden ist die Neustadt für Autos von Gästen gesperrt; man parkt am Ring und fährt mit der Linie E oder kommt mit der Bahn |
 | **Ruhe am Ring** | an Rennwochenenden ist es in Glenhaven laut; gefahren wird samstags und sonntags, Training freitags und bei manchen Serien schon donnerstags; sonntags ab 18 Uhr ist es wieder still |
 

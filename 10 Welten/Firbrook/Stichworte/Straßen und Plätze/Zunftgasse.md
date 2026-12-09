@@ -43,7 +43,6 @@ von der Südwestecke des Platzes nach Südwesten, ca. 400 m
   - [[Themenband_Weihnachten_und_Advent#4 · Die Stände]]
   - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]
   - [[Themenband_Weihnachten_und_Advent#8 · Lichter, Bäume und Schmuck]]
-  - [[Themenband_Weihnachten_und_Advent#14 · Was quer liegt]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#2 · Neustadt]]
 - [[Zahlenregister]]
