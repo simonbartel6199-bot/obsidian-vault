@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - war Lehrerin an der Dorfschule und hat in den späten 1980er-Jahren das Bergwerk wieder geöffnet (Geschichtsbuch 16)
 - Führt den Verein, der das Schaubergwerk betreibt, und hat den Korb mit der Erde im Museum selbst in die Vitrine gestellt
 - Geht jedes Jahr im Lichterzug vorn, aber hinter der Klasse von Eilidh Gunn
+- Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square
 - rund 120
 - Schaubergwerk und Museum im Zechenhaus
 

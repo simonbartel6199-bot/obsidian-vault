@@ -245,3 +245,49 @@ Das Gegenstück zum Markt in der Stadt: Auf der Festwiese in Kirchacker stehen r
 | F18 | Kaltblüter | Fahrten mit dem Wagen um die Festwiese | Oonagh Bérubé |
 | F19 | Bouvier | Glühwein, Kinderpunsch, heiße Schokolade, gebrannte Mandeln, ein altes Karussell | Lisette Bouvier |
 | F20 | Adventszirkus | das Zelt am Rand der Wiese | Zirkus von außerhalb |
+
+# Teil III · Die Stadt im Advent
+
+## 6 · Advent in den Dörfern
+
+### Candlewick
+
+Candlewick ist das einzige Dorf im Tal, das im Advent mehr Gäste hat als im Sommer; die Stadt vergisst das Dorf im Sommer und findet es jeden Advent wieder, wenn sie zur Mettenschicht heraufsteigt.
+
+**Barbaratag, 4. Dezember.** Am Mundloch wird das Licht entzündet, das bis Weihnachten brennt. Fraser Menzies hängt den Schwibbogen über das Mundloch und prüft ihn dreimal.
+
+**Dritter Advent, die Mettenschicht.** Am Abend geht der Lichterzug vom Fenwick Square zum Mundloch, vorne die Schulkinder mit Lehrerin Eilidh Gunn, jedes mit einer eigenen Grubenlampe. Im Stollen, an der Stelle, an der 1897 das Wasser kam, stehen elf Grubenlampen; die Namen werden gelesen, und Glynis Lloyd spielt das Harmonium, das die Männer vom Grubenverein jedes Jahr hinauftragen. Ausrichter sind der Grubenverein, die Dorfschule und die Kirche.
+
+**Am Fenwick Square.** Der General Store hat im Advent länger offen, Chris T. Stollen verkauft aus der Backstube, Emrys Pugh stellt seinen zwölften Bergmann ins Fenster des Museums, und das Hotel von Megan Sutherland vermietet jedes Zimmer zweimal: einmal für die Mettenschicht, einmal für den Rest des Monats. Am Wochenende der Mettenschicht stehen auf dem Platz zehn Buden der Leute aus dem Dorf. Am dritten Advent fahren zusätzliche Passbusse.
+
+| Nr. | Stand | Ware | Wer |
+|---|---|---|---|
+| C1 | Grubenverein | Glühwein, Kinderpunsch, heiße Schokolade | Ruth MacEachern mit dem Grubenverein |
+| C2 | Backstube | Stollen, Plätzchen, Weihnachtsgebäck | Chris T. Stollen |
+| C3 | Schnitzerei | Grubenlampen, Bergleute, Sterne | Emrys Pugh |
+| C4 | Mineralien | Steine aus der alten Halde, Bergkristall | Nerys Bevan |
+| C5 | Hotelküche | Forellensuppe aus dem Miner’s Lake | Owain Hughes für das Hotel |
+| C6 | General Store | Ansichtskarten mit dem Sonderstempel der Mettenschicht, Lebkuchen | Tegan Hynes |
+| C7 | Kerzen | Kerzen in Grubenlampen für den Lichterzug | Ewan Kincaid |
+| C8 | Dorfschule | Plätzchen, die die Kinder gebacken haben | Eilidh Gunn mit der Klasse |
+| C9 | Brennholz | Holzscheite für den Kamin, Sterne aus Holzspänen | Wilf Coates |
+| C10 | Nationalpark | Kalender mit Bildern aus dem Nationalpark | Rainer Zufall |
+
+### Glenhaven
+
+Brett Rowe hängt die Lichterketten an die Veranden der Blandovikastraße, das Rathaus trägt Baum, Girlanden und Kränze. Einen eigenen Markt hat Glenhaven nicht: Der Markt des Dorfs ist der Weihnachtsmarkt am Ring, eine Viertelstunde zu Fuß, wo die Ranches ihre Stände haben und die Dorfwehr ausschenkt. Paul Lahner braut den Adventsbock mit Tannenspitzen, ausgeschenkt in den drei Lodges und im Café am Dorfplatz; die Lodges sind voll, und bei Gilles Arsenault gibt es Wild.
+
+### Neelville
+
+An allen Adventswochenenden fährt der Weihnachtszug mit der Dampflok 24 001 vom Bahnhof nach Neelville, zweimal am Tag; am Nikolaustag bringt der Nikolaus Äpfel und Nüsse mit. Am Anger hält Laure Marchand mit den geschmückten alten Bussen, und die Kinder dürfen einmal hupen. Die Gäste vom Zug gehen ins Café von Mireille Vidal, kaufen in den Hofläden Ek und Masson ein und laufen zu *Caisteal Nèill* hinauf. Solange der Dampfzug da ist, stehen an den Adventswochenenden acht Buden am Anger. Der Musikverein gibt ein Adventskonzert in der Kirche am Anger und spielt an Heiligabend das Turmblasen vom Kirchturm.
+
+| Nr. | Stand | Ware | Wer |
+|---|---|---|---|
+| N1 | Café am Anger | Glühwein, Kinderpunsch, heiße Schokolade, Käsekuchen | Mireille Vidal |
+| N2 | Hof Ek | Bergkäse aus dem Warmen Land | Agathe Perrin |
+| N3 | Hof Masson | Bratwurst, Eier | Henri Masson |
+| N4 | Hof Brun | Obstbrand, Ziegenfrischkäse | Nolwenn und Ragnhild Brun |
+| N5 | Hof Roche | Wolle der Schwarznasen, selbst gesponnen | Estelle Roche |
+| N6 | Imkerin | Honig | Annaig Le Floch |
+| N7 | Schreinerei | Sterne und Krippen aus Holz | Dirk Tator |
+| N8 | Lüftlmalerin | bemalte Holzkugeln und Anhänger | Aurélie Dupuis |

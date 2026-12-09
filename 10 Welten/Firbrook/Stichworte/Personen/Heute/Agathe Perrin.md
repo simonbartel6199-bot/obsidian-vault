@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hat in der Stadt gelernt und ist für den Käse ins Vorland gezogen
 - Im Sommer Sennerin auf der Nordalm
 - Probiert neue Sorten mit Kräutern von der Burgruine aus, zum Ärger von Gunnar Ek
+- Im Advent mit einem Stand auf dem kleinen Markt am Anger
 - Norden, ca. 2.026 m
 - rund 80 Milchkühe vom Hof Ek und 100 Rinder aus dem Nebenerwerb
 - Sennerei für den Bergkäse vom Hof Ek; in ungeraden Jahren Almfest

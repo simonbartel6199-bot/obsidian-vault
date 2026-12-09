@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - schnitzt in seiner Werkstatt an der Main Street Grubenlampen, Bergleute und Sterne aus Zirbe, die im Advent bis in die Stadt verkauft werden
 - Schnitzt jedes Jahr einen zwölften Bergmann für die Fensterbank des Museums und sagt, elf sei keine gute Zahl
+- Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square
 
 ## Verbunden mit
 - [[Candlewick]] · [[Isla Penry]] · [[Nerys Bevan]]

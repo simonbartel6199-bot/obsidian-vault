@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Schreiner im Hauptberuf, leitet die Blaskapelle des Dorfs, die über seiner Werkstatt probt und bei jedem Fest auf dem Anger spielt, und duldet bei der Probe keinen Ton zu spät
 - Den Witz über seinen Namen haben ihm die Musiker auf ein Schild an den Probenraum geschrieben, und er hat es hängen lassen
+- Im Advent mit einem Stand auf dem kleinen Markt am Anger
 
 ## Verbunden mit
 - [[Neelville]] · [[Clémence Brion]]

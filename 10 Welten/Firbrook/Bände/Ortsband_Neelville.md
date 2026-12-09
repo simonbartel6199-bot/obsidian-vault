@@ -242,7 +242,7 @@ Nur etwa ein Viertel der Erwerbstätigen pendelt mit RB und Regionalbus in die S
 
 ### Die Gäste
 
-Der Dampfzug bringt im Sommer sonntags und im Advent an allen Wochenenden Ausflügler an den Haltepunkt; sie gehen über den Anger ins Café, kaufen in den Hofläden ein und laufen zu *Caisteal Nèill* hinauf. Zum Burgfest mit Markt und Ritterspielen im Burghof, das Nadège Roussel und Amaury Fitz-Néel vor zehn Jahren wieder ins Leben gerufen haben, kommt das ganze Tal. Einige Höfe vermieten Ferienzimmer.
+Der Dampfzug bringt im Sommer sonntags und im Advent an allen Wochenenden Ausflügler an den Haltepunkt; sie gehen über den Anger ins Café, kaufen in den Hofläden ein und laufen zu *Caisteal Nèill* hinauf. Zum Burgfest mit Markt und Ritterspielen im Burghof, das Nadège Roussel und Amaury Fitz-Néel vor zehn Jahren wieder ins Leben gerufen haben, kommt das ganze Tal. Einige Höfe vermieten Ferienzimmer. An den Adventswochenenden stehen am Anger acht Buden der Höfe und des Dorfs, solange der Dampfzug da ist (Themenband Weihnachten und Advent 6).
 
 ### Im Dorf selbst
 

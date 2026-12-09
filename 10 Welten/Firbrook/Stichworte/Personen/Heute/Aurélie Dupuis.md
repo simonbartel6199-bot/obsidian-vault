@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - erneuert die Wandmalereien an den Häusern, Heilige, Sonnenuhren und Erntebilder, und malt jedes Jahr ein Haus neu, immer nach den alten Vorlagen
 - Hat das Wandbild am Feuerwehrhaus aufgefrischt und dafür von der Wehr ein Fass Bier bekommen
+- Im Advent mit einem Stand auf dem kleinen Markt am Anger
 
 ## Verbunden mit
 - [[Neelville]] · [[Eirik Hansen]] · [[Keno Johannsen]]

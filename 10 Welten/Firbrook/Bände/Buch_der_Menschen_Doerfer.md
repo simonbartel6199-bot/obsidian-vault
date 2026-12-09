@@ -116,7 +116,7 @@ Deirdre, Colm und Áine Ó Laoghaire sind drei Generationen auf einer Ranch. Gor
 
 *Linden, Kirche, Rathaus, Café mit Gastgarten, Feuerwehrhaus und die bemalten Häuser rundum*
 
-**Mireille Vidal (60), Café und Restaurant am Anger** — führt das Gasthaus, das die Wirtin Sigríð 1761 eröffnete, mit Gastgarten unter den Kastanien. Backt sonntags Käsekuchen mit dem Käse vom Hof Ek und hat noch keinem Gast aus Glenhaven verraten, woher er stammt.
+**Mireille Vidal (60), Café und Restaurant am Anger** — führt das Gasthaus, das die Wirtin Sigríð 1761 eröffnete, mit Gastgarten unter den Kastanien. Backt sonntags Käsekuchen mit dem Käse vom Hof Ek und hat noch keinem Gast aus Glenhaven verraten, woher er stammt. Im Advent mit einem Stand auf dem kleinen Markt am Anger.
 
 **Gregor Janisch (52), Organist und Chorleiter** — spielt die Orgel der Kirche am Anger und leitet den Kirchenchor, der jedes Jahr mehr alte Choräle singt und weniger neue. Den Witz über seinen Namen hört er bei jeder Probe, und er antwortet immer: „Choral ist Choral.“
 
@@ -144,9 +144,9 @@ Vidal kauft den Käse bei den Eks, Fournier bedient bei ihr. Janisch spielt in d
 
 *die sieben Gassen und der äußere Dorfweg, Häuser giebelständig mit Vorgärten, Stadel und Holzlegen dahinter*
 
-**Dirk Tator (55), Dirigent der Blaskapelle** — Schreiner im Hauptberuf, leitet die Blaskapelle des Dorfs, die über seiner Werkstatt probt und bei jedem Fest auf dem Anger spielt, und duldet bei der Probe keinen Ton zu spät. Den Witz über seinen Namen haben ihm die Musiker auf ein Schild an den Probenraum geschrieben, und er hat es hängen lassen.
+**Dirk Tator (55), Dirigent der Blaskapelle** — Schreiner im Hauptberuf, leitet die Blaskapelle des Dorfs, die über seiner Werkstatt probt und bei jedem Fest auf dem Anger spielt, und duldet bei der Probe keinen Ton zu spät. Den Witz über seinen Namen haben ihm die Musiker auf ein Schild an den Probenraum geschrieben, und er hat es hängen lassen. Im Advent mit einem Stand auf dem kleinen Markt am Anger.
 
-**Aurélie Dupuis (44), Lüftlmalerin** — erneuert die Wandmalereien an den Häusern, Heilige, Sonnenuhren und Erntebilder, und malt jedes Jahr ein Haus neu, immer nach den alten Vorlagen. Hat das Wandbild am Feuerwehrhaus aufgefrischt und dafür von der Wehr ein Fass Bier bekommen.
+**Aurélie Dupuis (44), Lüftlmalerin** — erneuert die Wandmalereien an den Häusern, Heilige, Sonnenuhren und Erntebilder, und malt jedes Jahr ein Haus neu, immer nach den alten Vorlagen. Hat das Wandbild am Feuerwehrhaus aufgefrischt und dafür von der Wehr ein Fass Bier bekommen. Im Advent mit einem Stand auf dem kleinen Markt am Anger.
 
 **Eirik Hansen (50), Hufschmied** — beschlägt die Pferde der Höfe und die Pferde für die Ritterspiele und schmiedet Laternen und Balkongitter. Arbeitet bei offener Tür, und die Kinder des Dorfs stehen nach der Schule davor.
 
@@ -156,7 +156,7 @@ Vidal kauft den Käse bei den Eks, Fournier bedient bei ihr. Janisch spielt in d
 
 **Matthieu Leroux (33), Ingenieur bei den Stadtwerken** — fährt jeden Morgen mit der RB in die Stadt und kümmert sich um das Stromnetz bis hinaus ins Vorland. Hat die Ladesäulen an der Tankstelle von Ben Zin geplant.
 
-**Annaig Le Floch (51), Imkerin** — hält Bienen an den Rändern der Weiden und verkauft den Honig in beiden Hofläden; Vorsitzende des Imkervereins Firbrook und Tal. Stellt im Sommer Bienenstöcke unter die Mauern von *Caisteal Nèill*, weil dort am meisten blüht. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.
+**Annaig Le Floch (51), Imkerin** — hält Bienen an den Rändern der Weiden und verkauft den Honig in beiden Hofläden; Vorsitzende des Imkervereins Firbrook und Tal. Stellt im Sommer Bienenstöcke unter die Mauern von *Caisteal Nèill*, weil dort am meisten blüht. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese. Im Advent mit einem Stand auf dem kleinen Markt am Anger.
 
 **Marthe Lefebvre (84), die Älteste im Dorf** — hat den Brand von 1755 nicht erlebt, erzählt ihn aber so, als hätte ihre Urgroßmutter es ihr selbst erzählt. Strickt Socken für die ganze Feuerwehr.
 
@@ -180,13 +180,13 @@ Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen s
 
 **Florent Masson (41), Hofladen Masson** — hält auf dem zweiten Hof Rinder und Hühner und verkauft Fleisch, Eier und Wurst im Hofladen im Wohnhaus. Liefert jeden Samstag an Mireille Vidal und an die Burgschenke in der Stadt. Kassier der Almgenossenschaft Warmes Land. Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring.
 
-**Henri Masson (16), Schüler** — Sohn von Florent Masson; fährt mit der RB zum Gymnasium und am Nachmittag den Traktor. Will den Hof einmal übernehmen und hat schon einen Plan für den Hofladen.
+**Henri Masson (16), Schüler** — Sohn von Florent Masson; fährt mit der RB zum Gymnasium und am Nachmittag den Traktor. Will den Hof einmal übernehmen und hat schon einen Plan für den Hofladen. Im Advent mit einem Stand auf dem kleinen Markt am Anger.
 
 **Ben Zin (47), Tankstelle an der Bundesstraße** — führt die Tankstelle mit Ladesäulen und kleinem Laden östlich des Dorfs; bei ihm gibt es Brot, Zeitung und alles, was die Höfe nicht haben. Den Witz über seinen Namen hört er von jedem Durchreisenden und antwortet mit einem Lächeln: „Diesel ist auch da.“
 
-**Agathe Perrin (23), Käserin auf dem Hof Ek** — hat in der Stadt gelernt und ist für den Käse ins Vorland gezogen. Im Sommer Sennerin auf der Nordalm. Probiert neue Sorten mit Kräutern von der Burgruine aus, zum Ärger von Gunnar Ek.
+**Agathe Perrin (23), Käserin auf dem Hof Ek** — hat in der Stadt gelernt und ist für den Käse ins Vorland gezogen. Im Sommer Sennerin auf der Nordalm. Probiert neue Sorten mit Kräutern von der Burgruine aus, zum Ärger von Gunnar Ek. Im Advent mit einem Stand auf dem kleinen Markt am Anger.
 
-**Estelle Roche (46), Bäuerin** — hält auf dem dritten Hof Schafe und spinnt die Wolle selbst; im Herbst treibt sie die Herde über die Weide an der Burgruine. Liefert die Wolle für die Socken von Marthe Lefebvre.
+**Estelle Roche (46), Bäuerin** — hält auf dem dritten Hof Schafe und spinnt die Wolle selbst; im Herbst treibt sie die Herde über die Weide an der Burgruine. Liefert die Wolle für die Socken von Marthe Lefebvre. Im Advent mit einem Stand auf dem kleinen Markt am Anger.
 
 **Torin Lambert (38), Bauer und Pferdezüchter** — hält auf dem vierten Hof Rinder und schwere Pferde und stellt die Pferde für die Ritterspiele beim Burgfest. Reitet selbst mit, in einer Rüstung, die er bei Eirik Hansen hat ausbessern lassen. Alpmeister der Almgenossenschaft Warmes Land.
 
@@ -200,9 +200,9 @@ Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen s
 
 **Elouan Lambert (6), Kitakind** — Sohn von Aideen und Torin Lambert; hat ein eigenes Pony und darf beim Almauftrieb vorne neben dem Leitpferd laufen.
 
-**Nolwenn Brun (29), Obstbäuerin** — Frau von Ivar Brun; pflegt die Streuobstwiese und brennt aus den alten Sorten einen Obstbrand, den Mireille Vidal ausschenkt. Hält den Hof im Sommer allein, wenn Ivar auf der Alm ist.
+**Nolwenn Brun (29), Obstbäuerin** — Frau von Ivar Brun; pflegt die Streuobstwiese und brennt aus den alten Sorten einen Obstbrand, den Mireille Vidal ausschenkt. Hält den Hof im Sommer allein, wenn Ivar auf der Alm ist. Im Advent mit einem Stand auf dem kleinen Markt am Anger.
 
-**Ragnhild Brun (82), Großmutter** — Großmutter von Ivar Brun; macht aus der Ziegenmilch Frischkäse für die Familie und erzählt den Kita-Kindern, wenn sie auf den Hof kommen, die Geschichte vom Raben.
+**Ragnhild Brun (82), Großmutter** — Großmutter von Ivar Brun; macht aus der Ziegenmilch Frischkäse für die Familie und erzählt den Kita-Kindern, wenn sie auf den Hof kommen, die Geschichte vom Raben. Im Advent mit einem Stand auf dem kleinen Markt am Anger.
 
 **Rhona Thibault (29), Betriebshelferin der Genossenschaft der Höfe** — Landwirtin; ist nach der Ausbildung im Tal geblieben und will einmal einen eigenen Hof. Fährt Rundballenpresse und Heukran besser als die meisten Bauern und spielt sonntags Akkordeon bei den Landfrauen.
 
@@ -223,17 +223,17 @@ Marit, Ole und Gunnar Ek sind drei Generationen auf einem Hof, Perrin macht dort
 
 *die Häuserzeile am See mit Platz, Hotel, General Store, Dorfschule, Feuerwehrhaus und Haltestelle des Passbusses*
 
-**Tegan Hynes (39), General Store mit Post und Café** — führt den Laden am Platz, in dem es alles gibt, was man oben braucht, und vieles, was man nicht braucht. Nimmt Bestellungen für Glenhaven und die Stadt an und schickt sie mit dem Passbus hinunter. Kennt von jedem im Dorf die Schuhgröße, weil sie im Winter die Stiefel bestellt.
+**Tegan Hynes (39), General Store mit Post und Café** — führt den Laden am Platz, in dem es alles gibt, was man oben braucht, und vieles, was man nicht braucht. Nimmt Bestellungen für Glenhaven und die Stadt an und schickt sie mit dem Passbus hinunter. Kennt von jedem im Dorf die Schuhgröße, weil sie im Winter die Stiefel bestellt. Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square.
 
 **Megan Sutherland (51), Hotel mit Saloon-Bar** — führt das Hotel am Seeufer, das Hattie Fenwick 1880 eröffnete, und vermietet im Advent jedes Zimmer zweimal: einmal für die Mettenschicht, einmal für den Rest des Monats. Stellt auf den Steg jedes Jahr am ersten Advent eine Laterne und lässt sie brennen bis Dreikönig.
 
-**Chris T. Stollen (57), Bäcker** — backt in der Backstube hinter dem General Store vor allem Stollen, Plätzchen und allerlei Weihnachtsgebäck, dazu Brot für das Dorf und Kuchen für das Café. Im Advent verkauft er sein Gebäck auch auf dem Weihnachtsmarkt in der Stadt.
+**Chris T. Stollen (57), Bäcker** — backt in der Backstube hinter dem General Store vor allem Stollen, Plätzchen und allerlei Weihnachtsgebäck, dazu Brot für das Dorf und Kuchen für das Café. Im Advent verkauft er sein Gebäck auch auf dem Weihnachtsmarkt in der Stadt. Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square.
 
-**Emrys Pugh (63), Schnitzer** — schnitzt in seiner Werkstatt an der Main Street Grubenlampen, Bergleute und Sterne aus Zirbe, die im Advent bis in die Stadt verkauft werden. Schnitzt jedes Jahr einen zwölften Bergmann für die Fensterbank des Museums und sagt, elf sei keine gute Zahl.
+**Emrys Pugh (63), Schnitzer** — schnitzt in seiner Werkstatt an der Main Street Grubenlampen, Bergleute und Sterne aus Zirbe, die im Advent bis in die Stadt verkauft werden. Schnitzt jedes Jahr einen zwölften Bergmann für die Fensterbank des Museums und sagt, elf sei keine gute Zahl. Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square.
 
-**Nerys Bevan (46), Mineralienladen** — verkauft Steine aus der alten Halde, Bergkristall aus dem Gebirge und Silberschmuck, der nicht von hier stammt, was sie jedem ehrlich sagt. Geht im Sommer mit Kindern auf die Halde und lässt sie selbst suchen. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
+**Nerys Bevan (46), Mineralienladen** — verkauft Steine aus der alten Halde, Bergkristall aus dem Gebirge und Silberschmuck, der nicht von hier stammt, was sie jedem ehrlich sagt. Geht im Sommer mit Kindern auf die Halde und lässt sie selbst suchen. Im Advent mit einem Stand auf dem Weihnachtsmarkt. Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square.
 
-**Owain Hughes (29), Koch im Hotel** — kocht Forelle aus dem Miner's Lake und an Mettenschicht-Abenden für zweihundert. Ist aus der Stadt heraufgekommen, um zwei Winter zu bleiben, und ist jetzt im fünften.
+**Owain Hughes (29), Koch im Hotel** — kocht Forelle aus dem Miner's Lake und an Mettenschicht-Abenden für zweihundert. Ist aus der Stadt heraufgekommen, um zwei Winter zu bleiben, und ist jetzt im fünften. Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square.
 
 **Kirsty Rankin (34), Barkeeperin im Saloon** — steht hinter der langen Theke aus Eiche und schenkt das Passbier aus Glenhaven aus. Lässt im Saloon kein Lied über Bergleute spielen, das sie nicht vorher gehört hat.
 
@@ -251,13 +251,13 @@ Hynes nimmt die Bestellungen an, Hogan trägt sie den Hang hinauf, Stollen backt
 
 *Terrassenstraße und Hanggasse mit den Bergmannshäusern und der Kirche*
 
-**Rainer Zufall (55), Ranger im Nationalpark** — betreut den Bergwald um den Miner's Lake und die Wanderwege zum Pilgrims Pass. Wohnt im obersten Haus am Hang, von dessen Veranda er den ganzen See sieht. Findet jeden verirrten Wanderer am Pilgrims Pass, meist bevor ihn jemand vermisst; er besteht darauf, das sei reiner Zufall, und keiner weiß, ob er es ernst meint.
+**Rainer Zufall (55), Ranger im Nationalpark** — betreut den Bergwald um den Miner's Lake und die Wanderwege zum Pilgrims Pass. Wohnt im obersten Haus am Hang, von dessen Veranda er den ganzen See sieht. Findet jeden verirrten Wanderer am Pilgrims Pass, meist bevor ihn jemand vermisst; er besteht darauf, das sei reiner Zufall, und keiner weiß, ob er es ernst meint. Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square.
 
 **Morag Cameron (72), Witwe** — wohnt im ältesten Bergmannshaus an der Terrassenstraße und hält den Schlüssel zur Kirche. Putzt vor der Mettenschicht die Tafel mit den elf Namen neben dem Altar mit einem eigenen Tuch, das sonst nie benutzt wird.
 
 **Glynis Lloyd (67), Organistin** — spielt die kleine Orgel der Holzkirche und im Advent im Stollen auf einem Harmonium, das die Männer vom Grubenverein jedes Jahr hinauftragen. Übt bei offenem Fenster, und am Hang singt mit, wer will.
 
-**Wilf Coates (81), Bewohner am Hang** — der älteste Mann im Dorf; hat sein Leben lang Holz gemacht im Bergwald. Hackt immer noch jeden Morgen Holz für sich und für Morag Cameron, und keiner traut sich, es ihm zu verbieten.
+**Wilf Coates (81), Bewohner am Hang** — der älteste Mann im Dorf; hat sein Leben lang Holz gemacht im Bergwald. Hackt immer noch jeden Morgen Holz für sich und für Morag Cameron, und keiner traut sich, es ihm zu verbieten. Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square.
 
 **Sinéad Kearney (44), Pflegerin im Krankenhaus** — fährt mit dem ersten Passbus zur Frühschicht hinunter und mit dem letzten zurück. Wird im Winter manchmal im Krankenhaus eingeschneit und schläft dann im Bereitschaftszimmer.
 
@@ -279,11 +279,11 @@ Cameron hält den Schlüssel der Kirche, in der Lloyd spielt; Coates hackt ihr d
 
 *Halde mit Förderturm, Maschinenhaus, Zechenhaus mit Museum und Mundloch*
 
-**Ruth MacEachern (68), Vorsitzende des Grubenvereins** — war Lehrerin an der Dorfschule und hat in den späten 1980er-Jahren das Bergwerk wieder geöffnet (Geschichtsbuch 16). Führt den Verein, der das Schaubergwerk betreibt, und hat den Korb mit der Erde im Museum selbst in die Vitrine gestellt. Geht jedes Jahr im Lichterzug vorn, aber hinter der Klasse von Eilidh Gunn.
+**Ruth MacEachern (68), Vorsitzende des Grubenvereins** — war Lehrerin an der Dorfschule und hat in den späten 1980er-Jahren das Bergwerk wieder geöffnet (Geschichtsbuch 16). Führt den Verein, der das Schaubergwerk betreibt, und hat den Korb mit der Erde im Museum selbst in die Vitrine gestellt. Geht jedes Jahr im Lichterzug vorn, aber hinter der Klasse von Eilidh Gunn. Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square.
 
 **Archie Galbraith (82), Helfer von damals** — hat mit Ruth MacEachern den Stollen freigeräumt, als er schon über vierzig war und nichts von Bergbau verstand. Kennt den Stollen heute besser als jeder, der je Silber darin geschlagen hat, und erzählt bei Führungen, wo er sich damals den Kopf gestoßen hat.
 
-**Ewan Kincaid (27), Bergwerksführer** — führt das ganze Jahr Gäste durch Stollen, Zechenhaus und Museum und hat bei Archie Galbraith gelernt, wo man den Kopf einzieht. Macht die Führungen auch auf Englisch, mit dem Akzent, den seine Großmutter hatte.
+**Ewan Kincaid (27), Bergwerksführer** — führt das ganze Jahr Gäste durch Stollen, Zechenhaus und Museum und hat bei Archie Galbraith gelernt, wo man den Kopf einzieht. Macht die Führungen auch auf Englisch, mit dem Akzent, den seine Großmutter hatte. Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square.
 
 #### Leise Verbindungen
 

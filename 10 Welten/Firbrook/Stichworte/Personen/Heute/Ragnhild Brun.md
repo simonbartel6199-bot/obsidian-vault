@@ -18,6 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - Großmutter von Ivar Brun; macht aus der Ziegenmilch Frischkäse für die Familie und erzählt den Kita-Kindern, wenn sie auf den Hof kommen, die Geschichte vom Raben
+- Im Advent mit einem Stand auf dem kleinen Markt am Anger
 - Großmutter von Ivar Brun; macht aus der Ziegenmilch Frischkäse für die Familie und erzählt den Kita-Kindern, wenn sie auf den Hof kommen, die Geschichte vom Raben
 
 ## Verbunden mit

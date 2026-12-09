@@ -43,6 +43,8 @@ Das Haus des Néel führt das Vorland durch die Fehden bis zum Landfrieden 1290;
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#1 · Überblick]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#10 · Die Dörfer]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#12 · Tourist-Information und Führungen]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#Neelville]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#10 · Neelville]]
 - [[Vorbildband]]

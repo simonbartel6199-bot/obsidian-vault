@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - führt das ganze Jahr Gäste durch Stollen, Zechenhaus und Museum und hat bei Archie Galbraith gelernt, wo man den Kopf einzieht
 - Macht die Führungen auch auf Englisch, mit dem Akzent, den seine Großmutter hatte
+- Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square
 - Bergwerksführer im Schaubergwerk Candlewick
 - Unfälle und Eingeschlossene im Stollen
 

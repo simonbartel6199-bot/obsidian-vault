@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - backt in der Backstube hinter dem General Store vor allem Stollen, Plätzchen und allerlei Weihnachtsgebäck, dazu Brot für das Dorf und Kuchen für das Café
 - Im Advent verkauft er sein Gebäck auch auf dem Weihnachtsmarkt in der Stadt
+- Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square
 
 ## Verbunden mit
 - [[Candlewick]] · [[Dale Hogan]] · [[Tegan Hynes]]

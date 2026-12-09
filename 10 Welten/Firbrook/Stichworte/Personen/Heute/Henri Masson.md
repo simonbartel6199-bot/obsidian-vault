@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Sohn von Florent Masson; fährt mit der RB zum Gymnasium und am Nachmittag den Traktor
 - Will den Hof einmal übernehmen und hat schon einen Plan für den Hofladen
+- Im Advent mit einem Stand auf dem kleinen Markt am Anger
 
 ## Verbunden mit
 - [[Neelville]]

@@ -233,7 +233,7 @@ An der Main Street arbeiten ein Schnitzer, der Grubenlampen, Bergleute und Stern
 
 Ein kleiner Teil pendelt mit dem Passbus und der Straßenbahn über Glenhaven in die Stadt – etwa ein Drittel –; im Winter, wenn der Pass zu ist, bleibt manchmal einer unten über Nacht.
 
-**Was das bedeutet.** Candlewick lebt wieder vom Bergwerk, nur anders als 1880: nicht vom Silber, sondern von der Geschichte. Es ist das einzige Dorf im Tal, das im Advent mehr Gäste hat als im Sommer.
+**Was das bedeutet.** Candlewick lebt wieder vom Bergwerk, nur anders als 1880: nicht vom Silber, sondern von der Geschichte. Es ist das einzige Dorf im Tal, das im Advent mehr Gäste hat als im Sommer. Am Wochenende der Mettenschicht stehen auf dem Fenwick Square zehn Buden der Leute aus dem Dorf (Themenband Weihnachten und Advent 6).
 
 ---
 

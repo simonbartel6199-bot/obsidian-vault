@@ -52,3 +52,4 @@ Nikolaustag: Fest des Patrons, Gottesdienst, ganzes Hauptgeläut, Glockenspiel �
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#9 · Mit der Bahn ins Tal]]
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#2 · Woher es kommt]]
+  - [[Themenband_Weihnachten_und_Advent#Neelville]]

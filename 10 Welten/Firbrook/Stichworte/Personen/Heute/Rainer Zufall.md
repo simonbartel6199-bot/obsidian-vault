@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - betreut den Bergwald um den Miner's Lake und die Wanderwege zum Pilgrims Pass
 - Wohnt im obersten Haus am Hang, von dessen Veranda er den ganzen See sieht
 - Findet jeden verirrten Wanderer am Pilgrims Pass, meist bevor ihn jemand vermisst; er besteht darauf, das sei reiner Zufall, und keiner weiß, ob er es ernst meint
+- Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square
 
 ## Verbunden mit
 - [[Candlewick]] · [[Alasdair Ross]]

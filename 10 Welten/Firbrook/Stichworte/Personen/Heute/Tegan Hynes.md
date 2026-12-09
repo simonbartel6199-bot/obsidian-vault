@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - führt den Laden am Platz, in dem es alles gibt, was man oben braucht, und vieles, was man nicht braucht
 - Nimmt Bestellungen für Glenhaven und die Stadt an und schickt sie mit dem Passbus hinunter
 - Kennt von jedem im Dorf die Schuhgröße, weil sie im Winter die Stiefel bestellt
+- Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square
 - Main Street, Platz (GF BS-01)
 
 ## Verbunden mit

@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - führt das Gasthaus, das die Wirtin Sigríð 1761 eröffnete, mit Gastgarten unter den Kastanien
 - Backt sonntags Käsekuchen mit dem Käse vom Hof Ek und hat noch keinem Gast aus Glenhaven verraten, woher er stammt
+- Im Advent mit einem Stand auf dem kleinen Markt am Anger
 - Anger (GF DV-05)
 
 ## Verbunden mit

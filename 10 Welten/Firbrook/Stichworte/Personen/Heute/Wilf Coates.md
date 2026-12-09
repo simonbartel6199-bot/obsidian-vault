@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - der älteste Mann im Dorf; hat sein Leben lang Holz gemacht im Bergwald
 - Hackt immer noch jeden Morgen Holz für sich und für Morag Cameron, und keiner traut sich, es ihm zu verbieten
+- Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square
 
 ## Verbunden mit
 - [[Candlewick]] · [[Ffion Jenkins]] · [[Glynis Lloyd]] · [[Morag Cameron]]

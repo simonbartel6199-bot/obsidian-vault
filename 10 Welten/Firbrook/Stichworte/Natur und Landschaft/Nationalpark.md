@@ -96,5 +96,7 @@ Der Nationalpark umfasst ca. 407 km², das ganze Gebirge außerhalb der Gemeinde
   - [[Themenband_Vereine_und_Sport#Ruderclub Firwater]]
   - [[Themenband_Vereine_und_Sport#Angelverein Firwater]]
   - [[Themenband_Vereine_und_Sport#8 · Was quer liegt]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#Candlewick]]
 - [[Vorbildband]]
   - [[Vorbildband#1 · Die Stadt als Ganzes]]

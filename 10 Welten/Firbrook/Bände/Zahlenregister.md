@@ -252,3 +252,4 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Großer Weihnachtsbaum im Brunnen | rund 30 | m | GF ST-09, TB WuA 3 |
 | Stände des Markts der Stadt: aus dem Tal / von außerhalb / Vereine und Kirchen | rund 40 / 16 / 4 | Stände | TB WuA 4 |
 | Stände der anderen Märkte: Ring / Bahnhof / Festwiese | 25 / 15 / 20 | Stände | TB WuA 5 |
+| Buden der Dorfmärkte: Candlewick / Neelville | 10 / 8 | Buden | TB WuA 6 |

@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hält auf dem dritten Hof Schafe und spinnt die Wolle selbst; im Herbst treibt sie die Herde über die Weide an der Burgruine
 - Liefert die Wolle für die Socken von Marthe Lefebvre
+- Im Advent mit einem Stand auf dem kleinen Markt am Anger
 
 ## Verbunden mit
 - [[Neelville]]

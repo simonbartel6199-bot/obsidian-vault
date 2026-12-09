@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hält Bienen an den Rändern der Weiden und verkauft den Honig in beiden Hofläden; Vorsitzende des Imkervereins Firbrook und Tal
 - Stellt im Sommer Bienenstöcke unter die Mauern von *Caisteal Nèill*, weil dort am meisten blüht
 - Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese
+- Im Advent mit einem Stand auf dem kleinen Markt am Anger
 
 ## Verbunden mit
 - [[Neelville]] · [[Bente Martens]]

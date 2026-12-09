@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Frau von Ivar Brun; pflegt die Streuobstwiese und brennt aus den alten Sorten einen Obstbrand, den Mireille Vidal ausschenkt
 - Hält den Hof im Sommer allein, wenn Ivar auf der Alm ist
+- Im Advent mit einem Stand auf dem kleinen Markt am Anger
 - Frau von Ivar Brun; pflegt die Streuobstwiese und brennt aus den alten Sorten einen Obstbrand, den Mireille Vidal ausschenkt
 - Hält den Hof im Sommer allein, wenn Ivar auf der Alm ist
 

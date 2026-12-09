@@ -130,6 +130,7 @@ Weihnachtsmarkt der Stadt
   - [[Themenband_Weihnachten_und_Advent#2 · Woher es kommt]]
   - [[Themenband_Weihnachten_und_Advent#3 · Der Weihnachtsmarkt der Stadt]]
   - [[Themenband_Weihnachten_und_Advent#Der Weihnachtsmarkt am Ring]]
+  - [[Themenband_Weihnachten_und_Advent#Glenhaven]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#11 · Candlewick]]
   - [[Themenband_Wirtschaft_und_Handel#12 · Was quer liegt]]

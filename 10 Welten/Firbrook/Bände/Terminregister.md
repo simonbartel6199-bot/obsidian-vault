@@ -143,6 +143,9 @@
 | Quellbock angestochen | Christnacht; ab dem Morgen danach im Klosterladen | Kloster | Abtei St. Johannes | Viertelband Klosterbrunn 7, 9 |
 | Weihnachtsmarkt im Fahrerlager, Abnahmehalle als Markthalle | im Advent täglich 12–21 Uhr, Fr und Sa bis 22 Uhr | Rennstrecke | Glenhaven Ring GmbH | BWB Rennstrecke |
 | Markt am Bahnhof, rund 15 Buden | im Advent täglich 7–21 Uhr | Schmuckplatz vor dem Bahnhof | Stadt, Amt 80 | VB Gartenfeld, TB WuA 5 |
+| Kleiner Markt am Fenwick Square, zehn Buden | Wochenende der Mettenschicht (dritter Advent) | Candlewick | Leute aus dem Dorf | TB WuA 6 |
+| Kleiner Markt am Anger, acht Buden | Adventswochenenden, solange der Dampfzug da ist | Neelville | Höfe und Dorf | TB WuA 6 |
+| Zusätzliche Passbusse nach Candlewick | dritter Advent | Passbus | Verkehrsbetriebe | TB WuA 6 |
 | Weihnachtsbäume und Advent-Licht | Advent | Arena, Stadion, Rennstrecke (Siegerbalkon, Besucherplatz, Clubhaus, Hotel) | jeweilige Häuser | GF Arena, ST-41, BWB Rennstrecke |
 | Sternfahrt der Seilbahn: Kabinen mit Kerzenlicht und Stern, abends bis 21 Uhr | Advent, freitags und samstags | Seilbahn, Berggasthaus | Verkehrsbetriebe | Themenband Nahverkehr |
 | Weihnachtszug mit der Dampflok 24 001 nach Neelville | an allen Adventswochenenden, zwei Fahrten am Tag | Bahnhof – Neelville | Verkehrsbetriebe | Themenband Nahverkehr |
