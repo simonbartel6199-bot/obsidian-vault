@@ -93,7 +93,7 @@ Der Dampf treibt im Maschinenhaus die Turbine; neben ihr steht, grün gestrichen
 
 **Die Netzleitstelle.** Im Heizkraftwerk überwacht die Netzleitstelle rund um die Uhr Strom, Wärme und Wasser; Schichtleiter wie **Rhys Okafor** schalten bei einer Störung um und rufen die Bereitschaft. Bei einem Stromausfall ist nachts die Bereitschaft Netze mit einem Sprinter unterwegs (Organisationsband Stadtwerke, Kapitel 9).
 
-**Das Licht.** In den Gassen der Altstadt hängen schmiedeeiserne Fassadenlaternen, auf Hauptplatz, Brücken und Stegen stehen gusseiserne Kandelaber, in Kirchacker die Laternen von 1885 (Viertelbände). Das Licht ist überall warmweiß. Im November hängt **Lars Krismes** drei Wochen lang vom Hubsteiger aus die Lichterketten in der Altstadt auf und legt am ersten Advent den großen Schalter um, der die ganze Altstadt auf einmal hell macht.
+**Das Licht.** In den Gassen der Altstadt hängen schmiedeeiserne Fassadenlaternen, auf Hauptplatz, Brücken und Stegen stehen gusseiserne Kandelaber, in Kirchacker die Laternen von 1885 (Viertelbände). Das Licht ist überall warmweiß. Im November hängt **Lars Krismes** drei Wochen lang vom Hubsteiger aus die Lichterketten in der Altstadt auf und legt am Samstag vor dem ersten Advent auf dem Hauptplatz den Hebel von 1900 um, der die ganze Stadt auf einmal hell macht.
 
 **Über das Jahr.** Im Winter läuft das Heizkraftwerk mit allen Kesseln, weil die Stadt Wärme braucht, und der Strom reicht dann für das Tal und mehr. Im Sommer läuft vor allem Kessel 1; die Wasserkraft hat nach der Schneeschmelze ihre beste Zeit, und über das Umspannwerk kommt dazu, was fehlt. Der Advent ist die Zeit mit dem meisten Licht und dem höchsten Verbrauch.
 

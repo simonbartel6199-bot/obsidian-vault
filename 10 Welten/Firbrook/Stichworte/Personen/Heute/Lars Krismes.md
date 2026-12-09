@@ -18,11 +18,11 @@ tags: [firbrook, stichwort, person, entwurf]
 38 Jahre · Lichtertechniker der Stadtwerke · Netze · Neustadt, Stadtwerke
 
 ## Stichworte
-- hängt jedes Jahr im November die Lichterketten in der Altstadt auf, sitzt dafür drei Wochen im Hubsteiger und legt am ersten Advent den großen Schalter um, der die ganze Altstadt auf einmal hell macht
+- hängt jedes Jahr im November die Lichterketten in der Altstadt auf, sitzt dafür drei Wochen im Hubsteiger und legt am Samstag vor dem ersten Advent auf dem Hauptplatz den Hebel von 1900 um, der die ganze Stadt auf einmal hell macht
 - Lichtertechniker
 
 ## Verbunden mit
-- [[Neustadt]] · [[Stadtwerke]]
+- [[Neustadt]] · [[Stadtwerke]] · [[Hauptplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Die Lichter in der Stadt]]

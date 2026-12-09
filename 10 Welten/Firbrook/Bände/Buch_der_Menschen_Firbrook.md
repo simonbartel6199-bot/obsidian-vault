@@ -206,7 +206,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 ### Die Lichter in der Stadt
 
-**Lars Krismes (38), Lichtertechniker der Stadtwerke** — hängt jedes Jahr im November die Lichterketten in der Altstadt auf, sitzt dafür drei Wochen im Hubsteiger und legt am ersten Advent den großen Schalter um, der die ganze Altstadt auf einmal hell macht.
+**Lars Krismes (38), Lichtertechniker der Stadtwerke** — hängt jedes Jahr im November die Lichterketten in der Altstadt auf, sitzt dafür drei Wochen im Hubsteiger und legt am Samstag vor dem ersten Advent auf dem Hauptplatz den Hebel von 1900 um, der die ganze Stadt auf einmal hell macht.
 
 ---
 

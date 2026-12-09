@@ -69,7 +69,7 @@
 | Sonntag | 11 bis 20 Uhr |
 | Heiligabend | 10 bis 14 Uhr |
 
-**Die Eröffnung.** Am Samstag vor dem ersten Advent um fünf, wenn es dunkel ist, sind alle Lichter aus. Am Brunnen stehen Bürgermeisterin **Davina Ó Néill** und **Gwenaëlle McCarthy**, die Geschäftsführerin der Stadtwerke, und neben ihnen ein Kind aus der Unterstadt, weil Euan MacNicol ein Sohn der Unterstadt war. Das Kind legt den Hebel von 1900 um, den Lars Krismes von den Stadtwerken an diesem Abend aus dem Kraftwerk mitbringt, und der Platz wird hell. Dann spielt die Firbrook Pipe Band, und ab da ist Markt.
+**Die Eröffnung.** Am Samstag vor dem ersten Advent um fünf, wenn es dunkel ist, sind alle Lichter aus. Am Brunnen stehen Bürgermeisterin **Davina Ó Néill** und **Gwenaëlle McCarthy**, die Geschäftsführerin der Stadtwerke. **Lars Krismes** von den Stadtwerken hat den Hebel von 1900 an diesem Abend aus dem Kraftwerk mitgebracht und legt ihn um, und der Platz wird hell. Dann spielt die Firbrook Pipe Band, und ab da ist Markt.
 
 **Die Ordnung.** Den Markt richtet Amt 80 Wirtschaft und Tourismus aus; die Stände vergibt jedes Jahr im Frühjahr ein Ausschuss aus Amt 80, der Altstadt und den Zünften. Verkaufen darf, wer selbst macht, was er verkauft, aus dem Tal oder von außerhalb: Winzer mit dem eigenen Wein, Handwerkerinnen und Handwerker, Bäckereien, Käsereien, Imker. Handelsware ohne eigene Arbeit kommt nicht auf den Markt. Musik aus Lautsprechern gibt es an keinem Stand, nur auf der Bühne und vom Glockenspiel. Glühwein gibt es im Pfandbecher mit dem Motiv des Jahres.
 
