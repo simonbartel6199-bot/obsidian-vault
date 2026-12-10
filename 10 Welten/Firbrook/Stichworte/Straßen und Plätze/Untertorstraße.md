@@ -43,6 +43,7 @@ vom Untertor im Norden an die Nordecke des Platzes, zwischen Rathaus und Kathedr
   - [[Gebaeudefuehrer#Abschluss Teil 4]]
 - [[Oertliches_Netz_Neustadt]]
   - [[Oertliches_Netz_Neustadt#1 · Notation und Zuschnitt]]
+  - [[Oertliches_Netz_Neustadt#2.2 · Untertorstraße und Salzstraße]]
 - [[Organisationsband_Stadtverwaltung]]
   - [[Organisationsband_Stadtverwaltung#Bürgerbüro (ST-14)]]
 - [[Stadtband]]

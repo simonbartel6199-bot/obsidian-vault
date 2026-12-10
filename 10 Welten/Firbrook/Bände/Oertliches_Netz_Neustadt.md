@@ -8,7 +8,7 @@
 
 ---
 
-## 1 · Notation und Zuschnitt *(Entwurf)*
+## 1 · Notation und Zuschnitt
 
 | Zeichen | Bedeutung |
 |---|---|
@@ -24,7 +24,7 @@
 
 ## 2 · In den Teilgebieten
 
-### 2.1 · Am Hauptplatz *(Entwurf)*
+### 2.1 · Am Hauptplatz
 
 | Verbindung | Grund |
 |---|---|
@@ -36,3 +36,18 @@
 | Philippa Stewart → Melitta Mann | schickt ihr die Gäste, die warten müssen |
 | Finn Marsden → Melitta Mann | wohnt mit seinen Eltern über ihrem Café |
 | Udo Hagedorn → Finn Marsden | schickt ihn und seine Freunde vom Rand von Grahams Brunnen; am nächsten Tag sitzen sie wieder da |
+
+### 2.2 · Untertorstraße und Salzstraße *(Entwurf)*
+
+| Verbindung | Grund |
+|---|---|
+| Imke Hinrichs ↔ Emil Hinrichs | Mutter und Sohn; er lernt in ihrer Backstube und fährt ihr Brot mit dem Lastenrad in die Gassen |
+| Mechthild Dixon → Imke Hinrichs | kauft jeden Vormittag auf dem Rückweg vom Roten Turm zwei Brötchen bei ihr |
+| Mechthild Dixon ↔ Brenda Lister | Nachbarinnen im selben Haus, Dixon wohnt über dem Postamt |
+| Brenda Lister → Norman Gardner | legt bei ihm die Pakete für Leute ab, die nicht da sind |
+| Karsten Bier → Róisín Doyle | zapft seit zwanzig Jahren in ihrem Gasthaus an der Salzbrücke |
+| Róisín Doyle → Imke Hinrichs | bezieht ihr Brot von ihr |
+| Róisín Doyle → Finlay Grant | bezieht ihre Wurst von ihm |
+| Kieran Falk ↔ Sylvie Gagnon | arbeiten beide am Roten Turm, er im Laden davor, sie oben im Museum |
+| Sylvie Gagnon → Victorine Monti | führt ehrenamtlich durch das Museum im Roten Turm, das Monti leitet |
+| Leonard Fink ↔ Victorine Monti | leiten beide ein Haus von Amt 40, er die Stadtbibliothek, sie die Museen |

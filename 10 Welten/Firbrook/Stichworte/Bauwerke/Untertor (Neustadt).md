@@ -47,6 +47,7 @@ das Nordtor der Stadtmauer, Tor zur Unterstadt
   - [[Gebaeudefuehrer#Abschluss Teil 4]]
 - [[Oertliches_Netz_Neustadt]]
   - [[Oertliches_Netz_Neustadt#1 · Notation und Zuschnitt]]
+  - [[Oertliches_Netz_Neustadt#2.2 · Untertorstraße und Salzstraße]]
 - [[Organisationsband_Stadtverwaltung]]
   - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Stadtverwaltung#2 · Geschichte]]

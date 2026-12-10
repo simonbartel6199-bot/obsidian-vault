@@ -48,6 +48,7 @@ vom Westtor an den Scheitel des Platzbogens, über die Salzbrücke
   - [[Gebaeudefuehrer#ST-26 · Wohngebiet Fischerwiek · E]]
 - [[Oertliches_Netz_Neustadt]]
   - [[Oertliches_Netz_Neustadt#1 · Notation und Zuschnitt]]
+  - [[Oertliches_Netz_Neustadt#2.2 · Untertorstraße und Salzstraße]]
 - [[Stadtband]]
   - [[Stadtband#Neustadt (Altstadt)]]
   - [[Stadtband#Fischerwiek]]
