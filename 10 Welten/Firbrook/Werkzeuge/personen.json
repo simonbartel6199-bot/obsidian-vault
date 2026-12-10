@@ -170,14 +170,13 @@
   "rolle": "Pflegedienstleitung der Malteser",
   "text": "plant die Touren der ambulanten Pflege in Glenhaven und am Ring und fährt bei Rennen Sanitätsdienst (Themenband Gesundheitsversorgung, Kapitel 6).",
   "band": "Buch_der_Menschen_Doerfer",
-  "abschnitt": "Leise Verbindungen",
+  "abschnitt": "Blandovikastraße",
   "kopf": [
    "Buch der Menschen der Dörfer",
    "Glenhaven",
-   "Blandovikastraße",
-   "Leise Verbindungen"
+   "Blandovikastraße"
   ],
-  "zeile": 43,
+  "zeile": 39,
   "art": "prosa"
  },
  {
@@ -15573,7 +15572,7 @@
   "name": "Holly Brennan",
   "alter": 34,
   "rolle": "Kita",
-  "text": "Hintergasse Süd",
+  "text": "Blandovikastraße *(Entwurf)*",
   "band": "Ortsband_Glenhaven",
   "abschnitt": "Was das Dorf selbst hat",
   "kopf": [

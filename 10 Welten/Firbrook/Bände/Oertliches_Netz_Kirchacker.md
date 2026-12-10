@@ -1,4 +1,4 @@
-# Örtliches Beziehungsnetz Kirchacker *(Entwurf)*
+# Örtliches Beziehungsnetz Kirchacker
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -8,7 +8,7 @@
 
 ---
 
-## 1 · Notation und Zuschnitt *(Entwurf)*
+## 1 · Notation und Zuschnitt
 
 | Zeichen | Bedeutung |
 |---|---|
@@ -22,7 +22,7 @@
 
 ---
 
-## 2 · In den Teilgebieten *(Entwurf)*
+## 2 · In den Teilgebieten
 
 ### 2.1 · Eannaplatz und Feldkirche
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 3 · Quer durch Kirchacker *(Entwurf)*
+## 3 · Quer durch Kirchacker
 
 | Verbindung | Grund |
 |---|---|
@@ -103,7 +103,7 @@
 
 ---
 
-## 4 · Nach außen *(Entwurf)*
+## 4 · Nach außen
 
 | Verbindung | Grund |
 |---|---|
@@ -122,7 +122,7 @@
 
 ---
 
-## 5 · Konstellationen *(Entwurf)*
+## 5 · Konstellationen
 
 ### Der Eannaplatz
 

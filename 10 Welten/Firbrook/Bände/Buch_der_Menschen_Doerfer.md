@@ -12,7 +12,7 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 
 ### Blandovikastraße
 
-*Dorfplatz an der Endhaltestelle, Kirche, Rathaus, Feuerwehrhaus, Café, Laden und die drei Lodges*
+*Dorfplatz an der Endhaltestelle, Kirche, Rathaus, Feuerwehrhaus, Café, Laden, Kita und die drei Lodges* *(Entwurf)*
 
 **Maeve Ó Donnchadha (51), Tante-Emma-Laden** — Urenkelin der Krämerin Minnie Ó Donnchadha, die den Laden 1879 eröffnete; führt ihn unter derselben Scheinfassade. Bestellt alles, was fehlt, bis zum nächsten Tag mit der Linie 2 und schreibt die Namen der Besteller mit Kreide an die Tafel, bis sie abgeholt haben.
 
@@ -36,17 +36,17 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 
 **Keith Ulfsson (91), Förster im Ruhestand** — hat sein Leben in den Wäldern über dem Tal verbracht und zehn Jahre lang für den Nationalpark von 1984 geworben. Wohnt bei seiner Tochter am Ende der Blandovikastraße, wo die Passstraße beginnt, sitzt auf der Bank vor dem Haus und zählt die Autos, die zu hoch hinauffahren. Bei der Feier des Nationalparks hält er jedes Jahr dieselbe kurze Rede.
 
+**Lucien Gagnon (42), Pflegedienstleitung der Malteser** — plant die Touren der ambulanten Pflege in Glenhaven und am Ring und fährt bei Rennen Sanitätsdienst (Themenband Gesundheitsversorgung, Kapitel 6).
+
 #### Leise Verbindungen
 
 Ó Donnchadha bestellt für Arsenault, was ihm in der Küche fehlt; Dawe bedient bei ihm. Landry, Doucet und Mercer schicken sich an vollen Wochenenden die Gäste gegenseitig. Lahner braut hinter Doucets Lodge das Bier, das alle drei Lodges und Arsenault ausschenken. Cloutier schließt die Kirche auf, deren Glocke Parsons seit achtzig Jahren hört. Hiscock wartet morgens an der Haltestelle unter Parsons’ Veranda, und sie winkt.
 
-**Lucien Gagnon (42), Pflegedienstleitung der Malteser** — plant die Touren der ambulanten Pflege in Glenhaven und am Ring und fährt bei Rennen Sanitätsdienst (Themenband Gesundheitsversorgung, Kapitel 6).
-
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Glenhaven, Abschnitt 2.1.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Glenhaven, Abschnitt 2.1.*
 
 ### Hintergassen
 
-*Wohnhäuser in Gärten zwischen Fichten und Zitterpappeln, Schuppen dahinter, Kita und Spielplatz*
+*Wohnhäuser in Gärten zwischen Fichten und Zitterpappeln, Schuppen dahinter, Spielplatz* *(Entwurf)*
 
 **Rurik Olsen (17), Schüler am MacCorquodale-Gymnasium** — fährt jeden Morgen mit der Linie 2 in die Fischerwiek und spielt Gitarre in der Band im Jugendzentrum (Buch der Menschen Firbrook, Fischerwiek). Übt abends im Schuppen hinter dem Haus, und die halbe Hintergasse hört mit.
 
@@ -72,7 +72,7 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 
 Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hilft bei ihrer Cousine Holly Brennan in der Kita. Noseworthy winkt morgens der Bahn, in der Pittman, Rowe, Olsen und Ailbhe sitzen. Cullen kocht bei Doucet. MacFie schickt ihren Kuchen mit Ailbhe Rowe herum.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Glenhaven, Abschnitt 2.2.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Glenhaven, Abschnitt 2.2.*
 
 ### Höfe
 
@@ -110,7 +110,7 @@ Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hil
 
 Deirdre, Colm und Áine Ó Laoghaire sind drei Generationen auf einer Ranch. Gordon und Struan Lyons zwei auf der nächsten. Giguère hilft allen, wohnt bei Leduc und zieht mit Paradis’ Vieh auf die Alm. Rowan Paradis reitet bei Áine. Ohse verkauft seinen Käse auf dem Wochenmarkt neben den Einzelhöfen.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Glenhaven, Abschnitt 2.3.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Glenhaven, Abschnitt 2.3.*
 
 ---
 

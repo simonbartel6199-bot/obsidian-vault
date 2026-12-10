@@ -1199,7 +1199,7 @@ Eriksson macht das Eis, Kavanagh sagt die Tore an, Leclerc und Ferreira kochen m
 
 Kearney läutet, Pfarrerin Reinhardt predigt, und nach dem Gottesdienst gehen alle zu Cameron. Burkhardt bäckt, Kühn rollt die Stollen, Gagné kauft bei den Höfen. Farrell stellt das erste Licht an Eannas Grab, Olaus kommt im Advent als Nikolaus, und Llewellyn und Atkinson wissen, was im Viertel los ist.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Kirchacker, Abschnitt 2.1.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Kirchacker, Abschnitt 2.1.*
 
 ### Am Aubry-Ring: Versorgungszentrum und Pflegeheim
 
@@ -1229,7 +1229,7 @@ Kearney läutet, Pfarrerin Reinhardt predigt, und nach dem Gottesdienst gehen al
 
 Dr. Côté schreibt die Rezepte, Bertrand prüft sie, O'Brien ruft die Patienten auf. Robichaud führt das Heim, Wiśniewski bringt MacKay zur Bank, Thiel liest vor. Gips richtet die Knochen, Ehrhardt die Kinder, Nair die Zähne.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Kirchacker, Abschnitt 2.2.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Kirchacker, Abschnitt 2.2.*
 
 ### Fachwerkviertel
 
@@ -1261,7 +1261,7 @@ Dr. Côté schreibt die Rezepte, Bertrand prüft sie, O'Brien ruft die Patienten
 
 Gebhardt hütet die Pläne, Mackenzie die Laternen, Witt die Klappläden, Eckel die Rohre dahinter. Albrecht bringt Kuchen, Bonnet zeichnet die Häuser, Vaughan und Pelletier gehen mit den Kindern hinaus. Moran trägt die Zeitung, Ella zählt die Laternen.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Kirchacker, Abschnitt 2.3.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Kirchacker, Abschnitt 2.3.*
 
 ### Holzhäuser und Höfe
 
@@ -1307,7 +1307,7 @@ Gebhardt hütet die Pläne, Mackenzie die Laternen, Witt die Klappläden, Eckel 
 
 Die Patersons halten das Vieh, Ouellet zieht mit den Schafen, Robertson mit den Ziegen, und Fiadh hilft ihr. Fährlich hält die Holzhäuser zusammen, Feddersen die Räder, Conti die Straßenbahnen, Arndt die Straßen frei. Douglas fährt zu den Familien.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Kirchacker, Abschnitt 2.4.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Kirchacker, Abschnitt 2.4.*
 
 ### Stadion und Festwiese
 
@@ -1339,7 +1339,7 @@ Die Patersons halten das Vieh, Ouellet zieht mit den Schafen, Robertson mit den 
 
 Carlisle sagt an, Bianchi plant, Trainer holt die Jugend auf den Nebenplatz, und mittags kocht Lang für alle. Gallant pflegt den Rasen, Crawford führt die Gäste, Ellison verkauft die Schals, Thomson die Karten, Simard steht am Tor. Bouvier kommt mit den Festen und bleibt bis nach dem Advent.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Kirchacker, Abschnitt 2.5.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Kirchacker, Abschnitt 2.5.*
 
 ---
 

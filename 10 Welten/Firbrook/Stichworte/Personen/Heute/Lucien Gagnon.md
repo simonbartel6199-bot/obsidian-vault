@@ -25,6 +25,6 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Glenhaven]] · [[Blandovikastraße]]
 
 ## Fundstellen
-- [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]
+- [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
 - [[Ortsband_Glenhaven#7 · Menschen]]
 - [[Themenband_Gesundheitsversorgung#6 · Ambulante Pflege]]

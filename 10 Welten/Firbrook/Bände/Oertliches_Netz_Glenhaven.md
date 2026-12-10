@@ -1,4 +1,4 @@
-# Örtliches Beziehungsnetz Glenhaven *(Entwurf)*
+# Örtliches Beziehungsnetz Glenhaven
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -8,7 +8,7 @@
 
 ---
 
-## 1 · Notation und Zuschnitt *(Entwurf)*
+## 1 · Notation und Zuschnitt
 
 | Zeichen | Bedeutung |
 |---|---|
@@ -22,7 +22,7 @@
 
 ---
 
-## 2 · In den Teilgebieten *(Entwurf)*
+## 2 · In den Teilgebieten
 
 ### 2.1 · Blandovikastraße
 
@@ -64,7 +64,7 @@
 
 ---
 
-## 3 · Quer durch Glenhaven *(Entwurf)*
+## 3 · Quer durch Glenhaven
 
 | Verbindung | Grund |
 |---|---|
@@ -83,7 +83,7 @@
 
 ---
 
-## 4 · Nach außen *(Entwurf)*
+## 4 · Nach außen
 
 | Verbindung | Grund |
 |---|---|
@@ -98,7 +98,7 @@
 
 ---
 
-## 5 · Konstellationen *(Entwurf)*
+## 5 · Konstellationen
 
 ### Die drei Lodges
 
