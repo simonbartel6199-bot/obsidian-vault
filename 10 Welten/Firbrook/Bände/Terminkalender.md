@@ -586,13 +586,13 @@ Was Glenhaven im Jahr feiert, feiert es meist am Ring oder in der Stadt; die Ter
 
 **Dienstags, 9–12 Uhr — Sprechstunde der Stadt** · Rathaus der Ortsgemeinde, Esunertosplatz (GF DK-03) · Stadt · *fest* · für alle
 
-**Sonntags, 10 Uhr — Messe; Pfarrer Lessard läutet die alte Glocke von vor 1491 selbst** · Blockkirche, Blandovikastraße 9 (GF DK-02) · Pfarrei Glenhaven · *fest* · für alle *(Entwurf)*
+**Sonntags, 10 Uhr — Messe; Pfarrer Lessard läutet die alte Glocke von vor 1491 selbst** · Blockkirche, Blandovikastraße 9 (GF DK-02) · Pfarrei Glenhaven · *fest* · für alle
 
 ### Im Jahr
 
-**2. Sonntag im Februar — Spiel auf dem Miner's Lake gegen Candlewick (siehe Kapitel 5)** · Candlewick, Miner's Lake · *lose*, wenn das Eis trägt *(Entwurf)*
+**2. Sonntag im Februar — Spiel auf dem Miner's Lake gegen Candlewick (siehe Kapitel 5)** · Candlewick, Miner's Lake · *lose*, wenn das Eis trägt
 
-**2. Samstag im Juni — Dorffest auf dem Esunertosplatz** · Esunertosplatz, Hauptstraße · Ortsgemeinde mit der Dorfwehr · *formelbasiert* · für alle *(Entwurf)*
+**2. Samstag im Juni — Dorffest auf dem Esunertosplatz** · Esunertosplatz, Hauptstraße · Ortsgemeinde mit der Dorfwehr · *formelbasiert* · für alle
 
 **2. Samstag im September — Almabtrieb der Ostalmen; das Vieh kommt direkt von den Ostalmen herunter und wird am Esunertosplatz geschieden** · Hauptstraße, Esunertosplatz · Almgenossenschaft Sommerweiden · *formelbasiert* · für alle am Weg
 
@@ -600,7 +600,7 @@ Was Glenhaven im Jahr feiert, feiert es meist am Ring oder in der Stadt; die Ter
 
 **Im Advent — Adventsbock mit Tannenspitzen aus der Hausbrauerei von Paul Lahner, ausgeschenkt in den drei Lodges und im Café am Dorfplatz** · Lodges, Café und Restaurant am Dorfplatz (GF DK-05) · Paul Lahner · *beweglich* · für alle
 
-**24. Dezember, 22 Uhr — Christmette** · Blockkirche (GF DK-02) · Pfarrei Glenhaven · *fest* · für alle *(Entwurf)*
+**24. Dezember, 16 Uhr — Gottesdienst an Heiligabend für Familien** · Blockkirche (GF DK-02) · Pfarrei Glenhaven · *fest* · für alle
 
 ---
 
@@ -616,7 +616,7 @@ Der Dampfzug, der Weihnachtszug und der Nikolauszug nach Neelville stehen in Kap
 
 **1. Mittwoch im Monat — Tausch der Bücherkisten** · Rathaus der Ortsgemeinde am Anger · Stadtbibliothek · *formelbasiert* · für alle
 
-**Sonntags, 10 Uhr — Gottesdienst** · Kirche am Anger, Matugenaplatz 12 (GF DV-02) · evangelische Gemeinde Neelville · *fest* · für alle *(Entwurf)*
+**Sonntags, 10 Uhr — Gottesdienst** · Kirche am Anger, Matugenaplatz 12 (GF DV-02) · evangelische Gemeinde Neelville · *fest* · für alle
 
 **Bei jedem Fest auf dem Anger — Auftritt der Blaskapelle** · Anger · Blaskapelle Neelville · *lose* · für alle
 
@@ -626,9 +626,9 @@ Der Dampfzug, der Weihnachtszug und der Nikolauszug nach Neelville stehen in Kap
 
 **Letzter Sonntag im April, nachmittags — Frühjahrskonzert der Blaskapelle** · Gastgarten des Cafés und Restaurants am Anger, bei schlechtem Wetter im Saal · Blaskapelle Neelville · *formelbasiert* · für alle
 
-**1. Mai, 11 Uhr — Maibaum aufstellen mit der Blaskapelle** · Anger · Ortsgemeinde mit der Dorfwehr · *fest* · für alle *(Entwurf)*
+**1. Mai, 11 Uhr — Maibaum aufstellen mit der Blaskapelle** · Anger · Ortsgemeinde mit der Dorfwehr · *fest* · für alle
 
-**2. Sonntag im Juli — Angerfest zur Kirchweih der Kirche am Anger** · Anger · Ortsgemeinde und evangelische Gemeinde Neelville · *formelbasiert* · für alle *(Entwurf)*
+**2. Sonntag im Juli — Angerfest zur Kirchweih der Kirche am Anger** · Anger · Ortsgemeinde und evangelische Gemeinde Neelville · *formelbasiert* · für alle
 
 **3. Samstag im August und der Sonntag danach — Burgfest mit Markt und Ritterspielen** · Burghof der Ruine *Caisteal Nèill* · Nadège Roussel und Amaury Fitz-Néel · *formelbasiert* · für das ganze Tal
 
@@ -662,7 +662,7 @@ Das einzige Dorf im Tal, das im Advent mehr Gäste hat als im Sommer.
 
 **1. Mittwoch im Monat — Tausch der Bücherkisten** · General Store · Stadtbibliothek · *formelbasiert* · für alle
 
-**Sonntags, 11 Uhr — Gottesdienst, danach Kirchenkaffee mit dem, was die Kinder bei Anwen Prydderch gebacken haben** · Holzkirche, Cathal Street 5 (GF BS-03) · evangelische Gemeinde Candlewick · *fest* · für alle *(Entwurf)*
+**Sonntags, 11 Uhr — Gottesdienst, danach Kirchenkaffee mit dem, was die Kinder bei Anwen Prydderch gebacken haben** · Holzkirche, Cathal Street 5 (GF BS-03) · evangelische Gemeinde Candlewick · *fest* · für alle
 
 **Freitags abends — Fiddle im Saloon mit Alasdair Ross** · Hotel mit Saloon-Bar, Fenwick Square 3 (GF BS-04) · Alasdair Ross · *fest* · für alle
 
@@ -670,11 +670,11 @@ Das einzige Dorf im Tal, das im Advent mehr Gäste hat als im Sommer.
 
 ### Im Jahr
 
-**2. Sonntag im Februar, wenn das Eis trägt — Spiel auf dem Miner's Lake, Glenhaven gegen Candlewick, wie seit den 1890er-Jahren bis 1926** · Miner's Lake · die Ortsgemeinden Glenhaven und Candlewick mit dem Candlewick HC · *lose* · für alle *(Entwurf)*
+**2. Sonntag im Februar, wenn das Eis trägt — Spiel auf dem Miner's Lake, Glenhaven gegen Candlewick, wie seit den 1890er-Jahren bis 1926** · Miner's Lake · die Ortsgemeinden Glenhaven und Candlewick mit dem Candlewick HC · *lose* · für alle
 
 **Karsamstag — Saisonbeginn der täglichen Führungen im Schaubergwerk** · Altes Bergwerk (GF BS-02) · Grubenverein Candlewick · *beweglich* · für Gäste
 
-**1. Samstag im August — Dorffest auf der Main Street mit Fiddle und Tanz auf dem Fenwick Square** · Main Street, Fenwick Square · Ortsgemeinde · *formelbasiert* · für alle *(Entwurf)*
+**1. Samstag im August — Dorffest auf der Main Street mit Fiddle und Tanz auf dem Fenwick Square** · Main Street, Fenwick Square · Ortsgemeinde · *formelbasiert* · für alle
 
 **1. Advent bis Dreikönig — Laterne auf dem Steg des Hotels** · Hotel am Seeufer · Hotel · *beweglich*
 
@@ -686,4 +686,4 @@ Das einzige Dorf im Tal, das im Advent mehr Gäste hat als im Sommer.
 
 **3. Advent, abends — Lichterzug mit Grubenlampen über den Bergwerksweg zum Mundloch; die Schulkinder tragen jedes eine eigene Lampe** · Main Street – Mundloch · Grubenverein, Dorfschule · *beweglich* · für alle
 
-**24. Dezember, 16 Uhr — Christvesper** · Holzkirche (GF BS-03) · evangelische Gemeinde Candlewick · *fest* · für alle *(Entwurf)*
+**24. Dezember, 16 Uhr — Christvesper** · Holzkirche (GF BS-03) · evangelische Gemeinde Candlewick · *fest* · für alle
