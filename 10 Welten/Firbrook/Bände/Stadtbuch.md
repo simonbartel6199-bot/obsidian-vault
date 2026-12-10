@@ -473,6 +473,7 @@ Keine Fraktion hat die Mehrheit; beschlossen wird mit wechselnden Bündnissen. D
 - **Die Umlage der Ortsgemeinden.** Die Dörfer finden sie zu hoch, die Kämmerei zu knapp; die Dörfer in der Stadt stehen meist auf Seiten der Dörfer.
 - **Bauen am Bergfuß.** Gemeinsam fürs Tal will Wohnungen, Bergwald will den Rand halten.
 - **Fenster und Denkmal.** Altstadtfreunde und Denkmalpflege gegen Hausbesitzer und Bauverwaltung.
+- **Der Kohleausstieg 2038.** Bergwald will Geothermie und wenig Holz aus dem Tal, die Bürgerliste rechnet die Kosten, Tal und Gast sichert die Fernwärme für Kur und Gäste.
 
 **Woran es hängt.** Gemeinsam ist allen der Stolz auf ein Tal, das sich selbst regiert. Gestritten wird über das Wie, nie über das Ob.
 

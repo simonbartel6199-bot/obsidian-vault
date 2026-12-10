@@ -154,7 +154,7 @@
 
 **Berichtigungen und Verweise.** Stadtbuch 3f führt „Fenster und Denkmal“ unter den Achsen des Rats; hier steht sie als Verwaltungsachse (V3), das Stadtbuch bleibt. Verfahren und Ämter: Organisationsband Stadtverwaltung, Kapitel 9 und 13. Ursprungsanker folgt in 2.3.
 
-### 2.3 · Der Ursprungsanker: der Kohleausstieg 2038 *(Entwurf)*
+### 2.3 · Der Ursprungsanker: der Kohleausstieg 2038
 
 - **Datum:** 2038, spätestens. Bis dahin muss der Kohlekessel (Kessel 2) im Heizkraftwerk an der Isabeaustraße vom Netz.
 - **Was geschehen ist:** Kessel 2 läuft mit Steinkohle und beigemischten Hackschnitzeln und trägt im Winter die Mittellast. Die Stadtwerke wollen ihn bis zur Frist ganz auf Holz umstellen. Holz aus dem Tal gibt es wegen der Schutzgebiete nur wenig, Holz aus dem Vorland kostet. Die Geothermiebohrung auf dem Kraftwerksgelände ist klein; sie ist der Anfang dessen, was eine größere Geothermie leisten könnte.
