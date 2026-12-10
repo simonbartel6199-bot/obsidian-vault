@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kam als Wandergeselle ins Tal und ist geblieben, weil ihm niemand die Esse ausreden konnte
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Roxanne Leduc]] · [[Weihnachtsmarkt der Stadt]]
+- [[Glenhaven]] · [[Roxanne Leduc]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

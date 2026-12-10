@@ -7,7 +7,7 @@ aliases: ["FB-P-00286"]
 alter: 52
 viertel: ["[[Candlewick]]"]
 organisation: ["[[Freiwillige Feuerwehr Candlewick]]"]
-quelle: ["Ortsband_Candlewick"]
+quelle: ["Oeffentliches_Netz", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Callum Strachan
@@ -15,12 +15,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Wehrführer · Candlewick, Freiwillige Feuerwehr Candlewick
+52 Jahre · Amt und Betrieb · Wehrführer · Candlewick, Freiwillige Feuerwehr Candlewick
 
 ## Stichworte
+- Wehrführer; Doppelrolle: Schmied an der Main Street; sagt, in einem Dorf aus Holz sei die Wehr wichtiger als der Rat
 
 ## Verbunden mit
-- [[Candlewick]] · [[Freiwillige Feuerwehr Candlewick]]
+- [[Candlewick]] · [[Freiwillige Feuerwehr Candlewick]] · [[Main Street]]
 
 ## Fundstellen
+- [[Oeffentliches_Netz#3.3 · Candlewick]]
 - [[Ortsband_Candlewick#Die Dorfwehr]]

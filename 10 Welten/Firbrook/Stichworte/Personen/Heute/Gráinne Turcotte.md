@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - War früher Chemielaborantin im Heizkraftwerk und rechnet jedes Rezept auf das Gramm genau
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Delyth Robertson]] · [[Muirnes Trift]] · [[Weihnachtsmarkt der Stadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
+- [[Kirchacker]] · [[Delyth Robertson]] · [[Muirnes Trift]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

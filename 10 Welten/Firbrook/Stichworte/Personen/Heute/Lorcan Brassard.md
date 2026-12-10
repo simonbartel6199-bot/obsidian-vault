@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spricht mit den Wirten über die Karte, bevor er sät
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Weihnachtsmarkt der Stadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
+- [[Unterstadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

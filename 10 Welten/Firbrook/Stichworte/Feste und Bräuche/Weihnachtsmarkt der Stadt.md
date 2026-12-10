@@ -69,6 +69,7 @@ Weihnachtsmarkt der Stadt
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#2.1 · Die Akteure]]
   - [[Oeffentliches_Netz#2.2 · Die politischen Achsen]]
+  - [[Oeffentliches_Netz#3.3 · Candlewick]]
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#Wie man sie findet]]
 - [[Organisationsband_Feuerwehr]]

@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - je eigene Schmiede
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Gerold Steiner]] · [[Ambigatosring]] · [[Burgweg]] · [[Vorland]] · [[Weihnachtsmarkt der Stadt]]
+- [[Unterstadt]] · [[Gerold Steiner]] · [[Ambigatosring]] · [[Burgweg]] · [[Vorland]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]

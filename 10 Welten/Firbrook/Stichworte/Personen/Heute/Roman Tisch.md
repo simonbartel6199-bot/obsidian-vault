@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Weihnachtsmarkt der Stadt]]
+- [[Fischerwiek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Altwiek]]

@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00150"]
 zeit: "1897–1897 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Ortsband_Candlewick"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Oeffentliches_Netz", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Murray MacCrimmon
@@ -19,6 +19,7 @@ Obersteiger Murray MacCrimmon geht noch einmal hinunter, um die Letzten zu holen
 ## Stichworte
 - Advent 1897 · Der Wassereinbruch: Elf Bergleute sterben, unter ihnen Obersteiger Murray MacCrimmon; daraus wird die Mettenschicht.
 - Obersteiger Murray MacCrimmon geht noch einmal hinunter, um die Letzten zu holen, und kommt nicht wieder.
+- Was geschehen ist: Im tiefsten Stollen bricht Wasser aus einer Kluft; Obersteiger Murray MacCrimmon geht noch einmal hinunter, um die Letzten zu holen, und kommt nicht wieder; elf Bergleute sterben.
 
 ## Verbunden mit
 - [[Mettenschicht]]
@@ -26,4 +27,5 @@ Obersteiger Murray MacCrimmon geht noch einmal hinunter, um die Letzten zu holen
 ## Fundstellen
 - [[Gebaeudefuehrer#BS-02 · Altes Bergwerk · C]]
 - [[Geschichtsbuch#Die Mettenschicht (1897)]]
+- [[Oeffentliches_Netz#3.3 · Candlewick]]
 - [[Ortsband_Candlewick#1897 — Die Mettenschicht]]

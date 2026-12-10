@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - alles hinauf
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Gordon Lyons]] · [[Weihnachtsmarkt der Stadt]]
+- [[Glenhaven]] · [[Gordon Lyons]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

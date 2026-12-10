@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Alte Unterstadt]] · [[Weihnachtsmarkt der Stadt]]
+- [[Unterstadt]] · [[Alte Unterstadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]

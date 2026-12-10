@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square
 
 ## Verbunden mit
-- [[Candlewick]] · [[Emrys Pugh]] · [[Isla Penry]] · [[Main Street]] · [[Gebirge]] · [[Fenwick Square]] · [[Weihnachtsmarkt der Stadt]]
+- [[Candlewick]] · [[Emrys Pugh]] · [[Isla Penry]] · [[Main Street]] · [[Gebirge]] · [[Fenwick Square]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]

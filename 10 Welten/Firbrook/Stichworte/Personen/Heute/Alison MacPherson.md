@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - steht für den Hof auf dem Wochenmarkt; Mutter von Rhiannon und ihrem Bruder
 
 ## Verbunden mit
-- [[Neustadt]] · [[MacPherson-Hof]] · [[Firwater]] · [[Weihnachtsmarkt der Stadt]]
+- [[Neustadt]] · [[MacPherson-Hof]] · [[Firwater]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]

@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat jedem Kind in ihrer Straße eine Mütze gestrickt, mit seinem Anfangsbuchstaben
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Weihnachtsmarkt der Stadt]]
+- [[Unterstadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]

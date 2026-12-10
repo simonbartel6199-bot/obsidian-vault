@@ -7,7 +7,7 @@ aliases: ["FB-P-00794"]
 alter: 44
 viertel: ["[[Candlewick]]"]
 organisation: []
-quelle: ["Ortsband_Candlewick", "Themenband_Kirchen_und_Glaube"]
+quelle: ["Oeffentliches_Netz", "Ortsband_Candlewick", "Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Rhian Prosser
@@ -24,5 +24,6 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Candlewick]] · [[Mettenschicht]]
 
 ## Fundstellen
+- [[Oeffentliches_Netz#3.3 · Candlewick]]
 - [[Ortsband_Candlewick#Was das Dorf selbst hat]]
 - [[Themenband_Kirchen_und_Glaube#Die Holzkirche in Candlewick]]

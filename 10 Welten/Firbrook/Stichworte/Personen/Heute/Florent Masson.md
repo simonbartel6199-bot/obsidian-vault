@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - an zwei der fünf Bauernhöfe (GF DV-01)
 
 ## Verbunden mit
-- [[Neelville]] · [[Mireille Vidal]] · [[Warmes Land]] · [[Weihnachtsmarkt der Stadt]] · [[Burgfest in Caisteal Nèill]]
+- [[Neelville]] · [[Mireille Vidal]] · [[Warmes Land]] · [[Burgfest in Caisteal Nèill]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

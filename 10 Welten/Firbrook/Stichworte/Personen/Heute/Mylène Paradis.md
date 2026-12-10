@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Rinder mit Kyle Giguère hinauf; Mylène führt die Abtriebe der kleineren Höfe zusammen
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Biberweiher]] · [[Rowan Paradis]] · [[Sommerweiden]] · [[Kyle Giguère]] · [[Weihnachtsmarkt der Stadt]]
+- [[Glenhaven]] · [[Biberweiher]] · [[Rowan Paradis]] · [[Sommerweiden]] · [[Kyle Giguère]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

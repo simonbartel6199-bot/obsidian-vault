@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hausbrauerei hinter der Lodge von Iain Doucet; braut das Passbier
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Gilles Arsenault]] · [[Iain Doucet]] · [[Blandovikastraße]] · [[Weihnachtsmarkt der Stadt]]
+- [[Glenhaven]] · [[Gilles Arsenault]] · [[Iain Doucet]] · [[Blandovikastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]

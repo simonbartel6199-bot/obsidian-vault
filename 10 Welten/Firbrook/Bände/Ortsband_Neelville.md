@@ -251,7 +251,7 @@ Der Dampfzug bringt im Sommer sonntags und im Advent an allen Wochenenden Ausfl�
 
 ### Im Dorf selbst
 
-Das Café und Restaurant am Anger, das Rathaus, die Kirche, die Kita und die Tankstelle von Ben Zin an der Bundesstraße mit Ladesäulen und kleinem Laden. Dazu Handwerk für die Höfe: eine Zimmerei, die die Blockbau-Obergeschosse pflegt, ein Lüftlmaler, der die Wandmalereien erneuert, und ein Hufschmied. Die Blaskapelle unter Dirk Tator ist noch jung und spielt bei jedem Fest auf dem Anger.
+Das Café und Restaurant am Anger, das Rathaus, die Kirche, die Kita und die Tankstelle von Ben Zin an der Bundesstraße mit Ladesäulen und kleinem Laden. Dazu Handwerk für die Höfe: eine Zimmerei, die die Blockbau-Obergeschosse pflegt, eine Lüftlmalerin, die die Wandmalereien erneuert, und ein Hufschmied. Die Blaskapelle unter Dirk Tator ist noch jung und spielt bei jedem Fest auf dem Anger.
 
 **Was das bedeutet.** Neelville lebt zuerst von seinen Höfen, dann von der Stadt und an den Wochenenden von den Gästen. Weil die Höfe das meiste selbst erzeugen, ist das Dorf weniger von der Stadt abhängig als die anderen beiden.
 

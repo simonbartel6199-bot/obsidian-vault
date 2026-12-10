@@ -290,7 +290,7 @@ Jede Ortsgemeinde hat ihren Rat und ihre Ortsbürgermeisterin oder ihren Ortsbü
 - **Wer beteiligt war:** Deirdre Ó Laoghaire und die Höfe des Kessels, der Automobilclub Salzpass unter Präsident Ludwig Hartmann, die Stadt, die Ortsgemeinde.
 - **Was seither offen ist:** wer die Brandstifter von 1970 waren. *(offen)*
 
-### 3.2 · Neelville *(Entwurf)*
+### 3.2 · Neelville
 
 **Die Akteure.**
 
@@ -353,6 +353,68 @@ Jede Ortsgemeinde hat ihren Rat und ihre Ortsbürgermeisterin oder ihren Ortsbü
 - **Wer beteiligt war:** die Ritter und Höfe von Vorland und Kessel, der Fürst.
 - **Was seither offen ist:** welcher Käse der beste ist; die Frage wird jedes Jahr auf dem Herbstmarkt neu entschieden.
 
+### 3.3 · Candlewick *(Entwurf)*
+
+**Die Akteure.**
+
+| Name | Art | Rolle im Netz |
+|---|---|---|
+| **Gethin Rowlands** (58) | Mandat und Betrieb | Ortsbürgermeister, fraktionslos; **Doppelrolle**: Schreiner an der Main Street, der die Galerien und Scheinfassaden repariert; unterbricht die Ratssitzung, solange draußen der Passbus hält |
+| **Rat der Ortsgemeinde** | Mandat | **6** gewählte Mitglieder und der Ortsbürgermeister; tagt im Obergeschoss des General Store |
+| **Grubenverein**, Vorsitzende **Ruth MacEachern** (68) | Verband | betreibt Schaubergwerk und Museum, rund 30.000 Besucher im Jahr; trägt jedes Jahr das Harmonium in den Stollen |
+| **Tegan Hynes** (39) | Betrieb und Eigentum | General Store mit Post und Café; in ihrem Haus sitzt das Rathaus; nimmt Bestellungen für Glenhaven und die Stadt an und schickt sie mit dem Passbus hinunter |
+| **Megan Sutherland** (51) | Betrieb | Hotel mit Saloon-Bar am Seeufer; im Advent Wochen vorher ausgebucht |
+| **Callum Strachan** (52) | Amt und Betrieb | Wehrführer; **Doppelrolle**: Schmied an der Main Street; sagt, in einem Dorf aus Holz sei die Wehr wichtiger als der Rat |
+| **Mairi Lowther** (38) | Amt und Betrieb | stellvertretende Wehrführerin; **Doppelrolle**: führt im Schaubergwerk die Gäste und schrieb den einzigen Einsatzplan des Tals für einen Stollen |
+| **Emrys Pugh** (63) | Betrieb | Schnitzer; Grubenlampen, Bergleute und Sterne aus Zirbe, im Advent bis in die Stadt verkauft, Stand 9 auf dem Weihnachtsmarkt der Stadt |
+| **Pastorin Rhian Prosser** (44) | Amt | liest bei der Mettenschicht im Stollen die elf Namen |
+
+**Die politischen Achsen.**
+
+**CA1 · Candlewick und die Umlage**
+- **Beteiligte:** Rat der Ortsgemeinde → Kämmerei der Stadt; im Stadtrat Die Dörfer in der Stadt (3) an der Seite der Dörfer (Kapitel 2.2, G2).
+- **Woran sie hängt:** an der Haushaltssatzung der Stadt und an der Sprechstunde einmal im Monat im Obergeschoss des General Store.
+- **Stabilität:** sehr stabil; Rowlands sagt über die Stadt: „Die vergessen uns jeden Sommer und finden uns jeden Advent wieder.“
+- **Wirkung:** ermöglicht dem kleinsten Dorf eine Stimme, die im Advent am lautesten ist.
+
+**CA2 · Der Pass**
+- **Beteiligte:** Candlewick → Stadt: Amt 66 meldet, Amt 32 sperrt, die Verkehrsbetriebe stellen den Passbus ein (Kapitel 2.2, V1).
+- **Woran sie hängt:** an der Passstraße Ost und am Passbus über Glenhaven; im Winter, wenn der Pass zu ist, bleibt mancher unten über Nacht.
+- **Stabilität:** sehr stabil.
+- **Wirkung:** ermöglicht den Weg ins Tal, solange der Pass offen ist; die Sperrung entscheidet die Lawinenkommission.
+
+**CA3 · Rat und Wehr**
+- **Beteiligte:** Gethin Rowlands ↔ Callum Strachan.
+- **Woran sie hängt:** an einem Dorf aus Holz und an einem Feuerwehrhaus aus Backstein, das seit 1893 an der Main Street steht.
+- **Stabilität:** sehr stabil; Rowlands widerspricht Strachan nur halb.
+- **Wirkung:** ermöglicht eine Wehr, die im Dorf mitredet.
+
+**Die wirtschaftlichen Achsen.**
+
+**CAW1 · Bergwerk und Mettenschicht** *(rein wirtschaftlich)*
+- **Beteiligte:** Grubenverein → Schaubergwerk und Museum; Hotel Sutherland, General Store Hynes, Bäckerei Stollen; im Advent kommt das ganze Tal zur Mettenschicht und zum Lichterzug; zehn Buden auf dem Fenwick Square.
+- **Woran sie hängt:** an der Mettenschicht am dritten Adventssonntag und an den Führungen durch den Stollen.
+- **Stabilität:** stabil.
+- **Wirkung:** ermöglicht das einzige Dorf im Tal, das im Advent mehr Gäste hat als im Sommer.
+
+**CAW2 · Handwerk vom Berg** *(Versorgung)*
+- **Beteiligte:** Schnitzerei Pugh → Weihnachtsmarkt der Stadt und Buden am Fenwick Square; Mineralienladen Bevan mit Steinen aus der alten Halde; Schmiede Strachan; Schreinerei Rowlands.
+- **Woran sie hängt:** am Advent und an den Gästen des Schaubergwerks.
+- **Stabilität:** stabil.
+- **Wirkung:** ermöglicht Ware aus Candlewick in der Stadt.
+
+**CAW3 · Glenhaven als Tor** *(Versorgung)*
+- **Beteiligte:** Glenhaven → Candlewick: Kita, Straßenbahn, Laden, Passbier, die Wehr mit dem StLF; Candlewick → Stadt: etwa ein Drittel pendelt mit Passbus und Straßenbahn.
+- **Woran sie hängt:** an der Passstraße Ost, rund 5,1 km, und an der Verwandtschaft der Familien seit 1817.
+- **Stabilität:** sehr stabil.
+- **Wirkung:** ermöglicht ein Dorf von rund 100 Menschen hoch am Miner's Lake.
+
+**Der Ursprungsanker: die Mettenschicht von 1897.**
+- **Datum:** dritter Adventssonntag 1897.
+- **Was geschehen ist:** Im tiefsten Stollen bricht Wasser aus einer Kluft; Obersteiger Murray MacCrimmon geht noch einmal hinunter, um die Letzten zu holen, und kommt nicht wieder; elf Bergleute sterben. Im Advent darauf halten die Bergleute im Stollen eine Andacht, stellen elf Grubenlampen auf und lesen die Namen.
+- **Wer beteiligt war:** die Bergleute von Candlewick, unter den Toten zwei Söhne des Cathal MacEachern und vier Spieler der Eishockeymannschaft.
+- **Was seither offen ist:** *(offen)*
+
 ---
 
-*(Weitere Kapitel folgen: 3.3 Candlewick, 4 Zwischen den Ebenen, 5 Bewusst offen gelassen.)*
+*(Weitere Kapitel folgen: 4 Zwischen den Ebenen, 5 Bewusst offen gelassen.)*

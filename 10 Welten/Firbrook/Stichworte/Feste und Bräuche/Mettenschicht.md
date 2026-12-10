@@ -45,6 +45,8 @@ Mettenschicht im Stollen: Andacht an der Stelle des Wassereinbruchs von 1897, el
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#BS-01 · Candlewick am Miner's Lake · E]]
   - [[Gebaeudefuehrer#BS-02 · Altes Bergwerk · C]]
+- [[Oeffentliches_Netz]]
+  - [[Oeffentliches_Netz#3.3 · Candlewick]]
 - [[Ortsband_Candlewick]]
   - [[Ortsband_Candlewick#1897 — Die Mettenschicht]]
   - [[Ortsband_Candlewick#Späte 1980er — Das Schaubergwerk]]

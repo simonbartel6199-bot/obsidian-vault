@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kehrmaschinenfahrerin
 
 ## Verbunden mit
-- [[Stadtwerke]] · [[Aengus Hackett]] · [[Damhnait Spencer]] · [[Tiernan Emerson]] · [[Weihnachtsmarkt der Stadt]]
+- [[Stadtwerke]] · [[Aengus Hackett]] · [[Damhnait Spencer]] · [[Tiernan Emerson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bei den Stadtwerken]]

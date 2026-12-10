@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Ayla Strachan]] · [[Ilona Hammond]] · [[Laurent Barbier]] · [[Matt B. Rötchen]] · [[Wilma Henderson]] · [[Sveinssonstraße]] · [[Weihnachtsmarkt der Stadt]]
+- [[Fischerwiek]] · [[Ayla Strachan]] · [[Ilona Hammond]] · [[Laurent Barbier]] · [[Matt B. Rötchen]] · [[Wilma Henderson]] · [[Sveinssonstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]

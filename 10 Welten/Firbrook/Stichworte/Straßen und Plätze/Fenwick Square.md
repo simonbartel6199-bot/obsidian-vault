@@ -33,6 +33,8 @@ Platz in der Mitte der Main Street
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#BS-04 · Hotel mit Saloon-Bar · C]]
   - [[Gebaeudefuehrer#BS-05 · Feuerwehrhaus · C]]
+- [[Oeffentliches_Netz]]
+  - [[Oeffentliches_Netz#3.3 · Candlewick]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Der Außenposten an der Main Street]]
 - [[Terminregister]]

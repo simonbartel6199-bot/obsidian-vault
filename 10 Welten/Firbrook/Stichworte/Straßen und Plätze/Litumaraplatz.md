@@ -18,7 +18,7 @@ einer der kleinen Plätze im Nordosten, zum Burghügel hin, nach Fürstin Lituma
 - Beschreibung: einer der kleinen Plätze im Nordosten, zum Burghügel hin, nach Fürstin Litumara, die 539 das erste Sonnenfeuer entzünden ließ; von hier sieht man das Feuer in der längsten Nacht.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Volkshochschule (Neustadt)]] · [[Fürstin Litumara]] · [[Sonnenfeuer]] · [[Weihnachtsmarkt der Stadt]]
+- [[Neustadt]] · [[Volkshochschule (Neustadt)]] · [[Fürstin Litumara]] · [[Sonnenfeuer]]
 
 ## Fundstellen
 - [[Viertelband_Altstadt]]

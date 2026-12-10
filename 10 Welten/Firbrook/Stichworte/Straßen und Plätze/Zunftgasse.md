@@ -19,7 +19,7 @@ von der Südwestecke des Platzes nach Südwesten, ca. 400 m
 - Name nach: dem Zunftaufstand von 1463, der am Markt ausgefochten wurde
 
 ## Verbunden mit
-- [[Neustadt]] · [[Weihnachtsmarkt der Stadt]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Viertelband_Altstadt]]

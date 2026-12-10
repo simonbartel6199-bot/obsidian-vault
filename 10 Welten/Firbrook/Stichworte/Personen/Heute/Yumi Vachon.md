@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - rund 25
 
 ## Verbunden mit
-- [[Weihnachtsmarkt der Stadt]]
+- 
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]

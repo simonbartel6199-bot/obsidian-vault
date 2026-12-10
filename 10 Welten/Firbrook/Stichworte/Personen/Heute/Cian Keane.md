@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Neustadt]] · [[Gerd Nehr]] · [[Käthe MacDonald]] · [[Litumaraplatz]] · [[Weihnachtsmarkt der Stadt]]
+- [[Neustadt]] · [[Gerd Nehr]] · [[Käthe MacDonald]] · [[Litumaraplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]

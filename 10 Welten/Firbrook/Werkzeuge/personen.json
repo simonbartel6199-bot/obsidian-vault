@@ -9116,11 +9116,11 @@
   "rolle": "Mandat und Betrieb",
   "text": "Ortsbürgermeister, fraktionslos; Doppelrolle: Milchbauer im Nebenerwerb mit ein paar Kühen im Stadel am Anger; leitet den Rat wie eine Versammlung in der Stube, keine Sitzung länger als eine Stunde",
   "band": "Oeffentliches_Netz",
-  "abschnitt": "3.2 · Neelville *(Entwurf)*",
+  "abschnitt": "3.2 · Neelville",
   "kopf": [
    "Öffentliches Netz Firbrook *(Entwurf)*",
    "3 · Die Ortsgemeinden",
-   "3.2 · Neelville *(Entwurf)*"
+   "3.2 · Neelville"
   ],
   "zeile": 299,
   "art": "zelle"
@@ -9131,11 +9131,11 @@
   "rolle": "Amt",
   "text": "Gemeindesekretärin; führt die Akten der Ortsgemeinde und die Sprechstunde der Stadt, weiß, welcher Hof welches Stück Wiese seit wann hat",
   "band": "Oeffentliches_Netz",
-  "abschnitt": "3.2 · Neelville *(Entwurf)*",
+  "abschnitt": "3.2 · Neelville",
   "kopf": [
    "Öffentliches Netz Firbrook *(Entwurf)*",
    "3 · Die Ortsgemeinden",
-   "3.2 · Neelville *(Entwurf)*"
+   "3.2 · Neelville"
   ],
   "zeile": 301,
   "art": "zelle"
@@ -9146,11 +9146,11 @@
   "rolle": "Eigentum und Betrieb",
   "text": "Milchkühe, Rinder, Schafe, Hühner auf der besten Weide des Tals; zwei Hofläden (Ek, Masson); im Keller des Hofs Ek reift der Almkäse des Warmen Landes",
   "band": "Oeffentliches_Netz",
-  "abschnitt": "3.2 · Neelville *(Entwurf)*",
+  "abschnitt": "3.2 · Neelville",
   "kopf": [
    "Öffentliches Netz Firbrook *(Entwurf)*",
    "3 · Die Ortsgemeinden",
-   "3.2 · Neelville *(Entwurf)*"
+   "3.2 · Neelville"
   ],
   "zeile": 302,
   "art": "zelle"
@@ -9161,11 +9161,11 @@
   "rolle": "Eigentum und Betrieb",
   "text": "Milchkühe, Rinder, Schafe, Hühner auf der besten Weide des Tals; zwei Hofläden (Ek, Masson); im Keller des Hofs Ek reift der Almkäse des Warmen Landes",
   "band": "Oeffentliches_Netz",
-  "abschnitt": "3.2 · Neelville *(Entwurf)*",
+  "abschnitt": "3.2 · Neelville",
   "kopf": [
    "Öffentliches Netz Firbrook *(Entwurf)*",
    "3 · Die Ortsgemeinden",
-   "3.2 · Neelville *(Entwurf)*"
+   "3.2 · Neelville"
   ],
   "zeile": 302,
   "art": "zelle"
@@ -9176,11 +9176,11 @@
   "rolle": "Eigentum",
   "text": "Nachfahre des Hauses Néel, größtes Haus am Anger; bezahlt das Burgfest zu einem guten Teil selbst",
   "band": "Oeffentliches_Netz",
-  "abschnitt": "3.2 · Neelville *(Entwurf)*",
+  "abschnitt": "3.2 · Neelville",
   "kopf": [
    "Öffentliches Netz Firbrook *(Entwurf)*",
    "3 · Die Ortsgemeinden",
-   "3.2 · Neelville *(Entwurf)*"
+   "3.2 · Neelville"
   ],
   "zeile": 305,
   "art": "zelle"
@@ -9191,11 +9191,11 @@
   "rolle": "Amt",
   "text": "Führerin an der Burgruine *Caisteal Nèill* im Auftrag der Ortsgemeinde; richtet mit Fitz-Néel das Burgfest aus",
   "band": "Oeffentliches_Netz",
-  "abschnitt": "3.2 · Neelville *(Entwurf)*",
+  "abschnitt": "3.2 · Neelville",
   "kopf": [
    "Öffentliches Netz Firbrook *(Entwurf)*",
    "3 · Die Ortsgemeinden",
-   "3.2 · Neelville *(Entwurf)*"
+   "3.2 · Neelville"
   ],
   "zeile": 306,
   "art": "zelle"
@@ -9206,11 +9206,11 @@
   "rolle": "Amt und Betrieb",
   "text": "Wehrführer; Doppelrolle: Zimmermann mit eigener Zimmerei, pflegt die Blockbau-Obergeschosse und liefert Holzarbeit aus dem Tal (Kapitel 2.4, W3)",
   "band": "Oeffentliches_Netz",
-  "abschnitt": "3.2 · Neelville *(Entwurf)*",
+  "abschnitt": "3.2 · Neelville",
   "kopf": [
    "Öffentliches Netz Firbrook *(Entwurf)*",
    "3 · Die Ortsgemeinden",
-   "3.2 · Neelville *(Entwurf)*"
+   "3.2 · Neelville"
   ],
   "zeile": 307,
   "art": "zelle"
@@ -9221,13 +9221,133 @@
   "rolle": "Betrieb",
   "text": "Café und Restaurant am Anger mit Gastgarten; kauft den Käse bei den Eks",
   "band": "Oeffentliches_Netz",
-  "abschnitt": "3.2 · Neelville *(Entwurf)*",
+  "abschnitt": "3.2 · Neelville",
   "kopf": [
    "Öffentliches Netz Firbrook *(Entwurf)*",
    "3 · Die Ortsgemeinden",
-   "3.2 · Neelville *(Entwurf)*"
+   "3.2 · Neelville"
   ],
   "zeile": 308,
+  "art": "zelle"
+ },
+ {
+  "name": "Gethin Rowlands",
+  "alter": 58,
+  "rolle": "Mandat und Betrieb",
+  "text": "Ortsbürgermeister, fraktionslos; Doppelrolle: Schreiner an der Main Street, der die Galerien und Scheinfassaden repariert; unterbricht die Ratssitzung, solange draußen der Passbus hält",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "3.3 · Candlewick *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "3 · Die Ortsgemeinden",
+   "3.3 · Candlewick *(Entwurf)*"
+  ],
+  "zeile": 362,
+  "art": "zelle"
+ },
+ {
+  "name": "Ruth MacEachern",
+  "alter": 68,
+  "rolle": "Vorsitzende",
+  "text": "",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "3.3 · Candlewick *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "3 · Die Ortsgemeinden",
+   "3.3 · Candlewick *(Entwurf)*"
+  ],
+  "zeile": 364,
+  "art": "zelle"
+ },
+ {
+  "name": "Tegan Hynes",
+  "alter": 39,
+  "rolle": "Betrieb und Eigentum",
+  "text": "General Store mit Post und Café; in ihrem Haus sitzt das Rathaus; nimmt Bestellungen für Glenhaven und die Stadt an und schickt sie mit dem Passbus hinunter",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "3.3 · Candlewick *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "3 · Die Ortsgemeinden",
+   "3.3 · Candlewick *(Entwurf)*"
+  ],
+  "zeile": 365,
+  "art": "zelle"
+ },
+ {
+  "name": "Megan Sutherland",
+  "alter": 51,
+  "rolle": "Betrieb",
+  "text": "Hotel mit Saloon-Bar am Seeufer; im Advent Wochen vorher ausgebucht",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "3.3 · Candlewick *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "3 · Die Ortsgemeinden",
+   "3.3 · Candlewick *(Entwurf)*"
+  ],
+  "zeile": 366,
+  "art": "zelle"
+ },
+ {
+  "name": "Callum Strachan",
+  "alter": 52,
+  "rolle": "Amt und Betrieb",
+  "text": "Wehrführer; Doppelrolle: Schmied an der Main Street; sagt, in einem Dorf aus Holz sei die Wehr wichtiger als der Rat",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "3.3 · Candlewick *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "3 · Die Ortsgemeinden",
+   "3.3 · Candlewick *(Entwurf)*"
+  ],
+  "zeile": 367,
+  "art": "zelle"
+ },
+ {
+  "name": "Mairi Lowther",
+  "alter": 38,
+  "rolle": "Amt und Betrieb",
+  "text": "stellvertretende Wehrführerin; Doppelrolle: führt im Schaubergwerk die Gäste und schrieb den einzigen Einsatzplan des Tals für einen Stollen",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "3.3 · Candlewick *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "3 · Die Ortsgemeinden",
+   "3.3 · Candlewick *(Entwurf)*"
+  ],
+  "zeile": 368,
+  "art": "zelle"
+ },
+ {
+  "name": "Emrys Pugh",
+  "alter": 63,
+  "rolle": "Betrieb",
+  "text": "Schnitzer; Grubenlampen, Bergleute und Sterne aus Zirbe, im Advent bis in die Stadt verkauft, Stand 9 auf dem Weihnachtsmarkt der Stadt",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "3.3 · Candlewick *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "3 · Die Ortsgemeinden",
+   "3.3 · Candlewick *(Entwurf)*"
+  ],
+  "zeile": 369,
+  "art": "zelle"
+ },
+ {
+  "name": "Rhian Prosser",
+  "alter": 44,
+  "rolle": "Pastorin",
+  "text": "",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "3.3 · Candlewick *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "3 · Die Ortsgemeinden",
+   "3.3 · Candlewick *(Entwurf)*"
+  ],
+  "zeile": 370,
   "art": "zelle"
  },
  {
