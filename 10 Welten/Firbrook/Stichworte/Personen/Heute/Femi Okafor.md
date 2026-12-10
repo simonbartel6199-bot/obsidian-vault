@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00404
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00404"]
@@ -20,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - mittelgroß, jungenhaftes Gesicht, kurze Locken; Neffe von Rhys Okafor, kommt, wann er darf
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Rhys Okafor]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#4 · Hauptwache · Loser Kern]]

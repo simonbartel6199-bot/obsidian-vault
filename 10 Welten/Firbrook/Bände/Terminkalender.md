@@ -306,7 +306,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Nach dem Finale der Playoffs — NFL-Draft** · *(Ort offen)* · National Football League · *lose*
 
-**Juni bis September, je Lauf nach dem Rennkalender — Rennen: lokale Formelserie, IMSA, WEC, GTWC, IGTC, Tourenwagen, Cuprennen, historische Rennen; dazwischen Trackdays** · Rennstrecke · Serien, Automobilclub Salzpass und Glenhaven Ring GmbH; Betreiber und Clubs · *lose* (Band Rennkalender) · für alle mit Karte *(Entwurf)*
+**Juni bis September, je Lauf nach dem Rennkalender — Rennen: lokale Formelserie, IMSA, WEC, GTWC, IGTC, Tourenwagen, Cuprennen, historische Rennen; dazwischen Trackdays** · Rennstrecke · Serien, Automobilclub Salzpass und Glenhaven Ring GmbH; Betreiber und Clubs · *lose* (Band Rennkalender) · für alle mit Karte
 
 **1. Sonntag im Juni — Kräutermarkt** · Vorplatz und Kräutergarten des Klosters · Abtei St. Johannes · *formelbasiert* · für alle
 

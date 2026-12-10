@@ -1,4 +1,4 @@
-# Rennkalender *(Entwurf)*
+# Rennkalender
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -30,7 +30,7 @@
 |---|---|---|---|
 | Formelserie | Formelwagen auf Basis der Formel 4 | eine Klasse; dazu Wertung der Neulinge in ihrer ersten Saison | zwei Rennen je **13 Runden** (75,4 km) |
 | Tourenwagen | Tourenwagen nach den Regeln der TCR | eine Klasse | zwei Rennen je **12 Runden** (69,6 km) |
-| Cuprennen | mehrere Klassen in einem Rennen | GT3 privater Teams; Porsche 911 GT3 Cup; Porsche Cayman Clubsport; BMW M2 Cup; BMW M240i Racing | zwei Rennen je **14 Runden** (81,2 km) für die Führenden; wer überrundet ist, wird nach Runden gewertet |
+| Cuprennen | mehrere Klassen in einem Rennen | GT3 privater Teams; Porsche 911 GT3 Cup; Porsche 718 Cayman GT4 RS Clubsport; BMW M2 Cup; BMW M240i Racing | zwei Rennen je **14 Runden** (81,2 km) für die Führenden; wer überrundet ist, wird nach Runden gewertet |
 | Historisches Rennen | Rennwagen nach Baujahr | Vorkriegswagen bis 1939; Sportwagen und GT 1947–1965; Tourenwagen und GT 1966–1990 | je Klasse ein Rennen: Vorkriegswagen **6 Runden** (34,8 km), die beiden anderen je **10 Runden** (58 km) |
 | IMSA | Sportwagen | GTP, LMP2, GTD Pro, GTD | **6 Stunden** |
 | WEC | Sportwagen | Hypercar, LMGT3 | **8 Stunden** |

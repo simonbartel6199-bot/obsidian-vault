@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00770
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00770"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hausbrauerei hinter der Lodge von Iain Doucet; braut das Passbier
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Gilles Arsenault]]
+- [[Glenhaven]] · [[Gilles Arsenault]] · [[Iain Doucet]] · [[Blandovikastraße]] · [[Weihnachtsmarkt der Stadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]

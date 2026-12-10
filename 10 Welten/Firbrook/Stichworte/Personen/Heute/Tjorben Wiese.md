@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00910
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00910"]
@@ -20,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sohn von Freya Wiese; darf bei der Übung der Wehr den Schlauch halten und hilft auf dem Hof der Großeltern beim Melken
 
 ## Verbunden mit
-- [[Neelville]] · [[Marthe Lefebvre]]
+- [[Neelville]] · [[Marthe Lefebvre]] · [[Freya Wiese]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Gassen]]

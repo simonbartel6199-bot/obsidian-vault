@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00077
 welt: "[[Firbrook]]"
 aliases: ["Dewi", "FB-P-00077"]
@@ -25,7 +26,7 @@ Im Frühjahr 1848 sitzt auf der Burg Fürst Dewi aus dem Haus des Eporedorix.
 - Im April lässt Fürst Dewi seine Burgwache schießen; sieben Menschen sterben vor dem Tor.
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Seren Ó Riain]] · [[Fürst Rhydian]] · [[Fürst Gethin]] · [[Eporedorix]] · [[Fürstin Elen]] · [[Gordon MacQuarrie]]
+- [[Polizeiinspektion]] · [[Seren Ó Riain]] · [[Fürst Rhydian]] · [[Fürst Gethin]] · [[Eporedorix]] · [[Fürstin Elen]] · [[Gordon MacQuarrie]] · [[Unterstadt]] · [[Vorland]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#Grundriss mit Koordinaten]]

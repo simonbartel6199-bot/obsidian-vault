@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["DK-04"]
 liegt_in: "[[Glenhaven]]"
@@ -29,7 +30,7 @@ Baujahr 1902 · Beaux-Arts der amerikanischen Feuerwachen um 1900, heller Kalkst
 - Zierrat: zwischen den Toren eine Nische mit Wappenschild aus Marmor, Laternen aus Bronze an den Torpfeilern, Fahnenmast auf der Brüstung.
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Freiwillige Feuerwehr Glenhaven]] · [[Muiris Ó Súilleabháin]]
+- [[Glenhaven]] · [[Freiwillige Feuerwehr Glenhaven]] · [[Muiris Ó Súilleabháin]] · [[Esunertosplatz]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

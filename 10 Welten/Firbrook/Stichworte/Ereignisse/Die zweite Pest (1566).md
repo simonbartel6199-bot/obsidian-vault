@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "1566"
@@ -21,7 +22,7 @@ Die Pest kehrt zurück; fast jeder fünfte im Tal stirbt
 - Ohne Mairi wären es mehr gewesen, sagt man in der Stadt.
 
 ## Verbunden mit
-- Epoche: [[Die frühe Neuzeit (Epoche)]]
+- Epoche: [[Die frühe Neuzeit (Epoche)]] · [[Lichter an den Pestgräbern]]
 - Personen: [[Mairi]] · [[Nuala]]
 
 ## Fundstellen

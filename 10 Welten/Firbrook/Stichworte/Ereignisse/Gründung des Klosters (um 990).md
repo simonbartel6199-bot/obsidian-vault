@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "um 990"
@@ -22,7 +23,7 @@ Gründung des Klosters am Hang bei der Quelle
 - Die Kesselleute halten lange am Alten fest, die Fürsten zögern.
 
 ## Verbunden mit
-- Epoche: [[Zoll, Blut und Nordmänner (Epoche)]]
+- Epoche: [[Zoll, Blut und Nordmänner (Epoche)]] · [[Pilgrims Pass]]
 - Personen: [[Fionnán]] · [[Gunnhild]] · [[Ulf Breitschulter]]
 
 ## Fundstellen
