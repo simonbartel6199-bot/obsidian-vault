@@ -30,7 +30,7 @@ Ende Juli ist das Musikfestival, im Advent der Weihnachtsmarkt im Fahrerlager.
   - [[Organisationsband_Rennstrecke#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Rennstrecke#2 · Geschichte]]
 - [[Rennkalender]]
-  - [[Rennkalender#Kapitel 1 · Rahmen]]
+  - [[Rennkalender#1.1 · Allgemeines]]
   - [[Rennkalender#Kapitel 2 · Sommer 2027]]
   - [[Rennkalender#Kapitel 3 · Sommer 2028]]
 - [[Terminkalender]]

@@ -52,7 +52,7 @@ Woran sie hängt: am Almauftrieb und am Almabtrieb am zweiten Samstag im Septemb
   - [[Ortsband_Neelville#Die Höfe]]
   - [[Ortsband_Neelville#8 · Beziehungen]]
 - [[Rennkalender]]
-  - [[Rennkalender#Kapitel 1 · Rahmen]]
+  - [[Rennkalender#1.1 · Allgemeines]]
   - [[Rennkalender#Kapitel 2 · Sommer 2027]]
   - [[Rennkalender#Kapitel 3 · Sommer 2028]]
 - [[Stadtbuch]]
