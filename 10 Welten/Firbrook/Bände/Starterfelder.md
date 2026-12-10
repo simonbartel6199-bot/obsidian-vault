@@ -31,7 +31,7 @@
 | Tourenwagen | **18** |
 | Cuprennen | **40** |
 | Historisches Rennen | **40** |
-| IMSA | *(offen)* |
+| IMSA | **57** *(Entwurf)* |
 | WEC | *(offen)* |
 | GTWC | *(offen)* |
 | IGTC | *(offen)* |
@@ -177,3 +177,67 @@ Klassiker des Motorsports, Baujahr in Klammern; je Klasse ein Rennen.
 | 72 | Ford Escort RS1600 (1972) | Tourenwagen 1966–1990 | Altenhafen Classic, Altenhafen | Hildulf Gravel (64) |
 | 77 | BMW M1 Procar (1979) | GT 1966–1981 | Hohenstein Historic, Hohenstein | Icarus Holmqvist (54) |
 | 88 | BMW M3 E30 (1988) | Tourenwagen 1966–1990 | Altenhafen Classic, Altenhafen | Treva Martins (35) |
+
+## Kapitel 6 · IMSA *(Entwurf)*
+
+Lauf über 6 Stunden, **57** Wagen in vier Klassen: GTP **12**, LMP2 **10**, GTD Pro **15**, GTD **20**.
+
+| Nr. | Fahrzeug | Klasse | Team | Fahrer |
+|---|---|---|---|---|
+| 5 | Porsche 963 | GTP | JDC-Miller MotorSports | Sébastien Bourdais, Pietro Fittipaldi, Enzo Trulli |
+| 6 | Porsche 963 | GTP | Porsche Penske Motorsport | Kévin Estre, Laurin Heinrich, Dane Cameron |
+| 7 | Porsche 963 | GTP | Porsche Penske Motorsport | Julien Andlauer, Felipe Nasr |
+| 10 | Cadillac V-Series.R | GTP | Cadillac Wayne Taylor Racing | Filipe Albuquerque, Will Stevens, Ricky Taylor |
+| 23 | Aston Martin Valkyrie | GTP | Aston Martin THOR Team | Roman De Angelis, Ross Gunn, Alex Riberas |
+| 24 | BMW M Hybrid V8 | GTP | BMW M Team WRT | Dan Harper, Kevin Magnussen, Raffaele Marciello, Dries Vanthoor |
+| 25 | BMW M Hybrid V8 | GTP | BMW M Team WRT | Robin Frijns, René Rast, Sheldon van der Linde, Marco Wittmann |
+| 31 | Cadillac V-Series.R | GTP | Cadillac Whelen | Jack Aitken, Earl Bamber, Frederik Vesti |
+| 40 | Cadillac V-Series.R | GTP | Cadillac Wayne Taylor Racing | Louis Delétraz, Norman Nato, Jordan Taylor |
+| 66 | Ford GT41 | GTP | Ford Racing | Tom Blomqvist, Matt Campbell, Logan Sargeant |
+| 67 | Ford GT41 | GTP | Ford Racing | Sebastian Priaulx, Mike Rockenfeller, Nick Yelloly |
+| 95 | McLaren MCL-HY | GTP | McLaren United AS | Leonardo Fornaroli, Alex Lynn, Laurens Vanthoor |
+| 04 | Oreca 07 | LMP2 | CrowdStrike Racing by APR | Malthe Jakobsen, George Kurtz, Alex Quinn, Toby Sowery |
+| 2 | Oreca 07 | LMP2 | United Autosports USA | Phil Fayer, Ben Hanley, Mikkel Jensen, Hunter McElrea |
+| 8 | Oreca 07 | LMP2 | Tower Motorsports | John Farano, Renger van der Zande, Griffin Peebles |
+| 11 | Oreca 07 | LMP2 | Shopify Rebellion by TDS | Mathias Beche, Tobias Lütke, Esteban Masson, Sami Meguetounif |
+| 22 | Oreca 07 | LMP2 | United Autosports USA | Ian Aguilera, Nick Boulle, Paul di Resta, Doriane Pin |
+| 29 | Oreca 07 | LMP2 | Shopify Rebellion by TDS | Steven Thomas, Scott Huffaker, David Heinemeier Hansson |
+| 43 | Oreca 07 | LMP2 | Inter Europol Competition | Jeremy Clarke, Tom Dillmann, António Félix da Costa, Bijoy Garg |
+| 52 | Oreca 07 | LMP2 | Bryan Herta Autosport with PR1/Mathiasen | Misha Goikhberg, Callum Ilott, Theodor Jensen, Victor Martins |
+| 73 | Oreca 07 | LMP2 | Unconventional Racing | Ferdinand Habsburg, Rik Koen, Conrad Laursen, Naveen Rao |
+| 99 | Oreca 07 | LMP2 | AO Racing | Sebastián Álvarez, P. J. Hyett, Connor Zilisch |
+| 03 | Mercedes-AMG GT3 Evo | GTD Pro | Verstappen Racing | Jules Gounon, Daniel Juncadella, Max Verstappen |
+| 033 | Ferrari 296 GT3 Evo | GTD Pro | Triarsi Competizione | James Calado, Alessandro Pier Guidi, Davide Rigon, Daniel Serra |
+| 3 | Chevrolet Corvette Z06 GT3.R Evo | GTD Pro | Corvette Racing by Pratt Miller Motorsports | Antonio García, Alexander Sims, Charlie Eastwood |
+| 4 | Chevrolet Corvette Z06 GT3.R Evo | GTD Pro | Corvette Racing by Pratt Miller Motorsports | Nicky Catsburg, Tommy Milner, Nico Varrone |
+| 14 | Toyota GR GT3 | GTD Pro | Gazoo Racing with Vasser Sullivan | Ben Barnicoat, Jack Hawksworth, Kyle Kirkwood |
+| 21 | Ferrari 296 GT3 Evo | GTD Pro | AF Corse USA | Simon Mann, Tommaso Mosca, Alessio Rovera, Alec Udell |
+| 46 | BMW M4 GT3 Evo | GTD Pro | Hanley Motorsports | Connor De Phillippi, Max Hesse, Neil Verhagen |
+| 63 | Lamborghini Temerario GT3 | GTD Pro | TR3 Racing | Andrea Caldarelli, Hampus Ericsson, Marcus Ericsson, Daniel Morad |
+| 64 | Ford Mustang GT3 Evo | GTD Pro | Ford Racing | Ben Barker, Dennis Olsen, Joey Hand |
+| 65 | Ford Mustang GT3 Evo | GTD Pro | Ford Racing | Christopher Mies, Frédéric Vervisch, Harry Tincknell |
+| 68 | Aston Martin Vantage AMR GT3 Evo | GTD Pro | Car Blanche | Valentin Hasse-Clot, Marco Sørensen |
+| 69 | Mercedes-AMG GT3 Evo | GTD Pro | GetSpeed Performance | Anthony Bartone, Maximilian Götz, Maxime Martin, Fabian Schiller |
+| 75 | Mercedes-AMG GT3 Evo | GTD Pro | 75 Express | Matteo Cairoli, Maro Engel, Mikaël Grenier, Kenny Habul |
+| 77 | Porsche 911 GT3 R (992.2) | GTD Pro | AO Racing | Ricardo Feller, Harry King, Alessio Picariello, Morris Schuring |
+| 911 | Porsche 911 GT3 R (992.2) | GTD Pro | Manthey Racing | Riccardo Pera, Thomas Preining, Nick Tandy |
+| 12 | Toyota GR GT3 | GTD | Vasser Sullivan Racing | Marvin Kirchhöfer, Jesse Krohn, Frankie Montecalvo, Benjamin Pedersen |
+| 13 | Chevrolet Corvette Z06 GT3.R Evo | GTD | 13 Autosport | Matt Bell, Orey Fidani, Mathieu Jaminet, Lars Kern |
+| 16 | Ford Mustang GT3 Evo | GTD | Myers Riley Motorsports | Jarett Andretti, Riley Dickinson, Felipe Fraga |
+| 17 | Porsche 911 GT3 R (992.2) | GTD | Kellymoss | Colin Braun, Michael Clark, Kyle Marcelli |
+| 27 | Aston Martin Vantage AMR GT3 Evo | GTD | Heart of Racing Team | Mattia Drudi, Tom Gamble, Kobe Pauwels, Zacharie Robichon |
+| 28 | Porsche 911 GT3 R (992.2) | GTD | RS1 | Michael Christensen, Alex Denning, Salih Yoluç |
+| 34 | Ferrari 296 GT3 Evo | GTD | Conquest Racing | Giacomo Altoè, Albert Costa, Manny Franco, Lorenzo Patrese |
+| 42 | BMW M4 GT3 Evo | GTD | Hanley Motorsports | Mason Filippi, Scott McLaughlin, Parker Thompson, Robert Wickens |
+| 44 | Aston Martin Vantage AMR GT3 Evo | GTD | Magnus Racing | Mario Farnbacher, John Potter, Spencer Pumpelly |
+| 45 | Lamborghini Temerario GT3 | GTD | Wayne Taylor Racing | Graham Doyle, Danny Formal, Trent Hindman, Sandy Mitchell |
+| 48 | Mercedes-AMG GT3 Evo | GTD | Winward Racing | Daan Arrow, Marvin Dienst, Luca Stolz, Bryce Ward |
+| 50 | Ferrari 296 GT3 Evo | GTD | AF Corse USA | Arthur Leclerc, Nicklas Nielsen, Matías Pérez Companc, Lilou Wadoux |
+| 57 | Mercedes-AMG GT3 Evo | GTD | Winward Racing | Lucas Auer, Indy Dontje, Philip Ellis, Russell Ward |
+| 59 | McLaren 720S GT3 Evo | GTD | RLL Team McLaren | Max Esterson; weitere *(offen)* |
+| 70 | Chevrolet Corvette Z06 GT3.R Evo | GTD | Inception Racing | Ben Green, Brendan Iribe, Ollie Millroy, Frederik Schandorff |
+| 72 | Porsche 911 GT3 R (992.2) | GTD | Wright Motorsports | Klaus Bachler, Dave Musial Jr., Flynt Schuring, Ryan Yardley |
+| 80 | Mercedes-AMG GT3 Evo | GTD | Lone Star Racing | Ralf Aron, Rafael Durán, Lin Hodenius, James Roe |
+| 96 | BMW M4 GT3 Evo | GTD | Turner Motorsport | Robby Foley, Jake Walker, Jens Klingmann |
+| 120 | Porsche 911 GT3 R (992.2) | GTD | Wright Motorsports | Adam Adelson, Dorian Boccolacci, Bastian Buus, Tom Sargent |
+| 912 | Porsche 911 GT3 R (992.2) | GTD | Manthey Pure Rxcing | Alex Malykhin, Sven Müller, Mikkel O. Pedersen, Joel Sturm |

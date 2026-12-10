@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01391
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01391"]
@@ -24,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - melkt vor jeder Ratssitzung und kommt mit dem Traktor, wenn es schneit
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Klosterbrunn]] · [[Kirchacker]]
+- 
 
 ## Fundstellen
 - [[Oeffentliches_Netz#2.1 · Die Akteure]]

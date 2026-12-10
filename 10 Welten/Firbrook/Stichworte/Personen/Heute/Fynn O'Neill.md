@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01210
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01210"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Maurer aus Glenhaven; seit der Mure 2013 geht er bei jedem Einsatz im Kessel als Erster mit
 
 ## Verbunden mit
-- [[Bergwacht]] · [[Glenhaven]]
+- [[Bergwacht]]
 
 ## Fundstellen
 - [[Organisationsband_Bergwacht#Benannte Personen]]

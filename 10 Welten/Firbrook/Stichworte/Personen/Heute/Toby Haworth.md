@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00913
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00913"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Arbeitet oft mit Kai Mauer und hat dessen Firmenschild in Stein gehauen
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Felicity Bentley]] · [[Georgina Denton]] · [[Neil Radcliffe]] · [[Reuben Barker]] · [[Ategnatastraße]] · [[Cuthbert Haworth]] · [[Kai Mauer]]
+- [[Klosterbrunn]] · [[Felicity Bentley]] · [[Georgina Denton]] · [[Neil Radcliffe]] · [[Reuben Barker]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

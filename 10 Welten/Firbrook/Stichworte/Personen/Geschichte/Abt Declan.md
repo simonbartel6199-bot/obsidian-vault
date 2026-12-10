@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00004
 welt: "[[Firbrook]]"
 aliases: ["Declan", "FB-P-00004"]

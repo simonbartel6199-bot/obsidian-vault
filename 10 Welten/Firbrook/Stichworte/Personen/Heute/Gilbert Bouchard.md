@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00456
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00456"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Misst bei jedem Hochwasser selbst nach und schreibt den Stand mit Kreide darunter; bisher lag er immer darunter, und er ist ein bisschen enttäuscht
 
 ## Verbunden mit
-- [[Neustadt]] · [[Cerys Owen]] · [[Till Sutcliffe]] · [[Speicherufer]]
+- [[Neustadt]] · [[Cerys Owen]] · [[Till Sutcliffe]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]

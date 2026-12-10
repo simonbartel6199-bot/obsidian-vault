@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01346
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01346"]
@@ -26,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 
 ## Verbunden mit
-- [[Boudreau-Hof]] · [[Johanne Boudreau]] · [[Ategnatastraße]]
+- 
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]

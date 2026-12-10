@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00140
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00140"]
@@ -22,11 +21,12 @@ Richter Mathieu, aus einer normannischen Familie des Vorlands, findet ihn in den
 - 1591–1597 · Die Hexenprozesse. Richter Mathieu lässt Frauen aus dem Kessel und dem Vorland anklagen, foltern und verbrennen; elf sterben vor der Mauer.
 - Mea Mathieu (17), Schülerin am MacCorquodale-Gymnasium, Fahrerin der Formelserie
 - Mea Mathieu (17)
+- Matt Bell, Orey Fidani, Mathieu Jaminet, Lars Kern
 - Mea Mathieu (17), Jaro Proulx (16)
 - Mea Mathieu (17), Fahrerin, Startnummer 7 — Schülerin am MacCorquodale-Gymnasium, aus der Kartjugend des Clubs; spielt Cello in der Musikschule und sagt, die Bremspunkte am Ring höre sie wie Takte.
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Vorland]] · [[Unterstadt]] · [[Mea Mathieu]] · [[Jaro Proulx]]
+- [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Die Hexenprozesse (1591–1597)]]
@@ -34,4 +34,5 @@ Richter Mathieu, aus einer normannischen Familie des Vorlands, findet ihn in den
 - [[Organisationsband_Polizei#1290 bis 1848 · Die Wache des Rats]]
 - [[Ortsband_Glenhaven#7 · Menschen]]
 - [[Starterfelder#Kapitel 2 · Formelserie]]
+- [[Starterfelder#Kapitel 6 · IMSA]]
 - [[Vereinsbuch_Motorsport#2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven]]

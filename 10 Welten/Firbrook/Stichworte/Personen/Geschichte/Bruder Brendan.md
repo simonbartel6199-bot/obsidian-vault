@@ -1,12 +1,11 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00036
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00036"]
 zeit: "1478–1478 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Bergwacht]]"]
-quelle: ["Geschichtsbuch", "Organisationsband_Bergwacht"]
+quelle: ["Geschichtsbuch", "Organisationsband_Bergwacht", "Starterfelder"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Bruder Brendan
@@ -22,6 +21,7 @@ Bruder Brendan gräbt die ganze Nacht und holt elf Menschen lebend heraus.
 - 1478 · Bruder Brendan. Eine Lawine verschüttet das Hospiz.
 - Bruder Brendan gräbt die ganze Nacht und holt elf Menschen lebend heraus, als Erste die Säumerin Ríona, die danach an seiner Seite weitergräbt.
 - „Wer gräbt, hat einen, der nach oben schaut.“ Die Regel aus der Nacht von Bruder Brendan 1478 steht über dem Tor der Fahrzeughalle.
+- Ben Green, Brendan Iribe, Ollie Millroy, Frederik Schandorff
 
 ## Verbunden mit
 - [[Bergwacht]] · [[Säumerin Ríona]]
@@ -30,3 +30,4 @@ Bruder Brendan gräbt die ganze Nacht und holt elf Menschen lebend heraus.
 - [[Geschichtsbuch#Die Lawine am Hospiz (1478)]]
 - [[Organisationsband_Bergwacht#Um 1170 bis 1811 · Das Hospiz]]
 - [[Organisationsband_Bergwacht#Die Regel]]
+- [[Starterfelder#Kapitel 6 · IMSA]]

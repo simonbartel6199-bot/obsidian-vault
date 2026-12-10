@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01463
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01463"]
@@ -24,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kirchacker Motorsport, Firbrook
 
 ## Verbunden mit
-- [[Kirchacker]]
+- 
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Motorsport]]

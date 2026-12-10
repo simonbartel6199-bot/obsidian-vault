@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01153
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01153"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fährt im Sommer mit dem Rad über beide Pässe und im Winter mit dem Q5 dieselben Kehren hinauf
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Thorne Johnstone]] · [[Hauptplatz]]
+- [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Wach- und Streifendienst]]

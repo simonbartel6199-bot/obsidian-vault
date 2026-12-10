@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00213
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00213"]
@@ -26,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stadt
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Finola MacLean]] · [[Wohngebiet am Rand (Gartenfeld)]] · [[Asaf McMillan]]
+- [[Gartenfeld]] · [[Finola MacLean]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

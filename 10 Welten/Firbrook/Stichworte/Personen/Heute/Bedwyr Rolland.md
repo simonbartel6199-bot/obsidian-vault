@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01241
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01241"]
@@ -25,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Geht in zwei Jahren in Rente
 
 ## Verbunden mit
-- [[Firbrooker Verkehrsbetriebe]] · [[Colm Ó Maolagáin]]
+- [[Firbrooker Verkehrsbetriebe]]
 
 ## Fundstellen
 - [[Organisationsband_Bergbahnen#6 · Personal]]

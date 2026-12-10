@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00166
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00166"]
@@ -22,7 +21,7 @@ Sieben Menschen sterben vor dem Tor: der Schmied Roderick Lamont, die Weberin Br
 - dem Gerber René Gaillard (einer der Sieben von 1848)
 
 ## Verbunden mit
-- [[Roderick Lamont]] · [[Martha Dunne]] · [[Isla]] · [[Gregor Urquhart]] · [[Colin Sweeney]] · [[Bridget Maxwell]] · [[Agnes McQueen]] · [[Burgweg]]
+- [[Roderick Lamont]] · [[Martha Dunne]] · [[Isla]] · [[Gregor Urquhart]] · [[Colin Sweeney]] · [[Bridget Maxwell]] · [[Agnes McQueen]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Der Bürgeraufstand (1848)]]

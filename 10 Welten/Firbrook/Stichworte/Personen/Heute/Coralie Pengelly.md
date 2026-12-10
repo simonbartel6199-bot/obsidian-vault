@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01451
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01451"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Team Firwater, Firbrook
 
 ## Verbunden mit
-- [[Firwater]]
+- 
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Motorsport]]

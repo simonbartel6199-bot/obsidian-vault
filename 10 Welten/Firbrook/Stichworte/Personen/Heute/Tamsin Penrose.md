@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00883
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00883"]
@@ -24,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - um halb sieben Pass- und Straßenlage; die Blitzer, von denen es im Tal genau zwei gibt und die von den Hörern täglich gemeldet werden; Geburtstagsgrüße, vorgelesen mit Alter, ob es den Leuten passt oder nicht; „Das verbotene Wort“: Wer anruft, wenn einer der beiden „Schnee“ sagt, gewinnt, und im Winter fällt das Wort meist vor sechs
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Firwater]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]

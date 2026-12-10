@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00131
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00131"]
@@ -27,7 +26,7 @@ Der Verrat: Litaviccos verrät dem Raben den Zug des Fürsten zur Alm; Hinterhal
 - In der Wintersonnenwende 858 empfängt Fürst Litaviccos den Raben beim Sonnenfeuer, und für Ketil wird Wergeld gezahlt: ein Preis für ein Leben statt einer Rache.
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Ketil]] · [[Fürst Dumnorix]] · [[Sonnenfeuer]]
+- [[Polizeiinspektion]] · [[Ketil]] · [[Fürst Dumnorix]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]

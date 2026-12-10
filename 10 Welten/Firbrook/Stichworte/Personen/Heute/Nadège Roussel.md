@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00724
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00724"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Führerin an der Burgruine *Caisteal Nèill* im Auftrag der Ortsgemeinde; richtet mit Fitz-Néel das Burgfest aus
 
 ## Verbunden mit
-- [[Neelville]] · [[Amaury Fitz-Néel]] · [[Arvid Holm]] · [[Caisteal Nèill (Neelville)]] · [[Néel]] · [[Burgfest in Caisteal Nèill]]
+- [[Neelville]] · [[Amaury Fitz-Néel]] · [[Arvid Holm]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Anger]]

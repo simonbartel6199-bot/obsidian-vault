@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01169
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01169"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spielt Eishockey in einem Hobbyteam und fährt vor jedem Spiel des Firbrook HK mit dem Fahrrad zur Arena
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Firbrook HK]]
+- [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Verwaltung]]

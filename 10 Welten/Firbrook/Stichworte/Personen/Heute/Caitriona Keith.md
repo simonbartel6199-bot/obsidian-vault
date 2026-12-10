@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01205
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01205"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stadt; zugleich Hundestaffel der Bergwacht
 
 ## Verbunden mit
-- [[Bergwacht]] · [[Isla]]
+- [[Bergwacht]]
 
 ## Fundstellen
 - [[Organisationsband_Bergwacht#Benannte Personen]]

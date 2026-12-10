@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01442
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01442"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Privatfahrer, Firbrook
 
 ## Verbunden mit
-- [[Rennen auf der Rennstrecke]]
+- 
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Motorsport]]

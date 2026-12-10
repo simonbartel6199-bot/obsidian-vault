@@ -1,6 +1,5 @@
 ---
 typ: ereignis
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Die Totenmatten (1253)"]
 zeit: "1253"
@@ -23,7 +22,7 @@ Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten a
 - Der Kessel steht hinter ihm, die Unterstadt auch, und die Ategnatoi öffnen ihre Kassen.
 
 ## Verbunden mit
-- Epoche: [[Die Ritterfehden (Epoche)]] · [[Vorland]] · [[Unterstadt]]
+- Epoche: [[Die Ritterfehden (Epoche)]]
 - Personen: [[Eporedorix]] · [[Fouque]] · [[Herluin]] · [[Néel]] · [[Osbern]] · [[Tancrède]]
 
 ## Fundstellen

@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Lärchenalm"]
 liegt_in: ["[[Gebirge]]"]

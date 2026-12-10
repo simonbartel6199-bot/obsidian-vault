@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Untertor", "Nordtor"]
 liegt_in: "[[Neustadt]]"
@@ -21,7 +20,7 @@ das Nordtor der Stadtmauer, Tor zur Unterstadt
 - Gobannitios hat ein Tor zur Unterstadt durchgesetzt, das Untertor.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Unterstadt]] · [[Spital der Nuala (Neustadt)]] · [[Gobannitios]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]
