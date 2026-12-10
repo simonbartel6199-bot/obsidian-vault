@@ -72,6 +72,8 @@ Am dritten Adventssonntag bricht im tiefsten Stollen Wasser aus einer Kluft. Obe
 
 **Was das bedeutet:** Daraus werden die Mettenschicht und der Lichterzug zum Mundloch, bis heute die wichtigste Nacht des Jahres in Candlewick. Die elf Namen hängen neben dem Altar der Kirche.
 
+**Das Silber hinter der Kluft** *(Entwurf)*. Im Dorf erzählt man, dass Murray MacCrimmon in jener Nacht hinter der Kluft eine breite Silberader sah und dass der Berg sie für die elf behält, solange ihre Namen gelesen werden; bei der Mettenschicht zeigt sich manchmal ein heller Schein auf dem Wasser im tiefsten Stollen (Geschichtsbuch, Die Mettenschicht).
+
 ### 1912 — Das Ende des Silbers
 
 Die Ader wird dünner, je tiefer man gräbt; das Bergwerk schließt. Die meisten ziehen weg, ins Tal oder wieder in die Ferne. Es bleiben ein paar Dutzend, die nirgends sonst hingehören.
