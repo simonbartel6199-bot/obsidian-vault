@@ -62,7 +62,7 @@ Ulf Breitschulter, einst einer von Hrafns Männern, siedelt mit dreißig Leuten 
 
 Der Fürst gibt dem Ritter Néel ein Lehen im Vorland; Néel baut dort einen festen Hof, der um 1180 in den Ritterfehden zur Burg wird. Das Dorf heißt seitdem nach ihm.
 
-**Was das bedeutet:** Der Name des Dorfs ist normannisch, die Leute darin sind es nur zum Teil. Das Haus des Néel führt das Vorland durch die Fehden bis zum Landfrieden 1290; danach verlässt es seine Burg, und *Caisteal Nèill* verfällt am Nordrand des Dorfs.
+**Was das bedeutet:** Der Name des Dorfs ist normannisch, die Leute darin sind es nur zum Teil. Das Haus des Néel führt das Vorland durch die Fehden bis zum Landfrieden 1290; danach verlässt es seine Burg, und *Caisteal Nèill* verfällt am Nordrand des Dorfs. Offiziell gehört die Ruine heute niemandem (Ausnahmenregister 7).
 
 ### 1253 und 1388 — Niederlage und Verrat
 

@@ -1,4 +1,4 @@
-# Öffentliches Netz Firbrook *(Entwurf)*
+# Öffentliches Netz Firbrook
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -457,10 +457,11 @@ Jede Ortsgemeinde hat ihren Rat und ihre Ortsbürgermeisterin oder ihren Ortsbü
 
 ---
 
-## 5 · Bewusst offen gelassen *(Entwurf)*
+## 5 · Bewusst offen gelassen
 
 Die folgenden Fragen bleiben gewollt ungeklärt; die Entscheidung steht im Ausnahmenregister, Abschnitt 7.
 
 - **Wer 1970 die Baumaschinen am Ring anzündete.** Gewollt offen (Kapitel 3.1, Ursprungsanker; Organisationsband Polizei).
 - **Ob hinter der Kluft im tiefsten Stollen von Candlewick noch Silber liegt.** Gewollt offen (Kapitel 3.3, Ursprungsanker; Geschichtsbuch, Die Mettenschicht).
 - **Wie viel Holz das Tal nach dem Kohleausstieg von außen kauft und ob sich eine größere Geothermie lohnt.** Gewollt offen bis zur Entscheidung des Stadtrats (Kapitel 2.3, G4).
+- **Wem die Ruine *Caisteal Nèill* wirklich gehört.** Offiziell gehört sie niemandem; die Ortsgemeinde lässt dort führen, Amaury Fitz-Néel bezahlt das Burgfest. Gewollt offen (Kapitel 3.2; Ortsband Neelville).
