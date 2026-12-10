@@ -413,7 +413,7 @@ Jede Ortsgemeinde hat ihren Rat und ihre Ortsbürgermeisterin oder ihren Ortsbü
 - **Datum:** dritter Adventssonntag 1897.
 - **Was geschehen ist:** Im tiefsten Stollen bricht Wasser aus einer Kluft; Obersteiger Murray MacCrimmon geht noch einmal hinunter, um die Letzten zu holen, und kommt nicht wieder; elf Bergleute sterben. Im Advent darauf halten die Bergleute im Stollen eine Andacht, stellen elf Grubenlampen auf und lesen die Namen.
 - **Wer beteiligt war:** die Bergleute von Candlewick, unter den Toten zwei Söhne des Cathal MacEachern und vier Spieler der Eishockeymannschaft.
-- **Was seither offen ist:** *(offen)*
+- **Was seither offen ist:** wer den Grubenverein nach Ruth MacEachern führt; im Dorf nennt man Ewan Kincaid (27), Bergwerksführer, der bei Archie Galbraith gelernt hat. Und ob hinter der Kluft im tiefsten Stollen noch Silber liegt (Sage vom Silber hinter der Kluft, Ortsband Candlewick 2).
 
 ---
 

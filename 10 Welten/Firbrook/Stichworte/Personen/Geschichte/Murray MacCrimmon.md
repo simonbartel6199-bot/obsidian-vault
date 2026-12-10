@@ -20,9 +20,10 @@ Obersteiger Murray MacCrimmon geht noch einmal hinunter, um die Letzten zu holen
 - Advent 1897 · Der Wassereinbruch: Elf Bergleute sterben, unter ihnen Obersteiger Murray MacCrimmon; daraus wird die Mettenschicht.
 - Obersteiger Murray MacCrimmon geht noch einmal hinunter, um die Letzten zu holen, und kommt nicht wieder.
 - Was geschehen ist: Im tiefsten Stollen bricht Wasser aus einer Kluft; Obersteiger Murray MacCrimmon geht noch einmal hinunter, um die Letzten zu holen, und kommt nicht wieder; elf Bergleute sterben.
+- In Candlewick erzählt man, dass Murray MacCrimmon in jener Nacht vor der Kluft stand und im Licht seiner Lampe eine Ader sah, breiter als alle, die die Bergleute je geschlagen hatten; dann kam das Wasser.
 
 ## Verbunden mit
-- [[Mettenschicht]]
+- [[Mettenschicht]] · [[Candlewick]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#BS-02 · Altes Bergwerk · C]]
