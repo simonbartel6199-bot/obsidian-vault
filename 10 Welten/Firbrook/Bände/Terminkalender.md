@@ -470,7 +470,7 @@ Was Glenhaven im Jahr feiert, feiert es meist am Ring oder in der Stadt; die Ter
 
 ---
 
-## 4 · Neelville *(Entwurf)*
+## 4 · Neelville
 
 Der Dampfzug, der Weihnachtszug und der Nikolauszug nach Neelville stehen in Kapitel 2.
 
@@ -505,3 +505,37 @@ Der Dampfzug, der Weihnachtszug und der Nikolauszug nach Neelville stehen in Kap
 **24. Dezember, 17 Uhr — Turmblasen der Blaskapelle** · Turm der Kirche am Anger · Blaskapelle Neelville · *fest* · für alle
 
 **24. Dezember, 18 Uhr — Gottesdienst an Heiligabend mit dem Kirchenchor** · Kirche am Anger · Kirchenchor Neelville · *fest* · für alle
+
+---
+
+## 5 · Candlewick *(Entwurf)*
+
+Das einzige Dorf im Tal, das im Advent mehr Gäste hat als im Sommer.
+
+### Laufend
+
+**Mittwochs vormittags — Beratung der Sparkasse Firglen** · General Store, Main Street · Sparkasse Firglen · *fest* · für alle
+
+**Mittwochs nachmittags — Rollende Praxis** · Candlewick · Dr. Valérie Côté, Hausärztin im Versorgungszentrum Kirchacker · *fest* · für alle
+
+**1. Mittwoch im Monat, 9–12 Uhr — Sprechstunde der Stadt** · Rathaus im Obergeschoss des General Store · Stadt · *formelbasiert* · für alle
+
+**1. Mittwoch im Monat — Tausch der Bücherkisten** · General Store · Stadtbibliothek · *formelbasiert* · für alle
+
+**Freitags abends — Fiddle im Saloon mit Alasdair Ross** · Hotel mit Saloon-Bar, Fenwick Square 3 (GF BS-04) · Alasdair Ross · *fest* · für alle
+
+**Von Karsamstag bis 31. Oktober täglich 11, 13 und 15 Uhr; von November bis Ostern samstags und sonntags 11 und 14 Uhr, im Advent täglich — Führungen im Schaubergwerk: Stollen, Zechenhaus, Museum** · Altes Bergwerk (GF BS-02) · Grubenverein · *fest* · für Gäste
+
+### Im Jahr
+
+**Karsamstag — Saisonbeginn der täglichen Führungen im Schaubergwerk** · Altes Bergwerk (GF BS-02) · Grubenverein Candlewick · *beweglich* · für Gäste
+
+**1. Advent bis Dreikönig — Laterne auf dem Steg des Hotels** · Hotel am Seeufer · Hotel · *beweglich*
+
+**4. Dezember — Barbaratag mit dem Licht am Mundloch** · Mundloch des Alten Bergwerks (GF BS-02) · Grubenverein Candlewick · *fest* · für alle
+
+**Samstag vor dem 3. Advent und 3. Advent — kleiner Markt mit zehn Buden der Leute aus dem Dorf; zusätzliche Passbusse nach Candlewick** · Fenwick Square; Passbus · Leute aus dem Dorf; Verkehrsbetriebe · *beweglich* · für alle
+
+**3. Advent, der Tag des Unglücks von 1897 — Mettenschicht im Stollen: Andacht an der Stelle des Wassereinbruchs, elf Grubenlampen, die Pastorin liest die Namen** · Stollen des Alten Bergwerks · Grubenverein, Kirche Candlewick · *beweglich* · für das ganze Tal
+
+**3. Advent, abends — Lichterzug mit Grubenlampen über den Bergwerksweg zum Mundloch; die Schulkinder tragen jedes eine eigene Lampe** · Main Street – Mundloch · Grubenverein, Dorfschule · *beweglich* · für alle
