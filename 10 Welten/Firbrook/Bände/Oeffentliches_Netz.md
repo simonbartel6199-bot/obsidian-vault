@@ -86,10 +86,6 @@
 
 **Das Eigentum.** Die **Burg** gehört der Stiftung der Burgherren der Familie von Eporedor, die **Kathedrale** dem Bistum Allt a' Ghiuthais mit dem Domkapitel, das **Kloster** der Abtei mit rund 60 Mönchen. Die **Straßen, Plätze, das Rathaus und die Kuranlagen** gehören der Stadt.
 
-**Setzungen und Zahlen.** Neun neue Personen mit Namen, Alter und Beruf: die Vorsitzenden der neun Fraktionen (Colin, Merz, Reinhold, Chiasson, Morris, Lewis, Blanc, Pappas, Giroux); Alter gerechnet auf das Weltjahr 2026. Die Berufe sind neu gesetzt. Sitze und Ausrichtung der Fraktionen unverändert aus dem Stadtbuch; die Sitze ergeben **44**, die Mehrheit sind **23**. Geschlecht der Vorsitzenden: sechs Frauen, drei Männer.
-
-**Berichtigungen und Verweise.** Stadtbuch Kapitel 3f verweist auf das Öffentliche Netz mit dem Zusatz *(vorgemerkt)*; der Zusatz fällt nach Bestätigung. Die neun Namen gehen nach Bestätigung ins Namensregister, das Simon selbst führt. Personen der Verwaltung stehen mit Alter und Aufhänger im Organisationsband Stadtverwaltung, Kapitel 6; hier stehen sie nur mit ihrer Rolle im Netz.
-
 ### 2.2 · Die politischen Achsen
 
 #### Die Gremienachsen
@@ -150,10 +146,6 @@
 - **Stabilität:** eng und vertraut; Reibung nur über die Umlage (G2).
 - **Wirkung:** ermöglicht kurze Wege für Anliegen aus dem Dorf.
 
-**Setzungen und Zahlen.** Alle Summen aus den Sitzen des Stadtbuchs (44, Mehrheit 23): 33 Sitze ohne die Bürgerliste, 17 und 18 der 33, 11 + 9 + 3 = 23, 21 Sitze dagegen. **Neu gesetzt (Vorschlag):** die Mehrheit für Wohnungen am Bergfuß aus Gemeinsam fürs Tal, Bürgerliste und Die Dörfer in der Stadt (G3); die Wirkungszeilen aller Achsen; der Kompromiss in G2 gilt für das Haushaltsjahr; Dienstweg in V4 aus dem Ablauf „Haushalt“ im Organisationsband Stadtverwaltung. Alles Übrige aus dem Stadtbuch 3f und dem Organisationsband Stadtverwaltung.
-
-**Berichtigungen und Verweise.** Stadtbuch 3f führt „Fenster und Denkmal“ unter den Achsen des Rats; hier steht sie als Verwaltungsachse (V3), das Stadtbuch bleibt. Verfahren und Ämter: Organisationsband Stadtverwaltung, Kapitel 9 und 13. Ursprungsanker folgt in 2.3.
-
 ### 2.3 · Der Ursprungsanker: der Kohleausstieg 2038
 
 - **Datum:** 2038, spätestens. Bis dahin muss der Kohlekessel (Kessel 2) im Heizkraftwerk an der Isabeaustraße vom Netz.
@@ -162,19 +154,15 @@
 - **Was seither offen ist:** wie viel Holz von außen das Tal kauft, und ob eine größere Geothermie sich lohnt. Beides wird im Stadtrat beraten, jedes Jahr mit dem Wirtschaftsplan der Stadtwerke.
 - **Wie der Anker die Achsen ordnet:** Die Gremienachse zum Kohleausstieg (G4) hängt an beiden Fragen; die Verwaltungsachse V4 trägt sie über den Wirtschaftsplan der Stadtwerke in den Haushalt. Das Anschlussgleis bringt nach der Umstellung Hackschnitzel statt Kohle.
 
-**G4 · Der Kohleausstieg (Vorschlag)**
+**G4 · Der Kohleausstieg**
 - **Beteiligte:** Bergwald (7) → Geothermie, wenig Holz aus dem Tal ↔ Bürgerliste (11) → die Kosten der Umstellung rechnen; Tal und Gast (6) → die Fernwärme für Kur und Gäste sichern.
 - **Woran sie hängt:** an der Frist 2038, an den Schutzgebieten und am Preis für Holz aus dem Vorland.
 - **Stabilität:** langfristig; die Frist steht, die Mehrheit für den Weg ist offen.
 - **Wirkung:** blockiert eine Entscheidung allein für Holz oder allein für Geothermie; ermöglicht eine Mischung, die beide Wege nutzt.
 
-**Setzungen und Zahlen.** Aus dem Kanon (Themenband Infrastruktur 3, 4, 7 und 13): Frist 2038, Kessel 2 mit Steinkohle und Hackschnitzeln, Mittellast im Winter, Holz aus dem Tal wenig, Holz aus dem Vorland kostet, kleine Geothermiebohrung, Streit im Stadtrat. Stadtwerke zu 100 % der Stadt, Stadtrat als Gesellschafterversammlung. **Neu gesetzt (Vorschlag):** die Achse G4 mit den Lagen von Bergwald, Bürgerliste und Tal und Gast; „jedes Jahr mit dem Wirtschaftsplan“. Das Datum ist die Frist, ein Beschlusstag steht in keinem Band.
+### 2.4 · Die wirtschaftlichen Achsen
 
-**Berichtigungen und Verweise.** Themenband Infrastruktur 3 und 13 bleiben unverändert. Stadtbuch 3f nennt den Kohleausstieg nicht unter den Achsen; er wird dort nach Bestätigung als fünfte Achse ergänzt.
-
-### 2.4 · Die wirtschaftlichen Achsen *(Entwurf)*
-
-Die Achsen tragen eine Verbindungsart: **rein wirtschaftlich**, **Konkurrenz**, **Versorgung**, **Ausbildung** oder **politisch vermittelt**. Namen stehen nur dort, wo jemand wirklich Zugang hat.
+Die Achsen tragen eine Verbindungsart: **rein wirtschaftlich**, **Konkurrenz**, **Versorgung**, **Ausbildung** oder **politisch vermittelt**.
 
 **W1 · Milch und Käse** *(Versorgung)*
 - **Beteiligte:** Höfe von Kessel und Vorland → Molkerei der Höfe (Caryl Patterson) → Markt Lemieux, Wiekmarkt (Marktleiterin Gesa Thomsen), Dorfläden.
@@ -215,10 +203,6 @@ Die Achsen tragen eine Verbindungsart: **rein wirtschaftlich**, **Konkurrenz**, 
 - **Woran sie hängt:** an der Genehmigung je Rennwochenende; die Stadt sitzt zugleich als Gesellschafterin (20 %) und als Behörde am Tisch.
 - **Stabilität:** stabil; die Sperrungen gelten je Rennwochenende.
 - **Wirkung:** ermöglicht die Rennwochenenden; blockiert Sperrungen ohne Genehmigung der Stadt.
-
-**Setzungen und Zahlen.** Sechs wirtschaftliche Achsen W1 bis W6; die Verbindungsarten und die Beurteilungen unter „Stabilität“ und „Wirkung“ sind Vorschläge. Alle Namen, Betriebe, Anteile und die rund 700 Adventskräfte stehen so im Kanon (Themenband Wirtschaft und Handel, Organisationsband Stadtverwaltung, Organisationsband Rennstrecke); neu ist nur ihre Verbindung als Achse. Die Achse „Ausbildung“ ist nicht besetzt, sie liegt im Themenband Bildung. Gesellschafteranteile am Ring: 51 + 20 + 20 + 9 = 100.
-
-**Berichtigungen und Verweise.** Angeglichen: Themenband Wirtschaft und Handel Kapitel 12 Jahresmittel der Saisonkräfte rund 500 → rund 310; „Arbeit ohne festen Ort“ in Kapitel 1, Gesellschaftsstruktur und Zahlenregister rund 4.460 → rund 4.270 (− 190). Die Arbeitsplätze in der Stadt (rund 16.900) bleiben, sie sind aus den Erwerbstätigen gerechnet (18.800 − 2.600 + 700). W3 verweist auf G4 (2.3), W6 auf Organisationsband Rennstrecke und Organisationsband Stadtverwaltung Kapitel 6.
 
 ---
 
