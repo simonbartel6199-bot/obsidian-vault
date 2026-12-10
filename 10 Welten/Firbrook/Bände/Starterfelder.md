@@ -23,7 +23,7 @@
 - **Saison:** Die Felder gelten für den Sommer 2027.
 - **Clubserien:** Teams des Clubs, aus dem Tal und aus den Ligastädten, dazu Privatfahrer mit einem Wagen; die Teams mit Teamchef und Fahrern stehen im Vereinsbuch Motorsport.
 - **Große Serien:** das Feld, das zum Lauf am Ring kommt.
-- **Boxen:** **40** Boxen im Boxengebäude A, Box 11 für Safety Cars und Medical Car; bei großen Feldern teilen sich zwei Wagen eines Teams eine Box. Bei großen Feldern wird auch Box 11 an ein Team vergeben; Safety Car und Medical Car stehen dann während der Sessions an der Boxenausfahrt, sonst im Parc fermé. *(Entwurf)*
+- **Boxen:** **40** Boxen im Boxengebäude A, Box 11 für Safety Cars und Medical Car; bei großen Feldern teilen sich zwei Wagen eines Teams eine Box. Bei großen Feldern wird auch Box 11 an ein Team vergeben; Safety Car und Medical Car stehen dann während der Sessions an der Boxenausfahrt, sonst im Parc fermé.
 
 | Serie | Wagen |
 |---|---|
@@ -31,7 +31,7 @@
 | Tourenwagen | **18** |
 | Cuprennen | **40** |
 | Historisches Rennen | **40** |
-| IMSA | **57** *(Entwurf)* |
+| IMSA | **57** |
 | WEC | *(offen)* |
 | GTWC | *(offen)* |
 | IGTC | *(offen)* |
@@ -178,7 +178,7 @@ Klassiker des Motorsports, Baujahr in Klammern; je Klasse ein Rennen.
 | 77 | BMW M1 Procar (1979) | GT 1966–1981 | Hohenstein Historic, Hohenstein | Icarus Holmqvist (54) |
 | 88 | BMW M3 E30 (1988) | Tourenwagen 1966–1990 | Altenhafen Classic, Altenhafen | Treva Martins (35) |
 
-## Kapitel 6 · IMSA *(Entwurf)*
+## Kapitel 6 · IMSA
 
 Lauf über 6 Stunden, **57** Wagen in vier Klassen: GTP **12**, LMP2 **10**, GTD Pro **15**, GTD **20**.
 

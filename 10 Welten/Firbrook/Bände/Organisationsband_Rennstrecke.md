@@ -169,7 +169,7 @@ Mit einem Zehntel Reserve **rund 300** bei einem Rennen des Clubs; bei den groß
 
 **Geräte an der Strecke.** Lichtpaneele nach FIA an allen 18 Posten, Zeitnahme mit Schleifen im Asphalt, Startbrücke mit LED-Anzeige, Funk aller Posten zur Rennleitung; an jedem Posten zwei Feuerlöscher und ein Flaggensatz.
 
-**Belegung.** Im Lager W: Werkstatt mit Bergungs- und Kranwagen; Halle vorn Strecke 1 bis 5, Transporter und Kehrmaschine; Halle hinten Unimogs, Raupe und das Gerät der Eisbahn. Safety Cars und Medical Car stehen in **Box 11**, gleich neben dem Zielturm, damit sie in die Boxengasse kommen, ohne über die Strecke zu fahren. Bei großen Feldern wird Box 11 an ein Team vergeben; Safety Cars und Medical Car stehen dann während der Sessions an der Boxenausfahrt, sonst im Parc fermé. *(Entwurf)*
+**Belegung.** Im Lager W: Werkstatt mit Bergungs- und Kranwagen; Halle vorn Strecke 1 bis 5, Transporter und Kehrmaschine; Halle hinten Unimogs, Raupe und das Gerät der Eisbahn. Safety Cars und Medical Car stehen in **Box 11**, gleich neben dem Zielturm, damit sie in die Boxengasse kommen, ohne über die Strecke zu fahren. Bei großen Feldern wird Box 11 an ein Team vergeben; Safety Cars und Medical Car stehen dann während der Sessions an der Boxenausfahrt, sonst im Parc fermé.
 
 **Warum diese Ausstattung.** Eine Runde von 5,8 km mit fünf Bergestationen muss in jedem Abschnitt schnell frei werden: daher eigene Bergung, Kräne und fünf Streckenfahrzeuge, eines je Station. Der Winter mit Schneerennen auf festgewalzter Decke und einer Natureisbahn braucht eigenes Gerät. Für die Rennen des Clubs genügen die zwei Safety Cars der Gesellschaft; was die großen Serien verlangen, bringen sie selbst.
 

@@ -59,7 +59,7 @@
 | Reale Bandnamen (Elevation Worship, Hillsong, Bethel Music) im Kanon | `Themenband_Kirchen_und_Glaube.md`, Kapitel 9 | reale Namen nur im Vorbildband | die Band der Freien evangelischen Gemeinde spielt ausdrücklich deren Lieder (Auftraggeber) | 05.12.2026 |
 | Peugeot TotalEnergies mit dem Peugeot 9X8 in der WEC 2027 | `Starterfelder.md`, Kapitel 7 | Realismus: Peugeot ist im November 2026 aus der WEC ausgestiegen | Peugeot bleibt in der Welt dabei (Auftraggeber) | 10.12.2026 |
 | Echte Serien, Hersteller, Teams und Fahrer der großen Serien (IMSA, WEC, GTWC, IGTC) | `Rennkalender.md`; `Starterfelder.md`, Kapitel 6–9 | reale Namen nur im Vorbildband | die großen Serien kommen so zum Ring, wie es sie gibt (Auftraggeber) | 10.12.2026 |
-| Ford Racing mit dem Ford GT41 (#66, #67) und McLaren United AS mit dem McLaren MCL-HY (#95) in der GTP-Klasse der IMSA 2027 *(Entwurf)* | `Starterfelder.md`, Kapitel 6 | Realismus: beide Hypercars fahren 2027 nur in der WEC | mehr GTP-Wagen beim Lauf am Ring (Auftraggeber) | 10.12.2026 |
+| Ford Racing mit dem Ford GT41 (#66, #67) und McLaren United AS mit dem McLaren MCL-HY (#95) in der GTP-Klasse der IMSA 2027 | `Starterfelder.md`, Kapitel 6 | Realismus: beide Hypercars fahren 2027 nur in der WEC | mehr GTP-Wagen beim Lauf am Ring (Auftraggeber) | 10.12.2026 |
 
 ## 6 · Bände
 
