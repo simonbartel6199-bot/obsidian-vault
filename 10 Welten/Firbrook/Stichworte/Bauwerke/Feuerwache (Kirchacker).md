@@ -51,6 +51,8 @@ Nordflügel und Schlauchturm um 1885, Haupthaus mit Uhrenturm um 1904, Südflüg
   - [[Stadtband#Kirchacker]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Sicherheit und Gesundheit]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
 - [[Viertelband_Ost]]
   - [[Viertelband_Ost#Um 1885 · Über die Felder]]
   - [[Viertelband_Ost#Die Bebauung]]

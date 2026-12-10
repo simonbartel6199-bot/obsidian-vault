@@ -394,7 +394,7 @@ Die Bäume kommen Ende November nach dem Fällen im Stadtwald in die Stadt. Alle
 | 16 | Fischerwiek, Altwiek | Stammtisch der Fischerfamilien | Fischbrötchen und Seemannslieder in der Bootshalle Martensen |
 | 17 | Klosterbrunn, Kurviertel | Roy Crabtree (66), Kutscher des Pferdeomnibus | die Pferde im Stall, Glühwein am Tor |
 | 18 | Unterstadt, Gehöfte | Landfrauen Firbrook und Tal auf dem Hof Wiegand | Plätzchen und Lebkuchen aus dem Ofen der Bäuerin Dorothea Wiegand (62) |
-| 19 | Kirchacker, Fachwerkviertel | Albert Peverel (76), Bürgermeister a. D. | Geschichten aus der Stadt vor seinem Haus |
+| 19 | Kirchacker, Hauptwache (ST-42) | Freiwillige Feuerwehr mit Jugendfeuerwehr und Ehrenabteilung | das Tor der Fahrzeughalle offen, die Kinder sitzen im Löschfahrzeug, die Jugendfeuerwehr schenkt Punsch aus |
 | 20 | Neustadt, Musikschule | Gälische Gesellschaft Firbrook | Lieder und eine Geschichte auf Gälisch |
 | 21 | Kirchacker, Bjarnasonweg | Radsportverein Firbrook | die Kinder schmücken ihre Räder mit Lichtern für eine Runde um die Werkstatt |
 | 22 | Fischerwiek, Bunte Reihe | Laufclub Wiek | Lauf mit Stirnlampen über den Bootsweg, danach Punsch bei Jan G. Sund |
