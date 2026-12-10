@@ -204,13 +204,17 @@ Die Achsen tragen eine Verbindungsart: **rein wirtschaftlich**, **Konkurrenz**, 
 - **Stabilität:** stabil; die Sperrungen gelten je Rennwochenende.
 - **Wirkung:** ermöglicht die Rennwochenenden; blockiert Sperrungen ohne Genehmigung der Stadt.
 
-### 2.5 · Wie Politik hier auf die Wirtschaft wirkt *(Entwurf)*
+### 2.5 · Wie Politik hier auf die Wirtschaft wirkt
 
 - **Über Genehmigungen.** Die Verwaltung genehmigt Sperrungen, Bauten und Ferienwohnungen; in der Altstadt bekommt eine Ferienwohnung nur, wer im Haus selbst wohnt.
 - **Über Aufträge.** Winterdienst, Bauhof und Bauvorhaben gehen an Betriebe aus dem Tal; was die Stadt vergibt, trägt Firmen über den Winter.
 - **Über das eigene Eigentum.** Stadtwerke, Verkehrsbetriebe, Klinikum und Kur gehören der Stadt; der Rat stellt ihre Wirtschaftspläne fest und bestimmt so über die größten Arbeitgeber mit.
 - **Über den Gästebeitrag.** Er bezahlt den Advent der Stadt; die Ordnung des Markts lässt nur verkaufen, wer selbst macht, was er verkauft.
 
+### 2.6 · Die Viertel *(Entwurf)*
+
+Ihre Anliegen kommen über die Fraktionen in den Rat. Die **Altstadt** will bleiben, wie sie ist: Denkmal vor Neubau, Läden statt Ketten, Ferienwohnungen nur in Häusern, in denen die Eigentümer selbst wohnen; im Rat sprechen dafür die Altstadtfreunde (5). **Gartenfeld**, der größte Stadtteil und der einzige mit Mietwohnungen, braucht bezahlbare Wohnungen für Familien, Studierende und Saisonkräfte; das trägt Gemeinsam fürs Tal (9). **Unterstadt**, **Klosterbrunn** und **Kirchacker**, die einmal Dörfer waren, wollen eigene Feste, eigene Grünflächen und eine eigene Stimme und haben sie in Die Dörfer in der Stadt (3). Die **Fischerwiek**, der kleinste Stadtteil, hält zum Schulzentrum, in das jeden Morgen die halbe Stadt kommt; Träger ist die Stadt mit Amt 40.
+
 ---
 
-*(Weitere Kapitel folgen: 2.6 Die Viertel, 3 Die Ortsgemeinden, 4 Zwischen den Ebenen, 5 Bewusst offen gelassen.)*
+*(Weitere Kapitel folgen: 3 Die Ortsgemeinden, 4 Zwischen den Ebenen, 5 Bewusst offen gelassen.)*

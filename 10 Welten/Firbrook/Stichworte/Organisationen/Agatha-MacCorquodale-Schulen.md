@@ -86,6 +86,8 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
   - [[Gesellschaftsstruktur#Was junge Familien hält]]
 - [[Ligenband]]
   - [[Ligenband#B · Handball (NHL)]]
+- [[Oeffentliches_Netz]]
+  - [[Oeffentliches_Netz#2.6 · Die Viertel]]
 - [[Organisationsband_Bergbahnen]]
   - [[Organisationsband_Bergbahnen#8 · Nachwuchs]]
 - [[Organisationsband_Feuerwehr]]
