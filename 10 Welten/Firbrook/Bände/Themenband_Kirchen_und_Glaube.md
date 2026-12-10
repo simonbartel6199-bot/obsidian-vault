@@ -107,7 +107,7 @@ Vier evangelische Gemeinden gibt es im Tal: zwei in der Stadt, in Gartenfeld und
 | **Pfarrerin** | Soazig McFarlane |
 | **Küsterin** | Lindsay Gray |
 
-Die Gärtner vor der Stadt bauten sich die Kirche selbst; Pfarrer Proinsias sammelte das Geld dafür Korb für Korb auf dem Markt. Bis heute ist sie die Kirche der Gärtnerhöfe, und gegenüber backt Fontaine das Sonntagsbrot.
+Die Gärtner vor der Stadt bauten sich die Kirche selbst; Pfarrer Proinsias sammelte das Geld dafür Korb für Korb auf dem Markt. Bis heute ist sie die Kirche der Gärtnerhöfe, und gegenüber backt Fontaine das Sonntagsbrot. Evangelisch wurde sie, weil man in Gartenfeld von der Reformation gehört hatte und vom Ablasshandel genug hatte *(Entwurf)*.
 
 **Soazig McFarlane (48), Pfarrerin der Gärtnerkirche** — seit vierzehn Jahren in Gartenfeld. Hält im Frühjahr den Gottesdienst unter freiem Himmel zwischen den Gärtnerhöfen und segnet Saatgut und Setzlinge, die die Leute in Körben mitbringen, so wie einst Pfarrer Proinsias Korb für Korb das Geld für die Kirche sammelte. Predigt kurz, weil nach dem Gottesdienst ohnehin alle zu Fontaine wollen.
 
@@ -125,7 +125,7 @@ Die Gärtner vor der Stadt bauten sich die Kirche selbst; Pfarrer Proinsias samm
 | **Pfarrerin** | Tabea Reinhardt |
 | **Küster** | Éamonn Kearney |
 
-Die Bauern der Unterstadt bauten sie draußen bei ihren Feldern; bis 1885 stand sie allein auf dem Feld, dann wuchs Kirchacker um sie herum. Im Kirchhof liegen die Pestgräber von 1566 und der Feldpfarrer Eanna.
+Die Bauern der Unterstadt bauten sie draußen bei ihren Feldern; bis 1885 stand sie allein auf dem Feld, dann wuchs Kirchacker um sie herum. Im Kirchhof liegen die Pestgräber von 1566 und der Feldpfarrer Eanna. Evangelisch wurde sie, weil die Gemeinde schon vorher gegen das Handeln der katholischen Kirche protestierte, den Pfarrer absetzte und einen neuen einsetzte *(Entwurf)*.
 
 **Tabea Reinhardt (37), Pfarrerin der Feldkirche** — kam vor sechs Jahren ins Tal; hält am Allerseelenabend die Andacht an den Pestgräbern und liest die Namen, die noch zu lesen sind. *(Buch der Menschen)*
 
@@ -143,7 +143,7 @@ Die Bauern der Unterstadt bauten sie draußen bei ihren Feldern; bis 1885 stand 
 | **Pfarrerin** | Ylva Rousseau |
 | **Kirchenmusik** | Organist und Chorleiter Gregor Janisch; Kirchenchor Neelville |
 
-Nachdem die alte Kirche 1755 mitverbrannt war, baute Pfarrer Domhnall die neue so hell, wie man es aus der Kathedrale kannte. Zum Erntedank ist sie zu klein; dann feiert die Gemeinde im Gastgarten des Cafés am Anger.
+Nachdem die alte Kirche 1755 mitverbrannt war, baute Pfarrer Domhnall die neue so hell, wie man es aus der Kathedrale kannte. Zum Erntedank ist sie zu klein; dann feiert die Gemeinde im Gastgarten des Cafés am Anger. Die Konfession brachte ein Neelviller ins Dorf, der bei einem Gottesdienst auf der Burg gewesen war *(Entwurf)*.
 
 **Ylva Rousseau (41), Pfarrerin an der Kirche am Anger** — seit acht Jahren in Neelville; hält den Gottesdienst zum Erntedank im Gastgarten des Cafés, weil die Kirche zu klein ist. *(Ortsband Neelville)*
 

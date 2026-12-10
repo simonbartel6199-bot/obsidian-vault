@@ -54,7 +54,7 @@ Als die Pest zurückkehrt und der Kirchhof der Unterstadt voll ist, begräbt der
 
 ### Um 1620 · Die Feldkirche wird evangelisch
 
-Nachdem Fürst Hywel 1619 zur neuen Lehre übergetreten ist, wenden sich die Bauern, die bei der Feldkirche ihre Äcker haben, ihr zu, und die Feldkirche wird evangelisch; die Kirche der Unterstadt am Dónalsplatz bleibt katholisch *(Entwurf)*.
+Die Bauern, die bei der Feldkirche ihre Äcker haben, protestieren schon lange gegen das Handeln der katholischen Kirche, setzen ihren Pfarrer ab und einen neuen ein; mit dem Übertritt des Fürsten Hywel 1619 wird die Feldkirche evangelisch. Die Kirche der Unterstadt am Dónalsplatz bleibt katholisch *(Entwurf)*.
 > **Was das bedeutet:** Die Feldkirche ist bis heute die evangelische Pfarrkirche von Kirchacker.
 
 ### 1741 · Die Leute von Ollersgrund

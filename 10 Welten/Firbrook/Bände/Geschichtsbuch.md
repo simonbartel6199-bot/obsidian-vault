@@ -92,6 +92,7 @@
 | **1601** | Erdbeben; Risse in der Vierung der Kathedrale |
 | **1618–1626** | Wiederaufbau der Vierung mit der Kuppel |
 | **1619** | **Der Fürst und die neue Lehre:** Fürst Hywel tritt zur neuen Lehre über, die Burgkapelle mit ihm; Gartenfeld, Neelville und die Feldkirche werden evangelisch, die Stadt bleibt beim Bischof *(Entwurf)* |
+| **um 1640** | Der Sohn der Fürstin Elen kehrt als Fürst zum alten Glauben zurück; die Gemeinden bleiben evangelisch *(Entwurf)* |
 | **1632** | Belagerung der Stadt durch Söldner von jenseits der Pässe; die Stadt kauft sich frei |
 | **1667** | Großbrand in der Unterstadt; zwei Gassen brennen nieder |
 | **1689** | Hungerwinter: Die Pässe bleiben bis Juni gesperrt |
@@ -554,9 +555,13 @@ Im Jahr 1601 bebt die Erde. In der Stadt stürzen Schornsteine, und in der Vieru
 
 ### Der Fürst und die neue Lehre (1619) *(Entwurf)*
 
-Fürst **Hywel** lernt die neue Lehre auf einer Reise jenseits der Pässe kennen und bringt sie mit nach Hause. Sie gefällt ihm aus einem Grund, den er nicht gern ausspricht: Ein Bischof unter seiner Burg hat ihm nie gefallen, und die neue Lehre braucht keinen. Im Jahr 1619 lässt er in der Burgkapelle zum ersten Mal evangelisch Gottesdienst halten. Die Gärtner vor der Stadt, die Höfe im Vorland und die Bauern bei der Feldkirche hören ihn, und innerhalb weniger Jahre werden Gartenfeld, Neelville und die Feldkirche evangelisch. Die Stadt bleibt beim Bischof, und das Kloster bleibt, was es war.
+Die neue Lehre kommt nicht auf einmal ins Tal. In Gartenfeld, wo die Gärtner ihre Kirche selbst gebaut haben, hat man von der Reformation gehört und vom Ablasshandel genug. In der Feldkirche hat die Gemeinde schon lange gegen das Handeln der katholischen Kirche aufbegehrt und protestiert; sie setzt ihren Pfarrer ab und einen neuen ein.
 
-Einen Krieg gibt es darüber nicht. Das Tal hat die Pest von 1566 und die Prozesse von 1597 nicht vergessen, und keiner will noch einmal Gräber nach einem Streit um Worte. Die Pestgräber im Kirchhof der Feldkirche liegen weiter, wo sie liegen, und an Allerseelen kommen die Familien beider Seiten. Spätere Fürsten kehren zum alten Glauben zurück; die Gemeinden bleiben evangelisch.
+Fürst **Hywel** lernt die neue Lehre auf einer Reise jenseits der Pässe kennen. Sie gefällt ihm aus einem Grund, den er nicht gern ausspricht: Ein Bischof unter seiner Burg hat ihm nie gefallen, und die neue Lehre braucht keinen. Im Jahr 1619 lässt er in der Burgkapelle zum ersten Mal evangelisch Gottesdienst halten. Ein Mann aus Neelville ist dabei und bringt die Konfession mit ins Dorf. Mit dem Übertritt des Fürsten werden Gartenfeld, Neelville und die Feldkirche evangelisch. Die Stadt bleibt beim Bischof, und das Kloster bleibt, was es war.
+
+Einen Krieg gibt es darüber nicht. Das Tal hat die Pest von 1566 und die Prozesse von 1597 nicht vergessen, und keiner will noch einmal Gräber nach einem Streit um Worte. Die Pestgräber im Kirchhof der Feldkirche liegen weiter, wo sie liegen, und an Allerseelen kommen die Familien beider Seiten.
+
+Hywel stirbt vor 1632; seine Witwe, Fürstin Elen, kauft in jenem Herbst die Stadt frei, mit dem Silber der Burg, des Rats und der Kathedrale. Ihr Sohn, der im Schatten dieses Herbstes aufwächst, kehrt um 1640 als Fürst zum alten Glauben zurück. Die Gemeinden bleiben evangelisch.
 
 ### Die Söldner (1632)
 

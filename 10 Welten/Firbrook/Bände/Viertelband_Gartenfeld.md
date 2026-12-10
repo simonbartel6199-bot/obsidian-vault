@@ -48,10 +48,10 @@ Vor der Stadt entsteht ein Weiler von Gärtnern, die den Markt mit Gemüse verso
 Fürst Idris lässt den Mühlkanal graben, von der Firwater durch die Stadt und an den Feldern der Gärtner vorbei. Die Gärtner bewässern ihre Beete aus ihm und fahren ihr Gemüse in Booten an den Markt.
 > **Was das bedeutet:** Der Kanal teilt Gartenfeld bis heute in zwei Ufer und ist die Achse des Kanalviertels.
 
-### 1619 · Die Gärtnerkirche wird evangelisch *(Entwurf)*
+### Um 1620 · Die Gärtnerkirche wird evangelisch *(Entwurf)*
 
-Als Fürst Hywel zur neuen Lehre übertritt, wenden sich die Gärtner ihr zu, und ihre Kirche wird evangelisch; die Stadt bleibt katholisch.
-> **Was das bedeutet:** Die Kirche am Proinsiasplatz ist seit 1619 evangelisch, älter als die Konfession und bis heute die Kirche der Gärtnerhöfe.
+In Gartenfeld hat man von der Reformation gehört und vom Ablasshandel genug; mit dem Übertritt des Fürsten Hywel 1619 wird die Kirche der Gärtner evangelisch, die Stadt bleibt katholisch.
+> **Was das bedeutet:** Die Kirche am Proinsiasplatz ist seit dieser Zeit evangelisch, älter als die Konfession und bis heute die Kirche der Gärtnerhöfe.
 
 ### 1660–1760 · Das Kanalviertel
 

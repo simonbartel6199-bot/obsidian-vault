@@ -70,9 +70,9 @@ Auf den Totenmatten zwischen Stadt und Vorland unterliegt das Haus des Néel 125
 
 **Was das bedeutet:** Das Vorland trug nach 1253 Schwarz, während die Unterstadt feierte, und es hat das Gefühl, auf der Verliererseite zu stehen, nie ganz abgelegt. Beim Winterturnier unter der Burg wird das bis heute ausgetragen, nach Regeln.
 
-### 1619 — Die Kirche am Anger wird evangelisch *(Entwurf)*
+### Um 1620 — Die Kirche am Anger wird evangelisch *(Entwurf)*
 
-Als Fürst Hywel zur neuen Lehre übertritt, folgt ihm das Vorland, und die Kirche am Anger wird evangelisch.
+Ein Neelviller ist bei einem der ersten evangelischen Gottesdienste auf der Burg und bringt die Konfession ins Dorf; die Kirche am Anger wird evangelisch.
 > **Was das bedeutet:** Die Kirche, die 1755 mitverbrannte, war schon evangelisch; die heutige baute Pfarrer Domhnall 1758–1764 als evangelische Kirche neu.
 
 ### 1755 — Der Brand
