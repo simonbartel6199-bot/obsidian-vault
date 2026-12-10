@@ -45,6 +45,8 @@
 | 27 | Stammtisch der Ehemaligen | Gruppen und Runden | Altstadt, Gasthaus an der Salzbrücke | Kapitel 7 |
 | 28 | Stammtisch der Feuerwehrleute | Gruppen und Runden | Ost, Wirtshaus am Eannaplatz | Kapitel 7 |
 | 29 | Eisenbahnfreunde Firbrook | Kultur und Brauchtum; Dampfzug und Edelweiß-Express | Gartenfeld, Lokschuppen am Bahnhof | Kapitel 3 |
+| 30 | SG Glenhaven-Candlewick *(Entwurf)* | Sport | Glenhaven | Kapitel 2 |
+| 31 | SV Neelville *(Entwurf)* | Sport | Neelville | Kapitel 2 |
 
 ## Kapitel 2 · Sport
 
@@ -76,6 +78,36 @@ Der älteste Verein der Stadt. Aus ihm gingen die Feuerwehr von 1862 und, zur H�
 | **Feste Termine** | Sommerturnier der Freizeitmannschaften im Stadion |
 
 Der kleine Verein der Stadt, gegründet von Arbeitern, die bei Athletic nicht unterkamen. Sonntags stehen hundert Zuschauer an der Bande, es gibt Würstchen vom Grill, und gelegentlich kommt ein Profi von Athletic vorbei, der hier als Kind gespielt hat.
+
+### SG Glenhaven-Candlewick *(Entwurf)*
+
+| | |
+|---|---|
+| **Name** | Spielgemeinschaft Glenhaven-Candlewick |
+| **Gegründet** | 1949 als SV Glenhaven; seit 1978 Spielgemeinschaft mit Candlewick |
+| **Mitglieder** | rund 120 |
+| **Ort** | Sportplatz *(offen)* |
+| **Vorsitz** | **Keren Gauvin** (42), Vermessungstechnikerin im Bauamt der Stadt; kreidet die Linien des Platzes selbst ab, mit dem Maßband ihres Amtes |
+| **Mannschaften** | eine Herrenmannschaft und eine Altherrenmannschaft; Jugend bis zur D-Jugend, die Älteren wechseln in die Stadt |
+| **Liga** | unterste Amateurklasse in den Ligen des Vorlands |
+| **Feste Termine** | Stadtturnier im Hallenfußball zwischen den Jahren |
+
+Die beiden Dörfer spielen im Eishockey seit jeher in einer Mannschaft; seit 1978 auch im Fußball. Keren Gauvin will eine Frauenmannschaft, und für das erste Training im Frühjahr haben sich elf gemeldet.
+
+### SV Neelville *(Entwurf)*
+
+| | |
+|---|---|
+| **Name** | SV Neelville |
+| **Gegründet** | 1926 |
+| **Mitglieder** | rund 150 |
+| **Ort** | Sportplatz *(offen)* |
+| **Vorsitz** | **Brice Fleury** (55), Landmaschinenmechaniker; war dreißig Jahre Torwart der Reserve und mäht den Platz mit einem Traktor, den er selbst wieder aufgebaut hat |
+| **Mannschaften** | eine Herrenmannschaft und eine Altherrenmannschaft; Jugend bis zur D-Jugend, die Älteren wechseln in die Stadt |
+| **Liga** | unterste Amateurklasse in den Ligen des Vorlands |
+| **Feste Termine** | Stadtturnier im Hallenfußball zwischen den Jahren |
+
+Der Verein des Vorlands. Wenn die SG aus dem Kessel kommt, ist am Platz mehr los als bei jedem anderen Spiel. Brice Fleury spart seit Jahren auf Flutlicht.
 
 ### Laufclub Wiek
 

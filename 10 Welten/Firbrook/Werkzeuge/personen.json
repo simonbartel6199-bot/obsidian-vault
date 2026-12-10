@@ -330,6 +330,22 @@
   "art": "prosa"
  },
  {
+  "name": "Keren Gauvin",
+  "alter": 42,
+  "rolle": "Vorsitzende der SG Glenhaven-Candlewick",
+  "text": "Vermessungstechnikerin im Bauamt der Stadt; kreidet die Linien des Platzes selbst ab, mit dem Maßband ihres Amtes. Will eine Frauenmannschaft gründen. *(Entwurf)*",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Leise Verbindungen",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Glenhaven",
+   "Hintergassen",
+   "Leise Verbindungen"
+  ],
+  "zeile": 77,
+  "art": "prosa"
+ },
+ {
   "name": "Deirdre Ó Laoghaire",
   "alter": 82,
   "rolle": "Altbäuerin",
@@ -341,7 +357,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 81,
+  "zeile": 83,
   "art": "prosa"
  },
  {
@@ -356,7 +372,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 83,
+  "zeile": 85,
   "art": "prosa"
  },
  {
@@ -371,7 +387,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 85,
+  "zeile": 87,
   "art": "prosa"
  },
  {
@@ -386,7 +402,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 87,
+  "zeile": 89,
   "art": "prosa"
  },
  {
@@ -401,7 +417,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 89,
+  "zeile": 91,
   "art": "prosa"
  },
  {
@@ -416,7 +432,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 91,
+  "zeile": 93,
   "art": "prosa"
  },
  {
@@ -431,7 +447,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 93,
+  "zeile": 95,
   "art": "prosa"
  },
  {
@@ -446,7 +462,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 95,
+  "zeile": 97,
   "art": "prosa"
  },
  {
@@ -461,7 +477,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 97,
+  "zeile": 99,
   "art": "prosa"
  },
  {
@@ -476,7 +492,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 99,
+  "zeile": 101,
   "art": "prosa"
  },
  {
@@ -491,7 +507,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 101,
+  "zeile": 103,
   "art": "prosa"
  },
  {
@@ -506,7 +522,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 103,
+  "zeile": 105,
   "art": "prosa"
  },
  {
@@ -521,7 +537,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 105,
+  "zeile": 107,
   "art": "prosa"
  },
  {
@@ -536,7 +552,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 107,
+  "zeile": 109,
   "art": "prosa"
  },
  {
@@ -551,7 +567,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 127,
+  "zeile": 129,
   "art": "prosa"
  },
  {
@@ -566,7 +582,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 129,
+  "zeile": 131,
   "art": "prosa"
  },
  {
@@ -581,7 +597,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 131,
+  "zeile": 133,
   "art": "prosa"
  },
  {
@@ -596,7 +612,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 133,
+  "zeile": 135,
   "art": "prosa"
  },
  {
@@ -611,7 +627,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 135,
+  "zeile": 137,
   "art": "prosa"
  },
  {
@@ -626,7 +642,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 137,
+  "zeile": 139,
   "art": "prosa"
  },
  {
@@ -641,7 +657,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 139,
+  "zeile": 141,
   "art": "prosa"
  },
  {
@@ -656,7 +672,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 141,
+  "zeile": 143,
   "art": "prosa"
  },
  {
@@ -671,7 +687,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 143,
+  "zeile": 145,
   "art": "prosa"
  },
  {
@@ -686,7 +702,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 145,
+  "zeile": 147,
   "art": "prosa"
  },
  {
@@ -701,7 +717,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 157,
+  "zeile": 159,
   "art": "prosa"
  },
  {
@@ -716,7 +732,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 159,
+  "zeile": 161,
   "art": "prosa"
  },
  {
@@ -731,7 +747,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 161,
+  "zeile": 163,
   "art": "prosa"
  },
  {
@@ -746,7 +762,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 163,
+  "zeile": 165,
   "art": "prosa"
  },
  {
@@ -761,7 +777,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 165,
+  "zeile": 167,
   "art": "prosa"
  },
  {
@@ -776,7 +792,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 167,
+  "zeile": 169,
   "art": "prosa"
  },
  {
@@ -791,7 +807,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 169,
+  "zeile": 171,
   "art": "prosa"
  },
  {
@@ -806,7 +822,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 171,
+  "zeile": 173,
   "art": "prosa"
  },
  {
@@ -821,7 +837,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 173,
+  "zeile": 175,
   "art": "prosa"
  },
  {
@@ -836,7 +852,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 175,
+  "zeile": 177,
   "art": "prosa"
  },
  {
@@ -851,7 +867,23 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 177,
+  "zeile": 179,
+  "art": "prosa"
+ },
+ {
+  "name": "Brice Fleury",
+  "alter": 55,
+  "rolle": "Vorsitzender des SV Neelville",
+  "text": "Landmaschinenmechaniker; war dreißig Jahre Torwart der Reserve und mäht den Platz mit einem Traktor, den er selbst wieder aufgebaut hat. Spart für den Verein auf Flutlicht. *(Entwurf)*",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Leise Verbindungen",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Neelville",
+   "Gassen",
+   "Leise Verbindungen"
+  ],
+  "zeile": 187,
   "art": "prosa"
  },
  {
@@ -866,7 +898,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 189,
+  "zeile": 193,
   "art": "prosa"
  },
  {
@@ -881,7 +913,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 191,
+  "zeile": 195,
   "art": "prosa"
  },
  {
@@ -896,7 +928,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 193,
+  "zeile": 197,
   "art": "prosa"
  },
  {
@@ -911,7 +943,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 195,
+  "zeile": 199,
   "art": "prosa"
  },
  {
@@ -926,7 +958,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 197,
+  "zeile": 201,
   "art": "prosa"
  },
  {
@@ -941,7 +973,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 199,
+  "zeile": 203,
   "art": "prosa"
  },
  {
@@ -956,7 +988,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 201,
+  "zeile": 205,
   "art": "prosa"
  },
  {
@@ -971,7 +1003,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 203,
+  "zeile": 207,
   "art": "prosa"
  },
  {
@@ -986,7 +1018,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 205,
+  "zeile": 209,
   "art": "prosa"
  },
  {
@@ -1001,7 +1033,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 207,
+  "zeile": 211,
   "art": "prosa"
  },
  {
@@ -1016,7 +1048,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 209,
+  "zeile": 213,
   "art": "prosa"
  },
  {
@@ -1031,7 +1063,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 211,
+  "zeile": 215,
   "art": "prosa"
  },
  {
@@ -1046,7 +1078,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 213,
+  "zeile": 217,
   "art": "prosa"
  },
  {
@@ -1061,7 +1093,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 215,
+  "zeile": 219,
   "art": "prosa"
  },
  {
@@ -1076,7 +1108,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 217,
+  "zeile": 221,
   "art": "prosa"
  },
  {
@@ -1091,7 +1123,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 219,
+  "zeile": 223,
   "art": "prosa"
  },
  {
@@ -1106,7 +1138,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 221,
+  "zeile": 225,
   "art": "prosa"
  },
  {
@@ -1121,7 +1153,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 242,
+  "zeile": 246,
   "art": "prosa"
  },
  {
@@ -1136,7 +1168,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 244,
+  "zeile": 248,
   "art": "prosa"
  },
  {
@@ -1151,7 +1183,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 246,
+  "zeile": 250,
   "art": "prosa"
  },
  {
@@ -1166,7 +1198,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 248,
+  "zeile": 252,
   "art": "prosa"
  },
  {
@@ -1181,7 +1213,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 250,
+  "zeile": 254,
   "art": "prosa"
  },
  {
@@ -1196,7 +1228,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 252,
+  "zeile": 256,
   "art": "prosa"
  },
  {
@@ -1211,7 +1243,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 254,
+  "zeile": 258,
   "art": "prosa"
  },
  {
@@ -1226,7 +1258,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 256,
+  "zeile": 260,
   "art": "prosa"
  },
  {
@@ -1241,7 +1273,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 258,
+  "zeile": 262,
   "art": "prosa"
  },
  {
@@ -1256,7 +1288,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 260,
+  "zeile": 264,
   "art": "prosa"
  },
  {
@@ -1271,7 +1303,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 272,
+  "zeile": 276,
   "art": "prosa"
  },
  {
@@ -1286,7 +1318,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 274,
+  "zeile": 278,
   "art": "prosa"
  },
  {
@@ -1301,7 +1333,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 276,
+  "zeile": 280,
   "art": "prosa"
  },
  {
@@ -1316,7 +1348,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 278,
+  "zeile": 282,
   "art": "prosa"
  },
  {
@@ -1331,7 +1363,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 280,
+  "zeile": 284,
   "art": "prosa"
  },
  {
@@ -1346,7 +1378,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 282,
+  "zeile": 286,
   "art": "prosa"
  },
  {
@@ -1361,7 +1393,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 284,
+  "zeile": 288,
   "art": "prosa"
  },
  {
@@ -1376,7 +1408,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 286,
+  "zeile": 290,
   "art": "prosa"
  },
  {
@@ -1391,7 +1423,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 288,
+  "zeile": 292,
   "art": "prosa"
  },
  {
@@ -1406,7 +1438,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 290,
+  "zeile": 294,
   "art": "prosa"
  },
  {
@@ -1421,7 +1453,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 292,
+  "zeile": 296,
   "art": "prosa"
  },
  {
@@ -1436,7 +1468,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 304,
+  "zeile": 308,
   "art": "prosa"
  },
  {
@@ -1451,7 +1483,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 306,
+  "zeile": 310,
   "art": "prosa"
  },
  {
@@ -1466,7 +1498,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 308,
+  "zeile": 312,
   "art": "prosa"
  },
  {
@@ -8039,7 +8071,7 @@
    "Kapitel 2 · Sport",
    "TV Firbrook 1848"
   ],
-  "zeile": 59,
+  "zeile": 61,
   "art": "zelle"
  },
  {
@@ -8054,7 +8086,37 @@
    "Kapitel 2 · Sport",
    "FC Klosterbrunn"
   ],
-  "zeile": 73,
+  "zeile": 75,
+  "art": "zelle"
+ },
+ {
+  "name": "Keren Gauvin",
+  "alter": 42,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "SG Glenhaven-Candlewick *(Entwurf)*",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 2 · Sport",
+   "SG Glenhaven-Candlewick *(Entwurf)*"
+  ],
+  "zeile": 90,
+  "art": "zelle"
+ },
+ {
+  "name": "Brice Fleury",
+  "alter": 55,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "SV Neelville *(Entwurf)*",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 2 · Sport",
+   "SV Neelville *(Entwurf)*"
+  ],
+  "zeile": 105,
   "art": "zelle"
  },
  {
@@ -8069,7 +8131,7 @@
    "Kapitel 2 · Sport",
    "SC Firbrook"
   ],
-  "zeile": 103,
+  "zeile": 135,
   "art": "zelle"
  },
  {
@@ -8084,7 +8146,7 @@
    "Kapitel 2 · Sport",
    "Firbrook Curling Club"
   ],
-  "zeile": 118,
+  "zeile": 150,
   "art": "zelle"
  },
  {
@@ -8099,7 +8161,7 @@
    "Kapitel 2 · Sport",
    "Ruderclub Firwater"
   ],
-  "zeile": 132,
+  "zeile": 164,
   "art": "zelle"
  },
  {
@@ -8114,7 +8176,7 @@
    "Kapitel 2 · Sport",
    "Bergsteigerverein Firbrook"
   ],
-  "zeile": 146,
+  "zeile": 178,
   "art": "zelle"
  },
  {
@@ -8129,7 +8191,7 @@
    "Kapitel 2 · Sport",
    "Bergsteigerverein Firbrook"
   ],
-  "zeile": 147,
+  "zeile": 179,
   "art": "zelle"
  },
  {
@@ -8144,7 +8206,7 @@
    "Kapitel 2 · Sport",
    "Schachclub Firbrook"
   ],
-  "zeile": 161,
+  "zeile": 193,
   "art": "zelle"
  },
  {
@@ -8159,7 +8221,7 @@
    "Kapitel 2 · Sport",
    "Automobilclub Salzpass"
   ],
-  "zeile": 176,
+  "zeile": 208,
   "art": "zelle"
  },
  {
@@ -8174,7 +8236,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Norden-Verein Wiek"
   ],
-  "zeile": 192,
+  "zeile": 224,
   "art": "zelle"
  },
  {
@@ -8189,7 +8251,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Gälische Gesellschaft Firbrook"
   ],
-  "zeile": 206,
+  "zeile": 238,
   "art": "zelle"
  },
  {
@@ -8205,7 +8267,7 @@
    "Gälische Gesellschaft Firbrook",
    "Firbrook Pipe Band"
   ],
-  "zeile": 219,
+  "zeile": 251,
   "art": "zelle"
  },
  {
@@ -8220,7 +8282,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Ritterschaft vom Burghügel"
   ],
-  "zeile": 234,
+  "zeile": 266,
   "art": "zelle"
  },
  {
@@ -8235,7 +8297,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Laienbühne Firbrook"
   ],
-  "zeile": 256,
+  "zeile": 288,
   "art": "zelle"
  },
  {
@@ -8250,7 +8312,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Turmverein"
   ],
-  "zeile": 270,
+  "zeile": 302,
   "art": "zelle"
  },
  {
@@ -8265,7 +8327,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Grubenverein Candlewick"
   ],
-  "zeile": 284,
+  "zeile": 316,
   "art": "zelle"
  },
  {
@@ -8280,7 +8342,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Eisenbahnfreunde Firbrook"
   ],
-  "zeile": 298,
+  "zeile": 330,
   "art": "zelle"
  },
  {
@@ -8295,7 +8357,7 @@
    "Kapitel 4 · Natur und Land",
    "Kleingartenverein Firbrook"
   ],
-  "zeile": 314,
+  "zeile": 346,
   "art": "zelle"
  },
  {
@@ -8310,7 +8372,7 @@
    "Kapitel 4 · Natur und Land",
    "Angelverein Firwater"
   ],
-  "zeile": 328,
+  "zeile": 360,
   "art": "zelle"
  },
  {
@@ -8325,7 +8387,7 @@
    "Kapitel 4 · Natur und Land",
    "Imkerverein Firbrook und Tal"
   ],
-  "zeile": 342,
+  "zeile": 374,
   "art": "zelle"
  },
  {
@@ -8340,7 +8402,7 @@
    "Kapitel 4 · Natur und Land",
    "Käsergilde vom Tal"
   ],
-  "zeile": 356,
+  "zeile": 388,
   "art": "zelle"
  },
  {
@@ -8355,7 +8417,7 @@
    "Kapitel 4 · Natur und Land",
    "Landfrauen Firbrook und Tal"
   ],
-  "zeile": 374,
+  "zeile": 406,
   "art": "zelle"
  },
  {
@@ -8370,7 +8432,7 @@
    "Kapitel 5 · Jugend",
    "Pfadfinderstamm Firbrook"
   ],
-  "zeile": 390,
+  "zeile": 422,
   "art": "zelle"
  },
  {
@@ -8385,7 +8447,7 @@
    "Kapitel 6 · Chöre und Musik",
    "Blaskapelle Neelville"
   ],
-  "zeile": 406,
+  "zeile": 438,
   "art": "zelle"
  },
  {
@@ -8400,7 +8462,7 @@
    "Kapitel 6 · Chöre und Musik",
    "Blaskapelle Neelville"
   ],
-  "zeile": 407,
+  "zeile": 439,
   "art": "zelle"
  },
  {
@@ -8415,7 +8477,7 @@
    "Kapitel 6 · Chöre und Musik",
    "Kirchenchor St. Dónal der Unterstadt"
   ],
-  "zeile": 421,
+  "zeile": 453,
   "art": "zelle"
  },
  {
@@ -8430,7 +8492,7 @@
    "Kapitel 6 · Chöre und Musik",
    "Kirchenchor St. Dónal der Unterstadt"
   ],
-  "zeile": 422,
+  "zeile": 454,
   "art": "zelle"
  },
  {
@@ -8445,7 +8507,7 @@
    "Kapitel 6 · Chöre und Musik",
    "Kirchenchor Neelville"
   ],
-  "zeile": 436,
+  "zeile": 468,
   "art": "zelle"
  },
  {
@@ -8460,7 +8522,7 @@
    "Kapitel 6 · Chöre und Musik",
    "Kirchenchor Neelville"
   ],
-  "zeile": 437,
+  "zeile": 469,
   "art": "zelle"
  },
  {
@@ -8475,7 +8537,7 @@
    "Kapitel 7 · Gruppen und Runden",
    "Stammtisch der Fischerfamilien"
   ],
-  "zeile": 453,
+  "zeile": 485,
   "art": "zelle"
  },
  {
@@ -8490,7 +8552,7 @@
    "Kapitel 7 · Gruppen und Runden",
    "Stammtisch der Ehemaligen"
   ],
-  "zeile": 466,
+  "zeile": 498,
   "art": "zelle"
  },
  {
@@ -8505,7 +8567,7 @@
    "Kapitel 7 · Gruppen und Runden",
    "Stammtisch der Feuerwehrleute"
   ],
-  "zeile": 479,
+  "zeile": 511,
   "art": "zelle"
  },
  {
@@ -15957,6 +16019,20 @@
   "art": "zelle"
  },
  {
+  "name": "Keren Gauvin",
+  "alter": 42,
+  "rolle": "Hintergassen",
+  "text": "",
+  "band": "Ortsband_Glenhaven",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Glenhaven",
+   "7 · Menschen"
+  ],
+  "zeile": 276,
+  "art": "zelle"
+ },
+ {
   "name": "Lorna Tizzard",
   "alter": 61,
   "rolle": "Hintergassen",
@@ -15967,7 +16043,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 276,
+  "zeile": 277,
   "art": "zelle"
  },
  {
@@ -15981,7 +16057,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 277,
+  "zeile": 278,
   "art": "zelle"
  },
  {
@@ -15995,7 +16071,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 278,
+  "zeile": 279,
   "art": "zelle"
  },
  {
@@ -16009,7 +16085,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 279,
+  "zeile": 280,
   "art": "zelle"
  },
  {
@@ -16023,7 +16099,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 280,
+  "zeile": 281,
   "art": "zelle"
  },
  {
@@ -16037,7 +16113,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 281,
+  "zeile": 282,
   "art": "zelle"
  },
  {
@@ -16051,7 +16127,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 282,
+  "zeile": 283,
   "art": "zelle"
  },
  {
@@ -16065,7 +16141,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 283,
+  "zeile": 284,
   "art": "zelle"
  },
  {
@@ -16079,7 +16155,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 284,
+  "zeile": 285,
   "art": "zelle"
  },
  {
@@ -16093,7 +16169,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 285,
+  "zeile": 286,
   "art": "zelle"
  },
  {
@@ -16107,7 +16183,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 286,
+  "zeile": 287,
   "art": "zelle"
  },
  {
@@ -16121,7 +16197,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 287,
+  "zeile": 288,
   "art": "zelle"
  },
  {
@@ -16135,7 +16211,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 288,
+  "zeile": 289,
   "art": "zelle"
  },
  {
@@ -16149,7 +16225,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 289,
+  "zeile": 290,
   "art": "zelle"
  },
  {
@@ -16163,7 +16239,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 290,
+  "zeile": 291,
   "art": "zelle"
  },
  {
@@ -16177,7 +16253,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 291,
+  "zeile": 292,
   "art": "zelle"
  },
  {
@@ -16191,7 +16267,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 292,
+  "zeile": 293,
   "art": "zelle"
  },
  {
@@ -16205,7 +16281,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 293,
+  "zeile": 294,
   "art": "zelle"
  },
  {
@@ -16219,7 +16295,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 294,
+  "zeile": 295,
   "art": "zelle"
  },
  {
@@ -16233,7 +16309,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 295,
+  "zeile": 296,
   "art": "zelle"
  },
  {
@@ -16666,6 +16742,20 @@
   "art": "zelle"
  },
  {
+  "name": "Brice Fleury",
+  "alter": 55,
+  "rolle": "Gassen",
+  "text": "",
+  "band": "Ortsband_Neelville",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Neelville",
+   "7 · Menschen"
+  ],
+  "zeile": 288,
+  "art": "zelle"
+ },
+ {
   "name": "Marit Ek",
   "alter": 48,
   "rolle": "Höfe",
@@ -16676,7 +16766,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 288,
+  "zeile": 289,
   "art": "zelle"
  },
  {
@@ -16690,7 +16780,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 289,
+  "zeile": 290,
   "art": "zelle"
  },
  {
@@ -16704,7 +16794,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 290,
+  "zeile": 291,
   "art": "zelle"
  },
  {
@@ -16718,7 +16808,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 291,
+  "zeile": 292,
   "art": "zelle"
  },
  {
@@ -16732,7 +16822,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 292,
+  "zeile": 293,
   "art": "zelle"
  },
  {
@@ -16746,7 +16836,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 293,
+  "zeile": 294,
   "art": "zelle"
  },
  {
@@ -16760,7 +16850,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 294,
+  "zeile": 295,
   "art": "zelle"
  },
  {
@@ -16774,7 +16864,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 295,
+  "zeile": 296,
   "art": "zelle"
  },
  {
@@ -16788,7 +16878,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 296,
+  "zeile": 297,
   "art": "zelle"
  },
  {
@@ -16802,7 +16892,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 297,
+  "zeile": 298,
   "art": "zelle"
  },
  {
@@ -16816,7 +16906,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 298,
+  "zeile": 299,
   "art": "zelle"
  },
  {
@@ -16830,7 +16920,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 299,
+  "zeile": 300,
   "art": "zelle"
  },
  {
@@ -16844,7 +16934,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 300,
+  "zeile": 301,
   "art": "zelle"
  },
  {
@@ -16858,7 +16948,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 301,
+  "zeile": 302,
   "art": "zelle"
  },
  {
@@ -16872,7 +16962,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 302,
+  "zeile": 303,
   "art": "zelle"
  },
  {
@@ -16886,7 +16976,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 303,
+  "zeile": 304,
   "art": "zelle"
  },
  {
@@ -16900,7 +16990,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 304,
+  "zeile": 305,
   "art": "zelle"
  },
  {

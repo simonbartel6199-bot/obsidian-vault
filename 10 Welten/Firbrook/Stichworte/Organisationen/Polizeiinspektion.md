@@ -151,6 +151,7 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
   - [[Terminkalender#April]]
   - [[Terminkalender#Mai]]
   - [[Terminkalender#Juni]]
+  - [[Terminkalender#Dezember]]
 - [[Terminregister]]
   - [[Terminregister#Frühling]]
   - [[Terminregister#3 · Ohne Rahmen]]

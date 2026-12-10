@@ -374,7 +374,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **1. Samstag im September, Freitag bis Montag — Kerwe zur Kirchweih der Feldkirche: Kerwebaum, Fahrgeschäfte, am Sonntag der Kerweumzug** · Festwiese · evangelische Gemeinde Kirchacker mit den Leuten von Kirchacker, Schausteller · *formelbasiert* · für alle
 
-**1. Samstag im September, am Kerwesamstag, 9 Uhr — Radrennen zur Kerwe: durch den Kessel nach Glenhaven und zurück, dann über die Passstraße auf den Salzpass und wieder hinunter; Start und Ziel an der Festwiese** · Festwiese, Glenhaven, Passstraße zum Salzpass · Stadt, Amt 40 · *formelbasiert* · für alle am Weg *(Entwurf)*
+**Kerwemontag, Montag nach dem 1. Samstag im September, ab 15 Uhr — Radrennen zum Abschluss der Kerwe: durch den Kessel nach Glenhaven und zurück, dann über die Passstraße auf den Salzpass und wieder hinunter; Start und Ziel an der Festwiese** · Festwiese, Glenhaven, Passstraße zum Salzpass · Stadt, Amt 40 · *formelbasiert* · für alle am Weg *(Entwurf)*
 
 **2. Sonntag im September — Tag des offenen Denkmals** · Kathedrale, Burg, Roter Turm, Speicher und Fachwerk · Stadt mit Dombauhütte, Stiftung der Burgherren und Turmverein · *formelbasiert* · für alle
 
@@ -574,7 +574,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **25. Dezember — Gottesdienst mit dem ganzen Hauptgeläut** · Kathedrale · Kathedrale · *fest* · für alle
 
-**Erstes Wochenende nach Weihnachten (Samstag zwischen 27. Dezember und 2. Januar und der Sonntag danach) — Stadtturnier im Hallenfußball auf dem Kleinfeld: die Mannschaften des Firbrook Athletic 1900 e. V. ohne die Profis, der FC Klosterbrunn, die Vereine der Dörfer, Freizeitmannschaften und Mannschaften aus Betrieben und Behörden** · Rosalie-Bouchard-Arena (ST-35) · Firbrook Athletic 1900 e. V. und FC Klosterbrunn im Wechsel · *formelbasiert* · für alle *(Entwurf)*
+**Erstes Wochenende nach Weihnachten (Samstag zwischen 27. Dezember und 2. Januar und der Sonntag danach) — Stadtturnier im Hallenfußball auf dem Kleinfeld: die Mannschaften des Firbrook Athletic 1900 e. V. ohne die Profis, des FC Klosterbrunn, der SG Glenhaven-Candlewick und des SV Neelville, die Freizeitmannschaften und Mannschaften von Feuerwehr, Polizeiinspektion, Maltesern, Stadtwerken, Stadtverwaltung, Bau Duffy, Glenhaven Ring GmbH, den Brüdern der Abtei St. Johannes und dem Schulzentrum der MacCorquodale-Schulen** · Rosalie-Bouchard-Arena (ST-35) · Firbrook Athletic 1900 e. V. und FC Klosterbrunn im Wechsel · *formelbasiert* · für alle *(Entwurf)*
 
 #### Silvester
 

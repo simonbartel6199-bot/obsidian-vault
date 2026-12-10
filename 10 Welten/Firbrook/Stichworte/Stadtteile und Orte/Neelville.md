@@ -30,8 +30,8 @@ Neelville liegt auf der besten Weide des Tals, gerodet von einer Familie, die de
 - Organisationen: [[Freiwillige Feuerwehr Neelville]] · [[Rettungsdienst der Stadt]] · [[Stadtverwaltung Firbrook]] · [[Stadtwerke]]
 - Bauwerke: [[Café und Restaurant (Neelville)]] · [[Caisteal Nèill (Neelville)]] · [[Das Bauerndorf mit seinen Bauernhöfen und Hofläden (Neelville)]] · [[Feuerwehrhaus (Neelville)]] · [[Kirche mit Kirchhof (Neelville)]] · [[Rathaus (Neelville)]]
 
-## Personen (44)
-[[Clémence Brion]] · [[Henrik Brodersen]] · [[Ivar Brun]] · [[Nolwenn Brun]] · [[Ragnhild Brun]] · [[Lars Detlefsen]] · [[Aurélie Dupuis]] · [[Gunnar Ek]] · [[Marit Ek]] · [[Ole Ek]] · [[Céline Faure]] · [[Amaury Fitz-Néel]] · [[Annaig Le Floch]] · [[Émile Fournier]] · [[Jonna Garnier]] · [[Eirik Hansen]] · [[Arvid Holm]] · [[Solveig Iversen]] · [[Gregor Janisch]] · [[Keno Johannsen]] · [[Aideen Lambert]] · [[Elouan Lambert]] · [[Torin Lambert]] · [[Marthe Lefebvre]] · [[Matthieu Leroux]] · [[Benoît Lévesque]] · [[Laure Marchand]] · [[Bente Martens]] · [[Florent Masson]] · [[Henri Masson]] · [[Leif Ohrt]] · [[Idun Paulsen]] · [[Agathe Perrin]] · [[Armand Roche]] · [[Estelle Roche]] · [[Margot Roche]] · [[Ylva Rousseau]] · [[Nadège Roussel]] · [[Dirk Tator]] · [[Rhona Thibault]] · [[Mireille Vidal]] · [[Freya Wiese]] · [[Tjorben Wiese]] · [[Ben Zin]]
+## Personen (45)
+[[Clémence Brion]] · [[Henrik Brodersen]] · [[Ivar Brun]] · [[Nolwenn Brun]] · [[Ragnhild Brun]] · [[Lars Detlefsen]] · [[Aurélie Dupuis]] · [[Gunnar Ek]] · [[Marit Ek]] · [[Ole Ek]] · [[Céline Faure]] · [[Amaury Fitz-Néel]] · [[Brice Fleury]] · [[Annaig Le Floch]] · [[Émile Fournier]] · [[Jonna Garnier]] · [[Eirik Hansen]] · [[Arvid Holm]] · [[Solveig Iversen]] · [[Gregor Janisch]] · [[Keno Johannsen]] · [[Aideen Lambert]] · [[Elouan Lambert]] · [[Torin Lambert]] · [[Marthe Lefebvre]] · [[Matthieu Leroux]] · [[Benoît Lévesque]] · [[Laure Marchand]] · [[Bente Martens]] · [[Florent Masson]] · [[Henri Masson]] · [[Leif Ohrt]] · [[Idun Paulsen]] · [[Agathe Perrin]] · [[Armand Roche]] · [[Estelle Roche]] · [[Margot Roche]] · [[Ylva Rousseau]] · [[Nadège Roussel]] · [[Dirk Tator]] · [[Rhona Thibault]] · [[Mireille Vidal]] · [[Freya Wiese]] · [[Tjorben Wiese]] · [[Ben Zin]]
 
 ## Fundstellen
 - [[Ortsband_Neelville]]
@@ -46,6 +46,7 @@ Neelville liegt auf der besten Weide des Tals, gerodet von einer Familie, die de
 - [[Buch_der_Menschen_Doerfer]]
   - [[Buch_der_Menschen_Doerfer#Neelville]]
 - [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#SV Neelville]]
   - [[Buch_der_kleinen_Vereine#Blaskapelle Neelville]]
   - [[Buch_der_kleinen_Vereine#Kirchenchor Neelville]]
 - [[Fuhrparkdokument_Feuerwehr]]

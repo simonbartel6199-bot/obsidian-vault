@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1402,
+ "naechste": 1404,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -14031,6 +14031,26 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Geschäftsführerin der Arena GmbH; Arena und Arenapark"
+  },
+  {
+   "id": "FB-P-01402",
+   "seit": "2026-12-10",
+   "name": "Keren Gauvin",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Keren Gauvin.md",
+   "geburtsjahr": 1984,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vorsitzende der SG Glenhaven-Candlewick; Vorsitz; Hintergassen"
+  },
+  {
+   "id": "FB-P-01403",
+   "seit": "2026-12-10",
+   "name": "Brice Fleury",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Brice Fleury.md",
+   "geburtsjahr": 1971,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vorsitzender des SV Neelville; Vorsitz; Gassen"
   }
  ],
  "weltjahr": 2026,

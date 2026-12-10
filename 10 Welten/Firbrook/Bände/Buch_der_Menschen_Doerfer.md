@@ -74,6 +74,8 @@ Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hil
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Glenhaven, Abschnitt 2.2.*
 
+**Keren Gauvin (42), Vorsitzende der SG Glenhaven-Candlewick** — Vermessungstechnikerin im Bauamt der Stadt; kreidet die Linien des Platzes selbst ab, mit dem Maßband ihres Amtes. Will eine Frauenmannschaft gründen. *(Entwurf)*
+
 ### Höfe
 
 *fünf Ranches am Ortsrand mit Blockhaus, roter Scheune, Stall und Koppeln*
@@ -181,6 +183,8 @@ Vidal kauft den Käse bei den Eks, Fournier bedient bei ihr. Janisch spielt in d
 Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen schmiedet die Gitter davor, Johannsen baut die Bänke am Anger bei Leif Ohrt. Martens hilft bei den Eks, Le Floch verkauft dort ihren Honig. Leroux plante die Ladesäulen bei Ben Zin. Lefebvre strickt die Socken, die Tjorben Wiese zur Übung trägt.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neelville, Abschnitt 2.2.*
+
+**Brice Fleury (55), Vorsitzender des SV Neelville** — Landmaschinenmechaniker; war dreißig Jahre Torwart der Reserve und mäht den Platz mit einem Traktor, den er selbst wieder aufgebaut hat. Spart für den Verein auf Flutlicht. *(Entwurf)*
 
 ### Höfe
 

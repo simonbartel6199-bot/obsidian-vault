@@ -319,7 +319,7 @@
 | ✓ Erntedankgottesdienst mit dem Kirchenchor Neelville | Erntedank *(Tag offen)* | Gastgarten des Cafés und Restaurants am Anger, Neelville | Kirchenchor Neelville mit Pfarrerin Ylva Rousseau | Buch der Menschen der Dörfer, Buch der kleinen Vereine |
 | ✓ Offene Speicher: Ateliers und Werkstätten offen | erstes Oktoberwochenende, Samstag und Sonntag | Speicherufer, Ringbrücke, Gassen der Neustadt, Fischerwiek | Ateliers und Werkstätten der Stadt | TB KuM 7 |
 | ✓ Jahreshauptübung der Feuerwehr, öffentlich | vierter Samstag im September, 14 Uhr | wechselndes Objekt | Feuerwehr Firbrook | OB Fw 11 |
-| ✓ Radrennen zur Kerwe durch den Kessel und über den Salzpass *(Entwurf)* | Kerwesamstag, 1. Samstag im September | Festwiese, Glenhaven, Passstraße zum Salzpass | Stadt, Amt 40 | Terminkalender 2 |
+| ✓ Radrennen zur Kerwe durch den Kessel und über den Salzpass *(Entwurf)* | Kerwemontag ab 15 Uhr, zum Abschluss der Kerwe | Festwiese, Glenhaven, Passstraße zum Salzpass | Stadt, Amt 40 | Terminkalender 2 |
 | ✓ Marathon mit Halbmarathon, 10-km-Lauf und Kinderlauf *(Entwurf)* | 3. Sonntag im September | Hauptplatz, Glenhaven, Neelville, Kurpark | TV Firbrook 1848 | Terminkalender 2 |
 | ✓ Ringlauf auf der Rennstrecke *(Entwurf)* | 1. Samstag im Oktober | Rennstrecke | TV Firbrook 1848 | Terminkalender 2 |
 

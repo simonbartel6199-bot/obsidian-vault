@@ -273,6 +273,7 @@ Die Menschen von Glenhaven stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Hintergassen | Christian Steifen (45), Dachdecker |
 | Hintergassen | Niamh Snook (24), Pflegerin im Krankenhaus |
 | Hintergassen | Trevor Noseworthy (63), Straßenbahnfahrer im Ruhestand |
+| Hintergassen | Keren Gauvin (42), Vermessungstechnikerin, Vorsitzende der SG Glenhaven-Candlewick *(Entwurf)* |
 | Hintergassen | Lorna Tizzard (61), Quilterin |
 | Hintergassen | Brett Rowe (43), Elektriker bei den Stadtwerken |
 | Hintergassen | Gabrielle Pittman (38), Lehrerin an einer Grundschule in der Stadt |

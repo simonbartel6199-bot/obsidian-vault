@@ -186,6 +186,7 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
   - [[Terminkalender#Januar]]
   - [[Terminkalender#Oktober]]
   - [[Terminkalender#November]]
+  - [[Terminkalender#Dezember]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
   - [[Terminregister#Herbst]]

@@ -46,6 +46,7 @@ Candlewick wurde von den Enkeln der Ausgewanderten von 1817 gegründet, hoch obe
 - [[Buch_der_Menschen_Doerfer]]
   - [[Buch_der_Menschen_Doerfer#Candlewick]]
 - [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#SG Glenhaven-Candlewick]]
   - [[Buch_der_kleinen_Vereine#Grubenverein Candlewick]]
 - [[Fuhrparkdokument_Feuerwehr]]
   - [[Fuhrparkdokument_Feuerwehr#9 · Dorfwehr Candlewick]]
