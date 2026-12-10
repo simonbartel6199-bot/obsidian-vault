@@ -115,7 +115,7 @@
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle |
 |---|---|---|---|---|
 | ✓ Zeit des Weihnachtsschmucks in der Stadt | Advent | ganze Stadt | Stadt | GK |
-| ✓ Der lebendige Adventskalender *(Entwurf)* | 1. bis 24. Dezember, täglich 18 Uhr | wechselnd in der Stadt | die Kirchengemeinden der Stadt | TB WuA 9 |
+| ✓ Der lebendige Adventskalender | 1. bis 24. Dezember, täglich 18 Uhr | wechselnd in der Stadt | die Kirchengemeinden der Stadt | TB WuA 9 |
 | ✓ Weihnachtsmarkt der Stadt | Samstag vor dem ersten Advent bis Heiligabend 14 Uhr; Eröffnung um 17 Uhr mit dem Einschalten der Lichter; Mo–Do 11–21, Fr–Sa 11–22, So 11–20, Heiligabend 10–14 Uhr | Hauptplatz, Zunftgasse, Isobelgasse, Litumaraplatz | Stadt, Amt 80 Wirtschaft und Tourismus | Stadtbuch 3a, Viertelband Neustadt 8 |
 | Christbäume für die Stadt fällen | Ende November | Stadtwald; rund zehn große Tannen für Kathedrale, Weihnachtsmärkte und Plätze; der Baum im Brunnen aus dem Bergwald am Talrand | Revier Stadtwald | TB LAF 10 |
 | ✓ Weihnachtsbeleuchtung | Samstag vor dem 1. Advent bis 7. Januar; täglich ab Dämmerung bis 23 Uhr, Heiligabend und Silvester die ganze Nacht | ganze Stadt | Stadtwerke | TB WuA 8 |

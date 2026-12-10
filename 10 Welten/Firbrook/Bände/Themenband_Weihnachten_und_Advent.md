@@ -372,7 +372,7 @@ Die Bäume kommen Ende November nach dem Fällen im Stadtwald in die Stadt. Alle
 
 **Das Lied der Säumer.** Jeden Abend um sechs spielt das Glockenspiel der Kathedrale Weihnachtslieder über den Hauptplatz, zum Schluss das Lied der Säumer, und die Leute bleiben auf dem Markt stehen, bis es verklungen ist.
 
-**Der lebendige Adventskalender.** *(Entwurf)* Die Kirchengemeinden der Stadt richten ihn gemeinsam aus: die Kathedrale St. Nikolaus, die Kirche der Unterstadt, die Gärtnerkirche, die Feldkirche und die Freie evangelische Gemeinde. Vom 1. bis zum 23. Dezember öffnet jeden Abend um 18 Uhr ein Haus, eine Werkstatt oder ein Verein in der Stadt ein geschmücktes Fenster mit der Zahl des Tages. Ein Lied, eine kurze Geschichte oder ein Gebet, danach etwas Warmes und ein kleines Erlebnis; nach einer halben Stunde ist es vorbei. Wer etwas mitbringt, legt es in den Korb für den Speicherbrauch. Den Plan hängen die Gemeinden im November in den Kirchen aus.
+**Der lebendige Adventskalender.** Die Kirchengemeinden der Stadt richten ihn gemeinsam aus: die Kathedrale St. Nikolaus, die Kirche der Unterstadt, die Gärtnerkirche, die Feldkirche und die Freie evangelische Gemeinde. Vom 1. bis zum 23. Dezember öffnet jeden Abend um 18 Uhr ein Haus, eine Werkstatt oder ein Verein in der Stadt ein geschmücktes Fenster mit der Zahl des Tages. Ein Lied, eine kurze Geschichte oder ein Gebet, danach etwas Warmes und ein kleines Erlebnis; nach einer halben Stunde ist es vorbei. Wer etwas mitbringt, legt es in den Korb für den Speicherbrauch. Den Plan hängen die Gemeinden im November in den Kirchen aus.
 
 | Tag | Wo | Gastgeber | Was es gibt |
 |---|---|---|---|

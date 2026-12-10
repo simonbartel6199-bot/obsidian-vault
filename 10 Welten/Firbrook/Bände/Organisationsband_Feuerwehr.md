@@ -640,7 +640,7 @@ Bei langen und großen Einsätzen kümmert sich der **Förderverein** um die Ang
 | **Martinsfeuer und Martinsumzug** | fest | 11. November | ab 17:00 | jährlich wechselnd auf dem Stadtplatz und auf der Burg; abgesichert von der Wehr |
 | **Jahreshauptversammlung** | formelbasiert | 4. Freitag im November | 19:00 | Hauptwache |
 | **Glühweinstand** | beweglich | an den vier Adventswochenenden; unter der Woche ab 17:00 (Themenband Weihnachten und Advent 4); der Erlös geht an die Jugendfeuerwehr und die eigene Kasse | ab 15:00 | Weihnachtsmarkt |
-| **Lebendiger Adventskalender** *(Entwurf)* | fest | 19. Dezember; Jugendfeuerwehr und Ehrenabteilung, die Aktiven stehen am Glühweinstand (Themenband Weihnachten und Advent 9) | 18:00 | Hauptwache, Fahrzeughalle |
+| **Lebendiger Adventskalender** | fest | 19. Dezember; Jugendfeuerwehr und Ehrenabteilung, die Aktiven stehen am Glühweinstand (Themenband Weihnachten und Advent 9) | 18:00 | Hauptwache, Fahrzeughalle |
 | **Christbaumsammlung** der Jugendfeuerwehr | formelbasiert | Samstag nach Dreikönig | ab 9:00 | ganze Stadt (Themenband Weihnachten und Advent 8) |
 | **Silvesterbereitschaft** | fest | 31. Dezember | 18:00 bis 1. Januar 06:00 | Hauptwache |
 
