@@ -461,3 +461,9 @@
 | Kindergottesdienst | Heiligabend; jedes Jahr | *(offen)* | *(offen)* | Themenband Kirchen und Glaube 5 | Zeitangabe · Gottesdienst | Wibke Regan (36), Älteste, Kinder, Jugend und Familien — Erzieherin; leitet den Kindergottesdienst und das Krippenspiel an Heiligabend, bei dem jedes Jahr ein Gartenfelder Schaf mi… |
 | Fußballturnier | im Sommer | *(offen)* | *(offen)* | Themenband Kirchen und Glaube 5 | Zeitangabe · Sport | Leon Bryant (34), Ältester, Kinder, Jugend und Familien — Jugendtrainer; leitet die Jugendgruppe im Gemeindehaus und hält mit den Konfirmanden im Sommer ein Fußballturnier gegen di… |
 | Familienfest | *(offen)* | *(offen)* | *(offen)* | Themenband Kirchen und Glaube 6 | Veranstaltungswort · Fest | Corey Holm (44), Ältester, Kasse und Gebäude — Bootsbauer; hat die Bänke der weißen Kirche so umgebaut, dass sie sich für das Familienfest zur Seite klappen lassen, und baut sie da… |
+
+### Aus Oeffentliches Netz · 2026-12-10
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| NVW3 · Dampfzug, Burgfest und Gäste | *(offen)* | *(offen)* | *(offen)* | Oeffentliches Netz 3 | Name · Fest | NVW3 · Dampfzug, Burgfest und Gäste (rein wirtschaftlich) |
