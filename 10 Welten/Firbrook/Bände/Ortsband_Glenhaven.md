@@ -69,7 +69,7 @@ Nach dem Jahr ohne Sommer verlassen viele Familien den Kessel, unter ihnen die F
 
 ### 1926 — Der Hockey Club geht in die Stadt
 
-Seit den 1890er-Jahren spielt Glenhaven jeden Winter auf dem Miner's Lake gegen Candlewick. Nach dem Wegzug der Candlewicker fehlen dem Glenhaven Hockey Club die Gegner; 1926 geht er im Candlewick HC auf. Heute spielen die beiden Dörfer wieder jeden Winter am zweiten Sonntag im Februar auf dem Miner's Lake gegeneinander, wenn das Eis trägt. *(Entwurf)*
+Seit den 1890er-Jahren spielt Glenhaven jeden Winter auf dem Miner's Lake gegen Candlewick. Nach dem Wegzug der Candlewicker fehlen dem Glenhaven Hockey Club die Gegner; 1926 geht er im Candlewick HC auf. Heute spielen die beiden Dörfer wieder jeden Winter am zweiten Sonntag im Februar auf dem Miner's Lake gegeneinander, wenn das Eis trägt.
 
 **Was das bedeutet:** Die beiden Dörfer, verwandt seit den Rückkehrern, spielen seitdem in einer Mannschaft (Vereinsbuch Eishockey).
 

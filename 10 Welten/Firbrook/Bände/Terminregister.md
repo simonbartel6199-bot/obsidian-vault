@@ -6,7 +6,7 @@
 
 **Felder je Eintrag:** Termin · Rahmen (ungefähr, wenn es schon einen gibt) · Ort · Ausrichter · Fundstelle. **Daten werden noch nicht gesetzt**; Terminart (formelbasiert, fest, beweglich, lose) und Formel folgen mit dem Terminkalender.
 
-**Kennzeichnung:** ✓ = im Terminkalender vergeben, damit nichts doppelt vergeben wird *(Entwurf)*; *(offen)* = noch kein Rahmen oder kein Ausrichter. **Abkürzungen der Fundstellen:** GF = Gebäudeführer · BWB = Bauwerksbuch · SB = Stadtband · NK = Natur-und-Klimaband · GK = Gestaltungskatalog · SL = Sammelliste · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · OB SW = Organisationsband Stadtwerke · OB Pol = Organisationsband Polizei · OB BW = Organisationsband Bergwacht.
+**Kennzeichnung:** ✓ = im Terminkalender vergeben, damit nichts doppelt vergeben wird; *(offen)* = noch kein Rahmen oder kein Ausrichter. **Abkürzungen der Fundstellen:** GF = Gebäudeführer · BWB = Bauwerksbuch · SB = Stadtband · NK = Natur-und-Klimaband · GK = Gestaltungskatalog · SL = Sammelliste · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · OB SW = Organisationsband Stadtwerke · OB Pol = Organisationsband Polizei · OB BW = Organisationsband Bergwacht.
 
 **Beschreibungen stehen nicht hier**, sondern in der Fundstelle (Leitfaden Register und Chroniken, Abschnitt 2 und 5).
 
@@ -302,7 +302,7 @@
 | ✓ Tag der offenen Tür der Feuerwehr | 1. Sonntag im Oktober, 10:00–17:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 11 |
 | ✓ Tag der offenen Tür im Heizkraftwerk | *(offen)* | Heizkraftwerk, Isabeaustraße 31 | Stadtwerke | OB SW 1, 8 |
 | ✓ Martinsfeuer und Martinsumzug | 11. November ab 17:00 | jährlich wechselnd Stadtplatz und Burg | Stadt; abgesichert von der Feuerwehr | OB Fw 11 |
-| ✓ Gedenken an die Verschleppten des Raben, die Pfarrerin liest die überlieferten Namen *(Entwurf)* | 1. Sonntag im November | Neelville, Stein neben dem Kirchhoftor | Pfarrerin Ylva Rousseau | Ortsband Neelville |
+| ✓ Gedenken an die Verschleppten des Raben, die Pfarrerin liest die überlieferten Namen | 1. Sonntag im November | Neelville, Stein neben dem Kirchhoftor | Pfarrerin Ylva Rousseau | Ortsband Neelville |
 | ✓ Lichter an den Pestgräbern von 1566 | Allerseelen, 2. November, abends | Kirchacker, Kirchhof der Feldkirche | Leute von Kirchacker | Viertelband Kirchacker 2 |
 | ✓ NFL-Draft | nach dem Finale der Playoffs | *(Ort offen)* | National Football League | Ligenband 1 |
 | ✓ Skibörse | im November *(Tag offen)* | Talstation der Seilbahn (ST-46) | SC Firbrook | Buch der kleinen Vereine |
