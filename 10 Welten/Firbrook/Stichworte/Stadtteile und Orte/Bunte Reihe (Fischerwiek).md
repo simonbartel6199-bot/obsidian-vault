@@ -55,7 +55,7 @@ Ringsum die Bunte Reihe, das Wohnviertel von 1895–1960.
   - [[Oertliches_Netz_Fischerwiek#Das Luciafest]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
-  - [[Terminregister#Aus Themenband Wirtschaft und Handel · 2026-12-08]]
+  - [[Terminregister#Frühling]]
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]
   - [[Themenband_Bildung#4 · Berufliche Bildung]]

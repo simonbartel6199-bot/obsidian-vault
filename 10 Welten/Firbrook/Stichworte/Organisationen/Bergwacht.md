@@ -132,8 +132,6 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Ortsband_Glenhaven#Wer von auswärts kommt]]
 - [[Terminregister]]
   - [[Terminregister#Frühling]]
-  - [[Terminregister#Aus Organisationsband Bergwacht · 2026-12-07]]
-  - [[Terminregister#Aus Organisationsband Bergbahnen · 2026-12-07]]
 - [[Themenband_Gesundheitsversorgung]]
   - [[Themenband_Gesundheitsversorgung#1 · Überblick]]
   - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

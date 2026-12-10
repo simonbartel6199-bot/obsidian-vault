@@ -84,8 +84,6 @@ Hochschule für Theologie der Abtei St. Johannes in Klosterbrunn.
   - [[Stadtbuch#Einrichtungen]]
   - [[Stadtbuch#Ver- und Entsorgung]]
   - [[Stadtbuch#Die öffentliche Hand]]
-- [[Terminregister]]
-  - [[Terminregister#Aus Themenband Weihnachten und Advent · 2026-12-09]]
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#1 · Überblick]]
   - [[Themenband_Bildung#4 · Berufliche Bildung]]

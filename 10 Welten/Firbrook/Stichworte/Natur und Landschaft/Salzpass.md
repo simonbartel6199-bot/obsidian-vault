@@ -102,7 +102,6 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - [[Stadtbuch#Verkehr]]
 - [[Terminregister]]
   - [[Terminregister#Sommer]]
-  - [[Terminregister#Aus Geschichtsbuch · 2026-12-03]]
 - [[Themenband_Behoerden]]
   - [[Themenband_Behoerden#7 · Straßen und Pässe]]
 - [[Themenband_Gesundheitsversorgung]]

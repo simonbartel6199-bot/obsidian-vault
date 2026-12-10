@@ -3,7 +3,7 @@ typ: veranstaltung
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-wann: "im Sommer jeden Sonntag; jeden Morgen"
+wann: "im Sommer jeden Sonntag"
 quelle: ["Terminregister"]
 tags: [firbrook, stichwort, veranstaltung, entwurf]
 ---
@@ -15,10 +15,9 @@ tags: [firbrook, stichwort, veranstaltung, entwurf]
 Kurkonzert im Musikpavillon
 
 ## Stichworte
-- Kurkonzert im Musikpavillon · Rahmen: im Sommer jeden Sonntag
-- Kurkonzert im Musikpavillon · Ort: Kurpark
-- Kurkonzert im Musikpavillon · Ausrichter: Kurverwaltung
-- Kurkonzerte · Rahmen: jeden Morgen
+- Rahmen: im Sommer jeden Sonntag
+- Ort: Kurpark
+- Ausrichter: Kurverwaltung
 - Hat die Kurkonzerte wieder an jedem Sonntag eingeführt und trinkt jeden Morgen als Erste ein Glas aus dem Brunnen im Brunnenhaus, „damit ich weiß, wovon ich rede“.
 - Der Neujahrsempfang steht im Kulturhaushalt, die Kurkonzerte im Haushalt der Kur.
 - Sonntags das Hochamt im Kloster, danach das Klostercafé; nachmittags Kurkonzert im Musikpavillon, Spaziergang am Mönchsufer oder hinauf zur Quelle.
@@ -30,7 +29,6 @@ Kurkonzert im Musikpavillon
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Sommer]]
-  - [[Terminregister#Aus Themenband Gesundheitsversorgung · 2026-12-07]]
 - [[Themenband_Gesundheitsversorgung]]
   - [[Themenband_Gesundheitsversorgung#9 · Die Kur an der Quelle]]
 - [[Themenband_Kultur_und_Medien]]

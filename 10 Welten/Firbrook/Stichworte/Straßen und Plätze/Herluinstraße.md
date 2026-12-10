@@ -55,7 +55,6 @@ die Südachse vom Südtor bis an den Bahnhofsplatz, die Prachtstraße des Vierte
   - [[Stadtbuch#Ver- und Entsorgung]]
 - [[Terminregister]]
   - [[Terminregister#Herbst]]
-  - [[Terminregister#Aus Themenband Wirtschaft und Handel · 2026-12-08]]
 - [[Themenband_Gesundheitsversorgung]]
   - [[Themenband_Gesundheitsversorgung#4 · Praxen und Apotheken in den Vierteln]]
   - [[Themenband_Gesundheitsversorgung#6 · Ambulante Pflege]]

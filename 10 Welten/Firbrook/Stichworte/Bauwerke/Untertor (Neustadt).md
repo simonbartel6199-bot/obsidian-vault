@@ -67,7 +67,6 @@ das Nordtor der Stadtmauer, Tor zur Unterstadt
   - [[Stadtbuch#Verwaltung und Ordnung]]
 - [[Terminregister]]
   - [[Terminregister#Wöchentlich]]
-  - [[Terminregister#Aus Themenband Sehenswuerdigkeiten und Tourismus · 2026-12-08]]
 - [[Themenband_Gesundheitsversorgung]]
   - [[Themenband_Gesundheitsversorgung#6 · Ambulante Pflege]]
   - [[Themenband_Gesundheitsversorgung#12 · Was quer liegt]]

@@ -26,8 +26,8 @@ Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirte
 - Fürst Moritasgos setzt sich allein zwischen die Herden und teilt die Almen mit Grenzsteinen.
 - Unterstand an der Ringstraße; an den Grenzsteinen des Moritasgos
 - Grenzbegang an den Grenzsteinen des Moritasgos, mit gemeinsamem Essen
-- Geschichte in Kürze. Um 700 der Almstreit, in dem Moritasgos sich zwischen die Herden setzt und die Almen teilt. 1053 werden die Aufständischen an den alten Grenzsteinen gehängt; s…
-- … weitere 3 Stellen in den Fundstellen
+- Moritasgos teilte sie um 700 zwischen Kessel und Vorland mit Grenzsteinen, die zum Teil noch stehen.
+- … weitere 2 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Polizeiinspektion]] · [[Esunertos]] · [[Vorland]] · [[Grenzsteine des Moritasgos (Gebirge)]]
@@ -42,6 +42,5 @@ Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirte
 - [[Ortsnamenregister#6 · Hütten]]
 - [[Ortsnamenregister#7 · Historische Orte]]
 - [[Terminregister#Sommer]]
-- [[Terminregister#Aus Themenband Land Alm und Forstwirtschaft · 2026-12-09]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft#1 · Überblick]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft#6 · Almrecht und die zwei Genossenschaften]]

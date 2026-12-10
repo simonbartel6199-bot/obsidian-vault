@@ -31,7 +31,6 @@ Sternfahrt der Seilbahn: Kabinen mit Kerzenlicht und Stern, abends bis 21 Uhr
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
-  - [[Terminregister#Aus Organisationsband Bergbahnen · 2026-12-07]]
 - [[Organisationsband_Bergbahnen]]
   - [[Organisationsband_Bergbahnen#6 · Personal]]
   - [[Organisationsband_Bergbahnen#9 · Abläufe]]

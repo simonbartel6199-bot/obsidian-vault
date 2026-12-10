@@ -24,6 +24,7 @@
 | Kurze Burgführung mit Aufzug | zweimal am Tag | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
 | Führung Boxen, Rennleitung, Zielturm | Dienstag bis Sonntag, zweimal am Tag, an Tagen ohne Veranstaltung | Rennstrecke | Glenhaven Ring GmbH | BWB Rennstrecke |
 | Clubhaus mit Restaurant | täglich | Rennstrecke | Glenhaven Ring GmbH | BWB Rennstrecke |
+| Stadtführung ab der Tourist-Information bis zum Rhiannonplatz, 1,5 Stunden; 8 €, mit Gästekarte 6 €, Kinder frei | täglich 11 Uhr, im Advent auch 15 Uhr | Tourist-Information, Hauptplatz 7 | Tourist-Information | TB ST 12 |
 
 ### Wöchentlich
 
@@ -49,6 +50,8 @@
 | Der Frühschoppen, Talk mit Leuten aus dem Tal | sonntags 10–13 Uhr | Antenne Firwater | Antenne Firwater | TB KuM 11 |
 | Heimspiele von Firbrook Athletic und Firbrook HK live im Radio | an Heimspieltagen | Stadion, Arena | Antenne Firwater | TB KuM 11 |
 | Ratssaal live: Sitzung des Stadtrats im Fernsehen | mittwochs ab 20:15 Uhr | Kanal 9 | Kanal 9 | TB KuM 12 |
+| Kinderführung „Der Säumer“ mit Philippa Stewart | mittwochs *(Zeit offen)* | Tourist-Information, Hauptplatz 7 | Tourist-Information | TB ST 12 |
+| Ehrenamtliche Führung durch die Neustadt mit Eugen Allard, ohne Anmeldung, „mindestens zwei Stunden“, gegen eine Spende | samstags | ab dem Untertor | Eugen Allard | TB ST 12 |
 
 ### Monatlich und vierteljährlich
 
@@ -202,6 +205,8 @@
 | „Der Adventskalender“ mit einem Gast aus dem Tal | täglich im Advent | Antenne Firwater | Antenne Firwater | TB KuM 11 |
 | Kaminfeuer im Fernsehen | 24. Dezember ab 16 Uhr | Kurhotel (ST-60), Kanal 9 | Kanal 9 | TB KuM 12 |
 | Finale des Pokalabends | im Advent *(Tag offen)* | Studio von Kanal 9, Lagerhausstraße 16 | Kanal 9 | TB KuM 12 |
+| Nachtwächterführung | im Advent *(Tage offen)* | Neustadt | Tourist-Information | TB ST 12 |
+| Kindergottesdienst mit Krippenspiel, jedes Jahr mit einem Gartenfelder Schaf | Heiligabend *(Zeit offen)* | weiße Kirche | evangelische Gemeinde | TB KuG 5 |
 
 ### Winter
 
@@ -248,6 +253,7 @@
 | Frühjahrskonzert der Blaskapelle | im Frühjahr *(Tag offen)* | Gastgarten des Cafés und Restaurants am Anger, Neelville; bei schlechtem Wetter im Saal | Blaskapelle Neelville | Buch der kleinen Vereine |
 | Hochamt zu Ostern mit dem Kirchenchor der Unterstadt | Ostersonntag | Kirche mit Kirchhof (ST-38), Dónalsplatz | Kirchenchor St. Dónal der Unterstadt | Buch der kleinen Vereine |
 | Osternacht mit dem Kirchenchor Neelville | Karsamstag auf Ostersonntag | Kirche am Anger, Neelville | Kirchenchor Neelville | Buch der kleinen Vereine |
+| Pflanzenmarkt im Hof der Gärtnerei Blanchard | im Frühjahr *(Tag offen)* | Bunte Reihe, Fischerwiek | Gärtnerei Blanchard | TB WuH 4 |
 
 ### Sommer
 
@@ -308,6 +314,7 @@
 | Erntedank mit Erntedankkranz | im Oktober *(Tag offen)* | Kathedrale | Landfrauen Firbrook und Tal | Buch der kleinen Vereine |
 | Erntedankgottesdienst mit dem Kirchenchor Neelville | Erntedank *(Tag offen)* | Gastgarten des Cafés und Restaurants am Anger, Neelville | Kirchenchor Neelville mit Pfarrerin Ylva Rousseau | Buch der Menschen der Dörfer, Buch der kleinen Vereine |
 | Offene Speicher: Ateliers und Werkstätten offen | erstes Oktoberwochenende, Samstag und Sonntag | Speicherufer, Ringbrücke, Gassen der Neustadt, Fischerwiek | Ateliers und Werkstätten der Stadt | TB KuM 7 |
+| Jahreshauptübung der Feuerwehr, öffentlich | dritter Samstag im September, 14 Uhr | wechselndes Objekt | Feuerwehr Firbrook | OB Fw 11 |
 
 ---
 
@@ -322,6 +329,7 @@
 | Gottesdienste an den hohen Festen (Ostern, Pfingsten, Weihnachten) mit dem ganzen Hauptgeläut | Kathedrale | Kathedrale | BWB Kathedrale |
 | Burgfest mit Markt und Ritterspielen *(Termin offen)* | Burghof der Ruine *Caisteal Nèill*, Neelville | Nadège Roussel und Amaury Fitz-Néel | Ortsband Neelville 6, Buch der Menschen der Dörfer |
 | Auftritte der Blaskapelle Neelville | bei jedem Fest auf dem Anger | Anger, Neelville | Blaskapelle Neelville | Ortsband Neelville 6, Buch der kleinen Vereine |
+| Familienfest der evangelischen Gemeinde, die Bänke werden zur Seite geklappt | weiße Kirche | evangelische Gemeinde | TB KuG 6 |
 
 ---
 
@@ -351,125 +359,3 @@
 ## 6 · Neu gesammelt *(ungeprüft)*
 
 *Automatisch gesammelt (Plugin Terminsammler), sobald ein Band vom Entwurf zum Kanon wird. Prüfen, in die Abschnitte 1–4 übernehmen oder streichen und die Zeile hier löschen. Was hier steht, gilt noch nicht.*
-
-### Aus Geschichtsbuch · 2026-12-03
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Speicherbrauch | im Herbst; im Winter | *(offen)* | *(offen)* | Geschichtsbuch 5, 11 | Zeitangabe · Fest | Aus diesem Speicher wächst der Speicherbrauch: Jede Familie bringt im Herbst einen Teil ihrer Ernte, und im Winter wird gemeinsam ausgeteilt. |
-| Turnier | jedes Jahr | *(offen)* | *(offen)* | Geschichtsbuch 8 | Zeitangabe · Sport | Um den Rittern ein Ventil zu geben, stiftet der Fürst ein Turnier, das von nun an jedes Jahr in den ersten Wintertagen unter der Burg ausgetragen wird, bevor der Schnee die Pässe s… |
-| Bergrennen am Salzpass | jeden Sommer | *(offen)* | *(offen)* | Geschichtsbuch 14 | Zeitangabe · Sport | Hugues Fitz-Néel, Erbe des alten Hauses Néel, das seit den Fehden ein Vermögen mit Holz und Grund gemacht hat, gründet mit ihnen einen Automobilclub und richtet jeden Sommer ein Be… |
-| Käsepreis im Herbst | im Winter; im Herbst; jedes Jahr | *(offen)* | *(offen)* | Geschichtsbuch 15 | Zeitangabe · Sonstiges | Beim Turnier im Winter, beim Käsepreis im Herbst und auf der Festwiese um das Monument der Totenmatten wird der alte Streit noch jedes Jahr ausgetragen, mit Lachen und nach Regeln. |
-
-### Aus Themenband Vereine und Sport · 2026-12-06
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Im Jahreslauf | im Frühjahr; im Sommer; im Advent; donnerstags; im Winter; November; Januar; Februar; Juni; Juli; September; Mai; Oktober; April | *(offen)* | *(offen)* | Themenband Vereine und Sport 3, 4, 5 | Zeitangabe · Sport | / Im Jahreslauf / Schauturnen im Frühjahr, Sportabzeichentag und Kurpark-Lauf im Sommer, Weihnachtsturnen der Kinder im Advent (Terminregister) / |
-
-### Aus Themenband Infrastruktur · 2026-12-06
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Verbrauch am höchsten | Im Sommer | *(offen)* | *(offen)* | Themenband Infrastruktur 2 | Zeitangabe · Fest | Im Sommer ist der Verbrauch am höchsten, mit den Gästen, den Gärten und den Almen. |
-| Verbrauch | Im Advent | *(offen)* | *(offen)* | Themenband Infrastruktur 2 | Zeitangabe · Fest | Im Advent, wenn Stadt und Hotels voll sind, steigt der Verbrauch wieder. |
-| Rücklauf | 2 Uhr | *(offen)* | *(offen)* | Themenband Infrastruktur 10 | Zeitangabe · Sport | 2 Uhr · Netzleitstelle. Im Heizkraftwerk sieht Schichtleiter Rhys Okafor die Fernwärme steigen: Die Stadt wird kalt, der Rücklauf kommt kühler zurück. |
-
-### Aus Themenband Bildung · 2026-12-06
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Vorlesung | Anlass: zu jeder Vorlesung | *(offen)* | *(offen)* | Themenband Bildung 5 | Anlass · Konzert | Alle 350 sind nie zugleich da: Nicht jeder Tag ist ein Vorlesungstag, manches läuft aus der Ferne, und nicht jeder kommt zu jeder Vorlesung; so reichen die Plätze an den Langtische… |
-| Schulfeier | *(offen)* | *(offen)* | *(offen)* | Themenband Bildung 2 | Veranstaltungswort · Fest | Patrick Carroll (58), Rektor der Grundschule Gartenfeld West — spielt Fiedel und eröffnet jede Schulfeier mit einem irischen Reel. |
-
-### Aus Themenband Kitas · 2026-12-06
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Fußball auf der Wiese | jeden Mittag | *(offen)* | *(offen)* | Themenband Kitas 2 | Zeitangabe · Fest | Janto Girard (31), Leiter der Kita im Osten — spielt jeden Mittag mit den Großen Fußball auf der Wiese hinter der Kita. |
-
-### Aus Organisationsband Polizei · 2026-12-07
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Schießtraining | zweimal im Jahr | *(offen)* | *(offen)* | OB Pol 7 | Zeitangabe · Übung | Fortbildung. Lehrgänge laufen beim Präsidium und an der Hochschule außerhalb des Tals; das Schießtraining und das Einsatztraining finden zweimal im Jahr statt. |
-
-### Aus Organisationsband Bergwacht · 2026-12-07
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Mitgliederversammlung | einmal im Jahr; im Herbst | *(offen)* | *(offen)* | OB BW 3 | Zeitangabe · Versammlung | / Mitgliederversammlung / alle Mitglieder, einmal im Jahr im Herbst / wählt den Vorstand alle drei Jahre, beschließt den Haushalt / |
-| Lawinenübung | Dezember | *(offen)* | *(offen)* | OB BW 7 | Zeitangabe · Übung | Dazu kommt im Dezember die Lawinenübung mit der Polizei. |
-| Jahresversammlung im November | November | *(offen)* | *(offen)* | OB BW 11 | Zeitangabe · Versammlung | Wer alle fünf Prüfungen bestanden hat, wird bei der Jahresversammlung im November aufgerufen. |
-
-### Aus Themenband Gesundheitsversorgung · 2026-12-07
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Kurkonzerte | jeden Morgen | *(offen)* | *(offen)* | Themenband Gesundheitsversorgung 9 | Zeitangabe · Konzert | Hat die Kurkonzerte wieder an jedem Sonntag eingeführt und trinkt jeden Morgen als Erste ein Glas aus dem Brunnen im Brunnenhaus, „damit ich weiß, wovon ich rede“. |
-
-### Aus Organisationsband Bergbahnen · 2026-12-07
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Bergungsübung | Jedes Jahr; September; April | *(offen)* | *(offen)* | Organisationsband Bergbahnen 7 | Zeitangabe · Übung | Jedes Jahr. Unterweisung aller vor der Wintersaison; Erste Hilfe alle zwei Jahre; Bergungsübung mit der Bergwacht im September; die Revisionen im April und November sind für die We… |
-| Weihnachtsfeier | Weihnachten | *(offen)* | *(offen)* | Organisationsband Bergbahnen 11 | Zeitangabe · Fest | Die Weihnachtsfeier. Am letzten Sternfahrtabend vor Weihnachten fährt nach Betriebsschluss eine Kabine mit allen Bergbahnern zur Mittelstation; dort gibt es Glühwein auf der Verand… |
-
-### Aus Organisationsband Rennstrecke · 2026-12-08
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Die Dankesfeier | November | *(offen)* | *(offen)* | Organisationsband Rennstrecke 11 | Zeitangabe · Fest | / Die Dankesfeier / im November / Der Club ehrt im Saal des Clubhauses die Posten für 10, 25 und 40 Jahre. / |
-
-### Aus Themenband Wirtschaft und Handel · 2026-12-08
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Pflanzenmarkt im Hof | im Frühjahr; im Winter | *(offen)* | *(offen)* | Themenband Wirtschaft und Handel 4 | Zeitangabe · Markt | In der Bunten Reihe. Die Gärtnerei Blanchard (Theresa Blanchard, 33, vierte Generation) zieht die Kränze für den Advent und hält im Frühjahr Pflanzenmarkt im Hof; die Radwerkstatt … |
-| Markt Lemieux | *(offen)* | *(offen)* | *(offen)* | Themenband Wirtschaft und Handel 3 | Name · Markt | An der Herluinstraße steht der Markt Lemieux mit Käse und Wurst aus dem Tal, in zweiter Generation; an der Thibodeaustraße liefert der Frischemarkt Yılmaz mit dem Lastenrad bis ins… |
-
-### Aus Themenband Sehenswuerdigkeiten und Tourismus · 2026-12-08
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Weihnachtsmarkt im Themenband | Weihnachten | *(offen)* | *(offen)* | Themenband Sehenswuerdigkeiten und Tourismus | Zeitangabe · Markt | Hotels und Gasthäuser als Betriebe mit ihren Beschäftigten stehen im Themenband Wirtschaft und Handel, der Weihnachtsmarkt im Themenband Weihnachten und Advent. |
-| Stadtführungen | Im Advent | *(offen)* | *(offen)* | Themenband Sehenswuerdigkeiten und Tourismus 2 | Zeitangabe · Führung | Wann voll. Im Advent sind Hauptplatz und Hauptstraßen am Nachmittag so dicht, dass die Stadtführungen in die Gassen ausweichen. |
-| Stadtführung | täglich; 11 Uhr; im Advent | *(offen)* | *(offen)* | Themenband Sehenswuerdigkeiten und Tourismus 12 | Zeitangabe · Führung | / Stadtführung / täglich 11 Uhr, im Advent auch 15 Uhr, ab der Tourist-Information bis zum Rhiannonplatz, 1,5 Stunden; 8 €, mit Gästekarte 6 €, Kinder frei / |
-| Weitere Führungen der Stadt | mittwochs; im Advent; samstags | *(offen)* | *(offen)* | Themenband Sehenswuerdigkeiten und Tourismus 12 | Zeitangabe · Führung | / Weitere Führungen der Stadt / Kinderführung „Der Säumer“ mittwochs mit Philippa Stewart; Nachtwächterführung im Advent; Roter Turm mit dem Turmverein; Wasserturm samstags und son… |
-| Ehrenamtliche Führung | samstags | *(offen)* | *(offen)* | Themenband Sehenswuerdigkeiten und Tourismus 12 | Zeitangabe · Führung | / Ehrenamtliche Führung / Eugen Allard (76) samstags ab dem Untertor durch die Neustadt, ohne Anmeldung, „mindestens zwei Stunden“, gegen eine Spende / |
-
-### Aus Themenband Land Alm und Forstwirtschaft · 2026-12-09
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Versammlung | März | *(offen)* | *(offen)* | Themenband Land Alm und Forstwirtschaft 6 | Zeitangabe · Versammlung | / Versammlung / im März im Rathaus Glenhaven / im März im Saal des Cafés von Mireille Vidal / |
-| Herbstmarkt | *(offen)* | *(offen)* | *(offen)* | Themenband Land Alm und Forstwirtschaft 6 | Veranstaltungswort · Markt | Geschichte in Kürze. Um 700 der Almstreit, in dem Moritasgos sich zwischen die Herden setzt und die Almen teilt. 1053 werden die Aufständischen an den alten Grenzsteinen gehängt; s… |
-
-### Aus Themenband Weihnachten und Advent · 2026-12-09
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Weihnachten, Hochamt | Weihnachten | *(offen)* | *(offen)* | Themenband Weihnachten und Advent 10 | Zeitangabe · Gottesdienst | / Weihnachten, Hochamt / das ganze Hauptgeläut / |
-| Konzerte im Kloster | im Advent; mittwochs; 19:30 Uhr | *(offen)* | *(offen)* | Themenband Weihnachten und Advent 10 | Zeitangabe · Konzert | / Konzerte im Kloster / Klosterkirche oder Great Hall / im Advent mittwochs, 19:30 Uhr / Abtei und Isla-Hochschule / |
-| Adventsfeier im Sitzungssaal | Heiligabend | *(offen)* | *(offen)* | Themenband Weihnachten und Advent 11 | Zeitangabe · Fest | Advent in der Fahrzeughalle, die Rettungswache an Heiligabend auf der Wache mit Tag- und Nachtdienst und die Stadtverwaltung bei der Adventsfeier im Sitzungssaal. |
-| Nach dem Fest | 6. Januar | *(offen)* | *(offen)* | Themenband Weihnachten und Advent 14 | Zeitangabe · Fest | / Nach dem Fest / Nach dem 6. Januar machen einige Läden zwei Wochen Ferien, und die Stadt wird so still wie im ganzen Jahr nicht. / |
-
-### Aus Themenband Kirchen und Glaube · 2026-12-10
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Kindergottesdienst | Heiligabend; jedes Jahr | *(offen)* | *(offen)* | Themenband Kirchen und Glaube 5 | Zeitangabe · Gottesdienst | Wibke Regan (36), Älteste, Kinder, Jugend und Familien — Erzieherin; leitet den Kindergottesdienst und das Krippenspiel an Heiligabend, bei dem jedes Jahr ein Gartenfelder Schaf mi… |
-| Fußballturnier | im Sommer | *(offen)* | *(offen)* | Themenband Kirchen und Glaube 5 | Zeitangabe · Sport | Leon Bryant (34), Ältester, Kinder, Jugend und Familien — Jugendtrainer; leitet die Jugendgruppe im Gemeindehaus und hält mit den Konfirmanden im Sommer ein Fußballturnier gegen di… |
-| Familienfest | *(offen)* | *(offen)* | *(offen)* | Themenband Kirchen und Glaube 6 | Veranstaltungswort · Fest | Corey Holm (44), Ältester, Kasse und Gebäude — Bootsbauer; hat die Bänke der weißen Kirche so umgebaut, dass sie sich für das Familienfest zur Seite klappen lassen, und baut sie da… |
-
-### Aus Oeffentliches Netz · 2026-12-10
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| NVW3 · Dampfzug, Burgfest und Gäste | *(offen)* | *(offen)* | *(offen)* | Oeffentliches Netz 3 | Name · Fest | NVW3 · Dampfzug, Burgfest und Gäste (rein wirtschaftlich) |
-
-### Nachgetragen von Hand · 2026-12-10
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Jahreshauptübung der Feuerwehr | 3. Samstag im September, 14:00 | wechselndes Objekt | Feuerwehr Firbrook | OB Fw 11 | Zeitangabe · Übung | / Jahreshauptübung / formelbasiert / 3. Samstag im September / 14:00 / wechselndes Objekt / |
