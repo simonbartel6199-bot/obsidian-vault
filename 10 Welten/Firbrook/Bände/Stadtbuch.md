@@ -445,7 +445,7 @@ Alles andere ist Gewohnheit, nicht Feindschaft: In einer Stadt, in der jeder jed
 
 ## 3f · Politisches Geflecht
 
-**Welche Achsen laufen, wer sitzt wo, woran hängt es.** Verfahren und Verwaltung im Organisationsband Stadtverwaltung, Personen im Öffentlichen Netz *(vorgemerkt)*.
+**Welche Achsen laufen, wer sitzt wo, woran hängt es.** Verfahren und Verwaltung im Organisationsband Stadtverwaltung, Personen im Öffentlichen Netz.
 
 ### Der Stadtrat
 

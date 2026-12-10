@@ -26,7 +26,7 @@
 
 ## 2 · Die Stadt Firbrook
 
-### 2.1 · Die Akteure *(Entwurf)*
+### 2.1 · Die Akteure
 
 **Der Stadtrat.** 44 gewählte Mitglieder, Vorsitzende ist die Bürgermeisterin; die Mehrheit sind **23** Sitze. Keine Fraktion hat sie allein.
 
