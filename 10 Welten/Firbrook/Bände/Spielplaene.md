@@ -251,7 +251,7 @@
 | 22 | So | 04.04.2027 | 17:00 | A | TV Bergfeld 1885 | Bergfeld |  |
 | 23 | Mo | 12.04.2027 | 19:30 | H | IK Skarvik | Arena | Nordduell, Nordlicht-Trikot |
 | 24 | Fr | 16.04.2027 | 19:30 | A | HV Lindwijk | Lindwijk |  |
-| 25 | Mo | 26.04.2027 | 19:30 | H | Glenrowan Wolves | Arena |  |
+| 25 | So | 25.04.2027 | 17:00 | H | Glenrowan Wolves | Arena |  |
 | 26 | Fr | 30.04.2027 | 19:30 | A | Port Lismore Mariners | Port Lismore |  |
 | 27 | So | 09.05.2027 | 15:00 | H | Halbrook Harriers | Arena |  |
 | 28 | Sa | 22.05.2027 | 19:30 | A | HC Westerdiek | Westerdiek |  |

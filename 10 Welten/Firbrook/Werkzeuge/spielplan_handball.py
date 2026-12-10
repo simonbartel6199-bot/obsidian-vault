@@ -46,9 +46,13 @@ def plan(y, seed, flip=False, sperr=()):
             games.append(dict(spieltag=k+1, datum=d.isoformat(), tag=tag, zeit=zeit, heim=h, gast=g))
     return games, fenster
 SAISONS = {2026: dict(frauen=70, maenner=55, sperr=("2027-02-27",)), 2027: dict(frauen=68, maenner=33, sperr=("2028-02-26",))}   # Sperrtage Arena: Ausbildungsbörse
+VERLEGT = {("2027-04-26", "Firbrook HK"): dict(datum="2027-04-25", tag="So", zeit="17:00")}
 if __name__ == "__main__":
     out = {}
     for y, c in SAISONS.items():
         f, fe = plan(y, c["frauen"], sperr=c["sperr"]); m, _ = plan(y, c["maenner"], flip=True)
+        for g in f:   # Verlegungen wegen MLH-Playoffs (bestätigt 10.12.2026)
+            if (g["datum"], g["heim"]) in VERLEGT:
+                g.update(VERLEGT[(g["datum"], g["heim"])])
         out[f"{y}/{str(y+1)[2:]}"] = dict(frauen=f, maenner=m, fenster=fe)
     json.dump(out, open("spielplan_handball.json", "w"), ensure_ascii=False, indent=1)
