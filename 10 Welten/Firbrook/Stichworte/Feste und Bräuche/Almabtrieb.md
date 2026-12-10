@@ -23,8 +23,8 @@ Almabtrieb der Ostalmen
 - Almabtrieb der Nord- und Westalmen · Ausrichter: Almgenossenschaft Warmes Land
 - Woran sie hängt: am Almauftrieb und am Almabtrieb am zweiten Samstag im September mit Viehscheid am Esunertosplatz.
 - Auf dem Wochenmarkt stehen Ek und Ohse so weit auseinander wie möglich; beim Almabtrieb begegnen sich beide Dörfer.
+- Im September treibt Colm seine Rinder als Erster durchs Dorf, Paradis führt die Almabtriebe der kleineren Höfe zusammen, und Rowan führt das Leittier, seit sie zehn ist. Áine reitet im Sommer bis zur Galgenalm und kommt erst bei Dunkelheit zurück.
 - Die Hauptstraße ist asphaltiert, weil Straßenbahn, Passbus und Almabtrieb über sie fahren; die Gehwege davor sind aus Steinplatten, vor dem Laden aus Holzbohlen.
-- Fünf Ranches am Ortsrand halten Vieh auf den Weiden und Almen (GF DK-01), alle in der Almgenossenschaft Sommerweiden; im Sommer gehen die Ostalmen direkt von Glenhaven aus, am zweiten Samstag im September kommt das Vieh beim Almabtrieb zurück und wird am Esunertosplatz geschieden.
 
 ## Verbunden mit
 - [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Glenhaven]] · [[Ategnatastraße]] · [[Aubry-Ring]] · [[Esunertosplatz]] · [[Herluinstraße]] · [[Matugenaplatz]] · [[Neelville]] · [[Sommerweiden]] · [[Warmes Land]] · [[Sorcha Dawe]] · [[Colm Ó Laoghaire]] · [[Mylène Paradis]] · [[Rowan Paradis]] · [[Almauftrieb]]
@@ -44,6 +44,8 @@ Almabtrieb der Ostalmen
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#3.1 · Glenhaven]]
   - [[Oeffentliches_Netz#4 · Zwischen den Ebenen]]
+- [[Oertliches_Netz_Glenhaven]]
+  - [[Oertliches_Netz_Glenhaven#Der Almabtrieb]]
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#3 · Struktur]]
   - [[Ortsband_Glenhaven#Die Ranches]]

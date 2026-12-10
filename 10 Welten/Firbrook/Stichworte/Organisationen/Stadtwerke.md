@@ -137,6 +137,8 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - [[Oertliches_Netz_Fischerwiek]]
   - [[Oertliches_Netz_Fischerwiek#2.2 · Bunte Reihe]]
   - [[Oertliches_Netz_Fischerwiek#Die Uhren]]
+- [[Oertliches_Netz_Glenhaven]]
+  - [[Oertliches_Netz_Glenhaven#4 · Nach außen]]
 - [[Oertliches_Netz_Kirchacker]]
   - [[Oertliches_Netz_Kirchacker#3 · Quer durch Kirchacker]]
   - [[Oertliches_Netz_Kirchacker#4 · Nach außen]]

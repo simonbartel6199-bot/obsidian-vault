@@ -42,6 +42,8 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 
 **Lucien Gagnon (42), Pflegedienstleitung der Malteser** — plant die Touren der ambulanten Pflege in Glenhaven und am Ring und fährt bei Rennen Sanitätsdienst (Themenband Gesundheitsversorgung, Kapitel 6).
 
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Glenhaven, Abschnitt 2.1.* *(Entwurf)*
+
 ### Hintergassen
 
 *Wohnhäuser in Gärten zwischen Fichten und Zitterpappeln, Schuppen dahinter, Kita und Spielplatz*
@@ -69,6 +71,8 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 #### Leise Verbindungen
 
 Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hilft bei ihrer Cousine Holly Brennan in der Kita. Noseworthy winkt morgens der Bahn, in der Pittman, Rowe, Olsen und Ailbhe sitzen. Cullen kocht bei Doucet. MacFie schickt ihren Kuchen mit Ailbhe Rowe herum.
+
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Glenhaven, Abschnitt 2.2.* *(Entwurf)*
 
 ### Höfe
 
@@ -105,6 +109,8 @@ Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hil
 #### Leise Verbindungen
 
 Deirdre, Colm und Áine Ó Laoghaire sind drei Generationen auf einer Ranch. Gordon und Struan Lyons zwei auf der nächsten. Giguère hilft allen, wohnt bei Leduc und zieht mit Paradis’ Vieh auf die Alm. Rowan Paradis reitet bei Áine. Ohse verkauft seinen Käse auf dem Wochenmarkt neben den Einzelhöfen.
+
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Glenhaven, Abschnitt 2.3.* *(Entwurf)*
 
 ---
 
