@@ -467,3 +467,9 @@
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
 |---|---|---|---|---|---|---|
 | NVW3 · Dampfzug, Burgfest und Gäste | *(offen)* | *(offen)* | *(offen)* | Oeffentliches Netz 3 | Name · Fest | NVW3 · Dampfzug, Burgfest und Gäste (rein wirtschaftlich) |
+
+### Nachgetragen von Hand · 2026-12-10
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Jahreshauptübung der Feuerwehr | 3. Samstag im September, 14:00 | wechselndes Objekt | Feuerwehr Firbrook | OB Fw 11 | Zeitangabe · Übung | / Jahreshauptübung / formelbasiert / 3. Samstag im September / 14:00 / wechselndes Objekt / |
