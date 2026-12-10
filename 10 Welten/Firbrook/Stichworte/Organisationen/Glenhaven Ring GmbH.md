@@ -64,6 +64,7 @@ Betreibt die Rennstrecke mit Strecke, Veranstaltungen, Hotel und Restaurant im C
   - [[Gesellschaftsstruktur#3 · Wovon man lebt]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#2.1 · Die Akteure]]
+  - [[Oeffentliches_Netz#2.4 · Die wirtschaftlichen Achsen]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]
 - [[Organisationsband_Rettungsdienst]]

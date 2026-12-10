@@ -172,6 +172,54 @@
 
 **Berichtigungen und Verweise.** Themenband Infrastruktur 3 und 13 bleiben unverändert. Stadtbuch 3f nennt den Kohleausstieg nicht unter den Achsen; er wird dort nach Bestätigung als fünfte Achse ergänzt.
 
+### 2.4 · Die wirtschaftlichen Achsen *(Entwurf)*
+
+Die Achsen tragen eine Verbindungsart: **rein wirtschaftlich**, **Konkurrenz**, **Versorgung**, **Ausbildung** oder **politisch vermittelt**. Namen stehen nur dort, wo jemand wirklich Zugang hat.
+
+**W1 · Milch und Käse** *(Versorgung)*
+- **Beteiligte:** Höfe von Kessel und Vorland → Molkerei der Höfe (Caryl Patterson) → Markt Lemieux, Wiekmarkt (Marktleiterin Gesa Thomsen), Dorfläden.
+- **Doppelrolle:** Juda Lewis liefert als Landwirt in Kirchacker Milch an die Molkerei und sitzt für Die Dörfer in der Stadt (3) im Rat.
+- **Woran sie hängt:** an der täglichen Milchabnahme; die Molkerei ist Genossenschaft der Höfe.
+- **Stabilität:** sehr stabil; die Genossenschaft nimmt die Milch von Kessel und Vorland ab.
+- **Wirkung:** ermöglicht Waren aus dem Tal im Wiekmarkt und in den Dorfläden; blockiert fremden Käse in den Regalen, solange die Molkerei liefert.
+
+**W2 · Vom Güterbahnhof in die Viertel** *(Versorgung)*
+- **Beteiligte:** Spedition Lavoie (Hélène Lavoie) → schmale Elektrotransporter in die Gassen; Radwerkstatt Jenkins → Lastenräder der Läden.
+- **Woran sie hängt:** am Entladen der Wagen am Güterbahnhof und an der Breite der Gassen.
+- **Stabilität:** stabil; die Gassen bleiben, wie sie sind.
+- **Wirkung:** ermöglicht die Läden in Gassen ohne Zufahrt für Lastwagen; blockiert größere Fahrzeuge in der Altstadt.
+
+**W3 · Holz** *(Versorgung, politisch vermittelt)*
+- **Beteiligte:** Waldpflege und Talwald → Sägewerk Le Goff (Domhnall Le Goff) → Zimmereien Moreau, Ohrt und Duffy; dazu die Stadtwerke, deren Kessel 2 Hackschnitzel mitfeuert.
+- **Doppelrolle:** Tiziana Colin führt als Zimmermeisterin in der Neustadt einen Betrieb und den Vorsitz der Bürgerliste (11).
+- **Woran sie hängt:** an dem, was der Wald nachhaltig hergibt; Holz wird nur nachhaltig geschlagen.
+- **Stabilität:** offen, je nachdem, wie viel Holz der Kohleausstieg 2038 verlangt (Achse G4).
+- **Wirkung:** ermöglicht Dachstühle und Fachwerk aus dem Tal; blockiert, dass der Talwald mehr liefert, als er nachhaltig hergibt.
+
+**W4 · Die Adventskräfte** *(Konkurrenz)*
+- **Beteiligte:** Hotels, Markt und Läden ↔ Hotels, Markt und Läden; Gasthäuser (Ariadne Chiasson, Wirtin und Vorsitzende von Tal und Gast) ↔ Christbaumschmuck-Manufaktur Halvorsen (Imogen Halvorsen).
+- **Woran sie hängt:** an denselben Studierenden der Hochschule im Advent (rund 700 Saisonkräfte); Halvorsen sucht schon im Herbst.
+- **Regel:** Am ersten Montag im November hängt im Bürgerbüro der Aushang, auf dem alle Betriebe ihre Adventsstellen anschlagen; wer zuerst hängt, bekommt die Besten.
+- **Stabilität:** jedes Jahr neu; die Regel ordnet den Wettbewerb, löst ihn nicht.
+- **Wirkung:** ermöglicht, dass jeder die Stellen des anderen sieht; blockiert nichts.
+
+**W5 · Gerät, Kran und Mittagstisch** *(rein wirtschaftlich)*
+- **Beteiligte:** Glenhaven Ring ↔ Firbrooker Verkehrsbetriebe (Bergbahnen): Gerät im Winter; Autohaus Rioux (zwei Abschleppwagen), Baustoffe Ryan und Bauunternehmen Duffy (drei Kranwagen) → Ring an Renntagen; Stadiongaststätte → Mittagstisch für Praxen, Pflegeheim, Betriebshöfe und Gewerbegebiet.
+- **Woran sie hängt:** an den Renntagen und am Winter; Arena und Stadion holen ihre Aushilfen an Spieltagen aus Unterstadt und Kirchacker.
+- **Stabilität:** stabil; die Betriebe helfen sich seit Jahren aus.
+- **Wirkung:** ermöglicht die Renntage und den Winterbetrieb; blockiert nichts.
+
+**W6 · Die Sperrungen für den Ring** *(politisch vermittelt)*
+- **Beteiligte:** Marco Ferraro (Amt 36) → genehmigt die Sperrungen für die Rennwochenenden ↔ Glenhaven Ring GmbH (Jenna Maddox); Gesellschafter: Automobilclub Salzpass 51 %, Stadt 20 %, Ortsgemeinde Glenhaven 20 %, Höfe des Kessels 9 %.
+- **Doppelrolle:** Ferraro ist Mitglied im Automobilclub und würde selbst gern mitfahren.
+- **Woran sie hängt:** an der Genehmigung je Rennwochenende; die Stadt sitzt zugleich als Gesellschafterin (20 %) und als Behörde am Tisch.
+- **Stabilität:** stabil; die Sperrungen gelten je Rennwochenende.
+- **Wirkung:** ermöglicht die Rennwochenenden; blockiert Sperrungen ohne Genehmigung der Stadt.
+
+**Setzungen und Zahlen.** Sechs wirtschaftliche Achsen W1 bis W6; die Verbindungsarten und die Beurteilungen unter „Stabilität“ und „Wirkung“ sind Vorschläge. Alle Namen, Betriebe, Anteile und die rund 700 Adventskräfte stehen so im Kanon (Themenband Wirtschaft und Handel, Organisationsband Stadtverwaltung, Organisationsband Rennstrecke); neu ist nur ihre Verbindung als Achse. Die Achse „Ausbildung“ ist nicht besetzt, sie liegt im Themenband Bildung. Gesellschafteranteile am Ring: 51 + 20 + 20 + 9 = 100.
+
+**Berichtigungen und Verweise.** Themenband Wirtschaft und Handel nennt für das Jahresmittel der Saisonkräfte rund 500; die Zahl wird hier nicht verwendet und vor dem Zitieren gegen die übrigen Bände geprüft. W3 verweist auf G4 (2.3), W6 auf Organisationsband Rennstrecke und Organisationsband Stadtverwaltung Kapitel 6.
+
 ---
 
-*(Weitere Kapitel folgen: 2.4 Wirtschaftliche Achsen, 2.5 Wie Politik hier auf die Wirtschaft wirkt, 2.6 Die Viertel, 3 Die Ortsgemeinden, 4 Zwischen den Ebenen, 5 Bewusst offen gelassen.)*
+*(Weitere Kapitel folgen: 2.5 Wie Politik hier auf die Wirtschaft wirkt, 2.6 Die Viertel, 3 Die Ortsgemeinden, 4 Zwischen den Ebenen, 5 Bewusst offen gelassen.)*

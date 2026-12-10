@@ -66,6 +66,7 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - … und 3 weitere Abschnitte
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#2.1 · Die Akteure]]
+  - [[Oeffentliches_Netz#2.4 · Die wirtschaftlichen Achsen]]
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#2 · Geschichte]]
   - [[Organisationsband_Bergwacht#Um 1170 bis 1811 · Das Hospiz]]
