@@ -359,8 +359,8 @@ MacEachern führt den Verein, Galbraith hat mit ihr den Stollen geöffnet, Kinca
 
 **Caelan Mondschein (26)** — Cuprennen (Starterfelder).
 
-**Cynwrig Laurentius (61)** — Historisches Rennen (Starterfelder). *(Entwurf)*
+**Cynwrig Laurentius (61)** — Historisches Rennen (Starterfelder).
 
-**Murron Soares (56)** — Historisches Rennen (Starterfelder). *(Entwurf)*
+**Murron Soares (56)** — Historisches Rennen (Starterfelder).
 
-**Shani Abendroth (56)** — Historisches Rennen (Starterfelder). *(Entwurf)*
+**Shani Abendroth (56)** — Historisches Rennen (Starterfelder).

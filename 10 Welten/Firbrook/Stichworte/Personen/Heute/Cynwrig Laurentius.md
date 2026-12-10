@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 61 Jahre · 47
 
 ## Stichworte
-- Historisches Rennen (Starterfelder). *(Entwurf)*
+- Historisches Rennen (Starterfelder)
 - Porsche 914/6 GT (1970)
 - GT 1966–1981
 - Privatfahrer, Glenhaven

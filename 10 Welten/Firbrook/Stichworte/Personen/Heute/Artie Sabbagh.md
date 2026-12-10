@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 68 Jahre · 38
 
 ## Stichworte
-- Historisches Rennen (Starterfelder). *(Entwurf)*
+- Historisches Rennen (Starterfelder)
 - Mercedes-Benz 300 SL (1955)
 - Sportwagen und GT bis 1965
 - Privatfahrer, Firbrook

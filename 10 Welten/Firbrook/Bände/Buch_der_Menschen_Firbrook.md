@@ -1377,6 +1377,6 @@ Carlisle sagt an, Bianchi plant, Trainer holt die Jugend auf den Nebenplatz, und
 
 **Dara Hunt (34)** — Cuprennen (Starterfelder).
 
-**Artie Sabbagh (68)** — Historisches Rennen (Starterfelder). *(Entwurf)*
+**Artie Sabbagh (68)** — Historisches Rennen (Starterfelder).
 
-**Nikodemus Xenakis (45)** — Historisches Rennen (Starterfelder). *(Entwurf)*
+**Nikodemus Xenakis (45)** — Historisches Rennen (Starterfelder).

@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 56 Jahre · 10
 
 ## Stichworte
-- Historisches Rennen (Starterfelder). *(Entwurf)*
+- Historisches Rennen (Starterfelder)
 - BMW 2002 ti (1968)
 - Tourenwagen 1966–1990
 - Privatfahrerin, Candlewick

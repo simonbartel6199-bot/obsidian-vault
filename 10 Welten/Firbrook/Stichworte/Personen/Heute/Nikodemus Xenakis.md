@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 45 Jahre · 45
 
 ## Stichworte
-- Historisches Rennen (Starterfelder). *(Entwurf)*
+- Historisches Rennen (Starterfelder)
 - Jaguar XJ-S (1984)
 - Tourenwagen 1966–1990
 - Privatfahrer, Firbrook

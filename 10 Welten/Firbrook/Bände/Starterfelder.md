@@ -131,7 +131,7 @@ Mehrere Klassen in einem Rennen.
 | 95 | BMW M240i Racing | BMW M240i Racing | Corrbridge Racing, Corrbridge | Mathilde Pavlović (24) |
 | 96 | BMW M240i Racing | BMW M240i Racing | Corrbridge Racing, Corrbridge | Domenico Pauli (26) |
 
-## Kapitel 5 · Historisches Rennen *(Entwurf)*
+## Kapitel 5 · Historisches Rennen
 
 Klassiker des Motorsports, Baujahr in Klammern; je Klasse ein Rennen.
 

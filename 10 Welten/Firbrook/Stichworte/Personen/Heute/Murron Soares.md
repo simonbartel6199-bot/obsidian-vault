@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 56 Jahre · 66
 
 ## Stichworte
-- Historisches Rennen (Starterfelder). *(Entwurf)*
+- Historisches Rennen (Starterfelder)
 - MGB (1965)
 - Sportwagen und GT bis 1965
 - Privatfahrerin, Neelville

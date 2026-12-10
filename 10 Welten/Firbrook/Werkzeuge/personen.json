@@ -1739,7 +1739,7 @@
   "name": "Cynwrig Laurentius",
   "alter": 61,
   "rolle": "",
-  "text": "Historisches Rennen (Starterfelder). *(Entwurf)*",
+  "text": "Historisches Rennen (Starterfelder).",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Motorsport",
   "kopf": [
@@ -1753,7 +1753,7 @@
   "name": "Murron Soares",
   "alter": 56,
   "rolle": "",
-  "text": "Historisches Rennen (Starterfelder). *(Entwurf)*",
+  "text": "Historisches Rennen (Starterfelder).",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Motorsport",
   "kopf": [
@@ -1767,7 +1767,7 @@
   "name": "Shani Abendroth",
   "alter": 56,
   "rolle": "",
-  "text": "Historisches Rennen (Starterfelder). *(Entwurf)*",
+  "text": "Historisches Rennen (Starterfelder).",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Motorsport",
   "kopf": [
@@ -8423,7 +8423,7 @@
   "name": "Artie Sabbagh",
   "alter": 68,
   "rolle": "",
-  "text": "Historisches Rennen (Starterfelder). *(Entwurf)*",
+  "text": "Historisches Rennen (Starterfelder).",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Motorsport",
   "kopf": [
@@ -8437,7 +8437,7 @@
   "name": "Nikodemus Xenakis",
   "alter": 45,
   "rolle": "",
-  "text": "Historisches Rennen (Starterfelder). *(Entwurf)*",
+  "text": "Historisches Rennen (Starterfelder).",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Motorsport",
   "kopf": [
@@ -20541,10 +20541,10 @@
   "rolle": "1",
   "text": "Shelby Cobra 289 (1964) · Sportwagen und GT bis 1965 · Privatfahrer, Stonehaven",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 140,
   "art": "zelle"
@@ -20555,10 +20555,10 @@
   "rolle": "2",
   "text": "Porsche 911 Carrera RS 2.7 (1973) · GT 1966–1981 · Privatfahrer, Glenrowan",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 141,
   "art": "zelle"
@@ -20569,10 +20569,10 @@
   "rolle": "3",
   "text": "BMW 3.0 CSL (1973) · Tourenwagen 1966–1990 · Privatfahrerin, Hohenstein",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 142,
   "art": "zelle"
@@ -20583,10 +20583,10 @@
   "rolle": "4",
   "text": "Ferrari 250 GT SWB (1960) · Sportwagen und GT bis 1965 · Privatfahrerin, Val d'Orsenne",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 143,
   "art": "zelle"
@@ -20597,10 +20597,10 @@
   "rolle": "5",
   "text": "Ford Capri RS 3100 (1974) · Tourenwagen 1966–1990 · Privatfahrer, Corrbridge",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 144,
   "art": "zelle"
@@ -20611,10 +20611,10 @@
   "rolle": "6",
   "text": "Alfa Romeo GTA 1600 (1966) · Tourenwagen 1966–1990 · Privatfahrerin, Port Lismore",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 145,
   "art": "zelle"
@@ -20625,10 +20625,10 @@
   "rolle": "7",
   "text": "Aston Martin DB4 GT (1960) · Sportwagen und GT bis 1965 · Hohenstein Historic, Hohenstein",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 146,
   "art": "zelle"
@@ -20639,10 +20639,10 @@
   "rolle": "8",
   "text": "De Tomaso Pantera Gruppe 4 (1972) · GT 1966–1981 · Écurie Val d'Orsenne Historique, Val d'Orsenne",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 147,
   "art": "zelle"
@@ -20653,10 +20653,10 @@
   "rolle": "9",
   "text": "Porsche 911 Carrera RSR 3.0 (1974) · GT 1966–1981 · Classic Racing Tarnmouth, Tarnmouth",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 148,
   "art": "zelle"
@@ -20667,10 +20667,10 @@
   "rolle": "10",
   "text": "BMW 2002 ti (1968) · Tourenwagen 1966–1990 · Privatfahrerin, Candlewick",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 149,
   "art": "zelle"
@@ -20681,10 +20681,10 @@
   "rolle": "11",
   "text": "Mini Cooper S (1966) · Tourenwagen 1966–1990 · Privatfahrerin, Kilbrannan",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 150,
   "art": "zelle"
@@ -20695,10 +20695,10 @@
   "rolle": "12",
   "text": "Lotus Elan 26R (1964) · Sportwagen und GT bis 1965 · Privatfahrerin, Corrbridge",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 151,
   "art": "zelle"
@@ -20709,10 +20709,10 @@
   "rolle": "14",
   "text": "Porsche 934 (1976) · GT 1966–1981 · Classic Racing Tarnmouth, Tarnmouth",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 152,
   "art": "zelle"
@@ -20723,10 +20723,10 @@
   "rolle": "15",
   "text": "Ford Lotus Cortina (1966) · Tourenwagen 1966–1990 · Privatfahrer, Tarnmouth",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 153,
   "art": "zelle"
@@ -20737,10 +20737,10 @@
   "rolle": "17",
   "text": "Ferrari 365 GTB/4 Daytona Competizione (1972) · GT 1966–1981 · Privatfahrerin, Halbrook",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 154,
   "art": "zelle"
@@ -20751,10 +20751,10 @@
   "rolle": "18",
   "text": "Ford Escort RS1800 (1976) · Tourenwagen 1966–1990 · Privatfahrerin, Altenhafen",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 155,
   "art": "zelle"
@@ -20765,10 +20765,10 @@
   "rolle": "19",
   "text": "Porsche 904 GTS (1964) · Sportwagen und GT bis 1965 · Hohenstein Historic, Hohenstein",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 156,
   "art": "zelle"
@@ -20779,10 +20779,10 @@
   "rolle": "21",
   "text": "Lancia Stratos HF (1975) · GT 1966–1981 · Privatfahrer, Val d'Orsenne",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 157,
   "art": "zelle"
@@ -20793,10 +20793,10 @@
   "rolle": "23",
   "text": "Austin-Healey 3000 Mk III (1964) · Sportwagen und GT bis 1965 · Privatfahrer, Kilbrannan",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 158,
   "art": "zelle"
@@ -20807,10 +20807,10 @@
   "rolle": "24",
   "text": "Ford Sierra RS500 Cosworth (1987) · Tourenwagen 1966–1990 · Privatfahrer, Stonehaven",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 159,
   "art": "zelle"
@@ -20821,10 +20821,10 @@
   "rolle": "25",
   "text": "Datsun 240Z (1971) · GT 1966–1981 · Privatfahrerin, Ellingford",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 160,
   "art": "zelle"
@@ -20835,10 +20835,10 @@
   "rolle": "29",
   "text": "Jaguar D-Type (1955) · Sportwagen und GT bis 1965 · Privatfahrerin, Port Lismore",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 161,
   "art": "zelle"
@@ -20849,10 +20849,10 @@
   "rolle": "30",
   "text": "Volvo 240 Turbo (1985) · Tourenwagen 1966–1990 · Privatfahrerin, Ellingford",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 162,
   "art": "zelle"
@@ -20863,10 +20863,10 @@
   "rolle": "31",
   "text": "Chevrolet Corvette C3 (1969) · GT 1966–1981 · Privatfahrer, Fort Bellamy",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 163,
   "art": "zelle"
@@ -20877,10 +20877,10 @@
   "rolle": "34",
   "text": "Porsche 911 Carrera RSR 2.8 (1973) · GT 1966–1981 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 164,
   "art": "zelle"
@@ -20891,10 +20891,10 @@
   "rolle": "36",
   "text": "Mercedes-Benz 190 E 2.5-16 Evolution II (1990) · Tourenwagen 1966–1990 · Privatfahrer, Halbrook",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 165,
   "art": "zelle"
@@ -20905,10 +20905,10 @@
   "rolle": "38",
   "text": "Mercedes-Benz 300 SL (1955) · Sportwagen und GT bis 1965 · Privatfahrer, Firbrook",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 166,
   "art": "zelle"
@@ -20919,10 +20919,10 @@
   "rolle": "40",
   "text": "Rover Vitesse (1984) · Tourenwagen 1966–1990 · Privatfahrer, Glenrowan",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 167,
   "art": "zelle"
@@ -20933,10 +20933,10 @@
   "rolle": "42",
   "text": "Alpine A110 1800 (1973) · GT 1966–1981 · Privatfahrerin, Saint-Aldric",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 168,
   "art": "zelle"
@@ -20947,10 +20947,10 @@
   "rolle": "44",
   "text": "Alfa Romeo Giulia TZ (1964) · Sportwagen und GT bis 1965 · Privatfahrerin, Saint-Aldric",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 169,
   "art": "zelle"
@@ -20961,10 +20961,10 @@
   "rolle": "45",
   "text": "Jaguar XJ-S (1984) · Tourenwagen 1966–1990 · Privatfahrer, Firbrook",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 170,
   "art": "zelle"
@@ -20975,10 +20975,10 @@
   "rolle": "47",
   "text": "Porsche 914/6 GT (1970) · GT 1966–1981 · Privatfahrer, Glenhaven",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 171,
   "art": "zelle"
@@ -20989,10 +20989,10 @@
   "rolle": "50",
   "text": "Chevrolet Corvette C2 Sting Ray (1963) · Sportwagen und GT bis 1965 · Privatfahrer, Fort Bellamy",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 172,
   "art": "zelle"
@@ -21003,10 +21003,10 @@
   "rolle": "52",
   "text": "Ferrari 308 GTB Gruppe 4 (1978) · GT 1966–1981 · Privatfahrerin, Altenhafen",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 173,
   "art": "zelle"
@@ -21017,10 +21017,10 @@
   "rolle": "56",
   "text": "Porsche 911 2.0 (1965) · Sportwagen und GT bis 1965 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 174,
   "art": "zelle"
@@ -21031,10 +21031,10 @@
   "rolle": "63",
   "text": "Jaguar E-Type, Series 1 (1963) · Sportwagen und GT bis 1965 · Écurie Val d'Orsenne Historique, Val d'Orsenne",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 175,
   "art": "zelle"
@@ -21045,10 +21045,10 @@
   "rolle": "66",
   "text": "MGB (1965) · Sportwagen und GT bis 1965 · Privatfahrerin, Neelville",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 176,
   "art": "zelle"
@@ -21059,10 +21059,10 @@
   "rolle": "72",
   "text": "Ford Escort RS1600 (1972) · Tourenwagen 1966–1990 · Altenhafen Classic, Altenhafen",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 177,
   "art": "zelle"
@@ -21073,10 +21073,10 @@
   "rolle": "77",
   "text": "BMW M1 Procar (1979) · GT 1966–1981 · Hohenstein Historic, Hohenstein",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 178,
   "art": "zelle"
@@ -21087,10 +21087,10 @@
   "rolle": "88",
   "text": "BMW M3 E30 (1988) · Tourenwagen 1966–1990 · Altenhafen Classic, Altenhafen",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+  "abschnitt": "Kapitel 5 · Historisches Rennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*"
+   "Kapitel 5 · Historisches Rennen"
   ],
   "zeile": 179,
   "art": "zelle"
