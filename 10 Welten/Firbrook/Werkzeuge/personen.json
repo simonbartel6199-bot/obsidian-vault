@@ -1708,6 +1708,34 @@
   "art": "prosa"
  },
  {
+  "name": "Arianwen Mahmoud",
+  "alter": 56,
+  "rolle": "",
+  "text": "Cuprennen (Starterfelder). *(Entwurf)*",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Motorsport *(Entwurf)*",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Motorsport *(Entwurf)*"
+  ],
+  "zeile": 358,
+  "art": "prosa"
+ },
+ {
+  "name": "Caelan Mondschein",
+  "alter": 26,
+  "rolle": "",
+  "text": "Cuprennen (Starterfelder). *(Entwurf)*",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Motorsport *(Entwurf)*",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Motorsport *(Entwurf)*"
+  ],
+  "zeile": 360,
+  "art": "prosa"
+ },
+ {
   "name": "Bronwyn Davies",
   "alter": 54,
   "rolle": "Buchhandlung Davies",
@@ -19892,6 +19920,20 @@
   "art": "zelle"
  },
  {
+  "name": "Keylam Israel",
+  "alter": 50,
+  "rolle": "2",
+  "text": "BMW M4 GT3 · GT3 · Privatfahrer, Kilbrannan",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 93,
+  "art": "zelle"
+ },
+ {
   "name": "Rita Stein",
   "alter": 56,
   "rolle": "3",
@@ -19902,7 +19944,21 @@
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 93,
+  "zeile": 94,
+  "art": "zelle"
+ },
+ {
+  "name": "Klara Wolff",
+  "alter": 56,
+  "rolle": "4",
+  "text": "Audi R8 LMS GT3 Evo II · GT3 · Privatfahrerin, Halbrook",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 95,
   "art": "zelle"
  },
  {
@@ -19916,42 +19972,14 @@
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 94,
+  "zeile": 96,
   "art": "zelle"
  },
  {
   "name": "Saga Dvořák",
   "alter": 30,
   "rolle": "14",
-  "text": "Porsche 911 GT3 Cup · Porsche 911 GT3 Cup · Kilbrannan Cup Racing, Kilbrannan",
-  "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
-  "kopf": [
-   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
-  ],
-  "zeile": 95,
-  "art": "zelle"
- },
- {
-  "name": "Edvin Petrow",
-  "alter": 40,
-  "rolle": "15",
-  "text": "Porsche 911 GT3 Cup · Porsche 911 GT3 Cup · Kilbrannan Cup Racing, Kilbrannan",
-  "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
-  "kopf": [
-   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
-  ],
-  "zeile": 96,
-  "art": "zelle"
- },
- {
-  "name": "Maïwenn Kumar",
-  "alter": 30,
-  "rolle": "17",
-  "text": "Porsche 911 GT3 Cup · Porsche 911 GT3 Cup · Val d'Orsenne Compétition, Val d'Orsenne",
+  "text": "Porsche 911 Cup (992.2) · Porsche 911 Cup · Kilbrannan Cup Racing, Kilbrannan",
   "band": "Starterfelder",
   "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
   "kopf": [
@@ -19962,10 +19990,10 @@
   "art": "zelle"
  },
  {
-  "name": "Scotty Lemmens",
+  "name": "Edvin Petrow",
   "alter": 40,
-  "rolle": "18",
-  "text": "Porsche 911 GT3 Cup · Porsche 911 GT3 Cup · Val d'Orsenne Compétition, Val d'Orsenne",
+  "rolle": "15",
+  "text": "Porsche 911 Cup (992.2) · Porsche 911 Cup · Kilbrannan Cup Racing, Kilbrannan",
   "band": "Starterfelder",
   "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
   "kopf": [
@@ -19973,6 +20001,34 @@
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
   "zeile": 98,
+  "art": "zelle"
+ },
+ {
+  "name": "Maïwenn Kumar",
+  "alter": 30,
+  "rolle": "17",
+  "text": "Porsche 911 Cup (992.2) · Porsche 911 Cup · Val d'Orsenne Compétition, Val d'Orsenne",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 99,
+  "art": "zelle"
+ },
+ {
+  "name": "Scotty Lemmens",
+  "alter": 40,
+  "rolle": "18",
+  "text": "Porsche 911 Cup (992.2) · Porsche 911 Cup · Val d'Orsenne Compétition, Val d'Orsenne",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 100,
   "art": "zelle"
  },
  {
@@ -19986,7 +20042,35 @@
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 99,
+  "zeile": 101,
+  "art": "zelle"
+ },
+ {
+  "name": "Rosalia Bartholomäi",
+  "alter": 42,
+  "rolle": "24",
+  "text": "Audi R8 LMS GT4 · GT4 · Saint-Aldric GT4 Racing, Saint-Aldric",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 102,
+  "art": "zelle"
+ },
+ {
+  "name": "Jeremia Gillis",
+  "alter": 34,
+  "rolle": "25",
+  "text": "Audi R8 LMS GT4 · GT4 · Saint-Aldric GT4 Racing, Saint-Aldric",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 103,
   "art": "zelle"
  },
  {
@@ -20000,7 +20084,7 @@
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 100,
+  "zeile": 104,
   "art": "zelle"
  },
  {
@@ -20014,21 +20098,21 @@
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 101,
+  "zeile": 105,
   "art": "zelle"
  },
  {
   "name": "Dara Hunt",
   "alter": 34,
   "rolle": "33",
-  "text": "Porsche 911 GT3 Cup · Porsche 911 GT3 Cup · Privatfahrer, Firbrook",
+  "text": "Porsche 911 Cup (992.2) · Porsche 911 Cup · Privatfahrer, Firbrook",
   "band": "Starterfelder",
   "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 102,
+  "zeile": 106,
   "art": "zelle"
  },
  {
@@ -20042,7 +20126,7 @@
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 103,
+  "zeile": 107,
   "art": "zelle"
  },
  {
@@ -20056,7 +20140,7 @@
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 104,
+  "zeile": 108,
   "art": "zelle"
  },
  {
@@ -20070,7 +20154,7 @@
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 105,
+  "zeile": 109,
   "art": "zelle"
  },
  {
@@ -20084,7 +20168,7 @@
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 106,
+  "zeile": 110,
   "art": "zelle"
  },
  {
@@ -20098,7 +20182,35 @@
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 107,
+  "zeile": 111,
+  "art": "zelle"
+ },
+ {
+  "name": "Arianwen Mahmoud",
+  "alter": 56,
+  "rolle": "47",
+  "text": "BMW M4 GT4 · GT4 · Blandovika Motorsport, Glenhaven",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 112,
+  "art": "zelle"
+ },
+ {
+  "name": "Caelan Mondschein",
+  "alter": 26,
+  "rolle": "48",
+  "text": "BMW M4 GT4 · GT4 · Blandovika Motorsport, Glenhaven",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 113,
   "art": "zelle"
  },
  {
@@ -20112,7 +20224,7 @@
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 108,
+  "zeile": 114,
   "art": "zelle"
  },
  {
@@ -20126,7 +20238,35 @@
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 109,
+  "zeile": 115,
+  "art": "zelle"
+ },
+ {
+  "name": "Venia Amato",
+  "alter": 24,
+  "rolle": "57",
+  "text": "BMW M4 GT4 · GT4 · Ellingford GT4 Team, Ellingford",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 116,
+  "art": "zelle"
+ },
+ {
+  "name": "Campbell Fjodorow",
+  "alter": 40,
+  "rolle": "58",
+  "text": "BMW M4 GT4 · GT4 · Ellingford GT4 Team, Ellingford",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 117,
   "art": "zelle"
  },
  {
@@ -20140,7 +20280,7 @@
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 111,
+  "zeile": 119,
   "art": "zelle"
  },
  {
@@ -20154,7 +20294,7 @@
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 112,
+  "zeile": 120,
   "art": "zelle"
  },
  {
@@ -20168,35 +20308,35 @@
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 113,
+  "zeile": 121,
   "art": "zelle"
  },
  {
   "name": "Liat Gerhardt",
   "alter": 30,
   "rolle": "70",
-  "text": "Porsche 911 GT3 Cup · Porsche 911 GT3 Cup · Port Lismore Racing, Port Lismore",
+  "text": "Porsche 911 Cup (992.2) · Porsche 911 Cup · Port Lismore Racing, Port Lismore",
   "band": "Starterfelder",
   "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 114,
+  "zeile": 122,
   "art": "zelle"
  },
  {
   "name": "Valerio Wilson",
   "alter": 50,
   "rolle": "71",
-  "text": "Porsche 911 GT3 Cup · Porsche 911 GT3 Cup · Port Lismore Racing, Port Lismore",
+  "text": "Porsche 911 Cup (992.2) · Porsche 911 Cup · Port Lismore Racing, Port Lismore",
   "band": "Starterfelder",
   "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 115,
+  "zeile": 123,
   "art": "zelle"
  },
  {
@@ -20210,7 +20350,7 @@
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 116,
+  "zeile": 124,
   "art": "zelle"
  },
  {
@@ -20224,7 +20364,7 @@
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 117,
+  "zeile": 125,
   "art": "zelle"
  },
  {
@@ -20238,21 +20378,49 @@
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 118,
+  "zeile": 126,
   "art": "zelle"
  },
  {
-  "name": "Émy Hirsch",
-  "alter": 33,
-  "rolle": "91",
-  "text": "Porsche 911 GT3 Cup · Porsche 911 GT3 Cup · Durand Cup Racing, Fort Bellamy",
+  "name": "Hadassa Lysenko",
+  "alter": 42,
+  "rolle": "86",
+  "text": "Audi R8 LMS GT4 · GT4 · Privatfahrerin, Glenrowan",
   "band": "Starterfelder",
   "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 119,
+  "zeile": 127,
+  "art": "zelle"
+ },
+ {
+  "name": "Omri Smirnow",
+  "alter": 26,
+  "rolle": "87",
+  "text": "Audi R8 LMS GT4 · GT4 · Privatfahrer, Corrbridge",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 128,
+  "art": "zelle"
+ },
+ {
+  "name": "Émy Hirsch",
+  "alter": 33,
+  "rolle": "91",
+  "text": "Porsche 911 Cup (992.2) · Porsche 911 Cup · Durand Cup Racing, Fort Bellamy",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 129,
   "art": "zelle"
  },
  {
@@ -20266,7 +20434,7 @@
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 120,
+  "zeile": 130,
   "art": "zelle"
  },
  {
@@ -20280,7 +20448,7 @@
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 121,
+  "zeile": 131,
   "art": "zelle"
  },
  {
@@ -20294,7 +20462,7 @@
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
    "Kapitel 4 · Cuprennen *(Entwurf)*"
   ],
-  "zeile": 122,
+  "zeile": 132,
   "art": "zelle"
  },
  {
@@ -29106,8 +29274,8 @@
  {
   "name": "Émy Hirsch",
   "alter": 33,
-  "rolle": "Fahrerin, Startnummer 91, Porsche 911 GT3 Cup",
-  "text": "Pilotin bei einer Fluggesellschaft; plant jedes Rennwochenende um ihren Dienstplan herum und fährt mit der Ruhe einer Landung bei Seitenwind. Will einmal ein Rennen der großen Serien am Ring fahren.",
+  "rolle": "Fahrerin, Startnummer 91, Porsche 911 Cup (992.2)",
+  "text": "*(Entwurf)* — Pilotin bei einer Fluggesellschaft; plant jedes Rennwochenende um ihren Dienstplan herum und fährt mit der Ruhe einer Landung bei Seitenwind. Will einmal ein Rennen der großen Serien am Ring fahren.",
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "4.3 · Durand Cup Racing, Fort Bellamy",
   "kopf": [

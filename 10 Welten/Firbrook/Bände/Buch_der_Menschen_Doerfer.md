@@ -354,3 +354,7 @@ MacEachern führt den Verein, Galbraith hat mit ihr den Stollen geöffnet, Kinca
 ## Motorsport *(Entwurf)*
 
 **Éadaoin Farouk (30)** — Cuprennen (Starterfelder). *(Entwurf)*
+
+**Arianwen Mahmoud (56)** — Cuprennen (Starterfelder). *(Entwurf)*
+
+**Caelan Mondschein (26)** — Cuprennen (Starterfelder). *(Entwurf)*

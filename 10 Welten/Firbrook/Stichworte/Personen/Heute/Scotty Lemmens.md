@@ -18,8 +18,8 @@ tags: [firbrook, stichwort, person, entwurf]
 40 Jahre · 18
 
 ## Stichworte
-- Porsche 911 GT3 Cup
-- Porsche 911 GT3 Cup
+- Porsche 911 Cup (992.2)
+- Porsche 911 Cup
 - Val d'Orsenne Compétition, Val d'Orsenne
 
 ## Verbunden mit

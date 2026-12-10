@@ -153,8 +153,8 @@
 
 | Feld | Angabe |
 |---|---|
-| **Fahrzeuge** | mehrere Klassen in einem Rennen: GT3 privater Teams; Porsche 911 GT3 Cup; Porsche 718 Cayman GT4 RS Clubsport; BMW M2 Cup; BMW M240i Racing |
-| **Startfeld** | rund **30** Wagen, davon nur einzelne GT3 |
+| **Fahrzeuge** | mehrere Klassen in einem Rennen: GT3 privater Teams; GT4; Porsche 911 Cup; Porsche 718 Cayman GT4 RS Clubsport; BMW M2 Cup; BMW M240i Racing *(Entwurf)* |
+| **Startfeld** | rund **40** Wagen, davon nur einzelne GT3 *(Entwurf)* |
 | **Fahrer** | ab 16 Jahren, mit Rennlizenz; Wertung in jeder Klasse |
 | **Läufe** | drei im Jahr am Ring, je zwei Rennen über **14 Runden** für die Führenden (Rennkalender) |
 
@@ -180,15 +180,15 @@
 | Feld | Angabe |
 |---|---|
 | **Sitz** | Fort Bellamy |
-| **Fahrzeuge** | ein Porsche 911 GT3 Cup, ein Porsche 718 Cayman GT4 RS Clubsport, ein Lastwagen mit Auflieger |
-| **Klassen** | Porsche 911 GT3 Cup; Porsche 718 Cayman GT4 RS Clubsport |
+| **Fahrzeuge** | ein Porsche 911 Cup (992.2) *(Entwurf)*, ein Porsche 718 Cayman GT4 RS Clubsport, ein Lastwagen mit Auflieger |
+| **Klassen** | Porsche 911 Cup *(Entwurf)*; Porsche 718 Cayman GT4 RS Clubsport |
 | **Startnummern** | 91 und 92 |
 | **Teamchef** | Kekoa Durand (64) |
 | **Fahrer** | Émy Hirsch (33), Lasse Declercq (41) |
 
 **Kekoa Durand (64), Teamchef** — war dreißig Jahre Renningenieur in Markenpokalen und hat sich mit dem Team einen späten Traum erfüllt; kocht im Fahrerlager für alle, auch für die Konkurrenz. Will das Team so führen, dass seine Fahrer weiterkommen als er.
 
-**Émy Hirsch (33), Fahrerin, Startnummer 91, Porsche 911 GT3 Cup** — Pilotin bei einer Fluggesellschaft; plant jedes Rennwochenende um ihren Dienstplan herum und fährt mit der Ruhe einer Landung bei Seitenwind. Will einmal ein Rennen der großen Serien am Ring fahren.
+**Émy Hirsch (33), Fahrerin, Startnummer 91, Porsche 911 Cup (992.2)** *(Entwurf)* — Pilotin bei einer Fluggesellschaft; plant jedes Rennwochenende um ihren Dienstplan herum und fährt mit der Ruhe einer Landung bei Seitenwind. Will einmal ein Rennen der großen Serien am Ring fahren.
 
 **Lasse Declercq (41), Fahrer, Startnummer 92, Porsche 718 Cayman GT4 RS Clubsport** — Zimmermann mit eigenem Betrieb; kam spät zum Rennsport, nachdem er mit vierzig zum ersten Mal einen Trackday am Ring gefahren war. Lacht über jeden eigenen Fehler zuerst. Will in den 911 aufsteigen.
 

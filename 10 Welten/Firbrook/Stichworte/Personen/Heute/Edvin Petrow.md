@@ -18,8 +18,8 @@ tags: [firbrook, stichwort, person, entwurf]
 40 Jahre · 15
 
 ## Stichworte
-- Porsche 911 GT3 Cup
-- Porsche 911 GT3 Cup
+- Porsche 911 Cup (992.2)
+- Porsche 911 Cup
 - Kilbrannan Cup Racing, Kilbrannan
 
 ## Verbunden mit

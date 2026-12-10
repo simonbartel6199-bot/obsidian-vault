@@ -18,8 +18,8 @@ tags: [firbrook, stichwort, person, entwurf]
 50 Jahre · 71
 
 ## Stichworte
-- Porsche 911 GT3 Cup
-- Porsche 911 GT3 Cup
+- Porsche 911 Cup (992.2)
+- Porsche 911 Cup
 - Port Lismore Racing, Port Lismore
 
 ## Verbunden mit

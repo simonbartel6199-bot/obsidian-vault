@@ -19,8 +19,8 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - Cuprennen (Starterfelder). *(Entwurf)*
-- Porsche 911 GT3 Cup
-- Porsche 911 GT3 Cup
+- Porsche 911 Cup (992.2)
+- Porsche 911 Cup
 - Privatfahrer, Firbrook
 
 ## Verbunden mit

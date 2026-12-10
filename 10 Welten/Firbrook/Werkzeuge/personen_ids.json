@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1486,
+ "naechste": 1496,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -14280,7 +14280,7 @@
    "geburtsjahr": 1993,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "91; Fahrer; Fahrerin, Startnummer 91, Porsche 911 GT3 Cup"
+   "rolle": "91; Fahrer; Fahrerin, Startnummer 91, Porsche 911 Cup (992.2)"
   },
   {
    "id": "FB-P-01427",
@@ -14871,6 +14871,106 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "96"
+  },
+  {
+   "id": "FB-P-01486",
+   "seit": "2026-12-10",
+   "name": "Arianwen Mahmoud",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Arianwen Mahmoud.md",
+   "geburtsjahr": 1970,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "47"
+  },
+  {
+   "id": "FB-P-01487",
+   "seit": "2026-12-10",
+   "name": "Caelan Mondschein",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Caelan Mondschein.md",
+   "geburtsjahr": 2000,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "48"
+  },
+  {
+   "id": "FB-P-01488",
+   "seit": "2026-12-10",
+   "name": "Keylam Israel",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Keylam Israel.md",
+   "geburtsjahr": 1976,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "2"
+  },
+  {
+   "id": "FB-P-01489",
+   "seit": "2026-12-10",
+   "name": "Klara Wolff",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Klara Wolff.md",
+   "geburtsjahr": 1970,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "4"
+  },
+  {
+   "id": "FB-P-01490",
+   "seit": "2026-12-10",
+   "name": "Rosalia Bartholomäi",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Rosalia Bartholomäi.md",
+   "geburtsjahr": 1984,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "24"
+  },
+  {
+   "id": "FB-P-01491",
+   "seit": "2026-12-10",
+   "name": "Jeremia Gillis",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Jeremia Gillis.md",
+   "geburtsjahr": 1992,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "25"
+  },
+  {
+   "id": "FB-P-01492",
+   "seit": "2026-12-10",
+   "name": "Venia Amato",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Venia Amato.md",
+   "geburtsjahr": 2002,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "57"
+  },
+  {
+   "id": "FB-P-01493",
+   "seit": "2026-12-10",
+   "name": "Campbell Fjodorow",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Campbell Fjodorow.md",
+   "geburtsjahr": 1986,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "58"
+  },
+  {
+   "id": "FB-P-01494",
+   "seit": "2026-12-10",
+   "name": "Hadassa Lysenko",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Hadassa Lysenko.md",
+   "geburtsjahr": 1984,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "86"
+  },
+  {
+   "id": "FB-P-01495",
+   "seit": "2026-12-10",
+   "name": "Omri Smirnow",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Omri Smirnow.md",
+   "geburtsjahr": 2000,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "87"
   }
  ],
  "weltjahr": 2026,
