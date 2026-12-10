@@ -60,6 +60,8 @@ Die Felder der Unterstadt um die kleine Feldkirche sind geblieben, als Wiesen, W
   - [[Gebaeudefuehrer#ST-40 · Wohngebiet Kirchacker außen · E]]
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#Kirchacker]]
+- [[Oertliches_Netz_Kirchacker]]
+  - [[Oertliches_Netz_Kirchacker#3 · Quer durch Kirchacker]]
 - [[Stadtband]]
   - [[Stadtband#Kirchacker — Bebauung]]
   - [[Stadtband#Kirchacker]]

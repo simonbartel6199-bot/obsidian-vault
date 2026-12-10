@@ -1,0 +1,154 @@
+# Örtliches Beziehungsnetz Kirchacker *(Entwurf)*
+
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
+
+*Regeln: `Leitfaden Oertliches Netz.md` · Personen: Buch der Menschen Firbrook, Abschnitt Kirchacker · Feuerwehr: Personenband Feuerwehr · Viertel: Viertelband Kirchacker (Ost) · Politik und Wirtschaft: Öffentliches Netz*
+
+**Zweck:** wer in Kirchacker mit wem zu tun hat und woran es hängt — Feldkirche, Eannaplatz, Versorgungszentrum und Pflegeheim, Fachwerk, Ziegen und Schafe, Stadion, Festwiese, Hauptwache, Nachbarschaft, Verwandtschaft.
+
+---
+
+## 1 · Notation und Zuschnitt *(Entwurf)*
+
+| Zeichen | Bedeutung |
+|---|---|
+| **A ↔ B** | beidseitig etwa gleich stark |
+| **A → B** | einseitig gerichtet; A wendet sich B zu, nicht umgekehrt |
+| *stärker als* / *schwächer als* | relative Einordnung, wo mehrere Verbindungen im selben Geflecht stehen |
+
+**Zuschnitt.** Die Stadt hat je Viertel ein eigenes Netz; dieses ist das von Kirchacker. Die Gliederung folgt dem Buch der Menschen Firbrook, Abschnitt Kirchacker: Eannaplatz und Feldkirche, Am Aubry-Ring, Fachwerkviertel, Holzhäuser und Höfe, Stadion und Festwiese. Mitglieder der Freiwilligen Feuerwehr, die in Kirchacker wohnen, stehen in Kapitel 3.
+
+**Aufbau.** Kapitel 2 führt die Verbindungen innerhalb der Teilgebiete, Kapitel 3 die Verbindungen quer durch Kirchacker, Kapitel 4 die nach außen, Kapitel 5 die Konstellationen.
+
+---
+
+## 2 · In den Teilgebieten *(Entwurf)*
+
+### 2.1 · Eannaplatz und Feldkirche
+
+| Verbindung | Grund |
+|---|---|
+| Éamonn Kearney → Tabea Reinhardt | Küster ihrer Feldkirche; schließt morgens auf und läutet die kleine Glocke im Rautenturm |
+| Tabea Reinhardt → Alistair Cameron | nach dem Gottesdienst gehen alle in sein Wirtshaus |
+| Sinéad Farrell ↔ Tabea Reinhardt | Allerseelen an den Pestgräbern: Farrell verkauft die Lichter und stellt das erste an Eannas Grab, Reinhardt hält die Andacht |
+| Jonte Kühn → Falko Burkhardt | Lehrling in seiner Bäckerei; rollt im Advent die Stollen |
+| Rhian Llewellyn ↔ Laurie Atkinson | wissen beide, was im Viertel los ist; Atkinson verrät weniger |
+| Nick Olaus → Rhian Llewellyn | war Postbote, bis ihr Dorfladen die Post übernahm |
+
+### 2.2 · Am Aubry-Ring
+
+| Verbindung | Grund |
+|---|---|
+| Valérie Côté ↔ Isabelle Bertrand | Côté schreibt die Rezepte, Bertrand prüft sie und ruft an, wenn etwas nicht zusammenpasst |
+| Kayleigh O'Brien → Valérie Côté | sitzt am Empfang ihrer Praxis |
+| Valérie Côté → Pascale Robichaud | macht donnerstags die Visite in ihrem Pflegeheim |
+| Isabelle Bertrand → Pascale Robichaud | versorgt ihr Pflegeheim aus der Apotheke |
+| Lukas Wiśniewski → Pascale Robichaud | Pflegefachmann in ihrem Pflegeheim |
+| Lina Thiel → Pascale Robichaud | Auszubildende in ihrem Pflegeheim |
+| Lukas Wiśniewski → Hedwig MacKay | bringt sie jeden Nachmittag zur Bank am Eannaplatz |
+
+### 2.3 · Fachwerkviertel
+
+| Verbindung | Grund |
+|---|---|
+| Marga Albrecht → Ruprecht Gebhardt | bringt ihrem Nachbarn jeden Sonntag ein Stück Kuchen |
+| Ella Mackenzie ↔ Steven Mackenzie | Tochter und Vater |
+| Ella Mackenzie → Ilka Vaughan | geht in ihre Klasse |
+| Ruprecht Gebhardt → Steven Mackenzie | meldet, wenn eine Laterne im Viertel flackert; Mackenzie kümmert sich um die Laternen der Stadt |
+
+### 2.4 · Holzhäuser und Höfe
+
+| Verbindung | Grund |
+|---|---|
+| Kerr Paterson ↔ Stuart Paterson | Sohn und Vater; Kerr übernimmt nach und nach den Hof und will die Pferde behalten, auch wenn der Vater rechnet |
+| Fiadh Douglas ↔ Eryn Douglas | Tochter und Mutter |
+| Fiadh Douglas → Delyth Robertson | hilft nach der Schule mit den Ziegen und hat jeder einen Namen gegeben |
+| Karine Ouellet ↔ Gaël Dumont | sie hütet seine Herde, er führt die Buchhaltung beider Höfe am Küchentisch; im Advent am selben Stand |
+| Gráinne Turcotte → Delyth Robertson | verkauft ihre Ziegenmilchseife in ihrem Hofladen |
+| Karine Ouellet ↔ Iolo Asselin | helfen reihum auf den Höfen beim Scheren |
+
+### 2.5 · Stadion und Festwiese
+
+| Verbindung | Grund |
+|---|---|
+| Stefano Lang ↔ Jeff Trainer | Trainer isst mittags in seiner Stadiongaststätte immer dasselbe; Lang weiß es, bevor er sich setzt |
+| Dale Gallant → Lisette Bouvier | schimpft nach jedem Volksfest über die Spuren der Fahrgeschäfte auf seiner Festwiese |
+
+---
+
+## 3 · Quer durch Kirchacker *(Entwurf)*
+
+| Verbindung | Grund |
+|---|---|
+| Cédric Gagné → Stuart Paterson | kauft seine Lämmer bei ihm |
+| Cédric Gagné → Delyth Robertson | kauft seine Zicklein bei ihr |
+| Falko Burkhardt → Pascale Robichaud | hält im Café den Tisch am Fenster für die Älteren aus ihrem Pflegeheim frei |
+| Rhian Llewellyn → Pascale Robichaud | weiß, wer im Pflegeheim Geburtstag hat, und schickt eine Karte hinüber |
+| Lina Thiel → Rhian Llewellyn | liest den Bewohnern abends die Zeitung vor, die Llewellyn hinüberschickt |
+| Laurie Atkinson → Pascale Robichaud | schneidet einmal in der Woche im Pflegeheim die Haare |
+| Stefano Lang → Pascale Robichaud | kocht unter der Woche den Mittagstisch für ihr Pflegeheim und die Praxen |
+| Odhrán Moran → Rhian Llewellyn | trägt samstags ihre Zeitungen aus |
+| Jeff Trainer → Ilka Vaughan | Hausmeister der Grundschule, an der sie unterrichtet |
+| Ivy Cormier → Alistair Cameron | dienstags nach dem Übungsabend stellt er den Feuerwehrleuten den großen Tisch frei |
+| Freya Nilsson → Ivy Cormier | Gärtnerin im Bauhof unter ihr; sieht sie dadurch öfter, als beiden lieb ist |
+| Jarek Kowalczyk → Ivy Cormier | Lagerist im Bauhof, dessen Disposition sie leitet |
+| Tanja Arndt → Ivy Cormier | fährt beim Bauhof den Räumer, dessen Disposition sie leitet |
+| Mateo Gallagher ↔ Miriam Katz | Busfahrer im selben Depot; teilen sich Mittagspausen und Einsatzgeschichten |
+| Svea Johansson-Berg ↔ Yusuf Aydın | Industriemechaniker im Umspannwerk |
+| Rangi Tamihana ↔ Riccardo Conti | beide im Betriebshof der Verkehrsbetriebe, er fährt die Straßenbahnen, Conti repariert sie |
+| Maëlle Le Bihan ↔ Steven Mackenzie | Elektriker bei den Stadtwerken |
+| Lucía Navarro ↔ Ilka Vaughan | Lehrerinnen an der Grundschule Kirchacker; Navarro macht dort die Brandschutzerziehung |
+| Aoife Murphy → Meera Nair | Zahnmedizinische Fachangestellte in der Zahnarztpraxis im Versorgungszentrum |
+
+---
+
+## 4 · Nach außen *(Entwurf)*
+
+| Verbindung | Grund |
+|---|---|
+| Pascale Robichaud ↔ Faustine Lennox | telefonieren, wenn im Winter jemand nach einem Sturz nicht heim kann und ein Platz gesucht wird (Klosterbrunn) |
+| Benoît MacRae → Cédric Gagné | liefert ihm Schweine (Unterstadt) |
+| Màiri Charron → Gwyneth Morrison | spinnt die Wolle des Tals für die Strickerinnen der Unterstadt |
+| Oonagh Bérubé → Wiebke Hansen-Feddersen | rückt mit ihren Kaltblütern für das Revier Stadtwald, das Hansen-Feddersen führt (Außengebiete) |
+| Ilka Vaughan → Joschua Lloyd | Lehrerin an der Grundschule, deren Rektor Lloyd ist; er war früher Lehrer neben ihr |
+| Andréanne Pelletier → Lea Patenaude | Erzieherin in der Kita im Fachwerk, die Patenaude leitet |
+| Federica Bianchi → Mhairi McKinnon | führt die Geschäftsstelle des Vereins, dessen Präsidentin McKinnon ist |
+| Stacey Carlisle ↔ Rory Kavanagh | Hallensprecher in der Arena, sie beim Handball, er beim Eishockey (Unterstadt) |
+| Hana Tanaka → Kathleen Garrido | Chemielaborantin in ihrem Wasserlabor der Stadtwerke |
+| Mateo Gallagher ↔ Patrick Gallagher | Sohn und Vater; Patrick ist in der Ehrenabteilung der Wehr |
+
+---
+
+## 5 · Konstellationen *(Entwurf)*
+
+### Der Eannaplatz
+
+Éamonn Kearney, Tabea Reinhardt, Alistair Cameron, Falko Burkhardt, Jonte Kühn, Rhian Llewellyn und Laurie Atkinson. Kearney läutet die kleine Glocke im Rautenturm, Reinhardt predigt in der kleinsten Kirche der Stadt, und nach dem Gottesdienst gehen alle zu Cameron. Burkhardt backt Roggenbrot, Kühn steht um vier mit ihm in der Backstube. Llewellyn führt den Laden mit Post, Zeitung und Lotto und bestellt, was fehlt, bis zum nächsten Tag; Atkinson weiß fast so viel wie sie und verrät weniger.
+
+### Allerseelen
+
+Sinéad Farrell, Tabea Reinhardt, Éamonn Kearney und Ilka Vaughan. Auf dem Kirchhof liegen die Pestgräber. An Allerseelen verkauft Farrell die Lichter dafür und stellt das erste selbst an das Grab des Feldpfarrers Eanna. Am Abend hält Reinhardt dort die Andacht und liest die Namen, die noch zu lesen sind. Kearney hält den Kirchhof in Ordnung und zeigt in der Sakristei die Laterne des Laternenanzünders. Vaughan geht mit jeder Klasse einmal zu den Pestgräbern.
+
+### Das Pflegeheim
+
+Pascale Robichaud, Lukas Wiśniewski, Lina Thiel, Hedwig MacKay, Valérie Côté, Falko Burkhardt, Rhian Llewellyn und Laurie Atkinson. Robichaud hat durchgesetzt, dass der Garten zum Aubry-Ring offen bleibt, damit die Bewohner sehen, was draußen geschieht. Côté kommt donnerstags zur Visite, Atkinson einmal in der Woche zum Haareschneiden. Wiśniewski bringt MacKay jeden Nachmittag zur Bank am Eannaplatz; sie ist im Fachwerkviertel geboren und wollte nicht weg. Bei Burkhardt ist der Tisch am Fenster für die Älteren frei. Llewellyn schickt zu jedem Geburtstag eine Karte und die Zeitung hinüber, und Thiel liest sie abends vor.
+
+### Die Hauptwache
+
+Ivy Cormier, Mateo Gallagher, Miriam Katz, Lucía Navarro, Alistair Cameron, Hedwig MacKay und Ilka Vaughan. Fünfzehn Aktive der Freiwilligen Feuerwehr wohnen in Kirchacker, darunter die Wehrleiterin. Cormier leitet die Disposition im Bauhof, fünf Minuten von der Wache. Gallagher fährt Bus mit geteilten Schichten und ist mittags oft der Erste an der Wache; Katz fährt im selben Depot. Dienstags nach dem Übungsabend steht bei Cameron der große Tisch frei. MacKay zählt von der Bank am Eannaplatz die Fahrzeuge, wenn die Hauptwache ausrückt. Vaughan geht mit jeder Klasse einmal zur Wache, und Navarro macht an derselben Schule die Brandschutzerziehung.
+
+### Das Fachwerk und die Laternen
+
+Ruprecht Gebhardt, Steven Mackenzie, Ella Mackenzie, Gero Witt, Claude Eckel und Marion Bonnet. Gebhardt hat die Pläne seines Urgroßvaters Konrad, des Baumeisters, auf dem Dachboden gefunden und zeigt sie jedem, der Zeit hat. Er kennt jede Laterne von 1885 und meldet, wenn eine flackert; Mackenzie kümmert sich um sie, und Ella weiß schon, welche als nächste kaputtgeht. Witt macht die Fenster, Türen und roten Klappläden nach den alten Mustern, Eckel repariert dahinter Bäder und Heizungen, in Häusern, in denen keine Wand gerade ist. Bonnet zeichnet die Häuser, eins nach dem anderen.
+
+### Muirnes Trift
+
+Delyth Robertson, Fiadh Douglas, Gráinne Turcotte, Màiri Charron und Cédric Gagné. An Muirnes Trift weiden die Ziegen. Robertson verkauft im Hofladen Ziegenkäse, Ziegenmilch, Eier und Obst, dazu Turcottes Seife, die auf das Gramm genau gerechnet ist. Fiadh hilft nach der Schule und hat jeder Ziege einen Namen gegeben. Charron hält Angoraziegen und spinnt die Wolle des ganzen Tals; selbst stricken ist ihr zu langsam. Gagné kauft bei Robertson die Zicklein.
+
+### Der Spieltag
+
+Federica Bianchi, Airell Paquette, Albert Peverel, Stuart Paterson, Cédric Gagné, Dale Gallant, Jake Ellison, Maja Thomson und Lucas Simard. Bianchi plant die Spieltage mit den Verkehrsbetrieben und weiß, wie viele Karten verkauft sind. Vor jedem Spiel treibt Paterson seine Schafe von Parkwiese A; Gallant weiß als Erster, ob nach Schnee gespielt werden kann. Gagné bringt die Bratwürste für die Stände vor dem Stadion. Ellison verkauft im Fanladen die Schals, Thomson an der Kasse die Karten, Simard steht am Tor zur Festwiese. Paquette liest die Aufstellung mit so langen Pausen, dass die Kurve jeden Namen vor ihm ruft. Peverel, der frühere Bürgermeister, der den Ausbau zur Schüssel durchgesetzt hat, steht in der Stehkurve und rechnet in der Halbzeit vor, wie viele noch kommen müssten, damit sich das Dach bezahlt macht.
+
+### Der Adventsmarkt auf der Festwiese
+
+Lisette Bouvier, Alistair Cameron, Falko Burkhardt, Gero Witt, Sergej Fährlich, Karine Ouellet, Gaël Dumont, Delyth Robertson, Màiri Charron, Oonagh Bérubé, Padraig Lemay, Gráinne Turcotte und Iolo Asselin. Im Advent stehen sie mit ihren Ständen auf der Festwiese, Ouellet und Dumont am selben. Bouvier hat ihren festen Platz neben dem Monument und überwintert in ihrem Wagen am Rand der Wiese. Nick Olaus kommt als Nikolaus an den Eannaplatz, mit echtem Bart, und Burkhardts Stollen hat die halbe Stadt vorbestellt.

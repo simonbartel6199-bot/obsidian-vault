@@ -35,6 +35,8 @@ Adventsmarkt mit Erzeugnissen aus dem Tal: Lebensmittel und Handwerk
   - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]
   - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]
   - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]
+- [[Oertliches_Netz_Kirchacker]]
+  - [[Oertliches_Netz_Kirchacker#Der Adventsmarkt auf der Festwiese]]
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#1 · Überblick]]
   - [[Themenband_Weihnachten_und_Advent#Der Adventsmarkt auf der Festwiese]]

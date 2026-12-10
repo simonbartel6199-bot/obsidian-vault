@@ -19,15 +19,15 @@ Lichter an den Pestgräbern von 1566
 - Ort: Kirchacker, Kirchhof der Feldkirche
 - Ausrichter: Leute von Kirchacker
 - Die Pestgräber im Kirchhof der Feldkirche liegen weiter, wo sie liegen, und an Allerseelen kommen die Familien beider Seiten.
+- Auf dem Kirchhof liegen die Pestgräber.
+- Vaughan geht mit jeder Klasse einmal zu den Pestgräbern.
 - Ilka Vaughan geht mit jeder Klasse einmal zur Hauptwache und einmal zu den Pestgräbern; Jeff Trainer, der Hausmeister, trainiert nachmittags die D-Jugend.
 - Im Kirchhof liegen die Pestgräber von 1566 und der Feldpfarrer Eanna.
 - Tabea Reinhardt (37), Pfarrerin der Feldkirche — kam vor sechs Jahren ins Tal; hält am Allerseelenabend die Andacht an den Pestgräbern und liest die Namen, die noch zu lesen sind. *(Buch der Menschen)*
 - November stellen die Leute von Kirchacker Lichter an die Pestgräber von 1566, und Pfarrerin Tabea Reinhardt liest die Namen, die noch zu lesen sind (Terminregister).
-- Bergmesse zum Hüttenschluss an der Karseehütte, Erntedank mit dem Kranz der Landfrauen in der Kathedrale und unter freiem Himmel im Gastgarten am Anger in Neelville, an Allerseelen die Lichter an den Pestgräbern.
-- Der Friseur Laurie Atkinson (33) geht einmal in der Woche ins Pflegeheim, und im Blumenladen am Kirchhof verkauft Sinéad Farrell (43) an Allerseelen die Lichter für die Pestgräber.
 
 ## Verbunden mit
-- [[Die zweite Pest (1566)]] · [[Kirchacker]] · [[Sinéad Farrell]] · [[Ilka Vaughan]] · [[Jeff Trainer]] · [[Tabea Reinhardt]] · [[Neelville]] · [[Laurie Atkinson]]
+- [[Die zweite Pest (1566)]] · [[Kirchacker]] · [[Sinéad Farrell]] · [[Ilka Vaughan]] · [[Jeff Trainer]] · [[Tabea Reinhardt]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -37,6 +37,9 @@ Lichter an den Pestgräbern von 1566
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]
   - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]
+- [[Oertliches_Netz_Kirchacker]]
+  - [[Oertliches_Netz_Kirchacker#2.1 · Eannaplatz und Feldkirche]]
+  - [[Oertliches_Netz_Kirchacker#Allerseelen]]
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]
 - [[Themenband_Kirchen_und_Glaube]]

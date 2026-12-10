@@ -35,6 +35,8 @@ der Weg hinaus zu den Ziegenweiden am Stadtrand
   - [[Viertelband_Ost#Nach Osten: das Außengebiet]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]
+- [[Oertliches_Netz_Kirchacker]]
+  - [[Oertliches_Netz_Kirchacker#Muirnes Trift]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#2 · Die Höfe der Stadt]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#12 · Fleisch, Wolle, Acker und Garten]]
