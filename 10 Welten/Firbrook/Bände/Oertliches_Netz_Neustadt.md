@@ -52,7 +52,7 @@
 | Sylvie Gagnon → Victorine Monti | führt ehrenamtlich durch das Museum im Roten Turm, das Monti leitet |
 | Leonard Fink ↔ Victorine Monti | leiten beide ein Haus von Amt 40, er die Stadtbibliothek, sie die Museen |
 
-### 2.3 · Diviciacosstraße und Pilgerstraße *(Entwurf)*
+### 2.3 · Diviciacosstraße und Pilgerstraße
 
 | Verbindung | Grund |
 |---|---|
@@ -67,3 +67,14 @@
 | Saoirse Dufresne → Cathal Gauthier | Lokalreporterin in seiner Redaktion |
 | Alisa Pelletier → Cathal Gauthier | Reporterin in seiner Redaktion, „Gefragt am Untertor“ |
 | Hamish Ouellet → Cathal Gauthier | schreibt ihm seit 1971 jede Woche einen Brief zur Titelseite; die Redaktion antwortet in einer Zeile |
+
+### 2.4 · In den Gassen *(Entwurf)*
+
+| Verbindung | Grund |
+|---|---|
+| Gottfried Faber ↔ Kaspar Faber | Vater und Sohn; der Sohn bläst die Kugeln, der Vater bemalt sie am Fenster zur Gasse |
+| Amélie Aubert ↔ Kaspar Faber | teilen sich im Advent die Schulklassen, die Kerzen ziehen und Kugeln blasen sehen wollen |
+| Sienna Moretti ↔ Silvia Claes | Hochzeiten: Moretti bindet die Sträuße, Claes macht die Ringe |
+| Gerd Nehr → Käthe MacDonald | bringt ihr im Herbst die ersten Äpfel |
+| Gerd Nehr → Cian Keane | sitzt abends im Zum Säumer |
+| Käthe MacDonald → Cian Keane | sitzt abends im Zum Säumer, mit einem Tee |
