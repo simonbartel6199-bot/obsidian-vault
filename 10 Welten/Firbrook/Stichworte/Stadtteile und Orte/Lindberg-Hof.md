@@ -33,6 +33,8 @@ Einzelhof im Südsüdwesten, Christbaumhof
   - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]
 - [[Buch_der_Menschen_Doerfer]]
   - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
+- [[Oertliches_Netz_Gartenfeld]]
+  - [[Oertliches_Netz_Gartenfeld#Lindberg-Hof]]
 - [[Stadtband]]
   - [[Stadtband#Umland]]
 - [[Stadtbuch]]

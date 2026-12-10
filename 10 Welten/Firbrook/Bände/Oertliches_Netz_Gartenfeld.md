@@ -116,6 +116,22 @@
 | Amara Traoré → Asaf McMillan | Erzieherin in der Kita am Feldrand, die McMillan leitet |
 | Mateo Ferreira → Leonard Fink | spielt donnerstags mit dem Schachclub, dessen Vorsitzender er ist, im Lesesaal der Stadtbibliothek (Neustadt) |
 
+### Lindberg-Hof *(Entwurf)*
+
+| Verbindung | Grund |
+|---|---|
+| Antke Lindberg ↔ Clodagh Lindberg | verheiratet; sie hält die Bienen und zieht die Kerzen |
+| Clodagh Lindberg ↔ Annaig Le Floch | im Vorstand des Imkervereins, Le Floch als Vorsitzende (Neelville) |
+
+### Ambulante Pflege *(Entwurf)*
+
+| Verbindung | Grund |
+|---|---|
+| Caoimhe Abraham → Morag Gallagher | Pflegefachfrau der Sozialstation, die Gallagher leitet (Unterstadt) |
+| Gwenola Joly → Benoît Lévesque | Pflegedienstleitung der Diakoniestation, die Lévesque leitet (Neelville) |
+| Maja Donnelly → Gwenola Joly | Betreuung und Hauswirtschaft der Diakoniestation |
+| Rémi Thériault → Gaëlle Tremblay | Pflegefachmann der Malteser, Bereitschaft Hausnotruf (Fischerwiek) |
+
 ---
 
 ## 5 · Konstellationen

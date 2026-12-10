@@ -33,6 +33,8 @@ Gipfel · Westen, ca. 2.715 m
   - [[Bauwerksbuch_Burg#3.18 · Jugendherberge]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Almen]]
+- [[Oertliches_Netz_Fischerwiek]]
+  - [[Oertliches_Netz_Fischerwiek#Almen im Westen]]
 - [[Terminregister]]
   - [[Terminregister#Sommer]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]

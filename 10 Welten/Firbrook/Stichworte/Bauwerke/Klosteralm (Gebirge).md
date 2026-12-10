@@ -26,6 +26,8 @@ Almhütte mit Stall; über den Mauerresten des ersten Klosters · Nordnordwest, 
   - [[Ortsnamenregister#6 · Hütten]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Almen]]
+- [[Oertliches_Netz_Klosterbrunn]]
+  - [[Oertliches_Netz_Klosterbrunn#Klosteralm]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#6 · Almrecht und die zwei Genossenschaften]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]

@@ -44,6 +44,7 @@ Talbecken · alles im Becken außer der Stadt, mit Glenhaven und dem Kranichsee
 - [[Oertliches_Netz_Glenhaven]]
   - [[Oertliches_Netz_Glenhaven#2.3 · Höfe]]
   - [[Oertliches_Netz_Glenhaven#4 · Nach außen]]
+  - [[Oertliches_Netz_Glenhaven#Edelweißalm]]
 - [[Oertliches_Netz_Unterstadt]]
   - [[Oertliches_Netz_Unterstadt#4 · Nach außen]]
 - [[Ortsband_Glenhaven]]

@@ -120,6 +120,46 @@
 | Zuri Diallo ↔ Estrella Jarvis | Erzieherinnen in derselben Kita; Jarvis malt mit den Kindern die Fahrzeuge der Wehr |
 | Mateo Gallagher ↔ Patrick Gallagher | Sohn und Vater; Patrick ist in der Ehrenabteilung der Wehr |
 
+### Bei den Stadtwerken *(Entwurf)*
+
+| Verbindung | Grund |
+|---|---|
+| Coilín Wheeler ↔ Cedrik Laflamme | fahren zusammen die Müllabfuhr, Wheeler den Hecklader, Laflamme als Lader |
+| Tali McInnes → Abel Carpentier | Fahrerin der Müllabfuhr im Bereich Entsorgung, den Carpentier leitet |
+| Giles Nicholas ↔ Ciara Ramos | holt das Glas und die Container an ihrem Wertstoffhof |
+| Aengus Hackett → Brian Power | räumt seit über vierzig Wintern den Salzpass für den Bauhof, den Power leitet |
+| Damhnait Spencer ↔ Aengus Hackett | räumen im Winter die Passstraßen |
+| Tiernan Emerson → Brian Power | Winterdienst im Bauhof; räumt die Gassen der Altstadt vor Sonnenaufgang |
+| Aliza Le Meur → Brian Power | fährt im Bauhof die Kehrmaschine und kehrt nach dem Winterdienst den Splitt |
+| Aliza Le Meur ↔ Lars Krismes | nicken sich nach Marktschluss zu, wenn sie die leeren Buden kehrt |
+| Perrine Prieto ↔ Gary Langley | pflegen zusammen den Kurpark (Klosterbrunn) |
+| Ornella Flanagan → Felicity Bentley | pflegt den Hauptfriedhof, den Bentley verwaltet (Klosterbrunn) |
+| Perrine Prieto ↔ Ornella Flanagan | Gärtnerinnen im Bauhof |
+| Freya Nilsson ↔ Ornella Flanagan | Gärtnerinnen im Bauhof |
+| Tanja Arndt ↔ Aengus Hackett | Winterdienst des Bauhofs |
+| Floyd Wahl ↔ Mona Berger | halten das Abwasser in Gang, Wahl im Kanalnetz, Berger in der Kläranlage |
+| Mona Berger → Aline Pothier | Fachkraft in der Kläranlage im Bereich Abwasser, den Pothier leitet |
+| Floyd Wahl → Ivy Cormier | zeigt der Feuerwehr, wie man in Schächte einsteigt |
+| Ruadhar Pierre ↔ Damaris Desmarais | sie bringt der Nachtschicht jeden Morgen Tee, er gibt ihr die Zahlen der Nacht von Hand geschrieben |
+| Carlotta Babineau → Jory Douglas | Kundenservice im kaufmännischen Bereich, den Douglas leitet |
+
+### Am Gewerbegebiet an der Isabeaustraße *(Entwurf)*
+
+| Verbindung | Grund |
+|---|---|
+| Tom Duffy → Brian Power | räumt im Winter mit dem Bauhof der Stadtwerke die Passstraßen |
+| Domhnall Le Goff → Wiebke Hansen-Feddersen | sägt das Holz aus dem Talwald ihres Reviers |
+| Nigel Ryan → Vito McGrath | stellt an Renntagen Kranwagen für den Ring |
+| Aron Rioux → Vito McGrath | stellt an Renntagen zwei Abschleppwagen an die Bergestationen des Rings |
+| Yumi Vachon → Bruder Dominic | beliefert die Wirtshäuser mit dem Bier seiner Klosterbrauerei (Klosterbrunn) |
+
+### Ambulante Pflege *(Entwurf)*
+
+| Verbindung | Grund |
+|---|---|
+| Kamau Guillot → Gwenola Joly | Pflegefachmann der Diakoniestation, deren Touren Joly plant (Gartenfeld) |
+| Maëlle Dorn → Gaëlle Tremblay | Hausnotruf der Malteser, den Tremblay leitet (Fischerwiek) |
+
 ---
 
 ## 5 · Konstellationen

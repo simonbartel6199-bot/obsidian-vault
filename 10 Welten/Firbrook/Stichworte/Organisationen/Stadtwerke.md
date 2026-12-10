@@ -142,6 +142,8 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - [[Oertliches_Netz_Kirchacker]]
   - [[Oertliches_Netz_Kirchacker#3 · Quer durch Kirchacker]]
   - [[Oertliches_Netz_Kirchacker#4 · Nach außen]]
+  - [[Oertliches_Netz_Kirchacker#Bei den Stadtwerken]]
+  - [[Oertliches_Netz_Kirchacker#Am Gewerbegebiet an der Isabeaustraße]]
   - [[Oertliches_Netz_Kirchacker#Die Hauptwache]]
 - [[Oertliches_Netz_Neustadt]]
   - [[Oertliches_Netz_Neustadt#4 · Nach außen]]

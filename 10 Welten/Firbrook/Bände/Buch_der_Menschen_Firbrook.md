@@ -677,6 +677,8 @@ Ehlers und Blanchard wetten um die Erbsen, Bell zieht bei ihr die jungen Ahorne.
 
 Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und die Container bei Ramos. Hackett, Spencer und Emerson räumen im Winter Pass, Straßen und Gassen; Le Meur kehrt danach den Splitt. Prieto und Flanagan pflegen Kurpark und Friedhof. Wahl und Berger halten das Abwasser in Gang, Pierre das Heizkraftwerk, und Babineau nimmt die Anrufe an, wenn etwas nicht läuft.
 
+*Verhältnisse: Örtliches Beziehungsnetz Kirchacker, Kapitel 4, Bei den Stadtwerken.* *(Entwurf)*
+
 ---
 
 ## Ambulante Pflege
@@ -709,6 +711,8 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 **Rémi Thériault (37), Pflegefachmann der Malteser, Bereitschaft Hausnotruf** — wohnt in Gartenfeld und fährt nachts hinaus, wenn jemand Hilfe aus dem Sessel ins Bett braucht.
 
+*Verhältnisse: die örtlichen Beziehungsnetze der Viertel, in denen sie wohnen, jeweils Kapitel 4, Ambulante Pflege.* *(Entwurf)*
+
 ## Außengebiete
 
 ### Gewerbegebiet an der Isabeaustraße und Tankstellen
@@ -734,6 +738,8 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 **Linh Kenny (49), Tankstelle Ategnatastraße** — hinter dem Wasserwerk, auf dem Weg zur Seilbahn und zum Salzpass.
 
 **Eoin Rivière (67), Tankstelle auf dem Salzpass** — nur von Mai bis Oktober offen; verkauft dort oben seit vierzig Sommern Schneeketten und kocht Kaffee.
+
+*Verhältnisse: Örtliches Beziehungsnetz Kirchacker, Kapitel 4, Am Gewerbegebiet an der Isabeaustraße.* *(Entwurf)*
 
 ### Einzelhöfe
 
@@ -765,6 +771,8 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 **Daire Lindberg (12), Schüler** — will Förster werden und hat jedem Baum auf dem Hof eine Nummer gegeben.
 
+*Verhältnisse: Örtliche Beziehungsnetze Unterstadt (Munro und Boudreau) und Gartenfeld (Lindberg), Kapitel 4.* *(Entwurf)*
+
 ### Forsthaus
 
 *Forsthaus der beiden Reviere des Landes an der Ategnatastraße 22, am Waldrand hinter dem Wasserwerk (TB Behörden 6, TB LAF 9 und 10)*
@@ -772,6 +780,8 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 **Wiebke Hansen-Feddersen (35), Försterin im Revier Stadtwald** — sucht im Sommer die Christbäume für Kathedrale, Weihnachtsmärkte und Plätze aus; ist seit einem Waldbrand in ihrem Revier bei der Feuerwehr.
 
 **Aedd Lutz (51), Revierförster im Revier Bergwald** — zeichnet im Herbst die Bäume im Schutzwald selbst aus und berät die Lawinenkommission. Sucht den großen Baum für den Brunnen auf dem Hauptplatz aus.
+
+*Verhältnisse: Örtliches Beziehungsnetz Unterstadt, Kapitel 4, Forsthaus.* *(Entwurf)*
 
 ### Almen
 
@@ -784,6 +794,8 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 **Bláithín Tessier (34), Hirtin auf der Schwarzturmalm** — Pferdewirtin; im Winter bei Roxanne Leduc in Glenhaven. Will einmal eigene Noriker züchten.
 
 **Yannick Bouffard (45), Hirte auf der Eaglerock-Alm** — Bergführer; führt sonntags Gäste von der Alm zum Gipfel.
+
+*Verhältnisse: Örtliche Beziehungsnetze Glenhaven (Edelweißalm), Klosterbrunn (Klosteralm) und Fischerwiek (Schwarzturm- und Eaglerock-Alm), Kapitel 4.* *(Entwurf)*
 
 ---
 

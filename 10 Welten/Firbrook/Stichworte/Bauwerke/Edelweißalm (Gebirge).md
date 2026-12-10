@@ -26,6 +26,8 @@ Almhütte mit Stall · Nordnordost, unter dem Edelweißkopf, ca. 2.027 m
   - [[Ortsnamenregister#6 · Hütten]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Almen]]
+- [[Oertliches_Netz_Glenhaven]]
+  - [[Oertliches_Netz_Glenhaven#Edelweißalm]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#6 · Almrecht und die zwei Genossenschaften]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]

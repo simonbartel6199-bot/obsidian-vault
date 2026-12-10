@@ -118,6 +118,20 @@
 | Yannick Morin → Johanne Boudreau | bezieht die Kartoffeln für die Mensa vom Boudreau-Hof |
 | Yannick Morin → Allan Munro | bezieht das Mehl für die Mensa vom Munro-Hof |
 
+### Almen im Westen *(Entwurf)*
+
+| Verbindung | Grund |
+|---|---|
+| Bláithín Tessier → Roxanne Leduc | arbeitet im Winter bei ihr (Glenhaven) |
+| Bláithín Tessier → Marit Ek | Hirtin auf der Schwarzturmalm der Genossenschaft Warmes Land, deren Obfrau Ek ist (Neelville) |
+| Yannick Bouffard → Marit Ek | Hirte auf der Eaglerock-Alm der Genossenschaft Warmes Land (Neelville) |
+
+### Ambulante Pflege *(Entwurf)*
+
+| Verbindung | Grund |
+|---|---|
+| Gaëlle Tremblay ↔ Lucien Gagnon | leiten die ambulante Pflege der Malteser, Gagnon plant die Touren in Glenhaven und am Ring (Glenhaven) |
+
 ---
 
 ## 5 · Konstellationen

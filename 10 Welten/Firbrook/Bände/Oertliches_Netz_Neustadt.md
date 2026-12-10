@@ -125,6 +125,13 @@
 | Victorine Monti ↔ Gildas Praetorius | streiten freundlich darüber, wer den Roten Turm besser kennt, sie als Museumsleiterin, er als Vorsitzender des Turmvereins |
 | Sylvie Gagnon → Gildas Praetorius | führt als Ehrenamtliche des Turmvereins durch den Roten Turm |
 
+### Ambulante Pflege *(Entwurf)*
+
+| Verbindung | Grund |
+|---|---|
+| Hélène Paquette → Morag Gallagher | stellvertretende Leitung der Sozialstation (Unterstadt) |
+| Cato Arnaud → Morag Gallagher | Altenpfleger der Sozialstation (Unterstadt) |
+
 ---
 
 ## 5 · Konstellationen

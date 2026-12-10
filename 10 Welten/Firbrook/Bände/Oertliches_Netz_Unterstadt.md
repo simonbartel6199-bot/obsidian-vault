@@ -157,6 +157,30 @@
 | Céline Marchand ↔ Matthis Giroux | Bau und Statik: sie leitet die Übungen der Wehr dazu, er ist Fachberater der Wehr |
 | Aoife Sheehan ↔ Ondine Roussel | Tiere: Sheehan ist Fachberaterin der Wehr, Roussel leitet die Übungen zur Tierrettung (Klosterbrunn) |
 
+### Einzelhöfe Munro und Boudreau *(Entwurf)*
+
+| Verbindung | Grund |
+|---|---|
+| Allan Munro ↔ Margaux Munro | führen den Munro-Hof zusammen; sie führt die Bücher und den Hofladen |
+| Fenella Munro ↔ Allan Munro | mahlen in der Steinmühle des Munro-Hofs; Fenella seit fünf Jahren selbst |
+| Fenella Munro ↔ Lachie Munro | Mutter und Sohn |
+| Johanne Boudreau ↔ Yves Boudreau | verheiratet |
+| Gabin Boudreau ↔ Johanne Boudreau | Sohn und Mutter |
+| Berthe Fréchette ↔ Johanne Boudreau | Mutter und Tochter; Berthe schält jeden Abend die Kartoffeln und sortiert sie nach Sorte |
+
+### Forsthaus *(Entwurf)*
+
+| Verbindung | Grund |
+|---|---|
+| Wiebke Hansen-Feddersen ↔ Aedd Lutz | Förster der beiden Reviere im selben Forsthaus an der Ategnatastraße |
+| Aedd Lutz ↔ Brian Power | beide in der Lawinenkommission, Lutz als Berater |
+
+### Ambulante Pflege *(Entwurf)*
+
+| Verbindung | Grund |
+|---|---|
+| Anwyll Bonnel → Yannick Arsenault | Pflegehelfer in seinem Pflegedienst (Kirchacker) |
+
 ---
 
 ## 5 · Konstellationen

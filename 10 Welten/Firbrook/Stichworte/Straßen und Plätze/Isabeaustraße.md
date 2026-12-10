@@ -51,6 +51,8 @@ Grenze zu Gartenfeld, vom Bahnhof an den Betriebshöfen vorbei zur Rennstrecke, 
   - [[Gesellschaftsstruktur#3 · Wovon man lebt]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#2.3 · Der Ursprungsanker: der Kohleausstieg 2038]]
+- [[Oertliches_Netz_Kirchacker]]
+  - [[Oertliches_Netz_Kirchacker#Am Gewerbegebiet an der Isabeaustraße]]
 - [[Organisationsband_Rennstrecke]]
   - [[Organisationsband_Rennstrecke#4 · Standorte]]
   - [[Organisationsband_Rennstrecke#5 · Ausstattung]]

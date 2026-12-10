@@ -37,6 +37,8 @@ Einzelhof im Nordnordosten, Getreidehof mit Steinmühle
   - [[Oertliches_Netz_Fischerwiek#4 · Nach außen]]
 - [[Oertliches_Netz_Neustadt]]
   - [[Oertliches_Netz_Neustadt#3 · Quer durch die Neustadt]]
+- [[Oertliches_Netz_Unterstadt]]
+  - [[Oertliches_Netz_Unterstadt#Einzelhöfe Munro und Boudreau]]
 - [[Stadtband]]
   - [[Stadtband#Umland]]
 - [[Stadtbuch]]
