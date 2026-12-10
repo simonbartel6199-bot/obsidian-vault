@@ -72,8 +72,6 @@ Am dritten Adventssonntag bricht im tiefsten Stollen Wasser aus einer Kluft. Obe
 
 **Was das bedeutet:** Daraus werden die Mettenschicht und der Lichterzug zum Mundloch, bis heute die wichtigste Nacht des Jahres in Candlewick. Die elf Namen hängen neben dem Altar der Kirche.
 
-**Das Silber hinter der Kluft** *(Entwurf)*. In Candlewick erzählt man, dass Murray MacCrimmon in jener Nacht vor der Kluft stand und im Licht seiner Lampe eine Ader sah, breiter als alle, die die Bergleute je geschlagen hatten; dann kam das Wasser. Die Alten sagen, der Berg habe das Silber für die elf behalten, und es bleibe dort, solange jedes Jahr ihre Namen im Stollen gelesen werden. Wer bei der Mettenschicht nach der letzten Lampe in den tiefen Teil des Stollens schaut, sieht dort manchmal einen hellen Schein auf dem Wasser: Die einen sagen, es sei das Silber, die anderen, es sei MacCrimmons Lampe, der noch die Letzten holt. Seit 1912 ruht die Kluft, und das Dorf lässt sie ruhen.
-
 ### 1912 — Das Ende des Silbers
 
 Die Ader wird dünner, je tiefer man gräbt; das Bergwerk schließt. Die meisten ziehen weg, ins Tal oder wieder in die Ferne. Es bleiben ein paar Dutzend, die nirgends sonst hingehören.

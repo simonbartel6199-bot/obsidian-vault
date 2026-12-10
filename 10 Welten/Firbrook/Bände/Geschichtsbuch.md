@@ -686,6 +686,8 @@ Am dritten Adventssonntag 1897 bricht im tiefsten Stollen Wasser aus einer Kluft
 
 Im Advent darauf halten die Bergleute vor Weihnachten eine Andacht im Stollen, an der Stelle, an der das Wasser kam. Sie stellen elf Grubenlampen auf und lesen die Namen. Daraus wird die **Mettenschicht**, die jedes Jahr im Advent im Stollen gehalten wird, und der Lichterzug mit Grubenlampen hinauf zum Mundloch.
 
+**Das Silber hinter der Kluft** *(Entwurf)*. In Candlewick erzählt man, dass Murray MacCrimmon in jener Nacht vor der Kluft stand und im Licht seiner Lampe eine Ader sah, breiter als alle, die die Bergleute je geschlagen hatten; dann kam das Wasser. Als es im Frühjahr abgepumpt war, lag Geröll vor der Kluft, und die Bergleute ließen es liegen. Die Alten sagen, der Berg habe das Silber für die elf behalten, und es bleibe dort, solange jedes Jahr ihre Namen im Stollen gelesen werden. Seit 1912 stehen die Pumpen still, und das Wasser steht wieder im tiefsten Stollen. Wer bei der Mettenschicht nach der letzten Lampe in den tiefen Teil hinabschaut, sieht dort manchmal einen hellen Schein auf dem Wasser: Die einen sagen, es sei das Silber, die anderen, es sei MacCrimmons Lampe, der noch die Letzten holt.
+
 ### Das Licht (1899–1900)
 
 Im Jahr 1899 baut die Stadt ein Kraftwerk aus rotem Backstein mit einem hohen Schornstein. Der Ingenieur **Euan MacNicol**, ein Sohn der Unterstadt, der in der Fremde studiert hat, verlegt die Leitungen bis in die Altstadt. Am ersten Adventssonntag 1900 legt er auf dem Markt den Hebel um, und über dem Weihnachtsmarkt gehen die ersten elektrischen Lampen des Tals an. Die Menge ist so still, dass man das Summen der Drähte hört. Dann jubelt sie. Seitdem beginnt der Weihnachtsmarkt mit dem Einschalten der Lichter.

@@ -361,7 +361,7 @@ Jede Ortsgemeinde hat ihren Rat und ihre Ortsbürgermeisterin oder ihren Ortsbü
 |---|---|---|
 | **Gethin Rowlands** (58) | Mandat und Betrieb | Ortsbürgermeister, fraktionslos; **Doppelrolle**: Schreiner an der Main Street, der die Galerien und Scheinfassaden repariert; unterbricht die Ratssitzung, solange draußen der Passbus hält |
 | **Rat der Ortsgemeinde** | Mandat | **6** gewählte Mitglieder und der Ortsbürgermeister; tagt im Obergeschoss des General Store |
-| **Grubenverein**, Vorsitzende **Ruth MacEachern** (68) | Verband | betreibt Schaubergwerk und Museum, rund 30.000 Besucher im Jahr; trägt jedes Jahr das Harmonium in den Stollen |
+| **Grubenverein**, Vorsitzende **Ruth MacEachern** (68), Nachfolger **Ewan Kincaid** (27) | Verband | betreibt Schaubergwerk und Museum, rund 30.000 Besucher im Jahr; trägt jedes Jahr das Harmonium in den Stollen |
 | **Tegan Hynes** (39) | Betrieb und Eigentum | General Store mit Post und Café; in ihrem Haus sitzt das Rathaus; nimmt Bestellungen für Glenhaven und die Stadt an und schickt sie mit dem Passbus hinunter |
 | **Megan Sutherland** (51) | Betrieb | Hotel mit Saloon-Bar am Seeufer; im Advent Wochen vorher ausgebucht |
 | **Callum Strachan** (52) | Amt und Betrieb | Wehrführer; **Doppelrolle**: Schmied an der Main Street; sagt, in einem Dorf aus Holz sei die Wehr wichtiger als der Rat |
@@ -413,7 +413,7 @@ Jede Ortsgemeinde hat ihren Rat und ihre Ortsbürgermeisterin oder ihren Ortsbü
 - **Datum:** dritter Adventssonntag 1897.
 - **Was geschehen ist:** Im tiefsten Stollen bricht Wasser aus einer Kluft; Obersteiger Murray MacCrimmon geht noch einmal hinunter, um die Letzten zu holen, und kommt nicht wieder; elf Bergleute sterben. Im Advent darauf halten die Bergleute im Stollen eine Andacht, stellen elf Grubenlampen auf und lesen die Namen.
 - **Wer beteiligt war:** die Bergleute von Candlewick, unter den Toten zwei Söhne des Cathal MacEachern und vier Spieler der Eishockeymannschaft.
-- **Was seither offen ist:** wer den Grubenverein nach Ruth MacEachern führt; im Dorf nennt man Ewan Kincaid (27), Bergwerksführer, der bei Archie Galbraith gelernt hat. Und ob hinter der Kluft im tiefsten Stollen noch Silber liegt (Sage vom Silber hinter der Kluft, Ortsband Candlewick 2).
+- **Was seither offen ist:** ob hinter der Kluft im tiefsten Stollen noch Silber liegt (Sage vom Silber hinter der Kluft, Geschichtsbuch, Die Mettenschicht).
 
 ---
 

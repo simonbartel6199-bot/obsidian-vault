@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1398,
+ "naechste": 1399,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -13990,6 +13990,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Betrieb"
+  },
+  {
+   "id": "FB-P-01398",
+   "seit": "2026-12-10",
+   "name": "Nachfolger Ewan Kincaid",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Nachfolger Ewan Kincaid.md",
+   "geburtsjahr": 1999,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Verband"
   }
  ],
  "weltjahr": 2026,
