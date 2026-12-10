@@ -8252,6 +8252,48 @@
   "art": "prosa"
  },
  {
+  "name": "Enid Breton",
+  "alter": 18,
+  "rolle": "",
+  "text": "Formelserie (Starterfelder). *(Entwurf)*",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Motorsport *(Entwurf)*",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Motorsport *(Entwurf)*"
+  ],
+  "zeile": 1368,
+  "art": "prosa"
+ },
+ {
+  "name": "Enda Poulin",
+  "alter": 32,
+  "rolle": "",
+  "text": "Tourenwagen (Starterfelder). *(Entwurf)*",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Motorsport *(Entwurf)*",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Motorsport *(Entwurf)*"
+  ],
+  "zeile": 1370,
+  "art": "prosa"
+ },
+ {
+  "name": "Coralie Pengelly",
+  "alter": 28,
+  "rolle": "",
+  "text": "Tourenwagen (Starterfelder). *(Entwurf)*",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Motorsport *(Entwurf)*",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Motorsport *(Entwurf)*"
+  ],
+  "zeile": 1372,
+  "art": "prosa"
+ },
+ {
   "name": "Morgane Gittins",
   "alter": 42,
   "rolle": "Vorsitz",
@@ -19553,6 +19595,244 @@
    "Kapitel 2 · Formelserie *(Entwurf)*"
   ],
   "zeile": 60,
+  "art": "zelle"
+ },
+ {
+  "name": "Enda Poulin",
+  "alter": 32,
+  "rolle": "5",
+  "text": "Hyundai Elantra N TCR · Team Firwater, Firbrook",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+  ],
+  "zeile": 68,
+  "art": "zelle"
+ },
+ {
+  "name": "Coralie Pengelly",
+  "alter": 28,
+  "rolle": "6",
+  "text": "Hyundai Elantra N TCR · Team Firwater, Firbrook",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+  ],
+  "zeile": 69,
+  "art": "zelle"
+ },
+ {
+  "name": "Kilian Nicolai",
+  "alter": 47,
+  "rolle": "9",
+  "text": "Audi RS 3 LMS TCR · Privatfahrer, Glenrowan",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+  ],
+  "zeile": 70,
+  "art": "zelle"
+ },
+ {
+  "name": "Cariad Leone",
+  "alter": 22,
+  "rolle": "11",
+  "text": "Audi RS 3 LMS TCR · Firglen Racing, Candlewick",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+  ],
+  "zeile": 71,
+  "art": "zelle"
+ },
+ {
+  "name": "Constanza Pereira",
+  "alter": 28,
+  "rolle": "18",
+  "text": "Hyundai Elantra N TCR · Stonehaven Touring, Stonehaven",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+  ],
+  "zeile": 73,
+  "art": "zelle"
+ },
+ {
+  "name": "Aurélien Galanis",
+  "alter": 32,
+  "rolle": "19",
+  "text": "Hyundai Elantra N TCR · Stonehaven Touring, Stonehaven",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+  ],
+  "zeile": 74,
+  "art": "zelle"
+ },
+ {
+  "name": "Sapphira Kovalenko",
+  "alter": 38,
+  "rolle": "23",
+  "text": "Lynk & Co 03 FL TCR · Altenhafen Motorsport, Altenhafen",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+  ],
+  "zeile": 75,
+  "art": "zelle"
+ },
+ {
+  "name": "Cristiano Blanco",
+  "alter": 47,
+  "rolle": "24",
+  "text": "Lynk & Co 03 FL TCR · Altenhafen Motorsport, Altenhafen",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+  ],
+  "zeile": 76,
+  "art": "zelle"
+ },
+ {
+  "name": "Phöbe Fabre",
+  "alter": 30,
+  "rolle": "31",
+  "text": "CUPRA León VZ TCR · Wallace Racing, Kilbrannan",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+  ],
+  "zeile": 77,
+  "art": "zelle"
+ },
+ {
+  "name": "Keoni Denis",
+  "alter": 32,
+  "rolle": "32",
+  "text": "CUPRA León VZ TCR · Wallace Racing, Kilbrannan",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+  ],
+  "zeile": 78,
+  "art": "zelle"
+ },
+ {
+  "name": "Yamila Barone",
+  "alter": 23,
+  "rolle": "40",
+  "text": "Honda Civic Type R TCR · Corrbridge Tourenwagen-Team, Corrbridge",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+  ],
+  "zeile": 79,
+  "art": "zelle"
+ },
+ {
+  "name": "Philipp Svoboda",
+  "alter": 25,
+  "rolle": "41",
+  "text": "Honda Civic Type R TCR · Corrbridge Tourenwagen-Team, Corrbridge",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+  ],
+  "zeile": 80,
+  "art": "zelle"
+ },
+ {
+  "name": "Karl Maillard",
+  "alter": 27,
+  "rolle": "51",
+  "text": "Honda Civic Type R TCR · Écurie François, Port Lismore",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+  ],
+  "zeile": 81,
+  "art": "zelle"
+ },
+ {
+  "name": "Enfys Kobayashi",
+  "alter": 25,
+  "rolle": "52",
+  "text": "Honda Civic Type R TCR · Écurie François, Port Lismore",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+  ],
+  "zeile": 82,
+  "art": "zelle"
+ },
+ {
+  "name": "Lykke Makris",
+  "alter": 23,
+  "rolle": "70",
+  "text": "CUPRA León VZ TCR · Ellingford Racing, Ellingford",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+  ],
+  "zeile": 83,
+  "art": "zelle"
+ },
+ {
+  "name": "Chaim Samuel",
+  "alter": 32,
+  "rolle": "71",
+  "text": "CUPRA León VZ TCR · Ellingford Racing, Ellingford",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+  ],
+  "zeile": 84,
+  "art": "zelle"
+ },
+ {
+  "name": "Kadidja Akana",
+  "alter": 38,
+  "rolle": "88",
+  "text": "CUPRA León VZ TCR · Privatfahrer, Tarnmouth",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+  ],
+  "zeile": 85,
   "art": "zelle"
  },
  {

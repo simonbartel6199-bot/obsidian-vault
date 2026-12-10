@@ -3,7 +3,7 @@ typ: veranstaltung
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-quelle: ["Bauwerksbuch_Rennstrecke", "Buch_der_Menschen_Doerfer", "Buch_der_kleinen_Vereine"]
+quelle: ["Bauwerksbuch_Rennstrecke", "Buch_der_Menschen_Doerfer", "Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, veranstaltung, entwurf]
 ---
 # Rennen auf der Rennstrecke
@@ -26,7 +26,7 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
 - Trackdays: an den Wochentagen zwischen den Rennwochenenden, nicht in den Wochen der großen Serien und des Festivals.
 
 ## Verbunden mit
-- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Mea Mathieu]] · [[Jaro Proulx]] · [[Weihnachtsmarkt im Fahrerlager]] · [[Vito McGrath]]
+- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Enid Breton]] · [[Mea Mathieu]] · [[Jaro Proulx]] · [[Weihnachtsmarkt im Fahrerlager]] · [[Vito McGrath]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -42,6 +42,8 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
 - [[Buch_der_Menschen_Doerfer]]
   - [[Buch_der_Menschen_Doerfer#Hintergassen]]
   - [[Buch_der_Menschen_Doerfer#Gassen]]
+- [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Motorsport]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Automobilclub Salzpass]]
 - [[Gebaeudefuehrer]]

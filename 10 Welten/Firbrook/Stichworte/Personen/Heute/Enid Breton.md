@@ -7,7 +7,7 @@ aliases: ["FB-P-01442"]
 alter: 18
 viertel: []
 organisation: []
-quelle: ["Starterfelder"]
+quelle: ["Buch_der_Menschen_Firbrook", "Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Enid Breton
@@ -18,11 +18,13 @@ tags: [firbrook, stichwort, person, entwurf]
 18 Jahre · 17
 
 ## Stichworte
+- Formelserie (Starterfelder). *(Entwurf)*
 - Tatuus F4-T421
 - Privatfahrer, Firbrook
 
 ## Verbunden mit
-- 
+- [[Rennen auf der Rennstrecke]]
 
 ## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Motorsport]]
 - [[Starterfelder#Kapitel 2 · Formelserie]]

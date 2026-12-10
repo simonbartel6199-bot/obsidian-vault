@@ -1362,3 +1362,11 @@ Carlisle sagt an, Bianchi plant, Trainer holt die Jugend auf den Nebenplatz, und
 ---
 
 **Verteilung Kirchacker.** Je zehn Benannte am Eannaplatz und am Aubry-Ring, im Fachwerkviertel mit dem Bürgermeister a. D. elf, an den Holzhäusern und Höfen achtzehn, am Stadion mit dem Stadionsprecher elf: 60, davon 10 Inhaber aus Kapitel 9 und 50 neu. Alter von 9 bis 89, Median rund 43. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas.
+
+## Motorsport *(Entwurf)*
+
+**Enid Breton (18)** — Formelserie (Starterfelder). *(Entwurf)*
+
+**Enda Poulin (32)** — Tourenwagen (Starterfelder). *(Entwurf)*
+
+**Coralie Pengelly (28)** — Tourenwagen (Starterfelder). *(Entwurf)*

@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1450,
+ "naechste": 1462,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -14180,7 +14180,7 @@
    "geburtsjahr": 2004,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Physiotherapeutin in der Kuranlage; Hang; Fahrer; Fahrerin, Startnummer 11"
+   "rolle": "Physiotherapeutin in der Kuranlage; Hang; 11; Fahrer; Fahrerin, Startnummer 11"
   },
   {
    "id": "FB-P-01417",
@@ -14200,7 +14200,7 @@
    "geburtsjahr": 1996,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Fahrer; Fahrerin, Startnummer 31"
+   "rolle": "31; Fahrer; Fahrerin, Startnummer 31"
   },
   {
    "id": "FB-P-01419",
@@ -14210,7 +14210,7 @@
    "geburtsjahr": 1994,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Fahrer; Fahrer, Startnummer 32"
+   "rolle": "32; Fahrer; Fahrer, Startnummer 32"
   },
   {
    "id": "FB-P-01420",
@@ -14230,7 +14230,7 @@
    "geburtsjahr": 1999,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Fahrer; Fahrer, Startnummer 51"
+   "rolle": "51; Fahrer; Fahrer, Startnummer 51"
   },
   {
    "id": "FB-P-01422",
@@ -14240,7 +14240,7 @@
    "geburtsjahr": 2001,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Fahrer; Fahrerin, Startnummer 52"
+   "rolle": "52; Fahrer; Fahrerin, Startnummer 52"
   },
   {
    "id": "FB-P-01423",
@@ -14511,6 +14511,126 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "62"
+  },
+  {
+   "id": "FB-P-01450",
+   "seit": "2026-12-10",
+   "name": "Enda Poulin",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Enda Poulin.md",
+   "geburtsjahr": 1994,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "5"
+  },
+  {
+   "id": "FB-P-01451",
+   "seit": "2026-12-10",
+   "name": "Coralie Pengelly",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Coralie Pengelly.md",
+   "geburtsjahr": 1998,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "6"
+  },
+  {
+   "id": "FB-P-01452",
+   "seit": "2026-12-10",
+   "name": "Kilian Nicolai",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Kilian Nicolai.md",
+   "geburtsjahr": 1979,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "9"
+  },
+  {
+   "id": "FB-P-01453",
+   "seit": "2026-12-10",
+   "name": "Constanza Pereira",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Constanza Pereira.md",
+   "geburtsjahr": 1998,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "18"
+  },
+  {
+   "id": "FB-P-01454",
+   "seit": "2026-12-10",
+   "name": "Aurélien Galanis",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Aurélien Galanis.md",
+   "geburtsjahr": 1994,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "19"
+  },
+  {
+   "id": "FB-P-01455",
+   "seit": "2026-12-10",
+   "name": "Sapphira Kovalenko",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Sapphira Kovalenko.md",
+   "geburtsjahr": 1988,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "23"
+  },
+  {
+   "id": "FB-P-01456",
+   "seit": "2026-12-10",
+   "name": "Cristiano Blanco",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Cristiano Blanco.md",
+   "geburtsjahr": 1979,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "24"
+  },
+  {
+   "id": "FB-P-01457",
+   "seit": "2026-12-10",
+   "name": "Yamila Barone",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Yamila Barone.md",
+   "geburtsjahr": 2003,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "40"
+  },
+  {
+   "id": "FB-P-01458",
+   "seit": "2026-12-10",
+   "name": "Philipp Svoboda",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Philipp Svoboda.md",
+   "geburtsjahr": 2001,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "41"
+  },
+  {
+   "id": "FB-P-01459",
+   "seit": "2026-12-10",
+   "name": "Lykke Makris",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Lykke Makris.md",
+   "geburtsjahr": 2003,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "70"
+  },
+  {
+   "id": "FB-P-01460",
+   "seit": "2026-12-10",
+   "name": "Chaim Samuel",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Chaim Samuel.md",
+   "geburtsjahr": 1994,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "71"
+  },
+  {
+   "id": "FB-P-01461",
+   "seit": "2026-12-10",
+   "name": "Kadidja Akana",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Kadidja Akana.md",
+   "geburtsjahr": 1988,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "88"
   }
  ],
  "weltjahr": 2026,

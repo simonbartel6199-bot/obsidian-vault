@@ -7,7 +7,7 @@ aliases: ["FB-P-01419"]
 alter: 32
 viertel: []
 organisation: []
-quelle: ["Vereinsbuch_Motorsport"]
+quelle: ["Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Keoni Denis
@@ -15,9 +15,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-32 Jahre · Fahrer · Fahrer, Startnummer 32
+32 Jahre · 32 · Fahrer · Fahrer, Startnummer 32
 
 ## Stichworte
+- CUPRA León VZ TCR
+- Wallace Racing, Kilbrannan
 - Lehrer für Sport und Erdkunde; fährt mit einer Ruhe, die seine Gegner nervös macht, und singt im Auto vor dem Start
 - Will seinen Schülern einmal den Ring von innen zeigen
 
@@ -25,5 +27,6 @@ tags: [firbrook, stichwort, person, entwurf]
 - 
 
 ## Fundstellen
+- [[Starterfelder#Kapitel 3 · Tourenwagen]]
 - [[Vereinsbuch_Motorsport#3.3 · Wallace Racing, Kilbrannan]]
 - [[Vereinsbuch_Motorsport#3.3 · Wallace Racing, Kilbrannan]]

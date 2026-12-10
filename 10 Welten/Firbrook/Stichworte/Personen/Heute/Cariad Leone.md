@@ -7,7 +7,7 @@ aliases: ["FB-P-01416"]
 alter: 22
 viertel: ["[[Candlewick]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick", "Vereinsbuch_Motorsport"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick", "Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Cariad Leone
@@ -15,10 +15,12 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-22 Jahre · Physiotherapeutin in der Kuranlage · Hang · Fahrer · Fahrerin, Startnummer 11 · Candlewick
+22 Jahre · Physiotherapeutin in der Kuranlage · Hang · 11 · Fahrer · Fahrerin, Startnummer 11 · Candlewick
 
 ## Stichworte
 - fährt ihre zweite Saison Tourenwagen für Firglen Racing und behandelt nach dem Rennen schon die Nacken der halben Boxengasse (Vereinsbuch Motorsport)
+- Audi RS 3 LMS TCR
+- Firglen Racing, Candlewick
 - Physiotherapeutin in der Kuranlage, gerade fertig mit der Ausbildung, aus Candlewick; kam aus der Kartjugend des Clubs und fährt ihre zweite Saison im Team
 - Behandelt nach dem Rennen schon die Nacken der halben Boxengasse und hält die Startaufstellung jedes Rennens in einem kleinen Heft fest
 - Will die Serie gewinnen, bevor Morcant Griffin aufhört
@@ -29,5 +31,6 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]
 - [[Ortsband_Candlewick#7 · Menschen]]
+- [[Starterfelder#Kapitel 3 · Tourenwagen]]
 - [[Vereinsbuch_Motorsport#3.2 · Firglen Racing, Candlewick]]
 - [[Vereinsbuch_Motorsport#3.2 · Firglen Racing, Candlewick]]

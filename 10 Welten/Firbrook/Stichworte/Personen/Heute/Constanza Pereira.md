@@ -1,0 +1,28 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01453
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01453"]
+alter: 28
+viertel: []
+organisation: []
+quelle: ["Starterfelder"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Constanza Pereira
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+28 Jahre · 18
+
+## Stichworte
+- Hyundai Elantra N TCR
+- Stonehaven Touring, Stonehaven
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Starterfelder#Kapitel 3 · Tourenwagen]]

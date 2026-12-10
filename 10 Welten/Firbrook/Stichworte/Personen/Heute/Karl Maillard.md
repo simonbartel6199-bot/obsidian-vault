@@ -7,7 +7,7 @@ aliases: ["FB-P-01421"]
 alter: 27
 viertel: []
 organisation: []
-quelle: ["Vereinsbuch_Motorsport"]
+quelle: ["Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Karl Maillard
@@ -15,9 +15,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-27 Jahre · Fahrer · Fahrer, Startnummer 51
+27 Jahre · 51 · Fahrer · Fahrer, Startnummer 51
 
 ## Stichworte
+- Honda Civic Type R TCR
+- Écurie François, Port Lismore
 - Kfz-Mechatroniker in der Werkstatt seines Teamchefs; kam über das Schrauben ins Fahren und kennt jede Schraube am eigenen Wagen
 - Will die Meisterprüfung vor dem ersten Sieg
 
@@ -25,5 +27,6 @@ tags: [firbrook, stichwort, person, entwurf]
 - 
 
 ## Fundstellen
+- [[Starterfelder#Kapitel 3 · Tourenwagen]]
 - [[Vereinsbuch_Motorsport#3.4 · Écurie François, Port Lismore]]
 - [[Vereinsbuch_Motorsport#3.4 · Écurie François, Port Lismore]]

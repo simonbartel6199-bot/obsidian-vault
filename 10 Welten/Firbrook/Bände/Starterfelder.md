@@ -58,3 +58,28 @@ Alle Wagen: Tatuus F4-T421.
 | 45 | Tatuus F4-T421 | Rennschule Corrbridge, Corrbridge | Enzo Hall (16) |
 | 61 | Tatuus F4-T421 | Glenrowan Motorsport, Glenrowan | Liya De Luca (17) |
 | 62 | Tatuus F4-T421 | Glenrowan Motorsport, Glenrowan | Tomi Corvinus (18) |
+
+## Kapitel 3 · Tourenwagen *(Entwurf)*
+
+Alle Wagen nach den Regeln der TCR.
+
+| Nr. | Fahrzeug | Team | Fahrer |
+|---|---|---|---|
+| 5 | Hyundai Elantra N TCR | Team Firwater, Firbrook | Enda Poulin (32) |
+| 6 | Hyundai Elantra N TCR | Team Firwater, Firbrook | Coralie Pengelly (28) |
+| 9 | Audi RS 3 LMS TCR | Privatfahrer, Glenrowan | Kilian Nicolai (47) |
+| 11 | Audi RS 3 LMS TCR | Firglen Racing, Candlewick | Cariad Leone (22) |
+| 12 | Audi RS 3 LMS TCR | Firglen Racing, Candlewick | Simon Bartel (siehe Vollprofil) |
+| 18 | Hyundai Elantra N TCR | Stonehaven Touring, Stonehaven | Constanza Pereira (28) |
+| 19 | Hyundai Elantra N TCR | Stonehaven Touring, Stonehaven | Aurélien Galanis (32) |
+| 23 | Lynk & Co 03 FL TCR | Altenhafen Motorsport, Altenhafen | Sapphira Kovalenko (38) |
+| 24 | Lynk & Co 03 FL TCR | Altenhafen Motorsport, Altenhafen | Cristiano Blanco (47) |
+| 31 | CUPRA León VZ TCR | Wallace Racing, Kilbrannan | Phöbe Fabre (30) |
+| 32 | CUPRA León VZ TCR | Wallace Racing, Kilbrannan | Keoni Denis (32) |
+| 40 | Honda Civic Type R TCR | Corrbridge Tourenwagen-Team, Corrbridge | Yamila Barone (23) |
+| 41 | Honda Civic Type R TCR | Corrbridge Tourenwagen-Team, Corrbridge | Philipp Svoboda (25) |
+| 51 | Honda Civic Type R TCR | Écurie François, Port Lismore | Karl Maillard (27) |
+| 52 | Honda Civic Type R TCR | Écurie François, Port Lismore | Enfys Kobayashi (25) |
+| 70 | CUPRA León VZ TCR | Ellingford Racing, Ellingford | Lykke Makris (23) |
+| 71 | CUPRA León VZ TCR | Ellingford Racing, Ellingford | Chaim Samuel (32) |
+| 88 | CUPRA León VZ TCR | Privatfahrer, Tarnmouth | Kadidja Akana (38) |

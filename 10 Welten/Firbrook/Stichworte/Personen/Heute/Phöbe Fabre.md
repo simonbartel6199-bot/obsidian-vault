@@ -7,7 +7,7 @@ aliases: ["FB-P-01418"]
 alter: 30
 viertel: []
 organisation: []
-quelle: ["Vereinsbuch_Motorsport"]
+quelle: ["Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Phöbe Fabre
@@ -15,9 +15,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-30 Jahre · Fahrer · Fahrerin, Startnummer 31
+30 Jahre · 31 · Fahrer · Fahrerin, Startnummer 31
 
 ## Stichworte
+- CUPRA León VZ TCR
+- Wallace Racing, Kilbrannan
 - Ingenieurin bei einem Hersteller von Bremsanlagen und beruflich mit dem Teil beschäftigt, das sie im Rennen am meisten fordert; gilt als die Späteste auf der Bremse im Feld
 - Will an ihren Bremsen einmal ein Langstreckenrennen fahren
 
@@ -25,5 +27,6 @@ tags: [firbrook, stichwort, person, entwurf]
 - 
 
 ## Fundstellen
+- [[Starterfelder#Kapitel 3 · Tourenwagen]]
 - [[Vereinsbuch_Motorsport#3.3 · Wallace Racing, Kilbrannan]]
 - [[Vereinsbuch_Motorsport#3.3 · Wallace Racing, Kilbrannan]]
