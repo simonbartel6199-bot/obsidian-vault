@@ -49,6 +49,7 @@ das Nordtor der Stadtmauer, Tor zur Unterstadt
   - [[Oertliches_Netz_Neustadt#1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Neustadt#2.2 · Untertorstraße und Salzstraße]]
   - [[Oertliches_Netz_Neustadt#2.3 · Diviciacosstraße und Pilgerstraße]]
+  - [[Oertliches_Netz_Neustadt#3 · Quer durch die Neustadt]]
 - [[Organisationsband_Stadtverwaltung]]
   - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Stadtverwaltung#2 · Geschichte]]

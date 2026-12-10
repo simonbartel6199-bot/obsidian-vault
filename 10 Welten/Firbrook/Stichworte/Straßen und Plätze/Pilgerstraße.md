@@ -45,6 +45,7 @@ vom Osttor südlich an der Kathedrale vorbei an die Südostecke
 - [[Oertliches_Netz_Neustadt]]
   - [[Oertliches_Netz_Neustadt#1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Neustadt#2.3 · Diviciacosstraße und Pilgerstraße]]
+  - [[Oertliches_Netz_Neustadt#3 · Quer durch die Neustadt]]
 - [[Stadtband]]
   - [[Stadtband#Neustadt (Altstadt)]]
   - [[Stadtband#Straßenbahn]]

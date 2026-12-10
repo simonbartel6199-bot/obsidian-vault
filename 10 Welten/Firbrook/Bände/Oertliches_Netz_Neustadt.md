@@ -16,7 +16,7 @@
 | **A → B** | einseitig gerichtet; A wendet sich B zu, nicht umgekehrt |
 | *stärker als* / *schwächer als* | relative Einordnung, wo mehrere Verbindungen im selben Geflecht stehen |
 
-**Zuschnitt.** Die Stadt hat je Viertel ein eigenes Netz; dieses ist das der Neustadt. Die Gliederung folgt dem Buch der Menschen Firbrook, Abschnitt Neustadt: Am Hauptplatz, Untertorstraße und Salzstraße, Diviciacosstraße und Pilgerstraße, In den Gassen, Am Speicherufer, die Stände des Wochenmarkts, die Lichter in der Stadt. Mitglieder der Freiwilligen Feuerwehr stehen im Netz des Viertels, in dem sie wohnen.
+**Zuschnitt.** Die Stadt hat je Viertel ein eigenes Netz; dieses ist das der Neustadt. Die Gliederung folgt dem Buch der Menschen Firbrook, Abschnitt Neustadt: Am Hauptplatz, Untertorstraße und Salzstraße, Diviciacosstraße und Pilgerstraße, In den Gassen, Am Speicherufer, die Stände des Wochenmarkts, die Lichter in der Stadt. Mitglieder der Freiwilligen Feuerwehr stehen im Netz des Viertels, in dem sie wohnen. Die Leute der Wochenmarktstände und der Lichtertechniker stehen in den Kapiteln 3 und 4. *(Entwurf)*
 
 **Aufbau.** Kapitel 2 führt die Verbindungen innerhalb der Teilgebiete, Kapitel 3 die Verbindungen quer durch die Neustadt, Kapitel 4 die nach außen, Kapitel 5 die Konstellationen.
 
@@ -79,7 +79,7 @@
 | Gerd Nehr → Cian Keane | sitzt abends im Zum Säumer |
 | Käthe MacDonald → Cian Keane | sitzt abends im Zum Säumer, mit einem Tee |
 
-### 2.5 · Am Speicherufer *(Entwurf)*
+### 2.5 · Am Speicherufer
 
 | Verbindung | Grund |
 |---|---|
@@ -91,3 +91,22 @@
 | Till Sutcliffe → Gilbert Bouchard | fragt ihn nach dem Wasserstand, bevor er die Boote hinauslässt |
 | Antoine Avril → Blair Lindsay | stellt ihre Bilder in der Galerie aus; *stärker als* die Verbindung zu Griffiths |
 | Antoine Avril → Dylan Griffiths | stellt seine Fotografien aus |
+
+---
+
+## 3 · Quer durch die Neustadt *(Entwurf)*
+
+| Verbindung | Grund |
+|---|---|
+| Ralph Cartwright → Geoffrey Wynn | holt ihn aus der Köhlergasse, wenn am Werk der Rathausuhr etwas gebrochen ist |
+| Timothy Blackwood ↔ Gerald Ashworth | die Kathedrale: Ashworth schließt sie auf und zu, Blackwood spielt die Orgel |
+| Julie Voss → Leonard Fink | Bibliothekarin in seiner Stadtbibliothek an der Köhlergasse |
+| Julie Voss → Bronwyn Davies | legt ihr jeden Herbst die Liste hin, was die Leute im Winter lesen wollen |
+| Calum Morrison → Natalie Winter | liefert das Steinöl für ihre Salben |
+| Leah Laflamme → Róisín Doyle | töpfert das Geschirr für ihr Gasthaus an der Salzbrücke |
+| Leah Laflamme → Cerys Owen | töpfert Geschirr für ihr Café am Steg |
+| Kate Holden → Markus Morgenstern | macht die Krippenställe für den Laden an der Pilgerstraße |
+| Mafalda Goldschmidt → Norman Gardner | verkauft samstags früh selbst an seinem Kiosk am Untertor |
+| Emil Hinrichs → Dylan Griffiths | klingelt ihn an, wenn er bei Schnee vor sechs mit dem Stativ auf der Salzbrücke steht |
+| Finlay Grant → Alison MacPherson | bezieht das Weidefleisch von ihrem Hof; sie steht mit Käse und Fleisch auf dem Wochenmarkt |
+| Imke Hinrichs → Allan Munro | bezieht ihr Mehl vom Munro-Hof; er steht mit Mehl und Brot auf dem Wochenmarkt |

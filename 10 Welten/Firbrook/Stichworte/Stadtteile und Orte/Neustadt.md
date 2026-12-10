@@ -55,6 +55,8 @@ Hier ist die Stadt am dichtesten, am ältesten und am vollsten.
   - [[Buch_der_Menschen_Firbrook#Neustadt]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#Neustadt (Altstadt)]]
+- [[Oertliches_Netz_Neustadt]]
+  - [[Oertliches_Netz_Neustadt#3 · Quer durch die Neustadt]]
 - [[Stadtband]]
   - [[Stadtband#Neustadt (Altstadt)]]
 - [[Themenband_Wirtschaft_und_Handel]]
