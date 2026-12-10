@@ -57,6 +57,8 @@ Candlewick wurde von den Enkeln der Ausgewanderten von 1817 gegründet, hoch obe
   - [[Ligenband#Rivale und Fanfreundschaft des Candlewick HC]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#3.3 · Candlewick]]
+- [[Oertliches_Netz_Candlewick]]
+  - [[Oertliches_Netz_Candlewick#3 · Quer durch Candlewick]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Außenposten Candlewick]]
 - [[Ortsband_Glenhaven]]

@@ -1143,7 +1143,7 @@
   "name": "Chris T. Stollen",
   "alter": 57,
   "rolle": "Bäcker",
-  "text": "backt in der Backstube hinter dem General Store vor allem Stollen, Plätzchen und allerlei Weihnachtsgebäck, dazu Brot für das Dorf und Kuchen für das Café. Im Advent verkauft er sein Gebäck auch auf dem Weihnachtsmarkt in der Stadt. Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square.",
+  "text": "backt in der Backstube hinter dem General Store vor allem Stollen, Plätzchen und allerlei Weihnachtsgebäck, dazu Brot für das Dorf und Kuchen für das Café. Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem kleinen Markt am Fenwick Square. *(Entwurf)*",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Main Street",
   "kopf": [
@@ -1173,7 +1173,7 @@
   "name": "Nerys Bevan",
   "alter": 46,
   "rolle": "Mineralienladen",
-  "text": "verkauft Steine aus der alten Halde, Bergkristall aus dem Gebirge und Silberschmuck, der nicht von hier stammt, was sie jedem ehrlich sagt. Geht im Sommer mit Kindern auf die Halde und lässt sie selbst suchen. Im Advent mit einem Stand auf dem Weihnachtsmarkt. Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square.",
+  "text": "verkauft Steine aus der alten Halde, Bergkristall aus dem Gebirge und Silberschmuck, der nicht von hier stammt, was sie jedem ehrlich sagt. Geht im Sommer mit Kindern auf die Halde und lässt sie selbst suchen. Im Advent mit Ständen auf dem Weihnachtsmarkt und auf dem kleinen Markt am Fenwick Square. *(Entwurf)*",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Main Street",
   "kopf": [
@@ -1271,7 +1271,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 270,
+  "zeile": 272,
   "art": "prosa"
  },
  {
@@ -1286,7 +1286,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 272,
+  "zeile": 274,
   "art": "prosa"
  },
  {
@@ -1301,7 +1301,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 274,
+  "zeile": 276,
   "art": "prosa"
  },
  {
@@ -1316,7 +1316,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 276,
+  "zeile": 278,
   "art": "prosa"
  },
  {
@@ -1331,7 +1331,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 278,
+  "zeile": 280,
   "art": "prosa"
  },
  {
@@ -1346,7 +1346,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 280,
+  "zeile": 282,
   "art": "prosa"
  },
  {
@@ -1361,7 +1361,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 282,
+  "zeile": 284,
   "art": "prosa"
  },
  {
@@ -1376,7 +1376,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 284,
+  "zeile": 286,
   "art": "prosa"
  },
  {
@@ -1391,7 +1391,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 286,
+  "zeile": 288,
   "art": "prosa"
  },
  {
@@ -1406,7 +1406,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 288,
+  "zeile": 290,
   "art": "prosa"
  },
  {
@@ -1415,14 +1415,13 @@
   "rolle": "Pflegefachmann beim Pflegedienst Arsenault",
   "text": "fährt die Pass-Tour und ist im Winter manchmal der Einzige, der durchkommt; spielt abends Eishockey auf dem Miner's Lake (Themenband Gesundheitsversorgung, Kapitel 6).",
   "band": "Buch_der_Menschen_Doerfer",
-  "abschnitt": "Leise Verbindungen",
+  "abschnitt": "Hang",
   "kopf": [
    "Buch der Menschen der Dörfer",
    "Candlewick",
-   "Hang",
-   "Leise Verbindungen"
+   "Hang"
   ],
-  "zeile": 294,
+  "zeile": 292,
   "art": "prosa"
  },
  {
@@ -1437,7 +1436,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 300,
+  "zeile": 304,
   "art": "prosa"
  },
  {
@@ -1452,7 +1451,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 302,
+  "zeile": 306,
   "art": "prosa"
  },
  {
@@ -1467,7 +1466,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 304,
+  "zeile": 308,
   "art": "prosa"
  },
  {

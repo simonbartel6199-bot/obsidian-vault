@@ -25,6 +25,6 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Candlewick]] · [[Miner's Lake]]
 
 ## Fundstellen
-- [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]
+- [[Buch_der_Menschen_Doerfer#Hang]]
 - [[Ortsband_Candlewick#7 · Menschen]]
 - [[Themenband_Gesundheitsversorgung#6 · Ambulante Pflege]]

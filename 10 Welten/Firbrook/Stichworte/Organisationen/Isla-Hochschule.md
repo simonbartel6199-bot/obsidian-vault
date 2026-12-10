@@ -69,6 +69,8 @@ Hochschule für Theologie der Abtei St. Johannes in Klosterbrunn.
   - [[Gesellschaftsstruktur#Klosterbrunn]]
   - [[Gesellschaftsstruktur#3 · Wovon man lebt]]
   - [[Gesellschaftsstruktur#Nach der Schule]]
+- [[Oertliches_Netz_Candlewick]]
+  - [[Oertliches_Netz_Candlewick#4 · Nach außen]]
 - [[Oertliches_Netz_Klosterbrunn]]
   - [[Oertliches_Netz_Klosterbrunn#4 · Nach außen]]
 - [[Organisationsband_Stadtwerke]]

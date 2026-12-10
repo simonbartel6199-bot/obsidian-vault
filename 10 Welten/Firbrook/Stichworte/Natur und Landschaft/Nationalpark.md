@@ -47,6 +47,8 @@ Der Nationalpark umfasst ca. 407 km², das ganze Gebirge außerhalb der Gemeinde
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#2.1 · Die Akteure]]
   - [[Oeffentliches_Netz#2.2 · Die politischen Achsen]]
+- [[Oertliches_Netz_Candlewick]]
+  - [[Oertliches_Netz_Candlewick#2.2 · Hang]]
 - [[Organisationsband_Bergbahnen]]
   - [[Organisationsband_Bergbahnen#2 · Geschichte]]
   - [[Organisationsband_Bergbahnen#Die Grenze (1984–1993)]]

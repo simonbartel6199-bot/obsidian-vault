@@ -54,6 +54,8 @@ Karsee, ca. 7,3 ha · Osten, mit Candlewick am Nordufer
   - [[Gesellschaftsstruktur#Die Rückkehrer]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#3.3 · Candlewick]]
+- [[Oertliches_Netz_Candlewick]]
+  - [[Oertliches_Netz_Candlewick#Das Hotel am See]]
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#1870 bis 1950 · Die Bergführer]]
 - [[Ortsband_Candlewick]]
