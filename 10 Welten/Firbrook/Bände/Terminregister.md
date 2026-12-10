@@ -372,3 +372,10 @@
 |---|---|---|---|---|---|---|
 | Heimspiel der Männer | Februar | *(offen)* | *(offen)* | Spielplaene | Zeitangabe · Sport | Stadion im Februar: Zwischen dem Heimspiel der Männer Mitte Februar und dem nächsten Ende Februar bleibt das Firwaterstadion frei für das Freiluftspiel der Candlewick Ospreys auf d… |
 | Heimspiel der Frauen | März; Mai | *(offen)* | *(offen)* | Spielplaene | Zeitangabe · Sport | Von Mitte März bis Anfang Mai hält die MLH die Arena für ihre Playoffs frei; ein Heimspiel der Frauen, das auf einen Playoff-Tag der Ospreys fällt, verlegt die Liga innerhalb des S… |
+
+### Aus Rennkalender · 2026-12-10
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Achtstundenrennen der WEC | 18 Uhr | *(offen)* | *(offen)* | Rennkalender | Zeitangabe · Sport | Ruhe an der Strecke: ab 18 Uhr, außer beim Achtstundenrennen der WEC und beim Zwölfstundenrennen der IGTC. |
+| Rennen des Clubs (Formelserie, Tourenwagen, Cuprennen) | 10–11 Uhr; 14 Uhr; 13 Uhr | *(offen)* | *(offen)* | Rennkalender | Zeitangabe · Sport | / Rennen des Clubs (Formelserie, Tourenwagen, Cuprennen) / — / Training 10–11 Uhr; Technische Abnahme ab 14 Uhr / Freies Training 8:30–9:00, Qualifying 9:30–10:00 (Cuprennen 9:30–1… |
