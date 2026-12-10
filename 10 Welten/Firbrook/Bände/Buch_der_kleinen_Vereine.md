@@ -47,6 +47,7 @@
 | 29 | Eisenbahnfreunde Firbrook | Kultur und Brauchtum; Dampfzug und Edelweiß-Express | Gartenfeld, Lokschuppen am Bahnhof | Kapitel 3 |
 | 30 | SG Glenhaven-Candlewick | Sport | Glenhaven | Kapitel 2 |
 | 31 | SV Neelville | Sport | Neelville | Kapitel 2 |
+| 32 | Radsportverein Firbrook *(Entwurf)* | Sport | Kirchacker, Fahrradwerkstatt am Bjarnasonweg | Kapitel 2 |
 
 ## Kapitel 2 · Sport
 
@@ -108,6 +109,22 @@ Die beiden Dörfer spielen im Eishockey seit jeher in einer Mannschaft; seit 197
 | **Feste Termine** | Stadtturnier im Hallenfußball zwischen den Jahren |
 
 Der Verein des Vorlands. Wenn die SG aus dem Kessel kommt, ist am Platz mehr los als bei jedem anderen Spiel. Brice Fleury spart seit Jahren auf Flutlicht.
+
+### Radsportverein Firbrook *(Entwurf)*
+
+| | |
+|---|---|
+| **Name** | Radsportverein Firbrook |
+| **Gegründet** | 2019, aus der Kundschaft der Fahrradwerkstatt am Bjarnasonweg |
+| **Mitglieder** | rund 90 |
+| **Ort** | Fahrradwerkstatt am Bjarnasonweg in Kirchacker; im Winter Training im Fahrerlager der Rennstrecke |
+| **Vorsitz** | **Nils Feddersen** (41), Fahrradwerkstatt am Bjarnasonweg |
+| **Abteilungen** | Straße, Mountainbike, Cyclocross; Jugend ab 10 |
+| **Feste Termine** | Ausfahrt sonntags um 9 Uhr ab der Werkstatt, von April bis Oktober; Cyclocross am Ring am letzten Sonntag im Februar |
+
+Der Verein ist aus der Werkstatt gewachsen: Wer sein Rad abholte, fuhr irgendwann sonntags mit. Den Rundkurs des Cyclocross steckt Feddersen jedes Jahr selbst ab, mit Pflöcken aus dem Lager W.
+
+**Das Cyclocross am Ring.** Am letzten Sonntag im Februar, ab 10 Uhr. Die Runde von rund **2,8 km** führt über den Asphalt des Fahrerlagers, über die Wiesen des Innenfelds und die Treppen der Fußgängerbrücke zum Innenfeld, die getragen werden; die Eisbahn bleibt frei. Liegt Schnee, wird im Schnee gefahren. Rennen für Kinder, Jugend, Hobby und Lizenz; zum Schluss das Hauptrennen über eine Stunde.
 
 ### Laufclub Wiek
 

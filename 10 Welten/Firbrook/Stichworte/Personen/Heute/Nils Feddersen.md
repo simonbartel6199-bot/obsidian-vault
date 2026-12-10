@@ -7,7 +7,7 @@ aliases: ["FB-P-00740"]
 alter: 41
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
+quelle: ["Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Nils Feddersen
@@ -15,15 +15,17 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-41 Jahre · Fahrradwerkstatt am Bjarnasonweg · Holzhäuser und Höfe · Kirchacker
+41 Jahre · Fahrradwerkstatt am Bjarnasonweg · Vorsitz · Holzhäuser und Höfe · Kirchacker
 
 ## Stichworte
 - repariert Räder und baut im Winter Spikes auf; die Werkstatt ist ein rotes Holzhaus mit offenem Tor
 - Seine Familie kam vom Hang über dem Vorland
+- Vorsitzender des Radsportvereins Firbrook. *(Entwurf)*
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Riccardo Conti]] · [[Sergej Fährlich]] · [[Tanja Arndt]] · [[Bjarnasonweg]] · [[Vorland]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]
+- [[Buch_der_kleinen_Vereine#Radsportverein Firbrook]]
 - [[Viertelband_Ost#13 · Menschen]]

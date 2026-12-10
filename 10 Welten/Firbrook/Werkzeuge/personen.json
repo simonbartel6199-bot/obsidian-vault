@@ -7949,7 +7949,7 @@
   "name": "Nils Feddersen",
   "alter": 41,
   "rolle": "Fahrradwerkstatt am Bjarnasonweg",
-  "text": "repariert Räder und baut im Winter Spikes auf; die Werkstatt ist ein rotes Holzhaus mit offenem Tor. Seine Familie kam vom Hang über dem Vorland.",
+  "text": "repariert Räder und baut im Winter Spikes auf; die Werkstatt ist ein rotes Holzhaus mit offenem Tor. Seine Familie kam vom Hang über dem Vorland. Vorsitzender des Radsportvereins Firbrook. *(Entwurf)*",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Holzhäuser und Höfe",
   "kopf": [
@@ -8459,7 +8459,7 @@
    "Kapitel 2 · Sport",
    "TV Firbrook 1848"
   ],
-  "zeile": 61,
+  "zeile": 62,
   "art": "zelle"
  },
  {
@@ -8474,7 +8474,7 @@
    "Kapitel 2 · Sport",
    "FC Klosterbrunn"
   ],
-  "zeile": 75,
+  "zeile": 76,
   "art": "zelle"
  },
  {
@@ -8489,7 +8489,7 @@
    "Kapitel 2 · Sport",
    "SG Glenhaven-Candlewick"
   ],
-  "zeile": 90,
+  "zeile": 91,
   "art": "zelle"
  },
  {
@@ -8504,7 +8504,22 @@
    "Kapitel 2 · Sport",
    "SV Neelville"
   ],
-  "zeile": 105,
+  "zeile": 106,
+  "art": "zelle"
+ },
+ {
+  "name": "Nils Feddersen",
+  "alter": 41,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Radsportverein Firbrook *(Entwurf)*",
+  "kopf": [
+   "Buch der kleinen Vereine *(Entwurf)*",
+   "Kapitel 2 · Sport",
+   "Radsportverein Firbrook *(Entwurf)*"
+  ],
+  "zeile": 121,
   "art": "zelle"
  },
  {
@@ -8519,7 +8534,7 @@
    "Kapitel 2 · Sport",
    "SC Firbrook"
   ],
-  "zeile": 135,
+  "zeile": 152,
   "art": "zelle"
  },
  {
@@ -8534,7 +8549,7 @@
    "Kapitel 2 · Sport",
    "Firbrook Curling Club"
   ],
-  "zeile": 150,
+  "zeile": 167,
   "art": "zelle"
  },
  {
@@ -8549,7 +8564,7 @@
    "Kapitel 2 · Sport",
    "Ruderclub Firwater"
   ],
-  "zeile": 164,
+  "zeile": 181,
   "art": "zelle"
  },
  {
@@ -8564,7 +8579,7 @@
    "Kapitel 2 · Sport",
    "Bergsteigerverein Firbrook"
   ],
-  "zeile": 178,
+  "zeile": 195,
   "art": "zelle"
  },
  {
@@ -8579,7 +8594,7 @@
    "Kapitel 2 · Sport",
    "Bergsteigerverein Firbrook"
   ],
-  "zeile": 179,
+  "zeile": 196,
   "art": "zelle"
  },
  {
@@ -8594,7 +8609,7 @@
    "Kapitel 2 · Sport",
    "Schachclub Firbrook"
   ],
-  "zeile": 193,
+  "zeile": 210,
   "art": "zelle"
  },
  {
@@ -8609,7 +8624,7 @@
    "Kapitel 2 · Sport",
    "Automobilclub Salzpass"
   ],
-  "zeile": 208,
+  "zeile": 225,
   "art": "zelle"
  },
  {
@@ -8624,7 +8639,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Norden-Verein Wiek"
   ],
-  "zeile": 225,
+  "zeile": 242,
   "art": "zelle"
  },
  {
@@ -8639,7 +8654,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Gälische Gesellschaft Firbrook"
   ],
-  "zeile": 239,
+  "zeile": 256,
   "art": "zelle"
  },
  {
@@ -8655,7 +8670,7 @@
    "Gälische Gesellschaft Firbrook",
    "Firbrook Pipe Band"
   ],
-  "zeile": 252,
+  "zeile": 269,
   "art": "zelle"
  },
  {
@@ -8670,7 +8685,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Ritterschaft vom Burghügel"
   ],
-  "zeile": 267,
+  "zeile": 284,
   "art": "zelle"
  },
  {
@@ -8685,7 +8700,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Laienbühne Firbrook"
   ],
-  "zeile": 289,
+  "zeile": 306,
   "art": "zelle"
  },
  {
@@ -8700,7 +8715,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Turmverein"
   ],
-  "zeile": 303,
+  "zeile": 320,
   "art": "zelle"
  },
  {
@@ -8715,7 +8730,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Grubenverein Candlewick"
   ],
-  "zeile": 317,
+  "zeile": 334,
   "art": "zelle"
  },
  {
@@ -8730,7 +8745,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Eisenbahnfreunde Firbrook"
   ],
-  "zeile": 331,
+  "zeile": 348,
   "art": "zelle"
  },
  {
@@ -8745,7 +8760,7 @@
    "Kapitel 4 · Natur und Land",
    "Kleingartenverein Firbrook"
   ],
-  "zeile": 347,
+  "zeile": 364,
   "art": "zelle"
  },
  {
@@ -8760,7 +8775,7 @@
    "Kapitel 4 · Natur und Land",
    "Angelverein Firwater"
   ],
-  "zeile": 361,
+  "zeile": 378,
   "art": "zelle"
  },
  {
@@ -8775,7 +8790,7 @@
    "Kapitel 4 · Natur und Land",
    "Imkerverein Firbrook und Tal"
   ],
-  "zeile": 375,
+  "zeile": 392,
   "art": "zelle"
  },
  {
@@ -8790,7 +8805,7 @@
    "Kapitel 4 · Natur und Land",
    "Käsergilde vom Tal"
   ],
-  "zeile": 389,
+  "zeile": 406,
   "art": "zelle"
  },
  {
@@ -8805,7 +8820,7 @@
    "Kapitel 4 · Natur und Land",
    "Landfrauen Firbrook und Tal"
   ],
-  "zeile": 407,
+  "zeile": 424,
   "art": "zelle"
  },
  {
@@ -8820,7 +8835,7 @@
    "Kapitel 5 · Jugend",
    "Pfadfinderstamm Firbrook"
   ],
-  "zeile": 423,
+  "zeile": 440,
   "art": "zelle"
  },
  {
@@ -8835,7 +8850,7 @@
    "Kapitel 6 · Chöre und Musik",
    "Blaskapelle Neelville"
   ],
-  "zeile": 439,
+  "zeile": 456,
   "art": "zelle"
  },
  {
@@ -8850,7 +8865,7 @@
    "Kapitel 6 · Chöre und Musik",
    "Blaskapelle Neelville"
   ],
-  "zeile": 440,
+  "zeile": 457,
   "art": "zelle"
  },
  {
@@ -8865,7 +8880,7 @@
    "Kapitel 6 · Chöre und Musik",
    "Kirchenchor St. Dónal der Unterstadt"
   ],
-  "zeile": 454,
+  "zeile": 471,
   "art": "zelle"
  },
  {
@@ -8880,7 +8895,7 @@
    "Kapitel 6 · Chöre und Musik",
    "Kirchenchor St. Dónal der Unterstadt"
   ],
-  "zeile": 455,
+  "zeile": 472,
   "art": "zelle"
  },
  {
@@ -8895,7 +8910,7 @@
    "Kapitel 6 · Chöre und Musik",
    "Kirchenchor Neelville"
   ],
-  "zeile": 469,
+  "zeile": 486,
   "art": "zelle"
  },
  {
@@ -8910,7 +8925,7 @@
    "Kapitel 6 · Chöre und Musik",
    "Kirchenchor Neelville"
   ],
-  "zeile": 470,
+  "zeile": 487,
   "art": "zelle"
  },
  {
@@ -8925,7 +8940,7 @@
    "Kapitel 7 · Gruppen und Runden",
    "Stammtisch der Fischerfamilien"
   ],
-  "zeile": 486,
+  "zeile": 503,
   "art": "zelle"
  },
  {
@@ -8940,7 +8955,7 @@
    "Kapitel 7 · Gruppen und Runden",
    "Stammtisch der Ehemaligen"
   ],
-  "zeile": 499,
+  "zeile": 516,
   "art": "zelle"
  },
  {
@@ -8955,7 +8970,7 @@
    "Kapitel 7 · Gruppen und Runden",
    "Stammtisch der Feuerwehrleute"
   ],
-  "zeile": 512,
+  "zeile": 529,
   "art": "zelle"
  },
  {

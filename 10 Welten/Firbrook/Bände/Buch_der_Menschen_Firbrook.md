@@ -1291,7 +1291,7 @@ Gebhardt hütet die Pläne, Mackenzie die Laternen, Witt die Klappläden, Eckel 
 
 **Karine Ouellet (47), Schäferin** — zieht mit der Herde von Gaël Dumont über die Weiden am Rand, im Sommer mit den Schafen auf der Lärchenalm, und hilft bei den Höfen beim Scheren. Spinnt im Winter die Wolle selbst. Im Advent mit Gaël Dumont am Stand auf dem Adventsmarkt auf der Festwiese.
 
-**Nils Feddersen (41), Fahrradwerkstatt am Bjarnasonweg** — repariert Räder und baut im Winter Spikes auf; die Werkstatt ist ein rotes Holzhaus mit offenem Tor. Seine Familie kam vom Hang über dem Vorland.
+**Nils Feddersen (41), Fahrradwerkstatt am Bjarnasonweg** — repariert Räder und baut im Winter Spikes auf; die Werkstatt ist ein rotes Holzhaus mit offenem Tor. Seine Familie kam vom Hang über dem Vorland. Vorsitzender des Radsportvereins Firbrook. *(Entwurf)*
 
 **Sergej Fährlich (39), Zimmermann** — pflegt die Holzhäuser des Viertels, deckt Grasdächer und fällt Bäume in den Wäldchen. Den Witz über seinen Namen nimmt er gelassen, aber vor seiner Kettensäge halten alle Abstand. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.
 

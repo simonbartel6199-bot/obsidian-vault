@@ -75,6 +75,7 @@ Benediktinerabtei in Klosterbrunn mit rund 60 Mönchen; Bau und Gelände stehen 
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Kapitel 1 · Übersicht]]
   - [[Buch_der_kleinen_Vereine#TV Firbrook 1848]]
+  - [[Buch_der_kleinen_Vereine#Radsportverein Firbrook]]
   - [[Buch_der_kleinen_Vereine#SC Firbrook]]
   - [[Buch_der_kleinen_Vereine#Automobilclub Salzpass]]
   - [[Buch_der_kleinen_Vereine#Gälische Gesellschaft Firbrook]]
