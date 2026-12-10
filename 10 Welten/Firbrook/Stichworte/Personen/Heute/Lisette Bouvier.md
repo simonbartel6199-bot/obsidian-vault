@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Überwintert im Advent in ihrem Wagen am Rand der Wiese
 
 ## Verbunden mit
-- [[Kirchacker]]
+- [[Kirchacker]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]

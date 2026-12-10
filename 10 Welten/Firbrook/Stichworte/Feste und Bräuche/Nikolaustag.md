@@ -3,8 +3,7 @@ typ: fest
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["6. Dezember"]
-wann: "Nikolaustag"
-quelle: ["Terminregister"]
+quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, fest, entwurf]
 ---
 # Nikolaustag
@@ -12,12 +11,9 @@ tags: [firbrook, stichwort, fest, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Nikolaustag: Fest des Patrons, Gottesdienst, ganzes Hauptgeläut, Glockenspiel „Lasst uns froh und munter sein“
+Am Nikolaustag 1336 weiht ihn Bischof Cormac.
 
 ## Stichworte
-- Rahmen: Nikolaustag
-- Ort: Kathedrale
-- Ausrichter: Kathedrale
 - Am Nikolaustag 1336 weiht ihn Bischof Cormac.
 - Die Nikolausglocke läutet nur an hohen Festen, am Nikolaustag und in der Heiligen Nacht.
 - Am Nikolaustag „Lasst uns froh und munter sein“.
@@ -25,9 +21,12 @@ Nikolaustag: Fest des Patrons, Gottesdienst, ganzes Hauptgeläut, Glockenspiel �
 - Am Nikolaustag läutet die Nikolausglocke, der Patron wird mit einem Fest gefeiert.
 - Die Nikolausglocke läutet nur an hohen Festen, am Nikolaustag und in der Heiligen Nacht; dann läuten alle 16 (Bauwerksbuch).
 - Dezember, Nikolaustag — Fest des Patrons: Gottesdienst, das ganze Hauptgeläut, Glockenspiel „Lasst uns froh und munter sein“ · Kathedrale · Kathedrale · *fest* · für alle
+- Im Krankenhaus hat die Seelsorge ein eigenes Zimmer; in die Pflegeheime gehen die Pfarrer und Pfarrerinnen ihrer Viertel, und am Nikolaustag kommen die Malteser mit ihrer Nikolausaktion.
+- Im Advent fährt der Zug mit Tannengrün an den Wagen, Sternen in den Fenstern und Glühwein im Gepäckwagen; am Nikolaustag fährt der Nikolaus mit und verteilt Äpfel und Nüsse.
+- Am Nikolaustag fährt der Nikolaus mit und verteilt in jedem Wagen Äpfel und Nüsse.
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Bischof Cormac]] · [[Nikolausaktion der Malteser]]
+- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Bischof Cormac]] · [[Nikolausaktion der Malteser]] · [[Heilige Nacht]] · [[Nikolausruf]]
 
 ## Fundstellen
 - [[Terminregister]]

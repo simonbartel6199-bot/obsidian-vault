@@ -3,7 +3,7 @@ typ: brauch
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Weihnachtsbaum im Brunnen"]
-wann: "Advent; aufgestellt Ende November, abgebaut am 7. Januar; Herbst *(Rückkehr offen)*"
+wann: "Herbst *(Rückkehr offen)*"
 quelle: ["Terminregister"]
 tags: [firbrook, stichwort, brauch, entwurf]
 ---
@@ -12,19 +12,19 @@ tags: [firbrook, stichwort, brauch, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Großer Weihnachtsbaum der Stadt im Brunnen
+Obelisk des Brunnens abgehoben und eingelagert
 
 ## Stichworte
-- Großer Weihnachtsbaum der Stadt im Brunnen · Rahmen: Advent; aufgestellt Ende November, abgebaut am 7. Januar
-- Großer Weihnachtsbaum der Stadt im Brunnen · Ort: Hauptplatz, vor der Kathedrale
-- Großer Weihnachtsbaum der Stadt im Brunnen · Ausrichter: Stadt; Aufstellen und Abbau die Feuerwehr
-- Obelisk des Brunnens abgehoben und eingelagert · Rahmen: Herbst *(Rückkehr offen)*
-- Obelisk des Brunnens abgehoben und eingelagert · Ort: Hauptplatz
-- Obelisk des Brunnens abgehoben und eingelagert · Ausrichter: Stadt
+- Rahmen: Herbst *(Rückkehr offen)*
+- Ort: Hauptplatz
+- Ausrichter: Stadt
 - Weihnachtsbaum auf dem Hauptplatz und Obelisk: folgt später.
 - Im Winter wird der Brunnen abgestellt, der Obelisk abgenommen, und mitten im Becken steht der große Weihnachtsbaum der Stadt.
 - Giebel: welscher Giebel mit halbrunden Aufsätzen und Voluten an den Stufen, Obelisken und Kugeln auf den Absätzen, Beschlagwerk in den Feldern.
 - Giebel: Treppengiebel mit Voluten in den Stufen, Figurennischen und einem Ochsenauge im obersten Feld, auf der Spitze ein Obelisk oder eine vergoldete Wetterfahne.
+- Jeder Giebel hat ein Ochsenauge oder eine kleine Figurennische, auf der Spitze einen Obelisken, eine Kugel oder eine vergoldete Wetterfahne.
+- Den Vorderbau krönen zum Platz drei Zwerchgiebel, die jeden Stil in sich tragen: Treppengiebel, deren Stufen mit halbrunden welschen Aufsätzen und Fächerrosetten besetzt sind, an jeder Stufe eine Volute, auf jedem Absatz ein Obelisk oder eine Kugel, in den Feldern Beschlagwerk und Figurennischen.
+- Seitengiebel: je 10 m breit über der zweiten und zehnten Achse, über den Utluchten, mit drei Giebelgeschossen und je einem Obelisken auf der Spitze.
 
 ## Verbunden mit
 - [[Hauptplatz]] · [[Kenny Ó Floinn]]

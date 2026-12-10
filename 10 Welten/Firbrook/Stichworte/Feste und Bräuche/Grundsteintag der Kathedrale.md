@@ -3,8 +3,7 @@ typ: brauch
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Grundsteintag", "Viehtrieb über den Domplatz"]
-wann: "9. Mai, 12 Uhr; 9. Mai"
-quelle: ["Terminregister"]
+quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Terminkalender"]
 tags: [firbrook, stichwort, brauch, entwurf]
 ---
 # Grundsteintag der Kathedrale
@@ -12,22 +11,19 @@ tags: [firbrook, stichwort, brauch, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Grundsteintag der Kathedrale, die Iantumaraglocke läutet allein
+Der Mai zeigt den Auftrieb auf die Maiensäße, die tiefen Vorweiden: Am Grundsteintag, dem 9.
 
 ## Stichworte
-- Grundsteintag der Kathedrale, die Iantumaraglocke läutet allein · Rahmen: 9. Mai, 12 Uhr
-- Grundsteintag der Kathedrale, die Iantumaraglocke läutet allein · Ort: Kathedrale
-- Grundsteintag der Kathedrale, die Iantumaraglocke läutet allein · Ausrichter: Kathedrale
-- Viehtrieb über den Domplatz, eine Herde zieht wie am Grundsteintag 1248 zum Maiensäß · Rahmen: 9. Mai
-- Viehtrieb über den Domplatz, eine Herde zieht wie am Grundsteintag 1248 zum Maiensäß · Ort: Domplatz
-- Viehtrieb über den Domplatz, eine Herde zieht wie am Grundsteintag 1248 zum Maiensäß · Ausrichter: Hirten des Tals, Kathedrale
 - Der Mai zeigt den Auftrieb auf die Maiensäße, die tiefen Vorweiden: Am Grundsteintag, dem 9.
 - Daraus erklären sich die Baujahre, die Monatsbilder mit dem Almauftrieb am Grundsteintag, die Figur des Glöckners Huw, die Grablege der Gründerin unter ihrem Grundstein, die Namen der Glocken nach dem Brand und die Orgel des Barock.
 - Der Mai erinnert an den Grundsteintag: Am 9.
 - Mai, 12 Uhr — Grundsteintag der Kathedrale, die Iantumaraglocke läutet allein · Kathedrale · Kathedrale · *fest* · für die ganze Neustadt hörbar
+- Mai — Viehtrieb über den Domplatz, eine Herde zieht wie am Grundsteintag 1248 zum Maiensäß · Domplatz · Hirten des Tals, Kathedrale · *fest* · für alle am Weg
+- Grundsteintag der Kathedrale: Die Iantumaraglocke läutet allein, und eine Herde zieht wie 1248 über den Domplatz zum Maiensäß.
+- Die Kathedrale ist Bischofskirche und Kirche der ganzen Stadt: Ihre Glocken läuten zu Neujahr, zum Grundsteintag und in der Heiligen Nacht für alle, ihr Baum steht auf dem Hauptplatz, und der Kranz der Landfrauen hängt dort zum Erntedank.
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Almauftrieb]] · [[Neustadt]]
+- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Almauftrieb]] · [[Neustadt]] · [[Hauptplatz]]
 
 ## Fundstellen
 - [[Terminregister]]

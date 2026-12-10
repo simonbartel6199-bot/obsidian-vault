@@ -3,8 +3,7 @@ typ: brauch
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-wann: "Neujahr, Mitternacht"
-quelle: ["Terminregister"]
+quelle: ["Bauwerksbuch_Kathedrale", "Buch_der_Menschen_Firbrook", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, brauch, entwurf]
 ---
 # Neujahrsgeläut
@@ -12,12 +11,9 @@ tags: [firbrook, stichwort, brauch, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Neujahrsgeläut, ganzes Hauptgeläut
+Heute: Trinkkuren, Bäder und Konzerte; im Kurhaus der große Saal mit rund 600 Plätzen in Parkett und Rang für Konzerte, Theatergastspiele und den Neujahrsempfang der Stadt; Kurdirektorin ist Mirren Hargreaves.
 
 ## Stichworte
-- Rahmen: Neujahr, Mitternacht
-- Ort: Kathedrale
-- Ausrichter: Kathedrale
 - Heute: Trinkkuren, Bäder und Konzerte; im Kurhaus der große Saal mit rund 600 Plätzen in Parkett und Rang für Konzerte, Theatergastspiele und den Neujahrsempfang der Stadt; Kurdirektorin ist Mirren Hargreaves.
 - Heathcote kehrt die Kamine aller fünf Häuser und bringt zu Neujahr jedem ein Kleeblatt aus Blech.
 - Januar, Mitternacht — Neujahrsgeläut, das ganze Hauptgeläut · Kathedrale · Kathedrale · *fest* · für die ganze Stadt hörbar
@@ -25,6 +21,9 @@ Neujahrsgeläut, ganzes Hauptgeläut
 - Das Neujahrsgeläut der Kathedrale; ab Dreikönig die nächste Szene der Krippe.
 - Die Kathedrale ist Bischofskirche und Kirche der ganzen Stadt: Ihre Glocken läuten zu Neujahr, zum Grundsteintag und in der Heiligen Nacht für alle, ihr Baum steht auf dem Hauptplatz, und der Kranz der Landfrauen hängt dort zum Erntedank.
 - Am ersten und zweiten Feiertag sind Hochämter in den Pfarrkirchen mit ihren Chören; zu Neujahr läutet das Neujahrsgeläut der Kathedrale, ab Dreikönig zieht in der Krippe der Zug der drei Könige ein.
+- Viele Gäste bleiben bis Neujahr, und die Stadt ist voll: das Winterturnier, wenn es nicht schon vor Heiligabend war (Kap. 9), Eislaufen im Kurpark, Führungen auf der Burg, Kinderkino am Vormittag.
+- Am ersten Sonntag im Januar um 11 Uhr lädt die Stadt zum Neujahrsempfang in den großen Saal des Kurhauses, rund 600 Gäste; die Bürgermeisterin spricht, und die Ehrenamtlichen des Jahres werden geehrt.
+- Der Neujahrsempfang steht im Kulturhaushalt, die Kurkonzerte im Haushalt der Kur.
 
 ## Verbunden mit
 - [[Kathedrale St. Nikolaus (Neustadt)]] · [[Glenn Heathcote]] · [[Mirren Hargreaves]] · [[Hauptplatz]]

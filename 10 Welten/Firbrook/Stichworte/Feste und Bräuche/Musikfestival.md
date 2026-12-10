@@ -3,8 +3,7 @@ typ: veranstaltung
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-wann: "einmal im Jahr, Ende Juli, Freitag bis Sonntag"
-quelle: ["Terminregister"]
+quelle: ["Bauwerksbuch_Rennstrecke", "Gebaeudefuehrer", "Organisationsband_Rennstrecke"]
 tags: [firbrook, stichwort, veranstaltung, entwurf]
 ---
 # Musikfestival
@@ -12,11 +11,9 @@ tags: [firbrook, stichwort, veranstaltung, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Musikfestival
+Ende Juli ist das Musikfestival, im Advent der Weihnachtsmarkt im Fahrerlager.
 
 ## Stichworte
-- Rahmen: einmal im Jahr, Ende Juli, Freitag bis Sonntag
-- Ort: Rennstrecke, Besucherplatz und Innenfeld
 - Ende Juli ist das Musikfestival, im Advent der Weihnachtsmarkt im Fahrerlager.
 - Ende Juli spielt zum ersten Mal das Musikfestival auf dem Besucherplatz und im Innenfeld, zwischen den Sommerrennen.
 - Letzter Freitag im Juli bis Sonntag — Musikfestival · Rennstrecke, Besucherplatz und Innenfeld ·  · *formelbasiert* · für alle mit Karte

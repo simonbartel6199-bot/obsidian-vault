@@ -3,8 +3,7 @@ typ: brauch
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-wann: "Advent *(Tag offen)*"
-quelle: ["Terminregister"]
+quelle: ["Terminkalender"]
 tags: [firbrook, stichwort, brauch, entwurf]
 ---
 # Weihnachtsbaum am Dónalsplatz
@@ -12,12 +11,9 @@ tags: [firbrook, stichwort, brauch, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Weihnachtsbaum am Dónalsplatz aus dem Wäldchen der Bauern
+Advent — Weihnachtsbaum am Dónalsplatz aus dem Wäldchen der Bauern · Unterstadt, Dónalsplatz · Bauern und Nachbarn der Unterstadt · *beweglich* · für alle
 
 ## Stichworte
-- Rahmen: Advent *(Tag offen)*
-- Ort: Unterstadt, Dónalsplatz
-- Ausrichter: Bauern und Nachbarn der Unterstadt
 - Advent — Weihnachtsbaum am Dónalsplatz aus dem Wäldchen der Bauern · Unterstadt, Dónalsplatz · Bauern und Nachbarn der Unterstadt · *beweglich* · für alle
 
 ## Verbunden mit

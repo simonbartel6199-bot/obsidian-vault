@@ -3,8 +3,7 @@ typ: fest
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Luciafest"]
-wann: "13. Dezember"
-quelle: ["Terminregister"]
+quelle: ["Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine", "Oertliches_Netz_Fischerwiek"]
 tags: [firbrook, stichwort, fest, entwurf]
 ---
 # Luciafest in der Fischerwiek
@@ -12,12 +11,9 @@ tags: [firbrook, stichwort, fest, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Luciafest in der Fischerwiek: Kinder der Grundschule Fischerwiek mit Lichterkronen durch die Bunte Reihe zur alten Kirche (ST-28), danach Safranbrötchen im Gasthaus Zum Netz
+Singt im Advent mit seinen Kindern die Lieder des Luciafests mit, obwohl er den Text nie ganz kann.
 
 ## Stichworte
-- Rahmen: 13. Dezember
-- Ort: Fischerwiek, Bunte Reihe, Steinarplatz
-- Ausrichter: Norden-Verein Wiek mit der Grundschule Fischerwiek und der Freien evangelischen Gemeinde
 - Singt im Advent mit seinen Kindern die Lieder des Luciafests mit, obwohl er den Text nie ganz kann.
 - Dezember — Luciafest: die Kinder der Grundschule Fischerwiek mit Lichterkronen durch die Bunte Reihe zur alten Kirche (ST-28), danach Safranbrötchen im Gasthaus Zum Netz · Fischerwiek, Bunte Reihe, Steinarplatz · Norden-Verein Wiek mit der Grundschule Fischerwiek und der Freien evangelischen Gemeinde · *fest* · für alle
 - Im Kloster Rorate-Messen bei Kerzenlicht, in der Fischerwiek das Luciafest, in Candlewick am dritten Advent die Mettenschicht im Stollen, und die Pfadfinder holen das Friedenslicht in die Kathedrale.
@@ -27,7 +23,7 @@ Luciafest in der Fischerwiek: Kinder der Grundschule Fischerwiek mit Lichterkron
 - Dezember ziehen die Kinder der Grundschule Fischerwiek mit Lichterkronen durch die Bunte Reihe zur weißen Kirche, zum Luciafest; danach gibt es im Gasthaus Zum Netz Safranbrötchen.
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Bunte Reihe (Fischerwiek)]] · [[Steinarplatz]] · [[Nele Vasseur]] · [[Caitlin Hayes]] · [[Agatha-MacCorquodale-Schulen]] · [[Candlewick]] · [[Mettenschicht]] · [[Cordelia Johansson]]
+- [[Fischerwiek]] · [[Bunte Reihe (Fischerwiek)]] · [[Nele Vasseur]] · [[Caitlin Hayes]] · [[Agatha-MacCorquodale-Schulen]] · [[Steinarplatz]] · [[Candlewick]] · [[Mettenschicht]] · [[Cordelia Johansson]]
 
 ## Fundstellen
 - [[Terminregister]]

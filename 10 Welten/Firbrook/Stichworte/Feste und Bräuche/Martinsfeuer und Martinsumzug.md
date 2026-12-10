@@ -3,8 +3,7 @@ typ: fest
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Martinsfeuer", "Martinsumzug"]
-wann: "11. November ab 17:00"
-quelle: ["Terminregister"]
+quelle: ["Gesellschaftsstruktur", "Organisationsband_Feuerwehr", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, fest, entwurf]
 ---
 # Martinsfeuer und Martinsumzug
@@ -12,12 +11,9 @@ tags: [firbrook, stichwort, fest, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Martinsfeuer und Martinsumzug
+Die Kirchen sind in der Stadt mehr als Konfession: Advent, Weihnachten, Martinsfeuer und Orgelreihe feiert die ganze Stadt, gleich wer wohin gehört (Themenband Kirchen und Glaube, vorgemerkt).
 
 ## Stichworte
-- Rahmen: 11. November ab 17:00
-- Ort: jährlich wechselnd Stadtplatz und Burg
-- Ausrichter: Stadt; abgesichert von der Feuerwehr
 - Die Kirchen sind in der Stadt mehr als Konfession: Advent, Weihnachten, Martinsfeuer und Orgelreihe feiert die ganze Stadt, gleich wer wohin gehört (Themenband Kirchen und Glaube, vorgemerkt).
 - Wenige Wochen später wird in der Stadt der Obelisk vom Brunnen gehoben, bald kommt der Baum, und am elften November ziehen die Kinder mit Laternen zum Martinsfeuer, im Wechsel auf dem Stadtplatz und auf der Burg.
 - November ab 17 Uhr — Martinsfeuer und Martinsumzug · jährlich im Wechsel Stadtplatz und Burg · Stadt, abgesichert von der Feuerwehr · *fest* · für alle

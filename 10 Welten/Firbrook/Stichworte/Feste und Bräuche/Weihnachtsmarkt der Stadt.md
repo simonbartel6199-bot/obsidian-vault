@@ -3,7 +3,7 @@ typ: fest
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Weihnachtsmarkt"]
-wann: "Samstag vor dem ersten Advent bis Heiligabend 14 Uhr; Eröffnung um 17 Uhr mit dem Einschalten der Lichter; Mo–Do 11–21, Fr–Sa 11–22, So 11–20, Heiligabend 10–14 Uhr; während des Weihnachtsmarkts zu den Öffnungszeiten"
+wann: "während des Weihnachtsmarkts zu den Öffnungszeiten"
 quelle: ["Terminregister"]
 tags: [firbrook, stichwort, fest, entwurf]
 ---
@@ -12,22 +12,22 @@ tags: [firbrook, stichwort, fest, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Weihnachtsmarkt der Stadt
+Sanitätsdienst auf dem Weihnachtsmarkt
 
 ## Stichworte
-- Weihnachtsmarkt der Stadt · Rahmen: Samstag vor dem ersten Advent bis Heiligabend 14 Uhr; Eröffnung um 17 Uhr mit dem Einschalten der Lichter; Mo–Do 11–21, Fr–Sa 11–22, So 11–20, Heiligabend 10–14 Uhr
-- Weihnachtsmarkt der Stadt · Ort: Hauptplatz, Zunftgasse, Isobelgasse, Litumaraplatz
-- Weihnachtsmarkt der Stadt · Ausrichter: Stadt, Amt 80 Wirtschaft und Tourismus
-- Sanitätsdienst auf dem Weihnachtsmarkt · Rahmen: während des Weihnachtsmarkts zu den Öffnungszeiten
-- Sanitätsdienst auf dem Weihnachtsmarkt · Ort: Unfallhilfsstelle am Markt
-- Sanitätsdienst auf dem Weihnachtsmarkt · Ausrichter: Malteser
+- Rahmen: während des Weihnachtsmarkts zu den Öffnungszeiten
+- Ort: Unfallhilfsstelle am Markt
+- Ausrichter: Malteser
 - Am ersten Adventssonntag 1900 legt er auf dem Markt den Hebel um, und über dem Weihnachtsmarkt gehen die ersten elektrischen Lampen des Tals an.
 - Seitdem beginnt der Weihnachtsmarkt mit dem Einschalten der Lichter.
 - In den 1970er-Jahren baut die Stadt im Norden eine Mehrzweckhalle mit Eisfläche, für den Eishockeyverein, für Bälle, Konzerte und den Weihnachtsmarkt bei schlechtem Wetter.
 - Vitrinen: Lebkuchenherzen, Adventskalender und Adventskränze aus alter Zeit, Bräuche der Burg und der Stadt: der alte Stern des Hauses Rainald aus Eisen und Glas, der jeden Advent auf Wohnturm 6 leuchtete, bevor ein neuer kam; Schellen des ersten Schlittenzugs; Kranzbinden mit Stechpalme; die ersten Plakate des Weihnachtsmarkts.
+- Im Advent: die Markthalle des Weihnachtsmarkts.
+- Der Weihnachtsmarkt verteilt sich mit Buden zwischen den Pavillons; die Abnahmehalle ist Markthalle.
+- Die leise Elektrokehrmaschine für den Weihnachtsmarkt nach Marktschluss.
 
 ## Verbunden mit
-- [[Hauptplatz]] · [[Isobelgasse]] · [[Litumaraplatz]] · [[Zunftgasse]] · [[Bronwyn Davies]] · [[Philippa Stewart]] · [[Finlay Grant]] · [[Matteo Sartorius]] · [[Kaspar Faber]] · [[Katell Beaton]] · [[Cian Keane]] · [[Sienna Moretti]] · [[Blair Lindsay]] · [[Misty Toe]] · [[Tjark Eriksson]] · [[Roman Tisch]] · [[Ole Andersen]] · [[Aliza Le Meur]] · [[Yumi Vachon]] · [[Alison MacPherson]] · [[Antke Lindberg]] · [[Clodagh Lindberg]] · [[Kira Pendleton]] · [[Christophe Lacroix]] · [[Torin Ashby]] · [[Gwyneth Morrison]] · [[Leif Ketelsen]] · [[Benno Volkmann]] · [[Morag Hamilton]] · [[Lorenz Wiegand]] · [[Lorcan Brassard]] · [[Falko Burkhardt]] · [[Cédric Gagné]] · [[Delyth Robertson]] · [[Màiri Charron]] · [[Gráinne Turcotte]] · [[Gilles Arsenault]] · [[Paul Lahner]] · [[Colm Ó Laoghaire]] · [[Franz Ohse]] · [[Mylène Paradis]] · [[Gordon Lyons]] · [[Struan Lyons]] · [[Roxanne Leduc]] · [[Konstantin Opel]] · [[Fearghal Cyr]] · [[Marit Ek]] · [[Florent Masson]] · [[Chris T. Stollen]] · [[Emrys Pugh]] · [[Nerys Bevan]]
+- [[Hauptplatz]] · [[Bronwyn Davies]] · [[Philippa Stewart]] · [[Finlay Grant]] · [[Matteo Sartorius]] · [[Kaspar Faber]] · [[Katell Beaton]] · [[Cian Keane]] · [[Sienna Moretti]] · [[Blair Lindsay]] · [[Misty Toe]] · [[Tjark Eriksson]] · [[Roman Tisch]] · [[Ole Andersen]] · [[Aliza Le Meur]] · [[Yumi Vachon]] · [[Alison MacPherson]] · [[Antke Lindberg]] · [[Clodagh Lindberg]] · [[Kira Pendleton]] · [[Christophe Lacroix]] · [[Torin Ashby]] · [[Gwyneth Morrison]] · [[Leif Ketelsen]] · [[Benno Volkmann]] · [[Morag Hamilton]] · [[Lorenz Wiegand]] · [[Lorcan Brassard]] · [[Falko Burkhardt]] · [[Cédric Gagné]] · [[Delyth Robertson]] · [[Màiri Charron]] · [[Gráinne Turcotte]] · [[Gilles Arsenault]] · [[Paul Lahner]] · [[Colm Ó Laoghaire]] · [[Franz Ohse]] · [[Mylène Paradis]] · [[Gordon Lyons]] · [[Struan Lyons]] · [[Roxanne Leduc]] · [[Konstantin Opel]] · [[Fearghal Cyr]] · [[Marit Ek]] · [[Florent Masson]] · [[Chris T. Stollen]] · [[Emrys Pugh]] · [[Nerys Bevan]]
 
 ## Fundstellen
 - [[Terminregister]]

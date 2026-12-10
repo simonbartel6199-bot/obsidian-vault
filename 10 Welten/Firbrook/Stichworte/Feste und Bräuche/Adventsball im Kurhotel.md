@@ -3,8 +3,7 @@ typ: veranstaltung
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-wann: "Samstag vor dem 3. Advent"
-quelle: ["Terminregister"]
+quelle: ["Buch_der_Menschen_Firbrook", "Oertliches_Netz_Klosterbrunn", "Terminkalender"]
 tags: [firbrook, stichwort, veranstaltung, entwurf]
 ---
 # Adventsball im Kurhotel
@@ -12,12 +11,9 @@ tags: [firbrook, stichwort, veranstaltung, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Adventsball im Kurhotel
+Am Samstag vor dem dritten Advent gibt Prescott den Adventsball, Pickering dirigiert die Walzer, und die halbe Stadt bewirbt sich um die Karten.
 
 ## Stichworte
-- Rahmen: Samstag vor dem 3. Advent
-- Ort: Kurhotel, großer Saal
-- Ausrichter: Kurhotel
 - Am Samstag vor dem dritten Advent gibt Prescott den Adventsball, Pickering dirigiert die Walzer, und die halbe Stadt bewirbt sich um die Karten.
 - Advent — Adventsball im Kurhotel · Kurhotel, großer Saal · Kurhotel · *beweglich*
 - Der Pferdeomnibus fährt geschlossen, mit Decken und Laternen, zum Kurpark, wo der Teich Eisbahn ist; im Kurhotel ist der Adventsball.

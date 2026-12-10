@@ -37,6 +37,7 @@ der Anger in der Mitte
   - [[Oertliches_Netz_Neelville#Die Almgenossenschaft Warmes Land]]
 - [[Terminkalender]]
   - [[Terminkalender#September]]
+  - [[Terminkalender#Laufend]]
   - [[Terminkalender#Im Jahr]]
 - [[Terminregister]]
   - [[Terminregister#Herbst]]

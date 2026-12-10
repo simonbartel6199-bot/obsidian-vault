@@ -3,8 +3,7 @@ typ: brauch
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Winterturnier"]
-wann: "Wochenende nach dem 21. Dezember, fällt Heiligabend dazwischen, zwischen den Jahren"
-quelle: ["Terminregister"]
+quelle: ["Bauwerksbuch_Burg", "Buch_der_kleinen_Vereine", "Geschichtsbuch"]
 tags: [firbrook, stichwort, brauch, entwurf]
 ---
 # Winterturnier der Ritter
@@ -12,12 +11,9 @@ tags: [firbrook, stichwort, brauch, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Winterturnier der Ritter, seit 1290
+Zum Winterturnier stehen die Pferde der Ritter in den Boxen; auf dem Dachboden hinter der Aufzugsgaube liegt die Rüstkammer des Ordens.
 
 ## Stichworte
-- Rahmen: Wochenende nach dem 21. Dezember, fällt Heiligabend dazwischen, zwischen den Jahren
-- Ort: Unterstadt, Wiesen am Burghügel
-- Ausrichter: Ritterschaft vom Burghügel
 - Zum Winterturnier stehen die Pferde der Ritter in den Boxen; auf dem Dachboden hinter der Aufzugsgaube liegt die Rüstkammer des Ordens.
 - Beteiligte: Neelville → Burgherren auf dem Hügel; beim Winterturnier unter der Burg nach Regeln ausgetragen.
 - Beim Winterturnier unter der Burg wird das bis heute ausgetragen, nach Regeln.
@@ -25,9 +21,12 @@ Winterturnier der Ritter, seit 1290
 - Was das bedeutet: Die Burg auf dem Hügel, das Monument auf der Festwiese, das Winterturnier unter der Burg und eine Stadt, in der keltische und normannische Namen nebeneinander stehen.
 - Dezember, fällt Heiligabend dazwischen, zwischen den Jahren — Winterturnier der Ritter, seit 1290; am ersten Turniertag der Schwur des Landfriedens auf der Burg · Unterstadt, Wiesen am Burghügel; Burg · Ritterschaft vom Burghügel · *formelbasiert* · für alle
 - Gäste und Betten stehen im Themenband Sehenswürdigkeiten und Tourismus, Gottesdienste im Einzelnen im Themenband Kirchen und Glaube, das Winterturnier im Vereinsbuch.
+- Die Pipe Band spielt zur Eröffnung, zum Sonnenfeuer und zum Winterturnier, das Kurorchester zum Ball im Kurhotel.
+- Viele Gäste bleiben bis Neujahr, und die Stadt ist voll: das Winterturnier, wenn es nicht schon vor Heiligabend war (Kap. 9), Eislaufen im Kurpark, Führungen auf der Burg, Kinderkino am Vormittag.
+- Schon in den ersten Wintertagen kommt die Stadt zum Winterturnier auf die Wiesen am Burghügel, gestiftet 1290 und seit 1925 wieder jedes Jahr.
 
 ## Verbunden mit
-- [[Der Landfrieden (1290)]] · [[Burg (Unterstadt)]] · [[Unterstadt]] · [[Neelville]]
+- [[Der Landfrieden (1290)]] · [[Burg (Unterstadt)]] · [[Neelville]] · [[Unterstadt]] · [[Sonnenfeuer]]
 
 ## Fundstellen
 - [[Terminregister]]

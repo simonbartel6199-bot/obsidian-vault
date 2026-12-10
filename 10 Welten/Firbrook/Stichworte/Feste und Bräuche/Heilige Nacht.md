@@ -3,8 +3,7 @@ typ: fest
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Christnacht", "Christmette"]
-wann: "Heiligabend, 22:30 Uhr; Heilige Nacht; Christnacht; ab dem Morgen danach im Klosterladen; Christnacht, vor der Mette; Heilige Nacht, Mitternacht; Heiligabend, 23 Uhr"
-quelle: ["Terminregister"]
+quelle: ["Bauwerksbuch_Kathedrale", "Bauwerksbuch_Kloster", "Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, fest, entwurf]
 ---
 # Heilige Nacht
@@ -12,30 +11,22 @@ tags: [firbrook, stichwort, fest, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Christmette der Kathedrale
+In der Christnacht 1094 sind die Brüder zur Mette in der kleinen Kirche versammelt, als sich über ihnen nach tagelangem Schneefall eine Lawine löst.
 
 ## Stichworte
-- Christmette der Kathedrale · Rahmen: Heiligabend, 22:30 Uhr
-- Christmette der Kathedrale · Ort: Kathedrale, Leinwand am Baum
-- Christmette der Kathedrale · Ausrichter: Kathedrale
-- Heilige Nacht: Gottesdienst, alle 16 Glocken zehn Minuten um Mitternacht, danach Glockenspiel, Übertragung auf den Platz · Rahmen: Heilige Nacht
-- Heilige Nacht: Gottesdienst, alle 16 Glocken zehn Minuten um Mitternacht, danach Glockenspiel, Übertragung auf den Platz · Ort: Kathedrale, Hauptplatz
-- Heilige Nacht: Gottesdienst, alle 16 Glocken zehn Minuten um Mitternacht, danach Glockenspiel, Übertragung auf den Platz · Ausrichter: Kathedrale
-- Quellbock angestochen · Rahmen: Christnacht; ab dem Morgen danach im Klosterladen
-- Quellbock angestochen · Ort: Kloster
-- Quellbock angestochen · Ausrichter: Abtei St. Johannes
-- Lawinenglocke mit 14 Schlägen für die Brüder von 1094 · Rahmen: Christnacht, vor der Mette
-- Lawinenglocke mit 14 Schlägen für die Brüder von 1094 · Ort: Kloster, Vierungsturm
-- Lawinenglocke mit 14 Schlägen für die Brüder von 1094 · Ausrichter: Abtei St. Johannes
-- Christmette, danach die Torglocken · Rahmen: Heilige Nacht, Mitternacht
-- Christmette, danach die Torglocken · Ort: Kloster
-- Christmette, danach die Torglocken · Ausrichter: Abtei St. Johannes
-- Christmette mit dem Kirchenchor der Unterstadt · Rahmen: Heiligabend, 23 Uhr
-- Christmette mit dem Kirchenchor der Unterstadt · Ort: Kirche mit Kirchhof (ST-38), Dónalsplatz
-- Christmette mit dem Kirchenchor der Unterstadt · Ausrichter: Kirchenchor St. Dónal der Unterstadt
+- In der Christnacht 1094 sind die Brüder zur Mette in der kleinen Kirche versammelt, als sich über ihnen nach tagelangem Schneefall eine Lawine löst.
+- In der Christnacht 1517 ist die Kathedrale voller Menschen und Kerzen.
+- Nach dem Brand in der Christnacht liegt das Dach der Kathedrale in Asche, und das Domkapitel hat kein Geld, es zu ersetzen.
+- Zweihundert Jahre nach dem Brand in der Christnacht ist das Innere der Kathedrale dunkel, verrußt und alt.
+- Die Nikolausglocke läutet nur an hohen Festen, am Nikolaustag und in der Heiligen Nacht.
+- In der Heiligen Nacht nach dem Geläut „Stille Nacht“ und „O du fröhliche“.
+- Wenn es voll ist: In der Heiligen Nacht stehen die Menschen bis in die Vorhalle und den Umgang; draußen auf dem Platz am Baum, wo der Gottesdienst auf eine Leinwand übertragen wird, die den Baum im Brunnen nicht verdeckt.
+- Am Sonntag findet ein festliches Hochamt mit Chor und Orgel statt, dazu Gottesdienste an den hohen Festen, am Nikolaustag und in der Heiligen Nacht.
+- In der Heiligen Nacht läuten alle 16 Glocken.
+- 1517 · Der Brand: In der Christnacht brennt der Dachstuhl über dem Langhaus; Glöckner Huw läutet Sturm, bis alle draußen sind.
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Die Lawine am Kloster (1094)]] · [[Abtei St. Johannes]] · [[Dónalsplatz]] · [[Hauptplatz]] · [[Unterstadt]] · [[Bruder Gregory]]
+- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Die Lawine am Kloster (1094)]] · [[Abtei St. Johannes]] · [[Bruder Gregory]] · [[Nikolaustag]]
 
 ## Fundstellen
 - [[Terminregister]]

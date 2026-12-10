@@ -3,7 +3,7 @@ typ: fest
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-quelle: ["Terminregister"]
+quelle: ["Organisationsband_Stadtwerke", "Terminkalender"]
 tags: [firbrook, stichwort, fest, entwurf]
 ---
 # Tag der offenen Tür im Heizkraftwerk
@@ -11,17 +11,15 @@ tags: [firbrook, stichwort, fest, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Tag der offenen Tür im Heizkraftwerk
+Gwenaëlle McCarthy (54), Geschäftsführerin — Am Tag der offenen Tür im Heizkraftwerk führt sie selbst durch die Hallen und lässt jedes Kind einmal den Dampfpfeifenzug von 1899 ziehen.
 
 ## Stichworte
-- Ort: Heizkraftwerk, Isabeaustraße 31
-- Ausrichter: Stadtwerke
 - Gwenaëlle McCarthy (54), Geschäftsführerin — Am Tag der offenen Tür im Heizkraftwerk führt sie selbst durch die Hallen und lässt jedes Kind einmal den Dampfpfeifenzug von 1899 ziehen.
 - Am Tag der offenen Tür im Heizkraftwerk stehen die Auszubildenden an den Stationen und erklären die Anlagen selbst.
 - Letzter Samstag im Oktober — Tag der offenen Tür im Heizkraftwerk · Heizkraftwerk, Isabeaustraße 31 · Stadtwerke · *formelbasiert* · für alle
 
 ## Verbunden mit
-- [[Stadtwerke]] · [[Heizkraftwerk (Tal)]] · [[Isabeaustraße]] · [[Gwenaëlle McCarthy]]
+- [[Stadtwerke]] · [[Heizkraftwerk (Tal)]] · [[Gwenaëlle McCarthy]] · [[Isabeaustraße]]
 
 ## Fundstellen
 - [[Terminregister]]

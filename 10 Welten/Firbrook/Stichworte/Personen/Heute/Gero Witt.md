@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Claude Eckel]] · [[Ruprecht Gebhardt]]
+- [[Kirchacker]] · [[Claude Eckel]] · [[Ruprecht Gebhardt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]

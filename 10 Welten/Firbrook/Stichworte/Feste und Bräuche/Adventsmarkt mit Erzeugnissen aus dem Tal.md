@@ -3,8 +3,7 @@ typ: veranstaltung
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Adventsmarkt"]
-wann: "Adventswochenenden, Sa und So 11–20 Uhr"
-quelle: ["Terminregister"]
+quelle: ["Buch_der_Menschen_Doerfer", "Buch_der_Menschen_Firbrook", "Oertliches_Netz_Kirchacker"]
 tags: [firbrook, stichwort, veranstaltung, entwurf]
 ---
 # Adventsmarkt mit Erzeugnissen aus dem Tal
@@ -12,17 +11,14 @@ tags: [firbrook, stichwort, veranstaltung, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Adventsmarkt mit Erzeugnissen aus dem Tal: Lebensmittel und Handwerk
+An den Adventswochenenden, Sa und So 11–20 Uhr — Adventsmarkt mit Erzeugnissen aus dem Tal, Lebensmittel und Handwerk; dazu der Adventszirkus · Festwiese, Kirchacker · Höfe von Kirchacker und der Unterstadt; Zirkus von außerhalb · *beweglich* · für alle
 
 ## Stichworte
-- Rahmen: Adventswochenenden, Sa und So 11–20 Uhr
-- Ort: Festwiese, Kirchacker
-- Ausrichter: Höfe von Kirchacker und der Unterstadt
 - An den Adventswochenenden, Sa und So 11–20 Uhr — Adventsmarkt mit Erzeugnissen aus dem Tal, Lebensmittel und Handwerk; dazu der Adventszirkus · Festwiese, Kirchacker · Höfe von Kirchacker und der Unterstadt; Zirkus von außerhalb · *beweglich* · für alle
 - Am Eannaplatz hat der Bäcker Schnee auf die Scheiben gemalt, der Blumenladen stellt Kränze vor die Tür, und hinten auf der Festwiese leuchten der Adventsmarkt und das Zelt des Zirkus; der Reiter auf dem Monument trägt bei Schnee seine weiße Mütze.
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Unterstadt]] · [[Leif Ketelsen]] · [[Morag Hamilton]] · [[Hugues Dion]] · [[Lorcan Brassard]] · [[Benoît MacRae]] · [[Alistair Cameron]] · [[Falko Burkhardt]] · [[Gero Witt]] · [[Karine Ouellet]] · [[Sergej Fährlich]] · [[Delyth Robertson]] · [[Màiri Charron]] · [[Gaël Dumont]] · [[Oonagh Bérubé]] · [[Padraig Lemay]] · [[Gráinne Turcotte]] · [[Iolo Asselin]] · [[Lisette Bouvier]] · [[Annaig Le Floch]] · [[Adventszirkus]] · [[Eannaplatz]]
+- [[Leif Ketelsen]] · [[Morag Hamilton]] · [[Hugues Dion]] · [[Lorcan Brassard]] · [[Benoît MacRae]] · [[Alistair Cameron]] · [[Falko Burkhardt]] · [[Gero Witt]] · [[Karine Ouellet]] · [[Sergej Fährlich]] · [[Delyth Robertson]] · [[Màiri Charron]] · [[Gaël Dumont]] · [[Oonagh Bérubé]] · [[Padraig Lemay]] · [[Gráinne Turcotte]] · [[Iolo Asselin]] · [[Lisette Bouvier]] · [[Annaig Le Floch]] · [[Adventszirkus]] · [[Kirchacker]] · [[Unterstadt]] · [[Eannaplatz]]
 
 ## Fundstellen
 - [[Terminregister]]

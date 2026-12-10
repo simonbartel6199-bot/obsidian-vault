@@ -26,7 +26,7 @@ Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirte
 - Fürst Moritasgos setzt sich allein zwischen die Herden und teilt die Almen mit Grenzsteinen.
 - Unterstand an der Ringstraße; an den Grenzsteinen des Moritasgos
 - Samstag im August, alle sieben Jahre (zuletzt 2020, nächster 2027) — Grenzbegang an den Grenzsteinen des Moritasgos, mit gemeinsamem Essen · Grenzsteine im Südosten bei der Galgenalm · beide Almgenossenschaften · *formelbasiert*
-- Grenzbegang an den Grenzsteinen des Moritasgos, mit gemeinsamem Essen
+- ✓ Grenzbegang an den Grenzsteinen des Moritasgos, mit gemeinsamem Essen
 - … weitere 3 Stellen in den Fundstellen
 
 ## Verbunden mit

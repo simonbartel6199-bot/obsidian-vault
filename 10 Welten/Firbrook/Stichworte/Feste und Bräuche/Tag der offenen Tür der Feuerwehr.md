@@ -3,8 +3,7 @@ typ: fest
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-wann: "1. Sonntag im Oktober, 10:00–17:00"
-quelle: ["Terminregister"]
+quelle: ["Dienstgebaeudebuch_Feuerwache", "Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, fest, entwurf]
 ---
 # Tag der offenen Tür der Feuerwehr
@@ -12,12 +11,9 @@ tags: [firbrook, stichwort, fest, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Tag der offenen Tür der Feuerwehr
+Zum Tag der offenen Tür und zu Festen wird die Anreise mit der Straßenbahn empfohlen.
 
 ## Stichworte
-- Rahmen: 1. Sonntag im Oktober, 10:00–17:00
-- Ort: Hauptwache der Feuerwehr
-- Ausrichter: Feuerwehr
 - Zum Tag der offenen Tür und zu Festen wird die Anreise mit der Straßenbahn empfohlen.
 - Feuerwehrfest auf dem Marktplatz und Tag der offenen Tür an der Hauptwache — Fahrzeuge zum Anfassen, Vorführungen, und am Ende fragt jemand, wann man vorbeikommen kann.
 - Der Tag der offenen Tür ist eine Ausstellung an der Wache: Fahrzeuge und Geräte, die Wehr stellt sich vor, Fahrten für Kinder, Essen und Trinken.

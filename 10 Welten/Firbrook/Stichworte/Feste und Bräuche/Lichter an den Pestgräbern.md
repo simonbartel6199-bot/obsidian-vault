@@ -3,8 +3,7 @@ typ: brauch
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-wann: "Allerseelen, 2. November, abends"
-quelle: ["Terminregister"]
+quelle: ["Buch_der_Menschen_Firbrook", "Geschichtsbuch", "Oertliches_Netz_Kirchacker"]
 tags: [firbrook, stichwort, brauch, entwurf]
 ---
 # Lichter an den Pestgräbern
@@ -12,12 +11,9 @@ tags: [firbrook, stichwort, brauch, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Lichter an den Pestgräbern von 1566
+Die Pestgräber im Kirchhof der Feldkirche liegen weiter, wo sie liegen, und an Allerseelen kommen die Familien beider Seiten.
 
 ## Stichworte
-- Rahmen: Allerseelen, 2. November, abends
-- Ort: Kirchacker, Kirchhof der Feldkirche
-- Ausrichter: Leute von Kirchacker
 - Die Pestgräber im Kirchhof der Feldkirche liegen weiter, wo sie liegen, und an Allerseelen kommen die Familien beider Seiten.
 - Auf dem Kirchhof liegen die Pestgräber.
 - Vaughan geht mit jeder Klasse einmal zu den Pestgräbern.
@@ -25,9 +21,12 @@ Lichter an den Pestgräbern von 1566
 - Ilka Vaughan geht mit jeder Klasse einmal zur Hauptwache und einmal zu den Pestgräbern; Hausmeister ist Ilan Cohen, Gerätewart der Freiwilligen Feuerwehr.
 - Im Kirchhof liegen die Pestgräber von 1566 und der Feldpfarrer Eanna.
 - Tabea Reinhardt (37), Pfarrerin der Feldkirche — kam vor sechs Jahren ins Tal; hält am Allerseelenabend die Andacht an den Pestgräbern und liest die Namen, die noch zu lesen sind. *(Buch der Menschen)*
+- November stellen die Leute von Kirchacker Lichter an die Pestgräber von 1566, und Pfarrerin Tabea Reinhardt liest die Namen, die noch zu lesen sind (Terminregister).
+- Bergmesse zum Hüttenschluss an der Karseehütte, Erntedank mit dem Kranz der Landfrauen in der Kathedrale und unter freiem Himmel im Gastgarten am Anger in Neelville, an Allerseelen die Lichter an den Pestgräbern.
+- Der Friseur Laurie Atkinson (33) geht einmal in der Woche ins Pflegeheim, und im Blumenladen am Kirchhof verkauft Sinéad Farrell (43) an Allerseelen die Lichter für die Pestgräber.
 
 ## Verbunden mit
-- [[Die zweite Pest (1566)]] · [[Kirchacker]] · [[Sinéad Farrell]] · [[Ilka Vaughan]] · [[Ilan Cohen]] · [[Tabea Reinhardt]]
+- [[Die zweite Pest (1566)]] · [[Sinéad Farrell]] · [[Ilka Vaughan]] · [[Kirchacker]] · [[Ilan Cohen]] · [[Tabea Reinhardt]] · [[Neelville]] · [[Laurie Atkinson]]
 
 ## Fundstellen
 - [[Terminregister]]

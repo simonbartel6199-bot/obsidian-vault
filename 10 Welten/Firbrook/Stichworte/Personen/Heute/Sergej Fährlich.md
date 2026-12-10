@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Nils Feddersen]] · [[Riccardo Conti]] · [[Tanja Arndt]]
+- [[Kirchacker]] · [[Nils Feddersen]] · [[Riccardo Conti]] · [[Tanja Arndt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

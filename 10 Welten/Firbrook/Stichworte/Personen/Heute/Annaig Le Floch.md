@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit Ständen auf dem Adventsmarkt auf der Festwiese und auf dem kleinen Markt am Anger
 
 ## Verbunden mit
-- [[Neelville]] · [[Bente Martens]] · [[Caisteal Nèill (Neelville)]]
+- [[Neelville]] · [[Bente Martens]] · [[Caisteal Nèill (Neelville)]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Gassen]]

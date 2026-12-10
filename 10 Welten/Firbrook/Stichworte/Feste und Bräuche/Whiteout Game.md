@@ -3,8 +3,7 @@ typ: vereinsbrauch
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-wann: "erstes Heimspiel im Januar"
-quelle: ["Terminregister"]
+quelle: ["Terminkalender", "Themenband_Vereine_und_Sport", "Vereinsbuch_Fussball"]
 tags: [firbrook, stichwort, vereinsbrauch, entwurf]
 ---
 # Whiteout Game
@@ -12,12 +11,9 @@ tags: [firbrook, stichwort, vereinsbrauch, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Whiteout Game: ein Heimspiel, bei dem Mannschaft und ganzes Stadion in Weiß kommen; die Mannschaft spielt im Whiteout-Trikot
+Erstes Heimspiel im Januar — Whiteout Game, Mannschaft und ganzes Stadion in Weiß · Stadion · Firbrook Athletic 1900, Fanabteilung · *lose* (Spielplan der Liga) · für alle mit Karte
 
 ## Stichworte
-- Rahmen: erstes Heimspiel im Januar
-- Ort: Stadion
-- Ausrichter: Firbrook Athletic 1900, Fanabteilung
 - Erstes Heimspiel im Januar — Whiteout Game, Mannschaft und ganzes Stadion in Weiß · Stadion · Firbrook Athletic 1900, Fanabteilung · *lose* (Spielplan der Liga) · für alle mit Karte
 - Grafik: `Trikot_Whiteout_Firbrook_Athletic.svg`, Quelltext im Anhang „Grafikquellen“
 - Anlass: das Whiteout Game, ein Heimspiel im Winter, bei dem Mannschaft und ganzes Stadion in Weiß kommen (siehe Terminregister).

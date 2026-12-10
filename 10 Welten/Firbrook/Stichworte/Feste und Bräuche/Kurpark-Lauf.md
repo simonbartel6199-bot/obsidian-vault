@@ -3,8 +3,7 @@ typ: veranstaltung
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-wann: "einmal im Jahr im Sommer *(Tag offen)*"
-quelle: ["Terminregister"]
+quelle: ["Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine", "Oertliches_Netz_Klosterbrunn"]
 tags: [firbrook, stichwort, veranstaltung, entwurf]
 ---
 # Kurpark-Lauf
@@ -12,12 +11,9 @@ tags: [firbrook, stichwort, veranstaltung, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Kurpark-Lauf durch den Kurpark und über den Bannasteig zur Quelle
+Jory Douglas (58), Leitung des kaufmännischen Bereichs und Stellvertretung der Geschäftsführung — rechnet jede Abschlagszahlung erst im Kopf, dann am Rechner, und lag noch nie daneben; beim Kurpark-Lauf fährt er als Schlussradler hinter dem Feld her.
 
 ## Stichworte
-- Rahmen: einmal im Jahr im Sommer *(Tag offen)*
-- Ort: Kurpark, Bannasteig
-- Ausrichter: TV Firbrook 1848
 - Jory Douglas (58), Leitung des kaufmännischen Bereichs und Stellvertretung der Geschäftsführung — rechnet jede Abschlagszahlung erst im Kopf, dann am Rechner, und lag noch nie daneben; beim Kurpark-Lauf fährt er als Schlussradler hinter dem Feld her.
 - Sonntag im Juli — Kurpark-Lauf durch den Kurpark und über den Bannasteig zur Quelle · Kurpark, Bannasteig · TV Firbrook 1848 · *formelbasiert* · für alle, die mitlaufen
 - Im Sommer spielt jeden Sonntag eine Kapelle im Musikpavillon des Kurparks, und einmal im Jahr läuft die halbe Stadt beim Kurpark-Lauf durch den Park und den Bannasteig hinauf zur Quelle; die Linden blühen, und auf den Wiesen blüht es, bis gemäht wird.

@@ -3,8 +3,7 @@ typ: veranstaltung
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-wann: "Sommer"
-quelle: ["Terminregister"]
+quelle: ["Bauwerksbuch_Kathedrale", "Gesellschaftsstruktur", "Terminkalender"]
 tags: [firbrook, stichwort, veranstaltung, entwurf]
 ---
 # Orgelreihe
@@ -12,12 +11,9 @@ tags: [firbrook, stichwort, veranstaltung, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Orgelreihe
+Domchor, Mädchen- und Knabenchor; Orgelkonzerte das ganze Jahr, im Sommer eine Orgelreihe, im Advent Konzerte an jedem Wochenende.
 
 ## Stichworte
-- Rahmen: Sommer
-- Ort: Kathedrale
-- Ausrichter: Kathedrale
 - Domchor, Mädchen- und Knabenchor; Orgelkonzerte das ganze Jahr, im Sommer eine Orgelreihe, im Advent Konzerte an jedem Wochenende.
 - Die Kirchen sind in der Stadt mehr als Konfession: Advent, Weihnachten, Martinsfeuer und Orgelreihe feiert die ganze Stadt, gleich wer wohin gehört (Themenband Kirchen und Glaube, vorgemerkt).
 - Juli und August, freitags, 20 Uhr — Orgelreihe · Kathedrale · Kathedrale · *fest* · für alle

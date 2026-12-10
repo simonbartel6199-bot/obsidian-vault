@@ -3,8 +3,7 @@ typ: veranstaltung
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-wann: "Winter; Sommer *(je Lauf offen)*; Sommer "
-quelle: ["Terminregister"]
+quelle: ["Bauwerksbuch_Rennstrecke", "Buch_der_kleinen_Vereine", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, veranstaltung, entwurf]
 ---
 # Rennen auf der Rennstrecke
@@ -12,22 +11,22 @@ tags: [firbrook, stichwort, veranstaltung, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Eis- und Schneerennen
+Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, Feuerlöscher und eine Heizung für die Schneerennen.
 
 ## Stichworte
-- Eis- und Schneerennen · Rahmen: Winter
-- Eis- und Schneerennen · Ort: Rennstrecke, Eisbahn und Runde
-- Eis- und Schneerennen · Ausrichter: Glenhaven Ring GmbH
-- Rennen: lokale Formelserie, IMSA, WEC, GTWC, Tourenwagen, Cuprennen, historische Rennen · Rahmen: Sommer *(je Lauf offen)*
-- Rennen: lokale Formelserie, IMSA, WEC, GTWC, Tourenwagen, Cuprennen, historische Rennen · Ort: Rennstrecke
-- Rennen: lokale Formelserie, IMSA, WEC, GTWC, Tourenwagen, Cuprennen, historische Rennen · Ausrichter: Serien, Automobilclub Salzpass und Glenhaven Ring GmbH
-- Trackdays · Rahmen: Sommer
-- Trackdays · Ort: Rennstrecke
-- Trackdays · Ausrichter: Betreiber, Clubs
 - Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, Feuerlöscher und eine Heizung für die Schneerennen.
+- Lichterketten an der Vorderkante des Kragdachs, ein Stern auf jedem Treppenturm; das Museum zeigt im Advent die Wagen der Schneerennen.
+- Gefahren werden Rallye- und Schneerennen auf der vollen Runde.
+- Eis- und Schneerennen, der Weihnachtsmarkt im Fahrerlager.
+- Heute: Im Sommer fahren eine lokale Formelserie, Läufe von IMSA, WEC und GT World Challenge, Tourenwagen, Cuprennen und historische Rennen, dazu Trackdays; im Winter Eis- und Schneerennen.
+- Im Obergeschoss des Sockels, neben den Konferenzräumen, liegen die Büros von Geschäftsführung, Verwaltung und Veranstaltungen und Verkauf, die Kasse für Karten und Trackdays und der Raum, in dem die Gesellschafterversammlung tagt.
+- Der Winter mit Schneerennen auf festgewalzter Decke und einer Natureisbahn braucht eigenes Gerät.
+- Bei Trackdays steht ein RTW an der Strecke.
+- Samstag im Januar und der Sonntag danach — Eis- und Schneerennen · Rennstrecke, Eisbahn und Runde · Glenhaven Ring GmbH · *formelbasiert* · für alle
+- Juni bis September, je Lauf nach dem Rennkalender — Rennen: lokale Formelserie, IMSA, WEC, GTWC, Tourenwagen, Cuprennen, historische Rennen; dazwischen Trackdays · Rennstrecke · Serien, Automobilclub Salzpass und Glenhaven Ring GmbH; Betreiber und Clubs · *lose* · für alle mit Karte
 
 ## Verbunden mit
-- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Glenhaven]] · [[Glenhaven Ring GmbH]] · [[Salzpass]]
+- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Weihnachtsmarkt im Fahrerlager]] · [[Glenhaven Ring GmbH]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Terminregister]]

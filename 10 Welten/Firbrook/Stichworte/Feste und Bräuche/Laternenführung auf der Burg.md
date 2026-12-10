@@ -3,8 +3,7 @@ typ: veranstaltung
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-wann: "im Advent abends"
-quelle: ["Terminregister"]
+quelle: ["Bauwerksbuch_Burg", "Buch_der_Menschen_Firbrook", "Terminkalender"]
 tags: [firbrook, stichwort, veranstaltung, entwurf]
 ---
 # Laternenführung auf der Burg
@@ -12,12 +11,9 @@ tags: [firbrook, stichwort, veranstaltung, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Laternenführung mit Fackeln, Ende mit Glühwein
+Abends führt eine Laternenführung mit Fackeln durch Zwinger und Kernburg und endet mit Glühwein auf der Terrasse der Schenke.
 
 ## Stichworte
-- Rahmen: im Advent abends
-- Ort: Burg
-- Ausrichter: Stiftung der Burgherren
 - Abends führt eine Laternenführung mit Fackeln durch Zwinger und Kernburg und endet mit Glühwein auf der Terrasse der Schenke.
 - Laternenführung: abends mit Fackeln durch Zwinger und Kernburg, Ende mit Glühwein auf der Terrasse der Schenke.
 - Im Advent jeden Abend — Laternenführung mit Fackeln, zum Schluss Glühwein · Burg · Stiftung der Burgherren · *beweglich* · für Gäste

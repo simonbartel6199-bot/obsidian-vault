@@ -27,5 +27,7 @@ Terrassenstraße am Hang, 5 m
   - [[Ortsband_Candlewick#Adressen]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#BS-03 · Kirche · C]]
+- [[Terminkalender]]
+  - [[Terminkalender#Laufend]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Die Holzkirche in Candlewick]]

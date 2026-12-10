@@ -3,8 +3,7 @@ typ: veranstaltung
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-wann: "im Sommer jeden Sonntag"
-quelle: ["Terminregister"]
+quelle: ["Terminkalender", "Themenband_Gesundheitsversorgung", "Themenband_Kultur_und_Medien"]
 tags: [firbrook, stichwort, veranstaltung, entwurf]
 ---
 # Kurkonzert
@@ -12,12 +11,9 @@ tags: [firbrook, stichwort, veranstaltung, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Kurkonzert im Musikpavillon
+Mai bis September, sonntags — Kurkonzert im Musikpavillon · Kurpark (ST-58) · Kurverwaltung  · *fest* · für alle
 
 ## Stichworte
-- Rahmen: im Sommer jeden Sonntag
-- Ort: Kurpark
-- Ausrichter: Kurverwaltung
 - Mai bis September, sonntags — Kurkonzert im Musikpavillon · Kurpark (ST-58) · Kurverwaltung  · *fest* · für alle
 - Hat die Kurkonzerte wieder an jedem Sonntag eingeführt und trinkt jeden Morgen als Erste ein Glas aus dem Brunnen im Brunnenhaus, „damit ich weiß, wovon ich rede“.
 - Der Neujahrsempfang steht im Kulturhaushalt, die Kurkonzerte im Haushalt der Kur.

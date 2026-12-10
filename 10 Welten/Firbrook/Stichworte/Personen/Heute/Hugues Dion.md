@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Restauriert in der Scheune alte Holzschlitten
 
 ## Verbunden mit
-- [[Unterstadt]]
+- [[Unterstadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

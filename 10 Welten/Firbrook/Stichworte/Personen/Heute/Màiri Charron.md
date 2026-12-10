@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Firbrook, Kirchacker, Holzhäuser und Höfe)
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Muirnes Trift]] · [[Unterstadt]] · [[Weihnachtsmarkt der Stadt]]
+- [[Kirchacker]] · [[Muirnes Trift]] · [[Unterstadt]] · [[Weihnachtsmarkt der Stadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

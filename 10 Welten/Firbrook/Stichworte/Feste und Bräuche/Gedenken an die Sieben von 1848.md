@@ -3,8 +3,7 @@ typ: brauch
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-wann: "im April *(Tag offen)*"
-quelle: ["Terminregister"]
+quelle: ["Buch_der_Menschen_Firbrook", "Terminkalender", "Viertelband_Nord"]
 tags: [firbrook, stichwort, brauch, entwurf]
 ---
 # Gedenken an die Sieben von 1848
@@ -12,17 +11,14 @@ tags: [firbrook, stichwort, brauch, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Gedenken an die Sieben von 1848: Blumen am Gedenkstein am Burgweg
+April — Gedenken an die Sieben von 1848, Blumen am Gedenkstein · Unterstadt, Burgweg · Leute der Unterstadt · *fest* · für alle
 
 ## Stichworte
-- Rahmen: im April *(Tag offen)*
-- Ort: Unterstadt, Burgweg
-- Ausrichter: Leute der Unterstadt
 - April — Gedenken an die Sieben von 1848, Blumen am Gedenkstein · Unterstadt, Burgweg · Leute der Unterstadt · *fest* · für alle
 - Die längeren tragen die Namen der Gründerfamilie, der Menschen der Unterstadt und der Sieben von 1848, die übrigen die Namen von Steinen, Schafen und Weide; kurze Stücke heißen Gasse.
 
 ## Verbunden mit
-- [[Der Bürgeraufstand (1848)]] · [[Burgweg]] · [[Unterstadt]] · [[Treasa MacIain]]
+- [[Der Bürgeraufstand (1848)]] · [[Burgweg]] · [[Treasa MacIain]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Terminregister]]

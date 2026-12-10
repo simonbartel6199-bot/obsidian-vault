@@ -3,7 +3,7 @@ typ: fest
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-quelle: ["Terminregister"]
+quelle: ["Organisationsband_Polizei", "Terminkalender"]
 tags: [firbrook, stichwort, fest, entwurf]
 ---
 # Tag der offenen Tür der Polizeiinspektion
@@ -11,11 +11,9 @@ tags: [firbrook, stichwort, fest, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Tag der offenen Tür der Polizeiinspektion *(Termin offen)*
+Sonntag im Juni — Tag der offenen Tür der Polizeiinspektion · Polizeiinspektion, Ategnatastraße 2 · Polizeiinspektion · *formelbasiert* · für alle
 
 ## Stichworte
-- Ort: Polizeiinspektion, Ategnatastraße 2
-- Ausrichter: Polizeiinspektion
 - Sonntag im Juni — Tag der offenen Tür der Polizeiinspektion · Polizeiinspektion, Ategnatastraße 2 · Polizeiinspektion · *formelbasiert* · für alle
 
 ## Verbunden mit

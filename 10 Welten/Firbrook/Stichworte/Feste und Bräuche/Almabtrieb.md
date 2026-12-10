@@ -3,8 +3,7 @@ typ: brauch
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-wann: "zweiter Samstag im September; dritter Samstag im September"
-quelle: ["Terminregister"]
+quelle: ["Bauwerksbuch_Kathedrale", "Buch_der_Menschen_Doerfer", "Buch_der_kleinen_Vereine"]
 tags: [firbrook, stichwort, brauch, entwurf]
 ---
 # Almabtrieb
@@ -12,22 +11,22 @@ tags: [firbrook, stichwort, brauch, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Almabtrieb der Ostalmen
+Woran sie hängt: am Almauftrieb und am Almabtrieb am zweiten Samstag im September mit Viehscheid am Esunertosplatz.
 
 ## Stichworte
-- Almabtrieb der Ostalmen · Rahmen: zweiter Samstag im September
-- Almabtrieb der Ostalmen · Ort: Ostalmen direkt nach Glenhaven, Viehscheid am Esunertosplatz
-- Almabtrieb der Ostalmen · Ausrichter: Almgenossenschaft Sommerweiden
-- Almabtrieb der Nord- und Westalmen · Rahmen: dritter Samstag im September
-- Almabtrieb der Nord- und Westalmen · Ort: über Passstraße Nord, Ategnatastraße, Aubry-Ring und Herluinstraße nach Neelville, der Aubry-Ring an diesem Tag gesperrt; Viehscheid am Matugenaplatz
-- Almabtrieb der Nord- und Westalmen · Ausrichter: Almgenossenschaft Warmes Land
 - Woran sie hängt: am Almauftrieb und am Almabtrieb am zweiten Samstag im September mit Viehscheid am Esunertosplatz.
 - Auf dem Wochenmarkt stehen Ek und Ohse so weit auseinander wie möglich; beim Almabtrieb begegnen sich beide Dörfer.
 - Im September treibt Colm seine Rinder als Erster durchs Dorf, Paradis führt die Almabtriebe der kleineren Höfe zusammen, und Rowan führt das Leittier, seit sie zehn ist. Áine reitet im Sommer bis zur Galgenalm und kommt erst bei Dunkelheit zurück.
 - Die Hauptstraße ist asphaltiert, weil Straßenbahn, Passbus und Almabtrieb über sie fahren; die Gehwege davor sind aus Steinplatten, vor dem Laden aus Holzbohlen.
+- Fünf Ranches am Ortsrand halten Vieh auf den Weiden und Almen (GF DK-01), alle in der Almgenossenschaft Sommerweiden; im Sommer gehen die Ostalmen direkt von Glenhaven aus, am zweiten Samstag im September kommt das Vieh beim Almabtrieb zurück und wird am Esunertosplatz geschieden.
+- Alle gehören zur Almgenossenschaft Warmes Land, und am dritten Samstag im September wird das Vieh nach dem Almabtrieb auf dem Matugenaplatz geschieden; dazu halten einige Familien im Dorf im Nebenerwerb ein paar Kühe.
+- Die beiden Dörfer liegen an entgegengesetzten Enden des Tals und haben wenig miteinander zu tun, außer beim Almabtrieb und auf dem Wochenmarkt, wo Ek und Ohse so weit auseinander stehen wie möglich.
+- Mittags zieht der Almabtrieb über den Aubry-Ring, die Herden der Nord- und Westalmen auf dem Weg nach Neelville: die Kühe mit Kränzen und Glocken, die Hirten mit Stöcken, ein Lärm, der von den Häusern widerhallt.
+- Samstag im September — Almabtrieb der Nord- und Westalmen über Passstraße Nord, Ategnatastraße, Aubry-Ring und Herluinstraße, der Aubry-Ring an diesem Tag gesperrt; Viehscheid am Matugenaplatz in Neelville · Almgenossenschaft Warmes Land · *formelbasiert* · für alle am Weg
+- Samstag im September — Almabtrieb der Ostalmen; das Vieh kommt direkt von den Ostalmen herunter und wird am Esunertosplatz geschieden · Hauptstraße, Esunertosplatz · Almgenossenschaft Sommerweiden · *formelbasiert* · für alle am Weg
 
 ## Verbunden mit
-- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Glenhaven]] · [[Ategnatastraße]] · [[Aubry-Ring]] · [[Esunertosplatz]] · [[Herluinstraße]] · [[Matugenaplatz]] · [[Neelville]] · [[Sommerweiden]] · [[Warmes Land]] · [[Sorcha Dawe]] · [[Colm Ó Laoghaire]] · [[Mylène Paradis]] · [[Rowan Paradis]] · [[Almauftrieb]]
+- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Glenhaven]] · [[Sorcha Dawe]] · [[Colm Ó Laoghaire]] · [[Mylène Paradis]] · [[Rowan Paradis]] · [[Almauftrieb]] · [[Esunertosplatz]] · [[Sommerweiden]] · [[Warmes Land]] · [[Matugenaplatz]] · [[Aubry-Ring]] · [[Neelville]] · [[Ategnatastraße]] · [[Herluinstraße]]
 
 ## Fundstellen
 - [[Terminregister]]

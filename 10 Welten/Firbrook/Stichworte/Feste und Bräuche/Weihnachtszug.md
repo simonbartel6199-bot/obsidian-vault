@@ -3,8 +3,7 @@ typ: veranstaltung
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Nikolauszug"]
-wann: "an allen Adventswochenenden, zwei Fahrten am Tag; Nikolaustag"
-quelle: ["Terminregister"]
+quelle: ["Stadtbuch", "Terminkalender", "Themenband_Kitas"]
 tags: [firbrook, stichwort, veranstaltung, entwurf]
 ---
 # Weihnachtszug
@@ -12,22 +11,19 @@ tags: [firbrook, stichwort, veranstaltung, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Weihnachtszug mit der Dampflok 24 001 nach Neelville
+Neelville bringt der Stadt Hofläden, den Dampfzug am Wochenende und den Weihnachtszug im Advent.
 
 ## Stichworte
-- Weihnachtszug mit der Dampflok 24 001 nach Neelville · Rahmen: an allen Adventswochenenden, zwei Fahrten am Tag
-- Weihnachtszug mit der Dampflok 24 001 nach Neelville · Ort: Bahnhof – Neelville
-- Weihnachtszug mit der Dampflok 24 001 nach Neelville · Ausrichter: Verkehrsbetriebe
-- Nikolauszug mit dem Nikolaus an Bord · Rahmen: Nikolaustag
-- Nikolauszug mit dem Nikolaus an Bord · Ort: Bahnhof – Neelville
-- Nikolauszug mit dem Nikolaus an Bord · Ausrichter: Verkehrsbetriebe
 - Neelville bringt der Stadt Hofläden, den Dampfzug am Wochenende und den Weihnachtszug im Advent.
 - An allen Adventswochenenden, zwei Fahrten am Tag — Weihnachtszug mit der Dampflok 24 001 nach Neelville · Bahnhof – Neelville · Verkehrsbetriebe · *beweglich* · für alle
 - Dezember — Nikolauszug mit dem Nikolaus an Bord · Bahnhof – Neelville · Verkehrsbetriebe · *fest* · für Familien
 - Der Dampfzug, der Weihnachtszug und der Nikolauszug nach Neelville stehen in Kapitel 2.
+- Lowena Tregear (23), Heizerin in Ausbildung — hat sich nach ihrer ersten Fahrt im Weihnachtszug beworben.
+- An allen Adventswochenenden fährt der Weihnachtszug mit der Dampflok 24 001 vom Bahnhof nach Neelville, zweimal am Tag; am Nikolaustag bringt der Nikolaus Äpfel und Nüsse mit.
+- Am Tag selbst feiert die Kathedrale ihren Patron mit dem ganzen Hauptgeläut (Kap. 10), der Nikolauszug fährt mit dem Nikolaus an Bord nach Neelville, und die Malteser besuchen nachmittags das Krankenhaus und die Pflegeheime.
 
 ## Verbunden mit
-- [[Firbrooker Verkehrsbetriebe]] · [[Neelville]] · [[Nikolaustag]]
+- [[Firbrooker Verkehrsbetriebe]] · [[Neelville]] · [[Lowena Tregear]] · [[Nikolaustag]]
 
 ## Fundstellen
 - [[Terminregister]]

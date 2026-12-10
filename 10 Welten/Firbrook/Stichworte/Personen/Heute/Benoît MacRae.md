@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Finlay Grant]] · [[Cédric Gagné]]
+- [[Unterstadt]] · [[Finlay Grant]] · [[Cédric Gagné]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

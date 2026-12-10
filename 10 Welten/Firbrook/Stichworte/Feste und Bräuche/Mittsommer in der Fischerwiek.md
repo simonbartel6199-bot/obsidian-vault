@@ -3,8 +3,7 @@ typ: fest
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Mittsommer"]
-wann: "Mittsommer, um den 21. Juni *(Tag offen)*"
-quelle: ["Terminregister"]
+quelle: ["Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine", "Terminkalender"]
 tags: [firbrook, stichwort, fest, entwurf]
 ---
 # Mittsommer in der Fischerwiek
@@ -12,12 +11,9 @@ tags: [firbrook, stichwort, fest, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Mittsommer in der Fischerwiek: Maibäume nach nordischer Art auf den drei Grünplätzen geschmückt, Feier um die Bäume
+Wer zu Mittsommer an einem Maibaum mittanzt, ist für einen Abend Wiekmann, egal woher er kommt.
 
 ## Stichworte
-- Rahmen: Mittsommer, um den 21. Juni *(Tag offen)*
-- Ort: Fischerwiek, Grünplätze
-- Ausrichter: Norden-Verein Wiek, mit den Bewohnern der Wiek
 - Wer zu Mittsommer an einem Maibaum mittanzt, ist für einen Abend Wiekmann, egal woher er kommt.
 - Juni — Mittsommer, Maibäume nach nordischer Art auf den drei Grünplätzen, Feier um die Bäume · Fischerwiek, Grünplätze · Norden-Verein Wiek mit den Bewohnern der Wiek · *formelbasiert* · für alle
 - Im Sommer feiert die Wiek Mittsommer auf den Grünplätzen um die geschmückten Maibäume; in den Gärten wird geerntet, die Kinder baden an der Firwater beim Wiekenahorn.

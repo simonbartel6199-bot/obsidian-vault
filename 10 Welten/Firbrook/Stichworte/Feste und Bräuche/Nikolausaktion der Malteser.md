@@ -3,8 +3,7 @@ typ: brauch
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-wann: "6. Dezember nachmittags"
-quelle: ["Terminregister"]
+quelle: ["Organisationsband_Rettungsdienst", "Terminkalender", "Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, brauch, entwurf]
 ---
 # Nikolausaktion der Malteser
@@ -12,12 +11,9 @@ tags: [firbrook, stichwort, brauch, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Nikolausaktion der Malteser
+Dezember nachmittags — Nikolausaktion der Malteser · Krankenhaus und Pflegeheime · Malteser · *fest* · für Patientinnen, Patienten, Bewohnerinnen und Bewohner
 
 ## Stichworte
-- Rahmen: 6. Dezember nachmittags
-- Ort: Krankenhaus und Pflegeheime
-- Ausrichter: Malteser
 - Dezember nachmittags — Nikolausaktion der Malteser · Krankenhaus und Pflegeheime · Malteser · *fest* · für Patientinnen, Patienten, Bewohnerinnen und Bewohner
 - Im Krankenhaus hat die Seelsorge ein eigenes Zimmer; in die Pflegeheime gehen die Pfarrer und Pfarrerinnen ihrer Viertel, und am Nikolaustag kommen die Malteser mit ihrer Nikolausaktion.
 

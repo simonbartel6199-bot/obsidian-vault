@@ -3,8 +3,7 @@ typ: brauch
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-wann: "dritter Adventssonntag, der Tag des Unglücks von 1897; am Abend der Mettenschicht"
-quelle: ["Terminregister"]
+quelle: ["Ausnahmenregister", "Buch_der_Menschen_Doerfer", "Buch_der_kleinen_Vereine"]
 tags: [firbrook, stichwort, brauch, entwurf]
 ---
 # Mettenschicht
@@ -12,22 +11,22 @@ tags: [firbrook, stichwort, brauch, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Mettenschicht im Stollen: Andacht an der Stelle des Wassereinbruchs von 1897, elf Grubenlampen, die Namen werden gelesen
+Den Namen gibt der Ort sich nach den Kerzen und Grubenlampen, mit denen die Rückkehrer im ersten Winter am See leben und später im Stollen arbeiten; seit der Mettenschicht hat er für sie noch eine zweite Bedeutung.
 
 ## Stichworte
-- Mettenschicht im Stollen: Andacht an der Stelle des Wassereinbruchs von 1897, elf Grubenlampen, die Namen werden gelesen · Rahmen: dritter Adventssonntag, der Tag des Unglücks von 1897
-- Mettenschicht im Stollen: Andacht an der Stelle des Wassereinbruchs von 1897, elf Grubenlampen, die Namen werden gelesen · Ort: Candlewick, Stollen des alten Bergwerks
-- Mettenschicht im Stollen: Andacht an der Stelle des Wassereinbruchs von 1897, elf Grubenlampen, die Namen werden gelesen · Ausrichter: Grubenverein, Kirche Candlewick
-- Lichterzug mit Grubenlampen über den Bergwerksweg zum Mundloch · Rahmen: am Abend der Mettenschicht
-- Lichterzug mit Grubenlampen über den Bergwerksweg zum Mundloch · Ort: Candlewick, Main Street – Mundloch
-- Lichterzug mit Grubenlampen über den Bergwerksweg zum Mundloch · Ausrichter: Grubenverein, Dorfschule
 - Den Namen gibt der Ort sich nach den Kerzen und Grubenlampen, mit denen die Rückkehrer im ersten Winter am See leben und später im Stollen arbeiten; seit der Mettenschicht hat er für sie noch eine zweite Bedeutung.
 - Daraus wird die Mettenschicht, die jedes Jahr im Advent im Stollen gehalten wird, und der Lichterzug mit Grubenlampen hinauf zum Mundloch.
 - Wer bei der Mettenschicht nach der letzten Lampe in den tiefen Teil hinabschaut, sieht dort manchmal einen hellen Schein auf dem Wasser: Die einen sagen, es sei das Silber, die anderen, es sei MacCrimmons Lampe, der noch die Letzten holt.
 - Seitdem ist das alte Bergwerk ein Schaubergwerk, und die Mettenschicht im Advent zieht Gäste aus dem ganzen Tal hinauf.
+- Am Abend der Mettenschicht zieht der Lichterzug mit Grubenlampen über den Bergwerksweg hinauf zum Mundloch.
+- Advent 1897 · Der Wassereinbruch: Elf Bergleute sterben, unter ihnen Obersteiger Murray MacCrimmon; daraus wird die Mettenschicht.
+- Heute: Schaubergwerk; im Advent wird im Stollen die Mettenschicht gehalten.
+- CAW1 · Bergwerk und Mettenschicht *(rein wirtschaftlich)*
+- Beteiligte: Grubenverein → Schaubergwerk und Museum; Hotel Sutherland, General Store Hynes, Bäckerei Stollen; im Advent kommt das ganze Tal zur Mettenschicht und zum Lichterzug; zehn Buden auf dem Fenwick Square.
+- Woran sie hängt: an der Mettenschicht am dritten Adventssonntag und an den Führungen durch den Stollen.
 
 ## Verbunden mit
-- [[Der Wassereinbruch im Bergwerk (1897)]] · [[Altes Bergwerk (Candlewick)]] · [[Candlewick]] · [[Main Street]] · [[Megan Sutherland]] · [[Owain Hughes]] · [[Morag Cameron]] · [[Luciafest in der Fischerwiek]]
+- [[Der Wassereinbruch im Bergwerk (1897)]] · [[Altes Bergwerk (Candlewick)]] · [[Candlewick]] · [[Megan Sutherland]] · [[Owain Hughes]] · [[Morag Cameron]] · [[Murray MacCrimmon]] · [[Fenwick Square]] · [[Luciafest in der Fischerwiek]]
 
 ## Fundstellen
 - [[Terminregister]]
