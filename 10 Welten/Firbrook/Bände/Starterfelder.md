@@ -33,7 +33,7 @@
 | Historisches Rennen | **40** |
 | IMSA | **57** |
 | WEC | **37** |
-| GTWC | *(offen)* |
+| GTWC | **43** *(Entwurf)* |
 | IGTC | *(offen)* |
 
 ## Kapitel 2 · Formelserie
@@ -285,3 +285,53 @@ Lauf über 8 Stunden, **37** Wagen in zwei Klassen: Hypercar **19**, LMGT3 **18*
 | 87 | Toyota GR GT3 | LMGT3 | Akkodis ASP Team | Bo Yuan, José María López, Clemens Schmid |
 | 91 | Porsche 911 GT3 R (992.2) | LMGT3 | Manthey | Klaus Bachler, Alex Malykhin, Joel Sturm |
 | 92 | Porsche 911 GT3 R (992.2) | LMGT3 | Manthey The Bend | Richard Lietz, Riccardo Pera, Yasser Shahin |
+
+## Kapitel 8 · GTWC *(Entwurf)*
+
+Zwei Sprintrennen über je 60 Minuten, **43** Wagen in vier Klassen: Pro **14**, Gold Cup **8**, Silver Cup **11**, Bronze Cup **10**.
+
+| Nr. | Fahrzeug | Klasse | Team | Fahrer |
+|---|---|---|---|---|
+| 2 | Porsche 911 GT3 R (992.2) | Pro | Boutsen VDS | Dorian Boccolacci, Morris Schuring |
+| 10 | Porsche 911 GT3 R (992.2) | Gold Cup | Boutsen VDS | Robin Knutsson, Gilles Magnus |
+| 3 | Mercedes-AMG GT3 Evo | Pro | Mercedes-AMG Team Verstappen Racing | Daniel Juncadella, Chris Lulham |
+| 222 | Mercedes-AMG GT3 Evo | Bronze Cup | 2 Seas Motorsport | Charles Dawson, Kiern Jewiss |
+| 5 | McLaren 720S GT3 Evo | Silver Cup | Optimum Motorsport | Guilherme Oliveira, Mikey Porter |
+| 6 | Mercedes-AMG GT3 Evo | Silver Cup | GetSpeed Team Bartone Bros | Anthony Bartone, Aurélien Panis |
+| 12 | Mercedes-AMG GT3 Evo | Bronze Cup | GetSpeed Team Dubai | Gabriel Rindone, Fabian Schiller |
+| 7 | Aston Martin Vantage AMR GT3 Evo | Pro | Comtoyou Racing | Kobe Pauwels, Nicki Thiim |
+| 11 | Aston Martin Vantage AMR GT3 Evo | Bronze Cup | Comtoyou Racing | Felice Jelmini, Marcelo Tomasoni |
+| 21 | Aston Martin Vantage AMR GT3 Evo | Silver Cup | Comtoyou Racing | Arthur Dorison, Oliver Söderström |
+| 9 | Porsche 911 GT3 R (992.2) | Silver Cup | Pure Rxcing | Alex Malykhin, Mikkel O. Pedersen |
+| 14 | Ferrari 296 GT3 Evo | Pro | Emil Frey Racing | Matteo Cairoli, Konsta Lappalainen |
+| 69 | Ferrari 296 GT3 Evo | Pro | Emil Frey Racing | Ben Green, Thierry Vermeulen |
+| 27 | Ferrari 296 GT3 Evo | Bronze Cup | Kessel Racing | David Fumanelli, Marco Pulcini |
+| 74 | Ferrari 296 GT3 Evo | Bronze Cup | Kessel Racing | Dennis Marschall, Dustin Blattner |
+| 30 | BMW M4 GT3 Evo | Silver Cup | Team WRT | Matisse Lismont, Ignacio Montenegro |
+| 31 | BMW M4 GT3 Evo | Pro | Team WRT | Amaury Cordeel, Jordan Pepper |
+| 32 | BMW M4 GT3 Evo | Pro | Team WRT | Kelvin van der Linde, Charles Weerts |
+| 46 | BMW M4 GT3 Evo | Pro | Team WRT | Max Hesse, Valentino Rossi |
+| 34 | Aston Martin Vantage AMR GT3 Evo | Silver Cup | Walkenhorst Motorsport | Jamie Day, Mateo Villagómez |
+| 35 | Aston Martin Vantage AMR GT3 Evo | Silver Cup | Walkenhorst Motorsport | Maxime Robin, Gaspard Simon |
+| 48 | Mercedes-AMG GT3 Evo | Pro | Winward Racing | Lucas Auer, Maro Engel |
+| 87 | Mercedes-AMG GT3 Evo | Bronze Cup | Winward Racing | Marvin Dienst, Rinat Salikhov |
+| 50 | Ferrari 296 GT3 Evo | Pro | AF Corse | Arthur Leclerc, Thomas Neubauer |
+| 51 | Ferrari 296 GT3 Evo | Gold Cup | AF Corse | Tommaso Mosca, Matías Zagazeta |
+| 52 | Ferrari 296 GT3 Evo | Silver Cup | AF Corse | Jef Machiels, Gilles Stadsbader |
+| 71 | Ferrari 296 GT3 Evo | Silver Cup | AF Corse | Carl Bennett, Felix Hirsiger |
+| 54 | Porsche 911 GT3 R (992.2) | Silver Cup | Dinamic GT | Tanart Sathienthirakul, Mark Kastelic |
+| 55 | Porsche 911 GT3 R (992.2) | Bronze Cup | Dinamic GT | Loris Cabirou, Dmitry Gvazava |
+| 58 | McLaren 720S GT3 Evo | Gold Cup | Garage 59 | Tom Fleming, Louis Prette |
+| 59 | McLaren 720S GT3 Evo | Pro | Garage 59 | Dean MacDonald, Marvin Kirchhöfer |
+| 66 | Audi R8 LMS GT3 Evo II | Silver Cup | Tresor Attempto Racing | Andrea Frassineti, Ariel Levi |
+| 88 | Audi R8 LMS GT3 Evo II | Bronze Cup | Tresor Attempto Racing | Sebastian Øgaard, Carrie Schreiner |
+| 99 | Audi R8 LMS GT3 Evo II | Gold Cup | Tresor Attempto Racing | Alex Aka, Dylan Pereira |
+| 77 | BMW M4 GT3 Evo | Gold Cup | KPX Motorsport | David Pittard, Jop Rappange |
+| 80 | Porsche 911 GT3 R (992.2) | Pro | Lionspeed GP | Bastian Buus, Ricardo Feller |
+| 84 | Audi R8 LMS GT3 Evo II | Pro | Eastalent Racing | Christopher Haase, Simon Reicher |
+| 93 | Porsche 911 GT3 R (992.2) | Bronze Cup | Ziggo Sport – Tempesta Racing | Eddie Cheever III, Peter Dempsey |
+| 96 | Lamborghini Temerario GT3 | Pro | Rutronik Racing | Luca Engstler, Patric Niederhauser |
+| 111 | McLaren 720S GT3 Evo | Gold Cup | CSA Racing | James Kell, Arthur Rougier |
+| 555 | McLaren 720S GT3 Evo | Gold Cup | CSA Racing | Romain Andriolo, Simon Gachet |
+| 163 | Lamborghini Temerario GT3 | Gold Cup | VSR | Mattia Michelotto, Loris Spinelli |
+| 991 | BMW M4 GT3 Evo | Bronze Cup | Paradine Competition | Augusto Farfus, Darren Leung |
