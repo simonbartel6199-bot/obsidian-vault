@@ -62,6 +62,7 @@ der Platz vor der Kirche
   - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]
   - [[Themenband_Weihnachten_und_Advent#8 · Lichter, Bäume und Schmuck]]
 - [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#2 · Neustadt]]
   - [[Themenband_Wirtschaft_und_Handel#5 · Unterstadt]]
   - [[Themenband_Wirtschaft_und_Handel#6 · Klosterbrunn]]
 - [[Viertelband_Nordwest]]

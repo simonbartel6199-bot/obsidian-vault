@@ -843,7 +843,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 - **1626–1630 · Das Eckhaus:** Ein Tuchhändler baut das letzte der Bürgerhäuser am Platz, an der Ecke zur Diviciacosstraße, mit Laden und Tuchlager im Erdgeschoss; der Maueranker am Giebel trägt die Zahl 1628.
 - **1852 · Die Sparkasse:** Die Stadt gründet die Sparkasse; die Kasse öffnet an zwei Tagen in der Woche in einer Stube im Rathaus.
 - **1907 · Der Umzug:** Die Sparkasse kauft das Eckhaus, baut im Erdgeschoss die Schalterhalle und im Gewölbekeller die Stahlkammer ein; über das Portal kommt ein Bienenkorb aus Sandstein.
-- **Heute:** Hauptstelle der Sparkasse Firglen mit Schalterhalle, Beratung, Vorstand und dem Saal des Verwaltungsrats; Betrieb im Themenband Wirtschaft und Handel.
+- **Heute:** Hauptstelle der Sparkasse Firglen mit Schalterhalle, Beratung, Vorstand, Verwaltung und dem Saal des Verwaltungsrats; Betrieb im Themenband Wirtschaft und Handel.
 
 **Lage und Grundriss.** Ein Eckhaus von **11,2 × 15,3 m**: die Schmalseite von **11,2 m** mit dem Giebel zum Platz, die Langseite von **15,3 m** zur Diviciacosstraße, die hier in den Platz mündet. Es schließt den Bogen der Bürgerhäuser (ST-02) nach Südosten ab; gegenüber liegt die Kathedrale.
 
@@ -851,12 +851,12 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 | Geschoss | Höhe | Nutzung |
 |---|---|---|
-| Gewölbekeller | **ca. 3 m** | Stahlkammer von 1907 mit Schließfächern, Archiv |
+| Gewölbekeller | **ca. 3 m** | Stahlkammer von 1907 mit Schließfächern, Archiv und Technik |
 | Erdgeschoss | **4,3 m** | Vorraum mit Automaten, Schalterhalle |
 | 1. Obergeschoss | **3,4 m** | Beratungszimmer, Saal des Verwaltungsrats |
 | 2. Obergeschoss | **3,4 m** | Vorstand und Verwaltung |
-| 3. Obergeschoss | **3,4 m** | Büros |
-| Giebelgeschosse | — | Archiv und Technik |
+| 3. Obergeschoss | **3,4 m** | Büros der Verwaltung |
+| Giebelgeschosse | — | Büros der Verwaltung |
 
 **Wand und Zier.** Wie die neoflämischen Häuser am Platz (ST-02): roter Backstein, in jedem zweiten bis dritten Schichtpaket ein Band aus hellem Haustein, Fenster- und Türgewände aus Haustein. Die Fenster sitzen unter Entlastungsbögen mit Muschellünetten, die Kreuzstöcke weiß gefasst. Am Giebel schmiedeeiserne Maueranker in Ziffernform mit der Jahreszahl 1628. Im Giebel Voluten in den Stufen, eine Figurennische mit einem Merkur aus Sandstein, dem Zeichen des Tuchhändlers, und im obersten Feld ein Ochsenauge. Das Dach ist mit roten Tonziegeln in Hohlpfannen gedeckt.
 

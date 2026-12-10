@@ -22,7 +22,7 @@ Baujahre 1626–1630, Schalterhalle 1907 · neoflämische Renaissance, roter Bac
 - 1626–1630 · Das Eckhaus: Ein Tuchhändler baut das letzte der Bürgerhäuser am Platz, an der Ecke zur Diviciacosstraße, mit Laden und Tuchlager im Erdgeschoss; der Maueranker am Giebel trägt die Zahl 1628.
 - 1852 · Die Sparkasse: Die Stadt gründet die Sparkasse; die Kasse öffnet an zwei Tagen in der Woche in einer Stube im Rathaus.
 - 1907 · Der Umzug: Die Sparkasse kauft das Eckhaus, baut im Erdgeschoss die Schalterhalle und im Gewölbekeller die Stahlkammer ein; über das Portal kommt ein Bienenkorb aus Sandstein.
-- Heute: Hauptstelle der Sparkasse Firglen mit Schalterhalle, Beratung, Vorstand und dem Saal des Verwaltungsrats; Betrieb im Themenband Wirtschaft und Handel.
+- Heute: Hauptstelle der Sparkasse Firglen mit Schalterhalle, Beratung, Vorstand, Verwaltung und dem Saal des Verwaltungsrats; Betrieb im Themenband Wirtschaft und Handel.
 - Lage und Grundriss: Ein Eckhaus von 11,2 × 15,3 m: die Schmalseite von 11,2 m mit dem Giebel zum Platz, die Langseite von 15,3 m zur Diviciacosstraße, die hier in den Platz mündet.
 - Aufbau und Höhen: Erdgeschoss 4,3 m mit einem Sockel aus Kalkstein von 0,5 m, drei Obergeschosse je 3,4 m; Traufhöhe ca. 14,5 m.
 - Wand und Zier: Wie die neoflämischen Häuser am Platz (ST-02): roter Backstein, in jedem zweiten bis dritten Schichtpaket ein Band aus hellem Haustein, Fenster- und Türgewände aus Haustein.

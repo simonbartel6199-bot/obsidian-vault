@@ -66,9 +66,9 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 | **Träger und Geschäftsgebiet** | die Stadt; das Tal Firglen mit Glenhaven, Neelville und Candlewick |
 | **Verwaltungsrat** | **neun** Mitglieder: Vorsitz Bürgermeisterin Davina Ó Néill, fünf vom Stadtrat gewählte Mitglieder, drei Beschäftigte der Sparkasse |
 | **Vorstand** | Maryse Aziz (59), Vorsitzende; Kyla Rhys (42), Privatkunden und Automaten |
-| **Stellen** | Hauptstelle am Hauptplatz mit Schalterhalle, Beratung und Automaten im Vorraum rund um die Uhr; Filialen in Glenhaven und Neelville; in Candlewick ein Automat im General Store und an einem festen Tag in der Woche Beratung durch die Hauptstelle |
-| **Automaten** | in Läden und an der Straße *(offen: Standorte)* |
-| **Beschäftigte** | rund **90**: rund 35 in der Hauptstelle, je rund vier in Glenhaven und Neelville, die übrigen in der Verwaltung *(offen: Ort)* |
+| **Stellen** | Hauptstelle am Hauptplatz mit Schalterhalle, Beratung, Verwaltung und Automaten im Vorraum rund um die Uhr; Filialen am Dorfplatz in Glenhaven und am Anger in Neelville; in Candlewick ein Automat im General Store und mittwochs vormittags Beratung durch die Hauptstelle |
+| **Automaten** | zusätzlich zu den Stellen in der Bahnhofshalle, im Wiekmarkt, im Dorfladen am Dónalsplatz, an der Straße am Eannaplatz, in der Eingangshalle des Krankenhauses, im Umlauf der Arena und am Firwaterstadion |
+| **Beschäftigte** | rund **90**: rund 80 in der Hauptstelle mit Beratung, Vorstand und Verwaltung, je rund vier in Glenhaven und Neelville |
 | **Bilanzsumme** | rund **600 Mio. €** |
 | **Beteiligung** | 1 % an der Arena GmbH mit einem Sitz im Aufsichtsrat, den Aziz und Rhys im halbjährlichen Wechsel wahrnehmen; den Vorsitz dort führt die Sparkasse nie |
 

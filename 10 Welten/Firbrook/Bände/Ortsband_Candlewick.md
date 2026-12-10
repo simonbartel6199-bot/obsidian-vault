@@ -141,7 +141,7 @@ Ruth MacEachern, Lehrerin an der kleinen Schule des Orts, räumt mit ein paar al
 | Rathaus der Ortsgemeinde im Obergeschoss des General Store, Sprechstunde der Stadt einmal im Monat | Main Street, Platz | Ortsbürgermeister Gethin Rowlands (58), fraktionslos; Rat mit 6 gewählten Mitgliedern |
 | evangelische Kirche | Terrassenstraße (GF BS-03) | Pastorin Rhian Prosser (44) |
 | General Store mit Post und Café | Main Street, Platz (GF BS-01) | Tegan Hynes (39) |
-| Geldautomat der Sparkasse Firglen im General Store; Beratung durch die Hauptstelle an einem festen Tag in der Woche *(offen: Tag)* *(Entwurf)* | Main Street, Platz (GF BS-01) | Sparkasse Firglen |
+| Geldautomat der Sparkasse Firglen im General Store; Beratung durch die Hauptstelle mittwochs vormittags *(Entwurf)* | Main Street, Platz (GF BS-01) | Sparkasse Firglen |
 | Hotel mit Saloon-Bar und Zimmern | Main Street, Platz am Seeufer (GF BS-04) | Megan Sutherland (51) |
 | Schaubergwerk mit Museum; Führung 8 €, mit Gästekarte 7 €, Kinder 4 €; rund 30.000 Besucher im Jahr | Bergwerk (GF BS-02) | Grubenverein, Vorsitzende Ruth MacEachern |
 | Dorfschule mit einer Klasse für alle Grundschuljahre | Backsteinhaus am Platz neben dem General Store (GF BS-01) | Lehrerin Eilidh Gunn (36) |

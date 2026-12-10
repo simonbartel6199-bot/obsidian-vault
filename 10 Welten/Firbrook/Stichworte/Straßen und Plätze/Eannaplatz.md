@@ -67,6 +67,7 @@ der Platz vor der Feldkirche
   - [[Themenband_Weihnachten_und_Advent#8 · Lichter, Bäume und Schmuck]]
   - [[Themenband_Weihnachten_und_Advent#11 · Essen und Trinken]]
 - [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#2 · Neustadt]]
   - [[Themenband_Wirtschaft_und_Handel#7 · Kirchacker]]
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#Nach Kirchacker: über die Senovirastraße]]
