@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01369
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01369"]
@@ -25,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Krankenschwester, kam vom Krankenhaus zur Sozialstation, weil sie die Leute zu Hause sehen wollte; fährt selbst noch die Frühtour durch die Unterstadt und kennt jede Haustür, die klemmt
 
 ## Verbunden mit
-- 
+- [[Unterstadt]] · [[Bistum Allt a' Ghiuthais]] · [[Neustadt]] · [[Untertorstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Ambulante Pflege]]

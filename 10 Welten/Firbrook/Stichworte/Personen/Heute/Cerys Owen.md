@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00293
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00293"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Backt die Kuchen selbst und stellt im Sommer Tische auf die Kalksteinplatten am Wasser; sonntags ist kein Platz frei, und die Enten wissen das auch
 
 ## Verbunden mit
-- [[Neustadt]] · [[Doris Sherwood]] · [[Gilbert Bouchard]] · [[Kate Holden]] · [[Nora Hesse]] · [[Till Sutcliffe]]
+- [[Neustadt]] · [[Doris Sherwood]] · [[Gilbert Bouchard]] · [[Kate Holden]] · [[Nora Hesse]] · [[Till Sutcliffe]] · [[Speicherufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]

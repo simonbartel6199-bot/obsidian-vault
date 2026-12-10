@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00757
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00757"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will Tierärztin werden, seit Aoife Sheehan ihr ein Lamm hat halten lassen
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Agatha-MacCorquodale-Schulen]]
+- [[Unterstadt]] · [[Agatha-MacCorquodale-Schulen]] · [[Clodagh Brunel]] · [[Fischerwiek]] · [[Aoife Sheehan]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]

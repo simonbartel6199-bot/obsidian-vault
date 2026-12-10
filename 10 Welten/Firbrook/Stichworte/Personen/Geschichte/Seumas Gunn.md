@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00979
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00979"]
@@ -19,7 +20,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - 1951 · Der Lawinenwinter: Spieler graben mit der Bergwacht; der Torwart Seumas Gunn (1926–2004), Rangierer bei der Bahn, zieht zwei Kinder aus dem Schnee.
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]]
+- [[Firbrook Athletic 1900]] · [[Bergwacht]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Weitere Stationen]]

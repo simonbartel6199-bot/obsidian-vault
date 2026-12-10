@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-47", "Lawinengalerien an den Passstraßen West und Ost"]
 liegt_in: "[[Gebirge]]"
@@ -29,7 +30,7 @@ Baujahre 1790–1820, verlängert und verstärkt nach 1951 · gewölbte Schutzga
 - Zierrat: schmiedeeiserne Laternen an den Pfeilern innen alle 12 m, Prellsteine aus Granit an den Banketten.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Malcolm]]
+- [[Gebirge]] · [[Malcolm]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01432
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01432"]
@@ -25,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will den Wagen eines Tages an seine Tochter weitergeben, wenn sie den Führerschein hat
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]

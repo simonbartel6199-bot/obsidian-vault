@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-25", "Brücke des Aubry-Rings über den Mühlkanal"]
 liegt_in: "[[Gartenfeld]]"
@@ -28,7 +29,7 @@ Baujahre 1908 · Bogenbrücke aus Backstein und Haustein wie die Brücken der Gr
 - Belag: Fahrbahn mit Kopfsteinpflaster, Gehwege mit Kalksteinplatten; an den Widerlagern je eine Treppe zum Wasser.
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Archibald Pantulf]] · [[Edmond Aubry]]
+- [[Gartenfeld]] · [[Archibald Pantulf]] · [[Edmond Aubry]] · [[Aubry-Ring]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

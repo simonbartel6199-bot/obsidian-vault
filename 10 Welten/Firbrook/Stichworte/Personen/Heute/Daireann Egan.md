@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01090
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01090"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat das Bild von Eilidh MacFie in ihr Arbeitszimmer gehängt, gegenüber dem Fenster zum Hof
 
 ## Verbunden mit
-- 
+- [[Isla-Hochschule]] · [[Eilidh MacFie]]
 
 ## Fundstellen
 - [[Themenband_Bildung#5 · Isla-Hochschule]]

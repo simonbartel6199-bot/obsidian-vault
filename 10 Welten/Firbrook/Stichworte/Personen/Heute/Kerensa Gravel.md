@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01133
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01133"]
@@ -20,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - geht jeden ersten Montag im Monat mit den Rangern hinaus, statt im Büro zu sitzen; kennt die Zahl der Gämsen im Park auf das Tier genau
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook]]
+- [[Stadtverwaltung Firbrook]] · [[Nationalpark]]
 
 ## Fundstellen
 - [[Organisationsband_Stadtverwaltung#Führung]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00347
 welt: "[[Firbrook]]"
 aliases: ["Claire Bradshaw", "FB-P-00347"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Apotheke Diviciacosstraße 26
 
 ## Verbunden mit
-- [[Neustadt]] · [[Lauren Sandford]]
+- [[Neustadt]] · [[Lauren Sandford]] · [[Diviciacosstraße]] · [[Pilgerstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]

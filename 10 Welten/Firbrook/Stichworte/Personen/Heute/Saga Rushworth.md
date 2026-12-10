@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00826
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00826"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hat in fünf Jahren rund dreihundert Kinder des Tals auf die Welt geholt und schreibt jedem einen Zettel mit Datum, Uhrzeit und Wetter; wohnt über der Apotheke am Park und hört nachts das Telefon schon im Schlaf
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Bethany Crowther]]
+- [[Klosterbrunn]] · [[Bethany Crowther]] · [[Mönchsufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

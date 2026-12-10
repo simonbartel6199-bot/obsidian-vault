@@ -23,7 +23,7 @@
 - **Saison:** Die Felder gelten für den Sommer 2027.
 - **Clubserien:** Teams des Clubs, aus dem Tal und aus den Ligastädten, dazu Privatfahrer mit einem Wagen; die Teams mit Teamchef und Fahrern stehen im Vereinsbuch Motorsport.
 - **Große Serien:** das Feld, das zum Lauf am Ring kommt.
-- **Boxen:** **40** Boxen im Boxengebäude A, Box 11 für Safety Cars und Medical Car; bei großen Feldern teilen sich zwei Wagen eines Teams eine Box.
+- **Boxen:** **40** Boxen im Boxengebäude A, Box 11 für Safety Cars und Medical Car; bei großen Feldern teilen sich zwei Wagen eines Teams eine Box. Bei großen Feldern wird auch Box 11 an ein Team vergeben; Safety Car und Medical Car stehen dann während der Sessions an der Boxenausfahrt, sonst im Parc fermé. *(Entwurf)*
 
 | Serie | Wagen |
 |---|---|

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01371
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01371"]
@@ -25,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - gelernter Krankenpfleger, hat den Dienst vor fünfzehn Jahren mit zwei Autos gegründet; macht die Dienstpläne nachts am Küchentisch und nimmt Touren nach Candlewick am liebsten selbst
 
 ## Verbunden mit
-- [[Kirchacker]]
+- [[Kirchacker]] · [[Aubry-Ring]] · [[Candlewick]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Ambulante Pflege]]
