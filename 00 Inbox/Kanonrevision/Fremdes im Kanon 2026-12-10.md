@@ -7,6 +7,10 @@ tags: [bericht, kanonrevision]
 
 *Suche nach Chat-Resten, Berichtigungen, Setzungen, Entstehungszahlen, Datei- und Arbeitshinweisen in allen 60 Bände Zeile für Zeile (Weltjahr 2026). 146 Befunde, 0 durch das Ausnahmenregister gedeckt. Nichts ist geändert. Inhaltliche Lesung und Korrekturen: siehe Skill.*
 
+**README-Stand beim Abgleich:**
+- Backup/README.md · a0322334 2026-12-03 · 7 Zeilen
+- 10 Welten/Firbrook/Werkzeuge/README.md · 6173b8d4 2026-12-05 · 24 Zeilen
+
 ## Übersicht
 
 | Art | Kennung | Prüfung | Befunde |
@@ -43,17 +47,17 @@ tags: [bericht, kanonrevision]
 > - [[Buch_der_Menschen_Firbrook]] Z. 437 „69 neu“ · „**Verteilung Gartenfeld.** Je zehn Benannte in vier Teilgebieten und dreizehn im Wohngebiet am Rand, dazu Celia Woodward“
 > - [[Buch_der_Menschen_Firbrook]] Z. 597 „Benannte in den fünf Teilgebieten: 50, davon 11 Inhaber aus “ · „**Verteilung Fischerwiek.** Je zehn Benannte in den fünf Teilgebieten: 50, davon 11 Inhaber aus Kapitel 9 und 39 neu; 25“
 > - [[Buch_der_Menschen_Firbrook]] Z. 916 „40 neu“ · „**Verteilung Klosterbrunn.** Je zehn Benannte in den fünf Teilgebieten, im Kurviertel mit der Eigentümerin des Kurhotels“
-> - [[Buch_der_Menschen_Firbrook]] Z. 1112 „64 Benannte“ · „**Verteilung Unterstadt.** 64 Benannte: je zehn in vier Teilgebieten, neunzehn an den Gehöften und fünf in der Arena, da“
+> - [[Buch_der_Menschen_Firbrook]] Z. 1112 „64 Benannte“ · „**Verteilung Unterstadt.** 64 Benannte: je zehn in vier Teilgebieten, neunzehn an den Gehöften und fünf in der Arena, da“ · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 12 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 16
 > - [[Buch_der_Menschen_Firbrook]] Z. 1280 „49 neu“ · „**Verteilung Kirchacker.** Je zehn Benannte in vier Teilgebieten, an den Holzhäusern und Höfen achtzehn, am Stadion mit “
 > - [[Namensregister_neutral]] Z. 535 „28 neu“ · „**Vergeben insgesamt:** 860 lebende Personen (Burg: Gehilfin des Burggärtners und Pferdepfleger 2; Freiwillige Feuerwehr“
-> - [[Viertelband_Altstadt]] Z. 562 „61 Benannte“ · „**61 Benannte** in den fünf Teilgebieten und auf dem Wochenmarkt; 30 Frauen und 31 Männer, von 16 bis 85 Jahren (Viertel“
-> - [[Viertelband_Nord]] Z. 611 „64 Benannte“ · „**Verteilung.** 64 Benannte, je zehn in vier Teilgebieten, neunzehn an den Gehöften und fünf in der Arena, davon 10 Inha“
-> - [[Viertelband_Nordwest]] Z. 597 „51 Benannte“ · „**Verteilung.** 51 Benannte, je zehn in den fünf Teilgebieten, davon 10 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Pe“
-> - [[Viertelband_West]] Z. 516 „50 Benannte“ · „**Verteilung.** 50 Benannte, je zehn in den fünf Teilgebieten, davon 11 Inhaber aus Kapitel 9; 25 Frauen und 25 Männer, “
+> - [[Viertelband_Altstadt]] Z. 562 „61 Benannte“ · „**61 Benannte** in den fünf Teilgebieten und auf dem Wochenmarkt; 30 Frauen und 31 Männer, von 16 bis 85 Jahren (Viertel“ · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 12 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 16
+> - [[Viertelband_Nord]] Z. 611 „64 Benannte“ · „**Verteilung.** 64 Benannte, je zehn in vier Teilgebieten, neunzehn an den Gehöften und fünf in der Arena, davon 10 Inha“ · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 12 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 16
+> - [[Viertelband_Nordwest]] Z. 597 „51 Benannte“ · „**Verteilung.** 51 Benannte, je zehn in den fünf Teilgebieten, davon 10 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Pe“ · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 12 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 16
+> - [[Viertelband_West]] Z. 516 „50 Benannte“ · „**Verteilung.** 50 Benannte, je zehn in den fünf Teilgebieten, davon 11 Inhaber aus Kapitel 9; 25 Frauen und 25 Männer, “ · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 12 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 16
 
 > [!note]- C5 · Werkzeug- oder Dateiverweis im Fließtext (123)
 > - [[Bauwerksbuch_Burg]] Z. 14 „`Burg_Lageplan.svg`“ · „| Lageplan | `Burg_Lageplan.svg`, **eine** Ebene, Maßstab **1 : 200**, 1 m = 10 px |“
-> - [[Bauwerksbuch_Burg]] Z. 15 „`Plaene/Stadtplan_Skript.py`“ · „| Grundriss im Stadtplan | `Plaene/Stadtplan_Skript.py`, Abschnitt ST-34, 1 Einheit = 1 m |“
+> - [[Bauwerksbuch_Burg]] Z. 15 „`Plaene/Stadtplan_Skript.py`“ · „| Grundriss im Stadtplan | `Plaene/Stadtplan_Skript.py`, Abschnitt ST-34, 1 Einheit = 1 m |“ · README Backup/README.md Z. 11
 > - [[Bauwerksbuch_Burg]] Z. 18 „`Burg_Detail_<Nr>_<Bereich>.svg`“ · „**Detailpläne.** Je Gebäude **ein** Plan mit allen Geschossen. Die Pläne heißen `Burg_Detail_<Nr>_<Bereich>.svg`.“
 > - [[Bauwerksbuch_Burg]] Z. 22 „`Burg_Detail_01_Torhaus.svg`“ · „| D01 | Torhaus mit Halsgraben und Zugbrücke | **4** | `Burg_Detail_01_Torhaus.svg` |“
 > - [[Bauwerksbuch_Burg]] Z. 23 „`Burg_Detail_02_Zwingertor.svg`“ · „| D02 | Zwingertor mit Tunnel | **3** | `Burg_Detail_02_Zwingertor.svg` |“
@@ -99,46 +103,46 @@ tags: [bericht, kanonrevision]
 > - [[Bauwerksbuch_Burg]] Z. 1960 „`Burg_Detail_18_Burgvogtei.svg`“ · „*Plan: `Burg_Detail_18_Burgvogtei.svg`, **1 : 50**: Erdgeschoss, Obergeschoss, Dachgeschoss, Dach. Die Burgvogtei steht “
 > - [[Bauwerksbuch_Burg]] Z. 2033 „`Burg_Detail_20_Gaenge.svg`“ · „*Plan: `Burg_Detail_20_Gaenge.svg`, **1 : 50**. Alle **fünf** Gänge sind im Grundriss gestreckt gezeichnet, von Fassade “
 > - [[Bauwerksbuch_Burg]] Z. 2110 „`Burg_Lageplan.svg`“ · „*Kein eigener Plan: Die Bäume stehen im Lageplan (`Burg_Lageplan.svg`), dort **62** Kronen, dazu Friedhof und Schuppen.*“
-> - [[Bauwerksbuch_Kathedrale]] Z. 12 „`Plaene/Stadtplan_Skript.py`“ · „| **Grundriss** | Abschnitt „Grundriss mit Koordinaten“ in diesem Buch, als Koordinatentabelle; im Stadtplan Umriss, Tür“
-> - [[Bauwerksbuch_Kathedrale]] Z. 19 „`Plaene/Stadtplan_Skript.py`“ · „| Lageplan (Umriss, Türme, Stützen und Kapellen, 1 Einheit = 1 m) | `Plaene/Stadtplan_Skript.py`, Abschnitt ST-07, gezei“
-> - [[Bauwerksbuch_Kathedrale]] Z. 105 „`Plaene/Stadtplan_Skript.py`“ · „**Koordinaten in Metern.** x läuft in der Achse von der Westfront (**0**) nach Osten bis zum Scheitel des Kapellenkranze“
-> - [[Bauwerksbuch_Kloster]] Z. 14 „`Plaene/Stadtplan_Skript.py`“ · „| **Grundriss** | `Plaene/Stadtplan_Skript.py`, Abschnitt Nordwest (`KLOSTER_TEILE`), eine Ebene, Maßstab 1 : 1 (1 Einhe“
-> - [[Bauwerksbuch_Rennstrecke]] Z. 14 „`Plaene/Stadtplan_Skript.py`“ · „| Grundriss | `Plaene/Stadtplan_Skript.py`, Abschnitt ST-44; **eine** Ebene (Lageplan); Maßstab 1 : 1, 1 Einheit = 1 m |“
-> - [[Bauwerksbuch_Rennstrecke]] Z. 21 „`Rennstrecke_Detail_01_Start_Ziel.svg`“ · „| D1 | Start und Ziel mit Boxenanlage, Rennleitung und Zielturm | `Rennstrecke_Detail_01_Start_Ziel.svg` |“
-> - [[Bauwerksbuch_Rennstrecke]] Z. 22 „`Rennstrecke_Detail_02_Eingang_Clubhaus.svg`“ · „| D2 | Eingangsbereich mit Tor und Clubhaus | `Rennstrecke_Detail_02_Eingang_Clubhaus.svg` |“
-> - [[Bauwerksbuch_Rennstrecke]] Z. 23 „`Rennstrecke_Detail_03_Tribuenen.svg`“ · „| D3 | Tribünen und Zuschauerhang | `Rennstrecke_Detail_03_Tribuenen.svg` |“
-> - [[Bauwerksbuch_Rennstrecke]] Z. 24 „`Rennstrecke_Detail_04_Fahrerlager.svg`“ · „| D4 | Fahrerlager | `Rennstrecke_Detail_04_Fahrerlager.svg` |“
-> - [[Bauwerksbuch_Rennstrecke]] Z. 25 „`Rennstrecke_Detail_05_Hotel.svg`“ · „| D5 | Hotel | `Rennstrecke_Detail_05_Hotel.svg` |“
-> - [[Bauwerksbuch_Rennstrecke]] Z. 26 „`Rennstrecke_Detail_06_Strecke.svg`“ · „| D6 | Strecke mit Posten, Brücken und Tunneln | `Rennstrecke_Detail_06_Strecke.svg` |“
-> - [[Bauwerksbuch_Rennstrecke]] Z. 107 „`Plaene/Stadtplan_Skript.py`“ · „**Verweis.** Lageplan in `Plaene/Stadtplan_Skript.py`, Abschnitt ST-44; Detailpläne im Kopf.“
-> - [[Bauwerksbuch_Rennstrecke]] Z. 139 „`Rennstrecke_Detail_06_Strecke.svg`“ · „*Plan: `Rennstrecke_Detail_06_Strecke.svg`: Rundenplan **1 : 5000** aus der Karte (Norden oben) mit Kurven, Posten, Brüc“
-> - [[Bauwerksbuch_Rennstrecke]] Z. 232 „`Rennstrecke_Detail_01_Start_Ziel.svg`“ · „*Plan: `Rennstrecke_Detail_01_Start_Ziel.svg`: Übersicht **1 : 500** aus der Karte, Querschnitt Boxen–Strecke–Haupttribü“
-> - [[Bauwerksbuch_Rennstrecke]] Z. 420 „`Rennstrecke_Detail_03_Tribuenen.svg`“ · „*Plan: `Rennstrecke_Detail_03_Tribuenen.svg`: Haupttribüne E, Block 4 mit Halle **1 : 50** und Rangebene **1 : 100**, Ha“
-> - [[Bauwerksbuch_Rennstrecke]] Z. 526 „`Rennstrecke_Detail_02_Eingang_Clubhaus.svg`“ · „*Plan: `Rennstrecke_Detail_02_Eingang_Clubhaus.svg`: Übersicht **1 : 500** aus der Karte, Eingangstor H **1 : 50**, Club“
-> - [[Bauwerksbuch_Rennstrecke]] Z. 611 „`Rennstrecke_Detail_04_Fahrerlager.svg`“ · „*Plan: `Rennstrecke_Detail_04_Fahrerlager.svg`: Übersicht **1 : 1000** aus der Karte (Norden oben), eingerichteter Hospi“
-> - [[Bauwerksbuch_Rennstrecke]] Z. 714 „`Rennstrecke_Detail_05_Hotel.svg`“ · „*Plan: `Rennstrecke_Detail_05_Hotel.svg`: Ansicht zur Strecke **1 : 500**, Sockel Erd- und Obergeschoss **1 : 100**, Reg“
-> - [[Dienstgebaeudebuch_Feuerwache]] Z. 34 „`Plaene/Stadtplan_Skript.py`“ · „| Lageplan (Grundstück und Gebäudeteile, 1 Einheit = 1 m) | `Plaene/Stadtplan_Skript.py`, Abschnitt Ost (`FW_TEILE`), ge“
+> - [[Bauwerksbuch_Kathedrale]] Z. 12 „`Plaene/Stadtplan_Skript.py`“ · „| **Grundriss** | Abschnitt „Grundriss mit Koordinaten“ in diesem Buch, als Koordinatentabelle; im Stadtplan Umriss, Tür“ · README Backup/README.md Z. 11
+> - [[Bauwerksbuch_Kathedrale]] Z. 19 „`Plaene/Stadtplan_Skript.py`“ · „| Lageplan (Umriss, Türme, Stützen und Kapellen, 1 Einheit = 1 m) | `Plaene/Stadtplan_Skript.py`, Abschnitt ST-07, gezei“ · README Backup/README.md Z. 11
+> - [[Bauwerksbuch_Kathedrale]] Z. 105 „`Plaene/Stadtplan_Skript.py`“ · „**Koordinaten in Metern.** x läuft in der Achse von der Westfront (**0**) nach Osten bis zum Scheitel des Kapellenkranze“ · README Backup/README.md Z. 11
+> - [[Bauwerksbuch_Kloster]] Z. 14 „`Plaene/Stadtplan_Skript.py`“ · „| **Grundriss** | `Plaene/Stadtplan_Skript.py`, Abschnitt Nordwest (`KLOSTER_TEILE`), eine Ebene, Maßstab 1 : 1 (1 Einhe“ · README Backup/README.md Z. 11
+> - [[Bauwerksbuch_Rennstrecke]] Z. 14 „`Plaene/Stadtplan_Skript.py`“ · „| Grundriss | `Plaene/Stadtplan_Skript.py`, Abschnitt ST-44; **eine** Ebene (Lageplan); Maßstab 1 : 1, 1 Einheit = 1 m |“ · README Backup/README.md Z. 11
+> - [[Bauwerksbuch_Rennstrecke]] Z. 21 „`Rennstrecke_Detail_01_Start_Ziel.svg`“ · „| D1 | Start und Ziel mit Boxenanlage, Rennleitung und Zielturm | `Rennstrecke_Detail_01_Start_Ziel.svg` |“ · README Backup/README.md Z. 10 · README Backup/README.md Z. 11
+> - [[Bauwerksbuch_Rennstrecke]] Z. 22 „`Rennstrecke_Detail_02_Eingang_Clubhaus.svg`“ · „| D2 | Eingangsbereich mit Tor und Clubhaus | `Rennstrecke_Detail_02_Eingang_Clubhaus.svg` |“ · README Backup/README.md Z. 10 · README Backup/README.md Z. 11
+> - [[Bauwerksbuch_Rennstrecke]] Z. 23 „`Rennstrecke_Detail_03_Tribuenen.svg`“ · „| D3 | Tribünen und Zuschauerhang | `Rennstrecke_Detail_03_Tribuenen.svg` |“ · README Backup/README.md Z. 10 · README Backup/README.md Z. 11
+> - [[Bauwerksbuch_Rennstrecke]] Z. 24 „`Rennstrecke_Detail_04_Fahrerlager.svg`“ · „| D4 | Fahrerlager | `Rennstrecke_Detail_04_Fahrerlager.svg` |“ · README Backup/README.md Z. 10 · README Backup/README.md Z. 11
+> - [[Bauwerksbuch_Rennstrecke]] Z. 25 „`Rennstrecke_Detail_05_Hotel.svg`“ · „| D5 | Hotel | `Rennstrecke_Detail_05_Hotel.svg` |“ · README Backup/README.md Z. 10 · README Backup/README.md Z. 11
+> - [[Bauwerksbuch_Rennstrecke]] Z. 26 „`Rennstrecke_Detail_06_Strecke.svg`“ · „| D6 | Strecke mit Posten, Brücken und Tunneln | `Rennstrecke_Detail_06_Strecke.svg` |“ · README Backup/README.md Z. 10 · README Backup/README.md Z. 11
+> - [[Bauwerksbuch_Rennstrecke]] Z. 107 „`Plaene/Stadtplan_Skript.py`“ · „**Verweis.** Lageplan in `Plaene/Stadtplan_Skript.py`, Abschnitt ST-44; Detailpläne im Kopf.“ · README Backup/README.md Z. 11
+> - [[Bauwerksbuch_Rennstrecke]] Z. 139 „`Rennstrecke_Detail_06_Strecke.svg`“ · „*Plan: `Rennstrecke_Detail_06_Strecke.svg`: Rundenplan **1 : 5000** aus der Karte (Norden oben) mit Kurven, Posten, Brüc“ · README Backup/README.md Z. 10 · README Backup/README.md Z. 11
+> - [[Bauwerksbuch_Rennstrecke]] Z. 232 „`Rennstrecke_Detail_01_Start_Ziel.svg`“ · „*Plan: `Rennstrecke_Detail_01_Start_Ziel.svg`: Übersicht **1 : 500** aus der Karte, Querschnitt Boxen–Strecke–Haupttribü“ · README Backup/README.md Z. 10 · README Backup/README.md Z. 11
+> - [[Bauwerksbuch_Rennstrecke]] Z. 420 „`Rennstrecke_Detail_03_Tribuenen.svg`“ · „*Plan: `Rennstrecke_Detail_03_Tribuenen.svg`: Haupttribüne E, Block 4 mit Halle **1 : 50** und Rangebene **1 : 100**, Ha“ · README Backup/README.md Z. 10 · README Backup/README.md Z. 11
+> - [[Bauwerksbuch_Rennstrecke]] Z. 526 „`Rennstrecke_Detail_02_Eingang_Clubhaus.svg`“ · „*Plan: `Rennstrecke_Detail_02_Eingang_Clubhaus.svg`: Übersicht **1 : 500** aus der Karte, Eingangstor H **1 : 50**, Club“ · README Backup/README.md Z. 10 · README Backup/README.md Z. 11
+> - [[Bauwerksbuch_Rennstrecke]] Z. 611 „`Rennstrecke_Detail_04_Fahrerlager.svg`“ · „*Plan: `Rennstrecke_Detail_04_Fahrerlager.svg`: Übersicht **1 : 1000** aus der Karte (Norden oben), eingerichteter Hospi“ · README Backup/README.md Z. 10 · README Backup/README.md Z. 11
+> - [[Bauwerksbuch_Rennstrecke]] Z. 714 „`Rennstrecke_Detail_05_Hotel.svg`“ · „*Plan: `Rennstrecke_Detail_05_Hotel.svg`: Ansicht zur Strecke **1 : 500**, Sockel Erd- und Obergeschoss **1 : 100**, Reg“ · README Backup/README.md Z. 10 · README Backup/README.md Z. 11
+> - [[Dienstgebaeudebuch_Feuerwache]] Z. 34 „`Plaene/Stadtplan_Skript.py`“ · „| Lageplan (Grundstück und Gebäudeteile, 1 Einheit = 1 m) | `Plaene/Stadtplan_Skript.py`, Abschnitt Ost (`FW_TEILE`), ge“ · README Backup/README.md Z. 11
 > - [[Fuhrparkdokument_Feuerwehr]] Z. 110 „`Folierung_HLF20_links.svg`“ · „**Folierung.** Organisationsband, Kapitel 12; Designdateien für alle Fahrzeuge der Wehr: `Folierung_HLF20_links.svg` · `“
-> - [[Gebaeudefuehrer]] Z. 1819 „`Bände/Bauwerksbuch_Kloster.md`“ · „*Bauwerksbuch: `Bände/Bauwerksbuch_Kloster.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt Nordwest (`KLOSTE“
-> - [[Gebaeudefuehrer]] Z. 2394 „`Lageplan_Kurpark.svg`“ · „*Lageplan: `Lageplan_Kurpark.svg`, Erzeugungsskript im Anhang „Grafikquellen“*“
-> - [[Gebaeudefuehrer]] Z. 2469 „`Lageplan_Kurpark.svg`“ · „*Lageplan: `Lageplan_Kurpark.svg`, Erzeugungsskript im Anhang „Grafikquellen“*“
-> - [[Gebaeudefuehrer]] Z. 2646 „`Lageplan_Kurpark.svg`“ · „*Lageplan: `Lageplan_Kurpark.svg`, Erzeugungsskript im Anhang „Grafikquellen“*“
-> - [[Gebaeudefuehrer]] Z. 2906 „`Bauwerksbuch_Burg.md`“ · „*Bauwerksbuch: `Bauwerksbuch_Burg.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt ST-34, 1 Einheit = 1 m; La“
+> - [[Gebaeudefuehrer]] Z. 1819 „`Bände/Bauwerksbuch_Kloster.md`“ · „*Bauwerksbuch: `Bände/Bauwerksbuch_Kloster.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt Nordwest (`KLOSTE“ · README Backup/README.md Z. 10 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 11
+> - [[Gebaeudefuehrer]] Z. 2394 „`Lageplan_Kurpark.svg`“ · „*Lageplan: `Lageplan_Kurpark.svg`, Erzeugungsskript im Anhang „Grafikquellen“*“ · README Backup/README.md Z. 8 · README Backup/README.md Z. 11
+> - [[Gebaeudefuehrer]] Z. 2469 „`Lageplan_Kurpark.svg`“ · „*Lageplan: `Lageplan_Kurpark.svg`, Erzeugungsskript im Anhang „Grafikquellen“*“ · README Backup/README.md Z. 8 · README Backup/README.md Z. 11
+> - [[Gebaeudefuehrer]] Z. 2646 „`Lageplan_Kurpark.svg`“ · „*Lageplan: `Lageplan_Kurpark.svg`, Erzeugungsskript im Anhang „Grafikquellen“*“ · README Backup/README.md Z. 8 · README Backup/README.md Z. 11
+> - [[Gebaeudefuehrer]] Z. 2906 „`Bauwerksbuch_Burg.md`“ · „*Bauwerksbuch: `Bauwerksbuch_Burg.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt ST-34, 1 Einheit = 1 m; La“ · README Backup/README.md Z. 10 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 11
 > - [[Gebaeudefuehrer]] Z. 3532 „`Bände/Dienstgebaeudebuch_Feuerwache.md`“ · „*Dienstgebäudebuch: `Bände/Dienstgebaeudebuch_Feuerwache.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt Ost“
-> - [[Gebaeudefuehrer]] Z. 3770 „`Bauwerksbuch_Rennstrecke.md`“ · „*Bauwerksbuch: `Bauwerksbuch_Rennstrecke.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt ST-44, 1 Einheit = “
-> - [[Gebaeudefuehrer]] Z. 3777 „`Bauwerksbuch_Rennstrecke.md`“ · „- Der Bau in Etappen steht im Bauwerksbuch (`Bauwerksbuch_Rennstrecke.md`).“
-> - [[Geschichtsbuch]] Z. 805 „`Plaene/Stadtplan_Skript.py`“ · „Alle Orte, die in der Geschichte einen Namen bekommen, mit ihrer Lage. Die Koordinaten gelten auf der Gesamtkarte (`Plae“
+> - [[Gebaeudefuehrer]] Z. 3770 „`Bauwerksbuch_Rennstrecke.md`“ · „*Bauwerksbuch: `Bauwerksbuch_Rennstrecke.md` · Grundriss: in `Plaene/Stadtplan_Skript.py`, Abschnitt ST-44, 1 Einheit = “ · README Backup/README.md Z. 10 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 11
+> - [[Gebaeudefuehrer]] Z. 3777 „`Bauwerksbuch_Rennstrecke.md`“ · „- Der Bau in Etappen steht im Bauwerksbuch (`Bauwerksbuch_Rennstrecke.md`).“ · README Backup/README.md Z. 10 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 11
+> - [[Geschichtsbuch]] Z. 805 „`Plaene/Stadtplan_Skript.py`“ · „Alle Orte, die in der Geschichte einen Namen bekommen, mit ihrer Lage. Die Koordinaten gelten auf der Gesamtkarte (`Plae“ · README Backup/README.md Z. 11 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 12
 > - [[Natur-und-Klimaband]] Z. 95 „`Lawinenkarte.svg`“ · „**Lawinen.** Ein Nebenthema. Lawinen gehen an den steilen Hängen des Kessels ab, vor allem von Februar bis April und nac“
-> - [[Natur-und-Klimaband]] Z. 259 „`Plaene/Stadtplan_Skript.py`“ · „**Der Untergrund bestimmt den Boden, und der Boden die Nutzung.** Die Flächen stammen aus der Gesteinsebene des Stadtpla“
-> - [[Natur-und-Klimaband]] Z. 287 „`Plaene/Stadtplan_Skript.py`“ · „**Es gilt das Bundesnaturschutzgesetz, und geschützt ist so viel wie möglich.** Fast das ganze Kartenblatt steht unter S“
-> - [[Natur-und-Klimaband]] Z. 348 „`Plaene/Stadtplan_Skript.py`“ · „**Hütten im Gebirge**. Sie reichen von der Almhütte, in der im Sommer gekäst wird, bis zur Biwakschachtel unter den Gipf“
-> - [[Natur-und-Klimaband]] Z. 383 „`Plaene/Stadtplan_Skript.py`“ · „- **Karte und Stand.** Gemessen wird am Stadtplan, wie ihn `Plaene/Stadtplan_Skript.py` erzeugt, mit Lawinenschutz und L“
-> - [[Natur-und-Klimaband]] Z. 399 „im Skript“ · „- **Zonen.** Die Zonen sind Masken im Skript: Tal = Talboden des Kessels mit dem See, ohne Vorland (`_tal`); Vorland = V“
-> - [[Natur-und-Klimaband]] Z. 401 „`Plaene/Stadtplan_Skript.py`“ · „- **Skript.** Alle Zahlen erzeugt ein Messblock am Ende von `Plaene/Stadtplan_Skript.py`; er gibt sie unter `ZAHLEN` aus“
-> - [[Natur-und-Klimaband]] Z. 437 „`Bände/Ortsnamenregister.md`“ · „**Gipfel.** Gemessen ist der höchste Rasterpunkt im Umkreis von 700 m um jeden der zehn Gipfel der Silverpeaks; Namen na“
+> - [[Natur-und-Klimaband]] Z. 259 „`Plaene/Stadtplan_Skript.py`“ · „**Der Untergrund bestimmt den Boden, und der Boden die Nutzung.** Die Flächen stammen aus der Gesteinsebene des Stadtpla“ · README Backup/README.md Z. 11
+> - [[Natur-und-Klimaband]] Z. 287 „`Plaene/Stadtplan_Skript.py`“ · „**Es gilt das Bundesnaturschutzgesetz, und geschützt ist so viel wie möglich.** Fast das ganze Kartenblatt steht unter S“ · README Backup/README.md Z. 11
+> - [[Natur-und-Klimaband]] Z. 348 „`Plaene/Stadtplan_Skript.py`“ · „**Hütten im Gebirge**. Sie reichen von der Almhütte, in der im Sommer gekäst wird, bis zur Biwakschachtel unter den Gipf“ · README Backup/README.md Z. 11
+> - [[Natur-und-Klimaband]] Z. 383 „`Plaene/Stadtplan_Skript.py`“ · „- **Karte und Stand.** Gemessen wird am Stadtplan, wie ihn `Plaene/Stadtplan_Skript.py` erzeugt, mit Lawinenschutz und L“ · README Backup/README.md Z. 11
+> - [[Natur-und-Klimaband]] Z. 399 „im Skript“ · „- **Zonen.** Die Zonen sind Masken im Skript: Tal = Talboden des Kessels mit dem See, ohne Vorland (`_tal`); Vorland = V“ · README Backup/README.md Z. 11 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 5
+> - [[Natur-und-Klimaband]] Z. 401 „`Plaene/Stadtplan_Skript.py`“ · „- **Skript.** Alle Zahlen erzeugt ein Messblock am Ende von `Plaene/Stadtplan_Skript.py`; er gibt sie unter `ZAHLEN` aus“ · README Backup/README.md Z. 11
+> - [[Natur-und-Klimaband]] Z. 437 „`Bände/Ortsnamenregister.md`“ · „**Gipfel.** Gemessen ist der höchste Rasterpunkt im Umkreis von 700 m um jeden der zehn Gipfel der Silverpeaks; Namen na“ · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 14
 > - [[Organisationsband_Feuerwehr]] Z. 217 „`Bände/Dienstgebaeudebuch_Feuerwache.md`“ · „**Gebäudebuch und Pläne:** `Bände/Dienstgebaeudebuch_Feuerwache.md` mit Abschnitt „Grundrisse“ · Gebäudeführer ST-42 · L“
-> - [[Organisationsband_Feuerwehr]] Z. 229 „`Plaene/Stadtplan_Skript.py`“ · „**Gebäudebuch und Pläne:** Gebäudeführer ST-53 · Lageplan in `Plaene/Stadtplan_Skript.py`, Abschnitt Nordwest (Feuerwach“
-> - [[Organisationsband_Feuerwehr]] Z. 320 „`Bände/Personenband_Feuerwehr.md`“ · „**Profile, Aussehen, Wohnort und Eigenheiten** aller benannten Personen stehen im Personenband (`Bände/Personenband_Feue“
+> - [[Organisationsband_Feuerwehr]] Z. 229 „`Plaene/Stadtplan_Skript.py`“ · „**Gebäudebuch und Pläne:** Gebäudeführer ST-53 · Lageplan in `Plaene/Stadtplan_Skript.py`, Abschnitt Nordwest (Feuerwach“ · README Backup/README.md Z. 11
+> - [[Organisationsband_Feuerwehr]] Z. 320 „`Bände/Personenband_Feuerwehr.md`“ · „**Profile, Aussehen, Wohnort und Eigenheiten** aller benannten Personen stehen im Personenband (`Bände/Personenband_Feue“ · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 7 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 8
 > - [[Organisationsband_Feuerwehr]] Z. 722 „`Folierung_HLF20_links.svg`“ · „| HLF 20 | `Folierung_HLF20_links.svg` · `Folierung_HLF20_rechts.svg` · `Folierung_HLF20_vorn.svg` · `Folierung_HLF20_hi“
 > - [[Organisationsband_Feuerwehr]] Z. 727 „`Wappen_Feuerwehr.svg`“ · „**Wappen der Wehr:** in Rot ein goldener Raupenhelm über zwei gekreuzten silbernen Beilen, im Schildfuß ein silberner We“
 > - [[Organisationsband_Rettungsdienst]] Z. 103 „`Bände/Gebaeudefuehrer.md`“ · „**Lage.** Östlich des Krankenhauses am Mühlkanal, neben dem Pflegeheim, mit Zufahrt von Osten; die Notaufnahme liegt an “
@@ -147,7 +151,7 @@ tags: [bericht, kanonrevision]
 > - [[Ortsband_Candlewick]] Z. 242 „`Bände/Buch_der_Menschen_Doerfer.md`“ · „Die Menschen von Candlewick stehen im **Buch der Menschen der Dörfer**, Abschnitt Candlewick (`Bände/Buch_der_Menschen_D“
 > - [[Ortsband_Glenhaven]] Z. 256 „`Bände/Buch_der_Menschen_Doerfer.md`“ · „Die Menschen von Glenhaven stehen im **Buch der Menschen der Dörfer**, Abschnitt Glenhaven (`Bände/Buch_der_Menschen_Doe“
 > - [[Ortsband_Neelville]] Z. 262 „`Bände/Buch_der_Menschen_Doerfer.md`“ · „Die Menschen von Neelville stehen im **Buch der Menschen der Dörfer**, Abschnitt Neelville (`Bände/Buch_der_Menschen_Doe“
-> - [[Ortsnamenregister]] Z. 112 „`Plaene/Stadtplan_Skript.py`“ · „Hütten heißen nach dem Ort, an dem sie stehen, außer sie haben eine Verbindung zur Geschichte. Sie haben keinen gälische“
+> - [[Ortsnamenregister]] Z. 112 „`Plaene/Stadtplan_Skript.py`“ · „Hütten heißen nach dem Ort, an dem sie stehen, außer sie haben eine Verbindung zur Geschichte. Sie haben keinen gälische“ · README Backup/README.md Z. 11 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 14
 > - [[Vereinsbuch_Eishockey]] Z. 64 „`Wappen_Candlewick_Ospreys.svg`“ · „Grafik: `Wappen_Candlewick_Ospreys.svg`, Quelltext im Anhang „Grafikquellen““
 > - [[Vereinsbuch_Eishockey]] Z. 76 „`Wappen_Candlewick_HC.svg`“ · „Grafik: `Wappen_Candlewick_HC.svg`, Quelltext im Anhang „Grafikquellen““
 > - [[Vereinsbuch_Eishockey]] Z. 94 „`Trikot_Heim_Candlewick_Ospreys.svg`“ · „Grafik: `Trikot_Heim_Candlewick_Ospreys.svg`, Quelltext im Anhang „Grafikquellen““

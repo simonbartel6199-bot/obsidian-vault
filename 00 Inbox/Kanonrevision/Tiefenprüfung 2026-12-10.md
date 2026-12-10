@@ -7,6 +7,10 @@ tags: [bericht, kanonrevision]
 
 *Summen, Termine, Lebensläufe, Versorgung, Nennungen, Doppelungen, Ausnahmen und Lesematerial in allen 60 Bände Zeile für Zeile (Weltjahr 2026). 228 Befunde, 5 durch das Ausnahmenregister gedeckt. Nichts ist geändert. Inhaltliche Lesung und Korrekturen: siehe Skill.*
 
+**README-Stand beim Abgleich:**
+- Backup/README.md · a0322334 2026-12-03 · 7 Zeilen
+- 10 Welten/Firbrook/Werkzeuge/README.md · 6173b8d4 2026-12-05 · 24 Zeilen
+
 ## Übersicht
 
 | Art | Kennung | Prüfung | Befunde |
@@ -21,7 +25,7 @@ tags: [bericht, kanonrevision]
 | Doppelung | X1 | derselbe Satz in mehreren Bänden | 33 |
 | Doppelung | X2 | fast gleicher Absatz an zwei Stellen | 28 |
 | Zum Lesen | M1 | Realwelt-Bezug (Norm, Vorschrift, Fahrzeugtyp) zum Gegenprüfen | 22 |
-| Zum Lesen | M2 | Kennzahl je 1.000 Einwohner zum Vergleich mit der Wirklichkeit | 61 |
+| Zum Lesen | M2 | Kennzahl je 1.000 Einwohner: Plausibilität gegen die Wirklichkeit (eigene Setzung bleibt gültig) | 61 |
 
 ## Inhaltliche Lesung (Claude)
 
@@ -33,7 +37,7 @@ tags: [bericht, kanonrevision]
 > - [[Zahlenregister]] Z. 144 „Auspendler aus der Stadt“ = rund 2.600: die Zahl steht in Stadtband nicht · „| Auspendler aus der Stadt | rund 2.600 | Personen | Gesellschaftsstruktur 1, SB 6 |“
 
 > [!note]- S4 · Personenzahl im Namensregister weicht von den Einträgen ab (1)
-> - [[Namensregister_neutral]] Register nennt 860 lebende Personen, in den Bänden stehen 825 verschiedene Einträge mit Alter · „Buch_der_Menschen_Firbrook 431, Personenband_Feuerwehr 128, Buch_der_Menschen_Doerfer 98, Themenband_Bildung 46, Themenb“
+> - [[Namensregister_neutral]] Register nennt 860 lebende Personen, in den Bänden stehen 825 verschiedene Einträge mit Alter · „Buch_der_Menschen_Firbrook 431, Personenband_Feuerwehr 128, Buch_der_Menschen_Doerfer 98, Themenband_Bildung 46, Themenb“ · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 7 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 19
 
 ## Personen und Lebensläufe (19)
 
@@ -62,10 +66,10 @@ tags: [bericht, kanonrevision]
 
 > [!note]- N1 · Verein, Gruppe oder Organisation genannt, aber nirgends geführt (21)
 > - [[Buch_der_kleinen_Vereine]] Z. 266 „Verein zur Erhaltung“ (2× genannt) steht an keiner Stelle als Überschrift, Fettdruck, Tabellenkopf oder Notiz
-> - [[Geschichtsbuch]] Z. 132 „Der Glenhaven Hockey Club“ (2× genannt) steht an keiner Stelle als Überschrift, Fettdruck, Tabellenkopf oder Notiz
+> - [[Geschichtsbuch]] Z. 132 „Der Glenhaven Hockey Club“ (2× genannt) steht an keiner Stelle als Überschrift, Fettdruck, Tabellenkopf oder Notiz · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 12 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 16
 > - [[Ortsband_Glenhaven]] Z. 72 „Glenhaven Hockey Club“ (2× genannt) steht an keiner Stelle als Überschrift, Fettdruck, Tabellenkopf oder Notiz
 > - [[Gebaeudefuehrer]] Z. 3189 „Verein Plätze“ (1× genannt) steht an keiner Stelle als Überschrift, Fettdruck, Tabellenkopf oder Notiz
-> - [[Geschichtsbuch]] Z. 104 „Stiftung der Klosterschule“ (1× genannt) steht an keiner Stelle als Überschrift, Fettdruck, Tabellenkopf oder Notiz
+> - [[Geschichtsbuch]] Z. 104 „Stiftung der Klosterschule“ (1× genannt) steht an keiner Stelle als Überschrift, Fettdruck, Tabellenkopf oder Notiz · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 12 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 16
 > - [[Ligenband]] Z. 55 „Verein der Highland Conference“ (1× genannt) steht an keiner Stelle als Überschrift, Fettdruck, Tabellenkopf oder Notiz
 > - [[Ligenband]] Z. 185 „Kilbrannan Handball Club“ (1× genannt) steht an keiner Stelle als Überschrift, Fettdruck, Tabellenkopf oder Notiz
 > - [[Organisationsband_Rennstrecke]] Z. 136 „Bereichs Club“ (1× genannt) steht an keiner Stelle als Überschrift, Fettdruck, Tabellenkopf oder Notiz
@@ -88,7 +92,7 @@ tags: [bericht, kanonrevision]
 > - [[Bauwerksbuch_Kloster]] Z. 49 „Lindenallee“ (12× genannt) fehlt im Straßenregister und auf dem Stadtplan
 > - [[Buch_der_Menschen_Doerfer]] Z. 256 „Hanggasse“ (7× genannt) fehlt im Straßenregister und auf dem Stadtplan
 > - [[Buch_der_Menschen_Firbrook]] Z. 838 „Bannasteig“ (6× genannt) fehlt im Straßenregister und auf dem Stadtplan
-> - [[Geschichtsbuch]] Z. 54 „Säumerweg“ (5× genannt) fehlt im Straßenregister und auf dem Stadtplan
+> - [[Geschichtsbuch]] Z. 54 „Säumerweg“ (5× genannt) fehlt im Straßenregister und auf dem Stadtplan · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 12 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 16
 > - [[Buch_der_Menschen_Firbrook]] Z. 860 „Pickering“ (4× genannt) fehlt im Straßenregister und auf dem Stadtplan
 > - [[Ortsband_Glenhaven]] Z. 108 „Quergasse“ (4× genannt) fehlt im Straßenregister und auf dem Stadtplan
 > - [[Dienstgebaeudebuch_Feuerwache]] Z. 48 „Fahrgasse“ (3× genannt) fehlt im Straßenregister und auf dem Stadtplan
@@ -99,7 +103,7 @@ tags: [bericht, kanonrevision]
 > - [[Organisationsband_Polizei]] Z. 177 „Funkplatz“ (3× genannt) fehlt im Straßenregister und auf dem Stadtplan
 > - [[Buch_der_Menschen_Firbrook]] Z. 1064 „Schleichweg“ (2× genannt) fehlt im Straßenregister und auf dem Stadtplan
 > - [[Gebaeudefuehrer]] Z. 3482 „Seilring“ (2× genannt) fehlt im Straßenregister und auf dem Stadtplan
-> - [[Organisationsband_Feuerwehr]] Z. 640 „Stadtplatz“ (2× genannt) fehlt im Straßenregister und auf dem Stadtplan
+> - [[Organisationsband_Feuerwehr]] Z. 640 „Stadtplatz“ (2× genannt) fehlt im Straßenregister und auf dem Stadtplan · README Backup/README.md Z. 9 · README Backup/README.md Z. 11
 > - [[Stadtband]] Z. 118 „Prachtstraße“ (2× genannt) fehlt im Straßenregister und auf dem Stadtplan
 > - [[Themenband_Land_Alm_und_Forstwirtschaft]] Z. 44 „Reitplatz“ (2× genannt) fehlt im Straßenregister und auf dem Stadtplan
 > - [[Buch_der_Menschen_Firbrook]] Z. 696 „Ausfallstraße“ (1× genannt) fehlt im Straßenregister und auf dem Stadtplan
@@ -121,8 +125,8 @@ tags: [bericht, kanonrevision]
 
 > [!note]- N4 · Betrieb genannt, aber nirgends geführt (10)
 > - [[Buch_der_kleinen_Vereine]] Z. 41 „Schreinerei Tator“ (2× genannt) steht an keiner Stelle als Überschrift, Fettdruck, Tabellenkopf oder Notiz
-> - [[Gebaeudefuehrer]] Z. 4662 „Schreinerei Rowlands“ (1× genannt) steht an keiner Stelle als Überschrift, Fettdruck, Tabellenkopf oder Notiz
-> - [[Gebaeudefuehrer]] Z. 4667 „Schmiede Strachan“ (1× genannt) steht an keiner Stelle als Überschrift, Fettdruck, Tabellenkopf oder Notiz
+> - [[Gebaeudefuehrer]] Z. 4662 „Schreinerei Rowlands“ (2× genannt) steht an keiner Stelle als Überschrift, Fettdruck, Tabellenkopf oder Notiz
+> - [[Gebaeudefuehrer]] Z. 4667 „Schmiede Strachan“ (2× genannt) steht an keiner Stelle als Überschrift, Fettdruck, Tabellenkopf oder Notiz
 > - [[Oeffentliches_Netz]] Z. 348 „Café Einnahmen“ (1× genannt) steht an keiner Stelle als Überschrift, Fettdruck, Tabellenkopf oder Notiz
 > - [[Ortsband_Candlewick]] Z. 226 „Hotel Wochen“ (1× genannt) steht an keiner Stelle als Überschrift, Fettdruck, Tabellenkopf oder Notiz
 > - [[Themenband_Gesundheitsversorgung]] Z. 148 „Apotheke Diviciacosstraße“ (1× genannt) steht an keiner Stelle als Überschrift, Fettdruck, Tabellenkopf oder Notiz
@@ -141,7 +145,7 @@ tags: [bericht, kanonrevision]
 > - [[Buch_der_Menschen_Doerfer]] Z. 205 auch in Themenband_Land_Alm_und_Forstwirtschaft Z. 200 · „Elouan Lambert (6), Kitakind — Sohn von Aideen und Torin Lambert; hat ein eigenes Pony und darf beim Almauftrieb vorne n“
 > - [[Buch_der_Menschen_Doerfer]] Z. 207 auch in Themenband_Land_Alm_und_Forstwirtschaft Z. 202 · „Nolwenn Brun (29), Obstbäuerin — Frau von Ivar Brun; pflegt die Streuobstwiese und brennt aus den alten Sorten einen Obs“
 > - [[Buch_der_Menschen_Doerfer]] Z. 209 auch in Themenband_Land_Alm_und_Forstwirtschaft Z. 204 · „Ragnhild Brun (82), Großmutter — Großmutter von Ivar Brun; macht aus der Ziegenmilch Frischkäse für die Familie und erzä“
-> - [[Buch_der_Menschen_Firbrook]] Z. 712 auch in Themenband_Land_Alm_und_Forstwirtschaft Z. 127 · „Margaux Munro (62), Bäuerin — hat vor vierzig Jahren aus dem Warmen Land in die Mühle eingeheiratet und führt heute die “
+> - [[Buch_der_Menschen_Firbrook]] Z. 712 auch in Themenband_Land_Alm_und_Forstwirtschaft Z. 127 · „Margaux Munro (62), Bäuerin — hat vor vierzig Jahren aus dem Warmen Land in die Mühle eingeheiratet und führt heute die “ · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 34
 > - [[Buch_der_Menschen_Firbrook]] Z. 716 auch in Themenband_Land_Alm_und_Forstwirtschaft Z. 131 · „Lachie Munro (7), Schüler — Sohn von Fenella; sammelt die Steine, die beim Pflügen hochkommen, und legt sie in einer Rei“
 > - [[Buch_der_Menschen_Firbrook]] Z. 720 auch in Themenband_Land_Alm_und_Forstwirtschaft Z. 133 · „Yves Boudreau (63), Bauer — fährt den Kartoffelroder und kennt jede der alten Sorten am Geschmack, auch roh.…“
 > - [[Buch_der_Menschen_Firbrook]] Z. 722 auch in Themenband_Land_Alm_und_Forstwirtschaft Z. 135 · „Gabin Boudreau (29), Landwirt — Sohn; hat Agrarwirtschaft studiert und bringt die Pflanzkartoffeln jedes Frühjahr selbst“
@@ -202,15 +206,15 @@ tags: [bericht, kanonrevision]
 
 > [!note]- M1 · Realwelt-Bezug (Norm, Vorschrift, Fahrzeugtyp) zum Gegenprüfen (22)
 > - [[Fuhrparkdokument_Rettungsdienst]] Z. 70 DIN EN 1789 (15×): Fuhrparkdokument_Rettungsdienst Z. 176; Fuhrparkdokument_Rettungsdienst Z. 180; Fuhrparkdokument_Rettungsdienst Z. 198; Fuhrparkdokument_Rettungsdienst Z. 212 · „**Aufbau.** WAS-Kofferaufbau **Rettungswagen Typ C** nach DIN EN 1789, direkt an die Fahrerkabine angebunden. Innenmaße “
-> - [[Organisationsband_Feuerwehr]] Z. 848 FwDV 3 (5×): Organisationsband_Feuerwehr Z. 848; Organisationsband_Feuerwehr Z. 862; Organisationsband_Feuerwehr Z. 876; Organisationsband_Feuerwehr Z. 880 · „| 10.02.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | Schulzentrum | FwDV 3 und 10, Übung 1 |“
-> - [[Fuhrparkdokument_Feuerwehr]] Z. 213 DIN 14530-5: (4×): Fuhrparkdokument_Feuerwehr Z. 213; Fuhrparkdokument_Feuerwehr Z. 255; Organisationsband_Feuerwehr Z. 247; Organisationsband_Feuerwehr Z. 249 · „**Beladung.** Typische Beladung (Organisationsband, Kapitel 5): *DIN 14530-5: 1.600 l Wasser, 2 Pressluftatmer in der Ka“
+> - [[Organisationsband_Feuerwehr]] Z. 848 FwDV 3 (5×): Organisationsband_Feuerwehr Z. 848; Organisationsband_Feuerwehr Z. 862; Organisationsband_Feuerwehr Z. 876; Organisationsband_Feuerwehr Z. 880 · „| 10.02.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | Schulzentrum | FwDV 3 und 10, Übung 1 |“ · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 20
+> - [[Fuhrparkdokument_Feuerwehr]] Z. 213 DIN 14530-5: (4×): Fuhrparkdokument_Feuerwehr Z. 213; Fuhrparkdokument_Feuerwehr Z. 255; Organisationsband_Feuerwehr Z. 247; Organisationsband_Feuerwehr Z. 249 · „**Beladung.** Typische Beladung (Organisationsband, Kapitel 5): *DIN 14530-5: 1.600 l Wasser, 2 Pressluftatmer in der Ka“ · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 18 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 20
 > - [[Fuhrparkdokument_Feuerwehr]] Z. 100 DIN 14530-27: (3×): Fuhrparkdokument_Feuerwehr Z. 100; Fuhrparkdokument_Feuerwehr Z. 108; Organisationsband_Feuerwehr Z. 242 · „**Aufbau.** **Schlingmann VARUS** in Edelstahl-Aluminium-Verbundbauweise nach DIN EN 1846 und DIN 14530-27: ein Gerippe “
 > - [[Dienstgebaeudebuch_Feuerwache]] Z. 121 DIN 14092-1 (2×): Dienstgebaeudebuch_Feuerwache Z. 121; Stadtband Z. 190 · „**Stellplätze.** **Zehn** Stellplätze **4,5 × 12,5 m** (Größe 2 nach DIN 14092-1) im Achsmaß **5 m**, je **fünf** links “
 > - [[Fuhrparkdokument_Feuerwehr]] Z. 142 DIN 14530-21 (2×): Fuhrparkdokument_Feuerwehr Z. 142; Fuhrparkdokument_Feuerwehr Z. 601 · „**Löschtechnik.** Tanklöschfahrzeug nach DIN 14530-21 mit Feuerlöschkreiselpumpe **FPN 10-2000**, 2.000 l/min bei 10 bar“
-> - [[Fuhrparkdokument_Feuerwehr]] Z. 146 DIN 14530-21: (2×): Fuhrparkdokument_Feuerwehr Z. 146; Organisationsband_Feuerwehr Z. 244 · „**Beladung.** Typische Beladung (Organisationsband, Kapitel 5): *DIN 14530-21: 4.600 l Wasser, Pressluftatmer, Schaum.* “
-> - [[Fuhrparkdokument_Feuerwehr]] Z. 171 DIN 14530-8: (2×): Fuhrparkdokument_Feuerwehr Z. 171; Organisationsband_Feuerwehr Z. 245 · „**Beladung.** Typische Beladung (Organisationsband, Kapitel 5): *DIN 14530-8: Tragkraftspritze, 1.000 l Wasser, B-Schlau“
-> - [[Fuhrparkdokument_Feuerwehr]] Z. 191 DIN 14555-3: (2×): Fuhrparkdokument_Feuerwehr Z. 191; Organisationsband_Feuerwehr Z. 246 · „**Beladung.** Typische Beladung (Organisationsband, Kapitel 5): *DIN 14555-3: Rüstsatz, Hebe- und Zuggerät, Beleuchtung,“
-> - [[Fuhrparkdokument_Rettungsdienst]] Z. 144 DIN 75079: (2×): Fuhrparkdokument_Rettungsdienst Z. 144; Organisationsband_Rettungsdienst Z. 130 · „**Beladung.** Typische Beladung (Organisationsband, Kapitel 5): *DIN 75079: Notfallrucksäcke, Monitor mit Defibrillator,“
+> - [[Fuhrparkdokument_Feuerwehr]] Z. 146 DIN 14530-21: (2×): Fuhrparkdokument_Feuerwehr Z. 146; Organisationsband_Feuerwehr Z. 244 · „**Beladung.** Typische Beladung (Organisationsband, Kapitel 5): *DIN 14530-21: 4.600 l Wasser, Pressluftatmer, Schaum.* “ · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 18 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 20
+> - [[Fuhrparkdokument_Feuerwehr]] Z. 171 DIN 14530-8: (2×): Fuhrparkdokument_Feuerwehr Z. 171; Organisationsband_Feuerwehr Z. 245 · „**Beladung.** Typische Beladung (Organisationsband, Kapitel 5): *DIN 14530-8: Tragkraftspritze, 1.000 l Wasser, B-Schlau“ · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 18 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 20
+> - [[Fuhrparkdokument_Feuerwehr]] Z. 191 DIN 14555-3: (2×): Fuhrparkdokument_Feuerwehr Z. 191; Organisationsband_Feuerwehr Z. 246 · „**Beladung.** Typische Beladung (Organisationsband, Kapitel 5): *DIN 14555-3: Rüstsatz, Hebe- und Zuggerät, Beleuchtung,“ · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 18 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 20
+> - [[Fuhrparkdokument_Rettungsdienst]] Z. 144 DIN 75079: (2×): Fuhrparkdokument_Rettungsdienst Z. 144; Organisationsband_Rettungsdienst Z. 130 · „**Beladung.** Typische Beladung (Organisationsband, Kapitel 5): *DIN 75079: Notfallrucksäcke, Monitor mit Defibrillator,“ · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 18 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 20
 > - [[Fuhrparkdokument_Feuerwehr]] Z. 100 DIN EN 1846 (2×): Fuhrparkdokument_Feuerwehr Z. 100; Fuhrparkdokument_Feuerwehr Z. 523 · „**Aufbau.** **Schlingmann VARUS** in Edelstahl-Aluminium-Verbundbauweise nach DIN EN 1846 und DIN 14530-27: ein Gerippe “
 > - [[Fuhrparkdokument_Feuerwehr]] Z. 597 DIN 14530-21. (1×): Fuhrparkdokument_Feuerwehr Z. 597 · „**Löschtechnik.** Nach DIN 14530-21. Feuerlöschkreiselpumpe **FPN 10-3000**, Druckzumischanlage **DZA 1600**, Wassertank“
 > - [[Fuhrparkdokument_Feuerwehr]] Z. 523 DIN 14530-25 (1×): Fuhrparkdokument_Feuerwehr Z. 523 · „**Aufbau.** Magirus, nach DIN EN 1846 und DIN 14530-25; 2022 bei Magirus generalüberholt.“
@@ -224,7 +228,7 @@ tags: [bericht, kanonrevision]
 > - [[Organisationsband_Feuerwehr]] Z. 752 EN 469 (1×): Organisationsband_Feuerwehr Z. 752 · „| **Brandschutz** | Texport Fire Stretch in Rot, EN 469 in der höchsten Leistungsstufe, mit integriertem Haltegurt Rolan“
 > - [[Organisationsband_Stadtwerke]] Z. 398 ISO 20471 (1×): Organisationsband_Stadtwerke Z. 398 · „| **Warnschutz** | Warnkleidung in fluoreszierendem Orange nach EN ISO 20471, Klasse 3 im Straßendienst, sonst Klasse 2,“
 
-> [!note]- M2 · Kennzahl je 1.000 Einwohner zum Vergleich mit der Wirklichkeit (61)
+> [!note]- M2 · Kennzahl je 1.000 Einwohner: Plausibilität gegen die Wirklichkeit (eigene Setzung bleibt gültig) (61)
 > - [[Zahlenregister]] Z. 44 Aktive, Stadtwehr (Hauptwache 99 + Wache Nordwest 18): 117 Personen = 3.0 je 1.000 Einwohner des Tals (Personal) · „| Aktive, Stadtwehr (Hauptwache 99 + Wache Nordwest 18) | 117 | Personen | OB Fw 3, 6 |“
 > - [[Zahlenregister]] Z. 45 Aktive, Hauptwache: 100 Personen = 2.5 je 1.000 Einwohner des Tals (Personal) · „| Aktive, Hauptwache | 100 | Personen | OB Fw 3, 6 |“
 > - [[Zahlenregister]] Z. 46 Aktive, Wache Nordwest: 18 Personen = 0.5 je 1.000 Einwohner des Tals (Personal) · „| Aktive, Wache Nordwest | 18 | Personen | OB Fw 3, 6 |“
@@ -235,7 +239,7 @@ tags: [bericht, kanonrevision]
 > - [[Zahlenregister]] Z. 66 Brände: rund 90 Einsätze = 2.3 je 1.000 Einwohner des Tals (Einsätze im Jahr *(führt dieses Register)*) · „| Brände | rund 90 | Einsätze | ZR |“
 > - [[Zahlenregister]] Z. 67 Technische Hilfe: rund 240 Einsätze = 6.1 je 1.000 Einwohner des Tals (Einsätze im Jahr *(führt dieses Register)*) · „| Technische Hilfe | rund 240 | Einsätze | ZR |“
 > - [[Zahlenregister]] Z. 68 Fehlalarme, vor allem Brandmeldeanlagen: rund 110 Einsätze = 2.8 je 1.000 Einwohner des Tals (Einsätze im Jahr *(führt dieses Register)*) · „| Fehlalarme, vor allem Brandmeldeanlagen | rund 110 | Einsätze | ZR |“
-> - [[Zahlenregister]] Z. 69 Einsätze zusammen (Brände 90 + Technische Hilfe 240 + Fehlalarme 110): rund 440 Einsätze = 11.2 je 1.000 Einwohner des Tals (Einsätze im Jahr *(führt dieses Register)*) · „| **Einsätze zusammen** (Brände 90 + Technische Hilfe 240 + Fehlalarme 110) | **rund 440** | Einsätze | ZR |“
+> - [[Zahlenregister]] Z. 69 Einsätze zusammen (Brände 90 + Technische Hilfe 240 + Fehlalarme 110): rund 440 Einsätze = 11.2 je 1.000 Einwohner des Tals (Einsätze im Jahr *(führt dieses Register)*) · „| **Einsätze zusammen** (Brände 90 + Technische Hilfe 240 + Fehlalarme 110) | **rund 440** | Einsätze | ZR |“ · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 34
 > - [[Zahlenregister]] Z. 70 Brandsicherheitswachen, gesondert gezählt: rund 150 Wachen = 3.8 je 1.000 Einwohner des Tals (Einsätze im Jahr *(führt dieses Register)*) · „| Brandsicherheitswachen, gesondert gezählt | rund 150 | Wachen | ZR |“
 > - [[Zahlenregister]] Z. 78 Vollzeitstellen, hauptberuflich: rund 95 Stellen = 2.4 je 1.000 Einwohner des Tals (Personal) · „| Vollzeitstellen, hauptberuflich | rund 95 | Stellen | OB RD 3, 6 |“
 > - [[Zahlenregister]] Z. 79 Hauptberufliche Kräfte: rund 125 Personen = 3.2 je 1.000 Einwohner des Tals (Personal) · „| Hauptberufliche Kräfte | rund 125 | Personen | OB RD 6 |“
@@ -250,7 +254,7 @@ tags: [bericht, kanonrevision]
 > - [[Zahlenregister]] Z. 101 davon mit Notarzt (NEF): rund 1.150 Einsätze = 29.2 je 1.000 Einwohner des Tals (Einsätze im Jahr *(führt dieses Register)*) · „| davon mit Notarzt (NEF) | rund 1.150 | Einsätze | ZR |“
 > - [[Zahlenregister]] Z. 102 MIC: rund 250 Einsätze = 6.4 je 1.000 Einwohner des Tals (Einsätze im Jahr *(führt dieses Register)*) · „| MIC | rund 250 | Einsätze | ZR |“
 > - [[Zahlenregister]] Z. 103 Krankentransport (KTW, auch RTW und NKTW): rund 2.600 Einsätze = 66.1 je 1.000 Einwohner des Tals (Einsätze im Jahr *(führt dieses Register)*) · „| Krankentransport (KTW, auch RTW und NKTW) | rund 2.600 | Einsätze | ZR |“
-> - [[Zahlenregister]] Z. 104 Einsätze zusammen (Notfallrettung 4.200 + Krankentransport 2.600): rund 6.800 Einsätze = 172.8 je 1.000 Einwohner des Tals (Einsätze im Jahr *(führt dieses Register)*) · „| **Einsätze zusammen** (Notfallrettung 4.200 + Krankentransport 2.600) | **rund 6.800** | Einsätze | ZR |“
+> - [[Zahlenregister]] Z. 104 Einsätze zusammen (Notfallrettung 4.200 + Krankentransport 2.600): rund 6.800 Einsätze = 172.8 je 1.000 Einwohner des Tals (Einsätze im Jahr *(führt dieses Register)*) · „| **Einsätze zusammen** (Notfallrettung 4.200 + Krankentransport 2.600) | **rund 6.800** | Einsätze | ZR |“ · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 34
 > - [[Zahlenregister]] Z. 105 Rettungshubschrauber, mit Einsätzen außerhalb des Tals: rund 1.300 Einsätze = 33.0 je 1.000 Einwohner des Tals (Einsätze im Jahr *(führt dieses Register)*) · „| Rettungshubschrauber, mit Einsätzen außerhalb des Tals | rund 1.300 | Einsätze | ZR |“
 > - [[Zahlenregister]] Z. 106 Sanitätsdienste der Schnelleinsatzgruppen: rund 150 Dienste = 3.8 je 1.000 Einwohner des Tals (Einsätze im Jahr *(führt dieses Register)*) · „| Sanitätsdienste der Schnelleinsatzgruppen | rund 150 | Dienste | ZR |“
 > - [[Zahlenregister]] Z. 107 Alarmierungen der Schnelleinsatzgruppen: rund 15 Einsätze = 0.4 je 1.000 Einwohner des Tals (Einsätze im Jahr *(führt dieses Register)*) · „| Alarmierungen der Schnelleinsatzgruppen | rund 15 | Einsätze | ZR |“
@@ -293,6 +297,6 @@ tags: [bericht, kanonrevision]
 > - X1 [[Buch_der_Menschen_Doerfer]] auch in Themenband_Land_Alm_und_Forstwirtschaft Z. 171 → *Geschichte mit prägenden Personen und „Heute“ in jedem Eintrag*
 > - X1 [[Ortsband_Glenhaven]] auch in Ortsband_Neelville Z. 172 → *Satzanfänge „Schule, Wiekmarkt, Ärzte außerhalb der Rollenden Praxis, Apotheke, *
 > - X1 [[Ortsband_Glenhaven]] auch in Ortsband_Neelville Z. 197 → *Satzanfänge „Schule, Wiekmarkt, Ärzte außerhalb der Rollenden Praxis, Apotheke, *
-> - X1 [[Viertelband_Altstadt]] auch in Viertelband_Gartenfeld Z. 34, Viertelband_Nord Z. 34, Viertelband_Nordwest Z. 34 → *Satzanfang „Die Geschichte der ganzen Stadt steht im Geschichtsbuch und im Stadt*
+> - X1 [[Viertelband_Altstadt]] auch in Viertelband_Gartenfeld Z. 34, Viertelband_Nord Z. 34, Viertelband_Nordwest Z. 34 → *Satzanfang „Die Geschichte der ganzen Stadt steht im Geschichtsbuch und im Stadt* · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 12
 > - X2 [[Ortsband_Glenhaven]] zu 77 % gleich wie Ortsband_Neelville Z. 197 → *Satzanfänge „Schule, Wiekmarkt, Ärzte außerhalb der Rollenden Praxis, Apotheke, *
 

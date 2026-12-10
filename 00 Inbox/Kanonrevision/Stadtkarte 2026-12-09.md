@@ -3,9 +3,13 @@ typ: bericht
 dokumentart: arbeit
 tags: [bericht, kanonrevision, links]
 ---
-# Kanonrevision Firbrook · Stadtkarte 2026-12-09
+# Kanonrevision Firbrook · Stadtkarte 2026-12-10
 
-*Stadtkarte gegen Kanon: Adressen, Straßen, Kennungen, Lage, Beschriftungen. 81 Befunde. Nichts ist geändert.*
+*Stadtkarte gegen Kanon: Adressen, Straßen, Kennungen, Lage, Beschriftungen. 80 Befunde, 1 durch das Ausnahmenregister gedeckt. Nichts ist geändert.*
+
+**README-Stand beim Abgleich:**
+- Backup/README.md · a0322334 2026-12-03 · 7 Zeilen
+- 10 Welten/Firbrook/Werkzeuge/README.md · 6173b8d4 2026-12-05 · 24 Zeilen
 
 | Kennung | Prüfung | Befunde |
 |---|---|---|
@@ -14,7 +18,7 @@ tags: [bericht, kanonrevision, links]
 | K4 | Bauwerk mit Kennung nicht auf der Karte | 17 |
 | K6 | benanntes Bauwerk ohne Kennung nicht auf der Karte | 8 |
 | K8 | Bauwerk liegt nicht an der Straße seiner Adresse | 8 |
-| K11 | Name auf der Karte, den der Kanon nicht kennt | 9 |
+| K11 | Name auf der Karte, den der Kanon nicht kennt | 8 |
 | K12 | Bauwerk im Gelände ohne Koordinaten | 25 |
 
 > [!note]- K1 · benanntes Bauwerk ohne Adresse (11)
@@ -22,13 +26,13 @@ tags: [bericht, kanonrevision, links]
 > - [[Gebaeudefuehrer]]: ST-53 · Wache Nordwest: keine Adresse in der Kopfzeile und keine im Eintrag
 > - [[Gebaeudefuehrer]]: ST-55 · Rettungswache: keine Adresse in der Kopfzeile und keine im Eintrag
 > - [[Gebaeudefuehrer]]: ST-64 · Trainingszentrum Firbrook Athletic: keine Adresse in der Kopfzeile (im Text: „Eisenbahnerweg 1“)
-> - [[Gebaeudefuehrer]]: ST-42 · Feuerwache: keine Adresse in der Kopfzeile und keine im Eintrag
-> - [[Gebaeudefuehrer]]: BS-02 · Altes Bergwerk: keine Adresse in der Kopfzeile und keine im Eintrag
+> - [[Gebaeudefuehrer]]: ST-42 · Feuerwache: keine Adresse in der Kopfzeile und keine im Eintrag · README Backup/README.md Z. 11
+> - [[Gebaeudefuehrer]]: BS-02 · Altes Bergwerk: keine Adresse in der Kopfzeile und keine im Eintrag · **gedeckt:** *Geschichte mit prägenden Personen und „Heute“ in jedem Eintrag*
 > - [[Gebaeudefuehrer]]: BS-03 · Kirche: keine Adresse in der Kopfzeile und keine im Eintrag
 > - [[Gebaeudefuehrer]]: BS-04 · Hotel mit Saloon-Bar: keine Adresse in der Kopfzeile und keine im Eintrag
 > - [[Gebaeudefuehrer]]: BS-05 · Feuerwehrhaus: keine Adresse in der Kopfzeile und keine im Eintrag
 > - [[Untertor (Neustadt)]]: Untertor (Neustadt): Bauwerk ohne Kennung und ohne Adresse
-> - [[Caisteal Nèill (Neelville)]]: Caisteal Nèill (Neelville): Bauwerk ohne Kennung und ohne Adresse
+> - [[Caisteal Nèill (Neelville)]]: Caisteal Nèill (Neelville): Bauwerk ohne Kennung und ohne Adresse · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 12
 
 > [!note]- K3 · Straße oder Platz aus dem Kanon nicht auf der Karte (3)
 > - [[Gervaiskai und Idriskai]]: Gervaiskai und Idriskai
@@ -39,7 +43,7 @@ tags: [bericht, kanonrevision, links]
 > - [[Gebaeudefuehrer]]: ST-01 · Die Fachwerkgassen
 > - [[Gebaeudefuehrer]]: ST-02 · Die Häuser am Hauptplatz
 > - [[Gebaeudefuehrer]]: ST-06 · Die Häuser am Wasser
-> - [[Gebaeudefuehrer]]: ST-57 · Rhiannonplatz mit dem Standbild der Fürstin
+> - [[Gebaeudefuehrer]]: ST-57 · Rhiannonplatz mit dem Standbild der Fürstin · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 13
 > - [[Gebaeudefuehrer]]: ST-22 · Wohngebiet am Rand
 > - [[Gebaeudefuehrer]]: ST-26 · Wohngebiet Fischerwiek
 > - [[Gebaeudefuehrer]]: ST-29 · Wohngebiet Klosterbrunn
@@ -66,16 +70,15 @@ tags: [bericht, kanonrevision, links]
 
 > [!note]- K8 · Bauwerk liegt nicht an der Straße seiner Adresse (8)
 > - [[Gebaeudefuehrer]]: ST-61 · Lokschuppen mit Drehscheibe am Bahnhof: Bahnhof 50 – Straße 217 m entfernt
-> - [[Gebaeudefuehrer]]: ST-27 · Schulzentrum der Agatha-MacCorquodale-Schulen: Sveinssonstraße 7 – nächste Beschriftung der Straße 963 m entfernt (Straßenlinie ohne Namen in der Karte)
-> - [[Gebaeudefuehrer]]: ST-62 · Stadtverwaltung: Ategnatastraße 5 – nächste Beschriftung der Straße 1281 m entfernt (Straßenlinie ohne Namen in der Karte)
-> - [[Gebaeudefuehrer]]: ST-37 · Polizeiinspektion: Ategnatastraße 2 – nächste Beschriftung der Straße 1293 m entfernt (Straßenlinie ohne Namen in der Karte)
+> - [[Gebaeudefuehrer]]: ST-27 · Schulzentrum der Agatha-MacCorquodale-Schulen: Sveinssonstraße 7 – nächste Beschriftung der Straße 963 m entfernt (Straßenlinie ohne Namen in der Karte) · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 37 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 13
+> - [[Gebaeudefuehrer]]: ST-62 · Stadtverwaltung: Ategnatastraße 5 – nächste Beschriftung der Straße 1281 m entfernt (Straßenlinie ohne Namen in der Karte) · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 37 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 13
+> - [[Gebaeudefuehrer]]: ST-37 · Polizeiinspektion: Ategnatastraße 2 – nächste Beschriftung der Straße 1293 m entfernt (Straßenlinie ohne Namen in der Karte) · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 37 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 13
 > - [[Gebaeudefuehrer]]: ST-44 · Rennstrecke mit ihren Bauten: Isabeaustraße 33 – Straße 1669 m entfernt
-> - [[Gebaeudefuehrer]]: ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation: Ategnatastraße 37 – nächste Beschriftung der Straße 4783 m entfernt (Straßenlinie ohne Namen in der Karte)
-> - [[Gebaeudefuehrer]]: ST-66 · Bergrettungswache: Ategnatastraße 39 – nächste Beschriftung der Straße 2509 m entfernt (Straßenlinie ohne Namen in der Karte)
-> - [[Gebaeudefuehrer]]: DV-05 · Café und Restaurant: Matugenaplatz 8 – nächste Beschriftung der Straße 1961 m entfernt (Straßenlinie ohne Namen in der Karte)
+> - [[Gebaeudefuehrer]]: ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation: Ategnatastraße 37 – nächste Beschriftung der Straße 4783 m entfernt (Straßenlinie ohne Namen in der Karte) · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 37 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 13
+> - [[Gebaeudefuehrer]]: ST-66 · Bergrettungswache: Ategnatastraße 39 – nächste Beschriftung der Straße 2509 m entfernt (Straßenlinie ohne Namen in der Karte) · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 37 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 13
+> - [[Gebaeudefuehrer]]: DV-05 · Café und Restaurant: Matugenaplatz 8 – nächste Beschriftung der Straße 1961 m entfernt (Straßenlinie ohne Namen in der Karte) · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 37 · README 10 Welten/Firbrook/Werkzeuge/README.md Z. 13
 
-> [!note]- K11 · Name auf der Karte, den der Kanon nicht kennt (9)
-> - [[]]: „Bau Duffy“
+> [!note]- K11 · Name auf der Karte, den der Kanon nicht kennt (8)
 > - [[]]: „Birkenschlag“
 > - [[]]: „Bootshaus Ruderclub“
 > - [[]]: „Langacker“
