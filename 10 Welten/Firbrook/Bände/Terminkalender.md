@@ -450,7 +450,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 ---
 
-## 3 · Glenhaven *(Entwurf)*
+## 3 · Glenhaven
 
 Was Glenhaven im Jahr feiert, feiert es meist am Ring oder in der Stadt; die Termine der Rennstrecke stehen in Kapitel 1 und 2.
 
@@ -467,3 +467,41 @@ Was Glenhaven im Jahr feiert, feiert es meist am Ring oder in der Stadt; die Ter
 **Im Advent — Lichterketten an den Veranden der Blandovikastraße; am Rathaus Baum, Girlanden und Kränze** · Blandovikastraße, Rathaus · Ortsgemeinde · *beweglich*
 
 **Im Advent — Adventsbock mit Tannenspitzen aus der Hausbrauerei von Paul Lahner, ausgeschenkt in den drei Lodges und im Café am Dorfplatz** · Lodges, Café und Restaurant am Dorfplatz (GF DK-05) · Paul Lahner · *beweglich* · für alle
+
+---
+
+## 4 · Neelville *(Entwurf)*
+
+Der Dampfzug, der Weihnachtszug und der Nikolauszug nach Neelville stehen in Kapitel 2.
+
+### Laufend
+
+**Dienstags und freitags nachmittags — Rollende Praxis** · Neelville · Dr. Valérie Côté, Hausärztin im Versorgungszentrum Kirchacker · *fest* · für alle
+
+**Donnerstags, 9–12 Uhr — Sprechstunde der Stadt** · Rathaus der Ortsgemeinde am Anger (GF DV-03) · Stadt · *fest* · für alle
+
+**1. Mittwoch im Monat — Tausch der Bücherkisten** · Rathaus der Ortsgemeinde am Anger · Stadtbibliothek · *formelbasiert* · für alle
+
+**Bei jedem Fest auf dem Anger — Auftritt der Blaskapelle** · Anger · Blaskapelle Neelville · *lose* · für alle
+
+### Im Jahr
+
+**Karsamstag auf Ostersonntag — Osternacht mit dem Kirchenchor Neelville** · Kirche am Anger · Kirchenchor Neelville · *beweglich* · für alle
+
+**Letzter Sonntag im April, nachmittags — Frühjahrskonzert der Blaskapelle** · Gastgarten des Cafés und Restaurants am Anger, bei schlechtem Wetter im Saal · Blaskapelle Neelville · *formelbasiert* · für alle
+
+**3. Samstag im August und der Sonntag danach — Burgfest mit Markt und Ritterspielen** · Burghof der Ruine *Caisteal Nèill* · Nadège Roussel und Amaury Fitz-Néel · *formelbasiert* · für das ganze Tal
+
+**3. Samstag im September — Viehscheid nach dem Almabtrieb der Nord- und Westalmen** · Matugenaplatz · Almgenossenschaft Warmes Land · *formelbasiert* · für alle
+
+**1. Sonntag im Oktober, Erntedank — Erntedankgottesdienst mit dem Kirchenchor, weil die Kirche zu klein ist** · Gastgarten des Cafés und Restaurants am Anger · Kirchenchor Neelville mit Pfarrerin Ylva Rousseau · *formelbasiert* · für alle
+
+**1. Sonntag im November — Gedenken an die Verschleppten des Raben; die Pfarrerin liest die überlieferten Namen** · Stein neben dem Kirchhoftor · Pfarrerin Ylva Rousseau · *formelbasiert* · für alle
+
+**An den Adventswochenenden, solange der Dampfzug da ist — kleiner Markt am Anger mit acht Buden der Höfe und des Dorfs; Laure Marchand hält mit den geschmückten alten Bussen am Anger, die Kinder dürfen einmal hupen** · Anger · Höfe und Dorf · *beweglich* · für alle
+
+**3. Advent, 16 Uhr — Adventskonzert der Blaskapelle** · Kirche am Anger · Blaskapelle Neelville · *beweglich* · für alle
+
+**24. Dezember, 17 Uhr — Turmblasen der Blaskapelle** · Turm der Kirche am Anger · Blaskapelle Neelville · *fest* · für alle
+
+**24. Dezember, 18 Uhr — Gottesdienst an Heiligabend mit dem Kirchenchor** · Kirche am Anger · Kirchenchor Neelville · *fest* · für alle
