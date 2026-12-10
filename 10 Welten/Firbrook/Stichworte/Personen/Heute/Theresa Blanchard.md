@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - führt die Gärtnerei in vierter Generation und zieht die Blumen für die Gärten der Wiek und die Kränze für den Advent
-- Lässt Jule Ehlers jedes Jahr gewinnen und hat ihm das nie gesagt
+- Lässt Jule Ehlers jedes Jahr gewinnen und hat ihr das nie gesagt
 
 ## Verbunden mit
 - [[Fischerwiek]] · [[Jule Ehlers]] · [[Rasmus Bell]]

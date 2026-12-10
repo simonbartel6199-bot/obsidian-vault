@@ -495,7 +495,7 @@ Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie
 
 Ingwersen bringt Eriksson die Saiblinge und sitzt abends bei Tierney unter dem Ruder, das Nissens Großvater gehörte. Wainwright schließt die Kirche auf, in der Momsen predigt. Martensen richtet die Boote aus den Netzschuppen her, auch das von Nissen, mit ihr zusammen. Ohlsen bedient samstags bei Tierney und will bei Martensen lernen; Nommensen ist ihr Geschichtslehrer. Tisch verkauft seine Karten im Gasthaus.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Fischerwiek, Abschnitt 2.1.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Fischerwiek, Abschnitt 2.1.*
 
 ### Bunte Reihe
 
@@ -527,7 +527,7 @@ Ingwersen bringt Eriksson die Saiblinge und sitzt abends bei Tierney unter dem R
 
 Delmas hat seine Muster bei Hinrichsen abgezeichnet und das Boot gebaut, auf dem seine Tochter klettert. Gerlach wohnt bei Behrens und bringt ihm die Uhren der Stadtwerke. McArthur schläft in der Veranda, die Delmas gebaut hat. Vasseur bringt die Kita-Kinder zu Coates an den Webstuhl. Sund läuft jeden Morgen um sechs an Behrens’ Fenster vorbei; nach ihm, sagt Behrens, könne man die Uhren stellen, nach dem Turm nicht. Ylvie Delmas zahlt bei Weir in Zimtschnecken von Andersen.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Fischerwiek, Abschnitt 2.2.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Fischerwiek, Abschnitt 2.2.*
 
 ### Sveinssonstraße
 
@@ -559,7 +559,7 @@ Delmas hat seine Muster bei Hinrichsen abgezeichnet und das Boot gebaut, auf dem
 
 Larsen wohnt über Boysen und lässt sich die Haare bei Barbier schneiden. Henderson wohnt über Hammond und hat Andersen, Barbier und Strachan einst das Schreiben beigebracht. Rötchen backt bei Andersen und bringt Weir die Zimtschnecken. Bancroft trinkt nach der Sprechstunde ihren Kaffee bei Karlsson. Strachan verkauft morgens Andersens Brötchen am Kiosk.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Fischerwiek, Abschnitt 2.3.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Fischerwiek, Abschnitt 2.3.*
 
 ### Schulzentrum
 
@@ -591,7 +591,7 @@ Larsen wohnt über Boysen und lässt sich die Haare bei Barbier schneiden. Hende
 
 Cunningham zieht die Uhr auf, über die Behrens schreibt, und gibt Fowler die Schlüssel zur Halle. Forbes hat Pflaster für Fowlers Schüler. Morin bezieht den Fisch bei Eriksson. Hayes und Vasseur machen zusammen das Luciafest. Olsen übt bei Gibson, Mitchell geht zu Sander, wenn der Schülerrat streitet. Lüse und Nommensen teilen sich im Lehrerzimmer den Platz am Fenster.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Fischerwiek, Abschnitt 2.4.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Fischerwiek, Abschnitt 2.4.*
 
 ### Am Stadtrand
 
@@ -609,7 +609,7 @@ Cunningham zieht die Uhr auf, über die Behrens schreibt, und gibt Fowler die Sc
 
 **Hayley Brooks (44), Tierpflegerin im Tierheim** — kennt jedes Tier mit Namen und jeden, der eines abgeholt hat. Bringt im Advent die Hunde, die noch kein Zuhause haben, mit Schleife auf den Parkplatz des Wiekmarkts.
 
-**Theresa Blanchard (33), Gärtnerei Blanchard** — führt die Gärtnerei in vierter Generation und zieht die Blumen für die Gärten der Wiek und die Kränze für den Advent. Lässt Jule Ehlers jedes Jahr gewinnen und hat ihm das nie gesagt.
+**Theresa Blanchard (33), Gärtnerei Blanchard** — führt die Gärtnerei in vierter Generation und zieht die Blumen für die Gärten der Wiek und die Kränze für den Advent. Lässt Jule Ehlers jedes Jahr gewinnen und hat ihr das nie gesagt.
 
 **Mélanie Coleman (29), Postfiliale im Wiekmarkt** — wiegt Pakete hinter dem Schalter neben der Kasse und schreibt Ansichtskarten für ältere Kunden, die nicht mehr gut sehen. Hat einen Stempel mit dem Uhrenturm, den sie nur im Advent benutzt.
 
@@ -623,7 +623,7 @@ Cunningham zieht die Uhr auf, über die Behrens schreibt, und gibt Fowler die Sc
 
 Ehlers und Blanchard wetten um die Erbsen, Bell zieht bei ihr die jungen Ahorne. Kraft und Coleman sitzen im Wiekmarkt nebeneinander, Thomsen ist ihre Chefin. Findus und Brooks arbeiten im Tierheim, Tadsen kommt zu beiden. Seifert hat die Bank am Wertstoffhof gebaut, auf der Ehlers samstags sitzt.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Fischerwiek, Abschnitt 2.5.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Fischerwiek, Abschnitt 2.5.*
 
 
 ---
