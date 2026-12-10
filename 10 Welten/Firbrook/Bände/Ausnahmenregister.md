@@ -67,3 +67,11 @@
 | Satzanfang „Was fehlt, und wohin man dafür geht.“: gleiche Zeile in Viertelband Nord und Ost | `Viertelband_Nord.md`, `Viertelband_Ost.md` | ein Satz an einer Stelle | gilt für beide Viertel gleich; **kein Befund** | 07.12.2026 |
 | Satzanfänge der Zeitleisten der Bauwerksbücher (Burg 16, Kathedrale 11, Kloster 9 Sätze), wörtlich im Gebäudeführer | `Bauwerksbuch_Burg.md`, `Bauwerksbuch_Kathedrale.md`, `Bauwerksbuch_Kloster.md`, `Gebaeudefuehrer.md` | ein Satz an einer Stelle | der Gebäudeführer übernimmt die Zeitleiste wörtlich (Ausnahmenregister 4); **kein Befund** | 08.12.2026 |
 | Wappen „Ähren“ an Wohnturm 3 und „Eber“ an Wohnturm 4 an den Gängen (1420–1470) | `Bauwerksbuch_Burg.md`, 3.20 | Wappen der Häuser, die 1420 gingen | gewollt, Erinnerung an die Häuser der Burgmannen (Auftraggeber); **kein Befund** | 08.12.2026 |
+
+## 7 · Bewusst offen gelassen *(Entwurf)*
+
+| Element | Dokument | verletzte Regel | Grund | Datum |
+|---|---|---|---|---|
+| Wer 1970 die Baumaschinen am Ring anzündete | `Oeffentliches_Netz.md` 3.1 und 5; `Organisationsband_Polizei.md`; `Geschichtsbuch.md` | Lücken im Kanon werden geschlossen | die ungeklärte Tat gehört zur Geschichte des Vergleichs von 1971; **kein Befund** | 10.12.2026 |
+| Ob hinter der Kluft im tiefsten Stollen von Candlewick noch Silber liegt | `Oeffentliches_Netz.md` 3.3 und 5; `Geschichtsbuch.md`, Die Mettenschicht; `Ortsband_Candlewick.md` 2 | Lücken im Kanon werden geschlossen | die Sage lebt davon, dass es keiner weiß; **kein Befund** | 10.12.2026 |
+| Wie viel Holz das Tal nach dem Kohleausstieg von außen kauft und ob sich eine größere Geothermie lohnt | `Oeffentliches_Netz.md` 2.3 und 5; `Themenband_Infrastruktur.md` | Lücken im Kanon werden geschlossen | die Frage entscheidet der Stadtrat bis 2038; **kein Befund** | 10.12.2026 |

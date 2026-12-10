@@ -417,7 +417,7 @@ Jede Ortsgemeinde hat ihren Rat und ihre Ortsbürgermeisterin oder ihren Ortsbü
 
 ---
 
-## 4 · Zwischen den Ebenen *(Entwurf)*
+## 4 · Zwischen den Ebenen
 
 **Z1 · Stadt ↔ Ortsgemeinden**
 - Die Stadt führt die Verwaltungsgeschäfte der drei Ortsgemeinden nach den Beschlüssen ihrer Räte; die Geschäftsstelle sitzt im Hauptamt unter Karen Fairfax (Kapitel 2.2, V5).
@@ -457,4 +457,10 @@ Jede Ortsgemeinde hat ihren Rat und ihre Ortsbürgermeisterin oder ihren Ortsbü
 
 ---
 
-*(Weitere Kapitel folgen: 5 Bewusst offen gelassen.)*
+## 5 · Bewusst offen gelassen *(Entwurf)*
+
+Die folgenden Fragen bleiben gewollt ungeklärt; die Entscheidung steht im Ausnahmenregister, Abschnitt 7.
+
+- **Wer 1970 die Baumaschinen am Ring anzündete.** Gewollt offen (Kapitel 3.1, Ursprungsanker; Organisationsband Polizei).
+- **Ob hinter der Kluft im tiefsten Stollen von Candlewick noch Silber liegt.** Gewollt offen (Kapitel 3.3, Ursprungsanker; Geschichtsbuch, Die Mettenschicht).
+- **Wie viel Holz das Tal nach dem Kohleausstieg von außen kauft und ob sich eine größere Geothermie lohnt.** Gewollt offen bis zur Entscheidung des Stadtrats (Kapitel 2.3, G4).
