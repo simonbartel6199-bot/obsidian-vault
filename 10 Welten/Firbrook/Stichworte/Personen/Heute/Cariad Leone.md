@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01416
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01416"]
@@ -17,13 +18,13 @@ tags: [firbrook, stichwort, person, entwurf]
 22 Jahre · Physiotherapeutin in der Kuranlage · Hang · Fahrer · Fahrerin, Startnummer 11 · Candlewick
 
 ## Stichworte
-- fährt ihre zweite Saison Tourenwagen für Firglen Racing und behandelt nach dem Rennen schon die Nacken der halben Boxengasse (Vereinsbuch Motorsport). *(Entwurf)*
+- fährt ihre zweite Saison Tourenwagen für Firglen Racing und behandelt nach dem Rennen schon die Nacken der halben Boxengasse (Vereinsbuch Motorsport)
 - Physiotherapeutin in der Kuranlage, gerade fertig mit der Ausbildung, aus Candlewick; kam aus der Kartjugend des Clubs und fährt ihre zweite Saison im Team
 - Behandelt nach dem Rennen schon die Nacken der halben Boxengasse und hält die Startaufstellung jedes Rennens in einem kleinen Heft fest
-- Will die Serie gewinnen, bevor Morcant Griffin aufhört. *(Entwurf)*
+- Will die Serie gewinnen, bevor Morcant Griffin aufhört
 
 ## Verbunden mit
-- [[Candlewick]]
+- [[Candlewick]] · [[Firglen]] · [[Morcant Griffin]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]

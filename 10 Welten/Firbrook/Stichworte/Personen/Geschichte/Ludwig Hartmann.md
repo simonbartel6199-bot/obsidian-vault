@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00134
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00134"]
@@ -23,7 +24,7 @@ Im Jahr 1969 will der Club unter seinem Präsidenten, dem Unternehmer Ludwig Har
 - 1969 bis 1972 · Der Ausbau und der Vergleich. Unter Präsident Ludwig Hartmann will der Club Fahrerlager und Campingplatz auf den Wiesen des Kessels bauen.
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Glenhaven Ring GmbH]] · [[Senovira]]
+- [[Polizeiinspektion]] · [[Glenhaven Ring GmbH]] · [[Senovira]] · [[Deirdre Ó Laoghaire]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Rennstrecke#Der Bau in Etappen]]

@@ -1,5 +1,6 @@
 ---
 typ: pass
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Bealach an t-Salainn"]
 liegt_in: ["[[Gebirge]]"]
@@ -21,7 +22,7 @@ Pass, Passstraße West · Westen, ca. 2.170 m
 - Passbus Salzpass: Busbahnhof – Herluinstraße – Aubry-Ring – Sveinssonstraße – Passstraße West über den Salzpass (ca. 2.170 m) – aus dem Tal; alle 2 Stunden.
 
 ## Verbunden mit
-- [[Gebirge]]
+- [[Gebirge]] · [[Pilgrims Pass]] · [[Herluinstraße]] · [[Aubry-Ring]] · [[Sveinssonstraße]] · [[Naoise Fitzgerald]] · [[Linh Kenny]] · [[Ghislain Reinhold]] · [[Eoin Rivière]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -42,6 +43,7 @@ Pass, Passstraße West · Westen, ca. 2.170 m
 - [[Buch_der_Menschen_Doerfer]]
   - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
   - [[Buch_der_Menschen_Doerfer#Hintergassen]]
+  - [[Buch_der_Menschen_Doerfer#Anger]]
   - [[Buch_der_Menschen_Doerfer#Gassen]]
   - [[Buch_der_Menschen_Doerfer#Main Street]]
 - [[Buch_der_Menschen_Firbrook]]

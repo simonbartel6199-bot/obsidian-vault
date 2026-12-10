@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00118
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00118"]
@@ -29,7 +30,7 @@ In der Unterstadt sammelt Iantumara die Kelten um sich, die Tochter eines Gerber
 - … weitere 8 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Vepotalos]] · [[Dombaumeister Tomos]] · [[Baumeister Lorcan]] · [[Eporedorix]] · [[Bischof Cormac]] · [[Bischof Camulogenos]] · [[Dombaumeister Maredudd]]
+- [[Vepotalos]] · [[Dombaumeister Tomos]] · [[Baumeister Lorcan]] · [[Eporedorix]] · [[Bischof Cormac]] · [[Bischof Camulogenos]] · [[Dombaumeister Maredudd]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Kathedrale#Krypta und Sakristei]]

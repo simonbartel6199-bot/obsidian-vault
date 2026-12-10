@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00582
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00582"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - wendig, mutig im Gegenstoß
 
 ## Verbunden mit
-- [[Firbrook HK]]
+- [[Firbrook HK]] · [[Gartenfeld]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kader]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00122
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00122"]
@@ -25,7 +26,7 @@ Angeführt werden sie von Gautier, einem Kaufmann aus einer alten normannischen 
 - Isobel, der ersten Frau im Rat, 1463
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Stadtverwaltung Firbrook]] · [[Gautier]]
+- [[Polizeiinspektion]] · [[Stadtverwaltung Firbrook]] · [[Gautier]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-19 · Volkshochschule · C]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00909
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00909"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem Markt am Bahnhof
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Knud Ingwersen]] · [[Ronja Tierney]]
+- [[Fischerwiek]] · [[Knud Ingwersen]] · [[Ronja Tierney]] · [[Netzgasse]] · [[Weihnachtsmarkt der Stadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Altwiek]]

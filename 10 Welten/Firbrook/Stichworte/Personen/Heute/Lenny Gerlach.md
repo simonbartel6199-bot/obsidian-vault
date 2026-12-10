@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00622
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00622"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Viertelband West
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Stadtwerke]] · [[Tammo Behrens]]
+- [[Fischerwiek]] · [[Stadtwerke]] · [[Tammo Behrens]] · [[Bunte Reihe (Fischerwiek)]] · [[Sveinssonstraße]] · [[Mittsommer in der Fischerwiek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

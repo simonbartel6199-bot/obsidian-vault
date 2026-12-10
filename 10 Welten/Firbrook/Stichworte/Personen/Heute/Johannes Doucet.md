@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01149
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01149"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Geht in zwei Jahren in den Ruhestand und hat schon eine Liste der Pässe, die er dann mit dem Rad fährt
 
 ## Verbunden mit
-- [[Polizeiinspektion]]
+- [[Polizeiinspektion]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Tagdienst]]

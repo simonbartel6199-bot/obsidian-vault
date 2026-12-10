@@ -754,6 +754,22 @@
   "art": "prosa"
  },
  {
+  "name": "Marcella Renault",
+  "alter": 58,
+  "rolle": "Fahrlehrerin, Teamchefin von Racing Neelville",
+  "text": "führt das Team im Cuprennen des Automobilclubs Salzpass und steht bei jedem Rennen mit der Stoppuhr ihres Vaters an der Boxenmauer (Vereinsbuch Motorsport). *(Entwurf)*",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Leise Verbindungen",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Neelville",
+   "Anger",
+   "Leise Verbindungen"
+  ],
+  "zeile": 163,
+  "art": "prosa"
+ },
+ {
   "name": "Dirk Tator",
   "alter": 55,
   "rolle": "Dirigent der Blaskapelle",
@@ -765,7 +781,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 167,
+  "zeile": 170,
   "art": "prosa"
  },
  {
@@ -780,7 +796,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 169,
+  "zeile": 172,
   "art": "prosa"
  },
  {
@@ -795,7 +811,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 171,
+  "zeile": 174,
   "art": "prosa"
  },
  {
@@ -810,7 +826,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 173,
+  "zeile": 176,
   "art": "prosa"
  },
  {
@@ -825,7 +841,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 175,
+  "zeile": 178,
   "art": "prosa"
  },
  {
@@ -840,7 +856,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 177,
+  "zeile": 180,
   "art": "prosa"
  },
  {
@@ -855,7 +871,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 179,
+  "zeile": 182,
   "art": "prosa"
  },
  {
@@ -870,7 +886,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 181,
+  "zeile": 184,
   "art": "prosa"
  },
  {
@@ -885,7 +901,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 183,
+  "zeile": 186,
   "art": "prosa"
  },
  {
@@ -900,7 +916,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 185,
+  "zeile": 188,
   "art": "prosa"
  },
  {
@@ -915,7 +931,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 187,
+  "zeile": 190,
   "art": "prosa"
  },
  {
@@ -931,7 +947,7 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 195,
+  "zeile": 198,
   "art": "prosa"
  },
  {
@@ -947,7 +963,7 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 197,
+  "zeile": 200,
   "art": "prosa"
  },
  {
@@ -963,7 +979,23 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 199,
+  "zeile": 202,
+  "art": "prosa"
+ },
+ {
+  "name": "Silvester Asselin",
+  "alter": 41,
+  "rolle": "Busfahrer im Regionalverkehr",
+  "text": "fährt für Racing Neelville einen BMW M2 Cup im Cuprennen und im Winter Curling (Vereinsbuch Motorsport). *(Entwurf)*",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Leise Verbindungen",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Neelville",
+   "Gassen",
+   "Leise Verbindungen"
+  ],
+  "zeile": 204,
   "art": "prosa"
  },
  {
@@ -978,7 +1010,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 206,
+  "zeile": 211,
   "art": "prosa"
  },
  {
@@ -993,7 +1025,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 208,
+  "zeile": 213,
   "art": "prosa"
  },
  {
@@ -1008,7 +1040,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 210,
+  "zeile": 215,
   "art": "prosa"
  },
  {
@@ -1023,7 +1055,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 212,
+  "zeile": 217,
   "art": "prosa"
  },
  {
@@ -1038,7 +1070,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 214,
+  "zeile": 219,
   "art": "prosa"
  },
  {
@@ -1053,7 +1085,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 216,
+  "zeile": 221,
   "art": "prosa"
  },
  {
@@ -1068,7 +1100,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 218,
+  "zeile": 223,
   "art": "prosa"
  },
  {
@@ -1083,7 +1115,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 220,
+  "zeile": 225,
   "art": "prosa"
  },
  {
@@ -1098,7 +1130,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 222,
+  "zeile": 227,
   "art": "prosa"
  },
  {
@@ -1113,7 +1145,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 224,
+  "zeile": 229,
   "art": "prosa"
  },
  {
@@ -1128,7 +1160,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 226,
+  "zeile": 231,
   "art": "prosa"
  },
  {
@@ -1143,7 +1175,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 228,
+  "zeile": 233,
   "art": "prosa"
  },
  {
@@ -1158,7 +1190,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 230,
+  "zeile": 235,
   "art": "prosa"
  },
  {
@@ -1173,7 +1205,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 232,
+  "zeile": 237,
   "art": "prosa"
  },
  {
@@ -1188,7 +1220,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 234,
+  "zeile": 239,
   "art": "prosa"
  },
  {
@@ -1203,7 +1235,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 236,
+  "zeile": 241,
   "art": "prosa"
  },
  {
@@ -1218,7 +1250,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 238,
+  "zeile": 243,
   "art": "prosa"
  },
  {
@@ -1233,7 +1265,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 259,
+  "zeile": 264,
   "art": "prosa"
  },
  {
@@ -1248,7 +1280,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 261,
+  "zeile": 266,
   "art": "prosa"
  },
  {
@@ -1263,7 +1295,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 263,
+  "zeile": 268,
   "art": "prosa"
  },
  {
@@ -1278,7 +1310,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 265,
+  "zeile": 270,
   "art": "prosa"
  },
  {
@@ -1293,7 +1325,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 267,
+  "zeile": 272,
   "art": "prosa"
  },
  {
@@ -1308,7 +1340,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 269,
+  "zeile": 274,
   "art": "prosa"
  },
  {
@@ -1323,7 +1355,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 271,
+  "zeile": 276,
   "art": "prosa"
  },
  {
@@ -1338,7 +1370,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 273,
+  "zeile": 278,
   "art": "prosa"
  },
  {
@@ -1353,7 +1385,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 275,
+  "zeile": 280,
   "art": "prosa"
  },
  {
@@ -1368,7 +1400,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 277,
+  "zeile": 282,
   "art": "prosa"
  },
  {
@@ -1384,7 +1416,7 @@
    "Main Street",
    "Leise Verbindungen"
   ],
-  "zeile": 285,
+  "zeile": 290,
   "art": "prosa"
  },
  {
@@ -1399,7 +1431,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 292,
+  "zeile": 297,
   "art": "prosa"
  },
  {
@@ -1414,7 +1446,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 294,
+  "zeile": 299,
   "art": "prosa"
  },
  {
@@ -1429,7 +1461,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 296,
+  "zeile": 301,
   "art": "prosa"
  },
  {
@@ -1444,7 +1476,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 298,
+  "zeile": 303,
   "art": "prosa"
  },
  {
@@ -1459,7 +1491,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 300,
+  "zeile": 305,
   "art": "prosa"
  },
  {
@@ -1474,7 +1506,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 302,
+  "zeile": 307,
   "art": "prosa"
  },
  {
@@ -1489,7 +1521,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 304,
+  "zeile": 309,
   "art": "prosa"
  },
  {
@@ -1504,7 +1536,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 306,
+  "zeile": 311,
   "art": "prosa"
  },
  {
@@ -1519,7 +1551,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 308,
+  "zeile": 313,
   "art": "prosa"
  },
  {
@@ -1534,7 +1566,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 310,
+  "zeile": 315,
   "art": "prosa"
  },
  {
@@ -1549,14 +1581,14 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 312,
+  "zeile": 317,
   "art": "prosa"
  },
  {
   "name": "Cariad Leone",
   "alter": 22,
   "rolle": "Physiotherapeutin in der Kuranlage",
-  "text": "fährt ihre zweite Saison Tourenwagen für Firglen Racing und behandelt nach dem Rennen schon die Nacken der halben Boxengasse (Vereinsbuch Motorsport). *(Entwurf)*",
+  "text": "fährt ihre zweite Saison Tourenwagen für Firglen Racing und behandelt nach dem Rennen schon die Nacken der halben Boxengasse (Vereinsbuch Motorsport).",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Leise Verbindungen",
   "kopf": [
@@ -1565,7 +1597,7 @@
    "Hang",
    "Leise Verbindungen"
   ],
-  "zeile": 320,
+  "zeile": 325,
   "art": "prosa"
  },
  {
@@ -1580,7 +1612,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 327,
+  "zeile": 332,
   "art": "prosa"
  },
  {
@@ -1595,7 +1627,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 329,
+  "zeile": 334,
   "art": "prosa"
  },
  {
@@ -1610,7 +1642,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 331,
+  "zeile": 336,
   "art": "prosa"
  },
  {
@@ -16952,6 +16984,34 @@
   "art": "zelle"
  },
  {
+  "name": "Marcella Renault",
+  "alter": 58,
+  "rolle": "Anger",
+  "text": "",
+  "band": "Ortsband_Neelville",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Neelville",
+   "7 · Menschen"
+  ],
+  "zeile": 292,
+  "art": "zelle"
+ },
+ {
+  "name": "Silvester Asselin",
+  "alter": 41,
+  "rolle": "Gassen",
+  "text": "",
+  "band": "Ortsband_Neelville",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Neelville",
+   "7 · Menschen"
+  ],
+  "zeile": 293,
+  "art": "zelle"
+ },
+ {
   "name": "Enrico Marchetti",
   "alter": 52,
   "rolle": "Gassen",
@@ -16962,7 +17022,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 292,
+  "zeile": 294,
   "art": "zelle"
  },
  {
@@ -16976,7 +17036,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 293,
+  "zeile": 295,
   "art": "zelle"
  },
  {
@@ -16990,7 +17050,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 294,
+  "zeile": 296,
   "art": "zelle"
  },
  {
@@ -17004,7 +17064,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 295,
+  "zeile": 297,
   "art": "zelle"
  },
  {
@@ -17018,7 +17078,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 296,
+  "zeile": 298,
   "art": "zelle"
  },
  {
@@ -17032,7 +17092,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 297,
+  "zeile": 299,
   "art": "zelle"
  },
  {
@@ -17046,7 +17106,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 298,
+  "zeile": 300,
   "art": "zelle"
  },
  {
@@ -17060,7 +17120,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 299,
+  "zeile": 301,
   "art": "zelle"
  },
  {
@@ -17074,7 +17134,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 300,
+  "zeile": 302,
   "art": "zelle"
  },
  {
@@ -17088,7 +17148,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 301,
+  "zeile": 303,
   "art": "zelle"
  },
  {
@@ -17102,7 +17162,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 302,
+  "zeile": 304,
   "art": "zelle"
  },
  {
@@ -17116,7 +17176,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 303,
+  "zeile": 305,
   "art": "zelle"
  },
  {
@@ -17130,7 +17190,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 304,
+  "zeile": 306,
   "art": "zelle"
  },
  {
@@ -17144,7 +17204,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 305,
+  "zeile": 307,
   "art": "zelle"
  },
  {
@@ -17158,7 +17218,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 306,
+  "zeile": 308,
   "art": "zelle"
  },
  {
@@ -17172,7 +17232,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 307,
+  "zeile": 309,
   "art": "zelle"
  },
  {
@@ -17186,7 +17246,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 308,
+  "zeile": 310,
   "art": "zelle"
  },
  {
@@ -17200,7 +17260,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 309,
+  "zeile": 311,
   "art": "zelle"
  },
  {
@@ -27661,7 +27721,7 @@
   "name": "Simon Bartel",
   "alter": 27,
   "rolle": "Fahrer, Startnummer 12",
-  "text": "siehe Vollprofil Simon Bartel. *(Entwurf)*",
+  "text": "siehe Vollprofil Simon Bartel.",
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.2 · Firglen Racing, Candlewick",
   "kopf": [
@@ -27676,7 +27736,7 @@
   "name": "Cariad Leone",
   "alter": 22,
   "rolle": "Fahrerin, Startnummer 11",
-  "text": "Physiotherapeutin in der Kuranlage, gerade fertig mit der Ausbildung, aus Candlewick; kam aus der Kartjugend des Clubs und fährt ihre zweite Saison im Team. Behandelt nach dem Rennen schon die Nacken der halben Boxengasse und hält die Startaufstellung jedes Rennens in einem kleinen Heft fest. Will die Serie gewinnen, bevor Morcant Griffin aufhört. *(Entwurf)*",
+  "text": "Physiotherapeutin in der Kuranlage, gerade fertig mit der Ausbildung, aus Candlewick; kam aus der Kartjugend des Clubs und fährt ihre zweite Saison im Team. Behandelt nach dem Rennen schon die Nacken der halben Boxengasse und hält die Startaufstellung jedes Rennens in einem kleinen Heft fest. Will die Serie gewinnen, bevor Morcant Griffin aufhört.",
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.2 · Firglen Racing, Candlewick",
   "kopf": [
@@ -27865,6 +27925,246 @@
    "3.4 · Écurie François, Port Lismore"
   ],
   "zeile": 148,
+  "art": "prosa"
+ },
+ {
+  "name": "Marcella Renault",
+  "alter": 58,
+  "rolle": "Teamchefin",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "4.2 · Racing Neelville",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "4.2 · Racing Neelville"
+  ],
+  "zeile": 169,
+  "art": "zelle"
+ },
+ {
+  "name": "Silvester Asselin",
+  "alter": 41,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "4.2 · Racing Neelville",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "4.2 · Racing Neelville"
+  ],
+  "zeile": 170,
+  "art": "zelle"
+ },
+ {
+  "name": "Marcella Renault",
+  "alter": 58,
+  "rolle": "Teamchefin",
+  "text": "Fahrlehrerin aus Neelville; gründete das Team, als ihr ehemaliger Fahrschüler Silvester Asselin unbedingt Rennen fahren wollte, und bringt seitdem den Nachwuchs des Dorfs zum Club. Steht bei jedem Rennen mit der Stoppuhr ihres Vaters an der Boxenmauer, obwohl die Zeitnahme alles misst. Will einmal den Titel der Klasse ins Dorf holen.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "4.2 · Racing Neelville",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "4.2 · Racing Neelville"
+  ],
+  "zeile": 172,
+  "art": "prosa"
+ },
+ {
+  "name": "Silvester Asselin",
+  "alter": 41,
+  "rolle": "Fahrer, Startnummer 62",
+  "text": "Busfahrer im Regionalverkehr aus Neelville; kennt jede Kurve im Tal aus der Fahrerkabine und fährt im Rennen so gleichmäßig, dass man seine Rundenzeiten untereinander schreiben könnte. Spielt im Winter Curling. Will seiner früheren Fahrlehrerin einmal den Sieg in der Klasse schenken.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "4.2 · Racing Neelville",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "4.2 · Racing Neelville"
+  ],
+  "zeile": 176,
+  "art": "prosa"
+ },
+ {
+  "name": "Kekoa Durand",
+  "alter": 64,
+  "rolle": "Teamchef",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "4.3 · Durand Cup Racing, Fort Bellamy",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "4.3 · Durand Cup Racing, Fort Bellamy"
+  ],
+  "zeile": 186,
+  "art": "zelle"
+ },
+ {
+  "name": "Émy Hirsch",
+  "alter": 33,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "4.3 · Durand Cup Racing, Fort Bellamy",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "4.3 · Durand Cup Racing, Fort Bellamy"
+  ],
+  "zeile": 187,
+  "art": "zelle"
+ },
+ {
+  "name": "Lasse Declercq",
+  "alter": 41,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "4.3 · Durand Cup Racing, Fort Bellamy",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "4.3 · Durand Cup Racing, Fort Bellamy"
+  ],
+  "zeile": 187,
+  "art": "zelle"
+ },
+ {
+  "name": "Kekoa Durand",
+  "alter": 64,
+  "rolle": "Teamchef",
+  "text": "war dreißig Jahre Renningenieur in Markenpokalen und hat sich mit dem Team einen späten Traum erfüllt; kocht im Fahrerlager für alle, auch für die Konkurrenz. Will das Team so führen, dass seine Fahrer weiterkommen als er.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "4.3 · Durand Cup Racing, Fort Bellamy",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "4.3 · Durand Cup Racing, Fort Bellamy"
+  ],
+  "zeile": 189,
+  "art": "prosa"
+ },
+ {
+  "name": "Émy Hirsch",
+  "alter": 33,
+  "rolle": "Fahrerin, Startnummer 91, Porsche 911 GT3 Cup",
+  "text": "Pilotin bei einer Fluggesellschaft; plant jedes Rennwochenende um ihren Dienstplan herum und fährt mit der Ruhe einer Landung bei Seitenwind. Will einmal ein Rennen der großen Serien am Ring fahren.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "4.3 · Durand Cup Racing, Fort Bellamy",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "4.3 · Durand Cup Racing, Fort Bellamy"
+  ],
+  "zeile": 191,
+  "art": "prosa"
+ },
+ {
+  "name": "Lasse Declercq",
+  "alter": 41,
+  "rolle": "Fahrer, Startnummer 92, Porsche 718 Cayman GT4 RS Clubsport",
+  "text": "Zimmermann mit eigenem Betrieb; kam spät zum Rennsport, nachdem er mit vierzig zum ersten Mal einen Trackday am Ring gefahren war. Lacht über jeden eigenen Fehler zuerst. Will in den 911 aufsteigen.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "4.3 · Durand Cup Racing, Fort Bellamy",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "4.3 · Durand Cup Racing, Fort Bellamy"
+  ],
+  "zeile": 193,
+  "art": "prosa"
+ },
+ {
+  "name": "Clio Barre",
+  "alter": 47,
+  "rolle": "Teamchefin",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "4.4 · Barre Motorsport, Stonehaven",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "4.4 · Barre Motorsport, Stonehaven"
+  ],
+  "zeile": 203,
+  "art": "zelle"
+ },
+ {
+  "name": "Mordecai Guillaume",
+  "alter": 45,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "4.4 · Barre Motorsport, Stonehaven",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "4.4 · Barre Motorsport, Stonehaven"
+  ],
+  "zeile": 204,
+  "art": "zelle"
+ },
+ {
+  "name": "Rhena Valentin",
+  "alter": 28,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "4.4 · Barre Motorsport, Stonehaven",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "4.4 · Barre Motorsport, Stonehaven"
+  ],
+  "zeile": 204,
+  "art": "zelle"
+ },
+ {
+  "name": "Clio Barre",
+  "alter": 47,
+  "rolle": "Teamchefin",
+  "text": "führt ein Unternehmen für Hafenkräne in Stonehaven und das Team aus eigener Tasche; hat den Ferrari gekauft, ohne ihn selbst je zu fahren. Will beweisen, dass ein privates Team mit den großen mithalten kann.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "4.4 · Barre Motorsport, Stonehaven",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "4.4 · Barre Motorsport, Stonehaven"
+  ],
+  "zeile": 206,
+  "art": "prosa"
+ },
+ {
+  "name": "Mordecai Guillaume",
+  "alter": 45,
+  "rolle": "Fahrer, Startnummer 27, Ferrari 296 GT3",
+  "text": "Architekt; fuhr früher Langstrecke und kehrte nach zehn Jahren Pause zurück. Zeichnet nach jedem Rennen die Ideallinie aus dem Gedächtnis auf Transparentpapier. Will ein Rennen ohne einen einzigen Fehler fahren.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "4.4 · Barre Motorsport, Stonehaven",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "4.4 · Barre Motorsport, Stonehaven"
+  ],
+  "zeile": 208,
+  "art": "prosa"
+ },
+ {
+  "name": "Rhena Valentin",
+  "alter": 28,
+  "rolle": "Fahrerin, Startnummer 28, BMW M240i Racing",
+  "text": "Mechanikerin im Team und Fahrerin zugleich; baut ihren Wagen selbst auf und fährt ihn am Wochenende. Will mit ihrem Erspartem einmal in die Klasse der GT3.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "4.4 · Barre Motorsport, Stonehaven",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "4.4 · Barre Motorsport, Stonehaven"
+  ],
+  "zeile": 210,
   "art": "prosa"
  },
  {

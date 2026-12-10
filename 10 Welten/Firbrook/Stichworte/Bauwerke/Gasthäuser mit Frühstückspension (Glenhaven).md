@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["DK-07", "Gasthäuser mit Frühstückspension"]
 liegt_in: "[[Glenhaven]]"
@@ -29,7 +30,7 @@ Baujahre 1932–1938 · Lodges im Rustikalstil, Feldstein und Rundholz · Glenha
 - Zierrat: geschnitzte Schilder an Ketten unter der Veranda, Laternen aus Schmiedeeisen an jeder Stütze, Blumenkästen an beiden Geschossen, Hirschgeweih über dem Zwerchgiebel.
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Malvina Ó Dubhghaill]]
+- [[Glenhaven]] · [[Malvina Ó Dubhghaill]] · [[Gasthäuser Fiona Landry]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

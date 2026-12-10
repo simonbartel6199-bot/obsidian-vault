@@ -160,6 +160,9 @@ Vidal kauft den Käse bei den Eks, Fournier bedient bei ihr. Janisch spielt in d
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neelville, Abschnitt 2.1.*
 
+**Marcella Renault (58), Fahrlehrerin, Teamchefin von Racing Neelville** — führt das Team im Cuprennen des Automobilclubs Salzpass und steht bei jedem Rennen mit der Stoppuhr ihres Vaters an der Boxenmauer (Vereinsbuch Motorsport). *(Entwurf)*
+
+
 ### Gassen
 
 *die sieben Gassen und der äußere Dorfweg, Häuser giebelständig mit Vorgärten, Stadel und Holzlegen dahinter*
@@ -197,6 +200,8 @@ Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen s
 **Enrico Marchetti (52), Trattoria Marchetti im Vereinsheim des SV** — hat den Holzofen hinter dem Heim selbst gemauert und backt darin sonntags Brot für halb Neelville; spielt Tenorhorn in der Blaskapelle. Steht bei den Alten Herren im Tor und will einmal gegen die SG aus dem Kessel gewinnen.
 
 **Jaro Proulx (16), Auszubildender zum Land- und Baumaschinenmechatroniker** — fährt die Formelserie des Automobilclubs Salzpass und schraubt am eigenen Wagen mit (Vereinsbuch Motorsport).
+
+**Silvester Asselin (41), Busfahrer im Regionalverkehr** — fährt für Racing Neelville einen BMW M2 Cup im Cuprennen und im Winter Curling (Vereinsbuch Motorsport). *(Entwurf)*
 
 
 ### Höfe
@@ -317,7 +322,7 @@ Cameron hält den Schlüssel der Kirche, in der Lloyd spielt; Coates hackt ihr d
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Candlewick, Abschnitt 2.2.*
 
-**Cariad Leone (22), Physiotherapeutin in der Kuranlage** — fährt ihre zweite Saison Tourenwagen für Firglen Racing und behandelt nach dem Rennen schon die Nacken der halben Boxengasse (Vereinsbuch Motorsport). *(Entwurf)*
+**Cariad Leone (22), Physiotherapeutin in der Kuranlage** — fährt ihre zweite Saison Tourenwagen für Firglen Racing und behandelt nach dem Rennen schon die Nacken der halben Boxengasse (Vereinsbuch Motorsport).
 
 
 ### Bergwerk

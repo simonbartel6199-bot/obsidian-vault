@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00344
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00344"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Füttert jeden Morgen die Enten am Kanal, obwohl Owen sie bittet, es zu lassen
 
 ## Verbunden mit
-- [[Neustadt]] · [[Cerys Owen]]
+- [[Neustadt]] · [[Cerys Owen]] · [[Speicherufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]

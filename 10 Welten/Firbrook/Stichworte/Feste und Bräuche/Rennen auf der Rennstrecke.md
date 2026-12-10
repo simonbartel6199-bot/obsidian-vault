@@ -81,3 +81,4 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
   - [[Vereinsbuch_Motorsport#Kapitel 1 · Steckbrief]]
   - [[Vereinsbuch_Motorsport#Kapitel 2 · Formelserie]]
   - [[Vereinsbuch_Motorsport#2.4 · Écurie De Backer, Saint-Aldric]]
+  - [[Vereinsbuch_Motorsport#4.3 · Durand Cup Racing, Fort Bellamy]]

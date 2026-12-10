@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-13", "Stege über den Mühlkanal"]
 liegt_in: "[[Neustadt]]"
@@ -30,7 +31,7 @@ Baujahre 1612 (Steg West), um 1720 (Ost, nördlicher), 1876 (Ost, mittlerer), 19
 - Gemeinsam: Unter jedem Steg eine Laterne über dem Wasser; an den Widerlagern eiserne Ringe für Boote.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Gillian Talbot]] · [[Mavis Talbot]] · [[Die Häuser am Wasser (Neustadt)]]
+- [[Neustadt]] · [[Gillian Talbot]] · [[Mavis Talbot]] · [[Die Häuser am Wasser (Neustadt)]] · [[Diviciacosstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

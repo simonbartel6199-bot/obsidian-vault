@@ -107,13 +107,13 @@
 | **Fahrzeuge** | zwei Audi RS 3 LMS TCR, ein Lastwagen mit Auflieger |
 | **Startnummern** | 11 und 12 |
 | **Teamchef** | Morcant Griffin (54) |
-| **Fahrer** | Simon Bartel (27), Cariad Leone (22) *(Entwurf)* |
+| **Fahrer** | Simon Bartel (27), Cariad Leone (22) |
 
 **Morcant Griffin (54), Teamchef** — Karosseriebauermeister mit eigener Werkstatt in Candlewick; fuhr bis 2009 selbst Tourenwagen im Club und gründete danach das Team mit dem Geld aus dem Verkauf seines letzten Rennwagens. Richtet jede Delle am Wagen noch in der Nacht nach dem Rennen. Will einmal mit dem Team ein Rennen der großen Serien am Ring fahren.
 
-**Simon Bartel (27), Fahrer, Startnummer 12** — siehe Vollprofil Simon Bartel. *(Entwurf)*
+**Simon Bartel (27), Fahrer, Startnummer 12** — siehe Vollprofil Simon Bartel.
 
-**Cariad Leone (22), Fahrerin, Startnummer 11** — Physiotherapeutin in der Kuranlage, gerade fertig mit der Ausbildung, aus Candlewick; kam aus der Kartjugend des Clubs und fährt ihre zweite Saison im Team. Behandelt nach dem Rennen schon die Nacken der halben Boxengasse und hält die Startaufstellung jedes Rennens in einem kleinen Heft fest. Will die Serie gewinnen, bevor Morcant Griffin aufhört. *(Entwurf)*
+**Cariad Leone (22), Fahrerin, Startnummer 11** — Physiotherapeutin in der Kuranlage, gerade fertig mit der Ausbildung, aus Candlewick; kam aus der Kartjugend des Clubs und fährt ihre zweite Saison im Team. Behandelt nach dem Rennen schon die Nacken der halben Boxengasse und hält die Startaufstellung jedes Rennens in einem kleinen Heft fest. Will die Serie gewinnen, bevor Morcant Griffin aufhört.
 
 ### 3.3 · Wallace Racing, Kilbrannan
 
@@ -147,9 +147,67 @@
 
 **Enfys Kobayashi (25), Fahrerin, Startnummer 52** — studiert Meteorologie und sagt vor jedem Rennen das Wetter am Ring auf die Viertelstunde voraus, meistens richtig. Will einmal ein Regenrennen gewinnen, das sie selbst vorhergesagt hat.
 
-## Kapitel 4 · Cuprennen
+## Kapitel 4 · Cuprennen *(Entwurf)*
 
-*(offen)*
+### 4.1 · Die Serie
+
+| Feld | Angabe |
+|---|---|
+| **Fahrzeuge** | mehrere Klassen in einem Rennen: GT3 privater Teams; Porsche 911 GT3 Cup; Porsche 718 Cayman GT4 RS Clubsport; BMW M2 Cup; BMW M240i Racing |
+| **Startfeld** | rund **30** Wagen, davon nur einzelne GT3 |
+| **Fahrer** | ab 16 Jahren, mit Rennlizenz; Wertung in jeder Klasse |
+| **Läufe** | drei im Jahr am Ring, je zwei Rennen über **14 Runden** für die Führenden (Rennkalender) |
+
+### 4.2 · Racing Neelville
+
+| Feld | Angabe |
+|---|---|
+| **Sitz** | Neelville |
+| **Fahrzeuge** | zwei BMW M2 Cup, ein Transporter mit Doppelanhänger |
+| **Klasse** | BMW M2 Cup |
+| **Startnummern** | 61 und 62 |
+| **Teamchefin** | Marcella Renault (58) |
+| **Fahrer** | Mann aus dem Dorf im Kessel *(Name offen)*, Silvester Asselin (41) |
+
+**Marcella Renault (58), Teamchefin** — Fahrlehrerin aus Neelville; gründete das Team, als ihr ehemaliger Fahrschüler Silvester Asselin unbedingt Rennen fahren wollte, und bringt seitdem den Nachwuchs des Dorfs zum Club. Steht bei jedem Rennen mit der Stoppuhr ihres Vaters an der Boxenmauer, obwohl die Zeitnahme alles misst. Will einmal den Titel der Klasse ins Dorf holen.
+
+**Mann aus dem Dorf im Kessel *(Name offen)*, Fahrer, Startnummer 61** — siehe Vollprofil.
+
+**Silvester Asselin (41), Fahrer, Startnummer 62** — Busfahrer im Regionalverkehr aus Neelville; kennt jede Kurve im Tal aus der Fahrerkabine und fährt im Rennen so gleichmäßig, dass man seine Rundenzeiten untereinander schreiben könnte. Spielt im Winter Curling. Will seiner früheren Fahrlehrerin einmal den Sieg in der Klasse schenken.
+
+### 4.3 · Durand Cup Racing, Fort Bellamy
+
+| Feld | Angabe |
+|---|---|
+| **Sitz** | Fort Bellamy |
+| **Fahrzeuge** | ein Porsche 911 GT3 Cup, ein Porsche 718 Cayman GT4 RS Clubsport, ein Lastwagen mit Auflieger |
+| **Klassen** | Porsche 911 GT3 Cup; Porsche 718 Cayman GT4 RS Clubsport |
+| **Startnummern** | 91 und 92 |
+| **Teamchef** | Kekoa Durand (64) |
+| **Fahrer** | Émy Hirsch (33), Lasse Declercq (41) |
+
+**Kekoa Durand (64), Teamchef** — war dreißig Jahre Renningenieur in Markenpokalen und hat sich mit dem Team einen späten Traum erfüllt; kocht im Fahrerlager für alle, auch für die Konkurrenz. Will das Team so führen, dass seine Fahrer weiterkommen als er.
+
+**Émy Hirsch (33), Fahrerin, Startnummer 91, Porsche 911 GT3 Cup** — Pilotin bei einer Fluggesellschaft; plant jedes Rennwochenende um ihren Dienstplan herum und fährt mit der Ruhe einer Landung bei Seitenwind. Will einmal ein Rennen der großen Serien am Ring fahren.
+
+**Lasse Declercq (41), Fahrer, Startnummer 92, Porsche 718 Cayman GT4 RS Clubsport** — Zimmermann mit eigenem Betrieb; kam spät zum Rennsport, nachdem er mit vierzig zum ersten Mal einen Trackday am Ring gefahren war. Lacht über jeden eigenen Fehler zuerst. Will in den 911 aufsteigen.
+
+### 4.4 · Barre Motorsport, Stonehaven
+
+| Feld | Angabe |
+|---|---|
+| **Sitz** | Stonehaven |
+| **Fahrzeuge** | ein Ferrari 296 GT3, ein BMW M240i Racing, ein Lastwagen mit Werkstattaufbau |
+| **Klassen** | GT3; BMW M240i Racing |
+| **Startnummern** | 27 und 28 |
+| **Teamchefin** | Clio Barre (47) |
+| **Fahrer** | Mordecai Guillaume (45), Rhena Valentin (28) |
+
+**Clio Barre (47), Teamchefin** — führt ein Unternehmen für Hafenkräne in Stonehaven und das Team aus eigener Tasche; hat den Ferrari gekauft, ohne ihn selbst je zu fahren. Will beweisen, dass ein privates Team mit den großen mithalten kann.
+
+**Mordecai Guillaume (45), Fahrer, Startnummer 27, Ferrari 296 GT3** — Architekt; fuhr früher Langstrecke und kehrte nach zehn Jahren Pause zurück. Zeichnet nach jedem Rennen die Ideallinie aus dem Gedächtnis auf Transparentpapier. Will ein Rennen ohne einen einzigen Fehler fahren.
+
+**Rhena Valentin (28), Fahrerin, Startnummer 28, BMW M240i Racing** — Mechanikerin im Team und Fahrerin zugleich; baut ihren Wagen selbst auf und fährt ihn am Wochenende. Will mit ihrem Erspartem einmal in die Klasse der GT3.
 
 ## Kapitel 5 · Historisches Rennen
 

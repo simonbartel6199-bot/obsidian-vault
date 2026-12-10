@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1423,
+ "naechste": 1431,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -14241,6 +14241,86 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Fahrer; Fahrerin, Startnummer 52"
+  },
+  {
+   "id": "FB-P-01423",
+   "seit": "2026-12-10",
+   "name": "Marcella Renault",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Marcella Renault.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fahrlehrerin, Teamchefin von Racing Neelville; Anger; Teamchefin"
+  },
+  {
+   "id": "FB-P-01424",
+   "seit": "2026-12-10",
+   "name": "Silvester Asselin",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Silvester Asselin.md",
+   "geburtsjahr": 1985,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Busfahrer im Regionalverkehr; Gassen; Fahrer; Fahrer, Startnummer 62"
+  },
+  {
+   "id": "FB-P-01425",
+   "seit": "2026-12-10",
+   "name": "Kekoa Durand",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Kekoa Durand.md",
+   "geburtsjahr": 1962,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Teamchef"
+  },
+  {
+   "id": "FB-P-01426",
+   "seit": "2026-12-10",
+   "name": "Émy Hirsch",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Émy Hirsch.md",
+   "geburtsjahr": 1993,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fahrer; Fahrerin, Startnummer 91, Porsche 911 GT3 Cup"
+  },
+  {
+   "id": "FB-P-01427",
+   "seit": "2026-12-10",
+   "name": "Lasse Declercq",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Lasse Declercq.md",
+   "geburtsjahr": 1985,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fahrer; Fahrer, Startnummer 92, Porsche 718 Cayman GT4 RS Clubsport"
+  },
+  {
+   "id": "FB-P-01428",
+   "seit": "2026-12-10",
+   "name": "Clio Barre",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Clio Barre.md",
+   "geburtsjahr": 1979,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Teamchefin"
+  },
+  {
+   "id": "FB-P-01429",
+   "seit": "2026-12-10",
+   "name": "Mordecai Guillaume",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Mordecai Guillaume.md",
+   "geburtsjahr": 1981,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fahrer; Fahrer, Startnummer 27, Ferrari 296 GT3"
+  },
+  {
+   "id": "FB-P-01430",
+   "seit": "2026-12-10",
+   "name": "Rhena Valentin",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Rhena Valentin.md",
+   "geburtsjahr": 1998,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fahrer; Fahrerin, Startnummer 28, BMW M240i Racing"
   }
  ],
  "weltjahr": 2026,

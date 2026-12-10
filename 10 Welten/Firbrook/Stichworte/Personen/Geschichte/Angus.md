@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00019
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00019"]
@@ -23,7 +24,7 @@ Ihr Anführer ist Angus, ein Säumer mit vierzig Maultieren, der jeden Pfad zwis
 - Burger vom Aberdeen Angus
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Fürst Rhodri]]
+- [[Polizeiinspektion]] · [[Fürst Rhodri]] · [[Pilgrims Pass]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]

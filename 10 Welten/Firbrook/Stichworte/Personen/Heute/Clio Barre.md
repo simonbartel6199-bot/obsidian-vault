@@ -1,0 +1,29 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01428
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01428"]
+alter: 47
+viertel: []
+organisation: []
+quelle: ["Vereinsbuch_Motorsport"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Clio Barre
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+47 Jahre · Teamchefin
+
+## Stichworte
+- führt ein Unternehmen für Hafenkräne in Stonehaven und das Team aus eigener Tasche; hat den Ferrari gekauft, ohne ihn selbst je zu fahren
+- Will beweisen, dass ein privates Team mit den großen mithalten kann
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Vereinsbuch_Motorsport#4.4 · Barre Motorsport, Stonehaven]]
+- [[Vereinsbuch_Motorsport#4.4 · Barre Motorsport, Stonehaven]]

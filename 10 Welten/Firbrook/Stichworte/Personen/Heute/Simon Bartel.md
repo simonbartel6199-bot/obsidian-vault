@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00849
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00849"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Maschinist, Vorbeugender Brandschutz
 - *(offen)*
 - Aussehen, Beruf, Wohnort, seit wann dabei, Stufe, Helm und Eigenheit *(offen)*
-- siehe Vollprofil Simon Bartel. *(Entwurf)*
+- siehe Vollprofil Simon Bartel
 
 ## Verbunden mit
 - [[Freiwillige Feuerwehr der Stadt]]

@@ -1,5 +1,6 @@
 ---
 typ: organisation
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Feuerwehr", "Stadtwehr", "Florian Firbrook"]
 art: Feuerwehr
@@ -25,7 +26,7 @@ Rein ehrenamtliche Freiwillige Feuerwehr mit zwei Wachen, ohne Hauptamtliche; Tr
 - „Florian Firbrook“
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook]] · [[Rettungsdienst der Stadt]] · [[Kirchacker]] · [[Klosterbrunn]] · [[Ivy Cormier]] · [[Rhys Okafor]]
+- [[Stadtverwaltung Firbrook]] · [[Rettungsdienst der Stadt]] · [[Kirchacker]] · [[Klosterbrunn]] · [[Ivy Cormier]] · [[Rhys Okafor]] · [[Aubry-Ring]] · [[Wache Nordwest (Klosterbrunn)]] · [[Glühweinstand der Feuerwehr]] · [[Tag der offenen Tür der Feuerwehr]] · [[Martinsfeuer und Martinsumzug]]
 
 ## Personen (128)
 - [[Merle Ahlers]] (40) · Hauptfeuerwehrfrau

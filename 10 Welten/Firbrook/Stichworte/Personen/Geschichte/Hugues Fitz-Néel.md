@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00115
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00115"]
@@ -23,7 +24,7 @@ Hugues Fitz-Néel, Erbe des alten Hauses Néel, das seit den Fehden ein Vermöge
 - 1905 von Hugues Fitz-Néel und Kurgästen, für die Bergrennen am Salzpass
 
 ## Verbunden mit
-- [[Glenhaven Ring GmbH]] · [[Néel]]
+- [[Glenhaven Ring GmbH]] · [[Néel]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine#Automobilclub Salzpass]]

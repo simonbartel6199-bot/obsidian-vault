@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00611
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00611"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat den Namen geerbt und das Handwerk dazu und sagt, anders wäre es auch komisch gewesen
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Ayla Strachan]] · [[Gunnar Boysen]] · [[Ilona Hammond]] · [[Milan Larsen]] · [[Ole Andersen]] · [[Wilma Henderson]]
+- [[Fischerwiek]] · [[Ayla Strachan]] · [[Gunnar Boysen]] · [[Ilona Hammond]] · [[Milan Larsen]] · [[Ole Andersen]] · [[Wilma Henderson]] · [[Sveinssonstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]
