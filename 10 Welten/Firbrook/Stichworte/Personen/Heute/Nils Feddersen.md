@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - repariert Räder und baut im Winter Spikes auf; die Werkstatt ist ein rotes Holzhaus mit offenem Tor
 - Seine Familie kam vom Hang über dem Vorland
-- Vorsitzender des Radsportvereins Firbrook. *(Entwurf)*
+- Vorsitzender des Radsportvereins Firbrook
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Riccardo Conti]] · [[Sergej Fährlich]] · [[Tanja Arndt]] · [[Bjarnasonweg]] · [[Vorland]]

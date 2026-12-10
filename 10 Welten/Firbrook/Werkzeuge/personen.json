@@ -7949,7 +7949,7 @@
   "name": "Nils Feddersen",
   "alter": 41,
   "rolle": "Fahrradwerkstatt am Bjarnasonweg",
-  "text": "repariert Räder und baut im Winter Spikes auf; die Werkstatt ist ein rotes Holzhaus mit offenem Tor. Seine Familie kam vom Hang über dem Vorland. Vorsitzender des Radsportvereins Firbrook. *(Entwurf)*",
+  "text": "repariert Räder und baut im Winter Spikes auf; die Werkstatt ist ein rotes Holzhaus mit offenem Tor. Seine Familie kam vom Hang über dem Vorland. Vorsitzender des Radsportvereins Firbrook.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Holzhäuser und Höfe",
   "kopf": [
@@ -8513,11 +8513,11 @@
   "rolle": "Vorsitz",
   "text": "",
   "band": "Buch_der_kleinen_Vereine",
-  "abschnitt": "Radsportverein Firbrook *(Entwurf)*",
+  "abschnitt": "Radsportverein Firbrook",
   "kopf": [
    "Buch der kleinen Vereine *(Entwurf)*",
    "Kapitel 2 · Sport",
-   "Radsportverein Firbrook *(Entwurf)*"
+   "Radsportverein Firbrook"
   ],
   "zeile": 121,
   "art": "zelle"

@@ -47,7 +47,7 @@
 | 29 | Eisenbahnfreunde Firbrook | Kultur und Brauchtum; Dampfzug und Edelweiß-Express | Gartenfeld, Lokschuppen am Bahnhof | Kapitel 3 |
 | 30 | SG Glenhaven-Candlewick | Sport | Glenhaven | Kapitel 2 |
 | 31 | SV Neelville | Sport | Neelville | Kapitel 2 |
-| 32 | Radsportverein Firbrook *(Entwurf)* | Sport | Kirchacker, Fahrradwerkstatt am Bjarnasonweg | Kapitel 2 |
+| 32 | Radsportverein Firbrook | Sport | Kirchacker, Fahrradwerkstatt am Bjarnasonweg | Kapitel 2 |
 
 ## Kapitel 2 · Sport
 
@@ -110,7 +110,7 @@ Die beiden Dörfer spielen im Eishockey seit jeher in einer Mannschaft; seit 197
 
 Der Verein des Vorlands. Wenn die SG aus dem Kessel kommt, ist am Platz mehr los als bei jedem anderen Spiel. Brice Fleury spart seit Jahren auf Flutlicht.
 
-### Radsportverein Firbrook *(Entwurf)*
+### Radsportverein Firbrook
 
 | | |
 |---|---|

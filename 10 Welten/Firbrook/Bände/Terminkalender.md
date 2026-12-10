@@ -188,7 +188,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Letzter Samstag im Februar — die Feuerwehr setzt den Obelisken wieder auf Grahams Brunnen, danach läuft der Brunnen wieder** · Hauptplatz, Grahams Brunnen (ST-09) · Stadt, Feuerwehr · *formelbasiert* · für alle, die zuschauen
 
-**Letzter Sonntag im Februar, ab 10 Uhr — Cyclocross am Ring** · Rennstrecke, Fahrerlager und Innenfeld · Radsportverein Firbrook · *formelbasiert* · für alle, die mitfahren oder zuschauen *(Entwurf)*
+**Letzter Sonntag im Februar, ab 10 Uhr — Cyclocross am Ring** · Rennstrecke, Fahrerlager und Innenfeld · Radsportverein Firbrook · *formelbasiert* · für alle, die mitfahren oder zuschauen
 
 ### März
 

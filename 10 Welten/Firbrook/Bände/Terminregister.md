@@ -217,7 +217,7 @@
 | ✓ Ringstraße gesperrt | Winter | Gebirge | *(offen)* | SB |
 | ✓ Eis- und Schneerennen | Winter | Rennstrecke, Eisbahn und Runde | Glenhaven Ring GmbH | BWB Rennstrecke |
 | ✓ Eislaufen für alle | Dezember bis Februar täglich | Rennstrecke, Eisbahn | Glenhaven Ring GmbH | BWB Rennstrecke |
-| ✓ Cyclocross am Ring *(Entwurf)* | letzter Sonntag im Februar | Rennstrecke, Fahrerlager und Innenfeld | Radsportverein Firbrook | Buch der kleinen Vereine |
+| ✓ Cyclocross am Ring | letzter Sonntag im Februar | Rennstrecke, Fahrerlager und Innenfeld | Radsportverein Firbrook | Buch der kleinen Vereine |
 | ✓ Eislaufen auf dem Kurparkteich | Winter, wenn das Eis trägt | Kurpark | Kurverwaltung *(offen)* | Viertelband Klosterbrunn 5 |
 | ✓ Museum Burg, Winterzeit | November bis März | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
 | ✓ Whiteout Game: ein Heimspiel, bei dem Mannschaft und ganzes Stadion in Weiß kommen; die Mannschaft spielt im Whiteout-Trikot | erstes Heimspiel im Januar | Stadion | Firbrook Athletic 1900, Fanabteilung | Vereinsbuch Fußball 3, 10 |
