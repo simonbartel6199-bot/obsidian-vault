@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1399,
+ "naechste": 1402,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -14001,6 +14001,36 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Verband"
+  },
+  {
+   "id": "FB-P-01399",
+   "seit": "2026-12-10",
+   "name": "Maryse Aziz",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Maryse Aziz.md",
+   "geburtsjahr": 1967,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vorstandsvorsitzende der Sparkasse Firglen; Vorstand; Am Hauptplatz"
+  },
+  {
+   "id": "FB-P-01400",
+   "seit": "2026-12-10",
+   "name": "Kyla Rhys",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Kyla Rhys.md",
+   "geburtsjahr": 1984,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vorstand der Sparkasse Firglen; Am Hauptplatz"
+  },
+  {
+   "id": "FB-P-01401",
+   "seit": "2026-12-10",
+   "name": "Joséphine Chevalier",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Joséphine Chevalier.md",
+   "geburtsjahr": 1979,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Geschäftsführerin der Arena GmbH; Arena und Arenapark"
   }
  ],
  "weltjahr": 2026,

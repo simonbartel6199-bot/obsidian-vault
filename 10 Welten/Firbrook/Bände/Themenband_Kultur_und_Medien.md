@@ -66,7 +66,7 @@ Die Museen der Stadt sind klein und liegen nah beieinander: der Rote Turm in der
 | Feld | Angabe |
 |---|---|
 | **Gastspiele** | rund **12** Theatergastspiele im Jahr im Kurhaus, von reisenden Bühnen; Karten über die Tourist-Information |
-| **Träger** | Arena bei der Arena GmbH, die der Stadt und den beiden Vereinen gehört; Kurhaus bei der Kurdirektion; Hotels und Burg bei ihren Eigentümern; die Stadt mietet für ihre Veranstaltungen |
+| **Träger** | Arena bei der Arena GmbH, die der Stadt, den beiden Vereinen und der Sparkasse Firglen gehört *(Entwurf)*; Kurhaus bei der Kurdirektion; Hotels und Burg bei ihren Eigentümern; die Stadt mietet für ihre Veranstaltungen |
 | **Besucher** | rund **150.000** im Jahr in den Sälen und Bühnen ohne Arena; in der Arena rund **200.000** bei Konzerten und Shows |
 
 Ein Theater mit eigenem Haus hat die Stadt nie gebaut, weil sie das Kurhaus hatte. Seit 1902 spielen dort die reisenden Bühnen, und im großen Saal unter der Kuppel sitzen die Kurgäste neben den Leuten aus der Stadt. Wer Großes will, geht in die Arena. Und wer Theater aus dem Tal sehen will, steigt im Frühjahr und im Herbst zur Burg hinauf, wenn die Laienbühne spielt.
@@ -411,9 +411,11 @@ Kanal 9 ist das jüngste der vier Medien im Tal und das, über das am meisten ge
 | **Die Kurdirektion** | Kurhaus mit großem Saal, das Kurorchester, die Kurkonzerte | Haushalt der Kur und Gästebeitrag, nicht der Kulturhaushalt |
 | **Die Kirchen** | Kirchenmusik in Kathedrale, Kloster und den Dorfkirchen, ihre Konzertreihen | Bistum, Kloster, Kollekten, Eintritte |
 | **Die Vereine** | Laienbühne, Gälische Gesellschaft mit Pipe Band, Norden-Verein, Turmverein, Ritterschaft, Grubenverein, Eisenbahnfreunde, Chöre und Blaskapelle | Beiträge, Eintritte, Spenden, kleine Zuschüsse der Stadt |
-| **Die Arena GmbH** | Arena mit Konzerten, Gastspielen und Messen; gehört der Stadt und den beiden Vereinen | Mieten und Eintritte; Verluste tragen die Gesellschafter |
+| **Die Arena GmbH** | Arena mit Konzerten, Gastspielen und Messen; gehört der Stadt und den beiden Vereinen zu je 33 % und der Sparkasse Firglen zu 1 % *(Entwurf)* | Mieten und Eintritte; Verluste tragen die Gesellschafter |
 | **Private Häuser** | Kurhotel und Le Phare mit ihren Sälen, die Burg mit dem Festsaal, Galerie und Werkstätten | eigene Einnahmen; die Stadt mietet, wenn sie einen Saal braucht |
 | **Die Medien** | Verlag Goldschmidt (Firbrook Herald, Firbrook Woche), Antenne Firwater GmbH, Kanal 9 GmbH | Verkauf, Abos, Werbung; von der Stadt nur die Anzeigen für die amtlichen Bekanntmachungen |
+
+**Die Arena GmbH.** *(Entwurf)* Gesellschafter sind die Stadt, der Candlewick HC und der Firbrook HK mit je 33 % und die Sparkasse Firglen mit 1 %. Die Gesellschafter bestimmen gemeinsam die Geschäftsführung; Geschäftsführerin ist **Joséphine Chevalier** (47), Betriebswirtin. Sie vermietet die Arena, verhandelt die Mieten, schlägt den Vereinen die Ticketpreise vor und plant mit ihrem Team die Belegung; bei der Planung der Spieltage spricht sie mit den Ligen, weil sie alle Veranstaltungen und Anfragen im Blick hat. Die GmbH beschäftigt rund **20**: die Geschäftsführerin, fünf in Vermietung und Belegung, drei in Buchhaltung und Verwaltung, zehn in Technik und Haus mit dem Eismeister Bjorn Eriksson und dem Hausmeister Lucien Vasseur, eine Assistenz. Im **Aufsichtsrat** sitzt je eine Person jedes Gesellschafters: Beigeordnete Sandrine Morel für die Stadt, Präsident Malcolm Tremblay für den Candlewick HC, die Vorsitzende Bente Kjeldsen für den Firbrook HK und für die Sparkasse im halbjährlichen Wechsel Maryse Aziz und Kyla Rhys. Den Vorsitz führt jedes Jahr ein anderer der drei großen Gesellschafter, die Sparkasse nie.
 
 **Der Kulturhaushalt der Stadt**
 

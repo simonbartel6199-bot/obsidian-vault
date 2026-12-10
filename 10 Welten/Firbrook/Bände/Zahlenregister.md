@@ -141,6 +141,7 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Arbeitsplätze in der Stadt | rund 16.900 | Arbeitsplätze | TB WuH 1, Gesellschaftsstruktur 1 |
 | davon ohne festen Ort | rund 4.270 | Arbeitsplätze | TB WuH 1 |
 | Gewerbegebiet Isabeaustraße | rund 40 / rund 2.500 / rund 6 | Betriebe / Beschäftigte / ha | TB WuH 1, 8 |
+| Sparkasse Firglen: Beschäftigte / Bilanzsumme *(Entwurf)* | rund 90 / rund 600 Mio. | Personen / € | TB WuH 2 |
 | Auspendler aus der Stadt | rund 2.600 | Personen | Gesellschaftsstruktur 1, SB 6 |
 | Saisonkräfte Advent / Winter / Sommer / Jahresmittel | rund 700 / 400 / 300 / 310 | Personen | TB WuH 12, Gesellschaftsstruktur 1 |
 
@@ -178,6 +179,7 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 |---|---|---|---|
 | Kulturhaushalt der Stadt | rund 3 Mio. (rund 80 je Einwohner) | € im Jahr | TB KuM 1 |
 | Arbeitsplätze Kultur und Medien (davon Medien) | rund 220 (110) | Arbeitsplätze | TB KuM 1 |
+| Arena GmbH: Anteile Stadt / Candlewick HC / Firbrook HK / Sparkasse; Beschäftigte *(Entwurf)* | 33 / 33 / 33 / 1; rund 20 | %; Personen | TB KuM 13 |
 | Ehrenamt in der Kultur | rund 1.500 | Personen | TB KuM 1 |
 | Besucher Roter Turm / Spital der Nuala / Wasserturm | rund 25.000 / 20.000 / 8.000 | im Jahr | TB KuM 2 |
 | Museumskarte | 9 (Gästekarte 7) | € | TB KuM 2, TB ST 2 |

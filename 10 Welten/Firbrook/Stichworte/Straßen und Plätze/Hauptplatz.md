@@ -29,7 +29,7 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
 - Winter: ein alter Mann im Mantel mit Kapuze, einen Tannenzweig und eine Laterne in den Händen; er steht zur Kathedrale hin, und im Advent steht der Weihnachtsbaum über ihm.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Kenny Ó Floinn]] · [[Bürgerbüro (Neustadt)]] · [[Kathedrale St. Nikolaus (Neustadt)]] · [[Rathaus (Neustadt)]] · [[Tourist-Information (Neustadt)]] · [[Mühlkanal]] · [[Smertula]] · [[Unterstadt]] · [[Graham]] · [[Großer Weihnachtsbaum der Stadt]] · [[Neujahrsgeläut]] · [[Heilige Nacht]] · [[Aedd Lutz]] · [[Timo Blanc]]
+- [[Neustadt]] · [[Kenny Ó Floinn]] · [[Bürgerbüro (Neustadt)]] · [[Kathedrale St. Nikolaus (Neustadt)]] · [[Rathaus (Neustadt)]] · [[Sparkasse (Neustadt)]] · [[Tourist-Information (Neustadt)]] · [[Mühlkanal]] · [[Smertula]] · [[Unterstadt]] · [[Graham]] · [[Großer Weihnachtsbaum der Stadt]] · [[Neujahrsgeläut]] · [[Heilige Nacht]] · [[Aedd Lutz]] · [[Timo Blanc]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]
@@ -64,6 +64,9 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
   - [[Organisationsband_Stadtwerke#Durch das Jahr]]
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#Verkehr]]
+  - [[Ortsband_Glenhaven#Was das Dorf selbst hat]]
+- [[Ortsband_Neelville]]
+  - [[Ortsband_Neelville#Was das Dorf selbst hat]]
 - [[Stadtband]]
   - [[Stadtband#Steckbrief]]
   - [[Stadtband#Neustadt (Altstadt)]]

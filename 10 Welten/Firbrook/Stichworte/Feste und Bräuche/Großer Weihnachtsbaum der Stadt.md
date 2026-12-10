@@ -43,6 +43,7 @@ Großer Weihnachtsbaum der Stadt im Brunnen
   - [[Gebaeudefuehrer#ST-09 · Hauptplatz mit barockem Brunnen · B]]
   - [[Gebaeudefuehrer#ST-14 · Bürgerbüro · B]]
   - [[Gebaeudefuehrer#ST-15 · Tourist-Information · B]]
+  - [[Gebaeudefuehrer#ST-68 · Sparkasse · B]]
   - [[Gebaeudefuehrer#ST-20 · Bahnhofsviertel · E]]
   - [[Gebaeudefuehrer#ST-63 · Grand Hôtel de la Gare · B]]
 - [[Stadtbuch]]

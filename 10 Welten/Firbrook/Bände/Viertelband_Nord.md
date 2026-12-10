@@ -607,8 +607,9 @@ Die Menschen der Unterstadt stehen im **Buch der Menschen Firbrooks**, Abschnitt
 | Arena und Arenapark | Marit Leclerc (37), Restaurant in der Arena |
 | Arena und Arenapark | Tiago Ferreira (33), Imbissstand Käse und Lamm |
 | Arena und Arenapark | Finn Holmes (24), Vereinsstand vor der Plattform West |
+| Arena und Arenapark | Joséphine Chevalier (47), Geschäftsführerin der Arena GmbH *(Entwurf)* |
 
-**Verteilung.** 64 Benannte, je zehn in vier Teilgebieten, neunzehn an den Gehöften und fünf in der Arena, davon 10 Inhaber aus Kapitel 9; Alter von 5 bis 81, Median rund 42. Scherznamen: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
+**Verteilung.** 65 Benannte, je zehn in vier Teilgebieten, neunzehn an den Gehöften und sechs in der Arena *(Entwurf)*, davon 10 Inhaber aus Kapitel 9; Alter von 5 bis 81, Median rund 42. Scherznamen: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
 
 ---
 

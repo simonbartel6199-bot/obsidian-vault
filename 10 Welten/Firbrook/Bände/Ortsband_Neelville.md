@@ -159,6 +159,7 @@ Im trockenen Sommer wandert ein Waldbrand vom Osthang auf das Dorf zu. Wehrleite
 | Café und Restaurant mit Gastgarten | Anger (GF DV-05) | Mireille Vidal (60) |
 | Zwei Hofläden mit Käse, Milch, Eiern, Fleisch und Obst | an zwei der fünf Bauernhöfe (GF DV-01) | Marit Ek (48), Florent Masson (41) |
 | Tankstelle mit Ladesäulen und kleinem Laden für den täglichen Bedarf | an der Bundesstraße östlich des Dorfs | Ben Zin |
+| Filiale der Sparkasse Firglen mit Geldautomat *(Entwurf)* | *(offen)* | Sparkasse Firglen, Hauptstelle am Hauptplatz |
 | Rollende Praxis von Dr. Valérie Côté | dienstags und freitags nachmittags | Dr. Valérie Côté |
 
 ### Wer die Einrichtungen führt

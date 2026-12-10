@@ -72,7 +72,7 @@
 - **1590–1640 · Im Schatten des Rathauses:** Die reichen Kaufleute bauen mit dem Rathaus um die Wette. Die Witwe Ealasaid baut 1622 das höchste Haus am Platz, mit sieben Stufen am Giebel.
 - **Heute:** Läden, Gasthäuser und Kanzleien; Ealasaids Haus ist das Hotel am Markt mit rund 26 Zimmern.
 
-**Umfang.** **7 Bürgerhäuser** am Bogen des Hauptplatzes, zwischen Rathaus, Bürgerbüro und Tourist-Information. Alle stehen giebelständig zum Platz, Wand an Wand, und bilden zusammen mit dem Rathaus die Kulisse gegenüber der Kathedrale.
+**Umfang.** **6 Bürgerhäuser** am Bogen des Hauptplatzes, zwischen Rathaus, Bürgerbüro und Tourist-Information; das Eckhaus Hauptplatz 10 an der Diviciacosstraße steht als Sparkasse unter ST-68. *(Entwurf)* Alle stehen giebelständig zum Platz, Wand an Wand, und bilden zusammen mit dem Rathaus die Kulisse gegenüber der Kathedrale.
 
 **Verteilung der Stile.** Zum Rathaus hin und am Westbogen Weserrenaissance, zur Südostecke und zur Diviciacosstraße hin neoflämische Renaissance, dazwischen wechseln beide Haus um Haus. Nie stehen mehr als zwei Häuser desselben Stils nebeneinander.
 
@@ -831,6 +831,46 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 **Der Säumer im Giebel**. Die Figur ist **ca. 1,8 m** hoch, ein Säumer im Mantel mit breitkrempigem Hut, der sein beladenes Maultier am Zügel führt; Hut, Zügel und Last sind farbig gefasst, die Glocke am Hals des Maultiers ist vergoldet.
 
 **Rückseite zur Uferstraße**. Schlichter als die Schauseite: Backstein mit Kalksteinbändern, ein einfacher Dreiecksgiebel, eine Tür zur Uferstraße mit einer steinernen Treppe zum Mühlkanal, an der die Säumer früher ihre Waren von den Booten holten.
+
+
+### ST-68 · Sparkasse · **B** *(Entwurf)*
+
+*Baujahre 1626–1630, Schalterhalle 1907 · neoflämische Renaissance, roter Backstein mit Bändern aus hellem Haustein, Zier aus Sandstein · Neustadt, Südostecke des Hauptplatzes an der Einmündung der Diviciacosstraße · Hauptplatz 10*
+
+**Adresse:** Hauptplatz 10
+
+**Geschichte**
+- **1626–1630 · Das Eckhaus:** Ein Tuchhändler baut das letzte der Bürgerhäuser am Platz, an der Ecke zur Diviciacosstraße, mit Laden und Tuchlager im Erdgeschoss; der Maueranker am Giebel trägt die Zahl 1628.
+- **1852 · Die Sparkasse:** Die Stadt gründet die Sparkasse; die Kasse öffnet an zwei Tagen in der Woche in einer Stube im Rathaus.
+- **1907 · Der Umzug:** Die Sparkasse kauft das Eckhaus, baut im Erdgeschoss die Schalterhalle und im Gewölbekeller die Stahlkammer ein; über das Portal kommt ein Bienenkorb aus Sandstein.
+- **Heute:** Hauptstelle der Sparkasse Firglen mit Schalterhalle, Beratung, Vorstand und dem Saal des Verwaltungsrats; Betrieb im Themenband Wirtschaft und Handel.
+
+**Lage und Grundriss.** Ein Eckhaus von **11,2 × 15,3 m**: die Schmalseite von **11,2 m** mit dem Giebel zum Platz, die Langseite von **15,3 m** zur Diviciacosstraße, die hier in den Platz mündet. Es schließt den Bogen der Bürgerhäuser (ST-02) nach Südosten ab; gegenüber liegt die Kathedrale.
+
+**Aufbau und Höhen.** Erdgeschoss **4,3 m** mit einem Sockel aus Kalkstein von **0,5 m**, drei Obergeschosse je **3,4 m**; Traufhöhe **ca. 14,5 m**. Der Treppengiebel zum Platz steht über **zwei** Giebelgeschossen, das Dach hat **58°** Neigung und den First auf **ca. 23,5 m**; Obelisk und vergoldete Wetterfahne reichen bis **ca. 25 m**. Zur Diviciacosstraße sitzt in der Mitte der Langseite ein Zwerchhaus mit eigenem kleinem Treppengiebel.
+
+| Geschoss | Höhe | Nutzung |
+|---|---|---|
+| Gewölbekeller | **ca. 3 m** | Stahlkammer von 1907 mit Schließfächern, Archiv |
+| Erdgeschoss | **4,3 m** | Vorraum mit Automaten, Schalterhalle |
+| 1. Obergeschoss | **3,4 m** | Beratungszimmer, Saal des Verwaltungsrats |
+| 2. Obergeschoss | **3,4 m** | Vorstand und Verwaltung |
+| 3. Obergeschoss | **3,4 m** | Büros |
+| Giebelgeschosse | — | Archiv und Technik |
+
+**Wand und Zier.** Wie die neoflämischen Häuser am Platz (ST-02): roter Backstein, in jedem zweiten bis dritten Schichtpaket ein Band aus hellem Haustein, Fenster- und Türgewände aus Haustein. Die Fenster sitzen unter Entlastungsbögen mit Muschellünetten, die Kreuzstöcke weiß gefasst. Am Giebel schmiedeeiserne Maueranker in Ziffernform mit der Jahreszahl 1628. Im Giebel Voluten in den Stufen, eine Figurennische mit einem Merkur aus Sandstein, dem Zeichen des Tuchhändlers, und im obersten Feld ein Ochsenauge. Das Dach ist mit roten Tonziegeln in Hohlpfannen gedeckt.
+
+**Eckerker.** An der Ecke zur Diviciacosstraße ein Eckerker über das 1. und 2. Obergeschoss, dreiseitig, auf einer Konsole aus Sandstein mit Fruchtgehänge; im 1. Obergeschoss gehört er zum Saal des Verwaltungsrats.
+
+**Erdgeschoss und Portal.** Zum Platz **drei** weite Bogenöffnungen in Steingewänden. Der mittlere Bogen ist das Portal mit Türen aus Eiche und Messingbeschlägen, darüber der Bienenkorb von 1907 in einem Wappenfeld. Dahinter liegt der Vorraum mit den Automaten ebenerdig und rund um die Uhr offen. Zur Diviciacosstraße **zwei** Bogenfenster der Schalterhalle.
+
+**Schalterhalle.** Durch Erdgeschoss und Tiefe des Hauses, mit einer Kassettendecke aus Eiche von 1907 und einem Boden aus Terrazzo, in den ein Bienenkorb aus Messing eingelegt ist. Der Schaltertresen aus Nussbaum steht noch, ohne die alten Gitter; an seinen Enden die Beratungstische.
+
+**Saal des Verwaltungsrats.** Im 1. Obergeschoss zum Platz, mit einer Stuckdecke aus der Bauzeit mit Fruchtkränzen und Rollwerk, einem grün glasierten Kachelofen und dem Eckerker als Nische; hier tagt der Verwaltungsrat.
+
+**Stahlkammer.** Im Gewölbekeller hinter einer runden Panzertür von 1907; die Schließfächer stehen in Reihen unter dem Tonnengewölbe aus Kalkstein.
+
+**Zierrat.** Ein schmiedeeiserner Ausleger mit dem Schild der Sparkasse an der Ecke, Wandlaternen beiderseits des Portals, Licht warmweiß.
 
 
 ### ST-16 · Post · **B**
@@ -3090,7 +3130,7 @@ Zusammen stehen in Zwinger, Hof und Vorburg **ca. 60** Bäume.
 **Geschichte**
 - **1970er · Die alte Halle:** An dieser Stelle steht die Mehrzweckhalle mit Eisfläche.
 - **2022–2025 · Die Arena:** Stadt und Vereine bauen an ihrer Stelle die Arena, ohne große Reden, weil es nötig ist. Der Rat bringt die Vereine an einen Tisch, die Architektin Ailsa Ramsden plant die Schüssel im Boden; in den Vitrinen hinter der Holzwand steht die Geschichte beider Vereine.
-- **Heute:** Spielstätte für Eishockey und Handball, dazu Konzerte, Theater und Messen; betrieben von der Arena GmbH, die der Stadt und den beiden Vereinen gehört.
+- **Heute:** Spielstätte für Eishockey und Handball, dazu Konzerte, Theater und Messen; betrieben von der Arena GmbH, die der Stadt und den beiden Vereinen zu je 33 % und der Sparkasse Firglen zu 1 % gehört; Geschäftsführerin ist Joséphine Chevalier. *(Entwurf)*
 
 **Lage und Grundriss.** Die Arena steht in der Mitte einer Einlasszone von **300 × 240 m**, die ihrerseits der Arenapark ringsum auf **ca. 100 m** Breite umschließt. Sie ist ein rundes Oval von **ca. 124 × 104 m**, die Längsachse von West nach Ost; an beiden Rundungen stehen gebogene Glasfronten **ca. 2 m** vor, mit ihnen ist der Bau **ca. 128 m** lang. Die ganze Schüssel liegt im Boden: Der Innenraum liegt **ca. 15,5 m** unter dem Gelände, die oberste Reihe auf Geländehöhe. Man betritt die Arena ebenerdig durch die Glasfronten auf eine Plattform, die an die oberste Reihe anschließt, und steigt von dort zu den Plätzen hinab; im Westen ist es der Haupteingang zur Ategnatastraße, im Osten der Eingang zum Hallenbad. Die Ränge sitzen eng am Spielfeld: Der untere Rang folgt als abgerundetes Rechteck der Eisfläche, der obere Rang wird nach oben runder und nimmt die Form der Hülle auf. Zwischen den Rängen läuft ein umlaufender Logenrang. Zwischen der obersten Reihe und der Außenwand liegt ein geschlossener Umlauf auf **zwei** Ebenen. Unter der Einlasszone liegen die Trainingshallen für Eishockey und Handball und der Ladehof. Nach außen bleibt der Bau so niedrig und ruhig im Park. Über allem schwebt ein freistehendes Dach auf eigenen Stützen, getrennt vom Baukörper, das nach Westen **ca. 30 m** über die Glasfront hinausragt und dort einen Vorplatz überdeckt.
 
@@ -4846,6 +4886,7 @@ Stufe C: 4 · Stufe E: 1 · zusammen 5 Einträge.
 | ST-65 | Spital der Nuala | A | Stadt, Neustadt |
 | ST-66 | Bergrettungswache | C | Stadt, außerhalb der Ortslage |
 | ST-67 | Lichtspielhaus | A | Stadt, Gartenfeld |
+| ST-68 | Sparkasse *(Entwurf)* | B | Stadt, Neustadt |
 | DK-01 | Das Bergdorf mit seinen Bauernhöfen | E | Glenhaven, Ortslage |
 | DK-02 | Kirche mit Kirchhof | C | Glenhaven, Ortslage |
 | DK-03 | Rathaus | C | Glenhaven, Ortslage |

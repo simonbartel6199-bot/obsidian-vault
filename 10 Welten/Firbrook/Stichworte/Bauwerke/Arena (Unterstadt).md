@@ -22,7 +22,7 @@ Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus Metallpaneelen in 
 - Name: Rosalie-Bouchard-Arena, nach Rosalie Bouchard, der Kapitänin der ersten Meistermannschaft des Firbrook HK
 - 1970er · Die alte Halle: An dieser Stelle steht die Mehrzweckhalle mit Eisfläche.
 - 2022–2025 · Die Arena: Stadt und Vereine bauen an ihrer Stelle die Arena, ohne große Reden, weil es nötig ist.
-- Heute: Spielstätte für Eishockey und Handball, dazu Konzerte, Theater und Messen; betrieben von der Arena GmbH, die der Stadt und den beiden Vereinen gehört.
+- Heute: Spielstätte für Eishockey und Handball, dazu Konzerte, Theater und Messen; betrieben von der Arena GmbH, die der Stadt und den beiden Vereinen zu je 33 % und der Sparkasse Firglen zu 1 % gehört; Geschäftsführerin ist Joséphine Chevalier.
 - Lage und Grundriss: Die Arena steht in der Mitte einer Einlasszone von 300 × 240 m, die ihrerseits der Arenapark ringsum auf ca. 100 m Breite umschließt.
 - Außenhaut: Die Wand ist aus gebogenen Metallpaneelen, abwechselnd in Tannengrün, Rot (Kerzenrot #C8102E) und Lärchengold, in Bändern um das Oval gelegt.
 - Aufbau der Längsseiten: Unten, bis ca. 5 m, ist die LED-Fassade geschlossen; innen ist die Wand dort mit Lärchenholz aus dem Tal verkleidet, mit Sitznischen, warmem Licht und Vitrinen zur Geschichte beider Vereine, sodass der Umlauf auf Ebene 1 gemütlich ist.
@@ -35,13 +35,15 @@ Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus Metallpaneelen in 
 - Glasboden: Den Innenraum deckt fest ein Glasboden ASB LumiFlex, gehärtetes Sicherheitsglas über einer vollflächigen LED-Fläche.
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Firbrook HK]] · [[Ailsa Ramsden]] · [[Rosalie Bouchard]] · [[MacIlwraithstraße]] · [[Lucia-Spiel]]
+- [[Unterstadt]] · [[Firbrook HK]] · [[Ailsa Ramsden]] · [[Joséphine Chevalier]] · [[Rosalie Bouchard]] · [[MacIlwraithstraße]] · [[Firglen]] · [[Lucia-Spiel]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-35 · Arena · A]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Firbrook Curling Club]]
+- [[Organisationsband_Stadtverwaltung]]
+  - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Sport und Freizeit]]
 - [[Terminregister]]

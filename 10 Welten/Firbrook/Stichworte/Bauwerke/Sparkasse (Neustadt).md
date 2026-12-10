@@ -1,0 +1,47 @@
+---
+typ: bauwerk
+dokumentart: abgeleitet
+welt: "[[Firbrook]]"
+aliases: ["ST-68", "Sparkasse"]
+liegt_in: "[[Neustadt]]"
+nummer: ST-68
+stufe: B
+zeit: "1626–1630, Schalterhalle 1907"
+adresse: "Hauptplatz 10"
+quelle: ["Gebaeudefuehrer"]
+tags: [firbrook, stichwort, bauwerk, entwurf]
+---
+# Sparkasse (Neustadt)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Baujahre 1626–1630, Schalterhalle 1907 · neoflämische Renaissance, roter Backstein mit Bändern aus hellem Haustein, Zier aus Sandstein · Neustadt, Südostecke des Hauptplatzes an der Einmündung der Diviciacosstraße · Hauptplatz 10
+
+## Stichworte
+- 1626–1630 · Das Eckhaus: Ein Tuchhändler baut das letzte der Bürgerhäuser am Platz, an der Ecke zur Diviciacosstraße, mit Laden und Tuchlager im Erdgeschoss; der Maueranker am Giebel trägt die Zahl 1628.
+- 1852 · Die Sparkasse: Die Stadt gründet die Sparkasse; die Kasse öffnet an zwei Tagen in der Woche in einer Stube im Rathaus.
+- 1907 · Der Umzug: Die Sparkasse kauft das Eckhaus, baut im Erdgeschoss die Schalterhalle und im Gewölbekeller die Stahlkammer ein; über das Portal kommt ein Bienenkorb aus Sandstein.
+- Heute: Hauptstelle der Sparkasse Firglen mit Schalterhalle, Beratung, Vorstand und dem Saal des Verwaltungsrats; Betrieb im Themenband Wirtschaft und Handel.
+- Lage und Grundriss: Ein Eckhaus von 11,2 × 15,3 m: die Schmalseite von 11,2 m mit dem Giebel zum Platz, die Langseite von 15,3 m zur Diviciacosstraße, die hier in den Platz mündet.
+- Aufbau und Höhen: Erdgeschoss 4,3 m mit einem Sockel aus Kalkstein von 0,5 m, drei Obergeschosse je 3,4 m; Traufhöhe ca. 14,5 m.
+- Wand und Zier: Wie die neoflämischen Häuser am Platz (ST-02): roter Backstein, in jedem zweiten bis dritten Schichtpaket ein Band aus hellem Haustein, Fenster- und Türgewände aus Haustein.
+- Eckerker: An der Ecke zur Diviciacosstraße ein Eckerker über das 1. und 2. Obergeschoss, dreiseitig, auf einer Konsole aus Sandstein mit Fruchtgehänge; im 1. Obergeschoss gehört er zum Saal des Verwaltungsrats.
+- Erdgeschoss und Portal: Zum Platz drei weite Bogenöffnungen in Steingewänden.
+- Schalterhalle: Durch Erdgeschoss und Tiefe des Hauses, mit einer Kassettendecke aus Eiche von 1907 und einem Boden aus Terrazzo, in den ein Bienenkorb aus Messing eingelegt ist.
+- Saal des Verwaltungsrats: Im 1. Obergeschoss zum Platz, mit einer Stuckdecke aus der Bauzeit mit Fruchtkränzen und Rollwerk, einem grün glasierten Kachelofen und dem Eckerker als Nische; hier tagt der Verwaltungsrat.
+- Stahlkammer: Im Gewölbekeller hinter einer runden Panzertür von 1907; die Schließfächer stehen in Reihen unter dem Tonnengewölbe aus Kalkstein.
+- Zierrat: Ein schmiedeeiserner Ausleger mit dem Schild der Sparkasse an der Ecke, Wandlaternen beiderseits des Portals, Licht warmweiß.
+
+## Verbunden mit
+- [[Neustadt]] · [[Die Häuser am Hauptplatz (Neustadt)]] · [[Diviciacosstraße]] · [[Hauptplatz]] · [[Firglen]]
+
+## Fundstellen
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-68 · Sparkasse · B]]
+- [[Organisationsband_Stadtverwaltung]]
+  - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#2 · Neustadt]]
+- [[Viertelband_Altstadt]]
+  - [[Viertelband_Altstadt#Adressen]]

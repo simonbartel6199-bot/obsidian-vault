@@ -42,7 +42,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 |---|---|
 | **Arbeitsplätze** | rund **4.300**, davon rund 2.600 von außen |
 | **Betriebe** | rund **900** Läden, Werkstätten, Gasthäuser und Cafés mit rund 3.150 Beschäftigten; dazu Hotels und Pensionen mit rund 400 |
-| **Büros und Dienste** | rund 350 in den Obergeschossen (Anwälte, Notar, Steuerberater, Architekten, Versicherungen); Post, Bank, Praxen und Apotheke rund 150 |
+| **Büros und Dienste** | rund 350 in den Obergeschossen (Anwälte, Notar, Steuerberater, Architekten, Versicherungen); Post, Sparkasse, Praxen und Apotheke rund 150 *(Entwurf)* |
 | **Größter Betrieb** | keiner über rund 100 Beschäftigte; das Gastgewerbe als Ganzes ist der größte Arbeitgeber |
 | **Einzelheiten und Adressen** | Viertelband Altstadt, Kapitel 9 und 10 |
 
@@ -58,6 +58,19 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 - **Schneiderei Perrin**, Pilgerstraße 24: Neasa Perrin (38) näht Trachten und Festkleidung; vor dem Advent ist sie Wochen im Voraus ausgebucht.
 - **Schuhmacherei MacPhee**, Untertorstraße 29: Mats MacPhee (47) besohlt Bergschuhe und näht Stiefel nach Maß für Wanderer und Säumer-Darsteller.
 - **Töpferei Laflamme**, Isobelgasse 21: Leah Laflamme (43) dreht Geschirr in den Farben des Tals, auch für das Gasthaus an der Salzbrücke und das Café am Steg.
+
+**Sparkasse Firglen.** *(Entwurf)* Die Sparkasse des Tals hat ihre Hauptstelle im Eckhaus Hauptplatz 10 an der Einmündung der Diviciacosstraße (GF ST-68). Sie ist eine Anstalt des öffentlichen Rechts mit der Stadt als Träger, ihr Geschäftsgebiet ist das ganze Tal. Wer im Tal einen Hof übernimmt, einen Laden eröffnet oder ein Haus kauft, sitzt früher oder später in einem der Beratungszimmer über dem Platz.
+
+| Feld | Angabe |
+|---|---|
+| **Träger und Geschäftsgebiet** | die Stadt; das Tal Firglen mit Glenhaven, Neelville und Candlewick |
+| **Verwaltungsrat** | **neun** Mitglieder: Vorsitz Bürgermeisterin Davina Ó Néill, fünf vom Stadtrat gewählte Mitglieder, drei Beschäftigte der Sparkasse |
+| **Vorstand** | Maryse Aziz (59), Vorsitzende; Kyla Rhys (42), Privatkunden und Automaten |
+| **Stellen** | Hauptstelle am Hauptplatz mit Schalterhalle, Beratung und Automaten im Vorraum rund um die Uhr; Filialen in Glenhaven und Neelville; in Candlewick ein Automat im General Store und an einem festen Tag in der Woche Beratung durch die Hauptstelle |
+| **Automaten** | in Läden und an der Straße *(offen: Standorte)* |
+| **Beschäftigte** | rund **90**: rund 35 in der Hauptstelle, je rund vier in Glenhaven und Neelville, die übrigen in der Verwaltung *(offen: Ort)* |
+| **Bilanzsumme** | rund **600 Mio. €** |
+| **Beteiligung** | 1 % an der Arena GmbH mit einem Sitz im Aufsichtsrat, den Aziz und Rhys im halbjährlichen Wechsel wahrnehmen; den Vorsitz dort führt die Sparkasse nie |
 
 **Gastgewerbe.** Das **Hotel am Markt** in Ealasaids Haus ist das erste Haus am Platz, mit Restaurant und Café unter den Utluchten. Dazu kommen das **Gasthaus an der Salzbrücke**, das älteste Wirtshaus der Neustadt (Róisín Doyle, 38), die **Kneipe Zum Säumer** (Cian Keane, 41) und das **Café am Steg** im Speicherhaus (Cerys Owen, 34). Hotels und Pensionen zählen hier als Betriebe; Gäste und Betten stehen im Themenband Sehenswürdigkeiten und Tourismus.
 
