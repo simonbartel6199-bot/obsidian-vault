@@ -33,6 +33,8 @@ Einzelhof im Nordnordosten, Getreidehof mit Steinmühle
   - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
   - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]
   - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]
+- [[Oertliches_Netz_Fischerwiek]]
+  - [[Oertliches_Netz_Fischerwiek#4 · Nach außen]]
 - [[Oertliches_Netz_Neustadt]]
   - [[Oertliches_Netz_Neustadt#3 · Quer durch die Neustadt]]
 - [[Stadtband]]

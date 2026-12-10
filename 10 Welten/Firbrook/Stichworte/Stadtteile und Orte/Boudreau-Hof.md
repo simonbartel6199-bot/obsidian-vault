@@ -29,6 +29,8 @@ Einzelhof im Norden, Kartoffelhof
   - [[Ortsnamenregister#5 · Höfe]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]
+- [[Oertliches_Netz_Fischerwiek]]
+  - [[Oertliches_Netz_Fischerwiek#4 · Nach außen]]
 - [[Stadtband]]
   - [[Stadtband#Umland]]
 - [[Stadtbuch]]

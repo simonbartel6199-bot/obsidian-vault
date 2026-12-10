@@ -268,7 +268,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 Berg und Tin teilen sich die Zeitungen. Hadley isst bei Ferguson, Greenwood sitzt an Fahrtagen neben ihr am Schuppen. Parry und Ferreira spielen Schach unter der Marquise, Charbonneau sieht es vom Empfang und sagt nichts. Dahl bekommt ihre Blumen für das Café von Mazur.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Gartenfeld, Abschnitt 2.1.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Gartenfeld, Abschnitt 2.1.*
 
 ### Herluinstraße und Bahnhofsviertel
 
@@ -326,7 +326,7 @@ Berg und Tin teilen sich die Zeitungen. Hadley isst bei Ferguson, Greenwood sitz
 
 Yılmaz fährt das Rad von Jenkins aus dem Gewerbe. Turner wohnt über Costa und probiert ihr Eis; Drummond winkt ihr jeden Morgen. Seidel bringt Nolan, Reich und Mercier die Post. Kennedy schickt ihre Patienten mit dem Rezept zu Mercier, und Mercier schickt die, die keinen Arzt brauchen, zurück zu Lemieux auf einen Tee.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Gartenfeld, Abschnitt 2.2.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Gartenfeld, Abschnitt 2.2.*
 
 ### Im Kanalviertel
 
@@ -358,7 +358,7 @@ Yılmaz fährt das Rad von Jenkins aus dem Gewerbe. Turner wohnt über Costa und
 
 Rees backt mit der Butter von Rine. Lorenzen wohnt über Russo und steht ihm Modell. Daly spielt auf der Brücke, die Russo malt. Lambert angelt vor der Kneipe von Desjardins. Rioux gießt die Blumen über Bairds Werkstatt, und Baird hat ihr den Stock für die Kanne gebaut.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Gartenfeld, Abschnitt 2.3.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Gartenfeld, Abschnitt 2.3.*
 
 ### Im Wohngebiet am Rand
 
@@ -396,7 +396,7 @@ Rees backt mit der Butter von Rine. Lorenzen wohnt über Russo und steht ihm Mod
 
 McLaren arbeitet bei MacLean, Silie verkauft in ihrem Hofladen. Traoré bringt ihre Kita-Gruppe zu MacLean. Kowalski geht in Duffys Klasse, an der Beck Hausmeister ist, und holt sonntags das Brot bei Fontaine, während Gray die Glocke läutet. Gosselin grüßt Gray jeden Morgen auf dem Weg zum Zug.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Gartenfeld, Abschnitt 2.4.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Gartenfeld, Abschnitt 2.4.*
 
 ### Gewerbe an der Bahn und Güterbahnhof
 
@@ -454,7 +454,7 @@ McLaren arbeitet bei MacLean, Silie verkauft in ihrem Hofladen. Traoré bringt i
 
 Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie ausfährt. Kamp arbeitet bei Moreau, Schweiß hat sein Baumhaus mit einem Geländer versehen. Polglase hilft an Fahrtagen der Dampfmannschaft am Lokschuppen. Jenkins baut die Lastenräder, mit denen die Läden der Herluinstraße beliefert werden.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Gartenfeld, Abschnitt 2.5.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Gartenfeld, Abschnitt 2.5.*
 
 ---
 
@@ -495,6 +495,8 @@ Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie
 
 Ingwersen bringt Eriksson die Saiblinge und sitzt abends bei Tierney unter dem Ruder, das Nissens Großvater gehörte. Wainwright schließt die Kirche auf, in der Momsen predigt. Martensen richtet die Boote aus den Netzschuppen her, auch das von Nissen, mit ihr zusammen. Ohlsen bedient samstags bei Tierney und will bei Martensen lernen; Nommensen ist ihr Geschichtslehrer. Tisch verkauft seine Karten im Gasthaus.
 
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Fischerwiek, Abschnitt 2.1.* *(Entwurf)*
+
 ### Bunte Reihe
 
 *Häuser in allen Farben, Nebenhäuser im Garten, Glasveranden, Grünplätze mit den Maibäumen*
@@ -524,6 +526,8 @@ Ingwersen bringt Eriksson die Saiblinge und sitzt abends bei Tierney unter dem R
 #### Leise Verbindungen
 
 Delmas hat seine Muster bei Hinrichsen abgezeichnet und das Boot gebaut, auf dem seine Tochter klettert. Gerlach wohnt bei Behrens und bringt ihm die Uhren der Stadtwerke. McArthur schläft in der Veranda, die Delmas gebaut hat. Vasseur bringt die Kita-Kinder zu Coates an den Webstuhl. Sund läuft jeden Morgen um sechs an Behrens’ Fenster vorbei; nach ihm, sagt Behrens, könne man die Uhren stellen, nach dem Turm nicht. Ylvie Delmas zahlt bei Weir in Zimtschnecken von Andersen.
+
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Fischerwiek, Abschnitt 2.2.* *(Entwurf)*
 
 ### Sveinssonstraße
 
@@ -555,6 +559,8 @@ Delmas hat seine Muster bei Hinrichsen abgezeichnet und das Boot gebaut, auf dem
 
 Larsen wohnt über Boysen und lässt sich die Haare bei Barbier schneiden. Henderson wohnt über Hammond und hat Andersen, Barbier und Strachan einst das Schreiben beigebracht. Rötchen backt bei Andersen und bringt Weir die Zimtschnecken. Bancroft trinkt nach der Sprechstunde ihren Kaffee bei Karlsson. Strachan verkauft morgens Andersens Brötchen am Kiosk.
 
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Fischerwiek, Abschnitt 2.3.* *(Entwurf)*
+
 ### Schulzentrum
 
 *die Agatha-MacCorquodale-Schulen, Uhrenturm, Dreifeldhalle, Sportplatz und das Jugendzentrum gegenüber*
@@ -585,6 +591,8 @@ Larsen wohnt über Boysen und lässt sich die Haare bei Barbier schneiden. Hende
 
 Cunningham zieht die Uhr auf, über die Behrens schreibt, und gibt Fowler die Schlüssel zur Halle. Forbes hat Pflaster für Fowlers Schüler. Morin bezieht den Fisch bei Eriksson. Hayes und Vasseur machen zusammen das Luciafest. Olsen übt bei Gibson, Mitchell geht zu Sander, wenn der Schülerrat streitet. Lüse und Nommensen teilen sich im Lehrerzimmer den Platz am Fenster.
 
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Fischerwiek, Abschnitt 2.4.* *(Entwurf)*
+
 ### Am Stadtrand
 
 *Wiekmarkt, Gärtnerei Blanchard, Kleingärten, Wertstoffhof und Tierheim am Ulfsring*
@@ -614,6 +622,8 @@ Cunningham zieht die Uhr auf, über die Behrens schreibt, und gibt Fowler die Sc
 #### Leise Verbindungen
 
 Ehlers und Blanchard wetten um die Erbsen, Bell zieht bei ihr die jungen Ahorne. Kraft und Coleman sitzen im Wiekmarkt nebeneinander, Thomsen ist ihre Chefin. Findus und Brooks arbeiten im Tierheim, Tadsen kommt zu beiden. Seifert hat die Bank am Wertstoffhof gebaut, auf der Ehlers samstags sitzt.
+
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Fischerwiek, Abschnitt 2.5.* *(Entwurf)*
 
 
 ---

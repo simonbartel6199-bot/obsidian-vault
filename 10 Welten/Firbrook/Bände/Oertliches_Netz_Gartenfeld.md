@@ -1,4 +1,4 @@
-# Örtliches Beziehungsnetz Gartenfeld *(Entwurf)*
+# Örtliches Beziehungsnetz Gartenfeld
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -8,7 +8,7 @@
 
 ---
 
-## 1 · Notation und Zuschnitt *(Entwurf)*
+## 1 · Notation und Zuschnitt
 
 | Zeichen | Bedeutung |
 |---|---|
@@ -22,7 +22,7 @@
 
 ---
 
-## 2 · In den Teilgebieten *(Entwurf)*
+## 2 · In den Teilgebieten
 
 ### 2.1 · Am Bahnhof
 
@@ -93,7 +93,7 @@
 
 ---
 
-## 3 · Quer durch Gartenfeld *(Entwurf)*
+## 3 · Quer durch Gartenfeld
 
 | Verbindung | Grund |
 |---|---|
@@ -102,7 +102,7 @@
 
 ---
 
-## 4 · Nach außen *(Entwurf)*
+## 4 · Nach außen
 
 | Verbindung | Grund |
 |---|---|
@@ -117,7 +117,7 @@
 
 ---
 
-## 5 · Konstellationen *(Entwurf)*
+## 5 · Konstellationen
 
 ### Antenne Firwater
 
