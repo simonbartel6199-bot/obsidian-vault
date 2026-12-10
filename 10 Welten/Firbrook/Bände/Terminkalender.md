@@ -194,6 +194,8 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **2. Samstag im Juni — Sportabzeichentag** · Leichtathletik- und Breitensportstadion, Klosterbrunn · TV Firbrook 1848 · *formelbasiert* · für alle
 
+**12. Juni, Gründungstag der Stadt — Tag des offenen Turms** · Roter Turm (ST-54) · Turmverein · *fest* · für alle
+
 **3. Samstag im Juni, früh um fünf — Almauftrieb; die Tiere der Stadt-Höfe ziehen durch Unterstadt und Kirchacker, die Kreuzungen sind eine Stunde gesperrt; die Eaglerock-Alm gut zwei Wochen später** · Almen · Almgenossenschaften Warmes Land und Sommerweiden · *formelbasiert*, später, solange die Almen Schnee tragen · für alle am Weg
 
 **3. Sonntag im Juni — Familienfest der evangelischen Gemeinde, die Bänke werden zur Seite geklappt** · weiße Kirche · evangelische Gemeinde · *formelbasiert* · für alle
