@@ -1,4 +1,4 @@
-# Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*
+# Starterfelder · Rennen am Glenhaven Ring
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -34,7 +34,7 @@
 | IMSA | **57** |
 | WEC | **37** |
 | GTWC | **43** |
-| IGTC | **36** *(Entwurf)* |
+| IGTC | **36** |
 
 ## Kapitel 2 · Formelserie
 
@@ -336,7 +336,7 @@ Zwei Sprintrennen über je 60 Minuten, **43** Wagen in vier Klassen: Pro **14**,
 | 163 | Lamborghini Temerario GT3 | Gold Cup | VSR | Mattia Michelotto, Loris Spinelli |
 | 991 | BMW M4 GT3 Evo | Bronze Cup | Paradine Competition | Augusto Farfus, Darren Leung |
 
-## Kapitel 9 · IGTC *(Entwurf)*
+## Kapitel 9 · IGTC
 
 Lauf über 12 Stunden, **36** Wagen in vier Klassen: Pro **17**, Pro-Am **4**, Silver **5**, Bronze **10**.
 
