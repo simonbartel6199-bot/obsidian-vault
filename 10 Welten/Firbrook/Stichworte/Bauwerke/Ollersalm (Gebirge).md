@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Ollersalm"]
 liegt_in: ["[[Gebirge]]"]

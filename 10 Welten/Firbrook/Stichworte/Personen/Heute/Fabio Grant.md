@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01144
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01144"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Trainiert donnerstags die E-Jugend des Fußballvereins und steht beim Derby der Pässe trotzdem im Dienst, nie auf der Tribüne
 
 ## Verbunden mit
-- [[Polizeiinspektion]]
+- [[Polizeiinspektion]] · [[Derby der Pässe]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Die fünf Dienstgruppen]]

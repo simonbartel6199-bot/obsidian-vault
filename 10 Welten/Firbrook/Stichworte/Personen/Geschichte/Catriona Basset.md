@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00046
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00046"]
@@ -21,7 +22,7 @@ Heute: Bischof ist Fearghal, Dombaumeisterin Catriona Basset leitet die Dombauh�
 - Anatolius O'Donnell (63), Dompropst — führt das Domkapitel seit elf Jahren, kennt jede Rechnung der Dombauhütte auswendig und streitet mit Catriona Basset um jeden Stein.
 
 ## Verbunden mit
-- 
+- [[Anatolius O'Donnell]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Kathedrale#Der Bau in Etappen]]

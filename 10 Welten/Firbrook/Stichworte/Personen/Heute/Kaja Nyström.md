@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00567
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00567"]
@@ -26,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Poliert die Motorspritze von 1926 an jedem ersten Sonntag im Monat, mit Thermoskanne und Publikum
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Klosterbrunn]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Wache Nordwest · harter Kern]]

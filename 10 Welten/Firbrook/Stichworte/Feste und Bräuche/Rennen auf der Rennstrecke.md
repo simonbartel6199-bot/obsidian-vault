@@ -1,5 +1,6 @@
 ---
 typ: veranstaltung
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Bauwerksbuch_Rennstrecke", "Buch_der_Menschen_Doerfer", "Buch_der_kleinen_Vereine"]
@@ -25,7 +26,7 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
 - Trackdays: an den Wochentagen zwischen den Rennwochenenden, nicht in den Wochen der großen Serien und des Festivals.
 
 ## Verbunden mit
-- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Mea Mathieu]] · [[Jaro Proulx]]
+- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Mea Mathieu]] · [[Jaro Proulx]] · [[Weihnachtsmarkt im Fahrerlager]] · [[Vito McGrath]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -66,6 +67,10 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
   - [[Rennkalender#1.3 · Ablauf der Wochenenden]]
   - [[Rennkalender#Kapitel 2 · Sommer 2027]]
   - [[Rennkalender#Kapitel 3 · Sommer 2028]]
+- [[Starterfelder]]
+  - [[Starterfelder#Gliederung]]
+  - [[Starterfelder#Kapitel 1 · Rahmen]]
+  - [[Starterfelder#Kapitel 2 · Formelserie]]
 - [[Terminkalender]]
   - [[Terminkalender#Januar]]
   - [[Terminkalender#Juni]]

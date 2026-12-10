@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01154
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01154"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spielt in der Altherrenmannschaft des Handballvereins neben Stéphane Morel und verliert genauso ungern wie er
 
 ## Verbunden mit
-- [[Polizeiinspektion]]
+- [[Polizeiinspektion]] · [[Stéphane Morel]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Wach- und Streifendienst]]

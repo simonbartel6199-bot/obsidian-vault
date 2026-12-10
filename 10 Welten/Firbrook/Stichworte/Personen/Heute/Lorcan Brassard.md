@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01330
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01330"]
@@ -25,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)
 
 ## Verbunden mit
-- [[Unterstadt]]
+- [[Unterstadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

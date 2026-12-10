@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-61", "Lokschuppen mit Drehscheibe am Bahnhof"]
 liegt_in: "[[Gartenfeld]]"
@@ -33,7 +34,7 @@ Baujahr 1901 · eigener Mischstil des Bahnhofs, Neorenaissance und Neobarock mit
 - Davor: ein Wasserkran aus grünem Eisen mit goldenem Knauf, der Kohlenbansen aus Granit und Laternen auf gusseisernen Säulen.
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Firbrooker Verkehrsbetriebe]] · [[Ciara Hadley]] · [[Hippolyte de la Haye]] · [[Octave Lemaire]] · [[Wilf Greenwood]] · [[Bahnhof mit Bahnhofsplatz (Gartenfeld)]]
+- [[Gartenfeld]] · [[Firbrooker Verkehrsbetriebe]] · [[Ciara Hadley]] · [[Hippolyte de la Haye]] · [[Octave Lemaire]] · [[Wilf Greenwood]] · [[Bahnhof mit Bahnhofsplatz (Gartenfeld)]] · [[Straße am Bahnhof]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

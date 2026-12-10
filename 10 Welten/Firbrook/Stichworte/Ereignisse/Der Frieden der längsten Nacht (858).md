@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Frieden der längsten Nacht"]
 zeit: "858"
@@ -22,7 +23,7 @@ Frieden der längsten Nacht beim Sonnenfeuer: einfacher Zoll für die Nordmänne
 - In der Wintersonnenwende 858, während auf dem Burghügel das Sonnenfeuer brennt, empfängt Litaviccos den Raben.
 
 ## Verbunden mit
-- Epoche: [[Zoll, Blut und Nordmänner (Epoche)]]
+- Epoche: [[Zoll, Blut und Nordmänner (Epoche)]] · [[Sonnenfeuer]]
 - Personen: [[Blandovika]] · [[Ketil]] · [[Litaviccos]]
 
 ## Fundstellen

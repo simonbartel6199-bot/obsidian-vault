@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00281
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00281"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fischerwiek, Glenhaven
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]]
+- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Nele Vasseur]] · [[Neustadt]] · [[Sveinssonstraße]] · [[Glenhaven]] · [[Luciafest in der Fischerwiek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]

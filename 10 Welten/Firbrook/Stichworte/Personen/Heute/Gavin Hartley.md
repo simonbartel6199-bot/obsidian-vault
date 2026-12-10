@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00443
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00443"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Einbruch ins Eis, Rettung aus Seen, Fluss und Kanal
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Imke Rowlands]]
+- [[Unterstadt]] · [[Imke Rowlands]] · [[Ronna MacIlwraith]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
