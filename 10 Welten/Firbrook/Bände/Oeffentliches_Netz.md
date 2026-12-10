@@ -90,6 +90,70 @@
 
 **Berichtigungen und Verweise.** Stadtbuch Kapitel 3f verweist auf das Öffentliche Netz mit dem Zusatz *(vorgemerkt)*; der Zusatz fällt nach Bestätigung. Die neun Namen gehen nach Bestätigung ins Namensregister, das Simon selbst führt. Personen der Verwaltung stehen mit Alter und Aufhänger im Organisationsband Stadtverwaltung, Kapitel 6; hier stehen sie nur mit ihrer Rolle im Netz.
 
+### 2.2 · Die politischen Achsen *(Entwurf)*
+
+#### Die Gremienachsen
+
+**Wie sich Mehrheiten bilden.** Mehrheit sind 23 von 44 Sitzen. Mit der **Bürgerliste (11)** genügen zwei weitere Fraktionen, zum Beispiel Gemeinsam fürs Tal (9) und Die Dörfer in der Stadt (3): 11 + 9 + 3 = 23. Ohne die Bürgerliste bleiben 33 Sitze; die drei größten davon, 9 + 7 + 6, kommen auf 22, erst mit einer vierten Fraktion ist die Mehrheit da. Beschlossen wird mit wechselnden Bündnissen.
+
+**G1 · Die Größe der Weihnachtsstadt**
+- **Beteiligte:** Tal und Gast (6) ↔ Altstadtfreunde (5); dazwischen 33 Sitze.
+- **Rechnung:** Tal und Gast braucht 17 der 33 (6 + 17 = 23), die Altstadtfreunde 18 (5 + 18 = 23).
+- **Woran sie hängt:** an der Zahl der Stände und der Gäste im Advent (Themenband Weihnachten und Advent).
+- **Stabilität:** jedes Jahr im Herbst neu; der Ausgang wechselt mit den Bündnissen.
+- **Wirkung:** blockiert jede Erweiterung, die die Mitte nicht trägt; ermöglicht kleine Änderungen, die beide Seiten mittragen.
+
+**G2 · Die Umlage der Ortsgemeinden**
+- **Beteiligte:** Die Dörfer in der Stadt (3) → niedrigere Umlage; Kämmerei (Maeve Hogan) → hält die Umlage; Beratung im Haupt- und Finanzausschuss.
+- **Woran sie hängt:** an der Haushaltssatzung; die Ortsgemeinden zahlen für die Verwaltung, die die Stadt für sie führt.
+- **Stabilität:** sehr stabil; jedes Jahr in der Haushaltsberatung neu geführt, jedes Jahr mit einem Kompromiss beendet.
+- **Wirkung:** blockiert eine dauerhafte Festlegung der Höhe; ermöglicht den Kompromiss für das Haushaltsjahr.
+
+**G3 · Bauen am Bergfuß**
+- **Beteiligte:** Gemeinsam fürs Tal (9) ↔ Bergwald (7).
+- **Rechnung:** Für Wohnungen am Bergfuß: Gemeinsam fürs Tal 9 + Bürgerliste 11 + Die Dörfer in der Stadt 3 = 23, genau die Mehrheit. Dagegen: Bergwald 7 + Tal und Gast 6 + Altstadtfreunde 5 + die drei Einzelsitze = 21.
+- **Woran sie hängt:** an den Flächen am Rand der bebauten Stadt (Stadtplanung Amt 61, Nationalpark Amt 69).
+- **Stabilität:** knapp; fällt eine der drei Fraktionen ab, fehlt die Mehrheit.
+- **Wirkung:** blockiert Neubaugebiete im Alleingang; ermöglicht Wohnungen, wo alle drei zustimmen.
+
+**Fenster und Denkmal** laufen als Verwaltungsachse (V3); im Rat tragen die Altstadtfreunde (5) die Anträge der Denkmalpflege.
+
+#### Die Verwaltungsachsen
+
+**V1 · Wintersperre und Großschadenslage**
+- **Beteiligte:** Davina Ó Néill ↔ Clive Holloway; Amt 66 mit Bauhof → Amt 32 → Verkehrsbetriebe; Tristram Chisholm (Bergwacht) berät.
+- **Dienstweg:** Amt 66 meldet, Amt 32 sperrt, die Verkehrsbetriebe stellen den Passbus ein; entschieden wird in der Lawinenkommission unter Holloway. In der Großschadenslage leitet Ó Néill den Verwaltungsstab, Holloway vertritt sie.
+- **Stabilität:** eingespielt; der Stadtvorstand tagt jede Woche.
+- **Wirkung:** ermöglicht Sperrungen ohne Umweg über andere Ämter.
+
+**V2 · Wachsen und Genehmigen**
+- **Beteiligte:** Nicolas Garnier (Amt 80, Dezernat I) ↔ Anouk Vermeulen (Amt 61) und Carwyn Price (Amt 63, beide Dezernat IV).
+- **Woran sie hängt:** Garnier berät die Hotels und will den Weihnachtsmarkt größer; Vermeulen will wachsen, ohne dass man es sieht; Price genehmigt Ferienwohnungen in der Altstadt nur bei selbstwohnenden Eigentümern.
+- **Stabilität:** stabil; die Ämter stehen in zwei Dezernaten, Iwan Lowther und Davina Ó Néill gleichen aus.
+- **Wirkung:** ermöglicht Hotelbetten und Marktflächen mit Auflagen; blockiert Ferienwohnungen in der Fläche.
+
+**V3 · Fenster und Denkmal**
+- **Beteiligte:** Iwan Lowther ↔ Denkmalpflege des Landes; Amt 63 vermittelt.
+- **Woran sie hängt:** dichtere Fenster gegen die Heizkosten gegen Holzfenster mit Sprossen nach dem alten Vorbild; bei Kirchen, Burg und Kloster reden Eigentümer, Amt 63 und die Denkmalpflege mit.
+- **Stabilität:** seit Jahren stabil, in jedem Fall aufs Neue; meist endet es mit Holzfenstern und einer zweiten Scheibe dahinter.
+- **Wirkung:** blockiert dichtere Fenster allein; ermöglicht die Lösung mit zweiter Scheibe.
+
+**V4 · Der Haushalt**
+- **Beteiligte:** Maeve Hogan (Amt 20) → alle Ämter.
+- **Dienstweg:** Die Kämmerei stellt den Entwurf auf, die Ämter melden ihren Bedarf, der Stadtvorstand berät vor, der Haupt- und Finanzausschuss berät, der Stadtrat beschließt die Haushaltssatzung.
+- **Stabilität:** jährlich, fester Ablauf; Hogan sagt zu jedem Wunsch zuerst Nein.
+- **Wirkung:** ermöglicht, was in die Beratung kommt; blockiert, was kein Amt anmeldet.
+
+**V5 · Das Dorf und das Rathaus**
+- **Beteiligte:** Geschäftsstelle der Ortsgemeinden (Hauptamt, Karen Fairfax) ↔ Aisling Lapointe (Glenhaven), Henrik Brodersen (Neelville), Gethin Rowlands (Candlewick).
+- **Dienstweg:** Anliegen aus einem Dorf gehen zur Geschäftsstelle, dann zum Fachamt; einmal die Woche ist Sprechstunde im Rathaus des Dorfs. Der Rat der Ortsgemeinde entscheidet in seinen Sachen, sonst die Stadt.
+- **Stabilität:** eng und vertraut; Reibung nur über die Umlage (G2).
+- **Wirkung:** ermöglicht kurze Wege für Anliegen aus dem Dorf.
+
+**Setzungen und Zahlen.** Alle Summen aus den Sitzen des Stadtbuchs (44, Mehrheit 23): 33 Sitze ohne die Bürgerliste, 17 und 18 der 33, 11 + 9 + 3 = 23, 21 Sitze dagegen. **Neu gesetzt (Vorschlag):** die Mehrheit für Wohnungen am Bergfuß aus Gemeinsam fürs Tal, Bürgerliste und Die Dörfer in der Stadt (G3); die Wirkungszeilen aller Achsen; der Kompromiss in G2 gilt für das Haushaltsjahr; Dienstweg in V4 aus dem Ablauf „Haushalt“ im Organisationsband Stadtverwaltung. Alles Übrige aus dem Stadtbuch 3f und dem Organisationsband Stadtverwaltung.
+
+**Berichtigungen und Verweise.** Stadtbuch 3f führt „Fenster und Denkmal“ unter den Achsen des Rats; hier steht sie als Verwaltungsachse (V3), das Stadtbuch bleibt. Verfahren und Ämter: Organisationsband Stadtverwaltung, Kapitel 9 und 13. Ursprungsanker folgt in 2.3.
+
 ---
 
-*(Weitere Kapitel folgen: 2.2 Politische Achsen, 2.3 Ursprungsanker Kohleausstieg, 2.4 Wirtschaftliche Achsen, 2.5 Wie Politik hier auf die Wirtschaft wirkt, 2.6 Die Viertel, 3 Die Ortsgemeinden, 4 Zwischen den Ebenen, 5 Bewusst offen gelassen.)*
+*(Weitere Kapitel folgen: 2.3 Ursprungsanker Kohleausstieg, 2.4 Wirtschaftliche Achsen, 2.5 Wie Politik hier auf die Wirtschaft wirkt, 2.6 Die Viertel, 3 Die Ortsgemeinden, 4 Zwischen den Ebenen, 5 Bewusst offen gelassen.)*

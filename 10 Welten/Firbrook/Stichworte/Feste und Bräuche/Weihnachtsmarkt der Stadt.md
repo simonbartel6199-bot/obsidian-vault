@@ -68,6 +68,7 @@ Weihnachtsmarkt der Stadt
   - [[Gebaeudefuehrer#ST-45 · Heizkraftwerk · B]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#2.1 · Die Akteure]]
+  - [[Oeffentliches_Netz#2.2 · Die politischen Achsen]]
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#Wie man sie findet]]
 - [[Organisationsband_Feuerwehr]]

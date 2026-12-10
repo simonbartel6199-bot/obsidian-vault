@@ -46,6 +46,7 @@ Der Nationalpark umfasst ca. 407 km², das ganze Gebirge außerhalb der Gemeinde
   - [[Geschichtsbuch#Der Nationalpark (1984)]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#2.1 · Die Akteure]]
+  - [[Oeffentliches_Netz#2.2 · Die politischen Achsen]]
 - [[Organisationsband_Bergbahnen]]
   - [[Organisationsband_Bergbahnen#2 · Geschichte]]
   - [[Organisationsband_Bergbahnen#Die Grenze (1984–1993)]]
