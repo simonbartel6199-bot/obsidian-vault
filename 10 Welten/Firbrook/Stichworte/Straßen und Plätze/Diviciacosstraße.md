@@ -45,6 +45,7 @@ vom Südtor über die Diviciacosbrücke an die Südostecke
   - [[Gebaeudefuehrer#Abschluss Teil 4]]
 - [[Oertliches_Netz_Neustadt]]
   - [[Oertliches_Netz_Neustadt#1 · Notation und Zuschnitt]]
+  - [[Oertliches_Netz_Neustadt#2.3 · Diviciacosstraße und Pilgerstraße]]
 - [[Stadtband]]
   - [[Stadtband#Neustadt (Altstadt)]]
   - [[Stadtband#Straßenbahn]]

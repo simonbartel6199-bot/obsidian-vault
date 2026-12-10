@@ -77,7 +77,7 @@ Drehleiter, Wechsellader und Boot fahren nur, wer dafür eigens ausgebildet ist.
 **Kenji Wolff (39), stellvertretender Wachleiter Nordwest. Seit 2003 dabei, 23 Jahre, AL·EX 015; Brandmeister, Gruppenführer, Einsatznachsorge, Motorkettensäge.** Mittelgroß, Vollbart, Mittelscheitel, den er seit der Schulzeit nicht geändert hat. Rettungssanitäter auf der Rettungswache am Krankenhaus, Wechselschicht; ledig, wohnt in Klosterbrunn. Sorgt dafür, dass nach jedem Einsatz beide Fahrzeuge wieder vollgetankt und bestückt sind, und hinterlässt, was noch fehlt, auf Zetteln mit Magneten aus seiner Sammlung an der Hallentür.
 
 
-*Verbindungen: siehe die örtlichen Beziehungsnetze der Viertel und Dörfer, in denen die Mitglieder wohnen.* *(Entwurf)*
+*Verbindungen: siehe die örtlichen Beziehungsnetze der Viertel und Dörfer, in denen die Mitglieder wohnen.*
 
 ## 2 · Hauptwache · Harter Kern
 
@@ -156,7 +156,7 @@ Drehleiter, Wechsellader und Boot fahren nur, wer dafür eigens ausgebildet ist.
 **Iker Domínguez (19). Seit 2019 dabei, 7 Jahre, Stufe 1, AL·EX 019; Feuerwehrmann-Anwärter, Truppmann 1 — in der Jugendfeuerwehr seit 2019, aktiv seit 2025.** Groß und schlaksig, schmales Gesicht mit ersten Bartstoppeln, dunkle Haare kurz an den Seiten und oben wild, immer hungrig. Auszubildender Zimmerer im Betrieb, in dem Henrik Jacobsen arbeitet; wohnt bei den Eltern in Kirchacker. Jüngster im harten Kern, kam mit zwölf in die Jugendfeuerwehr, fährt mit dem Rad zur Wache und ist trotzdem oft vor den Autos da.
 
 
-*Verbindungen: siehe die örtlichen Beziehungsnetze der Viertel und Dörfer, in denen die Mitglieder wohnen.* *(Entwurf)*
+*Verbindungen: siehe die örtlichen Beziehungsnetze der Viertel und Dörfer, in denen die Mitglieder wohnen.*
 
 ## 3 · Hauptwache · Erweiterter Kern
 
@@ -200,7 +200,7 @@ Drehleiter, Wechsellader und Boot fahren nur, wer dafür eigens ausgebildet ist.
 - **Nadia Rahimi (28)**, seit 2020, 6 Jahre, AL·EX 015, Hauptfeuerwehrfrau, Truppführerin, Sanitätsdienst, Einsatznachsorge, Motorkettensäge — mittelgroß, ovales Gesicht, dunkle Haare unter einem Kopftuch, das sie unter der Flammschutzhaube trägt; Notfallsanitäterin auf der Rettungswache, Kollegin von Ngaio Parata.
 
 
-*Verbindungen: siehe die örtlichen Beziehungsnetze der Viertel und Dörfer, in denen die Mitglieder wohnen.* *(Entwurf)*
+*Verbindungen: siehe die örtlichen Beziehungsnetze der Viertel und Dörfer, in denen die Mitglieder wohnen.*
 
 ## 4 · Hauptwache · Loser Kern
 
@@ -231,7 +231,7 @@ Drehleiter, Wechsellader und Boot fahren nur, wer dafür eigens ausgebildet ist.
 - **Ines Tavares (43)**, seit 2011, AL·EX 015, Hauptfeuerwehrfrau, Truppführerin, Maschinistin, Motorkettensäge, Wechsellader — kräftig, rundes Gesicht, dunkle Locken; Busunternehmerin, springt im eigenen Betrieb für jeden kranken Fahrer ein und fehlt dann bei der Wehr.
 
 
-*Verbindungen: siehe die örtlichen Beziehungsnetze der Viertel und Dörfer, in denen die Mitglieder wohnen.* *(Entwurf)*
+*Verbindungen: siehe die örtlichen Beziehungsnetze der Viertel und Dörfer, in denen die Mitglieder wohnen.*
 
 ## 5 · Wache Nordwest
 
@@ -267,7 +267,7 @@ Drehleiter, Wechsellader und Boot fahren nur, wer dafür eigens ausgebildet ist.
 - **Gustav Ek (58)**, seit 1990, AL·EX 019, Hauptlöschmeister, Truppführer, Maschinist, Motorkettensäge — untersetzt, rotes Gesicht, weißer Bart; Rentner, früher Hausmeister im Kloster, putzt die Motorspritze mit, wann immer Kaja Nyström ihn lässt.
 
 
-*Verbindungen: siehe die örtlichen Beziehungsnetze der Viertel und Dörfer, in denen die Mitglieder wohnen.* *(Entwurf)*
+*Verbindungen: siehe die örtlichen Beziehungsnetze der Viertel und Dörfer, in denen die Mitglieder wohnen.*
 
 ## 6 · Jugendfeuerwehr
 
@@ -286,7 +286,7 @@ Drehleiter, Wechsellader und Boot fahren nur, wer dafür eigens ausgebildet ist.
 - **Teodora Vasileiou (41)**, Mitglied im Förderverein — mittelgroß, rundes Gesicht, dunkle Locken mit Haarreif; Ergotherapeutin mit Praxis in Gartenfeld, Mutter eines Sohnes in der Kinderfeuerwehr; kam eigentlich nur zum Abholen und hat nach drei Wochen die Bastelkiste übernommen
 
 
-*Verbindungen: siehe die örtlichen Beziehungsnetze der Viertel und Dörfer, in denen die Mitglieder wohnen.* *(Entwurf)*
+*Verbindungen: siehe die örtlichen Beziehungsnetze der Viertel und Dörfer, in denen die Mitglieder wohnen.*
 
 ## 7 · Ehrenabteilung
 
@@ -297,4 +297,4 @@ Drehleiter, Wechsellader und Boot fahren nur, wer dafür eigens ausgebildet ist.
 - **Bertil Nyström (77)**, Schwiegervater von Kaja Nyström, Oberlöschmeister a. D. aus Nordwest — groß, hager, Schiebermütze; hat die Motorspritze 1980 vor dem Verschrotten bewahrt und lässt sich das gern erzählen
 - **Heinrich Lambrecht (72)**, Wehrleiter a. D. — mittelgroß, rundlich, Hosenträger, weißer Schnauzer; Vorgänger von Ivy Cormier, mischt sich nicht ein und sagt das bei jeder Gelegenheit
 
-*Verbindungen: siehe die örtlichen Beziehungsnetze der Viertel und Dörfer, in denen die Mitglieder wohnen.* *(Entwurf)*
+*Verbindungen: siehe die örtlichen Beziehungsnetze der Viertel und Dörfer, in denen die Mitglieder wohnen.*

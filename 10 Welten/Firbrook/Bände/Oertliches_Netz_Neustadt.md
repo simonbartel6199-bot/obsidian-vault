@@ -37,7 +37,7 @@
 | Finn Marsden → Melitta Mann | wohnt mit seinen Eltern über ihrem Café |
 | Udo Hagedorn → Finn Marsden | schickt ihn und seine Freunde vom Rand von Grahams Brunnen; am nächsten Tag sitzen sie wieder da |
 
-### 2.2 · Untertorstraße und Salzstraße *(Entwurf)*
+### 2.2 · Untertorstraße und Salzstraße
 
 | Verbindung | Grund |
 |---|---|
@@ -51,3 +51,19 @@
 | Kieran Falk ↔ Sylvie Gagnon | arbeiten beide am Roten Turm, er im Laden davor, sie oben im Museum |
 | Sylvie Gagnon → Victorine Monti | führt ehrenamtlich durch das Museum im Roten Turm, das Monti leitet |
 | Leonard Fink ↔ Victorine Monti | leiten beide ein Haus von Amt 40, er die Stadtbibliothek, sie die Museen |
+
+### 2.3 · Diviciacosstraße und Pilgerstraße *(Entwurf)*
+
+| Verbindung | Grund |
+|---|---|
+| Natalie Winter ↔ Claire Bradshaw | Apotheke im Erdgeschoss, Praxis darüber, im selben Haus an der Diviciacosstraße |
+| Claire Bradshaw → Lauren Sandford | schickt ihr die Patientinnen und Patienten für Knie und Rücken |
+| Eugen Allard → Lorenz Brandt | lässt sich seit dreißig Jahren bei ihm die Haare schneiden; *stärker als* die Verbindung zu Hose |
+| Eugen Allard → Kurt C. Hose | lässt sich bei ihm die Hosen kürzen |
+| Eugen Allard → Timothy Blackwood | Nachbarn an der Pilgerstraße; hört ihn abends üben und weiß an der Lautstärke, wie sein Tag war |
+| Markus Morgenstern ↔ Stéphanie Morgenstern | Paar; er steht im Laden, sie macht das Bleiglas in der Werkstatt dahinter |
+| Markus Morgenstern → Matteo Sartorius | verkauft im Laden seine geschnitzten Sterne neben dem eigenen Glas |
+| Cathal Gauthier → Mafalda Goldschmidt | schreibt als Chefredakteur den Aufmacher ihres Herald |
+| Saoirse Dufresne → Cathal Gauthier | Lokalreporterin in seiner Redaktion |
+| Alisa Pelletier → Cathal Gauthier | Reporterin in seiner Redaktion, „Gefragt am Untertor“ |
+| Hamish Ouellet → Cathal Gauthier | schreibt ihm seit 1971 jede Woche einen Brief zur Titelseite; die Redaktion antwortet in einer Zeile |
