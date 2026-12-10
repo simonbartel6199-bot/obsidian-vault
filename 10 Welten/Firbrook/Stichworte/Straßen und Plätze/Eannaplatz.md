@@ -54,6 +54,8 @@ der Platz vor der Feldkirche
   - [[Oertliches_Netz_Kirchacker#Der Adventsmarkt auf der Festwiese]]
 - [[Personenband_Feuerwehr]]
   - [[Personenband_Feuerwehr#Weitere im harten Kern]]
+- [[Terminkalender]]
+  - [[Terminkalender#Gottesdienste und Gebetszeiten]]
 - [[Themenband_Gesundheitsversorgung]]
   - [[Themenband_Gesundheitsversorgung#1 · Überblick]]
   - [[Themenband_Gesundheitsversorgung#3 · Das Medizinische Versorgungszentrum]]

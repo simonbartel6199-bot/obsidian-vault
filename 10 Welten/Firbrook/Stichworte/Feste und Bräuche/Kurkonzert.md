@@ -30,6 +30,7 @@ Kurkonzert im Musikpavillon
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Sommer]]
+  - [[Terminregister#Aus Terminkalender · 2026-12-10]]
 - [[Terminkalender]]
   - [[Terminkalender#Mai]]
 - [[Themenband_Gesundheitsversorgung]]

@@ -132,6 +132,7 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Ortsband_Glenhaven#Wer von auswärts kommt]]
 - [[Terminkalender]]
   - [[Terminkalender#April]]
+  - [[Terminkalender#Mai]]
 - [[Terminregister]]
   - [[Terminregister#Frühling]]
 - [[Themenband_Gesundheitsversorgung]]

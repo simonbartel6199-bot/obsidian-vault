@@ -43,6 +43,8 @@ der Platz vor der alten Kirche, unter den Linden des Kirchhofs
   - [[Gebaeudefuehrer#ST-28 · Kirche · C]]
 - [[Terminkalender]]
   - [[Terminkalender#Wöchentlich]]
+  - [[Terminkalender#Gottesdienste und Gebetszeiten]]
+  - [[Terminkalender#Juni]]
   - [[Terminkalender#August]]
   - [[Terminkalender#Dezember]]
 - [[Terminregister]]

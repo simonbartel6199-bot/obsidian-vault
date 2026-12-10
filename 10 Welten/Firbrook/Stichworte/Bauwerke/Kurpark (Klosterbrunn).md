@@ -43,6 +43,7 @@ Baujahre 1834 (Badegarten), 1894–1898 (Park) · Kurpark der Belle Époque, vor
   - [[Terminkalender#Mai]]
 - [[Terminregister]]
   - [[Terminregister#Sommer]]
+  - [[Terminregister#Aus Terminkalender · 2026-12-10]]
 - [[Themenband_Gesundheitsversorgung]]
   - [[Themenband_Gesundheitsversorgung#9 · Die Kur an der Quelle]]
 - [[Themenband_Vereine_und_Sport]]

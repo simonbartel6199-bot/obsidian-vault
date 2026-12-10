@@ -44,6 +44,7 @@ Baujahre 1612 · Fachwerk über steinernem Erdgeschoss, wie die Fachwerkgassen �
 - [[Terminkalender]]
   - [[Terminkalender#Monatlich]]
   - [[Terminkalender#Januar]]
+  - [[Terminkalender#Juni]]
   - [[Terminkalender#Oktober]]
 - [[Terminregister]]
   - [[Terminregister#Monatlich und vierteljährlich]]

@@ -175,6 +175,8 @@ Firbrook hat kein Kunstmuseum und keinen Kunstverein, aber in jedem zweiten Spei
 
 Die Chöre und die Blaskapelle stehen in Kapitel 5, die Einzelheiten zu allen Vereinen im Buch der kleinen Vereine.
 
+**Die Fastnacht** richtet die Stadt selbst aus, Amt 40, weil es in Firbrook keinen Fastnachtsverein gibt: am Fastnachtssamstag den Ball im großen Saal des Kurhauses, am Sonntag um 14:11 Uhr den Umzug vom Untertor durch die Neustadt zum Hauptplatz. Den Kinderfasching am Dienstag macht der TV Firbrook 1848 in der Dreifeldhalle. *(Entwurf)*
+
 Ein Theater hat Firbrook nicht, aber eine Laienbühne, die in einem Burgsaal spielt. Ein Heimatmuseum hat die Stadt, und drei Vereine pflegen, was nicht im Museum steht: die gälische Sprache, die Lieder aus dem Norden und die Rüstungen von 1290. Fast alles, was in Firbrook an Kultur gemacht wird, machen Leute in ihrer freien Zeit; die Stadt gibt die Säle, ein paar Zuschüsse und an Turm und Dampflok die Reparaturen.
 
 ---

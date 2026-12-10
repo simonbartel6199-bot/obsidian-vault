@@ -58,6 +58,7 @@ Bistum des Tals mit der Kathedrale St. Nikolaus als Bischofskirche.
   - [[Stadtbuch#Glaube]]
 - [[Terminkalender]]
   - [[Terminkalender#Wöchentlich]]
+  - [[Terminkalender#Juni]]
 - [[Terminregister]]
   - [[Terminregister#Wöchentlich]]
 - [[Themenband_Gesundheitsversorgung]]

@@ -39,3 +39,5 @@ Baujahr um 1935 · Rustikalstil, Feldstein und Rundholz · Glenhaven, Nordseite 
   - [[Ortsband_Glenhaven#Adressen]]
 - [[Terminkalender]]
   - [[Terminkalender#Laufend]]
+- [[Terminregister]]
+  - [[Terminregister#Aus Terminkalender · 2026-12-10]]

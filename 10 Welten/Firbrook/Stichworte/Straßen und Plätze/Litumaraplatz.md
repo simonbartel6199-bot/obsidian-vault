@@ -37,6 +37,7 @@ einer der kleinen Plätze im Nordosten, zum Burghügel hin, nach Fürstin Lituma
 - [[Stadtbuch]]
   - [[Stadtbuch#Im Jahreslauf]]
 - [[Terminkalender]]
+  - [[Terminkalender#Juni]]
   - [[Terminkalender#November]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]

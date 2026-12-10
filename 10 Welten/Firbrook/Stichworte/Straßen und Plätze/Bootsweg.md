@@ -38,6 +38,7 @@ der Weg von der Altwiek nach Westen, erst als Wohnstraße durch die Bunte Reihe 
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Bezirksdienst]]
 - [[Terminkalender]]
+  - [[Terminkalender#April]]
   - [[Terminkalender#Dezember]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]

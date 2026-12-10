@@ -37,6 +37,8 @@ Baujahre 1872 · neugotische Doppelkapelle aus honigfarbenem Kalkstein, passend 
   - [[Gebaeudefuehrer#ST-32 · Friedhofskapelle · C]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Glaube]]
+- [[Terminkalender]]
+  - [[Terminkalender#November]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
   - [[Themenband_Kirchen_und_Glaube#7 · Friedhöfe und Kirchhöfe]]

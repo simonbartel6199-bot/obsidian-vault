@@ -35,6 +35,11 @@ Baujahre 1452–1470 · gotische Saalkirche aus rosa Sandstein mit Westturm, pas
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-24 · Kirche · C]]
+- [[Terminkalender]]
+  - [[Terminkalender#Gottesdienste und Gebetszeiten]]
+  - [[Terminkalender#Dezember]]
+- [[Terminregister]]
+  - [[Terminregister#Advent und Weihnachten]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
   - [[Themenband_Kirchen_und_Glaube#Die Gärtnerkirche in Gartenfeld]]

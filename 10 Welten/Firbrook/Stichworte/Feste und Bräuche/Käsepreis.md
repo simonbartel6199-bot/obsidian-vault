@@ -31,6 +31,7 @@ Auf dem Markt der Stadt ist es Brauch, im Herbst den besten Käse des Tals zu k�
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Herbst]]
+  - [[Terminregister#Aus Terminkalender · 2026-12-10]]
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#Die Käsefehde (1219)]]

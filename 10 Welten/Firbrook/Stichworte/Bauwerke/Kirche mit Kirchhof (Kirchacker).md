@@ -40,6 +40,8 @@ Baujahre um 1160, Sakristei 1890 · romanische Saalkirche in der Art der rheinis
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-43 · Kirche mit Kirchhof · C]]
+- [[Terminkalender]]
+  - [[Terminkalender#Gottesdienste und Gebetszeiten]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#1 · Überblick]]
   - [[Themenband_Kirchen_und_Glaube#Die Feldkirche in Kirchacker]]
