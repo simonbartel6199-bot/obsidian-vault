@@ -240,19 +240,19 @@ Jede Ortsgemeinde hat ihren Rat und ihre Ortsbürgermeisterin oder ihren Ortsbü
 
 **Die politischen Achsen.**
 
-**O1 · Das Dorf am Tisch des Rings**
+**GL1 · Das Dorf am Tisch des Rings**
 - **Beteiligte:** Ortsgemeinde Glenhaven (20 %) und Höfe des Kessels (9 %) ↔ Automobilclub Salzpass (51 %); die Stadt (20 %) fragt vorher.
 - **Woran sie hängt:** am Vergleich von 1971; kein großer Bau am Ring geht ohne das Dorf.
 - **Stabilität:** sehr stabil; die Verbindung läuft über Menschen, die im Dorf wohnen und am Ring arbeiten.
 - **Wirkung:** blockiert Bauten am Ring, die das Dorf nicht mitträgt; ermöglicht Ausbau, wenn das Dorf zustimmt.
 
-**O2 · Glenhaven und die Umlage**
+**GL2 · Glenhaven und die Umlage**
 - **Beteiligte:** Rat der Ortsgemeinde → Kämmerei der Stadt; im Stadtrat Die Dörfer in der Stadt (3) an der Seite der Dörfer (Kapitel 2.2, G2).
 - **Woran sie hängt:** an der Haushaltssatzung der Stadt und an der Sprechstunde einmal die Woche im Rathaus am Dorfplatz.
 - **Stabilität:** sehr stabil; jedes Jahr neu verhandelt, jedes Jahr mit einem Kompromiss beendet.
 - **Wirkung:** ermöglicht dem Dorf, seine Stimme jedes Jahr hörbar zu machen.
 
-**O3 · Der Rat im Dorf**
+**GL3 · Der Rat im Dorf**
 - **Beteiligte:** Aisling Lapointe ↔ Rat der Ortsgemeinde.
 - **Woran sie hängt:** an Lapointes Satz bei jedem Streit: „Wir sind zu wenige, um uns zu zerstreiten.“
 - **Stabilität:** sehr stabil.
@@ -260,25 +260,25 @@ Jede Ortsgemeinde hat ihren Rat und ihre Ortsbürgermeisterin oder ihren Ortsbü
 
 **Die wirtschaftlichen Achsen.**
 
-**OW1 · Arbeit am Ring** *(rein wirtschaftlich)*
+**GLW1 · Arbeit am Ring** *(rein wirtschaftlich)*
 - **Beteiligte:** Glenhaven → Glenhaven Ring GmbH: rund ein Drittel der Festangestellten, Streckenposten, Leute in Fahrerlager, Camping und Gastronomie, an Rennwochenenden Aushilfen; der Anteil des Dorfs → Kasse der Ortsgemeinde.
 - **Woran sie hängt:** an den Rennwochenenden und am Betrieb der Strecke.
 - **Stabilität:** stabil.
 - **Wirkung:** ermöglicht eine Gemeindekasse, die mehr trägt, als ein Dorf dieser Größe sonst hätte.
 
-**OW2 · Milch, Alm und Käse** *(Versorgung)*
+**GLW2 · Milch, Alm und Käse** *(Versorgung)*
 - **Beteiligte:** fünf Ranches → Molkerei der Höfe; Almgenossenschaft Sommerweiden → Almkäse im Keller unter dem Rathaus; Stände auf dem Wochenmarkt der Stadt.
 - **Woran sie hängt:** am Almauftrieb und am Almabtrieb am zweiten Samstag im September mit Viehscheid am Esunertosplatz.
 - **Stabilität:** sehr stabil.
 - **Wirkung:** ermöglicht Käse aus dem Kessel in der Stadt.
 
-**OW3 · Das Passbier** *(Versorgung)*
+**GLW3 · Das Passbier** *(Versorgung)*
 - **Beteiligte:** Hausbrauerei Lahner → drei Lodges und Café in Glenhaven → Candlewick.
 - **Woran sie hängt:** am einzigen Bier im Tal, das nicht aus dem Kloster kommt.
 - **Stabilität:** stabil.
 - **Wirkung:** ermöglicht Glenhaven ein eigenes Getränk an den eigenen Tischen.
 
-**OW4 · Pendeln in die Stadt** *(rein wirtschaftlich)*
+**GLW4 · Pendeln in die Stadt** *(rein wirtschaftlich)*
 - **Beteiligte:** rund zwei Drittel der Erwerbstätigen → Arbeitsplätze in der Stadt, fast alle mit der Linie 2.
 - **Woran sie hängt:** an der Linie 2 bis an den Dorfplatz und an der Landstraße.
 - **Stabilität:** stabil.
