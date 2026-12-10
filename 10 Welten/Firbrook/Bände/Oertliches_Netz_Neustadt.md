@@ -68,7 +68,7 @@
 | Alisa Pelletier → Cathal Gauthier | Reporterin in seiner Redaktion, „Gefragt am Untertor“ |
 | Hamish Ouellet → Cathal Gauthier | schreibt ihm seit 1971 jede Woche einen Brief zur Titelseite; die Redaktion antwortet in einer Zeile |
 
-### 2.4 · In den Gassen *(Entwurf)*
+### 2.4 · In den Gassen
 
 | Verbindung | Grund |
 |---|---|
@@ -78,3 +78,16 @@
 | Gerd Nehr → Käthe MacDonald | bringt ihr im Herbst die ersten Äpfel |
 | Gerd Nehr → Cian Keane | sitzt abends im Zum Säumer |
 | Käthe MacDonald → Cian Keane | sitzt abends im Zum Säumer, mit einem Tee |
+
+### 2.5 · Am Speicherufer *(Entwurf)*
+
+| Verbindung | Grund |
+|---|---|
+| Nora Hesse → Cerys Owen | bedient an den Wochenenden in ihrem Café am Steg |
+| Kate Holden → Cerys Owen | macht die Tassen für ihr Café |
+| Gilbert Bouchard → Cerys Owen | trinkt jeden Morgen seinen Kaffee bei ihr und sagt ihr, wie hoch das Wasser steht |
+| Tim Buktu → Cerys Owen | schreibt in ihrem Café |
+| Cerys Owen → Doris Sherwood | bittet sie, die Enten nicht zu füttern; Sherwood füttert sie jeden Morgen trotzdem |
+| Till Sutcliffe → Gilbert Bouchard | fragt ihn nach dem Wasserstand, bevor er die Boote hinauslässt |
+| Antoine Avril → Blair Lindsay | stellt ihre Bilder in der Galerie aus; *stärker als* die Verbindung zu Griffiths |
+| Antoine Avril → Dylan Griffiths | stellt seine Fotografien aus |
