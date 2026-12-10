@@ -19,12 +19,13 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - zeichnet im Herbst die Bäume im Schutzwald selbst aus und berät die Lawinenkommission
+- Sucht den großen Baum für den Brunnen auf dem Hauptplatz aus. *(Entwurf)*
 - Revierförster des Landes
 - Waldbrand, Sturmholz, Wege und Löschteiche
 - zeichnet im Herbst die Bäume im Schutzwald über den Pässen selbst aus
 
 ## Verbunden mit
-- 
+- [[Hauptplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Forsthaus]]

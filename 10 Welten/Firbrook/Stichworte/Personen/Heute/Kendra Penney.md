@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - –
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Glenhaven Ring GmbH]] · [[Freiwillige Feuerwehr Glenhaven]] · [[Élise Evans]]
+- [[Glenhaven]] · [[Glenhaven Ring GmbH]] · [[Freiwillige Feuerwehr Glenhaven]]
 
 ## Fundstellen
 - [[Oeffentliches_Netz#3.1 · Glenhaven]]

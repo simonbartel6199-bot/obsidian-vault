@@ -457,7 +457,7 @@ Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie
 
 **Ubbo Martensen (48), Bootsbau Martensen** — baut im Sommer Kanus für den Kranichsee und im Winter Schlitten. Holt jedes Jahr ein altes Boot aus einem Netzschuppen der Altwiek und richtet es umsonst her, „solange noch einer da ist, der damit fahren will“.
 
-**Tjark Eriksson (36), Räucherei Eriksson** — steht donnerstags um vier am Ofen in seinem Netzschuppen an der Netzgasse und hat freitags um neun nichts mehr. Hat die Räucherei vom Onkel übernommen und das Rezept für die Buchen- und Erlenspäne nie aufgeschrieben. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
+**Tjark Eriksson (36), Räucherei Eriksson** — steht donnerstags um vier am Ofen in seinem Netzschuppen an der Netzgasse und hat freitags um neun nichts mehr. Hat die Räucherei vom Onkel übernommen und das Rezept für die Buchen- und Erlenspäne nie aufgeschrieben. Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem Markt am Bahnhof.
 
 **Jarno Nommensen (29), Lehrer für Geschichte am MacCorquodale-Gymnasium** — ist in der Altwiek aufgewachsen, zum Studium gegangen und mit Frau und Tochter ins Haus der Großeltern zurückgekommen. Führt jeden Herbst seine Klassen den Bootsweg hinaus zum Wiekenahorn und erzählt dort von der Bucht.
 
@@ -735,9 +735,9 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 *Forsthaus der beiden Reviere des Landes an der Ategnatastraße 22, am Waldrand hinter dem Wasserwerk (TB Behörden 6, TB LAF 9 und 10)*
 
-**Wiebke Hansen-Feddersen (35), Försterin im Revier Stadtwald** — sucht im Sommer die Christbäume für Hauptplatz, Kathedrale und Weihnachtsmärkte aus; ist seit einem Waldbrand in ihrem Revier bei der Feuerwehr.
+**Wiebke Hansen-Feddersen (35), Försterin im Revier Stadtwald** — sucht im Sommer die Christbäume für Kathedrale, Weihnachtsmärkte und Plätze aus; ist seit einem Waldbrand in ihrem Revier bei der Feuerwehr.
 
-**Aedd Lutz (51), Revierförster im Revier Bergwald** — zeichnet im Herbst die Bäume im Schutzwald selbst aus und berät die Lawinenkommission.
+**Aedd Lutz (51), Revierförster im Revier Bergwald** — zeichnet im Herbst die Bäume im Schutzwald selbst aus und berät die Lawinenkommission. Sucht den großen Baum für den Brunnen auf dem Hauptplatz aus. *(Entwurf)*
 
 ### Almen
 
@@ -913,7 +913,7 @@ Radcliffe, Haworth und Barker arbeiten am Friedhof, den Bentley verwaltet; Dento
 
 ---
 
-**Verteilung Klosterbrunn.** Je zehn Benannte in den fünf Teilgebieten, im Kurviertel mit der Eigentümerin des Kurhotels elf: 51, davon 10 Inhaber aus Kapitel 9, Kenji Wolff aus dem Personenband Feuerwehr und 40 neu. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
+**Verteilung Klosterbrunn.** Je zehn Benannte in drei Teilgebieten, in den Cottages mit dem Leiter der Luftrettungsstation elf, im Kurviertel mit der Eigentümerin des Kurhotels elf: 52, davon 10 Inhaber aus Kapitel 9, Kenji Wolff aus dem Personenband Feuerwehr und 41 neu. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
 
 ## Unterstadt
 
@@ -985,7 +985,7 @@ MacQuarrie schließt morgens auf, Ashby öffnet den Garten, Gerung führt, Sincl
 
 **Gwyneth Morrison (66), Strickerin** — strickt aus der Wolle von Morag Hamiltons Schafen Pullover, Mützen und Socken und verkauft sie im Dorfladen und im Advent auf dem Weihnachtsmarkt. Hat jedem Kind in ihrer Straße eine Mütze gestrickt, mit seinem Anfangsbuchstaben.
 
-**Leif Ketelsen (58), Schmiede am Ambigatosring** — beschlägt die Pferde der Gehöfte und des Pferdeomnibus, schmiedet Tore, Gitter und die Laternen für den Burgweg. Seine Familie kam mit den Nordmännern aus dem Vorland; die Leute sagen, seine Werkstatt stehe, wo Ambigatos schmiedete, und er widerspricht nicht. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
+**Leif Ketelsen (58), Schmiede am Ambigatosring** — beschlägt die Pferde der Gehöfte und des Pferdeomnibus, schmiedet Tore, Gitter und die Laternen für den Burgweg. Seine Familie kam mit den Nordmännern aus dem Vorland; die Leute sagen, seine Werkstatt stehe, wo Ambigatos schmiedete, und er widerspricht nicht. Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem Adventsmarkt auf der Festwiese.
 
 **Gerold Steiner (51), Getränkehandel Steiner** — fährt aus seiner Scheune am Ambigatosring Kisten mit Sprudel, Bier der Klosterbrauerei und Limonade zu den Gehöften, ins Wirtshaus und an Spieltagen in die Arena. Hat sich den Witz über seinen Namen so oft angehört, dass er ihn auf die Kisten gedruckt hat: „Steiners Sprudel“.
 
@@ -1127,7 +1127,7 @@ Eriksson macht das Eis, Kavanagh sagt die Tore an, Leclerc und Ferreira kochen m
 
 **Rhian Llewellyn (52), Dorfladen** — führt den Laden mit dem breiten Sortiment, Post, Zeitung und Lotto, und bestellt, was fehlt, bis zum nächsten Tag. Weiß, wer im Pflegeheim Geburtstag hat, und schickt eine Karte hinüber.
 
-**Falko Burkhardt (47), Bäckerei mit Café** — backt Roggenbrot und im Advent Stollen, den die halbe Stadt vorbestellt. Hält im Café den Tisch am Fenster für die Älteren aus dem Pflegeheim frei. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.
+**Falko Burkhardt (47), Bäckerei mit Café** — backt Roggenbrot und im Advent Stollen, den die halbe Stadt vorbestellt. Hält im Café den Tisch am Fenster für die Älteren aus dem Pflegeheim frei. Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem Adventsmarkt auf der Festwiese.
 
 **Cédric Gagné (45), Metzgerei** — verkauft Fleisch und Wurst von den Höfen am Rand und an Spieltagen die Bratwürste für die Stände vor dem Stadion. Kauft seine Lämmer bei Stuart Paterson und seine Zicklein bei Delyth Robertson. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
 
@@ -1209,7 +1209,7 @@ Gebhardt hütet die Pläne, Mackenzie die Laternen, Witt die Klappläden, Eckel 
 
 **Tanja Arndt (52), Fahrerin beim Bauhof** — fährt im Winter den Räumer und streut Splitt, nie Salz, und kennt jede Straße im Viertel im Dunkeln. Wohnt in einem gelben Holzhaus am Bjarnasonweg.
 
-**Karine Ouellet (47), Schäferin** — zieht mit der Herde von Gaël Dumont über die Weiden am Rand, im Sommer mit den Schafen auf der Lärchenalm, und hilft bei den Höfen beim Scheren. Spinnt im Winter die Wolle selbst.
+**Karine Ouellet (47), Schäferin** — zieht mit der Herde von Gaël Dumont über die Weiden am Rand, im Sommer mit den Schafen auf der Lärchenalm, und hilft bei den Höfen beim Scheren. Spinnt im Winter die Wolle selbst. Im Advent mit Gaël Dumont am Stand auf dem Adventsmarkt auf der Festwiese. *(Entwurf)*
 
 **Nils Feddersen (41), Fahrradwerkstatt am Bjarnasonweg** — repariert Räder und baut im Winter Spikes auf; die Werkstatt ist ein rotes Holzhaus mit offenem Tor. Seine Familie kam vom Hang über dem Vorland.
 
@@ -1217,7 +1217,7 @@ Gebhardt hütet die Pläne, Mackenzie die Laternen, Witt die Klappläden, Eckel 
 
 **Riccardo Conti (38), Mechaniker bei den Verkehrsbetrieben** — arbeitet im Betriebshof an der Isabeaustraße an den Straßenbahnen und hat sich hinter seinem blauen Holzhaus eine eigene kleine Werkstatt gebaut.
 
-**Delyth Robertson (36), Hofladen am Gebhardtring** — hält Ziegen auf den Weiden an Muirnes Trift und verkauft Ziegenkäse, Ziegenmilch, Eier und Obst von den Streuobstwiesen. Steht im Advent mit ihrem Käse auf dem Adventsmarkt. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.
+**Delyth Robertson (36), Hofladen am Gebhardtring** — hält Ziegen auf den Weiden an Muirnes Trift und verkauft Ziegenkäse, Ziegenmilch, Eier und Obst von den Streuobstwiesen. Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem Adventsmarkt auf der Festwiese.
 
 **Kerr Paterson (34), Bauer** — Sohn von Stuart Paterson; übernimmt nach und nach den Hof und will die Pferde behalten, auch wenn der Vater rechnet.
 
@@ -1225,7 +1225,7 @@ Gebhardt hütet die Pläne, Mackenzie die Laternen, Witt die Klappläden, Eckel 
 
 **Fiadh Douglas (11), Schülerin** — Tochter von Eryn Douglas; hilft nach der Schule bei Delyth Robertson mit den Ziegen und hat jeder einen Namen gegeben.
 
-**Màiri Charron (55), Bäuerin** — hält Angoraziegen an Muirnes Trift und spinnt auf ihrem Hof die Wolle des ganzen Tals für die Strickerinnen der Unterstadt. Strickt selbst nicht und sagt, das sei ihr zu langsam. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.
+**Màiri Charron (55), Bäuerin** — hält Angoraziegen an Muirnes Trift und spinnt auf ihrem Hof die Wolle des ganzen Tals für die Strickerinnen der Unterstadt. Strickt selbst nicht und sagt, das sei ihr zu langsam. Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem Adventsmarkt auf der Festwiese.
 
 **Gaël Dumont (60), Schafhalter** — hat die größte Schafherde der Stadt und lässt Karine Ouellet sie hüten, weil er seit einem Sturz nicht mehr weit gehen kann. Führt die Buchhaltung beider Höfe am Küchentisch. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.
 
@@ -1277,4 +1277,4 @@ Carlisle sagt an, Bianchi plant, Trainer holt die Jugend auf den Nebenplatz, und
 
 ---
 
-**Verteilung Kirchacker.** Je zehn Benannte in vier Teilgebieten, an den Holzhäusern und Höfen achtzehn, am Stadion mit dem Stadionsprecher elf: 59, davon 10 Inhaber aus Kapitel 9 und 49 neu. Alter von 9 bis 89, Median rund 43. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas.
+**Verteilung Kirchacker.** Je zehn Benannte am Eannaplatz und am Aubry-Ring, im Fachwerkviertel mit dem Bürgermeister a. D. elf, an den Holzhäusern und Höfen achtzehn, am Stadion mit dem Stadionsprecher elf: 60, davon 10 Inhaber aus Kapitel 9 und 50 neu. Alter von 9 bis 89, Median rund 43. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas.

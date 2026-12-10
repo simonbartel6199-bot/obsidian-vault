@@ -31,6 +31,7 @@ Hauptstraße, 8 m, von der Landstraße bis zur Passstraße
   - [[Buch_der_Menschen_Doerfer#Glenhaven]]
   - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
   - [[Buch_der_Menschen_Doerfer#Hintergassen]]
+  - [[Buch_der_Menschen_Doerfer#Höfe]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#DK-02 · Kirche mit Kirchhof · C]]
   - [[Gebaeudefuehrer#DK-03 · Rathaus · C]]

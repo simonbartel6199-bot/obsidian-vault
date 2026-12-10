@@ -22,8 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat zwanzig Jahre als Buchhalterin in der Stadtverwaltung gearbeitet, bevor sie den Hof der Tante übernahm
 - Unterstadt
 - Hochlandrinder in Mutterkuhhaltung
-- hält Hochlandrinder, die das ganze Jahr draußen stehen, und kennt jedes beim Namen, obwohl sie sie verkauft
-- Hat zwanzig Jahre als Buchhalterin in der Stadtverwaltung gearbeitet, bevor sie den Hof der Tante übernahm
+- (Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)
 
 ## Verbunden mit
 - [[Unterstadt]]

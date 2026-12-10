@@ -20,8 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Frau von Torin Lambert; hat ihre Praxis im Stall und fährt zu allen Höfen im Vorland und auf die Almen
 - Reitet bei den Ritterspielen nicht mit, flickt aber hinterher die Ritter
-- Frau von Torin Lambert; hat ihre Praxis im Stall und fährt zu allen Höfen im Vorland und auf die Almen
-- Reitet bei den Ritterspielen nicht mit, flickt aber hinterher die Ritter
+- (Buch der Menschen Dörfer, Neelville, Höfe)
 - Praxis im Stall des Hofs Lambert, Neelville; im Sommer jede Woche eine Runde über die Vorlandalmen
 
 ## Verbunden mit

@@ -22,8 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spielt im Winter Curling und ist im Club der Einzige, der morgens schon gemolken hat
 - Kirchacker, Hof in der Wiese
 - 15 Milchkühe (Jersey), Joghurt und Quark
-- hat den Hof seines Onkels übernommen und macht aus der Milch Joghurt und Quark in Gläsern mit Pfand, die er dienstags selbst in die Läden der Stadt fährt
-- Spielt im Winter Curling und ist im Club der Einzige, der morgens schon gemolken hat
+- (Buch der Menschen Firbrook, Kirchacker, Holzhäuser und Höfe)
 
 ## Verbunden mit
 - [[Kirchacker]]

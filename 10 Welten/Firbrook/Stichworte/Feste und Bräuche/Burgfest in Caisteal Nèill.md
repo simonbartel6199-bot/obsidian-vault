@@ -30,6 +30,7 @@ Burgfest mit Markt und Ritterspielen *(Termin offen)*
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#3 · Ohne Rahmen]]
+  - [[Terminregister#Aus Oeffentliches Netz · 2026-12-10]]
 - [[Ausnahmenregister]]
   - [[Ausnahmenregister#7 · Bewusst offen gelassen]]
 - [[Buch_der_Menschen_Doerfer]]

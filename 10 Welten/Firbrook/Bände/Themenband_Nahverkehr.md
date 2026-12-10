@@ -23,7 +23,7 @@
 | **Seilbahn** | Pendelbahn in **2** Abschnitten, Tal-, Mittel- und Bergstation, **4** Kabinen für je **ca. 60** Personen |
 | **Knoten** | Bahnhofsplatz: Bahn, Busbahnhof, Linien 1, 3 und E |
 | **Betriebsanlagen** | Straßenbahn-Betriebshof und Busdepot an der Isabeaustraße |
-| **Beschäftigte** | **ca. 327**, dazu im Winter **ca. 25** Saisonkräfte der Bergbahnen |
+| **Beschäftigte** | **ca. 329**, dazu im Winter **ca. 25** Saisonkräfte der Bergbahnen |
 | **Leitung** | Geschäftsführerin Seonaid Whitaker |
 
 **Was es gibt.** Die Stadt fährt ihren ganzen Nahverkehr selbst. Ein einziger stadteigener Betrieb betreibt alle fünf Zweige: die Straßenbahn, die das Rückgrat in der Stadt bildet, die Busse, die die Stadt mit dem Vorland, den Pässen und den Zielen am Berg verbinden, die Bahn hinaus aus dem Tal, den Güterverkehr ins Tal und die Seilbahn auf den Gipfel. Es gibt keinen fremden Betreiber, keine ausgeschriebenen Lose und keinen Flickenteppich aus Unternehmen; wer im Tal fährt, fährt mit den Verkehrsbetrieben.
@@ -44,7 +44,7 @@
 
 **Träger und Form.** Die **Firbrooker Verkehrsbetriebe (FVB)** sind ein städtisches Unternehmen. Die städtischen Unternehmen finanzieren sich gegenseitig: Was Fahrkarten nicht decken, trägt der Gewinn der Stadtwerke mit. Sie fahren Straßenbahn, Bus, Bahn und Seilbahn, als eigenen Zweig mit dem Krokodil (Ce 6/8) auch den Güterverkehr vom Güterbahnhof Gartenfeld (Themenband Infrastruktur, Kapitel 7), unterhalten die Fahrzeuge in eigenen Werkstätten und verkaufen die Fahrkarten. Sie arbeiten eng mit den Stadtwerken zusammen, von denen sie den Strom für Bahnen, Busse und Seilbahn beziehen. Für die Straßenbahn wandeln eigene Gleichrichterwerke der Verkehrsbetriebe den Strom aus dem Netz der Stadtwerke in Fahrstrom.
 
-**Größe.** **Ca. 327** Beschäftigte. Gerechnet ist mit **21** Straßenbahnen und **ca. 11** Bussen im regelmäßigen Einsatz, Straßenbahn von 5 bis 24 Uhr, Bus von 6 bis 21 Uhr, an allen Tagen, und **ca. 27** Stunden Fahrzeit je Fahrerin und Woche nach Urlaub, Krankheit und Pausen:
+**Größe.** **Ca. 329** Beschäftigte. Gerechnet ist mit **21** Straßenbahnen und **ca. 11** Bussen im regelmäßigen Einsatz, Straßenbahn von 5 bis 24 Uhr, Bus von 6 bis 21 Uhr, an allen Tagen, und **ca. 27** Stunden Fahrzeit je Fahrerin und Woche nach Urlaub, Krankheit und Pausen:
 
 | Bereich | Beschäftigte |
 |---|---|

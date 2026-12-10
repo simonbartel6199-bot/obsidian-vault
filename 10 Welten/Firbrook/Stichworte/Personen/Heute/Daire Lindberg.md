@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - will Förster werden und hat jedem Baum auf dem Hof eine Nummer gegeben
-- will Förster werden und hat jedem Baum auf dem Hof eine Nummer gegeben
+- (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 
 ## Verbunden mit
 - 

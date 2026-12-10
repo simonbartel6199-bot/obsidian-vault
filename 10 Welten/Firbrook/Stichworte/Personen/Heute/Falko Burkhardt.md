@@ -20,10 +20,10 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - backt Roggenbrot und im Advent Stollen, den die halbe Stadt vorbestellt
 - Hält im Café den Tisch am Fenster für die Älteren aus dem Pflegeheim frei
-- Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese
+- Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem Adventsmarkt auf der Festwiese
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Cédric Gagné]] · [[Jonte Kühn]] · [[Eannaplatz]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
+- [[Kirchacker]] · [[Cédric Gagné]] · [[Jonte Kühn]] · [[Eannaplatz]] · [[Weihnachtsmarkt der Stadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]

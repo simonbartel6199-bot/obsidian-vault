@@ -93,7 +93,7 @@
   "name": "Paul Lahner",
   "alter": 42,
   "rolle": "Hausbrauerei hinter der Lodge von Iain Doucet",
-  "text": "braut in der alten Scheune hinter dem Gasthaus ein dunkles Passbier und im Advent einen Bock mit Tannenspitzen, ausgeschenkt in allen drei Lodges und im Café. An Rennwochenenden ist das Fass am Samstagabend leer, und er sagt, so sei es geplant. Im Advent mit einem Stand auf dem Weihnachtsmarkt.",
+  "text": "braut in der alten Scheune hinter dem Gasthaus ein dunkles Passbier und im Advent einen Bock mit Tannenspitzen, ausgeschenkt in allen drei Lodges und im Café. An Rennwochenenden ist das Fass am Samstagabend leer, und er sagt, so sei es geplant. Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem Weihnachtsmarkt am Ring.",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Blandovikastraße",
   "kopf": [
@@ -484,7 +484,7 @@
   "name": "Konstantin Opel",
   "alter": 35,
   "rolle": "Käser",
-  "text": "Geschäftspartner von Franz Ohse; hat das Käsen in einer Bergkäserei gelernt und baut die Käserei in der alten Scheune nach seinen eigenen Plänen aus. Steht mit Franz auf dem Wochenmarkt und rechnet abends die Bücher, weil Franz lieber im Stall steht. Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring.",
+  "text": "Geschäftspartner von Franz Ohse; hat das Käsen in einer Bergkäserei gelernt und baut die Käserei in der alten Scheune nach seinen eigenen Plänen aus. Steht mit Franz auf dem Wochenmarkt und rechnet abends die Bücher, weil Franz lieber im Stall steht. Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring und mit Franz Ohse auf dem Weihnachtsmarkt der Stadt.",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Höfe",
   "kopf": [
@@ -1160,7 +1160,7 @@
   "name": "Emrys Pugh",
   "alter": 63,
   "rolle": "Schnitzer",
-  "text": "schnitzt in seiner Werkstatt an der Main Street Grubenlampen, Bergleute und Sterne aus Zirbe, die im Advent bis in die Stadt verkauft werden. Schnitzt jedes Jahr einen zwölften Bergmann für die Fensterbank des Museums und sagt, elf sei keine gute Zahl. Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square.",
+  "text": "schnitzt in seiner Werkstatt an der Main Street Grubenlampen, Bergleute und Sterne aus Zirbe, die im Advent bis in die Stadt verkauft werden. Schnitzt jedes Jahr einen zwölften Bergmann für die Fensterbank des Museums und sagt, elf sei keine gute Zahl. Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem kleinen Markt am Fenwick Square.",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Main Street",
   "kopf": [
@@ -3846,7 +3846,7 @@
   "name": "Tjark Eriksson",
   "alter": 36,
   "rolle": "Räucherei Eriksson",
-  "text": "steht donnerstags um vier am Ofen in seinem Netzschuppen an der Netzgasse und hat freitags um neun nichts mehr. Hat die Räucherei vom Onkel übernommen und das Rezept für die Buchen- und Erlenspäne nie aufgeschrieben. Im Advent mit einem Stand auf dem Weihnachtsmarkt.",
+  "text": "steht donnerstags um vier am Ofen in seinem Netzschuppen an der Netzgasse und hat freitags um neun nichts mehr. Hat die Räucherei vom Onkel übernommen und das Rezept für die Buchen- und Erlenspäne nie aufgeschrieben. Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem Markt am Bahnhof.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Altwiek",
   "kopf": [
@@ -5257,7 +5257,7 @@
   "name": "Wiebke Hansen-Feddersen",
   "alter": 35,
   "rolle": "Försterin im Revier Stadtwald",
-  "text": "sucht im Sommer die Christbäume für Hauptplatz, Kathedrale und Weihnachtsmärkte aus; ist seit einem Waldbrand in ihrem Revier bei der Feuerwehr.",
+  "text": "sucht im Sommer die Christbäume für Kathedrale, Weihnachtsmärkte und Plätze aus; ist seit einem Waldbrand in ihrem Revier bei der Feuerwehr.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Forsthaus",
   "kopf": [
@@ -5272,7 +5272,7 @@
   "name": "Aedd Lutz",
   "alter": 51,
   "rolle": "Revierförster im Revier Bergwald",
-  "text": "zeichnet im Herbst die Bäume im Schutzwald selbst aus und berät die Lawinenkommission.",
+  "text": "zeichnet im Herbst die Bäume im Schutzwald selbst aus und berät die Lawinenkommission. Sucht den großen Baum für den Brunnen auf dem Hauptplatz aus. *(Entwurf)*",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Forsthaus",
   "kopf": [
@@ -6443,7 +6443,7 @@
   "name": "Leif Ketelsen",
   "alter": 58,
   "rolle": "Schmiede am Ambigatosring",
-  "text": "beschlägt die Pferde der Gehöfte und des Pferdeomnibus, schmiedet Tore, Gitter und die Laternen für den Burgweg. Seine Familie kam mit den Nordmännern aus dem Vorland; die Leute sagen, seine Werkstatt stehe, wo Ambigatos schmiedete, und er widerspricht nicht. Im Advent mit einem Stand auf dem Weihnachtsmarkt.",
+  "text": "beschlägt die Pferde der Gehöfte und des Pferdeomnibus, schmiedet Tore, Gitter und die Laternen für den Burgweg. Seine Familie kam mit den Nordmännern aus dem Vorland; die Leute sagen, seine Werkstatt stehe, wo Ambigatos schmiedete, und er widerspricht nicht. Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem Adventsmarkt auf der Festwiese.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Steinhäuser im Wohngebiet",
   "kopf": [
@@ -7148,7 +7148,7 @@
   "name": "Falko Burkhardt",
   "alter": 47,
   "rolle": "Bäckerei mit Café",
-  "text": "backt Roggenbrot und im Advent Stollen, den die halbe Stadt vorbestellt. Hält im Café den Tisch am Fenster für die Älteren aus dem Pflegeheim frei. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.",
+  "text": "backt Roggenbrot und im Advent Stollen, den die halbe Stadt vorbestellt. Hält im Café den Tisch am Fenster für die Älteren aus dem Pflegeheim frei. Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem Adventsmarkt auf der Festwiese.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Eannaplatz und Feldkirche",
   "kopf": [
@@ -7584,7 +7584,7 @@
   "name": "Karine Ouellet",
   "alter": 47,
   "rolle": "Schäferin",
-  "text": "zieht mit der Herde von Gaël Dumont über die Weiden am Rand, im Sommer mit den Schafen auf der Lärchenalm, und hilft bei den Höfen beim Scheren. Spinnt im Winter die Wolle selbst.",
+  "text": "zieht mit der Herde von Gaël Dumont über die Weiden am Rand, im Sommer mit den Schafen auf der Lärchenalm, und hilft bei den Höfen beim Scheren. Spinnt im Winter die Wolle selbst. Im Advent mit Gaël Dumont am Stand auf dem Adventsmarkt auf der Festwiese. *(Entwurf)*",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Holzhäuser und Höfe",
   "kopf": [
@@ -7644,7 +7644,7 @@
   "name": "Delyth Robertson",
   "alter": 36,
   "rolle": "Hofladen am Gebhardtring",
-  "text": "hält Ziegen auf den Weiden an Muirnes Trift und verkauft Ziegenkäse, Ziegenmilch, Eier und Obst von den Streuobstwiesen. Steht im Advent mit ihrem Käse auf dem Adventsmarkt. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.",
+  "text": "hält Ziegen auf den Weiden an Muirnes Trift und verkauft Ziegenkäse, Ziegenmilch, Eier und Obst von den Streuobstwiesen. Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem Adventsmarkt auf der Festwiese.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Holzhäuser und Höfe",
   "kopf": [
@@ -7704,7 +7704,7 @@
   "name": "Màiri Charron",
   "alter": 55,
   "rolle": "Bäuerin",
-  "text": "hält Angoraziegen an Muirnes Trift und spinnt auf ihrem Hof die Wolle des ganzen Tals für die Strickerinnen der Unterstadt. Strickt selbst nicht und sagt, das sei ihr zu langsam. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.",
+  "text": "hält Angoraziegen an Muirnes Trift und spinnt auf ihrem Hof die Wolle des ganzen Tals für die Strickerinnen der Unterstadt. Strickt selbst nicht und sagt, das sei ihr zu langsam. Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem Adventsmarkt auf der Festwiese.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Holzhäuser und Höfe",
   "kopf": [
@@ -8464,20 +8464,6 @@
    "Stammtisch der Feuerwehrleute"
   ],
   "zeile": 479,
-  "art": "zelle"
- },
- {
-  "name": "Glenhaven Ring GmbH",
-  "alter": 140,
-  "rolle": "Sport und Rennstrecke",
-  "text": "rund 300 · 2 %",
-  "band": "Gesellschaftsstruktur",
-  "abschnitt": "3 · Wovon man lebt",
-  "kopf": [
-   "Gesellschaftsstruktur Firbrook *(Entwurf)*",
-   "3 · Wovon man lebt"
-  ],
-  "zeile": 194,
   "art": "zelle"
  },
  {
@@ -15498,6 +15484,20 @@
   "art": "zelle"
  },
  {
+  "name": "Émile Bergeron",
+  "alter": 25,
+  "rolle": "Hang",
+  "text": "",
+  "band": "Ortsband_Candlewick",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Candlewick",
+   "7 · Menschen"
+  ],
+  "zeile": 268,
+  "art": "zelle"
+ },
+ {
   "name": "Ruth MacEachern",
   "alter": 68,
   "rolle": "Bergwerk",
@@ -15508,7 +15508,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 268,
+  "zeile": 269,
   "art": "zelle"
  },
  {
@@ -15522,7 +15522,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 269,
+  "zeile": 270,
   "art": "zelle"
  },
  {
@@ -15536,7 +15536,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 270,
+  "zeile": 271,
   "art": "zelle"
  },
  {
@@ -15845,6 +15845,20 @@
   "art": "zelle"
  },
  {
+  "name": "Lucien Gagnon",
+  "alter": 42,
+  "rolle": "Blandovikastraße",
+  "text": "",
+  "band": "Ortsband_Glenhaven",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Glenhaven",
+   "7 · Menschen"
+  ],
+  "zeile": 270,
+  "art": "zelle"
+ },
+ {
   "name": "Rurik Olsen",
   "alter": 17,
   "rolle": "Hintergassen",
@@ -15855,7 +15869,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 270,
+  "zeile": 271,
   "art": "zelle"
  },
  {
@@ -15869,7 +15883,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 271,
+  "zeile": 272,
   "art": "zelle"
  },
  {
@@ -15883,7 +15897,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 272,
+  "zeile": 273,
   "art": "zelle"
  },
  {
@@ -15897,7 +15911,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 273,
+  "zeile": 274,
   "art": "zelle"
  },
  {
@@ -15911,7 +15925,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 274,
+  "zeile": 275,
   "art": "zelle"
  },
  {
@@ -15925,7 +15939,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 275,
+  "zeile": 276,
   "art": "zelle"
  },
  {
@@ -15939,7 +15953,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 276,
+  "zeile": 277,
   "art": "zelle"
  },
  {
@@ -15953,7 +15967,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 277,
+  "zeile": 278,
   "art": "zelle"
  },
  {
@@ -15967,7 +15981,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 278,
+  "zeile": 279,
   "art": "zelle"
  },
  {
@@ -15981,7 +15995,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 279,
+  "zeile": 280,
   "art": "zelle"
  },
  {
@@ -15995,7 +16009,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 280,
+  "zeile": 281,
   "art": "zelle"
  },
  {
@@ -16009,7 +16023,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 281,
+  "zeile": 282,
   "art": "zelle"
  },
  {
@@ -16023,7 +16037,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 282,
+  "zeile": 283,
   "art": "zelle"
  },
  {
@@ -16037,7 +16051,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 283,
+  "zeile": 284,
   "art": "zelle"
  },
  {
@@ -16051,7 +16065,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 284,
+  "zeile": 285,
   "art": "zelle"
  },
  {
@@ -16065,7 +16079,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 285,
+  "zeile": 286,
   "art": "zelle"
  },
  {
@@ -16079,7 +16093,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 286,
+  "zeile": 287,
   "art": "zelle"
  },
  {
@@ -16093,7 +16107,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 287,
+  "zeile": 288,
   "art": "zelle"
  },
  {
@@ -16107,7 +16121,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 288,
+  "zeile": 289,
   "art": "zelle"
  },
  {
@@ -16121,7 +16135,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 289,
+  "zeile": 290,
   "art": "zelle"
  },
  {
@@ -16135,7 +16149,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 290,
+  "zeile": 291,
   "art": "zelle"
  },
  {
@@ -16149,7 +16163,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 291,
+  "zeile": 292,
   "art": "zelle"
  },
  {
@@ -16163,7 +16177,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 292,
+  "zeile": 293,
   "art": "zelle"
  },
  {
@@ -16177,7 +16191,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 293,
+  "zeile": 294,
   "art": "zelle"
  },
  {
@@ -16596,6 +16610,20 @@
   "art": "zelle"
  },
  {
+  "name": "Benoît Lévesque",
+  "alter": 54,
+  "rolle": "Gassen",
+  "text": "",
+  "band": "Ortsband_Neelville",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Neelville",
+   "7 · Menschen"
+  ],
+  "zeile": 286,
+  "art": "zelle"
+ },
+ {
   "name": "Marit Ek",
   "alter": 48,
   "rolle": "Höfe",
@@ -16606,7 +16634,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 286,
+  "zeile": 287,
   "art": "zelle"
  },
  {
@@ -16620,7 +16648,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 287,
+  "zeile": 288,
   "art": "zelle"
  },
  {
@@ -16634,7 +16662,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 288,
+  "zeile": 289,
   "art": "zelle"
  },
  {
@@ -16648,7 +16676,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 289,
+  "zeile": 290,
   "art": "zelle"
  },
  {
@@ -16662,7 +16690,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 290,
+  "zeile": 291,
   "art": "zelle"
  },
  {
@@ -16676,7 +16704,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 291,
+  "zeile": 292,
   "art": "zelle"
  },
  {
@@ -16690,7 +16718,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 292,
+  "zeile": 293,
   "art": "zelle"
  },
  {
@@ -16704,7 +16732,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 293,
+  "zeile": 294,
   "art": "zelle"
  },
  {
@@ -16718,7 +16746,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 294,
+  "zeile": 295,
   "art": "zelle"
  },
  {
@@ -16732,7 +16760,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 295,
+  "zeile": 296,
   "art": "zelle"
  },
  {
@@ -16746,7 +16774,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 296,
+  "zeile": 297,
   "art": "zelle"
  },
  {
@@ -16760,7 +16788,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 297,
+  "zeile": 298,
   "art": "zelle"
  },
  {
@@ -16774,7 +16802,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 298,
+  "zeile": 299,
   "art": "zelle"
  },
  {
@@ -16788,7 +16816,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 299,
+  "zeile": 300,
   "art": "zelle"
  },
  {
@@ -16802,7 +16830,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 300,
+  "zeile": 301,
   "art": "zelle"
  },
  {
@@ -16816,7 +16844,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 301,
+  "zeile": 302,
   "art": "zelle"
  },
  {
@@ -16830,7 +16858,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 302,
+  "zeile": 303,
   "art": "zelle"
  },
  {
@@ -23131,7 +23159,7 @@
   "name": "Tadhg Fournel",
   "alter": 52,
   "rolle": "Bauer",
-  "text": "melkt 30 Kühe, die größte Herde der Stadt, und liefert alles an die Molkerei der Höfe. Spielt in der Pipe Band die Trommel und übt im Stall, weil die Kühe sich nicht beschweren.",
+  "text": "(Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23146,7 +23174,7 @@
   "name": "Isolde Larivière",
   "alter": 29,
   "rolle": "Pferdewirtin",
-  "text": "hat Pensionspferde aus der ganzen Stadt im Stall und gibt am Abend Reitstunden für Erwachsene, die es als Kind nie durften. Will eine überdachte Reithalle und spart dafür seit fünf Jahren.",
+  "text": "(Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23161,7 +23189,7 @@
   "name": "Morven Ducharme",
   "alter": 58,
   "rolle": "Bäuerin",
-  "text": "hält Hochlandrinder, die das ganze Jahr draußen stehen, und kennt jedes beim Namen, obwohl sie sie verkauft. Hat zwanzig Jahre als Buchhalterin in der Stadtverwaltung gearbeitet, bevor sie den Hof der Tante übernahm.",
+  "text": "(Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23191,7 +23219,7 @@
   "name": "Noémie Gillis",
   "alter": 41,
   "rolle": "Schäferin und Käserin",
-  "text": "melkt Schafe und macht daraus einen weichen Käse, der seit zwei Jahren beim Käsepreis antritt und dort schon zweimal Dritter wurde.",
+  "text": "(Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23206,7 +23234,7 @@
   "name": "Lorcan Brassard",
   "alter": 31,
   "rolle": "Gemüsebauer",
-  "text": "hat den Hof der Großeltern von Kühen auf Gemüse umgestellt und zieht im Frühbeet Salat, wenn draußen noch Schnee liegt. Spricht mit den Wirten über die Karte, bevor er sät.",
+  "text": "(Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23221,7 +23249,7 @@
   "name": "Elspeth Rochon",
   "alter": 67,
   "rolle": "Bäuerin",
-  "text": "zieht Kälber für fünf andere Höfe auf und ist im Juni die Erste, die mit ihrer Herde am Fuß der Ostalmen steht. Schreibt seit vierzig Jahren für jedes Tier ein Heft und hat noch keines weggeworfen. Kassiererin der Almgenossenschaft Sommerweiden.",
+  "text": "(Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23236,7 +23264,7 @@
   "name": "Benoît MacRae",
   "alter": 45,
   "rolle": "Bauer",
-  "text": "hält seine Schweine auf der Weide und im Wäldchen und liefert an Finlay Grant und Cédric Gagné. War Koch in einem Hotel im Warmen Land und räuchert heute selbst.",
+  "text": "(Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23251,7 +23279,7 @@
   "name": "Maëlle Lavallée",
   "alter": 26,
   "rolle": "Eselführerin",
-  "text": "geht mit Gästen und Eseln auf den Burghügel und im Sommer bis zu den Almen; die Esel tragen das Gepäck, die Kinder führen. Hat Agrarwirtschaft studiert und schreibt nebenbei an einem Buch über die Säumerwege.",
+  "text": "(Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23266,7 +23294,7 @@
   "name": "Màiri Charron",
   "alter": 55,
   "rolle": "Bäuerin",
-  "text": "hält Angoraziegen an Muirnes Trift und spinnt auf ihrem Hof die Wolle des ganzen Tals für die Strickerinnen der Unterstadt. Strickt selbst nicht und sagt, das sei ihr zu langsam.",
+  "text": "(Buch der Menschen Firbrook, Kirchacker, Holzhäuser und Höfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23281,7 +23309,7 @@
   "name": "Gaël Dumont",
   "alter": 60,
   "rolle": "Schafhalter",
-  "text": "hat die größte Schafherde der Stadt und lässt Karine Ouellet sie hüten, weil er seit einem Sturz nicht mehr weit gehen kann. Führt die Buchhaltung beider Höfe am Küchentisch.",
+  "text": "(Buch der Menschen Firbrook, Kirchacker, Holzhäuser und Höfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23296,7 +23324,7 @@
   "name": "Oonagh Bérubé",
   "alter": 38,
   "rolle": "Holzrückerin",
-  "text": "rückt mit zwei Kaltblütern im Stadtwald für das Revier Stadtwald, wo Maschinen den Boden zerstören würden. Hat die Pferde aus dem Warmen Land geholt und auf Gälisch umgewöhnt.",
+  "text": "(Buch der Menschen Firbrook, Kirchacker, Holzhäuser und Höfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23311,7 +23339,7 @@
   "name": "Padraig Lemay",
   "alter": 70,
   "rolle": "Bauer",
-  "text": "mäht die Wiesen in Kirchacker, kennt jeden Hang im Viertel und weiß, wann das Heu trocken genug ist, ohne es anzufassen. Bringt seiner Enkelin das Mähen mit der Sense bei.",
+  "text": "(Buch der Menschen Firbrook, Kirchacker, Holzhäuser und Höfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23326,7 +23354,7 @@
   "name": "Teàrlach Gauvin",
   "alter": 33,
   "rolle": "Bauer",
-  "text": "hat den Hof seines Onkels übernommen und macht aus der Milch Joghurt und Quark in Gläsern mit Pfand, die er dienstags selbst in die Läden der Stadt fährt. Spielt im Winter Curling und ist im Club der Einzige, der morgens schon gemolken hat.",
+  "text": "(Buch der Menschen Firbrook, Kirchacker, Holzhäuser und Höfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23341,7 +23369,7 @@
   "name": "Gráinne Turcotte",
   "alter": 58,
   "rolle": "Ziegenhalterin",
-  "text": "siedet aus der Milch ihrer Ziegen Seife und verkauft sie im Hofladen von Delyth Robertson. War früher Chemielaborantin im Heizkraftwerk und rechnet jedes Rezept auf das Gramm genau.",
+  "text": "(Buch der Menschen Firbrook, Kirchacker, Holzhäuser und Höfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23356,7 +23384,7 @@
   "name": "Iolo Asselin",
   "alter": 57,
   "rolle": "Schäfer und Hundeführer",
-  "text": "bildet Hütehunde aus, für die Höfe der Stadt und für die Hirten auf den Almen, und hält dazu eine kleine Herde zum Üben. Gewinnt mit seinen Hunden jeden Sommer das Hüten auf dem Almfest und tut, als sei es ihm egal.",
+  "text": "(Buch der Menschen Firbrook, Kirchacker, Holzhäuser und Höfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23385,7 +23413,7 @@
   "name": "Fenella Munro",
   "alter": 36,
   "rolle": "Munro-Hof, Getreidehof mit Steinmühle",
-  "text": "Nordnordosten, Feldweg 0,5 km · Waldstaudenroggen, Fahnenhafer, Dinkel und Braugerste; Mehl, Haferflocken, Bauernbrot; Mühle mit zwei Mahlgängen aus Stein · rund 380 ha Acker",
+  "text": "Nordnordosten, Feldweg 0,5 km · Waldstaudenroggen, Fahnenhafer, Dinkel und Braugerste; Mehl, Haferflocken, Bauernbrot; Mühle mit zwei Mahlgängen aus Stein · rund 405 ha Acker in der Fruchtfolge: rund 380 ha Getreide, rund 10 ha Feldgemüse, rund 15 ha Kleegras *(Entwurf)*",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "3 · Die Einzelhöfe",
   "kopf": [
@@ -23399,7 +23427,7 @@
   "name": "Lachie Munro",
   "alter": 7,
   "rolle": "Munro-Hof, Getreidehof mit Steinmühle",
-  "text": "Nordnordosten, Feldweg 0,5 km · Waldstaudenroggen, Fahnenhafer, Dinkel und Braugerste; Mehl, Haferflocken, Bauernbrot; Mühle mit zwei Mahlgängen aus Stein · rund 380 ha Acker",
+  "text": "Nordnordosten, Feldweg 0,5 km · Waldstaudenroggen, Fahnenhafer, Dinkel und Braugerste; Mehl, Haferflocken, Bauernbrot; Mühle mit zwei Mahlgängen aus Stein · rund 405 ha Acker in der Fruchtfolge: rund 380 ha Getreide, rund 10 ha Feldgemüse, rund 15 ha Kleegras *(Entwurf)*",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "3 · Die Einzelhöfe",
   "kopf": [
@@ -23413,7 +23441,7 @@
   "name": "Gabin Boudreau",
   "alter": 29,
   "rolle": "Boudreau-Hof, Kartoffelhof",
-  "text": "Norden, Feldweg 2,8 km zur Ategnatastraße · alte Kartoffelsorten auf rund 90 ha, Futterhafer für die Pferde der Stadt auf rund 30 ha; Pflanzkartoffeln für die Höfe und Gärten des Tals · rund 120 ha Acker",
+  "text": "Norden, Feldweg 2,8 km zur Ategnatastraße · alte Kartoffelsorten auf rund 90 ha, Futterhafer für die Pferde der Stadt auf rund 30 ha; Pflanzkartoffeln für die Höfe und Gärten des Tals · rund 145 ha Acker in der Fruchtfolge: rund 120 ha Kartoffeln und Futterhafer, rund 10 ha Feldgemüse, rund 15 ha Kleegras *(Entwurf)*",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "3 · Die Einzelhöfe",
   "kopf": [
@@ -23427,7 +23455,7 @@
   "name": "Berthe Fréchette",
   "alter": 87,
   "rolle": "Boudreau-Hof, Kartoffelhof",
-  "text": "Norden, Feldweg 2,8 km zur Ategnatastraße · alte Kartoffelsorten auf rund 90 ha, Futterhafer für die Pferde der Stadt auf rund 30 ha; Pflanzkartoffeln für die Höfe und Gärten des Tals · rund 120 ha Acker",
+  "text": "Norden, Feldweg 2,8 km zur Ategnatastraße · alte Kartoffelsorten auf rund 90 ha, Futterhafer für die Pferde der Stadt auf rund 30 ha; Pflanzkartoffeln für die Höfe und Gärten des Tals · rund 145 ha Acker in der Fruchtfolge: rund 120 ha Kartoffeln und Futterhafer, rund 10 ha Feldgemüse, rund 15 ha Kleegras *(Entwurf)*",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "3 · Die Einzelhöfe",
   "kopf": [
@@ -23456,7 +23484,7 @@
   "name": "Margaux Munro",
   "alter": 62,
   "rolle": "Bäuerin",
-  "text": "hat vor vierzig Jahren aus dem Warmen Land in die Mühle eingeheiratet und führt heute die Bücher und den Hofladen. Singt im Kirchenchor und hört dabei die Mühle nicht mehr, sagt sie.",
+  "text": "(Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23471,7 +23499,7 @@
   "name": "Fenella Munro",
   "alter": 36,
   "rolle": "Müllerin",
-  "text": "hat das Müllerhandwerk gelernt und mahlt seit fünf Jahren selbst. Will die alte Wassermühle der Familie am Bach, knapp zwei Kilometer vom Hof, wieder in Gang bringen.",
+  "text": "(Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23486,7 +23514,7 @@
   "name": "Lachie Munro",
   "alter": 7,
   "rolle": "Schüler",
-  "text": "Sohn von Fenella; sammelt die Steine, die beim Pflügen hochkommen, und legt sie in einer Reihe an den Feldweg.",
+  "text": "(Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23501,7 +23529,7 @@
   "name": "Yves Boudreau",
   "alter": 63,
   "rolle": "Bauer",
-  "text": "fährt den Kartoffelroder und kennt jede der alten Sorten am Geschmack, auch roh. Repariert seine Maschinen selbst und hat noch nie eine weggegeben.",
+  "text": "(Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23516,7 +23544,7 @@
   "name": "Gabin Boudreau",
   "alter": 29,
   "rolle": "Landwirt",
-  "text": "Sohn; hat Agrarwirtschaft studiert und bringt die Pflanzkartoffeln jedes Frühjahr selbst in die Kleingärten. Spielt im Winter Eishockey in der zweiten Mannschaft.",
+  "text": "(Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23531,7 +23559,7 @@
   "name": "Berthe Fréchette",
   "alter": 87,
   "rolle": "Großmutter",
-  "text": "Mutter von Johanne Boudreau; schält jeden Abend die Kartoffeln für das Essen und sortiert dabei nach Sorte. Hat das Saatgut der ältesten Sorte im Krieg durch einen Winter gerettet und spricht nicht viel darüber.",
+  "text": "(Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23546,7 +23574,7 @@
   "name": "Clodagh Lindberg",
   "alter": 47,
   "rolle": "Imkerin",
-  "text": "Frau von Antke Lindberg; hält die Bienen und zieht die Kerzen. Sitzt im Imkerverein im Vorstand und streitet dort am liebsten über Königinnen.",
+  "text": "(Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23561,7 +23589,7 @@
   "name": "Ailbhe Lindberg",
   "alter": 16,
   "rolle": "Schülerin",
-  "text": "hilft an den Adventswochenenden beim Selberschlagen und bindet die Bäume ins Netz, schneller als jeder Erwachsene.",
+  "text": "(Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23576,7 +23604,7 @@
   "name": "Daire Lindberg",
   "alter": 12,
   "rolle": "Schüler",
-  "text": "will Förster werden und hat jedem Baum auf dem Hof eine Nummer gegeben.",
+  "text": "(Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23717,7 +23745,7 @@
   "name": "Konstantin Opel",
   "alter": 35,
   "rolle": "Käser",
-  "text": "Geschäftspartner von Franz Ohse; hat das Käsen in einer Bergkäserei gelernt und baut die Käserei in der alten Scheune nach seinen eigenen Plänen aus. Steht mit Franz auf dem Wochenmarkt und rechnet abends die Bücher, weil Franz lieber im Stall steht.",
+  "text": "(Buch der Menschen Dörfer, Glenhaven, Höfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23732,7 +23760,7 @@
   "name": "Fearghal Cyr",
   "alter": 47,
   "rolle": "Hufschmied",
-  "text": "Partner von Roxanne Leduc; beschlägt die Pferde der Ranches und der Reitschule. Kam als Wandergeselle ins Tal und ist geblieben, weil ihm niemand die Esse ausreden konnte.",
+  "text": "(Buch der Menschen Dörfer, Glenhaven, Höfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23747,7 +23775,7 @@
   "name": "Ysaline Cyr",
   "alter": 15,
   "rolle": "Schülerin",
-  "text": "Tochter von Roxanne Leduc und Fearghal Cyr; will Tierärztin werden, fährt jeden Morgen mit der Linie 2 in die Stadt und lernt im Zug die lateinischen Namen der Knochen.",
+  "text": "(Buch der Menschen Dörfer, Glenhaven, Höfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23762,7 +23790,7 @@
   "name": "Odette Leduc",
   "alter": 80,
   "rolle": "Großmutter",
-  "text": "Mutter von Roxanne Leduc; hat die Zucht der Kaltblüter angefangen und gibt bis heute jedem Fohlen den Namen.",
+  "text": "(Buch der Menschen Dörfer, Glenhaven, Höfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23791,7 +23819,7 @@
   "name": "Armand Roche",
   "alter": 74,
   "rolle": "Altbauer",
-  "text": "Vater von Estelle Roche; hat die Schwarznasen vor vierzig Jahren als Erster im Tal geholt und wurde dafür im Dorf ausgelacht. Zählt die Herde im Herbst noch selbst, auch wenn er dafür zweimal ansetzen muss.",
+  "text": "(Buch der Menschen Dörfer, Neelville, Höfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23821,7 +23849,7 @@
   "name": "Aideen Lambert",
   "alter": 36,
   "rolle": "Tierärztin",
-  "text": "Frau von Torin Lambert; hat ihre Praxis im Stall und fährt zu allen Höfen im Vorland und auf die Almen. Reitet bei den Ritterspielen nicht mit, flickt aber hinterher die Ritter.",
+  "text": "(Buch der Menschen Dörfer, Neelville, Höfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23836,7 +23864,7 @@
   "name": "Elouan Lambert",
   "alter": 6,
   "rolle": "Kitakind",
-  "text": "Sohn von Aideen und Torin Lambert; hat ein eigenes Pony und darf beim Almauftrieb vorne neben dem Leitpferd laufen.",
+  "text": "(Buch der Menschen Dörfer, Neelville, Höfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23851,7 +23879,7 @@
   "name": "Nolwenn Brun",
   "alter": 29,
   "rolle": "Obstbäuerin",
-  "text": "Frau von Ivar Brun; pflegt die Streuobstwiese und brennt aus den alten Sorten einen Obstbrand, den Mireille Vidal ausschenkt. Hält den Hof im Sommer allein, wenn Ivar auf der Alm ist.",
+  "text": "(Buch der Menschen Dörfer, Neelville, Höfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -23866,7 +23894,7 @@
   "name": "Ragnhild Brun",
   "alter": 82,
   "rolle": "Großmutter",
-  "text": "Großmutter von Ivar Brun; macht aus der Ziegenmilch Frischkäse für die Familie und erzählt den Kita-Kindern, wenn sie auf den Hof kommen, die Geschichte vom Raben.",
+  "text": "(Buch der Menschen Dörfer, Neelville, Höfe)",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -30113,6 +30141,20 @@
   "art": "zelle"
  },
  {
+  "name": "Jamie Walters",
+  "alter": 58,
+  "rolle": "Cottages",
+  "text": "",
+  "band": "Viertelband_Nordwest",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn (Nordwest)",
+   "13 · Menschen"
+  ],
+  "zeile": 566,
+  "art": "zelle"
+ },
+ {
   "name": "Glenn Heathcote",
   "alter": 52,
   "rolle": "Cottages",
@@ -30123,7 +30165,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 566,
+  "zeile": 567,
   "art": "zelle"
  },
  {
@@ -30137,7 +30179,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 567,
+  "zeile": 568,
   "art": "zelle"
  },
  {
@@ -30151,7 +30193,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 568,
+  "zeile": 569,
   "art": "zelle"
  },
  {
@@ -30165,7 +30207,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 569,
+  "zeile": 570,
   "art": "zelle"
  },
  {
@@ -30179,7 +30221,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 570,
+  "zeile": 571,
   "art": "zelle"
  },
  {
@@ -30193,7 +30235,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 571,
+  "zeile": 572,
   "art": "zelle"
  },
  {
@@ -30207,7 +30249,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 572,
+  "zeile": 573,
   "art": "zelle"
  },
  {
@@ -30221,7 +30263,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 573,
+  "zeile": 574,
   "art": "zelle"
  },
  {
@@ -30235,7 +30277,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 574,
+  "zeile": 575,
   "art": "zelle"
  },
  {
@@ -30249,7 +30291,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 575,
+  "zeile": 576,
   "art": "zelle"
  },
  {
@@ -30263,7 +30305,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 576,
+  "zeile": 577,
   "art": "zelle"
  },
  {
@@ -30277,7 +30319,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 577,
+  "zeile": 578,
   "art": "zelle"
  },
  {
@@ -30291,7 +30333,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 578,
+  "zeile": 579,
   "art": "zelle"
  },
  {
@@ -30305,7 +30347,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 579,
+  "zeile": 580,
   "art": "zelle"
  },
  {
@@ -30319,7 +30361,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 580,
+  "zeile": 581,
   "art": "zelle"
  },
  {
@@ -30333,7 +30375,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 581,
+  "zeile": 582,
   "art": "zelle"
  },
  {
@@ -30347,7 +30389,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 582,
+  "zeile": 583,
   "art": "zelle"
  },
  {
@@ -30361,7 +30403,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 583,
+  "zeile": 584,
   "art": "zelle"
  },
  {
@@ -30375,7 +30417,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 584,
+  "zeile": 585,
   "art": "zelle"
  },
  {
@@ -30389,7 +30431,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 585,
+  "zeile": 586,
   "art": "zelle"
  },
  {
@@ -30403,7 +30445,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 586,
+  "zeile": 587,
   "art": "zelle"
  },
  {
@@ -30417,7 +30459,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 587,
+  "zeile": 588,
   "art": "zelle"
  },
  {
@@ -30431,7 +30473,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 589,
+  "zeile": 590,
   "art": "zelle"
  },
  {
@@ -30445,7 +30487,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 590,
+  "zeile": 591,
   "art": "zelle"
  },
  {
@@ -30459,7 +30501,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 591,
+  "zeile": 592,
   "art": "zelle"
  },
  {
@@ -30473,7 +30515,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 592,
+  "zeile": 593,
   "art": "zelle"
  },
  {
@@ -30487,7 +30529,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 593,
+  "zeile": 594,
   "art": "zelle"
  },
  {
@@ -30501,7 +30543,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 594,
+  "zeile": 595,
   "art": "zelle"
  },
  {
@@ -30515,7 +30557,7 @@
    "Viertelband Klosterbrunn (Nordwest)",
    "13 · Menschen"
   ],
-  "zeile": 595,
+  "zeile": 596,
   "art": "zelle"
  },
  {
@@ -30813,6 +30855,20 @@
   "art": "zelle"
  },
  {
+  "name": "Albert Peverel",
+  "alter": 76,
+  "rolle": "Fachwerkviertel",
+  "text": "",
+  "band": "Viertelband_Ost",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Kirchacker (Ost)",
+   "13 · Menschen"
+  ],
+  "zeile": 559,
+  "art": "zelle"
+ },
+ {
   "name": "Ruprecht Gebhardt",
   "alter": 68,
   "rolle": "Fachwerkviertel",
@@ -30823,7 +30879,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 559,
+  "zeile": 560,
   "art": "zelle"
  },
  {
@@ -30837,7 +30893,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 560,
+  "zeile": 561,
   "art": "zelle"
  },
  {
@@ -30851,7 +30907,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 561,
+  "zeile": 562,
   "art": "zelle"
  },
  {
@@ -30865,7 +30921,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 562,
+  "zeile": 563,
   "art": "zelle"
  },
  {
@@ -30879,7 +30935,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 563,
+  "zeile": 564,
   "art": "zelle"
  },
  {
@@ -30893,7 +30949,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 564,
+  "zeile": 565,
   "art": "zelle"
  },
  {
@@ -30907,7 +30963,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 565,
+  "zeile": 566,
   "art": "zelle"
  },
  {
@@ -30921,7 +30977,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 566,
+  "zeile": 567,
   "art": "zelle"
  },
  {
@@ -30935,7 +30991,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 567,
+  "zeile": 568,
   "art": "zelle"
  },
  {
@@ -30949,7 +31005,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 568,
+  "zeile": 569,
   "art": "zelle"
  },
  {
@@ -30963,7 +31019,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 569,
+  "zeile": 570,
   "art": "zelle"
  },
  {
@@ -30977,7 +31033,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 570,
+  "zeile": 571,
   "art": "zelle"
  },
  {
@@ -30991,7 +31047,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 571,
+  "zeile": 572,
   "art": "zelle"
  },
  {
@@ -31005,7 +31061,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 572,
+  "zeile": 573,
   "art": "zelle"
  },
  {
@@ -31019,7 +31075,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 573,
+  "zeile": 574,
   "art": "zelle"
  },
  {
@@ -31033,7 +31089,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 574,
+  "zeile": 575,
   "art": "zelle"
  },
  {
@@ -31047,7 +31103,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 575,
+  "zeile": 576,
   "art": "zelle"
  },
  {
@@ -31061,7 +31117,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 576,
+  "zeile": 577,
   "art": "zelle"
  },
  {
@@ -31075,7 +31131,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 577,
+  "zeile": 578,
   "art": "zelle"
  },
  {
@@ -31089,7 +31145,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 578,
+  "zeile": 579,
   "art": "zelle"
  },
  {
@@ -31103,7 +31159,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 579,
+  "zeile": 580,
   "art": "zelle"
  },
  {
@@ -31117,7 +31173,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 580,
+  "zeile": 581,
   "art": "zelle"
  },
  {
@@ -31131,7 +31187,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 581,
+  "zeile": 582,
   "art": "zelle"
  },
  {
@@ -31145,7 +31201,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 582,
+  "zeile": 583,
   "art": "zelle"
  },
  {
@@ -31159,7 +31215,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 583,
+  "zeile": 584,
   "art": "zelle"
  },
  {
@@ -31173,7 +31229,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 584,
+  "zeile": 585,
   "art": "zelle"
  },
  {
@@ -31187,7 +31243,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 585,
+  "zeile": 586,
   "art": "zelle"
  },
  {
@@ -31201,7 +31257,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 586,
+  "zeile": 587,
   "art": "zelle"
  },
  {
@@ -31215,7 +31271,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 587,
+  "zeile": 588,
   "art": "zelle"
  },
  {
@@ -31229,7 +31285,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 588,
+  "zeile": 589,
   "art": "zelle"
  },
  {
@@ -31243,7 +31299,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 589,
+  "zeile": 590,
   "art": "zelle"
  },
  {
@@ -31257,7 +31313,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 590,
+  "zeile": 591,
   "art": "zelle"
  },
  {
@@ -31271,7 +31327,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 591,
+  "zeile": 592,
   "art": "zelle"
  },
  {
@@ -31285,7 +31341,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 592,
+  "zeile": 593,
   "art": "zelle"
  },
  {
@@ -31299,7 +31355,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 593,
+  "zeile": 594,
   "art": "zelle"
  },
  {
@@ -31313,7 +31369,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 594,
+  "zeile": 595,
   "art": "zelle"
  },
  {
@@ -31327,7 +31383,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 595,
+  "zeile": 596,
   "art": "zelle"
  },
  {
@@ -31341,7 +31397,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 596,
+  "zeile": 597,
   "art": "zelle"
  },
  {

@@ -876,7 +876,7 @@ In der Staffel fahren zwei Gästeaufzüge und der Feuerwehraufzug weiter. Terras
 |---|---|
 | Führung durch Boxen, Rennleitung und Zielturm | Dienstag bis Sonntag **11** und **15 Uhr** |
 | Eisbahn zum Eislaufen für alle | Dezember bis Februar täglich **10–21 Uhr** |
-| Weihnachtsmarkt im Fahrerlager | im Advent täglich **11–21 Uhr** |
+| Weihnachtsmarkt im Fahrerlager | im Advent täglich **12–21 Uhr**, freitags und samstags bis 22 Uhr |
 
  Fahrerlager und Boxen sind bei Rennen nur mit Karte zugänglich, der Besucherplatz für alle.
 

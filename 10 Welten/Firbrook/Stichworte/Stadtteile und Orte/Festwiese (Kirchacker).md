@@ -43,6 +43,7 @@ Am Ostrand Stadion und Festwiese mit dem Monument der Totenmatten.
   - [[Buch_der_Menschen_Doerfer#Gassen]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Schulzentrum]]
+  - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
   - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]
   - [[Buch_der_Menschen_Firbrook#Kirchacker]]
   - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]

@@ -20,10 +20,10 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - steht donnerstags um vier am Ofen in seinem Netzschuppen an der Netzgasse und hat freitags um neun nichts mehr
 - Hat die Räucherei vom Onkel übernommen und das Rezept für die Buchen- und Erlenspäne nie aufgeschrieben
-- Im Advent mit einem Stand auf dem Weihnachtsmarkt
+- Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem Markt am Bahnhof
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Knud Ingwersen]] · [[Ronja Tierney]] · [[Netzgasse]]
+- [[Fischerwiek]] · [[Knud Ingwersen]] · [[Ronja Tierney]] · [[Netzgasse]] · [[Weihnachtsmarkt der Stadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Altwiek]]

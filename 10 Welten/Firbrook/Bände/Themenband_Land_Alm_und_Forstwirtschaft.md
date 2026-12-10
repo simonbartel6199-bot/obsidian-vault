@@ -71,45 +71,45 @@ Die Höfe der Stadt stehen mitten in der Unterstadt und am Rand von Kirchacker, 
 
 #### Die Menschen
 
-**Tadhg Fournel (52), Bauer** — melkt 30 Kühe, die größte Herde der Stadt, und liefert alles an die Molkerei der Höfe. Spielt in der Pipe Band die Trommel und übt im Stall, weil die Kühe sich nicht beschweren.
+**Tadhg Fournel (52), Bauer** (Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)
 
-**Isolde Larivière (29), Pferdewirtin** — hat Pensionspferde aus der ganzen Stadt im Stall und gibt am Abend Reitstunden für Erwachsene, die es als Kind nie durften. Will eine überdachte Reithalle und spart dafür seit fünf Jahren.
+**Isolde Larivière (29), Pferdewirtin** (Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)
 
-**Morven Ducharme (58), Bäuerin** — hält Hochlandrinder, die das ganze Jahr draußen stehen, und kennt jedes beim Namen, obwohl sie sie verkauft. Hat zwanzig Jahre als Buchhalterin in der Stadtverwaltung gearbeitet, bevor sie den Hof der Tante übernahm.
+**Morven Ducharme (58), Bäuerin** (Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)
 
 **Hugues Dion (37), Geflügelhalter** — hält Hühner, Gänse und Enten auf der Streuobstwiese; die Bestellliste für die Weihnachtsgänse hängt schon im Sommer. Restauriert in der Scheune alte Holzschlitten.
 
-**Noémie Gillis (41), Schäferin und Käserin** — melkt Schafe und macht daraus einen weichen Käse, der seit zwei Jahren beim Käsepreis antritt und dort schon zweimal Dritter wurde.
+**Noémie Gillis (41), Schäferin und Käserin** (Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)
 
-**Lorcan Brassard (31), Gemüsebauer** — hat den Hof der Großeltern von Kühen auf Gemüse umgestellt und zieht im Frühbeet Salat, wenn draußen noch Schnee liegt. Spricht mit den Wirten über die Karte, bevor er sät.
+**Lorcan Brassard (31), Gemüsebauer** (Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)
 
-**Elspeth Rochon (67), Bäuerin** — zieht Kälber für fünf andere Höfe auf und ist im Juni die Erste, die mit ihrer Herde am Fuß der Ostalmen steht. Schreibt seit vierzig Jahren für jedes Tier ein Heft und hat noch keines weggeworfen. Kassiererin der Almgenossenschaft Sommerweiden.
+**Elspeth Rochon (67), Bäuerin** (Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)
 
-**Benoît MacRae (45), Bauer** — hält seine Schweine auf der Weide und im Wäldchen und liefert an Finlay Grant und Cédric Gagné. War Koch in einem Hotel im Warmen Land und räuchert heute selbst.
+**Benoît MacRae (45), Bauer** (Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)
 
-**Maëlle Lavallée (26), Eselführerin** — geht mit Gästen und Eseln auf den Burghügel und im Sommer bis zu den Almen; die Esel tragen das Gepäck, die Kinder führen. Hat Agrarwirtschaft studiert und schreibt nebenbei an einem Buch über die Säumerwege.
+**Maëlle Lavallée (26), Eselführerin** (Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)
 
-**Màiri Charron (55), Bäuerin** — hält Angoraziegen an Muirnes Trift und spinnt auf ihrem Hof die Wolle des ganzen Tals für die Strickerinnen der Unterstadt. Strickt selbst nicht und sagt, das sei ihr zu langsam.
+**Màiri Charron (55), Bäuerin** (Buch der Menschen Firbrook, Kirchacker, Holzhäuser und Höfe)
 
-**Gaël Dumont (60), Schafhalter** — hat die größte Schafherde der Stadt und lässt Karine Ouellet sie hüten, weil er seit einem Sturz nicht mehr weit gehen kann. Führt die Buchhaltung beider Höfe am Küchentisch.
+**Gaël Dumont (60), Schafhalter** (Buch der Menschen Firbrook, Kirchacker, Holzhäuser und Höfe)
 
-**Oonagh Bérubé (38), Holzrückerin** — rückt mit zwei Kaltblütern im Stadtwald für das Revier Stadtwald, wo Maschinen den Boden zerstören würden. Hat die Pferde aus dem Warmen Land geholt und auf Gälisch umgewöhnt.
+**Oonagh Bérubé (38), Holzrückerin** (Buch der Menschen Firbrook, Kirchacker, Holzhäuser und Höfe)
 
-**Padraig Lemay (70), Bauer** — mäht die Wiesen in Kirchacker, kennt jeden Hang im Viertel und weiß, wann das Heu trocken genug ist, ohne es anzufassen. Bringt seiner Enkelin das Mähen mit der Sense bei.
+**Padraig Lemay (70), Bauer** (Buch der Menschen Firbrook, Kirchacker, Holzhäuser und Höfe)
 
-**Teàrlach Gauvin (33), Bauer** — hat den Hof seines Onkels übernommen und macht aus der Milch Joghurt und Quark in Gläsern mit Pfand, die er dienstags selbst in die Läden der Stadt fährt. Spielt im Winter Curling und ist im Club der Einzige, der morgens schon gemolken hat.
+**Teàrlach Gauvin (33), Bauer** (Buch der Menschen Firbrook, Kirchacker, Holzhäuser und Höfe)
 
-**Gráinne Turcotte (58), Ziegenhalterin** — siedet aus der Milch ihrer Ziegen Seife und verkauft sie im Hofladen von Delyth Robertson. War früher Chemielaborantin im Heizkraftwerk und rechnet jedes Rezept auf das Gramm genau.
+**Gráinne Turcotte (58), Ziegenhalterin** (Buch der Menschen Firbrook, Kirchacker, Holzhäuser und Höfe)
 
-**Iolo Asselin (57), Schäfer und Hundeführer** — bildet Hütehunde aus, für die Höfe der Stadt und für die Hirten auf den Almen, und hält dazu eine kleine Herde zum Üben. Gewinnt mit seinen Hunden jeden Sommer das Hüten auf dem Almfest und tut, als sei es ihm egal.
+**Iolo Asselin (57), Schäfer und Hundeführer** (Buch der Menschen Firbrook, Kirchacker, Holzhäuser und Höfe)
 
 ## 3 · Die Einzelhöfe
 
 | Hof | Lage | Was er hält und macht | Fläche | Familie |
 |---|---|---|---|---|
 | **MacPherson-Hof**, Weidehof | Südwesten, jenseits der Firwater, Feldweg 1,8 km | rund 60 Hochlandrinder und Galloways, 150 Schafe und 40 Ziegen alter Rassen; Käse, Butter, Weidefleisch, Wolle; Biogasanlage für den Mist aus dem Winterstall | rund 150 ha Weide und Wiese | Alison MacPherson (58) |
-| **Munro-Hof**, Getreidehof mit Steinmühle | Nordnordosten, Feldweg 0,5 km | Waldstaudenroggen, Fahnenhafer, Dinkel und Braugerste; Mehl, Haferflocken, Bauernbrot; Mühle mit zwei Mahlgängen aus Stein | rund 380 ha Acker | Allan (64) und Margaux Munro (62), Fenella Munro (36), Lachie Munro (7) |
-| **Boudreau-Hof**, Kartoffelhof | Norden, Feldweg 2,8 km zur Ategnatastraße | alte Kartoffelsorten auf rund 90 ha, Futterhafer für die Pferde der Stadt auf rund 30 ha; Pflanzkartoffeln für die Höfe und Gärten des Tals | rund 120 ha Acker | Johanne (60) und Yves Boudreau (63), Gabin Boudreau (29), Berthe Fréchette (87) |
+| **Munro-Hof**, Getreidehof mit Steinmühle | Nordnordosten, Feldweg 0,5 km | Waldstaudenroggen, Fahnenhafer, Dinkel und Braugerste; Mehl, Haferflocken, Bauernbrot; Mühle mit zwei Mahlgängen aus Stein | rund 405 ha Acker in der Fruchtfolge: rund 380 ha Getreide, rund 10 ha Feldgemüse, rund 15 ha Kleegras *(Entwurf)* | Allan (64) und Margaux Munro (62), Fenella Munro (36), Lachie Munro (7) |
+| **Boudreau-Hof**, Kartoffelhof | Norden, Feldweg 2,8 km zur Ategnatastraße | alte Kartoffelsorten auf rund 90 ha, Futterhafer für die Pferde der Stadt auf rund 30 ha; Pflanzkartoffeln für die Höfe und Gärten des Tals | rund 145 ha Acker in der Fruchtfolge: rund 120 ha Kartoffeln und Futterhafer, rund 10 ha Feldgemüse, rund 15 ha Kleegras *(Entwurf)* | Johanne (60) und Yves Boudreau (63), Gabin Boudreau (29), Berthe Fréchette (87) |
 | **Lindberg-Hof**, Christbaumhof | Südsüdwesten, Feldweg 1,7 km | Weißtanne, Fichte und Nobilistanne; rund 80 Bienenvölker; Christbäume, Tannenhonig, Bienenwachskerzen | rund 30 ha Kultur | Antke (49) und Clodagh Lindberg (47), Ailbhe (16) und Daire Lindberg (12) |
 
 Die vier Einzelhöfe liegen 2 bis 2,8 km vor der Stadt an den Fluren. Jeder hat eine Hofstelle von 50 × 40 m mit Wohnhaus, Scheune und Stall und einen eigenen Feldweg zur nächsten Straße; auf jedem leben vier bis fünf Menschen, zusammen rund zwanzig. Sie gehören zur Stadt, haben aber den weitesten Weg in sie hinein. Alle vier wirtschaften biologisch, mit alten, robusten Rassen und Sorten, und alle vier stehen an jedem Markttag auf dem Hauptplatz.
@@ -124,23 +124,23 @@ Die vier Einzelhöfe liegen 2 bis 2,8 km vor der Stadt an den Fluren. Jeder hat 
 
 **Alison MacPherson (58), Bäuerin** — steht für den Hof auf dem Wochenmarkt; Mutter von Rhiannon und ihrem Bruder.
 
-**Margaux Munro (62), Bäuerin** — hat vor vierzig Jahren aus dem Warmen Land in die Mühle eingeheiratet und führt heute die Bücher und den Hofladen. Singt im Kirchenchor und hört dabei die Mühle nicht mehr, sagt sie.
+**Margaux Munro (62), Bäuerin** (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 
-**Fenella Munro (36), Müllerin** — hat das Müllerhandwerk gelernt und mahlt seit fünf Jahren selbst. Will die alte Wassermühle der Familie am Bach, knapp zwei Kilometer vom Hof, wieder in Gang bringen.
+**Fenella Munro (36), Müllerin** (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 
-**Lachie Munro (7), Schüler** — Sohn von Fenella; sammelt die Steine, die beim Pflügen hochkommen, und legt sie in einer Reihe an den Feldweg.
+**Lachie Munro (7), Schüler** (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 
-**Yves Boudreau (63), Bauer** — fährt den Kartoffelroder und kennt jede der alten Sorten am Geschmack, auch roh. Repariert seine Maschinen selbst und hat noch nie eine weggegeben.
+**Yves Boudreau (63), Bauer** (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 
-**Gabin Boudreau (29), Landwirt** — Sohn; hat Agrarwirtschaft studiert und bringt die Pflanzkartoffeln jedes Frühjahr selbst in die Kleingärten. Spielt im Winter Eishockey in der zweiten Mannschaft.
+**Gabin Boudreau (29), Landwirt** (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 
-**Berthe Fréchette (87), Großmutter** — Mutter von Johanne Boudreau; schält jeden Abend die Kartoffeln für das Essen und sortiert dabei nach Sorte. Hat das Saatgut der ältesten Sorte im Krieg durch einen Winter gerettet und spricht nicht viel darüber.
+**Berthe Fréchette (87), Großmutter** (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 
-**Clodagh Lindberg (47), Imkerin** — Frau von Antke Lindberg; hält die Bienen und zieht die Kerzen. Sitzt im Imkerverein im Vorstand und streitet dort am liebsten über Königinnen.
+**Clodagh Lindberg (47), Imkerin** (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 
-**Ailbhe Lindberg (16), Schülerin** — hilft an den Adventswochenenden beim Selberschlagen und bindet die Bäume ins Netz, schneller als jeder Erwachsene.
+**Ailbhe Lindberg (16), Schülerin** (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 
-**Daire Lindberg (12), Schüler** — will Förster werden und hat jedem Baum auf dem Hof eine Nummer gegeben.
+**Daire Lindberg (12), Schüler** (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 
 ## 4 · Glenhaven
 
@@ -162,13 +162,13 @@ Die fünf Ranches liegen am Ortsrand mit großen Scheunen, Stall und Koppeln, zu
 
 #### Die Menschen
 
-**Konstantin Opel (35), Käser** — Geschäftspartner von Franz Ohse; hat das Käsen in einer Bergkäserei gelernt und baut die Käserei in der alten Scheune nach seinen eigenen Plänen aus. Steht mit Franz auf dem Wochenmarkt und rechnet abends die Bücher, weil Franz lieber im Stall steht.
+**Konstantin Opel (35), Käser** (Buch der Menschen Dörfer, Glenhaven, Höfe)
 
-**Fearghal Cyr (47), Hufschmied** — Partner von Roxanne Leduc; beschlägt die Pferde der Ranches und der Reitschule. Kam als Wandergeselle ins Tal und ist geblieben, weil ihm niemand die Esse ausreden konnte.
+**Fearghal Cyr (47), Hufschmied** (Buch der Menschen Dörfer, Glenhaven, Höfe)
 
-**Ysaline Cyr (15), Schülerin** — Tochter von Roxanne Leduc und Fearghal Cyr; will Tierärztin werden, fährt jeden Morgen mit der Linie 2 in die Stadt und lernt im Zug die lateinischen Namen der Knochen.
+**Ysaline Cyr (15), Schülerin** (Buch der Menschen Dörfer, Glenhaven, Höfe)
 
-**Odette Leduc (80), Großmutter** — Mutter von Roxanne Leduc; hat die Zucht der Kaltblüter angefangen und gibt bis heute jedem Fohlen den Namen.
+**Odette Leduc (80), Großmutter** (Buch der Menschen Dörfer, Glenhaven, Höfe)
 
 ## 5 · Neelville
 
@@ -191,17 +191,17 @@ Die fünf Höfe liegen am Ortsrand auf der besten Weide des Tals, die Matugena u
 
 #### Die Menschen
 
-**Armand Roche (74), Altbauer** — Vater von Estelle Roche; hat die Schwarznasen vor vierzig Jahren als Erster im Tal geholt und wurde dafür im Dorf ausgelacht. Zählt die Herde im Herbst noch selbst, auch wenn er dafür zweimal ansetzen muss.
+**Armand Roche (74), Altbauer** (Buch der Menschen Dörfer, Neelville, Höfe)
 
 **Margot Roche (19), Auszubildende** — Tochter von Estelle Roche; lernt Tierwirtin, Fachrichtung Schäferei, und geht im Sommer mit Ivar Brun auf die Alm. Will einmal die Herde verdoppeln und hat das ihrem Großvater noch nicht gesagt.
 
-**Aideen Lambert (36), Tierärztin** — Frau von Torin Lambert; hat ihre Praxis im Stall und fährt zu allen Höfen im Vorland und auf die Almen. Reitet bei den Ritterspielen nicht mit, flickt aber hinterher die Ritter.
+**Aideen Lambert (36), Tierärztin** (Buch der Menschen Dörfer, Neelville, Höfe)
 
-**Elouan Lambert (6), Kitakind** — Sohn von Aideen und Torin Lambert; hat ein eigenes Pony und darf beim Almauftrieb vorne neben dem Leitpferd laufen.
+**Elouan Lambert (6), Kitakind** (Buch der Menschen Dörfer, Neelville, Höfe)
 
-**Nolwenn Brun (29), Obstbäuerin** — Frau von Ivar Brun; pflegt die Streuobstwiese und brennt aus den alten Sorten einen Obstbrand, den Mireille Vidal ausschenkt. Hält den Hof im Sommer allein, wenn Ivar auf der Alm ist.
+**Nolwenn Brun (29), Obstbäuerin** (Buch der Menschen Dörfer, Neelville, Höfe)
 
-**Ragnhild Brun (82), Großmutter** — Großmutter von Ivar Brun; macht aus der Ziegenmilch Frischkäse für die Familie und erzählt den Kita-Kindern, wenn sie auf den Hof kommen, die Geschichte vom Raben.
+**Ragnhild Brun (82), Großmutter** (Buch der Menschen Dörfer, Neelville, Höfe)
 
 # Teil II · Almen
 
@@ -227,7 +227,7 @@ Die fünf Höfe liegen am Ortsrand auf der besten Weide des Tals, die Matugena u
 
 ## 7 · Die acht Almen
 
-Alle acht Hütten sind gleich gebaut (GF ST-48): unten ein Stall aus Kalkbruchstein, oben die Stube im Blockbau aus Lärche, ein Balkon zum Tal, ein Glockentürmchen auf dem First, dazu Brunnen und Kreuz. Gebaut wurden sie 1750 bis 1850 auf älteren Mauern. Sie stehen 150 bis 600 m oberhalb der Ringstraße und mindestens 2,5 km auseinander. Im Sommer gibt es in jeder Hütte Brotzeit und Käse für Wanderer.
+Alle acht Hütten sind gleich gebaut (GF ST-48): unten ein Stall aus Kalkbruchstein, oben die Stube im Blockbau aus Lärche, ein Balkon zum Tal, ein Glockentürmchen auf dem First, dazu Brunnen und Kreuz. Gebaut wurden sie 1750 bis 1850 auf älteren Mauern. Sie stehen 150 bis 600 m von der Ringstraße entfernt und mindestens 2,5 km auseinander. Im Sommer gibt es in jeder Hütte Brotzeit und Käse für Wanderer.
 
 **Almgenossenschaft Sommerweiden · Ostalmen**
 
@@ -310,7 +310,7 @@ Alle acht Hütten sind gleich gebaut (GF ST-48): unten ein Stall aus Kalkbruchst
 
 **Wohin das Holz geht.** Mit dem Bergwald (Kapitel 9) kommen im Tal rund 11.000 Festmeter im Jahr zusammen. Rund 6.000 Festmeter Stammholz sägt das **Sägewerk Le Goff** am Anschlussgleis zu Bauholz, Brettern und Schindeln für das Tal; rund 4.000 Festmeter gehen als Brennholz ab Forsthaus an Höfe, Dörfer und die Kamine der Stadt; Ahorn geht an Schnitzer und Drechsler, Lärche an die Almhütten. Was das Tal darüber hinaus braucht, kommt mit der Bahn.
 
-**Christbäume.** Fast alle Christbäume des Tals kommen vom Lindberg-Hof (Kapitel 3). Aus dem Stadtwald kommen nur die großen Bäume, die keine Kultur ziehen kann: rund zehn Tannen von 8 bis 18 m für Kathedrale, Weihnachtsmärkte und Plätze. Der große Baum im Brunnen auf dem Hauptplatz, eine Weißtanne von rund 30 m, kommt aus dem Bergwald am Talrand; ihn sucht Aedd Lutz aus. Die Försterin sucht sie im Sommer aus; gefällt werden sie Ende November, jedes Jahr in einem anderen Teil des Waldes, und wo eine gefällt wird, ist die nächste schon nachgewachsen.
+**Christbäume.** Fast alle Christbäume des Tals kommen vom Lindberg-Hof (Kapitel 3). Aus dem Stadtwald kommen nur die großen Bäume, die keine Kultur ziehen kann: rund zehn Tannen von 8 bis 18 m für Kathedrale, Weihnachtsmärkte und Plätze. Die Försterin sucht sie im Sommer aus; gefällt werden sie Ende November, jedes Jahr in einem anderen Teil des Waldes, und wo eine gefällt wird, ist die nächste schon nachgewachsen. Der große Baum im Brunnen auf dem Hauptplatz, eine Weißtanne von rund 30 m, kommt aus dem Bergwald am Talrand; ihn sucht Aedd Lutz aus.
 
 **Die Jagd.** Gejagt wird so wenig wie möglich: nur so viel, dass der junge Wald nachwachsen kann und das Wild gesund bleibt. Zum Vergnügen jagt im Tal niemand, Trophäen gibt es nicht. Es jagen nur die Förster der beiden Reviere und die Ranger von Amt 69, nach Abschusszahlen, die Reviere und Amt jedes Frühjahr aus der Wildzählung festlegen. Auf Feldern, Wiesen und im Hofwald hat die Jagdgenossenschaft der Grundeigentümer die Jagd dem Revier Stadtwald überlassen.
 
@@ -377,9 +377,9 @@ Was erlegt wird, wird ganz verwertet: Das Fleisch geht an die Wirtshäuser, etwa
 |---|---|---|
 | Getreide | rund 380 ha | Munro-Hof (Kapitel 3) |
 | Kartoffeln und Futterhafer | rund 120 ha | Boudreau-Hof |
-| Gemüse | rund 35 ha | Feldgemüse in der Fruchtfolge bei Munro und Boudreau (Kohl, Möhren, Lauch, Rote Bete, Zwiebeln) rund 20 ha; Hof Brassard und die Gärtnereien rund 10 ha; die Höfe für sich rund 5 ha |
+| Gemüse | rund 35 ha | Feldgemüse in der Fruchtfolge bei Munro und Boudreau (Kohl, Möhren, Lauch, Rote Bete, Zwiebeln) rund 20 ha, je zur Hälfte *(Entwurf)*; Hof Brassard und die Gärtnereien rund 10 ha; die Höfe für sich rund 5 ha |
 | Christbaumkultur | rund 30 ha | Lindberg-Hof |
-| Kleegras in der Fruchtfolge | rund 30 ha | Munro und Boudreau |
+| Kleegras in der Fruchtfolge | rund 30 ha | Munro und Boudreau, je zur Hälfte *(Entwurf)* |
 | Brache und Blühstreifen | rund 5 ha | an den Feldrändern |
 
 **Gemüse und Blumen.** Lorcan Brassard baut auf einem ganzen Block Gemüse an, zieht im Frühbeet Salat, wenn draußen noch Schnee liegt, und liefert an Wirtshaus, Burgschenke und Turmcafé. Die Gärtnerei MacLean in Gartenfeld hat Gemüse, Kräuter und Tomaten aus dem Gewächshaus und einen Hofladen, in dem Peter Silie die Kräuter verkauft; die Gärtnerei Blanchard in der Fischerwiek zieht Blumen und die Kränze für die Gräber. In die Kleingärten bringt Gabin Boudreau jedes Frühjahr die Pflanzkartoffeln. Obst wächst auf den Streuobstwiesen an Höfen und Dörfern und wird zu Most, Kuchen und dem Obstbrand von Nolwenn Brun.

@@ -20,10 +20,9 @@ Almauftrieb
 - Ausrichter: Almgenossenschaften Warmes Land und Sommerweiden
 - Daraus erklären sich die Baujahre, die Monatsbilder mit dem Almauftrieb am Grundsteintag, die Figur des Glöckners Huw, die Grablege der Gründerin unter ihrem Grundstein, die Namen der Glocken nach dem Brand und die Orgel des Barock.
 - Woran sie hängt: am Almauftrieb und am Almabtrieb am zweiten Samstag im September mit Viehscheid am Esunertosplatz.
-- Elouan Lambert (6), Kitakind — Sohn von Aideen und Torin Lambert; hat ein eigenes Pony und darf beim Almauftrieb vorne neben dem Leitpferd laufen.
 
 ## Verbunden mit
-- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Sommerweiden]] · [[Warmes Land]] · [[Elouan Lambert]] · [[Unterstadt]] · [[Kirchacker]] · [[Almabtrieb]] · [[Esunertosplatz]] · [[Torin Lambert]] · [[Grundsteintag der Kathedrale]]
+- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Sommerweiden]] · [[Warmes Land]] · [[Elouan Lambert]] · [[Unterstadt]] · [[Kirchacker]] · [[Almabtrieb]] · [[Esunertosplatz]] · [[Grundsteintag der Kathedrale]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -37,5 +36,3 @@ Almauftrieb
   - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#3.1 · Glenhaven]]
-- [[Themenband_Land_Alm_und_Forstwirtschaft]]
-  - [[Themenband_Land_Alm_und_Forstwirtschaft#5 · Neelville]]

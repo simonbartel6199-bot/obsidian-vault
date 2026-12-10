@@ -23,9 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kassiererin der Almgenossenschaft Sommerweiden
 - Unterstadt
 - Jungvieh für andere Höfe
-- zieht Kälber für fünf andere Höfe auf und ist im Juni die Erste, die mit ihrer Herde am Fuß der Ostalmen steht
-- Schreibt seit vierzig Jahren für jedes Tier ein Heft und hat noch keines weggeworfen
-- Kassiererin der Almgenossenschaft Sommerweiden
+- (Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)
 
 ## Verbunden mit
 - [[Unterstadt]] · [[Sommerweiden]]

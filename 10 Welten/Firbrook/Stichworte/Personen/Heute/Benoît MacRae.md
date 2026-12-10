@@ -23,8 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese
 - Unterstadt
 - Weideschweine
-- hält seine Schweine auf der Weide und im Wäldchen und liefert an Finlay Grant und Cédric Gagné
-- War Koch in einem Hotel im Warmen Land und räuchert heute selbst
+- (Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)
 
 ## Verbunden mit
 - [[Unterstadt]] · [[Finlay Grant]] · [[Cédric Gagné]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]

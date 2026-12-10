@@ -26,7 +26,7 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 
 **Eileen Cloutier (66), Küsterin der Blockkirche** — schließt morgens um sieben auf, staubt die Bleiglasfenster ab und hält den Kirchhof unter den Kiefern in Ordnung. Weiß, wer unter welchem Holzkreuz liegt, auch wo der Name längst verwittert ist.
 
-**Paul Lahner (42), Hausbrauerei hinter der Lodge von Iain Doucet** — braut in der alten Scheune hinter dem Gasthaus ein dunkles Passbier und im Advent einen Bock mit Tannenspitzen, ausgeschenkt in allen drei Lodges und im Café. An Rennwochenenden ist das Fass am Samstagabend leer, und er sagt, so sei es geplant. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
+**Paul Lahner (42), Hausbrauerei hinter der Lodge von Iain Doucet** — braut in der alten Scheune hinter dem Gasthaus ein dunkles Passbier und im Advent einen Bock mit Tannenspitzen, ausgeschenkt in allen drei Lodges und im Café. An Rennwochenenden ist das Fass am Samstagabend leer, und er sagt, so sei es geplant. Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem Weihnachtsmarkt am Ring.
 
 **Sorcha Dawe (22), Kellnerin im Café** — studiert in der Stadt und bedient an den Wochenenden bei Arsenault. Trägt an Rennwochenenden sechs Teller auf einmal und behauptet, das habe sie beim Almabtrieb gelernt.
 
@@ -94,7 +94,7 @@ Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hil
 
 **Rowan Paradis (12), Schülerin** — Tochter von Mylène Paradis; reitet bei Áine Ó Laoghaire und darf beim Almabtrieb das Leittier führen, seit sie zehn ist.
 
-**Konstantin Opel (35), Käser** — Geschäftspartner von Franz Ohse; hat das Käsen in einer Bergkäserei gelernt und baut die Käserei in der alten Scheune nach seinen eigenen Plänen aus. Steht mit Franz auf dem Wochenmarkt und rechnet abends die Bücher, weil Franz lieber im Stall steht. Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring.
+**Konstantin Opel (35), Käser** — Geschäftspartner von Franz Ohse; hat das Käsen in einer Bergkäserei gelernt und baut die Käserei in der alten Scheune nach seinen eigenen Plänen aus. Steht mit Franz auf dem Wochenmarkt und rechnet abends die Bücher, weil Franz lieber im Stall steht. Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring und mit Franz Ohse auf dem Weihnachtsmarkt der Stadt.
 
 **Fearghal Cyr (47), Hufschmied** — Partner von Roxanne Leduc; beschlägt die Pferde der Ranches und der Reitschule. Kam als Wandergeselle ins Tal und ist geblieben, weil ihm niemand die Esse ausreden konnte. Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring.
 
@@ -108,7 +108,7 @@ Deirdre, Colm und Áine Ó Laoghaire sind drei Generationen auf einer Ranch. Gor
 
 ---
 
-**Verteilung Glenhaven.** Je zehn Benannte in den drei Teilgebieten, dazu Keith Ulfsson aus dem Geschichtsbuch: 35, davon 32 neu, Deirdre Ó Laoghaire aus dem Geschichtsbuch und Rurik Olsen aus dem Buch der Menschen Firbrook; 18 Frauen und 17 Männer. Alter von 8 bis 91, Median 44. **Scherznamen** je einer in jedem Teilgebiet: Paul Lahner, Christian Steifen, Franz Ohse, Konstantin Opel. **Verwandtschaft:** Deirdre, Colm und Áine Ó Laoghaire; Gordon und Struan Lyons; Brett und Ailbhe Rowe; Mylène und Rowan Paradis; Odette und Roxanne Leduc, Fearghal und Ysaline Cyr; Franz Ohse ist, ohne es zu wissen, Zwillingsbruder von Frank Reich (Buch der Menschen Firbrook); Maeve Ó Donnchadha ist Urenkelin von Minnie Ó Donnchadha (GF DK-06); Niamh Snook ist Cousine von Holly Brennan (Ortsband Glenhaven 4).
+**Verteilung Glenhaven.** Zwölf Benannte an der Blandovikastraße mit Keith Ulfsson aus dem Geschichtsbuch, zehn in den Hintergassen, vierzehn an den Höfen: 36, davon 33 neu, Deirdre Ó Laoghaire aus dem Geschichtsbuch und Rurik Olsen aus dem Buch der Menschen Firbrook; 18 Frauen und 18 Männer. Alter von 8 bis 91, Median 44. **Scherznamen:** Paul Lahner an der Blandovikastraße, Christian Steifen in den Hintergassen, Franz Ohse und Konstantin Opel an den Höfen. **Verwandtschaft:** Deirdre, Colm und Áine Ó Laoghaire; Gordon und Struan Lyons; Brett und Ailbhe Rowe; Mylène und Rowan Paradis; Odette und Roxanne Leduc, Fearghal und Ysaline Cyr; Franz Ohse ist, ohne es zu wissen, Zwillingsbruder von Frank Reich (Buch der Menschen Firbrook); Maeve Ó Donnchadha ist Urenkelin von Minnie Ó Donnchadha (GF DK-06); Niamh Snook ist Cousine von Holly Brennan (Ortsband Glenhaven 4).
 
 ## Neelville
 
@@ -216,7 +216,7 @@ Marit, Ole und Gunnar Ek sind drei Generationen auf einem Hof, Perrin macht dort
 
 ---
 
-**Verteilung Neelville.** Je zehn Benannte in den drei Teilgebieten, an den Höfen siebzehn: 37, alle neu; 19 Frauen und 18 Männer. Alter von 6 bis 84, Median 45. **Scherznamen** je einer in jedem Teilgebiet: Gregor Janisch, Dirk Tator, Ben Zin. **Verwandtschaft:** Marit, Ole und Gunnar Ek; Florent und Henri Masson; Armand, Estelle und Margot Roche; Torin, Aideen und Elouan Lambert; Ragnhild, Ivar und Nolwenn Brun; Tjorben Wiese ist Sohn von Freya Wiese (Ortsband Neelville 5); Amaury Fitz-Néel ist Nachfahre des Hauses Néel und Isabeau Fitz-Néels (Geschichtsbuch 14).
+**Verteilung Neelville.** Zehn Benannte am Anger, elf in den Gassen, siebzehn an den Höfen: 38, alle neu; 19 Frauen und 19 Männer. Alter von 6 bis 84, Median 45. **Scherznamen** je einer in jedem Teilgebiet: Gregor Janisch, Dirk Tator, Ben Zin. **Verwandtschaft:** Marit, Ole und Gunnar Ek; Florent und Henri Masson; Armand, Estelle und Margot Roche; Torin, Aideen und Elouan Lambert; Ragnhild, Ivar und Nolwenn Brun; Tjorben Wiese ist Sohn von Freya Wiese (Ortsband Neelville 5); Amaury Fitz-Néel ist Nachfahre des Hauses Néel und Isabeau Fitz-Néels (Geschichtsbuch 14).
 
 
 ## Candlewick
@@ -233,7 +233,7 @@ Marit, Ole und Gunnar Ek sind drei Generationen auf einem Hof, Perrin macht dort
 
 **Chris T. Stollen (57), Bäcker** — backt in der Backstube hinter dem General Store vor allem Stollen, Plätzchen und allerlei Weihnachtsgebäck, dazu Brot für das Dorf und Kuchen für das Café. Im Advent verkauft er sein Gebäck auch auf dem Weihnachtsmarkt in der Stadt. Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square.
 
-**Emrys Pugh (63), Schnitzer** — schnitzt in seiner Werkstatt an der Main Street Grubenlampen, Bergleute und Sterne aus Zirbe, die im Advent bis in die Stadt verkauft werden. Schnitzt jedes Jahr einen zwölften Bergmann für die Fensterbank des Museums und sagt, elf sei keine gute Zahl. Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square.
+**Emrys Pugh (63), Schnitzer** — schnitzt in seiner Werkstatt an der Main Street Grubenlampen, Bergleute und Sterne aus Zirbe, die im Advent bis in die Stadt verkauft werden. Schnitzt jedes Jahr einen zwölften Bergmann für die Fensterbank des Museums und sagt, elf sei keine gute Zahl. Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem kleinen Markt am Fenwick Square.
 
 **Nerys Bevan (46), Mineralienladen** — verkauft Steine aus der alten Halde, Bergkristall aus dem Gebirge und Silberschmuck, der nicht von hier stammt, was sie jedem ehrlich sagt. Geht im Sommer mit Kindern auf die Halde und lässt sie selbst suchen. Im Advent mit einem Stand auf dem Weihnachtsmarkt. Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square.
 
@@ -297,4 +297,4 @@ MacEachern führt den Verein, Galbraith hat mit ihr den Stollen geöffnet, Kinca
 
 ---
 
-**Verteilung Candlewick.** Zehn Benannte an der Main Street, zehn am Hang, drei am Bergwerk: 23, davon 20 neu, Ruth MacEachern aus dem Geschichtsbuch und die Inhaberinnen Tegan Hynes und Megan Sutherland aus Kapitel 4; 11 Frauen und 12 Männer. Alter von 8 bis 82, Median 49. **Scherznamen** an der Main Street und am Hang: Chris T. Stollen, Rainer Zufall. **Verwandtschaft:** keine festgehalten.
+**Verteilung Candlewick.** Zehn Benannte an der Main Street, elf am Hang, drei am Bergwerk: 24, davon 21 neu, Ruth MacEachern aus dem Geschichtsbuch und die Inhaberinnen Tegan Hynes und Megan Sutherland aus Kapitel 4; 11 Frauen und 13 Männer. Alter von 8 bis 82, Median 49. **Scherznamen** an der Main Street und am Hang: Chris T. Stollen, Rainer Zufall. **Verwandtschaft:** keine festgehalten.

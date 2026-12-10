@@ -197,7 +197,7 @@ Wer mit dem Zug kommt, sieht das Tal zuerst von oben. Hinter dem Talrand senkt s
 |---|---|
 | **Die großen Häuser** | Grand Hôtel de la Gare (rund 120 Zimmer), Hotel Le Phare (210 Einheiten), Kurhotel, Hotel Lindenhof und Hotel Portal (je rund 60), Hotel am Markt (26), Hotel in Candlewick (18) |
 | **Kleine Häuser** | rund zehn Pensionen in Gartenfeld, die Gasthauszimmer der Altstadt, Lodges in Glenhaven, Gästehaus des Klosters, Jugendherberge, Gästezimmer der Burg, drei Berggasthäuser |
-| **Übernachtungen über das Jahr** | Advent rund **90.000**, Winter bis Ostern rund **200.000**, Sommer (Mai bis Oktober) rund **290.000**, übrige Wochen rund **70.000** |
+| **Übernachtungen über das Jahr** | Advent bis Dreikönig rund **90.000**, Winter bis Ostern rund **200.000**, Sommer (Mai bis Oktober) rund **290.000**, übrige Wochen rund **70.000** |
 | **Auslastung** | im Mittel knapp **60 %** der Betten; im Advent und an den Wochenenden der großen Serien voll |
 | **Woher** | rund zwei Drittel aus dem eigenen Land, ein Drittel aus dem Ausland; im Advent viele zum ersten Mal, im Sommer viele Stammgäste |
 | **Zimmervermittlung** | die Tourist-Information vermittelt Ferienwohnungen und Privatzimmer; im Advent führt sie eine Warteliste |

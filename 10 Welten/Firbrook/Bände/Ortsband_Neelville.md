@@ -283,6 +283,7 @@ Die Menschen von Neelville stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Gassen | Marthe Lefebvre (84), die Älteste im Dorf |
 | Gassen | Tjorben Wiese (10), Schüler |
 | Gassen | Clémence Brion (28), Lehrerin am MacCorquodale-Gymnasium |
+| Gassen | Benoît Lévesque (54), Leiter der Diakoniestation im Tal |
 | Höfe | Marit Ek (48), Hofladen Ek |
 | Höfe | Ole Ek (52), Bauer |
 | Höfe | Gunnar Ek (79), Altbauer |

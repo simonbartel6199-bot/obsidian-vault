@@ -20,8 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - fährt den Kartoffelroder und kennt jede der alten Sorten am Geschmack, auch roh
 - Repariert seine Maschinen selbst und hat noch nie eine weggegeben
-- fährt den Kartoffelroder und kennt jede der alten Sorten am Geschmack, auch roh
-- Repariert seine Maschinen selbst und hat noch nie eine weggegeben
+- (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 
 ## Verbunden mit
 - 

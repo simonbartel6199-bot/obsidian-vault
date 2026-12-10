@@ -23,8 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt und auf dem Adventsmarkt auf der Festwiese
 - Kirchacker, an Muirnes Trift
 - Milchziegen, Seife und Ziegenmilch
-- siedet aus der Milch ihrer Ziegen Seife und verkauft sie im Hofladen von Delyth Robertson
-- War früher Chemielaborantin im Heizkraftwerk und rechnet jedes Rezept auf das Gramm genau
+- (Buch der Menschen Firbrook, Kirchacker, Holzhäuser und Höfe)
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Delyth Robertson]] · [[Muirnes Trift]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]

@@ -20,14 +20,13 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hält Angoraziegen an Muirnes Trift und spinnt auf ihrem Hof die Wolle des ganzen Tals für die Strickerinnen der Unterstadt
 - Strickt selbst nicht und sagt, das sei ihr zu langsam
-- Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese
+- Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem Adventsmarkt auf der Festwiese
 - Kirchacker, an Muirnes Trift
 - Angoraziegen, Mohair, die Spinnerei des Tals
-- hält Angoraziegen an Muirnes Trift und spinnt auf ihrem Hof die Wolle des ganzen Tals für die Strickerinnen der Unterstadt
-- Strickt selbst nicht und sagt, das sei ihr zu langsam
+- (Buch der Menschen Firbrook, Kirchacker, Holzhäuser und Höfe)
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Muirnes Trift]] · [[Unterstadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
+- [[Kirchacker]] · [[Muirnes Trift]] · [[Unterstadt]] · [[Weihnachtsmarkt der Stadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

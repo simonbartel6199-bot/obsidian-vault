@@ -7,7 +7,7 @@ aliases: ["FB-P-01370"]
 alter: 54
 viertel: ["[[Neelville]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer", "Themenband_Gesundheitsversorgung"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Benoît Lévesque
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-54 Jahre · Leiter der Diakoniestation im Tal · Diakoniestation im Tal · Leiter der Diakoniestation · Neelville
+54 Jahre · Leiter der Diakoniestation im Tal · Gassen · Diakoniestation im Tal · Leiter der Diakoniestation · Neelville
 
 ## Stichworte
 - Altenpfleger aus Neelville, singt beim Waschen leise mit, wenn das Radio läuft, und hat die Station von vier auf fünfzig Leute gebracht (Themenband Gesundheitsversorgung, Kapitel 6)
@@ -30,5 +30,6 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]
+- [[Ortsband_Neelville#7 · Menschen]]
 - [[Themenband_Gesundheitsversorgung#6 · Ambulante Pflege]]
 - [[Themenband_Gesundheitsversorgung#6 · Ambulante Pflege]]

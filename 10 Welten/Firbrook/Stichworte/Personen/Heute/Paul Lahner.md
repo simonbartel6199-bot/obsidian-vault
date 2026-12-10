@@ -20,11 +20,11 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - braut in der alten Scheune hinter dem Gasthaus ein dunkles Passbier und im Advent einen Bock mit Tannenspitzen, ausgeschenkt in allen drei Lodges und im Café
 - An Rennwochenenden ist das Fass am Samstagabend leer, und er sagt, so sei es geplant
-- Im Advent mit einem Stand auf dem Weihnachtsmarkt
+- Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem Weihnachtsmarkt am Ring
 - Hausbrauerei hinter der Lodge von Iain Doucet; braut das Passbier
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Gilles Arsenault]] · [[Iain Doucet]] · [[Blandovikastraße]]
+- [[Glenhaven]] · [[Gilles Arsenault]] · [[Iain Doucet]] · [[Blandovikastraße]] · [[Weihnachtsmarkt der Stadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]

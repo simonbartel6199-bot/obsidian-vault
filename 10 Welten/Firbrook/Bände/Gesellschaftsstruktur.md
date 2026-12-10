@@ -163,7 +163,7 @@ In allen drei Dörfern liegt der Median über dem der Stadt, aus verschiedenen G
 |---|---|---|
 | Krankenhaus | rund 650 | Themenband Gesundheitsversorgung |
 | Stadtverwaltung, Kernverwaltung | 344 | Organisationsband Stadtverwaltung |
-| Verkehrsbetriebe mit Bergbahnen | rund 327 | Themenband Nahverkehr |
+| Verkehrsbetriebe mit Bergbahnen | rund 329 | Themenband Nahverkehr |
 | Agatha-MacCorquodale-Schulen | rund 300 | Themenband Bildung |
 | Kitas des Tals | rund 250 | Themenband Kitas |
 | Stadtwerke | 223 | Organisationsband Stadtwerke |
@@ -178,7 +178,7 @@ In allen drei Dörfern liegt der Median über dem der Stadt, aus verschiedenen G
 | Medizinisches Versorgungszentrum | rund 55 | Themenband Gesundheitsversorgung |
 | **zusammen** | **rund 3.050** | rund 18 % der 16.900 Arbeitsplätze |
 
-Alles andere ist kleinteilig: rund 13.850 Arbeitsplätze in Betrieben mit zwei bis vierzig Leuten, in Läden, Werkstätten, Gasthäusern, Praxen und auf den Höfen.
+Alles andere ist kleinteilig: rund 13.850 Arbeitsplätze, die meisten in Betrieben mit zwei bis vierzig Leuten, in Läden, Werkstätten, Gasthäusern, Praxen und auf den Höfen.
 
 **Verteilung nach Bereichen.**
 
@@ -189,11 +189,11 @@ Alles andere ist kleinteilig: rund 13.850 Arbeitsplätze in Betrieben mit zwei b
 | Bau und Gewerbegebiet | rund 2.500 | 15 % | Gewerbegebiet an der Isabeaustraße (Themenband Wirtschaft und Handel 8) |
 | Gesundheit und Pflege | rund 1.730 | 10 % | Krankenhaus (650), Pflegeheime (135), Versorgungszentrum (55), Praxen und Apotheken der Viertel (705, Themenband Gesundheitsversorgung 4), ambulante Pflege (185, Themenband Gesundheitsversorgung 6) |
 | Bildung und Kinderbetreuung | rund 820 | 5 % | Schulzentrum, Grundschulen der Viertel (122, Themenband Bildung 2), Kitas, Musikschule, Volkshochschule, Isla-Hochschule |
-| Verwaltung und Sicherheit | rund 560 | 3 % | Stadtverwaltung (344), Polizei (110), Rettungsdienst (95), Forstreviere des Landes (11, Themenband Behörden 6) |
+| Verwaltung und Sicherheit | rund 560 | 3 % | Stadtverwaltung (344), Polizei (110), Rettungsdienst (95), Forstreviere des Landes (10, Themenband Behörden 6) |
 | Versorgung und Verkehr | rund 550 | 3 % | Stadtwerke, Verkehrsbetriebe |
-| Sport und Rennstrecke | rund 300 | 2 % | Glenhaven Ring GmbH (140), Spielbetrieb der drei Profivereine (rund 160, Vereinsbücher) |
-| Land-, Alm- und Forstwirtschaft | rund 245 | 1 % | Themenband Land-, Alm- und Forstwirtschaft 14 |
-| Medien und Kultur | rund 145 | 1 % | Herald, Woche, Antenne, Kanal 9, Lichtspielhaus, Museen, Bibliothek |
+| Sport und Rennstrecke | rund 300 | 2 % | Glenhaven Ring GmbH mit rund 140, Spielbetrieb der drei Profivereine mit rund 160 (Vereinsbücher) |
+| Land-, Alm- und Forstwirtschaft | rund 175 | 1 % | Themenband Land-, Alm- und Forstwirtschaft 14; Molkerei und Maschinenhof zählen beim Gewerbegebiet, die Forstreviere bei Verwaltung und Sicherheit |
+| Medien und Kultur | rund 220 | 1 % | Herald, Woche, Antenne, Kanal 9, Lichtspielhaus, Museen, Bibliothek |
 | **zusammen** | **rund 16.900** | **100 %** | |
 
 **Was daraus folgt.** Kein Arbeitgeber trägt die Stadt allein; der größte, das Krankenhaus, hat weniger als jeden zwanzigsten Arbeitsplatz. Die öffentliche Hand mit Krankenhaus, Verwaltung, Schulen, Kitas, Stadtwerken und Verkehrsbetrieben ist zusammen der breiteste Pfeiler und hält auch in schlechten Wintern. Am meisten hängt an den Gästen: Ein verregneter Advent oder ein schneearmer Winter trifft Gasthäuser, Läden und Handwerk gemeinsam, und weil viele Familien ein zweites Standbein haben, fängt das Tal es meist selbst auf. Rund 2.600 pendeln aus dem Tal hinaus, rund 700 herein; wer bleibt, findet fast in jedem Beruf Arbeit, nur nicht in der Industrie.

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Mutter von Roxanne Leduc; hat die Zucht der Kaltblüter angefangen und gibt bis heute jedem Fohlen den Namen
 - rund 40 Kaltblüter (Ardenner) für Wald und Pferdeomnibus
 - Jungpferde hinauf, Stuten und Arbeitspferde bleiben unten
-- Mutter von Roxanne Leduc; hat die Zucht der Kaltblüter angefangen und gibt bis heute jedem Fohlen den Namen
+- (Buch der Menschen Dörfer, Glenhaven, Höfe)
 
 ## Verbunden mit
 - [[Glenhaven]] · [[Roxanne Leduc]]

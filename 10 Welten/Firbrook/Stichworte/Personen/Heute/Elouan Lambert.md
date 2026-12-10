@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - Sohn von Aideen und Torin Lambert; hat ein eigenes Pony und darf beim Almauftrieb vorne neben dem Leitpferd laufen
-- Sohn von Aideen und Torin Lambert; hat ein eigenes Pony und darf beim Almauftrieb vorne neben dem Leitpferd laufen
+- (Buch der Menschen Dörfer, Neelville, Höfe)
 
 ## Verbunden mit
 - [[Neelville]] · [[Torin Lambert]] · [[Almauftrieb]]

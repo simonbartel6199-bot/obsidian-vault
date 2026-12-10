@@ -38,6 +38,7 @@ der Platz vor der Feldkirche
   - [[Buch_der_Menschen_Firbrook#Kirchacker]]
   - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]
   - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]
+  - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Kapitel 1 · Übersicht]]
   - [[Buch_der_kleinen_Vereine#Stammtisch der Feuerwehrleute]]

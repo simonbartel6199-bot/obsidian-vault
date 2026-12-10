@@ -22,8 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will eine überdachte Reithalle und spart dafür seit fünf Jahren
 - Unterstadt
 - Pensionspferde, Reitplatz
-- hat Pensionspferde aus der ganzen Stadt im Stall und gibt am Abend Reitstunden für Erwachsene, die es als Kind nie durften
-- Will eine überdachte Reithalle und spart dafür seit fünf Jahren
+- (Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)
 
 ## Verbunden mit
 - [[Unterstadt]]

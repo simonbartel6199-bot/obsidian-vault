@@ -20,14 +20,13 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Geschäftspartner von Franz Ohse; hat das Käsen in einer Bergkäserei gelernt und baut die Käserei in der alten Scheune nach seinen eigenen Plänen aus
 - Steht mit Franz auf dem Wochenmarkt und rechnet abends die Bücher, weil Franz lieber im Stall steht
-- Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring
+- Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring und mit Franz Ohse auf dem Weihnachtsmarkt der Stadt
 - rund 35 Milchkühe (Original Braunvieh), Käserei in der Scheune
 - Kühe bleiben unten, das Jungvieh geht hinauf
-- Geschäftspartner von Franz Ohse; hat das Käsen in einer Bergkäserei gelernt und baut die Käserei in der alten Scheune nach seinen eigenen Plänen aus
-- Steht mit Franz auf dem Wochenmarkt und rechnet abends die Bücher, weil Franz lieber im Stall steht
+- (Buch der Menschen Dörfer, Glenhaven, Höfe)
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Franz Ohse]]
+- [[Glenhaven]] · [[Franz Ohse]] · [[Weihnachtsmarkt der Stadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

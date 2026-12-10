@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - hilft an den Adventswochenenden beim Selberschlagen und bindet die Bäume ins Netz, schneller als jeder Erwachsene
-- hilft an den Adventswochenenden beim Selberschlagen und bindet die Bäume ins Netz, schneller als jeder Erwachsene
+- (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 
 ## Verbunden mit
 - 

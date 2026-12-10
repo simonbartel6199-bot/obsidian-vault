@@ -20,8 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hat vor vierzig Jahren aus dem Warmen Land in die Mühle eingeheiratet und führt heute die Bücher und den Hofladen
 - Singt im Kirchenchor und hört dabei die Mühle nicht mehr, sagt sie
-- hat vor vierzig Jahren aus dem Warmen Land in die Mühle eingeheiratet und führt heute die Bücher und den Hofladen
-- Singt im Kirchenchor und hört dabei die Mühle nicht mehr, sagt sie
+- (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 
 ## Verbunden mit
 - 

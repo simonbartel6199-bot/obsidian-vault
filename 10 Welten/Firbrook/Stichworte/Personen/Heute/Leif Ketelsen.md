@@ -20,11 +20,11 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - beschlägt die Pferde der Gehöfte und des Pferdeomnibus, schmiedet Tore, Gitter und die Laternen für den Burgweg
 - Seine Familie kam mit den Nordmännern aus dem Vorland; die Leute sagen, seine Werkstatt stehe, wo Ambigatos schmiedete, und er widerspricht nicht
-- Im Advent mit einem Stand auf dem Weihnachtsmarkt
+- Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem Adventsmarkt auf der Festwiese
 - je eigene Schmiede
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Gerold Steiner]] · [[Ambigatosring]] · [[Burgweg]] · [[Vorland]]
+- [[Unterstadt]] · [[Gerold Steiner]] · [[Ambigatosring]] · [[Burgweg]] · [[Vorland]] · [[Weihnachtsmarkt der Stadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]

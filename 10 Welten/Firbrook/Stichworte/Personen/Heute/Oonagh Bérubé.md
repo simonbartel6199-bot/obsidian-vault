@@ -23,8 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese
 - Kirchacker, Hof im Wäldchen
 - Kaltblüter zum Holzrücken
-- rückt mit zwei Kaltblütern im Stadtwald für das Revier Stadtwald, wo Maschinen den Boden zerstören würden
-- Hat die Pferde aus dem Warmen Land geholt und auf Gälisch umgewöhnt
+- (Buch der Menschen Firbrook, Kirchacker, Holzhäuser und Höfe)
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]

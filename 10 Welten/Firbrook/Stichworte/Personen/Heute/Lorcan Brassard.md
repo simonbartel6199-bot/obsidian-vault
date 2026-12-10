@@ -23,8 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt und auf dem Adventsmarkt auf der Festwiese
 - Unterstadt
 - Gemüse, Kräuter, Beerenobst
-- hat den Hof der Großeltern von Kühen auf Gemüse umgestellt und zieht im Frühbeet Salat, wenn draußen noch Schnee liegt
-- Spricht mit den Wirten über die Karte, bevor er sät
+- (Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)
 
 ## Verbunden mit
 - [[Unterstadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]

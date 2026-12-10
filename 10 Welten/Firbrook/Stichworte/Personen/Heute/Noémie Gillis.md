@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - melkt Schafe und macht daraus einen weichen Käse, der seit zwei Jahren beim Käsepreis antritt und dort schon zweimal Dritter wurde
 - Unterstadt
 - Milchschafe, Schafkäse
-- melkt Schafe und macht daraus einen weichen Käse, der seit zwei Jahren beim Käsepreis antritt und dort schon zweimal Dritter wurde
+- (Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)
 
 ## Verbunden mit
 - [[Unterstadt]] · [[Käsepreis]]

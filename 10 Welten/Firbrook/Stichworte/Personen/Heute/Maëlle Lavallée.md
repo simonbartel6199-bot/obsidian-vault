@@ -22,8 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat Agrarwirtschaft studiert und schreibt nebenbei an einem Buch über die Säumerwege
 - Unterstadt
 - Esel und Maultiere, Wanderungen mit Gästen
-- geht mit Gästen und Eseln auf den Burghügel und im Sommer bis zu den Almen; die Esel tragen das Gepäck, die Kinder führen
-- Hat Agrarwirtschaft studiert und schreibt nebenbei an einem Buch über die Säumerwege
+- (Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)
 
 ## Verbunden mit
 - [[Unterstadt]]

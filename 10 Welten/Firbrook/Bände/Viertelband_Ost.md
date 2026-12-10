@@ -556,6 +556,7 @@ Die Menschen von Kirchacker stehen im **Buch der Menschen Firbrooks**, Abschnitt
 | Versorgungszentrum und Pflegeheim | Kayleigh O'Brien (29), Medizinische Fachangestellte |
 | Versorgungszentrum und Pflegeheim | Lina Thiel (20), Auszubildende in der Pflege |
 | Fachwerkviertel | Marga Albrecht (78), Witwe |
+| Fachwerkviertel | Albert Peverel (76), Bürgermeister a. D. |
 | Fachwerkviertel | Ruprecht Gebhardt (68), Rentner |
 | Fachwerkviertel | Claude Eckel (49), Installateur |
 | Fachwerkviertel | Ilka Vaughan (46), Lehrerin an der Grundschule Kirchacker |

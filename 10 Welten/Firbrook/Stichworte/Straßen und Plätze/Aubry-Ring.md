@@ -96,6 +96,7 @@ durch Kanal- und Bahnhofsviertel über die vorhandenen Straßen, über die Ringb
   - [[Buch_der_Menschen_Firbrook#Kirchacker]]
   - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]
   - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]
+  - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]
 - [[Dienstgebaeudebuch_Feuerwache]]
   - [[Dienstgebaeudebuch_Feuerwache#Steckbrief]]
   - [[Dienstgebaeudebuch_Feuerwache#2 · Der Alarmweg]]

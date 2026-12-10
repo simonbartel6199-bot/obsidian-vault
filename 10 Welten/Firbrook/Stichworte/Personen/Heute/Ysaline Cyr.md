@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Tochter von Roxanne Leduc und Fearghal Cyr; will Tierärztin werden, fährt jeden Morgen mit der Linie 2 in die Stadt und lernt im Zug die lateinischen Namen der Knochen
 - rund 40 Kaltblüter (Ardenner) für Wald und Pferdeomnibus
 - Jungpferde hinauf, Stuten und Arbeitspferde bleiben unten
-- Tochter von Roxanne Leduc und Fearghal Cyr; will Tierärztin werden, fährt jeden Morgen mit der Linie 2 in die Stadt und lernt im Zug die lateinischen Namen der Knochen
+- (Buch der Menschen Dörfer, Glenhaven, Höfe)
 
 ## Verbunden mit
 - [[Glenhaven]] · [[Roxanne Leduc]] · [[Fearghal Cyr]]

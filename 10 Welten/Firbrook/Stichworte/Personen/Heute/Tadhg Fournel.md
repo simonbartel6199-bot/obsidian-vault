@@ -22,8 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spielt in der Pipe Band die Trommel und übt im Stall, weil die Kühe sich nicht beschweren
 - Unterstadt
 - 30 Milchkühe (Montbéliarde), Milch an die Molkerei
-- melkt 30 Kühe, die größte Herde der Stadt, und liefert alles an die Molkerei der Höfe
-- Spielt in der Pipe Band die Trommel und übt im Stall, weil die Kühe sich nicht beschweren
+- (Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)
 
 ## Verbunden mit
 - [[Unterstadt]]

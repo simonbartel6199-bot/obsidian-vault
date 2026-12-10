@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 35 Jahre · Försterin im Revier Stadtwald · Löschmeisterin · . Seit 2016 dabei, 10 Jahre, mit 25 nach einem Waldbrand in ihrem Revier, AL·EX 019 · Löschmeisterin, Truppführerin, Motorkettensäge · Gartenfeld, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
-- sucht im Sommer die Christbäume für Hauptplatz, Kathedrale und Weihnachtsmärkte aus; ist seit einem Waldbrand in ihrem Revier bei der Feuerwehr
+- sucht im Sommer die Christbäume für Kathedrale, Weihnachtsmärkte und Plätze aus; ist seit einem Waldbrand in ihrem Revier bei der Feuerwehr
 - Truppführerin
 - Motorkettensäge
 - Mittelgroß und drahtig, wettergebräuntes Gesicht mit Lachfalten, dunkelblonde Haare zum langen Zopf, eine wetterfeste Jacke zu jeder Jahreszeit
@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Expertin der Wehr für Forst und Wald; leitet im Jahreslauf die Übungen zu Waldbrand und Sturmholz
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Freiwillige Feuerwehr der Stadt]] · [[Hauptplatz]]
+- [[Gartenfeld]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Forsthaus]]

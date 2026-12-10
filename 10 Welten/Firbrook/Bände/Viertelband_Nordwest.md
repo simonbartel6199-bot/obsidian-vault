@@ -563,6 +563,7 @@ Die Menschen von Klosterbrunn stehen im **Buch der Menschen Firbrooks**, Abschni
 | Krankenhaus und Mönchsufer | Kira Pendleton (29), Blumen Pendleton |
 | Krankenhaus und Mönchsufer | Tilda Bramwell (8), Schülerin an der Grundschule Klosterbrunn |
 | Cottages | Mildred Redfern (77), Bewohnerin |
+| Cottages | Jamie Walters (58), Pilot und Stationsleiter der Luftrettungsstation |
 | Cottages | Glenn Heathcote (52), Bezirksschornsteinfeger |
 | Cottages | Darren Oldroyd (49), Sachbearbeiter in der Stadtverwaltung |
 | Cottages | Vicky Oldroyd (47), Erzieherin in der Kita im Norden |

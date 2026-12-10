@@ -12039,7 +12039,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pilot und Stationsleiter der Luftrettungsstation; Verbindung zur Luftrettung"
+   "rolle": "Pilot und Stationsleiter der Luftrettungsstation; Verbindung zur Luftrettung; Cottages"
   },
   {
    "id": "FB-P-01203",
@@ -13699,7 +13699,7 @@
    "geburtsjahr": 1950,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bürgermeister a. D"
+   "rolle": "Bürgermeister a. D; Fachwerkviertel"
   },
   {
    "id": "FB-P-01369",
@@ -13719,7 +13719,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Leiter der Diakoniestation im Tal; Diakoniestation im Tal; Leiter der Diakoniestation"
+   "rolle": "Leiter der Diakoniestation im Tal; Gassen; Diakoniestation im Tal; Leiter der Diakoniestation"
   },
   {
    "id": "FB-P-01371",
@@ -13819,7 +13819,7 @@
    "geburtsjahr": 2001,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pflegefachmann beim Pflegedienst Arsenault; Pflegefachmann"
+   "rolle": "Pflegefachmann beim Pflegedienst Arsenault; Hang; Pflegefachmann"
   },
   {
    "id": "FB-P-01381",
@@ -13839,7 +13839,7 @@
    "geburtsjahr": 1984,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pflegedienstleitung der Malteser; Pflegedienstleitung"
+   "rolle": "Pflegedienstleitung der Malteser; Blandovikastraße; Pflegedienstleitung"
   },
   {
    "id": "FB-P-01383",
@@ -13868,8 +13868,9 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Glenhaven Ring GmbH.md",
    "geburtsjahr": 1886,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Sport und Rennstrecke"
+   "status": "verwaist",
+   "rolle": "Sport und Rennstrecke",
+   "verwaist_seit": "2026-12-10"
   },
   {
    "id": "FB-P-01386",

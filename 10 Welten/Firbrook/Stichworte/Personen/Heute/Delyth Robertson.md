@@ -19,13 +19,12 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - hält Ziegen auf den Weiden an Muirnes Trift und verkauft Ziegenkäse, Ziegenmilch, Eier und Obst von den Streuobstwiesen
-- Steht im Advent mit ihrem Käse auf dem Adventsmarkt
-- Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese
+- Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem Adventsmarkt auf der Festwiese
 - Kirchacker, Gebhardtring
 - Ziegen, Ziegenkäse, Hofladen
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Karine Ouellet]] · [[Gebhardtring]] · [[Muirnes Trift]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
+- [[Kirchacker]] · [[Karine Ouellet]] · [[Gebhardtring]] · [[Muirnes Trift]] · [[Weihnachtsmarkt der Stadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

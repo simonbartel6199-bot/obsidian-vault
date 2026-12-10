@@ -20,8 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Vater von Estelle Roche; hat die Schwarznasen vor vierzig Jahren als Erster im Tal geholt und wurde dafür im Dorf ausgelacht
 - Zählt die Herde im Herbst noch selbst, auch wenn er dafür zweimal ansetzen muss
-- Vater von Estelle Roche; hat die Schwarznasen vor vierzig Jahren als Erster im Tal geholt und wurde dafür im Dorf ausgelacht
-- Zählt die Herde im Herbst noch selbst, auch wenn er dafür zweimal ansetzen muss
+- (Buch der Menschen Dörfer, Neelville, Höfe)
 
 ## Verbunden mit
 - [[Neelville]] · [[Estelle Roche]]

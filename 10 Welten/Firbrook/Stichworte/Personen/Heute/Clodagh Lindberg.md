@@ -21,8 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Frau von Antke Lindberg; hält die Bienen und zieht die Kerzen
 - Sitzt im Imkerverein im Vorstand und streitet dort am liebsten über Königinnen
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
-- Frau von Antke Lindberg; hält die Bienen und zieht die Kerzen
-- Sitzt im Imkerverein im Vorstand und streitet dort am liebsten über Königinnen
+- (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 
 ## Verbunden mit
 - [[Antke Lindberg]]

@@ -122,7 +122,7 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Edelweiß-Express: Plätze / Länge / Wagen | rund 170 / rund 152 m / 5 | – | TB NV 8 |
 | Mitglieder Eisenbahnfreunde Firbrook (aktiv) | rund 120 (25) | Mitglieder | BkV 3 |
 | Kabinen der Seilbahn | 4 | Kabinen, je ca. 60 Personen | TB NV 1 |
-| Beschäftigte der Verkehrsbetriebe | ca. 327 | Personen | TB NV 1 |
+| Beschäftigte der Verkehrsbetriebe | ca. 329 | Personen | TB NV 1 |
 | Einzelfahrt, 90 Minuten | 2,00 | € | TB NV 8 |
 | Tageskarte | 4,50 | € | TB NV 8 |
 | Monatskarte | 29 | € | TB NV 8 |
@@ -161,14 +161,14 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Skipass Tageskarte | 38 / Kinder 19 | € | TB ST 7, TB Nahverkehr |
 | Fahrgäste Dampfzug | rund 12.000 | im Jahr | TB ST 9 |
 | Besucher Schaubergwerk Candlewick | rund 30.000 | im Jahr | TB ST 10 |
-| Übernachtungen Advent / Winter / Sommer / übrige Wochen | rund 150.000 / 300.000 / 450.000 / 100.000 | im Jahr | TB ST 11 |
-| Auslastung der Betten | knapp 55 | % im Mittel | TB ST 11 |
+| Übernachtungen Advent bis Dreikönig / Winter / Sommer / übrige Wochen | rund 90.000 / 200.000 / 290.000 / 70.000 | im Jahr | TB ST 11 |
+| Auslastung der Betten | knapp 60 | % im Mittel | TB ST 11 |
 | Stadtführung | 8 (Gästekarte 6, Kinder frei) | € | TB ST 2, 12 |
 | Personal Tourist-Information | rund 8, im Advent rund 14 | Personen | TB ST 12 |
 | Ruhe am Ring | sonntags ab 18 | Uhr | TB ST 13, OB Rennstrecke |
 | Herkunft der Gäste: eigenes Land / Ausland | rund zwei Drittel / ein Drittel | – | TB ST 11 |
 | Eintritt Schaubergwerk / Führung Caisteal Nèill | 8 (Gästekarte 7, Kinder 4) / 4 (Gästekarte 3) | € | TB ST 10 |
-| Gäste mit Anreise per Bahn | rund ein Drittel (Advent fast die Hälfte), rund 100.000 | im Jahr | TB ST 9 |
+| Gäste mit Anreise per Bahn | rund ein Drittel (Advent fast die Hälfte), rund 60.000 | im Jahr | TB ST 9 |
 | Zuschauer Ring: große Serien / Rennen des Clubs / Besucher im Jahr | rund 45.000 / 8.000 / 400.000 | je Wochenende bzw. im Jahr | TB ST 8, GF ST-44 |
 | Eintritt Ring Club: Tageskarte / Tribüne; Führung; Eisbahn | 25 / 40; 12 (Gästekarte 10); 5 | € | TB ST 8 |
 
@@ -247,17 +247,17 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Angabe | Wert | Einheit | Quelle |
 |---|---|---|---|
 | Stände: Weihnachtsmarkt der Stadt / am Ring | rund 60 / 25 | Stände | TB WuA 1 |
-| Tagesgäste im Advent; Übernachtungen im Advent | rund 300.000; rund 90.000 | Gäste; Nächte | TB WuA 1, TB ST 11 |
+| Tagesgäste im Advent; Übernachtungen vom Advent bis Dreikönig | rund 300.000; rund 90.000 | Gäste; Nächte | TB WuA 1, TB ST 11 |
 | Stände des Markts der Stadt: Hauptplatz / Zunftgasse / Isobelgasse / Litumaraplatz | 30 / 12 / 10 / 8 = 60 | Stände | TB WuA 3 |
 | Großer Weihnachtsbaum im Brunnen | rund 30 | m | GF ST-09, TB WuA 3 |
-| Stände des Markts der Stadt: aus dem Tal / von außerhalb / Vereine und Kirchen | rund 40 / 16 / 4 | Stände | TB WuA 4 |
+| Stände des Markts der Stadt: aus dem Tal / von außerhalb / Vereine und Kirchen | rund 42 / 13 / 5 | Stände | TB WuA 4 |
 | Stände der anderen Märkte: Ring / Bahnhof / Festwiese | 25 / 15 / 20 | Stände | TB WuA 5 |
 | Buden der Dorfmärkte: Candlewick / Neelville | 10 / 8 | Buden | TB WuA 6 |
-| Weihnachtsbäume der Stadt: aus dem Stadtwald / Bergwald / andere | 10 / 1 / 2 | Bäume | TB WuA 8 |
+| Weihnachtsbäume der Stadt: aus dem Stadtwald / Bergwald / andere | 9 / 1 / 2 | Bäume | TB WuA 8 |
 | Silvester: Drohnenshow / Feuerwerk | rund 15 / 12 | Minuten | TB WuA 12 |
 | Flächen für privates Feuerwerk | 8 | Flächen | TB WuA 12 |
 | Advent der Stadt: Ausgaben / Einnahmen / Zuschuss aus dem Gästebeitrag | rund 650.000 / 200.000 / 450.000 | € im Jahr | TB WuA 13 |
-| Standgebühr Weihnachtsmarkt der Stadt, im Schnitt | 2.500 | € je Stand und Saison | TB WuA 13 |
+| Standgebühr Weihnachtsmarkt der Stadt, im Schnitt | rund 2.700 | € je Stand und Saison | TB WuA 13 |
 | Gästebeitrag, Ertrag | rund 1,6 | Mio. € im Jahr | TB WuA 13, OB SV |
 | Ambulante Pflege: Dienste / Beschäftigte / Gepflegte / Fahrzeuge | 4 / rund 185 / rund 650 / 61 | Anzahl | TB GV 6 |
 | Weihnachtsgänse vom Hof Dion | rund 150 | Gänse | TB WuA 11 |
