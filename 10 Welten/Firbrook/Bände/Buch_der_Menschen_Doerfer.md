@@ -12,7 +12,7 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 
 ### Blandovikastraße
 
-*Dorfplatz an der Endhaltestelle, Kirche, Rathaus, Feuerwehrhaus, Café, Laden, Kita und die drei Lodges* *(Entwurf)*
+*Dorfplatz an der Endhaltestelle, Kirche, Rathaus, Feuerwehrhaus, Café, Laden, Kita und die drei Lodges*
 
 **Maeve Ó Donnchadha (51), Tante-Emma-Laden** — Urenkelin der Krämerin Minnie Ó Donnchadha, die den Laden 1879 eröffnete; führt ihn unter derselben Scheinfassade. Bestellt alles, was fehlt, bis zum nächsten Tag mit der Linie 2 und schreibt die Namen der Besteller mit Kreide an die Tafel, bis sie abgeholt haben.
 
@@ -46,7 +46,7 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 
 ### Hintergassen
 
-*Wohnhäuser in Gärten zwischen Fichten und Zitterpappeln, Schuppen dahinter, Spielplatz* *(Entwurf)*
+*Wohnhäuser in Gärten zwischen Fichten und Zitterpappeln, Schuppen dahinter, Spielplatz*
 
 **Rurik Olsen (17), Schüler am MacCorquodale-Gymnasium** — fährt jeden Morgen mit der Linie 2 in die Fischerwiek und spielt Gitarre in der Band im Jugendzentrum (Buch der Menschen Firbrook, Fischerwiek). Übt abends im Schuppen hinter dem Haus, und die halbe Hintergasse hört mit.
 

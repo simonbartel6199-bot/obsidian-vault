@@ -104,7 +104,7 @@ Im Februar 1999 ist das Dorf zwei Wochen lang von der Stadt abgeschnitten; die B
 | **Blandovikastraße** | Hauptstraße, 8 m, von der Landstraße bis zur Passstraße | Blandovika, die 842 bis 858 die Wege zum Kessel mit Steinwällen sperrte |
 | **Esunertosplatz** | Dorfplatz am Westende, an der Endhaltestelle | Esunertos aus dem Kessel, Anführer des Aufstands 1051 bis 1053 |
 | **Steinwallgasse** | nördliche Hintergasse, 5 m | den Steinwällen gegen den Raben |
-| **Morvengasse** | südliche Hintergasse, 5 m, mit Spielplatz *(Entwurf)* | Morven, der Hebamme aus dem Kessel, 1597 vor dem Scheiterhaufen gerettet |
+| **Morvengasse** | südliche Hintergasse, 5 m, mit Spielplatz | Morven, der Hebamme aus dem Kessel, 1597 vor dem Scheiterhaufen gerettet |
 | **Niallgasse** | erste Quergasse von Westen, kurz, 5 m | Niall, dem Bauern, der 1799 bis 1801 die Wege gegen die Truppen sperrte |
 | **MacIvergasse** | zweite Quergasse, 5 m | Fraser MacIver, der 1817 den ersten Erntewagen bekränzte |
 | **Hirtengasse** | dritte Quergasse, 5 m | den Hirten, die vor Senovira jeden Sommer kamen |
@@ -114,8 +114,8 @@ Im Februar 1999 ist das Dorf zwei Wochen lang von der Stadt abgeschnitten; die B
 
 | Teilgebiet | Was dort ist |
 |---|---|
-| **Hauptstraße** | Dorfplatz, Kirche, Rathaus, Feuerwehrhaus, Café, Laden, Kita *(Entwurf)*, Lodges; die Häuser stehen dicht, die Veranden zur Straße |
-| **Hintergassen** | Wohnhäuser in Gärten, weiter auseinander, mit Schuppen dahinter; Spielplatz *(Entwurf)* |
+| **Hauptstraße** | Dorfplatz, Kirche, Rathaus, Feuerwehrhaus, Café, Laden, Kita, Lodges; die Häuser stehen dicht, die Veranden zur Straße |
+| **Hintergassen** | Wohnhäuser in Gärten, weiter auseinander, mit Schuppen dahinter; Spielplatz |
 | **Höfe** | fünf Ranches am Ortsrand mit Scheune, Stall und Koppeln, zum Ortsinneren gedreht |
 
 **Im Kern wohnt man an der Straße, in den Hintergassen am Garten.** An der Hauptstraße stehen die Häuser mit 8 bis 14 m Abstand, die Veranda keine 6 m vom Gehweg; wer vorbeigeht, wird gegrüßt. In den Hintergassen stehen die Häuser weiter zurück, zwischen Fichten und Zitterpappeln. An den Ranches hört das Dorf auf und die Weide beginnt.
@@ -142,7 +142,7 @@ Im Februar 1999 ist das Dorf zwei Wochen lang von der Stadt abgeschnitten; die B
 |---|---|---|
 | Rathaus der Ortsgemeinde mit Sprechstunde der Stadt einmal die Woche | Dorfplatz (GF DK-03) | Ortsbürgermeisterin Aisling Lapointe (49), fraktionslos; Rat mit 8 gewählten Mitgliedern |
 | katholische Pfarrkirche | Blandovikastraße (GF DK-02) | Pfarrer Conor Lessard (47) |
-| Kita | Blandovikastraße *(Entwurf)* | Holly Brennan (34) |
+| Kita | Blandovikastraße | Holly Brennan (34) |
 | Tante-Emma-Laden für den täglichen Bedarf | Blandovikastraße (GF DK-06) | Maeve Ó Donnchadha (51) |
 | Café und Restaurant | Dorfplatz (GF DK-05) | Gilles Arsenault (44) |
 | Drei Gasthäuser mit Frühstückspension | Blandovikastraße (GF DK-07) | Fiona Landry (48), Iain Doucet (60), Bryony Mercer (36) |
