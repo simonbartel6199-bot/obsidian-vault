@@ -19,15 +19,15 @@ Winterturnier der Ritter, seit 1290
 - Ort: Unterstadt, Wiesen am Burghügel
 - Ausrichter: Ritterschaft vom Burghügel
 - Zum Winterturnier stehen die Pferde der Ritter in den Boxen; auf dem Dachboden hinter der Aufzugsgaube liegt die Rüstkammer des Ordens.
+- Beteiligte: Neelville → Burgherren auf dem Hügel; beim Winterturnier unter der Burg nach Regeln ausgetragen.
 - Beim Winterturnier unter der Burg wird das bis heute ausgetragen, nach Regeln.
 - Beim Winterturnier unter der Burg wird der alte Gegensatz nach Regeln ausgetragen.
 - Was das bedeutet: Die Burg auf dem Hügel, das Monument auf der Festwiese, das Winterturnier unter der Burg und eine Stadt, in der keltische und normannische Namen nebeneinander stehen.
 - Gäste und Betten stehen im Themenband Sehenswürdigkeiten und Tourismus, Gottesdienste im Einzelnen im Themenband Kirchen und Glaube, das Winterturnier im Vereinsbuch.
 - Die Pipe Band spielt zur Eröffnung, zum Sonnenfeuer und zum Winterturnier, das Kurorchester zum Ball im Kurhotel.
-- Viele Gäste bleiben bis Neujahr, und die Stadt ist voll: das Winterturnier, wenn es nicht schon vor Heiligabend war (Kap. 9), Eislaufen im Kurpark, Führungen auf der Burg, Kinderkino am Vormittag.
 
 ## Verbunden mit
-- [[Der Landfrieden (1290)]] · [[Burg (Unterstadt)]] · [[Unterstadt]] · [[Sonnenfeuer]]
+- [[Der Landfrieden (1290)]] · [[Burg (Unterstadt)]] · [[Unterstadt]] · [[Neelville]] · [[Sonnenfeuer]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -41,6 +41,8 @@ Winterturnier der Ritter, seit 1290
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Gälische Gesellschaft Firbrook]]
   - [[Buch_der_kleinen_Vereine#Ritterschaft vom Burghügel]]
+- [[Oeffentliches_Netz]]
+  - [[Oeffentliches_Netz#3.2 · Neelville]]
 - [[Ortsband_Neelville]]
   - [[Ortsband_Neelville#1253 und 1388 — Niederlage und Verrat]]
   - [[Ortsband_Neelville#8 · Beziehungen]]

@@ -19,11 +19,11 @@ Auf dem Markt der Stadt ist es Brauch, im Herbst den besten Käse des Tals zu k�
 - Beim Turnier im Winter, beim Käsepreis im Herbst und auf der Festwiese um das Monument der Totenmatten wird der alte Streit noch jedes Jahr ausgetragen, mit Lachen und nach Regeln.
 - Der Käsepreis folgt seit 1220 derselben Ordnung.
 - Ole Ek und Franz Ohse stellen beim Käsepreis ihre Laibe so weit auseinander, wie die Gildenordnung es erlaubt.
+- Beteiligte: fünf Höfe → Hofläden, Café Vidal, Wochenmarkt der Stadt, Molkerei der Höfe für die Milch, die sie nicht verkäsen; Vorland ↔ Kessel beim Käsepreis auf dem Herbstmarkt.
+- Was geschehen ist: Beim Käsepreis auf dem Herbstmarkt gewinnt das Vorland; ein Ritter vom Kessel verspottet den Käse, einer vom Vorland antwortet mit Spott über den Kessel; Käsereien brennen, neunzehn Tote in einem Jahr.
 - Beim Käsepreis auf dem Herbstmarkt richtet seit der Käsefehde von 1219 eine Jury aus der Stadt, damit keine der beiden Seiten über die andere urteilt, und jeder weiß warum.
 - Am Stand der Jury aus der Stadt wird der Käsepreis vergeben, und die Leute aus Neelville und die aus dem Kessel stehen nebeneinander und spotten.
 - Vorland und Kessel: Spott über den Käse der anderen, seit 1219; beim Käsepreis richtet deshalb eine Jury aus der Stadt.
-- Hier lebt die alte Rivalität von Vorland und Kessel weiter, als Spott über den Käse der anderen; beim Käsepreis auf dem Herbstmarkt richtet seit der Käsefehde eine Jury aus der Stadt, damit keine der beiden Seiten über die andere urteilt.
-- Noémie Gillis (41), Schäferin und Käserin — melkt Schafe und macht daraus einen weichen Käse, der seit zwei Jahren beim Käsepreis antritt und dort schon zweimal Dritter wurde.
 
 ## Verbunden mit
 - [[Die Käsefehde (1219)]] · [[Neelville]] · [[Solène Guérin]] · [[Noémie Gillis]] · [[Marit Ek]] · [[Monument der Totenmatten (Kirchacker)]] · [[Ole Ek]] · [[Franz Ohse]] · [[Vorland]] · [[Totenmatten (Tal)]]
@@ -42,6 +42,8 @@ Auf dem Markt der Stadt ist es Brauch, im Herbst den besten Käse des Tals zu k�
   - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Käsergilde vom Tal]]
+- [[Oeffentliches_Netz]]
+  - [[Oeffentliches_Netz#3.2 · Neelville]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Was die Stadt über ihre Geschichte weiß]]
   - [[Stadtbuch#Ein Herbsttag · der Bauer vom Kartoffelhof]]

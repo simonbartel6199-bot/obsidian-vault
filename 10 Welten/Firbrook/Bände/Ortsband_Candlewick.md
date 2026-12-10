@@ -136,7 +136,7 @@ Ruth MacEachern, Lehrerin an der kleinen Schule des Orts, räumt mit ein paar al
 
 | Einrichtung | Wo | Leitung |
 |---|---|---|
-| Rathaus der Ortsgemeinde im Obergeschoss des General Store, Sprechstunde der Stadt einmal im Monat | Main Street, Platz | Ortsbürgermeister Gethin Rowlands (58), fraktionslos |
+| Rathaus der Ortsgemeinde im Obergeschoss des General Store, Sprechstunde der Stadt einmal im Monat | Main Street, Platz | Ortsbürgermeister Gethin Rowlands (58), fraktionslos; Rat mit 6 gewählten Mitgliedern |
 | evangelische Kirche | Terrassenstraße (GF BS-03) | Pastorin Rhian Prosser (44) |
 | General Store mit Post und Café | Main Street, Platz (GF BS-01) | Tegan Hynes (39) |
 | Hotel mit Saloon-Bar und Zimmern | Main Street, Platz am Seeufer (GF BS-04) | Megan Sutherland (51) |

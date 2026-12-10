@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Ritter Néel", "FB-P-00155"]
 zeit: "1150–1906 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Ortsband_Neelville", "Ortsnamenregister", "Terminregister", "Themenband_Sehenswuerdigkeiten_und_Tourismus"]
+quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Oeffentliches_Netz", "Ortsband_Neelville", "Ortsnamenregister", "Terminregister", "Themenband_Sehenswuerdigkeiten_und_Tourismus"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Néel
@@ -27,7 +27,7 @@ Der erste und bekannteste von ihnen ist Néel, der ein Lehen im Vorland erhält 
 - Hamon, der Sohn des Néel, besitzt den größten Stier im Tal, ein schwarzes Tier, das man bis zum Kessel brüllen hört.
 - Josce aus dem Haus des Néel antwortet, im Kessel könne man Käse und Ziegen ohnehin nicht unterscheiden.
 - Aelis, die Tochter des Waleran aus dem Haus des Néel, wird mit Segovesos verheiratet, einem Ritter aus dem Kessel.
-- … weitere 21 Stellen in den Fundstellen
+- … weitere 22 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Herluin]] · [[Waleran]] · [[Turold]] · [[Segovesos]] · [[Josce]] · [[Isabeau Fitz-Néel]] · [[Hugues Fitz-Néel]] · [[Hamon]] · [[Fouque]] · [[Eporedorix]] · [[Aelis]] · [[Vorland]] · [[Neelville]]
@@ -47,6 +47,7 @@ Der erste und bekannteste von ihnen ist Néel, der ein Lehen im Vorland erhält 
 - [[Geschichtsbuch#Das Monument (1353)]]
 - [[Geschichtsbuch#Der Verrat am Salzpass (1388)]]
 - [[Geschichtsbuch#Die Bergrennen (ab 1905)]]
+- [[Oeffentliches_Netz#3.2 · Neelville]]
 - [[Ortsband_Neelville#1 · Überblick]]
 - [[Ortsband_Neelville#Um 1150 — Das Lehen des Néel]]
 - [[Ortsband_Neelville#1253 und 1388 — Niederlage und Verrat]]

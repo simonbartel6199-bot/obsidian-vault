@@ -26,7 +26,7 @@ Neelville liegt auf der besten Weide des Tals, gerodet von einer Familie, die de
 - Anlageform: Haufendorf um einen Anger
 
 ## Verbunden mit
-- Straßen und Plätze: [[Bahnweg]] · [[Brandgasse]] · [[Burggasse]] · [[Dagodubnosstraße]] · [[Eyvindgasse]] · [[Käsergasse]] · [[Matugenaplatz]] · [[Néelring]] · [[Rabengasse]] · [[Schneisenweg]] · [[Sigríðgasse]] · [[Turoldgasse]] · [[Vorland]] · [[Lichter an den Pestgräbern]] · [[Burgfest in Caisteal Nèill]]
+- Straßen und Plätze: [[Bahnweg]] · [[Brandgasse]] · [[Burggasse]] · [[Dagodubnosstraße]] · [[Eyvindgasse]] · [[Käsergasse]] · [[Matugenaplatz]] · [[Néelring]] · [[Rabengasse]] · [[Schneisenweg]] · [[Sigríðgasse]] · [[Turoldgasse]] · [[Vorland]] · [[Winterturnier der Ritter]] · [[Lichter an den Pestgräbern]] · [[Burgfest in Caisteal Nèill]]
 - Organisationen: [[Freiwillige Feuerwehr Neelville]] · [[Rettungsdienst der Stadt]] · [[Stadtverwaltung Firbrook]] · [[Stadtwerke]]
 - Bauwerke: [[Café und Restaurant (Neelville)]] · [[Caisteal Nèill (Neelville)]] · [[Das Bauerndorf mit seinen Bauernhöfen und Hofläden (Neelville)]] · [[Feuerwehrhaus (Neelville)]] · [[Kirche mit Kirchhof (Neelville)]] · [[Rathaus (Neelville)]]
 
@@ -52,6 +52,8 @@ Neelville liegt auf der besten Weide des Tals, gerodet von einer Familie, die de
   - [[Fuhrparkdokument_Feuerwehr#8 · Dorfwehr Neelville]]
 - [[Fuhrparkdokument_Rettungsdienst]]
   - [[Fuhrparkdokument_Rettungsdienst#NKTW · System Strobel Typ B · 3 Fahrzeuge · 2/84-1 · 3/84-1 · 4/84-1 · 2023 · Glenhaven, Neelville, Candlewick]]
+- [[Oeffentliches_Netz]]
+  - [[Oeffentliches_Netz#3.2 · Neelville]]
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#Zu Neelville: Spott und Hilfe]]
 - [[Stadtbuch]]

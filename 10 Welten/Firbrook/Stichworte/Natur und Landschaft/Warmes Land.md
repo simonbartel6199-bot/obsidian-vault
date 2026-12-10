@@ -32,6 +32,8 @@ Hügelland vor der Enge · Süden vor dem Sonnenfenster, mit Neelville
 - [[Buch_der_Menschen_Doerfer]]
   - [[Buch_der_Menschen_Doerfer#Anger]]
   - [[Buch_der_Menschen_Doerfer#Höfe]]
+- [[Oeffentliches_Netz]]
+  - [[Oeffentliches_Netz#3.2 · Neelville]]
 - [[Ortsband_Neelville]]
   - [[Ortsband_Neelville#1 · Überblick]]
   - [[Ortsband_Neelville#Verkehr]]

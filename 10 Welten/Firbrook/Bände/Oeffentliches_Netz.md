@@ -221,7 +221,7 @@ Ihre Anliegen kommen über die Fraktionen in den Rat. Die **Altstadt** will blei
 
 Jede Ortsgemeinde hat ihren Rat und ihre Ortsbürgermeisterin oder ihren Ortsbürgermeister, alle fraktionslos; die Verwaltung führt die Stadt nach den Beschlüssen der Räte (Kapitel 2.2, V5).
 
-### 3.1 · Glenhaven *(Entwurf)*
+### 3.1 · Glenhaven
 
 **Die Akteure.**
 
@@ -290,6 +290,69 @@ Jede Ortsgemeinde hat ihren Rat und ihre Ortsbürgermeisterin oder ihren Ortsbü
 - **Wer beteiligt war:** Deirdre Ó Laoghaire und die Höfe des Kessels, der Automobilclub Salzpass unter Präsident Ludwig Hartmann, die Stadt, die Ortsgemeinde.
 - **Was seither offen ist:** wer die Brandstifter von 1970 waren. *(offen)*
 
+### 3.2 · Neelville *(Entwurf)*
+
+**Die Akteure.**
+
+| Name | Art | Rolle im Netz |
+|---|---|---|
+| **Henrik Brodersen** (54) | Mandat und Betrieb | Ortsbürgermeister, fraktionslos; **Doppelrolle**: Milchbauer im Nebenerwerb mit ein paar Kühen im Stadel am Anger; leitet den Rat wie eine Versammlung in der Stube, keine Sitzung länger als eine Stunde |
+| **Rat der Ortsgemeinde** | Mandat | **12** gewählte Mitglieder und der Ortsbürgermeister; tagt im Rathaus am Anger |
+| **Céline Faure** (47) | Amt | Gemeindesekretärin; führt die Akten der Ortsgemeinde und die Sprechstunde der Stadt, weiß, welcher Hof welches Stück Wiese seit wann hat |
+| **Fünf Höfe** Marit Ek (48), Florent Masson (41), Estelle Roche, Torin Lambert, Ivar Brun (31) | Eigentum und Betrieb | Milchkühe, Rinder, Schafe, Hühner auf der besten Weide des Tals; zwei Hofläden (Ek, Masson); im Keller des Hofs Ek reift der Almkäse des Warmen Landes |
+| **Almgenossenschaft Warmes Land** | Verband | 9 Mitglieder, 680 Kuhrechte; Viehscheid am dritten Samstag im September auf dem Matugenaplatz |
+| **Käsergilde vom Tal** | Verband | richtet den Käsepreis aus, beruft die Jury aus der Stadt, siegelt die Laibe; Gildenmeister immer aus der Stadt |
+| **Amaury Fitz-Néel** (63) | Eigentum | Nachfahre des Hauses Néel, größtes Haus am Anger; bezahlt das Burgfest zu einem guten Teil selbst |
+| **Nadège Roussel** (45) | Amt | Führerin an der Burgruine *Caisteal Nèill* im Auftrag der Ortsgemeinde; richtet mit Fitz-Néel das Burgfest aus |
+| **Leif Ohrt** (58) | Amt und Betrieb | Wehrführer; **Doppelrolle**: Zimmermann mit eigener Zimmerei, pflegt die Blockbau-Obergeschosse und liefert Holzarbeit aus dem Tal (Kapitel 2.4, W3) |
+| **Mireille Vidal** (60) | Betrieb | Café und Restaurant am Anger mit Gastgarten; kauft den Käse bei den Eks |
+
+**Die politischen Achsen.**
+
+**NV1 · Neelville und die Umlage**
+- **Beteiligte:** Rat der Ortsgemeinde → Kämmerei der Stadt; im Stadtrat Die Dörfer in der Stadt (3) an der Seite der Dörfer (Kapitel 2.2, G2).
+- **Woran sie hängt:** an der Haushaltssatzung der Stadt und an der Sprechstunde einmal die Woche im Rathaus am Anger.
+- **Stabilität:** sehr stabil; jedes Jahr neu verhandelt, jedes Jahr mit einem Kompromiss beendet.
+- **Wirkung:** ermöglicht dem Dorf, seine Eigenständigkeit jedes Jahr vorzurechnen; Brodersen sagt über die Stadt: „Wir brauchen sie, aber sie braucht uns mehr.“
+
+**NV2 · Das Vorland und die Burg**
+- **Beteiligte:** Neelville → Burgherren auf dem Hügel; beim Winterturnier unter der Burg nach Regeln ausgetragen.
+- **Woran sie hängt:** an Matugenas Zoll, an der Niederlage von 1253 und am Verrat von 1388; bei Festen grüßt man mit einem Nicken, nicht mit einer Verbeugung.
+- **Stabilität:** sehr stabil.
+- **Wirkung:** ermöglicht einen alten Gegensatz, der seinen festen Platz im Jahr hat.
+
+**NV3 · Der Rat im Dorf**
+- **Beteiligte:** Henrik Brodersen ↔ Rat der Ortsgemeinde; Céline Faure sitzt im Rathaus neben ihm.
+- **Woran sie hängt:** an der Stube im Rathaus, dem Käse auf dem Tisch und der Stunde, die keine Sitzung überschreitet.
+- **Stabilität:** sehr stabil.
+- **Wirkung:** ermöglicht kurze Beschlüsse.
+
+**Die wirtschaftlichen Achsen.**
+
+**NVW1 · Käse aus dem Vorland** *(Versorgung, Konkurrenz)*
+- **Beteiligte:** fünf Höfe → Hofläden, Café Vidal, Wochenmarkt der Stadt, Molkerei der Höfe für die Milch, die sie nicht verkäsen; Vorland ↔ Kessel beim Käsepreis auf dem Herbstmarkt.
+- **Woran sie hängt:** an der Käsefehde von 1219 und an der Ordnung der Käsergilde seit 1220.
+- **Stabilität:** sehr stabil; der Wettstreit ist jedes Jahr neu, die Ordnung bleibt.
+- **Wirkung:** ermöglicht den berühmtesten Käse des Tals; auf dem Wochenmarkt stehen Ek und Ohse so weit auseinander wie möglich.
+
+**NVW2 · Die Höfe tragen das Dorf** *(rein wirtschaftlich)*
+- **Beteiligte:** fünf Höfe und die Familien mit Nebenerwerb → Dorf; Zimmerei, Lüftlmalerin, Hufschmied und Landmaschinenwerkstatt arbeiten für die Höfe.
+- **Woran sie hängt:** an der Weide des Vorlands; nur etwa ein Viertel der Erwerbstätigen pendelt mit RB und Regionalbus in die Stadt.
+- **Stabilität:** sehr stabil.
+- **Wirkung:** ermöglicht ein Dorf, das weniger von der Stadt abhängt als die anderen beiden.
+
+**NVW3 · Dampfzug, Burgfest und Gäste** *(rein wirtschaftlich)*
+- **Beteiligte:** Dampfzug → Haltepunkt → Anger, Café, Hofläden, *Caisteal Nèill*; Fitz-Néel und Roussel → Burgfest mit Markt und Ritterspielen; im Advent acht Buden am Anger.
+- **Woran sie hängt:** an den Fahrten des Dampfzugs im Sommer sonntags und im Advent an allen Wochenenden.
+- **Stabilität:** stabil.
+- **Wirkung:** ermöglicht den Höfen und dem Café Einnahmen an den Wochenenden.
+
+**Der Ursprungsanker: die Käsefehde von 1219.**
+- **Datum:** 1219.
+- **Was geschehen ist:** Beim Käsepreis auf dem Herbstmarkt gewinnt das Vorland; ein Ritter vom Kessel verspottet den Käse, einer vom Vorland antwortet mit Spott über den Kessel; Käsereien brennen, neunzehn Tote in einem Jahr. Seitdem kommt die Jury aus der Stadt, 1220 gründet der Fürst die Käsergilde.
+- **Wer beteiligt war:** die Ritter und Höfe von Vorland und Kessel, der Fürst.
+- **Was seither offen ist:** welcher Käse der beste ist; die Frage wird jedes Jahr auf dem Herbstmarkt neu entschieden.
+
 ---
 
-*(Weitere Kapitel folgen: 3.2 Neelville, 3.3 Candlewick, 4 Zwischen den Ebenen, 5 Bewusst offen gelassen.)*
+*(Weitere Kapitel folgen: 3.3 Candlewick, 4 Zwischen den Ebenen, 5 Bewusst offen gelassen.)*

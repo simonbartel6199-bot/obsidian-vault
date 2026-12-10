@@ -31,6 +31,8 @@ der Anger in der Mitte
   - [[Gebaeudefuehrer#DV-03 · Rathaus · C]]
   - [[Gebaeudefuehrer#DV-04 · Feuerwehrhaus · C]]
   - [[Gebaeudefuehrer#DV-05 · Café und Restaurant · C]]
+- [[Oeffentliches_Netz]]
+  - [[Oeffentliches_Netz#3.2 · Neelville]]
 - [[Terminregister]]
   - [[Terminregister#Herbst]]
 - [[Themenband_Kirchen_und_Glaube]]

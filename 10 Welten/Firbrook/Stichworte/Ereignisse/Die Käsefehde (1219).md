@@ -34,6 +34,8 @@ Die Käsefehde: Beim Käsepreis auf dem Herbstmarkt gewinnt das Vorland; ein Rit
   - [[Geschichtsbuch#Die Totenmatten (1253)]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Käsergilde vom Tal]]
+- [[Oeffentliches_Netz]]
+  - [[Oeffentliches_Netz#3.2 · Neelville]]
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#Zu Neelville: Spott und Hilfe]]
 - [[Ortsband_Neelville]]
