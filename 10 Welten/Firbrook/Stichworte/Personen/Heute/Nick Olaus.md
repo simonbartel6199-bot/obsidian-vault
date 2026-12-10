@@ -7,7 +7,7 @@ aliases: ["FB-P-00735"]
 alter: 61
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Weihnachten_und_Advent", "Viertelband_Ost"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Nick Olaus
@@ -15,15 +15,18 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-61 Jahre · Rentner · Eannaplatz und Feldkirche · Kirchacker
+61 Jahre · Rentner · 6 · Eannaplatz und Feldkirche · Kirchacker
 
 ## Stichworte
 - war Postbote, bis der Dorfladen die Post übernahm, und ist seitdem jeden Advent der Nikolaus am Eannaplatz, mit echtem Bart
 - Den Witz über seinen Namen kennt er; er sagt, er habe den Namen zuerst gehabt
+- Kirchacker, Eannaplatz
+- der Nikolaus kommt mit echtem Bart und Äpfeln für die Kinder
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Laurie Atkinson]] · [[Rhian Llewellyn]] · [[Sinéad Farrell]] · [[Eannaplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]
+- [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
 - [[Viertelband_Ost#13 · Menschen]]

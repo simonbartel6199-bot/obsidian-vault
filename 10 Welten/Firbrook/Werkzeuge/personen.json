@@ -26744,6 +26744,174 @@
   "art": "zelle"
  },
  {
+  "name": "Amélie Aubert",
+  "alter": 39,
+  "rolle": "1",
+  "text": "Neustadt, In den Gassen · die Kinder ziehen die erste Kerze des Kalenders; Eröffnung mit allen Gemeinden",
+  "band": "Themenband_Weihnachten_und_Advent",
+  "abschnitt": "9 · Bräuche",
+  "kopf": [
+   "Teil III · Die Stadt im Advent",
+   "9 · Bräuche"
+  ],
+  "zeile": 379,
+  "art": "zelle"
+ },
+ {
+  "name": "Tjark Eriksson",
+  "alter": 36,
+  "rolle": "3",
+  "text": "Fischerwiek, Altwiek · Glühwein und warmer Räucherfisch vor der Räucherkate",
+  "band": "Themenband_Weihnachten_und_Advent",
+  "abschnitt": "9 · Bräuche",
+  "kopf": [
+   "Teil III · Die Stadt im Advent",
+   "9 · Bräuche"
+  ],
+  "zeile": 381,
+  "art": "zelle"
+ },
+ {
+  "name": "Finola MacLean",
+  "alter": 36,
+  "rolle": "4",
+  "text": "Gartenfeld, am Rand · Barbarazweige schneiden und mitnehmen",
+  "band": "Themenband_Weihnachten_und_Advent",
+  "abschnitt": "9 · Bräuche",
+  "kopf": [
+   "Teil III · Die Stadt im Advent",
+   "9 · Bräuche"
+  ],
+  "zeile": 382,
+  "art": "zelle"
+ },
+ {
+  "name": "Nick Olaus",
+  "alter": 61,
+  "rolle": "6",
+  "text": "Kirchacker, Eannaplatz · der Nikolaus kommt mit echtem Bart und Äpfeln für die Kinder",
+  "band": "Themenband_Weihnachten_und_Advent",
+  "abschnitt": "9 · Bräuche",
+  "kopf": [
+   "Teil III · Die Stadt im Advent",
+   "9 · Bräuche"
+  ],
+  "zeile": 384,
+  "art": "zelle"
+ },
+ {
+  "name": "Gwyneth Morrison",
+  "alter": 66,
+  "rolle": "7",
+  "text": "Unterstadt, Steinhäuser · Tee in der Strickstube, Lieder am offenen Fenster",
+  "band": "Themenband_Weihnachten_und_Advent",
+  "abschnitt": "9 · Bräuche",
+  "kopf": [
+   "Teil III · Die Stadt im Advent",
+   "9 · Bräuche"
+  ],
+  "zeile": 385,
+  "art": "zelle"
+ },
+ {
+  "name": "Annette Coates",
+  "alter": 61,
+  "rolle": "9",
+  "text": "Fischerwiek, Bunte Reihe · eine Geschichte am Webstuhl, Bratäpfel",
+  "band": "Themenband_Weihnachten_und_Advent",
+  "abschnitt": "9 · Bräuche",
+  "kopf": [
+   "Teil III · Die Stadt im Advent",
+   "9 · Bräuche"
+  ],
+  "zeile": 387,
+  "art": "zelle"
+ },
+ {
+  "name": "Glenn Heathcote",
+  "alter": 52,
+  "rolle": "11",
+  "text": "Klosterbrunn, Cottages · Maronen im Hof, für jedes Kind ein Glücksbringer",
+  "band": "Themenband_Weihnachten_und_Advent",
+  "abschnitt": "9 · Bräuche",
+  "kopf": [
+   "Teil III · Die Stadt im Advent",
+   "9 · Bräuche"
+  ],
+  "zeile": 389,
+  "art": "zelle"
+ },
+ {
+  "name": "Gráinne Turcotte",
+  "alter": 58,
+  "rolle": "13",
+  "text": "Kirchacker, Holzhäuser · Ziegen im Stall, Kakao mit Ziegenmilch",
+  "band": "Themenband_Weihnachten_und_Advent",
+  "abschnitt": "9 · Bräuche",
+  "kopf": [
+   "Teil III · Die Stadt im Advent",
+   "9 · Bräuche"
+  ],
+  "zeile": 391,
+  "art": "zelle"
+ },
+ {
+  "name": "Blair Lindsay",
+  "alter": 31,
+  "rolle": "14",
+  "text": "Neustadt, Speicherufer · Atelier offen, die Kinder malen Sterne für die Fenster",
+  "band": "Themenband_Weihnachten_und_Advent",
+  "abschnitt": "9 · Bräuche",
+  "kopf": [
+   "Teil III · Die Stadt im Advent",
+   "9 · Bräuche"
+  ],
+  "zeile": 392,
+  "art": "zelle"
+ },
+ {
+  "name": "Bríd Daly",
+  "alter": 76,
+  "rolle": "15",
+  "text": "Gartenfeld, Kanalviertel · Weihnachtslieder auf der Fiedel am Fenster über der Gracht",
+  "band": "Themenband_Weihnachten_und_Advent",
+  "abschnitt": "9 · Bräuche",
+  "kopf": [
+   "Teil III · Die Stadt im Advent",
+   "9 · Bräuche"
+  ],
+  "zeile": 393,
+  "art": "zelle"
+ },
+ {
+  "name": "Roy Crabtree",
+  "alter": 66,
+  "rolle": "17",
+  "text": "Klosterbrunn, Kurviertel · die Pferde im Stall, Glühwein am Tor",
+  "band": "Themenband_Weihnachten_und_Advent",
+  "abschnitt": "9 · Bräuche",
+  "kopf": [
+   "Teil III · Die Stadt im Advent",
+   "9 · Bräuche"
+  ],
+  "zeile": 395,
+  "art": "zelle"
+ },
+ {
+  "name": "Albert Peverel",
+  "alter": 76,
+  "rolle": "19",
+  "text": "Kirchacker, Fachwerkviertel · Geschichten aus der Stadt vor seinem Haus",
+  "band": "Themenband_Weihnachten_und_Advent",
+  "abschnitt": "9 · Bräuche",
+  "kopf": [
+   "Teil III · Die Stadt im Advent",
+   "9 · Bräuche"
+  ],
+  "zeile": 397,
+  "art": "zelle"
+ },
+ {
   "name": "Maryse Aziz",
   "alter": 59,
   "rolle": "Vorstand",

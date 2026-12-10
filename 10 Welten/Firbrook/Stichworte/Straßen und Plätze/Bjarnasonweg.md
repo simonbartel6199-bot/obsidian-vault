@@ -43,5 +43,7 @@ die Wohnstraße, an der die ersten Holzhäuser stehen
 - [[Themenband_Kitas]]
   - [[Themenband_Kitas#2 · Die Kitas der Stadt]]
   - [[Themenband_Kitas#7 · Was quer liegt]]
+- [[Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#7 · Kirchacker]]

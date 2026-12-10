@@ -7,7 +7,7 @@ aliases: ["FB-P-00217"]
 alter: 39
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Weihnachten_und_Advent", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Amélie Aubert
@@ -15,15 +15,18 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-39 Jahre · Kerzenzieherei Aubert · In den Gassen · Neustadt
+39 Jahre · Kerzenzieherei Aubert · 1 · In den Gassen · Neustadt
 
 ## Stichworte
 - in der Zunftgasse, zieht Bienenwachs- und Adventskerzen
 - Im Advent stehen Kinder an ihren Wachsbädern; jedes zieht seine erste Kerze selbst, und keine ist gerade
+- Neustadt, In den Gassen
+- die Kinder ziehen die erste Kerze des Kalenders; Eröffnung mit allen Gemeinden
 
 ## Verbunden mit
 - [[Neustadt]] · [[Zunftgasse]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]
+- [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
 - [[Viertelband_Altstadt#13 · Menschen]]

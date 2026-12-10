@@ -7,7 +7,7 @@ aliases: ["FB-P-00460"]
 alter: 52
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Weihnachten_und_Advent", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Glenn Heathcote
@@ -15,15 +15,18 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Bezirksschornsteinfeger · Cottages · Klosterbrunn
+52 Jahre · Bezirksschornsteinfeger · 11 · Cottages · Klosterbrunn
 
 ## Stichworte
 - kehrt die Kamine von Klosterbrunn, in fast jedem Haus einen Holz- oder Kachelofen, und klettert dafür über mehr Steinplattendächer als jeder andere in der Stadt
 - Bringt zum Neujahr jedem Haus ein kleines Kleeblatt aus Blech
+- Klosterbrunn, Cottages
+- Maronen im Hof, für jedes Kind ein Glücksbringer
 
 ## Verbunden mit
 - [[Klosterbrunn]] · [[Neujahrsgeläut]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]
+- [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
 - [[Viertelband_Nordwest#13 · Menschen]]

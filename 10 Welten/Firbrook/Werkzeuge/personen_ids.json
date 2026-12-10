@@ -2172,7 +2172,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Amélie Aubert.md",
    "geburtsjahr": 1987,
    "zeit": null,
-   "rolle": "Kerzenzieherei Aubert; In den Gassen",
+   "rolle": "Kerzenzieherei Aubert; 1; In den Gassen",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -2262,7 +2262,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Annette Coates.md",
    "geburtsjahr": 1965,
    "zeit": null,
-   "rolle": "Weberin im Nebenhaus; Bunte Reihe",
+   "rolle": "Weberin im Nebenhaus; 9; Bunte Reihe",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -2642,7 +2642,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Blair Lindsay.md",
    "geburtsjahr": 1995,
    "zeit": null,
-   "rolle": "Malerin; Am Speicherufer",
+   "rolle": "Malerin; 14; Am Speicherufer",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -2792,7 +2792,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Bríd Daly.md",
    "geburtsjahr": 1950,
    "zeit": null,
-   "rolle": "Musikerin; Im Kanalviertel",
+   "rolle": "Musikerin; 15; Im Kanalviertel",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -4243,7 +4243,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Finola MacLean.md",
    "geburtsjahr": 1990,
    "zeit": null,
-   "rolle": "Gärtnerei MacLean; Im Wohngebiet am Rand",
+   "rolle": "Gärtnerei MacLean; 4; Im Wohngebiet am Rand",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -4603,7 +4603,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Glenn Heathcote.md",
    "geburtsjahr": 1974,
    "zeit": null,
-   "rolle": "Bezirksschornsteinfeger; Cottages",
+   "rolle": "Bezirksschornsteinfeger; 11; Cottages",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -4763,7 +4763,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gwyneth Morrison.md",
    "geburtsjahr": 1960,
    "zeit": null,
-   "rolle": "Strickerin; Steinhäuser",
+   "rolle": "Strickerin; 7; Steinhäuser",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -7355,7 +7355,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Nick Olaus.md",
    "geburtsjahr": 1965,
    "zeit": null,
-   "rolle": "Rentner; Eannaplatz und Feldkirche",
+   "rolle": "Rentner; 6; Eannaplatz und Feldkirche",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -8155,7 +8155,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Roy Crabtree.md",
    "geburtsjahr": 1960,
    "zeit": null,
-   "rolle": "Kutscher des Pferdeomnibus; Kurviertel",
+   "rolle": "Kutscher des Pferdeomnibus; 17; Kurviertel",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -9095,7 +9095,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Tjark Eriksson.md",
    "geburtsjahr": 1990,
    "zeit": null,
-   "rolle": "Räucherei Eriksson; Altwiek",
+   "rolle": "Räucherei Eriksson; 3; Altwiek",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -13409,7 +13409,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Ziegenhalterin; Hof Turcotte; Holzhäuser und Höfe"
+   "rolle": "Ziegenhalterin; Hof Turcotte; 13; Holzhäuser und Höfe"
   },
   {
    "id": "FB-P-01340",
@@ -13699,7 +13699,7 @@
    "geburtsjahr": 1950,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bürgermeister a. D; Fachwerkviertel"
+   "rolle": "Bürgermeister a. D; 19; Fachwerkviertel"
   },
   {
    "id": "FB-P-01369",

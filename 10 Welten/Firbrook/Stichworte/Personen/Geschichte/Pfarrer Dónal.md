@@ -43,6 +43,7 @@ Kirchenchor St. Dónal der Unterstadt
 - [[Terminregister#Frühling]]
 - [[Themenband_Kirchen_und_Glaube#Die Kirche der Unterstadt]]
 - [[Themenband_Kirchen_und_Glaube#Kirchenmusik]]
+- [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
 - [[Themenband_Weihnachten_und_Advent#10 · Musik und Kirche]]
 - [[Viertelband_Nord#1378–1412 · Die Kirche der Unterstadt]]
 - [[Viertelband_Nord#Die Straßen]]

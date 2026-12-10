@@ -444,6 +444,8 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 #### Den ganzen Advent über
 
+**1. bis 24. Dezember, täglich 18 Uhr — Der lebendige Adventskalender: jeden Abend ein Fenster bei einem Haus, einer Werkstatt oder einem Verein (Plan im Themenband Weihnachten und Advent, Kapitel 9)** · wechselnd in der Stadt · die Kirchengemeinden der Stadt · *fest* · für alle *(Entwurf)*
+
 **Im Advent — Weihnachtsschmuck in der ganzen Stadt; Weihnachtsbäume, Girlanden und Kränze an Rathaus, Bibliothek, Bahnhof und Krankenhaus; Bäume und Licht an Arena, Stadion und Rennstrecke** · ganze Stadt · Stadt und die jeweiligen Häuser · *beweglich*
 
 **Im Advent — Advent an der Kathedrale: Girlanden, Sterne in den Tambourfenstern, Adventskranz unter der Kuppel, der zweite Weihnachtsbaum der Stadt im Chorhaupt, Krippe mit Verkündigung und Herbergssuche; Führungen zu Baum und Krippe** · Kathedrale · Kathedrale · *beweglich* · für alle

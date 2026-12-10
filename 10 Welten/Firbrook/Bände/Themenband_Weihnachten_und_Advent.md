@@ -372,6 +372,35 @@ Die Bäume kommen Ende November nach dem Fällen im Stadtwald in die Stadt. Alle
 
 **Das Lied der Säumer.** Jeden Abend um sechs spielt das Glockenspiel der Kathedrale Weihnachtslieder über den Hauptplatz, zum Schluss das Lied der Säumer, und die Leute bleiben auf dem Markt stehen, bis es verklungen ist.
 
+**Der lebendige Adventskalender.** *(Entwurf)* Die Kirchengemeinden der Stadt richten ihn gemeinsam aus: die Kathedrale St. Nikolaus, die Kirche der Unterstadt, die Gärtnerkirche, die Feldkirche und die Freie evangelische Gemeinde. Vom 1. bis zum 23. Dezember öffnet jeden Abend um 18 Uhr ein Haus, eine Werkstatt oder ein Verein in der Stadt ein geschmücktes Fenster mit der Zahl des Tages. Ein Lied, eine kurze Geschichte oder ein Gebet, danach etwas Warmes und ein kleines Erlebnis; nach einer halben Stunde ist es vorbei. Wer etwas mitbringt, legt es in den Korb für den Speicherbrauch. Den Plan hängen die Gemeinden im November in den Kirchen aus.
+
+| Tag | Wo | Gastgeber | Was es gibt |
+|---|---|---|---|
+| 1 | Neustadt, In den Gassen | Amélie Aubert (39), Kerzenzieherei Aubert | die Kinder ziehen die erste Kerze des Kalenders; Eröffnung mit allen Gemeinden |
+| 2 | Gartenfeld | Kleingartenverein Firbrook | Feuerkorb und Kinderpunsch vor dem Vereinshaus |
+| 3 | Fischerwiek, Altwiek | Tjark Eriksson (36), Räucherei Eriksson | Glühwein und warmer Räucherfisch vor der Räucherkate |
+| 4 | Gartenfeld, am Rand | Finola MacLean (36), Gärtnerei MacLean | Barbarazweige schneiden und mitnehmen |
+| 5 | Klosterbrunn | Imkerverein Firbrook und Tal | Met, Honigmilch und Kerzen aus Bienenwachs |
+| 6 | Kirchacker, Eannaplatz | Nick Olaus (61), Rentner | der Nikolaus kommt mit echtem Bart und Äpfeln für die Kinder |
+| 7 | Unterstadt, Steinhäuser | Gwyneth Morrison (66), Strickerin | Tee in der Strickstube, Lieder am offenen Fenster |
+| 8 | Neustadt, Untertorstraße | Turmverein | Glühwein am Fuß des Roten Turms und die Geschichte des Turms |
+| 9 | Fischerwiek, Bunte Reihe | Annette Coates (61), Weberin | eine Geschichte am Webstuhl, Bratäpfel |
+| 10 | Gartenfeld, Lokschuppen | Eisenbahnfreunde Firbrook | Modellbahn im Lokschuppen, Kinderpunsch |
+| 11 | Klosterbrunn, Cottages | Glenn Heathcote (52), Bezirksschornsteinfeger | Maronen im Hof, für jedes Kind ein Glücksbringer |
+| 12 | Unterstadt, Dónalsplatz | Kirchenchor St. Dónal der Unterstadt | der Chor singt die alten Adventslieder |
+| 13 | Kirchacker, Holzhäuser | Gráinne Turcotte (58), Ziegenhalterin | Ziegen im Stall, Kakao mit Ziegenmilch |
+| 14 | Neustadt, Speicherufer | Blair Lindsay (31), Malerin | Atelier offen, die Kinder malen Sterne für die Fenster |
+| 15 | Gartenfeld, Kanalviertel | Bríd Daly (76), Musikerin | Weihnachtslieder auf der Fiedel am Fenster über der Gracht |
+| 16 | Fischerwiek, Altwiek | Stammtisch der Fischerfamilien | Fischbrötchen und Seemannslieder in der Bootshalle Martensen |
+| 17 | Klosterbrunn, Kurviertel | Roy Crabtree (66), Kutscher des Pferdeomnibus | die Pferde im Stall, Glühwein am Tor |
+| 18 | Unterstadt, Gehöfte | Landfrauen Firbrook und Tal auf dem Hof Wiegand | Plätzchen und Lebkuchen aus dem Ofen der Bäuerin Dorothea Wiegand (62) |
+| 19 | Kirchacker, Fachwerkviertel | Albert Peverel (76), Bürgermeister a. D. | Geschichten aus der Stadt vor seinem Haus |
+| 20 | Neustadt, Musikschule | Gälische Gesellschaft Firbrook | Lieder und eine Geschichte auf Gälisch |
+| 21 | Kirchacker, Bjarnasonweg | Radsportverein Firbrook | die Kinder schmücken ihre Räder mit Lichtern für eine Runde um die Werkstatt |
+| 22 | Fischerwiek, Bunte Reihe | Laufclub Wiek | Lauf mit Stirnlampen über den Bootsweg, danach Punsch bei Jan G. Sund |
+| 23 | Unterstadt, Stammesheim | Pfadfinderstamm Firbrook | das Friedenslicht aus Bethlehem zum Mitnehmen in die Häuser |
+| 24 | alle Kirchen der Stadt | die Kirchengemeinden | die Christvespern; das letzte Fenster sind die offenen Kirchentüren |
+
 ## 10 · Musik und Kirche
 
 **Im Advent gehört die Stadt dem Dom.** In der Vierung der Kathedrale hängt unter dem Lüster der Kuppel der Kranz von ca. 6 m, im Chor steht der zweite Baum der Stadt, und im nördlichen Querhaus wechselt die Landschaftskrippe ihre Szenen: im Advent Verkündigung und Herbergssuche, ab Heiligabend die Geburt mit den Hirten, ab Dreikönig der Zug der drei Könige, zuletzt die Flucht nach Ägypten (Bauwerksbuch Kathedrale). An jedem Adventswochenende ist ein Konzert, und der Dom ist Tag und Nacht offen.
