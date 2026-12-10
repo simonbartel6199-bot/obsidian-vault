@@ -1,6 +1,5 @@
 ---
 typ: ereignis
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "1817–1819"
@@ -23,7 +22,7 @@ Auswanderung: Viele Familien aus dem Kessel und dem Vorland wandern nach Überse
 - Dann werden die Briefe seltener.
 
 ## Verbunden mit
-- Epoche: [[Hunger, Aufstand und Aufbruch (Epoche)]] · [[Vorland]]
+- Epoche: [[Hunger, Aufstand und Aufbruch (Epoche)]]
 - Personen: [[Iestyn MacEachern]]
 
 ## Fundstellen

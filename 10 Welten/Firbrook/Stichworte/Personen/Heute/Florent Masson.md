@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00429
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00429"]
@@ -26,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - an zwei der fünf Bauernhöfe (GF DV-01)
 
 ## Verbunden mit
-- [[Neelville]] · [[Mireille Vidal]] · [[Warmes Land]] · [[Burgfest in Caisteal Nèill]]
+- [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

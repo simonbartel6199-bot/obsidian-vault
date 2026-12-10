@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00868
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00868"]
@@ -25,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - alles hinauf
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Gordon Lyons]]
+- [[Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

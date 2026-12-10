@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00648
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00648"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Blandovikastraße (GF DK-06)
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Gilles Arsenault]] · [[Sorcha Dawe]] · [[Blandovikastraße]] · [[Minnie Ó Donnchadha]]
+- [[Glenhaven]] · [[Gilles Arsenault]] · [[Sorcha Dawe]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]

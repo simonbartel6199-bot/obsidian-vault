@@ -1,6 +1,5 @@
 ---
 typ: wald
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Coille Ulf"]
 liegt_in: ["[[Gebirge]]", "[[Vorland]]"]
@@ -22,7 +21,7 @@ Bergwald über dem Vorland, von den Leuten Ulf Breitschulters gerodet und wieder
 - Nach den Hängen heißt er Sonnenwald, Schattenwald, Lärchenwald, Rabenwald, Sturmwald, Ulfsholz und Mönchswald am Pilgrims Pass (Ortsnamenregister, Abschnitt 8).
 
 ## Verbunden mit
-- [[Gebirge]] · [[Vorland]] · [[Sonnenwald]] · [[Schattenwald]] · [[Lärchenwald]] · [[Rabenwald]] · [[Sturmwald]] · [[Mönchswald am Pilgrims Pass]]
+- [[Gebirge]] · [[Vorland]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

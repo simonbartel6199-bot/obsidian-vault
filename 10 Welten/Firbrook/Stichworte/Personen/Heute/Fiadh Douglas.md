@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00413
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00413"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Tochter von Eryn Douglas; hilft nach der Schule bei Delyth Robertson mit den Ziegen und hat jeder einen Namen gegeben
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Eryn Douglas]] · [[Delyth Robertson]]
+- [[Kirchacker]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

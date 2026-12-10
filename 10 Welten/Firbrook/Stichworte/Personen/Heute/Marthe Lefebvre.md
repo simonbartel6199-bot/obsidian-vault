@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00679
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00679"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Strickt Socken für die ganze Feuerwehr
 
 ## Verbunden mit
-- [[Neelville]] · [[Tjorben Wiese]] · [[Burgfest in Caisteal Nèill]]
+- [[Neelville]] · [[Tjorben Wiese]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Gassen]]

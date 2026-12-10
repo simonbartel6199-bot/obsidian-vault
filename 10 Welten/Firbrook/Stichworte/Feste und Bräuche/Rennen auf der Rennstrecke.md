@@ -1,6 +1,5 @@
 ---
 typ: veranstaltung
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Bauwerksbuch_Rennstrecke", "Buch_der_kleinen_Vereine", "Gebaeudefuehrer"]
@@ -22,11 +21,11 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
 - Im Obergeschoss des Sockels, neben den Konferenzräumen, liegen die Büros von Geschäftsführung, Verwaltung und Veranstaltungen und Verkauf, die Kasse für Karten und Trackdays und der Raum, in dem die Gesellschafterversammlung tagt.
 - Der Winter mit Schneerennen auf festgewalzter Decke und einer Natureisbahn braucht eigenes Gerät.
 - Bei Trackdays steht ein RTW an der Strecke.
-- Samstag im Januar und der Sonntag danach — Eis- und Schneerennen · Rennstrecke, Eisbahn und Runde · Glenhaven Ring GmbH · *formelbasiert* · für alle
-- Juni bis September, je Lauf nach dem Rennkalender — Rennen: lokale Formelserie, IMSA, WEC, GTWC, Tourenwagen, Cuprennen, historische Rennen; dazwischen Trackdays · Rennstrecke · Serien, Automobilclub Salzpass und Glenhaven Ring GmbH; Betreiber und Clubs · *lose* · für alle mit Karte
+- Rennen des Clubs: Formelserie, Tourenwagen und Cuprennen mit je drei Läufen, dazu ein historisches Rennen; Rennleiter ist Vito McGrath.
+- Trackdays: an den Wochentagen zwischen den Rennwochenenden, nicht in den Wochen der großen Serien und des Festivals.
 
 ## Verbunden mit
-- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Weihnachtsmarkt im Fahrerlager]] · [[Glenhaven Ring GmbH]] · [[Salzpass]]
+- [[Rennstrecke mit ihren Bauten (Tal)]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -53,6 +52,10 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
   - [[Organisationsband_Rennstrecke#13 · Verhältnis zu anderen Organisationen]]
 - [[Organisationsband_Rettungsdienst]]
   - [[Organisationsband_Rettungsdienst#Sonderfälle]]
+- [[Rennkalender]]
+  - [[Rennkalender#Kapitel 1 · Rahmen]]
+  - [[Rennkalender#Kapitel 2 · Sommer 2027]]
+  - [[Rennkalender#Kapitel 3 · Sommer 2028]]
 - [[Terminkalender]]
   - [[Terminkalender#Januar]]
   - [[Terminkalender#Juni]]

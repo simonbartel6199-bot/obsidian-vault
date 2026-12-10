@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00736
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00736"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Netzwerker mit Kontakten zu jedem Hotel im Tal; will den Weihnachtsmarkt größer, die Altstadt will ihn kleiner
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook]] · [[Neustadt]]
+- [[Stadtverwaltung Firbrook]]
 
 ## Fundstellen
 - [[Oeffentliches_Netz#2.1 · Die Akteure]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00861
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00861"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Trägt an Rennwochenenden sechs Teller auf einmal und behauptet, das habe sie beim Almabtrieb gelernt
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Gilles Arsenault]] · [[Maeve Ó Donnchadha]] · [[Blandovikastraße]] · [[Almabtrieb]]
+- [[Glenhaven]] · [[Gilles Arsenault]] · [[Maeve Ó Donnchadha]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01122
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01122"]
@@ -25,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - übernimmt die Frühschicht ab sechs und schneidet für die ersten Kinder das Brot
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Joy Bérubé]]
+- 
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

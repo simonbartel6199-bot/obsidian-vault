@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00871
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00871"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kriminalpolizei (Buch der Menschen Firbrook)
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Polizeiinspektion]] · [[Ailsa Kowalczyk]] · [[Uta Brandt]] · [[Werner G. Fahr]] · [[Ategnatastraße]]
+- [[Unterstadt]] · [[Polizeiinspektion]] · [[Ailsa Kowalczyk]] · [[Uta Brandt]] · [[Werner G. Fahr]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

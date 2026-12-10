@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Laternenzug zum Sonnenfeuer"]
 quelle: ["Bauwerksbuch_Burg", "Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine"]
@@ -26,7 +25,7 @@ Seitdem brennt in der längsten Nacht des Jahres ein Feuer auf dem Burghügel, d
 - Dezember, die längste Nacht, abends — Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hinauf, der Burgherr entzündet das Feuer, dabei läuten die Glocken der Kirche · Unterstadt, Burgweg und Burg · Stadt mit der Stiftung der Burgherren und der Kirche · *fest* · für alle
 
 ## Verbunden mit
-- [[Das Sonnenfeuer (539)]] · [[Der Frieden der längsten Nacht (858)]] · [[Burg (Unterstadt)]] · [[Burgweg]] · [[Käthe MacDonald]] · [[Chris Tus]] · [[Sandrine Collet]] · [[Mathis Barbier]] · [[Litaviccos]] · [[Fürstin Litumara]] · [[Ketil]] · [[Giles Coady]] · [[Derby der Pässe]] · [[Olivier Hay]] · [[Neustadt]] · [[Unterstadt]] · [[Winterturnier der Ritter]]
+- [[Das Sonnenfeuer (539)]] · [[Der Frieden der längsten Nacht (858)]] · [[Burg (Unterstadt)]] · [[Burgweg]] · [[Käthe MacDonald]] · [[Chris Tus]] · [[Sandrine Collet]] · [[Mathis Barbier]]
 
 ## Fundstellen
 - [[Terminregister]]

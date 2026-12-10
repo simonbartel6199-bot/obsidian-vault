@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01242
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01242"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fleur Owen hat sie im ersten Winter für die Bergwacht angesprochen; sie überlegt, Anwärterin zu werden
 
 ## Verbunden mit
-- [[Firbrooker Verkehrsbetriebe]] · [[Fleur Owen]] · [[Bergwacht]]
+- [[Firbrooker Verkehrsbetriebe]]
 
 ## Fundstellen
 - [[Organisationsband_Bergbahnen#6 · Personal]]

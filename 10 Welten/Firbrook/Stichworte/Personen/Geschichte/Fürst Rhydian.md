@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00088
 welt: "[[Firbrook]]"
 aliases: ["Rhydian", "FB-P-00088"]

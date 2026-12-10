@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01056
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01056"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Winterdienst, Salzpass
 
 ## Verbunden mit
-- [[Stadtwerke]] · [[Aliza Le Meur]] · [[Damhnait Spencer]] · [[Tiernan Emerson]] · [[Salzpass]]
+- [[Stadtwerke]] · [[Aliza Le Meur]] · [[Damhnait Spencer]] · [[Tiernan Emerson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bei den Stadtwerken]]

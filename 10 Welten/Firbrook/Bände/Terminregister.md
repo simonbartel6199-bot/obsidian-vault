@@ -270,8 +270,8 @@
 | Lindenblüte im Burghof | Juni | Burg | — | BWB Burg 3.21 |
 | Almsommer, Käsen in den Almhütten | Sommer | Almen | Almgenossenschaften Warmes Land und Sommerweiden | NK, GF ST-48, TB LAF 1 |
 | ✓ Orgelreihe | Sommer | Kathedrale | Kathedrale | BWB Kathedrale |
-| ✓ Rennen: lokale Formelserie, IMSA, WEC, GTWC, Tourenwagen, Cuprennen, historische Rennen | Sommer *(je Lauf offen)* | Rennstrecke | Serien, Automobilclub Salzpass und Glenhaven Ring GmbH | BWB Rennstrecke |
-| ✓ Trackdays | Sommer *(offen)* | Rennstrecke | Betreiber, Clubs | BWB Rennstrecke |
+| ✓ Rennen: lokale Formelserie, IMSA, WEC, GTWC, IGTC, Tourenwagen, Cuprennen, historische Rennen | Juni bis September, fast jedes Wochenende | Rennstrecke | Serien, Automobilclub Salzpass und Glenhaven Ring GmbH | BWB Rennstrecke, Rennkalender *(Entwurf)* |
+| ✓ Trackdays | an den Wochentagen zwischen den Rennwochenenden, nicht in den Wochen der großen Serien und des Festivals | Rennstrecke | Betreiber, Clubs | BWB Rennstrecke, Rennkalender *(Entwurf)* |
 | ✓ Musikfestival | einmal im Jahr, Ende Juli, Freitag bis Sonntag | Rennstrecke, Besucherplatz und Innenfeld | *(offen)* | BWB Rennstrecke |
 | ✓ Feuerwehrfest | 2. Wochenende im Juli, Samstag und Sonntag ab 11:00 | Marktplatz | Feuerwehr | OB Fw 11 |
 | Zeltlager der Jugendfeuerwehr | eine Woche in den Sommerferien | reihum in Glenhaven, Neelville und Candlewick | Jugendfeuerwehren der Stadt und der Nachbarorte | OB Fw 8, 11 |

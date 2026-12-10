@@ -1,6 +1,5 @@
 ---
 typ: organisation
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Firbrook Håndboldklub", "Fischerwiek Håndboldklub", "die Nordlichter", "FHK"]
 art: Verein

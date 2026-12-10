@@ -1,6 +1,5 @@
 ---
 typ: wiese
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Lèana nan Corra"]
 liegt_in: ["[[Tal]]"]
@@ -22,7 +21,7 @@ Feuchtwiese, Rastplatz der Kraniche · am Kranichsee
 - Benannte Wiesen: Kranichwiese, Krokuswiese, Sonnwendwiese, Hirtenwiese, Säumerwiese, Bleichwiese und Gärtnerwiese (Ortsnamenregister, Abschnitt 8).
 
 ## Verbunden mit
-- [[Tal]] · [[Kranichsee]] · [[Krokuswiese]] · [[Sonnwendwiese]] · [[Hirtenwiese]] · [[Säumerwiese]] · [[Bleichwiese]] · [[Gärtnerwiese]]
+- [[Tal]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

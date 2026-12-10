@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00954
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00954"]
@@ -26,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kommt aus der Jugendfeuerwehr und betreut sie jetzt selbst mit
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Bjarnasonweg]]
+- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

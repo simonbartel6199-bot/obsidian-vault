@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Raven-Unterstand"]
 liegt_in: ["[[Gebirge]]"]

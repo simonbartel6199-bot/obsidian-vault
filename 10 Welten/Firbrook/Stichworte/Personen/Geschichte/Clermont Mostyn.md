@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00048
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00048"]
@@ -26,7 +25,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - Clermont Mostyn, dem ersten Kommandanten der Stadtwache
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Ronna MacIlwraith]] · [[Ategnatastraße]] · [[Unterstadt]]
+- [[Polizeiinspektion]] · [[Ronna MacIlwraith]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-37 · Polizeiinspektion · C]]

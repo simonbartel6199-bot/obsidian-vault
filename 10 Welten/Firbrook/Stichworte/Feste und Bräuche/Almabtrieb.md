@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Bauwerksbuch_Kathedrale", "Buch_der_Menschen_Doerfer", "Buch_der_kleinen_Vereine"]
@@ -21,12 +20,12 @@ Woran sie hängt: am Almauftrieb und am Almabtrieb am zweiten Samstag im Septemb
 - Fünf Ranches am Ortsrand halten Vieh auf den Weiden und Almen (GF DK-01), alle in der Almgenossenschaft Sommerweiden; im Sommer gehen die Ostalmen direkt von Glenhaven aus, am zweiten Samstag im September kommt das Vieh beim Almabtrieb zurück und wird am Esunertosplatz geschieden.
 - Alle gehören zur Almgenossenschaft Warmes Land, und am dritten Samstag im September wird das Vieh nach dem Almabtrieb auf dem Matugenaplatz geschieden; dazu halten einige Familien im Dorf im Nebenerwerb ein paar Kühe.
 - Die beiden Dörfer liegen an entgegengesetzten Enden des Tals und haben wenig miteinander zu tun, außer beim Almabtrieb und auf dem Wochenmarkt, wo Ek und Ohse so weit auseinander stehen wie möglich.
+- Samstag im Juni), das Wochenende des Musikfestivals (letzter Freitag im Juli bis Sonntag), das Wochenende des Almabtriebs in Glenhaven (2.
 - Mittags zieht der Almabtrieb über den Aubry-Ring, die Herden der Nord- und Westalmen auf dem Weg nach Neelville: die Kühe mit Kränzen und Glocken, die Hirten mit Stöcken, ein Lärm, der von den Häusern widerhallt.
 - Samstag im September — Almabtrieb der Nord- und Westalmen über Passstraße Nord, Ategnatastraße, Aubry-Ring und Herluinstraße, der Aubry-Ring an diesem Tag gesperrt; Viehscheid am Matugenaplatz in Neelville · Almgenossenschaft Warmes Land · *formelbasiert* · für alle am Weg
-- Samstag im September — Almabtrieb der Ostalmen; das Vieh kommt direkt von den Ostalmen herunter und wird am Esunertosplatz geschieden · Hauptstraße, Esunertosplatz · Almgenossenschaft Sommerweiden · *formelbasiert* · für alle am Weg
 
 ## Verbunden mit
-- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Glenhaven]] · [[Sorcha Dawe]] · [[Colm Ó Laoghaire]] · [[Mylène Paradis]] · [[Rowan Paradis]] · [[Almauftrieb]] · [[Esunertosplatz]] · [[Sommerweiden]] · [[Warmes Land]] · [[Matugenaplatz]] · [[Aubry-Ring]] · [[Neelville]] · [[Ategnatastraße]] · [[Herluinstraße]]
+- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Glenhaven]] · [[Sorcha Dawe]] · [[Colm Ó Laoghaire]] · [[Mylène Paradis]] · [[Rowan Paradis]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -52,6 +51,10 @@ Woran sie hängt: am Almauftrieb und am Almabtrieb am zweiten Samstag im Septemb
   - [[Ortsband_Neelville#1 · Überblick]]
   - [[Ortsband_Neelville#Die Höfe]]
   - [[Ortsband_Neelville#8 · Beziehungen]]
+- [[Rennkalender]]
+  - [[Rennkalender#Kapitel 1 · Rahmen]]
+  - [[Rennkalender#Kapitel 2 · Sommer 2027]]
+  - [[Rennkalender#Kapitel 3 · Sommer 2028]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Ein Herbsttag · der Bauer vom Kartoffelhof]]
 - [[Terminkalender]]

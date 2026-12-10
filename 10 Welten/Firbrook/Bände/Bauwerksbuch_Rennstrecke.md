@@ -853,7 +853,7 @@ In der Staffel fahren zwei Gästeaufzüge und der Feuerwehraufzug weiter. Terras
 
 ## Nutzung heute
 
-**Rennen im Sommer** *(Termine im Terminregister)*:
+**Rennen im Sommer** *(Termine im Rennkalender)* *(Entwurf)*:
 
 | Veranstaltung | Art |
 |---|---|
@@ -861,6 +861,7 @@ In der Staffel fahren zwei Gästeaufzüge und der Feuerwehraufzug weiter. Terras
 | IMSA | Lauf der amerikanischen Sportwagenserie |
 | WEC | Lauf der Langstrecken-Weltmeisterschaft |
 | GTWC | Langstreckenrennen der GT World Challenge |
+| IGTC | Zwölfstundenrennen der Intercontinental GT Challenge *(Entwurf)* |
 | Tourenwagenrennen | |
 | Cuprennen | kleinere Markenpokale |
 | historische Rennen | |

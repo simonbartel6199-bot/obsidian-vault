@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00851
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00851"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stellt jedes Jahr das erste Licht selbst an das Grab des Feldpfarrers Eanna
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Laurie Atkinson]] · [[Nick Olaus]] · [[Rhian Llewellyn]] · [[Eannaplatz]] · [[Lichter an den Pestgräbern]]
+- [[Kirchacker]] · [[Laurie Atkinson]] · [[Nick Olaus]] · [[Rhian Llewellyn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]
