@@ -206,7 +206,7 @@
 | Kaminfeuer im Fernsehen | 24. Dezember ab 16 Uhr | Kurhotel (ST-60), Kanal 9 | Kanal 9 | TB KuM 12 |
 | Finale des Pokalabends | im Advent *(Tag offen)* | Studio von Kanal 9, Lagerhausstraße 16 | Kanal 9 | TB KuM 12 |
 | Nachtwächterführung | im Advent *(Tage offen)* | Neustadt | Tourist-Information | TB ST 12 |
-| Kindergottesdienst mit Krippenspiel, jedes Jahr mit einem Gartenfelder Schaf | Heiligabend *(Zeit offen)* | weiße Kirche | evangelische Gemeinde | TB KuG 5 |
+| Kindergottesdienst mit Krippenspiel, jedes Jahr mit einem Gartenfelder Schaf *(Entwurf)* | Heiligabend, 15 Uhr | Gärtnerkirche, Proinsiasplatz 1 (ST-24) | evangelische Gemeinde Gartenfeld | TB KuG 5 |
 
 ### Winter
 
@@ -329,7 +329,7 @@
 | Gottesdienste an den hohen Festen (Ostern, Pfingsten, Weihnachten) mit dem ganzen Hauptgeläut | Kathedrale | Kathedrale | BWB Kathedrale |
 | Burgfest mit Markt und Ritterspielen *(Termin offen)* | Burghof der Ruine *Caisteal Nèill*, Neelville | Nadège Roussel und Amaury Fitz-Néel | Ortsband Neelville 6, Buch der Menschen der Dörfer |
 | Auftritte der Blaskapelle Neelville | bei jedem Fest auf dem Anger | Anger, Neelville | Blaskapelle Neelville | Ortsband Neelville 6, Buch der kleinen Vereine |
-| Familienfest der evangelischen Gemeinde, die Bänke werden zur Seite geklappt | weiße Kirche | evangelische Gemeinde | TB KuG 6 |
+| Familienfest der Freien evangelischen Gemeinde, die Bänke werden zur Seite geklappt *(Entwurf)* | weiße Kirche | Freie evangelische Gemeinde | TB KuG 6 |
 
 ---
 

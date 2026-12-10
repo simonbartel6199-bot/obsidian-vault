@@ -30,6 +30,8 @@
 
 **Täglich 11 und 15 Uhr — Kurze Burgführung mit Aufzug** · Burg · Stiftung der Burgherren · *fest* · für Gäste, die nicht steigen können
 
+**Täglich mittags — Klosterstube, eine warme Mahlzeit aus der Klosterküche für jeden, der bedürftig ist, ohne Fragen** · Kloster, Gästerefektorium · Abtei St. Johannes · *fest* · für alle, die es brauchen *(Entwurf)*
+
 **Dienstag bis Sonntag 11 und 14 Uhr, an Tagen ohne Veranstaltung — Führung durch Boxen, Rennleitung und Zielturm** · Rennstrecke · Glenhaven Ring GmbH · *fest* · für Gäste
 
 ### Wöchentlich
@@ -46,6 +48,10 @@
 
 **Mittwochs ab 20:15 Uhr — Ratssaal live, die Sitzung des Stadtrats im Fernsehen** · Kanal 9 · Kanal 9 · *fest* · für alle
 
+**Mittwochs und samstags, 7–13 Uhr — Wochenmarkt rund um Grahams Brunnen; die vier Einzelhöfe, Misty Toe mit Blumen und Hofstände aus Glenhaven, Neelville und Candlewick** · Hauptplatz · Stadt, Amt 80 · *fest* · für alle *(Entwurf)*
+
+**Mittwochs, zu Beginn jeder Sitzung des Stadtrats — Einwohnerfragestunde** · Ratssaal im Rathaus · Stadt · *fest* · für alle Einwohner *(Entwurf)*
+
 **Donnerstags — Gefragt am Untertor im Firbrook Herald** · Firbrook Herald · Verlag Goldschmidt · *fest*
 
 **Donnerstags, 18 Uhr — Lauftreff** · Sportplatz der MacCorquodale-Schulen (ST-27) · Laufclub Wiek · *fest* · für alle, die mitlaufen wollen
@@ -54,11 +60,15 @@
 
 **Freitags abends — Stammtisch der Fischerfamilien** · Gasthaus Zum Netz, Steinarplatz · Stammtisch der Fischerfamilien · *fest*
 
+**Freitags, 18 Uhr — Familienabend mit Liedern und Suppe** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *fest* · für Familien *(Entwurf)*
+
 **Samstags, 10 Uhr — Ehrenamtliche Führung durch die Neustadt mit Eugen Allard, ohne Anmeldung, gegen eine Spende** · ab dem Untertor · Eugen Allard · *fest* · für alle
 
 **Samstags, 14 Uhr — Führung durchs Brauhaus des Klosters** · Kloster, Brauhaus · Abtei St. Johannes · *fest* · für Gäste
 
 **Samstags, 17 Uhr — Orgelmusik zum Wochenende, eine halbe Stunde** · Kathedrale · Kathedrale · *fest* · für alle
+
+**Juni bis August, samstags, 18 Uhr — die Firbrook Pipe Band marschiert** · Festwiese · Firbrook Pipe Band · *fest* · für alle *(Entwurf)*
 
 **Samstags und sonntags, 14 Uhr — Führung durch das Museum der frühen Stadtgeschichte** · Roter Turm (ST-54) · Turmverein · *fest* · für Gäste
 
@@ -76,7 +86,31 @@
 
 **1. Samstag im Monat, Oktober bis März, 20 Uhr — Ceilidh** · Saal der Stadtpfeifer, Musikschule (ST-18) · Gälische Gesellschaft Firbrook · *formelbasiert* · für alle, die tanzen wollen
 
+**1. Samstag im Monat, April bis Oktober, 8–14 Uhr — Flohmarkt** · Festwiese · Stadt, Amt 80 · *formelbasiert* · für alle *(Entwurf)*
+
 **Letzter Samstag im Monat, außer im Dezember, 20:15 Uhr — Samstag im Kurhaus, Spielshow live** · großer Saal im Kurhaus (ST-59) · Kanal 9 · *formelbasiert* · für Publikum mit Karte
+
+### Gottesdienste und Gebetszeiten *(Entwurf)*
+
+**Täglich 5 Uhr Vigil und Laudes, 8 Uhr Konventamt, 12 Uhr Mittagshore, 18 Uhr Vesper, 20:15 Uhr Komplet — die Gebetszeiten der Mönche, die Tür im Lettner offen** · Klosterkirche · Abtei St. Johannes · *fest* · für alle, die mitbeten
+
+**Täglich 16–17 Uhr — Beichte und Gespräch mit einem Mönch** · Seitenkapellen des Querhauses, Klosterkirche · Abtei St. Johannes · *fest* · für alle
+
+**Montags bis samstags, 8 Uhr — Frühmesse** · Kathedrale · Kathedrale · *fest* · für alle
+
+**Samstags, 18:30 Uhr — Vorabendmesse** · Kathedrale · Kathedrale · *fest* · für alle
+
+**Sonntags, 10 Uhr — Hochamt der Pfarrei Klosterbrunn** · Klosterkirche, Langhaus vor dem Lettner · Abtei St. Johannes · *fest* · für alle
+
+**Sonntags, 10 Uhr — Messe, danach ins Wirtshaus am Dónalsplatz** · Kirche der Unterstadt (ST-38) · Pfarrei der Unterstadt · *fest* · für alle
+
+**Sonntags, 10 Uhr — Gottesdienst mit Kindergottesdienst; danach das Sonntagsbrot bei Fontaine** · Gärtnerkirche, Proinsiasplatz 1 (ST-24) · evangelische Gemeinde Gartenfeld · *fest* · für alle
+
+**Sonntags, 10 Uhr — Gottesdienst** · Feldkirche, Eannaplatz 1 (ST-43) · evangelische Gemeinde Kirchacker · *fest* · für alle
+
+**Sonntags, 10:30 Uhr — Gottesdienst mit der Band, danach essen alle am langen Tisch** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *fest* · für alle
+
+**Sonntags, 18 Uhr — Abendmesse** · Kathedrale · Kathedrale · *fest* · für alle
 
 ### Spielzeiten
 
@@ -202,7 +236,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **3. Samstag im Juni, früh um fünf — Almauftrieb; die Tiere der Stadt-Höfe ziehen durch Unterstadt und Kirchacker, die Kreuzungen sind eine Stunde gesperrt; die Eaglerock-Alm gut zwei Wochen später** · Almen · Almgenossenschaften Warmes Land und Sommerweiden · *formelbasiert*, später, solange die Almen Schnee tragen · für alle am Weg
 
-**3. Sonntag im Juni — Familienfest der evangelischen Gemeinde, die Bänke werden zur Seite geklappt** · weiße Kirche · evangelische Gemeinde · *formelbasiert* · für alle
+**3. Sonntag im Juni — Familienfest der Freien evangelischen Gemeinde, die Bänke werden zur Seite geklappt** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · für alle *(Entwurf)*
 
 **Freitag zwischen dem 19. und 25. Juni — Mittsommer, Maibäume nach nordischer Art auf den drei Grünplätzen, Feier um die Bäume** · Fischerwiek, Grünplätze · Norden-Verein Wiek mit den Bewohnern der Wiek · *formelbasiert* · für alle
 
@@ -420,7 +454,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Ab Heiligabend — Krippe mit der Geburt und den Hirten; der Flügelaltar der Burgkapelle wird geöffnet** · Kathedrale; Burgkapelle · Kathedrale; Burg · *fest* · für alle
 
-**24. Dezember, 15 Uhr — Kindergottesdienst mit Krippenspiel, jedes Jahr mit einem Gartenfelder Schaf** · weiße Kirche · evangelische Gemeinde · *fest* · für Familien
+**24. Dezember, 15 Uhr — Kindergottesdienst mit Krippenspiel, jedes Jahr mit einem Gartenfelder Schaf** · Gärtnerkirche, Proinsiasplatz 1 (ST-24) · evangelische Gemeinde Gartenfeld · *fest* · für Familien *(Entwurf)*
 
 **24. Dezember, 16 Uhr — Christvesper** · evangelische Kirchen · Gemeinden · *fest* · für alle
 
