@@ -258,7 +258,7 @@
 | ✓ Pflanzenmarkt im Hof der Gärtnerei Blanchard | im Frühjahr *(Tag offen)* | Bunte Reihe, Fischerwiek | Gärtnerei Blanchard | TB WuH 4 |
 | ✓ Tag der offenen Strecke für Radfahrer, Läufer, Skater und alle ohne Motor | letzter Samstag im Mai | Rennstrecke | Glenhaven Ring GmbH mit dem Automobilclub Salzpass | Terminkalender 2 |
 | ✓ Finale der National Football League im Firwaterstadion | Samstag, 29. Mai 2027, einmalig | Firwaterstadion (ST-41) | National Football League | Spielpläne 1.2 |
-| ✓ Final Four im Pokal der Nationalen Handball Liga in der Arena | Samstag und Sonntag, 27. und 28. Mai 2028, einmalig | Rosalie-Bouchard-Arena (ST-35) | Nationale Handball Liga | Spielpläne 2.3 *(Entwurf)* |
+| ✓ Final Four im Pokal der Nationalen Handball Liga in der Arena | Samstag und Sonntag, 27. und 28. Mai 2028, einmalig | Rosalie-Bouchard-Arena (ST-35) | Nationale Handball Liga | Spielpläne 2.3 |
 
 ### Sommer
 
