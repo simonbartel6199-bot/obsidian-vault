@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01265
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01265"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - in der Isobelgasse, dreht Geschirr in den Farben des Tals, auch für das Gasthaus an der Salzbrücke und das Café am Steg
 
 ## Verbunden mit
-- [[Neustadt]] · [[Isobelgasse]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]

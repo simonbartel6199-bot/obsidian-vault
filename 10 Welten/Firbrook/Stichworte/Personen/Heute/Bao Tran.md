@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00248
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00248"]
@@ -26,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Pflegt die Ausbildungsunterlagen der Wehr und baut zu jedem Lehrgang Lernkarten, die alle benutzen und niemand zugibt
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Kirchacker]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

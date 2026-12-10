@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00157
 welt: "[[Firbrook]]"
 aliases: ["Blaise", "FB-P-00157"]

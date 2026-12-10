@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01256
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01256"]
@@ -25,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kocht den Eintopf am Sonntagabend, wenn sie selbst an der Strecke steht
 
 ## Verbunden mit
-- [[Glenhaven Ring GmbH]] · [[Senuala Shaw]]
+- [[Glenhaven Ring GmbH]]
 
 ## Fundstellen
 - [[Organisationsband_Rennstrecke#Aufstellung]]

@@ -1,6 +1,5 @@
 ---
 typ: ereignis
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Großer Stadtbrand"]
 zeit: "1274"
@@ -23,7 +22,7 @@ Großer Stadtbrand; Neubau der Altstadt in Stein und Fachwerk
 - Die Ategnatoi glauben an Brandstiftung, denn Toutissa war eine der Ihren, und ihre Backstube lag ausgerechnet gegenüber der Baustelle.
 
 ## Verbunden mit
-- Epoche: [[Vom Markt zur Stadt (Epoche)]] · [[Unterstadt]] · [[Die Normannen (Epoche)]]
+- Epoche: [[Vom Markt zur Stadt (Epoche)]]
 - Personen: [[Toutissa]]
 
 ## Fundstellen

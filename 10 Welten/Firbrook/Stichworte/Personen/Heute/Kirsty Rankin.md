@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00591
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00591"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lässt im Saloon kein Lied über Bergleute spielen, das sie nicht vorher gehört hat
 
 ## Verbunden mit
-- [[Candlewick]] · [[Megan Sutherland]] · [[Owain Hughes]] · [[Main Street]] · [[Glenhaven]]
+- [[Candlewick]] · [[Megan Sutherland]] · [[Owain Hughes]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]

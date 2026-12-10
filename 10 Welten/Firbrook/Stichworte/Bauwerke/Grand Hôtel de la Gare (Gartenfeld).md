@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-63", "Grand Hôtel de la Gare"]
 liegt_in: "[[Gartenfeld]]"
@@ -35,7 +34,7 @@ Baujahre 1899–1902 · neoflämische Renaissance des Bahnhofsviertels in ihrer 
 - Figuren: auf jeder Stufe der Giebel eine Figur, ein Obelisk oder eine Vase; im Hauptgiebel die Reisende, links und rechts von ihr Allegorien von Ankunft und Abfahrt.
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Bahnhof mit Bahnhofsplatz (Gartenfeld)]] · [[De-la-Haye-Straße]]
+- [[Gartenfeld]] · [[Bahnhof mit Bahnhofsplatz (Gartenfeld)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

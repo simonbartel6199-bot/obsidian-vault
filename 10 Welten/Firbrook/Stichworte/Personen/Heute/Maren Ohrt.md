@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00663
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00663"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - die schnellste im Gegenstoß
 
 ## Verbunden mit
-- [[Firbrook HK]] · [[Kirchacker]]
+- [[Firbrook HK]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kapitel 8 · Die Frauen: Kader]]

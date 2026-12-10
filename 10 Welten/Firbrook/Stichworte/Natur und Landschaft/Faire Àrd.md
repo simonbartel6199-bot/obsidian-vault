@@ -1,6 +1,5 @@
 ---
 typ: gipfel
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Gebirge]]"]
@@ -21,7 +20,7 @@ Gipfel, höchster · Norden, ca. 2.986 m
 - Lage: Norden, ca. 2.986 m
 
 ## Verbunden mit
-- [[Gebirge]] · [[Hochwacht-Unterstand (Gebirge)]]
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

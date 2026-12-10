@@ -1,6 +1,5 @@
 ---
 typ: veranstaltung
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Nikolauszug"]
 quelle: ["Stadtbuch", "Terminkalender", "Themenband_Kitas"]
@@ -23,7 +22,7 @@ Neelville bringt der Stadt Hofläden, den Dampfzug am Wochenende und den Weihnac
 - Am Tag selbst feiert die Kathedrale ihren Patron mit dem ganzen Hauptgeläut (Kap. 10), der Nikolauszug fährt mit dem Nikolaus an Bord nach Neelville, und die Malteser besuchen nachmittags das Krankenhaus und die Pflegeheime.
 
 ## Verbunden mit
-- [[Firbrooker Verkehrsbetriebe]] · [[Neelville]] · [[Lowena Tregear]] · [[Nikolaustag]]
+- [[Firbrooker Verkehrsbetriebe]] · [[Neelville]]
 
 ## Fundstellen
 - [[Terminregister]]

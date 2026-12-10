@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00197
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00197"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Tochter von Brett Rowe; sammelt im Herbst Zapfen an den Steinwällen und behauptet, einer davon sei vom Raben
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Brett Rowe]]
+- [[Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hintergassen]]

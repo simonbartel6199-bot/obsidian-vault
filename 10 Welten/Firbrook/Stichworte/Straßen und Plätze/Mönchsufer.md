@@ -1,6 +1,5 @@
 ---
 typ: straße
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Klosterbrunn]]"]
@@ -19,7 +18,7 @@ der Uferweg am Kanal vom Rhiannonring bis an den Stadtrand, 5 m, ca. 1,7 km, mit
 - Name nach: den Mönchen, deren Mühle hier stand
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Kurkonzert]]
+- [[Klosterbrunn]]
 
 ## Fundstellen
 - [[Viertelband_Nordwest]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00273
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00273"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Verkauft am Morgen nach der Christnacht den ersten Quellbock und schreibt die Namen der Ersten in der Schlange in ein Heft
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Abtei St. Johannes]] · [[Bruder Dominic]] · [[Bruder Jonte]] · [[Heilige Nacht]]
+- [[Klosterbrunn]] · [[Abtei St. Johannes]] · [[Bruder Dominic]] · [[Bruder Jonte]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]

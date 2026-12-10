@@ -1,6 +1,5 @@
 ---
 typ: fest
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Organisationsband_Rettungsdienst", "Terminkalender", "Themenband_Kirchen_und_Glaube"]

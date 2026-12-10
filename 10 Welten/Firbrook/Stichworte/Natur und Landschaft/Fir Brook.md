@@ -1,6 +1,5 @@
 ---
 typ: gewässer
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Allt a' Ghiuthais (Bach)"]
 liegt_in: ["[[Gebirge]]", "[[Tal]]"]
@@ -22,7 +21,7 @@ Bach, 4 m; Namensgeber der Stadt, selbst nach dem Tal benannt · vom Nordhang in
 - Fünf Bäche, ca. 4 m breit, mit Wasserfällen: Fallbrook vom Edelweißsee in den Seerosenweiher, Steinbach vom Nordosthang in den Seerosenweiher, Teapot Brook vom Miner's Lake in den Biberweiher (bei Glenhaven), Fir Brook vom Nordhang in den Froschweiher, Glacierbrook vom Glaciertarn in die Firwater.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Tal]] · [[Froschweiher]] · [[Fallbrook]] · [[Edelweißsee]] · [[Seerosenweiher]] · [[Steinbach]] · [[Teapot Brook]] · [[Miner's Lake]] · [[Biberweiher]] · [[Glenhaven]] · [[Glacierbrook]] · [[Glaciertarn]] · [[Firwater]]
+- [[Gebirge]] · [[Tal]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

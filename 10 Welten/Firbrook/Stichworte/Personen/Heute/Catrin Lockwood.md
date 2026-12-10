@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00291
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00291"]
@@ -26,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Gibt nach jeder gemeinsamen Schicht eine kurze Rückmeldung, auch wenn alles gut lief
 
 ## Verbunden mit
-- [[Rettungsdienst der Stadt]] · [[Ngaio Parata]] · [[Klosterbrunn]]
+- [[Rettungsdienst der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Rettungsdienst#Aufstellung]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00079
 welt: "[[Firbrook]]"
 aliases: ["Emrys", "FB-P-00079"]
@@ -21,7 +20,7 @@ Fürst Emrys zieht mit den Kesselrittern und den Burgmannen an die Passhöhe.
 - Fürst Emrys zieht mit den Kesselrittern und den Burgmannen an die Passhöhe.
 
 ## Verbunden mit
-- [[Schwester Branwen]] · [[Pilgrims Pass]]
+- [[Schwester Branwen]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]

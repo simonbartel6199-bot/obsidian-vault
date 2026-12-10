@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00233
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00233"]
@@ -25,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stadt; fährt mit dem alten Geländewagen von Hof zu Hof
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Claire Grube]] · [[Orla Brunel]]
+- [[Unterstadt]] · [[Claire Grube]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

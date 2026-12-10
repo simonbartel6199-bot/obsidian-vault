@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01438
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01438"]
@@ -19,7 +18,8 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - Ärztin für Innere Medizin; hat den Pantera von ihrer Tante geerbt und erst mit fünfzig fahren gelernt, wie man ihn fährt
-- Trägt einen Helm nach heutiger Norm, lackiert in den Farben des alten Helms ihrer Tante. *(Entwurf)* Will, dass ihre Nichte den Wagen einmal am Ring fährt
+- Trägt einen Helm nach heutiger Norm, lackiert in den Farben des alten Helms ihrer Tante
+- Will, dass ihre Nichte den Wagen einmal am Ring fährt
 
 ## Verbunden mit
 - 

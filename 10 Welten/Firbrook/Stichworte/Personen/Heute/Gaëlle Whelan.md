@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01097
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01097"]
@@ -25,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hat den Hof der Kita in Beete geteilt, jedes Kind hat eines; im Herbst gibt es Suppe aus der eigenen Ernte
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Neta Savoie]]
+- 
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

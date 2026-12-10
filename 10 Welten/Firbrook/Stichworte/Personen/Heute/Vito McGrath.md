@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01132
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01132"]
@@ -24,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - –
 
 ## Verbunden mit
-- [[Glenhaven Ring GmbH]] · [[Rennen auf der Rennstrecke]]
+- [[Glenhaven Ring GmbH]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]

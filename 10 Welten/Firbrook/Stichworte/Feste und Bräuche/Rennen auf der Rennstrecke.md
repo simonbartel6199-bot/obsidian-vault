@@ -1,6 +1,5 @@
 ---
 typ: veranstaltung
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Bauwerksbuch_Rennstrecke", "Buch_der_Menschen_Doerfer", "Buch_der_kleinen_Vereine"]
@@ -26,7 +25,7 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
 - Trackdays: an den Wochentagen zwischen den Rennwochenenden, nicht in den Wochen der großen Serien und des Festivals.
 
 ## Verbunden mit
-- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Mea Mathieu]] · [[Jaro Proulx]] · [[Weihnachtsmarkt im Fahrerlager]] · [[Vito McGrath]]
+- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Mea Mathieu]] · [[Jaro Proulx]]
 
 ## Fundstellen
 - [[Terminregister]]

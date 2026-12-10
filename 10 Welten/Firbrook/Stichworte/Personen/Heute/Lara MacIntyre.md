@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01105
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01105"]
@@ -25,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - leitet die Kita erst seit einem Jahr; hat zum ersten Mal alle Eltern zum Laternenbasteln eingeladen, und alle kamen
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Guy Mulligan]]
+- 
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

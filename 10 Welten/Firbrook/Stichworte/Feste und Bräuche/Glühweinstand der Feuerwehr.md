@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Bauwerksbuch_Burg", "Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr"]

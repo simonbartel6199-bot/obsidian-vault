@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00678
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00678"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Er steht im Laden, sie macht die Bleiglasbilder in der Werkstatt dahinter; die Kinder gehen in die Grundschule in Kirchacker und wollen beide nie wieder Lametta sehen
 
 ## Verbunden mit
-- [[Neustadt]] · [[Pilgerstraße]] · [[Kirchacker]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]

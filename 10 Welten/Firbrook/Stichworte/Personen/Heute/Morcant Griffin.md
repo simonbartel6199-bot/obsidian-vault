@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01415
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01415"]
@@ -24,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will einmal mit dem Team ein Rennen der großen Serien am Ring fahren
 
 ## Verbunden mit
-- [[Candlewick]] · [[Firglen]] · [[Main Street]] · [[Salzpass]]
+- [[Candlewick]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]

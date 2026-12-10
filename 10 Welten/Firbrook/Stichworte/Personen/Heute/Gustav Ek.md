@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00473
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00473"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - untersetzt, rotes Gesicht, weißer Bart; Rentner, früher Hausmeister im Kloster, putzt die Motorspritze mit, wann immer Kaja Nyström ihn lässt
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Kaja Nyström]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#Loser Kern]]

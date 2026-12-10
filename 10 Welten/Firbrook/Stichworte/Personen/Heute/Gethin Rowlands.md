@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00455
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00455"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ortsbürgermeister, fraktionslos; Doppelrolle: Schreiner an der Main Street, der die Galerien und Scheinfassaden repariert; unterbricht die Ratssitzung, solange draußen der Passbus hält
 
 ## Verbunden mit
-- [[Candlewick]] · [[Main Street]]
+- [[Candlewick]]
 
 ## Fundstellen
 - [[Oeffentliches_Netz#3.3 · Candlewick]]

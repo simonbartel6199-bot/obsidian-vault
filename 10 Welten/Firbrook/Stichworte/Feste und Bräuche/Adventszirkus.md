@@ -1,6 +1,5 @@
 ---
 typ: veranstaltung
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Terminkalender", "Themenband_Weihnachten_und_Advent", "Viertelband_Ost"]

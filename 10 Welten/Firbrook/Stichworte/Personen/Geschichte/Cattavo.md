@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00047
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00047"]
@@ -20,7 +19,7 @@ Cattavo, der erste Steinmetz der Hütte, ein Mann aus der Unterstadt, haut ihre 
 - Cattavo, der erste Steinmetz der Hütte, ein Mann aus der Unterstadt, haut ihre Würfelkapitelle und setzt sein Zeichen in jede Säule.
 
 ## Verbunden mit
-- [[Unterstadt]]
+- 
 
 ## Fundstellen
 - [[Bauwerksbuch_Kathedrale#Der Bau in Etappen]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01386
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01386"]
@@ -24,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - rechnet jeden Antrag in Festmeter um und sagt dazu, wie viel Dach es gäbe
 
 ## Verbunden mit
-- [[Neustadt]]
+- 
 
 ## Fundstellen
 - [[Oeffentliches_Netz#2.1 · Die Akteure]]

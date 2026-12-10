@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00304
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00304"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will Streckenposten werden und übt das Fahnenschwenken mit einem Geschirrtuch
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Síle Parsons]] · [[Blandovikastraße]]
+- [[Glenhaven]] · [[Síle Parsons]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]

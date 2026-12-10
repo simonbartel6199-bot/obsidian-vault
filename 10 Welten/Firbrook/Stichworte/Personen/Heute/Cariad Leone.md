@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01416
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01416"]
@@ -24,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will die Serie gewinnen, bevor Morcant Griffin aufhört
 
 ## Verbunden mit
-- [[Candlewick]] · [[Firglen]] · [[Morcant Griffin]]
+- [[Candlewick]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]
