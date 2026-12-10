@@ -359,3 +359,15 @@
 ## 6 · Neu gesammelt *(ungeprüft)*
 
 *Automatisch gesammelt (Plugin Terminsammler), sobald ein Band vom Entwurf zum Kanon wird. Prüfen, in die Abschnitte 1–4 übernehmen oder streichen und die Zeile hier löschen. Was hier steht, gilt noch nicht.*
+
+### Aus Terminkalender · 2026-12-10
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Heimspiel im Februar | Februar | *(offen)* | *(offen)* | Terminkalender 2 | Zeitangabe · Sport | Ein Heimspiel im Februar — Freiluftspiel der Candlewick Ospreys mit Eisbühne auf dem Rasen · Stadion · Candlewick HC · lose (Spielplan der Liga) · für alle mit Karte |
+| Mai bis September, sonntags — Kurkonzert im Musikpavillon | Mai; September; sonntags | *(offen)* | *(offen)* | Terminkalender 2 | Zeitangabe · Konzert | Mai bis September, sonntags — Kurkonzert im Musikpavillon · Kurpark (ST-58) · Kurverwaltung (offen) · fest · für alle |
+| Letzter Samstag im Juli — Sommerturnier der Freizeitmannschaften | Juli | *(offen)* | *(offen)* | Terminkalender 2 | Zeitangabe · Sport | Letzter Samstag im Juli — Sommerturnier der Freizeitmannschaften · Leichtathletik- und Breitensportstadion, Klosterbrunn · FC Klosterbrunn · formelbasiert |
+| Herbstmarkt | Oktober | *(offen)* | *(offen)* | Terminkalender 2 | Zeitangabe · Markt | Samstag im Oktober und der Sonntag danach — Herbstmarkt mit Käsepreis, Bergkäse aus dem Vorland und aus dem Kessel, Jury aus der Stadt · (Ort offen) · Ehrbare Käsergilde vom Tal · … |
+| Dienstags, 9–12 Uhr — Sprechstunde der Stadt | Dienstags; 9–12 Uhr | *(offen)* | *(offen)* | Terminkalender 3 | Zeitangabe · Versammlung | Dienstags, 9–12 Uhr — Sprechstunde der Stadt · Rathaus der Ortsgemeinde, Esunertosplatz (GF DK-03) · Stadt · fest · für alle |
+| Donnerstags, 9–12 Uhr — Sprechstunde der Stadt | Donnerstags; 9–12 Uhr | *(offen)* | *(offen)* | Terminkalender 4 | Zeitangabe · Versammlung | Donnerstags, 9–12 Uhr — Sprechstunde der Stadt · Rathaus der Ortsgemeinde am Anger (GF DV-03) · Stadt · fest · für alle |
+| Übers Jahr — Konzerte, Theater und Messen | *(offen)* | *(offen)* | *(offen)* | Terminkalender 1 | Name · Konzert | Übers Jahr — Konzerte, Theater und Messen · Rosalie-Bouchard-Arena · Arena GmbH · lose |
