@@ -1,6 +1,5 @@
 ---
 typ: fest
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["6. Dezember"]
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Geschichtsbuch"]
@@ -26,7 +25,7 @@ Am Nikolaustag 1336 weiht ihn Bischof Cormac.
 - Am Nikolaustag fährt der Nikolaus mit und verteilt in jedem Wagen Äpfel und Nüsse.
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Bischof Cormac]] · [[Nikolausaktion der Malteser]] · [[Heilige Nacht]] · [[Nikolausruf]]
+- [[Kathedrale St. Nikolaus (Neustadt)]]
 
 ## Fundstellen
 - [[Terminregister]]

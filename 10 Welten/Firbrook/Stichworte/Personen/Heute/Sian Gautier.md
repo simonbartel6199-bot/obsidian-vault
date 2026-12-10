@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01219
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01219"]
@@ -24,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Eng arbeitet sie mit Megan Bramwell und mit Muira Richard an der Pflegeschule
 
 ## Verbunden mit
-- [[Shona MacPhail]] · [[Megan Bramwell]] · [[Muira Richard]]
+- 
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00882
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00882"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Behauptet, der Uhrenturm des Gymnasiums gehe eine halbe Minute nach, und hat es der Schule schon dreimal schriftlich gegeben
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Jan G. Sund]] · [[Lenny Gerlach]] · [[Bunte Reihe (Fischerwiek)]]
+- [[Fischerwiek]] · [[Jan G. Sund]] · [[Lenny Gerlach]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

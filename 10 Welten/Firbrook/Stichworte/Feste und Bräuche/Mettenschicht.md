@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Ausnahmenregister", "Buch_der_Menschen_Doerfer", "Buch_der_kleinen_Vereine"]
@@ -26,7 +25,7 @@ Den Namen gibt der Ort sich nach den Kerzen und Grubenlampen, mit denen die Rüc
 - Woran sie hängt: an der Mettenschicht am dritten Adventssonntag und an den Führungen durch den Stollen.
 
 ## Verbunden mit
-- [[Der Wassereinbruch im Bergwerk (1897)]] · [[Altes Bergwerk (Candlewick)]] · [[Candlewick]] · [[Megan Sutherland]] · [[Owain Hughes]] · [[Morag Cameron]] · [[Murray MacCrimmon]] · [[Fenwick Square]] · [[Neujahrsgeläut]] · [[Luciafest in der Fischerwiek]]
+- [[Der Wassereinbruch im Bergwerk (1897)]] · [[Altes Bergwerk (Candlewick)]] · [[Candlewick]] · [[Megan Sutherland]] · [[Owain Hughes]] · [[Morag Cameron]]
 
 ## Fundstellen
 - [[Terminregister]]

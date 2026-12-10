@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01358
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01358"]
@@ -24,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Dörfer, Neelville, Höfe)
 
 ## Verbunden mit
-- [[Neelville]] · [[Ivar Brun]] · [[Mireille Vidal]] · [[Burgfest in Caisteal Nèill]]
+- [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

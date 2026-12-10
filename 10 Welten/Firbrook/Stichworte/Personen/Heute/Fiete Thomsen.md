@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00417
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00417"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spezialist für das Spiel mit sieben Feldspielern gegen sechs
 
 ## Verbunden mit
-- [[Firbrook HK]] · [[Fischerwiek]]
+- [[Firbrook HK]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Trainerstab]]

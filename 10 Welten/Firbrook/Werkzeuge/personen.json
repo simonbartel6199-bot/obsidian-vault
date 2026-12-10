@@ -1375,7 +1375,7 @@
   "name": "Morcant Griffin",
   "alter": 54,
   "rolle": "Karosseriebauermeister, Teamchef von Firglen Racing",
-  "text": "hat eine eigene Werkstatt im Dorf und fuhr bis 2009 selbst Tourenwagen im Automobilclub Salzpass (Vereinsbuch Motorsport). *(Entwurf)*",
+  "text": "hat eine eigene Werkstatt im Dorf und fuhr bis 2009 selbst Tourenwagen im Automobilclub Salzpass (Vereinsbuch Motorsport).",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Leise Verbindungen",
   "kopf": [
@@ -1554,9 +1554,9 @@
  },
  {
   "name": "Cariad Leone",
-  "alter": 36,
+  "alter": 22,
   "rolle": "Physiotherapeutin in der Kuranlage",
-  "text": "fährt seit zwölf Jahren Tourenwagen für Firglen Racing und behandelt nach dem Rennen die Nacken der halben Boxengasse (Vereinsbuch Motorsport). *(Entwurf)*",
+  "text": "fährt ihre zweite Saison Tourenwagen für Firglen Racing und behandelt nach dem Rennen schon die Nacken der halben Boxengasse (Vereinsbuch Motorsport). *(Entwurf)*",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Leise Verbindungen",
   "kopf": [
@@ -15729,7 +15729,7 @@
  },
  {
   "name": "Cariad Leone",
-  "alter": 36,
+  "alter": 22,
   "rolle": "Hang",
   "text": "",
   "band": "Ortsband_Candlewick",
@@ -17357,7 +17357,7 @@
   "name": "Simon Bartel",
   "alter": 27,
   "rolle": "Gruppenführer; Brandmeister, Truppführer, Maschinist, Vorbeugender Brandschutz.",
-  "text": "Aussehen, Beruf, Wohnort, seit wann dabei, Stufe, Helm und Eigenheit *(offen)*. Fährt Tourenwagen für Firglen Racing im Automobilclub Salzpass (Vereinsbuch Motorsport). *(Entwurf)*",
+  "text": "Aussehen, Beruf, Wohnort, seit wann dabei, Stufe, Helm und Eigenheit *(offen)*.",
   "band": "Personenband_Feuerwehr",
   "abschnitt": "Gruppenführerinnen und Gruppenführer",
   "kopf": [
@@ -27606,7 +27606,7 @@
   "abschnitt": "3.2 · Firglen Racing, Candlewick",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
   "zeile": 109,
@@ -27621,7 +27621,7 @@
   "abschnitt": "3.2 · Firglen Racing, Candlewick",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
   "zeile": 110,
@@ -27629,14 +27629,14 @@
  },
  {
   "name": "Cariad Leone",
-  "alter": 36,
+  "alter": 22,
   "rolle": "Fahrer",
   "text": "",
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.2 · Firglen Racing, Candlewick",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
   "zeile": 110,
@@ -27651,7 +27651,7 @@
   "abschnitt": "3.2 · Firglen Racing, Candlewick",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
   "zeile": 112,
@@ -27661,12 +27661,12 @@
   "name": "Simon Bartel",
   "alter": 27,
   "rolle": "Fahrer, Startnummer 12",
-  "text": "Gruppenführer der Freiwilligen Feuerwehr der Stadt; alles Weitere zu ihm steht bei der Feuerwehr *(offen)*.",
+  "text": "siehe Vollprofil Simon Bartel. *(Entwurf)*",
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.2 · Firglen Racing, Candlewick",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
   "zeile": 114,
@@ -27674,14 +27674,14 @@
  },
  {
   "name": "Cariad Leone",
-  "alter": 36,
+  "alter": 22,
   "rolle": "Fahrerin, Startnummer 11",
-  "text": "Physiotherapeutin in der Kuranlage, aus Candlewick; fährt seit zwölf Jahren im Team und behandelt nach dem Rennen die Nacken der halben Boxengasse. Hält die Startaufstellung jeder Saison in einem kleinen Heft fest. Will die Serie einmal gewinnen, bevor sie vierzig wird.",
+  "text": "Physiotherapeutin in der Kuranlage, gerade fertig mit der Ausbildung, aus Candlewick; kam aus der Kartjugend des Clubs und fährt ihre zweite Saison im Team. Behandelt nach dem Rennen schon die Nacken der halben Boxengasse und hält die Startaufstellung jedes Rennens in einem kleinen Heft fest. Will die Serie gewinnen, bevor Morcant Griffin aufhört. *(Entwurf)*",
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.2 · Firglen Racing, Candlewick",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
   "zeile": 116,
@@ -27696,7 +27696,7 @@
   "abschnitt": "3.3 · Wallace Racing, Kilbrannan",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
   "zeile": 125,
@@ -27711,7 +27711,7 @@
   "abschnitt": "3.3 · Wallace Racing, Kilbrannan",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
   "zeile": 126,
@@ -27726,7 +27726,7 @@
   "abschnitt": "3.3 · Wallace Racing, Kilbrannan",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
   "zeile": 126,
@@ -27741,7 +27741,7 @@
   "abschnitt": "3.3 · Wallace Racing, Kilbrannan",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
   "zeile": 128,
@@ -27756,7 +27756,7 @@
   "abschnitt": "3.3 · Wallace Racing, Kilbrannan",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
   "zeile": 130,
@@ -27771,7 +27771,7 @@
   "abschnitt": "3.3 · Wallace Racing, Kilbrannan",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
   "zeile": 132,
@@ -27786,7 +27786,7 @@
   "abschnitt": "3.4 · Écurie François, Port Lismore",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
   "zeile": 141,
@@ -27801,7 +27801,7 @@
   "abschnitt": "3.4 · Écurie François, Port Lismore",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
   "zeile": 142,
@@ -27816,7 +27816,7 @@
   "abschnitt": "3.4 · Écurie François, Port Lismore",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
   "zeile": 142,
@@ -27831,7 +27831,7 @@
   "abschnitt": "3.4 · Écurie François, Port Lismore",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
   "zeile": 144,
@@ -27846,7 +27846,7 @@
   "abschnitt": "3.4 · Écurie François, Port Lismore",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
   "zeile": 146,
@@ -27861,7 +27861,7 @@
   "abschnitt": "3.4 · Écurie François, Port Lismore",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
   "zeile": 148,

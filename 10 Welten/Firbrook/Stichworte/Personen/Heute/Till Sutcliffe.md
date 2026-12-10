@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00906
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00906"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Jedes Boot hat einen Namen, den außer ihm keiner benutzt
 
 ## Verbunden mit
-- [[Neustadt]] · [[Cerys Owen]] · [[Gilbert Bouchard]] · [[Speicherufer]]
+- [[Neustadt]] · [[Cerys Owen]] · [[Gilbert Bouchard]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]

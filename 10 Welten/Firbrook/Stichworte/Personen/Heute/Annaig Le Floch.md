@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00224
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00224"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit Ständen auf dem Adventsmarkt auf der Festwiese und auf dem kleinen Markt am Anger
 
 ## Verbunden mit
-- [[Neelville]] · [[Bente Martens]] · [[Caisteal Nèill (Neelville)]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
+- [[Neelville]] · [[Bente Martens]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Gassen]]

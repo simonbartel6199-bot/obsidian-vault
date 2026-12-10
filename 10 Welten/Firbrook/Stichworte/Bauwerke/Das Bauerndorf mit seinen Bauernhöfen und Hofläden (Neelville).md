@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["DV-01", "Das Bauerndorf mit seinen Bauernhöfen und Hofläden"]
 liegt_in: "[[Neelville]]"
@@ -32,7 +31,7 @@ Baujahre 1755–1800, auf Höfen seit um 50 v. Chr. · alpines Bauernhaus, gemau
 - Am Haltepunkt der Bahn: die Häuser an der Zufahrt mit Vordach über dem Gehweg.
 
 ## Verbunden mit
-- [[Neelville]] · [[Ulf Breitschulter]] · [[Kirche mit Kirchhof (Neelville)]] · [[Café und Restaurant (Neelville)]] · [[Die Gründung (Epoche)]]
+- [[Neelville]] · [[Ulf Breitschulter]] · [[Kirche mit Kirchhof (Neelville)]] · [[Café und Restaurant (Neelville)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

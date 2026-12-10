@@ -88,7 +88,7 @@
 
 **Zohra Cousin (17), Fahrerin, Startnummer 4** — zweite Saison; trainiert im Winter auf dem Eis bei den Eis- und Schneerennen am Ring mit einem geliehenen Wagen. Lacht im Fahrerlager viel und wird im Auto still. Will Rennfahrerin und Tierärztin werden, in dieser Reihenfolge.
 
-## Kapitel 3 · Tourenwagen *(Entwurf)*
+## Kapitel 3 · Tourenwagen
 
 ### 3.1 · Die Serie
 
@@ -107,13 +107,13 @@
 | **Fahrzeuge** | zwei Audi RS 3 LMS TCR, ein Lastwagen mit Auflieger |
 | **Startnummern** | 11 und 12 |
 | **Teamchef** | Morcant Griffin (54) |
-| **Fahrer** | Simon Bartel (27), Cariad Leone (36) |
+| **Fahrer** | Simon Bartel (27), Cariad Leone (22) *(Entwurf)* |
 
 **Morcant Griffin (54), Teamchef** — Karosseriebauermeister mit eigener Werkstatt in Candlewick; fuhr bis 2009 selbst Tourenwagen im Club und gründete danach das Team mit dem Geld aus dem Verkauf seines letzten Rennwagens. Richtet jede Delle am Wagen noch in der Nacht nach dem Rennen. Will einmal mit dem Team ein Rennen der großen Serien am Ring fahren.
 
-**Simon Bartel (27), Fahrer, Startnummer 12** — Gruppenführer der Freiwilligen Feuerwehr der Stadt; alles Weitere zu ihm steht bei der Feuerwehr *(offen)*.
+**Simon Bartel (27), Fahrer, Startnummer 12** — siehe Vollprofil Simon Bartel. *(Entwurf)*
 
-**Cariad Leone (36), Fahrerin, Startnummer 11** — Physiotherapeutin in der Kuranlage, aus Candlewick; fährt seit zwölf Jahren im Team und behandelt nach dem Rennen die Nacken der halben Boxengasse. Hält die Startaufstellung jeder Saison in einem kleinen Heft fest. Will die Serie einmal gewinnen, bevor sie vierzig wird.
+**Cariad Leone (22), Fahrerin, Startnummer 11** — Physiotherapeutin in der Kuranlage, gerade fertig mit der Ausbildung, aus Candlewick; kam aus der Kartjugend des Clubs und fährt ihre zweite Saison im Team. Behandelt nach dem Rennen schon die Nacken der halben Boxengasse und hält die Startaufstellung jedes Rennens in einem kleinen Heft fest. Will die Serie gewinnen, bevor Morcant Griffin aufhört. *(Entwurf)*
 
 ### 3.3 · Wallace Racing, Kilbrannan
 

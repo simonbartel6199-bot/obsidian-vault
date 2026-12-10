@@ -208,7 +208,7 @@ Ein Verein, der fast verschwunden wäre, bis zwei junge Männer unter der Marqui
 | **Vorsitz** | **Brynn Duval** (54), Präsidentin |
 | **Was er tut** | trägt die Rennstrecke; richtet die Rennen im Sommer, die Trackdays und die Eis- und Schneerennen im Winter aus; Clubabende, Bälle und Siegerfeiern im Clubhaus |
 | **Feste Termine** | Rennen im Sommer; Trackdays; Eis- und Schneerennen im Winter; Clubabende und Ball (Terminregister) |
-| **Serien und Teams** | Vereinsbuch Motorsport *(Entwurf)* |
+| **Serien und Teams** | Vereinsbuch Motorsport |
 
 Brynn Duval hat den Rennwagen restauriert, mit dem Isabeau Fitz-Néel am Salzpass gewann, und fährt ihn jedes Jahr beim historischen Rennen die Ehrenrunde.
 

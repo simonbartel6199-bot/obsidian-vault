@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01088
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01088"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat das Skelett im Übungszimmer „Nuala“ getauft
 
 ## Verbunden mit
-- [[Nuala]]
+- 
 
 ## Fundstellen
 - [[Themenband_Bildung#4 · Berufliche Bildung]]

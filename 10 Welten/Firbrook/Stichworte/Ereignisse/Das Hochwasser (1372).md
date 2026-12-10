@@ -1,6 +1,5 @@
 ---
 typ: ereignis
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "1372"
@@ -21,7 +20,7 @@ Hochwasser zerstört die Brücken und die Unterstadt am Fluss
 - Fürst und Unterstadt räumen gemeinsam den Schlamm, und für ein paar Jahre spricht man in der Unterstadt besser über die Burg als sonst.
 
 ## Verbunden mit
-- Epoche: [[Das späte Mittelalter (Epoche)]] · [[Unterstadt]] · [[Firwater]]
+- Epoche: [[Das späte Mittelalter (Epoche)]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Buch_der_Menschen_Firbrook", "Terminkalender", "Viertelband_Nord"]
@@ -18,7 +17,7 @@ April — Gedenken an die Sieben von 1848, Blumen am Gedenkstein · Unterstadt, 
 - Die längeren tragen die Namen der Gründerfamilie, der Menschen der Unterstadt und der Sieben von 1848, die übrigen die Namen von Steinen, Schafen und Weide; kurze Stücke heißen Gasse.
 
 ## Verbunden mit
-- [[Der Bürgeraufstand (1848)]] · [[Burgweg]] · [[Treasa MacIain]] · [[Unterstadt]]
+- [[Der Bürgeraufstand (1848)]] · [[Burgweg]] · [[Treasa MacIain]]
 
 ## Fundstellen
 - [[Terminregister]]

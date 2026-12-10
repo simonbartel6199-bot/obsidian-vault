@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00849
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00849"]
@@ -23,11 +22,10 @@ tags: [firbrook, stichwort, person, entwurf]
 - Maschinist, Vorbeugender Brandschutz
 - *(offen)*
 - Aussehen, Beruf, Wohnort, seit wann dabei, Stufe, Helm und Eigenheit *(offen)*
-- Fährt Tourenwagen für Firglen Racing im Automobilclub Salzpass (Vereinsbuch Motorsport). *(Entwurf)*
-- Gruppenführer der Freiwilligen Feuerwehr der Stadt; alles Weitere zu ihm steht bei der Feuerwehr *(offen)*
+- siehe Vollprofil Simon Bartel. *(Entwurf)*
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Firglen]] · [[Salzpass]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

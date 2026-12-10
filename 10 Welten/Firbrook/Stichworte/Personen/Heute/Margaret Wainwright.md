@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00666
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00666"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Pflegt die Linden am Kirchhof wie ihren eigenen Garten und schimpft jeden Herbst über das Laub, das sie dann doch gern zusammenrecht
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Eirik Momsen]] · [[Steinarplatz]]
+- [[Fischerwiek]] · [[Eirik Momsen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Altwiek]]

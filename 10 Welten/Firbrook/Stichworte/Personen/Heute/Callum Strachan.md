@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00286
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00286"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wehrführer; Doppelrolle: Schmied an der Main Street; sagt, in einem Dorf aus Holz sei die Wehr wichtiger als der Rat
 
 ## Verbunden mit
-- [[Candlewick]] · [[Freiwillige Feuerwehr Candlewick]] · [[Main Street]]
+- [[Candlewick]] · [[Freiwillige Feuerwehr Candlewick]]
 
 ## Fundstellen
 - [[Oeffentliches_Netz#3.3 · Candlewick]]

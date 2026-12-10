@@ -85,7 +85,7 @@ Drehleiter, Wechsellader und Boot fahren nur, wer dafür eigens ausgebildet ist.
 
 ### Gruppenführerinnen und Gruppenführer
 
-**Simon Bartel (27), Gruppenführer; Brandmeister, Truppführer, Maschinist, Vorbeugender Brandschutz.** Aussehen, Beruf, Wohnort, seit wann dabei, Stufe, Helm und Eigenheit *(offen)*. Fährt Tourenwagen für Firglen Racing im Automobilclub Salzpass (Vereinsbuch Motorsport). *(Entwurf)*
+**Simon Bartel (27), Gruppenführer; Brandmeister, Truppführer, Maschinist, Vorbeugender Brandschutz.** Aussehen, Beruf, Wohnort, seit wann dabei, Stufe, Helm und Eigenheit *(offen)*.
 
 **Aoife Murphy (34), Gruppenführerin. Seit 2004 dabei, 22 Jahre, Stufe 1, AL·EX 019; Brandmeisterin, Motorkettensäge.** Mittelgroß und drahtig, schmales Gesicht mit hellen Augenbrauen, kurzes rötliches Haar, das im Nacken immer etwas absteht; eine Laufuhr, die sie nie abnimmt. Zahnmedizinische Fachangestellte in einer Praxis in Kirchacker, verheiratet, zwei Kinder, wohnt in Kirchacker. Zählt bei jeder Übung halblaut die Sekunden mit, auch wenn niemand gefragt hat.
 

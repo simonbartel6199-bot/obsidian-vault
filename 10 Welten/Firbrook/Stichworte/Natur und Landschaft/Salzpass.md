@@ -1,6 +1,5 @@
 ---
 typ: pass
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Bealach an t-Salainn"]
 liegt_in: ["[[Gebirge]]"]
@@ -22,7 +21,7 @@ Pass, Passstraße West · Westen, ca. 2.170 m
 - Passbus Salzpass: Busbahnhof – Herluinstraße – Aubry-Ring – Sveinssonstraße – Passstraße West über den Salzpass (ca. 2.170 m) – aus dem Tal; alle 2 Stunden.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Pilgrims Pass]] · [[Herluinstraße]] · [[Aubry-Ring]] · [[Sveinssonstraße]] · [[Naoise Fitzgerald]] · [[Linh Kenny]] · [[Ghislain Reinhold]] · [[Eoin Rivière]]
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -96,8 +95,6 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - [[Organisationsband_Stadtwerke#6 · Personal]]
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#7 · Menschen]]
-- [[Personenband_Feuerwehr]]
-  - [[Personenband_Feuerwehr#Gruppenführerinnen und Gruppenführer]]
 - [[Rennkalender]]
   - [[Rennkalender#Kapitel 2 · Sommer 2027]]
   - [[Rennkalender#Kapitel 3 · Sommer 2028]]

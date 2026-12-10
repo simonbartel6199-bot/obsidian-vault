@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01231
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01231"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Cailan Flanagan (43)
 
 ## Verbunden mit
-- [[Cailan Flanagan]]
+- 
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

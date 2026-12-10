@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01121
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01121"]
@@ -25,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - lernt praxisintegriert: drei Tage in der Kita, zwei Tage an der Fachschule außerhalb des Tals
 
 ## Verbunden mit
-- [[Ó-Riain-Straße]] · [[Unterstadt]] · [[Valentine Powys]]
+- 
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

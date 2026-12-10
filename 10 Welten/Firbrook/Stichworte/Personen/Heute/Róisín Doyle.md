@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00824
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00824"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt jede Familie der Gassen beim Vornamen und setzt Fremde an den Tisch der Säumerfamilien, wenn es voll ist; bisher hat sich noch keiner beschwert, weil keiner sich traut
 
 ## Verbunden mit
-- [[Neustadt]] · [[Finlay Grant]] · [[Karsten Bier]] · [[Untertorstraße]] · [[Salzstraße]]
+- [[Neustadt]] · [[Finlay Grant]] · [[Karsten Bier]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]

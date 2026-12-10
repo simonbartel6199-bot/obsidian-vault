@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00301
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00301"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Neustadt]] · [[Gerd Nehr]] · [[Käthe MacDonald]] · [[Litumaraplatz]]
+- [[Neustadt]] · [[Gerd Nehr]] · [[Käthe MacDonald]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]

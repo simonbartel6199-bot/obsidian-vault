@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00904
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00904"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Taktgeberin mit hohem Tempo; liest die Abwehr in einer Sekunde und spielt den Pass, bevor die Lücke aufgeht; verlangt viel von sich und den anderen und sagt klar, was sie will; fordert in engen Spielen den Ball und übernimmt selbst
 
 ## Verbunden mit
-- [[Firbrook HK]] · [[Fischerwiek]]
+- [[Firbrook HK]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kapitel 8 · Die Frauen: Kader]]

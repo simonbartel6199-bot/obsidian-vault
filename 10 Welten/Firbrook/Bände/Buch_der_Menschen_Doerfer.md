@@ -282,7 +282,7 @@ Hynes nimmt die Bestellungen an, Hogan trägt sie den Hang hinauf, Stollen backt
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Candlewick, Abschnitt 2.1.*
 
-**Morcant Griffin (54), Karosseriebauermeister, Teamchef von Firglen Racing** — hat eine eigene Werkstatt im Dorf und fuhr bis 2009 selbst Tourenwagen im Automobilclub Salzpass (Vereinsbuch Motorsport). *(Entwurf)*
+**Morcant Griffin (54), Karosseriebauermeister, Teamchef von Firglen Racing** — hat eine eigene Werkstatt im Dorf und fuhr bis 2009 selbst Tourenwagen im Automobilclub Salzpass (Vereinsbuch Motorsport).
 
 
 ### Hang
@@ -317,7 +317,7 @@ Cameron hält den Schlüssel der Kirche, in der Lloyd spielt; Coates hackt ihr d
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Candlewick, Abschnitt 2.2.*
 
-**Cariad Leone (36), Physiotherapeutin in der Kuranlage** — fährt seit zwölf Jahren Tourenwagen für Firglen Racing und behandelt nach dem Rennen die Nacken der halben Boxengasse (Vereinsbuch Motorsport). *(Entwurf)*
+**Cariad Leone (22), Physiotherapeutin in der Kuranlage** — fährt ihre zweite Saison Tourenwagen für Firglen Racing und behandelt nach dem Rennen schon die Nacken der halben Boxengasse (Vereinsbuch Motorsport). *(Entwurf)*
 
 
 ### Bergwerk

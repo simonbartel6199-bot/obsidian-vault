@@ -1,6 +1,5 @@
 ---
 typ: gipfel
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Ceann na Stoirme"]
 liegt_in: ["[[Gebirge]]"]
@@ -20,7 +19,7 @@ Gipfel · Westen, südlich, ca. 2.776 m
 - Lage: Westen, südlich, ca. 2.776 m
 
 ## Verbunden mit
-- [[Gebirge]] · [[Sturmkappenhütte (Gebirge)]]
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00530
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00530"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fährt mit der Linie 1 zur Grundschule und kennt Hamish Drummond, weil er ihr jeden Morgen vom Fenster zuwinkt
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Cristina Costa]] · [[Hamish Drummond]] · [[Herluinstraße]]
+- [[Gartenfeld]] · [[Cristina Costa]] · [[Hamish Drummond]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]

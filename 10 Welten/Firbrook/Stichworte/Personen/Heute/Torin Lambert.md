@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00918
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00918"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Alpmeister der Almgenossenschaft Warmes Land
 
 ## Verbunden mit
-- [[Neelville]] · [[Eirik Hansen]] · [[Warmes Land]] · [[Burgfest in Caisteal Nèill]]
+- [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

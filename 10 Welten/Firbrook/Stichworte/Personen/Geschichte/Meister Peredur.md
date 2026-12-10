@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00145
 welt: "[[Firbrook]]"
 aliases: ["Peredur", "FB-P-00145"]

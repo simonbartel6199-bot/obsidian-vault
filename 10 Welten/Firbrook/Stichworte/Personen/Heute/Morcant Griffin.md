@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01415
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01415"]
@@ -18,13 +17,13 @@ tags: [firbrook, stichwort, person, entwurf]
 54 Jahre · Karosseriebauermeister, Teamchef von Firglen Racing · Main Street · Teamchef · Candlewick
 
 ## Stichworte
-- hat eine eigene Werkstatt im Dorf und fuhr bis 2009 selbst Tourenwagen im Automobilclub Salzpass (Vereinsbuch Motorsport). *(Entwurf)*
+- hat eine eigene Werkstatt im Dorf und fuhr bis 2009 selbst Tourenwagen im Automobilclub Salzpass (Vereinsbuch Motorsport)
 - Karosseriebauermeister mit eigener Werkstatt in Candlewick; fuhr bis 2009 selbst Tourenwagen im Club und gründete danach das Team mit dem Geld aus dem Verkauf seines letzten Rennwagens
 - Richtet jede Delle am Wagen noch in der Nacht nach dem Rennen
 - Will einmal mit dem Team ein Rennen der großen Serien am Ring fahren
 
 ## Verbunden mit
-- [[Candlewick]] · [[Firglen]] · [[Main Street]] · [[Salzpass]]
+- [[Candlewick]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]

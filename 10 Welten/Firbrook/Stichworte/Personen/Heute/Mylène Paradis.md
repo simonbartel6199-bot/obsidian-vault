@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00719
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00719"]
@@ -26,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Rinder mit Kyle Giguère hinauf; Mylène führt die Abtriebe der kleineren Höfe zusammen
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Biberweiher]] · [[Rowan Paradis]] · [[Sommerweiden]] · [[Kyle Giguère]]
+- [[Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

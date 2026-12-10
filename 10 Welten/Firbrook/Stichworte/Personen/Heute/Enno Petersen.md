@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00383
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00383"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - läuft jeden Gegenstoß
 
 ## Verbunden mit
-- [[Firbrook HK]] · [[Glenhaven]]
+- [[Firbrook HK]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kader]]
