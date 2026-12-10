@@ -120,7 +120,7 @@
 | Feld | Angabe |
 |---|---|
 | **Sitz** | Kilbrannan |
-| **Fahrzeuge** | zwei Hyundai Elantra N TCR, ein Lastwagen mit Werkstattaufbau |
+| **Fahrzeuge** | zwei CUPRA León VZ TCR, ein Lastwagen mit Werkstattaufbau |
 | **Startnummern** | 31 und 32 |
 | **Teamchefin** | Ilana Wallace (51) |
 | **Fahrer** | Phöbe Fabre (30), Keoni Denis (32) |
