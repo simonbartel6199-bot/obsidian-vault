@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00529
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00529"]
@@ -30,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wettet bei jeder Gelegenheit um einen Kuchen und verliert fast immer — die Küche der Wache lebt davon
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke]] · [[Isabeaustraße]]
+- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

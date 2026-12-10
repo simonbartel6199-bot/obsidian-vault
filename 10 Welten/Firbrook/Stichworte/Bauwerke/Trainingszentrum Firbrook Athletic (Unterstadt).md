@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-64", "Trainingszentrum Firbrook Athletic"]
 liegt_in: "[[Unterstadt]]"

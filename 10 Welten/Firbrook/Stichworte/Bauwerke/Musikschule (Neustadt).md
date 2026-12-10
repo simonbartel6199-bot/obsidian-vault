@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-18", "Musikschule"]
 liegt_in: "[[Neustadt]]"
@@ -41,6 +40,8 @@ Baujahre 1612 · Fachwerk über steinernem Erdgeschoss, wie die Fachwerkgassen �
   - [[Buch_der_kleinen_Vereine#Gälische Gesellschaft Firbrook]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Bildung und Kultur]]
+- [[Terminkalender]]
+  - [[Terminkalender#Monatlich]]
 - [[Terminregister]]
   - [[Terminregister#Monatlich und vierteljährlich]]
   - [[Terminregister#Winter]]

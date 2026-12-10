@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Galgenalm"]
 liegt_in: "[[Gebirge]]"
@@ -22,7 +21,7 @@ Alm an den Grenzsteinen des Moritasgos, Richtstätte der Aufständischen von 105
 - Sie wollen die Höfe des Hauses Néel plündern, für die Käsefehde, für die Galgenalm und für zweihundert Jahre unter den Eroberern.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Néel]] · [[Galgenalm-Unterstand (Gebirge)]]
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

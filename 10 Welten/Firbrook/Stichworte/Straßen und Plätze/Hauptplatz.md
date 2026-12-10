@@ -1,6 +1,5 @@
 ---
 typ: platz
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-09", "Hauptplatz mit barockem Brunnen"]
 liegt_in: ["[[Neustadt]]"]
@@ -29,7 +28,7 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
 - Winter: ein alter Mann im Mantel mit Kapuze, einen Tannenzweig und eine Laterne in den Händen; er steht zur Kathedrale hin, und im Advent steht der Weihnachtsbaum über ihm.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Kenny Ó Floinn]] · [[Bürgerbüro (Neustadt)]] · [[Kathedrale St. Nikolaus (Neustadt)]] · [[Rathaus (Neustadt)]] · [[Sparkasse (Neustadt)]] · [[Tourist-Information (Neustadt)]] · [[Mühlkanal]] · [[Smertula]] · [[Unterstadt]] · [[Graham]] · [[Großer Weihnachtsbaum der Stadt]] · [[Neujahrsgeläut]] · [[Heilige Nacht]] · [[Aedd Lutz]] · [[Timo Blanc]]
+- [[Neustadt]] · [[Kenny Ó Floinn]] · [[Bürgerbüro (Neustadt)]] · [[Kathedrale St. Nikolaus (Neustadt)]] · [[Rathaus (Neustadt)]] · [[Sparkasse (Neustadt)]] · [[Tourist-Information (Neustadt)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]
@@ -84,6 +83,9 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
   - [[Stadtbuch#Im Jahreslauf]]
   - [[Stadtbuch#Was dort geschieht]]
   - … und 8 weitere Abschnitte
+- [[Terminkalender]]
+  - [[Terminkalender#Täglich]]
+  - [[Terminkalender#Wöchentlich]]
 - [[Terminregister]]
   - [[Terminregister#Täglich]]
   - [[Terminregister#Wöchentlich]]

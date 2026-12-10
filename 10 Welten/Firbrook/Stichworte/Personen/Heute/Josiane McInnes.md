@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01148
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01148"]
@@ -24,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Strickt in Besprechungen
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Cordula Fitzpatrick]]
+- [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Tagdienst]]

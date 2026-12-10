@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00312
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00312"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Markt am Bahnhof
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Lindsay Gray]] · [[Mila Kowalski]] · [[Thilo Beck]] · [[Wohngebiet am Rand (Gartenfeld)]] · [[Proinsiasplatz]]
+- [[Gartenfeld]] · [[Lindsay Gray]] · [[Mila Kowalski]] · [[Thilo Beck]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

@@ -1,6 +1,5 @@
 ---
 typ: organisation
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Dorfwehr Candlewick"]
 art: Feuerwehr
@@ -24,7 +23,7 @@ Eigene Freiwillige Feuerwehr des Dorfs Candlewick.
 - einen Einsatzplan für den Stollen
 
 ## Verbunden mit
-- [[Candlewick]] · [[Freiwillige Feuerwehr der Stadt]] · [[Freiwillige Feuerwehr Glenhaven]] · [[Main Street]]
+- [[Candlewick]] · [[Freiwillige Feuerwehr der Stadt]] · [[Freiwillige Feuerwehr Glenhaven]]
 
 ## Personen (3)
 - [[Mairi Lowther]] (38) · Stellvertreterin

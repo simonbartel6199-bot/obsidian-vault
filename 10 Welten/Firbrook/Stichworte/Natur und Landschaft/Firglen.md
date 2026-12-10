@@ -1,6 +1,5 @@
 ---
 typ: landschaft
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Gleann a' Ghiuthais"]
 liegt_in: ["[[Firbrook]]"]
@@ -23,7 +22,7 @@ Tal · das ganze Gebiet innerhalb der Grate, mit dem Warmen Land
 - Gebiet: das ganze Kartenblatt des Stadtplans, 24 × 24 km, mit Firglen (*Gleann a' Ghiuthais*): Sommerweiden, Stadt, Graten, Nationalpark, Sonnenfenster und Warmem Land.
 
 ## Verbunden mit
-- [[Firbrook]] · [[Firwater]] · [[Fir Brook]] · [[Nationalpark]]
+- [[Firbrook]]
 - Teile: [[Sommerweiden]] · [[Sonnenfenster]] · [[Warmes Land]]
 
 ## Fundstellen

@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Winterturnier"]
 wann: "Wochenende nach dem 21. Dezember, fällt Heiligabend dazwischen, zwischen den Jahren"
@@ -27,7 +26,7 @@ Winterturnier der Ritter, seit 1290
 - Die Pipe Band spielt zur Eröffnung, zum Sonnenfeuer und zum Winterturnier, das Kurorchester zum Ball im Kurhotel.
 
 ## Verbunden mit
-- [[Der Landfrieden (1290)]] · [[Burg (Unterstadt)]] · [[Unterstadt]] · [[Neelville]] · [[Sonnenfeuer]]
+- [[Der Landfrieden (1290)]] · [[Burg (Unterstadt)]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Terminregister]]

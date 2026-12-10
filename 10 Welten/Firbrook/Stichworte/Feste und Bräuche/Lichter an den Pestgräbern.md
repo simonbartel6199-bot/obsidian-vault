@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "Allerseelen, 2. November, abends"
@@ -27,7 +26,7 @@ Lichter an den Pestgräbern von 1566
 - November stellen die Leute von Kirchacker Lichter an die Pestgräber von 1566, und Pfarrerin Tabea Reinhardt liest die Namen, die noch zu lesen sind (Terminregister).
 
 ## Verbunden mit
-- [[Die zweite Pest (1566)]] · [[Kirchacker]] · [[Sinéad Farrell]] · [[Ilka Vaughan]] · [[Ilan Cohen]] · [[Tabea Reinhardt]]
+- [[Die zweite Pest (1566)]] · [[Kirchacker]] · [[Sinéad Farrell]] · [[Ilka Vaughan]]
 
 ## Fundstellen
 - [[Terminregister]]

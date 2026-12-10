@@ -1,6 +1,5 @@
 ---
 typ: landschaft
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Na h-Àirighean"]
 liegt_in: ["[[Firglen]]", "[[Tal]]"]
@@ -25,7 +24,7 @@ Talbecken · alles im Becken außer der Stadt, mit Glenhaven und dem Kranichsee
 - Gebiet: das ganze Kartenblatt des Stadtplans, 24 × 24 km, mit Firglen (*Gleann a' Ghiuthais*): Sommerweiden, Stadt, Graten, Nationalpark, Sonnenfenster und Warmem Land.
 
 ## Verbunden mit
-- [[Firglen]] · [[Tal]] · [[Glenhaven]] · [[Kranichsee]] · [[Senovira]] · [[Nationalpark]] · [[Sonnenfenster]]
+- [[Firglen]] · [[Tal]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01273
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01273"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - am Ulfsring vor dem Stadtrand
 
 ## Verbunden mit
-- [[Sveinssonstraße]] · [[Ulfsring]]
+- 
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]

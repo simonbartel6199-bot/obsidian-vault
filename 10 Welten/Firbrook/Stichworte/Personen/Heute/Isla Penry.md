@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00525
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00525"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Trägt beim Lichterzug ihre eigene Grubenlampe und hat sie seit dem Sommer jeden Abend geputzt
 
 ## Verbunden mit
-- [[Candlewick]] · [[Emrys Pugh]] · [[Nerys Bevan]] · [[Main Street]] · [[Eilidh Gunn]]
+- [[Candlewick]] · [[Emrys Pugh]] · [[Nerys Bevan]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00395
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00395"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - kräftig, breites Grinsen, Locken; erzählt, seine Mutter habe die halbe Gruppe auf die Welt geholt, und hat recht
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Morag MacLeod]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#6 · Jugendfeuerwehr]]

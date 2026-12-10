@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-32", "Friedhofskapelle"]
 liegt_in: "[[Klosterbrunn]]"
@@ -30,7 +29,7 @@ Baujahre 1872 · neugotische Doppelkapelle aus honigfarbenem Kalkstein, passend 
 - Umfeld: vor dem Bau ein Vorplatz mit Kalksteinplatten, gerahmt von Eiben; die Wege des Friedhofs laufen auf die Durchfahrt zu.
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Cuthbert Haworth]] · [[Haworthstraße]]
+- [[Klosterbrunn]] · [[Cuthbert Haworth]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

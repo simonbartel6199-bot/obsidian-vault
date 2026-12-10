@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00351
 welt: "[[Firbrook]]"
 aliases: ["Marcus Ehrhardt", "FB-P-00351"]

@@ -1,6 +1,5 @@
 ---
 typ: ereignis
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "857"
@@ -23,7 +22,7 @@ Der Verrat: Litaviccos verrät dem Raben den Zug des Fürsten zur Alm; Hinterhal
 - Über sechzig Männer sterben, die meisten aus dem Tal.
 
 ## Verbunden mit
-- Epoche: [[Zoll, Blut und Nordmänner (Epoche)]] · [[Vorland]]
+- Epoche: [[Zoll, Blut und Nordmänner (Epoche)]]
 - Personen: [[Cassicos]] · [[Fürst Dumnorix]] · [[Litaviccos]]
 
 ## Fundstellen

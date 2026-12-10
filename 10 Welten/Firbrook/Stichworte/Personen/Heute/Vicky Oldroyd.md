@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00930
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00930"]
@@ -26,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stadt
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Étiennestraße]] · [[Dearbhla Alexiou]]
+- [[Klosterbrunn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]

@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "Neujahr, Mitternacht"
@@ -27,7 +26,7 @@ Neujahrsgeläut, ganzes Hauptgeläut
 - Am ersten Sonntag im Januar um 11 Uhr lädt die Stadt zum Neujahrsempfang in den großen Saal des Kurhauses, rund 600 Gäste; die Bürgermeisterin spricht, und die Ehrenamtlichen des Jahres werden geehrt.
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Glenn Heathcote]] · [[Mirren Hargreaves]] · [[Hauptplatz]]
+- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Glenn Heathcote]]
 
 ## Fundstellen
 - [[Terminregister]]

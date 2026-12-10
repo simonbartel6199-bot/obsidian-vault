@@ -1,6 +1,5 @@
 ---
 typ: hof
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Tal]]"]
@@ -19,7 +18,7 @@ Feldweg 4 m zum MacPherson-Hof, ca. 1,8 km
 - Jeder Hof erreicht über einen eigenen Feldweg (4 m) die nächste Straße außerhalb der Stadt: Südwest ca. 1,8 km (MacPherson-Hofweg), Nordnordost ca. 0,5 km (Munro-Hofweg), Nord ca. 2,8 km bis zur Ategnatastraße (Boudreau-Hofweg), Südsüdwest ca. 1,7 km (Lindberg-Hofweg).
 
 ## Verbunden mit
-- [[Tal]] · [[MacPherson-Hof]] · [[Munro-Hofweg]] · [[Ategnatastraße]] · [[Boudreau-Hofweg]] · [[Lindberg-Hofweg]]
+- [[Tal]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

@@ -1,6 +1,5 @@
 ---
 typ: ereignis
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Bergsturz am Osthang"]
 zeit: "1741"
@@ -23,7 +22,7 @@ Bergsturz am Osthang; der Weiler Ollersgrund wird verschüttet, die Stelle heiß
 - Die Leute nennen die Stelle die Stille Halde, und wer dort vorbeigeht, spricht leiser.
 
 ## Verbunden mit
-- Epoche: [[Das 18. Jahrhundert (Epoche)]] · [[Ollersgrund (Gebirge)]]
+- Epoche: [[Das 18. Jahrhundert (Epoche)]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

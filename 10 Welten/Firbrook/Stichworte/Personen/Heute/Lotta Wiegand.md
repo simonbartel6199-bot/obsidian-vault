@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00634
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00634"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Tochter von Lorenz Wiegand; hat jedem Kalb auf dem Hof einen Namen gegeben und hält die Namen besser auseinander als ihr Vater
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Lorenz Wiegand]]
+- [[Unterstadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

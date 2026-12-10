@@ -1,6 +1,5 @@
 ---
 typ: organisation
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Glenhaven Ring", "Circuit Isabeau Fitz-Néel", "Glenhaven Ring – Circuit Isabeau Fitz-Néel"]
 art: Betrieb
@@ -20,7 +19,7 @@ Betreibt die Rennstrecke mit Strecke, Veranstaltungen, Hotel und Restaurant im C
 - Geschäftsführerin **Jenna Maddox** (49)
 
 ## Verbunden mit
-- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Glenhaven]] · [[Jenna Maddox]] · [[Vito McGrath]] · [[Salzpass]] · [[Weihnachtsmarkt im Fahrerlager]] · [[Rennen auf der Rennstrecke]]
+- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Glenhaven]] · [[Jenna Maddox]] · [[Vito McGrath]]
 
 ## Personen (19)
 - [[Sadwyn Avril]] (45) · Streckendienst, Fahrer Safety Car 1
@@ -72,6 +71,8 @@ Betreibt die Rennstrecke mit Strecke, Veranstaltungen, Hotel und Restaurant im C
 - [[Organisationsband_Rettungsdienst]]
   - [[Organisationsband_Rettungsdienst#Sonderfälle]]
   - [[Organisationsband_Rettungsdienst#13 · Verhältnis zu anderen Organisationen]]
+- [[Terminkalender]]
+  - [[Terminkalender#Täglich]]
 - [[Terminregister]]
   - [[Terminregister#Täglich]]
   - [[Terminregister#Ganzjährig, Rhythmus offen]]

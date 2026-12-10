@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01085
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01085"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Freitags gibt es Fisch, und am letzten Schultag vor Weihnachten backt die Mensa für jedes Kind einen Lebkuchen
 
 ## Verbunden mit
-- [[Gartenfeld]]
+- 
 
 ## Fundstellen
 - [[Themenband_Bildung#3 · Die Agatha-MacCorquodale-Schulen]]

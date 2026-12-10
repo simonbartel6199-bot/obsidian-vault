@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-17", "Bibliothek"]
 liegt_in: "[[Neustadt]]"
@@ -46,6 +45,8 @@ Baujahre um 1200 · Romanik in spätromanischen Formen des Rheinlands; warmgelbe
   - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Bildung und Kultur]]
+- [[Terminkalender]]
+  - [[Terminkalender#Wöchentlich]]
 - [[Terminregister]]
   - [[Terminregister#Wöchentlich]]
   - [[Terminregister#Winter]]

@@ -1,6 +1,5 @@
 ---
 typ: platz
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-57", "Rhiannonplatz mit dem Standbild der Fürstin"]
 liegt_in: ["[[Neustadt]]"]
@@ -29,7 +28,7 @@ Baujahr des Standbilds um 1465 · spätgotisches Standbild aus Kalkstein, farbig
 - In den Händen: in der Rechten der große Schlüssel der Burg, in der Linken ein Buch, das Gesetzbuch des Tals.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Salzstraße]] · [[Bildhauer Gwrhyd]] · [[Fürstin Rhiannon]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]
@@ -38,6 +37,8 @@ Baujahr des Standbilds um 1465 · spätgotisches Standbild aus Kalkstein, farbig
   - [[Buch_der_Menschen_Firbrook#In den Gassen]]
 - [[Stadtbuch]]
   - [[Stadtbuch#1312 bis 1506 · Das späte Mittelalter]]
+- [[Terminkalender]]
+  - [[Terminkalender#Täglich]]
 - [[Terminregister]]
   - [[Terminregister#Täglich]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]

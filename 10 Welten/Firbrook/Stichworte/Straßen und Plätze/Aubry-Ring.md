@@ -1,6 +1,5 @@
 ---
 typ: straße
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Querachse"]
 liegt_in: ["[[Gartenfeld]]", "[[Fischerwiek]]", "[[Klosterbrunn]]", "[[Unterstadt]]", "[[Kirchacker]]"]
@@ -32,7 +31,7 @@ durch Kanal- und Bahnhofsviertel über die vorhandenen Straßen, über die Ringb
 - Kirchacker: Name nach: bleibt
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Fischerwiek]] · [[Klosterbrunn]] · [[Unterstadt]] · [[Kirchacker]] · [[Feuerwache (Kirchacker)]] · [[Wache Nordwest (Klosterbrunn)]] · [[Ategnatastraße]] · [[Senovirastraße]] · [[Isabeaustraße]] · [[Weihnachtsbahn]]
+- [[Gartenfeld]] · [[Fischerwiek]] · [[Klosterbrunn]] · [[Unterstadt]] · [[Kirchacker]] · [[Feuerwache (Kirchacker)]] · [[Wache Nordwest (Klosterbrunn)]]
 
 ## Fundstellen
 - [[Viertelband_Gartenfeld]]

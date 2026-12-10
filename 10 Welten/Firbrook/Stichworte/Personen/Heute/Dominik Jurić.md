@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00343
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00343"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Torjäger, stark im Strafraum; Nachfolger von Tunde Adeyemi
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]] · [[Tunde Adeyemi]]
+- [[Firbrook Athletic 1900]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Kader der Saison]]

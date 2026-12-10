@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "Samstag Mitte Juni, wenn die Almen schneefrei sind; Eaglerock-Alm gut zwei Wochen später; die Tiere der Stadt-Höfe ziehen früh um fünf durch Unterstadt und Kirchacker, Kreuzungen eine Stunde gesperrt"
@@ -23,7 +22,7 @@ Almauftrieb
 - Beim Almauftrieb läuft Elouan Lambert vorne neben dem Leitpferd.
 
 ## Verbunden mit
-- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Sommerweiden]] · [[Warmes Land]] · [[Elouan Lambert]] · [[Unterstadt]] · [[Kirchacker]] · [[Almabtrieb]] · [[Esunertosplatz]] · [[Grundsteintag der Kathedrale]]
+- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Sommerweiden]] · [[Warmes Land]] · [[Elouan Lambert]]
 
 ## Fundstellen
 - [[Terminregister]]

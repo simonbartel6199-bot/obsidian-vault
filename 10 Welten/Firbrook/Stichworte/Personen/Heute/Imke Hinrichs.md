@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00514
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00514"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Steht ab vier in der Backstube und ab sechs im Laden; mittags ist das Brot aus, und sie backt aus Prinzip nicht nach
 
 ## Verbunden mit
-- [[Neustadt]] · [[Untertorstraße]] · [[Salzstraße]] · [[Munro-Hof]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
