@@ -155,7 +155,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 
 **Die Kur.** Das **Kurhotel** mit den Kuppelhauben führt Direktorin Amber Prescott (45), mit Ballsaal und Kurgästen, die Wochen bleiben; Kurhaus, Badehaus und Trinkhalle leitet die Kurdirektorin Mirren Hargreaves (Themenband Gesundheitsversorgung). Im Sommer fährt Roy Crabtree (66) mit dem **Pferdeomnibus** vom Nordtor zum Kurpark, im Advent mit Decken und Laternen.
 
-**Gegenüber dem Krankenhaus.** Die Läden leben von Besuchern, Pflegekräften und Studierenden: die **Apotheke am Park** von Hannah Sutherland und Kiana Saleh mit Notdienst im Wechsel, **Blumen Pendleton** (Kira Pendleton, 29) mit den Sträußen für die Besucher und den Adventskränzen für die Stationen, und das **Café am Park** (Harriet Moorhouse, 34), das um sieben öffnet, weil dann der Nachtdienst endet.
+**Gegenüber dem Krankenhaus.** Die Läden leben von Besuchern, Pflegekräften und Studierenden: die **Apotheke am Park** von Hannah Sutherland und Kiana Saleh mit Notdienst im Wechsel, **Blumen Pendleton** (Kira Pendleton, 29) mit den Sträußen für die Besucher und den Adventskränzen für die Stationen, und das **Café am Park** (Harriet Moorhouse, 34), das um sechs öffnet, weil dann der Nachtdienst endet.
 
 **Am Friedhof.** Die **Friedhofsgärtnerei Radcliffe** (Neil Radcliffe, 51) legt im Advent auf jedes Grab, das sie pflegt, ein Tannengesteck; der **Steinmetz Haworth** (Toby Haworth, 33) haut Grabsteine aus dem Kalkstein des Tals und bessert die Fenstergewände der Cottages aus. In manchen Cottages arbeiten Ärzte mit eigener Praxis, Übersetzer und Lektorinnen der Hochschule; einige vermieten Ferienzimmer.
 
