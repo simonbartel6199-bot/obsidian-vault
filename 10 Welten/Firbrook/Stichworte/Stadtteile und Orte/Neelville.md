@@ -54,6 +54,8 @@ Neelville liegt auf der besten Weide des Tals, gerodet von einer Familie, die de
   - [[Fuhrparkdokument_Rettungsdienst#NKTW · System Strobel Typ B · 3 Fahrzeuge · 2/84-1 · 3/84-1 · 4/84-1 · 2023 · Glenhaven, Neelville, Candlewick]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#3.2 · Neelville]]
+- [[Oertliches_Netz_Neelville]]
+  - [[Oertliches_Netz_Neelville#3 · Quer durch Neelville]]
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#Zu Neelville: Spott und Hilfe]]
 - [[Stadtbuch]]

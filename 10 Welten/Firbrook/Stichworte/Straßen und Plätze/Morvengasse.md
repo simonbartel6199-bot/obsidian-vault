@@ -12,10 +12,10 @@ tags: [firbrook, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-südliche Hintergasse, 5 m, mit Spielplatz 
+südliche Hintergasse, 5 m, mit Spielplatz
 
 ## Stichworte
-- Was: südliche Hintergasse, 5 m, mit Spielplatz 
+- Was: südliche Hintergasse, 5 m, mit Spielplatz
 - Benannt nach: Morven, der Hebamme aus dem Kessel, 1597 vor dem Scheiterhaufen gerettet
 
 ## Verbunden mit

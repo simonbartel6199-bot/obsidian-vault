@@ -20,6 +20,7 @@ Almauftrieb
 - Ausrichter: Almgenossenschaften Warmes Land und Sommerweiden
 - Daraus erklären sich die Baujahre, die Monatsbilder mit dem Almauftrieb am Grundsteintag, die Figur des Glöckners Huw, die Grablege der Gründerin unter ihrem Grundstein, die Namen der Glocken nach dem Brand und die Orgel des Barock.
 - Woran sie hängt: am Almauftrieb und am Almabtrieb am zweiten Samstag im September mit Viehscheid am Esunertosplatz.
+- Beim Almauftrieb läuft Elouan Lambert vorne neben dem Leitpferd.
 
 ## Verbunden mit
 - [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Sommerweiden]] · [[Warmes Land]] · [[Elouan Lambert]] · [[Unterstadt]] · [[Kirchacker]] · [[Almabtrieb]] · [[Esunertosplatz]] · [[Grundsteintag der Kathedrale]]
@@ -36,3 +37,6 @@ Almauftrieb
   - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#3.1 · Glenhaven]]
+- [[Oertliches_Netz_Neelville]]
+  - [[Oertliches_Netz_Neelville#2.3 · Höfe]]
+  - [[Oertliches_Netz_Neelville#Die Almgenossenschaft Warmes Land]]

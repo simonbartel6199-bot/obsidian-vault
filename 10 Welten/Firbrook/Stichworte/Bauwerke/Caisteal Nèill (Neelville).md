@@ -41,6 +41,8 @@ Das Haus des Néel führt das Vorland durch die Fehden bis zum Landfrieden 1290;
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#3.2 · Neelville]]
   - [[Oeffentliches_Netz#5 · Bewusst offen gelassen]]
+- [[Oertliches_Netz_Neelville]]
+  - [[Oertliches_Netz_Neelville#Das Burgfest]]
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#7 · Historische Orte]]
 - [[Terminregister]]

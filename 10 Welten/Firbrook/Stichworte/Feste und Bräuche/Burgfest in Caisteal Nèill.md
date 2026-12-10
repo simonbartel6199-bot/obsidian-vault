@@ -19,10 +19,11 @@ Burgfest mit Markt und Ritterspielen *(Termin offen)*
 - NVW3 · Dampfzug, Burgfest und Gäste *(rein wirtschaftlich)*
 - Beteiligte: Dampfzug → Haltepunkt → Anger, Café, Hofläden, *Caisteal Nèill*; Fitz-Néel und Roussel → Burgfest mit Markt und Ritterspielen; im Advent acht Buden am Anger.
 - Offiziell gehört sie niemandem; die Ortsgemeinde lässt dort führen, Amaury Fitz-Néel bezahlt das Burgfest.
+- Zweck: wer in Neelville mit wem zu tun hat und woran es hängt — Anger, Café, Kirche, Blaskapelle, Burgfest, Dorfwehr, Höfe, Käse, Almgenossenschaft, Nachbarschaft, Verwandtschaft.
+- Vor zehn Jahren haben Fitz-Néel und Roussel das Burgfest in *Caisteal Nèill* wieder ins Leben gerufen; Fitz-Néel zahlt es zu einem guten Teil selbst und reitet den ersten Umzug.
 - Zum Burgfest mit Markt und Ritterspielen im Burghof, das Nadège Roussel und Amaury Fitz-Néel vor zehn Jahren wieder ins Leben gerufen haben, kommt das ganze Tal.
 - Florent Masson liefert jeden Samstag an Mireille Vidal und an die Burgschenke, Torin Lambert stellt die Pferde für die Ritterspiele beim Burgfest, Estelle Roche die Wolle für die Socken von Marthe Lefebvre, Nolwenn Brun den Obstbrand für das Café.
 - Einmal im Jahr ist das Burgfest in der Ruine.
-- Zum Burgfest kommt das halbe Tal.
 
 ## Verbunden mit
 - [[Caisteal Nèill (Neelville)]] · [[Neelville]] · [[Amaury Fitz-Néel]] · [[Nadège Roussel]] · [[Idun Paulsen]] · [[Torin Lambert]] · [[Florent Masson]] · [[Mireille Vidal]] · [[Estelle Roche]] · [[Marthe Lefebvre]] · [[Nolwenn Brun]]
@@ -39,6 +40,10 @@ Burgfest mit Markt und Ritterspielen *(Termin offen)*
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#3.2 · Neelville]]
   - [[Oeffentliches_Netz#5 · Bewusst offen gelassen]]
+- [[Oertliches_Netz_Neelville]]
+  - [[Oertliches_Netz_Neelville#2.1 · Anger]]
+  - [[Oertliches_Netz_Neelville#3 · Quer durch Neelville]]
+  - [[Oertliches_Netz_Neelville#Das Burgfest]]
 - [[Ortsband_Neelville]]
   - [[Ortsband_Neelville#Die Gäste]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]

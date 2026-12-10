@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 34 Jahre · Kita · Kita Glenhaven, Blandovikastraße 18, an der Morvengasse · Leiterin der Kita Glenhaven · Glenhaven
 
 ## Stichworte
-- Blandovikastraße *(Entwurf)*
+- Blandovikastraße
 - Glenhaven
 - rund 25, mit den Kindern aus Candlewick
 - Niamh Snook (24), hilft an freien Tagen aus
