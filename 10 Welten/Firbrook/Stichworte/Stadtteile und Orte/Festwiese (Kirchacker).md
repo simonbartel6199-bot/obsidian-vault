@@ -94,6 +94,7 @@ Am Ostrand Stadion und Festwiese mit dem Monument der Totenmatten.
   - [[Terminregister#An Spieltagen und Veranstaltungstagen]]
   - [[Terminregister#Advent und Weihnachten]]
   - [[Terminregister#Sommer]]
+  - [[Terminregister#Herbst]]
   - [[Terminregister#3 · Ohne Rahmen]]
 - [[Themenband_Kitas]]
   - [[Themenband_Kitas#6 · Alltag und Jahreslauf]]

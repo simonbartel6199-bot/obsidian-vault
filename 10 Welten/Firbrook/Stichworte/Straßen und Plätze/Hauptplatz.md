@@ -92,6 +92,7 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
   - [[Terminkalender#März]]
   - [[Terminkalender#Mai]]
   - [[Terminkalender#Juni]]
+  - [[Terminkalender#September]]
   - [[Terminkalender#November]]
   - [[Terminkalender#Dezember]]
 - [[Terminregister]]
