@@ -42,7 +42,7 @@
 | **Grundschule Fischerwiek** | im Schulzentrum, Sveinssonstraße 7 (GF ST-27) | rund 240 Kinder in zwölf Klassen | Fischerwiek, Glenhaven | Caitlin Hayes (28), Lehrerin der ersten Klasse |
 | **Grundschule Klosterbrunn** | Ignacestraße 10, Klosterbrunn | rund 160 Kinder in acht Klassen | Klosterbrunn, ein Teil der Neustadt | Bethany Crowther (46), Lehrerin |
 | **Grundschule Unterstadt** | Nualastraße 7, Unterstadt | rund 240 Kinder in zwölf Klassen | Unterstadt, ein Teil der Neustadt | Clodagh Brunel (47), Lehrerin der dritten und vierten Klasse |
-| **Grundschule Kirchacker** | Atepomarosstraße 21, Kirchacker | rund 170 Kinder in acht Klassen | Kirchacker, ein Teil der Neustadt | Ilka Vaughan (46), Lehrerin der dritten und vierten Klasse; Jeff Trainer (51), Hausmeister |
+| **Grundschule Kirchacker** | Atepomarosstraße 21, Kirchacker | rund 170 Kinder in acht Klassen | Kirchacker, ein Teil der Neustadt | Ilka Vaughan (46), Lehrerin der dritten und vierten Klasse; Ilan Cohen (44), Hausmeister |
 | **Dorfschule Candlewick** | Backsteinhaus am Platz, Candlewick (GF BS-01) | eine Klasse für alle Grundschuljahre | Candlewick | Eilidh Gunn (36), Lehrerin |
 
 **Beschäftigte**. Gerechnet mit rund 1,25 Lehrkräften je Klasse (Unterricht, Förderstunden, Vertretung) und je Schule Sekretariat, Hausmeister und die Kräfte für Mittagessen und Betreuung:
@@ -78,7 +78,7 @@ Die Grundschule Fischerwiek zählt beim Schulzentrum mit (Kapitel 3).
 
 **Unterstadt.** Die Schule an der Nualastraße trägt den Namen der Heilerin, die 1349 die Pestkranken pflegte. Clodagh Brunel geht mit jeder dritten und vierten Klasse den Weg der Sieben vom Dónalsplatz zum Burgweg.
 
-**Kirchacker.** Die Schule liegt im Fachwerkviertel. Ilka Vaughan geht mit jeder Klasse einmal zur Hauptwache und einmal zu den Pestgräbern; Jeff Trainer, der Hausmeister, trainiert nachmittags die D-Jugend.
+**Kirchacker.** Die Schule liegt im Fachwerkviertel. Ilka Vaughan geht mit jeder Klasse einmal zur Hauptwache und einmal zu den Pestgräbern; Hausmeister ist Ilan Cohen, Gerätewart der Freiwilligen Feuerwehr.
 
 **Candlewick.** Eilidh Gunn unterrichtet alle Grundschulkinder des Dorfs in einem Raum, so wie vor ihr Ruth MacEachern. Jeden Advent geht sie mit der Klasse im Lichterzug zum Mundloch, und jedes Kind trägt eine eigene Grubenlampe.
 

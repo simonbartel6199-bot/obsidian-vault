@@ -993,7 +993,7 @@ Radcliffe, Haworth und Barker arbeiten am Friedhof, den Bentley verwaltet; Dento
 
 Fontaine schreibt seine Chronik im Laden von Hartwig, und MacIain erzählt ihm, was in keinem Buch steht. Tus läutet, Bowen spielt, Pfarrer Lebrun predigt, und nach der Messe gehen alle zu Daly. Lacroix bäckt, Nyström trägt das Freibrot aus, und Fia bringt Besuch zuerst zum Keller.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Unterstadt, Abschnitt 2.1.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Unterstadt, Abschnitt 2.1.*
 
 ### Burg und Burgweg
 
@@ -1025,7 +1025,7 @@ Fontaine schreibt seine Chronik im Laden von Hartwig, und MacIain erzählt ihm, 
 
 MacQuarrie schließt morgens auf, Ashby öffnet den Garten, Gerung führt, Sinclair schickt die Kinder zu Palmer. Collet und Barbier kochen in der Schenke, Gingras in der Burgküche. Elen von Eporedor liest im Lesesaal die Akten, aus denen Gerung erzählt. Dahl steigt abends den Burgweg hinauf, wenn alle anderen herunterkommen.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Unterstadt, Abschnitt 2.2.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Unterstadt, Abschnitt 2.2.*
 
 ### Steinhäuser im Wohngebiet
 
@@ -1057,7 +1057,7 @@ MacQuarrie schließt morgens auf, Ashby öffnet den Garten, Gerung führt, Sincl
 
 Ketelsen schmiedet, Volkmann näht das Leder dazu, Steiner bringt beiden samstags den Sprudel. Morrison strickt aus Hamiltons Wolle, Orla Brunel hilft dort samstags. Clodagh Brunel und Rowlands bringen die Kinder des Viertels zu Hartley ins Bad. Seidel fährt morgens, wenn Kian Volkmann zur Schule geht.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Unterstadt, Abschnitt 2.3.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Unterstadt, Abschnitt 2.3.*
 
 ### Gehöfte und Hofblöcke
 
@@ -1107,7 +1107,7 @@ Ketelsen schmiedet, Volkmann näht das Leder dazu, Steiner bringt beiden samstag
 
 Urquhart lehrt Finlay Hamilton das Treiben, Morag Hamilton verkauft die Wolle an Morrison. Lorenz Wiegand, Guérin und Ahlers arbeiten auf demselben Hof, Dorothea Wiegand backt sonntags für alle. Grube repariert die Melkmaschine, Sheehan kommt zu den Kälbern, und Lotta hat beiden einen Namen für ihr Lieblingskalb verraten.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Unterstadt, Abschnitt 2.4.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Unterstadt, Abschnitt 2.4.*
 
 ### An der Ategnatastraße
 
@@ -1139,7 +1139,7 @@ Urquhart lehrt Finlay Hamilton das Treiben, Morag Hamilton verkauft die Wolle an
 
 Fahr, Morel, Kowalczyk und Brandt arbeiten in der Inspektion, Fahr sitzt mittwochs bei Daly. Owain Fairfax arbeitet gegenüber, Gemma Fairfax im Krankenhaus, Nora winkt Fahr. Pugh fährt an Spieltagen die Gäste, Vasseur schließt die Arena auf, Lund verkauft bei Holmes.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Unterstadt, Abschnitt 2.5.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Unterstadt, Abschnitt 2.5.*
 
 ### Arena und Arenapark
 
@@ -1161,7 +1161,7 @@ Fahr, Morel, Kowalczyk und Brandt arbeiten in der Inspektion, Fahr sitzt mittwoc
 
 Eriksson macht das Eis, Kavanagh sagt die Tore an, Leclerc und Ferreira kochen mit dem Käse und Lamm der Unterstadt. Holmes verkauft draußen, und wer hereinkommt, hat bei ihm seinen Schal gekauft.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Unterstadt, Abschnitt 2.6.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Unterstadt, Abschnitt 2.6.*
 
 ---
 
@@ -1319,7 +1319,7 @@ Die Patersons halten das Vieh, Ouellet zieht mit den Schafen, Robertson mit den 
 
 **Lisette Bouvier (58), Schaustellerin** — kommt mit ihrer Familie zu den Volksfesten, zum Zirkus und zum Adventsmarkt auf die Festwiese und hat dort ihren festen Platz neben dem Monument. Überwintert im Advent in ihrem Wagen am Rand der Wiese.
 
-**Jeff Trainer (51), Jugendtrainer** — trainiert ehrenamtlich die D-Jugend des Vereins auf dem Nebenplatz und ist unter der Woche Hausmeister der Grundschule Kirchacker; den Witz über seinen Namen hat er aufgegeben zu erklären. Isst mittags in der Stadiongaststätte immer dasselbe.
+**Jeff Trainer (51), Jugendtrainer** — trainiert ehrenamtlich die D-Jugend des Vereins auf dem Nebenplatz und ist unter der Woche Zeugwart des Vereins im Stadion; den Witz über seinen Namen hat er aufgegeben zu erklären. Isst mittags in der Stadiongaststätte immer dasselbe.
 
 **Stefano Lang (46), Stadiongaststätte im Atrium** — kocht unter der Woche Mittagstisch für die Praxen, das Pflegeheim und die Betriebshöfe; an Spieltagen ist die Gaststätte voll. Weiß, was Jeff Trainer bestellt, bevor er sich setzt.
 

@@ -22,11 +22,11 @@ tags: [firbrook, stichwort, person, entwurf]
 - Jugendfeuerwehrwartin, Motorkettensäge
 - ja
 - Mittelgroß und schlank, rundes Gesicht mit Grübchen, lange Braids, die sie im Einsatz zu einem Knoten dreht; große Kopfhörer um den Hals
-- Erzieherin in einer Kita in Kirchacker, ledig, wohnt in Kirchacker
+- Erzieherin in der Kita Bjarnasonweg, ledig, wohnt in Kirchacker
 - Kommt aus der Jugendfeuerwehr und betreut sie jetzt selbst mit
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
+- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Bjarnasonweg]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

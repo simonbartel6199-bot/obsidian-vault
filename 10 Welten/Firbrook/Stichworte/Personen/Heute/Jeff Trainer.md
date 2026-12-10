@@ -18,11 +18,11 @@ tags: [firbrook, stichwort, person, entwurf]
 51 Jahre · Jugendtrainer · Stadion und Festwiese · Kirchacker
 
 ## Stichworte
-- trainiert ehrenamtlich die D-Jugend des Vereins auf dem Nebenplatz und ist unter der Woche Hausmeister der Grundschule Kirchacker; den Witz über seinen Namen hat er aufgegeben zu erklären
+- trainiert ehrenamtlich die D-Jugend des Vereins auf dem Nebenplatz und ist unter der Woche Zeugwart des Vereins im Stadion; den Witz über seinen Namen hat er aufgegeben zu erklären
 - Isst mittags in der Stadiongaststätte immer dasselbe
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Federica Bianchi]] · [[Stacey Carlisle]] · [[Stefano Lang]] · [[Lichter an den Pestgräbern]]
+- [[Kirchacker]] · [[Federica Bianchi]] · [[Stacey Carlisle]] · [[Stefano Lang]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]

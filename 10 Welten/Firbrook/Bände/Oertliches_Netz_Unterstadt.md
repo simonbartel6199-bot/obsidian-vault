@@ -1,4 +1,4 @@
-# Örtliches Beziehungsnetz Unterstadt *(Entwurf)*
+# Örtliches Beziehungsnetz Unterstadt
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -8,7 +8,7 @@
 
 ---
 
-## 1 · Notation und Zuschnitt *(Entwurf)*
+## 1 · Notation und Zuschnitt
 
 | Zeichen | Bedeutung |
 |---|---|
@@ -22,7 +22,7 @@
 
 ---
 
-## 2 · In den Teilgebieten *(Entwurf)*
+## 2 · In den Teilgebieten
 
 ### 2.1 · Alte Unterstadt
 
@@ -93,7 +93,7 @@
 
 ---
 
-## 3 · Quer durch die Unterstadt *(Entwurf)*
+## 3 · Quer durch die Unterstadt
 
 | Verbindung | Grund |
 |---|---|
@@ -130,7 +130,7 @@
 
 ---
 
-## 4 · Nach außen *(Entwurf)*
+## 4 · Nach außen
 
 | Verbindung | Grund |
 |---|---|
@@ -159,7 +159,7 @@
 
 ---
 
-## 5 · Konstellationen *(Entwurf)*
+## 5 · Konstellationen
 
 ### Die Messe und das Wirtshaus
 

@@ -88,7 +88,8 @@
 | Laurie Atkinson → Pascale Robichaud | schneidet einmal in der Woche im Pflegeheim die Haare |
 | Stefano Lang → Pascale Robichaud | kocht unter der Woche den Mittagstisch für ihr Pflegeheim und die Praxen |
 | Odhrán Moran → Rhian Llewellyn | trägt samstags ihre Zeitungen aus |
-| Jeff Trainer → Ilka Vaughan | Hausmeister der Grundschule, an der sie unterrichtet |
+| Ilan Cohen → Ilka Vaughan | Hausmeister der Grundschule, an der sie unterrichtet |
+| Jeff Trainer → Federica Bianchi | Zeugwart des Vereins, dessen Geschäftsstelle sie führt |
 | Ivy Cormier → Alistair Cameron | dienstags nach dem Übungsabend stellt er den Feuerwehrleuten den großen Tisch frei |
 | Freya Nilsson → Ivy Cormier | Gärtnerin im Bauhof unter ihr; sieht sie dadurch öfter, als beiden lieb ist |
 | Jarek Kowalczyk → Ivy Cormier | Lagerist im Bauhof, dessen Disposition sie leitet |
@@ -115,6 +116,8 @@
 | Federica Bianchi → Mhairi McKinnon | führt die Geschäftsstelle des Vereins, dessen Präsidentin McKinnon ist |
 | Stacey Carlisle ↔ Rory Kavanagh | Hallensprecher in der Arena, sie beim Handball, er beim Eishockey (Unterstadt) |
 | Hana Tanaka → Kathleen Garrido | Chemielaborantin in ihrem Wasserlabor der Stadtwerke |
+| Zuri Diallo → Arran Klee | Erzieherin in der Kita Bjarnasonweg, die Klee leitet |
+| Zuri Diallo ↔ Estrella Jarvis | Erzieherinnen in derselben Kita; Jarvis malt mit den Kindern die Fahrzeuge der Wehr |
 | Mateo Gallagher ↔ Patrick Gallagher | Sohn und Vater; Patrick ist in der Ehrenabteilung der Wehr |
 
 ---
@@ -135,7 +138,7 @@ Pascale Robichaud, Lukas Wiśniewski, Lina Thiel, Hedwig MacKay, Valérie Côté
 
 ### Die Hauptwache
 
-Ivy Cormier, Mateo Gallagher, Miriam Katz, Lucía Navarro, Alistair Cameron, Hedwig MacKay und Ilka Vaughan. Fünfzehn Aktive der Freiwilligen Feuerwehr wohnen in Kirchacker, darunter die Wehrleiterin. Cormier leitet die Disposition im Bauhof, fünf Minuten von der Wache. Gallagher fährt Bus mit geteilten Schichten und ist mittags oft der Erste an der Wache; Katz fährt im selben Depot. Dienstags nach dem Übungsabend steht bei Cameron der große Tisch frei. MacKay zählt von der Bank am Eannaplatz die Fahrzeuge, wenn die Hauptwache ausrückt. Vaughan geht mit jeder Klasse einmal zur Wache, und Navarro macht an derselben Schule die Brandschutzerziehung.
+Ivy Cormier, Mateo Gallagher, Miriam Katz, Lucía Navarro, Zuri Diallo, Alistair Cameron, Hedwig MacKay und Ilka Vaughan. Fünfzehn Aktive der Freiwilligen Feuerwehr wohnen in Kirchacker, darunter die Wehrleiterin. Cormier leitet die Disposition im Bauhof, fünf Minuten von der Wache. Gallagher fährt Bus mit geteilten Schichten und ist mittags oft der Erste an der Wache; Katz fährt im selben Depot. Dienstags nach dem Übungsabend steht bei Cameron der große Tisch frei. MacKay zählt von der Bank am Eannaplatz die Fahrzeuge, wenn die Hauptwache ausrückt. Vaughan geht mit jeder Klasse einmal zur Wache, und Navarro macht an derselben Schule die Brandschutzerziehung. In der Kita Bjarnasonweg, in der Diallo arbeitet, malen die Kinder die Fahrzeuge der Wehr; die Bilder hängen im Gerätehaus.
 
 ### Das Fachwerk und die Laternen
 

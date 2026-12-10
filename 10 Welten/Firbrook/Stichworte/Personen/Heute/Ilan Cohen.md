@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Erkennt jeden Schlauch an der Nummer und weiß, wer ihn zuletzt falsch aufgerollt hat
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
+- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Lichter an den Pestgräbern]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]
