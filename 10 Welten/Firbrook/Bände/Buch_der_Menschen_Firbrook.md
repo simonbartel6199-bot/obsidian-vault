@@ -204,7 +204,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 ### Die Stände des Wochenmarkts
 
-**Zweimal die Woche** *(Tage offen)* auf dem Hauptplatz rund um Grahams Brunnen, morgens ab 7 Uhr, mittags vorbei. Die vier Einzelhöfe stehen jedes Mal; dazu Hofstände aus den drei Ortsgemeinden.
+**Mittwochs und samstags** auf dem Hauptplatz rund um Grahams Brunnen, morgens ab 7 Uhr, mittags vorbei. Die vier Einzelhöfe stehen jedes Mal; dazu Hofstände aus den drei Ortsgemeinden.
 
 | Stand | Betrieb | Wer steht dort |
 |---|---|---|

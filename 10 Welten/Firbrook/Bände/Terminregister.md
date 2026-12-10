@@ -1,4 +1,4 @@
-# Terminregister *(Entwurf)*
+# Terminregister
 
 **Zweck:** sammelt alle Feste, Veranstaltungen, Saisons und wiederkehrenden Elemente, die in den Kanondokumenten stehen, damit der spätere Terminkalender der Stadt daraus gefüllt werden kann und nichts doppelt angelegt wird. Das Register läuft mit: Jedes neue Fest und jede neue Veranstaltung, die in einem Dokument entsteht, wird hier im selben Schritt eingetragen.
 
@@ -30,6 +30,7 @@
 
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle |
 |---|---|---|---|---|
+| Wochenmarkt rund um Grahams Brunnen | mittwochs und samstags, 7–13 Uhr | Hauptplatz | Stadt, Amt 80 | GF ST-09, BdM Neustadt |
 | Hochamt mit Chor und Orgel, Hauptgeläut ohne Nikolausglocke | sonntags; währenddessen keine Führungen | Kathedrale | Bistum Allt a' Ghiuthais | BWB Kathedrale |
 | Ruhetag des Burgmuseums | montags, außer im Advent | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
 | Fundsachen im Firbrook Herald | montags | Firbrook Herald | Verlag Goldschmidt | TB KuM 9 |
@@ -206,7 +207,7 @@
 | Kaminfeuer im Fernsehen | 24. Dezember ab 16 Uhr | Kurhotel (ST-60), Kanal 9 | Kanal 9 | TB KuM 12 |
 | Finale des Pokalabends | im Advent *(Tag offen)* | Studio von Kanal 9, Lagerhausstraße 16 | Kanal 9 | TB KuM 12 |
 | Nachtwächterführung | im Advent *(Tage offen)* | Neustadt | Tourist-Information | TB ST 12 |
-| Kindergottesdienst mit Krippenspiel, jedes Jahr mit einem Gartenfelder Schaf *(Entwurf)* | Heiligabend, 15 Uhr | Gärtnerkirche, Proinsiasplatz 1 (ST-24) | evangelische Gemeinde Gartenfeld | TB KuG 5 |
+| Kindergottesdienst mit Krippenspiel, jedes Jahr mit einem Gartenfelder Schaf | Heiligabend, 15 Uhr | Gärtnerkirche, Proinsiasplatz 1 (ST-24) | evangelische Gemeinde Gartenfeld | TB KuG 5 |
 
 ### Winter
 
@@ -329,7 +330,7 @@
 | Gottesdienste an den hohen Festen (Ostern, Pfingsten, Weihnachten) mit dem ganzen Hauptgeläut | Kathedrale | Kathedrale | BWB Kathedrale |
 | Burgfest mit Markt und Ritterspielen *(Termin offen)* | Burghof der Ruine *Caisteal Nèill*, Neelville | Nadège Roussel und Amaury Fitz-Néel | Ortsband Neelville 6, Buch der Menschen der Dörfer |
 | Auftritte der Blaskapelle Neelville | bei jedem Fest auf dem Anger | Anger, Neelville | Blaskapelle Neelville | Ortsband Neelville 6, Buch der kleinen Vereine |
-| Familienfest der Freien evangelischen Gemeinde, die Bänke werden zur Seite geklappt *(Entwurf)* | weiße Kirche | Freie evangelische Gemeinde | TB KuG 6 |
+| Familienfest der Freien evangelischen Gemeinde, die Bänke werden zur Seite geklappt | weiße Kirche | Freie evangelische Gemeinde | TB KuG 6 |
 
 ---
 
@@ -352,7 +353,6 @@
 
 - **Weihnachtsbaum auf dem Hauptplatz und Obelisk:** folgt später.
 - **Weihnachtsmärkte:** weitere Märkte folgen.
-- **Wochenmarkt auf dem Hauptplatz:** zweimal die Woche rund um Grahams Brunnen (GF ST-09); Tage und Zeiten fehlen.
 
 ---
 
