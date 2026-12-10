@@ -289,8 +289,9 @@ Die Menschen von Neelville stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Gassen | Benoît Lévesque (54), Leiter der Diakoniestation im Tal |
 | Gassen | Brice Fleury (55), Landmaschinenmechaniker, Vorsitzender des SV Neelville |
 | Gassen | Jaro Proulx (16), Auszubildender zum Land- und Baumaschinenmechatroniker, Fahrer der Formelserie |
-| Anger | Marcella Renault (58), Fahrlehrerin, Teamchefin von Racing Neelville *(Entwurf)* |
-| Gassen | Silvester Asselin (41), Busfahrer im Regionalverkehr, Fahrer im Cuprennen *(Entwurf)* |
+| Anger | Marcella Renault (58), Fahrlehrerin, Teamchefin von Racing Neelville |
+| Gassen | Silvester Asselin (41), Busfahrer im Regionalverkehr, Fahrer im Cuprennen |
+| Gassen | Llewellyn Mendel (45), Lehrer für Geschichte, Fahrer beim historischen Rennen *(Entwurf)* |
 | Gassen | Enrico Marchetti (52), Wirt der Trattoria Marchetti im Vereinsheim |
 | Höfe | Marit Ek (48), Hofladen Ek |
 | Höfe | Ole Ek (52), Bauer |

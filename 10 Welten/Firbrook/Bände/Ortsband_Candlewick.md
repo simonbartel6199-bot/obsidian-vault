@@ -269,6 +269,7 @@ Die Menschen von Candlewick stehen im **Buch der Menschen der Dörfer**, Abschni
 | Main Street | Morcant Griffin (54), Karosseriebauermeister, Teamchef von Firglen Racing |
 | Hang | Émile Bergeron (25), Pflegefachmann beim Pflegedienst Arsenault |
 | Hang | Cariad Leone (22), Physiotherapeutin in der Kuranlage, Fahrerin der Tourenwagen |
+| Hang | Bénédicte Rostami (58), Restauratorin für Gemälde, Fahrerin beim historischen Rennen *(Entwurf)* |
 | Bergwerk | Ruth MacEachern (68), Vorsitzende des Grubenvereins |
 | Bergwerk | Archie Galbraith (82), Helfer von damals |
 | Bergwerk | Ewan Kincaid (27), Bergwerksführer |

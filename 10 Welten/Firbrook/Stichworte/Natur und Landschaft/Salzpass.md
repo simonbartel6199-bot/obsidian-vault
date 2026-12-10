@@ -144,6 +144,7 @@ Pass, Passstraße West · Westen, ca. 2.170 m
 - [[Vereinsbuch_Motorsport]]
   - [[Vereinsbuch_Motorsport#Kapitel 1 · Steckbrief]]
   - [[Vereinsbuch_Motorsport#2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven]]
+  - [[Vereinsbuch_Motorsport#5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#Um 1180 · Der Markt]]
   - [[Viertelband_Altstadt#Die Straßen]]

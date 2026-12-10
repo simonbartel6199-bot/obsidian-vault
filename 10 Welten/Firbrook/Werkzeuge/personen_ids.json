@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1431,
+ "naechste": 1440,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -14321,6 +14321,96 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Fahrer; Fahrerin, Startnummer 28, BMW M240i Racing"
+  },
+  {
+   "id": "FB-P-01431",
+   "seit": "2026-12-10",
+   "name": "Riwal Larouche",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Riwal Larouche.md",
+   "geburtsjahr": 1962,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Uhrmachermeister im Ruhestand, Leiter der Abteilung historische Fahrzeuge im Automobilclub Salzpass; Blandovikastraße; L"
+  },
+  {
+   "id": "FB-P-01432",
+   "seit": "2026-12-10",
+   "name": "Llewellyn Mendel",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Llewellyn Mendel.md",
+   "geburtsjahr": 1981,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Lehrer für Geschichte; Gassen; Fahrer; Fahrer, Startnummer 56, Porsche 356 A"
+  },
+  {
+   "id": "FB-P-01433",
+   "seit": "2026-12-10",
+   "name": "Bénédicte Rostami",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Bénédicte Rostami.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Restauratorin für Gemälde; Hang; Fahrer; Fahrerin, Startnummer 34, Bugatti Type 35B"
+  },
+  {
+   "id": "FB-P-01434",
+   "seit": "2026-12-10",
+   "name": "Habren West",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Habren West.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Teamchefin"
+  },
+  {
+   "id": "FB-P-01435",
+   "seit": "2026-12-10",
+   "name": "Treva Martins",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Treva Martins.md",
+   "geburtsjahr": 1991,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fahrer; Fahrer, Startnummer 88, BMW M3 (E30)"
+  },
+  {
+   "id": "FB-P-01436",
+   "seit": "2026-12-10",
+   "name": "Hildulf Gravel",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Hildulf Gravel.md",
+   "geburtsjahr": 1962,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fahrer; Fahrer, Startnummer 72, Ford Escort RS1600"
+  },
+  {
+   "id": "FB-P-01437",
+   "seit": "2026-12-10",
+   "name": "Rodolphe Al-Ali",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Rodolphe Al-Ali.md",
+   "geburtsjahr": 1985,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Teamchef"
+  },
+  {
+   "id": "FB-P-01438",
+   "seit": "2026-12-10",
+   "name": "Elizabeth De Santis",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Elizabeth De Santis.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fahrer; Fahrerin, Startnummer 8, Alfa Romeo 8C 2300"
+  },
+  {
+   "id": "FB-P-01439",
+   "seit": "2026-12-10",
+   "name": "Massimiliano Maxwell",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Massimiliano Maxwell.md",
+   "geburtsjahr": 1981,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fahrer; Fahrer, Startnummer 63, Jaguar E-Type"
   }
  ],
  "weltjahr": 2026,

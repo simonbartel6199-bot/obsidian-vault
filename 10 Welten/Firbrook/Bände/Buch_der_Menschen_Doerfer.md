@@ -46,6 +46,8 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 
 **Maite Guyot (42), Kfz-Meisterin, Teamchefin des Nachwuchsteams im Automobilclub Salzpass** — hat eine eigene Werkstatt im Dorf und leitet ehrenamtlich die Kartjugend des Clubs; ist selbst nie Rennen gefahren, weil das Geld fehlte (Vereinsbuch Motorsport).
 
+**Riwal Larouche (64), Uhrmachermeister im Ruhestand, Leiter der Abteilung historische Fahrzeuge im Automobilclub Salzpass** — stellt jeden Vergaser so genau ein wie früher eine Unruh und führt für jeden Wagen der Abteilung ein Buch mit allen Teilen seit dem Baujahr (Vereinsbuch Motorsport). *(Entwurf)*
+
 
 ### Hintergassen
 
@@ -160,7 +162,7 @@ Vidal kauft den Käse bei den Eks, Fournier bedient bei ihr. Janisch spielt in d
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neelville, Abschnitt 2.1.*
 
-**Marcella Renault (58), Fahrlehrerin, Teamchefin von Racing Neelville** — führt das Team im Cuprennen des Automobilclubs Salzpass und steht bei jedem Rennen mit der Stoppuhr ihres Vaters an der Boxenmauer (Vereinsbuch Motorsport). *(Entwurf)*
+**Marcella Renault (58), Fahrlehrerin, Teamchefin von Racing Neelville** — führt das Team im Cuprennen des Automobilclubs Salzpass und steht bei jedem Rennen mit der Stoppuhr ihres Vaters an der Boxenmauer (Vereinsbuch Motorsport).
 
 
 ### Gassen
@@ -201,7 +203,9 @@ Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen s
 
 **Jaro Proulx (16), Auszubildender zum Land- und Baumaschinenmechatroniker** — fährt die Formelserie des Automobilclubs Salzpass und schraubt am eigenen Wagen mit (Vereinsbuch Motorsport).
 
-**Silvester Asselin (41), Busfahrer im Regionalverkehr** — fährt für Racing Neelville einen BMW M2 Cup im Cuprennen und im Winter Curling (Vereinsbuch Motorsport). *(Entwurf)*
+**Silvester Asselin (41), Busfahrer im Regionalverkehr** — fährt für Racing Neelville einen BMW M2 Cup im Cuprennen und im Winter Curling (Vereinsbuch Motorsport).
+
+**Llewellyn Mendel (45), Lehrer für Geschichte** — fährt beim historischen Rennen den Porsche 356 A seines Großvaters, mit dem Fahrtenbuch von 1957 im Handschuhfach (Vereinsbuch Motorsport). *(Entwurf)*
 
 
 ### Höfe
@@ -323,6 +327,8 @@ Cameron hält den Schlüssel der Kirche, in der Lloyd spielt; Coates hackt ihr d
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Candlewick, Abschnitt 2.2.*
 
 **Cariad Leone (22), Physiotherapeutin in der Kuranlage** — fährt ihre zweite Saison Tourenwagen für Firglen Racing und behandelt nach dem Rennen schon die Nacken der halben Boxengasse (Vereinsbuch Motorsport).
+
+**Bénédicte Rostami (58), Restauratorin für Gemälde** — fährt beim historischen Rennen einen Bugatti Type 35B, den sie in elf Wintern wieder aufgebaut hat (Vereinsbuch Motorsport). *(Entwurf)*
 
 
 ### Bergwerk

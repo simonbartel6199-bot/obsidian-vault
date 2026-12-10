@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 41 Jahre · Busfahrer im Regionalverkehr · Gassen · Fahrer · Fahrer, Startnummer 62 · Neelville
 
 ## Stichworte
-- fährt für Racing Neelville einen BMW M2 Cup im Cuprennen und im Winter Curling (Vereinsbuch Motorsport). *(Entwurf)*
+- fährt für Racing Neelville einen BMW M2 Cup im Cuprennen und im Winter Curling (Vereinsbuch Motorsport)
 - Busfahrer im Regionalverkehr aus Neelville; kennt jede Kurve im Tal aus der Fahrerkabine und fährt im Rennen so gleichmäßig, dass man seine Rundenzeiten untereinander schreiben könnte
 - Spielt im Winter Curling
 - Will seiner früheren Fahrlehrerin einmal den Sieg in der Klasse schenken

@@ -196,6 +196,22 @@
   "art": "prosa"
  },
  {
+  "name": "Riwal Larouche",
+  "alter": 64,
+  "rolle": "Uhrmachermeister im Ruhestand, Leiter der Abteilung historische Fahrzeuge im Automobilclub Salzpass",
+  "text": "stellt jeden Vergaser so genau ein wie früher eine Unruh und führt für jeden Wagen der Abteilung ein Buch mit allen Teilen seit dem Baujahr (Vereinsbuch Motorsport). *(Entwurf)*",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Leise Verbindungen",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Glenhaven",
+   "Blandovikastraße",
+   "Leise Verbindungen"
+  ],
+  "zeile": 49,
+  "art": "prosa"
+ },
+ {
   "name": "Rurik Olsen",
   "alter": 17,
   "rolle": "Schüler am MacCorquodale-Gymnasium",
@@ -207,7 +223,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 54,
+  "zeile": 56,
   "art": "prosa"
  },
  {
@@ -222,7 +238,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 56,
+  "zeile": 58,
   "art": "prosa"
  },
  {
@@ -237,7 +253,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 58,
+  "zeile": 60,
   "art": "prosa"
  },
  {
@@ -252,7 +268,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 60,
+  "zeile": 62,
   "art": "prosa"
  },
  {
@@ -267,7 +283,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 62,
+  "zeile": 64,
   "art": "prosa"
  },
  {
@@ -282,7 +298,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 64,
+  "zeile": 66,
   "art": "prosa"
  },
  {
@@ -297,7 +313,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 66,
+  "zeile": 68,
   "art": "prosa"
  },
  {
@@ -312,7 +328,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 68,
+  "zeile": 70,
   "art": "prosa"
  },
  {
@@ -327,7 +343,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 70,
+  "zeile": 72,
   "art": "prosa"
  },
  {
@@ -342,7 +358,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 72,
+  "zeile": 74,
   "art": "prosa"
  },
  {
@@ -358,7 +374,7 @@
    "Hintergassen",
    "Leise Verbindungen"
   ],
-  "zeile": 80,
+  "zeile": 82,
   "art": "prosa"
  },
  {
@@ -374,7 +390,7 @@
    "Hintergassen",
    "Leise Verbindungen"
   ],
-  "zeile": 82,
+  "zeile": 84,
   "art": "prosa"
  },
  {
@@ -390,7 +406,7 @@
    "Hintergassen",
    "Leise Verbindungen"
   ],
-  "zeile": 84,
+  "zeile": 86,
   "art": "prosa"
  },
  {
@@ -405,7 +421,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 91,
+  "zeile": 93,
   "art": "prosa"
  },
  {
@@ -420,7 +436,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 93,
+  "zeile": 95,
   "art": "prosa"
  },
  {
@@ -435,7 +451,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 95,
+  "zeile": 97,
   "art": "prosa"
  },
  {
@@ -450,7 +466,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 97,
+  "zeile": 99,
   "art": "prosa"
  },
  {
@@ -465,7 +481,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 99,
+  "zeile": 101,
   "art": "prosa"
  },
  {
@@ -480,7 +496,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 101,
+  "zeile": 103,
   "art": "prosa"
  },
  {
@@ -495,7 +511,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 103,
+  "zeile": 105,
   "art": "prosa"
  },
  {
@@ -510,7 +526,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 105,
+  "zeile": 107,
   "art": "prosa"
  },
  {
@@ -525,7 +541,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 107,
+  "zeile": 109,
   "art": "prosa"
  },
  {
@@ -540,7 +556,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 109,
+  "zeile": 111,
   "art": "prosa"
  },
  {
@@ -555,7 +571,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 111,
+  "zeile": 113,
   "art": "prosa"
  },
  {
@@ -570,7 +586,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 113,
+  "zeile": 115,
   "art": "prosa"
  },
  {
@@ -585,7 +601,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 115,
+  "zeile": 117,
   "art": "prosa"
  },
  {
@@ -600,7 +616,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 117,
+  "zeile": 119,
   "art": "prosa"
  },
  {
@@ -615,7 +631,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 137,
+  "zeile": 139,
   "art": "prosa"
  },
  {
@@ -630,7 +646,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 139,
+  "zeile": 141,
   "art": "prosa"
  },
  {
@@ -645,7 +661,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 141,
+  "zeile": 143,
   "art": "prosa"
  },
  {
@@ -660,7 +676,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 143,
+  "zeile": 145,
   "art": "prosa"
  },
  {
@@ -675,7 +691,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 145,
+  "zeile": 147,
   "art": "prosa"
  },
  {
@@ -690,7 +706,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 147,
+  "zeile": 149,
   "art": "prosa"
  },
  {
@@ -705,7 +721,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 149,
+  "zeile": 151,
   "art": "prosa"
  },
  {
@@ -720,7 +736,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 151,
+  "zeile": 153,
   "art": "prosa"
  },
  {
@@ -735,7 +751,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 153,
+  "zeile": 155,
   "art": "prosa"
  },
  {
@@ -750,14 +766,14 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 155,
+  "zeile": 157,
   "art": "prosa"
  },
  {
   "name": "Marcella Renault",
   "alter": 58,
   "rolle": "Fahrlehrerin, Teamchefin von Racing Neelville",
-  "text": "führt das Team im Cuprennen des Automobilclubs Salzpass und steht bei jedem Rennen mit der Stoppuhr ihres Vaters an der Boxenmauer (Vereinsbuch Motorsport). *(Entwurf)*",
+  "text": "führt das Team im Cuprennen des Automobilclubs Salzpass und steht bei jedem Rennen mit der Stoppuhr ihres Vaters an der Boxenmauer (Vereinsbuch Motorsport).",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Leise Verbindungen",
   "kopf": [
@@ -766,7 +782,7 @@
    "Anger",
    "Leise Verbindungen"
   ],
-  "zeile": 163,
+  "zeile": 165,
   "art": "prosa"
  },
  {
@@ -781,7 +797,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 170,
+  "zeile": 172,
   "art": "prosa"
  },
  {
@@ -796,7 +812,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 172,
+  "zeile": 174,
   "art": "prosa"
  },
  {
@@ -811,7 +827,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 174,
+  "zeile": 176,
   "art": "prosa"
  },
  {
@@ -826,7 +842,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 176,
+  "zeile": 178,
   "art": "prosa"
  },
  {
@@ -841,7 +857,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 178,
+  "zeile": 180,
   "art": "prosa"
  },
  {
@@ -856,7 +872,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 180,
+  "zeile": 182,
   "art": "prosa"
  },
  {
@@ -871,7 +887,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 182,
+  "zeile": 184,
   "art": "prosa"
  },
  {
@@ -886,7 +902,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 184,
+  "zeile": 186,
   "art": "prosa"
  },
  {
@@ -901,7 +917,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 186,
+  "zeile": 188,
   "art": "prosa"
  },
  {
@@ -916,7 +932,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 188,
+  "zeile": 190,
   "art": "prosa"
  },
  {
@@ -931,7 +947,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 190,
+  "zeile": 192,
   "art": "prosa"
  },
  {
@@ -947,7 +963,7 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 198,
+  "zeile": 200,
   "art": "prosa"
  },
  {
@@ -963,7 +979,7 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 200,
+  "zeile": 202,
   "art": "prosa"
  },
  {
@@ -979,14 +995,14 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 202,
+  "zeile": 204,
   "art": "prosa"
  },
  {
   "name": "Silvester Asselin",
   "alter": 41,
   "rolle": "Busfahrer im Regionalverkehr",
-  "text": "fährt für Racing Neelville einen BMW M2 Cup im Cuprennen und im Winter Curling (Vereinsbuch Motorsport). *(Entwurf)*",
+  "text": "fährt für Racing Neelville einen BMW M2 Cup im Cuprennen und im Winter Curling (Vereinsbuch Motorsport).",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Leise Verbindungen",
   "kopf": [
@@ -995,7 +1011,23 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 204,
+  "zeile": 206,
+  "art": "prosa"
+ },
+ {
+  "name": "Llewellyn Mendel",
+  "alter": 45,
+  "rolle": "Lehrer für Geschichte",
+  "text": "fährt beim historischen Rennen den Porsche 356 A seines Großvaters, mit dem Fahrtenbuch von 1957 im Handschuhfach (Vereinsbuch Motorsport). *(Entwurf)*",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Leise Verbindungen",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Neelville",
+   "Gassen",
+   "Leise Verbindungen"
+  ],
+  "zeile": 208,
   "art": "prosa"
  },
  {
@@ -1010,7 +1042,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 211,
+  "zeile": 215,
   "art": "prosa"
  },
  {
@@ -1025,7 +1057,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 213,
+  "zeile": 217,
   "art": "prosa"
  },
  {
@@ -1040,7 +1072,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 215,
+  "zeile": 219,
   "art": "prosa"
  },
  {
@@ -1055,7 +1087,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 217,
+  "zeile": 221,
   "art": "prosa"
  },
  {
@@ -1070,7 +1102,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 219,
+  "zeile": 223,
   "art": "prosa"
  },
  {
@@ -1085,7 +1117,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 221,
+  "zeile": 225,
   "art": "prosa"
  },
  {
@@ -1100,7 +1132,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 223,
+  "zeile": 227,
   "art": "prosa"
  },
  {
@@ -1115,7 +1147,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 225,
+  "zeile": 229,
   "art": "prosa"
  },
  {
@@ -1130,7 +1162,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 227,
+  "zeile": 231,
   "art": "prosa"
  },
  {
@@ -1145,7 +1177,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 229,
+  "zeile": 233,
   "art": "prosa"
  },
  {
@@ -1160,7 +1192,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 231,
+  "zeile": 235,
   "art": "prosa"
  },
  {
@@ -1175,7 +1207,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 233,
+  "zeile": 237,
   "art": "prosa"
  },
  {
@@ -1190,7 +1222,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 235,
+  "zeile": 239,
   "art": "prosa"
  },
  {
@@ -1205,7 +1237,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 237,
+  "zeile": 241,
   "art": "prosa"
  },
  {
@@ -1220,7 +1252,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 239,
+  "zeile": 243,
   "art": "prosa"
  },
  {
@@ -1235,7 +1267,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 241,
+  "zeile": 245,
   "art": "prosa"
  },
  {
@@ -1250,7 +1282,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 243,
+  "zeile": 247,
   "art": "prosa"
  },
  {
@@ -1265,7 +1297,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 264,
+  "zeile": 268,
   "art": "prosa"
  },
  {
@@ -1280,7 +1312,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 266,
+  "zeile": 270,
   "art": "prosa"
  },
  {
@@ -1295,7 +1327,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 268,
+  "zeile": 272,
   "art": "prosa"
  },
  {
@@ -1310,7 +1342,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 270,
+  "zeile": 274,
   "art": "prosa"
  },
  {
@@ -1325,7 +1357,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 272,
+  "zeile": 276,
   "art": "prosa"
  },
  {
@@ -1340,7 +1372,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 274,
+  "zeile": 278,
   "art": "prosa"
  },
  {
@@ -1355,7 +1387,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 276,
+  "zeile": 280,
   "art": "prosa"
  },
  {
@@ -1370,7 +1402,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 278,
+  "zeile": 282,
   "art": "prosa"
  },
  {
@@ -1385,7 +1417,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 280,
+  "zeile": 284,
   "art": "prosa"
  },
  {
@@ -1400,7 +1432,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 282,
+  "zeile": 286,
   "art": "prosa"
  },
  {
@@ -1416,7 +1448,7 @@
    "Main Street",
    "Leise Verbindungen"
   ],
-  "zeile": 290,
+  "zeile": 294,
   "art": "prosa"
  },
  {
@@ -1431,7 +1463,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 297,
+  "zeile": 301,
   "art": "prosa"
  },
  {
@@ -1446,7 +1478,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 299,
+  "zeile": 303,
   "art": "prosa"
  },
  {
@@ -1461,7 +1493,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 301,
+  "zeile": 305,
   "art": "prosa"
  },
  {
@@ -1476,7 +1508,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 303,
+  "zeile": 307,
   "art": "prosa"
  },
  {
@@ -1491,7 +1523,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 305,
+  "zeile": 309,
   "art": "prosa"
  },
  {
@@ -1506,7 +1538,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 307,
+  "zeile": 311,
   "art": "prosa"
  },
  {
@@ -1521,7 +1553,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 309,
+  "zeile": 313,
   "art": "prosa"
  },
  {
@@ -1536,7 +1568,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 311,
+  "zeile": 315,
   "art": "prosa"
  },
  {
@@ -1551,7 +1583,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 313,
+  "zeile": 317,
   "art": "prosa"
  },
  {
@@ -1566,7 +1598,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 315,
+  "zeile": 319,
   "art": "prosa"
  },
  {
@@ -1581,7 +1613,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 317,
+  "zeile": 321,
   "art": "prosa"
  },
  {
@@ -1597,7 +1629,23 @@
    "Hang",
    "Leise Verbindungen"
   ],
-  "zeile": 325,
+  "zeile": 329,
+  "art": "prosa"
+ },
+ {
+  "name": "Bénédicte Rostami",
+  "alter": 58,
+  "rolle": "Restauratorin für Gemälde",
+  "text": "fährt beim historischen Rennen einen Bugatti Type 35B, den sie in elf Wintern wieder aufgebaut hat (Vereinsbuch Motorsport). *(Entwurf)*",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Leise Verbindungen",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Candlewick",
+   "Hang",
+   "Leise Verbindungen"
+  ],
+  "zeile": 331,
   "art": "prosa"
  },
  {
@@ -1612,7 +1660,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 332,
+  "zeile": 338,
   "art": "prosa"
  },
  {
@@ -1627,7 +1675,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 334,
+  "zeile": 340,
   "art": "prosa"
  },
  {
@@ -1642,7 +1690,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 336,
+  "zeile": 342,
   "art": "prosa"
  },
  {
@@ -15774,6 +15822,20 @@
   "art": "zelle"
  },
  {
+  "name": "Bénédicte Rostami",
+  "alter": 58,
+  "rolle": "Hang",
+  "text": "",
+  "band": "Ortsband_Candlewick",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Candlewick",
+   "7 · Menschen"
+  ],
+  "zeile": 272,
+  "art": "zelle"
+ },
+ {
   "name": "Ruth MacEachern",
   "alter": 68,
   "rolle": "Bergwerk",
@@ -15784,7 +15846,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 272,
+  "zeile": 273,
   "art": "zelle"
  },
  {
@@ -15798,7 +15860,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 273,
+  "zeile": 274,
   "art": "zelle"
  },
  {
@@ -15812,7 +15874,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 274,
+  "zeile": 275,
   "art": "zelle"
  },
  {
@@ -16233,6 +16295,20 @@
   "art": "zelle"
  },
  {
+  "name": "Riwal Larouche",
+  "alter": 64,
+  "rolle": "Blandovikastraße",
+  "text": "",
+  "band": "Ortsband_Glenhaven",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Glenhaven",
+   "7 · Menschen"
+  ],
+  "zeile": 281,
+  "art": "zelle"
+ },
+ {
   "name": "Xenia Stavrou",
   "alter": 48,
   "rolle": "Hintergassen",
@@ -16243,7 +16319,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 281,
+  "zeile": 282,
   "art": "zelle"
  },
  {
@@ -16257,7 +16333,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 282,
+  "zeile": 283,
   "art": "zelle"
  },
  {
@@ -16271,7 +16347,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 283,
+  "zeile": 284,
   "art": "zelle"
  },
  {
@@ -16285,7 +16361,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 284,
+  "zeile": 285,
   "art": "zelle"
  },
  {
@@ -16299,7 +16375,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 285,
+  "zeile": 286,
   "art": "zelle"
  },
  {
@@ -16313,7 +16389,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 286,
+  "zeile": 287,
   "art": "zelle"
  },
  {
@@ -16327,7 +16403,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 287,
+  "zeile": 288,
   "art": "zelle"
  },
  {
@@ -16341,7 +16417,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 288,
+  "zeile": 289,
   "art": "zelle"
  },
  {
@@ -16355,7 +16431,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 289,
+  "zeile": 290,
   "art": "zelle"
  },
  {
@@ -16369,7 +16445,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 290,
+  "zeile": 291,
   "art": "zelle"
  },
  {
@@ -16383,7 +16459,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 291,
+  "zeile": 292,
   "art": "zelle"
  },
  {
@@ -16397,7 +16473,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 292,
+  "zeile": 293,
   "art": "zelle"
  },
  {
@@ -16411,7 +16487,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 293,
+  "zeile": 294,
   "art": "zelle"
  },
  {
@@ -16425,7 +16501,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 294,
+  "zeile": 295,
   "art": "zelle"
  },
  {
@@ -16439,7 +16515,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 295,
+  "zeile": 296,
   "art": "zelle"
  },
  {
@@ -16453,7 +16529,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 296,
+  "zeile": 297,
   "art": "zelle"
  },
  {
@@ -16467,7 +16543,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 297,
+  "zeile": 298,
   "art": "zelle"
  },
  {
@@ -16481,7 +16557,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 298,
+  "zeile": 299,
   "art": "zelle"
  },
  {
@@ -16495,7 +16571,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 299,
+  "zeile": 300,
   "art": "zelle"
  },
  {
@@ -16509,7 +16585,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 300,
+  "zeile": 301,
   "art": "zelle"
  },
  {
@@ -16523,7 +16599,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 301,
+  "zeile": 302,
   "art": "zelle"
  },
  {
@@ -17012,6 +17088,20 @@
   "art": "zelle"
  },
  {
+  "name": "Llewellyn Mendel",
+  "alter": 45,
+  "rolle": "Gassen",
+  "text": "",
+  "band": "Ortsband_Neelville",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Neelville",
+   "7 · Menschen"
+  ],
+  "zeile": 294,
+  "art": "zelle"
+ },
+ {
   "name": "Enrico Marchetti",
   "alter": 52,
   "rolle": "Gassen",
@@ -17022,7 +17112,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 294,
+  "zeile": 295,
   "art": "zelle"
  },
  {
@@ -17036,7 +17126,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 295,
+  "zeile": 296,
   "art": "zelle"
  },
  {
@@ -17050,7 +17140,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 296,
+  "zeile": 297,
   "art": "zelle"
  },
  {
@@ -17064,7 +17154,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 297,
+  "zeile": 298,
   "art": "zelle"
  },
  {
@@ -17078,7 +17168,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 298,
+  "zeile": 299,
   "art": "zelle"
  },
  {
@@ -17092,7 +17182,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 299,
+  "zeile": 300,
   "art": "zelle"
  },
  {
@@ -17106,7 +17196,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 300,
+  "zeile": 301,
   "art": "zelle"
  },
  {
@@ -17120,7 +17210,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 301,
+  "zeile": 302,
   "art": "zelle"
  },
  {
@@ -17134,7 +17224,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 302,
+  "zeile": 303,
   "art": "zelle"
  },
  {
@@ -17148,7 +17238,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 303,
+  "zeile": 304,
   "art": "zelle"
  },
  {
@@ -17162,7 +17252,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 304,
+  "zeile": 305,
   "art": "zelle"
  },
  {
@@ -17176,7 +17266,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 305,
+  "zeile": 306,
   "art": "zelle"
  },
  {
@@ -17190,7 +17280,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 306,
+  "zeile": 307,
   "art": "zelle"
  },
  {
@@ -17204,7 +17294,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 307,
+  "zeile": 308,
   "art": "zelle"
  },
  {
@@ -17218,7 +17308,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 308,
+  "zeile": 309,
   "art": "zelle"
  },
  {
@@ -17232,7 +17322,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 309,
+  "zeile": 310,
   "art": "zelle"
  },
  {
@@ -17246,7 +17336,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 310,
+  "zeile": 311,
   "art": "zelle"
  },
  {
@@ -17260,7 +17350,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 311,
+  "zeile": 312,
   "art": "zelle"
  },
  {
@@ -27936,7 +28026,7 @@
   "abschnitt": "4.2 · Racing Neelville",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
   "zeile": 169,
@@ -27951,7 +28041,7 @@
   "abschnitt": "4.2 · Racing Neelville",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
   "zeile": 170,
@@ -27966,7 +28056,7 @@
   "abschnitt": "4.2 · Racing Neelville",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
   "zeile": 172,
@@ -27981,7 +28071,7 @@
   "abschnitt": "4.2 · Racing Neelville",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
   "zeile": 176,
@@ -27996,7 +28086,7 @@
   "abschnitt": "4.3 · Durand Cup Racing, Fort Bellamy",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
   "zeile": 186,
@@ -28011,7 +28101,7 @@
   "abschnitt": "4.3 · Durand Cup Racing, Fort Bellamy",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
   "zeile": 187,
@@ -28026,7 +28116,7 @@
   "abschnitt": "4.3 · Durand Cup Racing, Fort Bellamy",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
   "zeile": 187,
@@ -28041,7 +28131,7 @@
   "abschnitt": "4.3 · Durand Cup Racing, Fort Bellamy",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
   "zeile": 189,
@@ -28056,7 +28146,7 @@
   "abschnitt": "4.3 · Durand Cup Racing, Fort Bellamy",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
   "zeile": 191,
@@ -28071,7 +28161,7 @@
   "abschnitt": "4.3 · Durand Cup Racing, Fort Bellamy",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
   "zeile": 193,
@@ -28086,7 +28176,7 @@
   "abschnitt": "4.4 · Barre Motorsport, Stonehaven",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
   "zeile": 203,
@@ -28101,7 +28191,7 @@
   "abschnitt": "4.4 · Barre Motorsport, Stonehaven",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
   "zeile": 204,
@@ -28116,7 +28206,7 @@
   "abschnitt": "4.4 · Barre Motorsport, Stonehaven",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
   "zeile": 204,
@@ -28131,7 +28221,7 @@
   "abschnitt": "4.4 · Barre Motorsport, Stonehaven",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
   "zeile": 206,
@@ -28146,7 +28236,7 @@
   "abschnitt": "4.4 · Barre Motorsport, Stonehaven",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
   "zeile": 208,
@@ -28161,10 +28251,280 @@
   "abschnitt": "4.4 · Barre Motorsport, Stonehaven",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*",
+   "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
   "zeile": 210,
+  "art": "prosa"
+ },
+ {
+  "name": "Riwal Larouche",
+  "alter": 64,
+  "rolle": "Leiter",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
+  ],
+  "zeile": 231,
+  "art": "zelle"
+ },
+ {
+  "name": "Bénédicte Rostami",
+  "alter": 58,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
+  ],
+  "zeile": 232,
+  "art": "zelle"
+ },
+ {
+  "name": "Llewellyn Mendel",
+  "alter": 45,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
+  ],
+  "zeile": 232,
+  "art": "zelle"
+ },
+ {
+  "name": "Riwal Larouche",
+  "alter": 64,
+  "rolle": "Leiter der Abteilung",
+  "text": "Uhrmachermeister im Ruhestand aus Glenhaven; stellt jeden Vergaser so genau ein wie früher eine Unruh und führt für jeden Wagen der Abteilung ein Buch mit allen Teilen seit dem Baujahr. Will, dass jeder Wagen der Abteilung einmal im Jahr auf der Strecke fährt und keiner nur im Museum steht.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
+  ],
+  "zeile": 234,
+  "art": "prosa"
+ },
+ {
+  "name": "Bénédicte Rostami",
+  "alter": 58,
+  "rolle": "Fahrerin, Startnummer 34, Bugatti Type 35B",
+  "text": "Restauratorin für Gemälde aus Candlewick; hat den Bugatti in elf Wintern aus Teilen wieder aufgebaut, die über drei Länder verstreut waren. Fährt ihn hart, weil er dafür gebaut wurde. Will einmal mit offenem Verdeck über den Salzpass fahren, wo die ersten Rennen des Clubs waren.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
+  ],
+  "zeile": 236,
+  "art": "prosa"
+ },
+ {
+  "name": "Llewellyn Mendel",
+  "alter": 45,
+  "rolle": "Fahrer, Startnummer 56, Porsche 356 A",
+  "text": "Lehrer für Geschichte aus Neelville; fährt den Wagen seines Großvaters, der ihn 1957 neu gekauft hat, und hat im Handschuhfach noch das Fahrtenbuch von damals. Will den Wagen eines Tages an seine Tochter weitergeben, wenn sie den Führerschein hat.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
+  ],
+  "zeile": 238,
+  "art": "prosa"
+ },
+ {
+  "name": "Habren West",
+  "alter": 58,
+  "rolle": "Teamchefin",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "5.3 · Altenhafen Classic, Altenhafen",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "5.3 · Altenhafen Classic, Altenhafen"
+  ],
+  "zeile": 248,
+  "art": "zelle"
+ },
+ {
+  "name": "Treva Martins",
+  "alter": 35,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "5.3 · Altenhafen Classic, Altenhafen",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "5.3 · Altenhafen Classic, Altenhafen"
+  ],
+  "zeile": 249,
+  "art": "zelle"
+ },
+ {
+  "name": "Hildulf Gravel",
+  "alter": 64,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "5.3 · Altenhafen Classic, Altenhafen",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "5.3 · Altenhafen Classic, Altenhafen"
+  ],
+  "zeile": 249,
+  "art": "zelle"
+ },
+ {
+  "name": "Habren West",
+  "alter": 58,
+  "rolle": "Teamchefin",
+  "text": "hat in Altenhafen einen Handel für Ersatzteile alter Tourenwagen und kennt die Nummern der Teile auswendig; führt das Team als Schaufenster für ihre Werkstatt. Will einmal einen Wagen aus ihrer Werkstatt bei den großen historischen Rennen sehen.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "5.3 · Altenhafen Classic, Altenhafen",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "5.3 · Altenhafen Classic, Altenhafen"
+  ],
+  "zeile": 251,
+  "art": "prosa"
+ },
+ {
+  "name": "Treva Martins",
+  "alter": 35,
+  "rolle": "Fahrer, Startnummer 88, BMW M3 (E30)",
+  "text": "Fluglotse; fährt den M3, den er mit siebzehn als Poster über dem Bett hatte, und hat ihn mit Habren West Stück für Stück aufgebaut. Fährt spät auf die Bremse und früh aufs Gas. Will den Wagen nie verkaufen.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "5.3 · Altenhafen Classic, Altenhafen",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "5.3 · Altenhafen Classic, Altenhafen"
+  ],
+  "zeile": 253,
+  "art": "prosa"
+ },
+ {
+  "name": "Hildulf Gravel",
+  "alter": 64,
+  "rolle": "Fahrer, Startnummer 72, Ford Escort RS1600",
+  "text": "fuhr in den Achtzigern selbst Rallyes und ist der Älteste im Team; erzählt zu jeder Kurve eine Geschichte, die nicht immer stimmt. Will in dem Jahr, in dem er siebzig wird, noch einmal aufs Treppchen.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "5.3 · Altenhafen Classic, Altenhafen",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "5.3 · Altenhafen Classic, Altenhafen"
+  ],
+  "zeile": 255,
+  "art": "prosa"
+ },
+ {
+  "name": "Rodolphe Al-Ali",
+  "alter": 41,
+  "rolle": "Teamchef",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
+  ],
+  "zeile": 265,
+  "art": "zelle"
+ },
+ {
+  "name": "Elizabeth De Santis",
+  "alter": 58,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
+  ],
+  "zeile": 266,
+  "art": "zelle"
+ },
+ {
+  "name": "Massimiliano Maxwell",
+  "alter": 45,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
+  ],
+  "zeile": 266,
+  "art": "zelle"
+ },
+ {
+  "name": "Rodolphe Al-Ali",
+  "alter": 41,
+  "rolle": "Teamchef",
+  "text": "Restaurator für Karosserien in Val d'Orsenne; arbeitet mit dem Hammer auf dem Sandsack wie vor hundert Jahren und hat für das Team die Karosserie des Alfa neu getrieben. Will eine eigene Werkstatt für Vorkriegswagen eröffnen.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
+  ],
+  "zeile": 268,
+  "art": "prosa"
+ },
+ {
+  "name": "Elizabeth De Santis",
+  "alter": 58,
+  "rolle": "Fahrerin, Startnummer 8, Alfa Romeo 8C 2300",
+  "text": "Ärztin für Innere Medizin; hat den Alfa von ihrer Tante geerbt und erst mit fünfzig fahren gelernt, wie man ihn fährt. Fährt mit Lederkappe und Brille wie auf den alten Bildern. Will, dass ihre Nichte den Wagen einmal am Ring fährt.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
+  ],
+  "zeile": 270,
+  "art": "prosa"
+ },
+ {
+  "name": "Massimiliano Maxwell",
+  "alter": 45,
+  "rolle": "Fahrer, Startnummer 63, Jaguar E-Type",
+  "text": "Weinhändler; kauft und fährt nur Wagen, die er selbst schön findet, und hält die Rundenzeit für zweitrangig. Wird trotzdem jedes Jahr schneller. Will den E-Type einmal auf eigener Achse von Val d'Orsenne zum Ring und zurück fahren.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
+  ],
+  "zeile": 272,
   "art": "prosa"
  },
  {

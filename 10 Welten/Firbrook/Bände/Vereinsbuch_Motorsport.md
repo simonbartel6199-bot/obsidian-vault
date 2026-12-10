@@ -147,7 +147,7 @@
 
 **Enfys Kobayashi (25), Fahrerin, Startnummer 52** — studiert Meteorologie und sagt vor jedem Rennen das Wetter am Ring auf die Viertelstunde voraus, meistens richtig. Will einmal ein Regenrennen gewinnen, das sie selbst vorhergesagt hat.
 
-## Kapitel 4 · Cuprennen *(Entwurf)*
+## Kapitel 4 · Cuprennen
 
 ### 4.1 · Die Serie
 
@@ -209,6 +209,64 @@
 
 **Rhena Valentin (28), Fahrerin, Startnummer 28, BMW M240i Racing** — Mechanikerin im Team und Fahrerin zugleich; baut ihren Wagen selbst auf und fährt ihn am Wochenende. Will mit ihrem Erspartem einmal in die Klasse der GT3.
 
-## Kapitel 5 · Historisches Rennen
+## Kapitel 5 · Historisches Rennen *(Entwurf)*
 
-*(offen)*
+### 5.1 · Das Rennen
+
+| Feld | Angabe |
+|---|---|
+| **Fahrzeuge** | Rennwagen in ihrem Zustand aus der Zeit, in drei Klassen: Vorkriegswagen bis 1939; Sportwagen und GT 1947–1965; Tourenwagen und GT 1966–1990 |
+| **Startfeld** | rund **40** Wagen über alle drei Klassen |
+| **Fahrer** | mit Rennlizenz; viele fahren ihre eigenen Wagen |
+| **Rennen** | einmal im Jahr am Ring, je Klasse ein Rennen: Vorkriegswagen **6 Runden**, die beiden anderen Klassen je **10 Runden**; vorher die Ehrenrunde mit Isabeaus Siegerwagen (Rennkalender) |
+
+### 5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass
+
+| Feld | Angabe |
+|---|---|
+| **Sitz** | Clubhaus an der Rennstrecke; die Wagen stehen in den Garagen ihrer Besitzer |
+| **Fahrzeuge** | Bugatti Type 35B von 1929; Porsche 356 A von 1957 |
+| **Klassen** | Vorkriegswagen bis 1939; Sportwagen und GT 1947–1965 |
+| **Startnummern** | 34 und 56 |
+| **Leiter** | Riwal Larouche (64) |
+| **Fahrer** | Bénédicte Rostami (58), Llewellyn Mendel (45) |
+
+**Riwal Larouche (64), Leiter der Abteilung** — Uhrmachermeister im Ruhestand aus Glenhaven; stellt jeden Vergaser so genau ein wie früher eine Unruh und führt für jeden Wagen der Abteilung ein Buch mit allen Teilen seit dem Baujahr. Will, dass jeder Wagen der Abteilung einmal im Jahr auf der Strecke fährt und keiner nur im Museum steht.
+
+**Bénédicte Rostami (58), Fahrerin, Startnummer 34, Bugatti Type 35B** — Restauratorin für Gemälde aus Candlewick; hat den Bugatti in elf Wintern aus Teilen wieder aufgebaut, die über drei Länder verstreut waren. Fährt ihn hart, weil er dafür gebaut wurde. Will einmal mit offenem Verdeck über den Salzpass fahren, wo die ersten Rennen des Clubs waren.
+
+**Llewellyn Mendel (45), Fahrer, Startnummer 56, Porsche 356 A** — Lehrer für Geschichte aus Neelville; fährt den Wagen seines Großvaters, der ihn 1957 neu gekauft hat, und hat im Handschuhfach noch das Fahrtenbuch von damals. Will den Wagen eines Tages an seine Tochter weitergeben, wenn sie den Führerschein hat.
+
+### 5.3 · Altenhafen Classic, Altenhafen
+
+| Feld | Angabe |
+|---|---|
+| **Sitz** | Altenhafen |
+| **Fahrzeuge** | BMW M3 (E30) von 1988; Ford Escort RS1600 von 1972; ein Lastwagen mit Auflieger |
+| **Klasse** | Tourenwagen und GT 1966–1990 |
+| **Startnummern** | 88 und 72 |
+| **Teamchefin** | Habren West (58) |
+| **Fahrer** | Treva Martins (35), Hildulf Gravel (64) |
+
+**Habren West (58), Teamchefin** — hat in Altenhafen einen Handel für Ersatzteile alter Tourenwagen und kennt die Nummern der Teile auswendig; führt das Team als Schaufenster für ihre Werkstatt. Will einmal einen Wagen aus ihrer Werkstatt bei den großen historischen Rennen sehen.
+
+**Treva Martins (35), Fahrer, Startnummer 88, BMW M3 (E30)** — Fluglotse; fährt den M3, den er mit siebzehn als Poster über dem Bett hatte, und hat ihn mit Habren West Stück für Stück aufgebaut. Fährt spät auf die Bremse und früh aufs Gas. Will den Wagen nie verkaufen.
+
+**Hildulf Gravel (64), Fahrer, Startnummer 72, Ford Escort RS1600** — fuhr in den Achtzigern selbst Rallyes und ist der Älteste im Team; erzählt zu jeder Kurve eine Geschichte, die nicht immer stimmt. Will in dem Jahr, in dem er siebzig wird, noch einmal aufs Treppchen.
+
+### 5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne
+
+| Feld | Angabe |
+|---|---|
+| **Sitz** | Val d'Orsenne |
+| **Fahrzeuge** | Alfa Romeo 8C 2300 von 1932; Jaguar E-Type, Series 1, von 1963; ein Lastwagen mit geschlossenem Aufbau |
+| **Klassen** | Vorkriegswagen bis 1939; Sportwagen und GT 1947–1965 |
+| **Startnummern** | 8 und 63 |
+| **Teamchef** | Rodolphe Al-Ali (41) |
+| **Fahrer** | Elizabeth De Santis (58), Massimiliano Maxwell (45) |
+
+**Rodolphe Al-Ali (41), Teamchef** — Restaurator für Karosserien in Val d'Orsenne; arbeitet mit dem Hammer auf dem Sandsack wie vor hundert Jahren und hat für das Team die Karosserie des Alfa neu getrieben. Will eine eigene Werkstatt für Vorkriegswagen eröffnen.
+
+**Elizabeth De Santis (58), Fahrerin, Startnummer 8, Alfa Romeo 8C 2300** — Ärztin für Innere Medizin; hat den Alfa von ihrer Tante geerbt und erst mit fünfzig fahren gelernt, wie man ihn fährt. Fährt mit Lederkappe und Brille wie auf den alten Bildern. Will, dass ihre Nichte den Wagen einmal am Ring fährt.
+
+**Massimiliano Maxwell (45), Fahrer, Startnummer 63, Jaguar E-Type** — Weinhändler; kauft und fährt nur Wagen, die er selbst schön findet, und hält die Rundenzeit für zweitrangig. Wird trotzdem jedes Jahr schneller. Will den E-Type einmal auf eigener Achse von Val d'Orsenne zum Ring und zurück fahren.
