@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - ja
 - Straßenbahnfahrer, Schichtdienst
 - Mittelgroß und kräftig, breites Gesicht mit dunklen Augen, schwarze Locken bis zum Kinn, die er im Dienst zusammenbindet
-- Straßenbahnfahrer, Betriebshof in Kirchacker, verheiratet, ein Kind, wohnt in Kirchacker
+- Straßenbahnfahrer beim Betriebshof, verheiratet, ein Kind, wohnt in Kirchacker
 - Kann jeden Fahrplan der Stadt auswendig und nennt Einsatzstellen nach der nächsten Haltestelle
 
 ## Verbunden mit
