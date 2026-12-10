@@ -29,6 +29,8 @@ hinter dem Rathaus von der Untertorstraße nach Westen, ca. 490 m
   - [[Viertelband_Altstadt#Adressen]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#In den Gassen]]
+- [[Oertliches_Netz_Neustadt]]
+  - [[Oertliches_Netz_Neustadt#Das Café am Steg]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#Abnahme des Weihnachtsmarkts]]
 - [[Stadtbuch]]

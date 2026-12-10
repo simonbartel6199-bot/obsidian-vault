@@ -110,11 +110,11 @@
 | Emil Hinrichs → Dylan Griffiths | klingelt ihn an, wenn er bei Schnee vor sechs mit dem Stativ auf der Salzbrücke steht |
 | Finlay Grant → Alison MacPherson | bezieht das Weidefleisch von ihrem Hof; sie steht mit Käse und Fleisch auf dem Wochenmarkt |
 | Imke Hinrichs → Allan Munro | bezieht ihr Mehl vom Munro-Hof; er steht mit Mehl und Brot auf dem Wochenmarkt |
-| Soren Kjeldsen ↔ Sienna Moretti | beide in der Freiwilligen Feuerwehr an der Hauptwache *(Entwurf)* |
+| Soren Kjeldsen ↔ Sienna Moretti | beide in der Freiwilligen Feuerwehr an der Hauptwache |
 
 ---
 
-## 4 · Nach außen *(Entwurf)*
+## 4 · Nach außen
 
 | Verbindung | Grund |
 |---|---|
@@ -124,3 +124,23 @@
 | Gerald Ashworth → Anatolius O'Donnell | Küster der Kathedrale, die das Domkapitel unter dem Dompropst führt |
 | Victorine Monti ↔ Gildas Praetorius | streiten freundlich darüber, wer den Roten Turm besser kennt, sie als Museumsleiterin, er als Vorsitzender des Turmvereins |
 | Sylvie Gagnon → Gildas Praetorius | führt als Ehrenamtliche des Turmvereins durch den Roten Turm |
+
+---
+
+## 5 · Konstellationen *(Entwurf)*
+
+### Die Uhr am Rathaus
+
+Ralph Cartwright, Geoffrey Wynn und Udo Hagedorn. Die Uhr gehört der Stadt, aber gestellt wird sie von zwei Uhrmachern: Cartwright zieht sie jeden Montag auf, wie sein Vater es tat; Wynn aus der Köhlergasse wartet das Werk und kommt, wenn etwas gebrochen ist. Hagedorn hat die Schlüssel zum Rathaus und lässt die Glocke vor jeder Sitzung läuten. Schlägt sie eine Minute zu spät, ruft die Neustadt Cartwright an, nicht das Rathaus, und er ist meistens schon unterwegs. Die Stadt weiß das und lässt es so.
+
+### Der Herald
+
+Mafalda Goldschmidt, Cathal Gauthier, Saoirse Dufresne, Alisa Pelletier, Hamish Ouellet und Norman Gardner. Goldschmidt verlegt, Gauthier schreibt jeden Aufmacher, Dufresne fährt in die Dörfer, Pelletier steht donnerstags unter dem Untertor und fragt. Ouellet schreibt seit 1971 jede Woche einen Brief zur Titelseite, und die Redaktion antwortet ihm jedes Mal in einer Zeile. Samstags früh steht die Verlegerin selbst an Gardners Kiosk, um zu hören, was die Leute über die Titelseite sagen. Was dort gesagt wird, erreicht die Redaktion vor jedem Leserbrief, auch vor Ouellets.
+
+### Das Café am Steg
+
+Cerys Owen in der Mitte, um sie herum das Speicherufer: Nora Hesse bedient am Wochenende, Kate Holden macht die Tassen, Leah Laflamme aus der Isobelgasse das übrige Geschirr. Gilbert Bouchard sagt ihr jeden Morgen beim Kaffee, wie hoch das Wasser steht, und Till Sutcliffe fragt ihn danach, bevor er die Boote hinauslässt. Tim Buktu schreibt an einem ihrer Tische. Doris Sherwood füttert die Enten, um die Owen sie bittet, es zu lassen. Owen nimmt es hin, die Enten auch.
+
+### Der Kiosk am Untertor
+
+Norman Gardner, Brenda Lister und Mafalda Goldschmidt. Gardner macht als Erster in der Neustadt auf, auch sonntags. Lister legt bei ihm die Pakete für Leute ab, die nicht da sind; offiziell weiß das niemand, in den Gassen weiß es jeder. Samstags früh verkauft Goldschmidt bei ihm selbst die Zeitung. Der Kiosk ist damit Poststelle, Zeitungsstand und das Ohr des Herald zugleich.

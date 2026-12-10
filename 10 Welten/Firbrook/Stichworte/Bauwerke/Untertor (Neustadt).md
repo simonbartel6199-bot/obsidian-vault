@@ -50,6 +50,8 @@ das Nordtor der Stadtmauer, Tor zur Unterstadt
   - [[Oertliches_Netz_Neustadt#2.2 · Untertorstraße und Salzstraße]]
   - [[Oertliches_Netz_Neustadt#2.3 · Diviciacosstraße und Pilgerstraße]]
   - [[Oertliches_Netz_Neustadt#3 · Quer durch die Neustadt]]
+  - [[Oertliches_Netz_Neustadt#Der Herald]]
+  - [[Oertliches_Netz_Neustadt#Der Kiosk am Untertor]]
 - [[Organisationsband_Stadtverwaltung]]
   - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Stadtverwaltung#2 · Geschichte]]
