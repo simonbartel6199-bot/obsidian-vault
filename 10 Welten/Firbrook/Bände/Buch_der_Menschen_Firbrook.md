@@ -821,7 +821,7 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 Kirkby kocht mittags bei Lennox und studiert bei Gelium, die im Klostercafé ihre Sprechstunde hält. Bruder Jonte schöpft mit Bruder Dominic das Eis, Bruder Gregory verkauft, was die beiden brauen. Metcalfe restauriert die Bücher, über die Booth an der Torhalle wacht. Halliwell spielt die Orgel zur Komplet, nach der Bruder Lionel die Pforte schließt.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Klosterbrunn, Abschnitt 2.1.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Klosterbrunn, Abschnitt 2.1.*
 
 ### Krankenhaus und Mönchsufer
 
@@ -853,7 +853,7 @@ Kirkby kocht mittags bei Lennox und studiert bei Gelium, die im Klostercafé ihr
 
 Wolstenholme und Mnese sitzen morgens im Café von Moorhouse, er hört, sie schläft. Bramwell leitet die Station, auf der Rushworth die Kinder holt; ihre Tochter geht zu Crowther in die Klasse. Sutherland mischt die Salben, die Bramwell auf der Station braucht. Pendleton bringt die Kränze, unter denen Tilda singt. Farley läuft am Mönchsufer an Crowthers Hochwassermarke vorbei.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Klosterbrunn, Abschnitt 2.2.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Klosterbrunn, Abschnitt 2.2.*
 
 ### Cottages
 
@@ -887,7 +887,7 @@ Wolstenholme und Mnese sitzen morgens im Café von Moorhouse, er hört, sie schl
 
 Hepworth wohnt bei Redfern und lernt bei Metcalfe. Die Oldroyds und die Midgleys sind Nachbarn; Elsie geht in Vickys Kita-Gruppe und schenkt Kai Mauer ihre Steine. Heathcote kehrt die Kamine aller fünf Häuser. Kit Midgley baut die Türen, Kai Mauer die Mauern davor, und Toby Haworth bessert die Fenstergewände aus.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Klosterbrunn, Abschnitt 2.3.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Klosterbrunn, Abschnitt 2.3.*
 
 ### Kurviertel
 
@@ -921,7 +921,7 @@ Hepworth wohnt bei Redfern und lernt bei Metcalfe. Die Oldroyds und die Midgleys
 
 Townsend wohnt bei Prescott und fährt mit Crabtree, den Winterbottom ankündigt. Pickering spielt im Pavillon, um den Langley die Beete pflanzt. Marlow schickt die Kurgäste nach dem Bad in die Trinkhalle. Worthington, Stanley und Arm bilden das Team am Westrand; Stanley läuft beim Kurpark-Lauf, den der TV Firbrook 1848 ausrichtet und bei dem Langley mit den Gärtnern hilft.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Klosterbrunn, Abschnitt 2.4.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Klosterbrunn, Abschnitt 2.4.*
 
 ### An der Ategnatastraße
 
@@ -953,7 +953,7 @@ Townsend wohnt bei Prescott und fährt mit Crabtree, den Winterbottom ankündigt
 
 Radcliffe, Haworth und Barker arbeiten am Friedhof, den Bentley verwaltet; Denton holt sich bei ihr die alten Grablisten. Eastwood schließt das Haus auf, in dem Denton unter dem Dach sitzt. Horn lässt seine Fahrschüler vor der Wache halten, damit Wolff ihnen zeigt, wie viel Platz ein Löschfahrzeug braucht. Birch und Dawes richten am Stadion den Kurpark-Lauf mit aus, bei dem Flynn Stanley gewinnt.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Klosterbrunn, Abschnitt 2.5.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Klosterbrunn, Abschnitt 2.5.*
 
 ---
 

@@ -1,4 +1,4 @@
-# Örtliches Beziehungsnetz Klosterbrunn *(Entwurf)*
+# Örtliches Beziehungsnetz Klosterbrunn
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -8,7 +8,7 @@
 
 ---
 
-## 1 · Notation und Zuschnitt *(Entwurf)*
+## 1 · Notation und Zuschnitt
 
 | Zeichen | Bedeutung |
 |---|---|
@@ -22,7 +22,7 @@
 
 ---
 
-## 2 · In den Teilgebieten *(Entwurf)*
+## 2 · In den Teilgebieten
 
 ### 2.1 · Kloster und Hochschule
 
@@ -94,7 +94,7 @@
 
 ---
 
-## 3 · Quer durch Klosterbrunn *(Entwurf)*
+## 3 · Quer durch Klosterbrunn
 
 | Verbindung | Grund |
 |---|---|
@@ -123,7 +123,7 @@
 
 ---
 
-## 4 · Nach außen *(Entwurf)*
+## 4 · Nach außen
 
 | Verbindung | Grund |
 |---|---|
@@ -146,7 +146,7 @@
 
 ---
 
-## 5 · Konstellationen *(Entwurf)*
+## 5 · Konstellationen
 
 ### Der Quellbock
 
