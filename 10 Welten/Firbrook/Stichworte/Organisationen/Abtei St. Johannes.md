@@ -62,6 +62,7 @@ Benediktinerabtei in Klosterbrunn mit rund 60 Mönchen; Bau und Gelände stehen 
   - [[Geschichtsbuch#Das Bistum]]
   - [[Geschichtsbuch#Das Kloster wächst (1480–1530)]]
   - [[Geschichtsbuch#Die Hexenprozesse (1591–1597)]]
+  - [[Geschichtsbuch#Der Fürst und die neue Lehre (1619)]]
   - [[Geschichtsbuch#Die Klosterschule (1763)]]
   - [[Geschichtsbuch#Die Klosterstube und der Erntewagen (1817)]]
   - [[Geschichtsbuch#Die Hochschule (1923)]]

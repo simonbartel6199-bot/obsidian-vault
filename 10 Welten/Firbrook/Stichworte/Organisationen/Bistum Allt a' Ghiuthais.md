@@ -41,6 +41,7 @@ Bistum des Tals mit der Kathedrale St. Nikolaus als Bischofskirche.
   - [[Geschichtsbuch#Das Bistum]]
   - [[Geschichtsbuch#Die Kathedrale]]
   - [[Geschichtsbuch#Die Weihe des Chors (1336)]]
+  - [[Geschichtsbuch#Der Ablass für das Dach (1518)]]
   - [[Geschichtsbuch#Der Fürst und die neue Lehre (1619)]]
   - [[Geschichtsbuch#Die Kathedrale wird barock (1715–1748)]]
 - [[Bauwerksbuch_Kloster]]

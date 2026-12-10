@@ -50,7 +50,7 @@ Fürst Idris lässt den Mühlkanal graben, von der Firwater durch die Stadt und 
 
 ### Um 1620 · Die Gärtnerkirche wird evangelisch
 
-In Gartenfeld hat man von der Reformation gehört und vom Ablasshandel genug; mit dem Übertritt des Fürsten Hywel 1619 wird die Kirche der Gärtner evangelisch, die Stadt bleibt katholisch.
+In Gartenfeld hat man seit dem Ablass für das Dach der Kathedrale von 1518 von der Reformation gehört und vom Ablasshandel genug; *(Entwurf)* mit dem Übertritt des Fürsten Hywel 1619 wird die Kirche der Gärtner evangelisch, die Stadt bleibt katholisch.
 > **Was das bedeutet:** Die Kirche am Proinsiasplatz ist seit dieser Zeit evangelisch, älter als die Konfession und bis heute die Kirche der Gärtnerhöfe.
 
 ### 1660–1760 · Das Kanalviertel

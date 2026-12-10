@@ -18,6 +18,7 @@ Seit die Kathedrale am Markt in den Himmel wächst, wirkt die romanische Kloster
 - Abschnitt: Das Kloster wächst (1480–1530)
 - Abschnitt: Die Türme der Kathedrale (1486)
 - Abschnitt: Der Brand in der Christnacht (1517)
+- Abschnitt: Der Ablass für das Dach (1518)
 - Abschnitt: Der Kanal (1520–1560)
 - Abschnitt: Die zweite Pest (1566)
 - Abschnitt: Das Rathaus (1584–1612)
@@ -39,10 +40,10 @@ Seit die Kathedrale am Markt in den Himmel wächst, wirkt die romanische Kloster
   - [[Geschichtsbuch#Das Kloster wächst (1480–1530)]]
   - [[Geschichtsbuch#Die Türme der Kathedrale (1486)]]
   - [[Geschichtsbuch#Der Brand in der Christnacht (1517)]]
+  - [[Geschichtsbuch#Der Ablass für das Dach (1518)]]
   - [[Geschichtsbuch#Der Kanal (1520–1560)]]
   - [[Geschichtsbuch#Die zweite Pest (1566)]]
   - [[Geschichtsbuch#Das Rathaus (1584–1612)]]
   - [[Geschichtsbuch#Die Hexenprozesse (1591–1597)]]
   - [[Geschichtsbuch#Erdbeben und Kuppel (1601–1626)]]
-  - [[Geschichtsbuch#Der Fürst und die neue Lehre (1619)]]
-  - … und 3 weitere Abschnitte
+  - … und 4 weitere Abschnitte

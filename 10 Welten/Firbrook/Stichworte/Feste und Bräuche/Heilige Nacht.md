@@ -44,6 +44,7 @@ Christmette der Kathedrale
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#Die Lawine am Kloster]]
   - [[Geschichtsbuch#Der Brand in der Christnacht (1517)]]
+  - [[Geschichtsbuch#Der Ablass für das Dach (1518)]]
   - [[Geschichtsbuch#Die Kathedrale wird barock (1715–1748)]]
 - [[Bauwerksbuch_Kathedrale]]
   - [[Bauwerksbuch_Kathedrale#Dächer und Türme]]

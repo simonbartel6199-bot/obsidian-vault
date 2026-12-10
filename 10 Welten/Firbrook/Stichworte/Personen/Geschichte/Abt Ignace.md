@@ -19,6 +19,7 @@ Als sie im Winter 1597 in den Kerker kommt, zieht Abt Ignace mit seinen Mönchen
 ## Stichworte
 - 1597: Abt Ignace rettet die Hebamme Morven vor dem Hexengericht; gedrängt hat ihn Bruder Colmán der Jüngere, der Krankenbruder im Spital.
 - Als sie im Winter 1597 in den Kerker kommt, zieht Abt Ignace mit seinen Mönchen und den Ordensbrüdern der Kommende vor das Gericht.
+- Als Abt Ignace im Winter 1597 vor das Gericht tritt und sagt, was der Pfarrer hätte sagen müssen, vergessen sie beiden nichts: dem Pfarrer sein Schweigen, dem Abt sein Wort.
 - Als die Hebamme Morven im Winter 1597 in den Kerker kommt, zieht Abt Ignace mit seinen Mönchen und den Ordensbrüdern vor das Gericht.
 - Dreißig Jahre später, im Winter 1597, liegt die Hebamme Morven als Zwölfte im Kerker; Abt Ignace zieht mit seinen Mönchen und den Ordensbrüdern vor das Gericht, erklärt die Geständnisse für erfoltert, und Morven kommt frei.
 - Abt Ignace, der 1597 die Hexenprozesse beendete
@@ -30,6 +31,7 @@ Als sie im Winter 1597 in den Kerker kommt, zieht Abt Ignace mit seinen Mönchen
 - [[Bauwerksbuch_Kloster#Der Bau in Etappen]]
 - [[Gebaeudefuehrer#ST-30 · Kloster · G]]
 - [[Geschichtsbuch#Die Hexenprozesse (1591–1597)]]
+- [[Geschichtsbuch#Der Fürst und die neue Lehre (1619)]]
 - [[Organisationsband_Polizei#1290 bis 1848 · Die Wache des Rats]]
 - [[Viertelband_Nordwest#1566 und 1591–1597 · Pest und Hexenprozesse]]
 - [[Viertelband_Nordwest#Die Straßen]]

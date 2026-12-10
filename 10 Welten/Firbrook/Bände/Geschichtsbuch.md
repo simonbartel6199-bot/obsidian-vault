@@ -85,13 +85,14 @@
 | **1499–1501** | **Der Krieg am Pilgrims Pass:** Der Fürst jenseits des Pilgrims Pass sperrt den Pass und verlangt eigenen Zoll; Gefechte an der Passhöhe und im Kessel, über sechzig Tote; das Tal behält den Pass |
 | **1506** | **Der Ölfälscherprozess:** Händler strecken das Steinöl mit Pech und Tran; vier werden auf dem Markt gehängt, das Steinöl bekommt ein Siegel der Stadt |
 | **Christnacht 1517** | Brand in der Kathedrale, das Dach brennt; die Gewölbe halten |
+| **1518** | **Der Ablass für das Dach:** Ein Ablassprediger sammelt im Tal für das neue Dach der Kathedrale; in Gartenfeld gibt man wenig; im Sommer kommen die Thesen eines Mönchs gegen den Ablass über die Pässe *(Entwurf)* |
 | **1520–1560** | Bau des Mühlkanals gegen Hochwasser und für Mühlen und Boote |
 | **1566** | Die Pest kehrt zurück; fast jeder fünfte im Tal stirbt |
 | **1584–1612** | Neubau des Rathauses |
 | **1591–1597** | **Die Hexenprozesse:** Nach Missernten und Viehsterben werden Frauen aus dem Vorland und dem Kessel angeklagt; elf werden hingerichtet, bis der Abt des Klosters und der Rat die Prozesse beenden |
 | **1601** | Erdbeben; Risse in der Vierung der Kathedrale |
 | **1618–1626** | Wiederaufbau der Vierung mit der Kuppel |
-| **1619** | **Der Fürst und die neue Lehre:** Fürst Hywel tritt zur neuen Lehre über, die Burgkapelle mit ihm; Gartenfeld, Neelville und die Feldkirche werden evangelisch, die Stadt bleibt beim Bischof |
+| **1619** | **Der Fürst und die neue Lehre:** Fürst Hywel tritt zur neuen Lehre über, die Burgkapelle mit ihm; Gartenfeld, Neelville und die Feldkirche werden evangelisch, die Stadt bleibt beim Bischof; Gründe sind der Ablass in Gartenfeld, die Hexenprozesse bei der Feldkirche und ein Gottesdienst auf der Burg für Neelville *(Entwurf)* |
 | **1632** | Belagerung der Stadt durch Söldner von jenseits der Pässe; die Stadt kauft sich frei |
 | **um 1640** | Der Sohn der Fürstin Elen kehrt als Fürst zum alten Glauben zurück; die Gemeinden bleiben evangelisch |
 | **1667** | Großbrand in der Unterstadt; zwei Gassen brennen nieder |
@@ -531,6 +532,14 @@ Im selben Jahrzehnt vollendet Dombaumeister **Tomos** die Westtürme der Kathedr
 
 In der Christnacht 1517 ist die Kathedrale voller Menschen und Kerzen. Gegen Mitternacht fängt im Dachstuhl über dem Langhaus Feuer, vermutlich durch einen Funken aus einer Lampe. Der Glöckner **Huw** bemerkt den Rauch als Erster. Er läutet Sturm, bis die Menschen draußen sind, und bleibt im Turm, bis das Feuer die Treppe erreicht. Mit verbrannten Händen klettert er an einem Glockenseil hinab. Das Dach brennt nieder, die steinernen Gewölbe darunter halten. Niemand stirbt. Huw kann nie wieder eine Glocke läuten, aber er bekommt bis zu seinem Tod einen Platz in der ersten Bank.
 
+### Der Ablass für das Dach (1518)
+
+Nach dem Brand in der Christnacht liegt das Dach der Kathedrale in Asche, und das Domkapitel hat kein Geld, es zu ersetzen. Im Frühjahr 1518 schickt der Bischof einen Ablassprediger durch das Tal, einen Dominikaner mit einem Kasten und mit Siegeln, der von Kirche zu Kirche zieht. Wer in den Kasten gebe, verkündet er, dem würden Sündenstrafen erlassen, und wer für Verstorbene gebe, verkürze auch ihnen die Zeit im Fegefeuer. Die Stadt gibt, denn es ist ihre Kathedrale. Auf dem Land wird die Hand langsamer. *(Entwurf)*
+
+In Gartenfeld erzählen die Alten, wie ihre Eltern die Kirche gebaut haben, Korb für Korb auf dem Markt gesammelt, ohne dass ihnen jemand einen Brief verkauft hätte. Als der Prediger seinen Kasten auf dem Markt der Gärtner aufstellt, fragt eine Gärtnerin laut, warum man für das Heil zahlen solle, wenn man für eine Kirche doch nur gearbeitet habe. Der Prediger sammelt in Gartenfeld weniger, als er erwartet hat, und zieht weiter. *(Entwurf)*
+
+Im Sommer bringen die Säumer mit der Wolle ein Flugblatt über die Pässe, die Thesen eines Mönchs jenseits der Berge gegen genau diesen Handel. In Gartenfeld liest man sie im Wirtshaus laut vor. Das neue Dach wird gedeckt, und das Geld reicht. Die Frage aus Gartenfeld bleibt im Tal. *(Entwurf)*
+
 ### Der Kanal (1520–1560)
 
 Seit dem Hochwasser von 1372 fürchtet die Stadt die Firwater. Fürst **Idris** lässt ab 1520 oberhalb der Stadt einen Seitenarm abzweigen und als **Mühlkanal** durch die Stadt führen. Er soll das Hochwasser abfangen, Mühlen antreiben und Boote mit Holz und Steinen bis an den Markt bringen. Vierzig Jahre lang wird gegraben und gemauert. Als das Wasser 1560 zum ersten Mal durch die Stadt fließt, bauen die Bürger Brücken darüber und ihre Häuser an seine Ufer.
@@ -555,9 +564,11 @@ Im Jahr 1601 bebt die Erde. In der Stadt stürzen Schornsteine, und in der Vieru
 
 ### Der Fürst und die neue Lehre (1619)
 
-Die neue Lehre kommt nicht auf einmal ins Tal. In Gartenfeld, wo die Gärtner ihre Kirche selbst gebaut haben, hat man von der Reformation gehört und vom Ablasshandel genug. In der Feldkirche hat die Gemeinde schon lange gegen das Handeln der katholischen Kirche aufbegehrt und protestiert; sie setzt ihren Pfarrer ab und einen neuen ein.
+Die neue Lehre kommt nicht auf einmal ins Tal. Sie kommt mit den Säumern, in Flugblättern und im Gespräch in den Wirtshäusern an den Pässen, und sie findet zuerst die Orte, die einen eigenen Grund haben. In Gartenfeld, wo die Gärtner ihre Kirche selbst gebaut haben, hat man seit dem Ablass für das Dach von der Reformation gehört und vom Ablasshandel genug. *(Entwurf)*
 
-Fürst **Hywel** lernt die neue Lehre auf einer Reise jenseits der Pässe kennen. Sie gefällt ihm aus einem Grund, den er nicht gern ausspricht: Ein Bischof unter seiner Burg hat ihm nie gefallen, und die neue Lehre braucht keinen. Im Jahr 1619 lässt er in der Burgkapelle zum ersten Mal evangelisch Gottesdienst halten. Ein Mann aus Neelville ist dabei und bringt die Konfession mit ins Dorf. Mit dem Übertritt des Fürsten werden Gartenfeld, Neelville und die Feldkirche evangelisch. Die Stadt bleibt beim Bischof, und das Kloster bleibt, was es war. Auch die Kommende der Ordensritter bleibt beim alten Glauben; der Orden pflegt weiter die Kranken des Tals, und an seiner Tür fragt niemand nach der Konfession. *(Entwurf)*
+Die Feldkirche hat ihren eigenen Grund, und er ist älter als jede Flugschrift. Von 1591 bis 1597 brennen vor der Mauer die Scheiterhaufen des Richters Mathieu, und unter den Elf sind Frauen, die als Mägde und Hebammen auf den Höfen der Unterstadt ein und aus gingen. Die Bauern, die bei der Feldkirche ihre Äcker haben, sitzen jeden Sonntag unter einem Pfarrer, der zu alledem schweigt. Als Abt Ignace im Winter 1597 vor das Gericht tritt und sagt, was der Pfarrer hätte sagen müssen, vergessen sie beiden nichts: dem Pfarrer sein Schweigen, dem Abt sein Wort. Sie haben schon lange gegen das Handeln der katholischen Kirche aufbegehrt; nun setzen sie ihren Pfarrer ab und einen neuen ein. *(Entwurf)*
+
+Fürst **Hywel** lernt die neue Lehre auf einer Reise jenseits der Pässe kennen. Sie gefällt ihm aus einem Grund, den er nicht gern ausspricht: Ein Bischof unter seiner Burg hat ihm nie gefallen, und die neue Lehre braucht keinen. Im Jahr 1619 lässt er in der Burgkapelle zum ersten Mal evangelisch Gottesdienst halten. Ein Mann aus Neelville ist dabei und bringt die Konfession mit ins Dorf. Mit dem Übertritt des Fürsten werden Gartenfeld, Neelville und die Feldkirche evangelisch. Die Stadt bleibt beim Bischof, und das Kloster bleibt, was es war. Dass die Gemeinden es ihm nicht vorwerfen, hat einen Grund: Die Ategnatoi vergessen nicht, wer die Zwölfte gerettet hat, und wer evangelisch wird, wendet sich damit nicht gegen das Kloster. Auch die Kommende der Ordensritter bleibt beim alten Glauben; der Orden pflegt weiter die Kranken des Tals, und an seiner Tür fragt niemand nach der Konfession. *(Entwurf)*
 
 Der Bischof schreibt dem Fürsten und mahnt, und er kommt nicht. Die Pfarrer der Stadt predigen weiter, die Glocken der Kathedrale läuten weiter über das ganze Tal, auch über die Dächer von Gartenfeld, und Hywel verbietet es nicht. *(Entwurf)*
 
