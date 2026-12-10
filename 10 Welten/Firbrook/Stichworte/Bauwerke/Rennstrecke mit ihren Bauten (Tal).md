@@ -53,6 +53,8 @@ Eröffnet 1934, Hotel 1937, Tribünen und Eisbahn 1950er, Fahrerlager und Campin
   - [[Themenband_Vereine_und_Sport#Das Eis]]
   - [[Themenband_Vereine_und_Sport#Automobilclub Salzpass]]
   - [[Themenband_Vereine_und_Sport#6 · Sportstätten]]
+- [[Vereinsbuch_Motorsport]]
+  - [[Vereinsbuch_Motorsport#Kapitel 1 · Steckbrief]]
 - [[Viertelband_Ost]]
   - [[Viertelband_Ost#Adressen]]
 - [[Zahlenregister]]

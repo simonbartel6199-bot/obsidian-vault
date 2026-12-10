@@ -7,7 +7,7 @@ aliases: ["FB-P-01132"]
 alter: 51
 viertel: []
 organisation: ["[[Glenhaven Ring GmbH]]"]
-quelle: ["Organisationsband_Feuerwehr", "Organisationsband_Rennstrecke"]
+quelle: ["Organisationsband_Feuerwehr", "Organisationsband_Rennstrecke", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Vito McGrath
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-51 Jahre · Motorsport · Rennleiter bei den Rennen des Clubs am Glenhaven Ring · Rennleiter bei den Rennen des Clubs, sonst Streckenverantwortlicher · Glenhaven Ring GmbH
+51 Jahre · Motorsport · Rennleiter bei den Rennen des Clubs am Glenhaven Ring · Rennleiter bei den Rennen des Clubs, sonst Streckenverantwortlicher · Rennleiter · Glenhaven Ring GmbH
 
 ## Stichworte
 - Rennleiter bei den Rennen des Clubs, sonst Streckenverantwortlicher am Glenhaven Ring
@@ -30,3 +30,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]
 - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]
 - [[Organisationsband_Rennstrecke#Aufstellung]]
+- [[Vereinsbuch_Motorsport#Kapitel 1 · Steckbrief]]

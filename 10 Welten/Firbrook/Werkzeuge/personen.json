@@ -180,6 +180,22 @@
   "art": "prosa"
  },
  {
+  "name": "Maite Guyot",
+  "alter": 42,
+  "rolle": "Kfz-Meisterin, Teamchefin des Nachwuchsteams im Automobilclub Salzpass",
+  "text": "hat eine eigene Werkstatt im Dorf und leitet ehrenamtlich die Kartjugend des Clubs; ist selbst nie Rennen gefahren, weil das Geld fehlte (Vereinsbuch Motorsport). *(Entwurf)*",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Leise Verbindungen",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Glenhaven",
+   "Blandovikastraße",
+   "Leise Verbindungen"
+  ],
+  "zeile": 47,
+  "art": "prosa"
+ },
+ {
   "name": "Rurik Olsen",
   "alter": 17,
   "rolle": "Schüler am MacCorquodale-Gymnasium",
@@ -191,7 +207,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 51,
+  "zeile": 54,
   "art": "prosa"
  },
  {
@@ -206,7 +222,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 53,
+  "zeile": 56,
   "art": "prosa"
  },
  {
@@ -221,7 +237,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 55,
+  "zeile": 58,
   "art": "prosa"
  },
  {
@@ -236,7 +252,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 57,
+  "zeile": 60,
   "art": "prosa"
  },
  {
@@ -251,7 +267,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 59,
+  "zeile": 62,
   "art": "prosa"
  },
  {
@@ -266,7 +282,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 61,
+  "zeile": 64,
   "art": "prosa"
  },
  {
@@ -281,7 +297,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 63,
+  "zeile": 66,
   "art": "prosa"
  },
  {
@@ -296,7 +312,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 65,
+  "zeile": 68,
   "art": "prosa"
  },
  {
@@ -311,7 +327,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 67,
+  "zeile": 70,
   "art": "prosa"
  },
  {
@@ -326,7 +342,7 @@
    "Glenhaven",
    "Hintergassen"
   ],
-  "zeile": 69,
+  "zeile": 72,
   "art": "prosa"
  },
  {
@@ -342,7 +358,7 @@
    "Hintergassen",
    "Leise Verbindungen"
   ],
-  "zeile": 77,
+  "zeile": 80,
   "art": "prosa"
  },
  {
@@ -358,7 +374,23 @@
    "Hintergassen",
    "Leise Verbindungen"
   ],
-  "zeile": 79,
+  "zeile": 82,
+  "art": "prosa"
+ },
+ {
+  "name": "Mea Mathieu",
+  "alter": 17,
+  "rolle": "Schülerin am MacCorquodale-Gymnasium",
+  "text": "fährt die Formelserie des Automobilclubs Salzpass und spielt Cello in der Musikschule (Vereinsbuch Motorsport). *(Entwurf)*",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Leise Verbindungen",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Glenhaven",
+   "Hintergassen",
+   "Leise Verbindungen"
+  ],
+  "zeile": 84,
   "art": "prosa"
  },
  {
@@ -373,7 +405,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 85,
+  "zeile": 91,
   "art": "prosa"
  },
  {
@@ -388,7 +420,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 87,
+  "zeile": 93,
   "art": "prosa"
  },
  {
@@ -403,7 +435,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 89,
+  "zeile": 95,
   "art": "prosa"
  },
  {
@@ -418,7 +450,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 91,
+  "zeile": 97,
   "art": "prosa"
  },
  {
@@ -433,7 +465,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 93,
+  "zeile": 99,
   "art": "prosa"
  },
  {
@@ -448,7 +480,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 95,
+  "zeile": 101,
   "art": "prosa"
  },
  {
@@ -463,7 +495,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 97,
+  "zeile": 103,
   "art": "prosa"
  },
  {
@@ -478,7 +510,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 99,
+  "zeile": 105,
   "art": "prosa"
  },
  {
@@ -493,7 +525,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 101,
+  "zeile": 107,
   "art": "prosa"
  },
  {
@@ -508,7 +540,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 103,
+  "zeile": 109,
   "art": "prosa"
  },
  {
@@ -523,7 +555,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 105,
+  "zeile": 111,
   "art": "prosa"
  },
  {
@@ -538,7 +570,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 107,
+  "zeile": 113,
   "art": "prosa"
  },
  {
@@ -553,7 +585,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 109,
+  "zeile": 115,
   "art": "prosa"
  },
  {
@@ -568,7 +600,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 111,
+  "zeile": 117,
   "art": "prosa"
  },
  {
@@ -583,7 +615,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 131,
+  "zeile": 137,
   "art": "prosa"
  },
  {
@@ -598,7 +630,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 133,
+  "zeile": 139,
   "art": "prosa"
  },
  {
@@ -613,7 +645,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 135,
+  "zeile": 141,
   "art": "prosa"
  },
  {
@@ -628,7 +660,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 137,
+  "zeile": 143,
   "art": "prosa"
  },
  {
@@ -643,7 +675,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 139,
+  "zeile": 145,
   "art": "prosa"
  },
  {
@@ -658,7 +690,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 141,
+  "zeile": 147,
   "art": "prosa"
  },
  {
@@ -673,7 +705,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 143,
+  "zeile": 149,
   "art": "prosa"
  },
  {
@@ -688,7 +720,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 145,
+  "zeile": 151,
   "art": "prosa"
  },
  {
@@ -703,7 +735,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 147,
+  "zeile": 153,
   "art": "prosa"
  },
  {
@@ -718,7 +750,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 149,
+  "zeile": 155,
   "art": "prosa"
  },
  {
@@ -733,7 +765,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 161,
+  "zeile": 167,
   "art": "prosa"
  },
  {
@@ -748,7 +780,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 163,
+  "zeile": 169,
   "art": "prosa"
  },
  {
@@ -763,7 +795,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 165,
+  "zeile": 171,
   "art": "prosa"
  },
  {
@@ -778,7 +810,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 167,
+  "zeile": 173,
   "art": "prosa"
  },
  {
@@ -793,7 +825,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 169,
+  "zeile": 175,
   "art": "prosa"
  },
  {
@@ -808,7 +840,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 171,
+  "zeile": 177,
   "art": "prosa"
  },
  {
@@ -823,7 +855,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 173,
+  "zeile": 179,
   "art": "prosa"
  },
  {
@@ -838,7 +870,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 175,
+  "zeile": 181,
   "art": "prosa"
  },
  {
@@ -853,7 +885,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 177,
+  "zeile": 183,
   "art": "prosa"
  },
  {
@@ -868,7 +900,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 179,
+  "zeile": 185,
   "art": "prosa"
  },
  {
@@ -883,7 +915,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 181,
+  "zeile": 187,
   "art": "prosa"
  },
  {
@@ -899,7 +931,7 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 189,
+  "zeile": 195,
   "art": "prosa"
  },
  {
@@ -915,7 +947,23 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 191,
+  "zeile": 197,
+  "art": "prosa"
+ },
+ {
+  "name": "Jaro Proulx",
+  "alter": 16,
+  "rolle": "Auszubildender zum Land- und Baumaschinenmechatroniker",
+  "text": "fährt die Formelserie des Automobilclubs Salzpass und schraubt am eigenen Wagen mit (Vereinsbuch Motorsport). *(Entwurf)*",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Leise Verbindungen",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Neelville",
+   "Gassen",
+   "Leise Verbindungen"
+  ],
+  "zeile": 199,
   "art": "prosa"
  },
  {
@@ -930,7 +978,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 197,
+  "zeile": 206,
   "art": "prosa"
  },
  {
@@ -945,7 +993,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 199,
+  "zeile": 208,
   "art": "prosa"
  },
  {
@@ -960,7 +1008,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 201,
+  "zeile": 210,
   "art": "prosa"
  },
  {
@@ -975,7 +1023,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 203,
+  "zeile": 212,
   "art": "prosa"
  },
  {
@@ -990,7 +1038,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 205,
+  "zeile": 214,
   "art": "prosa"
  },
  {
@@ -1005,7 +1053,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 207,
+  "zeile": 216,
   "art": "prosa"
  },
  {
@@ -1020,7 +1068,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 209,
+  "zeile": 218,
   "art": "prosa"
  },
  {
@@ -1035,7 +1083,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 211,
+  "zeile": 220,
   "art": "prosa"
  },
  {
@@ -1050,7 +1098,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 213,
+  "zeile": 222,
   "art": "prosa"
  },
  {
@@ -1065,7 +1113,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 215,
+  "zeile": 224,
   "art": "prosa"
  },
  {
@@ -1080,7 +1128,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 217,
+  "zeile": 226,
   "art": "prosa"
  },
  {
@@ -1095,7 +1143,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 219,
+  "zeile": 228,
   "art": "prosa"
  },
  {
@@ -1110,7 +1158,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 221,
+  "zeile": 230,
   "art": "prosa"
  },
  {
@@ -1125,7 +1173,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 223,
+  "zeile": 232,
   "art": "prosa"
  },
  {
@@ -1140,7 +1188,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 225,
+  "zeile": 234,
   "art": "prosa"
  },
  {
@@ -1155,7 +1203,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 227,
+  "zeile": 236,
   "art": "prosa"
  },
  {
@@ -1170,7 +1218,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 229,
+  "zeile": 238,
   "art": "prosa"
  },
  {
@@ -1185,7 +1233,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 250,
+  "zeile": 259,
   "art": "prosa"
  },
  {
@@ -1200,7 +1248,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 252,
+  "zeile": 261,
   "art": "prosa"
  },
  {
@@ -1215,7 +1263,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 254,
+  "zeile": 263,
   "art": "prosa"
  },
  {
@@ -1230,7 +1278,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 256,
+  "zeile": 265,
   "art": "prosa"
  },
  {
@@ -1245,7 +1293,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 258,
+  "zeile": 267,
   "art": "prosa"
  },
  {
@@ -1260,7 +1308,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 260,
+  "zeile": 269,
   "art": "prosa"
  },
  {
@@ -1275,7 +1323,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 262,
+  "zeile": 271,
   "art": "prosa"
  },
  {
@@ -1290,7 +1338,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 264,
+  "zeile": 273,
   "art": "prosa"
  },
  {
@@ -1305,7 +1353,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 266,
+  "zeile": 275,
   "art": "prosa"
  },
  {
@@ -1320,7 +1368,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 268,
+  "zeile": 277,
   "art": "prosa"
  },
  {
@@ -1335,7 +1383,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 280,
+  "zeile": 289,
   "art": "prosa"
  },
  {
@@ -1350,7 +1398,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 282,
+  "zeile": 291,
   "art": "prosa"
  },
  {
@@ -1365,7 +1413,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 284,
+  "zeile": 293,
   "art": "prosa"
  },
  {
@@ -1380,7 +1428,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 286,
+  "zeile": 295,
   "art": "prosa"
  },
  {
@@ -1395,7 +1443,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 288,
+  "zeile": 297,
   "art": "prosa"
  },
  {
@@ -1410,7 +1458,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 290,
+  "zeile": 299,
   "art": "prosa"
  },
  {
@@ -1425,7 +1473,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 292,
+  "zeile": 301,
   "art": "prosa"
  },
  {
@@ -1440,7 +1488,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 294,
+  "zeile": 303,
   "art": "prosa"
  },
  {
@@ -1455,7 +1503,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 296,
+  "zeile": 305,
   "art": "prosa"
  },
  {
@@ -1470,7 +1518,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 298,
+  "zeile": 307,
   "art": "prosa"
  },
  {
@@ -1485,7 +1533,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 300,
+  "zeile": 309,
   "art": "prosa"
  },
  {
@@ -1500,7 +1548,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 312,
+  "zeile": 321,
   "art": "prosa"
  },
  {
@@ -1515,7 +1563,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 314,
+  "zeile": 323,
   "art": "prosa"
  },
  {
@@ -1530,7 +1578,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 316,
+  "zeile": 325,
   "art": "prosa"
  },
  {
@@ -16065,6 +16113,34 @@
   "art": "zelle"
  },
  {
+  "name": "Maite Guyot",
+  "alter": 42,
+  "rolle": "Blandovikastraße",
+  "text": "",
+  "band": "Ortsband_Glenhaven",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Glenhaven",
+   "7 · Menschen"
+  ],
+  "zeile": 279,
+  "art": "zelle"
+ },
+ {
+  "name": "Mea Mathieu",
+  "alter": 17,
+  "rolle": "Hintergassen",
+  "text": "",
+  "band": "Ortsband_Glenhaven",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Glenhaven",
+   "7 · Menschen"
+  ],
+  "zeile": 280,
+  "art": "zelle"
+ },
+ {
   "name": "Xenia Stavrou",
   "alter": 48,
   "rolle": "Hintergassen",
@@ -16075,7 +16151,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 279,
+  "zeile": 281,
   "art": "zelle"
  },
  {
@@ -16089,7 +16165,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 280,
+  "zeile": 282,
   "art": "zelle"
  },
  {
@@ -16103,7 +16179,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 281,
+  "zeile": 283,
   "art": "zelle"
  },
  {
@@ -16117,7 +16193,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 282,
+  "zeile": 284,
   "art": "zelle"
  },
  {
@@ -16131,7 +16207,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 283,
+  "zeile": 285,
   "art": "zelle"
  },
  {
@@ -16145,7 +16221,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 284,
+  "zeile": 286,
   "art": "zelle"
  },
  {
@@ -16159,7 +16235,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 285,
+  "zeile": 287,
   "art": "zelle"
  },
  {
@@ -16173,7 +16249,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 286,
+  "zeile": 288,
   "art": "zelle"
  },
  {
@@ -16187,7 +16263,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 287,
+  "zeile": 289,
   "art": "zelle"
  },
  {
@@ -16201,7 +16277,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 288,
+  "zeile": 290,
   "art": "zelle"
  },
  {
@@ -16215,7 +16291,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 289,
+  "zeile": 291,
   "art": "zelle"
  },
  {
@@ -16229,7 +16305,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 290,
+  "zeile": 292,
   "art": "zelle"
  },
  {
@@ -16243,7 +16319,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 291,
+  "zeile": 293,
   "art": "zelle"
  },
  {
@@ -16257,7 +16333,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 292,
+  "zeile": 294,
   "art": "zelle"
  },
  {
@@ -16271,7 +16347,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 293,
+  "zeile": 295,
   "art": "zelle"
  },
  {
@@ -16285,7 +16361,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 294,
+  "zeile": 296,
   "art": "zelle"
  },
  {
@@ -16299,7 +16375,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 295,
+  "zeile": 297,
   "art": "zelle"
  },
  {
@@ -16313,7 +16389,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 296,
+  "zeile": 298,
   "art": "zelle"
  },
  {
@@ -16327,7 +16403,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 297,
+  "zeile": 299,
   "art": "zelle"
  },
  {
@@ -16341,7 +16417,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 298,
+  "zeile": 300,
   "art": "zelle"
  },
  {
@@ -16355,7 +16431,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 299,
+  "zeile": 301,
   "art": "zelle"
  },
  {
@@ -16802,6 +16878,20 @@
   "art": "zelle"
  },
  {
+  "name": "Jaro Proulx",
+  "alter": 16,
+  "rolle": "Gassen",
+  "text": "",
+  "band": "Ortsband_Neelville",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Neelville",
+   "7 · Menschen"
+  ],
+  "zeile": 291,
+  "art": "zelle"
+ },
+ {
   "name": "Enrico Marchetti",
   "alter": 52,
   "rolle": "Gassen",
@@ -16812,7 +16902,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 291,
+  "zeile": 292,
   "art": "zelle"
  },
  {
@@ -16826,7 +16916,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 292,
+  "zeile": 293,
   "art": "zelle"
  },
  {
@@ -16840,7 +16930,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 293,
+  "zeile": 294,
   "art": "zelle"
  },
  {
@@ -16854,7 +16944,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 294,
+  "zeile": 295,
   "art": "zelle"
  },
  {
@@ -16868,7 +16958,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 295,
+  "zeile": 296,
   "art": "zelle"
  },
  {
@@ -16882,7 +16972,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 296,
+  "zeile": 297,
   "art": "zelle"
  },
  {
@@ -16896,7 +16986,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 297,
+  "zeile": 298,
   "art": "zelle"
  },
  {
@@ -16910,7 +17000,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 298,
+  "zeile": 299,
   "art": "zelle"
  },
  {
@@ -16924,7 +17014,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 299,
+  "zeile": 300,
   "art": "zelle"
  },
  {
@@ -16938,7 +17028,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 300,
+  "zeile": 301,
   "art": "zelle"
  },
  {
@@ -16952,7 +17042,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 301,
+  "zeile": 302,
   "art": "zelle"
  },
  {
@@ -16966,7 +17056,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 302,
+  "zeile": 303,
   "art": "zelle"
  },
  {
@@ -16980,7 +17070,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 303,
+  "zeile": 304,
   "art": "zelle"
  },
  {
@@ -16994,7 +17084,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 304,
+  "zeile": 305,
   "art": "zelle"
  },
  {
@@ -17008,7 +17098,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 305,
+  "zeile": 306,
   "art": "zelle"
  },
  {
@@ -17022,7 +17112,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 306,
+  "zeile": 307,
   "art": "zelle"
  },
  {
@@ -17036,7 +17126,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 307,
+  "zeile": 308,
   "art": "zelle"
  },
  {
@@ -17050,7 +17140,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 308,
+  "zeile": 309,
   "art": "zelle"
  },
  {
@@ -27148,6 +27238,304 @@
   ],
   "zeile": 409,
   "art": "tabelle"
+ },
+ {
+  "name": "Brynn Duval",
+  "alter": 54,
+  "rolle": "Präsidentin",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "Kapitel 1 · Steckbrief *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 1 · Steckbrief *(Entwurf)*"
+  ],
+  "zeile": 27,
+  "art": "zelle"
+ },
+ {
+  "name": "Vito McGrath",
+  "alter": 51,
+  "rolle": "Rennleiter",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "Kapitel 1 · Steckbrief *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 1 · Steckbrief *(Entwurf)*"
+  ],
+  "zeile": 28,
+  "art": "zelle"
+ },
+ {
+  "name": "Maite Guyot",
+  "alter": 42,
+  "rolle": "Teamchefin",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven"
+  ],
+  "zeile": 50,
+  "art": "zelle"
+ },
+ {
+  "name": "Mea Mathieu",
+  "alter": 17,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven"
+  ],
+  "zeile": 51,
+  "art": "zelle"
+ },
+ {
+  "name": "Jaro Proulx",
+  "alter": 16,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven"
+  ],
+  "zeile": 51,
+  "art": "zelle"
+ },
+ {
+  "name": "Maite Guyot",
+  "alter": 42,
+  "rolle": "Teamchefin",
+  "text": "Kfz-Meisterin mit eigener Werkstatt in Glenhaven; leitet ehrenamtlich die Kartjugend des Clubs und holt die Besten ins Formelauto. Ist selbst nie Rennen gefahren, weil das Geld fehlte, und rechnet deshalb jeden Reifensatz zweimal. Will erleben, dass jemand aus dem Tal bei der WEC am Ring startet.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven"
+  ],
+  "zeile": 53,
+  "art": "prosa"
+ },
+ {
+  "name": "Mea Mathieu",
+  "alter": 17,
+  "rolle": "Fahrerin, Startnummer 7",
+  "text": "Schülerin am MacCorquodale-Gymnasium, aus der Kartjugend des Clubs; spielt Cello in der Musikschule und sagt, die Bremspunkte am Ring höre sie wie Takte. Will im selben Sommer Abitur und Titel.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven"
+  ],
+  "zeile": 55,
+  "art": "prosa"
+ },
+ {
+  "name": "Jaro Proulx",
+  "alter": 16,
+  "rolle": "Fahrer, Startnummer 8",
+  "text": "aus Neelville, Auszubildender zum Land- und Baumaschinenmechatroniker; schraubt am eigenen Wagen mit, schweigt am Funk und erzählt nach dem Rennen eine Stunde lang jede Kurve. Will einmal einen Tourenwagen testen.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven"
+  ],
+  "zeile": 57,
+  "art": "prosa"
+ },
+ {
+  "name": "Tudor Takahashi",
+  "alter": 60,
+  "rolle": "Teamchef",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "2.3 · Takahashi Motorsport, Halbrook",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "2.3 · Takahashi Motorsport, Halbrook"
+  ],
+  "zeile": 66,
+  "art": "zelle"
+ },
+ {
+  "name": "Élian Tkachenko",
+  "alter": 17,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "2.3 · Takahashi Motorsport, Halbrook",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "2.3 · Takahashi Motorsport, Halbrook"
+  ],
+  "zeile": 67,
+  "art": "zelle"
+ },
+ {
+  "name": "Serena Rémy",
+  "alter": 18,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "2.3 · Takahashi Motorsport, Halbrook",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "2.3 · Takahashi Motorsport, Halbrook"
+  ],
+  "zeile": 67,
+  "art": "zelle"
+ },
+ {
+  "name": "Tudor Takahashi",
+  "alter": 60,
+  "rolle": "Teamchef",
+  "text": "fuhr in den Neunzigern Formelwagen und gründete 2004 das Team; Ingenieur, der jede Abstimmung noch auf Papier mitschreibt und die Blätter in Ordnern nach Strecken ablegt. Will das Team in zwei Jahren an seine Chefmechanikerin übergeben.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "2.3 · Takahashi Motorsport, Halbrook",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "2.3 · Takahashi Motorsport, Halbrook"
+  ],
+  "zeile": 69,
+  "art": "prosa"
+ },
+ {
+  "name": "Élian Tkachenko",
+  "alter": 17,
+  "rolle": "Fahrer, Startnummer 21",
+  "text": "zweite Saison; fährt vor jedem Lauf die Runde mit dem Fahrrad ab und zählt die Bodenwellen. Wirkt ruhig und hat doch einen Talisman im Helm, über den er nicht spricht. Will Ingenieur werden, falls es mit dem Fahren nicht reicht.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "2.3 · Takahashi Motorsport, Halbrook",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "2.3 · Takahashi Motorsport, Halbrook"
+  ],
+  "zeile": 71,
+  "art": "prosa"
+ },
+ {
+  "name": "Serena Rémy",
+  "alter": 18,
+  "rolle": "Fahrerin, Startnummer 22",
+  "text": "kam erst mit 16 aus dem Kart ins Auto; arbeitet unter der Woche im Imbiss ihrer Eltern in Halbrook und finanziert damit ihre Testtage. Will in die GT-Serien.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "2.3 · Takahashi Motorsport, Halbrook",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "2.3 · Takahashi Motorsport, Halbrook"
+  ],
+  "zeile": 73,
+  "art": "prosa"
+ },
+ {
+  "name": "Carolina De Backer",
+  "alter": 46,
+  "rolle": "Teamchefin",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "2.4 · Écurie De Backer, Saint-Aldric",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "2.4 · Écurie De Backer, Saint-Aldric"
+  ],
+  "zeile": 82,
+  "art": "zelle"
+ },
+ {
+  "name": "Augustin Chadwick",
+  "alter": 16,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "2.4 · Écurie De Backer, Saint-Aldric",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "2.4 · Écurie De Backer, Saint-Aldric"
+  ],
+  "zeile": 83,
+  "art": "zelle"
+ },
+ {
+  "name": "Zohra Cousin",
+  "alter": 17,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "2.4 · Écurie De Backer, Saint-Aldric",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "2.4 · Écurie De Backer, Saint-Aldric"
+  ],
+  "zeile": 83,
+  "art": "zelle"
+ },
+ {
+  "name": "Carolina De Backer",
+  "alter": 46,
+  "rolle": "Teamchefin",
+  "text": "war zehn Jahre Reifeningenieurin in einem Langstreckenteam und kennt die Reifen besser als die Fahrer; spricht am Funk vier Sprachen, je nachdem, wer gerade fährt. Will eines Tages ein eigenes Team in den GT-Serien.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "2.4 · Écurie De Backer, Saint-Aldric",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "2.4 · Écurie De Backer, Saint-Aldric"
+  ],
+  "zeile": 85,
+  "art": "prosa"
+ },
+ {
+  "name": "Augustin Chadwick",
+  "alter": 16,
+  "rolle": "Fahrer, Startnummer 3",
+  "text": "Neuling in seiner ersten Saison; spielt in der Freizeit Schach im Verein und plant Überholmanöver drei Runden im Voraus. Will die Wertung der Neulinge gewinnen.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "2.4 · Écurie De Backer, Saint-Aldric",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "2.4 · Écurie De Backer, Saint-Aldric"
+  ],
+  "zeile": 87,
+  "art": "prosa"
+ },
+ {
+  "name": "Zohra Cousin",
+  "alter": 17,
+  "rolle": "Fahrerin, Startnummer 4",
+  "text": "zweite Saison; trainiert im Winter auf dem Eis bei den Eis- und Schneerennen am Ring mit einem geliehenen Wagen. Lacht im Fahrerlager viel und wird im Auto still. Will Rennfahrerin und Tierärztin werden, in dieser Reihenfolge.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "2.4 · Écurie De Backer, Saint-Aldric",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "2.4 · Écurie De Backer, Saint-Aldric"
+  ],
+  "zeile": 89,
+  "art": "prosa"
  },
  {
   "name": "Bronwyn Davies",

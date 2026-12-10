@@ -7,7 +7,7 @@ aliases: ["FB-P-01037"]
 alter: 54
 viertel: []
 organisation: []
-quelle: ["Buch_der_kleinen_Vereine", "Themenband_Vereine_und_Sport"]
+quelle: ["Buch_der_kleinen_Vereine", "Themenband_Vereine_und_Sport", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Brynn Duval
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-54 Jahre · Vorsitz
+54 Jahre · Vorsitz · Präsidentin
 
 ## Stichworte
 
@@ -25,3 +25,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine#Automobilclub Salzpass]]
 - [[Themenband_Vereine_und_Sport#Automobilclub Salzpass]]
+- [[Vereinsbuch_Motorsport#Kapitel 1 · Steckbrief]]

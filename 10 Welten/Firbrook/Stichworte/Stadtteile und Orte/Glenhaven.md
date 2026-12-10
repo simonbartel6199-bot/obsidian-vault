@@ -30,8 +30,8 @@ Wer über den Pass will oder von ihm herunterkommt, kommt durch Glenhaven.
 - Organisationen: [[Bergwacht]] · [[Candlewick HC]] · [[Freiwillige Feuerwehr Glenhaven]] · [[Glenhaven Ring GmbH]] · [[Rettungsdienst der Stadt]] · [[Stadtverwaltung Firbrook]] · [[Stadtwerke]]
 - Bauwerke: [[Café und Restaurant (Glenhaven)]] · [[Das Bergdorf mit seinen Bauernhöfen (Glenhaven)]] · [[Feuerwehrhaus (Glenhaven)]] · [[Gasthäuser mit Frühstückspension (Glenhaven)]] · [[Kirche mit Kirchhof (Glenhaven)]] · [[Rathaus (Glenhaven)]] · [[Tante-Emma-Laden (Glenhaven)]]
 
-## Personen (44)
-[[Gilles Arsenault]] · [[Holly Brennan]] · [[Eileen Cloutier]] · [[Wade Coombs]] · [[Shay Cullen]] · [[Fearghal Cyr]] · [[Ysaline Cyr]] · [[Sorcha Dawe]] · [[Maeve Ó Donnchadha]] · [[Iain Doucet]] · [[Lucien Gagnon]] · [[Keren Gauvin]] · [[Kyle Giguère]] · [[Cillian Hiscock]] · [[Paul Lahner]] · [[Fiona Landry]] · [[Colm Ó Laoghaire]] · [[Deirdre Ó Laoghaire]] · [[Áine Ó Laoghaire]] · [[Aisling Lapointe]] · [[Odette Leduc]] · [[Roxanne Leduc]] · [[Conor Lessard]] · [[Gordon Lyons]] · [[Struan Lyons]] · [[Glenys MacFie]] · [[Bryony Mercer]] · [[Trevor Noseworthy]] · [[Franz Ohse]] · [[Rurik Olsen]] · [[Konstantin Opel]] · [[Mylène Paradis]] · [[Rowan Paradis]] · [[Síle Parsons]] · [[Kendra Penney]] · [[Gabrielle Pittman]] · [[Duncan Rideout]] · [[Ailbhe Rowe]] · [[Brett Rowe]] · [[Niamh Snook]] · [[Xenia Stavrou]] · [[Christian Steifen]] · [[Lorna Tizzard]] · [[Keith Ulfsson]]
+## Personen (46)
+[[Gilles Arsenault]] · [[Holly Brennan]] · [[Eileen Cloutier]] · [[Wade Coombs]] · [[Shay Cullen]] · [[Fearghal Cyr]] · [[Ysaline Cyr]] · [[Sorcha Dawe]] · [[Maeve Ó Donnchadha]] · [[Iain Doucet]] · [[Lucien Gagnon]] · [[Keren Gauvin]] · [[Kyle Giguère]] · [[Maite Guyot]] · [[Cillian Hiscock]] · [[Paul Lahner]] · [[Fiona Landry]] · [[Colm Ó Laoghaire]] · [[Deirdre Ó Laoghaire]] · [[Áine Ó Laoghaire]] · [[Aisling Lapointe]] · [[Odette Leduc]] · [[Roxanne Leduc]] · [[Conor Lessard]] · [[Gordon Lyons]] · [[Struan Lyons]] · [[Glenys MacFie]] · [[Mea Mathieu]] · [[Bryony Mercer]] · [[Trevor Noseworthy]] · [[Franz Ohse]] · [[Rurik Olsen]] · [[Konstantin Opel]] · [[Mylène Paradis]] · [[Rowan Paradis]] · [[Síle Parsons]] · [[Kendra Penney]] · [[Gabrielle Pittman]] · [[Duncan Rideout]] · [[Ailbhe Rowe]] · [[Brett Rowe]] · [[Niamh Snook]] · [[Xenia Stavrou]] · [[Christian Steifen]] · [[Lorna Tizzard]] · [[Keith Ulfsson]]
 
 ## Fundstellen
 - [[Ortsband_Glenhaven]]
@@ -67,3 +67,5 @@ Wer über den Pass will oder von ihm herunterkommt, kommt durch Glenhaven.
   - [[Themenband_Weihnachten_und_Advent#Glenhaven]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#9 · Glenhaven]]
+- [[Vereinsbuch_Motorsport]]
+  - [[Vereinsbuch_Motorsport#2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven]]

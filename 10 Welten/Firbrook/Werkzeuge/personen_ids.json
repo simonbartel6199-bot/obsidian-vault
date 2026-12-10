@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1406,
+ "naechste": 1415,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -10380,7 +10380,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Vorsitz"
+   "rolle": "Vorsitz; Präsidentin"
   },
   {
    "id": "FB-P-01038",
@@ -14071,6 +14071,96 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Trattoria Marchetti im Vereinsheim des SV; Gassen"
+  },
+  {
+   "id": "FB-P-01406",
+   "seit": "2026-12-10",
+   "name": "Maite Guyot",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Maite Guyot.md",
+   "geburtsjahr": 1984,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kfz-Meisterin, Teamchefin des Nachwuchsteams im Automobilclub Salzpass; Blandovikastraße; Teamchefin"
+  },
+  {
+   "id": "FB-P-01407",
+   "seit": "2026-12-10",
+   "name": "Mea Mathieu",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Mea Mathieu.md",
+   "geburtsjahr": 2009,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Schülerin am MacCorquodale-Gymnasium; Hintergassen; Fahrer; Fahrerin, Startnummer 7"
+  },
+  {
+   "id": "FB-P-01408",
+   "seit": "2026-12-10",
+   "name": "Jaro Proulx",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Jaro Proulx.md",
+   "geburtsjahr": 2010,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Auszubildender zum Land- und Baumaschinenmechatroniker; Gassen; Fahrer; Fahrer, Startnummer 8"
+  },
+  {
+   "id": "FB-P-01409",
+   "seit": "2026-12-10",
+   "name": "Tudor Takahashi",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Tudor Takahashi.md",
+   "geburtsjahr": 1966,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Teamchef"
+  },
+  {
+   "id": "FB-P-01410",
+   "seit": "2026-12-10",
+   "name": "Élian Tkachenko",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Élian Tkachenko.md",
+   "geburtsjahr": 2009,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fahrer; Fahrer, Startnummer 21"
+  },
+  {
+   "id": "FB-P-01411",
+   "seit": "2026-12-10",
+   "name": "Serena Rémy",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Serena Rémy.md",
+   "geburtsjahr": 2008,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fahrer; Fahrerin, Startnummer 22"
+  },
+  {
+   "id": "FB-P-01412",
+   "seit": "2026-12-10",
+   "name": "Carolina De Backer",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Carolina De Backer.md",
+   "geburtsjahr": 1980,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Teamchefin"
+  },
+  {
+   "id": "FB-P-01413",
+   "seit": "2026-12-10",
+   "name": "Augustin Chadwick",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Augustin Chadwick.md",
+   "geburtsjahr": 2010,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fahrer; Fahrer, Startnummer 3"
+  },
+  {
+   "id": "FB-P-01414",
+   "seit": "2026-12-10",
+   "name": "Zohra Cousin",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Zohra Cousin.md",
+   "geburtsjahr": 2009,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fahrer; Fahrerin, Startnummer 4"
   }
  ],
  "weltjahr": 2026,

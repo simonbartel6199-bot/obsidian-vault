@@ -26,7 +26,7 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
 ## Verbunden mit
 - [[Schulzentrum der Agatha-MacCorquodale-Schulen (Fischerwiek)]] · [[Fischerwiek]] · [[Agatha MacCorquodale]] · [[Stadtverwaltung Firbrook]] · [[Sveinssonstraße]] · [[Luciafest in der Fischerwiek]] · [[Perdita Solberg]]
 
-## Personen (13)
+## Personen (14)
 - [[Clémence Brion]] (28) · Lehrerin am MacCorquodale-Gymnasium
 - [[Orla Brunel]] (14) · Schülerin am MacCorquodale-Gymnasium
 - [[Ylvie Delmas]] (12) · Schülerin an der MacCorquodale-Realschule
@@ -34,6 +34,7 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
 - [[Dennis Fowler]] (59) · Sportlehrer am Gymnasium
 - [[Caitlin Hayes]] (28) · Lehrerin an der Grundschule Fischerwiek
 - [[Anna Lüse]] (41) · Lehrerin für Mathematik am Gymnasium
+- [[Mea Mathieu]] (17) · Schülerin am MacCorquodale-Gymnasium
 - [[Fenna Mitchell]] (15) · Schülersprecherin der Realschule
 - [[Jarno Nommensen]] (29) · Lehrer für Geschichte am MacCorquodale-Gymnasium
 - [[Smilla Ohlsen]] (17) · Schülerin am MacCorquodale-Gymnasium
@@ -175,6 +176,8 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
   - [[Vereinsbuch_Handball#Kapitel 2 · Geschichte]]
   - [[Vereinsbuch_Handball#Kapitel 4 · Arena und Trainingshalle]]
   - [[Vereinsbuch_Handball#Vorstand des e. V., ehrenamtlich]]
+- [[Vereinsbuch_Motorsport]]
+  - [[Vereinsbuch_Motorsport#2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven]]
 - [[Viertelband_Altstadt]]
   - [[Viertelband_Altstadt#7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Altstadt#Zur Fischerwiek: Schule und Einkauf]]

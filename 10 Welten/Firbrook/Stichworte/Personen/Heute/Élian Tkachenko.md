@@ -1,0 +1,30 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01410
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01410"]
+alter: 17
+viertel: []
+organisation: []
+quelle: ["Vereinsbuch_Motorsport"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Élian Tkachenko
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+17 Jahre · Fahrer · Fahrer, Startnummer 21
+
+## Stichworte
+- zweite Saison; fährt vor jedem Lauf die Runde mit dem Fahrrad ab und zählt die Bodenwellen
+- Wirkt ruhig und hat doch einen Talisman im Helm, über den er nicht spricht
+- Will Ingenieur werden, falls es mit dem Fahren nicht reicht
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Vereinsbuch_Motorsport#2.3 · Takahashi Motorsport, Halbrook]]
+- [[Vereinsbuch_Motorsport#2.3 · Takahashi Motorsport, Halbrook]]

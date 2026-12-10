@@ -288,6 +288,7 @@ Die Menschen von Neelville stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Gassen | Clémence Brion (28), Lehrerin am MacCorquodale-Gymnasium |
 | Gassen | Benoît Lévesque (54), Leiter der Diakoniestation im Tal |
 | Gassen | Brice Fleury (55), Landmaschinenmechaniker, Vorsitzender des SV Neelville |
+| Gassen | Jaro Proulx (16), Auszubildender zum Land- und Baumaschinenmechatroniker, Fahrer der Formelserie *(Entwurf)* |
 | Gassen | Enrico Marchetti (52), Wirt der Trattoria Marchetti im Vereinsheim |
 | Höfe | Marit Ek (48), Hofladen Ek |
 | Höfe | Ole Ek (52), Bauer |

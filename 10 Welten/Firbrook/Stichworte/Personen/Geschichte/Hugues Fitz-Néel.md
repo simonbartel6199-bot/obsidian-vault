@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00115"]
 zeit: "1903–1933 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Glenhaven Ring GmbH]]"]
-quelle: ["Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Rennstrecke", "Themenband_Vereine_und_Sport"]
+quelle: ["Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Rennstrecke", "Themenband_Vereine_und_Sport", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Hugues Fitz-Néel
@@ -32,3 +32,4 @@ Hugues Fitz-Néel, Erbe des alten Hauses Néel, das seit den Fehden ein Vermöge
 - [[Geschichtsbuch#Die Bergrennen (ab 1905)]]
 - [[Organisationsband_Rennstrecke#2 · Geschichte]]
 - [[Themenband_Vereine_und_Sport#Automobilclub Salzpass]]
+- [[Vereinsbuch_Motorsport#Kapitel 1 · Steckbrief]]

@@ -44,6 +44,9 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Glenhaven, Abschnitt 2.1.*
 
+**Maite Guyot (42), Kfz-Meisterin, Teamchefin des Nachwuchsteams im Automobilclub Salzpass** — hat eine eigene Werkstatt im Dorf und leitet ehrenamtlich die Kartjugend des Clubs; ist selbst nie Rennen gefahren, weil das Geld fehlte (Vereinsbuch Motorsport). *(Entwurf)*
+
+
 ### Hintergassen
 
 *Wohnhäuser in Gärten zwischen Fichten und Zitterpappeln, Schuppen dahinter, Spielplatz*
@@ -77,6 +80,9 @@ Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hil
 **Keren Gauvin (42), Vorsitzende der SG Glenhaven-Candlewick** — Vermessungstechnikerin im Bauamt der Stadt; kreidet die Linien des Platzes selbst ab, mit dem Maßband ihres Amtes. Will eine Frauenmannschaft gründen.
 
 **Xenia Stavrou (48), Taverne Stavrou im Vereinsheim der SG** — kam als junge Köchin für eine Saison in die Lodges und blieb; führt seit 2009 die Gaststätte am Sportplatz. Kocht nach jedem Heimspiel ein Blech Pastitsio für beide Mannschaften und kennt die Tabelle der Liga besser als der Trainer. Will ihre Mutter einmal zu einem Heimspiel ins Tal holen.
+
+**Mea Mathieu (17), Schülerin am MacCorquodale-Gymnasium** — fährt die Formelserie des Automobilclubs Salzpass und spielt Cello in der Musikschule (Vereinsbuch Motorsport). *(Entwurf)*
+
 
 ### Höfe
 
@@ -189,6 +195,9 @@ Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen s
 **Brice Fleury (55), Vorsitzender des SV Neelville** — Landmaschinenmechaniker; war dreißig Jahre Torwart der Reserve und mäht den Platz mit einem Traktor, den er selbst wieder aufgebaut hat. Spart für den Verein auf Flutlicht.
 
 **Enrico Marchetti (52), Trattoria Marchetti im Vereinsheim des SV** — hat den Holzofen hinter dem Heim selbst gemauert und backt darin sonntags Brot für halb Neelville; spielt Tenorhorn in der Blaskapelle. Steht bei den Alten Herren im Tor und will einmal gegen die SG aus dem Kessel gewinnen.
+
+**Jaro Proulx (16), Auszubildender zum Land- und Baumaschinenmechatroniker** — fährt die Formelserie des Automobilclubs Salzpass und schraubt am eigenen Wagen mit (Vereinsbuch Motorsport). *(Entwurf)*
+
 
 ### Höfe
 
