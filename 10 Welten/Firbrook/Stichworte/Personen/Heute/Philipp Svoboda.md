@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 25 Jahre · 41
 
 ## Stichworte
-- Honda Civic Type R TCR
+- Opel Astra TCR
 - Corrbridge Tourenwagen-Team, Corrbridge
 
 ## Verbunden mit

@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 28 Jahre · 18
 
 ## Stichworte
-- Hyundai Elantra N TCR
+- Volkswagen Golf GTI TCR
 - Stonehaven Touring, Stonehaven
 
 ## Verbunden mit

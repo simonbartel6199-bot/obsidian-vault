@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 38 Jahre · 88
 
 ## Stichworte
-- CUPRA León VZ TCR
+- Honda Civic Type R TCR
 - Privatfahrer, Tarnmouth
 
 ## Verbunden mit

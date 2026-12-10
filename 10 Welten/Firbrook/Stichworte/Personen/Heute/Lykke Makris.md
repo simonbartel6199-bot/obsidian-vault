@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 23 Jahre · 70
 
 ## Stichworte
-- CUPRA León VZ TCR
+- Peugeot 308 TCR
 - Ellingford Racing, Ellingford
 
 ## Verbunden mit

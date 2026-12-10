@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 47 Jahre · 9
 
 ## Stichworte
-- Audi RS 3 LMS TCR
+- Volkswagen Golf GTI TCR
 - Privatfahrer, Glenrowan
 
 ## Verbunden mit
