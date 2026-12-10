@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1440,
+ "naechste": 1450,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -14090,7 +14090,7 @@
    "geburtsjahr": 2009,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Schülerin am MacCorquodale-Gymnasium; Hintergassen; Fahrer; Fahrerin, Startnummer 7"
+   "rolle": "Schülerin am MacCorquodale-Gymnasium; Hintergassen; 7; Fahrer; Fahrerin, Startnummer 7"
   },
   {
    "id": "FB-P-01408",
@@ -14100,7 +14100,7 @@
    "geburtsjahr": 2010,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Auszubildender zum Land- und Baumaschinenmechatroniker; Gassen; Fahrer; Fahrer, Startnummer 8"
+   "rolle": "Auszubildender zum Land- und Baumaschinenmechatroniker; Gassen; 8; Fahrer; Fahrer, Startnummer 8"
   },
   {
    "id": "FB-P-01409",
@@ -14120,7 +14120,7 @@
    "geburtsjahr": 2009,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Fahrer; Fahrer, Startnummer 21"
+   "rolle": "21; Fahrer; Fahrer, Startnummer 21"
   },
   {
    "id": "FB-P-01411",
@@ -14130,7 +14130,7 @@
    "geburtsjahr": 2008,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Fahrer; Fahrerin, Startnummer 22"
+   "rolle": "22; Fahrer; Fahrerin, Startnummer 22"
   },
   {
    "id": "FB-P-01412",
@@ -14150,7 +14150,7 @@
    "geburtsjahr": 2010,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Fahrer; Fahrer, Startnummer 3"
+   "rolle": "3; Fahrer; Fahrer, Startnummer 3"
   },
   {
    "id": "FB-P-01414",
@@ -14160,7 +14160,7 @@
    "geburtsjahr": 2009,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Fahrer; Fahrerin, Startnummer 4"
+   "rolle": "4; Fahrer; Fahrerin, Startnummer 4"
   },
   {
    "id": "FB-P-01415",
@@ -14411,6 +14411,106 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Fahrer; Fahrer, Startnummer 63, Jaguar E-Type"
+  },
+  {
+   "id": "FB-P-01440",
+   "seit": "2026-12-10",
+   "name": "Noélie Greco",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Noélie Greco.md",
+   "geburtsjahr": 2009,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "15"
+  },
+  {
+   "id": "FB-P-01441",
+   "seit": "2026-12-10",
+   "name": "Benedict Dimitriou",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Benedict Dimitriou.md",
+   "geburtsjahr": 2010,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "16"
+  },
+  {
+   "id": "FB-P-01442",
+   "seit": "2026-12-10",
+   "name": "Enid Breton",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Enid Breton.md",
+   "geburtsjahr": 2008,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "17"
+  },
+  {
+   "id": "FB-P-01443",
+   "seit": "2026-12-10",
+   "name": "Jay Ebrahimi",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Jay Ebrahimi.md",
+   "geburtsjahr": 2009,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "27"
+  },
+  {
+   "id": "FB-P-01444",
+   "seit": "2026-12-10",
+   "name": "Yuna Böhm",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Yuna Böhm.md",
+   "geburtsjahr": 2010,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "33"
+  },
+  {
+   "id": "FB-P-01445",
+   "seit": "2026-12-10",
+   "name": "Victorien Rogers",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Victorien Rogers.md",
+   "geburtsjahr": 2009,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "34"
+  },
+  {
+   "id": "FB-P-01446",
+   "seit": "2026-12-10",
+   "name": "Nara Jacobi",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Nara Jacobi.md",
+   "geburtsjahr": 2011,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "44"
+  },
+  {
+   "id": "FB-P-01447",
+   "seit": "2026-12-10",
+   "name": "Enzo Hall",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Enzo Hall.md",
+   "geburtsjahr": 2010,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "45"
+  },
+  {
+   "id": "FB-P-01448",
+   "seit": "2026-12-10",
+   "name": "Liya De Luca",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Liya De Luca.md",
+   "geburtsjahr": 2009,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "61"
+  },
+  {
+   "id": "FB-P-01449",
+   "seit": "2026-12-10",
+   "name": "Tomi Corvinus",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Tomi Corvinus.md",
+   "geburtsjahr": 2008,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "62"
   }
  ],
  "weltjahr": 2026,

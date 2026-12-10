@@ -2,7 +2,7 @@
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-**Zweck:** die Starterfelder aller Serien am Glenhaven Ring – Circuit Isabeau Fitz-Néel, je Wagen mit Startnummer, Fahrzeug und Team.
+**Zweck:** die Starterfelder aller Serien am Glenhaven Ring – Circuit Isabeau Fitz-Néel, je Wagen mit Startnummer, Fahrzeug, Team und Fahrern.
 
 **Grundlage:** Rennkalender; Vereinsbuch Motorsport; Bauwerksbuch Rennstrecke.
 
@@ -40,21 +40,21 @@
 
 Alle Wagen: Tatuus F4-T421.
 
-| Nr. | Fahrzeug | Team |
-|---|---|---|
-| 3 | Tatuus F4-T421 | Écurie De Backer, Saint-Aldric |
-| 4 | Tatuus F4-T421 | Écurie De Backer, Saint-Aldric |
-| 7 | Tatuus F4-T421 | Nachwuchsteam des Automobilclubs Salzpass, Glenhaven |
-| 8 | Tatuus F4-T421 | Nachwuchsteam des Automobilclubs Salzpass, Glenhaven |
-| 15 | Tatuus F4-T421 | Tarnmouth Junior Racing, Tarnmouth |
-| 16 | Tatuus F4-T421 | Tarnmouth Junior Racing, Tarnmouth |
-| 17 | Tatuus F4-T421 | Privatfahrer, Firbrook |
-| 21 | Tatuus F4-T421 | Takahashi Motorsport, Halbrook |
-| 22 | Tatuus F4-T421 | Takahashi Motorsport, Halbrook |
-| 27 | Tatuus F4-T421 | Privatfahrer, Kilbrannan |
-| 33 | Tatuus F4-T421 | Hohenstein Formelsport, Hohenstein |
-| 34 | Tatuus F4-T421 | Hohenstein Formelsport, Hohenstein |
-| 44 | Tatuus F4-T421 | Rennschule Corrbridge, Corrbridge |
-| 45 | Tatuus F4-T421 | Rennschule Corrbridge, Corrbridge |
-| 61 | Tatuus F4-T421 | Glenrowan Motorsport, Glenrowan |
-| 62 | Tatuus F4-T421 | Glenrowan Motorsport, Glenrowan |
+| Nr. | Fahrzeug | Team | Fahrer |
+|---|---|---|---|
+| 3 | Tatuus F4-T421 | Écurie De Backer, Saint-Aldric | Augustin Chadwick (16) |
+| 4 | Tatuus F4-T421 | Écurie De Backer, Saint-Aldric | Zohra Cousin (17) |
+| 7 | Tatuus F4-T421 | Nachwuchsteam des Automobilclubs Salzpass, Glenhaven | Mea Mathieu (17) |
+| 8 | Tatuus F4-T421 | Nachwuchsteam des Automobilclubs Salzpass, Glenhaven | Jaro Proulx (16) |
+| 15 | Tatuus F4-T421 | Tarnmouth Junior Racing, Tarnmouth | Noélie Greco (17) |
+| 16 | Tatuus F4-T421 | Tarnmouth Junior Racing, Tarnmouth | Benedict Dimitriou (16) |
+| 17 | Tatuus F4-T421 | Privatfahrer, Firbrook | Enid Breton (18) |
+| 21 | Tatuus F4-T421 | Takahashi Motorsport, Halbrook | Élian Tkachenko (17) |
+| 22 | Tatuus F4-T421 | Takahashi Motorsport, Halbrook | Serena Rémy (18) |
+| 27 | Tatuus F4-T421 | Privatfahrer, Kilbrannan | Jay Ebrahimi (17) |
+| 33 | Tatuus F4-T421 | Hohenstein Formelsport, Hohenstein | Yuna Böhm (16) |
+| 34 | Tatuus F4-T421 | Hohenstein Formelsport, Hohenstein | Victorien Rogers (17) |
+| 44 | Tatuus F4-T421 | Rennschule Corrbridge, Corrbridge | Nara Jacobi (15) |
+| 45 | Tatuus F4-T421 | Rennschule Corrbridge, Corrbridge | Enzo Hall (16) |
+| 61 | Tatuus F4-T421 | Glenrowan Motorsport, Glenrowan | Liya De Luca (17) |
+| 62 | Tatuus F4-T421 | Glenrowan Motorsport, Glenrowan | Tomi Corvinus (18) |

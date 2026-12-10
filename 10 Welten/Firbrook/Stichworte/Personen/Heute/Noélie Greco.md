@@ -1,0 +1,28 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01440
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01440"]
+alter: 17
+viertel: []
+organisation: []
+quelle: ["Starterfelder"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Noélie Greco
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+17 Jahre · 15
+
+## Stichworte
+- Tatuus F4-T421
+- Tarnmouth Junior Racing, Tarnmouth
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Starterfelder#Kapitel 2 · Formelserie]]

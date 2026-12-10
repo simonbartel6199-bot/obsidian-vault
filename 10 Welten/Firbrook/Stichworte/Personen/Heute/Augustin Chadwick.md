@@ -7,7 +7,7 @@ aliases: ["FB-P-01413"]
 alter: 16
 viertel: []
 organisation: []
-quelle: ["Vereinsbuch_Motorsport"]
+quelle: ["Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Augustin Chadwick
@@ -15,9 +15,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-16 Jahre · Fahrer · Fahrer, Startnummer 3
+16 Jahre · 3 · Fahrer · Fahrer, Startnummer 3
 
 ## Stichworte
+- Tatuus F4-T421
+- Écurie De Backer, Saint-Aldric
 - Neuling in seiner ersten Saison; spielt in der Freizeit Schach im Verein und plant Überholmanöver drei Runden im Voraus
 - Will die Wertung der Neulinge gewinnen
 
@@ -25,5 +27,6 @@ tags: [firbrook, stichwort, person, entwurf]
 - 
 
 ## Fundstellen
+- [[Starterfelder#Kapitel 2 · Formelserie]]
 - [[Vereinsbuch_Motorsport#2.4 · Écurie De Backer, Saint-Aldric]]
 - [[Vereinsbuch_Motorsport#2.4 · Écurie De Backer, Saint-Aldric]]

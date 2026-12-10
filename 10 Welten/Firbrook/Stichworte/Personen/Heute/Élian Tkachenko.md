@@ -7,7 +7,7 @@ aliases: ["FB-P-01410"]
 alter: 17
 viertel: []
 organisation: []
-quelle: ["Vereinsbuch_Motorsport"]
+quelle: ["Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Élian Tkachenko
@@ -15,9 +15,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-17 Jahre · Fahrer · Fahrer, Startnummer 21
+17 Jahre · 21 · Fahrer · Fahrer, Startnummer 21
 
 ## Stichworte
+- Tatuus F4-T421
+- Takahashi Motorsport, Halbrook
 - zweite Saison; fährt vor jedem Lauf die Runde mit dem Fahrrad ab und zählt die Bodenwellen
 - Wirkt ruhig und hat doch einen Talisman im Helm, über den er nicht spricht
 - Will Ingenieur werden, falls es mit dem Fahren nicht reicht
@@ -26,5 +28,6 @@ tags: [firbrook, stichwort, person, entwurf]
 - 
 
 ## Fundstellen
+- [[Starterfelder#Kapitel 2 · Formelserie]]
 - [[Vereinsbuch_Motorsport#2.3 · Takahashi Motorsport, Halbrook]]
 - [[Vereinsbuch_Motorsport#2.3 · Takahashi Motorsport, Halbrook]]
