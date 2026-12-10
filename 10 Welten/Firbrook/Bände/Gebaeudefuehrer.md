@@ -866,9 +866,11 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 **Vorraum.** Hinter dem Portal, rund **2,8 m** tief über die ganze Breite, mit **drei** Automaten; zur Halle eine Glaswand in Messingrahmen mit gläserner Tür. *(Entwurf)*
 
-**Schalterhalle.** Ein langer, tiefer Raum durch Erdgeschoss und Tiefe des Hauses, mit einer Kassettendecke aus Eiche von 1907, Rosetten aus Messing in den Kassetten und einem Boden aus Terrazzo, in den ein Bienenkorb aus Messing eingelegt ist. Der Schaltertresen aus Nussbaum steht noch, ohne die alten Gitter: Er läuft an der Brandwand entlang durch die Tiefe der Halle, rund **7,4 m** lang, mit **sechs** Schalterplätzen zwischen niedrigen Messingpfosten; dahinter die Arbeitsplätze, davor der Gang der Kundschaft unter den Bogenfenstern zur Diviciacosstraße. An beiden Enden des Tresens die Beratungstische. *(Entwurf)*
+**Schalterhalle.** Ein langer, tiefer Raum durch Erdgeschoss und Tiefe des Hauses, rund **9,6 m** vom Vorraum bis zur Tür am Ende, mit einem Boden aus Terrazzo, in den in der Mitte ein Bienenkorb aus Messing eingelegt ist. Durch die Mitte läuft ein Gang von rund **2,6 m**, gesäumt von **vier** Säulenpaaren im Abstand von **2,4 m**: Sockel aus dunklem Stein, Schäfte aus grauem Marmor, darüber Kämpfer bei **ca. 3,3 m**. Über dem Gang liegt ein flaches Gewölbe aus Stuck mit Gurtbögen über jedem Säulenpaar, Scheitel bei **ca. 3,95 m**; die Decken über den Schaltern sind flach, mit Stuckkehlen an den Wänden. Im Gang hängen Lampen an Messingstangen. *(Entwurf)*
 
-**Treppe und Aufzug.** In der hinteren Ecke an der Brandwand ein Kern von **ca. 3 × 3 m** mit Treppe und Aufzug in die Obergeschosse und in den Gewölbekeller. *(Entwurf)*
+**Schalter.** Beiderseits des Gangs je **drei** Schalterkabinen aus Eiche zwischen den Säulen, zusammen **sechs**, je rund **3,3 m** tief bis zur Außenwand: eine Brüstung mit Schreibbrett zum Gang, darüber Glas ohne Gitter, oben ein geschnitzter Aufsatz mit dem Schild des Schalters in Gold auf Braun. Die Kabinen sind zum Nachbarn halbhoch verglast; die auf der Seite zur Diviciacosstraße bekommen Licht durch die beiden Bogenfenster. In den Kabinen arbeiten Kasse und Beratung. *(Entwurf)*
+
+**Ende der Halle.** Den Gang schließt eine Wand mit einer Tür aus Eiche; darüber hängt an einer Messingstange die Uhr der Sparkasse. Hinter der Tür liegt über die Breite des Hauses der Kern mit Treppe und Aufzug in die Obergeschosse und in den Gewölbekeller, rund **2 m** tief. *(Entwurf)*
 
 **Saal des Verwaltungsrats.** Im 1. Obergeschoss zum Platz, mit einer Stuckdecke aus der Bauzeit mit Fruchtkränzen und Rollwerk, einem grün glasierten Kachelofen und dem Eckerker als Nische; hier tagt der Verwaltungsrat.
 

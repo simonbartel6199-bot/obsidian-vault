@@ -29,10 +29,10 @@ Baujahre 1626–1630, Schalterhalle 1907 · neoflämische Renaissance, roter Bac
 - Eckerker: An der Ecke zur Diviciacosstraße ein Eckerker über das 1. und 2. Obergeschoss, dreiseitig, auf einer Konsole aus Sandstein mit Fruchtgehänge; im 1. Obergeschoss gehört er zum Saal des Verwaltungsrats.
 - Erdgeschoss und Portal: Zum Platz drei weite Bogenöffnungen in Steingewänden.
 - Vorraum: Hinter dem Portal, rund 2,8 m tief über die ganze Breite, mit drei Automaten; zur Halle eine Glaswand in Messingrahmen mit gläserner Tür.
-- Schalterhalle: Ein langer, tiefer Raum durch Erdgeschoss und Tiefe des Hauses, mit einer Kassettendecke aus Eiche von 1907, Rosetten aus Messing in den Kassetten und einem Boden aus Terrazzo, in den ein Bienenkorb aus Messing eingelegt ist.
-- Treppe und Aufzug: In der hinteren Ecke an der Brandwand ein Kern von ca. 3 × 3 m mit Treppe und Aufzug in die Obergeschosse und in den Gewölbekeller.
+- Schalterhalle: Ein langer, tiefer Raum durch Erdgeschoss und Tiefe des Hauses, rund 9,6 m vom Vorraum bis zur Tür am Ende, mit einem Boden aus Terrazzo, in den in der Mitte ein Bienenkorb aus Messing eingelegt ist.
+- Schalter: Beiderseits des Gangs je drei Schalterkabinen aus Eiche zwischen den Säulen, zusammen sechs, je rund 3,3 m tief bis zur Außenwand: eine Brüstung mit Schreibbrett zum Gang, darüber Glas ohne Gitter, oben ein geschnitzter Aufsatz mit dem Schild des …
+- Ende der Halle: Den Gang schließt eine Wand mit einer Tür aus Eiche; darüber hängt an einer Messingstange die Uhr der Sparkasse.
 - Saal des Verwaltungsrats: Im 1. Obergeschoss zum Platz, mit einer Stuckdecke aus der Bauzeit mit Fruchtkränzen und Rollwerk, einem grün glasierten Kachelofen und dem Eckerker als Nische; hier tagt der Verwaltungsrat.
-- Stahlkammer: Im Gewölbekeller hinter einer runden Panzertür von 1907; die Schließfächer stehen in Reihen unter dem Tonnengewölbe aus Kalkstein.
 
 ## Verbunden mit
 - [[Neustadt]] · [[Die Häuser am Hauptplatz (Neustadt)]] · [[Diviciacosstraße]] · [[Hauptplatz]] · [[Firglen]]
