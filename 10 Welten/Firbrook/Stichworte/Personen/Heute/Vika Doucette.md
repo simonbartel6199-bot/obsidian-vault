@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt jeden Baum im Wald beim Namen und lässt jede neue erste Klasse einen pflanzen
 
 ## Verbunden mit
-- [[Klosterbrunn]]
+- 
 
 ## Fundstellen
 - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]

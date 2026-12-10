@@ -23,7 +23,7 @@ Hugues Fitz-Néel, Erbe des alten Hauses Néel, das seit den Fehden ein Vermöge
 - 1905 von Hugues Fitz-Néel und Kurgästen, für die Bergrennen am Salzpass
 
 ## Verbunden mit
-- [[Glenhaven Ring GmbH]] · [[Néel]] · [[Salzpass]]
+- [[Glenhaven Ring GmbH]] · [[Néel]]
 
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine#Automobilclub Salzpass]]

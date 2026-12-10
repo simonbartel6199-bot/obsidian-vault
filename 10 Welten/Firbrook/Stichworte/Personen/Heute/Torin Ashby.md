@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Bela Gerung]] · [[Conor MacQuarrie]] · [[Freya Sinclair]] · [[Iona Palmer]] · [[Burgweg]]
+- [[Unterstadt]] · [[Bela Gerung]] · [[Conor MacQuarrie]] · [[Freya Sinclair]] · [[Iona Palmer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

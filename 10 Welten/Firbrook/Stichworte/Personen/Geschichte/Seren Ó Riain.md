@@ -22,7 +22,7 @@ Die Bittschrift schreibt Seren Ó Riain, Lehrerin an der Mädchenschule der Isla
 - Seren Ó Riain, die 1848 die Bittschrift schrieb
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Lachlan MacAulay]] · [[Isla]] · [[Fürst Dewi]] · [[Unterstadt]] · [[Vorland]]
+- [[Polizeiinspektion]] · [[Lachlan MacAulay]] · [[Isla]] · [[Fürst Dewi]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]

@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Firbrook, Kirchacker, Holzhäuser und Höfe)
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Muirnes Trift]]
+- [[Kirchacker]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

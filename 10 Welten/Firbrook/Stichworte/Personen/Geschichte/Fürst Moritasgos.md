@@ -29,7 +29,7 @@ Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirte
 - … weitere 3 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Esunertos]] · [[Vorland]] · [[Grenzsteine des Moritasgos (Gebirge)]]
+- [[Polizeiinspektion]] · [[Esunertos]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-48 · Almhütten · E]]

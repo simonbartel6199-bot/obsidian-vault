@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - laut, reflexschnell, dirigiert die Abwehr von hinten
 
 ## Verbunden mit
-- [[Firbrook HK]] · [[Fischerwiek]]
+- [[Firbrook HK]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kapitel 8 · Die Frauen: Kader]]

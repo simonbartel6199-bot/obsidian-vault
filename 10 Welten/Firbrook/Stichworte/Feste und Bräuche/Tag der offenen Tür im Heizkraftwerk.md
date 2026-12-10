@@ -18,7 +18,7 @@ Gwenaëlle McCarthy (54), Geschäftsführerin — Am Tag der offenen Tür im Hei
 - Letzter Samstag im Oktober — Tag der offenen Tür im Heizkraftwerk · Heizkraftwerk, Isabeaustraße 31 · Stadtwerke · *formelbasiert* · für alle
 
 ## Verbunden mit
-- [[Stadtwerke]] · [[Heizkraftwerk (Tal)]] · [[Gwenaëlle McCarthy]] · [[Isabeaustraße]]
+- [[Stadtwerke]] · [[Heizkraftwerk (Tal)]]
 
 ## Fundstellen
 - [[Terminregister]]

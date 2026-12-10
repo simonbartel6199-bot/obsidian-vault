@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Klosterbrunn, ein Teil der Neustadt
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Saga Rushworth]] · [[Mönchsufer]] · [[Ignacestraße]] · [[Neustadt]]
+- [[Klosterbrunn]] · [[Saga Rushworth]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

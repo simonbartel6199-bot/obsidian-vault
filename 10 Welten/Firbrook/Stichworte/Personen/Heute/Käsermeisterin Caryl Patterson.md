@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - rund 60
 
 ## Verbunden mit
-- [[Vorland]]
+- 
 
 ## Fundstellen
 - [[Oeffentliches_Netz#2.1 · Die Akteure]]

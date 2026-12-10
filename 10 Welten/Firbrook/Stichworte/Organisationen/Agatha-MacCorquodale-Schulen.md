@@ -23,7 +23,7 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
 - Sveinssonstraße 7
 
 ## Verbunden mit
-- [[Schulzentrum der Agatha-MacCorquodale-Schulen (Fischerwiek)]] · [[Fischerwiek]] · [[Agatha MacCorquodale]] · [[Stadtverwaltung Firbrook]] · [[Sveinssonstraße]]
+- [[Schulzentrum der Agatha-MacCorquodale-Schulen (Fischerwiek)]] · [[Fischerwiek]] · [[Agatha MacCorquodale]] · [[Stadtverwaltung Firbrook]]
 
 ## Personen (13)
 - [[Clémence Brion]] (28) · Lehrerin am MacCorquodale-Gymnasium
@@ -113,6 +113,8 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
 - [[Personenband_Feuerwehr]]
   - [[Personenband_Feuerwehr#Zugführerinnen und Zugführer · C-Dienst im Wochenwechsel]]
   - [[Personenband_Feuerwehr#3 · Hauptwache · Erweiterter Kern]]
+- [[Spielplaene]]
+  - [[Spielplaene#2.1 · Rahmen]]
 - [[Stadtband]]
   - [[Stadtband#Aubry-Ring]]
   - [[Stadtband#Fischerwiek]]

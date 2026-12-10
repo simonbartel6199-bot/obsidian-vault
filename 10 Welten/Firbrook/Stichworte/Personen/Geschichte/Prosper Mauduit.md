@@ -20,7 +20,7 @@ Der Architekt Prosper Mauduit baut die Diviciacosstraße fast ganz neu, in Backs
 - Weil die alten Häuser zu klein sind für den Verkehr vom Bahnhof, baut der Architekt Prosper Mauduit 1886–1902 die Diviciacosstraße fast ganz neu, in neoflämischer Renaissance; 1889 bekommt sie ihre neue Brücke.
 
 ## Verbunden mit
-- [[Diviciacosstraße]]
+- 
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-04 · Diviciacosstraße · E]]

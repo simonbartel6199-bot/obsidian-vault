@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lässt die Lehrerinnen in der Freistunde anschreiben und die Schülerinnen nicht
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Dr. Kelly Bancroft]] · [[Sveinssonstraße]]
+- [[Fischerwiek]] · [[Dr. Kelly Bancroft]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]

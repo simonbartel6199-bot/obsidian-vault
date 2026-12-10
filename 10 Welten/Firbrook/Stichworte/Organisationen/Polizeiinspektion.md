@@ -25,7 +25,7 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
 - nachts übernimmt die Polizei, was tags der Vollzugsdienst tut
 
 ## Verbunden mit
-- [[Polizeiinspektion (Unterstadt)]] · [[Unterstadt]] · [[Stadtverwaltung Firbrook]] · [[Clermont Mostyn]] · [[Ategnatastraße]]
+- [[Polizeiinspektion (Unterstadt)]] · [[Unterstadt]] · [[Stadtverwaltung Firbrook]] · [[Clermont Mostyn]]
 
 ## Personen (34)
 - [[Kirrily Boyd]] (46) · Dienstgruppenleiterin E

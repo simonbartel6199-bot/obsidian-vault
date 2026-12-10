@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - –
 
 ## Verbunden mit
-- [[Glenhaven Ring GmbH]] · [[Klosterbrunn]]
+- [[Glenhaven Ring GmbH]]
 
 ## Fundstellen
 - [[Organisationsband_Rennstrecke#Gliederung]]

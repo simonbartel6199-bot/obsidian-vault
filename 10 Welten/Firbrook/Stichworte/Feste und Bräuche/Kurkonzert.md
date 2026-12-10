@@ -20,7 +20,7 @@ Mai bis September, sonntags — Kurkonzert im Musikpavillon · Kurpark (ST-58) �
 - Zur Messe und zum Quellbock ins Kloster, sonntags zum Kurkonzert, zum Lauf an die Quelle, aufs Amt, ins Krankenhaus, zum Abschied auf den Friedhof.
 
 ## Verbunden mit
-- [[Kurpark (Klosterbrunn)]] · [[Mönchsufer]]
+- [[Kurpark (Klosterbrunn)]]
 
 ## Fundstellen
 - [[Terminregister]]

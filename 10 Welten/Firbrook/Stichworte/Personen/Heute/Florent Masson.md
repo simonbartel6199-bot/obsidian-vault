@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - an zwei der fünf Bauernhöfe (GF DV-01)
 
 ## Verbunden mit
-- [[Neelville]] · [[Mireille Vidal]] · [[Warmes Land]]
+- [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

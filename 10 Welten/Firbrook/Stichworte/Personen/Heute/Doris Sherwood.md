@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Füttert jeden Morgen die Enten am Kanal, obwohl Owen sie bittet, es zu lassen
 
 ## Verbunden mit
-- [[Neustadt]] · [[Cerys Owen]] · [[Speicherufer]]
+- [[Neustadt]] · [[Cerys Owen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]

@@ -16,7 +16,7 @@ Sonntag im Juni — Tag der offenen Tür der Polizeiinspektion · Polizeiinspekt
 - Sonntag im Juni — Tag der offenen Tür der Polizeiinspektion · Polizeiinspektion, Ategnatastraße 2 · Polizeiinspektion · *formelbasiert* · für alle
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Ategnatastraße]]
+- [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Terminregister]]

@@ -20,7 +20,7 @@ Ingenieur Cyril Marmion baut sie neu, passend zu den Häusern der Diviciacosstra
 - Die Brücken. Die älteste Brücke der Altstadt ist die Salzbrücke, 1558 bis 1560 von Brückenmeister Emlyn als schiefe Bogenbrücke aus Kalkstein über den Mühlkanal gebaut; die Diviciacosbrücke daneben baute Cyril Marmion 1889 neu in Backstein und Haustein.
 
 ## Verbunden mit
-- [[Diviciacosstraße]] · [[Mühlkanal]]
+- 
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-12 · Kanalbrücken der Hauptstraßen · B]]

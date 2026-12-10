@@ -25,7 +25,7 @@ Mairi, die Meisterin des Spitals der Nuala, holt die alten Regeln der Nuala aus 
 - Mairi, der Meisterin des Spitals der Nuala in der Pest von 1566
 
 ## Verbunden mit
-- [[Nuala]] · [[Morven]] · [[Bronwen Ó Ceallaigh]] · [[Spital der Nuala (Neustadt)]]
+- [[Nuala]] · [[Morven]] · [[Bronwen Ó Ceallaigh]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-65 · Spital der Nuala · A]]

@@ -25,7 +25,7 @@ Derby-Rivale von Firbrook: Kilbrannan Rovers (Nachbar in den Bergen, Rot gegen G
 - Auch die Frauen der Kilbrannan Rovers spielen in der WFC; das Derby der Pässe gibt es so auch bei den Frauen, die Heimspiele im Stadion.
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]] · [[Kilbrannan Rovers]] · [[Giles Coady]] · [[Sonnenfeuer]] · [[Olivier Hay]] · [[Neustadt]] · [[Ategnatastraße]] · [[Firbrook HK]] · [[Candlewick HC]]
+- [[Firbrook Athletic 1900]] · [[Kilbrannan Rovers]]
 
 ## Fundstellen
 - [[Terminregister]]

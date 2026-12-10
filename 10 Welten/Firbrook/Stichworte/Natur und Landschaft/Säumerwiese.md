@@ -21,7 +21,7 @@ Wiese, Rastplatz der Säumer vor dem Salzpass · Gartenfeld, an der Straße zum 
 - Benannte Wiesen: Kranichwiese, Krokuswiese, Sonnwendwiese, Hirtenwiese, Säumerwiese, Bleichwiese und Gärtnerwiese (Ortsnamenregister, Abschnitt 8).
 
 ## Verbunden mit
-- [[Tal]] · [[Gartenfeld]] · [[Salzpass]] · [[Kranichwiese]] · [[Krokuswiese]] · [[Sonnwendwiese]] · [[Hirtenwiese]] · [[Bleichwiese]] · [[Gärtnerwiese]]
+- [[Tal]] · [[Gartenfeld]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

@@ -28,7 +28,7 @@ Um 1885 legt der Baumeister Konrad Gebhardt im Osten neue Straßen an, über die
 - Erst um 1885 kamen mit Konrad Gebhardt die Leute, die mit der Bahn ins Tal gezogen waren: Handwerker, Bahnleute und Kaufleute, für die die Stadt hinter der Mauer zu eng geworden war.
 
 ## Verbunden mit
-- [[Henriette Gebhardt]] · [[Unterstadt]] · [[Ruprecht Gebhardt]]
+- [[Henriette Gebhardt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]

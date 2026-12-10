@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat in all den Jahren keine einzige davon nachgestellt, denn „die Gäste sollen sehen, dass anderswo die Zeit anders geht“
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Mateo Ferreira]] · [[Rhys Parry]] · [[Grand Hôtel de la Gare (Gartenfeld)]]
+- [[Gartenfeld]] · [[Mateo Ferreira]] · [[Rhys Parry]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Bahnhof]]

@@ -22,7 +22,7 @@ Stadteigenes Unternehmen für Straßenbahn, Bus, Bahn und Seilbahn.
 - Ersatzteile für die DÜWAG-Wagen werden zum Teil selbst gefertigt
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook]] · [[Seonaid Whitaker]] · [[Isabeaustraße]]
+- [[Stadtverwaltung Firbrook]] · [[Seonaid Whitaker]]
 
 ## Personen (24)
 - [[Yolanda Bergeron]] (43) · Seilbahn

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Seine Familie kam vom Hang über dem Vorland
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Riccardo Conti]] · [[Sergej Fährlich]] · [[Tanja Arndt]] · [[Bjarnasonweg]] · [[Vorland]]
+- [[Kirchacker]] · [[Riccardo Conti]] · [[Sergej Fährlich]] · [[Tanja Arndt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

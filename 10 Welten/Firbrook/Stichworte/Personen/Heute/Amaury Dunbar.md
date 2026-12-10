@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stammt aus der Stadt und lernt seit drei Jahren von den Alten im Dorf, wie man Wetter am Grat liest
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Candlewick]] · [[Aubry-Ring]]
+- [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Außenposten Candlewick]]

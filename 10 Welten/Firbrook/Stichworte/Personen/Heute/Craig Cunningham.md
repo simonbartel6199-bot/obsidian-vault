@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - zieht jeden Montag das Uhrwerk auf
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Dennis Fowler]] · [[Tammo Behrens]]
+- [[Fischerwiek]] · [[Dennis Fowler]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]

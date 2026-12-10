@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - die älteste Schafherde der Stadt
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Gregor Urquhart]]
+- [[Unterstadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

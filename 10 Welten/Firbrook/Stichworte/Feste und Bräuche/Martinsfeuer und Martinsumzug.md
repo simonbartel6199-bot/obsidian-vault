@@ -20,7 +20,7 @@ Die Kirchen sind in der Stadt mehr als Konfession: Advent, Weihnachten, Martinsf
 - Zwei Kitas tragen Gemeinden; die übrigen gehen zu den Festen des Kirchenjahrs, zum Martinsumzug, zum Krippenspiel und zur Burgkrippe (Themenband Kirchen und Glaube).
 
 ## Verbunden mit
-- [[Burg (Unterstadt)]] · [[Freiwillige Feuerwehr der Stadt]] · [[Orgelreihe]]
+- [[Burg (Unterstadt)]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Terminregister]]

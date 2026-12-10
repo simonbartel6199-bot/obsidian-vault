@@ -25,7 +25,7 @@ Kanal, 8 m, Seitenarm der Firwater · durch den inneren Teil der Stadt
 - Sie kreuzt alle Achsen und zweimal den Mühlkanal.
 
 ## Verbunden mit
-- [[Tal]] · [[Neustadt]] · [[Gartenfeld]] · [[Klosterbrunn]] · [[Fischerwiek]] · [[Firwater]] · [[Mönchsholz]] · [[Haselhag]] · [[Krähenholz]] · [[Birkenhag]] · [[Hofholz]] · [[Ellernbusch]] · [[Schäfersholz]] · [[Erlenau]] · [[Weidenau]] · [[Kranichsee]] · [[Hauptplatz]]
+- [[Tal]] · [[Neustadt]] · [[Gartenfeld]] · [[Klosterbrunn]] · [[Fischerwiek]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

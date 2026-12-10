@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spricht wenig; wenn er „Nein“ sagt, fragt keiner zweimal
 
 ## Verbunden mit
-- [[Glenhaven Ring GmbH]] · [[Vorland]]
+- [[Glenhaven Ring GmbH]]
 
 ## Fundstellen
 - [[Organisationsband_Rennstrecke#Aufstellung]]

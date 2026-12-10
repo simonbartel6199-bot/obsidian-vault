@@ -25,7 +25,7 @@ Im Frühjahr 1848 sitzt auf der Burg Fürst Dewi aus dem Haus des Eporedorix.
 - Im April lässt Fürst Dewi seine Burgwache schießen; sieben Menschen sterben vor dem Tor.
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Seren Ó Riain]] · [[Fürst Rhydian]] · [[Fürst Gethin]] · [[Eporedorix]] · [[Fürstin Elen]] · [[Gordon MacQuarrie]] · [[Unterstadt]] · [[Vorland]]
+- [[Polizeiinspektion]] · [[Seren Ó Riain]] · [[Fürst Rhydian]] · [[Fürst Gethin]] · [[Eporedorix]] · [[Fürstin Elen]] · [[Gordon MacQuarrie]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#Grundriss mit Koordinaten]]

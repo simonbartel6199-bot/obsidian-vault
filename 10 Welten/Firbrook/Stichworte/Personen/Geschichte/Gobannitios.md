@@ -27,7 +27,7 @@ Der Baumeister Gobannitios stammt aus einer Schmiedefamilie der Unterstadt.
 - Am ältesten verbunden (wie im Viertelband Neustadt): 1210 blieb die Unterstadt vor der Mauer, und nur das Untertor, das Gobannitios durchsetzte, führt zu ihr; 1274 hielt Cammia es offen, damit die Leute aus der brennenden Stadt in die Unterstadt fliehen konnten.
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Neustadt]]
+- 
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-10 · Stadtmauer mit vier Stadttoren · B]]

@@ -22,7 +22,7 @@ Singt im Advent mit seinen Kindern die Lieder des Luciafests mit, obwohl er den 
 - Dezember ziehen die Kinder der Grundschule Fischerwiek mit Lichterkronen durch die Bunte Reihe zur weißen Kirche, zum Luciafest; danach gibt es im Gasthaus Zum Netz Safranbrötchen.
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Bunte Reihe (Fischerwiek)]] · [[Nele Vasseur]] · [[Caitlin Hayes]] · [[Agatha-MacCorquodale-Schulen]] · [[Steinarplatz]] · [[Candlewick]] · [[Mettenschicht]] · [[Cordelia Johansson]]
+- [[Fischerwiek]] · [[Bunte Reihe (Fischerwiek)]] · [[Nele Vasseur]] · [[Caitlin Hayes]]
 
 ## Fundstellen
 - [[Terminregister]]

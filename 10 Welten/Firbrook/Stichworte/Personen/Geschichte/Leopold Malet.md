@@ -25,7 +25,7 @@ In den 1920er-Jahren baut der Baumeister Leopold Malet, Sohn einer alten normann
 - Leopold Malet, dem Baumeister des Hufeisens
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]] · [[Albert Peverel]]
+- [[Firbrook Athletic 1900]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-41 · Stadion · A]]

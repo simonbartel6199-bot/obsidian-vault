@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Gärtnerin, Kurpark
 
 ## Verbunden mit
-- [[Stadtwerke]] · [[Ornella Flanagan]] · [[Gary Langley]]
+- [[Stadtwerke]] · [[Ornella Flanagan]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bei den Stadtwerken]]

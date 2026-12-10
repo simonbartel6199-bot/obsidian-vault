@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hof Roche mit der Gletscheralm
 
 ## Verbunden mit
-- [[Neelville]] · [[Estelle Roche]] · [[Ivar Brun]]
+- [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

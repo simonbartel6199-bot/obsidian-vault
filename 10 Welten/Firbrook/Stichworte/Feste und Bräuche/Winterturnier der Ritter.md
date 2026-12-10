@@ -25,7 +25,7 @@ Zum Winterturnier stehen die Pferde der Ritter in den Boxen; auf dem Dachboden h
 - Schon in den ersten Wintertagen kommt die Stadt zum Winterturnier auf die Wiesen am Burghügel, gestiftet 1290 und seit 1925 wieder jedes Jahr.
 
 ## Verbunden mit
-- [[Der Landfrieden (1290)]] · [[Burg (Unterstadt)]] · [[Neelville]] · [[Unterstadt]] · [[Sonnenfeuer]]
+- [[Der Landfrieden (1290)]] · [[Burg (Unterstadt)]]
 
 ## Fundstellen
 - [[Terminregister]]

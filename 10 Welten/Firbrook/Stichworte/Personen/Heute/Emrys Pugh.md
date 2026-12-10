@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schnitzer; Grubenlampen, Bergleute und Sterne aus Zirbe, im Advent bis in die Stadt verkauft, Stand 9 auf dem Weihnachtsmarkt der Stadt
 
 ## Verbunden mit
-- [[Candlewick]] · [[Isla Penry]] · [[Nerys Bevan]] · [[Main Street]] · [[Weihnachtsmarkt der Stadt]] · [[Fenwick Square]]
+- [[Candlewick]] · [[Isla Penry]] · [[Nerys Bevan]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]

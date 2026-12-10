@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - zeichnet im Herbst die Bäume im Schutzwald über den Pässen selbst aus
 
 ## Verbunden mit
-- [[Hauptplatz]]
+- 
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Forsthaus]]

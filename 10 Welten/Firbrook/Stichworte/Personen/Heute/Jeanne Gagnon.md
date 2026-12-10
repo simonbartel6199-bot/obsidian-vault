@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Läuft im Sommer die Bergläufe und im Winter die Loipe am Ulfsring
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Ulfsring]]
+- [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Führungsgruppe]]

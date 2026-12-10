@@ -29,7 +29,7 @@ Er heißt Fionnán, ist der erste Christ im Tal, ein Mönch aus dem Westen, und 
 - … weitere 2 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Herluin]] · [[Senovira]] · [[Nuala]] · [[Gunnhild]] · [[Neelville]] · [[Esunertosplatz]] · [[Glenhaven]] · [[Candlewick]] · [[Säumerwiese]] · [[Salzpass]] · [[Sonnwendwiese]] · [[Sonnenfeuer]]
+- [[Herluin]] · [[Senovira]] · [[Nuala]] · [[Gunnhild]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Kloster#Steckbrief]]

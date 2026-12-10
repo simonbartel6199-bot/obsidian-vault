@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lader
 
 ## Verbunden mit
-- [[Stadtwerke]] · [[Ciara Ramos]] · [[Coilín Wheeler]] · [[Giles Nicholas]] · [[Tali McInnes]] · [[Neustadt]]
+- [[Stadtwerke]] · [[Ciara Ramos]] · [[Coilín Wheeler]] · [[Giles Nicholas]] · [[Tali McInnes]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bei den Stadtwerken]]

@@ -21,7 +21,7 @@ Um 1170 kommt Bruder Baudri über den Pilgrims Pass, ein Ritter des Ordens des h
 - Um 1170 bis 1261 · Die Ordensritter auf den Pässen. Bruder Baudri gründet am Salzpass das Hospiz des Ordens des heiligen Johannes, und seine Ritter schützen Reisende und Pilger. 1203–1205 stellen Burgmannen und Ordensritter gemeinsam Lucterios le Loup, den Raubritter vom Pilgrims Pass; er und vierzehn seiner Männer werden am Pass gehängt. 1261 stürmen die Ordensritter unter Komtur Herluin den Schwarzen Turm des Drogo le Noir am Salzpass und belagern ihn einen Winter lang, bis Drogos eigene Männer ihn ausliefern.
 
 ## Verbunden mit
-- [[Bergwacht]] · [[Polizeiinspektion]] · [[Herluin]] · [[Lucterios]] · [[Drogo]] · [[Pilgrims Pass]] · [[Salzpass]]
+- [[Bergwacht]] · [[Polizeiinspektion]] · [[Herluin]] · [[Lucterios]] · [[Drogo]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Das Hospiz und der Orden]]

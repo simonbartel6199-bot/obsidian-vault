@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - Raymond McQueen (1908–1979), Liftwart — Schmied aus der Unterstadt, der nach dem Krieg an der Seilbahn als Maschinist anfing.
 
 ## Verbunden mit
-- [[Firbrooker Verkehrsbetriebe]] · [[Unterstadt]]
+- [[Firbrooker Verkehrsbetriebe]]
 
 ## Fundstellen
 - [[Organisationsband_Bergbahnen#Die Lifte (1949–1983)]]

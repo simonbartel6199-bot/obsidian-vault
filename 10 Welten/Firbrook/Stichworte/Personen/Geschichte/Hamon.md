@@ -23,7 +23,7 @@ Hamon, der Sohn des Néel, besitzt den größten Stier im Tal, ein schwarzes Tie
 - Hamon vom Vorland reitet mit dreißig Männern darüber, und Geoffroi lässt die Brücke an beiden Enden sperren.
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Néel]] · [[Geoffroi]] · [[Vorland]]
+- [[Polizeiinspektion]] · [[Néel]] · [[Geoffroi]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Der Stier (1174)]]

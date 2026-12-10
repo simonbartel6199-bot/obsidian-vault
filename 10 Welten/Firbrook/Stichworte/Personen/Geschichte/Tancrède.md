@@ -29,7 +29,7 @@ Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten a
 - … weitere 22 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Fürstin Rhiannon]] · [[Mahaut]] · [[Eporedorix]] · [[Céleste]] · [[Fürst Onfroi]] · [[Vorland]]
+- [[Fürstin Rhiannon]] · [[Mahaut]] · [[Eporedorix]] · [[Céleste]] · [[Fürst Onfroi]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#Die Wappen der Burgherren]]

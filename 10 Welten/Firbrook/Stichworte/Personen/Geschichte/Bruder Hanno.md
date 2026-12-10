@@ -22,7 +22,7 @@ Die Mühle, 14 × 9 m, zwei Geschosse, baut Bruder Hanno um 1560 mit dem Kanal; 
 - Bruder Hanno, dem Müller des Klosters
 
 ## Verbunden mit
-- [[Mühlkanal]] · [[Unterstadt]]
+- 
 
 ## Fundstellen
 - [[Bauwerksbuch_Kloster#10 · Gärten und Kanaltor]]

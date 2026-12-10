@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - Gärtnermeister Struan Kincaid, der den Kurpark gestaltete
 
 ## Verbunden mit
-- [[Edmond Aubry]] · [[Fernand Delattre]] · [[Ategnatastraße]]
+- [[Edmond Aubry]] · [[Fernand Delattre]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-58 · Kurpark · B]]

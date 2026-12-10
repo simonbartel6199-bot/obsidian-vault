@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, schutzgebiet, entwurf]
 - Das Vogelschutzgebiet umfasst den Nationalpark, die Weiher, das Seeufer und das ganze Vorland, ca. 470 km² — wegen Steinadler, Bartgeier, Wanderfalke, Auerhuhn, Birkhuhn und Schneehühnern im Gebirge und wegen der Greifvögel und der rastenden Kraniche auf den Weiden des Vorlands.
 
 ## Verbunden mit
-- [[Tal]] · [[Vorland]] · [[Gebirge]] · [[Nationalpark]] · [[Naturschutzgebiete]]
+- [[Tal]] · [[Vorland]] · [[Gebirge]]
 
 ## Fundstellen
 - [[Natur-und-Klimaband]]

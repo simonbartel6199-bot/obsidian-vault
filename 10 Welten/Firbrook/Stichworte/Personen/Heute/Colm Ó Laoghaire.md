@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Rinder auf die Ostalmen; Colm treibt beim Abtrieb als Erster durchs Dorf
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Almabtrieb]] · [[Sommerweiden]] · [[Angus]]
+- [[Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

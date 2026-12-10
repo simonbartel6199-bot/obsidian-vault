@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kommt aus der Jugendfeuerwehr und betreut sie jetzt selbst mit
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Bjarnasonweg]]
+- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

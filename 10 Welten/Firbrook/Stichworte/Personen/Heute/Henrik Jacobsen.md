@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Pfeift bei der Arbeit, auch unter Atemschutz, wo es nur er selbst hört
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Kirchacker]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

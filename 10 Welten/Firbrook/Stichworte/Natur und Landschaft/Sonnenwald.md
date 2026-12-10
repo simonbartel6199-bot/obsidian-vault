@@ -21,7 +21,7 @@ Bergwald am Nordhang des Kessels, nach Süden offen · Gebirge, Nordhang
 - Nach den Hängen heißt er Sonnenwald, Schattenwald, Lärchenwald, Rabenwald, Sturmwald, Ulfsholz und Mönchswald am Pilgrims Pass (Ortsnamenregister, Abschnitt 8).
 
 ## Verbunden mit
-- [[Gebirge]] · [[Schattenwald]] · [[Lärchenwald]] · [[Rabenwald]] · [[Sturmwald]] · [[Ulfsholz]] · [[Mönchswald am Pilgrims Pass]]
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

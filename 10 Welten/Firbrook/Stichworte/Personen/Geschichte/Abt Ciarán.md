@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - das Kloster (Abt Ciarán)
 
 ## Verbunden mit
-- [[Bruder Jonte]] · [[Bruder Lionel]] · [[Ida Carstens]]
+- 
 
 ## Fundstellen
 - [[Bauwerksbuch_Kloster#8 · Abtshaus]]

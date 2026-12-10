@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - liest jedes Jahr bei der Mettenschicht im Stollen die elf Namen, langsam, und lässt nach jedem Namen eine Lampe anzünden. *(Ortsband Candlewick)*
 
 ## Verbunden mit
-- [[Candlewick]] · [[Mettenschicht]]
+- [[Candlewick]]
 
 ## Fundstellen
 - [[Oeffentliches_Netz#3.3 · Candlewick]]

@@ -21,7 +21,7 @@ Erster Schultheiß wird Diviciacos, ein Tuchhändler aus der Unterstadt, der mit
 - Diviciacos, dem ersten Schultheißen von 1203
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook]] · [[Unterstadt]]
+- [[Stadtverwaltung Firbrook]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Das Stadtrecht]]

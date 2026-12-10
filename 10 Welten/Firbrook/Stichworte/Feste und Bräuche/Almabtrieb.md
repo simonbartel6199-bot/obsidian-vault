@@ -25,7 +25,7 @@ Woran sie hängt: am Almauftrieb und am Almabtrieb am zweiten Samstag im Septemb
 - Samstag im September — Almabtrieb der Ostalmen; das Vieh kommt direkt von den Ostalmen herunter und wird am Esunertosplatz geschieden · Hauptstraße, Esunertosplatz · Almgenossenschaft Sommerweiden · *formelbasiert* · für alle am Weg
 
 ## Verbunden mit
-- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Glenhaven]] · [[Sorcha Dawe]] · [[Colm Ó Laoghaire]] · [[Mylène Paradis]] · [[Rowan Paradis]] · [[Almauftrieb]] · [[Esunertosplatz]] · [[Sommerweiden]] · [[Warmes Land]] · [[Matugenaplatz]] · [[Aubry-Ring]] · [[Neelville]] · [[Ategnatastraße]] · [[Herluinstraße]]
+- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Glenhaven]] · [[Sorcha Dawe]] · [[Colm Ó Laoghaire]] · [[Mylène Paradis]] · [[Rowan Paradis]]
 
 ## Fundstellen
 - [[Terminregister]]

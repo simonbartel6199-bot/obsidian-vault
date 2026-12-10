@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lässt bei Kalle Weir ihr Rad reparieren und bezahlt in Zimtschnecken
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Bunte Reihe (Fischerwiek)]] · [[Kalle Weir]]
+- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

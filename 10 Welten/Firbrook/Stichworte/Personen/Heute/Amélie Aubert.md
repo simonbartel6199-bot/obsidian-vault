@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent stehen Kinder an ihren Wachsbädern; jedes zieht seine erste Kerze selbst, und keine ist gerade
 
 ## Verbunden mit
-- [[Neustadt]] · [[Zunftgasse]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]

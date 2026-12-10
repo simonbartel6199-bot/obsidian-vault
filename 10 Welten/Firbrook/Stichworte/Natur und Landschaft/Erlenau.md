@@ -21,7 +21,7 @@ Auwald an der Firwater · Außengebiete West und Süd, an der Firwater
 - Benannt sind der Stadtwald Mönchsholz, die Wäldchen Haselhag, Krähenholz, Birkenhag, Hofholz, Ellernbusch und Schäfersholz sowie die Erlenau an der Firwater und die Weidenau am Mühlkanal (Ortsnamenregister, Abschnitt 8).
 
 ## Verbunden mit
-- [[Tal]] · [[Vorland]] · [[Firwater]] · [[Mönchsholz]] · [[Haselhag]] · [[Krähenholz]] · [[Birkenhag]] · [[Hofholz]] · [[Ellernbusch]] · [[Schäfersholz]] · [[Weidenau]] · [[Mühlkanal]]
+- [[Tal]] · [[Vorland]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

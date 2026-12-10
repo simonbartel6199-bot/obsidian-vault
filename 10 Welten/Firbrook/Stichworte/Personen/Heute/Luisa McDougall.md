@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - kennt jede Ladeninhaberin am Platz; im Advent hängen die Kinder ihre Sterne in die Schaufenster ringsum
 
 ## Verbunden mit
-- [[Siana Borell]]
+- 
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - leitet den Bezirksdienst (Buch der Menschen Firbrook)
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Polizeiinspektion]] · [[Ailsa Kowalczyk]] · [[Stéphane Morel]] · [[Uta Brandt]] · [[MacIlwraithstraße]]
+- [[Unterstadt]] · [[Polizeiinspektion]] · [[Ailsa Kowalczyk]] · [[Stéphane Morel]] · [[Uta Brandt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

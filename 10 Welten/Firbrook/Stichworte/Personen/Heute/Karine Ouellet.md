@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schafalm; die Hunde von Iolo Asselin helfen beim Auf- und Abtrieb
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Delyth Robertson]] · [[Gaël Dumont]] · [[Lärchengipfel]] · [[Iolo Asselin]]
+- [[Kirchacker]] · [[Delyth Robertson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

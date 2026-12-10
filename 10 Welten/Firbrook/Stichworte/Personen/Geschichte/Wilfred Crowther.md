@@ -21,7 +21,7 @@ Was das bedeutet: Der Steinmetz Wilfred Crowther, dessen Cottage am Uferweg bis 
 - An den Cottages am Kanal die eingehauenen Striche und Jahreszahlen von Wilfred Crowther, an jedem Haus einer; Kinder messen sich daran, ob sie schon „höher als das Wasser“ sind.
 
 ## Verbunden mit
-- [[Mönchsufer]] · [[Cottages am Kanal (Klosterbrunn)]]
+- 
 
 ## Fundstellen
 - [[Viertelband_Nordwest#1927 · Das Hochwasser]]

@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Vormittags riecht die ganze Gasse nach seinem Ofen, und wer dort wohnt, riecht es nicht mehr
 
 ## Verbunden mit
-- [[Neustadt]] · [[Ölsiedergasse]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]

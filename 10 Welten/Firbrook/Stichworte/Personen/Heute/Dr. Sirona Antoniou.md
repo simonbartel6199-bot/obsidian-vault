@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - kommt jedes Quartal unangemeldet ins Wasserlabor der Stadtwerke und lässt sich von Hana Tanaka die Proben zeigen
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook]] · [[Stadtwerke]] · [[Hana Tanaka]]
+- [[Stadtverwaltung Firbrook]]
 
 ## Fundstellen
 - [[Organisationsband_Stadtverwaltung#Führung]]

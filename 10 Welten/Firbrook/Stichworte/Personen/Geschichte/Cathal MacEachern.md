@@ -25,7 +25,7 @@ Cathal MacEachern, ein Enkel des Iestyn, bringt den Korb mit der Erde zurück, d
 - Cathal MacEachern, dem Gründer
 
 ## Verbunden mit
-- [[Miner's Lake]] · [[Candlewick]]
+- 
 
 ## Fundstellen
 - [[Gebaeudefuehrer#BS-01 · Candlewick am Miner's Lake · E]]

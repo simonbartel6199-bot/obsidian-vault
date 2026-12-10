@@ -23,7 +23,7 @@ Angeführt werden sie von Gautier, einem Kaufmann aus einer alten normannischen 
 - Als Gautier Pflegedirektorin wurde, übernahm sie deren Stelle.
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Isobel]] · [[Unterstadt]] · [[Sian Gautier]] · [[Kim Johnstone]]
+- [[Polizeiinspektion]] · [[Isobel]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Die Zünfte und der Aufstand (1458 und 1463)]]

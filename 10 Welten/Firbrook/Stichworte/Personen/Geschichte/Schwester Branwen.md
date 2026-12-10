@@ -21,7 +21,7 @@ Seine Schwester Branwen übernimmt die Führung, bis sein Sohn alt genug ist.
 - Branwen übergibt die Burg ihrem Neffen und geht ins Kloster der Ordensschwestern am Hospiz.
 
 ## Verbunden mit
-- [[Fürst Emrys]] · [[Pilgrims Pass]]
+- [[Fürst Emrys]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]

@@ -28,7 +28,7 @@ Fluss, *die* Firwater, 28 m; nach dem Tal benannt · aus dem Kranichsee durch di
 - Speisung: Blauer Karsee → Whiterush → Kranichsee → Firwater.
 
 ## Verbunden mit
-- [[Tal]] · [[Vorland]] · [[Kranichsee]] · [[Mönchsholz]] · [[Haselhag]] · [[Krähenholz]] · [[Birkenhag]] · [[Hofholz]] · [[Ellernbusch]] · [[Schäfersholz]] · [[Erlenau]] · [[Weidenau]] · [[Mühlkanal]] · [[Neelville]] · [[Blauer Karsee]] · [[Whiterush]]
+- [[Tal]] · [[Vorland]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

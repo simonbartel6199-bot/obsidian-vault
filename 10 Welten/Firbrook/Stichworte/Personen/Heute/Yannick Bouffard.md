@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Führt sonntags Gäste von der Eaglerock-Alm zum Gipfel
 
 ## Verbunden mit
-- [[Eaglerock]]
+- 
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Almen]]

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat 1969 mit Deirdre Ó Laoghaire auf der Zufahrt gestanden und erzählt es jedem, der fragt, und manchem, der nicht fragt
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Cillian Hiscock]] · [[Eileen Cloutier]] · [[Blandovikastraße]] · [[Deirdre Ó Laoghaire]]
+- [[Glenhaven]] · [[Cillian Hiscock]] · [[Eileen Cloutier]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]

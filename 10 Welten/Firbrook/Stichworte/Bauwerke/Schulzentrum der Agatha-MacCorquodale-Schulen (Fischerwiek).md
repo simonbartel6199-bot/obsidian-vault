@@ -46,6 +46,8 @@ Baujahre 1908–1912 (Gymnasium und Realschule), 1928 (Grundschule), 1974 (Dreif
   - [[Buch_der_kleinen_Vereine#Laufclub Wiek]]
 - [[Ligenband]]
   - [[Ligenband#B · Handball (NHL)]]
+- [[Spielplaene]]
+  - [[Spielplaene#2.1 · Rahmen]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Bildung und Kultur]]
 - [[Terminkalender]]

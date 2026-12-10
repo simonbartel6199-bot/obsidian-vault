@@ -29,7 +29,7 @@ Der Sohn der Fürstin Elen kehrt als Fürst zum alten Glauben zurück; die Gemei
 - … weitere 8 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Fürst Rhydian]] · [[Fürst Gethin]] · [[Fürst Dewi]] · [[Abt Ciarán]] · [[Tudwal]] · [[Elen von Eporedor]] · [[Bela Gerung]]
+- [[Polizeiinspektion]] · [[Fürst Rhydian]] · [[Fürst Gethin]] · [[Fürst Dewi]] · [[Abt Ciarán]] · [[Tudwal]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#Grundriss mit Koordinaten]]

@@ -21,7 +21,7 @@ Karsee, ca. 8,7 ha · Nordosten, unter dem Edelweißkopf
 - Fünf Bäche, ca. 4 m breit, mit Wasserfällen: Fallbrook vom Edelweißsee in den Seerosenweiher, Steinbach vom Nordosthang in den Seerosenweiher, Teapot Brook vom Miner's Lake in den Biberweiher (bei Glenhaven), Fir Brook vom Nordhang in den Froschweiher, Glacierbrook vom Glaciertarn in die Firwater.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Edelweißkopf]] · [[Miner's Lake]] · [[Glaciertarn]] · [[Seerosenweiher]] · [[Biberweiher]] · [[Froschweiher]] · [[Fallbrook]] · [[Steinbach]] · [[Teapot Brook]] · [[Glenhaven]] · [[Fir Brook]] · [[Glacierbrook]] · [[Firwater]]
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

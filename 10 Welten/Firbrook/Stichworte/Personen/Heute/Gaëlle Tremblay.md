@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Notfallsanitäterin, die nach zehn Jahren auf dem RTW in die Pflege wechselte; hat den Hausnotruf so eingerichtet, dass nachts dieselbe Leitstelle abnimmt wie für den Rettungsdienst
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Isabeaustraße]]
+- [[Fischerwiek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Ambulante Pflege]]

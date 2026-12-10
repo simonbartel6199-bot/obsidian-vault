@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lässt die Zugbrücke jeden Morgen einmal hoch und wieder herunter, „damit sie nicht vergisst, wie es geht“
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Bela Gerung]] · [[Freya Sinclair]] · [[Iona Palmer]] · [[Torin Ashby]] · [[Burgweg]] · [[Gordon MacQuarrie]]
+- [[Unterstadt]] · [[Bela Gerung]] · [[Freya Sinclair]] · [[Iona Palmer]] · [[Torin Ashby]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

@@ -43,6 +43,8 @@ Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus Metallpaneelen in 
   - [[Buch_der_kleinen_Vereine#Firbrook Curling Club]]
 - [[Organisationsband_Stadtverwaltung]]
   - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
+- [[Spielplaene]]
+  - [[Spielplaene#2.1 · Rahmen]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Sport und Freizeit]]
 - [[Terminkalender]]

@@ -22,7 +22,7 @@ Talenge der Firwater · Süden, ca. 923 m, tiefster Punkt des Tals
 - Gebiet: das ganze Kartenblatt des Stadtplans, 24 × 24 km, mit Firglen (*Gleann a' Ghiuthais*): Sommerweiden, Stadt, Graten, Nationalpark, Sonnenfenster und Warmem Land.
 
 ## Verbunden mit
-- [[Firglen]] · [[Firwater]] · [[Sommerweiden]] · [[Nationalpark]]
+- [[Firglen]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

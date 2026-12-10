@@ -1,0 +1,7706 @@
+{
+ "2026/27": {
+  "frauen": [
+   {
+    "spieltag": 1,
+    "datum": "2026-09-06",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Firbrook HK",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-09-05",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HSG Hohenstein",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-09-06",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "US Saint-Aldric",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-09-07",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-09-04",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-09-06",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Ravnsholm HK",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-09-05",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-09-05",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-09-13",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HSG Hohenstein",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-09-13",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-09-11",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-09-11",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-09-11",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-09-13",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Halbrook Harriers",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-09-12",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-09-12",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-09-19",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Firbrook HK",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-09-18",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-09-19",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-09-20",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Ravnsholm HK",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-09-18",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-09-20",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "IK Skarvik",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-09-21",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-09-18",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-26",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-26",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-27",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Ravnsholm HK",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-26",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-27",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "IK Skarvik",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-25",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-25",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-27",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Halbrook Harriers",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-10-04",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Firbrook HK",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-10-02",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-10-05",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-10-05",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-10-03",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-10-03",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-10-04",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "US Saint-Aldric",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-10-03",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-10-16",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-10-17",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "SG Altenhafen",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-10-17",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "IK Skarvik",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-10-18",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-10-18",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-10-19",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-10-16",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-10-19",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-10-24",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-10-25",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "IK Skarvik",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-10-23",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-10-24",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-10-25",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-10-25",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Halbrook Harriers",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-10-24",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-10-25",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "US Saint-Aldric",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-11-01",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "IK Skarvik",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-11-01",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-31",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-11-02",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-30",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-31",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-11-02",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-31",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-11-06",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-11-09",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-11-07",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-11-08",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Halbrook Harriers",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-11-06",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-11-06",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-11-08",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-11-06",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-11-13",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-11-16",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-11-14",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Halbrook Harriers",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-11-14",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "TV Bergfeld 1885",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-11-13",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-11-14",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-11-16",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-11-16",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-20",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-22",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Halbrook Harriers",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-22",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HV Lindwijk",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-23",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-21",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-20",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-22",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "SG Altenhafen",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-21",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-30",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-27",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-28",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "US Saint-Aldric",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-29",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HV Lindwijk",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-28",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-29",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-28",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-29",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "SG Altenhafen",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-12-07",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-12-05",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-12-07",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-12-07",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-12-05",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-12-04",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-12-06",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-12-05",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-12-13",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "US Saint-Aldric",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-12-11",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-12-11",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-12-13",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-12-11",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-12-11",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-12-13",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "SG Altenhafen",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-12-12",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-12-19",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-12-20",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-12-19",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HC Westerdiek",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-12-20",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-12-18",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-12-18",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-12-21",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-12-20",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-02-15",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-02-14",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Stonehaven HC",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-02-14",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-02-13",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-02-13",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-02-15",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-02-14",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-02-12",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-02-21",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Firbrook HK",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-02-21",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-02-20",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Stonehaven HC",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-02-21",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "SG Altenhafen",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-02-20",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HC Westerdiek",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-02-20",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-02-19",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-02-21",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HV Lindwijk",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-02-28",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-03-01",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-02-28",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "SG Altenhafen",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-02-26",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-02-28",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-02-27",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HC Westerdiek",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-02-28",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HV Lindwijk",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-02-28",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-03-07",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Firbrook HK",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-03-07",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "SG Altenhafen",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-03-06",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-03-06",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-03-06",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-03-06",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-03-06",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HC Westerdiek",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-03-07",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-03-14",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "SG Altenhafen",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-03-14",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-03-13",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-03-14",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HSG Hohenstein",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-03-15",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-03-15",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-03-13",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-03-14",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HC Westerdiek",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-03-20",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-03-22",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "TV Bergfeld 1885",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-03-20",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-03-20",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-03-21",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HSG Hohenstein",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-03-21",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-03-21",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Stonehaven HC",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-03-21",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "HC Westerdiek",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-04-04",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-04-02",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-04-03",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-04-03",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-04-04",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-04-05",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-04-05",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-04-03",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Stonehaven HC",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-04-12",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-04-10",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-04-10",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Ravnsholm HK",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-04-12",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-04-12",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-04-10",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-04-11",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HSG Hohenstein",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-04-09",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-04-16",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-04-17",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-04-18",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-04-17",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Ravnsholm HK",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-04-19",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-04-18",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-04-19",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-04-16",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-04-26",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-04-24",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-04-23",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-04-25",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "HC Westerdiek",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-04-23",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-04-23",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-04-24",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-04-23",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-04-30",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-05-03",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-04-30",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-05-02",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "IK Skarvik",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-05-02",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Stonehaven HC",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-05-02",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Ravnsholm HK",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-05-03",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-05-02",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-05-09",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Firbrook HK",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-05-08",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-05-08",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-05-07",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-05-10",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-05-09",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HSG Hohenstein",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-05-09",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Ravnsholm HK",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-05-08",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-05-22",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-05-21",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-05-22",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-05-21",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-05-24",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-05-22",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-05-21",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-05-23",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Ravnsholm HK",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-05-30",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Firbrook HK",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-05-30",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Stonehaven HC",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-05-30",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Halbrook Harriers",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-05-29",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HSG Hohenstein",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-05-29",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-05-29",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-05-28",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-05-29",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Ravnsholm HK",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-06-05",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-06-06",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "US Saint-Aldric",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-06-05",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HSG Hohenstein",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-06-06",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Halbrook Harriers",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-06-05",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-06-06",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-06-05",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Ravnsholm HK",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-06-06",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "IK Skarvik",
+    "gast": "TV Bergfeld 1885"
+   }
+  ],
+  "maenner": [
+   {
+    "spieltag": 1,
+    "datum": "2026-09-05",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-09-07",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-09-06",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Stonehaven HC",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-09-06",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "HC Westerdiek",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-09-07",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-09-04",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "TV Bergfeld 1885",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-09-07",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-09-05",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-09-11",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-09-12",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Stonehaven HC",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-09-13",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-09-14",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-09-11",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-09-13",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "US Saint-Aldric",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-09-13",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-09-12",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HV Lindwijk",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-09-18",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-09-20",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-09-19",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HSG Hohenstein",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-09-18",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-09-20",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "US Saint-Aldric",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-09-21",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-09-21",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-09-20",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-26",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Firbrook HK",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-26",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HSG Hohenstein",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-26",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-27",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "US Saint-Aldric",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-26",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-26",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-26",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-25",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-10-02",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-10-04",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-10-03",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-10-03",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-10-03",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-10-04",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-10-03",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-10-03",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HC Westerdiek",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-10-18",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Firbrook HK",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-10-17",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "US Saint-Aldric",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-10-17",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-10-17",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HV Lindwijk",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-10-17",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-10-18",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-10-17",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-10-18",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HC Westerdiek",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-10-24",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "US Saint-Aldric",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-10-24",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-10-26",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-10-24",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-10-26",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-10-26",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-10-25",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HC Westerdiek",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-10-25",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-11-01",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Firbrook HK",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-11-01",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "HV Lindwijk",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-11-02",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-30",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "TV Bergfeld 1885",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-11-01",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-11-02",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-30",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-31",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-11-06",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-11-09",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-11-09",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "TV Bergfeld 1885",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-11-07",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-11-07",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-11-07",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-11-07",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-11-07",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-11-13",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-11-15",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-11-15",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "SG Altenhafen",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-11-15",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HC Westerdiek",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-11-15",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "IK Skarvik",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-11-15",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-11-13",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-11-15",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-21",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-22",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-21",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-20",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-21",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-21",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "IK Skarvik",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-22",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-22",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-29",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Firbrook HK",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-29",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HC Westerdiek",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-29",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-28",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-30",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-28",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-27",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-28",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-12-07",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-12-07",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-12-05",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-12-06",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-12-05",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-12-07",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-12-05",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-12-06",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "IK Skarvik",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-12-14",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-12-11",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-12-11",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-12-12",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-12-14",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-12-14",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-12-12",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "SG Altenhafen",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-12-13",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "IK Skarvik",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-12-19",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-12-20",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-12-20",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-12-19",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-12-20",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-12-20",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-12-19",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-12-21",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-02-14",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Firbrook HK",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-02-13",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-02-15",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-02-13",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-02-13",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Halbrook Harriers",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-02-14",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "IK Skarvik",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-02-13",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-02-15",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-02-22",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-02-20",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-02-21",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-02-21",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-02-22",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-02-21",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Halbrook Harriers",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-02-19",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-02-22",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-02-26",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-02-28",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-02-26",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-02-28",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "IK Skarvik",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-02-28",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-02-27",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-02-27",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Halbrook Harriers",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-02-28",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-03-06",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-03-08",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-03-08",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-03-07",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Ravnsholm HK",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-03-05",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-03-07",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-03-06",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-03-06",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-03-13",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Firbrook HK",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-03-14",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "IK Skarvik",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-03-12",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-03-15",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-03-15",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-03-13",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-03-14",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-03-14",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Halbrook Harriers",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-03-21",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "IK Skarvik",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-03-21",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "HSG Hohenstein",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-03-20",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "SG Altenhafen",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-03-21",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Stonehaven HC",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-03-19",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-03-20",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-03-21",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Halbrook Harriers",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-03-20",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-04-02",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-04-04",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "SG Altenhafen",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-04-03",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-04-04",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-04-04",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Stonehaven HC",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-04-04",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Halbrook Harriers",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-04-03",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-04-02",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-04-09",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-04-10",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "US Saint-Aldric",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-04-11",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-04-10",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HSG Hohenstein",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-04-09",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-04-09",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-04-11",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-04-12",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-04-16",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-04-19",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-04-19",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-04-17",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-04-19",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-04-19",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-04-17",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-04-16",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-04-26",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-04-26",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-04-25",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Halbrook Harriers",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-04-23",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-04-25",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-04-25",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "HSG Hohenstein",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-04-26",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-04-24",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Stonehaven HC",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-05-03",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-04-30",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-05-02",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "HV Lindwijk",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-05-02",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-04-30",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-04-30",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-05-01",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-05-02",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Stonehaven HC",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-05-10",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-05-07",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "TV Bergfeld 1885",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-05-09",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-05-09",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "HV Lindwijk",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-05-10",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-05-08",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "US Saint-Aldric",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-05-08",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-05-08",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HSG Hohenstein",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-05-22",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Firbrook HK",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-05-23",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-05-23",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-05-24",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-05-22",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-05-23",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Stonehaven HC",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-05-23",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "US Saint-Aldric",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-05-24",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-05-30",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-05-31",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-05-29",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-05-30",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-05-31",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-05-28",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-05-30",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HSG Hohenstein",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-05-30",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "US Saint-Aldric",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-06-06",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Firbrook HK",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-06-04",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-06-05",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-06-04",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-06-06",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-06-06",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "HSG Hohenstein",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-06-04",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-06-07",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "SG Altenhafen"
+   }
+  ],
+  "fenster": {
+   "herbst": "2026-10-09",
+   "fruehjahr": "2027-03-26",
+   "ostern": "2027-03-26",
+   "pfingsten": "2027-05-14"
+  }
+ },
+ "2027/28": {
+  "frauen": [
+   {
+    "spieltag": 1,
+    "datum": "2027-09-04",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Firbrook HK",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-09-05",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-09-06",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-09-03",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-09-03",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "TV Bergfeld 1885",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-09-05",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-09-06",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-09-05",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-09-10",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-09-11",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-09-10",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-09-10",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-09-12",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-09-11",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-09-11",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-09-11",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "SG Altenhafen",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-09-17",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-09-19",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "HC Westerdiek",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-09-19",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Halbrook Harriers",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-09-19",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-09-19",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "HSG Hohenstein",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-09-19",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-09-19",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-09-18",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "SG Altenhafen",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-27",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-27",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-26",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-24",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-26",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-27",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-25",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "SG Altenhafen",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-26",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-10-03",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Firbrook HK",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-10-02",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-10-02",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Stonehaven HC",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-10-01",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-10-01",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-10-03",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "SG Altenhafen",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-10-03",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HSG Hohenstein",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-10-03",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-10-18",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-10-16",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-10-15",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-10-16",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Stonehaven HC",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-10-17",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "SG Altenhafen",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-10-17",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Halbrook Harriers",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-10-17",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-10-17",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HSG Hohenstein",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-10-22",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-10-25",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-10-23",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-10-24",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "SG Altenhafen",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-10-23",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Stonehaven HC",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-10-25",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-10-22",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-10-22",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-31",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-31",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HV Lindwijk",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-30",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "SG Altenhafen",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-30",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "IK Skarvik",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-29",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "TV Bergfeld 1885",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-11-01",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-30",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-11-01",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-11-06",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-11-06",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-11-07",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "HV Lindwijk",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-11-07",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-11-06",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "IK Skarvik",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-11-07",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HSG Hohenstein",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-11-07",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Stonehaven HC",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-11-07",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Halbrook Harriers",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-11-14",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "SG Altenhafen",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-11-14",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-11-14",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-11-14",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HV Lindwijk",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-11-14",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HSG Hohenstein",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-11-15",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-11-13",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-11-12",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-11-19",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-11-22",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "TV Bergfeld 1885",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-11-21",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-11-19",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-11-21",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HV Lindwijk",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-11-20",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Halbrook Harriers",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-11-21",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "IK Skarvik",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-11-20",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-28",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-27",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Ravnsholm HK",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-27",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-28",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-27",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-29",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-26",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-26",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-12-03",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-12-05",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "HSG Hohenstein",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-12-04",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-12-05",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Halbrook Harriers",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-12-04",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-12-04",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-12-03",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-12-04",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-12-11",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HSG Hohenstein",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-12-12",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-12-12",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Halbrook Harriers",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-12-12",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Ravnsholm HK",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-12-12",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Stonehaven HC",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-12-11",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-12-11",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-12-10",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-12-20",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-12-18",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-12-20",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-12-19",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Stonehaven HC",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-12-18",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-12-17",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-12-20",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-12-18",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HV Lindwijk",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2028-02-12",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Halbrook Harriers",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2028-02-14",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2028-02-13",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Stonehaven HC",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2028-02-12",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2028-02-14",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2028-02-12",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Ravnsholm HK",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2028-02-13",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "HV Lindwijk",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2028-02-13",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2028-02-20",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Firbrook HK",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2028-02-21",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2028-02-20",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "US Saint-Aldric",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2028-02-19",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2028-02-20",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2028-02-21",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2028-02-18",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2028-02-20",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2028-02-26",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2028-02-27",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2028-02-25",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2028-02-26",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "US Saint-Aldric",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2028-02-25",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2028-02-26",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2028-02-27",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2028-02-26",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-03-04",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-03-06",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-03-03",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-03-04",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HV Lindwijk",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-03-03",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-03-05",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-03-06",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-03-05",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Ravnsholm HK",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-03-12",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "IK Skarvik",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-03-13",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-03-12",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "HV Lindwijk",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-03-11",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-03-11",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-03-11",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-03-13",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-03-11",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-03-19",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Firbrook HK",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-03-19",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HV Lindwijk",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-03-17",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-03-17",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-03-17",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-03-19",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Ravnsholm HK",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-03-18",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-03-19",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-03-24",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-03-25",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-03-25",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-03-27",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-03-24",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-03-25",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-03-26",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-03-25",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "US Saint-Aldric",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-04-08",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-04-09",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-04-07",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-04-07",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-04-08",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-04-09",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-04-07",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-04-08",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-04-23",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-04-22",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-04-23",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Ravnsholm HK",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-04-22",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-04-21",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-04-22",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HC Westerdiek",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-04-23",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "US Saint-Aldric",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-04-22",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-05-01",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-05-01",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-04-30",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-04-29",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-04-30",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-04-29",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-04-29",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HC Westerdiek",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-04-30",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-05-08",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-05-06",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-05-06",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-05-05",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-05-05",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-05-06",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-05-06",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-05-05",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-05-14",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Firbrook HK",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-05-15",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-05-13",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "SG Altenhafen",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-05-13",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-05-13",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-05-14",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-05-13",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-05-14",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "HC Westerdiek",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-05-19",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-05-20",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-05-22",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-05-19",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-05-20",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-05-20",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-05-19",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-05-22",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-05-27",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Firbrook HK",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-05-28",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "US Saint-Aldric",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-05-26",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-05-28",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-05-29",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-05-27",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-05-26",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-05-27",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-06-12",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-06-09",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-06-11",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-06-09",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-06-11",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "HC Westerdiek",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-06-10",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-06-11",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-06-11",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "HV Lindwijk"
+   }
+  ],
+  "maenner": [
+   {
+    "spieltag": 1,
+    "datum": "2027-09-05",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-09-04",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-09-06",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-09-06",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-09-03",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-09-04",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-09-05",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HC Westerdiek",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-09-04",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-09-12",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Firbrook HK",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-09-12",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-09-10",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-09-13",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-09-12",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-09-13",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-09-13",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-09-12",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Ravnsholm HK",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-09-18",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-09-18",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-09-19",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-09-20",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-09-18",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HC Westerdiek",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-09-17",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-09-17",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-09-18",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-25",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-25",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-24",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-27",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-25",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-24",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-27",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-25",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-10-02",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-10-03",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "HSG Hohenstein",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-10-02",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-10-02",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-10-01",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-10-02",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-10-03",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "SG Altenhafen",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-10-04",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-10-16",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-10-17",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "HC Westerdiek",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-10-17",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HSG Hohenstein",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-10-17",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Ravnsholm HK",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-10-16",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HV Lindwijk",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-10-18",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-10-15",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-10-15",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-10-23",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-10-25",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-10-25",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-10-25",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-10-24",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "SG Altenhafen",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-10-22",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-10-22",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-10-23",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "IK Skarvik",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-29",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-29",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-30",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-29",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-29",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-31",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-30",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-30",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-11-06",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Ravnsholm HK",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-11-06",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-11-08",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-11-08",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-11-07",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-11-07",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HSG Hohenstein",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-11-07",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "IK Skarvik",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-11-07",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HV Lindwijk",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-11-13",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-11-14",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "SG Altenhafen",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-11-14",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-11-14",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-11-13",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-11-14",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "IK Skarvik",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-11-12",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-11-12",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-11-21",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "SG Altenhafen",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-11-21",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Stonehaven HC",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-11-21",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-11-20",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-11-19",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-11-22",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-11-20",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HV Lindwijk",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-11-19",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-28",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Firbrook HK",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-29",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-28",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Stonehaven HC",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-29",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "IK Skarvik",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-27",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-29",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-27",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Halbrook Harriers",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-28",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HSG Hohenstein",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-12-06",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-12-05",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-12-05",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "IK Skarvik",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-12-03",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-12-06",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-12-03",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-12-05",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "HSG Hohenstein",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-12-06",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-12-11",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-12-12",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "IK Skarvik",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-12-11",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-12-12",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HV Lindwijk",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-12-12",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Stonehaven HC",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-12-12",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HSG Hohenstein",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-12-11",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-12-12",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Halbrook Harriers",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-12-19",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "IK Skarvik",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-12-19",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "US Saint-Aldric",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-12-19",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HV Lindwijk",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-12-17",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-12-19",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HSG Hohenstein",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-12-18",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-12-18",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-12-18",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2028-02-11",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "TV Bergfeld 1885"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2028-02-12",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HV Lindwijk",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2028-02-14",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2028-02-12",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HSG Hohenstein",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2028-02-13",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2028-02-12",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2028-02-13",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Stonehaven HC",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2028-02-12",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2028-02-21",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HV Lindwijk",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2028-02-19",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2028-02-20",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HSG Hohenstein",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2028-02-20",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "US Saint-Aldric",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2028-02-19",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2028-02-21",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2028-02-19",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2028-02-20",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Stonehaven HC",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2028-02-28",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "Kilbrannan Handball Club"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2028-02-27",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "HSG Hohenstein",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2028-02-25",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2028-02-28",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2028-02-28",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2028-02-28",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2028-02-25",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2028-02-26",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Stonehaven HC",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-03-05",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HSG Hohenstein",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-03-03",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-03-04",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Halbrook Harriers",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-03-05",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-03-03",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-03-05",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "US Saint-Aldric",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-03-03",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-03-04",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-03-11",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Firbrook HK",
+    "gast": "Val d'Orsenne Handball"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-03-11",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Halbrook Harriers",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-03-12",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-03-10",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-03-10",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-03-13",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-03-10",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-03-12",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-03-19",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Halbrook Harriers",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-03-19",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-03-20",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Port Lismore Mariners",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-03-18",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-03-17",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-03-18",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-03-19",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-03-17",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-03-24",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "HC Westerdiek"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-03-25",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-03-26",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-03-24",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-03-24",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-03-26",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-03-25",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-03-26",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "US Saint-Aldric",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-04-08",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Port Lismore Mariners",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-04-10",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-04-07",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-04-08",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-04-08",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-04-07",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-04-10",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-04-09",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-04-22",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "Ravnsholm HK"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-04-21",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-04-24",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-04-21",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Glenrowan Wolves",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-04-21",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-04-23",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "US Saint-Aldric",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-04-22",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-04-23",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-04-29",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Stonehaven HC",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-04-29",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-04-30",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-04-29",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HC Westerdiek",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-05-01",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-04-29",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-04-28",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "TV Bergfeld 1885",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-04-29",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-05-07",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Firbrook HK",
+    "gast": "SG Altenhafen"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-05-07",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-05-07",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Ravnsholm HK",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-05-06",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-05-06",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "HC Westerdiek",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-05-05",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-05-07",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-05-06",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-05-13",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Glenrowan Wolves",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-05-13",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-05-12",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-05-13",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Ravnsholm HK",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-05-14",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-05-14",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "HC Westerdiek",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-05-13",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-05-13",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-05-21",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Firbrook HK",
+    "gast": "Tarnmouth Handball"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-05-21",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "US Saint-Aldric",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-05-21",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "SG Altenhafen",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-05-21",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-05-20",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-05-22",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-05-22",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-05-20",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-05-26",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "US Saint-Aldric",
+    "gast": "Firbrook HK"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-05-26",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Tarnmouth Handball",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-05-26",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "TV Bergfeld 1885",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-05-26",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "SG Altenhafen",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-05-27",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-05-27",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Ravnsholm HK",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-05-27",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Port Lismore Mariners"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-05-27",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "HC Westerdiek",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-06-12",
+    "tag": "Mo",
+    "zeit": "19:30",
+    "heim": "Firbrook HK",
+    "gast": "IK Skarvik"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-06-10",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "TV Bergfeld 1885",
+    "gast": "US Saint-Aldric"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-06-10",
+    "tag": "Sa",
+    "zeit": "17:00",
+    "heim": "Tarnmouth Handball",
+    "gast": "HV Lindwijk"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-06-10",
+    "tag": "Sa",
+    "zeit": "19:30",
+    "heim": "Kilbrannan Handball Club",
+    "gast": "Glenrowan Wolves"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-06-11",
+    "tag": "So",
+    "zeit": "17:00",
+    "heim": "SG Altenhafen",
+    "gast": "HSG Hohenstein"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-06-09",
+    "tag": "Fr",
+    "zeit": "19:30",
+    "heim": "Val d'Orsenne Handball",
+    "gast": "Stonehaven HC"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-06-11",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "Ravnsholm HK",
+    "gast": "Halbrook Harriers"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-06-11",
+    "tag": "So",
+    "zeit": "15:00",
+    "heim": "HC Westerdiek",
+    "gast": "Port Lismore Mariners"
+   }
+  ],
+  "fenster": {
+   "herbst": "2027-10-08",
+   "fruehjahr": "2028-03-31",
+   "ostern": "2028-04-14",
+   "pfingsten": "2028-06-02"
+  }
+ }
+}

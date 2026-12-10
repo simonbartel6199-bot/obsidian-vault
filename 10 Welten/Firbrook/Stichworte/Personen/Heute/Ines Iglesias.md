@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat auf dem Schulhof Hochbeete anlegen lassen, und jede Klasse zieht dort ihr eigenes Gemüse wie die Gärtner im Viertel
 
 ## Verbunden mit
-- [[Gartenfeld]]
+- 
 
 ## Fundstellen
 - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]

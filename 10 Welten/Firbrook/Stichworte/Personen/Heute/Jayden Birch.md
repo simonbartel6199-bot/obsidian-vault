@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lässt am Kurpark-Lauf dessen alte Startpistole knallen
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Robyn Dawes]] · [[Ategnatastraße]] · [[Kurpark-Lauf]]
+- [[Klosterbrunn]] · [[Robyn Dawes]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

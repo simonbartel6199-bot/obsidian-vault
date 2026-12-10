@@ -24,7 +24,7 @@ Der Rahmen um Tal und Vorland, im Kartenblatt alles außerhalb des Talbodens bis
 - Außerhalb des Kartenblatts: Das Gebirge setzt sich nach allen Seiten fort: weitere Gipfel, Grate und Täler, ebenso im Nationalpark, hinter den Pässen im Westen und Osten.
 
 ## Verbunden mit
-- Landschaft: [[Silverpeaks]] · [[Salzpass]] · [[Pilgrims Pass]] · [[Blauer Karsee]] · [[Whiterush]] · [[Edelweißsee]] · [[Miner's Lake]] · [[Glaciertarn]] · [[Fallbrook]] · [[Steinbach]] · [[Teapot Brook]] · [[Fir Brook]] · [[Glacierbrook]] · [[Sonnenwald]] · [[Schattenwald]] · [[Lärchenwald]] · [[Rabenwald]] · [[Sturmwald]] · [[Ulfsholz]] · [[Mönchswald am Pilgrims Pass]] · [[Faire Àrd]] · [[Glacierhorn]] · [[Schneehorn]] · [[Ravenpeak]] · [[Teine na Camhanaich]] · [[Windcairn]] · [[Lärchengipfel]] · [[Sturmkappe]] · [[Edelweißkopf]] · [[Eaglerock]] · [[Vorland]]
+- Landschaft: [[Silverpeaks]] · [[Salzpass]] · [[Pilgrims Pass]] · [[Blauer Karsee]] · [[Whiterush]] · [[Edelweißsee]] · [[Miner's Lake]] · [[Glaciertarn]] · [[Fallbrook]] · [[Steinbach]] · [[Teapot Brook]] · [[Fir Brook]] · [[Glacierbrook]] · [[Sonnenwald]] · [[Schattenwald]] · [[Lärchenwald]] · [[Rabenwald]] · [[Sturmwald]] · [[Ulfsholz]] · [[Mönchswald am Pilgrims Pass]] · [[Faire Àrd]] · [[Glacierhorn]] · [[Schneehorn]] · [[Ravenpeak]] · [[Teine na Camhanaich]] · [[Windcairn]] · [[Lärchengipfel]] · [[Sturmkappe]] · [[Edelweißkopf]] · [[Eaglerock]]
 - Schutz: [[Nationalpark]] · [[Naturschutzgebiete]] · [[Landschaftsschutzgebiet]] · [[Natura 2000]] · [[Biosphärenreservat]]
 
 ## Fundstellen

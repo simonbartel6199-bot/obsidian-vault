@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kirchacker, ein Teil der Neustadt
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Andréanne Pelletier]] · [[Marga Albrecht]] · [[Marion Bonnet]] · [[Atepomarosstraße]] · [[Neustadt]]
+- [[Kirchacker]] · [[Andréanne Pelletier]] · [[Marga Albrecht]] · [[Marion Bonnet]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]

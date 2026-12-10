@@ -25,7 +25,7 @@ Sechs Menschen sterben, unter ihnen der Gondelbegleiter Colm Ó Maolagáin, der 
 - Colm Ó Maolagáin, der Gondelbegleiter, der 1994 ums Leben kam
 
 ## Verbunden mit
-- [[Firbrooker Verkehrsbetriebe]] · [[Bergwacht]] · [[Polizeiinspektion]] · [[Bedwyr Rolland]]
+- [[Firbrooker Verkehrsbetriebe]] · [[Bergwacht]] · [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]

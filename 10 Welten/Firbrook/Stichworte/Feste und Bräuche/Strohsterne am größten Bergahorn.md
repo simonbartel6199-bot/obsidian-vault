@@ -20,7 +20,7 @@ Am ersten Advent schmückt die Burg den größten Bergahorn im Kapellengarten mi
 - Am ersten Advent hängt Torin Ashby die Strohsterne an den größten Bergahorn.
 
 ## Verbunden mit
-- [[Burg (Unterstadt)]] · [[Torin Ashby]] · [[Dónalsplatz]]
+- [[Burg (Unterstadt)]] · [[Torin Ashby]]
 
 ## Fundstellen
 - [[Terminregister]]

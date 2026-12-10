@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Praxis im Stall des Hofs Lambert, Neelville; im Sommer jede Woche eine Runde über die Vorlandalmen
 
 ## Verbunden mit
-- [[Neelville]] · [[Torin Lambert]] · [[Vorland]]
+- [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

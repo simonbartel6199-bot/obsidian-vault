@@ -25,7 +25,7 @@ NVW3 · Dampfzug, Burgfest und Gäste *(rein wirtschaftlich)*
 - Zum Burgfest kommt das halbe Tal.
 
 ## Verbunden mit
-- [[Caisteal Nèill (Neelville)]] · [[Neelville]] · [[Amaury Fitz-Néel]] · [[Idun Paulsen]] · [[Nadège Roussel]] · [[Torin Lambert]] · [[Florent Masson]] · [[Mireille Vidal]] · [[Estelle Roche]] · [[Marthe Lefebvre]] · [[Nolwenn Brun]]
+- [[Caisteal Nèill (Neelville)]] · [[Neelville]] · [[Amaury Fitz-Néel]] · [[Idun Paulsen]] · [[Nadège Roussel]] · [[Torin Lambert]]
 
 ## Fundstellen
 - [[Terminregister]]

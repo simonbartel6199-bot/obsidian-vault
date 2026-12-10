@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - wendig, mutig im Gegenstoß
 
 ## Verbunden mit
-- [[Firbrook HK]] · [[Gartenfeld]]
+- [[Firbrook HK]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kader]]

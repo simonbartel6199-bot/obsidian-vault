@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat sich vorgenommen, beim Burgfest einmal das Pferd von Torin Lambert zu reiten
 
 ## Verbunden mit
-- [[Neelville]] · [[Laure Marchand]] · [[Torin Lambert]]
+- [[Neelville]] · [[Laure Marchand]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Anger]]

@@ -21,7 +21,7 @@ Bergwald unter dem alten Pilgerweg · Gebirge, am Pilgrims Pass
 - Nach den Hängen heißt er Sonnenwald, Schattenwald, Lärchenwald, Rabenwald, Sturmwald, Ulfsholz und Mönchswald am Pilgrims Pass (Ortsnamenregister, Abschnitt 8).
 
 ## Verbunden mit
-- [[Gebirge]] · [[Pilgrims Pass]] · [[Sonnenwald]] · [[Schattenwald]] · [[Lärchenwald]] · [[Rabenwald]] · [[Sturmwald]] · [[Ulfsholz]]
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

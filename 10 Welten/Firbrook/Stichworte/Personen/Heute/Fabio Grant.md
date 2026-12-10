@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Trainiert donnerstags die E-Jugend des Fußballvereins und steht beim Derby der Pässe trotzdem im Dienst, nie auf der Tribüne
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Derby der Pässe]]
+- [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Die fünf Dienstgruppen]]

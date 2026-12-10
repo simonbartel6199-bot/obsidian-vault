@@ -25,7 +25,7 @@ Rein ehrenamtliche Freiwillige Feuerwehr mit zwei Wachen, ohne Hauptamtliche; Tr
 - „Florian Firbrook“
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook]] · [[Rettungsdienst der Stadt]] · [[Kirchacker]] · [[Klosterbrunn]] · [[Ivy Cormier]] · [[Rhys Okafor]] · [[Aubry-Ring]] · [[Wache Nordwest (Klosterbrunn)]]
+- [[Stadtverwaltung Firbrook]] · [[Rettungsdienst der Stadt]] · [[Kirchacker]] · [[Klosterbrunn]] · [[Ivy Cormier]] · [[Rhys Okafor]]
 
 ## Personen (128)
 - [[Merle Ahlers]] (40) · Hauptfeuerwehrfrau

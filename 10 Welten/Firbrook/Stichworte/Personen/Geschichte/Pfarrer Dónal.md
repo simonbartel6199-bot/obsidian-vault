@@ -29,7 +29,7 @@ Kirchenchor St. Dónal der Unterstadt
 - … weitere 3 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Nerys Bowen]]
+- 
 
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine#Kapitel 1 · Übersicht]]

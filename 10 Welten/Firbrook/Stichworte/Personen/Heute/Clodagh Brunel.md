@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Unterstadt, ein Teil der Neustadt
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Dónalsplatz]] · [[Burgweg]] · [[Gérard Fontaine]] · [[Nualastraße]] · [[Neustadt]]
+- [[Unterstadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]

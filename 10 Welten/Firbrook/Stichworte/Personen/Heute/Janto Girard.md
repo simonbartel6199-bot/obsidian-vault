@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - spielt jeden Mittag mit den Großen Fußball auf der Wiese hinter der Kita
 
 ## Verbunden mit
-- [[Gobannitiosstraße]] · [[Unterstadt]] · [[Imke Rowlands]]
+- 
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Nachfahre des Hauses Néel, größtes Haus am Anger; bezahlt das Burgfest zu einem guten Teil selbst
 
 ## Verbunden mit
-- [[Neelville]] · [[Arvid Holm]] · [[Nadège Roussel]] · [[Néel]] · [[Caisteal Nèill (Neelville)]]
+- [[Neelville]] · [[Arvid Holm]] · [[Nadège Roussel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Anger]]

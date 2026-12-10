@@ -21,7 +21,7 @@ Bergwald am Südhang, nach Norden offen, mit dem längsten Schnee · Gebirge, S�
 - Nach den Hängen heißt er Sonnenwald, Schattenwald, Lärchenwald, Rabenwald, Sturmwald, Ulfsholz und Mönchswald am Pilgrims Pass (Ortsnamenregister, Abschnitt 8).
 
 ## Verbunden mit
-- [[Gebirge]] · [[Sonnenwald]] · [[Lärchenwald]] · [[Rabenwald]] · [[Sturmwald]] · [[Ulfsholz]] · [[Mönchswald am Pilgrims Pass]]
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

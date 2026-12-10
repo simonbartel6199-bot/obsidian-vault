@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Falko Burkhardt]] · [[Jonte Kühn]] · [[Eannaplatz]] · [[Stuart Paterson]] · [[Delyth Robertson]]
+- [[Kirchacker]] · [[Falko Burkhardt]] · [[Jonte Kühn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]

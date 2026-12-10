@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wohnt seit fünfzig Jahren in der Pilgerstraße und hat noch nie eine Führung unter zwei Stunden geschafft
 
 ## Verbunden mit
-- [[Neustadt]] · [[Kurt C. Hose]] · [[Lorenz Brandt]] · [[Diviciacosstraße]] · [[Pilgerstraße]]
+- [[Neustadt]] · [[Kurt C. Hose]] · [[Lorenz Brandt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]

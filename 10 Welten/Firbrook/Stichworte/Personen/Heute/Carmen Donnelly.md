@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hält im Advent an jeder Kita der Dörfer eine Stunde Verkehrserziehung mit Rentier-Warnwesten
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Glenhaven]] · [[Neelville]] · [[Vorland]]
+- [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Bezirksdienst]]

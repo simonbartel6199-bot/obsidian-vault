@@ -21,7 +21,7 @@ Wiese, nach der Hirtin Senovira · Kirchacker
 - Benannte Wiesen: Kranichwiese, Krokuswiese, Sonnwendwiese, Hirtenwiese, Säumerwiese, Bleichwiese und Gärtnerwiese (Ortsnamenregister, Abschnitt 8).
 
 ## Verbunden mit
-- [[Tal]] · [[Kirchacker]] · [[Senovira]] · [[Kranichwiese]] · [[Krokuswiese]] · [[Sonnwendwiese]] · [[Säumerwiese]] · [[Bleichwiese]] · [[Gärtnerwiese]]
+- [[Tal]] · [[Kirchacker]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

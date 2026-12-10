@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Viertelband Ost
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Stadtwerke]] · [[Nils Feddersen]] · [[Riccardo Conti]] · [[Sergej Fährlich]] · [[Bjarnasonweg]]
+- [[Kirchacker]] · [[Stadtwerke]] · [[Nils Feddersen]] · [[Riccardo Conti]] · [[Sergej Fährlich]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

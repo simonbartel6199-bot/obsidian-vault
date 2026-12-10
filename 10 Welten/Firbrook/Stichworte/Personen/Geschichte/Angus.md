@@ -23,7 +23,7 @@ Ihr Anführer ist Angus, ein Säumer mit vierzig Maultieren, der jeden Pfad zwis
 - Burger vom Aberdeen Angus
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Fürst Rhodri]] · [[Pilgrims Pass]] · [[Salzpass]]
+- [[Polizeiinspektion]] · [[Fürst Rhodri]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]

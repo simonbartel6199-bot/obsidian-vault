@@ -210,6 +210,181 @@
 
 ---
 
-## Kapitel 2 · Handball *(offen)*
+## Kapitel 2 · Handball *(Entwurf)*
+
+### 2.1 · Rahmen
+
+- **NHL, Frauen und Männer:** je 30 Spieltage in eigener Liga mit eigenem Plan; Hinrunde September bis Dezember, Rückrunde Februar bis Juni als gespiegelte Hinrunde; Spieltage Freitag bis Montag; Heim- und Auswärtsspiel wechseln streng ab.
+- **Anwurfzeiten:** Freitag 19:30 Uhr; Samstag 17:00 und 19:30 Uhr; Sonntag 15:00 und 17:00 Uhr; Montag 19:30 Uhr; Pokal mittwochs 19:30 Uhr.
+- **Pausen:** Länderspielfenster am zweiten Wochenende im Oktober und am letzten Wochenende im März; die lange Pause von Weihnachten bis Anfang Februar für das große Turnier der Nationalmannschaften; Ostern und Pfingsten spielfrei.
+- **Heimspielstätten:** Frauen Rosalie-Bouchard-Arena (GF ST-35), Männer Dreifeldhalle der MacCorquodale-Schulen (GF ST-27). Die Männer spielen zu Hause, wenn die Frauen auswärts spielen.
+- **Arena:** Am letzten Samstag im Februar ist die Arena für die Ausbildungsbörse belegt. Von Mitte März bis Anfang Mai hält die MLH die Arena für ihre Playoffs frei; ein Heimspiel der Frauen, das auf einen Playoff-Tag der Ospreys fällt, verlegt die Liga innerhalb des Spieltags.
+- **Nordlicht-Spiele der Frauen:** das erste Heimspiel der Saison, das Heimspiel im Nordduell gegen IK Skarvik, das Heimspiel am nächsten zum 21. Dezember und das letzte Heimspiel mit der Verabschiedung; das Heimspiel am nächsten zum 13. Dezember ist das Lucia-Spiel und geht vor.
+
+### 2.2 · Saison 2026/27
+
+#### Firbrook HK Frauen, NHL
+
+| Sp. | Tag | Datum | Anwurf | | Gegner | Ort | Besonderes |
+|---|---|---|---|---|---|---|---|
+| 1 | So | 06.09.2026 | 15:00 | H | Kilbrannan Handball Club | Arena | Nordlicht-Trikot, erstes Heimspiel |
+| 2 | So | 13.09.2026 | 15:00 | A | HSG Hohenstein | Hohenstein |  |
+| 3 | Sa | 19.09.2026 | 17:00 | H | Tarnmouth Handball | Arena |  |
+| 4 | Sa | 26.09.2026 | 17:00 | A | Val d'Orsenne Handball | Val d'Orsenne |  |
+| 5 | So | 04.10.2026 | 15:00 | H | SG Altenhafen | Arena |  |
+| 6 | Fr | 16.10.2026 | 19:30 | A | Ravnsholm HK | Ravnsholm |  |
+| 7 | Sa | 24.10.2026 | 19:30 | H | TV Bergfeld 1885 | Arena |  |
+| 8 | So | 01.11.2026 | 17:00 | A | IK Skarvik | Skarvik | Nordduell |
+| 9 | Fr | 06.11.2026 | 19:30 | H | HV Lindwijk | Arena |  |
+| 10 | Fr | 13.11.2026 | 19:30 | A | Glenrowan Wolves | Glenrowan |  |
+| 11 | Fr | 20.11.2026 | 19:30 | H | Port Lismore Mariners | Arena |  |
+| 12 | Mo | 30.11.2026 | 19:30 | A | Halbrook Harriers | Halbrook |  |
+| 13 | Mo | 07.12.2026 | 19:30 | H | HC Westerdiek | Arena | Lucia-Spiel |
+| 14 | So | 13.12.2026 | 17:00 | A | US Saint-Aldric | Saint-Aldric |  |
+| 15 | Sa | 19.12.2026 | 19:30 | H | Stonehaven HC | Arena | Nordlicht-Spiel |
+| 16 | Mo | 15.02.2027 | 19:30 | A | Kilbrannan Handball Club | Kilbrannan |  |
+| 17 | So | 21.02.2027 | 17:00 | H | HSG Hohenstein | Arena |  |
+| 18 | So | 28.02.2027 | 17:00 | A | Tarnmouth Handball | Tarnmouth |  |
+| 19 | So | 07.03.2027 | 17:00 | H | Val d'Orsenne Handball | Arena |  |
+| 20 | So | 14.03.2027 | 17:00 | A | SG Altenhafen | Altenhafen |  |
+| 21 | Sa | 20.03.2027 | 19:30 | H | Ravnsholm HK | Arena |  |
+| 22 | So | 04.04.2027 | 17:00 | A | TV Bergfeld 1885 | Bergfeld |  |
+| 23 | Mo | 12.04.2027 | 19:30 | H | IK Skarvik | Arena | Nordduell, Nordlicht-Trikot |
+| 24 | Fr | 16.04.2027 | 19:30 | A | HV Lindwijk | Lindwijk |  |
+| 25 | Mo | 26.04.2027 | 19:30 | H | Glenrowan Wolves | Arena |  |
+| 26 | Fr | 30.04.2027 | 19:30 | A | Port Lismore Mariners | Port Lismore |  |
+| 27 | So | 09.05.2027 | 15:00 | H | Halbrook Harriers | Arena |  |
+| 28 | Sa | 22.05.2027 | 19:30 | A | HC Westerdiek | Westerdiek |  |
+| 29 | So | 30.05.2027 | 17:00 | H | US Saint-Aldric | Arena | Nordlicht-Trikot, letztes Heimspiel mit Verabschiedung |
+| 30 | Sa | 05.06.2027 | 19:30 | A | Stonehaven HC | Stonehaven |  |
+
+#### Firbrook HK Männer, NHL
+
+| Sp. | Tag | Datum | Anwurf | | Gegner | Ort | Besonderes |
+|---|---|---|---|---|---|---|---|
+| 1 | Sa | 05.09.2026 | 19:30 | A | Ravnsholm HK | Ravnsholm |  |
+| 2 | Fr | 11.09.2026 | 19:30 | H | Kilbrannan Handball Club | Dreifeldhalle |  |
+| 3 | Fr | 18.09.2026 | 19:30 | A | Stonehaven HC | Stonehaven |  |
+| 4 | Sa | 26.09.2026 | 17:00 | H | Tarnmouth Handball | Dreifeldhalle |  |
+| 5 | Fr | 02.10.2026 | 19:30 | A | HSG Hohenstein | Hohenstein |  |
+| 6 | So | 18.10.2026 | 15:00 | H | IK Skarvik | Dreifeldhalle | Nordduell |
+| 7 | Sa | 24.10.2026 | 17:00 | A | US Saint-Aldric | Saint-Aldric |  |
+| 8 | So | 01.11.2026 | 17:00 | H | SG Altenhafen | Dreifeldhalle |  |
+| 9 | Fr | 06.11.2026 | 19:30 | A | HV Lindwijk | Lindwijk |  |
+| 10 | Fr | 13.11.2026 | 19:30 | H | Port Lismore Mariners | Dreifeldhalle |  |
+| 11 | Sa | 21.11.2026 | 19:30 | A | TV Bergfeld 1885 | Bergfeld |  |
+| 12 | So | 29.11.2026 | 15:00 | H | Halbrook Harriers | Dreifeldhalle |  |
+| 13 | Mo | 07.12.2026 | 19:30 | A | HC Westerdiek | Westerdiek |  |
+| 14 | Mo | 14.12.2026 | 19:30 | H | Val d'Orsenne Handball | Dreifeldhalle |  |
+| 15 | Sa | 19.12.2026 | 19:30 | A | Glenrowan Wolves | Glenrowan |  |
+| 16 | So | 14.02.2027 | 15:00 | H | Ravnsholm HK | Dreifeldhalle |  |
+| 17 | Mo | 22.02.2027 | 19:30 | A | Kilbrannan Handball Club | Kilbrannan |  |
+| 18 | Fr | 26.02.2027 | 19:30 | H | Stonehaven HC | Dreifeldhalle |  |
+| 19 | Sa | 06.03.2027 | 17:00 | A | Tarnmouth Handball | Tarnmouth |  |
+| 20 | Sa | 13.03.2027 | 17:00 | H | HSG Hohenstein | Dreifeldhalle |  |
+| 21 | So | 21.03.2027 | 15:00 | A | IK Skarvik | Skarvik | Nordduell |
+| 22 | Fr | 02.04.2027 | 19:30 | H | US Saint-Aldric | Dreifeldhalle |  |
+| 23 | Fr | 09.04.2027 | 19:30 | A | SG Altenhafen | Altenhafen |  |
+| 24 | Fr | 16.04.2027 | 19:30 | H | HV Lindwijk | Dreifeldhalle |  |
+| 25 | Mo | 26.04.2027 | 19:30 | A | Port Lismore Mariners | Port Lismore |  |
+| 26 | Mo | 03.05.2027 | 19:30 | H | TV Bergfeld 1885 | Dreifeldhalle |  |
+| 27 | Mo | 10.05.2027 | 19:30 | A | Halbrook Harriers | Halbrook |  |
+| 28 | Sa | 22.05.2027 | 17:00 | H | HC Westerdiek | Dreifeldhalle |  |
+| 29 | So | 30.05.2027 | 17:00 | A | Val d'Orsenne Handball | Val d'Orsenne |  |
+| 30 | So | 06.06.2027 | 17:00 | H | Glenrowan Wolves | Dreifeldhalle |  |
+
+#### Pokal, Frauen und Männer
+
+| Runde | Tag | Datum | Wer spielt |
+|---|---|---|---|
+| 1. Runde | Mi | 28.10.2026 | Dritte gegen Vierte über Kreuz |
+| 2. Runde | Mi | 25.11.2026 | Zweite gegen die Sieger der 1. Runde |
+| Viertelfinale | Mi | 24.02.2027 | Erste und Sieger der 2. Runde, gelost |
+| Halbfinale | Mi | 14.04.2027 | gelost |
+| Finale | Do | 06.05.2027, Christi Himmelfahrt | in Hohenstein, Frauen am Nachmittag, Männer am Abend |
+
+### 2.3 · Saison 2027/28
+
+#### Firbrook HK Frauen, NHL
+
+| Sp. | Tag | Datum | Anwurf | | Gegner | Ort | Besonderes |
+|---|---|---|---|---|---|---|---|
+| 1 | Sa | 04.09.2027 | 17:00 | H | Halbrook Harriers | Arena | Nordlicht-Trikot, erstes Heimspiel |
+| 2 | Fr | 10.09.2027 | 19:30 | A | Tarnmouth Handball | Tarnmouth |  |
+| 3 | Fr | 17.09.2027 | 19:30 | H | Stonehaven HC | Arena |  |
+| 4 | Mo | 27.09.2027 | 19:30 | A | HC Westerdiek | Westerdiek |  |
+| 5 | So | 03.10.2027 | 17:00 | H | IK Skarvik | Arena | Nordduell, Nordlicht-Trikot |
+| 6 | Mo | 18.10.2027 | 19:30 | A | Port Lismore Mariners | Port Lismore |  |
+| 7 | Fr | 22.10.2027 | 19:30 | H | HV Lindwijk | Arena |  |
+| 8 | So | 31.10.2027 | 15:00 | A | Kilbrannan Handball Club | Kilbrannan |  |
+| 9 | Sa | 06.11.2027 | 19:30 | H | Glenrowan Wolves | Arena |  |
+| 10 | So | 14.11.2027 | 15:00 | A | SG Altenhafen | Altenhafen |  |
+| 11 | Fr | 19.11.2027 | 19:30 | H | Ravnsholm HK | Arena |  |
+| 12 | So | 28.11.2027 | 17:00 | A | TV Bergfeld 1885 | Bergfeld |  |
+| 13 | Fr | 03.12.2027 | 19:30 | H | Val d'Orsenne Handball | Arena |  |
+| 14 | Sa | 11.12.2027 | 17:00 | A | HSG Hohenstein | Hohenstein |  |
+| 15 | Mo | 20.12.2027 | 19:30 | H | US Saint-Aldric | Arena | Lucia-Spiel |
+| 16 | Sa | 12.02.2028 | 17:00 | A | Halbrook Harriers | Halbrook |  |
+| 17 | So | 20.02.2028 | 15:00 | H | Tarnmouth Handball | Arena |  |
+| 18 | Sa | 26.02.2028 | 19:30 | A | Stonehaven HC | Stonehaven |  |
+| 19 | Sa | 04.03.2028 | 19:30 | H | HC Westerdiek | Arena |  |
+| 20 | So | 12.03.2028 | 17:00 | A | IK Skarvik | Skarvik | Nordduell |
+| 21 | So | 19.03.2028 | 17:00 | H | Port Lismore Mariners | Arena |  |
+| 22 | Fr | 24.03.2028 | 19:30 | A | HV Lindwijk | Lindwijk |  |
+| 23 | Sa | 08.04.2028 | 19:30 | H | Kilbrannan Handball Club | Arena |  |
+| 24 | So | 23.04.2028 | 15:00 | A | Glenrowan Wolves | Glenrowan |  |
+| 25 | Mo | 01.05.2028 | 19:30 | H | SG Altenhafen | Arena |  |
+| 26 | Mo | 08.05.2028 | 19:30 | A | Ravnsholm HK | Ravnsholm |  |
+| 27 | So | 14.05.2028 | 17:00 | H | TV Bergfeld 1885 | Arena |  |
+| 28 | Fr | 19.05.2028 | 19:30 | A | Val d'Orsenne Handball | Val d'Orsenne |  |
+| 29 | Sa | 27.05.2028 | 17:00 | H | HSG Hohenstein | Arena | Nordlicht-Trikot, letztes Heimspiel mit Verabschiedung |
+| 30 | Mo | 12.06.2028 | 19:30 | A | US Saint-Aldric | Saint-Aldric |  |
+
+#### Firbrook HK Männer, NHL
+
+| Sp. | Tag | Datum | Anwurf | | Gegner | Ort | Besonderes |
+|---|---|---|---|---|---|---|---|
+| 1 | So | 05.09.2027 | 15:00 | A | TV Bergfeld 1885 | Bergfeld |  |
+| 2 | So | 12.09.2027 | 17:00 | H | HV Lindwijk | Dreifeldhalle |  |
+| 3 | Sa | 18.09.2027 | 19:30 | A | Kilbrannan Handball Club | Kilbrannan |  |
+| 4 | Sa | 25.09.2027 | 19:30 | H | HSG Hohenstein | Dreifeldhalle |  |
+| 5 | Sa | 02.10.2027 | 17:00 | A | Val d'Orsenne Handball | Val d'Orsenne |  |
+| 6 | Sa | 16.10.2027 | 19:30 | H | Halbrook Harriers | Dreifeldhalle |  |
+| 7 | Sa | 23.10.2027 | 19:30 | A | HC Westerdiek | Westerdiek |  |
+| 8 | Fr | 29.10.2027 | 19:30 | H | Port Lismore Mariners | Dreifeldhalle |  |
+| 9 | Sa | 06.11.2027 | 17:00 | A | Ravnsholm HK | Ravnsholm |  |
+| 10 | Sa | 13.11.2027 | 19:30 | H | Stonehaven HC | Dreifeldhalle |  |
+| 11 | So | 21.11.2027 | 15:00 | A | SG Altenhafen | Altenhafen |  |
+| 12 | So | 28.11.2027 | 17:00 | H | Glenrowan Wolves | Dreifeldhalle |  |
+| 13 | Mo | 06.12.2027 | 19:30 | A | Tarnmouth Handball | Tarnmouth |  |
+| 14 | Sa | 11.12.2027 | 19:30 | H | US Saint-Aldric | Dreifeldhalle |  |
+| 15 | So | 19.12.2027 | 17:00 | A | IK Skarvik | Skarvik | Nordduell |
+| 16 | Fr | 11.02.2028 | 19:30 | H | TV Bergfeld 1885 | Dreifeldhalle |  |
+| 17 | Mo | 21.02.2028 | 19:30 | A | HV Lindwijk | Lindwijk |  |
+| 18 | Mo | 28.02.2028 | 19:30 | H | Kilbrannan Handball Club | Dreifeldhalle |  |
+| 19 | So | 05.03.2028 | 15:00 | A | HSG Hohenstein | Hohenstein |  |
+| 20 | Sa | 11.03.2028 | 17:00 | H | Val d'Orsenne Handball | Dreifeldhalle |  |
+| 21 | So | 19.03.2028 | 15:00 | A | Halbrook Harriers | Halbrook |  |
+| 22 | Fr | 24.03.2028 | 19:30 | H | HC Westerdiek | Dreifeldhalle |  |
+| 23 | Sa | 08.04.2028 | 17:00 | A | Port Lismore Mariners | Port Lismore |  |
+| 24 | Sa | 22.04.2028 | 19:30 | H | Ravnsholm HK | Dreifeldhalle |  |
+| 25 | Sa | 29.04.2028 | 19:30 | A | Stonehaven HC | Stonehaven |  |
+| 26 | So | 07.05.2028 | 15:00 | H | SG Altenhafen | Dreifeldhalle |  |
+| 27 | Sa | 13.05.2028 | 17:00 | A | Glenrowan Wolves | Glenrowan |  |
+| 28 | So | 21.05.2028 | 15:00 | H | Tarnmouth Handball | Dreifeldhalle |  |
+| 29 | Fr | 26.05.2028 | 19:30 | A | US Saint-Aldric | Saint-Aldric |  |
+| 30 | Mo | 12.06.2028 | 19:30 | H | IK Skarvik | Dreifeldhalle | Nordduell |
+
+#### Pokal, Frauen und Männer
+
+| Runde | Tag | Datum | Wer spielt |
+|---|---|---|---|
+| 1. Runde | Mi | 27.10.2027 | Dritte gegen Vierte über Kreuz |
+| 2. Runde | Mi | 24.11.2027 | Zweite gegen die Sieger der 1. Runde |
+| Viertelfinale | Mi | 23.02.2028 | Erste und Sieger der 2. Runde, gelost |
+| Halbfinale | Mi | 05.04.2028 | gelost |
+| Finale | Do | 25.05.2028, Christi Himmelfahrt | in der Rosalie-Bouchard-Arena in Firbrook, Frauen am Nachmittag, Männer am Abend |
+
+---
 
 ## Kapitel 3 · Eishockey *(offen)*

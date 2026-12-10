@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Einbruch ins Eis, Rettung aus Seen, Fluss und Kanal
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Imke Rowlands]] · [[Ronna MacIlwraith]]
+- [[Unterstadt]] · [[Imke Rowlands]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]

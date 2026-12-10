@@ -29,7 +29,7 @@ Das Hagelkorn: Ein Sturm aus Hagel und Schnee knickt das letzte Korn; Fürstin L
 - … weitere 6 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Hamish]] · [[Vorland]] · [[Sonnenfeuer]]
+- [[Hamish]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]

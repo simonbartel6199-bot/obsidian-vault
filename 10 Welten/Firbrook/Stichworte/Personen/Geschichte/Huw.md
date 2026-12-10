@@ -25,7 +25,7 @@ Der Glöckner Huw bemerkt den Rauch als Erster.
 - Huw kann nie wieder eine Glocke läuten, aber er bekommt bis zu seinem Tod einen Platz in der ersten Bank.
 
 ## Verbunden mit
-- [[Almauftrieb]]
+- 
 
 ## Fundstellen
 - [[Bauwerksbuch_Kathedrale#Die übrigen Fassaden]]

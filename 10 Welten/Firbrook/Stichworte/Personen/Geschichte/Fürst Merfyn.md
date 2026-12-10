@@ -28,7 +28,7 @@ Fürst Merfyn lässt zum hundertsten Jahrestag der Schlacht das Monument der Tot
 - Fürst Merfyn, der 1353 das Monument errichten ließ
 
 ## Verbunden mit
-- [[Eporedorix]] · [[Monument der Totenmatten (Kirchacker)]]
+- [[Eporedorix]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]

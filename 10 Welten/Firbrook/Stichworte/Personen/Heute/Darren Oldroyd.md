@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat im Garten einen Teich angelegt, in dem mehr Frösche sitzen als bei allen Nachbarn zusammen
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Ategnatastraße]]
+- [[Klosterbrunn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]

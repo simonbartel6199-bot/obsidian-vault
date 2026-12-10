@@ -21,7 +21,7 @@ Richter Mathieu, aus einer normannischen Familie des Vorlands, findet ihn in den
 - 1591–1597 · Die Hexenprozesse. Richter Mathieu lässt Frauen aus dem Kessel und dem Vorland anklagen, foltern und verbrennen; elf sterben vor der Mauer.
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Vorland]] · [[Unterstadt]]
+- [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Die Hexenprozesse (1591–1597)]]

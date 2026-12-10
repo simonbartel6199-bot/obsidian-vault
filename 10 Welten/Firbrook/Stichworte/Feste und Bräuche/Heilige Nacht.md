@@ -25,7 +25,7 @@ In der Christnacht 1094 sind die Brüder zur Mette in der kleinen Kirche versamm
 - 1517 · Der Brand: In der Christnacht brennt der Dachstuhl über dem Langhaus; Glöckner Huw läutet Sturm, bis alle draußen sind.
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Die Lawine am Kloster (1094)]] · [[Abtei St. Johannes]] · [[Bruder Gregory]] · [[Nikolaustag]]
+- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Die Lawine am Kloster (1094)]] · [[Abtei St. Johannes]] · [[Bruder Gregory]]
 
 ## Fundstellen
 - [[Terminregister]]

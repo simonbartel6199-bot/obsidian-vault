@@ -24,7 +24,7 @@ Im Jahr 1724 kauft ihm Bürgermeister Graham im Namen der Stadt den Zoll an beid
 - Eshe Graham (30), Leiterin der Kita Rhabarberweg — hat eine Bücherecke mit Bilderbüchern in allen Sprachen der Kinder eingerichtet.
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Stadtverwaltung Firbrook]] · [[Fürst Rhydian]] · [[Eshe Graham]]
+- [[Polizeiinspektion]] · [[Stadtverwaltung Firbrook]] · [[Fürst Rhydian]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-09 · Hauptplatz mit barockem Brunnen · B]]

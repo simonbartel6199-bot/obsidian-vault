@@ -24,7 +24,7 @@ Streit um den verdoppelten Zoll; Fürst Dumnorix der Harte lässt den nordischen
 - In der Wintersonnenwende 858 empfängt Fürst Litaviccos den Raben beim Sonnenfeuer, und für Ketil wird Wergeld gezahlt: ein Preis für ein Leben statt einer Rache.
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Litaviccos]] · [[Fürst Dumnorix]] · [[Der Frieden der längsten Nacht (858)]] · [[Sonnenfeuer]]
+- [[Polizeiinspektion]] · [[Litaviccos]] · [[Fürst Dumnorix]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Zeitleiste]]

@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - fährt jeden Morgen die erste Kabine selbst, wie einst Friedrich Lindemann
 
 ## Verbunden mit
-- [[Firbrooker Verkehrsbetriebe]] · [[Friedrich Lindemann]]
+- [[Firbrooker Verkehrsbetriebe]]
 
 ## Fundstellen
 - [[Organisationsband_Bergbahnen#1 · Überblick, Träger und Finanzierung]]

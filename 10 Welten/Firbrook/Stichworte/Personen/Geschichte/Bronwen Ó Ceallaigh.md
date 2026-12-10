@@ -25,7 +25,7 @@ Die Ärztin Bronwen Ó Ceallaigh, eine der ersten Frauen, die im Land ein Ärzte
 - Bronwen Ó Ceallaigh, die das Krankenhaus durchsetzte
 
 ## Verbunden mit
-- [[Nuala]] · [[Morven]] · [[Mairi]] · [[Lorna Ogilvy]] · [[Spital der Nuala (Neustadt)]]
+- [[Nuala]] · [[Morven]] · [[Mairi]] · [[Lorna Ogilvy]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-31 · Krankenhaus · A]]

@@ -27,7 +27,7 @@ Ritterorden, der um 1170 Hospiz und Kommende im Tal gründete und 1811 das Tal v
 - Nach über sechshundert Jahren verlassen die letzten Ordensritter das Tal
 
 ## Verbunden mit
-- [[Bruder Baudri]] · [[Herluin]] · [[Florent]] · [[Abtei St. Johannes]] · [[Salzpass]]
+- [[Bruder Baudri]] · [[Herluin]] · [[Florent]] · [[Abtei St. Johannes]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

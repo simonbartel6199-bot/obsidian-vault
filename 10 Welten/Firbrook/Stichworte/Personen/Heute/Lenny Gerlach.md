@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Viertelband West
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Stadtwerke]] · [[Tammo Behrens]] · [[Bunte Reihe (Fischerwiek)]] · [[Sveinssonstraße]]
+- [[Fischerwiek]] · [[Stadtwerke]] · [[Tammo Behrens]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

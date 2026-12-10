@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - begleitet die Kinder mit Förderbedarf, damit alle gemeinsam in einer Gruppe bleiben
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Eshe Graham]]
+- 
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]
