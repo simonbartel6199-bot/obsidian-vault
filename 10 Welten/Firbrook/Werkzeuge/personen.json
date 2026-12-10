@@ -17957,6 +17957,51 @@
   "art": "zelle"
  },
  {
+  "name": "Wibke Regan",
+  "alter": 36,
+  "rolle": "Kindergottesdienst",
+  "text": "Heiligabend; jedes Jahr · *(offen)* · *(offen)* · Themenband Kirchen und Glaube 5 · Zeitangabe · Gottesdienst",
+  "band": "Terminregister",
+  "abschnitt": "Aus Themenband Kirchen und Glaube · 2026-12-10",
+  "kopf": [
+   "Terminregister *(Entwurf)*",
+   "6 · Neu gesammelt *(ungeprüft)*",
+   "Aus Themenband Kirchen und Glaube · 2026-12-10"
+  ],
+  "zeile": 461,
+  "art": "zelle"
+ },
+ {
+  "name": "Leon Bryant",
+  "alter": 34,
+  "rolle": "Fußballturnier",
+  "text": "im Sommer · *(offen)* · *(offen)* · Themenband Kirchen und Glaube 5 · Zeitangabe · Sport",
+  "band": "Terminregister",
+  "abschnitt": "Aus Themenband Kirchen und Glaube · 2026-12-10",
+  "kopf": [
+   "Terminregister *(Entwurf)*",
+   "6 · Neu gesammelt *(ungeprüft)*",
+   "Aus Themenband Kirchen und Glaube · 2026-12-10"
+  ],
+  "zeile": 462,
+  "art": "zelle"
+ },
+ {
+  "name": "Corey Holm",
+  "alter": 44,
+  "rolle": "Familienfest",
+  "text": "*(offen)* · *(offen)* · *(offen)* · Themenband Kirchen und Glaube 6 · Veranstaltungswort · Fest",
+  "band": "Terminregister",
+  "abschnitt": "Aus Themenband Kirchen und Glaube · 2026-12-10",
+  "kopf": [
+   "Terminregister *(Entwurf)*",
+   "6 · Neu gesammelt *(ungeprüft)*",
+   "Aus Themenband Kirchen und Glaube · 2026-12-10"
+  ],
+  "zeile": 463,
+  "art": "zelle"
+ },
+ {
   "name": "Ardal Frey",
   "alter": 69,
   "rolle": "Schiedsmann",
