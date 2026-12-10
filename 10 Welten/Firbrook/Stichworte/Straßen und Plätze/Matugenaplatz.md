@@ -1,5 +1,6 @@
 ---
 typ: platz
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Neelville]]"]
@@ -36,6 +37,7 @@ der Anger in der Mitte
   - [[Oertliches_Netz_Neelville#Die Almgenossenschaft Warmes Land]]
 - [[Terminkalender]]
   - [[Terminkalender#September]]
+  - [[Terminkalender#Im Jahr]]
 - [[Terminregister]]
   - [[Terminregister#Herbst]]
 - [[Themenband_Kirchen_und_Glaube]]

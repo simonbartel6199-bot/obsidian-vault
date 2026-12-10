@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Grubenunglück"]
 zeit: "1897"
@@ -22,7 +23,7 @@ Wassereinbruch im Bergwerk, elf Bergleute sterben, unter ihnen vier Eishockeyspi
 - Im Advent darauf halten die Bergleute vor Weihnachten eine Andacht im Stollen, an der Stelle, an der das Wasser kam.
 
 ## Verbunden mit
-- Epoche: [[Licht, Bahn und Berge (Epoche)]]
+- Epoche: [[Licht, Bahn und Berge (Epoche)]] · [[Mettenschicht]]
 - Personen: [[Murray MacCrimmon]]
 
 ## Fundstellen
@@ -31,6 +32,8 @@ Wassereinbruch im Bergwerk, elf Bergleute sterben, unter ihnen vier Eishockeyspi
   - [[Geschichtsbuch#Die Mettenschicht (1897)]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#BS-02 · Altes Bergwerk · C]]
+- [[Terminkalender]]
+  - [[Terminkalender#Im Jahr]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
 - [[Themenband_Weihnachten_und_Advent]]

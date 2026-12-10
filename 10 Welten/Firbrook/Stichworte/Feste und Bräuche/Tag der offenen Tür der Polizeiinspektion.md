@@ -1,5 +1,6 @@
 ---
 typ: fest
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Terminregister"]

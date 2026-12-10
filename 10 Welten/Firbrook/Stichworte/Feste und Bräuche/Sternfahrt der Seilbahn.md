@@ -1,5 +1,6 @@
 ---
 typ: veranstaltung
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "Advent, freitags und samstags"
@@ -26,7 +27,7 @@ Sternfahrt der Seilbahn: Kabinen mit Kerzenlicht und Stern, abends bis 21 Uhr
 - Abends fährt die Seilbahn zur Sternfahrt hinauf.
 
 ## Verbunden mit
-- [[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]] · [[Firbrooker Verkehrsbetriebe]]
+- [[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]] · [[Firbrooker Verkehrsbetriebe]] · [[Yolanda Bergeron]]
 
 ## Fundstellen
 - [[Terminregister]]

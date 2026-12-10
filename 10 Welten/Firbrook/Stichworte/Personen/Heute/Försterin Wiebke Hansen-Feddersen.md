@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01365
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01365"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - der Stadt
 
 ## Verbunden mit
-- 
+- [[Mönchsholz]] · [[Krähenholz]] · [[Schäfersholz]]
 
 ## Fundstellen
 - [[Themenband_Land_Alm_und_Forstwirtschaft#10 · Talwald, Holz und Jagd]]

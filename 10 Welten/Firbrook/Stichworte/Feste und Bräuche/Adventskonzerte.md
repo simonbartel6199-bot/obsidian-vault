@@ -1,5 +1,6 @@
 ---
 typ: veranstaltung
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "im Advent an jedem Wochenende; im Advent mittwochs, 19:30 Uhr"
@@ -22,11 +23,11 @@ Adventskonzerte
 - Adventskonzerte im Kloster · Ausrichter: Abtei
 - An jedem Adventswochenende — Adventskonzerte · Kathedrale · Kathedrale · *beweglich* · für alle
 - Im Advent mittwochs, 19:30 Uhr — Adventskonzerte im Kloster · Klosterkirche oder Great Hall · Abtei · *beweglich* · für alle
+- Advent, 16 Uhr — Adventskonzert der Blaskapelle · Kirche am Anger · Blaskapelle Neelville · *beweglich* · für alle
 - Der Musikverein gibt ein Adventskonzert in der Kirche am Anger und spielt an Heiligabend das Turmblasen vom Kirchturm.
-- Aus der Kirche klingt das Adventskonzert der Woche; er setzt sich hinten in die letzte Bank, bis die Orgel verklingt.
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]]
+- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Neelville]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -35,6 +36,7 @@ Adventskonzerte
   - [[Buch_der_kleinen_Vereine#Blaskapelle Neelville]]
 - [[Terminkalender]]
   - [[Terminkalender#Dezember]]
+  - [[Terminkalender#Im Jahr]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Kirchenmusik]]
 - [[Themenband_Weihnachten_und_Advent]]

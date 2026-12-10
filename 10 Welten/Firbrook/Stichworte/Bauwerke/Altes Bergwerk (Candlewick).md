@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["BS-02", "Altes Bergwerk"]
 liegt_in: "[[Candlewick]]"
@@ -30,7 +31,7 @@ Baujahre 1878–1882 · Bergwerksbauten um 1880, Holz auf Bruchstein; stillgeleg
 - Zierrat: Schlägel und Eisen über Zechenhaus und Mundloch, Grubenlampen an den Stützen, ausgestellte Loren und ein Erzwagen am Hof; im Advent ein beleuchteter Schwibbogen über dem Mundloch und Lichter am Förderturm.
 
 ## Verbunden mit
-- [[Candlewick]] · [[Cathal MacEachern]] · [[Murray MacCrimmon]] · [[Ruth MacEachern]]
+- [[Candlewick]] · [[Cathal MacEachern]] · [[Murray MacCrimmon]] · [[Ruth MacEachern]] · [[Glück-auf-Weg]] · [[Mettenschicht]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]
@@ -40,6 +41,9 @@ Baujahre 1878–1882 · Bergwerksbauten um 1880, Holz auf Bruchstein; stillgeleg
 - [[Ortsband_Candlewick]]
   - [[Ortsband_Candlewick#Was das Dorf selbst hat]]
   - [[Ortsband_Candlewick#Adressen]]
+- [[Terminkalender]]
+  - [[Terminkalender#Laufend]]
+  - [[Terminkalender#Im Jahr]]
 - [[Terminregister]]
   - [[Terminregister#Ganzjährig, Rhythmus offen]]
   - [[Terminregister#Advent und Weihnachten]]

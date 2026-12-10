@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["DK-03"]
 liegt_in: "[[Glenhaven]]"
@@ -28,7 +29,7 @@ Baujahr um 1935 · Rustikalstil, Feldstein und Rundholz · Glenhaven, Nordseite 
 - Zierrat: geschnitzte Holzlettern über dem Portal, Laternen aus Schmiedeeisen am Vorbau, Fahnenmast vor dem Haus, Blumenkästen an allen Fenstern.
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Malvina Ó Dubhghaill]]
+- [[Glenhaven]] · [[Malvina Ó Dubhghaill]] · [[Blandovikastraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]
@@ -36,3 +37,5 @@ Baujahr um 1935 · Rustikalstil, Feldstein und Rundholz · Glenhaven, Nordseite 
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#Was das Dorf selbst hat]]
   - [[Ortsband_Glenhaven#Adressen]]
+- [[Terminkalender]]
+  - [[Terminkalender#Laufend]]

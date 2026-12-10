@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00613
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00613"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Weiß über das Viertel fast so viel wie Rhian Llewellyn, verrät aber weniger
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Nick Olaus]] · [[Rhian Llewellyn]] · [[Sinéad Farrell]]
+- [[Kirchacker]] · [[Nick Olaus]] · [[Rhian Llewellyn]] · [[Sinéad Farrell]] · [[Eannaplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]

@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["BS-04", "Hotel mit Saloon-Bar"]
 liegt_in: "[[Candlewick]]"
@@ -28,7 +29,7 @@ Baujahr 1880 · Hotel der Bergbaustädte, Holzbau mit Scheinfassade und umlaufen
 - Zierrat: Laternen aus Messing an den Stützen, Blumenampeln, eine Uhr in der Scheinfassade; im Advent Girlanden an allen Geländern und Lichterketten an jeder Veranda.
 
 ## Verbunden mit
-- [[Candlewick]] · [[Hattie Fenwick]]
+- [[Candlewick]] · [[Hattie Fenwick]] · [[Main Street]] · [[Fenwick Square]] · [[Miner's Lake]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]
@@ -37,3 +38,5 @@ Baujahr 1880 · Hotel der Bergbaustädte, Holzbau mit Scheinfassade und umlaufen
   - [[Ortsband_Candlewick#1878 — Die Ader]]
   - [[Ortsband_Candlewick#Was das Dorf selbst hat]]
   - [[Ortsband_Candlewick#Adressen]]
+- [[Terminkalender]]
+  - [[Terminkalender#Laufend]]

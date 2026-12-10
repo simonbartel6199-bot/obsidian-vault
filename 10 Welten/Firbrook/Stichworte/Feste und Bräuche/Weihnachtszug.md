@@ -1,5 +1,6 @@
 ---
 typ: veranstaltung
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Nikolauszug"]
 wann: "an allen Adventswochenenden, zwei Fahrten am Tag; Nikolaustag"
@@ -23,10 +24,10 @@ Weihnachtszug mit der Dampflok 24 001 nach Neelville
 - Neelville bringt der Stadt Hofläden, den Dampfzug am Wochenende und den Weihnachtszug im Advent.
 - An allen Adventswochenenden, zwei Fahrten am Tag — Weihnachtszug mit der Dampflok 24 001 nach Neelville · Bahnhof – Neelville · Verkehrsbetriebe · *beweglich* · für alle
 - Dezember — Nikolauszug mit dem Nikolaus an Bord · Bahnhof – Neelville · Verkehrsbetriebe · *fest* · für Familien
-- Lowena Tregear (23), Heizerin in Ausbildung — hat sich nach ihrer ersten Fahrt im Weihnachtszug beworben.
+- Der Dampfzug, der Weihnachtszug und der Nikolauszug nach Neelville stehen in Kapitel 2.
 
 ## Verbunden mit
-- [[Firbrooker Verkehrsbetriebe]] · [[Neelville]]
+- [[Firbrooker Verkehrsbetriebe]] · [[Neelville]] · [[Nikolaustag]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -35,6 +36,7 @@ Weihnachtszug mit der Dampflok 24 001 nach Neelville
   - [[Stadtbuch#Zu Neelville: freundlich, mit altem Spott]]
 - [[Terminkalender]]
   - [[Terminkalender#Dezember]]
+  - [[Terminkalender#4 · Neelville]]
 - [[Themenband_Kitas]]
   - [[Themenband_Kitas#6 · Alltag und Jahreslauf]]
 - [[Themenband_Nahverkehr]]

@@ -1,5 +1,6 @@
 ---
 typ: fest
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["6. Dezember"]
 wann: "Nikolaustag"
@@ -26,7 +27,7 @@ Nikolaustag: Fest des Patrons, Gottesdienst, ganzes Hauptgeläut, Glockenspiel �
 - Dezember, Nikolaustag — Fest des Patrons: Gottesdienst, das ganze Hauptgeläut, Glockenspiel „Lasst uns froh und munter sein“ · Kathedrale · Kathedrale · *fest* · für alle
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]]
+- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Bischof Cormac]] · [[Nikolausaktion der Malteser]]
 
 ## Fundstellen
 - [[Terminregister]]

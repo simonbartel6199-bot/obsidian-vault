@@ -1,5 +1,6 @@
 ---
 typ: fest
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Terminregister"]
@@ -20,7 +21,7 @@ Tag der offenen Tür im Heizkraftwerk
 - Letzter Samstag im Oktober — Tag der offenen Tür im Heizkraftwerk · Heizkraftwerk, Isabeaustraße 31 · Stadtwerke · *formelbasiert* · für alle
 
 ## Verbunden mit
-- [[Stadtwerke]] · [[Heizkraftwerk (Tal)]] · [[Isabeaustraße]]
+- [[Stadtwerke]] · [[Heizkraftwerk (Tal)]] · [[Isabeaustraße]] · [[Gwenaëlle McCarthy]]
 
 ## Fundstellen
 - [[Terminregister]]

@@ -1,5 +1,6 @@
 ---
 typ: straße
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Candlewick]]"]
@@ -57,6 +58,9 @@ Hauptstraße am Nordufer, 8 m
   - [[Organisationsband_Rettungsdienst#NKTW in den Dörfern]]
 - [[Stadtband]]
   - [[Stadtband#Umland]]
+- [[Terminkalender]]
+  - [[Terminkalender#Laufend]]
+  - [[Terminkalender#Im Jahr]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
 - [[Themenband_Gesundheitsversorgung]]

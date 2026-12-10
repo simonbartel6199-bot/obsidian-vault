@@ -1,5 +1,6 @@
 ---
 typ: brauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "zweiter Samstag im September; dritter Samstag im September"
@@ -26,7 +27,7 @@ Almabtrieb der Ostalmen
 - Die Hauptstraße ist asphaltiert, weil Straßenbahn, Passbus und Almabtrieb über sie fahren; die Gehwege davor sind aus Steinplatten, vor dem Laden aus Holzbohlen.
 
 ## Verbunden mit
-- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Glenhaven]] · [[Ategnatastraße]] · [[Aubry-Ring]] · [[Esunertosplatz]] · [[Herluinstraße]] · [[Matugenaplatz]] · [[Neelville]] · [[Sommerweiden]] · [[Warmes Land]] · [[Sorcha Dawe]] · [[Colm Ó Laoghaire]] · [[Mylène Paradis]] · [[Rowan Paradis]]
+- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Glenhaven]] · [[Ategnatastraße]] · [[Aubry-Ring]] · [[Esunertosplatz]] · [[Herluinstraße]] · [[Matugenaplatz]] · [[Neelville]] · [[Sommerweiden]] · [[Warmes Land]] · [[Sorcha Dawe]] · [[Colm Ó Laoghaire]] · [[Mylène Paradis]] · [[Rowan Paradis]] · [[Almauftrieb]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -56,6 +57,7 @@ Almabtrieb der Ostalmen
   - [[Stadtbuch#Ein Herbsttag · der Bauer vom Kartoffelhof]]
 - [[Terminkalender]]
   - [[Terminkalender#September]]
+  - [[Terminkalender#Im Jahr]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#4 · Glenhaven]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#5 · Neelville]]

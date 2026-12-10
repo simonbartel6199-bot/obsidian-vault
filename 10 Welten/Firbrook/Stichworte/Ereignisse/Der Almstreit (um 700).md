@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Almstreit"]
 zeit: "um 700"
@@ -22,7 +23,7 @@ Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirte
 - Dann teilt er die Almen mit Grenzsteinen, die Vorländer und Kesselleute gemeinsam setzen.
 
 ## Verbunden mit
-- Epoche: [[Brüder, Blüte und die dunklen Jahre (Epoche)]]
+- Epoche: [[Brüder, Blüte und die dunklen Jahre (Epoche)]] · [[Vorland]]
 - Personen: [[Fürst Moritasgos]] · [[Senovira]]
 
 ## Fundstellen

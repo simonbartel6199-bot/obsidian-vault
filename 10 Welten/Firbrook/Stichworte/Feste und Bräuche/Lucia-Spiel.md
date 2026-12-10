@@ -1,5 +1,6 @@
 ---
 typ: vereinsbrauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "das Heimspiel, das dem 13. Dezember am nächsten liegt; geht dem Nordlicht-Spiel vor, wenn beide auf dasselbe Spiel fallen"
@@ -20,7 +21,7 @@ Lucia-Spiel: Heimspiel im Lucia-Trikot
 - Dezember am nächsten liegt — Lucia-Spiel im Lucia-Trikot; geht dem Nordlicht-Spiel vor, wenn beide auf dasselbe Spiel fallen · Rosalie-Bouchard-Arena · Firbrook HK · *lose* · für alle mit Karte
 
 ## Verbunden mit
-- [[Firbrook HK]] · [[Arena (Unterstadt)]]
+- [[Firbrook HK]] · [[Arena (Unterstadt)]] · [[Nordlicht-Spiel]]
 
 ## Fundstellen
 - [[Terminregister]]

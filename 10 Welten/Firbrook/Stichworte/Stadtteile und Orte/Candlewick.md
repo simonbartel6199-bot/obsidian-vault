@@ -1,5 +1,6 @@
 ---
 typ: dorf
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: "[[Firbrook]]"
@@ -25,7 +26,7 @@ Candlewick wurde von den Enkeln der Ausgewanderten von 1817 gegründet, hoch obe
 - Anlageform: Straßendorf an einer kurzen Main Street, dahinter Wohnhäuser am Hang
 
 ## Verbunden mit
-- Straßen und Plätze: [[Cathal Street]] · [[Fenwick Square]] · [[Glück-auf-Weg]] · [[Lakeshore Walk]] · [[Main Street]] · [[Miners' Step]]
+- Straßen und Plätze: [[Cathal Street]] · [[Fenwick Square]] · [[Glück-auf-Weg]] · [[Lakeshore Walk]] · [[Main Street]] · [[Miners' Step]] · [[Nationalpark]] · [[Glenhaven]] · [[Miner's Lake]] · [[Cathal MacEachern]] · [[Luciafest in der Fischerwiek]] · [[Erntewagenfest]]
 - Organisationen: [[Candlewick HC]] · [[Freiwillige Feuerwehr Candlewick]] · [[Rettungsdienst der Stadt]] · [[Stadtverwaltung Firbrook]] · [[Stadtwerke]]
 - Bauwerke: [[Altes Bergwerk (Candlewick)]] · [[Candlewick am Miner's Lake]] · [[Feuerwehrhaus (Candlewick)]] · [[Hotel mit Saloon-Bar (Candlewick)]] · [[Kirche (Candlewick)]]
 
@@ -64,6 +65,8 @@ Candlewick wurde von den Enkeln der Ausgewanderten von 1817 gegründet, hoch obe
   - [[Ortsband_Glenhaven#Zu Candlewick: Verwandtschaft]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Zu Candlewick: klein und geliebt]]
+- [[Terminkalender]]
+  - [[Terminkalender#5 · Candlewick]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Die Holzkirche in Candlewick]]
 - [[Themenband_Vereine_und_Sport]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00349
 welt: "[[Firbrook]]"
 aliases: ["Ingrid Aasen", "FB-P-00349"]

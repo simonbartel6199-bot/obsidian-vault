@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00242
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00242"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem kleinen Markt am Anger
 
 ## Verbunden mit
-- [[Neelville]] · [[Eirik Hansen]] · [[Keno Johannsen]]
+- [[Neelville]] · [[Eirik Hansen]] · [[Keno Johannsen]] · [[Brieuc Van de Velde]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Gassen]]

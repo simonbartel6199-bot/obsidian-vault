@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00450
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00450"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Läutet mittags das Angelus, kennt jede Glocke am Ton und sitzt nach dem Aufschließen eine Viertelstunde allein im Langhaus, „damit die Kathedrale weiß, dass jemand da ist“
 
 ## Verbunden mit
-- [[Neustadt]] · [[Adelheid Pelletier]]
+- [[Neustadt]] · [[Adelheid Pelletier]] · [[Hauptplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

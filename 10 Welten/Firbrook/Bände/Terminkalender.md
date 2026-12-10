@@ -1,4 +1,4 @@
-# Terminkalender der Stadt Firbrook *(Entwurf)*
+# Terminkalender der Stadt Firbrook
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -508,7 +508,7 @@ Der Dampfzug, der Weihnachtszug und der Nikolauszug nach Neelville stehen in Kap
 
 ---
 
-## 5 · Candlewick *(Entwurf)*
+## 5 · Candlewick
 
 Das einzige Dorf im Tal, das im Advent mehr Gäste hat als im Sommer.
 

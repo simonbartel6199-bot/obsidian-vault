@@ -1,5 +1,6 @@
 ---
 typ: fest
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["24. Juni"]
 wann: "24. Juni"
@@ -22,7 +23,7 @@ Johannistag, Fest des Patrons, volles Geläut
 - Juni — Johannistag, Fest des Patrons, volles Geläut · Kloster · Abtei St.
 
 ## Verbunden mit
-- [[Abtei St. Johannes]]
+- [[Abtei St. Johannes]] · [[Johannifeier der Malteser]]
 
 ## Fundstellen
 - [[Terminregister]]

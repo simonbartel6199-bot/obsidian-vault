@@ -1,5 +1,6 @@
 ---
 typ: veranstaltung
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Adventsmarkt"]
 wann: "Adventswochenenden, Sa und So 11–20 Uhr"
@@ -21,7 +22,7 @@ Adventsmarkt mit Erzeugnissen aus dem Tal: Lebensmittel und Handwerk
 - Am Eannaplatz hat der Bäcker Schnee auf die Scheiben gemalt, der Blumenladen stellt Kränze vor die Tür, und hinten auf der Festwiese leuchten der Adventsmarkt und das Zelt des Zirkus; der Reiter auf dem Monument trägt bei Schnee seine weiße Mütze.
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Unterstadt]] · [[Leif Ketelsen]] · [[Morag Hamilton]] · [[Hugues Dion]] · [[Lorcan Brassard]] · [[Benoît MacRae]] · [[Alistair Cameron]] · [[Falko Burkhardt]] · [[Gero Witt]] · [[Karine Ouellet]] · [[Sergej Fährlich]] · [[Delyth Robertson]] · [[Màiri Charron]] · [[Gaël Dumont]] · [[Oonagh Bérubé]] · [[Padraig Lemay]] · [[Gráinne Turcotte]] · [[Iolo Asselin]] · [[Lisette Bouvier]] · [[Annaig Le Floch]]
+- [[Kirchacker]] · [[Unterstadt]] · [[Leif Ketelsen]] · [[Morag Hamilton]] · [[Hugues Dion]] · [[Lorcan Brassard]] · [[Benoît MacRae]] · [[Alistair Cameron]] · [[Falko Burkhardt]] · [[Gero Witt]] · [[Karine Ouellet]] · [[Sergej Fährlich]] · [[Delyth Robertson]] · [[Màiri Charron]] · [[Gaël Dumont]] · [[Oonagh Bérubé]] · [[Padraig Lemay]] · [[Gráinne Turcotte]] · [[Iolo Asselin]] · [[Lisette Bouvier]] · [[Annaig Le Floch]] · [[Adventszirkus]] · [[Eannaplatz]]
 
 ## Fundstellen
 - [[Terminregister]]

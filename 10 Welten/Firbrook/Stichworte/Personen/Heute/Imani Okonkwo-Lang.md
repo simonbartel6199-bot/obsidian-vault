@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00513
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00513"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - schlank, ovales Gesicht, kurze Afrohaare; Hebammenstudentin, kam über Morag MacLeod
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Morag MacLeod]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]

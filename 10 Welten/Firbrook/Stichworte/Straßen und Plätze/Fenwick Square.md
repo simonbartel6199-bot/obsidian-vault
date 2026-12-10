@@ -1,5 +1,6 @@
 ---
 typ: platz
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Candlewick]]"]
@@ -18,7 +19,7 @@ Platz in der Mitte der Main Street
 - Name nach: Hattie Fenwick, die 1880 das Hotel eröffnete
 
 ## Verbunden mit
-- [[Candlewick]] · [[Hattie Fenwick]] · [[Feuerwehrhaus (Candlewick)]] · [[Hotel mit Saloon-Bar (Candlewick)]]
+- [[Candlewick]] · [[Hattie Fenwick]] · [[Feuerwehrhaus (Candlewick)]] · [[Hotel mit Saloon-Bar (Candlewick)]] · [[Main Street]]
 
 ## Fundstellen
 - [[Ortsband_Candlewick]]
@@ -36,6 +37,9 @@ Platz in der Mitte der Main Street
   - [[Oeffentliches_Netz#3.3 · Candlewick]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Der Außenposten an der Main Street]]
+- [[Terminkalender]]
+  - [[Terminkalender#Laufend]]
+  - [[Terminkalender#Im Jahr]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
 - [[Themenband_Weihnachten_und_Advent]]

@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Morgenfeuerhütte"]
 liegt_in: ["[[Gebirge]]"]
@@ -20,7 +21,7 @@ Schutzhütte (Kategorie I) · Südosten am Blattrand, unter *Teine na Camhanaich
 - Morgenfeuerhütte (ca. 2.380 m): ein kleiner Anbau aus Holz als Holzlager an der Leeseite.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Schutzhütten (Gebirge)]] · [[Teine na Camhanaich]]
+- [[Gebirge]] · [[Schutzhütten (Gebirge)]] · [[Teine na Camhanaich]] · [[Rory MacAskill]] · [[Bergwacht]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

@@ -1,5 +1,6 @@
 ---
 typ: vereinsbrauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Lantern Express"]
 wann: "zweimal je Saison, ein Heim- und ein Auswärtsspiel"
@@ -26,7 +27,7 @@ Derby der Pässe gegen die Kilbrannan Rovers; zum Auswärtsspiel der Sonderzug �
 - Name: „Derby der Pässe“, nach den Bergpässen zwischen den beiden Städten; in Kilbrannan sagt man nur „das Spiel“.
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]] · [[Kilbrannan Rovers]]
+- [[Firbrook Athletic 1900]] · [[Kilbrannan Rovers]] · [[Giles Coady]] · [[Sonnenfeuer]] · [[Olivier Hay]] · [[Neustadt]] · [[Firbrook HK]] · [[Candlewick HC]]
 
 ## Fundstellen
 - [[Terminregister]]

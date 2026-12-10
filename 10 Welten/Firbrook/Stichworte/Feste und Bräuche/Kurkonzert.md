@@ -1,5 +1,6 @@
 ---
 typ: veranstaltung
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "im Sommer jeden Sonntag"
@@ -24,7 +25,7 @@ Kurkonzert im Musikpavillon
 - Zur Messe und zum Quellbock ins Kloster, sonntags zum Kurkonzert, zum Lauf an die Quelle, aufs Amt, ins Krankenhaus, zum Abschied auf den Friedhof.
 
 ## Verbunden mit
-- [[Kurpark (Klosterbrunn)]]
+- [[Kurpark (Klosterbrunn)]] · [[Mönchsufer]]
 
 ## Fundstellen
 - [[Terminregister]]

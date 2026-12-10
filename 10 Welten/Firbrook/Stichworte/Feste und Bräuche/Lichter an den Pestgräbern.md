@@ -1,5 +1,6 @@
 ---
 typ: brauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "Allerseelen, 2. November, abends"
@@ -26,7 +27,7 @@ Lichter an den Pestgräbern von 1566
 - Tabea Reinhardt (37), Pfarrerin der Feldkirche — kam vor sechs Jahren ins Tal; hält am Allerseelenabend die Andacht an den Pestgräbern und liest die Namen, die noch zu lesen sind. *(Buch der Menschen)*
 
 ## Verbunden mit
-- [[Die zweite Pest (1566)]] · [[Kirchacker]] · [[Sinéad Farrell]] · [[Ilka Vaughan]]
+- [[Die zweite Pest (1566)]] · [[Kirchacker]] · [[Sinéad Farrell]] · [[Ilka Vaughan]] · [[Ilan Cohen]] · [[Tabea Reinhardt]]
 
 ## Fundstellen
 - [[Terminregister]]

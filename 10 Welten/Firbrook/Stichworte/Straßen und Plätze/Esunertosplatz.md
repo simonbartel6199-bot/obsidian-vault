@@ -1,5 +1,6 @@
 ---
 typ: platz
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Glenhaven]]"]
@@ -33,6 +34,9 @@ Dorfplatz am Westende, an der Endhaltestelle
   - [[Natur-und-Klimaband#2.5 Schutzgebiete]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#3.1 · Glenhaven]]
+- [[Terminkalender]]
+  - [[Terminkalender#Laufend]]
+  - [[Terminkalender#Im Jahr]]
 - [[Terminregister]]
   - [[Terminregister#Herbst]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]

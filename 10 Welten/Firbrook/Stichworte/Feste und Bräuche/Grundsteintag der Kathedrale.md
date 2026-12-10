@@ -1,5 +1,6 @@
 ---
 typ: brauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Grundsteintag", "Viehtrieb über den Domplatz"]
 wann: "9. Mai, 12 Uhr; 9. Mai"
@@ -26,7 +27,7 @@ Grundsteintag der Kathedrale, die Iantumaraglocke läutet allein
 - Mai, 12 Uhr — Grundsteintag der Kathedrale, die Iantumaraglocke läutet allein · Kathedrale · Kathedrale · *fest* · für die ganze Neustadt hörbar
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]]
+- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Almauftrieb]] · [[Neustadt]]
 
 ## Fundstellen
 - [[Terminregister]]

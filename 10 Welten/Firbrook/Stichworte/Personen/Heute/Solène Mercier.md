@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00858
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00858"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - drei: an der De-la-Haye-Straße 13, am Proinsiasplatz 3, an der Herluinstraße 116
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Eamon Nolan]] · [[Frank Reich]] · [[Nadine Lemieux]] · [[Priya Kennedy]] · [[Tobias Seidel]]
+- [[Gartenfeld]] · [[Eamon Nolan]] · [[Frank Reich]] · [[Nadine Lemieux]] · [[Priya Kennedy]] · [[Tobias Seidel]] · [[Herluinstraße]] · [[De-la-Haye-Straße]] · [[Proinsiasplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]

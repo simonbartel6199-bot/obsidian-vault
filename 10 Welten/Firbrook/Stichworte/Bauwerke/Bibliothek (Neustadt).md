@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-17", "Bibliothek"]
 liegt_in: "[[Neustadt]]"

@@ -1,5 +1,6 @@
 ---
 typ: gewässer
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Lochan na Duilleig-bhàite"]
 liegt_in: ["[[Tal]]"]
@@ -21,7 +22,7 @@ Weiher, ca. 4,8 ha · Nordosten am Talrand
 - Fünf Bäche, ca. 4 m breit, mit Wasserfällen: Fallbrook vom Edelweißsee in den Seerosenweiher, Steinbach vom Nordosthang in den Seerosenweiher, Teapot Brook vom Miner's Lake in den Biberweiher (bei Glenhaven), Fir Brook vom Nordhang in den Froschweiher, Glacierbrook vom Glaciertarn in die Firwater.
 
 ## Verbunden mit
-- [[Tal]]
+- [[Tal]] · [[Gebirge]] · [[Edelweißsee]] · [[Miner's Lake]] · [[Glaciertarn]] · [[Biberweiher]] · [[Froschweiher]] · [[Fallbrook]] · [[Steinbach]] · [[Teapot Brook]] · [[Glenhaven]] · [[Fir Brook]] · [[Glacierbrook]] · [[Firwater]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

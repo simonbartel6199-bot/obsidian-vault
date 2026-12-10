@@ -1,5 +1,6 @@
 ---
 typ: straße
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Glenhaven]]"]
@@ -39,6 +40,8 @@ Hauptstraße, 8 m, von der Landstraße bis zur Passstraße
   - [[Oertliches_Netz_Glenhaven#1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Glenhaven#2.1 · Blandovikastraße]]
   - [[Oertliches_Netz_Glenhaven#Die drei Lodges]]
+- [[Terminkalender]]
+  - [[Terminkalender#Im Jahr]]
 - [[Themenband_Kitas]]
   - [[Themenband_Kitas#3 · Die Kitas in den Dörfern]]
 - [[Themenband_Weihnachten_und_Advent]]

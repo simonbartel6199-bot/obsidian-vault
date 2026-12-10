@@ -1,5 +1,6 @@
 ---
 typ: landschaft
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Gleann a' Ghiuthais"]
 liegt_in: ["[[Firbrook]]"]
@@ -22,7 +23,7 @@ Tal · das ganze Gebiet innerhalb der Grate, mit dem Warmen Land
 - Gebiet: das ganze Kartenblatt des Stadtplans, 24 × 24 km, mit Firglen (*Gleann a' Ghiuthais*): Sommerweiden, Stadt, Graten, Nationalpark, Sonnenfenster und Warmem Land.
 
 ## Verbunden mit
-- [[Firbrook]]
+- [[Firbrook]] · [[Firwater]] · [[Fir Brook]] · [[Nationalpark]]
 - Teile: [[Sommerweiden]] · [[Sonnenfenster]] · [[Warmes Land]]
 
 ## Fundstellen
@@ -46,6 +47,8 @@ Tal · das ganze Gebiet innerhalb der Grate, mit dem Warmen Land
   - [[Ortsband_Neelville#Was das Dorf selbst hat]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Steckbrief]]
+- [[Terminkalender]]
+  - [[Terminkalender#Laufend]]
 - [[Themenband_Kultur_und_Medien]]
   - [[Themenband_Kultur_und_Medien#3 · Säle und Bühnen]]
   - [[Themenband_Kultur_und_Medien#13 · Wer trägt und bezahlt]]

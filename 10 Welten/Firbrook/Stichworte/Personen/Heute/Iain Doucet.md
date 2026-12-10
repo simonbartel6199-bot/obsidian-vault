@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00501
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00501"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Blandovikastraße (GF DK-07)
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Bryony Mercer]] · [[Fiona Landry]]
+- [[Glenhaven]] · [[Bryony Mercer]] · [[Fiona Landry]] · [[Gasthäuser mit Frühstückspension (Glenhaven)]] · [[Blandovikastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]

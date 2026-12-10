@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "1591–1597"
@@ -22,7 +23,7 @@ Die Hexenprozesse: Nach Missernten und Viehsterben werden Frauen aus dem Vorland
 - Die Zwölfte ist Morven, eine Hebamme aus dem Kessel, die halb Vorland und Kessel auf die Welt geholt hat, Kelten wie Normannen.
 
 ## Verbunden mit
-- Epoche: [[Die frühe Neuzeit (Epoche)]]
+- Epoche: [[Die frühe Neuzeit (Epoche)]] · [[Vorland]]
 - Personen: [[Abt Ignace]] · [[Mathieu]] · [[Morven]]
 
 ## Fundstellen

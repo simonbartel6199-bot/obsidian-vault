@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00412
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00412"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Vermisst die Schule oben und besucht Eilidh Gunn jeden Freitag nach dem Bus
 
 ## Verbunden mit
-- [[Candlewick]] · [[Lachlan Weir]] · [[Sinéad Kearney]]
+- [[Candlewick]] · [[Lachlan Weir]] · [[Sinéad Kearney]] · [[Eilidh Gunn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hang]]

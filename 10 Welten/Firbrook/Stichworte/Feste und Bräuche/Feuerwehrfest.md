@@ -1,5 +1,6 @@
 ---
 typ: fest
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "2. Wochenende im Juli, Samstag und Sonntag ab 11:00"
@@ -23,7 +24,7 @@ Feuerwehrfest
 - Samstag im Juli und der Sonntag danach, ab 11 Uhr — Feuerwehrfest · Marktplatz · Feuerwehr · *formelbasiert* · für alle
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Feuerwache (Kirchacker)]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Feuerwache (Kirchacker)]] · [[Tag der offenen Tür der Feuerwehr]]
 
 ## Fundstellen
 - [[Terminregister]]
