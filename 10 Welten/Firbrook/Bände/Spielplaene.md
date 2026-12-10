@@ -65,20 +65,20 @@
 
 | Runde | Tag | Datum | Gegner und Ort |
 |---|---|---|---|
-| Sechzehntelfinale | Di/Mi | 25./26.08.2026 | nach Auslosung; Heimrecht beim Regionalligisten |
-| Achtelfinale | Di/Mi | 27./28.10.2026 | nach Auslosung; Heimrecht beim Regionalligisten |
-| Viertelfinale | Di/Mi | 02./03.02.2027 | nach Auslosung; Heimrecht beim Regionalligisten |
-| Halbfinale | Di/Mi | 02./03.03.2027 | nach Auslosung; Heimrecht beim Regionalligisten |
+| Sechzehntelfinale | Di/Mi | 25./26.08.2026 | nach Auslosung; gegen einen Regionalligisten spielt Athletic auswärts |
+| Achtelfinale | Di/Mi | 27./28.10.2026 | nach Auslosung; gegen einen Regionalligisten spielt Athletic auswärts |
+| Viertelfinale | Di/Mi | 02./03.02.2027 | nach Auslosung; gegen einen Regionalligisten spielt Athletic auswärts |
+| Halbfinale | Di/Mi | 02./03.03.2027 | nach Auslosung; gegen einen Regionalligisten spielt Athletic auswärts |
 | Finale | Sa | 17.04.2027 | im Stadion in Halbrook |
 
 #### Playoffs der NFL
 
 | Runde | Tag | Datum | Ort |
 |---|---|---|---|
-| Viertelfinale, Hinspiel | Sa/So | 24./25.04.2027 | Rückspiel beim Besserplatzierten |
-| Viertelfinale, Rückspiel | Sa/So | 01./02.05.2027 | Rückspiel beim Besserplatzierten |
-| Halbfinale, Hinspiel | Sa/So | 08./09.05.2027 | Rückspiel beim Besserplatzierten |
-| Halbfinale, Rückspiel | Sa/So | 15./16.05.2027 | Rückspiel beim Besserplatzierten |
+| Viertelfinale, Hinspiel | Sa/So | 24./25.04.2027 | beim Schlechterplatzierten |
+| Viertelfinale, Rückspiel | Sa/So | 01./02.05.2027 | beim Besserplatzierten |
+| Halbfinale, Hinspiel | Sa/So | 08./09.05.2027 | beim Schlechterplatzierten |
+| Halbfinale, Rückspiel | Sa/So | 15./16.05.2027 | beim Besserplatzierten |
 | Finale | Sa | 29.05.2027 | im Stadion in Stonehaven |
 
 #### Firbrook Athletic Frauen, WFC
@@ -157,20 +157,20 @@
 
 | Runde | Tag | Datum | Gegner und Ort |
 |---|---|---|---|
-| Sechzehntelfinale | Di/Mi | 24./25.08.2027 | nach Auslosung; Heimrecht beim Regionalligisten |
-| Achtelfinale | Di/Mi | 26./27.10.2027 | nach Auslosung; Heimrecht beim Regionalligisten |
-| Viertelfinale | Di/Mi | 01./02.02.2028 | nach Auslosung; Heimrecht beim Regionalligisten |
-| Halbfinale | Di/Mi | 29.02./01.03.2028 | nach Auslosung; Heimrecht beim Regionalligisten |
+| Sechzehntelfinale | Di/Mi | 24./25.08.2027 | nach Auslosung; gegen einen Regionalligisten spielt Athletic auswärts |
+| Achtelfinale | Di/Mi | 26./27.10.2027 | nach Auslosung; gegen einen Regionalligisten spielt Athletic auswärts |
+| Viertelfinale | Di/Mi | 01./02.02.2028 | nach Auslosung; gegen einen Regionalligisten spielt Athletic auswärts |
+| Halbfinale | Di/Mi | 29.02./01.03.2028 | nach Auslosung; gegen einen Regionalligisten spielt Athletic auswärts |
 | Finale | Sa | 15.04.2028 | im Stadion in Glenrowan |
 
 #### Playoffs der NFL
 
 | Runde | Tag | Datum | Ort |
 |---|---|---|---|
-| Viertelfinale, Hinspiel | Sa/So | 22./23.04.2028 | Rückspiel beim Besserplatzierten |
-| Viertelfinale, Rückspiel | Sa/So | 29./30.04.2028 | Rückspiel beim Besserplatzierten |
-| Halbfinale, Hinspiel | Sa/So | 06./07.05.2028 | Rückspiel beim Besserplatzierten |
-| Halbfinale, Rückspiel | Sa/So | 13./14.05.2028 | Rückspiel beim Besserplatzierten |
+| Viertelfinale, Hinspiel | Sa/So | 22./23.04.2028 | beim Schlechterplatzierten |
+| Viertelfinale, Rückspiel | Sa/So | 29./30.04.2028 | beim Besserplatzierten |
+| Halbfinale, Hinspiel | Sa/So | 06./07.05.2028 | beim Schlechterplatzierten |
+| Halbfinale, Rückspiel | Sa/So | 13./14.05.2028 | beim Besserplatzierten |
 | Finale | Sa | 27.05.2028 | im Stadion in Port Lismore |
 
 #### Firbrook Athletic Frauen, WFC
