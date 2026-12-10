@@ -19,7 +19,7 @@ Gasse nach Nordwesten
 - Name nach: den Verschleppten des Raben
 
 ## Verbunden mit
-- [[Neelville]] · [[Sportplatz mit Vereinsheim (Neelville)]]
+- [[Neelville]]
 
 ## Fundstellen
 - [[Ortsband_Neelville]]
@@ -28,8 +28,6 @@ Gasse nach Nordwesten
   - [[Ortsband_Neelville#Adressen]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#SV Neelville]]
-- [[Gebaeudefuehrer]]
-  - [[Gebaeudefuehrer#DV-06 · Sportplatz mit Vereinsheim · C]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#5 · Neelville]]
 - [[Themenband_Wirtschaft_und_Handel]]

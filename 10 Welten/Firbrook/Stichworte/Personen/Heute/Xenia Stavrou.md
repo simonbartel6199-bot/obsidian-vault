@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - kam als junge Köchin für eine Saison in die Lodges und blieb; führt seit 2009 die Gaststätte am Sportplatz
 - Kocht nach jedem Heimspiel ein Blech Pastitsio für beide Mannschaften und kennt die Tabelle der Liga besser als der Trainer
-- Will ihre Mutter einmal zu einem Heimspiel ins Tal holen. *(Entwurf)*
+- Will ihre Mutter einmal zu einem Heimspiel ins Tal holen
 
 ## Verbunden mit
 - [[Glenhaven]]

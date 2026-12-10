@@ -19,7 +19,7 @@ Hauptstraße, 8 m, von der Landstraße bis zur Passstraße
 - Benannt nach: Blandovika, die 842 bis 858 die Wege zum Kessel mit Steinwällen sperrte
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Blandovika]] · [[Gasthäuser mit Frühstückspension (Glenhaven)]] · [[Kirche mit Kirchhof (Glenhaven)]] · [[Rathaus (Glenhaven)]] · [[Sportplatz mit Vereinsheim (Glenhaven)]]
+- [[Glenhaven]] · [[Blandovika]] · [[Gasthäuser mit Frühstückspension (Glenhaven)]] · [[Kirche mit Kirchhof (Glenhaven)]] · [[Rathaus (Glenhaven)]]
 
 ## Fundstellen
 - [[Ortsband_Glenhaven]]
@@ -38,7 +38,6 @@ Hauptstraße, 8 m, von der Landstraße bis zur Passstraße
   - [[Gebaeudefuehrer#DK-02 · Kirche mit Kirchhof · C]]
   - [[Gebaeudefuehrer#DK-03 · Rathaus · C]]
   - [[Gebaeudefuehrer#DK-07 · Gasthäuser mit Frühstückspension · C]]
-  - [[Gebaeudefuehrer#DK-08 · Sportplatz mit Vereinsheim · C]]
 - [[Oertliches_Netz_Glenhaven]]
   - [[Oertliches_Netz_Glenhaven#1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Glenhaven#2.1 · Blandovikastraße]]

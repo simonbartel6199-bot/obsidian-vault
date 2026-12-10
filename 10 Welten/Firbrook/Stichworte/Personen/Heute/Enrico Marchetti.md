@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - hat den Holzofen hinter dem Heim selbst gemauert und backt darin sonntags Brot für halb Neelville; spielt Tenorhorn in der Blaskapelle
-- Steht bei den Alten Herren im Tor und will einmal gegen die SG aus dem Kessel gewinnen. *(Entwurf)*
+- Steht bei den Alten Herren im Tor und will einmal gegen die SG aus dem Kessel gewinnen
 
 ## Verbunden mit
 - [[Neelville]]

@@ -157,7 +157,7 @@ Im trockenen Sommer wandert ein Waldbrand vom Osthang auf das Dorf zu. Wehrleite
 | evangelische Pfarrkirche | Anger (GF DV-02) | Pfarrerin Ylva Rousseau (41) |
 | Kita | Néelring, nördlich des Matugenaplatzes an der Ecke zur Burggasse | Jonna Garnier (37) |
 | Café und Restaurant mit Gastgarten | Anger (GF DV-05) | Mireille Vidal (60) |
-| Sportplatz des SV Neelville mit Vereinsheim und Trattoria Marchetti *(Entwurf)* | am Ende der Rabengasse (GF DV-06) | SV: Brice Fleury (55); Trattoria: Enrico Marchetti (52) |
+| Sportplatz des SV Neelville mit Vereinsheim und Trattoria Marchetti | am Ende der Rabengasse | SV: Brice Fleury (55); Trattoria: Enrico Marchetti (52) |
 | Zwei Hofläden mit Käse, Milch, Eiern, Fleisch und Obst | an zwei der fünf Bauernhöfe (GF DV-01) | Marit Ek (48), Florent Masson (41) |
 | Tankstelle mit Ladesäulen und kleinem Laden für den täglichen Bedarf | an der Bundesstraße östlich des Dorfs | Ben Zin |
 | Filiale der Sparkasse Firglen mit Geldautomat | Anger | Sparkasse Firglen, Hauptstelle am Hauptplatz |
@@ -184,7 +184,7 @@ Hausnummern wechselseitig, links ungerade, rechts gerade, vom Dorfplatz aus aufs
 |---|---|
 | Rathaus (DV-03) | Matugenaplatz 5 |
 | Café und Restaurant (DV-05) | Matugenaplatz 8 |
-| Sportplatz mit Vereinsheim (DV-06) *(Entwurf)* | Rabengasse 24 |
+| Sportplatz mit Vereinsheim | Rabengasse 24 |
 | Kirche (DV-02) | Matugenaplatz 12 |
 | Feuerwehrhaus (DV-04) | Matugenaplatz 18 |
 | Kita | Néelring 11 |
@@ -288,7 +288,7 @@ Die Menschen von Neelville stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Gassen | Clémence Brion (28), Lehrerin am MacCorquodale-Gymnasium |
 | Gassen | Benoît Lévesque (54), Leiter der Diakoniestation im Tal |
 | Gassen | Brice Fleury (55), Landmaschinenmechaniker, Vorsitzender des SV Neelville |
-| Gassen | Enrico Marchetti (52), Wirt der Trattoria Marchetti im Vereinsheim *(Entwurf)* |
+| Gassen | Enrico Marchetti (52), Wirt der Trattoria Marchetti im Vereinsheim |
 | Höfe | Marit Ek (48), Hofladen Ek |
 | Höfe | Ole Ek (52), Bauer |
 | Höfe | Gunnar Ek (79), Altbauer |

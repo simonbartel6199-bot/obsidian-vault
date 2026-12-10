@@ -4529,31 +4529,9 @@ Stufe G: 5 · Stufe A: 16 · Stufe B: 14 · Stufe C: 13 · Stufe E: 19 · zusamm
 - **Zierrat:** geschnitzte Schilder an Ketten unter der Veranda, Laternen aus Schmiedeeisen an jeder Stütze, Blumenkästen an beiden Geschossen, Hirschgeweih über dem Zwerchgiebel.
 
 
-### DK-08 · Sportplatz mit Vereinsheim · **C** *(Entwurf)*
-
-*Baujahre 1949 und 1962 · Vereinsheim im Rustikalstil, Feldstein und Rundholz wie die Lodges · Glenhaven, nordöstlich vor dem Dorf jenseits des Waldgürtels, an der Blandovikastraße Richtung Pilgrims Pass, ca. 1.010 m · Blandovikastraße 35*
-
-**Adresse:** Blandovikastraße 35
-
-**Geschichte**
-- **1949 · Der Platz:** Die Ortsgemeinde gibt dem neuen SV Glenhaven die Wiese jenseits des Waldgürtels; die Mitglieder ebnen sie von Hand und säen den Rasen.
-- **1962 · Das Vereinsheim:** Die Mitglieder bauen das Heim selbst, nach dem Vorbild der Lodges an der Blandovikastraße.
-- **1978 · Die Spielgemeinschaft:** Mit Candlewick wird es das Heim der SG; über der Tür hängen seitdem zwei Schilder mit den Namen beider Dörfer.
-- **Heute:** Platz der SG Glenhaven-Candlewick; im Vereinsheim die Taverne Stavrou.
-
-- **Platz:** Rasen, Spielfeld **105 × 68 m**, Anlage **ca. 115 × 78 m**, längs West–Ost; rundum ein Geländer aus Rundholz, an der Längsseite zum Heim drei Stufen aus Feldstein als Stehplätze; Tore aus Aluminium, die Netze im Winter abgenommen.
-- **Vereinsheim:** **30 × 14 m**, traufständig zum Platz, die Rückseite zur Straße; Erdgeschoss und Dachgeschoss unter Satteldach (**40°**); Traufe **3,5 m**, First **ca. 9,5 m**.
-- **Wände:** Sockel aus Feldstein, darüber honigbraun lasierte Rundstämme mit vorstehenden Eckköpfen; Giebel mit senkrechter Bretterschalung und Zierschnitt.
-- **Innen:** im Westteil zwei Umkleiden für Heim und Gäste mit Duschen, ein Raum für die Schiedsrichter und ein Geräteraum; im Ostteil die Gaststätte mit Gastraum für rund **50** Gäste, Theke und Küche; im Dachgeschoss der Vereinsraum mit den Pokalen.
-- **Terrasse:** zum Platz über die ganze Länge, **30 × 4 m**, überdacht, auf Rundholzstützen mit Kopfbändern aus Astgabeln; Tische und Bänke aus Lärche.
-- **Dach:** Zedernschindeln; am Ostgiebel ein Kamin aus Feldstein für den Ofen im Gastraum.
-- **Fenster:** Sprossenfenster mit dunkelgrünen Klappläden, Blumenkästen an der Terrasse.
-- **Zierrat:** geschnitztes Schild „SG Glenhaven-Candlewick“ unter dem Zwerchgiebel, Laternen aus Schmiedeeisen an den Stützen, über der Theke eine Grubenlampe aus Candlewick.
-- **Zufahrt:** **ca. 25 m** von der Blandovikastraße, Parkstreifen an der Straße; bis zum Dorfrand **ca. 300 m** durch den Waldgürtel.
-
 ## Abschluss Teil 2
 
-Stufe C: 7 · Stufe E: 1 · zusammen 8 Einträge.
+Stufe C: 6 · Stufe E: 1 · zusammen 7 Einträge.
 
 # Teil 3 · Neelville (Arbeitskürzel DV)
 
@@ -4681,30 +4659,9 @@ Stufe C: 7 · Stufe E: 1 · zusammen 8 Einträge.
 - **Zierrat:** schmiedeeiserner Wirtshausausleger mit vergoldetem Schild über dem Eingang, Laternen aus Schmiedeeisen, geschnitzte Pfettenköpfe, Lärchenschindeln auf dem Dach.
 
 
-### DV-06 · Sportplatz mit Vereinsheim · **C** *(Entwurf)*
-
-*Baujahre 1926 und 1953 · Vereinsheim als alpenländisches Haus, gemauertes Erdgeschoss mit Lüftlmalerei, Obergeschoss aus Lärche · Neelville, nordwestlich vor dem Dorf am Ende der Rabengasse, ca. 860 m · Rabengasse 24*
-
-**Adresse:** Rabengasse 24
-
-**Geschichte**
-- **1926 · Der Platz:** Mit der Gründung des SV Neelville legen die Mitglieder auf der Wiese am Ende der Rabengasse einen Platz mit roter Erde an, der bei jedem Wetter bespielbar ist.
-- **1953 · Das Vereinsheim:** gebaut wie die Häuser am Anger, mit gemauertem Erdgeschoss und Holz darüber; die Lüftlmalerei kommt 1954 dazu.
-- **Heute:** Platz des SV Neelville; im Vereinsheim die Trattoria Marchetti.
-
-- **Platz:** rote Erde (Tenne), Spielfeld **100 × 64 m**, Anlage **ca. 110 × 74 m**, längs West–Ost; rundum ein grün gestrichenes Geländer aus Stahlrohr, an der Ostseite zum Heim eine Reihe Bänke unter Linden.
-- **Vereinsheim:** **30 × 14 m**, traufständig zum Platz mit der Front nach Westen; Erdgeschoss und Obergeschoss unter flachem Satteldach (**25°**) mit **1,5 m** Überstand; Traufe **6,5 m**, First **ca. 9,5 m**.
-- **Erdgeschoss:** weiß verputzt über Bruchsteinsockel, mit Lüftlmalerei: gemalte Fensterumrahmungen, Ranken und über der Tür in einer gemalten Kartusche ein Torwart, der sich nach dem Ball streckt.
-- **Obergeschoss:** Blockbohlen aus Lärche, an der Front ein Balkon mit geschnitzten Brettern über die ganze Länge.
-- **Innen:** im Nordteil zwei Umkleiden für Heim und Gäste mit Duschen, ein Raum für die Schiedsrichter und ein Geräteraum; im Südteil die Gaststätte mit Gastraum für rund **60** Gäste, Theke und Küche; im Obergeschoss der Vereinsraum.
-- **Terrasse:** zum Platz über die ganze Länge, **30 × 4 m**, mit Kies und Lattenzaun; hinter dem Heim ein gemauerter Holzofen.
-- **Fenster:** Sprossenfenster mit grün-weiß geflammten Klappläden wie am Anger, Geranien in Kästen am Balkon.
-- **Zierrat:** schmiedeeiserner Ausleger mit dem Wappenschild des Vereins über der Tür, Laternen aus Schmiedeeisen, Lärchenschindeln auf dem Dach.
-- **Zufahrt:** Weg **ca. 75 m** vom Ende der Rabengasse; bis zum Anger **ca. 300 m**.
-
 ## Abschluss Teil 3
 
-Stufe C: 5 · Stufe E: 1 · zusammen 6 Einträge.
+Stufe C: 4 · Stufe E: 1 · zusammen 5 Einträge.
 
 # Teil 4 · Candlewick (Arbeitskürzel BS)
 
@@ -4943,13 +4900,11 @@ Stufe C: 4 · Stufe E: 1 · zusammen 5 Einträge.
 | DK-05 | Café und Restaurant | C | Glenhaven, Ortslage |
 | DK-06 | Tante-Emma-Laden | C | Glenhaven, Ortslage |
 | DK-07 | Gasthäuser mit Frühstückspension | C | Glenhaven, Ortslage |
-| DK-08 | Sportplatz mit Vereinsheim *(Entwurf)* | C | Glenhaven, vor dem Dorf |
 | DV-01 | Das Bauerndorf mit seinen Bauernhöfen und Hofläden | E | Neelville, Ortslage |
 | DV-02 | Kirche mit Kirchhof | C | Neelville, Ortslage |
 | DV-03 | Rathaus | C | Neelville, Ortslage |
 | DV-04 | Feuerwehrhaus | C | Neelville, Ortslage |
 | DV-05 | Café und Restaurant | C | Neelville, Ortslage |
-| DV-06 | Sportplatz mit Vereinsheim *(Entwurf)* | C | Neelville, vor dem Dorf |
 | BS-01 | Candlewick am Miner's Lake | E | Candlewick, Ortslage |
 | BS-02 | Altes Bergwerk | C | Candlewick, Ortslage |
 | BS-03 | Kirche | C | Candlewick, Ortslage |

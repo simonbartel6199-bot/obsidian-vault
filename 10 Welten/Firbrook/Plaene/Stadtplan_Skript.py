@@ -485,7 +485,7 @@ P = dict(gruen="#5f8a4a", hgruen="#8fa87a", wasser="#2f6b9e", kontur="#2a2622", 
          rot="#8a1216", ziegel_h="#c07a52", acker="#d6cc9c", fels="#a9a396", firn="#e9eff1")
 out = []
 # Entwurfsvermerk nur für noch offene Gegenstände (Simon, 07.12.2026: Bestätigtes trägt keinen Entwurfsvermerk)
-_ENTWURF_OFFEN = (lambda k: "Sportplatz" in k or "Vereinsheim SG" in k or "Vereinsheim SV" in k)   # offen: Sportplätze der Dörfer (10.12.2026)
+_ENTWURF_OFFEN = (lambda k: False)   # derzeit nichts offen; offene Gegenstände hier eintragen
 def _ohne_entwurf(m):
     k = m.group(0)
     if _ENTWURF_OFFEN(k): return k
@@ -5345,7 +5345,7 @@ _bs2 = _bs1 + _bt * 10; _bs3 = _bs1 - _bt * 10
 w(f'<path d="M{_bs2[0]:.1f},{_bs2[1]:.1f} L{_bs3[0]:.1f},{_bs3[1]:.1f}" stroke="#8a6a44" stroke-width="2.5"/><!-- Steg Ruderclub Firwater ca. 20 m (Entwurf) -->')
 txt(_bc[0] + 25, _bc[1] - 18, "Bootshaus Ruderclub", 11, P["schrift"], anchor="start")
 print("BOOTSHAUS", round(_bc[0]), round(_bc[1]))
-# ---- Sportplätze der Dörfer (Entwurf, 10.12.2026): je ein Platz mit Vereinsheim (Umkleiden und Gaststätte) am Dorfrand; Glenhaven Rasen, Neelville rote Erde ----
+# ---- Sportplätze der Dörfer (bestätigt 10.12.2026): je ein Platz mit Vereinsheim (Umkleiden und Gaststätte) am Dorfrand; Glenhaven Rasen, Neelville rote Erde ----
 SPORTPLAETZE = {}
 def _sportplatz(nm, cx, cy, rot, feld_l, feld_b, belag, f_belag, heim_c, heim_rot, zuf):
     _an = rect(cx, cy, feld_l + 10, feld_b + 10, rot)

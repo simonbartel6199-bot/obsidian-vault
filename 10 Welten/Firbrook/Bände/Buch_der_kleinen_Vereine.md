@@ -86,7 +86,7 @@ Der kleine Verein der Stadt, gegründet von Arbeitern, die bei Athletic nicht un
 | **Name** | Spielgemeinschaft Glenhaven-Candlewick |
 | **Gegründet** | 1949 als SV Glenhaven; seit 1978 Spielgemeinschaft mit Candlewick |
 | **Mitglieder** | rund 120 |
-| **Ort** | Sportplatz mit Rasen vor dem Dorf, Blandovikastraße 35; Vereinsheim mit Umkleiden und der Taverne Stavrou (GF DK-08) *(Entwurf)* |
+| **Ort** | Sportplatz mit Rasen vor dem Dorf, Blandovikastraße 35; Vereinsheim mit Umkleiden und der Taverne Stavrou |
 | **Vorsitz** | **Keren Gauvin** (42), Vermessungstechnikerin im Bauamt der Stadt; kreidet die Linien des Platzes selbst ab, mit dem Maßband ihres Amtes |
 | **Mannschaften** | eine Herrenmannschaft und eine Altherrenmannschaft; Jugend in allen Altersklassen von den Bambini bis zur A-Jugend |
 | **Liga** | unterste Amateurklasse in den Ligen des Vorlands |
@@ -101,7 +101,7 @@ Die beiden Dörfer spielen im Eishockey seit jeher in einer Mannschaft; seit 197
 | **Name** | SV Neelville |
 | **Gegründet** | 1926 |
 | **Mitglieder** | rund 150 |
-| **Ort** | Sportplatz mit roter Erde am Ende der Rabengasse, Rabengasse 24; Vereinsheim mit Umkleiden und der Trattoria Marchetti (GF DV-06) *(Entwurf)* |
+| **Ort** | Sportplatz mit roter Erde am Ende der Rabengasse, Rabengasse 24; Vereinsheim mit Umkleiden und der Trattoria Marchetti |
 | **Vorsitz** | **Brice Fleury** (55), Landmaschinenmechaniker; war dreißig Jahre Torwart der Reserve und mäht den Platz mit einem Traktor, den er selbst wieder aufgebaut hat |
 | **Mannschaften** | eine Herrenmannschaft und eine Altherrenmannschaft; Jugend in allen Altersklassen von den Bambini bis zur A-Jugend |
 | **Liga** | unterste Amateurklasse in den Ligen des Vorlands |
