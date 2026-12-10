@@ -86,7 +86,7 @@
 
 **1. Samstag im Monat, Oktober bis März, 20 Uhr — Ceilidh** · Saal der Stadtpfeifer, Musikschule (ST-18) · Gälische Gesellschaft Firbrook · *formelbasiert* · für alle, die tanzen wollen
 
-**1. Samstag im Monat, April bis Oktober, 8–14 Uhr — Flohmarkt** · Speicherufer · Stadt, Amt 80 · *formelbasiert* · für alle *(Entwurf)*
+**1. Samstag im Monat, April bis Oktober, 8–14 Uhr — Flohmarkt** · Speicherufer · Stadt, Amt 80 · *formelbasiert* · für alle
 
 **2. Donnerstag im Monat, Oktober bis März, 19:30 Uhr — Lesung** · Lesesaal der Stadtbibliothek (ST-17) · Stadtbibliothek · *formelbasiert* · für alle
 
@@ -178,9 +178,9 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **2. Samstag im Februar — Vereinsmeisterschaft im Skifahren** · Pisten am Hausberg (ST-46) · SC Firbrook · *formelbasiert* · für alle, die zuschauen
 
-**Fastnachtssamstag (31. Januar bis 6. März), 20 Uhr — Fastnachtsball** · Kurhaus, großer Saal (ST-59) · Stadt, Amt 40 · *beweglich* · für alle mit Karte *(Entwurf)*
+**Fastnachtssamstag (31. Januar bis 6. März), 20 Uhr — Fastnachtsball** · Kurhaus, großer Saal (ST-59) · Stadt, Amt 40 · *beweglich* · für alle mit Karte
 
-**Fastnachtssonntag (1. Februar bis 7. März), 14:11 Uhr — Fastnachtsumzug vom Untertor durch die Neustadt zum Hauptplatz** · Neustadt · Stadt, Amt 40 · *beweglich* · für alle *(Entwurf)*
+**Fastnachtssonntag (1. Februar bis 7. März), 14:11 Uhr — Fastnachtsumzug vom Untertor durch die Neustadt zum Hauptplatz** · Neustadt · Stadt, Amt 40 · *beweglich* · für alle
 
 **Fastnachtsdienstag (3. Februar bis 9. März), 15 Uhr — Kinderfasching** · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · TV Firbrook 1848 · *beweglich* · für Kinder
 
@@ -232,7 +232,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **30. April, abends — Beltane-Feuer** · Wiesen am Burghügel · Gälische Gesellschaft Firbrook · *fest* · für alle
 
-**30. April, 20 Uhr — Tanz in den Mai** · Kurhaus, großer Saal (ST-59) · Stadt, Amt 80 · *fest* · für alle mit Karte *(Entwurf)*
+**30. April, 20 Uhr — Tanz in den Mai** · Kurhaus, großer Saal (ST-59) · Stadt, Amt 80 · *fest* · für alle mit Karte
 
 ### Mai
 
@@ -266,7 +266,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Letzter Samstag im Mai — Tag des Handwerks mit Kunsthandwerkermarkt; die Werkstätten stehen offen** · Gassen der Neustadt · Handwerkerinnen und Handwerker der Gassen, Amt 80 · *formelbasiert* · für alle
 
-**Letzter Sonntag im Mai — Blaulichttag: alle Blaulichtorganisationen zeigen sich gemeinsam in der Innenstadt** · Hauptplatz und Domplatz · Feuerwehr mit Malteser, Luftrettung der DRF, Polizeiinspektion und Bergwacht · *formelbasiert* · für alle *(Entwurf)*
+**Letzter Sonntag im Mai — Blaulichttag: alle Blaulichtorganisationen zeigen sich gemeinsam in der Innenstadt** · Hauptplatz und Domplatz · Feuerwehr mit Malteser, Luftrettung der DRF, Polizeiinspektion und Bergwacht · *formelbasiert* · für alle
 
 **Pfingstmontag — Wallfahrt zur Marienkapelle mit Kerzen** · Kloster, Marienkapelle · Abtei St. Johannes · *beweglich* · für alle
 
@@ -348,7 +348,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Letzter Sonntag im August, ab 10 Uhr — Almfest: Gottesdienst unter freiem Himmel, Hütewettbewerb mit Hunden, Käse von der Alm, Blaskapelle, am Nachmittag Tauziehen Kessel gegen Vorland** · in geraden Jahren Ollersalm, in ungeraden Nordalm · die ausrichtende Almgenossenschaft · *formelbasiert* · für alle
 
-**1. Sonntag im August — Radrennen über den Salzpass** · Passstraße zum Salzpass · Stadt, Amt 40 · *formelbasiert* · für alle am Weg *(Entwurf)*
+**1. Sonntag im August — Radrennen über den Salzpass** · Passstraße zum Salzpass · Stadt, Amt 40 · *formelbasiert* · für alle am Weg
 
 **Letzter Samstag im August — Brunnenfest an der Quelle** · Klosterbrunn, Kurpark · Leute von Klosterbrunn mit der Kurverwaltung · *formelbasiert* · für alle
 
@@ -586,13 +586,21 @@ Was Glenhaven im Jahr feiert, feiert es meist am Ring oder in der Stadt; die Ter
 
 **Dienstags, 9–12 Uhr — Sprechstunde der Stadt** · Rathaus der Ortsgemeinde, Esunertosplatz (GF DK-03) · Stadt · *fest* · für alle
 
+**Sonntags, 10 Uhr — Messe; Pfarrer Lessard läutet die alte Glocke von vor 1491 selbst** · Blockkirche, Blandovikastraße 9 (GF DK-02) · Pfarrei Glenhaven · *fest* · für alle *(Entwurf)*
+
 ### Im Jahr
+
+**2. Sonntag im Februar — Spiel auf dem Miner's Lake gegen Candlewick (siehe Kapitel 5)** · Candlewick, Miner's Lake · *lose*, wenn das Eis trägt *(Entwurf)*
+
+**2. Samstag im Juni — Dorffest auf dem Esunertosplatz** · Esunertosplatz, Hauptstraße · Ortsgemeinde mit der Dorfwehr · *formelbasiert* · für alle *(Entwurf)*
 
 **2. Samstag im September — Almabtrieb der Ostalmen; das Vieh kommt direkt von den Ostalmen herunter und wird am Esunertosplatz geschieden** · Hauptstraße, Esunertosplatz · Almgenossenschaft Sommerweiden · *formelbasiert* · für alle am Weg
 
 **Im Advent — Lichterketten an den Veranden der Blandovikastraße; am Rathaus Baum, Girlanden und Kränze** · Blandovikastraße, Rathaus · Ortsgemeinde · *beweglich*
 
 **Im Advent — Adventsbock mit Tannenspitzen aus der Hausbrauerei von Paul Lahner, ausgeschenkt in den drei Lodges und im Café am Dorfplatz** · Lodges, Café und Restaurant am Dorfplatz (GF DK-05) · Paul Lahner · *beweglich* · für alle
+
+**24. Dezember, 22 Uhr — Christmette** · Blockkirche (GF DK-02) · Pfarrei Glenhaven · *fest* · für alle *(Entwurf)*
 
 ---
 
@@ -608,6 +616,8 @@ Der Dampfzug, der Weihnachtszug und der Nikolauszug nach Neelville stehen in Kap
 
 **1. Mittwoch im Monat — Tausch der Bücherkisten** · Rathaus der Ortsgemeinde am Anger · Stadtbibliothek · *formelbasiert* · für alle
 
+**Sonntags, 10 Uhr — Gottesdienst** · Kirche am Anger, Matugenaplatz 12 (GF DV-02) · evangelische Gemeinde Neelville · *fest* · für alle *(Entwurf)*
+
 **Bei jedem Fest auf dem Anger — Auftritt der Blaskapelle** · Anger · Blaskapelle Neelville · *lose* · für alle
 
 ### Im Jahr
@@ -615,6 +625,10 @@ Der Dampfzug, der Weihnachtszug und der Nikolauszug nach Neelville stehen in Kap
 **Karsamstag auf Ostersonntag — Osternacht mit dem Kirchenchor Neelville** · Kirche am Anger · Kirchenchor Neelville · *beweglich* · für alle
 
 **Letzter Sonntag im April, nachmittags — Frühjahrskonzert der Blaskapelle** · Gastgarten des Cafés und Restaurants am Anger, bei schlechtem Wetter im Saal · Blaskapelle Neelville · *formelbasiert* · für alle
+
+**1. Mai, 11 Uhr — Maibaum aufstellen mit der Blaskapelle** · Anger · Ortsgemeinde mit der Dorfwehr · *fest* · für alle *(Entwurf)*
+
+**2. Sonntag im Juli — Angerfest zur Kirchweih der Kirche am Anger** · Anger · Ortsgemeinde und evangelische Gemeinde Neelville · *formelbasiert* · für alle *(Entwurf)*
 
 **3. Samstag im August und der Sonntag danach — Burgfest mit Markt und Ritterspielen** · Burghof der Ruine *Caisteal Nèill* · Nadège Roussel und Amaury Fitz-Néel · *formelbasiert* · für das ganze Tal
 
@@ -648,13 +662,19 @@ Das einzige Dorf im Tal, das im Advent mehr Gäste hat als im Sommer.
 
 **1. Mittwoch im Monat — Tausch der Bücherkisten** · General Store · Stadtbibliothek · *formelbasiert* · für alle
 
+**Sonntags, 11 Uhr — Gottesdienst, danach Kirchenkaffee mit dem, was die Kinder bei Anwen Prydderch gebacken haben** · Holzkirche, Cathal Street 5 (GF BS-03) · evangelische Gemeinde Candlewick · *fest* · für alle *(Entwurf)*
+
 **Freitags abends — Fiddle im Saloon mit Alasdair Ross** · Hotel mit Saloon-Bar, Fenwick Square 3 (GF BS-04) · Alasdair Ross · *fest* · für alle
 
 **Von Karsamstag bis 31. Oktober täglich 11, 13 und 15 Uhr; von November bis Ostern samstags und sonntags 11 und 14 Uhr, im Advent täglich — Führungen im Schaubergwerk: Stollen, Zechenhaus, Museum** · Altes Bergwerk (GF BS-02) · Grubenverein · *fest* · für Gäste
 
 ### Im Jahr
 
+**2. Sonntag im Februar, wenn das Eis trägt — Spiel auf dem Miner's Lake, Glenhaven gegen Candlewick, wie seit den 1890er-Jahren bis 1926** · Miner's Lake · die Ortsgemeinden Glenhaven und Candlewick mit dem Candlewick HC · *lose* · für alle *(Entwurf)*
+
 **Karsamstag — Saisonbeginn der täglichen Führungen im Schaubergwerk** · Altes Bergwerk (GF BS-02) · Grubenverein Candlewick · *beweglich* · für Gäste
+
+**1. Samstag im August — Dorffest auf der Main Street mit Fiddle und Tanz auf dem Fenwick Square** · Main Street, Fenwick Square · Ortsgemeinde · *formelbasiert* · für alle *(Entwurf)*
 
 **1. Advent bis Dreikönig — Laterne auf dem Steg des Hotels** · Hotel am Seeufer · Hotel · *beweglich*
 
@@ -665,3 +685,5 @@ Das einzige Dorf im Tal, das im Advent mehr Gäste hat als im Sommer.
 **3. Advent, der Tag des Unglücks von 1897 — Mettenschicht im Stollen: Andacht an der Stelle des Wassereinbruchs, elf Grubenlampen, die Pastorin liest die Namen** · Stollen des Alten Bergwerks · Grubenverein, Kirche Candlewick · *beweglich* · für das ganze Tal
 
 **3. Advent, abends — Lichterzug mit Grubenlampen über den Bergwerksweg zum Mundloch; die Schulkinder tragen jedes eine eigene Lampe** · Main Street – Mundloch · Grubenverein, Dorfschule · *beweglich* · für alle
+
+**24. Dezember, 16 Uhr — Christvesper** · Holzkirche (GF BS-03) · evangelische Gemeinde Candlewick · *fest* · für alle *(Entwurf)*
