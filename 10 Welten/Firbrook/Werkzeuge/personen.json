@@ -783,7 +783,7 @@
   "name": "Annaig Le Floch",
   "alter": 51,
   "rolle": "Imkerin",
-  "text": "hält Bienen an den Rändern der Weiden und verkauft den Honig in beiden Hofläden; Vorsitzende des Imkervereins Firbrook und Tal. Stellt im Sommer Bienenstöcke unter die Mauern von *Caisteal Nèill*, weil dort am meisten blüht. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese. Im Advent mit einem Stand auf dem kleinen Markt am Anger.",
+  "text": "hält Bienen an den Rändern der Weiden und verkauft den Honig in beiden Hofläden; Vorsitzende des Imkervereins Firbrook und Tal. Stellt im Sommer Bienenstöcke unter die Mauern von *Caisteal Nèill*, weil dort am meisten blüht. Im Advent mit Ständen auf dem Adventsmarkt auf der Festwiese und auf dem kleinen Markt am Anger.",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Gassen",
   "kopf": [
@@ -845,14 +845,13 @@
   "rolle": "Leiter der Diakoniestation im Tal",
   "text": "Altenpfleger aus Neelville, singt beim Waschen leise mit, wenn das Radio läuft, und hat die Station von vier auf fünfzig Leute gebracht (Themenband Gesundheitsversorgung, Kapitel 6).",
   "band": "Buch_der_Menschen_Doerfer",
-  "abschnitt": "Leise Verbindungen",
+  "abschnitt": "Gassen",
   "kopf": [
    "Buch der Menschen der Dörfer",
    "Neelville",
-   "Gassen",
-   "Leise Verbindungen"
+   "Gassen"
   ],
-  "zeile": 181,
+  "zeile": 177,
   "art": "prosa"
  },
  {

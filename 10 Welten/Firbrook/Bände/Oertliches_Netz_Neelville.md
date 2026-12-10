@@ -1,4 +1,4 @@
-# Örtliches Beziehungsnetz Neelville *(Entwurf)*
+# Örtliches Beziehungsnetz Neelville
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -8,7 +8,7 @@
 
 ---
 
-## 1 · Notation und Zuschnitt *(Entwurf)*
+## 1 · Notation und Zuschnitt
 
 | Zeichen | Bedeutung |
 |---|---|
@@ -22,7 +22,7 @@
 
 ---
 
-## 2 · In den Teilgebieten *(Entwurf)*
+## 2 · In den Teilgebieten
 
 ### 2.1 · Anger
 
@@ -62,7 +62,7 @@
 
 ---
 
-## 3 · Quer durch Neelville *(Entwurf)*
+## 3 · Quer durch Neelville
 
 | Verbindung | Grund |
 |---|---|
@@ -90,7 +90,7 @@
 
 ---
 
-## 4 · Nach außen *(Entwurf)*
+## 4 · Nach außen
 
 | Verbindung | Grund |
 |---|---|
@@ -102,7 +102,7 @@
 
 ---
 
-## 5 · Konstellationen *(Entwurf)*
+## 5 · Konstellationen
 
 ### Der Käse vom Hof Ek
 

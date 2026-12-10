@@ -148,7 +148,7 @@ Deirdre, Colm und Áine Ó Laoghaire sind drei Generationen auf einer Ranch. Gor
 
 Vidal kauft den Käse bei den Eks, Fournier bedient bei ihr. Janisch spielt in der Kirche, an deren Kirchhof Iversen den Gedenkstein pflegt. Fitz-Néel und Roussel richten das Burgfest aus, Holm erzählt dazu die Geschichten. Faure sitzt im Rathaus neben Henrik Brodersen. Marchand fährt den Bus, mit dem Paulsen an Regentagen zur Schule fährt.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neelville, Abschnitt 2.1.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neelville, Abschnitt 2.1.*
 
 ### Gassen
 
@@ -166,7 +166,7 @@ Vidal kauft den Käse bei den Eks, Fournier bedient bei ihr. Janisch spielt in d
 
 **Matthieu Leroux (33), Ingenieur bei den Stadtwerken** — fährt jeden Morgen mit der RB in die Stadt und kümmert sich um das Stromnetz bis hinaus ins Vorland. Hat die Ladesäulen an der Tankstelle von Ben Zin geplant.
 
-**Annaig Le Floch (51), Imkerin** — hält Bienen an den Rändern der Weiden und verkauft den Honig in beiden Hofläden; Vorsitzende des Imkervereins Firbrook und Tal. Stellt im Sommer Bienenstöcke unter die Mauern von *Caisteal Nèill*, weil dort am meisten blüht. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese. Im Advent mit einem Stand auf dem kleinen Markt am Anger.
+**Annaig Le Floch (51), Imkerin** — hält Bienen an den Rändern der Weiden und verkauft den Honig in beiden Hofläden; Vorsitzende des Imkervereins Firbrook und Tal. Stellt im Sommer Bienenstöcke unter die Mauern von *Caisteal Nèill*, weil dort am meisten blüht. Im Advent mit Ständen auf dem Adventsmarkt auf der Festwiese und auf dem kleinen Markt am Anger.
 
 **Marthe Lefebvre (84), die Älteste im Dorf** — hat den Brand von 1755 nicht erlebt, erzählt ihn aber so, als hätte ihre Urgroßmutter es ihr selbst erzählt. Strickt Socken für die ganze Feuerwehr.
 
@@ -174,13 +174,13 @@ Vidal kauft den Käse bei den Eks, Fournier bedient bei ihr. Janisch spielt in d
 
 **Clémence Brion (28), Lehrerin am MacCorquodale-Gymnasium** — fährt jeden Morgen mit der RB in die Stadt und hat die Hälfte der Jugendlichen aus Neelville in ihrer Klasse. Spielt Trompete in der Blaskapelle von Dirk Tator.
 
+**Benoît Lévesque (54), Leiter der Diakoniestation im Tal** — Altenpfleger aus Neelville, singt beim Waschen leise mit, wenn das Radio läuft, und hat die Station von vier auf fünfzig Leute gebracht (Themenband Gesundheitsversorgung, Kapitel 6).
+
 #### Leise Verbindungen
 
 Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen schmiedet die Gitter davor, Johannsen baut die Bänke am Anger bei Leif Ohrt. Martens hilft bei den Eks, Le Floch verkauft dort ihren Honig. Leroux plante die Ladesäulen bei Ben Zin. Lefebvre strickt die Socken, die Tjorben Wiese zur Übung trägt.
 
-**Benoît Lévesque (54), Leiter der Diakoniestation im Tal** — Altenpfleger aus Neelville, singt beim Waschen leise mit, wenn das Radio läuft, und hat die Station von vier auf fünfzig Leute gebracht (Themenband Gesundheitsversorgung, Kapitel 6).
-
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neelville, Abschnitt 2.2.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neelville, Abschnitt 2.2.*
 
 ### Höfe
 
@@ -224,7 +224,7 @@ Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen s
 
 Marit, Ole und Gunnar Ek sind drei Generationen auf einem Hof, Perrin macht dort den Käse. Florent und Henri Masson liefern an Vidal. Lambert stellt die Pferde, Hansen beschlägt sie. Roche liefert die Wolle an Lefebvre. Ben Zin verkauft an der Tankstelle, was die Höfe nicht haben, und die Höfe verkaufen bei ihm, was er nicht hat.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neelville, Abschnitt 2.3.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neelville, Abschnitt 2.3.*
 
 ---
 

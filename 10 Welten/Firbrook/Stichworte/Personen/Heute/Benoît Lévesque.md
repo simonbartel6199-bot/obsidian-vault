@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Neelville]] · [[Gartenfeld]] · [[Herluinstraße]]
 
 ## Fundstellen
-- [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]
+- [[Buch_der_Menschen_Doerfer#Gassen]]
 - [[Ortsband_Neelville#7 · Menschen]]
 - [[Themenband_Gesundheitsversorgung#6 · Ambulante Pflege]]
 - [[Themenband_Gesundheitsversorgung#6 · Ambulante Pflege]]
