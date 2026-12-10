@@ -5367,6 +5367,8 @@ _sportplatz("SG Glenhaven-Candlewick", 17764, 9885, 0.0, 105, 68, "Rasen", P["gr
 # Neelville: Wiese nordwestlich des Dorfs am Ende der Rabengasse, Platz längs West-Ost, rote Erde (Tenne)
 _sportplatz("SV Neelville", 12965, 22255, 0.0, 100, 64, "rote Erde (Tenne)", "#b0553a", (13035, 22255), math.pi / 2,
             [(13033, 22346), (13035, 22270)])
+for _x, _y, _nr, _str in ((17764, 9947, "35", "Blandovikastraße"), (13035, 22257, "24", "Rabengasse")):
+    w(f'<text x="{_x}" y="{_y}" font-size="6" text-anchor="middle" fill="{P["papier"]}" font-family="sans-serif">{_nr}</text><!-- Hausnummer {_str} {_nr}, Vereinsheim -->')
 print("SPORTPLAETZE", SPORTPLAETZE)
 # Hütte von Steven Krapp: genau 10 x 10 m an der Passstraße West, im Bergwald, ohne Beschriftung (Entwurf)
 _kpw = _dicht(np.asarray(PASS_W, float), 5.0)

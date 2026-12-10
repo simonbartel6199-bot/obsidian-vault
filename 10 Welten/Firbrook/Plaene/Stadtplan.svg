@@ -25613,6 +25613,8 @@ Stadtgebiet 100.0 km² (Grenze bei geglätteter Höhe 1035 m) -->
 <path d="M13042,22240 L13042,22270 L13028,22270 L13028,22240 Z" fill="#5c5442" stroke="#2a2622" stroke-width="0.8"/><!-- Vereinsheim SV Neelville 30 x 14 m: Umkleiden für Heim und Gäste, Schiedsrichterraum, Gaststätte mit Terrasse zum Platz -->
 <path d="M13033,22346 L13035,22270" fill="none" stroke="#2a2622" stroke-width="5" stroke-linecap="round"/><path d="M13033,22346 L13035,22270" fill="none" stroke="#cbbfa2" stroke-width="3.5" stroke-linecap="round"/><!-- Zufahrt Sportplatz SV Neelville, ca. 76 m -->
 <text x="12965" y="22213" font-family="Georgia, serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="middle" stroke="#f4f1ea" stroke-width="1" paint-order="stroke">Sportplatz</text>
+<text x="17764" y="9947" font-size="6" text-anchor="middle" fill="#f4f1ea" font-family="sans-serif">35</text><!-- Hausnummer Blandovikastraße 35, Vereinsheim -->
+<text x="13035" y="22257" font-size="6" text-anchor="middle" fill="#f4f1ea" font-family="sans-serif">24</text><!-- Hausnummer Rabengasse 24, Vereinsheim -->
 <path d="M3695,9376 L3700,9384 L3691,9389 L3686,9380 Z" fill="#2a2622" fill-opacity="0.85"/><!-- Hütte 10 x 10 m an der Passstraße West, im Bergwald -->
 <g transform="translate(24500,1200)"><rect x="-200" y="-450" width="6600" height="9350" fill="#f4f1ea" fill-opacity="0.92" stroke="#2a2622" stroke-width="12"/>
 <text x="0" y="-130" font-family="Georgia, serif" font-size="200" font-weight="bold" fill="#1a1a1a">Legende · Stufen a–c · Stufe d (Grenzen)</text>
