@@ -131,6 +131,7 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#2.1 · Die Akteure]]
   - [[Oeffentliches_Netz#2.2 · Die politischen Achsen]]
+  - [[Oeffentliches_Netz#2.3 · Der Ursprungsanker: der Kohleausstieg 2038]]
 - [[Organisationsband_Bergbahnen]]
   - [[Organisationsband_Bergbahnen#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Bergbahnen#3 · Struktur]]

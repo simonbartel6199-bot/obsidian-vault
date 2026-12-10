@@ -90,7 +90,7 @@
 
 **Berichtigungen und Verweise.** Stadtbuch Kapitel 3f verweist auf das Öffentliche Netz mit dem Zusatz *(vorgemerkt)*; der Zusatz fällt nach Bestätigung. Die neun Namen gehen nach Bestätigung ins Namensregister, das Simon selbst führt. Personen der Verwaltung stehen mit Alter und Aufhänger im Organisationsband Stadtverwaltung, Kapitel 6; hier stehen sie nur mit ihrer Rolle im Netz.
 
-### 2.2 · Die politischen Achsen *(Entwurf)*
+### 2.2 · Die politischen Achsen
 
 #### Die Gremienachsen
 
@@ -154,6 +154,24 @@
 
 **Berichtigungen und Verweise.** Stadtbuch 3f führt „Fenster und Denkmal“ unter den Achsen des Rats; hier steht sie als Verwaltungsachse (V3), das Stadtbuch bleibt. Verfahren und Ämter: Organisationsband Stadtverwaltung, Kapitel 9 und 13. Ursprungsanker folgt in 2.3.
 
+### 2.3 · Der Ursprungsanker: der Kohleausstieg 2038 *(Entwurf)*
+
+- **Datum:** 2038, spätestens. Bis dahin muss der Kohlekessel (Kessel 2) im Heizkraftwerk an der Isabeaustraße vom Netz.
+- **Was geschehen ist:** Kessel 2 läuft mit Steinkohle und beigemischten Hackschnitzeln und trägt im Winter die Mittellast. Die Stadtwerke wollen ihn bis zur Frist ganz auf Holz umstellen. Holz aus dem Tal gibt es wegen der Schutzgebiete nur wenig, Holz aus dem Vorland kostet. Die Geothermiebohrung auf dem Kraftwerksgelände ist klein; sie ist der Anfang dessen, was eine größere Geothermie leisten könnte.
+- **Wer beteiligt ist:** Stadtwerke Firbrook GmbH (Gwenaëlle McCarthy, stellvertretend Jory Douglas); der Stadtrat als Gesellschafterversammlung, der den Wirtschaftsplan feststellt; die Kämmerei (Maeve Hogan); Sägewerk Le Goff und die Waldpflege im Tal als Lieferanten der Hackschnitzel.
+- **Was seither offen ist:** wie viel Holz von außen das Tal kauft, und ob eine größere Geothermie sich lohnt. Beides wird im Stadtrat beraten, jedes Jahr mit dem Wirtschaftsplan der Stadtwerke.
+- **Wie der Anker die Achsen ordnet:** Die Gremienachse zum Kohleausstieg (G4) hängt an beiden Fragen; die Verwaltungsachse V4 trägt sie über den Wirtschaftsplan der Stadtwerke in den Haushalt. Das Anschlussgleis bringt nach der Umstellung Hackschnitzel statt Kohle.
+
+**G4 · Der Kohleausstieg (Vorschlag)**
+- **Beteiligte:** Bergwald (7) → Geothermie, wenig Holz aus dem Tal ↔ Bürgerliste (11) → die Kosten der Umstellung rechnen; Tal und Gast (6) → die Fernwärme für Kur und Gäste sichern.
+- **Woran sie hängt:** an der Frist 2038, an den Schutzgebieten und am Preis für Holz aus dem Vorland.
+- **Stabilität:** langfristig; die Frist steht, die Mehrheit für den Weg ist offen.
+- **Wirkung:** blockiert eine Entscheidung allein für Holz oder allein für Geothermie; ermöglicht eine Mischung, die beide Wege nutzt.
+
+**Setzungen und Zahlen.** Aus dem Kanon (Themenband Infrastruktur 3, 4, 7 und 13): Frist 2038, Kessel 2 mit Steinkohle und Hackschnitzeln, Mittellast im Winter, Holz aus dem Tal wenig, Holz aus dem Vorland kostet, kleine Geothermiebohrung, Streit im Stadtrat. Stadtwerke zu 100 % der Stadt, Stadtrat als Gesellschafterversammlung. **Neu gesetzt (Vorschlag):** die Achse G4 mit den Lagen von Bergwald, Bürgerliste und Tal und Gast; „jedes Jahr mit dem Wirtschaftsplan“. Das Datum ist die Frist, ein Beschlusstag steht in keinem Band.
+
+**Berichtigungen und Verweise.** Themenband Infrastruktur 3 und 13 bleiben unverändert. Stadtbuch 3f nennt den Kohleausstieg nicht unter den Achsen; er wird dort nach Bestätigung als fünfte Achse ergänzt.
+
 ---
 
-*(Weitere Kapitel folgen: 2.3 Ursprungsanker Kohleausstieg, 2.4 Wirtschaftliche Achsen, 2.5 Wie Politik hier auf die Wirtschaft wirkt, 2.6 Die Viertel, 3 Die Ortsgemeinden, 4 Zwischen den Ebenen, 5 Bewusst offen gelassen.)*
+*(Weitere Kapitel folgen: 2.4 Wirtschaftliche Achsen, 2.5 Wie Politik hier auf die Wirtschaft wirkt, 2.6 Die Viertel, 3 Die Ortsgemeinden, 4 Zwischen den Ebenen, 5 Bewusst offen gelassen.)*
