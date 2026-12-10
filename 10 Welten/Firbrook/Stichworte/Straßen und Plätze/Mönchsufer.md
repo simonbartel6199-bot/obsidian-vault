@@ -41,3 +41,7 @@ der Uferweg am Kanal vom Rhiannonring bis an den Stadtrand, 5 m, ca. 1,7 km, mit
   - [[Gesellschaftsstruktur#Die Teilgebiete im Vergleich]]
   - [[Gesellschaftsstruktur#Klosterbrunn]]
   - [[Gesellschaftsstruktur#Was Wohnen kostet]]
+- [[Oertliches_Netz_Klosterbrunn]]
+  - [[Oertliches_Netz_Klosterbrunn#1 · Notation und Zuschnitt]]
+  - [[Oertliches_Netz_Klosterbrunn#2.2 · Krankenhaus und Mönchsufer]]
+  - [[Oertliches_Netz_Klosterbrunn#Die Komplet]]

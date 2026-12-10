@@ -81,6 +81,8 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Gebaeudefuehrer#ST-52 · Schutzhütten · E]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#2.2 · Die politischen Achsen]]
+- [[Oertliches_Netz_Klosterbrunn]]
+  - [[Oertliches_Netz_Klosterbrunn#4 · Nach außen]]
 - [[Organisationsband_Bergbahnen]]
   - [[Organisationsband_Bergbahnen#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Bergbahnen#Die Lifte (1949–1983)]]

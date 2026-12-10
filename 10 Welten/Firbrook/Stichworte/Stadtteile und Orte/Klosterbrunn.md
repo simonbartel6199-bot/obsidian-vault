@@ -61,6 +61,8 @@ Wer im Tal krank wird, geboren wird oder zur Kur kommt, kommt nach Klosterbrunn;
   - [[Gebaeudefuehrer#ST-29 · Wohngebiet Klosterbrunn · E]]
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#Klosterbrunn]]
+- [[Oertliches_Netz_Klosterbrunn]]
+  - [[Oertliches_Netz_Klosterbrunn#3 · Quer durch Klosterbrunn]]
 - [[Stadtband]]
   - [[Stadtband#Klosterbrunn]]
 - [[Themenband_Vereine_und_Sport]]

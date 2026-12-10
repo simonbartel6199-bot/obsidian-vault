@@ -68,6 +68,8 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - [[Oeffentliches_Netz#2.1 · Die Akteure]]
   - [[Oeffentliches_Netz#2.4 · Die wirtschaftlichen Achsen]]
   - [[Oeffentliches_Netz#3.1 · Glenhaven]]
+- [[Oertliches_Netz_Klosterbrunn]]
+  - [[Oertliches_Netz_Klosterbrunn#Die Station am Westrand]]
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#2 · Geschichte]]
   - [[Organisationsband_Bergwacht#Um 1170 bis 1811 · Das Hospiz]]
