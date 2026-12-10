@@ -88,6 +88,10 @@
 
 **1. Samstag im Monat, April bis Oktober, 8–14 Uhr — Flohmarkt** · Festwiese · Stadt, Amt 80 · *formelbasiert* · für alle
 
+**2. Donnerstag im Monat, Oktober bis März, 19:30 Uhr — Lesung** · Lesesaal der Stadtbibliothek (ST-17) · Stadtbibliothek · *formelbasiert* · für alle *(Entwurf)*
+
+**Letzter Freitag im Monat, außer in den Ferien, 18 Uhr — Vorspiel der Musikschule** · Saal der Stadtpfeifer, Musikschule (ST-18) · Musikschule · *formelbasiert* · für alle *(Entwurf)*
+
 **Letzter Samstag im Monat, außer im Dezember, 20:15 Uhr — Samstag im Kurhaus, Spielshow live** · großer Saal im Kurhaus (ST-59) · Kanal 9 · *formelbasiert* · für Publikum mit Karte
 
 ### Gottesdienste und Gebetszeiten
@@ -174,6 +178,14 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **2. Samstag im Februar — Vereinsmeisterschaft im Skifahren** · Pisten am Hausberg (ST-46) · SC Firbrook · *formelbasiert* · für alle, die zuschauen
 
+**Fastnachtssamstag (31. Januar bis 6. März), 20 Uhr — Fastnachtsball** · Kurhaus, großer Saal (ST-59) · *(offen)* · *beweglich* · für alle mit Karte *(Entwurf)*
+
+**Fastnachtssonntag (1. Februar bis 7. März), 14:11 Uhr — Fastnachtsumzug vom Untertor durch die Neustadt zum Hauptplatz** · Neustadt · *(offen)* · *beweglich* · für alle *(Entwurf)*
+
+**Fastnachtsdienstag (3. Februar bis 9. März), 15 Uhr — Kinderfasching** · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · TV Firbrook 1848 · *beweglich* · für Kinder *(Entwurf)*
+
+**Letzter Samstag im Februar — Ausbildungsbörse mit den Betrieben des Tals** · Rosalie-Bouchard-Arena · Stadt, Amt 80 · *formelbasiert* · für Schülerinnen, Schüler und Eltern *(Entwurf)*
+
 ### März
 
 **1. Samstag im März — Schauturnen** · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · TV Firbrook 1848 · *formelbasiert* · für alle
@@ -183,6 +195,12 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 **Das Heimspiel, das dem 17. März am nächsten liegt — St.-Patrick's-Spiel im St.-Patrick's-Trikot** · Stadion · Firbrook Athletic 1900 · *lose* · für alle mit Karte
 
 **3. Samstag im März — Premiere des Lustspiels der Laienbühne** · Festsaal der Burg · Laienbühne Firbrook · *formelbasiert* · für alle
+
+**19. März, Josefstag — Starkbieranstich zur Fastenzeit** · Brauhaus des Klosters · Abtei St. Johannes · *fest* · für alle *(Entwurf)*
+
+**Samstag vor Palmsonntag und Palmsonntag (14. März bis 18. April) — Ostermarkt** · Hauptplatz · Stadt, Amt 80 · *beweglich* · für alle *(Entwurf)*
+
+**Palmsonntag, 9:30 Uhr — Palmprozession vom Domplatz in die Kathedrale** · Domplatz, Kathedrale · Kathedrale · *beweglich* · für alle *(Entwurf)*
 
 ### April
 
@@ -201,6 +219,20 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 **18. April — Gedenken an die Sieben von 1848, Blumen am Gedenkstein** · Unterstadt, Burgweg · Leute der Unterstadt · *fest* · für alle
 
 **Letzter Samstag im April — Georgstag der Pfadfinder** · Wiesen am Burghügel · Pfadfinderstamm Firbrook · *formelbasiert*
+
+**Karfreitag, 15 Uhr — Feier vom Leiden und Sterben Christi** · Kathedrale · Kathedrale · *beweglich* · für alle *(Entwurf)*
+
+**Karsamstag, 21 Uhr — Osternacht mit dem Osterfeuer auf dem Domplatz** · Domplatz, Kathedrale · Kathedrale · *beweglich* · für alle *(Entwurf)*
+
+**Ostermontag, 10 Uhr — Emmausgang von der Kathedrale zum Kloster, dort Andacht und Suppe in der Klosterstube** · Kathedrale – Kloster · Kathedrale und Abtei · *beweglich* · für alle *(Entwurf)*
+
+**Samstag nach Ostern bis zum zweiten Sonntag danach — Frühlingsfest mit Schaustellern und Fahrgeschäften** · Festwiese · Schausteller, beraten von Amt 80 · *beweglich* · für alle *(Entwurf)*
+
+**30. April, abends — Valborgsfeuer, wie in Schweden die Walpurgisnacht** · Ufer am Bootsweg, Fischerwiek · Norden-Verein Wiek · *fest* · für alle *(Entwurf)*
+
+**30. April, abends — Beltane-Feuer** · Wiesen am Burghügel · Gälische Gesellschaft Firbrook · *fest* · für alle *(Entwurf)*
+
+**30. April, 20 Uhr — Tanz in den Mai** · Kurhaus, großer Saal (ST-59) · *(offen)* · *fest* · für alle mit Karte *(Entwurf)*
 
 ### Mai
 
@@ -221,6 +253,22 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 **Im Mai, sobald das Schmelzwasser abgeflossen ist — Anrudern** · Bootshaus an der Firwater · Ruderclub Firwater · *lose*
 
 **Pfingstsonntag (10. Mai bis 13. Juni) — Gottesdienst mit dem ganzen Hauptgeläut** · Kathedrale · Kathedrale · *beweglich* · für alle
+
+**1. Mai, 11 Uhr — Maibaum aufstellen, danach Maifest** · Festwiese · Feuerwehr · *fest* · für alle *(Entwurf)*
+
+**2. Sonntag im Mai — Tag des offenen Klosters: Klausur, Bibliothek, Gärten und Brauhaus offen** · Kloster · Abtei St. Johannes · *formelbasiert* · für alle *(Entwurf)*
+
+**3. Samstag im Mai, 18–24 Uhr — Museumsnacht in Burgmuseum, Rotem Turm und Schatzkammer** · Burg, Roter Turm (ST-54), Kathedrale · Stadt, Amt 40, mit Stiftung der Burgherren, Turmverein und Kathedrale · *formelbasiert* · für alle *(Entwurf)*
+
+**Sonntag Rogate (26. April bis 30. Mai) — Gottesdienst unter freiem Himmel zwischen den Gärtnerhöfen, Segnung von Saatgut und Setzlingen in Körben** · Gärtnerhöfe, Gartenfeld · evangelische Gemeinde Gartenfeld · *beweglich* · für alle *(Entwurf)*
+
+**Christi Himmelfahrt (30. April bis 3. Juni), 11 Uhr — Beginn der Sommersaison der Seilbahn mit Bergmesse** · Berggasthaus · Bergbahnen, Messe mit der Kathedrale · *beweglich* · für alle *(Entwurf)*
+
+**Letzter Samstag im Mai — Tag des Handwerks mit Kunsthandwerkermarkt; die Werkstätten stehen offen** · Gassen der Neustadt · Handwerkerinnen und Handwerker der Gassen, Amt 80 · *formelbasiert* · für alle *(Entwurf)*
+
+**Letzter Sonntag im Mai — Blaulichttag: Feuerwehr, Malteser, Polizei, Bergwacht und Bergrettung zeigen sich gemeinsam** · Festwiese · Feuerwehr mit Malteser, Polizeiinspektion, Bergwacht und Bergrettung · *formelbasiert* · für alle *(Entwurf)*
+
+**Pfingstmontag — Wallfahrt zur Marienkapelle mit Kerzen** · Kloster, Marienkapelle · Abtei St. Johannes · *beweglich* · für alle *(Entwurf)*
 
 ### Juni
 
@@ -252,6 +300,20 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Juni bis September, je Lauf nach dem Rennkalender — Rennen: lokale Formelserie, IMSA, WEC, GTWC, Tourenwagen, Cuprennen, historische Rennen; dazwischen Trackdays** · Rennstrecke · Serien, Automobilclub Salzpass und Glenhaven Ring GmbH; Betreiber und Clubs · *lose* · für alle mit Karte
 
+**1. Sonntag im Juni — Kräutermarkt** · Vorplatz und Kräutergarten des Klosters · Abtei St. Johannes · *formelbasiert* · für alle *(Entwurf)*
+
+**Samstag und Sonntag ab dem 12. Juni — Stadtfest zum Stadtgeburtstag; Bühnen auf Hauptplatz und Litumaraplatz, Stände in den Gassen** · Neustadt · Stadt, Amt 80 · *formelbasiert* · für alle *(Entwurf)*
+
+**Fronleichnam (21. Mai bis 24. Juni), 9 Uhr — Pontifikalamt, danach Prozession durch die Neustadt** · Kathedrale, Neustadt · Bistum Allt a' Ghiuthais · *beweglich* · für alle *(Entwurf)*
+
+**23. Juni, abends — Johannisfeuer auf Almen und Gipfeln, aus der Stadt zu sehen** · Almen und Gipfel · Almgenossenschaften und Bergsteigerverein Firbrook · *fest* · für alle *(Entwurf)*
+
+**Letzter Freitag vor den Sommerferien, nachmittags — Sommerfeste der Grundschulen** · Grundschulen · Grundschulen · *formelbasiert* · für Familien *(Entwurf)*
+
+**Letzter Donnerstag vor den Sommerferien — Abschlussfeier der MacCorquodale-Schulen** · Dreifeldhalle (ST-27) · MacCorquodale-Schulen · *formelbasiert* · für Familien *(Entwurf)*
+
+**Letzter Sonntag vor den Sommerferien, 17 Uhr — Sommerkonzert der Musikschule** · Saal der Stadtpfeifer, Musikschule (ST-18) · Musikschule · *formelbasiert* · für alle *(Entwurf)*
+
 ### Juli
 
 **1. Sonntag im Juli — Kurpark-Lauf durch den Kurpark und über den Bannasteig zur Quelle** · Kurpark, Bannasteig · TV Firbrook 1848 · *formelbasiert* · für alle, die mitlaufen
@@ -266,6 +328,14 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Letzter Samstag im Juli — Sommerturnier der Freizeitmannschaften** · Leichtathletik- und Breitensportstadion, Klosterbrunn · FC Klosterbrunn · *formelbasiert*
 
+**1. Samstag im Juli — Highland Games mit der Pipe Band** · Festwiese · Gälische Gesellschaft Firbrook · *formelbasiert* · für alle *(Entwurf)*
+
+**Juli und August, donnerstags bei Einbruch der Dunkelheit — Open-Air-Kino** · Vorburghof der Burg · Lichtspielhaus mit der Stiftung der Burgherren · *fest* · für alle mit Karte *(Entwurf)*
+
+**3. Sonntag im Juli — Dónalsfest, Patronatsfest der Kirche der Unterstadt: Messe, danach Fest auf dem Platz** · Kirche der Unterstadt (ST-38), Dónalsplatz · Pfarrei der Unterstadt · *formelbasiert* · für alle *(Entwurf)*
+
+**Ab dem 3. Freitag im Juli, zwei Wochen — Zirkus im Sommer** · Festwiese · Zirkus von außerhalb · *formelbasiert* · für alle mit Karte *(Entwurf)*
+
 ### August
 
 **1. Samstag im August — Blitzturnier am Bahnhofsplatz** · Bahnhofsplatz, unter der Marquise des Grand Hôtel · Schachclub Firbrook · *formelbasiert* · für alle
@@ -277,6 +347,12 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 **2. Sonntag im August — Gartenfest mit Rosenschau** · Kleingärten in Gartenfeld · Kleingartenverein Firbrook · *formelbasiert* · für alle
 
 **Letzter Sonntag im August, ab 10 Uhr — Almfest: Gottesdienst unter freiem Himmel, Hütewettbewerb mit Hunden, Käse von der Alm, Blaskapelle, am Nachmittag Tauziehen Kessel gegen Vorland** · in geraden Jahren Ollersalm, in ungeraden Nordalm · die ausrichtende Almgenossenschaft · *formelbasiert* · für alle
+
+**1. Sonntag im August — Radrennen über den Salzpass** · Passstraße zum Salzpass · *(offen)* · *formelbasiert* · für alle am Weg *(Entwurf)*
+
+**Letzter Samstag im August — Brunnenfest an der Quelle** · Klosterbrunn, Kurpark · Leute von Klosterbrunn mit der Kurverwaltung · *formelbasiert* · für alle *(Entwurf)*
+
+**Erster Schultag nach den Sommerferien, 8 Uhr — ökumenischer Gottesdienst zur Einschulung** · Kathedrale · Kathedrale und evangelische Gemeinden · *formelbasiert* · für Familien *(Entwurf)*
 
 ### September
 
@@ -292,6 +368,10 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Letzter Sonntag im September — Hüttenschluss mit Bergmesse** · Karseehütte (ST-50) · Bergsteigerverein Firbrook · *formelbasiert* · für alle
 
+**1. Samstag im September, Freitag bis Montag — Kerwe zur Kirchweih der Feldkirche: Kerwebaum, Fahrgeschäfte, am Sonntag der Kerweumzug** · Festwiese · evangelische Gemeinde Kirchacker mit den Leuten von Kirchacker, Schausteller · *formelbasiert* · für alle *(Entwurf)*
+
+**2. Sonntag im September — Tag des offenen Denkmals** · Kathedrale, Burg, Roter Turm, Speicher und Fachwerk · Stadt mit Dombauhütte, Stiftung der Burgherren und Turmverein · *formelbasiert* · für alle *(Entwurf)*
+
 ### Oktober
 
 **Samstag vor Erntedank — Erntedank in den Kleingärten mit Preis für den schwersten Kürbis** · Kleingärten in Gartenfeld · Kleingartenverein Firbrook · *formelbasiert* · für alle
@@ -302,7 +382,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **1. Sonntag im Oktober, 10–17 Uhr — Tag der offenen Tür der Feuerwehr** · Hauptwache der Feuerwehr · Feuerwehr · *formelbasiert* · für alle
 
-**2. Samstag im Oktober und der Sonntag danach — Herbstmarkt mit Käsepreis, Bergkäse aus dem Vorland und aus dem Kessel, Jury aus der Stadt** · *(Ort offen)* · Ehrbare Käsergilde vom Tal · *formelbasiert* · für alle
+**2. Samstag im Oktober und der Sonntag danach — Herbstmarkt mit Käsepreis, Bergkäse aus dem Vorland und aus dem Kessel, Jury aus der Stadt** · Festwiese · Ehrbare Käsergilde vom Tal · *formelbasiert* · für alle *(Entwurf)*
 
 **2. Sonntag im Oktober — Abrudern mit Bootstaufe** · Bootshaus an der Firwater · Ruderclub Firwater · *formelbasiert*
 
@@ -313,6 +393,10 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 **31. Oktober — Liederabend zu Samhain** · Saal der Stadtpfeifer, Musikschule (ST-18) · Gälische Gesellschaft Firbrook · *fest* · für alle
 
 **Im Oktober — Obsternte mit Gästen und Schulklassen** · Burg, Streuobstwiese · Burggärtner, Jugendherberge · *lose*
+
+**3. Sonntag im Oktober — Drachenfest** · Festwiese · Pfadfinderstamm Firbrook · *formelbasiert* · für Familien *(Entwurf)*
+
+**Letzter Sonntag im Oktober — Ende der Sommersaison der Seilbahn** · Seilbahn · Bergbahnen · *formelbasiert* *(Entwurf)*
 
 ### November
 
@@ -333,6 +417,14 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 **Samstag vor dem 1. Advent — Kranzbinden der Gärtnerhöfe** · Proinsiasplatz · Gärtnerhöfe Gartenfeld · *beweglich* · für alle
 
 **Samstag vor dem 1. Advent — Weihnachtsbaum am Dónalsplatz aus dem Wäldchen der Bauern** · Unterstadt, Dónalsplatz · Bauern und Nachbarn der Unterstadt · *beweglich* · für alle
+
+**1. November, Allerheiligen, 14 Uhr — Gräbersegnung** · Hauptfriedhof, Klosterbrunn · katholische Gemeinden · *fest* · für alle *(Entwurf)*
+
+**2. Donnerstag im November, 19 Uhr — Einwohnerversammlung** · Kurhaus, großer Saal (ST-59) · Stadt · *formelbasiert* · für alle Einwohner *(Entwurf)*
+
+**Volkstrauertag, zwei Sonntage vor dem 1. Advent, 11:30 Uhr — Gedenken an der Friedhofskapelle** · Hauptfriedhof (ST-32) · Stadt · *beweglich* · für alle *(Entwurf)*
+
+**Totensonntag, Sonntag vor dem 1. Advent, 10 Uhr — Gottesdienste mit den Namen der Verstorbenen des Jahres** · Gärtnerkirche, Feldkirche · evangelische Gemeinden · *beweglich* · für alle *(Entwurf)*
 
 ### Dezember
 
