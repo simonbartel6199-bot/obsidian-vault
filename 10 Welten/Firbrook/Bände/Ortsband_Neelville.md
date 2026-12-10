@@ -285,7 +285,7 @@ Die Menschen von Neelville stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Gassen | Tjorben Wiese (10), Schüler |
 | Gassen | Clémence Brion (28), Lehrerin am MacCorquodale-Gymnasium |
 | Gassen | Benoît Lévesque (54), Leiter der Diakoniestation im Tal |
-| Gassen | Brice Fleury (55), Landmaschinenmechaniker, Vorsitzender des SV Neelville *(Entwurf)* |
+| Gassen | Brice Fleury (55), Landmaschinenmechaniker, Vorsitzender des SV Neelville |
 | Höfe | Marit Ek (48), Hofladen Ek |
 | Höfe | Ole Ek (52), Bauer |
 | Höfe | Gunnar Ek (79), Altbauer |

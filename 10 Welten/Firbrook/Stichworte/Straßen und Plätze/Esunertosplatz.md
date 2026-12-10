@@ -39,6 +39,5 @@ Dorfplatz am Westende, an der Endhaltestelle
   - [[Terminkalender#Im Jahr]]
 - [[Terminregister]]
   - [[Terminregister#Herbst]]
-  - [[Terminregister#Aus Terminkalender · 2026-12-10]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#8 · Vom Auftrieb bis zum Abtrieb]]

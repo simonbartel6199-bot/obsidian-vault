@@ -40,5 +40,3 @@ Baujahr 1782 · alpenländisches Bürgerhaus mit Lüftlmalerei · Neelville, am 
   - [[Ortsband_Neelville#Adressen]]
 - [[Terminkalender]]
   - [[Terminkalender#Laufend]]
-- [[Terminregister]]
-  - [[Terminregister#Aus Terminkalender · 2026-12-10]]

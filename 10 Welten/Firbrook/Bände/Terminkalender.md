@@ -268,7 +268,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Letzter Samstag im Mai — Tag des Handwerks mit Kunsthandwerkermarkt; die Werkstätten stehen offen** · Gassen der Neustadt · Handwerkerinnen und Handwerker der Gassen, Amt 80 · *formelbasiert* · für alle
 
-**Letzter Samstag im Mai, 9–17 Uhr — Tag der offenen Strecke: Radfahrer, Läufer, Skater, Rollstuhlfahrer und Familien mit Kinderwagen haben den Ring für sich; Autos und Motorräder bleiben draußen** · Rennstrecke · Glenhaven Ring GmbH mit dem Automobilclub Salzpass · *formelbasiert* · für alle *(Entwurf)*
+**Letzter Samstag im Mai, 9–17 Uhr — Tag der offenen Strecke: Radfahrer, Läufer, Skater, Rollstuhlfahrer und Familien mit Kinderwagen haben den Ring für sich; Autos und Motorräder bleiben draußen** · Rennstrecke · Glenhaven Ring GmbH mit dem Automobilclub Salzpass · *formelbasiert* · für alle
 
 **Letzter Sonntag im Mai — Blaulichttag: alle Blaulichtorganisationen zeigen sich gemeinsam in der Innenstadt** · Hauptplatz und Domplatz · Feuerwehr mit Malteser, Luftrettung der DRF, Polizeiinspektion und Bergwacht · *formelbasiert* · für alle
 
@@ -364,7 +364,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **3. Samstag im September — Almabtrieb der Nord- und Westalmen über Passstraße Nord, Ategnatastraße, Aubry-Ring und Herluinstraße, der Aubry-Ring an diesem Tag gesperrt; Viehscheid am Matugenaplatz in Neelville** · Almgenossenschaft Warmes Land · *formelbasiert* · für alle am Weg
 
-**3. Sonntag im September, 9 Uhr — Marathon mit Halbmarathon, 10-km-Lauf und Kinderlauf: der Marathon vom Hauptplatz über Glenhaven ins Vorland nach Neelville und zurück, mit einer Schleife durch den Kurpark; der Halbmarathon ab Neelville; die 10 km durch Altstadt und Kurpark; Ziel für alle am Hauptplatz** · Hauptplatz, Glenhaven, Neelville, Kurpark · TV Firbrook 1848 · *formelbasiert* · für alle, die mitlaufen, und alle am Weg *(Entwurf)*
+**3. Sonntag im September, 9 Uhr — Marathon mit Halbmarathon, 10-km-Lauf und Kinderlauf: der Marathon vom Hauptplatz über Glenhaven ins Vorland nach Neelville und zurück, mit einer Schleife durch den Kurpark; der Halbmarathon ab Neelville; die 10 km durch Altstadt und Kurpark; Ziel für alle am Hauptplatz** · Hauptplatz, Glenhaven, Neelville, Kurpark · TV Firbrook 1848 · *formelbasiert* · für alle, die mitlaufen, und alle am Weg
 
 **4. Samstag im September, 14 Uhr — Jahreshauptübung der Feuerwehr, öffentlich** · wechselndes Objekt · Feuerwehr Firbrook · *formelbasiert* · für alle, die zuschauen
 
@@ -374,7 +374,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **1. Samstag im September, Freitag bis Montag — Kerwe zur Kirchweih der Feldkirche: Kerwebaum, Fahrgeschäfte, am Sonntag der Kerweumzug** · Festwiese · evangelische Gemeinde Kirchacker mit den Leuten von Kirchacker, Schausteller · *formelbasiert* · für alle
 
-**Kerwemontag, Montag nach dem 1. Samstag im September, ab 15 Uhr — Radrennen zum Abschluss der Kerwe: durch den Kessel nach Glenhaven und zurück, dann über die Passstraße auf den Salzpass und wieder hinunter; Start und Ziel an der Festwiese** · Festwiese, Glenhaven, Passstraße zum Salzpass · Stadt, Amt 40 · *formelbasiert* · für alle am Weg *(Entwurf)*
+**Kerwemontag, Montag nach dem 1. Samstag im September, ab 15 Uhr — Radrennen zum Abschluss der Kerwe: durch den Kessel nach Glenhaven und zurück, dann über die Passstraße auf den Salzpass und wieder hinunter; Start und Ziel an der Festwiese** · Festwiese, Glenhaven, Passstraße zum Salzpass · Stadt, Amt 40 · *formelbasiert* · für alle am Weg
 
 **2. Sonntag im September — Tag des offenen Denkmals** · Kathedrale, Burg, Roter Turm, Speicher und Fachwerk · Stadt mit Dombauhütte, Stiftung der Burgherren und Turmverein · *formelbasiert* · für alle
 
@@ -384,7 +384,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **1. Samstag im Oktober und der Sonntag danach — Offene Speicher, Ateliers und Werkstätten offen** · Speicherufer, Ringbrücke, Gassen der Neustadt, Fischerwiek · Ateliers und Werkstätten der Stadt · *formelbasiert* · für alle
 
-**1. Samstag im Oktober, 14 Uhr — Ringlauf über eine oder zwei Runden der Rennstrecke (5,8 und 11,6 km), dazu eine Kinderrunde durch die Boxengasse** · Rennstrecke · TV Firbrook 1848 · *formelbasiert* · für alle, die mitlaufen *(Entwurf)*
+**1. Samstag im Oktober, 14 Uhr — Ringlauf über eine oder zwei Runden der Rennstrecke (5,8 und 11,6 km), dazu eine Kinderrunde durch die Boxengasse** · Rennstrecke · TV Firbrook 1848 · *formelbasiert* · für alle, die mitlaufen
 
 **1. Sonntag im Oktober, Erntedank — Gottesdienst mit Erntedankkranz** · Kathedrale · Landfrauen Firbrook und Tal · *formelbasiert* · für alle
 
@@ -574,7 +574,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **25. Dezember — Gottesdienst mit dem ganzen Hauptgeläut** · Kathedrale · Kathedrale · *fest* · für alle
 
-**Erstes Wochenende nach Weihnachten (Samstag zwischen 27. Dezember und 2. Januar und der Sonntag danach) — Stadtturnier im Hallenfußball auf dem Kleinfeld: die Mannschaften des Firbrook Athletic 1900 e. V. ohne die Profis, des FC Klosterbrunn, der SG Glenhaven-Candlewick und des SV Neelville, die Freizeitmannschaften und Mannschaften von Feuerwehr, Polizeiinspektion, Maltesern, Stadtwerken, Stadtverwaltung, Bau Duffy, Glenhaven Ring GmbH, den Brüdern der Abtei St. Johannes und dem Schulzentrum der MacCorquodale-Schulen** · Rosalie-Bouchard-Arena (ST-35) · Firbrook Athletic 1900 e. V. und FC Klosterbrunn im Wechsel · *formelbasiert* · für alle *(Entwurf)*
+**Erstes Wochenende nach Weihnachten (Samstag zwischen 27. Dezember und 2. Januar und der Sonntag danach) — Stadtturnier im Hallenfußball auf dem Kleinfeld: die Mannschaften des Firbrook Athletic 1900 e. V. ohne die Profis, des FC Klosterbrunn, der SG Glenhaven-Candlewick und des SV Neelville, die Freizeitmannschaften und Mannschaften von Feuerwehr, Polizeiinspektion, Maltesern, Stadtwerken, Stadtverwaltung, Bau Duffy, Glenhaven Ring GmbH, den Brüdern der Abtei St. Johannes und dem Schulzentrum der MacCorquodale-Schulen** · Rosalie-Bouchard-Arena (ST-35) · Firbrook Athletic 1900 e. V. und FC Klosterbrunn im Wechsel · *formelbasiert* · für alle
 
 #### Silvester
 

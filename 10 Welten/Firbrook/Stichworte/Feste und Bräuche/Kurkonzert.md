@@ -26,7 +26,6 @@ Mai bis September, sonntags — Kurkonzert im Musikpavillon · Kurpark (ST-58) �
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Sommer]]
-  - [[Terminregister#Aus Terminkalender · 2026-12-10]]
 - [[Terminkalender]]
   - [[Terminkalender#Mai]]
 - [[Themenband_Gesundheitsversorgung]]

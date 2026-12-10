@@ -74,7 +74,7 @@ Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hil
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Glenhaven, Abschnitt 2.2.*
 
-**Keren Gauvin (42), Vorsitzende der SG Glenhaven-Candlewick** — Vermessungstechnikerin im Bauamt der Stadt; kreidet die Linien des Platzes selbst ab, mit dem Maßband ihres Amtes. Will eine Frauenmannschaft gründen. *(Entwurf)*
+**Keren Gauvin (42), Vorsitzende der SG Glenhaven-Candlewick** — Vermessungstechnikerin im Bauamt der Stadt; kreidet die Linien des Platzes selbst ab, mit dem Maßband ihres Amtes. Will eine Frauenmannschaft gründen.
 
 ### Höfe
 
@@ -184,7 +184,7 @@ Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen s
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neelville, Abschnitt 2.2.*
 
-**Brice Fleury (55), Vorsitzender des SV Neelville** — Landmaschinenmechaniker; war dreißig Jahre Torwart der Reserve und mäht den Platz mit einem Traktor, den er selbst wieder aufgebaut hat. Spart für den Verein auf Flutlicht. *(Entwurf)*
+**Brice Fleury (55), Vorsitzender des SV Neelville** — Landmaschinenmechaniker; war dreißig Jahre Torwart der Reserve und mäht den Platz mit einem Traktor, den er selbst wieder aufgebaut hat. Spart für den Verein auf Flutlicht.
 
 ### Höfe
 

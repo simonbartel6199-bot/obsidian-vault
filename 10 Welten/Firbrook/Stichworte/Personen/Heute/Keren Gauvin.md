@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - Vermessungstechnikerin im Bauamt der Stadt; kreidet die Linien des Platzes selbst ab, mit dem Maßband ihres Amtes
-- Will eine Frauenmannschaft gründen. *(Entwurf)*
+- Will eine Frauenmannschaft gründen
 
 ## Verbunden mit
 - [[Glenhaven]]

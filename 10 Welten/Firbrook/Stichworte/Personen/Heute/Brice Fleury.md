@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - Landmaschinenmechaniker; war dreißig Jahre Torwart der Reserve und mäht den Platz mit einem Traktor, den er selbst wieder aufgebaut hat
-- Spart für den Verein auf Flutlicht. *(Entwurf)*
+- Spart für den Verein auf Flutlicht
 
 ## Verbunden mit
 - [[Neelville]]

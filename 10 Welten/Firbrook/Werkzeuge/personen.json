@@ -333,7 +333,7 @@
   "name": "Keren Gauvin",
   "alter": 42,
   "rolle": "Vorsitzende der SG Glenhaven-Candlewick",
-  "text": "Vermessungstechnikerin im Bauamt der Stadt; kreidet die Linien des Platzes selbst ab, mit dem Maßband ihres Amtes. Will eine Frauenmannschaft gründen. *(Entwurf)*",
+  "text": "Vermessungstechnikerin im Bauamt der Stadt; kreidet die Linien des Platzes selbst ab, mit dem Maßband ihres Amtes. Will eine Frauenmannschaft gründen.",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Leise Verbindungen",
   "kopf": [
@@ -874,7 +874,7 @@
   "name": "Brice Fleury",
   "alter": 55,
   "rolle": "Vorsitzender des SV Neelville",
-  "text": "Landmaschinenmechaniker; war dreißig Jahre Torwart der Reserve und mäht den Platz mit einem Traktor, den er selbst wieder aufgebaut hat. Spart für den Verein auf Flutlicht. *(Entwurf)*",
+  "text": "Landmaschinenmechaniker; war dreißig Jahre Torwart der Reserve und mäht den Platz mit einem Traktor, den er selbst wieder aufgebaut hat. Spart für den Verein auf Flutlicht.",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Leise Verbindungen",
   "kopf": [
@@ -8095,11 +8095,11 @@
   "rolle": "Vorsitz",
   "text": "",
   "band": "Buch_der_kleinen_Vereine",
-  "abschnitt": "SG Glenhaven-Candlewick *(Entwurf)*",
+  "abschnitt": "SG Glenhaven-Candlewick",
   "kopf": [
    "Buch der kleinen Vereine *(Entwurf)*",
    "Kapitel 2 · Sport",
-   "SG Glenhaven-Candlewick *(Entwurf)*"
+   "SG Glenhaven-Candlewick"
   ],
   "zeile": 90,
   "art": "zelle"
@@ -8110,11 +8110,11 @@
   "rolle": "Vorsitz",
   "text": "",
   "band": "Buch_der_kleinen_Vereine",
-  "abschnitt": "SV Neelville *(Entwurf)*",
+  "abschnitt": "SV Neelville",
   "kopf": [
    "Buch der kleinen Vereine *(Entwurf)*",
    "Kapitel 2 · Sport",
-   "SV Neelville *(Entwurf)*"
+   "SV Neelville"
   ],
   "zeile": 105,
   "art": "zelle"

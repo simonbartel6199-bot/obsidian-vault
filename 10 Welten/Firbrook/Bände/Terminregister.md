@@ -228,7 +228,7 @@
 | ✓ Stadtmeisterschaft im Schach | im Winter *(Tag offen)* | Lesesaal der Stadtbibliothek (ST-17) | Schachclub Firbrook | Buch der kleinen Vereine |
 | ✓ Burns-Abend | im Januar *(Tag offen)* | Saal der Stadtpfeifer, Musikschule (ST-18) | Gälische Gesellschaft Firbrook | Buch der kleinen Vereine |
 | ✓ Schwur des Landfriedens zum Auftakt des Winterturniers | am ersten Turniertag | Burg | Ritterschaft vom Burghügel | Buch der kleinen Vereine |
-| ✓ Stadtturnier im Hallenfußball auf dem Kleinfeld, ohne die Profis von Athletic *(Entwurf)* | erstes Wochenende nach Weihnachten | Rosalie-Bouchard-Arena (ST-35) | Firbrook Athletic 1900 e. V. und FC Klosterbrunn im Wechsel | Terminkalender 2 |
+| ✓ Stadtturnier im Hallenfußball auf dem Kleinfeld, ohne die Profis von Athletic | erstes Wochenende nach Weihnachten | Rosalie-Bouchard-Arena (ST-35) | Firbrook Athletic 1900 e. V. und FC Klosterbrunn im Wechsel | Terminkalender 2 |
 
 ### Frühling
 
@@ -256,7 +256,7 @@
 | ✓ Hochamt zu Ostern mit dem Kirchenchor der Unterstadt | Ostersonntag | Kirche mit Kirchhof (ST-38), Dónalsplatz | Kirchenchor St. Dónal der Unterstadt | Buch der kleinen Vereine |
 | ✓ Osternacht mit dem Kirchenchor Neelville | Karsamstag auf Ostersonntag | Kirche am Anger, Neelville | Kirchenchor Neelville | Buch der kleinen Vereine |
 | ✓ Pflanzenmarkt im Hof der Gärtnerei Blanchard | im Frühjahr *(Tag offen)* | Bunte Reihe, Fischerwiek | Gärtnerei Blanchard | TB WuH 4 |
-| ✓ Tag der offenen Strecke für Radfahrer, Läufer, Skater und alle ohne Motor *(Entwurf)* | letzter Samstag im Mai | Rennstrecke | Glenhaven Ring GmbH mit dem Automobilclub Salzpass | Terminkalender 2 |
+| ✓ Tag der offenen Strecke für Radfahrer, Läufer, Skater und alle ohne Motor | letzter Samstag im Mai | Rennstrecke | Glenhaven Ring GmbH mit dem Automobilclub Salzpass | Terminkalender 2 |
 
 ### Sommer
 
@@ -319,9 +319,9 @@
 | ✓ Erntedankgottesdienst mit dem Kirchenchor Neelville | Erntedank *(Tag offen)* | Gastgarten des Cafés und Restaurants am Anger, Neelville | Kirchenchor Neelville mit Pfarrerin Ylva Rousseau | Buch der Menschen der Dörfer, Buch der kleinen Vereine |
 | ✓ Offene Speicher: Ateliers und Werkstätten offen | erstes Oktoberwochenende, Samstag und Sonntag | Speicherufer, Ringbrücke, Gassen der Neustadt, Fischerwiek | Ateliers und Werkstätten der Stadt | TB KuM 7 |
 | ✓ Jahreshauptübung der Feuerwehr, öffentlich | vierter Samstag im September, 14 Uhr | wechselndes Objekt | Feuerwehr Firbrook | OB Fw 11 |
-| ✓ Radrennen zur Kerwe durch den Kessel und über den Salzpass *(Entwurf)* | Kerwemontag ab 15 Uhr, zum Abschluss der Kerwe | Festwiese, Glenhaven, Passstraße zum Salzpass | Stadt, Amt 40 | Terminkalender 2 |
-| ✓ Marathon mit Halbmarathon, 10-km-Lauf und Kinderlauf *(Entwurf)* | 3. Sonntag im September | Hauptplatz, Glenhaven, Neelville, Kurpark | TV Firbrook 1848 | Terminkalender 2 |
-| ✓ Ringlauf auf der Rennstrecke *(Entwurf)* | 1. Samstag im Oktober | Rennstrecke | TV Firbrook 1848 | Terminkalender 2 |
+| ✓ Radrennen zur Kerwe durch den Kessel und über den Salzpass | Kerwemontag ab 15 Uhr, zum Abschluss der Kerwe | Festwiese, Glenhaven, Passstraße zum Salzpass | Stadt, Amt 40 | Terminkalender 2 |
+| ✓ Marathon mit Halbmarathon, 10-km-Lauf und Kinderlauf | 3. Sonntag im September | Hauptplatz, Glenhaven, Neelville, Kurpark | TV Firbrook 1848 | Terminkalender 2 |
+| ✓ Ringlauf auf der Rennstrecke | 1. Samstag im Oktober | Rennstrecke | TV Firbrook 1848 | Terminkalender 2 |
 
 ---
 
@@ -363,15 +363,3 @@
 ## 6 · Neu gesammelt *(ungeprüft)*
 
 *Automatisch gesammelt (Plugin Terminsammler), sobald ein Band vom Entwurf zum Kanon wird. Prüfen, in die Abschnitte 1–4 übernehmen oder streichen und die Zeile hier löschen. Was hier steht, gilt noch nicht.*
-
-### Aus Terminkalender · 2026-12-10
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Heimspiel im Februar | Februar | *(offen)* | *(offen)* | Terminkalender 2 | Zeitangabe · Sport | Ein Heimspiel im Februar — Freiluftspiel der Candlewick Ospreys mit Eisbühne auf dem Rasen · Stadion · Candlewick HC · lose (Spielplan der Liga) · für alle mit Karte |
-| Mai bis September, sonntags — Kurkonzert im Musikpavillon | Mai; September; sonntags | *(offen)* | *(offen)* | Terminkalender 2 | Zeitangabe · Konzert | Mai bis September, sonntags — Kurkonzert im Musikpavillon · Kurpark (ST-58) · Kurverwaltung (offen) · fest · für alle |
-| Letzter Samstag im Juli — Sommerturnier der Freizeitmannschaften | Juli | *(offen)* | *(offen)* | Terminkalender 2 | Zeitangabe · Sport | Letzter Samstag im Juli — Sommerturnier der Freizeitmannschaften · Leichtathletik- und Breitensportstadion, Klosterbrunn · FC Klosterbrunn · formelbasiert |
-| Herbstmarkt | Oktober | *(offen)* | *(offen)* | Terminkalender 2 | Zeitangabe · Markt | Samstag im Oktober und der Sonntag danach — Herbstmarkt mit Käsepreis, Bergkäse aus dem Vorland und aus dem Kessel, Jury aus der Stadt · (Ort offen) · Ehrbare Käsergilde vom Tal · … |
-| Dienstags, 9–12 Uhr — Sprechstunde der Stadt | Dienstags; 9–12 Uhr | *(offen)* | *(offen)* | Terminkalender 3 | Zeitangabe · Versammlung | Dienstags, 9–12 Uhr — Sprechstunde der Stadt · Rathaus der Ortsgemeinde, Esunertosplatz (GF DK-03) · Stadt · fest · für alle |
-| Donnerstags, 9–12 Uhr — Sprechstunde der Stadt | Donnerstags; 9–12 Uhr | *(offen)* | *(offen)* | Terminkalender 4 | Zeitangabe · Versammlung | Donnerstags, 9–12 Uhr — Sprechstunde der Stadt · Rathaus der Ortsgemeinde am Anger (GF DV-03) · Stadt · fest · für alle |
-| Übers Jahr — Konzerte, Theater und Messen | *(offen)* | *(offen)* | *(offen)* | Terminkalender 1 | Name · Konzert | Übers Jahr — Konzerte, Theater und Messen · Rosalie-Bouchard-Arena · Arena GmbH · lose |
