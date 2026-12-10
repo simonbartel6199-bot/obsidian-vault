@@ -57,6 +57,8 @@ Wer mit dem Zug ins Tal kommt, betritt die Stadt in Gartenfeld, und wer hier woh
   - [[Gebaeudefuehrer#Gartenfeld]]
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#Gartenfeld]]
+- [[Oertliches_Netz_Gartenfeld]]
+  - [[Oertliches_Netz_Gartenfeld#3 · Quer durch Gartenfeld]]
 - [[Stadtband]]
   - [[Stadtband#Gartenfeld]]
 - [[Themenband_Kirchen_und_Glaube]]

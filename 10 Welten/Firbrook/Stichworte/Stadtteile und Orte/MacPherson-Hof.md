@@ -34,6 +34,8 @@ Einzelhof im Südwesten jenseits der Firwater, Weidehof
   - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]
   - [[Buch_der_Menschen_Firbrook#Im Kanalviertel]]
   - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]
+- [[Oertliches_Netz_Gartenfeld]]
+  - [[Oertliches_Netz_Gartenfeld#4 · Nach außen]]
 - [[Stadtband]]
   - [[Stadtband#Umland]]
 - [[Stadtbuch]]

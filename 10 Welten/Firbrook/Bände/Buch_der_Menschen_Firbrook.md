@@ -46,7 +46,7 @@ Ausgelagertes Buch zum *Stadtbuch Firbrook* und zu den Viertelbänden.
 
 Ashworth und Pelletier grüßen sich jeden Morgen über den Platz. Cartwright stellt die Uhr, deren Glocke Hagedorn zu jeder Sitzung läuten lässt. Jensen arbeitet bei Kjeldsen. Marsden wohnt über Mann. Stewart schickt Gäste, die ein Buch über das Tal suchen, zu Davies, und solche, die warten müssen, zu Mann.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neustadt, Abschnitt 2.1.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neustadt, Abschnitt 2.1.*
 
 ### Untertorstraße und Salzstraße
 
@@ -82,7 +82,7 @@ Ashworth und Pelletier grüßen sich jeden Morgen über den Platz. Cartwright st
 
 Dixon kauft bei Hinrichs, deren Sohn das Brot in die Gassen fährt. Lister legt Pakete bei Gardner ab. Grant holt sein Fleisch vom MacPherson-Hof, Hinrichs ihr Mehl vom Munro-Hof. Bier zapft bei Doyle, die ihr Brot von Hinrichs und ihre Wurst von Grant bekommt. Falk und Gagnon arbeiten beide am Roten Turm.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neustadt, Abschnitt 2.2.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neustadt, Abschnitt 2.2.*
 
 ### Diviciacosstraße und Pilgerstraße
 
@@ -122,7 +122,7 @@ Dixon kauft bei Hinrichs, deren Sohn das Brot in die Gassen fährt. Lister legt 
 
 Winter arbeitet unter Bradshaws Praxis und bezieht ihr Steinöl bei Morrison. Sandford bekommt ihre Patienten von Bradshaw. Brandt schneidet Allard seit dreißig Jahren die Haare, Hose kürzt ihm die Hosen. Blackwood spielt in der Kathedrale, die Ashworth aufschließt. Die Morgensterns verkaufen Sterne von Sartorius neben ihrem eigenen Glas.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neustadt, Abschnitt 2.3.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neustadt, Abschnitt 2.3.*
 
 ### In den Gassen
 
@@ -164,7 +164,7 @@ Winter arbeitet unter Bradshaws Praxis und bezieht ihr Steinöl bei Morrison. Sa
 
 Gottfried Faber bemalt die Kugeln seines Sohnes. Voss legt Davies die Leseliste hin. Nehr bringt MacDonald im Herbst die ersten Äpfel; abends sitzen beide bei Keane, sie mit einem Tee. Moretti bindet die Sträuße, für die Claes die Ringe macht. Morrison liefert das Steinöl an Winter. Aubert und Faber teilen sich im Advent die Schulklassen.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neustadt, Abschnitt 2.4.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neustadt, Abschnitt 2.4.*
 
 ### Am Speicherufer
 
@@ -196,7 +196,7 @@ Gottfried Faber bemalt die Kugeln seines Sohnes. Voss legt Davies die Leseliste 
 
 Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griffiths aus. Bouchard trinkt jeden Morgen seinen Kaffee bei Owen und sagt ihr, wie hoch das Wasser steht; Sutcliffe fragt ihn danach. Sherwood füttert die Enten, die Owen nicht will. Buktu schreibt in Owens Café.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neustadt, Abschnitt 2.5.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neustadt, Abschnitt 2.5.*
 
 ### Die Stände des Wochenmarkts
 
@@ -214,13 +214,13 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 **Misty Toe (29), Floristin auf dem Wochenmarkt** — verkauft Schnittblumen aus dem Tal und im Advent Mistelzweige, die sie selbst von den alten Obstbäumen am Kloster schneidet. Über ihrem Stand hängt ein Zweig; wer darunter stehen bleibt, kauft meistens zwei. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
 
-*Verhältnisse: Örtliches Beziehungsnetz Neustadt, Kapitel 3 und 4.* *(Entwurf)*
+*Verhältnisse: Örtliches Beziehungsnetz Neustadt, Kapitel 3 und 4.*
 
 ### Die Lichter in der Stadt
 
 **Lars Krismes (38), Lichtertechniker der Stadtwerke** — hängt jedes Jahr im November die Lichterketten in der Altstadt auf, sitzt dafür drei Wochen im Hubsteiger und legt am Samstag vor dem ersten Advent auf dem Hauptplatz den Hebel von 1900 um, der die ganze Stadt auf einmal hell macht.
 
-*Verhältnisse: Örtliches Beziehungsnetz Neustadt, Kapitel 4.* *(Entwurf)*
+*Verhältnisse: Örtliches Beziehungsnetz Neustadt, Kapitel 4.*
 
 ---
 
@@ -267,6 +267,8 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 #### Leise Verbindungen
 
 Berg und Tin teilen sich die Zeitungen. Hadley isst bei Ferguson, Greenwood sitzt an Fahrtagen neben ihr am Schuppen. Parry und Ferreira spielen Schach unter der Marquise, Charbonneau sieht es vom Empfang und sagt nichts. Dahl bekommt ihre Blumen für das Café von Mazur.
+
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Gartenfeld, Abschnitt 2.1.* *(Entwurf)*
 
 ### Herluinstraße und Bahnhofsviertel
 
@@ -324,6 +326,8 @@ Berg und Tin teilen sich die Zeitungen. Hadley isst bei Ferguson, Greenwood sitz
 
 Yılmaz fährt das Rad von Jenkins aus dem Gewerbe. Turner wohnt über Costa und probiert ihr Eis; Drummond winkt ihr jeden Morgen. Seidel bringt Nolan, Reich und Mercier die Post. Kennedy schickt ihre Patienten mit dem Rezept zu Mercier, und Mercier schickt die, die keinen Arzt brauchen, zurück zu Lemieux auf einen Tee.
 
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Gartenfeld, Abschnitt 2.2.* *(Entwurf)*
+
 ### Im Kanalviertel
 
 *Gervaiskai und Idriskai, die Grachten, die Souterrains und die Ringbrücke*
@@ -353,6 +357,8 @@ Yılmaz fährt das Rad von Jenkins aus dem Gewerbe. Turner wohnt über Costa und
 #### Leise Verbindungen
 
 Rees backt mit der Butter von Rine. Lorenzen wohnt über Russo und steht ihm Modell. Daly spielt auf der Brücke, die Russo malt. Lambert angelt vor der Kneipe von Desjardins. Rioux gießt die Blumen über Bairds Werkstatt, und Baird hat ihr den Stock für die Kanne gebaut.
+
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Gartenfeld, Abschnitt 2.3.* *(Entwurf)*
 
 ### Im Wohngebiet am Rand
 
@@ -389,6 +395,8 @@ Rees backt mit der Butter von Rine. Lorenzen wohnt über Russo und steht ihm Mod
 #### Leise Verbindungen
 
 McLaren arbeitet bei MacLean, Silie verkauft in ihrem Hofladen. Traoré bringt ihre Kita-Gruppe zu MacLean. Kowalski geht in Duffys Klasse, an der Beck Hausmeister ist, und holt sonntags das Brot bei Fontaine, während Gray die Glocke läutet. Gosselin grüßt Gray jeden Morgen auf dem Weg zum Zug.
+
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Gartenfeld, Abschnitt 2.4.* *(Entwurf)*
 
 ### Gewerbe an der Bahn und Güterbahnhof
 
@@ -445,6 +453,8 @@ McLaren arbeitet bei MacLean, Silie verkauft in ihrem Hofladen. Traoré bringt i
 #### Leise Verbindungen
 
 Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie ausfährt. Kamp arbeitet bei Moreau, Schweiß hat sein Baumhaus mit einem Geländer versehen. Polglase hilft an Fahrtagen der Dampfmannschaft am Lokschuppen. Jenkins baut die Lastenräder, mit denen die Läden der Herluinstraße beliefert werden.
+
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Gartenfeld, Abschnitt 2.5.* *(Entwurf)*
 
 ---
 

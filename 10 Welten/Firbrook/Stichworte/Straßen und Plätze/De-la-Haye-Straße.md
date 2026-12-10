@@ -36,6 +36,8 @@ vom Bahnhofsplatz in der Achse des Portals nach Norden ins Bahnhofsviertel
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-63 · Grand Hôtel de la Gare · B]]
   - [[Gebaeudefuehrer#ST-67 · Lichtspielhaus · A]]
+- [[Oertliches_Netz_Gartenfeld]]
+  - [[Oertliches_Netz_Gartenfeld#Antenne Firwater]]
 - [[Themenband_Gesundheitsversorgung]]
   - [[Themenband_Gesundheitsversorgung#4 · Praxen und Apotheken in den Vierteln]]
 - [[Themenband_Kultur_und_Medien]]
