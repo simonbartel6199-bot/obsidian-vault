@@ -67,6 +67,8 @@ Christmette der Kathedrale
   - [[Oertliches_Netz_Klosterbrunn#Der Quellbock]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Jahreslauf]]
+- [[Terminkalender]]
+  - [[Terminkalender#Dezember]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#2 · Das Bistum und die Kathedrale]]
   - [[Themenband_Kirchen_und_Glaube#3 · Das Kloster]]

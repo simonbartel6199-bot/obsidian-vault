@@ -20,10 +20,10 @@ Lichter an den Pestgräbern von 1566
 - Die Pestgräber im Kirchhof der Feldkirche liegen weiter, wo sie liegen, und an Allerseelen kommen die Familien beider Seiten.
 - Auf dem Kirchhof liegen die Pestgräber.
 - Vaughan geht mit jeder Klasse einmal zu den Pestgräbern.
+- November, Allerseelen, abends — Lichter an den Pestgräbern von 1566 · Kirchhof der Feldkirche, Kirchacker · Leute von Kirchacker · *fest* · für alle
 - Ilka Vaughan geht mit jeder Klasse einmal zur Hauptwache und einmal zu den Pestgräbern; Hausmeister ist Ilan Cohen, Gerätewart der Freiwilligen Feuerwehr.
 - Im Kirchhof liegen die Pestgräber von 1566 und der Feldpfarrer Eanna.
 - Tabea Reinhardt (37), Pfarrerin der Feldkirche — kam vor sechs Jahren ins Tal; hält am Allerseelenabend die Andacht an den Pestgräbern und liest die Namen, die noch zu lesen sind. *(Buch der Menschen)*
-- November stellen die Leute von Kirchacker Lichter an die Pestgräber von 1566, und Pfarrerin Tabea Reinhardt liest die Namen, die noch zu lesen sind (Terminregister).
 
 ## Verbunden mit
 - [[Die zweite Pest (1566)]] · [[Kirchacker]] · [[Sinéad Farrell]] · [[Ilka Vaughan]]
@@ -39,6 +39,8 @@ Lichter an den Pestgräbern von 1566
 - [[Oertliches_Netz_Kirchacker]]
   - [[Oertliches_Netz_Kirchacker#2.1 · Eannaplatz und Feldkirche]]
   - [[Oertliches_Netz_Kirchacker#Allerseelen]]
+- [[Terminkalender]]
+  - [[Terminkalender#November]]
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]
 - [[Themenband_Kirchen_und_Glaube]]

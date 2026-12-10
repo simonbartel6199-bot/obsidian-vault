@@ -40,6 +40,7 @@ Glockenspiel: Nikolausruf, mittags ein Lied nach dem Kirchenjahr
   - [[Stadtbuch#Ein Tag im Advent · die Verkäuferin vom Markt]]
 - [[Terminkalender]]
   - [[Terminkalender#Täglich]]
+  - [[Terminkalender#Dezember]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#11 · Wenn die Glocken läuten]]
 - [[Themenband_Weihnachten_und_Advent]]

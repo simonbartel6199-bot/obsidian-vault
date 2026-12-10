@@ -17,6 +17,7 @@ Weihnachtsbaum am Dónalsplatz aus dem Wäldchen der Bauern
 - Rahmen: Advent *(Tag offen)*
 - Ort: Unterstadt, Dónalsplatz
 - Ausrichter: Bauern und Nachbarn der Unterstadt
+- Advent — Weihnachtsbaum am Dónalsplatz aus dem Wäldchen der Bauern · Unterstadt, Dónalsplatz · Bauern und Nachbarn der Unterstadt · *beweglich* · für alle
 
 ## Verbunden mit
 - [[Dónalsplatz]] · [[Unterstadt]]
@@ -24,3 +25,5 @@ Weihnachtsbaum am Dónalsplatz aus dem Wäldchen der Bauern
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
+- [[Terminkalender]]
+  - [[Terminkalender#November]]

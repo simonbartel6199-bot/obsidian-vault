@@ -52,6 +52,8 @@ Auf dem Markt der Stadt ist es Brauch, im Herbst den besten Käse des Tals zu k�
   - [[Stadtbuch#Ein Herbsttag · der Bauer vom Kartoffelhof]]
   - [[Stadtbuch#Wer mit wem nicht redet]]
   - [[Stadtbuch#Zu Neelville: freundlich, mit altem Spott]]
+- [[Terminkalender]]
+  - [[Terminkalender#Oktober]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#5 · Neelville]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#11 · Milch und Käse]]

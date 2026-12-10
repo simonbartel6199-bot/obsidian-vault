@@ -20,6 +20,8 @@ Glühweinstand der Feuerwehr
 - Am Südwestgiebel zum Vorburghof, ca. 6 × 5,6 m unter den zwei Kastanien: Kalksteinpflaster, Tische und Bänke aus Eiche für ca. 40 Gäste, Laternen an den Stämmen; im Advent ein Glühweinstand.
 - Im Mai weiße Kerzen, im Herbst sammeln die Kinder Kastanien auf dem Pflaster; im Advent hängen Laternen an den Stämmen und darunter steht der Glühweinstand.
 - Am Wochenende steht die Feuerwehr mit ihrem Glühweinstand am Markt, und man hört ihr Lachen über den ganzen Platz.
+- Im Advent — die Burg mit verlängerter Öffnung und ohne Ruhetag; Sonderausstellung, jährlich wechselnd, abwechselnd im Festsaal und in der Führerstube; Kapellenglocken am Abend; Glühweinstand unter den Kastanien im Vorburghof · Burg · Stiftung der Burgherren, Burgschenke · *beweglich* · für alle
+- An den vier Adventswochenenden ab 15 Uhr — Glühweinstand der Feuerwehr · Weihnachtsmarkt · Feuerwehr · *beweglich* · für alle
 - Den Erlös ihres Glühweinstands teilt die Feuerwehr zwischen der Jugendfeuerwehr und ihrer eigenen Kasse; die Landfrauen geben ihren für einen guten Zweck, die Christbaumsammlung bringt der Jugendfeuerwehr Spenden, und der Speicherbrauch verteilt, was gesammelt wird, ohne Namen.
 
 ## Verbunden mit
@@ -37,5 +39,7 @@ Glühweinstand der Feuerwehr
   - [[Organisationsband_Feuerwehr#Wiederkehrende Termine]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Ein Tag im Advent · die Verkäuferin vom Markt]]
+- [[Terminkalender]]
+  - [[Terminkalender#Dezember]]
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#13 · Wer trägt und bezahlt]]

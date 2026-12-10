@@ -35,6 +35,8 @@ einer der kleinen Plätze im Nordosten, zum Burghügel hin, nach Fürstin Lituma
   - [[Organisationsband_Feuerwehr#Abnahme des Weihnachtsmarkts]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Im Jahreslauf]]
+- [[Terminkalender]]
+  - [[Terminkalender#November]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
 - [[Themenband_Bildung]]

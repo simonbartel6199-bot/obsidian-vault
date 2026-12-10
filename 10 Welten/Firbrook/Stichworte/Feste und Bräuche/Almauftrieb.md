@@ -20,6 +20,7 @@ Almauftrieb
 - Daraus erklären sich die Baujahre, die Monatsbilder mit dem Almauftrieb am Grundsteintag, die Figur des Glöckners Huw, die Grablege der Gründerin unter ihrem Grundstein, die Namen der Glocken nach dem Brand und die Orgel des Barock.
 - Woran sie hängt: am Almauftrieb und am Almabtrieb am zweiten Samstag im September mit Viehscheid am Esunertosplatz.
 - Beim Almauftrieb läuft Elouan Lambert vorne neben dem Leitpferd.
+- Samstag im Juni, früh um fünf — Almauftrieb; die Tiere der Stadt-Höfe ziehen durch Unterstadt und Kirchacker, die Kreuzungen sind eine Stunde gesperrt; die Eaglerock-Alm gut zwei Wochen später · Almen · Almgenossenschaften Warmes Land und Sommerweiden · *formelbasiert*, später, solange die Almen Schnee tragen · für alle am Weg
 
 ## Verbunden mit
 - [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Sommerweiden]] · [[Warmes Land]] · [[Elouan Lambert]]
@@ -39,3 +40,5 @@ Almauftrieb
 - [[Oertliches_Netz_Neelville]]
   - [[Oertliches_Netz_Neelville#2.3 · Höfe]]
   - [[Oertliches_Netz_Neelville#Die Almgenossenschaft Warmes Land]]
+- [[Terminkalender]]
+  - [[Terminkalender#Juni]]

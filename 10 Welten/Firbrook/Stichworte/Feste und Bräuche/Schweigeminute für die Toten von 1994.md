@@ -17,6 +17,7 @@ Schweigeminute für die Toten des Seilbahnunglücks von 1994
 - Rahmen: erstes Heimspiel im Winter
 - Ort: Stadion
 - Ausrichter: Firbrook Athletic 1900
+- Erstes Heimspiel im Dezember — Schweigeminute für die Toten des Seilbahnunglücks von 1994 · Stadion · Firbrook Athletic 1900 · *lose* (Spielplan der Liga)
 - Beim ersten Heimspiel im Winter hält Athletic eine Schweigeminute für die Toten des Seilbahnunglücks von 1994, unter ihnen ein früherer Spieler.
 - 1994 · Die Seilbahn: Unter den Toten des Seilbahnunglücks ist ein früherer Spieler; seitdem eine Schweigeminute am ersten Heimspiel im Winter.
 - Schweigeminute: beim ersten Heimspiel im Winter, für die Toten des Seilbahnunglücks von 1994 (siehe Kapitel 2).
@@ -28,6 +29,8 @@ Schweigeminute für die Toten des Seilbahnunglücks von 1994
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Winter]]
+- [[Terminkalender]]
+  - [[Terminkalender#Dezember]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]
   - [[Themenband_Vereine_und_Sport#8 · Was quer liegt]]

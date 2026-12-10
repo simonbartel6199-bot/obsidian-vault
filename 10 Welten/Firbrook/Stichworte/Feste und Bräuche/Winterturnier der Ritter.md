@@ -22,8 +22,8 @@ Winterturnier der Ritter, seit 1290
 - Beim Winterturnier unter der Burg wird das bis heute ausgetragen, nach Regeln.
 - Beim Winterturnier unter der Burg wird der alte Gegensatz nach Regeln ausgetragen.
 - Was das bedeutet: Die Burg auf dem Hügel, das Monument auf der Festwiese, das Winterturnier unter der Burg und eine Stadt, in der keltische und normannische Namen nebeneinander stehen.
+- Dezember, fällt Heiligabend dazwischen, zwischen den Jahren — Winterturnier der Ritter, seit 1290; am ersten Turniertag der Schwur des Landfriedens auf der Burg · Unterstadt, Wiesen am Burghügel; Burg · Ritterschaft vom Burghügel · *formelbasiert* · für alle
 - Gäste und Betten stehen im Themenband Sehenswürdigkeiten und Tourismus, Gottesdienste im Einzelnen im Themenband Kirchen und Glaube, das Winterturnier im Vereinsbuch.
-- Die Pipe Band spielt zur Eröffnung, zum Sonnenfeuer und zum Winterturnier, das Kurorchester zum Ball im Kurhotel.
 
 ## Verbunden mit
 - [[Der Landfrieden (1290)]] · [[Burg (Unterstadt)]] · [[Unterstadt]]
@@ -47,6 +47,8 @@ Winterturnier der Ritter, seit 1290
   - [[Ortsband_Neelville#8 · Beziehungen]]
 - [[Stadtbuch]]
   - [[Stadtbuch#1049 · Die Normannen]]
+- [[Terminkalender]]
+  - [[Terminkalender#Dezember]]
 - [[Themenband_Kultur_und_Medien]]
   - [[Themenband_Kultur_und_Medien#8 · Die übrigen kleinen Vereine der Kultur]]
 - [[Themenband_Weihnachten_und_Advent]]

@@ -33,6 +33,8 @@ der Kirchplatz vor der Kirche der Gärtner
   - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-24 · Kirche · C]]
+- [[Terminkalender]]
+  - [[Terminkalender#November]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
 - [[Themenband_Bildung]]

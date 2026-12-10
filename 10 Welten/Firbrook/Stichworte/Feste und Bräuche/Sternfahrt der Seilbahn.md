@@ -1,6 +1,5 @@
 ---
 typ: veranstaltung
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 wann: "Advent, freitags und samstags"
@@ -21,12 +20,13 @@ Sternfahrt der Seilbahn: Kabinen mit Kerzenlicht und Stern, abends bis 21 Uhr
 - Steht bei den Revisionen im April und November jeden Tag in den Stützen und hat für die Sternfahrt die Laternen mit LED-Kerzen für jede Station gebaut.
 - Freitags und samstags fährt die Bahn bis 21 Uhr zur Sternfahrt; die Spätschicht übernimmt Yolanda Bergeron, die Raupen fahren danach.
 - Am letzten Sternfahrtabend vor Weihnachten fährt nach Betriebsschluss eine Kabine mit allen Bergbahnern zur Mittelstation; dort gibt es Glühwein auf der Veranda, und die Saisonkräfte bekommen ihren Anstecker.
+- Im Advent, freitags und samstags bis 21 Uhr — Sternfahrt der Seilbahn, Kabinen mit Kerzenlicht und Stern · Seilbahn, Berggasthaus · Verkehrsbetriebe · *beweglich* · für alle
 - An den Abenden fährt die Sternfahrt: Die Kabinen sind innen nur von LED-Kerzen in Laternen beleuchtet, außen hängt an jeder ein Stern.
 - Im Advent fährt abends die Sternfahrt mit LED-Kerzen in den Kabinen.
 - Abends fährt die Seilbahn zur Sternfahrt hinauf.
 
 ## Verbunden mit
-- [[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]] · [[Firbrooker Verkehrsbetriebe]] · [[Yolanda Bergeron]]
+- [[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]] · [[Firbrooker Verkehrsbetriebe]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -35,6 +35,8 @@ Sternfahrt der Seilbahn: Kabinen mit Kerzenlicht und Stern, abends bis 21 Uhr
   - [[Organisationsband_Bergbahnen#6 · Personal]]
   - [[Organisationsband_Bergbahnen#9 · Abläufe]]
   - [[Organisationsband_Bergbahnen#11 · Kultur und Traditionen]]
+- [[Terminkalender]]
+  - [[Terminkalender#Dezember]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#6 · Die Seilbahn]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]

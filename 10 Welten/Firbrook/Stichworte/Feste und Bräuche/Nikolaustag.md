@@ -23,7 +23,7 @@ Nikolaustag: Fest des Patrons, Gottesdienst, ganzes Hauptgeläut, Glockenspiel �
 - Am Sonntag findet ein festliches Hochamt mit Chor und Orgel statt, dazu Gottesdienste an den hohen Festen, am Nikolaustag und in der Heiligen Nacht.
 - Am Nikolaustag läutet die Nikolausglocke, der Patron wird mit einem Fest gefeiert.
 - Die Nikolausglocke läutet nur an hohen Festen, am Nikolaustag und in der Heiligen Nacht; dann läuten alle 16 (Bauwerksbuch).
-- Im Krankenhaus hat die Seelsorge ein eigenes Zimmer; in die Pflegeheime gehen die Pfarrer und Pfarrerinnen ihrer Viertel, und am Nikolaustag kommen die Malteser mit ihrer Nikolausaktion.
+- Dezember, Nikolaustag — Fest des Patrons: Gottesdienst, das ganze Hauptgeläut, Glockenspiel „Lasst uns froh und munter sein“ · Kathedrale · Kathedrale · *fest* · für alle
 
 ## Verbunden mit
 - [[Kathedrale St. Nikolaus (Neustadt)]]
@@ -41,6 +41,8 @@ Nikolaustag: Fest des Patrons, Gottesdienst, ganzes Hauptgeläut, Glockenspiel �
   - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
 - [[Ortsband_Neelville]]
   - [[Ortsband_Neelville#Verkehr]]
+- [[Terminkalender]]
+  - [[Terminkalender#Dezember]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#8 · Seelsorge]]
   - [[Themenband_Kirchen_und_Glaube#Das Kirchenjahr in der Stadt]]

@@ -19,6 +19,7 @@ Johannistag, Fest des Patrons, volles Geläut
 - Ausrichter: Abtei St. Johannes
 - Gebraut wird mit dem Wasser der heiligen Quelle: der Quellbock, ein dunkles, starkes Bockbier, gebraut am Johannistag und zur Christnacht angestochen, und Fionnáns Halbgefrorenes, ein Eisbock, der im Winter in den Fässern im Hof vor dem Brauhaus anfriert, bis die Brüder das Eis abschöpfen.
 - Die Johannifeier ist das Fest der Malteser zum Tag Johannes des Täufers, ihres Schutzpatrons: Gottesdienst, Segnung neuer Fahrzeuge, Ehrungen, danach Grillen an der Wache.
+- Juni — Johannistag, Fest des Patrons, volles Geläut · Kloster · Abtei St.
 
 ## Verbunden mit
 - [[Abtei St. Johannes]]
@@ -31,6 +32,8 @@ Johannistag, Fest des Patrons, volles Geläut
   - [[Bauwerksbuch_Kloster#10 · Gärten und Kanaltor]]
 - [[Organisationsband_Rettungsdienst]]
   - [[Organisationsband_Rettungsdienst#Wiederkehrende Termine]]
+- [[Terminkalender]]
+  - [[Terminkalender#Juni]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Das Kirchenjahr in der Stadt]]
 - [[Themenband_Weihnachten_und_Advent]]

@@ -15,6 +15,7 @@ Tag der offenen Tür der Polizeiinspektion *(Termin offen)*
 ## Stichworte
 - Ort: Polizeiinspektion, Ategnatastraße 2
 - Ausrichter: Polizeiinspektion
+- Sonntag im Juni — Tag der offenen Tür der Polizeiinspektion · Polizeiinspektion, Ategnatastraße 2 · Polizeiinspektion · *formelbasiert* · für alle
 
 ## Verbunden mit
 - [[Polizeiinspektion]] · [[Ategnatastraße]]
@@ -25,3 +26,5 @@ Tag der offenen Tür der Polizeiinspektion *(Termin offen)*
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Tag der offenen Tür der Polizeiinspektion]]
   - [[Organisationsband_Polizei#Feste und Jahrestage]]
+- [[Terminkalender]]
+  - [[Terminkalender#Juni]]

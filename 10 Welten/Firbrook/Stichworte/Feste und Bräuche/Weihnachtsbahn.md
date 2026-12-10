@@ -20,6 +20,7 @@ Geschmückte Straßenbahnen: alle GT8 mit Lichterketten und Girlanden
 - Weihnachtsbahn: ein ET12 mit Glühwein und Musik einmal um den Aubry-Ring · Rahmen: Adventssonntage
 - Weihnachtsbahn: ein ET12 mit Glühwein und Musik einmal um den Aubry-Ring · Ort: Linie 3
 - Weihnachtsbahn: ein ET12 mit Glühwein und Musik einmal um den Aubry-Ring · Ausrichter: Verkehrsbetriebe
+- An den Adventssonntagen — Weihnachtsbahn, ein ET12 mit Glühwein und Musik einmal um den Aubry-Ring · Linie 3 · Verkehrsbetriebe · *beweglich* · für alle
 - An den Adventssonntagen fährt ein ET12 als Weihnachtsbahn mit Glühwein und Musik einmal um den Aubry-Ring.
 
 ## Verbunden mit
@@ -28,5 +29,7 @@ Geschmückte Straßenbahnen: alle GT8 mit Lichterketten und Girlanden
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
+- [[Terminkalender]]
+  - [[Terminkalender#Dezember]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#3 · Die Straßenbahn]]

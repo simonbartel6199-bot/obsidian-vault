@@ -34,6 +34,8 @@ hinter dem Rathaus von der Untertorstraße nach Westen, ca. 490 m
   - [[Organisationsband_Feuerwehr#Abnahme des Weihnachtsmarkts]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Im Jahreslauf]]
+- [[Terminkalender]]
+  - [[Terminkalender#November]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
 - [[Themenband_Kultur_und_Medien]]

@@ -21,9 +21,9 @@ Weihnachtszug mit der Dampflok 24 001 nach Neelville
 - Nikolauszug mit dem Nikolaus an Bord · Ort: Bahnhof – Neelville
 - Nikolauszug mit dem Nikolaus an Bord · Ausrichter: Verkehrsbetriebe
 - Neelville bringt der Stadt Hofläden, den Dampfzug am Wochenende und den Weihnachtszug im Advent.
+- An allen Adventswochenenden, zwei Fahrten am Tag — Weihnachtszug mit der Dampflok 24 001 nach Neelville · Bahnhof – Neelville · Verkehrsbetriebe · *beweglich* · für alle
+- Dezember — Nikolauszug mit dem Nikolaus an Bord · Bahnhof – Neelville · Verkehrsbetriebe · *fest* · für Familien
 - Lowena Tregear (23), Heizerin in Ausbildung — hat sich nach ihrer ersten Fahrt im Weihnachtszug beworben.
-- An allen Adventswochenenden fährt der Weihnachtszug mit der Dampflok 24 001 vom Bahnhof nach Neelville, zweimal am Tag; am Nikolaustag bringt der Nikolaus Äpfel und Nüsse mit.
-- Am Tag selbst feiert die Kathedrale ihren Patron mit dem ganzen Hauptgeläut (Kap. 10), der Nikolauszug fährt mit dem Nikolaus an Bord nach Neelville, und die Malteser besuchen nachmittags das Krankenhaus und die Pflegeheime.
 
 ## Verbunden mit
 - [[Firbrooker Verkehrsbetriebe]] · [[Neelville]]
@@ -33,6 +33,8 @@ Weihnachtszug mit der Dampflok 24 001 nach Neelville
   - [[Terminregister#Advent und Weihnachten]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Zu Neelville: freundlich, mit altem Spott]]
+- [[Terminkalender]]
+  - [[Terminkalender#Dezember]]
 - [[Themenband_Kitas]]
   - [[Themenband_Kitas#6 · Alltag und Jahreslauf]]
 - [[Themenband_Nahverkehr]]

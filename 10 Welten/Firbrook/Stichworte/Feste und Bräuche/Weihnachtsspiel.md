@@ -17,6 +17,7 @@ Weihnachtsspiel: Heimspiel im Christmas Jersey, Kurve aus Kerzenlicht
 - Rahmen: letztes Heimspiel vor Weihnachten
 - Ort: Stadion
 - Ausrichter: Firbrook Athletic 1900
+- Letztes Heimspiel vor Weihnachten — Weihnachtsspiel im Christmas Jersey, die Kurve aus Kerzenlicht · Stadion · Firbrook Athletic 1900 · *lose* · für alle mit Karte
 - Anlass: Weihnachtsspiel im Advent (siehe Terminregister).
 - Choreografien: zu den großen Spielen über die ganze Kurve, oft mit Laterne und Gleis; beim Weihnachtsspiel eine Kurve aus Kerzenlicht.
 
@@ -26,6 +27,8 @@ Weihnachtsspiel: Heimspiel im Christmas Jersey, Kurve aus Kerzenlicht
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
+- [[Terminkalender]]
+  - [[Terminkalender#Dezember]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]
 - [[Vereinsbuch_Fussball]]

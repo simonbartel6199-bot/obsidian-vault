@@ -18,6 +18,7 @@ Musikfestival
 - Ort: Rennstrecke, Besucherplatz und Innenfeld
 - Ende Juli ist das Musikfestival, im Advent der Weihnachtsmarkt im Fahrerlager.
 - Ende Juli spielt zum ersten Mal das Musikfestival auf dem Besucherplatz und im Innenfeld, zwischen den Sommerrennen.
+- Letzter Freitag im Juli bis Sonntag — Musikfestival · Rennstrecke, Besucherplatz und Innenfeld ·  · *formelbasiert* · für alle mit Karte
 
 ## Fundstellen
 - [[Terminregister]]
@@ -30,3 +31,5 @@ Musikfestival
 - [[Organisationsband_Rennstrecke]]
   - [[Organisationsband_Rennstrecke#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Rennstrecke#2 · Geschichte]]
+- [[Terminkalender]]
+  - [[Terminkalender#Juli]]

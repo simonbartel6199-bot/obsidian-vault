@@ -17,6 +17,7 @@ Whiteout Game: ein Heimspiel, bei dem Mannschaft und ganzes Stadion in Weiß kom
 - Rahmen: erstes Heimspiel im Januar
 - Ort: Stadion
 - Ausrichter: Firbrook Athletic 1900, Fanabteilung
+- Erstes Heimspiel im Januar — Whiteout Game, Mannschaft und ganzes Stadion in Weiß · Stadion · Firbrook Athletic 1900, Fanabteilung · *lose* (Spielplan der Liga) · für alle mit Karte
 - Grafik: `Trikot_Whiteout_Firbrook_Athletic.svg`, Quelltext im Anhang „Grafikquellen“
 - Anlass: das Whiteout Game, ein Heimspiel im Winter, bei dem Mannschaft und ganzes Stadion in Weiß kommen (siehe Terminregister).
 - Fanabteilung: Sprachrohr der Fans, organisiert Fahrten, Choreografien in der Ostkurve und das Whiteout Game
@@ -30,6 +31,8 @@ Whiteout Game: ein Heimspiel, bei dem Mannschaft und ganzes Stadion in Weiß kom
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Winter]]
+- [[Terminkalender]]
+  - [[Terminkalender#Januar]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]
 - [[Vereinsbuch_Fussball]]

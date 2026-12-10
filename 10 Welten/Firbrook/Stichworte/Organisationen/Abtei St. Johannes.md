@@ -89,6 +89,8 @@ Benediktinerabtei in Klosterbrunn mit rund 60 Mönchen; Bau und Gelände stehen 
 - [[Terminkalender]]
   - [[Terminkalender#Wöchentlich]]
   - [[Terminkalender#Monatlich]]
+  - [[Terminkalender#Juni]]
+  - [[Terminkalender#Dezember]]
 - [[Terminregister]]
   - [[Terminregister#Wöchentlich]]
   - [[Terminregister#Monatlich und vierteljährlich]]

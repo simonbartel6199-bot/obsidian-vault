@@ -18,6 +18,7 @@ Adventsball im Kurhotel
 - Ort: Kurhotel, großer Saal
 - Ausrichter: Kurhotel
 - Am Samstag vor dem dritten Advent gibt Prescott den Adventsball, Pickering dirigiert die Walzer, und die halbe Stadt bewirbt sich um die Karten.
+- Advent — Adventsball im Kurhotel · Kurhotel, großer Saal · Kurhotel · *beweglich*
 - Der Pferdeomnibus fährt geschlossen, mit Decken und Laternen, zum Kurpark, wo der Teich Eisbahn ist; im Kurhotel ist der Adventsball.
 - Der Pferdeomnibus fährt geschlossen mit Decken und Laternen zum Kurpark, wo der Teich zur Eisbahn wird; im Kurhotel ist der Adventsball.
 
@@ -32,6 +33,8 @@ Adventsball im Kurhotel
 - [[Oertliches_Netz_Klosterbrunn]]
   - [[Oertliches_Netz_Klosterbrunn#2.4 · Kurviertel]]
   - [[Oertliches_Netz_Klosterbrunn#Das Kurhotel]]
+- [[Terminkalender]]
+  - [[Terminkalender#Dezember]]
 - [[Themenband_Kultur_und_Medien]]
   - [[Themenband_Kultur_und_Medien#3 · Säle und Bühnen]]
 - [[Themenband_Weihnachten_und_Advent]]

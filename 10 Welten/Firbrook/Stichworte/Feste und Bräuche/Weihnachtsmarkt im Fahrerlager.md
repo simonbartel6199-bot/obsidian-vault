@@ -21,6 +21,7 @@ Weihnachtsmarkt im Fahrerlager, Abnahmehalle als Markthalle
 - Eis- und Schneerennen, der Weihnachtsmarkt im Fahrerlager.
 - Ende Juli ist das Musikfestival, im Advent der Weihnachtsmarkt im Fahrerlager.
 - Daraus wird der Weihnachtsmarkt im Fahrerlager, der zweite des Tals nach dem in der Altstadt.
+- Im Advent täglich 12–21 Uhr, Fr und Sa bis 22 Uhr — Weihnachtsmarkt im Fahrerlager, die Abnahmehalle als Markthalle · Rennstrecke · Glenhaven Ring GmbH · *beweglich* · für alle
 
 ## Verbunden mit
 - [[Rennstrecke mit ihren Bauten (Tal)]] · [[Glenhaven]] · [[Glenhaven Ring GmbH]]
@@ -35,5 +36,7 @@ Weihnachtsmarkt im Fahrerlager, Abnahmehalle als Markthalle
   - [[Gebaeudefuehrer#ST-44 · Rennstrecke mit ihren Bauten · G]]
 - [[Organisationsband_Rennstrecke]]
   - [[Organisationsband_Rennstrecke#2 · Geschichte]]
+- [[Terminkalender]]
+  - [[Terminkalender#Dezember]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#8 · Der Ring]]

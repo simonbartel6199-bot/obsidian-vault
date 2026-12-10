@@ -20,6 +20,8 @@ Adventskonzerte
 - Adventskonzerte im Kloster · Rahmen: im Advent mittwochs, 19:30 Uhr
 - Adventskonzerte im Kloster · Ort: Klosterkirche oder Great Hall
 - Adventskonzerte im Kloster · Ausrichter: Abtei
+- An jedem Adventswochenende — Adventskonzerte · Kathedrale · Kathedrale · *beweglich* · für alle
+- Im Advent mittwochs, 19:30 Uhr — Adventskonzerte im Kloster · Klosterkirche oder Great Hall · Abtei · *beweglich* · für alle
 - Der Musikverein gibt ein Adventskonzert in der Kirche am Anger und spielt an Heiligabend das Turmblasen vom Kirchturm.
 - Aus der Kirche klingt das Adventskonzert der Woche; er setzt sich hinten in die letzte Bank, bis die Orgel verklingt.
 
@@ -31,6 +33,8 @@ Adventskonzerte
   - [[Terminregister#Advent und Weihnachten]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Blaskapelle Neelville]]
+- [[Terminkalender]]
+  - [[Terminkalender#Dezember]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#Kirchenmusik]]
 - [[Themenband_Weihnachten_und_Advent]]

@@ -97,3 +97,343 @@
 **Gelegentlich — American Football** · Stadion · *(offen)* · *lose*
 
 **Übers Jahr — Konzerte, Theater und Messen** · Rosalie-Bouchard-Arena · Arena GmbH · *lose*
+
+---
+
+## 2 · Der Jahreslauf der Stadt, Januar bis Dezember *(Entwurf)*
+
+Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, steht in dem Monat, in den es meist fällt, mit der Spanne dahinter. Was über Wochen läuft, steht im Monat, in dem es beginnt.
+
+### Januar
+
+**1. Januar, Mitternacht — Neujahrsgeläut, das ganze Hauptgeläut** · Kathedrale · Kathedrale · *fest* · für die ganze Stadt hörbar
+
+**1. Januar, Mitternacht — Feuerwerk der Stadt** · Burg, Wehrplatten · Stadt, Amt 80 · *fest* · für alle
+
+**2. bis 6. Januar — Sternsinger** · alle Viertel · katholische Gemeinden · *fest* · von Haus zu Haus
+
+**1. Sonntag im Januar, 11 Uhr — Neujahrsempfang der Stadt** · Kurhaus, großer Saal (ST-59) · Stadt · *formelbasiert*
+
+**Ab 6. Januar — Krippe mit der nächsten Szene** · Kathedrale, nördliches Querhaus · Kathedrale · *fest* · für alle
+
+**7. Januar — letzter Abend der Weihnachtsbeleuchtung; der große Baum im Brunnen wird abgebaut** · ganze Stadt; Hauptplatz · Stadtwerke; Stadt, Abbau durch die Feuerwehr · *fest*
+
+**Samstag nach Dreikönig — Christbaumsammlung** · ganze Stadt · Jugendfeuerwehr · *formelbasiert* · an jeder Haustür
+
+**2. Freitag im Januar, abends — Nachtrodeln** · Rodelweg von der Mittelstation zur Talstation (ST-46) · SC Firbrook · *formelbasiert* · für alle
+
+**Erstes Heimspiel im Januar — Whiteout Game, Mannschaft und ganzes Stadion in Weiß** · Stadion · Firbrook Athletic 1900, Fanabteilung · *lose* (Spielplan der Liga) · für alle mit Karte
+
+**3. Samstag im Januar und der Sonntag danach — Eis- und Schneerennen** · Rennstrecke, Eisbahn und Runde · Glenhaven Ring GmbH · *formelbasiert* · für alle
+
+**25. Januar — Burns-Abend** · Saal der Stadtpfeifer, Musikschule (ST-18) · Gälische Gesellschaft Firbrook · *fest*
+
+**Letzter Samstag im Januar und der Sonntag danach — Stadtmeisterschaft im Schach** · Lesesaal der Stadtbibliothek (ST-17) · Schachclub Firbrook · *formelbasiert* · offen für alle
+
+**In kalten Wintern, wenn die Stadt das Eis freigibt — Bonspiel** · Kurparkteich, Klosterbrunn · Firbrook Curling Club · *lose* · für alle, die zuschauen
+
+### Februar
+
+**Ein Heimspiel im Februar — Freiluftspiel der Candlewick Ospreys mit Eisbühne auf dem Rasen** · Stadion · Candlewick HC · *lose* (Spielplan der Liga) · für alle mit Karte
+
+### März
+
+**1. Samstag im März — Schauturnen** · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · TV Firbrook 1848 · *formelbasiert* · für alle
+
+**2. Samstag im März — Saatgutbörse** · Vereinsheim der Kleingärten, Gartenfeld · Kleingartenverein Firbrook · *formelbasiert* · für alle
+
+**Das Heimspiel, das dem 17. März am nächsten liegt — St.-Patrick's-Spiel im St.-Patrick's-Trikot** · Stadion · Firbrook Athletic 1900 · *lose* · für alle mit Karte
+
+**3. Samstag im März — Premiere des Lustspiels der Laienbühne** · Festsaal der Burg · Laienbühne Firbrook · *formelbasiert* · für alle
+
+### April
+
+**1. April bis 31. Oktober — Burgmuseum in der Sommerzeit** · Burg · Stiftung der Burgherren · *fest*
+
+**1. Samstag im April — Anfischen** · Firwater und Mühlkanal · Angelverein Firwater · *formelbasiert*
+
+**Karsamstag, abends (21. März bis 24. April) — Fackelabfahrt der Bergwacht zum Ende der Skisaison** · Gipfelabfahrt bis zur Mittelstation (ST-46) · Bergwacht · *beweglich* · für alle, die zuschauen
+
+**Ostersonntag (22. März bis 25. April) — Gottesdienst mit dem ganzen Hauptgeläut** · Kathedrale · Kathedrale · *beweglich* · für alle
+
+**Ostersonntag — Hochamt mit dem Kirchenchor der Unterstadt** · Kirche mit Kirchhof (ST-38), Dónalsplatz · Kirchenchor St. Dónal der Unterstadt · *beweglich* · für alle
+
+**Samstag nach Ostern — Laternentag der Polizeiinspektion, die blaue Laterne wird geputzt und wieder aufgehängt** · Polizeiinspektion, Ategnatastraße 2 · Polizeiinspektion · *beweglich* · für alle
+
+**18. April — Gedenken an die Sieben von 1848, Blumen am Gedenkstein** · Unterstadt, Burgweg · Leute der Unterstadt · *fest* · für alle
+
+**Letzter Samstag im April — Georgstag der Pfadfinder** · Wiesen am Burghügel · Pfadfinderstamm Firbrook · *formelbasiert*
+
+### Mai
+
+**Mai bis September, stündlich — Pferdeomnibus Nordtor – Kloster – Kurpark** · Klosterbrunn · Roy Crabtree · *fest* · für alle
+
+**Mai bis September, sonntags — Kurkonzert im Musikpavillon** · Kurpark (ST-58) · Kurverwaltung *(offen)* · *fest* · für alle
+
+**1. Sonntag im Mai — Gildentag der Käsergilde** · reihum auf einem Hof, abwechselnd Vorland, Kessel, Stadt · Ehrbare Käsergilde vom Tal · *formelbasiert*
+
+**9. Mai, 12 Uhr — Grundsteintag der Kathedrale, die Iantumaraglocke läutet allein** · Kathedrale · Kathedrale · *fest* · für die ganze Neustadt hörbar
+
+**9. Mai — Viehtrieb über den Domplatz, eine Herde zieht wie am Grundsteintag 1248 zum Maiensäß** · Domplatz · Hirten des Tals, Kathedrale · *fest* · für alle am Weg
+
+**2. Samstag im Mai — Pflanzenmarkt** · Hof der Gärtnerei Blanchard, Bunte Reihe, Fischerwiek · Gärtnerei Blanchard · *formelbasiert* · für alle
+
+**3. Samstag im Mai — Uferputz** · Ufer von Firwater, Mühlkanal und Weihern · Angelverein Firwater · *formelbasiert* · für alle, die mithelfen
+
+**Im Mai, sobald das Schmelzwasser abgeflossen ist — Anrudern** · Bootshaus an der Firwater · Ruderclub Firwater · *lose*
+
+**Pfingstsonntag (10. Mai bis 13. Juni) — Gottesdienst mit dem ganzen Hauptgeläut** · Kathedrale · Kathedrale · *beweglich* · für alle
+
+### Juni
+
+**Juni bis Oktober — Wanderbus** · Busbahnhof – Ringstraße · Verkehrsbetriebe · *fest* · für alle
+
+**Juni bis September, sonntags, zwei Fahrten am Tag — Dampfzug nach Neelville** · Bahnhof – Neelville · Verkehrsbetriebe · *fest* · für alle
+
+**1. Sonntag im Juni — Tag der offenen Tür der Polizeiinspektion** · Polizeiinspektion, Ategnatastraße 2 · Polizeiinspektion · *formelbasiert* · für alle
+
+**2. Samstag im Juni — Sportabzeichentag** · Leichtathletik- und Breitensportstadion, Klosterbrunn · TV Firbrook 1848 · *formelbasiert* · für alle
+
+**3. Samstag im Juni, früh um fünf — Almauftrieb; die Tiere der Stadt-Höfe ziehen durch Unterstadt und Kirchacker, die Kreuzungen sind eine Stunde gesperrt; die Eaglerock-Alm gut zwei Wochen später** · Almen · Almgenossenschaften Warmes Land und Sommerweiden · *formelbasiert*, später, solange die Almen Schnee tragen · für alle am Weg
+
+**3. Sonntag im Juni — Familienfest der evangelischen Gemeinde, die Bänke werden zur Seite geklappt** · weiße Kirche · evangelische Gemeinde · *formelbasiert* · für alle
+
+**Freitag zwischen dem 19. und 25. Juni — Mittsommer, Maibäume nach nordischer Art auf den drei Grünplätzen, Feier um die Bäume** · Fischerwiek, Grünplätze · Norden-Verein Wiek mit den Bewohnern der Wiek · *formelbasiert* · für alle
+
+**24. Juni — Johannistag, Fest des Patrons, volles Geläut** · Kloster · Abtei St. Johannes · *fest* · für alle
+
+**Erster Sonntag ab dem 24. Juni — Johannifeier der Malteser mit Fahrzeugsegnung und Ehrungen, nach dem Gottesdienst** · Kirche und Rettungswache · Malteser · *formelbasiert* · für alle
+
+**Letzter Samstag im Juni — Hüttenöffnung der Karseehütte** · Karseehütte (ST-50) · Bergsteigerverein Firbrook · *formelbasiert* · für alle
+
+**Letzter Samstag vor den Sommerferien, 17–23 Uhr (Juni oder Juli) — Bandabend der Bands aus dem Jugendzentrum** · Festwiese · Jugendzentrum · *formelbasiert* (Ferienkalender Rheinland-Pfalz) · für alle
+
+**Nach dem Finale der Playoffs — NFL-Draft** · *(Ort offen)* · National Football League · *lose*
+
+**Juni bis September, je Lauf nach dem Rennkalender — Rennen: lokale Formelserie, IMSA, WEC, GTWC, Tourenwagen, Cuprennen, historische Rennen; dazwischen Trackdays** · Rennstrecke · Serien, Automobilclub Salzpass und Glenhaven Ring GmbH; Betreiber und Clubs · *lose* · für alle mit Karte
+
+### Juli
+
+**1. Sonntag im Juli — Kurpark-Lauf durch den Kurpark und über den Bannasteig zur Quelle** · Kurpark, Bannasteig · TV Firbrook 1848 · *formelbasiert* · für alle, die mitlaufen
+
+**Juli und August, freitags, 20 Uhr — Orgelreihe** · Kathedrale · Kathedrale · *fest* · für alle
+
+**2. Samstag im Juli und der Sonntag danach, ab 11 Uhr — Feuerwehrfest** · Marktplatz · Feuerwehr · *formelbasiert* · für alle
+
+**Letzter Freitag im Juli bis Sonntag — Musikfestival** · Rennstrecke, Besucherplatz und Innenfeld · *(offen)* · *formelbasiert* · für alle mit Karte
+
+**Letzter Samstag im Juli — Sommerturnier der Freizeitmannschaften** · Leichtathletik- und Breitensportstadion, Klosterbrunn · FC Klosterbrunn · *formelbasiert*
+
+### August
+
+**1. Samstag im August — Blitzturnier am Bahnhofsplatz** · Bahnhofsplatz, unter der Marquise des Grand Hôtel · Schachclub Firbrook · *formelbasiert* · für alle
+
+**1. Samstag im August, alle sieben Jahre (zuletzt 2020, nächster 2027) — Grenzbegang an den Grenzsteinen des Moritasgos, mit gemeinsamem Essen** · Grenzsteine im Südosten bei der Galgenalm · beide Almgenossenschaften · *formelbasiert*
+
+**2. Samstag im August — Krebsfest** · Gasthaus Zum Netz, Steinarplatz · Norden-Verein Wiek · *formelbasiert* · für alle
+
+**2. Sonntag im August — Gartenfest mit Rosenschau** · Kleingärten in Gartenfeld · Kleingartenverein Firbrook · *formelbasiert* · für alle
+
+**Letzter Sonntag im August, ab 10 Uhr — Almfest: Gottesdienst unter freiem Himmel, Hütewettbewerb mit Hunden, Käse von der Alm, Blaskapelle, am Nachmittag Tauziehen Kessel gegen Vorland** · in geraden Jahren Ollersalm, in ungeraden Nordalm · die ausrichtende Almgenossenschaft · *formelbasiert* · für alle
+
+### September
+
+**1. Samstag im September — Königsfischen** · Flussschleife der Firwater am Wiekenahorn, Ende des Bootswegs · Angelverein Firwater · *formelbasiert*
+
+**2. Sonntag im September — Honigmarkt mit Honigprämierung** · Obstgarten des Klosters, Klosterbrunn · Imkerverein Firbrook und Tal · *formelbasiert* · für alle
+
+**3. Samstag im September — Almabtrieb der Nord- und Westalmen über Passstraße Nord, Ategnatastraße, Aubry-Ring und Herluinstraße, der Aubry-Ring an diesem Tag gesperrt; Viehscheid am Matugenaplatz in Neelville** · Almgenossenschaft Warmes Land · *formelbasiert* · für alle am Weg
+
+**3. Samstag im September, 14 Uhr — Jahreshauptübung der Feuerwehr, öffentlich** · wechselndes Objekt · Feuerwehr Firbrook · *formelbasiert* · für alle, die zuschauen
+
+**Letzter Samstag im September — Erntewagenfest, der erste Erntewagen wird bekränzt durch die Stadt gefahren** · Stadt · *(offen)* · *formelbasiert* · für alle am Weg
+
+**Letzter Sonntag im September — Hüttenschluss mit Bergmesse** · Karseehütte (ST-50) · Bergsteigerverein Firbrook · *formelbasiert* · für alle
+
+### Oktober
+
+**Samstag vor Erntedank — Erntedank in den Kleingärten mit Preis für den schwersten Kürbis** · Kleingärten in Gartenfeld · Kleingartenverein Firbrook · *formelbasiert* · für alle
+
+**1. Samstag im Oktober und der Sonntag danach — Offene Speicher, Ateliers und Werkstätten offen** · Speicherufer, Ringbrücke, Gassen der Neustadt, Fischerwiek · Ateliers und Werkstätten der Stadt · *formelbasiert* · für alle
+
+**1. Sonntag im Oktober, Erntedank — Gottesdienst mit Erntedankkranz** · Kathedrale · Landfrauen Firbrook und Tal · *formelbasiert* · für alle
+
+**1. Sonntag im Oktober, 10–17 Uhr — Tag der offenen Tür der Feuerwehr** · Hauptwache der Feuerwehr · Feuerwehr · *formelbasiert* · für alle
+
+**2. Samstag im Oktober und der Sonntag danach — Herbstmarkt mit Käsepreis, Bergkäse aus dem Vorland und aus dem Kessel, Jury aus der Stadt** · *(Ort offen)* · Ehrbare Käsergilde vom Tal · *formelbasiert* · für alle
+
+**2. Sonntag im Oktober — Abrudern mit Bootstaufe** · Bootshaus an der Firwater · Ruderclub Firwater · *formelbasiert*
+
+**3. Samstag im Oktober — Premiere des Herbststücks der Laienbühne** · Festsaal der Burg · Laienbühne Firbrook · *formelbasiert* · für alle
+
+**Letzter Samstag im Oktober — Tag der offenen Tür im Heizkraftwerk** · Heizkraftwerk, Isabeaustraße 31 · Stadtwerke · *formelbasiert* · für alle
+
+**31. Oktober — Liederabend zu Samhain** · Saal der Stadtpfeifer, Musikschule (ST-18) · Gälische Gesellschaft Firbrook · *fest* · für alle
+
+**Im Oktober — Obsternte mit Gästen und Schulklassen** · Burg, Streuobstwiese · Burggärtner, Jugendherberge · *lose*
+
+### November
+
+**1. November bis 31. März — Burgmuseum in der Winterzeit** · Burg · Stiftung der Burgherren · *fest*
+
+**2. November, Allerseelen, abends — Lichter an den Pestgräbern von 1566** · Kirchhof der Feldkirche, Kirchacker · Leute von Kirchacker · *fest* · für alle
+
+**11. November ab 17 Uhr — Martinsfeuer und Martinsumzug** · jährlich im Wechsel Stadtplatz und Burg · Stadt, abgesichert von der Feuerwehr · *fest* · für alle
+
+**3. Samstag im November — Skibörse** · Talstation der Seilbahn (ST-46) · SC Firbrook · *formelbasiert* · für alle
+
+**Ende November — der große Weihnachtsbaum der Stadt wird im Brunnen aufgestellt** · Hauptplatz, vor der Kathedrale · Stadt, Aufstellen durch die Feuerwehr · *lose*
+
+**Samstag vor dem 1. Advent (26. November bis 2. Dezember), 17 Uhr — Eröffnung des Weihnachtsmarkts mit dem Einschalten der Lichter; bis Heiligabend Mo–Do 11–21, Fr–Sa 11–22, So 11–20 Uhr** · Hauptplatz, Zunftgasse, Isobelgasse, Litumaraplatz · Stadt, Amt 80 Wirtschaft und Tourismus · *beweglich* · für alle
+
+**Samstag vor dem 1. Advent bis 7. Januar — Weihnachtsbeleuchtung, täglich ab der Dämmerung bis 23 Uhr, Heiligabend und Silvester die ganze Nacht** · ganze Stadt · Stadtwerke · *beweglich*
+
+**Samstag vor dem 1. Advent — Kranzbinden der Gärtnerhöfe** · Proinsiasplatz · Gärtnerhöfe Gartenfeld · *beweglich* · für alle
+
+**Samstag vor dem 1. Advent — Weihnachtsbaum am Dónalsplatz aus dem Wäldchen der Bauern** · Unterstadt, Dónalsplatz · Bauern und Nachbarn der Unterstadt · *beweglich* · für alle
+
+### Dezember
+
+#### Den ganzen Advent über
+
+**Im Advent — Weihnachtsschmuck in der ganzen Stadt; Weihnachtsbäume, Girlanden und Kränze an Rathaus, Bibliothek, Bahnhof und Krankenhaus; Bäume und Licht an Arena, Stadion und Rennstrecke** · ganze Stadt · Stadt und die jeweiligen Häuser · *beweglich*
+
+**Im Advent — Advent an der Kathedrale: Girlanden, Sterne in den Tambourfenstern, Adventskranz unter der Kuppel, der zweite Weihnachtsbaum der Stadt im Chorhaupt, Krippe mit Verkündigung und Herbergssuche; Führungen zu Baum und Krippe** · Kathedrale · Kathedrale · *beweglich* · für alle
+
+**Im Advent jeden Abend, 18 Uhr, etwa 15 Minuten — Glockenspiel mit Weihnachtsliedern, zum Schluss das Lied der Säumer** · Kathedrale · Kathedrale · *beweglich* · für die ganze Neustadt hörbar
+
+**An den Adventssonntagen, 17 Uhr — Adventssingen unter der Kuppel** · Kathedrale · Domkapellmeister, Domchor · *beweglich* · für alle
+
+**An jedem Adventswochenende — Adventskonzerte** · Kathedrale · Kathedrale · *beweglich* · für alle
+
+**Im Advent mittwochs, 19:30 Uhr — Adventskonzerte im Kloster** · Klosterkirche oder Great Hall · Abtei · *beweglich* · für alle
+
+**Im Advent werktags, 6:30 Uhr — Rorate-Messen mit Frühstück** · Marienkapelle, Klosterstube · Abtei · *beweglich* · für alle
+
+**Im Advent — die Burg mit verlängerter Öffnung und ohne Ruhetag; Sonderausstellung, jährlich wechselnd, abwechselnd im Festsaal und in der Führerstube; Kapellenglocken am Abend; Glühweinstand unter den Kastanien im Vorburghof** · Burg · Stiftung der Burgherren, Burgschenke · *beweglich* · für alle
+
+**Im Advent jeden Abend — Laternenführung mit Fackeln, zum Schluss Glühwein** · Burg · Stiftung der Burgherren · *beweglich* · für Gäste
+
+**An den Adventswochenenden — Plätzchenbacken für Familien und Kinder** · Burg, Wohnturm 4 und 6 · Stiftung der Burgherren · *beweglich* · für Familien
+
+**Zum Advent — Kranzbinden für Tore und Türen** · Burg · Burggärtner · *lose*
+
+**An den Adventssonntagen nachmittags — Schlittenzug, ohne Schnee die Kutsche** · Burg, Burgweg · Stiftung der Burgherren · *beweglich* · für alle
+
+**An den Adventswochenenden — Krippenspiel der Laienbühne** · Festsaal der Burg · Laienbühne Firbrook · *beweglich* · für alle
+
+**Im Advent täglich 7–21 Uhr — Markt am Bahnhof, rund 15 Buden** · Schmuckplatz vor dem Bahnhof · Stadt, Amt 80 · *beweglich* · für alle
+
+**Im Advent täglich 12–21 Uhr, Fr und Sa bis 22 Uhr — Weihnachtsmarkt im Fahrerlager, die Abnahmehalle als Markthalle** · Rennstrecke · Glenhaven Ring GmbH · *beweglich* · für alle
+
+**An den Adventswochenenden, Sa und So 11–20 Uhr — Adventsmarkt mit Erzeugnissen aus dem Tal, Lebensmittel und Handwerk; dazu der Adventszirkus** · Festwiese, Kirchacker · Höfe von Kirchacker und der Unterstadt; Zirkus von außerhalb · *beweglich* · für alle
+
+**An den vier Adventswochenenden ab 15 Uhr — Glühweinstand der Feuerwehr** · Weihnachtsmarkt · Feuerwehr · *beweglich* · für alle
+
+**Im Advent — Adventsstand mit Plätzchen und Stollen** · Weihnachtsmarkt · Landfrauen Firbrook und Tal · *beweglich* · für alle
+
+**An den Adventswochenenden — Christbäume selbst schlagen** · Lindberg-Hof, Südsüdwesten · Lindberg-Hof · *beweglich* · für alle
+
+**Im Advent — Lichter in den Arkaden des Roten Turms; an den Adventswochenenden ist der Turm geöffnet** · Roter Turm (ST-54) · Turmverein · *beweglich* · für alle
+
+**Im Advent freitags und samstags, 18 Uhr — Nachtwächterführung** · Neustadt · Tourist-Information · *beweglich* · für Gäste
+
+**Im Advent, freitags und samstags bis 21 Uhr — Sternfahrt der Seilbahn, Kabinen mit Kerzenlicht und Stern** · Seilbahn, Berggasthaus · Verkehrsbetriebe · *beweglich* · für alle
+
+**An allen Adventswochenenden, zwei Fahrten am Tag — Weihnachtszug mit der Dampflok 24 001 nach Neelville** · Bahnhof – Neelville · Verkehrsbetriebe · *beweglich* · für alle
+
+**Den ganzen Advent — geschmückte Straßenbahnen, alle GT8 mit Lichterketten und Girlanden** · Linien 1 und 2 · Verkehrsbetriebe · *beweglich*
+
+**An den Adventssonntagen — Weihnachtsbahn, ein ET12 mit Glühwein und Musik einmal um den Aubry-Ring** · Linie 3 · Verkehrsbetriebe · *beweglich* · für alle
+
+**Im Advent — Pferdeomnibus geschlossen, mit Decken und Laternen** · Klosterbrunn · Roy Crabtree · *beweglich* · für alle
+
+**Täglich im Advent — „Der Adventskalender“ mit einem Gast aus dem Tal** · Antenne Firwater · Antenne Firwater · *beweglich*
+
+#### Den Winter über
+
+**1. Dezember bis Ende Februar, täglich — Eislaufen für alle** · Rennstrecke, Eisbahn · Glenhaven Ring GmbH · *fest* · für alle
+
+**Wintersaison, bis Karsamstag — Skibus** · Busbahnhof – Talstation der Seilbahn · Verkehrsbetriebe · *lose*
+
+**Im Winter — Ringstraße gesperrt** · Gebirge · *(offen)* · *lose*
+
+**Im Winter, wenn das Eis trägt — Eislaufen auf dem Kurparkteich** · Kurpark, Klosterbrunn · Kurverwaltung *(offen)* · *lose* · für alle
+
+**Erstes Heimspiel im Dezember — Schweigeminute für die Toten des Seilbahnunglücks von 1994** · Stadion · Firbrook Athletic 1900 · *lose* (Spielplan der Liga)
+
+#### Im Advent nach Tagen
+
+**1. Advent — Strohsterne am größten Bergahorn** · Burg, Kapellengarten · Burg · *beweglich*
+
+**4. Dezember — Barbarazweige schneiden** · Häuser der Stadt · — · *fest*
+
+**6. Dezember, Nikolaustag — Fest des Patrons: Gottesdienst, das ganze Hauptgeläut, Glockenspiel „Lasst uns froh und munter sein“** · Kathedrale · Kathedrale · *fest* · für alle
+
+**6. Dezember — Nikolauszug mit dem Nikolaus an Bord** · Bahnhof – Neelville · Verkehrsbetriebe · *fest* · für Familien
+
+**6. Dezember nachmittags — Nikolausaktion der Malteser** · Krankenhaus und Pflegeheime · Malteser · *fest* · für Patientinnen, Patienten, Bewohnerinnen und Bewohner
+
+**Samstag vor dem 2. Advent — Weihnachtsturnen der Kinder** · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · TV Firbrook 1848 · *beweglich* · für Familien
+
+**2. Advent, 17 Uhr — Adventssingen des Kirchenchors der Unterstadt** · Kirche mit Kirchhof (ST-38), Dónalsplatz · Kirchenchor St. Dónal der Unterstadt · *beweglich* · für alle
+
+**Sonntag vor dem 3. Advent — Friedenslicht** · Kathedrale · Pfadfinderstamm Firbrook · *beweglich* · für alle
+
+**Freitag vor dem 3. Advent — Adventssingen der Grundschule Klosterbrunn auf den Stationen** · Krankenhaus · Grundschule Klosterbrunn · *beweglich* · für Patientinnen und Patienten
+
+**Samstag vor dem 3. Advent, 19 Uhr — Weihnachtsoratorium** · Kathedrale · Domchor · *beweglich* · für alle
+
+**Samstag vor dem 3. Advent — Adventsball im Kurhotel** · Kurhotel, großer Saal · Kurhotel · *beweglich*
+
+**13. Dezember — Luciafest: die Kinder der Grundschule Fischerwiek mit Lichterkronen durch die Bunte Reihe zur alten Kirche (ST-28), danach Safranbrötchen im Gasthaus Zum Netz** · Fischerwiek, Bunte Reihe, Steinarplatz · Norden-Verein Wiek mit der Grundschule Fischerwiek und der Freien evangelischen Gemeinde · *fest* · für alle
+
+**Das Heimspiel, das dem 13. Dezember am nächsten liegt — Lucia-Spiel im Lucia-Trikot; geht dem Nordlicht-Spiel vor, wenn beide auf dasselbe Spiel fallen** · Rosalie-Bouchard-Arena · Firbrook HK · *lose* · für alle mit Karte
+
+**Freitag vor dem 4. Advent — Finale des Pokalabends** · Studio von Kanal 9, Lagerhausstraße 16 · Kanal 9 · *beweglich*
+
+**Letztes Heimspiel vor Weihnachten — Weihnachtsspiel im Christmas Jersey, die Kurve aus Kerzenlicht** · Stadion · Firbrook Athletic 1900 · *lose* · für alle mit Karte
+
+**21. Dezember, die längste Nacht, abends — Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hinauf, der Burgherr entzündet das Feuer, dabei läuten die Glocken der Kirche** · Unterstadt, Burgweg und Burg · Stadt mit der Stiftung der Burgherren und der Kirche · *fest* · für alle
+
+**Das Heimspiel, das dem 21. Dezember am nächsten liegt — Nordlicht-Spiel im Nordlicht-Trikot** · Rosalie-Bouchard-Arena · Firbrook HK · *lose* · für alle mit Karte
+
+**Samstag vor Heiligabend — Speicherkisten öffnen, Sammlung des Speicherbrauchs** · Kirchen und Rathaus · Stadt, Kirchen und Vereine · *formelbasiert* · für alle
+
+**Wochenende nach dem 21. Dezember, fällt Heiligabend dazwischen, zwischen den Jahren — Winterturnier der Ritter, seit 1290; am ersten Turniertag der Schwur des Landfriedens auf der Burg** · Unterstadt, Wiesen am Burghügel; Burg · Ritterschaft vom Burghügel · *formelbasiert* · für alle
+
+#### Heiligabend und Weihnachten
+
+**24. Dezember, 10–14 Uhr — letzter Tag des Weihnachtsmarkts** · Hauptplatz · Stadt, Amt 80 · *fest*
+
+**24. und 25. Dezember — Burgmuseum geschlossen** · Burg · Stiftung der Burgherren · *fest*
+
+**Ab Heiligabend — Krippe mit der Geburt und den Hirten; der Flügelaltar der Burgkapelle wird geöffnet** · Kathedrale; Burgkapelle · Kathedrale; Burg · *fest* · für alle
+
+**24. Dezember, 15 Uhr — Kindergottesdienst mit Krippenspiel, jedes Jahr mit einem Gartenfelder Schaf** · weiße Kirche · evangelische Gemeinde · *fest* · für Familien
+
+**24. Dezember, 16 Uhr — Christvesper** · evangelische Kirchen · Gemeinden · *fest* · für alle
+
+**24. Dezember ab 16 Uhr — Kaminfeuer im Fernsehen** · Kurhotel (ST-60), Kanal 9 · Kanal 9 · *fest*
+
+**24. Dezember, 22:30 Uhr — Christmette der Kathedrale, übertragen auf die Leinwand am Baum** · Kathedrale, Hauptplatz · Kathedrale · *fest* · für alle
+
+**24. Dezember, 23 Uhr — Christmette mit dem Kirchenchor der Unterstadt** · Kirche mit Kirchhof (ST-38), Dónalsplatz · Kirchenchor St. Dónal der Unterstadt · *fest* · für alle
+
+**Christnacht, vor der Mette — die Lawinenglocke mit 14 Schlägen für die Brüder von 1094** · Kloster, Vierungsturm · Abtei St. Johannes · *fest*
+
+**Heilige Nacht, Mitternacht — alle 16 Glocken zehn Minuten lang, danach das Glockenspiel, übertragen auf den Platz** · Kathedrale, Hauptplatz · Kathedrale · *fest* · für die ganze Stadt hörbar
+
+**Heilige Nacht, Mitternacht — Christmette, danach die Torglocken** · Kloster · Abtei St. Johannes · *fest* · für alle
+
+**Christnacht — der Quellbock wird angestochen; ab dem Morgen danach im Klosterladen** · Kloster · Abtei St. Johannes · *fest*
+
+**25. Dezember — Gottesdienst mit dem ganzen Hauptgeläut** · Kathedrale · Kathedrale · *fest* · für alle
+
+#### Silvester
+
+**31. Dezember, 14 Uhr — Silvesterlauf auf dem Bootsweg** · Fischerwiek, Bootsweg · Laufclub Wiek · *fest* · für alle, die mitlaufen
+
+**31. Dezember ab 22 Uhr — Silvesterfest auf dem Hauptplatz** · Hauptplatz · Stadt · *fest* · für alle
+
+**31. Dezember, 23:40 Uhr — Drohnenshow** · über dem Burghügel · Stadt, Amt 80 · *fest* · für alle

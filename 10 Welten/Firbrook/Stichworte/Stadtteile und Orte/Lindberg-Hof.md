@@ -18,9 +18,9 @@ Einzelhof im Südsüdwesten, Christbaumhof
 - Tannenhonig, Bienenwachskerzen, im Advent Christbäume · Antke Lindberg (49)
 - Lässt jedem Gast am Abreisetag ein Glas Tannenhonig vom Lindberg-Hof auf das Bett stellen.
 - Jeder Hof erreicht über einen eigenen Feldweg (4 m) die nächste Straße außerhalb der Stadt: Südwest ca. 1,8 km (MacPherson-Hofweg), Nordnordost ca. 0,5 km (Munro-Hofweg), Nord ca. 2,8 km bis zur Ategnatastraße (Boudreau-Hofweg), Südsüdwest ca. 1,7 km (Lindberg-Hofweg).
+- An den Adventswochenenden — Christbäume selbst schlagen · Lindberg-Hof, Südsüdwesten · Lindberg-Hof · *beweglich* · für alle
 - Getreide baut nur der Munro-Hof an, Kartoffeln der Boudreau-Hof, Christbäume der Lindberg-Hof.
 - Die Christbäume vom Lindberg-Hof stehen im Advent in der halben Stadt, der Tannenhonig auf den Betten der Lodges in Glenhaven.
-- Ab Ende November wird auf dem Lindberg-Hof geschlagen, und an den Adventswochenenden kommen die Familien zum Selberschlagen.
 
 ## Verbunden mit
 - [[Tal]]
@@ -38,6 +38,8 @@ Einzelhof im Südsüdwesten, Christbaumhof
   - [[Stadtband#Umland]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Höfe]]
+- [[Terminkalender]]
+  - [[Terminkalender#Dezember]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]

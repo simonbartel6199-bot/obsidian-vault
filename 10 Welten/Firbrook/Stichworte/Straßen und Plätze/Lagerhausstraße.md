@@ -29,6 +29,8 @@ die Gewerbestraße zwischen den Lagerhäusern
   - [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]
 - [[Oertliches_Netz_Gartenfeld]]
   - [[Oertliches_Netz_Gartenfeld#Kanal 9]]
+- [[Terminkalender]]
+  - [[Terminkalender#Dezember]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
 - [[Themenband_Kultur_und_Medien]]

@@ -21,6 +21,8 @@ Heimspiele im Nordlicht-Trikot
 - Nordlicht-Spiel: Heimspiel im Nordlicht-Trikot zur längsten Nacht · Ort: Arena
 - Nordlicht-Spiel: Heimspiel im Nordlicht-Trikot zur längsten Nacht · Ausrichter: Firbrook HK
 - Erstes und letztes Heimspiel der Saison, Nordduell gegen IK Skarvik — Heimspiele im Nordlicht-Trikot · Rosalie-Bouchard-Arena · Firbrook HK · *lose*
+- Dezember am nächsten liegt — Lucia-Spiel im Lucia-Trikot; geht dem Nordlicht-Spiel vor, wenn beide auf dasselbe Spiel fallen · Rosalie-Bouchard-Arena · Firbrook HK · *lose* · für alle mit Karte
+- Dezember am nächsten liegt — Nordlicht-Spiel im Nordlicht-Trikot · Rosalie-Bouchard-Arena · Firbrook HK · *lose* · für alle mit Karte
 - Dezember, der längsten Nacht des Jahres (Terminregister); darüber hinaus als drittes Heimtrikot beim ersten Heimspiel der Saison, beim Heimspiel im Nordduell gegen IK Skarvik und beim letzten Heimspiel der Saison mit der Verabschiedung der Spielerinnen und Spieler, die den Verein verlassen; damit vier Nordlicht-Spiele je Saison.
 
 ## Verbunden mit
@@ -32,6 +34,7 @@ Heimspiele im Nordlicht-Trikot
   - [[Terminregister#Advent und Weihnachten]]
 - [[Terminkalender]]
   - [[Terminkalender#Spielzeiten]]
+  - [[Terminkalender#Dezember]]
 - [[Themenband_Vereine_und_Sport]]
   - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]
 - [[Vereinsbuch_Handball]]

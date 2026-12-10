@@ -42,6 +42,8 @@ der Platz vor der alten Kirche, unter den Linden des Kirchhofs
   - [[Gebaeudefuehrer#ST-28 · Kirche · C]]
 - [[Terminkalender]]
   - [[Terminkalender#Wöchentlich]]
+  - [[Terminkalender#August]]
+  - [[Terminkalender#Dezember]]
 - [[Terminregister]]
   - [[Terminregister#Wöchentlich]]
   - [[Terminregister#Advent und Weihnachten]]

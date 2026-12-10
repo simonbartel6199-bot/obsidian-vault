@@ -21,6 +21,7 @@ Tag der offenen Tür der Feuerwehr
 - Feuerwehrfest auf dem Marktplatz und Tag der offenen Tür an der Hauptwache — Fahrzeuge zum Anfassen, Vorführungen, und am Ende fragt jemand, wann man vorbeikommen kann.
 - Der Tag der offenen Tür ist eine Ausstellung an der Wache: Fahrzeuge und Geräte, die Wehr stellt sich vor, Fahrten für Kinder, Essen und Trinken.
 - Seit 2016 dabei, 10 Jahre, mit 16 nach einem Tag der offenen Tür, Stufe 1, AL·EX 015; Brandmeisterin, Motorkettensäge, Vorbeugender Brandschutz.
+- Sonntag im Oktober, 10–17 Uhr — Tag der offenen Tür der Feuerwehr · Hauptwache der Feuerwehr · Feuerwehr · *formelbasiert* · für alle
 - Einmal im Jahr, am Tag der offenen Tür, darf jeder auf den Uhrenturm.
 
 ## Verbunden mit
@@ -36,6 +37,8 @@ Tag der offenen Tür der Feuerwehr
   - [[Organisationsband_Feuerwehr#Wiederkehrende Termine]]
 - [[Personenband_Feuerwehr]]
   - [[Personenband_Feuerwehr#Gruppenführerinnen und Gruppenführer]]
+- [[Terminkalender]]
+  - [[Terminkalender#Oktober]]
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#3 · Die Agatha-MacCorquodale-Schulen]]
 - [[Viertelband_Ost]]

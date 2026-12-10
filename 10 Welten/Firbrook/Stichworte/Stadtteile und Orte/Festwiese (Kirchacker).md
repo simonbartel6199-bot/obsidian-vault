@@ -81,6 +81,8 @@ Am Ostrand Stadion und Festwiese mit dem Monument der Totenmatten.
   - [[Stadtbuch#Sport und Freizeit]]
 - [[Terminkalender]]
   - [[Terminkalender#Spielzeiten]]
+  - [[Terminkalender#Juni]]
+  - [[Terminkalender#Dezember]]
 - [[Terminregister]]
   - [[Terminregister#An Spieltagen und Veranstaltungstagen]]
   - [[Terminregister#Advent und Weihnachten]]

@@ -42,6 +42,8 @@ Baujahre 1612 · Fachwerk über steinernem Erdgeschoss, wie die Fachwerkgassen �
   - [[Stadtbuch#Bildung und Kultur]]
 - [[Terminkalender]]
   - [[Terminkalender#Monatlich]]
+  - [[Terminkalender#Januar]]
+  - [[Terminkalender#Oktober]]
 - [[Terminregister]]
   - [[Terminregister#Monatlich und vierteljährlich]]
   - [[Terminregister#Winter]]

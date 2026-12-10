@@ -47,6 +47,7 @@ Baujahre um 1200 · Romanik in spätromanischen Formen des Rheinlands; warmgelbe
   - [[Stadtbuch#Bildung und Kultur]]
 - [[Terminkalender]]
   - [[Terminkalender#Wöchentlich]]
+  - [[Terminkalender#Januar]]
 - [[Terminregister]]
   - [[Terminregister#Wöchentlich]]
   - [[Terminregister#Winter]]

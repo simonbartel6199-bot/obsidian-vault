@@ -129,6 +129,8 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Ortsband_Glenhaven#1999 und 2013 — Lawine und Mure]]
   - [[Ortsband_Glenhaven#Wofür man in die Stadt fährt]]
   - [[Ortsband_Glenhaven#Wer von auswärts kommt]]
+- [[Terminkalender]]
+  - [[Terminkalender#April]]
 - [[Terminregister]]
   - [[Terminregister#Frühling]]
 - [[Themenband_Gesundheitsversorgung]]

@@ -47,6 +47,8 @@ Der Landfrieden: Der Fürst lässt Kelten und Normannen einen Frieden beschwöre
 - [[Stadtbuch]]
   - [[Stadtbuch#1049 · Die Normannen]]
   - [[Stadtbuch#Was die Stadt über ihre Geschichte weiß]]
+- [[Terminkalender]]
+  - [[Terminkalender#Dezember]]
 - [[Terminregister]]
   - [[Terminregister#Winter]]
 - [[Themenband_Weihnachten_und_Advent]]

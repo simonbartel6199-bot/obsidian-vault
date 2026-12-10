@@ -19,6 +19,7 @@ Strohsterne am größten Bergahorn
 - Ausrichter: Burg
 - Am ersten Advent schmückt die Burg den größten Bergahorn im Kapellengarten mit Strohsternen.
 - Sterne: Strohsterne in vielen Größen, vielzackige Papiersterne in Weiß und Rot, die von innen leuchten, und Sterne aus vergoldetem Draht.
+- Advent — Strohsterne am größten Bergahorn · Burg, Kapellengarten · Burg · *beweglich*
 - Am Dónalsplatz stellen die Nachbarn den Baum aus dem Wäldchen der Bauern auf und schmücken ihn mit dem, was jeder mitbringt: Strohsterne, Äpfel, Holzfiguren und eine Kinderzeichnung in Folie.
 - Am ersten Advent hängt Torin Ashby die Strohsterne an den größten Bergahorn.
 
@@ -34,6 +35,8 @@ Strohsterne am größten Bergahorn
   - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
+- [[Terminkalender]]
+  - [[Terminkalender#Dezember]]
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#4 · Die Stände]]
   - [[Themenband_Weihnachten_und_Advent#Der Adventsmarkt auf der Festwiese]]

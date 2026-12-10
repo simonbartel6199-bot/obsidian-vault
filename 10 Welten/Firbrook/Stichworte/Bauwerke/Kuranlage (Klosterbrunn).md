@@ -46,6 +46,7 @@ Baujahre 1834 (Badehaus), 1892–1895 (Trinkhalle mit Wandelhalle), 1895 (Brunne
   - [[Stadtbuch#Gäste: Kur, Winter und Weihnachten]]
 - [[Terminkalender]]
   - [[Terminkalender#Monatlich]]
+  - [[Terminkalender#Januar]]
 - [[Terminregister]]
   - [[Terminregister#Monatlich und vierteljährlich]]
   - [[Terminregister#Advent und Weihnachten]]

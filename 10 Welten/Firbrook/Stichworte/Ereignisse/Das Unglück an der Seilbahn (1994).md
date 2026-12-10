@@ -52,6 +52,8 @@ Unglück an der Seilbahn: Eine Gondel stürzt ab, sechs Tote
   - [[Organisationsband_Stadtwerke#6 · Personal]]
 - [[Personenband_Feuerwehr]]
   - [[Personenband_Feuerwehr#Gerätewarte]]
+- [[Terminkalender]]
+  - [[Terminkalender#Dezember]]
 - [[Terminregister]]
   - [[Terminregister#Winter]]
 - [[Themenband_Nahverkehr]]

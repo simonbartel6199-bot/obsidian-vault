@@ -17,6 +17,7 @@ Adventsmarkt mit Erzeugnissen aus dem Tal: Lebensmittel und Handwerk
 - Rahmen: Adventswochenenden, Sa und So 11–20 Uhr
 - Ort: Festwiese, Kirchacker
 - Ausrichter: Höfe von Kirchacker und der Unterstadt
+- An den Adventswochenenden, Sa und So 11–20 Uhr — Adventsmarkt mit Erzeugnissen aus dem Tal, Lebensmittel und Handwerk; dazu der Adventszirkus · Festwiese, Kirchacker · Höfe von Kirchacker und der Unterstadt; Zirkus von außerhalb · *beweglich* · für alle
 - Am Eannaplatz hat der Bäcker Schnee auf die Scheiben gemalt, der Blumenladen stellt Kränze vor die Tür, und hinten auf der Festwiese leuchten der Adventsmarkt und das Zelt des Zirkus; der Reiter auf dem Monument trägt bei Schnee seine weiße Mütze.
 
 ## Verbunden mit
@@ -36,6 +37,8 @@ Adventsmarkt mit Erzeugnissen aus dem Tal: Lebensmittel und Handwerk
   - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]
 - [[Oertliches_Netz_Kirchacker]]
   - [[Oertliches_Netz_Kirchacker#Der Adventsmarkt auf der Festwiese]]
+- [[Terminkalender]]
+  - [[Terminkalender#Dezember]]
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#1 · Überblick]]
   - [[Themenband_Weihnachten_und_Advent#Der Adventsmarkt auf der Festwiese]]

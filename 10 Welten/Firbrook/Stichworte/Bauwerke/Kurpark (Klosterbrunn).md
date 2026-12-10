@@ -38,6 +38,8 @@ Baujahre 1834 (Badegarten), 1894–1898 (Park) · Kurpark der Belle Époque, vor
   - [[Gebaeudefuehrer#ST-58 · Kurpark · B]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Sicherheit und Gesundheit]]
+- [[Terminkalender]]
+  - [[Terminkalender#Mai]]
 - [[Terminregister]]
   - [[Terminregister#Sommer]]
 - [[Themenband_Gesundheitsversorgung]]

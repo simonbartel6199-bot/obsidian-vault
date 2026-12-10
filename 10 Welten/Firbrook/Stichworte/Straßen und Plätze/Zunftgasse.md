@@ -32,6 +32,8 @@ von der Südwestecke des Platzes nach Südwesten, ca. 400 m
   - [[Organisationsband_Feuerwehr#Abnahme des Weihnachtsmarkts]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Im Jahreslauf]]
+- [[Terminkalender]]
+  - [[Terminkalender#November]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
 - [[Themenband_Kultur_und_Medien]]
