@@ -314,7 +314,7 @@
 | Erntedank mit Erntedankkranz | im Oktober *(Tag offen)* | Kathedrale | Landfrauen Firbrook und Tal | Buch der kleinen Vereine |
 | Erntedankgottesdienst mit dem Kirchenchor Neelville | Erntedank *(Tag offen)* | Gastgarten des Cafés und Restaurants am Anger, Neelville | Kirchenchor Neelville mit Pfarrerin Ylva Rousseau | Buch der Menschen der Dörfer, Buch der kleinen Vereine |
 | Offene Speicher: Ateliers und Werkstätten offen | erstes Oktoberwochenende, Samstag und Sonntag | Speicherufer, Ringbrücke, Gassen der Neustadt, Fischerwiek | Ateliers und Werkstätten der Stadt | TB KuM 7 |
-| Jahreshauptübung der Feuerwehr, öffentlich | dritter Samstag im September, 14 Uhr | wechselndes Objekt | Feuerwehr Firbrook | OB Fw 11 |
+| Jahreshauptübung der Feuerwehr, öffentlich | vierter Samstag im September, 14 Uhr | wechselndes Objekt | Feuerwehr Firbrook | OB Fw 11 |
 
 ---
 

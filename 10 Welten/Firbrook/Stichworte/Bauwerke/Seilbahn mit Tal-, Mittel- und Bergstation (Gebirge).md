@@ -54,6 +54,7 @@ Baujahre 1938, erneuert 1994–1996 · Pendelbahn mit Stationen im Rustikalstil 
   - [[Stadtbuch#Im Gebirge]]
 - [[Terminkalender]]
   - [[Terminkalender#Januar]]
+  - [[Terminkalender#Februar]]
   - [[Terminkalender#April]]
   - [[Terminkalender#November]]
 - [[Terminregister]]

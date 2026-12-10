@@ -100,7 +100,7 @@
 
 ---
 
-## 2 · Der Jahreslauf der Stadt, Januar bis Dezember *(Entwurf)*
+## 2 · Der Jahreslauf der Stadt, Januar bis Dezember
 
 Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, steht in dem Monat, in den es meist fällt, mit der Spanne dahinter. Was über Wochen läuft, steht im Monat, in dem es beginnt.
 
@@ -120,6 +120,8 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Samstag nach Dreikönig — Christbaumsammlung** · ganze Stadt · Jugendfeuerwehr · *formelbasiert* · an jeder Haustür
 
+**2. Samstag im Januar — Vereinsmeisterschaft im Curling** · Trainingshalle Eishockey an der Arena (ST-35) · Firbrook Curling Club · *formelbasiert* · für alle, die zuschauen *(Entwurf)*
+
 **2. Freitag im Januar, abends — Nachtrodeln** · Rodelweg von der Mittelstation zur Talstation (ST-46) · SC Firbrook · *formelbasiert* · für alle
 
 **Erstes Heimspiel im Januar — Whiteout Game, Mannschaft und ganzes Stadion in Weiß** · Stadion · Firbrook Athletic 1900, Fanabteilung · *lose* (Spielplan der Liga) · für alle mit Karte
@@ -135,6 +137,8 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 ### Februar
 
 **Ein Heimspiel im Februar — Freiluftspiel der Candlewick Ospreys mit Eisbühne auf dem Rasen** · Stadion · Candlewick HC · *lose* (Spielplan der Liga) · für alle mit Karte
+
+**2. Samstag im Februar — Vereinsmeisterschaft im Skifahren** · Pisten am Hausberg (ST-46) · SC Firbrook · *formelbasiert* · für alle, die zuschauen *(Entwurf)*
 
 ### März
 
@@ -222,6 +226,8 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **2. Samstag im Juli und der Sonntag danach, ab 11 Uhr — Feuerwehrfest** · Marktplatz · Feuerwehr · *formelbasiert* · für alle
 
+**3. Samstag im Juli — Wegebautag** · Wege im Gebirge · Bergsteigerverein Firbrook · *formelbasiert* · für alle, die mithelfen *(Entwurf)*
+
 **Letzter Freitag im Juli bis Sonntag — Musikfestival** · Rennstrecke, Besucherplatz und Innenfeld · *(offen)* · *formelbasiert* · für alle mit Karte
 
 **Letzter Samstag im Juli — Sommerturnier der Freizeitmannschaften** · Leichtathletik- und Breitensportstadion, Klosterbrunn · FC Klosterbrunn · *formelbasiert*
@@ -246,7 +252,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **3. Samstag im September — Almabtrieb der Nord- und Westalmen über Passstraße Nord, Ategnatastraße, Aubry-Ring und Herluinstraße, der Aubry-Ring an diesem Tag gesperrt; Viehscheid am Matugenaplatz in Neelville** · Almgenossenschaft Warmes Land · *formelbasiert* · für alle am Weg
 
-**3. Samstag im September, 14 Uhr — Jahreshauptübung der Feuerwehr, öffentlich** · wechselndes Objekt · Feuerwehr Firbrook · *formelbasiert* · für alle, die zuschauen
+**4. Samstag im September, 14 Uhr — Jahreshauptübung der Feuerwehr, öffentlich** · wechselndes Objekt · Feuerwehr Firbrook · *formelbasiert* · für alle, die zuschauen
 
 **Letzter Samstag im September — Erntewagenfest, der erste Erntewagen wird bekränzt durch die Stadt gefahren** · Stadt · *(offen)* · *formelbasiert* · für alle am Weg
 
@@ -397,6 +403,8 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 **Letztes Heimspiel vor Weihnachten — Weihnachtsspiel im Christmas Jersey, die Kurve aus Kerzenlicht** · Stadion · Firbrook Athletic 1900 · *lose* · für alle mit Karte
 
 **21. Dezember, die längste Nacht, abends — Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hinauf, der Burgherr entzündet das Feuer, dabei läuten die Glocken der Kirche** · Unterstadt, Burgweg und Burg · Stadt mit der Stiftung der Burgherren und der Kirche · *fest* · für alle
+
+**21. Dezember, die längste Nacht — Nachtwache und Ritterschlag** · Kapelle der Burg · Ritterschaft vom Burghügel · *fest* · für alle *(Entwurf)*
 
 **Das Heimspiel, das dem 21. Dezember am nächsten liegt — Nordlicht-Spiel im Nordlicht-Trikot** · Rosalie-Bouchard-Arena · Firbrook HK · *lose* · für alle mit Karte
 

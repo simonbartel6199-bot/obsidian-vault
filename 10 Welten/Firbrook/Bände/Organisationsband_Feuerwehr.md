@@ -635,7 +635,7 @@ Bei langen und großen Einsätzen kümmert sich der **Förderverein** um die Ang
 | **Berufsfeuerwehrtag** der Jugendfeuerwehr | formelbasiert | 2. Samstag im Februar, Mai, September und November | Samstag 10:00 bis Sonntag 10:00 | Hauptwache |
 | **Feuerwehrfest** | formelbasiert | 2. Wochenende im Juli, Samstag und Sonntag | ab 11:00 | Marktplatz |
 | **Zeltlager** der Jugendfeuerwehr | lose angekündigt | eine Woche in den Sommerferien | — | reihum in Glenhaven, Neelville und Candlewick, gemeinsam mit den Dorfwehren |
-| **Jahreshauptübung** | formelbasiert | 3. Samstag im September | 14:00 | wechselndes Objekt |
+| **Jahreshauptübung** | formelbasiert | 4. Samstag im September | 14:00 | wechselndes Objekt |
 | **Tag der offenen Tür** | formelbasiert | 1. Sonntag im Oktober | 10:00–17:00 | Hauptwache |
 | **Martinsfeuer und Martinsumzug** | fest | 11. November | ab 17:00 | jährlich wechselnd auf dem Stadtplatz und auf der Burg; abgesichert von der Wehr |
 | **Jahreshauptversammlung** | formelbasiert | 4. Freitag im November | 19:00 | Hauptwache |
@@ -883,10 +883,10 @@ Was fehlt, wird bis zur Eröffnung behoben; die Wehrleitung geht am Eröffnungst
 | 31.08.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Spezielle Einsatztaktik |
 | 07.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | GAMS und Grundlagen Gefahrstoffeinsatz |
 | 08.09.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | wechselnd | Begehung Kloster mit Hochschule, Roter Turm, Schulzentrum |
-| 14.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Vorbereitung Jahreshauptübung |
-| 18.09.2027 | Samstag | Jahreshauptübung | 14:00 | wechselndes Objekt | Objekt wird in der Geschichte festgelegt |
-| 21.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Nachbesprechung Jahreshauptübung |
-| 28.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Fahrzeugkunde 5: GW-L und GW-Boot |
+| 14.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Fahrzeugkunde 5: GW-L und GW-Boot |
+| 21.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Vorbereitung Jahreshauptübung |
+| 25.09.2027 | Samstag | Jahreshauptübung | 14:00 | wechselndes Objekt | Objekt wird in der Geschichte festgelegt |
+| 28.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Nachbesprechung Jahreshauptübung |
 | 05.10.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Gelände im Tal | Bewegungsfahrt 3 |
 | 12.10.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Solaranlagen und Batteriespeicher, mit Fachberater |
 | 13.10.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | Fachwerkgassen | FwDV 3 und 10, Übung 4 |

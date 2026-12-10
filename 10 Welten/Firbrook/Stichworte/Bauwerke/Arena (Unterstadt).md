@@ -45,6 +45,8 @@ Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus Metallpaneelen in 
   - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Sport und Freizeit]]
+- [[Terminkalender]]
+  - [[Terminkalender#Januar]]
 - [[Terminregister]]
   - [[Terminregister#Wöchentlich]]
   - [[Terminregister#Winter]]

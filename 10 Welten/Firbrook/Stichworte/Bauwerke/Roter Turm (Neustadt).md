@@ -49,6 +49,7 @@ Baujahre um 1060, Ausschmückung bis um 1150 · romanischer Hausturm, der erste 
   - [[Stadtbuch#Bildung und Kultur]]
 - [[Terminkalender]]
   - [[Terminkalender#Wöchentlich]]
+  - [[Terminkalender#Juni]]
   - [[Terminkalender#Dezember]]
 - [[Terminregister]]
   - [[Terminregister#Ganzjährig, Rhythmus offen]]
