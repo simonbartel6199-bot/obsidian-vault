@@ -1,4 +1,4 @@
-# Terminregister
+# Terminregister *(Entwurf)*
 
 **Zweck:** sammelt alle Feste, Veranstaltungen, Saisons und wiederkehrenden Elemente, die in den Kanondokumenten stehen, damit der spätere Terminkalender der Stadt daraus gefüllt werden kann und nichts doppelt angelegt wird. Das Register läuft mit: Jedes neue Fest und jede neue Veranstaltung, die in einem Dokument entsteht, wird hier im selben Schritt eingetragen.
 

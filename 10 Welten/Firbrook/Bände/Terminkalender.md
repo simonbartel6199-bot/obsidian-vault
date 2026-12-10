@@ -1,6 +1,6 @@
 # Terminkalender der Stadt Firbrook
 
-**Kennzeichnung:** bis zur Bestätigung, *(offen)* für Ungeklärtes.
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
 **Zweck:** der Jahrbuchkalender der Stadt mit allen öffentlichen, wiederkehrenden Terminen, jeder mit seiner Regel, damit er für jedes Jahr berechenbar bleibt. Er beantwortet, was an einem beliebigen Tag in Firbrook gerade läuft.
 
