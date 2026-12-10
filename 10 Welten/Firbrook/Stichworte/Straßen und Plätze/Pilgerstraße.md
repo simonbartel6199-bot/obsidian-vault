@@ -42,6 +42,8 @@ vom Osttor südlich an der Kathedrale vorbei an die Südostecke
   - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
   - [[Gebaeudefuehrer#ST-09 · Hauptplatz mit barockem Brunnen · B]]
   - [[Gebaeudefuehrer#Abschluss Teil 4]]
+- [[Oertliches_Netz_Neustadt]]
+  - [[Oertliches_Netz_Neustadt#1 · Notation und Zuschnitt]]
 - [[Stadtband]]
   - [[Stadtband#Neustadt (Altstadt)]]
   - [[Stadtband#Straßenbahn]]

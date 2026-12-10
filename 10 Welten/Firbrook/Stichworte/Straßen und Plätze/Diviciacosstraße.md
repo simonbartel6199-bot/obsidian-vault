@@ -43,6 +43,8 @@ vom Südtor über die Diviciacosbrücke an die Südostecke
   - [[Gebaeudefuehrer#ST-12 · Kanalbrücken der Hauptstraßen · B]]
   - [[Gebaeudefuehrer#ST-13 · Stege über den Mühlkanal · B]]
   - [[Gebaeudefuehrer#Abschluss Teil 4]]
+- [[Oertliches_Netz_Neustadt]]
+  - [[Oertliches_Netz_Neustadt#1 · Notation und Zuschnitt]]
 - [[Stadtband]]
   - [[Stadtband#Neustadt (Altstadt)]]
   - [[Stadtband#Straßenbahn]]

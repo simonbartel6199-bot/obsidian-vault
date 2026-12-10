@@ -41,6 +41,8 @@ vom Untertor im Norden an die Nordecke des Platzes, zwischen Rathaus und Kathedr
   - [[Gebaeudefuehrer#ST-14 · Bürgerbüro · B]]
   - [[Gebaeudefuehrer#ST-33 · Wohngebiet Unterstadt · E]]
   - [[Gebaeudefuehrer#Abschluss Teil 4]]
+- [[Oertliches_Netz_Neustadt]]
+  - [[Oertliches_Netz_Neustadt#1 · Notation und Zuschnitt]]
 - [[Organisationsband_Stadtverwaltung]]
   - [[Organisationsband_Stadtverwaltung#Bürgerbüro (ST-14)]]
 - [[Stadtband]]

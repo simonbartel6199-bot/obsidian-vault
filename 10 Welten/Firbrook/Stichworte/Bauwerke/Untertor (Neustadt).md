@@ -45,6 +45,8 @@ das Nordtor der Stadtmauer, Tor zur Unterstadt
   - [[Gebaeudefuehrer#ST-65 · Spital der Nuala · A]]
   - [[Gebaeudefuehrer#ST-33 · Wohngebiet Unterstadt · E]]
   - [[Gebaeudefuehrer#Abschluss Teil 4]]
+- [[Oertliches_Netz_Neustadt]]
+  - [[Oertliches_Netz_Neustadt#1 · Notation und Zuschnitt]]
 - [[Organisationsband_Stadtverwaltung]]
   - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Stadtverwaltung#2 · Geschichte]]
