@@ -365,3 +365,10 @@
 ## 6 · Neu gesammelt *(ungeprüft)*
 
 *Automatisch gesammelt (Plugin Terminsammler), sobald ein Band vom Entwurf zum Kanon wird. Prüfen, in die Abschnitte 1–4 übernehmen oder streichen und die Zeile hier löschen. Was hier steht, gilt noch nicht.*
+
+### Aus Spielplaene · 2026-12-10
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Heimspiel der Männer | Februar | *(offen)* | *(offen)* | Spielplaene | Zeitangabe · Sport | Stadion im Februar: Zwischen dem Heimspiel der Männer Mitte Februar und dem nächsten Ende Februar bleibt das Firwaterstadion frei für das Freiluftspiel der Candlewick Ospreys auf d… |
+| Heimspiel der Frauen | März; Mai | *(offen)* | *(offen)* | Spielplaene | Zeitangabe · Sport | Von Mitte März bis Anfang Mai hält die MLH die Arena für ihre Playoffs frei; ein Heimspiel der Frauen, das auf einen Playoff-Tag der Ospreys fällt, verlegt die Liga innerhalb des S… |
