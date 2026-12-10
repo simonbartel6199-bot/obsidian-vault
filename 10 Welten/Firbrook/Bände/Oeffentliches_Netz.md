@@ -218,7 +218,7 @@ Die Achsen tragen eine Verbindungsart: **rein wirtschaftlich**, **Konkurrenz**, 
 
 **Setzungen und Zahlen.** Sechs wirtschaftliche Achsen W1 bis W6; die Verbindungsarten und die Beurteilungen unter „Stabilität“ und „Wirkung“ sind Vorschläge. Alle Namen, Betriebe, Anteile und die rund 700 Adventskräfte stehen so im Kanon (Themenband Wirtschaft und Handel, Organisationsband Stadtverwaltung, Organisationsband Rennstrecke); neu ist nur ihre Verbindung als Achse. Die Achse „Ausbildung“ ist nicht besetzt, sie liegt im Themenband Bildung. Gesellschafteranteile am Ring: 51 + 20 + 20 + 9 = 100.
 
-**Berichtigungen und Verweise.** Fund: Themenband Wirtschaft und Handel Kapitel 12 nennt im Text noch ein Jahresmittel von rund 500 Saisonkräften; Gesellschaftsstruktur und Zahlenregister nennen seit der Verkleinerung vom 09.12. rund 310. Die 500 stecken auch in der „Arbeit ohne festen Ort“ (rund 4.460) in Kapitel 1. Beides bleibt bis zu Simons Entscheidung unverändert. W3 verweist auf G4 (2.3), W6 auf Organisationsband Rennstrecke und Organisationsband Stadtverwaltung Kapitel 6.
+**Berichtigungen und Verweise.** Angeglichen: Themenband Wirtschaft und Handel Kapitel 12 Jahresmittel der Saisonkräfte rund 500 → rund 310; „Arbeit ohne festen Ort“ in Kapitel 1, Gesellschaftsstruktur und Zahlenregister rund 4.460 → rund 4.270 (− 190). Die Arbeitsplätze in der Stadt (rund 16.900) bleiben, sie sind aus den Erwerbstätigen gerechnet (18.800 − 2.600 + 700). W3 verweist auf G4 (2.3), W6 auf Organisationsband Rennstrecke und Organisationsband Stadtverwaltung Kapitel 6.
 
 ---
 

@@ -19,7 +19,7 @@
 | **Öffentliche Hand** | Stadtverwaltung, Stadtwerke, Verkehrsbetriebe, Krankenhaus, Schulen und Kitas; Kurzeinträge mit Verweis |
 | **Supermarkt** | einer: der Wiekmarkt in der Fischerwiek; sonst Dorfläden, Bäcker, Metzger, Hofläden, Wochenmarkt |
 | **Erwerbszweige mit eigenem Ruf** | Weihnachtsschmuck (Kerzen, Sterne, Schnitzwerk, Glas), Steinöl der Manufaktur Morrison, Käse und Räucherfisch |
-| **Arbeit ohne festen Ort** | rund **4.460**: kleine Bau- und Ausbaubetriebe ohne Werkstatt, die auf den Baustellen arbeiten (die Firmen im Gewerbegebiet zählen dort), ambulante Pflege und Haushaltshilfen, Fahrdienste und Lieferverkehr, Forst und Almen, Selbstständige und Arbeit von zu Hause, Saisonkräfte im Jahresmittel |
+| **Arbeit ohne festen Ort** | rund **4.270**: kleine Bau- und Ausbaubetriebe ohne Werkstatt, die auf den Baustellen arbeiten (die Firmen im Gewerbegebiet zählen dort), ambulante Pflege und Haushaltshilfen, Fahrdienste und Lieferverkehr, Forst und Almen, Selbstständige und Arbeit von zu Hause, Saisonkräfte im Jahresmittel |
 | **Gliederung** | nach Ort: die sechs Viertel, die Außengebiete, die drei Ortsgemeinden |
 
 Firbrook lebt von vielen kleinen Häusern, nicht von einem großen Werk. In der Neustadt hat an Hauptstraßen und Hauptplatz jedes Haus einen Betrieb im Erdgeschoss, in den Gassen etwa jedes fünfte. Meist arbeiten dort zwei bis vier Leute, oft dieselbe Familie in der dritten oder vierten Generation. Die Stadt kennt keinen Schichtwechsel einer Fabrik. Sie hat einen langen Morgen: zuerst die Bäcker um fünf, bis neun der Lieferverkehr aus den Lagerhäusern östlich des Bahnhofs, dann die Läden und Büros.
@@ -300,7 +300,7 @@ An Renntagen stellt Rioux die zwei Abschleppwagen für den Ring, die drei Kranwa
 | **Winter** (Januar bis März) | rund **400** | Bergbahnen mit Skischule und Verleih, Hotels, Hütten |
 | **Sommer** | rund **300** | Almen, Hütten, Campingplatz am Ring, Freibad, Kur, Pferdeomnibus |
 
-Die meisten kommen aus dem Tal selbst: Studierende der Hochschule, Schülerinnen und Schüler ab 16, Leute mit Nebenstandbein. Die übrigen kommen von außerhalb, wohnen in Pensionen und in den Dachgeschossen von Gartenfeld, und viele kommen jedes Jahr wieder. Im Jahresmittel sind es rund 500; sie stecken in der Arbeit ohne festen Ort (Kapitel 1).
+Die meisten kommen aus dem Tal selbst: Studierende der Hochschule, Schülerinnen und Schüler ab 16, Leute mit Nebenstandbein. Die übrigen kommen von außerhalb, wohnen in Pensionen und in den Dachgeschossen von Gartenfeld, und viele kommen jedes Jahr wieder. Im Jahresmittel sind es rund 310; sie stecken in der Arbeit ohne festen Ort (Kapitel 1).
 
 **Wer sich was teilt.** Rioux, Ryan und Duffy stellen an Renntagen ihre Abschlepp- und Kranwagen für den Ring; im Winter helfen sich Ring und Bergbahnen mit Gerät aus. Die Stadiongaststätte kocht Mittagstisch für Praxen, Pflegeheim, Betriebshöfe und Gewerbegebiet. Arena und Stadion holen sich ihre Aushilfen an Spieltagen aus Unterstadt und Kirchacker.
 

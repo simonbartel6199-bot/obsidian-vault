@@ -80,7 +80,7 @@ Aus dem Zahlenregister und dem Stadtbuch; die Summe ist gerechnet.
 | **Erwerbstätige mit Wohnsitz in der Stadt** | rund **18.800** | rund 79 % der 23.880 Einwohner von 18 bis 64 |
 | **davon Auspendler** | rund **2.600** | rund ein Siebtel (Stadtbuch 6); mit dem RE in rund 40 Minuten in die nächste große Stadt |
 | **Einpendler** | rund **700** | rund 300 aus den drei Ortsgemeinden, rund 400 von außerhalb des Tals |
-| **Arbeitsplätze in der Stadt** | rund **16.900** | 18.800 − 2.600 + 700; davon rund 4.460 ohne festen Ort (Themenband Wirtschaft und Handel, Kapitel 1) |
+| **Arbeitsplätze in der Stadt** | rund **16.900** | 18.800 − 2.600 + 700; davon rund 4.270 ohne festen Ort (Themenband Wirtschaft und Handel, Kapitel 1) |
 
 ### Sondertabellen
 

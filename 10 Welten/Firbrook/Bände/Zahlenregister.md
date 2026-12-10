@@ -139,7 +139,7 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Gegenstand | Wert | Einheit | Fundstelle |
 |---|---|---|---|
 | Arbeitsplätze in der Stadt | rund 16.900 | Arbeitsplätze | TB WuH 1, Gesellschaftsstruktur 1 |
-| davon ohne festen Ort | rund 4.460 | Arbeitsplätze | TB WuH 1 |
+| davon ohne festen Ort | rund 4.270 | Arbeitsplätze | TB WuH 1 |
 | Gewerbegebiet Isabeaustraße | rund 40 / rund 2.500 / rund 6 | Betriebe / Beschäftigte / ha | TB WuH 1, 8 |
 | Auspendler aus der Stadt | rund 2.600 | Personen | Gesellschaftsstruktur 1, SB 6 |
 | Saisonkräfte Advent / Winter / Sommer / Jahresmittel | rund 700 / 400 / 300 / 310 | Personen | TB WuH 12, Gesellschaftsstruktur 1 |
