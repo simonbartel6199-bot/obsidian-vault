@@ -91,8 +91,8 @@
 | **1591–1597** | **Die Hexenprozesse:** Nach Missernten und Viehsterben werden Frauen aus dem Vorland und dem Kessel angeklagt; elf werden hingerichtet, bis der Abt des Klosters und der Rat die Prozesse beenden |
 | **1601** | Erdbeben; Risse in der Vierung der Kathedrale |
 | **1618–1626** | Wiederaufbau der Vierung mit der Kuppel |
-| **1619** | **Der Fürst und die neue Lehre:** Fürst Hywel tritt zur neuen Lehre über, die Burgkapelle mit ihm; Gartenfeld, Neelville und die Feldkirche werden evangelisch, die Stadt bleibt beim Bischof *(Entwurf)* |
-| **um 1640** | Der Sohn der Fürstin Elen kehrt als Fürst zum alten Glauben zurück; die Gemeinden bleiben evangelisch *(Entwurf)* |
+| **1619** | **Der Fürst und die neue Lehre:** Fürst Hywel tritt zur neuen Lehre über, die Burgkapelle mit ihm; Gartenfeld, Neelville und die Feldkirche werden evangelisch, die Stadt bleibt beim Bischof |
+| **um 1640** | Der Sohn der Fürstin Elen kehrt als Fürst zum alten Glauben zurück; die Gemeinden bleiben evangelisch |
 | **1632** | Belagerung der Stadt durch Söldner von jenseits der Pässe; die Stadt kauft sich frei |
 | **1667** | Großbrand in der Unterstadt; zwei Gassen brennen nieder |
 | **1689** | Hungerwinter: Die Pässe bleiben bis Juni gesperrt |
@@ -553,7 +553,7 @@ Die Zwölfte ist **Morven**, eine Hebamme aus dem Kessel, die halb Vorland und K
 
 Im Jahr 1601 bebt die Erde. In der Stadt stürzen Schornsteine, und in der Vierung der Kathedrale reißen die Pfeiler. Siebzehn Jahre lang stehen Gerüste in der Kirche. Ab 1618 ersetzt Baumeister **Lorcan** die gerissene Vierung durch etwas, das im Tal niemand je gesehen hat: eine **Kuppel**, rund und hoch über dem Kreuz der Kirche, mit einer Laterne obenauf. Als sie 1626 fertig ist, steht über der Kathedrale ein neues Zeichen, halb noch Gotik, halb schon etwas Neues.
 
-### Der Fürst und die neue Lehre (1619) *(Entwurf)*
+### Der Fürst und die neue Lehre (1619)
 
 Die neue Lehre kommt nicht auf einmal ins Tal. In Gartenfeld, wo die Gärtner ihre Kirche selbst gebaut haben, hat man von der Reformation gehört und vom Ablasshandel genug. In der Feldkirche hat die Gemeinde schon lange gegen das Handeln der katholischen Kirche aufbegehrt und protestiert; sie setzt ihren Pfarrer ab und einen neuen ein.
 

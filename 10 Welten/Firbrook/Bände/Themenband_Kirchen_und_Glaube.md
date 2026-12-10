@@ -1,4 +1,4 @@
-# Themenband Kirchen und Glaube *(Entwurf)*
+# Themenband Kirchen und Glaube
 
 **Zweck:** der Band über die Kirchen, Gemeinden und die Seelsorge in Firbrook und den Dörfern Glenhaven, Neelville und Candlewick. Gegliedert nach Konfession.
 
@@ -21,7 +21,7 @@
 | **Ambulante Pflege** | Sozialstation St. Nikolaus des Bistums, Untertorstraße 12, und Diakoniestation im Tal der evangelischen Gemeinden, Herluinstraße 54 (Themenband Gesundheitsversorgung, Kapitel 6) |
 | **Andere Gotteshäuser** | keine |
 
-**Wer wofür zuständig ist.** Die Kathedrale ist Bischofskirche und zugleich die Kirche der Altstadt; das Domkapitel unter dem Dompropst führt sie für das Bistum. Das Kloster untersteht dem Bischof nicht: Seit der Gründung des Bistums stehen Abt und Bischof nebeneinander, und die Klosterkirche ist zugleich die Kirche von Klosterbrunn. Die katholischen Pfarreien der Unterstadt und von Glenhaven gehören zum Bistum, die evangelischen Gemeinden in Gartenfeld, Kirchacker, Neelville und Candlewick werden von ihren Pfarrern und Pfarrerinnen mit den Ältesten geleitet, die Freie evangelische Gemeinde vom Pastor mit ihren Ältesten. Evangelisch wurden Gartenfeld, Kirchacker und Neelville, als Fürst Hywel 1619 zur neuen Lehre übertrat und die Burgkapelle mit ihm; die Stadt blieb beim Bischof, und als spätere Fürsten wieder katholisch wurden, blieben die Gemeinden evangelisch (Geschichtsbuch, 1619) *(Entwurf)*. Candlewick brachten die Rückkehrer aus Übersee in den 1870er-Jahren evangelisch mit.
+**Wer wofür zuständig ist.** Die Kathedrale ist Bischofskirche und zugleich die Kirche der Altstadt; das Domkapitel unter dem Dompropst führt sie für das Bistum. Das Kloster untersteht dem Bischof nicht: Seit der Gründung des Bistums stehen Abt und Bischof nebeneinander, und die Klosterkirche ist zugleich die Kirche von Klosterbrunn. Die katholischen Pfarreien der Unterstadt und von Glenhaven gehören zum Bistum, die evangelischen Gemeinden in Gartenfeld, Kirchacker, Neelville und Candlewick werden von ihren Pfarrern und Pfarrerinnen mit den Ältesten geleitet, die Freie evangelische Gemeinde vom Pastor mit ihren Ältesten. Evangelisch wurden Gartenfeld, Kirchacker und Neelville, als Fürst Hywel 1619 zur neuen Lehre übertrat und die Burgkapelle mit ihm; die Stadt blieb beim Bischof, und als spätere Fürsten wieder katholisch wurden, blieben die Gemeinden evangelisch (Geschichtsbuch, 1619). Candlewick brachten die Rückkehrer aus Übersee in den 1870er-Jahren evangelisch mit.
 
 **Was hier besonders ist.** Die Stadt ist ein Bischofssitz in einem Tal, und das sieht man: Die Kathedrale am Markt ist größer als alles, was die Stadt sonst gebaut hat, und wurde von den Bürgern Stein für Stein bezahlt. Die Kirchen sind in der Stadt mehr als Konfession. Advent, Weihnachten, Martinsfeuer und Orgelreihe feiert die ganze Stadt, gleich wer wohin gehört; in den Dörfern ist die Kirche neben Rathaus, Laden und Café einer der wenigen gemeinsamen Räume. Keine Kirche ist geschlossen oder verkauft, jede Gemeinde hat ihre Leitung vor Ort.
 
@@ -97,7 +97,7 @@ Pfarrer Séamus ließ die Blockkirche 1852 bauen, als die alte Steinkirche, die 
 
 ## 5 · Die evangelischen Gemeinden
 
-Vier evangelische Gemeinden gibt es im Tal: zwei in der Stadt, in Gartenfeld und Kirchacker, und zwei in den Dörfern, in Neelville und Candlewick. Drei ihrer Gemeinden sind älter als die Konfession; sie wurden evangelisch, als Fürst Hywel 1619 zur neuen Lehre übertrat *(Entwurf)*. Candlewick brachten die Rückkehrer aus Übersee in den 1870er-Jahren evangelisch mit. Jede Gemeinde wird von ihrer Pfarrerin oder ihrem Pfarrer zusammen mit drei Ältesten geleitet: einer oder einem für den Vorsitz des Gemeinderats, einer oder einem für Kasse und Gebäude, einer oder einem für Kinder, Jugend und Familien.
+Vier evangelische Gemeinden gibt es im Tal: zwei in der Stadt, in Gartenfeld und Kirchacker, und zwei in den Dörfern, in Neelville und Candlewick. Drei ihrer Gemeinden sind älter als die Konfession; sie wurden evangelisch, als Fürst Hywel 1619 zur neuen Lehre übertrat. Candlewick brachten die Rückkehrer aus Übersee in den 1870er-Jahren evangelisch mit. Jede Gemeinde wird von ihrer Pfarrerin oder ihrem Pfarrer zusammen mit drei Ältesten geleitet: einer oder einem für den Vorsitz des Gemeinderats, einer oder einem für Kasse und Gebäude, einer oder einem für Kinder, Jugend und Familien.
 
 ### Die Gärtnerkirche in Gartenfeld
 
@@ -107,7 +107,7 @@ Vier evangelische Gemeinden gibt es im Tal: zwei in der Stadt, in Gartenfeld und
 | **Pfarrerin** | Soazig McFarlane |
 | **Küsterin** | Lindsay Gray |
 
-Die Gärtner vor der Stadt bauten sich die Kirche selbst; Pfarrer Proinsias sammelte das Geld dafür Korb für Korb auf dem Markt. Bis heute ist sie die Kirche der Gärtnerhöfe, und gegenüber backt Fontaine das Sonntagsbrot. Evangelisch wurde sie, weil man in Gartenfeld von der Reformation gehört hatte und vom Ablasshandel genug hatte *(Entwurf)*.
+Die Gärtner vor der Stadt bauten sich die Kirche selbst; Pfarrer Proinsias sammelte das Geld dafür Korb für Korb auf dem Markt. Bis heute ist sie die Kirche der Gärtnerhöfe, und gegenüber backt Fontaine das Sonntagsbrot. Evangelisch wurde sie, weil man in Gartenfeld von der Reformation gehört hatte und vom Ablasshandel genug hatte.
 
 **Soazig McFarlane (48), Pfarrerin der Gärtnerkirche** — seit vierzehn Jahren in Gartenfeld. Hält im Frühjahr den Gottesdienst unter freiem Himmel zwischen den Gärtnerhöfen und segnet Saatgut und Setzlinge, die die Leute in Körben mitbringen, so wie einst Pfarrer Proinsias Korb für Korb das Geld für die Kirche sammelte. Predigt kurz, weil nach dem Gottesdienst ohnehin alle zu Fontaine wollen.
 
@@ -125,7 +125,7 @@ Die Gärtner vor der Stadt bauten sich die Kirche selbst; Pfarrer Proinsias samm
 | **Pfarrerin** | Tabea Reinhardt |
 | **Küster** | Éamonn Kearney |
 
-Die Bauern der Unterstadt bauten sie draußen bei ihren Feldern; bis 1885 stand sie allein auf dem Feld, dann wuchs Kirchacker um sie herum. Im Kirchhof liegen die Pestgräber von 1566 und der Feldpfarrer Eanna. Evangelisch wurde sie, weil die Gemeinde schon vorher gegen das Handeln der katholischen Kirche protestierte, den Pfarrer absetzte und einen neuen einsetzte *(Entwurf)*.
+Die Bauern der Unterstadt bauten sie draußen bei ihren Feldern; bis 1885 stand sie allein auf dem Feld, dann wuchs Kirchacker um sie herum. Im Kirchhof liegen die Pestgräber von 1566 und der Feldpfarrer Eanna. Evangelisch wurde sie, weil die Gemeinde schon vorher gegen das Handeln der katholischen Kirche protestierte, den Pfarrer absetzte und einen neuen einsetzte.
 
 **Tabea Reinhardt (37), Pfarrerin der Feldkirche** — kam vor sechs Jahren ins Tal; hält am Allerseelenabend die Andacht an den Pestgräbern und liest die Namen, die noch zu lesen sind. *(Buch der Menschen)*
 
@@ -143,7 +143,7 @@ Die Bauern der Unterstadt bauten sie draußen bei ihren Feldern; bis 1885 stand 
 | **Pfarrerin** | Ylva Rousseau |
 | **Kirchenmusik** | Organist und Chorleiter Gregor Janisch; Kirchenchor Neelville |
 
-Nachdem die alte Kirche 1755 mitverbrannt war, baute Pfarrer Domhnall die neue so hell, wie man es aus der Kathedrale kannte. Zum Erntedank ist sie zu klein; dann feiert die Gemeinde im Gastgarten des Cafés am Anger. Die Konfession brachte ein Neelviller ins Dorf, der bei einem Gottesdienst auf der Burg gewesen war *(Entwurf)*.
+Nachdem die alte Kirche 1755 mitverbrannt war, baute Pfarrer Domhnall die neue so hell, wie man es aus der Kathedrale kannte. Zum Erntedank ist sie zu klein; dann feiert die Gemeinde im Gastgarten des Cafés am Anger. Die Konfession brachte ein Neelviller ins Dorf, der bei einem Gottesdienst auf der Burg gewesen war.
 
 **Ylva Rousseau (41), Pfarrerin an der Kirche am Anger** — seit acht Jahren in Neelville; hält den Gottesdienst zum Erntedank im Gastgarten des Cafés, weil die Kirche zu klein ist. *(Ortsband Neelville)*
 
