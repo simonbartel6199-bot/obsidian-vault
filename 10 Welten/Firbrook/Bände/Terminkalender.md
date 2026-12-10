@@ -120,7 +120,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Samstag nach Dreikönig — Christbaumsammlung** · ganze Stadt · Jugendfeuerwehr · *formelbasiert* · an jeder Haustür
 
-**2. Samstag im Januar — Vereinsmeisterschaft im Curling** · Trainingshalle Eishockey an der Arena (ST-35) · Firbrook Curling Club · *formelbasiert* · für alle, die zuschauen *(Entwurf)*
+**2. Samstag im Januar — Vereinsmeisterschaft im Curling** · Trainingshalle Eishockey an der Arena (ST-35) · Firbrook Curling Club · *formelbasiert* · für alle, die zuschauen
 
 **2. Freitag im Januar, abends — Nachtrodeln** · Rodelweg von der Mittelstation zur Talstation (ST-46) · SC Firbrook · *formelbasiert* · für alle
 
@@ -138,7 +138,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Ein Heimspiel im Februar — Freiluftspiel der Candlewick Ospreys mit Eisbühne auf dem Rasen** · Stadion · Candlewick HC · *lose* (Spielplan der Liga) · für alle mit Karte
 
-**2. Samstag im Februar — Vereinsmeisterschaft im Skifahren** · Pisten am Hausberg (ST-46) · SC Firbrook · *formelbasiert* · für alle, die zuschauen *(Entwurf)*
+**2. Samstag im Februar — Vereinsmeisterschaft im Skifahren** · Pisten am Hausberg (ST-46) · SC Firbrook · *formelbasiert* · für alle, die zuschauen
 
 ### März
 
@@ -226,7 +226,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **2. Samstag im Juli und der Sonntag danach, ab 11 Uhr — Feuerwehrfest** · Marktplatz · Feuerwehr · *formelbasiert* · für alle
 
-**3. Samstag im Juli — Wegebautag** · Wege im Gebirge · Bergsteigerverein Firbrook · *formelbasiert* · für alle, die mithelfen *(Entwurf)*
+**3. Samstag im Juli — Wegebautag** · Wege im Gebirge · Bergsteigerverein Firbrook · *formelbasiert* · für alle, die mithelfen
 
 **Letzter Freitag im Juli bis Sonntag — Musikfestival** · Rennstrecke, Besucherplatz und Innenfeld · *(offen)* · *formelbasiert* · für alle mit Karte
 
@@ -404,7 +404,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **21. Dezember, die längste Nacht, abends — Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hinauf, der Burgherr entzündet das Feuer, dabei läuten die Glocken der Kirche** · Unterstadt, Burgweg und Burg · Stadt mit der Stiftung der Burgherren und der Kirche · *fest* · für alle
 
-**21. Dezember, die längste Nacht — Nachtwache und Ritterschlag** · Kapelle der Burg · Ritterschaft vom Burghügel · *fest* · für alle *(Entwurf)*
+**21. Dezember, die längste Nacht — Nachtwache und Ritterschlag** · Kapelle der Burg · Ritterschaft vom Burghügel · *fest* · für alle
 
 **Das Heimspiel, das dem 21. Dezember am nächsten liegt — Nordlicht-Spiel im Nordlicht-Trikot** · Rosalie-Bouchard-Arena · Firbrook HK · *lose* · für alle mit Karte
 
