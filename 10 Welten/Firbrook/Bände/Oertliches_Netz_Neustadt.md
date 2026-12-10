@@ -1,4 +1,4 @@
-# Örtliches Beziehungsnetz Neustadt *(Entwurf)*
+# Örtliches Beziehungsnetz Neustadt
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -127,7 +127,7 @@
 
 ---
 
-## 5 · Konstellationen *(Entwurf)*
+## 5 · Konstellationen
 
 ### Die Uhr am Rathaus
 

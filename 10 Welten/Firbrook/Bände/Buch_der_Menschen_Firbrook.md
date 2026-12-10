@@ -46,6 +46,8 @@ Ausgelagertes Buch zum *Stadtbuch Firbrook* und zu den Viertelbänden.
 
 Ashworth und Pelletier grüßen sich jeden Morgen über den Platz. Cartwright stellt die Uhr, deren Glocke Hagedorn zu jeder Sitzung läuten lässt. Jensen arbeitet bei Kjeldsen. Marsden wohnt über Mann. Stewart schickt Gäste, die ein Buch über das Tal suchen, zu Davies, und solche, die warten müssen, zu Mann.
 
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neustadt, Abschnitt 2.1.* *(Entwurf)*
+
 ### Untertorstraße und Salzstraße
 
 *Steinhäuser mit Closes, Bäcker, Metzger, Post und die Wirtshäuser der Säumer*
@@ -79,6 +81,8 @@ Ashworth und Pelletier grüßen sich jeden Morgen über den Platz. Cartwright st
 #### Leise Verbindungen
 
 Dixon kauft bei Hinrichs, deren Sohn das Brot in die Gassen fährt. Lister legt Pakete bei Gardner ab. Grant holt sein Fleisch vom MacPherson-Hof, Hinrichs ihr Mehl vom Munro-Hof. Bier zapft bei Doyle, die ihr Brot von Hinrichs und ihre Wurst von Grant bekommt. Falk und Gagnon arbeiten beide am Roten Turm.
+
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neustadt, Abschnitt 2.2.* *(Entwurf)*
 
 ### Diviciacosstraße und Pilgerstraße
 
@@ -117,6 +121,8 @@ Dixon kauft bei Hinrichs, deren Sohn das Brot in die Gassen fährt. Lister legt 
 #### Leise Verbindungen
 
 Winter arbeitet unter Bradshaws Praxis und bezieht ihr Steinöl bei Morrison. Sandford bekommt ihre Patienten von Bradshaw. Brandt schneidet Allard seit dreißig Jahren die Haare, Hose kürzt ihm die Hosen. Blackwood spielt in der Kathedrale, die Ashworth aufschließt. Die Morgensterns verkaufen Sterne von Sartorius neben ihrem eigenen Glas.
+
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neustadt, Abschnitt 2.3.* *(Entwurf)*
 
 ### In den Gassen
 
@@ -158,6 +164,8 @@ Winter arbeitet unter Bradshaws Praxis und bezieht ihr Steinöl bei Morrison. Sa
 
 Gottfried Faber bemalt die Kugeln seines Sohnes. Voss legt Davies die Leseliste hin. Nehr bringt MacDonald im Herbst die ersten Äpfel; abends sitzen beide bei Keane, sie mit einem Tee. Moretti bindet die Sträuße, für die Claes die Ringe macht. Morrison liefert das Steinöl an Winter. Aubert und Faber teilen sich im Advent die Schulklassen.
 
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neustadt, Abschnitt 2.4.* *(Entwurf)*
+
 ### Am Speicherufer
 
 *Speicher mit Ladeluken, Ateliers, Cafés am Wasser*
@@ -188,6 +196,8 @@ Gottfried Faber bemalt die Kugeln seines Sohnes. Voss legt Davies die Leseliste 
 
 Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griffiths aus. Bouchard trinkt jeden Morgen seinen Kaffee bei Owen und sagt ihr, wie hoch das Wasser steht; Sutcliffe fragt ihn danach. Sherwood füttert die Enten, die Owen nicht will. Buktu schreibt in Owens Café.
 
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neustadt, Abschnitt 2.5.* *(Entwurf)*
+
 ### Die Stände des Wochenmarkts
 
 **Zweimal die Woche** *(Tage offen)* auf dem Hauptplatz rund um Grahams Brunnen, morgens ab 7 Uhr, mittags vorbei. Die vier Einzelhöfe stehen jedes Mal; dazu Hofstände aus den drei Ortsgemeinden.
@@ -204,9 +214,13 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 **Misty Toe (29), Floristin auf dem Wochenmarkt** — verkauft Schnittblumen aus dem Tal und im Advent Mistelzweige, die sie selbst von den alten Obstbäumen am Kloster schneidet. Über ihrem Stand hängt ein Zweig; wer darunter stehen bleibt, kauft meistens zwei. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
 
+*Verhältnisse: Örtliches Beziehungsnetz Neustadt, Kapitel 3 und 4.* *(Entwurf)*
+
 ### Die Lichter in der Stadt
 
 **Lars Krismes (38), Lichtertechniker der Stadtwerke** — hängt jedes Jahr im November die Lichterketten in der Altstadt auf, sitzt dafür drei Wochen im Hubsteiger und legt am Samstag vor dem ersten Advent auf dem Hauptplatz den Hebel von 1900 um, der die ganze Stadt auf einmal hell macht.
+
+*Verhältnisse: Örtliches Beziehungsnetz Neustadt, Kapitel 4.* *(Entwurf)*
 
 ---
 
