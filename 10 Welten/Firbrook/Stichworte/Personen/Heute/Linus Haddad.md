@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt jedes Fahrzeug der Wehr von unten
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Kirchacker]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

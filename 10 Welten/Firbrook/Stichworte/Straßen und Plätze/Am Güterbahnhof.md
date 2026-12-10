@@ -19,7 +19,7 @@ die Straße im Bogen um das Gewerbe an der Bahn
 - Name nach: dem Güterbahnhof daneben
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Gewerbe an der Bahn (Gartenfeld)]]
+- [[Gartenfeld]]
 
 ## Fundstellen
 - [[Viertelband_Gartenfeld]]

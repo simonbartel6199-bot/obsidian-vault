@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Liest die Aufstellung mit so langen Pausen, dass die Kurve jeden Namen vor ihm ruft, und gibt nach dem Heimtor das Zeichen für die Dampflokpfeife
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Firbrook Athletic 1900]]
+- [[Kirchacker]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]

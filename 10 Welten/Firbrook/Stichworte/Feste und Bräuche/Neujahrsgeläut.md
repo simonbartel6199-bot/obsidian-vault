@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Bauwerksbuch_Kathedrale", "Buch_der_Menschen_Firbrook", "Gebaeudefuehrer"]
@@ -16,6 +15,7 @@ Heute: Trinkkuren, Bäder und Konzerte; im Kurhaus der große Saal mit rund 600 
 ## Stichworte
 - Heute: Trinkkuren, Bäder und Konzerte; im Kurhaus der große Saal mit rund 600 Plätzen in Parkett und Rang für Konzerte, Theatergastspiele und den Neujahrsempfang der Stadt; Kurdirektorin ist Mirren Hargreaves.
 - Heathcote kehrt die Kamine aller fünf Häuser und bringt zu Neujahr jedem ein Kleeblatt aus Blech.
+- Pausen: die Woche bis zum zweiten Sonntag im November und die Woche bis zum zweiten Sonntag im Februar, an dem die Ospreys beim Spiel auf dem Miner's Lake dabei sind; dazu Heiligabend bis zum zweiten Weihnachtstag, Silvester, Neujahr und der dritte Advent, der Tag der Mettenschicht.
 - Januar, Mitternacht — Neujahrsgeläut, das ganze Hauptgeläut · Kathedrale · Kathedrale · *fest* · für die ganze Stadt hörbar
 - Sonntag im Januar, 11 Uhr — Neujahrsempfang der Stadt · Kurhaus, großer Saal (ST-59) · Stadt · *formelbasiert*
 - Das Neujahrsgeläut der Kathedrale; ab Dreikönig die nächste Szene der Krippe.
@@ -23,10 +23,9 @@ Heute: Trinkkuren, Bäder und Konzerte; im Kurhaus der große Saal mit rund 600 
 - Am ersten und zweiten Feiertag sind Hochämter in den Pfarrkirchen mit ihren Chören; zu Neujahr läutet das Neujahrsgeläut der Kathedrale, ab Dreikönig zieht in der Krippe der Zug der drei Könige ein.
 - Viele Gäste bleiben bis Neujahr, und die Stadt ist voll: das Winterturnier, wenn es nicht schon vor Heiligabend war (Kap. 9), Eislaufen im Kurpark, Führungen auf der Burg, Kinderkino am Vormittag.
 - Am ersten Sonntag im Januar um 11 Uhr lädt die Stadt zum Neujahrsempfang in den großen Saal des Kurhauses, rund 600 Gäste; die Bürgermeisterin spricht, und die Ehrenamtlichen des Jahres werden geehrt.
-- Der Neujahrsempfang steht im Kulturhaushalt, die Kurkonzerte im Haushalt der Kur.
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Glenn Heathcote]] · [[Mirren Hargreaves]] · [[Hauptplatz]]
+- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Glenn Heathcote]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -39,6 +38,8 @@ Heute: Trinkkuren, Bäder und Konzerte; im Kurhaus der große Saal mit rund 600 
   - [[Gebaeudefuehrer#ST-59 · Kuranlage · A]]
 - [[Oertliches_Netz_Klosterbrunn]]
   - [[Oertliches_Netz_Klosterbrunn#Die Cottages]]
+- [[Spielplaene]]
+  - [[Spielplaene#3.1 · Rahmen]]
 - [[Terminkalender]]
   - [[Terminkalender#Januar]]
 - [[Themenband_Kirchen_und_Glaube]]

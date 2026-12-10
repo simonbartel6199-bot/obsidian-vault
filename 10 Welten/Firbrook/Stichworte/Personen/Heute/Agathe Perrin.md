@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00195
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00195"]
@@ -27,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sennerei für den Bergkäse vom Hof Ek; in ungeraden Jahren Almfest
 
 ## Verbunden mit
-- [[Neelville]] · [[Vorland]] · [[Gunnar Ek]]
+- [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

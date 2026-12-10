@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Erinnert in jeder Sitzung daran, dass die Bauern die Kirche gebaut haben und nicht die Stadt
 
 ## Verbunden mit
-- [[Kirchacker]]
+- 
 
 ## Fundstellen
 - [[Themenband_Kirchen_und_Glaube#Die Feldkirche in Kirchacker]]

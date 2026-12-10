@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00104
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00104"]
@@ -22,7 +21,7 @@ Gunnhild, die Enkelin des Ulf Breitschulter, findet ihn und nimmt ihn auf.
 - Berggasthaus (Kategorie III); hier fand Gunnhild um 960 den halb erfrorenen Fionnán
 
 ## Verbunden mit
-- [[Ulf Breitschulter]] · [[Fionnán]] · [[Pilgerhaus (Gebirge)]]
+- [[Ulf Breitschulter]] · [[Fionnán]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Der Mönch]]

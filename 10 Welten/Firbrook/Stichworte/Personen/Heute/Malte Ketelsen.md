@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hat die offensive 3-2-1-Abwehr entwickelt, das Markenzeichen der Frauen; seit drei Jahren kassieren sie die wenigsten Gegentore der Liga
 
 ## Verbunden mit
-- [[Firbrook HK]] · [[Fischerwiek]]
+- [[Firbrook HK]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kapitel 7 · Die Frauen: Trainerstab]]

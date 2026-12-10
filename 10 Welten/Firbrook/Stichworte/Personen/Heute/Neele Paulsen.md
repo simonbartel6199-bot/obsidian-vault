@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hoher Sprungwurf, noch ungestüm
 
 ## Verbunden mit
-- [[Firbrook HK]] · [[Fischerwiek]]
+- [[Firbrook HK]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kapitel 8 · Die Frauen: Kader]]

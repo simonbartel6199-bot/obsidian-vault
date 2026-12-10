@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Organisationsband_Rettungsdienst", "Organisationsband_Stadtwerke", "Themenband_Weihnachten_und_Advent"]
@@ -18,7 +17,7 @@ Beim Weihnachtsessen werden die Dienstjubiläen nach 10, 25 und 40 Jahren geehrt
 - Ihr Weihnachtsessen feiern die Stadtwerke am Freitag vor dem 2.
 
 ## Verbunden mit
-- [[Rettungsdienst der Stadt]] · [[Rettungswache (Klosterbrunn)]] · [[Stadtwerke]]
+- [[Rettungsdienst der Stadt]] · [[Rettungswache (Klosterbrunn)]]
 
 ## Fundstellen
 - [[Organisationsband_Rettungsdienst]]

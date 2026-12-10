@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spricht mit den Seiten, wenn sie glaubt, dass keiner zuhört
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Wendy Booth]] · [[Bruder Ithel]]
+- [[Klosterbrunn]] · [[Wendy Booth]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]

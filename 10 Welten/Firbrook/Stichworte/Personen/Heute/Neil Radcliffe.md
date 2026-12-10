@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bekommt die Kränze von Kira Pendleton und die Steine von Toby Haworth gezeigt, bevor sie aufgestellt werden
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Felicity Bentley]] · [[Georgina Denton]] · [[Reuben Barker]] · [[Toby Haworth]] · [[Ategnatastraße]] · [[Haworthstraße]] · [[Kira Pendleton]]
+- [[Klosterbrunn]] · [[Felicity Bentley]] · [[Georgina Denton]] · [[Reuben Barker]] · [[Toby Haworth]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

@@ -34,7 +34,7 @@ Baujahre 1914 · später Jugendstil wie die jüngeren Pavillons des Krankenhause
 - Turm: über dem First eine Turmstube aus Kalkstein von 5 × 5 m mit vier Zifferblättern aus Kupfer und Gold, darüber eine geschweifte Kupferhaube mit offener Laterne und einer Spitze mit vergoldetem Stern.
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Rettungsdienst der Stadt]] · [[Lorna Ogilvy]] · [[Mühlkanal]] · [[Ó-Ceallaigh-Straße]] · [[Weihnachtsessen auf der Rettungswache]]
+- [[Klosterbrunn]] · [[Rettungsdienst der Stadt]] · [[Lorna Ogilvy]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

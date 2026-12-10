@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Herz der Abwehr: liest Spielzüge früh, stört Anspiele an den Kreis und gewinnt die meisten Bälle im Mittelblock; redet die ganze Zeit und ordnet ruhig und unaufgeregt; vorne spielt er einfach und sicher, ohne Risiko
 
 ## Verbunden mit
-- [[Firbrook HK]] · [[Fischerwiek]]
+- [[Firbrook HK]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kader]]

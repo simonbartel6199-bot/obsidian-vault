@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Läutet mittags das Angelus, kennt jede Glocke am Ton und sitzt nach dem Aufschließen eine Viertelstunde allein im Langhaus, „damit die Kathedrale weiß, dass jemand da ist“
 
 ## Verbunden mit
-- [[Neustadt]] · [[Adelheid Pelletier]] · [[Hauptplatz]]
+- [[Neustadt]] · [[Adelheid Pelletier]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ist der Erste, der morgens aufmacht, auch sonntags, und weiß, welche Straßenbahn Verspätung hat, bevor die Anzeige es weiß
 
 ## Verbunden mit
-- [[Neustadt]] · [[Brenda Lister]] · [[Untertorstraße]] · [[Salzstraße]]
+- [[Neustadt]] · [[Brenda Lister]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]

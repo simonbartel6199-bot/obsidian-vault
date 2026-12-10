@@ -34,7 +34,7 @@ Baujahr 1868 · neugotischer Wasserturm aus Backstein mit Zinnenkranz · Neustad
 - Portal: Nach Westen ein Spitzbogenportal aus Kalkstein mit profiliertem Gewände und einem Wappen der Stadt im Bogenfeld; die zweiflügelige Tür aus Eiche mit geschmiedeten Bändern.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Stadtwerke]] · [[Archie MacGillebride]] · [[Donald MacGillebride]] · [[Euan MacNicol]] · [[Gavin MacKinlay]] · [[Glenys Paynel]] · [[Sheila Giffard]] · [[Die Fachwerkgassen (Neustadt)]] · [[Mühlkanal]]
+- [[Neustadt]] · [[Stadtwerke]] · [[Archie MacGillebride]] · [[Donald MacGillebride]] · [[Euan MacNicol]] · [[Gavin MacKinlay]] · [[Glenys Paynel]] · [[Sheila Giffard]] · [[Die Fachwerkgassen (Neustadt)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

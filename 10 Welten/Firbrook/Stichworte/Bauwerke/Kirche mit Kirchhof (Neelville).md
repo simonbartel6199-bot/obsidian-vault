@@ -29,7 +29,7 @@ Baujahre 1758–1764 · alpenländischer Barock, weiß verputzt mit Zwiebelturm 
 - Kirchhof: Mauer aus Bruchstein (1,8 m), weiß verputzt, mit Schindeldach; an der Innenseite ein überdachter Arkadengang von 2,5 m an drei Seiten mit Grabnischen; Tor mit Rundbogen und Schindeldach; Gräber mit schmiedeeisernen Grabkreuzen unter kleinen …
 
 ## Verbunden mit
-- [[Neelville]] · [[Matugenaplatz]]
+- [[Neelville]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

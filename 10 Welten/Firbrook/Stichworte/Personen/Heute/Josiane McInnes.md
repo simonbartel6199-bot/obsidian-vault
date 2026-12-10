@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Strickt in Besprechungen
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Cordula Fitzpatrick]]
+- [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Tagdienst]]

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lässt Jannis Lund an Spieltagen mitverkaufen
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Jannis Lund]]
+- [[Unterstadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Arena und Arenapark]]

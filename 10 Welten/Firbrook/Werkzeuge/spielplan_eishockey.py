@@ -31,7 +31,7 @@ def termine(y):
     pause = set(); 
     for p in (nov, feb):
         for k in range(-6, 1): pause.add(p + dt.timedelta(k))
-    sperr = {dt.date(y, 12, 24), dt.date(y, 12, 25), dt.date(y, 12, 26), advent1(y) + dt.timedelta(14)}   # Weihnachten; dritter Advent (Mettenschicht)
+    sperr = {dt.date(y, 12, 24), dt.date(y, 12, 25), dt.date(y, 12, 26), dt.date(y, 12, 31), dt.date(y + 1, 1, 1), advent1(y) + dt.timedelta(14)}   # Weihnachten, Silvester, Neujahr; dritter Advent (Mettenschicht)
     out = []; d = start; wk = 0
     while len(out) < 60:
         week = [d, d + dt.timedelta(2)]                                 # Freitag, Sonntag
@@ -55,8 +55,8 @@ def plan(y, seed, blocked, freiluft):
     from functools import lru_cache
     allowed = []
     for k, dd in enumerate(dates):
-        if dd.isoformat() in blocked: allowed.append("A")
-        elif k == fk: allowed.append("H")
+        if k == fk: allowed.append("H")                       # Freiluftspiel im Stadion, nicht in der Arena
+        elif dd.isoformat() in blocked: allowed.append("A")
         else: allowed.append("HA")
     @lru_cache(None)
     def feas(k, h, last, run):                                  # lässt sich die Folge ab k mit noch h Heimspielen vollenden?
@@ -78,7 +78,7 @@ def plan(y, seed, blocked, freiluft):
         return s
     s = seq_ok()
     hrounds = [i for i in range(60) if o_home(rounds[i])]; arounds = [i for i in range(60) if not o_home(rounds[i])]
-    rng.shuffle(hrounds); rng.shuffle(arounds)
+    hrounds.reverse(); arounds.reverse()                      # Runden in ihrer Reihenfolge lassen, damit die Gegner verteilt bleiben
     best = [hrounds.pop() if c == "H" else arounds.pop() for c in s]
     games = []
     for k, i in enumerate(best):

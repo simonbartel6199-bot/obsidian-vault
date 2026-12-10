@@ -32,7 +32,7 @@ Baujahre 1899, Umbau zum Heizkraftwerk 1968 · Kraftwerk um 1900 in märkischer 
 - Die Fernwärme: Die Leitungen verlassen das Gelände unterirdisch.
 
 ## Verbunden mit
-- [[Tal]] · [[Stadtwerke]] · [[Euan MacNicol]] · [[Gwladys Penry]] · [[Isabeaustraße]]
+- [[Tal]] · [[Stadtwerke]] · [[Euan MacNicol]] · [[Gwladys Penry]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

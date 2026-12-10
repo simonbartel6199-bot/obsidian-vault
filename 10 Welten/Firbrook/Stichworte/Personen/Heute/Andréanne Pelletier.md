@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stadt
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Ilka Vaughan]] · [[Marga Albrecht]] · [[Marion Bonnet]] · [[Atepomarosstraße]] · [[Lea Patenaude]]
+- [[Kirchacker]] · [[Ilka Vaughan]] · [[Marga Albrecht]] · [[Marion Bonnet]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]

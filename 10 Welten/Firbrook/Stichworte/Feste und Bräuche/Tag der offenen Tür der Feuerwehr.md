@@ -1,6 +1,5 @@
 ---
 typ: fest
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Dienstgebaeudebuch_Feuerwache", "Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
@@ -22,7 +21,7 @@ Zum Tag der offenen Tür und zu Festen wird die Anreise mit der Straßenbahn emp
 - Einmal im Jahr, am Tag der offenen Tür, darf jeder auf den Uhrenturm.
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Feuerwehrfest]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Terminregister]]

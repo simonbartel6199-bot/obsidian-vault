@@ -1,6 +1,5 @@
 ---
 typ: veranstaltung
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Organisationsband_Bergbahnen", "Terminkalender", "Themenband_Nahverkehr"]
@@ -23,7 +22,7 @@ Steht bei den Revisionen im April und November jeden Tag in den Stützen und hat
 - Abends fährt die Seilbahn zur Sternfahrt hinauf.
 
 ## Verbunden mit
-- [[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]] · [[Firbrooker Verkehrsbetriebe]] · [[Yolanda Bergeron]]
+- [[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]] · [[Firbrooker Verkehrsbetriebe]]
 
 ## Fundstellen
 - [[Terminregister]]

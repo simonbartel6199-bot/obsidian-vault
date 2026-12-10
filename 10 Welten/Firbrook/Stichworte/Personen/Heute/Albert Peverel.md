@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Geht jeden Morgen einmal um den Aubry-Ring und hat versprochen, nie wieder eine Rede zu halten
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Aubry-Ring]]
+- [[Kirchacker]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]

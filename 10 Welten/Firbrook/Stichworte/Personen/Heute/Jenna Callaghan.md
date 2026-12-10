@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - macht die Eingewöhnung und hat für jedes weinende Kind ein Kuscheltier in der Schublade
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Rivka Comeau]]
+- 
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

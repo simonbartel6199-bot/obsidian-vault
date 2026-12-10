@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - liest die Haushaltsvorlagen im Rucksack auf der Hütte
 
 ## Verbunden mit
-- [[Nationalpark]] · [[Salzpass]]
+- 
 
 ## Fundstellen
 - [[Oeffentliches_Netz#2.1 · Die Akteure]]

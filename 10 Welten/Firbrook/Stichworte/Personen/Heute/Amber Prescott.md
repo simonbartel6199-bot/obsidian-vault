@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lässt Janet Townsend ihr Zimmer jedes Jahr frei halten, auch wenn andere mehr zahlen würden
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Janet Townsend]] · [[Noel Winterbottom]] · [[Roy Crabtree]] · [[Adventsball im Kurhotel]]
+- [[Klosterbrunn]] · [[Janet Townsend]] · [[Noel Winterbottom]] · [[Roy Crabtree]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kurviertel]]

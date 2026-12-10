@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat die Motorspritze von 1926 einmal ohne Erlaubnis zur Hochzeit seiner Schwester gefahren und spricht nicht gern darüber
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Marisol Ferreira-Costa]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Wache Nordwest · harter Kern]]

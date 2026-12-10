@@ -393,7 +393,7 @@
 
 - **MLH, Hauptrunde:** 60 Spieltage, jeder viermal gegen jeden, zweimal zu Hause und zweimal auswärts; Mitte September bis Mitte März; Freitag und Sonntag, in zwei von drei Wochen dazu ein Spiel am Dienstag oder Donnerstag; höchstens drei Heim- oder drei Auswärtsspiele hintereinander.
 - **Bullyzeiten:** Freitag, Dienstag und Donnerstag 19:30 Uhr; Sonntag 16:00 Uhr.
-- **Pausen:** die Woche bis zum zweiten Sonntag im November und die Woche bis zum zweiten Sonntag im Februar, an dem die Ospreys beim Spiel auf dem Miner's Lake dabei sind; dazu Heiligabend bis zum zweiten Weihnachtstag und der dritte Advent, der Tag der Mettenschicht.
+- **Pausen:** die Woche bis zum zweiten Sonntag im November und die Woche bis zum zweiten Sonntag im Februar, an dem die Ospreys beim Spiel auf dem Miner's Lake dabei sind; dazu Heiligabend bis zum zweiten Weihnachtstag, Silvester, Neujahr und der dritte Advent, der Tag der Mettenschicht.
 - **Heimspielstätte:** Rosalie-Bouchard-Arena (GF ST-35). An den Heimspieltagen der Handballerinnen, an der Ausbildungsbörse und am Wochenende des Stadtturniers spielen die Ospreys nicht in der Arena.
 - **Freiluftspiel:** ein Heimspiel im Februar im Firwaterstadion auf der Eisbühne über dem Rasen, in der Woche, in der Athletic auswärts spielt.
 - **Advent:** alle Spiele vom ersten Advent bis Heiligabend im Advent-Trikot; beim ersten Heimspiel nach dem dritten Advent schweigt die Westkurve in der ersten Minute für die Toten der Mettenschicht.
@@ -405,74 +405,74 @@
 
 | Sp. | Tag | Datum | Bully | | Gegner | Ort | Besonderes |
 |---|---|---|---|---|---|---|---|
-| 1 | Fr | 18.09.2026 | 19:30 | H | Kilbrannan Stags | Arena |  |
-| 2 | So | 20.09.2026 | 16:00 | H | Fort Bellamy Voyageurs | Arena | gegen den Rivalen |
-| 3 | Fr | 25.09.2026 | 19:30 | H | HC Val d'Orsenne | Arena |  |
-| 4 | So | 27.09.2026 | 16:00 | A | EC Hohenstein | Hohenstein |  |
-| 5 | Do | 01.10.2026 | 19:30 | H | ERC Bergfeld | Arena |  |
-| 6 | Fr | 02.10.2026 | 19:30 | A | Corrbridge Blades | Corrbridge |  |
-| 7 | So | 04.10.2026 | 16:00 | A | Glenrowan Highlanders | Glenrowan |  |
-| 8 | Di | 06.10.2026 | 19:30 | H | Altenhafen Seewölfe | Arena |  |
-| 9 | Fr | 09.10.2026 | 19:30 | A | Skarvik Frost | Skarvik |  |
-| 10 | So | 11.10.2026 | 16:00 | A | Halbrook Hawks | Halbrook |  |
-| 11 | Fr | 16.10.2026 | 19:30 | H | Skarvik Frost | Arena |  |
-| 12 | So | 18.10.2026 | 16:00 | A | Kilbrannan Stags | Kilbrannan |  |
-| 13 | Di | 20.10.2026 | 19:30 | H | Skarvik Frost | Arena |  |
-| 14 | Fr | 23.10.2026 | 19:30 | H | Saint-Aldric Voltigeurs | Arena |  |
-| 15 | So | 25.10.2026 | 16:00 | A | ERC Bergfeld | Bergfeld |  |
-| 16 | Do | 29.10.2026 | 19:30 | A | EHC Kaltenbrunn | Kaltenbrunn |  |
-| 17 | Fr | 30.10.2026 | 19:30 | H | ERC Bergfeld | Arena |  |
-| 18 | So | 01.11.2026 | 16:00 | A | HC Val d'Orsenne | Val d'Orsenne |  |
-| 19 | Do | 12.11.2026 | 19:30 | H | Tarnmouth Tide | Arena |  |
-| 20 | Fr | 13.11.2026 | 19:30 | H | EC Hohenstein | Arena |  |
-| 21 | So | 15.11.2026 | 16:00 | A | Port Lismore Pirates | Port Lismore | Fanfreundschaft |
-| 22 | Di | 17.11.2026 | 19:30 | H | Halbrook Hawks | Arena |  |
-| 23 | Fr | 20.11.2026 | 19:30 | A | Kilbrannan Stags | Kilbrannan |  |
-| 24 | So | 22.11.2026 | 16:00 | A | ERC Bergfeld | Bergfeld |  |
-| 25 | Fr | 27.11.2026 | 19:30 | H | EC Hohenstein | Arena |  |
-| 26 | So | 29.11.2026 | 16:00 | A | Port Lismore Pirates | Port Lismore | Fanfreundschaft; Advent-Trikot |
-| 27 | Di | 01.12.2026 | 19:30 | A | Altenhafen Seewölfe | Altenhafen | Advent-Trikot |
-| 28 | Fr | 04.12.2026 | 19:30 | A | Altenhafen Seewölfe | Altenhafen | Advent-Trikot |
-| 29 | So | 06.12.2026 | 16:00 | H | Kilbrannan Stags | Arena | Advent-Trikot |
+| 1 | Fr | 18.09.2026 | 19:30 | H | Altenhafen Seewölfe | Arena |  |
+| 2 | So | 20.09.2026 | 16:00 | H | Kilbrannan Stags | Arena |  |
+| 3 | Fr | 25.09.2026 | 19:30 | H | Saint-Aldric Voltigeurs | Arena |  |
+| 4 | So | 27.09.2026 | 16:00 | A | Glenrowan Highlanders | Glenrowan |  |
+| 5 | Do | 01.10.2026 | 19:30 | H | Fort Bellamy Voyageurs | Arena | gegen den Rivalen |
+| 6 | Fr | 02.10.2026 | 19:30 | A | Altenhafen Seewölfe | Altenhafen |  |
+| 7 | So | 04.10.2026 | 16:00 | A | Kilbrannan Stags | Kilbrannan |  |
+| 8 | Di | 06.10.2026 | 19:30 | H | ERC Bergfeld | Arena |  |
+| 9 | Fr | 09.10.2026 | 19:30 | A | Saint-Aldric Voltigeurs | Saint-Aldric |  |
+| 10 | So | 11.10.2026 | 16:00 | A | Fort Bellamy Voyageurs | Fort Bellamy | gegen den Rivalen |
+| 11 | Fr | 16.10.2026 | 19:30 | H | Tarnmouth Tide | Arena |  |
+| 12 | So | 18.10.2026 | 16:00 | A | ERC Bergfeld | Bergfeld |  |
+| 13 | Di | 20.10.2026 | 19:30 | H | Halbrook Hawks | Arena |  |
+| 14 | Fr | 23.10.2026 | 19:30 | H | Port Lismore Pirates | Arena | Fanfreundschaft |
+| 15 | So | 25.10.2026 | 16:00 | A | Tarnmouth Tide | Tarnmouth |  |
+| 16 | Do | 29.10.2026 | 19:30 | A | Halbrook Hawks | Halbrook |  |
+| 17 | Fr | 30.10.2026 | 19:30 | H | Corrbridge Blades | Arena |  |
+| 18 | So | 01.11.2026 | 16:00 | A | Port Lismore Pirates | Port Lismore | Fanfreundschaft |
+| 19 | Do | 12.11.2026 | 19:30 | H | Stonehaven Kings | Arena |  |
+| 20 | Fr | 13.11.2026 | 19:30 | H | HC Val d'Orsenne | Arena |  |
+| 21 | So | 15.11.2026 | 16:00 | A | Corrbridge Blades | Corrbridge |  |
+| 22 | Di | 17.11.2026 | 19:30 | H | EHC Kaltenbrunn | Arena |  |
+| 23 | Fr | 20.11.2026 | 19:30 | A | Stonehaven Kings | Stonehaven |  |
+| 24 | So | 22.11.2026 | 16:00 | A | HC Val d'Orsenne | Val d'Orsenne |  |
+| 25 | Fr | 27.11.2026 | 19:30 | H | Skarvik Frost | Arena |  |
+| 26 | So | 29.11.2026 | 16:00 | A | EHC Kaltenbrunn | Kaltenbrunn | Advent-Trikot |
+| 27 | Di | 01.12.2026 | 19:30 | A | Skarvik Frost | Skarvik | Advent-Trikot |
+| 28 | Fr | 04.12.2026 | 19:30 | A | EC Hohenstein | Hohenstein | Advent-Trikot |
+| 29 | So | 06.12.2026 | 16:00 | H | EC Hohenstein | Arena | Advent-Trikot |
 | 30 | Do | 10.12.2026 | 19:30 | H | Glenrowan Highlanders | Arena | Advent-Trikot |
-| 31 | Fr | 11.12.2026 | 19:30 | A | Fort Bellamy Voyageurs | Fort Bellamy | gegen den Rivalen; Advent-Trikot |
-| 32 | Fr | 18.12.2026 | 19:30 | H | Halbrook Hawks | Arena | Advent-Trikot; Stille in der ersten Minute für die Toten der Mettenschicht |
-| 33 | So | 20.12.2026 | 16:00 | A | Skarvik Frost | Skarvik | Advent-Trikot |
-| 34 | So | 27.12.2026 | 16:00 | A | EC Hohenstein | Hohenstein |  |
-| 35 | Di | 29.12.2026 | 19:30 | H | Tarnmouth Tide | Arena |  |
-| 36 | Fr | 01.01.2027 | 19:30 | A | Halbrook Hawks | Halbrook |  |
-| 37 | So | 03.01.2027 | 16:00 | A | EHC Kaltenbrunn | Kaltenbrunn |  |
-| 38 | Fr | 08.01.2027 | 19:30 | H | Stonehaven Kings | Arena |  |
-| 39 | So | 10.01.2027 | 16:00 | A | Fort Bellamy Voyageurs | Fort Bellamy | gegen den Rivalen |
-| 40 | Di | 12.01.2027 | 19:30 | H | Corrbridge Blades | Arena |  |
-| 41 | Fr | 15.01.2027 | 19:30 | H | Fort Bellamy Voyageurs | Arena | gegen den Rivalen |
-| 42 | So | 17.01.2027 | 16:00 | A | Saint-Aldric Voltigeurs | Saint-Aldric |  |
-| 43 | Do | 21.01.2027 | 19:30 | A | Corrbridge Blades | Corrbridge |  |
-| 44 | Fr | 22.01.2027 | 19:30 | A | Stonehaven Kings | Stonehaven |  |
-| 45 | So | 24.01.2027 | 16:00 | H | EHC Kaltenbrunn | Arena |  |
-| 46 | Fr | 29.01.2027 | 19:30 | A | HC Val d'Orsenne | Val d'Orsenne |  |
-| 47 | So | 31.01.2027 | 16:00 | H | EHC Kaltenbrunn | Arena |  |
-| 48 | Do | 04.02.2027 | 19:30 | A | Glenrowan Highlanders | Glenrowan |  |
-| 49 | Fr | 05.02.2027 | 19:30 | A | Saint-Aldric Voltigeurs | Saint-Aldric |  |
-| 50 | So | 07.02.2027 | 16:00 | H | Port Lismore Pirates | Arena | Fanfreundschaft |
-| 51 | Fr | 19.02.2027 | 19:30 | H | Port Lismore Pirates | Arena | Fanfreundschaft |
-| 52 | So | 21.02.2027 | 16:00 | A | Stonehaven Kings | Stonehaven |  |
-| 53 | Di | 23.02.2027 | 19:30 | H | Saint-Aldric Voltigeurs | Arena |  |
-| 54 | Fr | 26.02.2027 | 19:30 | H | HC Val d'Orsenne | Arena |  |
-| 55 | So | 28.02.2027 | 16:00 | H | Glenrowan Highlanders | Arena |  |
-| 56 | Do | 04.03.2027 | 19:30 | A | Tarnmouth Tide | Tarnmouth |  |
-| 57 | Fr | 05.03.2027 | 19:30 | H | Stonehaven Kings | Arena |  |
-| 58 | So | 07.03.2027 | 16:00 | A | Tarnmouth Tide | Tarnmouth |  |
-| 59 | Fr | 12.03.2027 | 19:30 | H | Corrbridge Blades | Arena |  |
-| 60 | So | 14.03.2027 | 16:00 | H | Altenhafen Seewölfe | Arena |  |
+| 31 | Fr | 11.12.2026 | 19:30 | A | Saint-Aldric Voltigeurs | Saint-Aldric | Advent-Trikot |
+| 32 | Fr | 18.12.2026 | 19:30 | H | Glenrowan Highlanders | Arena | Advent-Trikot; Stille in der ersten Minute für die Toten der Mettenschicht |
+| 33 | So | 20.12.2026 | 16:00 | A | Fort Bellamy Voyageurs | Fort Bellamy | gegen den Rivalen; Advent-Trikot |
+| 34 | So | 27.12.2026 | 16:00 | A | EHC Kaltenbrunn | Kaltenbrunn |  |
+| 35 | Di | 29.12.2026 | 19:30 | H | Saint-Aldric Voltigeurs | Arena |  |
+| 36 | So | 03.01.2027 | 16:00 | A | HC Val d'Orsenne | Val d'Orsenne |  |
+| 37 | Fr | 08.01.2027 | 19:30 | A | Corrbridge Blades | Corrbridge |  |
+| 38 | So | 10.01.2027 | 16:00 | H | Fort Bellamy Voyageurs | Arena | gegen den Rivalen |
+| 39 | Di | 12.01.2027 | 19:30 | A | Kilbrannan Stags | Kilbrannan |  |
+| 40 | Fr | 15.01.2027 | 19:30 | H | EHC Kaltenbrunn | Arena |  |
+| 41 | So | 17.01.2027 | 16:00 | H | HC Val d'Orsenne | Arena |  |
+| 42 | Do | 21.01.2027 | 19:30 | A | Tarnmouth Tide | Tarnmouth |  |
+| 43 | Fr | 22.01.2027 | 19:30 | A | ERC Bergfeld | Bergfeld |  |
+| 44 | So | 24.01.2027 | 16:00 | A | Port Lismore Pirates | Port Lismore | Fanfreundschaft |
+| 45 | Fr | 29.01.2027 | 19:30 | H | Corrbridge Blades | Arena |  |
+| 46 | So | 31.01.2027 | 16:00 | A | Stonehaven Kings | Stonehaven |  |
+| 47 | Do | 04.02.2027 | 19:30 | H | Kilbrannan Stags | Arena |  |
+| 48 | Fr | 05.02.2027 | 19:30 | A | Skarvik Frost | Skarvik |  |
+| 49 | So | 07.02.2027 | 16:00 | A | Halbrook Hawks | Halbrook |  |
+| 50 | Fr | 19.02.2027 | 19:30 | H | Tarnmouth Tide | Arena |  |
+| 51 | So | 21.02.2027 | 16:00 | H | ERC Bergfeld | Firwaterstadion | Freiluftspiel auf der Eisbühne |
+| 52 | Di | 23.02.2027 | 19:30 | H | Port Lismore Pirates | Arena | Fanfreundschaft |
+| 53 | Fr | 26.02.2027 | 19:30 | A | EC Hohenstein | Hohenstein |  |
+| 54 | So | 28.02.2027 | 16:00 | H | Stonehaven Kings | Arena |  |
+| 55 | Do | 04.03.2027 | 19:30 | H | Skarvik Frost | Arena |  |
+| 56 | Fr | 05.03.2027 | 19:30 | A | Altenhafen Seewölfe | Altenhafen |  |
+| 57 | So | 07.03.2027 | 16:00 | A | Glenrowan Highlanders | Glenrowan |  |
+| 58 | Fr | 12.03.2027 | 19:30 | H | Halbrook Hawks | Arena |  |
+| 59 | So | 14.03.2027 | 16:00 | H | EC Hohenstein | Arena |  |
+| 60 | Do | 18.03.2027 | 19:30 | H | Altenhafen Seewölfe | Arena |  |
 
 #### Playoffs der MLH
 
 | Runde | Spiele 1 bis 7 | Heimrecht |
 |---|---|---|
-| Viertelfinale | Fr 19.03., So 21.03., Di 23.03., Do 25.03., Sa 27.03., Mo 29.03., Mi 31.03.2027 | Spiele 1, 2, 5 und 7 beim Besserplatzierten |
-| Halbfinale | Sa 03.04., Mo 05.04., Mi 07.04., Fr 09.04., So 11.04., Di 13.04., Do 15.04.2027 | Spiele 1, 2, 5 und 7 beim Besserplatzierten |
-| Finale | So 18.04., Di 20.04., Do 22.04., Sa 24.04., Mo 26.04., Mi 28.04., Fr 30.04.2027 | Spiele 1, 2, 5 und 7 beim Besserplatzierten |
+| Viertelfinale | So 21.03., Di 23.03., Do 25.03., Sa 27.03., Mo 29.03., Mi 31.03., Fr 02.04.2027 | Spiele 1, 2, 5 und 7 beim Besserplatzierten |
+| Halbfinale | Mo 05.04., Mi 07.04., Fr 09.04., So 11.04., Di 13.04., Do 15.04., Sa 17.04.2027 | Spiele 1, 2, 5 und 7 beim Besserplatzierten |
+| Finale | Di 20.04., Do 22.04., Sa 24.04., Mo 26.04., Mi 28.04., Fr 30.04., So 02.05.2027 | Spiele 1, 2, 5 und 7 beim Besserplatzierten |
 
 ### 3.3 · Saison 2027/28
 
@@ -480,66 +480,66 @@
 
 | Sp. | Tag | Datum | Bully | | Gegner | Ort | Besonderes |
 |---|---|---|---|---|---|---|---|
-| 1 | Fr | 17.09.2027 | 19:30 | A | EC Hohenstein | Hohenstein |  |
-| 2 | So | 19.09.2027 | 16:00 | H | Kilbrannan Stags | Arena |  |
-| 3 | Fr | 24.09.2027 | 19:30 | H | Fort Bellamy Voyageurs | Arena | gegen den Rivalen |
-| 4 | So | 26.09.2027 | 16:00 | A | Corrbridge Blades | Corrbridge |  |
-| 5 | Do | 30.09.2027 | 19:30 | H | HC Val d'Orsenne | Arena |  |
-| 6 | Fr | 01.10.2027 | 19:30 | A | Glenrowan Highlanders | Glenrowan |  |
-| 7 | So | 03.10.2027 | 16:00 | A | Skarvik Frost | Skarvik |  |
-| 8 | Di | 05.10.2027 | 19:30 | H | ERC Bergfeld | Arena |  |
-| 9 | Fr | 08.10.2027 | 19:30 | A | Halbrook Hawks | Halbrook |  |
-| 10 | So | 10.10.2027 | 16:00 | A | Kilbrannan Stags | Kilbrannan |  |
-| 11 | Fr | 15.10.2027 | 19:30 | H | Altenhafen Seewölfe | Arena |  |
-| 12 | So | 17.10.2027 | 16:00 | A | ERC Bergfeld | Bergfeld |  |
-| 13 | Di | 19.10.2027 | 19:30 | H | Skarvik Frost | Arena |  |
-| 14 | Fr | 22.10.2027 | 19:30 | A | EHC Kaltenbrunn | Kaltenbrunn |  |
-| 15 | So | 24.10.2027 | 16:00 | A | HC Val d'Orsenne | Val d'Orsenne |  |
-| 16 | Do | 28.10.2027 | 19:30 | A | Port Lismore Pirates | Port Lismore | Fanfreundschaft |
-| 17 | Fr | 29.10.2027 | 19:30 | H | Skarvik Frost | Arena |  |
-| 18 | So | 31.10.2027 | 16:00 | A | Kilbrannan Stags | Kilbrannan |  |
-| 19 | Fr | 05.11.2027 | 19:30 | H | Saint-Aldric Voltigeurs | Arena |  |
-| 20 | So | 07.11.2027 | 16:00 | H | ERC Bergfeld | Arena |  |
-| 21 | Di | 16.11.2027 | 19:30 | A | ERC Bergfeld | Bergfeld |  |
-| 22 | Fr | 19.11.2027 | 19:30 | A | Port Lismore Pirates | Port Lismore | Fanfreundschaft |
-| 23 | So | 21.11.2027 | 16:00 | A | Altenhafen Seewölfe | Altenhafen |  |
-| 24 | Fr | 26.11.2027 | 19:30 | H | Tarnmouth Tide | Arena |  |
-| 25 | So | 28.11.2027 | 16:00 | H | EC Hohenstein | Arena | Advent-Trikot |
-| 26 | Di | 30.11.2027 | 19:30 | A | Altenhafen Seewölfe | Altenhafen | Advent-Trikot |
-| 27 | Fr | 03.12.2027 | 19:30 | A | Fort Bellamy Voyageurs | Fort Bellamy | gegen den Rivalen; Advent-Trikot |
-| 28 | So | 05.12.2027 | 16:00 | A | Skarvik Frost | Skarvik | Advent-Trikot |
-| 29 | Do | 09.12.2027 | 19:30 | H | Halbrook Hawks | Arena | Advent-Trikot |
-| 30 | Fr | 10.12.2027 | 19:30 | H | EC Hohenstein | Arena | Advent-Trikot |
-| 31 | Fr | 17.12.2027 | 19:30 | A | EC Hohenstein | Hohenstein | Advent-Trikot |
-| 32 | So | 19.12.2027 | 16:00 | H | Kilbrannan Stags | Arena | Advent-Trikot; Stille in der ersten Minute für die Toten der Mettenschicht |
-| 33 | Do | 23.12.2027 | 19:30 | A | Halbrook Hawks | Halbrook | Advent-Trikot |
-| 34 | Di | 28.12.2027 | 19:30 | A | EHC Kaltenbrunn | Kaltenbrunn |  |
-| 35 | Fr | 31.12.2027 | 19:30 | H | Glenrowan Highlanders | Arena |  |
-| 36 | So | 02.01.2028 | 16:00 | A | Fort Bellamy Voyageurs | Fort Bellamy | gegen den Rivalen |
-| 37 | Fr | 07.01.2028 | 19:30 | A | Saint-Aldric Voltigeurs | Saint-Aldric |  |
-| 38 | So | 09.01.2028 | 16:00 | H | Halbrook Hawks | Arena |  |
-| 39 | Di | 11.01.2028 | 19:30 | A | Corrbridge Blades | Corrbridge |  |
-| 40 | Fr | 14.01.2028 | 19:30 | H | Tarnmouth Tide | Arena |  |
-| 41 | So | 16.01.2028 | 16:00 | H | Stonehaven Kings | Arena |  |
-| 42 | Do | 20.01.2028 | 19:30 | A | Stonehaven Kings | Stonehaven |  |
-| 43 | Fr | 21.01.2028 | 19:30 | A | HC Val d'Orsenne | Val d'Orsenne |  |
-| 44 | So | 23.01.2028 | 16:00 | A | Glenrowan Highlanders | Glenrowan |  |
-| 45 | Fr | 28.01.2028 | 19:30 | H | Corrbridge Blades | Arena |  |
-| 46 | So | 30.01.2028 | 16:00 | H | Fort Bellamy Voyageurs | Arena | gegen den Rivalen |
-| 47 | Do | 03.02.2028 | 19:30 | H | EHC Kaltenbrunn | Arena |  |
-| 48 | Fr | 04.02.2028 | 19:30 | A | Saint-Aldric Voltigeurs | Saint-Aldric |  |
-| 49 | So | 06.02.2028 | 16:00 | H | EHC Kaltenbrunn | Arena |  |
-| 50 | Fr | 18.02.2028 | 19:30 | H | Port Lismore Pirates | Arena | Fanfreundschaft |
-| 51 | So | 20.02.2028 | 16:00 | A | Stonehaven Kings | Stonehaven |  |
-| 52 | Di | 22.02.2028 | 19:30 | H | Port Lismore Pirates | Arena | Fanfreundschaft |
-| 53 | Fr | 25.02.2028 | 19:30 | H | Saint-Aldric Voltigeurs | Arena |  |
-| 54 | So | 27.02.2028 | 16:00 | H | HC Val d'Orsenne | Arena |  |
-| 55 | Do | 02.03.2028 | 19:30 | A | Tarnmouth Tide | Tarnmouth |  |
-| 56 | Fr | 03.03.2028 | 19:30 | H | Glenrowan Highlanders | Arena |  |
-| 57 | So | 05.03.2028 | 16:00 | A | Tarnmouth Tide | Tarnmouth |  |
-| 58 | Fr | 10.03.2028 | 19:30 | H | Stonehaven Kings | Arena |  |
-| 59 | So | 12.03.2028 | 16:00 | H | Corrbridge Blades | Arena |  |
-| 60 | Do | 16.03.2028 | 19:30 | H | Altenhafen Seewölfe | Arena |  |
+| 1 | Fr | 17.09.2027 | 19:30 | A | Glenrowan Highlanders | Glenrowan |  |
+| 2 | So | 19.09.2027 | 16:00 | H | Altenhafen Seewölfe | Arena |  |
+| 3 | Fr | 24.09.2027 | 19:30 | H | Kilbrannan Stags | Arena |  |
+| 4 | So | 26.09.2027 | 16:00 | A | Altenhafen Seewölfe | Altenhafen |  |
+| 5 | Do | 30.09.2027 | 19:30 | H | Saint-Aldric Voltigeurs | Arena |  |
+| 6 | Fr | 01.10.2027 | 19:30 | A | Kilbrannan Stags | Kilbrannan |  |
+| 7 | So | 03.10.2027 | 16:00 | A | Saint-Aldric Voltigeurs | Saint-Aldric |  |
+| 8 | Di | 05.10.2027 | 19:30 | H | Fort Bellamy Voyageurs | Arena | gegen den Rivalen |
+| 9 | Fr | 08.10.2027 | 19:30 | A | Fort Bellamy Voyageurs | Fort Bellamy | gegen den Rivalen |
+| 10 | So | 10.10.2027 | 16:00 | A | ERC Bergfeld | Bergfeld |  |
+| 11 | Fr | 15.10.2027 | 19:30 | H | ERC Bergfeld | Arena |  |
+| 12 | So | 17.10.2027 | 16:00 | A | Tarnmouth Tide | Tarnmouth |  |
+| 13 | Di | 19.10.2027 | 19:30 | H | Tarnmouth Tide | Arena |  |
+| 14 | Fr | 22.10.2027 | 19:30 | A | Halbrook Hawks | Halbrook |  |
+| 15 | So | 24.10.2027 | 16:00 | A | Port Lismore Pirates | Port Lismore | Fanfreundschaft |
+| 16 | Do | 28.10.2027 | 19:30 | A | Corrbridge Blades | Corrbridge |  |
+| 17 | Fr | 29.10.2027 | 19:30 | H | Halbrook Hawks | Arena |  |
+| 18 | So | 31.10.2027 | 16:00 | A | Stonehaven Kings | Stonehaven |  |
+| 19 | Fr | 05.11.2027 | 19:30 | H | Port Lismore Pirates | Arena | Fanfreundschaft |
+| 20 | So | 07.11.2027 | 16:00 | H | Corrbridge Blades | Arena |  |
+| 21 | Di | 16.11.2027 | 19:30 | A | HC Val d'Orsenne | Val d'Orsenne |  |
+| 22 | Fr | 19.11.2027 | 19:30 | A | EHC Kaltenbrunn | Kaltenbrunn |  |
+| 23 | So | 21.11.2027 | 16:00 | A | Skarvik Frost | Skarvik |  |
+| 24 | Fr | 26.11.2027 | 19:30 | H | Stonehaven Kings | Arena |  |
+| 25 | So | 28.11.2027 | 16:00 | H | HC Val d'Orsenne | Arena | Advent-Trikot |
+| 26 | Di | 30.11.2027 | 19:30 | A | EC Hohenstein | Hohenstein | Advent-Trikot |
+| 27 | Fr | 03.12.2027 | 19:30 | A | Saint-Aldric Voltigeurs | Saint-Aldric | Advent-Trikot |
+| 28 | So | 05.12.2027 | 16:00 | A | Fort Bellamy Voyageurs | Fort Bellamy | gegen den Rivalen; Advent-Trikot |
+| 29 | Do | 09.12.2027 | 19:30 | H | EHC Kaltenbrunn | Arena | Advent-Trikot |
+| 30 | Fr | 10.12.2027 | 19:30 | H | Skarvik Frost | Arena | Advent-Trikot |
+| 31 | Fr | 17.12.2027 | 19:30 | A | EHC Kaltenbrunn | Kaltenbrunn | Advent-Trikot |
+| 32 | So | 19.12.2027 | 16:00 | H | EC Hohenstein | Arena | Advent-Trikot; Stille in der ersten Minute für die Toten der Mettenschicht |
+| 33 | Do | 23.12.2027 | 19:30 | A | HC Val d'Orsenne | Val d'Orsenne | Advent-Trikot |
+| 34 | Di | 28.12.2027 | 19:30 | A | Corrbridge Blades | Corrbridge |  |
+| 35 | So | 02.01.2028 | 16:00 | A | Kilbrannan Stags | Kilbrannan |  |
+| 36 | Fr | 07.01.2028 | 19:30 | H | Glenrowan Highlanders | Arena |  |
+| 37 | So | 09.01.2028 | 16:00 | A | Tarnmouth Tide | Tarnmouth |  |
+| 38 | Di | 11.01.2028 | 19:30 | H | Glenrowan Highlanders | Arena |  |
+| 39 | Fr | 14.01.2028 | 19:30 | A | ERC Bergfeld | Bergfeld |  |
+| 40 | So | 16.01.2028 | 16:00 | H | Saint-Aldric Voltigeurs | Arena |  |
+| 41 | Do | 20.01.2028 | 19:30 | H | Fort Bellamy Voyageurs | Arena | gegen den Rivalen |
+| 42 | Fr | 21.01.2028 | 19:30 | A | Port Lismore Pirates | Port Lismore | Fanfreundschaft |
+| 43 | So | 23.01.2028 | 16:00 | A | Stonehaven Kings | Stonehaven |  |
+| 44 | Fr | 28.01.2028 | 19:30 | A | Skarvik Frost | Skarvik |  |
+| 45 | So | 30.01.2028 | 16:00 | H | EHC Kaltenbrunn | Arena |  |
+| 46 | Do | 03.02.2028 | 19:30 | A | Halbrook Hawks | Halbrook |  |
+| 47 | Fr | 04.02.2028 | 19:30 | H | HC Val d'Orsenne | Arena |  |
+| 48 | So | 06.02.2028 | 16:00 | H | Corrbridge Blades | Arena |  |
+| 49 | Fr | 18.02.2028 | 19:30 | A | EC Hohenstein | Hohenstein |  |
+| 50 | So | 20.02.2028 | 16:00 | H | Kilbrannan Stags | Firwaterstadion | Freiluftspiel auf der Eisbühne |
+| 51 | Di | 22.02.2028 | 19:30 | H | Tarnmouth Tide | Arena |  |
+| 52 | Fr | 25.02.2028 | 19:30 | H | ERC Bergfeld | Arena |  |
+| 53 | So | 27.02.2028 | 16:00 | A | Altenhafen Seewölfe | Altenhafen |  |
+| 54 | Do | 02.03.2028 | 19:30 | H | Port Lismore Pirates | Arena | Fanfreundschaft |
+| 55 | Fr | 03.03.2028 | 19:30 | H | Stonehaven Kings | Arena |  |
+| 56 | So | 05.03.2028 | 16:00 | H | Skarvik Frost | Arena |  |
+| 57 | Fr | 10.03.2028 | 19:30 | A | Glenrowan Highlanders | Glenrowan |  |
+| 58 | So | 12.03.2028 | 16:00 | H | Halbrook Hawks | Arena |  |
+| 59 | Do | 16.03.2028 | 19:30 | H | EC Hohenstein | Arena |  |
+| 60 | Fr | 17.03.2028 | 19:30 | H | Altenhafen Seewölfe | Arena |  |
 
 #### Playoffs der MLH
 

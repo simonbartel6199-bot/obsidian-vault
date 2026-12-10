@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stadt
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Gavin Hartley]] · [[Gobannitiosstraße]] · [[Janto Girard]]
+- [[Unterstadt]] · [[Gavin Hartley]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]

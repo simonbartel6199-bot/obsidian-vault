@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01165
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01165"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Läuft im Sommer die Bergläufe und im Winter die Loipe am Ulfsring
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Ulfsring]]
+- [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Führungsgruppe]]

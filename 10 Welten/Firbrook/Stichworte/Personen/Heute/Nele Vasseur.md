@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ywen Barnes (48), Erzieherin
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Annette Coates]] · [[Bunte Reihe (Fischerwiek)]] · [[Morgane O'Connor]] · [[Ywen Barnes]] · [[Luciafest in der Fischerwiek]]
+- [[Fischerwiek]] · [[Annette Coates]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

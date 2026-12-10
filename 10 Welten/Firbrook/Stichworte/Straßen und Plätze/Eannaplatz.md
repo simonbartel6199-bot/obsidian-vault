@@ -18,7 +18,7 @@ der Platz vor der Feldkirche
 - Name nach: Eanna, dem Feldpfarrer von 1566
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Kirche mit Kirchhof (Kirchacker)]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
+- [[Kirchacker]] · [[Kirche mit Kirchhof (Kirchacker)]]
 
 ## Fundstellen
 - [[Viertelband_Ost]]

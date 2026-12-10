@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Priscilla McCulloch (60)
 
 ## Verbunden mit
-- [[Priscilla McCulloch]]
+- 
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

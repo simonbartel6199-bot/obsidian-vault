@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - alles hinauf
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Gordon Lyons]]
+- [[Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

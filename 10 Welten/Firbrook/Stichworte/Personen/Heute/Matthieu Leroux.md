@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ingenieur, Stromnetz bis ins Vorland
 
 ## Verbunden mit
-- [[Neelville]] · [[Stadtwerke]] · [[Vorland]] · [[Ben Zin]]
+- [[Neelville]] · [[Stadtwerke]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Gassen]]

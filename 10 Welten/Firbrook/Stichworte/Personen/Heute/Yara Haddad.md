@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - klein, rundes Gesicht, lange dunkle Haare; Schwester von Linus Haddad, Auszubildende Elektronikerin, will unbedingt Maschinistin werden
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Linus Haddad]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00052
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00052"]
@@ -22,7 +21,7 @@ Im Jahr 1219 gewinnt der Käse aus dem Vorland, und Commios, ein Ritter aus dem 
 - Neunzehn Menschen sterben in diesem einen Jahr, darunter Commios, der von seinem eigenen Pferd fällt, als er vor Josces Männern flieht.
 
 ## Verbunden mit
-- [[Tasgetios]] · [[Eporedorix]] · [[Vorland]]
+- [[Tasgetios]] · [[Eporedorix]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-56 · Monument der Totenmatten · A]]

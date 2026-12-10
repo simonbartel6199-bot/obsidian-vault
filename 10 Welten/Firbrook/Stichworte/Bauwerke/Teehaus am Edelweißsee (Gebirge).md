@@ -20,7 +20,7 @@ Teehaus · am Edelweißsee, ca. 1.788 m
 - Teehaus am Edelweißsee.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Teehäuser (Gebirge)]] · [[Edelweißsee]] · [[Neville Hartley]] · [[Miner's Lake]] · [[Teehaus an der Stillen Halde (Gebirge)]]
+- [[Gebirge]] · [[Teehäuser (Gebirge)]] · [[Edelweißsee]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

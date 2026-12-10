@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bringt zum Neujahr jedem Haus ein kleines Kleeblatt aus Blech
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Neujahrsgeläut]]
+- [[Klosterbrunn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]

@@ -1,7 +1,7 @@
 ---
 typ: bauwerk
 welt: "[[Firbrook]]"
-aliases: ["ST-05"]
+aliases: ["ST-05", "Pilgerstraße"]
 liegt_in: "[[Neustadt]]"
 nummer: ST-05
 stufe: E (Ensemble)
@@ -33,7 +33,7 @@ Baujahre 1490–1560 · englisches Schwarz-Weiß-Fachwerk der Tudor- und elisabe
 - Steinhäuser: Nur ganz vereinzelt, 3–4 Häuser, alle am westlichen Ende zum Hauptplatz.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Die Häuser am Hauptplatz (Neustadt)]] · [[Pilgerstraße]] · [[Hauptplatz]]
+- [[Neustadt]] · [[Die Häuser am Hauptplatz (Neustadt)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

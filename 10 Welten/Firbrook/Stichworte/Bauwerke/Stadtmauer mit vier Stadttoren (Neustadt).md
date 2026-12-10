@@ -31,7 +31,7 @@ Baujahre 1210–1260 · mittelalterliche Ringmauer mit überdachtem Wehrgang, Ka
 - Die Durchbrüche von 1866: Zwei Durchfahrten für Straße und Bahn, ca. 8 m breit, mit Rundbögen aus Werkstein, deren Schlusssteine das Stadtwappen und die Jahreszahl 1866 tragen; der Wehrgang läuft auf einer steinernen Brücke über sie hinweg.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Fürstin Elen]] · [[Gobannitios]] · [[Rhoslyn MacIain]] · [[Unterstadt]]
+- [[Neustadt]] · [[Fürstin Elen]] · [[Gobannitios]] · [[Rhoslyn MacIain]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Füttert im Winter die Tauben im Ratshof, obwohl ein Schild es verbietet, das er selbst aufgehängt hat
 
 ## Verbunden mit
-- [[Neustadt]] · [[Ralph Cartwright]] · [[Hauptplatz]]
+- [[Neustadt]] · [[Ralph Cartwright]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

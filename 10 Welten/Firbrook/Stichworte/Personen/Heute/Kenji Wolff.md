@@ -34,7 +34,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sorgt dafür, dass nach jedem Einsatz beide Fahrzeuge wieder vollgetankt und bestückt sind, und hinterlässt, was noch fehlt, auf Zetteln mit Magneten aus seiner Sammlung an der Hallentür
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt]] · [[Martin S. Horn]] · [[Ategnatastraße]]
+- [[Klosterbrunn]] · [[Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt]] · [[Martin S. Horn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

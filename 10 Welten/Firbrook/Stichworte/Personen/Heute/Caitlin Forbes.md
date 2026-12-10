@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Pflegefachfrau im Krankenhaus, kommt oft direkt aus dem Frühdienst zum Training
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]] · [[Kirchacker]]
+- [[Firbrook Athletic 1900]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Kader der Saison]]

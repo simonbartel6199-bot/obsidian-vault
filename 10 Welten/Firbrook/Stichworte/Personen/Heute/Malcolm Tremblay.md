@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - ruhig, hartnäckig, wiederholt in jeder Versammlung den Satz „Die Stimmen bleiben bei uns“
 
 ## Verbunden mit
-- [[Candlewick HC]] · [[Candlewick]]
+- [[Candlewick HC]]
 
 ## Fundstellen
 - [[Vereinsbuch_Eishockey#Kapitel 6 · Präsidium und Vorstand]]

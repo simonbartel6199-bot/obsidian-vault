@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - öffnet schon um sechs, damit die Pflegekräfte aus dem Krankenhaus zur Frühschicht können
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Maxen West]]
+- 
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

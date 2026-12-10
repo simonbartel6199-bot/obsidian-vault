@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Pistenchef
 
 ## Verbunden mit
-- [[Firbrooker Verkehrsbetriebe]] · [[Neelville]] · [[Glen Jacobs]]
+- [[Firbrooker Verkehrsbetriebe]]
 
 ## Fundstellen
 - [[Organisationsband_Bergbahnen#3 · Struktur]]

@@ -18,7 +18,7 @@ die Wohnstraße vom Kanalviertel durch das Wohngebiet zum Proinsiasplatz
 - Name nach: Winifred FitzHamon, die das Fachwerkviertel vorschrieb
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Winifred FitzHamon]] · [[Proinsiasplatz]]
+- [[Gartenfeld]] · [[Winifred FitzHamon]]
 
 ## Fundstellen
 - [[Viertelband_Gartenfeld]]

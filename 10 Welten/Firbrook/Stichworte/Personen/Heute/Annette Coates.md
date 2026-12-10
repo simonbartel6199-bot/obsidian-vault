@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Zeigt den Kindern der Kita einmal im Jahr den Webstuhl, und jedes Kind darf einen Faden einlegen
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Nele Vasseur]] · [[Bunte Reihe (Fischerwiek)]]
+- [[Fischerwiek]] · [[Nele Vasseur]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

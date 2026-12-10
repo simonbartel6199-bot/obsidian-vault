@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - kam vor sechs Jahren ins Tal; hält am Allerseelenabend die Andacht an den Pestgräbern und liest die Namen, die noch zu lesen sind. *(Buch der Menschen)*
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Alistair Cameron]] · [[Éamonn Kearney]] · [[Eannaplatz]] · [[Lichter an den Pestgräbern]]
+- [[Kirchacker]] · [[Alistair Cameron]] · [[Éamonn Kearney]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]

@@ -18,7 +18,7 @@ vom Osttor südlich an der Kathedrale vorbei an die Südostecke
 - Name nach: dem Pilgrims Pass
 
 ## Verbunden mit
-- [[Neustadt]] · [[Pilgerstraße (Neustadt)]] · [[Pilgrims Pass]]
+- [[Neustadt]] · [[Pilgerstraße (Neustadt)]]
 
 ## Fundstellen
 - [[Viertelband_Altstadt]]

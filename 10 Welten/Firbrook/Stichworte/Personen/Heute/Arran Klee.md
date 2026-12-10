@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - war selbst als Kind in der Kita, die er jetzt leitet
 
 ## Verbunden mit
-- [[Bjarnasonweg]] · [[Kirchacker]] · [[Estrella Jarvis]]
+- 
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

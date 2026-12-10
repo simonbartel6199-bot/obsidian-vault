@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Apotheke Diviciacosstraße 26
 
 ## Verbunden mit
-- [[Neustadt]] · [[Diviciacosstraße]] · [[Pilgerstraße]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]

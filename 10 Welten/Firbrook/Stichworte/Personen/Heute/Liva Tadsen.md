@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will einen Hund, und Hayley Brooks hat schon einen für sie ausgesucht
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Hayley Brooks]] · [[Petersson Findus]] · [[Jule Ehlers]]
+- [[Fischerwiek]] · [[Hayley Brooks]] · [[Petersson Findus]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Stadtrand]]

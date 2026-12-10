@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Léanne Townsend (38)
 
 ## Verbunden mit
-- [[Léanne Townsend]]
+- 
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

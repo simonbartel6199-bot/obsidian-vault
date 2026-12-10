@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Beginnt jede Morgenrunde mit „Wer hat heute die Colm?“; die Kabine fährt nur mit jemandem, der sich dafür meldet
 
 ## Verbunden mit
-- [[Firbrooker Verkehrsbetriebe]] · [[Sternfahrt der Seilbahn]]
+- [[Firbrooker Verkehrsbetriebe]]
 
 ## Fundstellen
 - [[Organisationsband_Bergbahnen#6 · Personal]]

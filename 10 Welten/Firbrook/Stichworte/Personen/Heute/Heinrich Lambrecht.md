@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - mittelgroß, rundlich, Hosenträger, weißer Schnauzer; Vorgänger von Ivy Cormier, mischt sich nicht ein und sagt das bei jeder Gelegenheit
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Ivy Cormier]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#7 · Ehrenabteilung]]

@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - dritter Torhüter, lernt bei Novák; fleißig, nervös vor großen Spielen
 
 ## Verbunden mit
-- [[Candlewick HC]] · [[Glenhaven]]
+- [[Candlewick HC]]
 
 ## Fundstellen
 - [[Vereinsbuch_Eishockey#Kapitel 8 · Kader]]

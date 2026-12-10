@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - In der Pausenhalle hängt das Netz ihres Großvaters, und zu jedem alten Foto der Fischer im Flur kennt sie die Geschichte und erzählt sie jeder neuen Klasse
 
 ## Verbunden mit
-- [[Agatha-MacCorquodale-Schulen]]
+- 
 
 ## Fundstellen
 - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]

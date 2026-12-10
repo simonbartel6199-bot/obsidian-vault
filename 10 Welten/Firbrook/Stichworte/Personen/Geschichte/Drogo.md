@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00062
 welt: "[[Firbrook]]"
 aliases: ["Drogo le Noir", "FB-P-00062"]
@@ -27,7 +26,7 @@ Der Raubritter vom Salzpass: Der Raubritter Drogo le Noir überfällt vom Schwar
 - Den Schild des Drogo sieht man in der Harnischkammer der Burg (Kapitel 3).
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Herluin]] · [[Lucterios]] · [[Bruder Baudri]] · [[Salzpass]] · [[Pilgrims Pass]]
+- [[Polizeiinspektion]] · [[Herluin]] · [[Lucterios]] · [[Bruder Baudri]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]

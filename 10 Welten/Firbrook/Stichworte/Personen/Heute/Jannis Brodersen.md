@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fährt das LF von 1984 wie ein Familienauto und kennt jede Macke im Getriebe beim Namen
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Klosterbrunn]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Wache Nordwest · harter Kern]]

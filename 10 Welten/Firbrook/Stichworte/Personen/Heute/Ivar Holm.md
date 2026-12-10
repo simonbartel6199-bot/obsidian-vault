@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fällt bei Unwettern jeden Baum am liebsten selbst und erklärt dabei, warum er umgefallen ist
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Kirchacker]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

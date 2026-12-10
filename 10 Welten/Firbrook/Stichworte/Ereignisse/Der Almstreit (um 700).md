@@ -22,7 +22,7 @@ Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirte
 - Dann teilt er die Almen mit Grenzsteinen, die Vorländer und Kesselleute gemeinsam setzen.
 
 ## Verbunden mit
-- Epoche: [[Brüder, Blüte und die dunklen Jahre (Epoche)]] · [[Vorland]]
+- Epoche: [[Brüder, Blüte und die dunklen Jahre (Epoche)]]
 - Personen: [[Fürst Moritasgos]] · [[Senovira]]
 
 ## Fundstellen

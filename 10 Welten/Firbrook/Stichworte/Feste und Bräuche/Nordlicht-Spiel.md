@@ -1,6 +1,5 @@
 ---
 typ: vereinsbrauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Spielplaene", "Terminkalender", "Themenband_Vereine_und_Sport"]
@@ -21,7 +20,7 @@ Nordlicht-Spiele der Frauen: das erste Heimspiel der Saison, das Heimspiel im No
 - Dezember, der längsten Nacht des Jahres (Terminregister); darüber hinaus als drittes Heimtrikot beim ersten Heimspiel der Saison, beim Heimspiel im Nordduell gegen IK Skarvik und beim letzten Heimspiel der Saison mit der Verabschiedung der Spielerinnen und Spieler, die den Verein verlassen; damit vier Nordlicht-Spiele je Saison.
 
 ## Verbunden mit
-- [[Firbrook HK]] · [[Arena (Unterstadt)]] · [[IK Skarvik]] · [[Lucia-Spiel]]
+- [[Firbrook HK]] · [[Arena (Unterstadt)]]
 
 ## Fundstellen
 - [[Terminregister]]

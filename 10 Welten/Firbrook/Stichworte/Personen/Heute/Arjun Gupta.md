@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Apotheke am Dónalsplatz, Dónalsplatz 4
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Unterstadt]] · [[Aubry-Ring]] · [[Dónalsplatz]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]

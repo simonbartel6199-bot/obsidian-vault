@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00506
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00506"]
@@ -27,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Erkennt jeden Schlauch an der Nummer und weiß, wer ihn zuletzt falsch aufgerollt hat
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Lichter an den Pestgräbern]]
+- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

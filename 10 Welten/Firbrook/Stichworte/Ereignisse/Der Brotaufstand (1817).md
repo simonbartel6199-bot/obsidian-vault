@@ -22,7 +22,7 @@ Der Brotaufstand: Ein Kornhändler hält Getreide zurück und treibt den Preis; 
 - Bürger, Säumer und Leute aus den Dörfern schließen sich an.
 
 ## Verbunden mit
-- Epoche: [[Hunger, Aufstand und Aufbruch (Epoche)]] · [[Mühlkanal]] · [[Unterstadt]] · [[Erntewagenfest]]
+- Epoche: [[Hunger, Aufstand und Aufbruch (Epoche)]]
 - Personen: [[Baptiste Picot]] · [[Ffion MacRory]]
 
 ## Fundstellen

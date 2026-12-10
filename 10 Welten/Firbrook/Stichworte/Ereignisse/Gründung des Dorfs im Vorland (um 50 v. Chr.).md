@@ -20,7 +20,7 @@ Gründung des Dorfs im Vorland: Eine Familie, die sich dem Zoll nicht beugen wil
 - Die Quelle bleibt in Frauenhand, der Weg in Säumerhand, der Zoll in Fürstenhand, und das Vorland bleibt eigensinnig.
 
 ## Verbunden mit
-- Epoche: [[Die Quelle, der Weg und der Zoll (Epoche)]] · [[Vorland]] · [[Neelville]]
+- Epoche: [[Die Quelle, der Weg und der Zoll (Epoche)]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

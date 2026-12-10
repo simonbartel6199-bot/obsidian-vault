@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - nur von Mai bis Oktober offen; verkauft dort oben seit vierzig Sommern Schneeketten und kocht Kaffee
 
 ## Verbunden mit
-- [[Salzpass]]
+- 
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]

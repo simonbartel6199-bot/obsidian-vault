@@ -1,6 +1,5 @@
 ---
 typ: gipfel
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Binnean na Learaig"]
 liegt_in: ["[[Gebirge]]"]
@@ -20,7 +19,7 @@ Gipfel · Osten, ca. 2.793 m
 - Lage: Osten, ca. 2.793 m
 
 ## Verbunden mit
-- [[Gebirge]] · [[Lärchenalm (Gebirge)]]
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

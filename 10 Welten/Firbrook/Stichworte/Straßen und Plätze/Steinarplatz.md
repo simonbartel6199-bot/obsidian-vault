@@ -18,7 +18,7 @@ der Platz vor der alten Kirche, unter den Linden des Kirchhofs
 - Name nach: Steinar, dem Fischer, der um 1170 die Kirche baute
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Kirche (Fischerwiek)]] · [[Luciafest in der Fischerwiek]]
+- [[Fischerwiek]] · [[Kirche (Fischerwiek)]]
 
 ## Fundstellen
 - [[Viertelband_West]]

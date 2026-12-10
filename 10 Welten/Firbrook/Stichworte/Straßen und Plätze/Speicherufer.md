@@ -17,7 +17,7 @@ tags: [firbrook, stichwort, straße, entwurf]
 - Beschreibung: 6 m, rund 1,1 km am Mühlkanal innerhalb der Mauer, nach dem Speicher am Kanal, den die Bürger im Brotaufstand von 1817 stürmten, und dem Speicherbrand von 1862.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Mühlkanal]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Viertelband_Altstadt]]

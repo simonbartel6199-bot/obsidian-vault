@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Tischlerin; spielte noch mit Mhairi McKinnon zusammen
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]] · [[Mhairi McKinnon]]
+- [[Firbrook Athletic 1900]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Kader der Saison]]

@@ -26,7 +26,7 @@ Hier ist die Stadt am dichtesten, am ältesten und am vollsten.
 - Gliederung: der Hauptplatz im Norden, vier Hauptstraßen von den Toren zum Platz, dazwischen das Netz der Gassen mit 14 kleinen Plätzen, am Mühlkanal das Speicherufer
 
 ## Verbunden mit
-- angrenzend: [[Gartenfeld]] · [[Fischerwiek]] · [[Klosterbrunn]] · [[Unterstadt]] · [[Kirchacker]] · [[Mühlkanal]] · [[Nikolausruf]] · [[Grundsteintag der Kathedrale]] · [[Elain Morris]] · [[Morag Gallagher]] · [[Tiziana Colin]]
+- angrenzend: [[Gartenfeld]] · [[Fischerwiek]] · [[Klosterbrunn]] · [[Unterstadt]] · [[Kirchacker]]
 - Straßen und Plätze: [[Diviciacosstraße]] · [[Hauptplatz]] · [[Iantumaragasse]] · [[Isobelgasse]] · [[Litumaraplatz]] · [[Pilgerstraße]] · [[Rhiannonplatz]] · [[Salzstraße]] · [[Speicherufer]] · [[Untertorstraße]] · [[Zunftgasse]] · [[Ölsiedergasse]]
 - Organisationen: [[Stadtverwaltung Firbrook]]
 - Bauwerke: [[Bibliothek (Neustadt)]] · [[Bürgerbüro (Neustadt)]] · [[Die Fachwerkgassen (Neustadt)]] · [[Die Häuser am Hauptplatz (Neustadt)]] · [[Die Häuser am Wasser (Neustadt)]] · [[Diviciacosstraße (Neustadt)]] · [[Kanalbrücken der Hauptstraßen (Neustadt)]] · [[Kathedrale St. Nikolaus (Neustadt)]] · [[Musikschule (Neustadt)]] · [[Pilgerstraße (Neustadt)]] · [[Post (Neustadt)]] · [[Rathaus (Neustadt)]] · [[Roter Turm (Neustadt)]] · [[Salz- und Untertorstraße (Neustadt)]] · [[Sparkasse (Neustadt)]] · [[Spital der Nuala (Neustadt)]] · [[Stadtmauer mit vier Stadttoren (Neustadt)]] · [[Stege über den Mühlkanal (Neustadt)]] · [[Tourist-Information (Neustadt)]] · [[Untertor (Neustadt)]] · [[Volkshochschule (Neustadt)]] · [[Wasserturm (Neustadt)]]

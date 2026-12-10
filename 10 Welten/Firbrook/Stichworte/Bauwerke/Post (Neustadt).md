@@ -32,7 +32,7 @@ Baujahre um 1640 · schottische Altstadt-Bauweise mit Ecktürmchen und Staffelgi
 - Hof und Rückseite: Durch das Rundbogentor erreicht man den Hof mit Kopfsteinpflaster.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Kanalbrücken der Hauptstraßen (Neustadt)]] · [[Salz- und Untertorstraße (Neustadt)]] · [[Salzstraße]] · [[Hauptplatz]] · [[Mühlkanal]] · [[Pilgrims Pass]]
+- [[Neustadt]] · [[Kanalbrücken der Hauptstraßen (Neustadt)]] · [[Salz- und Untertorstraße (Neustadt)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

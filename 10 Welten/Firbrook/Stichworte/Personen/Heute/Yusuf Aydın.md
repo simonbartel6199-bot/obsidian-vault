@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fotografiert jedes Fahrzeug der Wehr und hat einen Kalender daraus gemacht
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Svea Johansson-Berg]]
+- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

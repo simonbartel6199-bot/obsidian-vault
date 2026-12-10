@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Unfälle und Eingeschlossene im Stollen
 
 ## Verbunden mit
-- [[Candlewick]] · [[Archie Galbraith]] · [[Ruth MacEachern]] · [[Fenwick Square]]
+- [[Candlewick]] · [[Archie Galbraith]] · [[Ruth MacEachern]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Bergwerk]]
