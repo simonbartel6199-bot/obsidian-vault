@@ -266,7 +266,9 @@ Die Menschen von Candlewick stehen im **Buch der Menschen der Dörfer**, Abschni
 | Hang | Ffion Jenkins (25), Studentin |
 | Hang | Lachlan Weir (17), Schüler am MacCorquodale-Gymnasium |
 | Hang | Fia Rees (12), Schülerin |
+| Main Street | Morcant Griffin (54), Karosseriebauermeister, Teamchef von Firglen Racing *(Entwurf)* |
 | Hang | Émile Bergeron (25), Pflegefachmann beim Pflegedienst Arsenault |
+| Hang | Cariad Leone (36), Physiotherapeutin in der Kuranlage, Fahrerin der Tourenwagen *(Entwurf)* |
 | Bergwerk | Ruth MacEachern (68), Vorsitzende des Grubenvereins |
 | Bergwerk | Archie Galbraith (82), Helfer von damals |
 | Bergwerk | Ewan Kincaid (27), Bergwerksführer |

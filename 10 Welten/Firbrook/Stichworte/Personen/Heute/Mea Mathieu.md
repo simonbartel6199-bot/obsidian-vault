@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 17 Jahre · Schülerin am MacCorquodale-Gymnasium · Hintergassen · Fahrer · Fahrerin, Startnummer 7 · Glenhaven, Agatha-MacCorquodale-Schulen
 
 ## Stichworte
-- fährt die Formelserie des Automobilclubs Salzpass und spielt Cello in der Musikschule (Vereinsbuch Motorsport). *(Entwurf)*
+- fährt die Formelserie des Automobilclubs Salzpass und spielt Cello in der Musikschule (Vereinsbuch Motorsport)
 - Schülerin am MacCorquodale-Gymnasium, aus der Kartjugend des Clubs; spielt Cello in der Musikschule und sagt, die Bremspunkte am Ring höre sie wie Takte
 - Will im selben Sommer Abitur und Titel
 

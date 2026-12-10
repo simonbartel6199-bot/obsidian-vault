@@ -276,8 +276,8 @@ Die Menschen von Glenhaven stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Hintergassen | Niamh Snook (24), Pflegerin im Krankenhaus |
 | Hintergassen | Trevor Noseworthy (63), Straßenbahnfahrer im Ruhestand |
 | Hintergassen | Keren Gauvin (42), Vermessungstechnikerin, Vorsitzende der SG Glenhaven-Candlewick |
-| Blandovikastraße | Maite Guyot (42), Kfz-Meisterin, Teamchefin im Automobilclub Salzpass *(Entwurf)* |
-| Hintergassen | Mea Mathieu (17), Schülerin am MacCorquodale-Gymnasium, Fahrerin der Formelserie *(Entwurf)* |
+| Blandovikastraße | Maite Guyot (42), Kfz-Meisterin, Teamchefin im Automobilclub Salzpass |
+| Hintergassen | Mea Mathieu (17), Schülerin am MacCorquodale-Gymnasium, Fahrerin der Formelserie |
 | Hintergassen | Xenia Stavrou (48), Wirtin der Taverne Stavrou im Vereinsheim |
 | Hintergassen | Lorna Tizzard (61), Quilterin |
 | Hintergassen | Brett Rowe (43), Elektriker bei den Stadtwerken |

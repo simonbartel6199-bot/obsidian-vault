@@ -183,7 +183,7 @@
   "name": "Maite Guyot",
   "alter": 42,
   "rolle": "Kfz-Meisterin, Teamchefin des Nachwuchsteams im Automobilclub Salzpass",
-  "text": "hat eine eigene Werkstatt im Dorf und leitet ehrenamtlich die Kartjugend des Clubs; ist selbst nie Rennen gefahren, weil das Geld fehlte (Vereinsbuch Motorsport). *(Entwurf)*",
+  "text": "hat eine eigene Werkstatt im Dorf und leitet ehrenamtlich die Kartjugend des Clubs; ist selbst nie Rennen gefahren, weil das Geld fehlte (Vereinsbuch Motorsport).",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Leise Verbindungen",
   "kopf": [
@@ -381,7 +381,7 @@
   "name": "Mea Mathieu",
   "alter": 17,
   "rolle": "Schülerin am MacCorquodale-Gymnasium",
-  "text": "fährt die Formelserie des Automobilclubs Salzpass und spielt Cello in der Musikschule (Vereinsbuch Motorsport). *(Entwurf)*",
+  "text": "fährt die Formelserie des Automobilclubs Salzpass und spielt Cello in der Musikschule (Vereinsbuch Motorsport).",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Leise Verbindungen",
   "kopf": [
@@ -954,7 +954,7 @@
   "name": "Jaro Proulx",
   "alter": 16,
   "rolle": "Auszubildender zum Land- und Baumaschinenmechatroniker",
-  "text": "fährt die Formelserie des Automobilclubs Salzpass und schraubt am eigenen Wagen mit (Vereinsbuch Motorsport). *(Entwurf)*",
+  "text": "fährt die Formelserie des Automobilclubs Salzpass und schraubt am eigenen Wagen mit (Vereinsbuch Motorsport).",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Leise Verbindungen",
   "kopf": [
@@ -1372,6 +1372,22 @@
   "art": "prosa"
  },
  {
+  "name": "Morcant Griffin",
+  "alter": 54,
+  "rolle": "Karosseriebauermeister, Teamchef von Firglen Racing",
+  "text": "hat eine eigene Werkstatt im Dorf und fuhr bis 2009 selbst Tourenwagen im Automobilclub Salzpass (Vereinsbuch Motorsport). *(Entwurf)*",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Leise Verbindungen",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Candlewick",
+   "Main Street",
+   "Leise Verbindungen"
+  ],
+  "zeile": 285,
+  "art": "prosa"
+ },
+ {
   "name": "Rainer Zufall",
   "alter": 55,
   "rolle": "Ranger im Nationalpark",
@@ -1383,7 +1399,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 289,
+  "zeile": 292,
   "art": "prosa"
  },
  {
@@ -1398,7 +1414,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 291,
+  "zeile": 294,
   "art": "prosa"
  },
  {
@@ -1413,7 +1429,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 293,
+  "zeile": 296,
   "art": "prosa"
  },
  {
@@ -1428,7 +1444,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 295,
+  "zeile": 298,
   "art": "prosa"
  },
  {
@@ -1443,7 +1459,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 297,
+  "zeile": 300,
   "art": "prosa"
  },
  {
@@ -1458,7 +1474,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 299,
+  "zeile": 302,
   "art": "prosa"
  },
  {
@@ -1473,7 +1489,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 301,
+  "zeile": 304,
   "art": "prosa"
  },
  {
@@ -1488,7 +1504,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 303,
+  "zeile": 306,
   "art": "prosa"
  },
  {
@@ -1503,7 +1519,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 305,
+  "zeile": 308,
   "art": "prosa"
  },
  {
@@ -1518,7 +1534,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 307,
+  "zeile": 310,
   "art": "prosa"
  },
  {
@@ -1533,7 +1549,23 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 309,
+  "zeile": 312,
+  "art": "prosa"
+ },
+ {
+  "name": "Cariad Leone",
+  "alter": 36,
+  "rolle": "Physiotherapeutin in der Kuranlage",
+  "text": "fährt seit zwölf Jahren Tourenwagen für Firglen Racing und behandelt nach dem Rennen die Nacken der halben Boxengasse (Vereinsbuch Motorsport). *(Entwurf)*",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Leise Verbindungen",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Candlewick",
+   "Hang",
+   "Leise Verbindungen"
+  ],
+  "zeile": 320,
   "art": "prosa"
  },
  {
@@ -1548,7 +1580,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 321,
+  "zeile": 327,
   "art": "prosa"
  },
  {
@@ -1563,7 +1595,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 323,
+  "zeile": 329,
   "art": "prosa"
  },
  {
@@ -1578,7 +1610,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 325,
+  "zeile": 331,
   "art": "prosa"
  },
  {
@@ -8316,7 +8348,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Norden-Verein Wiek"
   ],
-  "zeile": 224,
+  "zeile": 225,
   "art": "zelle"
  },
  {
@@ -8331,7 +8363,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Gälische Gesellschaft Firbrook"
   ],
-  "zeile": 238,
+  "zeile": 239,
   "art": "zelle"
  },
  {
@@ -8347,7 +8379,7 @@
    "Gälische Gesellschaft Firbrook",
    "Firbrook Pipe Band"
   ],
-  "zeile": 251,
+  "zeile": 252,
   "art": "zelle"
  },
  {
@@ -8362,7 +8394,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Ritterschaft vom Burghügel"
   ],
-  "zeile": 266,
+  "zeile": 267,
   "art": "zelle"
  },
  {
@@ -8377,7 +8409,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Laienbühne Firbrook"
   ],
-  "zeile": 288,
+  "zeile": 289,
   "art": "zelle"
  },
  {
@@ -8392,7 +8424,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Turmverein"
   ],
-  "zeile": 302,
+  "zeile": 303,
   "art": "zelle"
  },
  {
@@ -8407,7 +8439,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Grubenverein Candlewick"
   ],
-  "zeile": 316,
+  "zeile": 317,
   "art": "zelle"
  },
  {
@@ -8422,7 +8454,7 @@
    "Kapitel 3 · Kultur und Brauchtum",
    "Eisenbahnfreunde Firbrook"
   ],
-  "zeile": 330,
+  "zeile": 331,
   "art": "zelle"
  },
  {
@@ -8437,7 +8469,7 @@
    "Kapitel 4 · Natur und Land",
    "Kleingartenverein Firbrook"
   ],
-  "zeile": 346,
+  "zeile": 347,
   "art": "zelle"
  },
  {
@@ -8452,7 +8484,7 @@
    "Kapitel 4 · Natur und Land",
    "Angelverein Firwater"
   ],
-  "zeile": 360,
+  "zeile": 361,
   "art": "zelle"
  },
  {
@@ -8467,7 +8499,7 @@
    "Kapitel 4 · Natur und Land",
    "Imkerverein Firbrook und Tal"
   ],
-  "zeile": 374,
+  "zeile": 375,
   "art": "zelle"
  },
  {
@@ -8482,7 +8514,7 @@
    "Kapitel 4 · Natur und Land",
    "Käsergilde vom Tal"
   ],
-  "zeile": 388,
+  "zeile": 389,
   "art": "zelle"
  },
  {
@@ -8497,7 +8529,7 @@
    "Kapitel 4 · Natur und Land",
    "Landfrauen Firbrook und Tal"
   ],
-  "zeile": 406,
+  "zeile": 407,
   "art": "zelle"
  },
  {
@@ -8512,7 +8544,7 @@
    "Kapitel 5 · Jugend",
    "Pfadfinderstamm Firbrook"
   ],
-  "zeile": 422,
+  "zeile": 423,
   "art": "zelle"
  },
  {
@@ -8527,7 +8559,7 @@
    "Kapitel 6 · Chöre und Musik",
    "Blaskapelle Neelville"
   ],
-  "zeile": 438,
+  "zeile": 439,
   "art": "zelle"
  },
  {
@@ -8542,7 +8574,7 @@
    "Kapitel 6 · Chöre und Musik",
    "Blaskapelle Neelville"
   ],
-  "zeile": 439,
+  "zeile": 440,
   "art": "zelle"
  },
  {
@@ -8557,7 +8589,7 @@
    "Kapitel 6 · Chöre und Musik",
    "Kirchenchor St. Dónal der Unterstadt"
   ],
-  "zeile": 453,
+  "zeile": 454,
   "art": "zelle"
  },
  {
@@ -8572,7 +8604,7 @@
    "Kapitel 6 · Chöre und Musik",
    "Kirchenchor St. Dónal der Unterstadt"
   ],
-  "zeile": 454,
+  "zeile": 455,
   "art": "zelle"
  },
  {
@@ -8587,7 +8619,7 @@
    "Kapitel 6 · Chöre und Musik",
    "Kirchenchor Neelville"
   ],
-  "zeile": 468,
+  "zeile": 469,
   "art": "zelle"
  },
  {
@@ -8602,7 +8634,7 @@
    "Kapitel 6 · Chöre und Musik",
    "Kirchenchor Neelville"
   ],
-  "zeile": 469,
+  "zeile": 470,
   "art": "zelle"
  },
  {
@@ -8617,7 +8649,7 @@
    "Kapitel 7 · Gruppen und Runden",
    "Stammtisch der Fischerfamilien"
   ],
-  "zeile": 485,
+  "zeile": 486,
   "art": "zelle"
  },
  {
@@ -8632,7 +8664,7 @@
    "Kapitel 7 · Gruppen und Runden",
    "Stammtisch der Ehemaligen"
   ],
-  "zeile": 498,
+  "zeile": 499,
   "art": "zelle"
  },
  {
@@ -8647,7 +8679,7 @@
    "Kapitel 7 · Gruppen und Runden",
    "Stammtisch der Feuerwehrleute"
   ],
-  "zeile": 511,
+  "zeile": 512,
   "art": "zelle"
  },
  {
@@ -15668,6 +15700,20 @@
   "art": "zelle"
  },
  {
+  "name": "Morcant Griffin",
+  "alter": 54,
+  "rolle": "Main Street",
+  "text": "",
+  "band": "Ortsband_Candlewick",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Candlewick",
+   "7 · Menschen"
+  ],
+  "zeile": 269,
+  "art": "zelle"
+ },
+ {
   "name": "Émile Bergeron",
   "alter": 25,
   "rolle": "Hang",
@@ -15678,7 +15724,21 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 269,
+  "zeile": 270,
+  "art": "zelle"
+ },
+ {
+  "name": "Cariad Leone",
+  "alter": 36,
+  "rolle": "Hang",
+  "text": "",
+  "band": "Ortsband_Candlewick",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Candlewick",
+   "7 · Menschen"
+  ],
+  "zeile": 271,
   "art": "zelle"
  },
  {
@@ -15692,7 +15752,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 270,
+  "zeile": 272,
   "art": "zelle"
  },
  {
@@ -15706,7 +15766,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 271,
+  "zeile": 273,
   "art": "zelle"
  },
  {
@@ -15720,7 +15780,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 272,
+  "zeile": 274,
   "art": "zelle"
  },
  {
@@ -17297,7 +17357,7 @@
   "name": "Simon Bartel",
   "alter": 27,
   "rolle": "Gruppenführer; Brandmeister, Truppführer, Maschinist, Vorbeugender Brandschutz.",
-  "text": "Aussehen, Beruf, Wohnort, seit wann dabei, Stufe, Helm und Eigenheit *(offen)*.",
+  "text": "Aussehen, Beruf, Wohnort, seit wann dabei, Stufe, Helm und Eigenheit *(offen)*. Fährt Tourenwagen für Firglen Racing im Automobilclub Salzpass (Vereinsbuch Motorsport). *(Entwurf)*",
   "band": "Personenband_Feuerwehr",
   "abschnitt": "Gruppenführerinnen und Gruppenführer",
   "kopf": [
@@ -27245,10 +27305,10 @@
   "rolle": "Präsidentin",
   "text": "",
   "band": "Vereinsbuch_Motorsport",
-  "abschnitt": "Kapitel 1 · Steckbrief *(Entwurf)*",
+  "abschnitt": "Kapitel 1 · Steckbrief",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 1 · Steckbrief *(Entwurf)*"
+   "Kapitel 1 · Steckbrief"
   ],
   "zeile": 27,
   "art": "zelle"
@@ -27259,10 +27319,10 @@
   "rolle": "Rennleiter",
   "text": "",
   "band": "Vereinsbuch_Motorsport",
-  "abschnitt": "Kapitel 1 · Steckbrief *(Entwurf)*",
+  "abschnitt": "Kapitel 1 · Steckbrief",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 1 · Steckbrief *(Entwurf)*"
+   "Kapitel 1 · Steckbrief"
   ],
   "zeile": 28,
   "art": "zelle"
@@ -27276,7 +27336,7 @@
   "abschnitt": "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "Kapitel 2 · Formelserie",
    "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven"
   ],
   "zeile": 50,
@@ -27291,7 +27351,7 @@
   "abschnitt": "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "Kapitel 2 · Formelserie",
    "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven"
   ],
   "zeile": 51,
@@ -27306,7 +27366,7 @@
   "abschnitt": "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "Kapitel 2 · Formelserie",
    "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven"
   ],
   "zeile": 51,
@@ -27321,7 +27381,7 @@
   "abschnitt": "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "Kapitel 2 · Formelserie",
    "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven"
   ],
   "zeile": 53,
@@ -27336,7 +27396,7 @@
   "abschnitt": "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "Kapitel 2 · Formelserie",
    "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven"
   ],
   "zeile": 55,
@@ -27351,7 +27411,7 @@
   "abschnitt": "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "Kapitel 2 · Formelserie",
    "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven"
   ],
   "zeile": 57,
@@ -27366,7 +27426,7 @@
   "abschnitt": "2.3 · Takahashi Motorsport, Halbrook",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "Kapitel 2 · Formelserie",
    "2.3 · Takahashi Motorsport, Halbrook"
   ],
   "zeile": 66,
@@ -27381,7 +27441,7 @@
   "abschnitt": "2.3 · Takahashi Motorsport, Halbrook",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "Kapitel 2 · Formelserie",
    "2.3 · Takahashi Motorsport, Halbrook"
   ],
   "zeile": 67,
@@ -27396,7 +27456,7 @@
   "abschnitt": "2.3 · Takahashi Motorsport, Halbrook",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "Kapitel 2 · Formelserie",
    "2.3 · Takahashi Motorsport, Halbrook"
   ],
   "zeile": 67,
@@ -27411,7 +27471,7 @@
   "abschnitt": "2.3 · Takahashi Motorsport, Halbrook",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "Kapitel 2 · Formelserie",
    "2.3 · Takahashi Motorsport, Halbrook"
   ],
   "zeile": 69,
@@ -27426,7 +27486,7 @@
   "abschnitt": "2.3 · Takahashi Motorsport, Halbrook",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "Kapitel 2 · Formelserie",
    "2.3 · Takahashi Motorsport, Halbrook"
   ],
   "zeile": 71,
@@ -27441,7 +27501,7 @@
   "abschnitt": "2.3 · Takahashi Motorsport, Halbrook",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "Kapitel 2 · Formelserie",
    "2.3 · Takahashi Motorsport, Halbrook"
   ],
   "zeile": 73,
@@ -27456,7 +27516,7 @@
   "abschnitt": "2.4 · Écurie De Backer, Saint-Aldric",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "Kapitel 2 · Formelserie",
    "2.4 · Écurie De Backer, Saint-Aldric"
   ],
   "zeile": 82,
@@ -27471,7 +27531,7 @@
   "abschnitt": "2.4 · Écurie De Backer, Saint-Aldric",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "Kapitel 2 · Formelserie",
    "2.4 · Écurie De Backer, Saint-Aldric"
   ],
   "zeile": 83,
@@ -27486,7 +27546,7 @@
   "abschnitt": "2.4 · Écurie De Backer, Saint-Aldric",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "Kapitel 2 · Formelserie",
    "2.4 · Écurie De Backer, Saint-Aldric"
   ],
   "zeile": 83,
@@ -27501,7 +27561,7 @@
   "abschnitt": "2.4 · Écurie De Backer, Saint-Aldric",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "Kapitel 2 · Formelserie",
    "2.4 · Écurie De Backer, Saint-Aldric"
   ],
   "zeile": 85,
@@ -27516,7 +27576,7 @@
   "abschnitt": "2.4 · Écurie De Backer, Saint-Aldric",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "Kapitel 2 · Formelserie",
    "2.4 · Écurie De Backer, Saint-Aldric"
   ],
   "zeile": 87,
@@ -27531,10 +27591,280 @@
   "abschnitt": "2.4 · Écurie De Backer, Saint-Aldric",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*",
+   "Kapitel 2 · Formelserie",
    "2.4 · Écurie De Backer, Saint-Aldric"
   ],
   "zeile": 89,
+  "art": "prosa"
+ },
+ {
+  "name": "Morcant Griffin",
+  "alter": 54,
+  "rolle": "Teamchef",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "3.2 · Firglen Racing, Candlewick",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "3.2 · Firglen Racing, Candlewick"
+  ],
+  "zeile": 109,
+  "art": "zelle"
+ },
+ {
+  "name": "Simon Bartel",
+  "alter": 27,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "3.2 · Firglen Racing, Candlewick",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "3.2 · Firglen Racing, Candlewick"
+  ],
+  "zeile": 110,
+  "art": "zelle"
+ },
+ {
+  "name": "Cariad Leone",
+  "alter": 36,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "3.2 · Firglen Racing, Candlewick",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "3.2 · Firglen Racing, Candlewick"
+  ],
+  "zeile": 110,
+  "art": "zelle"
+ },
+ {
+  "name": "Morcant Griffin",
+  "alter": 54,
+  "rolle": "Teamchef",
+  "text": "Karosseriebauermeister mit eigener Werkstatt in Candlewick; fuhr bis 2009 selbst Tourenwagen im Club und gründete danach das Team mit dem Geld aus dem Verkauf seines letzten Rennwagens. Richtet jede Delle am Wagen noch in der Nacht nach dem Rennen. Will einmal mit dem Team ein Rennen der großen Serien am Ring fahren.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "3.2 · Firglen Racing, Candlewick",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "3.2 · Firglen Racing, Candlewick"
+  ],
+  "zeile": 112,
+  "art": "prosa"
+ },
+ {
+  "name": "Simon Bartel",
+  "alter": 27,
+  "rolle": "Fahrer, Startnummer 12",
+  "text": "Gruppenführer der Freiwilligen Feuerwehr der Stadt; alles Weitere zu ihm steht bei der Feuerwehr *(offen)*.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "3.2 · Firglen Racing, Candlewick",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "3.2 · Firglen Racing, Candlewick"
+  ],
+  "zeile": 114,
+  "art": "prosa"
+ },
+ {
+  "name": "Cariad Leone",
+  "alter": 36,
+  "rolle": "Fahrerin, Startnummer 11",
+  "text": "Physiotherapeutin in der Kuranlage, aus Candlewick; fährt seit zwölf Jahren im Team und behandelt nach dem Rennen die Nacken der halben Boxengasse. Hält die Startaufstellung jeder Saison in einem kleinen Heft fest. Will die Serie einmal gewinnen, bevor sie vierzig wird.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "3.2 · Firglen Racing, Candlewick",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "3.2 · Firglen Racing, Candlewick"
+  ],
+  "zeile": 116,
+  "art": "prosa"
+ },
+ {
+  "name": "Ilana Wallace",
+  "alter": 51,
+  "rolle": "Teamchefin",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "3.3 · Wallace Racing, Kilbrannan",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "3.3 · Wallace Racing, Kilbrannan"
+  ],
+  "zeile": 125,
+  "art": "zelle"
+ },
+ {
+  "name": "Phöbe Fabre",
+  "alter": 30,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "3.3 · Wallace Racing, Kilbrannan",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "3.3 · Wallace Racing, Kilbrannan"
+  ],
+  "zeile": 126,
+  "art": "zelle"
+ },
+ {
+  "name": "Keoni Denis",
+  "alter": 32,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "3.3 · Wallace Racing, Kilbrannan",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "3.3 · Wallace Racing, Kilbrannan"
+  ],
+  "zeile": 126,
+  "art": "zelle"
+ },
+ {
+  "name": "Ilana Wallace",
+  "alter": 51,
+  "rolle": "Teamchefin",
+  "text": "war Beifahrerin bei Rallyes und liest bis heute jede Strecke wie einen Aufschrieb; führt das Team mit ihrem Bruder, der die Motoren macht. Will ein drittes Auto für eine junge Fahrerin aus Kilbrannan.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "3.3 · Wallace Racing, Kilbrannan",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "3.3 · Wallace Racing, Kilbrannan"
+  ],
+  "zeile": 128,
+  "art": "prosa"
+ },
+ {
+  "name": "Phöbe Fabre",
+  "alter": 30,
+  "rolle": "Fahrerin, Startnummer 31",
+  "text": "Ingenieurin bei einem Hersteller von Bremsanlagen und beruflich mit dem Teil beschäftigt, das sie im Rennen am meisten fordert; gilt als die Späteste auf der Bremse im Feld. Will an ihren Bremsen einmal ein Langstreckenrennen fahren.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "3.3 · Wallace Racing, Kilbrannan",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "3.3 · Wallace Racing, Kilbrannan"
+  ],
+  "zeile": 130,
+  "art": "prosa"
+ },
+ {
+  "name": "Keoni Denis",
+  "alter": 32,
+  "rolle": "Fahrer, Startnummer 32",
+  "text": "Lehrer für Sport und Erdkunde; fährt mit einer Ruhe, die seine Gegner nervös macht, und singt im Auto vor dem Start. Will seinen Schülern einmal den Ring von innen zeigen.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "3.3 · Wallace Racing, Kilbrannan",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "3.3 · Wallace Racing, Kilbrannan"
+  ],
+  "zeile": 132,
+  "art": "prosa"
+ },
+ {
+  "name": "Richard François",
+  "alter": 54,
+  "rolle": "Teamchef",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "3.4 · Écurie François, Port Lismore",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "3.4 · Écurie François, Port Lismore"
+  ],
+  "zeile": 141,
+  "art": "zelle"
+ },
+ {
+  "name": "Karl Maillard",
+  "alter": 27,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "3.4 · Écurie François, Port Lismore",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "3.4 · Écurie François, Port Lismore"
+  ],
+  "zeile": 142,
+  "art": "zelle"
+ },
+ {
+  "name": "Enfys Kobayashi",
+  "alter": 25,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "3.4 · Écurie François, Port Lismore",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "3.4 · Écurie François, Port Lismore"
+  ],
+  "zeile": 142,
+  "art": "zelle"
+ },
+ {
+  "name": "Richard François",
+  "alter": 54,
+  "rolle": "Teamchef",
+  "text": "Werkstattmeister bei einer Reederei in Port Lismore; baut die Wagen im Winter in einer gemieteten Halle am Hafen. Sagt nie, was er denkt, aber man sieht es an seiner Mütze. Will, dass das Team ihn überlebt.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "3.4 · Écurie François, Port Lismore",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "3.4 · Écurie François, Port Lismore"
+  ],
+  "zeile": 144,
+  "art": "prosa"
+ },
+ {
+  "name": "Karl Maillard",
+  "alter": 27,
+  "rolle": "Fahrer, Startnummer 51",
+  "text": "Kfz-Mechatroniker in der Werkstatt seines Teamchefs; kam über das Schrauben ins Fahren und kennt jede Schraube am eigenen Wagen. Will die Meisterprüfung vor dem ersten Sieg.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "3.4 · Écurie François, Port Lismore",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "3.4 · Écurie François, Port Lismore"
+  ],
+  "zeile": 146,
+  "art": "prosa"
+ },
+ {
+  "name": "Enfys Kobayashi",
+  "alter": 25,
+  "rolle": "Fahrerin, Startnummer 52",
+  "text": "studiert Meteorologie und sagt vor jedem Rennen das Wetter am Ring auf die Viertelstunde voraus, meistens richtig. Will einmal ein Regenrennen gewinnen, das sie selbst vorhergesagt hat.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "3.4 · Écurie François, Port Lismore",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Kapitel 3 · Tourenwagen *(Entwurf)*",
+   "3.4 · Écurie François, Port Lismore"
+  ],
+  "zeile": 148,
   "art": "prosa"
  },
  {

@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 42 Jahre · Kfz-Meisterin, Teamchefin des Nachwuchsteams im Automobilclub Salzpass · Blandovikastraße · Teamchefin · Glenhaven
 
 ## Stichworte
-- hat eine eigene Werkstatt im Dorf und leitet ehrenamtlich die Kartjugend des Clubs; ist selbst nie Rennen gefahren, weil das Geld fehlte (Vereinsbuch Motorsport). *(Entwurf)*
+- hat eine eigene Werkstatt im Dorf und leitet ehrenamtlich die Kartjugend des Clubs; ist selbst nie Rennen gefahren, weil das Geld fehlte (Vereinsbuch Motorsport)
 - Kfz-Meisterin mit eigener Werkstatt in Glenhaven; leitet ehrenamtlich die Kartjugend des Clubs und holt die Besten ins Formelauto
 - Ist selbst nie Rennen gefahren, weil das Geld fehlte, und rechnet deshalb jeden Reifensatz zweimal
 - Will erleben, dass jemand aus dem Tal bei der WEC am Ring startet

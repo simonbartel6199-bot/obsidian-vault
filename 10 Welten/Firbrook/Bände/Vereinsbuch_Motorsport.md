@@ -14,7 +14,7 @@
 4. Cuprennen
 5. Historisches Rennen
 
-## Kapitel 1 · Steckbrief *(Entwurf)*
+## Kapitel 1 · Steckbrief
 
 | Feld | Angabe |
 |---|---|
@@ -29,7 +29,7 @@
 | **Serien des Clubs** | Formelserie, Tourenwagen und Cuprennen mit je drei Läufen im Sommer, ein historisches Rennen, im Winter die Eis- und Schneerennen (Rennkalender) |
 | **Jugend** | rund **30** ab 12 Jahren, Kart auf der Kartbahn im Fahrerlager |
 
-## Kapitel 2 · Formelserie *(Entwurf)*
+## Kapitel 2 · Formelserie
 
 ### 2.1 · Die Serie
 
@@ -88,9 +88,64 @@
 
 **Zohra Cousin (17), Fahrerin, Startnummer 4** — zweite Saison; trainiert im Winter auf dem Eis bei den Eis- und Schneerennen am Ring mit einem geliehenen Wagen. Lacht im Fahrerlager viel und wird im Auto still. Will Rennfahrerin und Tierärztin werden, in dieser Reihenfolge.
 
-## Kapitel 3 · Tourenwagen
+## Kapitel 3 · Tourenwagen *(Entwurf)*
 
-*(offen)*
+### 3.1 · Die Serie
+
+| Feld | Angabe |
+|---|---|
+| **Fahrzeuge** | Tourenwagen nach den Regeln der TCR, mit Ausgleich der Leistung zwischen den Marken; im Feld Audi RS 3 LMS TCR, Hyundai Elantra N TCR, Honda Civic Type R TCR und CUPRA León VZ TCR |
+| **Startfeld** | rund **18** Wagen |
+| **Fahrer** | ab 16 Jahren, mit Rennlizenz |
+| **Läufe** | drei im Jahr am Ring, je zwei Rennen über **12 Runden** (Rennkalender) |
+
+### 3.2 · Firglen Racing, Candlewick
+
+| Feld | Angabe |
+|---|---|
+| **Sitz** | Werkstatt von Morcant Griffin in Candlewick |
+| **Fahrzeuge** | zwei Audi RS 3 LMS TCR, ein Lastwagen mit Auflieger |
+| **Startnummern** | 11 und 12 |
+| **Teamchef** | Morcant Griffin (54) |
+| **Fahrer** | Simon Bartel (27), Cariad Leone (36) |
+
+**Morcant Griffin (54), Teamchef** — Karosseriebauermeister mit eigener Werkstatt in Candlewick; fuhr bis 2009 selbst Tourenwagen im Club und gründete danach das Team mit dem Geld aus dem Verkauf seines letzten Rennwagens. Richtet jede Delle am Wagen noch in der Nacht nach dem Rennen. Will einmal mit dem Team ein Rennen der großen Serien am Ring fahren.
+
+**Simon Bartel (27), Fahrer, Startnummer 12** — Gruppenführer der Freiwilligen Feuerwehr der Stadt; alles Weitere zu ihm steht bei der Feuerwehr *(offen)*.
+
+**Cariad Leone (36), Fahrerin, Startnummer 11** — Physiotherapeutin in der Kuranlage, aus Candlewick; fährt seit zwölf Jahren im Team und behandelt nach dem Rennen die Nacken der halben Boxengasse. Hält die Startaufstellung jeder Saison in einem kleinen Heft fest. Will die Serie einmal gewinnen, bevor sie vierzig wird.
+
+### 3.3 · Wallace Racing, Kilbrannan
+
+| Feld | Angabe |
+|---|---|
+| **Sitz** | Kilbrannan |
+| **Fahrzeuge** | zwei Hyundai Elantra N TCR, ein Lastwagen mit Werkstattaufbau |
+| **Startnummern** | 31 und 32 |
+| **Teamchefin** | Ilana Wallace (51) |
+| **Fahrer** | Phöbe Fabre (30), Keoni Denis (32) |
+
+**Ilana Wallace (51), Teamchefin** — war Beifahrerin bei Rallyes und liest bis heute jede Strecke wie einen Aufschrieb; führt das Team mit ihrem Bruder, der die Motoren macht. Will ein drittes Auto für eine junge Fahrerin aus Kilbrannan.
+
+**Phöbe Fabre (30), Fahrerin, Startnummer 31** — Ingenieurin bei einem Hersteller von Bremsanlagen und beruflich mit dem Teil beschäftigt, das sie im Rennen am meisten fordert; gilt als die Späteste auf der Bremse im Feld. Will an ihren Bremsen einmal ein Langstreckenrennen fahren.
+
+**Keoni Denis (32), Fahrer, Startnummer 32** — Lehrer für Sport und Erdkunde; fährt mit einer Ruhe, die seine Gegner nervös macht, und singt im Auto vor dem Start. Will seinen Schülern einmal den Ring von innen zeigen.
+
+### 3.4 · Écurie François, Port Lismore
+
+| Feld | Angabe |
+|---|---|
+| **Sitz** | Port Lismore |
+| **Fahrzeuge** | zwei Honda Civic Type R TCR, ein Lastwagen mit Auflieger, ein Ersatzmotor |
+| **Startnummern** | 51 und 52 |
+| **Teamchef** | Richard François (54) |
+| **Fahrer** | Karl Maillard (27), Enfys Kobayashi (25) |
+
+**Richard François (54), Teamchef** — Werkstattmeister bei einer Reederei in Port Lismore; baut die Wagen im Winter in einer gemieteten Halle am Hafen. Sagt nie, was er denkt, aber man sieht es an seiner Mütze. Will, dass das Team ihn überlebt.
+
+**Karl Maillard (27), Fahrer, Startnummer 51** — Kfz-Mechatroniker in der Werkstatt seines Teamchefs; kam über das Schrauben ins Fahren und kennt jede Schraube am eigenen Wagen. Will die Meisterprüfung vor dem ersten Sieg.
+
+**Enfys Kobayashi (25), Fahrerin, Startnummer 52** — studiert Meteorologie und sagt vor jedem Rennen das Wetter am Ring auf die Viertelstunde voraus, meistens richtig. Will einmal ein Regenrennen gewinnen, das sie selbst vorhergesagt hat.
 
 ## Kapitel 4 · Cuprennen
 

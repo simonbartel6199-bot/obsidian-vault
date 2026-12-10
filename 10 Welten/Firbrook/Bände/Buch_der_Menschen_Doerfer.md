@@ -44,7 +44,7 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Glenhaven, Abschnitt 2.1.*
 
-**Maite Guyot (42), Kfz-Meisterin, Teamchefin des Nachwuchsteams im Automobilclub Salzpass** — hat eine eigene Werkstatt im Dorf und leitet ehrenamtlich die Kartjugend des Clubs; ist selbst nie Rennen gefahren, weil das Geld fehlte (Vereinsbuch Motorsport). *(Entwurf)*
+**Maite Guyot (42), Kfz-Meisterin, Teamchefin des Nachwuchsteams im Automobilclub Salzpass** — hat eine eigene Werkstatt im Dorf und leitet ehrenamtlich die Kartjugend des Clubs; ist selbst nie Rennen gefahren, weil das Geld fehlte (Vereinsbuch Motorsport).
 
 
 ### Hintergassen
@@ -81,7 +81,7 @@ Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hil
 
 **Xenia Stavrou (48), Taverne Stavrou im Vereinsheim der SG** — kam als junge Köchin für eine Saison in die Lodges und blieb; führt seit 2009 die Gaststätte am Sportplatz. Kocht nach jedem Heimspiel ein Blech Pastitsio für beide Mannschaften und kennt die Tabelle der Liga besser als der Trainer. Will ihre Mutter einmal zu einem Heimspiel ins Tal holen.
 
-**Mea Mathieu (17), Schülerin am MacCorquodale-Gymnasium** — fährt die Formelserie des Automobilclubs Salzpass und spielt Cello in der Musikschule (Vereinsbuch Motorsport). *(Entwurf)*
+**Mea Mathieu (17), Schülerin am MacCorquodale-Gymnasium** — fährt die Formelserie des Automobilclubs Salzpass und spielt Cello in der Musikschule (Vereinsbuch Motorsport).
 
 
 ### Höfe
@@ -196,7 +196,7 @@ Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen s
 
 **Enrico Marchetti (52), Trattoria Marchetti im Vereinsheim des SV** — hat den Holzofen hinter dem Heim selbst gemauert und backt darin sonntags Brot für halb Neelville; spielt Tenorhorn in der Blaskapelle. Steht bei den Alten Herren im Tor und will einmal gegen die SG aus dem Kessel gewinnen.
 
-**Jaro Proulx (16), Auszubildender zum Land- und Baumaschinenmechatroniker** — fährt die Formelserie des Automobilclubs Salzpass und schraubt am eigenen Wagen mit (Vereinsbuch Motorsport). *(Entwurf)*
+**Jaro Proulx (16), Auszubildender zum Land- und Baumaschinenmechatroniker** — fährt die Formelserie des Automobilclubs Salzpass und schraubt am eigenen Wagen mit (Vereinsbuch Motorsport).
 
 
 ### Höfe
@@ -282,6 +282,9 @@ Hynes nimmt die Bestellungen an, Hogan trägt sie den Hang hinauf, Stollen backt
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Candlewick, Abschnitt 2.1.*
 
+**Morcant Griffin (54), Karosseriebauermeister, Teamchef von Firglen Racing** — hat eine eigene Werkstatt im Dorf und fuhr bis 2009 selbst Tourenwagen im Automobilclub Salzpass (Vereinsbuch Motorsport). *(Entwurf)*
+
+
 ### Hang
 
 *Terrassenstraße und Hanggasse mit den Bergmannshäusern und der Kirche*
@@ -313,6 +316,9 @@ Hynes nimmt die Bestellungen an, Hogan trägt sie den Hang hinauf, Stollen backt
 Cameron hält den Schlüssel der Kirche, in der Lloyd spielt; Coates hackt ihr das Holz. Zufall und Ross arbeiten beide im Bergwald. Menzies hält die Lichter am Bergwerk an. Weir und Rees fahren zusammen im Passbus, Kearney sitzt morgens schon darin. Jenkins fragt die Alten aus, Coates und Cameron zuerst.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Candlewick, Abschnitt 2.2.*
+
+**Cariad Leone (36), Physiotherapeutin in der Kuranlage** — fährt seit zwölf Jahren Tourenwagen für Firglen Racing und behandelt nach dem Rennen die Nacken der halben Boxengasse (Vereinsbuch Motorsport). *(Entwurf)*
+
 
 ### Bergwerk
 

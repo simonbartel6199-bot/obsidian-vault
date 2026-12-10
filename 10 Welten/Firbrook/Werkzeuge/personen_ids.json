@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1415,
+ "naechste": 1423,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -8495,7 +8495,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Simon Bartel.md",
    "geburtsjahr": 1999,
    "zeit": null,
-   "rolle": "Brandmeister; Gruppenführer; Brandmeister, Truppführer, Maschinist, Vorbeugender Brandschutz",
+   "rolle": "Brandmeister; Gruppenführer; Brandmeister, Truppführer, Maschinist, Vorbeugender Brandschutz; Fahrer; Fahrer, Startnumme",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -14161,6 +14161,86 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Fahrer; Fahrerin, Startnummer 4"
+  },
+  {
+   "id": "FB-P-01415",
+   "seit": "2026-12-10",
+   "name": "Morcant Griffin",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Morcant Griffin.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Karosseriebauermeister, Teamchef von Firglen Racing; Main Street; Teamchef"
+  },
+  {
+   "id": "FB-P-01416",
+   "seit": "2026-12-10",
+   "name": "Cariad Leone",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Cariad Leone.md",
+   "geburtsjahr": 1990,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Physiotherapeutin in der Kuranlage; Hang; Fahrer; Fahrerin, Startnummer 11"
+  },
+  {
+   "id": "FB-P-01417",
+   "seit": "2026-12-10",
+   "name": "Ilana Wallace",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ilana Wallace.md",
+   "geburtsjahr": 1975,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Teamchefin"
+  },
+  {
+   "id": "FB-P-01418",
+   "seit": "2026-12-10",
+   "name": "Phöbe Fabre",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Phöbe Fabre.md",
+   "geburtsjahr": 1996,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fahrer; Fahrerin, Startnummer 31"
+  },
+  {
+   "id": "FB-P-01419",
+   "seit": "2026-12-10",
+   "name": "Keoni Denis",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Keoni Denis.md",
+   "geburtsjahr": 1994,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fahrer; Fahrer, Startnummer 32"
+  },
+  {
+   "id": "FB-P-01420",
+   "seit": "2026-12-10",
+   "name": "Richard François",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Richard François.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Teamchef"
+  },
+  {
+   "id": "FB-P-01421",
+   "seit": "2026-12-10",
+   "name": "Karl Maillard",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Karl Maillard.md",
+   "geburtsjahr": 1999,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fahrer; Fahrer, Startnummer 51"
+  },
+  {
+   "id": "FB-P-01422",
+   "seit": "2026-12-10",
+   "name": "Enfys Kobayashi",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Enfys Kobayashi.md",
+   "geburtsjahr": 2001,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fahrer; Fahrerin, Startnummer 52"
   }
  ],
  "weltjahr": 2026,

@@ -20,7 +20,7 @@ Richter Mathieu, aus einer normannischen Familie des Vorlands, findet ihn in den
 - Richter Mathieu, aus einer normannischen Familie des Vorlands, findet ihn in den Frauen, die Kräuter kennen, Kinder holen und Vieh besprechen.
 - Von 1591 bis 1597 brennen vor der Mauer die Scheiterhaufen des Richters Mathieu, und unter den Elf sind Frauen aus dem Kessel und dem Vorland, die auf den Höfen der Unterstadt als Mägde dienten oder dort Kinder holten.
 - 1591–1597 · Die Hexenprozesse. Richter Mathieu lässt Frauen aus dem Kessel und dem Vorland anklagen, foltern und verbrennen; elf sterben vor der Mauer.
-- Mea Mathieu (17), Schülerin am MacCorquodale-Gymnasium, Fahrerin der Formelserie *(Entwurf)*
+- Mea Mathieu (17), Schülerin am MacCorquodale-Gymnasium, Fahrerin der Formelserie
 - Mea Mathieu (17), Jaro Proulx (16)
 - Mea Mathieu (17), Fahrerin, Startnummer 7 — Schülerin am MacCorquodale-Gymnasium, aus der Kartjugend des Clubs; spielt Cello in der Musikschule und sagt, die Bremspunkte am Ring höre sie wie Takte.
 

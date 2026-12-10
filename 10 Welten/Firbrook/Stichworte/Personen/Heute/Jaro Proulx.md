@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 16 Jahre · Auszubildender zum Land- und Baumaschinenmechatroniker · Gassen · Fahrer · Fahrer, Startnummer 8 · Neelville
 
 ## Stichworte
-- fährt die Formelserie des Automobilclubs Salzpass und schraubt am eigenen Wagen mit (Vereinsbuch Motorsport). *(Entwurf)*
+- fährt die Formelserie des Automobilclubs Salzpass und schraubt am eigenen Wagen mit (Vereinsbuch Motorsport)
 - aus Neelville, Auszubildender zum Land- und Baumaschinenmechatroniker; schraubt am eigenen Wagen mit, schweigt am Funk und erzählt nach dem Rennen eine Stunde lang jede Kurve
 - Will einmal einen Tourenwagen testen
 

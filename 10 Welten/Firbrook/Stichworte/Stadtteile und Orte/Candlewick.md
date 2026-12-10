@@ -30,8 +30,8 @@ Candlewick wurde von den Enkeln der Ausgewanderten von 1817 gegründet, hoch obe
 - Organisationen: [[Candlewick HC]] · [[Freiwillige Feuerwehr Candlewick]] · [[Rettungsdienst der Stadt]] · [[Stadtverwaltung Firbrook]] · [[Stadtwerke]]
 - Bauwerke: [[Altes Bergwerk (Candlewick)]] · [[Candlewick am Miner's Lake]] · [[Feuerwehrhaus (Candlewick)]] · [[Hotel mit Saloon-Bar (Candlewick)]] · [[Kirche (Candlewick)]]
 
-## Personen (30)
-[[Émile Bergeron]] · [[Nerys Bevan]] · [[Morag Cameron]] · [[Wilf Coates]] · [[Angus Drummond]] · [[Archie Galbraith]] · [[Eilidh Gunn]] · [[Dale Hogan]] · [[Owain Hughes]] · [[Tegan Hynes]] · [[Ffion Jenkins]] · [[Sinéad Kearney]] · [[Ewan Kincaid]] · [[Glynis Lloyd]] · [[Mairi Lowther]] · [[Ruth MacEachern]] · [[Fraser Menzies]] · [[Garth Moffat]] · [[Isla Penry]] · [[Rhian Prosser]] · [[Emrys Pugh]] · [[Kirsty Rankin]] · [[Fia Rees]] · [[Alasdair Ross]] · [[Gethin Rowlands]] · [[Chris T. Stollen]] · [[Callum Strachan]] · [[Megan Sutherland]] · [[Lachlan Weir]] · [[Rainer Zufall]]
+## Personen (32)
+[[Émile Bergeron]] · [[Nerys Bevan]] · [[Morag Cameron]] · [[Wilf Coates]] · [[Angus Drummond]] · [[Archie Galbraith]] · [[Morcant Griffin]] · [[Eilidh Gunn]] · [[Dale Hogan]] · [[Owain Hughes]] · [[Tegan Hynes]] · [[Ffion Jenkins]] · [[Sinéad Kearney]] · [[Ewan Kincaid]] · [[Cariad Leone]] · [[Glynis Lloyd]] · [[Mairi Lowther]] · [[Ruth MacEachern]] · [[Fraser Menzies]] · [[Garth Moffat]] · [[Isla Penry]] · [[Rhian Prosser]] · [[Emrys Pugh]] · [[Kirsty Rankin]] · [[Fia Rees]] · [[Alasdair Ross]] · [[Gethin Rowlands]] · [[Chris T. Stollen]] · [[Callum Strachan]] · [[Megan Sutherland]] · [[Lachlan Weir]] · [[Rainer Zufall]]
 
 ## Fundstellen
 - [[Ortsband_Candlewick]]
@@ -79,3 +79,5 @@ Candlewick wurde von den Enkeln der Ausgewanderten von 1817 gegründet, hoch obe
 - [[Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey#Mannschaftswappen · Candlewick Ospreys]]
   - [[Vereinsbuch_Eishockey#Vereinswappen · Candlewick HC]]
+- [[Vereinsbuch_Motorsport]]
+  - [[Vereinsbuch_Motorsport#3.2 · Firglen Racing, Candlewick]]
