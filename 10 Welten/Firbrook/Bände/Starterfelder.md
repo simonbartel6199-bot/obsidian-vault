@@ -33,7 +33,7 @@
 | Historisches Rennen | **40** |
 | IMSA | **57** |
 | WEC | **37** |
-| GTWC | **43** *(Entwurf)* |
+| GTWC | **43** |
 | IGTC | *(offen)* |
 
 ## Kapitel 2 · Formelserie
@@ -286,7 +286,7 @@ Lauf über 8 Stunden, **37** Wagen in zwei Klassen: Hypercar **19**, LMGT3 **18*
 | 91 | Porsche 911 GT3 R (992.2) | LMGT3 | Manthey | Klaus Bachler, Alex Malykhin, Joel Sturm |
 | 92 | Porsche 911 GT3 R (992.2) | LMGT3 | Manthey The Bend | Richard Lietz, Riccardo Pera, Yasser Shahin |
 
-## Kapitel 8 · GTWC *(Entwurf)*
+## Kapitel 8 · GTWC
 
 Zwei Sprintrennen über je 60 Minuten, **43** Wagen in vier Klassen: Pro **14**, Gold Cup **8**, Silver Cup **11**, Bronze Cup **10**.
 
