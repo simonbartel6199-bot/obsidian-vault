@@ -276,6 +276,8 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Samstag, 29. Mai 2027, nur in diesem Jahr — Finale der National Football League** · Firwaterstadion (ST-41) · National Football League · *fest* (Band Spielpläne) · für alle mit Karte
 
+**Samstag und Sonntag, 27. und 28. Mai 2028, nur in diesem Jahr — Final Four im Pokal der Nationalen Handball Liga, Frauen und Männer** · Rosalie-Bouchard-Arena (ST-35) · Nationale Handball Liga · *fest* (Band Spielpläne) · für alle mit Karte *(Entwurf)*
+
 ### Juni
 
 **Juni bis Oktober — Wanderbus** · Busbahnhof – Ringstraße · Verkehrsbetriebe · *fest* · für alle

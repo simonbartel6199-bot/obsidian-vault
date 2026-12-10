@@ -51,7 +51,7 @@ if __name__ == "__main__":
     out = {}
     for y, c in SAISONS.items():
         f, fe = plan(y, c["frauen"], sperr=c["sperr"]); m, _ = plan(y, c["maenner"], flip=True)
-        ff = easter(y + 1) + dt.timedelta(39); fri = ff + dt.timedelta(1)   # Final Four am Wochenende nach Christi Himmelfahrt (Entwurf)
+        ff = easter(y + 1) + dt.timedelta(39); fri = ff + dt.timedelta(1)   # Final Four am Wochenende nach Christi Himmelfahrt (bestätigt 10.12.2026)
         for g in f + m:   # Spieltag dieses Wochenendes an Christi Himmelfahrt
             if fri.isoformat() <= g["datum"] <= (fri + dt.timedelta(3)).isoformat():
                 g.update(datum=ff.isoformat(), tag="Do", zeit={"15:00": "15:00", "17:00": "17:00"}.get(g["zeit"], "19:30"))

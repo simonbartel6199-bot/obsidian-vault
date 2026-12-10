@@ -1,4 +1,4 @@
-# Spielpläne *(Entwurf)*
+# Spielpläne
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -216,7 +216,7 @@
 
 - **NHL, Frauen und Männer:** je 30 Spieltage in eigener Liga mit eigenem Plan; Hinrunde September bis Dezember, Rückrunde Februar bis Juni als gespiegelte Hinrunde; Spieltage Freitag bis Montag; Heim- und Auswärtsspiel wechseln streng ab.
 - **Anwurfzeiten:** Freitag 19:30 Uhr; Samstag 17:00 und 19:30 Uhr; Sonntag 15:00 und 17:00 Uhr; Montag 19:30 Uhr; Pokal mittwochs 19:30 Uhr.
-- **Final Four:** Halbfinale und Finale des Pokals spielen Frauen und Männer gemeinsam an einem Ort, der jedes Jahr wechselt, am Wochenende nach Christi Himmelfahrt: am Samstag die vier Halbfinals, am Sonntag die Spiele um Platz 3 und die Finals. Den Spieltag dieses Wochenendes tragen beide Ligen an Christi Himmelfahrt aus, um 15:00, 17:00 und 19:30 Uhr. *(Entwurf)*
+- **Final Four:** Halbfinale und Finale des Pokals spielen Frauen und Männer gemeinsam an einem Ort, der jedes Jahr wechselt, am Wochenende nach Christi Himmelfahrt: am Samstag die vier Halbfinals, am Sonntag die Spiele um Platz 3 und die Finals. Den Spieltag dieses Wochenendes tragen beide Ligen an Christi Himmelfahrt aus, um 15:00, 17:00 und 19:30 Uhr.
 - **Pausen:** Länderspielfenster am zweiten Wochenende im Oktober und am letzten Wochenende im März; die lange Pause von Weihnachten bis Anfang Februar für das große Turnier der Nationalmannschaften; Ostern und Pfingsten spielfrei.
 - **Heimspielstätten:** Frauen Rosalie-Bouchard-Arena (GF ST-35), Männer Dreifeldhalle der MacCorquodale-Schulen (GF ST-27). Die Männer spielen zu Hause, wenn die Frauen auswärts spielen.
 - **Arena:** Am letzten Samstag im Februar ist die Arena für die Ausbildungsbörse belegt. Von Mitte März bis Anfang Mai hält die MLH die Arena für ihre Playoffs frei; ein Heimspiel der Frauen, das auf einen Playoff-Tag der Ospreys fällt, verlegt die Liga innerhalb des Spieltags.
@@ -254,7 +254,7 @@
 | 24 | Fr | 16.04.2027 | 19:30 | A | HV Lindwijk | Lindwijk |  |
 | 25 | So | 25.04.2027 | 17:00 | H | Glenrowan Wolves | Arena |  |
 | 26 | Fr | 30.04.2027 | 19:30 | A | Port Lismore Mariners | Port Lismore |  |
-| 27 | Do | 06.05.2027, Christi Himmelfahrt | 15:00 | H | Halbrook Harriers | Arena | *(Entwurf)* |
+| 27 | Do | 06.05.2027, Christi Himmelfahrt | 15:00 | H | Halbrook Harriers | Arena |  |
 | 28 | Sa | 22.05.2027 | 19:30 | A | HC Westerdiek | Westerdiek |  |
 | 29 | So | 30.05.2027 | 17:00 | H | US Saint-Aldric | Arena | Nordlicht-Trikot, letztes Heimspiel mit Verabschiedung |
 | 30 | Sa | 05.06.2027 | 19:30 | A | Stonehaven HC | Stonehaven |  |
@@ -289,7 +289,7 @@
 | 24 | Fr | 16.04.2027 | 19:30 | H | HV Lindwijk | Dreifeldhalle |  |
 | 25 | Mo | 26.04.2027 | 19:30 | A | Port Lismore Mariners | Port Lismore |  |
 | 26 | Mo | 03.05.2027 | 19:30 | H | TV Bergfeld 1885 | Dreifeldhalle |  |
-| 27 | Do | 06.05.2027, Christi Himmelfahrt | 19:30 | A | Halbrook Harriers | Halbrook | *(Entwurf)* |
+| 27 | Do | 06.05.2027, Christi Himmelfahrt | 19:30 | A | Halbrook Harriers | Halbrook |  |
 | 28 | Sa | 22.05.2027 | 17:00 | H | HC Westerdiek | Dreifeldhalle |  |
 | 29 | So | 30.05.2027 | 17:00 | A | Val d'Orsenne Handball | Val d'Orsenne |  |
 | 30 | So | 06.06.2027 | 17:00 | H | Glenrowan Wolves | Dreifeldhalle |  |
@@ -301,8 +301,8 @@
 | 1. Runde | Mi | 28.10.2026 | Dritte gegen Vierte über Kreuz |
 | 2. Runde | Mi | 25.11.2026 | Zweite gegen die Sieger der 1. Runde |
 | Viertelfinale | Mi | 24.02.2027 | Erste und Sieger der 2. Runde, gelost |
-| Final Four, Halbfinale | Sa | 08.05.2027 | in Hohenstein, gelost; Frauen 11:30 und 14:15 Uhr, Männer 17:00 und 19:45 Uhr *(Entwurf)* |
-| Final Four, Spiele um Platz 3 und Finale | So | 09.05.2027 | in Hohenstein; um Platz 3 Frauen 11:00 Uhr, Männer 13:30 Uhr; Finale Frauen 16:00 Uhr, Männer 18:30 Uhr *(Entwurf)* |
+| Final Four, Halbfinale | Sa | 08.05.2027 | in Hohenstein, gelost; Frauen 11:30 und 14:15 Uhr, Männer 17:00 und 19:45 Uhr |
+| Final Four, Spiele um Platz 3 und Finale | So | 09.05.2027 | in Hohenstein; um Platz 3 Frauen 11:00 Uhr, Männer 13:30 Uhr; Finale Frauen 16:00 Uhr, Männer 18:30 Uhr |
 
 ### 2.3 · Saison 2027/28
 
@@ -338,7 +338,7 @@
 | 26 | Mo | 08.05.2028 | 19:30 | A | Ravnsholm HK | Ravnsholm |  |
 | 27 | So | 14.05.2028 | 17:00 | H | TV Bergfeld 1885 | Arena |  |
 | 28 | Fr | 19.05.2028 | 19:30 | A | Val d'Orsenne Handball | Val d'Orsenne |  |
-| 29 | Do | 25.05.2028, Christi Himmelfahrt | 17:00 | H | HSG Hohenstein | Arena | Nordlicht-Trikot, letztes Heimspiel mit Verabschiedung *(Entwurf)* |
+| 29 | Do | 25.05.2028, Christi Himmelfahrt | 17:00 | H | HSG Hohenstein | Arena | Nordlicht-Trikot, letztes Heimspiel mit Verabschiedung |
 | 30 | Mo | 12.06.2028 | 19:30 | A | US Saint-Aldric | Saint-Aldric |  |
 
 #### Firbrook HK Männer, NHL
@@ -373,7 +373,7 @@
 | 26 | So | 07.05.2028 | 15:00 | H | SG Altenhafen | Dreifeldhalle |  |
 | 27 | Sa | 13.05.2028 | 17:00 | A | Glenrowan Wolves | Glenrowan |  |
 | 28 | So | 21.05.2028 | 15:00 | H | Tarnmouth Handball | Dreifeldhalle |  |
-| 29 | Do | 25.05.2028, Christi Himmelfahrt | 19:30 | A | US Saint-Aldric | Saint-Aldric | *(Entwurf)* |
+| 29 | Do | 25.05.2028, Christi Himmelfahrt | 19:30 | A | US Saint-Aldric | Saint-Aldric |  |
 | 30 | Mo | 12.06.2028 | 19:30 | H | IK Skarvik | Dreifeldhalle | Nordduell |
 
 #### Pokal, Frauen und Männer
@@ -383,8 +383,8 @@
 | 1. Runde | Mi | 27.10.2027 | Dritte gegen Vierte über Kreuz |
 | 2. Runde | Mi | 24.11.2027 | Zweite gegen die Sieger der 1. Runde |
 | Viertelfinale | Mi | 23.02.2028 | Erste und Sieger der 2. Runde, gelost |
-| Final Four, Halbfinale | Sa | 27.05.2028 | in der Rosalie-Bouchard-Arena in Firbrook, gelost; Frauen 11:30 und 14:15 Uhr, Männer 17:00 und 19:45 Uhr *(Entwurf)* |
-| Final Four, Spiele um Platz 3 und Finale | So | 28.05.2028 | in der Rosalie-Bouchard-Arena in Firbrook; um Platz 3 Frauen 11:00 Uhr, Männer 13:30 Uhr; Finale Frauen 16:00 Uhr, Männer 18:30 Uhr *(Entwurf)* |
+| Final Four, Halbfinale | Sa | 27.05.2028 | in der Rosalie-Bouchard-Arena in Firbrook, gelost; Frauen 11:30 und 14:15 Uhr, Männer 17:00 und 19:45 Uhr |
+| Final Four, Spiele um Platz 3 und Finale | So | 28.05.2028 | in der Rosalie-Bouchard-Arena in Firbrook; um Platz 3 Frauen 11:00 Uhr, Männer 13:30 Uhr; Finale Frauen 16:00 Uhr, Männer 18:30 Uhr |
 
 ---
 
