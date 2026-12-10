@@ -1,6 +1,5 @@
 ---
 typ: organisation
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Firbrook Athletic", "die Eisenbahner", "Athletic"]
 art: Verein

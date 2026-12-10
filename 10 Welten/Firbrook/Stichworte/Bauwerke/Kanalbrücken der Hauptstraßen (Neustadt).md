@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-12", "Kanalbrücken der Hauptstraßen"]
 liegt_in: "[[Neustadt]]"

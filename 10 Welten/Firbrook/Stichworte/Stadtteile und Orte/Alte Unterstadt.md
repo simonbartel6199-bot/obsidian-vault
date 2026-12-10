@@ -1,6 +1,5 @@
 ---
 typ: teilgebiet
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["alte Unterstadt"]
 liegt_in: "[[Unterstadt]]"

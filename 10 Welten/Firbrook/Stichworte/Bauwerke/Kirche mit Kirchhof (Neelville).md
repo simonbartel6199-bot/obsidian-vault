@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["DV-02"]
 liegt_in: "[[Neelville]]"

@@ -1,6 +1,5 @@
 ---
 typ: ereignis
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Großbrand in Neelville", "Blitzbrand"]
 zeit: "1755"

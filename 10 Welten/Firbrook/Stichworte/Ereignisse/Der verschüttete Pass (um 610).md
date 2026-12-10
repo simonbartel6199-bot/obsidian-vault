@@ -1,6 +1,5 @@
 ---
 typ: ereignis
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Bergsturz über dem Pilgrims Pass"]
 zeit: "um 610"

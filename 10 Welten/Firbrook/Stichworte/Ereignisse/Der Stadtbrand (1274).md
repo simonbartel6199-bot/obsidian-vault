@@ -1,6 +1,5 @@
 ---
 typ: ereignis
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Großer Stadtbrand"]
 zeit: "1274"

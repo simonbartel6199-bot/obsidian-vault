@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-45", "Heizkraftwerk"]
 liegt_in: "[[Tal]]"

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01218
 welt: "[[Firbrook]]"
 aliases: ["Patrice McNamara", "FB-P-01218"]

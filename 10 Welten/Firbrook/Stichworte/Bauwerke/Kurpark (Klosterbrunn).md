@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-58", "Kurpark"]
 liegt_in: "[[Klosterbrunn]]"

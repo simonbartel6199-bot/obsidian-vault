@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Grenzsteine des Moritasgos"]
 liegt_in: "[[Gebirge]]"

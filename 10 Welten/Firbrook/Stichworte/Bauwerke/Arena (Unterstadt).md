@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-35", "Arena"]
 liegt_in: "[[Unterstadt]]"
@@ -46,6 +45,7 @@ Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus Metallpaneelen in 
   - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
 - [[Spielplaene]]
   - [[Spielplaene#2.1 · Rahmen]]
+  - [[Spielplaene#3.1 · Rahmen]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Sport und Freizeit]]
 - [[Terminkalender]]

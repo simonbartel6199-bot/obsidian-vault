@@ -1,6 +1,5 @@
 ---
 typ: teilgebiet
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Gewerbe an der Bahn"]
 liegt_in: "[[Gartenfeld]]"

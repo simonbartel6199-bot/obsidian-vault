@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-66", "Bergrettungswache"]
 liegt_in: "[[Firbrook]]"

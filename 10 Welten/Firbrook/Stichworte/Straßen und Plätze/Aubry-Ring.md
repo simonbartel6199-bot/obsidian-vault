@@ -1,6 +1,5 @@
 ---
 typ: straße
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Querachse"]
 liegt_in: ["[[Gartenfeld]]", "[[Fischerwiek]]", "[[Klosterbrunn]]", "[[Unterstadt]]", "[[Kirchacker]]"]

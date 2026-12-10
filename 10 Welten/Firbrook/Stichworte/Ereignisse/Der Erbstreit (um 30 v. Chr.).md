@@ -1,6 +1,5 @@
 ---
 typ: ereignis
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Erbstreit im Fürstenhaus"]
 zeit: "um 30 v. Chr."

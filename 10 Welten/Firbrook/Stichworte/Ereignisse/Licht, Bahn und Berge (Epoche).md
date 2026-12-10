@@ -1,6 +1,5 @@
 ---
 typ: epoche
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Licht, Bahn und Berge"]
 kapitel: 14

@@ -1,6 +1,5 @@
 ---
 typ: teilgebiet
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Cottages"]
 liegt_in: "[[Klosterbrunn]]"

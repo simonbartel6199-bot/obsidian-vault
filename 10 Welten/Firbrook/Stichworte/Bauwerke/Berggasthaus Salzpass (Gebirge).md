@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Berggasthaus Salzpass"]
 liegt_in: ["[[Gebirge]]"]

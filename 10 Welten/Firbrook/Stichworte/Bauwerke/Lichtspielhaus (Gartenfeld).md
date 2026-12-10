@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-67", "Lichtspielhaus"]
 liegt_in: "[[Gartenfeld]]"

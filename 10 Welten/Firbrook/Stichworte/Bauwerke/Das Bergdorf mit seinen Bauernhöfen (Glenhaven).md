@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["DK-01", "Das Bergdorf mit seinen Bauernhöfen"]
 liegt_in: "[[Glenhaven]]"

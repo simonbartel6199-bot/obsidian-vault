@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["DV-01", "Das Bauerndorf mit seinen Bauernhöfen und Hofläden"]
 liegt_in: "[[Neelville]]"

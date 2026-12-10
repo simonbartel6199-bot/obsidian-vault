@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Galgenalm-Unterstand"]
 liegt_in: ["[[Gebirge]]"]

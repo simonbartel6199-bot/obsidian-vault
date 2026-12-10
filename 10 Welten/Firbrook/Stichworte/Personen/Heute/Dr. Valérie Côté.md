@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00354
 welt: "[[Firbrook]]"
 aliases: ["Valérie Côté", "FB-P-00354"]

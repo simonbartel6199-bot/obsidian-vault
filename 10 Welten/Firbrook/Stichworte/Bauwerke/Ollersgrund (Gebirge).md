@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Ollersgrund", "Stille Halde"]
 liegt_in: "[[Gebirge]]"

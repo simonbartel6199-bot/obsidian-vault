@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-13", "Stege über den Mühlkanal"]
 liegt_in: "[[Neustadt]]"

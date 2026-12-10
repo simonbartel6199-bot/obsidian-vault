@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-53", "Wache Nordwest"]
 liegt_in: "[[Klosterbrunn]]"

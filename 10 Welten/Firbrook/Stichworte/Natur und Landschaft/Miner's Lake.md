@@ -65,6 +65,8 @@ Karsee, ca. 7,3 ha · Osten, mit Candlewick am Nordufer
   - [[Ortsband_Candlewick#3 · Struktur]]
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#1926 — Der Hockey Club geht in die Stadt]]
+- [[Spielplaene]]
+  - [[Spielplaene#3.1 · Rahmen]]
 - [[Stadtband]]
   - [[Stadtband#Umland]]
 - [[Stadtbuch]]

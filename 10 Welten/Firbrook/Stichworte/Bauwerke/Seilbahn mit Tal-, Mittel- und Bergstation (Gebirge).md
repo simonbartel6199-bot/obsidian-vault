@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-46", "Seilbahn mit Tal-, Mittel- und Bergstation"]
 liegt_in: "[[Gebirge]]"

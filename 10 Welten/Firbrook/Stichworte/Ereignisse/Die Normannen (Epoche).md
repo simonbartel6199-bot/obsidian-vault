@@ -1,6 +1,5 @@
 ---
 typ: epoche
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Die Normannen"]
 kapitel: 7

@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Mauerreste des ersten Klosters", "erstes Kloster"]
 liegt_in: "[[Tal]]"

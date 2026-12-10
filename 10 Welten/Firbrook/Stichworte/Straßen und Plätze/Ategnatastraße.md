@@ -1,6 +1,5 @@
 ---
 typ: straße
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Nordachse"]
 liegt_in: ["[[Klosterbrunn]]", "[[Unterstadt]]"]

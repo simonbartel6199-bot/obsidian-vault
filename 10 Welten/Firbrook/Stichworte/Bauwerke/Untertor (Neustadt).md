@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Untertor", "Nordtor"]
 liegt_in: "[[Neustadt]]"

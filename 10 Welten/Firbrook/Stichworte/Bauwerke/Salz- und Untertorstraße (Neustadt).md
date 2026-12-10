@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-03", "Salz- und Untertorstraße"]
 liegt_in: "[[Neustadt]]"

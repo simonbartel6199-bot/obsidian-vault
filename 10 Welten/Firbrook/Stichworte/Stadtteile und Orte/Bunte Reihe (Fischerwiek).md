@@ -1,6 +1,5 @@
 ---
 typ: teilgebiet
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Bunte Reihe"]
 liegt_in: "[[Fischerwiek]]"

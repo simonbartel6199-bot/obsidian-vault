@@ -1,6 +1,5 @@
 ---
 typ: epoche
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Die Ritterfehden"]
 kapitel: 8

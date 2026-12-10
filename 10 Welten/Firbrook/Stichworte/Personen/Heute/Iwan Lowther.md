@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00532
 welt: "[[Firbrook]]"
 aliases: ["Beigeordneter Iwan Lowther", "FB-P-00532"]

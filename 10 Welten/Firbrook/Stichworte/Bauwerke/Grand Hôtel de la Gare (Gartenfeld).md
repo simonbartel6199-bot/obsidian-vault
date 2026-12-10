@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-63", "Grand Hôtel de la Gare"]
 liegt_in: "[[Gartenfeld]]"

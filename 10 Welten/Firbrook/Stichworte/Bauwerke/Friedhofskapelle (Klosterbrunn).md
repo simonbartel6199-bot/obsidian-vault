@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-32", "Friedhofskapelle"]
 liegt_in: "[[Klosterbrunn]]"

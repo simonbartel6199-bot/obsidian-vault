@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-44", "Rennstrecke mit ihren Bauten"]
 liegt_in: "[[Tal]]"

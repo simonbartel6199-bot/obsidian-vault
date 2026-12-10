@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00880
 welt: "[[Firbrook]]"
 aliases: ["Pfarrerin Tabea Reinhardt", "FB-P-00880"]

@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Caisteal Nèill", "Burgruine Neelville"]
 liegt_in: "[[Neelville]]"

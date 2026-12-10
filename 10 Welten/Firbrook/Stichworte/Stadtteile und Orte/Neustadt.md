@@ -1,6 +1,5 @@
 ---
 typ: viertel
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Am Baile Ùr", "die Altstadt"]
 liegt_in: "[[Firbrook]]"

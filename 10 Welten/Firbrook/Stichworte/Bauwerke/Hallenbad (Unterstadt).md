@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-36", "Hallenbad"]
 liegt_in: "[[Unterstadt]]"

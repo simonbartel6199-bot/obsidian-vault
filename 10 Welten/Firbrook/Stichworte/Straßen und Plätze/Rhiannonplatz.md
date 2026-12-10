@@ -1,6 +1,5 @@
 ---
 typ: platz
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-57", "Rhiannonplatz mit dem Standbild der Fürstin"]
 liegt_in: ["[[Neustadt]]"]

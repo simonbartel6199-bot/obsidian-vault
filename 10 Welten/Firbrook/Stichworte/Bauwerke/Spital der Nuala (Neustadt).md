@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-65", "Spital der Nuala"]
 liegt_in: "[[Neustadt]]"

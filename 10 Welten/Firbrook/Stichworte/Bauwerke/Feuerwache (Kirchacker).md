@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-42", "Feuerwache"]
 liegt_in: "[[Kirchacker]]"

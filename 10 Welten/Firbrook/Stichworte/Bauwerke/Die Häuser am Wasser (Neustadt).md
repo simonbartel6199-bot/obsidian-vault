@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-06", "Die Häuser am Wasser"]
 liegt_in: "[[Neustadt]]"

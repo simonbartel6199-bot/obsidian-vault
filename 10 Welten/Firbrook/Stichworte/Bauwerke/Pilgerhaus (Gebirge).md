@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Pilgerhaus"]
 liegt_in: ["[[Gebirge]]"]

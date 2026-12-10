@@ -1,6 +1,5 @@
 ---
 typ: viertel
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Am Baile Ìochdrach", "Am Baile", "Nord"]
 liegt_in: "[[Firbrook]]"

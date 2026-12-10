@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["BS-02", "Altes Bergwerk"]
 liegt_in: "[[Candlewick]]"

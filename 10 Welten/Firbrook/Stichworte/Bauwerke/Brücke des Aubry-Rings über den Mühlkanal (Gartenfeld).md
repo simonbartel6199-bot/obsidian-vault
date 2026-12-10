@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-25", "Brücke des Aubry-Rings über den Mühlkanal"]
 liegt_in: "[[Gartenfeld]]"

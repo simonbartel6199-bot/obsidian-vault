@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["BS-04", "Hotel mit Saloon-Bar"]
 liegt_in: "[[Candlewick]]"

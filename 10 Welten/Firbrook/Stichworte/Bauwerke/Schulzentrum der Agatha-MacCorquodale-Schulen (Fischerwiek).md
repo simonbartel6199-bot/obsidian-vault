@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-27", "Schulzentrum der Agatha-MacCorquodale-Schulen"]
 liegt_in: "[[Fischerwiek]]"

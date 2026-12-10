@@ -1,0 +1,5792 @@
+{
+ "2026/27": {
+  "spiele": [
+   {
+    "spieltag": 1,
+    "datum": "2026-09-18",
+    "heim": "Port Lismore Pirates",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-09-18",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-09-18",
+    "heim": "Corrbridge Blades",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-09-18",
+    "heim": "Candlewick HC",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-09-18",
+    "heim": "Stonehaven Kings",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-09-18",
+    "heim": "Skarvik Frost",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-09-18",
+    "heim": "HC Val d'Orsenne",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-09-18",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-09-20",
+    "heim": "Corrbridge Blades",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-09-20",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-09-20",
+    "heim": "Stonehaven Kings",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-09-20",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-09-20",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-09-20",
+    "heim": "Candlewick HC",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-09-20",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-09-20",
+    "heim": "Skarvik Frost",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-09-25",
+    "heim": "EC Hohenstein",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-09-25",
+    "heim": "Skarvik Frost",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-09-25",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-09-25",
+    "heim": "Candlewick HC",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-09-25",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-09-25",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-09-25",
+    "heim": "Kilbrannan Stags",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-09-25",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-27",
+    "heim": "EC Hohenstein",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-27",
+    "heim": "Halbrook Hawks",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-27",
+    "heim": "Skarvik Frost",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-27",
+    "heim": "Port Lismore Pirates",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-27",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-27",
+    "heim": "Corrbridge Blades",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-27",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-27",
+    "heim": "Stonehaven Kings",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-10-01",
+    "heim": "EC Hohenstein",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-10-01",
+    "heim": "Stonehaven Kings",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-10-01",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-10-01",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-10-01",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-10-01",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-10-01",
+    "heim": "Candlewick HC",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-10-01",
+    "heim": "Skarvik Frost",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-10-02",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-10-02",
+    "heim": "HC Val d'Orsenne",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-10-02",
+    "heim": "ERC Bergfeld",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-10-02",
+    "heim": "Stonehaven Kings",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-10-02",
+    "heim": "Tarnmouth Tide",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-10-02",
+    "heim": "Corrbridge Blades",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-10-02",
+    "heim": "Halbrook Hawks",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-10-02",
+    "heim": "Port Lismore Pirates",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-10-04",
+    "heim": "EC Hohenstein",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-10-04",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-10-04",
+    "heim": "Tarnmouth Tide",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-10-04",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-10-04",
+    "heim": "ERC Bergfeld",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-10-04",
+    "heim": "Kilbrannan Stags",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-10-04",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-10-04",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-06",
+    "heim": "EC Hohenstein",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-06",
+    "heim": "Port Lismore Pirates",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-06",
+    "heim": "Candlewick HC",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-06",
+    "heim": "Corrbridge Blades",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-06",
+    "heim": "Skarvik Frost",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-06",
+    "heim": "Stonehaven Kings",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-06",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-06",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-10-09",
+    "heim": "Tarnmouth Tide",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-10-09",
+    "heim": "Skarvik Frost",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-10-09",
+    "heim": "Halbrook Hawks",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-10-09",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-10-09",
+    "heim": "Port Lismore Pirates",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-10-09",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-10-09",
+    "heim": "Corrbridge Blades",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-10-09",
+    "heim": "Stonehaven Kings",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-10-11",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-10-11",
+    "heim": "Stonehaven Kings",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-10-11",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-10-11",
+    "heim": "Corrbridge Blades",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-10-11",
+    "heim": "ERC Bergfeld",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-10-11",
+    "heim": "Port Lismore Pirates",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-10-11",
+    "heim": "Tarnmouth Tide",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-10-11",
+    "heim": "Halbrook Hawks",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-10-16",
+    "heim": "EC Hohenstein",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-10-16",
+    "heim": "Candlewick HC",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-10-16",
+    "heim": "ERC Bergfeld",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-10-16",
+    "heim": "Glenrowan Highlanders",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-10-16",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-10-16",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-10-16",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-10-16",
+    "heim": "Kilbrannan Stags",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-10-18",
+    "heim": "EC Hohenstein",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-10-18",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-10-18",
+    "heim": "Halbrook Hawks",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-10-18",
+    "heim": "Kilbrannan Stags",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-10-18",
+    "heim": "Tarnmouth Tide",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-10-18",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-10-18",
+    "heim": "ERC Bergfeld",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-10-18",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-10-20",
+    "heim": "EC Hohenstein",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-10-20",
+    "heim": "Candlewick HC",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-10-20",
+    "heim": "ERC Bergfeld",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-10-20",
+    "heim": "Glenrowan Highlanders",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-10-20",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-10-20",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-10-20",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-10-20",
+    "heim": "Kilbrannan Stags",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-10-23",
+    "heim": "EC Hohenstein",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-10-23",
+    "heim": "Corrbridge Blades",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-10-23",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-10-23",
+    "heim": "Stonehaven Kings",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-10-23",
+    "heim": "Candlewick HC",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-10-23",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-10-23",
+    "heim": "Skarvik Frost",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-10-23",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-10-25",
+    "heim": "Kilbrannan Stags",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-10-25",
+    "heim": "Corrbridge Blades",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-10-25",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-10-25",
+    "heim": "Port Lismore Pirates",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-10-25",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-10-25",
+    "heim": "Halbrook Hawks",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-10-25",
+    "heim": "ERC Bergfeld",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-10-25",
+    "heim": "Tarnmouth Tide",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2026-10-29",
+    "heim": "EC Hohenstein",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2026-10-29",
+    "heim": "Tarnmouth Tide",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2026-10-29",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2026-10-29",
+    "heim": "Halbrook Hawks",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2026-10-29",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2026-10-29",
+    "heim": "Port Lismore Pirates",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2026-10-29",
+    "heim": "Stonehaven Kings",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2026-10-29",
+    "heim": "Corrbridge Blades",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2026-10-30",
+    "heim": "EC Hohenstein",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2026-10-30",
+    "heim": "Stonehaven Kings",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2026-10-30",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2026-10-30",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2026-10-30",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2026-10-30",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2026-10-30",
+    "heim": "Candlewick HC",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2026-10-30",
+    "heim": "Skarvik Frost",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2026-11-01",
+    "heim": "ERC Bergfeld",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2026-11-01",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2026-11-01",
+    "heim": "Tarnmouth Tide",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2026-11-01",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2026-11-01",
+    "heim": "Halbrook Hawks",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2026-11-01",
+    "heim": "Stonehaven Kings",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2026-11-01",
+    "heim": "Port Lismore Pirates",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2026-11-01",
+    "heim": "Corrbridge Blades",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2026-11-12",
+    "heim": "Stonehaven Kings",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2026-11-12",
+    "heim": "Kilbrannan Stags",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2026-11-12",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2026-11-12",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2026-11-12",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2026-11-12",
+    "heim": "Glenrowan Highlanders",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2026-11-12",
+    "heim": "Skarvik Frost",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2026-11-12",
+    "heim": "Candlewick HC",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2026-11-13",
+    "heim": "Candlewick HC",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2026-11-13",
+    "heim": "Tarnmouth Tide",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2026-11-13",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2026-11-13",
+    "heim": "ERC Bergfeld",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2026-11-13",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2026-11-13",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2026-11-13",
+    "heim": "Kilbrannan Stags",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2026-11-13",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2026-11-15",
+    "heim": "EC Hohenstein",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2026-11-15",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2026-11-15",
+    "heim": "Stonehaven Kings",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2026-11-15",
+    "heim": "ERC Bergfeld",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2026-11-15",
+    "heim": "Corrbridge Blades",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2026-11-15",
+    "heim": "Tarnmouth Tide",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2026-11-15",
+    "heim": "Port Lismore Pirates",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2026-11-15",
+    "heim": "Halbrook Hawks",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2026-11-17",
+    "heim": "EC Hohenstein",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2026-11-17",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2026-11-17",
+    "heim": "Kilbrannan Stags",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2026-11-17",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2026-11-17",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2026-11-17",
+    "heim": "Skarvik Frost",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2026-11-17",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2026-11-17",
+    "heim": "Candlewick HC",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2026-11-20",
+    "heim": "EC Hohenstein",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2026-11-20",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2026-11-20",
+    "heim": "Halbrook Hawks",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2026-11-20",
+    "heim": "Kilbrannan Stags",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2026-11-20",
+    "heim": "Tarnmouth Tide",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2026-11-20",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2026-11-20",
+    "heim": "ERC Bergfeld",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2026-11-20",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2026-11-22",
+    "heim": "Kilbrannan Stags",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2026-11-22",
+    "heim": "Corrbridge Blades",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2026-11-22",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2026-11-22",
+    "heim": "Port Lismore Pirates",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2026-11-22",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2026-11-22",
+    "heim": "Halbrook Hawks",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2026-11-22",
+    "heim": "ERC Bergfeld",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2026-11-22",
+    "heim": "Tarnmouth Tide",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2026-11-27",
+    "heim": "Candlewick HC",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2026-11-27",
+    "heim": "Tarnmouth Tide",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2026-11-27",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2026-11-27",
+    "heim": "ERC Bergfeld",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2026-11-27",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2026-11-27",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2026-11-27",
+    "heim": "Kilbrannan Stags",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2026-11-27",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2026-11-29",
+    "heim": "EC Hohenstein",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2026-11-29",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2026-11-29",
+    "heim": "Stonehaven Kings",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2026-11-29",
+    "heim": "ERC Bergfeld",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2026-11-29",
+    "heim": "Corrbridge Blades",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2026-11-29",
+    "heim": "Tarnmouth Tide",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2026-11-29",
+    "heim": "Port Lismore Pirates",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2026-11-29",
+    "heim": "Halbrook Hawks",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2026-12-01",
+    "heim": "Glenrowan Highlanders",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2026-12-01",
+    "heim": "Halbrook Hawks",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2026-12-01",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2026-12-01",
+    "heim": "Tarnmouth Tide",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2026-12-01",
+    "heim": "Kilbrannan Stags",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2026-12-01",
+    "heim": "ERC Bergfeld",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2026-12-01",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2026-12-01",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2026-12-04",
+    "heim": "Glenrowan Highlanders",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2026-12-04",
+    "heim": "Halbrook Hawks",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2026-12-04",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2026-12-04",
+    "heim": "Tarnmouth Tide",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2026-12-04",
+    "heim": "Kilbrannan Stags",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2026-12-04",
+    "heim": "ERC Bergfeld",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2026-12-04",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2026-12-04",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2026-12-06",
+    "heim": "Port Lismore Pirates",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2026-12-06",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2026-12-06",
+    "heim": "Corrbridge Blades",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2026-12-06",
+    "heim": "Candlewick HC",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2026-12-06",
+    "heim": "Stonehaven Kings",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2026-12-06",
+    "heim": "Skarvik Frost",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2026-12-06",
+    "heim": "HC Val d'Orsenne",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2026-12-06",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2026-12-10",
+    "heim": "Halbrook Hawks",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2026-12-10",
+    "heim": "Candlewick HC",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2026-12-10",
+    "heim": "Port Lismore Pirates",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2026-12-10",
+    "heim": "Skarvik Frost",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2026-12-10",
+    "heim": "Corrbridge Blades",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2026-12-10",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2026-12-10",
+    "heim": "Stonehaven Kings",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2026-12-10",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 31,
+    "datum": "2026-12-11",
+    "heim": "EC Hohenstein",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 31,
+    "datum": "2026-12-11",
+    "heim": "Kilbrannan Stags",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 31,
+    "datum": "2026-12-11",
+    "heim": "Port Lismore Pirates",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 31,
+    "datum": "2026-12-11",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 31,
+    "datum": "2026-12-11",
+    "heim": "Halbrook Hawks",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 31,
+    "datum": "2026-12-11",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 31,
+    "datum": "2026-12-11",
+    "heim": "Tarnmouth Tide",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 31,
+    "datum": "2026-12-11",
+    "heim": "ERC Bergfeld",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 32,
+    "datum": "2026-12-18",
+    "heim": "EC Hohenstein",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 32,
+    "datum": "2026-12-18",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 32,
+    "datum": "2026-12-18",
+    "heim": "Kilbrannan Stags",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 32,
+    "datum": "2026-12-18",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 32,
+    "datum": "2026-12-18",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 32,
+    "datum": "2026-12-18",
+    "heim": "Skarvik Frost",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 32,
+    "datum": "2026-12-18",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 32,
+    "datum": "2026-12-18",
+    "heim": "Candlewick HC",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 33,
+    "datum": "2026-12-20",
+    "heim": "Tarnmouth Tide",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 33,
+    "datum": "2026-12-20",
+    "heim": "Skarvik Frost",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 33,
+    "datum": "2026-12-20",
+    "heim": "Halbrook Hawks",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 33,
+    "datum": "2026-12-20",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 33,
+    "datum": "2026-12-20",
+    "heim": "Port Lismore Pirates",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 33,
+    "datum": "2026-12-20",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 33,
+    "datum": "2026-12-20",
+    "heim": "Corrbridge Blades",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 33,
+    "datum": "2026-12-20",
+    "heim": "Stonehaven Kings",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 34,
+    "datum": "2026-12-27",
+    "heim": "EC Hohenstein",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 34,
+    "datum": "2026-12-27",
+    "heim": "Halbrook Hawks",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 34,
+    "datum": "2026-12-27",
+    "heim": "Skarvik Frost",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 34,
+    "datum": "2026-12-27",
+    "heim": "Port Lismore Pirates",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 34,
+    "datum": "2026-12-27",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 34,
+    "datum": "2026-12-27",
+    "heim": "Corrbridge Blades",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 34,
+    "datum": "2026-12-27",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 34,
+    "datum": "2026-12-27",
+    "heim": "Stonehaven Kings",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 35,
+    "datum": "2026-12-29",
+    "heim": "Stonehaven Kings",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 35,
+    "datum": "2026-12-29",
+    "heim": "Kilbrannan Stags",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 35,
+    "datum": "2026-12-29",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 35,
+    "datum": "2026-12-29",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 35,
+    "datum": "2026-12-29",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 35,
+    "datum": "2026-12-29",
+    "heim": "Glenrowan Highlanders",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 35,
+    "datum": "2026-12-29",
+    "heim": "Skarvik Frost",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 35,
+    "datum": "2026-12-29",
+    "heim": "Candlewick HC",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 36,
+    "datum": "2027-01-01",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 36,
+    "datum": "2027-01-01",
+    "heim": "Stonehaven Kings",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 36,
+    "datum": "2027-01-01",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 36,
+    "datum": "2027-01-01",
+    "heim": "Corrbridge Blades",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 36,
+    "datum": "2027-01-01",
+    "heim": "ERC Bergfeld",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 36,
+    "datum": "2027-01-01",
+    "heim": "Port Lismore Pirates",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 36,
+    "datum": "2027-01-01",
+    "heim": "Tarnmouth Tide",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 36,
+    "datum": "2027-01-01",
+    "heim": "Halbrook Hawks",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 37,
+    "datum": "2027-01-03",
+    "heim": "EC Hohenstein",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 37,
+    "datum": "2027-01-03",
+    "heim": "Tarnmouth Tide",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 37,
+    "datum": "2027-01-03",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 37,
+    "datum": "2027-01-03",
+    "heim": "Halbrook Hawks",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 37,
+    "datum": "2027-01-03",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 37,
+    "datum": "2027-01-03",
+    "heim": "Port Lismore Pirates",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 37,
+    "datum": "2027-01-03",
+    "heim": "Stonehaven Kings",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 37,
+    "datum": "2027-01-03",
+    "heim": "Corrbridge Blades",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 38,
+    "datum": "2027-01-08",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 38,
+    "datum": "2027-01-08",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 38,
+    "datum": "2027-01-08",
+    "heim": "Skarvik Frost",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 38,
+    "datum": "2027-01-08",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 38,
+    "datum": "2027-01-08",
+    "heim": "Candlewick HC",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 38,
+    "datum": "2027-01-08",
+    "heim": "Kilbrannan Stags",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 38,
+    "datum": "2027-01-08",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 38,
+    "datum": "2027-01-08",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 39,
+    "datum": "2027-01-10",
+    "heim": "EC Hohenstein",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 39,
+    "datum": "2027-01-10",
+    "heim": "Kilbrannan Stags",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 39,
+    "datum": "2027-01-10",
+    "heim": "Port Lismore Pirates",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 39,
+    "datum": "2027-01-10",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 39,
+    "datum": "2027-01-10",
+    "heim": "Halbrook Hawks",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 39,
+    "datum": "2027-01-10",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 39,
+    "datum": "2027-01-10",
+    "heim": "Tarnmouth Tide",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 39,
+    "datum": "2027-01-10",
+    "heim": "ERC Bergfeld",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 40,
+    "datum": "2027-01-12",
+    "heim": "EC Hohenstein",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 40,
+    "datum": "2027-01-12",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 40,
+    "datum": "2027-01-12",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 40,
+    "datum": "2027-01-12",
+    "heim": "Skarvik Frost",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 40,
+    "datum": "2027-01-12",
+    "heim": "Kilbrannan Stags",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 40,
+    "datum": "2027-01-12",
+    "heim": "Candlewick HC",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 40,
+    "datum": "2027-01-12",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 40,
+    "datum": "2027-01-12",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 41,
+    "datum": "2027-01-15",
+    "heim": "Corrbridge Blades",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 41,
+    "datum": "2027-01-15",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 41,
+    "datum": "2027-01-15",
+    "heim": "Stonehaven Kings",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 41,
+    "datum": "2027-01-15",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 41,
+    "datum": "2027-01-15",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 41,
+    "datum": "2027-01-15",
+    "heim": "Candlewick HC",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 41,
+    "datum": "2027-01-15",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 41,
+    "datum": "2027-01-15",
+    "heim": "Skarvik Frost",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 42,
+    "datum": "2027-01-17",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 42,
+    "datum": "2027-01-17",
+    "heim": "Port Lismore Pirates",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 42,
+    "datum": "2027-01-17",
+    "heim": "Kilbrannan Stags",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 42,
+    "datum": "2027-01-17",
+    "heim": "Halbrook Hawks",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 42,
+    "datum": "2027-01-17",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 42,
+    "datum": "2027-01-17",
+    "heim": "Tarnmouth Tide",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 42,
+    "datum": "2027-01-17",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 42,
+    "datum": "2027-01-17",
+    "heim": "ERC Bergfeld",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 43,
+    "datum": "2027-01-21",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 43,
+    "datum": "2027-01-21",
+    "heim": "HC Val d'Orsenne",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 43,
+    "datum": "2027-01-21",
+    "heim": "ERC Bergfeld",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 43,
+    "datum": "2027-01-21",
+    "heim": "Stonehaven Kings",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 43,
+    "datum": "2027-01-21",
+    "heim": "Tarnmouth Tide",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 43,
+    "datum": "2027-01-21",
+    "heim": "Corrbridge Blades",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 43,
+    "datum": "2027-01-21",
+    "heim": "Halbrook Hawks",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 43,
+    "datum": "2027-01-21",
+    "heim": "Port Lismore Pirates",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 44,
+    "datum": "2027-01-22",
+    "heim": "EC Hohenstein",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 44,
+    "datum": "2027-01-22",
+    "heim": "ERC Bergfeld",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 44,
+    "datum": "2027-01-22",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 44,
+    "datum": "2027-01-22",
+    "heim": "Tarnmouth Tide",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 44,
+    "datum": "2027-01-22",
+    "heim": "Stonehaven Kings",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 44,
+    "datum": "2027-01-22",
+    "heim": "Halbrook Hawks",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 44,
+    "datum": "2027-01-22",
+    "heim": "Corrbridge Blades",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 44,
+    "datum": "2027-01-22",
+    "heim": "Port Lismore Pirates",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 45,
+    "datum": "2027-01-24",
+    "heim": "Skarvik Frost",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 45,
+    "datum": "2027-01-24",
+    "heim": "ERC Bergfeld",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 45,
+    "datum": "2027-01-24",
+    "heim": "Candlewick HC",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 45,
+    "datum": "2027-01-24",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 45,
+    "datum": "2027-01-24",
+    "heim": "Glenrowan Highlanders",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 45,
+    "datum": "2027-01-24",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 45,
+    "datum": "2027-01-24",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 45,
+    "datum": "2027-01-24",
+    "heim": "Kilbrannan Stags",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 46,
+    "datum": "2027-01-29",
+    "heim": "ERC Bergfeld",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 46,
+    "datum": "2027-01-29",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 46,
+    "datum": "2027-01-29",
+    "heim": "Tarnmouth Tide",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 46,
+    "datum": "2027-01-29",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 46,
+    "datum": "2027-01-29",
+    "heim": "Halbrook Hawks",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 46,
+    "datum": "2027-01-29",
+    "heim": "Stonehaven Kings",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 46,
+    "datum": "2027-01-29",
+    "heim": "Port Lismore Pirates",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 46,
+    "datum": "2027-01-29",
+    "heim": "Corrbridge Blades",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 47,
+    "datum": "2027-01-31",
+    "heim": "Skarvik Frost",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 47,
+    "datum": "2027-01-31",
+    "heim": "ERC Bergfeld",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 47,
+    "datum": "2027-01-31",
+    "heim": "Candlewick HC",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 47,
+    "datum": "2027-01-31",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 47,
+    "datum": "2027-01-31",
+    "heim": "Glenrowan Highlanders",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 47,
+    "datum": "2027-01-31",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 47,
+    "datum": "2027-01-31",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 47,
+    "datum": "2027-01-31",
+    "heim": "Kilbrannan Stags",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 48,
+    "datum": "2027-02-04",
+    "heim": "EC Hohenstein",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 48,
+    "datum": "2027-02-04",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 48,
+    "datum": "2027-02-04",
+    "heim": "Tarnmouth Tide",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 48,
+    "datum": "2027-02-04",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 48,
+    "datum": "2027-02-04",
+    "heim": "ERC Bergfeld",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 48,
+    "datum": "2027-02-04",
+    "heim": "Kilbrannan Stags",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 48,
+    "datum": "2027-02-04",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 48,
+    "datum": "2027-02-04",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 49,
+    "datum": "2027-02-05",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 49,
+    "datum": "2027-02-05",
+    "heim": "Port Lismore Pirates",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 49,
+    "datum": "2027-02-05",
+    "heim": "Kilbrannan Stags",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 49,
+    "datum": "2027-02-05",
+    "heim": "Halbrook Hawks",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 49,
+    "datum": "2027-02-05",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 49,
+    "datum": "2027-02-05",
+    "heim": "Tarnmouth Tide",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 49,
+    "datum": "2027-02-05",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 49,
+    "datum": "2027-02-05",
+    "heim": "ERC Bergfeld",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 50,
+    "datum": "2027-02-07",
+    "heim": "HC Val d'Orsenne",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 50,
+    "datum": "2027-02-07",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 50,
+    "datum": "2027-02-07",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 50,
+    "datum": "2027-02-07",
+    "heim": "Kilbrannan Stags",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 50,
+    "datum": "2027-02-07",
+    "heim": "Skarvik Frost",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 50,
+    "datum": "2027-02-07",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 50,
+    "datum": "2027-02-07",
+    "heim": "Candlewick HC",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 50,
+    "datum": "2027-02-07",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 51,
+    "datum": "2027-02-19",
+    "heim": "HC Val d'Orsenne",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 51,
+    "datum": "2027-02-19",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 51,
+    "datum": "2027-02-19",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 51,
+    "datum": "2027-02-19",
+    "heim": "Kilbrannan Stags",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 51,
+    "datum": "2027-02-19",
+    "heim": "Skarvik Frost",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 51,
+    "datum": "2027-02-19",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 51,
+    "datum": "2027-02-19",
+    "heim": "Candlewick HC",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 51,
+    "datum": "2027-02-19",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 52,
+    "datum": "2027-02-21",
+    "heim": "EC Hohenstein",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 52,
+    "datum": "2027-02-21",
+    "heim": "ERC Bergfeld",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 52,
+    "datum": "2027-02-21",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 52,
+    "datum": "2027-02-21",
+    "heim": "Tarnmouth Tide",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 52,
+    "datum": "2027-02-21",
+    "heim": "Stonehaven Kings",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 52,
+    "datum": "2027-02-21",
+    "heim": "Halbrook Hawks",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 52,
+    "datum": "2027-02-21",
+    "heim": "Corrbridge Blades",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 52,
+    "datum": "2027-02-21",
+    "heim": "Port Lismore Pirates",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 53,
+    "datum": "2027-02-23",
+    "heim": "EC Hohenstein",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 53,
+    "datum": "2027-02-23",
+    "heim": "Corrbridge Blades",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 53,
+    "datum": "2027-02-23",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 53,
+    "datum": "2027-02-23",
+    "heim": "Stonehaven Kings",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 53,
+    "datum": "2027-02-23",
+    "heim": "Candlewick HC",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 53,
+    "datum": "2027-02-23",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 53,
+    "datum": "2027-02-23",
+    "heim": "Skarvik Frost",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 53,
+    "datum": "2027-02-23",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 54,
+    "datum": "2027-02-26",
+    "heim": "EC Hohenstein",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 54,
+    "datum": "2027-02-26",
+    "heim": "Skarvik Frost",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 54,
+    "datum": "2027-02-26",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 54,
+    "datum": "2027-02-26",
+    "heim": "Candlewick HC",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 54,
+    "datum": "2027-02-26",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 54,
+    "datum": "2027-02-26",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 54,
+    "datum": "2027-02-26",
+    "heim": "Kilbrannan Stags",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 54,
+    "datum": "2027-02-26",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 55,
+    "datum": "2027-02-28",
+    "heim": "Halbrook Hawks",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 55,
+    "datum": "2027-02-28",
+    "heim": "Candlewick HC",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 55,
+    "datum": "2027-02-28",
+    "heim": "Port Lismore Pirates",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 55,
+    "datum": "2027-02-28",
+    "heim": "Skarvik Frost",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 55,
+    "datum": "2027-02-28",
+    "heim": "Corrbridge Blades",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 55,
+    "datum": "2027-02-28",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 55,
+    "datum": "2027-02-28",
+    "heim": "Stonehaven Kings",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 55,
+    "datum": "2027-02-28",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 56,
+    "datum": "2027-03-04",
+    "heim": "EC Hohenstein",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 56,
+    "datum": "2027-03-04",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 56,
+    "datum": "2027-03-04",
+    "heim": "Corrbridge Blades",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 56,
+    "datum": "2027-03-04",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 56,
+    "datum": "2027-03-04",
+    "heim": "Port Lismore Pirates",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 56,
+    "datum": "2027-03-04",
+    "heim": "ERC Bergfeld",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 56,
+    "datum": "2027-03-04",
+    "heim": "Halbrook Hawks",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 56,
+    "datum": "2027-03-04",
+    "heim": "Tarnmouth Tide",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 57,
+    "datum": "2027-03-05",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 57,
+    "datum": "2027-03-05",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 57,
+    "datum": "2027-03-05",
+    "heim": "Skarvik Frost",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 57,
+    "datum": "2027-03-05",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 57,
+    "datum": "2027-03-05",
+    "heim": "Candlewick HC",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 57,
+    "datum": "2027-03-05",
+    "heim": "Kilbrannan Stags",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 57,
+    "datum": "2027-03-05",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 57,
+    "datum": "2027-03-05",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 58,
+    "datum": "2027-03-07",
+    "heim": "EC Hohenstein",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 58,
+    "datum": "2027-03-07",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 58,
+    "datum": "2027-03-07",
+    "heim": "Corrbridge Blades",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 58,
+    "datum": "2027-03-07",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 58,
+    "datum": "2027-03-07",
+    "heim": "Port Lismore Pirates",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 58,
+    "datum": "2027-03-07",
+    "heim": "ERC Bergfeld",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 58,
+    "datum": "2027-03-07",
+    "heim": "Halbrook Hawks",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 58,
+    "datum": "2027-03-07",
+    "heim": "Tarnmouth Tide",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 59,
+    "datum": "2027-03-12",
+    "heim": "EC Hohenstein",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 59,
+    "datum": "2027-03-12",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 59,
+    "datum": "2027-03-12",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 59,
+    "datum": "2027-03-12",
+    "heim": "Skarvik Frost",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 59,
+    "datum": "2027-03-12",
+    "heim": "Kilbrannan Stags",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 59,
+    "datum": "2027-03-12",
+    "heim": "Candlewick HC",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 59,
+    "datum": "2027-03-12",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 59,
+    "datum": "2027-03-12",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 60,
+    "datum": "2027-03-14",
+    "heim": "EC Hohenstein",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 60,
+    "datum": "2027-03-14",
+    "heim": "Port Lismore Pirates",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 60,
+    "datum": "2027-03-14",
+    "heim": "Candlewick HC",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 60,
+    "datum": "2027-03-14",
+    "heim": "Corrbridge Blades",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 60,
+    "datum": "2027-03-14",
+    "heim": "Skarvik Frost",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 60,
+    "datum": "2027-03-14",
+    "heim": "Stonehaven Kings",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 60,
+    "datum": "2027-03-14",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 60,
+    "datum": "2027-03-14",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Fort Bellamy Voyageurs"
+   }
+  ],
+  "pausen": {
+   "november": [
+    "2026-11-02",
+    "2026-11-08"
+   ],
+   "februar": [
+    "2027-02-08",
+    "2027-02-14"
+   ]
+  },
+  "freiluft": "2027-02-21"
+ },
+ "2027/28": {
+  "spiele": [
+   {
+    "spieltag": 1,
+    "datum": "2027-09-17",
+    "heim": "EC Hohenstein",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-09-17",
+    "heim": "Halbrook Hawks",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-09-17",
+    "heim": "Skarvik Frost",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-09-17",
+    "heim": "Port Lismore Pirates",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-09-17",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-09-17",
+    "heim": "Corrbridge Blades",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-09-17",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-09-17",
+    "heim": "Stonehaven Kings",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-09-19",
+    "heim": "Port Lismore Pirates",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-09-19",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-09-19",
+    "heim": "Corrbridge Blades",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-09-19",
+    "heim": "Candlewick HC",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-09-19",
+    "heim": "Stonehaven Kings",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-09-19",
+    "heim": "Skarvik Frost",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-09-19",
+    "heim": "HC Val d'Orsenne",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-09-19",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-09-24",
+    "heim": "Corrbridge Blades",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-09-24",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-09-24",
+    "heim": "Stonehaven Kings",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-09-24",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-09-24",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-09-24",
+    "heim": "Candlewick HC",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-09-24",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-09-24",
+    "heim": "Skarvik Frost",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-26",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-26",
+    "heim": "HC Val d'Orsenne",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-26",
+    "heim": "ERC Bergfeld",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-26",
+    "heim": "Stonehaven Kings",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-26",
+    "heim": "Tarnmouth Tide",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-26",
+    "heim": "Corrbridge Blades",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-26",
+    "heim": "Halbrook Hawks",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-26",
+    "heim": "Port Lismore Pirates",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-09-30",
+    "heim": "EC Hohenstein",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-09-30",
+    "heim": "Skarvik Frost",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-09-30",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-09-30",
+    "heim": "Candlewick HC",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-09-30",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-09-30",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-09-30",
+    "heim": "Kilbrannan Stags",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-09-30",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-10-01",
+    "heim": "EC Hohenstein",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-10-01",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-10-01",
+    "heim": "Tarnmouth Tide",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-10-01",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-10-01",
+    "heim": "ERC Bergfeld",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-10-01",
+    "heim": "Kilbrannan Stags",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-10-01",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-10-01",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-10-03",
+    "heim": "Tarnmouth Tide",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-10-03",
+    "heim": "Skarvik Frost",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-10-03",
+    "heim": "Halbrook Hawks",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-10-03",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-10-03",
+    "heim": "Port Lismore Pirates",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-10-03",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-10-03",
+    "heim": "Corrbridge Blades",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-10-03",
+    "heim": "Stonehaven Kings",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-05",
+    "heim": "EC Hohenstein",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-05",
+    "heim": "Stonehaven Kings",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-05",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-05",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-05",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-05",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-05",
+    "heim": "Candlewick HC",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-05",
+    "heim": "Skarvik Frost",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-10-08",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-10-08",
+    "heim": "Stonehaven Kings",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-10-08",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-10-08",
+    "heim": "Corrbridge Blades",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-10-08",
+    "heim": "ERC Bergfeld",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-10-08",
+    "heim": "Port Lismore Pirates",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-10-08",
+    "heim": "Tarnmouth Tide",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-10-08",
+    "heim": "Halbrook Hawks",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-10-10",
+    "heim": "EC Hohenstein",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-10-10",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-10-10",
+    "heim": "Halbrook Hawks",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-10-10",
+    "heim": "Kilbrannan Stags",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-10-10",
+    "heim": "Tarnmouth Tide",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-10-10",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-10-10",
+    "heim": "ERC Bergfeld",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-10-10",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-10-15",
+    "heim": "EC Hohenstein",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-10-15",
+    "heim": "Port Lismore Pirates",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-10-15",
+    "heim": "Candlewick HC",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-10-15",
+    "heim": "Corrbridge Blades",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-10-15",
+    "heim": "Skarvik Frost",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-10-15",
+    "heim": "Stonehaven Kings",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-10-15",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-10-15",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-10-17",
+    "heim": "Kilbrannan Stags",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-10-17",
+    "heim": "Corrbridge Blades",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-10-17",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-10-17",
+    "heim": "Port Lismore Pirates",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-10-17",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-10-17",
+    "heim": "Halbrook Hawks",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-10-17",
+    "heim": "ERC Bergfeld",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-10-17",
+    "heim": "Tarnmouth Tide",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-10-19",
+    "heim": "EC Hohenstein",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-10-19",
+    "heim": "Candlewick HC",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-10-19",
+    "heim": "ERC Bergfeld",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-10-19",
+    "heim": "Glenrowan Highlanders",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-10-19",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-10-19",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-10-19",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-10-19",
+    "heim": "Kilbrannan Stags",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-10-22",
+    "heim": "EC Hohenstein",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-10-22",
+    "heim": "Tarnmouth Tide",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-10-22",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-10-22",
+    "heim": "Halbrook Hawks",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-10-22",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-10-22",
+    "heim": "Port Lismore Pirates",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-10-22",
+    "heim": "Stonehaven Kings",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-10-22",
+    "heim": "Corrbridge Blades",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-10-24",
+    "heim": "ERC Bergfeld",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-10-24",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-10-24",
+    "heim": "Tarnmouth Tide",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-10-24",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-10-24",
+    "heim": "Halbrook Hawks",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-10-24",
+    "heim": "Stonehaven Kings",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-10-24",
+    "heim": "Port Lismore Pirates",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-10-24",
+    "heim": "Corrbridge Blades",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-10-28",
+    "heim": "EC Hohenstein",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-10-28",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-10-28",
+    "heim": "Stonehaven Kings",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-10-28",
+    "heim": "ERC Bergfeld",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-10-28",
+    "heim": "Corrbridge Blades",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-10-28",
+    "heim": "Tarnmouth Tide",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-10-28",
+    "heim": "Port Lismore Pirates",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-10-28",
+    "heim": "Halbrook Hawks",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-10-29",
+    "heim": "EC Hohenstein",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-10-29",
+    "heim": "Candlewick HC",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-10-29",
+    "heim": "ERC Bergfeld",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-10-29",
+    "heim": "Glenrowan Highlanders",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-10-29",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-10-29",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-10-29",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-10-29",
+    "heim": "Kilbrannan Stags",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-10-31",
+    "heim": "EC Hohenstein",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-10-31",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-10-31",
+    "heim": "Halbrook Hawks",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-10-31",
+    "heim": "Kilbrannan Stags",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-10-31",
+    "heim": "Tarnmouth Tide",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-10-31",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-10-31",
+    "heim": "ERC Bergfeld",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-10-31",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-11-05",
+    "heim": "EC Hohenstein",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-11-05",
+    "heim": "Corrbridge Blades",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-11-05",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-11-05",
+    "heim": "Stonehaven Kings",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-11-05",
+    "heim": "Candlewick HC",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-11-05",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-11-05",
+    "heim": "Skarvik Frost",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-11-05",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-11-07",
+    "heim": "EC Hohenstein",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-11-07",
+    "heim": "Stonehaven Kings",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-11-07",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-11-07",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-11-07",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-11-07",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-11-07",
+    "heim": "Candlewick HC",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-11-07",
+    "heim": "Skarvik Frost",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-11-16",
+    "heim": "Kilbrannan Stags",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-11-16",
+    "heim": "Corrbridge Blades",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-11-16",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-11-16",
+    "heim": "Port Lismore Pirates",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-11-16",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-11-16",
+    "heim": "Halbrook Hawks",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-11-16",
+    "heim": "ERC Bergfeld",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-11-16",
+    "heim": "Tarnmouth Tide",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-11-19",
+    "heim": "EC Hohenstein",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-11-19",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-11-19",
+    "heim": "Stonehaven Kings",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-11-19",
+    "heim": "ERC Bergfeld",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-11-19",
+    "heim": "Corrbridge Blades",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-11-19",
+    "heim": "Tarnmouth Tide",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-11-19",
+    "heim": "Port Lismore Pirates",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-11-19",
+    "heim": "Halbrook Hawks",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-11-21",
+    "heim": "Glenrowan Highlanders",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-11-21",
+    "heim": "Halbrook Hawks",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-11-21",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-11-21",
+    "heim": "Tarnmouth Tide",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-11-21",
+    "heim": "Kilbrannan Stags",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-11-21",
+    "heim": "ERC Bergfeld",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-11-21",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-11-21",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-11-26",
+    "heim": "Stonehaven Kings",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-11-26",
+    "heim": "Kilbrannan Stags",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-11-26",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-11-26",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-11-26",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-11-26",
+    "heim": "Glenrowan Highlanders",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-11-26",
+    "heim": "Skarvik Frost",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-11-26",
+    "heim": "Candlewick HC",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-11-28",
+    "heim": "Candlewick HC",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-11-28",
+    "heim": "Tarnmouth Tide",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-11-28",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-11-28",
+    "heim": "ERC Bergfeld",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-11-28",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-11-28",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-11-28",
+    "heim": "Kilbrannan Stags",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-11-28",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-11-30",
+    "heim": "Glenrowan Highlanders",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-11-30",
+    "heim": "Halbrook Hawks",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-11-30",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-11-30",
+    "heim": "Tarnmouth Tide",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-11-30",
+    "heim": "Kilbrannan Stags",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-11-30",
+    "heim": "ERC Bergfeld",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-11-30",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-11-30",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-12-03",
+    "heim": "EC Hohenstein",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-12-03",
+    "heim": "Kilbrannan Stags",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-12-03",
+    "heim": "Port Lismore Pirates",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-12-03",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-12-03",
+    "heim": "Halbrook Hawks",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-12-03",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-12-03",
+    "heim": "Tarnmouth Tide",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-12-03",
+    "heim": "ERC Bergfeld",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-12-05",
+    "heim": "Tarnmouth Tide",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-12-05",
+    "heim": "Skarvik Frost",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-12-05",
+    "heim": "Halbrook Hawks",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-12-05",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-12-05",
+    "heim": "Port Lismore Pirates",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-12-05",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-12-05",
+    "heim": "Corrbridge Blades",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-12-05",
+    "heim": "Stonehaven Kings",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-12-09",
+    "heim": "EC Hohenstein",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-12-09",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-12-09",
+    "heim": "Kilbrannan Stags",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-12-09",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-12-09",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-12-09",
+    "heim": "Skarvik Frost",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-12-09",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-12-09",
+    "heim": "Candlewick HC",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-12-10",
+    "heim": "Candlewick HC",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-12-10",
+    "heim": "Tarnmouth Tide",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-12-10",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-12-10",
+    "heim": "ERC Bergfeld",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-12-10",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-12-10",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-12-10",
+    "heim": "Kilbrannan Stags",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-12-10",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 31,
+    "datum": "2027-12-17",
+    "heim": "EC Hohenstein",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 31,
+    "datum": "2027-12-17",
+    "heim": "Halbrook Hawks",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 31,
+    "datum": "2027-12-17",
+    "heim": "Skarvik Frost",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 31,
+    "datum": "2027-12-17",
+    "heim": "Port Lismore Pirates",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 31,
+    "datum": "2027-12-17",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 31,
+    "datum": "2027-12-17",
+    "heim": "Corrbridge Blades",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 31,
+    "datum": "2027-12-17",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 31,
+    "datum": "2027-12-17",
+    "heim": "Stonehaven Kings",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 32,
+    "datum": "2027-12-19",
+    "heim": "Port Lismore Pirates",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 32,
+    "datum": "2027-12-19",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 32,
+    "datum": "2027-12-19",
+    "heim": "Corrbridge Blades",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 32,
+    "datum": "2027-12-19",
+    "heim": "Candlewick HC",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 32,
+    "datum": "2027-12-19",
+    "heim": "Stonehaven Kings",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 32,
+    "datum": "2027-12-19",
+    "heim": "Skarvik Frost",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 32,
+    "datum": "2027-12-19",
+    "heim": "HC Val d'Orsenne",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 32,
+    "datum": "2027-12-19",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 33,
+    "datum": "2027-12-23",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 33,
+    "datum": "2027-12-23",
+    "heim": "Stonehaven Kings",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 33,
+    "datum": "2027-12-23",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 33,
+    "datum": "2027-12-23",
+    "heim": "Corrbridge Blades",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 33,
+    "datum": "2027-12-23",
+    "heim": "ERC Bergfeld",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 33,
+    "datum": "2027-12-23",
+    "heim": "Port Lismore Pirates",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 33,
+    "datum": "2027-12-23",
+    "heim": "Tarnmouth Tide",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 33,
+    "datum": "2027-12-23",
+    "heim": "Halbrook Hawks",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 34,
+    "datum": "2027-12-28",
+    "heim": "EC Hohenstein",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 34,
+    "datum": "2027-12-28",
+    "heim": "Tarnmouth Tide",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 34,
+    "datum": "2027-12-28",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 34,
+    "datum": "2027-12-28",
+    "heim": "Halbrook Hawks",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 34,
+    "datum": "2027-12-28",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 34,
+    "datum": "2027-12-28",
+    "heim": "Port Lismore Pirates",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 34,
+    "datum": "2027-12-28",
+    "heim": "Stonehaven Kings",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 34,
+    "datum": "2027-12-28",
+    "heim": "Corrbridge Blades",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 35,
+    "datum": "2027-12-31",
+    "heim": "Halbrook Hawks",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 35,
+    "datum": "2027-12-31",
+    "heim": "Candlewick HC",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 35,
+    "datum": "2027-12-31",
+    "heim": "Port Lismore Pirates",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 35,
+    "datum": "2027-12-31",
+    "heim": "Skarvik Frost",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 35,
+    "datum": "2027-12-31",
+    "heim": "Corrbridge Blades",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 35,
+    "datum": "2027-12-31",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 35,
+    "datum": "2027-12-31",
+    "heim": "Stonehaven Kings",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 35,
+    "datum": "2027-12-31",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 36,
+    "datum": "2028-01-02",
+    "heim": "EC Hohenstein",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 36,
+    "datum": "2028-01-02",
+    "heim": "Kilbrannan Stags",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 36,
+    "datum": "2028-01-02",
+    "heim": "Port Lismore Pirates",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 36,
+    "datum": "2028-01-02",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 36,
+    "datum": "2028-01-02",
+    "heim": "Halbrook Hawks",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 36,
+    "datum": "2028-01-02",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 36,
+    "datum": "2028-01-02",
+    "heim": "Tarnmouth Tide",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 36,
+    "datum": "2028-01-02",
+    "heim": "ERC Bergfeld",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 37,
+    "datum": "2028-01-07",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 37,
+    "datum": "2028-01-07",
+    "heim": "Port Lismore Pirates",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 37,
+    "datum": "2028-01-07",
+    "heim": "Kilbrannan Stags",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 37,
+    "datum": "2028-01-07",
+    "heim": "Halbrook Hawks",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 37,
+    "datum": "2028-01-07",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 37,
+    "datum": "2028-01-07",
+    "heim": "Tarnmouth Tide",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 37,
+    "datum": "2028-01-07",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 37,
+    "datum": "2028-01-07",
+    "heim": "ERC Bergfeld",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 38,
+    "datum": "2028-01-09",
+    "heim": "EC Hohenstein",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 38,
+    "datum": "2028-01-09",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 38,
+    "datum": "2028-01-09",
+    "heim": "Kilbrannan Stags",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 38,
+    "datum": "2028-01-09",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 38,
+    "datum": "2028-01-09",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 38,
+    "datum": "2028-01-09",
+    "heim": "Skarvik Frost",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 38,
+    "datum": "2028-01-09",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 38,
+    "datum": "2028-01-09",
+    "heim": "Candlewick HC",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 39,
+    "datum": "2028-01-11",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 39,
+    "datum": "2028-01-11",
+    "heim": "HC Val d'Orsenne",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 39,
+    "datum": "2028-01-11",
+    "heim": "ERC Bergfeld",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 39,
+    "datum": "2028-01-11",
+    "heim": "Stonehaven Kings",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 39,
+    "datum": "2028-01-11",
+    "heim": "Tarnmouth Tide",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 39,
+    "datum": "2028-01-11",
+    "heim": "Corrbridge Blades",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 39,
+    "datum": "2028-01-11",
+    "heim": "Halbrook Hawks",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 39,
+    "datum": "2028-01-11",
+    "heim": "Port Lismore Pirates",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 40,
+    "datum": "2028-01-14",
+    "heim": "Stonehaven Kings",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 40,
+    "datum": "2028-01-14",
+    "heim": "Kilbrannan Stags",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 40,
+    "datum": "2028-01-14",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 40,
+    "datum": "2028-01-14",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 40,
+    "datum": "2028-01-14",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 40,
+    "datum": "2028-01-14",
+    "heim": "Glenrowan Highlanders",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 40,
+    "datum": "2028-01-14",
+    "heim": "Skarvik Frost",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 40,
+    "datum": "2028-01-14",
+    "heim": "Candlewick HC",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 41,
+    "datum": "2028-01-16",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 41,
+    "datum": "2028-01-16",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 41,
+    "datum": "2028-01-16",
+    "heim": "Skarvik Frost",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 41,
+    "datum": "2028-01-16",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 41,
+    "datum": "2028-01-16",
+    "heim": "Candlewick HC",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 41,
+    "datum": "2028-01-16",
+    "heim": "Kilbrannan Stags",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 41,
+    "datum": "2028-01-16",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 41,
+    "datum": "2028-01-16",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 42,
+    "datum": "2028-01-20",
+    "heim": "EC Hohenstein",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 42,
+    "datum": "2028-01-20",
+    "heim": "ERC Bergfeld",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 42,
+    "datum": "2028-01-20",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 42,
+    "datum": "2028-01-20",
+    "heim": "Tarnmouth Tide",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 42,
+    "datum": "2028-01-20",
+    "heim": "Stonehaven Kings",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 42,
+    "datum": "2028-01-20",
+    "heim": "Halbrook Hawks",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 42,
+    "datum": "2028-01-20",
+    "heim": "Corrbridge Blades",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 42,
+    "datum": "2028-01-20",
+    "heim": "Port Lismore Pirates",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 43,
+    "datum": "2028-01-21",
+    "heim": "ERC Bergfeld",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 43,
+    "datum": "2028-01-21",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 43,
+    "datum": "2028-01-21",
+    "heim": "Tarnmouth Tide",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 43,
+    "datum": "2028-01-21",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 43,
+    "datum": "2028-01-21",
+    "heim": "Halbrook Hawks",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 43,
+    "datum": "2028-01-21",
+    "heim": "Stonehaven Kings",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 43,
+    "datum": "2028-01-21",
+    "heim": "Port Lismore Pirates",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 43,
+    "datum": "2028-01-21",
+    "heim": "Corrbridge Blades",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 44,
+    "datum": "2028-01-23",
+    "heim": "EC Hohenstein",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 44,
+    "datum": "2028-01-23",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 44,
+    "datum": "2028-01-23",
+    "heim": "Tarnmouth Tide",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 44,
+    "datum": "2028-01-23",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 44,
+    "datum": "2028-01-23",
+    "heim": "ERC Bergfeld",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 44,
+    "datum": "2028-01-23",
+    "heim": "Kilbrannan Stags",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 44,
+    "datum": "2028-01-23",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 44,
+    "datum": "2028-01-23",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 45,
+    "datum": "2028-01-28",
+    "heim": "EC Hohenstein",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 45,
+    "datum": "2028-01-28",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 45,
+    "datum": "2028-01-28",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 45,
+    "datum": "2028-01-28",
+    "heim": "Skarvik Frost",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 45,
+    "datum": "2028-01-28",
+    "heim": "Kilbrannan Stags",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 45,
+    "datum": "2028-01-28",
+    "heim": "Candlewick HC",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 45,
+    "datum": "2028-01-28",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 45,
+    "datum": "2028-01-28",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 46,
+    "datum": "2028-01-30",
+    "heim": "Corrbridge Blades",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 46,
+    "datum": "2028-01-30",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 46,
+    "datum": "2028-01-30",
+    "heim": "Stonehaven Kings",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 46,
+    "datum": "2028-01-30",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 46,
+    "datum": "2028-01-30",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 46,
+    "datum": "2028-01-30",
+    "heim": "Candlewick HC",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 46,
+    "datum": "2028-01-30",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 46,
+    "datum": "2028-01-30",
+    "heim": "Skarvik Frost",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 47,
+    "datum": "2028-02-03",
+    "heim": "Skarvik Frost",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 47,
+    "datum": "2028-02-03",
+    "heim": "ERC Bergfeld",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 47,
+    "datum": "2028-02-03",
+    "heim": "Candlewick HC",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 47,
+    "datum": "2028-02-03",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 47,
+    "datum": "2028-02-03",
+    "heim": "Glenrowan Highlanders",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 47,
+    "datum": "2028-02-03",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 47,
+    "datum": "2028-02-03",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 47,
+    "datum": "2028-02-03",
+    "heim": "Kilbrannan Stags",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 48,
+    "datum": "2028-02-04",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 48,
+    "datum": "2028-02-04",
+    "heim": "Port Lismore Pirates",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 48,
+    "datum": "2028-02-04",
+    "heim": "Kilbrannan Stags",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 48,
+    "datum": "2028-02-04",
+    "heim": "Halbrook Hawks",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 48,
+    "datum": "2028-02-04",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 48,
+    "datum": "2028-02-04",
+    "heim": "Tarnmouth Tide",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 48,
+    "datum": "2028-02-04",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 48,
+    "datum": "2028-02-04",
+    "heim": "ERC Bergfeld",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 49,
+    "datum": "2028-02-06",
+    "heim": "Skarvik Frost",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 49,
+    "datum": "2028-02-06",
+    "heim": "ERC Bergfeld",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 49,
+    "datum": "2028-02-06",
+    "heim": "Candlewick HC",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 49,
+    "datum": "2028-02-06",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 49,
+    "datum": "2028-02-06",
+    "heim": "Glenrowan Highlanders",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 49,
+    "datum": "2028-02-06",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 49,
+    "datum": "2028-02-06",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 49,
+    "datum": "2028-02-06",
+    "heim": "Kilbrannan Stags",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 50,
+    "datum": "2028-02-18",
+    "heim": "HC Val d'Orsenne",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 50,
+    "datum": "2028-02-18",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 50,
+    "datum": "2028-02-18",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 50,
+    "datum": "2028-02-18",
+    "heim": "Kilbrannan Stags",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 50,
+    "datum": "2028-02-18",
+    "heim": "Skarvik Frost",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 50,
+    "datum": "2028-02-18",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 50,
+    "datum": "2028-02-18",
+    "heim": "Candlewick HC",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 50,
+    "datum": "2028-02-18",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 51,
+    "datum": "2028-02-20",
+    "heim": "EC Hohenstein",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 51,
+    "datum": "2028-02-20",
+    "heim": "ERC Bergfeld",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 51,
+    "datum": "2028-02-20",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 51,
+    "datum": "2028-02-20",
+    "heim": "Tarnmouth Tide",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 51,
+    "datum": "2028-02-20",
+    "heim": "Stonehaven Kings",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 51,
+    "datum": "2028-02-20",
+    "heim": "Halbrook Hawks",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 51,
+    "datum": "2028-02-20",
+    "heim": "Corrbridge Blades",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 51,
+    "datum": "2028-02-20",
+    "heim": "Port Lismore Pirates",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 52,
+    "datum": "2028-02-22",
+    "heim": "HC Val d'Orsenne",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 52,
+    "datum": "2028-02-22",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 52,
+    "datum": "2028-02-22",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 52,
+    "datum": "2028-02-22",
+    "heim": "Kilbrannan Stags",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 52,
+    "datum": "2028-02-22",
+    "heim": "Skarvik Frost",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 52,
+    "datum": "2028-02-22",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 52,
+    "datum": "2028-02-22",
+    "heim": "Candlewick HC",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 52,
+    "datum": "2028-02-22",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 53,
+    "datum": "2028-02-25",
+    "heim": "EC Hohenstein",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 53,
+    "datum": "2028-02-25",
+    "heim": "Corrbridge Blades",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 53,
+    "datum": "2028-02-25",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 53,
+    "datum": "2028-02-25",
+    "heim": "Stonehaven Kings",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 53,
+    "datum": "2028-02-25",
+    "heim": "Candlewick HC",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 53,
+    "datum": "2028-02-25",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 53,
+    "datum": "2028-02-25",
+    "heim": "Skarvik Frost",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 53,
+    "datum": "2028-02-25",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 54,
+    "datum": "2028-02-27",
+    "heim": "EC Hohenstein",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 54,
+    "datum": "2028-02-27",
+    "heim": "Skarvik Frost",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 54,
+    "datum": "2028-02-27",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 54,
+    "datum": "2028-02-27",
+    "heim": "Candlewick HC",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 54,
+    "datum": "2028-02-27",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 54,
+    "datum": "2028-02-27",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 54,
+    "datum": "2028-02-27",
+    "heim": "Kilbrannan Stags",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 54,
+    "datum": "2028-02-27",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 55,
+    "datum": "2028-03-02",
+    "heim": "EC Hohenstein",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 55,
+    "datum": "2028-03-02",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 55,
+    "datum": "2028-03-02",
+    "heim": "Corrbridge Blades",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 55,
+    "datum": "2028-03-02",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 55,
+    "datum": "2028-03-02",
+    "heim": "Port Lismore Pirates",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 55,
+    "datum": "2028-03-02",
+    "heim": "ERC Bergfeld",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 55,
+    "datum": "2028-03-02",
+    "heim": "Halbrook Hawks",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 55,
+    "datum": "2028-03-02",
+    "heim": "Tarnmouth Tide",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 56,
+    "datum": "2028-03-03",
+    "heim": "Halbrook Hawks",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 56,
+    "datum": "2028-03-03",
+    "heim": "Candlewick HC",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 56,
+    "datum": "2028-03-03",
+    "heim": "Port Lismore Pirates",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 56,
+    "datum": "2028-03-03",
+    "heim": "Skarvik Frost",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 56,
+    "datum": "2028-03-03",
+    "heim": "Corrbridge Blades",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 56,
+    "datum": "2028-03-03",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 56,
+    "datum": "2028-03-03",
+    "heim": "Stonehaven Kings",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 56,
+    "datum": "2028-03-03",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 57,
+    "datum": "2028-03-05",
+    "heim": "EC Hohenstein",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 57,
+    "datum": "2028-03-05",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 57,
+    "datum": "2028-03-05",
+    "heim": "Corrbridge Blades",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 57,
+    "datum": "2028-03-05",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 57,
+    "datum": "2028-03-05",
+    "heim": "Port Lismore Pirates",
+    "gast": "EHC Kaltenbrunn"
+   },
+   {
+    "spieltag": 57,
+    "datum": "2028-03-05",
+    "heim": "ERC Bergfeld",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 57,
+    "datum": "2028-03-05",
+    "heim": "Halbrook Hawks",
+    "gast": "Skarvik Frost"
+   },
+   {
+    "spieltag": 57,
+    "datum": "2028-03-05",
+    "heim": "Tarnmouth Tide",
+    "gast": "Candlewick HC"
+   },
+   {
+    "spieltag": 58,
+    "datum": "2028-03-10",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "EC Hohenstein"
+   },
+   {
+    "spieltag": 58,
+    "datum": "2028-03-10",
+    "heim": "Fort Bellamy Voyageurs",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 58,
+    "datum": "2028-03-10",
+    "heim": "Skarvik Frost",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 58,
+    "datum": "2028-03-10",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 58,
+    "datum": "2028-03-10",
+    "heim": "Candlewick HC",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 58,
+    "datum": "2028-03-10",
+    "heim": "Kilbrannan Stags",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 58,
+    "datum": "2028-03-10",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 58,
+    "datum": "2028-03-10",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 59,
+    "datum": "2028-03-12",
+    "heim": "EC Hohenstein",
+    "gast": "Fort Bellamy Voyageurs"
+   },
+   {
+    "spieltag": 59,
+    "datum": "2028-03-12",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "HC Val d'Orsenne"
+   },
+   {
+    "spieltag": 59,
+    "datum": "2028-03-12",
+    "heim": "Saint-Aldric Voltigeurs",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 59,
+    "datum": "2028-03-12",
+    "heim": "Skarvik Frost",
+    "gast": "Stonehaven Kings"
+   },
+   {
+    "spieltag": 59,
+    "datum": "2028-03-12",
+    "heim": "Kilbrannan Stags",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 59,
+    "datum": "2028-03-12",
+    "heim": "Candlewick HC",
+    "gast": "Corrbridge Blades"
+   },
+   {
+    "spieltag": 59,
+    "datum": "2028-03-12",
+    "heim": "Altenhafen Seewölfe",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 59,
+    "datum": "2028-03-12",
+    "heim": "Glenrowan Highlanders",
+    "gast": "Port Lismore Pirates"
+   },
+   {
+    "spieltag": 60,
+    "datum": "2028-03-16",
+    "heim": "EC Hohenstein",
+    "gast": "Glenrowan Highlanders"
+   },
+   {
+    "spieltag": 60,
+    "datum": "2028-03-16",
+    "heim": "Port Lismore Pirates",
+    "gast": "Halbrook Hawks"
+   },
+   {
+    "spieltag": 60,
+    "datum": "2028-03-16",
+    "heim": "Candlewick HC",
+    "gast": "Altenhafen Seewölfe"
+   },
+   {
+    "spieltag": 60,
+    "datum": "2028-03-16",
+    "heim": "Corrbridge Blades",
+    "gast": "Tarnmouth Tide"
+   },
+   {
+    "spieltag": 60,
+    "datum": "2028-03-16",
+    "heim": "Skarvik Frost",
+    "gast": "Kilbrannan Stags"
+   },
+   {
+    "spieltag": 60,
+    "datum": "2028-03-16",
+    "heim": "Stonehaven Kings",
+    "gast": "ERC Bergfeld"
+   },
+   {
+    "spieltag": 60,
+    "datum": "2028-03-16",
+    "heim": "EHC Kaltenbrunn",
+    "gast": "Saint-Aldric Voltigeurs"
+   },
+   {
+    "spieltag": 60,
+    "datum": "2028-03-16",
+    "heim": "HC Val d'Orsenne",
+    "gast": "Fort Bellamy Voyageurs"
+   }
+  ],
+  "pausen": {
+   "november": [
+    "2027-11-08",
+    "2027-11-14"
+   ],
+   "februar": [
+    "2028-02-07",
+    "2028-02-13"
+   ]
+  },
+  "freiluft": "2028-02-20"
+ }
+}
