@@ -279,9 +279,9 @@ Lauf über 8 Stunden, **37** Wagen in zwei Klassen: Hypercar **19**, LMGT3 **18*
 | 79 | Mercedes-AMG GT3 Evo | LMGT3 | Iron Lynx | Matteo Cressoni, Lin Hodenius, Johannes Zelger |
 | 69 | BMW M4 GT3 Evo | LMGT3 | Team WRT | Max Hesse, Anthony McIntosh, Parker Thompson |
 | 84 | BMW M4 GT3 Evo | LMGT3 | Team WRT | Jens Klingmann, Sean Gelael, Darren Leung |
-| 77 | Ford Mustang GT3 Evo | LMGT3 | Proton Competition | Ben Tuck, Eric Powell; weitere *(offen)* |
-| 88 | Ford Mustang GT3 Evo | LMGT3 | Proton Competition | Giammarco Levorato, Stefano Gattuso; weitere *(offen)* |
+| 77 | Ford Mustang GT3 Evo | LMGT3 | Proton Competition | Ben Tuck, Eric Powell, Jenson Altzman |
+| 88 | Ford Mustang GT3 Evo | LMGT3 | Proton Competition | Giammarco Levorato, Stefano Gattuso, Dennis Olsen |
 | 78 | Toyota GR GT3 | LMGT3 | Akkodis ASP Team | Tom Van Rompuy, Hadrien David, Esteban Masson |
 | 87 | Toyota GR GT3 | LMGT3 | Akkodis ASP Team | Bo Yuan, José María López, Clemens Schmid |
-| 91 | Porsche 911 GT3 R (992.2) | LMGT3 | Manthey | Klaus Bachler, Ayhancan Güven; weitere *(offen)* |
+| 91 | Porsche 911 GT3 R (992.2) | LMGT3 | Manthey | Klaus Bachler, Alex Malykhin, Joel Sturm |
 | 92 | Porsche 911 GT3 R (992.2) | LMGT3 | Manthey The Bend | Richard Lietz, Riccardo Pera, Yasser Shahin |
