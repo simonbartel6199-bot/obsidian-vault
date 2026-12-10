@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 34 Jahre · 33
 
 ## Stichworte
-- Cuprennen (Starterfelder). *(Entwurf)*
+- Cuprennen (Starterfelder)
 - Porsche 911 Cup (992.2)
 - Porsche 911 Cup
 - Privatfahrer, Firbrook

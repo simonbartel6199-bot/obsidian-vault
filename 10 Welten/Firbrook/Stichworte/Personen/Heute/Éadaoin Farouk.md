@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 30 Jahre · 22
 
 ## Stichworte
-- Cuprennen (Starterfelder). *(Entwurf)*
+- Cuprennen (Starterfelder)
 - BMW M2 Cup
 - BMW M2 Cup
 - Privatfahrerin, Candlewick

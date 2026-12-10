@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 50 Jahre · 64
 
 ## Stichworte
-- Cuprennen (Starterfelder). *(Entwurf)*
+- Cuprennen (Starterfelder)
 - BMW M2 Cup
 - BMW M2 Cup
 - Kirchacker Motorsport, Firbrook

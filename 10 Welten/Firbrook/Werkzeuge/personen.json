@@ -1697,12 +1697,12 @@
   "name": "Éadaoin Farouk",
   "alter": 30,
   "rolle": "",
-  "text": "Cuprennen (Starterfelder). *(Entwurf)*",
+  "text": "Cuprennen (Starterfelder).",
   "band": "Buch_der_Menschen_Doerfer",
-  "abschnitt": "Motorsport *(Entwurf)*",
+  "abschnitt": "Motorsport",
   "kopf": [
    "Buch der Menschen der Dörfer",
-   "Motorsport *(Entwurf)*"
+   "Motorsport"
   ],
   "zeile": 356,
   "art": "prosa"
@@ -1711,12 +1711,12 @@
   "name": "Arianwen Mahmoud",
   "alter": 56,
   "rolle": "",
-  "text": "Cuprennen (Starterfelder). *(Entwurf)*",
+  "text": "Cuprennen (Starterfelder).",
   "band": "Buch_der_Menschen_Doerfer",
-  "abschnitt": "Motorsport *(Entwurf)*",
+  "abschnitt": "Motorsport",
   "kopf": [
    "Buch der Menschen der Dörfer",
-   "Motorsport *(Entwurf)*"
+   "Motorsport"
   ],
   "zeile": 358,
   "art": "prosa"
@@ -1725,12 +1725,12 @@
   "name": "Caelan Mondschein",
   "alter": 26,
   "rolle": "",
-  "text": "Cuprennen (Starterfelder). *(Entwurf)*",
+  "text": "Cuprennen (Starterfelder).",
   "band": "Buch_der_Menschen_Doerfer",
-  "abschnitt": "Motorsport *(Entwurf)*",
+  "abschnitt": "Motorsport",
   "kopf": [
    "Buch der Menschen der Dörfer",
-   "Motorsport *(Entwurf)*"
+   "Motorsport"
   ],
   "zeile": 360,
   "art": "prosa"
@@ -8339,7 +8339,7 @@
   "name": "Verity Jacquet",
   "alter": 42,
   "rolle": "",
-  "text": "Cuprennen (Starterfelder). *(Entwurf)*",
+  "text": "Cuprennen (Starterfelder).",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Motorsport",
   "kopf": [
@@ -8353,7 +8353,7 @@
   "name": "Kynan Ducharme",
   "alter": 50,
   "rolle": "",
-  "text": "Cuprennen (Starterfelder). *(Entwurf)*",
+  "text": "Cuprennen (Starterfelder).",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Motorsport",
   "kopf": [
@@ -8367,7 +8367,7 @@
   "name": "Dara Hunt",
   "alter": 34,
   "rolle": "",
-  "text": "Cuprennen (Starterfelder). *(Entwurf)*",
+  "text": "Cuprennen (Starterfelder).",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Motorsport",
   "kopf": [
@@ -19925,10 +19925,10 @@
   "rolle": "2",
   "text": "BMW M4 GT3 · GT3 · Privatfahrer, Kilbrannan",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 93,
   "art": "zelle"
@@ -19939,10 +19939,10 @@
   "rolle": "3",
   "text": "Mercedes-AMG GT3 Evo · GT3 · Privatfahrerin, Stonehaven",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 94,
   "art": "zelle"
@@ -19953,10 +19953,10 @@
   "rolle": "4",
   "text": "Audi R8 LMS GT3 Evo II · GT3 · Privatfahrerin, Halbrook",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 95,
   "art": "zelle"
@@ -19967,10 +19967,10 @@
   "rolle": "8",
   "text": "Porsche 911 GT3 R (992.2) · GT3 · Privatfahrer, Altenhafen",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 96,
   "art": "zelle"
@@ -19981,10 +19981,10 @@
   "rolle": "14",
   "text": "Porsche 911 Cup (992.2) · Porsche 911 Cup · Kilbrannan Cup Racing, Kilbrannan",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 97,
   "art": "zelle"
@@ -19995,10 +19995,10 @@
   "rolle": "15",
   "text": "Porsche 911 Cup (992.2) · Porsche 911 Cup · Kilbrannan Cup Racing, Kilbrannan",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 98,
   "art": "zelle"
@@ -20009,10 +20009,10 @@
   "rolle": "17",
   "text": "Porsche 911 Cup (992.2) · Porsche 911 Cup · Val d'Orsenne Compétition, Val d'Orsenne",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 99,
   "art": "zelle"
@@ -20023,10 +20023,10 @@
   "rolle": "18",
   "text": "Porsche 911 Cup (992.2) · Porsche 911 Cup · Val d'Orsenne Compétition, Val d'Orsenne",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 100,
   "art": "zelle"
@@ -20037,10 +20037,10 @@
   "rolle": "22",
   "text": "BMW M2 Cup · BMW M2 Cup · Privatfahrerin, Candlewick",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 101,
   "art": "zelle"
@@ -20051,10 +20051,10 @@
   "rolle": "24",
   "text": "Audi R8 LMS GT4 · GT4 · Saint-Aldric GT4 Racing, Saint-Aldric",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 102,
   "art": "zelle"
@@ -20065,10 +20065,10 @@
   "rolle": "25",
   "text": "Audi R8 LMS GT4 · GT4 · Saint-Aldric GT4 Racing, Saint-Aldric",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 103,
   "art": "zelle"
@@ -20079,10 +20079,10 @@
   "rolle": "27",
   "text": "Ferrari 296 GT3 · GT3 · Barre Motorsport, Stonehaven",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 104,
   "art": "zelle"
@@ -20093,10 +20093,10 @@
   "rolle": "28",
   "text": "BMW M240i Racing · BMW M240i Racing · Barre Motorsport, Stonehaven",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 105,
   "art": "zelle"
@@ -20107,10 +20107,10 @@
   "rolle": "33",
   "text": "Porsche 911 Cup (992.2) · Porsche 911 Cup · Privatfahrer, Firbrook",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 106,
   "art": "zelle"
@@ -20121,10 +20121,10 @@
   "rolle": "37",
   "text": "Porsche 718 Cayman GT4 RS Clubsport · Porsche 718 Cayman GT4 RS Clubsport · Halbrook Performance, Halbrook",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 107,
   "art": "zelle"
@@ -20135,10 +20135,10 @@
   "rolle": "38",
   "text": "Porsche 718 Cayman GT4 RS Clubsport · Porsche 718 Cayman GT4 RS Clubsport · Halbrook Performance, Halbrook",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 108,
   "art": "zelle"
@@ -20149,10 +20149,10 @@
   "rolle": "41",
   "text": "BMW M240i Racing · BMW M240i Racing · Tarnmouth Motorsport, Tarnmouth",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 109,
   "art": "zelle"
@@ -20163,10 +20163,10 @@
   "rolle": "42",
   "text": "BMW M240i Racing · BMW M240i Racing · Tarnmouth Motorsport, Tarnmouth",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 110,
   "art": "zelle"
@@ -20177,10 +20177,10 @@
   "rolle": "46",
   "text": "BMW M240i Racing · BMW M240i Racing · Privatfahrerin, Saint-Aldric",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 111,
   "art": "zelle"
@@ -20191,10 +20191,10 @@
   "rolle": "47",
   "text": "BMW M4 GT4 · GT4 · Blandovika Motorsport, Glenhaven",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 112,
   "art": "zelle"
@@ -20205,10 +20205,10 @@
   "rolle": "48",
   "text": "BMW M4 GT4 · GT4 · Blandovika Motorsport, Glenhaven",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 113,
   "art": "zelle"
@@ -20219,10 +20219,10 @@
   "rolle": "55",
   "text": "BMW M2 Cup · BMW M2 Cup · Hohenstein Cup Team, Hohenstein",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 114,
   "art": "zelle"
@@ -20233,10 +20233,10 @@
   "rolle": "56",
   "text": "BMW M2 Cup · BMW M2 Cup · Hohenstein Cup Team, Hohenstein",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 115,
   "art": "zelle"
@@ -20247,10 +20247,10 @@
   "rolle": "57",
   "text": "BMW M4 GT4 · GT4 · Ellingford GT4 Team, Ellingford",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 116,
   "art": "zelle"
@@ -20261,10 +20261,10 @@
   "rolle": "58",
   "text": "BMW M4 GT4 · GT4 · Ellingford GT4 Team, Ellingford",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 117,
   "art": "zelle"
@@ -20275,10 +20275,10 @@
   "rolle": "62",
   "text": "BMW M2 Cup · BMW M2 Cup · Racing Neelville, Neelville",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 119,
   "art": "zelle"
@@ -20289,10 +20289,10 @@
   "rolle": "63",
   "text": "BMW M2 Cup · BMW M2 Cup · Kirchacker Motorsport, Firbrook",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 120,
   "art": "zelle"
@@ -20303,10 +20303,10 @@
   "rolle": "64",
   "text": "BMW M2 Cup · BMW M2 Cup · Kirchacker Motorsport, Firbrook",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 121,
   "art": "zelle"
@@ -20317,10 +20317,10 @@
   "rolle": "70",
   "text": "Porsche 911 Cup (992.2) · Porsche 911 Cup · Port Lismore Racing, Port Lismore",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 122,
   "art": "zelle"
@@ -20331,10 +20331,10 @@
   "rolle": "71",
   "text": "Porsche 911 Cup (992.2) · Porsche 911 Cup · Port Lismore Racing, Port Lismore",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 123,
   "art": "zelle"
@@ -20345,10 +20345,10 @@
   "rolle": "77",
   "text": "Porsche 718 Cayman GT4 RS Clubsport · Porsche 718 Cayman GT4 RS Clubsport · Privatfahrer, Ellingford",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 124,
   "art": "zelle"
@@ -20359,10 +20359,10 @@
   "rolle": "81",
   "text": "Porsche 718 Cayman GT4 RS Clubsport · Porsche 718 Cayman GT4 RS Clubsport · Glenrowan Clubsport, Glenrowan",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 125,
   "art": "zelle"
@@ -20373,10 +20373,10 @@
   "rolle": "82",
   "text": "Porsche 718 Cayman GT4 RS Clubsport · Porsche 718 Cayman GT4 RS Clubsport · Glenrowan Clubsport, Glenrowan",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 126,
   "art": "zelle"
@@ -20387,10 +20387,10 @@
   "rolle": "86",
   "text": "Audi R8 LMS GT4 · GT4 · Privatfahrerin, Glenrowan",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 127,
   "art": "zelle"
@@ -20401,10 +20401,10 @@
   "rolle": "87",
   "text": "Audi R8 LMS GT4 · GT4 · Privatfahrer, Corrbridge",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 128,
   "art": "zelle"
@@ -20415,10 +20415,10 @@
   "rolle": "91",
   "text": "Porsche 911 Cup (992.2) · Porsche 911 Cup · Durand Cup Racing, Fort Bellamy",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 129,
   "art": "zelle"
@@ -20429,10 +20429,10 @@
   "rolle": "92",
   "text": "Porsche 718 Cayman GT4 RS Clubsport · Porsche 718 Cayman GT4 RS Clubsport · Durand Cup Racing, Fort Bellamy",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 130,
   "art": "zelle"
@@ -20443,10 +20443,10 @@
   "rolle": "95",
   "text": "BMW M240i Racing · BMW M240i Racing · Corrbridge Racing, Corrbridge",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 131,
   "art": "zelle"
@@ -20457,10 +20457,10 @@
   "rolle": "96",
   "text": "BMW M240i Racing · BMW M240i Racing · Corrbridge Racing, Corrbridge",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 4 · Cuprennen *(Entwurf)*"
+   "Kapitel 4 · Cuprennen"
   ],
   "zeile": 132,
   "art": "zelle"
@@ -29275,7 +29275,7 @@
   "name": "Émy Hirsch",
   "alter": 33,
   "rolle": "Fahrerin, Startnummer 91, Porsche 911 Cup (992.2)",
-  "text": "*(Entwurf)* — Pilotin bei einer Fluggesellschaft; plant jedes Rennwochenende um ihren Dienstplan herum und fährt mit der Ruhe einer Landung bei Seitenwind. Will einmal ein Rennen der großen Serien am Ring fahren.",
+  "text": "Pilotin bei einer Fluggesellschaft; plant jedes Rennwochenende um ihren Dienstplan herum und fährt mit der Ruhe einer Landung bei Seitenwind. Will einmal ein Rennen der großen Serien am Ring fahren.",
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "4.3 · Durand Cup Racing, Fort Bellamy",
   "kopf": [

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Porsche 911 Cup (992.2)
 - Porsche 911 Cup
 - Durand Cup Racing, Fort Bellamy
-- *(Entwurf)* — Pilotin bei einer Fluggesellschaft; plant jedes Rennwochenende um ihren Dienstplan herum und fährt mit der Ruhe einer Landung bei Seitenwind
+- Pilotin bei einer Fluggesellschaft; plant jedes Rennwochenende um ihren Dienstplan herum und fährt mit der Ruhe einer Landung bei Seitenwind
 - Will einmal ein Rennen der großen Serien am Ring fahren
 
 ## Verbunden mit

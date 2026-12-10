@@ -29,7 +29,7 @@
 |---|---|
 | Formelserie | **16** |
 | Tourenwagen | **18** |
-| Cuprennen | **40** *(Entwurf)* |
+| Cuprennen | **40** |
 | Historisches Rennen | **40** |
 | IMSA | *(offen)* |
 | WEC | *(offen)* |
@@ -84,7 +84,7 @@ Alle Wagen nach den Regeln der TCR.
 | 71 | Peugeot 308 TCR | Ellingford Racing, Ellingford | Chaim Samuel (32) |
 | 88 | Honda Civic Type R TCR | Privatfahrer, Tarnmouth | Kadidja Akana (38) |
 
-## Kapitel 4 · Cuprennen *(Entwurf)*
+## Kapitel 4 · Cuprennen
 
 Mehrere Klassen in einem Rennen.
 

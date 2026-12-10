@@ -1371,8 +1371,8 @@ Carlisle sagt an, Bianchi plant, Trainer holt die Jugend auf den Nebenplatz, und
 
 **Coralie Pengelly (28)** — Tourenwagen (Starterfelder).
 
-**Verity Jacquet (42)** — Cuprennen (Starterfelder). *(Entwurf)*
+**Verity Jacquet (42)** — Cuprennen (Starterfelder).
 
-**Kynan Ducharme (50)** — Cuprennen (Starterfelder). *(Entwurf)*
+**Kynan Ducharme (50)** — Cuprennen (Starterfelder).
 
-**Dara Hunt (34)** — Cuprennen (Starterfelder). *(Entwurf)*
+**Dara Hunt (34)** — Cuprennen (Starterfelder).

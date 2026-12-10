@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 26 Jahre · 48
 
 ## Stichworte
-- Cuprennen (Starterfelder). *(Entwurf)*
+- Cuprennen (Starterfelder)
 - BMW M4 GT4
 - GT4
 - Blandovika Motorsport, Glenhaven

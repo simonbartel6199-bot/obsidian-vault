@@ -32,7 +32,7 @@
 |---|---|---|---|
 | Formelserie | Formelwagen auf Basis der Formel 4 | eine Klasse; dazu Wertung der Neulinge in ihrer ersten Saison | zwei Rennen je **13 Runden** (75,4 km) |
 | Tourenwagen | Tourenwagen nach den Regeln der TCR | eine Klasse | zwei Rennen je **12 Runden** (69,6 km) |
-| Cuprennen | mehrere Klassen in einem Rennen | GT3 privater Teams; GT4; Porsche 911 Cup; Porsche 718 Cayman GT4 RS Clubsport; BMW M2 Cup; BMW M240i Racing *(Entwurf)* | zwei Rennen je **14 Runden** (81,2 km) für die Führenden; wer überrundet ist, wird nach Runden gewertet |
+| Cuprennen | mehrere Klassen in einem Rennen | GT3 privater Teams; GT4; Porsche 911 Cup; Porsche 718 Cayman GT4 RS Clubsport; BMW M2 Cup; BMW M240i Racing | zwei Rennen je **14 Runden** (81,2 km) für die Führenden; wer überrundet ist, wird nach Runden gewertet |
 | Historisches Rennen | Klassiker des Motorsports nach Baujahr | Sportwagen und GT bis 1965; GT 1966–1981; Tourenwagen 1966–1990 | je Klasse ein Rennen über **10 Runden** (58 km) |
 | IMSA | Sportwagen | GTP, LMP2, GTD Pro, GTD | **6 Stunden** |
 | WEC | Sportwagen | Hypercar, LMGT3 | **8 Stunden** |
