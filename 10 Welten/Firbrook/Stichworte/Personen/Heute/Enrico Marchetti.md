@@ -1,0 +1,29 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01405
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01405"]
+alter: 52
+viertel: ["[[Neelville]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Enrico Marchetti
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+52 Jahre · Trattoria Marchetti im Vereinsheim des SV · Gassen · Neelville
+
+## Stichworte
+- hat den Holzofen hinter dem Heim selbst gemauert und backt darin sonntags Brot für halb Neelville; spielt Tenorhorn in der Blaskapelle
+- Steht bei den Alten Herren im Tor und will einmal gegen die SG aus dem Kessel gewinnen. *(Entwurf)*
+
+## Verbunden mit
+- [[Neelville]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]
+- [[Ortsband_Neelville#7 · Menschen]]

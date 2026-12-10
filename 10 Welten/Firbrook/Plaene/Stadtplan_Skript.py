@@ -485,7 +485,7 @@ P = dict(gruen="#5f8a4a", hgruen="#8fa87a", wasser="#2f6b9e", kontur="#2a2622", 
          rot="#8a1216", ziegel_h="#c07a52", acker="#d6cc9c", fels="#a9a396", firn="#e9eff1")
 out = []
 # Entwurfsvermerk nur für noch offene Gegenstände (Simon, 07.12.2026: Bestätigtes trägt keinen Entwurfsvermerk)
-_ENTWURF_OFFEN = (lambda k: False)   # derzeit nichts offen; offene Gegenstände hier eintragen
+_ENTWURF_OFFEN = (lambda k: "Sportplatz" in k or "Vereinsheim SG" in k or "Vereinsheim SV" in k)   # offen: Sportplätze der Dörfer (10.12.2026)
 def _ohne_entwurf(m):
     k = m.group(0)
     if _ENTWURF_OFFEN(k): return k
@@ -5345,6 +5345,29 @@ _bs2 = _bs1 + _bt * 10; _bs3 = _bs1 - _bt * 10
 w(f'<path d="M{_bs2[0]:.1f},{_bs2[1]:.1f} L{_bs3[0]:.1f},{_bs3[1]:.1f}" stroke="#8a6a44" stroke-width="2.5"/><!-- Steg Ruderclub Firwater ca. 20 m (Entwurf) -->')
 txt(_bc[0] + 25, _bc[1] - 18, "Bootshaus Ruderclub", 11, P["schrift"], anchor="start")
 print("BOOTSHAUS", round(_bc[0]), round(_bc[1]))
+# ---- Sportplätze der Dörfer (Entwurf, 10.12.2026): je ein Platz mit Vereinsheim (Umkleiden und Gaststätte) am Dorfrand; Glenhaven Rasen, Neelville rote Erde ----
+SPORTPLAETZE = {}
+def _sportplatz(nm, cx, cy, rot, feld_l, feld_b, belag, f_belag, heim_c, heim_rot, zuf):
+    _an = rect(cx, cy, feld_l + 10, feld_b + 10, rot)
+    w(f'<path d="{poly_d(_an)}" fill="{P["hgruen"]}" fill-opacity="0.9" stroke="{P["kontur"]}" stroke-width="0.8" stroke-dasharray="4 3"/><!-- Sportplatz {nm}, Anlage ca. {feld_l + 10} x {feld_b + 10} m (Entwurf) -->')
+    _fd = rect(cx, cy, feld_l, feld_b, rot)
+    w(f'<path d="{poly_d(_fd)}" fill="{f_belag}" fill-opacity="0.9" stroke="{P["papier"]}" stroke-width="1"/><!-- Sportplatz {nm}, Spielfeld {feld_l} x {feld_b} m, {belag} (Entwurf) -->')
+    c, s = math.cos(rot), math.sin(rot)
+    _m0 = (cx - s * feld_b / 2, cy + c * feld_b / 2); _m1 = (cx + s * feld_b / 2, cy - c * feld_b / 2)
+    w(f'<line x1="{_m0[0]:.1f}" y1="{_m0[1]:.1f}" x2="{_m1[0]:.1f}" y2="{_m1[1]:.1f}" stroke="{P["papier"]}" stroke-width="0.8"/><circle cx="{cx:.1f}" cy="{cy:.1f}" r="9.15" fill="none" stroke="{P["papier"]}" stroke-width="0.8"/><!-- Sportplatz {nm}, Mittellinie und Anstoßkreis (Entwurf) -->')
+    _h = rect(heim_c[0], heim_c[1], 30, 14, heim_rot)
+    w(f'<path d="{poly_d(_h)}" fill="{P["bau"]}" stroke="{P["kontur"]}" stroke-width="0.8"/><!-- Vereinsheim {nm} 30 x 14 m: Umkleiden für Heim und Gäste, Schiedsrichterraum, Gaststätte mit Terrasse zum Platz (Entwurf) -->')
+    _z = np.asarray(zuf, float)
+    w(f'<path d="{poly_d(_z, False)}" fill="none" stroke="{P["kontur"]}" stroke-width="5" stroke-linecap="round"/><path d="{poly_d(_z, False)}" fill="none" stroke="{P["weg"]}" stroke-width="3.5" stroke-linecap="round"/><!-- Zufahrt Sportplatz {nm}, ca. {round(float(np.sum(np.hypot(*np.diff(_z, axis=0).T))))} m (Entwurf) -->')
+    txt(cx, cy - feld_b / 2 - 10, "Sportplatz", 9, P["schrift"])
+    SPORTPLAETZE[nm] = dict(mitte=[round(cx), round(cy)], hoehe=round(float(hs[int(cy / G), int(cx / G)])), heim=[round(heim_c[0]), round(heim_c[1])])
+# Glenhaven: Wiese nordöstlich des Dorfs, jenseits des Waldgürtels, nördlich der Blandovikastraße Richtung Pilgrims Pass; Platz längs West-Ost, Vereinsheim zur Straße
+_sportplatz("SG Glenhaven-Candlewick", 17764, 9885, 0.0, 105, 68, "Rasen", P["gruen"], (17764, 9945), 0.0,
+            [(17764, 9975), (17764, 9952)])
+# Neelville: Wiese nordwestlich des Dorfs am Ende der Rabengasse, Platz längs West-Ost, rote Erde (Tenne)
+_sportplatz("SV Neelville", 12965, 22255, 0.0, 100, 64, "rote Erde (Tenne)", "#b0553a", (13035, 22255), math.pi / 2,
+            [(13033, 22346), (13035, 22270)])
+print("SPORTPLAETZE", SPORTPLAETZE)
 # Hütte von Steven Krapp: genau 10 x 10 m an der Passstraße West, im Bergwald, ohne Beschriftung (Entwurf)
 _kpw = _dicht(np.asarray(PASS_W, float), 5.0)
 _kidx = [i for i in range(len(_kpw) // 2, len(_kpw) - 2) if bergwald[int(_kpw[i][1] / G), int(_kpw[i][0] / G)] > 0.5]

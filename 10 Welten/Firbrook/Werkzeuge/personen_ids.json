@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1404,
+ "naechste": 1406,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -14051,6 +14051,26 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Vorsitzender des SV Neelville; Vorsitz; Gassen"
+  },
+  {
+   "id": "FB-P-01404",
+   "seit": "2026-12-10",
+   "name": "Xenia Stavrou",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Xenia Stavrou.md",
+   "geburtsjahr": 1978,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Taverne Stavrou im Vereinsheim der SG; Hintergassen"
+  },
+  {
+   "id": "FB-P-01405",
+   "seit": "2026-12-10",
+   "name": "Enrico Marchetti",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Enrico Marchetti.md",
+   "geburtsjahr": 1974,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Trattoria Marchetti im Vereinsheim des SV; Gassen"
   }
  ],
  "weltjahr": 2026,

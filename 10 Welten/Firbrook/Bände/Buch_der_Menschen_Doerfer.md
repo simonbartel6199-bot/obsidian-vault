@@ -76,6 +76,8 @@ Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hil
 
 **Keren Gauvin (42), Vorsitzende der SG Glenhaven-Candlewick** — Vermessungstechnikerin im Bauamt der Stadt; kreidet die Linien des Platzes selbst ab, mit dem Maßband ihres Amtes. Will eine Frauenmannschaft gründen.
 
+**Xenia Stavrou (48), Taverne Stavrou im Vereinsheim der SG** — kam als junge Köchin für eine Saison in die Lodges und blieb; führt seit 2009 die Gaststätte am Sportplatz. Kocht nach jedem Heimspiel ein Blech Pastitsio für beide Mannschaften und kennt die Tabelle der Liga besser als der Trainer. Will ihre Mutter einmal zu einem Heimspiel ins Tal holen. *(Entwurf)*
+
 ### Höfe
 
 *fünf Ranches am Ortsrand mit Blockhaus, roter Scheune, Stall und Koppeln*
@@ -185,6 +187,8 @@ Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen s
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neelville, Abschnitt 2.2.*
 
 **Brice Fleury (55), Vorsitzender des SV Neelville** — Landmaschinenmechaniker; war dreißig Jahre Torwart der Reserve und mäht den Platz mit einem Traktor, den er selbst wieder aufgebaut hat. Spart für den Verein auf Flutlicht.
+
+**Enrico Marchetti (52), Trattoria Marchetti im Vereinsheim des SV** — hat den Holzofen hinter dem Heim selbst gemauert und backt darin sonntags Brot für halb Neelville; spielt Tenorhorn in der Blaskapelle. Steht bei den Alten Herren im Tor und will einmal gegen die SG aus dem Kessel gewinnen. *(Entwurf)*
 
 ### Höfe
 

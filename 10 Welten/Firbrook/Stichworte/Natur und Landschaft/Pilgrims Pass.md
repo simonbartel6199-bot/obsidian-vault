@@ -47,6 +47,7 @@ Pass, Passstraße Ost über Glenhaven · Osten, ca. 2.260 m
   - [[Gebaeudefuehrer#ST-16 · Post · B]]
   - [[Gebaeudefuehrer#ST-49 · Berggasthäuser · E]]
   - [[Gebaeudefuehrer#DK-01 · Das Bergdorf mit seinen Bauernhöfen · E]]
+  - [[Gebaeudefuehrer#DK-08 · Sportplatz mit Vereinsheim · C]]
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#4 · Die Quelle, der Weg und der Zoll]]

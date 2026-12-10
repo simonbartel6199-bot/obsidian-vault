@@ -147,6 +147,7 @@ Im Februar 1999 ist das Dorf zwei Wochen lang von der Stadt abgeschnitten; die B
 | Filiale der Sparkasse Firglen mit Geldautomat | Dorfplatz | Sparkasse Firglen, Hauptstelle am Hauptplatz |
 | Café und Restaurant | Dorfplatz (GF DK-05) | Gilles Arsenault (44) |
 | Drei Gasthäuser mit Frühstückspension | Blandovikastraße (GF DK-07) | Fiona Landry (48), Iain Doucet (60), Bryony Mercer (36) |
+| Sportplatz der SG Glenhaven-Candlewick mit Vereinsheim und Taverne Stavrou *(Entwurf)* | vor dem Dorf an der Blandovikastraße (GF DK-08) | SG: Keren Gauvin (42); Taverne: Xenia Stavrou (48) |
 | Rollende Praxis, die Dr. Valérie Côté besitzt und selbst fährt | montags und donnerstags nachmittags | Dr. Valérie Côté, Hausärztin im Versorgungszentrum Kirchacker |
 
 ### Wer die Einrichtungen führt
@@ -175,6 +176,7 @@ Hausnummern wechselseitig, links ungerade, rechts gerade, vom Dorfplatz aus aufs
 | Rathaus (DK-03) | Blandovikastraße 13 |
 | Kita | Blandovikastraße 18 |
 | Lodges der drei Gasthäuser (DK-07) | Blandovikastraße 24, 26 und 28 |
+| Sportplatz mit Vereinsheim (DK-08) *(Entwurf)* | Blandovikastraße 35 |
 | Bauernhöfe | Blandovikastraße 2 und 38, MacIvergasse 1 und 30, Schindelgasse 26 |
 
 ---
@@ -274,6 +276,7 @@ Die Menschen von Glenhaven stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Hintergassen | Niamh Snook (24), Pflegerin im Krankenhaus |
 | Hintergassen | Trevor Noseworthy (63), Straßenbahnfahrer im Ruhestand |
 | Hintergassen | Keren Gauvin (42), Vermessungstechnikerin, Vorsitzende der SG Glenhaven-Candlewick |
+| Hintergassen | Xenia Stavrou (48), Wirtin der Taverne Stavrou im Vereinsheim *(Entwurf)* |
 | Hintergassen | Lorna Tizzard (61), Quilterin |
 | Hintergassen | Brett Rowe (43), Elektriker bei den Stadtwerken |
 | Hintergassen | Gabrielle Pittman (38), Lehrerin an einer Grundschule in der Stadt |
