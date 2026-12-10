@@ -391,7 +391,7 @@ Die **Wache Nordwest** liegt mitten in Klosterbrunn am Aubry-Ring; sie erreicht 
 
 - **Apotheke am Park** an der Ó-Ceallaigh-Straße, gemeinsam geführt von **Hannah Sutherland** und **Kiana Saleh**, 33, aus der Wehr; Hannah Sutherland, 36, hat die Nachtdienste von halb Klosterbrunn im Kopf und mischt noch Salben mit Steinöl. Werktags, nachts Notdienst im Wechsel.
 - **Blumen Pendleton**; **Kira Pendleton**, 29, bindet die Sträuße für die Besucher im Krankenhaus und die Kränze für den Friedhof, im Advent die Adventskränze für die Stationen. Ab 8 Uhr, sonntags vormittags.
-- **Café am Park**; **Harriet Moorhouse**, 34, backt Scones und Kuchen für Besucher, Pflegekräfte nach dem Nachtdienst und Studierende; im Fenster sieht man die Pavillons. Ab 7 Uhr, weil der Nachtdienst um sieben endet.
+- **Café am Park**; **Harriet Moorhouse**, 34, backt Scones und Kuchen für Besucher, Pflegekräfte nach dem Nachtdienst und Studierende; im Fenster sieht man die Pavillons. Ab 6 Uhr, weil der Nachtdienst um sechs endet.
 
 ### Am Friedhof
 
@@ -498,7 +498,7 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 | Ort | Wer | Wann |
 |---|---|---|
 | **Klosterstube** | Bedürftige, Alte, Studierende, Pflegekräfte vom Krankenhaus an denselben Tischen | mittags von 12 bis 13 Uhr |
-| **Café am Park** | Pflegekräfte nach dem Nachtdienst, Besucher des Krankenhauses, Studierende | ab sieben, am vollsten nach jedem Schichtwechsel |
+| **Café am Park** | Pflegekräfte nach dem Nachtdienst, Besucher des Krankenhauses, Studierende | ab sechs, am vollsten nach jedem Schichtwechsel |
 | **Klostercafé** am Torhaus | Gäste des Klosters, Mütter mit Kindern, Rentner | nachmittags, sonntags nach dem Hochamt |
 | **Vorhof und Torhalle der Hochschule** | Studierende, vor Prüfungen an der Isla, deren Buchecke glänzt | an Werktagen |
 | **Mönchsufer** | Spaziergänger, Läufer, Familien, Paare an den Brücken | abends und sonntags |
