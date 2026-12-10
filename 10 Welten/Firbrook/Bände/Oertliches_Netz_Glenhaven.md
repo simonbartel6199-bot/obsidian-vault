@@ -96,7 +96,7 @@
 | Kendra Penney → Vito McGrath | koordiniert die Streckenposten an der Strecke, für die McGrath verantwortlich ist |
 | Brett Rowe ↔ Steven Mackenzie | Elektriker bei den Stadtwerken (Kirchacker) |
 
-### Edelweißalm *(Entwurf)*
+### Edelweißalm
 
 | Verbindung | Grund |
 |---|---|

@@ -120,7 +120,7 @@
 | Zuri Diallo ↔ Estrella Jarvis | Erzieherinnen in derselben Kita; Jarvis malt mit den Kindern die Fahrzeuge der Wehr |
 | Mateo Gallagher ↔ Patrick Gallagher | Sohn und Vater; Patrick ist in der Ehrenabteilung der Wehr |
 
-### Bei den Stadtwerken *(Entwurf)*
+### Bei den Stadtwerken
 
 | Verbindung | Grund |
 |---|---|
@@ -143,7 +143,7 @@
 | Ruadhar Pierre ↔ Damaris Desmarais | sie bringt der Nachtschicht jeden Morgen Tee, er gibt ihr die Zahlen der Nacht von Hand geschrieben |
 | Carlotta Babineau → Jory Douglas | Kundenservice im kaufmännischen Bereich, den Douglas leitet |
 
-### Am Gewerbegebiet an der Isabeaustraße *(Entwurf)*
+### Am Gewerbegebiet an der Isabeaustraße
 
 | Verbindung | Grund |
 |---|---|
@@ -153,7 +153,7 @@
 | Aron Rioux → Vito McGrath | stellt an Renntagen zwei Abschleppwagen an die Bergestationen des Rings |
 | Yumi Vachon → Bruder Dominic | beliefert die Wirtshäuser mit dem Bier seiner Klosterbrauerei (Klosterbrunn) |
 
-### Ambulante Pflege *(Entwurf)*
+### Ambulante Pflege
 
 | Verbindung | Grund |
 |---|---|

@@ -116,14 +116,14 @@
 | Amara Traoré → Asaf McMillan | Erzieherin in der Kita am Feldrand, die McMillan leitet |
 | Mateo Ferreira → Leonard Fink | spielt donnerstags mit dem Schachclub, dessen Vorsitzender er ist, im Lesesaal der Stadtbibliothek (Neustadt) |
 
-### Lindberg-Hof *(Entwurf)*
+### Lindberg-Hof
 
 | Verbindung | Grund |
 |---|---|
 | Antke Lindberg ↔ Clodagh Lindberg | verheiratet; sie hält die Bienen und zieht die Kerzen |
 | Clodagh Lindberg ↔ Annaig Le Floch | im Vorstand des Imkervereins, Le Floch als Vorsitzende (Neelville) |
 
-### Ambulante Pflege *(Entwurf)*
+### Ambulante Pflege
 
 | Verbindung | Grund |
 |---|---|

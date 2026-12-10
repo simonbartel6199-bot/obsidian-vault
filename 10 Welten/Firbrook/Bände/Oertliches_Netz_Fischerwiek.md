@@ -118,7 +118,7 @@
 | Yannick Morin → Johanne Boudreau | bezieht die Kartoffeln für die Mensa vom Boudreau-Hof |
 | Yannick Morin → Allan Munro | bezieht das Mehl für die Mensa vom Munro-Hof |
 
-### Almen im Westen *(Entwurf)*
+### Almen im Westen
 
 | Verbindung | Grund |
 |---|---|
@@ -126,7 +126,7 @@
 | Bláithín Tessier → Marit Ek | Hirtin auf der Schwarzturmalm der Genossenschaft Warmes Land, deren Obfrau Ek ist (Neelville) |
 | Yannick Bouffard → Marit Ek | Hirte auf der Eaglerock-Alm der Genossenschaft Warmes Land (Neelville) |
 
-### Ambulante Pflege *(Entwurf)*
+### Ambulante Pflege
 
 | Verbindung | Grund |
 |---|---|

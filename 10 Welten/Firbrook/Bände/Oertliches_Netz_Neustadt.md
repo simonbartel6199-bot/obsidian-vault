@@ -125,7 +125,7 @@
 | Victorine Monti ↔ Gildas Praetorius | streiten freundlich darüber, wer den Roten Turm besser kennt, sie als Museumsleiterin, er als Vorsitzender des Turmvereins |
 | Sylvie Gagnon → Gildas Praetorius | führt als Ehrenamtliche des Turmvereins durch den Roten Turm |
 
-### Ambulante Pflege *(Entwurf)*
+### Ambulante Pflege
 
 | Verbindung | Grund |
 |---|---|

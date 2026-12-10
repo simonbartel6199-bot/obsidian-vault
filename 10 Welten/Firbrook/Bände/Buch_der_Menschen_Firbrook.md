@@ -677,7 +677,7 @@ Ehlers und Blanchard wetten um die Erbsen, Bell zieht bei ihr die jungen Ahorne.
 
 Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und die Container bei Ramos. Hackett, Spencer und Emerson räumen im Winter Pass, Straßen und Gassen; Le Meur kehrt danach den Splitt. Prieto und Flanagan pflegen Kurpark und Friedhof. Wahl und Berger halten das Abwasser in Gang, Pierre das Heizkraftwerk, und Babineau nimmt die Anrufe an, wenn etwas nicht läuft.
 
-*Verhältnisse: Örtliches Beziehungsnetz Kirchacker, Kapitel 4, Bei den Stadtwerken.* *(Entwurf)*
+*Verhältnisse: Örtliches Beziehungsnetz Kirchacker, Kapitel 4, Bei den Stadtwerken.*
 
 ---
 
@@ -711,7 +711,7 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 **Rémi Thériault (37), Pflegefachmann der Malteser, Bereitschaft Hausnotruf** — wohnt in Gartenfeld und fährt nachts hinaus, wenn jemand Hilfe aus dem Sessel ins Bett braucht.
 
-*Verhältnisse: die örtlichen Beziehungsnetze der Viertel, in denen sie wohnen, jeweils Kapitel 4, Ambulante Pflege.* *(Entwurf)*
+*Verhältnisse: die örtlichen Beziehungsnetze der Viertel, in denen sie wohnen, jeweils Kapitel 4, Ambulante Pflege.*
 
 ## Außengebiete
 
@@ -739,7 +739,7 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 **Eoin Rivière (67), Tankstelle auf dem Salzpass** — nur von Mai bis Oktober offen; verkauft dort oben seit vierzig Sommern Schneeketten und kocht Kaffee.
 
-*Verhältnisse: Örtliches Beziehungsnetz Kirchacker, Kapitel 4, Am Gewerbegebiet an der Isabeaustraße.* *(Entwurf)*
+*Verhältnisse: Örtliches Beziehungsnetz Kirchacker, Kapitel 4, Am Gewerbegebiet an der Isabeaustraße.*
 
 ### Einzelhöfe
 
@@ -771,7 +771,7 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 **Daire Lindberg (12), Schüler** — will Förster werden und hat jedem Baum auf dem Hof eine Nummer gegeben.
 
-*Verhältnisse: Örtliche Beziehungsnetze Unterstadt (Munro und Boudreau) und Gartenfeld (Lindberg), Kapitel 4.* *(Entwurf)*
+*Verhältnisse: Örtliche Beziehungsnetze Unterstadt (Munro und Boudreau) und Gartenfeld (Lindberg), Kapitel 4.*
 
 ### Forsthaus
 
@@ -781,7 +781,7 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 **Aedd Lutz (51), Revierförster im Revier Bergwald** — zeichnet im Herbst die Bäume im Schutzwald selbst aus und berät die Lawinenkommission. Sucht den großen Baum für den Brunnen auf dem Hauptplatz aus.
 
-*Verhältnisse: Örtliches Beziehungsnetz Unterstadt, Kapitel 4, Forsthaus.* *(Entwurf)*
+*Verhältnisse: Örtliches Beziehungsnetz Unterstadt, Kapitel 4, Forsthaus.*
 
 ### Almen
 
@@ -795,7 +795,7 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 **Yannick Bouffard (45), Hirte auf der Eaglerock-Alm** — Bergführer; führt sonntags Gäste von der Alm zum Gipfel.
 
-*Verhältnisse: Örtliche Beziehungsnetze Glenhaven (Edelweißalm), Klosterbrunn (Klosteralm) und Fischerwiek (Schwarzturm- und Eaglerock-Alm), Kapitel 4.* *(Entwurf)*
+*Verhältnisse: Örtliche Beziehungsnetze Glenhaven (Edelweißalm), Klosterbrunn (Klosteralm) und Fischerwiek (Schwarzturm- und Eaglerock-Alm), Kapitel 4.*
 
 ---
 

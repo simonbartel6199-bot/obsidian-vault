@@ -144,13 +144,13 @@
 | Jannis Brodersen → Faustine Lennox | Hausmeister im Haus MacPhail, das sie leitet |
 | Robyn Dawes ↔ Morgane Gittins | richten den Kurpark-Lauf des TV Firbrook 1848 aus, Dawes am Stadion, Gittins als Vorsitzende |
 
-### Klosteralm *(Entwurf)*
+### Klosteralm
 
 | Verbindung | Grund |
 |---|---|
 | Fintan Desrosiers → Marit Ek | Hirte auf der Klosteralm der Genossenschaft Warmes Land, deren Obfrau Ek ist (Neelville) |
 
-### Ambulante Pflege *(Entwurf)*
+### Ambulante Pflege
 
 | Verbindung | Grund |
 |---|---|
