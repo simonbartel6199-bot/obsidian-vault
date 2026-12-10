@@ -447,3 +447,23 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 **31. Dezember ab 22 Uhr — Silvesterfest auf dem Hauptplatz** · Hauptplatz · Stadt · *fest* · für alle
 
 **31. Dezember, 23:40 Uhr — Drohnenshow** · über dem Burghügel · Stadt, Amt 80 · *fest* · für alle
+
+---
+
+## 3 · Glenhaven *(Entwurf)*
+
+Was Glenhaven im Jahr feiert, feiert es meist am Ring oder in der Stadt; die Termine der Rennstrecke stehen in Kapitel 1 und 2.
+
+### Laufend
+
+**Montags und donnerstags nachmittags — Rollende Praxis** · Glenhaven · Dr. Valérie Côté, Hausärztin im Versorgungszentrum Kirchacker · *fest* · für alle
+
+**Dienstags, 9–12 Uhr — Sprechstunde der Stadt** · Rathaus der Ortsgemeinde, Esunertosplatz (GF DK-03) · Stadt · *fest* · für alle
+
+### Im Jahr
+
+**2. Samstag im September — Almabtrieb der Ostalmen; das Vieh kommt direkt von den Ostalmen herunter und wird am Esunertosplatz geschieden** · Hauptstraße, Esunertosplatz · Almgenossenschaft Sommerweiden · *formelbasiert* · für alle am Weg
+
+**Im Advent — Lichterketten an den Veranden der Blandovikastraße; am Rathaus Baum, Girlanden und Kränze** · Blandovikastraße, Rathaus · Ortsgemeinde · *beweglich*
+
+**Im Advent — Adventsbock mit Tannenspitzen aus der Hausbrauerei von Paul Lahner, ausgeschenkt in den drei Lodges und im Café am Dorfplatz** · Lodges, Café und Restaurant am Dorfplatz (GF DK-05) · Paul Lahner · *beweglich* · für alle
