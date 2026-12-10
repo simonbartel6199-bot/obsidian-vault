@@ -993,6 +993,8 @@ Radcliffe, Haworth und Barker arbeiten am Friedhof, den Bentley verwaltet; Dento
 
 Fontaine schreibt seine Chronik im Laden von Hartwig, und MacIain erzählt ihm, was in keinem Buch steht. Tus läutet, Bowen spielt, Pfarrer Lebrun predigt, und nach der Messe gehen alle zu Daly. Lacroix bäckt, Nyström trägt das Freibrot aus, und Fia bringt Besuch zuerst zum Keller.
 
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Unterstadt, Abschnitt 2.1.* *(Entwurf)*
+
 ### Burg und Burgweg
 
 *Burg mit Museum, Schenke, Turmcafé, Kochschule und Lesesaal, der Burgweg mit seinen Laternen und dem Gedenkstein*
@@ -1023,6 +1025,8 @@ Fontaine schreibt seine Chronik im Laden von Hartwig, und MacIain erzählt ihm, 
 
 MacQuarrie schließt morgens auf, Ashby öffnet den Garten, Gerung führt, Sinclair schickt die Kinder zu Palmer. Collet und Barbier kochen in der Schenke, Gingras in der Burgküche. Elen von Eporedor liest im Lesesaal die Akten, aus denen Gerung erzählt. Dahl steigt abends den Burgweg hinauf, wenn alle anderen herunterkommen.
 
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Unterstadt, Abschnitt 2.2.* *(Entwurf)*
+
 ### Steinhäuser im Wohngebiet
 
 *die grauen Häuser mit Scheunen zwischen Weiden und Wiesen, die Schmiede, die Grundschule an der Nualastraße und die Kitas*
@@ -1052,6 +1056,8 @@ MacQuarrie schließt morgens auf, Ashby öffnet den Garten, Gerung führt, Sincl
 #### Leise Verbindungen
 
 Ketelsen schmiedet, Volkmann näht das Leder dazu, Steiner bringt beiden samstags den Sprudel. Morrison strickt aus Hamiltons Wolle, Orla Brunel hilft dort samstags. Clodagh Brunel und Rowlands bringen die Kinder des Viertels zu Hartley ins Bad. Seidel fährt morgens, wenn Kian Volkmann zur Schule geht.
+
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Unterstadt, Abschnitt 2.3.* *(Entwurf)*
 
 ### Gehöfte und Hofblöcke
 
@@ -1101,6 +1107,8 @@ Ketelsen schmiedet, Volkmann näht das Leder dazu, Steiner bringt beiden samstag
 
 Urquhart lehrt Finlay Hamilton das Treiben, Morag Hamilton verkauft die Wolle an Morrison. Lorenz Wiegand, Guérin und Ahlers arbeiten auf demselben Hof, Dorothea Wiegand backt sonntags für alle. Grube repariert die Melkmaschine, Sheehan kommt zu den Kälbern, und Lotta hat beiden einen Namen für ihr Lieblingskalb verraten.
 
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Unterstadt, Abschnitt 2.4.* *(Entwurf)*
+
 ### An der Ategnatastraße
 
 *die Ein- und Zweifamilienhäuser an der Ategnatastraße, die Polizeiinspektion an der Ecke zur Mostynstraße, gegenüber die Stadtverwaltung*
@@ -1131,6 +1139,8 @@ Urquhart lehrt Finlay Hamilton das Treiben, Morag Hamilton verkauft die Wolle an
 
 Fahr, Morel, Kowalczyk und Brandt arbeiten in der Inspektion, Fahr sitzt mittwochs bei Daly. Owain Fairfax arbeitet gegenüber, Gemma Fairfax im Krankenhaus, Nora winkt Fahr. Pugh fährt an Spieltagen die Gäste, Vasseur schließt die Arena auf, Lund verkauft bei Holmes.
 
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Unterstadt, Abschnitt 2.5.* *(Entwurf)*
+
 ### Arena und Arenapark
 
 *die Arena mit Eisfläche, Restaurant und Ständen, der Park mit Hallenbad und Freibad*
@@ -1150,6 +1160,8 @@ Fahr, Morel, Kowalczyk und Brandt arbeiten in der Inspektion, Fahr sitzt mittwoc
 #### Leise Verbindungen
 
 Eriksson macht das Eis, Kavanagh sagt die Tore an, Leclerc und Ferreira kochen mit dem Käse und Lamm der Unterstadt. Holmes verkauft draußen, und wer hereinkommt, hat bei ihm seinen Schal gekauft.
+
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Unterstadt, Abschnitt 2.6.* *(Entwurf)*
 
 ---
 

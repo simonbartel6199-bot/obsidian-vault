@@ -42,6 +42,8 @@ der Platz vor der Kirche
   - [[Buch_der_kleinen_Vereine#Kirchenchor St. Dónal der Unterstadt]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-38 · Kirche mit Kirchhof · C]]
+- [[Oertliches_Netz_Unterstadt]]
+  - [[Oertliches_Netz_Unterstadt#Die Sieben]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
   - [[Terminregister#Frühling]]

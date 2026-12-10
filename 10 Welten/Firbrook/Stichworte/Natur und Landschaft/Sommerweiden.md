@@ -41,6 +41,8 @@ Talbecken · alles im Becken außer der Stadt, mit Glenhaven und dem Kranichsee
   - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#3.1 · Glenhaven]]
+- [[Oertliches_Netz_Unterstadt]]
+  - [[Oertliches_Netz_Unterstadt#4 · Nach außen]]
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#Um 280 — Senovira bleibt über den Winter]]
   - [[Ortsband_Glenhaven#Die Ranches]]

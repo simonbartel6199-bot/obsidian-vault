@@ -21,9 +21,9 @@ Auf dem Markt der Stadt ist es Brauch, im Herbst den besten Käse des Tals zu k�
 - Ole Ek und Franz Ohse stellen beim Käsepreis ihre Laibe so weit auseinander, wie die Gildenordnung es erlaubt.
 - Beteiligte: fünf Höfe → Hofläden, Café Vidal, Wochenmarkt der Stadt, Molkerei der Höfe für die Milch, die sie nicht verkäsen; Vorland ↔ Kessel beim Käsepreis auf dem Herbstmarkt.
 - Was geschehen ist: Beim Käsepreis auf dem Herbstmarkt gewinnt das Vorland; ein Ritter vom Kessel verspottet den Käse, einer vom Vorland antwortet mit Spott über den Kessel; Käsereien brennen, neunzehn Tote in einem Jahr.
+- Wiegand macht in der alten Milchkammer Käse, Guérin wendet die Laibe im Keller; ihr Bergkäse mit Kräutern von der Streuobstwiese hat den Käsepreis zweimal gewonnen und tritt seit einem Urteil des Gildengerichts als „Kräuterlaib“ an.
 - Beim Käsepreis auf dem Herbstmarkt richtet seit der Käsefehde von 1219 eine Jury aus der Stadt, damit keine der beiden Seiten über die andere urteilt, und jeder weiß warum.
 - Am Stand der Jury aus der Stadt wird der Käsepreis vergeben, und die Leute aus Neelville und die aus dem Kessel stehen nebeneinander und spotten.
-- Vorland und Kessel: Spott über den Käse der anderen, seit 1219; beim Käsepreis richtet deshalb eine Jury aus der Stadt.
 
 ## Verbunden mit
 - [[Die Käsefehde (1219)]] · [[Neelville]] · [[Solène Guérin]] · [[Noémie Gillis]] · [[Marit Ek]] · [[Monument der Totenmatten (Kirchacker)]] · [[Ole Ek]] · [[Franz Ohse]] · [[Vorland]] · [[Totenmatten (Tal)]]
@@ -44,6 +44,9 @@ Auf dem Markt der Stadt ist es Brauch, im Herbst den besten Käse des Tals zu k�
   - [[Buch_der_kleinen_Vereine#Käsergilde vom Tal]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#3.2 · Neelville]]
+- [[Oertliches_Netz_Unterstadt]]
+  - [[Oertliches_Netz_Unterstadt#2.4 · Gehöfte und Hofblöcke]]
+  - [[Oertliches_Netz_Unterstadt#Käse und Lamm]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Was die Stadt über ihre Geschichte weiß]]
   - [[Stadtbuch#Ein Herbsttag · der Bauer vom Kartoffelhof]]
