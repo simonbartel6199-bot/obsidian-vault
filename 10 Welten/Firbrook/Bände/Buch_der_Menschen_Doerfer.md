@@ -243,11 +243,11 @@ Marit, Ole und Gunnar Ek sind drei Generationen auf einem Hof, Perrin macht dort
 
 **Megan Sutherland (51), Hotel mit Saloon-Bar** — führt das Hotel am Seeufer, das Hattie Fenwick 1880 eröffnete, und vermietet im Advent jedes Zimmer zweimal: einmal für die Mettenschicht, einmal für den Rest des Monats. Stellt auf den Steg jedes Jahr am ersten Advent eine Laterne und lässt sie brennen bis Dreikönig.
 
-**Chris T. Stollen (57), Bäcker** — backt in der Backstube hinter dem General Store vor allem Stollen, Plätzchen und allerlei Weihnachtsgebäck, dazu Brot für das Dorf und Kuchen für das Café. Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem kleinen Markt am Fenwick Square. *(Entwurf)*
+**Chris T. Stollen (57), Bäcker** — backt in der Backstube hinter dem General Store vor allem Stollen, Plätzchen und allerlei Weihnachtsgebäck, dazu Brot für das Dorf und Kuchen für das Café. Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem kleinen Markt am Fenwick Square.
 
 **Emrys Pugh (63), Schnitzer** — schnitzt in seiner Werkstatt an der Main Street Grubenlampen, Bergleute und Sterne aus Zirbe, die im Advent bis in die Stadt verkauft werden. Schnitzt jedes Jahr einen zwölften Bergmann für die Fensterbank des Museums und sagt, elf sei keine gute Zahl. Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem kleinen Markt am Fenwick Square.
 
-**Nerys Bevan (46), Mineralienladen** — verkauft Steine aus der alten Halde, Bergkristall aus dem Gebirge und Silberschmuck, der nicht von hier stammt, was sie jedem ehrlich sagt. Geht im Sommer mit Kindern auf die Halde und lässt sie selbst suchen. Im Advent mit Ständen auf dem Weihnachtsmarkt und auf dem kleinen Markt am Fenwick Square. *(Entwurf)*
+**Nerys Bevan (46), Mineralienladen** — verkauft Steine aus der alten Halde, Bergkristall aus dem Gebirge und Silberschmuck, der nicht von hier stammt, was sie jedem ehrlich sagt. Geht im Sommer mit Kindern auf die Halde und lässt sie selbst suchen. Im Advent mit Ständen auf dem Weihnachtsmarkt und auf dem kleinen Markt am Fenwick Square.
 
 **Owain Hughes (29), Koch im Hotel** — kocht Forelle aus dem Miner's Lake und an Mettenschicht-Abenden für zweihundert. Ist aus der Stadt heraufgekommen, um zwei Winter zu bleiben, und ist jetzt im fünften. Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square.
 
@@ -263,7 +263,7 @@ Marit, Ole und Gunnar Ek sind drei Generationen auf einem Hof, Perrin macht dort
 
 Hynes nimmt die Bestellungen an, Hogan trägt sie den Hang hinauf, Stollen backt hinter ihrem Laden. Sutherland führt das Hotel, Hughes kocht dort, Rankin steht im Saloon. Pugh schnitzt die Lampen, die Penry beim Lichterzug trägt; Bevan verkauft ihre Steine neben seiner Werkstatt. Drummond zählt vor seinem Haus die Gäste, die bei Sutherland schlafen.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Candlewick, Abschnitt 2.1.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Candlewick, Abschnitt 2.1.*
 
 ### Hang
 
@@ -295,7 +295,7 @@ Hynes nimmt die Bestellungen an, Hogan trägt sie den Hang hinauf, Stollen backt
 
 Cameron hält den Schlüssel der Kirche, in der Lloyd spielt; Coates hackt ihr das Holz. Zufall und Ross arbeiten beide im Bergwald. Menzies hält die Lichter am Bergwerk an. Weir und Rees fahren zusammen im Passbus, Kearney sitzt morgens schon darin. Jenkins fragt die Alten aus, Coates und Cameron zuerst.
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Candlewick, Abschnitt 2.2.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Candlewick, Abschnitt 2.2.*
 
 ### Bergwerk
 
@@ -311,7 +311,7 @@ Cameron hält den Schlüssel der Kirche, in der Lloyd spielt; Coates hackt ihr d
 
 MacEachern führt den Verein, Galbraith hat mit ihr den Stollen geöffnet, Kincaid führt die Gäste, wie Galbraith es ihm gezeigt hat. Mairi Lowther führt mit ihnen und hat den Einsatzplan für den Stollen geschrieben (Ortsband Candlewick 5).
 
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Candlewick, Abschnitt 2.3.* *(Entwurf)*
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Candlewick, Abschnitt 2.3.*
 
 ---
 

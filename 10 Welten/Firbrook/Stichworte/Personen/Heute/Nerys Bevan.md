@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - verkauft Steine aus der alten Halde, Bergkristall aus dem Gebirge und Silberschmuck, der nicht von hier stammt, was sie jedem ehrlich sagt
 - Geht im Sommer mit Kindern auf die Halde und lässt sie selbst suchen
-- Im Advent mit Ständen auf dem Weihnachtsmarkt und auf dem kleinen Markt am Fenwick Square. *(Entwurf)*
+- Im Advent mit Ständen auf dem Weihnachtsmarkt und auf dem kleinen Markt am Fenwick Square
 
 ## Verbunden mit
 - [[Candlewick]] · [[Emrys Pugh]] · [[Isla Penry]] · [[Main Street]] · [[Gebirge]] · [[Fenwick Square]]
