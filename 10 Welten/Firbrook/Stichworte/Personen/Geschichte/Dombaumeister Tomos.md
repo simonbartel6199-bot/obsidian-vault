@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00060
 welt: "[[Firbrook]]"
 aliases: ["Tomos", "FB-P-00060"]

@@ -257,7 +257,7 @@
 | ✓ Osternacht mit dem Kirchenchor Neelville | Karsamstag auf Ostersonntag | Kirche am Anger, Neelville | Kirchenchor Neelville | Buch der kleinen Vereine |
 | ✓ Pflanzenmarkt im Hof der Gärtnerei Blanchard | im Frühjahr *(Tag offen)* | Bunte Reihe, Fischerwiek | Gärtnerei Blanchard | TB WuH 4 |
 | ✓ Tag der offenen Strecke für Radfahrer, Läufer, Skater und alle ohne Motor | letzter Samstag im Mai | Rennstrecke | Glenhaven Ring GmbH mit dem Automobilclub Salzpass | Terminkalender 2 |
-| ✓ Finale der National Football League im Firwaterstadion *(Entwurf)* | Samstag, 29. Mai 2027, einmalig | Firwaterstadion (ST-41) | National Football League | Spielpläne 1.2 |
+| ✓ Finale der National Football League im Firwaterstadion | Samstag, 29. Mai 2027, einmalig | Firwaterstadion (ST-41) | National Football League | Spielpläne 1.2 |
 
 ### Sommer
 

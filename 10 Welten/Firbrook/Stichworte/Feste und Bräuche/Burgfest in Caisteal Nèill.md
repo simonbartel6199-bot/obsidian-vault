@@ -1,6 +1,5 @@
 ---
 typ: fest
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Burgfest"]
 quelle: ["Ausnahmenregister", "Buch_der_Menschen_Doerfer", "Oeffentliches_Netz"]

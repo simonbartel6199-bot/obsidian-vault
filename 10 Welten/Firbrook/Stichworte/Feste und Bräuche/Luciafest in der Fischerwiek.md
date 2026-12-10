@@ -1,6 +1,5 @@
 ---
 typ: fest
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Luciafest"]
 quelle: ["Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine", "Oertliches_Netz_Fischerwiek"]

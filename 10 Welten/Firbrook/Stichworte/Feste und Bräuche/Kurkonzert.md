@@ -1,6 +1,5 @@
 ---
 typ: veranstaltung
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Terminkalender", "Themenband_Gesundheitsversorgung", "Themenband_Kultur_und_Medien"]

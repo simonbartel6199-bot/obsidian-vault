@@ -1,6 +1,5 @@
 ---
 typ: gewässer
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Lochan na h-Eighe"]
 liegt_in: ["[[Gebirge]]"]

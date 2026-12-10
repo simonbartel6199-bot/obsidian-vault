@@ -1,6 +1,5 @@
 ---
 typ: wald
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Doire nan Calltainn"]
 liegt_in: ["[[Tal]]", "[[Unterstadt]]"]

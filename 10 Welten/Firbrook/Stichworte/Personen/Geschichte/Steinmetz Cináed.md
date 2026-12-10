@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00180
 welt: "[[Firbrook]]"
 aliases: ["Cináed", "FB-P-00180"]

@@ -1,6 +1,5 @@
 ---
 typ: veranstaltung
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Nikolauszug"]
 quelle: ["Stadtbuch", "Terminkalender", "Themenband_Kitas"]

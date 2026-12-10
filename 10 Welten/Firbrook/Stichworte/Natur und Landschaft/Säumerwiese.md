@@ -1,6 +1,5 @@
 ---
 typ: wiese
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Lèana nan Each"]
 liegt_in: ["[[Tal]]", "[[Gartenfeld]]"]

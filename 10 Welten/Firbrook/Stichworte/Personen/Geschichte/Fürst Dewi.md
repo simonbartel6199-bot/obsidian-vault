@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00077
 welt: "[[Firbrook]]"
 aliases: ["Dewi", "FB-P-00077"]

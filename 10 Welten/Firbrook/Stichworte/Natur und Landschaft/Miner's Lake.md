@@ -1,6 +1,5 @@
 ---
 typ: gewässer
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Loch nam Mèinnear"]
 liegt_in: ["[[Gebirge]]", "[[Candlewick]]"]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00537
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00537"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Leitet donnerstags den Lauftreff auf dem Sportplatz und hat zu seinem Namen nur einen Satz: „Ich hab’ ihn mir nicht ausgesucht, aber ich halte mich dran.“
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Tammo Behrens]] · [[Bootsweg]] · [[Wiekenahorn]]
+- [[Fischerwiek]] · [[Tammo Behrens]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

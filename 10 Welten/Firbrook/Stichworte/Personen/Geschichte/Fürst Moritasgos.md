@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00084
 welt: "[[Firbrook]]"
 aliases: ["Moritasgos", "FB-P-00084"]

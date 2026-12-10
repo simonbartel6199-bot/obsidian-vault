@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01125
 welt: "[[Firbrook]]"
 aliases: ["Sirona Antoniou", "FB-P-01125"]

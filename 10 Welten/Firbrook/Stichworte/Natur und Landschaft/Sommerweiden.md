@@ -1,6 +1,5 @@
 ---
 typ: landschaft
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Na h-Àirighean"]
 liegt_in: ["[[Firglen]]", "[[Tal]]"]

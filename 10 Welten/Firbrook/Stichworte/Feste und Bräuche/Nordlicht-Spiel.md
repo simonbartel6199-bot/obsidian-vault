@@ -1,6 +1,5 @@
 ---
 typ: vereinsbrauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Terminkalender", "Themenband_Vereine_und_Sport", "Vereinsbuch_Handball"]

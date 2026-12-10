@@ -1,6 +1,5 @@
 ---
 typ: veranstaltung
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Bauwerksbuch_Burg", "Terminkalender", "Themenband_Sehenswuerdigkeiten_und_Tourismus"]

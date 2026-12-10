@@ -274,7 +274,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Pfingstmontag — Wallfahrt zur Marienkapelle mit Kerzen** · Kloster, Marienkapelle · Abtei St. Johannes · *beweglich* · für alle
 
-**Samstag, 29. Mai 2027, nur in diesem Jahr — Finale der National Football League** · Firwaterstadion (ST-41) · National Football League · *fest* (Band Spielpläne) · für alle mit Karte *(Entwurf)*
+**Samstag, 29. Mai 2027, nur in diesem Jahr — Finale der National Football League** · Firwaterstadion (ST-41) · National Football League · *fest* (Band Spielpläne) · für alle mit Karte
 
 ### Juni
 

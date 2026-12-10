@@ -1,6 +1,5 @@
 ---
 typ: gewässer
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Allt na Poite-tì"]
 liegt_in: ["[[Gebirge]]", "[[Tal]]"]

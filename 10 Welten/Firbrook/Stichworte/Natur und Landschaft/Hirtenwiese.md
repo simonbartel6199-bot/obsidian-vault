@@ -1,6 +1,5 @@
 ---
 typ: wiese
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Lèana na Buachaille"]
 liegt_in: ["[[Tal]]", "[[Kirchacker]]"]

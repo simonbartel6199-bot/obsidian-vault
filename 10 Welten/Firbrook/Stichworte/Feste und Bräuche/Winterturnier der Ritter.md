@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Winterturnier"]
 quelle: ["Bauwerksbuch_Burg", "Buch_der_kleinen_Vereine", "Geschichtsbuch"]

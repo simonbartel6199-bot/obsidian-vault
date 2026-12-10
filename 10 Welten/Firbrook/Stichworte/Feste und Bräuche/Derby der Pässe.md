@@ -1,6 +1,5 @@
 ---
 typ: vereinsbrauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Lantern Express"]
 quelle: ["Ligenband", "Organisationsband_Polizei", "Spielplaene"]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01116
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01116"]
@@ -26,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Nele Vasseur (35) und Cordelia Johansson (34), Erzieherinnen
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Eoghan Friedrich]] · [[Nele Vasseur]] · [[Cordelia Johansson]]
+- 
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

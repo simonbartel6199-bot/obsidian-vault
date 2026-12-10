@@ -1,6 +1,5 @@
 ---
 typ: wald
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Coille an Taighe"]
 liegt_in: ["[[Tal]]", "[[Kirchacker]]"]

@@ -1,6 +1,5 @@
 ---
 typ: wiese
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Lèana a' Chròch"]
 liegt_in: ["[[Tal]]", "[[Fischerwiek]]"]

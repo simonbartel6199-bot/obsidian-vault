@@ -1,6 +1,5 @@
 ---
 typ: fest
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Dienstgebaeudebuch_Feuerwache", "Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]

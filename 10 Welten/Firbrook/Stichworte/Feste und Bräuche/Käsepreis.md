@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Buch_der_Menschen_Doerfer", "Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine"]
@@ -26,7 +25,7 @@ Auf dem Markt der Stadt ist es Brauch, im Herbst den besten Käse des Tals zu k�
 - Beim Käsepreis auf dem Herbstmarkt richtet seit der Käsefehde von 1219 eine Jury aus der Stadt, damit keine der beiden Seiten über die andere urteilt, und jeder weiß warum.
 
 ## Verbunden mit
-- [[Die Käsefehde (1219)]] · [[Neelville]] · [[Solène Guérin]] · [[Noémie Gillis]] · [[Marit Ek]] · [[Monument der Totenmatten (Kirchacker)]] · [[Ole Ek]] · [[Franz Ohse]] · [[Vorland]] · [[Totenmatten (Tal)]]
+- [[Die Käsefehde (1219)]] · [[Neelville]] · [[Solène Guérin]] · [[Noémie Gillis]] · [[Marit Ek]] · [[Monument der Totenmatten (Kirchacker)]] · [[Ole Ek]] · [[Franz Ohse]] · [[Vorland]]
 
 ## Fundstellen
 - [[Terminregister]]

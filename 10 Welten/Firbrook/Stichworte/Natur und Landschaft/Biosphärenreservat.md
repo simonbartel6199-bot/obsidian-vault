@@ -1,6 +1,5 @@
 ---
 typ: schutzgebiet
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["UNESCO-Biosphärenreservat"]
 liegt_in: ["[[Tal]]", "[[Vorland]]", "[[Gebirge]]"]

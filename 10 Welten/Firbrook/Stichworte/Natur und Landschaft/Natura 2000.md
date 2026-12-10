@@ -1,6 +1,5 @@
 ---
 typ: schutzgebiet
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["FFH-Gebiet", "Vogelschutzgebiet"]
 liegt_in: ["[[Tal]]", "[[Vorland]]", "[[Gebirge]]"]

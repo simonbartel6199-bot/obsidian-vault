@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00091
 welt: "[[Firbrook]]"
 aliases: ["Litumara", "FB-P-00091"]

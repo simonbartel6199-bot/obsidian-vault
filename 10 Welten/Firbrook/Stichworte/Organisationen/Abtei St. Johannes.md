@@ -1,6 +1,5 @@
 ---
 typ: organisation
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Kloster", "Abtei", "Abtei St. Johannes im Tal", "Konvent"]
 art: Kloster
@@ -25,7 +24,7 @@ Benediktinerabtei in Klosterbrunn mit rund 60 Mönchen; Bau und Gelände stehen 
 - der Friedhof auf dem Klostergelände gehört allein dem Kloster
 
 ## Verbunden mit
-- [[Kloster (Klosterbrunn)]] · [[Klosterbrunn]] · [[Isla-Hochschule]] · [[Orden des heiligen Johannes]] · [[Abt Ciarán]] · [[Abt Ilbert]] · [[Abt Étienne]] · [[Mühlkanal]] · [[Heilige Nacht]]
+- [[Kloster (Klosterbrunn)]] · [[Klosterbrunn]] · [[Isla-Hochschule]] · [[Orden des heiligen Johannes]] · [[Abt Ciarán]] · [[Abt Ilbert]] · [[Abt Étienne]] · [[Mühlkanal]]
 
 ## Personen (6)
 - [[Fintan Desrosiers]] (58) · Hirte auf der Klosteralm

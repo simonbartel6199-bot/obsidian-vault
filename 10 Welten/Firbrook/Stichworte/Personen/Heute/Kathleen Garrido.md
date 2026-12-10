@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01127
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01127"]
@@ -24,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Chemikerin, Leitung des Wasserlabors
 
 ## Verbunden mit
-- [[Stadtwerke]] · [[Hana Tanaka]] · [[Firwater]]
+- [[Stadtwerke]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]

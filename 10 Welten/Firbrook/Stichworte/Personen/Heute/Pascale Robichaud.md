@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00768
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00768"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - führt das Haus und kennt jeden Bewohner beim Vornamen; hat durchgesetzt, dass der Garten zum Aubry-Ring offen bleibt, damit die Bewohner sehen, was draußen geschieht
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Hedwig MacKay]] · [[Lina Thiel]] · [[Lukas Wiśniewski]] · [[Eannaplatz]] · [[Aubry-Ring]] · [[Faustine Lennox]]
+- [[Kirchacker]] · [[Hedwig MacKay]] · [[Lina Thiel]] · [[Lukas Wiśniewski]] · [[Eannaplatz]] · [[Aubry-Ring]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]

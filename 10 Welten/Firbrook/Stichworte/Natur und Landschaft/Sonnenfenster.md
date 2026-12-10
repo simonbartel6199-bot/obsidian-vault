@@ -1,6 +1,5 @@
 ---
 typ: landschaft
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Uinneag na Grèine"]
 liegt_in: ["[[Firglen]]"]

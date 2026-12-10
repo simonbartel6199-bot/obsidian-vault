@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Glockenspiel der Kathedrale"]
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Stadtbuch"]

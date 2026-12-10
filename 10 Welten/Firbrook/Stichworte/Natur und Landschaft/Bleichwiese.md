@@ -1,6 +1,5 @@
 ---
 typ: wiese
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Lèana a' Ghealachaidh"]
 liegt_in: ["[[Tal]]", "[[Klosterbrunn]]"]

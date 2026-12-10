@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00072
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00072"]
@@ -30,7 +29,7 @@ Er heißt Fionnán, ist der erste Christ im Tal, ein Mönch aus dem Westen, und 
 - … weitere 2 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Herluin]] · [[Senovira]] · [[Nuala]] · [[Gunnhild]] · [[Neelville]] · [[Esunertosplatz]] · [[Glenhaven]] · [[Candlewick]] · [[Säumerwiese]] · [[Salzpass]] · [[Sonnwendwiese]] · [[Sonnenfeuer]] · [[Pilgerhaus (Gebirge)]]
+- [[Herluin]] · [[Senovira]] · [[Nuala]] · [[Gunnhild]] · [[Neelville]] · [[Esunertosplatz]] · [[Glenhaven]] · [[Candlewick]] · [[Säumerwiese]] · [[Salzpass]] · [[Sonnwendwiese]] · [[Sonnenfeuer]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Kloster#Steckbrief]]

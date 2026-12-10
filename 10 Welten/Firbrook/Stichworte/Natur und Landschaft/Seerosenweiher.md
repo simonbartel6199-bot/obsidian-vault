@@ -1,6 +1,5 @@
 ---
 typ: gewässer
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Lochan na Duilleig-bhàite"]
 liegt_in: ["[[Tal]]"]

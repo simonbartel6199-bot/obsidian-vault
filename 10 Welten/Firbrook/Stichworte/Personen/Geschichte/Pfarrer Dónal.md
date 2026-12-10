@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00161
 welt: "[[Firbrook]]"
 aliases: ["Dónal", "FB-P-00161"]

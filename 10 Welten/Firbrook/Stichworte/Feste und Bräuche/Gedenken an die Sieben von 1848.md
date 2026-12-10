@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Buch_der_Menschen_Firbrook", "Terminkalender", "Viertelband_Nord"]

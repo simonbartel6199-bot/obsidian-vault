@@ -1,6 +1,5 @@
 ---
 typ: veranstaltung
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine", "Oertliches_Netz_Klosterbrunn"]

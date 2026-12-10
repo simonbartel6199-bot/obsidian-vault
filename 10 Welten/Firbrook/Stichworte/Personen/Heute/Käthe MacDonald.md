@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00603
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00603"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt jede Geschichte über jedes Haus der Gasse und erzählt sie jedem, der sich dazusetzt, die guten zweimal; in der längsten Nacht schaut sie vom Platz das Sonnenfeuer an, seit achtzig Jahren
 
 ## Verbunden mit
-- [[Neustadt]] · [[Cian Keane]] · [[Gerd Nehr]] · [[Litumaraplatz]] · [[Sonnenfeuer]]
+- [[Neustadt]] · [[Cian Keane]] · [[Gerd Nehr]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]

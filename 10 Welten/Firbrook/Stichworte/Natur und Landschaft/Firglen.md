@@ -1,6 +1,5 @@
 ---
 typ: landschaft
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Gleann a' Ghiuthais"]
 liegt_in: ["[[Firbrook]]"]

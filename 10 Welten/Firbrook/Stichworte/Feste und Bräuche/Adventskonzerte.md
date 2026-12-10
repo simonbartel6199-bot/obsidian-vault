@@ -1,6 +1,5 @@
 ---
 typ: veranstaltung
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Buch_der_kleinen_Vereine", "Terminkalender", "Themenband_Kirchen_und_Glaube"]

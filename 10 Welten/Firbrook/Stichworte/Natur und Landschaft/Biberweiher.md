@@ -1,6 +1,5 @@
 ---
 typ: gewässer
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Lochan nam Bìobhar"]
 liegt_in: ["[[Tal]]", "[[Glenhaven]]"]

@@ -1,6 +1,5 @@
 ---
 typ: wald
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Feàrnach"]
 liegt_in: ["[[Tal]]", "[[Kirchacker]]"]

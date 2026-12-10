@@ -1,6 +1,5 @@
 ---
 typ: wiese
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Lèana na Grian-stad"]
 liegt_in: ["[[Tal]]", "[[Unterstadt]]"]

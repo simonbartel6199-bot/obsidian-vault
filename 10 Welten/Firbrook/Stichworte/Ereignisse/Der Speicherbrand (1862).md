@@ -1,6 +1,5 @@
 ---
 typ: ereignis
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Speicherbrand"]
 zeit: "1862"
@@ -22,7 +21,7 @@ Speicherbrand am Mühlkanal; Gründung der Freiwilligen Feuerwehr
 - Zwei Jahre später steht im Westen das erste Spritzenhaus.
 
 ## Verbunden mit
-- Epoche: [[Hunger, Aufstand und Aufbruch (Epoche)]] · [[Mühlkanal]]
+- Epoche: [[Hunger, Aufstand und Aufbruch (Epoche)]]
 - Personen: [[Gavin MacKinlay]]
 
 ## Fundstellen

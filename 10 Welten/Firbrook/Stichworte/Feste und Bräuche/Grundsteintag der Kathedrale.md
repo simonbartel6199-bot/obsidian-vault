@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Grundsteintag", "Viehtrieb über den Domplatz"]
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Terminkalender"]

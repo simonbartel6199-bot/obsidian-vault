@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01237
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01237"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Léanne Townsend (38)
 
 ## Verbunden mit
-- [[Léanne Townsend]]
+- 
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

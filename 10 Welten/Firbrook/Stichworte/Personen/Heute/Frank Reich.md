@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00431
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00431"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ist, ohne es zu wissen, der Zwillingsbruder von Franz Ohse; die beiden wurden bei der Geburt getrennt und wuchsen bei verschiedenen Eltern auf
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Eamon Nolan]] · [[Solène Mercier]] · [[Tobias Seidel]] · [[Herluinstraße]] · [[Franz Ohse]]
+- [[Gartenfeld]] · [[Eamon Nolan]] · [[Solène Mercier]] · [[Tobias Seidel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]

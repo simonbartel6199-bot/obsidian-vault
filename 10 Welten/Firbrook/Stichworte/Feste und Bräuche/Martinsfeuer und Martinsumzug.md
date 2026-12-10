@@ -1,6 +1,5 @@
 ---
 typ: fest
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Martinsfeuer", "Martinsumzug"]
 quelle: ["Gesellschaftsstruktur", "Organisationsband_Feuerwehr", "Organisationsband_Polizei"]

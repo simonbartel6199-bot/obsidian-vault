@@ -1,6 +1,5 @@
 ---
 typ: landschaft
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Am Fonn Blàth"]
 liegt_in: ["[[Firglen]]", "[[Vorland]]"]

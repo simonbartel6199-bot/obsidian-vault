@@ -1,6 +1,5 @@
 ---
 typ: wald
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Innis nam Feàrna"]
 liegt_in: ["[[Tal]]", "[[Vorland]]"]

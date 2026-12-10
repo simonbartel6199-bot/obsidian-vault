@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Weihnachtsbaum im Brunnen"]
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Stadtbuch"]

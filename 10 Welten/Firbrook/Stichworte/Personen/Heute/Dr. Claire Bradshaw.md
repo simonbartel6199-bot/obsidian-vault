@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00347
 welt: "[[Firbrook]]"
 aliases: ["Claire Bradshaw", "FB-P-00347"]

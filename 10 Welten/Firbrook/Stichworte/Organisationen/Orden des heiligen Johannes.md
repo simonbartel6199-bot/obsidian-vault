@@ -1,6 +1,5 @@
 ---
 typ: organisation
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Ordensritter", "Kommende", "Ordensbrüder"]
 art: Ritterorden

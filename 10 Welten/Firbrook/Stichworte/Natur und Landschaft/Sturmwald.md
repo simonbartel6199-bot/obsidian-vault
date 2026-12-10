@@ -1,6 +1,5 @@
 ---
 typ: wald
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Coille na Stoirme"]
 liegt_in: ["[[Gebirge]]"]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00031
 welt: "[[Firbrook]]"
 aliases: ["Cormac", "FB-P-00031"]

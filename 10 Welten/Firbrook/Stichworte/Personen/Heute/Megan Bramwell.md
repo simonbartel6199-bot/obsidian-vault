@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00695
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00695"]
@@ -25,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Felicitas Pryce (62)
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Mönchsufer]] · [[Nuala]] · [[Felicitas Pryce]]
+- [[Klosterbrunn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

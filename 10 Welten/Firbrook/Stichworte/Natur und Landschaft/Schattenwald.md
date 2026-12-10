@@ -1,6 +1,5 @@
 ---
 typ: wald
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Coille an Sgàile"]
 liegt_in: ["[[Gebirge]]"]

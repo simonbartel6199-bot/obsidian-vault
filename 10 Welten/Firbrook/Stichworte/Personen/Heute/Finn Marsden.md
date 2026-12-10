@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00423
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00423"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Am nächsten Tag sitzen sie wieder da
 
 ## Verbunden mit
-- [[Neustadt]] · [[Melitta Mann]] · [[Hauptplatz]]
+- [[Neustadt]] · [[Melitta Mann]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

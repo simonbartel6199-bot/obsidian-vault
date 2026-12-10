@@ -1,6 +1,5 @@
 ---
 typ: wald
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Coille Ulf"]
 liegt_in: ["[[Gebirge]]", "[[Vorland]]"]

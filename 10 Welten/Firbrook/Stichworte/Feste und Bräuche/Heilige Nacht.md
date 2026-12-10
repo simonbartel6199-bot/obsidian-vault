@@ -1,6 +1,5 @@
 ---
 typ: fest
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Christnacht", "Christmette"]
 quelle: ["Bauwerksbuch_Kathedrale", "Bauwerksbuch_Kloster", "Buch_der_Menschen_Firbrook"]

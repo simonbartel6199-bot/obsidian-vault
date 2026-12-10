@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00753
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00753"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Ayla Strachan]] · [[Ilona Hammond]] · [[Laurent Barbier]] · [[Matt B. Rötchen]] · [[Wilma Henderson]] · [[Sveinssonstraße]]
+- [[Fischerwiek]] · [[Ayla Strachan]] · [[Ilona Hammond]] · [[Laurent Barbier]] · [[Matt B. Rötchen]] · [[Wilma Henderson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]
