@@ -125,7 +125,7 @@ Die Gärtner vor der Stadt bauten sich die Kirche selbst; Pfarrer Proinsias samm
 | **Pfarrerin** | Tabea Reinhardt |
 | **Küster** | Éamonn Kearney |
 
-Die Bauern der Unterstadt bauten sie draußen bei ihren Feldern; bis 1885 stand sie allein auf dem Feld, dann wuchs Kirchacker um sie herum. Im Kirchhof liegen die Pestgräber von 1566 und der Feldpfarrer Eanna. Evangelisch wurde sie, weil die Gemeinde nach den Hexenprozessen von 1591 bis 1597, über die ihr Pfarrer schwieg, gegen das Handeln der katholischen Kirche protestierte, den Pfarrer absetzte und einen neuen einsetzte. *(Entwurf)*
+Die Bauern der Unterstadt bauten sie draußen bei ihren Feldern; bis 1885 stand sie allein auf dem Feld, dann wuchs Kirchacker um sie herum. Im Kirchhof liegen die Pestgräber von 1566 und der Feldpfarrer Eanna. Evangelisch wurde sie, weil die Gemeinde nach den Hexenprozessen von 1591 bis 1597, über die ihr Pfarrer schwieg, gegen das Handeln der katholischen Kirche protestierte, den Pfarrer absetzte und einen neuen einsetzte.
 
 **Tabea Reinhardt (37), Pfarrerin der Feldkirche** — kam vor sechs Jahren ins Tal; hält am Allerseelenabend die Andacht an den Pestgräbern und liest die Namen, die noch zu lesen sind. *(Buch der Menschen)*
 

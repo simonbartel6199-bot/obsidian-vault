@@ -4,7 +4,7 @@
 
 **Er regelt nicht:** die Stadt als Ganzes (Stadtbuch), die Bauwerke im Einzelnen (Gebäudeführer ST-39 bis ST-43, ST-56), die Hauptwache im Einzelnen (Dienstgebäudebuch Feuerwache), die Organisationen (Organisationsbände), Zahlen der Sozialstruktur (Gesellschaftsstruktur), die Menschen im Einzelnen (Buch der Menschen Firbrooks) und Lage und Maße im Einzelnen (Stadtplan).
 
-**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes, *(Vorschlag)* für Neues.
+**Kennzeichnung:** bis zur Bestätigung, *(offen)* für Ungeklärtes, *(Vorschlag)* für Neues.
 
 ---
 
@@ -54,7 +54,7 @@ Als die Pest zurückkehrt und der Kirchhof der Unterstadt voll ist, begräbt der
 
 ### Um 1620 · Die Feldkirche wird evangelisch
 
-Die Bauern, die bei der Feldkirche ihre Äcker haben, protestieren nach den Hexenprozessen von 1591 bis 1597, über die ihr Pfarrer schwieg, gegen das Handeln der katholischen Kirche, setzen ihren Pfarrer ab und einen neuen ein; *(Entwurf)* mit dem Übertritt des Fürsten Hywel 1619 wird die Feldkirche evangelisch. Die Kirche der Unterstadt am Dónalsplatz bleibt katholisch.
+Die Bauern, die bei der Feldkirche ihre Äcker haben, protestieren nach den Hexenprozessen von 1591 bis 1597, über die ihr Pfarrer schwieg, gegen das Handeln der katholischen Kirche, setzen ihren Pfarrer ab und einen neuen ein; mit dem Übertritt des Fürsten Hywel 1619 wird die Feldkirche evangelisch. Die Kirche der Unterstadt am Dónalsplatz bleibt katholisch.
 > **Was das bedeutet:** Die Feldkirche ist bis heute die evangelische Pfarrkirche von Kirchacker.
 
 ### 1741 · Die Leute von Ollersgrund
