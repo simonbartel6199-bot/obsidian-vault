@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01015
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01015"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Winter betreut er die Notfallseelsorge mit, weil er ehrenamtlich bei der Bergwacht ist
 
 ## Verbunden mit
-- 
+- [[Bergwacht]]
 
 ## Fundstellen
 - [[Themenband_Kirchen_und_Glaube#2 · Das Bistum und die Kathedrale]]

@@ -267,6 +267,6 @@
 
 **Rodolphe Al-Ali (41), Teamchef** — Restaurator für Karosserien in Val d'Orsenne; arbeitet mit dem Hammer auf dem Sandsack wie vor hundert Jahren und hat für das Team die verbreiterten Kotflügel des Pantera neu getrieben. Will eine eigene Werkstatt für alte Rennkarosserien eröffnen.
 
-**Elizabeth De Santis (58), Fahrerin, Startnummer 8, De Tomaso Pantera Gruppe 4** — Ärztin für Innere Medizin; hat den Pantera von ihrer Tante geerbt und erst mit fünfzig fahren gelernt, wie man ihn fährt. Fährt mit dem Helm ihrer Tante. Will, dass ihre Nichte den Wagen einmal am Ring fährt.
+**Elizabeth De Santis (58), Fahrerin, Startnummer 8, De Tomaso Pantera Gruppe 4** — Ärztin für Innere Medizin; hat den Pantera von ihrer Tante geerbt und erst mit fünfzig fahren gelernt, wie man ihn fährt. Trägt einen Helm nach heutiger Norm, lackiert in den Farben des alten Helms ihrer Tante. *(Entwurf)* Will, dass ihre Nichte den Wagen einmal am Ring fährt.
 
 **Massimiliano Maxwell (45), Fahrer, Startnummer 63, Jaguar E-Type** — Weinhändler; kauft und fährt nur Wagen, die er selbst schön findet, und hält die Rundenzeit für zweitrangig. Wird trotzdem jedes Jahr schneller. Will den E-Type einmal auf eigener Achse von Val d'Orsenne zum Ring und zurück fahren.

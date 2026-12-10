@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-14", "Bürgerbüro"]
 liegt_in: "[[Neustadt]]"
@@ -32,7 +33,7 @@ Baujahre 1596–1601 · Weserrenaissance, Kalkstein mit Zier aus Sandstein · Ne
 - Zierrat: Schmiedeeiserne Wandlaternen beiderseits des Portals und am Schwibbogen, Fahnenhalter am Austritt über der Utlucht, Blumenkästen an den Fenstern des ersten Obergeschosses.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Stadtverwaltung Firbrook]] · [[Baumeister Baudouin]] · [[Die Häuser am Hauptplatz (Neustadt)]] · [[Rathaus (Neustadt)]]
+- [[Neustadt]] · [[Stadtverwaltung Firbrook]] · [[Baumeister Baudouin]] · [[Die Häuser am Hauptplatz (Neustadt)]] · [[Rathaus (Neustadt)]] · [[Untertorstraße]] · [[Hauptplatz]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

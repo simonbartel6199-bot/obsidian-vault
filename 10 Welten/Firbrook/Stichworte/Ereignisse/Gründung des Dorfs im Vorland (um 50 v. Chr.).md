@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "um 50 v. Chr."
@@ -20,7 +21,7 @@ Gründung des Dorfs im Vorland: Eine Familie, die sich dem Zoll nicht beugen wil
 - Die Quelle bleibt in Frauenhand, der Weg in Säumerhand, der Zoll in Fürstenhand, und das Vorland bleibt eigensinnig.
 
 ## Verbunden mit
-- Epoche: [[Die Quelle, der Weg und der Zoll (Epoche)]]
+- Epoche: [[Die Quelle, der Weg und der Zoll (Epoche)]] · [[Vorland]] · [[Neelville]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

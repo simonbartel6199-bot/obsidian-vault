@@ -1,5 +1,6 @@
 ---
 typ: veranstaltung
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Buch_der_kleinen_Vereine", "Terminkalender", "Themenband_Kirchen_und_Glaube"]
@@ -20,7 +21,7 @@ An jedem Adventswochenende — Adventskonzerte · Kathedrale · Kathedrale · *b
 - Aus der Kirche klingt das Adventskonzert der Woche; er setzt sich hinten in die letzte Bank, bis die Orgel verklingt.
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]]
+- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Neelville]]
 
 ## Fundstellen
 - [[Terminregister]]

@@ -1,5 +1,6 @@
 ---
 typ: platz
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Unterstadt]]"]
@@ -18,7 +19,7 @@ der Platz vor der Kirche
 - Name nach: Pfarrer Dónal, der die Kirche baute
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Pfarrer Dónal]] · [[Kirche mit Kirchhof (Unterstadt)]]
+- [[Unterstadt]] · [[Pfarrer Dónal]] · [[Kirche mit Kirchhof (Unterstadt)]] · [[Strohsterne am größten Bergahorn]] · [[Weihnachtsbaum am Dónalsplatz]]
 
 ## Fundstellen
 - [[Viertelband_Nord]]

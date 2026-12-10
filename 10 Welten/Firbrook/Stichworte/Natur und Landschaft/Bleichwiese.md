@@ -1,5 +1,6 @@
 ---
 typ: wiese
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Lèana a' Ghealachaidh"]
 liegt_in: ["[[Tal]]", "[[Klosterbrunn]]"]
@@ -21,7 +22,7 @@ Wiese, auf der früher Leinen gebleicht wurde · Klosterbrunn, am Mühlkanal
 - Benannte Wiesen: Kranichwiese, Krokuswiese, Sonnwendwiese, Hirtenwiese, Säumerwiese, Bleichwiese und Gärtnerwiese (Ortsnamenregister, Abschnitt 8).
 
 ## Verbunden mit
-- [[Tal]] · [[Klosterbrunn]]
+- [[Tal]] · [[Klosterbrunn]] · [[Mühlkanal]] · [[Kranichwiese]] · [[Krokuswiese]] · [[Sonnwendwiese]] · [[Hirtenwiese]] · [[Säumerwiese]] · [[Gärtnerwiese]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

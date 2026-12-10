@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00926
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00926"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Füttert im Winter die Tauben im Ratshof, obwohl ein Schild es verbietet, das er selbst aufgehängt hat
 
 ## Verbunden mit
-- [[Neustadt]] · [[Ralph Cartwright]]
+- [[Neustadt]] · [[Ralph Cartwright]] · [[Hauptplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

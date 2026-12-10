@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Berggasthaus Edelweißkopf"]
 liegt_in: ["[[Gebirge]]"]
@@ -20,7 +21,7 @@ Berggasthaus (Kategorie III) an der Bergstation der Seilbahn · Edelweißkopf, c
 - Berggasthaus Edelweißkopf (ca. 2.710 m): über der Baumgrenze; Sockel und Erdgeschoss ganz aus Feldstein, nur das Obergeschoss aus Rundholz, zwei Kamine; zur Talseite eine verglaste Veranda gegen den Wind.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Berggasthäuser (Gebirge)]] · [[Edelweißkopf]] · [[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]]
+- [[Gebirge]] · [[Berggasthäuser (Gebirge)]] · [[Edelweißkopf]] · [[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]] · [[Iain Ashby]] · [[Berggasthaus Salzpass (Gebirge)]] · [[Pilgerhaus (Gebirge)]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

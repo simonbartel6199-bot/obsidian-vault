@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00059
 welt: "[[Firbrook]]"
 aliases: ["Maredudd", "FB-P-00059"]

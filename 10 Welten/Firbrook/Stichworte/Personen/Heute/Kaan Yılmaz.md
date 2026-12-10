@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00565
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00565"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat das Lastenrad bei Hagen Jenkins bauen lassen und fährt es so schnell, dass die Straßenbahnfahrer ihm zuwinken
 
 ## Verbunden mit
-- [[Gartenfeld]]
+- [[Gartenfeld]] · [[Herluinstraße]] · [[Hagen Jenkins]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]

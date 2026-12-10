@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01110
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01110"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - war selbst als Kind in der Kita, die er jetzt leitet
 
 ## Verbunden mit
-- 
+- [[Bjarnasonweg]] · [[Kirchacker]] · [[Estrella Jarvis]]
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00415
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00415"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - lernt auf dem Hof Wiegand
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Solène Guérin]]
+- [[Unterstadt]] · [[Solène Guérin]] · [[Fischerwiek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

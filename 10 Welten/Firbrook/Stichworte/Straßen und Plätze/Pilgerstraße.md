@@ -1,5 +1,6 @@
 ---
 typ: straße
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Neustadt]]"]
@@ -18,7 +19,7 @@ vom Osttor südlich an der Kathedrale vorbei an die Südostecke
 - Name nach: dem Pilgrims Pass
 
 ## Verbunden mit
-- [[Neustadt]] · [[Pilgerstraße (Neustadt)]]
+- [[Neustadt]] · [[Pilgerstraße (Neustadt)]] · [[Pilgrims Pass]]
 
 ## Fundstellen
 - [[Viertelband_Altstadt]]

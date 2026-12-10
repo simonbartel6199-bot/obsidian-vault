@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00715
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00715"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Putzt vor der Mettenschicht die Tafel mit den elf Namen neben dem Altar mit einem eigenen Tuch, das sonst nie benutzt wird
 
 ## Verbunden mit
-- [[Candlewick]] · [[Ffion Jenkins]] · [[Glynis Lloyd]] · [[Wilf Coates]]
+- [[Candlewick]] · [[Ffion Jenkins]] · [[Glynis Lloyd]] · [[Wilf Coates]] · [[Mettenschicht]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hang]]

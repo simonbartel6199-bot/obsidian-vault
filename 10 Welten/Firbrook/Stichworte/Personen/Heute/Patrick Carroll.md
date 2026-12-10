@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01071
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01071"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spielt statt der Schulglocke auf dem Flur eine Melodie, wenn die Pause zu Ende ist
 
 ## Verbunden mit
-- 
+- [[Gartenfeld]]
 
 ## Fundstellen
 - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]

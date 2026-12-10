@@ -1,5 +1,6 @@
 ---
 typ: naturdenkmal
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Hoflinde"]
 liegt_in: ["[[Burg (Unterstadt)]]"]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00090
 welt: "[[Firbrook]]"
 aliases: ["Elen", "FB-P-00090"]
@@ -29,7 +30,7 @@ Der Sohn der Fürstin Elen kehrt als Fürst zum alten Glauben zurück; die Gemei
 - … weitere 8 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Fürst Rhydian]] · [[Fürst Gethin]] · [[Fürst Dewi]] · [[Abt Ciarán]] · [[Tudwal]]
+- [[Polizeiinspektion]] · [[Fürst Rhydian]] · [[Fürst Gethin]] · [[Fürst Dewi]] · [[Abt Ciarán]] · [[Tudwal]] · [[Elen von Eporedor]] · [[Bela Gerung]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#Grundriss mit Koordinaten]]

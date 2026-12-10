@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01119
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01119"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - im ersten Jahr nach der Ausbildung; hält beim Klettern unten die Matte
 
 ## Verbunden mit
-- 
+- [[Gartenfeld]] · [[Leonor Madden]]
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

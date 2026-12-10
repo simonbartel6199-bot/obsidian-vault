@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00889
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00889"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - drei: an der De-la-Haye-Straße 13, am Proinsiasplatz 3, an der Herluinstraße 116
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Gartenfeld]] · [[Herluinstraße]] · [[De-la-Haye-Straße]] · [[Proinsiasplatz]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#Kinderfeuerwehr]]
