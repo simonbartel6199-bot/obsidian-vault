@@ -453,3 +453,11 @@
 | Konzerte im Kloster | im Advent; mittwochs; 19:30 Uhr | *(offen)* | *(offen)* | Themenband Weihnachten und Advent 10 | Zeitangabe · Konzert | / Konzerte im Kloster / Klosterkirche oder Great Hall / im Advent mittwochs, 19:30 Uhr / Abtei und Isla-Hochschule / |
 | Adventsfeier im Sitzungssaal | Heiligabend | *(offen)* | *(offen)* | Themenband Weihnachten und Advent 11 | Zeitangabe · Fest | Advent in der Fahrzeughalle, die Rettungswache an Heiligabend auf der Wache mit Tag- und Nachtdienst und die Stadtverwaltung bei der Adventsfeier im Sitzungssaal. |
 | Nach dem Fest | 6. Januar | *(offen)* | *(offen)* | Themenband Weihnachten und Advent 14 | Zeitangabe · Fest | / Nach dem Fest / Nach dem 6. Januar machen einige Läden zwei Wochen Ferien, und die Stadt wird so still wie im ganzen Jahr nicht. / |
+
+### Aus Themenband Kirchen und Glaube · 2026-12-10
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Kindergottesdienst | Heiligabend; jedes Jahr | *(offen)* | *(offen)* | Themenband Kirchen und Glaube 5 | Zeitangabe · Gottesdienst | Wibke Regan (36), Älteste, Kinder, Jugend und Familien — Erzieherin; leitet den Kindergottesdienst und das Krippenspiel an Heiligabend, bei dem jedes Jahr ein Gartenfelder Schaf mi… |
+| Fußballturnier | im Sommer | *(offen)* | *(offen)* | Themenband Kirchen und Glaube 5 | Zeitangabe · Sport | Leon Bryant (34), Ältester, Kinder, Jugend und Familien — Jugendtrainer; leitet die Jugendgruppe im Gemeindehaus und hält mit den Konfirmanden im Sommer ein Fußballturnier gegen di… |
+| Familienfest | *(offen)* | *(offen)* | *(offen)* | Themenband Kirchen und Glaube 6 | Veranstaltungswort · Fest | Corey Holm (44), Ältester, Kasse und Gebäude — Bootsbauer; hat die Bänke der weißen Kirche so umgebaut, dass sie sich für das Familienfest zur Seite klappen lassen, und baut sie da… |
