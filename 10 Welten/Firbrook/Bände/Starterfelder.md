@@ -34,7 +34,7 @@
 | IMSA | **57** |
 | WEC | **37** |
 | GTWC | **43** |
-| IGTC | *(offen)* |
+| IGTC | **36** *(Entwurf)* |
 
 ## Kapitel 2 · Formelserie
 
@@ -335,3 +335,46 @@ Zwei Sprintrennen über je 60 Minuten, **43** Wagen in vier Klassen: Pro **14**,
 | 555 | McLaren 720S GT3 Evo | Gold Cup | CSA Racing | Romain Andriolo, Simon Gachet |
 | 163 | Lamborghini Temerario GT3 | Gold Cup | VSR | Mattia Michelotto, Loris Spinelli |
 | 991 | BMW M4 GT3 Evo | Bronze Cup | Paradine Competition | Augusto Farfus, Darren Leung |
+
+## Kapitel 9 · IGTC *(Entwurf)*
+
+Lauf über 12 Stunden, **36** Wagen in vier Klassen: Pro **17**, Pro-Am **4**, Silver **5**, Bronze **10**.
+
+| Nr. | Fahrzeug | Klasse | Team | Fahrer |
+|---|---|---|---|---|
+| 1 | BMW M4 GT3 Evo | Pro | Rowe Racing | Dan Harper, Sheldon van der Linde, Dries Vanthoor |
+| 98 | BMW M4 GT3 Evo | Pro | Rowe Racing | Jake Dennis, Augusto Farfus, Raffaele Marciello |
+| 32 | BMW M4 GT3 Evo | Pro | Team WRT | Jordan Pepper, Kelvin van der Linde, Charles Weerts |
+| 46 | BMW M4 GT3 Evo | Pro | Team WRT | Valentino Rossi, Max Hesse, Jens Klingmann |
+| 77 | BMW M4 GT3 Evo | Pro | Schubert Motorsport | Philipp Eng, Robin Frijns, Marco Wittmann |
+| 2 | Chevrolet Corvette Z06 GT3.R | Pro | Johor Motorsports Racing JMR | Nicky Catsburg, Alexander Sims, Scott McLaughlin |
+| 50 | Ferrari 296 GT3 Evo | Pro | AF Corse | Sean Gelael, Arthur Leclerc, Lilou Wadoux |
+| 64 | Ford Mustang GT3 Evo | Pro | HRT Ford Racing | Arjun Maini, Fabio Scherer, Thomas Drouet |
+| 67 | Ford Mustang GT3 Evo | Pro | HRT Ford Racing | Christopher Mies, Dennis Olsen, Frédéric Vervisch |
+| 3 | Mercedes-AMG GT3 Evo | Pro | Mercedes-AMG Team Verstappen Racing | Jules Gounon, Daniel Juncadella, Max Verstappen |
+| 17 | Mercedes-AMG GT3 Evo | Pro | GetSpeed Team PCX | Maximilian Götz, Maxime Martin, Fabian Schiller |
+| 48 | Mercedes-AMG GT3 Evo | Pro | Winward Racing | Lucas Auer, Maro Engel, Luca Stolz |
+| 911 | Porsche 911 GT3 R (992.2) | Pro | Manthey | Kévin Estre, Ayhancan Güven, Thomas Preining |
+| 80 | Porsche 911 GT3 R (992.2) | Pro | Lionspeed GP | Bastian Buus, Ricardo Feller, Laurens Vanthoor |
+| 22 | Porsche 911 GT3 R (992.2) | Pro | Schumacher CLRT | Matt Campbell, Frédéric Makowiecki, Laurin Heinrich |
+| 54 | Porsche 911 GT3 R (992.2) | Pro | Dinamic GT | Michael Christensen, Loek Hartog, Joel Sturm |
+| 44 | Porsche 911 GT3 R (992.2) | Pro | Falken Motorsports | Klaus Bachler, Sven Müller, Morris Schuring |
+| 65 | Ford Mustang GT3 Evo | Pro-Am | HRT Ford Racing | Hubert Haupt, Vincent Kolb, David Schumacher |
+| 999 | Mercedes-AMG GT3 Evo | Pro-Am | GetSpeed | Jordan Boisson, Patrick Charlaix, Marvin Klein |
+| 86 | Porsche 911 GT3 R (992.2) | Pro-Am | High Class Racing | Anders Fjordbach, Kerong Li, Yuan Bo |
+| 123 | Porsche 911 GT3 R (992.2) | Pro-Am | Mühlner Motorsport | Alex Brundle, Ben Bünnagel, Tobias Müller |
+| 30 | BMW M4 GT3 Evo | Silver | Team WRT | Amaury Cordeel, Matisse Lismont, Ignacio Montenegro |
+| 52 | Ferrari 296 GT3 Evo | Silver | AF Corse | Jef Machiels, Gilles Stadsbader, Matías Zagazeta |
+| 6 | Mercedes-AMG GT3 Evo | Silver | GetSpeed Team Bartone Bros | Anthony Bartone, Karol Basz, Aurélien Panis |
+| 20 | Mercedes-AMG GT3 Evo | Silver | Team Motopark | Rui Andrade, Christian Mansell, Yannick Mettler |
+| 9 | Porsche 911 GT3 R (992.2) | Silver | Pure Rxcing | Alex Malykhin, Alexey Nesov, Enzo Trulli |
+| 991 | BMW M4 GT3 Evo | Bronze | Paradine Competition | Leyton Fourie, James Kellett, Darren Leung |
+| 74 | Ferrari 296 GT3 Evo | Bronze | Kessel Racing | Dustin Blattner, Dennis Marschall, Ben Tuck |
+| 60 | Ferrari 296 GT3 Evo | Bronze | JMW Motorsport | Pierre-Louis Chovet, Tim Heinemann, Rolf Ineichen |
+| 12 | Mercedes-AMG GT3 Evo | Bronze | GetSpeed Team Dubai | Mikaël Grenier, Tom Kalender, Gabriel Rindone |
+| 87 | Mercedes-AMG GT3 Evo | Bronze | Winward Racing | Marvin Dienst, Gabriele Piana, Rinat Salikhov |
+| 222 | Mercedes-AMG GT3 Evo | Bronze | 2 Seas Motorsport | Reece Barr, Charles Dawson, Kiern Jewiss |
+| 89 | Porsche 911 GT3 R (992.2) | Bronze | Lionspeed GP | Axcil Jefferies, Patrick Kolb, Bashar Mardini |
+| 93 | Porsche 911 GT3 R (992.2) | Bronze | Ziggo Sport – Tempesta Racing | Eddie Cheever III, Chris Froggatt, Jonathan Hui |
+| 97 | Porsche 911 GT3 R (992.2) | Bronze | Rutronik Racing | Antares Au, Michelle Gatting, Martin Rump |
+| 79 | Porsche 911 GT3 R (992.2) | Bronze | Tsunami RT | Fabio Babini, Hiroshi Hamaguchi, Johannes Zelger |
