@@ -186,6 +186,8 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Letzter Samstag im Februar — Ausbildungsbörse mit den Betrieben des Tals** · Rosalie-Bouchard-Arena · Stadt, Amt 80 · *formelbasiert* · für Schülerinnen, Schüler und Eltern
 
+**Letzter Samstag im Februar — die Feuerwehr setzt den Obelisken wieder auf Grahams Brunnen, danach läuft der Brunnen wieder** · Hauptplatz, Grahams Brunnen (ST-09) · Stadt, Feuerwehr · *formelbasiert* · für alle, die zuschauen *(Entwurf)*
+
 ### März
 
 **1. Samstag im März — Schauturnen** · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · TV Firbrook 1848 · *formelbasiert* · für alle
@@ -408,7 +410,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **3. Samstag im November — Skibörse** · Talstation der Seilbahn (ST-46) · SC Firbrook · *formelbasiert* · für alle
 
-**Ende November — der große Weihnachtsbaum der Stadt wird im Brunnen aufgestellt** · Hauptplatz, vor der Kathedrale · Stadt, Aufstellen durch die Feuerwehr · *lose*
+**Mittwoch vor dem Samstag vor dem 1. Advent (23. bis 29. November) — die Feuerwehr hebt den Obelisken mit dem Kran von Grahams Brunnen und stellt den großen Weihnachtsbaum der Stadt in die Stahlhülse im Sockel; Donnerstag und Freitag wird er geschmückt** · Hauptplatz, Grahams Brunnen (ST-09) · Stadt, Feuerwehr · *beweglich* · für alle, die zuschauen *(Entwurf)*
 
 **Samstag vor dem 1. Advent (26. November bis 2. Dezember), 17 Uhr — Eröffnung des Weihnachtsmarkts mit dem Einschalten der Lichter; bis Heiligabend Mo–Do 11–21, Fr–Sa 11–22, So 11–20 Uhr** · Hauptplatz, Zunftgasse, Isobelgasse, Litumaraplatz · Stadt, Amt 80 Wirtschaft und Tourismus · *beweglich* · für alle
 

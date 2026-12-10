@@ -210,7 +210,7 @@ Vier Hauptstraßen führen von den Stadttoren auf den Platz: die Untertorstraße
 ### Im Jahreslauf
 
 - **Im Sommer** läuft der Brunnen, die Gasthäuser stellen Tische auf den Platz, am Rand stehen Blumen.
-- **Im Herbst** wird der Obelisk vom Brunnen gehoben; Ende November stellt die Feuerwehr die große Weißtanne in den Sockel, wie seit 1903.
+- **Ende November** hebt die Feuerwehr den Obelisken vom Brunnen und stellt am selben Tag die große Weißtanne in den Sockel, wie seit 1903; am letzten Samstag im Februar setzt sie den Obelisken wieder auf. *(Entwurf)*
 - **Im Advent** ist der Platz das Herz der Weihnachtsstadt: der Baum mit Lichtern und Sternen aus Stroh und Messing, Girlanden am Westbau der Kathedrale, ein Stern in jedem Fenster des Tambours, Laternen auf dem Beckenrand. Der Weihnachtsmarkt der Stadt steht auf dem Hauptplatz und zieht sich in Zunftgasse und Isobelgasse bis auf den Litumaraplatz; die Stadt richtet ihn aus, mit Amt 80 Wirtschaft und Tourismus.
 - **Im Winter** ist der Brunnen leer, der Schnee wird vom Platz geräumt und am Rand zu Wällen geschoben; die vier Jahreszeiten schauen unter den Zweigen hervor.
 
@@ -405,7 +405,7 @@ Das ganze Hochgebirge außerhalb der Gemeindegebiete ist seit 1984 Nationalpark,
 
 **Am Nachmittag** fährt er zurück. Vom Hof aus sieht er die Hänge, die über dem dunklen Nadelwald in Bändern golden leuchten, wo die Lärchen stehen, und unten im Tal die gelben und roten Pappeln und Ahorne an der Firwater. Es riecht nach Laub, Kartoffelfeuer und Holzrauch.
 
-**Abends** wird es früh dunkel. Wenige Wochen später wird in der Stadt der Obelisk vom Brunnen gehoben, bald kommt der Baum, und am elften November ziehen die Kinder mit Laternen zum Martinsfeuer, im Wechsel auf dem Stadtplatz und auf der Burg. Am Morgen danach liegt auf den Gipfeln der erste Schnee.
+**Abends** wird es früh dunkel. Wenige Wochen später, am elften November, ziehen die Kinder mit Laternen zum Martinsfeuer, im Wechsel auf dem Stadtplatz und auf der Burg. Am Morgen danach liegt auf den Gipfeln der erste Schnee. Ende November hebt die Feuerwehr den Obelisken vom Brunnen und stellt den Baum hinein. *(Entwurf)*
 
 ---
 

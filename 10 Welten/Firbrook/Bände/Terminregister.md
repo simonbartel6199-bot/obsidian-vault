@@ -296,7 +296,7 @@
 | ✓ Almabtrieb der Ostalmen | zweiter Samstag im September | Ostalmen direkt nach Glenhaven, Viehscheid am Esunertosplatz | Almgenossenschaft Sommerweiden | GF ST-07 (Monatsbild), Stadtbuch 3d, TB LAF 8 |
 | ✓ Almabtrieb der Nord- und Westalmen | dritter Samstag im September | über Passstraße Nord, Ategnatastraße, Aubry-Ring und Herluinstraße nach Neelville, der Aubry-Ring an diesem Tag gesperrt; Viehscheid am Matugenaplatz | Almgenossenschaft Warmes Land | GF ST-07 (Monatsbild), Stadtbuch 3d, TB LAF 8 |
 | ✓ Obsternte mit Gästen und Schulklassen | Oktober | Burg, Streuobstwiese | Burggärtner, Jugendherberge | BWB Burg 3.21 |
-| Obelisk des Brunnens abgehoben und eingelagert | Herbst *(Rückkehr offen)* | Hauptplatz | Stadt | GF ST-09 |
+| ✓ Obelisk des Brunnens abgehoben und eingelagert, danach wieder aufgesetzt *(Entwurf)* | Ende November mit dem Aufstellen des Baums; zurück am letzten Samstag im Februar | Hauptplatz | Stadt, Feuerwehr | GF ST-09 |
 | ✓ Käsepreis: Bergkäse aus dem Vorland und aus dem Kessel, Jury aus der Stadt | Herbstmarkt *(Tag offen)* | Herbstmarkt *(Ort offen)* | Ehrbare Käsergilde vom Tal; Jury aus der Stadt | Geschichtsbuch 8, Stadtbuch, Buch der kleinen Vereine |
 | ✓ Erntewagenfest: der erste Erntewagen wird bekränzt durch die Stadt gefahren, seit 1817 | Herbst *(Tag offen)* | Stadt | *(offen)* | Geschichtsbuch 13, Stadtbuch, Themenband Nahverkehr 9 |
 | ✓ Tag der offenen Tür der Feuerwehr | 1. Sonntag im Oktober, 10:00–17:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 11 |
@@ -352,8 +352,6 @@
 
 ## 5 · Zur Klärung *(offen)*
 
-- **Weihnachtsbaum auf dem Hauptplatz und Obelisk:** folgt später.
-- **Weihnachtsmärkte:** weitere Märkte folgen.
 
 ---
 
