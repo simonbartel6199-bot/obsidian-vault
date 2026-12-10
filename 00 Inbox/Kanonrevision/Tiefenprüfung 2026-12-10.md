@@ -33,7 +33,7 @@ tags: [bericht, kanonrevision]
 > - [[Zahlenregister]] Z. 144 „Auspendler aus der Stadt“ = rund 2.600: die Zahl steht in Stadtband nicht · „| Auspendler aus der Stadt | rund 2.600 | Personen | Gesellschaftsstruktur 1, SB 6 |“
 
 > [!note]- S4 · Personenzahl im Namensregister weicht von den Einträgen ab (1)
-> - [[Namensregister_neutral]] Register nennt 860 lebende Personen, in den Bänden stehen 824 verschiedene Einträge mit Alter · „Buch_der_Menschen_Firbrook 430, Personenband_Feuerwehr 128, Buch_der_Menschen_Doerfer 98, Themenband_Bildung 46, Themenb“
+> - [[Namensregister_neutral]] Register nennt 860 lebende Personen, in den Bänden stehen 825 verschiedene Einträge mit Alter · „Buch_der_Menschen_Firbrook 431, Personenband_Feuerwehr 128, Buch_der_Menschen_Doerfer 98, Themenband_Bildung 46, Themenb“
 
 ## Personen und Lebensläufe (19)
 
