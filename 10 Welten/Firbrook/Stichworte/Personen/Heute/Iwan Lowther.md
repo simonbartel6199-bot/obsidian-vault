@@ -7,7 +7,7 @@ aliases: ["Beigeordneter Iwan Lowther", "FB-P-00532"]
 alter: 49
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
-quelle: ["Organisationsband_Stadtverwaltung", "Stadtbuch"]
+quelle: ["Oeffentliches_Netz", "Organisationsband_Stadtverwaltung", "Stadtbuch"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Iwan Lowther
@@ -15,9 +15,10 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · IV · Bauen und Umwelt · Beigeordneter, Dezernat IV · Beigeordneter, Bauen und Umwelt · Stadtverwaltung Firbrook
+49 Jahre · Amt · IV · Bauen und Umwelt · Beigeordneter, Dezernat IV · Beigeordneter, Bauen und Umwelt · Stadtverwaltung Firbrook
 
 ## Stichworte
+- Beigeordneter, Dezernat IV; Bau, steht zwischen Denkmalpflege und Bauherren
 - 61 Stadtplanung
 - 63 Bauordnung und Denkmalschutz
 - 65 Hochbau und Liegenschaften
@@ -30,6 +31,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Stadtverwaltung Firbrook]] · [[Nationalpark]]
 
 ## Fundstellen
+- [[Oeffentliches_Netz#2.1 · Die Akteure]]
 - [[Organisationsband_Stadtverwaltung#Gliederung]]
 - [[Organisationsband_Stadtverwaltung#Führung]]
 - [[Organisationsband_Stadtverwaltung#6 · Personal]]

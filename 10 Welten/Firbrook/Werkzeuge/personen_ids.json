@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1386,
+ "naechste": 1397,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -2292,7 +2292,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Anouk Vermeulen.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "rolle": "61 Stadtplanung",
+   "rolle": "Amt; 61 Stadtplanung",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -2892,7 +2892,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Carwyn Price.md",
    "geburtsjahr": 1971,
    "zeit": null,
-   "rolle": "Denkmal und Kulturgut; 63 Bauordnung und Denkmalschutz; 63 Bauordnung und Denkmalschutz; genehmigt Ferienwohnungen in de",
+   "rolle": "Amt; Denkmal und Kulturgut; 63 Bauordnung und Denkmalschutz; 63 Bauordnung und Denkmalschutz; genehmigt Ferienwohnungen ",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -3073,7 +3073,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Clive Holloway.md",
    "geburtsjahr": 1966,
    "zeit": null,
-   "rolle": "Erster Beigeordneter, Dezernat II, allgemeiner Vertreter; Erster Beigeordneter, Dezernat II; Erster Beigeordneter",
+   "rolle": "Amt; Erster Beigeordneter, Dezernat II, allgemeiner Vertreter; Erster Beigeordneter, Dezernat II; Erster Beigeordneter",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -3323,7 +3323,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Davina Ó Néill.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "rolle": "I · Verwaltung und Finanzen; Bürgermeisterin, Dezernat I; Bürgermeisterin",
+   "rolle": "Mandat und Amt; I · Verwaltung und Finanzen; Bürgermeisterin, Dezernat I; Bürgermeisterin",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -5323,7 +5323,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Iwan Lowther.md",
    "geburtsjahr": 1977,
    "zeit": null,
-   "rolle": "IV · Bauen und Umwelt; Beigeordneter, Dezernat IV; Beigeordneter, Bauen und Umwelt",
+   "rolle": "Amt; IV · Bauen und Umwelt; Beigeordneter, Dezernat IV; Beigeordneter, Bauen und Umwelt",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -5703,7 +5703,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Karen Fairfax.md",
    "geburtsjahr": 1967,
    "zeit": null,
-   "rolle": "10 Hauptamt",
+   "rolle": "Amt; 10 Hauptamt",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -6473,7 +6473,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Maeve Hogan.md",
    "geburtsjahr": 1976,
    "zeit": null,
-   "rolle": "20 Kämmerei",
+   "rolle": "Amt; 20 Kämmerei",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -7365,7 +7365,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Nicolas Garnier.md",
    "geburtsjahr": 1981,
    "zeit": null,
-   "rolle": "80 Wirtschaft und Tourismus",
+   "rolle": "Amt; 80 Wirtschaft und Tourismus",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -8315,7 +8315,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Sandrine Morel.md",
    "geburtsjahr": 1978,
    "zeit": null,
-   "rolle": "III · Soziales, Jugend und Bildung; Beigeordnete, Dezernat III; Beigeordnete, Soziales, Jugend und Bildung",
+   "rolle": "Amt; III · Soziales, Jugend und Bildung; Beigeordnete, Dezernat III; Beigeordnete, Soziales, Jugend und Bildung",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -10090,7 +10090,7 @@
    "geburtsjahr": 1971,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Geschäftsführerin und Glasbläsermeisterin"
+   "rolle": "Betrieb; Geschäftsführerin und Glasbläsermeisterin"
   },
   {
    "id": "FB-P-01009",
@@ -12469,7 +12469,7 @@
    "geburtsjahr": 1977,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Leitung"
+   "rolle": "Betrieb; Leitung"
   },
   {
    "id": "FB-P-01246",
@@ -12679,7 +12679,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bauunternehmen Duffy; Bauunternehmen Duffy, Hoch- und Tiefbau, Winterdienst für die Pässe im Auftrag der Stadt"
+   "rolle": "Bauunternehmen Duffy; Betrieb; Bauunternehmen Duffy, Hoch- und Tiefbau, Winterdienst für die Pässe im Auftrag der Stadt"
   },
   {
    "id": "FB-P-01267",
@@ -12779,7 +12779,7 @@
    "geburtsjahr": 1969,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Molkerei der Höfe, Genossenschaft der Höfe von Kessel und Vorland: Milch, Butter, Käse; dazu der Maschinenhof der Genoss"
+   "rolle": "Betrieb und Verband; Molkerei der Höfe, Genossenschaft der Höfe von Kessel und Vorland: Milch, Butter, Käse; dazu der Ma"
   },
   {
    "id": "FB-P-01277",
@@ -13870,6 +13870,116 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Sport und Rennstrecke"
+  },
+  {
+   "id": "FB-P-01386",
+   "seit": "2026-12-10",
+   "name": "Tiziana Colin",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Tiziana Colin.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bürgerliste Firbrook"
+  },
+  {
+   "id": "FB-P-01387",
+   "seit": "2026-12-10",
+   "name": "Arianwen Merz",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Arianwen Merz.md",
+   "geburtsjahr": 1969,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Gemeinsam fürs Tal"
+  },
+  {
+   "id": "FB-P-01388",
+   "seit": "2026-12-10",
+   "name": "Ghislain Reinhold",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ghislain Reinhold.md",
+   "geburtsjahr": 1962,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bergwald"
+  },
+  {
+   "id": "FB-P-01389",
+   "seit": "2026-12-10",
+   "name": "Ariadne Chiasson",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ariadne Chiasson.md",
+   "geburtsjahr": 1983,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Tal und Gast"
+  },
+  {
+   "id": "FB-P-01390",
+   "seit": "2026-12-10",
+   "name": "Elain Morris",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Elain Morris.md",
+   "geburtsjahr": 1956,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Altstadtfreunde"
+  },
+  {
+   "id": "FB-P-01391",
+   "seit": "2026-12-10",
+   "name": "Juda Lewis",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Juda Lewis.md",
+   "geburtsjahr": 1976,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Die Dörfer in der Stadt"
+  },
+  {
+   "id": "FB-P-01392",
+   "seit": "2026-12-10",
+   "name": "Timo Blanc",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Timo Blanc.md",
+   "geburtsjahr": 1979,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Weiße Weihnacht"
+  },
+  {
+   "id": "FB-P-01393",
+   "seit": "2026-12-10",
+   "name": "Tigris Pappas",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Tigris Pappas.md",
+   "geburtsjahr": 1986,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Schlittenfreunde"
+  },
+  {
+   "id": "FB-P-01394",
+   "seit": "2026-12-10",
+   "name": "Michal Giroux",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Michal Giroux.md",
+   "geburtsjahr": 1990,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Freunde des Murmeltiers"
+  },
+  {
+   "id": "FB-P-01395",
+   "seit": "2026-12-10",
+   "name": "Geschäftsführerin Gwenaëlle McCarthy",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Geschäftsführerin Gwenaëlle McCarthy.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Betrieb"
+  },
+  {
+   "id": "FB-P-01396",
+   "seit": "2026-12-10",
+   "name": "Geschäftsführerin Seonaid Whitaker",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Geschäftsführerin Seonaid Whitaker.md",
+   "geburtsjahr": 1974,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Betrieb"
   }
  ],
  "weltjahr": 2026,

@@ -7,7 +7,7 @@ aliases: ["FB-P-01266"]
 alter: 52
 viertel: []
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Wirtschaft_und_Handel"]
+quelle: ["Buch_der_Menschen_Firbrook", "Oeffentliches_Netz", "Themenband_Wirtschaft_und_Handel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Tom Duffy
@@ -15,10 +15,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Bauunternehmen Duffy · Bauunternehmen Duffy, Hoch- und Tiefbau, Winterdienst für die Pässe im Auftrag der Stadt
+52 Jahre · Bauunternehmen Duffy · Betrieb · Bauunternehmen Duffy, Hoch- und Tiefbau, Winterdienst für die Pässe im Auftrag der Stadt
 
 ## Stichworte
 - führt in dritter Generation den größten privaten Betrieb des Tals, rund 150 Leute, Hoch- und Tiefbau; im Winter räumt er mit den Stadtwerken die Passstraßen, und dann brennt auf seinem Hof die ganze Nacht Licht
+- rund 150 Beschäftigte; Winterdienst für die Passstraßen im Auftrag der Stadt, Kranwagen an Renntagen
 - Am Sägewerk 2
 - rund 150, die meisten auf den Baustellen
 
@@ -27,4 +28,5 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]
+- [[Oeffentliches_Netz#2.1 · Die Akteure]]
 - [[Themenband_Wirtschaft_und_Handel#8 · Außengebiete]]

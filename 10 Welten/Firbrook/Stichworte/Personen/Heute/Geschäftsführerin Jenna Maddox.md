@@ -7,7 +7,7 @@ aliases: ["FB-P-01245"]
 alter: 49
 viertel: []
 organisation: ["[[Glenhaven Ring GmbH]]"]
-quelle: ["Organisationsband_Rennstrecke"]
+quelle: ["Oeffentliches_Netz", "Organisationsband_Rennstrecke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Geschäftsführerin Jenna Maddox
@@ -15,12 +15,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Leitung · Glenhaven Ring GmbH
+49 Jahre · Betrieb · Leitung · Glenhaven Ring GmbH
 
 ## Stichworte
+- Gesellschafter: Automobilclub Salzpass 51 %, Stadt 20 %, Ortsgemeinde Glenhaven 20 %, Höfe des Kessels 9 %
 
 ## Verbunden mit
-- [[Glenhaven Ring GmbH]]
+- [[Glenhaven Ring GmbH]] · [[Salzpass]] · [[Glenhaven]]
 
 ## Fundstellen
+- [[Oeffentliches_Netz#2.1 · Die Akteure]]
 - [[Organisationsband_Rennstrecke#1 · Überblick, Träger und Finanzierung]]

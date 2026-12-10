@@ -22,7 +22,7 @@ Pass, Passstraße West · Westen, ca. 2.170 m
 - Passbus Salzpass: Busbahnhof – Herluinstraße – Aubry-Ring – Sveinssonstraße – Passstraße West über den Salzpass (ca. 2.170 m) – aus dem Tal; alle 2 Stunden.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Pilgrims Pass]] · [[Herluinstraße]] · [[Aubry-Ring]] · [[Sveinssonstraße]] · [[Rennen auf der Rennstrecke]] · [[Naoise Fitzgerald]] · [[Linh Kenny]] · [[Eoin Rivière]]
+- [[Gebirge]] · [[Pilgrims Pass]] · [[Herluinstraße]] · [[Aubry-Ring]] · [[Sveinssonstraße]] · [[Rennen auf der Rennstrecke]] · [[Naoise Fitzgerald]] · [[Linh Kenny]] · [[Geschäftsführerin Jenna Maddox]] · [[Ghislain Reinhold]] · [[Eoin Rivière]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -64,6 +64,8 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - [[Geschichtsbuch#Der Verrat am Salzpass (1388)]]
   - [[Geschichtsbuch#Die Lawine am Hospiz (1478)]]
   - … und 3 weitere Abschnitte
+- [[Oeffentliches_Netz]]
+  - [[Oeffentliches_Netz#2.1 · Die Akteure]]
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#2 · Geschichte]]
   - [[Organisationsband_Bergwacht#Um 1170 bis 1811 · Das Hospiz]]

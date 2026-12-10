@@ -7,7 +7,7 @@ aliases: ["FB-P-00289"]
 alter: 55
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
-quelle: ["Organisationsband_Feuerwehr", "Organisationsband_Stadtverwaltung"]
+quelle: ["Oeffentliches_Netz", "Organisationsband_Feuerwehr", "Organisationsband_Stadtverwaltung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Carwyn Price
@@ -15,9 +15,10 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-55 Jahre · Denkmal und Kulturgut · 63 Bauordnung und Denkmalschutz · 63 Bauordnung und Denkmalschutz · genehmigt Ferienwohnungen in der Altstadt nur in Häusern, in denen der Eigentümer selbst wohnt (Themenband Sehenswürdigkeiten und Tourismus, Kapitel 13) · Stadtverwaltung Firbrook
+55 Jahre · Amt · Denkmal und Kulturgut · 63 Bauordnung und Denkmalschutz · 63 Bauordnung und Denkmalschutz · genehmigt Ferienwohnungen in der Altstadt nur in Häusern, in denen der Eigentümer selbst wohnt (Themenband Sehenswürdigkeiten und Tourismus, Kapitel 13) · Stadtverwaltung Firbrook
 
 ## Stichworte
+- Bauordnung und Denkmalschutz, Amt 63; genehmigt Ferienwohnungen in der Altstadt nur bei selbstwohnenden Eigentümern
 - Leitung Amt 63 Bauordnung und Denkmalschutz
 - Brände und Schäden an Kathedrale, Burg, Kloster und Altstadt; Bergung von Kulturgut
 - streng nach Vorschrift, privat ein Sammler alter Ziegel und Türklinken
@@ -26,6 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Stadtverwaltung Firbrook]]
 
 ## Fundstellen
+- [[Oeffentliches_Netz#2.1 · Die Akteure]]
 - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]
 - [[Organisationsband_Stadtverwaltung#Führung]]
 - [[Organisationsband_Stadtverwaltung#6 · Personal]]

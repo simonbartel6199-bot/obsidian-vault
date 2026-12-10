@@ -66,6 +66,8 @@ Weihnachtsmarkt der Stadt
   - [[Fuhrparkdokument_Stadtwerke#SW 35 · Saugkehrmaschine, elektrisch · Bauhof]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-45 · Heizkraftwerk · B]]
+- [[Oeffentliches_Netz]]
+  - [[Oeffentliches_Netz#2.1 · Die Akteure]]
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#Wie man sie findet]]
 - [[Organisationsband_Feuerwehr]]

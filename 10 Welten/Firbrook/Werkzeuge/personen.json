@@ -8481,6 +8481,501 @@
   "art": "zelle"
  },
  {
+  "name": "Tiziana Colin",
+  "alter": 58,
+  "rolle": "Bürgerliste Firbrook",
+  "text": "11 · solide Kasse, Ordnung, Vereine und Ehrenamt, die Selbstständigkeit des Tals",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 35,
+  "art": "zelle"
+ },
+ {
+  "name": "Arianwen Merz",
+  "alter": 57,
+  "rolle": "Gemeinsam fürs Tal",
+  "text": "9 · bezahlbare Wohnungen, Kitas, faire Löhne für Saisonkräfte",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 36,
+  "art": "zelle"
+ },
+ {
+  "name": "Ghislain Reinhold",
+  "alter": 64,
+  "rolle": "Bergwald",
+  "text": "7 · Nationalpark, Wald und Wasser, Bahn statt Autos, kein Bauen am Bergfuß",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 37,
+  "art": "zelle"
+ },
+ {
+  "name": "Ariadne Chiasson",
+  "alter": 43,
+  "rolle": "Tal und Gast",
+  "text": "6 · Kur, Winter und Weihnachtsstadt; mehr Betten, größerer Markt",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 38,
+  "art": "zelle"
+ },
+ {
+  "name": "Elain Morris",
+  "alter": 70,
+  "rolle": "Altstadtfreunde",
+  "text": "5 · die Altstadt, wie sie ist; Denkmal vor Neubau, Läden statt Ketten",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 39,
+  "art": "zelle"
+ },
+ {
+  "name": "Juda Lewis",
+  "alter": 50,
+  "rolle": "Die Dörfer in der Stadt",
+  "text": "3 · Unterstadt, Klosterbrunn und Kirchacker: eigene Feste, eigene Grünflächen, eigene Stimme",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 40,
+  "art": "zelle"
+ },
+ {
+  "name": "Timo Blanc",
+  "alter": 47,
+  "rolle": "Weiße Weihnacht",
+  "text": "1 · Schneegarantie für den Hauptplatz an Heiligabend",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 41,
+  "art": "zelle"
+ },
+ {
+  "name": "Tigris Pappas",
+  "alter": 40,
+  "rolle": "Schlittenfreunde",
+  "text": "1 · der Schlitten als Verkehrsmittel, Schlittenspuren und Vorfahrt auf den Rodelwegen",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 42,
+  "art": "zelle"
+ },
+ {
+  "name": "Michal Giroux",
+  "alter": 36,
+  "rolle": "Freunde des Murmeltiers",
+  "text": "1 · das Murmeltier ins Stadtwappen",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 43,
+  "art": "zelle"
+ },
+ {
+  "name": "Tiziana Colin",
+  "alter": 58,
+  "rolle": "Bürgerliste Firbrook",
+  "text": "Zimmermeisterin mit eigenem Betrieb in der Neustadt (Betrieb) · rechnet jeden Antrag in Festmeter um und sagt dazu, wie viel Dach es gäbe",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 50,
+  "art": "zelle"
+ },
+ {
+  "name": "Arianwen Merz",
+  "alter": 57,
+  "rolle": "Gemeinsam fürs Tal",
+  "text": "Pflegefachkraft am Klinikum Firbrook (Betrieb, Gesellschafterin ist die Stadt) · schreibt ihre Reden im Nachtdienst; bei Beschlüssen zum Klinikum stimmt sie nicht mit",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 51,
+  "art": "zelle"
+ },
+ {
+  "name": "Ghislain Reinhold",
+  "alter": 64,
+  "rolle": "Bergwald",
+  "text": "Bergführer, im Sommer auf dem Salzpass (Verband: Bergsteigerverein) · liest die Haushaltsvorlagen im Rucksack auf der Hütte",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 52,
+  "art": "zelle"
+ },
+ {
+  "name": "Ariadne Chiasson",
+  "alter": 43,
+  "rolle": "Tal und Gast",
+  "text": "Wirtin eines Gasthauses in der Altstadt (Betrieb) · hat im Gastraum schon abgestimmt, bevor sie die Stammgäste fragt",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 53,
+  "art": "zelle"
+ },
+ {
+  "name": "Elain Morris",
+  "alter": 70,
+  "rolle": "Altstadtfreunde",
+  "text": "Antiquarin und Altstadtführerin (Betrieb) · kennt die Hausnummern der Altstadt und die Namen ihrer Vorbesitzer",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 54,
+  "art": "zelle"
+ },
+ {
+  "name": "Juda Lewis",
+  "alter": 50,
+  "rolle": "Die Dörfer in der Stadt",
+  "text": "Landwirt in Kirchacker, Lieferant der Molkerei der Höfe (Betrieb) · melkt vor jeder Ratssitzung und kommt mit dem Traktor, wenn es schneit",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 55,
+  "art": "zelle"
+ },
+ {
+  "name": "Timo Blanc",
+  "alter": 47,
+  "rolle": "Weiße Weihnacht",
+  "text": "Fahrer im Winterdienst bei Bau Duffy (Betrieb) · schickt der Bürgermeisterin jeden Dezember seine eigene Schneeprognose",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 56,
+  "art": "zelle"
+ },
+ {
+  "name": "Tigris Pappas",
+  "alter": 40,
+  "rolle": "Schlittenfreunde",
+  "text": "Fuhrhalterin mit zwei Haflingern und Pferdeschlitten (Betrieb) · fährt Hochzeitspaare und Ratskollegen im Winter zur Sitzung",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 57,
+  "art": "zelle"
+ },
+ {
+  "name": "Michal Giroux",
+  "alter": 36,
+  "rolle": "Freunde des Murmeltiers",
+  "text": "Tierärztin, jüngstes Ratsmitglied (Betrieb: eigene Praxis) · zählt jedes Frühjahr mit den Rangern die Murmeltierbaue",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 58,
+  "art": "zelle"
+ },
+ {
+  "name": "Davina Ó Néill",
+  "alter": 44,
+  "rolle": "Mandat und Amt",
+  "text": "Bürgermeisterin, fraktionslos, Vorsitzende des Rats und Spitze der Verwaltung; Doppelrolle, weil beide Seiten bei ihr zusammenlaufen",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 64,
+  "art": "zelle"
+ },
+ {
+  "name": "Clive Holloway",
+  "alter": 60,
+  "rolle": "Amt",
+  "text": "Erster Beigeordneter, Dezernat II; kennt jede Akte und führt den Vorsitz der Lawinenkommission",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 65,
+  "art": "zelle"
+ },
+ {
+  "name": "Sandrine Morel",
+  "alter": 48,
+  "rolle": "Amt",
+  "text": "Beigeordnete, Dezernat III; trägt im Rat die Anträge für Kinder und Soziales",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 66,
+  "art": "zelle"
+ },
+ {
+  "name": "Iwan Lowther",
+  "alter": 49,
+  "rolle": "Amt",
+  "text": "Beigeordneter, Dezernat IV; Bau, steht zwischen Denkmalpflege und Bauherren",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 67,
+  "art": "zelle"
+ },
+ {
+  "name": "Maeve Hogan",
+  "alter": 50,
+  "rolle": "Amt",
+  "text": "Kämmerei, Amt 20; hält Haushalt und Kurtaxe, sagt zu jedem Wunsch zuerst Nein",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 68,
+  "art": "zelle"
+ },
+ {
+  "name": "Nicolas Garnier",
+  "alter": 45,
+  "rolle": "Amt",
+  "text": "Wirtschaft und Tourismus, Amt 80; Ansprechpartner jedes Hotels, will den Weihnachtsmarkt größer",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 69,
+  "art": "zelle"
+ },
+ {
+  "name": "Anouk Vermeulen",
+  "alter": 44,
+  "rolle": "Amt",
+  "text": "Stadtplanung, Amt 61; will wachsen, ohne dass man es sieht",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 70,
+  "art": "zelle"
+ },
+ {
+  "name": "Carwyn Price",
+  "alter": 55,
+  "rolle": "Amt",
+  "text": "Bauordnung und Denkmalschutz, Amt 63; genehmigt Ferienwohnungen in der Altstadt nur bei selbstwohnenden Eigentümern",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 71,
+  "art": "zelle"
+ },
+ {
+  "name": "Karen Fairfax",
+  "alter": 59,
+  "rolle": "Amt",
+  "text": "Hauptamt, Amt 10; weiß, wer mit wem kann, und setzt danach die Sitzordnung im Ratssaal",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 72,
+  "art": "zelle"
+ },
+ {
+  "name": "Geschäftsführerin Gwenaëlle McCarthy",
+  "alter": 54,
+  "rolle": "Betrieb",
+  "text": "zu 100 % der Stadt; der Stadtrat stellt den Wirtschaftsplan fest, Heizkraftwerk mit Kohlekessel und Bauhof",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 78,
+  "art": "zelle"
+ },
+ {
+  "name": "Geschäftsführerin Seonaid Whitaker",
+  "alter": 52,
+  "rolle": "Betrieb",
+  "text": "städtisch; Straßenbahn, Bus und Bergbahnen; verteidigt jedes Jahr die alten Wagen im Rat",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 79,
+  "art": "zelle"
+ },
+ {
+  "name": "Geschäftsführerin Jenna Maddox",
+  "alter": 49,
+  "rolle": "Betrieb",
+  "text": "Gesellschafter: Automobilclub Salzpass 51 %, Stadt 20 %, Ortsgemeinde Glenhaven 20 %, Höfe des Kessels 9 %",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 81,
+  "art": "zelle"
+ },
+ {
+  "name": "Tom Duffy",
+  "alter": 52,
+  "rolle": "Betrieb",
+  "text": "rund 150 Beschäftigte; Winterdienst für die Passstraßen im Auftrag der Stadt, Kranwagen an Renntagen",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 82,
+  "art": "zelle"
+ },
+ {
+  "name": "Imogen Halvorsen",
+  "alter": 55,
+  "rolle": "Betrieb",
+  "text": "größter privater Betrieb mit rund 60 Beschäftigten, im Herbst mehr; hält Anteile am Eishockeyverein",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 83,
+  "art": "zelle"
+ },
+ {
+  "name": "Käsermeisterin Caryl Patterson",
+  "alter": 57,
+  "rolle": "Betrieb und Verband",
+  "text": "Genossenschaft der Höfe von Kessel und Vorland",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "2.1 · Die Akteure *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "2 · Die Stadt Firbrook",
+   "2.1 · Die Akteure *(Entwurf)*"
+  ],
+  "zeile": 84,
+  "art": "zelle"
+ },
+ {
   "name": "Orlaith Noonan",
   "alter": 38,
   "rolle": "Leitung",

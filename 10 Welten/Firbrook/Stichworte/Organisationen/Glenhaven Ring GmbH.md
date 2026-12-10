@@ -62,6 +62,8 @@ Betreibt die Rennstrecke mit Strecke, Veranstaltungen, Hotel und Restaurant im C
   - [[Gebaeudefuehrer#ST-44 · Rennstrecke mit ihren Bauten · G]]
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#3 · Wovon man lebt]]
+- [[Oeffentliches_Netz]]
+  - [[Oeffentliches_Netz#2.1 · Die Akteure]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]
 - [[Organisationsband_Rettungsdienst]]

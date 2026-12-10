@@ -29,7 +29,7 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
 - Winter: ein alter Mann im Mantel mit Kapuze, einen Tannenzweig und eine Laterne in den Händen; er steht zur Kathedrale hin, und im Advent steht der Weihnachtsbaum über ihm.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Kenny Ó Floinn]] · [[Bürgerbüro (Neustadt)]] · [[Kathedrale St. Nikolaus (Neustadt)]] · [[Rathaus (Neustadt)]] · [[Tourist-Information (Neustadt)]] · [[Mühlkanal]] · [[Smertula]] · [[Unterstadt]] · [[Graham]] · [[Großer Weihnachtsbaum der Stadt]] · [[Neujahrsgeläut]] · [[Weihnachtsmarkt der Stadt]] · [[Heilige Nacht]]
+- [[Neustadt]] · [[Kenny Ó Floinn]] · [[Bürgerbüro (Neustadt)]] · [[Kathedrale St. Nikolaus (Neustadt)]] · [[Rathaus (Neustadt)]] · [[Tourist-Information (Neustadt)]] · [[Mühlkanal]] · [[Smertula]] · [[Unterstadt]] · [[Graham]] · [[Großer Weihnachtsbaum der Stadt]] · [[Neujahrsgeläut]] · [[Weihnachtsmarkt der Stadt]] · [[Heilige Nacht]] · [[Timo Blanc]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]
@@ -45,6 +45,8 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
   - [[Buch_der_Menschen_Firbrook#Forsthaus]]
 - [[Natur-und-Klimaband]]
   - [[Natur-und-Klimaband#Sonderlagen]]
+- [[Oeffentliches_Netz]]
+  - [[Oeffentliches_Netz#2.1 · Die Akteure]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#Abnahme des Weihnachtsmarkts]]
 - [[Organisationsband_Polizei]]

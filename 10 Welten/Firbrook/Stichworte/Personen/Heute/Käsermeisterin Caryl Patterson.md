@@ -7,7 +7,7 @@ aliases: ["FB-P-01276"]
 alter: 57
 viertel: []
 organisation: []
-quelle: ["Themenband_Wirtschaft_und_Handel"]
+quelle: ["Oeffentliches_Netz", "Themenband_Wirtschaft_und_Handel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Käsermeisterin Caryl Patterson
@@ -15,9 +15,10 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-57 Jahre · Molkerei der Höfe, Genossenschaft der Höfe von Kessel und Vorland: Milch, Butter, Käse · dazu der Maschinenhof der Genossenschaft
+57 Jahre · Betrieb und Verband · Molkerei der Höfe, Genossenschaft der Höfe von Kessel und Vorland: Milch, Butter, Käse · dazu der Maschinenhof der Genossenschaft
 
 ## Stichworte
+- Genossenschaft der Höfe von Kessel und Vorland
 - Am Sägewerk 3
 - rund 60
 
@@ -25,4 +26,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Vorland]]
 
 ## Fundstellen
+- [[Oeffentliches_Netz#2.1 · Die Akteure]]
 - [[Themenband_Wirtschaft_und_Handel#8 · Außengebiete]]

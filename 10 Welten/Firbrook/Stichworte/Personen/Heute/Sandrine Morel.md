@@ -7,7 +7,7 @@ aliases: ["Beigeordnete Sandrine Morel", "FB-P-00831"]
 alter: 48
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
-quelle: ["Organisationsband_Stadtverwaltung", "Stadtbuch"]
+quelle: ["Oeffentliches_Netz", "Organisationsband_Stadtverwaltung", "Stadtbuch"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Sandrine Morel
@@ -15,9 +15,10 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-48 Jahre · III · Soziales, Jugend und Bildung · Beigeordnete, Dezernat III · Beigeordnete, Soziales, Jugend und Bildung · Stadtverwaltung Firbrook
+48 Jahre · Amt · III · Soziales, Jugend und Bildung · Beigeordnete, Dezernat III · Beigeordnete, Soziales, Jugend und Bildung · Stadtverwaltung Firbrook
 
 ## Stichworte
+- Beigeordnete, Dezernat III; trägt im Rat die Anträge für Kinder und Soziales
 - 40 Schule, Kultur und Sport
 - 50 Sozialamt
 - 51 Jugendamt
@@ -28,6 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Stadtverwaltung Firbrook]]
 
 ## Fundstellen
+- [[Oeffentliches_Netz#2.1 · Die Akteure]]
 - [[Organisationsband_Stadtverwaltung#Gliederung]]
 - [[Organisationsband_Stadtverwaltung#Führung]]
 - [[Organisationsband_Stadtverwaltung#6 · Personal]]

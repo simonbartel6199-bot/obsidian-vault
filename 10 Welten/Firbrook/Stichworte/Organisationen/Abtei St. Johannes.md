@@ -78,6 +78,8 @@ Benediktinerabtei in Klosterbrunn mit rund 60 Mönchen; Bau und Gelände stehen 
   - [[Buch_der_kleinen_Vereine#Gälische Gesellschaft Firbrook]]
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#Die keltischen Familien]]
+- [[Oeffentliches_Netz]]
+  - [[Oeffentliches_Netz#2.1 · Die Akteure]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#1290 bis 1848 · Die Wache des Rats]]
 - [[Stadtbuch]]
