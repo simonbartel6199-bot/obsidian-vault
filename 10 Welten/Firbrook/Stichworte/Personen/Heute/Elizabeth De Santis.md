@@ -7,7 +7,7 @@ aliases: ["FB-P-01438"]
 alter: 58
 viertel: []
 organisation: []
-quelle: ["Vereinsbuch_Motorsport"]
+quelle: ["Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Elizabeth De Santis
@@ -15,9 +15,12 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Fahrer · Fahrerin, Startnummer 8, De Tomaso Pantera Gruppe 4
+58 Jahre · 8 · Fahrer · Fahrerin, Startnummer 8, De Tomaso Pantera Gruppe 4
 
 ## Stichworte
+- De Tomaso Pantera Gruppe 4 (1972)
+- GT 1966–1981
+- Écurie Val d'Orsenne Historique, Val d'Orsenne
 - Ärztin für Innere Medizin; hat den Pantera von ihrer Tante geerbt und erst mit fünfzig fahren gelernt, wie man ihn fährt
 - Trägt einen Helm nach heutiger Norm, lackiert in den Farben des alten Helms ihrer Tante
 - Will, dass ihre Nichte den Wagen einmal am Ring fährt
@@ -26,5 +29,6 @@ tags: [firbrook, stichwort, person, entwurf]
 - 
 
 ## Fundstellen
+- [[Starterfelder#Kapitel 5 · Historisches Rennen]]
 - [[Vereinsbuch_Motorsport#5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne]]
 - [[Vereinsbuch_Motorsport#5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne]]

@@ -1,0 +1,29 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01505
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01505"]
+alter: 54
+viertel: []
+organisation: []
+quelle: ["Starterfelder"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Teagan Al-Khatib
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+54 Jahre · 5
+
+## Stichworte
+- Ford Capri RS 3100 (1974)
+- Tourenwagen 1966–1990
+- Privatfahrer, Corrbridge
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Starterfelder#Kapitel 5 · Historisches Rennen]]

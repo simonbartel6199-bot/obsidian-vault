@@ -113,6 +113,7 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - [[Stadtbuch#Verkehr]]
 - [[Starterfelder]]
   - [[Starterfelder#Kapitel 2 · Formelserie]]
+  - [[Starterfelder#Kapitel 5 · Historisches Rennen]]
 - [[Terminkalender]]
   - [[Terminkalender#Mai]]
   - [[Terminkalender#Juni]]

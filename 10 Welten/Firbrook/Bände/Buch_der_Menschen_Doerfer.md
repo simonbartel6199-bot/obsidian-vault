@@ -358,3 +358,9 @@ MacEachern führt den Verein, Galbraith hat mit ihr den Stollen geöffnet, Kinca
 **Arianwen Mahmoud (56)** — Cuprennen (Starterfelder).
 
 **Caelan Mondschein (26)** — Cuprennen (Starterfelder).
+
+**Cynwrig Laurentius (61)** — Historisches Rennen (Starterfelder). *(Entwurf)*
+
+**Murron Soares (56)** — Historisches Rennen (Starterfelder). *(Entwurf)*
+
+**Shani Abendroth (56)** — Historisches Rennen (Starterfelder). *(Entwurf)*

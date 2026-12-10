@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1496,
+ "naechste": 1530,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -14340,7 +14340,7 @@
    "geburtsjahr": 1981,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Lehrer für Geschichte; Gassen; Fahrer; Fahrer, Startnummer 56, Porsche 911 2.0"
+   "rolle": "Lehrer für Geschichte; Gassen; 56; Fahrer; Fahrer, Startnummer 56, Porsche 911 2.0"
   },
   {
    "id": "FB-P-01433",
@@ -14350,7 +14350,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Restauratorin für Gemälde; Hang; Fahrer; Fahrerin, Startnummer 34, Porsche 911 Carrera RSR 2.8"
+   "rolle": "Restauratorin für Gemälde; Hang; 34; Fahrer; Fahrerin, Startnummer 34, Porsche 911 Carrera RSR 2.8"
   },
   {
    "id": "FB-P-01434",
@@ -14370,7 +14370,7 @@
    "geburtsjahr": 1991,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Fahrer; Fahrer, Startnummer 88, BMW M3 (E30)"
+   "rolle": "88; Fahrer; Fahrer, Startnummer 88, BMW M3 (E30)"
   },
   {
    "id": "FB-P-01436",
@@ -14380,7 +14380,7 @@
    "geburtsjahr": 1962,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Fahrer; Fahrer, Startnummer 72, Ford Escort RS1600"
+   "rolle": "72; Fahrer; Fahrer, Startnummer 72, Ford Escort RS1600"
   },
   {
    "id": "FB-P-01437",
@@ -14400,7 +14400,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Fahrer; Fahrerin, Startnummer 8, De Tomaso Pantera Gruppe 4"
+   "rolle": "8; Fahrer; Fahrerin, Startnummer 8, De Tomaso Pantera Gruppe 4"
   },
   {
    "id": "FB-P-01439",
@@ -14410,7 +14410,7 @@
    "geburtsjahr": 1981,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Fahrer; Fahrer, Startnummer 63, Jaguar E-Type"
+   "rolle": "63; Fahrer; Fahrer, Startnummer 63, Jaguar E-Type"
   },
   {
    "id": "FB-P-01440",
@@ -14971,6 +14971,346 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "87"
+  },
+  {
+   "id": "FB-P-01496",
+   "seit": "2026-12-10",
+   "name": "Cynwrig Laurentius",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Cynwrig Laurentius.md",
+   "geburtsjahr": 1965,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "47"
+  },
+  {
+   "id": "FB-P-01497",
+   "seit": "2026-12-10",
+   "name": "Murron Soares",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Murron Soares.md",
+   "geburtsjahr": 1970,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "66"
+  },
+  {
+   "id": "FB-P-01498",
+   "seit": "2026-12-10",
+   "name": "Shani Abendroth",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Shani Abendroth.md",
+   "geburtsjahr": 1970,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "10"
+  },
+  {
+   "id": "FB-P-01499",
+   "seit": "2026-12-10",
+   "name": "Artie Sabbagh",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Artie Sabbagh.md",
+   "geburtsjahr": 1958,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "38"
+  },
+  {
+   "id": "FB-P-01500",
+   "seit": "2026-12-10",
+   "name": "Nikodemus Xenakis",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Nikodemus Xenakis.md",
+   "geburtsjahr": 1981,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "45"
+  },
+  {
+   "id": "FB-P-01501",
+   "seit": "2026-12-10",
+   "name": "Jarik Vidal",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Jarik Vidal.md",
+   "geburtsjahr": 1958,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "1"
+  },
+  {
+   "id": "FB-P-01502",
+   "seit": "2026-12-10",
+   "name": "Yonatan Parker",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Yonatan Parker.md",
+   "geburtsjahr": 1965,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "2"
+  },
+  {
+   "id": "FB-P-01503",
+   "seit": "2026-12-10",
+   "name": "Cassandre Tipene",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Cassandre Tipene.md",
+   "geburtsjahr": 1962,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "3"
+  },
+  {
+   "id": "FB-P-01504",
+   "seit": "2026-12-10",
+   "name": "Margarethe Brassard",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Margarethe Brassard.md",
+   "geburtsjahr": 1955,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "4"
+  },
+  {
+   "id": "FB-P-01505",
+   "seit": "2026-12-10",
+   "name": "Teagan Al-Khatib",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Teagan Al-Khatib.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "5"
+  },
+  {
+   "id": "FB-P-01506",
+   "seit": "2026-12-10",
+   "name": "Vanessa Scultetus",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Vanessa Scultetus.md",
+   "geburtsjahr": 1978,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "6"
+  },
+  {
+   "id": "FB-P-01507",
+   "seit": "2026-12-10",
+   "name": "Ghislain Hermans",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ghislain Hermans.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "7"
+  },
+  {
+   "id": "FB-P-01508",
+   "seit": "2026-12-10",
+   "name": "Angharad Peeters",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Angharad Peeters.md",
+   "geburtsjahr": 1978,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "9"
+  },
+  {
+   "id": "FB-P-01509",
+   "seit": "2026-12-10",
+   "name": "Yarden Verhaegen",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Yarden Verhaegen.md",
+   "geburtsjahr": 1985,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "11"
+  },
+  {
+   "id": "FB-P-01510",
+   "seit": "2026-12-10",
+   "name": "Holly Almeida",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Holly Almeida.md",
+   "geburtsjahr": 1985,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "12"
+  },
+  {
+   "id": "FB-P-01511",
+   "seit": "2026-12-10",
+   "name": "Caius Baker",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Caius Baker.md",
+   "geburtsjahr": 1981,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "14"
+  },
+  {
+   "id": "FB-P-01512",
+   "seit": "2026-12-10",
+   "name": "Ofer Boyko",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ofer Boyko.md",
+   "geburtsjahr": 1981,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "15"
+  },
+  {
+   "id": "FB-P-01513",
+   "seit": "2026-12-10",
+   "name": "Atara Gold",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Atara Gold.md",
+   "geburtsjahr": 1955,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "17"
+  },
+  {
+   "id": "FB-P-01514",
+   "seit": "2026-12-10",
+   "name": "Lirien Caron",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Lirien Caron.md",
+   "geburtsjahr": 1978,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "18"
+  },
+  {
+   "id": "FB-P-01515",
+   "seit": "2026-12-10",
+   "name": "Josefina Bernardi",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Josefina Bernardi.md",
+   "geburtsjahr": 1978,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "19"
+  },
+  {
+   "id": "FB-P-01516",
+   "seit": "2026-12-10",
+   "name": "André Bonnet",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/André Bonnet.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "21"
+  },
+  {
+   "id": "FB-P-01517",
+   "seit": "2026-12-10",
+   "name": "Mikaere Turcotte",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Mikaere Turcotte.md",
+   "geburtsjahr": 1958,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "23"
+  },
+  {
+   "id": "FB-P-01518",
+   "seit": "2026-12-10",
+   "name": "Ambroise Horsfall",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ambroise Horsfall.md",
+   "geburtsjahr": 1988,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "24"
+  },
+  {
+   "id": "FB-P-01519",
+   "seit": "2026-12-10",
+   "name": "Ester Vargas",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ester Vargas.md",
+   "geburtsjahr": 1962,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "25"
+  },
+  {
+   "id": "FB-P-01520",
+   "seit": "2026-12-10",
+   "name": "Hayet Hassan",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Hayet Hassan.md",
+   "geburtsjahr": 1955,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "29"
+  },
+  {
+   "id": "FB-P-01521",
+   "seit": "2026-12-10",
+   "name": "Mélodie Grasso",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Mélodie Grasso.md",
+   "geburtsjahr": 1985,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "30"
+  },
+  {
+   "id": "FB-P-01522",
+   "seit": "2026-12-10",
+   "name": "Daxton Melnyk",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Daxton Melnyk.md",
+   "geburtsjahr": 1965,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "31"
+  },
+  {
+   "id": "FB-P-01523",
+   "seit": "2026-12-10",
+   "name": "Shay Henry",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Shay Henry.md",
+   "geburtsjahr": 1988,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "36"
+  },
+  {
+   "id": "FB-P-01524",
+   "seit": "2026-12-10",
+   "name": "Filippo Leroy",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Filippo Leroy.md",
+   "geburtsjahr": 1988,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "40"
+  },
+  {
+   "id": "FB-P-01525",
+   "seit": "2026-12-10",
+   "name": "Jocelyne Howard",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Jocelyne Howard.md",
+   "geburtsjahr": 1962,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "42"
+  },
+  {
+   "id": "FB-P-01526",
+   "seit": "2026-12-10",
+   "name": "Lola Major",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Lola Major.md",
+   "geburtsjahr": 1970,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "44"
+  },
+  {
+   "id": "FB-P-01527",
+   "seit": "2026-12-10",
+   "name": "Irving Teixeira",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Irving Teixeira.md",
+   "geburtsjahr": 1965,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "50"
+  },
+  {
+   "id": "FB-P-01528",
+   "seit": "2026-12-10",
+   "name": "Branwen Zhao",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Branwen Zhao.md",
+   "geburtsjahr": 1970,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "52"
+  },
+  {
+   "id": "FB-P-01529",
+   "seit": "2026-12-10",
+   "name": "Icarus Holmqvist",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Icarus Holmqvist.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "77"
   }
  ],
  "weltjahr": 2026,

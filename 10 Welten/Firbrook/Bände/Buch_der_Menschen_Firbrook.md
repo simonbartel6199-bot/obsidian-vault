@@ -1376,3 +1376,7 @@ Carlisle sagt an, Bianchi plant, Trainer holt die Jugend auf den Nebenplatz, und
 **Kynan Ducharme (50)** — Cuprennen (Starterfelder).
 
 **Dara Hunt (34)** — Cuprennen (Starterfelder).
+
+**Artie Sabbagh (68)** — Historisches Rennen (Starterfelder). *(Entwurf)*
+
+**Nikodemus Xenakis (45)** — Historisches Rennen (Starterfelder). *(Entwurf)*
