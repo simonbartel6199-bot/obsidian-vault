@@ -1694,6 +1694,20 @@
   "art": "prosa"
  },
  {
+  "name": "Éadaoin Farouk",
+  "alter": 30,
+  "rolle": "",
+  "text": "Cuprennen (Starterfelder). *(Entwurf)*",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Motorsport *(Entwurf)*",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Motorsport *(Entwurf)*"
+  ],
+  "zeile": 356,
+  "art": "prosa"
+ },
+ {
   "name": "Bronwyn Davies",
   "alter": 54,
   "rolle": "Buchhandlung Davies",
@@ -8255,12 +8269,12 @@
   "name": "Enid Breton",
   "alter": 18,
   "rolle": "",
-  "text": "Formelserie (Starterfelder). *(Entwurf)*",
+  "text": "Formelserie (Starterfelder).",
   "band": "Buch_der_Menschen_Firbrook",
-  "abschnitt": "Motorsport *(Entwurf)*",
+  "abschnitt": "Motorsport",
   "kopf": [
    "Buch der Menschen Firbrooks *(Entwurf)*",
-   "Motorsport *(Entwurf)*"
+   "Motorsport"
   ],
   "zeile": 1368,
   "art": "prosa"
@@ -8269,12 +8283,12 @@
   "name": "Enda Poulin",
   "alter": 32,
   "rolle": "",
-  "text": "Tourenwagen (Starterfelder). *(Entwurf)*",
+  "text": "Tourenwagen (Starterfelder).",
   "band": "Buch_der_Menschen_Firbrook",
-  "abschnitt": "Motorsport *(Entwurf)*",
+  "abschnitt": "Motorsport",
   "kopf": [
    "Buch der Menschen Firbrooks *(Entwurf)*",
-   "Motorsport *(Entwurf)*"
+   "Motorsport"
   ],
   "zeile": 1370,
   "art": "prosa"
@@ -8283,14 +8297,56 @@
   "name": "Coralie Pengelly",
   "alter": 28,
   "rolle": "",
-  "text": "Tourenwagen (Starterfelder). *(Entwurf)*",
+  "text": "Tourenwagen (Starterfelder).",
   "band": "Buch_der_Menschen_Firbrook",
-  "abschnitt": "Motorsport *(Entwurf)*",
+  "abschnitt": "Motorsport",
   "kopf": [
    "Buch der Menschen Firbrooks *(Entwurf)*",
-   "Motorsport *(Entwurf)*"
+   "Motorsport"
   ],
   "zeile": 1372,
+  "art": "prosa"
+ },
+ {
+  "name": "Verity Jacquet",
+  "alter": 42,
+  "rolle": "",
+  "text": "Cuprennen (Starterfelder). *(Entwurf)*",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Motorsport",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Motorsport"
+  ],
+  "zeile": 1374,
+  "art": "prosa"
+ },
+ {
+  "name": "Kynan Ducharme",
+  "alter": 50,
+  "rolle": "",
+  "text": "Cuprennen (Starterfelder). *(Entwurf)*",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Motorsport",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Motorsport"
+  ],
+  "zeile": 1376,
+  "art": "prosa"
+ },
+ {
+  "name": "Dara Hunt",
+  "alter": 34,
+  "rolle": "",
+  "text": "Cuprennen (Starterfelder). *(Entwurf)*",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Motorsport",
+  "kopf": [
+   "Buch der Menschen Firbrooks *(Entwurf)*",
+   "Motorsport"
+  ],
+  "zeile": 1378,
   "art": "prosa"
  },
  {
@@ -19379,10 +19435,10 @@
   "rolle": "3",
   "text": "Tatuus F4-T421 · Écurie De Backer, Saint-Aldric",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 2 · Formelserie *(Entwurf)*",
+  "abschnitt": "Kapitel 2 · Formelserie",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*"
+   "Kapitel 2 · Formelserie"
   ],
   "zeile": 45,
   "art": "zelle"
@@ -19393,10 +19449,10 @@
   "rolle": "4",
   "text": "Tatuus F4-T421 · Écurie De Backer, Saint-Aldric",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 2 · Formelserie *(Entwurf)*",
+  "abschnitt": "Kapitel 2 · Formelserie",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*"
+   "Kapitel 2 · Formelserie"
   ],
   "zeile": 46,
   "art": "zelle"
@@ -19407,10 +19463,10 @@
   "rolle": "7",
   "text": "Tatuus F4-T421 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 2 · Formelserie *(Entwurf)*",
+  "abschnitt": "Kapitel 2 · Formelserie",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*"
+   "Kapitel 2 · Formelserie"
   ],
   "zeile": 47,
   "art": "zelle"
@@ -19421,10 +19477,10 @@
   "rolle": "8",
   "text": "Tatuus F4-T421 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 2 · Formelserie *(Entwurf)*",
+  "abschnitt": "Kapitel 2 · Formelserie",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*"
+   "Kapitel 2 · Formelserie"
   ],
   "zeile": 48,
   "art": "zelle"
@@ -19435,10 +19491,10 @@
   "rolle": "15",
   "text": "Tatuus F4-T421 · Tarnmouth Junior Racing, Tarnmouth",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 2 · Formelserie *(Entwurf)*",
+  "abschnitt": "Kapitel 2 · Formelserie",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*"
+   "Kapitel 2 · Formelserie"
   ],
   "zeile": 49,
   "art": "zelle"
@@ -19449,10 +19505,10 @@
   "rolle": "16",
   "text": "Tatuus F4-T421 · Tarnmouth Junior Racing, Tarnmouth",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 2 · Formelserie *(Entwurf)*",
+  "abschnitt": "Kapitel 2 · Formelserie",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*"
+   "Kapitel 2 · Formelserie"
   ],
   "zeile": 50,
   "art": "zelle"
@@ -19463,10 +19519,10 @@
   "rolle": "17",
   "text": "Tatuus F4-T421 · Privatfahrer, Firbrook",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 2 · Formelserie *(Entwurf)*",
+  "abschnitt": "Kapitel 2 · Formelserie",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*"
+   "Kapitel 2 · Formelserie"
   ],
   "zeile": 51,
   "art": "zelle"
@@ -19477,10 +19533,10 @@
   "rolle": "21",
   "text": "Tatuus F4-T421 · Takahashi Motorsport, Halbrook",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 2 · Formelserie *(Entwurf)*",
+  "abschnitt": "Kapitel 2 · Formelserie",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*"
+   "Kapitel 2 · Formelserie"
   ],
   "zeile": 52,
   "art": "zelle"
@@ -19491,10 +19547,10 @@
   "rolle": "22",
   "text": "Tatuus F4-T421 · Takahashi Motorsport, Halbrook",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 2 · Formelserie *(Entwurf)*",
+  "abschnitt": "Kapitel 2 · Formelserie",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*"
+   "Kapitel 2 · Formelserie"
   ],
   "zeile": 53,
   "art": "zelle"
@@ -19505,10 +19561,10 @@
   "rolle": "27",
   "text": "Tatuus F4-T421 · Privatfahrer, Kilbrannan",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 2 · Formelserie *(Entwurf)*",
+  "abschnitt": "Kapitel 2 · Formelserie",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*"
+   "Kapitel 2 · Formelserie"
   ],
   "zeile": 54,
   "art": "zelle"
@@ -19519,10 +19575,10 @@
   "rolle": "33",
   "text": "Tatuus F4-T421 · Hohenstein Formelsport, Hohenstein",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 2 · Formelserie *(Entwurf)*",
+  "abschnitt": "Kapitel 2 · Formelserie",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*"
+   "Kapitel 2 · Formelserie"
   ],
   "zeile": 55,
   "art": "zelle"
@@ -19533,10 +19589,10 @@
   "rolle": "34",
   "text": "Tatuus F4-T421 · Hohenstein Formelsport, Hohenstein",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 2 · Formelserie *(Entwurf)*",
+  "abschnitt": "Kapitel 2 · Formelserie",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*"
+   "Kapitel 2 · Formelserie"
   ],
   "zeile": 56,
   "art": "zelle"
@@ -19547,10 +19603,10 @@
   "rolle": "44",
   "text": "Tatuus F4-T421 · Rennschule Corrbridge, Corrbridge",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 2 · Formelserie *(Entwurf)*",
+  "abschnitt": "Kapitel 2 · Formelserie",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*"
+   "Kapitel 2 · Formelserie"
   ],
   "zeile": 57,
   "art": "zelle"
@@ -19561,10 +19617,10 @@
   "rolle": "45",
   "text": "Tatuus F4-T421 · Rennschule Corrbridge, Corrbridge",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 2 · Formelserie *(Entwurf)*",
+  "abschnitt": "Kapitel 2 · Formelserie",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*"
+   "Kapitel 2 · Formelserie"
   ],
   "zeile": 58,
   "art": "zelle"
@@ -19575,10 +19631,10 @@
   "rolle": "61",
   "text": "Tatuus F4-T421 · Glenrowan Motorsport, Glenrowan",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 2 · Formelserie *(Entwurf)*",
+  "abschnitt": "Kapitel 2 · Formelserie",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*"
+   "Kapitel 2 · Formelserie"
   ],
   "zeile": 59,
   "art": "zelle"
@@ -19589,10 +19645,10 @@
   "rolle": "62",
   "text": "Tatuus F4-T421 · Glenrowan Motorsport, Glenrowan",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 2 · Formelserie *(Entwurf)*",
+  "abschnitt": "Kapitel 2 · Formelserie",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 2 · Formelserie *(Entwurf)*"
+   "Kapitel 2 · Formelserie"
   ],
   "zeile": 60,
   "art": "zelle"
@@ -19603,10 +19659,10 @@
   "rolle": "5",
   "text": "Hyundai Elantra N TCR · Team Firwater, Firbrook",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "abschnitt": "Kapitel 3 · Tourenwagen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+   "Kapitel 3 · Tourenwagen"
   ],
   "zeile": 68,
   "art": "zelle"
@@ -19617,10 +19673,10 @@
   "rolle": "6",
   "text": "Hyundai Elantra N TCR · Team Firwater, Firbrook",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "abschnitt": "Kapitel 3 · Tourenwagen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+   "Kapitel 3 · Tourenwagen"
   ],
   "zeile": 69,
   "art": "zelle"
@@ -19631,10 +19687,10 @@
   "rolle": "9",
   "text": "Volkswagen Golf GTI TCR · Privatfahrer, Glenrowan",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "abschnitt": "Kapitel 3 · Tourenwagen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+   "Kapitel 3 · Tourenwagen"
   ],
   "zeile": 70,
   "art": "zelle"
@@ -19645,10 +19701,10 @@
   "rolle": "11",
   "text": "Audi RS 3 LMS TCR · Firglen Racing, Candlewick",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "abschnitt": "Kapitel 3 · Tourenwagen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+   "Kapitel 3 · Tourenwagen"
   ],
   "zeile": 71,
   "art": "zelle"
@@ -19659,10 +19715,10 @@
   "rolle": "18",
   "text": "Volkswagen Golf GTI TCR · Stonehaven Touring, Stonehaven",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "abschnitt": "Kapitel 3 · Tourenwagen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+   "Kapitel 3 · Tourenwagen"
   ],
   "zeile": 73,
   "art": "zelle"
@@ -19673,10 +19729,10 @@
   "rolle": "19",
   "text": "Volkswagen Golf GTI TCR · Stonehaven Touring, Stonehaven",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "abschnitt": "Kapitel 3 · Tourenwagen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+   "Kapitel 3 · Tourenwagen"
   ],
   "zeile": 74,
   "art": "zelle"
@@ -19687,10 +19743,10 @@
   "rolle": "23",
   "text": "Lynk & Co 03 FL TCR · Altenhafen Motorsport, Altenhafen",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "abschnitt": "Kapitel 3 · Tourenwagen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+   "Kapitel 3 · Tourenwagen"
   ],
   "zeile": 75,
   "art": "zelle"
@@ -19701,10 +19757,10 @@
   "rolle": "24",
   "text": "Lynk & Co 03 FL TCR · Altenhafen Motorsport, Altenhafen",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "abschnitt": "Kapitel 3 · Tourenwagen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+   "Kapitel 3 · Tourenwagen"
   ],
   "zeile": 76,
   "art": "zelle"
@@ -19715,10 +19771,10 @@
   "rolle": "31",
   "text": "CUPRA León VZ TCR · Wallace Racing, Kilbrannan",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "abschnitt": "Kapitel 3 · Tourenwagen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+   "Kapitel 3 · Tourenwagen"
   ],
   "zeile": 77,
   "art": "zelle"
@@ -19729,10 +19785,10 @@
   "rolle": "32",
   "text": "CUPRA León VZ TCR · Wallace Racing, Kilbrannan",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "abschnitt": "Kapitel 3 · Tourenwagen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+   "Kapitel 3 · Tourenwagen"
   ],
   "zeile": 78,
   "art": "zelle"
@@ -19743,10 +19799,10 @@
   "rolle": "40",
   "text": "Opel Astra TCR · Corrbridge Tourenwagen-Team, Corrbridge",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "abschnitt": "Kapitel 3 · Tourenwagen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+   "Kapitel 3 · Tourenwagen"
   ],
   "zeile": 79,
   "art": "zelle"
@@ -19757,10 +19813,10 @@
   "rolle": "41",
   "text": "Opel Astra TCR · Corrbridge Tourenwagen-Team, Corrbridge",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "abschnitt": "Kapitel 3 · Tourenwagen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+   "Kapitel 3 · Tourenwagen"
   ],
   "zeile": 80,
   "art": "zelle"
@@ -19771,10 +19827,10 @@
   "rolle": "51",
   "text": "Honda Civic Type R TCR · Écurie François, Port Lismore",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "abschnitt": "Kapitel 3 · Tourenwagen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+   "Kapitel 3 · Tourenwagen"
   ],
   "zeile": 81,
   "art": "zelle"
@@ -19785,10 +19841,10 @@
   "rolle": "52",
   "text": "Honda Civic Type R TCR · Écurie François, Port Lismore",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "abschnitt": "Kapitel 3 · Tourenwagen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+   "Kapitel 3 · Tourenwagen"
   ],
   "zeile": 82,
   "art": "zelle"
@@ -19799,10 +19855,10 @@
   "rolle": "70",
   "text": "Peugeot 308 TCR · Ellingford Racing, Ellingford",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "abschnitt": "Kapitel 3 · Tourenwagen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+   "Kapitel 3 · Tourenwagen"
   ],
   "zeile": 83,
   "art": "zelle"
@@ -19813,10 +19869,10 @@
   "rolle": "71",
   "text": "Peugeot 308 TCR · Ellingford Racing, Ellingford",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "abschnitt": "Kapitel 3 · Tourenwagen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+   "Kapitel 3 · Tourenwagen"
   ],
   "zeile": 84,
   "art": "zelle"
@@ -19827,12 +19883,418 @@
   "rolle": "88",
   "text": "Honda Civic Type R TCR · Privatfahrer, Tarnmouth",
   "band": "Starterfelder",
-  "abschnitt": "Kapitel 3 · Tourenwagen *(Entwurf)*",
+  "abschnitt": "Kapitel 3 · Tourenwagen",
   "kopf": [
    "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
-   "Kapitel 3 · Tourenwagen *(Entwurf)*"
+   "Kapitel 3 · Tourenwagen"
   ],
   "zeile": 85,
+  "art": "zelle"
+ },
+ {
+  "name": "Rita Stein",
+  "alter": 56,
+  "rolle": "3",
+  "text": "Mercedes-AMG GT3 Evo · GT3 · Privatfahrerin, Stonehaven",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 93,
+  "art": "zelle"
+ },
+ {
+  "name": "Neil Nicolas",
+  "alter": 50,
+  "rolle": "8",
+  "text": "Porsche 911 GT3 R (992.2) · GT3 · Privatfahrer, Altenhafen",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 94,
+  "art": "zelle"
+ },
+ {
+  "name": "Saga Dvořák",
+  "alter": 30,
+  "rolle": "14",
+  "text": "Porsche 911 GT3 Cup · Porsche 911 GT3 Cup · Kilbrannan Cup Racing, Kilbrannan",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 95,
+  "art": "zelle"
+ },
+ {
+  "name": "Edvin Petrow",
+  "alter": 40,
+  "rolle": "15",
+  "text": "Porsche 911 GT3 Cup · Porsche 911 GT3 Cup · Kilbrannan Cup Racing, Kilbrannan",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 96,
+  "art": "zelle"
+ },
+ {
+  "name": "Maïwenn Kumar",
+  "alter": 30,
+  "rolle": "17",
+  "text": "Porsche 911 GT3 Cup · Porsche 911 GT3 Cup · Val d'Orsenne Compétition, Val d'Orsenne",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 97,
+  "art": "zelle"
+ },
+ {
+  "name": "Scotty Lemmens",
+  "alter": 40,
+  "rolle": "18",
+  "text": "Porsche 911 GT3 Cup · Porsche 911 GT3 Cup · Val d'Orsenne Compétition, Val d'Orsenne",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 98,
+  "art": "zelle"
+ },
+ {
+  "name": "Éadaoin Farouk",
+  "alter": 30,
+  "rolle": "22",
+  "text": "BMW M2 Cup · BMW M2 Cup · Privatfahrerin, Candlewick",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 99,
+  "art": "zelle"
+ },
+ {
+  "name": "Mordecai Guillaume",
+  "alter": 45,
+  "rolle": "27",
+  "text": "Ferrari 296 GT3 · GT3 · Barre Motorsport, Stonehaven",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 100,
+  "art": "zelle"
+ },
+ {
+  "name": "Rhena Valentin",
+  "alter": 28,
+  "rolle": "28",
+  "text": "BMW M240i Racing · BMW M240i Racing · Barre Motorsport, Stonehaven",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 101,
+  "art": "zelle"
+ },
+ {
+  "name": "Dara Hunt",
+  "alter": 34,
+  "rolle": "33",
+  "text": "Porsche 911 GT3 Cup · Porsche 911 GT3 Cup · Privatfahrer, Firbrook",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 102,
+  "art": "zelle"
+ },
+ {
+  "name": "Roxanne Boateng",
+  "alter": 42,
+  "rolle": "37",
+  "text": "Porsche 718 Cayman GT4 RS Clubsport · Porsche 718 Cayman GT4 RS Clubsport · Halbrook Performance, Halbrook",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 103,
+  "art": "zelle"
+ },
+ {
+  "name": "Daniele Rabe",
+  "alter": 34,
+  "rolle": "38",
+  "text": "Porsche 718 Cayman GT4 RS Clubsport · Porsche 718 Cayman GT4 RS Clubsport · Halbrook Performance, Halbrook",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 104,
+  "art": "zelle"
+ },
+ {
+  "name": "Isabella Vieira",
+  "alter": 24,
+  "rolle": "41",
+  "text": "BMW M240i Racing · BMW M240i Racing · Tarnmouth Motorsport, Tarnmouth",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 105,
+  "art": "zelle"
+ },
+ {
+  "name": "Jareth Choi",
+  "alter": 26,
+  "rolle": "42",
+  "text": "BMW M240i Racing · BMW M240i Racing · Tarnmouth Motorsport, Tarnmouth",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 106,
+  "art": "zelle"
+ },
+ {
+  "name": "Fay Němec",
+  "alter": 56,
+  "rolle": "46",
+  "text": "BMW M240i Racing · BMW M240i Racing · Privatfahrerin, Saint-Aldric",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 107,
+  "art": "zelle"
+ },
+ {
+  "name": "Tabitha Procházka",
+  "alter": 42,
+  "rolle": "55",
+  "text": "BMW M2 Cup · BMW M2 Cup · Hohenstein Cup Team, Hohenstein",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 108,
+  "art": "zelle"
+ },
+ {
+  "name": "Maxence Desmet",
+  "alter": 34,
+  "rolle": "56",
+  "text": "BMW M2 Cup · BMW M2 Cup · Hohenstein Cup Team, Hohenstein",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 109,
+  "art": "zelle"
+ },
+ {
+  "name": "Silvester Asselin",
+  "alter": 41,
+  "rolle": "62",
+  "text": "BMW M2 Cup · BMW M2 Cup · Racing Neelville, Neelville",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 111,
+  "art": "zelle"
+ },
+ {
+  "name": "Verity Jacquet",
+  "alter": 42,
+  "rolle": "63",
+  "text": "BMW M2 Cup · BMW M2 Cup · Kirchacker Motorsport, Firbrook",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 112,
+  "art": "zelle"
+ },
+ {
+  "name": "Kynan Ducharme",
+  "alter": 50,
+  "rolle": "64",
+  "text": "BMW M2 Cup · BMW M2 Cup · Kirchacker Motorsport, Firbrook",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 113,
+  "art": "zelle"
+ },
+ {
+  "name": "Liat Gerhardt",
+  "alter": 30,
+  "rolle": "70",
+  "text": "Porsche 911 GT3 Cup · Porsche 911 GT3 Cup · Port Lismore Racing, Port Lismore",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 114,
+  "art": "zelle"
+ },
+ {
+  "name": "Valerio Wilson",
+  "alter": 50,
+  "rolle": "71",
+  "text": "Porsche 911 GT3 Cup · Porsche 911 GT3 Cup · Port Lismore Racing, Port Lismore",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 115,
+  "art": "zelle"
+ },
+ {
+  "name": "Tyson Blumenthal",
+  "alter": 40,
+  "rolle": "77",
+  "text": "Porsche 718 Cayman GT4 RS Clubsport · Porsche 718 Cayman GT4 RS Clubsport · Privatfahrer, Ellingford",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 116,
+  "art": "zelle"
+ },
+ {
+  "name": "Odelia Clarke",
+  "alter": 24,
+  "rolle": "81",
+  "text": "Porsche 718 Cayman GT4 RS Clubsport · Porsche 718 Cayman GT4 RS Clubsport · Glenrowan Clubsport, Glenrowan",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 117,
+  "art": "zelle"
+ },
+ {
+  "name": "Tomer Engelbrecht",
+  "alter": 26,
+  "rolle": "82",
+  "text": "Porsche 718 Cayman GT4 RS Clubsport · Porsche 718 Cayman GT4 RS Clubsport · Glenrowan Clubsport, Glenrowan",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 118,
+  "art": "zelle"
+ },
+ {
+  "name": "Émy Hirsch",
+  "alter": 33,
+  "rolle": "91",
+  "text": "Porsche 911 GT3 Cup · Porsche 911 GT3 Cup · Durand Cup Racing, Fort Bellamy",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 119,
+  "art": "zelle"
+ },
+ {
+  "name": "Lasse Declercq",
+  "alter": 41,
+  "rolle": "92",
+  "text": "Porsche 718 Cayman GT4 RS Clubsport · Porsche 718 Cayman GT4 RS Clubsport · Durand Cup Racing, Fort Bellamy",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 120,
+  "art": "zelle"
+ },
+ {
+  "name": "Mathilde Pavlović",
+  "alter": 24,
+  "rolle": "95",
+  "text": "BMW M240i Racing · BMW M240i Racing · Corrbridge Racing, Corrbridge",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 121,
+  "art": "zelle"
+ },
+ {
+  "name": "Domenico Pauli",
+  "alter": 26,
+  "rolle": "96",
+  "text": "BMW M240i Racing · BMW M240i Racing · Corrbridge Racing, Corrbridge",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 4 · Cuprennen *(Entwurf)*",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring *(Entwurf)*",
+   "Kapitel 4 · Cuprennen *(Entwurf)*"
+  ],
+  "zeile": 122,
   "art": "zelle"
  },
  {

@@ -350,3 +350,7 @@ MacEachern führt den Verein, Galbraith hat mit ihr den Stollen geöffnet, Kinca
 ---
 
 **Verteilung Candlewick.** Zehn Benannte an der Main Street, elf am Hang, drei am Bergwerk: 24, davon 21 neu, Ruth MacEachern aus dem Geschichtsbuch und die Inhaberinnen Tegan Hynes und Megan Sutherland aus Kapitel 4; 11 Frauen und 13 Männer. Alter von 8 bis 82, Median 49. **Scherznamen** an der Main Street und am Hang: Chris T. Stollen, Rainer Zufall. **Verwandtschaft:** keine festgehalten.
+
+## Motorsport *(Entwurf)*
+
+**Éadaoin Farouk (30)** — Cuprennen (Starterfelder). *(Entwurf)*

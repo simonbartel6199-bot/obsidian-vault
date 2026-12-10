@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 18 Jahre · 17
 
 ## Stichworte
-- Formelserie (Starterfelder). *(Entwurf)*
+- Formelserie (Starterfelder)
 - Tatuus F4-T421
 - Privatfahrer, Firbrook
 

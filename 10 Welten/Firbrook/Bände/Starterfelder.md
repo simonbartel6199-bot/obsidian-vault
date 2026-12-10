@@ -18,7 +18,7 @@
 8. GTWC
 9. IGTC
 
-## Kapitel 1 · Rahmen *(Entwurf)*
+## Kapitel 1 · Rahmen
 
 - **Saison:** Die Felder gelten für den Sommer 2027.
 - **Clubserien:** Teams des Clubs, aus dem Tal und aus den Ligastädten, dazu Privatfahrer mit einem Wagen; die Teams mit Teamchef und Fahrern stehen im Vereinsbuch Motorsport.
@@ -36,7 +36,7 @@
 | GTWC | *(offen)* |
 | IGTC | *(offen)* |
 
-## Kapitel 2 · Formelserie *(Entwurf)*
+## Kapitel 2 · Formelserie
 
 Alle Wagen: Tatuus F4-T421.
 
@@ -59,7 +59,7 @@ Alle Wagen: Tatuus F4-T421.
 | 61 | Tatuus F4-T421 | Glenrowan Motorsport, Glenrowan | Liya De Luca (17) |
 | 62 | Tatuus F4-T421 | Glenrowan Motorsport, Glenrowan | Tomi Corvinus (18) |
 
-## Kapitel 3 · Tourenwagen *(Entwurf)*
+## Kapitel 3 · Tourenwagen
 
 Alle Wagen nach den Regeln der TCR.
 
@@ -83,3 +83,40 @@ Alle Wagen nach den Regeln der TCR.
 | 70 | Peugeot 308 TCR | Ellingford Racing, Ellingford | Lykke Makris (23) |
 | 71 | Peugeot 308 TCR | Ellingford Racing, Ellingford | Chaim Samuel (32) |
 | 88 | Honda Civic Type R TCR | Privatfahrer, Tarnmouth | Kadidja Akana (38) |
+
+## Kapitel 4 · Cuprennen *(Entwurf)*
+
+Mehrere Klassen in einem Rennen.
+
+| Nr. | Fahrzeug | Klasse | Team | Fahrer |
+|---|---|---|---|---|
+| 3 | Mercedes-AMG GT3 Evo | GT3 | Privatfahrerin, Stonehaven | Rita Stein (56) |
+| 8 | Porsche 911 GT3 R (992.2) | GT3 | Privatfahrer, Altenhafen | Neil Nicolas (50) |
+| 14 | Porsche 911 GT3 Cup | Porsche 911 GT3 Cup | Kilbrannan Cup Racing, Kilbrannan | Saga Dvořák (30) |
+| 15 | Porsche 911 GT3 Cup | Porsche 911 GT3 Cup | Kilbrannan Cup Racing, Kilbrannan | Edvin Petrow (40) |
+| 17 | Porsche 911 GT3 Cup | Porsche 911 GT3 Cup | Val d'Orsenne Compétition, Val d'Orsenne | Maïwenn Kumar (30) |
+| 18 | Porsche 911 GT3 Cup | Porsche 911 GT3 Cup | Val d'Orsenne Compétition, Val d'Orsenne | Scotty Lemmens (40) |
+| 22 | BMW M2 Cup | BMW M2 Cup | Privatfahrerin, Candlewick | Éadaoin Farouk (30) |
+| 27 | Ferrari 296 GT3 | GT3 | Barre Motorsport, Stonehaven | Mordecai Guillaume (45) |
+| 28 | BMW M240i Racing | BMW M240i Racing | Barre Motorsport, Stonehaven | Rhena Valentin (28) |
+| 33 | Porsche 911 GT3 Cup | Porsche 911 GT3 Cup | Privatfahrer, Firbrook | Dara Hunt (34) |
+| 37 | Porsche 718 Cayman GT4 RS Clubsport | Porsche 718 Cayman GT4 RS Clubsport | Halbrook Performance, Halbrook | Roxanne Boateng (42) |
+| 38 | Porsche 718 Cayman GT4 RS Clubsport | Porsche 718 Cayman GT4 RS Clubsport | Halbrook Performance, Halbrook | Daniele Rabe (34) |
+| 41 | BMW M240i Racing | BMW M240i Racing | Tarnmouth Motorsport, Tarnmouth | Isabella Vieira (24) |
+| 42 | BMW M240i Racing | BMW M240i Racing | Tarnmouth Motorsport, Tarnmouth | Jareth Choi (26) |
+| 46 | BMW M240i Racing | BMW M240i Racing | Privatfahrerin, Saint-Aldric | Fay Němec (56) |
+| 55 | BMW M2 Cup | BMW M2 Cup | Hohenstein Cup Team, Hohenstein | Tabitha Procházka (42) |
+| 56 | BMW M2 Cup | BMW M2 Cup | Hohenstein Cup Team, Hohenstein | Maxence Desmet (34) |
+| 61 | BMW M2 Cup | BMW M2 Cup | Racing Neelville, Neelville | Mann aus dem Dorf im Kessel (siehe Vollprofil) |
+| 62 | BMW M2 Cup | BMW M2 Cup | Racing Neelville, Neelville | Silvester Asselin (41) |
+| 63 | BMW M2 Cup | BMW M2 Cup | Kirchacker Motorsport, Firbrook | Verity Jacquet (42) |
+| 64 | BMW M2 Cup | BMW M2 Cup | Kirchacker Motorsport, Firbrook | Kynan Ducharme (50) |
+| 70 | Porsche 911 GT3 Cup | Porsche 911 GT3 Cup | Port Lismore Racing, Port Lismore | Liat Gerhardt (30) |
+| 71 | Porsche 911 GT3 Cup | Porsche 911 GT3 Cup | Port Lismore Racing, Port Lismore | Valerio Wilson (50) |
+| 77 | Porsche 718 Cayman GT4 RS Clubsport | Porsche 718 Cayman GT4 RS Clubsport | Privatfahrer, Ellingford | Tyson Blumenthal (40) |
+| 81 | Porsche 718 Cayman GT4 RS Clubsport | Porsche 718 Cayman GT4 RS Clubsport | Glenrowan Clubsport, Glenrowan | Odelia Clarke (24) |
+| 82 | Porsche 718 Cayman GT4 RS Clubsport | Porsche 718 Cayman GT4 RS Clubsport | Glenrowan Clubsport, Glenrowan | Tomer Engelbrecht (26) |
+| 91 | Porsche 911 GT3 Cup | Porsche 911 GT3 Cup | Durand Cup Racing, Fort Bellamy | Émy Hirsch (33) |
+| 92 | Porsche 718 Cayman GT4 RS Clubsport | Porsche 718 Cayman GT4 RS Clubsport | Durand Cup Racing, Fort Bellamy | Lasse Declercq (41) |
+| 95 | BMW M240i Racing | BMW M240i Racing | Corrbridge Racing, Corrbridge | Mathilde Pavlović (24) |
+| 96 | BMW M240i Racing | BMW M240i Racing | Corrbridge Racing, Corrbridge | Domenico Pauli (26) |

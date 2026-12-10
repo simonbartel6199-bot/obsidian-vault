@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1462,
+ "naechste": 1486,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -14260,7 +14260,7 @@
    "geburtsjahr": 1985,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Busfahrer im Regionalverkehr; Gassen; Fahrer; Fahrer, Startnummer 62"
+   "rolle": "Busfahrer im Regionalverkehr; Gassen; 62; Fahrer; Fahrer, Startnummer 62"
   },
   {
    "id": "FB-P-01425",
@@ -14280,7 +14280,7 @@
    "geburtsjahr": 1993,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Fahrer; Fahrerin, Startnummer 91, Porsche 911 GT3 Cup"
+   "rolle": "91; Fahrer; Fahrerin, Startnummer 91, Porsche 911 GT3 Cup"
   },
   {
    "id": "FB-P-01427",
@@ -14290,7 +14290,7 @@
    "geburtsjahr": 1985,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Fahrer; Fahrer, Startnummer 92, Porsche 718 Cayman GT4 RS Clubsport"
+   "rolle": "92; Fahrer; Fahrer, Startnummer 92, Porsche 718 Cayman GT4 RS Clubsport"
   },
   {
    "id": "FB-P-01428",
@@ -14310,7 +14310,7 @@
    "geburtsjahr": 1981,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Fahrer; Fahrer, Startnummer 27, Ferrari 296 GT3"
+   "rolle": "27; Fahrer; Fahrer, Startnummer 27, Ferrari 296 GT3"
   },
   {
    "id": "FB-P-01430",
@@ -14320,7 +14320,7 @@
    "geburtsjahr": 1998,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Fahrer; Fahrerin, Startnummer 28, BMW M240i Racing"
+   "rolle": "28; Fahrer; Fahrerin, Startnummer 28, BMW M240i Racing"
   },
   {
    "id": "FB-P-01431",
@@ -14631,6 +14631,246 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "88"
+  },
+  {
+   "id": "FB-P-01462",
+   "seit": "2026-12-10",
+   "name": "Éadaoin Farouk",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Éadaoin Farouk.md",
+   "geburtsjahr": 1996,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "22"
+  },
+  {
+   "id": "FB-P-01463",
+   "seit": "2026-12-10",
+   "name": "Verity Jacquet",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Verity Jacquet.md",
+   "geburtsjahr": 1984,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "63"
+  },
+  {
+   "id": "FB-P-01464",
+   "seit": "2026-12-10",
+   "name": "Kynan Ducharme",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Kynan Ducharme.md",
+   "geburtsjahr": 1976,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "64"
+  },
+  {
+   "id": "FB-P-01465",
+   "seit": "2026-12-10",
+   "name": "Dara Hunt",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Dara Hunt.md",
+   "geburtsjahr": 1992,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "33"
+  },
+  {
+   "id": "FB-P-01466",
+   "seit": "2026-12-10",
+   "name": "Rita Stein",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Rita Stein.md",
+   "geburtsjahr": 1970,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "3"
+  },
+  {
+   "id": "FB-P-01467",
+   "seit": "2026-12-10",
+   "name": "Neil Nicolas",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Neil Nicolas.md",
+   "geburtsjahr": 1976,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "8"
+  },
+  {
+   "id": "FB-P-01468",
+   "seit": "2026-12-10",
+   "name": "Saga Dvořák",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Saga Dvořák.md",
+   "geburtsjahr": 1996,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "14"
+  },
+  {
+   "id": "FB-P-01469",
+   "seit": "2026-12-10",
+   "name": "Edvin Petrow",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Edvin Petrow.md",
+   "geburtsjahr": 1986,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "15"
+  },
+  {
+   "id": "FB-P-01470",
+   "seit": "2026-12-10",
+   "name": "Maïwenn Kumar",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Maïwenn Kumar.md",
+   "geburtsjahr": 1996,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "17"
+  },
+  {
+   "id": "FB-P-01471",
+   "seit": "2026-12-10",
+   "name": "Scotty Lemmens",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Scotty Lemmens.md",
+   "geburtsjahr": 1986,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "18"
+  },
+  {
+   "id": "FB-P-01472",
+   "seit": "2026-12-10",
+   "name": "Roxanne Boateng",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Roxanne Boateng.md",
+   "geburtsjahr": 1984,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "37"
+  },
+  {
+   "id": "FB-P-01473",
+   "seit": "2026-12-10",
+   "name": "Daniele Rabe",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Daniele Rabe.md",
+   "geburtsjahr": 1992,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "38"
+  },
+  {
+   "id": "FB-P-01474",
+   "seit": "2026-12-10",
+   "name": "Isabella Vieira",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Isabella Vieira.md",
+   "geburtsjahr": 2002,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "41"
+  },
+  {
+   "id": "FB-P-01475",
+   "seit": "2026-12-10",
+   "name": "Jareth Choi",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Jareth Choi.md",
+   "geburtsjahr": 2000,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "42"
+  },
+  {
+   "id": "FB-P-01476",
+   "seit": "2026-12-10",
+   "name": "Fay Němec",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Fay Němec.md",
+   "geburtsjahr": 1970,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "46"
+  },
+  {
+   "id": "FB-P-01477",
+   "seit": "2026-12-10",
+   "name": "Tabitha Procházka",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Tabitha Procházka.md",
+   "geburtsjahr": 1984,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "55"
+  },
+  {
+   "id": "FB-P-01478",
+   "seit": "2026-12-10",
+   "name": "Maxence Desmet",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Maxence Desmet.md",
+   "geburtsjahr": 1992,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "56"
+  },
+  {
+   "id": "FB-P-01479",
+   "seit": "2026-12-10",
+   "name": "Liat Gerhardt",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Liat Gerhardt.md",
+   "geburtsjahr": 1996,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "70"
+  },
+  {
+   "id": "FB-P-01480",
+   "seit": "2026-12-10",
+   "name": "Valerio Wilson",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Valerio Wilson.md",
+   "geburtsjahr": 1976,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "71"
+  },
+  {
+   "id": "FB-P-01481",
+   "seit": "2026-12-10",
+   "name": "Tyson Blumenthal",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Tyson Blumenthal.md",
+   "geburtsjahr": 1986,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "77"
+  },
+  {
+   "id": "FB-P-01482",
+   "seit": "2026-12-10",
+   "name": "Odelia Clarke",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Odelia Clarke.md",
+   "geburtsjahr": 2002,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "81"
+  },
+  {
+   "id": "FB-P-01483",
+   "seit": "2026-12-10",
+   "name": "Tomer Engelbrecht",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Tomer Engelbrecht.md",
+   "geburtsjahr": 2000,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "82"
+  },
+  {
+   "id": "FB-P-01484",
+   "seit": "2026-12-10",
+   "name": "Mathilde Pavlović",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Mathilde Pavlović.md",
+   "geburtsjahr": 2002,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "95"
+  },
+  {
+   "id": "FB-P-01485",
+   "seit": "2026-12-10",
+   "name": "Domenico Pauli",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Domenico Pauli.md",
+   "geburtsjahr": 2000,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "96"
   }
  ],
  "weltjahr": 2026,

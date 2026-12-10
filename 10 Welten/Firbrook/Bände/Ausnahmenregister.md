@@ -57,8 +57,8 @@
 | LF 10 (1/44-1) mit zwei Pressluftatmern in der Kabine | `Fuhrparkdokument_Feuerwehr.md`, 1/44-1 | Mindestbeladung LF 10: vier Atemschutzgeräte | so im Datenblatt des Vorbildfahrzeugs | 03.12.2026 |
 | **RTH „Christoph Silverpeak“ ohne Kennung n/nn-n** | `Fuhrparkdokument_Rettungsdienst.md`, Abschnitt RTH | Prüfskript Fuhrpark erkennt Abschnitte nur an Kennungen wie 1/83-1 | ein Hubschrauber hat nur seinen Rufnamen; der Abschnitt steht unter Kapitel 5; **kein Befund** | 07.12.2026 |
 | Reale Bandnamen (Elevation Worship, Hillsong, Bethel Music) im Kanon | `Themenband_Kirchen_und_Glaube.md`, Kapitel 9 | reale Namen nur im Vorbildband | die Band der Freien evangelischen Gemeinde spielt ausdrücklich deren Lieder (Auftraggeber) | 05.12.2026 |
-| Peugeot TotalEnergies mit dem Peugeot 9X8 in der WEC 2027 | `Starterfelder.md`, Kapitel 7 | Realismus: Peugeot ist im November 2026 aus der WEC ausgestiegen | Peugeot bleibt in der Welt dabei (Auftraggeber) *(Entwurf)* | 10.12.2026 |
-| Echte Serien, Hersteller, Teams und Fahrer der großen Serien (IMSA, WEC, GTWC, IGTC) | `Rennkalender.md`; `Starterfelder.md`, Kapitel 6–9 | reale Namen nur im Vorbildband | die großen Serien kommen so zum Ring, wie es sie gibt (Auftraggeber) *(Entwurf)* | 10.12.2026 |
+| Peugeot TotalEnergies mit dem Peugeot 9X8 in der WEC 2027 | `Starterfelder.md`, Kapitel 7 | Realismus: Peugeot ist im November 2026 aus der WEC ausgestiegen | Peugeot bleibt in der Welt dabei (Auftraggeber) | 10.12.2026 |
+| Echte Serien, Hersteller, Teams und Fahrer der großen Serien (IMSA, WEC, GTWC, IGTC) | `Rennkalender.md`; `Starterfelder.md`, Kapitel 6–9 | reale Namen nur im Vorbildband | die großen Serien kommen so zum Ring, wie es sie gibt (Auftraggeber) | 10.12.2026 |
 
 ## 6 · Bände
 

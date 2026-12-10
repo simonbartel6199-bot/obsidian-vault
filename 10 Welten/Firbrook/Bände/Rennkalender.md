@@ -6,7 +6,7 @@
 
 **Grundlage:** Organisationsband Rennstrecke, Kapitel 9 Abläufe und Kapitel 11 Kultur und Traditionen; Bauwerksbuch Rennstrecke, Abschnitt Nutzung heute; Terminkalender.
 
-**Starterfelder:** Band Starterfelder. *(Entwurf)*
+**Starterfelder:** Band Starterfelder.
 
 **Je Wochenende:** Samstag und Sonntag · Veranstaltung · Ausrichter · Rennen · Besonderes. Ergebnisse folgen in einem eigenen Schritt.
 

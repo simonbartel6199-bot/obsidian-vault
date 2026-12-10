@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 32 Jahre · 5
 
 ## Stichworte
-- Tourenwagen (Starterfelder). *(Entwurf)*
+- Tourenwagen (Starterfelder)
 - Hyundai Elantra N TCR
 - Team Firwater, Firbrook
 

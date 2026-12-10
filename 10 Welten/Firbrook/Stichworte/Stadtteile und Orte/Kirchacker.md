@@ -27,7 +27,7 @@ Die Felder der Unterstadt um die kleine Feldkirche sind geblieben, als Wiesen, W
 - Gliederung: innerhalb des Aubry-Rings das Fachwerkviertel in Rot und Weiß mit der Feldkirche und der Hauptwache am Aubry-Ring; außerhalb die Holzhäuser in Rot, Weiß, Gelb und Blau zwischen Ziegen- und Schafweiden; am Ostrand Stadion und Festwiese mit dem Monument der Totenmatten
 
 ## Verbunden mit
-- angrenzend: [[Neustadt]] · [[Gartenfeld]] · [[Unterstadt]] · [[Konrad Gebhardt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]] · [[Lichter an den Pestgräbern]] · [[Allen Chapman]] · [[Joschua Lloyd]] · [[Juda Lewis]]
+- angrenzend: [[Neustadt]] · [[Gartenfeld]] · [[Unterstadt]] · [[Konrad Gebhardt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]] · [[Lichter an den Pestgräbern]] · [[Verity Jacquet]] · [[Kynan Ducharme]] · [[Allen Chapman]] · [[Joschua Lloyd]] · [[Juda Lewis]]
 - Teilgebiete: [[Festwiese (Kirchacker)]] · [[Wohngebiet Kirchacker innen]] · [[Wohngebiet Kirchacker außen]]
 - Straßen und Plätze: [[Atepomarosstraße]] · [[Aubry-Ring]] · [[Bjarnasonweg]] · [[Cadocplatz]] · [[Eannaplatz]] · [[Gebhardtring]] · [[Iantumarosstraße]] · [[Isabeaustraße]] · [[Landfriedenstraße]] · [[MacIverstraße]] · [[MacLachlanstraße]] · [[Maletstraße]] · [[Merfynstraße]] · [[Muirnes Trift]] · [[Peverelstraße]] · [[Senovirastraße]] · [[Senovirosstraße]] · [[Togirixstraße]] · [[Totenmattenstraße]] · [[Wagnerstraße]] · [[Ó-Floinn-Straße]]
 - Organisationen: [[Firbrook Athletic 1900]] · [[Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke]]

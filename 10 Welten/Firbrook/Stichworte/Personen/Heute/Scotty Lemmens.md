@@ -1,0 +1,29 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01471
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01471"]
+alter: 40
+viertel: []
+organisation: []
+quelle: ["Starterfelder"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Scotty Lemmens
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+40 Jahre · 18
+
+## Stichworte
+- Porsche 911 GT3 Cup
+- Porsche 911 GT3 Cup
+- Val d'Orsenne Compétition, Val d'Orsenne
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Starterfelder#Kapitel 4 · Cuprennen]]

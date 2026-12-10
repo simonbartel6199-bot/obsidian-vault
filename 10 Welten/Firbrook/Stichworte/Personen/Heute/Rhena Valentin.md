@@ -7,7 +7,7 @@ aliases: ["FB-P-01430"]
 alter: 28
 viertel: []
 organisation: []
-quelle: ["Vereinsbuch_Motorsport"]
+quelle: ["Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Rhena Valentin
@@ -15,9 +15,12 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-28 Jahre · Fahrer · Fahrerin, Startnummer 28, BMW M240i Racing
+28 Jahre · 28 · Fahrer · Fahrerin, Startnummer 28, BMW M240i Racing
 
 ## Stichworte
+- BMW M240i Racing
+- BMW M240i Racing
+- Barre Motorsport, Stonehaven
 - Mechanikerin im Team und Fahrerin zugleich; baut ihren Wagen selbst auf und fährt ihn am Wochenende
 - Will mit ihrem Erspartem einmal in die Klasse der GT3
 
@@ -25,5 +28,6 @@ tags: [firbrook, stichwort, person, entwurf]
 - 
 
 ## Fundstellen
+- [[Starterfelder#Kapitel 4 · Cuprennen]]
 - [[Vereinsbuch_Motorsport#4.4 · Barre Motorsport, Stonehaven]]
 - [[Vereinsbuch_Motorsport#4.4 · Barre Motorsport, Stonehaven]]
