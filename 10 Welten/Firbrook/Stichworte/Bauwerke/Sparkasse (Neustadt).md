@@ -28,10 +28,11 @@ Baujahre 1626–1630, Schalterhalle 1907 · neoflämische Renaissance, roter Bac
 - Wand und Zier: Wie die neoflämischen Häuser am Platz (ST-02): roter Backstein, in jedem zweiten bis dritten Schichtpaket ein Band aus hellem Haustein, Fenster- und Türgewände aus Haustein.
 - Eckerker: An der Ecke zur Diviciacosstraße ein Eckerker über das 1. und 2. Obergeschoss, dreiseitig, auf einer Konsole aus Sandstein mit Fruchtgehänge; im 1. Obergeschoss gehört er zum Saal des Verwaltungsrats.
 - Erdgeschoss und Portal: Zum Platz drei weite Bogenöffnungen in Steingewänden.
-- Schalterhalle: Durch Erdgeschoss und Tiefe des Hauses, mit einer Kassettendecke aus Eiche von 1907 und einem Boden aus Terrazzo, in den ein Bienenkorb aus Messing eingelegt ist.
+- Vorraum: Hinter dem Portal, rund 2,8 m tief über die ganze Breite, mit drei Automaten; zur Halle eine Glaswand in Messingrahmen mit gläserner Tür.
+- Schalterhalle: Ein langer, tiefer Raum durch Erdgeschoss und Tiefe des Hauses, mit einer Kassettendecke aus Eiche von 1907, Rosetten aus Messing in den Kassetten und einem Boden aus Terrazzo, in den ein Bienenkorb aus Messing eingelegt ist.
+- Treppe und Aufzug: In der hinteren Ecke an der Brandwand ein Kern von ca. 3 × 3 m mit Treppe und Aufzug in die Obergeschosse und in den Gewölbekeller.
 - Saal des Verwaltungsrats: Im 1. Obergeschoss zum Platz, mit einer Stuckdecke aus der Bauzeit mit Fruchtkränzen und Rollwerk, einem grün glasierten Kachelofen und dem Eckerker als Nische; hier tagt der Verwaltungsrat.
 - Stahlkammer: Im Gewölbekeller hinter einer runden Panzertür von 1907; die Schließfächer stehen in Reihen unter dem Tonnengewölbe aus Kalkstein.
-- Zierrat: Ein schmiedeeiserner Ausleger mit dem Schild der Sparkasse an der Ecke, Wandlaternen beiderseits des Portals, Licht warmweiß.
 
 ## Verbunden mit
 - [[Neustadt]] · [[Die Häuser am Hauptplatz (Neustadt)]] · [[Diviciacosstraße]] · [[Hauptplatz]] · [[Firglen]]

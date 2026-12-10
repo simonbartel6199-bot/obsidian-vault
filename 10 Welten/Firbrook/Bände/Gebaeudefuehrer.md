@@ -864,7 +864,11 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 **Erdgeschoss und Portal.** Zum Platz **drei** weite Bogenöffnungen in Steingewänden. Der mittlere Bogen ist das Portal mit Türen aus Eiche und Messingbeschlägen, darüber der Bienenkorb von 1907 in einem Wappenfeld. Dahinter liegt der Vorraum mit den Automaten ebenerdig und rund um die Uhr offen. Zur Diviciacosstraße **zwei** Bogenfenster der Schalterhalle.
 
-**Schalterhalle.** Durch Erdgeschoss und Tiefe des Hauses, mit einer Kassettendecke aus Eiche von 1907 und einem Boden aus Terrazzo, in den ein Bienenkorb aus Messing eingelegt ist. Der Schaltertresen aus Nussbaum steht noch, ohne die alten Gitter; an seinen Enden die Beratungstische.
+**Vorraum.** Hinter dem Portal, rund **2,8 m** tief über die ganze Breite, mit **drei** Automaten; zur Halle eine Glaswand in Messingrahmen mit gläserner Tür. *(Entwurf)*
+
+**Schalterhalle.** Ein langer, tiefer Raum durch Erdgeschoss und Tiefe des Hauses, mit einer Kassettendecke aus Eiche von 1907, Rosetten aus Messing in den Kassetten und einem Boden aus Terrazzo, in den ein Bienenkorb aus Messing eingelegt ist. Der Schaltertresen aus Nussbaum steht noch, ohne die alten Gitter: Er läuft an der Brandwand entlang durch die Tiefe der Halle, rund **7,4 m** lang, mit **sechs** Schalterplätzen zwischen niedrigen Messingpfosten; dahinter die Arbeitsplätze, davor der Gang der Kundschaft unter den Bogenfenstern zur Diviciacosstraße. An beiden Enden des Tresens die Beratungstische. *(Entwurf)*
+
+**Treppe und Aufzug.** In der hinteren Ecke an der Brandwand ein Kern von **ca. 3 × 3 m** mit Treppe und Aufzug in die Obergeschosse und in den Gewölbekeller. *(Entwurf)*
 
 **Saal des Verwaltungsrats.** Im 1. Obergeschoss zum Platz, mit einer Stuckdecke aus der Bauzeit mit Fruchtkränzen und Rollwerk, einem grün glasierten Kachelofen und dem Eckerker als Nische; hier tagt der Verwaltungsrat.
 
