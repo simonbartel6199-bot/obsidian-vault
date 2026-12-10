@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00129
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00129"]
@@ -25,7 +26,7 @@ In den 1920er-Jahren baut der Baumeister Leopold Malet, Sohn einer alten normann
 - Leopold Malet, dem Baumeister des Hufeisens
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]]
+- [[Firbrook Athletic 1900]] · [[Albert Peverel]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-41 · Stadion · A]]

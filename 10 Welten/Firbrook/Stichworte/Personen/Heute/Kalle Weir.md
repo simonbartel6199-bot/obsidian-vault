@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00569
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00569"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat ein Schild an die Tür gehängt, auf dem die Preise in Zimtschnecken stehen, und Ole Andersen liefert sie ihm
 
 ## Verbunden mit
-- [[Fischerwiek]]
+- [[Fischerwiek]] · [[Bunte Reihe (Fischerwiek)]] · [[Ole Andersen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

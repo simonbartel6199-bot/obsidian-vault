@@ -122,7 +122,7 @@
 
 **Zweimal je Saison, ein Heim- und ein Auswärtsspiel — Derby der Pässe gegen die Kilbrannan Rovers; zum Auswärtsspiel der Sonderzug „Lantern Express“** · Stadion; Kilbrannan · Firbrook Athletic 1900, Fanabteilung · *lose* (Band Spielpläne)
 
-**Mitte September bis Mitte März, Playoffs bis Anfang Mai — Eishockey** · Rosalie-Bouchard-Arena · Candlewick HC (Candlewick Ospreys) · *lose* (Spielplan der Liga)
+**Mitte September bis Mitte März, Playoffs bis Anfang Mai — Eishockey** · Rosalie-Bouchard-Arena · Candlewick HC (Candlewick Ospreys) · *lose* (Band Spielpläne)
 
 **September bis Juni, Spieltage Freitag bis Montag, Pause im Januar — Handball** · Rosalie-Bouchard-Arena (Frauen), Dreifeldhalle (Männer) · Firbrook HK · *lose* (Band Spielpläne)
 
@@ -174,7 +174,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 ### Februar
 
-**Ein Heimspiel im Februar — Freiluftspiel der Candlewick Ospreys mit Eisbühne auf dem Rasen** · Stadion · Candlewick HC · *lose* (Spielplan der Liga) · für alle mit Karte
+**Ein Heimspiel im Februar — Freiluftspiel der Candlewick Ospreys mit Eisbühne auf dem Rasen** · Stadion · Candlewick HC · *lose* (Band Spielpläne) · für alle mit Karte
 
 **2. Samstag im Februar — Vereinsmeisterschaft im Skifahren** · Pisten am Hausberg (ST-46) · SC Firbrook · *formelbasiert* · für alle, die zuschauen
 

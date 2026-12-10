@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-50", "Karseehütte"]
 liegt_in: "[[Gebirge]]"

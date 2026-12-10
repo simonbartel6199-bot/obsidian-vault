@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01353
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01353"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Dörfer, Glenhaven, Höfe)
 
 ## Verbunden mit
-- [[Glenhaven]]
+- [[Glenhaven]] · [[Roxanne Leduc]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00528
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00528"]
@@ -25,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fällt bei Unwettern jeden Baum am liebsten selbst und erklärt dabei, warum er umgefallen ist
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Kirchacker]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

@@ -1,5 +1,6 @@
 ---
 typ: brauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Bauwerksbuch_Kathedrale", "Buch_der_Menschen_Doerfer", "Buch_der_kleinen_Vereine"]
@@ -25,7 +26,7 @@ Woran sie hängt: am Almauftrieb und am Almabtrieb am zweiten Samstag im Septemb
 - Samstag im September — Almabtrieb der Ostalmen; das Vieh kommt direkt von den Ostalmen herunter und wird am Esunertosplatz geschieden · Hauptstraße, Esunertosplatz · Almgenossenschaft Sommerweiden · *formelbasiert* · für alle am Weg
 
 ## Verbunden mit
-- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Glenhaven]] · [[Sorcha Dawe]] · [[Colm Ó Laoghaire]] · [[Mylène Paradis]] · [[Rowan Paradis]]
+- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Glenhaven]] · [[Sorcha Dawe]] · [[Colm Ó Laoghaire]] · [[Mylène Paradis]] · [[Rowan Paradis]] · [[Almauftrieb]] · [[Esunertosplatz]] · [[Sommerweiden]] · [[Warmes Land]] · [[Matugenaplatz]] · [[Aubry-Ring]] · [[Neelville]] · [[Ategnatastraße]] · [[Herluinstraße]]
 
 ## Fundstellen
 - [[Terminregister]]

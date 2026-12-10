@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-49", "Berggasthäuser"]
 liegt_in: "[[Gebirge]]"
@@ -29,7 +30,7 @@ Baujahre 1932 (Berggasthaus Salzpass), 1936 (Pilgerhaus), 1938 (Berggasthaus Ede
 - Berggasthaus Salzpass und Pilgerhaus: an der Straße ein Vorplatz mit Mauer aus Feldstein; neben dem Haus ein kleiner Stall für Pferde und Maultiere im selben Stil.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Iain Ashby]]
+- [[Gebirge]] · [[Iain Ashby]] · [[Berggasthaus Salzpass (Gebirge)]] · [[Berggasthaus Edelweißkopf (Gebirge)]] · [[Salzpass]] · [[Pilgrims Pass]] · [[Pilgerhaus (Gebirge)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

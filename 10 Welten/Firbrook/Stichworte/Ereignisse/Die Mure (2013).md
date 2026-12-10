@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "2013"
@@ -18,7 +19,7 @@ Nach Starkregen verschüttet eine Mure Teile von Glenhaven; drei Tote
 - Feuerwehren, Bergwacht und Rettungsdienst aus dem ganzen Tal graben drei Tage lang.
 
 ## Verbunden mit
-- Epoche: [[Die Gegenwart (Epoche)]]
+- Epoche: [[Die Gegenwart (Epoche)]] · [[Glenhaven]] · [[Bergwacht]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

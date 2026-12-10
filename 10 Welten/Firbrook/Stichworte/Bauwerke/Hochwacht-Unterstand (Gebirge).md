@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Hochwacht-Unterstand"]
 liegt_in: ["[[Gebirge]]"]

@@ -1,5 +1,6 @@
 ---
 typ: straße
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Neelville]]"]
@@ -18,7 +19,7 @@ Gasse nach Norden zur Ruine
 - Name nach: *Caisteal Nèill*
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Caisteal Nèill (Neelville)]]
 
 ## Fundstellen
 - [[Ortsband_Neelville]]

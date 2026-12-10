@@ -1,5 +1,6 @@
 ---
 typ: veranstaltung
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Bauwerksbuch_Rennstrecke", "Gebaeudefuehrer", "Organisationsband_Rennstrecke"]
@@ -20,7 +21,7 @@ Lichterketten an den Lisenen und am Kragdach, der Zielturm trägt einen Stern au
 - Im Advent täglich 12–21 Uhr, Fr und Sa bis 22 Uhr — Weihnachtsmarkt im Fahrerlager, die Abnahmehalle als Markthalle · Rennstrecke · Glenhaven Ring GmbH · *beweglich* · für alle
 
 ## Verbunden mit
-- [[Rennstrecke mit ihren Bauten (Tal)]]
+- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Musikfestival]] · [[Glenhaven Ring GmbH]] · [[Rennen auf der Rennstrecke]]
 
 ## Fundstellen
 - [[Terminregister]]

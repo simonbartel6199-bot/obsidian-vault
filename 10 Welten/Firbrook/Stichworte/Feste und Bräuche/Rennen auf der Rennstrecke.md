@@ -1,5 +1,6 @@
 ---
 typ: veranstaltung
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Bauwerksbuch_Rennstrecke", "Buch_der_kleinen_Vereine", "Gebaeudefuehrer"]
@@ -25,7 +26,7 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
 - Juni bis September, je Lauf nach dem Rennkalender — Rennen: lokale Formelserie, IMSA, WEC, GTWC, Tourenwagen, Cuprennen, historische Rennen; dazwischen Trackdays · Rennstrecke · Serien, Automobilclub Salzpass und Glenhaven Ring GmbH; Betreiber und Clubs · *lose* · für alle mit Karte
 
 ## Verbunden mit
-- [[Rennstrecke mit ihren Bauten (Tal)]]
+- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Weihnachtsmarkt im Fahrerlager]] · [[Glenhaven Ring GmbH]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Terminregister]]

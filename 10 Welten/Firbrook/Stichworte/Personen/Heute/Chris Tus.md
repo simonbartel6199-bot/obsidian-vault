@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00296
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00296"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Zieht in der längsten Nacht als Erster am Glockenseil, wenn oben das Sonnenfeuer brennt
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Ciarán Lebrun]] · [[Fergal Daly]] · [[Nerys Bowen]]
+- [[Unterstadt]] · [[Ciarán Lebrun]] · [[Fergal Daly]] · [[Nerys Bowen]] · [[Alte Unterstadt]] · [[Sonnenfeuer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]

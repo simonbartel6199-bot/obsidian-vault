@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00150
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00150"]
@@ -23,7 +24,7 @@ Obersteiger Murray MacCrimmon geht noch einmal hinunter, um die Letzten zu holen
 - Das Silber hinter der Kluft. Im Dorf erzählt man, dass Murray MacCrimmon in jener Nacht hinter der Kluft eine breite Silberader sah und dass der Berg sie für die elf behält, solange ihre Namen gelesen werden; bei der Mettenschicht zeigt sich manchmal ein heller Schein auf dem Wasser im tiefsten Stollen (Geschichtsbuch, Die Mettenschicht).
 
 ## Verbunden mit
-- 
+- [[Mettenschicht]] · [[Candlewick]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#BS-02 · Altes Bergwerk · C]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00214
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00214"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Nachfahre des Hauses Néel, größtes Haus am Anger; bezahlt das Burgfest zu einem guten Teil selbst
 
 ## Verbunden mit
-- [[Neelville]] · [[Arvid Holm]] · [[Nadège Roussel]]
+- [[Neelville]] · [[Arvid Holm]] · [[Nadège Roussel]] · [[Néel]] · [[Caisteal Nèill (Neelville)]] · [[Burgfest in Caisteal Nèill]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Anger]]

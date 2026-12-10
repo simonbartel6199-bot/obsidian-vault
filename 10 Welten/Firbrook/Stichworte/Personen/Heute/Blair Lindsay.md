@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00264
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00264"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Neustadt]] · [[Antoine Avril]] · [[Dylan Griffiths]]
+- [[Neustadt]] · [[Antoine Avril]] · [[Dylan Griffiths]] · [[Speicherufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]

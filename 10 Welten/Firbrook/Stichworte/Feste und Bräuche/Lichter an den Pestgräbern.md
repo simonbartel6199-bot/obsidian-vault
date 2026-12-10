@@ -1,5 +1,6 @@
 ---
 typ: brauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Buch_der_Menschen_Firbrook", "Geschichtsbuch", "Oertliches_Netz_Kirchacker"]
@@ -25,7 +26,7 @@ Die Pestgräber im Kirchhof der Feldkirche liegen weiter, wo sie liegen, und an 
 - Der Friseur Laurie Atkinson (33) geht einmal in der Woche ins Pflegeheim, und im Blumenladen am Kirchhof verkauft Sinéad Farrell (43) an Allerseelen die Lichter für die Pestgräber.
 
 ## Verbunden mit
-- [[Die zweite Pest (1566)]] · [[Sinéad Farrell]] · [[Ilka Vaughan]]
+- [[Die zweite Pest (1566)]] · [[Sinéad Farrell]] · [[Ilka Vaughan]] · [[Kirchacker]] · [[Ilan Cohen]] · [[Tabea Reinhardt]] · [[Neelville]] · [[Laurie Atkinson]]
 
 ## Fundstellen
 - [[Terminregister]]
