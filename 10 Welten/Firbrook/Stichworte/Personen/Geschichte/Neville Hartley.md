@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00971
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00971"]
@@ -20,7 +19,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - 1936 · Der Höhenweg: Kurdirektor Neville Hartley legt für die Kurgäste den Höhenweg zwischen Edelweißsee und Miner's Lake an und lässt an beiden Enden ein Teehaus bauen: das Teehaus am Edelweißsee und das Teehaus an der Stillen Halde.
 
 ## Verbunden mit
-- [[Edelweißsee]] · [[Miner's Lake]] · [[Teehaus am Edelweißsee (Gebirge)]] · [[Teehaus an der Stillen Halde (Gebirge)]]
+- 
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-51 · Teehäuser · E]]

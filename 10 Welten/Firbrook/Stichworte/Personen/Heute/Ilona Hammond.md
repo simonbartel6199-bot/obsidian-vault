@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00512
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00512"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Legt im August vor Schulbeginn Kisten auf den Gehweg und lässt die Schüler selbst suchen
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Ayla Strachan]] · [[Laurent Barbier]] · [[Ole Andersen]] · [[Wilma Henderson]] · [[Sveinssonstraße]]
+- [[Fischerwiek]] · [[Ayla Strachan]] · [[Laurent Barbier]] · [[Ole Andersen]] · [[Wilma Henderson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]

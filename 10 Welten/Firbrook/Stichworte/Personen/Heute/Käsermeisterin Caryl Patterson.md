@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01276
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01276"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - rund 60
 
 ## Verbunden mit
-- [[Vorland]]
+- 
 
 ## Fundstellen
 - [[Oeffentliches_Netz#2.1 · Die Akteure]]

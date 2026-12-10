@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00574
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00574"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Jede Tasse hat irgendwo einen Fingerabdruck, mit Absicht
 
 ## Verbunden mit
-- [[Neustadt]] · [[Cerys Owen]] · [[Nora Hesse]] · [[Speicherufer]]
+- [[Neustadt]] · [[Cerys Owen]] · [[Nora Hesse]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]

@@ -1,6 +1,5 @@
 ---
 typ: veranstaltung
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Bauwerksbuch_Kathedrale", "Gesellschaftsstruktur", "Terminkalender"]
@@ -22,7 +21,7 @@ Domchor, Mädchen- und Knabenchor; Orgelkonzerte das ganze Jahr, im Sommer eine 
 - Zur vollen Stunde spielt das Glockenspiel, im Advent jeden Abend; im Sommer gibt es eine Orgelreihe, im Advent Konzerte an jedem Wochenende.
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Martinsfeuer und Martinsumzug]]
+- [[Kathedrale St. Nikolaus (Neustadt)]]
 
 ## Fundstellen
 - [[Terminregister]]

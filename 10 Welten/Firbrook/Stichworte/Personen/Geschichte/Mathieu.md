@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00140
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00140"]
@@ -25,7 +24,7 @@ Richter Mathieu, aus einer normannischen Familie des Vorlands, findet ihn in den
 - Mea Mathieu (17), Fahrerin, Startnummer 7 — Schülerin am MacCorquodale-Gymnasium, aus der Kartjugend des Clubs; spielt Cello in der Musikschule und sagt, die Bremspunkte am Ring höre sie wie Takte.
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Vorland]] · [[Unterstadt]] · [[Mea Mathieu]] · [[Jaro Proulx]]
+- [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Die Hexenprozesse (1591–1597)]]

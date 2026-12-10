@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01432
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01432"]
@@ -15,11 +14,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-45 Jahre · Lehrer für Geschichte · Gassen · Fahrer · Fahrer, Startnummer 56, Porsche 356 A · Neelville
+45 Jahre · Lehrer für Geschichte · Gassen · Fahrer · Fahrer, Startnummer 56, Porsche 911 2.0 · Neelville
 
 ## Stichworte
-- fährt beim historischen Rennen den Porsche 356 A seines Großvaters, mit dem Fahrtenbuch von 1957 im Handschuhfach (Vereinsbuch Motorsport). *(Entwurf)*
-- Lehrer für Geschichte aus Neelville; fährt den Wagen seines Großvaters, der ihn 1957 neu gekauft hat, und hat im Handschuhfach noch das Fahrtenbuch von damals
+- fährt beim historischen Rennen den Porsche 911 2.0 seines Großvaters, mit dessen Fahrtenbuch von 1965 im Handschuhfach (Vereinsbuch Motorsport)
+- Lehrer für Geschichte aus Neelville; fährt den Wagen seines Großvaters, der ihn 1965 neu gekauft und selbst bei Clubrennen gefahren hat, und hat im Handschuhfach noch dessen Fahrtenbuch
 - Will den Wagen eines Tages an seine Tochter weitergeben, wenn sie den Führerschein hat
 
 ## Verbunden mit

@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-40"]
 liegt_in: "[[Kirchacker]]"
@@ -31,7 +30,7 @@ Baujahre 1920er–1970er · norwegische Holzhäuser · Kirchacker, Wohngebiet au
 - Am Aubry-Ring: Übergang zu ST-39, einzelne Häuser mit Erdgeschoss aus Bruchstein.
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Arvid Bjarnason]] · [[Edmond Aubry]] · [[Wohngebiet Kirchacker innen]] · [[Aubry-Ring]] · [[Vorland]]
+- [[Kirchacker]] · [[Arvid Bjarnason]] · [[Edmond Aubry]] · [[Wohngebiet Kirchacker innen]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

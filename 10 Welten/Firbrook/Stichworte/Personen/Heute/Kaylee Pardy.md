@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00576
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00576"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - NKTW Candlewick
 
 ## Verbunden mit
-- [[Rettungsdienst der Stadt]] · [[Candlewick]]
+- [[Rettungsdienst der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Rettungsdienst#Aufstellung]]

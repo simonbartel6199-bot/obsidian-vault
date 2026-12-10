@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00490
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00490"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sitzt nachmittags auf der Bank am Eannaplatz und zählt die Fahrzeuge, wenn die Hauptwache ausrückt
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Lina Thiel]] · [[Lukas Wiśniewski]] · [[Pascale Robichaud]] · [[Eannaplatz]]
+- [[Kirchacker]] · [[Lina Thiel]] · [[Lukas Wiśniewski]] · [[Pascale Robichaud]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]

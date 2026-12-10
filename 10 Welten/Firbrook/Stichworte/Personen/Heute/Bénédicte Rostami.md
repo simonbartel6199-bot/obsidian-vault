@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01433
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01433"]
@@ -15,16 +14,16 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Restauratorin für Gemälde · Hang · Fahrer · Fahrerin, Startnummer 34, Bugatti Type 35B · Candlewick
+58 Jahre · Restauratorin für Gemälde · Hang · Fahrer · Fahrerin, Startnummer 34, Porsche 911 Carrera RSR 2.8 · Candlewick
 
 ## Stichworte
-- fährt beim historischen Rennen einen Bugatti Type 35B, den sie in elf Wintern wieder aufgebaut hat (Vereinsbuch Motorsport). *(Entwurf)*
-- Restauratorin für Gemälde aus Candlewick; hat den Bugatti in elf Wintern aus Teilen wieder aufgebaut, die über drei Länder verstreut waren
+- fährt beim historischen Rennen einen Porsche 911 Carrera RSR 2.8, den sie in elf Wintern wieder aufgebaut hat (Vereinsbuch Motorsport)
+- Restauratorin für Gemälde aus Candlewick; hat den RSR in elf Wintern aus Teilen wieder aufgebaut, die über drei Länder verstreut waren
 - Fährt ihn hart, weil er dafür gebaut wurde
-- Will einmal mit offenem Verdeck über den Salzpass fahren, wo die ersten Rennen des Clubs waren
+- Will einmal auf eigener Achse über den Salzpass fahren, wo die ersten Rennen des Clubs waren
 
 ## Verbunden mit
-- [[Candlewick]] · [[Salzpass]]
+- [[Candlewick]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]

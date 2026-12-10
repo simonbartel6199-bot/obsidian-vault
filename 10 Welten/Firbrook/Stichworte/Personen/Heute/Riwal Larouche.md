@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01431
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01431"]
@@ -18,12 +17,12 @@ tags: [firbrook, stichwort, person, entwurf]
 64 Jahre · Uhrmachermeister im Ruhestand, Leiter der Abteilung historische Fahrzeuge im Automobilclub Salzpass · Blandovikastraße · Leiter · Leiter der Abteilung · Glenhaven
 
 ## Stichworte
-- stellt jeden Vergaser so genau ein wie früher eine Unruh und führt für jeden Wagen der Abteilung ein Buch mit allen Teilen seit dem Baujahr (Vereinsbuch Motorsport). *(Entwurf)*
+- stellt jeden Vergaser so genau ein wie früher eine Unruh und führt für jeden Wagen der Abteilung ein Buch mit allen Teilen seit dem Baujahr (Vereinsbuch Motorsport)
 - Uhrmachermeister im Ruhestand aus Glenhaven; stellt jeden Vergaser so genau ein wie früher eine Unruh und führt für jeden Wagen der Abteilung ein Buch mit allen Teilen seit dem Baujahr
 - Will, dass jeder Wagen der Abteilung einmal im Jahr auf der Strecke fährt und keiner nur im Museum steht
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Salzpass]] · [[Blandovikastraße]]
+- [[Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]

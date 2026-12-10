@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Berggasthaus Salzpass"]
 liegt_in: ["[[Gebirge]]"]
@@ -21,7 +20,7 @@ Berggasthaus (Kategorie III) · Passhöhe des Salzpasses, ca. 2.167 m
 - Berggasthaus Salzpass und Pilgerhaus: an der Straße ein Vorplatz mit Mauer aus Feldstein; neben dem Haus ein kleiner Stall für Pferde und Maultiere im selben Stil.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Berggasthäuser (Gebirge)]] · [[Salzpass]] · [[Iain Ashby]] · [[Berggasthaus Edelweißkopf (Gebirge)]] · [[Pilgerhaus (Gebirge)]]
+- [[Gebirge]] · [[Berggasthäuser (Gebirge)]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

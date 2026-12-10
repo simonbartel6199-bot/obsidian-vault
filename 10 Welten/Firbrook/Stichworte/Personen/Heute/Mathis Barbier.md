@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00683
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00683"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - lernt bei Sandrine Collet
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Maude Gingras]] · [[Sandrine Collet]] · [[Burgweg]] · [[Sonnenfeuer]] · [[Dónalsplatz]]
+- [[Unterstadt]] · [[Maude Gingras]] · [[Sandrine Collet]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

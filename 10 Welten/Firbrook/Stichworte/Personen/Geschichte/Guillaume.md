@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00103
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00103"]
@@ -23,7 +22,7 @@ Komtur Guillaume von der Kommende reitet zwischen den Linien hin und her, bis be
 - Mordecai Guillaume (45), Fahrer, Startnummer 27, Ferrari 296 GT3 — Architekt; fuhr früher Langstrecke und kehrte nach zehn Jahren Pause zurück.
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Mordecai Guillaume]] · [[Rhena Valentin]]
+- [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Der Säumerkrieg (1312–1316)]]

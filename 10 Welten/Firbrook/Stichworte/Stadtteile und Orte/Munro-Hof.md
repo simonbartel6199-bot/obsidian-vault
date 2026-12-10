@@ -1,6 +1,5 @@
 ---
 typ: hof
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Tal]]"]
@@ -24,7 +23,7 @@ Einzelhof im Nordnordosten, Getreidehof mit Steinmühle
 - Getreide baut nur der Munro-Hof an, Kartoffeln der Boudreau-Hof, Christbäume der Lindberg-Hof.
 
 ## Verbunden mit
-- [[Tal]] · [[Allan Munro]] · [[Imke Hinrichs]] · [[MacPherson-Hof]] · [[MacPherson-Hofweg]] · [[Munro-Hofweg]] · [[Ategnatastraße]] · [[Boudreau-Hofweg]] · [[Lindberg-Hofweg]] · [[Boudreau-Hof]] · [[Lindberg-Hof]] · [[Lachie Munro]] · [[Fenella Munro]]
+- [[Tal]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

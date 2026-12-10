@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00081
 welt: "[[Firbrook]]"
 aliases: ["Gethin", "FB-P-00081"]
@@ -23,7 +22,7 @@ Fürst Gethin hat wenig mehr als die Burg und seinen Namen.
 - Als Fürst Gethin die Kommende aufhebt, übergibt der letzte Komtur Florent das Hospiz am Salzpass dem Kloster und die Kranken dem Spital der Nuala.
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Fürst Rhydian]] · [[Nuala]] · [[Florent]] · [[Fürstin Elen]] · [[Fürst Dewi]] · [[Wendel Gethin]] · [[Salzpass]] · [[Spital der Nuala (Neustadt)]]
+- [[Polizeiinspektion]] · [[Fürst Rhydian]] · [[Nuala]] · [[Florent]] · [[Fürstin Elen]] · [[Fürst Dewi]] · [[Wendel Gethin]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#Grundriss mit Koordinaten]]

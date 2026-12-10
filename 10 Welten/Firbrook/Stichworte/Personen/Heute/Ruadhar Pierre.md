@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01064
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01064"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schichtleiter in der Netzleitstelle
 
 ## Verbunden mit
-- [[Stadtwerke]] · [[Carlotta Babineau]] · [[Floyd Wahl]] · [[Mona Berger]] · [[Damaris Desmarais]]
+- [[Stadtwerke]] · [[Carlotta Babineau]] · [[Floyd Wahl]] · [[Mona Berger]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bei den Stadtwerken]]

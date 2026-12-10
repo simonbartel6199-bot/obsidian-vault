@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-15", "Tourist-Information"]
 liegt_in: "[[Neustadt]]"
@@ -34,7 +33,7 @@ Baujahre 1614–1618 · eigener Mischstil aus Weserrenaissance und neoflämische
 - Rückseite zur Uferstraße: Schlichter als die Schauseite: Backstein mit Kalksteinbändern, ein einfacher Dreiecksgiebel, eine Tür zur Uferstraße mit einer steinernen Treppe zum Mühlkanal, an der die Säumer früher ihre Waren von den Booten holten.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Gillian Talbot]] · [[Hauptplatz]] · [[Mühlkanal]]
+- [[Neustadt]] · [[Gillian Talbot]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

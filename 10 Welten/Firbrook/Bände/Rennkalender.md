@@ -31,7 +31,7 @@
 | Formelserie | Formelwagen auf Basis der Formel 4 | eine Klasse; dazu Wertung der Neulinge in ihrer ersten Saison | zwei Rennen je **13 Runden** (75,4 km) |
 | Tourenwagen | Tourenwagen nach den Regeln der TCR | eine Klasse | zwei Rennen je **12 Runden** (69,6 km) |
 | Cuprennen | mehrere Klassen in einem Rennen | GT3 privater Teams; Porsche 911 GT3 Cup; Porsche 718 Cayman GT4 RS Clubsport; BMW M2 Cup; BMW M240i Racing | zwei Rennen je **14 Runden** (81,2 km) für die Führenden; wer überrundet ist, wird nach Runden gewertet |
-| Historisches Rennen | Rennwagen nach Baujahr | Vorkriegswagen bis 1939; Sportwagen und GT 1947–1965; Tourenwagen und GT 1966–1990 | je Klasse ein Rennen: Vorkriegswagen **6 Runden** (34,8 km), die beiden anderen je **10 Runden** (58 km) |
+| Historisches Rennen | Klassiker des Motorsports nach Baujahr | Sportwagen und GT bis 1965; GT 1966–1981; Tourenwagen 1966–1990 | je Klasse ein Rennen über **10 Runden** (58 km) |
 | IMSA | Sportwagen | GTP, LMP2, GTD Pro, GTD | **6 Stunden** |
 | WEC | Sportwagen | Hypercar, LMGT3 | **8 Stunden** |
 | GTWC | GT3, Sprint | Pro, Gold Cup, Silver Cup, Bronze Cup | zwei Rennen je **60 Minuten**, Pflichtboxenstopp mit Fahrerwechsel |
@@ -42,7 +42,7 @@
 | Veranstaltung | Donnerstag | Freitag | Samstag | Sonntag |
 |---|---|---|---|---|
 | Rennen des Clubs (Formelserie, Tourenwagen, Cuprennen) | — | Training 10–11 Uhr; Technische Abnahme ab 14 Uhr | Freies Training 8:30–9:00, Qualifying 9:30–10:00 (Cuprennen 9:30–10:15); Rennen 1 um 13 Uhr | Rennen 2 um 11 Uhr |
-| Historisches Rennen | — | Training 10–12 Uhr; Technische Abnahme ab 14 Uhr | Freies Training 8:30–10:00, Qualifying 10:15–11:30; Ehrenrunde 13 Uhr; Vorkriegswagen 13:30 Uhr; Sportwagen und GT 1947–1965 um 15 Uhr | Tourenwagen und GT 1966–1990 um 11 Uhr |
+| Historisches Rennen | — | Training 10–12 Uhr; Technische Abnahme ab 14 Uhr | Freies Training 8:30–10:00, Qualifying 10:15–11:30; Ehrenrunde 13 Uhr; Sportwagen und GT bis 1965 um 13:30 Uhr; GT 1966–1981 um 15 Uhr | Tourenwagen 1966–1990 um 11 Uhr |
 | IMSA | Technische Abnahme | Freies Training 1 10:00–11:30, Freies Training 2 15:00–16:30 | Freies Training 3 9:00–10:00; Qualifying 14:00–15:30, je Klasse 15 Minuten (GTD, GTD Pro, LMP2, GTP) | Warm-up 8:00–8:20; Rennen 11–17 Uhr |
 | WEC | Freies Training 1 11:00–12:30, Freies Training 2 16:00–17:30 | Freies Training 3 10:00–11:00; Qualifying LMGT3 15:00–15:12, Hypercar 15:20–15:32; Hyperpole LMGT3 15:45–15:55, Hypercar 16:05–16:15 | Warm-up 11:00–11:15; Rennen 16–24 Uhr | — |
 | GTWC | Technische Abnahme | Freies Training 1 10:00–11:00, Freies Training 2 15:00–16:00 | Qualifying 1 9:30–9:45 (Startaufstellung Rennen 1), Qualifying 2 9:55–10:10 (Rennen 2); Rennen 1 14–15 Uhr | Rennen 2 14–15 Uhr |

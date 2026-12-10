@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01281
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01281"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Steht öfter auf dem Gerüst als im Büro
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Amber Prescott]]
+- [[Klosterbrunn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kurviertel]]

@@ -1,6 +1,5 @@
 ---
 typ: ereignis
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Großbrand in Neelville", "Blitzbrand"]
 zeit: "1755"
@@ -21,7 +20,7 @@ Großbrand in Neelville, ausgelöst durch einen Blitz in eine Scheune
 - In beiden Dörfern erzählt man das bis heute.
 
 ## Verbunden mit
-- Epoche: [[Das 18. Jahrhundert (Epoche)]] · [[Neelville]] · [[Unterstadt]]
+- Epoche: [[Das 18. Jahrhundert (Epoche)]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

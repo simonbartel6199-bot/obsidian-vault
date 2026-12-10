@@ -278,7 +278,7 @@ Die Menschen von Glenhaven stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Hintergassen | Keren Gauvin (42), Vermessungstechnikerin, Vorsitzende der SG Glenhaven-Candlewick |
 | Blandovikastraße | Maite Guyot (42), Kfz-Meisterin, Teamchefin im Automobilclub Salzpass |
 | Hintergassen | Mea Mathieu (17), Schülerin am MacCorquodale-Gymnasium, Fahrerin der Formelserie |
-| Blandovikastraße | Riwal Larouche (64), Uhrmachermeister im Ruhestand, Leiter der Abteilung historische Fahrzeuge *(Entwurf)* |
+| Blandovikastraße | Riwal Larouche (64), Uhrmachermeister im Ruhestand, Leiter der Abteilung historische Fahrzeuge |
 | Hintergassen | Xenia Stavrou (48), Wirtin der Taverne Stavrou im Vereinsheim |
 | Hintergassen | Lorna Tizzard (61), Quilterin |
 | Hintergassen | Brett Rowe (43), Elektriker bei den Stadtwerken |

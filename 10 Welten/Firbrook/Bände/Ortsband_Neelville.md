@@ -291,7 +291,7 @@ Die Menschen von Neelville stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Gassen | Jaro Proulx (16), Auszubildender zum Land- und Baumaschinenmechatroniker, Fahrer der Formelserie |
 | Anger | Marcella Renault (58), Fahrlehrerin, Teamchefin von Racing Neelville |
 | Gassen | Silvester Asselin (41), Busfahrer im Regionalverkehr, Fahrer im Cuprennen |
-| Gassen | Llewellyn Mendel (45), Lehrer für Geschichte, Fahrer beim historischen Rennen *(Entwurf)* |
+| Gassen | Llewellyn Mendel (45), Lehrer für Geschichte, Fahrer beim historischen Rennen |
 | Gassen | Enrico Marchetti (52), Wirt der Trattoria Marchetti im Vereinsheim |
 | Höfe | Marit Ek (48), Hofladen Ek |
 | Höfe | Ole Ek (52), Bauer |

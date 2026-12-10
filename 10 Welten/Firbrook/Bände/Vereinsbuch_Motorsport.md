@@ -1,4 +1,4 @@
-# Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*
+# Vereinsbuch Motorsport · Automobilclub Salzpass
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -209,33 +209,33 @@
 
 **Rhena Valentin (28), Fahrerin, Startnummer 28, BMW M240i Racing** — Mechanikerin im Team und Fahrerin zugleich; baut ihren Wagen selbst auf und fährt ihn am Wochenende. Will mit ihrem Erspartem einmal in die Klasse der GT3.
 
-## Kapitel 5 · Historisches Rennen *(Entwurf)*
+## Kapitel 5 · Historisches Rennen
 
 ### 5.1 · Das Rennen
 
 | Feld | Angabe |
 |---|---|
-| **Fahrzeuge** | Rennwagen in ihrem Zustand aus der Zeit, in drei Klassen: Vorkriegswagen bis 1939; Sportwagen und GT 1947–1965; Tourenwagen und GT 1966–1990 |
+| **Fahrzeuge** | Klassiker des Motorsports in ihrem Zustand aus der Zeit, in drei Klassen: Sportwagen und GT bis 1965; GT 1966–1981; Tourenwagen 1966–1990 |
 | **Startfeld** | rund **40** Wagen über alle drei Klassen |
 | **Fahrer** | mit Rennlizenz; viele fahren ihre eigenen Wagen |
-| **Rennen** | einmal im Jahr am Ring, je Klasse ein Rennen: Vorkriegswagen **6 Runden**, die beiden anderen Klassen je **10 Runden**; vorher die Ehrenrunde mit Isabeaus Siegerwagen (Rennkalender) |
+| **Rennen** | einmal im Jahr am Ring, je Klasse ein Rennen über **10 Runden**; vorher die Ehrenrunde mit Isabeaus Siegerwagen (Rennkalender) |
 
 ### 5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass
 
 | Feld | Angabe |
 |---|---|
 | **Sitz** | Clubhaus an der Rennstrecke; die Wagen stehen in den Garagen ihrer Besitzer |
-| **Fahrzeuge** | Bugatti Type 35B von 1929; Porsche 356 A von 1957 |
-| **Klassen** | Vorkriegswagen bis 1939; Sportwagen und GT 1947–1965 |
+| **Fahrzeuge** | Porsche 911 Carrera RSR 2.8 von 1973; Porsche 911 2.0 von 1965 |
+| **Klassen** | GT 1966–1981; Sportwagen und GT bis 1965 |
 | **Startnummern** | 34 und 56 |
 | **Leiter** | Riwal Larouche (64) |
 | **Fahrer** | Bénédicte Rostami (58), Llewellyn Mendel (45) |
 
 **Riwal Larouche (64), Leiter der Abteilung** — Uhrmachermeister im Ruhestand aus Glenhaven; stellt jeden Vergaser so genau ein wie früher eine Unruh und führt für jeden Wagen der Abteilung ein Buch mit allen Teilen seit dem Baujahr. Will, dass jeder Wagen der Abteilung einmal im Jahr auf der Strecke fährt und keiner nur im Museum steht.
 
-**Bénédicte Rostami (58), Fahrerin, Startnummer 34, Bugatti Type 35B** — Restauratorin für Gemälde aus Candlewick; hat den Bugatti in elf Wintern aus Teilen wieder aufgebaut, die über drei Länder verstreut waren. Fährt ihn hart, weil er dafür gebaut wurde. Will einmal mit offenem Verdeck über den Salzpass fahren, wo die ersten Rennen des Clubs waren.
+**Bénédicte Rostami (58), Fahrerin, Startnummer 34, Porsche 911 Carrera RSR 2.8** — Restauratorin für Gemälde aus Candlewick; hat den RSR in elf Wintern aus Teilen wieder aufgebaut, die über drei Länder verstreut waren. Fährt ihn hart, weil er dafür gebaut wurde. Will einmal auf eigener Achse über den Salzpass fahren, wo die ersten Rennen des Clubs waren.
 
-**Llewellyn Mendel (45), Fahrer, Startnummer 56, Porsche 356 A** — Lehrer für Geschichte aus Neelville; fährt den Wagen seines Großvaters, der ihn 1957 neu gekauft hat, und hat im Handschuhfach noch das Fahrtenbuch von damals. Will den Wagen eines Tages an seine Tochter weitergeben, wenn sie den Führerschein hat.
+**Llewellyn Mendel (45), Fahrer, Startnummer 56, Porsche 911 2.0** — Lehrer für Geschichte aus Neelville; fährt den Wagen seines Großvaters, der ihn 1965 neu gekauft und selbst bei Clubrennen gefahren hat, und hat im Handschuhfach noch dessen Fahrtenbuch. Will den Wagen eines Tages an seine Tochter weitergeben, wenn sie den Führerschein hat.
 
 ### 5.3 · Altenhafen Classic, Altenhafen
 
@@ -243,7 +243,7 @@
 |---|---|
 | **Sitz** | Altenhafen |
 | **Fahrzeuge** | BMW M3 (E30) von 1988; Ford Escort RS1600 von 1972; ein Lastwagen mit Auflieger |
-| **Klasse** | Tourenwagen und GT 1966–1990 |
+| **Klasse** | Tourenwagen 1966–1990 |
 | **Startnummern** | 88 und 72 |
 | **Teamchefin** | Habren West (58) |
 | **Fahrer** | Treva Martins (35), Hildulf Gravel (64) |
@@ -259,14 +259,14 @@
 | Feld | Angabe |
 |---|---|
 | **Sitz** | Val d'Orsenne |
-| **Fahrzeuge** | Alfa Romeo 8C 2300 von 1932; Jaguar E-Type, Series 1, von 1963; ein Lastwagen mit geschlossenem Aufbau |
-| **Klassen** | Vorkriegswagen bis 1939; Sportwagen und GT 1947–1965 |
+| **Fahrzeuge** | De Tomaso Pantera Gruppe 4 von 1972; Jaguar E-Type, Series 1, von 1963; ein Lastwagen mit geschlossenem Aufbau |
+| **Klassen** | GT 1966–1981; Sportwagen und GT bis 1965 |
 | **Startnummern** | 8 und 63 |
 | **Teamchef** | Rodolphe Al-Ali (41) |
 | **Fahrer** | Elizabeth De Santis (58), Massimiliano Maxwell (45) |
 
-**Rodolphe Al-Ali (41), Teamchef** — Restaurator für Karosserien in Val d'Orsenne; arbeitet mit dem Hammer auf dem Sandsack wie vor hundert Jahren und hat für das Team die Karosserie des Alfa neu getrieben. Will eine eigene Werkstatt für Vorkriegswagen eröffnen.
+**Rodolphe Al-Ali (41), Teamchef** — Restaurator für Karosserien in Val d'Orsenne; arbeitet mit dem Hammer auf dem Sandsack wie vor hundert Jahren und hat für das Team die verbreiterten Kotflügel des Pantera neu getrieben. Will eine eigene Werkstatt für alte Rennkarosserien eröffnen.
 
-**Elizabeth De Santis (58), Fahrerin, Startnummer 8, Alfa Romeo 8C 2300** — Ärztin für Innere Medizin; hat den Alfa von ihrer Tante geerbt und erst mit fünfzig fahren gelernt, wie man ihn fährt. Fährt mit Lederkappe und Brille wie auf den alten Bildern. Will, dass ihre Nichte den Wagen einmal am Ring fährt.
+**Elizabeth De Santis (58), Fahrerin, Startnummer 8, De Tomaso Pantera Gruppe 4** — Ärztin für Innere Medizin; hat den Pantera von ihrer Tante geerbt und erst mit fünfzig fahren gelernt, wie man ihn fährt. Fährt mit dem Helm ihrer Tante. Will, dass ihre Nichte den Wagen einmal am Ring fährt.
 
 **Massimiliano Maxwell (45), Fahrer, Startnummer 63, Jaguar E-Type** — Weinhändler; kauft und fährt nur Wagen, die er selbst schön findet, und hält die Rundenzeit für zweitrangig. Wird trotzdem jedes Jahr schneller. Will den E-Type einmal auf eigener Achse von Val d'Orsenne zum Ring und zurück fahren.

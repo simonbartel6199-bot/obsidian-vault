@@ -46,7 +46,7 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 
 **Maite Guyot (42), Kfz-Meisterin, Teamchefin des Nachwuchsteams im Automobilclub Salzpass** — hat eine eigene Werkstatt im Dorf und leitet ehrenamtlich die Kartjugend des Clubs; ist selbst nie Rennen gefahren, weil das Geld fehlte (Vereinsbuch Motorsport).
 
-**Riwal Larouche (64), Uhrmachermeister im Ruhestand, Leiter der Abteilung historische Fahrzeuge im Automobilclub Salzpass** — stellt jeden Vergaser so genau ein wie früher eine Unruh und führt für jeden Wagen der Abteilung ein Buch mit allen Teilen seit dem Baujahr (Vereinsbuch Motorsport). *(Entwurf)*
+**Riwal Larouche (64), Uhrmachermeister im Ruhestand, Leiter der Abteilung historische Fahrzeuge im Automobilclub Salzpass** — stellt jeden Vergaser so genau ein wie früher eine Unruh und führt für jeden Wagen der Abteilung ein Buch mit allen Teilen seit dem Baujahr (Vereinsbuch Motorsport).
 
 
 ### Hintergassen
@@ -205,7 +205,7 @@ Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen s
 
 **Silvester Asselin (41), Busfahrer im Regionalverkehr** — fährt für Racing Neelville einen BMW M2 Cup im Cuprennen und im Winter Curling (Vereinsbuch Motorsport).
 
-**Llewellyn Mendel (45), Lehrer für Geschichte** — fährt beim historischen Rennen den Porsche 356 A seines Großvaters, mit dem Fahrtenbuch von 1957 im Handschuhfach (Vereinsbuch Motorsport). *(Entwurf)*
+**Llewellyn Mendel (45), Lehrer für Geschichte** — fährt beim historischen Rennen den Porsche 911 2.0 seines Großvaters, mit dessen Fahrtenbuch von 1965 im Handschuhfach (Vereinsbuch Motorsport).
 
 
 ### Höfe
@@ -328,7 +328,7 @@ Cameron hält den Schlüssel der Kirche, in der Lloyd spielt; Coates hackt ihr d
 
 **Cariad Leone (22), Physiotherapeutin in der Kuranlage** — fährt ihre zweite Saison Tourenwagen für Firglen Racing und behandelt nach dem Rennen schon die Nacken der halben Boxengasse (Vereinsbuch Motorsport).
 
-**Bénédicte Rostami (58), Restauratorin für Gemälde** — fährt beim historischen Rennen einen Bugatti Type 35B, den sie in elf Wintern wieder aufgebaut hat (Vereinsbuch Motorsport). *(Entwurf)*
+**Bénédicte Rostami (58), Restauratorin für Gemälde** — fährt beim historischen Rennen einen Porsche 911 Carrera RSR 2.8, den sie in elf Wintern wieder aufgebaut hat (Vereinsbuch Motorsport).
 
 
 ### Bergwerk

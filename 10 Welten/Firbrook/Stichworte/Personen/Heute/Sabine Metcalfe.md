@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00825
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00825"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spricht mit den Seiten, wenn sie glaubt, dass keiner zuhört
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Wendy Booth]] · [[Bruder Ithel]]
+- [[Klosterbrunn]] · [[Wendy Booth]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]

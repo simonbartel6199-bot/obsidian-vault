@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00292
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00292"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Geht jeden Morgen kurz nach sechs über die Brücke ins Café am Park, um zu hören, was in der Nacht los war, und sagt dazu nichts
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Anna Mnese]] · [[Harriet Moorhouse]] · [[Mönchsufer]]
+- [[Klosterbrunn]] · [[Anna Mnese]] · [[Harriet Moorhouse]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

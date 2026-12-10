@@ -1,6 +1,5 @@
 ---
 typ: vereinsbrauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Christmas Jersey"]
 quelle: ["Spielplaene", "Terminkalender", "Themenband_Vereine_und_Sport"]

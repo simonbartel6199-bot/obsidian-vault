@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00645
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00645"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bringt Hedwig MacKay jeden Nachmittag zur Bank am Eannaplatz
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Hedwig MacKay]] · [[Lina Thiel]] · [[Pascale Robichaud]] · [[Eannaplatz]]
+- [[Kirchacker]] · [[Hedwig MacKay]] · [[Lina Thiel]] · [[Pascale Robichaud]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]

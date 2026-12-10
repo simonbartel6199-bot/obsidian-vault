@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01263
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01263"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - in der Pilgerstraße, näht Trachten und Festkleidung; vor dem Advent ist sie Wochen im Voraus ausgebucht
 
 ## Verbunden mit
-- [[Neustadt]] · [[Pilgerstraße]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]

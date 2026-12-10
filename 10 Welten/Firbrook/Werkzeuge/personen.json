@@ -199,7 +199,7 @@
   "name": "Riwal Larouche",
   "alter": 64,
   "rolle": "Uhrmachermeister im Ruhestand, Leiter der Abteilung historische Fahrzeuge im Automobilclub Salzpass",
-  "text": "stellt jeden Vergaser so genau ein wie früher eine Unruh und führt für jeden Wagen der Abteilung ein Buch mit allen Teilen seit dem Baujahr (Vereinsbuch Motorsport). *(Entwurf)*",
+  "text": "stellt jeden Vergaser so genau ein wie früher eine Unruh und führt für jeden Wagen der Abteilung ein Buch mit allen Teilen seit dem Baujahr (Vereinsbuch Motorsport).",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Leise Verbindungen",
   "kopf": [
@@ -1018,7 +1018,7 @@
   "name": "Llewellyn Mendel",
   "alter": 45,
   "rolle": "Lehrer für Geschichte",
-  "text": "fährt beim historischen Rennen den Porsche 356 A seines Großvaters, mit dem Fahrtenbuch von 1957 im Handschuhfach (Vereinsbuch Motorsport). *(Entwurf)*",
+  "text": "fährt beim historischen Rennen den Porsche 911 2.0 seines Großvaters, mit dessen Fahrtenbuch von 1965 im Handschuhfach (Vereinsbuch Motorsport).",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Leise Verbindungen",
   "kopf": [
@@ -1636,7 +1636,7 @@
   "name": "Bénédicte Rostami",
   "alter": 58,
   "rolle": "Restauratorin für Gemälde",
-  "text": "fährt beim historischen Rennen einen Bugatti Type 35B, den sie in elf Wintern wieder aufgebaut hat (Vereinsbuch Motorsport). *(Entwurf)*",
+  "text": "fährt beim historischen Rennen einen Porsche 911 Carrera RSR 2.8, den sie in elf Wintern wieder aufgebaut hat (Vereinsbuch Motorsport).",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Leise Verbindungen",
   "kopf": [
@@ -27457,7 +27457,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "Kapitel 1 · Steckbrief",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 1 · Steckbrief"
   ],
   "zeile": 27,
@@ -27471,7 +27471,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "Kapitel 1 · Steckbrief",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 1 · Steckbrief"
   ],
   "zeile": 28,
@@ -27485,7 +27485,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 2 · Formelserie",
    "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven"
   ],
@@ -27500,7 +27500,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 2 · Formelserie",
    "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven"
   ],
@@ -27515,7 +27515,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 2 · Formelserie",
    "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven"
   ],
@@ -27530,7 +27530,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 2 · Formelserie",
    "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven"
   ],
@@ -27545,7 +27545,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 2 · Formelserie",
    "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven"
   ],
@@ -27560,7 +27560,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 2 · Formelserie",
    "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven"
   ],
@@ -27575,7 +27575,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "2.3 · Takahashi Motorsport, Halbrook",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 2 · Formelserie",
    "2.3 · Takahashi Motorsport, Halbrook"
   ],
@@ -27590,7 +27590,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "2.3 · Takahashi Motorsport, Halbrook",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 2 · Formelserie",
    "2.3 · Takahashi Motorsport, Halbrook"
   ],
@@ -27605,7 +27605,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "2.3 · Takahashi Motorsport, Halbrook",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 2 · Formelserie",
    "2.3 · Takahashi Motorsport, Halbrook"
   ],
@@ -27620,7 +27620,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "2.3 · Takahashi Motorsport, Halbrook",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 2 · Formelserie",
    "2.3 · Takahashi Motorsport, Halbrook"
   ],
@@ -27635,7 +27635,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "2.3 · Takahashi Motorsport, Halbrook",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 2 · Formelserie",
    "2.3 · Takahashi Motorsport, Halbrook"
   ],
@@ -27650,7 +27650,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "2.3 · Takahashi Motorsport, Halbrook",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 2 · Formelserie",
    "2.3 · Takahashi Motorsport, Halbrook"
   ],
@@ -27665,7 +27665,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "2.4 · Écurie De Backer, Saint-Aldric",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 2 · Formelserie",
    "2.4 · Écurie De Backer, Saint-Aldric"
   ],
@@ -27680,7 +27680,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "2.4 · Écurie De Backer, Saint-Aldric",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 2 · Formelserie",
    "2.4 · Écurie De Backer, Saint-Aldric"
   ],
@@ -27695,7 +27695,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "2.4 · Écurie De Backer, Saint-Aldric",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 2 · Formelserie",
    "2.4 · Écurie De Backer, Saint-Aldric"
   ],
@@ -27710,7 +27710,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "2.4 · Écurie De Backer, Saint-Aldric",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 2 · Formelserie",
    "2.4 · Écurie De Backer, Saint-Aldric"
   ],
@@ -27725,7 +27725,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "2.4 · Écurie De Backer, Saint-Aldric",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 2 · Formelserie",
    "2.4 · Écurie De Backer, Saint-Aldric"
   ],
@@ -27740,7 +27740,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "2.4 · Écurie De Backer, Saint-Aldric",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 2 · Formelserie",
    "2.4 · Écurie De Backer, Saint-Aldric"
   ],
@@ -27755,7 +27755,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.2 · Firglen Racing, Candlewick",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
@@ -27770,7 +27770,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.2 · Firglen Racing, Candlewick",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
@@ -27785,7 +27785,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.2 · Firglen Racing, Candlewick",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
@@ -27800,7 +27800,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.2 · Firglen Racing, Candlewick",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
@@ -27815,7 +27815,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.2 · Firglen Racing, Candlewick",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
@@ -27830,7 +27830,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.2 · Firglen Racing, Candlewick",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
@@ -27845,7 +27845,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.3 · Wallace Racing, Kilbrannan",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
@@ -27860,7 +27860,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.3 · Wallace Racing, Kilbrannan",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
@@ -27875,7 +27875,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.3 · Wallace Racing, Kilbrannan",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
@@ -27890,7 +27890,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.3 · Wallace Racing, Kilbrannan",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
@@ -27905,7 +27905,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.3 · Wallace Racing, Kilbrannan",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
@@ -27920,7 +27920,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.3 · Wallace Racing, Kilbrannan",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
@@ -27935,7 +27935,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.4 · Écurie François, Port Lismore",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
@@ -27950,7 +27950,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.4 · Écurie François, Port Lismore",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
@@ -27965,7 +27965,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.4 · Écurie François, Port Lismore",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
@@ -27980,7 +27980,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.4 · Écurie François, Port Lismore",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
@@ -27995,7 +27995,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.4 · Écurie François, Port Lismore",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
@@ -28010,7 +28010,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.4 · Écurie François, Port Lismore",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
@@ -28025,7 +28025,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "4.2 · Racing Neelville",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
@@ -28040,7 +28040,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "4.2 · Racing Neelville",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
@@ -28055,7 +28055,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "4.2 · Racing Neelville",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
@@ -28070,7 +28070,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "4.2 · Racing Neelville",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
@@ -28085,7 +28085,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "4.3 · Durand Cup Racing, Fort Bellamy",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
@@ -28100,7 +28100,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "4.3 · Durand Cup Racing, Fort Bellamy",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
@@ -28115,7 +28115,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "4.3 · Durand Cup Racing, Fort Bellamy",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
@@ -28130,7 +28130,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "4.3 · Durand Cup Racing, Fort Bellamy",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
@@ -28145,7 +28145,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "4.3 · Durand Cup Racing, Fort Bellamy",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
@@ -28160,7 +28160,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "4.3 · Durand Cup Racing, Fort Bellamy",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
@@ -28175,7 +28175,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "4.4 · Barre Motorsport, Stonehaven",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
@@ -28190,7 +28190,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "4.4 · Barre Motorsport, Stonehaven",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
@@ -28205,7 +28205,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "4.4 · Barre Motorsport, Stonehaven",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
@@ -28220,7 +28220,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "4.4 · Barre Motorsport, Stonehaven",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
@@ -28235,7 +28235,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "4.4 · Barre Motorsport, Stonehaven",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
@@ -28250,7 +28250,7 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "4.4 · Barre Motorsport, Stonehaven",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
@@ -28265,8 +28265,8 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
   "zeile": 231,
@@ -28280,8 +28280,8 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
   "zeile": 232,
@@ -28295,8 +28295,8 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
   "zeile": 232,
@@ -28310,8 +28310,8 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
   "zeile": 234,
@@ -28320,13 +28320,13 @@
  {
   "name": "Bénédicte Rostami",
   "alter": 58,
-  "rolle": "Fahrerin, Startnummer 34, Bugatti Type 35B",
-  "text": "Restauratorin für Gemälde aus Candlewick; hat den Bugatti in elf Wintern aus Teilen wieder aufgebaut, die über drei Länder verstreut waren. Fährt ihn hart, weil er dafür gebaut wurde. Will einmal mit offenem Verdeck über den Salzpass fahren, wo die ersten Rennen des Clubs waren.",
+  "rolle": "Fahrerin, Startnummer 34, Porsche 911 Carrera RSR 2.8",
+  "text": "Restauratorin für Gemälde aus Candlewick; hat den RSR in elf Wintern aus Teilen wieder aufgebaut, die über drei Länder verstreut waren. Fährt ihn hart, weil er dafür gebaut wurde. Will einmal auf eigener Achse über den Salzpass fahren, wo die ersten Rennen des Clubs waren.",
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
   "zeile": 236,
@@ -28335,13 +28335,13 @@
  {
   "name": "Llewellyn Mendel",
   "alter": 45,
-  "rolle": "Fahrer, Startnummer 56, Porsche 356 A",
-  "text": "Lehrer für Geschichte aus Neelville; fährt den Wagen seines Großvaters, der ihn 1957 neu gekauft hat, und hat im Handschuhfach noch das Fahrtenbuch von damals. Will den Wagen eines Tages an seine Tochter weitergeben, wenn sie den Führerschein hat.",
+  "rolle": "Fahrer, Startnummer 56, Porsche 911 2.0",
+  "text": "Lehrer für Geschichte aus Neelville; fährt den Wagen seines Großvaters, der ihn 1965 neu gekauft und selbst bei Clubrennen gefahren hat, und hat im Handschuhfach noch dessen Fahrtenbuch. Will den Wagen eines Tages an seine Tochter weitergeben, wenn sie den Führerschein hat.",
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
   "zeile": 238,
@@ -28355,8 +28355,8 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "5.3 · Altenhafen Classic, Altenhafen",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
   "zeile": 248,
@@ -28370,8 +28370,8 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "5.3 · Altenhafen Classic, Altenhafen",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
   "zeile": 249,
@@ -28385,8 +28385,8 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "5.3 · Altenhafen Classic, Altenhafen",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
   "zeile": 249,
@@ -28400,8 +28400,8 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "5.3 · Altenhafen Classic, Altenhafen",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
   "zeile": 251,
@@ -28415,8 +28415,8 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "5.3 · Altenhafen Classic, Altenhafen",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
   "zeile": 253,
@@ -28430,8 +28430,8 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "5.3 · Altenhafen Classic, Altenhafen",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
   "zeile": 255,
@@ -28445,8 +28445,8 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
   "zeile": 265,
@@ -28460,8 +28460,8 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
   "zeile": 266,
@@ -28475,8 +28475,8 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
   "zeile": 266,
@@ -28486,12 +28486,12 @@
   "name": "Rodolphe Al-Ali",
   "alter": 41,
   "rolle": "Teamchef",
-  "text": "Restaurator für Karosserien in Val d'Orsenne; arbeitet mit dem Hammer auf dem Sandsack wie vor hundert Jahren und hat für das Team die Karosserie des Alfa neu getrieben. Will eine eigene Werkstatt für Vorkriegswagen eröffnen.",
+  "text": "Restaurator für Karosserien in Val d'Orsenne; arbeitet mit dem Hammer auf dem Sandsack wie vor hundert Jahren und hat für das Team die verbreiterten Kotflügel des Pantera neu getrieben. Will eine eigene Werkstatt für alte Rennkarosserien eröffnen.",
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
   "zeile": 268,
@@ -28500,13 +28500,13 @@
  {
   "name": "Elizabeth De Santis",
   "alter": 58,
-  "rolle": "Fahrerin, Startnummer 8, Alfa Romeo 8C 2300",
-  "text": "Ärztin für Innere Medizin; hat den Alfa von ihrer Tante geerbt und erst mit fünfzig fahren gelernt, wie man ihn fährt. Fährt mit Lederkappe und Brille wie auf den alten Bildern. Will, dass ihre Nichte den Wagen einmal am Ring fährt.",
+  "rolle": "Fahrerin, Startnummer 8, De Tomaso Pantera Gruppe 4",
+  "text": "Ärztin für Innere Medizin; hat den Pantera von ihrer Tante geerbt und erst mit fünfzig fahren gelernt, wie man ihn fährt. Fährt mit dem Helm ihrer Tante. Will, dass ihre Nichte den Wagen einmal am Ring fährt.",
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
   "zeile": 270,
@@ -28520,8 +28520,8 @@
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne",
   "kopf": [
-   "Vereinsbuch Motorsport · Automobilclub Salzpass *(Entwurf)*",
-   "Kapitel 5 · Historisches Rennen *(Entwurf)*",
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
   "zeile": 272,

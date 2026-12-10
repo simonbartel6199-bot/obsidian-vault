@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01438
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01438"]
@@ -15,11 +14,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Fahrer · Fahrerin, Startnummer 8, Alfa Romeo 8C 2300
+58 Jahre · Fahrer · Fahrerin, Startnummer 8, De Tomaso Pantera Gruppe 4
 
 ## Stichworte
-- Ärztin für Innere Medizin; hat den Alfa von ihrer Tante geerbt und erst mit fünfzig fahren gelernt, wie man ihn fährt
-- Fährt mit Lederkappe und Brille wie auf den alten Bildern
+- Ärztin für Innere Medizin; hat den Pantera von ihrer Tante geerbt und erst mit fünfzig fahren gelernt, wie man ihn fährt
+- Fährt mit dem Helm ihrer Tante
 - Will, dass ihre Nichte den Wagen einmal am Ring fährt
 
 ## Verbunden mit

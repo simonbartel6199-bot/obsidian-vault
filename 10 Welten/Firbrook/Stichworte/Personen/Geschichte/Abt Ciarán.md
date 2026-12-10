@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00003
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00003"]
@@ -27,7 +26,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - das Kloster (Abt Ciarán)
 
 ## Verbunden mit
-- [[Bruder Jonte]] · [[Bruder Lionel]] · [[Ida Carstens]]
+- 
 
 ## Fundstellen
 - [[Bauwerksbuch_Kloster#8 · Abtshaus]]

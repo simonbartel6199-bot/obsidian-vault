@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00207
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00207"]
@@ -27,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - steht für den Hof auf dem Wochenmarkt; Mutter von Rhiannon und ihrem Bruder
 
 ## Verbunden mit
-- [[Neustadt]] · [[MacPherson-Hof]] · [[Firwater]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]
