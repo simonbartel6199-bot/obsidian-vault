@@ -23,6 +23,7 @@ Richter Mathieu, aus einer normannischen Familie des Vorlands, findet ihn in den
 - Mea Mathieu (17), Schülerin am MacCorquodale-Gymnasium, Fahrerin der Formelserie
 - Mea Mathieu (17)
 - Matt Bell, Orey Fidani, Mathieu Jaminet, Lars Kern
+- Paul-Loup Chatin, Mathieu Jaminet, Daniel Juncadella
 - Mea Mathieu (17), Jaro Proulx (16)
 - Mea Mathieu (17), Fahrerin, Startnummer 7 — Schülerin am MacCorquodale-Gymnasium, aus der Kartjugend des Clubs; spielt Cello in der Musikschule und sagt, die Bremspunkte am Ring höre sie wie Takte.
 
@@ -36,4 +37,5 @@ Richter Mathieu, aus einer normannischen Familie des Vorlands, findet ihn in den
 - [[Ortsband_Glenhaven#7 · Menschen]]
 - [[Starterfelder#Kapitel 2 · Formelserie]]
 - [[Starterfelder#Kapitel 6 · IMSA]]
+- [[Starterfelder#Kapitel 7 · WEC]]
 - [[Vereinsbuch_Motorsport#2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven]]

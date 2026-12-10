@@ -32,7 +32,7 @@
 | Cuprennen | **40** |
 | Historisches Rennen | **40** |
 | IMSA | **57** |
-| WEC | *(offen)* |
+| WEC | **37** *(Entwurf)* |
 | GTWC | *(offen)* |
 | IGTC | *(offen)* |
 
@@ -241,3 +241,47 @@ Lauf über 6 Stunden, **57** Wagen in vier Klassen: GTP **12**, LMP2 **10**, GTD
 | 96 | BMW M4 GT3 Evo | GTD | Turner Motorsport | Robby Foley, Jake Walker, Jens Klingmann |
 | 120 | Porsche 911 GT3 R (992.2) | GTD | Wright Motorsports | Adam Adelson, Dorian Boccolacci, Bastian Buus, Tom Sargent |
 | 912 | Porsche 911 GT3 R (992.2) | GTD | Manthey Pure Rxcing | Alex Malykhin, Sven Müller, Mikkel O. Pedersen, Joel Sturm |
+
+## Kapitel 7 · WEC *(Entwurf)*
+
+Lauf über 8 Stunden, **37** Wagen in zwei Klassen: Hypercar **19**, LMGT3 **18**.
+
+| Nr. | Fahrzeug | Klasse | Team | Fahrer |
+|---|---|---|---|---|
+| 007 | Aston Martin Valkyrie | Hypercar | Aston Martin THOR Team | Victor Martins, Harry Tincknell, Tom Gamble |
+| 009 | Aston Martin Valkyrie | Hypercar | Aston Martin THOR Team | Marco Sørensen, Alex Riberas, Roman De Angelis |
+| 7 | Toyota TR010 Hybrid | Hypercar | Toyota Racing | Kévin Estre, Kamui Kobayashi, Nyck de Vries |
+| 8 | Toyota TR010 Hybrid | Hypercar | Toyota Racing | Sébastien Buemi, Brendon Hartley, Ryō Hirakawa |
+| 12 | Cadillac V-Series.R | Hypercar | Cadillac Hertz Team Jota | António Félix da Costa, Norman Nato, Will Stevens |
+| 38 | Cadillac V-Series.R | Hypercar | Cadillac Hertz Team Jota | Jack Aitken, Earl Bamber, Ricky Taylor |
+| 15 | BMW M Hybrid V8 | Hypercar | BMW M Team WRT | Kevin Magnussen, Raffaele Marciello, Dries Vanthoor |
+| 20 | BMW M Hybrid V8 | Hypercar | BMW M Team WRT | Robin Frijns, René Rast, Sheldon van der Linde |
+| 17 | Genesis GMR-001 | Hypercar | Genesis Magma Racing | Pipo Derani, Mathys Jaubert, André Lotterer |
+| 19 | Genesis GMR-001 | Hypercar | Genesis Magma Racing | Paul-Loup Chatin, Mathieu Jaminet, Daniel Juncadella |
+| 50 | Ferrari 499 P2 | Hypercar | Ferrari AF Corse | Nicklas Nielsen, Antonio Fuoco, Miguel Molina |
+| 51 | Ferrari 499 P2 | Hypercar | Ferrari AF Corse | Antonio Giovinazzi, Alessandro Pier Guidi, James Calado |
+| 83 | Ferrari 499 P2 | Hypercar | AF Corse | Phil Hanson, Yifei Ye, Robert Kubica |
+| 59 | McLaren MCL-HY | Hypercar | McLaren United AS | Malthe Jakobsen, Mikkel Jensen, Grégoire Saucy |
+| 95 | McLaren MCL-HY | Hypercar | McLaren United AS | Leonardo Fornaroli, Alex Lynn, Laurens Vanthoor |
+| 66 | Ford GT41 | Hypercar | Ford Racing | Tom Blomqvist, Matt Campbell, Logan Sargeant |
+| 67 | Ford GT41 | Hypercar | Ford Racing | Sebastian Priaulx, Mike Rockenfeller, Nick Yelloly |
+| 93 | Peugeot 9X8 | Hypercar | Peugeot TotalEnergies | Nick Cassidy, Paul di Resta, Stoffel Vandoorne |
+| 94 | Peugeot 9X8 | Hypercar | Peugeot TotalEnergies | Loïc Duval, Théo Pourchaire, Alex Quinn |
+| 4 | Chevrolet Corvette Z06 GT3.R Evo | LMGT3 | TF Sport DK Engineering | James Cottingham, Jonny Edgar, Nicky Catsburg |
+| 11 | Chevrolet Corvette Z06 GT3.R Evo | LMGT3 | TF Sport | Charlie Eastwood, Blake McDonald, Salih Yoluç |
+| 21 | Ferrari 296 GT3 Evo | LMGT3 | Vista AF Corse | François Hériau, Simon Mann, Alessio Rovera |
+| 54 | Ferrari 296 GT3 Evo | LMGT3 | Vista AF Corse | Francesco Castellacci, Thomas Flohr, Davide Rigon |
+| 23 | Aston Martin Vantage AMR GT3 Evo | LMGT3 | Heart of Racing Team | Gray Newell, Jonny Adam, Eduardo Barrichello |
+| 27 | Aston Martin Vantage AMR GT3 Evo | LMGT3 | Heart of Racing Team | Ian James, Mattia Drudi, Zacharie Robichon |
+| 58 | McLaren 720S GT3 Evo | LMGT3 | Garage 59 | Tom Fleming, Antares Au, Marvin Kirchhöfer |
+| 74 | McLaren 720S GT3 Evo | LMGT3 | Garage 59 | Dennis Marschall, Benjamin Goethe, Alexander West |
+| 62 | Mercedes-AMG GT3 Evo | LMGT3 | Team Qatar by Iron Lynx | Abdulla Al-Khelaifi, Timur Boguslavskiy, Maxime Martin |
+| 79 | Mercedes-AMG GT3 Evo | LMGT3 | Iron Lynx | Matteo Cressoni, Lin Hodenius, Johannes Zelger |
+| 69 | BMW M4 GT3 Evo | LMGT3 | Team WRT | Max Hesse, Anthony McIntosh, Parker Thompson |
+| 84 | BMW M4 GT3 Evo | LMGT3 | Team WRT | Jens Klingmann, Sean Gelael, Darren Leung |
+| 77 | Ford Mustang GT3 Evo | LMGT3 | Proton Competition | Ben Tuck, Eric Powell; weitere *(offen)* |
+| 88 | Ford Mustang GT3 Evo | LMGT3 | Proton Competition | Giammarco Levorato, Stefano Gattuso; weitere *(offen)* |
+| 78 | Toyota GR GT3 | LMGT3 | Akkodis ASP Team | Tom Van Rompuy, Hadrien David, Esteban Masson |
+| 87 | Toyota GR GT3 | LMGT3 | Akkodis ASP Team | Bo Yuan, José María López, Clemens Schmid |
+| 91 | Porsche 911 GT3 R (992.2) | LMGT3 | Manthey | Klaus Bachler, Ayhancan Güven; weitere *(offen)* |
+| 92 | Porsche 911 GT3 R (992.2) | LMGT3 | Manthey The Bend | Richard Lietz, Riccardo Pera, Yasser Shahin |
