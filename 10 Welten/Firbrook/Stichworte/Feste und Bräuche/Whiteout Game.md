@@ -3,7 +3,7 @@ typ: vereinsbrauch
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-quelle: ["Terminkalender", "Themenband_Vereine_und_Sport", "Vereinsbuch_Fussball"]
+quelle: ["Spielplaene", "Terminkalender", "Themenband_Vereine_und_Sport"]
 tags: [firbrook, stichwort, vereinsbrauch, entwurf]
 ---
 # Whiteout Game
@@ -28,6 +28,9 @@ Erstes Heimspiel im Januar — Whiteout Game, Mannschaft und ganzes Stadion in W
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Winter]]
+- [[Spielplaene]]
+  - [[Spielplaene#1.2 · Saison 2026/27]]
+  - [[Spielplaene#1.3 · Saison 2027/28]]
 - [[Terminkalender]]
   - [[Terminkalender#Januar]]
 - [[Themenband_Vereine_und_Sport]]

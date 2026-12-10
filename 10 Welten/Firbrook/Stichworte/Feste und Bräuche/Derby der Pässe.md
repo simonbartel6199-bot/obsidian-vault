@@ -3,7 +3,7 @@ typ: vereinsbrauch
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Lantern Express"]
-quelle: ["Ligenband", "Organisationsband_Polizei", "Terminkalender"]
+quelle: ["Ligenband", "Organisationsband_Polizei", "Spielplaene"]
 tags: [firbrook, stichwort, vereinsbrauch, entwurf]
 ---
 # Derby der Pässe
@@ -18,6 +18,7 @@ Derby-Rivale von Firbrook: Kilbrannan Rovers (Nachbar in den Bergen, Rot gegen G
 - Giles Coady (53), Erster Polizeihauptkommissar, Stellvertreter und Leiter der Führungsgruppe — plant mit der Führungsgruppe jeden Einsatz, der mehr als eine Dienstgruppe braucht: das Derby der Pässe, den Weihnachtsmarkt, die Rennwochenenden und das Sonnenfeuer.
 - Trainiert donnerstags die E-Jugend des Fußballvereins und steht beim Derby der Pässe trotzdem im Dienst, nie auf der Tribüne.
 - Olivier Hay (41), Polizeihauptkommissar, Einsatzplanung — rechnet für Giles Coady aus, wie viele Kräfte das Derby der Pässe, der Weihnachtsmarkt mit der Sperrung der Neustadt für Autos an den Adventswochenenden und das Sonnenfeuer brauchen, und fordert beim Präsidium an, was das Tal nicht selbst hat.
+- Frauen in der WFC: 30 Spieltage im selben Rahmen wie die NFL, meist sonntags um 14 Uhr; Heimspiele im Leichtathletik- und Breitensportstadion, Ategnatastraße 31, das Derby der Pässe im Firwaterstadion.
 - Zweimal je Saison, ein Heim- und ein Auswärtsspiel — Derby der Pässe gegen die Kilbrannan Rovers; zum Auswärtsspiel der Sonderzug „Lantern Express“ · Stadion; Kilbrannan · Firbrook Athletic 1900, Fanabteilung · *lose* (Spielplan der Liga)
 - Die Saisons von Firbrook Athletic (Firwaterstadion), Firbrook HK (Frauen in der Rosalie-Bouchard-Arena, Männer in der Dreifeldhalle der MacCorquodale-Schulen) und Candlewick HC (Rosalie-Bouchard-Arena); zweimal je Saison das Derby der Pässe gegen die Kilbrannan Rovers, zum Auswärtsspiel mit dem Lantern Express.
 - Name: „Derby der Pässe“, nach den Bergpässen zwischen den beiden Städten; in Kilbrannan sagt man nur „das Spiel“.
@@ -25,7 +26,7 @@ Derby-Rivale von Firbrook: Kilbrannan Rovers (Nachbar in den Bergen, Rot gegen G
 - Auch die Frauen der Kilbrannan Rovers spielen in der WFC; das Derby der Pässe gibt es so auch bei den Frauen, die Heimspiele im Stadion.
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]] · [[Kilbrannan Rovers]] · [[Giles Coady]] · [[Sonnenfeuer]] · [[Olivier Hay]] · [[Neustadt]] · [[Firbrook HK]] · [[Candlewick HC]]
+- [[Firbrook Athletic 1900]] · [[Kilbrannan Rovers]] · [[Giles Coady]] · [[Sonnenfeuer]] · [[Olivier Hay]] · [[Neustadt]] · [[Ategnatastraße]] · [[Firbrook HK]] · [[Candlewick HC]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -39,6 +40,10 @@ Derby-Rivale von Firbrook: Kilbrannan Rovers (Nachbar in den Bergen, Rot gegen G
   - [[Organisationsband_Polizei#Führungsgruppe]]
   - [[Organisationsband_Polizei#Die großen Tage]]
   - [[Organisationsband_Polizei#Zusammenarbeit]]
+- [[Spielplaene]]
+  - [[Spielplaene#1.1 · Rahmen]]
+  - [[Spielplaene#1.2 · Saison 2026/27]]
+  - [[Spielplaene#1.3 · Saison 2027/28]]
 - [[Terminkalender]]
   - [[Terminkalender#Spielzeiten]]
 - [[Themenband_Behoerden]]

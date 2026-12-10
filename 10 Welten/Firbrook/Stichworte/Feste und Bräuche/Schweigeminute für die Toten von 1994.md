@@ -3,7 +3,7 @@ typ: vereinsbrauch
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-quelle: ["Terminkalender", "Themenband_Vereine_und_Sport", "Vereinsbuch_Fussball"]
+quelle: ["Spielplaene", "Terminkalender", "Themenband_Vereine_und_Sport"]
 tags: [firbrook, stichwort, vereinsbrauch, entwurf]
 ---
 # Schweigeminute für die Toten von 1994
@@ -26,6 +26,9 @@ Erstes Heimspiel im Dezember — Schweigeminute für die Toten des Seilbahnungl�
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Winter]]
+- [[Spielplaene]]
+  - [[Spielplaene#1.2 · Saison 2026/27]]
+  - [[Spielplaene#1.3 · Saison 2027/28]]
 - [[Terminkalender]]
   - [[Terminkalender#Dezember]]
 - [[Themenband_Vereine_und_Sport]]

@@ -3,7 +3,7 @@ typ: vereinsbrauch
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-quelle: ["Terminkalender", "Themenband_Vereine_und_Sport", "Vereinsbuch_Fussball"]
+quelle: ["Spielplaene", "Terminkalender", "Themenband_Vereine_und_Sport"]
 tags: [firbrook, stichwort, vereinsbrauch, entwurf]
 ---
 # St.-Patrick's-Spiel
@@ -24,6 +24,9 @@ März am nächsten liegt — St.-Patrick's-Spiel im St.-Patrick's-Trikot · Stad
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Frühling]]
+- [[Spielplaene]]
+  - [[Spielplaene#1.2 · Saison 2026/27]]
+  - [[Spielplaene#1.3 · Saison 2027/28]]
 - [[Terminkalender]]
   - [[Terminkalender#März]]
 - [[Themenband_Vereine_und_Sport]]

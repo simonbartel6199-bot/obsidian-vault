@@ -42,6 +42,8 @@ Baujahre 1920er, Ausbau 2000er · Bau in Form eines Rechtecks mit gerundeten Eck
   - [[Gebaeudefuehrer#ST-41 · Stadion · A]]
 - [[Ausnahmenregister]]
   - [[Ausnahmenregister#3 · Gestaltung]]
+- [[Spielplaene]]
+  - [[Spielplaene#1.1 · Rahmen]]
 - [[Stadtband]]
   - [[Stadtband#Kirchacker]]
 - [[Stadtbuch]]
