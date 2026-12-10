@@ -72,7 +72,7 @@
 - **1590–1640 · Im Schatten des Rathauses:** Die reichen Kaufleute bauen mit dem Rathaus um die Wette. Die Witwe Ealasaid baut 1622 das höchste Haus am Platz, mit sieben Stufen am Giebel.
 - **Heute:** Läden, Gasthäuser und Kanzleien; Ealasaids Haus ist das Hotel am Markt mit rund 26 Zimmern.
 
-**Umfang.** **6 Bürgerhäuser** am Bogen des Hauptplatzes, zwischen Rathaus, Bürgerbüro und Tourist-Information; das Eckhaus Hauptplatz 10 an der Diviciacosstraße steht als Sparkasse unter ST-68. *(Entwurf)* Alle stehen giebelständig zum Platz, Wand an Wand, und bilden zusammen mit dem Rathaus die Kulisse gegenüber der Kathedrale.
+**Umfang.** **6 Bürgerhäuser** am Bogen des Hauptplatzes, zwischen Rathaus, Bürgerbüro und Tourist-Information; das Eckhaus Hauptplatz 10 an der Diviciacosstraße steht als Sparkasse unter ST-68. Alle stehen giebelständig zum Platz, Wand an Wand, und bilden zusammen mit dem Rathaus die Kulisse gegenüber der Kathedrale.
 
 **Verteilung der Stile.** Zum Rathaus hin und am Westbogen Weserrenaissance, zur Südostecke und zur Diviciacosstraße hin neoflämische Renaissance, dazwischen wechseln beide Haus um Haus. Nie stehen mehr als zwei Häuser desselben Stils nebeneinander.
 
@@ -833,7 +833,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 **Rückseite zur Uferstraße**. Schlichter als die Schauseite: Backstein mit Kalksteinbändern, ein einfacher Dreiecksgiebel, eine Tür zur Uferstraße mit einer steinernen Treppe zum Mühlkanal, an der die Säumer früher ihre Waren von den Booten holten.
 
 
-### ST-68 · Sparkasse · **B** *(Entwurf)*
+### ST-68 · Sparkasse · **B**
 
 *Baujahre 1626–1630, Schalterhalle 1907 · neoflämische Renaissance, roter Backstein mit Bändern aus hellem Haustein, Zier aus Sandstein · Neustadt, Südostecke des Hauptplatzes an der Einmündung der Diviciacosstraße · Hauptplatz 10*
 
@@ -864,13 +864,13 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 **Erdgeschoss und Portal.** Zum Platz **drei** weite Bogenöffnungen in Steingewänden. Der mittlere Bogen ist das Portal mit Türen aus Eiche und Messingbeschlägen, darüber der Bienenkorb von 1907 in einem Wappenfeld. Dahinter liegt der Vorraum mit den Automaten ebenerdig und rund um die Uhr offen. Zur Diviciacosstraße **zwei** Bogenfenster der Schalterhalle.
 
-**Vorraum.** Hinter dem Portal, rund **2,8 m** tief über die ganze Breite, mit **drei** Automaten; zur Halle eine Glaswand in Messingrahmen mit gläserner Tür. *(Entwurf)*
+**Vorraum.** Hinter dem Portal, rund **2,8 m** tief über die ganze Breite, mit **drei** Automaten; zur Halle eine Glaswand in Messingrahmen mit gläserner Tür.
 
-**Schalterhalle.** Ein langer, tiefer Raum durch Erdgeschoss und Tiefe des Hauses, rund **9,6 m** vom Vorraum bis zur Tür am Ende, mit einem Boden aus Terrazzo, in den in der Mitte ein Bienenkorb aus Messing eingelegt ist. Durch die Mitte läuft ein Gang von rund **2,6 m**, gesäumt von **vier** Säulenpaaren im Abstand von **2,4 m**: Sockel aus dunklem Stein, Schäfte aus grauem Marmor, darüber Kämpfer bei **ca. 3,3 m**. Über dem Gang liegt ein flaches Gewölbe aus Stuck mit Gurtbögen über jedem Säulenpaar, Scheitel bei **ca. 3,95 m**; die Decken über den Schaltern sind flach, mit Stuckkehlen an den Wänden. Im Gang hängen Lampen an Messingstangen. *(Entwurf)*
+**Schalterhalle.** Ein langer, tiefer Raum durch Erdgeschoss und Tiefe des Hauses, rund **9,6 m** vom Vorraum bis zur Tür am Ende, mit einem Boden aus Terrazzo, in den in der Mitte ein Bienenkorb aus Messing eingelegt ist. Durch die Mitte läuft ein Gang von rund **2,6 m**, gesäumt von **vier** Säulenpaaren im Abstand von **2,4 m**: Sockel aus dunklem Stein, Schäfte aus grauem Marmor, darüber Kämpfer bei **ca. 3,3 m**. Über dem Gang liegt ein flaches Gewölbe aus Stuck mit Gurtbögen über jedem Säulenpaar, Scheitel bei **ca. 3,95 m**; die Decken über den Schaltern sind flach, mit Stuckkehlen an den Wänden. Im Gang hängen Lampen an Messingstangen.
 
-**Schalter.** Beiderseits des Gangs je **drei** Schalterkabinen aus Eiche zwischen den Säulen, zusammen **sechs**, je rund **3,3 m** tief bis zur Außenwand: eine Brüstung mit Schreibbrett zum Gang, darüber Glas ohne Gitter, oben ein geschnitzter Aufsatz mit dem Schild des Schalters in Gold auf Braun. Die Kabinen sind zum Nachbarn halbhoch verglast; die auf der Seite zur Diviciacosstraße bekommen Licht durch die beiden Bogenfenster. In den Kabinen arbeiten Kasse und Beratung. *(Entwurf)*
+**Schalter.** Beiderseits des Gangs je **drei** Schalterkabinen aus Eiche zwischen den Säulen, zusammen **sechs**, je rund **3,3 m** tief bis zur Außenwand: eine Brüstung mit Schreibbrett zum Gang, darüber Glas ohne Gitter, oben ein geschnitzter Aufsatz mit dem Schild des Schalters in Gold auf Braun. Die Kabinen sind zum Nachbarn halbhoch verglast; die auf der Seite zur Diviciacosstraße bekommen Licht durch die beiden Bogenfenster. In den Kabinen arbeiten Kasse und Beratung.
 
-**Ende der Halle.** Den Gang schließt eine Wand mit einer Tür aus Eiche; darüber hängt an einer Messingstange die Uhr der Sparkasse. Hinter der Tür liegt über die Breite des Hauses der Kern mit Treppe und Aufzug in die Obergeschosse und in den Gewölbekeller, rund **2 m** tief. *(Entwurf)*
+**Ende der Halle.** Den Gang schließt eine Wand mit einer Tür aus Eiche; darüber hängt an einer Messingstange die Uhr der Sparkasse. Hinter der Tür liegt über die Breite des Hauses der Kern mit Treppe und Aufzug in die Obergeschosse und in den Gewölbekeller, rund **2 m** tief.
 
 **Saal des Verwaltungsrats.** Im 1. Obergeschoss zum Platz, mit einer Stuckdecke aus der Bauzeit mit Fruchtkränzen und Rollwerk, einem grün glasierten Kachelofen und dem Eckerker als Nische; hier tagt der Verwaltungsrat.
 
@@ -3136,7 +3136,7 @@ Zusammen stehen in Zwinger, Hof und Vorburg **ca. 60** Bäume.
 **Geschichte**
 - **1970er · Die alte Halle:** An dieser Stelle steht die Mehrzweckhalle mit Eisfläche.
 - **2022–2025 · Die Arena:** Stadt und Vereine bauen an ihrer Stelle die Arena, ohne große Reden, weil es nötig ist. Der Rat bringt die Vereine an einen Tisch, die Architektin Ailsa Ramsden plant die Schüssel im Boden; in den Vitrinen hinter der Holzwand steht die Geschichte beider Vereine.
-- **Heute:** Spielstätte für Eishockey und Handball, dazu Konzerte, Theater und Messen; betrieben von der Arena GmbH, die der Stadt und den beiden Vereinen zu je 33 % und der Sparkasse Firglen zu 1 % gehört; Geschäftsführerin ist Joséphine Chevalier. *(Entwurf)*
+- **Heute:** Spielstätte für Eishockey und Handball, dazu Konzerte, Theater und Messen; betrieben von der Arena GmbH, die der Stadt und den beiden Vereinen zu je 33 % und der Sparkasse Firglen zu 1 % gehört; Geschäftsführerin ist Joséphine Chevalier.
 
 **Lage und Grundriss.** Die Arena steht in der Mitte einer Einlasszone von **300 × 240 m**, die ihrerseits der Arenapark ringsum auf **ca. 100 m** Breite umschließt. Sie ist ein rundes Oval von **ca. 124 × 104 m**, die Längsachse von West nach Ost; an beiden Rundungen stehen gebogene Glasfronten **ca. 2 m** vor, mit ihnen ist der Bau **ca. 128 m** lang. Die ganze Schüssel liegt im Boden: Der Innenraum liegt **ca. 15,5 m** unter dem Gelände, die oberste Reihe auf Geländehöhe. Man betritt die Arena ebenerdig durch die Glasfronten auf eine Plattform, die an die oberste Reihe anschließt, und steigt von dort zu den Plätzen hinab; im Westen ist es der Haupteingang zur Ategnatastraße, im Osten der Eingang zum Hallenbad. Die Ränge sitzen eng am Spielfeld: Der untere Rang folgt als abgerundetes Rechteck der Eisfläche, der obere Rang wird nach oben runder und nimmt die Form der Hülle auf. Zwischen den Rängen läuft ein umlaufender Logenrang. Zwischen der obersten Reihe und der Außenwand liegt ein geschlossener Umlauf auf **zwei** Ebenen. Unter der Einlasszone liegen die Trainingshallen für Eishockey und Handball und der Ladehof. Nach außen bleibt der Bau so niedrig und ruhig im Park. Über allem schwebt ein freistehendes Dach auf eigenen Stützen, getrennt vom Baukörper, das nach Westen **ca. 30 m** über die Glasfront hinausragt und dort einen Vorplatz überdeckt.
 
@@ -4892,7 +4892,7 @@ Stufe C: 4 · Stufe E: 1 · zusammen 5 Einträge.
 | ST-65 | Spital der Nuala | A | Stadt, Neustadt |
 | ST-66 | Bergrettungswache | C | Stadt, außerhalb der Ortslage |
 | ST-67 | Lichtspielhaus | A | Stadt, Gartenfeld |
-| ST-68 | Sparkasse *(Entwurf)* | B | Stadt, Neustadt |
+| ST-68 | Sparkasse | B | Stadt, Neustadt |
 | DK-01 | Das Bergdorf mit seinen Bauernhöfen | E | Glenhaven, Ortslage |
 | DK-02 | Kirche mit Kirchhof | C | Glenhaven, Ortslage |
 | DK-03 | Rathaus | C | Glenhaven, Ortslage |

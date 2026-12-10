@@ -371,7 +371,7 @@ Hausnummern wechselseitig, links ungerade, rechts gerade, vom Ende zur Altstadtm
 | Kathedrale (ST-07) | Hauptplatz 11 |
 | Hotel am Markt (ST-02, Ealasaids Haus) | Hauptplatz 9 |
 | Buchhandlung Davies | Hauptplatz 4 |
-| Sparkasse Firglen, Hauptstelle (ST-68) *(Entwurf)* | Hauptplatz 10 |
+| Sparkasse Firglen, Hauptstelle (ST-68) | Hauptplatz 10 |
 | Bäckerei Hinrichs | Untertorstraße 37 |
 | Kiosk am Untertor | Untertorstraße 35 |
 | Metzgerei Grant | Salzstraße 19 |
@@ -509,8 +509,8 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Am Hauptplatz | Philippa Stewart (33), Tourist-Information |
 | Am Hauptplatz | Adelheid Pelletier (78), Bewohnerin |
 | Am Hauptplatz | Finn Marsden (16), Schüler |
-| Am Hauptplatz | Maryse Aziz (59), Vorstandsvorsitzende der Sparkasse Firglen *(Entwurf)* |
-| Am Hauptplatz | Kyla Rhys (42), Vorstand der Sparkasse Firglen *(Entwurf)* |
+| Am Hauptplatz | Maryse Aziz (59), Vorstandsvorsitzende der Sparkasse Firglen |
+| Am Hauptplatz | Kyla Rhys (42), Vorstand der Sparkasse Firglen |
 | Untertorstraße und Salzstraße | Imke Hinrichs (47), Bäckerei Hinrichs |
 | Untertorstraße und Salzstraße | Emil Hinrichs (19), Bäckerlehrling |
 | Untertorstraße und Salzstraße | Norman Gardner (74), Kiosk am Untertor |

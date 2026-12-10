@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - verantwortet die Privatkunden und die Automaten in Läden und an der Straße; die Jüngste, die je im Vorstand der Sparkasse saß
 - Stellt jeden neuen Automaten selbst mit auf und probiert ihn mit der eigenen Karte aus, bevor er läuft
-- Will, dass im ganzen Tal jeder zu Fuß an Bargeld kommt. *(Entwurf)*
+- Will, dass im ganzen Tal jeder zu Fuß an Bargeld kommt
 
 ## Verbunden mit
 - [[Neustadt]] · [[Maryse Aziz]] · [[Firglen]] · [[Hauptplatz]]

@@ -42,7 +42,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 |---|---|
 | **Arbeitsplätze** | rund **4.300**, davon rund 2.600 von außen |
 | **Betriebe** | rund **900** Läden, Werkstätten, Gasthäuser und Cafés mit rund 3.150 Beschäftigten; dazu Hotels und Pensionen mit rund 400 |
-| **Büros und Dienste** | rund 350 in den Obergeschossen (Anwälte, Notar, Steuerberater, Architekten, Versicherungen); Post, Sparkasse, Praxen und Apotheke rund 150 *(Entwurf)* |
+| **Büros und Dienste** | rund 350 in den Obergeschossen (Anwälte, Notar, Steuerberater, Architekten, Versicherungen); Post, Sparkasse, Praxen und Apotheke rund 150 |
 | **Größter Betrieb** | keiner über rund 100 Beschäftigte; das Gastgewerbe als Ganzes ist der größte Arbeitgeber |
 | **Einzelheiten und Adressen** | Viertelband Altstadt, Kapitel 9 und 10 |
 
@@ -59,7 +59,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 - **Schuhmacherei MacPhee**, Untertorstraße 29: Mats MacPhee (47) besohlt Bergschuhe und näht Stiefel nach Maß für Wanderer und Säumer-Darsteller.
 - **Töpferei Laflamme**, Isobelgasse 21: Leah Laflamme (43) dreht Geschirr in den Farben des Tals, auch für das Gasthaus an der Salzbrücke und das Café am Steg.
 
-**Sparkasse Firglen.** *(Entwurf)* Die Sparkasse des Tals hat ihre Hauptstelle im Eckhaus Hauptplatz 10 an der Einmündung der Diviciacosstraße (GF ST-68). Sie ist eine Anstalt des öffentlichen Rechts mit der Stadt als Träger, ihr Geschäftsgebiet ist das ganze Tal. Wer im Tal einen Hof übernimmt, einen Laden eröffnet oder ein Haus kauft, sitzt früher oder später in einem der Beratungszimmer über dem Platz.
+**Sparkasse Firglen.** Die Sparkasse des Tals hat ihre Hauptstelle im Eckhaus Hauptplatz 10 an der Einmündung der Diviciacosstraße (GF ST-68). Sie ist eine Anstalt des öffentlichen Rechts mit der Stadt als Träger, ihr Geschäftsgebiet ist das ganze Tal. Wer im Tal einen Hof übernimmt, einen Laden eröffnet oder ein Haus kauft, sitzt früher oder später in einem der Beratungszimmer über dem Platz.
 
 | Feld | Angabe |
 |---|---|

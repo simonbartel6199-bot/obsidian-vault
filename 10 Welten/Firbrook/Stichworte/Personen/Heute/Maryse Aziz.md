@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hat als Bankkauffrau am Schalter der Hauptstelle angefangen und ist über das Kreditgeschäft mit Höfen und Handwerk in den Vorstand gekommen
 - Kennt die meisten Betriebe im Tal noch von ihrem ersten Kredit und fragt bei jedem Antrag zuerst, wer den Laden nach dem Inhaber führen wird
-- Möchte, dass die Filialen in den Dörfern bleiben, solange sie im Vorstand sitzt. *(Entwurf)*
+- Möchte, dass die Filialen in den Dörfern bleiben, solange sie im Vorstand sitzt
 
 ## Verbunden mit
 - [[Neustadt]] · [[Kyla Rhys]] · [[Firglen]] · [[Hauptplatz]]

@@ -40,15 +40,15 @@ Ausgelagertes Buch zum *Stadtbuch Firbrook* und zu den Viertelbänden.
 
 **Finn Marsden (16), Schüler** — wohnt mit seinen Eltern über dem Café von Melitta Mann, fährt jeden Morgen mit Linie 2 zum Schulzentrum und sitzt nachmittags mit seinen Freunden auf dem Rand von Grahams Brunnen, bis Hagedorn sie wegschickt. Am nächsten Tag sitzen sie wieder da.
 
-**Maryse Aziz (59), Vorstandsvorsitzende der Sparkasse Firglen** — hat als Bankkauffrau am Schalter der Hauptstelle angefangen und ist über das Kreditgeschäft mit Höfen und Handwerk in den Vorstand gekommen. Kennt die meisten Betriebe im Tal noch von ihrem ersten Kredit und fragt bei jedem Antrag zuerst, wer den Laden nach dem Inhaber führen wird. Möchte, dass die Filialen in den Dörfern bleiben, solange sie im Vorstand sitzt. *(Entwurf)*
+**Maryse Aziz (59), Vorstandsvorsitzende der Sparkasse Firglen** — hat als Bankkauffrau am Schalter der Hauptstelle angefangen und ist über das Kreditgeschäft mit Höfen und Handwerk in den Vorstand gekommen. Kennt die meisten Betriebe im Tal noch von ihrem ersten Kredit und fragt bei jedem Antrag zuerst, wer den Laden nach dem Inhaber führen wird. Möchte, dass die Filialen in den Dörfern bleiben, solange sie im Vorstand sitzt.
 
-**Kyla Rhys (42), Vorstand der Sparkasse Firglen** — verantwortet die Privatkunden und die Automaten in Läden und an der Straße; die Jüngste, die je im Vorstand der Sparkasse saß. Stellt jeden neuen Automaten selbst mit auf und probiert ihn mit der eigenen Karte aus, bevor er läuft. Will, dass im ganzen Tal jeder zu Fuß an Bargeld kommt. *(Entwurf)*
+**Kyla Rhys (42), Vorstand der Sparkasse Firglen** — verantwortet die Privatkunden und die Automaten in Läden und an der Straße; die Jüngste, die je im Vorstand der Sparkasse saß. Stellt jeden neuen Automaten selbst mit auf und probiert ihn mit der eigenen Karte aus, bevor er läuft. Will, dass im ganzen Tal jeder zu Fuß an Bargeld kommt.
 
-*Kleine Geschäfte ohne eigene Personen: die übrigen Hotels am Platz, Café im Ratskeller, Schmuck- und Modeläden in den Bürgerhäusern.* *(Entwurf)*
+*Kleine Geschäfte ohne eigene Personen: die übrigen Hotels am Platz, Café im Ratskeller, Schmuck- und Modeläden in den Bürgerhäusern.*
 
 #### Leise Verbindungen
 
-Ashworth und Pelletier grüßen sich jeden Morgen über den Platz. Cartwright stellt die Uhr, deren Glocke Hagedorn zu jeder Sitzung läuten lässt. Jensen arbeitet bei Kjeldsen. Marsden wohnt über Mann. Stewart schickt Gäste, die ein Buch über das Tal suchen, zu Davies, und solche, die warten müssen, zu Mann. Aziz und Rhys teilen sich den Sitz der Sparkasse im Aufsichtsrat der Arena, jede ein halbes Jahr. *(Entwurf)*
+Ashworth und Pelletier grüßen sich jeden Morgen über den Platz. Cartwright stellt die Uhr, deren Glocke Hagedorn zu jeder Sitzung läuten lässt. Jensen arbeitet bei Kjeldsen. Marsden wohnt über Mann. Stewart schickt Gäste, die ein Buch über das Tal suchen, zu Davies, und solche, die warten müssen, zu Mann. Aziz und Rhys teilen sich den Sitz der Sparkasse im Aufsichtsrat der Arena, jede ein halbes Jahr.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neustadt, Abschnitt 2.1.*
 
@@ -228,7 +228,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 ---
 
-**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, in den Gassen mit den fünf Handwerkern fünfzehn, am Hauptplatz mit dem Leiter der Tourist-Information und den beiden Vorständinnen der Sparkasse dreizehn *(Entwurf)*, an der Untertorstraße mit der Museumsleiterin und dem Leiter der Stadtbibliothek zwölf, an der Diviciacosstraße mit der Verlegerin, dem Chefredakteur, der Lokalreporterin dem Leserbriefschreiber und der Reporterin des Herald fünfzehn, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 71, davon 37 Frauen und 34 Männer *(Entwurf)*; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
+**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, in den Gassen mit den fünf Handwerkern fünfzehn, am Hauptplatz mit dem Leiter der Tourist-Information und den beiden Vorständinnen der Sparkasse dreizehn, an der Untertorstraße mit der Museumsleiterin und dem Leiter der Stadtbibliothek zwölf, an der Diviciacosstraße mit der Verlegerin, dem Chefredakteur, der Lokalreporterin dem Leserbriefschreiber und der Reporterin des Herald fünfzehn, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 71, davon 37 Frauen und 34 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
 
 ---
 
@@ -1171,19 +1171,19 @@ Fahr, Morel, Kowalczyk und Brandt arbeiten in der Inspektion, Fahr sitzt mittwoc
 
 **Finn Holmes (24), Vereinsstand vor der Plattform West** — verkauft draußen vor dem Haupteingang Trikots, Schals und Karten für Eishockey und Handball, bei Schnee unter einem Schirm, und weiß vor allen anderen, wann ein Spiel ausverkauft ist. Lässt Jannis Lund an Spieltagen mitverkaufen.
 
-**Joséphine Chevalier (47), Geschäftsführerin der Arena GmbH** — Betriebswirtin aus dem Vermietungsgeschäft für Messen und Kongresse; vermietet die Arena, verhandelt die Mieten, schlägt den beiden Vereinen die Ticketpreise vor und plant mit ihrem Team die Belegung, auch mit den Ligen, wenn die Spieltage festgelegt werden. Verhandelt auf Englisch und Französisch und führt einen Terminkalender aus Papier, den außer ihr niemand lesen darf. Möchte ein Jahr erleben, in dem kein Spieltag eine Messe verdrängt und keine Messe einen Spieltag. *(Entwurf)*
+**Joséphine Chevalier (47), Geschäftsführerin der Arena GmbH** — Betriebswirtin aus dem Vermietungsgeschäft für Messen und Kongresse; vermietet die Arena, verhandelt die Mieten, schlägt den beiden Vereinen die Ticketpreise vor und plant mit ihrem Team die Belegung, auch mit den Ligen, wenn die Spieltage festgelegt werden. Verhandelt auf Englisch und Französisch und führt einen Terminkalender aus Papier, den außer ihr niemand lesen darf. Möchte ein Jahr erleben, in dem kein Spieltag eine Messe verdrängt und keine Messe einen Spieltag.
 
 *Kleine Geschäfte ohne eigene Personen: die Kasse am Hallenbad, der Kiosk am Freibad.*
 
 #### Leise Verbindungen
 
-Eriksson macht das Eis, Kavanagh sagt die Tore an, Leclerc und Ferreira kochen mit dem Käse und Lamm der Unterstadt. Holmes verkauft draußen, und wer hereinkommt, hat bei ihm seinen Schal gekauft. Chevalier legt fest, wann Eriksson das Eis machen muss und wann der Glasboden frei bleibt. *(Entwurf)*
+Eriksson macht das Eis, Kavanagh sagt die Tore an, Leclerc und Ferreira kochen mit dem Käse und Lamm der Unterstadt. Holmes verkauft draußen, und wer hereinkommt, hat bei ihm seinen Schal gekauft. Chevalier legt fest, wann Eriksson das Eis machen muss und wann der Glasboden frei bleibt.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Unterstadt, Abschnitt 2.6.*
 
 ---
 
-**Verteilung Unterstadt.** 65 Benannte: je zehn in vier Teilgebieten, neunzehn an den Gehöften und sechs in der Arena, davon 10 Inhaber aus Kapitel 9 und 55 neu *(Entwurf)*. Alter von 5 bis 81, Median rund 42. **Scherznamen** je einer in den fünf Teilgebieten: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
+**Verteilung Unterstadt.** 65 Benannte: je zehn in vier Teilgebieten, neunzehn an den Gehöften und sechs in der Arena, davon 10 Inhaber aus Kapitel 9 und 55 neu. Alter von 5 bis 81, Median rund 42. **Scherznamen** je einer in den fünf Teilgebieten: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
 
 ## Kirchacker
 

@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Betriebswirtin aus dem Vermietungsgeschäft für Messen und Kongresse; vermietet die Arena, verhandelt die Mieten, schlägt den beiden Vereinen die Ticketpreise vor und plant mit ihrem Team die Belegung, auch mit den Ligen, wenn die Spieltage festgelegt werden
 - Verhandelt auf Englisch und Französisch und führt einen Terminkalender aus Papier, den außer ihr niemand lesen darf
-- Möchte ein Jahr erleben, in dem kein Spieltag eine Messe verdrängt und keine Messe einen Spieltag. *(Entwurf)*
+- Möchte ein Jahr erleben, in dem kein Spieltag eine Messe verdrängt und keine Messe einen Spieltag
 
 ## Verbunden mit
 - [[Unterstadt]] · [[Bjorn Eriksson]]

@@ -144,7 +144,7 @@ Im Februar 1999 ist das Dorf zwei Wochen lang von der Stadt abgeschnitten; die B
 | katholische Pfarrkirche | Blandovikastraße (GF DK-02) | Pfarrer Conor Lessard (47) |
 | Kita | Blandovikastraße | Holly Brennan (34) |
 | Tante-Emma-Laden für den täglichen Bedarf | Blandovikastraße (GF DK-06) | Maeve Ó Donnchadha (51) |
-| Filiale der Sparkasse Firglen mit Geldautomat *(Entwurf)* | Dorfplatz | Sparkasse Firglen, Hauptstelle am Hauptplatz |
+| Filiale der Sparkasse Firglen mit Geldautomat | Dorfplatz | Sparkasse Firglen, Hauptstelle am Hauptplatz |
 | Café und Restaurant | Dorfplatz (GF DK-05) | Gilles Arsenault (44) |
 | Drei Gasthäuser mit Frühstückspension | Blandovikastraße (GF DK-07) | Fiona Landry (48), Iain Doucet (60), Bryony Mercer (36) |
 | Rollende Praxis, die Dr. Valérie Côté besitzt und selbst fährt | montags und donnerstags nachmittags | Dr. Valérie Côté, Hausärztin im Versorgungszentrum Kirchacker |
