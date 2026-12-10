@@ -52,6 +52,8 @@ Bistum des Tals mit der Kathedrale St. Nikolaus als Bischofskirche.
   - [[Gesellschaftsstruktur#Konfessionen]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#2.1 · Die Akteure]]
+- [[Oertliches_Netz_Neustadt]]
+  - [[Oertliches_Netz_Neustadt#4 · Nach außen]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Glaube]]
 - [[Terminregister]]

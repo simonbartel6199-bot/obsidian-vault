@@ -16,7 +16,7 @@
 | **A → B** | einseitig gerichtet; A wendet sich B zu, nicht umgekehrt |
 | *stärker als* / *schwächer als* | relative Einordnung, wo mehrere Verbindungen im selben Geflecht stehen |
 
-**Zuschnitt.** Die Stadt hat je Viertel ein eigenes Netz; dieses ist das der Neustadt. Die Gliederung folgt dem Buch der Menschen Firbrook, Abschnitt Neustadt: Am Hauptplatz, Untertorstraße und Salzstraße, Diviciacosstraße und Pilgerstraße, In den Gassen, Am Speicherufer, die Stände des Wochenmarkts, die Lichter in der Stadt. Mitglieder der Freiwilligen Feuerwehr stehen im Netz des Viertels, in dem sie wohnen. Die Leute der Wochenmarktstände und der Lichtertechniker stehen in den Kapiteln 3 und 4. *(Entwurf)*
+**Zuschnitt.** Die Stadt hat je Viertel ein eigenes Netz; dieses ist das der Neustadt. Die Gliederung folgt dem Buch der Menschen Firbrook, Abschnitt Neustadt: Am Hauptplatz, Untertorstraße und Salzstraße, Diviciacosstraße und Pilgerstraße, In den Gassen, Am Speicherufer, die Stände des Wochenmarkts, die Lichter in der Stadt. Mitglieder der Freiwilligen Feuerwehr stehen im Netz des Viertels, in dem sie wohnen. Die Leute der Wochenmarktstände und der Lichtertechniker stehen in den Kapiteln 3 und 4.
 
 **Aufbau.** Kapitel 2 führt die Verbindungen innerhalb der Teilgebiete, Kapitel 3 die Verbindungen quer durch die Neustadt, Kapitel 4 die nach außen, Kapitel 5 die Konstellationen.
 
@@ -94,7 +94,7 @@
 
 ---
 
-## 3 · Quer durch die Neustadt *(Entwurf)*
+## 3 · Quer durch die Neustadt
 
 | Verbindung | Grund |
 |---|---|
@@ -110,3 +110,17 @@
 | Emil Hinrichs → Dylan Griffiths | klingelt ihn an, wenn er bei Schnee vor sechs mit dem Stativ auf der Salzbrücke steht |
 | Finlay Grant → Alison MacPherson | bezieht das Weidefleisch von ihrem Hof; sie steht mit Käse und Fleisch auf dem Wochenmarkt |
 | Imke Hinrichs → Allan Munro | bezieht ihr Mehl vom Munro-Hof; er steht mit Mehl und Brot auf dem Wochenmarkt |
+| Soren Kjeldsen ↔ Sienna Moretti | beide in der Freiwilligen Feuerwehr an der Hauptwache *(Entwurf)* |
+
+---
+
+## 4 · Nach außen *(Entwurf)*
+
+| Verbindung | Grund |
+|---|---|
+| Lars Krismes → Gwenaëlle McCarthy | arbeitet bei ihr in den Stadtwerken; am Eröffnungsabend steht sie neben ihm, wenn er den Hebel umlegt |
+| Lars Krismes ↔ Lenny Gerlach | hängen im November zusammen die Lichter auf, Gerlach auf der zweiten Hebebühne (Fischerwiek) |
+| Timothy Blackwood ↔ Jakobus Bélanger | die Kirchenmusik am Dom: Blackwood an der Orgel, Bélanger mit dem Domchor |
+| Gerald Ashworth → Anatolius O'Donnell | Küster der Kathedrale, die das Domkapitel unter dem Dompropst führt |
+| Victorine Monti ↔ Gildas Praetorius | streiten freundlich darüber, wer den Roten Turm besser kennt, sie als Museumsleiterin, er als Vorsitzender des Turmvereins |
+| Sylvie Gagnon → Gildas Praetorius | führt als Ehrenamtliche des Turmvereins durch den Roten Turm |
