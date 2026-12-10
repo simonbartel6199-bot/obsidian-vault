@@ -32,7 +32,7 @@
 | Cuprennen | **40** |
 | Historisches Rennen | **40** |
 | IMSA | **57** |
-| WEC | **37** *(Entwurf)* |
+| WEC | **37** |
 | GTWC | *(offen)* |
 | IGTC | *(offen)* |
 
@@ -242,7 +242,7 @@ Lauf über 6 Stunden, **57** Wagen in vier Klassen: GTP **12**, LMP2 **10**, GTD
 | 120 | Porsche 911 GT3 R (992.2) | GTD | Wright Motorsports | Adam Adelson, Dorian Boccolacci, Bastian Buus, Tom Sargent |
 | 912 | Porsche 911 GT3 R (992.2) | GTD | Manthey Pure Rxcing | Alex Malykhin, Sven Müller, Mikkel O. Pedersen, Joel Sturm |
 
-## Kapitel 7 · WEC *(Entwurf)*
+## Kapitel 7 · WEC
 
 Lauf über 8 Stunden, **37** Wagen in zwei Klassen: Hypercar **19**, LMGT3 **18**.
 
