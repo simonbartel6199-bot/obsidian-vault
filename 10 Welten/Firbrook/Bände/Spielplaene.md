@@ -12,7 +12,7 @@
 
 ---
 
-## Kapitel 1 · Fußball *(Entwurf)*
+## Kapitel 1 · Fußball
 
 ### 1.1 · Rahmen
 
@@ -24,7 +24,7 @@
 - **Frauen in der WFC:** 30 Spieltage im selben Rahmen wie die NFL, meist sonntags um 14 Uhr; Heimspiele im Leichtathletik- und Breitensportstadion, Ategnatastraße 31, das Derby der Pässe im Firwaterstadion. Die Frauen spielen zu Hause, wenn die Männer auswärts spielen.
 - **Stadion im Februar:** Zwischen dem Heimspiel der Männer Mitte Februar und dem nächsten Ende Februar bleibt das Firwaterstadion frei für das Freiluftspiel der Candlewick Ospreys auf der Eisbühne (Spielplan Eishockey).
 
-### 1.2 · Saison 2026/27 *(Entwurf)*
+### 1.2 · Saison 2026/27
 
 #### Firbrook Athletic, NFL
 
@@ -79,7 +79,7 @@
 | Viertelfinale, Rückspiel | Sa/So | 01./02.05.2027 | beim Besserplatzierten |
 | Halbfinale, Hinspiel | Sa/So | 08./09.05.2027 | beim Schlechterplatzierten |
 | Halbfinale, Rückspiel | Sa/So | 15./16.05.2027 | beim Besserplatzierten |
-| Finale | Sa | 29.05.2027 | im Stadion in Stonehaven |
+| Finale | Sa | 29.05.2027 | im Firwaterstadion in Firbrook |
 
 #### Firbrook Athletic Frauen, WFC
 
@@ -116,7 +116,7 @@
 | 29 | So | 04.04.2027 | 14:00 | A | Lochgarry Harriers | Lochgarry |  |
 | 30 | So | 11.04.2027 | 14:00 | H | Dunmorie Albion | Breitensportstadion |  |
 
-### 1.3 · Saison 2027/28 *(Entwurf)*
+### 1.3 · Saison 2027/28
 
 #### Firbrook Athletic, NFL
 

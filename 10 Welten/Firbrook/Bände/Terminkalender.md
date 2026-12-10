@@ -118,9 +118,9 @@
 
 ### Spielzeiten
 
-**Mitte August bis Mai, Spieltage Freitag bis Sonntag, Winterpause um Weihnachten — Fußball, National Football League** · Stadion · Firbrook Athletic 1900 · *lose* (Spielplan der Liga) · für alle
+**Mitte August bis Mai, Spieltage Freitag bis Sonntag, Winterpause um Weihnachten — Fußball, National Football League** · Stadion · Firbrook Athletic 1900 · *lose* (Band Spielpläne) · für alle
 
-**Zweimal je Saison, ein Heim- und ein Auswärtsspiel — Derby der Pässe gegen die Kilbrannan Rovers; zum Auswärtsspiel der Sonderzug „Lantern Express“** · Stadion; Kilbrannan · Firbrook Athletic 1900, Fanabteilung · *lose* (Spielplan der Liga)
+**Zweimal je Saison, ein Heim- und ein Auswärtsspiel — Derby der Pässe gegen die Kilbrannan Rovers; zum Auswärtsspiel der Sonderzug „Lantern Express“** · Stadion; Kilbrannan · Firbrook Athletic 1900, Fanabteilung · *lose* (Band Spielpläne)
 
 **Mitte September bis Mitte März, Playoffs bis Anfang Mai — Eishockey** · Rosalie-Bouchard-Arena · Candlewick HC (Candlewick Ospreys) · *lose* (Spielplan der Liga)
 
@@ -162,7 +162,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **2. Freitag im Januar, abends — Nachtrodeln** · Rodelweg von der Mittelstation zur Talstation (ST-46) · SC Firbrook · *formelbasiert* · für alle
 
-**Erstes Heimspiel im Januar — Whiteout Game, Mannschaft und ganzes Stadion in Weiß** · Stadion · Firbrook Athletic 1900, Fanabteilung · *lose* (Spielplan der Liga) · für alle mit Karte
+**Erstes Heimspiel im Januar — Whiteout Game, Mannschaft und ganzes Stadion in Weiß** · Stadion · Firbrook Athletic 1900, Fanabteilung · *lose* (Band Spielpläne) · für alle mit Karte
 
 **3. Samstag im Januar und der Sonntag danach — Eis- und Schneerennen** · Rennstrecke, Eisbahn und Runde · Glenhaven Ring GmbH · *formelbasiert* · für alle
 
@@ -194,7 +194,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **2. Samstag im März — Saatgutbörse** · Vereinsheim der Kleingärten, Gartenfeld · Kleingartenverein Firbrook · *formelbasiert* · für alle
 
-**Das Heimspiel, das dem 17. März am nächsten liegt — St.-Patrick's-Spiel im St.-Patrick's-Trikot** · Stadion · Firbrook Athletic 1900 · *lose* · für alle mit Karte
+**Das Heimspiel, das dem 17. März am nächsten liegt — St.-Patrick's-Spiel im St.-Patrick's-Trikot** · Stadion · Firbrook Athletic 1900 · *lose* (Band Spielpläne) · für alle mit Karte
 
 **3. Samstag im März — Premiere des Lustspiels der Laienbühne** · Festsaal der Burg · Laienbühne Firbrook · *formelbasiert* · für alle
 
@@ -502,7 +502,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Im Winter, wenn das Eis trägt — Eislaufen auf dem Kurparkteich** · Kurpark, Klosterbrunn · Kurverwaltung *(offen)* · *lose* · für alle
 
-**Erstes Heimspiel im Dezember — Schweigeminute für die Toten des Seilbahnunglücks von 1994** · Stadion · Firbrook Athletic 1900 · *lose* (Spielplan der Liga)
+**Erstes Heimspiel im Dezember — Schweigeminute für die Toten des Seilbahnunglücks von 1994** · Stadion · Firbrook Athletic 1900 · *lose* (Band Spielpläne)
 
 #### Im Advent nach Tagen
 
@@ -534,7 +534,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Freitag vor dem 4. Advent — Finale des Pokalabends** · Studio von Kanal 9, Lagerhausstraße 16 · Kanal 9 · *beweglich*
 
-**Letztes Heimspiel vor Weihnachten — Weihnachtsspiel im Christmas Jersey, die Kurve aus Kerzenlicht** · Stadion · Firbrook Athletic 1900 · *lose* · für alle mit Karte
+**Letztes Heimspiel vor Weihnachten — Weihnachtsspiel im Christmas Jersey, die Kurve aus Kerzenlicht** · Stadion · Firbrook Athletic 1900 · *lose* (Band Spielpläne) · für alle mit Karte
 
 **21. Dezember, die längste Nacht, abends — Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hinauf, der Burgherr entzündet das Feuer, dabei läuten die Glocken der Kirche** · Unterstadt, Burgweg und Burg · Stadt mit der Stiftung der Burgherren und der Kirche · *fest* · für alle
 

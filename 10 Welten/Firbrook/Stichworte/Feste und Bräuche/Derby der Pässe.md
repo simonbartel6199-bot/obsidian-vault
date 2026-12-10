@@ -19,7 +19,7 @@ Derby-Rivale von Firbrook: Kilbrannan Rovers (Nachbar in den Bergen, Rot gegen G
 - Trainiert donnerstags die E-Jugend des Fußballvereins und steht beim Derby der Pässe trotzdem im Dienst, nie auf der Tribüne.
 - Olivier Hay (41), Polizeihauptkommissar, Einsatzplanung — rechnet für Giles Coady aus, wie viele Kräfte das Derby der Pässe, der Weihnachtsmarkt mit der Sperrung der Neustadt für Autos an den Adventswochenenden und das Sonnenfeuer brauchen, und fordert beim Präsidium an, was das Tal nicht selbst hat.
 - Frauen in der WFC: 30 Spieltage im selben Rahmen wie die NFL, meist sonntags um 14 Uhr; Heimspiele im Leichtathletik- und Breitensportstadion, Ategnatastraße 31, das Derby der Pässe im Firwaterstadion.
-- Zweimal je Saison, ein Heim- und ein Auswärtsspiel — Derby der Pässe gegen die Kilbrannan Rovers; zum Auswärtsspiel der Sonderzug „Lantern Express“ · Stadion; Kilbrannan · Firbrook Athletic 1900, Fanabteilung · *lose* (Spielplan der Liga)
+- Zweimal je Saison, ein Heim- und ein Auswärtsspiel — Derby der Pässe gegen die Kilbrannan Rovers; zum Auswärtsspiel der Sonderzug „Lantern Express“ · Stadion; Kilbrannan · Firbrook Athletic 1900, Fanabteilung · *lose* (Band Spielpläne)
 - Die Saisons von Firbrook Athletic (Firwaterstadion), Firbrook HK (Frauen in der Rosalie-Bouchard-Arena, Männer in der Dreifeldhalle der MacCorquodale-Schulen) und Candlewick HC (Rosalie-Bouchard-Arena); zweimal je Saison das Derby der Pässe gegen die Kilbrannan Rovers, zum Auswärtsspiel mit dem Lantern Express.
 - Name: „Derby der Pässe“, nach den Bergpässen zwischen den beiden Städten; in Kilbrannan sagt man nur „das Spiel“.
 - Rituale: Zum Auswärtsspiel fährt die Ostkurve mit einem Sonderzug über die Bergstrecke, den „Lantern Express“.

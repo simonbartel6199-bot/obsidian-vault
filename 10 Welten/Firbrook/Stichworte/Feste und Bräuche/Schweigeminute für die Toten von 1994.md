@@ -11,13 +11,13 @@ tags: [firbrook, stichwort, vereinsbrauch, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Erstes Heimspiel im Dezember — Schweigeminute für die Toten des Seilbahnunglücks von 1994 · Stadion · Firbrook Athletic 1900 · *lose* (Spielplan der Liga)
+Erstes Heimspiel im Dezember — Schweigeminute für die Toten des Seilbahnunglücks von 1994 · Stadion · Firbrook Athletic 1900 · *lose* (Band Spielpläne)
 
 ## Stichworte
-- Erstes Heimspiel im Dezember — Schweigeminute für die Toten des Seilbahnunglücks von 1994 · Stadion · Firbrook Athletic 1900 · *lose* (Spielplan der Liga)
-- Beim ersten Heimspiel im Winter hält Athletic eine Schweigeminute für die Toten des Seilbahnunglücks von 1994, unter ihnen ein früherer Spieler.
-- 1994 · Die Seilbahn: Unter den Toten des Seilbahnunglücks ist ein früherer Spieler; seitdem eine Schweigeminute am ersten Heimspiel im Winter.
-- Schweigeminute: beim ersten Heimspiel im Winter, für die Toten des Seilbahnunglücks von 1994 (siehe Kapitel 2).
+- Erstes Heimspiel im Dezember — Schweigeminute für die Toten des Seilbahnunglücks von 1994 · Stadion · Firbrook Athletic 1900 · *lose* (Band Spielpläne)
+- Beim ersten Heimspiel im Dezember hält Athletic eine Schweigeminute für die Toten des Seilbahnunglücks von 1994, unter ihnen ein früherer Spieler.
+- 1994 · Die Seilbahn: Unter den Toten des Seilbahnunglücks ist ein früherer Spieler; seitdem eine Schweigeminute am ersten Heimspiel im Dezember.
+- Schweigeminute: beim ersten Heimspiel im Dezember, für die Toten des Seilbahnunglücks von 1994 (siehe Kapitel 2).
 - Bei der Schweigeminute für die Toten von 1994 schweigt das ganze Stadion, auch die Gästekurve.
 
 ## Verbunden mit

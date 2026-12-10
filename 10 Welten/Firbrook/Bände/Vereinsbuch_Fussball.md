@@ -53,7 +53,7 @@
 - **1951 · Der Lawinenwinter:** Spieler graben mit der Bergwacht; der Torwart Seumas Gunn (1926–2004), Rangierer bei der Bahn, zieht zwei Kinder aus dem Schnee.
 - **1966 · Der Pokallauf:** Als Regionalligist bis ins Pokalfinale gegen einen Profiverein, knapp verloren (vor der NFL bezahlten einige reiche Vereine der Regionalliga ihre Spieler und galten als Profivereine); die halbe Stadt fährt mit Sonderzügen hinterher.
 - **1980er · Die Krise:** Geldsorgen, Abwanderung der besten Spieler zu Profivereinen; die Mitglieder kaufen neue Anteile und retten den Verein.
-- **1994 · Die Seilbahn:** Unter den Toten des Seilbahnunglücks ist ein früherer Spieler; seitdem eine Schweigeminute am ersten Heimspiel im Winter.
+- **1994 · Die Seilbahn:** Unter den Toten des Seilbahnunglücks ist ein früherer Spieler; seitdem eine Schweigeminute am ersten Heimspiel im Dezember.
 - **2000er · Das Nachrücken:** Ein NFL-Verein gibt seine Lizenz ab, Firbrook rückt nach; Ausgliederung, Ausbau des Stadions.
 - **2013 · Die Mure:** Spieler und Fans helfen in Glenhaven; Benefizspiel gegen Kilbrannan.
 - **Heute:** fester NFL-Verein, jedes Jahr um die Playoffs, nie Meister (siehe Kapitel 11).
@@ -379,7 +379,7 @@ Die Stehtribüne in der Ostkurve, innen hinter der gläsernen Ostfassade des Sta
   > *Refrain*
 - **Einlaufritual:** Beim Einlaufen gehen Flutlicht und Dachbeleuchtung aus. Auf der Videowand in der Ostkurve leuchtet eine einzelne Laterne auf, die Ostkurve hebt rote Handlichter, Rang für Rang bis ins ganze Stadion; dann geht das Licht in Rot und Schwarz wieder an. Draußen leuchtet die Glasfront der Ostseite dazu rot.
 - **Torjubel:** Nach jedem Heimtor gibt Stadionsprecher **Airell Paquette** das Zeichen, und die Pfeife einer Dampflok ertönt über die Lautsprecher, dazu blitzt das Licht in Leuchtrot.
-- **Schweigeminute:** beim ersten Heimspiel im Winter, für die Toten des Seilbahnunglücks von 1994 (siehe Kapitel 2).
+- **Schweigeminute:** beim ersten Heimspiel im Dezember, für die Toten des Seilbahnunglücks von 1994 (siehe Kapitel 2).
 - **Whiteout Game:** siehe Kapitel 3 und Terminregister.
 
 ### Stimmung bei Heimspielen

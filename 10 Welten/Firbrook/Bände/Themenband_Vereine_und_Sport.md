@@ -273,7 +273,7 @@ Das Sportjahr nach Jahreszeiten, nur mit Terminen aus dem Terminregister. Tage u
 | Zeit | Termin | Ausrichter |
 |---|---|---|
 | **Winter** | | |
-| erstes Heimspiel im Winter | Schweigeminute für die Toten des Seilbahnunglücks von 1994 | Firbrook Athletic |
+| erstes Heimspiel im Dezember | Schweigeminute für die Toten des Seilbahnunglücks von 1994 | Firbrook Athletic |
 | Dezember bis Februar | Eislaufen für alle an der Rennstrecke | Glenhaven Ring GmbH |
 | Winter | Eis- und Schneerennen | Rennstrecke |
 | Winter | Stadtmeisterschaft im Schach | Schachclub Firbrook |
@@ -314,7 +314,7 @@ Das Sportjahr nach Jahreszeiten, nur mit Terminen aus dem Terminregister. Tage u
 
 ## 8 · Was quer liegt
 
-**Die Vereine untereinander.** Die Vereine der Stadt hängen zusammen: Aus dem TV Firbrook 1848 gingen die Feuerwehr von 1862 und zur Hälfte der Fußballverein von 1900 hervor, der FC Klosterbrunn gründeten 1921 Arbeiter, die bei Athletic nicht unterkamen. Die Frauen des Firbrook HK und der Candlewick HC teilen sich die Arena, der Curling Club spielt in der Trainingshalle des Eishockeys. Beim ersten Heimspiel im Winter hält Athletic eine Schweigeminute für die Toten des Seilbahnunglücks von 1994, unter ihnen ein früherer Spieler.
+**Die Vereine untereinander.** Die Vereine der Stadt hängen zusammen: Aus dem TV Firbrook 1848 gingen die Feuerwehr von 1862 und zur Hälfte der Fußballverein von 1900 hervor, der FC Klosterbrunn gründeten 1921 Arbeiter, die bei Athletic nicht unterkamen. Die Frauen des Firbrook HK und der Candlewick HC teilen sich die Arena, der Curling Club spielt in der Trainingshalle des Eishockeys. Beim ersten Heimspiel im Dezember hält Athletic eine Schweigeminute für die Toten des Seilbahnunglücks von 1994, unter ihnen ein früherer Spieler.
 
 **Wer sich was teilt.** Die Halle der MacCorquodale-Schulen nutzen Schulsport, TV, Männer und Jugend des Firbrook HK und Ruderclub. Die Firwater teilen sich Ruderclub und Angelverein, das Gebirge Bergsteigerverein, Skigebiet und Nationalpark: Der Bergsteigerverein arbeitet eng mit Bergwacht und Nationalpark, das Skigebiet ist aus dem Nationalpark ausgenommen.
 

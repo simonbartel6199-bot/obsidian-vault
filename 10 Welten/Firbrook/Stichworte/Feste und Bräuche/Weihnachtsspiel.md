@@ -11,10 +11,10 @@ tags: [firbrook, stichwort, vereinsbrauch, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Letztes Heimspiel vor Weihnachten — Weihnachtsspiel im Christmas Jersey, die Kurve aus Kerzenlicht · Stadion · Firbrook Athletic 1900 · *lose* · für alle mit Karte
+Letztes Heimspiel vor Weihnachten — Weihnachtsspiel im Christmas Jersey, die Kurve aus Kerzenlicht · Stadion · Firbrook Athletic 1900 · *lose* (Band Spielpläne) · für alle mit Karte
 
 ## Stichworte
-- Letztes Heimspiel vor Weihnachten — Weihnachtsspiel im Christmas Jersey, die Kurve aus Kerzenlicht · Stadion · Firbrook Athletic 1900 · *lose* · für alle mit Karte
+- Letztes Heimspiel vor Weihnachten — Weihnachtsspiel im Christmas Jersey, die Kurve aus Kerzenlicht · Stadion · Firbrook Athletic 1900 · *lose* (Band Spielpläne) · für alle mit Karte
 - Anlass: Weihnachtsspiel im Advent (siehe Terminregister).
 - Choreografien: zu den großen Spielen über die ganze Kurve, oft mit Laterne und Gleis; beim Weihnachtsspiel eine Kurve aus Kerzenlicht.
 

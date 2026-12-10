@@ -11,10 +11,10 @@ tags: [firbrook, stichwort, vereinsbrauch, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-März am nächsten liegt — St.-Patrick's-Spiel im St.-Patrick's-Trikot · Stadion · Firbrook Athletic 1900 · *lose* · für alle mit Karte
+März am nächsten liegt — St.-Patrick's-Spiel im St.-Patrick's-Trikot · Stadion · Firbrook Athletic 1900 · *lose* (Band Spielpläne) · für alle mit Karte
 
 ## Stichworte
-- März am nächsten liegt — St.-Patrick's-Spiel im St.-Patrick's-Trikot · Stadion · Firbrook Athletic 1900 · *lose* · für alle mit Karte
+- März am nächsten liegt — St.-Patrick's-Spiel im St.-Patrick's-Trikot · Stadion · Firbrook Athletic 1900 · *lose* (Band Spielpläne) · für alle mit Karte
 - Anlass: St.-Patrick's-Spiel um den 17.
 - <title>St.-Patrick's-Trikot Firbrook Athletic 1900, Vorder- und Rückseite</title>
 
