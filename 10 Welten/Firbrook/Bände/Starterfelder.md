@@ -234,7 +234,7 @@ Lauf über 6 Stunden, **57** Wagen in vier Klassen: GTP **12**, LMP2 **10**, GTD
 | 48 | Mercedes-AMG GT3 Evo | GTD | Winward Racing | Daan Arrow, Marvin Dienst, Luca Stolz, Bryce Ward |
 | 50 | Ferrari 296 GT3 Evo | GTD | AF Corse USA | Arthur Leclerc, Nicklas Nielsen, Matías Pérez Companc, Lilou Wadoux |
 | 57 | Mercedes-AMG GT3 Evo | GTD | Winward Racing | Lucas Auer, Indy Dontje, Philip Ellis, Russell Ward |
-| 59 | McLaren 720S GT3 Evo | GTD | RLL Team McLaren | Max Esterson, Nikita Johnson, Dean MacDonald *(Entwurf)* |
+| 59 | McLaren 720S GT3 Evo | GTD | RLL Team McLaren | Max Esterson, Nikita Johnson, Dean MacDonald |
 | 70 | Chevrolet Corvette Z06 GT3.R Evo | GTD | Inception Racing | Ben Green, Brendan Iribe, Ollie Millroy, Frederik Schandorff |
 | 72 | Porsche 911 GT3 R (992.2) | GTD | Wright Motorsports | Klaus Bachler, Dave Musial Jr., Flynt Schuring, Ryan Yardley |
 | 80 | Mercedes-AMG GT3 Evo | GTD | Lone Star Racing | Ralf Aron, Rafael Durán, Lin Hodenius, James Roe |
