@@ -32,7 +32,7 @@
 
 **Täglich mittags — Klosterstube, eine warme Mahlzeit aus der Klosterküche für jeden, der bedürftig ist, ohne Fragen** · Kloster, Gästerefektorium · Abtei St. Johannes · *fest* · für alle, die es brauchen
 
-**Dienstag bis Sonntag 11 und 14 Uhr, an Tagen ohne Veranstaltung — Führung durch Boxen, Rennleitung und Zielturm** · Rennstrecke · Glenhaven Ring GmbH · *fest* · für Gäste
+**Dienstag bis Sonntag 11 und 15 Uhr, an Tagen ohne Veranstaltung — Führung durch Boxen, Rennleitung und Zielturm** · Rennstrecke · Glenhaven Ring GmbH · *fest* · für Gäste
 
 ### Wöchentlich
 

@@ -32,6 +32,7 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
 - [[Terminregister]]
   - [[Terminregister#Winter]]
   - [[Terminregister#Sommer]]
+  - [[Terminregister#Aus Rennkalender · 2026-12-10]]
 - [[Bauwerksbuch_Rennstrecke]]
   - [[Bauwerksbuch_Rennstrecke#Kopf]]
   - [[Bauwerksbuch_Rennstrecke#Lage auf der Runde]]
