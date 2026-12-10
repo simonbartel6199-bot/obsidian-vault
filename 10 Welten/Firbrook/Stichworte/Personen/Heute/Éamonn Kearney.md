@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00956
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00956"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Zeigt jedem, der fragt, in der Sakristei die Laterne des Laternenanzünders und lässt niemanden sie anfassen
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Alistair Cameron]] · [[Tabea Reinhardt]]
+- [[Kirchacker]] · [[Alistair Cameron]] · [[Tabea Reinhardt]] · [[Eannaplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]

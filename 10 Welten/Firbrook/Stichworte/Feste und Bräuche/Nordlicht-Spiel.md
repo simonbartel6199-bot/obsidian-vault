@@ -1,5 +1,6 @@
 ---
 typ: vereinsbrauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Spielplaene", "Terminkalender", "Themenband_Vereine_und_Sport"]
@@ -14,13 +15,13 @@ Nordlicht-Spiele der Frauen: das erste Heimspiel der Saison, das Heimspiel im No
 
 ## Stichworte
 - Nordlicht-Spiele der Frauen: das erste Heimspiel der Saison, das Heimspiel im Nordduell gegen IK Skarvik, das Heimspiel am nächsten zum 21.
-- Erstes und letztes Heimspiel der Saison, Nordduell gegen IK Skarvik — Heimspiele im Nordlicht-Trikot · Rosalie-Bouchard-Arena · Firbrook HK · *lose*
-- Dezember am nächsten liegt — Lucia-Spiel im Lucia-Trikot; geht dem Nordlicht-Spiel vor, wenn beide auf dasselbe Spiel fallen · Rosalie-Bouchard-Arena · Firbrook HK · *lose* · für alle mit Karte
-- Dezember am nächsten liegt — Nordlicht-Spiel im Nordlicht-Trikot · Rosalie-Bouchard-Arena · Firbrook HK · *lose* · für alle mit Karte
+- Erstes und letztes Heimspiel der Saison, Nordduell gegen IK Skarvik — Heimspiele im Nordlicht-Trikot · Rosalie-Bouchard-Arena · Firbrook HK · *lose* (Band Spielpläne)
+- Dezember am nächsten liegt — Lucia-Spiel im Lucia-Trikot; geht dem Nordlicht-Spiel vor, wenn beide auf dasselbe Spiel fallen · Rosalie-Bouchard-Arena · Firbrook HK · *lose* (Band Spielpläne) · für alle mit Karte
+- Dezember am nächsten liegt — Nordlicht-Spiel im Nordlicht-Trikot · Rosalie-Bouchard-Arena · Firbrook HK · *lose* (Band Spielpläne) · für alle mit Karte
 - Dezember, der längsten Nacht des Jahres (Terminregister); darüber hinaus als drittes Heimtrikot beim ersten Heimspiel der Saison, beim Heimspiel im Nordduell gegen IK Skarvik und beim letzten Heimspiel der Saison mit der Verabschiedung der Spielerinnen und Spieler, die den Verein verlassen; damit vier Nordlicht-Spiele je Saison.
 
 ## Verbunden mit
-- [[Firbrook HK]] · [[Arena (Unterstadt)]]
+- [[Firbrook HK]] · [[Arena (Unterstadt)]] · [[IK Skarvik]] · [[Lucia-Spiel]]
 
 ## Fundstellen
 - [[Terminregister]]

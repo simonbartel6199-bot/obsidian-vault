@@ -1,5 +1,6 @@
 ---
 typ: brauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Bauwerksbuch_Kathedrale", "Buch_der_Menschen_Firbrook", "Gebaeudefuehrer"]
@@ -25,7 +26,7 @@ Heute: Trinkkuren, Bäder und Konzerte; im Kurhaus der große Saal mit rund 600 
 - Der Neujahrsempfang steht im Kulturhaushalt, die Kurkonzerte im Haushalt der Kur.
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Glenn Heathcote]]
+- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Glenn Heathcote]] · [[Mirren Hargreaves]] · [[Hauptplatz]]
 
 ## Fundstellen
 - [[Terminregister]]

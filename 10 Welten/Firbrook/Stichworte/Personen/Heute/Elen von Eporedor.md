@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00371
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00371"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - studiert Geschichte und betreut den Lesesaal in Wohnturm 5 der Burg
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Bela Gerung]]
+- [[Unterstadt]] · [[Bela Gerung]] · [[Isla-Hochschule]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

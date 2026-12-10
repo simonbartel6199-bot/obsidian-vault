@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01388
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01388"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - liest die Haushaltsvorlagen im Rucksack auf der Hütte
 
 ## Verbunden mit
-- 
+- [[Nationalpark]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Oeffentliches_Netz#2.1 · Die Akteure]]

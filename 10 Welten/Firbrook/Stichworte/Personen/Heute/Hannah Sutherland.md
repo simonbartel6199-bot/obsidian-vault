@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00482
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00482"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Apotheke am Park, Ó-Ceallaigh-Straße 32
 
 ## Verbunden mit
-- [[Klosterbrunn]]
+- [[Klosterbrunn]] · [[Mönchsufer]] · [[Neustadt]] · [[Ó-Ceallaigh-Straße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

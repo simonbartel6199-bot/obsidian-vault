@@ -1,5 +1,6 @@
 ---
 typ: vereinsbrauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Spielplaene", "Terminkalender", "Themenband_Vereine_und_Sport"]
@@ -14,10 +15,10 @@ Dezember ist das Lucia-Spiel und geht vor.
 
 ## Stichworte
 - Dezember ist das Lucia-Spiel und geht vor.
-- Dezember am nächsten liegt — Lucia-Spiel im Lucia-Trikot; geht dem Nordlicht-Spiel vor, wenn beide auf dasselbe Spiel fallen · Rosalie-Bouchard-Arena · Firbrook HK · *lose* · für alle mit Karte
+- Dezember am nächsten liegt — Lucia-Spiel im Lucia-Trikot; geht dem Nordlicht-Spiel vor, wenn beide auf dasselbe Spiel fallen · Rosalie-Bouchard-Arena · Firbrook HK · *lose* (Band Spielpläne) · für alle mit Karte
 
 ## Verbunden mit
-- [[Firbrook HK]] · [[Arena (Unterstadt)]]
+- [[Firbrook HK]] · [[Arena (Unterstadt)]] · [[Nordlicht-Spiel]]
 
 ## Fundstellen
 - [[Terminregister]]

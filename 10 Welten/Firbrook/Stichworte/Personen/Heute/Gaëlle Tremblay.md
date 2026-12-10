@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01372
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01372"]
@@ -25,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Notfallsanitäterin, die nach zehn Jahren auf dem RTW in die Pflege wechselte; hat den Hausnotruf so eingerichtet, dass nachts dieselbe Leitstelle abnimmt wie für den Rettungsdienst
 
 ## Verbunden mit
-- [[Fischerwiek]]
+- [[Fischerwiek]] · [[Isabeaustraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Ambulante Pflege]]

@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Gründung von Glenhaven"]
 zeit: "um 280"
@@ -19,7 +20,7 @@ Gründung von *Caladh a' Ghlinne*, dem heutigen Glenhaven: Die Hirtin Senovira �
 - Aber im Frühjahr stehen die Häuser noch, und so entsteht das Dorf *Caladh a' Ghlinne*, das heutige Glenhaven.
 
 ## Verbunden mit
-- Epoche: [[Brüder, Blüte und die dunklen Jahre (Epoche)]]
+- Epoche: [[Brüder, Blüte und die dunklen Jahre (Epoche)]] · [[Glenhaven]] · [[Sommerweiden]]
 - Personen: [[Senovira]]
 
 ## Fundstellen

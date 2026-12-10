@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00893
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00893"]
@@ -20,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - nervenstark bei Siebenmetern
 
 ## Verbunden mit
-- [[Firbrook HK]]
+- [[Firbrook HK]] · [[Klosterbrunn]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kapitel 8 · Die Frauen: Kader]]

@@ -1,5 +1,6 @@
 ---
 typ: veranstaltung
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Bauwerksbuch_Rennstrecke", "Buch_der_kleinen_Vereine", "Gebaeudefuehrer"]

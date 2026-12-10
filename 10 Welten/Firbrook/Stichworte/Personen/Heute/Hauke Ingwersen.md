@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00488
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00488"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Herz der Abwehr: liest Spielzüge früh, stört Anspiele an den Kreis und gewinnt die meisten Bälle im Mittelblock; redet die ganze Zeit und ordnet ruhig und unaufgeregt; vorne spielt er einfach und sicher, ohne Risiko
 
 ## Verbunden mit
-- [[Firbrook HK]]
+- [[Firbrook HK]] · [[Fischerwiek]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kader]]

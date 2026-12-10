@@ -1,5 +1,6 @@
 ---
 typ: gewässer
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Loch nam Mèinnear"]
 liegt_in: ["[[Gebirge]]", "[[Candlewick]]"]
@@ -23,7 +24,7 @@ Karsee, ca. 7,3 ha · Osten, mit Candlewick am Nordufer
 - Candlewick: kleine Siedlung mit rund 100 Einwohnern an der Passstraße Ost am Nordufer des Miner's Lake, ca. 1.500–1.560 m, im Bergwald; eigene Gemarkung ca. 0,57 km², aus dem Nationalpark ausgenommen.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Candlewick]]
+- [[Gebirge]] · [[Candlewick]] · [[Edelweißsee]] · [[Glaciertarn]] · [[Seerosenweiher]] · [[Biberweiher]] · [[Froschweiher]] · [[Fallbrook]] · [[Steinbach]] · [[Teapot Brook]] · [[Glenhaven]] · [[Fir Brook]] · [[Glacierbrook]] · [[Firwater]] · [[Nationalpark]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

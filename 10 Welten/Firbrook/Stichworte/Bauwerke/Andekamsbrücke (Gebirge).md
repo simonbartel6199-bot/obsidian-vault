@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Andekamsbrücke"]
 liegt_in: "[[Gebirge]]"
@@ -26,7 +27,7 @@ Brücke über die Schlucht, heute die Passstraße
 - Die Burgmannen der Stadt halten die Andekamsbrücke.
 
 ## Verbunden mit
-- [[Gebirge]]
+- [[Gebirge]] · [[Der Erbstreit (um 30 v. Chr.)]] · [[Vorland]] · [[Fürst Dumnorix]] · [[Ketil]] · [[Tancrède]] · [[Andekams-Unterstand (Gebirge)]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

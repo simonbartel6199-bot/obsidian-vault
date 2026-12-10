@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00405
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00405"]
@@ -20,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - laut, reflexschnell, dirigiert die Abwehr von hinten
 
 ## Verbunden mit
-- [[Firbrook HK]]
+- [[Firbrook HK]] · [[Fischerwiek]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kapitel 8 · Die Frauen: Kader]]

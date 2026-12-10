@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01076
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01076"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat über ihrem Schreibtisch das Bild von Agatha MacCorquodale hängen und sagt, sie frage es bei jeder schweren Entscheidung um Rat
 
 ## Verbunden mit
-- 
+- [[Agatha MacCorquodale]]
 
 ## Fundstellen
 - [[Themenband_Bildung#3 · Die Agatha-MacCorquodale-Schulen]]

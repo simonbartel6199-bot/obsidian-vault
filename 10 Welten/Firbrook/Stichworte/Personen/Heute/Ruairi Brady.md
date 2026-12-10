@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00817
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00817"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hält jeden Tag an derselben Stelle auf der Ringbrücke, um auf die Gracht zu schauen, auch wenn er hupend überholt wird
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Duncan Ross]] · [[Hélène Lavoie]] · [[Kaya Lynch]] · [[Piotr Woźniak]]
+- [[Gartenfeld]] · [[Duncan Ross]] · [[Hélène Lavoie]] · [[Kaya Lynch]] · [[Piotr Woźniak]] · [[Gewerbe an der Bahn (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]

@@ -1,5 +1,6 @@
 ---
 typ: brauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Glockenspiel der Kathedrale"]
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Stadtbuch"]
@@ -25,7 +26,7 @@ Zur vollen Stunde den Nikolausruf, die eigene kurze Melodie der Kathedrale aus a
 - Eine Viertelstunde lang klingen die alten Lieder über den Platz, „Macht hoch die Tür“, „Es ist ein Ros entsprungen“, „Kommet, ihr Hirten“, und zum Schluss das Lied der Säumer.
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]]
+- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Neustadt]] · [[Hauptplatz]] · [[Nikolaustag]]
 
 ## Fundstellen
 - [[Terminregister]]

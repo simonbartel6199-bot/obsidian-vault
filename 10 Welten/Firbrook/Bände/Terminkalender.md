@@ -124,11 +124,11 @@
 
 **Mitte September bis Mitte März, Playoffs bis Anfang Mai — Eishockey** · Rosalie-Bouchard-Arena · Candlewick HC (Candlewick Ospreys) · *lose* (Spielplan der Liga)
 
-**September bis Juni, Spieltage Freitag bis Montag, Pause im Januar — Handball** · Rosalie-Bouchard-Arena (Frauen), Dreifeldhalle (Männer) · Firbrook HK · *lose* (Spielplan der Liga)
+**September bis Juni, Spieltage Freitag bis Montag, Pause im Januar — Handball** · Rosalie-Bouchard-Arena (Frauen), Dreifeldhalle (Männer) · Firbrook HK · *lose* (Band Spielpläne)
 
-**Erstes und letztes Heimspiel der Saison, Nordduell gegen IK Skarvik — Heimspiele im Nordlicht-Trikot** · Rosalie-Bouchard-Arena · Firbrook HK · *lose*
+**Erstes und letztes Heimspiel der Saison, Nordduell gegen IK Skarvik — Heimspiele im Nordlicht-Trikot** · Rosalie-Bouchard-Arena · Firbrook HK · *lose* (Band Spielpläne)
 
-**An Heimspieltagen — Heimspiele von Firbrook Athletic und Firbrook HK live im Radio** · Antenne Firwater · *lose*
+**An Heimspieltagen — Heimspiele von Firbrook Athletic und Firbrook HK live im Radio** · Antenne Firwater · *lose* (Band Spielpläne)
 
 **An Spieltagen — Shuttlebusse vom Busbahnhof zu Arena und Stadion; die Festwiese als Sammelfläche, Licht in Vereinsfarben** · Busbahnhof, Stadion, Festwiese · Verkehrsbetriebe, Stadion · *lose*
 
@@ -532,7 +532,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **13. Dezember — Luciafest: die Kinder der Grundschule Fischerwiek mit Lichterkronen durch die Bunte Reihe zur alten Kirche (ST-28), danach Safranbrötchen im Gasthaus Zum Netz** · Fischerwiek, Bunte Reihe, Steinarplatz · Norden-Verein Wiek mit der Grundschule Fischerwiek und der Freien evangelischen Gemeinde · *fest* · für alle
 
-**Das Heimspiel, das dem 13. Dezember am nächsten liegt — Lucia-Spiel im Lucia-Trikot; geht dem Nordlicht-Spiel vor, wenn beide auf dasselbe Spiel fallen** · Rosalie-Bouchard-Arena · Firbrook HK · *lose* · für alle mit Karte
+**Das Heimspiel, das dem 13. Dezember am nächsten liegt — Lucia-Spiel im Lucia-Trikot; geht dem Nordlicht-Spiel vor, wenn beide auf dasselbe Spiel fallen** · Rosalie-Bouchard-Arena · Firbrook HK · *lose* (Band Spielpläne) · für alle mit Karte
 
 **Freitag vor dem 4. Advent — Finale des Pokalabends** · Studio von Kanal 9, Lagerhausstraße 16 · Kanal 9 · *beweglich*
 
@@ -542,7 +542,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **21. Dezember, die längste Nacht — Nachtwache und Ritterschlag** · Kapelle der Burg · Ritterschaft vom Burghügel · *fest* · für alle
 
-**Das Heimspiel, das dem 21. Dezember am nächsten liegt — Nordlicht-Spiel im Nordlicht-Trikot** · Rosalie-Bouchard-Arena · Firbrook HK · *lose* · für alle mit Karte
+**Das Heimspiel, das dem 21. Dezember am nächsten liegt — Nordlicht-Spiel im Nordlicht-Trikot** · Rosalie-Bouchard-Arena · Firbrook HK · *lose* (Band Spielpläne) · für alle mit Karte
 
 **Samstag vor Heiligabend — Speicherkisten öffnen, Sammlung des Speicherbrauchs** · Kirchen und Rathaus · Stadt, Kirchen und Vereine · *formelbasiert* · für alle
 

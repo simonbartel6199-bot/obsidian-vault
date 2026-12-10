@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00813
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00813"]
@@ -20,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Tochter von Mylène Paradis; reitet bei Áine Ó Laoghaire und darf beim Almabtrieb das Leittier führen, seit sie zehn ist
 
 ## Verbunden mit
-- [[Glenhaven]]
+- [[Glenhaven]] · [[Mylène Paradis]] · [[Áine Ó Laoghaire]] · [[Almabtrieb]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

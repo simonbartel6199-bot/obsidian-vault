@@ -1,5 +1,6 @@
 ---
 typ: epoche
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Die frühe Neuzeit"]
 kapitel: 11
@@ -29,7 +30,7 @@ Seit die Kathedrale am Markt in den Himmel wächst, wirkt die romanische Kloster
 - Abschnitt: Der Hungerwinter (1689)
 
 ## Verbunden mit
-- Ereignisse: [[Umbau des Klosters (1480–1530)]] · [[Der Brand in der Christnacht (1517)]] · [[Die zweite Pest (1566)]] · [[Die Hexenprozesse (1591–1597)]] · [[Erdbeben und Kuppel (1601–1626)]] · [[Die Söldner (1632)]] · [[Der Brand in der Unterstadt (1667)]] · [[Der Hungerwinter (1689)]]
+- Ereignisse: [[Umbau des Klosters (1480–1530)]] · [[Der Brand in der Christnacht (1517)]] · [[Die zweite Pest (1566)]] · [[Die Hexenprozesse (1591–1597)]] · [[Erdbeben und Kuppel (1601–1626)]] · [[Die Söldner (1632)]] · [[Der Brand in der Unterstadt (1667)]] · [[Der Hungerwinter (1689)]] · [[Unterstadt]]
 - Personen: [[Abt Ignace]] · [[Abt Étienne]] · [[Baumeister Lorcan]] · [[Bürgermeister Hector]] · [[Dombaumeister Tomos]] · [[Fürst Idris]] · [[Fürstin Elen]] · [[Fürstin Litumara]] · [[Hamish]] · [[Huw]] · [[Mairi]] · [[Mathieu]] · [[Morven]] · [[Nuala]]
 - davor und danach: [[Das späte Mittelalter (Epoche)]] · [[Das 18. Jahrhundert (Epoche)]]
 

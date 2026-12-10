@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "1799–1801"
@@ -21,7 +22,7 @@ Die Durchzüge: Fremde Truppen ziehen über beide Pässe, quartieren sich ein un
 - Die Soldaten kommen nicht mehr in den Kessel.
 
 ## Verbunden mit
-- Epoche: [[Das 18. Jahrhundert (Epoche)]]
+- Epoche: [[Das 18. Jahrhundert (Epoche)]] · [[Vorland]]
 - Personen: [[Niall]]
 
 ## Fundstellen

@@ -1,5 +1,6 @@
 ---
 typ: schutzgebiet
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Naturschutzgebiet"]
 liegt_in: ["[[Tal]]", "[[Vorland]]", "[[Gebirge]]"]

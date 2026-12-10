@@ -210,7 +210,7 @@
 
 ---
 
-## Kapitel 2 · Handball *(Entwurf)*
+## Kapitel 2 · Handball
 
 ### 2.1 · Rahmen
 

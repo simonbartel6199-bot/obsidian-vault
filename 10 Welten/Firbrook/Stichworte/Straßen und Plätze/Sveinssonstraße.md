@@ -1,5 +1,6 @@
 ---
 typ: straße
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Fischerwiek]]"]
@@ -19,7 +20,7 @@ vom Westtor bis an den Stadtrand und weiter als Passstraße zum Salzpass, auf de
 - Name nach: Solveig Sveinsson, die die Bunte Reihe baute
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Solveig Sveinsson]] · [[Schulzentrum der Agatha-MacCorquodale-Schulen (Fischerwiek)]]
+- [[Fischerwiek]] · [[Solveig Sveinsson]] · [[Schulzentrum der Agatha-MacCorquodale-Schulen (Fischerwiek)]] · [[Salzpass]] · [[Bunte Reihe (Fischerwiek)]] · [[Gero Connolly]]
 
 ## Fundstellen
 - [[Viertelband_West]]

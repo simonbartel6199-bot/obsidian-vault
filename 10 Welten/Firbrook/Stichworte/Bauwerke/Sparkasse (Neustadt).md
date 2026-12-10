@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-68", "Sparkasse"]
 liegt_in: "[[Neustadt]]"
@@ -34,7 +35,7 @@ Baujahre 1626–1630, Schalterhalle 1907 · neoflämische Renaissance, roter Bac
 - Saal des Verwaltungsrats: Im 1. Obergeschoss zum Platz, mit einer Stuckdecke aus der Bauzeit mit Fruchtkränzen und Rollwerk, einem grün glasierten Kachelofen und dem Eckerker als Nische; hier tagt der Verwaltungsrat.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Die Häuser am Hauptplatz (Neustadt)]]
+- [[Neustadt]] · [[Die Häuser am Hauptplatz (Neustadt)]] · [[Diviciacosstraße]] · [[Hauptplatz]] · [[Firglen]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]
