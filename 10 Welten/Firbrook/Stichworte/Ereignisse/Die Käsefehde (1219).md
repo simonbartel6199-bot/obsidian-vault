@@ -36,6 +36,7 @@ Die Käsefehde: Beim Käsepreis auf dem Herbstmarkt gewinnt das Vorland; ein Rit
   - [[Buch_der_kleinen_Vereine#Käsergilde vom Tal]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#3.2 · Neelville]]
+  - [[Oeffentliches_Netz#4 · Zwischen den Ebenen]]
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#Zu Neelville: Spott und Hilfe]]
 - [[Ortsband_Neelville]]

@@ -289,7 +289,7 @@ Cameron hält den Schlüssel der Kirche, in der Lloyd spielt; Coates hackt ihr d
 
 **Archie Galbraith (82), Helfer von damals** — hat mit Ruth MacEachern den Stollen freigeräumt, als er schon über vierzig war und nichts von Bergbau verstand. Kennt den Stollen heute besser als jeder, der je Silber darin geschlagen hat, und erzählt bei Führungen, wo er sich damals den Kopf gestoßen hat.
 
-**Ewan Kincaid (27), Bergwerksführer** — führt das ganze Jahr Gäste durch Stollen, Zechenhaus und Museum und hat bei Archie Galbraith gelernt, wo man den Kopf einzieht. Macht die Führungen auch auf Englisch, mit dem Akzent, den seine Großmutter hatte. Wird Ruth MacEachern im Vorsitz des Grubenvereins nachfolgen *(Entwurf)*. Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square.
+**Ewan Kincaid (27), Bergwerksführer** — führt das ganze Jahr Gäste durch Stollen, Zechenhaus und Museum und hat bei Archie Galbraith gelernt, wo man den Kopf einzieht. Macht die Führungen auch auf Englisch, mit dem Akzent, den seine Großmutter hatte. Wird Ruth MacEachern im Vorsitz des Grubenvereins nachfolgen. Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square.
 
 #### Leise Verbindungen
 

@@ -1461,7 +1461,7 @@
   "name": "Ewan Kincaid",
   "alter": 27,
   "rolle": "Bergwerksführer",
-  "text": "führt das ganze Jahr Gäste durch Stollen, Zechenhaus und Museum und hat bei Archie Galbraith gelernt, wo man den Kopf einzieht. Macht die Führungen auch auf Englisch, mit dem Akzent, den seine Großmutter hatte. Wird Ruth MacEachern im Vorsitz des Grubenvereins nachfolgen *(Entwurf)*. Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square.",
+  "text": "führt das ganze Jahr Gäste durch Stollen, Zechenhaus und Museum und hat bei Archie Galbraith gelernt, wo man den Kopf einzieht. Macht die Führungen auch auf Englisch, mit dem Akzent, den seine Großmutter hatte. Wird Ruth MacEachern im Vorsitz des Grubenvereins nachfolgen. Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square.",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Bergwerk",
   "kopf": [
@@ -9236,11 +9236,11 @@
   "rolle": "Mandat und Betrieb",
   "text": "Ortsbürgermeister, fraktionslos; Doppelrolle: Schreiner an der Main Street, der die Galerien und Scheinfassaden repariert; unterbricht die Ratssitzung, solange draußen der Passbus hält",
   "band": "Oeffentliches_Netz",
-  "abschnitt": "3.3 · Candlewick *(Entwurf)*",
+  "abschnitt": "3.3 · Candlewick",
   "kopf": [
    "Öffentliches Netz Firbrook *(Entwurf)*",
    "3 · Die Ortsgemeinden",
-   "3.3 · Candlewick *(Entwurf)*"
+   "3.3 · Candlewick"
   ],
   "zeile": 362,
   "art": "zelle"
@@ -9251,11 +9251,11 @@
   "rolle": "Vorsitzende",
   "text": "",
   "band": "Oeffentliches_Netz",
-  "abschnitt": "3.3 · Candlewick *(Entwurf)*",
+  "abschnitt": "3.3 · Candlewick",
   "kopf": [
    "Öffentliches Netz Firbrook *(Entwurf)*",
    "3 · Die Ortsgemeinden",
-   "3.3 · Candlewick *(Entwurf)*"
+   "3.3 · Candlewick"
   ],
   "zeile": 364,
   "art": "zelle"
@@ -9266,11 +9266,11 @@
   "rolle": "Verband",
   "text": "betreibt Schaubergwerk und Museum, rund 30.000 Besucher im Jahr; trägt jedes Jahr das Harmonium in den Stollen",
   "band": "Oeffentliches_Netz",
-  "abschnitt": "3.3 · Candlewick *(Entwurf)*",
+  "abschnitt": "3.3 · Candlewick",
   "kopf": [
    "Öffentliches Netz Firbrook *(Entwurf)*",
    "3 · Die Ortsgemeinden",
-   "3.3 · Candlewick *(Entwurf)*"
+   "3.3 · Candlewick"
   ],
   "zeile": 364,
   "art": "zelle"
@@ -9281,11 +9281,11 @@
   "rolle": "Betrieb und Eigentum",
   "text": "General Store mit Post und Café; in ihrem Haus sitzt das Rathaus; nimmt Bestellungen für Glenhaven und die Stadt an und schickt sie mit dem Passbus hinunter",
   "band": "Oeffentliches_Netz",
-  "abschnitt": "3.3 · Candlewick *(Entwurf)*",
+  "abschnitt": "3.3 · Candlewick",
   "kopf": [
    "Öffentliches Netz Firbrook *(Entwurf)*",
    "3 · Die Ortsgemeinden",
-   "3.3 · Candlewick *(Entwurf)*"
+   "3.3 · Candlewick"
   ],
   "zeile": 365,
   "art": "zelle"
@@ -9296,11 +9296,11 @@
   "rolle": "Betrieb",
   "text": "Hotel mit Saloon-Bar am Seeufer; im Advent Wochen vorher ausgebucht",
   "band": "Oeffentliches_Netz",
-  "abschnitt": "3.3 · Candlewick *(Entwurf)*",
+  "abschnitt": "3.3 · Candlewick",
   "kopf": [
    "Öffentliches Netz Firbrook *(Entwurf)*",
    "3 · Die Ortsgemeinden",
-   "3.3 · Candlewick *(Entwurf)*"
+   "3.3 · Candlewick"
   ],
   "zeile": 366,
   "art": "zelle"
@@ -9311,11 +9311,11 @@
   "rolle": "Amt und Betrieb",
   "text": "Wehrführer; Doppelrolle: Schmied an der Main Street; sagt, in einem Dorf aus Holz sei die Wehr wichtiger als der Rat",
   "band": "Oeffentliches_Netz",
-  "abschnitt": "3.3 · Candlewick *(Entwurf)*",
+  "abschnitt": "3.3 · Candlewick",
   "kopf": [
    "Öffentliches Netz Firbrook *(Entwurf)*",
    "3 · Die Ortsgemeinden",
-   "3.3 · Candlewick *(Entwurf)*"
+   "3.3 · Candlewick"
   ],
   "zeile": 367,
   "art": "zelle"
@@ -9326,11 +9326,11 @@
   "rolle": "Amt und Betrieb",
   "text": "stellvertretende Wehrführerin; Doppelrolle: führt im Schaubergwerk die Gäste und schrieb den einzigen Einsatzplan des Tals für einen Stollen",
   "band": "Oeffentliches_Netz",
-  "abschnitt": "3.3 · Candlewick *(Entwurf)*",
+  "abschnitt": "3.3 · Candlewick",
   "kopf": [
    "Öffentliches Netz Firbrook *(Entwurf)*",
    "3 · Die Ortsgemeinden",
-   "3.3 · Candlewick *(Entwurf)*"
+   "3.3 · Candlewick"
   ],
   "zeile": 368,
   "art": "zelle"
@@ -9341,11 +9341,11 @@
   "rolle": "Betrieb",
   "text": "Schnitzer; Grubenlampen, Bergleute und Sterne aus Zirbe, im Advent bis in die Stadt verkauft, Stand 9 auf dem Weihnachtsmarkt der Stadt",
   "band": "Oeffentliches_Netz",
-  "abschnitt": "3.3 · Candlewick *(Entwurf)*",
+  "abschnitt": "3.3 · Candlewick",
   "kopf": [
    "Öffentliches Netz Firbrook *(Entwurf)*",
    "3 · Die Ortsgemeinden",
-   "3.3 · Candlewick *(Entwurf)*"
+   "3.3 · Candlewick"
   ],
   "zeile": 369,
   "art": "zelle"
@@ -9356,11 +9356,11 @@
   "rolle": "Pastorin",
   "text": "",
   "band": "Oeffentliches_Netz",
-  "abschnitt": "3.3 · Candlewick *(Entwurf)*",
+  "abschnitt": "3.3 · Candlewick",
   "kopf": [
    "Öffentliches Netz Firbrook *(Entwurf)*",
    "3 · Die Ortsgemeinden",
-   "3.3 · Candlewick *(Entwurf)*"
+   "3.3 · Candlewick"
   ],
   "zeile": 370,
   "art": "zelle"

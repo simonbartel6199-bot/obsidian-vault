@@ -353,7 +353,7 @@ Jede Ortsgemeinde hat ihren Rat und ihre Ortsbürgermeisterin oder ihren Ortsbü
 - **Wer beteiligt war:** die Ritter und Höfe von Vorland und Kessel, der Fürst.
 - **Was seither offen ist:** welcher Käse der beste ist; die Frage wird jedes Jahr auf dem Herbstmarkt neu entschieden.
 
-### 3.3 · Candlewick *(Entwurf)*
+### 3.3 · Candlewick
 
 **Die Akteure.**
 
@@ -417,4 +417,44 @@ Jede Ortsgemeinde hat ihren Rat und ihre Ortsbürgermeisterin oder ihren Ortsbü
 
 ---
 
-*(Weitere Kapitel folgen: 4 Zwischen den Ebenen, 5 Bewusst offen gelassen.)*
+## 4 · Zwischen den Ebenen *(Entwurf)*
+
+**Z1 · Stadt ↔ Ortsgemeinden**
+- Die Stadt führt die Verwaltungsgeschäfte der drei Ortsgemeinden nach den Beschlüssen ihrer Räte; die Geschäftsstelle sitzt im Hauptamt unter Karen Fairfax (Kapitel 2.2, V5).
+- Die Sprechstunde der Stadt kommt einmal die Woche nach Glenhaven und Neelville, einmal im Monat nach Candlewick.
+- Die Dörfer zahlen dafür die Umlage und streiten jedes Jahr in der Haushaltsberatung um ihre Höhe; im Stadtrat stehen Die Dörfer in der Stadt (3) an ihrer Seite (G2).
+- Das Verhältnis ist eng und vertraut; die Ortsgemeinden helfen der Stadt mit Ortskenntnis, wer einen Hof sucht, fragt zuerst im Dorf.
+- *Stadt stärker als* jede einzelne Ortsgemeinde; die drei zusammen mit den Dörfern in der Stadt *stärker als* jede von ihnen allein.
+
+**Z2 · Stadt ↔ Viertel**
+- Die sechs Stadtteile bringen ihre Anliegen über die Fraktionen in den Rat (Kapitel 2.6).
+- Unterstadt, Klosterbrunn und Kirchacker haben dafür eine eigene Fraktion, Die Dörfer in der Stadt (3); Altstadt und Gartenfeld sprechen über Altstadtfreunde (5) und Gemeinsam fürs Tal (9).
+- Die Fischerwiek wendet sich über das Schulzentrum an Amt 40.
+- Die Dörfer in der Stadt verbinden beide Ebenen: Sie stehen für drei Stadtteile und zugleich an der Seite der Ortsgemeinden.
+
+**Z3 · Glenhaven ↔ Candlewick**
+- Verwandtschaft seit 1817: Die Rückkehrer der 1870er sind die Enkel derer, die aus dem Kessel gingen; man erkennt es an den Namen.
+- Glenhaven ist für Candlewick das Tor ins Tal: Kita, Straßenbahn, Laden, Passbier und die Wehr, die mit StLF und TLF in rund zehn Minuten heraufkommt.
+- Zur Mettenschicht geht halb Glenhaven mit Grubenlampen zum Mundloch hinauf.
+- Glenhaven → Candlewick *stärker als* umgekehrt; das Verhältnis ist sehr stabil.
+
+**Z4 · Glenhaven ↔ Neelville (Kessel ↔ Vorland)**
+- Seit dem Almstreit um 700 und der Käsefehde von 1219 streiten Kessel und Vorland um den besten Käse; auf dem Herbstmarkt richtet deshalb eine Jury aus der Stadt (NVW1).
+- Wenn es brennt, hilft man sich: 1755 schickte der Kessel Holz und Männer nach Neelville, 2021 hielten die Wehren des Tals den Waldbrand vor Neelville auf.
+- Auf dem Wochenmarkt stehen Ek und Ohse so weit auseinander wie möglich; beim Almabtrieb begegnen sich beide Dörfer.
+- Beide Seiten gleich stark; das Verhältnis ist sehr stabil, der Wettstreit kehrt jedes Jahr wieder.
+
+**Z5 · Neelville ↔ Candlewick**
+- Die beiden Dörfer liegen an den entgegengesetzten Enden des Tals und sehen sich selten.
+- Man achtet sich: Beide halten etwas fest, was die Stadt vergessen hat, Neelville seine Burg und sein Recht, Candlewick sein Bergwerk und seine Toten.
+- Das Verhältnis ist schwach und freundlich.
+
+**Z6 · Der Ring zwischen Stadt und Dorf**
+- Die Glenhaven Ring GmbH gehört Club (51 %), Stadt (20 %), Ortsgemeinde Glenhaven (20 %) und Höfen des Kessels (9 %); ein Teil der Strecke liegt in der Gemarkung von Glenhaven.
+- Die Stadt sitzt zweimal am Tisch: als Gesellschafterin und als Behörde, die über Amt 36 die Sperrungen genehmigt (W6).
+- Seit 1971 fragt die Stadt bei jeder Entscheidung über den Ring vorher das Dorf (GL1).
+- Das Verhältnis ist sehr stabil.
+
+---
+
+*(Weitere Kapitel folgen: 5 Bewusst offen gelassen.)*

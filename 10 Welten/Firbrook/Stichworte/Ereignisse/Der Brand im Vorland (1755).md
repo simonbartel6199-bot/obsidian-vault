@@ -33,6 +33,8 @@ Großbrand in Neelville, ausgelöst durch einen Blitz in eine Scheune
   - [[Gebaeudefuehrer#DV-01 · Das Bauerndorf mit seinen Bauernhöfen und Hofläden · E]]
   - [[Gebaeudefuehrer#DV-02 · Kirche mit Kirchhof · C]]
   - [[Gebaeudefuehrer#DV-04 · Feuerwehrhaus · C]]
+- [[Oeffentliches_Netz]]
+  - [[Oeffentliches_Netz#4 · Zwischen den Ebenen]]
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#1491 — Der Brand]]
   - [[Ortsband_Glenhaven#Zu Neelville: Spott und Hilfe]]

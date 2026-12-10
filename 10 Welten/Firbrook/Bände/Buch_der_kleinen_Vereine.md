@@ -281,7 +281,7 @@ Ohne den Turmverein stünde der älteste Bau der Altstadt vielleicht nicht mehr.
 | **Gegründet** | 1988, als Ruth MacEachern mit Eltern und alten Bergmannsfamilien den Stollen wieder öffnete |
 | **Mitglieder** | rund 120, fast jede Familie im Dorf und viele Nachfahren in der Stadt |
 | **Ort** | Altes Bergwerk mit Zechenhaus und Museum (GF BS-02), Glück-auf-Weg 1 |
-| **Vorsitz** | **Ruth MacEachern** (68), früher Lehrerin an der Dorfschule; ihr Nachfolger wird **Ewan Kincaid** (27), Bergwerksführer *(Entwurf)* |
+| **Vorsitz** | **Ruth MacEachern** (68), früher Lehrerin an der Dorfschule; ihr Nachfolger wird **Ewan Kincaid** (27), Bergwerksführer |
 | **Was er tut** | betreibt das Schaubergwerk und das Museum im Zechenhaus mit Führungen durch den Stollen (8 €, mit Gästekarte 7 €, Kinder 4 €; rund 30.000 Besucher im Jahr); richtet mit der Dorfschule den Lichterzug zum Mundloch aus und bereitet mit der Kirche die Mettenschicht im Stollen vor; trägt jedes Jahr das Harmonium hinauf; pflegt die Grubenlampen und die Tafel der elf Namen |
 | **Feste Termine** | Mettenschicht und Lichterzug am dritten Advent; Saisonbeginn der Führungen im Frühjahr; Barbaratag am 4. Dezember mit dem Licht am Mundloch |
 

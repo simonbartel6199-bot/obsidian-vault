@@ -26,6 +26,8 @@ Waldbrand am Osthang im trockenen Sommer; die Feuerwehren des Tals halten ihn vo
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#Der Waldbrand (2021)]]
+- [[Oeffentliches_Netz]]
+  - [[Oeffentliches_Netz#4 · Zwischen den Ebenen]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#2021 · Der Waldbrand]]
 - [[Ortsband_Glenhaven]]

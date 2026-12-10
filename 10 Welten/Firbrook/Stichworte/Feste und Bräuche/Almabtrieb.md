@@ -22,9 +22,9 @@ Almabtrieb der Ostalmen
 - Almabtrieb der Nord- und Westalmen · Ort: über Passstraße Nord, Ategnatastraße, Aubry-Ring und Herluinstraße nach Neelville, der Aubry-Ring an diesem Tag gesperrt; Viehscheid am Matugenaplatz
 - Almabtrieb der Nord- und Westalmen · Ausrichter: Almgenossenschaft Warmes Land
 - Woran sie hängt: am Almauftrieb und am Almabtrieb am zweiten Samstag im September mit Viehscheid am Esunertosplatz.
+- Auf dem Wochenmarkt stehen Ek und Ohse so weit auseinander wie möglich; beim Almabtrieb begegnen sich beide Dörfer.
 - Die Hauptstraße ist asphaltiert, weil Straßenbahn, Passbus und Almabtrieb über sie fahren; die Gehwege davor sind aus Steinplatten, vor dem Laden aus Holzbohlen.
 - Fünf Ranches am Ortsrand halten Vieh auf den Weiden und Almen (GF DK-01), alle in der Almgenossenschaft Sommerweiden; im Sommer gehen die Ostalmen direkt von Glenhaven aus, am zweiten Samstag im September kommt das Vieh beim Almabtrieb zurück und wird am Esunertosplatz geschieden.
-- Alle gehören zur Almgenossenschaft Warmes Land, und am dritten Samstag im September wird das Vieh nach dem Almabtrieb auf dem Matugenaplatz geschieden; dazu halten einige Familien im Dorf im Nebenerwerb ein paar Kühe.
 
 ## Verbunden mit
 - [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Glenhaven]] · [[Ategnatastraße]] · [[Aubry-Ring]] · [[Esunertosplatz]] · [[Herluinstraße]] · [[Matugenaplatz]] · [[Neelville]] · [[Sommerweiden]] · [[Warmes Land]] · [[Sorcha Dawe]] · [[Colm Ó Laoghaire]] · [[Mylène Paradis]] · [[Rowan Paradis]] · [[Almauftrieb]]
@@ -43,6 +43,7 @@ Almabtrieb der Ostalmen
   - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#3.1 · Glenhaven]]
+  - [[Oeffentliches_Netz#4 · Zwischen den Ebenen]]
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#3 · Struktur]]
   - [[Ortsband_Glenhaven#Die Ranches]]
