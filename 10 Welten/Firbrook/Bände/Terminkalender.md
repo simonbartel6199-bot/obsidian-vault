@@ -14,7 +14,7 @@
 
 ---
 
-## 1 · Laufende Termine *(Entwurf)*
+## 1 · Laufende Termine
 
 ### Täglich
 
