@@ -21,13 +21,13 @@ Almabtrieb der Ostalmen
 - Almabtrieb der Nord- und Westalmen · Rahmen: dritter Samstag im September
 - Almabtrieb der Nord- und Westalmen · Ort: über Passstraße Nord, Ategnatastraße, Aubry-Ring und Herluinstraße nach Neelville, der Aubry-Ring an diesem Tag gesperrt; Viehscheid am Matugenaplatz
 - Almabtrieb der Nord- und Westalmen · Ausrichter: Almgenossenschaft Warmes Land
+- Woran sie hängt: am Almauftrieb und am Almabtrieb am zweiten Samstag im September mit Viehscheid am Esunertosplatz.
 - Die Hauptstraße ist asphaltiert, weil Straßenbahn, Passbus und Almabtrieb über sie fahren; die Gehwege davor sind aus Steinplatten, vor dem Laden aus Holzbohlen.
 - Fünf Ranches am Ortsrand halten Vieh auf den Weiden und Almen (GF DK-01), alle in der Almgenossenschaft Sommerweiden; im Sommer gehen die Ostalmen direkt von Glenhaven aus, am zweiten Samstag im September kommt das Vieh beim Almabtrieb zurück und wird am Esunertosplatz geschieden.
 - Alle gehören zur Almgenossenschaft Warmes Land, und am dritten Samstag im September wird das Vieh nach dem Almabtrieb auf dem Matugenaplatz geschieden; dazu halten einige Familien im Dorf im Nebenerwerb ein paar Kühe.
-- Die beiden Dörfer liegen an entgegengesetzten Enden des Tals und haben wenig miteinander zu tun, außer beim Almabtrieb und auf dem Wochenmarkt, wo Ek und Ohse so weit auseinander stehen wie möglich.
 
 ## Verbunden mit
-- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Glenhaven]] · [[Ategnatastraße]] · [[Aubry-Ring]] · [[Esunertosplatz]] · [[Herluinstraße]] · [[Matugenaplatz]] · [[Neelville]] · [[Sommerweiden]] · [[Warmes Land]] · [[Sorcha Dawe]] · [[Colm Ó Laoghaire]] · [[Mylène Paradis]] · [[Rowan Paradis]]
+- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Glenhaven]] · [[Ategnatastraße]] · [[Aubry-Ring]] · [[Esunertosplatz]] · [[Herluinstraße]] · [[Matugenaplatz]] · [[Neelville]] · [[Sommerweiden]] · [[Warmes Land]] · [[Sorcha Dawe]] · [[Colm Ó Laoghaire]] · [[Mylène Paradis]] · [[Rowan Paradis]] · [[Almauftrieb]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -41,6 +41,8 @@ Almabtrieb der Ostalmen
   - [[Buch_der_kleinen_Vereine#Blaskapelle Neelville]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
+- [[Oeffentliches_Netz]]
+  - [[Oeffentliches_Netz#3.1 · Glenhaven]]
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#3 · Struktur]]
   - [[Ortsband_Glenhaven#Die Ranches]]

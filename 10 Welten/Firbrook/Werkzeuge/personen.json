@@ -8976,6 +8976,141 @@
   "art": "zelle"
  },
  {
+  "name": "Aisling Lapointe",
+  "alter": 49,
+  "rolle": "Mandat und Betrieb",
+  "text": "Ortsbürgermeisterin, fraktionslos; im Hauptberuf Buchhalterin am Ring; Doppelrolle: sie verwaltet im Dorf die Kasse, in die der Anteil am Ring fließt, und am Ring die Bücher, aus denen er kommt",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "3.1 · Glenhaven *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "3 · Die Ortsgemeinden",
+   "3.1 · Glenhaven *(Entwurf)*"
+  ],
+  "zeile": 230,
+  "art": "zelle"
+ },
+ {
+  "name": "Colm Ó Laoghaire",
+  "alter": 57,
+  "rolle": "Eigentum",
+  "text": "Rancher; redet im Club mit",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "3.1 · Glenhaven *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "3 · Die Ortsgemeinden",
+   "3.1 · Glenhaven *(Entwurf)*"
+  ],
+  "zeile": 234,
+  "art": "zelle"
+ },
+ {
+  "name": "Deirdre Ó Laoghaire",
+  "alter": 82,
+  "rolle": "Eigentum",
+  "text": "Altbäuerin; stand 1969 mit ihren Kühen auf der Zufahrt und unterschrieb 1971 als Letzte",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "3.1 · Glenhaven *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "3 · Die Ortsgemeinden",
+   "3.1 · Glenhaven *(Entwurf)*"
+  ],
+  "zeile": 235,
+  "art": "zelle"
+ },
+ {
+  "name": "Kendra Penney",
+  "alter": 33,
+  "rolle": "Amt und Betrieb",
+  "text": "stellvertretende Wehrführerin; Doppelrolle: koordiniert am Ring die Streckenposten",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "3.1 · Glenhaven *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "3 · Die Ortsgemeinden",
+   "3.1 · Glenhaven *(Entwurf)*"
+  ],
+  "zeile": 236,
+  "art": "zelle"
+ },
+ {
+  "name": "Duncan Rideout",
+  "alter": 46,
+  "rolle": "Amt und Betrieb",
+  "text": "Wehrführer; Zimmermann, der die Blockhäuser pflegt",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "3.1 · Glenhaven *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "3 · Die Ortsgemeinden",
+   "3.1 · Glenhaven *(Entwurf)*"
+  ],
+  "zeile": 237,
+  "art": "zelle"
+ },
+ {
+  "name": "Paul Lahner",
+  "alter": 42,
+  "rolle": "Betrieb",
+  "text": "Hausbrauerei hinter der Lodge von Iain Doucet; braut das Passbier",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "3.1 · Glenhaven *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "3 · Die Ortsgemeinden",
+   "3.1 · Glenhaven *(Entwurf)*"
+  ],
+  "zeile": 238,
+  "art": "zelle"
+ },
+ {
+  "name": "Gasthäuser Fiona Landry",
+  "alter": 48,
+  "rolle": "Betrieb",
+  "text": "drei Gasthäuser mit Frühstückspension; an Rennwochenenden ausgebucht",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "3.1 · Glenhaven *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "3 · Die Ortsgemeinden",
+   "3.1 · Glenhaven *(Entwurf)*"
+  ],
+  "zeile": 239,
+  "art": "zelle"
+ },
+ {
+  "name": "Iain Doucet",
+  "alter": 60,
+  "rolle": "Betrieb",
+  "text": "drei Gasthäuser mit Frühstückspension; an Rennwochenenden ausgebucht",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "3.1 · Glenhaven *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "3 · Die Ortsgemeinden",
+   "3.1 · Glenhaven *(Entwurf)*"
+  ],
+  "zeile": 239,
+  "art": "zelle"
+ },
+ {
+  "name": "Bryony Mercer",
+  "alter": 36,
+  "rolle": "Betrieb",
+  "text": "drei Gasthäuser mit Frühstückspension; an Rennwochenenden ausgebucht",
+  "band": "Oeffentliches_Netz",
+  "abschnitt": "3.1 · Glenhaven *(Entwurf)*",
+  "kopf": [
+   "Öffentliches Netz Firbrook *(Entwurf)*",
+   "3 · Die Ortsgemeinden",
+   "3.1 · Glenhaven *(Entwurf)*"
+  ],
+  "zeile": 239,
+  "art": "zelle"
+ },
+ {
   "name": "Orlaith Noonan",
   "alter": 38,
   "rolle": "Leitung",

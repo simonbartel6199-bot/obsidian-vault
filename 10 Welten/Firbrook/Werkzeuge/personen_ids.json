@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1397,
+ "naechste": 1398,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -2012,7 +2012,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Aisling Lapointe.md",
    "geburtsjahr": 1977,
    "zeit": null,
-   "rolle": "Verwaltung; Leiterin; Ortsbürgermeisterin",
+   "rolle": "Mandat und Betrieb; Verwaltung; Leiterin; Ortsbürgermeisterin",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -2772,7 +2772,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Bryony Mercer.md",
    "geburtsjahr": 1990,
    "zeit": null,
-   "rolle": "Lodge mit den tannenblauen Läden; Drei Gasthäuser mit Frühstückspension; Blandovikastraße",
+   "rolle": "Lodge mit den tannenblauen Läden; Betrieb; Drei Gasthäuser mit Frühstückspension; Blandovikastraße",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -3143,7 +3143,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Colm Ó Laoghaire.md",
    "geburtsjahr": 1969,
    "zeit": null,
-   "rolle": "Rancher; Höfe; Ranch Ó Laoghaire",
+   "rolle": "Rancher; Eigentum; Höfe; Ranch Ó Laoghaire",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -3343,7 +3343,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Deirdre Ó Laoghaire.md",
    "geburtsjahr": 1944,
    "zeit": null,
-   "rolle": "Altbäuerin; Höfe",
+   "rolle": "Altbäuerin; Eigentum; Höfe",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -3583,7 +3583,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Duncan Rideout.md",
    "geburtsjahr": 1980,
    "zeit": null,
-   "rolle": "Wehrführer",
+   "rolle": "Amt und Betrieb; Wehrführer",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -5013,7 +5013,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Iain Doucet.md",
    "geburtsjahr": 1966,
    "zeit": null,
-   "rolle": "Lodge mit den ochsenblutroten Läden; Drei Gasthäuser mit Frühstückspension; Blandovikastraße",
+   "rolle": "Lodge mit den ochsenblutroten Läden; Betrieb; Drei Gasthäuser mit Frühstückspension; Blandovikastraße",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -5793,7 +5793,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Kendra Penney.md",
    "geburtsjahr": 1993,
    "zeit": null,
-   "rolle": "Koordination der Streckenposten; Stellvertreterin",
+   "rolle": "Amt und Betrieb; Koordination der Streckenposten; Stellvertreterin",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -7705,7 +7705,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Paul Lahner.md",
    "geburtsjahr": 1984,
    "zeit": null,
-   "rolle": "Hausbrauerei hinter der Lodge von Iain Doucet; Blandovikastraße",
+   "rolle": "Hausbrauerei hinter der Lodge von Iain Doucet; Betrieb; Blandovikastraße",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -13977,6 +13977,16 @@
    "name": "Geschäftsführerin Seonaid Whitaker",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Geschäftsführerin Seonaid Whitaker.md",
    "geburtsjahr": 1974,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Betrieb"
+  },
+  {
+   "id": "FB-P-01397",
+   "seit": "2026-12-10",
+   "name": "Gasthäuser Fiona Landry",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gasthäuser Fiona Landry.md",
+   "geburtsjahr": 1978,
    "zeit": null,
    "status": "aktiv",
    "rolle": "Betrieb"

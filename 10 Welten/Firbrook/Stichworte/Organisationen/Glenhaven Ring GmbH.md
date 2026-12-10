@@ -65,6 +65,7 @@ Betreibt die Rennstrecke mit Strecke, Veranstaltungen, Hotel und Restaurant im C
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#2.1 · Die Akteure]]
   - [[Oeffentliches_Netz#2.4 · Die wirtschaftlichen Achsen]]
+  - [[Oeffentliches_Netz#3.1 · Glenhaven]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]
 - [[Organisationsband_Rettungsdienst]]

@@ -32,6 +32,8 @@ Dorfplatz am Westende, an der Endhaltestelle
   - [[Gebaeudefuehrer#DK-06 · Tante-Emma-Laden · C]]
 - [[Natur-und-Klimaband]]
   - [[Natur-und-Klimaband#2.5 Schutzgebiete]]
+- [[Oeffentliches_Netz]]
+  - [[Oeffentliches_Netz#3.1 · Glenhaven]]
 - [[Terminregister]]
   - [[Terminregister#Herbst]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]

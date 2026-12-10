@@ -7,7 +7,7 @@ aliases: ["FB-P-00579"]
 alter: 33
 viertel: ["[[Glenhaven]]"]
 organisation: ["[[Glenhaven Ring GmbH]]", "[[Freiwillige Feuerwehr Glenhaven]]"]
-quelle: ["Organisationsband_Rennstrecke", "Ortsband_Glenhaven"]
+quelle: ["Oeffentliches_Netz", "Organisationsband_Rennstrecke", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Kendra Penney
@@ -15,9 +15,10 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-33 Jahre · Koordination der Streckenposten · Stellvertreterin · Glenhaven, Glenhaven Ring GmbH, Freiwillige Feuerwehr Glenhaven
+33 Jahre · Amt und Betrieb · Koordination der Streckenposten · Stellvertreterin · Glenhaven, Glenhaven Ring GmbH, Freiwillige Feuerwehr Glenhaven
 
 ## Stichworte
+- stellvertretende Wehrführerin; Doppelrolle: koordiniert am Ring die Streckenposten
 - Veranstaltungen und Verkauf
 - Sportwartin Stufe A
 - –
@@ -26,5 +27,6 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Glenhaven]] · [[Glenhaven Ring GmbH]] · [[Freiwillige Feuerwehr Glenhaven]] · [[Élise Evans]]
 
 ## Fundstellen
+- [[Oeffentliches_Netz#3.1 · Glenhaven]]
 - [[Organisationsband_Rennstrecke#Aufstellung]]
 - [[Ortsband_Glenhaven#Die Dorfwehr]]

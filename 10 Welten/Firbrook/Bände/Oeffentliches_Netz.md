@@ -211,10 +211,85 @@ Die Achsen tragen eine Verbindungsart: **rein wirtschaftlich**, **Konkurrenz**, 
 - **Über das eigene Eigentum.** Stadtwerke, Verkehrsbetriebe, Klinikum und Kur gehören der Stadt; der Rat stellt ihre Wirtschaftspläne fest und bestimmt so über die größten Arbeitgeber mit.
 - **Über den Gästebeitrag.** Er bezahlt den Advent der Stadt; die Ordnung des Markts lässt nur verkaufen, wer selbst macht, was er verkauft.
 
-### 2.6 · Die Viertel *(Entwurf)*
+### 2.6 · Die Viertel
 
 Ihre Anliegen kommen über die Fraktionen in den Rat. Die **Altstadt** will bleiben, wie sie ist: Denkmal vor Neubau, Läden statt Ketten, Ferienwohnungen nur in Häusern, in denen die Eigentümer selbst wohnen; im Rat sprechen dafür die Altstadtfreunde (5). **Gartenfeld**, der größte Stadtteil und der einzige mit Mietwohnungen, braucht bezahlbare Wohnungen für Familien, Studierende und Saisonkräfte; das trägt Gemeinsam fürs Tal (9). **Unterstadt**, **Klosterbrunn** und **Kirchacker**, die einmal Dörfer waren, wollen eigene Feste, eigene Grünflächen und eine eigene Stimme und haben sie in Die Dörfer in der Stadt (3). Die **Fischerwiek**, der kleinste Stadtteil, hält zum Schulzentrum, in das jeden Morgen die halbe Stadt kommt; Träger ist die Stadt mit Amt 40.
 
 ---
 
-*(Weitere Kapitel folgen: 3 Die Ortsgemeinden, 4 Zwischen den Ebenen, 5 Bewusst offen gelassen.)*
+## 3 · Die Ortsgemeinden
+
+Jede Ortsgemeinde hat ihren Rat und ihre Ortsbürgermeisterin oder ihren Ortsbürgermeister, alle fraktionslos; die Verwaltung führt die Stadt nach den Beschlüssen der Räte (Kapitel 2.2, V5).
+
+### 3.1 · Glenhaven *(Entwurf)*
+
+**Die Akteure.**
+
+| Name | Art | Rolle im Netz |
+|---|---|---|
+| **Aisling Lapointe** (49) | Mandat und Betrieb | Ortsbürgermeisterin, fraktionslos; im Hauptberuf Buchhalterin am Ring; **Doppelrolle**: sie verwaltet im Dorf die Kasse, in die der Anteil am Ring fließt, und am Ring die Bücher, aus denen er kommt |
+| **Rat der Ortsgemeinde** | Mandat | **8** gewählte Mitglieder und die Ortsbürgermeisterin; tagt im Rathaus am Dorfplatz |
+| **Ortsgemeinde Glenhaven** | Eigentum | **20 %** der Glenhaven Ring GmbH seit 1971; ein Teil der Strecke liegt in der Gemarkung; Rathaus mit dem Keller, in dem der Almkäse der Sommerweiden reift |
+| **Höfe des Kessels** | Eigentum und Verband | **9 %** der Glenhaven Ring GmbH, erblich bei den Familien, die 1971 unterschrieben haben; die fünf Ranches stehen in der Almgenossenschaft Sommerweiden und liefern an die Molkerei der Höfe |
+| **Colm Ó Laoghaire** (57) | Eigentum | Rancher; redet im Club mit |
+| **Deirdre Ó Laoghaire** (82) | Eigentum | Altbäuerin; stand 1969 mit ihren Kühen auf der Zufahrt und unterschrieb 1971 als Letzte |
+| **Kendra Penney** (33) | Amt und Betrieb | stellvertretende Wehrführerin; **Doppelrolle**: koordiniert am Ring die Streckenposten |
+| **Duncan Rideout** (46) | Amt und Betrieb | Wehrführer; Zimmermann, der die Blockhäuser pflegt |
+| **Paul Lahner** (42) | Betrieb | Hausbrauerei hinter der Lodge von Iain Doucet; braut das Passbier |
+| **Gasthäuser** Fiona Landry (48), Iain Doucet (60), Bryony Mercer (36) | Betrieb | drei Gasthäuser mit Frühstückspension; an Rennwochenenden ausgebucht |
+
+**Die politischen Achsen.**
+
+**O1 · Das Dorf am Tisch des Rings**
+- **Beteiligte:** Ortsgemeinde Glenhaven (20 %) und Höfe des Kessels (9 %) ↔ Automobilclub Salzpass (51 %); die Stadt (20 %) fragt vorher.
+- **Woran sie hängt:** am Vergleich von 1971; kein großer Bau am Ring geht ohne das Dorf.
+- **Stabilität:** sehr stabil; die Verbindung läuft über Menschen, die im Dorf wohnen und am Ring arbeiten.
+- **Wirkung:** blockiert Bauten am Ring, die das Dorf nicht mitträgt; ermöglicht Ausbau, wenn das Dorf zustimmt.
+
+**O2 · Glenhaven und die Umlage**
+- **Beteiligte:** Rat der Ortsgemeinde → Kämmerei der Stadt; im Stadtrat Die Dörfer in der Stadt (3) an der Seite der Dörfer (Kapitel 2.2, G2).
+- **Woran sie hängt:** an der Haushaltssatzung der Stadt und an der Sprechstunde einmal die Woche im Rathaus am Dorfplatz.
+- **Stabilität:** sehr stabil; jedes Jahr neu verhandelt, jedes Jahr mit einem Kompromiss beendet.
+- **Wirkung:** ermöglicht dem Dorf, seine Stimme jedes Jahr hörbar zu machen.
+
+**O3 · Der Rat im Dorf**
+- **Beteiligte:** Aisling Lapointe ↔ Rat der Ortsgemeinde.
+- **Woran sie hängt:** an Lapointes Satz bei jedem Streit: „Wir sind zu wenige, um uns zu zerstreiten.“
+- **Stabilität:** sehr stabil.
+- **Wirkung:** ermöglicht Beschlüsse ohne Lager.
+
+**Die wirtschaftlichen Achsen.**
+
+**OW1 · Arbeit am Ring** *(rein wirtschaftlich)*
+- **Beteiligte:** Glenhaven → Glenhaven Ring GmbH: rund ein Drittel der Festangestellten, Streckenposten, Leute in Fahrerlager, Camping und Gastronomie, an Rennwochenenden Aushilfen; der Anteil des Dorfs → Kasse der Ortsgemeinde.
+- **Woran sie hängt:** an den Rennwochenenden und am Betrieb der Strecke.
+- **Stabilität:** stabil.
+- **Wirkung:** ermöglicht eine Gemeindekasse, die mehr trägt, als ein Dorf dieser Größe sonst hätte.
+
+**OW2 · Milch, Alm und Käse** *(Versorgung)*
+- **Beteiligte:** fünf Ranches → Molkerei der Höfe; Almgenossenschaft Sommerweiden → Almkäse im Keller unter dem Rathaus; Stände auf dem Wochenmarkt der Stadt.
+- **Woran sie hängt:** am Almauftrieb und am Almabtrieb am zweiten Samstag im September mit Viehscheid am Esunertosplatz.
+- **Stabilität:** sehr stabil.
+- **Wirkung:** ermöglicht Käse aus dem Kessel in der Stadt.
+
+**OW3 · Das Passbier** *(Versorgung)*
+- **Beteiligte:** Hausbrauerei Lahner → drei Lodges und Café in Glenhaven → Candlewick.
+- **Woran sie hängt:** am einzigen Bier im Tal, das nicht aus dem Kloster kommt.
+- **Stabilität:** stabil.
+- **Wirkung:** ermöglicht Glenhaven ein eigenes Getränk an den eigenen Tischen.
+
+**OW4 · Pendeln in die Stadt** *(rein wirtschaftlich)*
+- **Beteiligte:** rund zwei Drittel der Erwerbstätigen → Arbeitsplätze in der Stadt, fast alle mit der Linie 2.
+- **Woran sie hängt:** an der Linie 2 bis an den Dorfplatz und an der Landstraße.
+- **Stabilität:** stabil.
+- **Wirkung:** ermöglicht ein Dorf, das tagsüber ruhig ist und abends voll.
+
+**Der Ursprungsanker: der Vergleich von 1971.**
+- **Datum:** 1971.
+- **Was geschehen ist:** Von 1969 an blockieren die Höfe des Kessels zwei Jahre lang die Baustelle für Fahrerlager und Campingplatz, im Herbst 1970 brennen die Baumaschinen; 1971 schließen Stadt, Club und Dorf den Vergleich und gründen die Glenhaven Ring GmbH.
+- **Wer beteiligt war:** Deirdre Ó Laoghaire und die Höfe des Kessels, der Automobilclub Salzpass unter Präsident Ludwig Hartmann, die Stadt, die Ortsgemeinde.
+- **Was seither offen ist:** wer die Brandstifter von 1970 waren. *(offen)*
+
+---
+
+*(Weitere Kapitel folgen: 3.2 Neelville, 3.3 Candlewick, 4 Zwischen den Ebenen, 5 Bewusst offen gelassen.)*

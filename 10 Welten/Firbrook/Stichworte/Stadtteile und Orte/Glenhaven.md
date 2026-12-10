@@ -49,6 +49,8 @@ Wer über den Pass will oder von ihm herunterkommt, kommt durch Glenhaven.
   - [[Fuhrparkdokument_Feuerwehr#7 · Dorfwehr Glenhaven]]
 - [[Fuhrparkdokument_Rettungsdienst]]
   - [[Fuhrparkdokument_Rettungsdienst#NKTW · System Strobel Typ B · 3 Fahrzeuge · 2/84-1 · 3/84-1 · 4/84-1 · 2023 · Glenhaven, Neelville, Candlewick]]
+- [[Oeffentliches_Netz]]
+  - [[Oeffentliches_Netz#3.1 · Glenhaven]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Zu Glenhaven: am engsten]]
 - [[Themenband_Kirchen_und_Glaube]]
