@@ -108,8 +108,8 @@ Die Höfe der Stadt stehen mitten in der Unterstadt und am Rand von Kirchacker, 
 | Hof | Lage | Was er hält und macht | Fläche | Familie |
 |---|---|---|---|---|
 | **MacPherson-Hof**, Weidehof | Südwesten, jenseits der Firwater, Feldweg 1,8 km | rund 60 Hochlandrinder und Galloways, 150 Schafe und 40 Ziegen alter Rassen; Käse, Butter, Weidefleisch, Wolle; Biogasanlage für den Mist aus dem Winterstall | rund 150 ha Weide und Wiese | Alison MacPherson (58) |
-| **Munro-Hof**, Getreidehof mit Steinmühle | Nordnordosten, Feldweg 0,5 km | Waldstaudenroggen, Fahnenhafer, Dinkel und Braugerste; Mehl, Haferflocken, Bauernbrot; Mühle mit zwei Mahlgängen aus Stein | rund 405 ha Acker in der Fruchtfolge: rund 380 ha Getreide, rund 10 ha Feldgemüse, rund 15 ha Kleegras *(Entwurf)* | Allan (64) und Margaux Munro (62), Fenella Munro (36), Lachie Munro (7) |
-| **Boudreau-Hof**, Kartoffelhof | Norden, Feldweg 2,8 km zur Ategnatastraße | alte Kartoffelsorten auf rund 90 ha, Futterhafer für die Pferde der Stadt auf rund 30 ha; Pflanzkartoffeln für die Höfe und Gärten des Tals | rund 145 ha Acker in der Fruchtfolge: rund 120 ha Kartoffeln und Futterhafer, rund 10 ha Feldgemüse, rund 15 ha Kleegras *(Entwurf)* | Johanne (60) und Yves Boudreau (63), Gabin Boudreau (29), Berthe Fréchette (87) |
+| **Munro-Hof**, Getreidehof mit Steinmühle | Nordnordosten, Feldweg 0,5 km | Waldstaudenroggen, Fahnenhafer, Dinkel und Braugerste; Mehl, Haferflocken, Bauernbrot; Mühle mit zwei Mahlgängen aus Stein | rund 405 ha Acker in der Fruchtfolge: rund 380 ha Getreide, rund 10 ha Feldgemüse, rund 15 ha Kleegras | Allan (64) und Margaux Munro (62), Fenella Munro (36), Lachie Munro (7) |
+| **Boudreau-Hof**, Kartoffelhof | Norden, Feldweg 2,8 km zur Ategnatastraße | alte Kartoffelsorten auf rund 90 ha, Futterhafer für die Pferde der Stadt auf rund 30 ha; Pflanzkartoffeln für die Höfe und Gärten des Tals | rund 145 ha Acker in der Fruchtfolge: rund 120 ha Kartoffeln und Futterhafer, rund 10 ha Feldgemüse, rund 15 ha Kleegras | Johanne (60) und Yves Boudreau (63), Gabin Boudreau (29), Berthe Fréchette (87) |
 | **Lindberg-Hof**, Christbaumhof | Südsüdwesten, Feldweg 1,7 km | Weißtanne, Fichte und Nobilistanne; rund 80 Bienenvölker; Christbäume, Tannenhonig, Bienenwachskerzen | rund 30 ha Kultur | Antke (49) und Clodagh Lindberg (47), Ailbhe (16) und Daire Lindberg (12) |
 
 Die vier Einzelhöfe liegen 2 bis 2,8 km vor der Stadt an den Fluren. Jeder hat eine Hofstelle von 50 × 40 m mit Wohnhaus, Scheune und Stall und einen eigenen Feldweg zur nächsten Straße; auf jedem leben vier bis fünf Menschen, zusammen rund zwanzig. Sie gehören zur Stadt, haben aber den weitesten Weg in sie hinein. Alle vier wirtschaften biologisch, mit alten, robusten Rassen und Sorten, und alle vier stehen an jedem Markttag auf dem Hauptplatz.
@@ -377,9 +377,9 @@ Was erlegt wird, wird ganz verwertet: Das Fleisch geht an die Wirtshäuser, etwa
 |---|---|---|
 | Getreide | rund 380 ha | Munro-Hof (Kapitel 3) |
 | Kartoffeln und Futterhafer | rund 120 ha | Boudreau-Hof |
-| Gemüse | rund 35 ha | Feldgemüse in der Fruchtfolge bei Munro und Boudreau (Kohl, Möhren, Lauch, Rote Bete, Zwiebeln) rund 20 ha, je zur Hälfte *(Entwurf)*; Hof Brassard und die Gärtnereien rund 10 ha; die Höfe für sich rund 5 ha |
+| Gemüse | rund 35 ha | Feldgemüse in der Fruchtfolge bei Munro und Boudreau (Kohl, Möhren, Lauch, Rote Bete, Zwiebeln) rund 20 ha, je zur Hälfte; Hof Brassard und die Gärtnereien rund 10 ha; die Höfe für sich rund 5 ha |
 | Christbaumkultur | rund 30 ha | Lindberg-Hof |
-| Kleegras in der Fruchtfolge | rund 30 ha | Munro und Boudreau, je zur Hälfte *(Entwurf)* |
+| Kleegras in der Fruchtfolge | rund 30 ha | Munro und Boudreau, je zur Hälfte |
 | Brache und Blühstreifen | rund 5 ha | an den Feldrändern |
 
 **Gemüse und Blumen.** Lorcan Brassard baut auf einem ganzen Block Gemüse an, zieht im Frühbeet Salat, wenn draußen noch Schnee liegt, und liefert an Wirtshaus, Burgschenke und Turmcafé. Die Gärtnerei MacLean in Gartenfeld hat Gemüse, Kräuter und Tomaten aus dem Gewächshaus und einen Hofladen, in dem Peter Silie die Kräuter verkauft; die Gärtnerei Blanchard in der Fischerwiek zieht Blumen und die Kränze für die Gräber. In die Kleingärten bringt Gabin Boudreau jedes Frühjahr die Pflanzkartoffeln. Obst wächst auf den Streuobstwiesen an Höfen und Dörfern und wird zu Most, Kuchen und dem Obstbrand von Nolwenn Brun.

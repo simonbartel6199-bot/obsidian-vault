@@ -737,7 +737,7 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 **Wiebke Hansen-Feddersen (35), Försterin im Revier Stadtwald** — sucht im Sommer die Christbäume für Kathedrale, Weihnachtsmärkte und Plätze aus; ist seit einem Waldbrand in ihrem Revier bei der Feuerwehr.
 
-**Aedd Lutz (51), Revierförster im Revier Bergwald** — zeichnet im Herbst die Bäume im Schutzwald selbst aus und berät die Lawinenkommission. Sucht den großen Baum für den Brunnen auf dem Hauptplatz aus. *(Entwurf)*
+**Aedd Lutz (51), Revierförster im Revier Bergwald** — zeichnet im Herbst die Bäume im Schutzwald selbst aus und berät die Lawinenkommission. Sucht den großen Baum für den Brunnen auf dem Hauptplatz aus.
 
 ### Almen
 
@@ -1209,7 +1209,7 @@ Gebhardt hütet die Pläne, Mackenzie die Laternen, Witt die Klappläden, Eckel 
 
 **Tanja Arndt (52), Fahrerin beim Bauhof** — fährt im Winter den Räumer und streut Splitt, nie Salz, und kennt jede Straße im Viertel im Dunkeln. Wohnt in einem gelben Holzhaus am Bjarnasonweg.
 
-**Karine Ouellet (47), Schäferin** — zieht mit der Herde von Gaël Dumont über die Weiden am Rand, im Sommer mit den Schafen auf der Lärchenalm, und hilft bei den Höfen beim Scheren. Spinnt im Winter die Wolle selbst. Im Advent mit Gaël Dumont am Stand auf dem Adventsmarkt auf der Festwiese. *(Entwurf)*
+**Karine Ouellet (47), Schäferin** — zieht mit der Herde von Gaël Dumont über die Weiden am Rand, im Sommer mit den Schafen auf der Lärchenalm, und hilft bei den Höfen beim Scheren. Spinnt im Winter die Wolle selbst. Im Advent mit Gaël Dumont am Stand auf dem Adventsmarkt auf der Festwiese.
 
 **Nils Feddersen (41), Fahrradwerkstatt am Bjarnasonweg** — repariert Räder und baut im Winter Spikes auf; die Werkstatt ist ein rotes Holzhaus mit offenem Tor. Seine Familie kam vom Hang über dem Vorland.
 

@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will die alte Wassermühle der Familie am Bach, knapp zwei Kilometer vom Hof, wieder in Gang bringen
 - Nordnordosten, Feldweg 0,5 km
 - Waldstaudenroggen, Fahnenhafer, Dinkel und Braugerste; Mehl, Haferflocken, Bauernbrot; Mühle mit zwei Mahlgängen aus Stein
-- rund 405 ha Acker in der Fruchtfolge: rund 380 ha Getreide, rund 10 ha Feldgemüse, rund 15 ha Kleegras *(Entwurf)*
+- rund 405 ha Acker in der Fruchtfolge: rund 380 ha Getreide, rund 10 ha Feldgemüse, rund 15 ha Kleegras
 - (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 
 ## Verbunden mit

@@ -16,7 +16,7 @@
 |---|---|
 | **Zeitraum** | vom Fällen der großen Bäume Ende November bis Dreikönig; der Markt der Stadt vom Samstag vor dem ersten Advent bis Heiligabend um 14 Uhr |
 | **Märkte** | **Weihnachtsmarkt der Stadt** auf Hauptplatz, Zunftgasse, Isobelgasse und Litumaraplatz mit rund **60 Ständen**; **Weihnachtsmarkt am Ring** im Fahrerlager und in der Abnahmehalle mit rund **25**; **Markt am Bahnhof** mit rund **15** Buden um den Brunnen; **Adventsmarkt auf der Festwiese** in Kirchacker mit Erzeugnissen aus dem Tal; in den Dörfern kleine Märkte an den Adventswochenenden |
-| **Gäste** | rund **90.000** Übernachtungen vom Samstag vor dem ersten Advent bis Dreikönig, an den Adventswochenenden fast jedes Bett belegt *(Entwurf)*; rund **300.000** Tagesgäste, gut die Hälfte des Jahres |
+| **Gäste** | rund **90.000** Übernachtungen vom Samstag vor dem ersten Advent bis Dreikönig, an den Adventswochenenden fast jedes Bett belegt; rund **300.000** Tagesgäste, gut die Hälfte des Jahres |
 | **Saisonkräfte** | rund **700** in Hotels, Gasthäusern, Läden und an den Märkten |
 | **Licht** | seit dem ersten Advent 1900 von den Stadtwerken; das Einschalten der Lichter eröffnet den Markt |
 | **Bäume** | rund zehn große Tannen aus dem Stadtwald; die Bäume in Stuben, Läden und Hotels vom Lindberg-Hof |

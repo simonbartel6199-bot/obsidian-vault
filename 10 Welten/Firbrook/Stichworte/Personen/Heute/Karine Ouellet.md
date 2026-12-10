@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - zieht mit der Herde von Gaël Dumont über die Weiden am Rand, im Sommer mit den Schafen auf der Lärchenalm, und hilft bei den Höfen beim Scheren
 - Spinnt im Winter die Wolle selbst
-- Im Advent mit Gaël Dumont am Stand auf dem Adventsmarkt auf der Festwiese. *(Entwurf)*
+- Im Advent mit Gaël Dumont am Stand auf dem Adventsmarkt auf der Festwiese
 - Ostnordost, unter dem Lärchengipfel, ca. 2.168 m
 - rund 1.200 Schafe
 - Schafalm; die Hunde von Iolo Asselin helfen beim Auf- und Abtrieb
