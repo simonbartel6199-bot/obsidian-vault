@@ -1222,7 +1222,7 @@ nach Gefahrgutrecht, mit Ladungssicherung.
 Atemschutzgerätewart, getrennt vom persönlichen Atemschutznachweis. Er hält fest:
 Gerätenummer, Standort, Herstellungsdatum, Prüfungen, Verwendung und Auffälligkeiten.
 
-> [!info] In Firbrook *(Entwurf)*
+> [!info] In Firbrook
 > - **Wer trägt:** Jede aktive Kraft hat nach der Ausbildung den Atemschutz, ausgenommen Anwärterinnen und Anwärter in der Grundausbildung und die wenigen, denen der Körperbau den Atemschutz verwehrt. Den Lehrgang Atemschutzgeräteträger (rund 25 Stunden) gibt die Ausbildung der Stadt an der Atemschutzstrecke der Hauptwache, nach der arbeitsmedizinischen Untersuchung.
 > - **Wer zuständig ist:** Träger ist die Stadt, unterstützt von der Wehrleitung. Leiterin des Atemschutzes ist die Gruppenführerin **Aoife Murphy**; Atemschutzgerätewarte sind die beiden Gerätewarte Ilan Cohen und Svea Johansson-Berg.
 > - **Geräte:** Pressluftatmer Dräger PSS AirBoss, Vollmaske Dräger FPS 7000, Druckluftflaschen von Dräger, für Stadt und Dörfer gleich. Auf dem HLF 20 vier Pressluftatmer; Nachschub im AB Atemschutz/Strahlenschutz und im Rollcontainer Atemschutz für den GW-L mit 9 Geräten und zweimal 24 Flaschen. Jeder Pressluftatmer hat einen Notsignalgeber.

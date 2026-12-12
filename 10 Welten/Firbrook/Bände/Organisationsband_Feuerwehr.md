@@ -335,7 +335,7 @@ Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der We
 | Linus Haddad | 34 | Oberbrandmeister | Zugführer | Maschinist, Motorkettensäge, Drehleiter | ja |  |
 | Céline Marchand | 46 | Oberbrandmeisterin | Zugführerin | Motorkettensäge |  |  |
 | Simon Bartel | 27 | Brandmeister | Gruppenführer · Truppführer | Maschinist, Vorbeugender Brandschutz | *(offen)* | |
-| Aoife Murphy | 34 | Brandmeisterin | Gruppenführerin · Leiterin des Atemschutzes *(Entwurf)* | Motorkettensäge | ja |  |
+| Aoife Murphy | 34 | Brandmeisterin | Gruppenführerin · Leiterin des Atemschutzes | Motorkettensäge | ja |  |
 | Tomás Herrera | 31 | Brandmeister | Gruppenführer | Maschinist, Motorkettensäge, Bootsführer |  | Lokführer, Wechselschicht |
 | Freya Nilsson | 28 | Brandmeisterin | Gruppenführerin | Motorkettensäge | ja |  |
 | Kwame Mensah | 38 | Brandmeister | Gruppenführer |  |  |  |
@@ -344,8 +344,8 @@ Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der We
 | Hana Tanaka | 30 | Brandmeisterin | Gruppenführerin |  | ja |  |
 | Henrik Jacobsen | 27 | Brandmeister | Gruppenführer | Maschinist, Motorkettensäge, Drehleiter, Vorbeugender Brandschutz | ja |  |
 | Lucía Navarro | 33 | Brandmeisterin | Gruppenführerin | Motorkettensäge | ja |  |
-| Ilan Cohen | 44 | Hauptlöschmeister | Gerätewart · Truppführer | Maschinist, Motorkettensäge, Drehleiter, Atemschutzgerätewart *(Entwurf)* | ja |  |
-| Svea Johansson-Berg | 36 | Oberlöschmeisterin | Gerätewartin · Truppführerin | Maschinistin, Motorkettensäge, Bootsführerin, Atemschutzgerätewartin *(Entwurf)* | ja |  |
+| Ilan Cohen | 44 | Hauptlöschmeister | Gerätewart · Truppführer | Maschinist, Motorkettensäge, Drehleiter, Atemschutzgerätewart | ja |  |
+| Svea Johansson-Berg | 36 | Oberlöschmeisterin | Gerätewartin · Truppführerin | Maschinistin, Motorkettensäge, Bootsführerin, Atemschutzgerätewartin | ja |  |
 | Nikolai Orlow | 21 | Feuerwehrmann | Truppmann 2 |  | ja |  |
 | Zuri Diallo | 24 | Löschmeisterin | Truppführerin | Jugendfeuerwehrwartin, Motorkettensäge | ja |  |
 | Seán Kavanagh | 30 | Hauptfeuerwehrmann | Truppführer | Motorkettensäge |  |  |
@@ -469,7 +469,7 @@ Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der We
 | **Sanitätsdienst** | Sanitätsausbildung, rund **48 Stunden** | Hilfsorganisation | einzelne |
 | **Gefahrstoffe** (CSA-Träger) | rund **18 Stunden** | Ausbildung der Stadt | einzelne |
 | **Gerätewart**, auch Gerätewart Funk | rund **35 Stunden** | Ausbildung der Stadt | 3 |
-| **Atemschutzgerätewart** | rund **35 Stunden** | Ausbildung der Stadt | 2, die beiden Gerätewarte *(Entwurf)* |
+| **Atemschutzgerätewart** | rund **35 Stunden** | Ausbildung der Stadt | 2, die beiden Gerätewarte |
 | **Jugendfeuerwehrwart** | Jugendleiterausbildung | Jugendfeuerwehr der Stadt | 1 |
 | **Drohnenpilot** | EU-Kompetenznachweis A1/A3 und Fernpilotenzeugnis A2 als Grundlage, dazu ein Lehrgang für Einsätze mit Flugpraxis und regelmäßige Übungsflüge | Online-Prüfung, Lehrgang mit Flugpraxis, Übung im Gelände | 6 |
 | **Vorbeugender Brandschutz** *(Entwurf)* | Lehrgang für Gruppenführer, danach Fortbildung alle zwei Jahre | Landesfeuerwehrakademie | 4: Simon Bartel, Henrik Jacobsen, Maëlle Le Bihan, Jannis Brodersen; sie gehen bei der Abnahme des Weihnachtsmarkts mit und bilden Brandschutzhelfer in den Betrieben des Tals aus |
@@ -569,7 +569,7 @@ Die Wehr alarmiert nach **Einsatzstichworten** — B für Brand, TH für Technis
 
 **Lange Einsätze** ergänzt die Einsatzleitung mit AB Atemschutz/Strahlenschutz, AB Hygiene, GW-L und Verpflegung. **Der A-Dienst** kommt bei Großlagen und wenn Verwaltung, Presse oder Stadt gefragt sind; abgeholt mit einem Pool-Kommandowagen. **Fährt nur ein Fahrzeug, führt der Gruppenführer**; ab mehr als zwei Fahrzeugen kommt der C-Dienst.
 
-### Atemschutzüberwachung *(Entwurf)*
+### Atemschutzüberwachung
 
 Die Atemschutzüberwachung übernimmt eine Einsatzkraft, die keinem Trupp angehört und an der Einsatzstelle keine weitere Aufgabe hat — in der Regel der Melder oder ein Führungsassistent aus dem ELW 1.
 
@@ -820,7 +820,7 @@ Am HLF 20 gilt das Muster für alle: Die Bergsilhouette beginnt an der Tür der 
 | **Handschuhe** | Seiz Fire-Fighter Premium für Brand; Uvex HexArmor Helix 3007 für Technische Hilfe | alle |
 | **Stiefel** | Haix Fire Eagle | alle |
 | **Waldbrand** | Waldbrandmaske | Besatzungen von TLF 20/40, TLF-WB und LF 20 KatS |
-| **Atemschutz** | Pressluftatmer Dräger PSS AirBoss mit Notsignalgeber *(Entwurf)*, Vollmaske Dräger FPS 7000, Druckluftflaschen von Dräger | Atemschutzgeräteträger |
+| **Atemschutz** | Pressluftatmer Dräger PSS AirBoss mit Notsignalgeber, Vollmaske Dräger FPS 7000, Druckluftflaschen von Dräger | Atemschutzgeräteträger |
 
 ### Dienst- und Ausgehkleidung
 

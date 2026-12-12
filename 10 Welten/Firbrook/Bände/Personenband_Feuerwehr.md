@@ -87,7 +87,7 @@ Drehleiter, Wechsellader und Boot fahren nur, wer dafür eigens ausgebildet ist.
 
 **Simon Bartel (27), Gruppenführer; Brandmeister, Truppführer, Maschinist, Vorbeugender Brandschutz.** Aussehen, Beruf, Wohnort, seit wann dabei, Stufe, Helm und Eigenheit *(offen)*.
 
-**Aoife Murphy (34), Gruppenführerin, Leiterin des Atemschutzes *(Entwurf)*. Seit 2004 dabei, 22 Jahre, Stufe 1, AL·EX 019; Brandmeisterin, Motorkettensäge.** Mittelgroß und drahtig, schmales Gesicht mit hellen Augenbrauen, kurzes rötliches Haar, das im Nacken immer etwas absteht; eine Laufuhr, die sie nie abnimmt. Zahnmedizinische Fachangestellte in einer Praxis in Kirchacker, verheiratet, zwei Kinder, wohnt in Kirchacker. Zählt bei jeder Übung halblaut die Sekunden mit, auch wenn niemand gefragt hat.
+**Aoife Murphy (34), Gruppenführerin, Leiterin des Atemschutzes. Seit 2004 dabei, 22 Jahre, Stufe 1, AL·EX 019; Brandmeisterin, Motorkettensäge.** Mittelgroß und drahtig, schmales Gesicht mit hellen Augenbrauen, kurzes rötliches Haar, das im Nacken immer etwas absteht; eine Laufuhr, die sie nie abnimmt. Zahnmedizinische Fachangestellte in einer Praxis in Kirchacker, verheiratet, zwei Kinder, wohnt in Kirchacker. Zählt bei jeder Übung halblaut die Sekunden mit, auch wenn niemand gefragt hat.
 
 **Tomás Herrera (31), Gruppenführer. Seit 2013 dabei, 13 Jahre, mit 18 zur Lehre bei der Bahn in die Stadt gekommen und gleich eingetreten, AL·EX 015; Brandmeister, Maschinist, Motorkettensäge, Bootsführer.** Groß und kräftig, breites Gesicht mit dunklen Augen und einer kleinen Narbe am Kinn, Glatze aus Überzeugung, dazu ein sorgfältig gestutzter schwarzer Bart. Lokführer auf der Nebenbahn, Wechselschicht; verheiratet, ein Kind, wohnt in Gartenfeld. Kann jeden Knoten blind und mit links und bringt ihn den Neuen am liebsten im Dunkeln bei. Experte der Wehr für die Bahn; leitet im Jahreslauf die Übungen an Gleisen und Oberleitung.
 
@@ -107,9 +107,9 @@ Drehleiter, Wechsellader und Boot fahren nur, wer dafür eigens ausgebildet ist.
 
 ### Gerätewarte
 
-**Ilan Cohen (44), Gerätewart. Seit 1994 dabei, 32 Jahre, Stufe 1, AL·EX 015; Hauptlöschmeister, Truppführer, Maschinist, Motorkettensäge, Drehleiter, Atemschutzgerätewart *(Entwurf)*.** Mittelgroß und schmal, längliches Gesicht mit Dreitagebart, früh ergrautes kurzes Haar, ruhige Hände. Hausmeister der Grundschule in Kirchacker, verheiratet, wohnt in Kirchacker. Erkennt jeden Schlauch an der Nummer und weiß, wer ihn zuletzt falsch aufgerollt hat.
+**Ilan Cohen (44), Gerätewart. Seit 1994 dabei, 32 Jahre, Stufe 1, AL·EX 015; Hauptlöschmeister, Truppführer, Maschinist, Motorkettensäge, Drehleiter, Atemschutzgerätewart.** Mittelgroß und schmal, längliches Gesicht mit Dreitagebart, früh ergrautes kurzes Haar, ruhige Hände. Hausmeister der Grundschule in Kirchacker, verheiratet, wohnt in Kirchacker. Erkennt jeden Schlauch an der Nummer und weiß, wer ihn zuletzt falsch aufgerollt hat.
 
-**Svea Johansson-Berg (36), Gerätewartin. Seit 2010 dabei, 16 Jahre, mit 20, weil im Betrieb jemand fürs Gerät gesucht wurde, Stufe 1, AL·EX 019; Oberlöschmeisterin, Truppführerin, Maschinistin, Motorkettensäge, Bootsführerin, Atemschutzgerätewartin *(Entwurf)*.** Groß und kräftig, breites Gesicht mit kräftigen Brauen, kurze schwarz gefärbte Haare mit hellem Ansatz. Industriemechanikerin in Teilzeit im Umspannwerk, verheiratet, ein Kind, wohnt in Kirchacker. Klebt die Prüfplaketten so gerade, dass Cohen sie nachmisst.
+**Svea Johansson-Berg (36), Gerätewartin. Seit 2010 dabei, 16 Jahre, mit 20, weil im Betrieb jemand fürs Gerät gesucht wurde, Stufe 1, AL·EX 019; Oberlöschmeisterin, Truppführerin, Maschinistin, Motorkettensäge, Bootsführerin, Atemschutzgerätewartin.** Groß und kräftig, breites Gesicht mit kräftigen Brauen, kurze schwarz gefärbte Haare mit hellem Ansatz. Industriemechanikerin in Teilzeit im Umspannwerk, verheiratet, ein Kind, wohnt in Kirchacker. Klebt die Prüfplaketten so gerade, dass Cohen sie nachmisst.
 
 ### Weitere im harten Kern
 
