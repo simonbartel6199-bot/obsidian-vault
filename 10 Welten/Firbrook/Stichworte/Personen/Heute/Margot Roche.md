@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Tochter von Estelle Roche; lernt Tierwirtin, Fachrichtung Schäferei, und geht im Sommer mit Ivar Brun auf die Gletscheralm
 - Will einmal die Herde verdoppeln und hat das ihrem Großvater noch nicht gesagt
-- → Buch der Menschen Dörfer, Neelville. *(Entwurf)*
+- → Buch der Menschen Dörfer, Neelville
 - 3 Jahre
 - Hof Roche mit der Gletscheralm
 

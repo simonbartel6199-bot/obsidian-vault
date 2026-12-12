@@ -77,7 +77,7 @@ Die Höfe der Stadt stehen mitten in der Unterstadt und am Rand von Kirchacker, 
 
 **Morven Ducharme (58), Bäuerin** (Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)
 
-**Hugues Dion (37), Geflügelhalter** → Buch der Menschen Firbrook, Unterstadt. *(Entwurf)*
+**Hugues Dion (37), Geflügelhalter** → Buch der Menschen Firbrook, Unterstadt.
 
 **Noémie Gillis (41), Schäferin und Käserin** (Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)
 
@@ -193,7 +193,7 @@ Die fünf Höfe liegen am Ortsrand auf der besten Weide des Tals, die Matugena u
 
 **Armand Roche (74), Altbauer** (Buch der Menschen Dörfer, Neelville, Höfe)
 
-**Margot Roche (19), Auszubildende** → Buch der Menschen Dörfer, Neelville. *(Entwurf)*
+**Margot Roche (19), Auszubildende** → Buch der Menschen Dörfer, Neelville.
 
 **Aideen Lambert (36), Tierärztin** (Buch der Menschen Dörfer, Neelville, Höfe)
 

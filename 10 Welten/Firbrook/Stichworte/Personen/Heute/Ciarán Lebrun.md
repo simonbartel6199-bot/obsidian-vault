@@ -18,9 +18,9 @@ tags: [firbrook, stichwort, person, entwurf]
 45 Jahre · Pfarrer der Kirche der Unterstadt · Alte Unterstadt · Unterstadt
 
 ## Stichworte
-- → Themenband Kirchen und Glaube, Kapitel 4. *(Entwurf)*
+- → Themenband Kirchen und Glaube, Kapitel 4
 - kam vor zehn Jahren aus der Kathedrale herüber und hat gelernt, dass man in der Unterstadt erst nach der Messe im Wirtshaus erfährt, wie die Predigt war
-- Geht im April mit Treasa MacIain zum Gedenkstein und lässt sie vorbeten. *(Entwurf)*
+- Geht im April mit Treasa MacIain zum Gedenkstein und lässt sie vorbeten
 
 ## Verbunden mit
 - [[Unterstadt]] · [[Chris Tus]] · [[Fergal Daly]] · [[Nerys Bowen]] · [[Alte Unterstadt]] · [[Treasa MacIain]]

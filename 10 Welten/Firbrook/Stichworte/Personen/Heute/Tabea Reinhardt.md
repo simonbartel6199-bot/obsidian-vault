@@ -18,9 +18,9 @@ tags: [firbrook, stichwort, person, entwurf]
 37 Jahre · Pfarrerin der Feldkirche · Eannaplatz und Feldkirche · Kirchacker
 
 ## Stichworte
-- → Themenband Kirchen und Glaube, Kapitel 5. *(Entwurf)*
+- → Themenband Kirchen und Glaube, Kapitel 5
 - kam vor sechs Jahren ins Tal und predigt in der kleinsten Kirche der Stadt
-- Hält am Allerseelenabend die Andacht an den Pestgräbern und liest die Namen, die noch zu lesen sind. *(Entwurf)*
+- Hält am Allerseelenabend die Andacht an den Pestgräbern und liest die Namen, die noch zu lesen sind
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Alistair Cameron]] · [[Éamonn Kearney]] · [[Eannaplatz]] · [[Lichter an den Pestgräbern]]

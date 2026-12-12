@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 54 Jahre · Leiter der Diakoniestation im Tal · Gassen · Diakoniestation im Tal · Leiter der Diakoniestation · Neelville
 
 ## Stichworte
-- → Themenband Gesundheitsversorgung, Kapitel 6. *(Entwurf)*
+- → Themenband Gesundheitsversorgung, Kapitel 6
 - die evangelischen Gemeinden
 - Gartenfeld, Herluinstraße 54
 - rund 50

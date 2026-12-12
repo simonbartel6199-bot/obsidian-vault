@@ -939,7 +939,7 @@
   "name": "Benoît Lévesque",
   "alter": 54,
   "rolle": "Leiter der Diakoniestation im Tal",
-  "text": "→ Themenband Gesundheitsversorgung, Kapitel 6. *(Entwurf)*",
+  "text": "→ Themenband Gesundheitsversorgung, Kapitel 6.",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Gassen",
   "kopf": [
@@ -2111,7 +2111,7 @@
   "name": "Victorine Monti",
   "alter": 46,
   "rolle": "Museumsleiterin bei Amt 40",
-  "text": "→ Themenband Kultur und Medien, Kapitel 2. *(Entwurf)*",
+  "text": "→ Themenband Kultur und Medien, Kapitel 2.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Untertorstraße und Salzstraße",
   "kopf": [
@@ -4151,7 +4151,7 @@
   "name": "Eirik Momsen",
   "alter": 42,
   "rolle": "Pastor der Freien evangelischen Gemeinde",
-  "text": "→ Themenband Kirchen und Glaube, Kapitel 6. *(Entwurf)*",
+  "text": "→ Themenband Kirchen und Glaube, Kapitel 6.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Altwiek",
   "kopf": [
@@ -5922,7 +5922,7 @@
   "name": "Saga Rushworth",
   "alter": 32,
   "rolle": "Hebamme",
-  "text": "hat in fünf Jahren rund dreihundert Kinder des Tals auf die Welt geholt und schreibt jedem einen Zettel mit Datum, Uhrzeit und Wetter. Wohnt zur Miete über der Apotheke am Park und hört nachts das Telefon schon im Schlaf. *(Entwurf)*",
+  "text": "hat in fünf Jahren rund dreihundert Kinder des Tals auf die Welt geholt und schreibt jedem einen Zettel mit Datum, Uhrzeit und Wetter. Wohnt zur Miete über der Apotheke am Park und hört nachts das Telefon schon im Schlaf.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Krankenhaus und Mönchsufer",
   "kopf": [
@@ -6567,7 +6567,7 @@
   "name": "Ciarán Lebrun",
   "alter": 45,
   "rolle": "Pfarrer der Kirche der Unterstadt",
-  "text": "→ Themenband Kirchen und Glaube, Kapitel 4. *(Entwurf)*",
+  "text": "→ Themenband Kirchen und Glaube, Kapitel 4.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Alte Unterstadt",
   "kopf": [
@@ -7542,7 +7542,7 @@
   "name": "Tabea Reinhardt",
   "alter": 37,
   "rolle": "Pfarrerin der Feldkirche",
-  "text": "→ Themenband Kirchen und Glaube, Kapitel 5. *(Entwurf)*",
+  "text": "→ Themenband Kirchen und Glaube, Kapitel 5.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Eannaplatz und Feldkirche",
   "kopf": [
@@ -22673,7 +22673,7 @@
   "name": "Saga Rushworth",
   "alter": 32,
   "rolle": "Hebamme",
-  "text": "→ Buch der Menschen Firbrook, Klosterbrunn. *(Entwurf)*",
+  "text": "→ Buch der Menschen Firbrook, Klosterbrunn.",
   "band": "Themenband_Gesundheitsversorgung",
   "abschnitt": "8 · Hebammen und Geburt",
   "kopf": [
@@ -22757,7 +22757,7 @@
   "name": "Ciarán Lebrun",
   "alter": 45,
   "rolle": "Pfarrer der Kirche der Unterstadt",
-  "text": "kam vor zehn Jahren aus der Kathedrale herüber und hat gelernt, dass man in der Unterstadt erst nach der Messe im Wirtshaus erfährt, wie die Predigt war. Geht im April mit Treasa MacIain zum Gedenkstein und lässt sie vorbeten. *(Entwurf)*",
+  "text": "kam vor zehn Jahren aus der Kathedrale herüber und hat gelernt, dass man in der Unterstadt erst nach der Messe im Wirtshaus erfährt, wie die Predigt war. Geht im April mit Treasa MacIain zum Gedenkstein und lässt sie vorbeten.",
   "band": "Themenband_Kirchen_und_Glaube",
   "abschnitt": "Die Kirche der Unterstadt",
   "kopf": [
@@ -22847,7 +22847,7 @@
   "name": "Tabea Reinhardt",
   "alter": 37,
   "rolle": "Pfarrerin der Feldkirche",
-  "text": "kam vor sechs Jahren ins Tal und predigt in der kleinsten Kirche der Stadt. Hält am Allerseelenabend die Andacht an den Pestgräbern und liest die Namen, die noch zu lesen sind. *(Entwurf)*",
+  "text": "kam vor sechs Jahren ins Tal und predigt in der kleinsten Kirche der Stadt. Hält am Allerseelenabend die Andacht an den Pestgräbern und liest die Namen, die noch zu lesen sind.",
   "band": "Themenband_Kirchen_und_Glaube",
   "abschnitt": "Die Feldkirche in Kirchacker",
   "kopf": [
@@ -23027,7 +23027,7 @@
   "name": "Eirik Momsen",
   "alter": 42,
   "rolle": "Pastor der Freien evangelischen Gemeinde",
-  "text": "kam vor acht Jahren mit Frau und drei kleinen Kindern in die Wiek und wohnt im Pfarrhaus gleich neben der Kirche. Predigt kurz, damit die Kinder sitzen bleiben, und hält die Kita der Gemeinde für sein wichtigstes Amt. *(Entwurf)*",
+  "text": "kam vor acht Jahren mit Frau und drei kleinen Kindern in die Wiek und wohnt im Pfarrhaus gleich neben der Kirche. Predigt kurz, damit die Kinder sitzen bleiben, und hält die Kita der Gemeinde für sein wichtigstes Amt.",
   "band": "Themenband_Kirchen_und_Glaube",
   "abschnitt": "6 · Die Freie evangelische Gemeinde",
   "kopf": [
@@ -24178,7 +24178,7 @@
   "name": "Victorine Monti",
   "alter": 46,
   "rolle": "Museumsleiterin bei Amt 40",
-  "text": "Historikerin; hat den Roten Turm in ihrer Doktorarbeit vermessen und streitet mit dem Turmverein freundlich darüber, wer ihn besser kennt. *(Entwurf)*",
+  "text": "Historikerin; hat den Roten Turm in ihrer Doktorarbeit vermessen und streitet mit dem Turmverein freundlich darüber, wer ihn besser kennt.",
   "band": "Themenband_Kultur_und_Medien",
   "abschnitt": "2 · Museen",
   "kopf": [
@@ -25473,7 +25473,7 @@
   "name": "Hugues Dion",
   "alter": 37,
   "rolle": "Geflügelhalter",
-  "text": "→ Buch der Menschen Firbrook, Unterstadt. *(Entwurf)*",
+  "text": "→ Buch der Menschen Firbrook, Unterstadt.",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [
@@ -26103,7 +26103,7 @@
   "name": "Margot Roche",
   "alter": 19,
   "rolle": "Auszubildende",
-  "text": "→ Buch der Menschen Dörfer, Neelville. *(Entwurf)*",
+  "text": "→ Buch der Menschen Dörfer, Neelville.",
   "band": "Themenband_Land_Alm_und_Forstwirtschaft",
   "abschnitt": "Die Menschen",
   "kopf": [

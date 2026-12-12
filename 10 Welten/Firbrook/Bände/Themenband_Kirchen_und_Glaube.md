@@ -80,7 +80,7 @@ Neben der Kathedrale und der Klosterkirche hat das Bistum zwei Pfarrkirchen: die
 
 Pfarrer Dónal baute die Kirche nach dem Hochwasser von 1372 weiter oben am Hang, mit einem Zinnenturm, den man im ganzen Tal sieht. Sie ist die Kirche der alten Familien: Wer in der Unterstadt geboren ist, wird hier getauft und liegt später im Kirchhof hinter der Trockenmauer. Sonntags ist die Messe, danach geht die Gemeinde ins Wirtshaus am Dónalsplatz. Der Chor singt an Heiligabend die Christmette, im Advent das Adventssingen und zu Ostern das Hochamt.
 
-**Ciarán Lebrun (45), Pfarrer der Kirche der Unterstadt** — kam vor zehn Jahren aus der Kathedrale herüber und hat gelernt, dass man in der Unterstadt erst nach der Messe im Wirtshaus erfährt, wie die Predigt war. Geht im April mit Treasa MacIain zum Gedenkstein und lässt sie vorbeten. *(Entwurf)*
+**Ciarán Lebrun (45), Pfarrer der Kirche der Unterstadt** — kam vor zehn Jahren aus der Kathedrale herüber und hat gelernt, dass man in der Unterstadt erst nach der Messe im Wirtshaus erfährt, wie die Predigt war. Geht im April mit Treasa MacIain zum Gedenkstein und lässt sie vorbeten.
 
 ### Die Blockkirche in Glenhaven
 
@@ -127,7 +127,7 @@ Die Gärtner vor der Stadt bauten sich die Kirche selbst; Pfarrer Proinsias samm
 
 Die Bauern der Unterstadt bauten sie draußen bei ihren Feldern; bis 1885 stand sie allein auf dem Feld, dann wuchs Kirchacker um sie herum. Im Kirchhof liegen die Pestgräber von 1566 und der Feldpfarrer Eanna. Evangelisch wurde sie, weil die Gemeinde nach den Hexenprozessen von 1591 bis 1597, über die ihr Pfarrer schwieg, gegen das Handeln der katholischen Kirche protestierte, den Pfarrer absetzte und einen neuen einsetzte.
 
-**Tabea Reinhardt (37), Pfarrerin der Feldkirche** — kam vor sechs Jahren ins Tal und predigt in der kleinsten Kirche der Stadt. Hält am Allerseelenabend die Andacht an den Pestgräbern und liest die Namen, die noch zu lesen sind. *(Entwurf)*
+**Tabea Reinhardt (37), Pfarrerin der Feldkirche** — kam vor sechs Jahren ins Tal und predigt in der kleinsten Kirche der Stadt. Hält am Allerseelenabend die Andacht an den Pestgräbern und liest die Namen, die noch zu lesen sind.
 
 **Allen Chapman (68), Ältester, Vorsitz des Gemeinderats** — Bauer auf einem der letzten Höfe am Rand von Kirchacker; seine Familie sitzt seit Generationen im Gemeinderat. Erinnert in jeder Sitzung daran, dass die Bauern die Kirche gebaut haben und nicht die Stadt.
 
@@ -186,7 +186,7 @@ Die weiße Kirche am Steinarplatz (GF ST-28) baute um 1170 der Fischer Steinar, 
 
 Die Gemeinde ist jung und hat viele Familien; sonntags isst sie nach dem Gottesdienst gemeinsam, freitags ist Familienabend. Ihre Kita ist für Pastor Momsen das wichtigste Amt.
 
-**Eirik Momsen (42), Pastor der Freien evangelischen Gemeinde** — kam vor acht Jahren mit Frau und drei kleinen Kindern in die Wiek und wohnt im Pfarrhaus gleich neben der Kirche. Predigt kurz, damit die Kinder sitzen bleiben, und hält die Kita der Gemeinde für sein wichtigstes Amt. *(Entwurf)*
+**Eirik Momsen (42), Pastor der Freien evangelischen Gemeinde** — kam vor acht Jahren mit Frau und drei kleinen Kindern in die Wiek und wohnt im Pfarrhaus gleich neben der Kirche. Predigt kurz, damit die Kinder sitzen bleiben, und hält die Kita der Gemeinde für sein wichtigstes Amt.
 
 **Cari Behrens (60), Älteste, Vorsitz der Gemeindeleitung** — gehörte zu den Familien, die die Gemeinde in den 1990er-Jahren gegründet haben. Deckt bis heute vor jedem Gottesdienst den langen Tisch, denn in dieser Gemeinde isst man nach dem Gottesdienst gemeinsam, jeden Sonntag.
 

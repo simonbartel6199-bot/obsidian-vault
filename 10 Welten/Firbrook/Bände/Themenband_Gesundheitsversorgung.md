@@ -287,7 +287,7 @@ Geladen wird über Nacht an den Sitzen der Dienste; die Allradautos stehen im Wi
 
 **Die Hebammen.** Neben den Hebammen der Station arbeiten freiberufliche Hebammen in Vorsorge und Wochenbett und begleiten Geburten im Kreißsaal.
 
-**Saga Rushworth (32), Hebamme** → Buch der Menschen Firbrook, Klosterbrunn. *(Entwurf)*
+**Saga Rushworth (32), Hebamme** → Buch der Menschen Firbrook, Klosterbrunn.
 
 **Eryn Douglas (33), Hebamme** — fährt zu den Familien in der Stadt und in den Dörfern (Buch der Menschen).
 

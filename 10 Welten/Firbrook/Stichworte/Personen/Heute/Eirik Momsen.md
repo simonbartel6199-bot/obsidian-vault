@@ -18,9 +18,9 @@ tags: [firbrook, stichwort, person, entwurf]
 42 Jahre · Pastor der Freien evangelischen Gemeinde · Altwiek · Fischerwiek
 
 ## Stichworte
-- → Themenband Kirchen und Glaube, Kapitel 6. *(Entwurf)*
+- → Themenband Kirchen und Glaube, Kapitel 6
 - kam vor acht Jahren mit Frau und drei kleinen Kindern in die Wiek und wohnt im Pfarrhaus gleich neben der Kirche
-- Predigt kurz, damit die Kinder sitzen bleiben, und hält die Kita der Gemeinde für sein wichtigstes Amt. *(Entwurf)*
+- Predigt kurz, damit die Kinder sitzen bleiben, und hält die Kita der Gemeinde für sein wichtigstes Amt
 
 ## Verbunden mit
 - [[Fischerwiek]] · [[Margaret Wainwright]]

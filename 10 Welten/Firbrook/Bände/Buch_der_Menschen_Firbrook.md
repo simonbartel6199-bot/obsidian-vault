@@ -74,7 +74,7 @@ Ashworth und Pelletier grüßen sich jeden Morgen über den Platz. Cartwright st
 
 **Kieran Falk (48), Bergsportladen beim Roten Turm** — verkauft Seile, Steigeisen und Wanderkarten und weiß, welcher Weg am Salzpass gerade gesperrt ist. War zwanzig Jahre Bergführer und erzählt das jedem, der nach dem Wetter fragt, und manchem, der nicht fragt.
 
-**Victorine Monti (46), Museumsleiterin bei Amt 40** → Themenband Kultur und Medien, Kapitel 2. *(Entwurf)*
+**Victorine Monti (46), Museumsleiterin bei Amt 40** → Themenband Kultur und Medien, Kapitel 2.
 
 **Leonard Fink (60), Leiter der Stadtbibliothek** — war Lehrer für Deutsch und Geschichte an den MacCorquodale-Schulen und übernahm die Bibliothek mit fünfzig. Schreibt jeden Monat einen Zettel „Gelesen und für gut befunden“ an die Tür und führt eine Liste der Bücher, die seit 1894 nie ausgeliehen wurden.
 
@@ -481,7 +481,7 @@ Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie
 
 **Margaret Wainwright (66), Küsterin der weißen Kirche** — schließt morgens um sieben die Tür am Steinarplatz auf und abends um sieben wieder zu. Pflegt die Linden am Kirchhof wie ihren eigenen Garten und schimpft jeden Herbst über das Laub, das sie dann doch gern zusammenrecht.
 
-**Eirik Momsen (42), Pastor der Freien evangelischen Gemeinde** → Themenband Kirchen und Glaube, Kapitel 6. *(Entwurf)*
+**Eirik Momsen (42), Pastor der Freien evangelischen Gemeinde** → Themenband Kirchen und Glaube, Kapitel 6.
 
 **Ubbo Martensen (48), Bootsbau Martensen** — baut im Sommer Kanus für den Kranichsee und im Winter Schlitten. Holt jedes Jahr ein altes Boot aus einem Netzschuppen der Altwiek und richtet es umsonst her, „solange noch einer da ist, der damit fahren will“.
 
@@ -855,7 +855,7 @@ Kirkby kocht mittags bei Lennox und studiert bei Gelium, die im Klostercafé ihr
 
 **Harriet Moorhouse (34), Café am Park** — backt Scones und Kuchen ab fünf Uhr, damit um sechs, wenn der Nachtdienst endet, alles da ist. Kennt die Schichten des Krankenhauses besser als den Kalender.
 
-**Saga Rushworth (32), Hebamme** — hat in fünf Jahren rund dreihundert Kinder des Tals auf die Welt geholt und schreibt jedem einen Zettel mit Datum, Uhrzeit und Wetter. Wohnt zur Miete über der Apotheke am Park und hört nachts das Telefon schon im Schlaf. *(Entwurf)*
+**Saga Rushworth (32), Hebamme** — hat in fünf Jahren rund dreihundert Kinder des Tals auf die Welt geholt und schreibt jedem einen Zettel mit Datum, Uhrzeit und Wetter. Wohnt zur Miete über der Apotheke am Park und hört nachts das Telefon schon im Schlaf.
 
 **Julian Farley (31), Assistenzarzt in der Inneren** — kam vor zwei Jahren für ein halbes Jahr ins Tal und ist geblieben, weil er im ersten Winter mit der Luftrettung auf dem Salzpass war. Joggt nach dem Dienst am Mönchsufer und kennt jede der sechs Brücken am Klang.
 
@@ -997,7 +997,7 @@ Radcliffe, Haworth und Barker arbeiten am Friedhof, den Bentley verwaltet; Dento
 
 **Christophe Lacroix (47), Bäckerei im Speicher** — backt im Holzofen an der Stelle, an der Gráinne 1689 Brot für ihre Gasse buk, und hält ihren Brauch: Wer einmal in der Woche Holz bringt, bekommt am Samstag ein Brot umsonst. Seine Familie kam mit den Normannen ins Tal und backt seit drei Generationen in der Unterstadt. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
 
-**Ciarán Lebrun (45), Pfarrer der Kirche der Unterstadt** → Themenband Kirchen und Glaube, Kapitel 4. *(Entwurf)*
+**Ciarán Lebrun (45), Pfarrer der Kirche der Unterstadt** → Themenband Kirchen und Glaube, Kapitel 4.
 
 **Kalle Nyström (19), Lehrling in der Bäckerei** — steht um vier in der Backstube bei Christophe Lacroix und schläft nachmittags, wenn alle anderen arbeiten. Trägt samstags das Freibrot zu den Älteren, die das Holz nicht mehr selbst bringen können.
 
@@ -1207,7 +1207,7 @@ Eriksson macht das Eis, Kavanagh sagt die Tore an, Leclerc und Ferreira kochen m
 
 **Sinéad Farrell (43), Blumenladen am Kirchhof** — bindet Kränze und Gestecke und verkauft an Allerseelen die Lichter für die Pestgräber. Stellt jedes Jahr das erste Licht selbst an das Grab des Feldpfarrers Eanna.
 
-**Tabea Reinhardt (37), Pfarrerin der Feldkirche** → Themenband Kirchen und Glaube, Kapitel 5. *(Entwurf)*
+**Tabea Reinhardt (37), Pfarrerin der Feldkirche** → Themenband Kirchen und Glaube, Kapitel 5.
 
 **Laurie Atkinson (33), Friseur** — schneidet im Erdgeschoss eines Fachwerkhauses und geht einmal in der Woche ins Pflegeheim. Weiß über das Viertel fast so viel wie Rhian Llewellyn, verrät aber weniger.
 
