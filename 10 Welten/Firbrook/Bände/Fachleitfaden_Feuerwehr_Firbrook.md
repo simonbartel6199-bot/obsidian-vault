@@ -725,7 +725,7 @@ Alle ziehen sich zurück und sammeln sich am Fahrzeug. Der Einheitsführer
 zählt durch, trifft weitere Maßnahmen, meldet die Lage.
 
 > [!info] In Firbrook *(Entwurf)*
-> - **Kabinen und Besetzung:** Die LF 10 und LF 20 KatS haben Gruppenkabinen für **1/8**, das HLF 20 hat eine Staffelkabine für **1/5** (bewusst so, Ausnahmenregister 5). Ausgerückt wird mit mindestens **1/5**, bei Bedarf auch mit weniger; dann gilt die Reihenfolge oben: zuerst fehlt der Melder, dann der Schlauchtrupp.
+> - **Kabinen und Besetzung:** Die LF 10 und LF 20 KatS haben Gruppenkabinen für **1/8**, das HLF 20 hat eine Staffelkabine für **1/5** (herstellerbedingt). Ausgerückt wird mit mindestens **1/5**, bei Bedarf auch mit weniger; dann gilt die Reihenfolge oben: zuerst fehlt der Melder, dann der Schlauchtrupp.
 > - **Funktionen auf Sonderfahrzeugen:** Die DLK fahren und bedienen nur die sieben Maschinisten mit Lehrgang Maschinist Drehleiter. Rüstwagen, Wechsellader, Gerätewagen und Boot rücken mit Fahrzeugführer und Maschinist aus; wird nur ein Fahrzeug oder ein Abrollbehälter nachgefordert, alarmiert die Leitstelle nur die passenden Maschinisten, und der Wechsellader fährt bei Bedarf mit dem Maschinisten allein. Einen eigenen Springer gibt es nicht.
 > - **Handfunkgeräte nach Rolle:** .1 Fahrzeugführer, .2 Maschinist, .3 erster Trupp, .4 zweiter Trupp (Organisationsband Feuerwehr, Kapitel 12).
 > - **Rettungsdienst:** RTW und NEF stellt nicht die Feuerwehr, sondern die Malteser im Auftrag der Stadt ([[Organisationsband_Rettungsdienst]]).
