@@ -76,6 +76,7 @@ Betreibt die Rennstrecke mit Strecke, Veranstaltungen, Hotel und Restaurant im C
   - [[Terminkalender#Januar]]
   - [[Terminkalender#Mai]]
   - [[Terminkalender#Juni]]
+  - [[Terminkalender#Juli]]
   - [[Terminkalender#Dezember]]
 - [[Terminregister]]
   - [[Terminregister#Täglich]]

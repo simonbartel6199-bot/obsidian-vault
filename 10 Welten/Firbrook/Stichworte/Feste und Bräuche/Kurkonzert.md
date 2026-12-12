@@ -10,10 +10,10 @@ tags: [firbrook, stichwort, veranstaltung, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Mai bis September, sonntags — Kurkonzert im Musikpavillon · Kurpark (ST-58) · Kurverwaltung  · *fest* · für alle
+Mai bis September, sonntags — Kurkonzert im Musikpavillon · Kurpark (ST-58) · Kurdirektion  · *fest* · für alle
 
 ## Stichworte
-- Mai bis September, sonntags — Kurkonzert im Musikpavillon · Kurpark (ST-58) · Kurverwaltung  · *fest* · für alle
+- Mai bis September, sonntags — Kurkonzert im Musikpavillon · Kurpark (ST-58) · Kurdirektion  · *fest* · für alle
 - Hat die Kurkonzerte wieder an jedem Sonntag eingeführt und trinkt jeden Morgen als Erste ein Glas aus dem Brunnen im Brunnenhaus, „damit ich weiß, wovon ich rede“.
 - Der Neujahrsempfang steht im Kulturhaushalt, die Kurkonzerte im Haushalt der Kur.
 - Sonntags das Hochamt im Kloster, danach das Klostercafé; nachmittags Kurkonzert im Musikpavillon, Spaziergang am Mönchsufer oder hinauf zur Quelle.

@@ -95,7 +95,7 @@
 |---|---|---|---|---|
 | ✓ Fußball, National Football League | Saison Mitte August bis Mai, Spieltage Freitag bis Sonntag, Winterpause um Weihnachten (Ligenband) | Stadion | Firbrook Athletic 1900 | GF ST-41, SB, Vereinsbuch Fußball |
 | ✓ Derby der Pässe gegen die Kilbrannan Rovers; zum Auswärtsspiel der Sonderzug „Lantern Express“ | zweimal je Saison, ein Heim- und ein Auswärtsspiel | Stadion; Kilbrannan | Firbrook Athletic 1900, Fanabteilung | Vereinsbuch Fußball 10 |
-| ✓ American Football | gelegentlich *(offen)* | Stadion | *(offen)* | SB, SL |
+| ✓ American Football | gelegentlich *(offen)* | Stadion | Firbrook Athletic *(Entwurf)* | SB, SL |
 | ✓ Eishockey als Stadionspiel: Freiluftspiel der Candlewick Ospreys | einmal im Jahr im Februar *(Tag offen)*, mit Eisbühne auf dem Rasen | Stadion | Candlewick HC | GF ST-41, SB, Vereinsbuch Eishockey |
 | ✓ Eishockey | Hauptrunde Mitte September bis Mitte März, Playoffs bis Anfang Mai (Ligenband) | Arena | Candlewick HC (Candlewick Ospreys) | GF Arena, SL, Vereinsbuch Eishockey |
 | ✓ Handball | Saison September bis Juni, Spieltage Freitag bis Montag, Pause im Januar (Ligenband) | Arena (Frauen), Dreifeldhalle (Männer) | Firbrook HK | GF Arena, SL, Vereinsbuch Handball |
@@ -215,11 +215,11 @@
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle |
 |---|---|---|---|---|
 | ✓ Skibus | Wintersaison | Busbahnhof – Talstation Seilbahn | Verkehrsbetriebe | SB |
-| ✓ Ringstraße gesperrt | Winter | Gebirge | *(offen)* | SB |
+| ✓ Ringstraße gesperrt | Winter | Gebirge | Lawinenkommission der Stadt *(Entwurf)* | SB |
 | ✓ Eis- und Schneerennen | Winter | Rennstrecke, Eisbahn und Runde | Glenhaven Ring GmbH | BWB Rennstrecke |
 | ✓ Eislaufen für alle | Dezember bis Februar täglich | Rennstrecke, Eisbahn | Glenhaven Ring GmbH | BWB Rennstrecke |
 | ✓ Cyclocross am Ring | letzter Sonntag im Februar | Rennstrecke, Fahrerlager und Innenfeld | Radsportverein Firbrook | Buch der kleinen Vereine |
-| ✓ Eislaufen auf dem Kurparkteich | Winter, wenn das Eis trägt | Kurpark | Kurverwaltung *(offen)* | Viertelband Klosterbrunn 5 |
+| ✓ Eislaufen auf dem Kurparkteich | Winter, wenn das Eis trägt | Kurpark | Kurdirektion *(Entwurf)* | Viertelband Klosterbrunn 5 |
 | ✓ Museum Burg, Winterzeit | November bis März | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
 | ✓ Whiteout Game: ein Heimspiel, bei dem Mannschaft und ganzes Stadion in Weiß kommen; die Mannschaft spielt im Whiteout-Trikot | erstes Heimspiel im Januar | Stadion | Firbrook Athletic 1900, Fanabteilung | Vereinsbuch Fußball 3, 10 |
 | ✓ Schweigeminute für die Toten des Seilbahnunglücks von 1994 | erstes Heimspiel im Winter | Stadion | Firbrook Athletic 1900 | Vereinsbuch Fußball 2, 10 |
@@ -274,12 +274,12 @@
 | ✓ Orgelreihe | Sommer | Kathedrale | Kathedrale | BWB Kathedrale |
 | ✓ Rennen: lokale Formelserie, IMSA, WEC, GTWC, IGTC, Tourenwagen, Cuprennen, historische Rennen | Juni bis September, fast jedes Wochenende | Rennstrecke | Serien, Automobilclub Salzpass und Glenhaven Ring GmbH | BWB Rennstrecke, Rennkalender |
 | ✓ Trackdays | an den Wochentagen zwischen den Rennwochenenden, nicht in den Wochen der großen Serien und des Festivals | Rennstrecke | Betreiber, Clubs | BWB Rennstrecke, Rennkalender |
-| ✓ Musikfestival | einmal im Jahr, Ende Juli, Freitag bis Sonntag | Rennstrecke, Besucherplatz und Innenfeld | *(offen)* | BWB Rennstrecke |
+| ✓ Musikfestival | einmal im Jahr, Ende Juli, Freitag bis Sonntag | Rennstrecke, Besucherplatz und Innenfeld | Glenhaven Ring GmbH *(Entwurf)* | BWB Rennstrecke |
 | ✓ Feuerwehrfest | 2. Wochenende im Juli, Samstag und Sonntag ab 11:00 | Marktplatz | Feuerwehr | OB Fw 11 |
 | Zeltlager der Jugendfeuerwehr | eine Woche in den Sommerferien | reihum in Glenhaven, Neelville und Candlewick | Jugendfeuerwehren der Stadt und der Nachbarorte | OB Fw 8, 11 |
 | ✓ Mittsommer in der Fischerwiek: Maibäume nach nordischer Art auf den drei Grünplätzen geschmückt, Feier um die Bäume | Mittsommer, um den 21. Juni *(Tag offen)* | Fischerwiek, Grünplätze | Norden-Verein Wiek, mit den Bewohnern der Wiek | Viertelband Fischerwiek 5, Buch der kleinen Vereine |
 | ✓ Pferdeomnibus Nordtor – Kloster – Kurpark | Mai bis September, stündlich; im Advent geschlossen mit Decken und Laternen | Klosterbrunn | Roy Crabtree | Viertelband Klosterbrunn 6, 9 |
-| ✓ Kurkonzert im Musikpavillon | im Sommer jeden Sonntag | Kurpark | Kurverwaltung *(offen)* | GF ST-58, Viertelband Klosterbrunn 5 |
+| ✓ Kurkonzert im Musikpavillon | im Sommer jeden Sonntag | Kurpark | Kurdirektion *(Entwurf)* | GF ST-58, Viertelband Klosterbrunn 5 |
 | ✓ Kurpark-Lauf durch den Kurpark und über den Bannasteig zur Quelle | einmal im Jahr im Sommer *(Tag offen)* | Kurpark, Bannasteig | TV Firbrook 1848 | Viertelband Klosterbrunn 5, Buch der Menschen, Buch der kleinen Vereine |
 | ✓ Johannistag, Fest des Patrons, volles Geläut | 24. Juni | Kloster | Abtei St. Johannes | BWB Kloster |
 | ✓ Johannifeier der Malteser mit Fahrzeugsegnung und Ehrungen | um den 24. Juni, Sonntag nach dem Gottesdienst | Kirche und Rettungswache | Malteser | OB RD 11 |
@@ -304,7 +304,7 @@
 | ✓ Obsternte mit Gästen und Schulklassen | Oktober | Burg, Streuobstwiese | Burggärtner, Jugendherberge | BWB Burg 3.21 |
 | ✓ Obelisk des Brunnens abgehoben und eingelagert, danach wieder aufgesetzt | Ende November mit dem Aufstellen des Baums; zurück am letzten Samstag im Februar | Hauptplatz | Stadt, Feuerwehr | GF ST-09 |
 | ✓ Käsepreis: Bergkäse aus dem Vorland und aus dem Kessel, Jury aus der Stadt | Herbstmarkt *(Tag offen)* | Herbstmarkt *(Ort offen)* | Ehrbare Käsergilde vom Tal; Jury aus der Stadt | Geschichtsbuch 8, Stadtbuch, Buch der kleinen Vereine |
-| ✓ Erntewagenfest: der erste Erntewagen wird bekränzt durch die Stadt gefahren, seit 1817 | Herbst *(Tag offen)* | Stadt | *(offen)* | Geschichtsbuch 13, Stadtbuch, Themenband Nahverkehr 9 |
+| ✓ Erntewagenfest: der erste Erntewagen wird bekränzt durch die Stadt gefahren, seit 1817 | Herbst *(Tag offen)* | Stadt | Genossenschaft der Höfe *(Entwurf)* | Geschichtsbuch 13, Stadtbuch, Themenband Nahverkehr 9 |
 | ✓ Tag der offenen Tür der Feuerwehr | 1. Sonntag im Oktober, 10:00–17:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 11 |
 | ✓ Tag der offenen Tür im Heizkraftwerk | *(offen)* | Heizkraftwerk, Isabeaustraße 31 | Stadtwerke | OB SW 1, 8 |
 | ✓ Martinsfeuer und Martinsumzug | 11. November ab 17:00 | jährlich wechselnd Stadtplatz und Burg | Stadt; abgesichert von der Feuerwehr | OB Fw 11 |

@@ -132,7 +132,7 @@
 
 **An Spieltagen — Shuttlebusse vom Busbahnhof zu Arena und Stadion; die Festwiese als Sammelfläche, Licht in Vereinsfarben** · Busbahnhof, Stadion, Festwiese · Verkehrsbetriebe, Stadion · *lose*
 
-**Gelegentlich — American Football** · Stadion · *(offen)* · *lose*
+**Gelegentlich — American Football** · Stadion · Firbrook Athletic als Hausherr des Stadions *(Entwurf)* · *lose*
 
 **Übers Jahr — Konzerte, Theater und Messen** · Rosalie-Bouchard-Arena · Arena GmbH · *lose*
 
@@ -242,7 +242,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Mai bis September, stündlich — Pferdeomnibus Nordtor – Kloster – Kurpark** · Klosterbrunn · Roy Crabtree · *fest* · für alle
 
-**Mai bis September, sonntags — Kurkonzert im Musikpavillon** · Kurpark (ST-58) · Kurverwaltung *(offen)* · *fest* · für alle
+**Mai bis September, sonntags — Kurkonzert im Musikpavillon** · Kurpark (ST-58) · Kurdirektion *(Entwurf)* · *fest* · für alle
 
 **1. Sonntag im Mai — Gildentag der Käsergilde** · reihum auf einem Hof, abwechselnd Vorland, Kessel, Stadt · Ehrbare Käsergilde vom Tal · *formelbasiert*
 
@@ -334,7 +334,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **3. Samstag im Juli — Wegebautag** · Wege im Gebirge · Bergsteigerverein Firbrook · *formelbasiert* · für alle, die mithelfen
 
-**Letzter Freitag im Juli bis Sonntag — Musikfestival** · Rennstrecke, Besucherplatz und Innenfeld · *(offen)* · *formelbasiert* · für alle mit Karte
+**Letzter Freitag im Juli bis Sonntag — Musikfestival** · Rennstrecke, Besucherplatz und Innenfeld · Glenhaven Ring GmbH *(Entwurf)* · *formelbasiert* · für alle mit Karte
 
 **Letzter Samstag im Juli — Sommerturnier der Freizeitmannschaften** · Leichtathletik- und Breitensportstadion, Klosterbrunn · FC Klosterbrunn · *formelbasiert*
 
@@ -374,7 +374,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **4. Samstag im September, 14 Uhr — Jahreshauptübung der Feuerwehr, öffentlich** · wechselndes Objekt · Feuerwehr Firbrook · *formelbasiert* · für alle, die zuschauen
 
-**Letzter Samstag im September — Erntewagenfest, der erste Erntewagen wird bekränzt durch die Stadt gefahren** · Stadt · *(offen)* · *formelbasiert* · für alle am Weg
+**Letzter Samstag im September — Erntewagenfest, der erste Erntewagen wird bekränzt durch die Stadt gefahren** · Stadt · Genossenschaft der Höfe *(Entwurf)* · *formelbasiert* · für alle am Weg
 
 **Letzter Sonntag im September — Hüttenschluss mit Bergmesse** · Karseehütte (ST-50) · Bergsteigerverein Firbrook · *formelbasiert* · für alle
 
@@ -506,9 +506,9 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Wintersaison, bis Karsamstag — Skibus** · Busbahnhof – Talstation der Seilbahn · Verkehrsbetriebe · *lose*
 
-**Im Winter — Ringstraße gesperrt** · Gebirge · *(offen)* · *lose*
+**Im Winter — Ringstraße gesperrt** · Gebirge · Lawinenkommission der Stadt *(Entwurf)* · *lose*
 
-**Im Winter, wenn das Eis trägt — Eislaufen auf dem Kurparkteich** · Kurpark, Klosterbrunn · Kurverwaltung *(offen)* · *lose* · für alle
+**Im Winter, wenn das Eis trägt — Eislaufen auf dem Kurparkteich** · Kurpark, Klosterbrunn · Kurdirektion *(Entwurf)* · *lose* · für alle
 
 **Erstes Heimspiel im Dezember — Schweigeminute für die Toten des Seilbahnunglücks von 1994** · Stadion · Firbrook Athletic 1900 · *lose* (Band Spielpläne)
 
