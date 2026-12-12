@@ -338,10 +338,10 @@ Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der We
 | Aoife Murphy | 34 | Brandmeisterin | Gruppenführerin · Leiterin des Atemschutzes | Motorkettensäge | ja |  |
 | Tomás Herrera | 31 | Brandmeister | Gruppenführer | Maschinist, Motorkettensäge, Bootsführer |  | Lokführer, Wechselschicht |
 | Freya Nilsson | 28 | Brandmeisterin | Gruppenführerin | Motorkettensäge | ja |  |
-| Kwame Mensah | 38 | Brandmeister | Gruppenführer | Gefahrstoffe *(Entwurf)* |  |  |
+| Kwame Mensah | 38 | Brandmeister | Gruppenführer | Gefahrstoffe |  |  |
 | Maëlle Le Bihan | 26 | Brandmeisterin | Gruppenführerin | Motorkettensäge, Vorbeugender Brandschutz | ja |  |
 | Ruairi O'Sullivan | 41 | Brandmeister | Gruppenführer | Maschinist, Motorkettensäge |  |  |
-| Hana Tanaka | 30 | Brandmeisterin | Gruppenführerin · Leiterin der Gefahrstoffgruppe *(Entwurf)* | Gefahrstoffe *(Entwurf)* | ja |  |
+| Hana Tanaka | 30 | Brandmeisterin | Gruppenführerin · Leiterin der Gefahrstoffgruppe | Gefahrstoffe | ja |  |
 | Henrik Jacobsen | 27 | Brandmeister | Gruppenführer | Maschinist, Motorkettensäge, Drehleiter, Vorbeugender Brandschutz | ja |  |
 | Lucía Navarro | 33 | Brandmeisterin | Gruppenführerin | Motorkettensäge | ja |  |
 | Ilan Cohen | 44 | Hauptlöschmeister | Gerätewart · Truppführer | Maschinist, Motorkettensäge, Drehleiter, Atemschutzgerätewart | ja |  |
@@ -355,10 +355,10 @@ Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der We
 | Ivar Holm | 32 | Oberlöschmeister | Truppführer | Maschinist, Motorkettensäge, Wechsellader, Ladekran | ja |  |
 | Ngaio Parata | 22 | Hauptfeuerwehrfrau | Truppführerin | Sanitätsdienst, Motorkettensäge | ja | Ausbildung auf der Rettungswache, Schichtdienst |
 | Gwilym Pritchard | 35 | Löschmeister | Truppführer | Absturzsicherung, Motorkettensäge |  |  |
-| Marie-Claire Dumont | 31 | Hauptfeuerwehrfrau | Truppführerin | Gefahrstoffe *(Entwurf)* |  |  |
-| Jarek Kowalczyk | 25 | Hauptfeuerwehrmann | Truppführer | Motorkettensäge, Gefahrstoffe *(Entwurf)* | ja |  |
+| Marie-Claire Dumont | 31 | Hauptfeuerwehrfrau | Truppführerin | Gefahrstoffe |  |  |
+| Jarek Kowalczyk | 25 | Hauptfeuerwehrmann | Truppführer | Motorkettensäge, Gefahrstoffe | ja |  |
 | Morag MacLeod | 45 | Löschmeisterin | Truppführerin | Sanitätsdienst, Einsatznachsorge, Motorkettensäge |  |  |
-| Thabo Dlamini | 29 | Hauptfeuerwehrmann | Truppführer | Motorkettensäge, Gefahrstoffe *(Entwurf)* |  |  |
+| Thabo Dlamini | 29 | Hauptfeuerwehrmann | Truppführer | Motorkettensäge, Gefahrstoffe |  |  |
 | Pilar Ortega | 26 | Löschmeisterin | Truppführerin | Maschinistin, Motorkettensäge, Drehleiter | ja |  |
 | Callum Fraser | 33 | Löschmeister | Truppführer | Maschinist, Motorkettensäge |  |  |
 | Giulia Rossi | 48 | Hauptlöschmeisterin | Truppführerin | Maschinistin, Sanitätsdienst | ja |  |
@@ -374,7 +374,7 @@ Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der We
 |---|---|---|---|---|---|---|
 | Lena Hartwig-Sommer | 29 | Hauptfeuerwehrfrau | Truppführerin | Maschinistin, Motorkettensäge |  |  |
 | Darragh Quinn | 34 | Hauptfeuerwehrmann | Truppführer | Motorkettensäge |  |  |
-| Sakura Watanabe | 26 | Hauptfeuerwehrfrau | Truppführerin | Gefahrstoffe *(Entwurf)* | ja |  |
+| Sakura Watanabe | 26 | Hauptfeuerwehrfrau | Truppführerin | Gefahrstoffe | ja |  |
 | Malik Khalil-Becker | 31 | Oberfeuerwehrmann | Truppmann 2 | Motorkettensäge |  |  |
 | Émilie Tremblay | 24 | Hauptfeuerwehrfrau | Truppführerin | Motorkettensäge |  | Studium, außerhalb der Semesterferien |
 | Jonas Kern | 38 | Löschmeister | Truppführer | Maschinist, Motorkettensäge, Drehleiter, Ladekran |  |  |
@@ -382,7 +382,7 @@ Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der We
 | Piotr Nowak | 42 | Oberlöschmeister | Truppführer | Maschinist, Drehleiter, Motorkettensäge |  |  |
 | Maisie Campbell | 23 | Hauptfeuerwehrfrau | Truppführerin | Motorkettensäge | ja |  |
 | Mehmet Ali Demir | 45 | Löschmeister | Truppführer | Maschinist, Motorkettensäge |  |  |
-| Bryony Wright | 33 | Hauptfeuerwehrfrau | Truppführerin | Gefahrstoffe *(Entwurf)* |  |  |
+| Bryony Wright | 33 | Hauptfeuerwehrfrau | Truppführerin | Gefahrstoffe |  |  |
 | Takumi Suzuki | 28 | Löschmeister | Truppführer | Absturzsicherung, Drohnenpilot, Motorkettensäge |  | Seilbahn, in der Saison gebunden |
 | Delphine Leclerc | 36 | Löschmeisterin | Truppführerin | Sanitätsdienst, Motorkettensäge |  |  |
 | Fionn Byrne | 21 | Feuerwehrmann | Truppmann 2 | Motorkettensäge | ja |  |
@@ -390,19 +390,19 @@ Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der We
 | Daniel Kowalczyk-Schmitt | 39 | Hauptfeuerwehrmann | Truppführer | Motorkettensäge |  |  |
 | Sienna Moretti | 25 | Oberfeuerwehrfrau | Truppmann 2 |  |  |  |
 | Arjun Gupta | 35 | Löschmeister | Truppführer | Gefahrstoffe |  | Apotheke, Öffnungszeiten |
-| Merle Ahlers | 40 | Hauptfeuerwehrfrau | Truppführerin | Gefahrstoffe *(Entwurf)* |  |  |
+| Merle Ahlers | 40 | Hauptfeuerwehrfrau | Truppführerin | Gefahrstoffe |  |  |
 | Lucien Gauthier | 29 | Hauptfeuerwehrmann | Truppführer | Maschinist, Motorkettensäge, Drehleiter | ja |  |
 | Saoirse Kelly | 22 | Oberfeuerwehrfrau | Truppmann 2 | Motorkettensäge |  |  |
 | Ömer Asaf Kılıç | 32 | Löschmeister | Truppführer | Maschinist, Motorkettensäge, Bootsführer |  | Busfahrer, Schichtdienst |
-| Imogen Ashworth-Clarke | 37 | Hauptfeuerwehrfrau | Truppführerin | Gefahrstoffe *(Entwurf)* |  |  |
+| Imogen Ashworth-Clarke | 37 | Hauptfeuerwehrfrau | Truppführerin | Gefahrstoffe |  |  |
 | Oisín Walsh | 27 | Oberfeuerwehrmann | Truppmann 2 | Motorkettensäge |  |  |
-| Ji-ho Park | 30 | Oberfeuerwehrmann | Truppmann 2 | Gefahrstoffe *(Entwurf)* |  |  |
+| Ji-ho Park | 30 | Oberfeuerwehrmann | Truppmann 2 | Gefahrstoffe |  |  |
 | Aurélie Chevalier-Brandt | 44 | Löschmeisterin | Truppführerin | Sanitätsdienst, Motorkettensäge |  | Hausarztpraxis, Sprechstunde |
 | Bjarne Iversen | 24 | Hauptfeuerwehrmann | Truppführer | Maschinist, Motorkettensäge, Wechsellader |  | Landwirt, im Sommer auf dem Hof gebunden |
 | Yara Haddad | 21 | Feuerwehrfrau | Truppmann 2 |  | ja |  |
 | Gonçalo Rocha | 41 | Löschmeister | Truppführer | Maschinist, Motorkettensäge |  |  |
 | Tamsin Penrose | 29 | Oberfeuerwehrfrau | Truppmann 2 |  |  |  |
-| Dominik Arsenault | 35 | Löschmeister | Truppführer | Motorkettensäge, Gefahrstoffe *(Entwurf)* |  |  |
+| Dominik Arsenault | 35 | Löschmeister | Truppführer | Motorkettensäge, Gefahrstoffe |  |  |
 | Mila Horvat | 26 | Hauptfeuerwehrfrau | Truppführerin | Absturzsicherung, Drohnenpilotin, Motorkettensäge |  |  |
 | Ravi Sharma | 43 | Löschmeister | Truppführer | Gerätewart Funk |  |  |
 | Liv Paulsen-Wiese | 31 | Löschmeisterin | Truppführerin | Maschinistin, Bootsführerin, Motorkettensäge |  |  |
@@ -467,7 +467,7 @@ Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der We
 | **Bootsführer** | **40 Stunden** (Führer von Rettungsbooten), mit Bootsführerschein | Ausbildung der Stadt, Praxis auf dem Kranichsee | 6 |
 | **Absturzsicherung** | rund **16 Stunden** | Ausbildung der Stadt, Übung am Schlauchturm | einzelne |
 | **Sanitätsdienst** | Sanitätsausbildung, rund **48 Stunden** | Hilfsorganisation | einzelne |
-| **Gefahrstoffe** (CSA-Träger) | rund **18 Stunden** | Ausbildung der Stadt | 12, die Gefahrstoffgruppe unter Hana Tanaka *(Entwurf)* |
+| **Gefahrstoffe** (CSA-Träger) | rund **18 Stunden** | Ausbildung der Stadt | 12, die Gefahrstoffgruppe unter Hana Tanaka |
 | **Gerätewart**, auch Gerätewart Funk | rund **35 Stunden** | Ausbildung der Stadt | 3 |
 | **Atemschutzgerätewart** | rund **35 Stunden** | Ausbildung der Stadt | 2, die beiden Gerätewarte |
 | **Jugendfeuerwehrwart** | Jugendleiterausbildung | Jugendfeuerwehr der Stadt | 1 |
@@ -573,7 +573,7 @@ Die Wehr alarmiert nach **Einsatzstichworten** — B für Brand, TH für Technis
 
 Die Atemschutzüberwachung übernimmt eine Einsatzkraft, die keinem Trupp angehört und an der Einsatzstelle keine weitere Aufgabe hat — in der Regel der Melder oder ein Führungsassistent aus dem ELW 1.
 
-### Gefahrstoffeinsatz *(Entwurf)*
+### Gefahrstoffeinsatz
 
 Unter Chemikalienschutzanzug gehen nur die **zwölf** CSA-Träger der Gefahrstoffgruppe unter Hana Tanaka: ein Trupp im Gefahrenbereich, ein Sicherheitstrupp und ein Trupp zur Ablösung. Den Dekon-Platz mit dem AB Dekon besetzt eine Gruppe aus dem zweiten Abmarsch unter einer Gruppenführerin oder einem Gruppenführer. Fachberaterin ist Kathleen Garrido.
 

@@ -1391,7 +1391,7 @@ Essen und Trinken sind im Gefahren- und Übergangsbereich verboten.
   Stoffen, Witterung, warmem Duschen der Einsatzkräfte oder großen Abwassermengen; im
   Übergangsbereich
 
-> [!info] In Firbrook *(Entwurf)*
+> [!info] In Firbrook
 > - **Alarm:** Für Gefahrstoffe gibt es das Stichwort „TH U Chemie“ mit HLF 20, AB Gefahrgut/Umwelt und AB Dekon; es führt der B-Dienst. Nachgefordert werden der AB Atemschutz/Strahlenschutz und die Messkräfte des Landes ([[Organisationsband_Feuerwehr|Organisationsband Feuerwehr, Kapitel 9]]).
 > - **Wer unter Chemikalienschutzanzug geht:** nur die zwölf CSA-Träger der Gefahrstoffgruppe unter der Gruppenführerin **Hana Tanaka**, je Einsatz ein Trupp im Gefahrenbereich, ein Sicherheitstrupp und ein Trupp zur Ablösung. Den Lehrgang Gefahrstoffe (rund 18 Stunden) gibt die Ausbildung der Stadt.
 > - **Dekon:** Die Sofort-Dekon richten die ersten Kräfte vom HLF 20 ein. Den Dekon-Platz mit dem AB Dekon besetzt eine Gruppe aus dem zweiten Abmarsch unter einer Gruppenführerin oder einem Gruppenführer.
@@ -1495,6 +1495,17 @@ Tragkraftspritze.
 **Sonstiges:** BMA Brandmeldeanlage · E-St Einsatzstelle · EG, OG, DG, KG Erd-, Ober-,
 Dach-, Kellergeschoss · VU Verkehrsunfall · WGK Wassergefährdungsklasse.
 
+> [!info] In Firbrook *(Entwurf)*
+> - **Führungsassistent:** In Firbrook heißen so die beiden Kräfte im ELW 1; wer fährt, ist zugleich Führungsassistent. Es kann jede Kraft mit Sprechfunk sein. Gemeint sind nicht, wie oben, die Führungskräfte eines Stabes.
+> - **Erster und zweiter Abmarsch:** Die Wehr hat einen Löschzug. Den ersten Abmarsch besetzt Stufe 1, die Fahrzeuge, die darüber hinaus gebraucht werden, Stufe 2.
+> - **Stufe 1 und Stufe 2:** Stufe 1 sind die Aktiven der Hauptwache, die höchstens zwei Minuten von der Wache entfernt wohnen oder arbeiten; Stufe 2 sind alle übrigen. Die Wache Nordwest hat keine Stufen.
+> - **Harter, erweiterter und loser Kern:** wie eng jemand eingebunden ist; keine Einstufung der Wehr.
+> - **A-, B- und C-Dienst:** A-Dienst ist der Brandoberinspektor im Rathaus, B-Dienst die Wehrleitung, C-Dienst eine der fünf Zugführerinnen und Zugführer im Wochenwechsel. Einen EvD gibt es nicht.
+> - **Leitstelle:** Sie steht außerhalb des Tals und heißt am Funk „Leitstelle“; eine eigene ILS hat die Stadt nicht.
+> - **FEZ:** Feuerwehreinsatzzentrale im Funkraum der Hauptwache, am Funk „Florian Firbrook“, bei B 5 und Großschadenslagen besetzt.
+> - **Gefahrstoffgruppe:** die zwölf CSA-Träger unter Hana Tanaka.
+> - **Fahrzeuge der Wehr:** HLF 20, LF 10, LF 20 KatS, LF 16 (Nordwest), TLF 20/40, TLF-WB, DLK, RW-K, GW-Boot, GW-L, WLF und WLF-Kran mit Abrollbehältern, ELW 1, KdoW; die genauen Bezeichnungen und Rufnamen stehen im [[Fuhrparkdokument_Feuerwehr]].
+
 ---
 
 ## 13 · Wer führt und trägt was — die Kurzübersicht
@@ -1549,6 +1560,13 @@ jemand anderem geführt wird. Führt er selbst, trägt er die gelbe Weste.
 
 **Warum das für Geschichten nützlich ist:** An der Einsatzstelle erkennt jede Figur ohne
 ein Wort, wer führt — gelbe Weste — und wen sie ansprechen muss.
+
+> [!info] In Firbrook *(Entwurf)*
+> - **Wer führt:** Rückt ein Fahrzeug aus, führt die Gruppenführerin oder der Gruppenführer; ab mehr als zwei Fahrzeugen der C-Dienst; bei größeren Bränden und Schadenslagen der B-Dienst, Wehrleiterin **Ivy Cormier** oder ihr Stellvertreter **Rhys Okafor**; bei Großschadenslagen kommt der A-Dienst **Kofi Lindqvist** dazu.
+> - **Statt Kreisbrandmeister und Führungsstab:** Die Stadt ist kreisfrei. Bei Großschadenslagen arbeiten der Verwaltungsstab der Stadt und die Feuerwehreinsatzzentrale; die Einsatzleitung bleibt bei der Feuerwehr.
+> - **Leitstelle:** außerhalb des Tals; sie alarmiert und disponiert für die Stadt.
+> - **Kennzeichnung:** Die Wehr führt mit **Kollern** statt Westen — blau für Fahrzeug- und Gruppenführer, rot für Zugführer und C-Dienst, gelb für den B-Dienst. Westen tragen der A-Dienst, die Fachberater (rot) und die Einsatzabschnittsleiter; die Drohnenpiloten tragen Grau, ihre Leitung Dunkelblau. Am Helm ein roter Streifen für Gruppenführer, zwei für Zugführer, ein durchgehender Ring für Wehrleitung, Stellvertretung und A-Dienst ([[Organisationsband_Feuerwehr#Woran man Funktionen erkennt|Organisationsband Feuerwehr, Kapitel 12]]).
+> - **Wer trägt was:** Atemschutz fast alle Aktiven, Chemikalienschutzanzug nur die Gefahrstoffgruppe, Drehleiter nur die sieben Maschinisten Drehleiter, das Boot nur die sechs Bootsführer; getaucht wird von der Bergwacht.
 
 ---
 
