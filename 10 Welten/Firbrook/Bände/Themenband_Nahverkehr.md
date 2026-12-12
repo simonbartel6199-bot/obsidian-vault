@@ -380,7 +380,7 @@ Bei Sturm steht die Bahn still; seit 1994 gilt das ohne Ausnahme.
 
 **Winter.** Der Schnee bestimmt den Fahrplan. Ist ein Pass gesperrt, fährt der Passbus nur bis zur letzten Haltestelle davor und wendet dort. Die Straßenbahn fährt mit Schneepflügen an den Fronten der ersten Wagen am Morgen, die Fahrleitung wird an den Weichen und in den Steigungen beheizt. In einem Lawinenwinter, wenn die Pässe zu sind, ist die Bahn die Lebensader des Tals.
 
-**Verstärkerfahrten.** Zu großen Festen fahren Straßenbahn und Busse dichter, etwa zum Weihnachtsmarkt, zum Erntewagenfest und zum Turnier unter der Burg; in der Christnacht fahren die Bahnen zur Mette. Die Liste wächst mit den Festen der Stadt *(offen, Terminregister)*.
+**Verstärkerfahrten.** Zu großen Festen fahren Straßenbahn und Busse dichter, etwa zum Weihnachtsmarkt, zum Erntewagenfest und zum Turnier unter der Burg; in der Christnacht fahren die Bahnen zur Mette. Dichter fahren sie auch zu den Heimspielen im Stadion, zu den Läufen der großen Serien und zum Musikfestival am Ring. *(Entwurf)*
 
 **E-Scooter.** E-Scooter sind im ganzen Stadtgebiet verboten, auch zum Verleih; das Ordnungsamt setzt es durch (Organisationsband Stadtverwaltung).
 
