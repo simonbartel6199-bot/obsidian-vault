@@ -551,6 +551,7 @@ Die Wehr alarmiert nach **Einsatzstichworten** — B für Brand, TH für Technis
 | **B 1** | Mülltonne, Fläche klein, Pkw | LF, TLF 20/40 | — | Gruppenführer |
 | **B 2** | mehrere Pkw, Gasflasche im Freien, Bus | ELW 1, LF, TLF 20/40 | zweites LF | C-Dienst |
 | **B 3** | Gebäudebrand, Kamin, Keller, Person im Gebäude | ELW 1, LF, TLF 20/40, **DLK** | zweites LF | C-Dienst |
+| **B BMA** | Auslösung einer Brandmeldeanlage | ELW 1, LF, TLF 20/40, **DLK** | — | C-Dienst *(Entwurf)* |
 | **B 4** | Kirche, Gaststätte, Brandausweitung | wie B 3 | zweites LF, das andere Paar | B-Dienst |
 | **B 5** | Pflegeheim, Krankenhaus, Tiefgarage | wie B 3 | wie B 4, AB Atemschutz, AB Hygiene, GW-L | B-Dienst, A-Dienst |
 | **B Wald / Fläche groß** | Wald, Hang, Vegetation | LF 20 KatS, TLF 20/40, im Westen TLF-WB | LF 10 Allrad, AB Wasser, AB Waldbrand, AB Schlauch | C-Dienst |
