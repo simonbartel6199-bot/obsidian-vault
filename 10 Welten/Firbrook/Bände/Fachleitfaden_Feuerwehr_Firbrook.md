@@ -176,9 +176,10 @@ außer in echten Ausnahmefällen, und muss das dann sofort nachmelden.
 > |---|---|---|---|
 > | B 1, TH 1, TH 3 | Gruppenführer auf dem Fahrzeug | keine | A |
 > | B 2, B 3, B Wald, TH 2, TH 4, TH Person im Wasser | C-Dienst | ELW 1 mit zwei Führungsassistenten | B |
-> | B 4, TH 5/6, TH Unwetter, TH Hochwasser, TH U Chemie, S MANV | B-Dienst | ELW 1 mit zwei Führungsassistenten | B |
-> | B 5, Großschadenslage | B-Dienst, dazu der A-Dienst | ELW 1; Amt 37 beruft im Rathaus den **Verwaltungsstab** unter der Bürgermeisterin ein | *(offen)* |
+> | B 4, TH 5/6, TH Unwetter bei Flächenlage, TH Hochwasser, TH U Chemie, S MANV | B-Dienst | ELW 1 mit zwei Führungsassistenten | B |
+> | B 5, Großschadenslage | B-Dienst, dazu der A-Dienst | an der Einsatzstelle der ELW 1; im Funkraum der Hauptwache die **Feuerwehreinsatzzentrale** als rückwärtige Führungsgruppe; im Rathaus der **Verwaltungsstab** unter der Bürgermeisterin, einberufen von Amt 37 | C |
 >
+> - **Eine Führungsgruppe mit ELW 2 hat die Stadt nicht.** Ihre Aufgaben teilen sich die Feuerwehreinsatzzentrale (Verbindung, Nachforderung, Kräfte- und Lageübersicht, Einsatztagebuch) und der Verwaltungsstab; geführt wird weiter aus dem ELW 1 an der Einsatzstelle ([[Organisationsband_Feuerwehr#Führungsdienste|Organisationsband Feuerwehr, Kapitel 3]]).
 > - **Die Einsatzleitung bleibt bei der Feuerwehr**, auch wenn der Verwaltungsstab tagt; er übernimmt alles, was am Einsatz hängt ([[Organisationsband_Stadtverwaltung]]).
 > - **Der Dienstweg** läuft vom Trupp über die Gruppenführung zum C-Dienst, zum B-Dienst und zum A-Dienst. Einen Kreisbrandmeister gibt es nicht.
 
