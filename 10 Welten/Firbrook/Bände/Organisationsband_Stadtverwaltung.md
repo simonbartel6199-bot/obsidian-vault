@@ -402,7 +402,7 @@ Alle Dienstwagen sind weiß, mit dem Schriftzug **„Stadt Firbrook“** in Tann
 | **Verwaltungsstab** | Westen über der Kleidung: **Leitung des Stabes** weiß mit grünem Schriftzug, **Mitglieder des Stabes** grün mit weißem Schriftzug und ihrer Aufgabe auf dem Rücken (S 1 Personal, S 2 Lage, S 3 Einsatz, S 4 Versorgung, S 5 Presse, S 6 Kommunikation), **Verbindungsperson** zur Feuerwehr gelb |
 | **Ausweis** | jede und jeder Beschäftigte trägt im Außendienst den Dienstausweis mit Lichtbild sichtbar oder auf Verlangen |
 
-**Designdateien:** Beklebung der Streifenwagen und Ärmelabzeichen *(offen)*; das Stadtwappen als `Stadtwappen_Firbrook.svg`, Quelltext im Anhang „Grafikquellen“.
+**Designdateien:** das Stadtwappen als `Stadtwappen_Firbrook.svg`, Quelltext im Anhang „Grafikquellen“.
 
 ---
 
