@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Läuft sonntags mit der ganzen Familie den Bannasteig hinauf zur Quelle
 
 ## Verbunden mit
-- [[Klosterbrunn]]
+- [[Klosterbrunn]] · [[Bannasteig]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]

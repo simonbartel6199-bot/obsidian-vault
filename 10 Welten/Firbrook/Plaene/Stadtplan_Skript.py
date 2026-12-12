@@ -5156,6 +5156,16 @@ _kr(32.5, -37, 10, 10, P["weg"], 1, "ST-60 Westturm"); _kr(132.5, -37, 10, 10, P
 _kr(21.5, -49, 16, 12, "#cfe0e6", 1, "ST-60 Wintergarten")
 txt(_kx + 87.5, _ky + 130, "Kurpark", 14, P["schrift"])
 txt(_kx + 87.5, _ky - 50, "Kurhotel", 11, P["schrift"])
+# ---- Bannasteig und Brunnenhaus an der Quelle (Entwurf, 13.12.2026): Fußweg 3 m von der Kurstraße gegenüber dem Kurhotel
+#      durch die Felder, westlich am Waldhügel vorbei, zum Brunnenhaus (GF ST-59, Rundtempel Ø 8 m) neben den Mauerresten des ersten Klosters
+BRUNNENHAUS_QUELLE = np.array([8700.0, 4700.0])
+BANNASTEIG = _chaikin(np.array([[_kx + 87.5, _ky - 92.0], [9550.0, 8200.0], [9050.0, 6900.0], [8650.0, 5700.0], BRUNNENHAUS_QUELLE + np.array([-2.0, 6.0])]), 3)
+_bl = round(float(np.sum(np.hypot(*np.diff(BANNASTEIG, axis=0).T))))
+w(f'<path d="{poly_d(BANNASTEIG, False)}" fill="none" stroke="{P["weg"]}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 6"/><!-- Bannasteig, Fußweg 3 m, ca. {_bl} m (Entwurf) -->')
+w(f'<circle cx="{BRUNNENHAUS_QUELLE[0]:.0f}" cy="{BRUNNENHAUS_QUELLE[1]:.0f}" r="4" fill="{P["weg"]}" stroke="{P["kontur"]}" stroke-width="1"/><!-- ST-59 Brunnenhaus an der Quelle, Rundtempel Ø 8 m (Entwurf) -->')
+txt(BRUNNENHAUS_QUELLE[0] + 12, BRUNNENHAUS_QUELLE[1] + 4, "Brunnenhaus", 11, P["schrift"], anchor="start", italic=True)
+_bm = BANNASTEIG[len(BANNASTEIG) // 2]; txt(_bm[0] + 14, _bm[1], "Bannasteig", 12, P["schrift"], anchor="start", italic=True)
+print("BANNASTEIG_M", _bl)
 # Benannte Orte der Geschichte (Geschichtsbuch, Anhang „Benannte Orte“) (Entwurf)
 ORTE_GESCHICHTE = [("Witwenbühl", 17300, 9000), ("Andekamsbrücke", 20300, 10300), ("Grenzsteine des Moritasgos", 18000, 16000),
     ("Galgenalm", 18500, 15600), ("Mauerreste des ersten Klosters", 8600, 4600), ("Ruine des Schwarzen Turms", 3000, 7900),

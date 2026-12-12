@@ -56,7 +56,7 @@ tags: [welt, firbrook]
 | `Stichworte/Organisationen` | 16 |  |
 | `Stichworte/Personen` | 1509 | [[Personen.base]] |
 | `Stichworte/Stadtteile und Orte` | 27 |  |
-| `Stichworte/Straßen und Plätze` | 136 | [[Straßen und Plätze.base]] |
+| `Stichworte/Straßen und Plätze` | 137 | [[Straßen und Plätze.base]] |
 | `Stichworte/Vereine und Ligen` | 5 |  |
 
 ## Bände

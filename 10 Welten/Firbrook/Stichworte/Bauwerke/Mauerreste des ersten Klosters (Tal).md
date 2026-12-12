@@ -34,4 +34,5 @@ Reste des Klosters am Hang, nach der Lawine von 1094 aufgegeben
   - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#Um 990 · Das Kloster am Hang]]
+  - [[Viertelband_Nordwest#Das Brunnenhaus an der Quelle]]
   - [[Viertelband_Nordwest#Nach Westen und Norden: das Außengebiet und die Quelle]]
