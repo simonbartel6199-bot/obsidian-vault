@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kühe (Pinzgauer), Pferde, Schafe
 
 ## Verbunden mit
-- [[Kirchacker]]
+- [[Kirchacker]] · [[Stuart Paterson]] · [[Gebhardtring]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

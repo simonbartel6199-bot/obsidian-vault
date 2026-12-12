@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Försterin im Nationalpark; mit Rüde Tam
 
 ## Verbunden mit
-- [[Bergwacht]]
+- [[Bergwacht]] · [[Nationalpark]]
 
 ## Fundstellen
 - [[Organisationsband_Bergwacht#Benannte Personen]]

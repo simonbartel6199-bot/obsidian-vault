@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ziegen, Ziegenkäse, Hofladen
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Karine Ouellet]]
+- [[Kirchacker]] · [[Karine Ouellet]] · [[Gebhardtring]] · [[Muirnes Trift]] · [[Weihnachtsmarkt der Stadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

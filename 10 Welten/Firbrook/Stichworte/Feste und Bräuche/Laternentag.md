@@ -1,5 +1,6 @@
 ---
 typ: fest
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Organisationsband_Polizei", "Terminkalender"]
@@ -17,7 +18,7 @@ Gerichtet werden beide von der Wache selbst: Die Laterne putzt sie am Laternenta
 - Samstag nach Ostern — Laternentag der Polizeiinspektion, die blaue Laterne wird geputzt und wieder aufgehängt · Polizeiinspektion, Ategnatastraße 2 · Polizeiinspektion · *beweglich* · für alle
 
 ## Verbunden mit
-- [[Polizeiinspektion]]
+- [[Polizeiinspektion]] · [[Ategnatastraße]]
 
 ## Fundstellen
 - [[Terminregister]]

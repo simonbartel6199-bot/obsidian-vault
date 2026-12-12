@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt jede Laterne im Viertel und meldet der Stadt, wenn eine flackert
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Claude Eckel]] · [[Gero Witt]]
+- [[Kirchacker]] · [[Claude Eckel]] · [[Gero Witt]] · [[Konrad Gebhardt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]

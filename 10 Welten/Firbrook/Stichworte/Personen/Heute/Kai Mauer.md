@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Arbeitet oft mit Toby Haworth zusammen
 
 ## Verbunden mit
-- [[Klosterbrunn]]
+- [[Klosterbrunn]] · [[Toby Haworth]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]

@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will einmal einen Tourenwagen testen
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Salzpass]] · [[Glenhaven]] · [[Rennen auf der Rennstrecke]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]

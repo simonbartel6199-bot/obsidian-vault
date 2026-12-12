@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Führt den Stammtisch der Feuerwehrleute im Wirtshaus am Eannaplatz
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]]
+- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Eannaplatz]]
 
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine#Stammtisch der Feuerwehrleute]]

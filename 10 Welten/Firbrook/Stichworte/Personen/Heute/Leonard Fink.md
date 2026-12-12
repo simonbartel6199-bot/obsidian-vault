@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Buch der Menschen Firbrooks, Neustadt
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[Untertorstraße]] · [[Salzstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]

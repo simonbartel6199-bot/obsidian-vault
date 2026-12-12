@@ -30,7 +30,7 @@ Baujahre um 1170 · weiß gekalkte Landkirche mit Treppengiebeln, passend zu den
 - Kirchhof: ringsum eine niedrige, weiß gekalkte Mauer mit Ziegelabdeckung und zwei Pforten, innen eine Reihe Linden.
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Ulf Breitschulter]]
+- [[Fischerwiek]] · [[Ulf Breitschulter]] · [[Steinarplatz]] · [[Firwater]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

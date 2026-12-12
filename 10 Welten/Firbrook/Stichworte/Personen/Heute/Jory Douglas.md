@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kap. 3
 
 ## Verbunden mit
-- [[Stadtwerke]]
+- [[Stadtwerke]] · [[Kurpark-Lauf]]
 
 ## Fundstellen
 - [[Organisationsband_Stadtwerke#Führung und Vertretung]]

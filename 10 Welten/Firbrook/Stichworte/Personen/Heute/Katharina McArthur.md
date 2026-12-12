@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schwimmt an ihren freien Morgen im Hallenbad an der Unterstadt
 
 ## Verbunden mit
-- [[Polizeiinspektion]]
+- [[Polizeiinspektion]] · [[Kirchacker]] · [[Mara Kennedy]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Wach- und Streifendienst]]

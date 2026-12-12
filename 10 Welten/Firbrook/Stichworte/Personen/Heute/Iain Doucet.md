@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Blandovikastraße (GF DK-07)
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Bryony Mercer]] · [[Fiona Landry]]
+- [[Glenhaven]] · [[Bryony Mercer]] · [[Fiona Landry]] · [[Gasthäuser mit Frühstückspension (Glenhaven)]] · [[Blandovikastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]

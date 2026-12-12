@@ -23,7 +23,7 @@ Am Ostrand Stadion und Festwiese mit dem Monument der Totenmatten.
 - Die Hauptwache (ST-42) am Aubry-Ring, Beaux-Arts mit Backstein-Neugotik und Uhrenturm; das Stadion (ST-41) am Ostrand mit Kalksteinarkaden, Atrium aus rotem Sandstein, Glasfront und Tragmasten; das Monument (ST-56) auf der Festwiese, ein offener gotischer Turm mit Reiter; die Feldkirche (ST-43), romanisch und weiß verputzt.
 
 ## Verbunden mit
-- [[Kirchacker]]
+- [[Kirchacker]] · [[Monument der Totenmatten (Kirchacker)]] · [[Senovirastraße]] · [[Unterstadt]] · [[Isabeaustraße]] · [[Gartenfeld]] · [[Glenhaven]] · [[Aubry-Ring]] · [[Leopold Malet]]
 
 ## Fundstellen
 - [[Viertelband_Ost]]

@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - repariert jedes kaputte Spielzeug in seiner Werkstatt im Keller
 
 ## Verbunden mit
-- 
+- [[Fischerwiek]] · [[Lara MacIntyre]]
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

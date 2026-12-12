@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Altbäuerin; stand 1969 mit ihren Kühen auf der Zufahrt und unterschrieb 1971 als Letzte
 
 ## Verbunden mit
-- [[Glenhaven]]
+- [[Glenhaven]] · [[Áine Ó Laoghaire]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

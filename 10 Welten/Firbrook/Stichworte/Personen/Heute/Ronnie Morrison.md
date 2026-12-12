@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fährt Ski, seit er laufen kann, und ist am Wochenende oft an der Seilbahn
 
 ## Verbunden mit
-- [[Polizeiinspektion]]
+- [[Polizeiinspektion]] · [[Johannes Doucet]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Verkehrspolizei]]

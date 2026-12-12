@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01135
 welt: "[[Firbrook]]"
 aliases: ["Hauptmann Aymeric", "FB-P-01135"]

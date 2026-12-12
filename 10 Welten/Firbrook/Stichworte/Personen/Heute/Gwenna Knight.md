@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Läuft beim Silvesterlauf auf dem Bootsweg mit, in Uniformjacke
 
 ## Verbunden mit
-- [[Polizeiinspektion]]
+- [[Polizeiinspektion]] · [[Gartenfeld]] · [[Fischerwiek]] · [[Bootsweg]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Bezirksdienst]]

@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spielt in einer Band in der Unterstadt Bass und schreibt die Setlist auf die Rückseite alter Vernehmungsbögen
 
 ## Verbunden mit
-- [[Polizeiinspektion]]
+- [[Polizeiinspektion]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Kriminalpolizei]]

@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ist am Werk etwas gebrochen, holt er Geoffrey Wynn aus der Köhlergasse
 
 ## Verbunden mit
-- [[Neustadt]] · [[Udo Hagedorn]]
+- [[Neustadt]] · [[Udo Hagedorn]] · [[Hauptplatz]] · [[Geoffrey Wynn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

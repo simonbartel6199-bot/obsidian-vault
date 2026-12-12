@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ihre Urgroßeltern kamen aus Übersee nach Candlewick; sie kam vor fünf Jahren hinunter in die Unterstadt und blieb wegen der Küche
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Mathis Barbier]] · [[Sandrine Collet]]
+- [[Unterstadt]] · [[Mathis Barbier]] · [[Sandrine Collet]] · [[Burgweg]] · [[Candlewick]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

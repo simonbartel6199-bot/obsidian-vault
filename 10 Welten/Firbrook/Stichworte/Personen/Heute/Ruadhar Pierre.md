@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schichtleiter in der Netzleitstelle
 
 ## Verbunden mit
-- [[Stadtwerke]] · [[Carlotta Babineau]] · [[Floyd Wahl]] · [[Mona Berger]]
+- [[Stadtwerke]] · [[Carlotta Babineau]] · [[Floyd Wahl]] · [[Mona Berger]] · [[Damaris Desmarais]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bei den Stadtwerken]]

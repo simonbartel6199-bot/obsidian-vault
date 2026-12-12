@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Barbarazweige schneiden und mitnehmen
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Amara Traoré]] · [[Lachlan McLaren]] · [[Peter Silie]]
+- [[Gartenfeld]] · [[Amara Traoré]] · [[Lachlan McLaren]] · [[Peter Silie]] · [[Wohngebiet am Rand (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - NKTW Glenhaven
 
 ## Verbunden mit
-- [[Rettungsdienst der Stadt]]
+- [[Rettungsdienst der Stadt]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Organisationsband_Rettungsdienst#Aufstellung]]

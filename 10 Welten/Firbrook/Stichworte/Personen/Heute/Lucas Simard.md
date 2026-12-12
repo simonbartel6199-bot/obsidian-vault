@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat sein Schülerpraktikum an der Ategnatastraße gemacht und ist dabei mit Kevin Logan Streife gefahren; seitdem fragt Logan nach jedem Heimspiel, wie es am Tor war
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Polizeiinspektion]] · [[Alan Crawford]] · [[Dale Gallant]] · [[Jake Ellison]] · [[Maja Thomson]]
+- [[Kirchacker]] · [[Polizeiinspektion]] · [[Alan Crawford]] · [[Dale Gallant]] · [[Jake Ellison]] · [[Maja Thomson]] · [[Ategnatastraße]] · [[Kevin Logan]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]

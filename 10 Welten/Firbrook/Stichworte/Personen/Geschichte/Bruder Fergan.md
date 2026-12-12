@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00039
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00039"]
@@ -19,7 +20,7 @@ Den neuen Stil bringt Bruder Fergan aus der Unterstadt mit, der erste keltische 
 - Den neuen Stil bringt Bruder Fergan aus der Unterstadt mit, der erste keltische Bruder, der im Kloster etwas zu sagen hat.
 
 ## Verbunden mit
-- 
+- [[Unterstadt]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Kloster#Der Bau in Etappen]]

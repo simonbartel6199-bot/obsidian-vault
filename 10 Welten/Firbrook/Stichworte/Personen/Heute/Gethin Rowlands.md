@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ortsbürgermeister, fraktionslos; Doppelrolle: Schreiner an der Main Street, der die Galerien und Scheinfassaden repariert; unterbricht die Ratssitzung, solange draußen der Passbus hält
 
 ## Verbunden mit
-- [[Candlewick]]
+- [[Candlewick]] · [[Main Street]]
 
 ## Fundstellen
 - [[Oeffentliches_Netz#3.3 · Candlewick]]

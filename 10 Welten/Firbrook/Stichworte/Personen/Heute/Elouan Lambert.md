@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Dörfer, Neelville, Höfe)
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Torin Lambert]] · [[Almauftrieb]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

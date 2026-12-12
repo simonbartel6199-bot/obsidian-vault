@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Elektriker
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Stadtwerke]]
+- [[Glenhaven]] · [[Stadtwerke]] · [[Isabeaustraße]] · [[Blandovikastraße]] · [[Ailbhe Rowe]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hintergassen]]

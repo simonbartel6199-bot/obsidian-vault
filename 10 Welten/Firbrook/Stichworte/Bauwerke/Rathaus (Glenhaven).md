@@ -28,7 +28,7 @@ Baujahr um 1935 · Rustikalstil, Feldstein und Rundholz · Glenhaven, Nordseite 
 - Zierrat: geschnitzte Holzlettern über dem Portal, Laternen aus Schmiedeeisen am Vorbau, Fahnenmast vor dem Haus, Blumenkästen an allen Fenstern.
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Malvina Ó Dubhghaill]]
+- [[Glenhaven]] · [[Malvina Ó Dubhghaill]] · [[Blandovikastraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

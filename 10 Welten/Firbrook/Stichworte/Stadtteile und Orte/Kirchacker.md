@@ -1,6 +1,5 @@
 ---
 typ: viertel
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Achadh na Cille", "Ost"]
 liegt_in: "[[Firbrook]]"

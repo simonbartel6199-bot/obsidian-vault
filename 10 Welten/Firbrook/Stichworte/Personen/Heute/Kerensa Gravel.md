@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - geht jeden ersten Montag im Monat mit den Rangern hinaus, statt im Büro zu sitzen; kennt die Zahl der Gämsen im Park auf das Tier genau
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook]]
+- [[Stadtverwaltung Firbrook]] · [[Nationalpark]]
 
 ## Fundstellen
 - [[Organisationsband_Stadtverwaltung#Führung]]

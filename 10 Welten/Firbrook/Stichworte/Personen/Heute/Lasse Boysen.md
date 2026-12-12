@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - beweglich, fängt jeden Ball
 
 ## Verbunden mit
-- [[Firbrook HK]]
+- [[Firbrook HK]] · [[Neelville]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kader]]

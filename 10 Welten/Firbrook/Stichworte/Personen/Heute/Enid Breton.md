@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Privatfahrer, Firbrook
 
 ## Verbunden mit
-- 
+- [[Rennen auf der Rennstrecke]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Motorsport]]

@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - leitet die Verwaltung (Buch der Menschen Firbrook)
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Polizeiinspektion]] · [[Ailsa Kowalczyk]] · [[Stéphane Morel]] · [[Werner G. Fahr]]
+- [[Unterstadt]] · [[Polizeiinspektion]] · [[Ailsa Kowalczyk]] · [[Stéphane Morel]] · [[Werner G. Fahr]] · [[Ategnatastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

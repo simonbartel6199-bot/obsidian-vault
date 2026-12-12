@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Dörfer, Neelville, Höfe)
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Ivar Brun]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

@@ -1,6 +1,5 @@
 ---
 typ: viertel
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Tobar nam Manach", "Nordwest"]
 liegt_in: "[[Firbrook]]"

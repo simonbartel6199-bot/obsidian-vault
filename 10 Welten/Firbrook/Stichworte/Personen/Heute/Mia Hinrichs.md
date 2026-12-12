@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Linkshänderin, wirft aus dem Stand
 
 ## Verbunden mit
-- [[Firbrook HK]]
+- [[Firbrook HK]] · [[Gartenfeld]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kapitel 8 · Die Frauen: Kader]]

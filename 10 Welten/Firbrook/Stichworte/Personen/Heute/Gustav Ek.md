@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - untersetzt, rotes Gesicht, weißer Bart; Rentner, früher Hausmeister im Kloster, putzt die Motorspritze mit, wann immer Kaja Nyström ihn lässt
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Kaja Nyström]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#Loser Kern]]

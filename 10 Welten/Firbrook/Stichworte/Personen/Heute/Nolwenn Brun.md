@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Dörfer, Neelville, Höfe)
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Ivar Brun]] · [[Mireille Vidal]] · [[Burgfest in Caisteal Nèill]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

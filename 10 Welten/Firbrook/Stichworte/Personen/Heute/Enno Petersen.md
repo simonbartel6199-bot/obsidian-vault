@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - läuft jeden Gegenstoß
 
 ## Verbunden mit
-- [[Firbrook HK]]
+- [[Firbrook HK]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kader]]

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stadt; zugleich Hundestaffel der Bergwacht
 
 ## Verbunden mit
-- [[Bergwacht]]
+- [[Bergwacht]] · [[Isla]]
 
 ## Fundstellen
 - [[Organisationsband_Bergwacht#Benannte Personen]]

@@ -34,7 +34,7 @@ Baujahre 1920er, Ausbau 2000er · Bau in Form eines Rechtecks mit gerundeten Eck
 - Fassade: Ringsum läuft heller Kalkstein über dem Stahlbeton, in einer Reihe hoher Rundbogenarkaden über die ganze Höhe, die der Form des Stadions folgt.
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Firbrook Athletic 1900]] · [[Alan Crawford]] · [[Albert Peverel]] · [[Leopold Malet]]
+- [[Kirchacker]] · [[Firbrook Athletic 1900]] · [[Alan Crawford]] · [[Albert Peverel]] · [[Leopold Malet]] · [[Maletstraße]] · [[St.-Patrick's-Spiel]] · [[Weihnachtsspiel]] · [[Whiteout Game]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

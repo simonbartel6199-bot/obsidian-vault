@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Blandovika Motorsport, Glenhaven
 
 ## Verbunden mit
-- 
+- [[Blandovika]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Motorsport]]

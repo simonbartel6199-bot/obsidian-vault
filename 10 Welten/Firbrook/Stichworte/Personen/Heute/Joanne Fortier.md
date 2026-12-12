@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - warm, laut, kennt jedes Kind im Nachwuchs beim Namen
 
 ## Verbunden mit
-- [[Candlewick HC]]
+- [[Candlewick HC]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Vereinsbuch_Eishockey#Kapitel 6 · Präsidium und Vorstand]]

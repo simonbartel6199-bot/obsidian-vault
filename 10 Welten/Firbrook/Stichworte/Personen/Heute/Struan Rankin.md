@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - kopfballstark, Sohn eines Fahrdienstleiters; der Mann aus dem Tal neben dem Kapitän
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]]
+- [[Firbrook Athletic 1900]] · [[Kirchacker]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Kader der Saison]]

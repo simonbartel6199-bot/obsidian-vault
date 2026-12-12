@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - lernt bei Sandrine Collet
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Maude Gingras]] · [[Sandrine Collet]]
+- [[Unterstadt]] · [[Maude Gingras]] · [[Sandrine Collet]] · [[Burgweg]] · [[Sonnenfeuer]] · [[Dónalsplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

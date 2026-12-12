@@ -32,7 +32,7 @@ Baujahre 1500–1900, auf Höfen seit um 280 · Bergdorf nordamerikanischer Art,
 - An der Ausfahrt zur Passstraße: die letzten Häuser zum Hang hin mit hochgemauertem Sockel aus Feldstein.
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Senovira]] · [[Kirche mit Kirchhof (Glenhaven)]] · [[Gasthäuser mit Frühstückspension (Glenhaven)]]
+- [[Glenhaven]] · [[Senovira]] · [[Kirche mit Kirchhof (Glenhaven)]] · [[Gasthäuser mit Frühstückspension (Glenhaven)]] · [[Die Gründung (Epoche)]] · [[Pilgrims Pass]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

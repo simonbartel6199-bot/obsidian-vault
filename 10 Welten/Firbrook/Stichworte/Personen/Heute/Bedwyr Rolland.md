@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Geht in zwei Jahren in Rente
 
 ## Verbunden mit
-- [[Firbrooker Verkehrsbetriebe]]
+- [[Firbrooker Verkehrsbetriebe]] · [[Colm Ó Maolagáin]]
 
 ## Fundstellen
 - [[Organisationsband_Bergbahnen#6 · Personal]]

@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Markt am Bahnhof
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Lindsay Gray]] · [[Mila Kowalski]] · [[Thilo Beck]]
+- [[Gartenfeld]] · [[Lindsay Gray]] · [[Mila Kowalski]] · [[Thilo Beck]] · [[Wohngebiet am Rand (Gartenfeld)]] · [[Proinsiasplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Patrice McNamara (57)
 
 ## Verbunden mit
-- 
+- [[Dr. Patrice McNamara]]
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

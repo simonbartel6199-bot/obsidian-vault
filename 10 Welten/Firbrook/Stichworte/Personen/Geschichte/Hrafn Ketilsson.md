@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00114
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00114"]
@@ -23,7 +24,7 @@ Der Rabe: Hrafn Ketilsson überfällt das Tal Winter für Winter, am schwersten 
 - Hrafn Ketilsson überfällt das Tal Winter für Winter, und das Vorland trifft es am schwersten, weil es offen am Talausgang liegt.
 
 ## Verbunden mit
-- [[Polizeiinspektion]]
+- [[Polizeiinspektion]] · [[Vorland]] · [[Pilgrims Pass]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Zeitleiste]]

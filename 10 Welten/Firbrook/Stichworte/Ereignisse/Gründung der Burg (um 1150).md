@@ -22,7 +22,7 @@ Gründung der Burg: Der Fürst zieht vom Turm auf den Burghügel und baut Bergfr
 - Nach ihm heißt das Dorf im Vorland seitdem Neelville.
 
 ## Verbunden mit
-- Epoche: [[Die Normannen (Epoche)]]
+- Epoche: [[Die Normannen (Epoche)]] · [[Vorland]] · [[Neelville]]
 - Personen: [[Néel]] · [[Tancrède]]
 
 ## Fundstellen

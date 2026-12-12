@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Apotheke am Park, Ó-Ceallaigh-Straße 32
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Klosterbrunn]] · [[Ó-Ceallaigh-Straße]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Wache Nordwest · harter Kern]]

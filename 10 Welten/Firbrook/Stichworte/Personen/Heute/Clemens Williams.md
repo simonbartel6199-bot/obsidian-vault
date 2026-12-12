@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wade Giesbrecht (39)
 
 ## Verbunden mit
-- 
+- [[Wade Giesbrecht]]
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

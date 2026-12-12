@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will Streckenposten werden und übt das Fahnenschwenken mit einem Geschirrtuch
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Síle Parsons]]
+- [[Glenhaven]] · [[Síle Parsons]] · [[Blandovikastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat das Skelett im Übungszimmer „Nuala“ getauft
 
 ## Verbunden mit
-- 
+- [[Nuala]]
 
 ## Fundstellen
 - [[Themenband_Bildung#4 · Berufliche Bildung]]

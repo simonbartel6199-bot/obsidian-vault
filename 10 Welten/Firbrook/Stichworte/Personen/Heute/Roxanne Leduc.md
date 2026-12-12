@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Jungpferde hinauf, Stuten und Arbeitspferde bleiben unten
 
 ## Verbunden mit
-- [[Glenhaven]]
+- [[Glenhaven]] · [[Klosterbrunn]] · [[Roy Crabtree]] · [[Bláithín Tessier]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

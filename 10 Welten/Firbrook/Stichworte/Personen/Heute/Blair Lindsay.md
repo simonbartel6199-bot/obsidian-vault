@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Atelier offen, die Kinder malen Sterne für die Fenster
 
 ## Verbunden mit
-- [[Neustadt]] · [[Antoine Avril]] · [[Dylan Griffiths]]
+- [[Neustadt]] · [[Antoine Avril]] · [[Dylan Griffiths]] · [[Speicherufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]

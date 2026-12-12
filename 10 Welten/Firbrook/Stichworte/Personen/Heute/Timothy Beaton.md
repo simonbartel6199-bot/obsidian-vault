@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Maria Llewellyn (40)
 
 ## Verbunden mit
-- 
+- [[Maria Llewellyn]]
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

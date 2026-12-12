@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schraubt mit Thorne Johnstone an dessen Motorrad von 1962 und hat ihm versprochen, nie etwas dazu zu sagen
 
 ## Verbunden mit
-- [[Polizeiinspektion]]
+- [[Polizeiinspektion]] · [[Thorne Johnstone]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Verkehrspolizei]]

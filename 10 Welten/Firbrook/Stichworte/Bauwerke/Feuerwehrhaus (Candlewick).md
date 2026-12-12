@@ -30,7 +30,7 @@ Baujahr 1893 · Backsteinbau im Stil der Main Street, gelber Backstein mit Kalks
 - Zierrat: rote Laternen am Tor, eine Sirene auf dem Dach, an der Seitenwand ein gemaltes Wappen der Löschgruppe: in Schwarz eine goldene Grubenlampe zwischen zwei gekreuzten silbernen Beilen; im Advent ein Kranz über dem Tor und Lichter am Türmchen.
 
 ## Verbunden mit
-- [[Candlewick]] · [[Freiwillige Feuerwehr Candlewick]] · [[Clyde McNab]]
+- [[Candlewick]] · [[Freiwillige Feuerwehr Candlewick]] · [[Clyde McNab]] · [[Main Street]] · [[Fenwick Square]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

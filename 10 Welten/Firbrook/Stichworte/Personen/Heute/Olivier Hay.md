@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Singt im Advent mit seinen Kindern die Lieder des Luciafests mit, obwohl er den Text nie ganz kann
 
 ## Verbunden mit
-- [[Polizeiinspektion]]
+- [[Polizeiinspektion]] · [[Giles Coady]] · [[Derby der Pässe]] · [[Neustadt]] · [[Sonnenfeuer]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Führungsgruppe]]

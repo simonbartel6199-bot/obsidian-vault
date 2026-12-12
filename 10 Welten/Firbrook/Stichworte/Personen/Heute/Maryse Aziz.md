@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Möchte, dass die Filialen in den Dörfern bleiben, solange sie im Vorstand sitzt
 
 ## Verbunden mit
-- [[Neustadt]] · [[Kyla Rhys]]
+- [[Neustadt]] · [[Kyla Rhys]] · [[Firglen]] · [[Hauptplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

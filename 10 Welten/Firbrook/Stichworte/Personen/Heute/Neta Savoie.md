@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - kocht im Herbst die Suppe aus der Ernte der Beete und lässt jedes Kind einmal umrühren
 
 ## Verbunden mit
-- 
+- [[Gartenfeld]] · [[Gaëlle Whelan]]
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

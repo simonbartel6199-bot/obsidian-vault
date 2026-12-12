@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Läuft jedes Jahr beim Kurpark-Lauf mit und gewinnt in seiner Altersklasse
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Al Arm]] · [[Gary Langley]] · [[Pippa Worthington]]
+- [[Klosterbrunn]] · [[Al Arm]] · [[Gary Langley]] · [[Pippa Worthington]] · [[Kurpark-Lauf]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kurviertel]]

@@ -30,7 +30,7 @@ Baujahr 1897 · alpenländisch, gemauertes Erdgeschoss und Blockbau-Obergeschoss
 - Zierrat: über den Toren ein gemaltes Schriftband „FEUERWEHR“ mit Ranken, Wappen im Giebel, schmiedeeiserne Laternen zwischen den Toren, Fahnenmast an der Ausfahrt.
 
 ## Verbunden mit
-- [[Neelville]] · [[Freiwillige Feuerwehr Neelville]] · [[Laoghaire Ó Conchobhair]]
+- [[Neelville]] · [[Freiwillige Feuerwehr Neelville]] · [[Laoghaire Ó Conchobhair]] · [[Matugenaplatz]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

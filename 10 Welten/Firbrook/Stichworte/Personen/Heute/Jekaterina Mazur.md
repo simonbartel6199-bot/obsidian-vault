@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fragt immer, ob es ein Willkommens- oder ein Abschiedsstrauß werden soll, und bindet beide gleich, nur die Schleife ist anders
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Svea Dahl]]
+- [[Gartenfeld]] · [[Svea Dahl]] · [[De-la-Haye-Straße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Bahnhof]]

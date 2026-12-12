@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spielt in der Altherrenmannschaft des Handballvereins neben Stéphane Morel und verliert genauso ungern wie er
 
 ## Verbunden mit
-- [[Polizeiinspektion]]
+- [[Polizeiinspektion]] · [[Stéphane Morel]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Wach- und Streifendienst]]

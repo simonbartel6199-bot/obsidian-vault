@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kommentiert am Funk beiläufig das Wetter und liegt damit erstaunlich oft richtig
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke]] · [[Kirchacker]] · [[Femi Okafor]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

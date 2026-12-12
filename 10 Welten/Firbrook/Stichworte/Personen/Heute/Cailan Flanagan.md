@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Carlos MacGregor (57)
 
 ## Verbunden mit
-- 
+- [[Carlos MacGregor]]
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Predigt kurz, weil nach dem Gottesdienst ohnehin alle zu Fontaine wollen
 
 ## Verbunden mit
-- 
+- [[Gartenfeld]] · [[Pfarrer Proinsias]]
 
 ## Fundstellen
 - [[Themenband_Kirchen_und_Glaube#Die Gärtnerkirche in Gartenfeld]]

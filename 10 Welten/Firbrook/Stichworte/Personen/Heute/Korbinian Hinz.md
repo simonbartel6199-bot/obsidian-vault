@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - NKTW Neelville
 
 ## Verbunden mit
-- [[Rettungsdienst der Stadt]]
+- [[Rettungsdienst der Stadt]] · [[Neelville]]
 
 ## Fundstellen
 - [[Organisationsband_Rettungsdienst#Aufstellung]]

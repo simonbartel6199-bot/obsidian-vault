@@ -34,7 +34,7 @@ Baujahre 1450–1462, Umbau zum Archiv 1907–1909 · spätgotische Spitalanlage
 - Der Spitalsaal: Hölzerne Balkendecke auf einem Mittelunterzug mit fünf Eichenstützen.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Fürstin Rhiannon]] · [[Mairi]] · [[Nuala]] · [[Kirche mit Kirchhof (Unterstadt)]]
+- [[Neustadt]] · [[Fürstin Rhiannon]] · [[Mairi]] · [[Nuala]] · [[Kirche mit Kirchhof (Unterstadt)]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

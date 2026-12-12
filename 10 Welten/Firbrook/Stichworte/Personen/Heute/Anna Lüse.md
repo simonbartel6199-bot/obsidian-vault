@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - unterrichtet die Oberstufe
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]]
+- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Wiekenahorn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]

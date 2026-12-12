@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Chemikerin, Leitung des Wasserlabors
 
 ## Verbunden mit
-- [[Stadtwerke]]
+- [[Stadtwerke]] · [[Hana Tanaka]] · [[Firwater]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]

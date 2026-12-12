@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - schickt der Bürgermeisterin jeden Dezember seine eigene Schneeprognose
 
 ## Verbunden mit
-- 
+- [[Hauptplatz]]
 
 ## Fundstellen
 - [[Oeffentliches_Netz#2.1 · Die Akteure]]

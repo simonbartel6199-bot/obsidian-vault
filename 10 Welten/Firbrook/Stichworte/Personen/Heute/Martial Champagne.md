@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Winter betreut er die Notfallseelsorge mit, weil er ehrenamtlich bei der Bergwacht ist
 
 ## Verbunden mit
-- 
+- [[Bergwacht]]
 
 ## Fundstellen
 - [[Themenband_Kirchen_und_Glaube#2 · Das Bistum und die Kathedrale]]

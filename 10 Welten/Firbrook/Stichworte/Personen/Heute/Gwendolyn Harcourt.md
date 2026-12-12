@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Führt die Dienstwünsche aller Kräfte zusätzlich in einem karierten Heft, weil sie dem Dienstplanprogramm nicht ganz traut
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Rettungsdienst der Stadt]]
+- [[Klosterbrunn]] · [[Rettungsdienst der Stadt]] · [[Mühlkanal]]
 
 ## Fundstellen
 - [[Organisationsband_Rettungsdienst#Aufstellung]]

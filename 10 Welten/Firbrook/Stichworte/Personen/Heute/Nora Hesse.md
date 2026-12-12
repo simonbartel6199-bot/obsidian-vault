@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fährt mit dem Rad über die Salzbrücke zur Hochschule und ist trotzdem jeden Morgen zu spät
 
 ## Verbunden mit
-- [[Neustadt]] · [[Isla-Hochschule]] · [[Cerys Owen]] · [[Kate Holden]]
+- [[Neustadt]] · [[Isla-Hochschule]] · [[Cerys Owen]] · [[Kate Holden]] · [[Speicherufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]

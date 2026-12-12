@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Gesellschafter: Automobilclub Salzpass 51 %, Stadt 20 %, Ortsgemeinde Glenhaven 20 %, Höfe des Kessels 9 %
 
 ## Verbunden mit
-- [[Glenhaven Ring GmbH]]
+- [[Glenhaven Ring GmbH]] · [[Salzpass]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Oeffentliches_Netz#2.1 · Die Akteure]]

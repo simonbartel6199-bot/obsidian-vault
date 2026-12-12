@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - wird von den Hausärzten gerufen, wenn eine Wunde nicht heilen will; hat im Kofferraum ihres Duster mehr Verbandsmaterial als manche Praxis
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[Salzstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Ambulante Pflege]]

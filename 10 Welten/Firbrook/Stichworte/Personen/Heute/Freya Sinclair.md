@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Antwortete in „Gefragt am Untertor“ auf die Frage, wer heute in der Burg wohnt: „Die Rüstung im Rittersaal.“
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Bela Gerung]] · [[Conor MacQuarrie]] · [[Iona Palmer]] · [[Torin Ashby]]
+- [[Unterstadt]] · [[Bela Gerung]] · [[Conor MacQuarrie]] · [[Iona Palmer]] · [[Torin Ashby]] · [[Burgweg]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

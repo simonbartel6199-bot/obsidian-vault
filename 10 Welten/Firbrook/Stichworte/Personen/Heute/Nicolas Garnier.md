@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Netzwerker mit Kontakten zu jedem Hotel im Tal; will den Weihnachtsmarkt größer, die Altstadt will ihn kleiner
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook]]
+- [[Stadtverwaltung Firbrook]] · [[Neustadt]]
 
 ## Fundstellen
 - [[Oeffentliches_Netz#2.1 · Die Akteure]]

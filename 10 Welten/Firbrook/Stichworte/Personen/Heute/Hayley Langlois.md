@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ihr Abschnitt hat die Bergauf-Gerade, im Winter die schwierigste Stelle
 
 ## Verbunden mit
-- [[Glenhaven Ring GmbH]]
+- [[Glenhaven Ring GmbH]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Organisationsband_Rennstrecke#Aufstellung]]

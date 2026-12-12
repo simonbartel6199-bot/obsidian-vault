@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Steht ab vier in der Backstube und ab sechs im Laden; mittags ist das Brot aus, und sie backt aus Prinzip nicht nach
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[Untertorstraße]] · [[Salzstraße]] · [[Munro-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]

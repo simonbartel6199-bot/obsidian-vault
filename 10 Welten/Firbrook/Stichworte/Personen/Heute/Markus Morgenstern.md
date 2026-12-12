@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Er steht im Laden, sie macht die Bleiglasbilder in der Werkstatt dahinter; die Kinder gehen in die Grundschule in Kirchacker und wollen beide nie wieder Lametta sehen
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[Pilgerstraße]] · [[Kirchacker]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]

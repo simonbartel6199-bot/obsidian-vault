@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Trägt beim Lichterzug ihre eigene Grubenlampe und hat sie seit dem Sommer jeden Abend geputzt
 
 ## Verbunden mit
-- [[Candlewick]] · [[Emrys Pugh]] · [[Nerys Bevan]]
+- [[Candlewick]] · [[Emrys Pugh]] · [[Nerys Bevan]] · [[Main Street]] · [[Eilidh Gunn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]

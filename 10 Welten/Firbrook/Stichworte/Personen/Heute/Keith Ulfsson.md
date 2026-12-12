@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bei der Feier des Nationalparks hält er jedes Jahr dieselbe kurze Rede
 
 ## Verbunden mit
-- [[Glenhaven]]
+- [[Glenhaven]] · [[Nationalpark]] · [[Blandovikastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]

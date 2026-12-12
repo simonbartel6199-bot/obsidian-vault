@@ -22,7 +22,7 @@ Ein Ritter vom Vorland verbündet sich mit dem Fürsten jenseits des Salzpasses 
 - Turold wird auf der Burg enthauptet.
 
 ## Verbunden mit
-- Epoche: [[Das späte Mittelalter (Epoche)]]
+- Epoche: [[Das späte Mittelalter (Epoche)]] · [[Vorland]]
 - Personen: [[Eporedorix]] · [[Néel]] · [[Turold]]
 
 ## Fundstellen

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Frau von Yves Boudreau und Tochter von Berthe Fréchette; verkauft die alten Kartoffelsorten des Hofs auf dem Wochenmarkt
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[Boudreau-Hof]] · [[Yves Boudreau]] · [[Berthe Fréchette]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]

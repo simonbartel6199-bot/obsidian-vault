@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - ruhig, kennt jede Schwäche des Vereins aus eigener Erfahrung
 
 ## Verbunden mit
-- [[Candlewick HC]]
+- [[Candlewick HC]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Vereinsbuch_Eishockey#Kapitel 7 · Trainerstab]]

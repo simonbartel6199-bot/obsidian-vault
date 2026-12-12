@@ -22,7 +22,7 @@ Streit um den Ausbau der Rennstrecke: Die Bauern im Kessel wehren sich gegen Fah
 - Im Herbst 1970 brennen nachts die Baumaschinen.
 
 ## Verbunden mit
-- Epoche: [[Die Gegenwart (Epoche)]]
+- Epoche: [[Die Gegenwart (Epoche)]] · [[Deirdre Ó Laoghaire]]
 - Personen: [[Ludwig Hartmann]] · [[Senovira]]
 
 ## Fundstellen

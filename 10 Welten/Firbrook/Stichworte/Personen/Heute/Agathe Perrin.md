@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sennerei für den Bergkäse vom Hof Ek; in ungeraden Jahren Almfest
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Vorland]] · [[Gunnar Ek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

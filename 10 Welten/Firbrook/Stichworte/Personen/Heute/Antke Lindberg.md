@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[Lindberg-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]

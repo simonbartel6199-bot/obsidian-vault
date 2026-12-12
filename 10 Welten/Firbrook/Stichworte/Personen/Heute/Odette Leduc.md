@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Dörfer, Glenhaven, Höfe)
 
 ## Verbunden mit
-- [[Glenhaven]]
+- [[Glenhaven]] · [[Roxanne Leduc]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

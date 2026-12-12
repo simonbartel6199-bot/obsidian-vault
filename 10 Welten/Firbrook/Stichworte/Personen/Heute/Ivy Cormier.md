@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wettet bei jeder Gelegenheit um einen Kuchen und verliert fast immer — die Küche der Wache lebt davon
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke]]
+- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke]] · [[Isabeaustraße]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

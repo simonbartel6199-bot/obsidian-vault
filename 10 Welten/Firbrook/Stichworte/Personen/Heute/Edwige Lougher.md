@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wandert jeden Sonntag allein auf eine der Hütten im Gebirge und spricht dort mit niemandem über die Arbeit
 
 ## Verbunden mit
-- [[Polizeiinspektion]]
+- [[Polizeiinspektion]] · [[Josiane McInnes]] · [[Gebirge]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Kriminalpolizei]]

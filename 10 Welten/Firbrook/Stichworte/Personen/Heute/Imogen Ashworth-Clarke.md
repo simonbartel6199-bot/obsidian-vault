@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - groß, ovales Gesicht, aschblonder Pony; Grundschullehrerin in der Fischerwiek, korrigiert am Funk niemanden, aber im Kopf alle; leitet die Kinderfeuerwehr
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Fischerwiek]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]

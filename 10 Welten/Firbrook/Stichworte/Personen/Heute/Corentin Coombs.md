@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spielt Eishockey in einem Hobbyteam und fährt vor jedem Spiel des Firbrook HK mit dem Fahrrad zur Arena
 
 ## Verbunden mit
-- [[Polizeiinspektion]]
+- [[Polizeiinspektion]] · [[Firbrook HK]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Verwaltung]]

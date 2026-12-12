@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kauft Käse bei Lorenz Wiegand und Lamm bei Morag Hamilton
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Mathis Barbier]] · [[Maude Gingras]]
+- [[Unterstadt]] · [[Mathis Barbier]] · [[Maude Gingras]] · [[Burgweg]] · [[Sonnenfeuer]] · [[Lorenz Wiegand]] · [[Morag Hamilton]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Blandovikastraße (GF DK-07)
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Bryony Mercer]] · [[Iain Doucet]]
+- [[Glenhaven]] · [[Bryony Mercer]] · [[Iain Doucet]] · [[Gasthäuser mit Frühstückspension (Glenhaven)]] · [[Blandovikastraße]] · [[Lindberg-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]

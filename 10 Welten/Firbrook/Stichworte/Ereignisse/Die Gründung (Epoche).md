@@ -21,7 +21,7 @@ Der letzte Zug des Jahres.
 - Ollovicos geht mit zwei Männern zurück, um ein Pferd zu holen, das mit seiner Last im Schnee steckt; sie kommen nicht wieder.
 
 ## Verbunden mit
-- Ereignisse: [[Gründung (um 550 v. Chr.)]]
+- Ereignisse: [[Gründung (um 550 v. Chr.)]] · [[Salzpass]]
 - davor und danach: [[Die Menschen vor der Siedlung (Epoche)]] · [[Die Quelle, der Weg und der Zoll (Epoche)]]
 
 ## Fundstellen

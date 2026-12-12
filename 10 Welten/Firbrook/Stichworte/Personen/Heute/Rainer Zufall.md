@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square
 
 ## Verbunden mit
-- [[Candlewick]] · [[Alasdair Ross]]
+- [[Candlewick]] · [[Alasdair Ross]] · [[Nationalpark]] · [[Miner's Lake]] · [[Pilgrims Pass]] · [[Fenwick Square]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hang]]

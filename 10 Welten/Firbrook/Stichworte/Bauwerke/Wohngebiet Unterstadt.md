@@ -31,7 +31,7 @@ Baujahre 16. bis 19. Jahrhundert, im Kern älter · englische Steinhäuser aus g
 - An der Burg: die Häuser auf der Stadtseite des Burghügels mit Zinnenkranz auf dem Windfang oder einem kleinen Turm an der Ecke, als Echo der Burg.
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Salz- und Untertorstraße (Neustadt)]]
+- [[Unterstadt]] · [[Salz- und Untertorstraße (Neustadt)]] · [[Polizeiinspektion]] · [[Ategnatastraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

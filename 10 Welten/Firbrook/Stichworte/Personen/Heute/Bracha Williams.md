@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - singt zur Gitarre von Hope Maddox die zweite Stimme und bringt die Rasseln mit
 
 ## Verbunden mit
-- 
+- [[Gartenfeld]] · [[Hope Maddox]]
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - geht mit den Kindern zur Schmiede und lässt sie zusehen, wie Hufeisen entstehen
 
 ## Verbunden mit
-- 
+- [[Ó-Riain-Straße]] · [[Unterstadt]] · [[Angela Harries]]
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

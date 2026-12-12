@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Eoghan Friedrich (35)
 
 ## Verbunden mit
-- 
+- [[Fischerwiek]] · [[Nele Vasseur]] · [[Cordelia Johansson]] · [[Eoghan Friedrich]]
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

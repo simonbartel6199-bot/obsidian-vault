@@ -33,7 +33,7 @@ Baujahre 1874–1895 · Bergbaustadt amerikanischer Art um 1880, viktorianische 
 - Am Platz in der Mitte der Main Street: die stattlichsten Backsteinhäuser mit den reichsten Gesimsen; gegenüber am Seeufer das Hotel.
 
 ## Verbunden mit
-- [[Candlewick]] · [[Cathal MacEachern]] · [[Altes Bergwerk (Candlewick)]] · [[Feuerwehrhaus (Candlewick)]]
+- [[Candlewick]] · [[Cathal MacEachern]] · [[Altes Bergwerk (Candlewick)]] · [[Feuerwehrhaus (Candlewick)]] · [[Main Street]] · [[Miner's Lake]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

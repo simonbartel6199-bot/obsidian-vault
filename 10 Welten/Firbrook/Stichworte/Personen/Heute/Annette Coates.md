@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - eine Geschichte am Webstuhl, Bratäpfel
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Nele Vasseur]]
+- [[Fischerwiek]] · [[Nele Vasseur]] · [[Bunte Reihe (Fischerwiek)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

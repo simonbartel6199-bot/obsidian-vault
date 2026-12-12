@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - an der Ausfallstraße hinter dem Güterbahnhof, wo alle tanken, die durch die Engstelle kommen
 
 ## Verbunden mit
-- 
+- [[Herluinstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]

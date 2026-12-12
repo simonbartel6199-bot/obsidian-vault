@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Privatfahrer, Glenhaven
 
 ## Verbunden mit
-- 
+- [[Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Motorsport]]

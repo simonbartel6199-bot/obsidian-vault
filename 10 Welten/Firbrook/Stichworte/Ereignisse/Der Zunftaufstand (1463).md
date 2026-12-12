@@ -22,7 +22,7 @@ Der Zunftaufstand: Die Zünfte fordern Sitze im Rat; Straßenkämpfe am Markt, v
 - Es geht dabei nicht um Herkunft, sondern um Arbeit und Brot.
 
 ## Verbunden mit
-- Epoche: [[Das späte Mittelalter (Epoche)]]
+- Epoche: [[Das späte Mittelalter (Epoche)]] · [[Unterstadt]]
 - Personen: [[Gautier]] · [[Isobel]]
 
 ## Fundstellen

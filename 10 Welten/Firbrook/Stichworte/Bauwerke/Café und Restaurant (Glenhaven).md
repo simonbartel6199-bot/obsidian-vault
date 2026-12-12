@@ -29,7 +29,7 @@ Baujahr um 1934 · Rustikalstil, Rundholz auf Feldstein · Glenhaven, Nordseite 
 - Zierrat: geschnitztes Schild an Ketten über der Veranda, Laternen aus Schmiedeeisen an jeder Stütze, Blumenampeln und Blumenkästen, im Advent Lichterketten entlang der Traufe.
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Malvina Ó Dubhghaill]]
+- [[Glenhaven]] · [[Malvina Ó Dubhghaill]] · [[Esunertosplatz]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

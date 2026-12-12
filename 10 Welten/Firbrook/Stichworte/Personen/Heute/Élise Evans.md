@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - –
 
 ## Verbunden mit
-- [[Glenhaven Ring GmbH]]
+- [[Glenhaven Ring GmbH]] · [[Kendra Penney]]
 
 ## Fundstellen
 - [[Organisationsband_Rennstrecke#Gliederung]]

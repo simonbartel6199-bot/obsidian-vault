@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - spricht mit der Cheftrainerin nur Französisch
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]]
+- [[Firbrook Athletic 1900]] · [[Neelville]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Kader der Saison]]

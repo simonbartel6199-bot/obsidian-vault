@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square
 
 ## Verbunden mit
-- [[Candlewick]] · [[Ffion Jenkins]] · [[Glynis Lloyd]] · [[Morag Cameron]]
+- [[Candlewick]] · [[Ffion Jenkins]] · [[Glynis Lloyd]] · [[Morag Cameron]] · [[Fenwick Square]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hang]]

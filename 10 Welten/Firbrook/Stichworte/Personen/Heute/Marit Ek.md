@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - an zwei der fünf Bauernhöfe (GF DV-01)
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Käsepreis]] · [[Warmes Land]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

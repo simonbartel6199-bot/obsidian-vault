@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat noch nie gewonnen und spricht mit den Kürbissen inzwischen auch auf Gälisch
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Finola MacLean]] · [[Peter Silie]]
+- [[Gartenfeld]] · [[Finola MacLean]] · [[Peter Silie]] · [[Wohngebiet am Rand (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

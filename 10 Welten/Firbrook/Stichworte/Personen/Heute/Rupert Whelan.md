@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Tauscht mit Thilo Beck vom Lupinenweg Werkzeug und Ratschläge
 
 ## Verbunden mit
-- [[Gartenfeld]]
+- [[Gartenfeld]] · [[Wohngebiet am Rand (Gartenfeld)]] · [[Thilo Beck]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

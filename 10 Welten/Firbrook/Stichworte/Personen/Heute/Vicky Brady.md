@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stickt jedem, der in den Ruhestand geht, die Jahre seines Dienstes auf ein Kissen
 
 ## Verbunden mit
-- [[Polizeiinspektion]]
+- [[Polizeiinspektion]] · [[Uta Brandt]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Verwaltung]]

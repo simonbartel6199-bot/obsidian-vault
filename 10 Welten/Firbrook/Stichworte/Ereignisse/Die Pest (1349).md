@@ -22,7 +22,7 @@ Die Pest erreicht über die Pässe das Tal; Pesthaus vor den Mauern, daraus das 
 - Bis zum Winter stirbt in der Stadt innerhalb der Mauer fast jeder Dritte.
 
 ## Verbunden mit
-- Epoche: [[Das späte Mittelalter (Epoche)]]
+- Epoche: [[Das späte Mittelalter (Epoche)]] · [[Unterstadt]]
 - Personen: [[Bruder Colmán]] · [[Nuala]]
 
 ## Fundstellen

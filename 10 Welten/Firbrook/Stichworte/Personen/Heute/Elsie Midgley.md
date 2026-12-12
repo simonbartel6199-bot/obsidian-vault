@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schenkt die schönsten davon Kai Mauer für seine Mauern
 
 ## Verbunden mit
-- [[Klosterbrunn]]
+- [[Klosterbrunn]] · [[Tegan Midgley]] · [[Vicky Oldroyd]] · [[Kai Mauer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]

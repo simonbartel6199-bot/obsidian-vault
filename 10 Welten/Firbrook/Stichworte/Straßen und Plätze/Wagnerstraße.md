@@ -19,7 +19,7 @@ die Straße um die Betriebshöfe an der Isabeaustraße im Außengebiet, an der N
 - Name nach: den Wagnern, den Wagenbauern, für die hier Straßenbahn und Bus stehen
 
 ## Verbunden mit
-- [[Kirchacker]]
+- [[Kirchacker]] · [[Isabeaustraße]]
 
 ## Fundstellen
 - [[Viertelband_Ost]]

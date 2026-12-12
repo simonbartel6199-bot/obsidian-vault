@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Gibt nach jeder gemeinsamen Schicht eine kurze Rückmeldung, auch wenn alles gut lief
 
 ## Verbunden mit
-- [[Rettungsdienst der Stadt]]
+- [[Rettungsdienst der Stadt]] · [[Ngaio Parata]] · [[Klosterbrunn]]
 
 ## Fundstellen
 - [[Organisationsband_Rettungsdienst#Aufstellung]]

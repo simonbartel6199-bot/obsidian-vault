@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - klein, Lücke zwischen den Schneidezähnen, kurze blonde Haare; der Jüngste, fährt mit dem Vater jeden Übungsabend von Klosterbrunn herüber
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Jannis Brodersen]] · [[Klosterbrunn]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#6 · Jugendfeuerwehr]]

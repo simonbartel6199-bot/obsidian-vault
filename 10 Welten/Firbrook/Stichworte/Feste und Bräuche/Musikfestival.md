@@ -1,5 +1,6 @@
 ---
 typ: veranstaltung
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Bauwerksbuch_Rennstrecke", "Gebaeudefuehrer", "Organisationsband_Rennstrecke"]
@@ -16,7 +17,8 @@ Ende Juli ist das Musikfestival, im Advent der Weihnachtsmarkt im Fahrerlager.
 - Ende Juli ist das Musikfestival, im Advent der Weihnachtsmarkt im Fahrerlager.
 - Ende Juli spielt zum ersten Mal das Musikfestival auf dem Besucherplatz und im Innenfeld, zwischen den Sommerrennen.
 - Samstag im Juni), das Wochenende des Musikfestivals (letzter Freitag im Juli bis Sonntag), das Wochenende des Almabtriebs in Glenhaven (2.
-- Letzter Freitag im Juli bis Sonntag — Musikfestival · Rennstrecke, Besucherplatz und Innenfeld · Glenhaven Ring GmbH  · *formelbasiert* · für alle mit Karte
+- Letzter Freitag im Juli bis Sonntag — Musikfestival · Rennstrecke, Besucherplatz und Innenfeld · Glenhaven Ring GmbH · *formelbasiert* · für alle mit Karte
+- Dichter fahren sie auch zu den Heimspielen im Stadion, zu den Läufen der großen Serien und zum Musikfestival am Ring.
 
 ## Fundstellen
 - [[Terminregister]]
@@ -35,3 +37,5 @@ Ende Juli ist das Musikfestival, im Advent der Weihnachtsmarkt im Fahrerlager.
   - [[Rennkalender#Kapitel 3 · Sommer 2028]]
 - [[Terminkalender]]
   - [[Terminkalender#Juli]]
+- [[Themenband_Nahverkehr]]
+  - [[Themenband_Nahverkehr#9 · Was quer liegt]]

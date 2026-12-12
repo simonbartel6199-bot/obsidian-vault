@@ -33,7 +33,7 @@ Eröffnet 1934, Hotel 1937, Tribünen und Eisbahn 1950er, Fahrerlager und Campin
 - Haupttribüne E: Acht Blöcke von ca. 37 m.
 
 ## Verbunden mit
-- [[Tal]] · [[Isabeau Fitz-Néel]] · [[Néel]]
+- [[Tal]] · [[Isabeau Fitz-Néel]] · [[Néel]] · [[Isabeaustraße]] · [[Glenhaven Ring GmbH]] · [[Rennen auf der Rennstrecke]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

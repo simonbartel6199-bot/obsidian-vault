@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will den Wagen nie verkaufen
 
 ## Verbunden mit
-- 
+- [[Habren West]]
 
 ## Fundstellen
 - [[Starterfelder#Kapitel 5 · Historisches Rennen]]

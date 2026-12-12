@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will einmal mit dem Team ein Rennen der großen Serien am Ring fahren
 
 ## Verbunden mit
-- [[Candlewick]]
+- [[Candlewick]] · [[Firglen]] · [[Main Street]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]

@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Morgane O'Connor (33)
 
 ## Verbunden mit
-- 
+- [[Gartenfeld]] · [[Ywen Barnes]] · [[Morgane O'Connor]]
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

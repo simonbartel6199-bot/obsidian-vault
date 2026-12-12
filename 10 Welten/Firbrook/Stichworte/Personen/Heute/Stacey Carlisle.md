@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ihre Stimme erkennt die ganze Stadt
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Federica Bianchi]] · [[Jeff Trainer]] · [[Stefano Lang]]
+- [[Kirchacker]] · [[Federica Bianchi]] · [[Jeff Trainer]] · [[Stefano Lang]] · [[Firbrook HK]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]

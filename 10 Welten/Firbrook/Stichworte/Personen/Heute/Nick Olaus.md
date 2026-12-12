@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - der Nikolaus kommt mit echtem Bart und Äpfeln für die Kinder
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Laurie Atkinson]] · [[Rhian Llewellyn]] · [[Sinéad Farrell]]
+- [[Kirchacker]] · [[Laurie Atkinson]] · [[Rhian Llewellyn]] · [[Sinéad Farrell]] · [[Eannaplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]

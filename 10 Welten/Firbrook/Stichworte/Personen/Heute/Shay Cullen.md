@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Angelt am Biberweiher und bringt den Fang manchmal direkt in die Küche
 
 ## Verbunden mit
-- [[Glenhaven]]
+- [[Glenhaven]] · [[Iain Doucet]] · [[Biberweiher]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hintergassen]]

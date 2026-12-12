@@ -33,7 +33,7 @@ Baujahre 1590–1640 · Weserrenaissance und neoflämische Renaissance · Neusta
 - Maueranker: schmiedeeiserne Anker in Zier- und Ziffernform an der Giebelwand.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Sparkasse (Neustadt)]]
+- [[Neustadt]] · [[Sparkasse (Neustadt)]] · [[Hauptplatz]] · [[Diviciacosstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

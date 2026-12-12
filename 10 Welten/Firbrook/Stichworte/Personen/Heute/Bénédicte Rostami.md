@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will einmal auf eigener Achse über den Salzpass fahren, wo die ersten Rennen des Clubs waren
 
 ## Verbunden mit
-- [[Candlewick]]
+- [[Candlewick]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]

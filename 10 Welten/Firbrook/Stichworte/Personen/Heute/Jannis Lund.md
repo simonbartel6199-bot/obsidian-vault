@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will später an die Grundschule Unterstadt, zu Clodagh Brunel
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Lucien Vasseur]] · [[Shona Pugh]]
+- [[Unterstadt]] · [[Lucien Vasseur]] · [[Shona Pugh]] · [[Ategnatastraße]] · [[Finn Holmes]] · [[Clodagh Brunel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

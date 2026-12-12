@@ -22,7 +22,7 @@ Erbstreit im Fürstenhaus: Zwei Brüder erheben beide den Zoll; Kampf an der And
 - Es ist kein Kampf, den die Lieder loben: Man schlägt mit Knüppeln und Hirtenstäben aufeinander ein, bis sieben Männer tot im Wasser liegen.
 
 ## Verbunden mit
-- Epoche: [[Brüder, Blüte und die dunklen Jahre (Epoche)]]
+- Epoche: [[Brüder, Blüte und die dunklen Jahre (Epoche)]] · [[Vorland]]
 - Personen: [[Dagodubnos]] · [[Toutorix]]
 
 ## Fundstellen

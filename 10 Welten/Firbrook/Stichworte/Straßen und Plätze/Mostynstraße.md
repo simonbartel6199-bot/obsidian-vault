@@ -19,7 +19,7 @@ die Straße an der Polizeiinspektion
 - Name nach: Clermont Mostyn, dem ersten Kommandanten der Stadtwache
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Clermont Mostyn]]
+- [[Unterstadt]] · [[Clermont Mostyn]] · [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Viertelband_Nord]]

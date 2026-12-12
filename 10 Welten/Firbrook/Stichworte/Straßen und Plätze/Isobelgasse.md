@@ -18,7 +18,7 @@ hinter dem Rathaus von der Untertorstraße nach Westen, ca. 490 m
 - Name nach: Isobel, der ersten Frau im Rat, 1463
 
 ## Verbunden mit
-- [[Neustadt]] · [[Isobel]]
+- [[Neustadt]] · [[Isobel]] · [[Untertorstraße]]
 
 ## Fundstellen
 - [[Viertelband_Altstadt]]

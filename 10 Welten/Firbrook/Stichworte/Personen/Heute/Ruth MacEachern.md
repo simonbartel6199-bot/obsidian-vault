@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schaubergwerk und Museum im Zechenhaus
 
 ## Verbunden mit
-- [[Candlewick]] · [[Archie Galbraith]] · [[Ewan Kincaid]]
+- [[Candlewick]] · [[Archie Galbraith]] · [[Ewan Kincaid]] · [[Eilidh Gunn]] · [[Fenwick Square]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Bergwerk]]

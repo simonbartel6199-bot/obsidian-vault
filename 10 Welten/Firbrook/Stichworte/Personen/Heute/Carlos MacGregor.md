@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Cailan Flanagan (43)
 
 ## Verbunden mit
-- 
+- [[Cailan Flanagan]]
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

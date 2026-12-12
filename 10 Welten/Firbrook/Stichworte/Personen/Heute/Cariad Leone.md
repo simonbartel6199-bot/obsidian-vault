@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will die Serie gewinnen, bevor Morcant Griffin aufhört
 
 ## Verbunden mit
-- [[Candlewick]]
+- [[Candlewick]] · [[Firglen]] · [[Morcant Griffin]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]

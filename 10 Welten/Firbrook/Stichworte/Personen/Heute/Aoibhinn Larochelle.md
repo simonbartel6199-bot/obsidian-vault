@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spielt abends auf dem Balkon Geige, und die Ziegen kommen näher
 
 ## Verbunden mit
-- 
+- [[Edelweißkopf]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Almen]]

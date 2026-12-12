@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - der Stadt
 
 ## Verbunden mit
-- 
+- [[Mönchsholz]] · [[Krähenholz]] · [[Schäfersholz]]
 
 ## Fundstellen
 - [[Themenband_Land_Alm_und_Forstwirtschaft#10 · Talwald, Holz und Jagd]]

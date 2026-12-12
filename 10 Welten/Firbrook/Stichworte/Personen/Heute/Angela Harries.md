@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - lernt praxisintegriert: drei Tage in der Kita, zwei Tage an der Fachschule außerhalb des Tals
 
 ## Verbunden mit
-- 
+- [[Ó-Riain-Straße]] · [[Unterstadt]] · [[Valentine Powys]]
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - in der Pilgerstraße, näht Trachten und Festkleidung; vor dem Advent ist sie Wochen im Voraus ausgebucht
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[Pilgerstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]

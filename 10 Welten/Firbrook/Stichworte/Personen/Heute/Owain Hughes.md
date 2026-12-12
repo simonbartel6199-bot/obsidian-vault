@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square
 
 ## Verbunden mit
-- [[Candlewick]] · [[Kirsty Rankin]] · [[Megan Sutherland]]
+- [[Candlewick]] · [[Kirsty Rankin]] · [[Megan Sutherland]] · [[Main Street]] · [[Miner's Lake]] · [[Fenwick Square]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]

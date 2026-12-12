@@ -20,7 +20,7 @@ Teehaus; 800 m von der Stillen Halde · am Miner's Lake, ca. 1.483 m
 - Teehaus an der Stillen Halde.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Teehäuser (Gebirge)]] · [[Ollersgrund (Gebirge)]] · [[Miner's Lake]]
+- [[Gebirge]] · [[Teehäuser (Gebirge)]] · [[Ollersgrund (Gebirge)]] · [[Miner's Lake]] · [[Neville Hartley]] · [[Edelweißsee]] · [[Teehaus am Edelweißsee (Gebirge)]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

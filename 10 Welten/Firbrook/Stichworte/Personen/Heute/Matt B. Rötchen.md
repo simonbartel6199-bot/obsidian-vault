@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bringt Kalle Weir die Zimtschnecken für sein Preisschild
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Ole Andersen]]
+- [[Fischerwiek]] · [[Ole Andersen]] · [[Kalle Weir]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]

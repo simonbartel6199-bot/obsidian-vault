@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem kleinen Markt am Anger
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Florent Masson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

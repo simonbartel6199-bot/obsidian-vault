@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ziegenkäse von Ivar; Margot lernt hier die Schäferei
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Glenhaven]] · [[Glacierhorn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

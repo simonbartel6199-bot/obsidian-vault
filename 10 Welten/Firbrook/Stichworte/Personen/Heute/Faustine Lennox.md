@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Telefoniert jede Woche mit Pascale Robichaud; die beiden tauschen Betten und Personal, wenn es eng wird
 
 ## Verbunden mit
-- 
+- [[Pascale Robichaud]]
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung#Haus MacPhail am Krankenhaus]]

@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schafe, Hühner, Hofladen
 
 ## Verbunden mit
-- [[Unterstadt]]
+- [[Unterstadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

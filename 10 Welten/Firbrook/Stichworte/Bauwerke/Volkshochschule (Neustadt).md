@@ -32,7 +32,7 @@ Baujahre um 1460, Fachwerkgeschoss um 1590 · Steinhaus mit Fachwerkobergeschoss
 - Dach: naturrote Biberschwanzziegel, Schleppgauben; der Turmhelm aus Schiefer mit Wetterfahne.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Isla]] · [[Isobel]] · [[Tourist-Information (Neustadt)]]
+- [[Neustadt]] · [[Isla]] · [[Isobel]] · [[Tourist-Information (Neustadt)]] · [[Litumaraplatz]] · [[Isla-Hochschule]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

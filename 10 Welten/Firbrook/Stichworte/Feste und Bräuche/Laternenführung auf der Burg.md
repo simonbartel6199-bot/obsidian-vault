@@ -1,5 +1,6 @@
 ---
 typ: veranstaltung
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Bauwerksbuch_Burg", "Buch_der_Menschen_Firbrook", "Terminkalender"]
@@ -21,7 +22,7 @@ Abends führt eine Laternenführung mit Fackeln durch Zwinger und Kernburg und e
 - Im Advent leuchtet die Unterstadt dann von oben: Die Burg ist bis in die Nacht offen, mit Laternenführungen und Fackeln, und die Laternen am Burgweg brennen jeden Abend.
 
 ## Verbunden mit
-- [[Burg (Unterstadt)]] · [[Bela Gerung]]
+- [[Burg (Unterstadt)]] · [[Bela Gerung]] · [[Schlittenzug]] · [[Unterstadt]] · [[Burgweg]]
 
 ## Fundstellen
 - [[Terminregister]]

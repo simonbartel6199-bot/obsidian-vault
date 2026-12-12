@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stadt
 
 ## Verbunden mit
-- [[Klosterbrunn]]
+- [[Klosterbrunn]] · [[Étiennestraße]] · [[Dearbhla Alexiou]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]

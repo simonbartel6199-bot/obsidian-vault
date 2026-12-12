@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stellt jedes Jahr das erste Licht selbst an das Grab des Feldpfarrers Eanna
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Laurie Atkinson]] · [[Nick Olaus]] · [[Rhian Llewellyn]]
+- [[Kirchacker]] · [[Laurie Atkinson]] · [[Nick Olaus]] · [[Rhian Llewellyn]] · [[Eannaplatz]] · [[Lichter an den Pestgräbern]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]

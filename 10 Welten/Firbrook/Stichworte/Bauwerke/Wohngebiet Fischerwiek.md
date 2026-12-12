@@ -31,7 +31,7 @@ Baujahre um 1600 bis 1960 · südschwedische Straßen- und Fischerhäuser · Fis
 - An Parks, Miniwäldern und Wiesen: die Glasveranda zur Grünfläche.
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Solveig Sveinsson]] · [[Salz- und Untertorstraße (Neustadt)]]
+- [[Fischerwiek]] · [[Solveig Sveinsson]] · [[Salz- und Untertorstraße (Neustadt)]] · [[Sveinssonstraße]] · [[Salzstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

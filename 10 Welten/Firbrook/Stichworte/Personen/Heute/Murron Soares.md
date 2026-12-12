@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Privatfahrerin, Neelville
 
 ## Verbunden mit
-- 
+- [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Motorsport]]

@@ -18,7 +18,7 @@ Uferweg am Westende, rund 120 m
 - Name nach: dem Miner's Lake
 
 ## Verbunden mit
-- [[Candlewick]]
+- [[Candlewick]] · [[Miner's Lake]]
 
 ## Fundstellen
 - [[Ortsband_Candlewick]]
