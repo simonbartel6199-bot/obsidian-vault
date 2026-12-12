@@ -561,7 +561,7 @@ Die Wehr alarmiert nach **Einsatzstichworten** — B für Brand, TH für Technis
 | **TH 3** | Türöffnung | ein LF | — | Gruppenführer |
 | **TH 4** | VU Person eingeklemmt (Pkw) | ELW 1, LF, TLF 20/40, **RW-K** | zweites LF | C-Dienst |
 | **TH 5 / TH 6** | VU Lkw oder Bus, mehrere Eingeklemmte | wie TH 4 | zweites LF, **WLF-Kran**, GW-L | B-Dienst |
-| **TH Person im Wasser** | Fluss, Kanal, See | **GW-Boot**, HLF 20 | Rettungsdienst | C-Dienst |
+| **TH Person im Wasser** | Fluss, Kanal, See | **GW-Boot**, HLF 20 | Rettungsdienst, Taucher der Bergwacht *(Entwurf)* | C-Dienst |
 | **TH Unwetter** | Sturm, Schneelast | Fahrzeuge nach Lage, AB Bau/Unwetter | RW-K, Notstromanhänger, GW-L | B-Dienst bei Flächenlage |
 | **TH Hochwasser** | Überflutung | LF 20 KatS, GW-Boot, AB Hochwasser | WLF mit weiteren Behältern, GW-L | B-Dienst |
 | **TH U Chemie** | Gefahrgut, Austritt | HLF 20, AB Gefahrgut/Umwelt, AB Dekon | AB Atemschutz/Strahlenschutz, Messkräfte des Landes | B-Dienst |

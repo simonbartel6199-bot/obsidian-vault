@@ -1055,7 +1055,7 @@ MacQuarrie schließt morgens auf, Ashby öffnet den Garten, Gerung führt, Sincl
 
 **Clodagh Brunel (47), Lehrerin an der Grundschule Unterstadt** — unterrichtet die dritte und vierte Klasse und macht jedes Jahr mit ihnen den Weg der Sieben vom Dónalsplatz zum Burgweg. Hat bei Gérard Fontaine gelernt und liest seine Chronik Korrektur.
 
-**Gavin Hartley (46), Schwimmmeister im Hallenbad** — hat in dem Bad von 1911 schwimmen gelernt, in dem er heute aufpasst, und bringt jeder Grundschulklasse der Unterstadt bei, was Ronna MacIlwraith wollte: dass niemand im Tal untergeht.
+**Gavin Hartley (46), Schwimmmeister im Hallenbad** — hat in dem Bad von 1911 schwimmen gelernt, in dem er heute aufpasst, und bringt jeder Grundschulklasse der Unterstadt bei, was Ronna MacIlwraith wollte: dass niemand im Tal untergeht. Leitet die Fachgruppe Wasserrettung und Tauchen der Bergwacht *(Entwurf)*.
 
 **Imke Rowlands (42), Erzieherin in der Kita im Osten** — geht mit den Kindern jeden Freitag zu den Schafen und im Herbst zur Obsternte auf die Streuobstwiese. Bringt im Advent die Kita zum Laternenzug, auch wenn die Kleinsten nur bis zur zweiten Kehre kommen.
 
