@@ -381,3 +381,25 @@
 |---|---|---|---|---|---|---|
 | ✓ Achtstundenrennen der WEC | 18 Uhr | *(offen)* | *(offen)* | Rennkalender | Zeitangabe · Sport | Ruhe an der Strecke: ab 18 Uhr, außer beim Achtstundenrennen der WEC und beim Zwölfstundenrennen der IGTC. |
 | ✓ Rennen des Clubs (Formelserie, Tourenwagen, Cuprennen) | 10–11 Uhr; 14 Uhr; 13 Uhr | *(offen)* | *(offen)* | Rennkalender | Zeitangabe · Sport | / Rennen des Clubs (Formelserie, Tourenwagen, Cuprennen) / — / Training 10–11 Uhr; Technische Abnahme ab 14 Uhr / Freies Training 8:30–9:00, Qualifying 9:30–10:00 (Cuprennen 9:30–1… |
+
+### Aus Buch der Menschen Firbrook · 2026-12-12
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Kinderführungen | im Advent | *(offen)* | *(offen)* | Buch der Menschen Firbrook | Zeitangabe · Führung | Erzählt bei den Kinderführungen die Geschichte vom Säumer in der Giebelnische jedes Mal ein bisschen anders. |
+| Weihnachtsmärkte | im Sommer | *(offen)* | *(offen)* | Buch der Menschen Firbrook | Zeitangabe · Markt | Wiebke Hansen-Feddersen (35), Försterin im Revier Stadtwald — sucht im Sommer die Christbäume für Kathedrale, Weihnachtsmärkte und Plätze aus; ist seit einem Waldbrand in ihrem Rev… |
+| Jahresversammlung der Bergwacht | jedes Jahr | *(offen)* | *(offen)* | Buch der Menschen Firbrook | Zeitangabe · Versammlung | Jamie Walters (58), Pilot und Stationsleiter der Luftrettungsstation — fliegt seit über 25 Jahren den Rettungshubschrauber im Tal und wohnt in einem Cottage nahe der Station am Wes… |
+| Ratssitzung | Anlass: vor jeder Ratssitzung die | *(offen)* | *(offen)* | Buch der Menschen Firbrook | Anlass · Versammlung | Udo Hagedorn (64), Hausmeister des Rathauses — hat die Schlüssel zu Ratskeller, Diele und Ehrenhof und stellt vor jeder Ratssitzung die Stühle selbst, nach Fraktionen. |
+| Volksfest | Anlass: nach jedem Volksfest über | *(offen)* | *(offen)* | Buch der Menschen Firbrook | Anlass · Fest | Dale Gallant (60), Platzwart — pflegt den Rasen im Stadion und die Festwiese und schimpft nach jedem Volksfest über die Spuren der Fahrgeschäfte. |
+
+### Aus Buch der kleinen Vereine · 2026-12-12
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Feste Termine | im Frühjahr; im Sommer; im Advent; sonntags; 9 Uhr; April; donnerstags; 31. Dezember; 14 Uhr; Februar; Januar; November; Mai; Oktober; Juni; Juli; September; im Winter; 13. Dezember; August; am ersten Samstag im Monat; am ersten Freitag im Monat; 21. Dezember; Weihnachten; im Herbst; am dritten Advent; 4. Dezember; März; Erntedank; am Sonntag; Heiligabend; 23 Uhr; am zweiten Advent | *(offen)* | *(offen)* | Buch der kleinen Vereine | Zeitangabe · Fest | / Feste Termine / Schauturnen im Frühjahr in der Dreifeldhalle; Sportabzeichentag im Sommer im Leichtathletik- und Breitensportstadion; Kurpark-Lauf im Sommer; Weihnachtsturnen der… |
+
+### Aus Vereinsbuch Eishockey · 2026-12-12
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Mitgliederversammlung | einmal im Jahr | *(offen)* | *(offen)* | Vereinsbuch Eishockey | Zeitangabe · Versammlung | / Mitgliederversammlung / einmal im Jahr / wählt das Präsidium und den Ehrenrat, beschließt die Satzung; über Verkauf oder Verringerung der Anteile des e. V. an der AG entscheidet … |
