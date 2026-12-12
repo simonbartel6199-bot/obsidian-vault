@@ -168,7 +168,7 @@ Leitstelle.
 meldet nicht direkt an den Kreisbrandmeister vorbei an seinem Zugführer,
 außer in echten Ausnahmefällen, und muss das dann sofort nachmelden.
 
-> [!info] In Firbrook *(Entwurf)*
+> [!info] In Firbrook
 > - **Eigene Alarmstufen 1 bis 5 hat die Stadt nicht.** Die Stufe ist das Einsatzstichwort; reicht es nicht, fordert die Einsatzleitung über die Leitstelle eine **Alarmstufenerhöhung** auf ein höheres Stichwort an, etwa von B 3 auf B 4 ([[Organisationsband_Feuerwehr#Einsatzstichworte|Organisationsband Feuerwehr, Kapitel 9]]).
 > - **Stichwort und Führungsstufe:**
 >
@@ -246,7 +246,7 @@ eigene Sammelalarmierung alarmiert.
 jederzeit erreichbar, schläft mit dem Melder am Bett und fährt zu jedem größeren Einsatz —
 unabhängig davon, ob die eigene Abteilung gerade Dienst hat.
 
-> [!info] In Firbrook *(Entwurf)*
+> [!info] In Firbrook
 > - **A-Dienst:** **Kofi Lindqvist**, Brandoberinspektor und Leiter des Amtes 37 Brand- und Katastrophenschutz, Büro im Rathaus; immer im Dienst, ohne Vertretung auf dem Papier. Er kommt bei Großschadenslagen und wenn Verwaltung, Presse oder Stadt gefragt sind; abgeholt mit einem Pool-Kommandowagen. Fehlt er, ist der B-Dienst der übergeordnete Einsatzleiter.
 > - **B-Dienst:** die Wehrleitung, **Ivy Cormier**, Vertretung **Rhys Okafor**; immer im Dienst, KdoW Ranger Wildtrak.
 > - **C-Dienst:** eine der fünf Zugführerinnen und Zugführer der Hauptwache im **Wochenwechsel** (Mateo Gallagher, Ylva Brennan, Noa Petrović, Linus Haddad, Céline Marchand); der KdoW Explorer EV wird mit der Woche übergeben. Er kommt zu jedem Einsatz mit mehr als zwei Fahrzeugen.
