@@ -1026,7 +1026,7 @@ Rücknahme: „Leiter — Legt ab! Marsch! Halt! Ab! Auf!"
 | **Bindemittel** | Bindet verschüttete flüssige Gefahrstoffe auf Oberflächen |
 | **Feuerlöscher, Kübelspritze** | Kleinlöschgeräte für den ersten Angriff, vor Ablage drucklos machen |
 
-> [!info] In Firbrook *(Entwurf)*
+> [!info] In Firbrook
 > - **Leitern:** Steckleitern führen alle Löschfahrzeuge nach Norm; die dreiteilige Schiebleiter liegt auf dem LF 10 von Ziegler (1/44-2). Die DLK 23/12 ist niedrig gebaut für die engen Gassen der Altstadt und hat eine Arbeitshöhe von 32 m; ihre Aufstellflächen stehen in den Objektplänen.
 > - **Rettungsgerät:** Das HLF 20 hat einen hydraulischen Rettungssatz mit Akku, ohne Kabel und Aggregat, dazu eine Wärmebildkamera. Den schweren Satz bringt immer der RW-K mit, dazu die Rettungsplattform für Lkw-Unfälle und ein Brennschneidgerät; ein zweiter Rettungssatz steht im Rollcontainer „Rettung“ auf dem RW-K. Hebekissen, Unterbau- und Abstützmaterial liegen im AB Rüst/TH.
 > - **Motorkettensäge:** Rund drei Viertel der Wehr haben den Lehrgang; geübt wird im Stadtwald.
