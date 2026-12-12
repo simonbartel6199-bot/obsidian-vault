@@ -403,3 +403,11 @@
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
 |---|---|---|---|---|---|---|
 | Mitgliederversammlung | einmal im Jahr | *(offen)* | *(offen)* | Vereinsbuch Eishockey | Zeitangabe · Versammlung | / Mitgliederversammlung / einmal im Jahr / wählt das Präsidium und den Ehrenrat, beschließt die Satzung; über Verkauf oder Verringerung der Anteile des e. V. an der AG entscheidet … |
+
+### Aus Fachleitfaden Feuerwehr Firbrook · 2026-12-12
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Eintreffen | Anlass: wenn die Lage beim Eintreffen noch zu unklar für e | *(offen)* | *(offen)* | Fachleitfaden Feuerwehr Firbrook 6 | Anlass · Versammlung | Saugschläuche, oder wenn die Lage beim Eintreffen noch zu unklar für einen |
+| Nach jedem Gebrauch | Anlass: Nach jedem Gebrauch wird | *(offen)* | *(offen)* | Fachleitfaden Feuerwehr Firbrook 9 | Anlass · Fest | Nach jedem Gebrauch wird das Gerät gereinigt, desinfiziert und geprüft. |
+| Nach Gebrauch unbrauchbar machen und entsorgen | *(offen)* | *(offen)* | *(offen)* | Fachleitfaden Feuerwehr Firbrook 9 | Name · Fest | Nach Gebrauch unbrauchbar machen und entsorgen — benutzte Filter |
