@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - die schnellste im Gegenstoß
 
 ## Verbunden mit
-- [[Firbrook HK]] · [[Kirchacker]]
+- [[Firbrook HK]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kapitel 8 · Die Frauen: Kader]]

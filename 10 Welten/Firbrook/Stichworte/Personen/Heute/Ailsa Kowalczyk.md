@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Läuft morgens nach dem Nachtdienst einmal den Burgweg hinauf, um wach zu bleiben
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Polizeiinspektion]] · [[Stéphane Morel]] · [[Uta Brandt]] · [[Werner G. Fahr]] · [[Ategnatastraße]] · [[Burgweg]]
+- [[Unterstadt]] · [[Polizeiinspektion]] · [[Stéphane Morel]] · [[Uta Brandt]] · [[Werner G. Fahr]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

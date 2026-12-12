@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt die Strecke so gut, dass er zur Ankunft aufwacht, egal wie tief er schläft
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Lindsay Gray]] · [[Wohngebiet am Rand (Gartenfeld)]] · [[Gärtnergasse]]
+- [[Gartenfeld]] · [[Lindsay Gray]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

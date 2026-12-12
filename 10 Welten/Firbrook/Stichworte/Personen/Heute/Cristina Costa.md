@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - „Kuppelhalle“ ist Pistazie mit Gold, „Ringbrücke“ hat bisher niemand verstanden
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Hamish Drummond]] · [[Ivy Turner]] · [[Herluinstraße]]
+- [[Gartenfeld]] · [[Hamish Drummond]] · [[Ivy Turner]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]

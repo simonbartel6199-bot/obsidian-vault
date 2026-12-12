@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - mittelgroß, sommersprossig, dunkelbraune Locken; Koch neben Seán Kavanagh im Gasthaus, darf in der Wachküche schälen, sonst nichts
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Seán Kavanagh]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]

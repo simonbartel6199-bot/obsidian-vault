@@ -19,7 +19,7 @@ Am Rand die Hofblöcke mit Weiden, Schafweiden und Streuobst.
 - hinter den Häusern der Hofblöcke, Apfel, Birne, Zwetschge
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Ategnatastraße]]
+- [[Unterstadt]]
 
 ## Fundstellen
 - [[Viertelband_Nord]]

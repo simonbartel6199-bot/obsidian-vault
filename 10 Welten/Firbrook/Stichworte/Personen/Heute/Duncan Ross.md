@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00359
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00359"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat eine Taschenlampe, die älter ist als er, und behauptet, sie finde Fehler von allein
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Hélène Lavoie]] · [[Kaya Lynch]] · [[Piotr Woźniak]] · [[Ruairi Brady]] · [[Gewerbe an der Bahn (Gartenfeld)]]
+- [[Gartenfeld]] · [[Hélène Lavoie]] · [[Kaya Lynch]] · [[Piotr Woźniak]] · [[Ruairi Brady]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]

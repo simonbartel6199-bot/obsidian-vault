@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat es aufgeschrieben, Jahr für Jahr, und behauptet, er wisse besser als das Hotel, wie gut ein Advent war
 
 ## Verbunden mit
-- [[Candlewick]] · [[Megan Sutherland]] · [[Main Street]]
+- [[Candlewick]] · [[Megan Sutherland]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]

@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will, dass im ganzen Tal jeder zu Fuß an Bargeld kommt
 
 ## Verbunden mit
-- [[Neustadt]] · [[Maryse Aziz]] · [[Firglen]] · [[Hauptplatz]]
+- [[Neustadt]] · [[Maryse Aziz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

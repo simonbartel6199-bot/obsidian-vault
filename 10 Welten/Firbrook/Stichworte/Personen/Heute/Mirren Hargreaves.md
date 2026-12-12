@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat die Kurkonzerte wieder an jedem Sonntag eingeführt und trinkt jeden Morgen als Erste ein Glas aus dem Brunnen im Brunnenhaus, „damit ich weiß, wovon ich rede“
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Gillian Talbot]] · [[Neujahrsgeläut]]
+- 
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung#9 · Die Kur an der Quelle]]

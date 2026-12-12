@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schläft nach dem Nachtdienst zwei Stunden auf dem Sofa im Café am Park, bevor sie heimfährt
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Cecil Wolstenholme]] · [[Harriet Moorhouse]] · [[Mönchsufer]]
+- [[Klosterbrunn]] · [[Cecil Wolstenholme]] · [[Harriet Moorhouse]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

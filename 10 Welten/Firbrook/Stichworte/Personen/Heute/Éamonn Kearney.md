@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Zeigt jedem, der fragt, in der Sakristei die Laterne des Laternenanzünders und lässt niemanden sie anfassen
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Alistair Cameron]] · [[Tabea Reinhardt]] · [[Eannaplatz]]
+- [[Kirchacker]] · [[Alistair Cameron]] · [[Tabea Reinhardt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]

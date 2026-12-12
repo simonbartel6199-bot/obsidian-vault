@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - lernt, die Blockbohlen an den Ecken zu verkämmen
 
 ## Verbunden mit
-- [[Neelville]] · [[Aurélie Dupuis]] · [[Eirik Hansen]] · [[Leif Ohrt]]
+- [[Neelville]] · [[Aurélie Dupuis]] · [[Eirik Hansen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Gassen]]

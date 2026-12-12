@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00120
 welt: "[[Firbrook]]"
 aliases: ["Isabeau", "FB-P-00120"]
@@ -30,7 +29,7 @@ Isabeau Fitz-Néel, die Tochter des Hugues, fährt selbst Rennen, hat schon zwei
 - … weitere 7 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Glenhaven Ring GmbH]] · [[Néel]] · [[Salzpass]] · [[Vorland]] · [[Brynn Duval]]
+- [[Glenhaven Ring GmbH]] · [[Néel]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Rennstrecke#Kopf]]

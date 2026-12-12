@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Glühwein und warmer Räucherfisch vor der Räucherkate
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Knud Ingwersen]] · [[Ronja Tierney]] · [[Netzgasse]] · [[Weihnachtsmarkt der Stadt]]
+- [[Fischerwiek]] · [[Knud Ingwersen]] · [[Ronja Tierney]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Altwiek]]

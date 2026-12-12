@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt jede Adresse in den Gassen und auch die, die es nicht gibt; Pakete für Leute, die nicht da sind, legt sie bei Gardner ab, was offiziell niemand weiß
 
 ## Verbunden mit
-- [[Neustadt]] · [[Norman Gardner]] · [[Untertorstraße]] · [[Salzstraße]]
+- [[Neustadt]] · [[Norman Gardner]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]

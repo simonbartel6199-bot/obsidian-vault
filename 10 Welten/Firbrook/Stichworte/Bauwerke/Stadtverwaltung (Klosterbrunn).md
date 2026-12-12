@@ -1,7 +1,7 @@
 ---
 typ: bauwerk
 welt: "[[Firbrook]]"
-aliases: ["ST-62"]
+aliases: ["ST-62", "Stadtverwaltung"]
 liegt_in: "[[Klosterbrunn]]"
 nummer: ST-62
 stufe: A
@@ -34,7 +34,7 @@ Baujahre 1903–1906 · Belle Époque in ihrer prunkvollsten Form, an allen Seit
 - Inschrift: im Fries über dem Erdgeschoss in vergoldeten Buchstaben STADTVERWALTUNG, darunter die Jahreszahl 1906.
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Stadtverwaltung Firbrook]] · [[Edmond Aubry]] · [[Fernand Delattre]] · [[Polizeiinspektion (Unterstadt)]] · [[Ategnatastraße]] · [[Polizeiinspektion]]
+- [[Klosterbrunn]] · [[Stadtverwaltung Firbrook]] · [[Edmond Aubry]] · [[Fernand Delattre]] · [[Polizeiinspektion (Unterstadt)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

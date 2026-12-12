@@ -23,7 +23,7 @@ Ringsum die Bunte Reihe, das Wohnviertel von 1895–1960.
 - Solveig Sveinsson, die die Bunte Reihe baute
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Sveinssonstraße]] · [[Neustadt]] · [[Salzstraße]] · [[Klosterbrunn]] · [[Gartenfeld]] · [[Solveig Sveinsson]] · [[Luciafest in der Fischerwiek]]
+- [[Fischerwiek]]
 
 ## Fundstellen
 - [[Viertelband_West]]

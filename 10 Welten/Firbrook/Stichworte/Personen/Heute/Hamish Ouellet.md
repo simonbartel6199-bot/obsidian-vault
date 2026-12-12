@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Buch der Menschen Firbrooks, Neustadt
 
 ## Verbunden mit
-- [[Neustadt]] · [[Diviciacosstraße]] · [[Pilgerstraße]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]

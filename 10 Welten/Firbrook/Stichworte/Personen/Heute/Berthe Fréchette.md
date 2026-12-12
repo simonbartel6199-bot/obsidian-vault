@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 
 ## Verbunden mit
-- [[Boudreau-Hof]] · [[Johanne Boudreau]] · [[Ategnatastraße]]
+- 
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]

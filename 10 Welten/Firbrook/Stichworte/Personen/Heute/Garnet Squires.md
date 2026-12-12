@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - NKTW Candlewick
 
 ## Verbunden mit
-- [[Rettungsdienst der Stadt]] · [[Candlewick]]
+- [[Rettungsdienst der Stadt]]
 
 ## Fundstellen
 - [[Organisationsband_Rettungsdienst#Aufstellung]]

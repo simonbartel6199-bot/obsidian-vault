@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - fährt die Touren nach Neelville und auf die Höfe des Vorlands; kennt jeden Hofhund mit Namen und hat für jeden ein Leckerli in der Jackentasche
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Neelville]]
+- [[Kirchacker]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Ambulante Pflege]]

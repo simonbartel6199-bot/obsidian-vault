@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem Adventsmarkt auf der Festwiese
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Cédric Gagné]] · [[Jonte Kühn]] · [[Eannaplatz]] · [[Weihnachtsmarkt der Stadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
+- [[Kirchacker]] · [[Cédric Gagné]] · [[Jonte Kühn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]

@@ -18,7 +18,7 @@ der Platz vor der Kirche
 - Name nach: Pfarrer Dónal, der die Kirche baute
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Pfarrer Dónal]] · [[Kirche mit Kirchhof (Unterstadt)]] · [[Strohsterne am größten Bergahorn]] · [[Weihnachtsbaum am Dónalsplatz]]
+- [[Unterstadt]] · [[Pfarrer Dónal]] · [[Kirche mit Kirchhof (Unterstadt)]]
 
 ## Fundstellen
 - [[Viertelband_Nord]]

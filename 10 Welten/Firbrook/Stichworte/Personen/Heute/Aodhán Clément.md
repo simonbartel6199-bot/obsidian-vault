@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Firwater]] · [[Herluinstraße]]
+- [[Gartenfeld]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]

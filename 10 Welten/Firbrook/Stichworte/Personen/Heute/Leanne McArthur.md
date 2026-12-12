@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schläft am Vormittag in der Glasveranda, weil es dort am stillsten ist, und die ganze Straße weiß das
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Bunte Reihe (Fischerwiek)]] · [[Aubry-Ring]]
+- [[Fischerwiek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

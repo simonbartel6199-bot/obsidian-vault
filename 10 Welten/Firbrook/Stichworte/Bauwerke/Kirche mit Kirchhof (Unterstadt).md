@@ -29,7 +29,7 @@ Baujahre 1378–1412 · englische Pfarrkirche aus grauem Kalkstein mit Zinnentur
 - Kirchhof: ringsum eine Trockenmauer aus grauem Bruchstein mit aufrecht gestellten Decksteinen; am Hauptweg ein überdachtes Friedhofstor aus Eichenholz auf Steinsockel mit Bänken unter dem Dach; Grabsteine im Rasen, alte Eiben und ein steinernes Kreuz.
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Pfarrer Dónal]] · [[Dónalsplatz]] · [[Firwater]]
+- [[Unterstadt]] · [[Pfarrer Dónal]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

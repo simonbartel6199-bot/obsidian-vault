@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - streng, hütet die Mettenschicht und das Adventstrikot wie ihr eigenes
 
 ## Verbunden mit
-- [[Candlewick HC]] · [[Mettenschicht]]
+- [[Candlewick HC]]
 
 ## Fundstellen
 - [[Vereinsbuch_Eishockey#Kapitel 6 · Präsidium und Vorstand]]

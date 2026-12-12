@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will den Wagen eines Tages an seine Tochter weitergeben, wenn sie den Führerschein hat
 
 ## Verbunden mit
-- [[Neelville]] · [[Salzpass]]
+- [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Zählt jeden Hubschrauber, der landet, und hat eine Liste an der Kühlschranktür
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Mönchsufer]] · [[Megan Bramwell]] · [[Bethany Crowther]]
+- [[Klosterbrunn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - jüngster Spieler, gelernter Center, wird für mehr gehandelt
 
 ## Verbunden mit
-- [[Candlewick HC]] · [[Glenhaven]]
+- [[Candlewick HC]]
 
 ## Fundstellen
 - [[Vereinsbuch_Eishockey#Kapitel 8 · Kader]]

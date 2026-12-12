@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wohnt in Gartenfeld, zieht im Sommer Tomaten in seinem Garten und bringt im Herbst Kisten davon in die Wache
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Derby der Pässe]] · [[Sonnenfeuer]] · [[Gartenfeld]]
+- [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Leitung]]

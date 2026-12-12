@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Markt am Bahnhof
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Finola MacLean]] · [[Lachlan McLaren]] · [[Wohngebiet am Rand (Gartenfeld)]]
+- [[Gartenfeld]] · [[Finola MacLean]] · [[Lachlan McLaren]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

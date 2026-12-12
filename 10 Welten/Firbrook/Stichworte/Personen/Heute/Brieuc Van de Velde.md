@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Restaurator; pflegt die barocke Ausmalung und streitet mit Aurélie Dupuis darüber, ob Lüftlmalerei an eine Kirche gehört
 
 ## Verbunden mit
-- [[Aurélie Dupuis]]
+- 
 
 ## Fundstellen
 - [[Themenband_Kirchen_und_Glaube#Die Kirche am Anger in Neelville]]

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Linkshänder, im ersten Profijahr
 
 ## Verbunden mit
-- [[Firbrook HK]] · [[Klosterbrunn]]
+- [[Firbrook HK]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kader]]

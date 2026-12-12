@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01407
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01407"]
@@ -25,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will im selben Sommer Abitur und Titel
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Agatha-MacCorquodale-Schulen]] · [[Salzpass]] · [[Rennen auf der Rennstrecke]]
+- [[Glenhaven]] · [[Agatha-MacCorquodale-Schulen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]

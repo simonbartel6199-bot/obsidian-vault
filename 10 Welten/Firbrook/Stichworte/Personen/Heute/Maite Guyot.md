@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will erleben, dass jemand aus dem Tal bei der WEC am Ring startet
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Salzpass]] · [[Blandovikastraße]]
+- [[Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]

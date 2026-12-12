@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Läuft im Winter mit Stirnlampe über die Loipe am Ulfsring, bevor die Frühschicht beginnt
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Ailsa Kowalczyk]] · [[Ulfsring]]
+- [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Die fünf Dienstgruppen]]

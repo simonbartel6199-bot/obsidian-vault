@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - stand mit zehn als Balljunge am Rasen; erstes Profijahr
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]] · [[Gartenfeld]]
+- [[Firbrook Athletic 1900]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Kader der Saison]]

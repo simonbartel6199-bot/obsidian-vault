@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Privatfahrerin, Candlewick
 
 ## Verbunden mit
-- [[Candlewick]]
+- 
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Motorsport]]

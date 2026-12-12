@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Weiß, wer im Pflegeheim Geburtstag hat, und schickt eine Karte hinüber
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Laurie Atkinson]] · [[Nick Olaus]] · [[Sinéad Farrell]] · [[Eannaplatz]]
+- [[Kirchacker]] · [[Laurie Atkinson]] · [[Nick Olaus]] · [[Sinéad Farrell]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]

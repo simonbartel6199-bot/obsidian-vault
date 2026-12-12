@@ -30,7 +30,7 @@ Baujahre 1909–1911 · Volksbad mit Fassade aus grauem Kalkstein wie in der Unt
 - Zierrat: Kandelaber mit drei Laternen beiderseits des Portals, Wandlaternen an den Seitenflügeln, über dem Portal eine Uhr in einem Sandsteinrahmen.
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Ronna MacIlwraith]] · [[Wohngebiet Unterstadt]] · [[MacIlwraithstraße]]
+- [[Unterstadt]] · [[Ronna MacIlwraith]] · [[Wohngebiet Unterstadt]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - mittelgroß, jungenhaftes Gesicht, kurze Locken; Neffe von Rhys Okafor, kommt, wann er darf
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Rhys Okafor]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#4 · Hauptwache · Loser Kern]]

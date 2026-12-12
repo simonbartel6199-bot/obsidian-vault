@@ -22,7 +22,7 @@ verschütteter Weiler am Osthang, Bergsturz von 1741
 - Ollersgrund / Stille Halde
 
 ## Verbunden mit
-- [[Gebirge]] · [[Die Stille Halde (1741)]] · [[Ollersalm (Gebirge)]]
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

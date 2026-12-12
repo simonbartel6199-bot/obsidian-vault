@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - kam vor zehn Jahren aus der Kathedrale herüber und hat gelernt, dass man in der Unterstadt erst nach der Messe im Wirtshaus erfährt, wie die Predigt war. *(Buch der Menschen)*
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Chris Tus]] · [[Fergal Daly]] · [[Nerys Bowen]] · [[Alte Unterstadt]] · [[Treasa MacIain]]
+- [[Unterstadt]] · [[Chris Tus]] · [[Fergal Daly]] · [[Nerys Bowen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]

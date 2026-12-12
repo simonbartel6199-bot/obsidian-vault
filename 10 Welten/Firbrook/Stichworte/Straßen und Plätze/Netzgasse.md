@@ -18,7 +18,7 @@ die alte Gasse durch die Altwiek vom Steinarplatz nach Westen, zwischen den Netz
 - Name nach: den Netzen der Fischer, die hier zum Trocknen hingen
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Steinarplatz]]
+- [[Fischerwiek]]
 
 ## Fundstellen
 - [[Viertelband_West]]

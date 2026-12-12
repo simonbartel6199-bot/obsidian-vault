@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - die Kinder ziehen die erste Kerze des Kalenders; Eröffnung mit allen Gemeinden
 
 ## Verbunden mit
-- [[Neustadt]] · [[Zunftgasse]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]

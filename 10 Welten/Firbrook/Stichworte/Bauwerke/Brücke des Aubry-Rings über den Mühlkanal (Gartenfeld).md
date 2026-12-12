@@ -28,7 +28,7 @@ Baujahre 1908 · Bogenbrücke aus Backstein und Haustein wie die Brücken der Gr
 - Belag: Fahrbahn mit Kopfsteinpflaster, Gehwege mit Kalksteinplatten; an den Widerlagern je eine Treppe zum Wasser.
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Archibald Pantulf]] · [[Edmond Aubry]] · [[Aubry-Ring]]
+- [[Gartenfeld]] · [[Archibald Pantulf]] · [[Edmond Aubry]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

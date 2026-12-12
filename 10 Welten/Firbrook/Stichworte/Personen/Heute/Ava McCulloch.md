@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - im ersten Jahr nach der Ausbildung; hält beim Klettern unten die Matte
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Leonor Madden]]
+- 
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

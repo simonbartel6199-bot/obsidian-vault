@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Baut nach Feierabend an einem Baumhaus im Wohngebiet, das inzwischen zwei Stockwerke hat
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Axel Schweiß]] · [[Scott Moreau]] · [[Gewerbe an der Bahn (Gartenfeld)]]
+- [[Gartenfeld]] · [[Axel Schweiß]] · [[Scott Moreau]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]

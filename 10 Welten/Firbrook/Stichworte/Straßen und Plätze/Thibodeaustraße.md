@@ -19,7 +19,7 @@ die Querstraße vom Bahnhofsplatz an der Ostseite zur Herluinstraße
 - Name nach: Normand Thibodeau, der das halbe Bahnhofsviertel baute
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Normand Thibodeau]] · [[Herluinstraße]]
+- [[Gartenfeld]] · [[Normand Thibodeau]]
 
 ## Fundstellen
 - [[Viertelband_Gartenfeld]]

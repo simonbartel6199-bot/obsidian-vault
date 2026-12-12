@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Véronique Boyd (52)
 
 ## Verbunden mit
-- [[Véronique Boyd]]
+- 
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

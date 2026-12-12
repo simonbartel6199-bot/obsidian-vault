@@ -18,7 +18,7 @@ von der Untertorstraße nach Osten über den Litumaraplatz bis an die Mauer, ca.
 - Name nach: Iantumara, der Gerberstochter, die um 1220 die Ategnatoi sammelte
 
 ## Verbunden mit
-- [[Neustadt]] · [[Iantumara]] · [[Untertorstraße]] · [[Litumaraplatz]]
+- [[Neustadt]] · [[Iantumara]]
 
 ## Fundstellen
 - [[Viertelband_Altstadt]]

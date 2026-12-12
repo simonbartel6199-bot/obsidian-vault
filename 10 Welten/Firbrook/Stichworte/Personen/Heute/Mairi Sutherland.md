@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - seit 2012 dabei, schoss mit 16 das Tor zum Aufstieg in die WFC; Försterin im Stadtwald, im Spiel unermüdlich
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]] · [[Unterstadt]] · [[Deirdre O'Sullivan]]
+- [[Firbrook Athletic 1900]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Kader der Saison]]

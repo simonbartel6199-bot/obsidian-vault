@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ziegen im Stall, Kakao mit Ziegenmilch
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Delyth Robertson]] · [[Muirnes Trift]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
+- [[Kirchacker]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

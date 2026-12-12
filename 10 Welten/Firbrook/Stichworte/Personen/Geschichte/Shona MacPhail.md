@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00177
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00177"]
@@ -26,7 +25,7 @@ Oberschwester Shona MacPhail hält das Krankenhaus zwei Winter lang am Laufen, a
 - Oberschwester Shona MacPhail, die das Krankenhaus durch die Grippewinter und das Hochwasser brachte
 
 ## Verbunden mit
-- [[Firwater]] · [[Mühlkanal]]
+- 
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-31 · Krankenhaus · A]]

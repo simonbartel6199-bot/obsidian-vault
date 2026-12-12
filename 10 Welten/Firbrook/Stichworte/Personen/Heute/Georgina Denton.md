@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bekommt von Felicity Bentley die Gräber, von Sabine Metcalfe die Handschriften dazu
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Alfie Eastwood]] · [[Felicity Bentley]] · [[Neil Radcliffe]] · [[Reuben Barker]] · [[Toby Haworth]] · [[Ategnatastraße]] · [[Sabine Metcalfe]]
+- [[Klosterbrunn]] · [[Alfie Eastwood]] · [[Felicity Bentley]] · [[Neil Radcliffe]] · [[Reuben Barker]] · [[Toby Haworth]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

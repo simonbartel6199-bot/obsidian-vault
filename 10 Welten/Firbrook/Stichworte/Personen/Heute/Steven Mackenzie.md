@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Viertelband Ost
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Stadtwerke]] · [[Isabeaustraße]] · [[Ella Mackenzie]]
+- [[Kirchacker]] · [[Stadtwerke]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spezialist für das Spiel mit sieben Feldspielern gegen sechs
 
 ## Verbunden mit
-- [[Firbrook HK]] · [[Fischerwiek]]
+- [[Firbrook HK]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Trainerstab]]

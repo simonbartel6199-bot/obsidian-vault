@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sohn von Freya Wiese; darf bei der Übung der Wehr den Schlauch halten und hilft auf dem Hof der Großeltern beim Melken
 
 ## Verbunden mit
-- [[Neelville]] · [[Marthe Lefebvre]] · [[Freya Wiese]]
+- [[Neelville]] · [[Marthe Lefebvre]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Gassen]]

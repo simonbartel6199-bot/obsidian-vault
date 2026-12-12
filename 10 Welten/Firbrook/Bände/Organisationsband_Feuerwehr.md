@@ -232,7 +232,7 @@ Zwischen 5 und 6 die Durchfahrt unter dem Uhrenturm, ohne Stellplatz. Drehleiter
 
 ## 5 · Ausstattung
 
-**Lesart.** Je Fahrzeug eine Zeile. **Besatzung** ist die Zahl der Sitzplätze; mit wie vielen das Fahrzeug tatsächlich ausrückt, steht in Kapitel 3 („Woraus sich die Stärke ergibt“). **Typische Beladung** in Stichworten nach der jeweiligen DIN oder Baubeschreibung; **Besonderheiten** nennt, was darüber hinausgeht, und besondere Bauweise oder Funktionen. Maße, Motor, Pumpe, Tank, Kran, Leiter und Aufbaudetails stehen allein im Fuhrparkdokument *(offen)*. **Kennungen** folgen in Kapitel 12 *(offen)*.
+**Lesart.** Je Fahrzeug eine Zeile. **Besatzung** ist die Zahl der Sitzplätze; mit wie vielen das Fahrzeug tatsächlich ausrückt, steht in Kapitel 3 („Woraus sich die Stärke ergibt“). **Typische Beladung** in Stichworten nach der jeweiligen DIN oder Baubeschreibung; **Besonderheiten** nennt, was darüber hinausgeht, und besondere Bauweise oder Funktionen. Maße, Motor, Pumpe, Tank, Kran, Leiter und Aufbaudetails stehen allein im Fuhrparkdokument. **Kennungen** stehen in Kapitel 12.
 
 ### Hauptwache, Fahrzeughalle
 

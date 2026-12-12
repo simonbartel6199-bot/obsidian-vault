@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Trägt vier Teller auf einem Arm und erklärt den Gästen nebenbei, warum es in der Neustadt kein Parkhaus gibt
 
 ## Verbunden mit
-- [[Neustadt]] · [[Soren Kjeldsen]] · [[Hauptplatz]]
+- [[Neustadt]] · [[Soren Kjeldsen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

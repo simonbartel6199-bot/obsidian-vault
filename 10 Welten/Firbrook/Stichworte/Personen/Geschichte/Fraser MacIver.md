@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00075
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00075"]
@@ -22,7 +21,7 @@ Der Bauer Fraser MacIver aus dem Kessel bekränzt seinen ersten Erntewagen mit �
 - Fraser MacIver aus dem Kessel, der 1817 den ersten Erntewagen bekränzte
 
 ## Verbunden mit
-- [[Erntewagenfest]]
+- 
 
 ## Fundstellen
 - [[Geschichtsbuch#Die Klosterstube und der Erntewagen (1817)]]

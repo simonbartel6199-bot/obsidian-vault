@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Neustadt]] · [[Karsten Bier]] · [[Róisín Doyle]] · [[Untertorstraße]] · [[Salzstraße]] · [[MacPherson-Hof]]
+- [[Neustadt]] · [[Karsten Bier]] · [[Róisín Doyle]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]

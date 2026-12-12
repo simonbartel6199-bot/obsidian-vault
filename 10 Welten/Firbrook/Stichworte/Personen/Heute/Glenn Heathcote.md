@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Maronen im Hof, für jedes Kind ein Glücksbringer
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Neujahrsgeläut]]
+- [[Klosterbrunn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]

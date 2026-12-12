@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bringt jeden April als Erste Blumen an den Gedenkstein am Burgweg und sagt dabei die sieben Namen auf, ohne nachzulesen
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Gérard Fontaine]] · [[Margarete Hartwig]] · [[Alte Unterstadt]] · [[Bláthnaidgasse]] · [[Burgweg]] · [[Gedenken an die Sieben von 1848]]
+- [[Unterstadt]] · [[Gérard Fontaine]] · [[Margarete Hartwig]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]

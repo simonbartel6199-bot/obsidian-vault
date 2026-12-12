@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - klein, gebeugt, weißer Haarkranz; fuhr noch Fahrzeuge mit Doppelkupplung und erklärt das jedem, der stillhält
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Mateo Gallagher]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#7 · Ehrenabteilung]]

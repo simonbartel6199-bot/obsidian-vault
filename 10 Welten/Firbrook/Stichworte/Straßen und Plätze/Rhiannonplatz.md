@@ -28,7 +28,7 @@ Baujahr des Standbilds um 1465 · spätgotisches Standbild aus Kalkstein, farbig
 - In den Händen: in der Rechten der große Schlüssel der Burg, in der Linken ein Buch, das Gesetzbuch des Tals.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Salzstraße]] · [[Bildhauer Gwrhyd]] · [[Fürstin Rhiannon]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

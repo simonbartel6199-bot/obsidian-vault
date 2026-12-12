@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00496
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00496"]
@@ -26,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - ist in Glenhaven aufgewachsen, in der Stadt ausgebildet und wieder heimgekommen; geht mit den Kindern jeden Herbst an die Steinwälle im Wald und erzählt vom Raben (Ortsband Glenhaven)
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Blandovikastraße]] · [[Morvengasse]] · [[Candlewick]] · [[Niamh Snook]]
+- [[Glenhaven]]
 
 ## Fundstellen
 - [[Ortsband_Glenhaven#Was das Dorf selbst hat]]

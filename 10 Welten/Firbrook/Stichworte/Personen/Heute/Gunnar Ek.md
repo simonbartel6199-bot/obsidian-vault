@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sagt, ein Käse müsse zwei Winter schlafen, sonst sei er aus dem Kessel
 
 ## Verbunden mit
-- [[Neelville]] · [[Ole Ek]]
+- [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

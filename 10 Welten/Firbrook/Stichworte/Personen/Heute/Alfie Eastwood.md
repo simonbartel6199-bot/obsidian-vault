@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt nach drei Jahren jeden Schlüssel im Haus und die Hälfte der Geschichten dazu
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Georgina Denton]] · [[Ategnatastraße]]
+- [[Klosterbrunn]] · [[Georgina Denton]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

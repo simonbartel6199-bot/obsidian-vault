@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Neustadt]] · [[Melitta Mann]] · [[Philippa Stewart]] · [[Hauptplatz]]
+- [[Neustadt]] · [[Melitta Mann]] · [[Philippa Stewart]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

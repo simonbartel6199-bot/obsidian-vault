@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Trägt im Winter eine Pelzmütze, die nicht zur Uniform gehört, und niemand im Präsidium hat es je gewagt, etwas zu sagen
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Candlewick]]
+- [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Außenposten Candlewick]]

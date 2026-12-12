@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - gelernter Krankenpfleger, hat den Dienst vor fünfzehn Jahren mit zwei Autos gegründet; macht die Dienstpläne nachts am Küchentisch und nimmt Touren nach Candlewick am liebsten selbst
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Aubry-Ring]] · [[Candlewick]]
+- [[Kirchacker]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Ambulante Pflege]]

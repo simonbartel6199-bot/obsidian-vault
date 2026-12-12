@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - seit 1984 Hüttenwart, geht jeden Herbst mit Taran Humphreys alle Hütten ab
 
 ## Verbunden mit
-- [[Bergwacht]] · [[Taran Humphreys]]
+- [[Bergwacht]]
 
 ## Fundstellen
 - [[Organisationsband_Bergwacht#Benannte Personen]]

@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Dörfer, Glenhaven, Höfe)
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Franz Ohse]] · [[Weihnachtsmarkt der Stadt]]
+- [[Glenhaven]] · [[Franz Ohse]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

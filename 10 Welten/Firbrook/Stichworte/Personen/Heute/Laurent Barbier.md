@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat den Namen geerbt und das Handwerk dazu und sagt, anders wäre es auch komisch gewesen
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Ayla Strachan]] · [[Gunnar Boysen]] · [[Ilona Hammond]] · [[Milan Larsen]] · [[Ole Andersen]] · [[Wilma Henderson]] · [[Sveinssonstraße]]
+- [[Fischerwiek]] · [[Ayla Strachan]] · [[Gunnar Boysen]] · [[Ilona Hammond]] · [[Milan Larsen]] · [[Ole Andersen]] · [[Wilma Henderson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]

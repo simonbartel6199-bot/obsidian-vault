@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fischerwiek, Glenhaven
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Nele Vasseur]] · [[Neustadt]] · [[Sveinssonstraße]] · [[Glenhaven]] · [[Luciafest in der Fischerwiek]]
+- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]

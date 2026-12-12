@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - schnell im Eins-gegen-eins
 
 ## Verbunden mit
-- [[Firbrook HK]] · [[Fischerwiek]]
+- [[Firbrook HK]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kader]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00121
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00121"]
@@ -30,7 +29,7 @@ Isla, die Tochter eines Tuchhändlers, hat bei einem Mönch heimlich lesen geler
 - … weitere 14 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Bergwacht]] · [[Seren Ó Riain]] · [[Roderick Lamont]] · [[René Gaillard]] · [[Martha Dunne]] · [[Gregor Urquhart]] · [[Colin Sweeney]] · [[Bridget Maxwell]] · [[Abt Aodh]] · [[Agnes McQueen]] · [[Abt Adrien]] · [[Isla-Hochschule]]
+- [[Bergwacht]] · [[Seren Ó Riain]] · [[Roderick Lamont]] · [[René Gaillard]] · [[Martha Dunne]] · [[Gregor Urquhart]] · [[Colin Sweeney]] · [[Bridget Maxwell]] · [[Abt Aodh]] · [[Agnes McQueen]] · [[Abt Adrien]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Kloster#9 · Hochschule]]

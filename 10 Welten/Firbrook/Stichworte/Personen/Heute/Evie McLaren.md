@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - erstes Jahr bei den Frauen
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]] · [[Neustadt]]
+- [[Firbrook Athletic 1900]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Kader der Saison]]

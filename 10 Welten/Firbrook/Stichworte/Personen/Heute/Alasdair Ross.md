@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spielt in der Saloon-Bar am Freitag Fiddle, die Lieder, die seine Familie aus Übersee mitgebracht hat
 
 ## Verbunden mit
-- [[Candlewick]] · [[Rainer Zufall]] · [[Nationalpark]]
+- [[Candlewick]] · [[Rainer Zufall]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hang]]

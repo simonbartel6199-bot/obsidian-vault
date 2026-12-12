@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Geht jeden Abend einmal unter den Linden um die Kapelle, bevor sie das Tor schließt
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Georgina Denton]] · [[Neil Radcliffe]] · [[Reuben Barker]] · [[Toby Haworth]] · [[Ategnatastraße]]
+- [[Klosterbrunn]] · [[Georgina Denton]] · [[Neil Radcliffe]] · [[Reuben Barker]] · [[Toby Haworth]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

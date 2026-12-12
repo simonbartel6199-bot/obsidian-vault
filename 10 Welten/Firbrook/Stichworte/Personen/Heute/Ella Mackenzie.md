@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Tochter von Steven Mackenzie; geht in die Klasse von Ilka Vaughan und weiß schon, welche Laterne als nächste kaputtgeht
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Steven Mackenzie]] · [[Ilka Vaughan]]
+- [[Kirchacker]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]

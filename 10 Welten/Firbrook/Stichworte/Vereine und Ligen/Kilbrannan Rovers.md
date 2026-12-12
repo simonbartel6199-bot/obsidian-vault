@@ -22,7 +22,7 @@ Fußballverein aus Kilbrannan in der NFL; Gründungsmitglied der Liga und Derby-
 - Frauen in der WFC
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]] · [[Derby der Pässe]]
+- [[Firbrook Athletic 1900]]
 
 ## Fundstellen
 - [[Ligenband]]

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Backt sonntags Kuchen für die Nachbarn und schickt ihn mit Ailbhe Rowe von Haus zu Haus
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Christian Steifen]] · [[Lorna Tizzard]] · [[Ailbhe Rowe]]
+- [[Glenhaven]] · [[Christian Steifen]] · [[Lorna Tizzard]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hintergassen]]

@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat am Teich seines Vaters noch keinen Frosch gefangen
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Agatha-MacCorquodale-Schulen]] · [[Vicky Oldroyd]] · [[Kurpark-Lauf]]
+- [[Klosterbrunn]] · [[Agatha-MacCorquodale-Schulen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]
