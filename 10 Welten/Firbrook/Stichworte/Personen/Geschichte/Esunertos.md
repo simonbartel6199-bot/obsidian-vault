@@ -19,6 +19,7 @@ Angeführt wird er von Esunertos aus dem Kessel.
 - Angeführt wird er von Esunertos aus dem Kessel.
 - Im Frühjahr 1053 verrät ein Hirte das Versteck des Esunertos in einer Höhle oberhalb des Kessels.
 - Esunertos und neununddreißig seiner Männer werden an den Grenzsteinen auf der Alm gehängt, die einst Moritasgos gesetzt hatte.
+- Onomaris, deren Mann mit Esunertos an den Grenzsteinen gehängt worden ist, sieht vom Hof aus, wo die Pferde verschwunden sind.
 - Esunertos aus dem Kessel, Anführer des Aufstands 1051 bis 1053
 
 ## Verbunden mit
@@ -26,4 +27,5 @@ Angeführt wird er von Esunertos aus dem Kessel.
 
 ## Fundstellen
 - [[Geschichtsbuch#Der Aufstand]]
+- [[Geschichtsbuch#Der Turm]]
 - [[Ortsband_Glenhaven#3 · Struktur]]

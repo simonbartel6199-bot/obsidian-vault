@@ -26,7 +26,7 @@ Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten a
 - Wappenfries: die Häuser Tancrède und Eporedorix im Wechsel.
 - am Ostgiebel, aus Sandstein über die ganze Höhe bis in die Tonne, mit einer Haube voller Wappen und Figuren: in der Mitte die Häuser Tancrède und Eporedorix, darum die sechs Häuser der Burgmannen, gehalten von Rittern und Löwen, farbig gefasst und vergoldet
 - aus der Halle des Hauses Vindoros, die vor Tancrède auf dem Burghügel stand
-- … weitere 22 Stellen in den Fundstellen
+- … weitere 23 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Fürstin Rhiannon]] · [[Mahaut]] · [[Eporedorix]] · [[Céleste]] · [[Fürst Onfroi]]

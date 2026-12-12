@@ -35,6 +35,7 @@ Grenzsteine auf den Almen zwischen Vorland und Kessel, zum Teil erhalten
   - [[Geschichtsbuch#Der Verrat]]
   - [[Geschichtsbuch#Der Mönch]]
   - [[Geschichtsbuch#Der Aufstand]]
+  - [[Geschichtsbuch#Der Turm]]
   - [[Geschichtsbuch#Anhang · Benannte Orte]]
 - [[Bauwerksbuch_Burg]]
   - [[Bauwerksbuch_Burg#3.1 · Burggarten, Halsgraben und Torhaus]]
