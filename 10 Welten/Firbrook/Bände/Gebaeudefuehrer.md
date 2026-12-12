@@ -3017,7 +3017,7 @@ Ein Rundtempel von Ø **8 m** auf **drei** Stufen, mit **acht** ionischen Säule
 | Halsgraben | **ca. 8 m** breit, **ca. 5 m** tief | in den Fels geschlagen, gemauerte Böschungen, auf der Sohle Farn und Moos |
 | Torhaus | **12 × 16 m**, Traufe **15 m**, Walmdach bis **ca. 23 m** | am Burgweg auf **ca. 1.069 m**; zwei Geschosse über der Durchfahrt, zum Graben ein Wurferker auf **drei** Kragsteinen, an den Ecken zwei Scharwachttürmchen; Walmdach mit **zwei** Spitzgauben |
 | Durchfahrt | **4 m** breit, **4,5 m** hoch, **12 m** lang | Spitzbogen mit Wappenstein, Fallgitter aus Eichenholz mit Eisenspitzen in der Nut, Mordloch im Gewölbe, Torflügel aus Eiche |
-| Zugbrücke | **ca. 8 m** lang, **4 m** breit | Eichenbohlen auf Eisenträgern, für Lieferfahrzeuge verstärkt; Ketten über Rollen, Gegengewichte im Torhaus, eine Zugbrückenblende in der Torwand |
+| Zugbrücke | **ca. 8 m** lang, **4 m** breit | Eichenbohlen auf Eisenträgern, für Lieferfahrzeuge verstärkt, trägt **18 t** *(Entwurf)*; Ketten über Rollen, Gegengewichte im Torhaus, eine Zugbrückenblende in der Torwand |
 | Zwingertor | Rondell Ø **16 m**, **14 m** hoch, Kegelhelm bis **ca. 21 m** | an der Nordostspitze auf **ca. 1.077 m**; außen Wappenstein und Pechnase, oben Zinnen unter dem Helm |
 | Tunnel | **ca. 25 m** lang im Bogen um den Treppenkern, **4 m** breit, **4,5 m** hoch | Tonnengewölbe aus Quadern, in der Mitte ein zweites Fallgitter, Laternen in Nischen |
 | Rampen | **ca. 280 m** lang, **6 m** breit, Steigung **ca. 1 %** | im Nordwesten an der Innenseite der Zwingermauer zum Vorburgtor; Kalksteinpflaster, Brüstung mit Sitzsteinen zum Hang, an der Bergseite eine Reihe Linden |
