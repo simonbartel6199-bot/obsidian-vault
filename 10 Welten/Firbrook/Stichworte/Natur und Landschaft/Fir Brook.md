@@ -19,10 +19,9 @@ Bach, 4 m; Namensgeber der Stadt, selbst nach dem Tal benannt · vom Nordhang in
 - Bedeutung: Tannenbach
 - Art: Bach, 4 m; Namensgeber der Stadt, selbst nach dem Tal benannt
 - Lage: vom Nordhang in den Froschweiher
-- Fünf Bäche, ca. 4 m breit, mit Wasserfällen: Fallbrook vom Edelweißsee in den Seerosenweiher, Steinbach vom Nordosthang in den Seerosenweiher, Teapot Brook vom Miner's Lake in den Biberweiher (bei Glenhaven), Fir Brook vom Nordhang in den Froschweiher, Glacierbrook vom Glaciertarn in die Firwater.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Tal]] · [[Froschweiher]] · [[Fallbrook]] · [[Edelweißsee]] · [[Seerosenweiher]] · [[Steinbach]] · [[Teapot Brook]] · [[Miner's Lake]] · [[Biberweiher]] · [[Glenhaven]] · [[Glacierbrook]] · [[Glaciertarn]] · [[Firwater]]
+- [[Gebirge]] · [[Tal]] · [[Froschweiher]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -30,7 +29,5 @@ Bach, 4 m; Namensgeber der Stadt, selbst nach dem Tal benannt · vom Nordhang in
   - [[Ortsnamenregister#4 · Gewässer]]
 - [[Ausnahmenregister]]
   - [[Ausnahmenregister#1 · Namen]]
-- [[Stadtband]]
-  - [[Stadtband#Umland]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Wasser]]

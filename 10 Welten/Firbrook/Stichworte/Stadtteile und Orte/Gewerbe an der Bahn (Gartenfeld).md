@@ -42,8 +42,6 @@ Am Mühlkanal das Kanalviertel mit den Grachten, an der Herluinstraße das Bahnh
 - [[Oertliches_Netz_Gartenfeld]]
   - [[Oertliches_Netz_Gartenfeld#1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Gartenfeld#2.5 · Gewerbe an der Bahn und Güterbahnhof]]
-- [[Stadtband]]
-  - [[Stadtband#Gartenfeld]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#1 · Überblick]]
   - [[Themenband_Infrastruktur#7 · Güterverkehr]]

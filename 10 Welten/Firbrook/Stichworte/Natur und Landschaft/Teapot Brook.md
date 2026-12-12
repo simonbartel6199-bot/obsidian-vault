@@ -19,10 +19,9 @@ Bach, 4 m, an den Teehäusern vorbei · vom Miner's Lake in den Biberweiher
 - Bedeutung: Teekannenbach
 - Art: Bach, 4 m, an den Teehäusern vorbei
 - Lage: vom Miner's Lake in den Biberweiher
-- Fünf Bäche, ca. 4 m breit, mit Wasserfällen: Fallbrook vom Edelweißsee in den Seerosenweiher, Steinbach vom Nordosthang in den Seerosenweiher, Teapot Brook vom Miner's Lake in den Biberweiher (bei Glenhaven), Fir Brook vom Nordhang in den Froschweiher, Glacierbrook vom Glaciertarn in die Firwater.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Tal]] · [[Miner's Lake]] · [[Biberweiher]] · [[Fallbrook]] · [[Edelweißsee]] · [[Seerosenweiher]] · [[Steinbach]] · [[Glenhaven]] · [[Fir Brook]] · [[Froschweiher]] · [[Glacierbrook]] · [[Glaciertarn]] · [[Firwater]]
+- [[Gebirge]] · [[Tal]] · [[Miner's Lake]] · [[Biberweiher]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -32,8 +31,6 @@ Bach, 4 m, an den Teehäusern vorbei · vom Miner's Lake in den Biberweiher
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#1 · Überblick]]
   - [[Ortsband_Glenhaven#3 · Struktur]]
-- [[Stadtband]]
-  - [[Stadtband#Umland]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Wasser]]
 - [[Themenband_Weihnachten_und_Advent]]

@@ -182,8 +182,6 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
   - [[Personenband_Feuerwehr#Gruppenführerinnen und Gruppenführer]]
   - [[Personenband_Feuerwehr#Weitere im harten Kern]]
   - [[Personenband_Feuerwehr#3 · Hauptwache · Erweiterter Kern]]
-- [[Stadtband]]
-  - [[Stadtband#Kirchacker]]
 - [[Terminkalender]]
   - [[Terminkalender#Januar]]
   - [[Terminkalender#Oktober]]

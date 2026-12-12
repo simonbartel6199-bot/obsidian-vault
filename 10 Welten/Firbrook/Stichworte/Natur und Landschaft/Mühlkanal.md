@@ -20,13 +20,9 @@ Kanal, 8 m, Seitenarm der Firwater · durch den inneren Teil der Stadt
 - Lage: durch den inneren Teil der Stadt
 - Benannt sind der Stadtwald Mönchsholz, die Wäldchen Haselhag, Krähenholz, Birkenhag, Hofholz, Ellernbusch und Schäfersholz sowie die Erlenau an der Firwater und die Weidenau am Mühlkanal (Ortsnamenregister, Abschnitt 8).
 - Unterhalb des Sees zweigt der Mühlkanal ab, läuft durch die Altstadt und das Kanalviertel und mündet unterhalb der Stadt wieder ein.
-- Mühlkanal: ca. 8 m breit, in der bebauten Fläche ohne Schlingen, außerhalb natürlich geschwungen.
-- Gewässer im Winter: Mühlkanal und Firwater frieren nicht ganz zu; der Kranichsee friert in den meisten Wintern zu und trägt dann.
-- Hauptplatz: im Norden der Altstadt, nahe dem Mühlkanal, auf ca. 1.013 m und eben (Höhenunterschied unter 1 m).
-- Sie kreuzt alle Achsen und zweimal den Mühlkanal.
 
 ## Verbunden mit
-- [[Tal]] · [[Neustadt]] · [[Gartenfeld]] · [[Klosterbrunn]] · [[Fischerwiek]] · [[Firwater]] · [[Mönchsholz]] · [[Haselhag]] · [[Krähenholz]] · [[Birkenhag]] · [[Hofholz]] · [[Ellernbusch]] · [[Schäfersholz]] · [[Erlenau]] · [[Weidenau]] · [[Kranichsee]] · [[Hauptplatz]] · [[Domhnall Le Goff]]
+- [[Tal]] · [[Neustadt]] · [[Gartenfeld]] · [[Klosterbrunn]] · [[Fischerwiek]] · [[Firwater]] · [[Mönchsholz]] · [[Haselhag]] · [[Krähenholz]] · [[Birkenhag]] · [[Hofholz]] · [[Ellernbusch]] · [[Schäfersholz]] · [[Erlenau]] · [[Weidenau]] · [[Domhnall Le Goff]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -83,13 +79,6 @@ Kanal, 8 m, Seitenarm der Firwater · durch den inneren Teil der Stadt
   - [[Organisationsband_Stadtwerke#Gliederung]]
   - [[Organisationsband_Stadtwerke#4 · Standorte]]
   - [[Organisationsband_Stadtwerke#Anlässe]]
-- [[Stadtband]]
-  - [[Stadtband#Steckbrief]]
-  - [[Stadtband#Wasser]]
-  - [[Stadtband#Klima]]
-  - [[Stadtband#Neustadt (Altstadt)]]
-  - [[Stadtband#Aubry-Ring]]
-  - [[Stadtband#Klosterbrunn]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Steckbrief]]
   - [[Stadtbuch#1520 bis 1612 · Kanal und Rathaus]]

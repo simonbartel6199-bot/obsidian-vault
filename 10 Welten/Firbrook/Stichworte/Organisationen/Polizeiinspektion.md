@@ -147,8 +147,6 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
   - [[Ortsband_Candlewick#Adressen]]
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#1 · Siedlungen]]
-- [[Stadtband]]
-  - [[Stadtband#Unterstadt]]
 - [[Terminkalender]]
   - [[Terminkalender#April]]
   - [[Terminkalender#Mai]]

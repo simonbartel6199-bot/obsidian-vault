@@ -45,8 +45,6 @@ Hügelland vor der Enge · Süden vor dem Sonnenfenster, mit Neelville
   - [[Ortsband_Neelville#1 · Überblick]]
   - [[Ortsband_Neelville#Verkehr]]
   - [[Ortsband_Neelville#Die Höfe]]
-- [[Stadtband]]
-  - [[Stadtband#Busnetz]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Steckbrief]]
   - [[Stadtbuch#Verkehr]]

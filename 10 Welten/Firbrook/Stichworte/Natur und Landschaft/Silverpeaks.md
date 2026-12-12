@@ -20,7 +20,6 @@ Gebirge · rahmt den Kessel
 - Art: Gebirge
 - Lage: rahmt den Kessel
 - Gemessen ist der höchste Rasterpunkt im Umkreis von 700 m um jeden der zehn Gipfel der Silverpeaks; Namen nach dem Ortsnamenregister (`Bände/Ortsnamenregister.md`):
-- Hochgebirge, die Silverpeaks: rahmt die Stadt und reicht bis an den Stadtrand, Gipfel 2.500 bis 3.000 m.
 
 ## Verbunden mit
 - [[Gebirge]]
@@ -31,8 +30,6 @@ Gebirge · rahmt den Kessel
   - [[Ortsnamenregister#2 · Gebirge und Gipfel]]
 - [[Natur-und-Klimaband]]
   - [[Natur-und-Klimaband#4.1 Zonen und Höhen]]
-- [[Stadtband]]
-  - [[Stadtband#Umland]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Steckbrief]]
 - [[Vereinsbuch_Handball]]

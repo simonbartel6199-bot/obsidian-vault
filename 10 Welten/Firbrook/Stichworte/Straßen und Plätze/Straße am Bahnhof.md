@@ -31,5 +31,3 @@ vor der Front des Bahnhofs
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-23 · Bahnhof mit Bahnhofsplatz · A]]
   - [[Gebaeudefuehrer#ST-61 · Lokschuppen mit Drehscheibe am Bahnhof · B]]
-- [[Stadtband]]
-  - [[Stadtband#Gartenfeld]]

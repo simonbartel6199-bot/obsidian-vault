@@ -34,8 +34,6 @@ Großer Stadtbrand; Neubau der Altstadt in Stein und Fachwerk
   - [[Bauwerksbuch_Kathedrale#Der Bau in Etappen]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
-- [[Stadtband]]
-  - [[Stadtband#Steckbrief]]
 - [[Stadtbuch]]
   - [[Stadtbuch#1274 · Der Stadtbrand]]
 - [[Viertelband_Altstadt]]

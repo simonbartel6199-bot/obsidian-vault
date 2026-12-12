@@ -60,8 +60,6 @@ Dahinter die Cottages bis an den Stadtrand mit Wiesen und Wäldchen.
   - [[Oertliches_Netz_Klosterbrunn#Die Cottages]]
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#1 · Siedlungen]]
-- [[Stadtband]]
-  - [[Stadtband#Klosterbrunn]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Bebauung]]
 - [[Themenband_Gesundheitsversorgung]]

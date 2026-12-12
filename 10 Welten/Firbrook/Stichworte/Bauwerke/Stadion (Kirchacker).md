@@ -44,8 +44,6 @@ Baujahre 1920er, Ausbau 2000er · Bau in Form eines Rechtecks mit gerundeten Eck
   - [[Ausnahmenregister#3 · Gestaltung]]
 - [[Spielplaene]]
   - [[Spielplaene#1.1 · Rahmen]]
-- [[Stadtband]]
-  - [[Stadtband#Kirchacker]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Sport und Freizeit]]
 - [[Terminkalender]]

@@ -16,13 +16,10 @@ Feldweg 4 m zum Lindberg-Hof, ca. 1,7 km
 
 ## Stichworte
 - Art: Feldweg 4 m zum Lindberg-Hof, ca. 1,7 km
-- Jeder Hof erreicht über einen eigenen Feldweg (4 m) die nächste Straße außerhalb der Stadt: Südwest ca. 1,8 km (MacPherson-Hofweg), Nordnordost ca. 0,5 km (Munro-Hofweg), Nord ca. 2,8 km bis zur Ategnatastraße (Boudreau-Hofweg), Südsüdwest ca. 1,7 km (Lindberg-Hofweg).
 
 ## Verbunden mit
-- [[Tal]] · [[Lindberg-Hof]] · [[MacPherson-Hofweg]] · [[Munro-Hofweg]] · [[Ategnatastraße]] · [[Boudreau-Hofweg]]
+- [[Tal]] · [[Lindberg-Hof]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#5 · Höfe]]
-- [[Stadtband]]
-  - [[Stadtband#Umland]]

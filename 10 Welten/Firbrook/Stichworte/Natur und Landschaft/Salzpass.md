@@ -19,10 +19,9 @@ Pass, Passstraße West · Westen, ca. 2.170 m
 - Art: Pass, Passstraße West
 - Lage: Westen, ca. 2.170 m
 - Zwei Lawinengalerien schützen die Passstraßen, eine am Salzpass (ca. 200 m lang, auf ca. 1.740 m) und eine am Pilgrims Pass (ca. 210 m, auf ca. 1.260 m).
-- Passbus Salzpass: Busbahnhof – Herluinstraße – Aubry-Ring – Sveinssonstraße – Passstraße West über den Salzpass (ca. 2.170 m) – aus dem Tal; alle 2 Stunden.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Pilgrims Pass]] · [[Herluinstraße]] · [[Aubry-Ring]] · [[Sveinssonstraße]] · [[Naoise Fitzgerald]] · [[Linh Kenny]] · [[Ghislain Reinhold]] · [[Eoin Rivière]]
+- [[Gebirge]] · [[Pilgrims Pass]] · [[Naoise Fitzgerald]] · [[Linh Kenny]] · [[Ghislain Reinhold]] · [[Eoin Rivière]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -100,9 +99,6 @@ Pass, Passstraße West · Westen, ca. 2.170 m
 - [[Rennkalender]]
   - [[Rennkalender#Kapitel 2 · Sommer 2027]]
   - [[Rennkalender#Kapitel 3 · Sommer 2028]]
-- [[Stadtband]]
-  - [[Stadtband#Steckbrief]]
-  - [[Stadtband#Busnetz]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Steckbrief]]
   - [[Stadtbuch#Entfernungen]]

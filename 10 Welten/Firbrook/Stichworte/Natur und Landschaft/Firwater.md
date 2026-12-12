@@ -23,13 +23,9 @@ Fluss, *die* Firwater, 28 m; nach dem Tal benannt · aus dem Kranichsee durch di
 - Benannt sind der Stadtwald Mönchsholz, die Wäldchen Haselhag, Krähenholz, Birkenhag, Hofholz, Ellernbusch und Schäfersholz sowie die Erlenau an der Firwater und die Weidenau am Mühlkanal (Ortsnamenregister, Abschnitt 8).
 - Wer aus der Engstelle herauskommt, sieht zuerst das weite, sanft fallende Weideland mit Hecken und Feldgehölzen, die Firwater in ihrem Auwald und Neelville mit seinen Höfen.
 - Unter allen Tal- und Auenböden liegt Kies und Schotter der Gletscher und der Firwater, darunter der Kalk der unteren Bank.
-- Die Öffnung ist ein Tal von ca. 4,3 km Länge, dessen Talsohle ca. 1,1–1,3 km breit ist, an der engsten Stelle ca. 1,1 km; darin Firwater, Bahn und Bundesstraße.
-- Firwater: ca. 28 m breit, mäandert natürlich; kommt aus dem Kranichsee, fließt durch die unbebauten Außengebiete im Westen und Süden des Stadtgebiets und verlässt den Kessel durch die Öffnung im Süden.
-- Ein Seitenarm zweigt oberhalb der Stadt von der Firwater ab, fließt als gefasster Kanal vor allem durch den inneren Teil der Stadt und mündet unterhalb wieder in die Firwater.
-- Speisung: Blauer Karsee → Whiterush → Kranichsee → Firwater.
 
 ## Verbunden mit
-- [[Tal]] · [[Vorland]] · [[Kranichsee]] · [[Mönchsholz]] · [[Haselhag]] · [[Krähenholz]] · [[Birkenhag]] · [[Hofholz]] · [[Ellernbusch]] · [[Schäfersholz]] · [[Erlenau]] · [[Weidenau]] · [[Mühlkanal]] · [[Neelville]] · [[Blauer Karsee]] · [[Whiterush]] · [[Mittsommer in der Fischerwiek]] · [[Enda Poulin]] · [[Coralie Pengelly]]
+- [[Tal]] · [[Vorland]] · [[Kranichsee]] · [[Mönchsholz]] · [[Haselhag]] · [[Krähenholz]] · [[Birkenhag]] · [[Hofholz]] · [[Ellernbusch]] · [[Schäfersholz]] · [[Erlenau]] · [[Weidenau]] · [[Mühlkanal]] · [[Neelville]] · [[Mittsommer in der Fischerwiek]] · [[Enda Poulin]] · [[Coralie Pengelly]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -84,13 +80,6 @@ Fluss, *die* Firwater, 28 m; nach dem Tal benannt · aus dem Kranichsee durch di
   - [[Organisationsband_Stadtwerke#Anlässe]]
 - [[Personenband_Feuerwehr]]
   - [[Personenband_Feuerwehr#3 · Hauptwache · Erweiterter Kern]]
-- [[Stadtband]]
-  - [[Stadtband#Steckbrief]]
-  - [[Stadtband#Topografie]]
-  - [[Stadtband#Wasser]]
-  - [[Stadtband#Klima]]
-  - [[Stadtband#Pflanzen und Tiere]]
-  - [[Stadtband#Umland]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Steckbrief]]
   - [[Stadtbuch#Topografie]]

@@ -21,10 +21,10 @@ Einzelhof im Südwesten jenseits der Firwater, Weidehof
 - Grant holt sein Fleisch vom MacPherson-Hof, Hinrichs ihr Mehl vom Munro-Hof.
 - Marga Rine (39), Feinkost am Kai — verkauft Butter vom MacPherson-Hof, Öle, Käse und Eingelegtes in einem Laden im Souterrain.
 - Alison MacPherson (58), Bäuerin — führt den MacPherson-Hof mit Hochlandrindern, Galloways, Schafen und Ziegen alter Rassen und steht mit Käse und Weidefleisch auf dem Wochenmarkt.
-- Jeder Hof erreicht über einen eigenen Feldweg (4 m) die nächste Straße außerhalb der Stadt: Südwest ca. 1,8 km (MacPherson-Hofweg), Nordnordost ca. 0,5 km (Munro-Hofweg), Nord ca. 2,8 km bis zur Ategnatastraße (Boudreau-Hofweg), Südsüdwest ca. 1,7 km (Lindberg-Hofweg).
+- Der MacPherson-Hof.
 
 ## Verbunden mit
-- [[Tal]] · [[Firwater]] · [[Alison MacPherson]] · [[Finlay Grant]] · [[Munro-Hof]] · [[Marga Rine]] · [[MacPherson-Hofweg]] · [[Munro-Hofweg]] · [[Ategnatastraße]] · [[Boudreau-Hofweg]] · [[Lindberg-Hofweg]]
+- [[Tal]] · [[Firwater]] · [[Alison MacPherson]] · [[Finlay Grant]] · [[Munro-Hof]] · [[Marga Rine]] · [[MacPherson-Hofweg]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -36,8 +36,6 @@ Einzelhof im Südwesten jenseits der Firwater, Weidehof
   - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]
 - [[Oertliches_Netz_Gartenfeld]]
   - [[Oertliches_Netz_Gartenfeld#4 · Nach außen]]
-- [[Stadtband]]
-  - [[Stadtband#Umland]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Höfe]]
 - [[Themenband_Infrastruktur]]

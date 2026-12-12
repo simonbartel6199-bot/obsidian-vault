@@ -19,12 +19,9 @@ Karsee, ca. 7,3 ha · Osten, mit Candlewick am Nordufer
 - Bedeutung: Knappensee
 - Art: Karsee, ca. 7,3 ha
 - Lage: Osten, mit Candlewick am Nordufer
-- Kleine Seen und Bäche: drei Karseen im Gebirge (Edelweißsee im Nordosten ca. 8,7 ha, Miner's Lake im Osten ca. 7,3 ha, Glaciertarn im Südwesten ca. 10,3 ha) und drei Weiher am Talrand (Seerosenweiher im Nordosten ca. 4,8 ha, Biberweiher im Osten ca. 4,2 ha, Froschweiher im Norden ca. 5,4 ha).
-- Fünf Bäche, ca. 4 m breit, mit Wasserfällen: Fallbrook vom Edelweißsee in den Seerosenweiher, Steinbach vom Nordosthang in den Seerosenweiher, Teapot Brook vom Miner's Lake in den Biberweiher (bei Glenhaven), Fir Brook vom Nordhang in den Froschweiher, Glacierbrook vom Glaciertarn in die Firwater.
-- Candlewick: kleine Siedlung mit rund 100 Einwohnern an der Passstraße Ost am Nordufer des Miner's Lake, ca. 1.500–1.560 m, im Bergwald; eigene Gemarkung ca. 0,57 km², aus dem Nationalpark ausgenommen.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Candlewick]] · [[Edelweißsee]] · [[Glaciertarn]] · [[Seerosenweiher]] · [[Biberweiher]] · [[Froschweiher]] · [[Fallbrook]] · [[Steinbach]] · [[Teapot Brook]] · [[Glenhaven]] · [[Fir Brook]] · [[Glacierbrook]] · [[Firwater]] · [[Nationalpark]] · [[Neujahrsgeläut]]
+- [[Gebirge]] · [[Candlewick]] · [[Neujahrsgeläut]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -67,8 +64,6 @@ Karsee, ca. 7,3 ha · Osten, mit Candlewick am Nordufer
   - [[Ortsband_Glenhaven#1926 — Der Hockey Club geht in die Stadt]]
 - [[Spielplaene]]
   - [[Spielplaene#3.1 · Rahmen]]
-- [[Stadtband]]
-  - [[Stadtband#Umland]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Wasser]]
   - [[Stadtbuch#Die Ortsgemeinden]]

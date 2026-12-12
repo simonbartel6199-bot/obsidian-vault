@@ -18,11 +18,9 @@ Bergsee, ca. 0,3 km² · im Hochgebirge nordwestlich des Kessels, ca. 1.900 m
 - gälisch: Lochan Gorm
 - Art: Bergsee, ca. 0,3 km²
 - Lage: im Hochgebirge nordwestlich des Kessels, ca. 1.900 m
-- Speisung: Blauer Karsee → Whiterush → Kranichsee → Firwater.
-- Blauer Karsee: im Hochgebirge nordwestlich des Kessels, im Nationalpark; ca. 0,3 km², Spiegel bei 1.900 m.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Whiterush]] · [[Kranichsee]] · [[Firwater]] · [[Nationalpark]]
+- [[Gebirge]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -32,10 +30,6 @@ Bergsee, ca. 0,3 km² · im Hochgebirge nordwestlich des Kessels, ca. 1.900 m
   - [[Natur-und-Klimaband#4.4 Wasser, Auen und Quellen]]
 - [[Bauwerksbuch_Burg]]
   - [[Bauwerksbuch_Burg#3.18 · Jugendherberge]]
-- [[Stadtband]]
-  - [[Stadtband#Steckbrief]]
-  - [[Stadtband#Wasser]]
-  - [[Stadtband#Umland]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Entfernungen]]
   - [[Stadtbuch#Wasser]]

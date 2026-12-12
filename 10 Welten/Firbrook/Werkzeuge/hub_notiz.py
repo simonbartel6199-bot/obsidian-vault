@@ -14,7 +14,7 @@ STICH = os.path.join(WELT, 'Stichworte')
 PFAD = '10 Welten/Firbrook'
 
 GRUPPEN = [
-    ('Rahmen und Stadt', ['Rahmenfestlegung', 'Stadtbuch', 'Stadtband', 'Gesellschaftsstruktur', 'Vorbildband']),
+    ('Rahmen und Stadt', ['Rahmenfestlegung', 'Stadtbuch', 'Gesellschaftsstruktur', 'Vorbildband']),
     ('Viertel und Dörfer', ['Viertelband_Altstadt', 'Viertelband_Nord', 'Viertelband_Ost', 'Viertelband_Gartenfeld', 'Viertelband_West',
                             'Viertelband_Nordwest', 'Ortsband_Glenhaven', 'Ortsband_Neelville', 'Ortsband_Candlewick']),
     ('Menschen', ['Buch_der_Menschen_Firbrook', 'Buch_der_Menschen_Doerfer', 'Personenband_Feuerwehr']),
@@ -78,6 +78,8 @@ def main():
         if da: z.append(f'- **{titel}:** ' + ' · '.join(f'[[{b}]]' for b in da))
     rest = sorted(baende - {b for _, l in GRUPPEN for b in l})
     if rest: z.append('- **Weitere:** ' + ' · '.join(f'[[{b}]]' for b in rest))
+    arbeit = sorted(os.path.basename(f)[:-3] for f in glob.glob(os.path.join(WELT, 'Arbeitsdokumente', '*.md')))
+    if arbeit: z += ['', '## Arbeitsdokumente'] + ['- ' + ' · '.join(f'[[{a}]]' for a in arbeit)]
     plaene = sorted(os.path.basename(f) for f in glob.glob(os.path.join(WELT, 'Plaene', '*.svg')))
     z += ['', '## Pläne'] + [f'- [[{PFAD}/Plaene/{p}|{p[:-4]}]]' for p in plaene]
     z += ['- Burg und Rennstrecke: `Plaene/Burg/`, `Plaene/Rennstrecke/`', '',

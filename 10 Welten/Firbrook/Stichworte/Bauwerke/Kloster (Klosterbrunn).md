@@ -45,8 +45,6 @@ Abtei St. Johannes im Tal, Patron Johannes der Täufer · Baujahre 1096–1130, 
   - [[Bauwerksbuch_Kloster#Steckbrief]]
 - [[Ausnahmenregister]]
   - [[Ausnahmenregister#4 · Bauwerke]]
-- [[Stadtband]]
-  - [[Stadtband#Klosterbrunn]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Bildung und Kultur]]
   - [[Stadtbuch#Glaube]]

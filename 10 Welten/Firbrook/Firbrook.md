@@ -60,7 +60,7 @@ tags: [welt, firbrook]
 | `Stichworte/Vereine und Ligen` | 5 |  |
 
 ## Bände
-- **Rahmen und Stadt:** [[Rahmenfestlegung]] · [[Stadtbuch]] · [[Stadtband]] · [[Gesellschaftsstruktur]] · [[Vorbildband]]
+- **Rahmen und Stadt:** [[Rahmenfestlegung]] · [[Stadtbuch]] · [[Gesellschaftsstruktur]] · [[Vorbildband]]
 - **Viertel und Dörfer:** [[Viertelband_Altstadt]] · [[Viertelband_Nord]] · [[Viertelband_Ost]] · [[Viertelband_Gartenfeld]] · [[Viertelband_West]] · [[Viertelband_Nordwest]] · [[Ortsband_Glenhaven]] · [[Ortsband_Neelville]] · [[Ortsband_Candlewick]]
 - **Menschen:** [[Buch_der_Menschen_Firbrook]] · [[Buch_der_Menschen_Doerfer]] · [[Personenband_Feuerwehr]]
 - **Bauwerke:** [[Gebaeudefuehrer]] · [[Bauwerksbuch_Kathedrale]] · [[Bauwerksbuch_Burg]] · [[Bauwerksbuch_Kloster]] · [[Bauwerksbuch_Rennstrecke]] · [[Dienstgebaeudebuch_Feuerwache]]
@@ -69,6 +69,9 @@ tags: [welt, firbrook]
 - **Geschichte und Natur:** [[Geschichtsbuch]] · [[Natur-und-Klimaband]]
 - **Register:** [[Namensregister_neutral]] · [[Ortsnamenregister]] · [[Zahlenregister]] · [[Terminregister]] · [[Ausnahmenregister]]
 - **Weitere:** [[Buch_der_kleinen_Vereine]] · [[Fachleitfaden_Feuerwehr_Firbrook]] · [[Oeffentliches_Netz]] · [[Oertliches_Netz_Candlewick]] · [[Oertliches_Netz_Fischerwiek]] · [[Oertliches_Netz_Gartenfeld]] · [[Oertliches_Netz_Glenhaven]] · [[Oertliches_Netz_Kirchacker]] · [[Oertliches_Netz_Klosterbrunn]] · [[Oertliches_Netz_Neelville]] · [[Oertliches_Netz_Neustadt]] · [[Oertliches_Netz_Unterstadt]] · [[Rennkalender]] · [[Spielplaene]] · [[Starterfelder]] · [[Terminkalender]] · [[Themenband_Gesundheitsversorgung]] · [[Themenband_Kirchen_und_Glaube]] · [[Themenband_Kultur_und_Medien]] · [[Themenband_Land_Alm_und_Forstwirtschaft]] · [[Themenband_Sehenswuerdigkeiten_und_Tourismus]] · [[Themenband_Vereine_und_Sport]] · [[Themenband_Weihnachten_und_Advent]] · [[Themenband_Wirtschaft_und_Handel]] · [[Vereinsbuch_Eishockey]] · [[Vereinsbuch_Motorsport]]
+
+## Arbeitsdokumente
+- [[Gestaltungskatalog]] · [[Stadtband]]
 
 ## Pläne
 - [[10 Welten/Firbrook/Plaene/Gesteinskarte.svg|Gesteinskarte]]

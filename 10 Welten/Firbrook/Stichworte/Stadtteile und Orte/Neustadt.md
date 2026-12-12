@@ -57,8 +57,6 @@ Hier ist die Stadt am dichtesten, am ältesten und am vollsten.
   - [[Gebaeudefuehrer#Neustadt (Altstadt)]]
 - [[Oertliches_Netz_Neustadt]]
   - [[Oertliches_Netz_Neustadt#3 · Quer durch die Neustadt]]
-- [[Stadtband]]
-  - [[Stadtband#Neustadt (Altstadt)]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#2 · Neustadt]]
 - [[Viertelband_Gartenfeld]]

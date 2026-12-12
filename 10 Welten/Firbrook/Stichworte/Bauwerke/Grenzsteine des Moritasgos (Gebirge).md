@@ -47,8 +47,6 @@ Grenzsteine auf den Almen zwischen Vorland und Kessel, zum Teil erhalten
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#6 · Hütten]]
   - [[Ortsnamenregister#7 · Historische Orte]]
-- [[Stadtband]]
-  - [[Stadtband#Steckbrief]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Steckbrief]]
   - [[Stadtbuch#Die vier Außengebiete]]

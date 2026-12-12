@@ -21,13 +21,9 @@ See, ca. 2,2 km² · Nordwesten des Kessels, ca. 996 m
 - Im Herbst steigt morgens Nebel vom Kranichsee und von der Firwater auf.
 - Der Talboden des Kessels, im Kartenblatt etwa zwischen x 5,5 und 18,7 km und y 4,2 und 19,2 km, ca. 120 km² mit dem Kranichsee und der Engstelle.
 - Der Kranichsee im Nordwesten fängt die Flut auf und gibt sie langsam an die Firwater weiter; darum steigt der Fluss langsam und fällt langsam.
-- Firwater: ca. 28 m breit, mäandert natürlich; kommt aus dem Kranichsee, fließt durch die unbebauten Außengebiete im Westen und Süden des Stadtgebiets und verlässt den Kessel durch die Öffnung im Süden.
-- Speisung: Blauer Karsee → Whiterush → Kranichsee → Firwater.
-- Gewässer im Winter: Mühlkanal und Firwater frieren nicht ganz zu; der Kranichsee friert in den meisten Wintern zu und trägt dann.
-- Kranichsee: im Nordwesten des Kessels, außerhalb des Stadtgebiets, im Nationalpark; ca. 2,2 km², Spiegel bei 996 m, natürliches Ufer.
 
 ## Verbunden mit
-- [[Tal]] · [[Firwater]] · [[Blauer Karsee]] · [[Whiterush]] · [[Mühlkanal]] · [[Nationalpark]]
+- [[Tal]] · [[Firwater]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -54,11 +50,6 @@ See, ca. 2,2 km² · Nordwesten des Kessels, ca. 996 m
   - [[Geschichtsbuch#3 · Die Gründung]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#Zusatzausbildungen]]
-- [[Stadtband]]
-  - [[Stadtband#Steckbrief]]
-  - [[Stadtband#Wasser]]
-  - [[Stadtband#Klima]]
-  - [[Stadtband#Umland]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Steckbrief]]
   - [[Stadtbuch#Entfernungen]]

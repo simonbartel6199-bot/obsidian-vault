@@ -56,8 +56,6 @@ Hauptstraße am Nordufer, 8 m
   - [[Organisationsband_Polizei#Der Außenposten an der Main Street]]
 - [[Organisationsband_Rettungsdienst]]
   - [[Organisationsband_Rettungsdienst#NKTW in den Dörfern]]
-- [[Stadtband]]
-  - [[Stadtband#Umland]]
 - [[Terminkalender]]
   - [[Terminkalender#Laufend]]
   - [[Terminkalender#Im Jahr]]

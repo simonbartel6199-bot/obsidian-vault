@@ -67,8 +67,6 @@ Den Namen gibt der Ort sich nach den Kerzen und Grubenlampen, mit denen die Rüc
   - [[Spielplaene#3.1 · Rahmen]]
   - [[Spielplaene#3.2 · Saison 2026/27]]
   - [[Spielplaene#3.3 · Saison 2027/28]]
-- [[Stadtband]]
-  - [[Stadtband#Umland]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Zu Candlewick: klein und geliebt]]
 - [[Terminkalender]]

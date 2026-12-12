@@ -16,6 +16,7 @@ alle_notizen={os.path.basename(f)[:-3]:f for f in glob.glob(os.path.join(R,'Stic
 alle_notizen['Firbrook']=os.path.join(R,'Firbrook.md')
 F=collections.defaultdict(list)
 # Alle Stichwortnotizen: Links auf Notizen oder Bände, Abschnitte vorhanden
+_AD=os.path.join(R,'Arbeitsdokumente'); ARBEIT={f[:-3] for f in os.listdir(_AD) if f.endswith('.md')} if os.path.isdir(_AD) else set()
 for n,f in alle_notizen.items():
     t_=open(f,encoding='utf-8').read()
     for l in re.findall(r'\[\[([^\]|]+)(?:\|[^\]]*)?\]\]',t_):
@@ -23,7 +24,7 @@ for n,f in alle_notizen.items():
         if z.startswith('10 Welten/') or z.endswith('.base'): continue
         if z in txt:
             if h and norm(h) not in heads[z]: F['Alle Notizen: Abschnitt fehlt'].append((n,z,h))
-        elif z not in alle_notizen: F['Alle Notizen: Link ohne Ziel'].append(z)
+        elif z not in alle_notizen and z not in ARBEIT: F['Alle Notizen: Link ohne Ziel'].append(z)
 for n,(d,t) in notes.items():
     if 'handgepflegt' in t[:400]: continue
     q=re.findall(r'\[\[([^#\]]+)#([^\]]+)\]\]',t.split('## Fundstellen')[1])

@@ -116,7 +116,7 @@ def main():
     for name, gael, bed, art, lage, fs in reg:
         rx = re.compile(r'(?<![\wÀ-ÿ])' + re.escape(name) + r'(?![\wÀ-ÿ])')
         stw = [f'gälisch: {gael.strip("*")}'] + ([f'Bedeutung: {bed}'] if bed and bed != '—' else []) + [f'Art: {art}', f'Lage: {lage}']
-        for b in (NK, 'Stadtband'):
+        for b in (NK,):
             stw += [s for s in saetze(alle[b]) if rx.search(s) and len(s) < 350][:4]
         stw = list(dict.fromkeys(stw))
         liegt = LAGE[name]

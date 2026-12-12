@@ -47,8 +47,6 @@ Nordflügel und Schlauchturm um 1885, Haupthaus mit Uhrenturm um 1904, Südflüg
   - [[Organisationsband_Feuerwehr#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Feuerwehr#um 1904 · Das Haupthaus]]
   - [[Organisationsband_Feuerwehr#Hauptwache]]
-- [[Stadtband]]
-  - [[Stadtband#Kirchacker]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Sicherheit und Gesundheit]]
 - [[Themenband_Weihnachten_und_Advent]]
