@@ -18,7 +18,7 @@ Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirte
 ## Stichworte
 - Chr. · Die Almen: Die Hirten treiben im Sommer das Vieh hinauf; seit Moritasgos teilen Grenzsteine die Almen zwischen Vorland und Kessel.
 - Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirten werden erschlagen, Hütten verbrannt; Fürst Moritasgos setzt sich allein zwischen die Herden und teilt die Almen mit Grenzsteinen
-- Der erste Grenzbegang: Moritasgos geht mit Vindogenia (Kessel) und Carantos (Vorland) die Grenzsteine ab; seitdem alle sieben Jahre *(Entwurf)*
+- Der erste Grenzbegang: Moritasgos geht mit Vindogenia (Kessel) und Carantos (Vorland) die Grenzsteine ab; seitdem alle sieben Jahre
 - Fürst Moritasgos herrscht über ein Haus, dem nur eine Halle geblieben ist.
 - Der erste Grenzbegang. Moritasgos lebt noch eine Generation.
 - Moritasgos bestimmt, dass man das alle sieben Jahre wiederholt, damit jeder Hirte die Steine wenigstens einmal mit den anderen gegangen ist, bevor er sie vergisst.

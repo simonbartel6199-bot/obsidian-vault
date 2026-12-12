@@ -223,7 +223,7 @@ Die fünf Höfe liegen am Ortsrand auf der besten Weide des Tals, die Matugena u
 
 **Die Grenzsteine.** Die Steine, die Moritasgos um 700 setzte, stehen im Südosten bei der späteren Galgenalm, unterhalb der Quelle: Dort endet das Weiderecht der Vorländer. Seitdem treibt das Vorland nach Norden und Westen, der Kessel nach Osten. Wer einen Stein versetzt, stand früher vor dem Fürsten, heute vor der Versammlung beider Genossenschaften. Ein Teil der Steine steht noch. Alle sieben Jahre gehen beide Genossenschaften die Grenze gemeinsam ab, jede Seite mit ihrem Alpmeister, und zählen die Steine; danach essen sie zusammen, und jede Seite bringt ihren eigenen Käse.
 
-**Geschichte in Kürze.** Um 700 der Almstreit, in dem Moritasgos sich zwischen die Herden setzt und die Almen teilt. 725 der erste Grenzbegang mit Moritasgos *(Entwurf)*. 1053 werden die Aufständischen an den alten Grenzsteinen gehängt; seitdem heißt die Stelle Galgenalm. 1219 die Käsefehde, seitdem richtet auf dem Herbstmarkt eine Jury aus der Stadt. 1891 werden beide Weidegemeinschaften am selben Tag als Genossenschaft eingetragen, weil keine der anderen den Vortritt lassen will.
+**Geschichte in Kürze.** Um 700 der Almstreit, in dem Moritasgos sich zwischen die Herden setzt und die Almen teilt. 725 der erste Grenzbegang mit Moritasgos. 1053 werden die Aufständischen an den alten Grenzsteinen gehängt; seitdem heißt die Stelle Galgenalm. 1219 die Käsefehde, seitdem richtet auf dem Herbstmarkt eine Jury aus der Stadt. 1891 werden beide Weidegemeinschaften am selben Tag als Genossenschaft eingetragen, weil keine der anderen den Vortritt lassen will.
 
 ## 7 · Die acht Almen
 
