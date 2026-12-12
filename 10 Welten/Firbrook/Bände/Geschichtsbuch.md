@@ -85,7 +85,7 @@
 | **1353** | Fürst Merfyn lässt zum hundertsten Jahrestag der Schlacht das Monument der Totenmatten auf der Wiese vor der Stadt errichten |
 | **1372** | Hochwasser zerstört die Brücken und die Unterstadt am Fluss |
 | **1388** | Ein Ritter vom Vorland verbündet sich mit dem Fürsten jenseits des Salzpasses gegen die Burg; Gefecht an der Passhöhe; der Verräter wird enthauptet |
-| **1412** | **Die Erbin:** Fürst Cynbel stellt bei der Weihe der Kirche der Unterstadt seine neunjährige Tochter Rhiannon als Erbin vor; sein Neffe Aneurin aus dem Kessel widerspricht *(Entwurf)* |
+| **1412** | **Die Erbin:** Fürst Cynbel stellt bei der Weihe der Kirche der Unterstadt seine neunjährige Tochter Rhiannon als Erbin vor; sein Neffe Aneurin aus dem Kessel widerspricht |
 | **1420–1470** | **Fürstin Rhiannon** herrscht aus eigenem Recht und baut die Burg aus: Zwinger, sechs Rondelle, Wohntürme mit Fachwerk |
 | **1446** | Privileg für das Steinöl; Handel bis weit über das Gebirge |
 | **1450–1462** | Das Spital der Nuala vor dem Untertor wird in Stein gebaut, mit Saal, Kapelle und Kreuzgang |
@@ -525,9 +525,9 @@ Nach einem schneereichen Winter und einem warmen Frühjahr schwillt die Firwater
 
 ### Der Verrat am Salzpass (1388)
 
-**Turold** aus dem Haus des Néel hat nicht vergessen, dass seine Familie einmal nach der Burg greifen wollte. Im Jahr 1388 verbündet er sich heimlich mit dem Fürsten jenseits des Salzpasses, der über das Hochtal herrscht, in dem einst die Leute hinter dem Pass siedelten; im Vorland nennt man ihn noch immer einen Vetter *(Entwurf)*. Der soll den Pass besetzen, Turold soll ihm das Vorland öffnen, und gemeinsam wollen sie das Haus des Eporedorix stürzen. Ein Säumer verrät den Plan. Die Kesselritter stellen das fremde Heer an der Passhöhe, bevor es ins Tal kommt. Turold wird auf der Burg enthauptet. Das Haus des Néel verliert die Hälfte seiner Lehen, und für eine Generation wagt im Vorland niemand mehr, laut über die Burg zu reden.
+**Turold** aus dem Haus des Néel hat nicht vergessen, dass seine Familie einmal nach der Burg greifen wollte. Im Jahr 1388 verbündet er sich heimlich mit dem Fürsten jenseits des Salzpasses, der über das Hochtal herrscht, in dem einst die Leute hinter dem Pass siedelten; im Vorland nennt man ihn noch immer einen Vetter. Der soll den Pass besetzen, Turold soll ihm das Vorland öffnen, und gemeinsam wollen sie das Haus des Eporedorix stürzen. Ein Säumer verrät den Plan. Die Kesselritter stellen das fremde Heer an der Passhöhe, bevor es ins Tal kommt. Turold wird auf der Burg enthauptet. Das Haus des Néel verliert die Hälfte seiner Lehen, und für eine Generation wagt im Vorland niemand mehr, laut über die Burg zu reden.
 
-### Die Erbin (1412) *(Entwurf)*
+### Die Erbin (1412)
 
 Fürst **Cynbel** aus dem Haus des Eporedorix hat zwei Söhne als Kinder begraben. Als im Sommer 1412 Pfarrer Dónal die neue Kirche der Unterstadt weiht, nimmt der Fürst seine neunjährige Tochter **Rhiannon** an der Hand, stellt sie vor Rat, Burgmannen und Ritter und sagt, dies sei seine Erbin. Es wird still in der Kirche. Dann tritt **Aneurin** vor, der Sohn seiner Schwester, die in eines der Rittergeschlechter vom Kessel geheiratet hat, die von Onomaris abstammen. Er sagt, das Tal brauche einen Mann, und wenn schon kein Sohn da sei, dann einen aus dem Kessel, der den Weg kenne. Das Haus des Ascelin, das den Zehnt aus dem Kessel verwaltet, nickt dazu.
 
@@ -535,9 +535,9 @@ Cynbel antwortet nicht in der Kirche. Er lässt Rhiannon von da an neben sich am
 
 ### Fürstin Rhiannon (1420–1470)
 
-Im Jahr 1420 stirbt der Fürst und hinterlässt keinen Sohn, nur eine Tochter: **Rhiannon**, siebzehn Jahre alt. Die Burgmannen wollen einen Vetter aus dem Kessel auf den Thron setzen, Aneurin *(Entwurf)*. Rhiannon lässt sie auf der Burg zusammenrufen und erklärt, sie werde selbst herrschen. Wer ihr nicht dienen wolle, könne sein Lehen zurückgeben und gehen. Zwei gehen. Die anderen bleiben.
+Im Jahr 1420 stirbt der Fürst und hinterlässt keinen Sohn, nur eine Tochter: **Rhiannon**, siebzehn Jahre alt. Die Burgmannen wollen einen Vetter aus dem Kessel auf den Thron setzen, Aneurin. Rhiannon lässt sie auf der Burg zusammenrufen und erklärt, sie werde selbst herrschen. Wer ihr nicht dienen wolle, könne sein Lehen zurückgeben und gehen. Zwei gehen. Die anderen bleiben.
 
-Rhiannon regiert fünfzig Jahre lang. Sie heiratet, aber ihr Mann bleibt an ihrer Seite und nicht auf ihrem Platz. Unter ihr wird die Burg zu dem, was sie heute ist: Rhiannon lässt den Zwinger mit seinen Rondellen und Schalentürmen um die ganze Kuppe legen und die Wohntürme mit Fachwerk, Erkern, Laubengängen und kleinen Brücken in der Luft aufstocken. Aus der Festung der Krieger wird ein Sitz, der weit ins Tal leuchtet. Sie stiftet Geld für das Langhaus der Kathedrale, hält Frieden mit dem Vorland und dem Kloster und lässt die Pässe instand setzen, als hätte sie ihren Eid an der Quelle nicht vergessen *(Entwurf)*. Mit fünfundzwanzig lässt sie sich von einem Maler auf eine kleine Holztafel malen, so genau, wie man damals gerade zu malen lernte; das Bildnis ist erhalten. Um 1465 stiften Rat und Bürger ihr ein Standbild auf einem Platz der Altstadt, nach diesem Bildnis gearbeitet, damit man sie zeigt, wie sie wirklich aussah. Als sie 1470 stirbt, tragen die Leute der Unterstadt und die Ritter des Vorlands gemeinsam Trauer. Sie wird im Langhaus der Kathedrale begraben, das sie bezahlt hat.
+Rhiannon regiert fünfzig Jahre lang. Sie heiratet, aber ihr Mann bleibt an ihrer Seite und nicht auf ihrem Platz. Unter ihr wird die Burg zu dem, was sie heute ist: Rhiannon lässt den Zwinger mit seinen Rondellen und Schalentürmen um die ganze Kuppe legen und die Wohntürme mit Fachwerk, Erkern, Laubengängen und kleinen Brücken in der Luft aufstocken. Aus der Festung der Krieger wird ein Sitz, der weit ins Tal leuchtet. Sie stiftet Geld für das Langhaus der Kathedrale, hält Frieden mit dem Vorland und dem Kloster und lässt die Pässe instand setzen, als hätte sie ihren Eid an der Quelle nicht vergessen. Mit fünfundzwanzig lässt sie sich von einem Maler auf eine kleine Holztafel malen, so genau, wie man damals gerade zu malen lernte; das Bildnis ist erhalten. Um 1465 stiften Rat und Bürger ihr ein Standbild auf einem Platz der Altstadt, nach diesem Bildnis gearbeitet, damit man sie zeigt, wie sie wirklich aussah. Als sie 1470 stirbt, tragen die Leute der Unterstadt und die Ritter des Vorlands gemeinsam Trauer. Sie wird im Langhaus der Kathedrale begraben, das sie bezahlt hat.
 
 ### Das Steinöl (1446)
 
