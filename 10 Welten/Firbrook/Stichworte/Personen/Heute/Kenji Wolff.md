@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00580
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00580"]
@@ -34,7 +35,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sorgt dafür, dass nach jedem Einsatz beide Fahrzeuge wieder vollgetankt und bestückt sind, und hinterlässt, was noch fehlt, auf Zetteln mit Magneten aus seiner Sammlung an der Hallentür
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt]] · [[Martin S. Horn]]
+- [[Klosterbrunn]] · [[Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt]] · [[Martin S. Horn]] · [[Ategnatastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

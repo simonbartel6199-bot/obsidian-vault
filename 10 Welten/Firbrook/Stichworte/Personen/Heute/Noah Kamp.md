@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00743
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00743"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Baut nach Feierabend an einem Baumhaus im Wohngebiet, das inzwischen zwei Stockwerke hat
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Axel Schweiß]] · [[Scott Moreau]]
+- [[Gartenfeld]] · [[Axel Schweiß]] · [[Scott Moreau]] · [[Gewerbe an der Bahn (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]

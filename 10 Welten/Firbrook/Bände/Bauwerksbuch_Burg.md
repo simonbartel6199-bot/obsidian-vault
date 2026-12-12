@@ -103,7 +103,7 @@ Die sechs Wohntürme waren die Häuser der Burgmannen, normannischer Abstammung 
 | **6** mit Weihnacht | **Haus des Rainald** | in Blau ein goldener Stern über silbernem Berg; Helmzier der Stern | Im ersten Winter Rhiannons stellt Rainald einen Stern auf seinen Turm, damit das Tal sieht, dass die Burg bleibt. Seitdem leuchtet der Stern jeden Advent. |
 
 - **Ausführung:** wie die Fürstenwappen: normannischer Langschild, damaszierter Grund, Topfhelm, Helmdecke in den Schildfarben und Helmzier.
-- Ob es von den Häusern heute noch Nachfahren gibt, ist nicht festgelegt.
+- Nachfahren der Häuser heute: *(offen)*.
 
 ## 2 · Grundriss und Maße
 

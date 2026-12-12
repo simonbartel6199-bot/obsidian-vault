@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01157
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01157"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Läuft beim Silvesterlauf auf dem Bootsweg mit, in Uniformjacke
 
 ## Verbunden mit
-- [[Polizeiinspektion]]
+- [[Polizeiinspektion]] · [[Gartenfeld]] · [[Fischerwiek]] · [[Bootsweg]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Bezirksdienst]]

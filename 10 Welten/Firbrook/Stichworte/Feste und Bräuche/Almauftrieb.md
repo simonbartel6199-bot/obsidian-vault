@@ -1,5 +1,6 @@
 ---
 typ: brauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Bauwerksbuch_Kathedrale", "Buch_der_Menschen_Doerfer", "Gebaeudefuehrer"]
@@ -19,7 +20,7 @@ Daraus erklären sich die Baujahre, die Monatsbilder mit dem Almauftrieb am Grun
 - Samstag im Juni, früh um fünf — Almauftrieb; die Tiere der Stadt-Höfe ziehen durch Unterstadt und Kirchacker, die Kreuzungen sind eine Stunde gesperrt; die Eaglerock-Alm gut zwei Wochen später · Almen · Almgenossenschaften Warmes Land und Sommerweiden · *formelbasiert*, später, solange die Almen Schnee tragen · für alle am Weg
 
 ## Verbunden mit
-- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Elouan Lambert]]
+- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Elouan Lambert]] · [[Almabtrieb]] · [[Esunertosplatz]] · [[Unterstadt]] · [[Kirchacker]] · [[Warmes Land]] · [[Sommerweiden]] · [[Grundsteintag der Kathedrale]]
 
 ## Fundstellen
 - [[Terminregister]]

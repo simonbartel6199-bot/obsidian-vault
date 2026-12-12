@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00392
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00392"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - erstes Jahr bei den Frauen
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]]
+- [[Firbrook Athletic 1900]] · [[Neustadt]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Kader der Saison]]

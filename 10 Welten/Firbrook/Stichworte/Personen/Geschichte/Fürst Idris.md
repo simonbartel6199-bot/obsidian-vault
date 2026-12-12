@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00082
 welt: "[[Firbrook]]"
 aliases: ["Idris", "FB-P-00082"]
@@ -25,7 +26,7 @@ Fürst Idris lässt ab 1520 oberhalb der Stadt einen Seitenarm abzweigen und als
 - Seit dem Hochwasser von 1372 fürchtet die Stadt die Firwater; Fürst Idris lässt ab 1520 den Mühlkanal graben, gegen das Hochwasser und für Mühlen und Boote.
 
 ## Verbunden mit
-- [[Eporedorix]]
+- [[Eporedorix]] · [[Mühlkanal]] · [[Firwater]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-12 · Kanalbrücken der Hauptstraßen · B]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01031
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01031"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Freie evangelische Gemeinde
 
 ## Verbunden mit
-- 
+- [[Fischerwiek]] · [[Morgane O'Connor]] · [[Luciafest in der Fischerwiek]]
 
 ## Fundstellen
 - [[Themenband_Kirchen_und_Glaube#6 · Die Freie evangelische Gemeinde]]

@@ -1,5 +1,6 @@
 ---
 typ: fest
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Mittsommer"]
 quelle: ["Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine", "Terminkalender"]
@@ -20,7 +21,7 @@ Wer zu Mittsommer an einem Maibaum mittanzt, ist für einen Abend Wiekmann, egal
 - Man neckt die Wiekleute mit dem Räucherfisch, den man angeblich an ihren Jacken riecht, und mit dem Maibaum, um den sie zu Mittsommer tanzen, als wäre es Weihnachten.
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Lenny Gerlach]]
+- [[Fischerwiek]] · [[Lenny Gerlach]] · [[Firwater]] · [[Wiekenahorn]]
 
 ## Fundstellen
 - [[Terminregister]]

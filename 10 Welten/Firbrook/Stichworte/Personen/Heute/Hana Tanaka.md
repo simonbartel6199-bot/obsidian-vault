@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00481
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00481"]
@@ -14,10 +15,12 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-30 Jahre · Brandmeisterin · Erzeugung · Gruppenführerin. Seit 2014 dabei, 12 Jahre, mit 18, weil ihr Vater schon dabei war, Stufe 1, AL·EX 019 · Brandmeisterin · Kirchacker, Freiwillige Feuerwehr der Stadt, Stadtwerke
+30 Jahre · Brandmeisterin · Erzeugung · Gruppenführerin. Seit 2014 dabei, 12 Jahre, mit 18, weil ihr Vater schon dabei war, Stufe 1, AL·EX 019 · Brandmeisterin, Gefahrstoffe, Leiterin der Gefahrstoffgruppe · Kirchacker, Freiwillige Feuerwehr der Stadt, Stadtwerke
 
 ## Stichworte
 - Gruppenführerin
+- Leiterin der Gefahrstoffgruppe
+- Gefahrstoffe
 - ja
 - Chemielaborantin im Wasserlabor
 - Mittelgroß und zierlich, schmales Gesicht mit runder Brille, glattes schwarzes Haar mit geradem Pony, das sie im Einsatz unter eine Mütze steckt

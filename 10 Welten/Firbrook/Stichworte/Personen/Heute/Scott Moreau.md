@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00837
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00837"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Markt am Bahnhof
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Axel Schweiß]] · [[Noah Kamp]]
+- [[Gartenfeld]] · [[Axel Schweiß]] · [[Noah Kamp]] · [[Gewerbe an der Bahn (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]

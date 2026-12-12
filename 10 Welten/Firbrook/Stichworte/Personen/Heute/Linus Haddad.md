@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00627
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00627"]
@@ -25,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt jedes Fahrzeug der Wehr von unten
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Kirchacker]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

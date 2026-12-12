@@ -1,5 +1,6 @@
 ---
 typ: straße
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Gartenfeld]]"]
@@ -19,7 +20,7 @@ die Querstraße vom Bahnhofsplatz an der Ostseite zur Herluinstraße
 - Name nach: Normand Thibodeau, der das halbe Bahnhofsviertel baute
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Normand Thibodeau]]
+- [[Gartenfeld]] · [[Normand Thibodeau]] · [[Herluinstraße]]
 
 ## Fundstellen
 - [[Viertelband_Gartenfeld]]

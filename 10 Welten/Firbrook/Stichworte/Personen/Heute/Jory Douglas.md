@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01040
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01040"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kap. 3
 
 ## Verbunden mit
-- [[Stadtwerke]]
+- [[Stadtwerke]] · [[Kurpark-Lauf]]
 
 ## Fundstellen
 - [[Organisationsband_Stadtwerke#Führung und Vertretung]]

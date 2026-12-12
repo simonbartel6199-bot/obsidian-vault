@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "1094"
@@ -22,7 +23,7 @@ Eine Lawine zerstört Teile des Klosters am Hang
 - Abt Ilbert gehört zu den Überlebenden.
 
 ## Verbunden mit
-- Epoche: [[Die Normannen (Epoche)]]
+- Epoche: [[Die Normannen (Epoche)]] · [[Heilige Nacht]]
 - Personen: [[Abt Ilbert]] · [[Bruder Ithel]]
 
 ## Fundstellen

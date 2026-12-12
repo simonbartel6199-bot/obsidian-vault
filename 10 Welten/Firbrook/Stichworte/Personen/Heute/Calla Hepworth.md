@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00282
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00282"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schreibt die Einkaufszettel ihrer Vermieterin in einer Schrift aus dem dreizehnten Jahrhundert, bis Mildred sie lesen lernt
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Isla-Hochschule]] · [[Mildred Redfern]]
+- [[Klosterbrunn]] · [[Isla-Hochschule]] · [[Mildred Redfern]] · [[Sabine Metcalfe]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]

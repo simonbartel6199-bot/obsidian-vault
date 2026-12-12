@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00025
 welt: "[[Firbrook]]"
 aliases: ["Glyn", "FB-P-00025"]

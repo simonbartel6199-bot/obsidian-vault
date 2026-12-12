@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00708
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00708"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Holt jeden Sonntag das Brot bei Fontaine und darf dafür das letzte Stück vom Kuchen essen, wenn noch eins da ist
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Clément Fontaine]] · [[Lindsay Gray]] · [[Thilo Beck]]
+- [[Gartenfeld]] · [[Clément Fontaine]] · [[Lindsay Gray]] · [[Thilo Beck]] · [[Wohngebiet am Rand (Gartenfeld)]] · [[Saoirse Duffy]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

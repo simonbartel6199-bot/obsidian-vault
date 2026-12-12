@@ -1,5 +1,6 @@
 ---
 typ: straße
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Gartenfeld]]"]
@@ -19,11 +20,13 @@ die Straße im Bogen um das Gewerbe an der Bahn
 - Name nach: dem Güterbahnhof daneben
 
 ## Verbunden mit
-- [[Gartenfeld]]
+- [[Gartenfeld]] · [[Gewerbe an der Bahn (Gartenfeld)]]
 
 ## Fundstellen
 - [[Viertelband_Gartenfeld]]
   - [[Viertelband_Gartenfeld#Die Straßen]]
   - [[Viertelband_Gartenfeld#Adressen]]
+- [[Fachleitfaden_Feuerwehr_Firbrook]]
+  - [[Fachleitfaden_Feuerwehr_Firbrook#11 · ABC-Einsatz (FwDV 500)]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#3 · Gartenfeld]]

@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Andekamsbrücke"]
 liegt_in: "[[Gebirge]]"
@@ -26,7 +27,7 @@ Brücke über die Schlucht, heute die Passstraße
 - Dumnorix lässt ihn und vier seiner Männer vor dem Zollhaus an der Andekamsbrücke erschlagen und ihre Ware einziehen.
 
 ## Verbunden mit
-- [[Gebirge]]
+- [[Gebirge]] · [[Der Erbstreit (um 30 v. Chr.)]] · [[Vorland]] · [[Fürst Dumnorix]] · [[Ketil]] · [[Andekams-Unterstand (Gebirge)]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

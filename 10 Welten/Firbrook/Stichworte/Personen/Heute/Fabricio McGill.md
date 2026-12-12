@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01238
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01238"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Pistenchef
 
 ## Verbunden mit
-- [[Firbrooker Verkehrsbetriebe]]
+- [[Firbrooker Verkehrsbetriebe]] · [[Neelville]] · [[Glen Jacobs]]
 
 ## Fundstellen
 - [[Organisationsband_Bergbahnen#3 · Struktur]]

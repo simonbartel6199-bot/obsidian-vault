@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Caisteal Nèill", "Burgruine Neelville"]
 liegt_in: "[[Neelville]]"
@@ -20,7 +21,7 @@ Das Haus des Néel führt das Vorland durch die Fehden bis zum Landfrieden 1290;
 - Der Dampfzug bringt im Sommer sonntags und im Advent an allen Wochenenden Ausflügler an den Haltepunkt; sie gehen über den Anger ins Café, kaufen in den Hofläden ein und laufen zu *Caisteal Nèill* hinauf.
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Néel]] · [[Vorland]] · [[Burgfest in Caisteal Nèill]]
 
 ## Fundstellen
 - [[Ortsband_Neelville]]

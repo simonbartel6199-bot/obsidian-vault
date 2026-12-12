@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00495
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00495"]
@@ -25,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Pfeift bei der Arbeit, auch unter Atemschutz, wo es nur er selbst hört
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Kirchacker]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

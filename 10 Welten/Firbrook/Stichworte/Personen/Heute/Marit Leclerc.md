@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00677
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00677"]
@@ -20,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - führt das Restaurant mit Blick auf die Eisfläche hinter Glas, kocht mit Käse von Lorenz Wiegand und Lamm von Morag Hamilton und hat an Spieltagen die Tische zwei Monate im Voraus vergeben
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Bjorn Eriksson]] · [[Rory Kavanagh]] · [[Tiago Ferreira]]
+- [[Unterstadt]] · [[Bjorn Eriksson]] · [[Rory Kavanagh]] · [[Tiago Ferreira]] · [[Lorenz Wiegand]] · [[Morag Hamilton]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Arena und Arenapark]]

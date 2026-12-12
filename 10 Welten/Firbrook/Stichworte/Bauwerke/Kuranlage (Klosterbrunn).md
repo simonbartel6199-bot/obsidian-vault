@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-59", "Kuranlage"]
 liegt_in: "[[Klosterbrunn]]"
@@ -34,7 +35,7 @@ Baujahre 1834 (Badehaus), 1892–1895 (Trinkhalle mit Wandelhalle), 1895 (Brunne
 - Die Seiten (Osten und Westen): An jedem Eckpavillon drei Achsen, in der Mitte eine Ädikula aus zwei Säulen mit Dreiecksgiebel und einer Figur darauf.
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Gillian Talbot]] · [[Henriette Gebhardt]] · [[Konrad Gebhardt]] · [[Mirren Hargreaves]] · [[Osian Lovel]] · [[Kurpark (Klosterbrunn)]]
+- [[Klosterbrunn]] · [[Gillian Talbot]] · [[Henriette Gebhardt]] · [[Konrad Gebhardt]] · [[Mirren Hargreaves]] · [[Osian Lovel]] · [[Kurpark (Klosterbrunn)]] · [[Kurstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

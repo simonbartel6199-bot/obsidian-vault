@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00215
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00215"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lässt Janet Townsend ihr Zimmer jedes Jahr frei halten, auch wenn andere mehr zahlen würden
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Janet Townsend]] · [[Noel Winterbottom]] · [[Roy Crabtree]]
+- [[Klosterbrunn]] · [[Janet Townsend]] · [[Noel Winterbottom]] · [[Roy Crabtree]] · [[Adventsball im Kurhotel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kurviertel]]

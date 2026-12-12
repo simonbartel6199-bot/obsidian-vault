@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00546
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00546"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lässt am Kurpark-Lauf dessen alte Startpistole knallen
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Robyn Dawes]]
+- [[Klosterbrunn]] · [[Robyn Dawes]] · [[Ategnatastraße]] · [[Kurpark-Lauf]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

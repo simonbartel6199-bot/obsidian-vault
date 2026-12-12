@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00102
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00102"]
@@ -23,7 +24,7 @@ Sieben Menschen sterben vor dem Tor: der Schmied Roderick Lamont, die Weberin Br
 - dem Säumer Gregor Urquhart (einer der Sieben von 1848)
 
 ## Verbunden mit
-- [[Roderick Lamont]] · [[René Gaillard]] · [[Martha Dunne]] · [[Isla]] · [[Colin Sweeney]] · [[Bridget Maxwell]] · [[Agnes McQueen]]
+- [[Roderick Lamont]] · [[René Gaillard]] · [[Martha Dunne]] · [[Isla]] · [[Colin Sweeney]] · [[Bridget Maxwell]] · [[Agnes McQueen]] · [[Burgweg]] · [[Seumas Urquhart]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]

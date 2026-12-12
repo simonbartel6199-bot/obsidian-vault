@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00912
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00912"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Weiß, wer verliebt ist, weil die Briefe wieder mehr werden, und erzählt es niemandem außer dem Hund im zweiten Hof
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Eamon Nolan]] · [[Frank Reich]] · [[Solène Mercier]]
+- [[Gartenfeld]] · [[Eamon Nolan]] · [[Frank Reich]] · [[Solène Mercier]] · [[Herluinstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]

@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Bergsturz über dem Pilgrims Pass"]
 zeit: "um 610"
@@ -22,7 +23,7 @@ Bergsturz über dem Pilgrims Pass begräbt den Saumweg und eine Säumerkolonne; 
 - Der Pilgrims Pass ist wieder offen.
 
 ## Verbunden mit
-- Epoche: [[Brüder, Blüte und die dunklen Jahre (Epoche)]]
+- Epoche: [[Brüder, Blüte und die dunklen Jahre (Epoche)]] · [[Pilgrims Pass]] · [[Vorland]]
 - Personen: [[Fürst Moritasgos]] · [[Senovira]]
 
 ## Fundstellen

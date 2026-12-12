@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01334
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01334"]
@@ -25,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Firbrook, Kirchacker, Holzhäuser und Höfe)
 
 ## Verbunden mit
-- [[Kirchacker]]
+- [[Kirchacker]] · [[Muirnes Trift]] · [[Unterstadt]] · [[Weihnachtsmarkt der Stadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00782
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00782"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - drei: an der De-la-Haye-Straße 13, am Proinsiasplatz 3, an der Herluinstraße 116
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Nadine Lemieux]] · [[Solène Mercier]]
+- [[Gartenfeld]] · [[Nadine Lemieux]] · [[Solène Mercier]] · [[Herluinstraße]] · [[De-la-Haye-Straße]] · [[Proinsiasplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]

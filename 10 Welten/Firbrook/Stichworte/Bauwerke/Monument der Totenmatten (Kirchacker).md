@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-56", "Monument der Totenmatten", "Monument der Schlacht"]
 liegt_in: "[[Kirchacker]]"
@@ -34,7 +35,7 @@ Baujahr 1353 · hochgotisches Siegesdenkmal, ein offener achteckiger Turm mit Re
 - Wimperge und Fialen: Über jedem Bogen steigt ein Wimperg mit Maßwerk aus Dreipässen bis ca. 20 m, die Kanten mit Krabben besetzt, oben eine vergoldete Kreuzblume.
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Commios]] · [[Eporedorix]] · [[Fionnán]] · [[Fouque]] · [[Fürst Merfyn]] · [[Herluin]] · [[Iantumara]] · [[Nuala]] · [[Osbern]] · [[Senovira]] · [[Tasgetios]]
+- [[Kirchacker]] · [[Commios]] · [[Eporedorix]] · [[Fionnán]] · [[Fouque]] · [[Fürst Merfyn]] · [[Herluin]] · [[Iantumara]] · [[Nuala]] · [[Osbern]] · [[Senovira]] · [[Tasgetios]] · [[Maletstraße]] · [[Totenmatten (Tal)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

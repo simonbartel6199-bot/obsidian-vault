@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00093
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00093"]
@@ -23,7 +24,7 @@ Angeführt werden sie von Gautier, einem Kaufmann aus einer alten normannischen 
 - Als Gautier Pflegedirektorin wurde, übernahm sie deren Stelle.
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Isobel]]
+- [[Polizeiinspektion]] · [[Isobel]] · [[Unterstadt]] · [[Sian Gautier]] · [[Kim Johnstone]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Die Zünfte und der Aufstand (1458 und 1463)]]

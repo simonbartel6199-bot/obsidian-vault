@@ -1,5 +1,6 @@
 ---
 typ: wiese
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Lèana na Grian-stad"]
 liegt_in: ["[[Tal]]", "[[Unterstadt]]"]
@@ -21,7 +22,7 @@ Wiese, Sammelplatz zum Sonnenfeuer · Unterstadt, unter dem Burghügel
 - Benannte Wiesen: Kranichwiese, Krokuswiese, Sonnwendwiese, Hirtenwiese, Säumerwiese, Bleichwiese und Gärtnerwiese (Ortsnamenregister, Abschnitt 8).
 
 ## Verbunden mit
-- [[Tal]] · [[Unterstadt]]
+- [[Tal]] · [[Unterstadt]] · [[Sonnenfeuer]] · [[Kranichwiese]] · [[Krokuswiese]] · [[Hirtenwiese]] · [[Säumerwiese]] · [[Bleichwiese]] · [[Gärtnerwiese]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

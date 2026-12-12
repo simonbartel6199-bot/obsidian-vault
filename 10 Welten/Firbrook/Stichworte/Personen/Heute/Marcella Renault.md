@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01423
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01423"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will einmal den Titel der Klasse ins Dorf holen
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Salzpass]] · [[Silvester Asselin]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]

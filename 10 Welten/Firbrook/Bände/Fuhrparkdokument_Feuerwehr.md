@@ -514,7 +514,7 @@ Elf Behälter in der Abrollbehälterhalle, gezählt aus der Halle zum Hof von li
 
 ### StLF 20/25 · 2009, generalüberholt 2022
 
-**Fahrgestell und Motor.** Iveco EuroCargo FF 140 E 30 WS, hochgeländegängig mit Allradantrieb, Sechszylinder-Diesel mit **5.880 cm³**, **220 kW (300 PS)**.
+**Fahrgestell und Motor.** Iveco Eurocargo FF 140 E 30 WS, hochgeländegängig mit Allradantrieb, Sechszylinder-Diesel mit **5.880 cm³**, **220 kW (300 PS)**.
 
 **Maße und Massen.** **7,00 × 2,50 × 3,30 m**, zulässige Gesamtmasse **14.500 kg**.
 

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00543
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00543"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - führt jeden Herbst seine Klassen den Bootsweg hinaus zum Wiekenahorn
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Ronja Tierney]] · [[Smilla Ohlsen]] · [[Ubbo Martensen]]
+- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Ronja Tierney]] · [[Smilla Ohlsen]] · [[Ubbo Martensen]] · [[Bootsweg]] · [[Wiekenahorn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Altwiek]]

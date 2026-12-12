@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Totenmatten"]
 liegt_in: "[[Tal]]"
@@ -24,7 +25,7 @@ Felder zwischen Stadt und Vorland, Schlachtfeld von 1253
 - Beim Turnier im Winter, beim Käsepreis im Herbst und auf der Festwiese um das Monument der Totenmatten wird der alte Streit noch jedes Jahr ausgetragen, mit Lachen und nach Regeln.
 
 ## Verbunden mit
-- [[Tal]]
+- [[Tal]] · [[Vorland]] · [[Tancrède]] · [[Eporedorix]] · [[Fürst Merfyn]] · [[Monument der Totenmatten (Kirchacker)]] · [[Käsepreis]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

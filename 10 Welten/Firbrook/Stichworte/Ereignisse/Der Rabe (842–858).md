@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "842–858"
@@ -22,7 +23,7 @@ Der Rabe: Hrafn Ketilsson überfällt das Tal Winter für Winter, am schwersten 
 - Sechzehn Jahre lang, von 842 bis 858, kehrt der Rabe immer wieder.
 
 ## Verbunden mit
-- Epoche: [[Zoll, Blut und Nordmänner (Epoche)]]
+- Epoche: [[Zoll, Blut und Nordmänner (Epoche)]] · [[Vorland]] · [[Pilgrims Pass]]
 - Personen: [[Blandovika]] · [[Fürst Dumnorix]] · [[Hrafn Ketilsson]]
 
 ## Fundstellen

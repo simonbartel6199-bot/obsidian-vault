@@ -1,5 +1,6 @@
 ---
 typ: organisation
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Firbrook Athletic", "die Eisenbahner", "Athletic"]
 art: Verein
@@ -25,7 +26,7 @@ Fußballverein der Stadt in der National Football League (NFL).
 - Präsidentin Mhairi McKinnon; Vorstandsvorsitzender der AG Alexandre Beaulieu
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Ruairidh MacLachlan]] · [[Mhairi McKinnon]] · [[Kilbrannan Rovers]] · [[Ronald Baird]] · [[Donald Crawford]] · [[Alasdair Napier]] · [[Henrik Strand]]
+- [[Kirchacker]] · [[Ruairidh MacLachlan]] · [[Mhairi McKinnon]] · [[Kilbrannan Rovers]] · [[Ronald Baird]] · [[Donald Crawford]] · [[Alasdair Napier]] · [[Henrik Strand]] · [[Maletstraße]] · [[Schweigeminute für die Toten von 1994]] · [[St.-Patrick's-Spiel]] · [[Weihnachtsspiel]] · [[Whiteout Game]] · [[Seumas Gunn]] · [[Deirdre O'Sullivan]]
 
 ## Personen (70)
 - [[Femi Adebayo]] (24) · Linksverteidiger

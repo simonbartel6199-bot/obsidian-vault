@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["erstes Sonnenfeuer"]
 zeit: "539"
@@ -21,7 +22,7 @@ Das Sonnenfeuer: Litumara lässt auf dem Burghügel ein Feuer entzünden, das dr
 - In der längsten Nacht, am Sonnenfeuer, kommen alle drei Schlüssel zusammen, und es wird ausgeteilt wie zu Litumaras Zeit, an jedes Haus nach der Zahl seiner Köpfe, auch an die Halle des Fürsten.
 
 ## Verbunden mit
-- Epoche: [[Brüder, Blüte und die dunklen Jahre (Epoche)]]
+- Epoche: [[Brüder, Blüte und die dunklen Jahre (Epoche)]] · [[Sonnenfeuer]]
 - Personen: [[Cassicos]] · [[Fürstin Litumara]]
 
 ## Fundstellen

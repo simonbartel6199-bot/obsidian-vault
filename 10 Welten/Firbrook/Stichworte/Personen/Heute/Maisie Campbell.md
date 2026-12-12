@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00653
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00653"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - klein, rundes Gesicht, braune Locken; Konditorin in Kirchacker, Kuchen für die verlorenen Wetten der Wehrleiterin kommen oft von ihr
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Kirchacker]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01233
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01233"]
@@ -20,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Megan Bramwell (39)
 
 ## Verbunden mit
-- 
+- [[Megan Bramwell]]
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

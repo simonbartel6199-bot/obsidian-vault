@@ -1,5 +1,6 @@
 ---
 typ: straße
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Gartenfeld]]"]
@@ -18,7 +19,7 @@ die Wohnstraße vom Kanalviertel durch das Wohngebiet zum Proinsiasplatz
 - Name nach: Winifred FitzHamon, die das Fachwerkviertel vorschrieb
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Winifred FitzHamon]]
+- [[Gartenfeld]] · [[Winifred FitzHamon]] · [[Proinsiasplatz]]
 
 ## Fundstellen
 - [[Viertelband_Gartenfeld]]

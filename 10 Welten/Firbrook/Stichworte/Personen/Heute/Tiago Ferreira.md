@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00901
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00901"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Die Schlange ist in der Drittelpause länger als vor den Toiletten
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Bjorn Eriksson]] · [[Marit Leclerc]] · [[Rory Kavanagh]]
+- [[Unterstadt]] · [[Bjorn Eriksson]] · [[Marit Leclerc]] · [[Rory Kavanagh]] · [[Lorenz Wiegand]] · [[Christophe Lacroix]] · [[Morag Hamilton]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Arena und Arenapark]]

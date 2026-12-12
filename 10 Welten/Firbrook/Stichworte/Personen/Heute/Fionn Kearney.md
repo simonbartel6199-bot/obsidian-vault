@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00428
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00428"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - jüngster Spieler im Kader; gilt als das größte Talent seit Jahren
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]]
+- [[Firbrook Athletic 1900]] · [[Fischerwiek]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Kader der Saison]]

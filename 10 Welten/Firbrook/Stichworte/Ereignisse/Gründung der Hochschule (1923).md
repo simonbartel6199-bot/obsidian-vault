@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "1923"
@@ -20,7 +21,7 @@ Gründung der Hochschule am Kloster aus der Klosterschule
 - In ihren ersten Jahrgängen sitzen Söhne und Töchter aus Stadt, Unterstadt, Kessel und Vorland nebeneinander.
 
 ## Verbunden mit
-- Epoche: [[Licht, Bahn und Berge (Epoche)]]
+- Epoche: [[Licht, Bahn und Berge (Epoche)]] · [[Isla-Hochschule]] · [[Unterstadt]] · [[Vorland]]
 - Personen: [[Abt Aodh]] · [[Isla]]
 
 ## Fundstellen

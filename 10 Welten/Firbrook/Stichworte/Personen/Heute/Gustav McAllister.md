@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01150
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01150"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Trägt im Winter eine Pelzmütze, die nicht zur Uniform gehört, und niemand im Präsidium hat es je gewagt, etwas zu sagen
 
 ## Verbunden mit
-- [[Polizeiinspektion]]
+- [[Polizeiinspektion]] · [[Candlewick]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Außenposten Candlewick]]

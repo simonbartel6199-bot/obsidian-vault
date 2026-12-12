@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00808
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00808"]
@@ -20,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - zäh, läuft jeden Gegenstoß mit
 
 ## Verbunden mit
-- [[Firbrook HK]]
+- [[Firbrook HK]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kapitel 8 · Die Frauen: Kader]]

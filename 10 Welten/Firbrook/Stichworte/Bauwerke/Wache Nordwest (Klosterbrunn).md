@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-53", "Wache Nordwest"]
 liegt_in: "[[Klosterbrunn]]"
@@ -34,7 +35,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 - Giebel zum Aubry-Ring: in der Mitte die Haustür, dunkelgrün, in einem Gewände aus Quadern mit einem Dreiecksgiebel aus Kalkstein darüber; links und rechts je zwei Achsen mit zweiteiligen Fenstern in beiden Geschossen, über der Tür ein dreiteiliges Fenster, im Giebel ein …
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Freiwillige Feuerwehr der Stadt]] · [[Edmond Aubry]] · [[Gavin MacKinlay]] · [[Kaja Nyström]]
+- [[Klosterbrunn]] · [[Freiwillige Feuerwehr der Stadt]] · [[Edmond Aubry]] · [[Gavin MacKinlay]] · [[Kaja Nyström]] · [[Aubry-Ring]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

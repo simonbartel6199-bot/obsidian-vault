@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00319
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00319"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - „Kuppelhalle“ ist Pistazie mit Gold, „Ringbrücke“ hat bisher niemand verstanden
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Hamish Drummond]] · [[Ivy Turner]]
+- [[Gartenfeld]] · [[Hamish Drummond]] · [[Ivy Turner]] · [[Herluinstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]

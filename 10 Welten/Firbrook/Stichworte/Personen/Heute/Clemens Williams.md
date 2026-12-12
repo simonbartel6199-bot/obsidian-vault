@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01235
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01235"]
@@ -20,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wade Giesbrecht (39)
 
 ## Verbunden mit
-- 
+- [[Wade Giesbrecht]]
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

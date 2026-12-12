@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00779
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00779"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sieht von oben, wer im Lichthof des Grand Hôtel Kaffee trinkt, und winkt manchmal mit dem Haken
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Duncan Ross]] · [[Hélène Lavoie]] · [[Kaya Lynch]] · [[Ruairi Brady]]
+- [[Gartenfeld]] · [[Duncan Ross]] · [[Hélène Lavoie]] · [[Kaya Lynch]] · [[Ruairi Brady]] · [[Gewerbe an der Bahn (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]

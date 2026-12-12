@@ -8,7 +8,7 @@
 
 **Gliederung:** nach Art des Ortes.
 
-**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes. **Abkürzungen der Fundstellen:** SB = Stadtband · NK = Natur-und-Klimaband.
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes. **Abkürzungen der Fundstellen:** SB = Stadtband · NK = Natur- und Klimaband.
 
 **Namensregel:**
 - Die heutigen Namen sind zugleich die Namen der ersten urkundlichen Erwähnung.

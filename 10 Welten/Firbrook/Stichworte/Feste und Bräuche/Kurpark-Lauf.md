@@ -24,6 +24,7 @@ Jory Douglas (58), Leitung des kaufmännischen Bereichs und Stellvertretung der 
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Sommer]]
+  - [[Terminregister#Aus Buch der kleinen Vereine · 2026-12-12]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Cottages]]
   - [[Buch_der_Menschen_Firbrook#Kurviertel]]

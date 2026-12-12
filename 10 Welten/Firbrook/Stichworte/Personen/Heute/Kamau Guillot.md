@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01377
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01377"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - fährt die Touren nach Neelville und auf die Höfe des Vorlands; kennt jeden Hofhund mit Namen und hat für jeden ein Leckerli in der Jackentasche
 
 ## Verbunden mit
-- [[Kirchacker]]
+- [[Kirchacker]] · [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Ambulante Pflege]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00204
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00204"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spielt in der Saloon-Bar am Freitag Fiddle, die Lieder, die seine Familie aus Übersee mitgebracht hat
 
 ## Verbunden mit
-- [[Candlewick]] · [[Rainer Zufall]]
+- [[Candlewick]] · [[Rainer Zufall]] · [[Nationalpark]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hang]]

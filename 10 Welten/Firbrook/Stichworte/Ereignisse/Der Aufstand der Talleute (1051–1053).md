@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "1051–1053"
@@ -22,7 +23,7 @@ Aufstand der Talleute gegen die Eroberer; drei Jahre Kleinkrieg aus den Wäldern
 - Das Vorland und die Nordmänner an den Hängen schließen sich an.
 
 ## Verbunden mit
-- Epoche: [[Die Normannen (Epoche)]]
+- Epoche: [[Die Normannen (Epoche)]] · [[Vorland]]
 - Personen: [[Esunertos]] · [[Fürst Moritasgos]] · [[Tancrède]]
 
 ## Fundstellen

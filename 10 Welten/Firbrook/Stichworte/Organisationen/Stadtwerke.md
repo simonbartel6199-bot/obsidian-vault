@@ -1,5 +1,6 @@
 ---
 typ: organisation
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Bauhof", "Müllabfuhr", "Stadtwerke mit Bauhof"]
 art: Unternehmen
@@ -28,7 +29,7 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - von denen sie den Strom für Bahnen, Busse und Seilbahn beziehen
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook]] · [[Firbrooker Verkehrsbetriebe]] · [[Kirchacker]] · [[Gwenaëlle McCarthy]] · [[Lars Krismes]] · [[Barnabas Maguire]] · [[Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt]] · [[Polizeiinspektion]] · [[Glenhaven]] · [[Neelville]] · [[Candlewick]]
+- [[Stadtverwaltung Firbrook]] · [[Firbrooker Verkehrsbetriebe]] · [[Kirchacker]] · [[Gwenaëlle McCarthy]] · [[Lars Krismes]] · [[Barnabas Maguire]] · [[Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt]] · [[Polizeiinspektion]] · [[Glenhaven]] · [[Neelville]] · [[Candlewick]] · [[Sveinssonstraße]] · [[Isabeaustraße]] · [[Weihnachtsessen auf der Rettungswache]] · [[Weihnachtsessen der Stadtwerke]] · [[Clarisse Parent]] · [[Maelwyn Vallée]]
 
 ## Personen (37)
 - [[Tanja Arndt]] (52) · Fahrerin beim Bauhof
@@ -125,6 +126,8 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - [[Buch_der_Menschen_Doerfer]]
   - [[Buch_der_Menschen_Doerfer#Hintergassen]]
   - [[Buch_der_Menschen_Doerfer#Gassen]]
+- [[Fachleitfaden_Feuerwehr_Firbrook]]
+  - [[Fachleitfaden_Feuerwehr_Firbrook#11 · ABC-Einsatz (FwDV 500)]]
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#3 · Wovon man lebt]]
 - [[Oeffentliches_Netz]]

@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "2021"
@@ -19,7 +20,7 @@ Waldbrand am Osthang im trockenen Sommer; die Feuerwehren des Tals halten ihn vo
 - Wehrleiterin Ivy Cormier führt die Feuerwehren des Tals, die der Stadt und die der Dörfer, und hält den Brand an einer Schneise vor dem Dorf auf.
 
 ## Verbunden mit
-- Epoche: [[Die Gegenwart (Epoche)]]
+- Epoche: [[Die Gegenwart (Epoche)]] · [[Neelville]] · [[Ivy Cormier]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

@@ -1,5 +1,6 @@
 ---
 typ: epoche
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Das 18. Jahrhundert"]
 kapitel: 12
@@ -24,7 +25,7 @@ Zweihundert Jahre nach dem Brand in der Christnacht ist das Innere der Kathedral
 - Abschnitt: Das Ende der Kommende (1811)
 
 ## Verbunden mit
-- Ereignisse: [[Die Stille Halde (1741)]] · [[Der Brand im Vorland (1755)]] · [[Die Durchzüge (1799–1801)]]
+- Ereignisse: [[Die Stille Halde (1741)]] · [[Der Brand im Vorland (1755)]] · [[Die Durchzüge (1799–1801)]] · [[Ollersgrund (Gebirge)]] · [[Vorland]]
 - Personen: [[Abt Adrien]] · [[Bischof Aled]] · [[Céleste]] · [[Florent]] · [[Fürst Gethin]] · [[Fürst Rhydian]] · [[Graham]] · [[Isla]] · [[Malcolm]] · [[Niall]] · [[Nuala]]
 - davor und danach: [[Die frühe Neuzeit (Epoche)]] · [[Hunger, Aufstand und Aufbruch (Epoche)]]
 

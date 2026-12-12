@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00382
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00382"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schnitzer; Grubenlampen, Bergleute und Sterne aus Zirbe, im Advent bis in die Stadt verkauft, Stand 9 auf dem Weihnachtsmarkt der Stadt
 
 ## Verbunden mit
-- [[Candlewick]] · [[Isla Penry]] · [[Nerys Bevan]]
+- [[Candlewick]] · [[Isla Penry]] · [[Nerys Bevan]] · [[Main Street]] · [[Weihnachtsmarkt der Stadt]] · [[Fenwick Square]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Main Street]]

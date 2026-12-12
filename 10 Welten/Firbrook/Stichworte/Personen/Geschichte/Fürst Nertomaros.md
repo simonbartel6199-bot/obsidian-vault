@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00085
 welt: "[[Firbrook]]"
 aliases: ["Nertomaros", "FB-P-00085"]

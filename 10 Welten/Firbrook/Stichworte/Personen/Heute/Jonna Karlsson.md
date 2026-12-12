@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00557
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00557"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lässt die Lehrerinnen in der Freistunde anschreiben und die Schülerinnen nicht
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Dr. Kelly Bancroft]]
+- [[Fischerwiek]] · [[Dr. Kelly Bancroft]] · [[Sveinssonstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]

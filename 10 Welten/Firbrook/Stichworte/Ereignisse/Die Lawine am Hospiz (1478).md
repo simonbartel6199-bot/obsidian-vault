@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "1478"
@@ -22,7 +23,7 @@ Eine Lawine verschüttet das Hospiz am Salzpass; dreiundzwanzig Tote, Ordensbrü
 - Das Hospiz wird ein Stück tiefer am Hang wieder aufgebaut, und in seiner Kapelle brennt seitdem eine Lampe für Brendan.
 
 ## Verbunden mit
-- Epoche: [[Das späte Mittelalter (Epoche)]]
+- Epoche: [[Das späte Mittelalter (Epoche)]] · [[Salzpass]]
 - Personen: [[Bruder Brendan]]
 
 ## Fundstellen

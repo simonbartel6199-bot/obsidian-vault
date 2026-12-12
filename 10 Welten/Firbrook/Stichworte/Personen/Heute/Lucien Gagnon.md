@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01382
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01382"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Pflegefachmann aus Glenhaven, plant die Touren in Glenhaven und am Ring und fährt bei Rennen Sanitätsdienst
 
 ## Verbunden mit
-- [[Glenhaven]]
+- [[Glenhaven]] · [[Blandovikastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]

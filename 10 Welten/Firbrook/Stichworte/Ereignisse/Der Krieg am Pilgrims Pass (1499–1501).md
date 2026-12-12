@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 zeit: "1499–1501"
@@ -22,7 +23,7 @@ Der Krieg am Pilgrims Pass: Der Fürst jenseits des Pilgrims Pass sperrt den Pas
 - Über sechzig Männer sterben an der Passhöhe und im Kessel.
 
 ## Verbunden mit
-- Epoche: [[Das späte Mittelalter (Epoche)]]
+- Epoche: [[Das späte Mittelalter (Epoche)]] · [[Pilgrims Pass]]
 - Personen: [[Fürst Emrys]] · [[Schwester Branwen]] · [[Tancrède]]
 
 ## Fundstellen

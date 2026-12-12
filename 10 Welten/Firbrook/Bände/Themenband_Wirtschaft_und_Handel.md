@@ -135,7 +135,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 | Feld | Angabe |
 |---|---|
 | **Arbeitsplätze** | rund **400**; die meisten in Polizeiinspektion, Arena, Burg, Bädern und Schule (in ihren Bänden) |
-| **Betriebe** | Bäckerei, Dorfladen, Wirtshaus, Schmiede und Apotheke mit rund 30 Beschäftigten; rund ein Dutzend Gehöfte mit rund 30; auf der Burg Schenke, Turmcafé und Kochschule |
+| **Betriebe** | Bäckerei, Dorfladen, Wirtshaus, Schmiede und Apotheke mit rund 30 Beschäftigten; rund ein Dutzend Gehöfte mit rund 30; auf der Burg Burgschenke, Turmcafé und Kochschule |
 | **An Spieltagen** | die Arena mit rund 80 Festen und rund 250 Aushilfen, viele aus dem Viertel |
 | **Einzelheiten und Adressen** | Viertelband Nord, Kapitel 9 und 10 |
 

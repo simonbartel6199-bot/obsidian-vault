@@ -1,5 +1,6 @@
 ---
 typ: wald
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Innis nan Seileach"]
 liegt_in: ["[[Tal]]"]
@@ -21,7 +22,7 @@ Auwald am Mühlkanal · am Mühlkanal
 - Benannt sind der Stadtwald Mönchsholz, die Wäldchen Haselhag, Krähenholz, Birkenhag, Hofholz, Ellernbusch und Schäfersholz sowie die Erlenau an der Firwater und die Weidenau am Mühlkanal (Ortsnamenregister, Abschnitt 8).
 
 ## Verbunden mit
-- [[Tal]]
+- [[Tal]] · [[Mühlkanal]] · [[Mönchsholz]] · [[Haselhag]] · [[Krähenholz]] · [[Birkenhag]] · [[Hofholz]] · [[Ellernbusch]] · [[Schäfersholz]] · [[Erlenau]] · [[Firwater]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

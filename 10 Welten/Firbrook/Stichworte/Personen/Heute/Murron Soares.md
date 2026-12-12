@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01497
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01497"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Privatfahrerin, Neelville
 
 ## Verbunden mit
-- 
+- [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Motorsport]]

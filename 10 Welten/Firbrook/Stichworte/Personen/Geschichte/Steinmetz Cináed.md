@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00180
 welt: "[[Firbrook]]"
 aliases: ["Cináed", "FB-P-00180"]
@@ -20,7 +21,7 @@ Steinmetz Cináed baut die ersten Häuser mit Staffelgiebeln und Closes.
 - Danach schreibt der Rat steinerne Erdgeschosse vor; Zimmermeister Aonghus setzt die ersten Fachwerkhäuser darauf, Steinmetz Cináed die ersten Steinhäuser mit Staffelgiebeln an Salz- und Untertorstraße.
 
 ## Verbunden mit
-- 
+- [[Salz- und Untertorstraße (Neustadt)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-03 · Salz- und Untertorstraße · E]]

@@ -462,7 +462,7 @@ Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie
 
 ---
 
-**Verteilung Gartenfeld.** Je zehn Benannte in vier Teilgebieten und dreizehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses dreizehn von Antenne Firwater an der De-la-Haye-Straße und dreizehn von Kanal 9 an der Lagerhausstraße: 82, davon 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood), 69 neu; 42 Frauen und 40 Männer. Alter von 8 bis 76, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß. **Verwandtschaft:** Frank Reich ist, ohne es zu wissen, Zwillingsbruder von Franz Ohse (Buch der Menschen der Dörfer).
+**Verteilung Gartenfeld.** Je zehn Benannte in vier Teilgebieten und dreizehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses dreizehn von Antenne Firwater an der De-la-Haye-Straße und dreizehn von Kanal 9 an der Lagerhausstraße: 82, darunter 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood); 42 Frauen und 40 Männer. Alter von 8 bis 76, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß. **Verwandtschaft:** Frank Reich ist, ohne es zu wissen, Zwillingsbruder von Franz Ohse (Buch der Menschen der Dörfer).
 
 
 ## Fischerwiek
@@ -632,7 +632,7 @@ Ehlers und Blanchard wetten um die Erbsen, Bell zieht bei ihr die jungen Ahorne.
 
 ---
 
-**Verteilung Fischerwiek.** Je zehn Benannte in den fünf Teilgebieten: 50, davon 11 Inhaber aus Kapitel 9 und 39 neu; 25 Frauen und 25 Männer. Alter von 8 bis 79, Median rund 41. **Scherznamen** je einer in jedem Teilgebiet: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
+**Verteilung Fischerwiek.** Je zehn Benannte in den fünf Teilgebieten: 50, darunter 11 Inhaber aus Kapitel 9; 25 Frauen und 25 Männer. Alter von 8 bis 79, Median rund 41. **Scherznamen** je einer in jedem Teilgebiet: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
 
 ## Im Wald an der Passstraße West
 
@@ -973,7 +973,7 @@ Radcliffe, Haworth und Barker arbeiten am Friedhof, den Bentley verwaltet; Dento
 
 ---
 
-**Verteilung Klosterbrunn.** Je zehn Benannte in drei Teilgebieten, in den Cottages mit dem Leiter der Luftrettungsstation elf, im Kurviertel mit der Eigentümerin des Kurhotels elf: 52, davon 10 Inhaber aus Kapitel 9, Kenji Wolff aus dem Personenband Feuerwehr und 41 neu. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
+**Verteilung Klosterbrunn.** Je zehn Benannte in drei Teilgebieten, in den Cottages mit dem Leiter der Luftrettungsstation elf, im Kurviertel mit der Eigentümerin des Kurhotels elf: 52, darunter 10 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
 
 ## Unterstadt
 
@@ -1183,7 +1183,7 @@ Eriksson macht das Eis, Kavanagh sagt die Tore an, Leclerc und Ferreira kochen m
 
 ---
 
-**Verteilung Unterstadt.** 65 Benannte: je zehn in vier Teilgebieten, neunzehn an den Gehöften und sechs in der Arena, davon 10 Inhaber aus Kapitel 9 und 55 neu. Alter von 5 bis 81, Median rund 42. **Scherznamen** je einer in den fünf Teilgebieten: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
+**Verteilung Unterstadt.** 65 Benannte: je zehn in vier Teilgebieten, neunzehn an den Gehöften und sechs in der Arena, darunter 10 Inhaber aus Kapitel 9. Alter von 5 bis 81, Median rund 42. **Scherznamen** je einer in den fünf Teilgebieten: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
 
 ## Kirchacker
 
@@ -1361,7 +1361,7 @@ Carlisle sagt an, Bianchi plant, Trainer holt die Jugend auf den Nebenplatz, und
 
 ---
 
-**Verteilung Kirchacker.** Je zehn Benannte am Eannaplatz und am Aubry-Ring, im Fachwerkviertel mit dem Bürgermeister a. D. elf, an den Holzhäusern und Höfen achtzehn, am Stadion mit dem Stadionsprecher elf: 60, davon 10 Inhaber aus Kapitel 9 und 50 neu. Alter von 9 bis 89, Median rund 43. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas.
+**Verteilung Kirchacker.** Je zehn Benannte am Eannaplatz und am Aubry-Ring, im Fachwerkviertel mit dem Bürgermeister a. D. elf, an den Holzhäusern und Höfen achtzehn, am Stadion mit dem Stadionsprecher elf: 60, darunter 10 Inhaber aus Kapitel 9. Alter von 9 bis 89, Median rund 43. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas.
 
 ## Motorsport
 

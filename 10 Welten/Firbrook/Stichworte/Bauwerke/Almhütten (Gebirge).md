@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-48", "Almhütten"]
 liegt_in: "[[Gebirge]]"
@@ -30,7 +31,7 @@ Baujahre 1750–1850, auf älteren Grundmauern · alpine Almhütte, Blockbau auf
 - Die Hütte am nächsten zur Ringstraße: etwas größer, mit Sitzplatz unter einem Vordach am Weg.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Fürst Moritasgos]]
+- [[Gebirge]] · [[Fürst Moritasgos]] · [[Vorland]] · [[Edelweißalm (Gebirge)]] · [[Nordalm (Gebirge)]] · [[Eaglerock-Alm (Gebirge)]] · [[Gletscheralm (Gebirge)]] · [[Lärchenalm (Gebirge)]] · [[Ollersalm (Gebirge)]] · [[Schwarzturmalm (Gebirge)]] · [[Klosteralm (Gebirge)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00493
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00493"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem kleinen Markt am Anger
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Florent Masson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00317
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00317"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Meistertrainerin von 2019 und 2024; sagt offen, dass sie die NFL Women will, und trägt die Entscheidung der Mitglieder trotzdem mit
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]]
+- [[Firbrook Athletic 1900]] · [[Deirdre O'Sullivan]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Trainerstab]]

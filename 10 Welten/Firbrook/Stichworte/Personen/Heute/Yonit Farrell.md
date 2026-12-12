@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01168
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01168"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fährt im Urlaub immer an denselben See außerhalb des Tals und schickt jedes Jahr dieselbe Postkarte an die Wache
 
 ## Verbunden mit
-- [[Polizeiinspektion]]
+- [[Polizeiinspektion]] · [[Josée Harrison]] · [[Giles Coady]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Verwaltung]]

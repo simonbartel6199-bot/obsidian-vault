@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00920
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00920"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bringt jeden April als Erste Blumen an den Gedenkstein am Burgweg und sagt dabei die sieben Namen auf, ohne nachzulesen
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Gérard Fontaine]] · [[Margarete Hartwig]]
+- [[Unterstadt]] · [[Gérard Fontaine]] · [[Margarete Hartwig]] · [[Alte Unterstadt]] · [[Bláthnaidgasse]] · [[Burgweg]] · [[Gedenken an die Sieben von 1848]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]

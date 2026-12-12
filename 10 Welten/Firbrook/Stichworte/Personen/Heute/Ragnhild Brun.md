@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01359
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01359"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Dörfer, Neelville, Höfe)
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Ivar Brun]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

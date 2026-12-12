@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00350
 welt: "[[Firbrook]]"
 aliases: ["Kelly Bancroft", "FB-P-00350"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sveinssonstraße 26
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Jonna Karlsson]]
+- [[Fischerwiek]] · [[Jonna Karlsson]] · [[Sveinssonstraße]] · [[Firwater]] · [[Knud Ingwersen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]

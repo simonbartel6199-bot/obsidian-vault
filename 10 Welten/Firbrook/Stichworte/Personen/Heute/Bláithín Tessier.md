@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01363
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01363"]
@@ -27,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Winter arbeitet sie bei Roxanne Leduc in Glenhaven und will einmal eigene Noriker züchten
 
 ## Verbunden mit
-- 
+- [[Roxanne Leduc]] · [[Glenhaven]] · [[Ruine des Schwarzen Turms (Gebirge)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Almen]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00171
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00171"]
@@ -24,7 +25,7 @@ Um 1900 gründet der Bahnarbeiter Ruairidh MacLachlan mit Kollegen aus dem Bahnb
 - Ruairidh MacLachlan, der um 1900 den Fußballverein gründete
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]]
+- [[Firbrook Athletic 1900]] · [[Vorland]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Der Verein (um 1900)]]

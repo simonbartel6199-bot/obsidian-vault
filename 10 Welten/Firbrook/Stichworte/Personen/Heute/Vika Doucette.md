@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01073
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01073"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt jeden Baum im Wald beim Namen und lässt jede neue erste Klasse einen pflanzen
 
 ## Verbunden mit
-- 
+- [[Klosterbrunn]]
 
 ## Fundstellen
 - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]

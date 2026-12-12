@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00176
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00176"]
@@ -22,7 +23,7 @@ Die Bittschrift schreibt Seren Ó Riain, Lehrerin an der Mädchenschule der Isla
 - Seren Ó Riain, die 1848 die Bittschrift schrieb
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Lachlan MacAulay]] · [[Isla]] · [[Fürst Dewi]]
+- [[Polizeiinspektion]] · [[Lachlan MacAulay]] · [[Isla]] · [[Fürst Dewi]] · [[Unterstadt]] · [[Vorland]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]

@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Teehaus am Edelweißsee"]
 liegt_in: ["[[Gebirge]]"]
@@ -20,7 +21,7 @@ Teehaus · am Edelweißsee, ca. 1.788 m
 - Teehaus am Edelweißsee.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Teehäuser (Gebirge)]] · [[Edelweißsee]]
+- [[Gebirge]] · [[Teehäuser (Gebirge)]] · [[Edelweißsee]] · [[Neville Hartley]] · [[Miner's Lake]] · [[Teehaus an der Stillen Halde (Gebirge)]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

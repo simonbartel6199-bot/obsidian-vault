@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00318
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00318"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - zieht jeden Montag das Uhrwerk auf
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Dennis Fowler]]
+- [[Fischerwiek]] · [[Dennis Fowler]] · [[Tammo Behrens]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]

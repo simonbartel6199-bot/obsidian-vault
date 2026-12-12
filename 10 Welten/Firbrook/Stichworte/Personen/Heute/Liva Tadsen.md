@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00630
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00630"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will einen Hund, und Hayley Brooks hat schon einen für sie ausgesucht
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Hayley Brooks]] · [[Petersson Findus]]
+- [[Fischerwiek]] · [[Hayley Brooks]] · [[Petersson Findus]] · [[Jule Ehlers]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Stadtrand]]

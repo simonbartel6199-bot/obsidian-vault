@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00974
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00974"]
@@ -19,7 +20,7 @@ Pferdepfleger Ruaridh Munro versorgt sie und fährt an den Adventssonntagen den 
 - Pferdepfleger Ruaridh Munro versorgt sie und fährt an den Adventssonntagen den Schlittenzug.
 
 ## Verbunden mit
-- 
+- [[Schlittenzug]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#4.4 · Pferde und Schlitten]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00364
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00364"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lässt ihr Haus alle zehn Jahre neu streichen, immer im selben Pfefferminzgrün, und bringt die Farbprobe selbst zum Maler
 
 ## Verbunden mit
-- [[Fischerwiek]]
+- [[Fischerwiek]] · [[Bunte Reihe (Fischerwiek)]] · [[Solveig Sveinsson]] · [[Edda Sveinsson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

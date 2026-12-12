@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00265
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00265"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt jede Adresse in den Gassen und auch die, die es nicht gibt; Pakete für Leute, die nicht da sind, legt sie bei Gardner ab, was offiziell niemand weiß
 
 ## Verbunden mit
-- [[Neustadt]] · [[Norman Gardner]]
+- [[Neustadt]] · [[Norman Gardner]] · [[Untertorstraße]] · [[Salzstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]

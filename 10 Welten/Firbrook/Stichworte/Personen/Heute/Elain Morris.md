@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01390
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01390"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - kennt die Hausnummern der Altstadt und die Namen ihrer Vorbesitzer
 
 ## Verbunden mit
-- 
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Oeffentliches_Netz#2.1 · Die Akteure]]

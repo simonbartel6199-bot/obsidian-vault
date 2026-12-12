@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["DV-03"]
 liegt_in: "[[Neelville]]"
@@ -29,7 +30,7 @@ Baujahr 1782 · alpenländisches Bürgerhaus mit Lüftlmalerei · Neelville, am 
 - Dach: Lärchenschindeln; auf dem First ein Dachreiter mit Uhr, offener Glockenlaube und kleiner Zwiebel aus Kupfer, Spitze auf ca. 19 m.
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Matugenaplatz]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

@@ -1,5 +1,6 @@
 ---
 typ: epoche
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Wie Gebirge und Tal entstanden"]
 kapitel: 1

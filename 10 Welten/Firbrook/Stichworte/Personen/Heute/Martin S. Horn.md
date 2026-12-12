@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00680
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00680"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lässt jeden Fahrschüler einmal hinter einem Rettungswagen am Krankenhaus rechts ranfahren, zur Übung
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Kenji Wolff]]
+- [[Klosterbrunn]] · [[Kenji Wolff]] · [[Ategnatastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

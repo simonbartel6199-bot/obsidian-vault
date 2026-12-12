@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-67", "Lichtspielhaus"]
 liegt_in: "[[Gartenfeld]]"
@@ -34,7 +35,7 @@ Baujahre 1926–1927, Seitenflügel 1956 · Art déco, Fassaden aus glasierter T
 - Gestufte Attika: über der Vorhalle in drei Stufen, Elfenbein, Bordeaux und Jade, mit Goldkanten.
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Augusta Powell]] · [[Beli Panagiotou]] · [[Dione De Smet]] · [[Héctor Chauvin]] · [[Islay Sonntag]]
+- [[Gartenfeld]] · [[Augusta Powell]] · [[Beli Panagiotou]] · [[Dione De Smet]] · [[Héctor Chauvin]] · [[Islay Sonntag]] · [[De-la-Haye-Straße]] · [[Grand Hôtel de la Gare (Gartenfeld)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

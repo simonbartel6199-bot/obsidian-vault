@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00266
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00266"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Elektriker
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Stadtwerke]]
+- [[Glenhaven]] · [[Stadtwerke]] · [[Isabeaustraße]] · [[Blandovikastraße]] · [[Ailbhe Rowe]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hintergassen]]

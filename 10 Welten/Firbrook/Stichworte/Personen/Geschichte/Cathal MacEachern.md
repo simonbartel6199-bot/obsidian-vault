@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00045
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00045"]
@@ -25,7 +26,7 @@ Cathal MacEachern, ein Enkel des Iestyn, bringt den Korb mit der Erde zurück, d
 - Cathal MacEachern, dem Gründer
 
 ## Verbunden mit
-- 
+- [[Miner's Lake]] · [[Candlewick]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#BS-01 · Candlewick am Miner's Lake · E]]

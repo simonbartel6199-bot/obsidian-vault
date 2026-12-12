@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Sturmkappenhütte"]
 liegt_in: ["[[Gebirge]]"]
@@ -19,7 +20,7 @@ Schutzhütte (Kategorie I) · Südwesten am Blattrand, unter der Sturmkappe, ca.
 - 1952–1953 · Nach dem Lawinenwinter: Rory MacAskill und die neue Bergwacht bauen zwei Schutzhütten aus Stein mit Winterraum, damit niemand mehr im Sturm draußen bleiben muss: die Sturmkappenhütte im Westen und die Morgenfeuerhütte im Osten.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Schutzhütten (Gebirge)]] · [[Sturmkappe]]
+- [[Gebirge]] · [[Schutzhütten (Gebirge)]] · [[Sturmkappe]] · [[Rory MacAskill]] · [[Bergwacht]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

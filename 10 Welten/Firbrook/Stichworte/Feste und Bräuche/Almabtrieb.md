@@ -1,5 +1,6 @@
 ---
 typ: brauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Bauwerksbuch_Kathedrale", "Buch_der_Menschen_Doerfer", "Buch_der_kleinen_Vereine"]
@@ -25,7 +26,7 @@ Woran sie hängt: am Almauftrieb und am Almabtrieb am zweiten Samstag im Septemb
 - Samstag im September — Almabtrieb der Nord- und Westalmen über Passstraße Nord, Ategnatastraße, Aubry-Ring und Herluinstraße, der Aubry-Ring an diesem Tag gesperrt; Viehscheid am Matugenaplatz in Neelville · Almgenossenschaft Warmes Land · *formelbasiert* · für alle am Weg
 
 ## Verbunden mit
-- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Glenhaven]] · [[Sorcha Dawe]] · [[Colm Ó Laoghaire]] · [[Mylène Paradis]] · [[Rowan Paradis]]
+- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Glenhaven]] · [[Sorcha Dawe]] · [[Colm Ó Laoghaire]] · [[Mylène Paradis]] · [[Rowan Paradis]] · [[Almauftrieb]] · [[Esunertosplatz]] · [[Sommerweiden]] · [[Warmes Land]] · [[Matugenaplatz]] · [[Aubry-Ring]] · [[Neelville]] · [[Ategnatastraße]] · [[Herluinstraße]]
 
 ## Fundstellen
 - [[Terminregister]]

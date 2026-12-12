@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00111
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00111"]
@@ -27,7 +28,7 @@ Zum ersten Mal ziehen Ritter aus allen drei Lagern gemeinsam aus: Kesselritter, 
 - Komtur Herluin, der 1253 nach der Schlacht auf den Totenmatten zwischen die Heere ritt und den Frieden aushandelte; auf diesem Weg zogen die Heere nach Süden
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Senovira]] · [[Osbern]] · [[Néel]] · [[Nuala]] · [[Lucterios]] · [[Fionnán]] · [[Eporedorix]] · [[Drogo]] · [[Bruder Baudri]]
+- [[Polizeiinspektion]] · [[Senovira]] · [[Osbern]] · [[Néel]] · [[Nuala]] · [[Lucterios]] · [[Fionnán]] · [[Eporedorix]] · [[Drogo]] · [[Bruder Baudri]] · [[Vorland]] · [[Salzpass]] · [[Pilgrims Pass]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]

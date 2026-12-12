@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00723
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00723"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schreibt jeden Morgen den Spruch des Tages auf die Tafel vor der Tür; wer zweimal denselben findet, bekommt ein Stück Käse
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Priya Kennedy]] · [[Solène Mercier]]
+- [[Gartenfeld]] · [[Priya Kennedy]] · [[Solène Mercier]] · [[Herluinstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]

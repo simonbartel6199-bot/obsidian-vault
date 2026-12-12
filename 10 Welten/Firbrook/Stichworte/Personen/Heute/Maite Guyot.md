@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01406
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01406"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will erleben, dass jemand aus dem Tal bei der WEC am Ring startet
 
 ## Verbunden mit
-- [[Glenhaven]]
+- [[Glenhaven]] · [[Salzpass]] · [[Blandovikastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]

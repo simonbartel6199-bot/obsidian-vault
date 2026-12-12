@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00316
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00316"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lässt die Zugbrücke jeden Morgen einmal hoch und wieder herunter, „damit sie nicht vergisst, wie es geht“
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Bela Gerung]] · [[Freya Sinclair]] · [[Iona Palmer]] · [[Torin Ashby]]
+- [[Unterstadt]] · [[Bela Gerung]] · [[Freya Sinclair]] · [[Iona Palmer]] · [[Torin Ashby]] · [[Burgweg]] · [[Gordon MacQuarrie]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

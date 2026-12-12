@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01434
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01434"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will einmal einen Wagen aus ihrer Werkstatt bei den großen historischen Rennen sehen
 
 ## Verbunden mit
-- 
+- [[Treva Martins]]
 
 ## Fundstellen
 - [[Vereinsbuch_Motorsport#5.3 · Altenhafen Classic, Altenhafen]]

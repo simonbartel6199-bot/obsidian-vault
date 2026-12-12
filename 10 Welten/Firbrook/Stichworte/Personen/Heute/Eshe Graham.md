@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01100
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01100"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hat eine Bücherecke mit Bilderbüchern in allen Sprachen der Kinder eingerichtet
 
 ## Verbunden mit
-- 
+- [[Gartenfeld]] · [[Tova Thomas]]
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

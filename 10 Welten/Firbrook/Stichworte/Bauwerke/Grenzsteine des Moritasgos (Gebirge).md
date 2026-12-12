@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Grenzsteine des Moritasgos"]
 liegt_in: "[[Gebirge]]"
@@ -26,7 +27,7 @@ Grenzsteine auf den Almen zwischen Vorland und Kessel, zum Teil erhalten
 - Drei Winter lang geht er von Hof zu Hof, in den Kessel, ins Vorland, zu den Nordmännern an den Hängen und zu den Alten am Burghügel, und schreibt auf, was man ihm erzählt: von der Witwe am Wall, vom Eid an der Quelle, vom Verbannten hinter dem Pass, von Litumaras Feuer und den drei Schlüsseln, von den Grenzsteinen des Moritasgos, vom Raben und vom Verrat.
 
 ## Verbunden mit
-- [[Gebirge]]
+- [[Gebirge]] · [[Vorland]] · [[Fürst Moritasgos]] · [[Grenzstein-Unterstand (Gebirge)]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

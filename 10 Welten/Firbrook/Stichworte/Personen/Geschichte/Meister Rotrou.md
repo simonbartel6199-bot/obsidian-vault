@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00147
 welt: "[[Firbrook]]"
 aliases: ["Rotrou", "FB-P-00147"]

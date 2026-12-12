@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00253
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00253"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt die Strecke so gut, dass er zur Ankunft aufwacht, egal wie tief er schläft
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Lindsay Gray]]
+- [[Gartenfeld]] · [[Lindsay Gray]] · [[Wohngebiet am Rand (Gartenfeld)]] · [[Gärtnergasse]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Im Wohngebiet am Rand]]

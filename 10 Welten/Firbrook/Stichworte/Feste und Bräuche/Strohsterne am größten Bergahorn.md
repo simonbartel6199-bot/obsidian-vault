@@ -1,5 +1,6 @@
 ---
 typ: brauch
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Bauwerksbuch_Burg", "Buch_der_Menschen_Firbrook", "Gebaeudefuehrer"]
@@ -20,7 +21,7 @@ Am ersten Advent schmückt die Burg den größten Bergahorn im Kapellengarten mi
 - Am ersten Advent hängt Torin Ashby die Strohsterne an den größten Bergahorn.
 
 ## Verbunden mit
-- [[Burg (Unterstadt)]] · [[Torin Ashby]]
+- [[Burg (Unterstadt)]] · [[Torin Ashby]] · [[Dónalsplatz]]
 
 ## Fundstellen
 - [[Terminregister]]

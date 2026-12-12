@@ -1,5 +1,6 @@
 ---
 typ: hof
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Tal]]"]
@@ -23,7 +24,7 @@ Einzelhof im Südsüdwesten, Christbaumhof
 - Die Christbäume vom Lindberg-Hof stehen im Advent in der halben Stadt, der Tannenhonig auf den Betten der Lodges in Glenhaven.
 
 ## Verbunden mit
-- [[Tal]]
+- [[Tal]] · [[Antke Lindberg]] · [[MacPherson-Hofweg]] · [[Munro-Hofweg]] · [[Ategnatastraße]] · [[Boudreau-Hofweg]] · [[Lindberg-Hofweg]] · [[Munro-Hof]] · [[Boudreau-Hof]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

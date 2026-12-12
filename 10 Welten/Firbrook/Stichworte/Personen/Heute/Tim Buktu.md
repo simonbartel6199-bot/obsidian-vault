@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00907
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00907"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sagt, die Neustadt sei der weiteste Ort, an dem er je gewesen sei
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[Speicherufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]

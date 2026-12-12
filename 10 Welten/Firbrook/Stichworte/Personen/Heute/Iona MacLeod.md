@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00522
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00522"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Tischlerin; spielte noch mit Mhairi McKinnon zusammen
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]]
+- [[Firbrook Athletic 1900]] · [[Mhairi McKinnon]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Kader der Saison]]

@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-22", "Wohngebiet am Rand"]
 liegt_in: "[[Gartenfeld]]"

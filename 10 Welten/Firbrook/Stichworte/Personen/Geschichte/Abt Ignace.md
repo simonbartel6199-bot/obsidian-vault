@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00005
 welt: "[[Firbrook]]"
 aliases: ["Ignace", "FB-P-00005"]

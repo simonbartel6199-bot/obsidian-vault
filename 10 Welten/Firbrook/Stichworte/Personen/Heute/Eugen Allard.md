@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00389
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00389"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wohnt seit fünfzig Jahren in der Pilgerstraße und hat noch nie eine Führung unter zwei Stunden geschafft
 
 ## Verbunden mit
-- [[Neustadt]] · [[Kurt C. Hose]] · [[Lorenz Brandt]]
+- [[Neustadt]] · [[Kurt C. Hose]] · [[Lorenz Brandt]] · [[Diviciacosstraße]] · [[Pilgerstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]

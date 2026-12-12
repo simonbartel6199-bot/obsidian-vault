@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00008
 welt: "[[Firbrook]]"
 aliases: ["Étienne", "FB-P-00008"]

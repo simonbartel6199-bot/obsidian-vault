@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00342
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00342"]
@@ -14,15 +15,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-35 Jahre · Löschmeister · seit 2016, 10 Jahre, AL·EX 019, Löschmeister, Truppführer, Motorkettensäge · Freiwillige Feuerwehr der Stadt
+35 Jahre · Löschmeister · seit 2016, 10 Jahre, AL·EX 019, Löschmeister, Truppführer, Motorkettensäge, Gefahrstoffe · Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - Truppführer
-- Motorkettensäge
+- Motorkettensäge, Gefahrstoffe
 - groß, kräftig, dunkler Vollbart, Glatze; Holzfäller im Stadtwald, Kollege von Wiebke Hansen-Feddersen
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Wiebke Hansen-Feddersen]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]

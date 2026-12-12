@@ -192,7 +192,7 @@ Glenhaven hat eine **eigene Freiwillige Feuerwehr** mit eigenem Feuerwehrhaus (G
 | **Aktive** | rund 26; viel für 480 Einwohner, aber die Wehr gehört im Dorf zur Gemeinschaft. Im Alltag rückt das StLF mit höchstens 1/5 aus, das TLF mit 1/1 |
 | **Funkrufnamen** | Florian Firbrook 3/49-1 (StLF), 3/23-1 (TLF); Wehrführer 3/91-1 |
 | **Leitung** | Wehrführer Duncan Rideout (46), Stellvertreterin Kendra Penney (33), Gerätewart Wade Coombs (52) |
-| **Übung** | jeden zweiten Mittwoch ab 19:30 im Feuerwehrhaus; einmal im Jahr die gemeinsame Übung Vegetationsbrand mit Stadt und Dorfwehren |
+| **Übung** | jeden zweiten Mittwoch ab 19:30 im Feuerwehrhaus; einmal im Jahr die gemeinsame Übung Vegetationsbrand mit Stadt- und Dorfwehren |
 
 ### Wer die Wehr führt
 
@@ -204,7 +204,7 @@ Glenhaven hat eine **eigene Freiwillige Feuerwehr** mit eigenem Feuerwehrhaus (G
 
 | Fahrzeug | Baujahr | Fahrgestell · Aufbau | Besatzung | Wofür |
 |---|---|---|---|---|
-| **StLF 20/25** | 2009, generalüberholt 2022 | Iveco EuroCargo 140 E 30, 4×4 · Magirus | 1/8 | Brand und Technische Hilfe; 2.500 l Wasser, 200 l Schaummittel |
+| **StLF 20/25** | 2009, generalüberholt 2022 | Iveco Eurocargo 140 E 30, 4×4 · Magirus | 1/8 | Brand und Technische Hilfe; 2.500 l Wasser, 200 l Schaummittel |
 | **TLF 3000-V** | 2025 | Mercedes-Benz Unimog U 5023, 4×4 · Rosenbauer | 1/2 | Wald- und Hofbrand; 3.000 l Wasser, Pumpen aus der Fahrt, Frontwerfer, Seilwinde 59 kN |
 
 *Technik im Einzelnen: Fuhrparkdokument Feuerwehr, Kapitel 7.*

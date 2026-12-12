@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-46", "Seilbahn mit Tal-, Mittel- und Bergstation"]
 liegt_in: "[[Gebirge]]"
@@ -31,7 +32,7 @@ Baujahre 1938, erneuert 1994–1996 · Pendelbahn mit Stationen im Rustikalstil 
 - Zierrat: an allen Stationen Schriftbänder in geschnitzten Holzlettern, Laternen an den Stützen der Hallen.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Firbrooker Verkehrsbetriebe]] · [[Colm Ó Maolagáin]] · [[Friedrich Lindemann]] · [[Berggasthäuser (Gebirge)]]
+- [[Gebirge]] · [[Firbrooker Verkehrsbetriebe]] · [[Colm Ó Maolagáin]] · [[Friedrich Lindemann]] · [[Berggasthäuser (Gebirge)]] · [[Ategnatastraße]] · [[Sternfahrt der Seilbahn]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

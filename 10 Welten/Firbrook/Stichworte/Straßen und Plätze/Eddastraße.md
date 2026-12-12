@@ -1,5 +1,6 @@
 ---
 typ: straße
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Fischerwiek]]"]
@@ -17,7 +18,7 @@ tags: [firbrook, stichwort, straße, entwurf]
 - Name nach: Edda Sveinsson, die die Bunte Reihe nach den Plänen ihrer Mutter zu Ende baute
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Edda Sveinsson]]
+- [[Fischerwiek]] · [[Edda Sveinsson]] · [[Bunte Reihe (Fischerwiek)]]
 
 ## Fundstellen
 - [[Viertelband_West]]

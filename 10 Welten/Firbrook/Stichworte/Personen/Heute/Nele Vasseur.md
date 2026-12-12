@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00729
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00729"]
@@ -26,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ywen Barnes (48), Erzieherin
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Annette Coates]]
+- [[Fischerwiek]] · [[Annette Coates]] · [[Bunte Reihe (Fischerwiek)]] · [[Morgane O'Connor]] · [[Ywen Barnes]] · [[Luciafest in der Fischerwiek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

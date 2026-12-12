@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00380
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00380"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fährt nachmittags mit dem Lastenrad das Brot in die Gassen, in die kein Lieferwagen kommt, und klingelt an jeder Ecke, auch wenn keiner da ist
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[Untertorstraße]] · [[Salzstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]

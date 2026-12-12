@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Die Fehde um den Stier"]
 zeit: "1174"
@@ -22,7 +23,7 @@ Die Fehde um den Stier: Der Stier eines Ritters vom Vorland bricht aus und läuf
 - Beide Seiten geben sich bis heute gegenseitig die Schuld daran.
 
 ## Verbunden mit
-- Epoche: [[Die Ritterfehden (Epoche)]]
+- Epoche: [[Die Ritterfehden (Epoche)]] · [[Vorland]]
 - Personen: [[Hamon]] · [[Néel]] · [[Tasgetios]]
 
 ## Fundstellen

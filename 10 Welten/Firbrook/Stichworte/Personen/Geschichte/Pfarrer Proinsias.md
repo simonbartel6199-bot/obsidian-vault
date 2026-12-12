@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00162
 welt: "[[Firbrook]]"
 aliases: ["Proinsias", "FB-P-00162"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - Pfarrer Proinsias, der das Geld für die Kirche Korb für Korb auf dem Markt sammelte
 
 ## Verbunden mit
-- 
+- [[Soazig McFarlane]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-24 · Kirche · C]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01175
 welt: "[[Firbrook]]"
 aliases: ["Daithí", "FB-P-01175"]

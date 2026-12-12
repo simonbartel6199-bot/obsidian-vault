@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00194
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00194"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Weiß, wann der Christbaum am Brunnen aufgestellt wird, bevor es im Rathaus feststeht, und winkt jeden Morgen dem Küster
 
 ## Verbunden mit
-- [[Neustadt]] · [[Gerald Ashworth]]
+- [[Neustadt]] · [[Gerald Ashworth]] · [[Hauptplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

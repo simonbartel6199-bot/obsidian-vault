@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01400
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01400"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will, dass im ganzen Tal jeder zu Fuß an Bargeld kommt
 
 ## Verbunden mit
-- [[Neustadt]] · [[Maryse Aziz]]
+- [[Neustadt]] · [[Maryse Aziz]] · [[Firglen]] · [[Hauptplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

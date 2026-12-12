@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00908
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00908"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Übt abends, wenn die Kathedrale zu ist; wer in der Pilgerstraße das Fenster offen hat, hört ihn, und die Nachbarn erkennen an der Lautstärke, wie sein Tag war
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[Diviciacosstraße]] · [[Pilgerstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]

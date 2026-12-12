@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00748
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00748"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ist der Erste, der morgens aufmacht, auch sonntags, und weiß, welche Straßenbahn Verspätung hat, bevor die Anzeige es weiß
 
 ## Verbunden mit
-- [[Neustadt]] · [[Brenda Lister]]
+- [[Neustadt]] · [[Brenda Lister]] · [[Untertorstraße]] · [[Salzstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]

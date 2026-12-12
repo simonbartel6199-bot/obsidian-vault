@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01176
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01176"]
@@ -19,7 +20,7 @@ Der Säumer Naoise Fitzgerald versucht es im März auf Schneeschuhen über den S
 - Der Säumer Naoise Fitzgerald versucht es im März auf Schneeschuhen über den Salzpass und kommt nicht zurück; seine Schwester Méabh findet ihn mit den Hunden des Hospizes in einer Wächte, lebend.
 
 ## Verbunden mit
-- [[Bergwacht]]
+- [[Bergwacht]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Organisationsband_Bergwacht#Um 1170 bis 1811 · Das Hospiz]]

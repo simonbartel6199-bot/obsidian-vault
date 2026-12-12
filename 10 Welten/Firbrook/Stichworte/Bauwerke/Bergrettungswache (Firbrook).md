@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-66", "Bergrettungswache"]
 liegt_in: "[[Firbrook]]"
@@ -26,12 +27,12 @@ Baujahr 2006 · Rustikalstil der Nationalparkbauten wie die Talstation; Feldstei
 - Tore: vier Tore zum Vorplatz, je 3,5 m breit und 4,0 m hoch, Sektionaltore in Holzoptik, dunkelgrün, mit einem Glasband in Augenhöhe.
 - Pfeiler: zwischen den Toren aus Feldstein, 1,2 m breit.
 - Licht: über jedem Tor eine Laterne aus Schmiedeeisen wie an den Hallen der Seilbahn, darüber eine blaue Kennleuchte für den Alarm.
-- Stellplätze: sechs; in Tor 1 und Tor 4 je zwei kurze Fahrzeuge hintereinander, Sprinter und Crafter je ein Tor.
+- Stellplätze: sieben; in Tor 1 und Tor 4 je zwei kurze Fahrzeuge hintereinander, der Sprinter in Tor 2 allein, in Tor 3 der Crafter und dahinter der Gerätewagen Taucher.
 - Eingang und Zeichen: An der Langseite zur Ategnatastraße, nördlich neben den Toren vor der Werkstatt, unter einem Vordach auf zwei Rundholzstützen; Tür aus Lärche mit einem Fenster in Kreuzform.
 - Tafel von 1994: An der Wand zur Talstation, in Augenhöhe auf dem Feldstein, eine Bronzetafel von ca. 0,8 × 1,2 m mit den Namen der sechs Toten, dem Datum und einer Kabine im Relief.
 
 ## Verbunden mit
-- [[Firbrook]] · [[Jacqueline Lyons]] · [[Rory MacAskill]]
+- [[Firbrook]] · [[Jacqueline Lyons]] · [[Rory MacAskill]] · [[Ategnatastraße]] · [[Bergwacht]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00071
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00071"]
@@ -21,7 +22,7 @@ Ffion MacRory, eine Wäscherin aus der Unterstadt mit fünf Kindern, holt an ein
 - Ffion MacRory, der Wäscherin, die 1817 den Brotaufstand anführte
 
 ## Verbunden mit
-- [[Polizeiinspektion]]
+- [[Polizeiinspektion]] · [[Unterstadt]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Der Brotaufstand (1817)]]

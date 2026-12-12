@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00104
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00104"]
@@ -22,7 +23,7 @@ Ihre Enkelin ist Gunnhild.
 - Berggasthaus (Kategorie III); hier fand Gunnhild um 960 den halb erfrorenen Fionnán
 
 ## Verbunden mit
-- [[Ulf Breitschulter]] · [[Fionnán]]
+- [[Ulf Breitschulter]] · [[Fionnán]] · [[Pilgerhaus (Gebirge)]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Die Nordmänner bleiben]]

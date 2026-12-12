@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00410
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00410"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - fährt jeden Tag mit Passbus und Straßenbahn aus Candlewick herunter und studiert Handschriftenkunde und schreibt ihre Abschlussarbeit über die Sprache der Rückkehrer
 
 ## Verbunden mit
-- [[Candlewick]] · [[Morag Cameron]] · [[Wilf Coates]]
+- [[Candlewick]] · [[Morag Cameron]] · [[Wilf Coates]] · [[Isla-Hochschule]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hang]]

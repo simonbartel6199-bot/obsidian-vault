@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01392
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01392"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - schickt der Bürgermeisterin jeden Dezember seine eigene Schneeprognose
 
 ## Verbunden mit
-- 
+- [[Hauptplatz]]
 
 ## Fundstellen
 - [[Oeffentliches_Netz#2.1 · Die Akteure]]

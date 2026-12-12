@@ -6,8 +6,6 @@
 
 **Dieser Band führt die Sozialstruktur.** Zahlen, Altersaufbau, Haushalte, Eigentum und Mieten stehen hier und nur hier; Stadtbuch und Viertelbände verweisen darauf.
 
-**Stand:** Kapitel 1 entsteht jetzt, damit das Buch der Menschen seine Altersmediane hat. Kapitel 3 ist freigegeben.
-
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes, für Neues.
 
 ---

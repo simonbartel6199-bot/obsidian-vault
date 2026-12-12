@@ -1,5 +1,6 @@
 ---
 typ: gipfel
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Adharc na h-Eighe"]
 liegt_in: ["[[Gebirge]]"]
@@ -20,7 +21,7 @@ Gipfel · Südwesten, ca. 2.955 m
 - Lage: Südwesten, ca. 2.955 m
 
 ## Verbunden mit
-- [[Gebirge]]
+- [[Gebirge]] · [[Gletscheralm (Gebirge)]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

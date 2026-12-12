@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00876
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00876"]
@@ -14,12 +15,12 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-36 Jahre · Oberlöschmeisterin · Gerätewartin. Seit 2010 dabei, 16 Jahre, mit 20, weil im Betrieb jemand fürs Gerät gesucht wurde, Stufe 1, AL·EX 019 · Oberlöschmeisterin, Truppführerin, Maschinistin, Motorkettensäge, Bootsführerin · Kirchacker, Freiwillige Feuerwehr der Stadt
+36 Jahre · Oberlöschmeisterin · Gerätewartin. Seit 2010 dabei, 16 Jahre, mit 20, weil im Betrieb jemand fürs Gerät gesucht wurde, Stufe 1, AL·EX 019 · Oberlöschmeisterin, Truppführerin, Maschinistin, Motorkettensäge, Bootsführerin, Atemschutzgerätewartin · Kirchacker, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - Gerätewartin
 - Truppführerin
-- Maschinistin, Motorkettensäge, Bootsführerin
+- Maschinistin, Motorkettensäge, Bootsführerin, Atemschutzgerätewartin
 - ja
 - Groß und kräftig, breites Gesicht mit kräftigen Brauen, kurze schwarz gefärbte Haare mit hellem Ansatz
 - Industriemechanikerin in Teilzeit im Umspannwerk, verheiratet, ein Kind, wohnt in Kirchacker

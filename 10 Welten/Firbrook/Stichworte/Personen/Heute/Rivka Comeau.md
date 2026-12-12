@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01098
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01098"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - spricht vier Sprachen, weil im Bahnhofsviertel viele Familien neu ankommen; führt ein Begrüßungsbuch, in das jedes neue Kind sein Bild malt
 
 ## Verbunden mit
-- 
+- [[Gartenfeld]] · [[Jenna Callaghan]]
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

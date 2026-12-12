@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Eaglerock-Alm"]
 liegt_in: ["[[Gebirge]]"]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00187
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00187"]
@@ -28,7 +29,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - Ulf Breitschulter, mit dessen Leuten um 900 die Fischer ins Tal kamen
 
 ## Verbunden mit
-- [[Gunnhild]]
+- [[Gunnhild]] · [[Sonnenfeuer]] · [[Firwater]] · [[Vorland]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-28 · Kirche · C]]

@@ -1,5 +1,6 @@
 ---
 typ: ereignis
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Almstreit"]
 zeit: "um 700"
@@ -22,7 +23,7 @@ Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirte
 - Fürst Moritasgos herrscht über ein Haus, dem nur eine Halle geblieben ist.
 
 ## Verbunden mit
-- Epoche: [[Brüder, Blüte und die dunklen Jahre (Epoche)]]
+- Epoche: [[Brüder, Blüte und die dunklen Jahre (Epoche)]] · [[Vorland]]
 - Personen: [[Fürst Moritasgos]] · [[Senovira]]
 
 ## Fundstellen

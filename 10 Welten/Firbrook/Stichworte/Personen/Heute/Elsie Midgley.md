@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00378
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00378"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schenkt die schönsten davon Kai Mauer für seine Mauern
 
 ## Verbunden mit
-- [[Klosterbrunn]]
+- [[Klosterbrunn]] · [[Tegan Midgley]] · [[Vicky Oldroyd]] · [[Kai Mauer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]

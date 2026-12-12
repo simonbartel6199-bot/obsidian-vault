@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00806
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00806"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - jüngster Spieler, gelernter Center, wird für mehr gehandelt
 
 ## Verbunden mit
-- [[Candlewick HC]]
+- [[Candlewick HC]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Vereinsbuch_Eishockey#Kapitel 8 · Kader]]

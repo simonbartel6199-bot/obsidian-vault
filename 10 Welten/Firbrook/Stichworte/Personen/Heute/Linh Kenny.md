@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01274
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01274"]
@@ -20,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hinter dem Wasserwerk, auf dem Weg zur Seilbahn und zum Salzpass
 
 ## Verbunden mit
-- 
+- [[Ategnatastraße]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]

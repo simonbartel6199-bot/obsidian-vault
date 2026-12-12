@@ -346,7 +346,7 @@ An allen 18 Posten zeigen die Lichtpaneele dieselben Signale; die Flaggen bleibe
 | **Wetter am Posten** | Stunden im Regen oder in der Sonne, mit wenig Schatten an den äußeren Kurven. |
 | **Druck bei der Flagge** | Wer bei einem Dreher zu spät oder zu früh flaggt, hört es von der Rennleitung und von den Teams. |
 | **Der seltene schwere Unfall** | Ein Überschlag oder ein Einschlag in die Barriere mit einem verletzten Fahrer. Der Posten ist zuerst da, und wie es dem Fahrer geht, erfährt er oft erst später. |
-| **Man kennt sich** | Bei den Club-Rennen fahren Nachbarn aus dem Tal, und die Posten kommen aus Glenhaven. |
+| **Man kennt sich** | Bei den Clubrennen fahren Nachbarn aus dem Tal, und die Posten kommen aus Glenhaven. |
 
 ### Wer hilft
 

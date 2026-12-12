@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00206
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00206"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt nach drei Jahren jeden Schlüssel im Haus und die Hälfte der Geschichten dazu
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Georgina Denton]]
+- [[Klosterbrunn]] · [[Georgina Denton]] · [[Ategnatastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

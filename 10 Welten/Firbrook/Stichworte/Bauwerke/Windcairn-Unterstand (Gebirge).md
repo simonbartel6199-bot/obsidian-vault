@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Windcairn-Unterstand"]
 liegt_in: ["[[Gebirge]]"]

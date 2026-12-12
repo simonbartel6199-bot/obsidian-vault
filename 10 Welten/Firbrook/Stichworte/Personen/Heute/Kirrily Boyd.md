@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01147
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01147"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lebt mit zwei Kindern in Fischerwiek und angelt sonntags am Fluss
 
 ## Verbunden mit
-- [[Polizeiinspektion]]
+- [[Polizeiinspektion]] · [[Firbrook HK]] · [[Candlewick HC]] · [[Fischerwiek]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Die fünf Dienstgruppen]]

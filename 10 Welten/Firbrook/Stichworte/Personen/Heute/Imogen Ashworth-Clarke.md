@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00517
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00517"]
@@ -14,14 +15,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-37 Jahre · Hauptfeuerwehrfrau · seit 2016, 10 Jahre, AL·EX 019, Hauptfeuerwehrfrau, Truppführerin · Freiwillige Feuerwehr der Stadt
+37 Jahre · Hauptfeuerwehrfrau · seit 2016, 10 Jahre, AL·EX 019, Hauptfeuerwehrfrau, Truppführerin, Gefahrstoffe · Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - Truppführerin
+- Gefahrstoffe
 - groß, ovales Gesicht, aschblonder Pony; Grundschullehrerin in der Fischerwiek, korrigiert am Funk niemanden, aber im Kopf alle; leitet die Kinderfeuerwehr
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Fischerwiek]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]

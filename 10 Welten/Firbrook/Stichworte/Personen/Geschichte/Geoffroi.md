@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00095
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00095"]
@@ -27,7 +28,7 @@ Im Jahr 1188 beschließt der Burgmann Geoffroi, dass auch Ritter künftig Brück
 - Hamon vom Vorland reitet mit dreißig Männern darüber, und Geoffroi lässt die Brücke an beiden Enden sperren.
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Hamon]]
+- [[Polizeiinspektion]] · [[Hamon]] · [[Vorland]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#Die Häuser der Burgmannen]]

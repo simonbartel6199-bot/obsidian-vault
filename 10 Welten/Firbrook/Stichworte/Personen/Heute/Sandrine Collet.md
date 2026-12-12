@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00830
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00830"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kauft Käse bei Lorenz Wiegand und Lamm bei Morag Hamilton
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Mathis Barbier]] · [[Maude Gingras]]
+- [[Unterstadt]] · [[Mathis Barbier]] · [[Maude Gingras]] · [[Burgweg]] · [[Sonnenfeuer]] · [[Lorenz Wiegand]] · [[Morag Hamilton]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

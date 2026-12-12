@@ -662,7 +662,7 @@ auf „einsatzbereit":
   von Kapitel 5 — der Wassertrupp weiß ohnehin, was zu tun ist.
 - **Angriffstrupp:** setzt den Verteiler (oder übernimmt den bereits
   angekuppelten), legt bei Bedarf selbst C-Schläuche bereit, kommandiert
-  **„Wasser Marsch!"**, geht vor, meldet **„Angriffstrupp einsatzbereit!"**
+  **„Wasser Marsch!“**, geht vor, meldet **„Angriffstrupp einsatzbereit!“**
   sobald er am Ziel ist.
 - **Wassertrupp:** verlegt die B-Leitung vom Fahrzeug zum Verteiler (falls
   nicht schon vom Angriffstrupp erledigt), kuppelt an, stellt danach die
@@ -855,8 +855,8 @@ Informationen. Es steht deshalb nur beim ersten Anruf und beim letzten Wort vor
 
 **Beispiel:**
 „Florian Kreisstadt 1 von Leitstelle — kommen." — „Hier Florian Kreisstadt 1 —
-kommen." — „Neuer Einsatzauftrag: Wohnungsbrand Krämerstraße 8." —
-„Verstanden — wir fahren zur Krämerstraße 8." — „Ende."
+kommen.“ — „Neuer Einsatzauftrag: Wohnungsbrand Krämerstraße 8.“ —
+„Verstanden — wir fahren zur Krämerstraße 8.“ — „Ende.“
 
 **Muss buchstabiert werden**, wird das mit „Ich buchstabiere"
 angekündigt, nach der nationalen Buchstabiertafel:

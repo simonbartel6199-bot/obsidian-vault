@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00734
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00734"]
@@ -25,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ortsgemeinde Glenhaven
 
 ## Verbunden mit
-- [[Glenhaven]]
+- [[Glenhaven]] · [[Blandovikastraße]] · [[Morvengasse]] · [[Holly Brennan]] · [[Candlewick]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hintergassen]]

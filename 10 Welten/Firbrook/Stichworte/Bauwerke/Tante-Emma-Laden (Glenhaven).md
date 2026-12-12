@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["DK-06", "Tante-Emma-Laden"]
 liegt_in: "[[Glenhaven]]"
@@ -29,7 +30,7 @@ Baujahr 1879 · Gemischtwarenladen mit Scheinfassade, Holz auf Feldstein · Glen
 - Zierrat: Laubsägearbeiten an den Stützen, Laternen aus Schmiedeeisen, Blumenkästen unter den Fenstern.
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Minnie Ó Donnchadha]]
+- [[Glenhaven]] · [[Minnie Ó Donnchadha]] · [[Esunertosplatz]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

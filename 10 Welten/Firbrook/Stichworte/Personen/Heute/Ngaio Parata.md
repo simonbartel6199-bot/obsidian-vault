@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00733
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00733"]
@@ -32,7 +33,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will bei jedem Verletzten zuerst ran und muss gebremst werden
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt]] · [[Catrin Lockwood]] · [[Kirchacker]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

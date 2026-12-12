@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00161
 welt: "[[Firbrook]]"
 aliases: ["Dónal", "FB-P-00161"]
@@ -29,7 +30,7 @@ Als im Sommer 1412 Pfarrer Dónal die neue Kirche der Unterstadt weiht, nimmt de
 - … weitere 4 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Fürstin Rhiannon]]
+- [[Fürstin Rhiannon]] · [[Unterstadt]] · [[Nerys Bowen]]
 
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine#Kapitel 1 · Übersicht]]

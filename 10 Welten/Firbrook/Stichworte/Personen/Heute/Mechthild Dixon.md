@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00693
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00693"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Geht jeden Vormittag einmal die Salzstraße hinauf bis zum Roten Turm und zurück, „damit der Turm noch steht“, und kauft auf dem Rückweg zwei Brötchen bei Hinrichs
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[Untertorstraße]] · [[Salzstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]

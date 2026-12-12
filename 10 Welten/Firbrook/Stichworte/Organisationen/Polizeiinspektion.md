@@ -1,5 +1,6 @@
 ---
 typ: organisation
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Polizei", "Stadtwache"]
 art: Polizei
@@ -25,7 +26,7 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
 - nachts übernimmt die Polizei, was tags der Vollzugsdienst tut
 
 ## Verbunden mit
-- [[Polizeiinspektion (Unterstadt)]] · [[Unterstadt]] · [[Stadtverwaltung Firbrook]] · [[Clermont Mostyn]]
+- [[Polizeiinspektion (Unterstadt)]] · [[Unterstadt]] · [[Stadtverwaltung Firbrook]] · [[Clermont Mostyn]] · [[Ategnatastraße]] · [[Tag der offenen Tür der Polizeiinspektion]] · [[Laternentag]] · [[Weihnachtsfeier der Polizeiinspektion]] · [[Talvan Skene]] · [[Vaughan Davis]] · [[Murdo]] · [[Aymeric]]
 
 ## Personen (34)
 - [[Kirrily Boyd]] (46) · Dienstgruppenleiterin E
@@ -97,6 +98,8 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
   - [[Buch_der_Menschen_Firbrook#Unterstadt]]
   - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
   - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]
+- [[Fachleitfaden_Feuerwehr_Firbrook]]
+  - [[Fachleitfaden_Feuerwehr_Firbrook#11 · ABC-Einsatz (FwDV 500)]]
 - [[Fuhrparkdokument_Rettungsdienst]]
   - [[Fuhrparkdokument_Rettungsdienst#MIC · 1 Fahrzeug · 1/82-4 · 2024 · Rettungswache]]
 - [[Gesellschaftsstruktur]]

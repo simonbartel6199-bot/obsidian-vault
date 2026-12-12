@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00029
 welt: "[[Firbrook]]"
 aliases: ["Aled", "FB-P-00029"]

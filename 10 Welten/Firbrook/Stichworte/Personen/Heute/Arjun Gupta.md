@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00235
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00235"]
@@ -25,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Apotheke am Dónalsplatz, Dónalsplatz 4
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Unterstadt]] · [[Aubry-Ring]] · [[Dónalsplatz]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]

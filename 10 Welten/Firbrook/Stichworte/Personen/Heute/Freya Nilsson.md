@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00434
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00434"]
@@ -27,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bringt im Frühjahr Setzlinge für den Grillplatz mit, ohne zu fragen
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke]]
+- [[Kirchacker]] · [[Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke]] · [[Ivy Cormier]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]

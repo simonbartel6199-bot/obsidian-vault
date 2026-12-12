@@ -304,7 +304,7 @@ Wartehäuschen im Stil des Viertels: am Bahnhof aus Eisen und Glas wie die Halle
 
 **Ver- und Entsorgung.** Von den Stadtwerken wie in der ganzen Stadt; Fernwärme im Bahnhofsviertel und im Kanalviertel, in den Reihen- und Doppelhäusern Fernwärme und Holzöfen, nur an den freistehenden Häusern Wärmepumpen im Garten. Die Kläranlage liegt gleich südlich im Außengebiet Süd.
 
-**Anbindung.** Am Bahnhof alles: RE und RB stündlich, alle Busse, Straßenbahn Linien 1, 3 und E.
+**Anbindung.** Am Bahnhof alles: RE und RB stündlich, alle Busse, Straßenbahnlinien 1, 3 und E.
 
 ---
 

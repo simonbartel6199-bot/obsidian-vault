@@ -1,5 +1,6 @@
 ---
 typ: fest
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Burgfest"]
 quelle: ["Ausnahmenregister", "Buch_der_Menschen_Doerfer", "Oeffentliches_Netz"]
@@ -25,7 +26,7 @@ NVW3 · Dampfzug, Burgfest und Gäste *(rein wirtschaftlich)*
 - Zum Burgfest kommt das halbe Tal.
 
 ## Verbunden mit
-- [[Caisteal Nèill (Neelville)]] · [[Neelville]] · [[Amaury Fitz-Néel]] · [[Idun Paulsen]] · [[Nadège Roussel]] · [[Torin Lambert]]
+- [[Caisteal Nèill (Neelville)]] · [[Neelville]] · [[Amaury Fitz-Néel]] · [[Idun Paulsen]] · [[Nadège Roussel]] · [[Torin Lambert]] · [[Florent Masson]] · [[Mireille Vidal]] · [[Estelle Roche]] · [[Marthe Lefebvre]] · [[Nolwenn Brun]]
 
 ## Fundstellen
 - [[Terminregister]]

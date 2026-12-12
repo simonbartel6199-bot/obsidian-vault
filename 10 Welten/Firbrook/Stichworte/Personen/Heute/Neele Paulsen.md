@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00727
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00727"]
@@ -20,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hoher Sprungwurf, noch ungestüm
 
 ## Verbunden mit
-- [[Firbrook HK]]
+- [[Firbrook HK]] · [[Fischerwiek]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball#Kapitel 8 · Die Frauen: Kader]]

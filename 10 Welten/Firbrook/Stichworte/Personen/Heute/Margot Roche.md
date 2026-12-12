@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01355
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01355"]
@@ -25,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hof Roche mit der Gletscheralm
 
 ## Verbunden mit
-- [[Neelville]]
+- [[Neelville]] · [[Estelle Roche]] · [[Ivar Brun]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

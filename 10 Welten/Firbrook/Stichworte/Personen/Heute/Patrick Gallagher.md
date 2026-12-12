@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00769
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00769"]
@@ -20,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - klein, gebeugt, weißer Haarkranz; fuhr noch Fahrzeuge mit Doppelkupplung und erklärt das jedem, der stillhält
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt]] · [[Mateo Gallagher]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#7 · Ehrenabteilung]]

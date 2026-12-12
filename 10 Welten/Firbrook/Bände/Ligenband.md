@@ -181,13 +181,13 @@ Zwei Profiligen übereinander; die einzige Ausnahme vom geschlossenen System. Be
 |---|---|---|---|
 | Nord | Firbrook | Firbrook HK | Blau #0038a8, Rot #ce1126, Weiß #ffffff |
 | Nord | Skarvik | IK Skarvik | Smaragdgrün #0a6b3c, Gold #f2c200 |
-| Nord | Ravnsholm *(neu)* | Ravnsholm HK | Schwarz #000000, Silbergrau #a7a9ac |
+| Nord | Ravnsholm | Ravnsholm HK | Schwarz #000000, Silbergrau #a7a9ac |
 | Nord | Kilbrannan | Kilbrannan Handball Club | Grün #1b5e20, Gelb #ffd100 |
 | Ost | Hohenstein | HSG Hohenstein | Marineblau #0b1f4b, Weiß #ffffff |
 | Ost | Bergfeld | TV Bergfeld 1885 | Weinrot #6d1a36, Weiß #ffffff |
 | Ost | Glenrowan | Glenrowan Wolves | Grau #4a4a4a, Violett #5b2a86 |
 | Ost | Val d'Orsenne | Val d'Orsenne Handball | Himmelblau #6cace4, Gelb #ffd100 |
-| West | Westerdiek *(neu)* | HC Westerdiek | Rot #c8102e, Weiß #ffffff |
+| West | Westerdiek | HC Westerdiek | Rot #c8102e, Weiß #ffffff |
 | West | Port Lismore | Port Lismore Mariners | Orange #f26b1d, Marineblau #0b1f4b |
 | West | Lindwijk | HV Lindwijk | Gelb #ffd200, Schwarz #000000 |
 | West | Tarnmouth | Tarnmouth Handball | Petrol #00606b, Weiß #ffffff |
@@ -253,12 +253,12 @@ Nach dem Vorbild des NHL Entry Draft.
 | Nord | Firbrook | Candlewick HC (Candlewick Ospreys) | Violett #241773, Altgold #9e7c0c, Blau #003594, Schwarz #000000, Gelb #ffd100 |
 | Nord | Kilbrannan | Kilbrannan Stags | Waldgrün #14532d, Weiß #ffffff |
 | Nord | Hohenstein | EC Hohenstein | Marineblau #0b1f4b, Rot #c8102e |
-| Nord | Kaltenbrunn *(neu)* | EHC Kaltenbrunn | Eisblau #9bd3ee, Dunkelblau #1a2a44 |
+| Nord | Kaltenbrunn | EHC Kaltenbrunn | Eisblau #9bd3ee, Dunkelblau #1a2a44 |
 | Nord | Glenrowan | Glenrowan Highlanders | Violett #5b2a86, Schwarz #000000 |
 | Nord | Bergfeld | ERC Bergfeld | Weinrot #6d1a36, Gold #d4a017 |
 | Nord | Skarvik | Skarvik Frost | Smaragdgrün #0a6b3c, Weiß #ffffff |
 | Nord | Val d'Orsenne | HC Val d'Orsenne | Himmelblau #6cace4, Marineblau #0b1f4b |
-| Süd | Fort Bellamy *(neu)* | Fort Bellamy Voyageurs | Rot #b5121b, Weiß #ffffff, Blau #002868 |
+| Süd | Fort Bellamy | Fort Bellamy Voyageurs | Rot #b5121b, Weiß #ffffff, Blau #002868 |
 | Süd | Port Lismore | Port Lismore Pirates | Orange #f26b1d, Schwarz #000000 |
 | Süd | Halbrook | Halbrook Hawks | Königsblau #1e40af, Silber #a7a9ac |
 | Süd | Saint-Aldric | Saint-Aldric Voltigeurs | Marineblau #0b1f4b, Weiß #ffffff, Gold #c9a227 |

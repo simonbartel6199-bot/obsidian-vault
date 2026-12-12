@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01124
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01124"]
@@ -24,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - stammt von einem der Höfe und kennt jede Kuh, die die Kinder melken dürfen
 
 ## Verbunden mit
-- 
+- [[Neelville]] · [[Néelring]] · [[Burggasse]] · [[Jonna Garnier]]
 
 ## Fundstellen
 - [[Themenband_Kitas#3 · Die Kitas in den Dörfern]]

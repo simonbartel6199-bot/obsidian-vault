@@ -1,5 +1,6 @@
 ---
 typ: gipfel
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Càrn na Gaoithe"]
 liegt_in: ["[[Gebirge]]"]

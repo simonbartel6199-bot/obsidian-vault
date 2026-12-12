@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00750
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00750"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat in all den Jahren keine einzige davon nachgestellt, denn „die Gäste sollen sehen, dass anderswo die Zeit anders geht“
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Mateo Ferreira]] · [[Rhys Parry]]
+- [[Gartenfeld]] · [[Mateo Ferreira]] · [[Rhys Parry]] · [[Grand Hôtel de la Gare (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Bahnhof]]

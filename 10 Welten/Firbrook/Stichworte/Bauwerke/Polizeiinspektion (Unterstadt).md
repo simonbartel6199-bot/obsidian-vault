@@ -1,7 +1,8 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
-aliases: ["ST-37", "Polizeiinspektion"]
+aliases: ["ST-37"]
 liegt_in: "[[Unterstadt]]"
 nummer: ST-37
 stufe: C
@@ -31,7 +32,7 @@ Baujahr 1891 · Amtsbau aus grauem Kalkstein, passend zu den Steinhäusern der U
 - Fahrzeughalle: im Hof, 30 × 10 m, eingeschossig aus demselben Stein, vier Tore mit hölzernen Flügeln in Dunkelgrün.
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Polizeiinspektion]] · [[Clermont Mostyn]] · [[Wohngebiet Unterstadt]]
+- [[Unterstadt]] · [[Polizeiinspektion]] · [[Clermont Mostyn]] · [[Wohngebiet Unterstadt]] · [[Ategnatastraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

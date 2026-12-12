@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01099
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01099"]
@@ -25,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Morgane O'Connor (33)
 
 ## Verbunden mit
-- 
+- [[Gartenfeld]] · [[Ywen Barnes]] · [[Morgane O'Connor]]
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

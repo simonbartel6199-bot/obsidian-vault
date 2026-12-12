@@ -1,5 +1,6 @@
 ---
 typ: fest
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Organisationsband_Stadtwerke", "Terminkalender"]
@@ -18,7 +19,7 @@ Gwenaëlle McCarthy (54), Geschäftsführerin — Am Tag der offenen Tür im Hei
 - Letzter Samstag im Oktober — Tag der offenen Tür im Heizkraftwerk · Heizkraftwerk, Isabeaustraße 31 · Stadtwerke · *formelbasiert* · für alle
 
 ## Verbunden mit
-- [[Stadtwerke]] · [[Heizkraftwerk (Tal)]]
+- [[Stadtwerke]] · [[Heizkraftwerk (Tal)]] · [[Gwenaëlle McCarthy]] · [[Isabeaustraße]]
 
 ## Fundstellen
 - [[Terminregister]]

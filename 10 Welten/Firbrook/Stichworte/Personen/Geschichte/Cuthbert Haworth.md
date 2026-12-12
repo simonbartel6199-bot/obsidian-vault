@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00053
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00053"]
@@ -24,7 +25,7 @@ Toby Haworth (33), Steinmetz Haworth — Ururenkel von Cuthbert Haworth, der 187
 - Steinmetz Haworth; Toby Haworth, 33, Ururenkel von Cuthbert Haworth, der 1872 die Friedhofskapelle baute; haut Grabsteine aus dem Kalkstein des Tals und bessert an den Cottages Fenstergewände und Knäufe aus.
 
 ## Verbunden mit
-- 
+- [[Toby Haworth]] · [[Klosterbrunn]] · [[Ategnatastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

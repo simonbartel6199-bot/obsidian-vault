@@ -1,5 +1,6 @@
 ---
 typ: straße
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Fischerwiek]]"]
@@ -19,7 +20,7 @@ die Randstraße rings um die Wiek am Stadtrand und am Kanal
 - Name nach: Ulf Breitschulter, mit dessen Leuten um 900 die Fischer ins Tal kamen
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Ulf Breitschulter]]
+- [[Fischerwiek]] · [[Ulf Breitschulter]] · [[Gero Connolly]]
 
 ## Fundstellen
 - [[Viertelband_West]]

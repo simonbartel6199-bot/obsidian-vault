@@ -1,5 +1,6 @@
 ---
 typ: epoche
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Die Ritterfehden"]
 kapitel: 8
@@ -25,7 +26,7 @@ Zwischen 1172 und 1290 schlagen sich die Ritter des Tals über hundert Jahre lan
 - Abschnitt: Der Landfrieden (1290)
 
 ## Verbunden mit
-- Ereignisse: [[Der Stier (1174)]] · [[Der Brückenkrieg (1188)]] · [[Der Wolf am Pilgrims Pass (1203–1205)]] · [[Die Käsefehde (1219)]] · [[Die Hochzeit (1236)]] · [[Das Kreuz (1245–1250)]] · [[Schlacht auf den Totenmatten (1253)]] · [[Der Raubritter vom Salzpass (1261)]] · [[Der Landfrieden (1290)]]
+- Ereignisse: [[Der Stier (1174)]] · [[Der Brückenkrieg (1188)]] · [[Der Wolf am Pilgrims Pass (1203–1205)]] · [[Die Käsefehde (1219)]] · [[Die Hochzeit (1236)]] · [[Das Kreuz (1245–1250)]] · [[Schlacht auf den Totenmatten (1253)]] · [[Der Raubritter vom Salzpass (1261)]] · [[Der Landfrieden (1290)]] · [[Pilgrims Pass]]
 - Personen: [[Aelis]] · [[Commios]] · [[Drogo]] · [[Eporedorix]] · [[Fouque]] · [[Fürst Nertomaros]] · [[Geoffroi]] · [[Hamon]] · [[Herluin]] · [[Josce]] · [[Lucterios]] · [[Néel]] · [[Osbern]] · [[Segovesos]] · [[Tancrède]] · [[Tasgetios]] · [[Waleran]]
 - davor und danach: [[Die Normannen (Epoche)]] · [[Vom Markt zur Stadt (Epoche)]]
 

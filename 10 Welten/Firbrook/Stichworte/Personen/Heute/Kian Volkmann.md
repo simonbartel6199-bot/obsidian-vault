@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00585
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00585"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fährt im Winter am liebsten auf den Wiesen am Burghügel Schlitten
 
 ## Verbunden mit
-- [[Unterstadt]]
+- [[Unterstadt]] · [[Benno Volkmann]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]

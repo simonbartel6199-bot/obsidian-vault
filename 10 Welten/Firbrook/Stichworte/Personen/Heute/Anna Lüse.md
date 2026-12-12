@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00221
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00221"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - unterrichtet die Oberstufe
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]]
+- [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Wiekenahorn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00222
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00222"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schläft nach dem Nachtdienst zwei Stunden auf dem Sofa im Café am Park, bevor sie heimfährt
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Cecil Wolstenholme]] · [[Harriet Moorhouse]]
+- [[Klosterbrunn]] · [[Cecil Wolstenholme]] · [[Harriet Moorhouse]] · [[Mönchsufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

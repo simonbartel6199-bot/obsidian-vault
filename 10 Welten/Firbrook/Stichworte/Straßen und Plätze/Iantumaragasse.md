@@ -1,5 +1,6 @@
 ---
 typ: straße
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Neustadt]]"]
@@ -18,7 +19,7 @@ von der Untertorstraße nach Osten über den Litumaraplatz bis an die Mauer, ca.
 - Name nach: Iantumara, der Gerberstochter, die um 1220 die Ategnatoi sammelte
 
 ## Verbunden mit
-- [[Neustadt]] · [[Iantumara]]
+- [[Neustadt]] · [[Iantumara]] · [[Untertorstraße]] · [[Litumaraplatz]]
 
 ## Fundstellen
 - [[Viertelband_Altstadt]]

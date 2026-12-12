@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01091
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01091"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Singt jeden Morgen in der Kollegskapelle vor, bevor die Vorlesungen beginnen, und hört am Abend in der Great Hall jedem zu, der reden will
 
 ## Verbunden mit
-- 
+- [[Isla-Hochschule]]
 
 ## Fundstellen
 - [[Themenband_Bildung#5 · Isla-Hochschule]]

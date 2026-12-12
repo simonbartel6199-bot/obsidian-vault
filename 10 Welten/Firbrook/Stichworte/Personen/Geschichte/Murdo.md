@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01137
 welt: "[[Firbrook]]"
 aliases: ["Zolleinnehmer Murdo", "FB-P-01137"]

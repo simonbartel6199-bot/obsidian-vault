@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01059
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01059"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Gärtnerin, Kurpark
 
 ## Verbunden mit
-- [[Stadtwerke]] · [[Ornella Flanagan]]
+- [[Stadtwerke]] · [[Ornella Flanagan]] · [[Gary Langley]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bei den Stadtwerken]]

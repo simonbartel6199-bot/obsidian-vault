@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00624
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00624"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Trägt vier Teller auf einem Arm und erklärt den Gästen nebenbei, warum es in der Neustadt kein Parkhaus gibt
 
 ## Verbunden mit
-- [[Neustadt]] · [[Soren Kjeldsen]]
+- [[Neustadt]] · [[Soren Kjeldsen]] · [[Hauptplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

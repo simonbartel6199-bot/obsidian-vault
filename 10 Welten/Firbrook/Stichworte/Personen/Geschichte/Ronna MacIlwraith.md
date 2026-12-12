@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00169
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00169"]
@@ -22,7 +23,7 @@ Gavin Hartley (46), Schwimmmeister im Hallenbad — hat in dem Bad von 1911 schw
 - Ronna MacIlwraith, die 1909 das Volksbad durchsetzte
 
 ## Verbunden mit
-- [[Clermont Mostyn]]
+- [[Clermont Mostyn]] · [[Gavin Hartley]] · [[Unterstadt]] · [[Ategnatastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]

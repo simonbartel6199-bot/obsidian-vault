@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00384
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00384"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - zäher Arbeiter, seit dem Nachrücken in die NFL dabei
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]]
+- [[Firbrook Athletic 1900]] · [[Neelville]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Kader der Saison]]

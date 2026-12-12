@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00044
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00044"]
@@ -22,7 +23,7 @@ Der Viehraub: Cassicos aus dem verbannten Haus des Cintugnatos kommt mit vierzig
 - Im Winter 538 treibt Cassicos mit vierzig Männern das Vieh des Kessels fort; elf Kesselleute sterben, zwei Frauen werden verschleppt.
 
 ## Verbunden mit
-- 
+- [[Salzpass]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Zeitleiste]]

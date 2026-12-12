@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00137
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00137"]
@@ -20,7 +21,7 @@ Der Straßenbaumeister Malcolm verbringt dreißig Sommer an den Hängen.
 - Der Straßenbaumeister Malcolm verbringt dreißig Sommer an den Hängen.
 
 ## Verbunden mit
-- 
+- [[Lawinengalerien an den Passstraßen West und Ost (Gebirge)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-47 · Lawinengalerien an den Passstraßen West und Ost · C]]

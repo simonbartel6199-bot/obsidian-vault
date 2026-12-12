@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01496
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01496"]
@@ -23,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Privatfahrer, Glenhaven
 
 ## Verbunden mit
-- 
+- [[Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Motorsport]]

@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00143
 welt: "[[Firbrook]]"
 aliases: ["Barthélemy", "FB-P-00143"]

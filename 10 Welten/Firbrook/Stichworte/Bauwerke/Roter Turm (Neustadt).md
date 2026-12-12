@@ -1,5 +1,6 @@
 ---
 typ: bauwerk
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-54", "Roter Turm"]
 liegt_in: "[[Neustadt]]"
@@ -34,7 +35,7 @@ Baujahre um 1060, Ausschmückung bis um 1150 · romanischer Hausturm, der erste 
 - Lage: Frei auf dem Platz, das Portal zur Südseite, der Kapellenerker nach Osten.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Eporedorix]] · [[Mahaut]] · [[Osbern]] · [[Tancrède]] · [[Burg (Unterstadt)]]
+- [[Neustadt]] · [[Eporedorix]] · [[Mahaut]] · [[Osbern]] · [[Tancrède]] · [[Burg (Unterstadt)]] · [[Salzstraße]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

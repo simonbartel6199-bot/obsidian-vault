@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00934
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00934"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - leitet den Bezirksdienst (Buch der Menschen Firbrook)
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Polizeiinspektion]] · [[Ailsa Kowalczyk]] · [[Stéphane Morel]] · [[Uta Brandt]]
+- [[Unterstadt]] · [[Polizeiinspektion]] · [[Ailsa Kowalczyk]] · [[Stéphane Morel]] · [[Uta Brandt]] · [[MacIlwraithstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

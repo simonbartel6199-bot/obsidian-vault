@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01222
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01222"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Patrice McNamara (57)
 
 ## Verbunden mit
-- 
+- [[Dr. Patrice McNamara]]
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

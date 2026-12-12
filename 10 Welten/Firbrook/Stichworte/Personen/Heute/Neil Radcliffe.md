@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00728
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00728"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bekommt die Kränze von Kira Pendleton und die Steine von Toby Haworth gezeigt, bevor sie aufgestellt werden
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Felicity Bentley]] · [[Georgina Denton]] · [[Reuben Barker]] · [[Toby Haworth]]
+- [[Klosterbrunn]] · [[Felicity Bentley]] · [[Georgina Denton]] · [[Reuben Barker]] · [[Toby Haworth]] · [[Ategnatastraße]] · [[Haworthstraße]] · [[Kira Pendleton]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

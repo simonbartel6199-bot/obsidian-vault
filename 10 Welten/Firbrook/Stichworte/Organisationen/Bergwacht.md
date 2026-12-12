@@ -1,5 +1,6 @@
 ---
 typ: organisation
+dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 art: Rettung
@@ -23,15 +24,16 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
 - Alastair MacGlashan, der Leiter der Bergwacht, versorgt es mit seinen Leuten zu Fuß und mit dem Hubschrauber mit Brot, Medikamenten und Heizöl
 
 ## Verbunden mit
-- [[Rory MacAskill]] · [[Alastair MacGlashan]] · [[Rettungsdienst der Stadt]] · [[Freiwillige Feuerwehr der Stadt]] · [[Glenhaven]]
+- [[Rory MacAskill]] · [[Alastair MacGlashan]] · [[Rettungsdienst der Stadt]] · [[Freiwillige Feuerwehr der Stadt]] · [[Glenhaven]] · [[Gebirge]] · [[Setanta Howell]] · [[Naoise Fitzgerald]] · [[Bruce Anderson]] · [[Seumas Gunn]] · [[Bruder Diarmuid]] · [[Caelan Powell]] · [[Bruder Daithí]] · [[Olwyn Meredith]] · [[Allison Gwilliam]] · [[Martial Champagne]] · [[Sturmkappenhütte (Gebirge)]] · [[Morgenfeuerhütte (Gebirge)]]
 
-## Personen (26)
+## Personen (27)
 - [[Virginie Archambault]] (43) · Ärztin
 - [[Fearghas Bach]] (52) · Ausbildung
 - [[Efraim Chiasson]] (41) · Drohne
 - [[Tristram Chisholm]] (48) · Leitung
 - [[Mackenzie Ekholm]] (18) · Anwärter
 - [[Francisca Hamilton]] (46) · Bereitschaftsärztin
+- [[Gavin Hartley]] (46) · Wasserrettung und Tauchen
 - [[Taran Humphreys]] (66) · Fördermitglied
 - [[Julian Jarvis]] (39) · Gerät
 - [[Cedric John]] (38) · Einsatzkraft
@@ -71,9 +73,13 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Organisationsband_Rettungsdienst#13 · Verhältnis zu anderen Organisationen]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Cottages]]
+  - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#SC Firbrook]]
   - [[Buch_der_kleinen_Vereine#Bergsteigerverein Firbrook]]
+- [[Fachleitfaden_Feuerwehr_Firbrook]]
+  - [[Fachleitfaden_Feuerwehr_Firbrook#Leinenzugzeichen]]
+  - [[Fachleitfaden_Feuerwehr_Firbrook#Funktionskennzeichnung]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]
   - [[Gebaeudefuehrer#ST-66 · Bergrettungswache · C]]
@@ -109,10 +115,11 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Organisationsband_Bergwacht#Stützpunkt Bergstation]]
   - [[Organisationsband_Bergwacht#Hütten im Gebirge]]
   - [[Organisationsband_Bergwacht#Fahrzeuge]]
-  - … und 16 weitere Abschnitte
+  - … und 17 weitere Abschnitte
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#2013 · Die Mure im Kessel]]
   - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]
+  - [[Organisationsband_Feuerwehr#Einsatzstichworte]]
   - [[Organisationsband_Feuerwehr#Zusammenarbeit]]
   - [[Organisationsband_Feuerwehr#14 · Übungskalender]]
 - [[Organisationsband_Polizei]]

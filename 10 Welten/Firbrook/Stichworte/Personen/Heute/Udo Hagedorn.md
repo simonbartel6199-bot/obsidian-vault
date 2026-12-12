@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00926
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00926"]
@@ -26,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Versammlung
 
 ## Verbunden mit
-- [[Neustadt]] · [[Ralph Cartwright]]
+- [[Neustadt]] · [[Ralph Cartwright]] · [[Hauptplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]

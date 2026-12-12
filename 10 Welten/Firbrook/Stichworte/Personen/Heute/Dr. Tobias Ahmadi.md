@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00353
 welt: "[[Firbrook]]"
 aliases: ["Tobias Ahmadi", "FB-P-00353"]

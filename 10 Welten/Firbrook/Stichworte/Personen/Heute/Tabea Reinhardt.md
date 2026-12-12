@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00880
 welt: "[[Firbrook]]"
 aliases: ["Pfarrerin Tabea Reinhardt", "FB-P-00880"]
@@ -22,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - kam vor sechs Jahren ins Tal; hält am Allerseelenabend die Andacht an den Pestgräbern und liest die Namen, die noch zu lesen sind. *(Buch der Menschen)*
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Alistair Cameron]] · [[Éamonn Kearney]]
+- [[Kirchacker]] · [[Alistair Cameron]] · [[Éamonn Kearney]] · [[Eannaplatz]] · [[Lichter an den Pestgräbern]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]

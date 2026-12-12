@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-01262
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01262"]
@@ -20,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - in der Köhlergasse, wartet und repariert das Uhrwerk am Rathaus, das Ralph Cartwright jeden Montag aufzieht, dazu die Turmuhren der Stadt und alles, was tickt
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[Ralph Cartwright]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]

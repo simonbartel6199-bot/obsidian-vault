@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00691
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00691"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ihre Urgroßeltern kamen aus Übersee nach Candlewick; sie kam vor fünf Jahren hinunter in die Unterstadt und blieb wegen der Küche
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Mathis Barbier]] · [[Sandrine Collet]]
+- [[Unterstadt]] · [[Mathis Barbier]] · [[Sandrine Collet]] · [[Burgweg]] · [[Candlewick]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]

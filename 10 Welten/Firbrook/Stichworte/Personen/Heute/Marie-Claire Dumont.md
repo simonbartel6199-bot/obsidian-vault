@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00671
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00671"]
@@ -14,10 +15,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-31 Jahre · Hauptfeuerwehrfrau · . Seit 2019 dabei, 7 Jahre, mit 24 über eine Kollegin im Bürgerbüro, AL·EX 019 · Hauptfeuerwehrfrau, Truppführerin · Neustadt, Freiwillige Feuerwehr der Stadt
+31 Jahre · Hauptfeuerwehrfrau · . Seit 2019 dabei, 7 Jahre, mit 24 über eine Kollegin im Bürgerbüro, AL·EX 019 · Hauptfeuerwehrfrau, Truppführerin, Gefahrstoffe · Neustadt, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - Truppführerin
+- Gefahrstoffe
 - Mittelgroß und schlank, schmales Gesicht mit spitzem Kinn, lockiges braunes Haar bis zu den Schultern, Ohrringe, die sie vor jedem Einsatz in die Jackentasche steckt und danach sucht
 - Verwaltungsfachangestellte im Bürgerbüro, verheiratet, wohnt in der Altstadt
 - Kennt jedes Formular der Stadt und füllt die der Wehr mit aus

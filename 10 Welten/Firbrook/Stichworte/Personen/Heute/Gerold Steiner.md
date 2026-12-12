@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00453
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00453"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat sich den Witz über seinen Namen so oft angehört, dass er ihn auf die Kisten gedruckt hat: „Steiners Sprudel“
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Leif Ketelsen]]
+- [[Unterstadt]] · [[Leif Ketelsen]] · [[Ambigatosring]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]

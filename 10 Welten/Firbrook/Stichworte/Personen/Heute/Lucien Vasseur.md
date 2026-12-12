@@ -1,5 +1,6 @@
 ---
 typ: person
+dokumentart: abgeleitet
 id: FB-P-00643
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00643"]
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt jeden Gang unter der Schüssel und hat mit Bjorn Eriksson den kürzesten Weg zur Eismaschine gefunden
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Jannis Lund]] · [[Shona Pugh]]
+- [[Unterstadt]] · [[Jannis Lund]] · [[Shona Pugh]] · [[Ategnatastraße]] · [[Bjorn Eriksson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

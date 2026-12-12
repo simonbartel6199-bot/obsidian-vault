@@ -2,7 +2,7 @@
 
 **Zweck:** der Kanonband über die Stadt als oberste Ebene der Welt: Steckbrief, Geschichte in Kurzfassung, Struktur, Versorgung, Gefahrenabwehr, Erwerb, Menschen und Beziehungen, dazu die Kapitel des Hauptorts. Weil über der Stadt nichts steht, sind alle Steckbrieffelder Pflicht.
 
-**Er regelt nicht:** die sechs Stadtteile (Viertelbände), die Ortsgemeinden (Ortsbände Glenhaven, Neelville, Candlewick, vorgemerkt), Bauwerke (Gebäudeführer, Bauwerksbücher), Organisationen (Organisationsbände), Personen (Buch der Menschen, Personenbände der Organisationen), die Geschichte im Einzelnen (Geschichtsbuch), Natur und Klima (Natur-und-Klimaband) und Lage und Maße im Einzelnen (Stadtplan).
+**Er regelt nicht:** die sechs Stadtteile (Viertelbände), die Ortsgemeinden (Ortsbände Glenhaven, Neelville, Candlewick, vorgemerkt), Bauwerke (Gebäudeführer, Bauwerksbücher), Organisationen (Organisationsbände), Personen (Buch der Menschen, Personenbände der Organisationen), die Geschichte im Einzelnen (Geschichtsbuch), Natur und Klima (Natur- und Klimaband) und Lage und Maße im Einzelnen (Stadtplan).
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -301,7 +301,7 @@ Was für die ganze Stadt und meist für das ganze Tal da ist. Gebäude im Gebäu
 
 ## 3c · Umland
 
-**Was zur Stadt gehört, ohne in ihr zu liegen.** Lage und Maße im Stadtplan, Natur, Hütten und Gewässer im Einzelnen im Natur-und-Klimaband, die Ortsgemeinden in ihren Ortsbänden.
+**Was zur Stadt gehört, ohne in ihr zu liegen.** Lage und Maße im Stadtplan, Natur, Hütten und Gewässer im Einzelnen im Natur- und Klimaband, die Ortsgemeinden in ihren Ortsbänden.
 
 ### Die vier Außengebiete
 
