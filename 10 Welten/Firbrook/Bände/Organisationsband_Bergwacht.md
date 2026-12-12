@@ -20,7 +20,7 @@
 | **Zuständigkeitsgebiet** | das ganze Gebirge um das Tal: Nationalpark, Almen, Gletscher und Hütten, das Skigebiet am Hausberg mit Pisten, Liften und Rodelweg, die Seilbahn und die Passstraßen außerhalb der Dörfer |
 | **Standorte** | **Bergrettungswache** an der Talstation der Seilbahn (GF ST-66, ST-46); **Stützpunkt** in der Bergstation; die Schutzhütten im Gebirge als Unterstand (Kapitel 4) |
 | **Personalstärke** | rund **70** aktive Einsatzkräfte, rund **15** Anwärterinnen und Anwärter, rund **20** in der Jugend; dazu rund **800** Fördermitglieder |
-| **Fahrzeugzahl** | 7 Fahrzeuge, dazu Schneemobile, Quad, Anhänger und Bootsanhänger (Kapitel 5) *(Entwurf)* |
+| **Fahrzeugzahl** | 7 Fahrzeuge, dazu Schneemobile, Quad, Anhänger und Bootsanhänger (Kapitel 5) |
 | **Gründung** | **1951**, im Lawinenwinter, durch den Bergführer Rory MacAskill |
 | **Leitung** | **Tristram Chisholm (48)**, Bereitschaftsleiter |
 | **Alarmierung** | über die Leitstelle außerhalb des Tals, Notruf 112 |
@@ -119,7 +119,7 @@
 | **Vorstand** | Vorsitzende **Jacqueline Lyons**, Schatzmeister **Conall Riou**, die Schriftführerin, der Bereitschaftsleiter | Geld, Verträge mit Land, Seilbahn und Stadt, Spenden, Fördermitglieder |
 | **Bereitschaftsleitung** | Bereitschaftsleiter **Tristram Chisholm**, Stellvertreterin **Fleur Owen** | Einsatz, Dienstplan, Ausbildung, Aufnahme neuer Anwärter |
 | **Fachbereiche** | Ausbildung **Fearghas Bach** · Medizin, Bereitschaftsärztin **Francisca Hamilton** · Jugend **Rosie Meunier** · Gerät **Julian Jarvis** · Hütten **Connor O'Reilly** | je ein Bereich unter der Bereitschaftsleitung |
-| **Fachgruppen** | Luftrettung **Aidan Preece** · Hundestaffel **Caitriona Keith** · Drohne **Eira Roberts** · Wasserrettung und Tauchen **Gavin Hartley** *(Entwurf)* | Spezialisten, die zu jedem Einsatz mit ihrem Können dazukommen |
+| **Fachgruppen** | Luftrettung **Aidan Preece** · Hundestaffel **Caitriona Keith** · Drohne **Eira Roberts** · Wasserrettung und Tauchen **Gavin Hartley** | Spezialisten, die zu jedem Einsatz mit ihrem Können dazukommen |
 | **Einsatzkräfte** | rund 70 Aktive | Pistendienst, Wachdienst, Einsätze |
 
 ### Fachgruppen
@@ -129,7 +129,7 @@
 | **Luftrettung** | 8 Luftretter | mit der Winde des Rettungshubschraubers zum Verletzten, Einsatz in Wand und Rinne |
 | **Hundestaffel** | 4 Teams aus Hundeführerin oder Hundeführer und Hund | Lawinensuche, Flächensuche nach Vermissten, Trümmersuche |
 | **Drohne** | 3 Pilotinnen und Piloten | Suche mit Wärmebild bei Nacht und im Wald |
-| **Wasserrettung und Tauchen** *(Entwurf)* | 8: 6 Einsatztaucher der Stufe 2 und 2 Taucheinsatzführer | Rettung und Bergung unter Wasser in Seen, Fluss und Kanal, Eisrettung; zu jedem Einsatz „Person im Wasser“ mit der Feuerwehr |
+| **Wasserrettung und Tauchen** | 8: 6 Einsatztaucher der Stufe 2 und 2 Taucheinsatzführer | Rettung und Bergung unter Wasser in Seen, Fluss und Kanal, Eisrettung; zu jedem Einsatz „Person im Wasser“ mit der Feuerwehr |
 | **Einsatzleitung** | 6 Einsatzleiterinnen und Einsatzleiter | Führung am Einsatzort, Verbindung zur Leitstelle und zum Hubschrauber |
 | **Ärztinnen und Ärzte** | 4, drei aus dem Krankenhaus, eine mit eigener Praxis | Notfallmedizin am Berg, Ausbildung in Erster Hilfe |
 
@@ -153,7 +153,7 @@
 | **Leitung Luftrettung** | Aidan Preece | der dienstälteste Luftretter |
 | **Leitung Hundestaffel** | Caitriona Keith | die dienstälteste Hundeführerin |
 | **Leitung Drohne** | Eira Roberts | Cedric John |
-| **Leitung Wasserrettung und Tauchen** *(Entwurf)* | Gavin Hartley | einer der beiden Taucheinsatzführer |
+| **Leitung Wasserrettung und Tauchen** | Gavin Hartley | einer der beiden Taucheinsatzführer |
 | **Jugendleiterin** | Rosie Meunier | eine Einsatzkraft aus der Jugendarbeit |
 | **Gerätewart** | Julian Jarvis | Fynn O'Neill |
 | **Hüttenwart** | Connor O'Reilly | Fiachra McEwan |
@@ -200,7 +200,7 @@ Im Erdgeschoss der Bergstation (GF ST-46) hat die Bergwacht einen Raum mit Tor z
 
 ## 5 · Ausstattung
 
-> **Zuschnitt.** Sieben Fahrzeuge in vier Toren *(Entwurf)*, gemischt aus dem, was im Gelände hält. Was nicht auf die Straße passt, steht auf dem Vorplatz oder oben an der Bergstation.
+> **Zuschnitt.** Sieben Fahrzeuge in vier Toren, gemischt aus dem, was im Gelände hält. Was nicht auf die Straße passt, steht auf dem Vorplatz oder oben an der Bergstation.
 
 ### Fahrzeuge
 
@@ -212,11 +212,11 @@ Im Erdgeschoss der Bergstation (GF ST-46) hat die Bergwacht einen Raum mit Tor z
 | **Bergwacht 4** | Land Rover Defender 110 | 2016 | 4 vorn | Forstwege und Almen, Zugfahrzeug für den Anhänger |
 | **Bergwacht 5** | VW Amarok, Pick-up | 2022 | 4 hinten | Quad oder Schneemobil auf der Ladefläche |
 | **Bergwacht 6** | Toyota Hilux, Hundestaffel | 2020 | 1 hinten | zwei Hundeboxen, Suchgerät |
-| **Bergwacht 7** *(Entwurf)* | Mercedes-Benz Sprinter, Gerätewagen Taucher | 2018 | 3 hinten | Ausrüstung der Fachgruppe Wasserrettung und Tauchen; die Taucher rüsten sich auf der Anfahrt aus (Abschnitt Gerätewagen Taucher) |
+| **Bergwacht 7** | Mercedes-Benz Sprinter, Gerätewagen Taucher | 2018 | 3 hinten | Ausrüstung der Fachgruppe Wasserrettung und Tauchen; die Taucher rüsten sich auf der Anfahrt aus (Abschnitt Gerätewagen Taucher) |
 
-**Stellplätze:** In Tor 1 und Tor 4 stehen je zwei kurze Fahrzeuge hintereinander (zusammen rund 10 m bei 13,5 m Hallentiefe). Der Sprinter hat ein Tor für sich; in Tor 3 steht hinter dem Crafter (rund 6,0 m) der Gerätewagen Taucher (6,5 m), zusammen rund 12,5 m *(Entwurf)*.
+**Stellplätze:** In Tor 1 und Tor 4 stehen je zwei kurze Fahrzeuge hintereinander (zusammen rund 10 m bei 13,5 m Hallentiefe). Der Sprinter hat ein Tor für sich; in Tor 3 steht hinter dem Crafter (rund 6,0 m) der Gerätewagen Taucher (6,5 m), zusammen rund 12,5 m.
 
-### Gerätewagen Taucher *(Entwurf)*
+### Gerätewagen Taucher
 
 | Feld | Angabe |
 |---|---|
@@ -236,7 +236,7 @@ Im Laderaum sind die Sitze so eingebaut, dass sich die Taucher schon auf der Anf
 | **2 Schneemobile** (Ski-Doo) | eines in der Halle, eines an der Bergstation | Pisten und Winterwege, mit Akja |
 | **Quad mit Raupen** (Can-Am) | Halle | Sommer und Winter im Gelände |
 | **Anhänger** | Vorplatz | Quad, Schneemobil oder Material |
-| **Bootsanhänger** *(Entwurf)* | Vorplatz | Motorboot und Schlauchboot der Fachgruppe Wasserrettung und Tauchen; gezogen von Bergwacht 4 |
+| **Bootsanhänger** | Vorplatz | Motorboot und Schlauchboot der Fachgruppe Wasserrettung und Tauchen; gezogen von Bergwacht 4 |
 | **Pistenfahrzeug** | Seilbahn | wird bei Bedarf mit Fahrer gestellt |
 | **Akjas** | Bergstation und Hütten | Abtransport im Schnee |
 
@@ -282,7 +282,7 @@ Digitalfunk in allen Fahrzeugen und Handfunkgeräte für jede Einsatzkraft. Lawi
 | **Yolande Regan** | 36 | Luftrettung | Skilehrerin; die zweite an der Winde, seit 2020 |
 | **Caitriona Keith** | 43 | Hundestaffel | Tierärztin; nach Molly nun mit Hündin Isla |
 | **Malia Wallace** | 48 | Hundestaffel | Försterin im Nationalpark; mit Rüde Tam |
-| **Gavin Hartley** *(Entwurf)* | 46 | Wasserrettung und Tauchen | Schwimmmeister im Hallenbad, zugleich Fachberater Eis und Wasserrettung der Feuerwehr; bildet die Taucher im Becken von 1911 aus |
+| **Gavin Hartley** | 46 | Wasserrettung und Tauchen | Schwimmmeister im Hallenbad, zugleich Fachberater Eis und Wasserrettung der Feuerwehr; bildet die Taucher im Becken von 1911 aus |
 | **Eira Roberts** | 29 | Drohne | studiert Vermessung; fliegt nachts lieber als am Tag |
 | **Efraim Chiasson** | 41 | Drohne | Pistenraupenfahrer der Seilbahn; kennt das Skigebiet bei jedem Licht |
 | **Cedric John** | 38 | Einsatzkraft | Elektriker; fand 2019 den Verschütteten nach zwölf Minuten |
@@ -322,7 +322,7 @@ Wer alle fünf Prüfungen besteht, wird Einsatzkraft und bekommt die rote Jacke 
 | **Luftretter an der Winde** | nach Auswahl durch die Fachgruppe | Lehrgang mit der Luftrettung, jährliches Training an der Winde |
 | **Hundeführer** | mit eigenem Hund | Ausbildung zum Lawinen- und Flächensuchhund über zwei bis drei Jahre, jährliche Prüfung |
 | **Drohnenpilot** | aus der Fachgruppe Drohne | Fernpilotenzeugnis, Einweisung in Nachtflug und Wärmebild |
-| **Einsatztaucher** *(Entwurf)* | Einsatzkräfte aus der Fachgruppe Wasserrettung und Tauchen | Ausbildung nach DGUV Regel 105-002, Stufe 1 und 2, im Hallenbad und in den Bergseen; danach jedes Jahr mindestens zehn Tauchgänge unter Einsatzbedingungen; Taucheinsatzführer nach Erfahrung |
+| **Einsatztaucher** | Einsatzkräfte aus der Fachgruppe Wasserrettung und Tauchen | Ausbildung nach DGUV Regel 105-002, Stufe 1 und 2, im Hallenbad und in den Bergseen; danach jedes Jahr mindestens zehn Tauchgänge unter Einsatzbedingungen; Taucheinsatzführer nach Erfahrung |
 | **Ausbilder** | Einsatzkräfte mit Erfahrung | Lehrberechtigung je Bereich |
 
 ### Fortbildung
@@ -380,7 +380,7 @@ Von rund fünf neuen Anwärtern im Jahr werden drei bis vier Einsatzkräfte. Wer
 | **Pistendienst** | Unfall auf der Piste | direkt über Funk der Seilbahn oder Anruf an der Bergstation; die Leitstelle wird mitinformiert |
 | **Bereitschaft** | Einsatz im Gelände | Leitstelle alarmiert über Funkmeldeempfänger und App; die Einsatzkräfte fahren zur Wache, der Einsatzleiter mit Bergwacht 1 |
 | **Hundestaffel, Drohne, Luftrettung** | Vermisste, Lawine, Winde | Leitstelle alarmiert die Fachgruppe dazu; der Luftretter fährt zum Landeplatz des Hubschraubers |
-| **Wasserrettung und Tauchen** *(Entwurf)* | Person im Wasser, Einbruch ins Eis | Leitstelle alarmiert die Fachgruppe zusammen mit der Feuerwehr; Bergwacht 7 fährt von der Wache, an den Bergseen mit dem Bootsanhänger |
+| **Wasserrettung und Tauchen** | Person im Wasser, Einbruch ins Eis | Leitstelle alarmiert die Fachgruppe zusammen mit der Feuerwehr; Bergwacht 7 fährt von der Wache, an den Bergseen mit dem Bootsanhänger |
 | **Großalarm** | Lawine mit Verschütteten, Seilbahn steht, viele Verletzte | alle Kräfte; Feuerwehr, Rettungsdienst und Polizei kommen dazu |
 
 Im Gelände übergibt die Bergwacht die Patienten am nächsten befahrbaren Punkt an den Rettungsdienst.
@@ -496,7 +496,7 @@ Ein weißes Kreuz auf rotem Grund, in der Mitte eine Laterne; darunter in weiße
 | Was | Wie |
 |---|---|
 | **Farbe** | rot, mit einem weißen reflektierenden Streifen an der Seite |
-| **Schrift** | BERGWACHT an den Seiten und auf der Motorhaube, Rufname (Bergwacht 1 bis 7 *(Entwurf)*) auf dem Dach |
+| **Schrift** | BERGWACHT an den Seiten und auf der Motorhaube, Rufname (Bergwacht 1 bis 7) auf dem Dach |
 | **Warneinrichtungen** | blaue Kennleuchten und Martinshorn; Suchscheinwerfer auf dem Dach von Bergwacht 1 und 3 |
 | **Sondergeräte** | Schneemobile und Quad rot mit BERGWACHT; der Akja rot mit Laterne |
 
@@ -534,7 +534,7 @@ Helm mit Stirnlampe, Klettergurt mit Karabinern, Lawinenverschütteten-Suchgerä
 | Organisation | Zusammenarbeit | Überschneidung und Reibung |
 |---|---|---|
 | **Rettungsdienst** | Übergabe am nächsten befahrbaren Punkt; Leitstelle alarmiert; Rettungshubschrauber mit dem Luftretter der Bergwacht an der Winde | Wer fährt bis wohin? Der Rettungswagen will nicht auf den Forstweg, die Bergwacht nicht mit der Trage auf die Straße. |
-| **Feuerwehr** | Technik, Licht und Kräfte bei großen Lagen; Bergung aus der Seilbahn mit Drehleiter und Seil; Übung jeden September; die Taucher der Bergwacht kommen zu jedem Einsatz „Person im Wasser“ *(Entwurf)* | Viele Mitglieder kennen sich; bei der Mure 2013 gruben alle zusammen. |
+| **Feuerwehr** | Technik, Licht und Kräfte bei großen Lagen; Bergung aus der Seilbahn mit Drehleiter und Seil; Übung jeden September; die Taucher der Bergwacht kommen zu jedem Einsatz „Person im Wasser“ | Viele Mitglieder kennen sich; bei der Mure 2013 gruben alle zusammen. |
 | **Polizei** | Vermisste im Gebirge, Lawinen an den Pässen; Lawinenübung im Dezember | Die Polizei ermittelt bei Unfällen am Berg; die Bergwacht will erst den Patienten, dann die Fragen. |
 | **Firbrooker Verkehrsbetriebe (Seilbahn)** | Vertrag über den Pistendienst; Raum in der Bergstation; Bergung aus der Bahn; Marc Michalski und Fleur Owen sind in beiden | Fährt die Bahn bei Sturm noch? Die Bergwacht sagt früher nein als der Betrieb. |
 | **Lawinenkommission der Stadt** | Tristram Chisholm berät die Kommission mit; die Bergwacht meldet Abgänge und Schneedecke | Sperren kostet das Skigebiet Geld. |

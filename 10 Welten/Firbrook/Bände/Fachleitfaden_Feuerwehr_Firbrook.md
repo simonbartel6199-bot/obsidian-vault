@@ -1319,6 +1319,14 @@ Druckkammer und Hubschrauberlandeplatz; der Tauchcomputer bleibt beim Patienten.
 bevor jemand ins Wasser geht — und alles hängt an einer Leine. Wer den Signalmann macht,
 sitzt am Ufer und zählt Züge.
 
+> [!info] In Firbrook *(Entwurf)*
+> - **Wer taucht:** Die Wehr hat keine Feuerwehrtaucher. Getaucht wird von der Fachgruppe Wasserrettung und Tauchen der Bergwacht unter **Gavin Hartley**, mit 6 Einsatztauchern der Stufe 2 und 2 Taucheinsatzführern. Sie taucht nach der DGUV Regel 105-002 statt nach der FwDV 8 ([[Organisationsband_Bergwacht#Fachgruppen|Organisationsband Bergwacht, Kapitel 3]]).
+> - **Alarmierung:** Bei „TH Person im Wasser“ alarmiert die Leitstelle mit GW-Boot und HLF 20 die Taucher der Bergwacht dazu; es führt der C-Dienst. Die Taucher kommen mit dem Gerätewagen Taucher (Bergwacht 7) von der Bergrettungswache und rüsten sich auf der Anfahrt aus; an den Bergseen bringen sie ihren Bootsanhänger mit ([[Organisationsband_Feuerwehr|Organisationsband Feuerwehr, Kapitel 9]]).
+> - **Führung am Wasser:** Die Einsatzleitung bleibt bei der Feuerwehr. Den Taucheinsatz führt der Taucheinsatzführer der Bergwacht; er berät den Einsatzleiter, und dieser entscheidet, ob getaucht wird.
+> - **Was die Feuerwehr selbst macht:** Rettung von der Oberfläche mit dem Rettungsboot vom GW-Boot, mit Leinen, Rettungswesten und auf dem Eis mit der Steckleiter. Das Boot fahren nur die sechs Bootsführer ([[Personenband_Feuerwehr]]). Fachberater Eis und Wasserrettung ist ebenfalls Gavin Hartley.
+> - **Übung:** Eisrettung an einem stehenden Gewässer im Tal im Januar mit dem Fachberater, die Taucher der Bergwacht kommen dazu. Die Taucher üben im Hallenbad und in den Bergseen und machen jedes Jahr mindestens zehn Tauchgänge.
+> - **Beispiel:** Ein Abend im Januar, ein Spaziergänger ist auf dem Weiher Nordost eingebrochen und hält sich am Eisrand. Die Leitstelle alarmiert „TH Person im Wasser“. Das HLF 20 ist zuerst da: Ein Trupp schiebt die Steckleiter über das Eis, der Truppführer kriecht mit Leine und Rettungsweste hinaus und zieht den Mann auf die Leiter. Bergwacht 7 steht zu diesem Zeitpunkt schon am Ufer, der Weiher liegt vor der Bergrettungswache; der Sicherheitstaucher ist angezogen, muss aber nicht ins Wasser. Der Rettungsdienst übernimmt den Unterkühlten.
+
 ---
 
 ## 11 · ABC-Einsatz (FwDV 500)
