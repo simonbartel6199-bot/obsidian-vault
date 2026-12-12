@@ -1,6 +1,5 @@
 ---
 typ: organisation
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["die MacCorquodale", "Schulzentrum", "MacCorquodale-Gymnasium", "MacCorquodale-Realschule", "Grundschule Fischerwiek"]
 art: Schule
@@ -24,7 +23,7 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
 - Sveinssonstraße 7
 
 ## Verbunden mit
-- [[Schulzentrum der Agatha-MacCorquodale-Schulen (Fischerwiek)]] · [[Fischerwiek]] · [[Agatha MacCorquodale]] · [[Stadtverwaltung Firbrook]] · [[Sveinssonstraße]] · [[Luciafest in der Fischerwiek]] · [[Perdita Solberg]]
+- [[Schulzentrum der Agatha-MacCorquodale-Schulen (Fischerwiek)]] · [[Fischerwiek]] · [[Agatha MacCorquodale]] · [[Stadtverwaltung Firbrook]]
 
 ## Personen (14)
 - [[Clémence Brion]] (28) · Lehrerin am MacCorquodale-Gymnasium

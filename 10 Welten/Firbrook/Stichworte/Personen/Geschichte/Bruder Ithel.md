@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00041
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00041"]
@@ -23,7 +22,7 @@ Bruder Ithel, der Bibliothekar, ist in dieser Nacht bei den Büchern geblieben; 
 - Bruder Ithel, der 1094 die Bücher aus der Lawine trug
 
 ## Verbunden mit
-- [[Sabine Metcalfe]]
+- 
 
 ## Fundstellen
 - [[Bauwerksbuch_Kloster#Der Bau in Etappen]]

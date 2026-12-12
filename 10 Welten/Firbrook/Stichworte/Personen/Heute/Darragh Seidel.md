@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00330
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00330"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sitzt abends mit ihr auf der Bank und hört die Glocke der Kirche
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Klosterbrunn]]
+- [[Unterstadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]

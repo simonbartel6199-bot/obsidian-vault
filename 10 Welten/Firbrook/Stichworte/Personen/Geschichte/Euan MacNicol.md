@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00069
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00069"]
@@ -27,7 +26,7 @@ Der Ingenieur Euan MacNicol, ein Sohn der Unterstadt, der in der Fremde studiert
 - Euan MacNicol, dem Sohn der Unterstadt, der 1900 das Licht brachte
 
 ## Verbunden mit
-- [[Stadtwerke]] · [[Firbrook Athletic 1900]] · [[Gwladys Penry]] · [[Glenys Paynel]] · [[Unterstadt]] · [[Neustadt]]
+- [[Stadtwerke]] · [[Firbrook Athletic 1900]] · [[Gwladys Penry]] · [[Glenys Paynel]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-11 · Wasserturm · B]]

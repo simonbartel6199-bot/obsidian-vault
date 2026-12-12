@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00226
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00226"]
@@ -24,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - eine Geschichte am Webstuhl, Bratäpfel
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Nele Vasseur]] · [[Bunte Reihe (Fischerwiek)]]
+- [[Fischerwiek]] · [[Nele Vasseur]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

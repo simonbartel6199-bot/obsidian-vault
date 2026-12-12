@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00264
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00264"]
@@ -25,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Atelier offen, die Kinder malen Sterne für die Fenster
 
 ## Verbunden mit
-- [[Neustadt]] · [[Antoine Avril]] · [[Dylan Griffiths]] · [[Speicherufer]]
+- [[Neustadt]] · [[Antoine Avril]] · [[Dylan Griffiths]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]

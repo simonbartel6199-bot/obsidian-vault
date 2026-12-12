@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00032
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00032"]
@@ -24,7 +23,7 @@ Im Kessel hält Blandovika, die Frau des Fürsten, die Häuser mit den Hirten.
 - Blandovika Motorsport, Glenhaven
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Caelan Mondschein]] · [[Arianwen Mahmoud]]
+- 
 
 ## Fundstellen
 - [[Geschichtsbuch#Der Rabe]]

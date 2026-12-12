@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01198
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01198"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - seit 1984 Hüttenwart, geht jeden Herbst mit Taran Humphreys alle Hütten ab
 
 ## Verbunden mit
-- [[Bergwacht]] · [[Taran Humphreys]]
+- [[Bergwacht]]
 
 ## Fundstellen
 - [[Organisationsband_Bergwacht#Benannte Personen]]

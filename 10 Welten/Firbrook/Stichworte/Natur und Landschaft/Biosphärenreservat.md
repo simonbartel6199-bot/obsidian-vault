@@ -1,6 +1,5 @@
 ---
 typ: schutzgebiet
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["UNESCO-Biosphärenreservat"]
 liegt_in: ["[[Tal]]", "[[Vorland]]", "[[Gebirge]]"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, schutzgebiet, entwurf]
 - Entwicklungszone: ca. 151 km²
 
 ## Verbunden mit
-- [[Tal]] · [[Vorland]] · [[Gebirge]] · [[Nationalpark]]
+- [[Tal]] · [[Vorland]] · [[Gebirge]]
 
 ## Fundstellen
 - [[Natur-und-Klimaband]]

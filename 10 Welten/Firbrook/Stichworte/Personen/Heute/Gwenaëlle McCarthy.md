@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01039
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01039"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kap. 1
 
 ## Verbunden mit
-- [[Stadtwerke]] · [[Tag der offenen Tür im Heizkraftwerk]]
+- [[Stadtwerke]]
 
 ## Fundstellen
 - [[Organisationsband_Stadtwerke#1 · Überblick, Träger und Finanzierung]]

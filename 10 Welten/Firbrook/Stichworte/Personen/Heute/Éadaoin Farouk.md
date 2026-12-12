@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01462
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01462"]
@@ -24,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Privatfahrerin, Candlewick
 
 ## Verbunden mit
-- [[Candlewick]]
+- 
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Motorsport]]

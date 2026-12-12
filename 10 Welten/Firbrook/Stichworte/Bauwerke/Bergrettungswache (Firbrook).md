@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-66", "Bergrettungswache"]
 liegt_in: "[[Firbrook]]"
@@ -32,7 +31,7 @@ Baujahr 2006 · Rustikalstil der Nationalparkbauten wie die Talstation; Feldstei
 - Tafel von 1994: An der Wand zur Talstation, in Augenhöhe auf dem Feldstein, eine Bronzetafel von ca. 0,8 × 1,2 m mit den Namen der sechs Toten, dem Datum und einer Kabine im Relief.
 
 ## Verbunden mit
-- [[Firbrook]] · [[Jacqueline Lyons]] · [[Rory MacAskill]] · [[Ategnatastraße]] · [[Bergwacht]]
+- [[Firbrook]] · [[Jacqueline Lyons]] · [[Rory MacAskill]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

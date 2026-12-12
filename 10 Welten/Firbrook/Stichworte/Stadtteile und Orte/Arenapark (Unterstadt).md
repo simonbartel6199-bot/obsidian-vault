@@ -1,6 +1,5 @@
 ---
 typ: teilgebiet
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Arenapark"]
 liegt_in: "[[Unterstadt]]"
@@ -25,7 +24,7 @@ Im Osten der Arenapark mit Arena, Hallenbad und Freibad.
 - Den Burgweg hinauf zur Burg, in den Arenapark, an die Weiden zu den Schafen, sonntags hinaus an den Froschweiher.
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Ategnatastraße]] · [[Polizeiinspektion]] · [[Burgweg]] · [[Froschweiher]]
+- [[Unterstadt]]
 
 ## Fundstellen
 - [[Viertelband_Nord]]

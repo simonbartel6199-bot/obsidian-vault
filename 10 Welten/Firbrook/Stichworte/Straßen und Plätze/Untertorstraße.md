@@ -1,6 +1,5 @@
 ---
 typ: straße
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Neustadt]]"]
@@ -19,7 +18,7 @@ vom Untertor im Norden an die Nordecke des Platzes, zwischen Rathaus und Kathedr
 - Name nach: dem Untertor zur alten Unterstadt, um 1220
 
 ## Verbunden mit
-- [[Neustadt]] · [[Unterstadt]] · [[Morag Gallagher]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Viertelband_Altstadt]]

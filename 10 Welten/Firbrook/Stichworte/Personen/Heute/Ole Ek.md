@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00754
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00754"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stellt seinen Stand bewusst weit weg von dem von Franz Ohse aus Glenhaven
 
 ## Verbunden mit
-- [[Neelville]] · [[Marit Ek]] · [[Franz Ohse]] · [[Glenhaven]]
+- [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]

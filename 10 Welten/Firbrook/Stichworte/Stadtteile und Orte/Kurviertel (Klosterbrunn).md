@@ -1,6 +1,5 @@
 ---
 typ: teilgebiet
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Kurviertel"]
 liegt_in: "[[Klosterbrunn]]"

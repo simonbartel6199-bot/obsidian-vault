@@ -1,6 +1,5 @@
 ---
 typ: fest
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["24. Juni"]
 quelle: ["Bauwerksbuch_Kloster", "Organisationsband_Rettungsdienst", "Terminkalender"]
@@ -19,7 +18,7 @@ Gebraut wird mit dem Wasser der heiligen Quelle: der Quellbock, ein dunkles, sta
 - Juni — Johannistag, Fest des Patrons, volles Geläut · Kloster · Abtei St.
 
 ## Verbunden mit
-- [[Abtei St. Johannes]] · [[Johannifeier der Malteser]]
+- [[Abtei St. Johannes]]
 
 ## Fundstellen
 - [[Terminregister]]

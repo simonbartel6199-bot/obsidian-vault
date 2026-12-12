@@ -1,6 +1,5 @@
 ---
 typ: brauch
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Bauwerksbuch_Kathedrale", "Buch_der_Menschen_Firbrook", "Gebaeudefuehrer"]
@@ -26,7 +25,7 @@ Heute: Trinkkuren, Bäder und Konzerte; im Kurhaus der große Saal mit rund 600 
 - Am ersten Sonntag im Januar um 11 Uhr lädt die Stadt zum Neujahrsempfang in den großen Saal des Kurhauses, rund 600 Gäste; die Bürgermeisterin spricht, und die Ehrenamtlichen des Jahres werden geehrt.
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Glenn Heathcote]] · [[Mirren Hargreaves]] · [[Miner's Lake]] · [[Mettenschicht]] · [[Hauptplatz]]
+- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Glenn Heathcote]]
 
 ## Fundstellen
 - [[Terminregister]]

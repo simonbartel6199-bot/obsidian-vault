@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01431
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01431"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will, dass jeder Wagen der Abteilung einmal im Jahr auf der Strecke fährt und keiner nur im Museum steht
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Salzpass]] · [[Blandovikastraße]]
+- [[Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]

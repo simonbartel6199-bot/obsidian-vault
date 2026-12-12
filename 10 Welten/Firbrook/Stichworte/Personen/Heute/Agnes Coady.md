@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00196
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00196"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - streng, hütet die Mettenschicht und das Adventstrikot wie ihr eigenes
 
 ## Verbunden mit
-- [[Candlewick HC]] · [[Mettenschicht]]
+- [[Candlewick HC]]
 
 ## Fundstellen
 - [[Vereinsbuch_Eishockey#Kapitel 6 · Präsidium und Vorstand]]

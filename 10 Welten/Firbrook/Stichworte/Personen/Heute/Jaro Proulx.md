@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01408
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01408"]
@@ -25,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will einmal einen Tourenwagen testen
 
 ## Verbunden mit
-- [[Neelville]] · [[Salzpass]] · [[Glenhaven]] · [[Rennen auf der Rennstrecke]]
+- [[Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]

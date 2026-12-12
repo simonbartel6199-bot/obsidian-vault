@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Schwarzturmalm"]
 liegt_in: ["[[Gebirge]]"]

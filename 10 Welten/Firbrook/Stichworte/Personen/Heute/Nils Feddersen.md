@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00740
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00740"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Vorsitzender des Radsportvereins Firbrook
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Riccardo Conti]] · [[Sergej Fährlich]] · [[Tanja Arndt]] · [[Bjarnasonweg]] · [[Vorland]]
+- [[Kirchacker]] · [[Riccardo Conti]] · [[Sergej Fährlich]] · [[Tanja Arndt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

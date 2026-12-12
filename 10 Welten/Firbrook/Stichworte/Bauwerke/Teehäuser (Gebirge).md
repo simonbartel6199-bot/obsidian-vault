@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-51", "Teehäuser"]
 liegt_in: "[[Gebirge]]"
@@ -26,7 +25,7 @@ Baujahre 1936 · Rustikalstil der Nationalparkbauten · außerhalb der Ortslage,
 - Ausnahmen vom Muster: Keine; die zwei Häuser sind bewusst verschieden.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Neville Hartley]] · [[Edelweißsee]] · [[Miner's Lake]] · [[Teehaus am Edelweißsee (Gebirge)]] · [[Teehaus an der Stillen Halde (Gebirge)]]
+- [[Gebirge]] · [[Neville Hartley]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

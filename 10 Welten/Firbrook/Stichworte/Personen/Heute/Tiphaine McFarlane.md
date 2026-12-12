@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01159
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01159"]
@@ -23,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spielt in einer Band in der Unterstadt Bass und schreibt die Setlist auf die Rückseite alter Vernehmungsbögen
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Unterstadt]]
+- [[Polizeiinspektion]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei#Kriminalpolizei]]

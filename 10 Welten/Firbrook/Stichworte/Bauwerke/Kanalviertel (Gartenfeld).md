@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-21", "Kanalviertel"]
 liegt_in: "[[Gartenfeld]]"

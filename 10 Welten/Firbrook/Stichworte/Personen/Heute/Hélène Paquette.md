@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01373
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01373"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - wird von den Hausärzten gerufen, wenn eine Wunde nicht heilen will; hat im Kofferraum ihres Duster mehr Verbandsmaterial als manche Praxis
 
 ## Verbunden mit
-- [[Neustadt]] · [[Salzstraße]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Ambulante Pflege]]

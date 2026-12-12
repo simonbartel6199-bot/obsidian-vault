@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01113
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01113"]
@@ -25,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - arbeitet dort seit 35 Jahren und hat schon die Eltern vieler Kinder in ihrer Gruppe gehabt
 
 ## Verbunden mit
-- [[Luisa McDougall]]
+- 
 
 ## Fundstellen
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

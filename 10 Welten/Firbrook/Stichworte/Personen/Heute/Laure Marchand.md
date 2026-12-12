@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00609
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00609"]
@@ -22,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hält im Advent mit den geschmückten alten Bussen am Anger und lässt die Kinder einmal hupen
 
 ## Verbunden mit
-- [[Neelville]] · [[Idun Paulsen]] · [[Warmes Land]]
+- [[Neelville]] · [[Idun Paulsen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Anger]]

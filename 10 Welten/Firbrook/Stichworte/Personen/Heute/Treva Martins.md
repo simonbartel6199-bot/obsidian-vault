@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01435
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01435"]
@@ -26,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will den Wagen nie verkaufen
 
 ## Verbunden mit
-- [[Habren West]]
+- 
 
 ## Fundstellen
 - [[Starterfelder#Kapitel 5 · Historisches Rennen]]

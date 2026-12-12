@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01397
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01397"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - drei Gasthäuser mit Frühstückspension; an Rennwochenenden ausgebucht
 
 ## Verbunden mit
-- [[Gasthäuser mit Frühstückspension (Glenhaven)]]
+- 
 
 ## Fundstellen
 - [[Oeffentliches_Netz#3.1 · Glenhaven]]

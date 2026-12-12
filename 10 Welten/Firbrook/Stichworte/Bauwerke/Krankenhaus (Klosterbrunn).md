@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-31", "Krankenhaus"]
 liegt_in: "[[Klosterbrunn]]"
@@ -35,7 +34,7 @@ Baujahre 1902–1908 (ältere Pavillons), 1912–1930 (jüngere Pavillons) · Ju
 - Front: Treppengiebel an den Enden, Spitzbogenfenster im Erdgeschoss, im Obergeschoss Fenster mit Maßwerk aus Enzianblüten und Ranken statt Kreuzblumen.
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Bronwen Ó Ceallaigh]] · [[Lorna Ogilvy]] · [[Nuala]] · [[Shona MacPhail]] · [[Mühlkanal]] · [[Ó-Ceallaigh-Straße]]
+- [[Klosterbrunn]] · [[Bronwen Ó Ceallaigh]] · [[Lorna Ogilvy]] · [[Nuala]] · [[Shona MacPhail]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

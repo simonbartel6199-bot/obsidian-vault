@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-01136
 welt: "[[Firbrook]]"
 aliases: ["Hauptmann Tudwal", "FB-P-01136"]

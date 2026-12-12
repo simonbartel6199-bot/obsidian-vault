@@ -1,6 +1,5 @@
 ---
 typ: straße
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Neustadt]]"]
@@ -19,7 +18,7 @@ hinter dem Rathaus von der Untertorstraße nach Westen, ca. 490 m
 - Name nach: Isobel, der ersten Frau im Rat, 1463
 
 ## Verbunden mit
-- [[Neustadt]] · [[Isobel]] · [[Untertorstraße]]
+- [[Neustadt]] · [[Isobel]]
 
 ## Fundstellen
 - [[Viertelband_Altstadt]]

@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00026
 welt: "[[Firbrook]]"
 aliases: ["Lorcan", "FB-P-00026"]

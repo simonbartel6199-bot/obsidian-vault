@@ -515,7 +515,7 @@ Rasenterrassen im natürlichen Hang an den S-Kurven und an Kurve 5, **ca. 3,5 ha
 
 **Wo man steht, wenn es voll ist.** Am Zuschauerhang bis hinauf zum Zaun, an den Brüstungen der Fußgängerbrücken und auf den Wiesen hinter den Tribünen J und K, wo die Rasenflächen hinter der Leitplanke breit genug sind.
 
-**Die Videowände.** *(Entwurf)* **Sieben** LED-Wände zeigen das Bild der Streckenkameras, die Zeiten und die Wiederholungen; gesteuert werden sie aus dem Saal der Rennleitung im Zielturm. Nicht jede Tribüne hat ihre eigene: Die Haupttribüne teilt sich ihre Wand mit der Tribüne F und sieht mit ihren südlichen Blöcken auch die Wand an Kurve 1, die für die Tribüne J steht. Die Wände an der Strecke hängen in einem Rahmen in Cremeweiß mit gestufter Attika, wie die Postenhütten, auf **zwei** schwarzen Stahlstützen; ihre Unterkante liegt auf **ca. 6 m**, über den Köpfen auf den Rängen und den Wiesen.
+**Die Videowände.** **Sieben** LED-Wände zeigen das Bild der Streckenkameras, die Zeiten und die Wiederholungen; gesteuert werden sie aus dem Saal der Rennleitung im Zielturm. Nicht jede Tribüne hat ihre eigene: Die Haupttribüne teilt sich ihre Wand mit der Tribüne F und sieht mit ihren südlichen Blöcken auch die Wand an Kurve 1, die für die Tribüne J steht. Die Wände an der Strecke hängen in einem Rahmen in Cremeweiß mit gestufter Attika, wie die Postenhütten, auf **zwei** schwarzen Stahlstützen; ihre Unterkante liegt auf **ca. 6 m**, über den Köpfen auf den Rängen und den Wiesen.
 
 | Wand | Lage | Größe | sichtbar von |
 |---|---|---|---|
@@ -527,7 +527,7 @@ Rasenterrassen im natürlichen Hang an den S-Kurven und an Kurve 5, **ca. 3,5 ha
 | V6 | im Parc fermé, an der Wand der Abnahmehalle | **4 × 2,5 m** | Teams, Kommissare, Presse |
 | V7 | auf dem Campingplatz, am Hauptweg zwischen den Sanitärhäusern | **6 × 3,5 m** | Campingplatz |
 
-**Lage in Koordinaten der Gesamtkarte:** V1 **15.113 / 13.619** · V2 **15.360 / 14.060** · V3 **14.930 / 14.215** · V4 **16.000 / 14.705** · V5 **16.535 / 14.560** · V6 **15.151 / 13.875** · V7 **15.990 / 14.130**.
+**Lage in Koordinaten der Gesamtkarte:** V1 **15.113 / 13.619** · V2 **15.360 / 14.060** · V3 **14.930 / 14.215** · V4 **16.000 / 14.705** · V5 **16.535 / 14.560** · V6 **15.160 / 13.897** · V7 **15.990 / 14.130**.
 
 **Rettungswege.** Jede Reihe erreicht in höchstens **12,5 m** einen Treppengang, jeder Treppengang führt nach unten zum vorderen und nach oben zum hinteren Umgang; vom hinteren Umgang führen die Treppentürme und an den Enden Treppen hinab zum Weg. Die Hallen haben Türen zum Weg in jedem Abschnitt.
 

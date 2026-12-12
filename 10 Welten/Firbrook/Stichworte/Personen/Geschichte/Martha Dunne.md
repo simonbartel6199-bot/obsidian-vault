@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00139
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00139"]
@@ -22,7 +21,7 @@ Sieben Menschen sterben vor dem Tor: der Schmied Roderick Lamont, die Weberin Br
 - der Lehrerin Martha Dunne (einer der Sieben von 1848)
 
 ## Verbunden mit
-- [[Roderick Lamont]] · [[René Gaillard]] · [[Isla]] · [[Gregor Urquhart]] · [[Colin Sweeney]] · [[Bridget Maxwell]] · [[Agnes McQueen]] · [[Burgweg]]
+- [[Roderick Lamont]] · [[René Gaillard]] · [[Isla]] · [[Gregor Urquhart]] · [[Colin Sweeney]] · [[Bridget Maxwell]] · [[Agnes McQueen]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Der Bürgeraufstand (1848)]]

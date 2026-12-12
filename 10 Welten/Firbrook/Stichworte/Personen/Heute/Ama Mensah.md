@@ -1,6 +1,5 @@
 ---
 typ: person
-dokumentart: abgeleitet
 id: FB-P-00210
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00210"]
@@ -21,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - klein, rundes Gesicht, Zöpfe; rechnet beim Wettbewerb mit, wie viele Sekunden ihrer Gruppe fehlen, und hat es vom Vater
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]] · [[Kwame Mensah]]
+- [[Freiwillige Feuerwehr der Stadt]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr#6 · Jugendfeuerwehr]]

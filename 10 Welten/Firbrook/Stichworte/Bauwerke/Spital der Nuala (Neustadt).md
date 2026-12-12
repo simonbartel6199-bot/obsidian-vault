@@ -1,6 +1,5 @@
 ---
 typ: bauwerk
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["ST-65", "Spital der Nuala"]
 liegt_in: "[[Neustadt]]"
@@ -35,7 +34,7 @@ Baujahre 1450–1462, Umbau zum Archiv 1907–1909 · spätgotische Spitalanlage
 - Der Spitalsaal: Hölzerne Balkendecke auf einem Mittelunterzug mit fünf Eichenstützen.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Fürstin Rhiannon]] · [[Mairi]] · [[Nuala]] · [[Kirche mit Kirchhof (Unterstadt)]] · [[Unterstadt]]
+- [[Neustadt]] · [[Fürstin Rhiannon]] · [[Mairi]] · [[Nuala]] · [[Kirche mit Kirchhof (Unterstadt)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]
