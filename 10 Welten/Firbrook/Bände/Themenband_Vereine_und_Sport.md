@@ -26,7 +26,7 @@
 |---|---|
 | **Profivereine** | drei: **Firbrook Athletic 1900** (Fußball, NFL, rund 9.000 Mitglieder), **Firbrook HK** (Handball, Frauen und Männer in der NHL, rund 2.500), **Candlewick HC** (Eishockey, MLH, rund 4.000) |
 | **Sportvereine** | neun: TV Firbrook 1848 (rund 2.400), FC Klosterbrunn (rund 350), SC Firbrook (rund 900), Firbrook Curling Club (rund 120), Ruderclub Firwater (rund 180), Bergsteigerverein Firbrook (rund 1.100), Schachclub Firbrook (rund 70), Automobilclub Salzpass (rund 1.200), dazu der Laufclub Wiek als lose Gruppe (rund 60) |
-| **Mitglieder zusammen** | rund 22.160 in Profi- und Sportvereinen, mit Doppelmitgliedschaften; die Stadt hat rund 38.200 Einwohner (Stadtband) |
+| **Mitglieder zusammen** | rund 22.160 in Profi- und Sportvereinen, mit Doppelmitgliedschaften; die Stadt hat rund 38.200 Einwohner (Stadtbuch) |
 | **Große Sportstätten** | Firwaterstadion (GF ST-41, rund 37.700 Plätze), Rosalie-Bouchard-Arena (GF ST-35) für Handball und Eishockey, Leichtathletik- und Breitensportstadion an der Ategnatastraße 31, Trainingszentrum von Firbrook Athletic (GF ST-64), Hallenbad und Freibad (GF ST-36), Rennstrecke (GF ST-44, 45.000 Zuschauer), Seilbahn und Skigebiet (GF ST-46) |
 | **Weitere Orte** | Dreifeldhalle und Sportplatz der MacCorquodale-Schulen (GF ST-27), Karseehütte (GF ST-50), Bootshaus an der Firwater, Kurparkteich, Rodelweg von der Mittel- zur Talstation, Eisbahn an der Rennstrecke |
 | **Ligen** | NFL (Fußball), NHL (Handball), MLH (Eishockey); die kleinen Vereine spielen in den Ligen des Vorlands |
@@ -244,7 +244,7 @@ Der Bergsteigerverein ist nach dem TV Firbrook 1848 und dem Automobilclub einer 
 
 ## 6 · Sportstätten
 
-Die Sportstätten stehen mit Bau und Maßen im Gebäudeführer oder im Stadtband; hier steht nur, wer sie nutzt. Die meisten liegen beieinander um den Arenapark: Arena, Hallenbad und Freibad, gegenüber an der Ategnatastraße das Leichtathletik- und Breitensportstadion, dazu rund 300 m nordwestlich das Trainingszentrum.
+Die Sportstätten stehen mit Bau und Maßen im Gebäudeführer oder im Viertelband; hier steht nur, wer sie nutzt. Die meisten liegen beieinander um den Arenapark: Arena, Hallenbad und Freibad, gegenüber an der Ategnatastraße das Leichtathletik- und Breitensportstadion, dazu rund 300 m nordwestlich das Trainingszentrum.
 
 | Sportstätte | Lage | Wer sie nutzt | Fundstelle |
 |---|---|---|---|
@@ -253,7 +253,7 @@ Die Sportstätten stehen mit Bau und Maßen im Gebäudeführer oder im Stadtband
 | **Rosalie-Bouchard-Arena** | MacIlwraithstraße 1, Unterstadt | Frauen des Firbrook HK (Handball) und Candlewick HC (Eishockey); dazu Konzerte, Theater und Messen | GF ST-35 |
 | **Trainingshalle Eishockey** | an der Arena | Candlewick HC; an zwei Abenden in der Woche der Curling Club | GF ST-35 |
 | **Trainingshalle Handball** | an der Arena | Firbrook HK | GF ST-35 |
-| **Leichtathletik- und Breitensportstadion** | Ategnatastraße 31, gegenüber dem Arenapark | FC Klosterbrunn; Leichtathletik und Sportabzeichentag des TV Firbrook 1848 | Stadtband |
+| **Leichtathletik- und Breitensportstadion** | Ategnatastraße 31, gegenüber dem Arenapark | FC Klosterbrunn; Leichtathletik und Sportabzeichentag des TV Firbrook 1848 | Viertelband Nordwest |
 | **Dreifeldhalle und Sportplatz der MacCorquodale-Schulen** | Sveinssonstraße 7, Fischerwiek | Schulsport; TV Firbrook 1848; Männer und Jugend des Firbrook HK; Wurftraining von Rosalie Bouchard dienstags; Ergometer des Ruderclubs im Winter | GF ST-27 |
 | **Hallenbad und Freibad** | MacIlwraithstraße 3, Unterstadt | Schwimmen des TV Firbrook 1848, öffentlicher Badebetrieb | GF ST-36 |
 | **Rennstrecke** | Isabeaustraße 33, außerhalb der Ortslage | Automobilclub Salzpass; im Winter Eisbahn für alle | GF ST-44, Bauwerksbuch Rennstrecke |

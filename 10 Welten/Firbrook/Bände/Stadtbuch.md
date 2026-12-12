@@ -139,7 +139,7 @@ Seilbahn, Rennstrecke und Stadion kommen dazu. Nach dem Lawinenwinter 1951 wird 
 
 ## 3 · Struktur
 
-Lage und Maße im Einzelnen im Stadtplan; Belag, Beleuchtung und Bebauung der einzelnen Stadtteile in den Viertelbänden.
+Lage und Maße im Einzelnen im Stadtplan, gezeichnet im Maßstab 1 : 1 auf einem Blatt von 24 × 24 km — bewusst so; Belag, Beleuchtung und Bebauung der einzelnen Stadtteile in den Viertelbänden.
 
 ### Grundfigur
 

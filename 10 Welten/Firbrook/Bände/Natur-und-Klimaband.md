@@ -14,7 +14,7 @@ Die Grenzen zwischen den Zonen und ihre genaue Lage misst Kapitel 4 aus der Kart
 
 **Zweck:** der Themenband über Klima, Lebensräume, Pflanzen und Tiere, Gestein und Boden und Schutzgebiete der Stadt und ihres Umlands (Leitfaden Natur- und Klimaband; Themenband nach Sachbereich, Leitfaden Dokumenttypen 8.1).
 
-**Er regelt nicht:** wie Landwirtschaft, Forst, Wasserbau und Gefahrenabwehr mit der Natur arbeiten (deren Bände), Straßen, Bahn und Brücken (Stadtband, später Verkehrsband), Höfe und Siedlungen (Stadtband, Gebietsbände), Bauwerke in der Landschaft (Gebäudeführer), Namen von Bergen, Seen und Flüssen (Ortsnamenregister) und die Geschichte der Landschaft (Geschichte, kommt zuletzt). Lage und Maße im Einzelnen führt der Stadtplan (`Plaene/Stadtplan_Skript.py`).
+**Er regelt nicht:** wie Landwirtschaft, Forst, Wasserbau und Gefahrenabwehr mit der Natur arbeiten (deren Bände), Straßen, Bahn und Brücken (Themenband Infrastruktur, Themenband Nahverkehr), Höfe und Siedlungen (Stadtbuch, Viertel- und Ortsbände), Bauwerke in der Landschaft (Gebäudeführer), Namen von Bergen, Seen und Flüssen (Ortsnamenregister) und die Geschichte der Landschaft (Geschichte, kommt zuletzt). Lage und Maße im Einzelnen führt der Stadtplan (`Plaene/Stadtplan_Skript.py`).
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 

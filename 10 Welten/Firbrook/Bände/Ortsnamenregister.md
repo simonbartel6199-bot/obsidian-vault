@@ -8,7 +8,7 @@
 
 **Gliederung:** nach Art des Ortes.
 
-**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes. **Abkürzungen der Fundstellen:** SB = Stadtband · NK = Natur- und Klimaband.
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes. **Abkürzungen der Fundstellen:** SB = Stadtbuch · NK = Natur- und Klimaband.
 
 **Namensregel:**
 - Die heutigen Namen sind zugleich die Namen der ersten urkundlichen Erwähnung.
@@ -38,21 +38,21 @@
 | Name | gälisch | deutsche Bedeutung | Art | Lage | Fundstelle |
 |---|---|---|---|---|---|
 | **Firbrook** | *Allt a' Ghiuthais* | Tannenbach | Stadt | Talboden des Kessels | SB 1 |
-| **Glenhaven** | *Caladh a' Ghlinne* | Zuflucht im Tal | Dorf; um 280 von Senovira gegründet | Osten des Kessels | SB, Umland |
-| **Neelville** | — (normannisch) | Ort des Néel | Dorf; um 50 v. Chr. gegründet, normannischer Name seit dem Lehen des Néel um 1150, Sitz des Hauses des Néel | Vorland vor der Engstelle | SB, Umland |
+| **Glenhaven** | *Caladh a' Ghlinne* | Zuflucht im Tal | Dorf; um 280 von Senovira gegründet | Osten des Kessels | SB 3c |
+| **Neelville** | — (normannisch) | Ort des Néel | Dorf; um 50 v. Chr. gegründet, normannischer Name seit dem Lehen des Néel um 1150, Sitz des Hauses des Néel | Vorland vor der Engstelle | SB 3c |
 | **Gartenfeld** | *Achadh nan Gàrradh* | Feld der Gärten | Stadtteil; nach dem Weiler der Gärtner um 1450, aus dem der Stadtteil gewachsen ist, mit Kirche, Gärten und Gärtnerei | südlich der Neustadt bis zum Stadtrand, mit Kanalviertel, Bahnhofsviertel und Wohngebiet | Viertelband Gartenfeld |
 | **Fischerwiek** | *Bàgh nan Iasgairean* | Bucht der Fischer | Stadtteil, im Alltag „die Wiek“; nach den Fischern aus den Familien der Nordmänner an der Firwater, um deren Kirche von um 1170 der Stadtteil gewachsen ist | westlich der Neustadt zwischen Mühlkanal und Gartenfeld bis zum Stadtrand, mit Altwiek, Bunter Reihe und den Häusern an der Sveinssonstraße | Viertelband Fischerwiek |
 | **Klosterbrunn** | *Tobar nam Manach* | Brunnen der Mönche | Stadtteil; nach dem Kloster, das die Mönche um 990 bei der heiligen Quelle gründeten | nördlich des Mühlkanals zwischen Rhiannonring, Ategnatastraße und Stadtrand, mit Kloster, Krankenhaus, Cottages, Kurviertel und Hauptfriedhof | Viertelband Klosterbrunn 1 |
 | **Unterstadt** | *Am Baile Ìochdrach* | die untere Stadt | Stadtteil; der alte keltische Ort am Fuß des Burghügels seit um 550 v. Chr., von den Normannen so genannt; bei den Kelten selbst *Am Baile*, „die Stadt“; den historischen Kern führt das Register als **Alte Unterstadt** | nördlich der Neustadt zwischen Ategnatastraße, Senovirastraße und Burghügel bis zum Stadtrand, mit Burg, Kirche, Arenapark und Polizeiinspektion | Viertelband Unterstadt 1, Geschichtsbuch 9 |
 | **Kirchacker** | *Achadh na Cille* | Acker der Kirche | Stadtteil; nach der Feldkirche, die die Bauern der Unterstadt um 1160 bei ihren Äckern bauten und um die ab 1885 der Stadtteil wuchs | östlich der Neustadt zwischen Senovirastraße, Isabeaustraße und Stadtrand, mit Fachwerkviertel, Holzhäusern, Hauptwache, Stadion und Festwiese | Viertelband Kirchacker 1 |
 | **Neustadt** | *Am Baile Ùr* | — | Stadtteil der Stadt, im Alltag „die Altstadt“; die Händlerstadt am Markt um 1180, neben der alten Unterstadt | im Mauerring | Viertelband Neustadt |
-| **Candlewick** | — (gegründet 1870er) | Kerzendocht | Dorf; von Rückkehrern aus Übersee gegründet, nach den Kerzen und Grubenlampen, mit denen sie im ersten Winter am See lebten und im Stollen arbeiteten | am Nordufer des Miner's Lake | SB, Umland |
+| **Candlewick** | — (gegründet 1870er) | Kerzendocht | Dorf; von Rückkehrern aus Übersee gegründet, nach den Kerzen und Grubenlampen, mit denen sie im ersten Winter am See lebten und im Stollen arbeiteten | am Nordufer des Miner's Lake | SB 3c |
 
 ## 2 · Gebirge und Gipfel
 
 | Name | gälisch | deutsche Bedeutung | Art | Lage und Höhe | Fundstelle |
 |---|---|---|---|---|---|
-| **Silverpeaks** | *Na Binneanan Airgid* | Silbergipfel | Gebirge | rahmt den Kessel | SB 3, NK 4.1 |
+| **Silverpeaks** | *Na Binneanan Airgid* | Silbergipfel | Gebirge | rahmt den Kessel | SB 1, NK 4.1 |
 | ***Faire Àrd*** | *Faire Àrd* | Hohe Wacht | Gipfel, höchster | Norden, ca. 2.986 m | NK 4.1 |
 | **Glacierhorn** | *Adharc na h-Eighe* | Gletscherhorn | Gipfel | Südwesten, ca. 2.955 m | NK 4.1 |
 | **Schneehorn** | *Adharc an t-Sneachda* | — | Gipfel | Südosten, ca. 2.950 m | NK 4.1 |
@@ -68,29 +68,29 @@
 
 | Name | gälisch | deutsche Bedeutung | Art | Lage und Höhe | Fundstelle |
 |---|---|---|---|---|---|
-| **Salzpass** | *Bealach an t-Salainn* | — | Pass, Passstraße West | Westen, ca. 2.170 m | SB 1, NK 3 |
-| **Pilgrims Pass** | *Bealach an Taistealaich* | Pilgerpass | Pass, Passstraße Ost über Glenhaven | Osten, ca. 2.260 m | SB 1, NK 3 |
+| **Salzpass** | *Bealach an t-Salainn* | — | Pass, Passstraße West | Westen, ca. 2.170 m | SB 3c, NK 3 |
+| **Pilgrims Pass** | *Bealach an Taistealaich* | Pilgerpass | Pass, Passstraße Ost über Glenhaven | Osten, ca. 2.260 m | SB 3c, NK 3 |
 
 ## 4 · Gewässer
 
 | Name | gälisch | deutsche Bedeutung | Art | Lage | Fundstelle |
 |---|---|---|---|---|---|
-| **Firwater** | *Uisge a' Ghiuthais* | Tannenwasser | Fluss, *die* Firwater, 28 m; nach dem Tal benannt | aus dem Kranichsee durch die Außengebiete im Westen und Süden, durch die Engstelle ins Vorland | SB 3, NK 2.1, 4.4 |
-| **Mühlkanal** | *Clais a' Mhuilinn* | — | Kanal, 8 m, Seitenarm der Firwater | durch den inneren Teil der Stadt | SB 3, NK 4.4 |
-| **Kranichsee** | *Loch na Corra-mhonaidh* | — | See, ca. 2,2 km² | Nordwesten des Kessels, ca. 996 m | SB, NK 2.1, 4.4 |
-| **Blauer Karsee** | *Lochan Gorm* | — | Bergsee, ca. 0,3 km² | im Hochgebirge nordwestlich des Kessels, ca. 1.900 m | SB, NK 2.3, 4.4 |
-| **Whiterush** | *Allt Geal* | Weißwasser | Gebirgsfluss, 10 m | vom Blauen Karsee in den Kranichsee | SB, NK 4.4 |
-| **Edelweißsee** | *Lochan an Fhlùir Bhàin* | — | Karsee, ca. 8,7 ha | Nordosten, unter dem Edelweißkopf | SB, NK 4.4 |
-| **Miner's Lake** | *Loch nam Mèinnear* | Knappensee | Karsee, ca. 7,3 ha | Osten, mit Candlewick am Nordufer | SB, NK 4.4 |
-| **Glaciertarn** | *Lochan na h-Eighe* | Gletschersee | Karsee, ca. 10,3 ha | Südwesten, unter dem Glacierhorn | SB, NK 4.4 |
-| **Froschweiher** | *Lochan nan Losgann* | — | Weiher, ca. 5,4 ha | Norden am Talrand | SB, NK 4.4 |
-| **Seerosenweiher** | *Lochan na Duilleig-bhàite* | — | Weiher, ca. 4,8 ha | Nordosten am Talrand | SB, NK 4.4 |
-| **Biberweiher** | *Lochan nam Bìobhar* | — | Weiher, ca. 4,2 ha | Osten am Talrand, bei Glenhaven | SB, NK 4.4 |
-| **Fallbrook** | *Allt nan Eas* | Fallbach | Bach, 4 m, mit Wasserfällen | vom Edelweißsee in den Seerosenweiher | SB, NK 4.4 |
-| **Steinbach** | *Allt nan Clach* | — | Bach, 4 m | vom Nordosthang in den Seerosenweiher | SB, NK 4.4 |
-| **Teapot Brook** | *Allt na Poite-tì* | Teekannenbach | Bach, 4 m, an den Teehäusern vorbei | vom Miner's Lake in den Biberweiher | SB, NK 3, 4.4 |
-| **Fir Brook** | *Allt a' Ghiuthais* | Tannenbach | Bach, 4 m; Namensgeber der Stadt, selbst nach dem Tal benannt | vom Nordhang in den Froschweiher | SB, NK 4.4 |
-| **Glacierbrook** | *Allt na h-Eighe* | Gletscherbach | Bach, 4 m | vom Glaciertarn in die Firwater | SB, NK 4.4 |
+| **Firwater** | *Uisge a' Ghiuthais* | Tannenwasser | Fluss, *die* Firwater, 28 m; nach dem Tal benannt | aus dem Kranichsee durch die Außengebiete im Westen und Süden, durch die Engstelle ins Vorland | SB 3c, NK 2.1, 4.4 |
+| **Mühlkanal** | *Clais a' Mhuilinn* | — | Kanal, 8 m, Seitenarm der Firwater | durch den inneren Teil der Stadt | SB 2, NK 4.4 |
+| **Kranichsee** | *Loch na Corra-mhonaidh* | — | See, ca. 2,2 km² | Nordwesten des Kessels, ca. 996 m | SB 3c, NK 2.1, 4.4 |
+| **Blauer Karsee** | *Lochan Gorm* | — | Bergsee, ca. 0,3 km² | im Hochgebirge nordwestlich des Kessels, ca. 1.900 m | SB 3c, NK 2.3, 4.4 |
+| **Whiterush** | *Allt Geal* | Weißwasser | Gebirgsfluss, 10 m | vom Blauen Karsee in den Kranichsee | SB 3c, NK 4.4 |
+| **Edelweißsee** | *Lochan an Fhlùir Bhàin* | — | Karsee, ca. 8,7 ha | Nordosten, unter dem Edelweißkopf | SB 3c, NK 4.4 |
+| **Miner's Lake** | *Loch nam Mèinnear* | Knappensee | Karsee, ca. 7,3 ha | Osten, mit Candlewick am Nordufer | SB 3c, NK 4.4 |
+| **Glaciertarn** | *Lochan na h-Eighe* | Gletschersee | Karsee, ca. 10,3 ha | Südwesten, unter dem Glacierhorn | SB 3c, NK 4.4 |
+| **Froschweiher** | *Lochan nan Losgann* | — | Weiher, ca. 5,4 ha | Norden am Talrand | SB 3c, NK 4.4 |
+| **Seerosenweiher** | *Lochan na Duilleig-bhàite* | — | Weiher, ca. 4,8 ha | Nordosten am Talrand | SB 3c, NK 4.4 |
+| **Biberweiher** | *Lochan nam Bìobhar* | — | Weiher, ca. 4,2 ha | Osten am Talrand, bei Glenhaven | SB 3c, NK 4.4 |
+| **Fallbrook** | *Allt nan Eas* | Fallbach | Bach, 4 m, mit Wasserfällen | vom Edelweißsee in den Seerosenweiher | SB 3c, NK 4.4 |
+| **Steinbach** | *Allt nan Clach* | — | Bach, 4 m | vom Nordosthang in den Seerosenweiher | SB 3c, NK 4.4 |
+| **Teapot Brook** | *Allt na Poite-tì* | Teekannenbach | Bach, 4 m, an den Teehäusern vorbei | vom Miner's Lake in den Biberweiher | SB 3c, NK 3, 4.4 |
+| **Fir Brook** | *Allt a' Ghiuthais* | Tannenbach | Bach, 4 m; Namensgeber der Stadt, selbst nach dem Tal benannt | vom Nordhang in den Froschweiher | SB 3c, NK 4.4 |
+| **Glacierbrook** | *Allt na h-Eighe* | Gletscherbach | Bach, 4 m | vom Glaciertarn in die Firwater | SB 3c, NK 4.4 |
 
 ## 5 · Höfe
 
@@ -98,14 +98,14 @@ Einzelhöfe tragen den Namen der Familie, die sie bewirtschaftet, höchstens dre
 
 | Name | Art | Fundstelle |
 |---|---|---|
-| **MacPherson-Hof** | Einzelhof im Südwesten jenseits der Firwater, Weidehof | SB, Umland |
-| **Munro-Hof** | Einzelhof im Nordnordosten, Getreidehof mit Steinmühle | SB, Umland |
-| **Boudreau-Hof** | Einzelhof im Norden, Kartoffelhof | SB, Umland |
-| **Lindberg-Hof** | Einzelhof im Südsüdwesten, Christbaumhof | SB, Umland |
-| **MacPherson-Hofweg** | Feldweg 4 m zum MacPherson-Hof, ca. 1,8 km | SB, Umland |
-| **Munro-Hofweg** | Feldweg 4 m zum Munro-Hof, ca. 0,5 km | SB, Umland |
-| **Boudreau-Hofweg** | Feldweg 4 m zum Boudreau-Hof, ca. 2,8 km bis zur Ategnatastraße | SB, Umland |
-| **Lindberg-Hofweg** | Feldweg 4 m zum Lindberg-Hof, ca. 1,7 km | SB, Umland |
+| **MacPherson-Hof** | Einzelhof im Südwesten jenseits der Firwater, Weidehof | SB 3c |
+| **Munro-Hof** | Einzelhof im Nordnordosten, Getreidehof mit Steinmühle | SB 3c |
+| **Boudreau-Hof** | Einzelhof im Norden, Kartoffelhof | SB 3c |
+| **Lindberg-Hof** | Einzelhof im Südsüdwesten, Christbaumhof | SB 3c |
+| **MacPherson-Hofweg** | Feldweg 4 m zum MacPherson-Hof, ca. 1,8 km | Stadtplan |
+| **Munro-Hofweg** | Feldweg 4 m zum Munro-Hof, ca. 0,5 km | Stadtplan |
+| **Boudreau-Hofweg** | Feldweg 4 m zum Boudreau-Hof, ca. 2,8 km bis zur Ategnatastraße | Stadtplan |
+| **Lindberg-Hofweg** | Feldweg 4 m zum Lindberg-Hof, ca. 1,7 km | Stadtplan |
 
 ## 6 · Hütten
 

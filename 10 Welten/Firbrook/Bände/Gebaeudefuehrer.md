@@ -4,7 +4,7 @@
 
 **Zweck:** das Grundlagenwerk zur gebauten Stadt. Jedes Bauwerk, das architektonisch etwas hergibt, bekommt hier seine bauliche Beschreibung; andere Dokumente verweisen hierher. Der Gebäudeführer führt die baulichen Fakten: Maße, Höhen, Material, Aufbau. Bauwerke mit eigenem Buch (Stufe G) werden hier mit ihren baulichen Fakten vollständig beschrieben, das Buch vertieft sie.
 
-**Er regelt nicht:** Nutzung, Betrieb, Innenräume im Einzelnen, Geschichte über die Baudaten hinaus, Bewohner und Eigentümer (Stadtband, Stadtteilbände, Gebäudebücher, Organisationsbände) und Lage und Maße im Plan (Stadtplan). Ausgenommen ist ein kurzer Block **Geschichte** mit den prägenden Personen und dem Stand **Heute** in jedem Eintrag: Leitfaden Gebäudeführer, Abschnitte 5 und 7, bewusst so (Ausnahmenregister, Abschnitt 4).
+**Er regelt nicht:** Nutzung, Betrieb, Innenräume im Einzelnen, Geschichte über die Baudaten hinaus, Bewohner und Eigentümer (Stadtbuch, Viertelbände, Gebäudebücher, Organisationsbände) und Lage und Maße im Plan (Stadtplan). Ausgenommen ist ein kurzer Block **Geschichte** mit den prägenden Personen und dem Stand **Heute** in jedem Eintrag: Leitfaden Gebäudeführer, Abschnitte 5 und 7, bewusst so (Ausnahmenregister, Abschnitt 4).
 
 **Stufen:** A volle Detailtiefe · B Grundriss und Architektur, knapper · C Architektur in Stichpunkten · E Ensemble, das wiederkehrende Muster · G eigenes Gebäudebuch, hier die vollständigen baulichen Fakten.
 

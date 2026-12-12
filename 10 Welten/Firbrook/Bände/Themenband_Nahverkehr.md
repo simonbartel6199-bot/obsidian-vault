@@ -1,6 +1,6 @@
 # Themenband Nahverkehr
 
-**Zweck:** der Band über den öffentlichen Nahverkehr der Stadt und ihres Tals — Straßenbahn, Bus, Bahn und Seilbahn, mit dem Verkehrsbetrieb, der alles fährt. Er regelt Netz, Fahrzeuge, Takt, Tarif und wie die Leute fahren. Er regelt nicht die Gebäude (Gebäudeführer: Bahnhof ST-23, Seilbahn ST-46, Betriebshof und Busdepot), nicht die Stadtwerke als Ganzes (Organisationsband Stadtwerke) und nicht das Personal im Einzelnen (Personenband der Stadt, vorgemerkt). Netz und Linienwege stehen im Stadtband und im `Plaene/Stadtplan_Skript.py` (`TRAM_LINIEN`, `BUSLINIEN`); bei Widerspruch gilt das Skript.
+**Zweck:** der Band über den öffentlichen Nahverkehr der Stadt und ihres Tals — Straßenbahn, Bus, Bahn und Seilbahn, mit dem Verkehrsbetrieb, der alles fährt. Er regelt Netz, Fahrzeuge, Takt, Tarif und wie die Leute fahren. Er regelt nicht die Gebäude (Gebäudeführer: Bahnhof ST-23, Seilbahn ST-46, Betriebshof und Busdepot), nicht die Stadtwerke als Ganzes (Organisationsband Stadtwerke) und nicht das Personal im Einzelnen (Personenband der Stadt, vorgemerkt). Netz und Linienwege stehen im Stadtplan; bei Widerspruch gilt der Stadtplan.
 
 **Kennzeichnung:** bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -72,7 +72,7 @@
 > **Gérard Rousseau (60), Werkstattmeister Straßenbahn** — fertigt die Ersatzteile für die alten Wagen auf eigenen Maschinen.
 
 **Liegenschaften.**
-- **Straßenbahn-Betriebshof** an der Isabeaustraße außerhalb der bebauten Stadt, mit Abstellhalle, Werkstatt und Waschanlage; über das Betriebsgleis an die Linie E angebunden (Stadtband, Stadtplan-Skript `BETRIEB`).
+- **Straßenbahn-Betriebshof** an der Isabeaustraße außerhalb der bebauten Stadt, mit Abstellhalle, Werkstatt und Waschanlage; über das Betriebsgleis an die Linie E angebunden (Gebäudeführer, Stadtplan).
 - **Busdepot** daneben an der Isabeaustraße, mit Ladestation für alle Busse.
 - **Bahnhof** mit Busbahnhof am Bahnhofsplatz (Gebäudeführer ST-23).
 - **Seilbahn** mit Tal-, Mittel- und Bergstation (Gebäudeführer ST-46).
@@ -88,7 +88,7 @@
 
 *Kapitel bestätigt.*
 
-**Netz.** Meterspur, in der Stadt zweigleisig, nach Glenhaven eingleisig mit Ausweichen; Strecke **ca. 31 km**, Linien zusammen **ca. 33 km**, **67** Haltestellen, in der Stadt rund alle **400 m** und an jeder Kreuzung zweier Linien, außerhalb der Stadt nur an Orten und höchstens rund **1000 m** voneinander. Linienwege nach Stadtband und Stadtplan-Skript (`TRAM_LINIEN`).
+**Netz.** Meterspur, in der Stadt zweigleisig, nach Glenhaven eingleisig mit Ausweichen; Strecke **ca. 31 km**, Linien zusammen **ca. 33 km**, **67** Haltestellen, in der Stadt rund alle **400 m** und an jeder Kreuzung zweier Linien, außerhalb der Stadt nur an Orten und höchstens rund **1000 m** voneinander. Linienwege nach dem Stadtplan.
 
 | Linie | Weg | Länge | Wagen |
 |---|---|---|---|
@@ -140,7 +140,7 @@ Zusammen fahren **9** Wagen in A, **9** in B und **8** in C.
 
 *Kapitel bestätigt.*
 
-**Netz.** Alle Linien beginnen am Busbahnhof am Bahnhofsplatz. In der bebauten Stadt fährt die Straßenbahn; die Busse fahren über die Hauptachsen hinaus und halten in der Stadt nur an Straßenbahnhaltestellen. Linienwege nach Stadtband und Stadtplan-Skript (`BUSLINIEN`).
+**Netz.** Alle Linien beginnen am Busbahnhof am Bahnhofsplatz. In der bebauten Stadt fährt die Straßenbahn; die Busse fahren über die Hauptachsen hinaus und halten in der Stadt nur an Straßenbahnhaltestellen. Linienwege nach dem Stadtplan.
 
 | Linie | Weg | Takt | Busse |
 |---|---|---|---|

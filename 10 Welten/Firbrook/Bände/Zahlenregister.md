@@ -8,7 +8,7 @@
 
 **Gliederung:** nach Sachgebiet.
 
-**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes. **Abkürzungen der Fundstellen:** SB = Stadtband · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · FP Fw = Fuhrparkdokument Feuerwehr · TB NV = Themenband Nahverkehr · TB WuH = Themenband Wirtschaft und Handel · TB ST = Themenband Sehenswürdigkeiten und Tourismus · TB KuM = Themenband Kultur und Medien · TB LAF = Themenband Land-, Alm- und Forstwirtschaft · TB WuA = Themenband Weihnachten und Advent · OB SV = Organisationsband Stadtverwaltung · GF = Gebäudeführer · BkV = Buch der kleinen Vereine · PB Fw = Personenband Feuerwehr · ZR = dieses Register (führt selbst).
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes. **Abkürzungen der Fundstellen:** SB = Stadtbuch · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · FP Fw = Fuhrparkdokument Feuerwehr · TB NV = Themenband Nahverkehr · TB WuH = Themenband Wirtschaft und Handel · TB ST = Themenband Sehenswürdigkeiten und Tourismus · TB KuM = Themenband Kultur und Medien · TB LAF = Themenband Land-, Alm- und Forstwirtschaft · TB WuA = Themenband Weihnachten und Advent · OB SV = Organisationsband Stadtverwaltung · GF = Gebäudeführer · BkV = Buch der kleinen Vereine · PB Fw = Personenband Feuerwehr · ZR = dieses Register (führt selbst).
 
 *Eintragsregeln: `Leitfaden Register und Chroniken.md`, Abschnitt 2 · `Leitfaden Worldbuilding.md`, Abschnitt 6 und 7.*
 
@@ -18,19 +18,19 @@
 
 | Gegenstand | Wert | Einheit | Fundstelle |
 |---|---|---|---|
-| Einwohner Altstadt | rund 7.000 | Einwohner | SB 1, 3 |
-| Einwohner Süd | rund 15.500 | Einwohner | SB 1, 3 |
-| Einwohner West | rund 5.000 | Einwohner | SB 1, 3 |
-| Einwohner Nordwest | rund 3.600 | Einwohner | SB 1, 3 |
-| Einwohner Nord | rund 4.300 | Einwohner | SB 1, 3 |
-| Einwohner Ost | rund 2.800 | Einwohner | SB 1, 3 |
-| **Einwohner der Stadt** (Altstadt 7.000 + Süd 15.500 + West 5.000 + Nordwest 3.600 + Nord 4.300 + Ost 2.800) | **38.200** | Einwohner | SB 1 |
-| Einwohner Glenhaven | rund 480 | Einwohner | SB 1 |
-| Einwohner Neelville | rund 560 | Einwohner | SB 1 |
-| Einwohner Candlewick | rund 100 | Einwohner | SB 1 |
-| Einwohner der Einzelhöfe | rund 20 | Einwohner | SB 1 |
+| Einwohner Altstadt | rund 7.000 | Einwohner | Gesellschaftsstruktur 1 |
+| Einwohner Gartenfeld | rund 15.500 | Einwohner | Gesellschaftsstruktur 1 |
+| Einwohner Fischerwiek | rund 5.000 | Einwohner | Gesellschaftsstruktur 1 |
+| Einwohner Klosterbrunn | rund 3.600 | Einwohner | Gesellschaftsstruktur 1 |
+| Einwohner Unterstadt | rund 4.300 | Einwohner | Gesellschaftsstruktur 1 |
+| Einwohner Kirchacker | rund 2.800 | Einwohner | Gesellschaftsstruktur 1 |
+| **Einwohner der Stadt** (Altstadt 7.000 + Gartenfeld 15.500 + Fischerwiek 5.000 + Klosterbrunn 3.600 + Unterstadt 4.300 + Kirchacker 2.800) | **38.200** | Einwohner | SB 1 |
+| Einwohner Glenhaven | rund 480 | Einwohner | Gesellschaftsstruktur 1 |
+| Einwohner Neelville | rund 560 | Einwohner | Gesellschaftsstruktur 1 |
+| Einwohner Candlewick | rund 100 | Einwohner | Gesellschaftsstruktur 1 |
+| Einwohner der Einzelhöfe | rund 20 | Einwohner | Gesellschaftsstruktur 1 |
 | **Einwohner des Tals** (Stadt 38.200 + Glenhaven 480 + Neelville 560 + Candlewick 100 + Einzelhöfe 20) | **39.360** | Einwohner | SB 1 |
-| Stadtgebiet | ca. 100,6 | km² | SB 1 |
+| Stadtgebiet | ca. 100 | km² | SB 1 |
 | Bebaute Stadt | ca. 16 | km² | SB 1 |
 | Dichte Stadtgebiet | rund 380 | Einwohner je km² | SB 1 |
 | Dichte bebaute Stadt | rund 2.400 | Einwohner je km² | SB 1 |
@@ -142,7 +142,7 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | davon ohne festen Ort | rund 4.270 | Arbeitsplätze | TB WuH 1 |
 | Gewerbegebiet Isabeaustraße | rund 40 / rund 2.500 / rund 6 | Betriebe / Beschäftigte / ha | TB WuH 1, 8 |
 | Sparkasse Firglen: Beschäftigte / Bilanzsumme | rund 90 / rund 600 Mio. | Personen / € | TB WuH 2 |
-| Auspendler aus der Stadt | rund 2.600 | Personen | Gesellschaftsstruktur 1, Stadtbuch 6 |
+| Auspendler aus der Stadt | rund 2.600 | Personen | Gesellschaftsstruktur 1, SB 6 |
 | Saisonkräfte Advent / Winter / Sommer / Jahresmittel | rund 700 / 400 / 300 / 310 | Personen | TB WuH 12, Gesellschaftsstruktur 1 |
 
 ## 6 · Gäste und Tourismus
