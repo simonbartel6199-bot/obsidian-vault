@@ -1,4 +1,4 @@
-# Fachleitfaden Feuerwehr · Projektfassung Firbrook *(Entwurf)*
+# Fachleitfaden Feuerwehr · Projektfassung Firbrook
 
 Grundlage: DV 100 (Führung und Leitung im Einsatz), FwDV 1
 (Grundtätigkeiten), FwDV 2 (Ausbildung der Freiwilligen Feuerwehren),
@@ -1495,7 +1495,7 @@ Tragkraftspritze.
 **Sonstiges:** BMA Brandmeldeanlage · E-St Einsatzstelle · EG, OG, DG, KG Erd-, Ober-,
 Dach-, Kellergeschoss · VU Verkehrsunfall · WGK Wassergefährdungsklasse.
 
-> [!info] In Firbrook *(Entwurf)*
+> [!info] In Firbrook
 > - **Führungsassistent:** In Firbrook heißen so die beiden Kräfte im ELW 1; wer fährt, ist zugleich Führungsassistent. Es kann jede Kraft mit Sprechfunk sein. Gemeint sind nicht, wie oben, die Führungskräfte eines Stabes.
 > - **Erster und zweiter Abmarsch:** Die Wehr hat einen Löschzug. Den ersten Abmarsch besetzt Stufe 1, die Fahrzeuge, die darüber hinaus gebraucht werden, Stufe 2.
 > - **Stufe 1 und Stufe 2:** Stufe 1 sind die Aktiven der Hauptwache, die höchstens zwei Minuten von der Wache entfernt wohnen oder arbeiten; Stufe 2 sind alle übrigen. Die Wache Nordwest hat keine Stufen.
@@ -1561,7 +1561,7 @@ jemand anderem geführt wird. Führt er selbst, trägt er die gelbe Weste.
 **Warum das für Geschichten nützlich ist:** An der Einsatzstelle erkennt jede Figur ohne
 ein Wort, wer führt — gelbe Weste — und wen sie ansprechen muss.
 
-> [!info] In Firbrook *(Entwurf)*
+> [!info] In Firbrook
 > - **Wer führt:** Rückt ein Fahrzeug aus, führt die Gruppenführerin oder der Gruppenführer; ab mehr als zwei Fahrzeugen der C-Dienst; bei größeren Bränden und Schadenslagen der B-Dienst, Wehrleiterin **Ivy Cormier** oder ihr Stellvertreter **Rhys Okafor**; bei Großschadenslagen kommt der A-Dienst **Kofi Lindqvist** dazu.
 > - **Statt Kreisbrandmeister und Führungsstab:** Die Stadt ist kreisfrei. Bei Großschadenslagen arbeiten der Verwaltungsstab der Stadt und die Feuerwehreinsatzzentrale; die Einsatzleitung bleibt bei der Feuerwehr.
 > - **Leitstelle:** außerhalb des Tals; sie alarmiert und disponiert für die Stadt.
