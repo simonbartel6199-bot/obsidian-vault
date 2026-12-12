@@ -18,7 +18,7 @@ Skripte, mit denen Stichwortnotizen aus den Bänden erzeugt und nachgepflegt wer
 | `orte_notizen.py` | schreibt je Viertel- und Ortsband eine Notiz nach `../Stichworte/Stadtteile und Orte/`: Prägung, Steckbrief aus Kapitel 1, angrenzende Viertel, Bauwerke, Organisationen, Personen und Fundstellen | `python3 orte_notizen.py` |
 | `organisationen_notizen.py` | schreibt die Notizen der Organisationen nach `../Stichworte/Organisationen/`; Kurz, Stichworte und Verbindungen stehen je Organisation im Skript (Liste `ORGS`), die Stichworte werden wörtlich gegen den Hauptband geprüft; die Personen kommen aus `personen.json` nach den Regeln in `orgregeln.py`; Organisationen ohne eigenen Band bekommen ihre Fundstellen über eine Suche (`suche`) in allen Bänden; die Vereine liegen in `../Stichworte/Vereine und Ligen/` |
 | `orgregeln.py` | gemeinsame Regeln, welche Person zu welcher Organisation gehört (ganzer Band, Kapitel eines Ortsbands, Rolle im Buch der Menschen); genutzt von `personen_notizen.py` und `organisationen_notizen.py` | — | `python3 organisationen_notizen.py` |
-| `hub_notiz.py` | schreibt die Übersicht `../Firbrook.md` (Steckbrief aus dem Stadtbuch, Orte, Epochen, Organisationen, Zahlen, Bände, Pläne) und die Übersichten `*.base` | `python3 hub_notiz.py` |
+| `hub_notiz.py` | schreibt die Übersicht `../Firbrook.md` (Steckbrief aus dem Stadtbuch, Orte, Epochen, Organisationen, Zahlen, Bände, Arbeitsdokumente, Pläne) und die Übersichten `*.base` | `python3 hub_notiz.py` |
 | `personen_ids.py` | führt das Register `personen_ids.json`: jede Person bekommt eine feste ID (`FB-P-00001` …), die nie geändert, gelöscht oder neu vergeben wird. `personen_notizen.py` und `geschichte_notizen.py` holen beim Schreiben die ID (Zuordnung über den Notizpfad, sonst Name + Geburtsjahr/Zeit, sonst neue Nummer) und setzen `id:` und die ID als Alias. `abschluss` markiert Personen ohne Notiz als „verwaist“ und meldet Gleichnamige. In Szenen ordnet die Eigenschaft `besetzung` (ID → Rufnamen) jede Nennung zu, siehe Plugin Personenkennung | `python3 personen_ids.py abschluss` |
 | `pruefen_personen.py` | prüft alle Personennotizen: Abschnitte der Fundstellen vorhanden, Stichworte wörtlich im Band, Alter im Band, Links auf vorhandene Notizen | `python3 pruefen_personen.py` |
 
@@ -35,3 +35,6 @@ Läuft in `alle_notizen.sh` nach allen Generatoren: löscht Stichwortnotizen, di
 
 ## strassenregister.py
 Arbeitsregister für Claude, kein Kanon: Hausnummern der Karte mit Lage und Straße (`Strassenregister.json`), Abfrage nach Punkt, Nummer oder Straße. Verfahren, Verlässlichkeit und offene Stellen in `Strassenregister.md`. Läuft nicht in `alle_notizen.sh`; nach Änderungen an Hausnummern oder Straßennamen im Kartenskript neu aufbauen.
+
+## Arbeitsdokumente
+In `../Arbeitsdokumente/` liegen Arbeitsdokumente (Stadtband, Gestaltungskatalog). Sie sind kein Kanon; die Generatoren lesen sie nicht, `hub_notiz.py` verlinkt sie, `pruefen_personen.py` kennt sie als Linkziel.
