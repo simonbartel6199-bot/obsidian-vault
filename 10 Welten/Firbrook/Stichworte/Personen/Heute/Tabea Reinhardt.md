@@ -3,7 +3,7 @@ typ: person
 dokumentart: abgeleitet
 id: FB-P-00880
 welt: "[[Firbrook]]"
-aliases: ["Pfarrerin Tabea Reinhardt", "FB-P-00880"]
+aliases: ["FB-P-00880"]
 alter: 37
 viertel: ["[[Kirchacker]]"]
 organisation: []
@@ -18,9 +18,9 @@ tags: [firbrook, stichwort, person, entwurf]
 37 Jahre · Pfarrerin der Feldkirche · Eannaplatz und Feldkirche · Kirchacker
 
 ## Stichworte
+- → Themenband Kirchen und Glaube, Kapitel 5. *(Entwurf)*
 - kam vor sechs Jahren ins Tal und predigt in der kleinsten Kirche der Stadt
-- Hält am Allerseelenabend die Andacht an den Pestgräbern und liest die Namen, die noch zu lesen sind
-- kam vor sechs Jahren ins Tal; hält am Allerseelenabend die Andacht an den Pestgräbern und liest die Namen, die noch zu lesen sind. *(Buch der Menschen)*
+- Hält am Allerseelenabend die Andacht an den Pestgräbern und liest die Namen, die noch zu lesen sind. *(Entwurf)*
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Alistair Cameron]] · [[Éamonn Kearney]] · [[Eannaplatz]] · [[Lichter an den Pestgräbern]]

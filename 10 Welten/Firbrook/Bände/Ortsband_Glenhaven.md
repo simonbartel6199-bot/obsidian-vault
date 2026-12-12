@@ -20,7 +20,7 @@
 | **Gründung** | um 280 als *Caladh a' Ghlinne* durch die Hirtin Senovira mit drei Familien; der heutige Name ist seit etwa Mitte des 19. Jahrhunderts in Gebrauch |
 | **Gliederung** | die Hauptstraße als Kern, die Hintergassen dahinter und die Höfe am Ortsrand |
 | **Anlageform** | Straßendorf entlang der Hauptstraße |
-| **Anbindung** | Straßenbahn Linie 2 bis zur Endhaltestelle am Dorfplatz · Passbus Pilgrims Pass über die Passstraße Ost alle 2 Stunden, solange der Pass befahrbar ist · Landstraße in die Stadt |
+| **Anbindung** | Straßenbahnlinie 2 bis zur Endhaltestelle am Dorfplatz · Passbus Pilgrims Pass über die Passstraße Ost alle 2 Stunden, solange der Pass befahrbar ist · Landstraße in die Stadt |
 | **Zuständigkeiten** | Verwaltung durch die Stadt · Feuerwehr: Dorfwehr Glenhaven im Feuerwehrhaus (DK-04) · Rettungsdienst durch die Malteser · Rollende Praxis montags und donnerstags nachmittags |
 
 **Entfernungen**
@@ -132,7 +132,7 @@ Im Februar 1999 ist das Dorf zwei Wochen lang von der Stadt abgeschnitten; die B
 
 | Verbindung | Takt | Fahrzeit |
 |---|---|---|
-| Straßenbahn Linie 2, Endhaltestelle am Dorfplatz | alle 10 Minuten wie alle Linien | rund 18 Minuten bis zum Hauptplatz (5,4 km) |
+| Straßenbahnlinie 2, Endhaltestelle am Dorfplatz | alle 10 Minuten wie alle Linien | rund 18 Minuten bis zum Hauptplatz (5,4 km) |
 | Passbus Pilgrims Pass, Haltestelle an der Hauptstraße | alle 2 Stunden, solange der Pass befahrbar ist | rund 9 km bis zur Passhöhe |
 | Landstraße in die Stadt | — | — |
 

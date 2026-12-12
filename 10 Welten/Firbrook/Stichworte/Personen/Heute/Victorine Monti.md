@@ -15,11 +15,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-46 Jahre · Museumsleiterin bei Amt 40 · Leitung der städtischen Museen · Museumsleiterin · Untertorstraße und Salzstraße · Neustadt
+46 Jahre · Museumsleiterin bei Amt 40 · Leitung der städtischen Museen · Untertorstraße und Salzstraße · Neustadt
 
 ## Stichworte
-- Historikerin; hat den Roten Turm in ihrer Doktorarbeit vermessen und streitet mit dem Turmverein freundlich darüber, wer ihn besser kennt (Themenband Kultur und Medien)
-- Historikerin; hat den Roten Turm in ihrer Doktorarbeit vermessen und streitet mit dem Turmverein freundlich darüber, wer ihn besser kennt
+- → Themenband Kultur und Medien, Kapitel 2. *(Entwurf)*
+- Historikerin; hat den Roten Turm in ihrer Doktorarbeit vermessen und streitet mit dem Turmverein freundlich darüber, wer ihn besser kennt. *(Entwurf)*
 
 ## Verbunden mit
 - [[Neustadt]] · [[Untertorstraße]] · [[Salzstraße]]

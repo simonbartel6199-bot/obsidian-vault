@@ -23,8 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese
 - Unterstadt
 - Hühner, Gänse und Enten
-- hält Hühner, Gänse und Enten auf der Streuobstwiese; die Bestellliste für die Weihnachtsgänse hängt schon im Sommer
-- Restauriert in der Scheune alte Holzschlitten
+- → Buch der Menschen Firbrook, Unterstadt. *(Entwurf)*
 
 ## Verbunden mit
 - [[Unterstadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]

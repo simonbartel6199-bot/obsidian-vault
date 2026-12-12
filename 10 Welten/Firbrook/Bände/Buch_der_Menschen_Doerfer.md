@@ -189,7 +189,7 @@ Vidal kauft den Käse bei den Eks, Fournier bedient bei ihr. Janisch spielt in d
 
 **Clémence Brion (28), Lehrerin am MacCorquodale-Gymnasium** — fährt jeden Morgen mit der RB in die Stadt und hat die Hälfte der Jugendlichen aus Neelville in ihrer Klasse. Spielt Trompete in der Blaskapelle von Dirk Tator.
 
-**Benoît Lévesque (54), Leiter der Diakoniestation im Tal** — Altenpfleger aus Neelville, singt beim Waschen leise mit, wenn das Radio läuft, und hat die Station von vier auf fünfzig Leute gebracht (Themenband Gesundheitsversorgung, Kapitel 6).
+**Benoît Lévesque (54), Leiter der Diakoniestation im Tal** → Themenband Gesundheitsversorgung, Kapitel 6. *(Entwurf)*
 
 #### Leise Verbindungen
 

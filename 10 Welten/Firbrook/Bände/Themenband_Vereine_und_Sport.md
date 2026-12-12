@@ -32,7 +32,7 @@
 | **Ligen** | NFL (Fußball), NHL (Handball), MLH (Eishockey); die kleinen Vereine spielen in den Ligen des Vorlands |
 | **Tragende Ebene** | die Vereine selbst; die Profiabteilungen als Gesellschaften der Vereine (Vereinsbücher Kap. 5) |
 
-**Wer wofür zuständig ist.** Den Spitzensport tragen die drei Profivereine, jeder mit eigener Gesellschaft für den Spielbetrieb; Firbrook Athletic spielt im Firwaterstadion am Ostrand von Kirchacker, Handball und Eishockey teilen sich die Rosalie-Bouchard-Arena in der Unterstadt. Den Breitensport trägt vor allem der TV Firbrook 1848 mit seinen Abteilungen in den Schulhallen, dem Hallen- und Freibad und dem Leichtathletik- und Breitensportstadion. Wintersport, Berg und Wasser haben je ihren Verein: der SC Firbrook an der Talstation, der Curlingclub in der Arena und auf dem Kurparkteich, der Bergsteigerverein mit seiner Hütte am Karsee, der Ruderclub an der Firwater. Die Rennstrecke, den Glenhaven Ring, trägt der Automobilclub Salzpass; betrieben wird sie von der Glenhaven Ring GmbH (Organisationsband Rennstrecke).
+**Wer wofür zuständig ist.** Den Spitzensport tragen die drei Profivereine, jeder mit eigener Gesellschaft für den Spielbetrieb; Firbrook Athletic spielt im Firwaterstadion am Ostrand von Kirchacker, Handball und Eishockey teilen sich die Rosalie-Bouchard-Arena in der Unterstadt. Den Breitensport trägt vor allem der TV Firbrook 1848 mit seinen Abteilungen in den Schulhallen, dem Hallen- und Freibad und dem Leichtathletik- und Breitensportstadion. Wintersport, Berg und Wasser haben je ihren Verein: der SC Firbrook an der Talstation, der Curling Club in der Arena und auf dem Kurparkteich, der Bergsteigerverein mit seiner Hütte am Karsee, der Ruderclub an der Firwater. Die Rennstrecke, den Glenhaven Ring, trägt der Automobilclub Salzpass; betrieben wird sie von der Glenhaven Ring GmbH (Organisationsband Rennstrecke).
 
 **Was hier besonders ist.** Eine Stadt von 38.000 Einwohnern hat drei Vereine in den höchsten Ligen. Der Fußballverein entstand 1900 bei der Eisenbahn, der Handball 1931 in einem Gasthaus der Fischerwiek, das Eishockey 1913 bei früheren Bergleuten aus Candlewick, die schon seit 1889 auf dem Eis des Miner's Lake spielten. Dazu kommen eine Rennstrecke für die großen Serien, ein Skigebiet mit Seilbahn direkt über der Stadt und ein Ruderclub auf einem Gebirgsfluss. Kaum ein Verein klagt über fehlenden Nachwuchs.
 
@@ -185,7 +185,7 @@ Der Winter im Tal ist lang und schneesicher, und die Berge beginnen am Stadtrand
 ### Das Eis
 
 **Wo es Eis gibt.**
-- **Trainingshalle Eishockey** an der Rosalie-Bouchard-Arena (GF ST-35): für den Candlewick HC und an zwei Abenden in der Woche für den Curlingclub.
+- **Trainingshalle Eishockey** an der Rosalie-Bouchard-Arena (GF ST-35): für den Candlewick HC und an zwei Abenden in der Woche für den Curling Club.
 - **Eisbahn an der Rennstrecke** (GF ST-44): Eislaufen für alle von Dezember bis Februar täglich; dazu im Winter die Eis- und Schneerennen auf der Runde (Terminregister).
 - **Kurparkteich** (GF ST-58): in kalten Wintern freigegeben; hier begann 1887 das Curling und hier spielte der Eishockeyverein von 1913 bis in die 1960er-Jahre.
 
@@ -310,7 +310,7 @@ Das Sportjahr nach Jahreszeiten, nur mit Terminen aus dem Terminregister. Tage u
 | letztes Heimspiel vor Weihnachten | Weihnachtsspiel im Christmas Jersey | Firbrook Athletic |
 | 31. Dezember | Silvesterlauf auf dem Bootsweg | Laufclub Wiek |
 
-**Was das bedeutet:** Die drei Profisaisons laufen vom Spätsommer bis ins Frühjahr, Eishockey mit den Play-offs von Mitte März bis Anfang Mai, Handball bis in den Juni; im Winter kommen Schnee und Eis dazu. Im Sommer ruhen die Profis, und der Sport gehört den kleinen Vereinen, den Bergen und der Rennstrecke.
+**Was das bedeutet:** Die drei Profisaisons laufen vom Spätsommer bis ins Frühjahr, Eishockey mit den Playoffs von Mitte März bis Anfang Mai, Handball bis in den Juni; im Winter kommen Schnee und Eis dazu. Im Sommer ruhen die Profis, und der Sport gehört den kleinen Vereinen, den Bergen und der Rennstrecke.
 
 ## 8 · Was quer liegt
 

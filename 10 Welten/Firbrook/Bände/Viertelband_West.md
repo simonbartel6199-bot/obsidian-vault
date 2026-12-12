@@ -20,7 +20,7 @@
 | **Namensherkunft** | An der Firwater westlich der späteren Mauer lebten seit um 900 Fischer aus den Familien der Nordmänner; *wiek* ist ihr altes Wort für die Bucht am Fluss, an der sie ihre Boote liegen hatten. Um ihre Kirche von um 1170 ist der Stadtteil gewachsen |
 | **Bauzeit** | Kirche der Fischer um 1170; Fischerhäuser um die Kirche ab um 1600; Wohnviertel 1895–1960; Schulzentrum 1908–1912, Grundschule 1928, Dreifeldhalle 1974 |
 | **Gliederung** | an der **Sveinssonstraße**, der Hauptstraße vom Westtor bis zum Stadtrand, ein Streifen Zwei- und Dreifamilienhäuser mit Läden; gleich hinter dem Tor das **Schulzentrum**; um die alte Kirche die **Altwiek** mit den Fischerhäusern ab um 1600; ringsum die **Bunte Reihe**, das Wohnviertel von 1895–1960; am Stadtrand der Supermarkt |
-| **Anbindung** | Straßenbahn Linie 2 über die Sveinssonstraße in die Neustadt und weiter bis Glenhaven, Linie 3 auf dem Aubry-Ring; der Passbus Salzpass fährt über die Sveinssonstraße aus dem Tal |
+| **Anbindung** | Straßenbahnlinie 2 über die Sveinssonstraße in die Neustadt und weiter bis Glenhaven, Linie 3 auf dem Aubry-Ring; der Passbus Salzpass fährt über die Sveinssonstraße aus dem Tal |
 | **Zuständigkeiten** | **Verwaltung:** Rathaus und Bürgerbüro in der Neustadt · **Versorgung:** Stadtwerke · **Feuerwehr:** Die Wache Nordwest erreicht jeden Punkt der Fischerwiek auf höchstens rund 2,5 km Fahrweg in etwa 4 Minuten Fahrzeit; am weitesten liegt die Südostecke am Rhiannonring zu Gartenfeld hin; dazu kommt die Zeit bis zum Ausrücken. Die Hauptwache in Kirchacker braucht bis zu rund 4,7 km und kommt mit, wenn mehr als ein bis zwei Fahrzeuge gebraucht werden · **Rettungsdienst:** Rettungswache in Klosterbrunn · **Polizei:** Polizeiinspektion in der Unterstadt |
 
 **Wo die Stadt bunt wird: in den Häusern der Fischer und auf dem Schulweg.**
@@ -171,7 +171,7 @@ Die schwedischroten Schuppen in den Gärten der Altwiek, in einigen noch ein Boo
 ### Der Wiekenahorn am Ende des Bootswegs
 
 Wo der Bootsweg an der Firwater endet, an der Stelle, an der die Bucht gewesen sein soll, steht ein alter, breiter Bergahorn mit einer Bank darunter; im Herbst leuchtet er golden und rot über den Feldern. Die Leute der Wiek nennen ihn den **Wiekenahorn** und gehen sonntags zu ihm hinaus.
-→ Sammelliste Nr. 53 · Naturdenkmal (Natur-und-Klimaband 2.5)
+→ Sammelliste Nr. 53 · Naturdenkmal (Natur- und Klimaband 2.5)
 
 ### Von wo man alles überblickt
 
@@ -217,8 +217,8 @@ Vom **Uhrenturm des Gymnasiums**: Einmal im Jahr, am Tag der offenen Tür der Sc
 
 | Wo | Was dort fährt |
 |---|---|
-| **Sveinssonstraße** | Autos, Passbus Salzpass, Lieferverkehr zu den Läden, Straßenbahn Linie 2 in der Mitte der Allee |
-| **Aubry-Ring** | Autos und Straßenbahn Linie 3 |
+| **Sveinssonstraße** | Autos, Passbus Salzpass, Lieferverkehr zu den Läden, Straßenbahnlinie 2 in der Mitte der Allee |
+| **Aubry-Ring** | Autos und Straßenbahnlinie 3 |
 | **Ulfsring** | Anlieger, Müllabfuhr, im Winter der Schneepflug zuerst |
 | **MacCorquodalestraße** | Lehrer, Lieferverkehr der Schulküche, abends die Sportvereine in der Dreifeldhalle |
 | **Wohnstraßen der Bunten Reihe** | Anlieger, Tempo 30 |

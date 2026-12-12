@@ -273,7 +273,7 @@ Geladen wird über Nacht an den Sitzen der Dienste; die Allradautos stehen im Wi
 
 | Dorf | Rollende Praxis | Weg zum Krankenhaus | Rettungsdienst |
 |---|---|---|---|
-| **Glenhaven** | montags und donnerstags nachmittags | Straßenbahn Linie 2, rund 6,3 km | NKTW im Dorf; NEF und RTW von der Wache, 6,3 km, rund 9 Minuten |
+| **Glenhaven** | montags und donnerstags nachmittags | Straßenbahnlinie 2, rund 6,3 km | NKTW im Dorf; NEF und RTW von der Wache, 6,3 km, rund 9 Minuten |
 | **Neelville** | dienstags und freitags nachmittags | Regionalbus oder Bahn, rund 13,1 km | NKTW im Feuerwehrhaus; NEF und RTW 13,1 km, rund 15 Minuten |
 | **Candlewick** | mittwochs nachmittags | Passbus, rund 11,3 km | NKTW am Ostende der Main Street; NEF und RTW 11,3 km, rund 14 Minuten |
 
@@ -287,7 +287,7 @@ Geladen wird über Nacht an den Sitzen der Dienste; die Allradautos stehen im Wi
 
 **Die Hebammen.** Neben den Hebammen der Station arbeiten freiberufliche Hebammen in Vorsorge und Wochenbett und begleiten Geburten im Kreißsaal.
 
-**Saga Rushworth (32), Hebamme** — hat in fünf Jahren rund dreihundert Kinder des Tals auf die Welt geholt und schreibt jedem einen Zettel mit Datum, Uhrzeit und Wetter; wohnt über der Apotheke am Park und hört nachts das Telefon schon im Schlaf.
+**Saga Rushworth (32), Hebamme** → Buch der Menschen Firbrook, Klosterbrunn. *(Entwurf)*
 
 **Eryn Douglas (33), Hebamme** — fährt zu den Familien in der Stadt und in den Dörfern (Buch der Menschen).
 

@@ -250,7 +250,7 @@ Der Firbrook HK ist kleiner als Firbrook Athletic und schlanker gebaut: Die Prof
 
 - **Jugend:** in der Dreifeldhalle der Wiek, von den Minis bis zur A-Jugend, jeweils Mädchen- und Jungenmannschaften.
 - **Weg in die Profimannschaft:** A-Jugend → zweite Mannschaft → Trainingsgast bei den Profis → Profivertrag bei der Spielbetriebs-GmbH.
-- **Ohne Draft:** In der Handball-Liga gibt es keinen Draft; es gelten Ausbildungsentschädigung und Eigengewächs-Quote (Ligenband, Kapitel 2).
+- **Ohne Draft:** In der Nationalen Handball Liga gibt es keinen Draft; es gelten Ausbildungsentschädigung und Eigengewächs-Quote (Ligenband, Kapitel 2).
 - **Quote:** Bei den Frauen erfüllen sieben Spielerinnen aus der eigenen Jugend die Quote: Femke Sönnichsen, Thea Carstens, Maren Ohrt, Neele Paulsen, Tilda Nommensen, Mia Hinrichs und Hanne Martens.
 
 ## Kapitel 10 · Fans und Rivalen

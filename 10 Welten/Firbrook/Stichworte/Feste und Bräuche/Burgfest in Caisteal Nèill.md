@@ -23,7 +23,6 @@ NVW3 · Dampfzug, Burgfest und Gäste *(rein wirtschaftlich)*
 - Samstag im August und der Sonntag danach — Burgfest mit Markt und Ritterspielen · Burghof der Ruine *Caisteal Nèill* · Nadège Roussel und Amaury Fitz-Néel · *formelbasiert* · für das ganze Tal
 - Florent Masson liefert jeden Samstag an Mireille Vidal und an die Burgschenke, Torin Lambert stellt die Pferde für die Ritterspiele beim Burgfest, Estelle Roche die Wolle für die Socken von Marthe Lefebvre, Nolwenn Brun den Obstbrand für das Café.
 - Einmal im Jahr ist das Burgfest in der Ruine.
-- Zum Burgfest kommt das halbe Tal.
 
 ## Verbunden mit
 - [[Caisteal Nèill (Neelville)]] · [[Neelville]] · [[Amaury Fitz-Néel]] · [[Idun Paulsen]] · [[Nadège Roussel]] · [[Torin Lambert]] · [[Florent Masson]] · [[Mireille Vidal]] · [[Estelle Roche]] · [[Marthe Lefebvre]] · [[Nolwenn Brun]]
@@ -51,5 +50,3 @@ NVW3 · Dampfzug, Burgfest und Gäste *(rein wirtschaftlich)*
   - [[Themenband_Land_Alm_und_Forstwirtschaft#5 · Neelville]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#10 · Die Dörfer]]
-- [[Themenband_Wirtschaft_und_Handel]]
-  - [[Themenband_Wirtschaft_und_Handel#10 · Neelville]]

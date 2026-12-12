@@ -47,7 +47,7 @@ Was die Stadt selbst trägt, ist schlicht und solide: drei Museen, die Bibliothe
 
 Die Museen der Stadt sind klein und liegen nah beieinander: der Rote Turm in der Neustadt, das Spital vor dem Untertor, der Wasserturm in den Fachwerkgassen. Man schafft alle drei an einem Tag. Die großen Sammlungen liegen auf der Burg und in der Kathedrale, bei ihren eigenen Herren.
 
-**Victorine Monti (46), Museumsleiterin** — Historikerin; hat den Roten Turm in ihrer Doktorarbeit vermessen und streitet mit dem Turmverein freundlich darüber, wer ihn besser kennt.
+**Victorine Monti (46), Museumsleiterin bei Amt 40** — Historikerin; hat den Roten Turm in ihrer Doktorarbeit vermessen und streitet mit dem Turmverein freundlich darüber, wer ihn besser kennt. *(Entwurf)*
 
 ---
 

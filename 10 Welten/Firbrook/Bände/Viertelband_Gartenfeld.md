@@ -20,7 +20,7 @@
 | **Namensherkunft** | Um 1450 lag vor der Stadt ein Weiler von Gärtnern, die den Markt mit Gemüse versorgten; um ihre Kirche ist der Stadtteil gewachsen, und nach ihren Höfen ist sein größter Teil gebaut |
 | **Bauzeit** | Gärtnerhöfe um die Kirche ab um 1450, Kirche 1452–1470; Kanalviertel 1660–1760; Bahnhofsviertel 1874–1905, Bahnhof 1898–1901; Ringbrücke 1908; Wohngebiet am Rand 1924–1975 |
 | **Gliederung** | am Mühlkanal das **Kanalviertel** mit den Grachten, an der Herluinstraße das **Bahnhofsviertel** bis zum Bahnhofsplatz, östlich des Bahnhofs das **Gewerbe an der Bahn**, außen das **Wohngebiet am Rand** um die alte Kirche der Gärtner |
-| **Anbindung** | Straßenbahn Linie 1 über die Herluinstraße zum Bahnhof, Linie 3 auf dem Aubry-Ring und über den Bahnhofsplatz, Linie E zur Rennstrecke; am Bahnhof RE, RB, Dampfzug und alle Buslinien |
+| **Anbindung** | Straßenbahnlinie 1 über die Herluinstraße zum Bahnhof, Linie 3 auf dem Aubry-Ring und über den Bahnhofsplatz, Linie E zur Rennstrecke; am Bahnhof RE, RB, Dampfzug und alle Buslinien |
 | **Zuständigkeiten** | **Verwaltung:** Rathaus und Bürgerbüro in der Neustadt · **Versorgung:** Stadtwerke · **Feuerwehr:** Die nächste Wache erreicht jeden Punkt von Gartenfeld auf höchstens rund 3,2 km Fahrweg in etwa 5 Minuten Fahrzeit, meist die Hauptwache in Kirchacker; am weitesten liegt der Südwesten des Wohngebiets; dazu kommt die Zeit bis zum Ausrücken · **Rettungsdienst:** Rettungswache in Klosterbrunn · **Polizei:** Polizeiinspektion in der Unterstadt |
 
 **Wo die Stadt ankommt: am Kanal, am Bahnhof und in den Gärten.**
@@ -249,8 +249,8 @@ Von der **Ringbrücke**: nach Norden den Kanal entlang mit den Giebeln und Stege
 
 | Wo | Was dort fährt |
 |---|---|
-| **Herluinstraße** | Autos, Busse, Lieferverkehr, Straßenbahn Linie 1 in der Mitte der Allee |
-| **Aubry-Ring** | Autos und Straßenbahn Linie 3 |
+| **Herluinstraße** | Autos, Busse, Lieferverkehr, Straßenbahnlinie 1 in der Mitte der Allee |
+| **Aubry-Ring** | Autos und Straßenbahnlinie 3 |
 | **Bahnhofsviertel** | Anlieger, Taxis, Lieferverkehr zu den Läden |
 | **Kais und Querstraßen im Kanalviertel** | Anlieger im Schritt, Fahrräder; die Querstraßen von 5 m sind Einbahnstraßen |
 | **Wohngebiet** | Anlieger auf den geschwungenen Wohnstraßen, Tempo 30 |

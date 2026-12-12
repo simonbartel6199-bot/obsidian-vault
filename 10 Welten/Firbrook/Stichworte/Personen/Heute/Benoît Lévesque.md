@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 54 Jahre · Leiter der Diakoniestation im Tal · Gassen · Diakoniestation im Tal · Leiter der Diakoniestation · Neelville
 
 ## Stichworte
-- Altenpfleger aus Neelville, singt beim Waschen leise mit, wenn das Radio läuft, und hat die Station von vier auf fünfzig Leute gebracht (Themenband Gesundheitsversorgung, Kapitel 6)
+- → Themenband Gesundheitsversorgung, Kapitel 6. *(Entwurf)*
 - die evangelischen Gemeinden
 - Gartenfeld, Herluinstraße 54
 - rund 50

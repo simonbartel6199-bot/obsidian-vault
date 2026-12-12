@@ -126,7 +126,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 
 **Wann offen, wann voll.** Das Viertel richtet sich nach der Schule: Um halb acht stehen die Schüler bei Bäcker und Kiosk an, im August ist die Buchhandlung bis auf die Straße voll, in den Ferien ist die Wiek still wie ein Dorf. Der Wiekmarkt hat montags bis samstags von 7 bis 20 Uhr offen, die Räucherei nur donnerstags bis samstags.
 
-**Was sich bewegt.** Bäckerei, Metzgerei, Räucherei, Gärtnerei und Gasthaus sind seit Generationen da; neu sind das Café und die Radwerkstatt, und an der Sveinssonstraße wechseln ab und zu Friseur und Blumenladen.
+**Was sich bewegt.** Welche Betriebe bleiben und welche wechseln, steht im Viertelband West. *(Entwurf)*
 
 ---
 
@@ -270,7 +270,7 @@ An Renntagen stellt Rioux die zwei Abschleppwagen für den Ring, die drei Kranwa
 
 **Handwerk für die Höfe.** Die **Zimmerei** von Leif Ohrt (58), zugleich Wehrführer, pflegt die Blockbau-Obergeschosse; in seiner Scheune repariert Lars Detlefsen (47) in der **Landmaschinenwerkstatt** die Traktoren der Höfe. Die **Lüftlmalerin** Aurélie Dupuis (44) erneuert die Wandmalereien und malt jedes Jahr ein Haus neu; der **Hufschmied** Eirik Hansen (50) beschlägt die Pferde der Höfe und der Ritterspiele.
 
-**Die Gäste.** Der Dampfzug bringt im Sommer sonntags und im Advent an allen Wochenenden Ausflügler an den Haltepunkt; sie gehen über den Anger ins Café, kaufen in den Hofläden ein und laufen zu *Caisteal Nèill* hinauf. Zum Burgfest kommt das halbe Tal.
+**Die Gäste.** Wer mit dem Dampfzug kommt und was die Gäste im Dorf tun, steht im Ortsband Neelville. *(Entwurf)*
 
 **Wann offen, wann voll.** Der Tag beginnt mit dem Melken; unter der Woche ist das Dorf bei der Arbeit auf den Höfen. Am Wochenende, wenn der Dampfzug kommt, sind Café und Hofläden voll.
 

@@ -333,7 +333,7 @@ Die Ospreys ziehen fast immer weit hinten, weil sie in der Hauptrunde oben stehe
 
 **Nach dem Spiel.** Die Mannschaft fährt nach jedem Spiel vor die Westkurve und hebt die Schläger, auch nach Niederlagen. Nach einem Sieg singen Mannschaft und Kurve gemeinsam „Light the Lamps“.
 
-**Play-offs.** In den Play-offs trägt die ganze Halle Violett. Bei Auswärtsspielen ist der Vorplatz der Arena voll, und das Spiel läuft auf der Fassade. In Candlewick hängen Fischadlerfahnen an den Häusern der Main Street, und in den Pubs läuft nur Eishockey.
+**Playoffs.** In den Playoffs trägt die ganze Halle Violett. Bei Auswärtsspielen ist der Vorplatz der Arena voll, und das Spiel läuft auf der Fassade. In Candlewick hängen Fischadlerfahnen an den Häusern der Main Street, und in den Pubs läuft nur Eishockey.
 
 **Der Spieltag.** Die Night Shift trifft sich auf dem Vorplatz der Arena, die Fans aus Candlewick kommen mit Bussen und Sonderzügen. In Candlewick grüßt man sich an Spieltagen schon morgens mit „Glück auf!“.
 

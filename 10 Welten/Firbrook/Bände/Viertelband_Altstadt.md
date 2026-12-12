@@ -20,7 +20,7 @@
 | **Namensherkunft** | Um 1180 entstand am Markt eine neue Händlerstadt neben der alten keltischen Unterstadt am Burghügel, *Am Baile Ìochdrach*; Rat und Kelten nannten sie „die neue Stadt“. Der Name blieb amtlich, auch als sie längst der älteste bewohnte Teil der Stadt war, und jeder im Tal kennt den Widerspruch |
 | **Bauzeit** | Mauer 1210–1260; die Häuser fast alle nach dem Stadtbrand von 1274 bis ins 17. Jahrhundert; einzelne Straßen später neu, die Diviciacosstraße 1886–1902 |
 | **Gliederung** | der Hauptplatz im Norden, vier Hauptstraßen von den Toren zum Platz, dazwischen das Netz der Gassen mit 14 kleinen Plätzen, am Mühlkanal das Speicherufer |
-| **Anbindung** | Straßenbahn Linie 1 über Untertorstraße und Diviciacosstraße, Linie 2 über Salzstraße und Pilgerstraße; am Hauptplatz kreuzen sie sich |
+| **Anbindung** | Straßenbahnlinie 1 über Untertorstraße und Diviciacosstraße, Linie 2 über Salzstraße und Pilgerstraße; am Hauptplatz kreuzen sie sich |
 | **Zuständigkeiten** | **Verwaltung:** Rathaus und Bürgerbüro am Hauptplatz · **Versorgung:** Stadtwerke · **Feuerwehr:** Die Hauptwache in Kirchacker erreicht den entferntesten Punkt der Altstadt, am Westtor, auf rund 2,9 km Fahrweg in etwa 4½ Minuten Fahrzeit; die Wache Nordwest den ihren, an der Diviciacosbrücke, auf rund 2,3 km in etwa 3½ Minuten; dazu kommt jeweils die Zeit bis zum Ausrücken · **Rettungsdienst:** Rettungswache in Klosterbrunn · **Polizei:** Polizeiinspektion in der Unterstadt |
 
 **Die Stadt, wie sie seit dem Brand von 1274 steht: in der Mauer, in Gassen, um den Hauptplatz.**
@@ -277,7 +277,7 @@ Vom **Wehrgang der Stadtmauer** zwischen Untertor und Westturm, unter seinem Zie
 
 **Ver- und Entsorgung.** Wie in der ganzen Stadt von den Stadtwerken: Wasser aus dem Wasserwerk an der Ategnatastraße, Fernwärme in den Häusern an den Hauptstraßen, Strom und Abwasser in Leitungen unter dem Pflaster. Den Müll holen kleine Fahrzeuge vor 9 Uhr; in den engsten Gassen stellen die Bewohner ihn an die nächste breitere Gasse.
 
-**Anbindung.** Straßenbahn Linie 1 und 2 im 10-Minuten-Takt über den Hauptplatz; zum Bahnhof mit Linie 1 rund 10 Minuten.
+**Anbindung.** Straßenbahnlinien 1 und 2 im 10-Minuten-Takt über den Hauptplatz; zum Bahnhof mit Linie 1 rund 10 Minuten.
 
 ---
 

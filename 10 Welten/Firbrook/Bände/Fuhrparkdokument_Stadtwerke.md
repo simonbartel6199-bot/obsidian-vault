@@ -28,7 +28,7 @@ Dieses Dokument führt die Technik aller Fahrzeuge der Stadtwerke Firbrook: Fahr
 | SW 7 | 1 | Müllfahrzeug, Hecklader | FUSO Canter 9C18 | THS Olympus mini | — × 2,00 × — m | 8.550 kg | Betriebshof, Garage der Müllabfuhr |
 | SW 8 | 1 | Müllfahrzeug, Kleinsammler | Iveco Daily 70C18 | FAUN City 2000 | — | 7.000 kg | Betriebshof, Garage der Müllabfuhr |
 | SW 9 | 1 | Müllfahrzeug, Frontlader | Mercedes-Benz Arocs 2640, 6×2 | FAUN Frontpress | — | 26.000 kg | Betriebshof, Garage der Müllabfuhr |
-| SW 10 | 1 | Kranlader | MAN TGS 26.400, 6×2-4 | Schmidt Hades | — | 26.000 kg | Betriebshof, Garage der Müllabfuhr |
+| SW 10 | 1 | Kranlader | MAN TGS 26.400, 6×2-4 | Schmidt HADES | — | 26.000 kg | Betriebshof, Garage der Müllabfuhr |
 
 ### Bauhof · Winter
 
@@ -38,7 +38,7 @@ Dieses Dokument führt die Technik aller Fahrzeuge der Stadtwerke Firbrook: Fahr
 | SW 16–17 | 2 | Geräteträger | Mercedes-Benz Unimog U 423 | Anbaugeräte | 5,13 × 2,20 × 2,925 m | 14.000 kg | Bauhof |
 | SW 18–19 | 2 | Geräteträger | Mercedes-Benz Unimog U 219 | Anbaugeräte | 4,80 × 2,20 × 2,88 m | 10.000 kg | Bauhof |
 | SW 20–22 | 3 | Geräteträger | Multicar M31 | Anbaugeräte | — × 1,63 × — m | 6.000 kg | Bauhof |
-| SW 23–24 | 2 | Transporter | Multicar Tremo T | Anbaugeräte | — × 1,32 × — m | 3.500 kg | Bauhof |
+| SW 23–24 | 2 | Transporter | Multicar TREMO T | Anbaugeräte | — × 1,32 × — m | 3.500 kg | Bauhof |
 
 ### Bauhof · Grün
 
@@ -52,7 +52,7 @@ Dieses Dokument führt die Technik aller Fahrzeuge der Stadtwerke Firbrook: Fahr
 | Kennung | Anzahl | Typ | Fahrgestell | Aufbau | L × B × H | zul. Gesamtmasse | Stellplatz |
 |---|---|---|---|---|---|---|---|
 | SW 30 | 1 | Kehrmaschine, Lkw | Scania G 410 XT, 4×2 | Brock | — | — | Bauhof |
-| SW 31 | 1 | Kehrmaschine, Lkw | Mercedes-Benz Atego 1530 | Schmidt Themis | — | 15.000 kg | Bauhof |
+| SW 31 | 1 | Kehrmaschine, Lkw | Mercedes-Benz Atego 1530 | Schmidt THEMIS | — | 15.000 kg | Bauhof |
 | SW 32 | 1 | Kehrmaschine, Lkw | Iveco Eurocargo 150E28 | Dulevo DT7 | — | 15.000 kg | Bauhof |
 | SW 33 | 1 | Kehrmaschine, kompakt | Dulevo 6000 CNG | Dulevo | — | — | Bauhof |
 | SW 34 | 1 | Saugkehrmaschine | Kärcher MCM 600 | Kärcher | 5,45 × 2,155 × 2,92 m | 13.000 kg | Bauhof |
@@ -64,7 +64,7 @@ Dieses Dokument führt die Technik aller Fahrzeuge der Stadtwerke Firbrook: Fahr
 | Kennung | Anzahl | Typ | Fahrgestell | Aufbau | L × B × H | zul. Gesamtmasse | Stellplatz |
 |---|---|---|---|---|---|---|---|
 | SW 37 | 1 | Kanalreinigungsfahrzeug | Scania G 450 B6x4 | Schmidt Saug-Druck | — | 26.000 kg | Betriebshof, Fahrzeughalle |
-| SW 38 | 1 | Saugfahrzeug | Mercedes-Benz Arocs 2640, 6×4 | Schmidt Poseidon 15 | — | 26.000 kg | Betriebshof, Fahrzeughalle |
+| SW 38 | 1 | Saugfahrzeug | Mercedes-Benz Arocs 2640, 6×4 | Schmidt POSEIDON 15 | — | 26.000 kg | Betriebshof, Fahrzeughalle |
 | SW 53 | 1 | Abrollkipper für Klärschlamm | MAN TGS 26.430, 6×2-4 BL | Meiller Abrollkipper, zwei abgedeckte Schlammmulden | — | 26.000 kg | Betriebshof, Fahrzeughalle |
 
 ### Netze und alle Bereiche

@@ -157,11 +157,11 @@ Die Stadtwerke haben **53 Fahrzeuge**, dazu Anbaugeräte. Einzelheiten zu jedem 
 
 | Bereich | Fahrzeuge | Stück |
 |---|---|---|
-| **Entsorgung** | 2 × FAUN Variopress Kompakt, FAUN Variopress Urban, 2 × THS Rotoline, THS Orus, THS Olympus mini, FAUN City auf Iveco, FAUN Frontpress, Schmidt Hades | 10 |
-| **Bauhof · Winter** | 5 × Scania mit Pflug und Splittstreuer, 2 × Mercedes-Benz Unimog U 423, 2 × Unimog U 219, 3 × Multicar M31, 2 × Multicar Tremo T | 14 |
+| **Entsorgung** | 2 × FAUN Variopress Kompakt, FAUN Variopress Urban, 2 × THS RotoLINE, THS Orus, THS Olympus mini, FAUN City auf Iveco, FAUN Frontpress, Schmidt HADES | 10 |
+| **Bauhof · Winter** | 5 × Scania mit Pflug und Splittstreuer, 2 × Mercedes-Benz Unimog U 423, 2 × Unimog U 219, 3 × Multicar M31, 2 × Multicar TREMO T | 14 |
 | **Bauhof · Grün** | Bobcat-Kompaktlader mit Schlegelmäher, 4 × Alke ATX | 5 |
-| **Bauhof · Kehren** | Scania G 410 XT mit Straßenkehrmaschine, Schmidt Themis, Dulevo DT7, Dulevo 6000 CNG, Kärcher MCM 600, Kärcher MC 250 Electric, Kärcher MC 80 | 7 |
-| **Abwasser** | Scania mit Schmidt-Kanalreinigungsaufbau, Schmidt Poseidon, MAN-Abrollkipper für Klärschlamm | 3 |
+| **Bauhof · Kehren** | Scania G 410 XT mit Straßenkehrmaschine, Schmidt THEMIS, Dulevo DT7, Dulevo 6000 CNG, Kärcher MCM 600, Kärcher MC 250 Electric, Kärcher MC 80 | 7 |
+| **Abwasser** | Scania mit Schmidt-Kanalreinigungsaufbau, Schmidt POSEIDON, MAN-Abrollkipper für Klärschlamm | 3 |
 | **Netze und alle Bereiche** | 12 × Mercedes-Benz Sprinter Pritsche, Lkw-Hubsteiger mit Arbeitsbühne, rund 20 m Arbeitshöhe | 13 |
 | **Tradition** | Müllwagen von 1952 | 1 |
 | **Summe** | | **53** |

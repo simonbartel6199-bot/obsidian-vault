@@ -19,8 +19,8 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - hat in fünf Jahren rund dreihundert Kinder des Tals auf die Welt geholt und schreibt jedem einen Zettel mit Datum, Uhrzeit und Wetter
-- Wohnt zur Miete über der Apotheke und hört nachts das Telefon schon im Schlaf
-- hat in fünf Jahren rund dreihundert Kinder des Tals auf die Welt geholt und schreibt jedem einen Zettel mit Datum, Uhrzeit und Wetter; wohnt über der Apotheke am Park und hört nachts das Telefon schon im Schlaf
+- Wohnt zur Miete über der Apotheke am Park und hört nachts das Telefon schon im Schlaf. *(Entwurf)*
+- → Buch der Menschen Firbrook, Klosterbrunn. *(Entwurf)*
 
 ## Verbunden mit
 - [[Klosterbrunn]] · [[Bethany Crowther]] · [[Mönchsufer]]

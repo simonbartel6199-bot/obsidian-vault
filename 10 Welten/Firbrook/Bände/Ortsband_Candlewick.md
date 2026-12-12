@@ -132,7 +132,7 @@ Ruth MacEachern, Lehrerin an der kleinen Schule des Orts, räumt mit ein paar al
 | Verbindung | Takt | Fahrzeit |
 |---|---|---|
 | Passbus Pilgrims Pass, Haltestelle mit Wartehäuschen an der Einmündung der Main Street | alle 2 Stunden, solange der Pass befahrbar ist | ca. 10 Minuten bis Glenhaven, ca. 25 Minuten bis zum Busbahnhof |
-| Passstraße Ost nach Glenhaven, dort Straßenbahn Linie 2 | — | — |
+| Passstraße Ost nach Glenhaven, dort Straßenbahnlinie 2 | — | — |
 
 ### Was das Dorf selbst hat
 

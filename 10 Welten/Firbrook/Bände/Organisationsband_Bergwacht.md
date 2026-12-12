@@ -242,7 +242,7 @@ Im Laderaum sind die Sitze so eingebaut, dass sich die Taucher schon auf der Anf
 
 ### Funk und Technik
 
-Digitalfunk in allen Fahrzeugen und Handfunkgeräte für jede Einsatzkraft. Lawinenverschütteten-Suchgeräte, Sonden und Schaufeln für jeden im Winter. GPS-Ortung der Trupps in der Einsatzzentrale. Eine Drohne mit Wärmebildkamera.
+Digitalfunk in allen Fahrzeugen und Handfunkgeräte für jede Einsatzkraft. Lawinenverschüttetensuchgeräte, Sonden und Schaufeln für jeden im Winter. GPS-Ortung der Trupps in der Einsatzzentrale. Eine Drohne mit Wärmebildkamera.
 
 ---
 
@@ -511,7 +511,7 @@ Ein weißes Kreuz auf rotem Grund, in der Mitte eine Laterne; darunter in weiße
 
 ### Schutzausrüstung
 
-Helm mit Stirnlampe, Klettergurt mit Karabinern, Lawinenverschütteten-Suchgerät, Sonde und Schaufel im Winter, Handschuhe, Steigeisen und Pickel für das Gelände. Der Helm ist rot; Einsatzleiter tragen einen weißen Helm.
+Helm mit Stirnlampe, Klettergurt mit Karabinern, Lawinenverschüttetensuchgerät, Sonde und Schaufel im Winter, Handschuhe, Steigeisen und Pickel für das Gelände. Der Helm ist rot; Einsatzleiter tragen einen weißen Helm.
 
 ### Funktionen erkennen
 

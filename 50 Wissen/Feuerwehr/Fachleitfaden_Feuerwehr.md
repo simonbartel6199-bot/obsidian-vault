@@ -639,7 +639,7 @@ Seltener — vor allem bei der Wasserentnahme aus offenem Gewässer über
 Saugschläuche, oder wenn die Lage beim Eintreffen noch zu unklar für einen
 sofortigen Vollbefehl ist. Der Einheitsführer befiehlt hier zunächst nur
 Wasserentnahmestelle und Verteiler, schließt mit **„ZUM EINSATZ FERTIG!"**
-und setzt seine Erkundung fort, bevor der eigentliche Vor-Befehl folgt.
+und setzt seine Erkundung fort, bevor der eigentliche Vorbefehl folgt.
 Alle Trupps bringen sich in Stellung und melden **„einsatzbereit"**,
 bevor überhaupt vorgegangen wird — der zeitliche Unterschied zum
 Normalfall liegt genau in diesem zusätzlichen Zwischenschritt.
@@ -732,7 +732,7 @@ aber nie unterschätzt werden.
 
 ### Das Mayday-Protokoll
 
-Bei einem Atemschutz-Notfall gilt ein weltweit eindeutiges Kennwort, das
+Bei einem Atemschutznotfall gilt ein weltweit eindeutiges Kennwort, das
 **immer und nur** in echten Notfallsituationen benutzt wird. Der Aufbau
 ist fest:
 

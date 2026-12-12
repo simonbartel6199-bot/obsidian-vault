@@ -584,7 +584,7 @@ Den Rest von rund 450.000 € zahlt die Stadt aus dem Gästebeitrag, der im Jahr
 | **Feuerwerk** | Wer in den Verbotszonen zündet, bekommt Besuch vom Vollzugsdienst; die Höfe und der Nationalpark sind froh über die Regeln. |
 | **Nach dem Fest** | Nach dem 6. Januar machen einige Läden zwei Wochen Ferien, und die Stadt wird so still wie im ganzen Jahr nicht. |
 
-Die Stadt lebt mit ihren Gästen und nicht für sie. Gestritten wird im Rat und am Stammtisch, und am Ende findet sich eine Regel, mit der alle leben können.
+Wie die Stadt mit ihren Gästen lebt, steht im Themenband Sehenswürdigkeiten und Tourismus, Kapitel 13. *(Entwurf)*
 
 ## 15 · Ein Adventsabend
 
