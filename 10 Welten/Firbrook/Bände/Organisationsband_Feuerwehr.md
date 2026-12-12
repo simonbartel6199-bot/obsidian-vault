@@ -801,7 +801,7 @@ Am HLF 20 gilt das Muster für alle: Die Bergsilhouette beginnt an der Tür der 
 
 **Von der Leitstelle zum Fahrzeug:** A an alle · C melden · E Eigensicherung · F Telefon · H Wache anfahren · J Sprechaufforderung · L entlassen · P Sonder- und Wegerecht · U Sirene.
 
-**Funkdisziplin** nach FwDV 810: Anruf mit „[Gegenstelle] von [eigener Rufname] — kommen“, Antwort „Hier [Rufname] — kommen“; Status vor Sprache; kein Klarname am Funk, keine Patientendaten; Mayday hat Vorrang vor allem (Fachleitfaden Feuerwehr Firbrook, Kapitel 7). Am Funk wird geduzt, auch mit der Leitstelle. *(Entwurf)*
+**Funkdisziplin** nach FwDV 810: Anruf mit „[Gegenstelle] von [eigener Rufname] — kommen“, Antwort „Hier [Rufname] — kommen“; Status vor Sprache; kein Klarname am Funk, keine Patientendaten; Mayday hat Vorrang vor allem (Fachleitfaden Feuerwehr Firbrook, Kapitel 7). Am Funk wird geduzt, auch mit der Leitstelle.
 
 ### Schutzausrüstung
 

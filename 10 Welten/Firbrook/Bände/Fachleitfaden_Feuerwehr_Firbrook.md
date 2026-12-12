@@ -881,7 +881,7 @@ werden muss:
 | **Sofort** | „Sofort" / „SSS" | Verzögerung hätte negative Folgen — Personengefährdung, erheblicher Sachschaden; wird vorrangig, aber nicht sofort bearbeitet |
 | **Blitz** | „Blitz" / „BBB" | unterbricht andere Kommunikation, muss sofort entgegengenommen werden — nur bei unmittelbarer Lebensgefahr, Kapitalverbrechen, unmittelbar bevorstehender Katastrophe. Ein normaler Notruf entspricht automatisch einer Blitz-Nachricht |
 
-> [!info] In Firbrook *(Entwurf)*
+> [!info] In Firbrook
 > - **Rufnamen:** Ortskennung **Florian Firbrook** für Stadt und Dörfer, Standortkennung 1 Hauptwache, 2 Wache Nordwest, 3 Glenhaven, 4 Neelville, 5 Candlewick; dann Fahrzeugkennzahl und laufende Nummer, etwa „Florian Firbrook 1/46-1“ für das HLF 20, gesprochen „eins sechsundvierzig eins“. Der A-Dienst ist **Kater Firbrook 3-1**, die Feuerwehreinsatzzentrale **Florian Firbrook**, die Leitstelle außerhalb des Tals heißt am Funk **Leitstelle**. Alle Rufnamen: [[Organisationsband_Feuerwehr#Funk|Organisationsband Feuerwehr, Kapitel 12]].
 > - **Handfunkgeräte** tragen den Rufnamen des Fahrzeugs mit .1 Fahrzeugführer, .2 Maschinist, .3 erster Trupp, .4 zweiter Trupp. Im Einsatzstellenfunk darf die Funktion genannt werden, etwa „Angriffstrupp HLF“.
 > - **Netz und Gruppen:** Mit der Leitstelle im Netzbetrieb (TMO) in der Rufgruppe der Feuerwehr Firbrook, bei größeren Lagen in einer eigenen Einsatzrufgruppe, angekündigt per Sammelruf. An der Einsatzstelle im Direktbetrieb (DMO), je Abschnitt eine Gruppe, festgelegt von der Einsatzleitung.
