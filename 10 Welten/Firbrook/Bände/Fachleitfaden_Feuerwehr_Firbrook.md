@@ -22,7 +22,7 @@ zusammensetzen muss, was wo wie zusammengehört.
 [[Fachleitfaden_Feuerwehr]] (`50 Wissen/Feuerwehr`); der fachliche Kern ist wortgleich.
 Dazu kommt, was Firbrook festlegt: Führungsdienste, Einsatzstichworte, Funkrufnamen,
 Leitstelle, Dorfwehren und Beispiele mit eigenen Orten und Namen, jeweils in einem
-Kasten **„In Firbrook“**. Landesrecht ist das von Rheinland-Pfalz. *(Entwurf)*
+Kasten **„In Firbrook“**. Landesrecht ist das von Rheinland-Pfalz.
 
 **Er regelt das Handwerk, nicht die Aufstellung.** Wer in einer Welt antritt, mit
 welchen Fahrzeugen und in welcher Struktur, steht im [[Organisationsband_Feuerwehr]]
@@ -73,7 +73,7 @@ haben muss —
 Truppmann und Truppführer allein sind schon mindestens 185 Stunden,
 meist über anderthalb bis zwei Jahre gestreckt.
 
-> [!info] In Firbrook *(Entwurf)*
+> [!info] In Firbrook
 > - **Wo ausgebildet wird:** Truppmann Teil 1 an der Hauptwache durch die eigenen Ausbilder unter **Noa Petrović**, in sechs bis acht Wochen an Abenden und Samstagen. Sprechfunk, Atemschutz, Truppführer, Maschinist und die meisten Zusatzlehrgänge in der Ausbildung der Stadt. Gruppenführer, Zugführer, Verbandsführer und Einführung in die Stabsarbeit an der Landesfeuerwehrakademie.
 > - **Truppmann Teil 2** im Übungsdienst der Wehr, innerhalb von zwei Jahren; die Prüfung nimmt die Wehrleitung ab.
 > - **Grundqualifikation** jeder aktiven Kraft nach der Ausbildung: Truppmann 2, Sprechfunk, Atemschutz. Rund drei Viertel der Wehr sind Truppführer, rund ein Viertel Maschinisten. Truppführer wird man frühestens nach drei bis vier Jahren.
@@ -127,6 +127,11 @@ passiert, dem entspricht, was befohlen wurde.
 Zugführerin genauso wie für den Kreisbrandmeister im Führungsstab. Nur der Umfang
 der Lagefeststellung und die Zahl der Beteiligten wachsen mit der
 Führungsstufe.
+
+> [!info] In Firbrook *(Entwurf)*
+> - **Wer den Kreislauf führt:** Rückt ein Fahrzeug aus, die Gruppenführerin oder der Gruppenführer auf dem Fahrzeug; ab mehr als zwei Fahrzeugen der **C-Dienst**; bei größeren Bränden und Schadenslagen der **B-Dienst** (Wehrleitung); bei Großschadenslagen der **A-Dienst**. Einen Kreisbrandmeister gibt es nicht: Die Stadt ist kreisfrei. Welche Stufe wann führt, steht bei den Einsatzstichworten ([[Organisationsband_Feuerwehr#Einsatzstichworte|Organisationsband Feuerwehr, Kapitel 9]]).
+> - **Woraus die Lage kommt:** aus dem Einsatzstichwort der Leitstelle, aus den Objektplänen mit eigener Ausrückordnung (Seilbahn, Rennstrecke, Arena, Burg, Kathedrale, Kloster, Krankenhaus), aus den Rückmeldungen der Gruppenführer und aus der eigenen Erkundung. Fachberater ruft die Einsatzleitung über die Leitstelle.
+> - **Beispiel:** B 3, Kaminbrand in einem Haus der Altstadt. Es rücken ELW 1, HLF 20, TLF 20/40 und DLK aus; die Zugführerin mit C-Dienst kommt im Explorer EV direkt zur Einsatzstelle. Sie erkundet ums Haus, prüft die Aufstellfläche der DLK in der engen Gasse, beschließt und befiehlt. Nach wenigen Minuten folgt die erneute Lagefeststellung: Hält der Kamin, ist der Dachstuhl frei? Reicht das Stichwort nicht, fordert sie über die Leitstelle B 4 an; dann kommt der B-Dienst, übernimmt die Einsatzleitung, und der Kreislauf beginnt auf der höheren Stufe neu.
 
 ---
 
