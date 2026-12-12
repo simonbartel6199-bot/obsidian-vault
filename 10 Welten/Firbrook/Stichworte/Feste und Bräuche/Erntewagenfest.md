@@ -1,6 +1,5 @@
 ---
 typ: fest
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Erntewagen"]
 quelle: ["Geschichtsbuch", "Ortsband_Glenhaven", "Stadtbuch"]
@@ -21,7 +20,7 @@ Der Bauer Fraser MacIver aus dem Kessel bekränzt seinen ersten Erntewagen mit �
 - Zu großen Festen fahren Straßenbahn und Busse dichter, etwa zum Weihnachtsmarkt, zum Erntewagenfest und zum Turnier unter der Burg; in der Christnacht fahren die Bahnen zur Mette.
 
 ## Verbunden mit
-- [[Der Brotaufstand (1817)]] · [[Fraser MacIver]] · [[MacIverstraße]] · [[Candlewick]]
+- [[Der Brotaufstand (1817)]] · [[Fraser MacIver]] · [[MacIverstraße]]
 
 ## Fundstellen
 - [[Terminregister]]

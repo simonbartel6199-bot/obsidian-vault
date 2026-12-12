@@ -134,6 +134,7 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Terminkalender#Mai]]
 - [[Terminregister]]
   - [[Terminregister#Frühling]]
+  - [[Terminregister#Aus Buch der Menschen Firbrook · 2026-12-12]]
 - [[Themenband_Gesundheitsversorgung]]
   - [[Themenband_Gesundheitsversorgung#1 · Überblick]]
   - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

@@ -21111,6 +21111,66 @@
   "art": "zelle"
  },
  {
+  "name": "Wiebke Hansen-Feddersen",
+  "alter": 35,
+  "rolle": "Weihnachtsmärkte",
+  "text": "im Sommer · *(offen)* · *(offen)* · Buch der Menschen Firbrook · Zeitangabe · Markt",
+  "band": "Terminregister",
+  "abschnitt": "Aus Buch der Menschen Firbrook · 2026-12-12",
+  "kopf": [
+   "Terminregister *(Entwurf)*",
+   "6 · Neu gesammelt *(ungeprüft)*",
+   "Aus Buch der Menschen Firbrook · 2026-12-12"
+  ],
+  "zeile": 390,
+  "art": "zelle"
+ },
+ {
+  "name": "Jamie Walters",
+  "alter": 58,
+  "rolle": "Jahresversammlung der Bergwacht",
+  "text": "jedes Jahr · *(offen)* · *(offen)* · Buch der Menschen Firbrook · Zeitangabe · Versammlung",
+  "band": "Terminregister",
+  "abschnitt": "Aus Buch der Menschen Firbrook · 2026-12-12",
+  "kopf": [
+   "Terminregister *(Entwurf)*",
+   "6 · Neu gesammelt *(ungeprüft)*",
+   "Aus Buch der Menschen Firbrook · 2026-12-12"
+  ],
+  "zeile": 391,
+  "art": "zelle"
+ },
+ {
+  "name": "Udo Hagedorn",
+  "alter": 64,
+  "rolle": "Ratssitzung",
+  "text": "Anlass: vor jeder Ratssitzung die · *(offen)* · *(offen)* · Buch der Menschen Firbrook · Anlass · Versammlung",
+  "band": "Terminregister",
+  "abschnitt": "Aus Buch der Menschen Firbrook · 2026-12-12",
+  "kopf": [
+   "Terminregister *(Entwurf)*",
+   "6 · Neu gesammelt *(ungeprüft)*",
+   "Aus Buch der Menschen Firbrook · 2026-12-12"
+  ],
+  "zeile": 392,
+  "art": "zelle"
+ },
+ {
+  "name": "Dale Gallant",
+  "alter": 60,
+  "rolle": "Volksfest",
+  "text": "Anlass: nach jedem Volksfest über · *(offen)* · *(offen)* · Buch der Menschen Firbrook · Anlass · Fest",
+  "band": "Terminregister",
+  "abschnitt": "Aus Buch der Menschen Firbrook · 2026-12-12",
+  "kopf": [
+   "Terminregister *(Entwurf)*",
+   "6 · Neu gesammelt *(ungeprüft)*",
+   "Aus Buch der Menschen Firbrook · 2026-12-12"
+  ],
+  "zeile": 393,
+  "art": "zelle"
+ },
+ {
   "name": "Ardal Frey",
   "alter": 69,
   "rolle": "Schiedsmann",

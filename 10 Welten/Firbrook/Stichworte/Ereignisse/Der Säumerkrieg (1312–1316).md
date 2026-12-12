@@ -22,7 +22,7 @@ Säumerkrieg: Aufstand der Säumer und Bürger gegen den Fürsten und seine Ritt
 - Vier Jahre lang tragen die Säumer nichts mehr über die Pässe, außer für die Bürger der Stadt, die sich ihnen anschließen.
 
 ## Verbunden mit
-- Epoche: [[Das späte Mittelalter (Epoche)]] · [[Unterstadt]] · [[Pilgrims Pass]] · [[Salzpass]]
+- Epoche: [[Das späte Mittelalter (Epoche)]]
 - Personen: [[Angus]] · [[Fürst Rhodri]] · [[Guillaume]]
 
 ## Fundstellen

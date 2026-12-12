@@ -22,7 +22,7 @@ Der Raubritter vom Pilgrims Pass: Ein verarmter Ritter vom Kessel setzt sich in 
 - Im Frühjahr 1205 ziehen die Burgmannen der Stadt und die Ordensritter der Kommende zum ersten Mal gemeinsam gegen ihn.
 
 ## Verbunden mit
-- Epoche: [[Die Ritterfehden (Epoche)]] · [[Pilgrims Pass]]
+- Epoche: [[Die Ritterfehden (Epoche)]]
 - Personen: [[Lucterios]]
 
 ## Fundstellen

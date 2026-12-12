@@ -18,7 +18,7 @@ Lawinenwinter; Glenhaven ist zwei Wochen von der Stadt abgeschnitten
 - Alastair MacGlashan, der Leiter der Bergwacht, versorgt es mit seinen Leuten zu Fuß und mit dem Hubschrauber mit Brot, Medikamenten und Heizöl.
 
 ## Verbunden mit
-- Epoche: [[Die Gegenwart (Epoche)]] · [[Glenhaven]] · [[Bergwacht]]
+- Epoche: [[Die Gegenwart (Epoche)]]
 - Personen: [[Alastair MacGlashan]]
 
 ## Fundstellen

@@ -22,7 +22,7 @@ Die Hochzeit: Erste Ehe zwischen einem keltischen und einem normannischen Ritter
 - Seine Männer folgen ihm, nicht ohne zuvor die Tafel umzuwerfen.
 
 ## Verbunden mit
-- Epoche: [[Die Ritterfehden (Epoche)]] · [[Vorland]]
+- Epoche: [[Die Ritterfehden (Epoche)]]
 - Personen: [[Aelis]] · [[Néel]] · [[Segovesos]] · [[Waleran]]
 
 ## Fundstellen

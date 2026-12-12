@@ -20,7 +20,7 @@ Berggasthaus (Kategorie III); hier fand Gunnhild um 960 den halb erfrorenen Fion
 - Berggasthaus Salzpass und Pilgerhaus: an der Straße ein Vorplatz mit Mauer aus Feldstein; neben dem Haus ein kleiner Stall für Pferde und Maultiere im selben Stil.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Berggasthäuser (Gebirge)]] · [[Pilgrims Pass]] · [[Gunnhild]] · [[Fionnán]] · [[Iain Ashby]] · [[Berggasthaus Salzpass (Gebirge)]] · [[Berggasthaus Edelweißkopf (Gebirge)]]
+- [[Gebirge]] · [[Berggasthäuser (Gebirge)]] · [[Pilgrims Pass]] · [[Gunnhild]] · [[Fionnán]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

@@ -22,7 +22,7 @@ Der Brückenkrieg: Die Burgmannen verlangen an der Andekamsbrücke Zoll auch von
 - Über zwanzig Männer sterben, viele davon fallen in die Schlucht.
 
 ## Verbunden mit
-- Epoche: [[Die Ritterfehden (Epoche)]] · [[Vorland]]
+- Epoche: [[Die Ritterfehden (Epoche)]]
 - Personen: [[Geoffroi]] · [[Hamon]]
 
 ## Fundstellen

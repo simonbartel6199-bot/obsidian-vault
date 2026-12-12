@@ -21,7 +21,7 @@ Lawinenwinter; Gründung der Bergwacht; Bau der Lawinengalerien an den Pässen
 - An den Pässen baut die Stadt danach Lawinengalerien aus Beton und Stein.
 
 ## Verbunden mit
-- Epoche: [[Licht, Bahn und Berge (Epoche)]] · [[Bergwacht]]
+- Epoche: [[Licht, Bahn und Berge (Epoche)]]
 - Personen: [[Rory MacAskill]]
 
 ## Fundstellen

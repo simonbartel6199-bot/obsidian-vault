@@ -18,7 +18,7 @@ Das Hagelkorn: Ein Sturm aus Hagel und Schnee knickt das letzte Korn; Fürstin L
 - Im Jahr 540 lässt Litumara einen gemeinsamen Kornspeicher für alle drei Siedlungen bauen, aus Stein und mit drei Schlüsseln: einer für den Fürsten, einer für das Vorland und einer für den Kessel.
 
 ## Verbunden mit
-- Epoche: [[Brüder, Blüte und die dunklen Jahre (Epoche)]] · [[Vorland]]
+- Epoche: [[Brüder, Blüte und die dunklen Jahre (Epoche)]]
 - Personen: [[Cassicos]] · [[Fürstin Litumara]]
 
 ## Fundstellen

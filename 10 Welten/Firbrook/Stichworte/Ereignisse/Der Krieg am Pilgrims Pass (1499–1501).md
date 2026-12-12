@@ -22,7 +22,7 @@ Der Krieg am Pilgrims Pass: Der Fürst jenseits des Pilgrims Pass sperrt den Pas
 - Über sechzig Männer sterben an der Passhöhe und im Kessel.
 
 ## Verbunden mit
-- Epoche: [[Das späte Mittelalter (Epoche)]] · [[Pilgrims Pass]]
+- Epoche: [[Das späte Mittelalter (Epoche)]]
 - Personen: [[Fürst Emrys]] · [[Schwester Branwen]] · [[Tancrède]]
 
 ## Fundstellen

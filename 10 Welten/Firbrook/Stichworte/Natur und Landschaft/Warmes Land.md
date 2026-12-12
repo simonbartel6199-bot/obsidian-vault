@@ -1,6 +1,5 @@
 ---
 typ: landschaft
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Am Fonn Blàth"]
 liegt_in: ["[[Firglen]]", "[[Vorland]]"]
@@ -22,7 +21,7 @@ Hügelland vor der Enge · Süden vor dem Sonnenfenster, mit Neelville
 - Das tiefere Land vor der Enge, wo das Gras im Frühjahr Wochen früher grün wird und wo sie auf dem Weg hinauf und hinab rasten, heißt *Am Fonn Blàth*, das warme Land.
 
 ## Verbunden mit
-- [[Firglen]] · [[Vorland]] · [[Sonnenfenster]] · [[Neelville]]
+- [[Firglen]] · [[Vorland]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

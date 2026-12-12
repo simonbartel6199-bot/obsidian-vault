@@ -22,7 +22,7 @@ Gründung: Kelten überwintern im Tal und bleiben; erstes Dorf am Fuß des Burgh
 - Ollovicos geht mit zwei Männern zurück, um ein Pferd zu holen, das mit seiner Last im Schnee steckt; sie kommen nicht wieder.
 
 ## Verbunden mit
-- Epoche: [[Die Gründung (Epoche)]] · [[Firglen]] · [[Sonnenfenster]] · [[Salzpass]]
+- Epoche: [[Die Gründung (Epoche)]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]
