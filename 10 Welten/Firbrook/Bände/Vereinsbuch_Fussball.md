@@ -157,7 +157,7 @@ Grafik: `Trikot_Christmas_Firbrook_Athletic.svg`, Quelltext im Anhang „Grafikq
 
 ### Stadion
 
-Gebäudeführer ST-41, Maletstraße 2. Rund **37.700** Plätze mit Stehtribüne, **32.100** nur mit Sitzplätzen. Hier steht nur, was den Verein betrifft.
+Gebäudeführer ST-41, Maletstraße 2. Rund **37.700** Plätze mit Stehtribüne, **32.100** nur mit Sitzplätzen. Das Stadion gehört dem Firbrook Athletic 1900 e. V. *(Entwurf)* Hier steht nur, was den Verein betrifft.
 
 | Was | Wo | Für den Verein |
 |---|---|---|
