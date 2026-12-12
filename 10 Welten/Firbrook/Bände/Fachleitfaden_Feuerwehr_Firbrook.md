@@ -886,7 +886,7 @@ werden muss:
 > - **Handfunkgeräte** tragen den Rufnamen des Fahrzeugs mit .1 Fahrzeugführer, .2 Maschinist, .3 erster Trupp, .4 zweiter Trupp. Im Einsatzstellenfunk darf die Funktion genannt werden, etwa „Angriffstrupp HLF“.
 > - **Netz und Gruppen:** Mit der Leitstelle im Netzbetrieb (TMO) in der Rufgruppe der Feuerwehr Firbrook, bei größeren Lagen in einer eigenen Einsatzrufgruppe, angekündigt per Sammelruf. An der Einsatzstelle im Direktbetrieb (DMO), je Abschnitt eine Gruppe, festgelegt von der Einsatzleitung.
 > - **Status vor Sprache:** Die Fahrzeuge senden Status 1 bis 9 und 0 per Taste; die Leitstelle antwortet mit Kennbuchstaben, etwa J für die Sprechaufforderung.
-> - **Anrede am Funk:** *(offen)*
+> - **Anrede am Funk:** Am Funk wird geduzt, auch mit der Leitstelle; anders als in der FwDV 810 vorgesehen.
 > - **Draht:** Im Funkraum der Hauptwache stehen Funkplätze, Telefon und Fax; im ELW 1 eine Telefonanlage mit zwei Mobilfunkkarten.
 > - **Beispiel:** „Florian Firbrook 1/46-1 von Leitstelle — kommen.“ — „Hier Florian Firbrook 1/46-1.“ — „Neuer Einsatz: B 3, Kaminbrand, Altstadt.“ — „Verstanden, B 3, Altstadt — kommen.“ — „Ende.“ Danach drückt der Maschinist Status 3, an der Einsatzstelle Status 4.
 
