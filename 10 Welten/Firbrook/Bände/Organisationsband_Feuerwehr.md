@@ -663,7 +663,7 @@ Bei langen und großen Einsätzen kümmert sich der **Förderverein** um die Ang
 
 ### Umgangston
 
-**Sehr familiär und locker — im Einsatz professionell.** Alle duzen sich, von der Anwärterin bis zur Wehrleitung, und auch der Brandoberinspektor duzt und wird geduzt.
+**Sehr familiär und locker — im Einsatz professionell.** Alle duzen sich, von der Anwärterin bis zur Wehrleitung, und auch der Brandoberinspektor duzt und wird geduzt. Die Hierarchie ist bis zum B-Dienst flach. *(Entwurf)*
 
 **Spitznamen.** Nicht jeder hat einen; wer einen hat, hat ihn aus einem Wortspiel mit dem Namen, aus dem Aussehen, aus seiner Rolle oder aus einer Angewohnheit.
 
