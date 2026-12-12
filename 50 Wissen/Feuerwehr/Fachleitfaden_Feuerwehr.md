@@ -960,7 +960,7 @@ Rücknahme: „Leiter — Legt ab! Marsch! Halt! Ab! Auf!"
 ## 9 · Atemschutz (FwDV 7)
 
 **Mayday-Protokoll und Atemschutzüberwachung stehen bereits in Kapitel
-6.** Hier der Rest: wer Atemschutz tragen darf, wer wofür zuständig
+7.** Hier der Rest: wer Atemschutz tragen darf, wer wofür zuständig
 ist, welche Geräte es gibt, wie ausgebildet wird, die
 Einsatzgrundsätze, der Notsignalgeber, die Instandhaltung und der
 Gerätenachweis.

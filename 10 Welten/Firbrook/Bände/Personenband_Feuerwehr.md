@@ -107,9 +107,9 @@ Drehleiter, Wechsellader und Boot fahren nur, wer dafür eigens ausgebildet ist.
 
 ### Gerätewarte
 
-**Ilan Cohen (44), Gerätewart. Seit 1994 dabei, 32 Jahre, Stufe 1, AL·EX 015; Hauptlöschmeister, Truppführer, Maschinist, Motorkettensäge, Drehleiter.** Mittelgroß und schmal, längliches Gesicht mit Dreitagebart, früh ergrautes kurzes Haar, ruhige Hände. Hausmeister der Grundschule in Kirchacker, verheiratet, wohnt in Kirchacker. Erkennt jeden Schlauch an der Nummer und weiß, wer ihn zuletzt falsch aufgerollt hat.
+**Ilan Cohen (44), Gerätewart. Seit 1994 dabei, 32 Jahre, Stufe 1, AL·EX 015; Hauptlöschmeister, Truppführer, Maschinist, Motorkettensäge, Drehleiter, Atemschutzgerätewart *(Entwurf)*.** Mittelgroß und schmal, längliches Gesicht mit Dreitagebart, früh ergrautes kurzes Haar, ruhige Hände. Hausmeister der Grundschule in Kirchacker, verheiratet, wohnt in Kirchacker. Erkennt jeden Schlauch an der Nummer und weiß, wer ihn zuletzt falsch aufgerollt hat.
 
-**Svea Johansson-Berg (36), Gerätewartin. Seit 2010 dabei, 16 Jahre, mit 20, weil im Betrieb jemand fürs Gerät gesucht wurde, Stufe 1, AL·EX 019; Oberlöschmeisterin, Truppführerin, Maschinistin, Motorkettensäge, Bootsführerin.** Groß und kräftig, breites Gesicht mit kräftigen Brauen, kurze schwarz gefärbte Haare mit hellem Ansatz. Industriemechanikerin in Teilzeit im Umspannwerk, verheiratet, ein Kind, wohnt in Kirchacker. Klebt die Prüfplaketten so gerade, dass Cohen sie nachmisst.
+**Svea Johansson-Berg (36), Gerätewartin. Seit 2010 dabei, 16 Jahre, mit 20, weil im Betrieb jemand fürs Gerät gesucht wurde, Stufe 1, AL·EX 019; Oberlöschmeisterin, Truppführerin, Maschinistin, Motorkettensäge, Bootsführerin, Atemschutzgerätewartin *(Entwurf)*.** Groß und kräftig, breites Gesicht mit kräftigen Brauen, kurze schwarz gefärbte Haare mit hellem Ansatz. Industriemechanikerin in Teilzeit im Umspannwerk, verheiratet, ein Kind, wohnt in Kirchacker. Klebt die Prüfplaketten so gerade, dass Cohen sie nachmisst.
 
 ### Weitere im harten Kern
 
