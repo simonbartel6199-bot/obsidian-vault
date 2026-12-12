@@ -18,7 +18,7 @@
 | **Fläche** | Gemarkung rund 0,57 km², aus dem Nationalpark ausgenommen |
 | **Lage** | an der Passstraße Ost über Glenhaven, am Nordufer des Miner's Lake, ca. 1.500–1.560 m, im Bergwald; das alte Bergwerk östlich über der Passstraße auf ca. 1.700 m |
 | **Gründung** | in den 1870er-Jahren durch Cathal MacEachern und andere Rückkehrer aus Übersee; Name nach den Kerzen und Grubenlampen des ersten Winters |
-| **Gliederung** | die Main Street am See als Kern, die Häuser am Hang an der Terrassenstraße, das Bergwerk über der Passstraße |
+| **Gliederung** | die Main Street am See als Kern, die Häuser am Hang an der Cathal Street, das Bergwerk über der Passstraße |
 | **Anlageform** | Straßendorf an einer kurzen Main Street, dahinter Wohnhäuser am Hang |
 | **Anbindung** | Passbus Pilgrims Pass alle 2 Stunden, solange der Pass befahrbar ist, Haltestelle an der Einmündung der Main Street · Passstraße Ost hinunter nach Glenhaven |
 | **Zuständigkeiten** | Verwaltung durch die Stadt · Feuerwehr: Dorfwehr Candlewick im Feuerwehrhaus (GF BS-05) · Rettungsdienst durch die Malteser, NKTW am Ostende der Main Street · Rollende Praxis von Dr. Valérie Côté mittwochs nachmittags |
@@ -90,13 +90,13 @@ Ruth MacEachern, Lehrerin an der kleinen Schule des Orts, räumt mit ein paar al
 
 ## 3 · Struktur
 
-**Grundfigur.** Candlewick ist ein Straßendorf an einer kurzen Main Street von rund 260 m, die am Ostufer des Miner's Lake von der Passstraße Ost abzweigt und am Nordufer entlang nach Westen läuft, 8 m breit. In der Mitte weitet sie sich zu einem kleinen Platz mit dem Hotel am Seeufer. Am Westende läuft sie in einen Uferweg aus. Darüber führen eine steile Hanggasse und die Terrassenstraße (5 m) am Hang entlang; östlich über der Passstraße steigt der Bergwerksweg (4 m) zur Halde hinauf.
+**Grundfigur.** Candlewick ist ein Straßendorf an einer kurzen Main Street von rund 260 m, die am Ostufer des Miner's Lake von der Passstraße Ost abzweigt und am Nordufer entlang nach Westen läuft, 8 m breit. In der Mitte weitet sie sich zu einem kleinen Platz mit dem Hotel am Seeufer. Am Westende läuft sie in einen Uferweg aus. Darüber führen eine steile Hanggasse und die Cathal Street (5 m) am Hang entlang; östlich über der Passstraße steigt der Bergwerksweg (4 m) zur Halde hinauf.
 
 **Topografie.** Das Dorf liegt auf einem schmalen Streifen zwischen See und Bergwald, ca. 1.500–1.560 m hoch. Die Main Street liegt fast eben am Ufer, die Häuser am Hang stehen auf Feldsteinsockeln, die zum Tal hin bis 2 m hoch sind. Das Bergwerk liegt rund 150 m höher auf seiner Halde.
 
-**Bebauung.** 41 Häuser. An der Main Street rund 26, Wand an Wand und im Wechsel: bunte Holzhäuser mit Scheinfassade und Geschäftshäuser aus rotem, gelbem und ockerfarbenem Backstein, mit Vordächern, Galerien und Gehwegen aus Holzbohlen. Am Hang rund 15 frei stehende Wohnhäuser der Bergleute mit Veranda zum See. Dazu Kirche (1881) an der Terrassenstraße, Hotel mit Saloon-Bar (1880) am Platz, Feuerwehrhaus (1893) an der Einmündung, General Store mit Post und Café am Platz und das alte Bergwerk über der Passstraße. *(Einzelheiten: Gebäudeführer BS-01 bis BS-05.)*
+**Bebauung.** 41 Häuser. An der Main Street rund 26, Wand an Wand und im Wechsel: bunte Holzhäuser mit Scheinfassade und Geschäftshäuser aus rotem, gelbem und ockerfarbenem Backstein, mit Vordächern, Galerien und Gehwegen aus Holzbohlen. Am Hang rund 15 frei stehende Wohnhäuser der Bergleute mit Veranda zum See. Dazu Kirche (1881) an der Cathal Street, Hotel mit Saloon-Bar (1880) am Platz, Feuerwehrhaus (1893) an der Einmündung, General Store mit Post und Café am Platz und das alte Bergwerk über der Passstraße. *(Einzelheiten: Gebäudeführer BS-01 bis BS-05.)*
 
-**Erschließung.** Die Main Street ist geschottert und im Winter fest geräumt, gestreut wird mit Splitt; Hanggasse und Wege am Hang haben Stufen aus Stein, wo es steil wird. An der Main Street Laternen auf gusseisernen Säulen, am Hang Wandlaternen an den Häusern. Im Winter gehen die Leute unter den Vordächern auf den Bohlenwegen durch den Ort.
+**Erschließung.** Die Main Street ist geschottert und im Winter fest geräumt, gestreut wird mit Splitt; Miners' Step und Wege am Hang haben Stufen aus Stein, wo es steil wird. An der Main Street Laternen auf gusseisernen Säulen, am Hang Wandlaternen an den Häusern. Im Winter gehen die Leute unter den Vordächern auf den Bohlenwegen durch den Ort.
 
 **Straßen.**
 
@@ -114,7 +114,7 @@ Ruth MacEachern, Lehrerin an der kleinen Schule des Orts, räumt mit ein paar al
 | Teilgebiet | Was dort ist |
 |---|---|
 | **Main Street** | die Häuserzeile am See mit Platz, Hotel, General Store, Feuerwehrhaus, NKTW und Haltestelle des Passbusses |
-| **Hang** | Terrassenstraße und Hanggasse mit den Wohnhäusern der Bergleute und der Kirche |
+| **Hang** | Cathal Street und Miners' Step mit den Wohnhäusern der Bergleute und der Kirche |
 | **Bergwerk** | Halde mit Förderturm, Maschinenhaus, Zechenhaus mit Museum und Mundloch über der Passstraße |
 
 **An der Main Street lebt man vorn, am Hang mit Blick.** An der Main Street stehen die Häuser dicht, unten Laden oder Werkstatt, oben die Wohnung mit Galerie zur Straße. Am Hang stehen sie frei in gestuften Gärten, jede Veranda zum See. Oben am Bergwerk wohnt niemand.
@@ -139,7 +139,7 @@ Ruth MacEachern, Lehrerin an der kleinen Schule des Orts, räumt mit ein paar al
 | Einrichtung | Wo | Leitung |
 |---|---|---|
 | Rathaus der Ortsgemeinde im Obergeschoss des General Store, Sprechstunde der Stadt am ersten Mittwoch im Monat von 9 bis 12 Uhr | Main Street, Platz | Ortsbürgermeister Gethin Rowlands (58), fraktionslos; Rat mit 6 gewählten Mitgliedern |
-| evangelische Kirche | Terrassenstraße (GF BS-03) | Pastorin Rhian Prosser (44) |
+| evangelische Kirche | Cathal Street 5 (GF BS-03) | Pastorin Rhian Prosser (44) |
 | General Store mit Post und Café | Main Street, Platz (GF BS-01) | Tegan Hynes (39) |
 | Geldautomat der Sparkasse Firglen im General Store; Beratung durch die Hauptstelle mittwochs vormittags | Main Street, Platz (GF BS-01) | Sparkasse Firglen |
 | Hotel mit Saloon-Bar und Zimmern | Main Street, Platz am Seeufer (GF BS-04) | Megan Sutherland (51) |

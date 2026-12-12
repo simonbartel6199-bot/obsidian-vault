@@ -22,7 +22,7 @@ Candlewick wurde von den Enkeln der Ausgewanderten von 1817 gegründet, hoch obe
 - Fläche: Gemarkung rund 0,57 km², aus dem Nationalpark ausgenommen
 - Lage: an der Passstraße Ost über Glenhaven, am Nordufer des Miner's Lake, ca. 1.500–1.560 m, im Bergwald; das alte Bergwerk östlich über der Passstraße auf ca. 1.700 m
 - Gründung: in den 1870er-Jahren durch Cathal MacEachern und andere Rückkehrer aus Übersee
-- Gliederung: die Main Street am See als Kern, die Häuser am Hang an der Terrassenstraße, das Bergwerk über der Passstraße
+- Gliederung: die Main Street am See als Kern, die Häuser am Hang an der Cathal Street, das Bergwerk über der Passstraße
 - Anlageform: Straßendorf an einer kurzen Main Street, dahinter Wohnhäuser am Hang
 
 ## Verbunden mit

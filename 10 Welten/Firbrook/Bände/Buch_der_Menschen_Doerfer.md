@@ -296,11 +296,11 @@ Hynes nimmt die Bestellungen an, Hogan trägt sie den Hang hinauf, Stollen backt
 
 ### Hang
 
-*Terrassenstraße und Hanggasse mit den Bergmannshäusern und der Kirche*
+*Cathal Street und Miners' Step mit den Bergmannshäusern und der Kirche*
 
 **Rainer Zufall (55), Ranger im Nationalpark** — betreut den Bergwald um den Miner's Lake und die Wanderwege zum Pilgrims Pass. Wohnt im obersten Haus am Hang, von dessen Veranda er den ganzen See sieht. Findet jeden verirrten Wanderer am Pilgrims Pass, meist bevor ihn jemand vermisst; er besteht darauf, das sei reiner Zufall, und keiner weiß, ob er es ernst meint. Im Advent mit einem Stand auf dem kleinen Markt am Fenwick Square.
 
-**Morag Cameron (72), Witwe** — wohnt im ältesten Bergmannshaus an der Terrassenstraße und hält den Schlüssel zur Kirche. Putzt vor der Mettenschicht die Tafel mit den elf Namen neben dem Altar mit einem eigenen Tuch, das sonst nie benutzt wird.
+**Morag Cameron (72), Witwe** — wohnt im ältesten Bergmannshaus an der Cathal Street und hält den Schlüssel zur Kirche. Putzt vor der Mettenschicht die Tafel mit den elf Namen neben dem Altar mit einem eigenen Tuch, das sonst nie benutzt wird.
 
 **Glynis Lloyd (67), Organistin** — spielt die kleine Orgel der Holzkirche und im Advent im Stollen auf einem Harmonium, das die Männer vom Grubenverein jedes Jahr hinauftragen. Übt bei offenem Fenster, und am Hang singt mit, wer will.
 
@@ -310,7 +310,7 @@ Hynes nimmt die Bestellungen an, Hogan trägt sie den Hang hinauf, Stollen backt
 
 **Fraser Menzies (41), Elektriker** — hält die Leitungen im Dorf, die Lichter am Förderturm und die Pumpe im Stollen in Gang. Hängt im Advent den Schwibbogen über das Mundloch und prüft ihn dreimal.
 
-**Alasdair Ross (50), Holzfäller** — arbeitet für den Nationalpark im Bergwald und räumt im Winter mit dem Traktor die Terrassenstraße. Spielt in der Saloon-Bar am Freitag Fiddle, die Lieder, die seine Familie aus Übersee mitgebracht hat.
+**Alasdair Ross (50), Holzfäller** — arbeitet für den Nationalpark im Bergwald und räumt im Winter mit dem Traktor die Cathal Street. Spielt in der Saloon-Bar am Freitag Fiddle, die Lieder, die seine Familie aus Übersee mitgebracht hat.
 
 **Ffion Jenkins (25), Studentin** — studiert Handschriftenkunde an der Isla-Hochschule und fährt jeden Tag mit Passbus und Straßenbahn hinunter. Schreibt ihre Abschlussarbeit über die Sprache der Rückkehrer und fragt dafür jeden Alten im Dorf aus.
 

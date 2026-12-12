@@ -18,11 +18,11 @@ tags: [firbrook, stichwort, person, entwurf]
 72 Jahre · Witwe · Hang · Candlewick
 
 ## Stichworte
-- wohnt im ältesten Bergmannshaus an der Terrassenstraße und hält den Schlüssel zur Kirche
+- wohnt im ältesten Bergmannshaus an der Cathal Street und hält den Schlüssel zur Kirche
 - Putzt vor der Mettenschicht die Tafel mit den elf Namen neben dem Altar mit einem eigenen Tuch, das sonst nie benutzt wird
 
 ## Verbunden mit
-- [[Candlewick]] · [[Ffion Jenkins]] · [[Glynis Lloyd]] · [[Wilf Coates]] · [[Mettenschicht]]
+- [[Candlewick]] · [[Ffion Jenkins]] · [[Glynis Lloyd]] · [[Wilf Coates]] · [[Cathal Street]] · [[Mettenschicht]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hang]]

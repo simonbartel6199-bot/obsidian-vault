@@ -18,11 +18,11 @@ tags: [firbrook, stichwort, person, entwurf]
 50 Jahre · Holzfäller · Hang · Candlewick
 
 ## Stichworte
-- arbeitet für den Nationalpark im Bergwald und räumt im Winter mit dem Traktor die Terrassenstraße
+- arbeitet für den Nationalpark im Bergwald und räumt im Winter mit dem Traktor die Cathal Street
 - Spielt in der Saloon-Bar am Freitag Fiddle, die Lieder, die seine Familie aus Übersee mitgebracht hat
 
 ## Verbunden mit
-- [[Candlewick]] · [[Rainer Zufall]] · [[Nationalpark]]
+- [[Candlewick]] · [[Rainer Zufall]] · [[Nationalpark]] · [[Cathal Street]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hang]]

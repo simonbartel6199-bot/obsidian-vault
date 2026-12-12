@@ -23,9 +23,14 @@ Terrassenstraße am Hang, 5 m
 
 ## Fundstellen
 - [[Ortsband_Candlewick]]
+  - [[Ortsband_Candlewick#1 · Überblick]]
   - [[Ortsband_Candlewick#3 · Struktur]]
+  - [[Ortsband_Candlewick#Was das Dorf selbst hat]]
   - [[Ortsband_Candlewick#Adressen]]
+- [[Buch_der_Menschen_Doerfer]]
+  - [[Buch_der_Menschen_Doerfer#Hang]]
 - [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#BS-01 · Candlewick am Miner's Lake · E]]
   - [[Gebaeudefuehrer#BS-03 · Kirche · C]]
 - [[Terminkalender]]
   - [[Terminkalender#Laufend]]

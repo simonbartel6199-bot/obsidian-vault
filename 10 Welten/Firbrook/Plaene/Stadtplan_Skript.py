@@ -5199,7 +5199,7 @@ print("NEELVILLE Kita Mitte", np.round(np.asarray(_kita).mean(0)).tolist(), "Ang
 _m1 = _ms[int(len(_ms) * 0.3)]; txt(_m1[0], _m1[1] + 12, "Main Street", 9, P["schrift"], italic=True)
 _bp = np.asarray(_BPLATZ, float).mean(0); txt(_bp[0], _bp[1] + 2, "Fenwick Square", 5, P["schrift"], italic=True)
 _t1 = _tr[len(_tr) // 2]; txt(_t1[0], _t1[1] - 5, "Cathal Street", 7, P["schrift"], italic=True)
-_h1 = _hg2[len(_hg2) // 2]; w(f'<text x="0" y="0" transform="translate({_h1[0] + 6:.0f},{_h1[1]:.0f}) rotate(-90)" font-family="Georgia, serif" font-size="6" fill="{P["schrift"]}" text-anchor="middle" font-style="italic" stroke="{P["papier"]}" stroke-width="0.8" paint-order="stroke">Miners&#39; Steps</text>')
+_h1 = _hg2[len(_hg2) // 2]; w(f'<text x="0" y="0" transform="translate({_h1[0] + 6:.0f},{_h1[1]:.0f}) rotate(-90)" font-family="Georgia, serif" font-size="6" fill="{P["schrift"]}" text-anchor="middle" font-style="italic" stroke="{P["papier"]}" stroke-width="0.8" paint-order="stroke">Miners&#39; Step</text>')
 _b1 = _BWEG[len(_BWEG) // 2]; txt(_b1[0] + 8, _b1[1], "Glück-auf-Weg", 7, P["schrift"], italic=True, anchor="start")
 _u1 = _UFERW[len(_UFERW) // 2]; txt(_u1[0], _u1[1] - 5, "Lakeshore Walk", 6, P["schrift"], italic=True)
 

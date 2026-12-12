@@ -4669,7 +4669,7 @@ Stufe C: 4 · Stufe E: 1 · zusammen 5 Einträge.
 
 ### BS-01 · Candlewick am Miner's Lake · **E**
 
-*Baujahre 1874–1895 · Bergbaustadt amerikanischer Art um 1880, viktorianische Main Street mit Holzhäusern und Backsteinblöcken, dahinter Holzhäuser am Hang · Candlewick an der Passstraße Ost, Nordufer des Miner's Lake, ca. 1.500–1.560 m · Adressen an Main Street und Terrassenstraße*
+*Baujahre 1874–1895 · Bergbaustadt amerikanischer Art um 1880, viktorianische Main Street mit Holzhäusern und Backsteinblöcken, dahinter Holzhäuser am Hang · Candlewick an der Passstraße Ost, Nordufer des Miner's Lake, ca. 1.500–1.560 m · Adressen an Main Street und Cathal Street*
 
 **Geschichte**
 - **1870er · Die Rückkehrer:** Cathal MacEachern bringt den Korb mit der Erde zurück und kauft mit anderen Rückkehrern das Land am Miner's Lake; sie bauen so, wie sie es in Übersee gelernt haben.
@@ -4761,7 +4761,7 @@ Im Obergeschoss Erkerfenster mit drei Seiten, an Giebeln und Vordächern Laubsä
 
 ### BS-03 · Kirche · **C**
 
-*Baujahr 1881 · Holzkirche der Bergbaustädte im Carpenter Gothic · Candlewick, an der Terrassenstraße über der Main Street · Cathal Street 5*
+*Baujahr 1881 · Holzkirche der Bergbaustädte im Carpenter Gothic · Candlewick, am Hang über der Main Street · Cathal Street 5*
 
 **Adresse:** Cathal Street 5
 
