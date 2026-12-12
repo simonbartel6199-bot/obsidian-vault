@@ -2,7 +2,7 @@
 typ: straße
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
-aliases: ["Entwurf"]
+aliases: []
 liegt_in: ["[[Klosterbrunn]]"]
 quelle: ["Viertelband_Nordwest"]
 tags: [firbrook, stichwort, straße, entwurf]

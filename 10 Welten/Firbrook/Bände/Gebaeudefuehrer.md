@@ -2520,7 +2520,7 @@ Innen Notenpulte aus Gusseisen und eine Holzdecke in Blau mit goldenen Sternen.
 - **1960er · Die Kurdirektion:** Gillian Talbot holt neben den Kurgästen auch die Wintergäste ins Tal.
 - **Heute:** Trinkkuren, Bäder und Konzerte; im Kurhaus der große Saal mit rund **600** Plätzen in Parkett und Rang für Konzerte, Theatergastspiele und den Neujahrsempfang der Stadt; Kurdirektorin ist Mirren Hargreaves.
 
-**Lage.** Die drei Bauten im Park stehen um die Mittelachse: das Kurhaus am Südende der Achse mit der Front nach Norden, die Trinkhalle an der Westseite, offen nach Osten, das Badehaus an der Ostseite am Osttor, mit dem Portikus nach Osten zur Stadt. Das Brunnenhaus steht rund 4,8 km vor dem Park am Ende des Bannasteigs, am Fuß des Hangs neben den Mauerresten des ersten Klosters. *(Entwurf)*
+**Lage.** Die drei Bauten im Park stehen um die Mittelachse: das Kurhaus am Südende der Achse mit der Front nach Norden, die Trinkhalle an der Westseite, offen nach Osten, das Badehaus an der Ostseite am Osttor, mit dem Portikus nach Osten zur Stadt. Das Brunnenhaus steht rund 4,8 km vor dem Park am Ende des Bannasteigs, am Fuß des Hangs neben den Mauerresten des ersten Klosters.
 
 | Bau | Grundfläche | Höhe | Lage im Park |
 |---|---|---|---|

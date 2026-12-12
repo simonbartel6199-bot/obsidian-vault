@@ -41,7 +41,7 @@ Hirten treiben das Vieh auf die Almen und finden am Hang über dem späteren Klo
 ### Um 990 · Das Kloster am Hang
 
 Nach dem Wandermönch, der sich um 960 an der Quelle niederließ, gründen die Mönche um 990 ihr Kloster oben am Hang, die Zelle des Fionnán.
-> **Was das bedeutet:** Die Mauerreste des ersten Klosters liegen bis heute unter der Klosteralm am Fuß des Hangs, gleich neben dem Brunnenhaus an der Quelle; von ihnen hat der Stadtteil seinen Namen. *(Entwurf)*
+> **Was das bedeutet:** Die Mauerreste des ersten Klosters liegen bis heute unter der Klosteralm am Fuß des Hangs, gleich neben dem Brunnenhaus an der Quelle; von ihnen hat der Stadtteil seinen Namen.
 
 ### Weihnachten 1094 · Die Lawine
 
@@ -161,7 +161,7 @@ Zusammen rund **39,3 km** in **141** Stücken, ohne lose Enden.
 | **Mönchsufer** | der Uferweg am Kanal vom Rhiannonring bis an den Stadtrand, 5 m, ca. 1,7 km, mit **sechs** kleinen Brücken und der niedrigen Mauer von 1927 | den Mönchen, deren Mühle hier stand |
 | **Pembertonweg** | die Wohnstraße zwischen Kloster und Kanal mit den ersten Cottages von 1840 | Reginald Pemberton, der die ersten Cottages baute |
 | **Lovels Garten** | der kleine Platz vor dem Badehaus am Kurpark | Osian Lovel, dem Badearzt |
-| **Bannasteig** *(Entwurf)* | der Fußweg von der Kurstraße gegenüber dem Kurhotel durch die Felder zum Brunnenhaus an der Quelle, 3 m, Kies, ca. 4,8 km | Banna, die um 400 v. Chr. die Quelle fasste |
+| **Bannasteig** | der Fußweg von der Kurstraße gegenüber dem Kurhotel durch die Felder zum Brunnenhaus an der Quelle, 3 m, Kies, ca. 4,8 km | Banna, die um 400 v. Chr. die Quelle fasste |
 
 Die übrigen Wohnstraßen, rund **130** Stücke mit zusammen rund **31,6 km**, 6 m breit, leicht geschwungen im Raster parallel zum Kanal, bilden **45** Straßen. Die längeren tragen die Namen von Menschen aus der Geschichte von Klosterbrunn, die übrigen die Namen von Heil- und Klosterkräutern, wie sie im Klostergarten wachsen.
 
@@ -221,7 +221,7 @@ Am Südende der Lindenallee das Kurhaus mit Kuppel und Figur auf rund **34 m**, 
 
 ### Das Brunnenhaus an der Quelle
 
-Am Fuß des Hangs, hinter den Feldern rund **5 km** vor der Stadt, steht über der heiligen Quelle neben den Mauerresten des ersten Klosters das runde Brunnenhaus, Ø **8 m**, rund **9 m** hoch. Von der Stadt aus ist es ein heller Punkt vor dem Wald am Hang; wer hinausgeht, trinkt aus dem Becken, das Banna fasste. *(Entwurf)*
+Am Fuß des Hangs, hinter den Feldern rund **5 km** vor der Stadt, steht über der heiligen Quelle neben den Mauerresten des ersten Klosters das runde Brunnenhaus, Ø **8 m**, rund **9 m** hoch. Von der Stadt aus ist es ein heller Punkt vor dem Wald am Hang; wer hinausgeht, trinkt aus dem Becken, das Banna fasste.
 → Gebäudeführer ST-59
 
 ### Die Friedhofskapelle
@@ -273,7 +273,7 @@ Vom **Vierungsturm des Klosters**: Einmal im Monat führt ein Bruder Gäste übe
 
 **Bäume an den Straßen.** Am **Aubry-Ring** stehen in Klosterbrunn **Winterlinden** der Sorte *Greenspire*, als Gegenstück zur Lindenallee im Kurpark und zu den Linden am Friedhof: schmal, stadtklimafest, gut auf Kalk, in Listen der Städte als „gut geeignet“ für Straßen geführt; im Juni duftet der ganze Ring nach Lindenblüte. An **Islastraße, Ó-Ceallaigh-Straße und Haworthstraße** stehen ebenfalls Linden, am **Fionnánring** keine, dort grenzen die Felder an. Die Wohnstraßen haben keine Straßenbäume, dafür die Obstbäume der Vorgärten; am **Mönchsufer** Weiden am Wasser.
 
-**Am Rand.** Hinter dem Fionnánring beginnen die Felder bis an den Hang; der **Bannasteig**, nach Banna, die um 400 v. Chr. die Quelle fasste, führt rund **4,8 km** durch die Felder hinauf zum **Brunnenhaus an der Quelle**. *(Entwurf)*
+**Am Rand.** Hinter dem Fionnánring beginnen die Felder bis an den Hang; der **Bannasteig**, nach Banna, die um 400 v. Chr. die Quelle fasste, führt rund **4,8 km** durch die Felder hinauf zum **Brunnenhaus an der Quelle**.
 
 **Wohin man ins Freie geht.** In den Kurpark, am Mönchsufer entlang, auf die Wiesen, sonntags hinauf zur Quelle; über den Kanal in die Fischerwiek und an den Wiekenahorn.
 
@@ -618,4 +618,4 @@ Im Osten jenseits der Ategnatastraße, mit der Linie 1 an der Grenze. **Gute Nac
 
 ### Nach Westen und Norden: das Außengebiet und die Quelle
 
-Hinter dem Fionnánring liegen die Felder bis an den Hang; davor der Kurpark mit Kuranlage und Kurhotel, am Westrand die Luftrettung. **Alt und heilig:** Der Bannasteig führt durch die Felder hinauf zum Brunnenhaus an der Quelle, an der alles begann; gleich daneben liegen die Mauerreste des ersten Klosters. *(Entwurf)* Wer in Klosterbrunn etwas zu bedenken hat, geht hinauf.
+Hinter dem Fionnánring liegen die Felder bis an den Hang; davor der Kurpark mit Kuranlage und Kurhotel, am Westrand die Luftrettung. **Alt und heilig:** Der Bannasteig führt durch die Felder hinauf zum Brunnenhaus an der Quelle, an der alles begann; gleich daneben liegen die Mauerreste des ersten Klosters. Wer in Klosterbrunn etwas zu bedenken hat, geht hinauf.
