@@ -77,7 +77,7 @@ Die Tore der Hauptwache lassen **3,5 m** Breite und **4,0 m** Höhe frei, die St
 
 **Maße und Massen.** **6,84 × 2,04 × 2,75 m** über Dachaufbau, Radstand **4,49 m**, Bodenfreiheit **195 mm**. Leergewicht mit Ausbau rund **3,2 t**, zulässige Gesamtmasse **3.500 kg** — fahrbar mit der Fahrerlaubnis Klasse B.
 
-**Kabine.** Fahrerhaus mit zwei Sitzen, Besatzung im Regelfall **0/2**: der Fahrer, zugleich Führungsassistent, und ein Führungsassistent; an der Einsatzstelle arbeiten sie an den zwei Arbeitsplätzen im Aufbau. Die Einsatzleitung kommt mit dem Kommandowagen und steigt an der Einsatzstelle zu (Organisationsband, Kapitel 3). *(Entwurf)*
+**Kabine.** Fahrerhaus mit zwei Sitzen, Besatzung im Regelfall **0/2**: der Fahrer, zugleich Führungsassistent, und ein Führungsassistent; an der Einsatzstelle arbeiten sie an den zwei Arbeitsplätzen im Aufbau. Die Einsatzleitung kommt mit dem Kommandowagen und steigt an der Einsatzstelle zu (Organisationsband, Kapitel 3).
 
 **Aufbau.** Ausbau durch **Schäfer** im Kastenwagen. Fahrerraum mit Digitalfunkgerät mit Freisprecheinrichtung und Navigation. Im Laderaum **zwei Arbeitsplätze** quer zur Fahrtrichtung, je zwei 22-Zoll-Bildschirme am Fahrzeugrechner und zwei 15,6-Zoll-Touchmonitore für Funk, Telefonie und Kurzzeitaufzeichnung; getrenntes Büro- und Funknetz, Router, Multifunktionsdrucker DIN A4. Im Heck Fächer für Lagekarten, Führungsmittel, Warnkleidung und den Drohnenkoffer.
 

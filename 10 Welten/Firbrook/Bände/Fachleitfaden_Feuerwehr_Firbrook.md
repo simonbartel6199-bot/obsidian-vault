@@ -128,7 +128,7 @@ Zugführerin genauso wie für den Kreisbrandmeister im Führungsstab. Nur der Um
 der Lagefeststellung und die Zahl der Beteiligten wachsen mit der
 Führungsstufe.
 
-> [!info] In Firbrook *(Entwurf)*
+> [!info] In Firbrook
 > - **Wer den Kreislauf führt:** Rückt ein Fahrzeug aus, die Gruppenführerin oder der Gruppenführer auf dem Fahrzeug; ab mehr als zwei Fahrzeugen der **C-Dienst**; bei größeren Bränden und Schadenslagen der **B-Dienst** (Wehrleitung); bei Großschadenslagen der **A-Dienst**. Einen Kreisbrandmeister gibt es nicht: Die Stadt ist kreisfrei. Welche Stufe wann führt, steht bei den Einsatzstichworten ([[Organisationsband_Feuerwehr#Einsatzstichworte|Organisationsband Feuerwehr, Kapitel 9]]).
 > - **Woraus die Lage kommt:** aus dem Einsatzstichwort der Leitstelle, aus den Objektplänen mit eigener Ausrückordnung (Seilbahn, Rennstrecke, Arena, Burg, Kathedrale, Kloster, Krankenhaus), aus den Rückmeldungen der Gruppenführer und aus der eigenen Erkundung. Fachberater ruft die Einsatzleitung über die Leitstelle.
 > - **Beispiel:** B 3, Kaminbrand in einem Haus der Altstadt. Es rücken ELW 1, HLF 20, TLF 20/40 und DLK aus; die Zugführerin mit C-Dienst kommt im Explorer EV direkt zur Einsatzstelle. Sie erkundet ums Haus, prüft die Aufstellfläche der DLK in der engen Gasse, beschließt und befiehlt. Nach wenigen Minuten folgt die erneute Lagefeststellung: Hält der Kamin, ist der Dachstuhl frei? Reicht das Stichwort nicht, fordert sie über die Leitstelle B 4 an; dann kommt der B-Dienst, übernimmt die Einsatzleitung, und der Kreislauf beginnt auf der höheren Stufe neu.
@@ -167,6 +167,20 @@ Leitstelle.
 **Die Führungsebene darf nicht übersprungen werden** — ein Gruppenführer
 meldet nicht direkt an den Kreisbrandmeister vorbei an seinem Zugführer,
 außer in echten Ausnahmefällen, und muss das dann sofort nachmelden.
+
+> [!info] In Firbrook *(Entwurf)*
+> - **Eigene Alarmstufen 1 bis 5 hat die Stadt nicht.** Die Stufe ist das Einsatzstichwort; reicht es nicht, fordert die Einsatzleitung über die Leitstelle eine **Alarmstufenerhöhung** auf ein höheres Stichwort an, etwa von B 3 auf B 4 ([[Organisationsband_Feuerwehr#Einsatzstichworte|Organisationsband Feuerwehr, Kapitel 9]]).
+> - **Stichwort und Führungsstufe:**
+>
+> | Stichworte | Wer führt | Führungsunterstützung | Führungsstufe |
+> |---|---|---|---|
+> | B 1, TH 1, TH 3 | Gruppenführer auf dem Fahrzeug | keine | A |
+> | B 2, B 3, B Wald, TH 2, TH 4, TH Person im Wasser | C-Dienst | ELW 1 mit zwei Führungsassistenten | B |
+> | B 4, TH 5/6, TH Unwetter, TH Hochwasser, TH U Chemie, S MANV | B-Dienst | ELW 1 mit zwei Führungsassistenten | B |
+> | B 5, Großschadenslage | B-Dienst, dazu der A-Dienst | ELW 1; Amt 37 beruft im Rathaus den **Verwaltungsstab** unter der Bürgermeisterin ein | *(offen)* |
+>
+> - **Die Einsatzleitung bleibt bei der Feuerwehr**, auch wenn der Verwaltungsstab tagt; er übernimmt alles, was am Einsatz hängt ([[Organisationsband_Stadtverwaltung]]).
+> - **Der Dienstweg** läuft vom Trupp über die Gruppenführung zum C-Dienst, zum B-Dienst und zum A-Dienst. Einen Kreisbrandmeister gibt es nicht.
 
 ### Führungsfunktion bei der Freiwilligen Wehr
 
@@ -230,6 +244,13 @@ eigene Sammelalarmierung alarmiert.
 **Warum das für Geschichten nützlich ist:** Wer „B-Dienst hat", ist eine Woche lang
 jederzeit erreichbar, schläft mit dem Melder am Bett und fährt zu jedem größeren Einsatz —
 unabhängig davon, ob die eigene Abteilung gerade Dienst hat.
+
+> [!info] In Firbrook *(Entwurf)*
+> - **A-Dienst:** **Kofi Lindqvist**, Brandoberinspektor und Leiter des Amtes 37 Brand- und Katastrophenschutz, Büro im Rathaus; immer im Dienst, ohne Vertretung auf dem Papier. Er kommt bei Großschadenslagen und wenn Verwaltung, Presse oder Stadt gefragt sind; abgeholt mit einem Pool-Kommandowagen. Fehlt er, ist der B-Dienst der übergeordnete Einsatzleiter.
+> - **B-Dienst:** die Wehrleitung, **Ivy Cormier**, Vertretung **Rhys Okafor**; immer im Dienst, KdoW Ranger Wildtrak.
+> - **C-Dienst:** eine der fünf Zugführerinnen und Zugführer der Hauptwache im **Wochenwechsel** (Mateo Gallagher, Ylva Brennan, Noa Petrović, Linus Haddad, Céline Marchand); der KdoW Explorer EV wird mit der Woche übergeben. Er kommt zu jedem Einsatz mit mehr als zwei Fahrzeugen.
+> - **Einen D-Dienst und einen EvD gibt es nicht.** Alle Führungsdienste außer dem A-Dienst sind Ehrenamtliche mit Meldeempfänger; sie fahren mit dem Kommandowagen direkt zur Einsatzstelle, der ELW 1 kommt mit den Führungsassistenten von der Hauptwache.
+> - Wer was führt und mit welchem Fahrzeug: [[Organisationsband_Feuerwehr#Führungsdienste|Organisationsband Feuerwehr, Kapitel 3]]; die Personen: [[Personenband_Feuerwehr]].
 
 ---
 
