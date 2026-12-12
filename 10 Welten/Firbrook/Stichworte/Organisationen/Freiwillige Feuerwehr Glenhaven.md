@@ -51,4 +51,5 @@ Eigene Freiwillige Feuerwehr des Dorfs Glenhaven.
   - [[Organisationsband_Feuerwehr#2013 · Die Mure im Kessel]]
   - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]
   - [[Organisationsband_Feuerwehr#Wiederkehrende Termine]]
+  - [[Organisationsband_Feuerwehr#Funk]]
   - [[Organisationsband_Feuerwehr#Die Dorfwehren]]

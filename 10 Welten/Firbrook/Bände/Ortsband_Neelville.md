@@ -202,6 +202,7 @@ Neelville hat eine **eigene Freiwillige Feuerwehr** mit eigenem Feuerwehrhaus am
 | Feld | Angabe |
 |---|---|
 | **Aktive** | rund 24; im Alltag rückt das LF mit einer Staffel aus |
+| **Funkrufnamen** | Florian Firbrook 4/43-1 (LF 16-TS); Wehrführer 4/91-1 *(Entwurf)* |
 | **Leitung** | Wehrführer Leif Ohrt (58), Stellvertreterin Freya Wiese (35), Gerätewart Lars Detlefsen (47) |
 | **Übung** | jeden zweiten Montag ab 19:30 im Feuerwehrhaus; einmal im Jahr die gemeinsame Übung Vegetationsbrand mit Stadt und Dorfwehren |
 

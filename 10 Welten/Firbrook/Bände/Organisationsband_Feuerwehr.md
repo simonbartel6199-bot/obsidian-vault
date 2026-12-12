@@ -744,7 +744,59 @@ Am HLF 20 gilt das Muster für alle: Die Bergsilhouette beginnt an der Tür der 
 | LF 20 KatS Magirus | 1/48-1 | | | |
 | LF 20 KatS Ziegler | 1/48-2 | | | |
 
-**Abrollbehälter** haben keinen Funkrufnamen; sie heißen nach ihrem Kürzel, etwa AB-Atemschutz, AB-Wasser oder AB-Hochwasser. **Personen** haben keinen Funkrufnamen; gerufen wird das Fahrzeug.
+**Abrollbehälter** haben keinen Funkrufnamen; sie heißen nach ihrem Kürzel, etwa AB-Atemschutz, AB-Wasser oder AB-Hochwasser. **Personen** haben keinen eigenen Funkrufnamen, solange sie auf einem Fahrzeug sitzen; gerufen wird das Fahrzeug. Funktionen ohne Fahrzeug haben einen Funktionsrufnamen (unten). *(Entwurf)*
+
+### Funk *(Entwurf)*
+
+**Grundlage** ist das Funkrufnamenverzeichnis des Landes: Ortskennung **Firbrook** für Stadt und Dörfer, weil die Stadt Aufgabenträger aller vier Wehren ist; Standortkennung je Wache und Feuerwehrhaus, Fahrzeugkennzahl nach Fahrzeugart, laufende Nummer ab 1. Die führende Null wird nicht gesprochen.
+
+| Standort | Standortkennung |
+|---|---|
+| Hauptwache | **1** |
+| Wache Nordwest | **2** |
+| Feuerwehrhaus Glenhaven | **3** |
+| Feuerwehrhaus Neelville | **4** |
+| Feuerwehrhaus Candlewick | **5** |
+
+**Dorfwehren**
+
+| Wehr | Fahrzeug | Funkrufname |
+|---|---|---|
+| Glenhaven | StLF 20/25 | Florian Firbrook 3/49-1 |
+| Glenhaven | TLF 3000-V | Florian Firbrook 3/23-1 |
+| Neelville | LF 16-TS | Florian Firbrook 4/43-1 |
+| Candlewick | TLF 4000 | Florian Firbrook 5/24-1 |
+
+**Funktionen ohne Fahrzeug**
+
+| Funktion | Funkrufname |
+|---|---|
+| Feuerwehreinsatzzentrale im Funkraum der Hauptwache | Florian Firbrook |
+| Wehrleiterin, Stellvertreter | Florian Firbrook 90-1, 90-2 |
+| Wehrführer Glenhaven, Neelville, Candlewick | Florian Firbrook 3/91-1, 4/91-1, 5/91-1 |
+| Zugführer, wenn kein Fahrzeug | Florian Firbrook 94-1 bis 94-5 |
+| A-Dienst (Beamter vom Einsatzdienst der Stadtverwaltung) | Kater Firbrook 3-1 |
+| Handfunkgeräte ohne Fahrzeug | Florian Firbrook 1/96-1 und folgende |
+
+**Handfunkgeräte auf Fahrzeugen** tragen den Rufnamen des Fahrzeugs mit einer Ziffer dahinter: **.1** Fahrzeugführer, **.2** Maschinist, **.3** erster Trupp, **.4** zweiter Trupp. Gesprochen etwa „Florian Firbrook eins sechsundvierzig eins drei“. Im Einsatzstellenfunk darf stattdessen die Funktion gesagt werden, etwa „Angriffstrupp HLF“.
+
+**Leitstelle.** Die Integrierte Leitstelle außerhalb des Tals heißt am Funk **„Leitstelle *(offen)*“** (Themenband Behörden, Kapitel 2).
+
+**Digitalfunk.** Gefunkt wird im Digitalfunk BOS. Mit der Leitstelle spricht die Wehr im **Netzbetrieb (TMO)** in der Rufgruppe der Feuerwehr Firbrook; bei größeren Lagen weist die Leitstelle eine eigene **Einsatzrufgruppe** zu und kündigt den Wechsel per Sammelruf an. An der Einsatzstelle wird im **Direktbetrieb (DMO)** gefunkt, je Abschnitt eine DMO-Gruppe; die Einsatzleitung legt sie fest. TMO-Gruppen haben vierstellige, DMO-Gruppen dreistellige Kurzwahlen. Die Dörfer funken in denselben Gruppen wie die Stadt. Analogfunk gibt es nicht mehr; die Sirenen und Meldeempfänger alarmiert die Leitstelle digital.
+
+**Status** wird vom Fahrzeug per Taste gesendet und im Klartext mit „S“ gesprochen („S 4“):
+
+| Status | Bedeutung | | Status | Bedeutung |
+|---|---|---|---|---|
+| **1** | einsatzbereit über Funk | | **6** | nicht einsatzbereit |
+| **2** | einsatzbereit auf Wache | | **7** | einsatzgebunden |
+| **3** | Einsatz übernommen | | **8** | bedingt verfügbar |
+| **4** | am Einsatzort | | **9** | Quittung, Fremdanmeldung |
+| **5** | Sprechwunsch | | **0** | priorisierter Sprechwunsch, Notfall |
+
+**Von der Leitstelle zum Fahrzeug:** A an alle · C melden · E Eigensicherung · F Telefon · H Wache anfahren · J Sprechaufforderung · L entlassen · P Sonder- und Wegerecht · U Sirene.
+
+**Funkdisziplin** nach FwDV 810: Anruf mit „[Gegenstelle] von [eigener Rufname] — kommen“, Antwort „Hier [Rufname] — kommen“; Status vor Sprache; kein Klarname am Funk, keine Patientendaten; Mayday hat Vorrang vor allem (Fachleitfaden Feuerwehr Firbrook, Kapitel 7).
 
 ### Schutzausrüstung
 

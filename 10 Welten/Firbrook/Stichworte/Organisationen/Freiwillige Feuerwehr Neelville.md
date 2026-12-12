@@ -50,4 +50,5 @@ Eigene Freiwillige Feuerwehr des Dorfs Neelville.
   - [[Organisationsband_Feuerwehr#2021 · Der Waldbrand]]
   - [[Organisationsband_Feuerwehr#Wiederkehrende Termine]]
   - [[Organisationsband_Feuerwehr#Fahrzeuge]]
+  - [[Organisationsband_Feuerwehr#Funk]]
   - [[Organisationsband_Feuerwehr#Die Dorfwehren]]
