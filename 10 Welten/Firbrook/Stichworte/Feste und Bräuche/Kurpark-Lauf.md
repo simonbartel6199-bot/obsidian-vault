@@ -1,6 +1,5 @@
 ---
 typ: veranstaltung
-dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 quelle: ["Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine", "Oertliches_Netz_Klosterbrunn"]
@@ -19,7 +18,7 @@ Jory Douglas (58), Leitung des kaufmännischen Bereichs und Stellvertretung der 
 - Im Sommer spielt jeden Sonntag eine Kapelle im Musikpavillon des Kurparks, und einmal im Jahr läuft die halbe Stadt beim Kurpark-Lauf durch den Park und den Bannasteig hinauf zur Quelle; die Linden blühen, und auf den Wiesen blüht es, bis gemäht wird.
 
 ## Verbunden mit
-- [[Kurpark (Klosterbrunn)]] · [[Harris Oldroyd]] · [[Flynn Stanley]] · [[Jayden Birch]] · [[Robyn Dawes]] · [[Jory Douglas]]
+- [[Kurpark (Klosterbrunn)]] · [[Harris Oldroyd]] · [[Flynn Stanley]] · [[Jayden Birch]] · [[Robyn Dawes]]
 
 ## Fundstellen
 - [[Terminregister]]

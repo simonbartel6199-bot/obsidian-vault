@@ -30,7 +30,7 @@ Aus dem Zahlenregister und dem Stadtbuch; die Summe ist gerechnet.
 | Glenhaven | 480 | | **44** |
 | Neelville | 560 | | **45** |
 | Candlewick | 100 | | **48** |
-| Einzelhöfe (MacPherson, Munro, Boudreau, Lindberg) | rund 20 | | *(offen)* |
+| Einzelhöfe (MacPherson, Munro, Boudreau, Lindberg) | rund 20 | | **49** *(Entwurf)* |
 | **Tal** (Stadt + Ortsgemeinden + Einzelhöfe) | **39.360** | | |
 
 **Warum die Mediane so liegen:**
@@ -41,6 +41,7 @@ Aus dem Zahlenregister und dem Stadtbuch; die Summe ist gerechnet.
 - **Glenhaven 44:** viele Junge pendeln in die Stadt, bleiben aber im Dorf wohnen; die alten Familien auf den Ranches bleiben über Generationen; Rennstrecke und Gäste geben Jungen Arbeit im Ort.
 - **Neelville 45:** ein Bauerndorf mit alten Familien auf den Höfen, aber mit Bahn und Bus nah genug an der Stadt, dass junge Familien bleiben.
 - **Candlewick 48:** kleines Bergdorf, aus dem die Jungen für Ausbildung und Arbeit ins Tal gehen; die Dorfschule und die Gäste halten ein paar Familien oben.
+- **Einzelhöfe 49:** vier Familienhöfe, auf denen bis zu vier Generationen unter einem Dach leben, von der Großmutter auf dem Boudreau-Hof bis zu den Kindern bei Munro und Lindberg; die Jungen bleiben, weil sie den Hof übernehmen. *(Entwurf)*
 - **Unterstadt und Kirchacker 42:** aus dem alten Ort unter der Burg und seinen Feldern gewachsen, alteingesessene Familien, die ihre Kinder im Stadtteil halten; in Kirchacker ein Pflegeheim.
 
 **Gewichteter Schnitt der sechs Mediane:** (7.000 × 47 + 15.500 × 38 + 5.000 × 39 + 3.600 × 36 + 4.300 × 42 + 2.800 × 42) ÷ 38.200 = **40,3**, passend zum Durchschnittsalter von rund 41 im Stadtbuch.
