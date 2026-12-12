@@ -81,7 +81,7 @@ Alle Wagen nach den Regeln der TCR.
 | 52 | Honda Civic Type R TCR | Écurie François, Port Lismore | Enfys Kobayashi (25) |
 | 70 | Peugeot 308 TCR | Ellingford Racing, Ellingford | Lykke Makris (23) |
 | 71 | Peugeot 308 TCR | Ellingford Racing, Ellingford | Chaim Samuel (32) |
-| 87 | Audi RS 3 LMS TCR | Firglen Racing, Candlewick | Simon Bartel (siehe Vollprofil) *(Entwurf)* |
+| 87 | Audi RS 3 LMS TCR | Firglen Racing, Candlewick | Simon Bartel (siehe Vollprofil) |
 | 88 | Honda Civic Type R TCR | Privatfahrer, Tarnmouth | Kadidja Akana (38) |
 
 ## Kapitel 4 · Cuprennen
@@ -94,7 +94,7 @@ Mehrere Klassen in einem Rennen.
 | 3 | Mercedes-AMG GT3 Evo | GT3 | Privatfahrerin, Stonehaven | Rita Stein (56) |
 | 4 | Audi R8 LMS GT3 Evo II | GT3 | Privatfahrerin, Halbrook | Klara Wolff (56) |
 | 8 | Porsche 911 GT3 R (992.2) | GT3 | Privatfahrer, Altenhafen | Neil Nicolas (50) |
-| 9 | BMW M2 Cup | BMW M2 Cup | Racing Neelville, Neelville | Boutique-Besitzerin (siehe Vollprofil) *(Entwurf)* |
+| 9 | BMW M2 Cup | BMW M2 Cup | Racing Neelville, Neelville | Boutique-Besitzerin (siehe Vollprofil) |
 | 14 | Porsche 911 Cup (992.2) | Porsche 911 Cup | Kilbrannan Cup Racing, Kilbrannan | Saga Dvořák (30) |
 | 15 | Porsche 911 Cup (992.2) | Porsche 911 Cup | Kilbrannan Cup Racing, Kilbrannan | Edvin Petrow (40) |
 | 17 | Porsche 911 Cup (992.2) | Porsche 911 Cup | Val d'Orsenne Compétition, Val d'Orsenne | Maïwenn Kumar (30) |
