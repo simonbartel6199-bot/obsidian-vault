@@ -23,7 +23,7 @@ Grenzsteine auf den Almen zwischen Vorland und Kessel, zum Teil erhalten
 - Im Sommer 725, als er alt ist, lässt er sich auf einem Maultier zu den Grenzsteinen hinaufführen und nimmt aus Vorland und Kessel die jüngsten Hirten mit, die das Setzen der Steine nicht mehr gesehen haben: aus dem Kessel Vindogenia, aus dem Vorland Carantos.
 - Daraus wird der Grenzbegang an den Grenzsteinen des Moritasgos, der bis heute alle sieben Jahre stattfindet.
 - Im Sommer 857 schickt er heimlich einen Boten über den Pass zum Raben und verrät ihm, wann der Fürst mit seinen Männern zur Alm zieht, um die Grenzsteine gegen das Vorland abzureiten.
-- Esunertos und neununddreißig seiner Männer werden an den Grenzsteinen auf der Alm gehängt, die einst Moritasgos gesetzt hatte.
+- Drei Winter lang geht er von Hof zu Hof, in den Kessel, ins Vorland, zu den Nordmännern an den Hängen und zu den Alten am Burghügel, und schreibt auf, was man ihm erzählt: von der Witwe am Wall, vom Eid an der Quelle, vom Verbannten hinter dem Pass, von Litumaras Feuer und den drei Schlüsseln, von den Grenzsteinen des Moritasgos, vom Raben und vom Verrat.
 
 ## Verbunden mit
 - [[Gebirge]]
@@ -33,6 +33,7 @@ Grenzsteine auf den Almen zwischen Vorland und Kessel, zum Teil erhalten
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#Der verschüttete Pass]]
   - [[Geschichtsbuch#Der Verrat]]
+  - [[Geschichtsbuch#Der Mönch]]
   - [[Geschichtsbuch#Der Aufstand]]
   - [[Geschichtsbuch#Anhang · Benannte Orte]]
 - [[Bauwerksbuch_Burg]]

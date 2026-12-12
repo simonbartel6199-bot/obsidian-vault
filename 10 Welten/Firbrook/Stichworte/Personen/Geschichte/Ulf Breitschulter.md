@@ -13,12 +13,14 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Um 900 kommt Ulf Breitschulter, einst einer von Hrafns Männern, ein letztes Mal über den Pass, mit Frau, Kindern und dreißig Leuten.
+Önund, Sohn des Ulf Breitschulter, heiratet Ebureta, Enkelin der Ingunn; seitdem tragen auch die Nordmänner Holz zum Sonnenfeuer *(Entwurf)*
 
 ## Stichworte
 - um 1170 · Die Kirche der Fischer: An der Firwater westlich der späteren Mauer leben Fischer aus den Familien der Nordmänner, die um 900 mit Ulf Breitschulter gekommen sind.
 - um 900 · Die Nordmänner: Ulf Breitschulter siedelt am Hang darüber, die Familien wachsen zusammen.
-- Um 900 kommt Ulf Breitschulter, einst einer von Hrafns Männern, ein letztes Mal über den Pass, mit Frau, Kindern und dreißig Leuten.
+- Önund, Sohn des Ulf Breitschulter, heiratet Ebureta, Enkelin der Ingunn; seitdem tragen auch die Nordmänner Holz zum Sonnenfeuer *(Entwurf)*
+- Um 900 kommt Ulf Breitschulter, einst einer von Hrafns Männern und der Onkel der Ingunn *(Entwurf)*, ein letztes Mal über den Pass, mit Frau, Kindern und dreißig Leuten.
+- Önund und Ebureta. Um 930 heiratet Önund, ein Sohn des Ulf Breitschulter, Ebureta, eine Enkelin der Ingunn.
 - Gunnhild, die Enkelin des Ulf Breitschulter, findet ihn und nimmt ihn auf.
 - Um 900 kam Ulf Breitschulter mit dreißig Leuten und blieb.
 - Ulf Breitschulter, einst einer von Hrafns Männern, siedelt mit dreißig Leuten an den steilen Hängen über dem Vorland, die keiner wollte.
@@ -31,6 +33,7 @@ Um 900 kommt Ulf Breitschulter, einst einer von Hrafns Männern, ein letztes Mal
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-28 · Kirche · C]]
 - [[Gebaeudefuehrer#DV-01 · Das Bauerndorf mit seinen Bauernhöfen und Hofläden · E]]
+- [[Geschichtsbuch#Zeitleiste]]
 - [[Geschichtsbuch#Die Nordmänner bleiben]]
 - [[Geschichtsbuch#Der Mönch]]
 - [[Gesellschaftsstruktur#Die Nachfahren der Nordmänner]]

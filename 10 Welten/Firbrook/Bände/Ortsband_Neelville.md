@@ -50,7 +50,7 @@ Nach dem Kampf an der Andekamsbrücke zieht Dagodubnos, der jüngere Sohn des F�
 
 Hrafn Ketilsson überfällt das Tal Winter für Winter, und das Vorland trifft es am schwersten, weil es offen am Talausgang liegt.
 
-**Was das bedeutet:** Im Vorland zählt man die Toten des Raben bis heute zu den eigenen; neben dem Tor des Kirchhofs erinnert ein Stein an die Verschleppten, die nie wiederkamen.
+**Was das bedeutet:** Im Vorland zählt man die Toten des Raben bis heute zu den eigenen; neben dem Tor des Kirchhofs erinnert ein Stein an die Verschleppten, die nie wiederkamen. Ihre Namen hat um 885 Ingunn, die Tochter der verschleppten Biraca, aus dem Norden zurückgebracht. *(Entwurf)*
 
 ### Um 900 — Die Nordmänner bleiben
 

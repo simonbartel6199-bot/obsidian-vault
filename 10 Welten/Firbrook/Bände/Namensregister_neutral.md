@@ -223,7 +223,7 @@
 *1970–1985:* Ciarán **(3)**, Kieran **(1)**, Niall **(1)**, Brendan **(1)**, Breandán **(1)**, Conor **(2)**, Declan **(1)**, Fergal **(1)**, Fearghal **(2)**
 *1985–2000:* Cian **(2)**, Darragh **(2)**, Diarmuid **(1)**, Oisín **(1)**, Cormac **(2)**, Tiernan **(1)**, Shay **(2)**
 *nach 2000:* Caelan **(2)**, Lorcan **(2)**, Odhrán **(1)**, Senan **(1)**, Daithí **(1)**, Dáire, Fiachra **(1)**, Rian **(1)**, Riain, Setanta **(1)**, Naoise **(1)**, Fynn **(1)**, Kian **(1)**, Daire **(1)**
-*zeitlos:* Owyn **(1)**, Bran, Mael, Torin **(3)**, Taran **(1)**, Devin **(1)**, Alpin **(1)**, Bedran **(1)**, Ceallach **(1)**, Domhnall **(2)**, Drystan **(1)**, Gráda, Haerviu, Maeron **(1)**, Merlin **(1)**, Morcant **(2)**, Myrddin **(1)**, Peredur **(1)**, Stean, Aidan **(1)**, Airell **(1)**, Arthur **(1)**, Cedric **(1)**, Colin **(1)**, Connor **(2)**, Debile, Gael, Glen **(2)**, Gwydion, Keylam **(1)**, Owen **(2)**, Pirmin, Ragnar, Ulik, Ultan **(1)**, Caoimhín, Donncha **(1)**, Enda **(1)**, Fiach, Tomás **(1)**, Conall **(1)**, Conán **(1)**, Eanna **(1)**, Fionnán **(1)**, Flann, Lughaidh, Mánus, Aengus **(1)**, Ardal **(1)**, Barra, Bréanainn, Coilín **(1)**, Colmán **(2)**, Dara **(1)**, Seán **(1)**, Fionn **(2)**
+*zeitlos:* Owyn **(1)**, Bran, Mael **(1)**, Torin **(3)**, Taran **(1)**, Devin **(1)**, Alpin **(1)**, Bedran **(1)**, Ceallach **(1)**, Domhnall **(2)**, Drystan **(1)**, Gráda, Haerviu, Maeron **(1)**, Merlin **(1)**, Morcant **(2)**, Myrddin **(1)**, Peredur **(1)**, Stean, Aidan **(1)**, Airell **(1)**, Arthur **(1)**, Cedric **(1)**, Colin **(1)**, Connor **(2)**, Debile, Gael, Glen **(2)**, Gwydion, Keylam **(1)**, Owen **(2)**, Pirmin, Ragnar, Ulik, Ultan **(1)**, Caoimhín, Donncha **(1)**, Enda **(1)**, Fiach, Tomás **(1)**, Conall **(1)**, Conán **(1)**, Eanna **(1)**, Fionnán **(1)**, Flann, Lughaidh, Mánus, Aengus **(1)**, Ardal **(1)**, Barra, Bréanainn, Coilín **(1)**, Colmán **(2)**, Dara **(1)**, Seán **(1)**, Fionn **(2)**
 
 ### Antik und mythologisch
 *nach 2000:* Cassian, Lucian, Silas, Timon, Elian
@@ -467,15 +467,15 @@ Agricola, Faber **(2)**, Fabricius, Mercator, Sartorius **(1)**, Textor, Molitor
 
 **Bildung:** zusammengesetzte Namen aus belegten gallischen Gliedern, etwa *-rix* (König), *-maros* (groß), *dumno-* (Welt), *vindo-* (weiß, hell), *cintu-* (erst), *-gnatos / -gnata* (geboren), *sego-* (Sieg), *epo-* (Pferd), *ande-* (sehr), *-genos / -genia* (Spross). Männliche Namen enden auf *-os* oder *-rix*, weibliche auf *-a*.
 
-*weiblich:* Ategnata **(1)**, Banna **(1)**, Blandovika **(1)**, Cintugnata **(1)**, Dagovassa **(1)**, Catugnata, Eponina **(1)**, Litumara **(1)**, Matugena **(1)**, Onomaris, Dumnogenia, Segomara **(1)**, Senovira **(1)**, Segolitana **(1)**, Toutissa **(1)**, Vindogenia **(1)**, Vindovera **(1)**, Andegnata **(1)**, Biraca, Cammia **(1)**, Divixta **(1)**, Ebureta, Iantumara **(1)**, Mallisa **(1)**, Nertomara **(1)**, Ollagena, Rigana **(1)**, Smertula **(1)**, Suadugena, Uxela **(1)**
+*weiblich:* Ategnata **(1)**, Banna **(1)**, Blandovika **(1)**, Cintugnata **(1)**, Dagovassa **(1)**, Catugnata, Eponina **(1)**, Litumara **(1)**, Matugena **(1)**, Onomaris, Dumnogenia, Segomara **(1)**, Senovira **(1)**, Segolitana **(1)**, Toutissa **(1)**, Vindogenia **(1)**, Vindovera **(1)**, Andegnata **(1)**, Biraca **(1)**, Cammia **(1)**, Divixta **(1)**, Ebureta **(1)**, Iantumara **(1)**, Mallisa **(1)**, Nertomara **(1)**, Ollagena, Rigana **(1)**, Smertula **(1)**, Suadugena, Uxela **(1)**
 *männlich:* Andecamulos **(1)**, Ateporix **(1)**, Bellovesos **(1)**, Camulogenos **(1)**, Cassicos **(1)**, Cintugnatos **(1)**, Commios **(1)**, Diviciacos **(1)**, Dubnotalos **(1)**, Gobannitios **(1)**, Dumnorix **(1)**, Eporedorix **(1)**, Esunertos **(1)**, Litaviccos **(1)**, Lucterios **(1)**, Moritasgos **(1)**, Segovesos **(1)**, Senoviros **(1)**, Tasgetios **(1)**, Togirix **(1)**, Vepotalos **(1)**, Vindoros **(1)**, Viridomaros **(1)**, Ambigatos **(1)**, Atepomaros **(1)**, Brogimaros **(1)**, Catuvolcos **(1)**, Carantos **(1)*, Excingos **(1)*, Cingetorix **(1)**, Dagodubnos **(1)**, Iantumaros **(1)**, Nertomaros **(1)**, Ollovicos **(1)**, Toutorix **(1)**
 
 ### Nordmänner (Frühmittelalter)
 
 **Bildung:** altnordische Namen; dazu der Vatersname (*Hrafn Ketilsson*, *Sigríð Ulfsdóttir*) oder ein Beiname (*der Rabe*, *der Harte*, *Breitschulter*).
 
-*weiblich:* Ása, Áslaug, Álfhild, Bergljót, Dagný, Gunnhild **(1)**, Guðrún, Gyða, Hallgerð, Helga, Herdís, Hildr, Ingigerð, Ingunn, Ragnhild **(1)**, Sigríð **(1)**, Signý, Solveig, Steinunn, Svanhild, Þóra, Þórdís, Þorgerð, Þorunn, Úlfhild, Vigdís, Yrsa, Ástríð, Hervör, Ragna
-*männlich:* Ármóð, Arnbjörn, Ásgeir, Björn, Eirík, Eyvind **(1)**, Gizur, Grím, Hákon, Hálfdan, Hallvarð, Harald, Hrafn **(1)**, Ívar, Ketil **(1)**, Kolbein, Ragnvald, Sigurð, Snorri, Steinar **(1)**, Svein, Þorbjörn, Þorgrím, Þorstein, Ulf, Vémund, Ölvir, Önund, Orm, Bárð
+*weiblich:* Ása, Áslaug, Álfhild, Bergljót, Dagný, Gunnhild **(1)**, Guðrún, Gyða, Hallgerð, Helga, Herdís, Hildr, Ingigerð, Ingunn **(1)**, Ragnhild **(1)**, Sigríð **(1)**, Signý, Solveig, Steinunn, Svanhild, Þóra, Þórdís, Þorgerð, Þorunn, Úlfhild, Vigdís, Yrsa, Ástríð, Hervör, Ragna
+*männlich:* Ármóð, Arnbjörn, Ásgeir, Björn, Eirík, Eyvind **(1)**, Gizur, Grím, Hákon, Hálfdan, Hallvarð, Harald, Hrafn **(1)**, Ívar, Ketil **(1)**, Kolbein, Ragnvald, Sigurð, Snorri, Steinar **(1)**, Svein, Þorbjörn, Þorgrím, Þorstein, Ulf, Vémund, Ölvir, Önund **(1)**, Orm, Bárð
 
 ### Normannen (Hochmittelalter)
 

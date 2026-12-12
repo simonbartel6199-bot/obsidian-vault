@@ -47,9 +47,12 @@
 | **842–858** | **Der Rabe:** Hrafn Ketilsson überfällt das Tal Winter für Winter, am schwersten das Vorland; zusammen rund 200 Tote und Verschleppte; der Kessel hält sich hinter Steinwällen |
 | **857** | **Der Verrat:** Litaviccos verrät dem Raben den Zug des Fürsten zur Alm; Hinterhalt in der Schlucht unterhalb der Quelle, über sechzig Tote, Dumnorix der Harte fällt; Litaviccos lässt sich zum Fürsten ausrufen |
 | **Wintersonnenwende 858** | **Frieden der längsten Nacht** beim Sonnenfeuer: einfacher Zoll für die Nordmänner, Wergeld für Ketil, die Verschleppten bleiben fort; Beginn des Hauses des Cintugnatos |
+| **um 885** | **Die Namen der Verschleppten:** Ingunn, Tochter der verschleppten Biraca, kommt aus dem Norden ins Vorland und bringt die achtundvierzig Namen zurück *(Entwurf)* |
 | **um 900** | Nordmänner siedeln am Fluss; Kelten und Nordmänner wachsen zusammen |
+| **um 930** | Önund, Sohn des Ulf Breitschulter, heiratet Ebureta, Enkelin der Ingunn; seitdem tragen auch die Nordmänner Holz zum Sonnenfeuer *(Entwurf)* |
 | **um 960** | Ein Wandermönch lässt sich an der Quelle nieder; Taufe des Tals beginnt |
 | **um 990** | **Gründung des Klosters** am Hang bei der Quelle |
+| **um 1020** | Bruder Mael schreibt die **Chronik** des Tals, das älteste Buch des Klosters *(Entwurf)* |
 | **1049** | **Eroberung durch die Normannen:** Normannische Ritter kommen über den Salzpass, schlagen das Aufgebot des Tals, das über hundert Mann verliert, und nehmen den Fürstensitz auf dem Burghügel; der alte Fürst und seine Söhne fallen |
 | **1051–1053** | Aufstand der Talleute gegen die Eroberer; drei Jahre Kleinkrieg aus den Wäldern, Höfe brennen, rund 300 Tote; der Aufstand wird niedergeschlagen, ihr Anführer und neununddreißig seiner Männer werden auf der Alm an den alten Grenzsteinen gehängt, der späteren Galgenalm |
 | **um 1060** | Bau des Roten Turms im Tal an der Straße zum Salzpass; der erste normannische Fürst verlässt die alte Halle auf dem Burghügel und hat hier seinen Sitz, umgeben von seinen Rittern |
@@ -324,15 +327,25 @@ In der Wintersonnenwende 858, während auf dem Burghügel das Sonnenfeuer brennt
 
 Mit Litaviccos beginnt **das Haus des Cintugnatos** als Fürstenhaus. Es regiert das Tal fast zweihundert Jahre lang, bis 1049. Im Kessel nennt man es noch lange „die Verräter“.
 
+### Die Namen der Verschleppten *(Entwurf)*
+
+Um 885 kommt mit einem Händlerzug aus dem Norden eine junge Frau über den Pilgrims Pass, die die Sprache des Tals spricht, als hätte sie nie eine andere gelernt. Sie heißt **Ingunn** und ist die Tochter der **Biraca**, die der Rabe im Winter 849 aus dem Vorland verschleppt hat. Biraca ist im Norden geblieben, hat einen Mann aus Hrafns Gefolge geheiratet und ist dort gestorben. Ihrer Tochter hat sie jeden Winter die Namen aller vorgesagt, die mit ihr auf den Booten waren, und den Weg zurück beschrieben, Pass für Pass.
+
+Ingunn geht ins Vorland, stellt sich auf den Dorfplatz und sagt die Namen auf, einen nach dem anderen, achtundvierzig. Bei manchen weint jemand, bei manchen weiß niemand mehr, wer gemeint ist. Die Vorländer lernen die Namen von ihr und sagen sie seitdem jedes Jahr im Herbst gemeinsam auf. Ingunn bleibt, heiratet auf einen Hof im Vorland und schickt Nachricht in den Norden, dass man im Tal in Frieden leben kann. Die Nachricht erreicht auch den Bruder ihres Vaters, Ulf.
+
 ### Die Nordmänner bleiben
 
-Um 900 kommt **Ulf Breitschulter**, einst einer von Hrafns Männern, ein letztes Mal über den Pass, mit Frau, Kindern und dreißig Leuten. Er will nicht plündern; er will bleiben. Der Fürst gibt ihm die steilen Hänge über dem Vorland, auf denen keiner wohnen will. Dort roden die Nordmänner, bauen Langhäuser und vermischen sich mit der Zeit mit den Vorländern. Viele Familien im Vorland tragen bis heute nordische Züge, und manche Hofnamen dort klingen nach dem Norden.
+Um 900 kommt **Ulf Breitschulter**, einst einer von Hrafns Männern und der Onkel der Ingunn *(Entwurf)*, ein letztes Mal über den Pass, mit Frau, Kindern und dreißig Leuten. Er will nicht plündern; er will bleiben. Der Fürst gibt ihm die steilen Hänge über dem Vorland, auf denen keiner wohnen will. Dort roden die Nordmänner, bauen Langhäuser und vermischen sich mit der Zeit mit den Vorländern. Viele Familien im Vorland tragen bis heute nordische Züge, und manche Hofnamen dort klingen nach dem Norden.
+
+**Önund und Ebureta.** Um 930 heiratet **Önund**, ein Sohn des Ulf Breitschulter, **Ebureta**, eine Enkelin der Ingunn. Zur Hochzeit kommen die Langhäuser von den Hängen und die Höfe aus dem Vorland zusammen, man isst Lamm vom Spieß nach Art der Nordmänner und Gerstenbrei nach Art des Tals, und der Brautvater spricht den Säumereid, weil er keinen anderen Schwur kennt, den beide Seiten verstehen. Önund baut ihr Haus nach nordischer Art lang und niedrig, aber auf einen Sockel aus Stein, wie es im Tal üblich ist. Im Winter darauf trägt er als erster Nordmann einen Klotz Holz auf den Burghügel zum Sonnenfeuer, und seitdem tun es alle. Ihre Enkelin ist Gunnhild. *(Entwurf)*
 
 ### Der Mönch
 
 Um 960 bricht ein Wanderprediger im Winter am Pilgrims Pass ein und erfriert beinahe. **Gunnhild**, die Enkelin des Ulf Breitschulter, findet ihn und nimmt ihn auf. Er heißt **Fionnán**, ist der erste Christ im Tal, ein Mönch aus dem Westen, und er bleibt. Weil ihm in jenem Winter zwei Zehen abfrieren, nennen ihn die Talleute bald **Fionnán den Halberfrorenen**, und er trägt den Namen mit Humor. Gunnhild lässt sich als Erste von ihm taufen, und mit ihr ihr ganzer Hof. Die Kesselleute halten lange am Alten fest, die Fürsten zögern.
 
 Um 990 haben sich Fionnán genug Brüder angeschlossen, dass sie am Hang über dem Tal ein kleines **Kloster** bauen, aus Holz und Bruchstein. Der Platz ist schwer zu bebauen und gefährlich, aber er liegt nah am Himmel, sagen die Brüder. Es ist der Anfang des Klosters, das heute im Tal steht.
+
+**Die Chronik des Mael.** Um 1020 ist Fionnán lange tot, und die Alten, die ihn noch gekannt haben, sterben. Bruder **Mael**, der im Kloster am Hang schreiben gelernt hat, fürchtet, dass mit ihnen verloren geht, was das Tal weiß. Drei Winter lang geht er von Hof zu Hof, in den Kessel, ins Vorland, zu den Nordmännern an den Hängen und zu den Alten am Burghügel, und schreibt auf, was man ihm erzählt: von der Witwe am Wall, vom Eid an der Quelle, vom Verbannten hinter dem Pass, von Litumaras Feuer und den drei Schlüsseln, von den Grenzsteinen des Moritasgos, vom Raben und vom Verrat. Wo zwei sich widersprechen, schreibt er beides auf. Die achtundvierzig Namen, die Ingunn zurückgebracht hat, schreibt er ans Ende, jeden in eine eigene Zeile. Seine **Chronik** ist das älteste Buch des Tals; fast alles, was man heute über die Zeit vor dem Kloster weiß, steht zuerst bei ihm. *(Entwurf)*
 
 ## 7 · Die Normannen
 
@@ -360,7 +373,7 @@ Mit der Zeit mischen sich Sieger und Besiegte. Normannische Krieger heiraten Tö
 
 ### Die Lawine am Kloster
 
-Das Kloster am Hang ist unter den Normannen gewachsen, denn die neuen Fürsten sind Christen und stiften Land. In der Christnacht 1094 sind die Brüder zur Mette in der kleinen Kirche versammelt, als sich über ihnen nach tagelangem Schneefall eine Lawine löst. Sie reißt die Kirche und die Hälfte der Gebäude mit. Vierzehn Brüder sterben. Die Überlebenden graben bis zum Morgen mit bloßen Händen.
+Das Kloster am Hang ist unter den Normannen gewachsen, denn die neuen Fürsten sind Christen und stiften Land. In der Christnacht 1094 sind die Brüder zur Mette in der kleinen Kirche versammelt, als sich über ihnen nach tagelangem Schneefall eine Lawine löst. Sie reißt die Kirche und die Hälfte der Gebäude mit. Vierzehn Brüder sterben. Die Überlebenden graben bis zum Morgen mit bloßen Händen. Bruder **Ithel**, der Bibliothekar, rettet die Bücher aus den Trümmern, unter ihnen die Chronik des Mael. *(Entwurf)*
 
 Abt **Ilbert** gehört zu den Überlebenden. Er erklärt, Gott habe gesprochen: Der Hang sei ein Ort für Einsiedler, nicht für ein Kloster. Ab 1096 lässt er das Kloster ins Tal verlegen. Der Umzug dauert über dreißig Jahre, bis 1130, denn Steine und Geld kommen nur langsam. Am Hang bleiben nur Mauerreste zurück, die bis heute zu sehen sind.
 

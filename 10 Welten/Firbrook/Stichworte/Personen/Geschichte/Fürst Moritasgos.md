@@ -23,10 +23,10 @@ Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirte
 - Der erste Grenzbegang. Moritasgos lebt noch eine Generation.
 - Moritasgos bestimmt, dass man das alle sieben Jahre wiederholt, damit jeder Hirte die Steine wenigstens einmal mit den anderen gegangen ist, bevor er sie vergisst.
 - Daraus wird der Grenzbegang an den Grenzsteinen des Moritasgos, der bis heute alle sieben Jahre stattfindet.
+- Drei Winter lang geht er von Hof zu Hof, in den Kessel, ins Vorland, zu den Nordmännern an den Hängen und zu den Alten am Burghügel, und schreibt auf, was man ihm erzählt: von der Witwe am Wall, vom Eid an der Quelle, vom Verbannten hinter dem Pass, von Litumaras Feuer und den drei Schlüsseln, von den Grenzsteinen des Moritasgos, vom Raben und vom Verrat.
 - Esunertos und neununddreißig seiner Männer werden an den Grenzsteinen auf der Alm gehängt, die einst Moritasgos gesetzt hatte.
 - Grenzsteine des Moritasgos
-- Alm an den Grenzsteinen des Moritasgos, Richtstätte der Aufständischen von 1053
-- … weitere 7 Stellen in den Fundstellen
+- … weitere 8 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Polizeiinspektion]] · [[Esunertos]]
@@ -35,6 +35,7 @@ Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirte
 - [[Gebaeudefuehrer#ST-48 · Almhütten · E]]
 - [[Geschichtsbuch#Zeitleiste]]
 - [[Geschichtsbuch#Der verschüttete Pass]]
+- [[Geschichtsbuch#Der Mönch]]
 - [[Geschichtsbuch#Der Aufstand]]
 - [[Geschichtsbuch#Anhang · Benannte Orte]]
 - [[Organisationsband_Polizei#Um 250 v. Chr. bis 1049 · Säumer, Fürsten und Wergeld]]
