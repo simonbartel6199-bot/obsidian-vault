@@ -3,9 +3,9 @@ typ: person
 id: FB-P-00161
 welt: "[[Firbrook]]"
 aliases: ["Dónal", "FB-P-00161"]
-zeit: "1372–1372 (Jahreszahlen in den Fundstellen)"
+zeit: "1372–1412 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Terminkalender", "Terminregister", "Themenband_Kirchen_und_Glaube", "Themenband_Weihnachten_und_Advent", "Viertelband_Nord"]
+quelle: ["Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Geschichtsbuch", "Terminkalender", "Terminregister", "Themenband_Kirchen_und_Glaube", "Themenband_Weihnachten_und_Advent", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Pfarrer Dónal
@@ -13,11 +13,12 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Kirchenchor St. Dónal der Unterstadt
+Als im Sommer 1412 Pfarrer Dónal die neue Kirche der Unterstadt weiht, nimmt der Fürst seine neunjährige Tochter Rhiannon an der Hand, stellt sie vor Rat, Burgmannen und Ritter und sagt, dies sei seine Erbin.
 
 ## Stichworte
 - Kirchenchor St. Dónal der Unterstadt
 - Pfarrer Dónal baut eine neue Kirche weiter oben am Hang, mit Zinnenturm, damit man sie vom ganzen Tal aus sieht.
+- Als im Sommer 1412 Pfarrer Dónal die neue Kirche der Unterstadt weiht, nimmt der Fürst seine neunjährige Tochter Rhiannon an der Hand, stellt sie vor Rat, Burgmannen und Ritter und sagt, dies sei seine Erbin.
 - Dónal der Unterstadt · *beweglich* · für alle
 - Dónal der Unterstadt · *fest* · für alle
 - Organistin Nerys Bowen; Kirchenchor St. Dónal der Unterstadt (Buch der kleinen Vereine)
@@ -25,16 +26,16 @@ Kirchenchor St. Dónal der Unterstadt
 - Organistin Nerys Bowen; Kirchenchor St. Dónal der Unterstadt
 - Kirche St. Dónal
 - Kirchenchor St. Dónal, Nerys Bowen
-- Christmette in St. Dónal mit dem Kirchenchor der Unterstadt
-- … weitere 3 Stellen in den Fundstellen
+- … weitere 4 Stellen in den Fundstellen
 
 ## Verbunden mit
-- 
+- [[Fürstin Rhiannon]]
 
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine#Kapitel 1 · Übersicht]]
 - [[Buch_der_kleinen_Vereine#Kirchenchor St. Dónal der Unterstadt]]
 - [[Gebaeudefuehrer#ST-38 · Kirche mit Kirchhof · C]]
+- [[Geschichtsbuch#Die Erbin (1412)]]
 - [[Terminkalender#April]]
 - [[Terminkalender#Im Advent nach Tagen]]
 - [[Terminkalender#Heiligabend und Weihnachten]]

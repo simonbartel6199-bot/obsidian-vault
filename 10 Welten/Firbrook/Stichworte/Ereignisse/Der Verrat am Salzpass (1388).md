@@ -15,7 +15,7 @@ Ein Ritter vom Vorland verbündet sich mit dem Fürsten jenseits des Salzpasses 
 
 ## Stichworte
 - Turold aus dem Haus des Néel hat nicht vergessen, dass seine Familie einmal nach der Burg greifen wollte.
-- Im Jahr 1388 verbündet er sich heimlich mit dem Fürsten jenseits des Salzpasses.
+- Im Jahr 1388 verbündet er sich heimlich mit dem Fürsten jenseits des Salzpasses, der über das Hochtal herrscht, in dem einst die Leute hinter dem Pass siedelten; im Vorland nennt man ihn noch immer einen Vetter .
 - Der soll den Pass besetzen, Turold soll ihm das Vorland öffnen, und gemeinsam wollen sie das Haus des Eporedorix stürzen.
 - Ein Säumer verrät den Plan.
 - Die Kesselritter stellen das fremde Heer an der Passhöhe, bevor es ins Tal kommt.

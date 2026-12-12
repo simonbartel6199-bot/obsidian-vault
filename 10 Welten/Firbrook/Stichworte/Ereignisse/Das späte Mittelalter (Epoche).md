@@ -20,6 +20,7 @@ Seit der Schlacht auf den Totenmatten regiert das Haus des Eporedorix das Tal.
 - Abschnitt: Das Monument (1353)
 - Abschnitt: Das Hochwasser (1372)
 - Abschnitt: Der Verrat am Salzpass (1388)
+- Abschnitt: Die Erbin (1412)
 - Abschnitt: Fürstin Rhiannon (1420–1470)
 - Abschnitt: Das Steinöl (1446)
 - Abschnitt: Die Zünfte und der Aufstand (1458 und 1463)
@@ -30,7 +31,7 @@ Seit der Schlacht auf den Totenmatten regiert das Haus des Eporedorix das Tal.
 
 ## Verbunden mit
 - Ereignisse: [[Der Säumerkrieg (1312–1316)]] · [[Die Pest (1349)]] · [[Das Hochwasser (1372)]] · [[Der Verrat am Salzpass (1388)]] · [[Der Zunftaufstand (1463)]] · [[Die Lawine am Hospiz (1478)]] · [[Der Brand im Kessel (1491)]] · [[Der Krieg am Pilgrims Pass (1499–1501)]] · [[Der Ölfälscherprozess (1506)]]
-- Personen: [[Alun]] · [[Ambroise]] · [[Angus]] · [[Bischof Cormac]] · [[Bruder Brendan]] · [[Bruder Colmán]] · [[Eporedorix]] · [[Fürst Emrys]] · [[Fürst Merfyn]] · [[Fürst Rhodri]] · [[Fürstin Rhiannon]] · [[Gautier]] · [[Guillaume]] · [[Iantumara]] · [[Isobel]] · [[Nuala]] · [[Néel]] · [[Schwester Branwen]] · [[Tancrède]] · [[Turold]]
+- Personen: [[Alun]] · [[Ambroise]] · [[Angus]] · [[Bischof Cormac]] · [[Bruder Brendan]] · [[Bruder Colmán]] · [[Eporedorix]] · [[Fürst Emrys]] · [[Fürst Merfyn]] · [[Fürst Rhodri]] · [[Fürstin Rhiannon]] · [[Gautier]] · [[Guillaume]] · [[Iantumara]] · [[Isobel]] · [[Nuala]] · [[Néel]] · [[Pfarrer Dónal]] · [[Schwester Branwen]] · [[Tancrède]] · [[Turold]]
 - davor und danach: [[Vom Markt zur Stadt (Epoche)]] · [[Die frühe Neuzeit (Epoche)]]
 
 ## Fundstellen
@@ -42,7 +43,7 @@ Seit der Schlacht auf den Totenmatten regiert das Haus des Eporedorix das Tal.
   - [[Geschichtsbuch#Das Monument (1353)]]
   - [[Geschichtsbuch#Das Hochwasser (1372)]]
   - [[Geschichtsbuch#Der Verrat am Salzpass (1388)]]
+  - [[Geschichtsbuch#Die Erbin (1412)]]
   - [[Geschichtsbuch#Fürstin Rhiannon (1420–1470)]]
   - [[Geschichtsbuch#Das Steinöl (1446)]]
-  - [[Geschichtsbuch#Die Zünfte und der Aufstand (1458 und 1463)]]
-  - … und 4 weitere Abschnitte
+  - … und 5 weitere Abschnitte

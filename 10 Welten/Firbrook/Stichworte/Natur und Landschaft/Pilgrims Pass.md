@@ -57,7 +57,7 @@ Pass, Passstraße Ost über Glenhaven · Osten, ca. 2.260 m
   - [[Geschichtsbuch#Der Mönch]]
   - [[Geschichtsbuch#Das Hospiz und der Orden]]
   - [[Geschichtsbuch#Der Wolf am Pilgrims Pass (1203–1205)]]
-  - … und 3 weitere Abschnitte
+  - … und 4 weitere Abschnitte
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#Um 1170 bis 1811 · Das Hospiz]]
   - [[Organisationsband_Bergwacht#1870 bis 1950 · Die Bergführer]]
