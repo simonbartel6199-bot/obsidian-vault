@@ -354,6 +354,16 @@ Personensuche, Dammkontrolle.
 Alarmierung. „B 3, Wohnungsbrand, Person im Gebäude" sagt der Figur sofort, wie viele
 Fahrzeuge kommen und wer führt — noch bevor sie im Fahrzeug sitzt.
 
+> [!info] In Firbrook *(Entwurf)*
+> - **Basisfähigkeiten an der Hauptwache:** Führung mit ELW 1 und drei Kommandowagen; Löschfahrzeuge zwei LF 10 und zwei LF 20 KatS; Hilfeleistungslöschfahrzeug HLF 20; Drehleiter DLK 23/12 in niedriger Bauart; Rüstwagen RW-K. **Wache Nordwest:** LF 16 und TLF-WB. **Dorfwehren:** Glenhaven StLF 20/25 und TLF 3000-V, Neelville LF 16-TS, Candlewick TLF 4000.
+> - **Ergänzungsfähigkeiten** hält die Stadt selbst vor: Tanklöschfahrzeug TLF 20/40, Boot (GW-Boot, Rettungsboot), Wassertransport (AB Wasser 10.000 l), Einsatzstellenhygiene (AB Hygiene), Atemschutz in Menge (AB Atemschutz/Strahlenschutz), Gefahrstoff (AB Gefahrgut/Umwelt, AB Dekon), Fachberater und die Drohne im ELW 1. Kräfte des Landes sind die absolute Ausnahme; über sie entscheidet der B-Dienst.
+> - **Abmarsch statt Zug:** Die Wehr rückt nicht in festen Zügen aus, sondern im **ersten und zweiten Abmarsch** nach Stadt und Land. Stadt: HLF 20 und TLF 20/40, danach das LF 10 von Ziegler. Land: LF 20 KatS und TLF 20/40, danach das LF 10 Allrad von Magirus. Beim Gebäudebrand gehört die DLK fest in den ersten Abmarsch.
+> - **Mindestbesetzung**, mit der die Wehr rechnet: Löschfahrzeuge 1/6, HLF 20 1/5, übrige Fahrzeuge 1/1, Kommandowagen 1/0, ELW 1 0/2.
+> - **Tagesalarmsicherheit** schafft die Einteilung nach Erreichbarkeit: **Stufe 1** wohnt oder arbeitet höchstens zwei Minuten von der Wache und bildet den ersten Abmarsch, **Stufe 2** den zweiten.
+> - **Objektbezogene Einsatzplanung:** Seilbahn, Rennstrecke, Arena, Burg, Kathedrale, Kloster und Krankenhaus haben Objektpläne mit eigener Ausrückordnung; dazu die Objekte mit Brandmeldeanlage.
+> - **Eigene Stichworte:** B 1 bis B 5, B Wald / Fläche groß, TH 1 bis TH 6 und Sonderstichworte nach der Tabelle in [[Organisationsband_Feuerwehr#Einsatzstichworte|Organisationsband Feuerwehr, Kapitel 9]]. Anders als im Muster sind dort TH 2 der Verkehrsunfall ohne Eingeklemmte und TH 3 die Türöffnung; TH 5 und TH 6 sind zusammengefasst; B 6 und TH 7 gibt es nicht.
+> - **Beispiel:** TH 4, Pkw gegen Baum an der Landstraße, eine Person eingeklemmt. Es rücken ELW 1, LF 20 KatS, TLF 20/40 und RW-K aus, das Rettungsgerät bringt der RW-K; der C-Dienst führt. Im zweiten Abmarsch folgt das LF 10 Allrad.
+
 ---
 
 ## 5 · Befehlsketten
