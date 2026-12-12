@@ -49,6 +49,7 @@ Pass, Passstraße Ost über Glenhaven · Osten, ca. 2.260 m
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#4 · Die Quelle, der Weg und der Zoll]]
+  - [[Geschichtsbuch#Die Blütezeit]]
   - [[Geschichtsbuch#Der verschüttete Pass]]
   - [[Geschichtsbuch#Die Händler aus dem Norden]]
   - [[Geschichtsbuch#Der Rabe]]
@@ -56,8 +57,7 @@ Pass, Passstraße Ost über Glenhaven · Osten, ca. 2.260 m
   - [[Geschichtsbuch#Das Hospiz und der Orden]]
   - [[Geschichtsbuch#Der Wolf am Pilgrims Pass (1203–1205)]]
   - [[Geschichtsbuch#Der Säumerkrieg (1312–1316)]]
-  - [[Geschichtsbuch#Der Krieg am Pilgrims Pass (1499–1501)]]
-  - … und 1 weitere Abschnitte
+  - … und 2 weitere Abschnitte
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#Um 1170 bis 1811 · Das Hospiz]]
   - [[Organisationsband_Bergwacht#1870 bis 1950 · Die Bergführer]]

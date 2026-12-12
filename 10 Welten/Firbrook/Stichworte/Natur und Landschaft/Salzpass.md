@@ -61,14 +61,14 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#3 · Die Gründung]]
   - [[Geschichtsbuch#4 · Die Quelle, der Weg und der Zoll]]
+  - [[Geschichtsbuch#Die Leute hinter dem Pass]]
   - [[Geschichtsbuch#Die Eroberung]]
   - [[Geschichtsbuch#Der Turm]]
   - [[Geschichtsbuch#Das Hospiz und der Orden]]
   - [[Geschichtsbuch#Drogo le Noir (1261)]]
   - [[Geschichtsbuch#Der Säumerkrieg (1312–1316)]]
   - [[Geschichtsbuch#Der Verrat am Salzpass (1388)]]
-  - [[Geschichtsbuch#Die Lawine am Hospiz (1478)]]
-  - … und 3 weitere Abschnitte
+  - … und 4 weitere Abschnitte
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#2.1 · Die Akteure]]
   - [[Oeffentliches_Netz#2.4 · Die wirtschaftlichen Achsen]]

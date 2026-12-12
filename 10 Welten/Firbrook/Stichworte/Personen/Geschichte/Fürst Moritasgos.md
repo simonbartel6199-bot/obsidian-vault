@@ -18,15 +18,15 @@ Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirte
 ## Stichworte
 - Chr. · Die Almen: Die Hirten treiben im Sommer das Vieh hinauf; seit Moritasgos teilen Grenzsteine die Almen zwischen Vorland und Kessel.
 - Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirten werden erschlagen, Hütten verbrannt; Fürst Moritasgos setzt sich allein zwischen die Herden und teilt die Almen mit Grenzsteinen
+- Der erste Grenzbegang: Moritasgos geht mit Vindogenia (Kessel) und Carantos (Vorland) die Grenzsteine ab; seitdem alle sieben Jahre *(Entwurf)*
 - Fürst Moritasgos herrscht über ein Haus, dem nur eine Halle geblieben ist.
+- Der erste Grenzbegang. Moritasgos lebt noch eine Generation.
+- Moritasgos bestimmt, dass man das alle sieben Jahre wiederholt, damit jeder Hirte die Steine wenigstens einmal mit den anderen gegangen ist, bevor er sie vergisst.
+- Daraus wird der Grenzbegang an den Grenzsteinen des Moritasgos, der bis heute alle sieben Jahre stattfindet.
 - Esunertos und neununddreißig seiner Männer werden an den Grenzsteinen auf der Alm gehängt, die einst Moritasgos gesetzt hatte.
 - Grenzsteine des Moritasgos
 - Alm an den Grenzsteinen des Moritasgos, Richtstätte der Aufständischen von 1053
-- Fürst Moritasgos setzt sich allein zwischen die Herden und teilt die Almen mit Grenzsteinen.
-- Unterstand an der Ringstraße; an den Grenzsteinen des Moritasgos
-- Samstag im August, alle sieben Jahre (zuletzt 2020, nächster 2027) — Grenzbegang an den Grenzsteinen des Moritasgos, mit gemeinsamem Essen · Grenzsteine im Südosten bei der Galgenalm · beide Almgenossenschaften · *formelbasiert*
-- ✓ Grenzbegang an den Grenzsteinen des Moritasgos, mit gemeinsamem Essen
-- … weitere 3 Stellen in den Fundstellen
+- … weitere 7 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Polizeiinspektion]] · [[Esunertos]]

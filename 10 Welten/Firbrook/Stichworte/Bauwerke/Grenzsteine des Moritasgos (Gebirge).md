@@ -17,13 +17,13 @@ Grenzsteine auf den Almen zwischen Vorland und Kessel, zum Teil erhalten
 
 ## Stichworte
 - Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirten werden erschlagen, Hütten verbrannt; Fürst Moritasgos setzt sich allein zwischen die Herden und teilt die Almen mit Grenzsteinen
+- Der erste Grenzbegang: Moritasgos geht mit Vindogenia (Kessel) und Carantos (Vorland) die Grenzsteine ab; seitdem alle sieben Jahre
 - Aufstand der Talleute gegen die Eroberer; drei Jahre Kleinkrieg aus den Wäldern, Höfe brennen, rund 300 Tote; der Aufstand wird niedergeschlagen, ihr Anführer und neununddreißig seiner Männer werden auf der Alm an den alten Grenzsteinen gehängt, der späteren Galgenalm
 - Dann teilt er die Almen mit Grenzsteinen, die Vorländer und Kesselleute gemeinsam setzen.
+- Im Sommer 725, als er alt ist, lässt er sich auf einem Maultier zu den Grenzsteinen hinaufführen und nimmt aus Vorland und Kessel die jüngsten Hirten mit, die das Setzen der Steine nicht mehr gesehen haben: aus dem Kessel Vindogenia, aus dem Vorland Carantos.
+- Daraus wird der Grenzbegang an den Grenzsteinen des Moritasgos, der bis heute alle sieben Jahre stattfindet.
 - Im Sommer 857 schickt er heimlich einen Boten über den Pass zum Raben und verrät ihm, wann der Fürst mit seinen Männern zur Alm zieht, um die Grenzsteine gegen das Vorland abzureiten.
 - Esunertos und neununddreißig seiner Männer werden an den Grenzsteinen auf der Alm gehängt, die einst Moritasgos gesetzt hatte.
-- Grenzsteine des Moritasgos
-- Grenzsteine auf den Almen zwischen Vorland und Kessel, zum Teil erhalten
-- Alm an den Grenzsteinen des Moritasgos, Richtstätte der Aufständischen von 1053
 
 ## Verbunden mit
 - [[Gebirge]]

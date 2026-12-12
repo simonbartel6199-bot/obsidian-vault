@@ -17,13 +17,13 @@ Brücke über die Schlucht, heute die Passstraße
 
 ## Stichworte
 - Erbstreit im Fürstenhaus: Zwei Brüder erheben beide den Zoll; Kampf an der Andekamsbrücke mit sieben Toten; der Jüngere zieht ins Vorland, seitdem erbt nur ein Sohn den Zoll
-- Streit um den verdoppelten Zoll; Fürst Dumnorix der Harte lässt den nordischen Händler Ketil und vier seiner Männer an der Andekamsbrücke erschlagen
+- Fürstin Andegnata baut das Zollhaus aus Stein am Westende der Andekamsbrücke
+- Streit um den verdoppelten Zoll; Fürst Dumnorix der Harte lässt den nordischen Händler Ketil und vier seiner Männer vor dem Zollhaus an der Andekamsbrücke  erschlagen
 - Der Brückenkrieg: Die Burgmannen verlangen an der Andekamsbrücke Zoll auch von Rittern; das Haus vom Vorland verweigert ihn; ein Tag Kampf auf der Brücke, über zwanzig Tote, viele stürzen in die Schlucht, unter ihnen der Anführer vom Vorland
 - Die Brücke bauen sie zu Ende und nennen sie nach ihm; im Mund der Säumer wird daraus über die Jahrhunderte die Andekamsbrücke, und unter diesem Namen führt die Passstraße bis heute über die Schlucht.
 - Im Frühjahr treffen sich die Männer beider Brüder an der Andekamsbrücke.
-- Dumnorix lässt ihn und vier seiner Männer an der Andekamsbrücke erschlagen und ihre Ware einziehen.
-- Tancrède lässt ihre Köpfe auf der Andekamsbrücke ausstellen, damit jeder Säumer sieht, wem das Tal nun gehört.
-- Die Burgmannen der Stadt halten die Andekamsbrücke.
+- Um 790 lässt Fürstin Andegnata am Westende der Andekamsbrücke ein Zollhaus aus Stein bauen, mit einem Schlagbaum aus Eichenholz und einer Stube, in der zwei Männer des Fürstenhauses Tag und Nacht wachen.
+- Dumnorix lässt ihn und vier seiner Männer vor dem Zollhaus an der Andekamsbrücke  erschlagen und ihre Ware einziehen.
 
 ## Verbunden mit
 - [[Gebirge]]
@@ -33,6 +33,7 @@ Brücke über die Schlucht, heute die Passstraße
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#4 · Die Quelle, der Weg und der Zoll]]
   - [[Geschichtsbuch#Der Erbstreit]]
+  - [[Geschichtsbuch#Der verschüttete Pass]]
   - [[Geschichtsbuch#Die Händler aus dem Norden]]
   - [[Geschichtsbuch#Die Eroberung]]
   - [[Geschichtsbuch#Der Brückenkrieg (1188)]]
