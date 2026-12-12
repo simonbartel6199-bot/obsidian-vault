@@ -1391,6 +1391,16 @@ Essen und Trinken sind im Gefahren- und Übergangsbereich verboten.
   Stoffen, Witterung, warmem Duschen der Einsatzkräfte oder großen Abwassermengen; im
   Übergangsbereich
 
+> [!info] In Firbrook *(Entwurf)*
+> - **Alarm:** Für Gefahrstoffe gibt es das Stichwort „TH U Chemie“ mit HLF 20, AB Gefahrgut/Umwelt und AB Dekon; es führt der B-Dienst. Nachgefordert werden der AB Atemschutz/Strahlenschutz und die Messkräfte des Landes ([[Organisationsband_Feuerwehr|Organisationsband Feuerwehr, Kapitel 9]]).
+> - **Wer unter Chemikalienschutzanzug geht:** nur die zwölf CSA-Träger der Gefahrstoffgruppe unter der Gruppenführerin **Hana Tanaka**, je Einsatz ein Trupp im Gefahrenbereich, ein Sicherheitstrupp und ein Trupp zur Ablösung. Den Lehrgang Gefahrstoffe (rund 18 Stunden) gibt die Ausbildung der Stadt.
+> - **Dekon:** Die Sofort-Dekon richten die ersten Kräfte vom HLF 20 ein. Den Dekon-Platz mit dem AB Dekon besetzt eine Gruppe aus dem zweiten Abmarsch unter einer Gruppenführerin oder einem Gruppenführer.
+> - **Beratung:** Fachberaterin Chemie und Gefahrstoffe ist **Kathleen Garrido**, Leiterin des Wasserlabors der Stadtwerke; Hana Tanaka arbeitet dort bei ihr.
+> - **A und B:** Strahlenschutz- und Absperrmaterial und Dosimeter liegen im AB Atemschutz/Strahlenschutz; Messungen machen die Messkräfte des Landes.
+> - **Wo es vorkommt:** an den Tankstellen, im Gewerbegebiet an der Isabeaustraße, am Güterbahnhof, auf den Passstraßen und auf den Höfen; bei Öl auf Fluss und Kanälen mit den Ölsperren aus dem AB Gefahrgut/Umwelt.
+> - **Übung:** Übungsabend „GAMS und Grundlagen Gefahrstoffeinsatz“ im September an der Hauptwache.
+> - **Beispiel:** Am Güterbahnhof tropft bei der Spedition Lavoie eine Flüssigkeit aus einem beschädigten Kunststoffbehälter auf einer Palette. Die Besatzung des HLF 20 hält Abstand, liest an der Kennzeichnung den Stoff ab, sperrt ab und richtet die Sofort-Dekon ein. Rhys Okafor übernimmt als B-Dienst; Kathleen Garrido bestätigt am Telefon, dass es eine verdünnte Säure ist. Ein Trupp der Gefahrstoffgruppe dichtet unter Chemikalienschutzanzug ab und setzt den Behälter in eine Auffangwanne, der Sicherheitstrupp steht bereit. Danach gehen beide über den Dekon-Platz, den die Gruppe aus dem zweiten Abmarsch aufgebaut hat.
+
 ---
 
 ## 12 · Begriffsglossar
