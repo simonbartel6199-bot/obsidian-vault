@@ -335,7 +335,7 @@ Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der We
 | Linus Haddad | 34 | Oberbrandmeister | Zugführer | Maschinist, Motorkettensäge, Drehleiter | ja |  |
 | Céline Marchand | 46 | Oberbrandmeisterin | Zugführerin | Motorkettensäge |  |  |
 | Simon Bartel | 27 | Brandmeister | Gruppenführer · Truppführer | Maschinist, Vorbeugender Brandschutz | *(offen)* | |
-| Aoife Murphy | 34 | Brandmeisterin | Gruppenführerin | Motorkettensäge | ja |  |
+| Aoife Murphy | 34 | Brandmeisterin | Gruppenführerin · Leiterin des Atemschutzes *(Entwurf)* | Motorkettensäge | ja |  |
 | Tomás Herrera | 31 | Brandmeister | Gruppenführer | Maschinist, Motorkettensäge, Bootsführer |  | Lokführer, Wechselschicht |
 | Freya Nilsson | 28 | Brandmeisterin | Gruppenführerin | Motorkettensäge | ja |  |
 | Kwame Mensah | 38 | Brandmeister | Gruppenführer |  |  |  |
@@ -571,7 +571,7 @@ Die Wehr alarmiert nach **Einsatzstichworten** — B für Brand, TH für Technis
 
 ### Atemschutzüberwachung *(Entwurf)*
 
-Die Atemschutzüberwachung führt ein Melder oder einer der Führungsassistenten aus dem ELW 1 — auf jeden Fall jemand, der in keinem Trupp ist und sonst keine Aufgabe hat.
+Die Atemschutzüberwachung übernimmt eine Einsatzkraft, die keinem Trupp angehört und an der Einsatzstelle keine weitere Aufgabe hat — in der Regel der Melder oder ein Führungsassistent aus dem ELW 1.
 
 ### Ergänzung von außen
 

@@ -1224,11 +1224,11 @@ Gerätenummer, Standort, Herstellungsdatum, Prüfungen, Verwendung und Auffälli
 
 > [!info] In Firbrook *(Entwurf)*
 > - **Wer trägt:** Jede aktive Kraft hat nach der Ausbildung den Atemschutz, ausgenommen Anwärterinnen und Anwärter in der Grundausbildung und die wenigen, denen der Körperbau den Atemschutz verwehrt. Den Lehrgang Atemschutzgeräteträger (rund 25 Stunden) gibt die Ausbildung der Stadt an der Atemschutzstrecke der Hauptwache, nach der arbeitsmedizinischen Untersuchung.
-> - **Wer zuständig ist:** Träger ist die Stadt, unterstützt von der Wehrleitung. Leiter des Atemschutzes *(offen)*; Atemschutzgerätewarte sind die beiden Gerätewarte Ilan Cohen und Svea Johansson-Berg.
+> - **Wer zuständig ist:** Träger ist die Stadt, unterstützt von der Wehrleitung. Leiterin des Atemschutzes ist die Gruppenführerin **Aoife Murphy**; Atemschutzgerätewarte sind die beiden Gerätewarte Ilan Cohen und Svea Johansson-Berg.
 > - **Geräte:** Pressluftatmer Dräger PSS AirBoss, Vollmaske Dräger FPS 7000, Druckluftflaschen von Dräger, für Stadt und Dörfer gleich. Auf dem HLF 20 vier Pressluftatmer; Nachschub im AB Atemschutz/Strahlenschutz und im Rollcontainer Atemschutz für den GW-L mit 9 Geräten und zweimal 24 Flaschen. Jeder Pressluftatmer hat einen Notsignalgeber.
 > - **Übungen:** Die jährliche Belastungsübung läuft an der Atemschutzstrecke, dazu Übungsabende zum Atemschutznotfall (Organisationsband Feuerwehr, Kapitel 7 und 14).
 > - **Instandhaltung:** In der Atemschutzwerkstatt im Obergeschoss des Nordflügels, getrennt in unrein und rein mit Durchreiche; im reinen Teil Prüfung und Füllstation ([[Dienstgebaeudebuch_Feuerwache]]).
-> - **Atemschutzüberwachung im Einsatz:** Sie führt ein Melder oder einer der Führungsassistenten, auf jeden Fall jemand, der in keinem Trupp ist und sonst keine Aufgabe hat ([[Organisationsband_Feuerwehr#Atemschutzüberwachung|Organisationsband Feuerwehr, Kapitel 9]]).
+> - **Atemschutzüberwachung im Einsatz:** Die Atemschutzüberwachung übernimmt eine Einsatzkraft, die keinem Trupp angehört und an der Einsatzstelle keine weitere Aufgabe hat — in der Regel der Melder oder ein Führungsassistent aus dem ELW 1. ([[Organisationsband_Feuerwehr#Atemschutzüberwachung|Organisationsband Feuerwehr, Kapitel 9]]).
 
 ---
 
