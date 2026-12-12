@@ -183,7 +183,7 @@ Die Wehr ist **rein ehrenamtlich**, ohne Tagbereitschaft und ohne Wachbesetzung.
 
 ### Woraus sich die Stärke ergibt
 
-1. **Besetzung je Fahrzeug für die Rechnung.** Gerechnet wird nicht mit voller Besetzung: Löschfahrzeuge **1/6**, das HLF 20 mit seiner Staffelkabine **1/5**, alle übrigen Fahrzeuge **1/1**, KdoW **1/0**, Einsatzleitwagen **0/2**, weil der Führungsdienst mit dem KdoW kommt. Ausrücken darf ein Löschfahrzeug schon mit **1/5**, zur Not auch mit weniger. *(Entwurf)*
+1. **Besetzung je Fahrzeug für die Rechnung.** Gerechnet wird nicht mit voller Besetzung: Löschfahrzeuge **1/6**, das HLF 20 mit seiner Staffelkabine **1/5**, alle übrigen Fahrzeuge **1/1**, KdoW **1/0**, Einsatzleitwagen **0/2**, weil der Führungsdienst mit dem KdoW kommt. Ausrücken darf ein Löschfahrzeug schon mit **1/5**, bei Bedarf auch mit weniger.
 2. **Summe Hauptwache.** Vier Löschfahrzeuge (zwei LF 10, zwei LF 20 KatS) zu je 1/6 = **28** und das HLF 20 zu 1/5 = **6**; Drehleiter, Rüstwagen, TLF 20/40, Gerätewagen Logistik, Wechsellader, Wechsellader mit Kran und Gerätewagen Boot zu je 1/1 = **14**; KdoW in der Halle 1/0 = **1**; ELW 1 0/2 = **2**. Zusammen **51** Funktionen je Einsatz mit allen Fahrzeugen (28 + 6 + 14 + 1 + 2).
 3. **Ausfallreserve.** Für Schicht, Urlaub, Krankheit, Lehrgänge und Kräfte, die auswärts arbeiten, braucht eine Freiwillige Wehr das Doppelte jeder Funktion: **51 × 2 = 102**, also rund **100**.
 4. **Ergebnis.** Hauptwache rund **100** Aktive, davon **30** in Stufe 1. Wache Nordwest: beide Fahrzeuge zusammen 1/4 und 1/1 = **7** Funktionen, mit etwas mehr Reserve **18** Aktive, weil die kleine Wache Ausfälle schlechter auffängt. Stadtwehr rund **118** Aktive. Die Kabinen haben Platz für mehr; Neumitglieder sind willkommen.
@@ -551,7 +551,7 @@ Die Wehr alarmiert nach **Einsatzstichworten** — B für Brand, TH für Technis
 | **B 1** | Mülltonne, Fläche klein, Pkw | LF, TLF 20/40 | — | Gruppenführer |
 | **B 2** | mehrere Pkw, Gasflasche im Freien, Bus | ELW 1, LF, TLF 20/40 | zweites LF | C-Dienst |
 | **B 3** | Gebäudebrand, Kamin, Keller, Person im Gebäude | ELW 1, LF, TLF 20/40, **DLK** | zweites LF | C-Dienst |
-| **B BMA** | Auslösung einer Brandmeldeanlage | ELW 1, LF, TLF 20/40, **DLK** | — | C-Dienst *(Entwurf)* |
+| **B BMA** | Auslösung einer Brandmeldeanlage | ELW 1, LF, TLF 20/40, **DLK** | — | C-Dienst |
 | **B 4** | Kirche, Gaststätte, Brandausweitung | wie B 3 | zweites LF, das andere Paar | B-Dienst |
 | **B 5** | Pflegeheim, Krankenhaus, Tiefgarage | wie B 3 | wie B 4, AB Atemschutz, AB Hygiene, GW-L | B-Dienst, A-Dienst |
 | **B Wald / Fläche groß** | Wald, Hang, Vegetation | LF 20 KatS, TLF 20/40, im Westen TLF-WB | LF 10 Allrad, AB Wasser, AB Waldbrand, AB Schlauch | C-Dienst |
