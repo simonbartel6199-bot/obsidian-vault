@@ -15,6 +15,7 @@ Um 30 vor unserer Zeit stirbt der Fürst aus dem Haus des Vindoros, und er hinte
 
 ## Stichworte
 - Abschnitt: Der Erbstreit
+- Abschnitt: Die Leute hinter dem Pass
 - Abschnitt: Die Blütezeit
 - Abschnitt: Die dunklen Jahre
 - Abschnitt: Der verschüttete Pass
@@ -28,6 +29,7 @@ Um 30 vor unserer Zeit stirbt der Fürst aus dem Haus des Vindoros, und er hinte
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#5 · Brüder, Blüte und die dunklen Jahre]]
   - [[Geschichtsbuch#Der Erbstreit]]
+  - [[Geschichtsbuch#Die Leute hinter dem Pass]]
   - [[Geschichtsbuch#Die Blütezeit]]
   - [[Geschichtsbuch#Die dunklen Jahre]]
   - [[Geschichtsbuch#Der verschüttete Pass]]

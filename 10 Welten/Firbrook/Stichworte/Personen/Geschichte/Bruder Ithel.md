@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 Bruder Ithel, der Bibliothekar, rettet die Bücher aus den Trümmern, unter ihnen die Chronik des Mael.
 
 ## Stichworte
-- Bruder Ithel, der Bibliothekar, ist in dieser Nacht bei den Büchern geblieben; er rettet sie aus den Trümmern, unter ihnen die Chronik des Mael *(Entwurf)*, und trägt sie ins Tal, wo sie den Grundstock der Bibliothek bilden.
+- Bruder Ithel, der Bibliothekar, ist in dieser Nacht bei den Büchern geblieben; er rettet sie aus den Trümmern, unter ihnen die Chronik des Mael, und trägt sie ins Tal, wo sie den Grundstock der Bibliothek bilden.
 - Sabine Metcalfe (49), Restauratorin in der Handschriftenwerkstatt — arbeitet im Westflügel der Hochschule an den Büchern, die Bruder Ithel 1094 aus der Lawine trug, mit Pinsel, Lupe und Engelsgeduld.
 - Bruder Ithel, der Bibliothekar, rettet die Bücher aus den Trümmern, unter ihnen die Chronik des Mael.
 - Booth wacht an der Torhalle über die Hochschule, in deren Westflügel Metcalfe die Bücher des Bruders Ithel restauriert

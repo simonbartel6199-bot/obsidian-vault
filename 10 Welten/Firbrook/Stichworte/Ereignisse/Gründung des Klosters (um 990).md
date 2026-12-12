@@ -23,7 +23,7 @@ Gründung des Klosters am Hang bei der Quelle
 
 ## Verbunden mit
 - Epoche: [[Zoll, Blut und Nordmänner (Epoche)]]
-- Personen: [[Fionnán]] · [[Gunnhild]] · [[Ulf Breitschulter]]
+- Personen: [[Fionnán]] · [[Fürst Moritasgos]] · [[Gunnhild]] · [[Ulf Breitschulter]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

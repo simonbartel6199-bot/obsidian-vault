@@ -53,11 +53,11 @@ Pass, Passstraße Ost über Glenhaven · Osten, ca. 2.260 m
   - [[Geschichtsbuch#Der verschüttete Pass]]
   - [[Geschichtsbuch#Die Händler aus dem Norden]]
   - [[Geschichtsbuch#Der Rabe]]
+  - [[Geschichtsbuch#Die Namen der Verschleppten]]
   - [[Geschichtsbuch#Der Mönch]]
   - [[Geschichtsbuch#Das Hospiz und der Orden]]
   - [[Geschichtsbuch#Der Wolf am Pilgrims Pass (1203–1205)]]
-  - [[Geschichtsbuch#Der Säumerkrieg (1312–1316)]]
-  - … und 2 weitere Abschnitte
+  - … und 3 weitere Abschnitte
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#Um 1170 bis 1811 · Das Hospiz]]
   - [[Organisationsband_Bergwacht#1870 bis 1950 · Die Bergführer]]

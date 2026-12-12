@@ -14,12 +14,12 @@ tags: [firbrook, stichwort, ereignis, entwurf]
 Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirten werden erschlagen, Hütten verbrannt; Fürst Moritasgos setzt sich allein zwischen die Herden und teilt die Almen mit Grenzsteinen
 
 ## Stichworte
+- Bald stehen auf den Almen doppelt so viele Tiere wie zu Senoviras Zeit, das Gras wird kurz, und im Spätsommer müssen die Hirten höher hinauf, als ihre Väter je gegangen sind.
+- Die Leute aus dem Hauptort ziehen sich nach ein paar Sommern auf die Weiden am Burghügel zurück, aber die Enge auf den Almen bleibt, und Vorland und Kessel geben einander die Schuld.
 - Ohne Zoll wird das Vieh zum Reichtum, und das Vieh braucht Almen.
 - Um 700 bricht der Almstreit aus.
 - Im dritten Sommer erschlagen Kesselleute zwei Hirten aus dem Vorland, und die Vorländer brennen dafür drei Almhütten nieder.
 - Fürst Moritasgos herrscht über ein Haus, dem nur eine Halle geblieben ist.
-- Also geht er im vierten Sommer selbst auf die Alm, allein und ohne Waffe, und setzt sich zwischen die Herden.
-- Dann teilt er die Almen mit Grenzsteinen, die Vorländer und Kesselleute gemeinsam setzen.
 
 ## Verbunden mit
 - Epoche: [[Brüder, Blüte und die dunklen Jahre (Epoche)]]

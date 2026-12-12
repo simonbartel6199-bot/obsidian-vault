@@ -18,12 +18,12 @@ Eine Lawine zerstört Teile des Klosters am Hang
 - In der Christnacht 1094 sind die Brüder zur Mette in der kleinen Kirche versammelt, als sich über ihnen nach tagelangem Schneefall eine Lawine löst.
 - Sie reißt die Kirche und die Hälfte der Gebäude mit.
 - Die Überlebenden graben bis zum Morgen mit bloßen Händen.
+- Bruder Ithel, der Bibliothekar, rettet die Bücher aus den Trümmern, unter ihnen die Chronik des Mael.
 - Abt Ilbert gehört zu den Überlebenden.
-- Er erklärt, Gott habe gesprochen: Der Hang sei ein Ort für Einsiedler, nicht für ein Kloster.
 
 ## Verbunden mit
 - Epoche: [[Die Normannen (Epoche)]]
-- Personen: [[Abt Ilbert]]
+- Personen: [[Abt Ilbert]] · [[Bruder Ithel]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

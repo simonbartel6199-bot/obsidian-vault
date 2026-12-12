@@ -17,6 +17,7 @@ Bergsturz über dem Pilgrims Pass begräbt den Saumweg und eine Säumerkolonne; 
 - Um 610 löst sich nach einem nassen Frühjahr eine Bergflanke über dem Pilgrims Pass.
 - Der Bergsturz begräbt den Saumweg und eine Säumerkolonne mit Mensch und Tier.
 - Der Pass ist für anderthalb Jahrhunderte unbegehbar.
+- Divixta, deren Großvater noch Züge über den Pilgrims Pass geführt hat, treibt als Erste aus dem Hauptort eine Herde auf die Weiden unterhalb der Quelle, wo bis dahin nur Vorland und Kessel weideten; die Quelle, sagt sie, gehöre allen.
 - Um 760 haben Säumer aus dem Osten einen neuen Weg über den Schutt gefunden und ausgebaut.
 - Der Pilgrims Pass ist wieder offen.
 

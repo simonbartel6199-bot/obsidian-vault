@@ -18,6 +18,7 @@ Das Sonnenfeuer: Litumara lässt auf dem Burghügel ein Feuer entzünden, das dr
 - Im Winter 539 lässt Litumara auf dem Burghügel ein großes Feuer entzünden, das drei Tage und Nächte brennt, damit die Sonne zurückfindet.
 - Ob das Feuer half, weiß niemand.
 - Seitdem brennt in der längsten Nacht des Jahres ein Feuer auf dem Burghügel, das Sonnenfeuer.
+- In der längsten Nacht, am Sonnenfeuer, kommen alle drei Schlüssel zusammen, und es wird ausgeteilt wie zu Litumaras Zeit, an jedes Haus nach der Zahl seiner Köpfe, auch an die Halle des Fürsten.
 
 ## Verbunden mit
 - Epoche: [[Brüder, Blüte und die dunklen Jahre (Epoche)]]

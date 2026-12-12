@@ -14,15 +14,15 @@ Seitdem brennt in der längsten Nacht des Jahres ein Feuer auf dem Burghügel, d
 
 ## Stichworte
 - Seitdem brennt in der längsten Nacht des Jahres ein Feuer auf dem Burghügel, das Sonnenfeuer.
+- In der längsten Nacht, am Sonnenfeuer, kommen alle drei Schlüssel zusammen, und es wird ausgeteilt wie zu Litumaras Zeit, an jedes Haus nach der Zahl seiner Köpfe, auch an die Halle des Fürsten.
 - In der Wintersonnenwende 858, während auf dem Burghügel das Sonnenfeuer brennt, empfängt Litaviccos den Raben.
+- Im Winter darauf trägt er als erster Nordmann einen Klotz Holz auf den Burghügel zum Sonnenfeuer, und seitdem tun es alle.
 - 540 · Der Kornspeicher: Fürstin Litumara lässt neben der Halle den Kornspeicher mit den drei Schlüsseln bauen; im Winter davor brennt auf der Kuppe das erste Sonnenfeuer.
 - Heute: Burgherr ist Alwyn von Eporedor (*1962), Vorsitzender der Stiftung, der in der längsten Nacht das Sonnenfeuer entzündet; an Silvester steigt von den Wehrplatten das Feuerwerk der Stadt, mit seiner Frau Gwyneth (*1965), die die Geschäfte der Stiftung führt.
 - Als eigene Gruppe nimmt man sie wahr, wenn es um die alten Rechte und Bräuche geht, etwa das Sonnenfeuer; im Alltag sind sie längst alle.
 - In der Wintersonnenwende 858 empfängt Fürst Litaviccos den Raben beim Sonnenfeuer, und für Ketil wird Wergeld gezahlt: ein Preis für ein Leben statt einer Rache.
 - Giles Coady (53), Erster Polizeihauptkommissar, Stellvertreter und Leiter der Führungsgruppe — plant mit der Führungsgruppe jeden Einsatz, der mehr als eine Dienstgruppe braucht: das Derby der Pässe, den Weihnachtsmarkt, die Rennwochenenden und das Sonnenfeuer.
 - Olivier Hay (41), Polizeihauptkommissar, Einsatzplanung — rechnet für Giles Coady aus, wie viele Kräfte das Derby der Pässe, der Weihnachtsmarkt mit der Sperrung der Neustadt für Autos an den Adventswochenenden und das Sonnenfeuer brauchen, und fordert beim Präsidium an, was das Tal nicht selbst hat.
-- Was das bedeutet: Das Sonnenfeuer brennt bis heute in der längsten Nacht auf der Burg.
-- Dezember, die längste Nacht, abends — Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hinauf, der Burgherr entzündet das Feuer, dabei läuten die Glocken der Kirche · Unterstadt, Burgweg und Burg · Stadt mit der Stiftung der Burgherren und der Kirche · *fest* · für alle
 
 ## Verbunden mit
 - [[Das Sonnenfeuer (539)]] · [[Der Frieden der längsten Nacht (858)]] · [[Burg (Unterstadt)]] · [[Burgweg]] · [[Käthe MacDonald]] · [[Chris Tus]] · [[Sandrine Collet]] · [[Mathis Barbier]]
@@ -34,6 +34,7 @@ Seitdem brennt in der längsten Nacht des Jahres ein Feuer auf dem Burghügel, d
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#Die dunklen Jahre]]
   - [[Geschichtsbuch#Der Frieden der längsten Nacht]]
+  - [[Geschichtsbuch#Die Nordmänner bleiben]]
 - [[Bauwerksbuch_Burg]]
   - [[Bauwerksbuch_Burg#5 · Der Bau in Etappen]]
 - [[Buch_der_Menschen_Firbrook]]
