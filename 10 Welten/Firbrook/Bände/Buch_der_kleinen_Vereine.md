@@ -1,4 +1,4 @@
-# Buch der kleinen Vereine *(Entwurf)*
+# Buch der kleinen Vereine
 
 **Zweck:** alle Vereine, Gruppen und festen Runden der Stadt und der Dörfer außer den drei großen Vereinen (Vereinsbücher Fußball, Handball, Eishockey) und den Organisationen mit eigenem Band.
 

@@ -1,4 +1,4 @@
-# Buch der Menschen Firbrooks *(Entwurf)*
+# Buch der Menschen Firbrooks
 
 Ausgelagertes Buch zum *Stadtbuch Firbrook* und zu den Viertelbänden.
 

@@ -1,4 +1,4 @@
-# Vereinsbuch Candlewick HC *(Entwurf)*
+# Vereinsbuch Candlewick HC
 
 ## Gliederung
 

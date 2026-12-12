@@ -1,4 +1,4 @@
-# Fuhrparkdokument Feuerwehr *(Entwurf)*
+# Fuhrparkdokument Feuerwehr
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
