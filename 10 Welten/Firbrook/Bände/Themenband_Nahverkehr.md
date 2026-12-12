@@ -388,7 +388,7 @@ Bei Sturm steht die Bahn still; seit 1994 gilt das ohne Ausnahme.
 
 **Barrierefreiheit.** Die alten Straßenbahnwagen sind hochflurig. Sie halten deshalb an erhöhten Bahnsteigen, und an jeder Endhaltestelle liegt eine Klapprampe bereit. Busse und Züge sind barrierefrei.
 
-**Lieferverkehr.** Fahrzeuge sind in der Stadt nicht allgemein verboten. Wo und wann Transporter und Lieferwagen fahren dürfen, regeln Verwaltung und Infrastruktur *(offen)*.
+**Lieferverkehr.** Fahrzeuge sind in der Stadt nicht allgemein verboten. In der Altstadt fahren Transporter und Lieferwagen bis 9 Uhr morgens, in den übrigen Vierteln frei, mit Ladezonen an den Hauptstraßen (Themenband Infrastruktur, Kapitel 6). *(Entwurf)*
 
 ## 10 · Mit der Bahn durch die Stadt
 
