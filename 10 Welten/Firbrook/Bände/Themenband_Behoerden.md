@@ -26,7 +26,7 @@
 |---|---|
 | **Art** | Integrierte Leitstelle für Feuerwehr und Rettungsdienst |
 | **Lage** | außerhalb des Tals |
-| **Funkrufname** | Leitstelle *(offen)* *(Entwurf)* |
+| **Funkrufname** | Leitstelle |
 | **Notruf** | 112 für Feuer und Rettung; der Notruf 110 geht an die Polizei |
 | **Zuständig für** | die Feuerwehr der Stadt und der drei Dörfer, den Rettungsdienst mit dem Rettungshubschrauber, den Krankentransport, die Brandmeldeanlagen |
 

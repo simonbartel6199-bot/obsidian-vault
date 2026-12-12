@@ -739,14 +739,14 @@ Am HLF 20 gilt das Muster für alle: Die Bergsilhouette beginnt an der Tür der 
 | TLF 20/40 | 1/24-1 | | GW-L | 1/73-1 |
 | DLK 23/12 | 1/34-1 | | | |
 | LF 10 Magirus | 1/44-1 | | **Wache Nordwest:** | |
-| LF 10 Ziegler | 1/44-2 | | LF 16 | 2/49-1 |
+| LF 10 Ziegler | 1/44-2 | | LF 16 | 2/45-1 |
 | HLF 20 | 1/46-1 | | TLF-WB | 2/29-1 |
 | LF 20 KatS Magirus | 1/48-1 | | | |
 | LF 20 KatS Ziegler | 1/48-2 | | | |
 
-**Abrollbehälter** haben keinen Funkrufnamen; sie heißen nach ihrem Kürzel, etwa AB-Atemschutz, AB-Wasser oder AB-Hochwasser. **Personen** haben keinen eigenen Funkrufnamen, solange sie auf einem Fahrzeug sitzen; gerufen wird das Fahrzeug. Funktionen ohne Fahrzeug haben einen Funktionsrufnamen (unten). *(Entwurf)*
+**Abrollbehälter** haben keinen Funkrufnamen; sie heißen nach ihrem Kürzel, etwa AB-Atemschutz, AB-Wasser oder AB-Hochwasser. **Personen** haben keinen eigenen Funkrufnamen, solange sie auf einem Fahrzeug sitzen; gerufen wird das Fahrzeug. Funktionen ohne Fahrzeug haben einen Funktionsrufnamen (unten).
 
-### Funk *(Entwurf)*
+### Funk
 
 **Grundlage** ist das Funkrufnamenverzeichnis des Landes: Ortskennung **Firbrook** für Stadt und Dörfer, weil die Stadt Aufgabenträger aller vier Wehren ist; Standortkennung je Wache und Feuerwehrhaus, Fahrzeugkennzahl nach Fahrzeugart, laufende Nummer ab 1. Die führende Null wird nicht gesprochen.
 
@@ -780,7 +780,7 @@ Am HLF 20 gilt das Muster für alle: Die Bergsilhouette beginnt an der Tür der 
 
 **Handfunkgeräte auf Fahrzeugen** tragen den Rufnamen des Fahrzeugs mit einer Ziffer dahinter: **.1** Fahrzeugführer, **.2** Maschinist, **.3** erster Trupp, **.4** zweiter Trupp. Gesprochen etwa „Florian Firbrook eins sechsundvierzig eins drei“. Im Einsatzstellenfunk darf stattdessen die Funktion gesagt werden, etwa „Angriffstrupp HLF“.
 
-**Leitstelle.** Die Integrierte Leitstelle außerhalb des Tals heißt am Funk **„Leitstelle *(offen)*“** (Themenband Behörden, Kapitel 2).
+**Leitstelle.** Die Integrierte Leitstelle außerhalb des Tals heißt am Funk **„Leitstelle“** (Themenband Behörden, Kapitel 2).
 
 **Digitalfunk.** Gefunkt wird im Digitalfunk BOS. Mit der Leitstelle spricht die Wehr im **Netzbetrieb (TMO)** in der Rufgruppe der Feuerwehr Firbrook; bei größeren Lagen weist die Leitstelle eine eigene **Einsatzrufgruppe** zu und kündigt den Wechsel per Sammelruf an. An der Einsatzstelle wird im **Direktbetrieb (DMO)** gefunkt, je Abschnitt eine DMO-Gruppe; die Einsatzleitung legt sie fest. TMO-Gruppen haben vierstellige, DMO-Gruppen dreistellige Kurzwahlen. Die Dörfer funken in denselben Gruppen wie die Stadt. Analogfunk gibt es nicht mehr; die Sirenen und Meldeempfänger alarmiert die Leitstelle digital.
 

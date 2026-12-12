@@ -188,7 +188,7 @@ Candlewick hat eine **eigene Freiwillige Feuerwehr** im Feuerwehrhaus aus gelbem
 |---|---|
 | **Aktive** | rund 12 |
 | **Besatzung** | das TLF fasst höchstens **1/2**; die übrigen Aktiven rücken zu Fuß nach |
-| **Funkrufnamen** | Florian Firbrook 5/24-1 (TLF 4000); Wehrführer 5/91-1 *(Entwurf)* |
+| **Funkrufnamen** | Florian Firbrook 5/24-1 (TLF 4000); Wehrführer 5/91-1 |
 | **Leitung** | Wehrführer Callum Strachan (52), Stellvertreterin Mairi Lowther (38), Gerätewart Garth Moffat (61) |
 | **Übung** | jeden zweiten Donnerstag ab 19:30 im Feuerwehrhaus; einmal im Jahr die gemeinsame Übung Vegetationsbrand mit Stadt und Dorfwehren |
 

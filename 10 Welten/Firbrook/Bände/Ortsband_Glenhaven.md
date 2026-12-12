@@ -190,7 +190,7 @@ Glenhaven hat eine **eigene Freiwillige Feuerwehr** mit eigenem Feuerwehrhaus (G
 | Feld | Angabe |
 |---|---|
 | **Aktive** | rund 26; viel für 480 Einwohner, aber die Wehr gehört im Dorf zur Gemeinschaft. Im Alltag rückt das StLF mit höchstens 1/5 aus, das TLF mit 1/1 |
-| **Funkrufnamen** | Florian Firbrook 3/49-1 (StLF), 3/23-1 (TLF); Wehrführer 3/91-1 *(Entwurf)* |
+| **Funkrufnamen** | Florian Firbrook 3/49-1 (StLF), 3/23-1 (TLF); Wehrführer 3/91-1 |
 | **Leitung** | Wehrführer Duncan Rideout (46), Stellvertreterin Kendra Penney (33), Gerätewart Wade Coombs (52) |
 | **Übung** | jeden zweiten Mittwoch ab 19:30 im Feuerwehrhaus; einmal im Jahr die gemeinsame Übung Vegetationsbrand mit Stadt und Dorfwehren |
 
