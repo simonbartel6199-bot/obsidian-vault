@@ -69,7 +69,6 @@ Alle Wagen nach den Regeln der TCR.
 | 6 | Hyundai Elantra N TCR | Team Firwater, Firbrook | Coralie Pengelly (28) |
 | 9 | Volkswagen Golf GTI TCR | Privatfahrer, Glenrowan | Kilian Nicolai (47) |
 | 11 | Audi RS 3 LMS TCR | Firglen Racing, Candlewick | Cariad Leone (22) |
-| 12 | Audi RS 3 LMS TCR | Firglen Racing, Candlewick | Simon Bartel (siehe Vollprofil) |
 | 18 | Volkswagen Golf GTI TCR | Stonehaven Touring, Stonehaven | Constanza Pereira (28) |
 | 19 | Volkswagen Golf GTI TCR | Stonehaven Touring, Stonehaven | Aurélien Galanis (32) |
 | 23 | Lynk & Co 03 FL TCR | Altenhafen Motorsport, Altenhafen | Sapphira Kovalenko (38) |
@@ -82,6 +81,7 @@ Alle Wagen nach den Regeln der TCR.
 | 52 | Honda Civic Type R TCR | Écurie François, Port Lismore | Enfys Kobayashi (25) |
 | 70 | Peugeot 308 TCR | Ellingford Racing, Ellingford | Lykke Makris (23) |
 | 71 | Peugeot 308 TCR | Ellingford Racing, Ellingford | Chaim Samuel (32) |
+| 87 | Audi RS 3 LMS TCR | Firglen Racing, Candlewick | Simon Bartel (siehe Vollprofil) *(Entwurf)* |
 | 88 | Honda Civic Type R TCR | Privatfahrer, Tarnmouth | Kadidja Akana (38) |
 
 ## Kapitel 4 · Cuprennen
@@ -94,6 +94,7 @@ Mehrere Klassen in einem Rennen.
 | 3 | Mercedes-AMG GT3 Evo | GT3 | Privatfahrerin, Stonehaven | Rita Stein (56) |
 | 4 | Audi R8 LMS GT3 Evo II | GT3 | Privatfahrerin, Halbrook | Klara Wolff (56) |
 | 8 | Porsche 911 GT3 R (992.2) | GT3 | Privatfahrer, Altenhafen | Neil Nicolas (50) |
+| 9 | BMW M2 Cup | BMW M2 Cup | Racing Neelville, Neelville | Boutique-Besitzerin (siehe Vollprofil) *(Entwurf)* |
 | 14 | Porsche 911 Cup (992.2) | Porsche 911 Cup | Kilbrannan Cup Racing, Kilbrannan | Saga Dvořák (30) |
 | 15 | Porsche 911 Cup (992.2) | Porsche 911 Cup | Kilbrannan Cup Racing, Kilbrannan | Edvin Petrow (40) |
 | 17 | Porsche 911 Cup (992.2) | Porsche 911 Cup | Val d'Orsenne Compétition, Val d'Orsenne | Maïwenn Kumar (30) |
@@ -115,7 +116,6 @@ Mehrere Klassen in einem Rennen.
 | 56 | BMW M2 Cup | BMW M2 Cup | Hohenstein Cup Team, Hohenstein | Maxence Desmet (34) |
 | 57 | BMW M4 GT4 | GT4 | Ellingford GT4 Team, Ellingford | Venia Amato (24) |
 | 58 | BMW M4 GT4 | GT4 | Ellingford GT4 Team, Ellingford | Campbell Fjodorow (40) |
-| 61 | BMW M2 Cup | BMW M2 Cup | Racing Neelville, Neelville | Mann aus dem Dorf im Kessel (siehe Vollprofil) |
 | 62 | BMW M2 Cup | BMW M2 Cup | Racing Neelville, Neelville | Silvester Asselin (41) |
 | 63 | BMW M2 Cup | BMW M2 Cup | Kirchacker Motorsport, Firbrook | Verity Jacquet (42) |
 | 64 | BMW M2 Cup | BMW M2 Cup | Kirchacker Motorsport, Firbrook | Kynan Ducharme (50) |

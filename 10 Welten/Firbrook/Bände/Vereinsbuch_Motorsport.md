@@ -105,13 +105,13 @@
 |---|---|
 | **Sitz** | Werkstatt von Morcant Griffin in Candlewick |
 | **Fahrzeuge** | zwei Audi RS 3 LMS TCR, ein Lastwagen mit Auflieger |
-| **Startnummern** | 11 und 12 |
+| **Startnummern** | 11 und 87 *(Entwurf)* |
 | **Teamchef** | Morcant Griffin (54) |
 | **Fahrer** | Simon Bartel (27), Cariad Leone (22) |
 
 **Morcant Griffin (54), Teamchef** — Karosseriebauermeister mit eigener Werkstatt in Candlewick; fuhr bis 2009 selbst Tourenwagen im Club und gründete danach das Team mit dem Geld aus dem Verkauf seines letzten Rennwagens. Richtet jede Delle am Wagen noch in der Nacht nach dem Rennen. Will einmal mit dem Team ein Rennen der großen Serien am Ring fahren.
 
-**Simon Bartel (27), Fahrer, Startnummer 12** — siehe Vollprofil Simon Bartel.
+**Simon Bartel (27), Fahrer, Startnummer 87** — siehe Vollprofil Simon Bartel. *(Entwurf)*
 
 **Cariad Leone (22), Fahrerin, Startnummer 11** — Physiotherapeutin in der Kuranlage, gerade fertig mit der Ausbildung, aus Candlewick; kam aus der Kartjugend des Clubs und fährt ihre zweite Saison im Team. Behandelt nach dem Rennen schon die Nacken der halben Boxengasse und hält die Startaufstellung jedes Rennens in einem kleinen Heft fest. Will die Serie gewinnen, bevor Morcant Griffin aufhört.
 
@@ -165,13 +165,13 @@
 | **Sitz** | Neelville |
 | **Fahrzeuge** | zwei BMW M2 Cup, ein Transporter mit Doppelanhänger |
 | **Klasse** | BMW M2 Cup |
-| **Startnummern** | 61 und 62 |
+| **Startnummern** | 9 und 62 *(Entwurf)* |
 | **Teamchefin** | Marcella Renault (58) |
-| **Fahrer** | Mann aus dem Dorf im Kessel *(Name offen)*, Silvester Asselin (41) |
+| **Fahrer** | Boutique-Besitzerin *(Name offen)*, Silvester Asselin (41) *(Entwurf)* |
 
 **Marcella Renault (58), Teamchefin** — Fahrlehrerin aus Neelville; gründete das Team, als ihr ehemaliger Fahrschüler Silvester Asselin unbedingt Rennen fahren wollte, und bringt seitdem den Nachwuchs des Dorfs zum Club. Steht bei jedem Rennen mit der Stoppuhr ihres Vaters an der Boxenmauer, obwohl die Zeitnahme alles misst. Will einmal den Titel der Klasse ins Dorf holen.
 
-**Mann aus dem Dorf im Kessel *(Name offen)*, Fahrer, Startnummer 61** — siehe Vollprofil.
+**Boutique-Besitzerin *(Name offen)*, Fahrerin, Startnummer 9** — siehe Vollprofil. *(Entwurf)*
 
 **Silvester Asselin (41), Fahrer, Startnummer 62** — Busfahrer im Regionalverkehr aus Neelville; kennt jede Kurve im Tal aus der Fahrerkabine und fährt im Rennen so gleichmäßig, dass man seine Rundenzeiten untereinander schreiben könnte. Spielt im Winter Curling. Will seiner früheren Fahrlehrerin einmal den Sieg in der Klasse schenken.
 
