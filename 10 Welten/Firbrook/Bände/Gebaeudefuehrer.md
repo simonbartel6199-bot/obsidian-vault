@@ -3817,7 +3817,7 @@ Fahrzeuge, Rufnamen und Abrollbehälter stehen im Fuhrparkdokument und im Organi
 
 **Adresse:** Isabeaustraße 33
 
-*Eröffnet 1934, Hotel 1937, Tribünen und Eisbahn 1950er, Fahrerlager und Camping 1972, Startbrücke mit LED-Anzeige, SAFER-Barrieren, Lichtpaneele und Hubschrauberlandeplatz 2012–2016 (Entwurf) · Art déco der 1920er und 1930er Jahre, in den Bauten der 1930er mit Formen der Stromlinie; Putz in Cremeweiß und Elfenbein über Travertin und schwarzem Granit, Akzente in Dunkelgrün, Rennrot, Schwarz, Messing, Gold und Chrom · außerhalb der Ortslage, im Südosten am Ende der Isabeaustraße, zwischen der Passstraße Süd und den Wiesen des Vorlands · Isabeaustraße 33*
+*Eröffnet 1934, Hotel 1937, Tribünen und Eisbahn 1950er, Fahrerlager und Camping 1972, Startbrücke mit LED-Anzeige, SAFER-Barrieren, Lichtpaneele und Hubschrauberlandeplatz 2012–2016 · Art déco der 1920er und 1930er Jahre, in den Bauten der 1930er mit Formen der Stromlinie; Putz in Cremeweiß und Elfenbein über Travertin und schwarzem Granit, Akzente in Dunkelgrün, Rennrot, Schwarz, Messing, Gold und Chrom · außerhalb der Ortslage, im Südosten am Ende der Isabeaustraße, zwischen der Passstraße Süd und den Wiesen des Vorlands · Isabeaustraße 33*
 
 **Geschichte**
 - Der Bau in Etappen steht im Bauwerksbuch (`Bauwerksbuch_Rennstrecke.md`).

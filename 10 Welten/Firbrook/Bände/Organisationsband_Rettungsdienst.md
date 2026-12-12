@@ -28,7 +28,7 @@
 | **Leitung** | Leitung Rettungsdienst Gwendolyn Harcourt · Ärztliche Leitung Rettungsdienst Dr. Corinne Lafrance |
 | Rufname und Kennungssystem | „Johannes Firbrook“ nach dem Schema des Landes, Standorte 1–4 und 9 (Kapitel 12) |
 
-**Einsatzzahlen** führt das Zahlenregister *(offen)*.
+**Einsatzzahlen** führt das Zahlenregister.
 
 ---
 
