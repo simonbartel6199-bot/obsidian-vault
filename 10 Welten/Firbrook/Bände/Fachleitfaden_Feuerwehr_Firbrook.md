@@ -593,7 +593,7 @@ bleibt.
 > - **Der Ton:** In der Wehr duzen sich alle, von der Anwärterin bis zur Wehrleitung, auch mit dem A-Dienst. Die Übergabeformel bleibt wörtlich, nur in der Du-Form: „Ich übernehme die Einsatzleitung. Übernimm du den …“
 > - **Führung und Verbindung (Punkt 5):** Befehlsstelle ist der ELW 1. An der Einsatzstelle wird im Direktbetrieb gefunkt, je Abschnitt eine DMO-Gruppe, die die Einsatzleitung festlegt; mit der Leitstelle im Netzbetrieb. Bei B 5 und Großschadenslagen kommt die Feuerwehreinsatzzentrale „Florian Firbrook“ im Funkraum der Hauptwache dazu ([[Organisationsband_Feuerwehr#Funk|Organisationsband Feuerwehr, Kapitel 12]]).
 > - **Versorgung (Punkt 4):** Lange Einsätze ergänzt die Einsatzleitung mit AB Atemschutz/Strahlenschutz, AB Hygiene, GW-L und Verpflegung.
-> - **Beispiel:** B 4, Brand in einer Gaststätte der Altstadt. Der C-Dienst führt, bis die Wehrleiterin Ivy Cormier am ELW 1 eintrifft. Nach der Lageeinweisung sagt sie: „Ich übernehme die Einsatzleitung. Übernimm du den Abschnitt Innenangriff.“ Die Zugführerin meldet über Funk an die Leitstelle: „Habe Einsatzleitung an Florian Firbrook 90-1 übergeben. Ich übernehme den Abschnitt Innenangriff.“
+> - **Beispiel:** B 4, Brand in einer Gaststätte der Altstadt. Der C-Dienst führt, bis die Wehrleiterin Ivy Cormier am ELW 1 eintrifft. Nach der Lageeinweisung sagt sie: „Ich übernehme die Einsatzleitung. Übernimm du den Abschnitt Innenangriff.“ Die Zugführerin meldet über Funk an die Leitstelle: „Habe Einsatzleitung an Florian Firbrook 1/10-1 übergeben. Ich übernehme den Abschnitt Innenangriff.“
 
 ---
 
