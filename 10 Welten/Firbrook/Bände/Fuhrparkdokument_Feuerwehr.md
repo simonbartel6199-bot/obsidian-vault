@@ -95,7 +95,7 @@ Die Tore der Hauptwache lassen **3,5 m** Breite und **4,0 m** Höhe frei, die St
 
 **Maße und Massen.** **7,10 × 2,50 × 3,30 m**, Radstand **3,56 m**. Leergewicht **12.900 kg**, zulässige Gesamtmasse **16.000 kg**.
 
-**Kabine.** Große Staffelkabine, Besatzung **1/5** (abweichend von der Norm 1/8, bewusst so; Ausnahmenregister 5), mit formschlüssig verbundenem Innenraum, großen Fenstern und Trittholm für sicheren Ein- und Ausstieg.
+**Kabine.** Große Staffelkabine, Besatzung **1/5** (abweichend von der Norm 1/8, herstellerbedingt), mit formschlüssig verbundenem Innenraum, großen Fenstern und Trittholm für sicheren Ein- und Ausstieg.
 
 **Aufbau.** **Schlingmann VARUS** in Edelstahl-Aluminium-Verbundbauweise nach DIN EN 1846 und DIN 14530-27: ein Gerippe aus rostfreien Edelstahl-Spezialprofilen, pneumatisch ausfahrbare Auftritte, dazu Gitterrostelemente, die die Auftrittsfläche erweitern. Helle LED-Lichtleisten in und am Aufbau leuchten Geräteräume und Umfeld aus. Die **Dachbeladung** ist vom Boden aus entnehmbar; am Heck eine **Einpersonen-Haspel**.
 
@@ -200,7 +200,7 @@ Die Tore der Hauptwache lassen **3,5 m** Breite und **4,0 m** Höhe frei, die St
 
 **Maße und Massen.** **7,30 × 2,50 × 3,30 m**, Radstand **3,915 m**, zulässige Gesamtmasse **15.000 kg**.
 
-**Kabine.** Gruppenkabine **1/8**, **zwei Pressluftatmer** in der Kabine (weniger als die Mindestbeladung, bewusst so; Ausnahmenregister 5).
+**Kabine.** Gruppenkabine **1/8**, **zwei Pressluftatmer** in der Kabine (weniger als die Mindestbeladung, herstellerbedingt).
 
 **Aufbau.** **Magirus AluFire 3**, LED-Umfeldbeleuchtung am Aufbau und über den Mannschaftstüren, Rückfahrkamera; ein tiefgezogener Geräteraum.
 
