@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - wohnt in einem der Fischerhäuser an der Netzgasse und hält mit Esme Bartel (Vollprofil) den Kindergottesdienst der Freien evangelischen Gemeinde: Esme macht die Deko, Maïka erzählt die Geschichten, mit einer eigenen Stimme für jede Figur
-- Begleitet die Lieder auf der Ukulele, nicht besonders gut, und sagt, den Kindern falle das nicht auf. *(Entwurf)*
+- Begleitet die Lieder auf der Ukulele, nicht besonders gut, und sagt, den Kindern falle das nicht auf
 
 ## Verbunden mit
 - [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Netzgasse]] · [[Esme Bartel]]

@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - spielt Rückraum links in der zweiten Mannschaft der Frauen von Firbrook HK, auf der anderen Seite von Esme Bartel (Vollprofil)
 - Tapet in der Kabine den Mitspielerinnen die Finger, weil sie es gerade gelernt hat, und schaut dafür Okke Feddersen jedes Mal über die Schulter
-- Will die Profimannschaft einmal betreuen, nicht in ihr spielen. *(Entwurf)*
+- Will die Profimannschaft einmal betreuen, nicht in ihr spielen
 
 ## Verbunden mit
 - [[Fischerwiek]] · [[Firbrook HK]] · [[Esme Bartel]] · [[Okke Feddersen]]

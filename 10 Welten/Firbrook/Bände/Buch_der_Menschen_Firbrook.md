@@ -332,7 +332,7 @@ Berg und Tin teilen sich die Zeitungen. Hadley isst bei Ferguson, Greenwood sitz
 
 **Seren Comeau (22), Kommentatorin Handball** — macht die Zahlen: Wurfquoten, Paraden, Zeitstrafen. Hat für jede Spielerin ein eigenes Blatt und liest im Notfall daraus Geburtstage vor.
 
-**Frédérique MacRae (25), Tätowiererin** — hat ihr eigenes kleines Studio an der Thibodeaustraße, ein Raum mit Schaufenster, in dem sie zwischen den Terminen zeichnet. Sticht feine Linien, Blumen und Schrift; Esme Bartel (Vollprofil) war eine ihrer ersten Kundinnen. Fährt im Winter an jedem freien Tag Ski und trägt auf dem Unterarm die Höhenlinien des Tals. *(Entwurf)*
+**Frédérique MacRae (25), Tätowiererin** — hat ihr eigenes kleines Studio an der Thibodeaustraße, ein Raum mit Schaufenster, in dem sie zwischen den Terminen zeichnet. Sticht feine Linien, Blumen und Schrift; Esme Bartel (Vollprofil) war eine ihrer ersten Kundinnen. Fährt im Winter an jedem freien Tag Ski und trägt auf dem Unterarm die Höhenlinien des Tals.
 
 
 *Kleine Geschäfte ohne eigene Personen: Drogerie, Bank und Post an der Herluinstraße, zwei weitere Apotheken, Praxen und die Läden in jedem vierten Haus.*
@@ -477,7 +477,7 @@ Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie
 
 ---
 
-**Verteilung Gartenfeld.** Je zehn Benannte am Bahnhof und im Gewerbe an der Bahn, an der Herluinstraße mit der Tätowiererin und im Kanalviertel mit der Tierärztin je elf und vierzehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses dreizehn von Antenne Firwater an der De-la-Haye-Straße und dreizehn von Kanal 9 an der Lagerhausstraße: 85, darunter 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood); 44 Frauen und 41 Männer. *(Entwurf)* Alter von 8 bis 76, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß. **Verwandtschaft:** Frank Reich ist, ohne es zu wissen, Zwillingsbruder von Franz Ohse (Buch der Menschen der Dörfer).
+**Verteilung Gartenfeld.** Je zehn Benannte am Bahnhof und im Gewerbe an der Bahn, an der Herluinstraße mit der Tätowiererin und im Kanalviertel mit der Tierärztin je elf und vierzehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses dreizehn von Antenne Firwater an der De-la-Haye-Straße und dreizehn von Kanal 9 an der Lagerhausstraße: 85, darunter 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood); 44 Frauen und 41 Männer. Alter von 8 bis 76, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß. **Verwandtschaft:** Frank Reich ist, ohne es zu wissen, Zwillingsbruder von Franz Ohse (Buch der Menschen der Dörfer).
 
 
 ## Fischerwiek
@@ -508,7 +508,7 @@ Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie
 
 **Smilla Ohlsen (17), Schülerin am MacCorquodale-Gymnasium** — war mit neun die Lucia der Grundschule und trägt die Lichterkrone bis heute für die Kleinen zur Probe. Arbeitet samstags im Gasthaus Zum Netz und will Bootsbauerin werden, wenn Ubbo Martensen sie lässt.
 
-**Maïka Robin (26), Lehrerin an der Grundschule Fischerwiek** — wohnt in einem der Fischerhäuser an der Netzgasse und hält mit Esme Bartel (Vollprofil) den Kindergottesdienst der Freien evangelischen Gemeinde: Esme macht die Deko, Maïka erzählt die Geschichten, mit einer eigenen Stimme für jede Figur. Begleitet die Lieder auf der Ukulele, nicht besonders gut, und sagt, den Kindern falle das nicht auf. *(Entwurf)*
+**Maïka Robin (26), Lehrerin an der Grundschule Fischerwiek** — wohnt in einem der Fischerhäuser an der Netzgasse und hält mit Esme Bartel (Vollprofil) den Kindergottesdienst der Freien evangelischen Gemeinde: Esme macht die Deko, Maïka erzählt die Geschichten, mit einer eigenen Stimme für jede Figur. Begleitet die Lieder auf der Ukulele, nicht besonders gut, und sagt, den Kindern falle das nicht auf.
 
 
 *Kleine Geschäfte ohne eigene Personen: keine; wer in der Altwiek etwas braucht, geht an die Sveinssonstraße.*
@@ -609,7 +609,7 @@ Larsen wohnt über Boysen und lässt sich die Haare bei Barbier schneiden. Hende
 
 **Fenna Mitchell (15), Schülersprecherin der Realschule** — hat durchgesetzt, dass der Innenhof in den Pausen auch für die Jüngeren offen ist und dass es am Kiosk Strachan wieder Lakritz gibt. Will später in den Rat und weiß schon, mit welchem Antrag sie anfängt.
 
-**Ivi Janssens (23), Physiotherapeutin in Ausbildung** — spielt Rückraum links in der zweiten Mannschaft der Frauen von Firbrook HK, auf der anderen Seite von Esme Bartel (Vollprofil). Tapet in der Kabine den Mitspielerinnen die Finger, weil sie es gerade gelernt hat, und schaut dafür Okke Feddersen jedes Mal über die Schulter. Will die Profimannschaft einmal betreuen, nicht in ihr spielen. *(Entwurf)*
+**Ivi Janssens (23), Physiotherapeutin in Ausbildung** — spielt Rückraum links in der zweiten Mannschaft der Frauen von Firbrook HK, auf der anderen Seite von Esme Bartel (Vollprofil). Tapet in der Kabine den Mitspielerinnen die Finger, weil sie es gerade gelernt hat, und schaut dafür Okke Feddersen jedes Mal über die Schulter. Will die Profimannschaft einmal betreuen, nicht in ihr spielen.
 
 
 *Kleine Geschäfte ohne eigene Personen: keine; die Schulen, die Dreifeldhalle und das Jugendzentrum.*
@@ -657,7 +657,7 @@ Ehlers und Blanchard wetten um die Erbsen, Bell zieht bei ihr die jungen Ahorne.
 
 ---
 
-**Verteilung Fischerwiek.** Zehn Benannte an der Sveinssonstraße, je elf in der Altwiek mit der Grundschullehrerin, in der Bunten Reihe mit dem Erzieher der Gemeindekita, am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer: 54, darunter 11 Inhaber aus Kapitel 9; 27 Frauen und 27 Männer. *(Entwurf)* Alter von 8 bis 79, Median rund 41. **Scherznamen** je einer in jedem Teilgebiet: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
+**Verteilung Fischerwiek.** Zehn Benannte an der Sveinssonstraße, je elf in der Altwiek mit der Grundschullehrerin, in der Bunten Reihe mit dem Erzieher der Gemeindekita, am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer: 54, darunter 11 Inhaber aus Kapitel 9; 27 Frauen und 27 Männer. Alter von 8 bis 79, Median rund 41. **Scherznamen** je einer in jedem Teilgebiet: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
 
 ## Im Wald an der Passstraße West
 

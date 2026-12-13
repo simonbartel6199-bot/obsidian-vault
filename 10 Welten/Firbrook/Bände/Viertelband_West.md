@@ -472,7 +472,7 @@ Die Menschen der Fischerwiek stehen im **Buch der Menschen Firbrooks**, Abschnit
 | Altwiek | Jarno Nommensen (29), Lehrer für Geschichte am MacCorquodale-Gymnasium |
 | Altwiek | Roman Tisch (57), Maler im Netzschuppen |
 | Altwiek | Smilla Ohlsen (17), Schülerin am MacCorquodale-Gymnasium |
-| Altwiek | Maïka Robin (26), Lehrerin an der Grundschule Fischerwiek *(Entwurf)* |
+| Altwiek | Maïka Robin (26), Lehrerin an der Grundschule Fischerwiek |
 | Bunte Reihe | Tammo Behrens (32), Uhrmacher im Nebenhaus |
 | Bunte Reihe | Edith Hinrichsen (79), Bewohnerin |
 | Bunte Reihe | Annette Coates (61), Weberin im Nebenhaus |
@@ -504,7 +504,7 @@ Die Menschen der Fischerwiek stehen im **Buch der Menschen Firbrooks**, Abschnit
 | Schulzentrum | Caitlin Hayes (28), Lehrerin an der Grundschule Fischerwiek |
 | Schulzentrum | Rurik Olsen (17), Schüler am Gymnasium |
 | Schulzentrum | Fenna Mitchell (15), Schülersprecherin der Realschule |
-| Schulzentrum | Ivi Janssens (23), Physiotherapeutin in Ausbildung *(Entwurf)* |
+| Schulzentrum | Ivi Janssens (23), Physiotherapeutin in Ausbildung |
 | Am Stadtrand | Jule Ehlers (34), Kleingärtnerin |
 | Am Stadtrand | Sandra Kraft (62), Kassiererin im Wiekmarkt |
 | Am Stadtrand | Petersson Findus (55), Ehrenamtlicher im Tierheim |
@@ -517,7 +517,7 @@ Die Menschen der Fischerwiek stehen im **Buch der Menschen Firbrooks**, Abschnit
 | Am Stadtrand | Liva Tadsen (8), Tochter von Jule Ehlers |
 | Am Stadtrand | Ghislain Reinhold (64), Bergführer |
 
-**Verteilung.** 54 Benannte, zehn an der Sveinssonstraße, je elf in der Altwiek mit der Grundschullehrerin, in der Bunten Reihe mit dem Erzieher der Gemeindekita, am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer, davon 11 Inhaber aus Kapitel 9; 27 Frauen und 27 Männer *(Entwurf)*, Alter von 8 bis 79, Median rund 41. Scherznamen: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
+**Verteilung.** 54 Benannte, zehn an der Sveinssonstraße, je elf in der Altwiek mit der Grundschullehrerin, in der Bunten Reihe mit dem Erzieher der Gemeindekita, am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer, davon 11 Inhaber aus Kapitel 9; 27 Frauen und 27 Männer, Alter von 8 bis 79, Median rund 41. Scherznamen: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
 
 ---
 
