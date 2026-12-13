@@ -419,7 +419,7 @@ An allen 18 Posten zeigen die Lichtpaneele dieselben Signale; die Flaggen bleibe
 | **Polizei** | Verkehrspolizei auf den Zufahrten, Motorräder, Parken im Kessel. |
 | **Bergbahnen** | haben die Raupe gebraucht abgegeben; im Winter hilft man sich bei Schnee mit Gerät aus. |
 | **Abschleppbetriebe des Tals** | stellen an Renntagen 2 Abschleppwagen und 3 Kranwagen. |
-| **Café Justine** | steht an den Rennwochenenden von Juni bis September mit dem Kaffeewagen, einem umgebauten Citroën Typ H in Creme und Rosa, im Fahrerlager; Justine Charbonneau (Vollprofil) mit ihrer Aushilfe Mira Babineau. *(Entwurf)* |
+| **Café Justine** | steht an den Rennwochenenden von Juni bis September mit dem Kaffeewagen, einem umgebauten Citroën Typ H in Creme und Rosa, im Fahrerlager; Justine Charbonneau (Vollprofil) mit ihrer Aushilfe Mira Babineau. |
 | **Serien** | bringen eigene Rennleiter und eigene Safety und Medical Cars; die Gesellschaft stellt Strecke, Posten und Technik. |
 | **Kirche** | Notfallseelsorge auf Anforderung. |
 | **Krankenhaus** | Fachgespräche für Posten und Personal nach schweren Unfällen. |
