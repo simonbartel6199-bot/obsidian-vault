@@ -260,9 +260,9 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 **Lola Caron (33), Organistin im Lichtspielhaus** — lernte an der Musikschule Klavier und durfte 2014 als Schülerin als Erste auf der wieder spielbaren Kinoorgel üben; spielt jeden Monat zum Stummfilm und sieht sich den Film vorher nie an, sondern spielt, was sie auf der Leinwand sieht. (Themenband Kultur und Medien).
 
-**Odile Charbonneau (58), Empfangschefin im Grand Hôtel de la Gare** — steht seit dreißig Jahren hinter dem Empfang aus Mahagoni unter den vier Uhren mit den Zeiten der großen Städte. Hat in all den Jahren keine einzige davon nachgestellt, denn „die Gäste sollen sehen, dass anderswo die Zeit anders geht“. Mit dem Konditor des Hauses, Didier Charbonneau, war sie verheiratet; ihre Tochter ist Justine Charbonneau (Vollprofil). *(Entwurf)*
+**Odile Charbonneau (58), Empfangschefin im Grand Hôtel de la Gare** — steht seit dreißig Jahren hinter dem Empfang aus Mahagoni unter den vier Uhren mit den Zeiten der großen Städte. Hat in all den Jahren keine einzige davon nachgestellt, denn „die Gäste sollen sehen, dass anderswo die Zeit anders geht“. Mit dem Konditor des Hauses, Didier Charbonneau, war sie verheiratet; ihre Tochter ist Justine Charbonneau (Vollprofil).
 
-**Didier Charbonneau (60), Konditor im Grand Hôtel de la Gare** — steht seit 1992 ab vier Uhr in der Backstube unter dem Hotel und backt für das Café de la Gare und die Confiserie an der De-la-Haye-Straße. Baut jeden Advent den Bahnhof mit der Kuppelhalle aus Lebkuchen und Zucker ins Schaufenster der Confiserie; die Fenster aus gegossenem Zucker hat ihm früher seine Tochter Justine Charbonneau (Vollprofil) eingesetzt, heute kommt sie dafür jedes Jahr an einem Montag vorbei. Wohnt im Kanalviertel und geht morgens zu Fuß zur Arbeit. *(Entwurf)*
+**Didier Charbonneau (60), Konditor im Grand Hôtel de la Gare** — steht seit 1992 ab vier Uhr in der Backstube unter dem Hotel und backt für das Café de la Gare und die Confiserie an der De-la-Haye-Straße. Baut jeden Advent den Bahnhof mit der Kuppelhalle aus Lebkuchen und Zucker ins Schaufenster der Confiserie; die Fenster aus gegossenem Zucker hat ihm früher seine Tochter Justine Charbonneau (Vollprofil) eingesetzt, heute kommt sie dafür jedes Jahr an einem Montag vorbei. Wohnt im Kanalviertel und geht morgens zu Fuß zur Arbeit.
 
 **Rhys Parry (31), Portier des Grand Hôtel** — steht unter der Marquise, trägt Koffer, ruft Taxis und weiß, welcher Gast welchen Zug nimmt. Hat sich eine Pfeife wie die des Dampfzugs gebaut und pfeift damit, wenn ein Taxi kommt; Odile hat es ihm verboten, er tut es trotzdem, nur leiser.
 
@@ -276,11 +276,11 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 **Celia Woodward (35), Wirtin der Crooked Lantern** — hat mit achtzehn bei Peggy Dunbar abends gezapft, um ihre Ausbildung zur Hotelfachfrau zu bezahlen, und nach Jahren in den Kurhotels das Pub 2021 übernommen. Den Schlüssel zum Hinterzimmer hat ihr Peggy selbst gebracht; die schiefe Laterne über der Tür hat sie nicht gerade hängen lassen und hängt vor jedem Heimspiel einen rot-schwarzen Schal daran. Seit sie hinter dem Tresen steht, kommen auch die Lanternmen vor dem Spiel wieder öfter zum Essen und nicht nur zum Trinken. Im Advent mit einem Stand auf dem Markt am Bahnhof.
 
-*Kleine Geschäfte ohne eigene Personen: Bäckerei, Reiseproviant und Andenken in den Arkaden der Kuppelhalle, Reisebüro im Grand Hôtel.* *(Entwurf)*
+*Kleine Geschäfte ohne eigene Personen: Bäckerei, Reiseproviant und Andenken in den Arkaden der Kuppelhalle, Reisebüro im Grand Hôtel.*
 
 #### Leise Verbindungen
 
-Berg und Tin teilen sich die Zeitungen. Hadley isst bei Ferguson, Greenwood sitzt an Fahrtagen neben ihr am Schuppen. Parry und Ferreira spielen Schach unter der Marquise, Charbonneau sieht es vom Empfang und sagt nichts. Dahl bekommt ihre Blumen für das Café von Mazur. Didier und Odile Charbonneau sind geschieden und arbeiten weiter im selben Haus, er in der Backstube, sie am Empfang. *(Entwurf)*
+Berg und Tin teilen sich die Zeitungen. Hadley isst bei Ferguson, Greenwood sitzt an Fahrtagen neben ihr am Schuppen. Parry und Ferreira spielen Schach unter der Marquise, Charbonneau sieht es vom Empfang und sagt nichts. Dahl bekommt ihre Blumen für das Café von Mazur. Didier und Odile Charbonneau sind geschieden und arbeiten weiter im selben Haus, er in der Backstube, sie am Empfang.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Gartenfeld, Abschnitt 2.1.*
 
@@ -479,7 +479,7 @@ Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie
 
 ---
 
-**Verteilung Gartenfeld.** Zehn Benannte im Gewerbe an der Bahn, je elf am Bahnhof mit dem Konditor, an der Herluinstraße mit der Tätowiererin und im Kanalviertel mit der Tierärztin und vierzehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses dreizehn von Antenne Firwater an der De-la-Haye-Straße und dreizehn von Kanal 9 an der Lagerhausstraße: 86, darunter 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood); 44 Frauen und 42 Männer. Alter von 8 bis 76, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß. **Verwandtschaft:** Frank Reich ist, ohne es zu wissen, Zwillingsbruder von Franz Ohse (Buch der Menschen der Dörfer); Odile und Didier Charbonneau sind die Eltern von Justine Charbonneau (Buch der Menschen der Dörfer). *(Entwurf)*
+**Verteilung Gartenfeld.** Zehn Benannte im Gewerbe an der Bahn, je elf am Bahnhof mit dem Konditor, an der Herluinstraße mit der Tätowiererin und im Kanalviertel mit der Tierärztin und vierzehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses dreizehn von Antenne Firwater an der De-la-Haye-Straße und dreizehn von Kanal 9 an der Lagerhausstraße: 86, darunter 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood); 44 Frauen und 42 Männer. Alter von 8 bis 76, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß. **Verwandtschaft:** Frank Reich ist, ohne es zu wissen, Zwillingsbruder von Franz Ohse (Buch der Menschen der Dörfer); Odile und Didier Charbonneau sind die Eltern von Justine Charbonneau (Buch der Menschen der Dörfer).
 
 
 ## Fischerwiek

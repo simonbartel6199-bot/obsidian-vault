@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - steht seit 1992 ab vier Uhr in der Backstube unter dem Hotel und backt für das Café de la Gare und die Confiserie an der De-la-Haye-Straße
 - Baut jeden Advent den Bahnhof mit der Kuppelhalle aus Lebkuchen und Zucker ins Schaufenster der Confiserie; die Fenster aus gegossenem Zucker hat ihm früher seine Tochter Justine Charbonneau (Vollprofil) eingesetzt, heute kommt sie dafür jedes Jahr an einem Montag vorbei
-- Wohnt im Kanalviertel und geht morgens zu Fuß zur Arbeit. *(Entwurf)*
+- Wohnt im Kanalviertel und geht morgens zu Fuß zur Arbeit
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Grand Hôtel de la Gare (Gartenfeld)]] · [[De-la-Haye-Straße]] · [[Justine Charbonneau]]

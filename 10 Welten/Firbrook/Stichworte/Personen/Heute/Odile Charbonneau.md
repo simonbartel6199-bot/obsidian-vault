@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - steht seit dreißig Jahren hinter dem Empfang aus Mahagoni unter den vier Uhren mit den Zeiten der großen Städte
 - Hat in all den Jahren keine einzige davon nachgestellt, denn „die Gäste sollen sehen, dass anderswo die Zeit anders geht“
-- Mit dem Konditor des Hauses, Didier Charbonneau, war sie verheiratet; ihre Tochter ist Justine Charbonneau (Vollprofil). *(Entwurf)*
+- Mit dem Konditor des Hauses, Didier Charbonneau, war sie verheiratet; ihre Tochter ist Justine Charbonneau (Vollprofil)
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Grand Hôtel de la Gare (Gartenfeld)]] · [[Didier Charbonneau]] · [[Justine Charbonneau]]
