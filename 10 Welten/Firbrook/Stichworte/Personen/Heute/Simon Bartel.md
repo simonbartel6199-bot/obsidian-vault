@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-27 Jahre · Brandmeister · Gruppenführer · Brandmeister, Truppführer, Maschinist, Vorbeugender Brandschutz · Fahrer · Fahrer, Startnummer 87 · Freiwillige Feuerwehr der Stadt
+27 Jahre · Brandmeister · Gruppenführer. Seit 2015 dabei, 11 Jahre, mit 16 in die Einsatzabteilung, Stufe 1, AL·EX 015 · Brandmeister, Truppführer, Maschinist, Vorbeugender Brandschutz · Fahrer · Fahrer, Startnummer 87 · Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - Gruppenführer
@@ -23,8 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Maschinist, Vorbeugender Brandschutz
 - ja
 - werktags nachmittags mit der Rollenden Praxis in den Dörfern
-- Stufe 1
-- Aussehen, Beruf, Wohnort, seit wann dabei, Helm und Eigenheit *(offen)*
+- Alles Weitere im Vollprofil
 - siehe Vollprofil Simon Bartel
 
 ## Verbunden mit
