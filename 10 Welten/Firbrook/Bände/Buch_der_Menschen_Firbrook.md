@@ -531,7 +531,7 @@ Ingwersen bringt Eriksson die Saiblinge und sitzt abends bei Tierney unter dem R
 
 **Lenny Gerlach (31), Elektriker bei den Stadtwerken** — hängt im Advent mit der Hebebühne die Lichterketten in die Mehlbeeren an der Sveinssonstraße und zu Mittsommer die Lampions an die Maibäume. Wohnt zur Miete im Nebenhaus von Tammo Behrens und bringt ihm dafür jeden Winter die Uhren der Stadtwerke zum Richten.
 
-**Cailean Iwanow (28), Erzieher in der Kita der Freien evangelischen Gemeinde** — wohnt in einem der bunten Häuser und ist im Team der Kita der einzige Mann. Strickt während der Predigt und sagt, so höre er besser zu. Will am Stadtwald eine Waldgruppe gründen. *(Entwurf)*
+**Cailean Iwanow (28), Erzieher in der Kita der Freien evangelischen Gemeinde** — wohnt in einem der bunten Häuser und ist im Team der Kita der einzige Mann. Strickt während der Predigt und sagt, so höre er besser zu. Will am Stadtwald eine Waldgruppe gründen.
 
 **Kalle Weir (24), Radwerkstatt Weir** — repariert in einem Nebenhaus an einer Wohnstraße die Räder der Schüler und montiert im Winter Spikes. Hat ein Schild an die Tür gehängt, auf dem die Preise in Zimtschnecken stehen, und Ole Andersen liefert sie ihm.
 
@@ -646,7 +646,7 @@ Ehlers und Blanchard wetten um die Erbsen, Bell zieht bei ihr die jungen Ahorne.
 
 ---
 
-**Verteilung Fischerwiek.** Je zehn Benannte in drei Teilgebieten, in der Bunten Reihe mit dem Erzieher der Gemeindekita und am Stadtrand mit dem Bergführer je elf: 52, darunter 11 Inhaber aus Kapitel 9; 25 Frauen und 27 Männer. *(Entwurf)* Alter von 8 bis 79, Median rund 41. **Scherznamen** je einer in jedem Teilgebiet: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
+**Verteilung Fischerwiek.** Je zehn Benannte in drei Teilgebieten, in der Bunten Reihe mit dem Erzieher der Gemeindekita und am Stadtrand mit dem Bergführer je elf: 52, darunter 11 Inhaber aus Kapitel 9; 25 Frauen und 27 Männer. Alter von 8 bis 79, Median rund 41. **Scherznamen** je einer in jedem Teilgebiet: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
 
 ## Im Wald an der Passstraße West
 

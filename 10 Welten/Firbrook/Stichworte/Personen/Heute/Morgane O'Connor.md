@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Fischerwiek
 - rund 100
-- Nele Vasseur (35), Cordelia Johansson (34), Erzieherinnen; Cailean Iwanow (28), Erzieher *(Entwurf)*
+- Nele Vasseur (35), Cordelia Johansson (34), Erzieherinnen; Cailean Iwanow (28), Erzieher
 - Freie evangelische Gemeinde
 - geht mit den Kindern zu den Fischerbooten und lässt sie die Netze anfassen
 - Eoghan Friedrich (35)

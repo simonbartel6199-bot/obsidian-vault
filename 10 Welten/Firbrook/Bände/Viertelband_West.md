@@ -480,7 +480,7 @@ Die Menschen der Fischerwiek stehen im **Buch der Menschen Firbrooks**, Abschnit
 | Bunte Reihe | Jan G. Sund (40), Lauftrainer |
 | Bunte Reihe | Nele Vasseur (35), Erzieherin in der Kita der Freien evangelischen Gemeinde |
 | Bunte Reihe | Lenny Gerlach (31), Elektriker bei den Stadtwerken |
-| Bunte Reihe | Cailean Iwanow (28), Erzieher in der Kita der Freien evangelischen Gemeinde *(Entwurf)* |
+| Bunte Reihe | Cailean Iwanow (28), Erzieher in der Kita der Freien evangelischen Gemeinde |
 | Bunte Reihe | Kalle Weir (24), Radwerkstatt Weir |
 | Bunte Reihe | Ylvie Delmas (12), Schülerin an der MacCorquodale-Realschule |
 | Sveinssonstraße | Milan Larsen (28), Bewohner über der Metzgerei |
@@ -515,7 +515,7 @@ Die Menschen der Fischerwiek stehen im **Buch der Menschen Firbrooks**, Abschnit
 | Am Stadtrand | Liva Tadsen (8), Tochter von Jule Ehlers |
 | Am Stadtrand | Ghislain Reinhold (64), Bergführer |
 
-**Verteilung.** 52 Benannte, je zehn in drei Teilgebieten, in der Bunten Reihe mit dem Erzieher der Gemeindekita und am Stadtrand mit dem Bergführer je elf, davon 11 Inhaber aus Kapitel 9; 25 Frauen und 27 Männer *(Entwurf)*, Alter von 8 bis 79, Median rund 41. Scherznamen: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
+**Verteilung.** 52 Benannte, je zehn in drei Teilgebieten, in der Bunten Reihe mit dem Erzieher der Gemeindekita und am Stadtrand mit dem Bergführer je elf, davon 11 Inhaber aus Kapitel 9; 25 Frauen und 27 Männer, Alter von 8 bis 79, Median rund 41. Scherznamen: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
 
 ---
 

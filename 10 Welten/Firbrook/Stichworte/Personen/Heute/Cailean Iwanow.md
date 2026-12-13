@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - wohnt in einem der bunten Häuser und ist im Team der Kita der einzige Mann
 - Strickt während der Predigt und sagt, so höre er besser zu
-- Will am Stadtwald eine Waldgruppe gründen. *(Entwurf)*
+- Will am Stadtwald eine Waldgruppe gründen
 
 ## Verbunden mit
 - [[Fischerwiek]] · [[Bunte Reihe (Fischerwiek)]]

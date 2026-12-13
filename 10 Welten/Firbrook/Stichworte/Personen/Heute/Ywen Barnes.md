@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Eoghan Friedrich (35)
 - evangelische Gemeinde der Gärtnerkirche
 - erzählt jeden Freitag eine Geschichte aus der Kinderbibel
-- Nele Vasseur (35) und Cordelia Johansson (34), Erzieherinnen; Cailean Iwanow (28), Erzieher *(Entwurf)*
+- Nele Vasseur (35) und Cordelia Johansson (34), Erzieherinnen; Cailean Iwanow (28), Erzieher
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Eoghan Friedrich]] · [[Nele Vasseur]] · [[Cordelia Johansson]] · [[Cailean Iwanow]]
