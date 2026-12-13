@@ -22,7 +22,7 @@ Woran sie hängt: am Almauftrieb und am Almabtrieb am zweiten Samstag im Septemb
 - Alle gehören zur Almgenossenschaft Warmes Land, und am dritten Samstag im September wird das Vieh nach dem Almabtrieb auf dem Matugenaplatz geschieden; dazu halten einige Familien im Dorf im Nebenerwerb ein paar Kühe.
 - Die beiden Dörfer liegen an entgegengesetzten Enden des Tals und haben wenig miteinander zu tun, außer beim Almabtrieb und auf dem Wochenmarkt, wo Ek und Ohse so weit auseinander stehen wie möglich.
 - Samstag im Juni), das Wochenende des Musikfestivals (letzter Freitag im Juli bis Sonntag), das Wochenende des Almabtriebs in Glenhaven (2.
-- Mittags zieht der Almabtrieb über den Aubry-Ring, die Herden der Nord- und Westalmen auf dem Weg nach Neelville: die Kühe mit Kränzen und Glocken, die Hirten mit Stöcken, ein Lärm, der von den Häusern widerhallt.
+- Mittags erzählen die Hirten am Käsestand vom Almabtrieb vor drei Wochen, als die Herden der Nord- und Westalmen über den Aubry-Ring nach Neelville zogen: die Kühe mit Kränzen und Glocken, ein Lärm, der von den Häusern widerhallte, und Kinder, die nebenherliefen.
 - Samstag im September — Almabtrieb der Nord- und Westalmen über Passstraße Nord, Ategnatastraße, Aubry-Ring und Herluinstraße, der Aubry-Ring an diesem Tag gesperrt; Viehscheid am Matugenaplatz in Neelville · Almgenossenschaft Warmes Land · *formelbasiert* · für alle am Weg
 
 ## Verbunden mit

@@ -2,7 +2,7 @@
 
 **Zweck:** der Kanonband über die Stadt als oberste Ebene der Welt: Steckbrief, Geschichte in Kurzfassung, Struktur, Versorgung, Gefahrenabwehr, Erwerb, Menschen und Beziehungen, dazu die Kapitel des Hauptorts. Weil über der Stadt nichts steht, sind alle Steckbrieffelder Pflicht.
 
-**Er regelt nicht:** die sechs Stadtteile (Viertelbände), die Ortsgemeinden (Ortsbände Glenhaven, Neelville, Candlewick, vorgemerkt), Bauwerke (Gebäudeführer, Bauwerksbücher), Organisationen (Organisationsbände), Personen (Buch der Menschen, Personenbände der Organisationen), die Geschichte im Einzelnen (Geschichtsbuch), Natur und Klima (Natur- und Klimaband) und Lage und Maße im Einzelnen (Stadtplan).
+**Er regelt nicht:** die sechs Stadtteile (Viertelbände), die Ortsgemeinden (Ortsbände Glenhaven, Neelville, Candlewick), Bauwerke (Gebäudeführer, Bauwerksbücher), Organisationen (Organisationsbände), Personen (Buch der Menschen, Personenbände der Organisationen), die Geschichte im Einzelnen (Geschichtsbuch), Natur und Klima (Natur- und Klimaband) und Lage und Maße im Einzelnen (Stadtplan).
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -28,7 +28,7 @@
 | **Dichte** | rund **380** Einwohner je km² Stadtgebiet; in der bebauten Stadt rund 2.400 je km² |
 | **Durchschnittsalter** | rund **41 Jahre** |
 | **Anbindung** | Bahn mit Kopfbahnhof, ins Vorland zweigleisig · Bundesstraße durch die Engstelle · zwei Passstraßen über Salzpass und Pilgrims Pass · Straßenbahn mit drei Linien und Sonderlinie, Busse mit Regional-, Pass-, Wander-, Ski- und Shuttlelinien (Themenband Nahverkehr) · Seilbahn auf den Hausberg |
-| **Zuständigkeiten** | **Verwaltung:** eigenständige Stadt ohne Kreis; sie führt auch die Geschäfte der Ortsgemeinden (Organisationsband Stadtverwaltung) · **Versorgung:** Stadtwerke mit Wasser, Strom und Fernwärme (Themenband Infrastruktur, vorgemerkt) · **Notfall:** Feuerwehr, Rettungsdienst, Polizei (Organisationsbände) |
+| **Zuständigkeiten** | **Verwaltung:** eigenständige Stadt ohne Kreis; sie führt auch die Geschäfte der Ortsgemeinden (Organisationsband Stadtverwaltung) · **Versorgung:** Stadtwerke mit Wasser, Strom und Fernwärme (Themenband Infrastruktur) · **Notfall:** Feuerwehr, Rettungsdienst, Polizei (Organisationsbände) |
 | **Wappen** | Mit goldenem Bord, durch einen goldenen Balken von Schneeweiß und Tannengrün geteilt; oben eine grüne Tanne mit goldenem Stamm, unten ein schneeweißer Wellenbalken (Organisationsband Stadtverwaltung, Kapitel 12); Farben der Stadt: Tannengrün, Schneeweiß, Lärchengold |
 
 ### Entfernungen
@@ -156,7 +156,7 @@ Die Stadt liegt fast eben im Talboden, zwischen 980 und 1.040 m. Über ihr steht
 | Stadtteil | Gesicht | Dichte |
 |---|---|---|
 | **Altstadt** | Fachwerk in den Gassen, Weserrenaissance und neoflämische Renaissance am Hauptplatz, jede Hauptstraße in einem Stil; Häuser am Kanal | geschlossen, Haus an Haus, rund 3.100 Häuser |
-| **Gartenfeld** | neoflämisches Bahnhofsviertel der Gründerzeit, schmale Häuser an den Grachten des Kanals, außen bunte Fachwerkhäuser mit steilen Dächern | am dichtesten nach der Altstadt, rund 4.850 Häuser |
+| **Gartenfeld** | neoflämisches Bahnhofsviertel der Gründerzeit, schmale Häuser an den Grachten des Kanals, außen bunte Fachwerkhäuser mit steilen Dächern | am dichtesten nach der Altstadt, rund 4.840 Häuser |
 | **Fischerwiek** | niedrige, bunt verputzte Straßen- und Fischerhäuser mit Satteldach | aufgelockert |
 | **Klosterbrunn** | Cottages aus honigfarbenem Kalkstein mit Steinplattendach hinter niedrigen Mauern | locker, große Gärten |
 | **Unterstadt** | graue Steinhäuser aus Kalkstein mit Steinplattendach und Trockenmauern, passend zur Burg | am lockersten, Weiden zwischen den Häusern |
@@ -201,7 +201,7 @@ Vier Hauptstraßen führen von den Stadttoren auf den Platz: die Untertorstraße
 | Zeit | Wer |
 |---|---|
 | **früh am Morgen** | an den Markttagen die Händler, die ab dem Morgengrauen rund um den Brunnen aufbauen; sonst die Straßenbahn, Lieferanten der Läden; sonntags die ersten Kirchgänger zum Gottesdienst |
-| **vormittags** | Markt an zwei Tagen der Woche *(Tage offen)*; an den übrigen Tagen die Leute mit Wegen zum Bürgerbüro, zur Post an der Salzstraße und in die Läden, Gäste von der Tourist-Information |
+| **vormittags** | Markt mittwochs und samstags; an den übrigen Tagen die Leute mit Wegen zum Bürgerbüro, zur Post an der Salzstraße und in die Läden, Gäste von der Tourist-Information |
 | **mittags** | die Verwaltung aus Rathaus und Bürgerbüro, Schüler auf dem Heimweg; im Sommer sitzen alle auf dem Beckenrand |
 | **nachmittags** | Gäste, Stadtführungen, Hochzeitsgesellschaften vor dem Rathaus, Kinder am Brunnen |
 | **abends** | die Gasthäuser in den Giebelhäusern mit Tischen vor der Tür; nach dem Angelus der Kathedrale um 18 Uhr die Spaziergänger |
@@ -279,7 +279,7 @@ Was für die ganze Stadt und meist für das ganze Tal da ist. Gebäude im Gebäu
 | Arena im Arenapark | Unterstadt | ST-35 | im Band | Themenband Vereine und Sport |
 | Hallenbad und Freibad | Unterstadt | ST-36 | im Band | Themenband Vereine und Sport |
 | Leichtathletik- und Breitensportstadion | Klosterbrunn | — | im Band | Themenband Vereine und Sport |
-| Rennstrecke | Außengebiet Ost | ST-44 | im Band | Bauwerksbuch Rennstrecke, Organisationsband Rennstrecke *(vorgemerkt)* |
+| Rennstrecke | Außengebiet Ost | ST-44 | im Band | Bauwerksbuch Rennstrecke, Organisationsband Rennstrecke |
 | Seilbahn | Nordostrand des Stadtgebiets | ST-46 | Verkehrsbetriebe | Themenband Nahverkehr, Organisationsband Bergbahnen |
 
 ### Verkehr und Versorgung
@@ -397,11 +397,11 @@ Das ganze Hochgebirge außerhalb der Gemeindegebiete ist seit 1984 Nationalpark,
 
 ### Ein Herbsttag · der Bauer vom Kartoffelhof
 
-**Früh am Morgen** liegt Raureif auf den Feldern. Er hört die Hirsche am Talrand röhren, es ist Ende September, die Brunft. Über ihm ziehen die Kraniche rufend zum Kranichsee, wo sie rasten.
+**Früh am Morgen** liegt Raureif auf den Feldern. Er hört die Hirsche am Talrand röhren, es ist Mitte Oktober, die Brunft geht zu Ende. Über ihm ziehen die Kraniche rufend zum Kranichsee, wo sie rasten.
 
 **Vormittags** fährt er mit dem Anhänger voller alter Kartoffelsorten in die Stadt. Der Herbstmarkt ist voll: Äpfel von den Streuobstwiesen, Käse aus dem Vorland und aus dem Kessel, Honig, Brot, Wolle. Am Stand der Jury aus der Stadt wird der Käsepreis vergeben, und die Leute aus Neelville und die aus dem Kessel stehen nebeneinander und spotten.
 
-**Mittags** zieht der Almabtrieb über den Aubry-Ring, die Herden der Nord- und Westalmen auf dem Weg nach Neelville: die Kühe mit Kränzen und Glocken, die Hirten mit Stöcken, ein Lärm, der von den Häusern widerhallt. Kinder laufen nebenher.
+**Mittags** erzählen die Hirten am Käsestand vom Almabtrieb vor drei Wochen, als die Herden der Nord- und Westalmen über den Aubry-Ring nach Neelville zogen: die Kühe mit Kränzen und Glocken, ein Lärm, der von den Häusern widerhallte, und Kinder, die nebenherliefen.
 
 **Am Nachmittag** fährt er zurück. Vom Hof aus sieht er die Hänge, die über dem dunklen Nadelwald in Bändern golden leuchten, wo die Lärchen stehen, und unten im Tal die gelben und roten Pappeln und Ahorne an der Firwater. Es riecht nach Laub, Kartoffelfeuer und Holzrauch.
 
@@ -498,7 +498,7 @@ Alles trifft sich am Bahnhofsplatz; Busse fahren 8 Minuten nach Ankunft des RE a
 
 ### Einrichtungen
 
-Was für die ganze Stadt da ist, steht in Kapitel 3b *(vorgemerkt)* und in den Themenbänden; hier nur die Übersicht.
+Was für die ganze Stadt da ist, steht in Kapitel 3b und in den Themenbänden; hier nur die Übersicht.
 
 | Bereich | Was die Stadt hat | Wo es steht |
 |---|---|---|
@@ -529,7 +529,7 @@ Innere Struktur, Personal und Abläufe stehen in den Organisationsbänden; hier 
 | Wer | Was die Stadt hat | Leitung | Band |
 |---|---|---|---|
 | **Feuerwehr** | rein ehrenamtliche Freiwillige Feuerwehr mit zwei Wachen: Hauptwache in Kirchacker (Löschzug und Sonderfahrzeuge), Wache Nordwest für den Erstangriff im Westen; **117** Aktive, **19** Fahrzeuge und **11** Abrollbehälter; dazu Jugend-, Kinderfeuerwehr und Ehrenabteilung | Wehrleiterin **Ivy Cormier**, Stellvertreter **Rhys Okafor** | Organisationsband Feuerwehr |
-| **Rettungsdienst** | im Auftrag der Stadt von den Maltesern: Rettungswache am Krankenhaus, Notarzt mit NEF, Medical Intervention Car, Notfallkrankenwagen in jedem der drei Dörfer, Schnelleinsatzgruppen; rund **95** Stellen und **18** Ehrenamtliche, **31** Fahrzeuge; Hilfsfrist **15 Minuten** | Leitung Rettungsdienst **Gwendolyn Harcourt**, Ärztliche Leitung **Dr. Corinne Lafrance** | Organisationsband Rettungsdienst |
+| **Rettungsdienst** | im Auftrag der Stadt von den Maltesern: Rettungswache am Krankenhaus, Notarzt mit NEF, Medical Intervention Car, Notfallkrankenwagen in jedem der drei Dörfer, Schnelleinsatzgruppen; rund **95** Stellen und **18** Ehrenamtliche, **30** Fahrzeuge, dazu der Rettungshubschrauber; Hilfsfrist **15 Minuten** | Leitung Rettungsdienst **Gwendolyn Harcourt**, Ärztliche Leitung **Dr. Corinne Lafrance** | Organisationsband Rettungsdienst |
 | **Luftrettung** | Luftrettungsstation am Westrand von Klosterbrunn, mit Landeplatz und Hangar | Stationsleiter Jamie Walters (DRF, Pilot) | Organisationsband Rettungsdienst |
 | **Katastrophenschutz** | Amt 37 der Stadtverwaltung, Verwaltungsstab, Standort östlich des Bauhofs mit den Fahrzeugen der Schnelleinsatzgruppen | Brandoberinspektor **Kofi Lindqvist** | Organisationsband Stadtverwaltung |
 | **Polizei** | Polizeiinspektion an der Ategnatastraße, gegenüber der Stadtverwaltung, mit Außenposten in Candlewick; rund **110** Beschäftigte, **30** Fahrzeuge | Erste Polizeihauptkommissarin **Josée Harrison** | Organisationsband Polizei |
@@ -596,7 +596,7 @@ Die Stadt hat weit mehr als zehn benannte Personen; die Menschen des Alltags ste
 | **Gwendolyn Harcourt** | 52 | Leitung Rettungsdienst | Organisationsband Rettungsdienst |
 | **Dr. Corinne Lafrance** | 49 | Ärztliche Leitung Rettungsdienst | Organisationsband Rettungsdienst |
 
-Die Leitungen von Krankenhaus, Schulen, Polizei, Bergwacht, Stadtwerken, Verkehrsbetrieben, Kathedrale und Kloster folgen mit ihren Bänden; der Stadtrat mit seinen Fraktionen folgt mit dem Kapitel zum politischen Geflecht.
+Die Leitungen von Krankenhaus, Schulen, Polizei, Bergwacht, Stadtwerken, Verkehrsbetrieben, Kathedrale und Kloster stehen in ihren Bänden, der Stadtrat in Kapitel 3f.
 
 ---
 
