@@ -49,7 +49,7 @@ Der Wald gehört zum größten Teil der Stadt und dem Land. Die Höfe haben Wald
 | **Hof Rochon** | Unterstadt | Jungvieh für andere Höfe | Elspeth Rochon (67) |
 | **Hof MacRae** | Unterstadt | Weideschweine | Benoît MacRae (45) |
 | **Hof Lavallée** | Unterstadt | Esel und Maultiere, Wanderungen mit Gästen | Maëlle Lavallée (26) |
-| **Hof Paterson** | Kirchacker, Gebhardtring | Kühe (Pinzgauer), Pferde, Schafe | Stuart Paterson (63), Kerr Paterson (34) |
+| **Hof Paterson** | Kirchacker, Gebhardtring | Kühe (Pinzgauer), Pferde, Schafe | Stuart Paterson (63), Kerr Paterson (34), Juda Lewis (50) *(Entwurf)* |
 | **Hof Robertson** | Kirchacker, Gebhardtring | Ziegen, Ziegenkäse, Hofladen | Delyth Robertson (36) |
 | **Hof Charron** | Kirchacker, an Muirnes Trift | Angoraziegen, Mohair, die Spinnerei des Tals | Màiri Charron (55) |
 | **Hof Dumont** | Kirchacker, an Muirnes Trift | rund 300 Schafe; Karine Ouellet hütet sie | Gaël Dumont (60) |

@@ -52,7 +52,7 @@
 | **Ghislain Reinhold** (64) | Bergwald | Bergführer, im Sommer auf dem Salzpass (**Verband**: Bergsteigerverein) | liest die Haushaltsvorlagen im Rucksack auf der Hütte |
 | **Ariadne Chiasson** (43) | Tal und Gast | Wirtin eines Gasthauses in der Altstadt (**Betrieb**) | hat im Gastraum schon abgestimmt, bevor sie die Stammgäste fragt |
 | **Elain Morris** (70) | Altstadtfreunde | Antiquarin und Altstadtführerin (**Betrieb**) | kennt die Hausnummern der Altstadt und die Namen ihrer Vorbesitzer |
-| **Juda Lewis** (50) | Die Dörfer in der Stadt | Landwirt in Kirchacker, Lieferant der Molkerei der Höfe (**Betrieb**) | melkt vor jeder Ratssitzung und kommt mit dem Traktor, wenn es schneit |
+| **Juda Lewis** (50) | Die Dörfer in der Stadt | Landwirt auf dem Hof Paterson in Kirchacker, der an die Molkerei der Höfe liefert *(Entwurf)* (**Betrieb**) | melkt vor jeder Ratssitzung und kommt mit dem Traktor, wenn es schneit |
 | **Timo Blanc** (47) | Weiße Weihnacht | Fahrer im Winterdienst bei Bau Duffy (**Betrieb**) | schickt der Bürgermeisterin jeden Dezember seine eigene Schneeprognose |
 | **Tigris Pappas** (40) | Schlittenfreunde | Fuhrhalterin mit zwei Haflingern und Pferdeschlitten (**Betrieb**) | fährt Hochzeitspaare und Ratskollegen im Winter zur Sitzung |
 | **Michal Giroux** (36) | Freunde des Murmeltiers | Tierärztin, jüngstes Ratsmitglied (**Betrieb**: eigene Praxis) | zählt jedes Frühjahr mit den Rangern die Murmeltierbaue |
@@ -80,11 +80,12 @@
 | **Klinikum Firbrook gGmbH** | Betrieb | gemeinnützige GmbH der Stadt; größter Arbeitgeber mit rund 650 Beschäftigten |
 | **Glenhaven Ring GmbH**, Geschäftsführerin **Jenna Maddox** (49) | Betrieb | Gesellschafter: Automobilclub Salzpass 51 %, Stadt 20 %, Ortsgemeinde Glenhaven 20 %, Höfe des Kessels 9 % |
 | **Bauunternehmen Duffy**, **Tom Duffy** (52) | Betrieb | rund 150 Beschäftigte; Winterdienst für die Passstraßen im Auftrag der Stadt, Kranwagen an Renntagen |
-| **Christbaumschmuck-Manufaktur Halvorsen**, **Imogen Halvorsen** (55) | Betrieb | größter privater Betrieb mit rund 60 Beschäftigten, im Herbst mehr; hält Anteile am Eishockeyverein |
+| **Christbaumschmuck-Manufaktur Halvorsen**, **Imogen Halvorsen** (55) | Betrieb | größter Betrieb Gartenfelds *(Entwurf)*, mit rund 60 Beschäftigten, im Herbst mehr; hält Anteile am Eishockeyverein |
 | **Molkerei der Höfe**, Käsermeisterin **Caryl Patterson** (57) | Betrieb und Verband | Genossenschaft der Höfe von Kessel und Vorland |
-| **Kur**, Kurdirektion **Mirren Hargreaves**, Kurhotel **Amber Prescott** | Betrieb und Amt | Träger ist die Stadt; die Kurtaxe läuft über die Kämmerei |
+| **Kur**, Kurdirektion **Mirren Hargreaves** | Amt | Träger ist die Stadt; die Kurtaxe läuft über die Kämmerei *(Entwurf)* |
+| **Kurhotel**, **Amber Prescott** | Betrieb | gehört der Familie Fitz-Néel *(Entwurf)* |
 
-**Das Eigentum.** Die **Burg** gehört der Stiftung der Burgherren der Familie von Eporedor, die **Kathedrale** dem Bistum Allt a' Ghiuthais mit dem Domkapitel, das **Kloster** der Abtei mit rund 60 Mönchen. Die **Straßen, Plätze, das Rathaus und die Kuranlagen** gehören der Stadt.
+**Das Eigentum.** Die **Burg** gehört der Familie von Eporedor und wird von der Stiftung der Burgherren betrieben *(Entwurf)*, die **Kathedrale** dem Bistum Allt a' Ghiuthais mit dem Domkapitel, das **Kloster** der Abtei mit rund 60 Mönchen. Die **Straßen, Plätze, das Rathaus und die Kuranlagen** gehören der Stadt.
 
 ### 2.2 · Die politischen Achsen
 
@@ -166,7 +167,7 @@ Die Achsen tragen eine Verbindungsart: **rein wirtschaftlich**, **Konkurrenz**, 
 
 **W1 · Milch und Käse** *(Versorgung)*
 - **Beteiligte:** Höfe von Kessel und Vorland → Molkerei der Höfe (Caryl Patterson) → Markt Lemieux, Wiekmarkt (Marktleiterin Gesa Thomsen), Dorfläden.
-- **Doppelrolle:** Juda Lewis liefert als Landwirt in Kirchacker Milch an die Molkerei und sitzt für Die Dörfer in der Stadt (3) im Rat.
+- **Doppelrolle:** Juda Lewis melkt als Landwirt auf dem Hof Paterson in Kirchacker für die Molkerei *(Entwurf)* und sitzt für Die Dörfer in der Stadt (3) im Rat.
 - **Woran sie hängt:** an der Milchabnahme, der Sammelwagen fährt jeden zweiten Morgen; die Molkerei ist Genossenschaft der Höfe.
 - **Stabilität:** sehr stabil; die Genossenschaft nimmt die Milch von Kessel und Vorland ab.
 - **Wirkung:** ermöglicht Waren aus dem Tal im Wiekmarkt und in den Dorfläden; blockiert fremden Käse in den Regalen, solange die Molkerei liefert.

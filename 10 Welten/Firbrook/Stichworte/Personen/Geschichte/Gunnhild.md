@@ -14,10 +14,10 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Ihre Enkelin ist Gunnhild.
+Ihre Tochter ist Gunnhild.
 
 ## Stichworte
-- Ihre Enkelin ist Gunnhild.
+- Ihre Tochter ist Gunnhild.
 - Gunnhild, die Enkelin des Ulf Breitschulter, findet ihn und nimmt ihn auf.
 - Gunnhild lässt sich als Erste von ihm taufen, und mit ihr ihr ganzer Hof.
 - Berggasthaus (Kategorie III); hier fand Gunnhild um 960 den halb erfrorenen Fionnán

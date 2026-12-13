@@ -555,17 +555,17 @@ Die Wehr alarmiert nach **Einsatzstichworten** — B für Brand, TH für Technis
 | **B BMA** | Auslösung einer Brandmeldeanlage | ELW 1, LF, TLF 20/40, **DLK** | — | C-Dienst |
 | **B 4** | Kirche, Gaststätte, Brandausweitung | wie B 3 | zweites LF, das andere Paar | B-Dienst |
 | **B 5** | Pflegeheim, Krankenhaus, Tiefgarage | wie B 3 | wie B 4, AB Atemschutz, AB Hygiene, GW-L | B-Dienst, A-Dienst |
-| **B Wald / Fläche groß** | Wald, Hang, Vegetation | LF 20 KatS, TLF 20/40, im Westen TLF-WB | LF 10 Allrad, AB Wasser, AB Waldbrand, AB Schlauch | C-Dienst |
+| **B Wald / Fläche groß** | Wald, Hang, Vegetation | ELW 1 *(Entwurf)*, LF 20 KatS, TLF 20/40, im Westen TLF-WB | LF 10 Allrad, AB Wasser, AB Waldbrand, AB Schlauch | C-Dienst |
 | **TH 1** | Baum auf Straße, Ölspur, Absicherung | ein LF oder das HLF 20 | bei größeren Stämmen RW-K oder WLF-Kran ohne Behälter; bei Bedarf GW-L mit Rollcontainern | Gruppenführer |
 | **TH 2** | VU ohne Eingeklemmte | ELW 1, LF, TLF 20/40 | — | C-Dienst |
 | **TH 3** | Türöffnung | ein LF | — | Gruppenführer |
 | **TH 4** | VU Person eingeklemmt (Pkw) | ELW 1, LF, TLF 20/40, **RW-K** | zweites LF | C-Dienst |
 | **TH 5 / TH 6** | VU Lkw oder Bus, mehrere Eingeklemmte | wie TH 4 | zweites LF, **WLF-Kran**, GW-L | B-Dienst |
-| **TH Person im Wasser** | Fluss, Kanal, See | **GW-Boot**, HLF 20 | Rettungsdienst, Taucher der Bergwacht | C-Dienst |
-| **TH Unwetter** | Sturm, Schneelast | Fahrzeuge nach Lage, AB Bau/Unwetter | RW-K, Notstromanhänger, GW-L | B-Dienst bei Flächenlage |
-| **TH Hochwasser** | Überflutung | LF 20 KatS, GW-Boot, AB Hochwasser | WLF mit weiteren Behältern, GW-L | B-Dienst |
-| **TH U Chemie** | Gefahrgut, Austritt | HLF 20, AB Gefahrgut/Umwelt, AB Dekon | AB Atemschutz/Strahlenschutz, Messkräfte des Landes | B-Dienst |
-| **S MANV** | viele Verletzte | HLF 20, AB MANV/BHP 50, GW-L | Rettungsdienst, Hilfsorganisationen | B-Dienst mit Rettungsdienst |
+| **TH Person im Wasser** | Fluss, Kanal, See | ELW 1 *(Entwurf)*, **GW-Boot**, HLF 20 | Rettungsdienst, Taucher der Bergwacht | C-Dienst |
+| **TH Unwetter** | Sturm, Schneelast | bei Flächenlage ELW 1 *(Entwurf)*; Fahrzeuge nach Lage, AB Bau/Unwetter | RW-K, Notstromanhänger, GW-L | B-Dienst bei Flächenlage |
+| **TH Hochwasser** | Überflutung | ELW 1 *(Entwurf)*, LF 20 KatS, GW-Boot, AB Hochwasser | WLF mit weiteren Behältern, GW-L | B-Dienst |
+| **TH U Chemie** | Gefahrgut, Austritt | ELW 1 *(Entwurf)*, HLF 20, AB Gefahrgut/Umwelt, AB Dekon | AB Atemschutz/Strahlenschutz, Messkräfte des Landes | B-Dienst |
+| **S MANV** | viele Verletzte | ELW 1 *(Entwurf)*, HLF 20, AB MANV/BHP 50, GW-L | Rettungsdienst, Hilfsorganisationen | B-Dienst mit Rettungsdienst |
 
 **Lange Einsätze** ergänzt die Einsatzleitung mit AB Atemschutz/Strahlenschutz, AB Hygiene, GW-L und Verpflegung. **Der A-Dienst** kommt bei Großlagen und wenn Verwaltung, Presse oder Stadt gefragt sind; abgeholt mit einem Pool-Kommandowagen. **Fährt nur ein Fahrzeug, führt der Gruppenführer**; ab mehr als zwei Fahrzeugen kommt der C-Dienst.
 

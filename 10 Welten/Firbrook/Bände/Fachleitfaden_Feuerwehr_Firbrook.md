@@ -355,7 +355,7 @@ Alarmierung. „B 3, Wohnungsbrand, Person im Gebäude" sagt der Figur sofort, w
 Fahrzeuge kommen und wer führt — noch bevor sie im Fahrzeug sitzt.
 
 > [!info] In Firbrook
-> - **Basisfähigkeiten an der Hauptwache:** Führung mit ELW 1 und drei Kommandowagen; Löschfahrzeuge zwei LF 10 und zwei LF 20 KatS; Hilfeleistungslöschfahrzeug HLF 20; Drehleiter DLK 23/12 in niedriger Bauart; Rüstwagen RW-K. **Wache Nordwest:** LF 16 und TLF-WB. **Dorfwehren:** Glenhaven StLF 20/25 und TLF 3000-V, Neelville LF 16-TS, Candlewick TLF 4000.
+> - **Basisfähigkeiten an der Hauptwache:** Führung mit ELW 1 und vier Kommandowagen *(Entwurf)*; Löschfahrzeuge zwei LF 10 und zwei LF 20 KatS; Hilfeleistungslöschfahrzeug HLF 20; Drehleiter DLK 23/12 in niedriger Bauart; Rüstwagen RW-K. **Wache Nordwest:** LF 16 und TLF-WB. **Dorfwehren:** Glenhaven StLF 20/25 und TLF 3000-V, Neelville LF 16-TS, Candlewick TLF 4000.
 > - **Ergänzungsfähigkeiten** hält die Stadt selbst vor: Tanklöschfahrzeug TLF 20/40, Boot (GW-Boot, Rettungsboot), Wassertransport (AB Wasser 10.000 l), Einsatzstellenhygiene (AB Hygiene), Atemschutz in Menge (AB Atemschutz/Strahlenschutz), Gefahrstoff (AB Gefahrgut/Umwelt, AB Dekon), Fachberater und die Drohne im ELW 1. Kräfte des Landes sind die absolute Ausnahme; über sie entscheidet der B-Dienst.
 > - **Abmarsch statt Zug:** Die Wehr rückt nicht in festen Zügen aus, sondern im **ersten und zweiten Abmarsch** nach Stadt und Land. Stadt: HLF 20 und TLF 20/40, danach das LF 10 von Ziegler. Land: LF 20 KatS und TLF 20/40, danach das LF 10 Allrad von Magirus. Beim Gebäudebrand gehört die DLK fest in den ersten Abmarsch.
 > - **Mindestbesetzung zum Ausrücken:** Löschfahrzeuge und HLF 20 **1/5**, bei Bedarf auch weniger; übrige Fahrzeuge 1/1, ELW 1 0/2. Die Stärke der Wehr rechnet mit Löschfahrzeugen zu 1/6 ([[Organisationsband_Feuerwehr#Woraus sich die Stärke ergibt|Organisationsband Feuerwehr, Kapitel 3]]).
@@ -1435,7 +1435,7 @@ Essen und Trinken sind im Gefahren- und Übergangsbereich verboten.
 **Gebietliche Gliederung**
 
 - **Zuständigkeitsbereich** — das Gebiet eines Aufgabenträgers, unterteilt
-  in Ausrückebereiche für die 8-Minuten-Einsatzgrundzeit.
+  in Ausrückebereiche für die 10-Minuten-Einsatzgrundzeit. *(Entwurf)*
 - **Gefahrenbereich** — wo Gefahren für Leben, Gesundheit, Umwelt oder
   Sachen erkennbar sind oder vermutet werden.
 - **Schadengebiet** — ein größerer, zusammengehörender Raum mit ggf.

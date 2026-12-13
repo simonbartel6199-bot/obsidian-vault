@@ -8019,6 +8019,21 @@
   "art": "prosa"
  },
  {
+  "name": "Juda Lewis",
+  "alter": 50,
+  "rolle": "Landwirt",
+  "text": "arbeitet auf dem Hof Paterson am Gebhardtring, melkt die Pinzgauer vor jeder Ratssitzung und sitzt für Die Dörfer in der Stadt im Rat; wenn es schneit, kommt er mit dem Traktor zum Rathaus. *(Entwurf)*",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Holzhäuser und Höfe",
+  "kopf": [
+   "Buch der Menschen Firbrooks",
+   "Kirchacker",
+   "Holzhäuser und Höfe"
+  ],
+  "zeile": 1304,
+  "art": "prosa"
+ },
+ {
   "name": "Eryn Douglas",
   "alter": 33,
   "rolle": "Hebamme",
@@ -8030,7 +8045,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1304,
+  "zeile": 1306,
   "art": "prosa"
  },
  {
@@ -8045,7 +8060,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1306,
+  "zeile": 1308,
   "art": "prosa"
  },
  {
@@ -8060,7 +8075,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1308,
+  "zeile": 1310,
   "art": "prosa"
  },
  {
@@ -8075,7 +8090,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1310,
+  "zeile": 1312,
   "art": "prosa"
  },
  {
@@ -8090,7 +8105,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1312,
+  "zeile": 1314,
   "art": "prosa"
  },
  {
@@ -8105,7 +8120,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1314,
+  "zeile": 1316,
   "art": "prosa"
  },
  {
@@ -8120,7 +8135,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1316,
+  "zeile": 1318,
   "art": "prosa"
  },
  {
@@ -8135,7 +8150,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1318,
+  "zeile": 1320,
   "art": "prosa"
  },
  {
@@ -8150,7 +8165,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1320,
+  "zeile": 1322,
   "art": "prosa"
  },
  {
@@ -8165,7 +8180,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1322,
+  "zeile": 1324,
   "art": "prosa"
  },
  {
@@ -8180,7 +8195,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1334,
+  "zeile": 1336,
   "art": "prosa"
  },
  {
@@ -8195,7 +8210,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1336,
+  "zeile": 1338,
   "art": "prosa"
  },
  {
@@ -8210,7 +8225,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1338,
+  "zeile": 1340,
   "art": "prosa"
  },
  {
@@ -8225,7 +8240,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1340,
+  "zeile": 1342,
   "art": "prosa"
  },
  {
@@ -8240,7 +8255,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1342,
+  "zeile": 1344,
   "art": "prosa"
  },
  {
@@ -8255,7 +8270,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1344,
+  "zeile": 1346,
   "art": "prosa"
  },
  {
@@ -8270,7 +8285,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1346,
+  "zeile": 1348,
   "art": "prosa"
  },
  {
@@ -8285,7 +8300,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1348,
+  "zeile": 1350,
   "art": "prosa"
  },
  {
@@ -8300,7 +8315,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1350,
+  "zeile": 1352,
   "art": "prosa"
  },
  {
@@ -8315,7 +8330,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1352,
+  "zeile": 1354,
   "art": "prosa"
  },
  {
@@ -8330,7 +8345,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1354,
+  "zeile": 1356,
   "art": "prosa"
  },
  {
@@ -8344,7 +8359,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1368,
+  "zeile": 1370,
   "art": "prosa"
  },
  {
@@ -8358,7 +8373,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1370,
+  "zeile": 1372,
   "art": "prosa"
  },
  {
@@ -8372,7 +8387,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1372,
+  "zeile": 1374,
   "art": "prosa"
  },
  {
@@ -8386,7 +8401,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1374,
+  "zeile": 1376,
   "art": "prosa"
  },
  {
@@ -8400,7 +8415,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1376,
+  "zeile": 1378,
   "art": "prosa"
  },
  {
@@ -8414,7 +8429,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1378,
+  "zeile": 1380,
   "art": "prosa"
  },
  {
@@ -8428,7 +8443,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1380,
+  "zeile": 1382,
   "art": "prosa"
  },
  {
@@ -8442,7 +8457,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1382,
+  "zeile": 1384,
   "art": "prosa"
  },
  {
@@ -9185,7 +9200,7 @@
   "name": "Juda Lewis",
   "alter": 50,
   "rolle": "Die Dörfer in der Stadt",
-  "text": "Landwirt in Kirchacker, Lieferant der Molkerei der Höfe (Betrieb) · melkt vor jeder Ratssitzung und kommt mit dem Traktor, wenn es schneit",
+  "text": "Landwirt auf dem Hof Paterson in Kirchacker, der an die Molkerei der Höfe liefert *(Entwurf)* (Betrieb) · melkt vor jeder Ratssitzung und kommt mit dem Traktor, wenn es schneit",
   "band": "Oeffentliches_Netz",
   "abschnitt": "2.1 · Die Akteure",
   "kopf": [
@@ -9440,7 +9455,7 @@
   "name": "Imogen Halvorsen",
   "alter": 55,
   "rolle": "Betrieb",
-  "text": "größter privater Betrieb mit rund 60 Beschäftigten, im Herbst mehr; hält Anteile am Eishockeyverein",
+  "text": "größter Betrieb Gartenfelds *(Entwurf)*, mit rund 60 Beschäftigten, im Herbst mehr; hält Anteile am Eishockeyverein",
   "band": "Oeffentliches_Netz",
   "abschnitt": "2.1 · Die Akteure",
   "kopf": [
@@ -9478,7 +9493,7 @@
    "3 · Die Ortsgemeinden",
    "3.1 · Glenhaven"
   ],
-  "zeile": 230,
+  "zeile": 231,
   "art": "zelle"
  },
  {
@@ -9493,7 +9508,7 @@
    "3 · Die Ortsgemeinden",
    "3.1 · Glenhaven"
   ],
-  "zeile": 234,
+  "zeile": 235,
   "art": "zelle"
  },
  {
@@ -9508,7 +9523,7 @@
    "3 · Die Ortsgemeinden",
    "3.1 · Glenhaven"
   ],
-  "zeile": 235,
+  "zeile": 236,
   "art": "zelle"
  },
  {
@@ -9523,7 +9538,7 @@
    "3 · Die Ortsgemeinden",
    "3.1 · Glenhaven"
   ],
-  "zeile": 236,
+  "zeile": 237,
   "art": "zelle"
  },
  {
@@ -9538,7 +9553,7 @@
    "3 · Die Ortsgemeinden",
    "3.1 · Glenhaven"
   ],
-  "zeile": 237,
+  "zeile": 238,
   "art": "zelle"
  },
  {
@@ -9553,7 +9568,7 @@
    "3 · Die Ortsgemeinden",
    "3.1 · Glenhaven"
   ],
-  "zeile": 238,
+  "zeile": 239,
   "art": "zelle"
  },
  {
@@ -9568,7 +9583,7 @@
    "3 · Die Ortsgemeinden",
    "3.1 · Glenhaven"
   ],
-  "zeile": 239,
+  "zeile": 240,
   "art": "zelle"
  },
  {
@@ -9583,7 +9598,7 @@
    "3 · Die Ortsgemeinden",
    "3.1 · Glenhaven"
   ],
-  "zeile": 239,
+  "zeile": 240,
   "art": "zelle"
  },
  {
@@ -9598,7 +9613,7 @@
    "3 · Die Ortsgemeinden",
    "3.1 · Glenhaven"
   ],
-  "zeile": 239,
+  "zeile": 240,
   "art": "zelle"
  },
  {
@@ -9613,7 +9628,7 @@
    "3 · Die Ortsgemeinden",
    "3.2 · Neelville"
   ],
-  "zeile": 299,
+  "zeile": 300,
   "art": "zelle"
  },
  {
@@ -9628,7 +9643,7 @@
    "3 · Die Ortsgemeinden",
    "3.2 · Neelville"
   ],
-  "zeile": 301,
+  "zeile": 302,
   "art": "zelle"
  },
  {
@@ -9643,7 +9658,7 @@
    "3 · Die Ortsgemeinden",
    "3.2 · Neelville"
   ],
-  "zeile": 302,
+  "zeile": 303,
   "art": "zelle"
  },
  {
@@ -9658,7 +9673,7 @@
    "3 · Die Ortsgemeinden",
    "3.2 · Neelville"
   ],
-  "zeile": 302,
+  "zeile": 303,
   "art": "zelle"
  },
  {
@@ -9673,7 +9688,7 @@
    "3 · Die Ortsgemeinden",
    "3.2 · Neelville"
   ],
-  "zeile": 305,
+  "zeile": 306,
   "art": "zelle"
  },
  {
@@ -9688,7 +9703,7 @@
    "3 · Die Ortsgemeinden",
    "3.2 · Neelville"
   ],
-  "zeile": 306,
+  "zeile": 307,
   "art": "zelle"
  },
  {
@@ -9703,7 +9718,7 @@
    "3 · Die Ortsgemeinden",
    "3.2 · Neelville"
   ],
-  "zeile": 307,
+  "zeile": 308,
   "art": "zelle"
  },
  {
@@ -9718,7 +9733,7 @@
    "3 · Die Ortsgemeinden",
    "3.2 · Neelville"
   ],
-  "zeile": 308,
+  "zeile": 309,
   "art": "zelle"
  },
  {
@@ -9733,7 +9748,7 @@
    "3 · Die Ortsgemeinden",
    "3.3 · Candlewick"
   ],
-  "zeile": 362,
+  "zeile": 363,
   "art": "zelle"
  },
  {
@@ -9748,7 +9763,7 @@
    "3 · Die Ortsgemeinden",
    "3.3 · Candlewick"
   ],
-  "zeile": 364,
+  "zeile": 365,
   "art": "zelle"
  },
  {
@@ -9763,7 +9778,7 @@
    "3 · Die Ortsgemeinden",
    "3.3 · Candlewick"
   ],
-  "zeile": 364,
+  "zeile": 365,
   "art": "zelle"
  },
  {
@@ -9778,7 +9793,7 @@
    "3 · Die Ortsgemeinden",
    "3.3 · Candlewick"
   ],
-  "zeile": 365,
+  "zeile": 366,
   "art": "zelle"
  },
  {
@@ -9793,7 +9808,7 @@
    "3 · Die Ortsgemeinden",
    "3.3 · Candlewick"
   ],
-  "zeile": 366,
+  "zeile": 367,
   "art": "zelle"
  },
  {
@@ -9808,7 +9823,7 @@
    "3 · Die Ortsgemeinden",
    "3.3 · Candlewick"
   ],
-  "zeile": 367,
+  "zeile": 368,
   "art": "zelle"
  },
  {
@@ -9823,7 +9838,7 @@
    "3 · Die Ortsgemeinden",
    "3.3 · Candlewick"
   ],
-  "zeile": 368,
+  "zeile": 369,
   "art": "zelle"
  },
  {
@@ -9838,7 +9853,7 @@
    "3 · Die Ortsgemeinden",
    "3.3 · Candlewick"
   ],
-  "zeile": 369,
+  "zeile": 370,
   "art": "zelle"
  },
  {
@@ -9853,7 +9868,7 @@
    "3 · Die Ortsgemeinden",
    "3.3 · Candlewick"
   ],
-  "zeile": 370,
+  "zeile": 371,
   "art": "zelle"
  },
  {
@@ -25313,6 +25328,20 @@
   "art": "zelle"
  },
  {
+  "name": "Juda Lewis",
+  "alter": 50,
+  "rolle": "Hof Paterson",
+  "text": "Kirchacker, Gebhardtring · Kühe (Pinzgauer), Pferde, Schafe",
+  "band": "Themenband_Land_Alm_und_Forstwirtschaft",
+  "abschnitt": "2 · Die Höfe der Stadt",
+  "kopf": [
+   "Teil I · Höfe",
+   "2 · Die Höfe der Stadt"
+  ],
+  "zeile": 52,
+  "art": "zelle"
+ },
+ {
   "name": "Delyth Robertson",
   "alter": 36,
   "rolle": "Hof Robertson",
@@ -34664,6 +34693,20 @@
   "art": "zelle"
  },
  {
+  "name": "Juda Lewis",
+  "alter": 50,
+  "rolle": "Holzhäuser und Höfe",
+  "text": "",
+  "band": "Viertelband_Ost",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Kirchacker (Ost)",
+   "13 · Menschen"
+  ],
+  "zeile": 577,
+  "art": "zelle"
+ },
+ {
   "name": "Eryn Douglas",
   "alter": 33,
   "rolle": "Holzhäuser und Höfe",
@@ -34674,7 +34717,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 577,
+  "zeile": 578,
   "art": "zelle"
  },
  {
@@ -34688,7 +34731,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 578,
+  "zeile": 579,
   "art": "zelle"
  },
  {
@@ -34702,7 +34745,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 579,
+  "zeile": 580,
   "art": "zelle"
  },
  {
@@ -34716,7 +34759,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 580,
+  "zeile": 581,
   "art": "zelle"
  },
  {
@@ -34730,7 +34773,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 581,
+  "zeile": 582,
   "art": "zelle"
  },
  {
@@ -34744,7 +34787,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 582,
+  "zeile": 583,
   "art": "zelle"
  },
  {
@@ -34758,7 +34801,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 583,
+  "zeile": 584,
   "art": "zelle"
  },
  {
@@ -34772,7 +34815,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 584,
+  "zeile": 585,
   "art": "zelle"
  },
  {
@@ -34786,7 +34829,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 585,
+  "zeile": 586,
   "art": "zelle"
  },
  {
@@ -34800,7 +34843,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 586,
+  "zeile": 587,
   "art": "zelle"
  },
  {
@@ -34814,7 +34857,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 587,
+  "zeile": 588,
   "art": "zelle"
  },
  {
@@ -34828,7 +34871,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 588,
+  "zeile": 589,
   "art": "zelle"
  },
  {
@@ -34842,7 +34885,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 589,
+  "zeile": 590,
   "art": "zelle"
  },
  {
@@ -34856,7 +34899,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 590,
+  "zeile": 591,
   "art": "zelle"
  },
  {
@@ -34870,7 +34913,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 591,
+  "zeile": 592,
   "art": "zelle"
  },
  {
@@ -34884,7 +34927,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 592,
+  "zeile": 593,
   "art": "zelle"
  },
  {
@@ -34898,7 +34941,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 593,
+  "zeile": 594,
   "art": "zelle"
  },
  {
@@ -34912,7 +34955,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 594,
+  "zeile": 595,
   "art": "zelle"
  },
  {
@@ -34926,7 +34969,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 595,
+  "zeile": 596,
   "art": "zelle"
  },
  {
@@ -34940,7 +34983,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 596,
+  "zeile": 597,
   "art": "zelle"
  },
  {
@@ -34954,7 +34997,7 @@
    "Viertelband Kirchacker (Ost)",
    "13 · Menschen"
   ],
-  "zeile": 597,
+  "zeile": 598,
   "art": "zelle"
  },
  {
