@@ -133,7 +133,7 @@
 
 **Dr. Valérie Côté (48), Hausärztin** — die erste Praxis links im Versorgungszentrum; macht donnerstags die Visite im Haus am Eannaplatz, hat vormittags Sprechstunde und fährt an jedem Werktag nachmittags mit ihrer Rollenden Praxis in eines der Dörfer (Kapitel 7).
 
-Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspielzeug; Dr. Meera Nair (35), Zahnärztin im Obergeschoss; Armin Gips (53), Unfallchirurg, der richtet, was beim Schlittenfahren bricht; Kayleigh O'Brien (29) am Empfang; Isabelle Bertrand (50) in der Apotheke im Erdgeschoss, die die Praxen, das Pflegeheim und die halbe Stadt versorgt (Buch der Menschen, Kirchacker).
+Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspielzeug; Dr. Meera Nair (35), Zahnärztin im Obergeschoss; Armin Gips (53), Unfallchirurg, der richtet, was beim Schlittenfahren bricht; Kayleigh O'Brien (29) am Empfang; Simon Bartel, Notfallsanitäter in der Praxis von Dr. Côté (Vollprofil) *(Entwurf)*; Isabelle Bertrand (50) in der Apotheke im Erdgeschoss, die die Praxen, das Pflegeheim und die halbe Stadt versorgt (Buch der Menschen, Kirchacker).
 
 **Was es besonders macht.** Das Versorgungszentrum ist die Praxis der ganzen Stadt: Wer im Viertel keinen Facharzt hat, kommt hierher, mit der Linie 3 bis zur Hauptwache. Weil es zum Klinikum gehört, gehen Befunde und Röntgenbilder ohne Umweg ins Krankenhaus und zurück; Armin Gips gipst, was die Notaufnahme am Wochenende geschient hat.
 
@@ -277,7 +277,7 @@ Geladen wird über Nacht an den Sitzen der Dienste; die Allradautos stehen im Wi
 | **Neelville** | dienstags und freitags nachmittags | Regionalbus oder Bahn, rund 13,1 km | NKTW im Feuerwehrhaus; NEF und RTW 13,1 km, rund 15 Minuten |
 | **Candlewick** | mittwochs nachmittags | Passbus, rund 11,3 km | NKTW am Ostende der Main Street; NEF und RTW 11,3 km, rund 14 Minuten |
 
-**Die Rollende Praxis.** Ein Fahrzeug mit Sprechzimmer, Liege, Labor für das Nötigste und Kühlschrank, das **Dr. Valérie Côté** selbst besitzt und selbst fährt. Sie hält auf dem Dorfplatz, die Leute kommen mit dem Termin oder ohne. Rezepte schickt sie an die Apotheke im Versorgungszentrum; wer Medikamente nicht abholen kann, bekommt sie mit dem Bus, in Candlewick im Winter auch mit dem Schneemobil von Amaury Dunbar, dem Polizisten im Außenposten (Organisationsband Polizei).
+**Die Rollende Praxis.** Ein Fahrzeug mit Sprechzimmer, Liege, Labor für das Nötigste und Kühlschrank, das **Dr. Valérie Côté** besitzt; gefahren wird es von **Simon Bartel**, Notfallsanitäter in ihrer Praxis (Vollprofil) *(Entwurf)*. Sie hält auf dem Dorfplatz, die Leute kommen mit dem Termin oder ohne. Rezepte schickt sie an die Apotheke im Versorgungszentrum; wer Medikamente nicht abholen kann, bekommt sie mit dem Bus, in Candlewick im Winter auch mit dem Schneemobil von Amaury Dunbar, dem Polizisten im Außenposten (Organisationsband Polizei).
 
 **Was daraus folgt.** Für alles außer der Sprechstunde fahren die Dörfer in die Stadt: zum Facharzt, zur Apotheke, ins Krankenhaus. Im Notfall kommt der NKTW aus dem Dorf selbst als erstes Fahrzeug (Organisationsband Rettungsdienst, Kapitel 9). Die Pflegekräfte aus den Dörfern fahren zur Schicht ins Krankenhaus, Niamh Snook mit der Linie 2, Bente Martens mit der RB, Sinéad Kearney mit dem ersten Passbus; im Winter schläft Sinéad Kearney manchmal im Bereitschaftszimmer.
 

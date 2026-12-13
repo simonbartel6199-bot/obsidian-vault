@@ -64,7 +64,7 @@
 
 ### Dienstformen
 
-**Hauptberuflich** fahren Notfallsanitäterinnen und Notfallsanitäter, Rettungssanitäter und Rettungshelfer im Schichtdienst. **Praxisanleitung** übernehmen Notfallsanitäter mit der passenden Weiterbildung neben ihrem Dienst auf dem Fahrzeug; die **Desinfektion** übernimmt jede Kraft der Wache. **Die NKTW** in den Dörfern sind tagsüber fest besetzt; nachts hält eine hauptberufliche Besatzung **Rufbereitschaft von zuhause** und wird per Meldeempfänger alarmiert. **Ehrenamtlich** sind die Schnelleinsatzgruppen, der Sanitätsdienst bei Veranstaltungen und die Erste-Hilfe-Ausbildung.
+**Hauptberuflich** fahren Notfallsanitäterinnen und Notfallsanitäter, Rettungssanitäter und Rettungshelfer im Schichtdienst. **Praxisanleitung** übernehmen Notfallsanitäter mit der passenden Weiterbildung neben ihrem Dienst auf dem Fahrzeug; die **Desinfektion** übernimmt jede Kraft der Wache. **Die NKTW** in den Dörfern sind tagsüber fest besetzt; nachts hält eine hauptberufliche Besatzung **Rufbereitschaft von zuhause** und wird per Meldeempfänger alarmiert. **Ehrenamtlich** sind die Schnelleinsatzgruppen, der Sanitätsdienst bei Veranstaltungen und die Erste-Hilfe-Ausbildung; dazu fahren einzelne Notfallsanitäter, die früher hauptberuflich bei den Maltesern waren, ehrenamtlich Dienste auf dem RTW mit, unter ihnen Simon Bartel (Vollprofil) *(Entwurf)*.
 
 ### Führungsdienste
 
