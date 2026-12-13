@@ -272,6 +272,7 @@ Die Menschen von Glenhaven stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Blandovikastraße | Síle Parsons (79), Bewohnerin am Dorfplatz |
 | Blandovikastraße | Cillian Hiscock (10), Schüler |
 | Blandovikastraße | Lucien Gagnon (42), Pflegedienstleitung der Malteser |
+| Blandovikastraße | Justine Charbonneau (26), Café Justine, Vollprofil |
 | Hintergassen | Rurik Olsen (17), Schüler am MacCorquodale-Gymnasium |
 | Hintergassen | Christian Steifen (45), Dachdecker |
 | Hintergassen | Niamh Snook (24), Pflegerin im Krankenhaus |

@@ -38,6 +38,8 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 
 **Lucien Gagnon (42), Pflegedienstleitung der Malteser** — plant die Touren der ambulanten Pflege in Glenhaven und am Ring und fährt bei Rennen Sanitätsdienst (Themenband Gesundheitsversorgung, Kapitel 6).
 
+**Justine Charbonneau (26), Café Justine** — Vollprofil.
+
 #### Leise Verbindungen
 
 Ó Donnchadha bestellt für Arsenault, was ihm in der Küche fehlt; Dawe bedient bei ihm. Landry, Doucet und Mercer schicken sich an vollen Wochenenden die Gäste gegenseitig. Lahner braut hinter Doucets Lodge das Bier, das alle drei Lodges und Arsenault ausschenken. Cloutier schließt die Kirche auf, deren Glocke Parsons seit achtzig Jahren hört. Hiscock wartet morgens an der Haltestelle unter Parsons’ Veranda, und sie winkt.
@@ -126,7 +128,7 @@ Deirdre, Colm und Áine Ó Laoghaire sind drei Generationen auf einer Ranch. Gor
 
 ---
 
-**Verteilung Glenhaven.** Vierzehn Benannte an der Blandovikastraße mit Keith Ulfsson aus dem Geschichtsbuch, dreizehn in den Hintergassen, vierzehn an den Höfen: 41, darunter Deirdre Ó Laoghaire aus dem Geschichtsbuch und Rurik Olsen aus dem Buch der Menschen Firbrook; 22 Frauen und 19 Männer. Alter von 8 bis 91, Median 43. **Scherznamen:** Paul Lahner an der Blandovikastraße, Christian Steifen in den Hintergassen, Franz Ohse und Konstantin Opel an den Höfen. **Verwandtschaft:** Deirdre, Colm und Áine Ó Laoghaire; Gordon und Struan Lyons; Brett und Ailbhe Rowe; Mylène und Rowan Paradis; Odette und Roxanne Leduc, Fearghal und Ysaline Cyr; Franz Ohse ist, ohne es zu wissen, Zwillingsbruder von Frank Reich (Buch der Menschen Firbrook); Maeve Ó Donnchadha ist Urenkelin von Minnie Ó Donnchadha (GF DK-06); Niamh Snook ist Cousine von Holly Brennan (Ortsband Glenhaven 4).
+**Verteilung Glenhaven.** Fünfzehn Benannte an der Blandovikastraße mit Keith Ulfsson aus dem Geschichtsbuch und Justine Charbonneau (Vollprofil), dreizehn in den Hintergassen, vierzehn an den Höfen: 42, darunter Deirdre Ó Laoghaire aus dem Geschichtsbuch und Rurik Olsen aus dem Buch der Menschen Firbrook; 23 Frauen und 19 Männer. Alter von 8 bis 91, Median 43. **Scherznamen:** Paul Lahner an der Blandovikastraße, Christian Steifen in den Hintergassen, Franz Ohse und Konstantin Opel an den Höfen. **Verwandtschaft:** Deirdre, Colm und Áine Ó Laoghaire; Gordon und Struan Lyons; Brett und Ailbhe Rowe; Mylène und Rowan Paradis; Odette und Roxanne Leduc, Fearghal und Ysaline Cyr; Franz Ohse ist, ohne es zu wissen, Zwillingsbruder von Frank Reich (Buch der Menschen Firbrook); Maeve Ó Donnchadha ist Urenkelin von Minnie Ó Donnchadha (GF DK-06); Niamh Snook ist Cousine von Holly Brennan (Ortsband Glenhaven 4).
 
 ## Neelville
 
