@@ -143,7 +143,7 @@
 
 **V5 · Das Dorf und das Rathaus**
 - **Beteiligte:** Geschäftsstelle der Ortsgemeinden (Hauptamt, Karen Fairfax) ↔ Aisling Lapointe (Glenhaven), Henrik Brodersen (Neelville), Gethin Rowlands (Candlewick).
-- **Dienstweg:** Anliegen aus einem Dorf gehen zur Geschäftsstelle, dann zum Fachamt; einmal die Woche ist Sprechstunde im Rathaus des Dorfs. Der Rat der Ortsgemeinde entscheidet in seinen Sachen, sonst die Stadt.
+- **Dienstweg:** Anliegen aus einem Dorf gehen zur Geschäftsstelle, dann zum Fachamt; in Glenhaven und Neelville ist einmal die Woche Sprechstunde im Rathaus des Dorfs, in Candlewick am ersten Mittwoch im Monat. Der Rat der Ortsgemeinde entscheidet in seinen Sachen, sonst die Stadt.
 - **Stabilität:** eng und vertraut; Reibung nur über die Umlage (G2).
 - **Wirkung:** ermöglicht kurze Wege für Anliegen aus dem Dorf.
 
@@ -374,7 +374,7 @@ Jede Ortsgemeinde hat ihren Rat und ihre Ortsbürgermeisterin oder ihren Ortsbü
 
 **CA1 · Candlewick und die Umlage**
 - **Beteiligte:** Rat der Ortsgemeinde → Kämmerei der Stadt; im Stadtrat Die Dörfer in der Stadt (3) an der Seite der Dörfer (Kapitel 2.2, G2).
-- **Woran sie hängt:** an der Haushaltssatzung der Stadt und an der Sprechstunde einmal im Monat im Obergeschoss des General Store.
+- **Woran sie hängt:** an der Haushaltssatzung der Stadt und an der Sprechstunde am ersten Mittwoch im Monat im Obergeschoss des General Store.
 - **Stabilität:** sehr stabil; Rowlands sagt über die Stadt: „Die vergessen uns jeden Sommer und finden uns jeden Advent wieder.“
 - **Wirkung:** ermöglicht dem kleinsten Dorf eine Stimme, die im Advent am lautesten ist.
 
@@ -422,7 +422,7 @@ Jede Ortsgemeinde hat ihren Rat und ihre Ortsbürgermeisterin oder ihren Ortsbü
 
 **Z1 · Stadt ↔ Ortsgemeinden**
 - Die Stadt führt die Verwaltungsgeschäfte der drei Ortsgemeinden nach den Beschlüssen ihrer Räte; die Geschäftsstelle sitzt im Hauptamt unter Karen Fairfax (Kapitel 2.2, V5).
-- Die Sprechstunde der Stadt kommt einmal die Woche nach Glenhaven und Neelville, einmal im Monat nach Candlewick.
+- Die Sprechstunde der Stadt kommt einmal die Woche nach Glenhaven und Neelville, am ersten Mittwoch im Monat nach Candlewick.
 - Die Dörfer zahlen dafür die Umlage und streiten jedes Jahr in der Haushaltsberatung um ihre Höhe; im Stadtrat stehen Die Dörfer in der Stadt (3) an ihrer Seite (G2).
 - Das Verhältnis ist eng und vertraut; die Ortsgemeinden helfen der Stadt mit Ortskenntnis, wer einen Hof sucht, fragt zuerst im Dorf.
 - *Stadt stärker als* jede einzelne Ortsgemeinde; die drei zusammen mit den Dörfern in der Stadt *stärker als* jede von ihnen allein.

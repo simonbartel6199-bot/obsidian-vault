@@ -6,7 +6,7 @@
 
 **Felder je Eintrag:** Termin · Rahmen (ungefähr, wenn es schon einen gibt) · Ort · Ausrichter · Fundstelle. **Daten werden noch nicht gesetzt**; Terminart (formelbasiert, fest, beweglich, lose) und Formel folgen mit dem Terminkalender.
 
-**Kennzeichnung:** ✓ = im Terminkalender vergeben, damit nichts doppelt vergeben wird; *(offen)* = noch kein Rahmen oder kein Ausrichter. **Abkürzungen der Fundstellen:** GF = Gebäudeführer · BWB = Bauwerksbuch · SB = Stadtband · NK = Natur- und Klimaband · GK = Gestaltungskatalog · SL = Sammelliste · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · OB SW = Organisationsband Stadtwerke · OB Pol = Organisationsband Polizei · OB BW = Organisationsband Bergwacht.
+**Kennzeichnung:** ✓ = im Terminkalender vergeben, damit nichts doppelt vergeben wird; *(offen)* = noch kein Rahmen oder kein Ausrichter. **Abkürzungen der Fundstellen:** GF = Gebäudeführer · BWB = Bauwerksbuch · SB = Stadtbuch · NK = Natur- und Klimaband · GK = Gestaltungskatalog · SL = Sammelliste · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · OB SW = Organisationsband Stadtwerke · OB Pol = Organisationsband Polizei · OB BW = Organisationsband Bergwacht.
 
 **Beschreibungen stehen nicht hier**, sondern in der Fundstelle (Leitfaden Register und Chroniken, Abschnitt 2 und 5).
 
@@ -62,7 +62,7 @@
 | Treffen der Ehrenabteilung der Feuerwehr | 1. Montag im Monat, 15:00 | Hauptwache, Küche | Feuerwehr | OB Fw 11 |
 | Motorspritze von 1926 polieren | 1. Sonntag im Monat, vormittags | Wache Nordwest | Feuerwehr | OB Fw 11 |
 | ✓ Turmführung auf den Vierungsturm des Klosters | einmal im Monat *(Tag offen)* | Kloster, Vierungsturm | Abtei St. Johannes | Viertelband Klosterbrunn 4 |
-| ✓ Sprechstunde der Stadt in Candlewick | einmal im Monat *(Tag offen)* | Candlewick, Rathaus im Obergeschoss des General Store | Stadt | Ortsband Candlewick 4 |
+| ✓ Sprechstunde der Stadt in Candlewick | erster Mittwoch im Monat, 9 bis 12 Uhr | Candlewick, Rathaus im Obergeschoss des General Store | Stadt | Ortsband Candlewick 4 |
 | Berufsfeuerwehrtag der Jugendfeuerwehr | 2. Samstag im Februar, Mai, September und November, 24 Stunden ab 10:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 8, 11 |
 | ✓ Ceilidh | am ersten Samstag im Monat, im Winterhalbjahr | Saal der Stadtpfeifer, Musikschule (ST-18) | Gälische Gesellschaft Firbrook | Buch der kleinen Vereine |
 | Ordenskapitel der Ritterschaft | am ersten Freitag im Monat | Rittersaal der Burg | Ritterschaft vom Burghügel | Buch der kleinen Vereine, BWB Burg |
@@ -95,14 +95,14 @@
 |---|---|---|---|---|
 | ✓ Fußball, National Football League | Saison Mitte August bis Mai, Spieltage Freitag bis Sonntag, Winterpause um Weihnachten (Ligenband) | Stadion | Firbrook Athletic 1900 | GF ST-41, SB, Vereinsbuch Fußball |
 | ✓ Derby der Pässe gegen die Kilbrannan Rovers; zum Auswärtsspiel der Sonderzug „Lantern Express“ | zweimal je Saison, ein Heim- und ein Auswärtsspiel | Stadion; Kilbrannan | Firbrook Athletic 1900, Fanabteilung | Vereinsbuch Fußball 10 |
-| ✓ American Football | gelegentlich *(offen)* | Stadion | Firbrook Athletic | SB, SL |
+| ✓ American Football | gelegentlich *(offen)* | Stadion | Firbrook Athletic | Spielpläne, Vereinsbuch Fußball, SL |
 | ✓ Eishockey als Stadionspiel: Freiluftspiel der Candlewick Ospreys | einmal im Jahr im Februar *(Tag offen)*, mit Eisbühne auf dem Rasen | Stadion | Candlewick HC | GF ST-41, SB, Vereinsbuch Eishockey |
 | ✓ Eishockey | Hauptrunde Mitte September bis Mitte März, Playoffs bis Anfang Mai (Ligenband) | Arena | Candlewick HC (Candlewick Ospreys) | GF Arena, SL, Vereinsbuch Eishockey |
 | ✓ Handball | Saison September bis Juni, Spieltage Freitag bis Montag, Pause im Januar (Ligenband) | Arena (Frauen), Dreifeldhalle (Männer) | Firbrook HK | GF Arena, SL, Vereinsbuch Handball |
 | ✓ Heimspiele im Nordlicht-Trikot | erstes Heimspiel der Saison, Heimspiel im Nordduell gegen IK Skarvik, letztes Heimspiel der Saison (dazu das Nordlicht-Spiel zur längsten Nacht) | Arena | Firbrook HK | Vereinsbuch Handball 3 |
 | ✓ Konzerte, Theater, Messen | *(offen)* | Arena | *(offen)* | GF Arena, SL |
-| ✓ Shuttlebusse zu Arena und Stadion | an Spieltagen | Busbahnhof – Arena / Stadion | Verkehrsbetriebe | SB, Übergabedokument |
-| ✓ Festwiese als Sammelfläche, Licht in Vereinsfarben | an Spieltagen | Stadion, Festwiese | Stadion | SB, GF ST-41, GK |
+| ✓ Shuttlebusse zu Arena und Stadion | an Spieltagen | Busbahnhof – Arena / Stadion | Verkehrsbetriebe | TB Nahverkehr, Übergabedokument |
+| ✓ Festwiese als Sammelfläche, Licht in Vereinsfarben | an Spieltagen | Stadion, Festwiese | Stadion | GF ST-41, GK |
 
 ---
 
@@ -214,15 +214,15 @@
 
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle |
 |---|---|---|---|---|
-| ✓ Skibus | Wintersaison | Busbahnhof – Talstation Seilbahn | Verkehrsbetriebe | SB |
-| ✓ Ringstraße gesperrt | Winter | Gebirge | Lawinenkommission der Stadt | SB |
+| ✓ Skibus | Wintersaison | Busbahnhof – Talstation Seilbahn | Verkehrsbetriebe | TB Nahverkehr |
+| ✓ Ringstraße gesperrt | Winter | Gebirge | Lawinenkommission der Stadt | NK, TB Infrastruktur |
 | ✓ Eis- und Schneerennen | Winter | Rennstrecke, Eisbahn und Runde | Glenhaven Ring GmbH | BWB Rennstrecke |
 | ✓ Eislaufen für alle | Dezember bis Februar täglich | Rennstrecke, Eisbahn | Glenhaven Ring GmbH | BWB Rennstrecke |
 | ✓ Cyclocross am Ring | letzter Sonntag im Februar | Rennstrecke, Fahrerlager und Innenfeld | Radsportverein Firbrook | Buch der kleinen Vereine |
 | ✓ Eislaufen auf dem Kurparkteich | Winter, wenn das Eis trägt | Kurpark | Kurdirektion | Viertelband Klosterbrunn 5 |
 | ✓ Museum Burg, Winterzeit | November bis März | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
 | ✓ Whiteout Game: ein Heimspiel, bei dem Mannschaft und ganzes Stadion in Weiß kommen; die Mannschaft spielt im Whiteout-Trikot | erstes Heimspiel im Januar | Stadion | Firbrook Athletic 1900, Fanabteilung | Vereinsbuch Fußball 3, 10 |
-| ✓ Schweigeminute für die Toten des Seilbahnunglücks von 1994 | erstes Heimspiel im Winter | Stadion | Firbrook Athletic 1900 | Vereinsbuch Fußball 2, 10 |
+| ✓ Schweigeminute für die Toten des Seilbahnunglücks von 1994 | erstes Heimspiel im Dezember | Stadion | Firbrook Athletic 1900 | Vereinsbuch Fußball 2, 10 |
 | ✓ Nachtrodeln | im Januar *(Tag offen)* | Rodelweg von der Mittelstation zur Talstation (ST-46) | SC Firbrook | Buch der kleinen Vereine |
 | ✓ Vereinsmeisterschaft im Skifahren | im Februar *(Tag offen)* | Pisten am Hausberg (ST-46) | SC Firbrook | Buch der kleinen Vereine |
 | ✓ Vereinsmeisterschaft im Curling | im Januar *(Tag offen)* | Trainingshalle Eishockey an der Arena (ST-35) | Firbrook Curling Club | Buch der kleinen Vereine |
@@ -267,7 +267,7 @@
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle |
 |---|---|---|---|---|
 | ✓ Dampfzug nach Neelville | im Sommer sonntags, zwei Fahrten am Tag | Bahnhof – Neelville | Verkehrsbetriebe | Themenband Nahverkehr |
-| ✓ Wanderbus | Juni bis Oktober | Busbahnhof – Ringstraße | Verkehrsbetriebe | SB |
+| ✓ Wanderbus | Juni bis Oktober | Busbahnhof – Ringstraße | Verkehrsbetriebe | TB Nahverkehr |
 | ✓ Almauftrieb | Samstag Mitte Juni, wenn die Almen schneefrei sind; Eaglerock-Alm gut zwei Wochen später; die Tiere der Stadt-Höfe ziehen früh um fünf durch Unterstadt und Kirchacker, Kreuzungen eine Stunde gesperrt | Almen | Almgenossenschaften Warmes Land und Sommerweiden | NK, TB LAF 1 |
 | Lindenblüte im Burghof | Juni | Burg | — | BWB Burg 3.21 |
 | Almsommer, Käsen in den Almhütten | Sommer | Almen | Almgenossenschaften Warmes Land und Sommerweiden | NK, GF ST-48, TB LAF 1 |
@@ -350,7 +350,7 @@
 
 | Element | Rahmen | Fundstelle |
 |---|---|---|
-| Schneedecke im Tal, weiße Weihnachten als Regel | Mitte November bis Anfang April | SB, NK |
+| Schneedecke im Tal, weiße Weihnachten als Regel | Mitte November bis Anfang April | NK |
 | Schneeschmelze, Hochwasser | Mai und Juni | NK |
 | Lärchen grün | Mitte Mai | NK |
 | Lärchen golden, Herbstfärbung | September und Oktober | NK |

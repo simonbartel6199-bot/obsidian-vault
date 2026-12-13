@@ -217,7 +217,7 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Almfläche, davon beweidet | rund 101 (48) | km² | NK, TB LAF 1 |
 | Vieh im Sommer auf den Almen: Rinder / Schafe / Ziegen | rund 1.100 / 1.400 / 400 | Tiere | TB LAF 1 |
 | Almgenossenschaften eingetragen | 1891 | Jahr | TB LAF 1 |
-| Einzelhöfe Acker: Munro / Boudreau / Lindberg (Kultur) | rund 380 / 120 / 30 | ha | TB LAF 3 |
+| Einzelhöfe Acker: Munro / Boudreau / Lindberg (Kultur) | rund 405 / 145 / 30 | ha | TB LAF 3 |
 | MacPherson-Hof: Weide und Wiese; Rinder / Schafe / Ziegen | rund 150 ha; 60 / 150 / 40 | ha, Tiere | TB LAF 3 |
 | Bienenvölker Lindberg-Hof | rund 80 | Völker | TB LAF 3 |
 | Ranches Glenhaven: Ó Laoghaire / Ohse / Paradis / Lyons / Leduc | 120 Rinder / 35 Milchkühe / 80 Rinder, 15 Pferde / 60 Rinder, 300 Schafe / 40 Kaltblüter | Tiere | TB LAF 4 |

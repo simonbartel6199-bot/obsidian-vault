@@ -272,7 +272,7 @@ Die Verwaltung hat **14** Dienstwagen und **2** Lastenräder. Alle fahren elektr
 | Anlass | Wer zuerst | Wer folgt | Wer entscheidet |
 |---|---|---|---|
 | **Anliegen am Schalter** (Ausweis, Anmeldung, Urkunde) | Bürgerbüro | Fachamt, wenn es mehr braucht | Sachbearbeitung, bei Streit die Amtsleitung |
-| **Anliegen aus einem Dorf** | Geschäftsstelle der Ortsgemeinden im Hauptamt | Fachamt; Sprechstunde einmal die Woche im Rathaus des Dorfs | Rat der Ortsgemeinde in seinen Sachen, sonst die Stadt |
+| **Anliegen aus einem Dorf** | Geschäftsstelle der Ortsgemeinden im Hauptamt | Fachamt; Sprechstunde in Glenhaven und Neelville einmal die Woche, in Candlewick am ersten Mittwoch im Monat, jeweils im Rathaus des Dorfs | Rat der Ortsgemeinde in seinen Sachen, sonst die Stadt |
 | **Ratssitzung** | Ratsbüro lädt ein und macht Tagesordnung und Satzungen in der Firbrook Woche bekannt, Ämter schreiben die Vorlagen | Stadtvorstand berät sie vor | Stadtrat; in seinen Grenzen der Ausschuss |
 | **Bauantrag** | Amt 63 prüft, holt Stellungnahmen ein (61 Planung, Denkmalschutz, Feuerwehr über Amt 37) | Bauausschuss bei Abweichungen | Amt 63; bei Denkmälern mit der Denkmalpflege |
 | **Meldung zum Kinderschutz** | Jugendamt, Rufbereitschaft rund um die Uhr | Hausbesuch noch am selben Tag zu zweit; Polizei, wenn nötig | Jugendamt, bei Gefahr sofort |

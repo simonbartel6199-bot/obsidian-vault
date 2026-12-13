@@ -266,7 +266,7 @@ Vom **Wehrgang der Stadtmauer** zwischen Untertor und Westturm, unter seinem Zie
 | **Gäste** | Tourist-Information, Hotels am Markt und an den Hauptstraßen | Westbogen des Hauptplatzes (ST-15) |
 | **Bildung und Kultur** | Bibliothek, Musikschule, Volkshochschule im alten Zunfthaus der Säumer, Museum im Roten Turm | an drei kleinen Plätzen (ST-17 bis ST-19), ST-54 |
 | **Kinder** | eine Kita | am kleinen Platz, der am weitesten vom Hauptplatz entfernt liegt |
-| **Einkaufen** | Läden aller Art in den Erdgeschossen der Hauptstraßen, Läden und Werkstätten in den Gassen, der Wochenmarkt zweimal die Woche | Hauptstraßen, Gassen, Hauptplatz |
+| **Einkaufen** | Läden aller Art in den Erdgeschossen der Hauptstraßen, Läden und Werkstätten in den Gassen, der Wochenmarkt mittwochs und samstags | Hauptstraßen, Gassen, Hauptplatz |
 | **Gesundheit** | Arztpraxen und eine Apotheke in den Obergeschossen und Erdgeschossen der Hauptstraßen | Hauptstraßen |
 
 **Was fehlt, und wohin man dafür geht.**
@@ -309,7 +309,7 @@ In der Neustadt liegt keine Wache; sie wird von der Hauptwache in Kirchacker und
 
 - **Hotel am Markt** in Ealasaids Haus (ST-02); unten Restaurant und Café mit Tischen unter den Utluchten, im Advent bis spät voll.
 - **Buchhandlung Davies**, in einem Bürgerhaus am Westbogen hinter Bogenöffnungen in Steingewänden, seit 1871; Inhaberin **Bronwyn Davies**, 54, führt sie in vierter Generation. Bücher über das Tal und die Pässe neben allem anderen; samstags bis 18 Uhr, sonntags zu.
-- **Wochenmarkt** zweimal die Woche *(Tage offen)*: die vier Einzelhöfe mit Käse, Fleisch, Brot, Kartoffeln und Tannenhonig, dazu die Höfe der Ortsgemeinden; morgens ab 7 Uhr, mittags vorbei.
+- **Wochenmarkt** mittwochs und samstags: die vier Einzelhöfe mit Käse, Fleisch, Brot, Kartoffeln und Tannenhonig, dazu die Höfe der Ortsgemeinden; morgens ab 7 Uhr, mittags vorbei.
 
 ### Untertorstraße
 
@@ -562,7 +562,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Wochenmarkt | Johanne Boudreau (60), Stand Alte Kartoffelsorten |
 | Wochenmarkt | Antke Lindberg (49), Stand Tannenhonig, Bienenwachskerzen, im Advent Christbäume |
 
-**61 Benannte** in den fünf Teilgebieten und auf dem Wochenmarkt; 30 Frauen und 31 Männer, von 16 bis 85 Jahren (Viertelmedian 47, Gesellschaftsstruktur Kap. 1).
+**63 Benannte** in den fünf Teilgebieten und auf dem Wochenmarkt; 32 Frauen und 31 Männer, von 16 bis 85 Jahren (Viertelmedian 47, Gesellschaftsstruktur Kap. 1).
 
 ---
 

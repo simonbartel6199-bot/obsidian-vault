@@ -4,13 +4,13 @@
 
 **Zweck:** der Jahrbuchkalender der Stadt mit allen öffentlichen, wiederkehrenden Terminen, jeder mit seiner Regel, damit er für jedes Jahr berechenbar bleibt. Er beantwortet, was an einem beliebigen Tag in Firbrook gerade läuft.
 
-**Aufnahmekriterium:** öffentliche Termine aus dem Terminregister. Was nur Mitglieder, Belegschaft oder Dienst betrifft (Versammlungen, Übungsabende, interne Feiern), steht nur in seinem Band. Vermietungen auf Anfrage (Hochzeiten, Säle) stehen nicht hier.
+**Aufnahmekriterium:** alle öffentlichen, wiederkehrenden Termine der Stadt und der Ortsgemeinden. Was nur Mitglieder, Belegschaft oder Dienst betrifft (Versammlungen, Übungsabende, interne Feiern), steht nur in seinem Band. Vermietungen auf Anfrage (Hochzeiten, Säle) stehen nicht hier.
 
 **Je Termin:** Regel — was · wo · wer richtet aus · Art · wer kommt hin.
 
 **Arten:** *formelbasiert* (der Normalfall, „2. Samstag im Oktober“) · *fest* (immer gleiches Datum, „24. Dezember“) · *beweglich* (Kirchenjahr, „Samstag vor Pfingsten“) · *lose* (bewusst ohne festen Tag, „irgendwann im Frühsommer“).
 
-**Gliederung:** 1 Laufende Termine · 2 Der Jahreslauf der Stadt, Januar bis Dezember · 3 Glenhaven · 4 Neelville · 5 Candlewick. Beschreibungen stehen in den Fundstellen des Terminregisters (Leitfaden Register und Chroniken, Abschnitt 5).
+**Gliederung:** 1 Laufende Termine · 2 Der Jahreslauf der Stadt, Januar bis Dezember · 3 Glenhaven · 4 Neelville · 5 Candlewick.
 
 ---
 
