@@ -5,6 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["Biwak Faire Àrd"]
 liegt_in: ["[[Gebirge]]"]
 quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+koordinaten: "x 15.550 m · y 1.700 m"
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
 # Biwak Faire Àrd (Gebirge)

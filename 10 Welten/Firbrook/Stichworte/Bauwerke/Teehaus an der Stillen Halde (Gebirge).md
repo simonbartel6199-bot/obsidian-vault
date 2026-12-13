@@ -5,6 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["Teehaus an der Stillen Halde"]
 liegt_in: ["[[Gebirge]]"]
 quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+koordinaten: "x 19.877 m · y 12.600 m"
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
 # Teehaus an der Stillen Halde (Gebirge)

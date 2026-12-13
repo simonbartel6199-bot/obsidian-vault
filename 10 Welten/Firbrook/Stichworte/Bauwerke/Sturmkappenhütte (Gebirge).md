@@ -5,6 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["Sturmkappenhütte"]
 liegt_in: ["[[Gebirge]]"]
 quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+koordinaten: "x 0 m · y 18.700 m"
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
 # Sturmkappenhütte (Gebirge)

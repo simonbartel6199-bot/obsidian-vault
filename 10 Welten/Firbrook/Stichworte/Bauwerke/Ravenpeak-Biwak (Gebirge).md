@@ -5,6 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["Ravenpeak-Biwak"]
 liegt_in: ["[[Gebirge]]"]
 quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+koordinaten: "x 4.250 m · y 4.100 m"
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
 # Ravenpeak-Biwak (Gebirge)

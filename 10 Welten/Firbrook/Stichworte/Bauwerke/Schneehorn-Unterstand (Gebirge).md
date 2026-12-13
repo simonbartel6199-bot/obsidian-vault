@@ -5,6 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["Schneehorn-Unterstand"]
 liegt_in: ["[[Gebirge]]"]
 quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+koordinaten: "x 14.598 m · y 18.288 m"
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
 # Schneehorn-Unterstand (Gebirge)

@@ -111,34 +111,34 @@ Einzelhöfe tragen den Namen der Familie, die sie bewirtschaftet, höchstens dre
 
 Hütten heißen nach dem Ort, an dem sie stehen, außer sie haben eine Verbindung zur Geschichte. Sie haben keinen gälischen Namen. Lage aus dem Stadtplan (`Plaene/Stadtplan_Skript.py`, `HUETTEN`).
 
-| Name | Art | Lage und Höhe | Fundstelle |
-|---|---|---|---|
-| **Nordalm** | Almhütte mit Stall | Norden, ca. 2.026 m | NK 3 |
-| **Edelweißalm** | Almhütte mit Stall | Nordnordost, unter dem Edelweißkopf, ca. 2.027 m | NK 3 |
-| **Schwarzturmalm** | Almhütte mit Stall; nach der Ruine des Schwarzen Turms | Nordwesten, ca. 2.148 m | NK 3 |
-| **Ollersalm** | Almhütte mit Stall; über Ollersgrund | Osten, ca. 1.960 m | NK 3 |
-| **Gletscheralm** | Almhütte mit Stall | Südwesten, unter dem Glacierhorn, ca. 2.003 m | NK 3 |
-| **Eaglerock-Alm** | Almhütte mit Stall | Westen, unter dem Eaglerock, ca. 2.197 m | NK 3 |
-| **Klosteralm** | Almhütte mit Stall; über den Mauerresten des ersten Klosters | Nordnordwest, ca. 2.006 m | NK 3 |
-| **Lärchenalm** | Almhütte mit Stall | Ostnordost, unter dem Lärchengipfel, ca. 2.168 m | NK 3 |
-| **Berggasthaus Edelweißkopf** | Berggasthaus (Kategorie III) an der Bergstation der Seilbahn | Edelweißkopf, ca. 2.714 m | NK 3 |
-| **Berggasthaus Salzpass** | Berggasthaus (Kategorie III) | Passhöhe des Salzpasses, ca. 2.167 m | NK 3 |
-| **Pilgerhaus** | Berggasthaus (Kategorie III); hier fand Gunnhild um 960 den halb erfrorenen Fionnán | Passhöhe des Pilgrims Pass, ca. 2.242 m | NK 3 |
-| **Karseehütte** | Hütte (Kategorie II) | am Ufer des Blauen Karsees, ca. 1.876 m | NK 3 |
-| **Teehaus am Edelweißsee** | Teehaus | am Edelweißsee, ca. 1.788 m | NK 3 |
-| **Teehaus an der Stillen Halde** | Teehaus; 800 m von der Stillen Halde | am Miner's Lake, ca. 1.483 m | NK 3 |
-| **Morgenfeuerhütte** | Schutzhütte (Kategorie I) | Südosten am Blattrand, unter *Teine na Camhanaich*, ca. 2.376 m | NK 3 |
-| **Sturmkappenhütte** | Schutzhütte (Kategorie I) | Südwesten am Blattrand, unter der Sturmkappe, ca. 2.312 m | NK 3 |
-| **Biwak *Faire Àrd*** | Biwakschachtel | am höchsten Gipfel, ca. 2.986 m | NK 3 |
-| **Ravenpeak-Biwak** | Biwakschachtel | am Ravenpeak, ca. 2.934 m | NK 3 |
-| **Grenzstein-Unterstand** | Unterstand an der Ringstraße; an den Grenzsteinen des Moritasgos | Südosten, ca. 1.890 m | NK 3 |
-| **Schneehorn-Unterstand** | Unterstand an der Ringstraße | Süden, ca. 1.433 m | NK 3 |
-| **Adlerfels-Unterstand** | Unterstand an der Ringstraße | Westen, unter dem Eaglerock, ca. 1.931 m | NK 3 |
-| **Raven-Unterstand** | Unterstand an der Ringstraße | Nordwesten, unter dem Ravenpeak, ca. 1.953 m | NK 3 |
-| **Windcairn-Unterstand** | Unterstand an der Ringstraße | Nordnordwest, ca. 2.029 m | NK 3 |
-| **Hochwacht-Unterstand** | Unterstand an der Ringstraße | Norden, unter *Faire Àrd*, ca. 1.949 m | NK 3 |
-| **Andekams-Unterstand** | Unterstand an der Ringstraße; an der Andekamsbrücke | Osten, ca. 1.981 m | NK 3 |
-| **Galgenalm-Unterstand** | Unterstand an der Ringstraße; bei der Galgenalm | Ostsüdost, ca. 1.943 m | NK 3 |
+| Name | Art | Lage und Höhe | Lage auf der Karte *(Entwurf)* | Fundstelle |
+|---|---|---|---|---|
+| **Nordalm** | Almhütte mit Stall | Norden, ca. 2.026 m | x 12.350 · y 2.200 | NK 3 |
+| **Edelweißalm** | Almhütte mit Stall | Nordosten, unter dem Edelweißkopf, ca. 2.160 m *(Entwurf)* | x 16.750 · y 4.500 | NK 3 |
+| **Schwarzturmalm** | Almhütte mit Stall; nach der Ruine des Schwarzen Turms | Nordwesten, ca. 2.148 m | x 3.500 · y 6.000 | NK 3 |
+| **Ollersalm** | Almhütte mit Stall; über Ollersgrund | Osten, ca. 1.960 m | x 21.100 · y 13.400 | NK 3 |
+| **Gletscheralm** | Almhütte mit Stall | Südwesten, unter dem Glacierhorn, ca. 2.003 m | x 6.000 · y 16.600 | NK 3 |
+| **Eaglerock-Alm** | Almhütte mit Stall | Westen, unter dem Eaglerock, ca. 2.197 m | x 2.950 · y 11.850 | NK 3 |
+| **Klosteralm** | Almhütte mit Stall; über den Mauerresten des ersten Klosters | Nordnordwest, ca. 2.006 m | x 7.050 · y 2.200 | NK 3 |
+| **Lärchenalm** | Almhütte mit Stall | Ostnordost, unter dem Lärchengipfel, ca. 2.169 m *(Entwurf)* | x 20.900 · y 7.350 | NK 3 |
+| **Berggasthaus Edelweißkopf** | Berggasthaus (Kategorie III) an der Bergstation der Seilbahn | Edelweißkopf, ca. 2.714 m | x 20.347 · y 4.428 | NK 3 |
+| **Berggasthaus Salzpass** | Berggasthaus (Kategorie III) | Passhöhe des Salzpasses, ca. 2.167 m | x 1.685 · y 7.921 | NK 3 |
+| **Pilgerhaus** | Berggasthaus (Kategorie III); hier fand Gunnhild um 960 den halb erfrorenen Fionnán | Passhöhe des Pilgrims Pass, ca. 2.242 m | x 23.072 · y 11.431 | NK 3 |
+| **Karseehütte** | Hütte (Kategorie II) | am Ufer des Blauen Karsees, ca. 1.876 m | x 4.077 · y 7.287 | NK 3 |
+| **Teehaus am Edelweißsee** | Teehaus | am Edelweißsee, ca. 1.788 m | x 18.582 · y 6.216 | NK 3 |
+| **Teehaus an der Stillen Halde** | Teehaus; 800 m von der Stillen Halde | am Miner's Lake, ca. 1.483 m | x 19.877 · y 12.600 | NK 3 |
+| **Morgenfeuerhütte** | Schutzhütte (Kategorie I) | Südosten am Blattrand, unter *Teine na Camhanaich*, ca. 2.376 m | x 24.000 · y 18.650 | NK 3 |
+| **Sturmkappenhütte** | Schutzhütte (Kategorie I) | Südwesten am Blattrand, unter der Sturmkappe, ca. 2.312 m | x 0 · y 18.700 | NK 3 |
+| **Biwak *Faire Àrd*** | Biwakschachtel | am höchsten Gipfel, ca. 2.986 m | x 15.550 · y 1.700 | NK 3 |
+| **Ravenpeak-Biwak** | Biwakschachtel | am Ravenpeak, ca. 2.934 m | x 4.250 · y 4.100 | NK 3 |
+| **Grenzstein-Unterstand** | Unterstand an der Ringstraße; an den Grenzsteinen des Moritasgos | Südosten, ca. 1.890 m | x 17.510 · y 16.523 | NK 3 |
+| **Schneehorn-Unterstand** | Unterstand an der Ringstraße | Süden, ca. 1.433 m | x 14.598 · y 18.288 | NK 3 |
+| **Adlerfels-Unterstand** | Unterstand an der Ringstraße | Westen, unter dem Eaglerock, ca. 1.931 m | x 3.931 · y 12.420 | NK 3 |
+| **Raven-Unterstand** | Unterstand an der Ringstraße | Nordwesten, unter dem Ravenpeak, ca. 1.953 m | x 6.037 · y 4.276 | NK 3 |
+| **Windcairn-Unterstand** | Unterstand an der Ringstraße | Nordnordwest, ca. 2.029 m | x 9.985 · y 2.646 | NK 3 |
+| **Hochwacht-Unterstand** | Unterstand an der Ringstraße | Norden, unter *Faire Àrd*, ca. 1.949 m | x 14.652 · y 3.834 | NK 3 |
+| **Andekams-Unterstand** | Unterstand an der Ringstraße; an der Andekamsbrücke | Osten, ca. 1.981 m | x 20.603 · y 10.465 | NK 3 |
+| **Galgenalm-Unterstand** | Unterstand an der Ringstraße; bei der Galgenalm | Ostsüdost, ca. 1.943 m | x 19.490 · y 14.783 | NK 3 |
 
 ## 7 · Historische Orte
 

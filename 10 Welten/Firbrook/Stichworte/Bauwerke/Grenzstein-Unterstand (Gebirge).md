@@ -5,6 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["Grenzstein-Unterstand"]
 liegt_in: ["[[Gebirge]]"]
 quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+koordinaten: "x 17.510 m · y 16.523 m"
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
 # Grenzstein-Unterstand (Gebirge)

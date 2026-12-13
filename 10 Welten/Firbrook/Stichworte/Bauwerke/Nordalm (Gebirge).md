@@ -5,6 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["Nordalm"]
 liegt_in: ["[[Gebirge]]"]
 quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+koordinaten: "x 12.350 m · y 2.200 m"
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
 # Nordalm (Gebirge)

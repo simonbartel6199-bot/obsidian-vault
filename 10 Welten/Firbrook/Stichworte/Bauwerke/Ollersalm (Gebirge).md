@@ -5,6 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["Ollersalm"]
 liegt_in: ["[[Gebirge]]"]
 quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+koordinaten: "x 21.100 m · y 13.400 m"
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
 # Ollersalm (Gebirge)

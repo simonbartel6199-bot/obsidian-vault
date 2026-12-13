@@ -5,6 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["Teehaus am Edelweißsee"]
 liegt_in: ["[[Gebirge]]"]
 quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+koordinaten: "x 18.582 m · y 6.216 m"
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
 # Teehaus am Edelweißsee (Gebirge)

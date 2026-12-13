@@ -5,6 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["Morgenfeuerhütte"]
 liegt_in: ["[[Gebirge]]"]
 quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+koordinaten: "x 24.000 m · y 18.650 m"
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
 # Morgenfeuerhütte (Gebirge)

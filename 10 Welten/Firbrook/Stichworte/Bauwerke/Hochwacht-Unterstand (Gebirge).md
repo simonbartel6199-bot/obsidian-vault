@@ -5,6 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["Hochwacht-Unterstand"]
 liegt_in: ["[[Gebirge]]"]
 quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+koordinaten: "x 14.652 m · y 3.834 m"
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
 # Hochwacht-Unterstand (Gebirge)

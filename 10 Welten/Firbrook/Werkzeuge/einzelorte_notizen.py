@@ -68,7 +68,10 @@ def main():
                     NN.fundstellen(alle, rx), ['Ortsnamenregister', 'Buch_der_Menschen_Firbrook']); n += 1
     # Hütten
     NN.ZIEL = os.path.join(STICH, 'Bauwerke')
-    for name, art, lage, fs in zeilen(reg, '6 '):
+    for _z in zeilen(reg, '6 '):
+        name, art, lage = _z[:3]
+        # Spalte „Lage auf der Karte“ (x … · y … in Metern), falls vorhanden
+        koord = re.sub(r'(\d) ·', r'\1 m ·', _z[3]) + ' m' if len(_z) == 5 and re.match(r'x [\d.]+ · y [\d.]+$', _z[3]) else None
         name = clean(name)
         if name in UEBERSPRINGEN: continue
         rx = re.compile(r'(?<![\wÀ-ÿ-])' + re.escape(name) + r'(?![\wÀ-ÿ])')
@@ -79,7 +82,7 @@ def main():
         verb = [v for v in dict.fromkeys(verb)]
         NN.schreibe(f'{name} (Gebirge)', 'bauwerk', [name], ['Gebirge'], ['Ortsnamenregister', 'Natur-und-Klimaband'],
                     f'{art} · {lage}', list(dict.fromkeys(stw)), [' · '.join(f'[[{v}]]' for v in verb)],
-                    NN.fundstellen(alle, rx), ['Ortsnamenregister', 'Natur-und-Klimaband']); n += 1
+                    NN.fundstellen(alle, rx), ['Ortsnamenregister', 'Natur-und-Klimaband'], koord); n += 1
     # Naturdenkmale
     NN.ZIEL = os.path.join(STICH, 'Natur und Landschaft')
     nk = alle['Natur-und-Klimaband']

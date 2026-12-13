@@ -5,6 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["Windcairn-Unterstand"]
 liegt_in: ["[[Gebirge]]"]
 quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+koordinaten: "x 9.985 m · y 2.646 m"
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
 # Windcairn-Unterstand (Gebirge)

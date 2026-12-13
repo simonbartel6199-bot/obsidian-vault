@@ -5,6 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["Schwarzturmalm"]
 liegt_in: ["[[Gebirge]]"]
 quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+koordinaten: "x 3.500 m · y 6.000 m"
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
 # Schwarzturmalm (Gebirge)

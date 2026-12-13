@@ -5,6 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["Berggasthaus Salzpass"]
 liegt_in: ["[[Gebirge]]"]
 quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+koordinaten: "x 1.685 m · y 7.921 m"
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
 # Berggasthaus Salzpass (Gebirge)

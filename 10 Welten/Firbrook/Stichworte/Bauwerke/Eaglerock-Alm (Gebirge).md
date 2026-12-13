@@ -5,6 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["Eaglerock-Alm"]
 liegt_in: ["[[Gebirge]]"]
 quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+koordinaten: "x 2.950 m · y 11.850 m"
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
 # Eaglerock-Alm (Gebirge)

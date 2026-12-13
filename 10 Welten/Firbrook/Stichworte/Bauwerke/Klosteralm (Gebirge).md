@@ -5,6 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["Klosteralm"]
 liegt_in: ["[[Gebirge]]"]
 quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+koordinaten: "x 7.050 m · y 2.200 m"
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
 # Klosteralm (Gebirge)

@@ -5,6 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["Pilgerhaus"]
 liegt_in: ["[[Gebirge]]"]
 quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+koordinaten: "x 23.072 m · y 11.431 m"
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
 # Pilgerhaus (Gebirge)

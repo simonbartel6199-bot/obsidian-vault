@@ -5,6 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["Adlerfels-Unterstand"]
 liegt_in: ["[[Gebirge]]"]
 quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+koordinaten: "x 3.931 m · y 12.420 m"
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
 # Adlerfels-Unterstand (Gebirge)

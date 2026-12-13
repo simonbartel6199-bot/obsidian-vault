@@ -82,13 +82,13 @@ def fundstellen(alle, rx):
     return fund
 
 
-def schreibe(name, typ, alias, liegt, quelle, kurz, stw, verb, fund, reihen):
+def schreibe(name, typ, alias, liegt, quelle, kurz, stw, verb, fund, reihen, koord=None):
     pfad = os.path.join(ZIEL, name + '.md')
     if os.path.exists(pfad) and 'handgepflegt' in open(pfad, encoding='utf-8').read().split('---')[1]:
         print('übersprungen (handgepflegt):', name); return
     fm = ['---', 'typ: ' + typ, 'welt: "[[Firbrook]]"', 'aliases: ' + json.dumps(alias, ensure_ascii=False),
           'liegt_in: ' + json.dumps([f'[[{o}]]' for o in liegt], ensure_ascii=False),
-          'quelle: ' + json.dumps(quelle, ensure_ascii=False), f'tags: [firbrook, stichwort, {typ}, entwurf]', '---']
+          'quelle: ' + json.dumps(quelle, ensure_ascii=False)] + ([f'koordinaten: "{koord}"'] if koord else []) + [f'tags: [firbrook, stichwort, {typ}, entwurf]', '---']
     body = ['# ' + name, '', '*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*', '',
             '## Kurz', kurz, '', '## Stichworte'] + ['- ' + s for s in stw]
     if verb: body += ['', '## Verbunden mit'] + ['- ' + v for v in verb]

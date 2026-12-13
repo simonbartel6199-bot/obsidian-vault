@@ -5,6 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["Andekams-Unterstand"]
 liegt_in: ["[[Gebirge]]"]
 quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+koordinaten: "x 20.603 m · y 10.465 m"
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
 # Andekams-Unterstand (Gebirge)

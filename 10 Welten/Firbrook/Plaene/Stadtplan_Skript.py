@@ -4835,7 +4835,8 @@ for _b, _n in zip(BAECHE, ("Fallbrook", "Teapot Brook", "Glacierbrook", "Fir Bro
     _m = _b[len(_b) // 2]; txt(_m[0] + 90, _m[1], _n, 80, P["wasser"], anchor="start", italic=True)
 _m = GEBIRGSFLUSS[len(GEBIRGSFLUSS) // 2]; txt(_m[0] + 120, _m[1], "Whiterush", 120, P["wasser"], anchor="start", italic=True)
 # Hütten: Zuordnung der Namen nach Art, Himmelsrichtung vom Kessel (Grad, Nord = 0) und Höhe
-_HN = [("Almhütte", "Nordalm", 0, 2026), ("Almhütte", "Edelweißalm", 22, 2027), ("Almhütte", "Lärchenalm", 67, 2168),
+# Edelweißalm Nordosten ca. 2.160 m, Lärchenalm ca. 2.169 m (Entwurf 13.12.2026; vorher vertauscht)
+_HN = [("Almhütte", "Nordalm", 0, 2026), ("Almhütte", "Edelweißalm", 45, 2160), ("Almhütte", "Lärchenalm", 67, 2169),
        ("Almhütte", "Ollersalm", 90, 1960), ("Almhütte", "Gletscheralm", 225, 2003), ("Almhütte", "Eaglerock-Alm", 270, 2197),
        ("Almhütte", "Schwarzturmalm", 315, 2148), ("Almhütte", "Klosteralm", 337, 2006),
        ("Berggasthaus an", "Berggasthaus Edelweißkopf", None, 2714), ("Berggasthaus auf", "Pilgerhaus", 90, 2242),

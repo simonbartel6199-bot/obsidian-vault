@@ -5,6 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["Galgenalm-Unterstand"]
 liegt_in: ["[[Gebirge]]"]
 quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+koordinaten: "x 19.490 m · y 14.783 m"
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
 # Galgenalm-Unterstand (Gebirge)

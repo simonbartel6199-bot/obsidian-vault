@@ -5,6 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["Berggasthaus Edelweißkopf"]
 liegt_in: ["[[Gebirge]]"]
 quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+koordinaten: "x 20.347 m · y 4.428 m"
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
 # Berggasthaus Edelweißkopf (Gebirge)

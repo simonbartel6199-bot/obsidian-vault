@@ -5,6 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["Gletscheralm"]
 liegt_in: ["[[Gebirge]]"]
 quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+koordinaten: "x 6.000 m · y 16.600 m"
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
 # Gletscheralm (Gebirge)

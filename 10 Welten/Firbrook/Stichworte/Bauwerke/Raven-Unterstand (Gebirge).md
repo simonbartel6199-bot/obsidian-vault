@@ -5,6 +5,7 @@ welt: "[[Firbrook]]"
 aliases: ["Raven-Unterstand"]
 liegt_in: ["[[Gebirge]]"]
 quelle: ["Ortsnamenregister", "Natur-und-Klimaband"]
+koordinaten: "x 6.037 m · y 4.276 m"
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
 # Raven-Unterstand (Gebirge)
