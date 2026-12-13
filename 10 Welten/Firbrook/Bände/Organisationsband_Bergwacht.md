@@ -290,7 +290,7 @@ Digitalfunk in allen Fahrzeugen und Handfunkgeräte für jede Einsatzkraft. Lawi
 | **Marc Michalski** | 54 | Einsatzleiter | technischer Betriebsleiter der Bergbahnen; führt bei der Bergung aus der Bahn |
 | **Bernardo Sutherland** | 60 | Einsatzleiter | betreibt die Skischule an der Talstation; der ruhigste Funk im Tal |
 | **Virginie Archambault** | 43 | Ärztin | Allgemeinärztin mit eigener Praxis; macht den Wachdienst an Winterwochenenden |
-| **Stella Julien** | 26 | Einsatzkraft | Skilehrerin an der Skischule Sutherland, in der Ausbildung zur staatlich geprüften Bergführerin; ist mehr am Berg als im Tal *(Entwurf)* |
+| **Stella Julien** | 26 | Einsatzkraft | Skilehrerin an der Skischule Sutherland, in der Ausbildung zur staatlich geprüften Bergführerin; ist mehr am Berg als im Tal |
 | **Mackenzie Ekholm** | 18 | Anwärter | Lehrling an der Seilbahn; kam aus der Jugend |
 | **Rebecca Leblanc** | 17 | Jugend | Gruppensprecherin; will Luftretterin werden |
 

@@ -596,10 +596,10 @@ Die Menschen von Klosterbrunn stehen im **Buch der Menschen Firbrooks**, Abschni
 | An der Ategnatastraße | Georgina Denton (34), Archivarin der Stadt |
 | An der Ategnatastraße | Toby Haworth (33), Steinmetz Haworth |
 | An der Ategnatastraße | Robyn Dawes (30), Leichtathletiktrainerin |
-| An der Ategnatastraße | Stella Julien (26), Skilehrerin und Bergretterin *(Entwurf)* |
+| An der Ategnatastraße | Stella Julien (26), Skilehrerin und Bergretterin |
 | An der Ategnatastraße | Reuben Barker (19), Lehrling in der Friedhofsgärtnerei |
 
-**Verteilung.** 55 Benannte, zehn an Kloster und Hochschule, am Krankenhaus und Mönchsufer mit der Pflegefachkraft und Simon Bartel (Vollprofil) zwölf, in den Cottages mit dem Leiter der Luftrettungsstation elf, im Kurviertel mit der Eigentümerin des Kurhotels elf, an der Ategnatastraße mit der Bergretterin elf *(Entwurf)*, davon 10 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr; Alter von 4 bis 79, Median rund 38. Scherznamen: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
+**Verteilung.** 55 Benannte, zehn an Kloster und Hochschule, am Krankenhaus und Mönchsufer mit der Pflegefachkraft und Simon Bartel (Vollprofil) zwölf, in den Cottages mit dem Leiter der Luftrettungsstation elf, im Kurviertel mit der Eigentümerin des Kurhotels elf, an der Ategnatastraße mit der Bergretterin elf, davon 10 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr; Alter von 4 bis 79, Median rund 38. Scherznamen: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
 
 ---
 

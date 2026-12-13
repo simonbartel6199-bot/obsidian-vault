@@ -6611,7 +6611,7 @@
   "name": "Stella Julien",
   "alter": 26,
   "rolle": "Skilehrerin und Bergretterin",
-  "text": "unterrichtet an der Skischule von Bernardo Sutherland an der Talstation, ist in der Ausbildung zur staatlich geprüften Bergführerin und Einsatzkraft der Bergwacht; wohnt in einem Cottage nah an der Bergrettungswache. Ist mehr am Berg als im Tal und kennt jeden Grat, von dem aus man das Tal im ersten Licht sieht. *(Entwurf)*",
+  "text": "unterrichtet an der Skischule von Bernardo Sutherland an der Talstation, ist in der Ausbildung zur staatlich geprüften Bergführerin und Einsatzkraft der Bergwacht; wohnt in einem Cottage nah an der Bergrettungswache. Ist mehr am Berg als im Tal und kennt jeden Grat, von dem aus man das Tal im ersten Licht sieht.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "An der Ategnatastraße",
   "kopf": [
@@ -10852,7 +10852,7 @@
   "name": "Stella Julien",
   "alter": 26,
   "rolle": "Einsatzkraft",
-  "text": "Skilehrerin an der Skischule Sutherland, in der Ausbildung zur staatlich geprüften Bergführerin; ist mehr am Berg als im Tal *(Entwurf)*",
+  "text": "Skilehrerin an der Skischule Sutherland, in der Ausbildung zur staatlich geprüften Bergführerin; ist mehr am Berg als im Tal",
   "band": "Organisationsband_Bergwacht",
   "abschnitt": "Benannte Personen",
   "kopf": [

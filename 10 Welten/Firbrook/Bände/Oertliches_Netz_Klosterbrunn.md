@@ -140,8 +140,8 @@
 | Roxanne Leduc → Roy Crabtree | hat ihm seine beiden Kaltblüter verkauft und besucht sie jeden Sommer (Glenhaven) |
 | Leif Ketelsen → Roy Crabtree | beschlägt die Pferde des Pferdeomnibus (Unterstadt) |
 | Jamie Walters → Tristram Chisholm | kommt jedes Jahr zur Jahresversammlung der Bergwacht, als ihre Verbindung zur Luftrettung |
-| Stella Julien → Bernardo Sutherland | Skilehrerin an seiner Skischule an der Talstation *(Entwurf)* |
-| Stella Julien → Tristram Chisholm | Einsatzkraft der Bergwacht, deren Bereitschaft er leitet *(Entwurf)* |
+| Stella Julien → Bernardo Sutherland | Skilehrerin an seiner Skischule an der Talstation |
+| Stella Julien → Tristram Chisholm | Einsatzkraft der Bergwacht, deren Bereitschaft er leitet |
 | Kenji Wolff ↔ Nadia Rahimi | Ansprechpartner der Einsatznachsorge für Rettungsdienst und Feuerwehr (Hauptwache) |
 | Jannis Brodersen → Faustine Lennox | Hausmeister im Haus MacPhail, das sie leitet |
 | Robyn Dawes ↔ Morgane Gittins | richten den Kurpark-Lauf des TV Firbrook 1848 aus, Dawes am Stadion, Gittins als Vorsitzende |
