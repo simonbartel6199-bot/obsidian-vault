@@ -168,7 +168,7 @@ Der Firbrook HK ist kleiner als Firbrook Athletic und schlanker gebaut: Die Prof
 
 | Name | Alter | Amt | Werdegang | Aufhänger |
 |---|---|---|---|---|
-| **Bente Kjeldsen** | 58 | Vorsitzende | Sportlehrerin an der MacCorquodale-Realschule; Kreisläuferin und Kapitänin der Meistermannschaft von 1989 | trägt das Meisterfoto von 1989 im Portemonnaie und zeigt es jedem Neuen, auch bei den Männern |
+| **Bente Kjeldsen** | 58 | Vorsitzende | Sportlehrerin an der MacCorquodale-Realschule; Kreisläuferin der Meistermannschaft von 1989 | trägt das Meisterfoto von 1989 im Portemonnaie und zeigt es jedem Neuen, auch bei den Männern |
 | **Per Lorenzen** | 66 | stellvertretender Vorsitzender, Finanzen | Steuerberater im Ruhestand, aus der Bunten Reihe | führt seit dreißig Jahren die Kasse und sortiert die Belege in alten Netzschachteln |
 | **Imke Rickmers** | 44 | Vorstand Jugend | Erzieherin, früher Torhüterin der zweiten Mannschaft | kennt jedes Kind in der Dreifeldhalle und dessen Großeltern |
 
@@ -352,7 +352,7 @@ Der Firbrook HK ist kleiner als Firbrook Athletic und schlanker gebaut: Die Prof
 | 1980er | der Verein nennt sich Firbrook HK |
 | 1984–2001 | Bente Kjeldsen bestreitet über 450 Pflichtspiele, Vereinsrekord |
 | 1987 | die Frauen als Gründungsmitglied der Frauenliga der NHL, erste Saison |
-| 1989 | erster Meistertitel der Frauen, Kapitänin Bente Kjeldsen |
+| 1989 | erster Meistertitel der Frauen, Kapitänin Rosalie Bouchard |
 | 1993, 1998, 2004, 2009, 2012 | weitere Meistertitel der Frauen |
 | 1999 | Männer auf Platz 4, ihre beste Platzierung |
 | 2008 | Pokalsieg der Männer als Außenseiter |

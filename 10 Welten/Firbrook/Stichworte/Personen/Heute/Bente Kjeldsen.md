@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 58 Jahre · Vorsitzende · Firbrook HK
 
 ## Stichworte
-- Sportlehrerin an der MacCorquodale-Realschule; Kreisläuferin und Kapitänin der Meistermannschaft von 1989
+- Sportlehrerin an der MacCorquodale-Realschule; Kreisläuferin der Meistermannschaft von 1989
 - trägt das Meisterfoto von 1989 im Portemonnaie und zeigt es jedem Neuen, auch bei den Männern
 
 ## Verbunden mit
