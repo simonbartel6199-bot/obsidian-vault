@@ -173,6 +173,8 @@ Die Garderobe im Einzelnen steht im Kleiderschrank; Rennanzug und Helm in Kapite
 
 **Reisemobil.** An Rennwochenenden, den eigenen und denen der großen Serien, bleibt er am liebsten von Freitag bis Sonntag an der Strecke, statt abends nach Hause zu fahren. Das Reisemobil steht dann im Fahrerlager oder auf dem Campingplatz am Ring. Zwischen den Rennwochenenden geht es für ein, zwei Nächte über den Salzpass oder an einen See hinter den Bergen, meistens allein, manchmal mit Cailean Iwanow. Für Festivals außerhalb des Tals nimmt er es auch.
 
+**Weihnachten.** *(Entwurf)* Im Advent wird das Cottage am Mönchsufer kitschig: Lichterketten an jedem Fenster und im Apfelbaum am Wasser, ein leuchtendes Rentier im Garten, eine Lichterkette um den Schuppen, ein Kranz an der salbeigrünen Haustür und im Fenster unter dem Dach ein Stern, den man vom Kanal aus sieht. Er behauptet, er mache das nur für die Großeltern, die es auf den Fotos sehen wollen.
+
 **Lieblingsorte.**
 - der Garten am Mönchsufer mit der Bank am Wasser und der Proberaum im Schuppen (Kapitel VI)
 - die Ostkurve im Stadion (Gebäudeführer ST-41)
@@ -239,7 +241,7 @@ Bilder und Skripte: Vault, `99 Anhänge/Firbrook/Figuren/Simon Bartel/Rennausrue
 
 ### XIV · Typischer Alltag
 
-**Praxistag, montags bis donnerstags.** Er steht um halb sieben auf und trinkt zwei Tassen Kaffee, bevor er spricht. Kurz nach sieben fährt er mit dem Volvo zum Aubry-Ring. Vormittags ist Praxis. Mittags gibt es den Mittagstisch von Stefano Lang, danach geht er für eine Viertelstunde zu den Großeltern ins Pflegeheim. Am Nachmittag ist er mit Dr. Côté und der Rollenden Praxis in einem der Dörfer, gegen fünf ist er zurück. Abends kocht er, schreibt Nachrichten und spielt Schlagzeug im Schuppen. **Dienstags** ist um 19 Uhr Übungsabend an der Hauptwache, danach sitzt er im Wirtshaus am Eannaplatz.
+**Praxistag, montags bis donnerstags.** Er steht um halb sieben auf und trinkt zwei Tassen Kaffee, bevor er spricht. Kurz nach sieben fährt er mit dem Volvo zum Aubry-Ring. Vormittags ist Praxis. Mittags gibt es den Mittagstisch von Stefano Lang, danach geht er für eine Viertelstunde zu den Großeltern ins Pflegeheim. Am Nachmittag ist er mit Dr. Côté und der Rollenden Praxis in einem der Dörfer, gegen fünf ist er zurück. Abends kocht er, schreibt Nachrichten und spielt Schlagzeug im Schuppen. **Dienstags** ist um 19 Uhr Übungsabend an der Hauptwache, danach sitzt er im Wirtshaus am Eannaplatz. **Mittwochs** kommt Tristan Gallant zur Probe in den Schuppen.
 
 **Freitag.** Von 7 bis 19 Uhr Tagdienst auf dem RTW der Malteser. An diesem Tag ist er für die Feuerwehr nicht da und für alle anderen auch nicht. Danach fährt er nach Hause und schläft, außer an Rennwochenenden.
 
