@@ -26,7 +26,7 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
 ## Verbunden mit
 - [[Schulzentrum der Agatha-MacCorquodale-Schulen (Fischerwiek)]] · [[Fischerwiek]] · [[Agatha MacCorquodale]] · [[Stadtverwaltung Firbrook]] · [[Sveinssonstraße]] · [[Luciafest in der Fischerwiek]] · [[Perdita Solberg]]
 
-## Personen (14)
+## Personen (15)
 - [[Clémence Brion]] (28) · Lehrerin am MacCorquodale-Gymnasium
 - [[Orla Brunel]] (14) · Schülerin am MacCorquodale-Gymnasium
 - [[Ylvie Delmas]] (12) · Schülerin an der MacCorquodale-Realschule
@@ -40,6 +40,7 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
 - [[Smilla Ohlsen]] (17) · Schülerin am MacCorquodale-Gymnasium
 - [[Harris Oldroyd]] (15) · Schüler am MacCorquodale-Gymnasium
 - [[Rurik Olsen]] (17) · Schüler am MacCorquodale-Gymnasium
+- [[Maïka Robin]] (26) · Lehrerin an der Grundschule Fischerwiek
 - [[Lachlan Weir]] (17) · Schüler am MacCorquodale-Gymnasium
 
 ## Fundstellen
@@ -74,6 +75,7 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
   - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
   - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]
   - [[Buch_der_Menschen_Firbrook#Schulzentrum]]
+  - [[Buch_der_Menschen_Firbrook#Am Stadtrand]]
   - [[Buch_der_Menschen_Firbrook#Cottages]]
   - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
 - [[Buch_der_kleinen_Vereine]]

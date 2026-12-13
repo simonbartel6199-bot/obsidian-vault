@@ -39,6 +39,7 @@ vom Westtor bis an den Stadtrand und weiter als Passstraße zum Salzpass, auf de
   - [[Buch_der_Menschen_Firbrook#Altwiek]]
   - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
   - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]
+  - [[Buch_der_Menschen_Firbrook#Am Stadtrand]]
   - [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-26 · Wohngebiet Fischerwiek · E]]

@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1537,
+ "naechste": 1540,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -15381,6 +15381,36 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Floristin; In den Gassen"
+  },
+  {
+   "id": "FB-P-01537",
+   "seit": "2026-12-13",
+   "name": "Frédérique MacRae",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Frédérique MacRae.md",
+   "geburtsjahr": 2001,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Tätowiererin; Herluinstraße und Bahnhofsviertel"
+  },
+  {
+   "id": "FB-P-01538",
+   "seit": "2026-12-13",
+   "name": "Maïka Robin",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Maïka Robin.md",
+   "geburtsjahr": 2000,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Lehrerin an der Grundschule Fischerwiek; Altwiek"
+  },
+  {
+   "id": "FB-P-01539",
+   "seit": "2026-12-13",
+   "name": "Ivi Janssens",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ivi Janssens.md",
+   "geburtsjahr": 2003,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Physiotherapeutin in Ausbildung; Schulzentrum"
   }
  ],
  "weltjahr": 2026,
