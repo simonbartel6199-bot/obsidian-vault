@@ -49,7 +49,7 @@ Der Wald gehört zum größten Teil der Stadt und dem Land. Die Höfe haben Wald
 | **Hof Rochon** | Unterstadt | Jungvieh für andere Höfe | Elspeth Rochon (67) |
 | **Hof MacRae** | Unterstadt | Weideschweine | Benoît MacRae (45) |
 | **Hof Lavallée** | Unterstadt | Esel und Maultiere, Wanderungen mit Gästen | Maëlle Lavallée (26) |
-| **Hof Paterson** | Kirchacker, Gebhardtring | Kühe (Pinzgauer), Pferde, Schafe | Stuart Paterson (63), Kerr Paterson (34), Juda Lewis (50) *(Entwurf)* |
+| **Hof Paterson** | Kirchacker, Gebhardtring | Kühe (Pinzgauer), Pferde, Schafe | Stuart Paterson (63), Kerr Paterson (34), Juda Lewis (50) |
 | **Hof Robertson** | Kirchacker, Gebhardtring | Ziegen, Ziegenkäse, Hofladen | Delyth Robertson (36) |
 | **Hof Charron** | Kirchacker, an Muirnes Trift | Angoraziegen, Mohair, die Spinnerei des Tals | Màiri Charron (55) |
 | **Hof Dumont** | Kirchacker, an Muirnes Trift | rund 300 Schafe; Karine Ouellet hütet sie | Gaël Dumont (60) |
@@ -242,7 +242,7 @@ Alle acht Hütten sind gleich gebaut (GF ST-48): unten ein Stall aus Kalkbruchst
 | Alm | Lage, Höhe | Vieh im Sommer | Wer oben ist | Besonderes |
 |---|---|---|---|---|
 | **Nordalm** | Norden, ca. 2.026 m | rund 80 Milchkühe vom Hof Ek und 100 Rinder aus dem Nebenerwerb | **Agathe Perrin (23)**, Sennerin | Sennerei für den Bergkäse vom Hof Ek; in ungeraden Jahren Almfest |
-| **Klosteralm** | Nordnordwest, über den Mauerresten des ersten Klosters, ca. 2.006 m | rund 220 Rinder vom Hof Masson | **Fintan Desrosiers (58)**, Hirte | die Mauerreste liegen mitten in der Weide |
+| **Klosteralm** | Nordnordwest, über den Mauerresten des ersten Klosters, ca. 2.006 m | rund 220 Rinder vom Hof Masson | **Fintan Desrosiers (58)**, Hirte | unter der Alm, am Fuß des Hangs, stehen neben dem Brunnenhaus die Mauerreste des ersten Klosters |
 | **Schwarzturmalm** | Nordwesten, nach der Ruine des Schwarzen Turms, ca. 2.148 m | rund 260 Rinder und 20 Jungpferde vom Hof Lambert | **Bláithín Tessier (34)**, Hirtin | Pferde und Rinder zusammen |
 | **Eaglerock-Alm** | Westen, unter dem Eaglerock, ca. 2.197 m | rund 60 Jungrinder vom Hof Ek | **Yannick Bouffard (45)**, Hirte | höchste Alm; wird zuletzt bestoßen und zuerst geräumt |
 | **Gletscheralm** | Südwesten, unter dem Glacierhorn, ca. 2.003 m | rund 200 Schafe vom Hof Roche, 150 Ziegen vom Hof Brun | **Ivar Brun (31)**, Hirte, mit **Margot Roche (19)** | Ziegenkäse von Ivar; Margot lernt hier die Schäferei |

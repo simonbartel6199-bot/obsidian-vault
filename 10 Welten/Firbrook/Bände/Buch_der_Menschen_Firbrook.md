@@ -1301,7 +1301,7 @@ Gebhardt hütet die Pläne, Mackenzie die Laternen, Witt die Klappläden, Eckel 
 
 **Kerr Paterson (34), Bauer** — Sohn von Stuart Paterson; übernimmt nach und nach den Hof und will die Pferde behalten, auch wenn der Vater rechnet.
 
-**Juda Lewis (50), Landwirt** — arbeitet auf dem Hof Paterson am Gebhardtring, melkt die Pinzgauer vor jeder Ratssitzung und sitzt für Die Dörfer in der Stadt im Rat; wenn es schneit, kommt er mit dem Traktor zum Rathaus. *(Entwurf)*
+**Juda Lewis (50), Landwirt** — arbeitet auf dem Hof Paterson am Gebhardtring, melkt die Pinzgauer vor jeder Ratssitzung und sitzt für Die Dörfer in der Stadt im Rat; wenn es schneit, kommt er mit dem Traktor zum Rathaus.
 
 **Eryn Douglas (33), Hebamme** — fährt zu den Familien in der Stadt und in den Dörfern und hat die halbe Kita auf die Welt geholfen. Mutter von Fiadh Douglas.
 
@@ -1363,7 +1363,7 @@ Carlisle sagt an, Bianchi plant, Trainer holt die Jugend auf den Nebenplatz, und
 
 ---
 
-**Verteilung Kirchacker.** Je zehn Benannte am Eannaplatz und am Aubry-Ring, im Fachwerkviertel mit dem Bürgermeister a. D. elf, an den Holzhäusern und Höfen neunzehn, am Stadion mit dem Stadionsprecher elf: 61 *(Entwurf)*, darunter 10 Inhaber aus Kapitel 9. Alter von 9 bis 89, Median rund 43. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas.
+**Verteilung Kirchacker.** Je zehn Benannte am Eannaplatz und am Aubry-Ring, im Fachwerkviertel mit dem Bürgermeister a. D. elf, an den Holzhäusern und Höfen neunzehn, am Stadion mit dem Stadionsprecher elf: 61, darunter 10 Inhaber aus Kapitel 9. Alter von 9 bis 89, Median rund 43. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas.
 
 ## Motorsport
 

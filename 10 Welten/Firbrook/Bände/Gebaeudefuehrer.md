@@ -2527,7 +2527,7 @@ Innen Notenpulte aus Gusseisen und eine Holzdecke in Blau mit goldenen Sternen.
 | Kurhaus | **64 × 28 m**, mit Portikus **ca. 64 × 33 m** | Traufe **13 m**, Kuppel mit Figur **ca. 34 m** | Südende der Mittelachse |
 | Trinkhalle mit Wandelhalle | **120 × 10 m**, Mittelpavillon **20 × 20 m** | Wandelhalle **ca. 10,5 m**, Pavillon mit Figur **ca. 20,5 m** | Westseite |
 | Badehaus | **40 × 18 m**, mit Portikus und Loggia **ca. 47 × 40 m** | Traufe **10,8 m**, Flachkuppel **ca. 15 m** | Ostseite, am Osttor |
-| Brunnenhaus | Ø **8 m** | **ca. 9 m** | am Hang, an der Quelle |
+| Brunnenhaus | Ø **8 m** | **ca. 9 m** | am Fuß des Hangs, an der Quelle |
 
 #### Das Kurhaus (1898–1902)
 

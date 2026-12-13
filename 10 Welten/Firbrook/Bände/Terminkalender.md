@@ -266,7 +266,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Sonntag Rogate (26. April bis 30. Mai) — Gottesdienst unter freiem Himmel zwischen den Gärtnerhöfen, Segnung von Saatgut und Setzlingen in Körben** · Gärtnerhöfe, Gartenfeld · evangelische Gemeinde Gartenfeld · *beweglich* · für alle
 
-**Christi Himmelfahrt (30. April bis 3. Juni), 11 Uhr — Beginn der Sommersaison der Seilbahn mit Bergmesse** · Berggasthaus · Bergbahnen, Messe mit der Kathedrale · *beweglich* · für alle
+**1. Mai, 11 Uhr — Beginn der Sommersaison der Seilbahn mit Bergmesse** · Berggasthaus · Bergbahnen, Messe mit der Kathedrale · *fest* · für alle
 
 **Letzter Samstag im Mai — Tag des Handwerks mit Kunsthandwerkermarkt; die Werkstätten stehen offen** · Gassen der Neustadt · Handwerkerinnen und Handwerker der Gassen, Amt 80 · *formelbasiert* · für alle
 
@@ -444,7 +444,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 #### Den ganzen Advent über
 
-**1. bis 24. Dezember, täglich 18 Uhr — Der lebendige Adventskalender: jeden Abend ein Fenster bei einem Haus, einer Werkstatt oder einem Verein (Plan im Themenband Weihnachten und Advent, Kapitel 9)** · wechselnd in der Stadt · die Kirchengemeinden der Stadt · *fest* · für alle
+**1. bis 23. Dezember, täglich 18 Uhr — Der lebendige Adventskalender: jeden Abend ein Fenster bei einem Haus, einer Werkstatt oder einem Verein (Plan im Themenband Weihnachten und Advent, Kapitel 9)** · wechselnd in der Stadt · die Kirchengemeinden der Stadt · *fest* · für alle
 
 **Im Advent — Weihnachtsschmuck in der ganzen Stadt; Weihnachtsbäume, Girlanden und Kränze an Rathaus, Bibliothek, Bahnhof und Krankenhaus; Bäume und Licht an Arena, Stadion und Rennstrecke** · ganze Stadt · Stadt und die jeweiligen Häuser · *beweglich*
 
@@ -504,7 +504,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **1. Dezember bis Ende Februar, täglich — Eislaufen für alle** · Rennstrecke, Eisbahn · Glenhaven Ring GmbH · *fest* · für alle
 
-**Wintersaison, bis Karsamstag — Skibus** · Busbahnhof – Talstation der Seilbahn · Verkehrsbetriebe · *lose*
+**Wintersaison, bis Ostermontag — Skibus** · Busbahnhof – Talstation der Seilbahn · Verkehrsbetriebe · *lose*
 
 **Im Winter — Ringstraße gesperrt** · Gebirge · Lawinenkommission der Stadt · *lose*
 

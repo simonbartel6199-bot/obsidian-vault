@@ -18,10 +18,10 @@ tags: [firbrook, stichwort, person, entwurf]
 50 Jahre · Landwirt · Die Dörfer in der Stadt · Hof Paterson · Holzhäuser und Höfe · Kirchacker
 
 ## Stichworte
-- arbeitet auf dem Hof Paterson am Gebhardtring, melkt die Pinzgauer vor jeder Ratssitzung und sitzt für Die Dörfer in der Stadt im Rat; wenn es schneit, kommt er mit dem Traktor zum Rathaus. *(Entwurf)*
+- arbeitet auf dem Hof Paterson am Gebhardtring, melkt die Pinzgauer vor jeder Ratssitzung und sitzt für Die Dörfer in der Stadt im Rat; wenn es schneit, kommt er mit dem Traktor zum Rathaus
 - 3
 - Unterstadt, Klosterbrunn und Kirchacker: eigene Feste, eigene Grünflächen, eigene Stimme
-- Landwirt auf dem Hof Paterson in Kirchacker, der an die Molkerei der Höfe liefert *(Entwurf)* (Betrieb)
+- Landwirt auf dem Hof Paterson in Kirchacker, der an die Molkerei der Höfe liefert (Betrieb)
 - melkt vor jeder Ratssitzung und kommt mit dem Traktor, wenn es schneit
 - Kirchacker, Gebhardtring
 - Kühe (Pinzgauer), Pferde, Schafe

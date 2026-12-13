@@ -93,7 +93,7 @@ Der kleine Verein der Stadt, gegründet von Arbeitern, die bei Athletic nicht un
 | **Liga** | unterste Amateurklasse in den Ligen des Vorlands |
 | **Feste Termine** | Stadtturnier im Hallenfußball zwischen den Jahren |
 
-Die beiden Dörfer spielen im Eishockey seit jeher in einer Mannschaft; seit 1978 auch im Fußball. Keren Gauvin will eine Frauenmannschaft, und für das erste Training im Frühjahr haben sich elf gemeldet.
+Die beiden Dörfer spielen im Eishockey seit 1926 in einer Mannschaft; einmal im Winter treten sie auf dem Miner's Lake gegeneinander an. Seit 1978 spielen sie auch im Fußball zusammen. Keren Gauvin will eine Frauenmannschaft, und für das erste Training im Frühjahr haben sich elf gemeldet.
 
 ### SV Neelville
 

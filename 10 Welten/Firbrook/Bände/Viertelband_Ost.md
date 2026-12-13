@@ -574,7 +574,7 @@ Die Menschen von Kirchacker stehen im **Buch der Menschen Firbrooks**, Abschnitt
 | Holzhäuser und Höfe | Riccardo Conti (38), Mechaniker bei den Verkehrsbetrieben |
 | Holzhäuser und Höfe | Delyth Robertson (36), Hofladen am Gebhardtring |
 | Holzhäuser und Höfe | Kerr Paterson (34), Bauer |
-| Holzhäuser und Höfe | Juda Lewis (50), Landwirt *(Entwurf)* |
+| Holzhäuser und Höfe | Juda Lewis (50), Landwirt |
 | Holzhäuser und Höfe | Eryn Douglas (33), Hebamme |
 | Holzhäuser und Höfe | Fiadh Douglas (11), Schülerin |
 | Holzhäuser und Höfe | Màiri Charron (55), Bäuerin |

@@ -1329,7 +1329,7 @@ Essen und Trinken sind im Gefahren- und Übergangsbereich verboten.
 **Gebietliche Gliederung**
 
 - **Zuständigkeitsbereich** — das Gebiet eines Aufgabenträgers, unterteilt
-  in Ausrückebereiche für die 10-Minuten-Einsatzgrundzeit. *(Entwurf)*
+  in Ausrückebereiche für die 10-Minuten-Einsatzgrundzeit.
 - **Gefahrenbereich** — wo Gefahren für Leben, Gesundheit, Umwelt oder
   Sachen erkennbar sind oder vermutet werden.
 - **Schadengebiet** — ein größerer, zusammengehörender Raum mit ggf.

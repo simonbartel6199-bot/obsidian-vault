@@ -22,13 +22,13 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sammelt, was er zwischen den alten Klostermauern findet
 - Nordnordwest, über den Mauerresten des ersten Klosters, ca. 2.006 m
 - rund 220 Rinder vom Hof Masson
-- die Mauerreste liegen mitten in der Weide
+- unter der Alm, am Fuß des Hangs, stehen neben dem Brunnenhaus die Mauerreste des ersten Klosters
 - ist seit dreißig Sommern auf der Klosteralm und kennt jeden Stein der alten Klostermauern
 - Im Winter ist er Skilehrer am Hausberg
 - Hat in der Stube ein Regal mit allem, was er zwischen den Mauern gefunden hat, und gibt nichts davon her
 
 ## Verbunden mit
-- [[Abtei St. Johannes]]
+- [[Abtei St. Johannes]] · [[Mauerreste des ersten Klosters (Tal)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Almen]]

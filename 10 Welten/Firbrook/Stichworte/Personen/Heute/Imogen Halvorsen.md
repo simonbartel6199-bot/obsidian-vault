@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 55 Jahre · Betrieb · Geschäftsführerin und Glasbläsermeisterin · Candlewick HC
 
 ## Stichworte
-- größter Betrieb Gartenfelds *(Entwurf)*, mit rund 60 Beschäftigten, im Herbst mehr; hält Anteile am Eishockeyverein
+- größter Betrieb Gartenfelds, mit rund 60 Beschäftigten, im Herbst mehr; hält Anteile am Eishockeyverein
 - , sitzt für die Manufaktur im Aufsichtsrat
 - Sie bläst den gläsernen Bergmann jedes Jahr selbst als ersten
 - In den Sitzungen sagt sie selten etwas; liegt der Etat für den Kader auf dem Tisch, legt sie eine Glasfigur daneben und sagt, auch Glas halte nur, wenn man es nicht überhitzt

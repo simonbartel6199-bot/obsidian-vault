@@ -36,6 +36,7 @@ Karsee, ca. 7,3 ha · Osten, mit Candlewick am Nordufer
   - [[Buch_der_Menschen_Doerfer#Hang]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Kapitel 1 · Übersicht]]
+  - [[Buch_der_kleinen_Vereine#SG Glenhaven-Candlewick]]
   - [[Buch_der_kleinen_Vereine#Angelverein Firwater]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-51 · Teehäuser · E]]
