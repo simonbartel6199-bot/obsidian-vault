@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - führt den Betrieb, den sein Vater aufgebaut hat, mit rund 60 Leuten für Heizung, Sanitär und Elektro; wohnt in Kirchacker
-- Fährt im Winter selbst noch Notdienst, wenn irgendwo eine Heizung ausfällt. *(Entwurf)*
+- Fährt im Winter selbst noch Notdienst, wenn irgendwo eine Heizung ausfällt
 - Am Sägewerk 4
 - rund 60, die meisten auf den Baustellen
 

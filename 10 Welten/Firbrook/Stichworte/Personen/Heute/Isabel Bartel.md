@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - spielte von 1968 bis 1989 beim Firbrook HK, war Nationalspielerin und hörte nach dem ersten Meistertitel 1989 auf
-- Hört die Heimspiele der Frauen im Gemeinschaftsraum am Radio, weil sie dort lauter rufen darf als in der Arena. *(Entwurf)*
+- Hört die Heimspiele der Frauen im Gemeinschaftsraum am Radio, weil sie dort lauter rufen darf als in der Arena
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Firbrook HK]]

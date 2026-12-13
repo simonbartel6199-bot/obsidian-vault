@@ -546,8 +546,8 @@ Die Menschen von Kirchacker stehen im **Buch der Menschen Firbrooks**, Abschnitt
 | Eannaplatz und Feldkirche | Laurie Atkinson (33), Friseur |
 | Eannaplatz und Feldkirche | Jonte Kühn (18), Lehrling in der Bäckerei |
 | Versorgungszentrum und Pflegeheim | Hedwig MacKay (89), Bewohnerin des Pflegeheims |
-| Versorgungszentrum und Pflegeheim | Gérald Bartel (78), Bewohner des Pflegeheims *(Entwurf)* |
-| Versorgungszentrum und Pflegeheim | Isabel Bartel (75), Bewohnerin des Pflegeheims *(Entwurf)* |
+| Versorgungszentrum und Pflegeheim | Gérald Bartel (78), Bewohner des Pflegeheims |
+| Versorgungszentrum und Pflegeheim | Isabel Bartel (75), Bewohnerin des Pflegeheims |
 | Versorgungszentrum und Pflegeheim | Armin Gips (53), Unfallchirurg |
 | Versorgungszentrum und Pflegeheim | Pascale Robichaud (51), Leiterin des Pflegeheims |
 | Versorgungszentrum und Pflegeheim | Isabelle Bertrand (50), Apotheke im Versorgungszentrum |
