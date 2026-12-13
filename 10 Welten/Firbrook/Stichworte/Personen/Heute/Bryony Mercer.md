@@ -20,11 +20,12 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hat das dritte Gasthaus vor fünf Jahren gekauft und zur Herberge für Wanderer über den Pass gemacht, mit Trockenraum für Stiefel und Frühstück ab fünf
 - Läuft jeden Sommersonntag selbst bis zum Pilgerhaus hinauf
+- Bekommt sonntagabends von ihrer Nachbarin Justine Charbonneau (Vollprofil) die Probestücke aus deren Küche, die am Montag die Wanderer zum Frühstück essen. *(Entwurf)*
 - drei Gasthäuser mit Frühstückspension; an Rennwochenenden ausgebucht
 - Blandovikastraße (GF DK-07)
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Fiona Landry]] · [[Iain Doucet]] · [[Gasthäuser mit Frühstückspension (Glenhaven)]] · [[Blandovikastraße]]
+- [[Glenhaven]] · [[Fiona Landry]] · [[Iain Doucet]] · [[Gasthäuser mit Frühstückspension (Glenhaven)]] · [[Blandovikastraße]] · [[Justine Charbonneau]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]

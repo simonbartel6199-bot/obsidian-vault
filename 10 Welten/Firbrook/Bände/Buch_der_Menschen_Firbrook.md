@@ -266,7 +266,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 **Rhys Parry (31), Portier des Grand Hôtel** — steht unter der Marquise, trägt Koffer, ruft Taxis und weiß, welcher Gast welchen Zug nimmt. Hat sich eine Pfeife wie die des Dampfzugs gebaut und pfeift damit, wenn ein Taxi kommt; Odile hat es ihm verboten, er tut es trotzdem, nur leiser.
 
-**Svea Dahl (27), Barista im Café de la Gare** — kam als Saisonkraft für einen Advent und blieb, weil sie die Abfahrtstafel an der Wand so mochte. Malt jedem Gast einen kleinen Zug in den Milchschaum, und wer ihr Trinkgeld gibt, bekommt einen mit Waggon. Im Advent mit einem Stand auf dem Markt am Bahnhof.
+**Svea Dahl (27), Barista im Café de la Gare** — kam als Saisonkraft für einen Advent und blieb, weil sie die Abfahrtstafel an der Wand so mochte. Malt jedem Gast einen kleinen Zug in den Milchschaum, und wer ihr Trinkgeld gibt, bekommt einen mit Waggon. Im Advent mit einem Stand auf dem Markt am Bahnhof. Ihre engste Freundin ist Justine Charbonneau (Vollprofil), die montags nach dem Essen beim Vater auf einen Kaffee vorbeikommt. *(Entwurf)*
 
 **Mateo Ferreira (29), Taxifahrer am Bahnhofsplatz** — wartet mit seinem Elektrotaxi in der Reihe vor dem Grand Hôtel und kennt jede Adresse im Tal, auch die, die noch keine Hausnummer haben. Vorsitzender des Schachclubs Firbrook. Spielt in den Pausen Schach mit Rhys auf der Motorhaube und verliert absichtlich, wenn ein Gast zusieht.
 
