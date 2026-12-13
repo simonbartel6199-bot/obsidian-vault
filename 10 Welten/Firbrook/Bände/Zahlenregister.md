@@ -188,7 +188,7 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Theatergastspiele im Kurhaus | rund 12 | im Jahr | TB KuM 3 |
 | Besucher Säle und Bühnen ohne Arena / Arena | rund 150.000 / 200.000 | im Jahr | TB KuM 3 |
 | Plätze Lichtspielhaus: Saal 1 / Jadesaal / Studio | 280 / 96 / 48 (zusammen 424) | Plätze | GF ST-67 |
-| Lichtspielhaus: Besucher / Personal | rund 140.000 / rund 14 | im Jahr / Personen | TB KuM 4 |
+| Lichtspielhaus: Besucher / Personal | rund 100.000 / rund 14 | im Jahr / Personen | TB KuM 4 |
 | Eintritt Kino: Saal 1 / kleine Säle / Kinder / Rang / Kinotag | 10 / 8 / 5 / +2 / 6 | € | TB KuM 4 |
 | Kurorchester | rund 10 | Musikerinnen und Musiker in Teilzeit | TB KuM 5 |
 | Konzerte ohne Arena | rund 250 | im Jahr | TB KuM 5 |

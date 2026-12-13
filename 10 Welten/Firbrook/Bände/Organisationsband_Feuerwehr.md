@@ -111,8 +111,8 @@ Die Aktiven der Hauptwache sind nicht nach Fahrzeugen, sondern **nach Erreichbar
 
 | Stufe | Wer | Zahl | Aufgabe |
 |---|---|---|---|
-| **Stufe 1** | wohnt oder arbeitet höchstens **2 Minuten** von der Wache entfernt, mit jedem Verkehrsmittel | rund **20–30** | bildet den **ersten Abmarsch** |
-| **Stufe 2** | alle übrigen Aktiven | rund **70–80** | kommt so schnell wie möglich und besetzt die Fahrzeuge, die über den ersten Abmarsch hinaus gebraucht werden — den **zweiten Abmarsch** |
+| **Stufe 1** | wohnt oder arbeitet höchstens **2 Minuten** von der Wache entfernt, mit jedem Verkehrsmittel | **30** | bildet den **ersten Abmarsch** |
+| **Stufe 2** | alle übrigen Aktiven | **69** | kommt so schnell wie möglich und besetzt die Fahrzeuge, die über den ersten Abmarsch hinaus gebraucht werden — den **zweiten Abmarsch** |
 
 Nah wohnen heißt nicht immer können: Darum ist Stufe 1 größer als der erste Abmarsch selbst.
 
@@ -334,7 +334,7 @@ Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der We
 | Noa Petrović | 37 | Oberbrandmeisterin | Zugführerin | Motorkettensäge |  |  |
 | Linus Haddad | 34 | Oberbrandmeister | Zugführer | Maschinist, Motorkettensäge, Drehleiter | ja |  |
 | Céline Marchand | 46 | Oberbrandmeisterin | Zugführerin | Motorkettensäge |  |  |
-| Simon Bartel | 27 | Brandmeister | Gruppenführer · Truppführer | Maschinist, Vorbeugender Brandschutz | *(offen)* | |
+| Simon Bartel | 27 | Brandmeister | Gruppenführer · Truppführer | Maschinist, Vorbeugender Brandschutz | ja | |
 | Aoife Murphy | 34 | Brandmeisterin | Gruppenführerin · Leiterin des Atemschutzes | Motorkettensäge | ja |  |
 | Tomás Herrera | 31 | Brandmeister | Gruppenführer | Maschinist, Motorkettensäge, Bootsführer |  | Lokführer, Wechselschicht |
 | Freya Nilsson | 28 | Brandmeisterin | Gruppenführerin | Motorkettensäge | ja |  |

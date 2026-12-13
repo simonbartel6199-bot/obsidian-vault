@@ -82,7 +82,7 @@ Ein Theater mit eigenem Haus hat die Stadt nie gebaut, weil sie das Kurhaus hatt
 | **Personal** | rund **14**: Kasse, Süßwarenladen und Sternbar, zwei Filmvorführer, Haustechnik; dazu Aushilfen an den Wochenenden |
 | **Vorstellungen** | täglich ab 14 Uhr, in Saal 1 drei Vorstellungen, in Jadesaal und Studio je vier; im Advent zusätzlich vormittags Kinderkino |
 | **Eintritt** | Saal 1 **10 €**, Jadesaal und Studio **8 €**, Kinder und Kinderkino **5 €**, Rang **+2 €**; dienstags Kinotag alle Säle **6 €** |
-| **Besucher** | rund **140.000** im Jahr |
+| **Besucher** | rund **100.000** im Jahr |
 | **Besonderes** | einmal im Monat ein Stummfilm mit der Kinoorgel; im Studio Filmkunst und Filme der Vereine; am Heiligen Abend nachmittags ein Weihnachtsfilm für Kinder bei freiem Eintritt; Premieren mit Gästen im Rangfoyer |
 
 Das Lichtspielhaus ist das Kino des ganzen Tals. Die Leute aus Glenhaven, Neelville und Candlewick kommen mit Bus und Bahn. Am Dienstag ist es voll mit Schülern und Rentnern, am Freitag mit Paaren, die danach in die Sternbar gehen. Einmal im Monat setzt sich Lola Caron an die alte Orgel und spielt zu einem Stummfilm von 1927, und dann sind auch die Plätze auf dem Rang ausverkauft.

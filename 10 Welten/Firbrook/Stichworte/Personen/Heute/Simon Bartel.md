@@ -21,8 +21,9 @@ tags: [firbrook, stichwort, person, entwurf]
 - Gruppenführer
 - Truppführer
 - Maschinist, Vorbeugender Brandschutz
-- *(offen)*
-- Aussehen, Beruf, Wohnort, seit wann dabei, Stufe, Helm und Eigenheit *(offen)*
+- ja
+- Stufe 1
+- Aussehen, Beruf, Wohnort, seit wann dabei, Helm und Eigenheit *(offen)*
 - siehe Vollprofil Simon Bartel
 
 ## Verbunden mit
