@@ -22,7 +22,7 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 
 **Iain Doucet (60), Lodge mit den ochsenblutroten Läden** — führt das zweite Gasthaus in dritter Generation und sammelt in der Gaststube Fotos aller Sieger, die je bei ihm geschlafen haben. Erzählt von jedem Rennen, als hätte er selbst am Steuer gesessen.
 
-**Bryony Mercer (36), Lodge mit den tannenblauen Läden** — hat das dritte Gasthaus vor fünf Jahren gekauft und zur Herberge für Wanderer über den Pass gemacht, mit Trockenraum für Stiefel und Frühstück ab fünf. Läuft jeden Sommersonntag selbst bis zum Pilgerhaus hinauf. Bekommt sonntagabends von ihrer Nachbarin Justine Charbonneau (Vollprofil) die Probestücke aus deren Küche, die am Montag die Wanderer zum Frühstück essen. *(Entwurf)*
+**Bryony Mercer (36), Lodge mit den tannenblauen Läden** — hat das dritte Gasthaus vor fünf Jahren gekauft und zur Herberge für Wanderer über den Pass gemacht, mit Trockenraum für Stiefel und Frühstück ab fünf. Läuft jeden Sommersonntag selbst bis zum Pilgerhaus hinauf. Bekommt sonntagabends von ihrer Nachbarin Justine Charbonneau (Vollprofil) die Probestücke aus deren Küche, die am Montag die Wanderer zum Frühstück essen.
 
 **Eileen Cloutier (66), Küsterin der Blockkirche** — schließt morgens um sieben auf, staubt die Bleiglasfenster ab und hält den Kirchhof unter den Kiefern in Ordnung. Weiß, wer unter welchem Holzkreuz liegt, auch wo der Name längst verwittert ist.
 

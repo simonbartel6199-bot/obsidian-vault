@@ -266,7 +266,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 **Rhys Parry (31), Portier des Grand Hôtel** — steht unter der Marquise, trägt Koffer, ruft Taxis und weiß, welcher Gast welchen Zug nimmt. Hat sich eine Pfeife wie die des Dampfzugs gebaut und pfeift damit, wenn ein Taxi kommt; Odile hat es ihm verboten, er tut es trotzdem, nur leiser.
 
-**Svea Dahl (27), Barista im Café de la Gare** — kam als Saisonkraft für einen Advent und blieb, weil sie die Abfahrtstafel an der Wand so mochte. Malt jedem Gast einen kleinen Zug in den Milchschaum, und wer ihr Trinkgeld gibt, bekommt einen mit Waggon. Im Advent mit einem Stand auf dem Markt am Bahnhof. Ihre engste Freundin ist Justine Charbonneau (Vollprofil), die montags nach dem Essen beim Vater auf einen Kaffee vorbeikommt. *(Entwurf)*
+**Svea Dahl (27), Barista im Café de la Gare** — kam als Saisonkraft für einen Advent und blieb, weil sie die Abfahrtstafel an der Wand so mochte. Malt jedem Gast einen kleinen Zug in den Milchschaum, und wer ihr Trinkgeld gibt, bekommt einen mit Waggon. Im Advent mit einem Stand auf dem Markt am Bahnhof. Ihre engste Freundin ist Justine Charbonneau (Vollprofil), die montags nach dem Essen beim Vater auf einen Kaffee vorbeikommt.
 
 **Mateo Ferreira (29), Taxifahrer am Bahnhofsplatz** — wartet mit seinem Elektrotaxi in der Reihe vor dem Grand Hôtel und kennt jede Adresse im Tal, auch die, die noch keine Hausnummer haben. Vorsitzender des Schachclubs Firbrook. Spielt in den Pausen Schach mit Rhys auf der Motorhaube und verliert absichtlich, wenn ein Gast zusieht.
 
@@ -928,7 +928,7 @@ Wolstenholme und Mnese sitzen morgens im Café von Moorhouse, er hört, sie schl
 
 **Calla Hepworth (22), Studentin der Handschriftenkunde** — wohnt im Dachzimmer bei Mildred Redfern und hilft Sabine Metcalfe in der Werkstatt der Hochschule. Schreibt die Einkaufszettel ihrer Vermieterin in einer Schrift aus dem dreizehnten Jahrhundert, bis Mildred sie lesen lernt.
 
-**Mira Babineau (21), Studentin der Geschichte, Aushilfe im Café Justine** — wohnt in einer WG in einem der Cottages und arbeitet drei Tage die Woche im Café Justine am Litumaraplatz; an den Rennwochenenden steht sie mit Justine Charbonneau (Vollprofil) am Kaffeewagen im Fahrerlager. Schreibt jeden Morgen die Kuchentafel und will ihre Abschlussarbeit über die Geschichte des Rings schreiben, weil sie ohnehin jedes Wochenende dort ist. *(Entwurf)*
+**Mira Babineau (21), Studentin der Geschichte, Aushilfe im Café Justine** — wohnt in einer WG in einem der Cottages und arbeitet drei Tage die Woche im Café Justine am Litumaraplatz; an den Rennwochenenden steht sie mit Justine Charbonneau (Vollprofil) am Kaffeewagen im Fahrerlager. Schreibt jeden Morgen die Kuchentafel und will ihre Abschlussarbeit über die Geschichte des Rings schreiben, weil sie ohnehin jedes Wochenende dort ist.
 
 **Harris Oldroyd (15), Schüler am MacCorquodale-Gymnasium** — der Sohn von Darren und Vicky Oldroyd, fährt mit der Linie 3 über den Kanal zur Schule und trainiert nachmittags im Leichtathletikstadion für den Kurpark-Lauf. Hat am Teich seines Vaters noch keinen Frosch gefangen.
 
