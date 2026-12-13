@@ -233,6 +233,7 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
   - [[Viertelband_Altstadt#7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Altstadt#8 · Gefahrenabwehr]]
   - [[Viertelband_Altstadt#Wer hier arbeitet]]
+  - [[Viertelband_Altstadt#13 · Menschen]]
 - [[Viertelband_Gartenfeld]]
   - [[Viertelband_Gartenfeld#1 · Überblick]]
   - [[Viertelband_Gartenfeld#7 · Infrastruktur und Versorgung]]

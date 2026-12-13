@@ -10110,7 +10110,7 @@
    "geburtsjahr": 1997,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Blumen, im Advent Mistelzweige; Floristin auf dem Wochenmarkt"
+   "rolle": "Blumen, im Advent Mistelzweige; Floristin auf dem Wochenmarkt; Wochenmarkt"
   },
   {
    "id": "FB-P-01011",
@@ -10120,7 +10120,7 @@
    "geburtsjahr": 1988,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Lichtertechniker der Stadtwerke; Netze"
+   "rolle": "Lichtertechniker der Stadtwerke; Netze; Lichter in der Stadt"
   },
   {
    "id": "FB-P-01012",
@@ -12629,7 +12629,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Goldschmiede Beaton"
+   "rolle": "Goldschmiede Beaton; In den Gassen"
   },
   {
    "id": "FB-P-01262",
@@ -12639,7 +12639,7 @@
    "geburtsjahr": 1961,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Uhrmacher"
+   "rolle": "Uhrmacher; In den Gassen"
   },
   {
    "id": "FB-P-01263",
@@ -12649,7 +12649,7 @@
    "geburtsjahr": 1988,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Schneiderei Perrin"
+   "rolle": "Schneiderei Perrin; In den Gassen"
   },
   {
    "id": "FB-P-01264",
@@ -12659,7 +12659,7 @@
    "geburtsjahr": 1979,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Schuhmacherei MacPhee"
+   "rolle": "Schuhmacherei MacPhee; In den Gassen"
   },
   {
    "id": "FB-P-01265",
@@ -12669,7 +12669,7 @@
    "geburtsjahr": 1983,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Töpferei Laflamme"
+   "rolle": "Töpferei Laflamme; In den Gassen"
   },
   {
    "id": "FB-P-01266",

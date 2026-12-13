@@ -31285,6 +31285,76 @@
   "art": "zelle"
  },
  {
+  "name": "Katell Beaton",
+  "alter": 54,
+  "rolle": "In den Gassen",
+  "text": "",
+  "band": "Viertelband_Altstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt (Altstadt)",
+   "13 · Menschen"
+  ],
+  "zeile": 546,
+  "art": "zelle"
+ },
+ {
+  "name": "Geoffrey Wynn",
+  "alter": 65,
+  "rolle": "In den Gassen",
+  "text": "",
+  "band": "Viertelband_Altstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt (Altstadt)",
+   "13 · Menschen"
+  ],
+  "zeile": 547,
+  "art": "zelle"
+ },
+ {
+  "name": "Neasa Perrin",
+  "alter": 38,
+  "rolle": "In den Gassen",
+  "text": "",
+  "band": "Viertelband_Altstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt (Altstadt)",
+   "13 · Menschen"
+  ],
+  "zeile": 548,
+  "art": "zelle"
+ },
+ {
+  "name": "Mats MacPhee",
+  "alter": 47,
+  "rolle": "In den Gassen",
+  "text": "",
+  "band": "Viertelband_Altstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt (Altstadt)",
+   "13 · Menschen"
+  ],
+  "zeile": 549,
+  "art": "zelle"
+ },
+ {
+  "name": "Leah Laflamme",
+  "alter": 43,
+  "rolle": "In den Gassen",
+  "text": "",
+  "band": "Viertelband_Altstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt (Altstadt)",
+   "13 · Menschen"
+  ],
+  "zeile": 550,
+  "art": "zelle"
+ },
+ {
   "name": "Cian Keane",
   "alter": 41,
   "rolle": "In den Gassen",
@@ -31295,7 +31365,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 546,
+  "zeile": 551,
   "art": "zelle"
  },
  {
@@ -31309,7 +31379,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 547,
+  "zeile": 552,
   "art": "zelle"
  },
  {
@@ -31323,7 +31393,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 548,
+  "zeile": 553,
   "art": "zelle"
  },
  {
@@ -31337,7 +31407,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 549,
+  "zeile": 554,
   "art": "zelle"
  },
  {
@@ -31351,7 +31421,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 550,
+  "zeile": 555,
   "art": "zelle"
  },
  {
@@ -31365,7 +31435,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 551,
+  "zeile": 556,
   "art": "zelle"
  },
  {
@@ -31379,7 +31449,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 552,
+  "zeile": 557,
   "art": "zelle"
  },
  {
@@ -31393,7 +31463,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 553,
+  "zeile": 558,
   "art": "zelle"
  },
  {
@@ -31407,7 +31477,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 554,
+  "zeile": 559,
   "art": "zelle"
  },
  {
@@ -31421,7 +31491,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 555,
+  "zeile": 560,
   "art": "zelle"
  },
  {
@@ -31435,7 +31505,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 556,
+  "zeile": 561,
   "art": "zelle"
  },
  {
@@ -31449,7 +31519,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 557,
+  "zeile": 562,
   "art": "zelle"
  },
  {
@@ -31463,7 +31533,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 558,
+  "zeile": 563,
   "art": "zelle"
  },
  {
@@ -31477,7 +31547,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 559,
+  "zeile": 564,
   "art": "zelle"
  },
  {
@@ -31491,7 +31561,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 560,
+  "zeile": 565,
   "art": "zelle"
  },
  {
@@ -31505,7 +31575,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 561,
+  "zeile": 566,
   "art": "zelle"
  },
  {
@@ -31519,7 +31589,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 562,
+  "zeile": 567,
   "art": "zelle"
  },
  {
@@ -31533,7 +31603,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 563,
+  "zeile": 568,
   "art": "zelle"
  },
  {
@@ -31547,7 +31617,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 564,
+  "zeile": 569,
   "art": "zelle"
  },
  {
@@ -31561,7 +31631,7 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 565,
+  "zeile": 570,
   "art": "zelle"
  },
  {
@@ -31575,7 +31645,35 @@
    "Viertelband Neustadt (Altstadt)",
    "13 · Menschen"
   ],
-  "zeile": 566,
+  "zeile": 571,
+  "art": "zelle"
+ },
+ {
+  "name": "Misty Toe",
+  "alter": 29,
+  "rolle": "Wochenmarkt",
+  "text": "",
+  "band": "Viertelband_Altstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt (Altstadt)",
+   "13 · Menschen"
+  ],
+  "zeile": 572,
+  "art": "zelle"
+ },
+ {
+  "name": "Lars Krismes",
+  "alter": 38,
+  "rolle": "Lichter in der Stadt",
+  "text": "",
+  "band": "Viertelband_Altstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt (Altstadt)",
+   "13 · Menschen"
+  ],
+  "zeile": 573,
   "art": "zelle"
  },
  {

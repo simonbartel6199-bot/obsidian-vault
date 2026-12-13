@@ -543,6 +543,11 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | In den Gassen | Amélie Aubert (39), Kerzenzieherei Aubert |
 | In den Gassen | Kaspar Faber (39), Glasbläserei Faber |
 | In den Gassen | Gottfried Faber (72), Glasmaler |
+| In den Gassen | Katell Beaton (54), Goldschmiede Beaton |
+| In den Gassen | Geoffrey Wynn (65), Uhrmacher |
+| In den Gassen | Neasa Perrin (38), Schneiderei Perrin |
+| In den Gassen | Mats MacPhee (47), Schuhmacherei MacPhee |
+| In den Gassen | Leah Laflamme (43), Töpferei Laflamme |
 | In den Gassen | Cian Keane (41), Kneipe Zum Säumer |
 | In den Gassen | Sienna Moretti (25), Floristin |
 | In den Gassen | Julie Voss (25), Bibliothekarin |
@@ -564,8 +569,10 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Wochenmarkt | Allan Munro (64), Stand Mehl, Haferflocken und Brot |
 | Wochenmarkt | Johanne Boudreau (60), Stand Alte Kartoffelsorten |
 | Wochenmarkt | Antke Lindberg (49), Stand Tannenhonig, Bienenwachskerzen, im Advent Christbäume |
+| Wochenmarkt | Misty Toe (29), Floristin, Stand Blumen, im Advent Mistelzweige |
+| Lichter in der Stadt | Lars Krismes (38), Lichtertechniker der Stadtwerke |
 
-**66 Benannte** in den fünf Teilgebieten und auf dem Wochenmarkt; 35 Frauen und 31 Männer, von 16 bis 85 Jahren (Viertelmedian 47, Gesellschaftsstruktur Kap. 1).
+**74 Benannte** in den fünf Teilgebieten, auf dem Wochenmarkt und bei den Lichtern der Stadt; 40 Frauen und 34 Männer, von 16 bis 85 Jahren (Viertelmedian 47, Gesellschaftsstruktur Kap. 1).
 
 ---
 

@@ -7,7 +7,7 @@ aliases: ["FB-P-01263"]
 alter: 38
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Neasa Perrin
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-38 Jahre · Schneiderei Perrin · Neustadt
+38 Jahre · Schneiderei Perrin · In den Gassen · Neustadt
 
 ## Stichworte
 - in der Pilgerstraße, näht Trachten und Festkleidung; vor dem Advent ist sie Wochen im Voraus ausgebucht
@@ -25,3 +25,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]
+- [[Viertelband_Altstadt#13 · Menschen]]

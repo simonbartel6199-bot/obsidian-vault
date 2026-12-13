@@ -7,7 +7,7 @@ aliases: ["FB-P-01262"]
 alter: 65
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Geoffrey Wynn
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-65 Jahre · Uhrmacher · Neustadt
+65 Jahre · Uhrmacher · In den Gassen · Neustadt
 
 ## Stichworte
 - in der Köhlergasse, wartet und repariert das Uhrwerk am Rathaus, das Ralph Cartwright jeden Montag aufzieht, dazu die Turmuhren der Stadt und alles, was tickt
@@ -25,3 +25,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]
+- [[Viertelband_Altstadt#13 · Menschen]]
