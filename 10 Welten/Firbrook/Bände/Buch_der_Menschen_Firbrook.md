@@ -877,6 +877,8 @@ Kirkby kocht mittags bei Lennox und studiert bei Gelium, die im Klostercafé ihr
 
 **Kira Pendleton (29), Blumen Pendleton** — bindet die Sträuße für die Besucher und die Kränze für den Friedhof und legt jedem Strauß für die Wochenstation ein Zweiglein aus dem Klostergarten bei. Im Advent bindet sie für jede Station einen Adventskranz, umsonst. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
 
+**Simon Bartel (27), Notfallsanitäter** — Vollprofil.
+
 **Tilda Bramwell (8), Schülerin an der Grundschule Klosterbrunn** — die Tochter von Megan Bramwell, geht in die Klasse von Bethany Crowther und darf im Advent beim Singen auf den Stationen die Kerze tragen. Zählt jeden Hubschrauber, der landet, und hat eine Liste an der Kühlschranktür.
 
 *Kleine Geschäfte ohne eigene Personen: keine; das Krankenhaus mit seiner Cafeteria und das Pflegeheim.*
@@ -991,7 +993,7 @@ Radcliffe, Haworth und Barker arbeiten am Friedhof, den Bentley verwaltet; Dento
 
 ---
 
-**Verteilung Klosterbrunn.** Je zehn Benannte in zwei Teilgebieten, am Krankenhaus und Mönchsufer mit der Pflegefachkraft elf, in den Cottages mit dem Leiter der Luftrettungsstation elf, im Kurviertel mit der Eigentümerin des Kurhotels elf: 53, darunter 10 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
+**Verteilung Klosterbrunn.** Je zehn Benannte in zwei Teilgebieten, am Krankenhaus und Mönchsufer mit der Pflegefachkraft und Simon Bartel (Vollprofil) zwölf, in den Cottages mit dem Leiter der Luftrettungsstation elf, im Kurviertel mit der Eigentümerin des Kurhotels elf: 54, darunter 10 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
 
 ## Unterstadt
 

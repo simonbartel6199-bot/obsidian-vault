@@ -5,9 +5,9 @@ id: FB-P-00849
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00849"]
 alter: 27
-viertel: []
+viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Vereinsbuch_Motorsport"]
+quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Vereinsbuch_Motorsport", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Simon Bartel
@@ -15,9 +15,10 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-27 Jahre · Brandmeister · Gruppenführer. Seit 2015 dabei, 11 Jahre, mit 16 in die Einsatzabteilung, Stufe 1, AL·EX 015 · Brandmeister, Truppführer, Maschinist, Vorbeugender Brandschutz · Fahrer · Fahrer, Startnummer 87 · Freiwillige Feuerwehr der Stadt
+27 Jahre · Notfallsanitäter · Brandmeister · Gruppenführer. Seit 2015 dabei, 11 Jahre, mit 16 in die Einsatzabteilung, Stufe 1, AL·EX 015 · Brandmeister, Truppführer, Maschinist, Vorbeugender Brandschutz · Fahrer · Fahrer, Startnummer 87 · Krankenhaus und Mönchsufer · Klosterbrunn, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
+- Vollprofil
 - Gruppenführer
 - Truppführer
 - Maschinist, Vorbeugender Brandschutz
@@ -27,10 +28,12 @@ tags: [firbrook, stichwort, person, entwurf]
 - siehe Vollprofil Simon Bartel
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt]]
+- [[Klosterbrunn]] · [[Freiwillige Feuerwehr der Stadt]] · [[Mönchsufer]]
 
 ## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]
 - [[Personenband_Feuerwehr#Gruppenführerinnen und Gruppenführer]]
 - [[Vereinsbuch_Motorsport#3.2 · Firglen Racing, Candlewick]]
 - [[Vereinsbuch_Motorsport#3.2 · Firglen Racing, Candlewick]]
+- [[Viertelband_Nordwest#13 · Menschen]]

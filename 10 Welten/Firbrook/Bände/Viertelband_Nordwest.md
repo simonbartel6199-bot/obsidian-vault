@@ -562,6 +562,7 @@ Die Menschen von Klosterbrunn stehen im **Buch der Menschen Firbrooks**, Abschni
 | Krankenhaus und Mönchsufer | Saga Rushworth (32), Hebamme |
 | Krankenhaus und Mönchsufer | Julian Farley (31), Assistenzarzt in der Inneren |
 | Krankenhaus und Mönchsufer | Kira Pendleton (29), Blumen Pendleton |
+| Krankenhaus und Mönchsufer | Simon Bartel (27), Notfallsanitäter, Vollprofil |
 | Krankenhaus und Mönchsufer | Tilda Bramwell (8), Schülerin an der Grundschule Klosterbrunn |
 | Krankenhaus und Mönchsufer | Arianwen Merz (57), Pflegefachkraft am Klinikum |
 | Cottages | Mildred Redfern (77), Bewohnerin |
@@ -597,7 +598,7 @@ Die Menschen von Klosterbrunn stehen im **Buch der Menschen Firbrooks**, Abschni
 | An der Ategnatastraße | Robyn Dawes (30), Leichtathletiktrainerin |
 | An der Ategnatastraße | Reuben Barker (19), Lehrling in der Friedhofsgärtnerei |
 
-**Verteilung.** 53 Benannte, je zehn in zwei Teilgebieten, am Krankenhaus und Mönchsufer mit der Pflegefachkraft elf, in den Cottages mit dem Leiter der Luftrettungsstation elf, im Kurviertel mit der Eigentümerin des Kurhotels elf, davon 10 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr; Alter von 4 bis 79, Median rund 38. Scherznamen: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
+**Verteilung.** 54 Benannte, je zehn in zwei Teilgebieten, am Krankenhaus und Mönchsufer mit der Pflegefachkraft und Simon Bartel (Vollprofil) zwölf, in den Cottages mit dem Leiter der Luftrettungsstation elf, im Kurviertel mit der Eigentümerin des Kurhotels elf, davon 10 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr; Alter von 4 bis 79, Median rund 38. Scherznamen: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
 
 ---
 
