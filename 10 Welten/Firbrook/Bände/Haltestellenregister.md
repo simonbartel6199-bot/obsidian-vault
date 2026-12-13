@@ -1,4 +1,4 @@
-# Register der Haltestellen *(Entwurf)*
+# Register der Haltestellen
 
 **Zweck:** führt alle Haltestellen der Straßenbahn mit Linien, Stadtteil, Lage auf der Karte und Namensart, dazu die Haltestellen der Passbusse, die nicht an der Straßenbahn liegen.
 

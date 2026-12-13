@@ -112,7 +112,7 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 |---|---|---|---|
 | Straßenbahnlinien | 4 | Linien | TB NV 1, 2 |
 | Strecke Straßenbahn | ca. 31 | km | TB NV 1, 2 |
-| Haltestellen Straßenbahn | 73 | Haltestellen | TB NV 1, 2 |
+| Haltestellen Straßenbahn | 67 | Haltestellen | TB NV 1, 2, Register der Haltestellen |
 | Straßenbahnwagen (GT8 16 + ET12 10) | 26 | Wagen | TB NV 1, 2 |
 | Wagen im Einsatz tagsüber (Linie 1 7 + Linie 2 6 + Linie 3 8) | 21 | Wagen | TB NV 2 |
 | Buslinien | 8 | Linien | TB NV 1 |
