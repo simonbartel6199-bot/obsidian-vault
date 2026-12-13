@@ -1,0 +1,30 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01534
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01534"]
+alter: 28
+viertel: ["[[Fischerwiek]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Cailean Iwanow
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+28 Jahre · Erzieher in der Kita der Freien evangelischen Gemeinde · Bunte Reihe · Fischerwiek
+
+## Stichworte
+- wohnt in einem der bunten Häuser und ist im Team der Kita der einzige Mann
+- Strickt während der Predigt und sagt, so höre er besser zu
+- Will am Stadtwald eine Waldgruppe gründen. *(Entwurf)*
+
+## Verbunden mit
+- [[Fischerwiek]] · [[Bunte Reihe (Fischerwiek)]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
+- [[Viertelband_West#13 · Menschen]]

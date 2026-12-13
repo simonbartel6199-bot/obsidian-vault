@@ -36,7 +36,7 @@
 | **Kita Spargelstraße**, Spargelstraße 7 | Gartenfeld | rund 90 | Hope Maddox (30) | Bracha Williams (41), Erzieherin | Stadt |
 | **Kita Erdbeerstraße**, Erdbeerstraße 135 | Gartenfeld | rund 90 | Leonor Madden (28) | Ava McCulloch (25), Erzieherin | Stadt |
 | **Kita am Feldrand**, Kartoffelstraße 86 | Gartenfeld | rund 90 | Asaf McMillan (35) | Amara Traoré (24), Erzieherin | Stadt |
-| **Kita der Freien evangelischen Gemeinde**, Groppenstraße 81 | Fischerwiek | rund 100 | Morgane O'Connor (33) | Nele Vasseur (35), Cordelia Johansson (34), Erzieherinnen | Freie evangelische Gemeinde |
+| **Kita der Freien evangelischen Gemeinde**, Groppenstraße 81 | Fischerwiek | rund 100 | Morgane O'Connor (33) | Nele Vasseur (35), Cordelia Johansson (34), Erzieherinnen; Cailean Iwanow (28), Erzieher *(Entwurf)* | Freie evangelische Gemeinde |
 | **Kita Äschenweg**, Äschenweg 28 | Fischerwiek | rund 100 | Lara MacIntyre (28) | Guy Mulligan (44), Hausmeister | Stadt |
 | **Kita im Süden**, Ó-Riain-Straße 4 | Unterstadt | rund 90 | Valentine Powys (30) | Angela Harries (25), Auszubildende | Stadt |
 | **Kita im Osten**, Gobannitiosstraße 58 | Unterstadt | rund 90 | Janto Girard (31) | Imke Rowlands (42), Erzieherin | Stadt |
@@ -135,7 +135,7 @@ Zwei der sechzehn Kitas der Stadt tragen Kirchengemeinden; beide sind evangelisc
 | **Kirche** | Gärtnerkirche, Proinsiasplatz 1 (GF ST-24) | weiße Kirche am Steinarplatz (GF ST-28) |
 | **Plätze** | rund 90 | rund 100 |
 | **Leitung** | Eoghan Friedrich (35) | Morgane O'Connor (33) |
-| **Benannt** | Ywen Barnes (48), Erzieherin | Nele Vasseur (35) und Cordelia Johansson (34), Erzieherinnen |
+| **Benannt** | Ywen Barnes (48), Erzieherin | Nele Vasseur (35) und Cordelia Johansson (34), Erzieherinnen; Cailean Iwanow (28), Erzieher *(Entwurf)* |
 
 **Die Kita der Gärtnerkirche.** Die Kinder kommen zum Gottesdienst unter freiem Himmel zwischen den Gärtnerhöfen und bringen Setzlinge in Körben mit. Freitags erzählt Ywen Barnes eine Geschichte aus der Kinderbibel.
 

@@ -115,6 +115,8 @@
 | Lenny Gerlach ↔ Lars Krismes | hängen im November zusammen die Lichter der Stadt auf (Neustadt) |
 | Nele Vasseur → Morgane O'Connor | Erzieherin in der Kita der Freien evangelischen Gemeinde, die O'Connor leitet |
 | Nele Vasseur ↔ Cordelia Johansson | Erzieherinnen in derselben Kita |
+| Cailean Iwanow → Morgane O'Connor | Erzieher in der Kita der Freien evangelischen Gemeinde, die O'Connor leitet *(Entwurf)* |
+| Cailean Iwanow ↔ Nele Vasseur | arbeiten in derselben Kita *(Entwurf)* |
 | Yannick Morin → Johanne Boudreau | bezieht die Kartoffeln für die Mensa vom Boudreau-Hof |
 | Yannick Morin → Allan Munro | bezieht das Mehl für die Mensa vom Munro-Hof |
 

@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1534,
+ "naechste": 1535,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -15351,6 +15351,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Bewohnerin des Pflegeheims; Versorgungszentrum und Pflegeheim"
+  },
+  {
+   "id": "FB-P-01534",
+   "seit": "2026-12-13",
+   "name": "Cailean Iwanow",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Cailean Iwanow.md",
+   "geburtsjahr": 1998,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Erzieher in der Kita der Freien evangelischen Gemeinde; Bunte Reihe"
   }
  ],
  "weltjahr": 2026,
