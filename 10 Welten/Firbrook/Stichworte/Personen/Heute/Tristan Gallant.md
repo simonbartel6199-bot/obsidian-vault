@@ -1,28 +1,31 @@
 ---
 typ: person
 dokumentart: abgeleitet
-id: FB-P-01543
+id: FB-P-01544
 welt: "[[Firbrook]]"
-aliases: ["FB-P-01543"]
+aliases: ["FB-P-01544"]
 alter: 27
-viertel: []
+viertel: ["[[Glenhaven]]"]
 organisation: []
-quelle: ["Vollprofil_Simon_Bartel"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven", "Vollprofil_Simon_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
-# Sein Freund aus Glenhaven
+# Tristan Gallant
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-27 Jahre · 
+27 Jahre · Softwareentwickler · Blandovikastraße · Glenhaven
 
 ## Stichworte
-- *(Name offen)*, Hauptfigur (Vollprofil), der Freund aus der Musik
+- Vollprofil
+- aus Glenhaven (Vollprofil), der Freund aus der Musik
 - Die beiden treffen sich im Schuppen am Mönchsufer, Simon am Schlagzeug, er an Gitarre oder Bass, und spielen Popsongs als Metal-Cover; je kitschiger das Original, desto besser
 
 ## Verbunden mit
-- [[Mönchsufer]]
+- [[Glenhaven]] · [[Blandovikastraße]] · [[Mönchsufer]]
 
 ## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
+- [[Ortsband_Glenhaven#7 · Menschen]]
 - [[Vollprofil_Simon_Bartel#VII · Freunde]]

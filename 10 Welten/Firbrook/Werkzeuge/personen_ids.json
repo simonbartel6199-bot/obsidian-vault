@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1544,
+ "naechste": 1545,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -15449,7 +15449,18 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Sein Freund aus Glenhaven.md",
    "geburtsjahr": 1999,
    "zeit": null,
-   "status": "aktiv"
+   "status": "verwaist",
+   "verwaist_seit": "2026-12-13"
+  },
+  {
+   "id": "FB-P-01544",
+   "seit": "2026-12-13",
+   "name": "Tristan Gallant",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Tristan Gallant.md",
+   "geburtsjahr": 1999,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Softwareentwickler; Blandovikastraße"
   }
  ],
  "weltjahr": 2026,

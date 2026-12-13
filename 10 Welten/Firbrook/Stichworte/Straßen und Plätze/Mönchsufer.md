@@ -19,7 +19,7 @@ der Uferweg am Kanal vom Rhiannonring bis an den Stadtrand, 5 m, ca. 1,7 km, mit
 - Name nach: den Mönchen, deren Mühle hier stand
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Kurkonzert]] · [[Sein Freund aus Glenhaven]]
+- [[Klosterbrunn]] · [[Kurkonzert]]
 
 ## Fundstellen
 - [[Viertelband_Nordwest]]
