@@ -66,5 +66,7 @@ Talbecken · alles im Becken außer der Stadt, mit Glenhaven und dem Kranichsee
   - [[Themenband_Land_Alm_und_Forstwirtschaft#13 · Ausbildung, Hilfe und Maschinen]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#14 · Wer trägt und bezahlt]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#15 · Was quer liegt]]
+- [[Vollprofil_Tristan_Gallant]]
+  - [[Vollprofil_Tristan_Gallant#XI · Essen und Ernährung]]
 - [[Zahlenregister]]
   - [[Zahlenregister#8 · Land-, Alm- und Forstwirtschaft]]

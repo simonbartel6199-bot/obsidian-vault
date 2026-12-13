@@ -40,3 +40,6 @@ Almhütte mit Stall; über Ollersgrund · Osten, ca. 1.960 m
   - [[Themenband_Land_Alm_und_Forstwirtschaft#6 · Almrecht und die zwei Genossenschaften]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#8 · Vom Auftrieb bis zum Abtrieb]]
+- [[Vollprofil_Tristan_Gallant]]
+  - [[Vollprofil_Tristan_Gallant#VII · Freunde]]
+  - [[Vollprofil_Tristan_Gallant#X · Lieblingsorte und Hobbys]]

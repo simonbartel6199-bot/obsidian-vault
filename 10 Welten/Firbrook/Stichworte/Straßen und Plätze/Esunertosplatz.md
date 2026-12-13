@@ -44,3 +44,6 @@ Dorfplatz am Westende, an der Endhaltestelle
 - [[Vollprofil_Justine_Charbonneau]]
   - [[Vollprofil_Justine_Charbonneau#I · Steckbrief]]
   - [[Vollprofil_Justine_Charbonneau#VI · Wohnen]]
+- [[Vollprofil_Tristan_Gallant]]
+  - [[Vollprofil_Tristan_Gallant#I · Steckbrief]]
+  - [[Vollprofil_Tristan_Gallant#VI · Wohnen]]

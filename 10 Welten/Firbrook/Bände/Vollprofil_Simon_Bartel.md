@@ -173,7 +173,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank; Rennanzug und Helm in Kapite
 
 **Reisemobil.** An Rennwochenenden, den eigenen und denen der großen Serien, bleibt er am liebsten von Freitag bis Sonntag an der Strecke, statt abends nach Hause zu fahren. Das Reisemobil steht dann im Fahrerlager oder auf dem Campingplatz am Ring. Zwischen den Rennwochenenden geht es für ein, zwei Nächte über den Salzpass oder an einen See hinter den Bergen, meistens allein, manchmal mit Cailean Iwanow. Für Festivals außerhalb des Tals nimmt er es auch.
 
-**Weihnachten.** *(Entwurf)* Im Advent wird das Cottage am Mönchsufer kitschig: Lichterketten an jedem Fenster und im Apfelbaum am Wasser, ein leuchtendes Rentier im Garten, eine Lichterkette um den Schuppen, ein Kranz an der salbeigrünen Haustür und im Fenster unter dem Dach ein Stern, den man vom Kanal aus sieht. Er behauptet, er mache das nur für die Großeltern, die es auf den Fotos sehen wollen.
+**Weihnachten.** Im Advent wird das Cottage am Mönchsufer kitschig: Lichterketten an jedem Fenster und im Apfelbaum am Wasser, ein leuchtendes Rentier im Garten, eine Lichterkette um den Schuppen, ein Kranz an der salbeigrünen Haustür und im Fenster unter dem Dach ein Stern, den man vom Kanal aus sieht. Er behauptet, er mache das nur für die Großeltern, die es auf den Fotos sehen wollen.
 
 **Lieblingsorte.**
 - der Garten am Mönchsufer mit der Bank am Wasser und der Proberaum im Schuppen (Kapitel VI)

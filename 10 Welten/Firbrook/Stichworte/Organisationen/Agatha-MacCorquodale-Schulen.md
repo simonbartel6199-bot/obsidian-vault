@@ -197,5 +197,8 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
   - [[Vollprofil_Esme_Bartel#X · Lieblingsorte und Hobbys]]
 - [[Vollprofil_Simon_Bartel]]
   - [[Vollprofil_Simon_Bartel#IV · Beruf]]
+- [[Vollprofil_Tristan_Gallant]]
+  - [[Vollprofil_Tristan_Gallant#IV · Beruf]]
+  - [[Vollprofil_Tristan_Gallant#VII · Freunde]]
 - [[Zahlenregister]]
   - [[Zahlenregister#7 · Kultur und Medien]]

@@ -104,3 +104,6 @@ Pass, Passstraße Ost über Glenhaven · Osten, ca. 2.260 m
 - [[Viertelband_Ost]]
   - [[Viertelband_Ost#6 · Verkehr im Viertel]]
   - [[Viertelband_Ost#7 · Infrastruktur und Versorgung]]
+- [[Vollprofil_Tristan_Gallant]]
+  - [[Vollprofil_Tristan_Gallant#X · Lieblingsorte und Hobbys]]
+  - [[Vollprofil_Tristan_Gallant#XIII · Fortbewegung]]

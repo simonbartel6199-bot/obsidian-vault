@@ -7,7 +7,7 @@ aliases: ["FB-P-00849"]
 alter: 27
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Vereinsbuch_Motorsport", "Viertelband_Nordwest", "Vollprofil_Simon_Bartel"]
+quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Vereinsbuch_Motorsport", "Viertelband_Nordwest", "Vollprofil_Tristan_Gallant", "Vollprofil_Simon_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Simon Bartel
@@ -26,6 +26,10 @@ tags: [firbrook, stichwort, person, entwurf]
 - montags bis donnerstags nachmittags mit der Rollenden Praxis in den Dörfern, freitags Tagdienst auf dem RTW
 - Alles Weitere im Vollprofil
 - siehe Vollprofil Simon Bartel
+- (Vollprofil) ist sein engster Freund
+- Die beiden kennen sich seit der Schule, Abiturjahrgang 2018 an den MacCorquodale-Schulen
+- Im Schuppen am Mönchsufer spielen sie Popsongs als Metal-Cover, Simon am Schlagzeug, Tristan an Gitarre oder Bass, und je kitschiger das Original, desto besser
+- Simon ist einer von zweien, die die Geschichte hinter den Tattoos am linken Arm kennen
 
 ## Verbunden mit
 - [[Klosterbrunn]] · [[Freiwillige Feuerwehr der Stadt]] · [[Mönchsufer]]
@@ -37,4 +41,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Vereinsbuch_Motorsport#3.2 · Firglen Racing, Candlewick]]
 - [[Vereinsbuch_Motorsport#3.2 · Firglen Racing, Candlewick]]
 - [[Viertelband_Nordwest#13 · Menschen]]
+- [[Vollprofil_Tristan_Gallant#VII · Freunde]]
 - [[Vollprofil_Simon_Bartel]]

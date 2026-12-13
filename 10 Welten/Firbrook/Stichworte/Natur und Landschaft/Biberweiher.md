@@ -39,3 +39,6 @@ Weiher, ca. 4,2 ha · Osten am Talrand, bei Glenhaven
   - [[Themenband_Land_Alm_und_Forstwirtschaft#4 · Glenhaven]]
 - [[Viertelband_Ost]]
   - [[Viertelband_Ost#Nach Osten: das Außengebiet]]
+- [[Vollprofil_Tristan_Gallant]]
+  - [[Vollprofil_Tristan_Gallant#X · Lieblingsorte und Hobbys]]
+  - [[Vollprofil_Tristan_Gallant#XIV · Typischer Alltag]]

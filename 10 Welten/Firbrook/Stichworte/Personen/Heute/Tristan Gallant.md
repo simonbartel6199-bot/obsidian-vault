@@ -7,7 +7,7 @@ aliases: ["FB-P-01544"]
 alter: 27
 viertel: ["[[Glenhaven]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven", "Vollprofil_Simon_Bartel"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven", "Vollprofil_Simon_Bartel", "Vollprofil_Tristan_Gallant"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Tristan Gallant
@@ -29,3 +29,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
 - [[Ortsband_Glenhaven#7 · Menschen]]
 - [[Vollprofil_Simon_Bartel#VII · Freunde]]
+- [[Vollprofil_Tristan_Gallant]]
