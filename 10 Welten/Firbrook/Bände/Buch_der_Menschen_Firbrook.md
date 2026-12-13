@@ -170,6 +170,8 @@ Winter arbeitet unter Bradshaws Praxis und bezieht ihr Steinöl bei Morrison. Sa
 
 **Tiziana Colin (58), Zimmermeisterin** — führt einen eigenen Zimmereibetrieb in der Neustadt und im Rat die Fraktion der Bürgerliste Firbrook. Rechnet jeden Antrag in Festmeter um und sagt dazu, wie viel Dach es gäbe.
 
+**Esme Bartel (24), Floristin** — Vollprofil.
+
 #### Leise Verbindungen
 
 Gottfried Faber bemalt die Kugeln seines Sohnes. Voss legt Davies die Leseliste hin. Nehr bringt MacDonald im Herbst die ersten Äpfel; abends sitzen beide bei Keane, sie mit einem Tee. Moretti bindet die Sträuße, für die Claes die Ringe macht. Morrison liefert das Steinöl an Winter. Aubert und Faber teilen sich im Advent die Schulklassen.
@@ -234,7 +236,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 ---
 
-**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, in den Gassen mit den fünf Handwerkern und der Fraktionsvorsitzenden der Bürgerliste sechzehn, am Hauptplatz mit dem Leiter der Tourist-Information, den beiden Vorständinnen der Sparkasse und der Fraktionsvorsitzenden der Altstadtfreunde vierzehn, an der Untertorstraße mit der Museumsleiterin, dem Leiter der Stadtbibliothek und der Fraktionsvorsitzenden von Tal und Gast dreizehn, an der Diviciacosstraße mit der Verlegerin, dem Chefredakteur, der Lokalreporterin dem Leserbriefschreiber und der Reporterin des Herald fünfzehn, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 74, davon 40 Frauen und 34 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
+**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, in den Gassen mit den fünf Handwerkern, der Fraktionsvorsitzenden der Bürgerliste und Esme Bartel (Vollprofil) siebzehn, am Hauptplatz mit dem Leiter der Tourist-Information, den beiden Vorständinnen der Sparkasse und der Fraktionsvorsitzenden der Altstadtfreunde vierzehn, an der Untertorstraße mit der Museumsleiterin, dem Leiter der Stadtbibliothek und der Fraktionsvorsitzenden von Tal und Gast dreizehn, an der Diviciacosstraße mit der Verlegerin, dem Chefredakteur, der Lokalreporterin dem Leserbriefschreiber und der Reporterin des Herald fünfzehn, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 75, davon 41 Frauen und 34 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
 
 ---
 

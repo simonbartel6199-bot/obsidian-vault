@@ -31,7 +31,7 @@
 *zeitlos:* Agnes **(2)**, Anna **(2)**, Maria **(1)**
 
 ### Englisch und amerikanisch
-*nach 2000:* Amelia, Ava **(1)**, Evelyn, Harper, Isabella **(1)**, Olivia, Sophia, Emilia, Esme, Isla **(2)**, Enola, Enna, Malea, Joanne **(1)**
+*nach 2000:* Amelia, Ava **(1)**, Evelyn, Harper, Isabella **(1)**, Olivia, Sophia, Emilia, Esme **(1)**, Isla **(2)**, Enola, Enna, Malea, Joanne **(1)**
 *zeitlos:* Ivy **(2)**, Kelsey **(1)**
 
 ### Britisch (englisch)
@@ -318,7 +318,7 @@
 Hagedorn **(1)**, Ehrhardt **(1)**, Lindemann **(1)**, Wiegand **(3)**, Gebhardt **(3)**, Reinhardt **(1)**, Hildebrandt, Burkhardt **(1)**, Gerhardt **(1)**, Leonhardt, Siegmund, Hartwig **(1)**, Wolfram, Eckert, Dietrich, Albrecht **(1)**, Seifert **(1)**, Rüdiger, Gottschalk, Adelmann, Bernhardt **(1)**, Engelbrecht **(1)**, Friedrich **(1)**, Gerlach **(1)**, Giesbrecht **(1)**, Gunther, Hartmann **(2)**, Hinz **(1)**, Kunz, Lambrecht **(1)**, Lienhard, Meinhardt, Notz, Ortwein, Reinhold **(1)**, Rupprecht **(1)**, Siegfried **(1)**, Volkmann **(2)**, Walther, Wendel, Wernher, Wilhelmi, Wolfhardt
 
 ### Deutsch, kurz
-Roth, Lang **(2)**, Kern **(1)**, Frey **(1)**, Haas **(1)**, Voss **(1)**, Graf, Brandt **(4)**, Kraft **(1)**, Funk, Lenz, Arndt **(1)**, Ernst, Busch, Stein **(1)**, Vogt, Witt **(1)**, Kühn **(1)**, Pohl, Jahn, Thiel **(1)**, Beck **(1)**, Mohr **(1)**, Rau, Sander **(1)**, Ebert, Wolff **(2)**, Seidel **(2)**, Raab, Ries, Lutz **(1)**, Kurz, Merz **(1)**, Bach **(1)**, Böhm **(1)**, Dorn **(1)**, Eck, Falk **(1)**, Geis **(1)**, Hein, Hesse **(1)**, Kamp **(1)**, Klee **(1)**, Lux, Marx, Nolte, Popp, Rabe **(1)**, Rehm **(1)**, Sieg, Wahl **(1)**, Zahn, Bartel **(5)**, Weber **(1)**, Krause **(1)**, Wagner **(1)**, Krüger **(1)**, Schulte **(1)**, Hoffmann **(1)**
+Roth, Lang **(2)**, Kern **(1)**, Frey **(1)**, Haas **(1)**, Voss **(1)**, Graf, Brandt **(4)**, Kraft **(1)**, Funk, Lenz, Arndt **(1)**, Ernst, Busch, Stein **(1)**, Vogt, Witt **(1)**, Kühn **(1)**, Pohl, Jahn, Thiel **(1)**, Beck **(1)**, Mohr **(1)**, Rau, Sander **(1)**, Ebert, Wolff **(2)**, Seidel **(2)**, Raab, Ries, Lutz **(1)**, Kurz, Merz **(1)**, Bach **(1)**, Böhm **(1)**, Dorn **(1)**, Eck, Falk **(1)**, Geis **(1)**, Hein, Hesse **(1)**, Kamp **(1)**, Klee **(1)**, Lux, Marx, Nolte, Popp, Rabe **(1)**, Rehm **(1)**, Sieg, Wahl **(1)**, Zahn, Bartel **(6)**, Weber **(1)**, Krause **(1)**, Wagner **(1)**, Krüger **(1)**, Schulte **(1)**, Hoffmann **(1)**
 
 ### Deutsch, selten
 Morgenstern **(2)**, Abendroth **(1)**, Morgenroth **(1)**, Sonntag **(1)**, Feiertag **(1)**, Ostertag, Pfingst, Winter **(1)**, Frühling, Herbst, Nachtigall, Sperling, Fink **(1)**, Kranich **(1)**, Habicht, Wunderlich, Fröhlich, Freudenberg, Lilienthal, Blumenthal **(1)**, Silbermann, Goldschmidt **(2)**, Edelmann, Himmel, Sternberg, Mondschein **(1)**, Regenbogen, Wolkenhauer, Donner **(1)**, Blitz, Hagel, Seefried **(1)**, Waldvogel, Lichtenberg, Rosenstock, Rabenstein, Eichhorn, Dachs **(1)**, Biber, Wachtel, Lerche **(1)**, Specht, Zeisig, Taube, Storch
@@ -532,4 +532,4 @@ Paul Lahner **(1)**, Gerold Steiner **(1)**, Gerd Nehr **(1)**, Jan G. Sund **(1
 | Historische Namen | 184 | 82 |
 | Alte Familiennamen | 76 | 55 |
 
-**Vergeben insgesamt:** 1.267 lebende Personen (Stand 13.12.2026), gezählt über alle Bände, jede Person einmal; die Fahrer der großen Serien sind echte Personen und nicht mitgezählt. Dazu vier Familien auf den Einzelhöfen (MacPherson, Munro, Boudreau, Lindberg), aus jeder eine Person auf dem Wochenmarkt benannt. Gesperrte Namen (Zähler 5): keine.
+**Vergeben insgesamt:** 1.268 lebende Personen (Stand 13.12.2026), gezählt über alle Bände, jede Person einmal; die Fahrer der großen Serien sind echte Personen und nicht mitgezählt. Dazu vier Familien auf den Einzelhöfen (MacPherson, Munro, Boudreau, Lindberg), aus jeder eine Person auf dem Wochenmarkt benannt. Gesperrte Namen (Zähler 5): keine.

@@ -555,6 +555,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | In den Gassen | Gerd Nehr (66), Hobbygärtner |
 | In den Gassen | Käthe MacDonald (85), Bewohnerin |
 | In den Gassen | Tiziana Colin (58), Zimmermeisterin |
+| In den Gassen | Esme Bartel (24), Floristin, Vollprofil |
 | Am Speicherufer | Cerys Owen (34), Café am Steg |
 | Am Speicherufer | Nora Hesse (22), Studentin an der Isla-Hochschule |
 | Am Speicherufer | Blair Lindsay (31), Malerin |
@@ -572,7 +573,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Wochenmarkt | Misty Toe (29), Floristin, Stand Blumen, im Advent Mistelzweige |
 | Lichter in der Stadt | Lars Krismes (38), Lichtertechniker der Stadtwerke |
 
-**74 Benannte** in den fünf Teilgebieten, auf dem Wochenmarkt und bei den Lichtern der Stadt; 40 Frauen und 34 Männer, von 16 bis 85 Jahren (Viertelmedian 47, Gesellschaftsstruktur Kap. 1).
+**75 Benannte** in den fünf Teilgebieten, auf dem Wochenmarkt und bei den Lichtern der Stadt; 41 Frauen und 34 Männer, von 16 bis 85 Jahren (Viertelmedian 47, Gesellschaftsstruktur Kap. 1).
 
 ---
 
