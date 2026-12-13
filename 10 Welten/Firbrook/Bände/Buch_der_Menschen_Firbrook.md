@@ -713,6 +713,8 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 **Kamau Guillot (48), Pflegefachmann der Diakoniestation** — wohnt in Kirchacker, fährt nach Neelville und auf die Höfe und kennt jeden Hofhund beim Namen.
 
+**Monique Bartel (54), Pflegefachfrau der Diakoniestation** — geborene Houde; wohnt in Kirchacker und fährt die Frühtour durch die Fachwerkstraßen. Hat im Auto immer eine Thermoskanne Tee für die, die sonst niemand besucht. *(Entwurf)*
+
 **Maja Donnelly (35), Betreuung und Hauswirtschaft der Diakoniestation** — wohnt in Gartenfeld, kocht mit den Leuten statt für sie und lädt einmal im Monat zum Kaffee ins Gemeindehaus der Gärtnerkirche.
 
 **Yannick Arsenault (45), Inhaber des Pflegedienstes Arsenault** — wohnt in Kirchacker über dem Büro am Aubry-Ring und macht die Dienstpläne nachts am Küchentisch.
@@ -746,6 +748,8 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 **Nigel Ryan (67), Baustoffe Ryan** — handelt mit Baustoffen und stellt an Renntagen Kranwagen für den Ring; zog vom Güterbahnhof ins Gewerbegebiet.
 
 **Aron Rioux (39), Autohaus Rioux** — Werkstatt und Abschleppdienst rund um die Uhr; an Renntagen stehen seine zwei Abschleppwagen an den Bergestationen des Rings.
+
+**Damien Bartel (56), Haustechnik Bartel** — führt den Betrieb, den sein Vater aufgebaut hat, mit rund 60 Leuten für Heizung, Sanitär und Elektro; wohnt in Kirchacker. Fährt im Winter selbst noch Notdienst, wenn irgendwo eine Heizung ausfällt. *(Entwurf)*
 
 **Leanne Goulet (46), Tankstelle Herluinstraße** — an der Ausfallstraße hinter dem Güterbahnhof, wo alle tanken, die durch die Engstelle kommen.
 
@@ -1240,6 +1244,10 @@ Kearney läutet, Pfarrerin Reinhardt predigt, und nach dem Gottesdienst gehen al
 *das Medizinische Versorgungszentrum mit Apotheke und das Pflegeheim mit Garten, gegenüber die Haltestelle Hauptwache*
 
 **Hedwig MacKay (89), Bewohnerin des Pflegeheims** — ist im Fachwerkviertel geboren und wollte nicht weg, als sie nicht mehr allein wohnen konnte. Sitzt nachmittags auf der Bank am Eannaplatz und zählt die Fahrzeuge, wenn die Hauptwache ausrückt.
+
+**Gérald Bartel (78), Bewohner des Pflegeheims** — hat Haustechnik Bartel aufgebaut und an seinen Sohn Damien übergeben; als er und seine Frau Isabel es im Haus am Kanal in Klosterbrunn nicht mehr schafften, haben sie es ihrem Enkel Simon Bartel (Vollprofil) überschrieben. Legt bei jedem Rundgang die flache Hand auf die Heizkörper und meldet Pascale Robichaud, welcher nicht warm wird. *(Entwurf)*
+
+**Isabel Bartel (75), Bewohnerin des Pflegeheims** — spielte von 1968 bis 1989 beim Firbrook HK, war Nationalspielerin und hörte nach dem ersten Meistertitel 1989 auf. Hört die Heimspiele der Frauen im Gemeinschaftsraum am Radio, weil sie dort lauter rufen darf als in der Arena. *(Entwurf)*
 
 **Armin Gips (53), Unfallchirurg** — richtet im Versorgungszentrum, was beim Schlittenfahren und auf dem Eis bricht, und hört den Witz über seinen Namen jeden Winter mehrmals. Hängt die Röntgenbilder der schönsten Brüche im Flur auf, ohne Namen.
 

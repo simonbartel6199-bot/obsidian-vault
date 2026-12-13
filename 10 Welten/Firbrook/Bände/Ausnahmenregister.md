@@ -18,6 +18,7 @@
 | Firbrook, Fir Brook: Stadt **Firbrook** und Bach **Fir Brook**, beide gälisch *Allt a' Ghiuthais* | `Ortsnamenregister.md`; Stichwortnotizen Firbrook und Fir Brook | ein Name je Gegenstand | die Stadt heißt nach dem Bach; als Alias führt die Stadt den gälischen Namen, der Bach „Allt a' Ghiuthais (Bach)“; **kein Befund** | 07.12.2026 |
 | Das Hochwasser (1372), Das Hochwasser (1927), Der Lawinenwinter (1951), Der Lawinenwinter (1999): gleichartige Ereignisse mit gleichem Namen, getrennt durch das Jahr | `Geschichtsbuch.md`; Stichwortnotizen Ereignisse | Notiznamen, die sich nur in der Schreibweise unterscheiden | es sind verschiedene Ereignisse; das Jahr im Notiznamen unterscheidet sie; **kein Befund** | 07.12.2026 |
 | Namensregister: Scherznamen (Abschnitt 8), Beinamen, alte Familiennamen (Abschnitt 7) und Berufe vor Namen („Glockengießer Madoc“) | `Namensregister_neutral.md`; Prüfskript Namen | Zähler gleich der gezählten Vergabe; jeder vergebene Name mit Registereintrag | das Prüfskript liest Abschnitt 7 als Vornamen und Abschnitt 8 gar nicht und zählt Personen der Geschichte ohne eigene Notiz nicht mit; maßgeblich ist der Zähler im Register; **kein Befund** | 07.12.2026 |
+| Isabel Bartel und Isabelle Bertrand, ähnliche Vornamen im selben Teilgebiet (Am Aubry-Ring: Versorgungszentrum und Pflegeheim) | `Buch_der_Menschen_Firbrook.md`, Abschnitt Kirchacker; `Viertelband_Ost.md`, Kapitel 13 | Namensregister, Grundsatz 4 (Ähnlichkeit) | beide Namen vom Auftraggeber gewollt | 13.12.2026 |
 
 ## 2 · Pläne
 

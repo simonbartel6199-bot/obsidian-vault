@@ -222,7 +222,8 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 | **Getränkehandel Vachon**, Bier der Klosterbrauerei und Mineralwasser aus der Quelle, beliefert die Wirtshäuser | Am Sägewerk 5 | rund **25** | **Yumi Vachon** (42) |
 | **Baustoffe Ryan**, mit Kranwagen | Am Sägewerk 7 | rund **40** | **Nigel Ryan** (67) |
 | **Autohaus Rioux** mit Werkstatt und Abschleppdienst rund um die Uhr | Am Sägewerk 9 | rund **35** | **Aron Rioux** (39) |
-| rund 34 weitere Betriebe: Zimmereien, Elektro, Sanitär und Heizung, Maler, Dachdecker, Schlosser, Gerüstbau, eine Druckerei | Am Sägewerk 4–12 und in gemeinsamen Hallen | zusammen rund **2.145**, gut zwei Drittel davon unterwegs | — |
+| **Haustechnik Bartel**, Heizung, Sanitär und Elektro | Am Sägewerk 4 | rund **60**, die meisten auf den Baustellen | **Damien Bartel** (56), zweite Generation *(Entwurf)* |
+| rund 33 weitere Betriebe: Zimmereien, Elektro, Sanitär und Heizung, Maler, Dachdecker, Schlosser, Gerüstbau, eine Druckerei | Am Sägewerk 6–12 und in gemeinsamen Hallen | zusammen rund **2.085**, gut zwei Drittel davon unterwegs | — |
 
 An Renntagen stellt Rioux die zwei Abschleppwagen für den Ring, die drei Kranwagen kommen von Ryan und Duffy. Im Winter räumt Duffy mit den Stadtwerken die Passstraßen.
 

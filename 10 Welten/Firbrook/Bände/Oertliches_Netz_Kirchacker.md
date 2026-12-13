@@ -46,6 +46,7 @@
 | Lukas Wiśniewski → Pascale Robichaud | Pflegefachmann in ihrem Pflegeheim |
 | Lina Thiel → Pascale Robichaud | Auszubildende in ihrem Pflegeheim |
 | Lukas Wiśniewski → Hedwig MacKay | bringt sie jeden Nachmittag zur Bank am Eannaplatz |
+| Gérald Bartel ↔ Isabel Bartel | Ehepaar; wohnen zusammen im Pflegeheim *(Entwurf)* |
 
 ### 2.3 · Fachwerkviertel
 
@@ -88,6 +89,8 @@
 | Laurie Atkinson → Pascale Robichaud | schneidet einmal in der Woche im Pflegeheim die Haare |
 | Stefano Lang → Pascale Robichaud | kocht unter der Woche den Mittagstisch für ihr Pflegeheim und die Praxen |
 | Odhrán Moran → Rhian Llewellyn | trägt samstags ihre Zeitungen aus |
+| Damien Bartel ↔ Monique Bartel | Ehepaar *(Entwurf)* |
+| Damien Bartel ↔ Gérald Bartel | Sohn und Vater; Damien führt den Betrieb, den der Vater aufgebaut hat *(Entwurf)* |
 | Ilan Cohen → Ilka Vaughan | Hausmeister der Grundschule, an der sie unterrichtet |
 | Jeff Trainer → Federica Bianchi | Zeugwart des Vereins, dessen Geschäftsstelle sie führt |
 | Ivy Cormier → Alistair Cameron | dienstags nach dem Übungsabend stellt er den Feuerwehrleuten den großen Tisch frei |
@@ -158,6 +161,7 @@
 | Verbindung | Grund |
 |---|---|
 | Kamau Guillot → Gwenola Joly | Pflegefachmann der Diakoniestation, deren Touren Joly plant (Gartenfeld) |
+| Monique Bartel → Gwenola Joly | Pflegefachfrau der Diakoniestation, deren Touren Joly plant (Gartenfeld) *(Entwurf)* |
 | Maëlle Dorn → Gaëlle Tremblay | Hausnotruf der Malteser, den Tremblay leitet (Fischerwiek) |
 
 ---

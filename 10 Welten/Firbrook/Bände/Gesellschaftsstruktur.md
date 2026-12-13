@@ -174,7 +174,7 @@ In allen drei Dörfern liegt der Median über dem der Stadt, aus verschiedenen G
 | Rettungsdienst | rund 95 | Organisationsband Rettungsdienst |
 | Grand Hôtel de la Gare | rund 90 | Gebäudeführer |
 | Christbaumschmuck-Manufaktur Halvorsen | rund 60 | Themenband Wirtschaft und Handel |
-| Medizinisches Versorgungszentrum | rund 55 | Themenband Gesundheitsversorgung |
+| Haustechnik Bartel | rund 60 | Themenband Wirtschaft und Handel *(Entwurf)* |
 | **zusammen** | **rund 3.050** | rund 18 % der 16.900 Arbeitsplätze |
 
 Alles andere ist kleinteilig: rund 13.850 Arbeitsplätze, die meisten in Betrieben mit zwei bis vierzig Leuten, in Läden, Werkstätten, Gasthäusern, Praxen und auf den Höfen.

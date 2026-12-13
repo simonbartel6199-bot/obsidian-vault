@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1530,
+ "naechste": 1534,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -15311,6 +15311,46 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "77"
+  },
+  {
+   "id": "FB-P-01530",
+   "seit": "2026-12-13",
+   "name": "Monique Bartel",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Monique Bartel.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Pflegefachfrau der Diakoniestation"
+  },
+  {
+   "id": "FB-P-01531",
+   "seit": "2026-12-13",
+   "name": "Damien Bartel",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Damien Bartel.md",
+   "geburtsjahr": 1970,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Haustechnik Bartel; Haustechnik Bartel, Heizung, Sanitär und Elektro"
+  },
+  {
+   "id": "FB-P-01532",
+   "seit": "2026-12-13",
+   "name": "Gérald Bartel",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gérald Bartel.md",
+   "geburtsjahr": 1948,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bewohner des Pflegeheims; Versorgungszentrum und Pflegeheim"
+  },
+  {
+   "id": "FB-P-01533",
+   "seit": "2026-12-13",
+   "name": "Isabel Bartel",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Isabel Bartel.md",
+   "geburtsjahr": 1951,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bewohnerin des Pflegeheims; Versorgungszentrum und Pflegeheim"
   }
  ],
  "weltjahr": 2026,
