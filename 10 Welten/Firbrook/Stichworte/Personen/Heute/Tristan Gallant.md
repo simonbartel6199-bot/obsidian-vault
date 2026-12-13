@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - Vollprofil
-- aus Glenhaven (Vollprofil), der Freund aus der Musik
+- aus Glenhaven (Vollprofil), der Freund aus der Musik; die beiden kennen sich seit der Schule, Abiturjahrgang 2018
 - Die beiden treffen sich im Schuppen am Mönchsufer, Simon am Schlagzeug, er an Gitarre oder Bass, und spielen Popsongs als Metal-Cover; je kitschiger das Original, desto besser
 
 ## Verbunden mit

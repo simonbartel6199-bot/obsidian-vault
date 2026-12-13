@@ -112,7 +112,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank; Rennanzug und Helm in Kapite
 - **Clémence Fournier (28)** kam 2022 zum Fotografieren zur Hauptwache und blieb. Seitdem ziehen die beiden mit ihren Kameras los, zu Übungen, an den Ring und in die Berge, und streiten über Brennweiten. Sie ist die, die sich zuerst meldet.
 - **Cariad Leone (22)**, seine Teamkollegin bei Firglen Racing. Sie ist die Jüngere, er der Ruhigere; an Rennwochenenden gibt es morgens den Kaffee aus seinem Reisemobil. Den Teamchat füllt er mit Memes, sie mit Rundenzeiten.
 - **Cailean Iwanow (28)** aus der Freien evangelischen Gemeinde. Sonntags kochen die beiden abwechselnd für den langen Tisch und überbieten sich dabei. Mit ihm redet Simon über das, worüber er sonst nur Witze macht.
-- **Tristan Gallant (27)** aus Glenhaven (Vollprofil), der Freund aus der Musik. Die beiden treffen sich im Schuppen am Mönchsufer, Simon am Schlagzeug, er an Gitarre oder Bass, und spielen Popsongs als Metal-Cover; je kitschiger das Original, desto besser.
+- **Tristan Gallant (27)** aus Glenhaven (Vollprofil), der Freund aus der Musik; die beiden kennen sich seit der Schule, Abiturjahrgang 2018. Die beiden treffen sich im Schuppen am Mönchsufer, Simon am Schlagzeug, er an Gitarre oder Bass, und spielen Popsongs als Metal-Cover; je kitschiger das Original, desto besser.
 
 **Bekanntschaften.** Die Kameradinnen und Kameraden der Hauptwache; Kayleigh O'Brien am Empfang der Praxis; Ngaio Parata, deren Praxisanleiter er auf dem RTW war; die Band der Gemeinde unter Florin Karlsson. Die anderen Hauptfiguren laufen ihm ständig über den Weg, in der Stadt, an der Strecke und bei den Spielen, ohne dass daraus bisher mehr geworden ist.
 
