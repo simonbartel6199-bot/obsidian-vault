@@ -4263,7 +4263,7 @@ for nm, (l_, art) in BUSLINIEN.items():
     dash = {"linie": "", "saison": f' stroke-dasharray="{30 * LS:.0f} {15 * LS:.0f}"', "shuttle": f' stroke-dasharray="{6 * LS:.0f} {8 * LS:.0f}"'}[art]
     w(f'<path d="{poly_d(l_[::2], False)}" fill="none" stroke="{BUS_FARBE}" stroke-width="{4 * LS:.0f}" stroke-opacity="0.85" stroke-linejoin="round" stroke-linecap="round"{dash}/><!-- Bus: {nm}, ca. {length(l_) / 1000:.1f} km (Entwurf) -->')
     p_ = l_[int(len(l_) * (0.8 if art != "shuttle" else 0.97))]
-    txt(p_[0] + 30, p_[1] - 20, nm, 40 if art != "shuttle" else 16, BUS_FARBE, anchor="start")
+    txt(p_[0] + 30, p_[1] - 20, {"Passbus Ost": "Passbus Pilgrims Pass", "Passbus West": "Passbus Salzpass"}.get(nm, nm), 40 if art != "shuttle" else 16, BUS_FARBE, anchor="start")
 print("BUS", json.dumps({k: round(length(v[0]) / 1000, 1) for k, v in BUSLINIEN.items()}, ensure_ascii=False))
 w('<!-- Stufe d: Grenzen der sechs Stadtteile (bebaute Stadt) und der vier Außengebiete -->')
 for nm, l in GRENZEN_ST.items():
@@ -4594,7 +4594,7 @@ _GG(np.array([_m0 + _u * -17 + _v * -9.5, _m0 + _u * 17 + _v * -9.5, _m0 + _u * 
 _rg = _m0 - _u * 10 + _v * 75
 _GG(np.array([_rg + _u * a_ + _v * b_ for a_, b_ in ((-16, 8), (16, 8), (16, 26), (-16, 26))]), P["weg"], "Garage der Pistenraupen: Vorplatz 32 x 18 m mit Dieseltankstelle", 0.8, 0.3)
 _GG(np.array([_rg + _u * a_ + _v * b_ for a_, b_ in ((-16, -8), (16, -8), (16, 8), (-16, 8))]), P["fels"], "Garage der Pistenraupen 32 x 16 m: vier Stellplätze mit Toren zum Vorplatz, Raupenwerkstatt, Lager für Pistenstangen und Netze; Erdgeschoss aus Feldstein, Dach aus Rundholz mit Zedernschindeln", 1.0, 0.6)
-txt(_rg[0], _rg[1] + 3, "Raupengarage", 5, P["schrift"])
+txt(_rg[0], _rg[1] + 3, "Garage der Pistenraupen", 5, P["schrift"])
 _u, _v = _station(_sb[2], _sb[2] - _sb[1], 30, 15, "Bergstation", "30 x 15 m, ganz aus Feldstein, Dach 30° mit Schneefang", P["fels"])
 _t0 = _sb[2] - _u * 15
 _GG(np.array([_t0 + _v * -12, _t0 + _v * 12, _t0 - _u * 12 + _v * 12, _t0 - _u * 12 + _v * -12]), P["weg"], "ST-46 Aussichtsterrasse mit Brüstung aus Feldstein", 0.95, 0.3)
@@ -4880,6 +4880,11 @@ for _nm, (_p1, _p2) in GASSEN_NAMEN.items():
     print("GASSE", _nm, "von", list(_pfad[0]), "bis", list(_pfad[-1]), "m", round(_L))
 txt(LITUMARAPLATZ[0], LITUMARAPLATZ[1] + 5, "Litumaraplatz", 16, P["schrift"], italic=True)
 txt(11901, 10883 + 5, "Rhiannonplatz", 16, P["schrift"], italic=True)          # ST-57
+# ---- Entwurf 13.12.2026: Standbild der Fürstin am Nordende des Rhiannonplatzes (GF ST-57: Stufen 6 x 6 m, Sockel achteckig) und Sparkasse am Hauptplatz (GF ST-68) ----
+w(f'<rect x="{11901 - 3}" y="{10866 - 3}" width="6" height="6" fill="{P["fels"]}" stroke="{P["kontur"]}" stroke-width="0.6"/><!-- ST-57 Standbild der Fürstin Rhiannon, Stufen 6 x 6 m, Sockel achteckig, Figur 3,2 m (Entwurf) -->')
+w(f'<circle cx="11901" cy="10866" r="1.4" fill="{P["weg"]}" stroke="{P["kontur"]}" stroke-width="0.4"/><!-- ST-57 Sockel achteckig (Entwurf) -->')
+w(f'<circle cx="11976" cy="10774" r="1.2" fill="{P["rot"]}"/><!-- ST-68 Sparkasse, Hauptplatz 10, Eckhaus an der Einmündung der Diviciacosstraße (Entwurf) -->')
+txt(11968, 10784, "Sparkasse", 4, P["schrift"], anchor="start", italic=True)
 txt(11330, 11060, "Wallgarten", 22, P["schrift"], italic=True)
 _um = UFER[len(UFER) // 2]; txt(_um[0], _um[1] - 10, "Speicherufer", 16, P["schrift"], italic=True)
 print("LITUMARAPLATZ", [round(float(v)) for v in LITUMARAPLATZ], "SPEICHERUFER_m", round(float(np.sum(np.hypot(*np.diff(UFER, axis=0).T)))))
@@ -5166,11 +5171,14 @@ w(f'<circle cx="{BRUNNENHAUS_QUELLE[0]:.0f}" cy="{BRUNNENHAUS_QUELLE[1]:.0f}" r=
 txt(BRUNNENHAUS_QUELLE[0] + 12, BRUNNENHAUS_QUELLE[1] + 4, "Brunnenhaus", 11, P["schrift"], anchor="start", italic=True)
 _bm = BANNASTEIG[len(BANNASTEIG) // 2]; txt(_bm[0] + 14, _bm[1], "Bannasteig", 12, P["schrift"], anchor="start", italic=True)
 print("BANNASTEIG_M", _bl)
+# ---- Entwurf 13.12.2026: Lovels Garten, kleiner Platz vor dem Badehaus am Osttor des Kurparks (VB Nordwest), Kalksteinpflaster, ca. 11 x 30 m ----
+w(f'<rect x="{_kx + 176:.1f}" y="{_ky + 95:.1f}" width="11" height="30" fill="{P["papier"]}" stroke="{P["kontur"]}" stroke-width="0.6"/><!-- Lovels Garten, Platz vor dem Badehaus, ca. 11 x 30 m, Kalksteinpflaster (Entwurf) -->')
+txt(_kx + 200, _ky + 112, "Lovels Garten", 7, P["schrift"], anchor="start", italic=True)
 # Benannte Orte der Geschichte (Geschichtsbuch, Anhang „Benannte Orte“) (Entwurf)
 ORTE_GESCHICHTE = [("Witwenbühl", 17300, 9000), ("Andekamsbrücke", 20300, 10300), ("Grenzsteine des Moritasgos", 18000, 16000),
     ("Galgenalm", 18500, 15600), ("Mauerreste des ersten Klosters", 8600, 4600), ("Ruine des Schwarzen Turms", 3000, 7900),
     ("Alte Unterstadt", 13200, 9400), ("Untertor (Nordtor)", 12050, 10320), ("Totenmatten", 12000, 15000),
-    ("Monument der Schlacht", 14350, 11150), ("Ollersgrund / Stille Halde", 19800, 11800)]
+    ("Monument der Totenmatten", 14350, 11150), ("Ollersgrund / Stille Halde", 19800, 11800)]
 for _n, _x, _y in ORTE_GESCHICHTE:
     w(f'<path d="M{_x},{_y-110} L{_x+110},{_y} L{_x},{_y+110} L{_x-110},{_y} Z" fill="{P["rot"]}" stroke="{P["papier"]}" stroke-width="24"/><!-- Benannter Ort: {_n}, x {_x} m, y {_y} m (Entwurf) -->')
     txt(_x + 150, _y + 50, _n, 130, P["rot"], italic=True, anchor="start")

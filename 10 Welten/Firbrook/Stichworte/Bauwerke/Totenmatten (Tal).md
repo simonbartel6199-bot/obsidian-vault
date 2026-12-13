@@ -23,6 +23,7 @@ Felder zwischen Stadt und Vorland, Schlachtfeld von 1253
 - Seit der Schlacht auf den Totenmatten regiert das Haus des Eporedorix das Tal.
 - Hundert Jahre nach der Schlacht auf den Totenmatten ist das Tal ausgezehrt.
 - Beim Turnier im Winter, beim Käsepreis im Herbst und auf der Festwiese um das Monument der Totenmatten wird der alte Streit noch jedes Jahr ausgetragen, mit Lachen und nach Regeln.
+- Monument der Totenmatten
 
 ## Verbunden mit
 - [[Tal]] · [[Vorland]] · [[Tancrède]] · [[Eporedorix]] · [[Fürst Merfyn]] · [[Monument der Totenmatten (Kirchacker)]] · [[Käsepreis]]

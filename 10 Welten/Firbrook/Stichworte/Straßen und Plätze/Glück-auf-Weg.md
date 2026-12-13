@@ -19,7 +19,7 @@ Bergwerksweg zur Halde, 4 m
 - Name nach: dem Gruß über dem Mundloch
 
 ## Verbunden mit
-- [[Candlewick]]
+- [[Candlewick]] · [[Altes Bergwerk (Candlewick)]]
 
 ## Fundstellen
 - [[Ortsband_Candlewick]]

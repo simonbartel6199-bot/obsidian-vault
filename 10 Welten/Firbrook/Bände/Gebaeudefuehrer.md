@@ -4744,6 +4744,8 @@ Im Obergeschoss Erkerfenster mit drei Seiten, an Giebeln und Vordächern Laubsä
 
 *Baujahre 1878–1882 · Bergwerksbauten um 1880, Holz auf Bruchstein; stillgelegt, heute Schaubergwerk · Candlewick, östlich über der Passstraße, ca. 1.700 m · Glück-auf-Weg 1*
 
+**Adresse:** Glück-auf-Weg 1
+
 **Geschichte**
 - **1878 · Die Ader:** Cathal MacEachern findet das Silber und setzt über das Mundloch den Bogen mit „Glück auf“.
 - **um 1880 · Die Zeche:** Förderturm, Maschinenhaus und Zechenhaus entstehen.

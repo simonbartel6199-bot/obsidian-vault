@@ -868,7 +868,7 @@ Alle Orte, die in der Geschichte einen Namen bekommen, mit ihrer Lage. Die Koord
 | Alte Unterstadt | 9 | der alte keltische Ort unter dem Burghügel, der Kern mit Kirche und den Gassen von 1667 am Fuß des Hügels; heute Teil des Stadtteils Unterstadt. Gemeint ist der historische Ort, nicht das heutige Viertel | x 13.200 m · y 9.400 m |
 | Untertor | 9 | das Nordtor der Stadtmauer, Tor zur Unterstadt | x 12.050 m · y 10.320 m |
 | Totenmatten | 8 | Felder zwischen Stadt und Vorland, Schlachtfeld von 1253 | x 12.000 m · y 15.000 m |
-| Monument der Schlacht | 8, 10 | in der Mitte der Festwiese, 1353 von Fürst Merfyn errichtet | x 14.350 m · y 11.150 m |
+| Monument der Totenmatten | 8, 10 | in der Mitte der Festwiese, 1353 von Fürst Merfyn errichtet | x 14.350 m · y 11.150 m |
 | Ollersgrund / Stille Halde | 12 | verschütteter Weiler am Osthang, Bergsturz von 1741 | x 19.800 m · y 11.800 m |
 
 ## Einwohnerentwicklung

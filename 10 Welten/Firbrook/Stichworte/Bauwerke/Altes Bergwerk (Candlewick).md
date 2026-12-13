@@ -7,6 +7,7 @@ liegt_in: "[[Candlewick]]"
 nummer: BS-02
 stufe: C
 zeit: "1878–1882"
+adresse: "Glück-auf-Weg 1"
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
