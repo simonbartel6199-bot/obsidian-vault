@@ -928,6 +928,8 @@ Wolstenholme und Mnese sitzen morgens im Café von Moorhouse, er hört, sie schl
 
 **Calla Hepworth (22), Studentin der Handschriftenkunde** — wohnt im Dachzimmer bei Mildred Redfern und hilft Sabine Metcalfe in der Werkstatt der Hochschule. Schreibt die Einkaufszettel ihrer Vermieterin in einer Schrift aus dem dreizehnten Jahrhundert, bis Mildred sie lesen lernt.
 
+**Mira Babineau (21), Studentin der Geschichte, Aushilfe im Café Justine** — wohnt in einer WG in einem der Cottages und arbeitet drei Tage die Woche im Café Justine am Litumaraplatz; an den Rennwochenenden steht sie mit Justine Charbonneau (Vollprofil) am Kaffeewagen im Fahrerlager. Schreibt jeden Morgen die Kuchentafel und will ihre Abschlussarbeit über die Geschichte des Rings schreiben, weil sie ohnehin jedes Wochenende dort ist. *(Entwurf)*
+
 **Harris Oldroyd (15), Schüler am MacCorquodale-Gymnasium** — der Sohn von Darren und Vicky Oldroyd, fährt mit der Linie 3 über den Kanal zur Schule und trainiert nachmittags im Leichtathletikstadion für den Kurpark-Lauf. Hat am Teich seines Vaters noch keinen Frosch gefangen.
 
 **Elsie Midgley (4), Kitakind** — die Tochter von Kit und Tegan Midgley, geht in die Gruppe von Vicky Oldroyd und sammelt im Stadtwald jeden Stein, der glitzert. Schenkt die schönsten davon Kai Mauer für seine Mauern.
@@ -1010,7 +1012,7 @@ Radcliffe, Haworth und Barker arbeiten am Friedhof, den Bentley verwaltet; Dento
 
 ---
 
-**Verteilung Klosterbrunn.** Zehn Benannte an Kloster und Hochschule, am Krankenhaus und Mönchsufer mit der Pflegefachkraft und Simon Bartel (Vollprofil) zwölf, in den Cottages mit dem Leiter der Luftrettungsstation elf, im Kurviertel mit der Eigentümerin des Kurhotels elf, an der Ategnatastraße mit der Bergretterin elf: 55, darunter 10 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
+**Verteilung Klosterbrunn.** Zehn Benannte an Kloster und Hochschule, am Krankenhaus und Mönchsufer mit der Pflegefachkraft und Simon Bartel (Vollprofil) zwölf, in den Cottages mit dem Leiter der Luftrettungsstation und der Aushilfe aus dem Café Justine zwölf, im Kurviertel mit der Eigentümerin des Kurhotels elf, an der Ategnatastraße mit der Bergretterin elf: 56, darunter 10 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
 
 ## Unterstadt
 

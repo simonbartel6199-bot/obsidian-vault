@@ -342,7 +342,7 @@ Etwa jedes fünfte Haus hat einen Betrieb: Werkstätten, kleine Läden, Cafés. 
 - **Kerzenzieherei Aubert** in der Zunftgasse; **Amélie Aubert**, 39, zieht Bienenwachskerzen und Adventskerzen; im Advent hat sie Kinder an den Wachsbädern.
 - **Glasbläserei Faber** in der Isobelgasse; **Kaspar Faber**, 39, bläst Christbaumkugeln vor dem Ofen, wie schon sein Vater und sein Großvater; nachmittags zu, wenn er bläst.
 - **Kneipe Zum Säumer** am Litumaraplatz, klein und dunkel, Holztäfelung; **Cian Keane**, 41. Erst ab 17 Uhr, die Stammgäste aus den Gassen sitzen schon um sechs.
-- **Café Justine** am Litumaraplatz; **Justine Charbonneau**, 26 (Vollprofil).
+- **Café Justine** am Litumaraplatz; **Justine Charbonneau**, 26 (Vollprofil); Aushilfe **Mira Babineau**, 21. *(Entwurf)*
 - **Goldschmiede Beaton** in der Zunftgasse; **Katell Beaton**, 54, arbeitet mit Bergkristall aus dem Tal und fertigt zu jeder Taufe in der Kathedrale einen Anhänger.
 - **Uhrmacher Wynn** in der Köhlergasse; **Geoffrey Wynn**, 65, wartet und repariert das Uhrwerk am Rathaus, das Ralph Cartwright aufzieht, und die Turmuhren der Stadt.
 - **Schneiderei Perrin** in der Pilgerstraße; **Neasa Perrin**, 38, näht Trachten und Festkleidung; vor dem Advent Wochen im Voraus ausgebucht.

@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1542,
+ "naechste": 1543,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -15431,6 +15431,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Konditor im Grand Hôtel de la Gare; Am Bahnhof"
+  },
+  {
+   "id": "FB-P-01542",
+   "seit": "2026-12-13",
+   "name": "Mira Babineau",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Mira Babineau.md",
+   "geburtsjahr": 2005,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Studentin der Geschichte, Aushilfe im Café Justine; Cottages"
   }
  ],
  "weltjahr": 2026,

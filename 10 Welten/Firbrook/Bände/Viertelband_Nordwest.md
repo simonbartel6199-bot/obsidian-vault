@@ -574,6 +574,7 @@ Die Menschen von Klosterbrunn stehen im **Buch der Menschen Firbrooks**, Abschni
 | Cottages | Kit Midgley (35), Tischler |
 | Cottages | Tegan Midgley (33), Physiotherapeutin im Krankenhaus |
 | Cottages | Calla Hepworth (22), Studentin der Handschriftenkunde |
+| Cottages | Mira Babineau (21), Studentin der Geschichte, Aushilfe im Café Justine *(Entwurf)* |
 | Cottages | Harris Oldroyd (15), Schüler am MacCorquodale-Gymnasium |
 | Cottages | Elsie Midgley (4), Kitakind |
 | Kurviertel | Janet Townsend (69), Kurgast |

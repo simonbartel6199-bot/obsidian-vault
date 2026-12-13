@@ -30,6 +30,7 @@ einer der kleinen Plätze im Nordosten, zum Burghügel hin, nach Fürstin Lituma
   - [[Viertelband_Altstadt#Die Treffpunkte]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#In den Gassen]]
+  - [[Buch_der_Menschen_Firbrook#Cottages]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-19 · Volkshochschule · C]]
 - [[Organisationsband_Feuerwehr]]
