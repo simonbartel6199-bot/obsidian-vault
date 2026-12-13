@@ -36561,5 +36561,19 @@
   ],
   "zeile": 114,
   "art": "prosa"
+ },
+ {
+  "name": "Sein Freund aus Glenhaven",
+  "alter": 27,
+  "rolle": "",
+  "text": "*(Name offen)*, Hauptfigur (Vollprofil), der Freund aus der Musik. Die beiden treffen sich im Schuppen am Mönchsufer, Simon am Schlagzeug, er an Gitarre oder Bass, und spielen Popsongs als Metal-Cover; je kitschiger das Original, desto besser.",
+  "band": "Vollprofil_Simon_Bartel",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Simon Bartel",
+   "VII · Freunde"
+  ],
+  "zeile": 115,
+  "art": "prosa"
  }
 ]

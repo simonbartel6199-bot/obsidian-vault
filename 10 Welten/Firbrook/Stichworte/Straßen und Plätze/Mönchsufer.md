@@ -19,7 +19,7 @@ der Uferweg am Kanal vom Rhiannonring bis an den Stadtrand, 5 m, ca. 1,7 km, mit
 - Name nach: den Mönchen, deren Mühle hier stand
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Kurkonzert]]
+- [[Klosterbrunn]] · [[Kurkonzert]] · [[Sein Freund aus Glenhaven]]
 
 ## Fundstellen
 - [[Viertelband_Nordwest]]
@@ -55,6 +55,7 @@ der Uferweg am Kanal vom Rhiannonring bis an den Stadtrand, 5 m, ca. 1,7 km, mit
   - [[Vollprofil_Simon_Bartel#IV · Beruf]]
   - [[Vollprofil_Simon_Bartel#V · Herkunft und Familie]]
   - [[Vollprofil_Simon_Bartel#VI · Wohnen]]
+  - [[Vollprofil_Simon_Bartel#VII · Freunde]]
   - [[Vollprofil_Simon_Bartel#X · Lieblingsorte und Hobbys]]
   - [[Vollprofil_Simon_Bartel#XI · Essen und Ernährung]]
   - [[Vollprofil_Simon_Bartel#XII · Ausstattung]]

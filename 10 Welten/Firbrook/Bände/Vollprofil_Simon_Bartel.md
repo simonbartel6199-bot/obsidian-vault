@@ -112,6 +112,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank; Rennanzug und Helm in Kapite
 - **Clémence Fournier (28)** kam 2022 zum Fotografieren zur Hauptwache und blieb. Seitdem ziehen die beiden mit ihren Kameras los, zu Übungen, an den Ring und in die Berge, und streiten über Brennweiten. Sie ist die, die sich zuerst meldet.
 - **Cariad Leone (22)**, seine Teamkollegin bei Firglen Racing. Sie ist die Jüngere, er der Ruhigere; an Rennwochenenden gibt es morgens den Kaffee aus seinem Reisemobil. Den Teamchat füllt er mit Memes, sie mit Rundenzeiten.
 - **Cailean Iwanow (28)** aus der Freien evangelischen Gemeinde. Sonntags kochen die beiden abwechselnd für den langen Tisch und überbieten sich dabei. Mit ihm redet Simon über das, worüber er sonst nur Witze macht.
+- **Sein Freund aus Glenhaven (27)** *(Name offen)*, Hauptfigur (Vollprofil), der Freund aus der Musik. Die beiden treffen sich im Schuppen am Mönchsufer, Simon am Schlagzeug, er an Gitarre oder Bass, und spielen Popsongs als Metal-Cover; je kitschiger das Original, desto besser.
 
 **Bekanntschaften.** Die Kameradinnen und Kameraden der Hauptwache; Kayleigh O'Brien am Empfang der Praxis; Ngaio Parata, deren Praxisanleiter er auf dem RTW war; die Band der Gemeinde unter Florin Karlsson. Die anderen Hauptfiguren laufen ihm ständig über den Weg, in der Stadt, an der Strecke und bei den Spielen, ohne dass daraus bisher mehr geworden ist.
 
@@ -160,11 +161,13 @@ Die Garderobe im Einzelnen steht im Kleiderschrank; Rennanzug und Helm in Kapite
 
 **Die großen Serien am Ring.** Bei fast jedem Rennen der großen Serien ist er an der Strecke, bei IMSA, WEC, GT World Challenge und Intercontinental GT, als Zuschauer mit Kamera und meistens mit Clémence Fournier. Sein Platz ist die Tribüne an der Startbrücke, beim Zwölfstundenrennen auch die Nacht hindurch.
 
+**Der Traum.** Sein Traumauto ist der Porsche 963, der LMDh-Prototyp, den er bei IMSA und WEC am Ring von der Startbrücke aus fotografiert: Chassis von Multimatic, 4,6-Liter-V8-Biturbo mit Hybrid. Einmal will er ihn fahren, und sei es nur eine Runde.
+
 **Handball.** Die Heimspiele der Frauen des Firbrook HK in der Rosalie-Bouchard-Arena verpasst er kaum. Als Kind saß er dort neben der Großmutter, die heute die meisten Spiele im Pflegeheim am Radio hört. Zu den großen Spielen holt er sie ab, und sie sitzen wieder nebeneinander.
 
 **Fußball.** Er hat eine Dauerkarte für Firbrook Athletic, Stehtribüne in der Ostkurve, hinter der Glasfront.
 
-**Musik.** Metal ist ein großer, eher unterschwelliger Teil von ihm. Seine Favoriten sind Heaven Shall Burn, Trivium, Shadow of Intent, Fit for an Autopsy, Knocked Loose, Whitechapel, Wolves in the Throne Room, Gojira, The Butcher Sisters, Thrown, Infant Annihilator, Lorna Shore, Paleface Swiss, Gaerea, Kanonenfieber und Thy Art Is Murder, und die Liste ist noch viel länger. Konzerte in der Arena nimmt er mit, für Festivals außerhalb des Tals fährt er im Reisemobil. Zu Hause spielt er Gitarre und Schlagzeug, in der Band der Freien evangelischen Gemeinde unter Florin Karlsson die Gibson.
+**Musik.** Metal ist ein großer, eher unterschwelliger Teil von ihm. Seine Favoriten sind Heaven Shall Burn, Trivium, Shadow of Intent, Fit for an Autopsy, Knocked Loose, Whitechapel, Wolves in the Throne Room, Gojira, The Butcher Sisters, Thrown, Infant Annihilator, Lorna Shore, Paleface Swiss, Gaerea, Kanonenfieber und Thy Art Is Murder, und die Liste ist noch viel länger. Konzerte in der Arena nimmt er mit, für Festivals außerhalb des Tals fährt er im Reisemobil. Am Schlagzeug ist er hervorragend: schnell, präzise, mit zwei Bassdrums und einem Tempo, bei dem andere aussteigen. Gitarre spielt er solide, in der Band der Freien evangelischen Gemeinde unter Florin Karlsson die Gibson. Mit seinem Freund aus Glenhaven spielt er im Schuppen Popsongs als Metal-Cover. Seit einer Weile trägt er die Idee einer eigenen Band mit sich herum; erzählt hat er davon noch niemandem.
 
 **Fotografie.** Mit der Sony zieht er los, in die Berge an die Stellen, die Stella Julien ihm verrät, an den Ring und an den Kanal im Nebel. Unterwegs ist er allein oder mit Clémence.
 

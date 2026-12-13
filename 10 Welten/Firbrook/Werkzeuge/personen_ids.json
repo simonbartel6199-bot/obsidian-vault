@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1543,
+ "naechste": 1544,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -15441,6 +15441,15 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Studentin der Geschichte, Aushilfe im Café Justine; Cottages"
+  },
+  {
+   "id": "FB-P-01543",
+   "seit": "2026-12-13",
+   "name": "Sein Freund aus Glenhaven",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Sein Freund aus Glenhaven.md",
+   "geburtsjahr": 1999,
+   "zeit": null,
+   "status": "aktiv"
   }
  ],
  "weltjahr": 2026,
